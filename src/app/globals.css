@@ -1,34 +1,38 @@
 @import "tailwindcss";
 
 /* An English design tokens
-   Academic British feel: deep navy, clear blue, sunny yellow call-to-action,
-   and one fresh colour per CEFR level (A2 green, B1 teal, B2 blue, C1 magenta).
-   Inspired by exam-board style, but our own brand: no Cambridge logos or marks. */
+   Bright and friendly international ed-tech look: clean white, fresh royal blue,
+   coral for celebrations, sunny yellow highlights, one colour per CEFR level.
+   Headings in Lexend (designed for reading ease), body in Be Vietnam Pro,
+   handwritten Patrick Hand only for the fun "board" elements. */
 @theme {
   --font-sans: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-serif), Georgia, "Times New Roman", serif;
-  --color-brand-50: #f0f6fe;
-  --color-brand-100: #dde9fb;
-  --color-brand-200: #bcd3f5;
-  --color-brand-500: #2a6fdb;
-  --color-brand-600: #1557c0;
-  --color-brand-700: #0b3d91;
-  --color-brand-900: #0b1f45;
-  --color-navy: #0b1f45;
-  --color-sun-100: #fff6d6;
-  --color-sun-400: #ffcd1c;
-  --color-sun-500: #f2b700;
-  --color-coral-100: #fde4ee;
-  --color-coral-500: #e2337a;
-  --color-coral-600: #c21e63;
-  --color-lv-a2: #17a865;
-  --color-lv-b1: #009fb0;
-  --color-lv-b2: #2a6fdb;
-  --color-lv-c1: #e2337a;
-  --color-ink: #0b1f45;
-  --color-mute: #52607a;
-  --color-line: #e2e8f2;
-  --color-paper: #f4f7fc;
+  --font-display: var(--font-lexend), var(--font-be-vietnam), ui-sans-serif, sans-serif;
+  --font-hand: var(--font-patrick), "Comic Sans MS", cursive;
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #dde8ff;
+  --color-brand-200: #bed2ff;
+  --color-brand-500: #3d6bff;
+  --color-brand-600: #2453e6;
+  --color-brand-700: #1c40b8;
+  --color-brand-900: #14215c;
+  --color-navy: #111a3a;
+  --color-sun-100: #fff7d1;
+  --color-sun-400: #ffd43b;
+  --color-sun-500: #fcc419;
+  --color-coral-100: #ffeae3;
+  --color-coral-500: #ff7a59;
+  --color-coral-600: #ee5f3c;
+  --color-mint-100: #dcf7ec;
+  --color-mint-500: #12b886;
+  --color-lv-a2: #12b886;
+  --color-lv-b1: #15aabf;
+  --color-lv-b2: #3d6bff;
+  --color-lv-c1: #e64980;
+  --color-ink: #121a33;
+  --color-mute: #5b6478;
+  --color-line: #e6e9f2;
+  --color-paper: #f6f8fd;
 }
 
 html {
@@ -44,25 +48,25 @@ body {
     @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
   }
   .card {
-    @apply rounded-xl border border-line bg-white p-6 shadow-[0_1px_3px_rgba(11,31,69,0.05)];
+    @apply rounded-2xl border border-line bg-white p-6 shadow-[0_1px_2px_rgba(18,26,51,0.04),0_4px_16px_-8px_rgba(18,26,51,0.08)];
   }
   .btn {
-    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-lg bg-brand-700 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:opacity-50;
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-full bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm shadow-brand-600/20 transition hover:bg-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:opacity-50;
   }
   .btn-accent {
-    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-lg bg-sun-400 px-5 py-2.5 text-sm font-bold text-navy transition hover:bg-sun-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy disabled:opacity-50;
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-full bg-coral-500 px-5 py-2.5 text-sm font-semibold text-white shadow-sm shadow-coral-500/25 transition hover:bg-coral-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral-500 disabled:opacity-50;
   }
   .btn-ghost {
-    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border border-line bg-white px-4 py-2 text-sm font-semibold text-ink transition hover:border-brand-600 hover:text-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500;
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-full border border-[#d5dbe8] bg-white px-5 py-2 text-sm font-semibold text-ink transition hover:border-brand-600 hover:text-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500;
   }
   .btn-outline-light {
-    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border border-white/40 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10;
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-full border border-white/50 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10;
   }
   .btn-lg {
     @apply min-h-12 px-7 text-base;
   }
   .btn-danger {
-    @apply inline-flex min-h-10 items-center justify-center rounded-lg border border-red-200 bg-white px-4 py-2 text-sm font-semibold text-red-700 transition hover:bg-red-50;
+    @apply inline-flex min-h-10 items-center justify-center rounded-full border border-red-200 bg-white px-4 py-2 text-sm font-semibold text-red-700 transition hover:bg-red-50;
   }
   .input {
     @apply w-full rounded-lg border border-[#cfd8e6] bg-white px-3.5 py-2.5 text-[15px] text-ink placeholder:text-slate-400 focus:border-brand-600 focus:ring-4 focus:ring-brand-100 focus:outline-none;
@@ -71,22 +75,28 @@ body {
     @apply mb-1.5 block text-sm font-semibold text-ink;
   }
   .h1 {
-    @apply font-display text-3xl font-semibold tracking-tight sm:text-[40px] sm:leading-tight;
+    @apply font-display text-3xl font-semibold tracking-tight sm:text-4xl sm:leading-tight;
   }
   .h2 {
     @apply text-lg font-bold tracking-tight;
   }
   .section-title {
-    @apply font-display text-3xl font-semibold tracking-tight text-ink sm:text-[40px] sm:leading-[1.15];
+    @apply font-display text-3xl font-semibold tracking-tight text-ink sm:text-[40px] sm:leading-[1.15] text-balance;
   }
   .badge {
     @apply inline-flex items-center rounded-full px-2.5 py-0.5 font-sans text-xs font-semibold whitespace-nowrap;
   }
   .eyebrow {
-    @apply text-sm font-bold text-brand-600;
+    @apply text-sm font-semibold text-coral-600;
   }
   .level-strip {
     @apply grid h-1.5 grid-cols-4;
+  }
+  .paper-grid {
+    background-color: #fffdf6;
+    background-image: linear-gradient(rgba(61, 107, 255, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(61, 107, 255, 0.08) 1px, transparent 1px);
+    background-size: 22px 22px;
   }
   .prose-article p {
     @apply mb-5 text-[17px] leading-8 text-slate-700;

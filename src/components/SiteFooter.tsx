@@ -3,7 +3,7 @@ import Logo from "./Logo";
 
 export default function SiteFooter() {
   return (
-    <footer className="bg-navy text-white">
+    <footer className="bg-ink text-white">
       <div className="container-x grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div className="space-y-4 lg:col-span-2">
           <Logo light />

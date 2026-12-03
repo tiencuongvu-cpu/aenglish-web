@@ -135,6 +135,10 @@ begin
 
   -- 6. Posts on the homepage
   insert into public.posts (kind, title, slug, excerpt, body, level, author_id, published, published_at) values
+    ('shoutout', 'Bình vừa đạt IELTS 8.0!', 'vinh-danh-binh-ielts-8',
+     'Từ 7.0 lên 8.0 sau 10 tuần luyện Writing và Speaking cùng lớp C1. Giỏi quá Bình ơi!',
+     'Bình (lớp IELTS C1) vừa nhận kết quả IELTS 8.0, tăng một band so với lần thi trước.' || chr(10) || chr(10) || 'Bí quyết của Bình: mỗi tuần viết lại bài Writing theo nhận xét và ghi âm Speaking ít nhất 3 lần.',
+     null, 'd0000000-0000-4000-8000-000000000001', true, now() - interval '2 hours'),
     ('shoutout', 'Chúc mừng Minh Anh: Writing từ 5.5 lên 6.5 sau 4 tuần', 'vinh-danh-minh-anh-writing',
      'Minh Anh nộp đủ 4 bài Writing, sửa từng lỗi theo nhận xét và tăng một band.',
      'Minh Anh (lớp IELTS B1–B2 · Khóa 1) nộp đủ 4 bài Writing Task 2, mỗi bài đều viết lại theo nhận xét.' || chr(10) || chr(10) || 'Điểm Writing tăng từ 5.5 lên 6.5. Cả lớp cùng chúc mừng Minh Anh nhé!',

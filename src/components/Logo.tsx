@@ -3,16 +3,13 @@ import Link from "next/link";
 export default function Logo({ href = "/", light = false }: { href?: string; light?: boolean }) {
   return (
     <Link href={href} className="flex items-center gap-2.5" aria-label="An English – trang chủ">
-      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
-        <rect width="36" height="36" rx="8" fill={light ? "#ffffff" : "#0b1f45"} />
-        <path d="M9.5 25 16 9.5h4L26.5 25h-4l-1.4-3.6h-6.2L13.5 25h-4Zm6.6-6.7h3.8L18 13.2l-1.9 5.1Z" fill={light ? "#0b1f45" : "#fff"} />
-        <rect x="7" y="28.5" width="5.5" height="2.5" fill="#17a865" />
-        <rect x="12.5" y="28.5" width="5.5" height="2.5" fill="#009fb0" />
-        <rect x="18" y="28.5" width="5.5" height="2.5" fill="#2a6fdb" />
-        <rect x="23.5" y="28.5" width="5.5" height="2.5" fill="#e2337a" />
+      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
+        <rect width="38" height="38" rx="12" fill={light ? "#ffffff" : "#2453e6"} />
+        <path d="M10 27 16.9 10.5h4.2L28 27h-4.2l-1.5-3.8h-6.6L14.2 27H10Zm7-7h4.1L19 14.4l-2 5.6Z" fill={light ? "#2453e6" : "#fff"} />
+        <circle cx="30.5" cy="8" r="4" fill="#ffd43b" stroke={light ? "#ffffff" : "#2453e6"} strokeWidth="1.5" />
       </svg>
-      <span className={`font-display text-xl font-semibold tracking-tight ${light ? "text-white" : "text-navy"}`}>
-        An English
+      <span className={`font-display text-[19px] font-semibold tracking-tight ${light ? "text-white" : "text-ink"}`}>
+        An <span className={light ? "text-sun-400" : "text-brand-600"}>English</span>
       </span>
     </Link>
   );

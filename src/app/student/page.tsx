@@ -60,7 +60,7 @@ export default async function StudentHome() {
     <>
       <AppHeader name={profile.full_name} role={profile.role} />
       <main className="container-x space-y-8 py-10">
-        <div className="flex flex-col gap-6 rounded-xl bg-navy p-8 text-white shadow-lg shadow-brand-900/20 md:flex-row md:items-end md:justify-between">
+        <div className="flex flex-col gap-6 relative overflow-hidden rounded-3xl bg-brand-600 p-8 text-white shadow-lg shadow-brand-600/20 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="text-sm font-medium text-brand-100">Xin chào</p>
             <h1 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">{profile.full_name || "bạn"}</h1>
@@ -69,7 +69,7 @@ export default async function StudentHome() {
             </p>
             {todo > 0 && <p className="mt-3 inline-flex rounded-full bg-sun-400 px-3 py-1 text-sm font-bold text-navy">Còn {todo} bài cần làm</p>}
           </div>
-          <div className="w-full rounded-lg bg-white p-4 text-ink md:w-80">
+          <div className="w-full rounded-2xl bg-white p-4 text-ink md:w-80">
             <JoinClassForm />
           </div>
         </div>

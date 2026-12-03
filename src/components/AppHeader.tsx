@@ -1,5 +1,4 @@
 import Link from "next/link";
-import LevelStrip from "./LevelStrip";
 import Logo from "./Logo";
 import { signOut } from "@/app/auth/actions";
 import type { Role } from "@/lib/auth";
@@ -14,7 +13,7 @@ export default function AppHeader({ name, role }: { name: string; role: Role }) 
         ? [["/quan-tri", "Quản trị"], ["/teacher", "Lớp của tôi"], ["/teacher/bai-viet", "Bài viết"]]
         : [["/teacher", "Lớp của tôi"], ["/teacher/bai-viet", "Bài viết"]];
   return (
-    <header className="sticky top-0 z-30 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-30 border-b border-line bg-white/90 backdrop-blur-md">
       <div className="container-x flex h-16 items-center justify-between gap-4">
         <div className="flex items-center gap-8">
           <Logo href={links[0][0]} />
@@ -29,7 +28,7 @@ export default function AppHeader({ name, role }: { name: string; role: Role }) 
             <p className="text-sm font-semibold leading-tight">{name || "Tài khoản"}</p>
             <p className="text-xs text-mute">{ROLE_LABEL[role]}</p>
           </div>
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-navy text-sm font-bold text-sun-400">
+          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-600 text-sm font-bold text-white">
             {(name || "?").trim().split(/\s+/).pop()?.[0]?.toUpperCase()}
           </span>
           <form action={signOut}>
@@ -42,7 +41,6 @@ export default function AppHeader({ name, role }: { name: string; role: Role }) 
           <Link key={href} href={href} className="whitespace-nowrap hover:text-ink">{label}</Link>
         ))}
       </nav>
-      <LevelStrip />
     </header>
   );
 }

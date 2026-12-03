@@ -82,7 +82,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
           </form>
         </div>
 
-        <section className="flex flex-col gap-4 rounded-xl bg-navy p-6 text-white sm:flex-row sm:items-center sm:justify-between">
+        <section className="flex flex-col gap-4 rounded-3xl bg-brand-600 p-6 text-white sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="text-sm font-medium text-brand-100">Mã vào lớp</p>
             <p className="font-mono text-4xl font-bold tracking-[0.2em] text-sun-400">{cls.join_code}</p>

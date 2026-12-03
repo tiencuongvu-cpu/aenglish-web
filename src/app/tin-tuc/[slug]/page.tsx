@@ -26,7 +26,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
       <SiteHeader />
       <main className="container-x py-14">
         <article className="mx-auto max-w-2xl">
-          <Link href={`/tin-tuc?loai=${post.kind}`} className="text-sm font-semibold text-coral-600">
+          <Link href={`/tin-tuc?loai=${post.kind}`} className="text-sm font-bold text-brand-600">
             {KIND_LABEL[post.kind]}
           </Link>
           <h1 className="mt-3 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">{post.title}</h1>
@@ -42,7 +42,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
             ))}
           </div>
           {post.kind === "news" && (
-            <div className="mt-10 rounded-2xl bg-brand-50 p-6">
+            <div className="mt-10 rounded-xl bg-brand-50 p-6">
               <p className="font-semibold">Muốn làm bài tập, luyện nói và nhận nhận xét cho bài này?</p>
               <p className="mt-1 text-sm text-mute">Bài tập đầy đủ dành cho học viên trong lớp An English.</p>
               <Link href="/hoc-vien" className="btn mt-4">Vào cổng học viên</Link>

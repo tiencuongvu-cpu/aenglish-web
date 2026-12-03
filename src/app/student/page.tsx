@@ -60,16 +60,16 @@ export default async function StudentHome() {
     <>
       <AppHeader name={profile.full_name} role={profile.role} />
       <main className="container-x space-y-8 py-10">
-        <div className="flex flex-col gap-6 rounded-3xl bg-gradient-to-br from-brand-600 via-brand-700 to-brand-900 p-8 text-white md:flex-row md:items-end md:justify-between">
+        <div className="flex flex-col gap-6 rounded-xl bg-navy p-8 text-white shadow-lg shadow-brand-900/20 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="text-sm font-medium text-brand-100">Xin chào</p>
-            <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{profile.full_name || "bạn"} 👋</h1>
+            <h1 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">{profile.full_name || "bạn"}</h1>
             <p className="mt-2 text-brand-100">
               {classes.length ? classes.map((c) => `${c.name} (${c.level})`).join(" · ") : "Bạn chưa vào lớp nào. Nhập mã lớp để bắt đầu."}
             </p>
-            {todo > 0 && <p className="mt-3 inline-flex rounded-full bg-coral-500 px-3 py-1 text-sm font-semibold">Còn {todo} bài cần làm</p>}
+            {todo > 0 && <p className="mt-3 inline-flex rounded-full bg-sun-400 px-3 py-1 text-sm font-bold text-navy">Còn {todo} bài cần làm</p>}
           </div>
-          <div className="w-full rounded-2xl bg-white p-4 text-ink md:w-80">
+          <div className="w-full rounded-lg bg-white p-4 text-ink md:w-80">
             <JoinClassForm />
           </div>
         </div>
@@ -104,7 +104,7 @@ export default async function StudentHome() {
                   <span className="font-medium">{SKILL_LABEL[k.skill] ?? k.skill}</span>
                   <div className="h-2.5 rounded-full bg-paper">
                     <div
-                      className={`h-2.5 rounded-full ${i === 0 && skills.length > 1 ? "bg-green-500" : i === skills.length - 1 && skills.length > 1 ? "bg-coral-500" : "bg-brand-500"}`}
+                      className={`h-2.5 rounded-full ${i === 0 && skills.length > 1 ? "bg-lv-a2" : i === skills.length - 1 && skills.length > 1 ? "bg-coral-500" : "bg-brand-500"}`}
                       style={{ width: `${k.pct}%` }}
                     />
                   </div>

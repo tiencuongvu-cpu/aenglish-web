@@ -7,7 +7,7 @@ The owner is Vu (An Vũ), an English-teacher-education student, not a programmer
 Public site + classroom platform for anenglish.vn. Roles: admin (Vu; approves teachers, publishes posts), teacher (self-registers, status pending until the admin approves; owns their classes), student (self-registers and joins a class by 6-char join code, or is created by a teacher with a username). UI text is Vietnamese; lesson content is English. Materials are self-written to CEFR; never add Cambridge copyrighted material, logos, or claims of being an official Cambridge centre.
 
 ## Stack
-- Next.js 15 App Router, TypeScript, Tailwind v4 (design tokens brand/coral/ink/mute/line/paper and shared classes in `src/app/globals.css`: container-x, card, btn, btn-accent, btn-ghost, btn-danger, input, label, h1, h2, badge, eyebrow, prose-article; font Be Vietnam Pro).
+- Next.js 15 App Router, TypeScript, Tailwind v4 (academic style: navy + blue brand, sun-yellow CTA, one colour per CEFR level lv-a2/lv-b1/lv-b2/lv-c1, `LevelStrip` signature; shared classes in `src/app/globals.css`: container-x, card, btn, btn-accent, btn-ghost, btn-outline-light, btn-lg, btn-danger, input, label, h1, h2, section-title, badge, eyebrow; fonts Be Vietnam Pro body + Source Serif 4 headings via `font-display`). Inspired by exam-board look, but never use Cambridge logos, shield or marks.
 - Supabase: Auth (students log in with a username mapped to `<username>@STUDENT_EMAIL_DOMAIN`), Postgres with Row Level Security, private Storage buckets `materials` (`<class_id>/...`) and `submissions` (`<student_id>/...`).
 - Hosting: Hostinger Web App, auto-deploys from the GitHub main branch.
 

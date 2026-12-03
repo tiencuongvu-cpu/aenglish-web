@@ -82,10 +82,10 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
           </form>
         </div>
 
-        <section className="flex flex-col gap-4 rounded-2xl bg-gradient-to-r from-brand-600 to-brand-700 p-6 text-white sm:flex-row sm:items-center sm:justify-between">
+        <section className="flex flex-col gap-4 rounded-xl bg-navy p-6 text-white sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="text-sm font-medium text-brand-100">Mã vào lớp</p>
-            <p className="font-mono text-4xl font-bold tracking-[0.2em]">{cls.join_code}</p>
+            <p className="font-mono text-4xl font-bold tracking-[0.2em] text-sun-400">{cls.join_code}</p>
           </div>
           <p className="max-w-md text-sm text-brand-100">
             Học viên tự đăng ký ở cổng Học viên, rồi nhập mã này để vào lớp. Bạn cũng có thể tạo tài khoản cho học viên ở phần Học viên bên dưới.
@@ -102,7 +102,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             <ol className="space-y-2">
               {ranking.map((st, i) => (
                 <li key={st.id} className="grid grid-cols-[2rem_minmax(0,1fr)_5rem_3rem] items-center gap-3 text-sm sm:grid-cols-[2rem_12rem_minmax(0,1fr)_5rem_3rem]">
-                  <span className={`flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold ${i < 3 && st.pct != null ? "bg-coral-500 text-white" : "bg-paper text-mute"}`}>{i + 1}</span>
+                  <span className={`flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold ${i < 3 && st.pct != null ? "bg-sun-400 text-navy" : "bg-paper text-mute"}`}>{i + 1}</span>
                   <span className="truncate font-medium">{st.full_name}</span>
                   <div className="hidden h-2.5 rounded-full bg-paper sm:block">
                     <div className="h-2.5 rounded-full bg-brand-500" style={{ width: `${st.pct ?? 0}%` }} />

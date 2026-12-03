@@ -15,8 +15,8 @@ export default async function WaitingPage() {
     <main className="flex min-h-screen items-center justify-center bg-paper px-5">
       <div className="card max-w-lg space-y-5 text-center">
         <div className="flex justify-center"><Logo /></div>
-        <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand-50 text-2xl">{rejected ? "✋" : "⏳"}</span>
-        <h1 className="text-2xl font-bold">{rejected ? "Hồ sơ chưa được duyệt" : `Cảm ơn ${profile.full_name || "thầy/cô"}!`}</h1>
+        <span className="mx-auto grid h-12 w-12 grid-cols-2 overflow-hidden rounded-lg" aria-hidden="true"><span className="bg-lv-a2" /><span className="bg-lv-b1" /><span className={rejected ? "bg-line" : "bg-sun-400"} /><span className="bg-lv-c1" /></span>
+        <h1 className="font-display text-3xl font-semibold">{rejected ? "Hồ sơ chưa được duyệt" : `Cảm ơn ${profile.full_name || "thầy/cô"}!`}</h1>
         <p className="text-mute">
           {rejected
             ? "Rất tiếc, hồ sơ giáo viên của bạn chưa phù hợp ở thời điểm này. Nếu cần trao đổi thêm, hãy liên hệ An English qua email."

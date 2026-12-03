@@ -13,6 +13,7 @@ export default async function LoginPage() {
   return (
     <PortalShell
       title="Chào mừng trở lại"
+      formTitle="Đăng nhập"
       lead="Một nút đăng nhập cho mọi người. Hệ thống tự đưa bạn đến đúng trang của mình."
       points={[
         "Quản trị: duyệt giáo viên, đăng bài, xem toàn trang",

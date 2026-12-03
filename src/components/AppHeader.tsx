@@ -1,4 +1,5 @@
 import Link from "next/link";
+import LevelStrip from "./LevelStrip";
 import Logo from "./Logo";
 import { signOut } from "@/app/auth/actions";
 import type { Role } from "@/lib/auth";
@@ -13,13 +14,13 @@ export default function AppHeader({ name, role }: { name: string; role: Role }) 
         ? [["/quan-tri", "Quản trị"], ["/teacher", "Lớp của tôi"], ["/teacher/bai-viet", "Bài viết"]]
         : [["/teacher", "Lớp của tôi"], ["/teacher/bai-viet", "Bài viết"]];
   return (
-    <header className="sticky top-0 z-30 border-b border-line bg-white/90 backdrop-blur">
+    <header className="sticky top-0 z-30 bg-white/95 backdrop-blur">
       <div className="container-x flex h-16 items-center justify-between gap-4">
         <div className="flex items-center gap-8">
           <Logo href={links[0][0]} />
           <nav className="hidden items-center gap-6 text-sm font-medium text-mute md:flex">
             {links.map(([href, label]) => (
-              <Link key={href} href={href} className="hover:text-ink">{label}</Link>
+              <Link key={href} href={href} className="hover:text-brand-700">{label}</Link>
             ))}
           </nav>
         </div>
@@ -28,7 +29,7 @@ export default function AppHeader({ name, role }: { name: string; role: Role }) 
             <p className="text-sm font-semibold leading-tight">{name || "Tài khoản"}</p>
             <p className="text-xs text-mute">{ROLE_LABEL[role]}</p>
           </div>
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-100 text-sm font-bold text-brand-700">
+          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-navy text-sm font-bold text-sun-400">
             {(name || "?").trim().split(/\s+/).pop()?.[0]?.toUpperCase()}
           </span>
           <form action={signOut}>
@@ -41,6 +42,7 @@ export default function AppHeader({ name, role }: { name: string; role: Role }) 
           <Link key={href} href={href} className="whitespace-nowrap hover:text-ink">{label}</Link>
         ))}
       </nav>
+      <LevelStrip />
     </header>
   );
 }

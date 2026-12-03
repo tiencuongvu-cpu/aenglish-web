@@ -155,6 +155,19 @@ begin
      '4. Lặp từ: dùng từ đồng nghĩa và đại từ.' || chr(10) || chr(10) ||
      '5. Kết bài thêm ý mới: kết bài chỉ tóm tắt và nhắc lại quan điểm.',
      'B1–B2', 'd0000000-0000-4000-8000-000000000001', true, now() - interval '5 days'),
+    ('blog', 'Học từ vựng từ tin tức: gặp mỗi từ 3 lần', 'hoc-tu-vung-tu-tin-tuc',
+     'Đọc, nghe, rồi tự dùng: cách nhớ từ mới lâu hơn mà không cần học thuộc danh sách.',
+     'Lần 1: đọc bài tin tức và gạch chân 5 từ mới, đoán nghĩa từ ngữ cảnh.' || chr(10) || chr(10) ||
+     'Lần 2: nghe lại bài hoặc tìm một bản tin khác có cùng từ.' || chr(10) || chr(10) ||
+     'Lần 3: tự viết 2 câu về cuộc sống của bạn với mỗi từ, rồi nói to lên.',
+     'A2–C1', 'd0000000-0000-4000-8000-000000000001', true, now() - interval '7 days'),
+    ('blog', 'IELTS Speaking Part 3: trả lời dài và có ý hơn với PEEL', 'speaking-part-3-peel',
+     'Point, Explain, Example, Link: khung 4 bước giúp câu trả lời rõ ràng và tự nhiên.',
+     'Point: nêu ý chính trong một câu.' || chr(10) || chr(10) ||
+     'Explain: giải thích vì sao.' || chr(10) || chr(10) ||
+     'Example: đưa ví dụ từ đời sống hoặc tin tức.' || chr(10) || chr(10) ||
+     'Link: nối lại với câu hỏi.',
+     'B1–C1', 'd0000000-0000-4000-8000-000000000001', true, now() - interval '9 days'),
     ('shoutout', 'Chúc mừng lớp B2: 6/6 bạn nộp đủ bài Reading', 'vinh-danh-lop-b2-nhap',
      'Bản nháp của cô Hà, đang chờ quản trị duyệt.', 'Cả lớp B2 nộp đủ bài Reading tuần này.',
      null, 'd0000000-0000-4000-8000-000000000002', false, null)

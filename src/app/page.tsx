@@ -52,7 +52,7 @@ export default async function Home() {
                 IELTS, nộp bài và được chữa ngay trên web.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <Link href="/hoc-vien" className="btn px-6 py-3 text-base">Vào cổng học viên</Link>
+                <Link href="/hoc-vien" className="btn px-6 py-3 text-base">Đăng ký học viên</Link>
                 <Link href="/giao-vien" className="btn-ghost px-6 py-3 text-base">Dạy cùng An English</Link>
               </div>
               <dl className="mt-10 grid max-w-lg grid-cols-3 gap-6 border-t border-line pt-6">

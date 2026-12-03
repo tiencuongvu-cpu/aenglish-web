@@ -20,8 +20,9 @@ export default function SiteFooter() {
         </div>
         <div className="space-y-2 text-sm">
           <p className="font-semibold">Tài khoản</p>
-          <Link href="/hoc-vien" className="block text-mute hover:text-ink">Cổng học viên</Link>
-          <Link href="/giao-vien" className="block text-mute hover:text-ink">Cổng giáo viên</Link>
+          <Link href="/dang-nhap" className="block text-mute hover:text-ink">Đăng nhập</Link>
+          <Link href="/hoc-vien" className="block text-mute hover:text-ink">Đăng ký học viên</Link>
+          <Link href="/giao-vien" className="block text-mute hover:text-ink">Đăng ký giáo viên</Link>
         </div>
       </div>
       <div className="container-x border-t border-line py-5 text-xs text-mute">

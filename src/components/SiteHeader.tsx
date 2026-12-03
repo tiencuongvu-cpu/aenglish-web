@@ -13,8 +13,8 @@ export default function SiteHeader() {
           <Link href="/tin-tuc" className="hover:text-ink">Bài viết</Link>
         </nav>
         <div className="flex items-center gap-2">
-          <Link href="/giao-vien" className="btn-ghost hidden sm:inline-flex">Giáo viên</Link>
-          <Link href="/hoc-vien" className="btn">Học viên</Link>
+          <Link href="/hoc-vien" className="hidden text-sm font-semibold text-brand-600 hover:text-brand-700 sm:inline">Đăng ký học</Link>
+          <Link href="/dang-nhap" className="btn">Đăng nhập</Link>
         </div>
       </div>
     </header>

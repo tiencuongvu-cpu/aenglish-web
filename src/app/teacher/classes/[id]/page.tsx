@@ -26,7 +26,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const { data: cls } = await supabase.from("classes").select("*").eq("id", id).single();
   if (!cls) notFound();
 
-  const [{ data: members }, { data: materials }, { data: assignments }] = await Promise.all([
+  const [{ data: members }, { data: materials }, { data: assignments }, { data: subs }] = await Promise.all([
     supabase
       .from("class_members")
       .select("student_id, profiles(id, full_name, username)")
@@ -37,12 +37,33 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
       .select("id, title, skill, due_at, submissions(count)")
       .eq("class_id", id)
       .order("created_at", { ascending: false }),
+    supabase
+      .from("submissions")
+      .select("student_id, score, assignments!inner(class_id, max_score)")
+      .eq("assignments.class_id", id),
   ]);
 
   const students = (members ?? [])
     .map((m) => m.profiles as unknown as { id: string; full_name: string; username: string } | null)
     .filter((p): p is { id: string; full_name: string; username: string } => !!p)
     .sort((a, b) => a.full_name.localeCompare(b.full_name, "vi"));
+
+  // Class ranking: submissions handed in and average % on graded work
+  const totalAssignments = assignments?.length ?? 0;
+  const ranking = students
+    .map((st) => {
+      const mine = (subs ?? []).filter((x) => x.student_id === st.id);
+      const graded = mine.filter((x) => x.score != null);
+      const pct = graded.length
+        ? Math.round(
+            (graded.reduce((t, x) => t + Number(x.score) / Number((x.assignments as unknown as { max_score: number }).max_score), 0) /
+              graded.length) *
+              100,
+          )
+        : null;
+      return { ...st, done: mine.length, pct };
+    })
+    .sort((a, b) => (b.pct ?? -1) - (a.pct ?? -1) || b.done - a.done);
 
   return (
     <>
@@ -70,6 +91,29 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             Học viên tự đăng ký ở cổng Học viên, rồi nhập mã này để vào lớp. Bạn cũng có thể tạo tài khoản cho học viên ở phần Học viên bên dưới.
           </p>
         </section>
+
+        {/* Ranking */}
+        {ranking.length > 0 && (
+          <section className="card space-y-4">
+            <div>
+              <h2 className="h2">Bảng xếp hạng lớp</h2>
+              <p className="text-sm text-mute">Theo điểm trung bình các bài đã chấm. Số bài đã nộp cho thấy mức chăm chỉ.</p>
+            </div>
+            <ol className="space-y-2">
+              {ranking.map((st, i) => (
+                <li key={st.id} className="grid grid-cols-[2rem_minmax(0,1fr)_5rem_3rem] items-center gap-3 text-sm sm:grid-cols-[2rem_12rem_minmax(0,1fr)_5rem_3rem]">
+                  <span className={`flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold ${i < 3 && st.pct != null ? "bg-coral-500 text-white" : "bg-paper text-mute"}`}>{i + 1}</span>
+                  <span className="truncate font-medium">{st.full_name}</span>
+                  <div className="hidden h-2.5 rounded-full bg-paper sm:block">
+                    <div className="h-2.5 rounded-full bg-brand-500" style={{ width: `${st.pct ?? 0}%` }} />
+                  </div>
+                  <span className="text-mute">{st.done}/{totalAssignments} bài</span>
+                  <span className="text-right font-semibold">{st.pct == null ? "–" : `${st.pct}%`}</span>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
 
         {/* Assignments */}
         <section className="card space-y-4">

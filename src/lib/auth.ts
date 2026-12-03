@@ -44,7 +44,7 @@ export async function getSessionProfile() {
  */
 export async function requireRole(role: Role) {
   const ctx = await getSessionProfile();
-  if (!ctx.user || !ctx.profile) redirect(role === "student" ? "/hoc-vien" : "/giao-vien");
+  if (!ctx.user || !ctx.profile) redirect("/dang-nhap");
   const p = ctx.profile;
   const allowed =
     role === "student"

@@ -15,7 +15,8 @@ Public site + classroom platform for anenglish.vn. Roles: admin (Vu; approves te
 - `supabase/schema.sql` – whole schema + RLS + storage policies; idempotent, safe to rerun. Schema changes: add a new file `supabase/migrations/NNN-description.sql` and tell Vu to run it in the SQL Editor.
 - `src/lib/supabase/server.ts` – `createClient()` (acts as the user, RLS applies) and `createAdminClient()` (service role, server-only, only for creating/resetting/deleting accounts after a teacher check).
 - `src/lib/auth.ts` – `requireRole()` for pages ("teacher" also admits an active admin), `homeFor()` decides where each role lands, `loginToEmail()`.
-- Public pages: `/` (home), `/tin-tuc` (posts), portals `/hoc-vien` and `/giao-vien` (`AuthPanel`, actions in `src/app/auth/actions.ts`).
+- Public pages: `/` (home), `/tin-tuc` (posts), one shared sign-in `/dang-nhap` (redirects by role via `homeFor`), sign-up portals `/hoc-vien` and `/giao-vien` (`AuthPanel`, actions in `src/app/auth/actions.ts`).
+- `supabase/demo-data.sql` seeds demo accounts (metadata `demo: true`, password Demo@2026); `demo-data-remove.sql` deletes them. Remove before real classes start.
 - `posts` table: kinds news/blog/shoutout. Teachers write drafts (`src/app/teacher/post-actions.ts`), only the admin publishes (`src/app/quan-tri/actions.ts`).
 - `src/app/teacher/actions.ts` – all teacher server actions; every one starts with `teacherCtx()`/`teacherClient()` (active teacher or admin), and student account actions check class ownership.
 - Uploads go browser → Supabase Storage directly (`MaterialUpload`, `SubmissionForm`), never through server actions.

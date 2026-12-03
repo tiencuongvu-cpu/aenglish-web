@@ -2,7 +2,7 @@
 
 Web học tiếng Anh cho **anenglish.vn**, gồm hai phần:
 
-- **Trang công khai** (ai cũng xem được): trang chủ giới thiệu, bài học English from the News, blog, mục Vinh danh (shout-out) học viên, lộ trình CEFR A2–C1, và hai cổng **Học viên** (`/hoc-vien`) và **Giáo viên** (`/giao-vien`).
+- **Trang công khai** (ai cũng xem được): trang chủ giới thiệu, bài học English from the News, blog, mục Vinh danh (shout-out) học viên, lộ trình CEFR A2–C1, một nút **Đăng nhập** chung (`/dang-nhap`, tự đưa mỗi người đến đúng trang theo vai trò) và hai trang đăng ký **Học viên** (`/hoc-vien`) và **Giáo viên** (`/giao-vien`).
 - **Khu vực đăng nhập**, chia theo 3 vai trò.
 
 ## Mô hình quản lý
@@ -48,6 +48,19 @@ Bảo mật dùng Supabase Row Level Security và đã kiểm tra bằng bộ te
 5. Bấm **Deploy**. Hostinger cho một tên miền tạm để chạy thử. Khi đã mua **anenglish.vn**, gắn tên miền vào website này (nên dùng `app.anenglish.vn` cho web học).
 
 Mỗi lần có code mới trên GitHub, Hostinger tự build và cập nhật.
+
+### Bước 2.5 – Dữ liệu mẫu để xem thử (không bắt buộc)
+
+Chạy file `supabase/demo-data.sql` trong SQL Editor. Web sẽ có 3 lớp, 12 học viên, 4 giáo viên (2 người đang chờ duyệt), bài giảng, bài tập, điểm và bài vinh danh. Mọi tài khoản mẫu dùng mật khẩu `Demo@2026`, đăng nhập ở nút **Đăng nhập** trên trang chủ:
+
+| Tài khoản | Vai trò | Vào trang |
+|---|---|---|
+| `an@demo.anenglish.vn` | Quản trị (cô An) | Quản trị |
+| `ha@demo.anenglish.vn` | Giáo viên đã duyệt | Lớp của tôi |
+| `huy@demo.anenglish.vn` | Giáo viên chờ duyệt | Trang chờ duyệt |
+| `minhanh`, `quocbao`, `phuongvy`... | Học viên | Trang của học viên |
+
+**Trước khi mở lớp thật**, chạy `supabase/demo-data-remove.sql` để xóa toàn bộ dữ liệu mẫu (vì mật khẩu mẫu ai cũng biết).
 
 ### Bước 3 – Thử nghiệm
 

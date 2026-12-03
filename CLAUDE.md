@@ -4,18 +4,20 @@
 The owner is Vu (An Vũ), an English-teacher-education student, not a programmer. Explain every change in short, simple Vietnamese. Ask before anything irreversible: deleting data, changing the live site's environment, running SQL that drops or rewrites tables, or anything that costs money.
 
 ## Product
-Classroom platform for anenglish.vn. Roles: teacher (Vu) and student. UI text is Vietnamese; lesson content is English. Materials are self-written to CEFR; never add Cambridge copyrighted material, logos, or claims of being an official Cambridge centre.
+Public site + classroom platform for anenglish.vn. Roles: admin (Vu; approves teachers, publishes posts), teacher (self-registers, status pending until the admin approves; owns their classes), student (self-registers and joins a class by 6-char join code, or is created by a teacher with a username). UI text is Vietnamese; lesson content is English. Materials are self-written to CEFR; never add Cambridge copyrighted material, logos, or claims of being an official Cambridge centre.
 
 ## Stack
-- Next.js 15 App Router, TypeScript, Tailwind v4 (shared classes in `src/app/globals.css`: card, btn, btn-ghost, btn-danger, input, label, h1, h2, badge).
+- Next.js 15 App Router, TypeScript, Tailwind v4 (design tokens brand/coral/ink/mute/line/paper and shared classes in `src/app/globals.css`: container-x, card, btn, btn-accent, btn-ghost, btn-danger, input, label, h1, h2, badge, eyebrow, prose-article; font Be Vietnam Pro).
 - Supabase: Auth (students log in with a username mapped to `<username>@STUDENT_EMAIL_DOMAIN`), Postgres with Row Level Security, private Storage buckets `materials` (`<class_id>/...`) and `submissions` (`<student_id>/...`).
 - Hosting: Hostinger Web App, auto-deploys from the GitHub main branch.
 
 ## Code map
 - `supabase/schema.sql` – whole schema + RLS + storage policies; idempotent, safe to rerun. Schema changes: add a new file `supabase/migrations/NNN-description.sql` and tell Vu to run it in the SQL Editor.
 - `src/lib/supabase/server.ts` – `createClient()` (acts as the user, RLS applies) and `createAdminClient()` (service role, server-only, only for creating/resetting/deleting accounts after a teacher check).
-- `src/lib/auth.ts` – `requireRole()` for pages; `loginToEmail()`.
-- `src/app/teacher/actions.ts` – all teacher server actions; every one starts with `teacherClient()`.
+- `src/lib/auth.ts` – `requireRole()` for pages ("teacher" also admits an active admin), `homeFor()` decides where each role lands, `loginToEmail()`.
+- Public pages: `/` (home), `/tin-tuc` (posts), portals `/hoc-vien` and `/giao-vien` (`AuthPanel`, actions in `src/app/auth/actions.ts`).
+- `posts` table: kinds news/blog/shoutout. Teachers write drafts (`src/app/teacher/post-actions.ts`), only the admin publishes (`src/app/quan-tri/actions.ts`).
+- `src/app/teacher/actions.ts` – all teacher server actions; every one starts with `teacherCtx()`/`teacherClient()` (active teacher or admin), and student account actions check class ownership.
 - Uploads go browser → Supabase Storage directly (`MaterialUpload`, `SubmissionForm`), never through server actions.
 
 ## Rules

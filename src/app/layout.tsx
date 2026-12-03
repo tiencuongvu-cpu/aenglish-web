@@ -1,15 +1,24 @@
 import type { Metadata } from "next";
+import { Be_Vietnam_Pro } from "next/font/google";
 import "./globals.css";
 
+const font = Be_Vietnam_Pro({
+  subsets: ["latin", "vietnamese"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-be-vietnam",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
-  title: "An English",
-  description: "Học tiếng Anh theo chuẩn CEFR, cập nhật từ tin tức mỗi tuần.",
+  title: { default: "An English – Học tiếng Anh từ tin tức mỗi tuần", template: "%s · An English" },
+  description:
+    "Lớp tiếng Anh theo chuẩn CEFR, bài học cập nhật từ tin tức mỗi tuần, luyện IELTS Speaking và Writing cùng giáo viên và AI.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="vi">
-      <body className="min-h-screen bg-slate-50 text-slate-900 antialiased">{children}</body>
+    <html lang="vi" className={font.variable}>
+      <body className="min-h-screen">{children}</body>
     </html>
   );
 }

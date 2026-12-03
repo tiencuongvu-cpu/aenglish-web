@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import Header from "@/components/Header";
+import AppHeader from "@/components/AppHeader";
 import ConfirmButton from "@/components/ConfirmButton";
 import { requireRole } from "@/lib/auth";
 import { fmtDate, SKILL_LABEL } from "@/lib/format";
@@ -42,16 +42,16 @@ export default async function AssignmentGrading({ params }: { params: Promise<{ 
 
   return (
     <>
-      <Header name={profile.full_name} role="teacher" />
-      <main className="mx-auto max-w-5xl space-y-6 px-4 py-8">
+      <AppHeader name={profile.full_name} role={profile.role} />
+      <main className="container-x space-y-6 py-10">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
-            <Link href={`/teacher/classes/${cls.id}`} className="text-sm text-blue-700">← {cls.name}</Link>
+            <Link href={`/teacher/classes/${cls.id}`} className="text-sm text-brand-600 hover:text-brand-700">← {cls.name}</Link>
             <h1 className="h1">{a.title}</h1>
-            <p className="text-sm text-slate-500">
+            <p className="text-sm text-mute">
               {SKILL_LABEL[a.skill]} · Hạn {fmtDate(a.due_at)} · Điểm tối đa {a.max_score}
             </p>
-            {a.instructions && <p className="mt-2 whitespace-pre-wrap text-slate-700">{a.instructions}</p>}
+            {a.instructions && <p className="mt-2 whitespace-pre-wrap text-ink">{a.instructions}</p>}
           </div>
           <form action={deleteAssignment.bind(null, cls.id, id)}>
             <ConfirmButton message="Xóa bài tập này và mọi bài nộp?">Xóa bài tập</ConfirmButton>
@@ -71,16 +71,16 @@ export default async function AssignmentGrading({ params }: { params: Promise<{ 
             <section key={s.id} className="card space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="h2">{who?.full_name || who?.username}</h2>
-                <span className="text-sm text-slate-500">
+                <span className="text-sm text-mute">
                   Nộp {fmtDate(s.submitted_at)} {late && <span className="badge bg-amber-100 text-amber-800">Trễ hạn</span>}
                   {s.graded_at && <span className="badge ml-1 bg-green-100 text-green-800">Đã chấm</span>}
                 </span>
               </div>
               {s.text_answer && (
-                <div className="whitespace-pre-wrap rounded-lg bg-slate-50 p-3 text-slate-800">{s.text_answer}</div>
+                <div className="whitespace-pre-wrap rounded-lg bg-paper p-3 text-ink">{s.text_answer}</div>
               )}
               {s.file_path && signed.get(s.file_path) && (
-                <a href={signed.get(s.file_path)} target="_blank" rel="noreferrer" className="text-blue-700">
+                <a href={signed.get(s.file_path)} target="_blank" rel="noreferrer" className="text-brand-600 hover:text-brand-700">
                   Mở file đã nộp
                 </a>
               )}
@@ -103,7 +103,7 @@ export default async function AssignmentGrading({ params }: { params: Promise<{ 
             </section>
           );
         })}
-        {!subs?.length && <p className="text-slate-600">Chưa có bài nộp nào.</p>}
+        {!subs?.length && <p className="text-mute">Chưa có bài nộp nào.</p>}
       </main>
     </>
   );

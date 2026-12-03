@@ -1,28 +1,40 @@
--- An English – MVP 1 database
--- Run this whole file once in Supabase: Dashboard > SQL Editor > New query > paste > Run.
+-- An English – database (roles: admin, teacher, student)
+-- Run this whole file in Supabase: Dashboard > SQL Editor > New query > paste > Run.
+-- Safe to run again.
 
--- 1. Profiles (one row per login account)
+-- =====================================================================
+-- 1. Profiles: one row per account
+--    admin   = Vu: approves teachers, publishes posts, sees everything
+--    teacher = registers, waits for admin approval, then runs own classes
+--    student = registers (or is created by a teacher), joins classes by code
+-- =====================================================================
 create table if not exists public.profiles (
   id uuid primary key references auth.users (id) on delete cascade,
   full_name text not null default '',
   username text unique,
-  role text not null default 'student' check (role in ('teacher', 'student')),
+  role text not null default 'student' check (role in ('admin', 'teacher', 'student')),
+  status text not null default 'active' check (status in ('active', 'pending', 'rejected')),
+  bio text not null default '',
   created_at timestamptz not null default now()
 );
 
--- Create a profile automatically whenever an account is created.
+-- A new account is a student, or a PENDING teacher. Nobody can sign up as admin.
 create or replace function public.handle_new_user()
 returns trigger
 language plpgsql
 security definer set search_path = public
 as $$
+declare
+  wants_teacher boolean := coalesce(new.raw_user_meta_data ->> 'role', '') = 'teacher';
 begin
-  insert into public.profiles (id, full_name, username, role)
+  insert into public.profiles (id, full_name, username, role, status, bio)
   values (
     new.id,
     coalesce(new.raw_user_meta_data ->> 'full_name', ''),
-    new.raw_user_meta_data ->> 'username',
-    case when new.raw_user_meta_data ->> 'role' = 'teacher' then 'teacher' else 'student' end
+    nullif(new.raw_user_meta_data ->> 'username', ''),
+    case when wants_teacher then 'teacher' else 'student' end,
+    case when wants_teacher then 'pending' else 'active' end,
+    coalesce(new.raw_user_meta_data ->> 'bio', '')
   );
   return new;
 end;
@@ -33,21 +45,40 @@ create trigger on_auth_user_created
   after insert on auth.users
   for each row execute function public.handle_new_user();
 
-create or replace function public.is_teacher()
-returns boolean
-language sql
-stable
-security definer set search_path = public
-as $$
-  select exists (select 1 from public.profiles where id = auth.uid() and role = 'teacher');
+-- Helper checks (security definer so policies can use them without recursion)
+create or replace function public.is_admin()
+returns boolean language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.profiles where id = auth.uid() and role = 'admin');
 $$;
 
--- 2. Classes and membership
+create or replace function public.is_teacher()
+returns boolean language sql stable security definer set search_path = public as $$
+  select exists (
+    select 1 from public.profiles
+    where id = auth.uid() and role in ('teacher', 'admin') and status = 'active'
+  );
+$$;
+
+create or replace function public.my_role()
+returns text language sql stable security definer set search_path = public as $$
+  select role from public.profiles where id = auth.uid();
+$$;
+
+create or replace function public.my_status()
+returns text language sql stable security definer set search_path = public as $$
+  select status from public.profiles where id = auth.uid();
+$$;
+
+-- =====================================================================
+-- 2. Classes (each owned by one teacher) and membership
+-- =====================================================================
 create table if not exists public.classes (
   id uuid primary key default gen_random_uuid(),
+  teacher_id uuid not null references public.profiles (id) on delete cascade,
   name text not null,
   level text not null default 'B1',
   description text not null default '',
+  join_code text not null unique default upper(substr(md5(gen_random_uuid()::text), 1, 6)),
   created_at timestamptz not null default now()
 );
 
@@ -58,16 +89,48 @@ create table if not exists public.class_members (
   primary key (class_id, student_id)
 );
 
+create or replace function public.owns_class(cid uuid)
+returns boolean language sql stable security definer set search_path = public as $$
+  select public.is_admin() or (
+    public.is_teacher() and exists (select 1 from public.classes where id = cid and teacher_id = auth.uid())
+  );
+$$;
+
 create or replace function public.is_member(cid uuid)
-returns boolean
-language sql
-stable
-security definer set search_path = public
-as $$
+returns boolean language sql stable security definer set search_path = public as $$
   select exists (select 1 from public.class_members where class_id = cid and student_id = auth.uid());
 $$;
 
--- 3. Materials (PDF in storage, or a YouTube / web link)
+create or replace function public.teaches_student(sid uuid)
+returns boolean language sql stable security definer set search_path = public as $$
+  select public.is_admin() or exists (
+    select 1 from public.class_members m join public.classes c on c.id = m.class_id
+    where m.student_id = sid and c.teacher_id = auth.uid() and public.is_teacher()
+  );
+$$;
+
+-- A signed-in student joins a class with the 6-character code the teacher gives out.
+create or replace function public.join_class(code text)
+returns uuid
+language plpgsql
+security definer set search_path = public
+as $$
+declare
+  cid uuid;
+begin
+  if auth.uid() is null then raise exception 'not signed in'; end if;
+  if public.my_role() <> 'student' then raise exception 'only students can join classes'; end if;
+  select id into cid from public.classes where join_code = upper(trim(code));
+  if cid is null then raise exception 'class code not found'; end if;
+  insert into public.class_members (class_id, student_id) values (cid, auth.uid())
+  on conflict do nothing;
+  return cid;
+end;
+$$;
+
+-- =====================================================================
+-- 3. Materials, assignments, submissions
+-- =====================================================================
 create table if not exists public.materials (
   id uuid primary key default gen_random_uuid(),
   class_id uuid not null references public.classes (id) on delete cascade,
@@ -78,7 +141,6 @@ create table if not exists public.materials (
   created_at timestamptz not null default now()
 );
 
--- 4. Assignments and submissions
 create table if not exists public.assignments (
   id uuid primary key default gen_random_uuid(),
   class_id uuid not null references public.classes (id) on delete cascade,
@@ -104,95 +166,173 @@ create table if not exists public.submissions (
   unique (assignment_id, student_id)
 );
 
--- 5. Row Level Security: students only see their own class and their own work
+create or replace function public.teaches_assignment(aid uuid)
+returns boolean language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.assignments a where a.id = aid and public.owns_class(a.class_id));
+$$;
+
+-- =====================================================================
+-- 4. Public posts on the home page: news lessons, blog posts, shout-outs
+--    Teachers write drafts; only the admin publishes.
+-- =====================================================================
+create table if not exists public.posts (
+  id uuid primary key default gen_random_uuid(),
+  kind text not null check (kind in ('news', 'blog', 'shoutout')),
+  title text not null,
+  slug text not null unique,
+  excerpt text not null default '',
+  body text not null default '',
+  level text,
+  author_id uuid references public.profiles (id) on delete set null,
+  published boolean not null default false,
+  published_at timestamptz,
+  created_at timestamptz not null default now()
+);
+
+-- =====================================================================
+-- 5. Row Level Security
+-- =====================================================================
 alter table public.profiles enable row level security;
 alter table public.classes enable row level security;
 alter table public.class_members enable row level security;
 alter table public.materials enable row level security;
 alter table public.assignments enable row level security;
 alter table public.submissions enable row level security;
+alter table public.posts enable row level security;
 
-drop policy if exists "profiles: self or teacher" on public.profiles;
-create policy "profiles: self or teacher" on public.profiles
-  for select using (id = auth.uid() or public.is_teacher());
-drop policy if exists "profiles: teacher writes" on public.profiles;
-create policy "profiles: teacher writes" on public.profiles
-  for all using (public.is_teacher()) with check (public.is_teacher());
+-- profiles
+drop policy if exists "profiles read" on public.profiles;
+create policy "profiles read" on public.profiles for select
+  using (id = auth.uid() or public.is_admin() or public.teaches_student(id));
+drop policy if exists "profiles admin all" on public.profiles;
+create policy "profiles admin all" on public.profiles for all
+  using (public.is_admin()) with check (public.is_admin());
+drop policy if exists "profiles self edit" on public.profiles;
+create policy "profiles self edit" on public.profiles for update
+  using (id = auth.uid())
+  with check (id = auth.uid() and role = public.my_role() and status = public.my_status());
+drop policy if exists "profiles teacher edits own students" on public.profiles;
+create policy "profiles teacher edits own students" on public.profiles for update
+  using (public.teaches_student(id) and role = 'student')
+  with check (role = 'student' and status = 'active');
 
-drop policy if exists "classes: teacher all" on public.classes;
-create policy "classes: teacher all" on public.classes
-  for all using (public.is_teacher()) with check (public.is_teacher());
-drop policy if exists "classes: member reads" on public.classes;
-create policy "classes: member reads" on public.classes
-  for select using (public.is_member(id));
+-- classes
+drop policy if exists "classes owner all" on public.classes;
+create policy "classes owner all" on public.classes for all
+  using (public.is_admin() or (public.is_teacher() and teacher_id = auth.uid()))
+  with check (public.is_admin() or (public.is_teacher() and teacher_id = auth.uid()));
+drop policy if exists "classes member reads" on public.classes;
+create policy "classes member reads" on public.classes for select
+  using (public.is_member(id));
 
-drop policy if exists "members: teacher all" on public.class_members;
-create policy "members: teacher all" on public.class_members
-  for all using (public.is_teacher()) with check (public.is_teacher());
-drop policy if exists "members: own rows" on public.class_members;
-create policy "members: own rows" on public.class_members
-  for select using (student_id = auth.uid());
+-- class_members
+drop policy if exists "members owner all" on public.class_members;
+create policy "members owner all" on public.class_members for all
+  using (public.owns_class(class_id)) with check (public.owns_class(class_id));
+drop policy if exists "members own rows" on public.class_members;
+create policy "members own rows" on public.class_members for select
+  using (student_id = auth.uid());
 
-drop policy if exists "materials: teacher all" on public.materials;
-create policy "materials: teacher all" on public.materials
-  for all using (public.is_teacher()) with check (public.is_teacher());
-drop policy if exists "materials: member reads" on public.materials;
-create policy "materials: member reads" on public.materials
-  for select using (public.is_member(class_id));
+-- materials
+drop policy if exists "materials owner all" on public.materials;
+create policy "materials owner all" on public.materials for all
+  using (public.owns_class(class_id)) with check (public.owns_class(class_id));
+drop policy if exists "materials member reads" on public.materials;
+create policy "materials member reads" on public.materials for select
+  using (public.is_member(class_id));
 
-drop policy if exists "assignments: teacher all" on public.assignments;
-create policy "assignments: teacher all" on public.assignments
-  for all using (public.is_teacher()) with check (public.is_teacher());
-drop policy if exists "assignments: member reads" on public.assignments;
-create policy "assignments: member reads" on public.assignments
-  for select using (public.is_member(class_id));
+-- assignments
+drop policy if exists "assignments owner all" on public.assignments;
+create policy "assignments owner all" on public.assignments for all
+  using (public.owns_class(class_id)) with check (public.owns_class(class_id));
+drop policy if exists "assignments member reads" on public.assignments;
+create policy "assignments member reads" on public.assignments for select
+  using (public.is_member(class_id));
 
-drop policy if exists "submissions: teacher all" on public.submissions;
-create policy "submissions: teacher all" on public.submissions
-  for all using (public.is_teacher()) with check (public.is_teacher());
-drop policy if exists "submissions: student reads own" on public.submissions;
-create policy "submissions: student reads own" on public.submissions
-  for select using (student_id = auth.uid());
-drop policy if exists "submissions: student inserts own" on public.submissions;
-create policy "submissions: student inserts own" on public.submissions
-  for insert with check (
-    student_id = auth.uid()
-    and exists (
-      select 1 from public.assignments a
-      where a.id = assignment_id and public.is_member(a.class_id)
-    )
+-- submissions
+drop policy if exists "submissions teacher all" on public.submissions;
+create policy "submissions teacher all" on public.submissions for all
+  using (public.teaches_assignment(assignment_id)) with check (public.teaches_assignment(assignment_id));
+drop policy if exists "submissions student reads own" on public.submissions;
+create policy "submissions student reads own" on public.submissions for select
+  using (student_id = auth.uid());
+drop policy if exists "submissions student inserts own" on public.submissions;
+create policy "submissions student inserts own" on public.submissions for insert
+  with check (
+    student_id = auth.uid() and score is null and feedback is null and graded_at is null
+    and exists (select 1 from public.assignments a where a.id = assignment_id and public.is_member(a.class_id))
   );
-drop policy if exists "submissions: student edits until graded" on public.submissions;
-create policy "submissions: student edits until graded" on public.submissions
-  for update using (student_id = auth.uid() and graded_at is null)
+drop policy if exists "submissions student edits until graded" on public.submissions;
+create policy "submissions student edits until graded" on public.submissions for update
+  using (student_id = auth.uid() and graded_at is null)
   with check (student_id = auth.uid() and score is null and feedback is null and graded_at is null);
 
+-- posts
+drop policy if exists "posts public read" on public.posts;
+create policy "posts public read" on public.posts for select
+  using (published or author_id = auth.uid() or public.is_admin());
+drop policy if exists "posts admin all" on public.posts;
+create policy "posts admin all" on public.posts for all
+  using (public.is_admin()) with check (public.is_admin());
+drop policy if exists "posts teacher drafts" on public.posts;
+create policy "posts teacher drafts" on public.posts for insert
+  with check (public.is_teacher() and author_id = auth.uid() and published = false);
+drop policy if exists "posts teacher edits own drafts" on public.posts;
+create policy "posts teacher edits own drafts" on public.posts for update
+  using (public.is_teacher() and author_id = auth.uid() and published = false)
+  with check (author_id = auth.uid() and published = false);
+drop policy if exists "posts teacher deletes own drafts" on public.posts;
+create policy "posts teacher deletes own drafts" on public.posts for delete
+  using (public.is_teacher() and author_id = auth.uid() and published = false);
+
+-- =====================================================================
 -- 6. File storage (private buckets)
+-- =====================================================================
 insert into storage.buckets (id, name, public)
 values ('materials', 'materials', false), ('submissions', 'submissions', false)
 on conflict (id) do nothing;
 
--- materials/<class_id>/<file>: teacher uploads, class members read
-drop policy if exists "materials files: teacher all" on storage.objects;
-create policy "materials files: teacher all" on storage.objects
-  for all using (bucket_id = 'materials' and public.is_teacher())
-  with check (bucket_id = 'materials' and public.is_teacher());
-drop policy if exists "materials files: member reads" on storage.objects;
-create policy "materials files: member reads" on storage.objects
-  for select using (
-    bucket_id = 'materials' and public.is_member(((storage.foldername(name))[1])::uuid)
-  );
+-- materials/<class_id>/<file>
+drop policy if exists "materials files owner all" on storage.objects;
+create policy "materials files owner all" on storage.objects for all
+  using (bucket_id = 'materials' and public.owns_class(((storage.foldername(name))[1])::uuid))
+  with check (bucket_id = 'materials' and public.owns_class(((storage.foldername(name))[1])::uuid));
+drop policy if exists "materials files member reads" on storage.objects;
+create policy "materials files member reads" on storage.objects for select
+  using (bucket_id = 'materials' and public.is_member(((storage.foldername(name))[1])::uuid));
 
--- submissions/<student_id>/<file>: student uploads own, teacher reads all
-drop policy if exists "submission files: teacher all" on storage.objects;
-create policy "submission files: teacher all" on storage.objects
-  for all using (bucket_id = 'submissions' and public.is_teacher())
-  with check (bucket_id = 'submissions' and public.is_teacher());
-drop policy if exists "submission files: student own" on storage.objects;
-create policy "submission files: student own" on storage.objects
-  for all using (
-    bucket_id = 'submissions' and (storage.foldername(name))[1] = auth.uid()::text
-  )
-  with check (
-    bucket_id = 'submissions' and (storage.foldername(name))[1] = auth.uid()::text
-  );
+-- submissions/<student_id>/<assignment_id>/<file>
+drop policy if exists "submission files teacher reads" on storage.objects;
+create policy "submission files teacher reads" on storage.objects for select
+  using (bucket_id = 'submissions' and public.teaches_assignment(((storage.foldername(name))[2])::uuid));
+drop policy if exists "submission files student own" on storage.objects;
+create policy "submission files student own" on storage.objects for all
+  using (bucket_id = 'submissions' and (storage.foldername(name))[1] = auth.uid()::text)
+  with check (bucket_id = 'submissions' and (storage.foldername(name))[1] = auth.uid()::text);
+
+-- =====================================================================
+-- 7. Starter content: the first news lesson (published) and a blog draft
+-- =====================================================================
+insert into public.posts (kind, title, slug, excerpt, body, level, published, published_at)
+values (
+  'news',
+  'Teaching the Teachers: AI Lessons Come to Colombian Classrooms',
+  'teaching-the-teachers-ai-colombia',
+  '1,600 teachers in Colombia will learn to teach AI. Why start with teachers, not students?',
+  E'Artificial intelligence is changing the way we work, shop and study. But who teaches children how it actually works? In Colombia, the answer will soon be their own teachers.\n\nIn late November, Google.org, the charity arm of Google, announced more than one million US dollars for four projects in Colombia. The biggest of these will train 1,600 school teachers in two northern regions, Atlántico and Bolívar. After the training, the teachers are expected to bring lessons about AI to around 40,000 students.\n\nThe training uses a free programme called Experience AI, which was created by the Raspberry Pi Foundation and Google DeepMind. It gives teachers ready-made lesson plans, slides, worksheets and videos. In Colombia, students aged 11 to 14 will use the Spanish-language version. A local charity, Fundación Pies Descalzos, will organise the project in schools.\n\nWhy train teachers instead of students directly? One teacher can reach dozens of students every year, and keep doing so for many years. Teachers also know their students, their language and their community, so they can explain new ideas in a way that makes sense locally.\n\nThe money will also support other groups. Around 15,000 small businesses will learn how to use AI tools, and 300 young people in the countryside will receive digital skills training.\n\nTraining alone, however, may not be enough to guarantee good teaching. Teachers will also need time, equipment and continued support. Still, the project shows a growing belief that understanding AI should be part of every child''s education, not only something for engineers.\n\nSource of facts: EdTech Innovation Hub, 2 December 2026. Text written by An English.',
+  'B1–B2',
+  true,
+  '2026-12-03T12:00:00+07:00'
+)
+on conflict (slug) do nothing;
+
+insert into public.posts (kind, title, slug, excerpt, body, published)
+values (
+  'blog',
+  'Road to Band 9 – Tuần 1: vì sao 7.5 chưa đủ',
+  'road-to-band-9-tuan-1',
+  'Bản nháp: Vu viết về điểm xuất phát và kế hoạch luyện Speaking, Writing với AI.',
+  'Bản nháp – Vu viết nội dung ở đây trước khi đăng.',
+  false
+)
+on conflict (slug) do nothing;

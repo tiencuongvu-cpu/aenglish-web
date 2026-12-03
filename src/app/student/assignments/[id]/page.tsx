@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import Header from "@/components/Header";
+import AppHeader from "@/components/AppHeader";
 import SubmissionForm from "@/components/SubmissionForm";
 import { requireRole } from "@/lib/auth";
 import { fmtDate, SKILL_LABEL } from "@/lib/format";
@@ -20,12 +20,12 @@ export default async function StudentAssignment({ params }: { params: Promise<{ 
 
   return (
     <>
-      <Header name={profile.full_name} role="student" />
-      <main className="mx-auto max-w-3xl space-y-6 px-4 py-8">
+      <AppHeader name={profile.full_name} role={profile.role} />
+      <main className="container-x max-w-3xl space-y-6 py-10">
         <div>
-          <Link href="/student" className="text-sm text-blue-700">← Trang của tôi</Link>
+          <Link href="/student" className="text-sm text-brand-600 hover:text-brand-700">← Trang của tôi</Link>
           <h1 className="h1">{a.title}</h1>
-          <p className="text-sm text-slate-500">
+          <p className="text-sm text-mute">
             {SKILL_LABEL[a.skill]} · Hạn {fmtDate(a.due_at)} · Điểm tối đa {a.max_score}
           </p>
         </div>
@@ -39,12 +39,12 @@ export default async function StudentAssignment({ params }: { params: Promise<{ 
                 {sub.score}/{a.max_score}
               </p>
             )}
-            {sub.feedback && <p className="whitespace-pre-wrap text-slate-800">{sub.feedback}</p>}
+            {sub.feedback && <p className="whitespace-pre-wrap text-ink">{sub.feedback}</p>}
           </section>
         )}
 
         {sub?.graded_at ? (
-          <p className="text-sm text-slate-500">Bài đã được chấm nên không sửa được nữa.</p>
+          <p className="text-sm text-mute">Bài đã được chấm nên không sửa được nữa.</p>
         ) : (
           <SubmissionForm
             assignmentId={id}

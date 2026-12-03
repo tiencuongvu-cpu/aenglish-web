@@ -1,39 +1,71 @@
 @import "tailwindcss";
 
-:root {
-  --brand: #1d4ed8;
+/* An English design tokens
+   Brand: confident cobalt + warm coral accent on clean white, ink-dark text. */
+@theme {
+  --font-sans: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
+  --color-brand-50: #eef2ff;
+  --color-brand-100: #dfe6ff;
+  --color-brand-200: #c2cdff;
+  --color-brand-500: #4a5cf0;
+  --color-brand-600: #3343d6;
+  --color-brand-700: #2733ad;
+  --color-brand-900: #141a5c;
+  --color-coral-100: #ffe7df;
+  --color-coral-500: #ff6a3d;
+  --color-coral-600: #ec5226;
+  --color-ink: #0f1430;
+  --color-mute: #5b6280;
+  --color-line: #e6e8f2;
+  --color-paper: #f7f8fc;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  @apply bg-white font-sans text-ink antialiased;
 }
 
 @layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
   .card {
-    @apply rounded-xl border border-slate-200 bg-white p-5 shadow-sm;
+    @apply rounded-2xl border border-line bg-white p-6 shadow-[0_1px_2px_rgba(15,20,48,0.04)];
   }
   .btn {
-    @apply inline-flex items-center justify-center rounded-lg bg-blue-700 px-4 py-2 text-sm font-medium text-white hover:bg-blue-800 disabled:opacity-50;
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:opacity-50;
+  }
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-coral-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-coral-600 disabled:opacity-50;
   }
   .btn-ghost {
-    @apply inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-700 hover:bg-slate-100;
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-line bg-white px-4 py-2 text-sm font-medium text-ink transition hover:border-brand-200 hover:bg-brand-50;
   }
   .btn-danger {
-    @apply inline-flex items-center justify-center rounded-lg border border-red-300 bg-white px-3 py-1.5 text-sm text-red-700 hover:bg-red-50;
+    @apply inline-flex items-center justify-center rounded-xl border border-red-200 bg-white px-4 py-2 text-sm font-medium text-red-700 transition hover:bg-red-50;
   }
   .input {
-    @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-600 focus:outline-none;
+    @apply w-full rounded-xl border border-line bg-white px-3.5 py-2.5 text-[15px] text-ink placeholder:text-slate-400 focus:border-brand-500 focus:ring-4 focus:ring-brand-100 focus:outline-none;
   }
   .label {
-    @apply mb-1 block text-sm font-medium text-slate-700;
+    @apply mb-1.5 block text-sm font-semibold text-ink;
   }
   .h1 {
-    @apply text-2xl font-bold;
+    @apply text-3xl font-bold tracking-tight sm:text-4xl;
   }
   .h2 {
-    @apply text-lg font-semibold;
+    @apply text-lg font-semibold tracking-tight;
   }
   .badge {
-    @apply inline-block rounded-full px-2 py-0.5 text-xs font-medium;
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold whitespace-nowrap;
+  }
+  .eyebrow {
+    @apply text-sm font-semibold text-coral-600;
+  }
+  .prose-article p {
+    @apply mb-5 text-[17px] leading-8 text-slate-700;
   }
 }

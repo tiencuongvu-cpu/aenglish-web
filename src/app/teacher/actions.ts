@@ -5,15 +5,33 @@ import { redirect } from "next/navigation";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { loginToEmail } from "@/lib/auth";
 
-async function teacherClient() {
+/** Every teacher action starts here: signed in, teacher or admin, approved. */
+async function teacherCtx() {
   const supabase = await createClient();
   const {
     data: { user },
   } = await supabase.auth.getUser();
   if (!user) throw new Error("Chưa đăng nhập.");
-  const { data: profile } = await supabase.from("profiles").select("role").eq("id", user.id).single();
-  if (profile?.role !== "teacher") throw new Error("Chỉ giáo viên mới làm được việc này.");
-  return supabase;
+  const { data: profile } = await supabase.from("profiles").select("role, status").eq("id", user.id).single();
+  if (!profile || !["teacher", "admin"].includes(profile.role) || profile.status !== "active") {
+    throw new Error("Chỉ giáo viên đã được duyệt mới làm được việc này.");
+  }
+  return { supabase, userId: user.id };
+}
+async function teacherClient() {
+  return (await teacherCtx()).supabase;
+}
+
+/** True only if this student is in a class the caller owns (RLS hides other classes). */
+async function ownsStudent(supabase: Awaited<ReturnType<typeof createClient>>, classId: string, studentId: string) {
+  const { data } = await supabase
+    .from("class_members")
+    .select("student_id, profiles(role)")
+    .eq("class_id", classId)
+    .eq("student_id", studentId)
+    .maybeSingle();
+  const role = (data?.profiles as unknown as { role: string } | null)?.role;
+  return !!data && role === "student";
 }
 
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
@@ -21,10 +39,11 @@ const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
 // ---------- Classes ----------
 
 export async function createClass(formData: FormData) {
-  const supabase = await teacherClient();
+  const { supabase, userId } = await teacherCtx();
   const name = str(formData, "name");
   if (!name) return;
   await supabase.from("classes").insert({
+    teacher_id: userId,
     name,
     level: str(formData, "level") || "B1",
     description: str(formData, "description"),
@@ -49,8 +68,11 @@ async function createOrFindStudent(s: NewStudent): Promise<{ id?: string; error?
   if (!/^[a-z0-9._-]{3,30}$/.test(username)) {
     return { error: `Tên đăng nhập "${s.username}" chỉ dùng chữ thường không dấu, số, dấu chấm, gạch (3–30 ký tự).` };
   }
-  const { data: existing } = await admin.from("profiles").select("id").eq("username", username).maybeSingle();
-  if (existing) return { id: existing.id };
+  const { data: existing } = await admin.from("profiles").select("id, role").eq("username", username).maybeSingle();
+  if (existing) {
+    if (existing.role !== "student") return { error: `"${username}" không phải tài khoản học viên.` };
+    return { id: existing.id };
+  }
   if (s.password.length < 6) return { error: `Mật khẩu của ${username} cần ít nhất 6 ký tự.` };
   const { data, error } = await admin.auth.admin.createUser({
     email: loginToEmail(username),
@@ -62,8 +84,14 @@ async function createOrFindStudent(s: NewStudent): Promise<{ id?: string; error?
   return { id: data.user.id };
 }
 
+async function assertOwnsClass(supabase: Awaited<ReturnType<typeof createClient>>, classId: string) {
+  const { data } = await supabase.from("classes").select("id").eq("id", classId).maybeSingle();
+  if (!data) throw new Error("Bạn không quản lý lớp này.");
+}
+
 export async function addStudent(classId: string, _prev: unknown, formData: FormData) {
   const supabase = await teacherClient();
+  await assertOwnsClass(supabase, classId);
   const res = await createOrFindStudent({
     full_name: str(formData, "full_name"),
     username: str(formData, "username"),
@@ -78,6 +106,7 @@ export async function addStudent(classId: string, _prev: unknown, formData: Form
 /** CSV lines: Họ tên,username,mật khẩu */
 export async function importStudents(classId: string, _prev: unknown, formData: FormData) {
   const supabase = await teacherClient();
+  await assertOwnsClass(supabase, classId);
   const lines = str(formData, "csv")
     .split(/\r?\n/)
     .map((l) => l.trim())
@@ -101,12 +130,14 @@ export async function importStudents(classId: string, _prev: unknown, formData: 
 
 export async function updateStudentName(classId: string, studentId: string, formData: FormData) {
   const supabase = await teacherClient();
+  if (!(await ownsStudent(supabase, classId, studentId))) return;
   await supabase.from("profiles").update({ full_name: str(formData, "full_name") }).eq("id", studentId);
   revalidatePath(`/teacher/classes/${classId}`);
 }
 
 export async function resetPassword(classId: string, studentId: string, formData: FormData) {
-  await teacherClient();
+  const supabase = await teacherClient();
+  if (!(await ownsStudent(supabase, classId, studentId))) return;
   const password = str(formData, "password");
   if (password.length < 6) return;
   const admin = createAdminClient();
@@ -122,7 +153,8 @@ export async function removeFromClass(classId: string, studentId: string) {
 
 /** Deletes the account and all its submissions. Cannot be undone. */
 export async function deleteStudent(classId: string, studentId: string) {
-  await teacherClient();
+  const supabase = await teacherClient();
+  if (!(await ownsStudent(supabase, classId, studentId))) return;
   const admin = createAdminClient();
   await admin.auth.admin.deleteUser(studentId);
   revalidatePath(`/teacher/classes/${classId}`);

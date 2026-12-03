@@ -90,12 +90,12 @@ export default function SubmissionForm({ assignmentId, userId, skill, existing }
   return (
     <section className="card space-y-4">
       <h2 className="h2">{existing ? "Sửa bài đã nộp" : "Nộp bài"}</h2>
-      {existing && <p className="text-sm text-slate-500">Bạn có thể nộp lại cho đến khi giáo viên chấm.</p>}
+      {existing && <p className="text-sm text-mute">Bạn có thể nộp lại cho đến khi giáo viên chấm.</p>}
 
       <div>
         <label className="label">Bài làm</label>
         <textarea className="input h-56" value={text} onChange={(e) => setText(e.target.value)} />
-        <p className="mt-1 text-xs text-slate-500">{words} từ</p>
+        <p className="mt-1 text-xs text-mute">{words} từ</p>
       </div>
 
       {skill === "speaking" && (
@@ -117,7 +117,7 @@ export default function SubmissionForm({ assignmentId, userId, skill, existing }
         <input className="input" type="file" onChange={(e) => setFile(e.target.files?.[0] ?? null)} />
       </div>
 
-      {msg && <p className="text-sm text-slate-700">{msg}</p>}
+      {msg && <p className="text-sm text-ink">{msg}</p>}
       <button className="btn" onClick={submit} disabled={busy || recording}>
         {busy ? "Đang nộp..." : "Nộp bài"}
       </button>

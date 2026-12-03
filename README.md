@@ -1,17 +1,19 @@
-# An English – nền tảng lớp học (MVP 1)
+# An English – trang chủ và nền tảng lớp học
 
-Web học tiếng Anh cho **anenglish.vn**: giáo viên tạo lớp, cấp tài khoản học viên, đăng tài liệu, giao bài và chấm bài; học viên xem tài liệu, nộp bài (viết, file, ghi âm) và xem điểm, nhận xét.
+Web học tiếng Anh cho **anenglish.vn**, gồm hai phần:
 
-Công nghệ: Next.js 15 + Tailwind, Supabase (đăng nhập, cơ sở dữ liệu, lưu file), chạy trên Hostinger (Web App, tự cập nhật từ GitHub).
+- **Trang công khai** (ai cũng xem được): trang chủ giới thiệu, bài học English from the News, blog, mục Vinh danh (shout-out) học viên, lộ trình CEFR A2–C1, và hai cổng **Học viên** (`/hoc-vien`) và **Giáo viên** (`/giao-vien`).
+- **Khu vực đăng nhập**, chia theo 3 vai trò.
 
-## Có gì trong MVP 1
+## Mô hình quản lý
 
-| Ai | Làm được gì |
-| --- | --- |
-| Giáo viên | Tạo/xóa lớp theo trình độ CEFR; thêm, sửa tên, đặt lại mật khẩu, xóa học viên; nhập nhiều học viên cùng lúc; tải PDF/file lên hoặc thêm link YouTube; giao bài có hạn nộp; xem ai chưa nộp; chấm điểm và nhận xét; nghe bài ghi âm |
-| Học viên | Đăng nhập bằng tên đăng nhập; xem bài tập và trạng thái (chưa làm, đã nộp, đã chấm); nộp bài viết, file hoặc ghi âm; sửa bài cho đến khi được chấm; xem điểm, nhận xét, điểm trung bình; xem video và tải tài liệu của lớp mình |
+| Vai trò | Ai | Vào bằng cách nào | Làm được gì |
+|---|---|---|---|
+| Quản trị | Vu | Đăng ký ở cổng Giáo viên, rồi bật quyền quản trị bằng 1 lệnh SQL (Bước 1.5) | Duyệt hoặc tạm khóa giáo viên, đăng hoặc gỡ mọi bài trên trang chủ, xem số liệu toàn trang. Vu cũng dạy lớp như một giáo viên. |
+| Giáo viên | Người dạy cùng An English | Tự đăng ký ở cổng Giáo viên kèm giới thiệu ngắn, **chờ quản trị duyệt** | Tạo lớp (mỗi lớp có mã 6 ký tự), thêm học viên, đăng tài liệu, giao bài, chấm bài, viết bài và lời vinh danh (quản trị duyệt rồi mới hiện trên trang chủ). Chỉ thấy lớp và học viên của mình. |
+| Học viên | Người học | Tự đăng ký ở cổng Học viên rồi nhập mã lớp, **hoặc** được giáo viên tạo tài khoản bằng tên đăng nhập | Xem tài liệu, nộp bài (viết, file, ghi âm), xem điểm, nhận xét, tiến độ và điểm mạnh/yếu theo kỹ năng. Chỉ thấy lớp của mình. |
 
-Bảo mật: học viên chỉ thấy lớp, tài liệu và bài của chính mình (Supabase Row Level Security, đã kiểm tra bằng bộ test). Học viên không tự đăng ký được; chỉ giáo viên cấp tài khoản.
+Bảo mật dùng Supabase Row Level Security và đã kiểm tra bằng bộ test: giáo viên chưa duyệt không tạo được lớp, không ai tự nâng mình lên giáo viên hay quản trị, học viên không tự chấm điểm, giáo viên không thấy lớp của người khác, khách chỉ thấy bài đã đăng.
 
 ## Cài đặt lần đầu (khoảng 30 phút)
 
@@ -19,16 +21,19 @@ Bảo mật: học viên chỉ thấy lớp, tài liệu và bài của chính m
 
 1. Vào https://supabase.com, đăng ký và bấm **New project**. Chọn vùng **Southeast Asia (Singapore)**. Lưu lại mật khẩu database.
 2. Mở **SQL Editor → New query**, dán toàn bộ nội dung file `supabase/schema.sql`, bấm **Run**. Chạy lại nhiều lần cũng không sao.
-3. Vào **Authentication → Sign In / Providers**, tắt **Allow new users to sign up** (để người lạ không tự tạo tài khoản).
-4. Tạo tài khoản giáo viên: **Authentication → Users → Add user → Create new user**, nhập email và mật khẩu của Vu, tích **Auto Confirm User**. Sau đó chạy trong SQL Editor (thay email):
+3. Vào **Authentication → Sign In / Providers**: để **bật** "Allow new users to sign up" (học viên và giáo viên tự đăng ký). Bật **Confirm email** để chặn email giả.
+4. Vào **Authentication → URL Configuration**: đặt **Site URL** là địa chỉ web (tạm thời là tên miền Hostinger cấp, sau này `https://anenglish.vn`), và thêm vào **Redirect URLs**: `https://<địa-chỉ-web>/auth/callback`.
+5. Tạo tài khoản quản trị: mở web, vào **Cổng giáo viên → Đăng ký** bằng email của Vu, bấm link xác nhận trong email. Sau đó chạy trong SQL Editor (thay email):
 
    ```sql
    update public.profiles
-   set role = 'teacher', full_name = 'An Vũ'
+   set role = 'admin', status = 'active', full_name = 'An Vũ'
    where id = (select id from auth.users where email = 'email-cua-vu@example.com');
    ```
 
-5. Vào **Project Settings → API Keys** (hoặc **API**) và chép 3 giá trị: Project URL, khóa anon/publishable, khóa service_role/secret. **Khóa service_role là bí mật**, không gửi cho ai, không dán vào code.
+   Đăng nhập lại là vào trang **Quản trị**. Không ai tự trở thành quản trị qua form đăng ký được.
+
+6. Vào **Project Settings → API Keys** (hoặc **API**) và chép 3 giá trị: Project URL, khóa anon/publishable, khóa service_role/secret. **Khóa service_role là bí mật**, không gửi cho ai, không dán vào code.
 
 ### Bước 2 – Hostinger (đưa web lên mạng)
 
@@ -46,10 +51,11 @@ Mỗi lần có code mới trên GitHub, Hostinger tự build và cập nhật.
 
 ### Bước 3 – Thử nghiệm
 
-1. Đăng nhập bằng email giáo viên → tạo lớp → thêm 1 học viên thử (vd `test.hv`, mật khẩu `test123`).
-2. Thêm 1 tài liệu PDF, 1 link YouTube, giao 1 bài viết và 1 bài nói.
-3. Mở cửa sổ ẩn danh, đăng nhập bằng `test.hv` → làm bài, ghi âm, nộp.
-4. Quay lại tài khoản giáo viên → chấm → kiểm tra học viên thấy điểm.
+1. Đăng nhập tài khoản quản trị → **Viết bài mới** → chọn "Vinh danh", tích "Đăng ngay" → kiểm tra bài hiện ở trang chủ.
+2. Mở cửa sổ ẩn danh → Cổng giáo viên → đăng ký một giáo viên thử → thấy trang "chờ duyệt". Quay lại Quản trị → **Duyệt**.
+3. Bằng tài khoản giáo viên: tạo lớp, ghi lại **mã vào lớp**, thêm 1 tài liệu và giao 1 bài viết, 1 bài nói.
+4. Cửa sổ ẩn danh khác → Cổng học viên → đăng ký → nhập mã lớp → làm bài, ghi âm, nộp.
+5. Giáo viên chấm → học viên thấy điểm, nhận xét và biểu đồ kỹ năng.
 
 ## Chạy trên máy (dành cho Claude Code)
 
@@ -63,10 +69,12 @@ npm run build                # kiểm tra trước khi đẩy lên GitHub
 ## Lưu ý vận hành
 
 - Supabase gói miễn phí tạm dừng dự án sau 7 ngày không có ai dùng; vào dashboard bấm **Restore** nếu gặp. Khi lớp học chạy thật nên cân nhắc gói Pro.
-- Học viên dưới 18 tuổi: cần phụ huynh đồng ý trước khi cấp tài khoản và trước khi dùng bài làm cho nghiên cứu.
+- Học viên dưới 18 tuổi: cần phụ huynh đồng ý trước khi cấp tài khoản, trước khi vinh danh trên trang chủ và trước khi dùng bài làm cho nghiên cứu.
+- Lời vinh danh: chỉ đăng khi học viên đồng ý; dùng tên gọi hoặc tên viết tắt, không đăng ảnh khi chưa được phép.
+- Cập nhật database cho bản cũ (MVP 1): chạy lại toàn bộ `supabase/schema.sql`; file an toàn khi chạy nhiều lần.
 - Video bài giảng nên để trên YouTube (không công khai) rồi dán link, để tiết kiệm dung lượng Supabase.
 
 ## Lộ trình tiếp theo
 
-- **MVP 2:** rubric gắn Can-do CEFR, biểu đồ 4 kỹ năng, điểm mạnh/yếu, bảng xếp hạng nỗ lực, huy hiệu, shout-out, báo cáo PDF.
+- **MVP 2:** rubric gắn Can-do CEFR, bảng xếp hạng nỗ lực trong lớp, huy hiệu, ảnh bìa bài viết, báo cáo PDF.
 - **MVP 3:** AI gợi ý nhận xét (Claude API), AI Speaking Lab, phiếu đồng ý nghiên cứu, xuất dữ liệu ẩn danh.

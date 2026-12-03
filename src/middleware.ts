@@ -27,9 +27,9 @@ export async function middleware(request: NextRequest) {
   } = await supabase.auth.getUser();
 
   const path = request.nextUrl.pathname;
-  if (!user && (path.startsWith("/teacher") || path.startsWith("/student"))) {
+  if (!user && (path.startsWith("/teacher") || path.startsWith("/student") || path.startsWith("/quan-tri"))) {
     const url = request.nextUrl.clone();
-    url.pathname = "/login";
+    url.pathname = path.startsWith("/student") ? "/hoc-vien" : "/giao-vien";
     return NextResponse.redirect(url);
   }
   return response;

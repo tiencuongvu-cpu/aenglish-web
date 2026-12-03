@@ -43,7 +43,7 @@ export default function MaterialUpload({ classId }: { classId: string }) {
         <input className="input" type="file" name="file" />
       </div>
       <button className="btn" disabled={busy}>{busy ? "Đang tải..." : "Tải lên"}</button>
-      {msg && <p className="text-sm text-slate-600 sm:col-span-3">{msg}</p>}
+      {msg && <p className="text-sm text-mute sm:col-span-3">{msg}</p>}
     </form>
   );
 }

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import Header from "@/components/Header";
+import AppHeader from "@/components/AppHeader";
 import ConfirmButton from "@/components/ConfirmButton";
 import MaterialUpload from "@/components/MaterialUpload";
 import { AddStudentForm, ImportStudentsForm } from "@/components/StudentForms";
@@ -46,35 +46,45 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
 
   return (
     <>
-      <Header name={profile.full_name} role="teacher" />
-      <main className="mx-auto max-w-5xl space-y-8 px-4 py-8">
+      <AppHeader name={profile.full_name} role={profile.role} />
+      <main className="container-x space-y-8 py-10">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <Link href="/teacher" className="text-sm text-blue-700">← Tất cả lớp</Link>
+            <Link href="/teacher" className="text-sm text-brand-600 hover:text-brand-700">← Tất cả lớp</Link>
             <h1 className="h1">
-              {cls.name} <span className="badge bg-blue-100 align-middle text-blue-800">{cls.level}</span>
+              {cls.name} <span className="badge bg-brand-100 align-middle text-brand-700">{cls.level}</span>
             </h1>
-            {cls.description && <p className="text-slate-600">{cls.description}</p>}
+            {cls.description && <p className="text-mute">{cls.description}</p>}
           </div>
           <form action={deleteClass.bind(null, id)}>
             <ConfirmButton message="Xóa lớp này cùng toàn bộ bài tập và bài nộp? Không thể hoàn tác.">Xóa lớp</ConfirmButton>
           </form>
         </div>
 
+        <section className="flex flex-col gap-4 rounded-2xl bg-gradient-to-r from-brand-600 to-brand-700 p-6 text-white sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p className="text-sm font-medium text-brand-100">Mã vào lớp</p>
+            <p className="font-mono text-4xl font-bold tracking-[0.2em]">{cls.join_code}</p>
+          </div>
+          <p className="max-w-md text-sm text-brand-100">
+            Học viên tự đăng ký ở cổng Học viên, rồi nhập mã này để vào lớp. Bạn cũng có thể tạo tài khoản cho học viên ở phần Học viên bên dưới.
+          </p>
+        </section>
+
         {/* Assignments */}
         <section className="card space-y-4">
           <h2 className="h2">Bài tập ({assignments?.length ?? 0})</h2>
-          <ul className="divide-y divide-slate-100">
+          <ul className="divide-y divide-line">
             {(assignments ?? []).map((a) => (
               <li key={a.id} className="flex items-center justify-between py-2">
-                <Link href={`/teacher/assignments/${a.id}`} className="font-medium text-blue-700">{a.title}</Link>
-                <span className="text-sm text-slate-500">
+                <Link href={`/teacher/assignments/${a.id}`} className="font-medium text-brand-600 hover:text-brand-700">{a.title}</Link>
+                <span className="text-sm text-mute">
                   {SKILL_LABEL[a.skill]} · Hạn {fmtDate(a.due_at)} · {a.submissions?.[0]?.count ?? 0}/{students.length} đã nộp
                 </span>
               </li>
             ))}
           </ul>
-          <form action={createAssignment.bind(null, id)} className="grid gap-3 border-t border-slate-100 pt-4 sm:grid-cols-4">
+          <form action={createAssignment.bind(null, id)} className="grid gap-3 border-t border-line pt-4 sm:grid-cols-4">
             <div className="sm:col-span-2">
               <label className="label">Tên bài tập</label>
               <input className="input" name="title" required placeholder="VD: Writing Task 2 – Remote learning" />
@@ -106,12 +116,12 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
         {/* Students */}
         <section className="card space-y-4">
           <h2 className="h2">Học viên ({students.length})</h2>
-          <ul className="divide-y divide-slate-100">
+          <ul className="divide-y divide-line">
             {students.map((s) => (
               <li key={s.id} className="flex flex-wrap items-center gap-2 py-2">
                 <form action={updateStudentName.bind(null, id, s.id)} className="flex flex-1 items-center gap-2">
                   <input className="input max-w-xs" name="full_name" defaultValue={s.full_name} />
-                  <span className="text-sm text-slate-500">@{s.username}</span>
+                  <span className="text-sm text-mute">@{s.username}</span>
                   <button className="btn-ghost">Lưu tên</button>
                 </form>
                 <form action={resetPassword.bind(null, id, s.id)} className="flex items-center gap-2">
@@ -127,7 +137,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               </li>
             ))}
           </ul>
-          <div className="space-y-4 border-t border-slate-100 pt-4">
+          <div className="space-y-4 border-t border-line pt-4">
             <AddStudentForm action={addStudent.bind(null, id)} />
             <ImportStudentsForm action={importStudents.bind(null, id)} />
           </div>
@@ -136,15 +146,15 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
         {/* Materials */}
         <section className="card space-y-4">
           <h2 className="h2">Tài liệu ({materials?.length ?? 0})</h2>
-          <ul className="divide-y divide-slate-100">
+          <ul className="divide-y divide-line">
             {(materials ?? []).map((m) => (
               <li key={m.id} className="flex items-center justify-between py-2">
                 <span>
-                  <span className="badge mr-2 bg-slate-100 text-slate-700">
+                  <span className="badge mr-2 bg-paper text-ink">
                     {m.kind === "file" ? "File" : m.kind === "video" ? "Video" : "Link"}
                   </span>
                   {m.url ? (
-                    <a href={m.url} target="_blank" rel="noreferrer" className="text-blue-700">{m.title}</a>
+                    <a href={m.url} target="_blank" rel="noreferrer" className="text-brand-600 hover:text-brand-700">{m.title}</a>
                   ) : (
                     m.title
                   )}
@@ -155,7 +165,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               </li>
             ))}
           </ul>
-          <div className="space-y-4 border-t border-slate-100 pt-4">
+          <div className="space-y-4 border-t border-line pt-4">
             <MaterialUpload classId={id} />
             <form action={addLinkMaterial.bind(null, id)} className="grid gap-3 sm:grid-cols-3 sm:items-end">
               <div>

@@ -1,0 +1,195 @@
+"use server";
+
+import { revalidatePath } from "next/cache";
+import { redirect } from "next/navigation";
+import { createAdminClient, createClient } from "@/lib/supabase/server";
+import { loginToEmail } from "@/lib/auth";
+
+async function teacherClient() {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) throw new Error("Chưa đăng nhập.");
+  const { data: profile } = await supabase.from("profiles").select("role").eq("id", user.id).single();
+  if (profile?.role !== "teacher") throw new Error("Chỉ giáo viên mới làm được việc này.");
+  return supabase;
+}
+
+const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
+
+// ---------- Classes ----------
+
+export async function createClass(formData: FormData) {
+  const supabase = await teacherClient();
+  const name = str(formData, "name");
+  if (!name) return;
+  await supabase.from("classes").insert({
+    name,
+    level: str(formData, "level") || "B1",
+    description: str(formData, "description"),
+  });
+  revalidatePath("/teacher");
+}
+
+export async function deleteClass(classId: string) {
+  const supabase = await teacherClient();
+  await supabase.from("classes").delete().eq("id", classId);
+  revalidatePath("/teacher");
+  redirect("/teacher");
+}
+
+// ---------- Students ----------
+
+type NewStudent = { full_name: string; username: string; password: string };
+
+async function createOrFindStudent(s: NewStudent): Promise<{ id?: string; error?: string }> {
+  const admin = createAdminClient();
+  const username = s.username.toLowerCase();
+  if (!/^[a-z0-9._-]{3,30}$/.test(username)) {
+    return { error: `Tên đăng nhập "${s.username}" chỉ dùng chữ thường không dấu, số, dấu chấm, gạch (3–30 ký tự).` };
+  }
+  const { data: existing } = await admin.from("profiles").select("id").eq("username", username).maybeSingle();
+  if (existing) return { id: existing.id };
+  if (s.password.length < 6) return { error: `Mật khẩu của ${username} cần ít nhất 6 ký tự.` };
+  const { data, error } = await admin.auth.admin.createUser({
+    email: loginToEmail(username),
+    password: s.password,
+    email_confirm: true,
+    user_metadata: { full_name: s.full_name, username, role: "student" },
+  });
+  if (error || !data.user) return { error: `Không tạo được ${username}: ${error?.message ?? "lỗi"}` };
+  return { id: data.user.id };
+}
+
+export async function addStudent(classId: string, _prev: unknown, formData: FormData) {
+  const supabase = await teacherClient();
+  const res = await createOrFindStudent({
+    full_name: str(formData, "full_name"),
+    username: str(formData, "username"),
+    password: str(formData, "password"),
+  });
+  if (res.error || !res.id) return { error: res.error };
+  await supabase.from("class_members").upsert({ class_id: classId, student_id: res.id });
+  revalidatePath(`/teacher/classes/${classId}`);
+  return { ok: "Đã thêm học viên." };
+}
+
+/** CSV lines: Họ tên,username,mật khẩu */
+export async function importStudents(classId: string, _prev: unknown, formData: FormData) {
+  const supabase = await teacherClient();
+  const lines = str(formData, "csv")
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter(Boolean);
+  const errors: string[] = [];
+  let added = 0;
+  for (const line of lines) {
+    const [full_name = "", username = "", password = ""] = line.split(",").map((x) => x.trim());
+    if (username.toLowerCase() === "username") continue; // header row
+    const res = await createOrFindStudent({ full_name, username, password });
+    if (res.error || !res.id) {
+      errors.push(res.error ?? line);
+      continue;
+    }
+    await supabase.from("class_members").upsert({ class_id: classId, student_id: res.id });
+    added++;
+  }
+  revalidatePath(`/teacher/classes/${classId}`);
+  return { ok: `Đã thêm ${added} học viên.`, error: errors.length ? errors.join(" ") : undefined };
+}
+
+export async function updateStudentName(classId: string, studentId: string, formData: FormData) {
+  const supabase = await teacherClient();
+  await supabase.from("profiles").update({ full_name: str(formData, "full_name") }).eq("id", studentId);
+  revalidatePath(`/teacher/classes/${classId}`);
+}
+
+export async function resetPassword(classId: string, studentId: string, formData: FormData) {
+  await teacherClient();
+  const password = str(formData, "password");
+  if (password.length < 6) return;
+  const admin = createAdminClient();
+  await admin.auth.admin.updateUserById(studentId, { password });
+  revalidatePath(`/teacher/classes/${classId}`);
+}
+
+export async function removeFromClass(classId: string, studentId: string) {
+  const supabase = await teacherClient();
+  await supabase.from("class_members").delete().eq("class_id", classId).eq("student_id", studentId);
+  revalidatePath(`/teacher/classes/${classId}`);
+}
+
+/** Deletes the account and all its submissions. Cannot be undone. */
+export async function deleteStudent(classId: string, studentId: string) {
+  await teacherClient();
+  const admin = createAdminClient();
+  await admin.auth.admin.deleteUser(studentId);
+  revalidatePath(`/teacher/classes/${classId}`);
+}
+
+// ---------- Materials ----------
+
+export async function addLinkMaterial(classId: string, formData: FormData) {
+  const supabase = await teacherClient();
+  const url = str(formData, "url");
+  const title = str(formData, "title");
+  if (!url || !title) return;
+  const kind = /youtube\.com|youtu\.be/.test(url) ? "video" : "link";
+  await supabase.from("materials").insert({ class_id: classId, title, kind, url });
+  revalidatePath(`/teacher/classes/${classId}`);
+}
+
+/** Called after the browser has uploaded the file to storage. */
+export async function recordFileMaterial(classId: string, title: string, storagePath: string) {
+  const supabase = await teacherClient();
+  await supabase.from("materials").insert({ class_id: classId, title, kind: "file", storage_path: storagePath });
+  revalidatePath(`/teacher/classes/${classId}`);
+}
+
+export async function deleteMaterial(classId: string, materialId: string) {
+  const supabase = await teacherClient();
+  const { data } = await supabase.from("materials").select("storage_path").eq("id", materialId).single();
+  if (data?.storage_path) await supabase.storage.from("materials").remove([data.storage_path]);
+  await supabase.from("materials").delete().eq("id", materialId);
+  revalidatePath(`/teacher/classes/${classId}`);
+}
+
+// ---------- Assignments and grading ----------
+
+export async function createAssignment(classId: string, formData: FormData) {
+  const supabase = await teacherClient();
+  const title = str(formData, "title");
+  if (!title) return;
+  const due = str(formData, "due_at");
+  await supabase.from("assignments").insert({
+    class_id: classId,
+    title,
+    instructions: str(formData, "instructions"),
+    skill: str(formData, "skill") || "writing",
+    max_score: Number(str(formData, "max_score") || 10),
+    due_at: due ? new Date(`${due}:00+07:00`).toISOString() : null,
+  });
+  revalidatePath(`/teacher/classes/${classId}`);
+}
+
+export async function deleteAssignment(classId: string, assignmentId: string) {
+  const supabase = await teacherClient();
+  await supabase.from("assignments").delete().eq("id", assignmentId);
+  revalidatePath(`/teacher/classes/${classId}`);
+  redirect(`/teacher/classes/${classId}`);
+}
+
+export async function gradeSubmission(assignmentId: string, submissionId: string, formData: FormData) {
+  const supabase = await teacherClient();
+  const scoreRaw = str(formData, "score");
+  await supabase
+    .from("submissions")
+    .update({
+      score: scoreRaw === "" ? null : Number(scoreRaw),
+      feedback: str(formData, "feedback"),
+      graded_at: new Date().toISOString(),
+    })
+    .eq("id", submissionId);
+  revalidatePath(`/teacher/assignments/${assignmentId}`);
+}

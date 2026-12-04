@@ -32,10 +32,10 @@ export default async function StudentAssignment({ params }: { params: Promise<{ 
         {a.instructions && <div className="card whitespace-pre-wrap">{a.instructions}</div>}
 
         {sub?.graded_at && (
-          <section className="card space-y-2 border-green-300">
+          <section className="card space-y-2 border-mint-500/40 bg-mint-100/50">
             <h2 className="h2">Kết quả</h2>
             {sub.score != null && (
-              <p className="text-2xl font-bold text-green-700">
+              <p className="font-display text-3xl font-semibold text-[#0c8a63]">
                 {sub.score}/{a.max_score}
               </p>
             )}

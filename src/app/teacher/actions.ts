@@ -11,10 +11,10 @@ async function teacherCtx() {
   const {
     data: { user },
   } = await supabase.auth.getUser();
-  if (!user) throw new Error("Chưa đăng nhập.");
+  if (!user) throw new Error("You are not signed in.");
   const { data: profile } = await supabase.from("profiles").select("role, status").eq("id", user.id).single();
   if (!profile || !["teacher", "admin"].includes(profile.role) || profile.status !== "active") {
-    throw new Error("Chỉ giáo viên đã được duyệt mới làm được việc này.");
+    throw new Error("Only approved teachers can do this.");
   }
   return { supabase, userId: user.id };
 }
@@ -66,27 +66,27 @@ async function createOrFindStudent(s: NewStudent): Promise<{ id?: string; error?
   const admin = createAdminClient();
   const username = s.username.toLowerCase();
   if (!/^[a-z0-9._-]{3,30}$/.test(username)) {
-    return { error: `Tên đăng nhập "${s.username}" chỉ dùng chữ thường không dấu, số, dấu chấm, gạch (3–30 ký tự).` };
+    return { error: `Username "${s.username}" can only use lowercase letters, numbers, dots, dashes and underscores (3–30 characters).` };
   }
   const { data: existing } = await admin.from("profiles").select("id, role").eq("username", username).maybeSingle();
   if (existing) {
-    if (existing.role !== "student") return { error: `"${username}" không phải tài khoản học viên.` };
+    if (existing.role !== "student") return { error: `"${username}" is not a student account.` };
     return { id: existing.id };
   }
-  if (s.password.length < 6) return { error: `Mật khẩu của ${username} cần ít nhất 6 ký tự.` };
+  if (s.password.length < 6) return { error: `The password for ${username} needs at least 6 characters.` };
   const { data, error } = await admin.auth.admin.createUser({
     email: loginToEmail(username),
     password: s.password,
     email_confirm: true,
     user_metadata: { full_name: s.full_name, username, role: "student" },
   });
-  if (error || !data.user) return { error: `Không tạo được ${username}: ${error?.message ?? "lỗi"}` };
+  if (error || !data.user) return { error: `Could not create ${username}: ${error?.message ?? "unknown error"}` };
   return { id: data.user.id };
 }
 
 async function assertOwnsClass(supabase: Awaited<ReturnType<typeof createClient>>, classId: string) {
   const { data } = await supabase.from("classes").select("id").eq("id", classId).maybeSingle();
-  if (!data) throw new Error("Bạn không quản lý lớp này.");
+  if (!data) throw new Error("You do not manage this class.");
 }
 
 export async function addStudent(classId: string, _prev: unknown, formData: FormData) {
@@ -100,10 +100,10 @@ export async function addStudent(classId: string, _prev: unknown, formData: Form
   if (res.error || !res.id) return { error: res.error };
   await supabase.from("class_members").upsert({ class_id: classId, student_id: res.id });
   revalidatePath(`/teacher/classes/${classId}`);
-  return { ok: "Đã thêm học viên." };
+  return { ok: "Student added." };
 }
 
-/** CSV lines: Họ tên,username,mật khẩu */
+/** CSV lines: Full name,username,password */
 export async function importStudents(classId: string, _prev: unknown, formData: FormData) {
   const supabase = await teacherClient();
   await assertOwnsClass(supabase, classId);
@@ -125,7 +125,7 @@ export async function importStudents(classId: string, _prev: unknown, formData: 
     added++;
   }
   revalidatePath(`/teacher/classes/${classId}`);
-  return { ok: `Đã thêm ${added} học viên.`, error: errors.length ? errors.join(" ") : undefined };
+  return { ok: `Added ${added} student${added === 1 ? "" : "s"}.`, error: errors.length ? errors.join(" ") : undefined };
 }
 
 export async function updateStudentName(classId: string, studentId: string, formData: FormData) {

@@ -38,7 +38,7 @@ export default function SubmissionForm({ assignmentId, userId, skill, existing }
       recorder.current = rec;
       setRecording(true);
     } catch {
-      setMsg("Không bật được micro. Hãy cho phép trình duyệt dùng micro.");
+      setMsg("We couldn't turn on your microphone. Please allow microphone access in your browser.");
     }
   }
 
@@ -48,8 +48,8 @@ export default function SubmissionForm({ assignmentId, userId, skill, existing }
   }
 
   async function submit() {
-    if (!text.trim() && !file && !audio) return setMsg("Bài nộp đang trống.");
-    if (file && file.size > 20 * 1024 * 1024) return setMsg("File lớn hơn 20 MB.");
+    if (!text.trim() && !file && !audio) return setMsg("Your answer is empty.");
+    if (file && file.size > 20 * 1024 * 1024) return setMsg("That file is bigger than 20 MB.");
     setBusy(true);
     setMsg(null);
     const supabase = createClient();
@@ -76,50 +76,55 @@ export default function SubmissionForm({ assignmentId, userId, skill, existing }
       }
       const { error } = await supabase.from("submissions").upsert(row, { onConflict: "assignment_id,student_id" });
       if (error) throw error;
-      setMsg("Đã nộp bài!");
+      setMsg("Handed in! Your teacher will mark it soon.");
       setFile(null);
       setAudio(null);
       router.refresh();
     } catch (e) {
-      setMsg(`Nộp bài thất bại: ${(e as Error).message}`);
+      setMsg(`Something went wrong: ${(e as Error).message}`);
     } finally {
       setBusy(false);
     }
   }
 
   return (
-    <section className="card space-y-4">
-      <h2 className="h2">{existing ? "Sửa bài đã nộp" : "Nộp bài"}</h2>
-      {existing && <p className="text-sm text-mute">Bạn có thể nộp lại cho đến khi giáo viên chấm.</p>}
+    <section className="card space-y-5">
+      <div>
+        <h2 className="h2 text-2xl">{existing ? "Edit your answer" : "Your answer"}</h2>
+        {existing && <p className="text-sm text-mute">You can hand it in again until your teacher marks it.</p>}
+      </div>
 
       <div>
-        <label className="label">Bài làm</label>
-        <textarea className="input h-56" value={text} onChange={(e) => setText(e.target.value)} />
-        <p className="mt-1 text-xs text-mute">{words} từ</p>
+        <label className="label" htmlFor="answer">Write here</label>
+        <textarea id="answer" className="input h-64 text-[16px] leading-7" value={text} onChange={(e) => setText(e.target.value)} />
+        <p className="mt-1.5 text-xs font-bold text-mute">{words} words</p>
       </div>
 
       {skill === "speaking" && (
-        <div className="space-y-2">
-          <label className="label">Ghi âm</label>
+        <div className="space-y-3 rounded-2xl border-2 border-ink bg-tang-100 p-4">
+          <p className="label mb-0">Voice recording</p>
           {recording ? (
-            <button type="button" className="btn-danger" onClick={stopRec}>Dừng ghi âm</button>
+            <button type="button" className="btn btn-accent" onClick={stopRec}>
+              <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-rose-500" /> Stop recording
+            </button>
           ) : (
             <button type="button" className="btn-ghost" onClick={startRec}>
-              {audio ? "Ghi âm lại" : "Bắt đầu ghi âm"}
+              🎙 {audio ? "Record again" : "Start recording"}
             </button>
           )}
           {audio && <audio controls src={URL.createObjectURL(audio)} className="w-full" />}
+          <p className="text-xs text-mute">Tip: plan for 30 seconds, then speak for 1–2 minutes.</p>
         </div>
       )}
 
       <div>
-        <label className="label">Đính kèm file (không bắt buộc)</label>
-        <input className="input" type="file" onChange={(e) => setFile(e.target.files?.[0] ?? null)} />
+        <label className="label" htmlFor="file">Attach a file (optional)</label>
+        <input id="file" className="input" type="file" onChange={(e) => setFile(e.target.files?.[0] ?? null)} />
       </div>
 
-      {msg && <p className="text-sm text-ink">{msg}</p>}
-      <button className="btn" onClick={submit} disabled={busy || recording}>
-        {busy ? "Đang nộp..." : "Nộp bài"}
+      {msg && <p className="rounded-xl bg-paper px-3 py-2 text-sm font-semibold">{msg}</p>}
+      <button className="btn btn-accent btn-lg" onClick={submit} disabled={busy || recording}>
+        {busy ? "Handing in…" : "Hand in"}
       </button>
     </section>
   );

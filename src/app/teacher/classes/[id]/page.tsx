@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
+import { SkillBars } from "@/components/Charts";
 import ConfirmButton from "@/components/ConfirmButton";
 import MaterialUpload from "@/components/MaterialUpload";
 import { AddStudentForm, ImportStudentsForm } from "@/components/StudentForms";
 import { requireRole } from "@/lib/auth";
-import { fmtDate, SKILL_LABEL } from "@/lib/format";
+import { fmtDate, levelColor, SKILL_COLOR, SKILL_LABEL, SKILLS } from "@/lib/format";
 import {
   addLinkMaterial,
   addStudent,
@@ -19,6 +20,8 @@ import {
   updateStudentName,
 } from "../../actions";
 
+type Student = { id: string; full_name: string; username: string | null };
+
 export default async function ClassPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const { supabase, profile } = await requireRole("teacher");
@@ -27,202 +30,246 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   if (!cls) notFound();
 
   const [{ data: members }, { data: materials }, { data: assignments }, { data: subs }] = await Promise.all([
-    supabase
-      .from("class_members")
-      .select("student_id, profiles(id, full_name, username)")
-      .eq("class_id", id),
+    supabase.from("class_members").select("student_id, profiles(id, full_name, username)").eq("class_id", id),
     supabase.from("materials").select("*").eq("class_id", id).order("created_at", { ascending: false }),
-    supabase
-      .from("assignments")
-      .select("id, title, skill, due_at, submissions(count)")
-      .eq("class_id", id)
-      .order("created_at", { ascending: false }),
-    supabase
-      .from("submissions")
-      .select("student_id, score, assignments!inner(class_id, max_score)")
-      .eq("assignments.class_id", id),
+    supabase.from("assignments").select("id, title, skill, due_at, max_score, submissions(count)").eq("class_id", id).order("created_at", { ascending: false }),
+    supabase.from("submissions").select("student_id, assignment_id, score, graded_at, assignments!inner(class_id, max_score, skill)").eq("assignments.class_id", id),
   ]);
 
   const students = (members ?? [])
-    .map((m) => m.profiles as unknown as { id: string; full_name: string; username: string } | null)
-    .filter((p): p is { id: string; full_name: string; username: string } => !!p)
+    .map((m) => m.profiles as unknown as Student | null)
+    .filter((p): p is Student => !!p)
     .sort((a, b) => a.full_name.localeCompare(b.full_name, "vi"));
 
-  // Class ranking: submissions handed in and average % on graded work
-  const totalAssignments = assignments?.length ?? 0;
+  const tasks = assignments ?? [];
+  const now = Date.now();
+  const dueTasks = tasks.filter((a) => a.due_at && new Date(a.due_at).getTime() < now);
+  type Sub = { student_id: string; assignment_id: string; score: number | null; graded_at: string | null; assignments: { max_score: number; skill: string } };
+  const allSubs = (subs ?? []) as unknown as Sub[];
+  const gradedSubs = allSubs.filter((s) => s.score != null);
+  const pctOf = (s: Sub) => (Number(s.score) / Number(s.assignments.max_score)) * 100;
+
   const ranking = students
     .map((st) => {
-      const mine = (subs ?? []).filter((x) => x.student_id === st.id);
+      const mine = allSubs.filter((x) => x.student_id === st.id);
       const graded = mine.filter((x) => x.score != null);
-      const pct = graded.length
-        ? Math.round(
-            (graded.reduce((t, x) => t + Number(x.score) / Number((x.assignments as unknown as { max_score: number }).max_score), 0) /
-              graded.length) *
-              100,
-          )
-        : null;
-      return { ...st, done: mine.length, pct };
+      const pct = graded.length ? Math.round(graded.reduce((t, x) => t + pctOf(x), 0) / graded.length) : null;
+      const missing = dueTasks.filter((a) => !mine.some((m) => m.assignment_id === a.id)).length;
+      return { ...st, done: mine.length, pct, missing };
     })
     .sort((a, b) => (b.pct ?? -1) - (a.pct ?? -1) || b.done - a.done);
+
+  const classAvg = gradedSubs.length ? Math.round(gradedSubs.reduce((t, s) => t + pctOf(s), 0) / gradedSubs.length) : null;
+  const handedDue = allSubs.filter((s) => dueTasks.some((a) => a.id === s.assignment_id)).length;
+  const completion = dueTasks.length && students.length ? Math.round((handedDue / (dueTasks.length * students.length)) * 100) : null;
+  const toMark = allSubs.filter((s) => !s.graded_at).length;
+  const skillData: Record<string, number | null> = {};
+  for (const sk of SKILLS) {
+    const v = gradedSubs.filter((s) => s.assignments.skill === sk).map(pctOf);
+    skillData[sk] = v.length ? Math.round(v.reduce((x, y) => x + y, 0) / v.length) : null;
+  }
+  const attention = ranking.filter((r) => r.missing >= 1 || (r.pct != null && r.pct < 65)).slice(0, 4);
+  const col = levelColor(cls.level);
+
+  const NAV = [["overview", "Overview"], ["tasks", `Tasks (${tasks.length})`], ["students", `Students (${students.length})`], ["materials", `Materials (${materials?.length ?? 0})`]];
 
   return (
     <>
       <AppHeader name={profile.full_name} role={profile.role} />
-      <main className="container-x space-y-8 py-10">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <Link href="/teacher" className="text-sm text-brand-600 hover:text-brand-700">← Tất cả lớp</Link>
-            <h1 className="h1">
-              {cls.name} <span className="badge bg-brand-100 align-middle text-brand-700">{cls.level}</span>
-            </h1>
-            {cls.description && <p className="text-mute">{cls.description}</p>}
+      <main className="container-x space-y-8 py-8 sm:py-10">
+        <div>
+          <Link href="/teacher" className="text-sm font-bold text-brand-600 hover:underline">← All classes</Link>
+          <div className="mt-3 flex flex-wrap items-start justify-between gap-4">
+            <div>
+              <span className={`badge text-white ${col.solid}`}>{cls.level}</span>
+              <h1 className="h1 mt-2">{cls.name}</h1>
+              {cls.description && <p className="mt-1 text-mute">{cls.description}</p>}
+            </div>
+            <div className="rounded-3xl border-2 border-ink bg-ink px-5 py-3 text-paper">
+              <p className="text-xs font-bold text-paper/70">Class code</p>
+              <p className="font-mono text-3xl font-bold tracking-[0.25em] text-lime-300">{cls.join_code}</p>
+            </div>
           </div>
-          <form action={deleteClass.bind(null, id)}>
-            <ConfirmButton message="Xóa lớp này cùng toàn bộ bài tập và bài nộp? Không thể hoàn tác.">Xóa lớp</ConfirmButton>
-          </form>
+          <nav className="mt-6 flex gap-2 overflow-x-auto pb-1" aria-label="Class sections">
+            {NAV.map(([href, label]) => (
+              <a key={href} href={`#${href}`} className="chip bg-white whitespace-nowrap hover:bg-paper-2">{label}</a>
+            ))}
+          </nav>
         </div>
 
-        <section className="flex flex-col gap-4 rounded-3xl bg-brand-600 p-6 text-white sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <p className="text-sm font-medium text-brand-100">Mã vào lớp</p>
-            <p className="font-mono text-4xl font-bold tracking-[0.2em] text-sun-400">{cls.join_code}</p>
+        {/* Overview */}
+        <section id="overview" className="scroll-mt-24 space-y-6">
+          <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+            {[
+              ["Class average", classAvg == null ? "–" : `${classAvg}%`, "bg-lime-100"],
+              ["Handed in on time", completion == null ? "–" : `${completion}%`, "bg-sky-100"],
+              ["Waiting for marking", toMark, toMark ? "bg-tang-100" : "bg-white"],
+              ["Students", students.length, "bg-lilac-100"],
+            ].map(([l, v, bg]) => (
+              <div key={l as string} className={`rounded-3xl border-2 border-ink p-5 ${bg}`}>
+                <p className="text-sm font-bold text-mute">{l}</p>
+                <p className="mt-1 font-display text-4xl font-semibold">{v}</p>
+              </div>
+            ))}
           </div>
-          <p className="max-w-md text-sm text-brand-100">
-            Học viên tự đăng ký ở cổng Học viên, rồi nhập mã này để vào lớp. Bạn cũng có thể tạo tài khoản cho học viên ở phần Học viên bên dưới.
-          </p>
+          <div className="grid gap-6 lg:grid-cols-3">
+            <div className="card">
+              <h2 className="h2">Class skills</h2>
+              <p className="mb-5 text-sm text-mute">Average mark in each skill.</p>
+              <SkillBars data={skillData} />
+            </div>
+            <div className="card">
+              <h2 className="h2">Needs attention</h2>
+              <p className="mb-4 text-sm text-mute">Missing work or an average below 65%.</p>
+              <ul className="space-y-2">
+                {attention.map((r) => (
+                  <li key={r.id} className="flex items-center justify-between gap-2 rounded-2xl bg-paper px-3 py-2.5 text-sm">
+                    <span className="font-bold">{r.full_name}</span>
+                    <span className="flex gap-1.5">
+                      {r.missing > 0 && <span className="badge bg-rose-100 text-rose-500">{r.missing} missing</span>}
+                      {r.pct != null && r.pct < 65 && <span className="badge bg-butter-300">{r.pct}%</span>}
+                    </span>
+                  </li>
+                ))}
+                {!attention.length && <li className="rounded-2xl bg-lime-100 p-3 text-sm font-semibold">Everyone is on track. 🎉</li>}
+              </ul>
+            </div>
+            <div className="card-pop">
+              <h2 className="h2">Leaderboard</h2>
+              <p className="mb-4 text-sm text-mute">Average of marked work; tasks handed in show effort.</p>
+              <ol className="space-y-1.5">
+                {ranking.map((st, i) => (
+                  <li key={st.id} className="grid grid-cols-[1.75rem_minmax(0,1fr)_auto_2.75rem] items-center gap-2 text-sm">
+                    <span className={`flex h-7 w-7 items-center justify-center rounded-full text-xs font-extrabold ${i < 3 && st.pct != null ? ["bg-butter-300", "bg-line", "bg-tang-100"][i] : "bg-paper"}`}>{i + 1}</span>
+                    <span className="truncate font-semibold">{st.full_name}</span>
+                    <span className="text-xs text-mute">{st.done}/{tasks.length}</span>
+                    <span className="text-right font-bold">{st.pct == null ? "–" : `${st.pct}%`}</span>
+                  </li>
+                ))}
+                {!ranking.length && <li className="text-sm text-mute">No students yet.</li>}
+              </ol>
+            </div>
+          </div>
         </section>
 
-        {/* Ranking */}
-        {ranking.length > 0 && (
-          <section className="card space-y-4">
-            <div>
-              <h2 className="h2">Bảng xếp hạng lớp</h2>
-              <p className="text-sm text-mute">Theo điểm trung bình các bài đã chấm. Số bài đã nộp cho thấy mức chăm chỉ.</p>
-            </div>
-            <ol className="space-y-2">
-              {ranking.map((st, i) => (
-                <li key={st.id} className="grid grid-cols-[2rem_minmax(0,1fr)_5rem_3rem] items-center gap-3 text-sm sm:grid-cols-[2rem_12rem_minmax(0,1fr)_5rem_3rem]">
-                  <span className={`flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold ${i < 3 && st.pct != null ? "bg-sun-400 text-navy" : "bg-paper text-mute"}`}>{i + 1}</span>
-                  <span className="truncate font-medium">{st.full_name}</span>
-                  <div className="hidden h-2.5 rounded-full bg-paper sm:block">
-                    <div className="h-2.5 rounded-full bg-brand-500" style={{ width: `${st.pct ?? 0}%` }} />
-                  </div>
-                  <span className="text-mute">{st.done}/{totalAssignments} bài</span>
-                  <span className="text-right font-semibold">{st.pct == null ? "–" : `${st.pct}%`}</span>
+        {/* Tasks */}
+        <section id="tasks" className="card scroll-mt-24 space-y-5">
+          <h2 className="h2 text-2xl">Tasks</h2>
+          <ul className="space-y-2">
+            {tasks.map((a) => {
+              const n = a.submissions?.[0]?.count ?? 0;
+              return (
+                <li key={a.id}>
+                  <Link href={`/teacher/assignments/${a.id}`} className="flex flex-wrap items-center gap-3 rounded-2xl border border-line bg-paper p-3.5 transition hover:border-ink">
+                    <span className={`badge ${SKILL_COLOR[a.skill][1]} ${SKILL_COLOR[a.skill][2]}`}>{SKILL_LABEL[a.skill]}</span>
+                    <span className="flex-1 font-bold">{a.title}</span>
+                    <span className="text-sm text-mute">Due {fmtDate(a.due_at)}</span>
+                    <span className="badge bg-white">{n}/{students.length} handed in</span>
+                  </Link>
                 </li>
-              ))}
-            </ol>
-          </section>
-        )}
-
-        {/* Assignments */}
-        <section className="card space-y-4">
-          <h2 className="h2">Bài tập ({assignments?.length ?? 0})</h2>
-          <ul className="divide-y divide-line">
-            {(assignments ?? []).map((a) => (
-              <li key={a.id} className="flex items-center justify-between py-2">
-                <Link href={`/teacher/assignments/${a.id}`} className="font-medium text-brand-600 hover:text-brand-700">{a.title}</Link>
-                <span className="text-sm text-mute">
-                  {SKILL_LABEL[a.skill]} · Hạn {fmtDate(a.due_at)} · {a.submissions?.[0]?.count ?? 0}/{students.length} đã nộp
-                </span>
-              </li>
-            ))}
+              );
+            })}
+            {!tasks.length && <li className="text-mute">No tasks yet.</li>}
           </ul>
-          <form action={createAssignment.bind(null, id)} className="grid gap-3 border-t border-line pt-4 sm:grid-cols-4">
+          <form action={createAssignment.bind(null, id)} className="grid gap-3 rounded-3xl border-2 border-dashed border-ink/40 p-5 sm:grid-cols-4">
+            <p className="font-display text-lg font-semibold sm:col-span-4">Set a new task</p>
             <div className="sm:col-span-2">
-              <label className="label">Tên bài tập</label>
-              <input className="input" name="title" required placeholder="VD: Writing Task 2 – Remote learning" />
+              <label className="label">Title</label>
+              <input className="input" name="title" required placeholder="e.g. Writing Task 2 – Online learning" />
             </div>
             <div>
-              <label className="label">Kỹ năng</label>
+              <label className="label">Skill</label>
               <select className="input" name="skill" defaultValue="writing">
-                {Object.entries(SKILL_LABEL).map(([k, v]) => (
-                  <option key={k} value={k}>{v}</option>
+                {SKILLS.map((k) => (
+                  <option key={k} value={k}>{SKILL_LABEL[k]}</option>
                 ))}
               </select>
             </div>
             <div>
-              <label className="label">Điểm tối đa</label>
-              <input className="input" name="max_score" type="number" min={1} defaultValue={10} />
+              <label className="label">Marked out of</label>
+              <input className="input" name="max_score" type="number" min={1} defaultValue={9} />
             </div>
             <div className="sm:col-span-3">
-              <label className="label">Hướng dẫn</label>
-              <textarea className="input h-24" name="instructions" placeholder="Đề bài, yêu cầu, tài liệu cần xem..." />
+              <label className="label">Instructions</label>
+              <textarea className="input h-24" name="instructions" placeholder="The task, what to include, which materials to use…" />
             </div>
             <div>
-              <label className="label">Hạn nộp (giờ Việt Nam)</label>
+              <label className="label">Deadline (Vietnam time)</label>
               <input className="input" name="due_at" type="datetime-local" />
-              <button className="btn mt-3 w-full">Giao bài</button>
+              <button className="btn mt-3 w-full">Set task</button>
             </div>
           </form>
         </section>
 
         {/* Students */}
-        <section className="card space-y-4">
-          <h2 className="h2">Học viên ({students.length})</h2>
+        <section id="students" className="card scroll-mt-24 space-y-5">
+          <h2 className="h2 text-2xl">Students</h2>
           <ul className="divide-y divide-line">
             {students.map((s) => (
-              <li key={s.id} className="flex flex-wrap items-center gap-2 py-2">
-                <form action={updateStudentName.bind(null, id, s.id)} className="flex flex-1 items-center gap-2">
-                  <input className="input max-w-xs" name="full_name" defaultValue={s.full_name} />
-                  <span className="text-sm text-mute">@{s.username}</span>
-                  <button className="btn-ghost">Lưu tên</button>
+              <li key={s.id} className="flex flex-wrap items-center gap-2 py-3">
+                <form action={updateStudentName.bind(null, id, s.id)} className="flex flex-1 flex-wrap items-center gap-2">
+                  <input className="input max-w-xs" name="full_name" defaultValue={s.full_name} aria-label="Full name" />
+                  {s.username && <span className="text-sm font-semibold text-mute">@{s.username}</span>}
+                  <button className="btn-soft">Save name</button>
                 </form>
                 <form action={resetPassword.bind(null, id, s.id)} className="flex items-center gap-2">
-                  <input className="input w-36" name="password" placeholder="Mật khẩu mới" minLength={6} required />
-                  <button className="btn-ghost">Đặt lại</button>
+                  <input className="input w-40" name="password" placeholder="New password" minLength={6} required aria-label="New password" />
+                  <button className="btn-soft">Reset</button>
                 </form>
                 <form action={removeFromClass.bind(null, id, s.id)}>
-                  <ConfirmButton className="btn-ghost" message="Đưa học viên ra khỏi lớp này? Tài khoản vẫn giữ.">Rời lớp</ConfirmButton>
+                  <ConfirmButton className="btn-soft" message="Remove this student from the class? Their account stays.">Remove</ConfirmButton>
                 </form>
                 <form action={deleteStudent.bind(null, id, s.id)}>
-                  <ConfirmButton message="Xóa hẳn tài khoản này và mọi bài nộp? Không thể hoàn tác.">Xóa</ConfirmButton>
+                  <ConfirmButton message="Delete this account and all its work? This cannot be undone.">Delete</ConfirmButton>
                 </form>
               </li>
             ))}
+            {!students.length && <li className="py-3 text-mute">No students yet. Share the class code, or add students below.</li>}
           </ul>
-          <div className="space-y-4 border-t border-line pt-4">
+          <div className="space-y-5 rounded-3xl bg-paper p-5">
             <AddStudentForm action={addStudent.bind(null, id)} />
             <ImportStudentsForm action={importStudents.bind(null, id)} />
           </div>
         </section>
 
         {/* Materials */}
-        <section className="card space-y-4">
-          <h2 className="h2">Tài liệu ({materials?.length ?? 0})</h2>
-          <ul className="divide-y divide-line">
+        <section id="materials" className="card scroll-mt-24 space-y-5">
+          <h2 className="h2 text-2xl">Materials</h2>
+          <ul className="grid gap-2 sm:grid-cols-2">
             {(materials ?? []).map((m) => (
-              <li key={m.id} className="flex items-center justify-between py-2">
-                <span>
-                  <span className="badge mr-2 bg-paper text-ink">
-                    {m.kind === "file" ? "File" : m.kind === "video" ? "Video" : "Link"}
-                  </span>
-                  {m.url ? (
-                    <a href={m.url} target="_blank" rel="noreferrer" className="text-brand-600 hover:text-brand-700">{m.title}</a>
-                  ) : (
-                    m.title
-                  )}
+              <li key={m.id} className="flex items-center gap-3 rounded-2xl border border-line bg-paper p-3">
+                <span className="text-lg" aria-hidden="true">{m.kind === "file" ? "📄" : m.kind === "video" ? "▶️" : "🔗"}</span>
+                <span className="min-w-0 flex-1 text-sm font-semibold">
+                  {m.url ? <a href={m.url} target="_blank" rel="noreferrer" className="hover:text-brand-600">{m.title}</a> : m.title}
                 </span>
                 <form action={deleteMaterial.bind(null, id, m.id)}>
-                  <ConfirmButton className="btn-ghost" message="Xóa tài liệu này?">Xóa</ConfirmButton>
+                  <ConfirmButton className="btn-soft" message="Delete this material?">Delete</ConfirmButton>
                 </form>
               </li>
             ))}
+            {!materials?.length && <li className="text-mute">No materials yet.</li>}
           </ul>
-          <div className="space-y-4 border-t border-line pt-4">
+          <div className="space-y-5 rounded-3xl bg-paper p-5">
             <MaterialUpload classId={id} />
             <form action={addLinkMaterial.bind(null, id)} className="grid gap-3 sm:grid-cols-3 sm:items-end">
               <div>
-                <label className="label">Tên video / link</label>
+                <label className="label">Video or link title</label>
                 <input className="input" name="title" required />
               </div>
               <div>
-                <label className="label">Link YouTube hoặc trang web</label>
+                <label className="label">YouTube or web address</label>
                 <input className="input" name="url" type="url" required />
               </div>
-              <button className="btn">Thêm link</button>
+              <button className="btn-ghost">Add link</button>
             </form>
           </div>
+        </section>
+
+        <section className="flex flex-wrap items-center justify-between gap-4 rounded-3xl border-2 border-rose-500/40 bg-rose-100/50 p-5">
+          <p className="text-sm"><span className="font-bold">Delete this class.</span> All its tasks and handed-in work are deleted too.</p>
+          <form action={deleteClass.bind(null, id)}>
+            <ConfirmButton message="Delete this class with all its tasks and handed-in work? This cannot be undone.">Delete class</ConfirmButton>
+          </form>
         </section>
       </main>
     </>

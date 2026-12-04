@@ -1,38 +1,59 @@
 @import "tailwindcss";
 
-/* An English design tokens
-   Bright and friendly international ed-tech look: clean white, fresh royal blue,
-   coral for celebrations, sunny yellow highlights, one colour per CEFR level.
-   Headings in Lexend (designed for reading ease), body in Be Vietnam Pro,
-   handwritten Patrick Hand only for the fun "board" elements. */
+/* An English design system — "The Weekly"
+   A friendly editorial look: warm cream paper, deep ink, a confident indigo,
+   tangerine for action and celebration, a lime highlighter for key words.
+   Headlines in Fraunces (a soft, characterful serif that feels like a good newspaper),
+   body text in Plus Jakarta Sans (clear at small sizes), Patrick Hand only for the
+   hand-drawn Hall of Fame notes. One colour per CEFR level, used everywhere. */
 @theme {
-  --font-sans: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-lexend), var(--font-be-vietnam), ui-sans-serif, sans-serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
   --font-hand: var(--font-patrick), "Comic Sans MS", cursive;
-  --color-brand-50: #eef4ff;
-  --color-brand-100: #dde8ff;
-  --color-brand-200: #bed2ff;
-  --color-brand-500: #3d6bff;
-  --color-brand-600: #2453e6;
-  --color-brand-700: #1c40b8;
-  --color-brand-900: #14215c;
-  --color-navy: #111a3a;
-  --color-sun-100: #fff7d1;
-  --color-sun-400: #ffd43b;
-  --color-sun-500: #fcc419;
-  --color-coral-100: #ffeae3;
-  --color-coral-500: #ff7a59;
-  --color-coral-600: #ee5f3c;
-  --color-mint-100: #dcf7ec;
-  --color-mint-500: #12b886;
-  --color-lv-a2: #12b886;
-  --color-lv-b1: #15aabf;
-  --color-lv-b2: #3d6bff;
-  --color-lv-c1: #e64980;
-  --color-ink: #121a33;
-  --color-mute: #5b6478;
-  --color-line: #e6e9f2;
-  --color-paper: #f6f8fd;
+
+  --color-ink: #17152b;
+  --color-ink-2: #2a2745;
+  --color-mute: #5e5a72;
+  --color-line: #e7dfcf;
+  --color-paper: #fbf7ef;
+  --color-paper-2: #f3ecdd;
+
+  --color-brand-50: #f1f0ff;
+  --color-brand-100: #e2dfff;
+  --color-brand-200: #c6c0ff;
+  --color-brand-500: #5b4bff;
+  --color-brand-600: #4433f0;
+  --color-brand-700: #3524c7;
+  --color-brand-900: #1e1670;
+
+  --color-tang-100: #ffe8da;
+  --color-tang-400: #ff8a52;
+  --color-tang-500: #ff6b2c;
+  --color-tang-600: #e05410;
+
+  --color-lime-100: #f1fad6;
+  --color-lime-300: #d6f57d;
+  --color-lime-500: #a3dc2f;
+  --color-lime-700: #4b7300;
+
+  --color-sky-100: #e2f3ff;
+  --color-sky-300: #9fd8ff;
+  --color-sky-700: #075d93;
+
+  --color-lilac-100: #efeaff;
+  --color-lilac-300: #cbbcff;
+
+  --color-butter-100: #fff6d4;
+  --color-butter-300: #ffe27a;
+
+  --color-rose-100: #ffe4ec;
+  --color-rose-500: #f0447c;
+
+  /* CEFR levels */
+  --color-lv-a2: #79c32b;
+  --color-lv-b1: #2fa3ea;
+  --color-lv-b2: #6b5bff;
+  --color-lv-c1: #f0447c;
 }
 
 html {
@@ -40,65 +61,130 @@ html {
 }
 
 body {
-  @apply bg-white font-sans text-ink antialiased;
+  @apply bg-paper font-sans text-ink antialiased;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--color-lime-300);
+  color: var(--color-ink);
 }
 
 @layer components {
   .container-x {
-    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-8;
   }
+
+  /* Cards: a quiet one for everyday content and a "pop" one with an ink outline for highlights */
   .card {
-    @apply rounded-2xl border border-line bg-white p-6 shadow-[0_1px_2px_rgba(18,26,51,0.04),0_4px_16px_-8px_rgba(18,26,51,0.08)];
+    @apply rounded-3xl border border-line bg-white p-6 shadow-[0_1px_0_rgba(23,21,43,0.04),0_10px_30px_-22px_rgba(23,21,43,0.35)];
   }
+  .card-pop {
+    @apply rounded-3xl border-2 border-ink bg-white p-6 shadow-[5px_5px_0_0_var(--color-ink)];
+  }
+
   .btn {
-    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-full bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm shadow-brand-600/20 transition hover:bg-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:opacity-50;
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 border-ink bg-brand-600 px-5 py-2 text-sm font-bold text-white shadow-[3px_3px_0_0_var(--color-ink)] transition duration-150 hover:-translate-y-0.5 hover:shadow-[4px_5px_0_0_var(--color-ink)] active:translate-y-0.5 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:pointer-events-none disabled:opacity-50;
   }
+  /* Colour modifiers: use together with .btn, e.g. "btn btn-accent" */
   .btn-accent {
-    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-full bg-coral-500 px-5 py-2.5 text-sm font-semibold text-white shadow-sm shadow-coral-500/25 transition hover:bg-coral-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral-500 disabled:opacity-50;
+    @apply bg-tang-500 text-ink;
+  }
+  .btn-lime {
+    @apply bg-lime-300 text-ink;
+  }
+  .btn-white {
+    @apply bg-white text-ink;
   }
   .btn-ghost {
-    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-full border border-[#d5dbe8] bg-white px-5 py-2 text-sm font-semibold text-ink transition hover:border-brand-600 hover:text-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500;
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 border-ink bg-white px-5 py-2 text-sm font-bold text-ink transition hover:bg-paper-2 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:opacity-50;
   }
-  .btn-outline-light {
-    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-full border border-white/50 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10;
+  .btn-soft {
+    @apply inline-flex min-h-9 cursor-pointer items-center justify-center gap-1.5 rounded-full border border-line bg-white px-3.5 py-1.5 text-sm font-semibold text-ink transition hover:border-ink;
   }
   .btn-lg {
-    @apply min-h-12 px-7 text-base;
+    @apply min-h-13 px-7 text-base;
   }
   .btn-danger {
-    @apply inline-flex min-h-10 items-center justify-center rounded-full border border-red-200 bg-white px-4 py-2 text-sm font-semibold text-red-700 transition hover:bg-red-50;
+    @apply inline-flex min-h-9 cursor-pointer items-center justify-center rounded-full border border-rose-500/40 bg-white px-3.5 py-1.5 text-sm font-semibold text-rose-500 transition hover:bg-rose-100;
   }
+
   .input {
-    @apply w-full rounded-lg border border-[#cfd8e6] bg-white px-3.5 py-2.5 text-[15px] text-ink placeholder:text-slate-400 focus:border-brand-600 focus:ring-4 focus:ring-brand-100 focus:outline-none;
+    @apply w-full rounded-xl border-2 border-line bg-white px-3.5 py-2.5 text-[15px] text-ink placeholder:text-mute/60 focus:border-ink focus:ring-4 focus:ring-brand-100 focus:outline-none;
   }
   .label {
-    @apply mb-1.5 block text-sm font-semibold text-ink;
+    @apply mb-1.5 block text-sm font-bold text-ink;
   }
+
   .h1 {
-    @apply font-display text-3xl font-semibold tracking-tight sm:text-4xl sm:leading-tight;
+    @apply font-display text-[34px] leading-[1.08] font-semibold tracking-tight sm:text-[44px];
   }
   .h2 {
-    @apply text-lg font-bold tracking-tight;
+    @apply font-display text-xl font-semibold tracking-tight;
   }
   .section-title {
-    @apply font-display text-3xl font-semibold tracking-tight text-ink sm:text-[40px] sm:leading-[1.15] text-balance;
-  }
-  .badge {
-    @apply inline-flex items-center rounded-full px-2.5 py-0.5 font-sans text-xs font-semibold whitespace-nowrap;
+    @apply font-display text-[34px] leading-[1.05] font-semibold tracking-tight text-balance sm:text-[52px];
   }
   .eyebrow {
-    @apply text-sm font-semibold text-coral-600;
+    @apply inline-flex items-center gap-2 text-xs font-extrabold tracking-[0.14em] text-ink uppercase;
   }
-  .level-strip {
-    @apply grid h-1.5 grid-cols-4;
+  .eyebrow::before {
+    content: "";
+    @apply h-2.5 w-2.5 rounded-full bg-tang-500;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 font-sans text-xs font-bold whitespace-nowrap;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border-2 border-ink bg-white px-3 py-1 text-xs font-bold whitespace-nowrap;
+  }
+
+  /* Lime highlighter behind a word */
+  .marker {
+    background: linear-gradient(180deg, transparent 58%, var(--color-lime-300) 58%, var(--color-lime-300) 92%, transparent 92%);
+    padding: 0 0.08em;
   }
   .paper-grid {
-    background-color: #fffdf6;
-    background-image: linear-gradient(rgba(61, 107, 255, 0.08) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(61, 107, 255, 0.08) 1px, transparent 1px);
+    background-color: #fffdf7;
+    background-image: linear-gradient(rgba(68, 51, 240, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(68, 51, 240, 0.08) 1px, transparent 1px);
     background-size: 22px 22px;
   }
-  .prose-article p {
-    @apply mb-5 text-[17px] leading-8 text-slate-700;
+  .dot-grid {
+    background-image: radial-gradient(rgba(23, 21, 43, 0.14) 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+
+  .prose-article > p {
+    @apply mb-6 text-[18px] leading-[1.8] text-ink-2;
+  }
+  .prose-article h2 {
+    @apply mt-12 mb-4 font-display text-[28px] leading-tight font-semibold tracking-tight text-ink;
+  }
+  .prose-article ul {
+    @apply mb-6 list-disc space-y-2 pl-6 text-[17px] leading-8 text-ink-2 marker:text-tang-500;
+  }
+  .prose-article strong {
+    @apply font-bold text-ink;
+  }
+}
+
+@keyframes ticker {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.animate-ticker {
+  animation: ticker 40s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-ticker {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
   }
 }

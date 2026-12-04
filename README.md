@@ -2,7 +2,9 @@
 
 Web học tiếng Anh cho **anenglish.vn**, gồm hai phần:
 
-- **Trang công khai** (ai cũng xem được): trang chủ giới thiệu, bài học English from the News, blog, mục Vinh danh (shout-out) học viên, lộ trình CEFR A2–C1, một nút **Đăng nhập** chung (`/dang-nhap`, tự đưa mỗi người đến đúng trang theo vai trò) và hai trang đăng ký **Học viên** (`/hoc-vien`) và **Giáo viên** (`/giao-vien`).
+**Toàn bộ web và mọi nội dung (trang, bài học, bài viết, vinh danh, nhận xét, dữ liệu mẫu) đều bằng tiếng Anh.** Hướng dẫn này viết bằng tiếng Việt để Vu dễ đọc.
+
+- **Trang công khai** (ai cũng xem được): trang chủ (`/`), thư viện bài học (`/library`, có lọc theo loại, trình độ và ô tìm kiếm), trang bài học có nút **Listen** đọc to, thẻ từ vựng lật được và câu hỏi tự chấm, **Hall of Fame** (`/hall-of-fame`), trang khóa học A2–C1 (`/courses`), bài **kiểm tra trình độ** 12 câu (`/level-test`), một nút **Sign in** chung (`/login`, tự đưa mỗi người đến đúng trang theo vai trò) và hai trang đăng ký **học viên** (`/join`) và **giáo viên** (`/teach`). Địa chỉ tiếng Việt cũ (`/dang-nhap`, `/tin-tuc`...) tự chuyển sang địa chỉ mới.
 - **Khu vực đăng nhập**, chia theo 3 vai trò.
 
 ## Mô hình quản lý
@@ -23,7 +25,7 @@ Bảo mật dùng Supabase Row Level Security và đã kiểm tra bằng bộ te
 2. Mở **SQL Editor → New query**, dán toàn bộ nội dung file `supabase/schema.sql`, bấm **Run**. Chạy lại nhiều lần cũng không sao.
 3. Vào **Authentication → Sign In / Providers**: để **bật** "Allow new users to sign up" (học viên và giáo viên tự đăng ký). Bật **Confirm email** để chặn email giả.
 4. Vào **Authentication → URL Configuration**: đặt **Site URL** là địa chỉ web (tạm thời là tên miền Hostinger cấp, sau này `https://anenglish.vn`), và thêm vào **Redirect URLs**: `https://<địa-chỉ-web>/auth/callback`.
-5. Tạo tài khoản quản trị: mở web, vào **Cổng giáo viên → Đăng ký** bằng email của Vu, bấm link xác nhận trong email. Sau đó chạy trong SQL Editor (thay email):
+5. Tạo tài khoản quản trị: mở web, vào **Teach with us → Apply** (`/teach`) bằng email của Vu, bấm link xác nhận trong email. Sau đó chạy trong SQL Editor (thay email):
 
    ```sql
    update public.profiles
@@ -31,7 +33,7 @@ Bảo mật dùng Supabase Row Level Security và đã kiểm tra bằng bộ te
    where id = (select id from auth.users where email = 'email-cua-vu@example.com');
    ```
 
-   Đăng nhập lại là vào trang **Quản trị**. Không ai tự trở thành quản trị qua form đăng ký được.
+   Đăng nhập lại là vào trang **Admin** (`/admin`). Không ai tự trở thành quản trị qua form đăng ký được.
 
 6. Vào **Project Settings → API Keys** (hoặc **API**) và chép 3 giá trị: Project URL, khóa anon/publishable, khóa service_role/secret. **Khóa service_role là bí mật**, không gửi cho ai, không dán vào code.
 
@@ -44,14 +46,14 @@ Bảo mật dùng Supabase Row Level Security và đã kiểm tra bằng bộ te
    - `NEXT_PUBLIC_SUPABASE_URL`
    - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
    - `SUPABASE_SERVICE_ROLE_KEY`
-   - `STUDENT_EMAIL_DOMAIN` = `hocvien.anenglish.vn`
+   - `STUDENT_EMAIL_DOMAIN` = `students.anenglish.vn`
 5. Bấm **Deploy**. Hostinger cho một tên miền tạm để chạy thử. Khi đã mua **anenglish.vn**, gắn tên miền vào website này (nên dùng `app.anenglish.vn` cho web học).
 
 Mỗi lần có code mới trên GitHub, Hostinger tự build và cập nhật.
 
 ### Bước 2.5 – Dữ liệu mẫu để xem thử (không bắt buộc)
 
-Chạy file `supabase/demo-data.sql` trong SQL Editor. Web sẽ có 3 lớp, 12 học viên, 4 giáo viên (2 người đang chờ duyệt), bài giảng, bài tập, điểm và bài vinh danh. Mọi tài khoản mẫu dùng mật khẩu `Demo@2026`, đăng nhập ở nút **Đăng nhập** trên trang chủ:
+Chạy file `supabase/demo-data.sql` trong SQL Editor. Web sẽ có 3 lớp, 12 học viên, 4 giáo viên (2 người đang chờ duyệt), bài giảng, bài tập, điểm và bài vinh danh. Mọi tài khoản mẫu dùng mật khẩu `Demo@2026`, đăng nhập ở nút **Sign in** trên trang chủ:
 
 | Tài khoản | Vai trò | Vào trang |
 |---|---|---|
@@ -64,11 +66,23 @@ Chạy file `supabase/demo-data.sql` trong SQL Editor. Web sẽ có 3 lớp, 12 
 
 ### Bước 3 – Thử nghiệm
 
-1. Đăng nhập tài khoản quản trị → **Viết bài mới** → chọn "Vinh danh", tích "Đăng ngay" → kiểm tra bài hiện ở trang chủ.
-2. Mở cửa sổ ẩn danh → Cổng giáo viên → đăng ký một giáo viên thử → thấy trang "chờ duyệt". Quay lại Quản trị → **Duyệt**.
-3. Bằng tài khoản giáo viên: tạo lớp, ghi lại **mã vào lớp**, thêm 1 tài liệu và giao 1 bài viết, 1 bài nói.
-4. Cửa sổ ẩn danh khác → Cổng học viên → đăng ký → nhập mã lớp → làm bài, ghi âm, nộp.
-5. Giáo viên chấm → học viên thấy điểm, nhận xét và biểu đồ kỹ năng.
+1. Đăng nhập tài khoản quản trị → **Write a new post** → chọn "Hall of Fame shout-out", tích "Publish on the website now" → kiểm tra bài hiện ở trang chủ.
+2. Mở cửa sổ ẩn danh → **Teach with us** → đăng ký một giáo viên thử → thấy trang "Application received". Quay lại Admin → **Approve**.
+3. Bằng tài khoản giáo viên: tạo lớp, ghi lại **class code**, thêm 1 tài liệu và giao 1 bài viết, 1 bài nói.
+4. Cửa sổ ẩn danh khác → **Start learning** → đăng ký → nhập class code → làm bài, ghi âm, **Hand in**.
+5. Giáo viên chấm (có sẵn **comment bank** để bấm chèn nhận xét) → học viên thấy điểm, nhận xét, streak, điểm thưởng, biểu đồ kỹ năng và bảng xếp hạng lớp.
+
+### Cập nhật database (khi đã cài bản cũ)
+
+Chạy file `supabase/migrations/001-class-leaderboard.sql` trong SQL Editor (thêm bảng xếp hạng cho học viên; học viên chỉ thấy tên gọi, số bài đã nộp và điểm trung bình của bạn cùng lớp, không thấy bài làm). Nếu cài mới thì `schema.sql` đã có sẵn phần này.
+
+### Viết bài học trên web (định dạng bài học)
+
+Trong ô Text của trang **Posts**, để một dòng trống giữa các đoạn và dùng:
+
+- `## Tiêu đề mục`, `- gạch đầu dòng`, `> hộp mẹo`, `**đậm**`, `*nghiêng*`
+- Thẻ từ vựng: `word :: meaning :: example` (mỗi từ một dòng)
+- Câu hỏi tự chấm: dòng `? Câu hỏi`, sau đó các đáp án `( ) sai` và `(x) đúng`
 
 ## Chạy trên máy (dành cho Claude Code)
 
@@ -78,6 +92,8 @@ npm install
 npm run dev                  # http://localhost:3000
 npm run build                # kiểm tra trước khi đẩy lên GitHub
 ```
+
+**Chế độ demo (không cần Supabase):** đặt `NEXT_PUBLIC_DEMO_MODE=1` rồi `npm run build && npm start`. Cả web chạy với dữ liệu mẫu trong `src/lib/demo/fixtures.ts`, đăng nhập bằng tài khoản mẫu với mật khẩu bất kỳ, không lưu gì. Chỉ dùng để xem thử, **không bao giờ bật trên web thật**. Sửa dữ liệu mẫu xong thì chạy `node --experimental-strip-types scripts/build-demo-sql.ts` để cập nhật `supabase/demo-data.sql`.
 
 ## Lưu ý vận hành
 
@@ -89,5 +105,6 @@ npm run build                # kiểm tra trước khi đẩy lên GitHub
 
 ## Lộ trình tiếp theo
 
-- **MVP 2:** rubric gắn Can-do CEFR, bảng xếp hạng nỗ lực trong lớp, huy hiệu, ảnh bìa bài viết, báo cáo PDF.
+- **Đã có (12/2026):** giao diện mới, toàn bộ tiếng Anh, streak + điểm thưởng, bảng xếp hạng lớp cho học viên, biểu đồ tiến bộ, comment bank, bài học có Listen/thẻ từ vựng/quiz tự chấm, kiểm tra trình độ, trang khóa học.
+- **MVP 2:** rubric gắn Can-do CEFR, huy hiệu, ảnh bìa bài viết, bản A2/C1 của cùng một bài báo trên một trang, báo cáo PDF.
 - **MVP 3:** AI gợi ý nhận xét (Claude API), AI Speaking Lab, phiếu đồng ý nghiên cứu, xuất dữ liệu ẩn danh.

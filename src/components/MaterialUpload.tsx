@@ -13,9 +13,9 @@ export default function MaterialUpload({ classId }: { classId: string }) {
     const form = e.currentTarget;
     const fd = new FormData(form);
     const file = fd.get("file") as File | null;
-    const title = String(fd.get("title") || "").trim() || file?.name || "Tài liệu";
-    if (!file || file.size === 0) return setMsg("Chọn một file trước.");
-    if (file.size > 50 * 1024 * 1024) return setMsg("File lớn hơn 50 MB. Hãy nén lại hoặc đưa video lên YouTube.");
+    const title = String(fd.get("title") || "").trim() || file?.name || "Material";
+    if (!file || file.size === 0) return setMsg("Please choose a file first.");
+    if (file.size > 50 * 1024 * 1024) return setMsg("That file is bigger than 50 MB. Please compress it, or put videos on YouTube and add the link.");
     setBusy(true);
     setMsg(null);
     const safe = file.name.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^\w.-]+/g, "_");
@@ -24,26 +24,26 @@ export default function MaterialUpload({ classId }: { classId: string }) {
     const { error } = await supabase.storage.from("materials").upload(path, file);
     if (error) {
       setBusy(false);
-      return setMsg(`Tải lên thất bại: ${error.message}`);
+      return setMsg(`Upload failed: ${error.message}`);
     }
     await recordFileMaterial(classId, title, path);
     form.reset();
     setBusy(false);
-    setMsg("Đã tải lên.");
+    setMsg("Uploaded.");
   }
 
   return (
     <form onSubmit={onSubmit} className="grid gap-3 sm:grid-cols-3 sm:items-end">
       <div>
-        <label className="label">Tên tài liệu</label>
-        <input className="input" name="title" placeholder="VD: Unit 1 – Worksheet" />
+        <label className="label">Title</label>
+        <input className="input" name="title" placeholder="e.g. Unit 1 worksheet" />
       </div>
       <div>
-        <label className="label">File (PDF, ảnh, audio...)</label>
+        <label className="label">File (PDF, image, audio…)</label>
         <input className="input" type="file" name="file" />
       </div>
-      <button className="btn" disabled={busy}>{busy ? "Đang tải..." : "Tải lên"}</button>
-      {msg && <p className="text-sm text-mute sm:col-span-3">{msg}</p>}
+      <button className="btn" disabled={busy}>{busy ? "Uploading…" : "Upload file"}</button>
+      {msg && <p className="text-sm font-semibold text-mute sm:col-span-3">{msg}</p>}
     </form>
   );
 }

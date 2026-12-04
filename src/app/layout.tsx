@@ -1,38 +1,42 @@
 import type { Metadata } from "next";
-import { Be_Vietnam_Pro, Lexend, Patrick_Hand } from "next/font/google";
+import { Fraunces, Patrick_Hand, Plus_Jakarta_Sans } from "next/font/google";
+import DemoBanner from "@/components/DemoBanner";
 import "./globals.css";
 
-const sans = Be_Vietnam_Pro({
-  subsets: ["latin", "vietnamese"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-be-vietnam",
+const sans = Plus_Jakarta_Sans({
+  subsets: ["latin", "latin-ext", "vietnamese"],
+  variable: "--font-jakarta",
   display: "swap",
 });
 
-const display = Lexend({
-  subsets: ["latin", "vietnamese"],
-  weight: ["500", "600", "700"],
-  variable: "--font-lexend",
+const display = Fraunces({
+  subsets: ["latin", "latin-ext", "vietnamese"],
+  style: ["normal", "italic"],
+  axes: ["SOFT", "opsz"],
+  variable: "--font-fraunces",
   display: "swap",
 });
 
 const hand = Patrick_Hand({
-  subsets: ["latin", "vietnamese"],
+  subsets: ["latin", "latin-ext", "vietnamese"],
   weight: "400",
   variable: "--font-patrick",
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: { default: "An English – Học tiếng Anh từ tin tức mỗi tuần", template: "%s · An English" },
+  title: { default: "An English – Learn English from the news, every week", template: "%s · An English" },
   description:
-    "Lớp tiếng Anh theo chuẩn CEFR, bài học cập nhật từ tin tức mỗi tuần, luyện IELTS Speaking và Writing cùng giáo viên và AI.",
+    "CEFR-aligned English classes (A2–C1) built around real news stories. Weekly lessons, teacher feedback on your speaking and writing, and a dashboard that shows your progress.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="vi" className={`${sans.variable} ${display.variable} ${hand.variable}`}>
-      <body className="min-h-screen">{children}</body>
+    <html lang="en" className={`${sans.variable} ${display.variable} ${hand.variable}`}>
+      <body className="min-h-screen">
+        <DemoBanner />
+        {children}
+      </body>
     </html>
   );
 }

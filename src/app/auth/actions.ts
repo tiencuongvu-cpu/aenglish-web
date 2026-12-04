@@ -1,9 +1,11 @@
 "use server";
 
-import { headers } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { homeFor, loginToEmail, type Profile } from "@/lib/auth";
+import { FX_PROFILES } from "@/lib/demo/fixtures";
+import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
 
 export type AuthState = { error?: string; ok?: string } | undefined;
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
@@ -11,12 +13,21 @@ const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
 export async function signIn(_prev: AuthState, formData: FormData): Promise<AuthState> {
   const login = str(formData, "login");
   const password = String(formData.get("password") ?? "");
-  if (!login || !password) return { error: "Vui lòng nhập email (hoặc tên đăng nhập) và mật khẩu." };
+  if (!login || !password) return { error: "Please enter your email (or username) and password." };
+
+  if (DEMO) {
+    const v = login.toLowerCase();
+    const p = FX_PROFILES.find((x) => x.email === v || x.username === v);
+    if (!p) return { error: "Demo mode: use one of the demo accounts shown below." };
+    (await cookies()).set(DEMO_COOKIE, p.id, { path: "/", httpOnly: true, sameSite: "lax" });
+    redirect(homeFor(p));
+  }
+
   const supabase = await createClient();
   const { data, error } = await supabase.auth.signInWithPassword({ email: loginToEmail(login), password });
   if (error || !data.user) {
-    if (error?.message?.toLowerCase().includes("confirm")) return { error: "Bạn cần xác nhận email trước. Hãy kiểm tra hộp thư." };
-    return { error: "Email/tên đăng nhập hoặc mật khẩu không đúng." };
+    if (error?.message?.toLowerCase().includes("confirm")) return { error: "Please confirm your email first. Check your inbox." };
+    return { error: "That email/username or password is not correct." };
   }
   const { data: profile } = await supabase
     .from("profiles")
@@ -31,11 +42,13 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
   const email = str(formData, "email").toLowerCase();
   const password = String(formData.get("password") ?? "");
   const bio = str(formData, "bio");
-  if (!full_name || !email) return { error: "Vui lòng nhập họ tên và email." };
-  if (password.length < 8) return { error: "Mật khẩu cần ít nhất 8 ký tự." };
+  if (!full_name || !email) return { error: "Please enter your full name and email." };
+  if (password.length < 8) return { error: "Your password needs at least 8 characters." };
   if (role === "teacher" && bio.length < 20) {
-    return { error: "Hãy giới thiệu ngắn về bằng cấp, kinh nghiệm dạy (ít nhất 20 ký tự) để quản trị duyệt." };
+    return { error: "Please tell us about your qualifications and teaching experience (at least 20 characters) so the admin can review your application." };
   }
+  if (DEMO) return { ok: "Demo mode: accounts are not created. Sign in with a demo account instead." };
+
   const h = await headers();
   const origin = h.get("origin") ?? `https://${h.get("host")}`;
   const supabase = await createClient();
@@ -48,29 +61,33 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
     },
   });
   if (error) {
-    if (error.message.toLowerCase().includes("registered")) return { error: "Email này đã có tài khoản. Hãy đăng nhập." };
-    return { error: `Không đăng ký được: ${error.message}` };
+    if (error.message.toLowerCase().includes("registered")) return { error: "This email already has an account. Please sign in." };
+    return { error: `We couldn't create your account: ${error.message}` };
   }
   if (data.session) {
-    redirect(role === "student" ? "/student" : "/teacher/cho-duyet");
+    redirect(role === "student" ? "/student" : "/pending");
   }
   return {
     ok:
       role === "student"
-        ? "Đăng ký thành công! Hãy mở email để xác nhận tài khoản, rồi đăng nhập."
-        : "Đã gửi đăng ký! Hãy xác nhận email. Quản trị sẽ duyệt hồ sơ giáo viên của bạn và bạn sẽ dùng được khu vực giáo viên ngay sau đó.",
+        ? "You're in! Open the email we just sent to confirm your account, then sign in."
+        : "Application sent! Please confirm your email. The admin will review your teacher profile, and you can use the teacher area as soon as it is approved.",
   };
 }
 
-export async function signUpStudent(prev: AuthState, formData: FormData) {
+export async function signUpStudent(_prev: AuthState, formData: FormData) {
   return signUp(formData, "student");
 }
 
-export async function signUpTeacher(prev: AuthState, formData: FormData) {
+export async function signUpTeacher(_prev: AuthState, formData: FormData) {
   return signUp(formData, "teacher");
 }
 
 export async function signOut() {
+  if (DEMO) {
+    (await cookies()).delete(DEMO_COOKIE);
+    redirect("/");
+  }
   const supabase = await createClient();
   await supabase.auth.signOut();
   redirect("/");

@@ -6,7 +6,7 @@ import { requireRole } from "@/lib/auth";
 import { KIND_LABEL, postDate } from "@/lib/posts";
 import { deleteDraft } from "../post-actions";
 
-export const metadata = { title: "Bài viết" };
+export const metadata = { title: "My posts" };
 
 export default async function TeacherPosts() {
   const { supabase, user, profile } = await requireRole("teacher");
@@ -19,37 +19,38 @@ export default async function TeacherPosts() {
   return (
     <>
       <AppHeader name={profile.full_name} role={profile.role} />
-      <main className="container-x space-y-8 py-10">
+      <main className="container-x space-y-8 py-8 sm:py-10">
         <div>
-          <p className="eyebrow">Trang chủ An English</p>
-          <h1 className="h1">Bài viết của tôi</h1>
+          <p className="eyebrow">Website posts</p>
+          <h1 className="h1 mt-2">My posts</h1>
           <p className="mt-2 max-w-2xl text-mute">
-            Viết lời vinh danh học viên, bài English from the News hoặc blog. {profile.role === "admin" ? "Bạn là quản trị nên có thể đăng ngay." : "Bài sẽ được quản trị duyệt trước khi hiện trên trang chủ."}
+            Celebrate a student in the Hall of Fame, or write an English from the News lesson or a study tip.{" "}
+            {profile.role === "admin" ? "As the admin, you can publish straight away." : "The admin reviews posts before they appear on the website."}
           </p>
         </div>
-        <section className="card"><PostEditor isAdmin={profile.role === "admin"} /></section>
+        <section className="card-pop"><PostEditor isAdmin={profile.role === "admin"} /></section>
         <section className="card">
-          <h2 className="h2 mb-3">Đã viết</h2>
+          <h2 className="h2 mb-3">Written so far</h2>
           <ul className="divide-y divide-line">
             {(posts ?? []).map((p) => (
               <li key={p.id} className="flex flex-wrap items-center justify-between gap-3 py-3">
                 <div>
-                  <p className="font-medium">{p.title}</p>
+                  <p className="font-semibold">{p.title}</p>
                   <p className="text-xs text-mute">{KIND_LABEL[p.kind as keyof typeof KIND_LABEL] ?? p.kind} · {postDate(p)}</p>
                 </div>
                 <div className="flex items-center gap-3">
                   {p.published ? (
-                    <Link href={`/tin-tuc/${p.slug}`} className="badge bg-green-100 text-green-800">Đã đăng · xem</Link>
+                    <Link href={`/library/${p.slug}`} className="badge bg-lime-300 text-ink">Published · view</Link>
                   ) : (
                     <>
-                      <span className="badge bg-amber-100 text-amber-800">Chờ duyệt</span>
-                      <form action={deleteDraft.bind(null, p.id)}><ConfirmButton message="Xóa bản nháp này?">Xóa</ConfirmButton></form>
+                      <span className="badge bg-butter-300 text-ink">Waiting for review</span>
+                      <form action={deleteDraft.bind(null, p.id)}><ConfirmButton message="Delete this draft?">Delete</ConfirmButton></form>
                     </>
                   )}
                 </div>
               </li>
             ))}
-            {!posts?.length && <li className="py-3 text-mute">Chưa có bài nào.</li>}
+            {!posts?.length && <li className="py-3 text-mute">No posts yet.</li>}
           </ul>
         </section>
       </main>

@@ -1,6 +1,6 @@
--- Xóa toàn bộ dữ liệu mẫu (tài khoản demo, lớp, bài tập, bài nộp, bài viết của tài khoản demo).
--- Dữ liệu thật không bị ảnh hưởng. KHÔNG hoàn tác được.
+-- An English – remove ALL demo data (demo accounts and their classes, tasks, submissions and posts).
+-- Real data is not touched. This CANNOT be undone.
 delete from public.posts
 where author_id in (select id from auth.users where raw_user_meta_data ->> 'demo' = 'true');
 delete from auth.users where raw_user_meta_data ->> 'demo' = 'true';
-select 'Đã xóa dữ liệu mẫu' as ket_qua;
+select 'Demo data removed' as result;

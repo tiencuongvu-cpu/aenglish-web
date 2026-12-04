@@ -1,0 +1,76 @@
+"use client";
+
+import { useState } from "react";
+import type { QuizItem } from "@/lib/lesson";
+
+const LETTERS = "ABCDEFGH";
+
+/** Multiple-choice questions that mark themselves. */
+export default function QuizSet({ items }: { items: QuizItem[] }) {
+  const [picked, setPicked] = useState<(number | null)[]>(items.map(() => null));
+  const [checked, setChecked] = useState(false);
+  const score = picked.filter((p, i) => p != null && items[i].options[p]?.correct).length;
+  const answered = picked.filter((p) => p != null).length;
+
+  return (
+    <div className="not-prose my-8 rounded-3xl border-2 border-ink bg-white p-5 shadow-[5px_5px_0_0_var(--color-ink)] sm:p-7">
+      <ol className="space-y-7">
+        {items.map((q, qi) => (
+          <li key={qi}>
+            <p className="flex gap-3 font-semibold text-ink">
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-ink text-xs text-paper">{qi + 1}</span>
+              <span className="pt-0.5">{q.question}</span>
+            </p>
+            <div className="mt-3 grid gap-2 sm:grid-cols-2">
+              {q.options.map((o, oi) => {
+                const isPicked = picked[qi] === oi;
+                const state = !checked ? (isPicked ? "picked" : "idle") : o.correct ? "right" : isPicked ? "wrong" : "idle";
+                const cls = {
+                  idle: "border-line bg-paper hover:border-ink",
+                  picked: "border-ink bg-brand-50",
+                  right: "border-lime-700 bg-lime-100",
+                  wrong: "border-rose-500 bg-rose-100",
+                }[state];
+                return (
+                  <button
+                    key={oi}
+                    type="button"
+                    disabled={checked}
+                    onClick={() => setPicked((p) => p.map((v, i) => (i === qi ? oi : v)))}
+                    className={`flex cursor-pointer items-start gap-2.5 rounded-xl border-2 px-3 py-2.5 text-left text-[15px] transition disabled:cursor-default ${cls}`}
+                    aria-pressed={isPicked}
+                  >
+                    <span className="mt-px font-bold text-mute">{LETTERS[oi]}</span>
+                    <span className="flex-1">{o.text}</span>
+                    {state === "right" && <span aria-label="correct">✓</span>}
+                    {state === "wrong" && <span aria-label="incorrect">✗</span>}
+                  </button>
+                );
+              })}
+            </div>
+          </li>
+        ))}
+      </ol>
+      <div className="mt-7 flex flex-wrap items-center gap-4 border-t-2 border-dashed border-line pt-5">
+        {checked ? (
+          <>
+            <p className="font-display text-2xl font-semibold">
+              {score}/{items.length} correct {score === items.length ? "🎉" : ""}
+            </p>
+            <p className="text-sm text-mute">{score === items.length ? "Perfect! You understood the story." : "Read the story again and look for the right answers."}</p>
+            <button type="button" className="btn-ghost ml-auto" onClick={() => { setChecked(false); setPicked(items.map(() => null)); }}>
+              Try again
+            </button>
+          </>
+        ) : (
+          <>
+            <p className="text-sm font-semibold text-mute">{answered}/{items.length} answered</p>
+            <button type="button" className="btn ml-auto" disabled={answered === 0} onClick={() => setChecked(true)}>
+              Check my answers
+            </button>
+          </>
+        )}
+      </div>
+    </div>
+  );
+}

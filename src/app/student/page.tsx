@@ -1,29 +1,46 @@
 import Link from "next/link";
 import AppHeader from "@/components/AppHeader";
-import { requireRole } from "@/lib/auth";
+import { SkillBars, Sparkline } from "@/components/Charts";
 import JoinClassForm from "@/components/JoinClassForm";
-import { fmtDate, SKILL_LABEL, youtubeEmbed } from "@/lib/format";
+import { requireRole } from "@/lib/auth";
+import { firstName, fmtDate, relTime, SKILL_COLOR, SKILL_LABEL, SKILLS, youtubeEmbed } from "@/lib/format";
+import type { Post } from "@/lib/posts";
+
+export const metadata = { title: "My dashboard" };
+
+type Cls = { id: string; name: string; level: string; description: string };
+type Board = { student_id: string; display_name: string; submitted: number; avg_pct: number | null };
+
+/** Monday of the week (Vietnam time) as YYYY-MM-DD. */
+function weekKey(d: Date) {
+  const vn = new Date(d.getTime() + 7 * 3600_000);
+  const day = (vn.getUTCDay() + 6) % 7;
+  vn.setUTCDate(vn.getUTCDate() - day);
+  return vn.toISOString().slice(0, 10);
+}
+
+function greeting() {
+  const h = (new Date().getUTCHours() + 7) % 24;
+  return h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
+}
 
 export default async function StudentHome() {
   const { supabase, user, profile } = await requireRole("student");
 
-  const { data: memberships } = await supabase
-    .from("class_members")
-    .select("classes(id, name, level, description)")
-    .eq("student_id", user.id);
-  const classes = (memberships ?? [])
-    .map((m) => m.classes as unknown as { id: string; name: string; level: string; description: string } | null)
-    .filter((c): c is { id: string; name: string; level: string; description: string } => !!c);
+  const { data: memberships } = await supabase.from("class_members").select("classes(id, name, level, description)").eq("student_id", user.id);
+  const classes = (memberships ?? []).map((m) => m.classes as unknown as Cls | null).filter((c): c is Cls => !!c);
   const classIds = classes.map((c) => c.id);
 
-  const [{ data: assignments }, { data: subs }, { data: materials }] = await Promise.all([
+  const [{ data: assignments }, { data: subs }, { data: materials }, { data: latest }, board] = await Promise.all([
     classIds.length
       ? supabase.from("assignments").select("*").in("class_id", classIds).order("due_at", { ascending: true, nullsFirst: false })
       : Promise.resolve({ data: [] as never[] }),
-    supabase.from("submissions").select("assignment_id, score, graded_at, submitted_at").eq("student_id", user.id),
+    supabase.from("submissions").select("assignment_id, score, feedback, graded_at, submitted_at").eq("student_id", user.id),
     classIds.length
       ? supabase.from("materials").select("*").in("class_id", classIds).order("created_at", { ascending: false })
       : Promise.resolve({ data: [] as never[] }),
+    supabase.from("posts").select("*").eq("published", true).eq("kind", "news").order("published_at", { ascending: false }).limit(1),
+    classIds.length ? supabase.rpc("class_leaderboard", { cid: classIds[0] }) : Promise.resolve({ data: null, error: null }),
   ]);
 
   const subBy = new Map((subs ?? []).map((s) => [s.assignment_id, s]));
@@ -34,141 +51,237 @@ export default async function StudentHome() {
     data?.forEach((d) => d.path && d.signedUrl && signed.set(d.path, d.signedUrl));
   }
 
-  // Simple progress summary
   const all = assignments ?? [];
-  const done = all.filter((a) => subBy.has(a.id)).length;
-  const graded = all.filter((a) => subBy.get(a.id)?.score != null);
-  const avg =
-    graded.length > 0
-      ? Math.round(
-          (graded.reduce((t, a) => t + Number(subBy.get(a.id)!.score) / Number(a.max_score), 0) / graded.length) * 100,
-        )
-      : null;
+  const now = Date.now();
+  const todo = all.filter((a) => !subBy.has(a.id));
+  const done = all.length - todo.length;
+  const graded = all
+    .filter((a) => subBy.get(a.id)?.score != null)
+    .map((a) => ({ a, s: subBy.get(a.id)!, pct: Math.round((Number(subBy.get(a.id)!.score) / Number(a.max_score)) * 100) }))
+    .sort((x, y) => String(x.a.due_at ?? x.s.graded_at).localeCompare(String(y.a.due_at ?? y.s.graded_at)));
+  const avg = graded.length ? Math.round(graded.reduce((t, g) => t + g.pct, 0) / graded.length) : null;
+  const points = done * 50 + graded.reduce((t, g) => t + g.pct, 0);
 
-  // Strengths and weaknesses: average % per skill
-  const bySkill = new Map<string, number[]>();
-  for (const a of graded) {
-    const pct = (Number(subBy.get(a.id)!.score) / Number(a.max_score)) * 100;
-    bySkill.set(a.skill, [...(bySkill.get(a.skill) ?? []), pct]);
+  const skillData: Record<string, number | null> = {};
+  for (const s of SKILLS) {
+    const v = graded.filter((g) => g.a.skill === s).map((g) => g.pct);
+    skillData[s] = v.length ? Math.round(v.reduce((x, y) => x + y, 0) / v.length) : null;
   }
-  const skills = [...bySkill.entries()]
-    .map(([skill, v]) => ({ skill, pct: Math.round(v.reduce((x, y) => x + y, 0) / v.length) }))
-    .sort((a, b) => b.pct - a.pct);
-  const todo = all.filter((a) => !subBy.has(a.id)).length;
+
+  // Weekly streak: consecutive weeks (up to this week) with at least one task handed in
+  const weeks = new Set((subs ?? []).map((s) => weekKey(new Date(s.submitted_at))));
+  let streak = 0;
+  const cursor = new Date();
+  if (!weeks.has(weekKey(cursor))) cursor.setUTCDate(cursor.getUTCDate() - 7);
+  while (weeks.has(weekKey(cursor))) {
+    streak++;
+    cursor.setUTCDate(cursor.getUTCDate() - 7);
+  }
+
+  const leaderboard = ((board.data as Board[] | null) ?? [])
+    .sort((a, b) => (b.avg_pct ?? -1) - (a.avg_pct ?? -1) || b.submitted - a.submitted);
+  const myRank = leaderboard.findIndex((b) => b.student_id === user.id) + 1;
+
+  const feedback = [...graded].reverse().filter((g) => g.s.feedback).slice(0, 3);
+  const lesson = (latest as Post[] | null)?.[0];
 
   return (
     <>
       <AppHeader name={profile.full_name} role={profile.role} />
-      <main className="container-x space-y-8 py-10">
-        <div className="flex flex-col gap-6 relative overflow-hidden rounded-3xl bg-brand-600 p-8 text-white shadow-lg shadow-brand-600/20 md:flex-row md:items-end md:justify-between">
-          <div>
-            <p className="text-sm font-medium text-brand-100">Xin chào</p>
-            <h1 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">{profile.full_name || "bạn"}</h1>
-            <p className="mt-2 text-brand-100">
-              {classes.length ? classes.map((c) => `${c.name} (${c.level})`).join(" · ") : "Bạn chưa vào lớp nào. Nhập mã lớp để bắt đầu."}
+      <main className="container-x space-y-8 py-8 sm:py-10">
+        {/* Welcome */}
+        <section className="grid gap-6 lg:grid-cols-[1.5fr_1fr] [&>*]:min-w-0">
+          <div className="relative overflow-hidden rounded-[32px] border-2 border-ink bg-brand-600 p-7 text-white shadow-[6px_6px_0_0_var(--color-ink)] sm:p-9">
+            <p className="font-hand text-2xl text-lime-300">{greeting()},</p>
+            <h1 className="font-display text-4xl font-semibold tracking-tight sm:text-5xl">{firstName(profile.full_name)}!</h1>
+            <p className="mt-3 max-w-lg text-white/85">
+              {classes.length
+                ? todo.length
+                  ? `You have ${todo.length} task${todo.length > 1 ? "s" : ""} to do. Keep your streak alive!`
+                  : "You're all caught up. Why not read this week's story again?"
+                : "You're not in a class yet. Enter the code from your teacher to get started."}
             </p>
-            {todo > 0 && <p className="mt-3 inline-flex rounded-full bg-sun-400 px-3 py-1 text-sm font-bold text-navy">Còn {todo} bài cần làm</p>}
-          </div>
-          <div className="w-full rounded-2xl bg-white p-4 text-ink md:w-80">
-            <JoinClassForm />
-          </div>
-        </div>
-
-        <div className="grid gap-4 sm:grid-cols-3">
-          <div className="card">
-            <p className="text-sm text-mute">Bài đã nộp</p>
-            <p className="mt-1 text-3xl font-bold">{done}<span className="text-lg text-mute">/{all.length}</span></p>
-            <div className="mt-3 h-2 rounded-full bg-paper">
-              <div className="h-2 rounded-full bg-brand-500" style={{ width: `${all.length ? (done / all.length) * 100 : 0}%` }} />
-            </div>
-          </div>
-          <div className="card">
-            <p className="text-sm text-mute">Bài đã chấm</p>
-            <p className="mt-1 text-3xl font-bold">{graded.length}</p>
-          </div>
-          <div className="card">
-            <p className="text-sm text-mute">Điểm trung bình</p>
-            <p className="mt-1 text-3xl font-bold text-brand-600">{avg == null ? "–" : `${avg}%`}</p>
-          </div>
-        </div>
-
-        {skills.length > 0 && (
-          <section className="card space-y-4">
-            <div>
-              <h2 className="h2">Điểm mạnh và điểm cần cải thiện</h2>
-              <p className="text-sm text-mute">Tính từ các bài đã được chấm, theo từng kỹ năng.</p>
-            </div>
-            <ul className="space-y-3">
-              {skills.map((k, i) => (
-                <li key={k.skill} className="grid grid-cols-[7rem_1fr_3rem] items-center gap-3 text-sm">
-                  <span className="font-medium">{SKILL_LABEL[k.skill] ?? k.skill}</span>
-                  <div className="h-2.5 rounded-full bg-paper">
-                    <div
-                      className={`h-2.5 rounded-full ${i === 0 && skills.length > 1 ? "bg-lv-a2" : i === skills.length - 1 && skills.length > 1 ? "bg-coral-500" : "bg-brand-500"}`}
-                      style={{ width: `${k.pct}%` }}
-                    />
-                  </div>
-                  <span className="text-right font-semibold">{k.pct}%</span>
-                </li>
+            <div className="mt-5 flex flex-wrap gap-2">
+              {classes.map((c) => (
+                <span key={c.id} className="chip border-white/0 bg-white text-ink">{c.name} · {c.level}</span>
               ))}
-            </ul>
-          </section>
-        )}
-
-        <section className="card space-y-3">
-          <h2 className="h2">Bài tập</h2>
-          <ul className="divide-y divide-line">
-            {all.map((a) => {
-              const s = subBy.get(a.id);
-              const status = s?.graded_at ? "graded" : s ? "submitted" : "todo";
-              return (
-                <li key={a.id} className="flex flex-wrap items-center justify-between gap-2 py-2">
-                  <Link href={`/student/assignments/${a.id}`} className="font-medium text-brand-600 hover:text-brand-700">{a.title}</Link>
-                  <span className="flex items-center gap-2 text-sm text-mute">
-                    {SKILL_LABEL[a.skill]} · Hạn {fmtDate(a.due_at)}
-                    {status === "todo" && <span className="badge bg-amber-100 text-amber-800">Chưa làm</span>}
-                    {status === "submitted" && <span className="badge bg-brand-100 text-brand-700">Đã nộp</span>}
-                    {status === "graded" && (
-                      <span className="badge bg-green-100 text-green-800">
-                        Đã chấm{s?.score != null ? `: ${s.score}/${a.max_score}` : ""}
-                      </span>
-                    )}
-                  </span>
-                </li>
-              );
-            })}
-            {!all.length && <li className="py-2 text-mute">Chưa có bài tập nào.</li>}
-          </ul>
-        </section>
-
-        <section className="card space-y-4">
-          <h2 className="h2">Tài liệu</h2>
-          <div className="grid gap-4 sm:grid-cols-2">
-            {(materials ?? []).map((m) => {
-              const embed = m.kind === "video" ? youtubeEmbed(m.url) : null;
-              const href = m.storage_path ? signed.get(m.storage_path) : m.url;
-              return (
-                <div key={m.id} className="rounded-lg border border-line p-3">
-                  <p className="font-medium">{m.title}</p>
-                  {embed ? (
-                    <iframe
-                      className="mt-2 aspect-video w-full rounded"
-                      src={embed}
-                      title={m.title}
-                      allow="accelerometer; encrypted-media; picture-in-picture"
-                      allowFullScreen
-                    />
-                  ) : href ? (
-                    <a href={href} target="_blank" rel="noreferrer" className="text-sm text-brand-600 hover:text-brand-700">
-                      {m.kind === "file" ? "Xem / tải về" : "Mở link"}
-                    </a>
-                  ) : null}
+            </div>
+            <div className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {[
+                ["🔥", `${streak}`, `week streak`],
+                ["⭐", points.toLocaleString("en-GB"), "points"],
+                ["🎯", avg == null ? "–" : `${avg}%`, "average"],
+                ["🏆", myRank ? `#${myRank}` : "–", "in class"],
+              ].map(([e, n, t]) => (
+                <div key={t} className="rounded-2xl border-2 border-ink bg-white p-3 text-ink">
+                  <p className="text-xs font-bold text-mute"><span aria-hidden="true">{e}</span> {t}</p>
+                  <p className="mt-0.5 font-display text-3xl font-semibold">{n}</p>
                 </div>
-              );
-            })}
-            {!materials?.length && <p className="text-mute">Chưa có tài liệu.</p>}
+              ))}
+            </div>
+          </div>
+
+          <div className="flex flex-col gap-6">
+            {lesson && (
+              <Link href={`/library/${lesson.slug}`} className="group flex-1 rounded-[28px] border-2 border-ink bg-lime-300 p-6 transition hover:-translate-y-0.5 hover:shadow-[5px_5px_0_0_var(--color-ink)]">
+                <p className="text-xs font-extrabold tracking-[0.12em] uppercase">This week&apos;s story</p>
+                <p className="mt-2 font-display text-2xl leading-tight font-semibold">{lesson.title}</p>
+                <p className="mt-3 text-sm font-bold">Read, listen and take the quiz <span className="inline-block transition group-hover:translate-x-1">→</span></p>
+              </Link>
+            )}
+            <div className="rounded-[28px] border-2 border-ink bg-white p-6">
+              <JoinClassForm />
+            </div>
           </div>
         </section>
+
+        <div className="grid gap-8 lg:grid-cols-[1.5fr_1fr] [&>*]:min-w-0">
+          <div className="space-y-8">
+            {/* To do */}
+            <section className="card">
+              <div className="flex items-center justify-between gap-3">
+                <h2 className="h2 text-2xl">Up next</h2>
+                <span className="text-sm font-bold text-mute">{done}/{all.length} handed in</span>
+              </div>
+              <div className="mt-3 h-3 overflow-hidden rounded-full border-2 border-ink bg-paper">
+                <div className="h-full bg-lime-500" style={{ width: `${all.length ? (done / all.length) * 100 : 0}%` }} />
+              </div>
+              <ul className="mt-5 space-y-3">
+                {todo.map((a) => {
+                  const late = a.due_at && new Date(a.due_at).getTime() < now;
+                  return (
+                    <li key={a.id}>
+                      <Link href={`/student/assignments/${a.id}`} className="group flex items-center gap-4 rounded-2xl border-2 border-ink bg-white p-4 transition hover:bg-paper">
+                        <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border-2 border-ink text-xs font-extrabold ${SKILL_COLOR[a.skill][1]}`}>
+                          {SKILL_LABEL[a.skill].slice(0, 2).toUpperCase()}
+                        </span>
+                        <span className="min-w-0 flex-1">
+                          <span className="block truncate font-bold">{a.title}</span>
+                          <span className="block text-sm text-mute">{SKILL_LABEL[a.skill]} · due {fmtDate(a.due_at)}</span>
+                        </span>
+                        <span className={`badge hidden sm:inline-flex ${late ? "bg-rose-100 text-rose-500" : "bg-butter-300"}`}>{late ? `Late · ${relTime(a.due_at)}` : `Due ${relTime(a.due_at)}`}</span>
+                      </Link>
+                    </li>
+                  );
+                })}
+                {!todo.length && <li className="rounded-2xl bg-lime-100 p-4 font-semibold">Nothing to do right now. Great job! 🎉</li>}
+              </ul>
+            </section>
+
+            {/* Progress */}
+            <section className="grid gap-6 md:grid-cols-2">
+              <div className="card">
+                <h2 className="h2">Strengths and next steps</h2>
+                <p className="mb-5 text-sm text-mute">Your average mark in each skill.</p>
+                <SkillBars data={skillData} />
+              </div>
+              <div className="card flex flex-col">
+                <h2 className="h2">Your results over time</h2>
+                <p className="mb-5 text-sm text-mute">Every marked task, oldest to newest.</p>
+                <Sparkline values={graded.map((g) => g.pct)} />
+                {graded.length > 1 && (
+                  <p className="mt-auto pt-4 text-sm font-semibold">
+                    {graded[graded.length - 1].pct >= graded[0].pct ? "📈 Up " : "📉 Down "}
+                    {Math.abs(graded[graded.length - 1].pct - graded[0].pct)} percentage points since your first marked task.
+                  </p>
+                )}
+              </div>
+            </section>
+
+            {/* All tasks */}
+            <section className="card">
+              <h2 className="h2 text-2xl">All tasks</h2>
+              <ul className="mt-4 divide-y divide-line">
+                {all.map((a) => {
+                  const s = subBy.get(a.id);
+                  return (
+                    <li key={a.id} className="flex flex-wrap items-center justify-between gap-2 py-3">
+                      <Link href={`/student/assignments/${a.id}`} className="font-semibold hover:text-brand-600">{a.title}</Link>
+                      <span className="flex items-center gap-2 text-sm text-mute">
+                        {SKILL_LABEL[a.skill]}
+                        {!s && <span className="badge bg-butter-300 text-ink">To do</span>}
+                        {s && !s.graded_at && <span className="badge bg-sky-100 text-sky-700">Handed in</span>}
+                        {s?.graded_at && <span className="badge bg-lime-300 text-ink">Marked{s.score != null ? ` · ${s.score}/${a.max_score}` : ""}</span>}
+                      </span>
+                    </li>
+                  );
+                })}
+                {!all.length && <li className="py-3 text-mute">No tasks yet.</li>}
+              </ul>
+            </section>
+          </div>
+
+          <div className="space-y-8">
+            {/* Leaderboard */}
+            <section className="card-pop">
+              <div className="flex items-center justify-between">
+                <h2 className="h2">Class leaderboard</h2>
+                <span className="text-2xl" aria-hidden="true">🏆</span>
+              </div>
+              <p className="text-sm text-mute">{classes[0]?.name ?? "Join a class to see it"}</p>
+              <ol className="mt-4 space-y-2">
+                {leaderboard.slice(0, 6).map((b, i) => {
+                  const me = b.student_id === user.id;
+                  return (
+                    <li key={b.student_id} className={`flex items-center gap-3 rounded-2xl px-3 py-2 ${me ? "border-2 border-ink bg-lime-100" : "bg-paper"}`}>
+                      <span className={`flex h-8 w-8 items-center justify-center rounded-full text-sm font-extrabold ${i < 3 ? ["bg-butter-300", "bg-line", "bg-tang-100"][i] : "bg-white"}`}>{i + 1}</span>
+                      <span className="flex-1 truncate font-semibold">{me ? "You" : b.display_name}</span>
+                      <span className="text-xs font-bold text-mute">{b.submitted} tasks</span>
+                      <span className="w-11 text-right font-display text-lg font-semibold">{b.avg_pct == null ? "–" : `${b.avg_pct}%`}</span>
+                    </li>
+                  );
+                })}
+                {!leaderboard.length && <li className="text-sm text-mute">The leaderboard appears once your class has marked work.</li>}
+              </ol>
+            </section>
+
+            {/* Feedback */}
+            <section className="card">
+              <h2 className="h2">Latest feedback</h2>
+              <div className="mt-4 space-y-3">
+                {feedback.map((g) => (
+                  <Link key={g.a.id} href={`/student/assignments/${g.a.id}`} className="block rounded-2xl border-2 border-ink bg-butter-100 p-4 transition hover:-translate-y-0.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <p className="truncate text-sm font-bold">{g.a.title}</p>
+                      <span className="badge bg-white">{g.s.score}/{g.a.max_score}</span>
+                    </div>
+                    <p className="mt-2 line-clamp-3 text-sm leading-6 text-ink-2">{g.s.feedback}</p>
+                  </Link>
+                ))}
+                {!feedback.length && <p className="text-sm text-mute">Your teacher&apos;s comments will appear here.</p>}
+              </div>
+            </section>
+
+            {/* Materials */}
+            <section className="card">
+              <h2 className="h2">Class materials</h2>
+              <ul className="mt-4 space-y-2">
+                {(materials ?? []).map((m) => {
+                  const embed = m.kind === "video" ? youtubeEmbed(m.url) : null;
+                  const href = m.storage_path ? signed.get(m.storage_path) : m.url;
+                  const icon = m.kind === "file" ? "📄" : m.kind === "video" ? "▶️" : "🔗";
+                  return (
+                    <li key={m.id} className="rounded-2xl border border-line bg-paper p-3">
+                      <div className="flex items-center gap-3">
+                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white text-lg" aria-hidden="true">{icon}</span>
+                        <span className="min-w-0 flex-1 text-sm font-semibold">{m.title}</span>
+                        {!embed && href && (
+                          <a href={href} target={href.startsWith("/") ? undefined : "_blank"} rel="noreferrer" className="btn-soft shrink-0">
+                            {m.kind === "file" ? "Download" : "Open"}
+                          </a>
+                        )}
+                      </div>
+                      {embed && (
+                        <iframe className="mt-3 aspect-video w-full rounded-xl border-2 border-ink" src={embed} title={m.title} allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen />
+                      )}
+                    </li>
+                  );
+                })}
+                {!materials?.length && <li className="text-sm text-mute">No materials yet.</li>}
+              </ul>
+            </section>
+          </div>
+        </div>
       </main>
     </>
   );

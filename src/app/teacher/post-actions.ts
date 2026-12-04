@@ -11,9 +11,9 @@ async function ctx() {
   const {
     data: { user },
   } = await supabase.auth.getUser();
-  if (!user) throw new Error("Chưa đăng nhập.");
+  if (!user) throw new Error("You are not signed in.");
   const { data: p } = await supabase.from("profiles").select("role, status").eq("id", user.id).single();
-  if (!p || !["teacher", "admin"].includes(p.role) || p.status !== "active") throw new Error("Không có quyền.");
+  if (!p || !["teacher", "admin"].includes(p.role) || p.status !== "active") throw new Error("You do not have permission to do this.");
   return { supabase, userId: user.id, isAdmin: p.role === "admin" };
 }
 
@@ -21,7 +21,7 @@ async function ctx() {
 export async function savePost(_prev: unknown, formData: FormData) {
   const { supabase, userId, isAdmin } = await ctx();
   const title = str(formData, "title");
-  if (!title) return { error: "Bài viết cần có tiêu đề." };
+  if (!title) return { error: "Your post needs a title." };
   const kind = str(formData, "kind") || "blog";
   const publish = isAdmin && formData.get("publish") === "on";
   const { error } = await supabase.from("posts").insert({
@@ -35,16 +35,16 @@ export async function savePost(_prev: unknown, formData: FormData) {
     published: publish,
     published_at: publish ? new Date().toISOString() : null,
   });
-  if (error) return { error: `Không lưu được: ${error.message}` };
-  revalidatePath("/teacher/bai-viet");
-  revalidatePath("/quan-tri");
+  if (error) return { error: `Could not save: ${error.message}` };
+  revalidatePath("/teacher/posts");
+  revalidatePath("/admin");
   revalidatePath("/");
-  return { ok: publish ? "Đã đăng lên trang chủ." : "Đã lưu bản nháp. Quản trị sẽ duyệt và đăng." };
+  return { ok: publish ? "Published on the website." : "Draft saved. The admin will review and publish it." };
 }
 
 export async function deleteDraft(postId: string) {
   const { supabase } = await ctx();
   await supabase.from("posts").delete().eq("id", postId);
-  revalidatePath("/teacher/bai-viet");
-  revalidatePath("/quan-tri");
+  revalidatePath("/teacher/posts");
+  revalidatePath("/admin");
 }

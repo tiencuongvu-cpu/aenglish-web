@@ -312,6 +312,7 @@ create policy "submission files student own" on storage.objects for all
 
 -- =====================================================================
 -- 7. Starter content: the first news lesson (published) and a blog draft
+--    Lesson text uses the An English lesson format (see src/lib/lesson.ts).
 -- =====================================================================
 insert into public.posts (kind, title, slug, excerpt, body, level, published, published_at)
 values (
@@ -319,7 +320,87 @@ values (
   'Teaching the Teachers: AI Lessons Come to Colombian Classrooms',
   'teaching-the-teachers-ai-colombia',
   '1,600 teachers in Colombia will learn to teach AI. Why start with teachers, not students?',
-  E'Artificial intelligence is changing the way we work, shop and study. But who teaches children how it actually works? In Colombia, the answer will soon be their own teachers.\n\nIn late November, Google.org, the charity arm of Google, announced more than one million US dollars for four projects in Colombia. The biggest of these will train 1,600 school teachers in two northern regions, Atlántico and Bolívar. After the training, the teachers are expected to bring lessons about AI to around 40,000 students.\n\nThe training uses a free programme called Experience AI, which was created by the Raspberry Pi Foundation and Google DeepMind. It gives teachers ready-made lesson plans, slides, worksheets and videos. In Colombia, students aged 11 to 14 will use the Spanish-language version. A local charity, Fundación Pies Descalzos, will organise the project in schools.\n\nWhy train teachers instead of students directly? One teacher can reach dozens of students every year, and keep doing so for many years. Teachers also know their students, their language and their community, so they can explain new ideas in a way that makes sense locally.\n\nThe money will also support other groups. Around 15,000 small businesses will learn how to use AI tools, and 300 young people in the countryside will receive digital skills training.\n\nTraining alone, however, may not be enough to guarantee good teaching. Teachers will also need time, equipment and continued support. Still, the project shows a growing belief that understanding AI should be part of every child''s education, not only something for engineers.\n\nSource of facts: EdTech Innovation Hub, 2 December 2026. Text written by An English.',
+  $lesson$Artificial intelligence is changing the way we work, shop and study. But who teaches children how it actually works? In Colombia, the answer will soon be their own teachers.
+
+In late November, Google.org, the charity arm of Google, announced more than one million US dollars for four projects in Colombia. The biggest of these will train 1,600 school teachers in two northern regions, Atlántico and Bolívar. After the training, the teachers are expected to bring lessons about AI to around 40,000 students.
+
+The training uses a free programme called Experience AI, which was created by the Raspberry Pi Foundation and Google DeepMind. It gives teachers ready-made lesson plans, slides, worksheets and videos. In Colombia, students aged 11 to 14 will use the Spanish-language version. A local charity, Fundación Pies Descalzos, will organise the project in schools.
+
+Why train teachers instead of students directly? One teacher can reach dozens of students every year, and keep doing so for many years. Teachers also know their students, their language and their community, so they can explain new ideas in a way that makes sense locally.
+
+The money will also support other groups. Around 15,000 small businesses will learn how to use AI tools, and 300 young people in the countryside will receive digital skills training.
+
+Training alone, however, may not be enough to guarantee good teaching. Teachers will also need time, equipment and continued support. Still, the project shows a growing belief that understanding AI should be part of every child's education, not only something for engineers.
+
+## Key vocabulary
+
+announce :: to tell the public officially :: Google.org announced more than one million US dollars.
+region :: a large area of a country :: two northern regions, Atlántico and Bolívar
+be expected to :: people think it will happen :: The teachers are expected to bring lessons about AI to students.
+ready-made :: already prepared and ready to use :: ready-made lesson plans
+community :: the people who live in one area :: their language and their community
+equipment :: the tools and machines you need :: time, equipment and continued support
+guarantee :: to make sure something will happen :: Training alone may not be enough to guarantee good teaching.
+belief :: an idea that you think is true :: a growing belief that understanding AI matters
+
+## Check your understanding
+
+? The first paragraph mainly introduces the question of…
+(x) who will teach children how AI works.
+( ) how AI is changing the way people shop.
+( ) why children prefer learning with AI.
+( ) which new jobs engineers will do.
+
+? How many students are the trained teachers expected to reach?
+( ) 1,600
+( ) 15,000
+(x) around 40,000
+( ) 300
+
+? Who created Experience AI?
+( ) Fundación Pies Descalzos
+( ) Google.org on its own
+(x) the Raspberry Pi Foundation and Google DeepMind
+( ) a group of Colombian schools
+
+? According to the writer, one advantage of training teachers is that…
+( ) the training costs nothing.
+(x) one teacher can reach many students over many years.
+( ) students no longer need to study AI themselves.
+( ) schools will not need any equipment.
+
+? In the last paragraph, the writer suggests that…
+( ) the project will certainly succeed.
+(x) teachers will need more than training.
+( ) only engineers really need to understand AI.
+( ) one million dollars is too little money.
+
+## Grammar spot: the passive in news writing
+
+News writers often use the passive when the person who does the action is unknown, obvious or less important than the action itself.
+
+- Experience AI **was created** by the Raspberry Pi Foundation and Google DeepMind.
+- The teachers **are expected** to bring lessons about AI to around 40,000 students.
+- Digital skills training **will be given** to 300 young people.
+
+## Talk about it (IELTS Speaking Part 3)
+
+- Should AI be taught as a separate subject, or as part of other subjects?
+- Who should be responsible for teaching young people about AI: schools, parents or technology companies?
+- Why might teachers in rural areas find it harder to teach about technology?
+- Is it a good idea for technology companies to pay for education projects? Why or why not?
+
+> Useful language: *I'd argue that…* · *On the other hand…* · *It depends on…* · *A good example of this is…*
+
+## Write about it
+
+**IELTS Writing Task 2 (40 minutes, at least 250 words).** Some people think technology companies should pay for training teachers to teach about artificial intelligence. Others believe this should be the responsibility of governments. Discuss both views and give your own opinion.
+
+**B1 option (about 100 words).** Write an article for a school website: "How should young people learn about AI?"
+
+> Submit your writing and a 2-minute speaking recording in your class dashboard. Your teacher will mark it and send feedback.
+
+Source of facts: EdTech Innovation Hub, 2 December 2026. Text written by An English.$lesson$,
   'B1–B2',
   true,
   '2026-12-03T12:00:00+07:00'
@@ -329,10 +410,38 @@ on conflict (slug) do nothing;
 insert into public.posts (kind, title, slug, excerpt, body, published)
 values (
   'blog',
-  'Road to Band 9 – Tuần 1: vì sao 7.5 chưa đủ',
-  'road-to-band-9-tuan-1',
-  'Bản nháp: Vu viết về điểm xuất phát và kế hoạch luyện Speaking, Writing với AI.',
-  'Bản nháp – Vu viết nội dung ở đây trước khi đăng.',
+  'Road to Band 9 – Week 1: why 7.5 is not enough',
+  'road-to-band-9-week-1',
+  'Draft: Vu writes about the starting point and a plan to practise Speaking and Writing with AI.',
+  'Draft – write the post here before publishing.',
   false
 )
 on conflict (slug) do nothing;
+
+-- =====================================================================
+-- 8. Class leaderboard (same as supabase/migrations/001-class-leaderboard.sql)
+-- =====================================================================
+create or replace function public.class_leaderboard(cid uuid)
+returns table (student_id uuid, display_name text, submitted int, avg_pct int)
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select
+    m.student_id,
+    -- Vietnamese names: the last two words are the given name (e.g. "Nguyễn Minh Anh" -> "Minh Anh")
+    array_to_string((regexp_split_to_array(trim(p.full_name), '\s+'))[greatest(array_length(regexp_split_to_array(trim(p.full_name), '\s+'), 1) - 1, 1):], ' '),
+    count(s.id)::int,
+    round(avg(case when s.score is not null then s.score / a.max_score * 100 end))::int
+  from public.class_members m
+  join public.profiles p on p.id = m.student_id
+  left join public.assignments a on a.class_id = m.class_id
+  left join public.submissions s on s.assignment_id = a.id and s.student_id = m.student_id
+  where m.class_id = cid
+    and (public.is_member(cid) or public.owns_class(cid))
+  group by m.student_id, p.full_name;
+$$;
+
+revoke all on function public.class_leaderboard(uuid) from public, anon;
+grant execute on function public.class_leaderboard(uuid) to authenticated;

@@ -18,5 +18,5 @@ export async function GET(request: NextRequest) {
       return NextResponse.redirect(new URL(profile ? homeFor(profile) : "/", url.origin));
     }
   }
-  return NextResponse.redirect(new URL("/hoc-vien?loi=xac-nhan", url.origin));
+  return NextResponse.redirect(new URL("/join?error=confirm", url.origin));
 }

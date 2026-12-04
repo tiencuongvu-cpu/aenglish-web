@@ -3,49 +3,52 @@
 import { useActionState, useState } from "react";
 import { signIn, signUpStudent, signUpTeacher } from "@/app/auth/actions";
 
+export function LoginFields({ usernameHint = true }: { usernameHint?: boolean }) {
+  const [state, action, pending] = useActionState(signIn, undefined);
+  return (
+    <form action={action} className="space-y-4">
+      <div>
+        <label className="label" htmlFor="login">{usernameHint ? "Email or username" : "Email"}</label>
+        <input className="input" id="login" name="login" autoComplete="username" required />
+      </div>
+      <div>
+        <label className="label" htmlFor="password">Password</label>
+        <input className="input" id="password" name="password" type="password" autoComplete="current-password" required />
+      </div>
+      {state?.error && <p className="rounded-xl bg-rose-100 px-3 py-2 text-sm font-semibold text-rose-500">{state.error}</p>}
+      <button className="btn w-full py-3" disabled={pending}>{pending ? "Signing in…" : "Sign in"}</button>
+    </form>
+  );
+}
+
 export default function AuthPanel({ role, notice }: { role: "student" | "teacher"; notice?: string }) {
-  const [tab, setTab] = useState<"login" | "register">("login");
-  const [loginState, loginAction, loginPending] = useActionState(signIn, undefined);
+  const [tab, setTab] = useState<"register" | "login">("register");
   const [regState, regAction, regPending] = useActionState(role === "student" ? signUpStudent : signUpTeacher, undefined);
 
   return (
     <div className="w-full max-w-md">
-      <div className="mb-6 grid grid-cols-2 rounded-xl bg-paper p-1 text-sm font-semibold">
-        {(["login", "register"] as const).map((t) => (
+      <div className="mb-6 grid grid-cols-2 rounded-full border-2 border-ink bg-white p-1 text-sm font-bold">
+        {(["register", "login"] as const).map((t) => (
           <button
             key={t}
             type="button"
             onClick={() => setTab(t)}
-            className={`rounded-lg py-2.5 transition ${tab === t ? "bg-white text-ink shadow-sm" : "text-mute hover:text-ink"}`}
+            className={`cursor-pointer rounded-full py-2.5 transition ${tab === t ? "bg-ink text-paper" : "text-mute hover:text-ink"}`}
           >
-            {t === "login" ? "Đăng nhập" : "Đăng ký"}
+            {t === "login" ? "I have an account" : role === "student" ? "Create account" : "Apply"}
           </button>
         ))}
       </div>
-      {notice && <p className="mb-4 rounded-xl bg-coral-100 px-4 py-3 text-sm text-coral-600">{notice}</p>}
+      {notice && <p className="mb-4 rounded-xl bg-tang-100 px-4 py-3 text-sm font-semibold text-tang-600">{notice}</p>}
 
       {tab === "login" ? (
-        <form action={loginAction} className="space-y-4">
-          <div>
-            <label className="label" htmlFor="login">{role === "student" ? "Email hoặc tên đăng nhập" : "Email"}</label>
-            <input className="input" id="login" name="login" autoComplete="username" required />
-          </div>
-          <div>
-            <label className="label" htmlFor="password">Mật khẩu</label>
-            <input className="input" id="password" name="password" type="password" autoComplete="current-password" required />
-          </div>
-          {loginState?.error && <p className="text-sm text-red-600">{loginState.error}</p>}
-          <button className="btn w-full py-3" disabled={loginPending}>{loginPending ? "Đang đăng nhập..." : "Đăng nhập"}</button>
-          {role === "student" && (
-            <p className="text-xs leading-5 text-mute">Nếu giáo viên đã cấp tài khoản, dùng tên đăng nhập giáo viên đưa cho bạn.</p>
-          )}
-        </form>
+        <LoginFields usernameHint={role === "student"} />
       ) : regState?.ok ? (
-        <div className="rounded-2xl border border-green-200 bg-green-50 p-5 text-sm leading-6 text-green-800">{regState.ok}</div>
+        <div className="rounded-2xl border-2 border-ink bg-lime-100 p-5 leading-7">{regState.ok}</div>
       ) : (
         <form action={regAction} className="space-y-4">
           <div>
-            <label className="label" htmlFor="full_name">Họ và tên</label>
+            <label className="label" htmlFor="full_name">Full name</label>
             <input className="input" id="full_name" name="full_name" autoComplete="name" required />
           </div>
           <div>
@@ -53,29 +56,29 @@ export default function AuthPanel({ role, notice }: { role: "student" | "teacher
             <input className="input" id="email" name="email" type="email" autoComplete="email" required />
           </div>
           <div>
-            <label className="label" htmlFor="new-password">Mật khẩu (ít nhất 8 ký tự)</label>
+            <label className="label" htmlFor="new-password">Password (at least 8 characters)</label>
             <input className="input" id="new-password" name="password" type="password" autoComplete="new-password" minLength={8} required />
           </div>
           {role === "teacher" && (
             <div>
-              <label className="label" htmlFor="bio">Giới thiệu ngắn</label>
+              <label className="label" htmlFor="bio">About you</label>
               <textarea
                 className="input h-28"
                 id="bio"
                 name="bio"
-                placeholder="Bằng cấp, chứng chỉ (IELTS, TESOL...), số năm dạy, trình độ bạn muốn dạy"
+                placeholder="Qualifications (IELTS, TESOL, CELTA…), years of teaching, and the levels you would like to teach"
                 required
               />
             </div>
           )}
-          {regState?.error && <p className="text-sm text-red-600">{regState.error}</p>}
-          <button className="btn w-full py-3" disabled={regPending}>
-            {regPending ? "Đang gửi..." : role === "student" ? "Tạo tài khoản học viên" : "Gửi đăng ký giáo viên"}
+          {regState?.error && <p className="rounded-xl bg-rose-100 px-3 py-2 text-sm font-semibold text-rose-500">{regState.error}</p>}
+          <button className="btn btn-accent w-full py-3" disabled={regPending}>
+            {regPending ? "Sending…" : role === "student" ? "Create my student account" : "Send my application"}
           </button>
           <p className="text-xs leading-5 text-mute">
             {role === "student"
-              ? "Sau khi đăng ký, nhập mã lớp giáo viên đưa để vào lớp. Học viên dưới 18 tuổi cần có sự đồng ý của phụ huynh."
-              : "Tài khoản giáo viên cần quản trị An English duyệt trước khi tạo lớp."}
+              ? "After you sign up, enter the class code from your teacher to join your class. Students under 18 need permission from a parent."
+              : "Teacher accounts are reviewed by the An English admin before you can create classes."}
           </p>
         </form>
       )}

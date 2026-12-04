@@ -1,7 +1,16 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
+
+const PRIVATE = ["/teacher", "/student", "/admin"];
 
 export async function middleware(request: NextRequest) {
+  const path = request.nextUrl.pathname;
+  const isPrivate = PRIVATE.some((p) => path.startsWith(p));
+  if (DEMO) {
+    if (isPrivate && !request.cookies.get(DEMO_COOKIE)) return NextResponse.redirect(new URL("/login", request.url));
+    return NextResponse.next();
+  }
   let response = NextResponse.next({ request });
   const supabase = createServerClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -26,10 +35,9 @@ export async function middleware(request: NextRequest) {
     data: { user },
   } = await supabase.auth.getUser();
 
-  const path = request.nextUrl.pathname;
-  if (!user && (path.startsWith("/teacher") || path.startsWith("/student") || path.startsWith("/quan-tri"))) {
+  if (!user && isPrivate) {
     const url = request.nextUrl.clone();
-    url.pathname = "/dang-nhap";
+    url.pathname = "/login";
     return NextResponse.redirect(url);
   }
   return response;

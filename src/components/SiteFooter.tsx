@@ -1,33 +1,37 @@
 import Link from "next/link";
 import Logo from "./Logo";
 
+const COLS: [string, [string, string][]][] = [
+  ["Learn", [["/library?type=news", "English from the News"], ["/library?type=blog", "Study tips"], ["/courses", "Courses A2–C1"], ["/level-test", "Free level check"]]],
+  ["Community", [["/hall-of-fame", "Hall of Fame"], ["/teach", "Teach with us"]]],
+  ["Account", [["/login", "Sign in"], ["/join", "Create a student account"], ["/teach", "Apply as a teacher"]]],
+];
+
 export default function SiteFooter() {
   return (
-    <footer className="bg-ink text-white">
-      <div className="container-x grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="space-y-4 lg:col-span-2">
+    <footer className="bg-ink text-paper">
+      <div className="container-x grid gap-10 py-16 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
+        <div className="space-y-5">
           <Logo light />
-          <p className="max-w-sm text-sm leading-6 text-white/70">
-            Chương trình tự biên soạn theo khung CEFR, định hướng các kỳ thi Cambridge English và IELTS. Bài học cập nhật từ
-            tin tức mỗi tuần.
+          <p className="max-w-xs text-sm leading-6 text-paper/70">
+            Real stories, real progress. CEFR-aligned English lessons written by our own teachers, with exam practice for Cambridge English and IELTS.
           </p>
+          <p className="font-hand text-xl text-lime-300">A little every week, a long way every year.</p>
         </div>
-        <div className="space-y-2.5 text-sm">
-          <p className="font-bold text-sun-400">Khám phá</p>
-          <Link href="/tin-tuc?loai=news" className="block text-white/75 hover:text-white">English from the News</Link>
-          <Link href="/tin-tuc?loai=blog" className="block text-white/75 hover:text-white">Blog</Link>
-          <Link href="/tin-tuc?loai=shoutout" className="block text-white/75 hover:text-white">Vinh danh học viên</Link>
-        </div>
-        <div className="space-y-2.5 text-sm">
-          <p className="font-bold text-sun-400">Tài khoản</p>
-          <Link href="/dang-nhap" className="block text-white/75 hover:text-white">Đăng nhập</Link>
-          <Link href="/hoc-vien" className="block text-white/75 hover:text-white">Đăng ký học viên</Link>
-          <Link href="/giao-vien" className="block text-white/75 hover:text-white">Đăng ký giáo viên</Link>
-        </div>
+        {COLS.map(([title, links]) => (
+          <div key={title} className="space-y-3 text-sm">
+            <p className="text-xs font-extrabold tracking-[0.14em] text-paper/50 uppercase">{title}</p>
+            {links.map(([href, label]) => (
+              <Link key={label} href={href} className="block text-paper/85 transition hover:text-lime-300">
+                {label}
+              </Link>
+            ))}
+          </div>
+        ))}
       </div>
-      <div className="container-x flex flex-wrap justify-between gap-2 border-t border-white/10 py-5 text-xs text-white/55">
+      <div className="container-x flex flex-wrap justify-between gap-3 border-t border-paper/15 py-6 text-xs text-paper/55">
         <span>© {new Date().getFullYear()} An English · anenglish.vn</span>
-        <span>Cambridge English và IELTS là nhãn hiệu của các tổ chức sở hữu tương ứng.</span>
+        <span>An English is an independent school. Cambridge English and IELTS are trademarks of their respective owners.</span>
       </div>
     </footer>
   );

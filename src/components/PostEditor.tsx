@@ -8,41 +8,57 @@ export default function PostEditor({ isAdmin }: { isAdmin: boolean }) {
   return (
     <form action={action} className="grid gap-4 sm:grid-cols-4">
       <div className="sm:col-span-3">
-        <label className="label" htmlFor="title">Tiêu đề</label>
-        <input className="input" id="title" name="title" required placeholder="VD: Chúc mừng Lan tiến bộ Writing từ 5.5 lên 6.5" />
+        <label className="label" htmlFor="title">Title</label>
+        <input className="input" id="title" name="title" required placeholder="e.g. Congratulations Lan: Writing up from 5.5 to 6.5" />
       </div>
       <div>
-        <label className="label" htmlFor="kind">Loại bài</label>
+        <label className="label" htmlFor="kind">Type</label>
         <select className="input" id="kind" name="kind" defaultValue="shoutout">
-          <option value="shoutout">Vinh danh (shout-out)</option>
+          <option value="shoutout">Hall of Fame shout-out</option>
           <option value="news">English from the News</option>
-          <option value="blog">Blog</option>
+          <option value="blog">Study tip</option>
         </select>
       </div>
       <div className="sm:col-span-3">
-        <label className="label" htmlFor="excerpt">Tóm tắt (hiện trên thẻ ở trang chủ)</label>
+        <label className="label" htmlFor="excerpt">Summary (shown on cards)</label>
         <input className="input" id="excerpt" name="excerpt" />
       </div>
       <div>
-        <label className="label" htmlFor="level">Trình độ (bài tin tức)</label>
-        <input className="input" id="level" name="level" placeholder="VD: B1–B2" />
+        <label className="label" htmlFor="level">Level (lessons and tips)</label>
+        <input className="input" id="level" name="level" placeholder="e.g. B1–B2" />
       </div>
       <div className="sm:col-span-4">
-        <label className="label" htmlFor="body">Nội dung (cách đoạn bằng một dòng trống)</label>
-        <textarea className="input h-48" id="body" name="body" />
+        <label className="label" htmlFor="body">Text</label>
+        <textarea className="input h-72 font-mono text-sm leading-6" id="body" name="body" />
+        <details className="mt-2 rounded-xl bg-paper p-3 text-sm">
+          <summary className="cursor-pointer font-bold">How to add headings, vocabulary cards and quizzes</summary>
+          <pre className="mt-3 overflow-x-auto text-xs leading-6 whitespace-pre-wrap">{`Leave an empty line between paragraphs.
+
+## Key vocabulary
+announce :: to tell the public officially :: Google.org announced the funding.
+region :: a large area of a country :: two northern regions
+
+## Check your understanding
+? Who created Experience AI?
+( ) Google.org on its own
+(x) the Raspberry Pi Foundation and Google DeepMind
+
+- a bullet point
+> A tip box. Use **bold** and *italic* anywhere.`}</pre>
+        </details>
       </div>
       <div className="flex flex-wrap items-center gap-4 sm:col-span-4">
         {isAdmin && (
-          <label className="flex items-center gap-2 text-sm font-medium">
-            <input type="checkbox" name="publish" className="h-4 w-4" /> Đăng ngay lên trang chủ
+          <label className="flex items-center gap-2 text-sm font-bold">
+            <input type="checkbox" name="publish" className="h-4 w-4 accent-brand-600" /> Publish on the website now
           </label>
         )}
-        <button className="btn" disabled={pending}>{pending ? "Đang lưu..." : "Lưu bài viết"}</button>
-        {state?.ok && <span className="text-sm text-green-700">{state.ok}</span>}
-        {state?.error && <span className="text-sm text-red-600">{state.error}</span>}
+        <button className="btn" disabled={pending}>{pending ? "Saving…" : "Save post"}</button>
+        {state?.ok && <span className="text-sm font-semibold text-lime-700">{state.ok}</span>}
+        {state?.error && <span className="text-sm font-semibold text-rose-500">{state.error}</span>}
       </div>
       <p className="text-xs text-mute sm:col-span-4">
-        Vinh danh học viên chỉ khi học viên (và phụ huynh nếu dưới 18 tuổi) đã đồng ý. Không đăng họ tên đầy đủ hoặc ảnh khi chưa được phép.
+        Only celebrate students who (and whose parents, if they are under 18) have agreed. Don&apos;t publish full names or photos without permission. All posts are written in English.
       </p>
     </form>
   );

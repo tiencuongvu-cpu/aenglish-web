@@ -20,6 +20,7 @@ Public site + classroom platform for anenglish.vn. Roles: admin (Vu; approves te
 - Demo mode: `NEXT_PUBLIC_DEMO_MODE=1` swaps Supabase for an in-memory mock (`src/lib/demo/`) with fixtures; sign in as any fixture user with any password. `supabase/demo-data.sql` is GENERATED from the fixtures by `scripts/build-demo-sql.ts`; edit fixtures, then regenerate.
 - `class_leaderboard(cid)` (security definer, migration 001) lets students see their class ranking without reading other students' work.
 - `supabase/demo-data.sql` (generated) seeds demo accounts (metadata `demo: true`, password Demo@2026); `demo-data-remove.sql` deletes them. Remove before real classes start.
+- 2026 news archive: one lesson per week (Jan–Nov 2026) in `content/news-2026/NN-slug.md` (front matter: title, slug, date = Monday of the week, level, excerpt, source). `scripts/build-news-2026.ts` generates `src/lib/content/news-2026.ts` (demo mode) and `supabase/news-2026.sql` (run once on the real site). `/library` groups posts by month once there are more than 9.
 - `posts` table: kinds news/blog/shoutout. Teachers write drafts (`src/app/teacher/post-actions.ts`), only the admin publishes (`src/app/admin/actions.ts`).
 - `src/app/teacher/actions.ts` – all teacher server actions; every one starts with `teacherCtx()`/`teacherClient()` (active teacher or admin), and student account actions check class ownership.
 - Uploads go browser → Supabase Storage directly (`MaterialUpload`, `SubmissionForm`), never through server actions.

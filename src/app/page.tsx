@@ -14,13 +14,13 @@ import { createClient } from "@/lib/supabase/server";
 async function loadPosts(): Promise<Post[]> {
   try {
     const supabase = await createClient();
-    const { data } = await supabase
-      .from("posts")
-      .select("*")
-      .eq("published", true)
-      .order("published_at", { ascending: false })
-      .limit(30);
-    return (data as Post[]) ?? [];
+    // one query per kind, so a long news archive never pushes tips or shout-outs off the page
+    const res = await Promise.all(
+      (["news", "blog", "shoutout"] as const).map((kind) =>
+        supabase.from("posts").select("*").eq("published", true).eq("kind", kind).order("published_at", { ascending: false }).limit(6),
+      ),
+    );
+    return res.flatMap((r) => (r.data as Post[]) ?? []);
   } catch {
     return [];
   }

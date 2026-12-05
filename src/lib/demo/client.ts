@@ -3,6 +3,7 @@
  * previewed with sample data and no database (set NEXT_PUBLIC_DEMO_MODE=1).
  * It supports only the query features this app uses. Nothing is ever saved.
  */
+import { NEWS_2026 } from "@/lib/content/news-2026";
 import { SAMPLE_POSTS } from "@/lib/content/sample-posts";
 import {
   FX_ASSIGNMENTS,
@@ -41,7 +42,24 @@ function db(): Record<string, Row[]> {
       author_id: p.author === "an" ? FX_PROFILES[0].id : FX_PROFILES[1].id,
       published_at: p.published ? iso(-p.hoursAgo) : null,
       created_at: iso(-p.hoursAgo - 1),
-    })),
+    })).concat(
+      // the 2026 news archive (supabase/news-2026.sql on the real site)
+      NEWS_2026.map((l, i) => ({
+        id: `dn000000-0000-4000-8000-${String(i + 1).padStart(12, "0")}`,
+        kind: "news" as const,
+        title: l.title,
+        slug: l.slug,
+        excerpt: l.excerpt,
+        body: l.body,
+        level: l.level,
+        author: "an" as const,
+        published: true,
+        hoursAgo: 0,
+        author_id: FX_PROFILES[0].id,
+        published_at: `${l.date}T00:00:00.000Z`,
+        created_at: `${l.date}T00:00:00.000Z`,
+      })),
+    ),
     messages: [
       { id: "dm000000-0000-4000-8000-000000000001", name: "Hoàng Thị Lan", email: "lan.parent@example.com", topic: "course", body: "Hello, my son is in grade 8 and got 6/12 on your level check. Is there an A2 or B1 class at the weekend? Thank you.", handled: false, created_at: iso(-5) },
       { id: "dm000000-0000-4000-8000-000000000002", name: "Đỗ Minh Quân", email: "quan.do@example.com", topic: "level", body: "I scored 6.0 in IELTS last year and want 7.0 by summer. Which class should I join?", handled: false, created_at: iso(-30) },

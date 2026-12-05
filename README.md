@@ -35,6 +35,8 @@ Bảo mật dùng Supabase Row Level Security và đã kiểm tra bằng bộ te
 
    Đăng nhập lại là vào trang **Admin** (`/admin`). Không ai tự trở thành quản trị qua form đăng ký được.
 
+   **Kho 48 bài đọc báo năm 2026:** sau khi đã có tài khoản admin, chạy file `supabase/news-2026.sql` một lần trong SQL Editor. Web sẽ có sẵn một bài mỗi tuần từ tháng 1 đến hết tháng 11/2026, ghi đúng ngày của tuần đó, tác giả là admin. Chạy lại cũng không sao (bài đã có thì bỏ qua). Bài gốc nằm trong `content/news-2026/`; sửa xong thì chạy `node --experimental-strip-types scripts/build-news-2026.ts` để tạo lại file SQL. Bài tháng 12 là bài Colombia (có sẵn trong `schema.sql`) và các bài tự động hằng tuần.
+
 6. Vào **Project Settings → API Keys** (hoặc **API**) và chép 3 giá trị: Project URL, khóa anon/publishable, khóa service_role/secret. **Khóa service_role là bí mật**, không gửi cho ai, không dán vào code.
 
 ### Bước 2 – Hostinger (đưa web lên mạng)

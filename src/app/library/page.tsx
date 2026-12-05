@@ -15,6 +15,11 @@ function levelsCovered(l: string | null) {
 
 export const metadata = { title: "Lesson library" };
 
+const monthLabel = (iso: string) =>
+  new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric", timeZone: "Asia/Ho_Chi_Minh" }).format(new Date(iso));
+const shortMonth = (label: string) => label.slice(0, 3);
+const anchor = (label: string) => label.toLowerCase().replace(/\s+/g, "-");
+
 type SP = { type?: string; level?: string; q?: string };
 
 export default async function LibraryPage({ searchParams }: { searchParams: Promise<SP> }) {
@@ -30,6 +35,17 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
   const { data } = await query;
   let posts = (data as Post[]) ?? [];
   if (level) posts = posts.filter((p) => levelsCovered(p.level).includes(level));
+
+  // Many lessons (one a week): group them by month, unless the list is short or a search is active.
+  const byMonth = new Map<string, Post[]>();
+  if (!q && posts.length > 9) {
+    for (const p of posts) {
+      const label = monthLabel(p.published_at ?? p.created_at);
+      byMonth.set(label, [...(byMonth.get(label) ?? []), p]);
+    }
+  }
+  const groups = [...byMonth.entries()];
+  const thisYear = String(new Date().getFullYear());
 
   const intro: Record<string, string> = {
     news: "One real story every week, rewritten for your level, with vocabulary, a quiz and speaking and writing tasks.",
@@ -91,11 +107,41 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
           </div>
         </header>
         <div className="container-x py-14">
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {posts.map((p, i) => (
-              <PostCard key={p.id} post={p} index={i} />
-            ))}
-          </div>
+          {groups.length > 1 && (
+            <nav className="mb-10 flex flex-wrap items-center gap-2 text-sm font-semibold" aria-label="Months">
+              <span className="text-mute">Jump to:</span>
+              {groups.map(([label, list]) => (
+                <a key={label} href={`#${anchor(label)}`} className="rounded-full border-2 border-ink bg-white px-3 py-1 transition hover:bg-paper-2" title={`${label}: ${list.length}`}>
+                  {shortMonth(label)} {label.slice(-4) !== thisYear ? label.slice(-4) : ""}
+                </a>
+              ))}
+            </nav>
+          )}
+          {groups.length > 1 ? (
+            <div className="space-y-14">
+              {groups.map(([label, list]) => (
+                <section key={label} id={anchor(label)} className="scroll-mt-24">
+                  <h2 className="flex items-baseline gap-3 border-b-2 border-ink pb-3 font-display text-3xl font-semibold tracking-tight">
+                    {label}
+                    <span className="text-sm font-semibold text-mute">
+                      {list.length} {list.length === 1 ? "post" : "posts"}
+                    </span>
+                  </h2>
+                  <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    {list.map((p, i) => (
+                      <PostCard key={p.id} post={p} index={i} />
+                    ))}
+                  </div>
+                </section>
+              ))}
+            </div>
+          ) : (
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {posts.map((p, i) => (
+                <PostCard key={p.id} post={p} index={i} />
+              ))}
+            </div>
+          )}
           {!posts.length && (
             <div className="card text-center">
               <p className="font-display text-2xl font-semibold">Nothing here yet</p>

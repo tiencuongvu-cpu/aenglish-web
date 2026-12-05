@@ -17,7 +17,7 @@ begin
   -- 1. Accounts (the trigger creates each profile)
   for u in
     select * from (values
-      ('d0000000-0000-4000-8000-000000000001'::uuid, 'an@demo.anenglish.vn', 'An Vũ', null, 'teacher', 'Head teacher at An English. IELTS 8.0, English teacher-training student at the University of Languages and International Studies, VNU Hanoi.'),
+      ('d0000000-0000-4000-8000-000000000001'::uuid, 'an@demo.anenglish.vn', 'An Vũ', null, 'teacher', 'Founder and head teacher of An English. English teacher-training student at the University of Languages and International Studies, VNU Hanoi.'),
       ('d0000000-0000-4000-8000-000000000002', 'ha@demo.anenglish.vn', 'Trần Thu Hà', null, 'teacher', 'Lower-secondary English teacher with four years of experience teaching grades 6–9. TKT certificate.'),
       ('d0000000-0000-4000-8000-000000000003', 'huy@demo.anenglish.vn', 'Lê Quang Huy', null, 'teacher', 'Final-year English teacher-training student, IELTS 8.0 (Speaking 8.5). I would like to run an evening B2 Speaking class.'),
       ('d0000000-0000-4000-8000-000000000004', 'mai@demo.anenglish.vn', 'Phạm Ngọc Mai', null, 'teacher', 'Primary English teacher for three years. I would like to open an A2 class for students in grades 5–6.'),

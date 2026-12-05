@@ -11,7 +11,7 @@ export default function VocabCards({ items }: { items: VocabItem[] }) {
   const [open, setOpen] = useState<Set<number>>(new Set());
   const allOpen = open.size === items.length;
   return (
-    <div className="not-prose my-8">
+    <div data-vocab className="not-prose my-8">
       <div className="mb-4 flex items-center justify-between gap-3">
         <p className="text-sm text-mute">Guess the meaning first, then tap a card to check.</p>
         <button type="button" className="btn-soft" onClick={() => setOpen(allOpen ? new Set() : new Set(items.map((_, i) => i)))}>
@@ -34,14 +34,12 @@ export default function VocabCards({ items }: { items: VocabItem[] }) {
                 </button>
                 <SayButton text={v.word} />
               </div>
-              {shown ? (
-                <div className="mt-2 space-y-1.5 text-[15px]">
-                  <p className="font-semibold text-ink">{v.meaning}</p>
-                  {v.example && <p className="text-mute italic">“{v.example}”</p>}
-                </div>
-              ) : (
-                <p className="mt-2 text-xs font-bold tracking-wide text-ink/50 uppercase">Tap to reveal</p>
-              )}
+              {/* Both parts are always in the page (good for search engines); only one is shown. */}
+              <div className="mt-2 space-y-1.5 text-[15px]" hidden={!shown} data-meaning>
+                <p className="font-semibold text-ink">{v.meaning}</p>
+                {v.example && <p className="text-mute italic">“{v.example}”</p>}
+              </div>
+              <p className="mt-2 text-xs font-bold tracking-wide text-ink/50 uppercase" hidden={shown} data-hint>Tap to reveal</p>
             </div>
           );
         })}

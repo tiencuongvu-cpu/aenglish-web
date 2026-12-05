@@ -76,6 +76,10 @@ Chạy file `supabase/demo-data.sql` trong SQL Editor. Web sẽ có 3 lớp, 12 
 
 Chạy file `supabase/migrations/001-class-leaderboard.sql` trong SQL Editor (thêm bảng xếp hạng cho học viên; học viên chỉ thấy tên gọi, số bài đã nộp và điểm trung bình của bạn cùng lớp, không thấy bài làm). Nếu cài mới thì `schema.sql` đã có sẵn phần này.
 
+Chạy thêm `supabase/migrations/002-contact-messages.sql` (lưu tin nhắn gửi từ trang Contact; chỉ admin đọc được, xem ở trang Admin > Messages).
+
+Khi đã có tên miền và hộp thư: sửa email liên hệ trong `src/lib/content/site.ts` (`CONTACT.email`), và đặt biến môi trường `NEXT_PUBLIC_SITE_URL=https://anenglish.vn` trên Hostinger (dùng cho sitemap và ảnh chia sẻ Facebook/Zalo). Trang About có "lời nhắn của người sáng lập" viết sẵn bằng giọng của bạn ở `src/app/about/page.tsx`, bạn sửa lại cho đúng ý mình.
+
 ### Viết bài học trên web (định dạng bài học)
 
 Trong ô Text của trang **Posts**, để một dòng trống giữa các đoạn và dùng:

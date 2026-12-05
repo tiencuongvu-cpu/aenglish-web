@@ -27,6 +27,7 @@ export function SayButton({ text, label }: { text: string; label?: string }) {
     <button
       type="button"
       onClick={() => speak(text)}
+      data-say={text}
       className="flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-ink bg-white transition hover:bg-lime-300"
       aria-label={label ?? `Listen to "${text}"`}
       title="Listen"
@@ -67,7 +68,7 @@ export function ListenBar({ text }: { text: string }) {
   }
 
   return (
-    <div className="flex flex-wrap items-center gap-3 rounded-2xl border-2 border-ink bg-white p-2.5 pr-4">
+    <div data-listen className="flex flex-wrap items-center gap-3 rounded-2xl border-2 border-ink bg-white p-2.5 pr-4">
       <button type="button" onClick={toggle} className="btn btn-lime min-h-10 px-4" aria-pressed={playing}>
         {playing ? (
           <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>

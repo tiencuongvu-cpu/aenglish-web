@@ -3,7 +3,7 @@ import Logo from "./Logo";
 
 const COLS: [string, [string, string][]][] = [
   ["Learn", [["/library?type=news", "English from the News"], ["/library?type=blog", "Study tips"], ["/courses", "Courses A2–C1"], ["/level-test", "Free level check"]]],
-  ["Community", [["/hall-of-fame", "Hall of Fame"], ["/teach", "Teach with us"]]],
+  ["School", [["/about", "About us"], ["/hall-of-fame", "Hall of Fame"], ["/teach", "Teach with us"], ["/contact", "Contact"]]],
   ["Account", [["/login", "Sign in"], ["/join", "Create a student account"], ["/teach", "Apply as a teacher"]]],
 ];
 
@@ -30,7 +30,11 @@ export default function SiteFooter() {
         ))}
       </div>
       <div className="container-x flex flex-wrap justify-between gap-3 border-t border-paper/15 py-6 text-xs text-paper/55">
-        <span>© {new Date().getFullYear()} An English · anenglish.vn</span>
+        <span className="flex flex-wrap gap-x-4 gap-y-1">
+          <span>© {new Date().getFullYear()} An English · anenglish.vn</span>
+          <Link href="/privacy" className="hover:text-lime-300">Privacy</Link>
+          <Link href="/terms" className="hover:text-lime-300">Terms</Link>
+        </span>
         <span>An English is an independent school. Cambridge English and IELTS are trademarks of their respective owners.</span>
       </div>
     </footer>

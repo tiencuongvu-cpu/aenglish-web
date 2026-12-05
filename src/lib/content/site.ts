@@ -106,3 +106,17 @@ export function levelFromScore(score: number) {
   if (score <= 9) return "B2";
   return "C1";
 }
+
+/** Contact details shown on /contact and in the footer. Change the email once the anenglish.vn mailbox is set up. */
+export const CONTACT = {
+  email: "hello@anenglish.vn",
+  hours: "Monday to Saturday, 9:00 am – 9:00 pm (Vietnam time)",
+  replyTime: "We usually reply within one working day.",
+};
+
+export const MESSAGE_TOPICS = [
+  ["course", "Joining a course"],
+  ["level", "Which level is right for me?"],
+  ["teach", "Teaching with An English"],
+  ["general", "Something else"],
+] as const;

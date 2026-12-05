@@ -6,7 +6,7 @@ import ConfirmButton from "@/components/ConfirmButton";
 import MaterialUpload from "@/components/MaterialUpload";
 import { AddStudentForm, ImportStudentsForm } from "@/components/StudentForms";
 import { requireRole } from "@/lib/auth";
-import { fmtDate, levelColor, SKILL_COLOR, SKILL_LABEL, SKILLS } from "@/lib/format";
+import { fmtDate, initials, levelColor, SKILL_COLOR, SKILL_LABEL, SKILLS } from "@/lib/format";
 import {
   addLinkMaterial,
   addStudent,
@@ -160,11 +160,13 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               const n = a.submissions?.[0]?.count ?? 0;
               return (
                 <li key={a.id}>
-                  <Link href={`/teacher/assignments/${a.id}`} className="flex flex-wrap items-center gap-3 rounded-2xl border border-line bg-paper p-3.5 transition hover:border-ink">
-                    <span className={`badge ${SKILL_COLOR[a.skill][1]} ${SKILL_COLOR[a.skill][2]}`}>{SKILL_LABEL[a.skill]}</span>
-                    <span className="flex-1 font-bold">{a.title}</span>
-                    <span className="text-sm text-mute">Due {fmtDate(a.due_at)}</span>
-                    <span className="badge bg-white">{n}/{students.length} handed in</span>
+                  <Link href={`/teacher/assignments/${a.id}`} className="group flex items-center gap-3 rounded-2xl border border-line bg-paper p-3.5 transition hover:border-ink">
+                    <span className={`badge shrink-0 ${SKILL_COLOR[a.skill][1]} ${SKILL_COLOR[a.skill][2]}`}>{SKILL_LABEL[a.skill]}</span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block font-bold group-hover:text-brand-700">{a.title}</span>
+                      <span className="mt-0.5 block text-sm text-mute">Due {fmtDate(a.due_at)}</span>
+                    </span>
+                    <span className={`badge shrink-0 ${n >= students.length && students.length ? "bg-lime-300 text-ink" : "bg-white"}`}>{n}/{students.length}<span className="hidden sm:inline">&nbsp;handed in</span></span>
                   </Link>
                 </li>
               );
@@ -206,22 +208,41 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
           <h2 className="h2 text-2xl">Students</h2>
           <ul className="divide-y divide-line">
             {students.map((s) => (
-              <li key={s.id} className="flex flex-wrap items-center gap-2 py-3">
-                <form action={updateStudentName.bind(null, id, s.id)} className="flex flex-1 flex-wrap items-center gap-2">
-                  <input className="input max-w-xs" name="full_name" defaultValue={s.full_name} aria-label="Full name" />
-                  {s.username && <span className="text-sm font-semibold text-mute">@{s.username}</span>}
-                  <button className="btn-soft">Save name</button>
-                </form>
-                <form action={resetPassword.bind(null, id, s.id)} className="flex items-center gap-2">
-                  <input className="input w-40" name="password" placeholder="New password" minLength={6} required aria-label="New password" />
-                  <button className="btn-soft">Reset</button>
-                </form>
-                <form action={removeFromClass.bind(null, id, s.id)}>
-                  <ConfirmButton className="btn-soft" message="Remove this student from the class? Their account stays.">Remove</ConfirmButton>
-                </form>
-                <form action={deleteStudent.bind(null, id, s.id)}>
-                  <ConfirmButton message="Delete this account and all its work? This cannot be undone.">Delete</ConfirmButton>
-                </form>
+              <li key={s.id} className="py-3">
+                <details className="group">
+                  <summary className="flex cursor-pointer list-none items-center gap-3">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-ink bg-lilac-100 text-xs font-extrabold">{initials(s.full_name)}</span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate font-bold">{s.full_name}</span>
+                      {s.username && <span className="block text-xs font-semibold text-mute">@{s.username}</span>}
+                    </span>
+                    <span className="btn-soft pointer-events-none group-open:bg-ink group-open:text-paper">Manage</span>
+                  </summary>
+                  <div className="mt-3 grid gap-3 rounded-2xl bg-paper p-4 sm:grid-cols-2">
+                    <form action={updateStudentName.bind(null, id, s.id)} className="space-y-1.5">
+                      <label className="label" htmlFor={`name-${s.id}`}>Full name</label>
+                      <div className="flex gap-2">
+                        <input className="input" id={`name-${s.id}`} name="full_name" defaultValue={s.full_name} />
+                        <button className="btn-soft shrink-0">Save</button>
+                      </div>
+                    </form>
+                    <form action={resetPassword.bind(null, id, s.id)} className="space-y-1.5">
+                      <label className="label" htmlFor={`pw-${s.id}`}>New password</label>
+                      <div className="flex gap-2">
+                        <input className="input" id={`pw-${s.id}`} name="password" placeholder="At least 6 characters" minLength={6} required />
+                        <button className="btn-soft shrink-0">Reset</button>
+                      </div>
+                    </form>
+                    <div className="flex flex-wrap gap-2 sm:col-span-2">
+                      <form action={removeFromClass.bind(null, id, s.id)}>
+                        <ConfirmButton className="btn-soft" message="Remove this student from the class? Their account stays.">Remove from class</ConfirmButton>
+                      </form>
+                      <form action={deleteStudent.bind(null, id, s.id)}>
+                        <ConfirmButton message="Delete this account and all its work? This cannot be undone.">Delete account</ConfirmButton>
+                      </form>
+                    </div>
+                  </div>
+                </details>
               </li>
             ))}
             {!students.length && <li className="py-3 text-mute">No students yet. Share the class code, or add students below.</li>}

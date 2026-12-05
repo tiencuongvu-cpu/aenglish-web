@@ -37,7 +37,7 @@ export default function ShoutoutBoard({ shoutouts }: { shoutouts: Post[] }) {
   return (
     <div id="hall-of-fame" className="relative scroll-mt-28">
       <Star className="absolute -top-7 -left-5 z-20 h-14 w-14 -rotate-12" />
-      <Star className="absolute -right-4 bottom-20 z-20 h-9 w-9 rotate-12" fill="#ff8a52" />
+      <Star className="absolute -right-2 bottom-20 z-20 sm:-right-4 h-9 w-9 rotate-12" fill="#ff8a52" />
       <div className="paper-grid relative rounded-[28px] border-2 border-ink p-5 shadow-[7px_8px_0_0_var(--color-ink)] sm:p-7">
         <div className="flex items-baseline justify-between gap-3">
           <h2 className="font-hand text-[28px] leading-none whitespace-nowrap text-ink sm:text-[34px]">

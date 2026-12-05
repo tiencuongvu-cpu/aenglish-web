@@ -37,3 +37,15 @@ export async function deletePost(postId: string) {
   revalidatePath("/admin");
   revalidatePath("/");
 }
+
+export async function setMessageHandled(messageId: string, handled: boolean) {
+  const supabase = await adminClient();
+  await supabase.from("messages").update({ handled }).eq("id", messageId);
+  revalidatePath("/admin");
+}
+
+export async function deleteMessage(messageId: string) {
+  const supabase = await adminClient();
+  await supabase.from("messages").delete().eq("id", messageId);
+  revalidatePath("/admin");
+}

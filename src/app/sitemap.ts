@@ -1,0 +1,15 @@
+import type { MetadataRoute } from "next";
+import { createClient } from "@/lib/supabase/server";
+
+const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://anenglish.vn";
+
+/** Tells Google which public pages exist (served at /sitemap.xml). */
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const pages = ["", "/library", "/courses", "/level-test", "/hall-of-fame", "/about", "/contact", "/join", "/teach", "/privacy", "/terms"];
+  const supabase = await createClient();
+  const { data: posts } = await supabase.from("posts").select("slug, published_at").eq("published", true);
+  return [
+    ...pages.map((p) => ({ url: `${BASE}${p}`, changeFrequency: "weekly" as const, priority: p === "" ? 1 : 0.7 })),
+    ...(posts ?? []).map((p) => ({ url: `${BASE}/library/${p.slug}`, lastModified: p.published_at ?? undefined, priority: 0.6 })),
+  ];
+}

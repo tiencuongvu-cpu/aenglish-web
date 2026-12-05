@@ -42,6 +42,11 @@ function db(): Record<string, Row[]> {
       published_at: p.published ? iso(-p.hoursAgo) : null,
       created_at: iso(-p.hoursAgo - 1),
     })),
+    messages: [
+      { id: "dm000000-0000-4000-8000-000000000001", name: "Hoàng Thị Lan", email: "lan.parent@example.com", topic: "course", body: "Hello, my son is in grade 8 and got 6/12 on your level check. Is there an A2 or B1 class at the weekend? Thank you.", handled: false, created_at: iso(-5) },
+      { id: "dm000000-0000-4000-8000-000000000002", name: "Đỗ Minh Quân", email: "quan.do@example.com", topic: "level", body: "I scored 6.0 in IELTS last year and want 7.0 by summer. Which class should I join?", handled: false, created_at: iso(-30) },
+      { id: "dm000000-0000-4000-8000-000000000003", name: "Vương Thảo", email: "thao.v@example.com", topic: "general", body: "Love the news lessons! Could you add more about the environment?", handled: true, created_at: iso(-24 * 4) },
+    ],
   };
 }
 
@@ -88,6 +93,8 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
       : data.class_members.filter((m) => m.student_id === uid).map((m) => m.class_id);
   const classOfAssignment = (aid: unknown) => data.assignments.find((a) => a.id === aid)?.class_id;
   switch (table) {
+    case "messages":
+      return false;
     case "posts":
       return row.published === true || row.author_id === uid;
     case "classes":

@@ -154,7 +154,7 @@ export default async function Home() {
 
                 <div className="flex flex-col gap-6">
                   <div className="relative rounded-[28px] border-2 border-ink bg-lime-300 p-7">
-                    <Star className="absolute -top-5 -right-4 h-11 w-11 rotate-12" fill="#fff" />
+                    <Star className="absolute -top-5 -right-2 sm:-right-4 h-11 w-11 rotate-12" fill="#fff" />
                     <p className="text-xs font-extrabold tracking-[0.12em] uppercase">Word of the week</p>
                     <div className="mt-3 flex items-center gap-3">
                       <p className="font-display text-[40px] leading-none font-semibold">{w.word}</p>
@@ -373,12 +373,12 @@ export default async function Home() {
         )}
 
         {/* FAQ */}
-        <section className="border-t-2 border-ink bg-white py-20">
+        <section id="faq" className="scroll-mt-20 border-t-2 border-ink bg-white py-20">
           <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.5fr]">
             <div>
               <p className="eyebrow">Questions</p>
               <h2 className="section-title mt-3">Good to know</h2>
-              <p className="mt-4 text-mute">Can&apos;t find your answer? Ask your teacher in your first lesson, we&apos;re happy to help.</p>
+              <p className="mt-4 text-mute">Can&apos;t find your answer? <Link href="/contact" className="font-semibold text-ink underline decoration-2 underline-offset-4 hover:text-brand-700">Send us a message</Link> and we&apos;ll get back to you within a day.</p>
             </div>
             <div className="space-y-3">
               {FAQ.map((f) => (

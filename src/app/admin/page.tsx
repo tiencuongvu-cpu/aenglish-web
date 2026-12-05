@@ -2,22 +2,29 @@ import Link from "next/link";
 import AppHeader from "@/components/AppHeader";
 import ConfirmButton from "@/components/ConfirmButton";
 import { requireRole } from "@/lib/auth";
-import { initials } from "@/lib/format";
+import { MESSAGE_TOPICS } from "@/lib/content/site";
+import { initials, relTime } from "@/lib/format";
 import { KIND_LABEL, postDate } from "@/lib/posts";
-import { deletePost, setPublished, setTeacherStatus } from "./actions";
+import { deleteMessage, deletePost, setMessageHandled, setPublished, setTeacherStatus } from "./actions";
 
 export const metadata = { title: "Admin" };
+
+type Message = { id: string; name: string; email: string; topic: string; body: string; handled: boolean; created_at: string };
+const TOPIC_LABEL = Object.fromEntries(MESSAGE_TOPICS) as Record<string, string>;
 
 type Person = { id: string; full_name: string; bio: string | null; status: string; created_at: string };
 
 export default async function AdminPage() {
   const { supabase, profile } = await requireRole("admin");
-  const [{ data: teachers }, { count: studentCount }, { count: classCount }, { data: posts }] = await Promise.all([
+  const [{ data: teachers }, { count: studentCount }, { count: classCount }, { data: posts }, { data: msgs }] = await Promise.all([
     supabase.from("profiles").select("id, full_name, bio, status, created_at").eq("role", "teacher").order("created_at", { ascending: false }),
     supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "student"),
     supabase.from("classes").select("id", { count: "exact", head: true }),
     supabase.from("posts").select("id, kind, title, slug, published, published_at, created_at, profiles(full_name)").order("created_at", { ascending: false }),
+    supabase.from("messages").select("id, name, email, topic, body, handled, created_at").order("created_at", { ascending: false }).limit(30),
   ]);
+  const messages = (msgs ?? []) as Message[];
+  const unread = messages.filter((m) => !m.handled);
   const list = (teachers ?? []) as Person[];
   const pending = list.filter((t) => t.status === "pending");
   const others = list.filter((t) => t.status !== "pending");
@@ -30,6 +37,7 @@ export default async function AdminPage() {
     ["Students", studentCount ?? 0, "bg-lime-100"],
     ["Classes", classCount ?? 0, "bg-sky-100"],
     ["Posts to review", drafts.length, drafts.length ? "bg-butter-300" : "bg-white"],
+    ["New messages", unread.length, unread.length ? "bg-rose-100" : "bg-white"],
   ];
 
   const PostRow = ({ p }: { p: (typeof live)[number] }) => (
@@ -69,7 +77,7 @@ export default async function AdminPage() {
           <Link href="/teacher/posts" className="btn">+ Write a new post</Link>
         </div>
 
-        <div className="grid grid-cols-2 gap-4 md:grid-cols-5">
+        <div className="grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-6">
           {stats.map(([label, n, bg]) => (
             <div key={label} className={`rounded-3xl border-2 border-ink p-5 ${bg}`}>
               <p className="text-xs font-bold text-mute">{label}</p>
@@ -110,6 +118,36 @@ export default async function AdminPage() {
             </ul>
           </section>
         </div>
+
+        <section id="messages" className="card scroll-mt-24 space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h2 className="h2 text-2xl">Messages from the Contact page</h2>
+            <span className="badge bg-rose-100 text-ink">{unread.length} new</span>
+          </div>
+          <ul className="grid gap-3 lg:grid-cols-2">
+            {messages.map((m) => (
+              <li key={m.id} className={`rounded-2xl border-2 p-4 ${m.handled ? "border-line bg-paper text-mute" : "border-ink bg-white"}`}>
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <div className="min-w-0">
+                    <p className="font-bold text-ink">{m.name}</p>
+                    <a href={`mailto:${m.email}`} className="text-sm break-all text-brand-700 hover:underline">{m.email}</a>
+                  </div>
+                  <div className="text-right text-xs">
+                    <span className="badge bg-sky-100 text-ink">{TOPIC_LABEL[m.topic] ?? m.topic}</span>
+                    <p className="mt-1 text-mute">{relTime(m.created_at)}</p>
+                  </div>
+                </div>
+                <p className="mt-3 text-sm leading-6 whitespace-pre-wrap">{m.body}</p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  <a href={`mailto:${m.email}?subject=${encodeURIComponent("Re: your message to An English")}`} className="btn min-h-9 px-4">Reply by email</a>
+                  <form action={setMessageHandled.bind(null, m.id, !m.handled)}><button className="btn-soft">{m.handled ? "Mark as new" : "Mark as done"}</button></form>
+                  <form action={deleteMessage.bind(null, m.id)}><ConfirmButton message="Delete this message?">Delete</ConfirmButton></form>
+                </div>
+              </li>
+            ))}
+            {!messages.length && <li className="text-mute">No messages yet.</li>}
+          </ul>
+        </section>
 
         <section className="card space-y-3">
           <h2 className="h2 text-2xl">Published on the website</h2>

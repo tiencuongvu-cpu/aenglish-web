@@ -24,7 +24,11 @@ const hand = Patrick_Hand({
   display: "swap",
 });
 
+export const viewport = { themeColor: "#fbf7ef" };
+
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://anenglish.vn"),
+  openGraph: { siteName: "An English", type: "website", locale: "en_GB" },
   title: { default: "An English – Learn English from the news, every week", template: "%s · An English" },
   description:
     "CEFR-aligned English classes (A2–C1) built around real news stories. Weekly lessons, teacher feedback on your speaking and writing, and a dashboard that shows your progress.",

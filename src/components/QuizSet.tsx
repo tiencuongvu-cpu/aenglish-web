@@ -13,7 +13,7 @@ export default function QuizSet({ items }: { items: QuizItem[] }) {
   const answered = picked.filter((p) => p != null).length;
 
   return (
-    <div className="not-prose my-8 rounded-3xl border-2 border-ink bg-white p-5 shadow-[5px_5px_0_0_var(--color-ink)] sm:p-7">
+    <div data-quiz className="not-prose my-8 rounded-3xl border-2 border-ink bg-white p-5 shadow-[5px_5px_0_0_var(--color-ink)] sm:p-7">
       <ol className="space-y-7">
         {items.map((q, qi) => (
           <li key={qi}>
@@ -39,6 +39,8 @@ export default function QuizSet({ items }: { items: QuizItem[] }) {
                     onClick={() => setPicked((p) => p.map((v, i) => (i === qi ? oi : v)))}
                     className={`flex cursor-pointer items-start gap-2.5 rounded-xl border-2 px-3 py-2.5 text-left text-[15px] transition disabled:cursor-default ${cls}`}
                     aria-pressed={isPicked}
+                    data-q={qi}
+                    data-correct={o.correct ? "1" : undefined}
                   >
                     <span className="mt-px font-bold text-mute">{LETTERS[oi]}</span>
                     <span className="flex-1">{o.text}</span>

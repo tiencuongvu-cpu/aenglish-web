@@ -1,7 +1,7 @@
 import { createServerClient } from "@supabase/ssr";
 import { createClient as createPlainClient } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
-import { createDemoClient } from "@/lib/demo/client";
+import { createDemoClient, SERVICE_UID } from "@/lib/demo/client";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL!;
@@ -40,11 +40,12 @@ function serviceClient(serviceKey: string) {
 }
 
 /**
- * Admin client with the service role key. Server-only. Used ONLY for creating,
- * resetting and deleting student accounts, after checking the caller is a teacher.
+ * Admin client with the service role key. Server-only. Used for creating,
+ * resetting and deleting accounts after checking the caller is a teacher or the admin, and for
+ * saving Pig Talk scores (so students cannot change their own score).
  */
 export function createAdminClient() {
-  if (DEMO) return createDemoClient(null) as unknown as ReturnType<typeof serviceClient>;
+  if (DEMO) return createDemoClient(SERVICE_UID) as unknown as ReturnType<typeof serviceClient>;
   const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!serviceKey) throw new Error("SUPABASE_SERVICE_ROLE_KEY is missing from the environment variables.");
   return serviceClient(serviceKey);

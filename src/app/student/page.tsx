@@ -2,6 +2,8 @@ import Link from "next/link";
 import AppHeader from "@/components/AppHeader";
 import { SkillBars, Sparkline } from "@/components/Charts";
 import JoinClassForm from "@/components/JoinClassForm";
+import { PigFace, PlayPigButton } from "@/components/pig/PigLauncher";
+import { stageOf } from "@/lib/pig/engine";
 import { requireRole } from "@/lib/auth";
 import { firstName, fmtDate, relTime, SKILL_COLOR, SKILL_LABEL, SKILLS, youtubeEmbed } from "@/lib/format";
 import type { Post } from "@/lib/posts";
@@ -42,6 +44,8 @@ export default async function StudentHome() {
     supabase.from("posts").select("*").eq("published", true).eq("kind", "news").order("published_at", { ascending: false }).limit(1),
     classIds.length ? supabase.rpc("class_leaderboard", { cid: classIds[0] }) : Promise.resolve({ data: null, error: null }),
   ]);
+  const { data: pigRow } = await supabase.from("pig_pens").select("pig_name, kg, streak, talks").eq("student_id", user.id).maybeSingle();
+  const pig = pigRow as { pig_name: string; kg: number; streak: number; talks: number } | null;
 
   const subBy = new Map((subs ?? []).map((s) => [s.assignment_id, s]));
   const filePaths = (materials ?? []).filter((m) => m.storage_path).map((m) => m.storage_path as string);
@@ -212,6 +216,22 @@ export default async function StudentHome() {
           </div>
 
           <div className="space-y-8">
+            {/* Pig Talk */}
+            <section className="rounded-3xl border-2 border-ink bg-rose-100 p-6">
+              <div className="flex items-center gap-3">
+                <PigFace className="pig-bob h-12 w-12" />
+                <div>
+                  <h2 className="h2 text-2xl">Pig Talk</h2>
+                  <p className="text-sm text-ink-2">
+                    {pig && pig.talks > 0
+                      ? `${pig.pig_name} weighs ${Number(pig.kg).toFixed(1)} kg (${stageOf(Number(pig.kg)).name})${pig.streak > 1 ? ` · ${pig.streak}-day streak` : ""}.`
+                      : "Take a break: talk about the news and grow your pig."}
+                  </p>
+                </div>
+              </div>
+              <PlayPigButton className="btn btn-accent mt-4 w-full">{pig && pig.talks > 0 ? `Feed ${pig.pig_name}` : "Play now"}</PlayPigButton>
+            </section>
+
             {/* Leaderboard */}
             <section className="card-pop">
               <div className="flex items-center justify-between">

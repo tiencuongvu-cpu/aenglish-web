@@ -1,4 +1,5 @@
 import Link from "next/link";
+import PigBoard from "@/components/pig/PigBoard";
 import PostCard from "@/components/PostCard";
 import { Star } from "@/components/ShoutoutBoard";
 import SiteFooter from "@/components/SiteFooter";
@@ -34,7 +35,11 @@ export default async function HallOfFame() {
               Big scores, brave first recordings, perfect attendance: every week our teachers celebrate students who made real progress.
             </p>
           </div>
-          <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-14">
+            <PigBoard limit={10} />
+          </div>
+          <h2 className="mt-20 text-center font-hand text-5xl">Notes from our teachers</h2>
+          <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {notes.map((p, i) => (
               <PostCard key={p.id} post={p} index={i} />
             ))}

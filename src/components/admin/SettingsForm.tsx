@@ -1,0 +1,248 @@
+"use client";
+
+import { useActionState, useState } from "react";
+import { saveSetting } from "@/app/admin/actions";
+
+/**
+ * One editable section of site text. Plain boxes for single pieces of text, and
+ * lists with Add / Remove / Move up / Move down for things like the FAQ.
+ */
+
+type Field =
+  | { k: string; label: string; type: "text" | "textarea" | "lines" | "checkbox" | "number" | "index1"; help?: string }
+  | { k: string; label: string; type: "select"; options: [string, string][]; help?: string };
+
+type Section = { list?: { item: Field[]; addLabel: string; title: (v: Record<string, unknown>, i: number) => string; blank: Record<string, unknown> }; fields?: Field[] };
+
+const COLORS: [string, string][] = [
+  ["bg-lime-300", "Lime"],
+  ["bg-sky-300", "Sky blue"],
+  ["bg-butter-300", "Butter yellow"],
+  ["bg-lilac-300", "Lilac"],
+  ["bg-tang-400", "Tangerine"],
+  ["bg-rose-100", "Rose"],
+];
+
+const SECTIONS: Record<string, Section> = {
+  home: {
+    fields: [
+      { k: "announcement", label: "Announcement bar (top of the home page)", type: "text", help: "e.g. “Enrolment for the January course is open!” Leave empty to hide it." },
+      { k: "chip", label: "Small label above the headline", type: "text" },
+      { k: "headline", label: "Big headline", type: "text" },
+      { k: "highlight", label: "Word to highlight in the headline", type: "text", help: "Must be a word that appears in the headline. Leave empty for no highlight." },
+      { k: "subline", label: "Text under the headline", type: "textarea" },
+      { k: "ticker", label: "Moving news ticker (one message per line)", type: "lines", help: "This week's story, the word of the week and the newest Hall of Fame note are added automatically." },
+    ],
+  },
+  word: {
+    fields: [
+      { k: "word", label: "Word", type: "text" },
+      { k: "ipa", label: "Pronunciation (IPA)", type: "text", help: "e.g. /ˌɡær.ənˈtiː/" },
+      { k: "type", label: "Word type", type: "text", help: "noun, verb, adjective…" },
+      { k: "level", label: "Level", type: "text" },
+      { k: "meaning", label: "Meaning", type: "text" },
+      { k: "example", label: "Example sentence", type: "textarea" },
+      { k: "slug", label: "Lesson it comes from (web address after /library/, optional)", type: "text" },
+    ],
+  },
+  faq: {
+    list: {
+      item: [
+        { k: "q", label: "Question", type: "text" },
+        { k: "a", label: "Answer", type: "textarea" },
+      ],
+      addLabel: "Add a question",
+      title: (v, i) => `${i + 1}. ${String(v.q || "New question")}`,
+      blank: { q: "", a: "" },
+    },
+  },
+  loop: {
+    list: {
+      item: [
+        { k: "n", label: "Number", type: "text" },
+        { k: "t", label: "Step name", type: "text" },
+        { k: "d", label: "What happens", type: "textarea" },
+        { k: "c", label: "Colour", type: "select", options: COLORS },
+      ],
+      addLabel: "Add a step",
+      title: (v, i) => `${i + 1}. ${String(v.t || "New step")}`,
+      blank: { n: "06", t: "", d: "", c: "bg-lime-300" },
+    },
+  },
+  levels: {
+    list: {
+      item: [
+        { k: "code", label: "Level code", type: "select", options: [["A2", "A2"], ["B1", "B1"], ["B2", "B2"], ["C1", "C1"]] },
+        { k: "name", label: "Name", type: "text" },
+        { k: "tagline", label: "Tagline", type: "text" },
+        { k: "who", label: "Who it is for", type: "textarea" },
+        { k: "exams", label: "Exam focus", type: "text" },
+        { k: "can", label: "By the end you can… (one per line)", type: "lines" },
+        { k: "week", label: "Each week you get… (one per line)", type: "lines" },
+      ],
+      addLabel: "Add a course",
+      title: (v) => `${String(v.code)} · ${String(v.name || "New course")}`,
+      blank: { code: "B1", name: "", tagline: "", who: "", exams: "", can: [], week: [] },
+    },
+  },
+  levelTest: {
+    list: {
+      item: [
+        { k: "q", label: "Question (use ___ for the gap)", type: "text" },
+        { k: "o", label: "Answers (one per line)", type: "lines" },
+        { k: "a", label: "Number of the right answer (1 = first line)", type: "index1" },
+      ],
+      addLabel: "Add a question",
+      title: (v, i) => `${i + 1}. ${String(v.q || "New question")}`,
+      blank: { q: "", o: ["", "", "", ""], a: 0 },
+    },
+  },
+  contact: {
+    fields: [
+      { k: "email", label: "Email address", type: "text" },
+      { k: "hours", label: "Opening hours", type: "text" },
+      { k: "replyTime", label: "How fast you reply", type: "text" },
+    ],
+  },
+  game: {
+    fields: [
+      { k: "enabled", label: "Pig Talk is on", type: "checkbox", help: "Turn off to hide the game everywhere." },
+      { k: "launcher", label: "Show the floating “Pig Talk” button on pages", type: "checkbox", help: "The game is still on /play and in the Hall of Fame when this is off." },
+      { k: "dailyLimit", label: "Answers per student per day that count for the Hall of Fame", type: "number", help: "Stops anyone farming kilograms. After this, students can keep practising for fun." },
+      { k: "pigName", label: "Default name for new pigs", type: "text" },
+    ],
+  },
+};
+
+type V = Record<string, unknown>;
+
+function FieldInput({ f, value, onChange, id }: { f: Field; value: unknown; onChange: (v: unknown) => void; id: string }) {
+  const help = f.help ? <p className="mt-1 text-xs text-mute">{f.help}</p> : null;
+  if (f.type === "checkbox")
+    return (
+      <div>
+        <label className="flex items-center gap-2 font-bold">
+          <input type="checkbox" className="h-5 w-5 accent-brand-600" checked={!!value} onChange={(e) => onChange(e.target.checked)} /> {f.label}
+        </label>
+        {help}
+      </div>
+    );
+  return (
+    <div>
+      <label className="label" htmlFor={id}>{f.label}</label>
+      {f.type === "textarea" ? (
+        <textarea id={id} className="input h-24 leading-6" value={String(value ?? "")} onChange={(e) => onChange(e.target.value)} />
+      ) : f.type === "lines" ? (
+        <textarea
+          id={id}
+          className="input h-28 leading-6"
+          value={Array.isArray(value) ? value.join("\n") : ""}
+          onChange={(e) => onChange(e.target.value.split("\n"))}
+        />
+      ) : f.type === "select" ? (
+        <select id={id} className="input" value={String(value ?? "")} onChange={(e) => onChange(e.target.value)}>
+          {f.options.map(([v, l]) => (
+            <option key={v} value={v}>{l}</option>
+          ))}
+        </select>
+      ) : f.type === "number" ? (
+        <input id={id} type="number" min={1} max={500} className="input w-32" value={Number(value ?? 0)} onChange={(e) => onChange(Number(e.target.value))} />
+      ) : f.type === "index1" ? (
+        <input id={id} type="number" min={1} max={8} className="input w-32" value={Number(value ?? 0) + 1} onChange={(e) => onChange(Math.max(0, Number(e.target.value) - 1))} />
+      ) : (
+        <input id={id} className="input" value={String(value ?? "")} onChange={(e) => onChange(e.target.value)} />
+      )}
+      {help}
+    </div>
+  );
+}
+
+/** Clean lists before saving: drop empty lines. */
+function tidy(v: unknown): unknown {
+  if (Array.isArray(v)) return v.every((x) => typeof x === "string") ? v.map((x) => String(x).trim()).filter(Boolean) : v.map(tidy);
+  if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, tidy(x)]));
+  return v;
+}
+
+export default function SettingsForm({ sectionKey, initial, isDefault }: { sectionKey: string; initial: unknown; isDefault: boolean }) {
+  const section = SECTIONS[sectionKey];
+  const [value, setValue] = useState<unknown>(initial);
+  const [open, setOpen] = useState<number | null>(null);
+  const [state, action, pending] = useActionState(saveSetting.bind(null, sectionKey), undefined);
+  if (!section) return null;
+
+  const list = section.list;
+  const items = (Array.isArray(value) ? value : []) as V[];
+  const setItem = (i: number, patch: V) => setValue(items.map((it, j) => (j === i ? { ...it, ...patch } : it)));
+  const move = (i: number, d: number) => {
+    const j = i + d;
+    if (j < 0 || j >= items.length) return;
+    const next = [...items];
+    [next[i], next[j]] = [next[j], next[i]];
+    setValue(next);
+    setOpen(j);
+  };
+
+  return (
+    <form action={action} className="space-y-4">
+      <input type="hidden" name="value" value={JSON.stringify(tidy(value))} />
+      {section.fields && (
+        <div className="grid gap-4">
+          {section.fields.map((f) => (
+            <FieldInput key={f.k} id={`${sectionKey}-${f.k}`} f={f} value={(value as V)[f.k]} onChange={(v) => setValue({ ...(value as V), [f.k]: v })} />
+          ))}
+        </div>
+      )}
+      {list && (
+        <div className="space-y-2">
+          {items.map((it, i) => (
+            <div key={i} className="rounded-2xl border-2 border-ink bg-paper">
+              <div className="flex items-center gap-2 px-3 py-2">
+                <button type="button" className="min-w-0 flex-1 truncate text-left font-bold" onClick={() => setOpen(open === i ? null : i)} aria-expanded={open === i}>
+                  {open === i ? "▾" : "▸"} {list.title(it, i)}
+                </button>
+                <button type="button" className="rounded-lg px-2 py-1 text-sm hover:bg-white" onClick={() => move(i, -1)} aria-label="Move up" disabled={i === 0}>↑</button>
+                <button type="button" className="rounded-lg px-2 py-1 text-sm hover:bg-white" onClick={() => move(i, 1)} aria-label="Move down" disabled={i === items.length - 1}>↓</button>
+                <button
+                  type="button"
+                  className="rounded-lg px-2 py-1 text-sm font-bold text-rose-500 hover:bg-rose-100"
+                  onClick={() => {
+                    if (confirm("Remove this one?")) {
+                      setValue(items.filter((_, j) => j !== i));
+                      setOpen(null);
+                    }
+                  }}
+                >
+                  Remove
+                </button>
+              </div>
+              {open === i && (
+                <div className="grid gap-3 border-t border-line bg-white p-4">
+                  {list.item.map((f) => (
+                    <FieldInput key={f.k} id={`${sectionKey}-${i}-${f.k}`} f={f} value={it[f.k]} onChange={(v) => setItem(i, { [f.k]: v })} />
+                  ))}
+                </div>
+              )}
+            </div>
+          ))}
+          <button
+            type="button"
+            className="btn-ghost"
+            onClick={() => {
+              setValue([...items, { ...list.blank }]);
+              setOpen(items.length);
+            }}
+          >
+            + {list.addLabel}
+          </button>
+        </div>
+      )}
+      <div className="flex flex-wrap items-center gap-3 border-t border-line pt-4">
+        <button className="btn" disabled={pending}>{pending ? "Saving…" : "Save this section"}</button>
+        {state?.ok && <span className="text-sm font-semibold text-lime-700">{state.ok}</span>}
+        {state?.error && <span className="text-sm font-semibold text-rose-500">{state.error}</span>}
+        {!isDefault && !state && <span className="text-xs text-mute">You have changed this section before.</span>}
+      </div>
+    </form>
+  );
+}

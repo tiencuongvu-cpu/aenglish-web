@@ -18,6 +18,11 @@ export default function PrivacyPage() {
               <li>Your name, and your email address or the username your teacher gave you.</li>
               <li>The classes you join, the work you hand in (text, files and voice recordings), your marks and your teacher&apos;s comments.</li>
               <li>Messages you send us through the Contact page.</li>
+              <li>
+                Pig Talk: your pig&apos;s name and weight, how many answers you gave and your streak. Your browser turns your voice into text (Chrome and Edge use Google&apos;s or Microsoft&apos;s
+                speech service for this); we receive only the text, never the sound, and we don&apos;t keep your answers. If the AI coach is switched on, your answer text is sent to Anthropic (Claude) to be marked.
+                You choose whether your pig appears in the Hall of Fame, with your given name only.
+              </li>
               <li>For teachers: the short introduction you write when you apply.</li>
             </ul>
           ),
@@ -45,7 +50,7 @@ export default function PrivacyPage() {
         {
           id: "cookies",
           title: "Cookies",
-          body: <p>We use one cookie to keep you signed in. We do not use advertising or tracking cookies.</p>,
+          body: <p>We use one cookie to keep you signed in. Pig Talk remembers your settings (and a guest&apos;s pig) in your browser&apos;s local storage. We do not use advertising or tracking cookies.</p>,
         },
         {
           id: "children",

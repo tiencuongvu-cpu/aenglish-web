@@ -1,9 +1,14 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
-import { createClient } from "@/lib/supabase/server";
+import { redirect } from "next/navigation";
+import { DEFAULT_SETTINGS, SETTING_KEYS, type Settings } from "@/lib/content/settings";
+import { NEW_PEN } from "@/lib/pig/engine";
+import { slugify } from "@/lib/posts";
+import { createAdminClient, createClient } from "@/lib/supabase/server";
 
-async function adminClient() {
+/** Every admin action starts here: signed in and the admin. */
+async function adminCtx() {
   const supabase = await createClient();
   const {
     data: { user },
@@ -11,41 +16,206 @@ async function adminClient() {
   if (!user) throw new Error("You are not signed in.");
   const { data: p } = await supabase.from("profiles").select("role").eq("id", user.id).single();
   if (p?.role !== "admin") throw new Error("Only the admin can do this.");
-  return supabase;
+  return { supabase, userId: user.id };
 }
+async function adminClient() {
+  return (await adminCtx()).supabase;
+}
+
+const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
+type Result = { ok?: string; error?: string } | undefined;
+
+function refreshSite() {
+  revalidatePath("/", "layout");
+}
+
+// ---------------------------------------------------------------- teachers & people
 
 export async function setTeacherStatus(teacherId: string, status: "active" | "rejected" | "pending") {
   const supabase = await adminClient();
   await supabase.from("profiles").update({ status }).eq("id", teacherId).eq("role", "teacher");
-  revalidatePath("/admin");
+  revalidatePath("/admin", "layout");
 }
+
+export async function updatePerson(personId: string, _prev: Result, formData: FormData): Promise<Result> {
+  const { supabase, userId } = await adminCtx();
+  const full_name = str(formData, "full_name");
+  const role = str(formData, "role");
+  const status = str(formData, "status");
+  if (!full_name) return { error: "Please enter a name." };
+  if (!["student", "teacher", "admin"].includes(role) || !["active", "pending", "rejected"].includes(status)) return { error: "Unknown role or status." };
+  if (personId === userId && (role !== "admin" || status !== "active")) return { error: "You can't remove your own admin access." };
+  const { error } = await supabase.from("profiles").update({ full_name, role, status, bio: str(formData, "bio") }).eq("id", personId);
+  if (error) return { error: error.message };
+  revalidatePath("/admin", "layout");
+  return { ok: "Saved." };
+}
+
+export async function resetPassword(personId: string, _prev: Result, formData: FormData): Promise<Result> {
+  await adminCtx();
+  const password = str(formData, "password");
+  if (password.length < 8) return { error: "The new password needs at least 8 characters." };
+  const { error } = await createAdminClient().auth.admin.updateUserById(personId, { password });
+  if (error) return { error: error.message };
+  return { ok: "Password changed. Tell the person their new password." };
+}
+
+export async function deleteAccount(personId: string) {
+  const { userId } = await adminCtx();
+  if (personId === userId) throw new Error("You can't delete your own account.");
+  await createAdminClient().auth.admin.deleteUser(personId);
+  revalidatePath("/admin", "layout");
+  redirect("/admin/people");
+}
+
+// ---------------------------------------------------------------- posts
 
 export async function setPublished(postId: string, published: boolean) {
   const supabase = await adminClient();
-  await supabase
-    .from("posts")
-    .update({ published, published_at: published ? new Date().toISOString() : null })
-    .eq("id", postId);
-  revalidatePath("/admin");
-  revalidatePath("/");
-  revalidatePath("/library");
+  await supabase.from("posts").update({ published, published_at: published ? new Date().toISOString() : null }).eq("id", postId);
+  revalidatePath("/admin", "layout");
+  refreshSite();
 }
 
 export async function deletePost(postId: string) {
   const supabase = await adminClient();
   await supabase.from("posts").delete().eq("id", postId);
-  revalidatePath("/admin");
-  revalidatePath("/");
+  revalidatePath("/admin", "layout");
+  refreshSite();
 }
+
+/** Create or update any post. id "new" creates one. */
+export async function savePostAdmin(id: string, _prev: Result, formData: FormData): Promise<Result> {
+  const { supabase, userId } = await adminCtx();
+  const title = str(formData, "title");
+  if (!title) return { error: "The post needs a title." };
+  const kind = str(formData, "kind");
+  if (!["news", "blog", "shoutout"].includes(kind)) return { error: "Choose a type." };
+  let slug = slugify(str(formData, "slug") || title);
+  const { data: clash } = await supabase.from("posts").select("id").eq("slug", slug).maybeSingle();
+  if (clash && clash.id !== id) slug = `${slug}-${Date.now().toString(36).slice(-4)}`;
+  const published = formData.get("published") === "on";
+  const dateField = str(formData, "published_at");
+  const row = {
+    kind,
+    title,
+    slug,
+    excerpt: str(formData, "excerpt"),
+    body: String(formData.get("body") ?? "").replace(/\r\n/g, "\n").trim(),
+    level: str(formData, "level") || null,
+    published,
+    published_at: published ? (dateField ? new Date(`${dateField}T08:00:00+07:00`).toISOString() : new Date().toISOString()) : null,
+  };
+  if (id === "new") {
+    const { data, error } = await supabase.from("posts").insert({ ...row, author_id: userId }).select("id").single();
+    if (error) return { error: `Could not save: ${error.message}` };
+    revalidatePath("/admin", "layout");
+    refreshSite();
+    redirect(`/admin/posts/${(data as { id: string }).id}?saved=1`);
+  }
+  const { error } = await supabase.from("posts").update(row).eq("id", id);
+  if (error) return { error: `Could not save: ${error.message}` };
+  revalidatePath("/admin", "layout");
+  refreshSite();
+  return { ok: published ? "Saved and live on the website." : "Saved as a draft (not on the website yet)." };
+}
+
+// ---------------------------------------------------------------- classes
+
+export async function updateClass(classId: string, _prev: Result, formData: FormData): Promise<Result> {
+  const supabase = await adminClient();
+  const name = str(formData, "name");
+  if (!name) return { error: "The class needs a name." };
+  const teacher_id = str(formData, "teacher_id");
+  const { error } = await supabase
+    .from("classes")
+    .update({ name, level: str(formData, "level") || "B1", description: str(formData, "description"), ...(teacher_id ? { teacher_id } : {}) })
+    .eq("id", classId);
+  if (error) return { error: error.message };
+  revalidatePath("/admin", "layout");
+  return { ok: "Saved." };
+}
+
+export async function deleteClassAdmin(classId: string) {
+  const supabase = await adminClient();
+  await supabase.from("classes").delete().eq("id", classId);
+  revalidatePath("/admin", "layout");
+}
+
+// ---------------------------------------------------------------- messages
 
 export async function setMessageHandled(messageId: string, handled: boolean) {
   const supabase = await adminClient();
   await supabase.from("messages").update({ handled }).eq("id", messageId);
-  revalidatePath("/admin");
+  revalidatePath("/admin", "layout");
 }
 
 export async function deleteMessage(messageId: string) {
   const supabase = await adminClient();
   await supabase.from("messages").delete().eq("id", messageId);
-  revalidatePath("/admin");
+  revalidatePath("/admin", "layout");
+}
+
+// ---------------------------------------------------------------- site text
+
+/** Save one section of site text. The form sends it as JSON in the field "value". */
+export async function saveSetting(key: string, _prev: Result, formData: FormData): Promise<Result> {
+  const supabase = await adminClient();
+  if (!SETTING_KEYS.includes(key as keyof Settings)) return { error: "Unknown section." };
+  let value: unknown;
+  try {
+    value = JSON.parse(String(formData.get("value") ?? ""));
+  } catch {
+    return { error: "Something went wrong reading the form. Please try again." };
+  }
+  const def = DEFAULT_SETTINGS[key as keyof Settings];
+  if (Array.isArray(def) !== Array.isArray(value) || typeof value !== "object" || value === null) return { error: "That doesn't look right. Please try again." };
+  const { error } = await supabase.from("site_settings").upsert({ key, value, updated_at: new Date().toISOString() }, { onConflict: "key" });
+  if (error) return { error: error.message.includes("site_settings") ? "Run supabase/migrations/003 in Supabase first (see README)." : error.message };
+  refreshSite();
+  return { ok: "Saved. The website shows the new text now." };
+}
+
+export async function resetSetting(key: string) {
+  const supabase = await adminClient();
+  if (!SETTING_KEYS.includes(key as keyof Settings)) return;
+  await supabase.from("site_settings").delete().eq("key", key);
+  refreshSite();
+  redirect(`/admin/site?reset=${Date.now().toString(36)}#${key}`);
+}
+
+// ---------------------------------------------------------------- Pig Talk
+
+export async function setPigHidden(studentId: string, hidden: boolean) {
+  const supabase = await adminClient();
+  await supabase.from("pig_pens").update({ hidden }).eq("student_id", studentId);
+  revalidatePath("/admin/game");
+  revalidatePath("/hall-of-fame");
+  revalidatePath("/");
+}
+
+export async function resetPig(studentId: string) {
+  const supabase = await adminClient();
+  const fresh = NEW_PEN();
+  await supabase
+    .from("pig_pens")
+    .update({ kg: fresh.kg, best_kg: fresh.kg, talks: 0, week_gain: 0, streak: 0, day_answers: 0, last_answer: "" })
+    .eq("student_id", studentId);
+  revalidatePath("/admin/game");
+  revalidatePath("/hall-of-fame");
+  revalidatePath("/");
+}
+
+export async function renamePig(studentId: string, formData: FormData) {
+  const supabase = await adminClient();
+  const name = str(formData, "pig_name").slice(0, 24);
+  if (!name) return;
+  await supabase.from("pig_pens").update({ pig_name: name }).eq("student_id", studentId);
+  revalidatePath("/admin/game");
+  revalidatePath("/hall-of-fame");
+}
+
+export async function deletePostAndReturn(postId: string) {
+  await deletePost(postId);
+  redirect("/admin/posts");
 }

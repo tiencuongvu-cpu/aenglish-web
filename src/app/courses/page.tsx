@@ -1,12 +1,13 @@
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
-import { LEVEL_INFO } from "@/lib/content/site";
+import { getSettings } from "@/lib/content/settings";
 import { levelColor } from "@/lib/format";
 
 export const metadata = { title: "Courses A2–C1" };
 
-export default function CoursesPage() {
+export default async function CoursesPage() {
+  const { levels: LEVEL_INFO } = await getSettings();
   return (
     <>
       <SiteHeader />

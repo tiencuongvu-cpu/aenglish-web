@@ -1,7 +1,8 @@
 /**
  * Demo mode: a tiny in-memory stand-in for the Supabase client, so the whole site can be
  * previewed with sample data and no database (set NEXT_PUBLIC_DEMO_MODE=1).
- * It supports only the query features this app uses. Nothing is ever saved.
+ * It supports only the query features this app uses. Changes are kept in memory until the
+ * server restarts, so the admin pages and the game can be tried out; nothing reaches a database.
  */
 import { NEWS_2026 } from "@/lib/content/news-2026";
 import { SAMPLE_POSTS } from "@/lib/content/sample-posts";
@@ -60,6 +61,8 @@ function db(): Record<string, Row[]> {
         created_at: `${l.date}T00:00:00.000Z`,
       })),
     ),
+    pig_pens: demoPens(),
+    site_settings: [],
     messages: [
       { id: "dm000000-0000-4000-8000-000000000001", name: "Hoàng Thị Lan", email: "lan.parent@example.com", topic: "course", body: "Hello, my son is in grade 8 and got 6/12 on your level check. Is there an A2 or B1 class at the weekend? Thank you.", handled: false, created_at: iso(-5) },
       { id: "dm000000-0000-4000-8000-000000000002", name: "Đỗ Minh Quân", email: "quan.do@example.com", topic: "level", body: "I scored 6.0 in IELTS last year and want 7.0 by summer. Which class should I join?", handled: false, created_at: iso(-30) },
@@ -67,6 +70,49 @@ function db(): Record<string, Row[]> {
     ],
   };
 }
+
+/** Monday of this week in Vietnam time, as YYYY-MM-DD (same rule as the real database). */
+export function vnWeekKey(d = new Date()) {
+  const vn = new Date(d.getTime() + 7 * HOUR);
+  vn.setUTCDate(vn.getUTCDate() - ((vn.getUTCDay() + 6) % 7));
+  return vn.toISOString().slice(0, 10);
+}
+function vnDay(offsetDays = 0) {
+  return new Date(Date.now() + 7 * HOUR + offsetDays * 24 * HOUR).toISOString().slice(0, 10);
+}
+
+/** A few students already playing Pig Talk, so the Hall of Fame board has something on it. */
+function demoPens(): Row[] {
+  const seed: [number, string, number, number, number, number][] = [
+    // student no., pig name, kg, talks, kg gained this week, streak
+    [1, "Truffle", 46.5, 61, 9.5, 6],
+    [3, "Pork Chop", 38, 52, 12, 9],
+    [5, "Bun", 27.5, 33, 4.5, 3],
+    [2, "Sir Oinks", 21, 30, 6, 2],
+    [7, "Peanut", 14.5, 18, 3, 4],
+    [9, "Dumpling", 9, 11, 2.5, 1],
+    [4, "Hamlet", 6.5, 7, 0, 0],
+  ];
+  return seed.map(([n, pig_name, kg, talks, gain, streak]) => ({
+    student_id: FX_PROFILES.filter((p) => p.role === "student")[n - 1].id,
+    pig_name,
+    kg,
+    best_kg: kg,
+    talks,
+    week_key: vnWeekKey(),
+    week_gain: gain,
+    streak,
+    last_day: vnDay(streak ? 0 : -3),
+    day_answers: 0,
+    last_answer: "",
+    show_on_board: true,
+    hidden: false,
+    updated_at: iso(-n),
+  }));
+}
+
+/** Primary keys, for upserts and new rows. */
+const PK: Record<string, string> = { pig_pens: "student_id", site_settings: "key", class_members: "class_id,student_id" };
 
 // relation name -> [table, local key, foreign key, one|many]
 const REL: Record<string, Record<string, [string, string, string, "one" | "many"]>> = {
@@ -102,7 +148,10 @@ function get(row: Row, path: string): unknown {
 }
 
 /** What the signed-in user may see (a rough copy of the real Row Level Security). */
+export const SERVICE_UID = "__service__";
+
 function visible(data: Record<string, Row[]>, table: string, row: Row, uid: string | null) {
+  if (uid === SERVICE_UID) return true;
   const me = data.profiles.find((p) => p.id === uid);
   if (me?.role === "admin") return true;
   const myClasses =
@@ -113,6 +162,8 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
   switch (table) {
     case "messages":
       return false;
+    case "pig_pens":
+      return row.student_id === uid;
     case "posts":
       return row.published === true || row.author_id === uid;
     case "classes":
@@ -136,7 +187,10 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
   private mode: "many" | "single" | "maybe" = "many";
   private cols = "*";
   private countOnly = false;
-  private write = false;
+  private write: null | "insert" | "update" | "upsert" | "delete" = null;
+  private payload: Row | Row[] | null = null;
+  private conflict: string | null = null;
+  private returning = false;
 
   constructor(
     private data: Record<string, Row[]>,
@@ -145,24 +199,29 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
   ) {}
 
   select(cols = "*", opts?: { count?: string; head?: boolean }) {
+    if (this.write) this.returning = true;
     this.cols = cols;
     if (opts?.head) this.countOnly = true;
     return this;
   }
-  insert() {
-    this.write = true;
+  insert(rows: Row | Row[]) {
+    this.write = "insert";
+    this.payload = rows;
     return this;
   }
-  update() {
-    this.write = true;
+  update(patch: Row) {
+    this.write = "update";
+    this.payload = patch;
     return this;
   }
-  upsert() {
-    this.write = true;
+  upsert(rows: Row | Row[], opts?: { onConflict?: string }) {
+    this.write = "upsert";
+    this.payload = rows;
+    this.conflict = opts?.onConflict ?? null;
     return this;
   }
   delete() {
-    this.write = true;
+    this.write = "delete";
     return this;
   }
   eq(c: string, v: unknown) {
@@ -230,9 +289,44 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
     return out;
   }
 
+  private newRow(r: Row): Row {
+    const row: Row = { ...r };
+    const key = PK[this.table] ?? "id";
+    if (key === "id" && !row.id) row.id = crypto.randomUUID();
+    if (!("created_at" in row) && this.table !== "pig_pens" && this.table !== "site_settings") row.created_at = new Date().toISOString();
+    return row;
+  }
+
+  private runWrite() {
+    const rows = this.data[this.table] ?? (this.data[this.table] = []);
+    let affected: Row[] = [];
+    const matches = (r: Row) => this.filters.every((f) => f(r));
+    if (this.write === "insert") {
+      affected = ([] as Row[]).concat(this.payload as Row | Row[]).map((r) => this.newRow(r));
+      rows.push(...affected);
+    } else if (this.write === "update") {
+      affected = rows.filter(matches);
+      affected.forEach((r) => Object.assign(r, this.payload));
+    } else if (this.write === "delete") {
+      affected = rows.filter(matches);
+      this.data[this.table] = rows.filter((r) => !affected.includes(r));
+    } else if (this.write === "upsert") {
+      const keys = (this.conflict ?? PK[this.table] ?? "id").split(",").map((k) => k.trim());
+      for (const r of ([] as Row[]).concat(this.payload as Row | Row[])) {
+        const found = rows.find((x) => keys.every((k) => x[k] === r[k]));
+        if (found) Object.assign(found, r);
+        else rows.push(this.newRow(r));
+        affected.push(found ?? rows[rows.length - 1]);
+      }
+    }
+    if (!this.returning) return { data: null, error: null, count: null };
+    if (this.mode !== "many") return { data: affected[0] ?? null, error: null, count: affected.length };
+    return { data: affected, error: null, count: affected.length };
+  }
+
   private run() {
-    if (this.write) return { data: null, error: null, count: null };
-    let rows = this.data[this.table]
+    if (this.write) return this.runWrite();
+    let rows = (this.data[this.table] ?? [])
       .filter((r) => visible(this.data, this.table, r, this.uid))
       .map((r) => this.embed(r))
       .filter((r) => this.filters.every((f) => f(r)));
@@ -283,18 +377,74 @@ export function demoLeaderboard(data: Record<string, Row[]>, classId: string) {
   });
 }
 
+/** Pig Talk board for the Hall of Fame, as the pig_leaderboard() database function returns it. */
+export function demoPigBoard(data: Record<string, Row[]>, lim = 10) {
+  const week = vnWeekKey();
+  return data.pig_pens
+    .filter((g) => g.show_on_board && !g.hidden && Number(g.talks) > 0)
+    .map((g) => {
+      const p = data.profiles.find((x) => x.id === g.student_id);
+      if (!p || p.role !== "student") return null;
+      return {
+        student_id: g.student_id,
+        display_name: String(p.full_name).trim().split(/\s+/).slice(-2).join(" "),
+        pig_name: g.pig_name,
+        kg: Number(g.kg),
+        best_kg: Number(g.best_kg),
+        talks: g.talks,
+        week_gain: g.week_key === week ? Number(g.week_gain) : 0,
+        streak: g.streak,
+      };
+    })
+    .filter((x) => x !== null)
+    .sort((a, b) => b.kg - a.kg)
+    .slice(0, lim);
+}
+
+const g = globalThis as unknown as { __anDemoDb?: Record<string, Row[]> };
+
+/** The shared in-memory database (kept until the server restarts). */
+export function demoData() {
+  return (g.__anDemoDb ??= db());
+}
+
 export function createDemoClient(uid: string | null) {
-  const data = db();
-  const user = uid ? { id: uid, email: (data.profiles.find((p) => p.id === uid)?.email as string) ?? `${uid}@demo` } : null;
+  const data = demoData();
+  const user = uid && uid !== SERVICE_UID ? { id: uid, email: (data.profiles.find((p) => p.id === uid)?.email as string) ?? `${uid}@demo` } : null;
   return {
     from: (table: string) => new Query(data, table, uid),
     rpc: async (name: string, args: Record<string, unknown>) => {
       if (name === "class_leaderboard") return { data: demoLeaderboard(data, String(args.cid)), error: null };
+      if (name === "pig_leaderboard") return { data: demoPigBoard(data, Number(args?.lim ?? 10)), error: null };
       return { data: null, error: null };
     },
     auth: {
       getUser: async () => ({ data: { user } }),
       signOut: async () => ({ error: null }),
+      admin: {
+        createUser: async (attrs: { email?: string; user_metadata?: Record<string, unknown> }) => {
+          const id = crypto.randomUUID();
+          const meta = attrs.user_metadata ?? {};
+          data.profiles.push({
+            id,
+            email: attrs.email ?? null,
+            username: (meta.username as string) ?? null,
+            full_name: (meta.full_name as string) ?? "",
+            role: meta.role === "teacher" ? "teacher" : "student",
+            status: meta.role === "teacher" ? "pending" : "active",
+            bio: "",
+            created_at: new Date().toISOString(),
+          });
+          return { data: { user: { id } }, error: null };
+        },
+        updateUserById: async () => ({ data: null, error: null }),
+        deleteUser: async (id: string) => {
+          data.profiles = data.profiles.filter((p) => p.id !== id);
+          data.class_members = data.class_members.filter((m) => m.student_id !== id);
+          data.pig_pens = data.pig_pens.filter((p) => p.student_id !== id);
+          return { data: null, error: null };
+        },
+      },
     },
     storage: {
       from: () => ({

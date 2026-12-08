@@ -5,7 +5,8 @@ import ShoutoutBoard, { Star } from "@/components/ShoutoutBoard";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { SayButton } from "@/components/Speak";
-import { FAQ, LEVEL_INFO, WEEKLY_LOOP, WORD_OF_THE_WEEK } from "@/lib/content/site";
+import PigBoard from "@/components/pig/PigBoard";
+import { getSettings } from "@/lib/content/settings";
 import { levelColor } from "@/lib/format";
 import { parseLesson } from "@/lib/lesson";
 import { postDate, readingMinutes, type Post } from "@/lib/posts";
@@ -42,8 +43,23 @@ function Ticker({ items }: { items: string[] }) {
   );
 }
 
+/** The headline with one word drawn in the lime highlighter (the admin chooses the word). */
+function Highlight({ text, word }: { text: string; word: string }) {
+  const i = word.trim() ? text.toLowerCase().indexOf(word.trim().toLowerCase()) : -1;
+  if (i < 0) return <>{text}</>;
+  const n = word.trim().length;
+  return (
+    <>
+      {text.slice(0, i)}
+      <em className="marker font-medium">{text.slice(i, i + n)}</em>
+      {text.slice(i + n)}
+    </>
+  );
+}
+
 export default async function Home() {
-  const posts = await loadPosts();
+  const [posts, settings] = await Promise.all([loadPosts(), getSettings()]);
+  const { home, faq: FAQ, levels: LEVEL_INFO, loop: WEEKLY_LOOP, word: WORD_OF_THE_WEEK, game } = settings;
   const news = posts.filter((p) => p.kind === "news");
   const tips = posts.filter((p) => p.kind === "blog").slice(0, 3);
   const shoutouts = posts.filter((p) => p.kind === "shoutout").slice(0, 3);
@@ -60,11 +76,15 @@ export default async function Home() {
         items={[
           lead ? `This week: ${lead.title}` : "A new news lesson every week",
           `Word of the week: ${w.word} ${w.ipa}`,
-          "Free 3-minute level check",
           shoutouts[0] ? `Hall of Fame: ${shoutouts[0].title}` : "Celebrate your progress in the Hall of Fame",
-          "Classes from A2 to C1",
+          ...home.ticker.filter(Boolean),
         ]}
       />
+      {home.announcement.trim() && (
+        <div className="border-b-2 border-ink bg-butter-300 px-4 py-2.5 text-center text-sm font-bold" role="status">
+          {home.announcement}
+        </div>
+      )}
       <main>
         {/* HERO */}
         <section className="relative overflow-hidden">
@@ -77,15 +97,12 @@ export default async function Home() {
                     <span key={c} className={`h-2 w-2 rounded-full ${c}`} />
                   ))}
                 </span>
-                CEFR A2 to C1 · New lesson every week
+                {home.chip}
               </p>
               <h1 className="mt-7 font-display text-[46px] leading-[1.02] font-semibold tracking-tight text-balance sm:text-[64px] lg:text-[70px]">
-                Learn English from the <em className="marker font-medium">news</em>. Grow every week.
+                <Highlight text={home.headline} word={home.highlight} />
               </h1>
-              <p className="mt-7 max-w-xl text-lg leading-8 text-ink-2">
-                Every week, one real story rewritten for your level. Read it, hear it, learn the words, then speak and write about it.
-                Your teacher marks your work, and your dashboard shows exactly how you are improving.
-              </p>
+              <p className="mt-7 max-w-xl text-lg leading-8 text-ink-2">{home.subline}</p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <Link href="/join" className="btn btn-accent btn-lg">Start learning free</Link>
                 <Link href="/level-test" className="btn-ghost btn-lg">Find my level in 3 minutes</Link>
@@ -190,6 +207,15 @@ export default async function Home() {
             )}
           </div>
         </section>
+
+        {/* PIG TALK */}
+        {game.enabled && (
+          <section className="paper-grid border-b-2 border-ink py-20">
+            <div className="container-x">
+              <PigBoard limit={3} compact />
+            </div>
+          </section>
+        )}
 
         {/* HOW A WEEK WORKS */}
         <section className="bg-ink py-20 text-paper">

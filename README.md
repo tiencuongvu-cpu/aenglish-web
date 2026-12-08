@@ -6,6 +6,8 @@ Web học tiếng Anh cho **anenglish.vn**, gồm hai phần:
 
 - **Trang công khai** (ai cũng xem được): trang chủ (`/`), thư viện bài học (`/library`, có lọc theo loại, trình độ và ô tìm kiếm), trang bài học có nút **Listen** đọc to, thẻ từ vựng lật được và câu hỏi tự chấm, **Hall of Fame** (`/hall-of-fame`), trang khóa học A2–C1 (`/courses`), bài **kiểm tra trình độ** 12 câu (`/level-test`), một nút **Sign in** chung (`/login`, tự đưa mỗi người đến đúng trang theo vai trò) và hai trang đăng ký **học viên** (`/join`) và **giáo viên** (`/teach`). Địa chỉ tiếng Việt cũ (`/dang-nhap`, `/tin-tuc`...) tự chuyển sang địa chỉ mới.
 - **Khu vực đăng nhập**, chia theo 3 vai trò.
+- **Pig Talk** (`/play`, và nút chú heo nổi ở góc dưới mỗi trang công khai): trò chơi luyện nói. Chú heo kể một tin trong bài học tuần này rồi hỏi; học viên bấm mic một lần, nói, ngừng nói là câu trả lời tự gửi. Trả lời hay thì heo lên ký, kém thì sụt ký. Có nút nghe lại giọng mình, nghe câu sửa đúng. Heo của học viên được lưu và lên bảng **The Pig Pen Champions** trong Hall of Fame (top tuần và nặng nhất mọi thời đại).
+- **Trang quản trị** (`/admin`): sửa, thêm, xóa mọi nội dung web khi đăng nhập bằng tài khoản admin (xem mục "Trang quản trị" bên dưới).
 
 ## Mô hình quản lý
 
@@ -49,6 +51,7 @@ Bảo mật dùng Supabase Row Level Security và đã kiểm tra bằng bộ te
    - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
    - `SUPABASE_SERVICE_ROLE_KEY`
    - `STUDENT_EMAIL_DOMAIN` = `students.anenglish.vn`
+   - (không bắt buộc) `ANTHROPIC_API_KEY`: khóa Claude API để chú heo Pig Talk chấm bằng AI (nhận xét tự nhiên, bắt lỗi phát âm qua từ bị nghe nhầm). Không có khóa thì game vẫn chạy bằng "built-in coach" miễn phí. Mặc định dùng model `claude-opus-5-5` (khoảng 500 đồng mỗi câu trả lời); muốn rẻ hơn khoảng 40 lần thì đặt thêm `PIG_AI_MODEL` = `claude-haiku-5-5`. Nên đặt giới hạn chi tiêu hằng tháng trong Claude Console.
 5. Bấm **Deploy**. Hostinger cho một tên miền tạm để chạy thử. Khi đã mua **anenglish.vn**, gắn tên miền vào website này (nên dùng `app.anenglish.vn` cho web học).
 
 Mỗi lần có code mới trên GitHub, Hostinger tự build và cập nhật.
@@ -80,11 +83,29 @@ Chạy file `supabase/migrations/001-class-leaderboard.sql` trong SQL Editor (th
 
 Chạy thêm `supabase/migrations/002-contact-messages.sql` (lưu tin nhắn gửi từ trang Contact; chỉ admin đọc được, xem ở trang Admin > Messages).
 
+Chạy thêm `supabase/migrations/003-pig-talk-and-site-settings.sql` (12/2026): bảng điểm Pig Talk, bảng xếp hạng heo cho Hall of Fame, và bảng lưu chữ trên web mà admin sửa ở **Admin > Site text**. Chưa chạy thì web vẫn mở bình thường với chữ mặc định, nhưng heo của học viên chưa được lưu.
+
 Khi đã có tên miền và hộp thư: sửa email liên hệ trong `src/lib/content/site.ts` (`CONTACT.email`), và đặt biến môi trường `NEXT_PUBLIC_SITE_URL=https://anenglish.vn` trên Hostinger (dùng cho sitemap và ảnh chia sẻ Facebook/Zalo). Trang About có "lời nhắn của người sáng lập" viết sẵn bằng giọng của bạn ở `src/app/about/page.tsx`, bạn sửa lại cho đúng ý mình.
+
+### Trang quản trị (Admin)
+
+Đăng nhập bằng tài khoản admin (nút **Sign in**), web tự mở `/admin`. Menu bên trái:
+
+| Mục | Làm gì |
+|---|---|
+| Overview | Việc cần làm hôm nay: duyệt giáo viên, duyệt bài nháp, tin nhắn mới; nút tắt "Viết bài", "Đổi chữ trang chủ"... |
+| Posts & lessons | Mọi bài trên web (bài học tin tức, mẹo học, ghi chú Hall of Fame): lọc, tìm, **thêm, sửa, đăng/gỡ, xóa**. Trình soạn có nút chèn sẵn (tiêu đề, thẻ từ vựng, câu hỏi quiz, hộp mẹo) và nút **Preview** xem trước. Bài học tin tức mới cũng tự thành chủ đề trong Pig Talk. |
+| Site text | Sửa chữ trên web không cần code: thanh thông báo trang chủ, tiêu đề lớn, dòng chữ chạy, từ của tuần, câu hỏi FAQ, 4 khóa học, 5 bước học, câu hỏi kiểm tra trình độ, thông tin liên hệ, cài đặt Pig Talk. Mỗi mục có nút **Reset to original** để trả lại chữ ban đầu. |
+| People | Mọi tài khoản: đổi tên, đổi vai trò (học viên/giáo viên/admin), duyệt hoặc khóa, **đặt mật khẩu mới**, xóa tài khoản. |
+| Classes | Mọi lớp của trường: sửa tên, trình độ, giáo viên phụ trách, mô tả; mở lớp; xóa lớp. |
+| Pig Talk | Bật/tắt game, xem ai đang chơi, đổi tên heo, ẩn heo khỏi Hall of Fame, reset heo. |
+| Messages | Tin nhắn từ trang Contact: trả lời qua email, đánh dấu đã xử lý, xóa. |
+
+Pig Talk công bằng: điểm do máy chủ tính (học viên không tự sửa được ký của heo), mỗi ngày tối đa 40 câu được tính điểm (admin đổi được), câu trả lời lặp lại không được tính. Học viên tự chọn có hiện heo trên Hall of Fame hay không; bảng chỉ hiện tên gọi.
 
 ### Viết bài học trên web (định dạng bài học)
 
-Trong ô Text của trang **Posts**, để một dòng trống giữa các đoạn và dùng:
+Trong ô Text của trang **Admin > Posts & lessons** (hoặc **Posts** của giáo viên), để một dòng trống giữa các đoạn và dùng:
 
 - `## Tiêu đề mục`, `- gạch đầu dòng`, `> hộp mẹo`, `**đậm**`, `*nghiêng*`
 - Thẻ từ vựng: `word :: meaning :: example` (mỗi từ một dòng)
@@ -99,7 +120,7 @@ npm run dev                  # http://localhost:3000
 npm run build                # kiểm tra trước khi đẩy lên GitHub
 ```
 
-**Chế độ demo (không cần Supabase):** đặt `NEXT_PUBLIC_DEMO_MODE=1` rồi `npm run build && npm start`. Cả web chạy với dữ liệu mẫu trong `src/lib/demo/fixtures.ts`, đăng nhập bằng tài khoản mẫu với mật khẩu bất kỳ, không lưu gì. Chỉ dùng để xem thử, **không bao giờ bật trên web thật**. Sửa dữ liệu mẫu xong thì chạy `node --experimental-strip-types scripts/build-demo-sql.ts` để cập nhật `supabase/demo-data.sql`.
+**Chế độ demo (không cần Supabase):** đặt `NEXT_PUBLIC_DEMO_MODE=1` rồi `npm run build && npm start`. Cả web chạy với dữ liệu mẫu trong `src/lib/demo/fixtures.ts`, đăng nhập bằng tài khoản mẫu với mật khẩu bất kỳ; thay đổi chỉ giữ trong bộ nhớ đến khi tắt server. Chỉ dùng để xem thử, **không bao giờ bật trên web thật**. Sửa dữ liệu mẫu xong thì chạy `node --experimental-strip-types scripts/build-demo-sql.ts` để cập nhật `supabase/demo-data.sql`.
 
 ## Lưu ý vận hành
 
@@ -111,6 +132,6 @@ npm run build                # kiểm tra trước khi đẩy lên GitHub
 
 ## Lộ trình tiếp theo
 
-- **Đã có (12/2026):** giao diện mới, toàn bộ tiếng Anh, streak + điểm thưởng, bảng xếp hạng lớp cho học viên, biểu đồ tiến bộ, comment bank, bài học có Listen/thẻ từ vựng/quiz tự chấm, kiểm tra trình độ, trang khóa học.
+- **Đã có (12/2026):** Pig Talk (game luyện nói, ghi âm một chạm, bảng xếp hạng trong Hall of Fame), trang quản trị đầy đủ (sửa mọi bài và chữ trên web, tài khoản, lớp), giao diện mới, toàn bộ tiếng Anh, streak + điểm thưởng, bảng xếp hạng lớp cho học viên, biểu đồ tiến bộ, comment bank, bài học có Listen/thẻ từ vựng/quiz tự chấm, kiểm tra trình độ, trang khóa học.
 - **MVP 2:** rubric gắn Can-do CEFR, huy hiệu, ảnh bìa bài viết, bản A2/C1 của cùng một bài báo trên một trang, báo cáo PDF.
 - **MVP 3:** AI gợi ý nhận xét (Claude API), AI Speaking Lab, phiếu đồng ý nghiên cứu, xuất dữ liệu ẩn danh.

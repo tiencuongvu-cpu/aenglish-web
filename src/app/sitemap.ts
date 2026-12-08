@@ -5,7 +5,7 @@ const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://anenglish.vn";
 
 /** Tells Google which public pages exist (served at /sitemap.xml). */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const pages = ["", "/library", "/courses", "/level-test", "/hall-of-fame", "/about", "/contact", "/join", "/teach", "/privacy", "/terms"];
+  const pages = ["", "/library", "/courses", "/level-test", "/play", "/hall-of-fame", "/about", "/contact", "/join", "/teach", "/privacy", "/terms"];
   const supabase = await createClient();
   const { data: posts } = await supabase.from("posts").select("slug, published_at").eq("published", true);
   return [

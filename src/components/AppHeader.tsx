@@ -11,7 +11,7 @@ export default function AppHeader({ name, role }: { name: string; role: Role }) 
     role === "student"
       ? [["/student", "My dashboard"], ["/library?type=news", "Lessons"], ["/level-test", "Level check"]]
       : role === "admin"
-        ? [["/admin", "Admin"], ["/teacher", "My classes"], ["/teacher/posts", "Posts"], ["/library", "Library"]]
+        ? [["/admin", "Admin"], ["/teacher", "My classes"], ["/admin/posts", "Posts"], ["/", "View website"]]
         : [["/teacher", "My classes"], ["/teacher/posts", "Posts"], ["/library", "Library"]];
   return (
     <header className="sticky top-0 z-40 border-b-2 border-ink bg-paper/95 backdrop-blur">

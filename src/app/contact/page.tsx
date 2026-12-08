@@ -2,12 +2,13 @@ import Link from "next/link";
 import ContactForm from "@/components/ContactForm";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
-import { CONTACT } from "@/lib/content/site";
+import { getSettings } from "@/lib/content/settings";
 
 export const metadata = { title: "Contact us", description: "Questions about courses, levels or teaching with An English? Send us a message." };
 
 export default async function ContactPage({ searchParams }: { searchParams: Promise<{ topic?: string }> }) {
   const { topic } = await searchParams;
+  const { contact: CONTACT } = await getSettings();
   return (
     <>
       <SiteHeader />

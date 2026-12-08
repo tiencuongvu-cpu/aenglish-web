@@ -188,3 +188,61 @@ body {
     scroll-behavior: auto;
   }
 }
+
+/* Pig Talk */
+.pig-eye {
+  animation: pig-blink 5s infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.pig-tail {
+  animation: pig-wag 1.4s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: left center;
+}
+.pig-hop {
+  animation: pig-hop 0.5s ease-in-out 3;
+}
+.pig-wobble {
+  animation: pig-wobble 0.4s ease-in-out 3;
+  transform-box: fill-box;
+  transform-origin: center bottom;
+}
+.pig-pop {
+  transform: translateX(-50%);
+  animation: pig-pop 1.6s ease-out forwards;
+  pointer-events: none;
+}
+@keyframes pig-blink {
+  0%, 94%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.1); }
+}
+@keyframes pig-wag {
+  50% { transform: rotate(18deg); }
+}
+@keyframes pig-hop {
+  50% { transform: translateY(-10px); }
+}
+@keyframes pig-wobble {
+  25% { transform: rotate(-4deg); }
+  75% { transform: rotate(4deg); }
+}
+@keyframes pig-pop {
+  0% { opacity: 0; transform: translate(-50%, 10px); }
+  15%, 80% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -30px); }
+}
+@keyframes pig-bob {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-4px) rotate(3deg); }
+}
+.pig-bob {
+  animation: pig-bob 2.4s ease-in-out infinite;
+}
+dialog.pig-window::backdrop {
+  background: rgb(23 21 43 / 0.55);
+  backdrop-filter: blur(2px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .pig-eye, .pig-tail, .pig-hop, .pig-wobble, .pig-bob { animation: none; }
+}

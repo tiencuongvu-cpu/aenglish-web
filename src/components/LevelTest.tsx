@@ -2,19 +2,27 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { LEVEL_INFO, LEVEL_TEST, levelFromScore } from "@/lib/content/site";
+import type { Level, TestQ } from "@/lib/content/settings";
 import { levelColor } from "@/lib/format";
 
 /** Free 12-question level check, one question at a time. */
-export default function LevelTest() {
+function levelFromScore(score: number, total: number) {
+  const r = total ? score / total : 0;
+  if (r <= 0.25) return "A2";
+  if (r <= 0.5) return "B1";
+  if (r <= 0.75) return "B2";
+  return "C1";
+}
+
+export default function LevelTest({ questions: LEVEL_TEST, levels: LEVEL_INFO }: { questions: TestQ[]; levels: Level[] }) {
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<number[]>([]);
   const done = step >= LEVEL_TEST.length;
   const score = answers.filter((a, i) => a === LEVEL_TEST[i].a).length;
 
   if (done) {
-    const code = levelFromScore(score);
-    const info = LEVEL_INFO.find((l) => l.code === code)!;
+    const code = levelFromScore(score, LEVEL_TEST.length);
+    const info = LEVEL_INFO.find((l) => l.code === code) ?? LEVEL_INFO[0] ?? { code, name: code, tagline: "", who: "", exams: "", can: [], week: [] };
     const c = levelColor(code);
     return (
       <div className="card-pop p-7 sm:p-10">

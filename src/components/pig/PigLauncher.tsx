@@ -33,7 +33,7 @@ export function PigFace({ className = "h-9 w-9" }: { className?: string }) {
 /** Any button on the site can open the game window with this. */
 export function PlayPigButton({ className = "btn", children }: { className?: string; children: React.ReactNode }) {
   return (
-    <button type="button" className={className} onClick={() => window.dispatchEvent(new Event(OPEN_EVENT))}>
+    <button type="button" data-pig-open className={className} onClick={() => window.dispatchEvent(new Event(OPEN_EVENT))}>
       {children}
     </button>
   );

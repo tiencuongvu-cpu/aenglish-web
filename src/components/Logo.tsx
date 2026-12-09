@@ -20,12 +20,13 @@ export function LogoMark({ size = 38, light = false }: { size?: number; light?: 
 /** "A* English" logo. "light" is for dark backgrounds. */
 export default function Logo({ href = "/", light = false }: { href?: string; light?: boolean }) {
   return (
-    <Link href={href} className="group flex items-center gap-2" aria-label="Aenglish home">
+    <Link href={href} className="group flex items-center gap-1.5" aria-label="Aenglish home">
       <span className="transition group-hover:-rotate-3">
         <LogoMark light={light} />
       </span>
-      <span className={`font-display text-[21px] leading-none font-extrabold tracking-[-0.03em] ${light ? "text-white" : "text-ink"}`}>
-        A<span className="relative -top-[0.45em] mx-[1px] text-[0.7em] text-tang-500">★</span> English
+      {/* The tile is the "A*", so the word reads as one mark: A* English */}
+      <span className={`font-display text-[22px] leading-none font-extrabold tracking-[-0.03em] ${light ? "text-white" : "text-ink"}`}>
+        English
       </span>
     </Link>
   );

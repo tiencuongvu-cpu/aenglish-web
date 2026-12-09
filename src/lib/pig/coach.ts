@@ -317,7 +317,7 @@ const AnswerSchema = z.object({
 
 /** Free AI settings. Groq's free tier by default; any OpenAI-compatible service works. */
 const AI = () => ({
-  key: process.env.AI_API_KEY || process.env.GROQ_API_KEY || "",
+  key: process.env.AI_API_KEY || process.env.GROQ_API_KEY || process.env.GROQ || process.env.GROK || process.env.GROK_API_KEY || "",
   base: (process.env.AI_BASE_URL || "https://api.groq.com/openai/v1").replace(/\/+$/, ""),
   model: process.env.AI_MODEL || "openai/gpt-oss-20b",
   daily: Math.max(0, Number(process.env.AI_DAILY_LIMIT ?? 90) || 0),

@@ -219,3 +219,26 @@ export async function deletePostAndReturn(postId: string) {
   await deletePost(postId);
   redirect("/admin/posts");
 }
+
+// ---------------------------------------------------------------- 2026 lesson archive
+
+/** Loads the 48 weekly news lessons of 2026 (content/news-2026) as published posts. Existing slugs are skipped. */
+export async function importNewsArchive() {
+  const { supabase, userId } = await adminCtx();
+  const { NEWS_2026 } = await import("@/lib/content/news-2026");
+  const rows = NEWS_2026.map((l) => ({
+    kind: "news",
+    title: l.title,
+    slug: l.slug,
+    excerpt: l.excerpt,
+    body: l.body,
+    level: l.level,
+    author_id: userId,
+    published: true,
+    published_at: `${l.date}T07:00:00+07:00`,
+  }));
+  const { error } = await supabase.from("posts").upsert(rows, { onConflict: "slug", ignoreDuplicates: true });
+  if (error) throw new Error(error.message);
+  refreshSite();
+  revalidatePath("/admin", "layout");
+}

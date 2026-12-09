@@ -3,7 +3,8 @@ import ConfirmButton from "@/components/ConfirmButton";
 import LevelChip from "@/components/LevelChip";
 import { requireRole } from "@/lib/auth";
 import { KIND_LABEL, postDate, type Post } from "@/lib/posts";
-import { deletePost, setPublished } from "../actions";
+import { NEWS_2026 } from "@/lib/content/news-2026";
+import { deletePost, importNewsArchive, setPublished } from "../actions";
 
 export const metadata = { title: "Posts & lessons" };
 
@@ -36,6 +37,11 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
   if (q.trim()) query = query.ilike("title", `%${q.trim().replace(/[%,()]/g, " ")}%`);
   const { data } = await query;
   const posts = (data ?? []) as unknown as Row[];
+  const { count: archiveCount } = await supabase
+    .from("posts")
+    .select("id", { count: "exact", head: true })
+    .in("slug", NEWS_2026.map((l) => l.slug));
+  const archiveMissing = NEWS_2026.length - (archiveCount ?? 0);
   const link = (patch: Record<string, string>) => {
     const p = new URLSearchParams({ kind, status, q, ...patch });
     [...p.keys()].forEach((k) => !p.get(k) && p.delete(k));
@@ -56,6 +62,15 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
           <Link href="/admin/posts/new?kind=blog" className="btn-ghost">+ Study tip</Link>
         </div>
       </div>
+
+      {archiveMissing > 0 && (
+        <form action={importNewsArchive} className="card flex flex-wrap items-center justify-between gap-4 border-tang-400 bg-tang-100">
+          <p className="text-ink-2">
+            <strong>2026 lesson archive:</strong> {archiveMissing} of {NEWS_2026.length} weekly news lessons are not on the website yet.
+          </p>
+          <button className="btn btn-accent">Load the 2026 lessons</button>
+        </form>
+      )}
 
       <section className="card space-y-4">
         <div className="flex flex-wrap items-center gap-2">

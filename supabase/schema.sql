@@ -567,3 +567,10 @@ create policy "site settings: admin writes" on public.site_settings
 
 grant select on public.site_settings to anon, authenticated;
 grant insert, update, delete on public.site_settings to authenticated;
+
+-- =====================================================================
+-- 11. Function grants (same as migration 004)
+-- =====================================================================
+revoke execute on function public.handle_new_user() from public, anon, authenticated;
+revoke execute on function public.join_class(text) from public, anon;
+grant execute on function public.join_class(text) to authenticated;

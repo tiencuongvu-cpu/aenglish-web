@@ -73,7 +73,7 @@ export default function AboutPage() {
               <p className="font-hand text-2xl text-tang-600">A note from the founder</p>
               <blockquote className="mt-3 space-y-4 text-lg leading-8">
                 <p>
-                  &ldquo;I started Aenglish while training to be an English teacher at the University of Languages and International Studies, VNU Hanoi. I wanted lessons that feel alive: about the world my students read about every day, at a level they can really use.
+                  &ldquo;I started Aenglish while training to be an English teacher at the University of Languages and International Studies (ULIS), Vietnam National University, Hanoi. I wanted lessons that feel alive: about the world my students read about every day, at a level they can really use.
                 </p>
                 <p>
                   Every week we take one real story and turn it into a full lesson for every level. I hope it helps you enjoy English as much as I do.&rdquo;

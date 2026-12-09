@@ -9,6 +9,9 @@ Web học tiếng Anh cho **aenglish.online**, gồm hai phần:
 - **Pig Talk** (`/play`, và nút chú heo nổi ở góc dưới mỗi trang công khai): trò chơi luyện nói. Chú heo kể một tin trong bài học tuần này rồi hỏi; học viên bấm mic một lần, nói, ngừng nói là câu trả lời tự gửi. Trả lời hay thì heo lên ký, kém thì sụt ký. Có nút nghe lại giọng mình, nghe câu sửa đúng. Heo của học viên được lưu và lên bảng **The Pig Pen Champions** trong Hall of Fame (top tuần và nặng nhất mọi thời đại).
 - **Trang quản trị** (`/admin`): sửa, thêm, xóa mọi nội dung web khi đăng nhập bằng tài khoản admin (xem mục "Trang quản trị" bên dưới).
 
+
+> **Trạng thái 9/12/2026:** web chạy thật tại https://aenglish.online (Hostinger, tự build khi có code mới trên nhánh `main`). Database: Supabase project `aenglish` (Singapore), đã cài `schema.sql` + migration 004. Khoá AI cho Pig Talk đặt ở biến `GROK` (hoặc `AI_API_KEY`). Kho 48 bài 2026: đăng nhập admin → **Posts & lessons** → nút **Load the 2026 lessons**.
+
 ## Mô hình quản lý
 
 | Vai trò | Ai | Vào bằng cách nào | Làm được gì |

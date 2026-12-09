@@ -91,7 +91,7 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
         <div className="sm:col-span-4">
           <label className="label" htmlFor="slug">Web address</label>
           <div className="flex items-center gap-1 text-sm text-mute">
-            <span className="shrink-0">anenglish.vn/library/</span>
+            <span className="shrink-0">aenglish.online/library/</span>
             <input className="input" id="slug" name="slug" defaultValue={post.slug} placeholder="made from the title if empty" />
           </div>
         </div>
@@ -103,7 +103,7 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
 
       <section className="card space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="inline-flex rounded-full border-2 border-ink p-0.5 text-sm font-bold">
+          <div className="inline-flex rounded-full border border-line p-0.5 text-sm font-bold">
             {(["write", "preview"] as const).map((t) => (
               <button key={t} type="button" onClick={() => setTab(t)} className={`rounded-full px-4 py-1.5 ${tab === t ? "bg-ink text-paper" : ""}`} aria-pressed={tab === t}>
                 {t === "write" ? "Write" : "Preview"}
@@ -140,7 +140,7 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
         </p>
       </section>
 
-      <div className="sticky bottom-4 z-10 flex flex-wrap items-center gap-4 rounded-2xl border-2 border-ink bg-white p-4 shadow-[4px_4px_0_0_var(--color-ink)]">
+      <div className="sticky bottom-4 z-10 flex flex-wrap items-center gap-4 rounded-2xl border border-line bg-white p-4 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
         <label className="flex items-center gap-2 font-bold">
           <input type="checkbox" name="published" defaultChecked={post.published} className="h-5 w-5 accent-brand-600" /> Show on the website
         </label>

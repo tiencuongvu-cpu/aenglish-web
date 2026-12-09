@@ -11,7 +11,7 @@ export type Profile = {
 };
 
 /** Students created by a teacher sign in with a username; Supabase needs an email, so we map it. */
-export const STUDENT_EMAIL_DOMAIN = process.env.STUDENT_EMAIL_DOMAIN || "students.anenglish.vn";
+export const STUDENT_EMAIL_DOMAIN = process.env.STUDENT_EMAIL_DOMAIN || "students.aenglish.online";
 
 export function loginToEmail(login: string) {
   const v = login.trim().toLowerCase();

@@ -53,8 +53,8 @@ export const FAQ = [
     a: "Classes run from A2 (Elementary) to C1 (Advanced). Not sure where you are? Take the free 3-minute level check and we will suggest a class.",
   },
   {
-    q: "Is An English an official Cambridge or IELTS centre?",
-    a: "No. An English is an independent school. Our lessons are written by our own teachers and follow the CEFR, and we practise the task types you will meet in Cambridge English and IELTS exams.",
+    q: "Is Aenglish an official Cambridge or IELTS centre?",
+    a: "No. Aenglish is an independent school. Our lessons are written by our own teachers and follow the CEFR, and we practise the task types you will meet in Cambridge English and IELTS exams.",
   },
   {
     q: "How does feedback work?",
@@ -69,7 +69,7 @@ export const FAQ = [
     a: "Yes. Lessons, materials, homework and feedback are all online, so you can study on your phone or laptop wherever you are.",
   },
   {
-    q: "I'm a teacher. Can I teach with An English?",
+    q: "I'm a teacher. Can I teach with Aenglish?",
     a: "Yes! Apply on the Teach with us page. After the admin approves your profile you can create classes, set work, give feedback and use the lesson library.",
   },
 ] as const;
@@ -84,7 +84,7 @@ export const WORD_OF_THE_WEEK = {
   slug: "teaching-the-teachers-ai-colombia",
 };
 
-/** Level check: 12 questions from A2 to C1. Written by An English. */
+/** Level check: 12 questions from A2 to C1. Written by Aenglish. */
 export const LEVEL_TEST = [
   { q: "She ___ to school by bus every day.", o: ["go", "goes", "going", "is go"], a: 1 },
   { q: "There aren't ___ apples left in the fridge.", o: ["some", "any", "no", "a"], a: 1 },
@@ -107,9 +107,9 @@ export function levelFromScore(score: number) {
   return "C1";
 }
 
-/** Contact details shown on /contact and in the footer. Change the email once the anenglish.vn mailbox is set up. */
+/** Contact details shown on /contact and in the footer. Change the email once the aenglish.online mailbox is set up. */
 export const CONTACT = {
-  email: "hello@anenglish.vn",
+  email: "hello@aenglish.online",
   hours: "Monday to Saturday, 9:00 am – 9:00 pm (Vietnam time)",
   replyTime: "We usually reply within one working day.",
 };
@@ -117,6 +117,6 @@ export const CONTACT = {
 export const MESSAGE_TOPICS = [
   ["course", "Joining a course"],
   ["level", "Which level is right for me?"],
-  ["teach", "Teaching with An English"],
+  ["teach", "Teaching with Aenglish"],
   ["general", "Something else"],
 ] as const;

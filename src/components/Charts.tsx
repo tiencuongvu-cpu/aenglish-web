@@ -41,7 +41,7 @@ export function SkillBars({ data }: { data: Record<string, number | null> }) {
               </span>
               <span>{v == null ? <span className="font-semibold text-mute">No marks yet</span> : `${v}%`}</span>
             </div>
-            <div className="h-3.5 overflow-hidden rounded-full border-2 border-ink bg-paper">
+            <div className="h-3.5 overflow-hidden rounded-full border border-line bg-paper">
               <div className={`h-full ${SKILL_COLOR[s][0]}`} style={{ width: `${v ?? 0}%` }} />
             </div>
           </li>
@@ -62,7 +62,7 @@ export function Ring({ value, label, color = "#a3dc2f" }: { value: number; label
         <circle cx="40" cy="40" r={r} fill="none" stroke={color} strokeWidth="9" strokeDasharray={c} strokeDashoffset={c * (1 - Math.min(value, 100) / 100)} strokeLinecap="round" />
       </svg>
       <span className="absolute inset-0 flex flex-col items-center justify-center">
-        <span className="font-display text-xl font-semibold">{label}</span>
+        <span className="font-display text-xl font-bold">{label}</span>
       </span>
     </div>
   );

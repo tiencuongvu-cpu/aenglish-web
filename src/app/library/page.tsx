@@ -67,7 +67,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
     <>
       <SiteHeader />
       <main>
-        <header className="border-b-2 border-ink bg-white">
+        <header className="border-b border-line bg-white">
           <div className="container-x py-12 sm:py-16">
             <p className="eyebrow">Lesson library</p>
             <h1 className="section-title mt-3 max-w-3xl">{kind ? KIND_LABEL[kind] : "Read, listen, practise"}</h1>
@@ -79,7 +79,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
                   <Link
                     key={k}
                     href={href({ type: k || undefined })}
-                    className={`rounded-full border-2 border-ink px-4 py-2 text-sm font-bold transition ${(kind ?? "") === k ? "bg-ink text-paper" : "bg-white hover:bg-paper-2"}`}
+                    className={`rounded-full border border-line px-4 py-2 text-sm font-bold transition ${(kind ?? "") === k ? "bg-ink text-paper" : "bg-white hover:bg-paper-2"}`}
                   >
                     {label}
                   </Link>
@@ -111,7 +111,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
             <nav className="mb-10 flex flex-wrap items-center gap-2 text-sm font-semibold" aria-label="Months">
               <span className="text-mute">Jump to:</span>
               {groups.map(([label, list]) => (
-                <a key={label} href={`#${anchor(label)}`} className="rounded-full border-2 border-ink bg-white px-3 py-1 transition hover:bg-paper-2" title={`${label}: ${list.length}`}>
+                <a key={label} href={`#${anchor(label)}`} className="rounded-full border border-line bg-white px-3 py-1 transition hover:bg-paper-2" title={`${label}: ${list.length}`}>
                   {shortMonth(label)} {label.slice(-4) !== thisYear ? label.slice(-4) : ""}
                 </a>
               ))}
@@ -121,7 +121,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
             <div className="space-y-14">
               {groups.map(([label, list]) => (
                 <section key={label} id={anchor(label)} className="scroll-mt-24">
-                  <h2 className="flex items-baseline gap-3 border-b-2 border-ink pb-3 font-display text-3xl font-semibold tracking-tight">
+                  <h2 className="flex items-baseline gap-3 border-b border-line pb-3 font-display text-3xl font-bold tracking-tight">
                     {label}
                     <span className="text-sm font-semibold text-mute">
                       {list.length} {list.length === 1 ? "post" : "posts"}
@@ -144,7 +144,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
           )}
           {!posts.length && (
             <div className="card text-center">
-              <p className="font-display text-2xl font-semibold">Nothing here yet</p>
+              <p className="font-display text-2xl font-bold">Nothing here yet</p>
               <p className="mt-2 text-mute">Try another filter, or come back next week for a new lesson.</p>
             </div>
           )}

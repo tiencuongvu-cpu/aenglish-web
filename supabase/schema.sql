@@ -1,4 +1,4 @@
--- An English – database (roles: admin, teacher, student)
+-- Aenglish – database (roles: admin, teacher, student)
 -- Run this whole file in Supabase: Dashboard > SQL Editor > New query > paste > Run.
 -- Safe to run again.
 
@@ -312,7 +312,7 @@ create policy "submission files student own" on storage.objects for all
 
 -- =====================================================================
 -- 7. Starter content: the first news lesson (published) and a blog draft
---    Lesson text uses the An English lesson format (see src/lib/lesson.ts).
+--    Lesson text uses the Aenglish lesson format (see src/lib/lesson.ts).
 -- =====================================================================
 insert into public.posts (kind, title, slug, excerpt, body, level, published, published_at)
 values (
@@ -400,7 +400,7 @@ News writers often use the passive when the person who does the action is unknow
 
 > Submit your writing and a 2-minute speaking recording in your class dashboard. Your teacher will mark it and send feedback.
 
-Source of facts: EdTech Innovation Hub, 2 December 2026. Text written by An English.$lesson$,
+Source of facts: EdTech Innovation Hub, 2 December 2026. Text written by Aenglish.$lesson$,
   'B1–B2',
   true,
   '2026-12-03T12:00:00+07:00'

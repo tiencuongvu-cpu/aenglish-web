@@ -14,7 +14,7 @@ export default function AppHeader({ name, role }: { name: string; role: Role }) 
         ? [["/admin", "Admin"], ["/teacher", "My classes"], ["/admin/posts", "Posts"], ["/", "View website"]]
         : [["/teacher", "My classes"], ["/teacher/posts", "Posts"], ["/library", "Library"]];
   return (
-    <header className="sticky top-0 z-40 border-b-2 border-ink bg-paper/95 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur">
       <div className="container-x flex h-16 items-center justify-between gap-4">
         <div className="flex items-center gap-6">
           <Logo href={links[0][0]} />
@@ -29,7 +29,7 @@ export default function AppHeader({ name, role }: { name: string; role: Role }) 
             <p className="text-sm leading-tight font-bold">{name || "My account"}</p>
             <p className="text-xs font-semibold text-mute">{ROLE_LABEL[role]}</p>
           </div>
-          <span className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-ink bg-lime-300 text-sm font-extrabold">
+          <span className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-lime-300 text-sm font-extrabold">
             {initials(name)}
           </span>
           <form action={signOut}>

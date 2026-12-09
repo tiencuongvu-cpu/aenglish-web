@@ -1,3 +1,4 @@
+/* eslint-disable */
 export function mapHref(h: string) {
   if (!h.startsWith("/") || h.startsWith("//")) return h;
   const [pathq, hash] = h.split("#");

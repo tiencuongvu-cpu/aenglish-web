@@ -1,11 +1,11 @@
 /**
- * Pig Talk coach (server only).
- * With ANTHROPIC_API_KEY set, Claude plays the pig and marks answers.
- * Without a key (or if the AI is slow or down), a built-in coach asks questions from the
- * week's news lessons and marks answers with simple, transparent rules, so the game always works.
+ * Pig Talk coach (server only). Free to run.
+ * By default the built-in coach asks questions from the week's news lessons and marks answers
+ * with simple, transparent rules: no AI service, no cost, no limits.
+ * Optionally, a FREE AI tier can play the pig (any OpenAI-compatible service, Groq by default,
+ * set with AI_API_KEY). A daily budget keeps it inside the free quota; when the budget or the
+ * service runs out, the built-in coach takes over automatically, so the game always works.
  */
-import Anthropic from "@anthropic-ai/sdk";
-import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import { z } from "zod";
 import { parseLesson, type QuizItem, type VocabItem } from "@/lib/lesson";
 import { TARGETS, type PigReply, type QuestionType, type Target } from "./engine";
@@ -124,6 +124,22 @@ const RULES: [RegExp, Fix, string][] = [
   [/\bmake me to\b/gi, () => "make me", "'Make someone do' – no 'to'."],
   [/\bcan to\b/gi, () => "can", "No 'to' after 'can'."],
   [/\b(a|one) (good|great|useful) news\b/gi, (_, _a, adj) => `${adj} news`, "'News' is uncountable: 'good news', not 'a good news'."],
+  [/\b(we|they|you) was\b/gi, (_, p) => `${p} were`, "With we, they and you, use 'were'. Piglets were, not piglets was!"],
+  [/\b(students|teachers|parents|friends|scientists|children|countries|cars|things|animals|workers|kids|families|cities|schools|governments) (was|is)\b/gi, (_, n, v) => `${n} ${v.toLowerCase() === "was" ? "were" : "are"}`, "A plural subject needs a plural verb: 'were' or 'are'."],
+  [/\bthere (is|was) (many|a lot of|lots of|some|two|three|four|five|several) (\w+s)\b/gi, (_, v, q, n) => `there ${v.toLowerCase() === "was" ? "were" : "are"} ${q} ${n}`, "Many things? Then it's 'there are' or 'there were'."],
+  [/\b(I|we|they|you) has\b/gi, (_, p) => `${p} have`, "I, you, we and they 'have'. 'Has' is only for he, she and it."],
+  [/\b(they|we|you|I) doesn't\b/gi, (_, p) => `${p} don't`, "I, you, we and they 'don't'. 'Doesn't' is for he, she and it."],
+  [/(?<!\b(?:did|does|do|will|would|can|could|should|may|might|must|let|make|makes|made|help|helps|to|not)\s)\b(he|she|it) (like|want|need|think|live|work|play|go|say|make|know|love|study|try|watch|feel|seem|help|use|look|come|get|take|believe|hope|enjoy|teach)\b/gi,
+    (_, p, v) => `${p} ${v.toLowerCase() === "go" ? "goes" : v.toLowerCase() === "study" ? "studies" : v.toLowerCase() === "try" ? "tries" : v.toLowerCase() === "watch" ? "watches" : v.toLowerCase() === "teach" ? "teaches" : v + "s"}`, "He, she and it need an -s on the verb in the present: she likes, he goes."],
+  [/\b(should|must|will|could|would|might) to\b/gi, (_, m) => m, "No 'to' after should, must, will, could, would or might."],
+  [/\bI very (like|love|want|enjoy)\b/gi, (_, v) => `I really ${v}`, "Say 'I really like', not 'I very like'."],
+  [/\blisten music\b/gi, () => "listen to music", "You 'listen to' music. My ears flap for it!"],
+  [/\bgo to home\b/gi, () => "go home", "'Go home' needs no 'to'. Home is special, like my mud bath."],
+  [/\bmuch (people|students|cars|things|friends|countries)\b/gi, (_, n) => `many ${n}`, "Use 'many' with things you can count."],
+  [/\ba (?!one\b|once\b|euro)([aeio]\w+)\b/gi, (_, w) => `an ${w}`, "Before a vowel sound, use 'an': an apple, an idea."],
+  [/\baccording to me\b/gi, () => "in my opinion", "We say 'in my opinion', not 'according to me'."],
+  [/\bmarried with\b/gi, () => "married to", "You are married 'to' someone."],
+  [/\b(I|we|they|you) is\b/gi, (_, p) => `${p} ${p.toLowerCase() === "i" ? "am" : "are"}`, "I am, you are, we are, they are. 'Is' is for he, she and it."],
   [/(^|\s)i(?=\s|'m|'ve|'d|'ll)/g, (_, sp) => `${sp}I`, "'I' is always a capital letter, even for a tiny pig."],
 ];
 
@@ -229,7 +245,7 @@ function offline(input: CoachInput): PigReply {
 
   // Grammar
   const g = checkGrammar(answer);
-  const grammar = Math.max(2, Math.min(10, (n < 4 ? 5 : 9) - g.errors * 1.5));
+  const grammar = Math.max(2, Math.min(g.errors ? 7 : 10, (n < 4 ? 5 : 9) - g.errors * 2));
 
   // Vocabulary: variety, longer words, and words from the lesson
   const unique = new Set(w).size;
@@ -290,7 +306,7 @@ const OpenSchema = z.object({
 const AnswerSchema = z.object({
   reaction: z.string(),
   answer_correct: z.boolean().nullable(),
-  scores: z.object({ answer: z.number().int(), grammar: z.number().int(), vocabulary: z.number().int(), fluency: z.number().int() }),
+  scores: z.object({ answer: z.number(), grammar: z.number(), vocabulary: z.number(), fluency: z.number() }),
   correction: z.object({ needed: z.boolean(), original: z.string(), better: z.string(), why: z.string() }),
   suspect_words: z.array(z.object({ heard: z.string(), probably_meant: z.string(), tip: z.string() })),
   mood: z.enum(["delighted", "happy", "okay", "confused", "grumpy"]),
@@ -299,12 +315,29 @@ const AnswerSchema = z.object({
   new_word: Word,
 });
 
-export const aiEnabled = () => !!process.env.ANTHROPIC_API_KEY;
-const MODEL = () => process.env.PIG_AI_MODEL || "claude-opus-5-5";
+/** Free AI settings. Groq's free tier by default; any OpenAI-compatible service works. */
+const AI = () => ({
+  key: process.env.AI_API_KEY || process.env.GROQ_API_KEY || "",
+  base: (process.env.AI_BASE_URL || "https://api.groq.com/openai/v1").replace(/\/+$/, ""),
+  model: process.env.AI_MODEL || "openai/gpt-oss-20b",
+  daily: Math.max(0, Number(process.env.AI_DAILY_LIMIT ?? 90) || 0),
+});
+export const aiEnabled = () => !!AI().key && AI().daily > 0;
+
+/** Count AI calls per day (Vietnam time) so we never go past the free quota. */
+const usage = { day: "", used: 0, blockedUntil: 0 };
+function takeBudget() {
+  const day = new Date(Date.now() + 7 * 3600_000).toISOString().slice(0, 10);
+  if (usage.day !== day) Object.assign(usage, { day, used: 0 });
+  if (Date.now() < usage.blockedUntil || usage.used >= AI().daily) return false;
+  usage.used++;
+  return true;
+}
+export const aiUsage = () => ({ ...usage, limit: AI().daily, enabled: aiEnabled(), model: AI().model });
 
 function system(input: CoachInput) {
   const level = TARGETS.find((t) => t.code === input.target)?.hint ?? "CEFR B1";
-  return `You are ${input.pigName}, a cheeky, warm young pig in "Pig Talk", a speaking game on the An English website. The learner is a Vietnamese student of English aiming for ${level}. You grow when they answer well and shrink when they don't, so you care a lot!
+  return `You are ${input.pigName}, a cheeky, warm young pig in "Pig Talk", a speaking game on the Aenglish website. The learner is a Vietnamese student of English aiming for ${level}. You grow when they answer well and shrink when they don't, so you care a lot!
 Persona: playful, short sentences, pig puns (oink, snout, mud, truffle, hogwash, trough), never mean. Corrections must be funny AND accurate, like a cheeky friend, not a textbook. Everything you write is in English and suitable for teenagers.
 Use only facts from the STORY you are given. Never invent details, numbers or quotes about the news. If there is no story, chat about everyday life: school, work, food, hobbies, Vietnam, technology.
 Ask ONE question at a time: a comprehension check on the story, a personal question (IELTS Speaking Part 1 style) or an opinion question (Part 3 style). Mix the types across turns. Keep questions at the learner's level.
@@ -338,18 +371,40 @@ correction: if anything is wrong or unnatural, give the learner's worst sentence
   return `${story}\n\nRECENT CHAT:\n${recent}\n\n${task}`;
 }
 
-async function withClaude(input: CoachInput): Promise<PigReply> {
-  const client = new Anthropic({ timeout: 25_000, maxRetries: 1 });
+const SHAPE_OPEN = `{"reaction": string, "next_question": string, "question_type": "comprehension"|"personal"|"opinion", "new_word": {"word": string, "meaning": string} or null, "mood": "happy"|"okay"}`;
+const SHAPE_ANSWER = `{"reaction": string, "answer_correct": true|false|null, "scores": {"answer": 0-10, "grammar": 0-10, "vocabulary": 0-10, "fluency": 0-10}, "correction": {"needed": boolean, "original": string, "better": string, "why": string}, "suspect_words": [{"heard": string, "probably_meant": string, "tip": string}], "mood": "delighted"|"happy"|"okay"|"confused"|"grumpy", "next_question": string, "question_type": "comprehension"|"personal"|"opinion", "new_word": {"word": string, "meaning": string} or null}`;
+
+async function withFreeAI(input: CoachInput): Promise<PigReply> {
+  const ai = AI();
   const schema = input.kind === "answer" ? AnswerSchema : OpenSchema;
-  const res = await client.messages.parse({
-    model: MODEL(),
-    max_tokens: 4000,
-    system: system(input),
-    messages: [{ role: "user", content: userPrompt(input) }],
-    output_config: { effort: "low", format: zodOutputFormat(schema) },
+  const shape = input.kind === "answer" ? SHAPE_ANSWER : SHAPE_OPEN;
+  const body: Record<string, unknown> = {
+    model: ai.model,
+    messages: [
+      { role: "system", content: system(input) },
+      { role: "user", content: `${userPrompt(input)}\n\nReply with ONE JSON object and nothing else, in exactly this shape:\n${shape}` },
+    ],
+    response_format: { type: "json_object" },
+    temperature: 0.7,
+    max_tokens: 1800,
+  };
+  if (/gpt-oss/.test(ai.model)) body.reasoning_effort = "low";
+  const res = await fetch(`${ai.base}/chat/completions`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Authorization: `Bearer ${ai.key}` },
+    body: JSON.stringify(body),
+    signal: AbortSignal.timeout(20_000),
   });
-  if (res.stop_reason === "refusal" || !res.parsed_output) throw new Error("no answer");
-  const out = res.parsed_output as PigReply;
+  if (res.status === 429) {
+    // free quota used up: rest until the next hour and let the built-in coach play
+    usage.blockedUntil = Date.now() + 60 * 60_000;
+    throw new Error("free AI quota reached");
+  }
+  if (!res.ok) throw new Error(`AI service answered ${res.status}`);
+  const data = (await res.json()) as { choices?: { message?: { content?: string } }[] };
+  const text = data.choices?.[0]?.message?.content ?? "";
+  const json = text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1);
+  const out = schema.parse(JSON.parse(json)) as PigReply;
   if (out.scores) {
     const c = (n: number) => Math.max(0, Math.min(10, Math.round(n)));
     out.scores = { answer: c(out.scores.answer), grammar: c(out.scores.grammar), vocabulary: c(out.scores.vocabulary), fluency: c(out.scores.fluency) };
@@ -357,11 +412,11 @@ async function withClaude(input: CoachInput): Promise<PigReply> {
   return out;
 }
 
-/** The pig's reply. Uses Claude when it is set up; otherwise (or on any error) the built-in coach. */
+/** The pig's reply. Uses the free AI when it is set up and within budget; otherwise (or on any error) the built-in coach. */
 export async function coach(input: CoachInput): Promise<PigReply & { engine: "ai" | "builtin" }> {
-  if (aiEnabled()) {
+  if (aiEnabled() && takeBudget()) {
     try {
-      return { ...(await withClaude(input)), engine: "ai" };
+      return { ...(await withFreeAI(input)), engine: "ai" };
     } catch (e) {
       console.error("Pig Talk AI failed, using the built-in coach:", (e as Error).message);
     }

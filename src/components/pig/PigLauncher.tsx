@@ -68,7 +68,7 @@ export default function PigLauncher({ showButton }: { showButton: boolean }) {
         <button
           type="button"
           onClick={() => window.dispatchEvent(new Event(OPEN_EVENT))}
-          className="fixed right-4 bottom-4 z-40 flex items-center gap-2 rounded-full border-2 border-ink bg-white py-1.5 pr-4 pl-1.5 font-bold shadow-[4px_4px_0_0_var(--color-ink)] transition hover:-translate-y-0.5 hover:bg-rose-100 sm:right-6 sm:bottom-6"
+          className="fixed right-4 bottom-4 z-40 flex items-center gap-2 rounded-full border border-line bg-white py-1.5 pr-4 pl-1.5 font-bold shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] transition hover:-translate-y-0.5 hover:bg-rose-100 sm:right-6 sm:bottom-6"
           aria-label="Play Pig Talk, a speaking game"
         >
           <PigFace className="pig-bob h-10 w-10" />
@@ -90,12 +90,12 @@ export default function PigLauncher({ showButton }: { showButton: boolean }) {
         }}
         aria-label="Pig Talk"
       >
-        <div className="flex h-full max-h-dvh flex-col overflow-hidden bg-paper sm:max-h-[calc(100dvh-32px)] sm:rounded-[28px] sm:border-2 sm:border-ink sm:shadow-[8px_8px_0_0_var(--color-ink)]">
-          <div className="flex items-center justify-between gap-3 border-b-2 border-ink bg-white px-4 py-2.5 sm:px-5">
+        <div className="flex h-full max-h-dvh flex-col overflow-hidden bg-paper sm:max-h-[calc(100dvh-32px)] sm:rounded-3xl sm:border-2 sm:border-ink sm:shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
+          <div className="flex items-center justify-between gap-3 border-b border-line bg-white px-4 py-2.5 sm:px-5">
             <div className="flex items-center gap-2.5">
               <PigFace className="h-9 w-9" />
               <div>
-                <p className="font-display text-xl leading-none font-semibold">Pig Talk</p>
+                <p className="font-display text-xl leading-none font-bold">Pig Talk</p>
                 <p className="hidden text-xs text-mute sm:block">Talk about the news. Good English makes your pig grow.</p>
               </div>
             </div>
@@ -103,7 +103,7 @@ export default function PigLauncher({ showButton }: { showButton: boolean }) {
               <Link href="/play" className="btn-soft hidden sm:inline-flex" onClick={close}>
                 Full screen
               </Link>
-              <button type="button" onClick={close} className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-ink bg-white text-lg font-bold hover:bg-rose-100" aria-label="Close Pig Talk">
+              <button type="button" onClick={close} className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-white text-lg font-bold hover:bg-rose-100" aria-label="Close Pig Talk">
                 ✕
               </button>
             </div>

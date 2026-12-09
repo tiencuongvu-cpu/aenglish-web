@@ -22,12 +22,12 @@ export default function VocabCards({ items }: { items: VocabItem[] }) {
         {items.map((v, i) => {
           const shown = open.has(i);
           return (
-            <div key={v.word} className={`rounded-2xl border-2 border-ink p-4 transition ${shown ? "bg-white" : TONES[i % TONES.length]}`}>
+            <div key={v.word} className={`rounded-2xl border border-line p-4 transition ${shown ? "bg-white" : TONES[i % TONES.length]}`}>
               <div className="flex items-center gap-3">
                 <button
                   type="button"
                   onClick={() => setOpen((s) => { const n = new Set(s); if (n.has(i)) n.delete(i); else n.add(i); return n; })}
-                  className="flex-1 cursor-pointer text-left font-display text-xl font-semibold"
+                  className="flex-1 cursor-pointer text-left font-display text-xl font-bold"
                   aria-expanded={shown}
                 >
                   {v.word}

@@ -11,7 +11,7 @@ export default function PolicyPage({ eyebrow, title, intro, updated, sections }:
     <>
       <SiteHeader />
       <main>
-        <header className="border-b-2 border-ink bg-white">
+        <header className="border-b border-line bg-white">
           <div className="container-x py-14 sm:py-20">
             <p className="eyebrow">{eyebrow}</p>
             <h1 className="section-title mt-3 max-w-3xl">{title}</h1>
@@ -21,7 +21,7 @@ export default function PolicyPage({ eyebrow, title, intro, updated, sections }:
         </header>
         <div className="container-x grid gap-10 py-14 lg:grid-cols-[220px_1fr]">
           <nav className="hidden lg:block" aria-label="On this page">
-            <ol className="sticky top-24 space-y-2 border-l-2 border-ink pl-4 text-sm font-semibold">
+            <ol className="sticky top-24 space-y-2 border-l border-line pl-4 text-sm font-semibold">
               {sections.map((s) => (
                 <li key={s.id}><a href={`#${s.id}`} className="text-mute hover:text-ink">{s.title}</a></li>
               ))}

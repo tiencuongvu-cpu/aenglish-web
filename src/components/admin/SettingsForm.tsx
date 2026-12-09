@@ -196,7 +196,7 @@ export default function SettingsForm({ sectionKey, initial, isDefault }: { secti
       {list && (
         <div className="space-y-2">
           {items.map((it, i) => (
-            <div key={i} className="rounded-2xl border-2 border-ink bg-paper">
+            <div key={i} className="rounded-2xl border border-line bg-paper">
               <div className="flex items-center gap-2 px-3 py-2">
                 <button type="button" className="min-w-0 flex-1 truncate text-left font-bold" onClick={() => setOpen(open === i ? null : i)} aria-expanded={open === i}>
                   {open === i ? "▾" : "▸"} {list.title(it, i)}

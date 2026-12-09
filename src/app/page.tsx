@@ -30,12 +30,12 @@ async function loadPosts(): Promise<Post[]> {
 function Ticker({ items }: { items: string[] }) {
   const row = [...items, ...items];
   return (
-    <div className="overflow-hidden border-b-2 border-ink bg-ink py-2.5 text-sm font-semibold text-paper" aria-label="This week at An English">
+    <div className="overflow-hidden border-b border-line bg-paper-2 py-2 text-[13px] font-semibold text-ink-2" aria-label="This week at Aenglish">
       <div className="animate-ticker flex w-max gap-10 whitespace-nowrap">
         {row.map((t, i) => (
           <span key={i} className="flex items-center gap-10">
             {t}
-            <span className="text-lime-300" aria-hidden="true">✦</span>
+            <span className="text-tang-500" aria-hidden="true">★</span>
           </span>
         ))}
       </div>
@@ -51,7 +51,7 @@ function Highlight({ text, word }: { text: string; word: string }) {
   return (
     <>
       {text.slice(0, i)}
-      <em className="marker font-medium">{text.slice(i, i + n)}</em>
+      <em className="marker not-italic">{text.slice(i, i + n)}</em>
       {text.slice(i + n)}
     </>
   );
@@ -81,17 +81,16 @@ export default async function Home() {
         ]}
       />
       {home.announcement.trim() && (
-        <div className="border-b-2 border-ink bg-butter-300 px-4 py-2.5 text-center text-sm font-bold" role="status">
+        <div className="border-b border-line bg-butter-300 px-4 py-2.5 text-center text-sm font-bold" role="status">
           {home.announcement}
         </div>
       )}
       <main>
         {/* HERO */}
-        <section className="relative overflow-hidden">
-          <div className="dot-grid pointer-events-none absolute inset-0 opacity-60" aria-hidden="true" />
-          <div className="container-x relative grid items-center gap-16 py-14 lg:grid-cols-[1.08fr_1fr] lg:py-20">
+        <section className="relative overflow-hidden bg-white">
+          <div className="container-x relative grid items-center gap-14 py-14 lg:grid-cols-[1.1fr_1fr] lg:py-20">
             <div>
-              <p className="chip bg-white">
+              <p className="chip">
                 <span className="flex gap-0.5" aria-hidden="true">
                   {["bg-lv-a2", "bg-lv-b1", "bg-lv-b2", "bg-lv-c1"].map((c) => (
                     <span key={c} className={`h-2 w-2 rounded-full ${c}`} />
@@ -99,33 +98,99 @@ export default async function Home() {
                 </span>
                 {home.chip}
               </p>
-              <h1 className="mt-7 font-display text-[46px] leading-[1.02] font-semibold tracking-tight text-balance sm:text-[64px] lg:text-[70px]">
+              <h1 className="mt-6 font-display text-[44px] leading-[1.02] font-extrabold tracking-[-0.035em] text-balance sm:text-[56px] lg:text-[60px]">
                 <Highlight text={home.headline} word={home.highlight} />
               </h1>
-              <p className="mt-7 max-w-xl text-lg leading-8 text-ink-2">{home.subline}</p>
-              <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-                <Link href="/join" className="btn btn-accent btn-lg">Start learning free</Link>
-                <Link href="/level-test" className="btn-ghost btn-lg">Find my level in 3 minutes</Link>
+              <p className="mt-6 max-w-xl text-lg leading-8 text-ink-2">{home.subline}</p>
+
+              {/* Level finder: the first thing a new student does */}
+              <div className="mt-8 max-w-xl rounded-2xl border border-line bg-white p-2 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
+                <p className="px-3 pt-2 text-sm font-bold text-mute">What&apos;s your level?</p>
+                <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-5">
+                  {LEVEL_INFO.map((l) => (
+                    <Link
+                      key={l.code}
+                      href={`/courses#${l.code.toLowerCase()}`}
+                      className="flex items-center justify-center gap-2 rounded-xl border border-line px-3 py-3 font-extrabold transition hover:border-ink hover:bg-paper-2"
+                    >
+                      <span className={`h-2.5 w-2.5 rounded-full ${levelColor(l.code).solid}`} />
+                      {l.code}
+                    </Link>
+                  ))}
+                  <Link href="/level-test" className="col-span-2 flex items-center justify-center rounded-xl bg-tang-500 px-3 py-3 text-sm font-extrabold transition hover:bg-tang-400 sm:col-span-1">
+                    Not sure?
+                  </Link>
+                </div>
               </div>
-              <dl className="mt-11 grid max-w-lg grid-cols-3 gap-3">
-                {[
-                  ["4", "CEFR levels"],
-                  ["4", "skills each week"],
-                  ["52", "lessons a year"],
-                ].map(([n, t]) => (
-                  <div key={t} className="rounded-2xl border-2 border-ink bg-white px-4 py-3">
-                    <dd className="font-display text-3xl font-semibold">{n}</dd>
-                    <dt className="text-xs font-semibold text-mute">{t}</dt>
-                  </div>
-                ))}
-              </dl>
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+                <Link href="/join" className="btn btn-lg">Start learning free</Link>
+                <Link href="/level-test" className="btn-ghost btn-lg">Take the 3-minute level check</Link>
+              </div>
             </div>
-            <ShoutoutBoard shoutouts={shoutouts} />
+
+            {/* A real lesson card, the way students see it */}
+            <div className="relative mx-auto w-full max-w-md lg:max-w-none" aria-hidden="true">
+              <div className="absolute -top-6 -right-4 hidden h-40 w-40 rounded-full bg-tang-100 sm:block" />
+              <div className="absolute -bottom-8 -left-6 hidden h-32 w-32 rounded-3xl bg-brand-50 sm:block" />
+              <div className="card-pop relative p-0">
+                <div className="flex items-center justify-between border-b border-line px-5 py-3 text-xs font-bold text-mute">
+                  <span>This week&apos;s lesson</span>
+                  {lead?.level && <span className={`badge text-white ${levelColor(lead.level).solid}`}>{lead.level}</span>}
+                </div>
+                <div className="p-5 sm:p-6">
+                  <p className="font-display text-2xl leading-tight font-extrabold tracking-tight text-balance">{lead?.title ?? "A new story every week"}</p>
+                  <p className="mt-2 line-clamp-2 text-sm leading-6 text-mute">{lead?.excerpt}</p>
+                  <div className="mt-5 grid grid-cols-3 gap-2 text-center text-xs font-bold">
+                    {[
+                      ["🎧", "Listen"],
+                      ["🗣️", "Speak"],
+                      ["✍️", "Write"],
+                    ].map(([i, t]) => (
+                      <span key={t} className="rounded-xl bg-paper-2 px-2 py-3">
+                        <span className="block text-lg">{i}</span>
+                        {t}
+                      </span>
+                    ))}
+                  </div>
+                  {leadVocab.length > 0 && (
+                    <div className="mt-5 flex flex-wrap gap-1.5">
+                      {leadVocab.slice(0, 4).map((v) => (
+                        <span key={v.word} className="rounded-lg border border-line px-2.5 py-1 text-xs font-bold">{v.word}</span>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </div>
+              <div className="card-pop relative mt-4 flex items-center gap-3 p-4 sm:absolute sm:-bottom-10 sm:-right-6 sm:mt-0 sm:w-72">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-lime-100 text-lg">💬</span>
+                <span>
+                  <span className="block text-xs font-extrabold tracking-wide text-lime-700 uppercase">Teacher feedback · 7.5</span>
+                  <span className="block text-sm leading-5 text-ink-2">Fluent and natural. Work on word stress.</span>
+                </span>
+              </div>
+            </div>
           </div>
         </section>
 
+        {/* NUMBERS */}
+        <section className="border-y border-line bg-white">
+          <dl className="container-x grid grid-cols-2 divide-line py-8 sm:grid-cols-4 sm:divide-x">
+            {[
+              ["4", "CEFR levels, A2 to C1"],
+              ["52", "news lessons a year"],
+              ["4", "skills practised each week"],
+              ["Free", "level check and Pig Talk"],
+            ].map(([n, t]) => (
+              <div key={t} className="px-4 py-3 sm:px-6">
+                <dd className="font-display text-3xl font-extrabold tracking-tight">{n}</dd>
+                <dt className="mt-1 text-sm font-semibold text-mute">{t}</dt>
+              </div>
+            ))}
+          </dl>
+        </section>
+
         {/* THIS WEEK'S STORY */}
-        <section id="this-week" className="scroll-mt-24 border-y-2 border-ink bg-white py-20">
+        <section id="this-week" className="scroll-mt-24 border-y border-line bg-white py-20">
           <div className="container-x">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
@@ -136,9 +201,9 @@ export default async function Home() {
             </div>
             {lead ? (
               <div className="mt-10 grid gap-6 lg:grid-cols-[1.65fr_1fr]">
-                <article className="relative overflow-hidden rounded-[32px] border-2 border-ink bg-paper p-7 shadow-[7px_7px_0_0_var(--color-ink)] sm:p-10">
-                  <div className="flex flex-wrap items-center gap-2 border-b-2 border-ink pb-4 text-xs font-bold tracking-[0.12em] uppercase">
-                    <span>An English Weekly</span>
+                <article className="relative overflow-hidden rounded-3xl border border-line bg-paper p-7 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] sm:p-10">
+                  <div className="flex flex-wrap items-center gap-2 border-b border-line pb-4 text-xs font-bold tracking-[0.12em] uppercase">
+                    <span>Aenglish Weekly</span>
                     <span className="text-mute">·</span>
                     <span className="text-mute">{postDate(lead)}</span>
                     <span className="ml-auto text-mute normal-case tracking-normal">{readingMinutes(lead.body)} min read</span>
@@ -148,14 +213,14 @@ export default async function Home() {
                     <span className="chip bg-sky-100">Education</span>
                     <span className="chip bg-lilac-100">Technology</span>
                   </div>
-                  <h3 className="mt-5 font-display text-[34px] leading-[1.08] font-semibold tracking-tight text-balance sm:text-[46px]">{lead.title}</h3>
+                  <h3 className="mt-5 font-display text-[34px] leading-[1.08] font-bold tracking-tight text-balance sm:text-[46px]">{lead.title}</h3>
                   <p className="mt-4 max-w-2xl text-lg leading-8 text-ink-2">{lead.excerpt}</p>
                   {leadVocab.length > 0 && (
                     <div className="mt-7">
                       <p className="text-xs font-extrabold tracking-[0.12em] text-mute uppercase">Words you&apos;ll learn</p>
                       <div className="mt-3 flex flex-wrap gap-2">
                         {leadVocab.map((v) => (
-                          <span key={v.word} className="rounded-full border-2 border-ink bg-white px-3.5 py-1 text-sm font-semibold">{v.word}</span>
+                          <span key={v.word} className="rounded-full border border-line bg-white px-3.5 py-1 text-sm font-semibold">{v.word}</span>
                         ))}
                       </div>
                     </div>
@@ -170,19 +235,19 @@ export default async function Home() {
                 </article>
 
                 <div className="flex flex-col gap-6">
-                  <div className="relative rounded-[28px] border-2 border-ink bg-lime-300 p-7">
+                  <div className="relative rounded-3xl border border-line bg-lime-300 p-7">
                     <Star className="absolute -top-5 -right-2 sm:-right-4 h-11 w-11 rotate-12" fill="#fff" />
                     <p className="text-xs font-extrabold tracking-[0.12em] uppercase">Word of the week</p>
                     <div className="mt-3 flex items-center gap-3">
-                      <p className="font-display text-[40px] leading-none font-semibold">{w.word}</p>
+                      <p className="font-display text-[40px] leading-none font-bold">{w.word}</p>
                       <SayButton text={w.word} />
                     </div>
                     <p className="mt-2 text-sm font-semibold">{w.ipa} · {w.type} · {w.level}</p>
                     <p className="mt-4 text-[17px] font-semibold">{w.meaning}</p>
                     <p className="mt-2 text-ink-2 italic">“{w.example}”</p>
                   </div>
-                  <div className="flex-1 rounded-[28px] border-2 border-ink bg-white p-7">
-                    <p className="font-display text-xl font-semibold">Inside every lesson</p>
+                  <div className="flex-1 rounded-3xl border border-line bg-white p-7">
+                    <p className="font-display text-xl font-bold">Inside every lesson</p>
                     <ul className="mt-4 space-y-3.5">
                       {[
                         ["The story at your level", "A2, B1–B2 and C1 versions of the same news", "bg-lv-a2"],
@@ -191,7 +256,7 @@ export default async function Home() {
                         ["Writing", "Cambridge and IELTS style tasks, marked by your teacher", "bg-lv-c1"],
                       ].map(([t, d, c]) => (
                         <li key={t} className="flex gap-3">
-                          <span className={`mt-1 h-3.5 w-3.5 shrink-0 rounded-full border-2 border-ink ${c}`} />
+                          <span className={`mt-1 h-3.5 w-3.5 shrink-0 rounded-full border border-line ${c}`} />
                           <span>
                             <span className="block text-sm font-bold">{t}</span>
                             <span className="block text-sm text-mute">{d}</span>
@@ -208,9 +273,24 @@ export default async function Home() {
           </div>
         </section>
 
+        {/* HALL OF FAME */}
+        {shoutouts.length > 0 && (
+          <section className="bg-paper-2 py-20">
+            <div className="container-x grid items-center gap-12 lg:grid-cols-[1fr_1.1fr]">
+              <div>
+                <p className="eyebrow">Hall of Fame</p>
+                <h2 className="section-title mt-3">Real students, real progress.</h2>
+                <p className="mt-4 max-w-lg text-lg text-mute">Every week our teachers celebrate a student who worked hard. Your name could be here next.</p>
+                <Link href="/hall-of-fame" className="btn-ghost mt-8">See the Hall of Fame</Link>
+              </div>
+              <ShoutoutBoard shoutouts={shoutouts} />
+            </div>
+          </section>
+        )}
+
         {/* PIG TALK */}
         {game.enabled && (
-          <section className="paper-grid border-b-2 border-ink py-20">
+          <section className="border-y border-line bg-white py-20">
             <div className="container-x">
               <PigBoard limit={3} compact />
             </div>
@@ -228,8 +308,8 @@ export default async function Home() {
             <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
               {WEEKLY_LOOP.map((s) => (
                 <li key={s.n} className="rounded-3xl border-2 border-paper/20 bg-ink-2 p-5">
-                  <span className={`inline-flex h-11 w-11 items-center justify-center rounded-2xl font-display text-lg font-semibold text-ink ${s.c}`}>{s.n}</span>
-                  <p className="mt-5 font-display text-2xl font-semibold">{s.t}</p>
+                  <span className={`inline-flex h-11 w-11 items-center justify-center rounded-2xl font-display text-lg font-bold text-ink ${s.c}`}>{s.n}</span>
+                  <p className="mt-5 font-display text-2xl font-bold">{s.t}</p>
                   <p className="mt-2 text-sm leading-6 text-paper/70">{s.d}</p>
                 </li>
               ))}
@@ -251,7 +331,7 @@ export default async function Home() {
                   ["Class leaderboard", "A friendly ranking that rewards effort as well as results."],
                 ].map(([t, d], i) => (
                   <li key={t} className="flex gap-4">
-                    <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-ink font-bold ${["bg-lime-300", "bg-sky-300", "bg-butter-300", "bg-lilac-300"][i]}`}>{i + 1}</span>
+                    <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line font-bold ${["bg-lime-300", "bg-sky-300", "bg-butter-300", "bg-lilac-300"][i]}`}>{i + 1}</span>
                     <span>
                       <span className="block font-bold">{t}</span>
                       <span className="block text-mute">{d}</span>
@@ -264,11 +344,11 @@ export default async function Home() {
 
             {/* Illustration made of real UI pieces */}
             <div className="relative" aria-hidden="true">
-              <div className="rotate-[1deg] rounded-[30px] border-2 border-ink bg-white p-5 shadow-[8px_8px_0_0_var(--color-ink)] sm:p-7">
+              <div className=" rounded-3xl border border-line bg-white p-5 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] sm:p-7">
                 <div className="flex items-center justify-between">
                   <div>
                     <p className="text-xs font-bold text-mute">Good evening,</p>
-                    <p className="font-display text-2xl font-semibold">Minh Anh</p>
+                    <p className="font-display text-2xl font-bold">Minh Anh</p>
                   </div>
                   <span className="chip bg-tang-100">🔥 6-week streak</span>
                 </div>
@@ -278,8 +358,8 @@ export default async function Home() {
                     ["82%", "average", "bg-sky-100"],
                     ["#2", "in class", "bg-butter-100"],
                   ].map(([n, t, c]) => (
-                    <div key={t} className={`rounded-2xl border-2 border-ink p-3 ${c}`}>
-                      <p className="font-display text-2xl font-semibold">{n}</p>
+                    <div key={t} className={`rounded-2xl border border-line p-3 ${c}`}>
+                      <p className="font-display text-2xl font-bold">{n}</p>
                       <p className="text-xs font-semibold text-mute">{t}</p>
                     </div>
                   ))}
@@ -293,7 +373,7 @@ export default async function Home() {
                   ].map(([s, v, c]) => (
                     <div key={s as string} className="grid grid-cols-[5.5rem_1fr_2.5rem] items-center gap-3 text-sm font-semibold">
                       <span>{s}</span>
-                      <span className="h-3 overflow-hidden rounded-full border-2 border-ink bg-paper">
+                      <span className="h-3 overflow-hidden rounded-full border border-line bg-paper">
                         <span className={`block h-full ${c}`} style={{ width: `${v}%` }} />
                       </span>
                       <span className="text-right">{v}%</span>
@@ -301,7 +381,7 @@ export default async function Home() {
                   ))}
                 </div>
               </div>
-              <div className="absolute -bottom-10 -left-2 w-72 -rotate-[3deg] rounded-2xl border-2 border-ink bg-butter-100 p-4 shadow-[5px_5px_0_0_var(--color-ink)] sm:-left-8">
+              <div className="absolute -bottom-10 -left-2 w-72 rounded-2xl border border-line bg-butter-100 p-4 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] sm:-left-8">
                 <p className="text-xs font-extrabold tracking-wide text-tang-600 uppercase">Teacher feedback · 7.5/9</p>
                 <p className="mt-1.5 text-sm leading-6">Very fluent and natural. Great use of linking phrases. Work on stress in longer words.</p>
               </div>
@@ -310,7 +390,7 @@ export default async function Home() {
         </section>
 
         {/* COURSES */}
-        <section id="courses" className="scroll-mt-24 border-t-2 border-ink bg-paper-2 py-20">
+        <section id="courses" className="scroll-mt-24 border-t border-line bg-paper-2 py-20">
           <div className="container-x">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div className="max-w-2xl">
@@ -327,18 +407,18 @@ export default async function Home() {
                   <Link
                     key={l.code}
                     href={`/courses#${l.code.toLowerCase()}`}
-                    className="group flex flex-col overflow-hidden rounded-[28px] border-2 border-ink bg-white transition hover:-translate-y-1 hover:shadow-[6px_6px_0_0_var(--color-ink)]"
+                    className="group flex flex-col overflow-hidden rounded-3xl border border-line bg-white transition hover:-translate-y-1 "
                   >
-                    <div className={`flex items-end justify-between border-b-2 border-ink p-5 ${c.solid}`}>
-                      <span className="font-display text-5xl font-semibold text-white">{l.code}</span>
+                    <div className={`flex items-end justify-between border-b border-line p-5 ${c.solid}`}>
+                      <span className="font-display text-5xl font-bold text-white">{l.code}</span>
                       <span className="flex items-end gap-1" aria-hidden="true">
                         {[0, 1, 2, 3].map((b) => (
-                          <span key={b} className={`w-2.5 rounded-sm border-2 border-ink ${b <= i ? "bg-white" : "bg-white/30"}`} style={{ height: `${10 + b * 6}px` }} />
+                          <span key={b} className={`w-2.5 rounded-sm border border-line ${b <= i ? "bg-white" : "bg-white/30"}`} style={{ height: `${10 + b * 6}px` }} />
                         ))}
                       </span>
                     </div>
                     <div className="flex flex-1 flex-col p-5">
-                      <p className="font-display text-xl font-semibold">{l.name}</p>
+                      <p className="font-display text-xl font-bold">{l.name}</p>
                       <p className="text-sm font-semibold text-mute">{l.tagline}</p>
                       <ul className="mt-4 space-y-2 text-sm">
                         {l.can.slice(0, 2).map((x) => (
@@ -351,23 +431,23 @@ export default async function Home() {
                 );
               })}
             </div>
-            <p className="mt-8 text-center text-xs text-mute">Courses are written by An English to the CEFR. An English is not an official Cambridge or IELTS exam centre.</p>
+            <p className="mt-8 text-center text-xs text-mute">Courses are written by Aenglish to the CEFR. Aenglish is not an official Cambridge or IELTS exam centre.</p>
           </div>
         </section>
 
         {/* LEVEL CHECK */}
         <section className="py-20">
           <div className="container-x">
-            <div className="grid items-center gap-10 overflow-hidden rounded-[36px] border-2 border-ink bg-brand-600 p-8 text-white shadow-[8px_8px_0_0_var(--color-ink)] sm:p-12 lg:grid-cols-[1.2fr_1fr]">
+            <div className="grid items-center gap-10 overflow-hidden rounded-3xl border border-line bg-brand-600 p-8 text-white shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] sm:p-12 lg:grid-cols-[1.2fr_1fr]">
               <div>
-                <p className="font-hand text-2xl text-lime-300">Not sure where to start?</p>
-                <h2 className="mt-2 font-display text-4xl leading-tight font-semibold sm:text-5xl">Find your level in about 3 minutes.</h2>
+                <p className="font-hand text-2xl text-tang-400">Not sure where to start?</p>
+                <h2 className="mt-2 font-display text-4xl leading-tight font-bold sm:text-5xl">Find your level in about 3 minutes.</h2>
                 <p className="mt-4 max-w-lg text-lg text-white/80">12 quick questions from A2 to C1. Free, instant, no account needed. We&apos;ll suggest the right class for you.</p>
                 <Link href="/level-test" className="btn btn-lime btn-lg mt-8">Start the level check</Link>
               </div>
-              <div className="rotate-[2deg] rounded-3xl border-2 border-ink bg-white p-6 text-ink" aria-hidden="true">
+              <div className=" rounded-3xl border border-line bg-white p-6 text-ink" aria-hidden="true">
                 <p className="text-xs font-bold text-mute">Question 7 of 12</p>
-                <p className="mt-3 font-display text-2xl font-semibold">By the time we arrived, the film <span className="inline-block w-14 border-b-4 border-tang-500" />.</p>
+                <p className="mt-3 font-display text-2xl font-bold">By the time we arrived, the film <span className="inline-block w-14 border-b-4 border-tang-500" />.</p>
                 <div className="mt-5 grid gap-2">
                   {["has already started", "had already started", "already started"].map((o, i) => (
                     <span key={o} className={`rounded-xl border-2 px-3 py-2 text-sm font-semibold ${i === 1 ? "border-ink bg-lime-100" : "border-line"}`}>{o}</span>
@@ -399,7 +479,7 @@ export default async function Home() {
         )}
 
         {/* FAQ */}
-        <section id="faq" className="scroll-mt-20 border-t-2 border-ink bg-white py-20">
+        <section id="faq" className="scroll-mt-20 border-t border-line bg-white py-20">
           <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.5fr]">
             <div>
               <p className="eyebrow">Questions</p>
@@ -408,10 +488,10 @@ export default async function Home() {
             </div>
             <div className="space-y-3">
               {FAQ.map((f) => (
-                <details key={f.q} className="group rounded-2xl border-2 border-ink bg-paper p-5 open:bg-white">
+                <details key={f.q} className="group rounded-2xl border border-line bg-paper p-5 open:bg-white">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-bold [&::-webkit-details-marker]:hidden">
                     {f.q}
-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-2 border-ink bg-white text-lg transition group-open:rotate-45" aria-hidden="true">+</span>
+                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-line bg-white text-lg transition group-open:rotate-45" aria-hidden="true">+</span>
                   </summary>
                   <p className="mt-3 leading-7 text-ink-2">{f.a}</p>
                 </details>
@@ -423,16 +503,16 @@ export default async function Home() {
         {/* FINAL CTA */}
         <section className="py-20">
           <div className="container-x grid gap-6 md:grid-cols-2">
-            <div className="flex flex-col justify-between gap-8 rounded-[32px] border-2 border-ink bg-tang-500 p-8 sm:p-10">
+            <div className="flex flex-col justify-between gap-8 rounded-3xl border border-line bg-tang-500 p-8 sm:p-10">
               <div>
-                <p className="font-display text-4xl font-semibold">I want to learn</p>
+                <p className="font-display text-4xl font-bold">I want to learn</p>
                 <p className="mt-2 text-lg text-ink/80">Create your account, enter the class code from your teacher and start this week&apos;s story.</p>
               </div>
               <Link href="/join" className="btn btn-white self-start">Join as a student</Link>
             </div>
-            <div className="flex flex-col justify-between gap-8 rounded-[32px] border-2 border-ink bg-lilac-300 p-8 sm:p-10">
+            <div className="flex flex-col justify-between gap-8 rounded-3xl border border-line bg-lilac-300 p-8 sm:p-10">
               <div>
-                <p className="font-display text-4xl font-semibold">I want to teach</p>
+                <p className="font-display text-4xl font-bold">I want to teach</p>
                 <p className="mt-2 text-lg text-ink/80">Run your classes with ready-made news lessons, online marking and progress reports.</p>
               </div>
               <Link href="/teach" className="btn btn-white self-start">Apply to teach</Link>

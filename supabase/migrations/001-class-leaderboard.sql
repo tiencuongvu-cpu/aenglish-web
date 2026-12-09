@@ -1,4 +1,4 @@
--- An English – migration 001: class leaderboard for students
+-- Aenglish – migration 001: class leaderboard for students
 -- Run once in Supabase: SQL Editor > New query > paste > Run. Safe to run again.
 --
 -- Students cannot read each other's scores (Row Level Security). This function returns

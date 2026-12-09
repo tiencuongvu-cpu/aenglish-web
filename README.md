@@ -1,6 +1,6 @@
-# An English – trang chủ và nền tảng lớp học
+# Aenglish – trang chủ và nền tảng lớp học
 
-Web học tiếng Anh cho **anenglish.vn**, gồm hai phần:
+Web học tiếng Anh cho **aenglish.online**, gồm hai phần:
 
 **Toàn bộ web và mọi nội dung (trang, bài học, bài viết, vinh danh, nhận xét, dữ liệu mẫu) đều bằng tiếng Anh.** Hướng dẫn này viết bằng tiếng Việt để Vu dễ đọc.
 
@@ -14,7 +14,7 @@ Web học tiếng Anh cho **anenglish.vn**, gồm hai phần:
 | Vai trò | Ai | Vào bằng cách nào | Làm được gì |
 |---|---|---|---|
 | Quản trị | Vu | Đăng ký ở cổng Giáo viên, rồi bật quyền quản trị bằng 1 lệnh SQL (Bước 1.5) | Duyệt hoặc tạm khóa giáo viên, đăng hoặc gỡ mọi bài trên trang chủ, xem số liệu toàn trang. Vu cũng dạy lớp như một giáo viên. |
-| Giáo viên | Người dạy cùng An English | Tự đăng ký ở cổng Giáo viên kèm giới thiệu ngắn, **chờ quản trị duyệt** | Tạo lớp (mỗi lớp có mã 6 ký tự), thêm học viên, đăng tài liệu, giao bài, chấm bài, viết bài và lời vinh danh (quản trị duyệt rồi mới hiện trên trang chủ). Chỉ thấy lớp và học viên của mình. |
+| Giáo viên | Người dạy cùng Aenglish | Tự đăng ký ở cổng Giáo viên kèm giới thiệu ngắn, **chờ quản trị duyệt** | Tạo lớp (mỗi lớp có mã 6 ký tự), thêm học viên, đăng tài liệu, giao bài, chấm bài, viết bài và lời vinh danh (quản trị duyệt rồi mới hiện trên trang chủ). Chỉ thấy lớp và học viên của mình. |
 | Học viên | Người học | Tự đăng ký ở cổng Học viên rồi nhập mã lớp, **hoặc** được giáo viên tạo tài khoản bằng tên đăng nhập | Xem tài liệu, nộp bài (viết, file, ghi âm), xem điểm, nhận xét, tiến độ và điểm mạnh/yếu theo kỹ năng. Chỉ thấy lớp của mình. |
 
 Bảo mật dùng Supabase Row Level Security và đã kiểm tra bằng bộ test: giáo viên chưa duyệt không tạo được lớp, không ai tự nâng mình lên giáo viên hay quản trị, học viên không tự chấm điểm, giáo viên không thấy lớp của người khác, khách chỉ thấy bài đã đăng.
@@ -26,7 +26,7 @@ Bảo mật dùng Supabase Row Level Security và đã kiểm tra bằng bộ te
 1. Vào https://supabase.com, đăng ký và bấm **New project**. Chọn vùng **Southeast Asia (Singapore)**. Lưu lại mật khẩu database.
 2. Mở **SQL Editor → New query**, dán toàn bộ nội dung file `supabase/schema.sql`, bấm **Run**. Chạy lại nhiều lần cũng không sao.
 3. Vào **Authentication → Sign In / Providers**: để **bật** "Allow new users to sign up" (học viên và giáo viên tự đăng ký). Bật **Confirm email** để chặn email giả.
-4. Vào **Authentication → URL Configuration**: đặt **Site URL** là địa chỉ web (tạm thời là tên miền Hostinger cấp, sau này `https://anenglish.vn`), và thêm vào **Redirect URLs**: `https://<địa-chỉ-web>/auth/callback`.
+4. Vào **Authentication → URL Configuration**: đặt **Site URL** là địa chỉ web (tạm thời là tên miền Hostinger cấp, sau này `https://aenglish.online`), và thêm vào **Redirect URLs**: `https://<địa-chỉ-web>/auth/callback`.
 5. Tạo tài khoản quản trị: mở web, vào **Teach with us → Apply** (`/teach`) bằng email của Vu, bấm link xác nhận trong email. Sau đó chạy trong SQL Editor (thay email):
 
    ```sql
@@ -50,9 +50,9 @@ Bảo mật dùng Supabase Row Level Security và đã kiểm tra bằng bộ te
    - `NEXT_PUBLIC_SUPABASE_URL`
    - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
    - `SUPABASE_SERVICE_ROLE_KEY`
-   - `STUDENT_EMAIL_DOMAIN` = `students.anenglish.vn`
-   - (không bắt buộc) `ANTHROPIC_API_KEY`: khóa Claude API để chú heo Pig Talk chấm bằng AI (nhận xét tự nhiên, bắt lỗi phát âm qua từ bị nghe nhầm). Không có khóa thì game vẫn chạy bằng "built-in coach" miễn phí. Mặc định dùng model `claude-opus-5-5` (khoảng 500 đồng mỗi câu trả lời); muốn rẻ hơn khoảng 40 lần thì đặt thêm `PIG_AI_MODEL` = `claude-haiku-5-5`. Nên đặt giới hạn chi tiêu hằng tháng trong Claude Console.
-5. Bấm **Deploy**. Hostinger cho một tên miền tạm để chạy thử. Khi đã mua **anenglish.vn**, gắn tên miền vào website này (nên dùng `app.anenglish.vn` cho web học).
+   - `STUDENT_EMAIL_DOMAIN` = `students.aenglish.online`
+   - (không bắt buộc) `AI_API_KEY`: khóa AI **miễn phí** để chú heo Pig Talk chấm bằng AI. Mặc định dùng gói miễn phí của Groq (vào console.groq.com, đăng nhập, tạo API key, không cần thẻ). Không có khóa thì game vẫn chạy bằng "built-in coach" miễn phí, không giới hạn. `AI_DAILY_LIMIT` (mặc định 90) là số câu mỗi ngày gửi cho AI để không vượt hạn mức miễn phí; vượt thì heo tự chuyển sang built-in coach. Chi phí: 0 đồng. Muốn dùng dịch vụ khác cùng chuẩn OpenAI thì đặt thêm `AI_BASE_URL` và `AI_MODEL`.
+5. Bấm **Deploy**. Hostinger cho một tên miền tạm để chạy thử. Khi đã mua **aenglish.online**, gắn tên miền vào website này (nên dùng `app.aenglish.online` cho web học).
 
 Mỗi lần có code mới trên GitHub, Hostinger tự build và cập nhật.
 
@@ -62,9 +62,9 @@ Chạy file `supabase/demo-data.sql` trong SQL Editor. Web sẽ có 3 lớp, 12 
 
 | Tài khoản | Vai trò | Vào trang |
 |---|---|---|
-| `an@demo.anenglish.vn` | Quản trị (cô An) | Quản trị |
-| `ha@demo.anenglish.vn` | Giáo viên đã duyệt | Lớp của tôi |
-| `huy@demo.anenglish.vn` | Giáo viên chờ duyệt | Trang chờ duyệt |
+| `an@demo.aenglish.online` | Quản trị (cô An) | Quản trị |
+| `ha@demo.aenglish.online` | Giáo viên đã duyệt | Lớp của tôi |
+| `huy@demo.aenglish.online` | Giáo viên chờ duyệt | Trang chờ duyệt |
 | `minhanh`, `quocbao`, `phuongvy`... | Học viên | Trang của học viên |
 
 **Trước khi mở lớp thật**, chạy `supabase/demo-data-remove.sql` để xóa toàn bộ dữ liệu mẫu (vì mật khẩu mẫu ai cũng biết).
@@ -85,7 +85,7 @@ Chạy thêm `supabase/migrations/002-contact-messages.sql` (lưu tin nhắn g�
 
 Chạy thêm `supabase/migrations/003-pig-talk-and-site-settings.sql` (12/2026): bảng điểm Pig Talk, bảng xếp hạng heo cho Hall of Fame, và bảng lưu chữ trên web mà admin sửa ở **Admin > Site text**. Chưa chạy thì web vẫn mở bình thường với chữ mặc định, nhưng heo của học viên chưa được lưu.
 
-Khi đã có tên miền và hộp thư: sửa email liên hệ trong `src/lib/content/site.ts` (`CONTACT.email`), và đặt biến môi trường `NEXT_PUBLIC_SITE_URL=https://anenglish.vn` trên Hostinger (dùng cho sitemap và ảnh chia sẻ Facebook/Zalo). Trang About có "lời nhắn của người sáng lập" viết sẵn bằng giọng của bạn ở `src/app/about/page.tsx`, bạn sửa lại cho đúng ý mình.
+Khi đã có tên miền và hộp thư: sửa email liên hệ trong `src/lib/content/site.ts` (`CONTACT.email`), và đặt biến môi trường `NEXT_PUBLIC_SITE_URL=https://aenglish.online` trên Hostinger (dùng cho sitemap và ảnh chia sẻ Facebook/Zalo). Trang About có "lời nhắn của người sáng lập" viết sẵn bằng giọng của bạn ở `src/app/about/page.tsx`, bạn sửa lại cho đúng ý mình.
 
 ### Trang quản trị (Admin)
 

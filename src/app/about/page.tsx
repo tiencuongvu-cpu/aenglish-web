@@ -4,7 +4,7 @@ import SiteHeader from "@/components/SiteHeader";
 
 export const metadata = {
   title: "About us",
-  description: "An English is a small online English school in Vietnam that teaches with one real news story every week.",
+  description: "Aenglish is a small online English school in Vietnam that teaches with one real news story every week.",
 };
 
 const BELIEFS: [string, string, string][] = [
@@ -27,23 +27,23 @@ export default function AboutPage() {
     <>
       <SiteHeader />
       <main>
-        <header className="border-b-2 border-ink bg-brand-600 text-white">
+        <header className="border-b border-line bg-brand-600 text-white">
           <div className="container-x grid gap-10 py-16 sm:py-24 lg:grid-cols-[1.3fr_1fr] lg:items-center">
             <div>
-              <p className="font-hand text-2xl text-lime-300">About An English</p>
-              <h1 className="mt-2 font-display text-[clamp(2.4rem,6vw,4.4rem)] leading-[1.04] font-semibold tracking-tight">
+              <p className="font-hand text-2xl text-lime-300">About Aenglish</p>
+              <h1 className="mt-2 font-display text-[clamp(2.4rem,6vw,4.4rem)] leading-[1.04] font-bold tracking-tight">
                 We teach English with one true story a week.
               </h1>
               <p className="mt-6 max-w-xl text-lg text-white/85">
-                An English is a small online school from Vietnam for teenagers and adults, from A2 to C1. We believe the best way to learn a language is to use it for things that matter.
+                Aenglish is a small online school from Vietnam for teenagers and adults, from A2 to C1. We believe the best way to learn a language is to use it for things that matter.
               </p>
             </div>
-            <figure className="rotate-[-1.5deg] rounded-3xl border-2 border-ink bg-paper p-6 text-ink shadow-[8px_8px_0_0_var(--color-ink)]">
+            <figure className=" rounded-3xl border border-line bg-paper p-6 text-ink shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
               <p className="text-xs font-extrabold tracking-[0.14em] text-mute uppercase">Our week, in one line</p>
               <ol className="mt-4 space-y-3">
                 {["Read the story", "Learn the words", "Check with a quiz", "Speak and write", "Get feedback"].map((s, i) => (
-                  <li key={s} className="flex items-center gap-3 font-display text-xl font-semibold">
-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-2 border-ink bg-lime-300 font-sans text-sm font-extrabold">{i + 1}</span>
+                  <li key={s} className="flex items-center gap-3 font-display text-xl font-bold">
+                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-line bg-lime-300 font-sans text-sm font-extrabold">{i + 1}</span>
                     {s}
                   </li>
                 ))}
@@ -59,21 +59,21 @@ export default function AboutPage() {
           </div>
           <div className="mt-10 grid gap-5 md:grid-cols-2">
             {BELIEFS.map(([t, d, bg]) => (
-              <div key={t} className={`rounded-3xl border-2 border-ink p-7 ${bg}`}>
-                <h3 className="font-display text-2xl font-semibold">{t}</h3>
+              <div key={t} className={`rounded-3xl border border-line p-7 ${bg}`}>
+                <h3 className="font-display text-2xl font-bold">{t}</h3>
                 <p className="mt-3 text-ink-2">{d}</p>
               </div>
             ))}
           </div>
         </section>
 
-        <section className="border-y-2 border-ink bg-white py-16 sm:py-20">
+        <section className="border-y border-line bg-white py-16 sm:py-20">
           <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.2fr] lg:items-start">
             <div className="card-pop bg-butter-100">
               <p className="font-hand text-2xl text-tang-600">A note from the founder</p>
               <blockquote className="mt-3 space-y-4 text-lg leading-8">
                 <p>
-                  &ldquo;I started An English while training to be an English teacher at the University of Languages and International Studies, VNU Hanoi. I wanted lessons that feel alive: about the world my students read about every day, at a level they can really use.
+                  &ldquo;I started Aenglish while training to be an English teacher at the University of Languages and International Studies, VNU Hanoi. I wanted lessons that feel alive: about the world my students read about every day, at a level they can really use.
                 </p>
                 <p>
                   Every week we take one real story and turn it into a full lesson for every level. I hope it helps you enjoy English as much as I do.&rdquo;
@@ -93,7 +93,7 @@ export default function AboutPage() {
                 ))}
               </ul>
               <p className="mt-8 rounded-2xl bg-paper p-4 text-sm text-mute">
-                An English is an independent school. We are not an official Cambridge English or IELTS test centre. Cambridge English and IELTS are trademarks of their respective owners.
+                Aenglish is an independent school. We are not an official Cambridge English or IELTS test centre. Cambridge English and IELTS are trademarks of their respective owners.
               </p>
             </div>
           </div>
@@ -101,18 +101,18 @@ export default function AboutPage() {
 
         <section className="container-x py-16 sm:py-20">
           <div className="grid gap-5 md:grid-cols-3">
-            <Link href="/level-test" className="group rounded-3xl border-2 border-ink bg-tang-500 p-7 transition hover:-translate-y-1 hover:shadow-[6px_6px_0_0_var(--color-ink)]">
-              <p className="font-display text-2xl font-semibold">Find your level</p>
+            <Link href="/level-test" className="group rounded-3xl border border-line bg-tang-500 p-7 transition hover:-translate-y-1 ">
+              <p className="font-display text-2xl font-bold">Find your level</p>
               <p className="mt-2 text-ink/80">12 questions, about 3 minutes.</p>
               <p className="mt-6 font-bold">Start the check →</p>
             </Link>
-            <Link href="/courses" className="group rounded-3xl border-2 border-ink bg-sky-100 p-7 transition hover:-translate-y-1 hover:shadow-[6px_6px_0_0_var(--color-ink)]">
-              <p className="font-display text-2xl font-semibold">See the courses</p>
+            <Link href="/courses" className="group rounded-3xl border border-line bg-sky-100 p-7 transition hover:-translate-y-1 ">
+              <p className="font-display text-2xl font-bold">See the courses</p>
               <p className="mt-2 text-ink-2">Four levels, one clear path.</p>
               <p className="mt-6 font-bold">Compare courses →</p>
             </Link>
-            <Link href="/contact" className="group rounded-3xl border-2 border-ink bg-lilac-100 p-7 transition hover:-translate-y-1 hover:shadow-[6px_6px_0_0_var(--color-ink)]">
-              <p className="font-display text-2xl font-semibold">Ask us anything</p>
+            <Link href="/contact" className="group rounded-3xl border border-line bg-lilac-100 p-7 transition hover:-translate-y-1 ">
+              <p className="font-display text-2xl font-bold">Ask us anything</p>
               <p className="mt-2 text-ink-2">We reply within one working day.</p>
               <p className="mt-6 font-bold">Send a message →</p>
             </Link>

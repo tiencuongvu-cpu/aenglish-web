@@ -42,15 +42,15 @@ export default async function StudentAssignment({ params }: { params: Promise<{ 
         </header>
 
         {sub?.graded_at && (
-          <section className="rounded-3xl border-2 border-ink bg-butter-100 p-6">
+          <section className="rounded-3xl border border-line bg-butter-100 p-6">
             <div className="flex flex-wrap items-center gap-5">
-              <div className="flex h-24 w-24 flex-col items-center justify-center rounded-3xl border-2 border-ink bg-white">
-                <span className="font-display text-3xl font-semibold">{sub.score ?? "–"}</span>
+              <div className="flex h-24 w-24 flex-col items-center justify-center rounded-3xl border border-line bg-white">
+                <span className="font-display text-3xl font-bold">{sub.score ?? "–"}</span>
                 <span className="text-xs font-bold text-mute">out of {a.max_score}</span>
               </div>
               <div>
                 <p className="font-hand text-2xl text-tang-600">{pct == null ? "Marked!" : pct >= 80 ? "Excellent work!" : pct >= 65 ? "Good job!" : "Keep going!"}</p>
-                <h2 className="font-display text-2xl font-semibold">Your teacher&apos;s feedback</h2>
+                <h2 className="font-display text-2xl font-bold">Your teacher&apos;s feedback</h2>
               </div>
             </div>
             {sub.feedback && <p className="mt-5 text-[17px] leading-8 whitespace-pre-wrap">{sub.feedback}</p>}

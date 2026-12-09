@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { createClient } from "@/lib/supabase/server";
 
-const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://anenglish.vn";
+const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://aenglish.online";
 
 /** Tells Google which public pages exist (served at /sitemap.xml). */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

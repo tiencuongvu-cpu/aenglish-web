@@ -95,9 +95,9 @@ export default async function StudentHome() {
       <main className="container-x space-y-8 py-8 sm:py-10">
         {/* Welcome */}
         <section className="grid gap-6 lg:grid-cols-[1.5fr_1fr] [&>*]:min-w-0">
-          <div className="relative overflow-hidden rounded-[32px] border-2 border-ink bg-brand-600 p-7 text-white shadow-[6px_6px_0_0_var(--color-ink)] sm:p-9">
+          <div className="relative overflow-hidden rounded-3xl border border-line bg-brand-600 p-7 text-white shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] sm:p-9">
             <p className="font-hand text-2xl text-lime-300">{greeting()},</p>
-            <h1 className="font-display text-4xl font-semibold tracking-tight sm:text-5xl">{firstName(profile.full_name)}!</h1>
+            <h1 className="font-display text-4xl font-bold tracking-tight sm:text-5xl">{firstName(profile.full_name)}!</h1>
             <p className="mt-3 max-w-lg text-white/85">
               {classes.length
                 ? todo.length
@@ -117,9 +117,9 @@ export default async function StudentHome() {
                 ["🎯", avg == null ? "–" : `${avg}%`, "average"],
                 ["🏆", myRank ? `#${myRank}` : "–", "in class"],
               ].map(([e, n, t]) => (
-                <div key={t} className="rounded-2xl border-2 border-ink bg-white p-3 text-ink">
+                <div key={t} className="rounded-2xl border border-line bg-white p-3 text-ink">
                   <p className="text-xs font-bold text-mute"><span aria-hidden="true">{e}</span> {t}</p>
-                  <p className="mt-0.5 font-display text-3xl font-semibold">{n}</p>
+                  <p className="mt-0.5 font-display text-3xl font-bold">{n}</p>
                 </div>
               ))}
             </div>
@@ -127,13 +127,13 @@ export default async function StudentHome() {
 
           <div className="flex flex-col gap-6">
             {lesson && (
-              <Link href={`/library/${lesson.slug}`} className="group flex-1 rounded-[28px] border-2 border-ink bg-lime-300 p-6 transition hover:-translate-y-0.5 hover:shadow-[5px_5px_0_0_var(--color-ink)]">
+              <Link href={`/library/${lesson.slug}`} className="group flex-1 rounded-3xl border border-line bg-lime-300 p-6 transition hover:-translate-y-0.5 ">
                 <p className="text-xs font-extrabold tracking-[0.12em] uppercase">This week&apos;s story</p>
-                <p className="mt-2 font-display text-2xl leading-tight font-semibold">{lesson.title}</p>
+                <p className="mt-2 font-display text-2xl leading-tight font-bold">{lesson.title}</p>
                 <p className="mt-3 text-sm font-bold">Read, listen and take the quiz <span className="inline-block transition group-hover:translate-x-1">→</span></p>
               </Link>
             )}
-            <div className="rounded-[28px] border-2 border-ink bg-white p-6">
+            <div className="rounded-3xl border border-line bg-white p-6">
               <JoinClassForm />
             </div>
           </div>
@@ -147,7 +147,7 @@ export default async function StudentHome() {
                 <h2 className="h2 text-2xl">Up next</h2>
                 <span className="text-sm font-bold text-mute">{done}/{all.length} handed in</span>
               </div>
-              <div className="mt-3 h-3 overflow-hidden rounded-full border-2 border-ink bg-paper">
+              <div className="mt-3 h-3 overflow-hidden rounded-full border border-line bg-paper">
                 <div className="h-full bg-lime-500" style={{ width: `${all.length ? (done / all.length) * 100 : 0}%` }} />
               </div>
               <ul className="mt-5 space-y-3">
@@ -155,8 +155,8 @@ export default async function StudentHome() {
                   const late = a.due_at && new Date(a.due_at).getTime() < now;
                   return (
                     <li key={a.id}>
-                      <Link href={`/student/assignments/${a.id}`} className="group flex items-center gap-4 rounded-2xl border-2 border-ink bg-white p-4 transition hover:bg-paper">
-                        <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border-2 border-ink text-xs font-extrabold ${SKILL_COLOR[a.skill][1]}`}>
+                      <Link href={`/student/assignments/${a.id}`} className="group flex items-center gap-4 rounded-2xl border border-line bg-white p-4 transition hover:bg-paper">
+                        <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-line text-xs font-extrabold ${SKILL_COLOR[a.skill][1]}`}>
                           {SKILL_LABEL[a.skill].slice(0, 2).toUpperCase()}
                         </span>
                         <span className="min-w-0 flex-1">
@@ -217,7 +217,7 @@ export default async function StudentHome() {
 
           <div className="space-y-8">
             {/* Pig Talk */}
-            <section className="rounded-3xl border-2 border-ink bg-rose-100 p-6">
+            <section className="rounded-3xl border border-line bg-rose-100 p-6">
               <div className="flex items-center gap-3">
                 <PigFace className="pig-bob h-12 w-12" />
                 <div>
@@ -243,11 +243,11 @@ export default async function StudentHome() {
                 {leaderboard.slice(0, 6).map((b, i) => {
                   const me = b.student_id === user.id;
                   return (
-                    <li key={b.student_id} className={`flex items-center gap-3 rounded-2xl px-3 py-2 ${me ? "border-2 border-ink bg-lime-100" : "bg-paper"}`}>
+                    <li key={b.student_id} className={`flex items-center gap-3 rounded-2xl px-3 py-2 ${me ? "border border-line bg-lime-100" : "bg-paper"}`}>
                       <span className={`flex h-8 w-8 items-center justify-center rounded-full text-sm font-extrabold ${i < 3 ? ["bg-butter-300", "bg-line", "bg-tang-100"][i] : "bg-white"}`}>{i + 1}</span>
                       <span className="flex-1 truncate font-semibold">{me ? "You" : b.display_name}</span>
                       <span className="text-xs font-bold text-mute">{b.submitted} tasks</span>
-                      <span className="w-11 text-right font-display text-lg font-semibold">{b.avg_pct == null ? "–" : `${b.avg_pct}%`}</span>
+                      <span className="w-11 text-right font-display text-lg font-bold">{b.avg_pct == null ? "–" : `${b.avg_pct}%`}</span>
                     </li>
                   );
                 })}
@@ -260,7 +260,7 @@ export default async function StudentHome() {
               <h2 className="h2">Latest feedback</h2>
               <div className="mt-4 space-y-3">
                 {feedback.map((g) => (
-                  <Link key={g.a.id} href={`/student/assignments/${g.a.id}`} className="block rounded-2xl border-2 border-ink bg-butter-100 p-4 transition hover:-translate-y-0.5">
+                  <Link key={g.a.id} href={`/student/assignments/${g.a.id}`} className="block rounded-2xl border border-line bg-butter-100 p-4 transition hover:-translate-y-0.5">
                     <div className="flex items-center justify-between gap-2">
                       <p className="truncate text-sm font-bold">{g.a.title}</p>
                       <span className="badge bg-white">{g.s.score}/{g.a.max_score}</span>
@@ -292,7 +292,7 @@ export default async function StudentHome() {
                         )}
                       </div>
                       {embed && (
-                        <iframe className="mt-3 aspect-video w-full rounded-xl border-2 border-ink" src={embed} title={m.title} allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen />
+                        <iframe className="mt-3 aspect-video w-full rounded-xl border border-line" src={embed} title={m.title} allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen />
                       )}
                     </li>
                   );

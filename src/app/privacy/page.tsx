@@ -1,6 +1,6 @@
 import PolicyPage from "@/components/PolicyPage";
 
-export const metadata = { title: "Privacy", description: "What information An English keeps about you, why, and who can see it." };
+export const metadata = { title: "Privacy", description: "What information Aenglish keeps about you, why, and who can see it." };
 
 export default function PrivacyPage() {
   return (
@@ -20,7 +20,7 @@ export default function PrivacyPage() {
               <li>Messages you send us through the Contact page.</li>
               <li>
                 Pig Talk: your pig&apos;s name and weight, how many answers you gave and your streak. Your browser turns your voice into text (Chrome and Edge use Google&apos;s or Microsoft&apos;s
-                speech service for this); we receive only the text, never the sound, and we don&apos;t keep your answers. If the AI coach is switched on, your answer text is sent to Anthropic (Claude) to be marked.
+                speech service for this); we receive only the text, never the sound, and we don&apos;t keep your answers. If the free AI coach is switched on, the text of your answer (never your name or your voice) is sent to that AI service to be marked; we use a service that does not train on it.
                 You choose whether your pig appears in the Hall of Fame, with your given name only.
               </li>
               <li>For teachers: the short introduction you write when you apply.</li>
@@ -35,7 +35,7 @@ export default function PrivacyPage() {
               <ul>
                 <li>You can see all of your own work and marks.</li>
                 <li>Your teacher can see the work and marks for their own classes only.</li>
-                <li>The An English admin can see accounts and messages to keep the school running.</li>
+                <li>The Aenglish admin can see accounts and messages to keep the school running.</li>
                 <li>Classmates only see a short version of your name and your average mark on the class leaderboard. They never see your work or comments.</li>
               </ul>
               <p>Hall of Fame posts are public, so we only publish one when the student agrees, and a parent too if the student is under 18.</p>

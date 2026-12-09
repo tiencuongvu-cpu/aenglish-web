@@ -20,10 +20,10 @@ const T = (n: number) => `d0000000-0000-4000-8000-00000000000${n}`;
 const S = (n: number) => `d1000000-0000-4000-8000-0000000000${String(n).padStart(2, "0")}`;
 
 export const FX_PROFILES: FxProfile[] = [
-  { id: T(1), email: "an@demo.anenglish.vn", username: null, full_name: "An Vũ", role: "admin", status: "active", bio: "Founder and head teacher of An English. English teacher-training student at the University of Languages and International Studies, VNU Hanoi." },
-  { id: T(2), email: "ha@demo.anenglish.vn", username: null, full_name: "Trần Thu Hà", role: "teacher", status: "active", bio: "Lower-secondary English teacher with four years of experience teaching grades 6–9. TKT certificate." },
-  { id: T(3), email: "huy@demo.anenglish.vn", username: null, full_name: "Lê Quang Huy", role: "teacher", status: "pending", bio: "Final-year English teacher-training student, IELTS 8.0 (Speaking 8.5). I would like to run an evening B2 Speaking class." },
-  { id: T(4), email: "mai@demo.anenglish.vn", username: null, full_name: "Phạm Ngọc Mai", role: "teacher", status: "pending", bio: "Primary English teacher for three years. I would like to open an A2 class for students in grades 5–6." },
+  { id: T(1), email: "an@demo.aenglish.online", username: null, full_name: "An Vũ", role: "admin", status: "active", bio: "Founder and head teacher of Aenglish. English teacher-training student at the University of Languages and International Studies, VNU Hanoi." },
+  { id: T(2), email: "ha@demo.aenglish.online", username: null, full_name: "Trần Thu Hà", role: "teacher", status: "active", bio: "Lower-secondary English teacher with four years of experience teaching grades 6–9. TKT certificate." },
+  { id: T(3), email: "huy@demo.aenglish.online", username: null, full_name: "Lê Quang Huy", role: "teacher", status: "pending", bio: "Final-year English teacher-training student, IELTS 8.0 (Speaking 8.5). I would like to run an evening B2 Speaking class." },
+  { id: T(4), email: "mai@demo.aenglish.online", username: null, full_name: "Phạm Ngọc Mai", role: "teacher", status: "pending", bio: "Primary English teacher for three years. I would like to open an A2 class for students in grades 5–6." },
   ...(
     [
       ["minhanh", "Nguyễn Minh Anh"],

@@ -2,7 +2,7 @@ import Link from "next/link";
 import ConfirmButton from "@/components/ConfirmButton";
 import { requireRole } from "@/lib/auth";
 import { getSettings } from "@/lib/content/settings";
-import { aiEnabled } from "@/lib/pig/coach";
+import { aiUsage } from "@/lib/pig/coach";
 import { stageOf, vnWeek } from "@/lib/pig/engine";
 import { renamePig, resetPig, setPigHidden } from "../actions";
 
@@ -20,7 +20,8 @@ export default async function GameAdmin() {
   const names = new Map(((people ?? []) as { id: string; full_name: string }[]).map((p) => [p.id, p.full_name]));
   const pens = (data ?? []) as Pen[];
   const week = vnWeek();
-  const ai = aiEnabled();
+  const usage = aiUsage();
+  const ai = usage.enabled;
 
   return (
     <>
@@ -37,19 +38,23 @@ export default async function GameAdmin() {
       </div>
 
       <div className="grid gap-4 md:grid-cols-3">
-        <div className={`rounded-3xl border-2 border-ink p-5 ${game.enabled ? "bg-lime-100" : "bg-rose-100"}`}>
+        <div className={`rounded-3xl border border-line p-5 ${game.enabled ? "bg-lime-100" : "bg-rose-100"}`}>
           <p className="text-xs font-bold text-mute">Game</p>
-          <p className="mt-1 font-display text-2xl font-semibold">{game.enabled ? "On" : "Off"}</p>
+          <p className="mt-1 font-display text-2xl font-bold">{game.enabled ? "On" : "Off"}</p>
           <Link href="/admin/site#game" className="text-sm font-bold text-brand-700 underline">Change settings</Link>
         </div>
-        <div className={`rounded-3xl border-2 border-ink p-5 ${ai ? "bg-lilac-100" : "bg-butter-100"}`}>
+        <div className={`rounded-3xl border border-line p-5 ${ai ? "bg-lilac-100" : "bg-butter-100"}`}>
           <p className="text-xs font-bold text-mute">Who marks the answers</p>
-          <p className="mt-1 font-display text-2xl font-semibold">{ai ? "Claude (AI coach)" : "Built-in coach"}</p>
-          <p className="text-xs text-mute">{ai ? "Detailed, natural feedback." : "Free. Add ANTHROPIC_API_KEY on Hostinger for AI feedback (see README)."}</p>
+          <p className="mt-1 font-display text-2xl font-bold">{ai ? "Free AI + built-in coach" : "Built-in coach"}</p>
+          <p className="text-xs text-mute">
+            {ai
+              ? `Free AI (${usage.model}): ${usage.used} of ${usage.limit} answers used today. After that the free built-in coach marks the rest. Cost: 0 đ.`
+              : "Free, unlimited, no AI service. To add free AI feedback, set AI_API_KEY on Hostinger (see README). Cost: 0 đ."}
+          </p>
         </div>
-        <div className="rounded-3xl border-2 border-ink bg-white p-5">
+        <div className="rounded-3xl border border-line bg-white p-5">
           <p className="text-xs font-bold text-mute">Students playing</p>
-          <p className="mt-1 font-display text-2xl font-semibold">{pens.length}</p>
+          <p className="mt-1 font-display text-2xl font-bold">{pens.length}</p>
           <p className="text-xs text-mute">Daily limit: {game.dailyLimit} answers that count</p>
         </div>
       </div>
@@ -62,7 +67,7 @@ export default async function GameAdmin() {
         <div className="overflow-x-auto">
           <table className="w-full min-w-[720px] text-sm">
             <thead>
-              <tr className="border-b-2 border-ink text-left text-xs tracking-wider whitespace-nowrap text-mute uppercase [&>th]:px-2">
+              <tr className="border-b border-line text-left text-xs tracking-wider whitespace-nowrap text-mute uppercase [&>th]:px-2">
                 <th className="py-2">Student</th>
                 <th>Pig</th>
                 <th className="text-right">Weight</th>

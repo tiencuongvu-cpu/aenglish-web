@@ -5,8 +5,8 @@ import type { Post } from "@/lib/posts";
    The newest shout-out is the big note; a score in its title (e.g. "IELTS 8.0") is circled by hand. */
 
 const SMALL = [
-  { bg: "bg-lime-300", rotate: "rotate-[2deg]", tape: "bg-rose-100/90" },
-  { bg: "bg-sky-300", rotate: "-rotate-[1.6deg]", tape: "bg-butter-100/90" },
+  { bg: "bg-lime-300", rotate: "", tape: "bg-rose-100/90" },
+  { bg: "bg-sky-300", rotate: "", tape: "bg-butter-100/90" },
 ];
 
 export function Star({ className = "", fill = "#ffe27a" }: { className?: string; fill?: string }) {
@@ -38,7 +38,7 @@ export default function ShoutoutBoard({ shoutouts }: { shoutouts: Post[] }) {
     <div id="hall-of-fame" className="relative scroll-mt-28">
       <Star className="absolute -top-7 -left-5 z-20 h-14 w-14 -rotate-12" />
       <Star className="absolute -right-2 bottom-20 z-20 sm:-right-4 h-9 w-9 rotate-12" fill="#ff8a52" />
-      <div className="paper-grid relative rounded-[28px] border-2 border-ink p-5 shadow-[7px_8px_0_0_var(--color-ink)] sm:p-7">
+      <div className="paper-grid relative rounded-3xl border border-line p-5 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] sm:p-7">
         <div className="flex items-baseline justify-between gap-3">
           <h2 className="font-hand text-[28px] leading-none whitespace-nowrap text-ink sm:text-[34px]">
             Hall of Fame
@@ -54,9 +54,9 @@ export default function ShoutoutBoard({ shoutouts }: { shoutouts: Post[] }) {
         {main && parts ? (
           <Link
             href={`/library/${main.slug}`}
-            className="relative mt-5 block -rotate-[1.2deg] rounded-md bg-butter-300 p-5 shadow-[0_12px_22px_-12px_rgba(23,21,43,0.55)] transition hover:rotate-0 sm:p-6"
+            className="relative mt-5 block rounded-md bg-butter-300 p-5 shadow-[0_12px_22px_-12px_rgba(23,21,43,0.55)] transition hover:rotate-0 sm:p-6"
           >
-            <span className="absolute -top-3 left-1/2 h-6 w-24 -translate-x-1/2 rotate-[-4deg] bg-white/70 shadow-sm" aria-hidden="true" />
+            <span className="absolute -top-3 left-1/2 h-6 w-24 -translate-x-1/2 bg-white/70 shadow-sm" aria-hidden="true" />
             <p className="font-hand text-lg text-tang-600">Congratulations!</p>
             <p className="mt-1 font-hand text-[27px] leading-tight text-ink sm:text-[31px]">
               {parts.before}{" "}
@@ -78,8 +78,8 @@ export default function ShoutoutBoard({ shoutouts }: { shoutouts: Post[] }) {
             </svg>
           </Link>
         ) : (
-          <div className="relative mt-5 -rotate-[1.2deg] rounded-md bg-butter-300 p-6 shadow-[0_12px_22px_-12px_rgba(23,21,43,0.55)]">
-            <span className="absolute -top-3 left-1/2 h-6 w-24 -translate-x-1/2 rotate-[-4deg] bg-white/70 shadow-sm" aria-hidden="true" />
+          <div className="relative mt-5 rounded-md bg-butter-300 p-6 shadow-[0_12px_22px_-12px_rgba(23,21,43,0.55)]">
+            <span className="absolute -top-3 left-1/2 h-6 w-24 -translate-x-1/2 bg-white/70 shadow-sm" aria-hidden="true" />
             <p className="font-hand text-[27px] leading-tight">Your name could be here!</p>
             <p className="mt-2 font-hand text-lg text-ink/75">Every week we celebrate the students who made the biggest progress.</p>
           </div>
@@ -93,7 +93,7 @@ export default function ShoutoutBoard({ shoutouts }: { shoutouts: Post[] }) {
                 href={`/library/${s.slug}`}
                 className={`relative block rounded-md p-4 shadow-[0_10px_18px_-12px_rgba(23,21,43,0.55)] transition hover:rotate-0 ${SMALL[i].bg} ${SMALL[i].rotate}`}
               >
-                <span className={`absolute -top-2.5 left-6 h-5 w-14 rotate-[6deg] ${SMALL[i].tape}`} aria-hidden="true" />
+                <span className={`absolute -top-2.5 left-6 h-5 w-14 ${SMALL[i].tape}`} aria-hidden="true" />
                 <p className="font-hand text-[19px] leading-snug text-ink">{s.title}</p>
               </Link>
             ))}

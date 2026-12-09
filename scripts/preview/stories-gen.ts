@@ -1,3 +1,4 @@
+/* eslint-disable */
 import { demoData } from "@/lib/demo/client";
 import { toStory } from "@/lib/pig/coach";
 const posts = (demoData() as any).posts.filter((p: any) => p.published && p.kind === "news")

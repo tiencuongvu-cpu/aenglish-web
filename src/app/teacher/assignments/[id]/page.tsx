@@ -52,9 +52,9 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
                 ["Handed in", `${subs?.length ?? 0}/${members?.length ?? 0}`, "bg-sky-100"],
                 ["Marked", `${marked}/${subs?.length ?? 0}`, "bg-lime-100"],
               ].map(([l, v, bg]) => (
-                <div key={l} className={`rounded-2xl border-2 border-ink px-4 py-2 ${bg}`}>
+                <div key={l} className={`rounded-2xl border border-line px-4 py-2 ${bg}`}>
                   <p className="text-xs font-bold text-mute">{l}</p>
-                  <p className="font-display text-2xl font-semibold">{v}</p>
+                  <p className="font-display text-2xl font-bold">{v}</p>
                 </div>
               ))}
             </div>
@@ -63,7 +63,7 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
         </header>
 
         {missing.length > 0 && (
-          <p className="rounded-2xl border-2 border-ink bg-butter-100 p-4 text-sm">
+          <p className="rounded-2xl border border-line bg-butter-100 p-4 text-sm">
             <span className="font-bold">Not handed in yet ({missing.length}):</span> {missing.join(", ")}
           </p>
         )}
@@ -72,10 +72,10 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
           const who = s.profiles as unknown as { full_name: string; username: string } | null;
           const late = a.due_at && new Date(s.submitted_at) > new Date(a.due_at);
           return (
-            <section key={s.id} className={`card space-y-4 ${s.graded_at ? "" : "border-2 border-ink"}`}>
+            <section key={s.id} className={`card space-y-4 ${s.graded_at ? "" : "border border-line"}`}>
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-3">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-ink bg-sky-100 text-sm font-extrabold">{initials(who?.full_name)}</span>
+                  <span className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-sky-100 text-sm font-extrabold">{initials(who?.full_name)}</span>
                   <h2 className="h2">{who?.full_name || who?.username}</h2>
                 </div>
                 <span className="flex flex-wrap items-center gap-1.5 text-sm text-mute">

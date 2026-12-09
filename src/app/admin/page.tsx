@@ -43,16 +43,16 @@ export default async function AdminHome() {
   return (
     <>
       <div>
-        <p className="eyebrow">An English admin</p>
+        <p className="eyebrow">Aenglish admin</p>
         <h1 className="h1 mt-2">Hello, {first || "admin"}!</h1>
         <p className="mt-2 text-mute">Here is what needs you today. Use the menu to change anything on the website.</p>
       </div>
 
       <div className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6">
         {stats.map(([label, n, bg, href]) => (
-          <Link key={label} href={href} className={`rounded-3xl border-2 border-ink p-4 transition hover:-translate-y-0.5 ${bg}`}>
+          <Link key={label} href={href} className={`rounded-3xl border border-line p-4 transition hover:-translate-y-0.5 ${bg}`}>
             <p className="text-xs font-bold text-mute">{label}</p>
-            <p className="mt-1 font-display text-4xl font-semibold">{n}</p>
+            <p className="mt-1 font-display text-4xl font-bold">{n}</p>
           </Link>
         ))}
       </div>
@@ -61,7 +61,7 @@ export default async function AdminHome() {
         <h2 className="h2 text-2xl">Quick actions</h2>
         <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
           {quick.map(([href, label, icon]) => (
-            <Link key={href} href={href} className="flex items-center gap-3 rounded-2xl border-2 border-ink bg-paper px-4 py-3 font-bold transition hover:bg-lime-300">
+            <Link key={href} href={href} className="flex items-center gap-3 rounded-2xl border border-line bg-paper px-4 py-3 font-bold transition hover:bg-lime-300">
               <span className="text-xl" aria-hidden="true">{icon}</span> {label}
             </Link>
           ))}
@@ -73,9 +73,9 @@ export default async function AdminHome() {
           <h2 className="h2 text-2xl">Teacher applications</h2>
           {pending.length === 0 && <p className="text-mute">No applications waiting.</p>}
           {pending.map((t) => (
-            <div key={t.id} className="rounded-2xl border-2 border-ink bg-paper p-4">
+            <div key={t.id} className="rounded-2xl border border-line bg-paper p-4">
               <div className="flex items-center gap-3">
-                <span className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-ink bg-lilac-300 text-sm font-extrabold">{initials(t.full_name)}</span>
+                <span className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-lilac-300 text-sm font-extrabold">{initials(t.full_name)}</span>
                 <div>
                   <p className="font-bold">{t.full_name || "(no name)"}</p>
                   <p className="text-xs text-mute">Applied {relTime(t.created_at)}</p>

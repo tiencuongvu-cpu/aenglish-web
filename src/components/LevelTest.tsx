@@ -28,9 +28,9 @@ export default function LevelTest({ questions: LEVEL_TEST, levels: LEVEL_INFO }:
       <div className="card-pop p-7 sm:p-10">
         <p className="eyebrow">Your result</p>
         <div className="mt-5 flex flex-wrap items-center gap-5">
-          <span className={`flex h-24 w-24 items-center justify-center rounded-3xl border-2 border-ink font-display text-4xl font-semibold text-white ${c.solid}`}>{code}</span>
+          <span className={`flex h-24 w-24 items-center justify-center rounded-3xl border border-line font-display text-4xl font-bold text-white ${c.solid}`}>{code}</span>
           <div>
-            <p className="font-display text-3xl font-semibold">{info.name}</p>
+            <p className="font-display text-3xl font-bold">{info.name}</p>
             <p className="text-mute">You got {score} out of {LEVEL_TEST.length} correct.</p>
           </div>
         </div>
@@ -62,10 +62,10 @@ export default function LevelTest({ questions: LEVEL_TEST, levels: LEVEL_INFO }:
           </button>
         )}
       </div>
-      <div className="mt-3 h-3 overflow-hidden rounded-full border-2 border-ink bg-paper">
+      <div className="mt-3 h-3 overflow-hidden rounded-full border border-line bg-paper">
         <div className="h-full bg-lime-300 transition-all" style={{ width: `${(step / LEVEL_TEST.length) * 100}%` }} />
       </div>
-      <p className="mt-8 font-display text-[26px] leading-snug font-semibold sm:text-3xl">
+      <p className="mt-8 font-display text-[26px] leading-snug font-bold sm:text-3xl">
         {q.q.split("___").map((part, i, arr) => (
           <span key={i}>
             {part}
@@ -79,7 +79,7 @@ export default function LevelTest({ questions: LEVEL_TEST, levels: LEVEL_INFO }:
             key={o}
             type="button"
             onClick={() => { setAnswers([...answers, i]); setStep(step + 1); }}
-            className="flex cursor-pointer items-center gap-3 rounded-2xl border-2 border-ink bg-white px-4 py-3.5 text-left text-[17px] font-semibold transition hover:-translate-y-0.5 hover:bg-lime-100 hover:shadow-[3px_3px_0_0_var(--color-ink)]"
+            className="flex cursor-pointer items-center gap-3 rounded-2xl border border-line bg-white px-4 py-3.5 text-left text-[17px] font-semibold transition hover:-translate-y-0.5 hover:bg-lime-100 "
           >
             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-paper-2 text-sm">{"ABCD"[i]}</span>
             {o}

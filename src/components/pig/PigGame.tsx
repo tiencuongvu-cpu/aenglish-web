@@ -18,6 +18,7 @@ import {
   type Scores,
   type Target,
 } from "@/lib/pig/engine";
+import { speak } from "@/components/Speak";
 import PigSvg from "./PigSvg";
 import { useVoice, type VoiceResult } from "./useVoice";
 
@@ -49,16 +50,9 @@ async function api<T>(body: Record<string, unknown>): Promise<T> {
 }
 
 function sayAloud(text: string, on: boolean) {
-  if (!on || typeof speechSynthesis === "undefined") return;
+  if (!on) return;
   try {
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text.replace(/[*_]/g, ""));
-    u.lang = "en-GB";
-    u.pitch = 1.6;
-    u.rate = 1;
-    const v = speechSynthesis.getVoices().find((x) => /^en[-_](GB|US)/i.test(x.lang));
-    if (v) u.voice = v;
-    speechSynthesis.speak(u);
+    speak(text, { pitch: 1.6, rate: 1 });
   } catch {
     /* no voice available */
   }
@@ -358,9 +352,9 @@ export default function PigGame({ variant = "window" }: { variant?: "window" | "
     <div className="grid gap-4 lg:grid-cols-[300px_1fr]">
       {/* ---------- the pen ---------- */}
       <section aria-label="Your pig" className="order-2 flex flex-col gap-3 lg:order-none">
-        <div className="relative overflow-hidden rounded-2xl border-2 border-ink bg-white">
+        <div className="relative overflow-hidden rounded-2xl border border-line bg-white">
           <PigSvg kg={pen.kg} mood={busy ? "okay" : mood} motion={motion} className="block h-auto w-full" />
-          <span className="absolute top-2 left-2 rounded-full border-2 border-ink bg-rose-100 px-2.5 py-0.5 text-xs font-extrabold">{st.name}</span>
+          <span className="absolute top-2 left-2 rounded-full border border-line bg-rose-100 px-2.5 py-0.5 text-xs font-extrabold">{st.name}</span>
           <span className="absolute top-2 right-2 rounded-full border border-ink/20 bg-white px-2 py-0.5 text-xs font-bold">{busy ? "thinking" : mood}</span>
           {pop && (
             <span key={pop.k} className={`pig-pop absolute top-[18%] left-1/2 font-display text-3xl font-bold ${pop.d >= 0 ? "text-lime-700" : "text-rose-500"}`} aria-live="polite">
@@ -384,7 +378,7 @@ export default function PigGame({ variant = "window" }: { variant?: "window" | "
             </form>
           ) : (
             <>
-              <p className="font-display text-2xl font-semibold">{pen.pig_name}</p>
+              <p className="font-display text-2xl font-bold">{pen.pig_name}</p>
               <button
                 type="button"
                 className="text-xs font-bold text-mute underline decoration-dotted"
@@ -421,7 +415,7 @@ export default function PigGame({ variant = "window" }: { variant?: "window" | "
             <span>{st.name}</span>
             <span>{nx ? `${(nx.min - pen.kg).toFixed(1)} kg to ${nx.name}` : "Top of the farm!"}</span>
           </div>
-          <div className="mt-1 h-3 overflow-hidden rounded-full border-2 border-ink bg-white">
+          <div className="mt-1 h-3 overflow-hidden rounded-full border border-line bg-white">
             <div className="h-full bg-rose-500 transition-all duration-700" style={{ width: `${progress}%` }} />
           </div>
           <p className="sr-only">Stages: {STAGES.map((s) => `${s.name} from ${s.min} kg`).join(", ")}</p>
@@ -470,14 +464,14 @@ export default function PigGame({ variant = "window" }: { variant?: "window" | "
       </section>
 
       {/* ---------- the chat ---------- */}
-      <section aria-label="Talk to your pig" className={`order-1 flex min-h-[460px] flex-col overflow-hidden rounded-2xl border-2 border-ink bg-white lg:order-none ${tall}`}>
+      <section aria-label="Talk to your pig" className={`order-1 flex min-h-[460px] flex-col overflow-hidden rounded-2xl border border-line bg-white lg:order-none ${tall}`}>
         {/* phones: a small pig and its weight above the chat (the full pen is below) */}
-        <div className="flex items-center gap-3 border-b-2 border-ink bg-sky-100 px-3 py-1.5 lg:hidden">
-          <div className="relative h-14 w-[74px] shrink-0 overflow-hidden rounded-xl border-2 border-ink bg-white">
+        <div className="flex items-center gap-3 border-b border-line bg-sky-100 px-3 py-1.5 lg:hidden">
+          <div className="relative h-14 w-[74px] shrink-0 overflow-hidden rounded-xl border border-line bg-white">
             <PigSvg kg={pen.kg} mood={busy ? "okay" : mood} motion={motion} className="h-full w-full" />
           </div>
           <div className="min-w-0 flex-1 leading-tight">
-            <p className="truncate font-display font-semibold">{pen.pig_name} · {st.name}</p>
+            <p className="truncate font-display font-bold">{pen.pig_name} · {st.name}</p>
             <p className="font-mono text-sm font-bold">
               {pen.kg.toFixed(1)} kg
               {lastDelta != null && <span className={lastDelta > 0 ? "text-lime-700" : lastDelta < 0 ? "text-rose-500" : ""}> ({lastDelta > 0 ? "+" : ""}{lastDelta.toFixed(1)})</span>}
@@ -485,7 +479,7 @@ export default function PigGame({ variant = "window" }: { variant?: "window" | "
             </p>
           </div>
         </div>
-        <div className="flex flex-wrap items-center gap-2 border-b-2 border-ink bg-paper px-3 py-2">
+        <div className="flex flex-wrap items-center gap-2 border-b border-line bg-paper px-3 py-2">
           <label className="flex w-full min-w-0 items-center gap-2 text-xs font-bold text-mute sm:w-auto sm:flex-1">
             Topic
             <select
@@ -599,7 +593,7 @@ export default function PigGame({ variant = "window" }: { variant?: "window" | "
         </div>
 
         {/* ---------- answer box ---------- */}
-        <div className="border-t-2 border-ink bg-paper p-3">
+        <div className="border-t border-line bg-paper p-3">
           {voice.error && <p className="mb-2 rounded-lg bg-rose-100 px-3 py-1.5 text-sm">{voice.error}</p>}
           {voice.supported === false && (
             <p className="mb-2 rounded-lg bg-butter-100 px-3 py-1.5 text-xs">
@@ -613,7 +607,7 @@ export default function PigGame({ variant = "window" }: { variant?: "window" | "
                   type="button"
                   onClick={toggleMic}
                   disabled={!!busy || !question}
-                  className={`relative flex h-16 w-16 shrink-0 items-center justify-center rounded-full border-2 border-ink shadow-[3px_3px_0_0_var(--color-ink)] transition active:translate-x-[2px] active:translate-y-[2px] active:shadow-none disabled:opacity-40 ${
+                  className={`relative flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-line shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] transition active:translate-x-[2px] active:translate-y-[2px] active:shadow-none disabled:opacity-40 ${
                     voice.listening ? "bg-rose-500 text-white" : "bg-tang-500 text-white hover:bg-tang-600"
                   }`}
                   aria-label={voice.listening ? "Stop and send" : "Tap and talk"}
@@ -670,7 +664,7 @@ export default function PigGame({ variant = "window" }: { variant?: "window" | "
           </div>
           {info && (
             <p className="mt-2 text-[11px] text-mute">
-              {info.ai ? "Marked by Claude, an AI coach." : "Marked by the built-in coach."} Your browser&apos;s speech service turns your voice into text. Recordings stay on your device and are never saved on our website.
+              {info.ai ? "Marked by a free AI coach (the built-in coach steps in when it is busy)." : "Marked by the built-in coach."} Your browser&apos;s speech service turns your voice into text. Recordings stay on your device and are never saved on our website.
             </p>
           )}
         </div>

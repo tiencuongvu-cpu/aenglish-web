@@ -9,7 +9,7 @@ export default function ContactForm({ defaultTopic = "course" }: { defaultTopic?
 
   if (state?.ok)
     return (
-      <div className="rounded-3xl border-2 border-ink bg-lime-100 p-8 text-center">
+      <div className="rounded-3xl border border-line bg-lime-100 p-8 text-center">
         <p className="font-hand text-3xl text-ink">Message sent!</p>
         <p className="mt-2 text-ink-2">{state.ok}</p>
       </div>

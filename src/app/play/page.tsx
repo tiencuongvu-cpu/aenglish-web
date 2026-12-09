@@ -15,7 +15,7 @@ export default async function PlayPage() {
   return (
     <>
       <SiteHeader />
-      <main className="dot-grid border-b-2 border-ink">
+      <main className="dot-grid border-b border-line">
         <div className="container-x py-8 sm:py-12">
           <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
             <div>

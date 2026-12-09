@@ -45,7 +45,7 @@ export default async function People({ searchParams }: { searchParams: Promise<{
         <section className="card-pop space-y-3">
           <h2 className="h2 text-2xl">Teachers waiting for approval</h2>
           {pending.map((t) => (
-            <div key={t.id} className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border-2 border-ink bg-paper p-3">
+            <div key={t.id} className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-paper p-3">
               <Link href={`/admin/people/${t.id}`} className="font-bold hover:underline">{t.full_name}</Link>
               <div className="flex gap-2">
                 <form action={setTeacherStatus.bind(null, t.id, "active")}><button className="btn btn-lime min-h-9 px-4">Approve</button></form>
@@ -74,7 +74,7 @@ export default async function People({ searchParams }: { searchParams: Promise<{
             return (
               <li key={p.id}>
                 <Link href={`/admin/people/${p.id}`} className="flex flex-wrap items-center gap-3 py-3 hover:bg-paper">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-2 border-ink bg-lime-300 text-sm font-extrabold">{initials(p.full_name)}</span>
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line bg-lime-300 text-sm font-extrabold">{initials(p.full_name)}</span>
                   <div className="min-w-0 flex-1">
                     <p className="font-semibold">{p.full_name || "(no name)"}</p>
                     <p className="text-xs text-mute">

@@ -12,7 +12,7 @@ export default async function CoursesPage() {
     <>
       <SiteHeader />
       <main>
-        <header className="border-b-2 border-ink bg-white">
+        <header className="border-b border-line bg-white">
           <div className="container-x grid gap-8 py-14 sm:py-20 lg:grid-cols-[1.4fr_1fr] lg:items-end">
             <div>
               <p className="eyebrow">Courses</p>
@@ -22,7 +22,7 @@ export default async function CoursesPage() {
               </p>
             </div>
             <div className="card-pop bg-lime-100">
-              <p className="font-display text-xl font-semibold">Not sure which one?</p>
+              <p className="font-display text-xl font-bold">Not sure which one?</p>
               <p className="mt-1 text-sm text-ink-2">Take our 12-question level check and get a suggestion straight away.</p>
               <Link href="/level-test" className="btn mt-4">Check my level</Link>
             </div>
@@ -41,13 +41,13 @@ export default async function CoursesPage() {
           {LEVEL_INFO.map((l, i) => {
             const c = levelColor(l.code);
             return (
-              <section key={l.code} id={l.code.toLowerCase()} className="scroll-mt-24 overflow-hidden rounded-[32px] border-2 border-ink bg-white shadow-[6px_6px_0_0_var(--color-ink)]">
+              <section key={l.code} id={l.code.toLowerCase()} className="scroll-mt-24 overflow-hidden rounded-3xl border border-line bg-white shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
                 <div className="grid lg:grid-cols-[280px_1fr]">
-                  <div className={`flex flex-col justify-between gap-6 border-b-2 border-ink p-8 text-white lg:border-r-2 lg:border-b-0 ${c.solid}`}>
+                  <div className={`flex flex-col justify-between gap-6 border-b border-line p-8 text-white lg:border-r-2 lg:border-b-0 ${c.solid}`}>
                     <div>
                       <p className="text-sm font-bold opacity-90">Level {i + 1} of 4</p>
-                      <p className="font-display text-7xl font-semibold">{l.code}</p>
-                      <p className="font-display text-2xl font-semibold">{l.name}</p>
+                      <p className="font-display text-7xl font-bold">{l.code}</p>
+                      <p className="font-display text-2xl font-bold">{l.name}</p>
                     </div>
                     <p className="font-hand text-2xl">{l.tagline}</p>
                   </div>
@@ -77,7 +77,7 @@ export default async function CoursesPage() {
               </section>
             );
           })}
-          <p className="text-center text-xs text-mute">Courses are written by An English to the CEFR. An English is not an official Cambridge or IELTS exam centre.</p>
+          <p className="text-center text-xs text-mute">Courses are written by Aenglish to the CEFR. Aenglish is not an official Cambridge or IELTS exam centre.</p>
         </div>
       </main>
       <SiteFooter />

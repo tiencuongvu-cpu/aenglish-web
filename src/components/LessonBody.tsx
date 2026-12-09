@@ -12,7 +12,7 @@ function Rich({ text }: { text: string }) {
   );
 }
 
-/** Renders a post written in the An English lesson format. */
+/** Renders a post written in the Aenglish lesson format. */
 export default function LessonBody({ blocks, dropCap = false }: { blocks: Block[]; dropCap?: boolean }) {
   let firstP = true;
   return (
@@ -35,7 +35,7 @@ export default function LessonBody({ blocks, dropCap = false }: { blocks: Block[
             );
           case "tip":
             return (
-              <aside key={i} className="my-7 flex gap-3 rounded-2xl border-2 border-ink bg-butter-100 p-5 text-[16px] leading-7">
+              <aside key={i} className="my-7 flex gap-3 rounded-2xl border border-line bg-butter-100 p-5 text-[16px] leading-7">
                 <span className="font-hand text-2xl leading-none text-tang-600" aria-hidden="true">!</span>
                 <p><Rich text={b.text} /></p>
               </aside>
@@ -50,7 +50,7 @@ export default function LessonBody({ blocks, dropCap = false }: { blocks: Block[
             return (
               <p
                 key={i}
-                className={`whitespace-pre-line ${cap ? "first-letter:float-left first-letter:mt-1 first-letter:mr-3 first-letter:font-display first-letter:text-[68px] first-letter:leading-[0.8] first-letter:font-semibold first-letter:text-brand-600" : ""}`}
+                className={`whitespace-pre-line ${cap ? "first-letter:float-left first-letter:mt-1 first-letter:mr-3 first-letter:font-display first-letter:text-[68px] first-letter:leading-[0.8] first-letter:font-bold first-letter:text-brand-600" : ""}`}
               >
                 <Rich text={b.text} />
               </p>

@@ -21,9 +21,9 @@ export default function NotFound() {
               <Link href="/library" className="btn-ghost btn-lg">Browse lessons</Link>
             </div>
           </div>
-          <div className="card-pop mx-auto w-full max-w-md rotate-[1.5deg] bg-white">
+          <div className="card-pop mx-auto w-full max-w-md bg-white">
             <p className="text-xs font-extrabold tracking-[0.14em] text-mute uppercase">Word of the day</p>
-            <p className="mt-3 font-display text-5xl font-semibold">missing</p>
+            <p className="mt-3 font-display text-5xl font-bold">missing</p>
             <p className="mt-1 text-sm font-semibold text-mute">/ˈmɪs.ɪŋ/ · adjective · A2</p>
             <p className="mt-4 text-lg">not in the place where it should be</p>
             <p className="mt-3 rounded-xl bg-lime-100 p-3 italic">&ldquo;Sorry, the page you are looking for is missing.&rdquo;</p>

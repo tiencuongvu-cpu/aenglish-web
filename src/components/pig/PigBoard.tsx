@@ -23,8 +23,8 @@ function List({ rows, metric }: { rows: Row[]; metric: "kg" | "week" }) {
   return (
     <ol className="space-y-2">
       {rows.map((r, i) => (
-        <li key={r.student_id} className={`flex items-center gap-3 rounded-2xl border-2 border-ink px-3 py-2 ${MEDAL[i] ?? "bg-white"}`}>
-          <span className="w-7 text-center font-display text-xl font-semibold">{i + 1}</span>
+        <li key={r.student_id} className={`flex items-center gap-3 rounded-2xl border border-line px-3 py-2 ${MEDAL[i] ?? "bg-white"}`}>
+          <span className="w-7 text-center font-display text-xl font-bold">{i + 1}</span>
           <PigFace className="h-8 w-8 shrink-0" />
           <div className="min-w-0 flex-1">
             <p className="truncate font-bold">
@@ -47,7 +47,7 @@ export default async function PigBoard({ limit = 5, compact = false }: { limit?:
   const heaviest = [...rows].sort((a, b) => b.kg - a.kg).slice(0, limit);
   const week = rows.filter((r) => r.week_gain > 0).sort((a, b) => b.week_gain - a.week_gain).slice(0, limit);
   return (
-    <section id="pig-board" className="scroll-mt-24 rounded-[32px] border-2 border-ink bg-white p-6 shadow-[7px_7px_0_0_var(--color-ink)] sm:p-8">
+    <section id="pig-board" className="scroll-mt-24 rounded-3xl border border-line bg-white p-6 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] sm:p-8">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="eyebrow">Pig Talk</p>
@@ -60,11 +60,11 @@ export default async function PigBoard({ limit = 5, compact = false }: { limit?:
       </div>
       <div className="mt-8 grid gap-8 md:grid-cols-2">
         <div>
-          <h3 className="mb-3 font-display text-xl font-semibold">🏆 This week&apos;s top feeders</h3>
+          <h3 className="mb-3 font-display text-xl font-bold">🏆 This week&apos;s top feeders</h3>
           <List rows={week} metric="week" />
         </div>
         <div>
-          <h3 className="mb-3 font-display text-xl font-semibold">🐷 Heaviest pigs of all time</h3>
+          <h3 className="mb-3 font-display text-xl font-bold">🐷 Heaviest pigs of all time</h3>
           <List rows={heaviest} metric="kg" />
         </div>
       </div>

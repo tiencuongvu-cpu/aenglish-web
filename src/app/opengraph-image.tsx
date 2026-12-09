@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "An English – Learn English from the news, every week";
+export const alt = "Aenglish – Learn English from the news, every week";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -8,24 +8,26 @@ export const contentType = "image/png";
 export default function OgImage() {
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: "#fbf7ef", padding: 72, fontFamily: "Georgia, serif", color: "#17152b" }}>
-        <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-          <div style={{ width: 84, height: 84, borderRadius: 20, background: "#4433f0", border: "4px solid #17152b", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontSize: 52, fontStyle: "italic", fontWeight: 700 }}>a</div>
-          <div style={{ fontSize: 48, fontWeight: 700, display: "flex", gap: 14 }}>
-            An <span style={{ color: "#4433f0", fontStyle: "italic" }}>English</span>
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: "#ffffff", padding: 72, fontFamily: "sans-serif", color: "#121117" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
+          <div style={{ width: 84, height: 84, borderRadius: 24, background: "#121117", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontSize: 56, fontWeight: 800, position: "relative" }}>
+            A<div style={{ position: "absolute", top: 4, right: 4, display: "flex" }}><svg width="26" height="26" viewBox="0 0 24 24"><path d="m12 1.8 3.1 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.6l-6.4 3.6 1.5-7.1L1.7 9.2l7.2-.8L12 1.8Z" fill="#ffc629" /></svg></div>
+          </div>
+          <div style={{ fontSize: 50, fontWeight: 800, display: "flex", letterSpacing: -1 }}>
+            A<div style={{ display: "flex", marginTop: -4 }}><svg width="28" height="28" viewBox="0 0 24 24"><path d="m12 1.8 3.1 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.6l-6.4 3.6 1.5-7.1L1.7 9.2l7.2-.8L12 1.8Z" fill="#ffc629" /></svg></div>&nbsp;English
           </div>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 84, fontWeight: 700, lineHeight: 1.05, letterSpacing: -2 }}>Learn English from the news.</div>
-          <div style={{ fontSize: 84, fontWeight: 700, lineHeight: 1.05, letterSpacing: -2, display: "flex" }}>
-            <span style={{ background: "#d6f57d", padding: "0 12px" }}>Grow every week.</span>
+          <div style={{ fontSize: 70, fontWeight: 800, lineHeight: 1.04, letterSpacing: -2 }}>Learn English from the news.</div>
+          <div style={{ fontSize: 70, fontWeight: 800, lineHeight: 1.04, letterSpacing: -2, display: "flex" }}>
+            <span style={{ background: "#ffd659", padding: "0 14px" }}>Aim for the star.</span>
           </div>
         </div>
-        <div style={{ display: "flex", gap: 16, fontSize: 30, fontFamily: "sans-serif", fontWeight: 700 }}>
-          {[["A2", "#79c32b"], ["B1", "#2fa3ea"], ["B2", "#6b5bff"], ["C1", "#f0447c"]].map(([l, c]) => (
-            <div key={l} style={{ background: c, color: "#fff", border: "3px solid #17152b", borderRadius: 999, padding: "8px 28px" }}>{l}</div>
+        <div style={{ display: "flex", gap: 16, fontSize: 30, fontWeight: 700 }}>
+          {[["A2", "#22b573"], ["B1", "#1e9be8"], ["B2", "#5b4bff"], ["C1", "#e83d72"]].map(([l, c]) => (
+            <div key={l} style={{ background: c, color: "#fff", borderRadius: 14, padding: "8px 28px" }}>{l}</div>
           ))}
-          <div style={{ marginLeft: "auto", color: "#5d5a73" }}>anenglish.vn</div>
+          <div style={{ marginLeft: "auto", color: "#646370" }}>aenglish.online</div>
         </div>
       </div>
     ),

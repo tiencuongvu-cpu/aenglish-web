@@ -3,14 +3,14 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { getSettings } from "@/lib/content/settings";
 
-export const metadata = { title: "Free level check", description: "12 quick questions from A2 to C1. Find the right An English class in about 3 minutes." };
+export const metadata = { title: "Free level check", description: "12 quick questions from A2 to C1. Find the right Aenglish class in about 3 minutes." };
 
 export default async function LevelTestPage() {
   const { levelTest, levels } = await getSettings();
   return (
     <>
       <SiteHeader />
-      <main className="dot-grid border-b-2 border-ink">
+      <main className="dot-grid border-b border-line">
         <div className="container-x grid gap-10 py-14 lg:grid-cols-[1fr_1.6fr] lg:py-20">
           <div>
             <p className="eyebrow">Free level check</p>

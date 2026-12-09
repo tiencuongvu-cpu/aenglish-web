@@ -36,7 +36,7 @@ export default async function Classes() {
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
                   <LevelChip level={c.level} />
-                  <h2 className="font-display text-xl font-semibold">{c.name}</h2>
+                  <h2 className="font-display text-xl font-bold">{c.name}</h2>
                 </div>
                 <p className="mt-1 text-sm text-mute">
                   {c.profiles?.full_name ?? "—"} · {c.class_members?.[0]?.count ?? 0} students · join code <b className="font-mono text-ink">{c.join_code}</b>

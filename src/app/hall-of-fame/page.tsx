@@ -22,7 +22,7 @@ export default async function HallOfFame() {
   return (
     <>
       <SiteHeader />
-      <main className="paper-grid min-h-[70vh] border-b-2 border-ink">
+      <main className="paper-grid min-h-[70vh] border-b border-line">
         <div className="container-x py-14 sm:py-20">
           <div className="relative mx-auto max-w-2xl text-center">
             <Star className="absolute -top-4 left-0 h-12 w-12 -rotate-12 sm:-left-10" />

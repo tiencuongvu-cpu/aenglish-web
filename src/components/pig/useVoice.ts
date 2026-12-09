@@ -43,6 +43,8 @@ export function useVoice({ lang = "en-US", onDone }: { lang?: string; onDone: (r
   const rec = useRef<SR | null>(null);
   const media = useRef<{ rec: MediaRecorder; stream: MediaStream; chunks: Blob[] } | null>(null);
   const finals = useRef<{ text: string; conf: number }[]>([]);
+  const live = useRef(""); // words heard but not yet confirmed (some browsers stop before confirming)
+  const starting = useRef(false);
   const silence = useRef<ReturnType<typeof setTimeout> | null>(null);
   const hardStop = useRef<ReturnType<typeof setTimeout> | null>(null);
   const done = useRef(onDone);
@@ -67,7 +69,8 @@ export function useVoice({ lang = "en-US", onDone }: { lang?: string; onDone: (r
   const finish = useCallback(async () => {
     clearTimers();
     setListening(false);
-    const text = finals.current.map((f) => f.text).join(" ").replace(/\s+/g, " ").trim();
+    const text = [...finals.current.map((f) => f.text), live.current].join(" ").replace(/\s+/g, " ").trim();
+    live.current = "";
     const confs = finals.current.map((f) => f.conf).filter((c) => c > 0);
     let audioUrl: string | null = null;
     const m = media.current;
@@ -86,9 +89,11 @@ export function useVoice({ lang = "en-US", onDone }: { lang?: string; onDone: (r
 
   const start = useCallback(async () => {
     const Ctor = getSR();
-    if (!Ctor || rec.current) return;
+    if (!Ctor || rec.current || starting.current) return;
+    starting.current = true;
     setError(null);
     finals.current = [];
+    live.current = "";
     setInterim("");
 
     if (canRecordAlongside()) {
@@ -115,14 +120,15 @@ export function useVoice({ lang = "en-US", onDone }: { lang?: string; onDone: (r
     };
     r.onresult = (e) => {
       const fin: { text: string; conf: number }[] = [];
-      let live = "";
+      let now = "";
       for (let i = 0; i < e.results.length; i++) {
         const res = e.results[i];
         if (res.isFinal) fin.push({ text: res[0].transcript.trim(), conf: res[0].confidence });
-        else live += res[0].transcript;
+        else now += res[0].transcript;
       }
       finals.current = fin;
-      setInterim([...fin.map((f) => f.text), live.trim()].filter(Boolean).join(" "));
+      live.current = now.trim();
+      setInterim([...fin.map((f) => f.text), now.trim()].filter(Boolean).join(" "));
       armSilence();
     };
     r.onerror = (e) => {
@@ -137,6 +143,7 @@ export function useVoice({ lang = "en-US", onDone }: { lang?: string; onDone: (r
       void finish();
     };
     rec.current = r;
+    starting.current = false;
     try {
       r.start();
       setListening(true);
@@ -154,6 +161,8 @@ export function useVoice({ lang = "en-US", onDone }: { lang?: string; onDone: (r
   const cancel = useCallback(() => {
     clearTimers();
     finals.current = [];
+    live.current = "";
+    starting.current = false;
     const r = rec.current;
     rec.current = null;
     if (r) {

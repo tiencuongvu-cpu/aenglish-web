@@ -13,7 +13,7 @@ export default function QuizSet({ items }: { items: QuizItem[] }) {
   const answered = picked.filter((p) => p != null).length;
 
   return (
-    <div data-quiz className="not-prose my-8 rounded-3xl border-2 border-ink bg-white p-5 shadow-[5px_5px_0_0_var(--color-ink)] sm:p-7">
+    <div data-quiz className="not-prose my-8 rounded-3xl border border-line bg-white p-5 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] sm:p-7">
       <ol className="space-y-7">
         {items.map((q, qi) => (
           <li key={qi}>
@@ -56,7 +56,7 @@ export default function QuizSet({ items }: { items: QuizItem[] }) {
       <div className="mt-7 flex flex-wrap items-center gap-4 border-t-2 border-dashed border-line pt-5">
         {checked ? (
           <>
-            <p className="font-display text-2xl font-semibold">
+            <p className="font-display text-2xl font-bold">
               {score}/{items.length} correct {score === items.length ? "🎉" : ""}
             </p>
             <p className="text-sm text-mute">{score === items.length ? "Perfect! You understood the story." : "Read the story again and look for the right answers."}</p>

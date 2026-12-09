@@ -11,21 +11,21 @@ const NAV: [string, string][] = [
 
 export default function SiteHeader() {
   return (
-    <header className="sticky top-0 z-40 border-b-2 border-ink bg-paper/95 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
       <div className="container-x flex h-[70px] items-center justify-between gap-4">
         <Logo />
         <nav className="hidden items-center gap-1 text-[15px] font-semibold lg:flex" aria-label="Main">
           {NAV.map(([href, label]) => (
-            <Link key={href} href={href} className="rounded-full px-3.5 py-2 transition hover:bg-ink hover:text-paper">
+            <Link key={href} href={href} className="rounded-lg px-3.5 py-2 text-ink-2 transition hover:bg-paper-2 hover:text-ink">
               {label}
             </Link>
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          <Link href="/login" className="btn-ghost hidden min-h-10 sm:inline-flex">Sign in</Link>
+          <Link href="/login" className="hidden rounded-lg px-3.5 py-2 text-[15px] font-bold hover:bg-paper-2 sm:inline-flex">Log in</Link>
           <Link href="/join" className="btn btn-accent hidden min-h-10 sm:inline-flex">Start learning</Link>
           <details className="group relative lg:hidden">
-            <summary className="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-full border-2 border-ink bg-white [&::-webkit-details-marker]:hidden" aria-label="Menu">
+            <summary className="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-xl border border-line bg-white [&::-webkit-details-marker]:hidden" aria-label="Menu">
               <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true">
                 <path d="M4 7h16M4 12h16M4 17h16" className="group-open:hidden" />
                 <path d="M6 6l12 12M18 6 6 18" className="hidden group-open:block" />

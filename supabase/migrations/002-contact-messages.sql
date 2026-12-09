@@ -1,4 +1,4 @@
--- An English – migration 002: messages from the Contact page
+-- Aenglish – migration 002: messages from the Contact page
 -- Run once in Supabase: SQL Editor > New query > paste > Run. Safe to run again.
 --
 -- Anyone (signed in or not) can send a message. Only the admin can read, mark or delete them.

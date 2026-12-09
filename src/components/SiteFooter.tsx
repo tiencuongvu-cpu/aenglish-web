@@ -16,13 +16,13 @@ export default function SiteFooter() {
           <p className="max-w-xs text-sm leading-6 text-paper/70">
             Real stories, real progress. CEFR-aligned English lessons written by our own teachers, with exam practice for Cambridge English and IELTS.
           </p>
-          <p className="font-hand text-xl text-lime-300">A little every week, a long way every year.</p>
+          <p className="font-hand text-xl text-tang-400">A little every week, a long way every year.</p>
         </div>
         {COLS.map(([title, links]) => (
           <div key={title} className="space-y-3 text-sm">
             <p className="text-xs font-extrabold tracking-[0.14em] text-paper/50 uppercase">{title}</p>
             {links.map(([href, label]) => (
-              <Link key={label} href={href} className="block text-paper/85 transition hover:text-lime-300">
+              <Link key={label} href={href} className="block text-paper/85 transition hover:text-tang-400">
                 {label}
               </Link>
             ))}
@@ -31,11 +31,11 @@ export default function SiteFooter() {
       </div>
       <div className="container-x flex flex-wrap justify-between gap-3 border-t border-paper/15 py-6 text-xs text-paper/55">
         <span className="flex flex-wrap gap-x-4 gap-y-1">
-          <span>© {new Date().getFullYear()} An English · anenglish.vn</span>
-          <Link href="/privacy" className="hover:text-lime-300">Privacy</Link>
-          <Link href="/terms" className="hover:text-lime-300">Terms</Link>
+          <span>© {new Date().getFullYear()} Aenglish · aenglish.online</span>
+          <Link href="/privacy" className="hover:text-tang-400">Privacy</Link>
+          <Link href="/terms" className="hover:text-tang-400">Terms</Link>
         </span>
-        <span>An English is an independent school. Cambridge English and IELTS are trademarks of their respective owners.</span>
+        <span>Aenglish is an independent school. Cambridge English and IELTS are trademarks of their respective owners.</span>
       </div>
     </footer>
   );

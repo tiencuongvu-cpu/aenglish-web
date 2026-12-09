@@ -1,4 +1,4 @@
--- An English – migration 003: Pig Talk game scores + editable site text
+-- Aenglish – migration 003: Pig Talk game scores + editable site text
 -- Run once in Supabase: SQL Editor > New query > paste > Run. Safe to run again.
 --
 -- 1. pig_pens: one row per student who plays Pig Talk. Only the website server

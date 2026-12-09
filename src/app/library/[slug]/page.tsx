@@ -47,7 +47,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     <>
       <SiteHeader />
       <main>
-        <header className={`border-b-2 border-ink ${isNote ? "paper-grid" : "bg-white"}`}>
+        <header className={`border-b border-line ${isNote ? "paper-grid" : "bg-white"}`}>
           <div className="container-x py-10 sm:py-14">
             <nav className="flex flex-wrap items-center gap-2 text-sm font-semibold text-mute" aria-label="Breadcrumb">
               <Link href="/" className="hover:text-ink">Home</Link>
@@ -71,9 +71,9 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                   <span className="chip bg-paper-2">{readingMinutes(post.body)} min read</span>
                   {!post.published && <span className="chip bg-butter-300">Draft</span>}
                 </div>
-                <h1 className="mt-5 font-display text-[38px] leading-[1.06] font-semibold tracking-tight text-balance sm:text-[58px]">{post.title}</h1>
+                <h1 className="mt-5 font-display text-[38px] leading-[1.06] font-bold tracking-tight text-balance sm:text-[58px]">{post.title}</h1>
                 {post.excerpt && <p className="mt-5 max-w-3xl text-xl leading-8 text-ink-2">{post.excerpt}</p>}
-                <p className="mt-5 text-sm font-semibold text-mute">An English · {postDate(post)}</p>
+                <p className="mt-5 text-sm font-semibold text-mute">Aenglish · {postDate(post)}</p>
               </div>
             )}
           </div>
@@ -91,8 +91,8 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
 
           <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
             {sections.length > 1 && (
-              <nav className="rounded-3xl border-2 border-ink bg-white p-6" aria-label="In this lesson">
-                <p className="font-display text-lg font-semibold">In this lesson</p>
+              <nav className="rounded-3xl border border-line bg-white p-6" aria-label="In this lesson">
+                <p className="font-display text-lg font-bold">In this lesson</p>
                 <ol className="mt-3 space-y-1">
                   <li><a href="#top" className="block rounded-lg px-2 py-1.5 text-sm font-semibold hover:bg-paper-2">The story</a></li>
                   {sections.map((s) => (
@@ -103,16 +103,16 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                 </ol>
               </nav>
             )}
-            <div className="rounded-3xl border-2 border-ink bg-brand-600 p-6 text-white shadow-[5px_5px_0_0_var(--color-ink)]">
+            <div className="rounded-3xl border border-line bg-brand-600 p-6 text-white shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
               <p className="font-hand text-2xl text-lime-300">Learn with a teacher</p>
-              <p className="mt-1 font-display text-xl leading-snug font-semibold">Hand in your speaking and writing, get personal feedback, and watch your progress grow.</p>
+              <p className="mt-1 font-display text-xl leading-snug font-bold">Hand in your speaking and writing, get personal feedback, and watch your progress grow.</p>
               <Link href="/join" className="btn btn-white mt-5">Join a class</Link>
             </div>
           </aside>
         </div>
 
         {related.length > 0 && (
-          <section className="border-t-2 border-ink bg-paper-2 py-16">
+          <section className="border-t border-line bg-paper-2 py-16">
             <div className="container-x">
               <h2 className="section-title">Keep reading</h2>
               <div className="mt-8 grid gap-6 md:grid-cols-3">

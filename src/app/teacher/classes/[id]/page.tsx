@@ -85,7 +85,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               <h1 className="h1 mt-2">{cls.name}</h1>
               {cls.description && <p className="mt-1 text-mute">{cls.description}</p>}
             </div>
-            <div className="rounded-3xl border-2 border-ink bg-ink px-5 py-3 text-paper">
+            <div className="rounded-3xl border border-line bg-ink px-5 py-3 text-paper">
               <p className="text-xs font-bold text-paper/70">Class code</p>
               <p className="font-mono text-3xl font-bold tracking-[0.25em] text-lime-300">{cls.join_code}</p>
             </div>
@@ -106,9 +106,9 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               ["Waiting for marking", toMark, toMark ? "bg-tang-100" : "bg-white"],
               ["Students", students.length, "bg-lilac-100"],
             ].map(([l, v, bg]) => (
-              <div key={l as string} className={`rounded-3xl border-2 border-ink p-5 ${bg}`}>
+              <div key={l as string} className={`rounded-3xl border border-line p-5 ${bg}`}>
                 <p className="text-sm font-bold text-mute">{l}</p>
-                <p className="mt-1 font-display text-4xl font-semibold">{v}</p>
+                <p className="mt-1 font-display text-4xl font-bold">{v}</p>
               </div>
             ))}
           </div>
@@ -174,7 +174,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             {!tasks.length && <li className="text-mute">No tasks yet.</li>}
           </ul>
           <form action={createAssignment.bind(null, id)} className="grid gap-3 rounded-3xl border-2 border-dashed border-ink/40 p-5 sm:grid-cols-4">
-            <p className="font-display text-lg font-semibold sm:col-span-4">Set a new task</p>
+            <p className="font-display text-lg font-bold sm:col-span-4">Set a new task</p>
             <div className="sm:col-span-2">
               <label className="label">Title</label>
               <input className="input" name="title" required placeholder="e.g. Writing Task 2 – Online learning" />
@@ -211,7 +211,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               <li key={s.id} className="py-3">
                 <details className="group">
                   <summary className="flex cursor-pointer list-none items-center gap-3">
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-ink bg-lilac-100 text-xs font-extrabold">{initials(s.full_name)}</span>
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line bg-lilac-100 text-xs font-extrabold">{initials(s.full_name)}</span>
                     <span className="min-w-0 flex-1">
                       <span className="block truncate font-bold">{s.full_name}</span>
                       {s.username && <span className="block text-xs font-semibold text-mute">@{s.username}</span>}

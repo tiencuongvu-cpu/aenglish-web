@@ -27,7 +27,7 @@ export default function AuthPanel({ role, notice }: { role: "student" | "teacher
 
   return (
     <div className="w-full max-w-md">
-      <div className="mb-6 grid grid-cols-2 rounded-full border-2 border-ink bg-white p-1 text-sm font-bold">
+      <div className="mb-6 grid grid-cols-2 rounded-full border border-line bg-white p-1 text-sm font-bold">
         {(["register", "login"] as const).map((t) => (
           <button
             key={t}
@@ -44,7 +44,7 @@ export default function AuthPanel({ role, notice }: { role: "student" | "teacher
       {tab === "login" ? (
         <LoginFields usernameHint={role === "student"} />
       ) : regState?.ok ? (
-        <div className="rounded-2xl border-2 border-ink bg-lime-100 p-5 leading-7">{regState.ok}</div>
+        <div className="rounded-2xl border border-line bg-lime-100 p-5 leading-7">{regState.ok}</div>
       ) : (
         <form action={regAction} className="space-y-4">
           <div>
@@ -78,7 +78,7 @@ export default function AuthPanel({ role, notice }: { role: "student" | "teacher
           <p className="text-xs leading-5 text-mute">
             {role === "student"
               ? "After you sign up, enter the class code from your teacher to join your class. Students under 18 need permission from a parent."
-              : "Teacher accounts are reviewed by the An English admin before you can create classes."}
+              : "Teacher accounts are reviewed by the Aenglish admin before you can create classes."}
           </p>
         </form>
       )}

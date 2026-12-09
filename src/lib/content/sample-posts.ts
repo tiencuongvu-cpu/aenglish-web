@@ -2,7 +2,7 @@
  * Sample posts for the demo (supabase/demo-data.sql is generated from this file
  * with `node --experimental-strip-types scripts/build-demo-sql.ts`) and for demo mode.
  *
- * Post bodies use the An English lesson format (see src/lib/lesson.ts):
+ * Post bodies use the Aenglish lesson format (see src/lib/lesson.ts):
  *   blank line = new block · "## " heading · "- " bullet · "> " tip box
  *   "word :: meaning :: example" vocabulary cards
  *   "? question" followed by "( ) wrong" / "(x) right" = interactive quiz question
@@ -101,7 +101,7 @@ News writers often use the passive when the person who does the action is unknow
 
 > Submit your writing and a 2-minute speaking recording in your class dashboard. Your teacher will mark it and send feedback.
 
-Source of facts: EdTech Innovation Hub, 2 December 2026. Text written by An English.`;
+Source of facts: EdTech Innovation Hub, 2 December 2026. Text written by Aenglish.`;
 
 export const SAMPLE_POSTS: SamplePost[] = [
   {

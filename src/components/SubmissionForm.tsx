@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 
@@ -21,6 +21,26 @@ export default function SubmissionForm({ assignmentId, userId, skill, existing }
   const [msg, setMsg] = useState<string | null>(null);
   const recorder = useRef<MediaRecorder | null>(null);
   const chunks = useRef<Blob[]>([]);
+  const [audioUrl, setAudioUrl] = useState<string | null>(null);
+  const [seconds, setSeconds] = useState(0);
+  const timer = useRef<ReturnType<typeof setInterval> | null>(null);
+
+  // one stable address for the recording (so typing does not restart the player), freed when replaced
+  useEffect(() => {
+    if (!audio) return setAudioUrl(null);
+    const u = URL.createObjectURL(audio);
+    setAudioUrl(u);
+    return () => URL.revokeObjectURL(u);
+  }, [audio]);
+
+  // leaving the page switches the microphone off
+  useEffect(
+    () => () => {
+      if (timer.current) clearInterval(timer.current);
+      if (recorder.current && recorder.current.state !== "inactive") recorder.current.stop();
+    },
+    [],
+  );
 
   const words = text.trim() ? text.trim().split(/\s+/).length : 0;
 
@@ -29,21 +49,31 @@ export default function SubmissionForm({ assignmentId, userId, skill, existing }
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       const rec = new MediaRecorder(stream);
       chunks.current = [];
-      rec.ondataavailable = (e) => chunks.current.push(e.data);
+      rec.ondataavailable = (e) => e.data.size && chunks.current.push(e.data);
       rec.onstop = () => {
-        setAudio(new Blob(chunks.current, { type: rec.mimeType || "audio/webm" }));
+        if (chunks.current.length) setAudio(new Blob(chunks.current, { type: rec.mimeType || "audio/webm" }));
         stream.getTracks().forEach((t) => t.stop());
       };
       rec.start();
       recorder.current = rec;
+      setMsg(null);
       setRecording(true);
+      setSeconds(0);
+      const t0 = Date.now();
+      timer.current = setInterval(() => {
+        const sec = Math.floor((Date.now() - t0) / 1000);
+        setSeconds(sec);
+        if (sec >= 300) stopRec(); // 5 minutes is plenty for a speaking task
+      }, 500);
     } catch {
       setMsg("We couldn't turn on your microphone. Please allow microphone access in your browser.");
     }
   }
 
   function stopRec() {
-    recorder.current?.stop();
+    if (timer.current) clearInterval(timer.current);
+    timer.current = null;
+    if (recorder.current && recorder.current.state !== "inactive") recorder.current.stop();
     setRecording(false);
   }
 
@@ -101,18 +131,18 @@ export default function SubmissionForm({ assignmentId, userId, skill, existing }
       </div>
 
       {skill === "speaking" && (
-        <div className="space-y-3 rounded-2xl border-2 border-ink bg-tang-100 p-4">
+        <div className="space-y-3 rounded-2xl border border-line bg-tang-100 p-4">
           <p className="label mb-0">Voice recording</p>
           {recording ? (
             <button type="button" className="btn btn-accent" onClick={stopRec}>
-              <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-rose-500" /> Stop recording
+              <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-rose-500" /> Stop recording · {Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, "0")}
             </button>
           ) : (
             <button type="button" className="btn-ghost" onClick={startRec}>
               🎙 {audio ? "Record again" : "Start recording"}
             </button>
           )}
-          {audio && <audio controls src={URL.createObjectURL(audio)} className="w-full" />}
+          {audioUrl && !recording && <audio controls src={audioUrl} className="w-full" />}
           <p className="text-xs text-mute">Tip: plan for 30 seconds, then speak for 1–2 minutes.</p>
         </div>
       )}

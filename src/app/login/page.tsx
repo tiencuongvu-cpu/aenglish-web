@@ -24,7 +24,7 @@ export default async function LoginPage() {
         {DEMO && (
           <div className="mt-6 rounded-2xl border-2 border-dashed border-ink bg-butter-100 p-4 text-sm">
             <p className="font-bold">Demo accounts (any password)</p>
-            <p className="mt-1">Student: <code className="font-bold">minhanh</code> · Teacher: <code className="font-bold">ha@demo.anenglish.vn</code> · Admin: <code className="font-bold">an@demo.anenglish.vn</code> · Pending teacher: <code className="font-bold">huy@demo.anenglish.vn</code></p>
+            <p className="mt-1">Student: <code className="font-bold">minhanh</code> · Teacher: <code className="font-bold">ha@demo.aenglish.online</code> · Admin: <code className="font-bold">an@demo.aenglish.online</code> · Pending teacher: <code className="font-bold">huy@demo.aenglish.online</code></p>
           </div>
         )}
         <div className="mt-8 border-t-2 border-line pt-6 text-sm">

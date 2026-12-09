@@ -1,12 +1,12 @@
 import PolicyPage from "@/components/PolicyPage";
 
-export const metadata = { title: "Terms of use", description: "The simple rules for using the An English website and classes." };
+export const metadata = { title: "Terms of use", description: "The simple rules for using the Aenglish website and classes." };
 
 export default function TermsPage() {
   return (
     <PolicyPage
       eyebrow="Terms of use"
-      title="The simple rules for using An English"
+      title="The simple rules for using Aenglish"
       intro="By creating an account or joining a class, you agree to these rules. They are short, so please read them."
       updated="5 December 2026"
       sections={[
@@ -37,7 +37,7 @@ export default function TermsPage() {
           title: "Lessons and your work",
           body: (
             <>
-              <p>Our lessons, quizzes and posts are written by An English teachers. You may use them for your own study, but please do not copy or sell them.</p>
+              <p>Our lessons, quizzes and posts are written by Aenglish teachers. You may use them for your own study, but please do not copy or sell them.</p>
               <p>The work you hand in stays yours. You allow your teacher to read, mark and comment on it. We only show it publicly (for example in the Hall of Fame) if you agree.</p>
             </>
           ),
@@ -55,7 +55,7 @@ export default function TermsPage() {
         {
           id: "exams",
           title: "About exams",
-          body: <p>An English is an independent school, not an official Cambridge English or IELTS test centre. Our practice tasks follow the style of these exams, but we cannot promise a particular exam result.</p>,
+          body: <p>Aenglish is an independent school, not an official Cambridge English or IELTS test centre. Our practice tasks follow the style of these exams, but we cannot promise a particular exam result.</p>,
         },
         {
           id: "changes",

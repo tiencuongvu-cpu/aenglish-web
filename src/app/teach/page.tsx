@@ -11,7 +11,7 @@ export default async function TeachPage() {
   return (
     <PortalShell
       tone="lilac"
-      title="Teach with An English"
+      title="Teach with Aenglish"
       formTitle="Apply to teach"
       lead="Create classes, set work, mark it online and use our CEFR-aligned news lessons every week."
       points={["Create classes and share a 6-character join code", "Weekly news lessons at three levels, plus materials", "Online marking with a comment bank, reports and shout-outs"]}

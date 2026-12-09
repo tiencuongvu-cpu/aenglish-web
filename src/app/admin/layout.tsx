@@ -2,7 +2,7 @@ import AppHeader from "@/components/AppHeader";
 import AdminNav from "@/components/admin/AdminNav";
 import { requireRole } from "@/lib/auth";
 
-export const metadata = { title: { default: "Admin", template: "%s · Admin · An English" } };
+export const metadata = { title: { default: "Admin", template: "%s · Admin · Aenglish" } };
 
 /** Every admin page shares this frame: the header and the menu on the left. */
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {

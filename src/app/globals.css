@@ -1,59 +1,62 @@
 @import "tailwindcss";
 
-/* An English design system — "The Weekly"
-   A friendly editorial look: warm cream paper, deep ink, a confident indigo,
-   tangerine for action and celebration, a lime highlighter for key words.
-   Headlines in Fraunces (a soft, characterful serif that feels like a good newspaper),
-   body text in Plus Jakarta Sans (clear at small sizes), Patrick Hand only for the
-   hand-drawn Hall of Fame notes. One colour per CEFR level, used everywhere. */
+/* Aenglish design system — "A* Studio"
+   Clean and professional: white pages, near-black ink, a confident cobalt blue,
+   a star-yellow for the main call to action (the star in "A* English"), and a fresh mint
+   for success. One geometric sans (Plus Jakarta Sans) in heavy weights for headlines,
+   Patrick Hand only for the hand-written Hall of Fame notes.
+   One colour per CEFR level, used everywhere. */
 @theme {
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-hand: var(--font-patrick), "Comic Sans MS", cursive;
 
-  --color-ink: #17152b;
-  --color-ink-2: #2a2745;
-  --color-mute: #5e5a72;
-  --color-line: #e7dfcf;
-  --color-paper: #fbf7ef;
-  --color-paper-2: #f3ecdd;
+  --color-ink: #121117;
+  --color-ink-2: #2d2c36;
+  --color-mute: #646370;
+  --color-line: #e4e4ea;
+  --color-paper: #ffffff;
+  --color-paper-2: #f5f5f8;
 
-  --color-brand-50: #f1f0ff;
-  --color-brand-100: #e2dfff;
-  --color-brand-200: #c6c0ff;
-  --color-brand-500: #5b4bff;
-  --color-brand-600: #4433f0;
-  --color-brand-700: #3524c7;
-  --color-brand-900: #1e1670;
+  /* cobalt: links, focus, secondary actions */
+  --color-brand-50: #eff2ff;
+  --color-brand-100: #dfe5ff;
+  --color-brand-200: #bdc9ff;
+  --color-brand-500: #3d5dff;
+  --color-brand-600: #2643f5;
+  --color-brand-700: #1b33c9;
+  --color-brand-900: #0f1c6e;
 
-  --color-tang-100: #ffe8da;
-  --color-tang-400: #ff8a52;
-  --color-tang-500: #ff6b2c;
-  --color-tang-600: #e05410;
+  /* star yellow: the main call to action and celebrations ("tang" kept as the token name) */
+  --color-tang-100: #fff6d9;
+  --color-tang-400: #ffd659;
+  --color-tang-500: #ffc629;
+  --color-tang-600: #b58200;
 
-  --color-lime-100: #f1fad6;
-  --color-lime-300: #d6f57d;
-  --color-lime-500: #a3dc2f;
-  --color-lime-700: #4b7300;
+  /* mint: success and highlights ("lime" kept as the token name) */
+  --color-lime-100: #e6f8ef;
+  --color-lime-300: #a6ebc9;
+  --color-lime-500: #22b573;
+  --color-lime-700: #0f7446;
 
-  --color-sky-100: #e2f3ff;
-  --color-sky-300: #9fd8ff;
+  --color-sky-100: #e5f3ff;
+  --color-sky-300: #9fd3ff;
   --color-sky-700: #075d93;
 
-  --color-lilac-100: #efeaff;
-  --color-lilac-300: #cbbcff;
+  --color-lilac-100: #f0edff;
+  --color-lilac-300: #cbc2ff;
 
-  --color-butter-100: #fff6d4;
-  --color-butter-300: #ffe27a;
+  --color-butter-100: #fff6d9;
+  --color-butter-300: #ffe28a;
 
-  --color-rose-100: #ffe4ec;
-  --color-rose-500: #f0447c;
+  --color-rose-100: #ffe8ef;
+  --color-rose-500: #e83d72;
 
   /* CEFR levels */
-  --color-lv-a2: #79c32b;
-  --color-lv-b1: #2fa3ea;
-  --color-lv-b2: #6b5bff;
-  --color-lv-c1: #f0447c;
+  --color-lv-a2: #22b573;
+  --color-lv-b1: #1e9be8;
+  --color-lv-b2: #5b4bff;
+  --color-lv-c1: #e83d72;
 }
 
 html {
@@ -66,7 +69,7 @@ body {
 }
 
 ::selection {
-  background: var(--color-lime-300);
+  background: var(--color-tang-400);
   color: var(--color-ink);
 }
 
@@ -75,83 +78,86 @@ body {
     @apply mx-auto w-full max-w-6xl px-4 sm:px-8;
   }
 
-  /* Cards: a quiet one for everyday content and a "pop" one with an ink outline for highlights */
+  /* Cards: a quiet one for everyday content and a raised one for highlights */
   .card {
-    @apply rounded-3xl border border-line bg-white p-6 shadow-[0_1px_0_rgba(23,21,43,0.04),0_10px_30px_-22px_rgba(23,21,43,0.35)];
+    @apply rounded-2xl border border-line bg-white p-6;
   }
   .card-pop {
-    @apply rounded-3xl border-2 border-ink bg-white p-6 shadow-[5px_5px_0_0_var(--color-ink)];
+    @apply rounded-2xl border border-line bg-white p-6 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)];
   }
 
   .btn {
-    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 border-ink bg-brand-600 px-5 py-2 text-sm font-bold text-white shadow-[3px_3px_0_0_var(--color-ink)] transition duration-150 hover:-translate-y-0.5 hover:shadow-[4px_5px_0_0_var(--color-ink)] active:translate-y-0.5 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:pointer-events-none disabled:opacity-50;
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-xl border-2 border-ink bg-ink px-5 py-2 text-sm font-bold text-white transition duration-150 hover:bg-ink-2 active:translate-y-px focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:pointer-events-none disabled:opacity-50;
   }
   /* Colour modifiers: use together with .btn, e.g. "btn btn-accent" */
   .btn-accent {
-    @apply bg-tang-500 text-ink;
+    @apply bg-tang-500 text-ink hover:bg-tang-400;
   }
   .btn-lime {
-    @apply bg-lime-300 text-ink;
+    @apply bg-lime-300 text-ink hover:bg-lime-100;
   }
   .btn-white {
-    @apply bg-white text-ink;
+    @apply bg-white text-ink hover:bg-paper-2;
+  }
+  .btn-blue {
+    @apply border-brand-600 bg-brand-600 text-white hover:bg-brand-700;
   }
   .btn-ghost {
-    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 border-ink bg-white px-5 py-2 text-sm font-bold text-ink transition hover:bg-paper-2 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:opacity-50;
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-xl border-2 border-ink bg-white px-5 py-2 text-sm font-bold text-ink transition hover:bg-paper-2 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:opacity-50;
   }
   .btn-soft {
-    @apply inline-flex min-h-9 cursor-pointer items-center justify-center gap-1.5 rounded-full border border-line bg-white px-3.5 py-1.5 text-sm font-semibold text-ink transition hover:border-ink;
+    @apply inline-flex min-h-9 cursor-pointer items-center justify-center gap-1.5 rounded-lg border border-line bg-white px-3.5 py-1.5 text-sm font-semibold text-ink transition hover:border-ink;
   }
   .btn-lg {
     @apply min-h-13 px-7 text-base;
   }
   .btn-danger {
-    @apply inline-flex min-h-9 cursor-pointer items-center justify-center rounded-full border border-rose-500/40 bg-white px-3.5 py-1.5 text-sm font-semibold text-rose-500 transition hover:bg-rose-100;
+    @apply inline-flex min-h-9 cursor-pointer items-center justify-center rounded-lg border border-rose-500/40 bg-white px-3.5 py-1.5 text-sm font-semibold text-rose-500 transition hover:bg-rose-100;
   }
 
   .input {
-    @apply w-full rounded-xl border-2 border-line bg-white px-3.5 py-2.5 text-[15px] text-ink placeholder:text-mute/60 focus:border-ink focus:ring-4 focus:ring-brand-100 focus:outline-none;
+    @apply w-full rounded-xl border border-line bg-white px-3.5 py-2.5 text-[15px] text-ink placeholder:text-mute/60 hover:border-mute/50 focus:border-ink focus:ring-4 focus:ring-brand-100 focus:outline-none;
   }
   .label {
     @apply mb-1.5 block text-sm font-bold text-ink;
   }
 
   .h1 {
-    @apply font-display text-[34px] leading-[1.08] font-semibold tracking-tight sm:text-[44px];
+    @apply font-display text-[34px] leading-[1.08] font-extrabold tracking-[-0.025em] sm:text-[44px];
   }
   .h2 {
-    @apply font-display text-xl font-semibold tracking-tight;
+    @apply font-display text-xl font-bold tracking-tight;
   }
   .section-title {
-    @apply font-display text-[34px] leading-[1.05] font-semibold tracking-tight text-balance sm:text-[52px];
+    @apply font-display text-[32px] leading-[1.08] font-extrabold tracking-[-0.03em] text-balance sm:text-[48px];
   }
   .eyebrow {
-    @apply inline-flex items-center gap-2 text-xs font-extrabold tracking-[0.14em] text-ink uppercase;
+    @apply inline-flex items-center gap-2 text-xs font-extrabold tracking-[0.12em] text-mute uppercase;
   }
   .eyebrow::before {
     content: "";
-    @apply h-2.5 w-2.5 rounded-full bg-tang-500;
+    @apply h-2 w-2 rotate-45 rounded-[2px] bg-tang-500;
   }
   .badge {
     @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 font-sans text-xs font-bold whitespace-nowrap;
   }
   .chip {
-    @apply inline-flex items-center gap-1.5 rounded-full border-2 border-ink bg-white px-3 py-1 text-xs font-bold whitespace-nowrap;
+    @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1 text-xs font-bold whitespace-nowrap;
   }
 
-  /* Lime highlighter behind a word */
+  /* Star-yellow highlighter behind a word */
   .marker {
-    background: linear-gradient(180deg, transparent 58%, var(--color-lime-300) 58%, var(--color-lime-300) 92%, transparent 92%);
+    background: linear-gradient(180deg, transparent 60%, var(--color-tang-400) 60%, var(--color-tang-400) 92%, transparent 92%);
     padding: 0 0.08em;
   }
   .paper-grid {
-    background-color: #fffdf7;
-    background-image: linear-gradient(rgba(68, 51, 240, 0.08) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(68, 51, 240, 0.08) 1px, transparent 1px);
+    background-color: #fafbff;
+    background-image: linear-gradient(rgba(38, 67, 245, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(38, 67, 245, 0.06) 1px, transparent 1px);
     background-size: 22px 22px;
   }
   .dot-grid {
-    background-image: radial-gradient(rgba(23, 21, 43, 0.14) 1px, transparent 1px);
+    background-image: radial-gradient(rgba(18, 17, 23, 0.08) 1px, transparent 1px);
     background-size: 18px 18px;
   }
 
@@ -159,10 +165,10 @@ body {
     @apply mb-6 text-[18px] leading-[1.8] text-ink-2;
   }
   .prose-article h2 {
-    @apply mt-12 mb-4 font-display text-[28px] leading-tight font-semibold tracking-tight text-ink;
+    @apply mt-12 mb-4 font-display text-[26px] leading-tight font-extrabold tracking-tight text-ink;
   }
   .prose-article ul {
-    @apply mb-6 list-disc space-y-2 pl-6 text-[17px] leading-8 text-ink-2 marker:text-tang-500;
+    @apply mb-6 list-disc space-y-2 pl-6 text-[17px] leading-8 text-ink-2 marker:text-brand-600;
   }
   .prose-article strong {
     @apply font-bold text-ink;
@@ -240,7 +246,7 @@ body {
   animation: pig-bob 2.4s ease-in-out infinite;
 }
 dialog.pig-window::backdrop {
-  background: rgb(23 21 43 / 0.55);
+  background: rgb(18 17 23 / 0.55);
   backdrop-filter: blur(2px);
 }
 @media (prefers-reduced-motion: reduce) {

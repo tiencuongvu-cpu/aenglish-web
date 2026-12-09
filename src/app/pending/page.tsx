@@ -17,11 +17,11 @@ export default async function PendingPage() {
       <div className="card-pop max-w-lg space-y-5 p-8 text-center sm:p-10">
         <div className="flex justify-center"><Logo /></div>
         <p className="font-hand text-3xl text-tang-600">{rejected ? "Sorry!" : "Thank you!"}</p>
-        <h1 className="font-display text-4xl font-semibold">{rejected ? "Your application wasn't approved" : `Nice to meet you, ${firstName(profile.full_name)}`}</h1>
+        <h1 className="font-display text-4xl font-bold">{rejected ? "Your application wasn't approved" : `Nice to meet you, ${firstName(profile.full_name)}`}</h1>
         <p className="text-ink-2">
           {rejected
-            ? "Unfortunately your teacher profile isn't a match for us right now. If you'd like to talk about it, please contact An English."
-            : "We've received your teacher application. The An English admin will review it soon. Once it's approved, sign in again to open the teacher area."}
+            ? "Unfortunately your teacher profile isn't a match for us right now. If you'd like to talk about it, please contact Aenglish."
+            : "We've received your teacher application. The Aenglish admin will review it soon. Once it's approved, sign in again to open the teacher area."}
         </p>
         <div className="flex justify-center gap-3">
           <Link href="/" className="btn-ghost">Back to home</Link>

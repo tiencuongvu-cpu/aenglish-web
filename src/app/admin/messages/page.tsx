@@ -39,7 +39,7 @@ export default async function Messages() {
             </div>
             <p className="mt-3 text-sm leading-6 whitespace-pre-wrap">{m.body}</p>
             <div className="mt-3 flex flex-wrap gap-2">
-              <a href={`mailto:${m.email}?subject=${encodeURIComponent("Re: your message to An English")}`} className="btn min-h-9 px-4">Reply by email</a>
+              <a href={`mailto:${m.email}?subject=${encodeURIComponent("Re: your message to Aenglish")}`} className="btn min-h-9 px-4">Reply by email</a>
               <form action={setMessageHandled.bind(null, m.id, !m.handled)}><button className="btn-soft">{m.handled ? "Mark as new" : "Mark as done"}</button></form>
               <form action={deleteMessage.bind(null, m.id)}><ConfirmButton message="Delete this message?">Delete</ConfirmButton></form>
             </div>

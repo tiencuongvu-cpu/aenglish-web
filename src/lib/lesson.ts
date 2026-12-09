@@ -1,5 +1,5 @@
 /**
- * The An English lesson format: plain text that teachers can type in the post editor.
+ * The Aenglish lesson format: plain text that teachers can type in the post editor.
  *
  *   (blank line)             starts a new block
  *   ## Heading               section heading

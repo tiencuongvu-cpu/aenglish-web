@@ -68,9 +68,9 @@ export default async function TeacherHome() {
             ["Waiting for marking", toMark ?? 0, toMark ? "bg-tang-100" : "bg-white"],
             ["Tasks set", assignments?.length ?? 0, "bg-lilac-100"],
           ].map(([label, n, bg]) => (
-            <div key={label as string} className={`rounded-3xl border-2 border-ink p-5 ${bg}`}>
+            <div key={label as string} className={`rounded-3xl border border-line p-5 ${bg}`}>
               <p className="text-sm font-bold text-mute">{label}</p>
-              <p className="mt-1 font-display text-4xl font-semibold">{n}</p>
+              <p className="mt-1 font-display text-4xl font-bold">{n}</p>
             </div>
           ))}
         </div>
@@ -83,13 +83,13 @@ export default async function TeacherHome() {
                 const col = levelColor(c.level);
                 const pct = completion.get(c.id);
                 return (
-                  <Link key={c.id} href={`/teacher/classes/${c.id}`} className="group overflow-hidden rounded-3xl border-2 border-ink bg-white transition hover:-translate-y-0.5 hover:shadow-[5px_5px_0_0_var(--color-ink)]">
-                    <div className={`flex items-center justify-between border-b-2 border-ink px-5 py-3 text-white ${col.solid}`}>
-                      <span className="font-display text-2xl font-semibold">{c.level}</span>
+                  <Link key={c.id} href={`/teacher/classes/${c.id}`} className="group overflow-hidden rounded-3xl border border-line bg-white transition hover:-translate-y-0.5 ">
+                    <div className={`flex items-center justify-between border-b border-line px-5 py-3 text-white ${col.solid}`}>
+                      <span className="font-display text-2xl font-bold">{c.level}</span>
                       <span className="rounded-lg bg-white/90 px-2 py-0.5 font-mono text-sm font-bold tracking-widest text-ink">{c.join_code}</span>
                     </div>
                     <div className="p-5">
-                      <p className="font-display text-xl font-semibold group-hover:text-brand-700">{c.name}</p>
+                      <p className="font-display text-xl font-bold group-hover:text-brand-700">{c.name}</p>
                       {c.description && <p className="mt-1 line-clamp-2 text-sm text-mute">{c.description}</p>}
                       <p className="mt-4 text-sm font-semibold">
                         {c.class_members?.[0]?.count ?? 0} students · {c.assignments?.[0]?.count ?? 0} tasks

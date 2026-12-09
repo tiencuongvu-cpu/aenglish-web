@@ -50,7 +50,8 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
   if (DEMO) return { ok: "Demo mode: accounts are not created. Sign in with a demo account instead." };
 
   const h = await headers();
-  const origin = h.get("origin") ?? `https://${h.get("host")}`;
+  // Behind Hostinger's proxy the host can be "localhost", so prefer the public site address.
+  const origin = process.env.NEXT_PUBLIC_SITE_URL || h.get("origin") || `https://${h.get("host")}`;
   const supabase = await createClient();
   const { data, error } = await supabase.auth.signUp({
     email,

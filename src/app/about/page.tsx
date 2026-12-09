@@ -1,3 +1,4 @@
+import AnAvatar from "@/components/AnAvatar";
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -79,7 +80,11 @@ export default function AboutPage() {
                   Every week we take one real story and turn it into a full lesson for every level. I hope it helps you enjoy English as much as I do.&rdquo;
                 </p>
               </blockquote>
-              <p className="mt-5 font-bold">An Vũ <span className="font-normal text-mute">· Founder and head teacher</span></p>
+              <div className="mt-5 flex flex-wrap items-center gap-3">
+                <AnAvatar size={52} />
+                <p className="font-bold">An Vũ <span className="font-normal text-mute">· Founder and head teacher</span></p>
+              </div>
+              <Link href="/library/hello-from-an-vu" className="btn btn-accent mt-5">Read An&apos;s hello letter →</Link>
             </div>
             <div>
               <p className="eyebrow">Our promise</p>

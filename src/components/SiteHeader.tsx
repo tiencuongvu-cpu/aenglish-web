@@ -7,6 +7,7 @@ const NAV: [string, string][] = [
   ["/level-test", "Level check"],
   ["/hall-of-fame", "Hall of Fame"],
   ["/teach", "Teach with us"],
+  ["/about", "About"],
 ];
 
 export default function SiteHeader() {
@@ -32,7 +33,7 @@ export default function SiteHeader() {
               </svg>
             </summary>
             <div className="card-pop absolute top-14 right-0 w-64 space-y-1 p-3">
-              {[...NAV, ["/about", "About us"], ["/contact", "Contact"]].map(([href, label]) => (
+              {[...NAV, ["/contact", "Contact"]].map(([href, label]) => (
                 <Link key={href} href={href} className="block rounded-xl px-3 py-2.5 font-semibold hover:bg-paper-2">
                   {label}
                 </Link>

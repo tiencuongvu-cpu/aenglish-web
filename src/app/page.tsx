@@ -1,3 +1,4 @@
+import AnAvatar from "@/components/AnAvatar";
 import Link from "next/link";
 import LevelChip from "@/components/LevelChip";
 import PostCard from "@/components/PostCard";
@@ -90,6 +91,17 @@ export default async function Home() {
         <section className="relative overflow-hidden bg-white">
           <div className="container-x relative grid items-center gap-14 py-14 lg:grid-cols-[1.1fr_1fr] lg:py-20">
             <div>
+              <Link
+                href="/library/hello-from-an-vu"
+                className="group mb-5 inline-flex items-center gap-3 rounded-full border border-line bg-white py-1.5 pr-4 pl-1.5 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] transition hover:border-tang-400"
+              >
+                <AnAvatar size={44} className="shrink-0 transition group-hover:rotate-[-6deg]" />
+                <span className="text-[15px] leading-tight">
+                  <span className="block font-bold text-ink">Hi, I&apos;m An! 👋</span>
+                  <span className="text-mute">Founder &amp; teacher · <span className="font-semibold text-brand-600 group-hover:underline">Read my hello →</span></span>
+                </span>
+              </Link>
+              <br />
               <p className="chip">
                 <span className="flex gap-0.5" aria-hidden="true">
                   {["bg-lv-a2", "bg-lv-b1", "bg-lv-b2", "bg-lv-c1"].map((c) => (

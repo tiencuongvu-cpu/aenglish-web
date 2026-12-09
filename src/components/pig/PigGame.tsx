@@ -52,7 +52,8 @@ async function api<T>(body: Record<string, unknown>): Promise<T> {
 function sayAloud(text: string, on: boolean) {
   if (!on) return;
   try {
-    speak(text, { pitch: 1.6, rate: 1 });
+    // Natural, clear voice at a slightly slower pace so learners can follow.
+    speak(text, { pitch: 1.05, rate: 0.9, accent: "en-US" });
   } catch {
     /* no voice available */
   }

@@ -55,6 +55,53 @@ harvest :: the time when crops are collected, or the crops themselves :: good ha
 ( ) Hunger has ended in most countries.
 ( ) Hunger rose in 2025.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? The number of hungry people fell for the third year in a row.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Hunger in 2025 was lower than before the COVID-19 pandemic.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Hunger fell fastest in South America.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? 645 million is more than six times the population of Vietnam.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("To understand these numbers…")
+( ) A new UN plan
+( ) Why food is expensive
+(x) The effect of the pandemic
+( ) Good harvests in Asia
+
+? Paragraph F ("Progress against hunger depends…")
+( ) Hunger in Vietnam
+( ) The end of hunger
+( ) Floods in 2025
+(x) The conditions for progress
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ About [[645 million]] people faced hunger in 2025.
+_ As a share of the world's population, hunger fell to [[7.8%|7.8 percent]] in 2025.
+_ During the pandemic, supply [[chains]] broke down.
+
 ## Grammar spot: "fewer" and "less"
 
 - **fewer** + countable nouns: 14 million **fewer** people
@@ -71,3 +118,16 @@ harvest :: the time when crops are collected, or the crops themselves :: good ha
 ## Write
 
 Write 80–120 words: "How my family avoids wasting food."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the number and share of people facing hunger worldwide (figures from the article). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Year | People facing hunger (millions) | Share of world population (%) |
+| 2022 | 688 | 8.6 |
+| 2024 | 659 | 8.1 |
+| 2025 | 645 | 7.8 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think that the main way to end world hunger is to produce more food. Others believe it is more important to reduce poverty and food waste. Discuss both views and give your own opinion.* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

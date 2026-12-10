@@ -53,6 +53,53 @@ set a precedent :: be the first example that others can follow later :: Supporte
 ( ) because they are easy to see
 ( ) because they live for a long time
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Stingless bees are older than many other bee species on Earth.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Stingless bees were brought to the Americas by Europeans.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Stingless bees produce more honey than European honeybees.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Supporters hope other insects may receive similar protection in future.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("However, the bees are in trouble…")
+(x) Threats to a valuable species
+( ) How the bees make honey
+( ) Why Europeans prefer honeybees
+( ) A law to protect all insects
+
+? Paragraph E ("Giving the bees legal rights…")
+(x) What legal protection can do
+( ) A new list of threatened animals
+( ) The danger of pesticides
+( ) Bees that cannot sting
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Stingless bees are among the most important [[pollinators]] in the Amazon.
+_ Indigenous communities have kept the bees for their [[honey]] for centuries.
+_ The bees must compete with other [[bee species]] for food.
+
 ## Grammar spot: the passive with "be given"
 
 We use the passive when the action is more important than the person who does it.
@@ -71,3 +118,17 @@ We use the passive when the action is more important than the person who does it
 ## Write
 
 Write 80–120 words: "One animal in my country that needs more protection, and why."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the main threats to pollinating insects reported by researchers in four regions (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Region | Habitat loss (%) | Pesticides (%) | Climate change (%) |
+| South America | 45 | 25 | 30 |
+| Europe | 30 | 40 | 30 |
+| Africa | 50 | 15 | 35 |
+| Asia | 40 | 35 | 25 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people believe that animals and nature should have legal rights, just like people. Others think laws should only protect humans. Discuss both views and give your own opinion.* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

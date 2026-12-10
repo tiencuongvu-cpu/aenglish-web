@@ -72,7 +72,7 @@ const SECTIONS: Record<string, Section> = {
   levels: {
     list: {
       item: [
-        { k: "code", label: "Level code", type: "select", options: [["A2", "A2"], ["B1", "B1"], ["B2", "B2"], ["C1", "C1"]] },
+        { k: "code", label: "Level code", type: "select", options: [["A1", "A1"], ["A2", "A2"], ["B1", "B1"], ["B2", "B2"], ["C1", "C1"], ["C2", "C2"]] },
         { k: "name", label: "Name", type: "text" },
         { k: "tagline", label: "Tagline", type: "text" },
         { k: "who", label: "Who it is for", type: "textarea" },

@@ -86,7 +86,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                 <ListenBar text={listenText} />
               </div>
             )}
-            <LessonBody blocks={blocks} dropCap={post.kind === "news"} />
+            <LessonBody blocks={blocks} dropCap={post.kind === "news"} letters={post.kind === "news"} />
           </article>
 
           <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">

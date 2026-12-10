@@ -3,15 +3,9 @@ import PostCard from "@/components/PostCard";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { createClient } from "@/lib/supabase/server";
+import { CEFR, levelColor, levelsCovered } from "@/lib/format";
 import { KIND_LABEL, type Post } from "@/lib/posts";
 
-const ORDER = ["A2", "B1", "B2", "C1"];
-/** "B1–C1" covers B1, B2 and C1. */
-function levelsCovered(l: string | null) {
-  const [a, b] = (l ?? "").split(/[–-]/).map((x) => ORDER.indexOf(x.trim()));
-  if (a < 0) return [];
-  return ORDER.slice(a, (b >= a ? b : a) + 1);
-}
 
 export const metadata = { title: "Lesson library" };
 
@@ -25,7 +19,7 @@ type SP = { type?: string; level?: string; q?: string };
 export default async function LibraryPage({ searchParams }: { searchParams: Promise<SP> }) {
   const sp = await searchParams;
   const kind = sp.type === "news" || sp.type === "blog" || sp.type === "shoutout" ? sp.type : null;
-  const level = ["A2", "B1", "B2", "C1"].includes(sp.level ?? "") ? sp.level! : null;
+  const level = (CEFR as readonly string[]).includes(sp.level ?? "") ? sp.level! : null;
   const q = (sp.q ?? "").trim().slice(0, 60);
 
   const supabase = await createClient();
@@ -48,7 +42,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
   const thisYear = String(new Date().getFullYear());
 
   const intro: Record<string, string> = {
-    news: "One real story every week, rewritten for your level, with vocabulary, a quiz and speaking and writing tasks.",
+    news: "Two lessons every week from A1 to C2, built on real stories and IELTS themes, with vocabulary, a quiz and speaking and writing tasks.",
     blog: "Study methods, exam strategies and practical advice from our teachers.",
     shoutout: "The students who made us proud this week.",
   };
@@ -94,12 +88,13 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
             </div>
             <div className="mt-4 flex flex-wrap items-center gap-2 text-sm font-semibold">
               <span className="text-mute">Level:</span>
-              {[null, "A2", "B1", "B2", "C1"].map((l) => (
+              {[null, ...CEFR].map((l) => (
                 <Link
                   key={l ?? "all"}
                   href={href({ level: l ?? undefined })}
                   className={`rounded-full px-3 py-1 transition ${level === l ? "bg-brand-600 text-white" : "bg-paper-2 hover:bg-line"}`}
                 >
+                  {l && <span className={`mr-1.5 inline-block h-2 w-2 rounded-full ${levelColor(l).solid}`} aria-hidden="true" />}
                   {l ?? "All"}
                 </Link>
               ))}

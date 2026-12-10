@@ -2,13 +2,22 @@
 
 export const LEVEL_INFO = [
   {
+    code: "A1",
+    name: "Beginner",
+    tagline: "Your first steps in English",
+    who: "Complete beginners, young learners and adults starting again from zero.",
+    exams: "A1 Movers, first steps towards IELTS",
+    can: ["Understand short, simple texts about everyday life", "Introduce yourself and ask and answer simple questions", "Write short sentences about yourself, your family and your day"],
+    week: ["A1 version of the story in short sentences", "8 key words with audio", "Simple IELTS-style True / False / Not Given starter", "20–40 word writing task"],
+  },
+  {
     code: "A2",
     name: "Elementary",
     tagline: "Rebuild your foundations",
     who: "Lower-secondary students and adults coming back to English.",
     exams: "A2 Key, A2 Flyers",
     can: ["Understand short notices, messages and simple news", "Talk about your family, school, hobbies and plans", "Write a short email about your day"],
-    week: ["A2 version of the news story", "10 key words with pictures and audio", "25–50 word writing task", "1-minute speaking recording"],
+    week: ["A2 version of the story", "10 key words with audio", "IELTS-style reading starter: True / False / Not Given", "50–80 word writing task and a 1-minute recording"],
   },
   {
     code: "B1",
@@ -17,7 +26,7 @@ export const LEVEL_INFO = [
     who: "Students who want to use English for study, travel and work.",
     exams: "B1 Preliminary, IELTS 4.5–5.0",
     can: ["Follow the main points of a news report", "Describe experiences and give reasons for your opinions", "Write a 100-word article, email or story"],
-    week: ["B1 version of the news story", "Vocabulary and a grammar spot", "100-word article or email", "IELTS Part 2 style recording"],
+    week: ["B1 version of the story", "IELTS Academic reading: True / False / Not Given and sentence completion", "IELTS Writing Task 1 and Task 2 practice (shorter versions)", "IELTS Part 2 style recording"],
   },
   {
     code: "B2",
@@ -26,7 +35,7 @@ export const LEVEL_INFO = [
     who: "University entrance, graduation requirements and study abroad.",
     exams: "B2 First, IELTS 5.5–6.5",
     can: ["Understand the main ideas of complex articles", "Argue for and against in a discussion", "Write a clear, well-organised 250-word essay"],
-    week: ["B2 version of the news story", "Use of English practice", "IELTS Writing Task 2 essay", "IELTS Part 3 discussion recording"],
+    week: ["B2 version of the story", "IELTS Academic reading: headings, True / False / Not Given, completion", "IELTS Writing Task 1 report and Task 2 essay", "IELTS Part 3 discussion recording"],
   },
   {
     code: "C1",
@@ -35,14 +44,23 @@ export const LEVEL_INFO = [
     who: "Academic writing, research, scholarships and band 7.0+.",
     exams: "C1 Advanced, IELTS 7.0+",
     can: ["Understand long, demanding texts and what is only implied", "Express ideas fluently without searching for words", "Write detailed, well-structured essays on complex topics"],
-    week: ["Original-level C1 article", "Advanced collocations and paraphrasing", "Band 7+ essay with detailed feedback", "Extended discussion recording"],
+    week: ["Original-level C1 article", "Full IELTS Academic reading set: headings, Yes / No / Not Given, summary", "Band 7+ Task 1 report and Task 2 essay with detailed feedback", "Extended discussion recording"],
+  },
+  {
+    code: "C2",
+    name: "Proficiency",
+    tagline: "Master English like an expert",
+    who: "Band 8.0–9.0 candidates, postgraduate study, teaching and professional writing.",
+    exams: "C2 Proficiency, IELTS 8.0–9.0",
+    can: ["Understand virtually everything you read, including dense academic texts", "Express fine shades of meaning precisely and naturally", "Write complex, persuasive essays and reports in a natural academic style"],
+    week: ["Long academic-style article on an IELTS theme", "Band 8–9 reading set with tricky distractors", "Task 1 and Task 2 writing with band 9 model ideas", "Debate-style speaking with precise, nuanced language"],
   },
 ] as const;
 
 export const WEEKLY_LOOP = [
-  { n: "01", t: "Read", d: "One real news story, rewritten for your level. Press Listen to hear it read aloud.", c: "bg-lime-300" },
+  { n: "01", t: "Read", d: "Two stories a week on IELTS themes, written for your level from A1 to C2. Press Listen to hear it read aloud.", c: "bg-lime-300" },
   { n: "02", t: "Learn", d: "Key words with meanings and examples, plus one grammar point from the story.", c: "bg-sky-300" },
-  { n: "03", t: "Check", d: "Quick quiz questions that mark themselves, so you know you understood.", c: "bg-butter-300" },
+  { n: "03", t: "Check", d: "Quiz and IELTS Academic reading questions that mark themselves: True / False / Not Given, headings and gap fills.", c: "bg-butter-300" },
   { n: "04", t: "Speak & write", d: "Record your answer and write your task right on the website.", c: "bg-lilac-300" },
   { n: "05", t: "Get feedback", d: "Your teacher marks your work. Your dashboard shows your strengths and next steps.", c: "bg-tang-400" },
 ] as const;
@@ -50,7 +68,7 @@ export const WEEKLY_LOOP = [
 export const FAQ = [
   {
     q: "What level do I need to start?",
-    a: "Classes run from A2 (Elementary) to C1 (Advanced). Not sure where you are? Take the free 3-minute level check and we will suggest a class.",
+    a: "Classes run at all six CEFR levels, from A1 (Beginner) to C2 (Proficiency). Not sure where you are? Take the free 3-minute level check and we will suggest a class.",
   },
   {
     q: "Is Aenglish an official Cambridge or IELTS centre?",
@@ -84,8 +102,11 @@ export const WORD_OF_THE_WEEK = {
   slug: "teaching-the-teachers-ai-colombia",
 };
 
-/** Level check: 12 questions from A2 to C1. Written by Aenglish. */
+/** Level check: 18 questions from A1 to C2 (three per level, easiest first). Written by Aenglish. */
 export const LEVEL_TEST = [
+  { q: "Hello! My name ___ Linh.", o: ["am", "is", "are", "be"], a: 1 },
+  { q: "There are three ___ on the table.", o: ["book", "books", "a book", "bookes"], a: 1 },
+  { q: "___ you like coffee?", o: ["Are", "Is", "Do", "Does"], a: 2 },
   { q: "She ___ to school by bus every day.", o: ["go", "goes", "going", "is go"], a: 1 },
   { q: "There aren't ___ apples left in the fridge.", o: ["some", "any", "no", "a"], a: 1 },
   { q: "I ___ my homework yet.", o: ["didn't finish", "haven't finished", "don't finish", "wasn't finish"], a: 1 },
@@ -98,13 +119,20 @@ export const LEVEL_TEST = [
   { q: "The minister's comments were widely ___ as a change in policy.", o: ["interpreted", "translated", "explained", "expressed"], a: 0 },
   { q: "Had the funding been approved earlier, the project ___ by now.", o: ["would finish", "would have been finished", "will be finished", "had finished"], a: 1 },
   { q: "She is ___ the most qualified candidate we have interviewed.", o: ["by far", "so far", "far from", "as far"], a: 0 },
+  { q: "The report's conclusions, while not ___ wrong, are open to question.", o: ["strictly", "outright", "barely", "utterly"], a: 1 },
+  { q: "Little ___ that the decision would cost him his career.", o: ["he realised", "did he realise", "he did realise", "realised he"], a: 1 },
+  { q: "Her argument doesn't ___ water: the figures contradict it.", o: ["hold", "keep", "carry", "bear"], a: 0 },
 ] as const;
 
-export function levelFromScore(score: number) {
-  if (score <= 3) return "A2";
-  if (score <= 6) return "B1";
-  if (score <= 9) return "B2";
-  return "C1";
+/** Six bands for six levels: share of right answers -> CEFR level. */
+export function levelFromScore(score: number, total: number = LEVEL_TEST.length) {
+  const r = total ? score / total : 0;
+  if (r < 0.2) return "A1";
+  if (r < 0.4) return "A2";
+  if (r < 0.6) return "B1";
+  if (r < 0.75) return "B2";
+  if (r < 0.9) return "C1";
+  return "C2";
 }
 
 /** Contact details shown on /contact and in the footer. Change the email once the aenglish.online mailbox is set up. */

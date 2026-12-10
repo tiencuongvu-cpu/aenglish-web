@@ -53,6 +53,53 @@ platform :: a website or app where people share content :: use their platforms f
 ( ) Influencers should stop streaming.
 ( ) Only famous people can raise money.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? The livestream raised money for children with cancer.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? The livestream lasted for one day only.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Piotr Hancke shaved his own head during the stream.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The stream raised more than three times the previous record.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("The stream grew and grew…")
+( ) Children in hospital
+( ) Why influencers are rich
+( ) A record from Guinness
+(x) A nine-day national event
+
+? Paragraph E ("Why was it so successful?…")
+( ) Celebrities who refused
+( ) How to start a livestream
+( ) The problem with social media
+(x) The power of community
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The stream started on 17 [[April]].
+_ Participants shaved their heads to show [[solidarity]] with children.
+_ The total was more than [[76 million|76,000,000]] US dollars.
+
 ## Grammar spot: "kept + -ing" for repeated or continuing actions
 
 - Viewers **kept donating**.
@@ -69,3 +116,17 @@ platform :: a website or app where people share content :: use their platforms f
 ## Write
 
 Write 80–120 words: plan an online event to raise money for a cause you care about.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the money raised by four charity livestreams, in million US dollars (the first figure is from the article; others are practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Livestream | Country | Days | Money raised (USD million) |
+| Stream A | Poland | 9 | 76 |
+| Stream B | Country X | 3 | 22 |
+| Stream C | Country Y | 2 | 15 |
+| Stream D | Country Z | 1 | 6 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think social media does more harm than good to society. Others believe it can be a powerful force for good. Discuss both views and give your own opinion.* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

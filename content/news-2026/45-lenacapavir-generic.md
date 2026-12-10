@@ -53,6 +53,60 @@ obstacle :: something that makes progress difficult :: one of the biggest obstac
 ( ) new laws in the US
 ( ) daily pills
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Lenacapavir is needed only twice a year.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? The generic version is expected to cost about 400 US dollars per year.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? The generic drug will be made in India.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The generic drug will be available in 120 countries.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Yes / No / Not Given.** Do the following statements agree with the views of the writer? Choose **YES** if the statement agrees with the views of the writer, **NO** if it contradicts them, or **NOT GIVEN** if it is impossible to say what the writer thinks about this.
+
+? The writer thinks low price alone is enough to end AIDS.
+( ) YES
+(x) NO
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("The challenge has been price…")
+(x) A huge difference in cost
+( ) Clinics in Africa
+( ) A new pill
+( ) How the injection works
+
+? Paragraph E ("A generic drug contains…")
+( ) Public trust
+( ) HIV treatment today
+( ) Patents in the United States
+(x) What generic medicines are
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The brand-name drug costs around [[28,000|28000]] US dollars per year in the US.
+_ The UN says lenacapavir could help end the AIDS [[epidemic]] by 2030.
+_ Clinics, trained staff and public [[trust]] are also needed.
+
 ## Grammar spot: "What makes X special is …"
 
 - **What makes** lenacapavir **special is that** it is needed only twice a year.
@@ -69,3 +123,15 @@ obstacle :: something that makes progress difficult :: one of the biggest obstac
 ## Write
 
 Write 150–180 words: "Should life-saving medicines be cheap for everyone? Give your opinion."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the yearly cost per person of an HIV prevention injection (figures from the article). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Version | Cost per person per year (USD) | Doses per year |
+| Brand-name (US price) | 28,000 | 2 |
+| Generic | 40 | 2 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Pharmaceutical companies should be allowed to charge high prices for new medicines because research is very expensive. To what extent do you agree or disagree?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Band 7 tip: in Task 1, group the data and compare it rather than listing every number. In Task 2, keep one clear position from the introduction to the conclusion and use precise vocabulary from the article.

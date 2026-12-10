@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: { siteName: "Aenglish", type: "website", locale: "en_GB" },
   title: { default: "Aenglish – Learn English from the news, every week", template: "%s · Aenglish" },
   description:
-    "CEFR-aligned English classes (A2–C1) built around real news stories. Weekly lessons, teacher feedback on your speaking and writing, and a dashboard that shows your progress.",
+    "CEFR-aligned English classes from A1 to C2 built around real stories and IELTS themes. Two lessons a week with IELTS Academic practice, teacher feedback on your speaking and writing, and a dashboard that shows your progress.",
 };
 
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

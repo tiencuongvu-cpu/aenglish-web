@@ -53,6 +53,53 @@ reliable :: that you can trust to work well :: The supply is more reliable.
 ( ) It makes electricity free.
 ( ) It stops storms.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Ten countries agreed to cooperate on building offshore wind farms.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Wind is usually weaker at sea than on land.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? The United Kingdom will build more turbines than any other country in the plan.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The plan aims to add 5 gigawatts of new capacity every year from 2031 to 2040.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("Companies are involved too…")
+(x) Business promises and investment
+( ) A plan for 143 million homes
+( ) The danger of storms
+( ) How cables are laid
+
+? Paragraph E ("Why work together?…")
+( ) The history of the North Sea
+( ) Wind turbines on land
+( ) Countries that refused to join
+(x) The benefits of sharing power
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The farms will be connected to the countries through cables under the [[water|sea]].
+_ Businesses promised to create [[91,000|91000]] jobs.
+_ Some describe the plan as a clean energy [[reservoir]] for the region.
+
 ## Grammar spot: "enough" + noun / + for
 
 - **enough electricity for** 143 million homes
@@ -70,3 +117,17 @@ reliable :: that you can trust to work well :: The supply is more reliable.
 ## Write
 
 Write 80–120 words: "The best place in my country for clean energy, and why."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the planned offshore wind capacity of the North Sea countries (100 GW target from the article; yearly figures are practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Year | Total capacity (GW) |
+| 2025 | 35 |
+| 2030 | 50 |
+| 2035 | 75 |
+| 2040 | 100 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people believe that countries should cooperate to solve environmental problems, while others think each nation should solve its own problems. Discuss both views and give your own opinion.* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

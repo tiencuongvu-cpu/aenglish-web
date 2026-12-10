@@ -53,6 +53,53 @@ engineer :: a person who designs machines or buildings :: help engineers choose 
 (x) Use good design, such as letting air cool the panels.
 ( ) Replace panels every ten years.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? The panels in the study started working more than 30 years ago.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Most of the old panels produced less than half of their original power.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? The study looked at solar panels in Vietnam.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Panels in cooler places lost power more slowly.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("The researchers also found…")
+( ) Panels in Vietnam
+( ) The price of new panels
+( ) A surprising failure
+(x) The effect of heat
+
+? Paragraph E ("Why does this matter?…")
+( ) The history of solar power
+(x) Saving money and choosing locations
+( ) Why panels break
+( ) How to clean solar panels
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Most companies promise that panels will last 25 to [[30]] years.
+_ The panels lost about a quarter of one [[percent|per cent]] of their power each year.
+_ Good design, such as space for [[air]] to cool the panels, helps them last longer.
+
 ## Grammar spot: "still" for things that continue
 
 - The panels **still** produce more than 80% of their power.
@@ -69,3 +116,17 @@ engineer :: a person who designs machines or buildings :: help engineers choose 
 ## Write
 
 Write 60–100 words about something you own that has lasted a long time.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows how much power four solar systems produced after 30 years compared with when they were new (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| System | Location | Power after 30 years (%) |
+| 1 | Low, hot valley | 78 |
+| 2 | City | 82 |
+| 3 | Hills | 85 |
+| 4 | High mountains | 90 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think that every new house should have solar panels on the roof. Do the advantages of this outweigh the disadvantages?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

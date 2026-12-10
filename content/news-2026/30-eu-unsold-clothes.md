@@ -55,6 +55,53 @@ transparency :: being open and honest so others can see what you do :: The law b
 ( ) Clothes will become free.
 ( ) It will have no effect at all.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? The new EU law took effect in July.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Companies may still destroy unsold clothes if they are simply out of fashion.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? The law will be extended to small shops in 2030.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Companies must keep records for at least five years.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("Instead, companies must find other ways…")
+( ) The history of fashion
+( ) Making clothes in Asia
+( ) Exceptions to the law
+(x) Alternatives to destruction
+
+? Paragraph E ("The law also brings more transparency…")
+( ) The price of T-shirts
+( ) Why charities refuse
+(x) New reporting rules
+( ) Fake products
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Companies can sell extra stock at a [[discount]].
+_ Destroying products is allowed if they are [[unsafe]] or fake.
+_ Making clothes uses huge amounts of water, energy and [[raw materials]].
+
 ## Grammar spot: modal verbs for rules
 
 - Companies **must** publish yearly reports. (it is required)
@@ -72,3 +119,17 @@ transparency :: being open and honest so others can see what you do :: The law b
 ## Write
 
 Write 80–120 words: "My shopping habits, and one change I could make."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows what happened to unsold clothes from a fashion company before and after a new law (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Destination of unsold clothes | Before the law (%) | After the law (%) |
+| Destroyed | 30 | 2 |
+| Sold at a discount | 40 | 55 |
+| Sold in other markets | 20 | 25 |
+| Donated to charity | 10 | 18 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Fashion companies encourage people to buy new clothes very often. What problems does this cause, and what can be done to reduce them?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

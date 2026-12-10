@@ -53,6 +53,53 @@ outbreak :: a sudden start of a disease among many people :: measles outbreaks c
 ( ) Gavi will stop its work.
 ( ) Measles has been eradicated.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Measles is one of the most contagious diseases known.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? All African countries added a second dose of measles vaccine before 2000.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Gavi pays for all measles vaccines in Africa.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Coverage of the second dose rose from 5% to 55% between 2000 and 2024.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("Between 2000 and 2024…")
+(x) Why a second dose matters
+( ) Keeping vaccines cold
+( ) A disease of adults
+( ) A target reached
+
+? Paragraph E ("Behind these numbers…")
+(x) The practical work of vaccination
+( ) Why parents refuse
+( ) The history of measles
+( ) A new vaccine
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Higher coverage prevented [[19.5 million]] measles-related deaths since 2000.
+_ More than 500 million children were protected through [[routine vaccination]].
+_ Measles cases have fallen by [[40%|40 percent]].
+
 ## Grammar spot: "As a result," for consequences
 
 - Coverage increased. **As a result**, measles deaths halved.
@@ -69,3 +116,17 @@ outbreak :: a sudden start of a disease among many people :: measles outbreaks c
 ## Write
 
 Write 150–180 words: a short leaflet for parents explaining why the second dose of a vaccine matters.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows second-dose measles vaccine coverage in Africa (2000 and 2024 from the article; other years are practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Year | Second-dose coverage (%) |
+| 2000 | 5 |
+| 2008 | 15 |
+| 2016 | 32 |
+| 2024 | 55 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think vaccination should be compulsory for all children. Others believe parents should be free to decide. Discuss both views and give your own opinion.* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Band 7 tip: in Task 1, group the data and compare it rather than listing every number. In Task 2, keep one clear position from the introduction to the conclusion and use precise vocabulary from the article.

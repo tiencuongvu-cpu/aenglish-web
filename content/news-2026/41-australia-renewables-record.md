@@ -55,6 +55,53 @@ transmission line :: a large cable that carries electricity over long distances 
 (x) Ordinary people can play a big part in the energy change.
 ( ) Records are not important.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Solar and wind supplied a record 80.4% of demand over one weekend.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Rooftop solar provided more than half of all power for the whole weekend.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Most Australian households with solar panels also have batteries.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Renewable energy provides about 44% of Australia's electricity on average.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("Rooftop solar is a big part of the story…")
+( ) A new minister
+(x) The role of ordinary households
+( ) Big batteries
+( ) Coal in Australia
+
+? Paragraph F ("But there is still a long way to go…")
+( ) Cheaper electricity bills
+( ) Why the weekend was sunny
+( ) Wind farms in the cities
+(x) Storage and power lines still needed
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ More than [[4.3 million]] households have solar panels on their roofs.
+_ Australia must build more [[storage]], like big batteries.
+_ It needs more [[transmission lines]] to carry electricity to the cities.
+
 ## Grammar spot: "so ... that" for results
 
 - Homes produce **so much** electricity **that** they help power their neighbours.
@@ -71,3 +118,18 @@ transmission line :: a large cable that carries electricity over long distances 
 ## Write
 
 Write 80–120 words: "How my family uses electricity, and how we could save some."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the sources of electricity on Australia's national grid on an average day and during the record weekend (renewable totals from the article; the split is practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Source | Average day (%) | Record weekend (%) |
+| Rooftop solar | 15 | 38 |
+| Large solar farms | 10 | 17 |
+| Wind | 15 | 25.4 |
+| Hydro and other renewables | 4 | 0 |
+| Coal and gas | 56 | 19.6 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think every household should produce its own electricity, for example with solar panels. Do the advantages of this outweigh the disadvantages?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

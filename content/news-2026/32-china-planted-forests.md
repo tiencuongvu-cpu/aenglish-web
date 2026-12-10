@@ -53,6 +53,53 @@ degraded :: damaged and in worse condition than before :: degraded land
 ( ) Natural forests grow faster at first.
 ( ) Trees should be planted near running tracks.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? The Great Green Wall programme began in 1978.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Planted forests grew more slowly than natural forests in the study.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Most of the trees planted in China are pine trees.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The growth of planted forests declines after about 40 years.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("There is a catch, however…")
+( ) The history of the deserts
+( ) Critics are wrong
+(x) Limits to fast growth
+( ) Why leaves capture carbon
+
+? Paragraph F ("For policymakers, the lesson…")
+(x) Combining protection and planting
+( ) Natural forests in Europe
+( ) Stop planting trees
+( ) A new desert
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Around [[66 billion]] trees have been planted.
+_ Leaves capture carbon dioxide through [[photosynthesis]].
+_ Natural forests are more diverse and more [[stable]].
+
 ## Grammar spot: "In other words," to rephrase
 
 - Growth declines after 40 years. **In other words**, planted forests may be sprinters.
@@ -69,3 +116,18 @@ degraded :: damaged and in worse condition than before :: degraded land
 ## Write
 
 Write 150–180 words: "Planting trees is not enough." Do you agree?
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the growth in leaf area of planted and natural forests of different ages (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Forest age (years) | Planted forests: yearly leaf area growth (%) | Natural forests: yearly leaf area growth (%) |
+| 0–10 | 9.5 | 5.0 |
+| 10–20 | 7.0 | 4.5 |
+| 20–30 | 4.0 | 3.5 |
+| 30–40 | 1.5 | 2.5 |
+| over 40 | -0.5 | 2.0 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Planting trees is the most effective way for individuals and governments to fight climate change. To what extent do you agree or disagree?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Band 7 tip: in Task 1, group the data and compare it rather than listing every number. In Task 2, keep one clear position from the introduction to the conclusion and use precise vocabulary from the article.

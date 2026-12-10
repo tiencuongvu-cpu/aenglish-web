@@ -53,6 +53,53 @@ entertain :: to give people enjoyment :: The goal is not to entertain visitors.
 (x) 56 years
 ( ) 405 years
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? The sanctuary is near the border with Spain.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? The sanctuary will be open to the public like a zoo.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Julie performed in circuses in several countries.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? About 600 elephants are kept in captivity in Europe.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("The sanctuary starts with 28 hectares…")
+( ) A popular tourist attraction
+(x) Size, plans and purpose
+( ) Food for the elephants
+( ) The first two residents
+
+? Paragraph E ("The need is real…")
+( ) Elephants in the savanna
+(x) Evidence about life in captivity
+( ) How zoos make money
+( ) A new law in Portugal
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The sanctuary is built on a former [[cattle ranch]].
+_ Kariba lived [[alone]] in a zoo in Belgium.
+_ Female African elephants lived 56 years on average in the [[wild]].
+
 ## Grammar spot: "Unlike ..., ..." for contrast
 
 - **Unlike** a zoo, the sanctuary is not open to the public.
@@ -69,3 +116,16 @@ entertain :: to give people enjoyment :: The goal is not to entertain visitors.
 ## Write
 
 Write 100–130 words: "Are zoos good or bad for animals?" Give your opinion and two reasons.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the average lifespan of female African elephants in different conditions (zoo and wild figures from the article; the sanctuary figure is practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Living conditions | Average lifespan (years) |
+| Zoo | 17 |
+| Sanctuary (estimate) | 40 |
+| Wild | 56 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think zoos should be closed because it is wrong to keep animals in captivity. Others believe zoos are important for education and conservation. Discuss both views and give your own opinion.* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

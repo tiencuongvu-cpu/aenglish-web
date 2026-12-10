@@ -55,6 +55,53 @@ value :: to think something is important :: They learn to value the turtles.
 ( ) because the women are too busy
 ( ) to sell turtles
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? The turtle women belong to the Siekopai people.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? There are twelve women in the group.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? The turtle women are paid by the government.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? In the 2025–26 season, 208 baby turtles hatched.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("Without this help…")
+( ) A new river
+( ) Turtles in Siekopai food
+( ) How turtles swim
+(x) Dangers to turtle eggs
+
+? Paragraph G ("Involving children is an important part…")
+(x) Teaching the next generation
+( ) Why floods happen
+( ) A school by the river
+( ) Turtle soup
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The women live on the banks of the [[Aguarico]] River.
+_ They carry the eggs to a protected place where they can [[incubate]] safely.
+_ The women collected [[235]] eggs in the 2025–26 season.
+
 ## Grammar spot: second conditional ideas with "would"
 
 Use **would** for imagined results.
@@ -73,3 +120,17 @@ Use **would** for imagined results.
 ## Write
 
 Write 80–120 words: a diary entry from a day helping the turtle women.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the number of turtle eggs collected and baby turtles hatched by a community project (2025–26 from the article; earlier seasons are practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Season | Eggs collected | Turtles hatched |
+| 2022–23 | 150 | 120 |
+| 2023–24 | 190 | 160 |
+| 2024–25 | 210 | 185 |
+| 2025–26 | 235 | 208 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people believe that local communities, not governments, are best at protecting nature in their area. To what extent do you agree or disagree?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

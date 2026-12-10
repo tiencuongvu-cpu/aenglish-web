@@ -55,6 +55,53 @@ back-to-back :: one after another :: back-to-back heatwaves
 (x) The heatwaves show that climate change is a serious problem.
 ( ) Prices went up.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? In June 2026, solar produced 25% of the EU's electricity.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Spain produced almost half of its electricity from solar in June.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? France installed more solar panels than Germany in 2026.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Five years earlier, solar provided around 10% of EU electricity in sunny months.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("This growth has been very fast…")
+( ) Gas from Russia
+( ) Panels on rooftops only
+( ) Heatwaves in Europe
+(x) Rapid growth in five years
+
+? Paragraph F ("There is another reason…")
+( ) Lower emissions
+(x) Energy security after 2022
+( ) A record month
+( ) Solar in Hungary
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ In Hungary, almost [[half]] of electricity came from solar.
+_ Emissions from EU electricity fell by about one-[[fifth]] between 2020 and 2025.
+_ Europe had back-to-back [[heatwaves]] that summer.
+
 ## Grammar spot: fractions in English
 
 - a third (1/3), half (1/2), a quarter (1/4), one-fifth (1/5)
@@ -72,3 +119,17 @@ back-to-back :: one after another :: back-to-back heatwaves
 ## Write
 
 Write 80–120 words: "The pros and cons of putting solar panels on my school."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the share of electricity from solar power in June 2026 in the EU and three countries (figures from the article, rounded). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Area | Share of electricity from solar, June 2026 (%) |
+| EU average | 25 |
+| Germany | 35 |
+| Spain | 36 |
+| Hungary | 48 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think that countries should produce all their energy at home rather than importing it. Do the advantages of this outweigh the disadvantages?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

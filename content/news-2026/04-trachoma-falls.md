@@ -51,6 +51,53 @@ coordinated :: organised so that people work well together :: patient, coordinat
 ( ) better hygiene and clean water
 (x) eye tests on smartphones
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Trachoma is the world's leading infectious cause of blindness.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? The number of people needing help against trachoma rose between 2002 and 2025.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Most new trachoma cases today are found in children.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The fall in trachoma was caused by one major scientific discovery.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("The scale of the progress…")
+( ) How trachoma spreads
+(x) A dramatic fall in numbers
+( ) The cost of eye surgery
+( ) A new medicine
+
+? Paragraph D ("This was not the result…")
+( ) A disease that cannot be cured
+( ) Why funding is rising
+(x) A combination of methods
+( ) The work of one hospital
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Trachoma spreads where clean water and good [[sanitation]] are hard to find.
+_ In 2002, about [[1.5 billion]] people needed trachoma interventions.
+_ Programmes use surgery, [[antibiotics]] and better hygiene.
+
 ## Grammar spot: past perfect with "by"
 
 Use **had + past participle** for something completed before a point in the past.
@@ -69,3 +116,17 @@ Use **had + past participle** for something completed before a point in the past
 ## Write
 
 Write 120–150 words: a short news report about a health improvement in your country or city.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the number of people living in areas needing trachoma interventions, in millions (2002 and 2025 from the article; other years are practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Year | People at risk (millions) |
+| 2002 | 1,500 |
+| 2010 | 600 |
+| 2018 | 140 |
+| 2025 | 97.1 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think that rich countries should spend more money on health care in poorer countries. Others believe each country should look after its own people first. Discuss both views and give your own opinion.* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Band 7 tip: in Task 1, group the data and compare it rather than listing every number. In Task 2, keep one clear position from the introduction to the conclusion and use precise vocabulary from the article.

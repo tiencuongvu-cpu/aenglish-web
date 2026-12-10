@@ -53,6 +53,53 @@ political will :: the determination of leaders to act :: What is needed now is p
 ( ) It is too late to save any reefs.
 ( ) Governments should stop protecting reefs.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? The researchers combined 45,000 coral surveys with climate and ocean data.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? The new estimate of resilient reefs is smaller than earlier estimates.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Most resilient reefs are found in the Indian Ocean.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Coral reefs support around a quarter of all marine life.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("The finding matters because…")
+( ) Reefs in the Caribbean
+(x) Why reefs are so valuable
+( ) How coral bleaches
+( ) The global 30 by 30 goal
+
+? Paragraph D ("The researchers argue that the map…")
+(x) A guide for protection
+( ) A tourist map of reefs
+( ) Coral as food
+( ) The danger of storms
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Resilient reefs were found across 71 countries and 100 [[territories]].
+_ Resilient reefs could act as [[seed banks]] for damaged reefs.
+_ One author said what is needed now is political [[will]].
+
 ## Grammar spot: "despite" + noun / -ing
 
 - Reefs support a quarter of marine life, **despite covering** a tiny fraction of the ocean floor.
@@ -69,3 +116,17 @@ political will :: the determination of leaders to act :: What is needed now is p
 ## Write
 
 Write 150–180 words: an advertisement for responsible snorkelling or diving trips.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the area of climate-resilient coral reef identified in four ocean regions, in thousand square kilometres (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Region | Resilient reef area (thousand km²) | Share of region's reefs (%) |
+| Pacific | 78 | 22 |
+| Indian Ocean | 41 | 18 |
+| Caribbean and Atlantic | 29 | 25 |
+| Red Sea | 18 | 40 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people believe that it is already too late to save many natural ecosystems, so money should be spent on helping people adapt to climate change instead. To what extent do you agree or disagree?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Band 7 tip: in Task 1, group the data and compare it rather than listing every number. In Task 2, keep one clear position from the introduction to the conclusion and use precise vocabulary from the article.

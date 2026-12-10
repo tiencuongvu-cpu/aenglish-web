@@ -55,6 +55,53 @@ curious :: wanting to know or learn about something :: You only need curious eye
 (x) ordinary people helping scientists collect information
 ( ) a school subject
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? The Bug Hunt started in October 2025.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Only scientists can take part in the Bug Hunt.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Most observations are photos of spiders.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Asian honey bees were found near Brisbane.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("These records are very useful…")
+( ) Bugs in your home
+(x) Finding dangerous newcomers
+( ) Why bugs are small
+( ) How to take a photo
+
+? Paragraph G ("This kind of project…")
+(x) What citizen science means
+( ) A job for experts
+( ) Native bees
+( ) Fire ants on farms
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Invertebrates are small animals without a [[backbone]].
+_ The project has passed one [[million]] observations.
+_ Fire ants can sting people and damage [[farms]].
+
 ## Grammar spot: present perfect continuous
 
 Use **have/has been + -ing** for an activity that started in the past and continues now.
@@ -73,3 +120,17 @@ Use **have/has been + -ing** for an activity that started in the past and contin
 ## Write
 
 Write 50–80 words about an insect or small animal you found interesting.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the number of Bug Hunt observations by type of animal (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Type of animal | Observations |
+| Insects | 620,000 |
+| Spiders | 210,000 |
+| Snails and slugs | 90,000 |
+| Others | 80,000 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Should ordinary people help scientists by collecting information?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (A2–B1): this is real IELTS practice, so it is hard at your level. Aim for 80–120 words in Task 1 and 120–180 words in Task 2. Use short, clear sentences and words from this lesson.

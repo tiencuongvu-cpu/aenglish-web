@@ -38,12 +38,12 @@ const clone = <T,>(v: T): T => JSON.parse(JSON.stringify(v));
 export const DEFAULT_SETTINGS: Settings = {
   home: {
     announcement: "",
-    chip: "CEFR A2 to C1 · New lesson every week",
+    chip: "CEFR A1 to C2 · Two new lessons every week",
     headline: "Learn English from the news. Grow every week.",
     highlight: "news",
     subline:
-      "Every week, one real story rewritten for your level. Read it, hear it, learn the words, then speak and write about it. Your teacher marks your work, and your dashboard shows exactly how you are improving.",
-    ticker: ["Free 3-minute level check", "Classes from A2 to C1", "New: feed the pig in Pig Talk and get into the Hall of Fame"],
+      "Two new lessons every week, from A1 to C2, on real stories and IELTS topics. Read, listen, learn the words, try IELTS Academic questions, then speak and write about it. Your teacher marks your work, and your dashboard shows exactly how you are improving.",
+    ticker: ["Free 3-minute level check", "Classes from A1 to C2", "New: feed the pig in Pig Talk and get into the Hall of Fame"],
   },
   faq: clone(FAQ) as unknown as Faq,
   word: clone(WORD_OF_THE_WEEK),

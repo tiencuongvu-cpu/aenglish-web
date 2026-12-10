@@ -53,6 +53,53 @@ original :: the first, before others :: similar to the original Floreana tortois
 ( ) They eat all the plants.
 ( ) They live for 100 years.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Giant tortoises disappeared from Floreana in the 1840s.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Sailors took the tortoises because they wanted them as pets.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? The 158 young tortoises all came from the same mother.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Giant tortoises can live for more than 100 years.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("How is this possible…")
+( ) Why sailors were hungry
+(x) Breeding tortoises with the right family history
+( ) A new island for tortoises
+( ) A long sea journey
+
+? Paragraph E ("Scientists call giant tortoises…")
+( ) Tourists on Floreana
+( ) The danger of bushes
+( ) What tortoises eat in winter
+(x) How tortoises help other living things
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ In February, scientists put [[158]] young tortoises on the island.
+_ Scientists started to breed the tortoises in [[2017]].
+_ Tortoises carry [[seeds]] in their bodies.
+
 ## Grammar spot: past simple for finished events
 
 - In the 1840s, the tortoises **disappeared**.
@@ -70,3 +117,17 @@ original :: the first, before others :: similar to the original Floreana tortois
 ## Write
 
 Write 50–80 words about an animal that lives in your country.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the number of young giant tortoises released on an island each year (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Year | Tortoises released |
+| 2026 | 158 |
+| 2027 | 120 |
+| 2028 | 200 |
+| 2029 | 250 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think we should bring back animals to places where they lived in the past. Is this a good idea?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (A2–B1): this is real IELTS practice, so it is hard at your level. Aim for 80–120 words in Task 1 and 120–180 words in Task 2. Use short, clear sentences and words from this lesson.

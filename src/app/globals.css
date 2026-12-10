@@ -53,10 +53,12 @@
   --color-rose-500: #e83d72;
 
   /* CEFR levels */
+  --color-lv-a1: #f08c00;
   --color-lv-a2: #22b573;
   --color-lv-b1: #1e9be8;
   --color-lv-b2: #5b4bff;
   --color-lv-c1: #e83d72;
+  --color-lv-c2: #7a1fa2;
 }
 
 html {

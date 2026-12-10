@@ -23,9 +23,9 @@ export default function OgImage() {
             <span style={{ background: "#ffd659", padding: "0 14px" }}>Aim for the star.</span>
           </div>
         </div>
-        <div style={{ display: "flex", gap: 16, fontSize: 30, fontWeight: 700 }}>
-          {[["A2", "#22b573"], ["B1", "#1e9be8"], ["B2", "#5b4bff"], ["C1", "#e83d72"]].map(([l, c]) => (
-            <div key={l} style={{ background: c, color: "#fff", borderRadius: 14, padding: "8px 28px" }}>{l}</div>
+        <div style={{ display: "flex", gap: 12, fontSize: 30, fontWeight: 700 }}>
+          {[["A1", "#f08c00"], ["A2", "#22b573"], ["B1", "#1e9be8"], ["B2", "#5b4bff"], ["C1", "#e83d72"], ["C2", "#7a1fa2"]].map(([l, c]) => (
+            <div key={l} style={{ background: c, color: "#fff", borderRadius: 14, padding: "8px 20px" }}>{l}</div>
           ))}
           <div style={{ marginLeft: "auto", color: "#646370" }}>aenglish.online</div>
         </div>

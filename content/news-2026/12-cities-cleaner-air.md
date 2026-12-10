@@ -53,6 +53,53 @@ determined :: having decided to do something and not letting anything stop you :
 ( ) Only small cities can have clean air.
 ( ) Hanoi should copy San Francisco exactly.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Each city on the list cut two pollutants by more than 20% since 2010.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Nitrogen dioxide is produced mainly by factories near the sea.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? London was one of the 19 cities on the list.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Beijing reduced pollution from coal and industry.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("Some results stand out…")
+( ) The health cost of smog
+( ) A problem only in Asia
+(x) The biggest improvements
+( ) Why traffic grows
+
+? Paragraph D ("There was no single magic solution…")
+( ) Cities that failed
+(x) Several policies working together
+( ) One law that changed everything
+( ) Pollution from ships
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Fine particles can travel deep into the [[lungs]].
+_ San Francisco was the only city in the [[United States|US|USA]] to cut both pollutants by over 20%.
+_ Air pollution harms the heart and lungs and shortens millions of [[lives]] every year.
+
 ## Grammar spot: reducing relative clauses
 
 News writing often shortens relative clauses.
@@ -71,3 +118,17 @@ News writing often shortens relative clauses.
 ## Write
 
 Write 150–180 words: a letter to your city's leaders suggesting two ways to improve air quality.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the percentage fall in two air pollutants in four cities since 2010 (Beijing, Warsaw, Amsterdam and Rotterdam figures are rounded examples based on the article; practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| City | Fine particles (% fall) | Nitrogen dioxide (% fall) |
+| Beijing | 45 | 25 |
+| Warsaw | 42 | 22 |
+| Amsterdam | 25 | 41 |
+| Rotterdam | 23 | 43 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think the best way to reduce air pollution in cities is to ban private cars from city centres. To what extent do you agree or disagree?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Band 7 tip: in Task 1, group the data and compare it rather than listing every number. In Task 2, keep one clear position from the introduction to the conclusion and use precise vocabulary from the article.

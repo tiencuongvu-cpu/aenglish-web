@@ -36,7 +36,7 @@ export default function AboutPage() {
                 We teach English with one true story a week.
               </h1>
               <p className="mt-6 max-w-xl text-lg text-white/85">
-                Aenglish is a small online school from Vietnam for teenagers and adults, from A2 to C1. We believe the best way to learn a language is to use it for things that matter.
+                Aenglish is a small online school from Vietnam for teenagers and adults, from A1 to C2. We believe the best way to learn a language is to use it for things that matter.
               </p>
             </div>
             <figure className=" rounded-3xl border border-line bg-paper p-6 text-ink shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
@@ -77,7 +77,7 @@ export default function AboutPage() {
                   &ldquo;I started Aenglish while training to be an English teacher at the University of Languages and International Studies (ULIS), Vietnam National University, Hanoi. I wanted lessons that feel alive: about the world my students read about every day, at a level they can really use.
                 </p>
                 <p>
-                  Every week we take one real story and turn it into a full lesson for every level. I hope it helps you enjoy English as much as I do.&rdquo;
+                  Twice a week we take a real story or a big IELTS topic and turn it into a full lesson, from A1 to C2. I hope it helps you enjoy English as much as I do.&rdquo;
                 </p>
               </blockquote>
               <div className="mt-5 flex flex-wrap items-center gap-3">
@@ -113,7 +113,7 @@ export default function AboutPage() {
             </Link>
             <Link href="/courses" className="group rounded-3xl border border-line bg-sky-100 p-7 transition hover:-translate-y-1 ">
               <p className="font-display text-2xl font-bold">See the courses</p>
-              <p className="mt-2 text-ink-2">Four levels, one clear path.</p>
+              <p className="mt-2 text-ink-2">Six levels, one clear path.</p>
               <p className="mt-6 font-bold">Compare courses →</p>
             </Link>
             <Link href="/contact" className="group rounded-3xl border border-line bg-lilac-100 p-7 transition hover:-translate-y-1 ">

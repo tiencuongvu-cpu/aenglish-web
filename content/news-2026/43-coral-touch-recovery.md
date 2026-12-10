@@ -55,6 +55,53 @@ severe :: very serious or bad :: more frequent and more severe
 ( ) The results were wrong.
 ( ) They lost the coral.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? The discovery began by accident.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Bleaching happens when water becomes too cold.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? The coral in the experiment came from Australia.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? All five bleached pieces in contact with healthy coral recovered within seven weeks.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("Curious, the team decided…")
+( ) Why coral is white
+(x) A proper experiment
+( ) The end of the study
+( ) An accident in the tank
+
+? Paragraph F ("The discovery is exciting…")
+( ) Why scientists are careless
+(x) Hope, with caution
+( ) A method used in the ocean
+( ) Warmer water in labs
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Bleached coral loses the tiny [[algae]] that live inside it.
+_ The team took [[ten|10]] pieces of coral from the same colony.
+_ Normally, bleached coral can take months or even [[years]] to recover.
+
 ## Grammar spot: "To someone's surprise, …"
 
 - **To the researchers' surprise**, the coral began to recover.
@@ -71,3 +118,15 @@ severe :: very serious or bad :: more frequent and more severe
 ## Write
 
 Write 80–120 words: "A happy accident that happened to me."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the results of a coral experiment (the contact group is from the article; the comparison group is practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Group | Bleached pieces | Recovered within 7 weeks |
+| In contact with healthy coral | 5 | 5 |
+| Alone in the tank | 5 | 1 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Many important discoveries happen by accident. Does this mean that planning in scientific research is less important than people think?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

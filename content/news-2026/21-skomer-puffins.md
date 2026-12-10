@@ -51,6 +51,53 @@ relief :: a happy feeling when something bad does not happen :: The high number 
 ( ) It was very cold.
 ( ) Nobody counted last year.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Puffins have orange beaks.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? The puffins on Skomer were counted with drones.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Most puffins on Skomer are more than ten years old.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The 2025 record was 43,626 puffins.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("How do people count so many birds?…")
+( ) A new computer program
+( ) Puffins in the city
+( ) Flying over the island
+(x) Counting by hand
+
+? Paragraph E ("Puffins spend most of the year…")
+( ) Dead birds on beaches
+( ) A trip to Wales
+( ) How to take photos
+(x) Life at sea
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Skomer Island is off the coast of [[Wales]].
+_ The team counted [[52,019|52019]] puffins this year.
+_ Puffins only come to land to lay [[eggs]].
+
 ## Grammar spot: superlatives and records
 
 - the **highest** number ever
@@ -68,3 +115,18 @@ relief :: a happy feeling when something bad does not happen :: The high number 
 ## Write
 
 Write 50–80 words describing a bird or animal you have seen. What did it look like?
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the number of puffins counted on an island (2025 and 2026 figures from the article; earlier years are practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Year | Puffins counted |
+| 2020 | 38,000 |
+| 2022 | 41,500 |
+| 2024 | 40,200 |
+| 2025 | 43,626 |
+| 2026 | 52,019 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Many people like to visit places with wild animals and birds. Is this good or bad for the animals?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (A2–B1): this is real IELTS practice, so it is hard at your level. Aim for 80–120 words in Task 1 and 120–180 words in Task 2. Use short, clear sentences and words from this lesson.

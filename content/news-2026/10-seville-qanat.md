@@ -51,6 +51,53 @@ advantage :: something that makes one thing better than another :: The big advan
 ( ) It works only at night.
 ( ) It needs no water.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Seville can be one of the hottest cities in Europe in summer.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Qanats were first used in rainy countries in northern Europe.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? The CartujaQanat project cost more than ten million euros.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Air conditioning pumps hot air back onto the streets.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph B ("The project, called CartujaQanat…")
+(x) An old idea from the Middle East
+( ) Water from the mountains
+( ) The cost of air conditioning
+( ) How Seville became rich
+
+? Paragraph C ("Here is how Seville's version works…")
+(x) The cooling process step by step
+( ) A plan for Hanoi
+( ) Building new houses
+( ) Why Seville is hot
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The project is funded by the [[European Union|EU]].
+_ Water is cooled underground at [[night]].
+_ When the mist [[evaporates]], it takes heat from the air.
+
 ## Grammar spot: the present simple passive to explain a process
 
 - Water **is cooled** underground.
@@ -68,3 +115,16 @@ advantage :: something that makes one thing better than another :: The big advan
 ## Write
 
 Write 80–120 words explaining how something works, using the passive at least three times.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below compares the energy used by three ways of cooling a public square for one summer day (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Cooling method | Energy used (kWh) | Temperature drop (°C) |
+| Air conditioning (outdoor units) | 900 | 4 |
+| Qanat-style water cooling | 150 | 3 |
+| Trees and shade only | 0 | 2 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *In many cities, temperatures in summer are rising. What problems does this cause, and what can city governments do to solve them?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

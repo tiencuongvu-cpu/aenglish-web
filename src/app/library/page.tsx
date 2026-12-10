@@ -5,6 +5,7 @@ import SiteHeader from "@/components/SiteHeader";
 import { createClient } from "@/lib/supabase/server";
 import { CEFR, levelColor, levelsCovered } from "@/lib/format";
 import { KIND_LABEL, type Post } from "@/lib/posts";
+import { TOPICS, TOPIC_LABEL, isTopic, searchScore, topicsOf } from "@/lib/topics";
 
 
 export const metadata = { title: "Lesson library" };
@@ -14,21 +15,34 @@ const monthLabel = (iso: string) =>
 const shortMonth = (label: string) => label.slice(0, 3);
 const anchor = (label: string) => label.toLowerCase().replace(/\s+/g, "-");
 
-type SP = { type?: string; level?: string; q?: string };
+type SP = { type?: string; level?: string; topic?: string; q?: string };
 
 export default async function LibraryPage({ searchParams }: { searchParams: Promise<SP> }) {
   const sp = await searchParams;
   const kind = sp.type === "news" || sp.type === "blog" || sp.type === "shoutout" ? sp.type : null;
   const level = (CEFR as readonly string[]).includes(sp.level ?? "") ? sp.level! : null;
+  const topic = isTopic(sp.topic) ? sp.topic : null;
   const q = (sp.q ?? "").trim().slice(0, 60);
 
   const supabase = await createClient();
   let query = supabase.from("posts").select("*").eq("published", true).order("published_at", { ascending: false });
   if (kind) query = query.eq("kind", kind);
-  if (q) query = query.ilike("title", `%${q.replace(/[%_,]/g, " ")}%`);
   const { data } = await query;
   let posts = (data as Post[]) ?? [];
   if (level) posts = posts.filter((p) => levelsCovered(p.level).includes(level));
+  if (q) {
+    // Search title, summary and lesson text; best matches (title hits) first.
+    posts = posts
+      .map((p) => ({ p, s: searchScore(p, q) }))
+      .filter((x) => x.s > 0)
+      .sort((a, b) => b.s - a.s)
+      .map((x) => x.p);
+  }
+  // Topic counts follow the other filters, so each chip says how many lessons it will show.
+  const topicCount = new Map<string, number>();
+  for (const p of posts) for (const t of topicsOf(p)) topicCount.set(t, (topicCount.get(t) ?? 0) + 1);
+  if (topic) posts = posts.filter((p) => topicsOf(p).includes(topic));
+  const filtered = Boolean(level || topic || q);
 
   // Many lessons (one a week): group them by month, unless the list is short or a search is active.
   const byMonth = new Map<string, Post[]>();
@@ -50,12 +64,16 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
     const p = new URLSearchParams();
     const t = "type" in o ? o.type : kind;
     const l = "level" in o ? o.level : level;
+    const tp = "topic" in o ? o.topic : topic;
+    const qq = "q" in o ? o.q : q;
     if (t) p.set("type", t);
     if (l) p.set("level", l);
-    if (q) p.set("q", q);
+    if (tp) p.set("topic", tp);
+    if (qq) p.set("q", qq);
     const s = p.toString();
     return s ? `/library?${s}` : "/library";
   };
+  const pill = (on: boolean) => `rounded-full px-3 py-1 transition ${on ? "bg-brand-600 text-white" : "bg-paper-2 hover:bg-line"}`;
 
   return (
     <>
@@ -82,7 +100,15 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
               <form className="flex gap-2" action="/library">
                 {kind && <input type="hidden" name="type" value={kind} />}
                 {level && <input type="hidden" name="level" value={level} />}
-                <input className="input min-w-0 sm:w-64" name="q" defaultValue={q} placeholder="Search lessons…" aria-label="Search lessons" />
+                {topic && <input type="hidden" name="topic" value={topic} />}
+                <input
+                  className="input min-w-0 sm:w-72"
+                  type="search"
+                  name="q"
+                  defaultValue={q}
+                  placeholder="Search by keyword…"
+                  aria-label="Search lessons by keyword"
+                />
                 <button className="btn">Search</button>
               </form>
             </div>
@@ -92,13 +118,42 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
                 <Link
                   key={l ?? "all"}
                   href={href({ level: l ?? undefined })}
-                  className={`rounded-full px-3 py-1 transition ${level === l ? "bg-brand-600 text-white" : "bg-paper-2 hover:bg-line"}`}
+                  className={pill(level === l)}
                 >
                   {l && <span className={`mr-1.5 inline-block h-2 w-2 rounded-full ${levelColor(l).solid}`} aria-hidden="true" />}
                   {l ?? "All"}
                 </Link>
               ))}
             </div>
+            <div className="-mx-4 mt-3 flex items-center gap-2 overflow-x-auto px-4 pb-1 text-sm font-semibold whitespace-nowrap sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:whitespace-normal">
+              <span className="text-mute">Topic:</span>
+              <Link href={href({ topic: undefined })} className={pill(!topic)}>
+                All
+              </Link>
+              {/* The chosen topic comes first so it stays visible in the scrolling row on phones. */}
+              {[...TOPICS].sort((a, b) => Number(b.id === topic) - Number(a.id === topic)).map((t) => {
+                const n = topicCount.get(t.id) ?? 0;
+                if (!n && topic !== t.id) return null;
+                return (
+                  <Link key={t.id} href={href({ topic: t.id })} className={pill(topic === t.id)}>
+                    {t.label} <span className={topic === t.id ? "text-white/75" : "text-mute"}>{n}</span>
+                  </Link>
+                );
+              })}
+            </div>
+            {filtered && (
+              <p className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-semibold" aria-live="polite">
+                <span>
+                  {posts.length} {posts.length === 1 ? "result" : "results"}
+                  {q && <> for “{q}”</>}
+                  {topic && <> in {TOPIC_LABEL[topic]}</>}
+                  {level && <> at level {level}</>}
+                </span>
+                <Link href={href({ level: undefined, topic: undefined, q: undefined })} className="text-brand-600 hover:underline">
+                  Clear filters
+                </Link>
+              </p>
+            )}
           </div>
         </header>
         <div className="container-x py-14">
@@ -139,8 +194,10 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
           )}
           {!posts.length && (
             <div className="card text-center">
-              <p className="font-display text-2xl font-bold">Nothing here yet</p>
-              <p className="mt-2 text-mute">Try another filter, or come back next week for a new lesson.</p>
+              <p className="font-display text-2xl font-bold">{filtered ? "No lessons found" : "Nothing here yet"}</p>
+              <p className="mt-2 text-mute">
+                {filtered ? "Try a shorter or different word, or another level or topic." : "Come back next week for a new lesson."}
+              </p>
             </div>
           )}
         </div>

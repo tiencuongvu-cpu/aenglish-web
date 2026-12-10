@@ -3,7 +3,9 @@ import ConfirmButton from "@/components/ConfirmButton";
 import LevelChip from "@/components/LevelChip";
 import { requireRole } from "@/lib/auth";
 import { KIND_LABEL, postDate, type Post } from "@/lib/posts";
+import { createHash } from "node:crypto";
 import { NEWS_2026 } from "@/lib/content/news-2026";
+import { PREVIOUS_VERSIONS } from "@/lib/content/news-2026-previous";
 import { deletePost, importNewsArchive, setPublished } from "../actions";
 
 export const metadata = { title: "Posts & lessons" };
@@ -37,11 +39,13 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
   if (q.trim()) query = query.ilike("title", `%${q.trim().replace(/[%,()]/g, " ")}%`);
   const { data } = await query;
   const posts = (data ?? []) as unknown as Row[];
-  const { count: archiveCount } = await supabase
-    .from("posts")
-    .select("id", { count: "exact", head: true })
-    .in("slug", NEWS_2026.map((l) => l.slug));
-  const archiveMissing = NEWS_2026.length - (archiveCount ?? 0);
+  const { data: archiveRows } = await supabase.from("posts").select("slug, body").in("slug", NEWS_2026.map((l) => l.slug));
+  const liveArchive = new Map(((archiveRows ?? []) as { slug: string; body: string }[]).map((r) => [r.slug, r.body]));
+  const archiveMissing = NEWS_2026.length - liveArchive.size;
+  const archiveOutdated = NEWS_2026.filter((l) => {
+    const body = liveArchive.get(l.slug);
+    return body != null && body !== l.body && PREVIOUS_VERSIONS[l.slug]?.includes(createHash("md5").update(body).digest("hex"));
+  }).length;
   const link = (patch: Record<string, string>) => {
     const p = new URLSearchParams({ kind, status, q, ...patch });
     [...p.keys()].forEach((k) => !p.get(k) && p.delete(k));
@@ -63,12 +67,14 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
         </div>
       </div>
 
-      {archiveMissing > 0 && (
+      {(archiveMissing > 0 || archiveOutdated > 0) && (
         <form action={importNewsArchive} className="card flex flex-wrap items-center justify-between gap-4 border-tang-400 bg-tang-100">
           <p className="text-ink-2">
-            <strong>2026 lesson archive:</strong> {archiveMissing} of {NEWS_2026.length} weekly news lessons are not on the website yet.
+            <strong>2026 lesson archive:</strong>{" "}
+            {archiveMissing > 0 && <>{archiveMissing} of {NEWS_2026.length} lessons are not on the website yet. </>}
+            {archiveOutdated > 0 && <>{archiveOutdated} lessons have a newer version (IELTS practice added). Lessons you edited yourself are not changed.</>}
           </p>
-          <button className="btn btn-accent">Load the 2026 lessons</button>
+          <button className="btn btn-accent">Load and update the 2026 lessons</button>
         </form>
       )}
 

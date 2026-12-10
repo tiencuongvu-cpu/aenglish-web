@@ -1,5 +1,6 @@
 "use server";
 
+import { createHash } from "node:crypto";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { DEFAULT_SETTINGS, SETTING_KEYS, type Settings } from "@/lib/content/settings";
@@ -222,7 +223,12 @@ export async function deletePostAndReturn(postId: string) {
 
 // ---------------------------------------------------------------- 2026 lesson archive
 
-/** Loads the 48 weekly news lessons of 2026 (content/news-2026) as published posts. Existing slugs are skipped. */
+const md5 = (text: string) => createHash("md5").update(text).digest("hex");
+
+/**
+ * Loads the 2026 lesson archive (content/news-2026) as published posts. New slugs are added;
+ * existing lessons get the newest text only if they were not edited on the site (see news-2026-previous.ts).
+ */
 export async function importNewsArchive() {
   const { supabase, userId } = await adminCtx();
   const { NEWS_2026 } = await import("@/lib/content/news-2026");
@@ -239,6 +245,17 @@ export async function importNewsArchive() {
   }));
   const { error } = await supabase.from("posts").upsert(rows, { onConflict: "slug", ignoreDuplicates: true });
   if (error) throw new Error(error.message);
+
+  // Lessons already on the site: replace with the newest version only if nobody has edited them.
+  const { PREVIOUS_VERSIONS } = await import("@/lib/content/news-2026-previous");
+  const { data: live } = await supabase.from("posts").select("id, slug, body").in("slug", NEWS_2026.map((l) => l.slug));
+  for (const row of (live ?? []) as { id: string; slug: string; body: string }[]) {
+    const lesson = NEWS_2026.find((l) => l.slug === row.slug);
+    if (!lesson || row.body === lesson.body) continue;
+    if (!PREVIOUS_VERSIONS[row.slug]?.includes(md5(row.body))) continue;
+    const { error: upErr } = await supabase.from("posts").update({ body: lesson.body }).eq("id", row.id);
+    if (upErr) throw new Error(upErr.message);
+  }
   refreshSite();
   revalidatePath("/admin", "layout");
 }

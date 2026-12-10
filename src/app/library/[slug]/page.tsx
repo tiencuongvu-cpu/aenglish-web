@@ -10,6 +10,7 @@ import { ListenBar } from "@/components/Speak";
 import { parseLesson, readingText } from "@/lib/lesson";
 import { KIND_LABEL, postDate, readingMinutes, type Post } from "@/lib/posts";
 import { createClient } from "@/lib/supabase/server";
+import { TOPIC_LABEL, topicsOf } from "@/lib/topics";
 
 async function getPost(slug: string) {
   const supabase = await createClient();
@@ -25,8 +26,16 @@ async function getRelated(post: Post) {
     .eq("published", true)
     .neq("id", post.id)
     .order("published_at", { ascending: false })
-    .limit(3);
-  return (data as Post[]) ?? [];
+    .limit(60);
+  const list = (data as Post[]) ?? [];
+  // Prefer lessons on the same topic, newest first.
+  const mine = topicsOf(post);
+  const shared = (p: Post) => topicsOf(p).filter((t) => mine.includes(t)).length;
+  return list
+    .map((p, i) => ({ p, i, s: shared(p) }))
+    .sort((a, b) => b.s - a.s || a.i - b.i)
+    .slice(0, 3)
+    .map((x) => x.p);
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
@@ -70,6 +79,11 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                   {post.level && <LevelChip level={post.level} />}
                   <span className="chip bg-paper-2">{readingMinutes(post.body)} min read</span>
                   {!post.published && <span className="chip bg-butter-300">Draft</span>}
+                  {topicsOf(post).map((t) => (
+                    <Link key={t} href={`/library?topic=${t}`} className="chip bg-paper-2 hover:bg-line" title="More lessons on this topic">
+                      # {TOPIC_LABEL[t]}
+                    </Link>
+                  ))}
                 </div>
                 <h1 className="mt-5 font-display text-[38px] leading-[1.06] font-bold tracking-tight text-balance sm:text-[58px]">{post.title}</h1>
                 {post.excerpt && <p className="mt-5 max-w-3xl text-xl leading-8 text-ink-2">{post.excerpt}</p>}

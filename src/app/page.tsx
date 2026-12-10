@@ -61,6 +61,7 @@ function Highlight({ text, word }: { text: string; word: string }) {
 export default async function Home() {
   const [posts, settings] = await Promise.all([loadPosts(), getSettings()]);
   const { home, faq: FAQ, levels: LEVEL_INFO, loop: WEEKLY_LOOP, word: WORD_OF_THE_WEEK, game } = settings;
+  const levelTestCount = settings.levelTest.length;
   const news = posts.filter((p) => p.kind === "news");
   const tips = posts.filter((p) => p.kind === "blog").slice(0, 3);
   const shoutouts = posts.filter((p) => p.kind === "shoutout").slice(0, 3);
@@ -104,7 +105,7 @@ export default async function Home() {
               <br />
               <p className="chip">
                 <span className="flex gap-0.5" aria-hidden="true">
-                  {["bg-lv-a2", "bg-lv-b1", "bg-lv-b2", "bg-lv-c1"].map((c) => (
+                  {["bg-lv-a1", "bg-lv-a2", "bg-lv-b1", "bg-lv-b2", "bg-lv-c1", "bg-lv-c2"].map((c) => (
                     <span key={c} className={`h-2 w-2 rounded-full ${c}`} />
                   ))}
                 </span>
@@ -118,7 +119,7 @@ export default async function Home() {
               {/* Level finder: the first thing a new student does */}
               <div className="mt-8 max-w-xl rounded-2xl border border-line bg-white p-2 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
                 <p className="px-3 pt-2 text-sm font-bold text-mute">What&apos;s your level?</p>
-                <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-5">
+                <div className="mt-2 grid grid-cols-3 gap-2 sm:grid-cols-7">
                   {LEVEL_INFO.map((l) => (
                     <Link
                       key={l.code}
@@ -129,7 +130,7 @@ export default async function Home() {
                       {l.code}
                     </Link>
                   ))}
-                  <Link href="/level-test" className="col-span-2 flex items-center justify-center rounded-xl bg-tang-500 px-3 py-3 text-sm font-extrabold transition hover:bg-tang-400 sm:col-span-1">
+                  <Link href="/level-test" className="col-span-3 flex items-center justify-center rounded-xl bg-tang-500 px-3 py-3 text-sm font-extrabold transition hover:bg-tang-400 sm:col-span-1">
                     Not sure?
                   </Link>
                 </div>
@@ -188,8 +189,8 @@ export default async function Home() {
         <section className="border-y border-line bg-white">
           <dl className="container-x grid grid-cols-2 divide-line py-8 sm:grid-cols-4 sm:divide-x">
             {[
-              ["4", "CEFR levels, A2 to C1"],
-              ["52", "news lessons a year"],
+              ["6", "CEFR levels, A1 to C2"],
+              ["100+", "lessons a year, 2 every week"],
               ["4", "skills practised each week"],
               ["Free", "level check and Pig Talk"],
             ].map(([n, t]) => (
@@ -262,10 +263,10 @@ export default async function Home() {
                     <p className="font-display text-xl font-bold">Inside every lesson</p>
                     <ul className="mt-4 space-y-3.5">
                       {[
-                        ["The story at your level", "A2, B1–B2 and C1 versions of the same news", "bg-lv-a2"],
+                        ["The story at your level", "Lessons for every level from A1 to C2, two a week", "bg-lv-a2"],
                         ["Words and grammar", "Flashcards with audio, plus one grammar spot", "bg-lv-b1"],
                         ["Speaking", "IELTS Part 2 and 3 style questions, recorded online", "bg-lv-b2"],
-                        ["Writing", "Cambridge and IELTS style tasks, marked by your teacher", "bg-lv-c1"],
+                        ["IELTS Academic practice", "True / False / Not Given, headings, gap fills, Task 1 and Task 2 writing", "bg-lv-c1"],
                       ].map(([t, d, c]) => (
                         <li key={t} className="flex gap-3">
                           <span className={`mt-1 h-3.5 w-3.5 shrink-0 rounded-full border border-line ${c}`} />
@@ -407,12 +408,12 @@ export default async function Home() {
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div className="max-w-2xl">
                 <p className="eyebrow">Courses</p>
-                <h2 className="section-title mt-3">A clear path from A2 to C1</h2>
+                <h2 className="section-title mt-3">A clear path from A1 to C2</h2>
                 <p className="mt-4 text-lg text-mute">Every class follows the Common European Framework (CEFR) and practises Cambridge English and IELTS task types.</p>
               </div>
               <Link href="/courses" className="btn-soft">Compare courses →</Link>
             </div>
-            <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {LEVEL_INFO.map((l, i) => {
                 const c = levelColor(l.code);
                 return (
@@ -424,8 +425,8 @@ export default async function Home() {
                     <div className={`flex items-end justify-between border-b border-line p-5 ${c.solid}`}>
                       <span className="font-display text-5xl font-bold text-white">{l.code}</span>
                       <span className="flex items-end gap-1" aria-hidden="true">
-                        {[0, 1, 2, 3].map((b) => (
-                          <span key={b} className={`w-2.5 rounded-sm border border-line ${b <= i ? "bg-white" : "bg-white/30"}`} style={{ height: `${10 + b * 6}px` }} />
+                        {LEVEL_INFO.map((_, b) => (
+                          <span key={b} className={`w-2.5 rounded-sm border border-line ${b <= i ? "bg-white" : "bg-white/30"}`} style={{ height: `${8 + b * 5}px` }} />
                         ))}
                       </span>
                     </div>
@@ -454,7 +455,7 @@ export default async function Home() {
               <div>
                 <p className="font-hand text-2xl text-tang-400">Not sure where to start?</p>
                 <h2 className="mt-2 font-display text-4xl leading-tight font-bold sm:text-5xl">Find your level in about 3 minutes.</h2>
-                <p className="mt-4 max-w-lg text-lg text-white/80">12 quick questions from A2 to C1. Free, instant, no account needed. We&apos;ll suggest the right class for you.</p>
+                <p className="mt-4 max-w-lg text-lg text-white/80">{levelTestCount} quick questions from A1 to C2. Free, instant, no account needed. We&apos;ll suggest the right class for you.</p>
                 <Link href="/level-test" className="btn btn-lime btn-lg mt-8">Start the level check</Link>
               </div>
               <div className=" rounded-3xl border border-line bg-white p-6 text-ink" aria-hidden="true">

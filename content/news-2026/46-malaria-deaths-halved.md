@@ -51,6 +51,53 @@ rare :: not happening often :: Malaria is now rare in Vietnam.
 (x) in Africa
 ( ) in South America
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Malaria is spread by mosquitoes.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? The death rate from malaria has risen since 1900.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Malaria vaccines are given to adults in Africa.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? More than nine out of ten malaria deaths now happen in Africa.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("To understand what this means…")
+(x) Imagining the old death rate today
+( ) Vaccines in Africa
+( ) Mosquitoes in Asia
+( ) Malaria in Vietnam
+
+? Paragraph D ("The map of malaria has also changed…")
+( ) The end of malaria
+( ) A new medicine
+(x) From Asia to Africa
+( ) Why children die
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The death rate has fallen by [[96%|96 percent]] since 1900.
+_ Around [[610,000|610000]] people die from malaria today each year.
+_ Bed nets, faster tests and malaria [[vaccines]] are saving lives in Africa.
+
 ## Grammar spot: third conditional ideas ("if it had stayed …")
 
 - **If** the death rate **had stayed** the same, around 16 million people **would die** every year.
@@ -67,3 +114,17 @@ rare :: not happening often :: Malaria is now rare in Vietnam.
 ## Write
 
 Write 80–120 words: a short guide for travellers on how to avoid mosquito bites.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the estimated number of malaria deaths per year (the "today" figure is from the article; other years are practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Year | Malaria deaths per year |
+| 2000 | 900,000 |
+| 2010 | 760,000 |
+| 2015 | 620,000 |
+| Today | 610,000 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think global health problems such as malaria can only be solved by international organisations. Others think national governments should lead. Discuss both views and give your own opinion.* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

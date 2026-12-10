@@ -51,6 +51,53 @@ variety :: many different types :: lose its variety of plants
 ( ) They scare away other birds.
 ( ) They make nests for other animals.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Johann Natterer recorded the macaws near Rio in 1818.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? The macaws disappeared from Rio because people hunted them for food.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? The first four macaws came from a zoo in Europe.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Refauna plans to release 50 macaws in the long term.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph B ("Now, about 200 years later…")
+( ) A rare blue bird
+( ) Why Rio is busy
+(x) The meaning of refaunation
+( ) Planting new trees
+
+? Paragraph D ("The project is not only about the macaws…")
+( ) A healthy forest from outside
+( ) The danger of cities
+( ) What macaws look like
+(x) The role of parrots in the forest
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Experts believe [[deforestation]] wiped out the macaws locally.
+_ So far, [[four|4]] macaws have been released.
+_ Large parrots spread [[seeds]] over long distances.
+
 ## Grammar spot: "used to" for past situations
 
 - Macaws **used to** live in the forests of Rio.
@@ -67,3 +114,17 @@ variety :: many different types :: lose its variety of plants
 ## Write
 
 Write 80–120 words: "My city 200 years ago, and my city 200 years in the future."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the number of macaws released in a forest project each year (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Year | Macaws released | Macaws still alive at end of year |
+| 2025 | 4 | 4 |
+| 2026 | 6 | 9 |
+| 2027 | 15 | 22 |
+| 2028 | 25 | 44 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people say that protecting wild animals is a waste of money when many people are still poor. To what extent do you agree or disagree?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

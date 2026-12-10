@@ -3,16 +3,10 @@
 import Link from "next/link";
 import { useState } from "react";
 import type { Level, TestQ } from "@/lib/content/settings";
+import { levelFromScore } from "@/lib/content/site";
 import { levelColor } from "@/lib/format";
 
-/** Free 12-question level check, one question at a time. */
-function levelFromScore(score: number, total: number) {
-  const r = total ? score / total : 0;
-  if (r <= 0.25) return "A2";
-  if (r <= 0.5) return "B1";
-  if (r <= 0.75) return "B2";
-  return "C1";
-}
+/** Free level check (A1–C2), one question at a time. */
 
 export default function LevelTest({ questions: LEVEL_TEST, levels: LEVEL_INFO }: { questions: TestQ[]; levels: Level[] }) {
   const [step, setStep] = useState(0);

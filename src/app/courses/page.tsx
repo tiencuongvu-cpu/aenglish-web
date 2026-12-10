@@ -4,7 +4,7 @@ import SiteHeader from "@/components/SiteHeader";
 import { getSettings } from "@/lib/content/settings";
 import { levelColor } from "@/lib/format";
 
-export const metadata = { title: "Courses A2–C1" };
+export const metadata = { title: "Courses A1–C2" };
 
 export default async function CoursesPage() {
   const { levels: LEVEL_INFO } = await getSettings();
@@ -16,14 +16,14 @@ export default async function CoursesPage() {
           <div className="container-x grid gap-8 py-14 sm:py-20 lg:grid-cols-[1.4fr_1fr] lg:items-end">
             <div>
               <p className="eyebrow">Courses</p>
-              <h1 className="section-title mt-3">Four levels. One clear path.</h1>
+              <h1 className="section-title mt-3">Six levels. One clear path.</h1>
               <p className="mt-5 max-w-2xl text-lg text-ink-2">
-                Small online classes that follow the CEFR, from A2 to C1. Each week you work with the same news story as the rest of the school, at your own level, and practise the task types of Cambridge English and IELTS exams.
+                Small online classes that follow the CEFR, from A1 (Beginner) to C2 (Proficiency). Each week you get two lessons at your own level, on the kinds of topics IELTS uses, and practise IELTS Academic reading and writing task types.
               </p>
             </div>
             <div className="card-pop bg-lime-100">
               <p className="font-display text-xl font-bold">Not sure which one?</p>
-              <p className="mt-1 text-sm text-ink-2">Take our 12-question level check and get a suggestion straight away.</p>
+              <p className="mt-1 text-sm text-ink-2">Take our free level check and get a suggestion straight away.</p>
               <Link href="/level-test" className="btn mt-4">Check my level</Link>
             </div>
           </div>
@@ -45,7 +45,7 @@ export default async function CoursesPage() {
                 <div className="grid lg:grid-cols-[280px_1fr]">
                   <div className={`flex flex-col justify-between gap-6 border-b border-line p-8 text-white lg:border-r-2 lg:border-b-0 ${c.solid}`}>
                     <div>
-                      <p className="text-sm font-bold opacity-90">Level {i + 1} of 4</p>
+                      <p className="text-sm font-bold opacity-90">Level {i + 1} of {LEVEL_INFO.length}</p>
                       <p className="font-display text-7xl font-bold">{l.code}</p>
                       <p className="font-display text-2xl font-bold">{l.name}</p>
                     </div>

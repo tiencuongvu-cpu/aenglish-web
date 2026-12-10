@@ -22,6 +22,9 @@ const SNIPPETS: [string, string, string][] = [
   ["Paragraph", "Write your paragraph here.\n", "Normal text"],
   ["Word cards", "word :: meaning :: example sentence\nanother word :: meaning :: example sentence", "Vocabulary flashcards with audio: word :: meaning :: example"],
   ["Quiz question", "? Your question here?\n( ) a wrong answer\n(x) the right answer\n( ) another wrong answer\n", "Self-marking question; (x) marks the right answer"],
+  ["True / False / Not Given", "? Statement about the text.\n( ) TRUE\n( ) FALSE\n(x) NOT GIVEN\n", "IELTS reading: mark the right answer with (x)"],
+  ["Gap fill", "_ A sentence with a [[missing word|other accepted answer]] in it.\n", "IELTS sentence / summary completion: answers in [[ ]], several answers with |"],
+  ["Table", "| Country | 2020 | 2025 |\n| Viet Nam | 10 | 20 |\n", "Table for IELTS Writing Task 1; first row = headings"],
   ["Tip box", "> A useful tip for students.\n", "Coloured tip box"],
   ["Bullet list", "- first point\n- second point\n", "A list"],
 ];
@@ -83,7 +86,7 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
           <label className="label" htmlFor="level">Level</label>
           <input className="input" id="level" name="level" list="levels" defaultValue={post.level ?? ""} placeholder="e.g. B1–B2" />
           <datalist id="levels">
-            {["A2", "B1", "B1–B2", "B2", "C1"].map((l) => (
+            {["A1", "A1–A2", "A2", "A2–B1", "B1", "B1–B2", "B2", "B2–C1", "C1", "C1–C2", "C2"].map((l) => (
               <option key={l} value={l} />
             ))}
           </datalist>

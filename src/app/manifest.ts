@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "A* English – Aenglish",
     short_name: "A* English",
-    description: "Learn English from the news, every week. CEFR A2–C1.",
+    description: "Learn English from the news, two lessons a week. CEFR A1–C2.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

@@ -1,4 +1,5 @@
 import { inline, type Block } from "@/lib/lesson";
+import GapFill from "./GapFill";
 import QuizSet from "./QuizSet";
 import VocabCards from "./VocabCards";
 
@@ -12,14 +13,22 @@ function Rich({ text }: { text: string }) {
   );
 }
 
-/** Renders a post written in the Aenglish lesson format. */
-export default function LessonBody({ blocks, dropCap = false }: { blocks: Block[]; dropCap?: boolean }) {
+const LETTERS = "ABCDEFGHIJKLMNOP";
+
+/**
+ * Renders a post written in the Aenglish lesson format.
+ * `letters` labels the reading paragraphs A, B, C… (as in IELTS) so questions can refer to them.
+ */
+export default function LessonBody({ blocks, dropCap = false, letters = false }: { blocks: Block[]; dropCap?: boolean; letters?: boolean }) {
   let firstP = true;
+  let inReading = true;
+  let para = 0;
   return (
     <div className="prose-article">
       {blocks.map((b, i) => {
         switch (b.type) {
           case "h2":
+            inReading = false;
             return (
               <h2 key={i} id={b.id} className="scroll-mt-28">
                 {b.text}
@@ -44,14 +53,48 @@ export default function LessonBody({ blocks, dropCap = false }: { blocks: Block[
             return <VocabCards key={i} items={b.items} />;
           case "quiz":
             return <QuizSet key={i} items={b.items} />;
+          case "gaps":
+            return <GapFill key={i} items={b.items} />;
+          case "table":
+            return (
+              <div key={i} className="not-prose my-7 overflow-x-auto rounded-2xl border border-line bg-white">
+                <table className="w-full min-w-[420px] border-collapse text-left text-[15px]">
+                  <thead className="bg-paper-2">
+                    <tr>
+                      {b.head.map((h, j) => (
+                        <th key={j} className="border-b border-line px-4 py-2.5 font-bold"><Rich text={h} /></th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {b.rows.map((row, r) => (
+                      <tr key={r} className="even:bg-paper-2/50">
+                        {row.map((c, j) => (
+                          <td key={j} className={`border-b border-line px-4 py-2.5 ${j === 0 ? "font-semibold" : "tabular-nums"}`}><Rich text={c} /></td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            );
           default: {
             const cap = dropCap && firstP;
             firstP = false;
+            const letter = letters && inReading ? LETTERS[para++] : null;
             return (
               <p
                 key={i}
-                className={`whitespace-pre-line ${cap ? "first-letter:float-left first-letter:mt-1 first-letter:mr-3 first-letter:font-display first-letter:text-[68px] first-letter:leading-[0.8] first-letter:font-bold first-letter:text-brand-600" : ""}`}
+                className={`relative whitespace-pre-line ${cap ? "first-letter:float-left first-letter:mt-1 first-letter:mr-3 first-letter:font-display first-letter:text-[68px] first-letter:leading-[0.8] first-letter:font-bold first-letter:text-brand-600" : ""}`}
               >
+                {letter && (
+                  <span
+                    className="absolute top-1 -left-10 hidden h-7 w-7 items-center justify-center rounded-lg border border-line bg-paper-2 font-sans text-xs font-extrabold text-mute lg:flex"
+                    aria-label={`Paragraph ${letter}`}
+                  >
+                    {letter}
+                  </span>
+                )}
                 <Rich text={b.text} />
               </p>
             );

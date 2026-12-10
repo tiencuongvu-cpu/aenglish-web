@@ -15,10 +15,12 @@ export const START_KG = 3;
 export const MIN_KG = 1;
 
 export const TARGETS = [
+  { code: "A1", label: "A1 · Beginner", hint: "CEFR A1 (use only very common words and very short sentences, be very encouraging)" },
   { code: "A2", label: "A2 · Elementary", hint: "CEFR A2 (keep language very simple, short sentences)" },
   { code: "B1", label: "B1 · Intermediate", hint: "CEFR B1 / IELTS 4.5-5.0" },
   { code: "B2", label: "B2 · Upper-intermediate", hint: "CEFR B2 / IELTS 5.5-6.5" },
   { code: "C1", label: "C1 · Advanced", hint: "CEFR C1 / IELTS 7.0+ (be picky: collocation, nuance, register)" },
+  { code: "C2", label: "C2 · Proficiency", hint: "CEFR C2 / IELTS 8.0-9.0 (expect precise, idiomatic, natural language; comment on subtle nuance)" },
 ] as const;
 export type Target = (typeof TARGETS)[number]["code"];
 

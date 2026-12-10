@@ -53,6 +53,53 @@ victim :: a person or thing harmed by something :: victims of climate change
 ( ) Climate change only affects big countries.
 ( ) Sharks are dangerous.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? French Polynesia consists of more than 100 islands.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? All kinds of fishing are banned in the protected zone.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? French Polynesia's protected area is the largest in the world.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Local mayors campaigned for more than ten years.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("The plan did not come from the top only…")
+(x) Support from local communities
+( ) A decision by France
+( ) The end of fishing
+( ) Island culture
+
+? Paragraph E ("The waters are full of life…")
+( ) Birds that leave the islands
+( ) Shark attacks
+(x) Rich and rare wildlife
+( ) A fishing industry
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The expansion added [[520,000|520000]] square kilometres of protected waters.
+_ Seabed mining and industrial [[fishing]] are not allowed.
+_ The waters are home to [[20|twenty]] species of shark.
+
 ## Grammar spot: numbers in English
 
 - 1.4 million = one point four million
@@ -70,3 +117,17 @@ victim :: a person or thing harmed by something :: victims of climate change
 ## Write
 
 Write 80–120 words: a postcard from a holiday on a beautiful island.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the wildlife protected in French Polynesia's waters (figures from the article). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Group | Number of species |
+| Sharks | 20 |
+| Breeding seabirds | 22 |
+| Open-ocean fish | 60 |
+| Molluscs | 455 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Small island nations are often the most affected by climate change, although they produce very little pollution. What responsibilities do large, industrial countries have towards them?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

@@ -55,6 +55,53 @@ automatically :: without thinking or asking :: Shops give it to us automatically
 ( ) Canada has no landfills.
 ( ) People never change their habits.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Edmonton is a city in Canada.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? A reusable bag in Edmonton costs 25 cents.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Edmonton plans to ban plastic bottles next year.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The use of single-use bags fell by about 80%.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("The city now has new numbers…")
+( ) Why paper bags are better
+( ) Plastic in the sea
+( ) A new kind of shop
+(x) A big drop in bag use
+
+? Paragraph F ("The story teaches us…")
+( ) How to recycle straws
+( ) A new law in Canada
+( ) The price of food
+(x) Why we waste things we don't need
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The rule started in [[2023]].
+_ Shops now give straws and napkins only if customers [[ask]] for them.
+_ The use of straws, forks and napkins fell by around [[26%|26 percent]].
+
 ## Grammar spot: "If" + present, present (facts and rules)
 
 - **If** customers **want** a bag, they **must** pay.
@@ -71,3 +118,17 @@ automatically :: without thinking or asking :: Shops give it to us automatically
 ## Write
 
 Write 50–80 words: three ways to use less plastic at your school.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the number of single-use bags used in a city each year, in millions (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Year | Single-use bags (millions) |
+| 2022 | 450 |
+| 2023 | 200 |
+| 2024 | 110 |
+| 2025 | 90 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Should shops charge customers money for plastic bags?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (A2–B1): this is real IELTS practice, so it is hard at your level. Aim for 80–120 words in Task 1 and 120–180 words in Task 2. Use short, clear sentences and words from this lesson.

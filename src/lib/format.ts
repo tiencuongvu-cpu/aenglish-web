@@ -49,12 +49,25 @@ export const SKILL_COLOR: Record<string, [string, string, string]> = {
 
 export const LEVELS = ["Pre A1", "A1", "A2", "B1", "B2", "C1", "C2"];
 
+/** The six CEFR levels, from Beginner to Proficiency. */
+export const CEFR = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
+
+/** Every CEFR level a label covers: "B1–C1" -> B1, B2, C1; "A2" -> A2. */
+export function levelsCovered(label: string | null | undefined): string[] {
+  const order: readonly string[] = CEFR;
+  const [a, b] = (label ?? "").toUpperCase().split(/[–-]/).map((x) => order.indexOf(x.trim()));
+  if (a < 0) return [];
+  return order.slice(a, (b >= a ? b : a) + 1);
+}
+
 /** Colour classes for a CEFR level code like "B1" or "B1–B2" (uses the first level). */
 export function levelColor(level: string | null | undefined): { solid: string; soft: string; text: string } {
   const l = (level ?? "").toUpperCase();
+  if (l.startsWith("C2")) return { solid: "bg-lv-c2", soft: "bg-lilac-100", text: "text-lv-c2" };
   if (l.startsWith("C")) return { solid: "bg-lv-c1", soft: "bg-rose-100", text: "text-rose-500" };
   if (l.startsWith("B2")) return { solid: "bg-lv-b2", soft: "bg-brand-50", text: "text-brand-700" };
   if (l.startsWith("B")) return { solid: "bg-lv-b1", soft: "bg-sky-100", text: "text-sky-700" };
+  if (l.startsWith("A1") || l.startsWith("PRE")) return { solid: "bg-lv-a1", soft: "bg-butter-100", text: "text-tang-600" };
   return { solid: "bg-lv-a2", soft: "bg-lime-100", text: "text-lime-700" };
 }
 

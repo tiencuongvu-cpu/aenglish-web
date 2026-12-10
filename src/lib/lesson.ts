@@ -8,11 +8,17 @@
  *   word :: meaning :: example     vocabulary card (every line of the block)
  *   ? Question               quiz question, followed by options:
  *   ( ) wrong option / (x) right option
+ *   _ Sentence with a [[gap]]    gap-fill line (IELTS sentence / summary completion);
+ *                            [[answer|other answer]] accepts several answers
+ *   | a | b | c |            table row (first row = headings), e.g. for IELTS Writing Task 1
  *   **bold** and *italic*    inside any text
  */
 
 export type VocabItem = { word: string; meaning: string; example: string };
 export type QuizItem = { question: string; options: { text: string; correct: boolean }[] };
+/** A gap-fill line: plain text parts and gaps (each gap lists the accepted answers). */
+export type GapPart = { t: string } | { answers: string[] };
+export type GapItem = GapPart[];
 
 export type Block =
   | { type: "p"; text: string }
@@ -20,7 +26,38 @@ export type Block =
   | { type: "ul"; items: string[] }
   | { type: "tip"; text: string }
   | { type: "vocab"; items: VocabItem[] }
-  | { type: "quiz"; items: QuizItem[] };
+  | { type: "quiz"; items: QuizItem[] }
+  | { type: "gaps"; items: GapItem[] }
+  | { type: "table"; head: string[]; rows: string[][] };
+
+function parseGapLine(line: string): GapItem {
+  const parts: GapPart[] = [];
+  const re = /\[\[(.+?)\]\]/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(line))) {
+    if (m.index > last) parts.push({ t: line.slice(last, m.index) });
+    parts.push({ answers: m[1].split("|").map((a) => a.trim()).filter(Boolean) });
+    last = m.index + m[0].length;
+  }
+  if (last < line.length) parts.push({ t: line.slice(last) });
+  return parts;
+}
+
+const cells = (l: string) => l.replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
+
+/** Compare a typed answer with an accepted one: case, spaces, final dots and a leading "the/a" do not matter. */
+export function sameAnswer(typed: string, answer: string) {
+  const norm = (x: string) =>
+    x
+      .toLowerCase()
+      .replace(/[’']/g, "'")
+      .replace(/[.,!?;:"]+/g, "")
+      .replace(/\s+/g, " ")
+      .trim()
+      .replace(/^(the|a|an) /, "");
+  return norm(typed) !== "" && norm(typed) === norm(answer);
+}
 
 const anchor = (s: string) =>
   s
@@ -50,6 +87,18 @@ export function parseLesson(body: string): Block[] {
       const prev = blocks[blocks.length - 1];
       if (prev?.type === "quiz") prev.items.push(q);
       else blocks.push({ type: "quiz", items: [q] });
+      continue;
+    }
+    if (lines.every((l) => l.startsWith("_ "))) {
+      const items = lines.map((l) => parseGapLine(l.slice(2).trim()));
+      const prev = blocks[blocks.length - 1];
+      if (prev?.type === "gaps") prev.items.push(...items);
+      else blocks.push({ type: "gaps", items });
+      continue;
+    }
+    if (lines.every((l) => l.startsWith("|"))) {
+      const rows = lines.filter((l) => !/^\|[\s:|-]+\|?$/.test(l)).map(cells);
+      blocks.push({ type: "table", head: rows[0] ?? [], rows: rows.slice(1) });
       continue;
     }
     if (lines.every((l) => l.includes(" :: "))) {

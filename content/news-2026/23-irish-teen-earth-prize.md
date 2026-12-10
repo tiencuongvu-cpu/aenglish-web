@@ -51,6 +51,53 @@ scalable :: able to grow bigger and be used more widely :: a scalable solution
 (x) use less, make better plastic and clean up existing plastic
 ( ) ban all packaging
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Arya Satheesh worked with researchers from two universities.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? EcoPurge stays in the environment for hundreds of years.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Arya plans to study chemistry at university.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The prize came with 12,500 US dollars.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph B ("Working with researchers…")
+(x) A plastic with two jobs
+( ) The cost of research
+( ) A school science project
+( ) Plastic in Irish rivers
+
+? Paragraph D ("Arya plans to use the money…")
+( ) A global competition
+( ) Why compost is useful
+(x) From idea to real products
+( ) A university course
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ EcoPurge is a [[biodegradable]] plastic.
+_ Arya wants to make packaging and [[compost bags]].
+_ The writer says we need to use less plastic, make better plastic and [[clean up]] old plastic.
+
 ## Grammar spot: "which means" to explain
 
 - It is biodegradable, **which means** it can break down naturally.
@@ -67,3 +114,17 @@ scalable :: able to grow bigger and be used more widely :: a scalable solution
 ## Write
 
 Write 80–120 words describing an invention you would like to create.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the amount of plastic waste produced per person per year in four countries, in kilograms (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Country | 2010 (kg) | 2025 (kg) |
+| Country A | 45 | 60 |
+| Country B | 38 | 35 |
+| Country C | 20 | 32 |
+| Country D | 55 | 50 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think that young people today are more interested in protecting the environment than older generations. To what extent do you agree or disagree?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

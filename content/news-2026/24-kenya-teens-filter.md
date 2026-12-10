@@ -53,6 +53,53 @@ at once :: at the same time :: It solves two problems at once.
 ( ) because it makes buses faster
 ( ) because it is sold online
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? The two inventors were 17 years old.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? HewaSafi means "fast bus" in Swahili.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? The filter is now fitted to every matatu in Nairobi.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The filter reduced carbon monoxide by 42% in tests.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("What makes the filter special…")
+( ) The price of coconuts
+( ) A test in Nairobi
+( ) Why matatus are colourful
+(x) Made from farm waste
+
+? Paragraph F ("The idea is smart…")
+( ) Winning an African prize
+(x) Solving two problems at once
+( ) How exhausts work
+( ) Motorbikes in Vietnam
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Matatus are colourful [[minibuses]].
+_ The main materials are maize cobs and coconut [[shells]].
+_ The filter reduced fine particle pollution by [[93.3%|93.3 percent]].
+
 ## Grammar spot: "what" as a subject ("What makes ... is ...")
 
 Use this structure to focus on the important part.
@@ -71,3 +118,15 @@ Use this structure to focus on the important part.
 ## Write
 
 Write 100–130 words: "An idea to reduce pollution from motorbikes in my city."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the fall in two pollutants when a low-cost filter was fitted to minibuses (figures from the article). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Pollutant | Reduction with filter (%) |
+| Fine particles | 93.3 |
+| Carbon monoxide | 42 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think the best way to solve environmental problems is to invent new technology. Others believe people need to change their behaviour. Discuss both views and give your own opinion.* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

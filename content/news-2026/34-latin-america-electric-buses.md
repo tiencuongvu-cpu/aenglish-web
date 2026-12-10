@@ -55,6 +55,53 @@ depot :: a place where buses or trains are kept :: the same depot every night
 ( ) They have very small batteries.
 ( ) Passengers charge them.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Latin American cities now have more than 10,000 electric buses.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Bogotá has more electric buses than Santiago and São Paulo together.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Most of the electric buses were made in Brazil.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Electric buses do not produce exhaust fumes in the street.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("Eighty cities in 13 countries…")
+( ) A new transport event
+( ) Why buses are noisy
+(x) The leading cities
+( ) Cars in Latin America
+
+? Paragraph F ("Why start with buses?…")
+( ) Lessons from Asia
+( ) The price of diesel
+( ) Charging private cars
+(x) The case for electrifying buses first
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The announcement was made by the [[International Council on Clean Transportation|ICCT]].
+_ Three cities together have more than [[7,000|7000]] electric buses.
+_ Buses return to the same [[depot]] every night.
+
 ## Grammar spot: "make + something + adjective"
 
 - This **makes charging easy** to organise.
@@ -71,3 +118,16 @@ depot :: a place where buses or trains are kept :: the same depot every night
 ## Write
 
 Write 80–120 words: "My ideal public transport system."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the number of electric buses in three Latin American cities (practice data invented for this task, based on the article's total of more than 7,000). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| City | 2020 | 2023 | 2026 |
+| Santiago | 400 | 2,000 | 2,500 |
+| Bogotá | 0 | 1,400 | 2,300 |
+| São Paulo | 20 | 300 | 2,400 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Many cities want people to use public transport instead of private cars. What are the best ways to encourage this?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

@@ -53,6 +53,53 @@ sufficient :: enough :: if supply is sufficient
 ( ) The vaccines will arrive too late.
 ( ) TB has already disappeared.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? TB is the world's deadliest infectious disease.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? The BCG vaccine fully protects adults from catching TB.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? The new vaccines will be given as a single tablet.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The new vaccines could save 7.3 million lives by 2050.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("The benefits would not only be medical…")
+( ) A 100-year-old vaccine
+( ) Drug-resistant TB
+( ) Why TB is curable
+(x) The economic case
+
+? Paragraph F ("However, a vaccine only works…")
+(x) Supply and funding are essential
+( ) The end of TB
+( ) Children and BCG
+( ) A new medicine
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The current vaccine is called [[BCG]].
+_ New vaccines are expected from [[2029]].
+_ Some forms of TB have become [[resistant]] to existing drugs.
+
 ## Grammar spot: "Yet" meaning "but / however"
 
 - TB is curable. **Yet** it remains the world's deadliest infectious disease.
@@ -69,3 +116,17 @@ sufficient :: enough :: if supply is sufficient
 ## Write
 
 Write 150–180 words: a short news report about a health campaign in your country.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows estimated TB deaths per year in four regions, in thousands (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Region | 2015 | 2020 | 2025 |
+| South-East Asia | 650 | 620 | 520 |
+| Africa | 450 | 410 | 340 |
+| Western Pacific | 110 | 100 | 90 |
+| Other regions | 70 | 70 | 60 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think that developing new medicines should be paid for by governments, while others believe private companies should pay for and profit from them. Discuss both views and give your own opinion.* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Band 7 tip: in Task 1, group the data and compare it rather than listing every number. In Task 2, keep one clear position from the introduction to the conclusion and use precise vocabulary from the article.

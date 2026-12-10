@@ -375,6 +375,52 @@ belief :: an idea that you think is true :: a growing belief that understanding 
 ( ) only engineers really need to understand AI.
 ( ) one million dollars is too little money.
 
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Google.org announced more than one million US dollars for projects in Colombia.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? The teachers will be trained in the southern regions of Colombia.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Most of the 1,600 teachers already teach computer science.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Students aged 11 to 14 will use a Spanish-language version of the programme.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("Why train teachers instead of students directly?…")
+( ) The cost of equipment
+( ) Help for small businesses
+( ) A free programme
+(x) The reasons for starting with teachers
+
+? Paragraph E ("The money will also support other groups…")
+( ) AI for engineers
+( ) Lessons for 40,000 students
+(x) Other people who will benefit
+( ) A local charity
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The teachers are expected to bring lessons about AI to around [[40,000|40000]] students.
+_ Experience AI gives teachers ready-made [[lesson plans]], slides and videos.
+_ Around [[15,000|15000]] small businesses will learn to use AI tools.
+
 ## Grammar spot: the passive in news writing
 
 News writers often use the passive when the person who does the action is unknown, obvious or less important than the action itself.
@@ -397,6 +443,17 @@ News writers often use the passive when the person who does the action is unknow
 **IELTS Writing Task 2 (40 minutes, at least 250 words).** Some people think technology companies should pay for training teachers to teach about artificial intelligence. Others believe this should be the responsibility of governments. Discuss both views and give your own opinion.
 
 **B1 option (about 100 words).** Write an article for a school website: "How should young people learn about AI?"
+
+**IELTS Writing Task 1 practice**
+
+**Task 1 · about 20 minutes.** The table below shows how the money from one technology charity will be used in a country (practice data invented for this task, based on the groups in the article). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Project | People reached | Share of funding (%) |
+| Teacher training in AI | 1,600 teachers (40,000 students) | 55 |
+| AI tools for small businesses | 15,000 businesses | 30 |
+| Digital skills for rural youth | 300 young people | 15 |
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.
 
 > Submit your writing and a 2-minute speaking recording in your class dashboard. Your teacher will mark it and send feedback.
 

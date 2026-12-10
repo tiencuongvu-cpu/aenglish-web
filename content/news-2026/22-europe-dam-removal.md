@@ -51,6 +51,53 @@ rethink :: to think again about something in order to change it :: Europe is ret
 ( ) The EU goal has already been achieved.
 ( ) Dam removal is too expensive to continue.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Europe removed 602 dams and barriers in 2025.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Spain removed more barriers than Sweden in 2025.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Most of the removed barriers were more than 100 years old.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The writer thinks every dam in Europe should be removed.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("Three countries led the way…")
+( ) The first dams in Europe
+( ) Why salmon swim upstream
+( ) The EU's 2030 target
+(x) The leading countries
+
+? Paragraph D ("Why remove them?…")
+(x) The ecological case for removal
+( ) Floods in Spain
+( ) The history of water mills
+( ) How dams produce energy
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The removals reconnected about [[3,700|3700]] kilometres of river.
+_ Dams trap [[sediment]] that would build up riverbanks and deltas.
+_ The EU aims to restore about 25,000 kilometres of [[free-flowing]] rivers by 2030.
+
 ## Grammar spot: "long since" + past participle
 
 Use **have long since + past participle** for something that happened a long time ago.
@@ -69,3 +116,18 @@ Use **have long since + past participle** for something that happened a long tim
 ## Write
 
 Write 150–180 words: "The benefits and drawbacks of building dams on big rivers."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the number of river barriers removed in 2025 by the three leading countries and the European total (figures from the article). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Country | Barriers removed in 2025 |
+| Sweden | 173 |
+| Finland | 143 |
+| Spain | 109 |
+| Rest of Europe | 177 |
+| Europe total | 602 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *In some places, old dams are being removed to help nature, even though dams can provide clean energy. Do the advantages of removing old dams outweigh the disadvantages?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Band 7 tip: in Task 1, group the data and compare it rather than listing every number. In Task 2, keep one clear position from the introduction to the conclusion and use precise vocabulary from the article.

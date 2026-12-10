@@ -55,6 +55,53 @@ in turn :: as a result of the thing just mentioned :: These, in turn, attract bi
 ( ) because there are no other trees
 ( ) because it is cold there
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? About half of the world's mangroves were destroyed in the twentieth century.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? All of China's new mangroves were planted by people.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? China has more mangroves than Vietnam.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The number of bird species in China's mangroves rose from 148 to 397.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("In 1998…")
+( ) Why birds love mangroves
+(x) A growing forest
+( ) Cà Mau and Cần Giờ
+( ) The destruction of mangroves
+
+? Paragraph E ("Why do birds love mangroves?…")
+(x) Calm water and food
+( ) Mangroves around the world
+( ) Farms and ports
+( ) Storms on the coast
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Mangroves protect coastlines from storms and [[waves]].
+_ By 2020, China had about [[28,000|28000]] hectares of mangrove forest.
+_ Mangroves around the world are now [[expanding]] faster than they are being lost.
+
 ## Grammar spot: "once" meaning "after / as soon as"
 
 - Mangroves grew back naturally **once** the coast was protected.
@@ -71,3 +118,15 @@ in turn :: as a result of the thing just mentioned :: These, in turn, attract bi
 ## Write
 
 Write 80–120 words: "Why we should protect Vietnam's mangroves."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows mangrove area and bird species in China's mangroves (figures from the article). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Year | Mangrove area (hectares) | Bird species |
+| 1998 | 10,500 | 148 |
+| 2020 | 28,000 | 397 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Coastal areas in many countries are being developed for tourism and industry. Is this a positive or negative development?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

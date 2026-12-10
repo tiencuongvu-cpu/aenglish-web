@@ -51,6 +51,53 @@ strike :: when people stop working to protest :: national strikes
 ( ) equal pay laws
 (x) free university for women only
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Iceland has come first in the index for 17 years.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Finland has closed a larger share of its gender gap than Iceland.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Iceland has more female engineers than any other country.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Iceland's lowest score is in economic participation and opportunity.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("The index looks at different areas…")
+( ) How the index is made
+( ) Strikes by women
+( ) Norway's success
+(x) Iceland's scores in detail
+
+? Paragraph D ("So what makes Iceland different?…")
+(x) Policies behind equality
+( ) Why the gap is closed
+( ) The weather in Iceland
+( ) A new law in Finland
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Iceland has closed [[93%|93 percent]] of its gender gap.
+_ Norway is third with [[85.7%|85.7 percent]].
+_ Iceland has introduced shared parental [[leave]].
+
 ## Grammar spot: ordinal numbers
 
 - first, second, third, fourth … **17th** (seventeenth)
@@ -67,3 +114,17 @@ strike :: when people stop working to protest :: national strikes
 ## Write
 
 Write 80–120 words: "One change that would make my community fairer for everyone."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows how much of the gender gap Iceland has closed in three areas (figures from the article). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Area | Gap closed (%) |
+| Health and survival | 96.1 |
+| Political empowerment | 95.4 |
+| Economic participation and opportunity | 81.6 |
+| Overall | 93 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people believe that governments should require companies to have equal numbers of men and women in senior jobs. To what extent do you agree or disagree?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

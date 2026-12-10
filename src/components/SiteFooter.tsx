@@ -2,7 +2,7 @@ import Link from "next/link";
 import Logo from "./Logo";
 
 const COLS: [string, [string, string][]][] = [
-  ["Learn", [["/library?type=news", "English from the News"], ["/library?type=blog", "Study tips"], ["/courses", "Courses A2–C1"], ["/level-test", "Free level check"], ["/play", "Pig Talk speaking game"]]],
+  ["Learn", [["/library?type=news", "English from the News"], ["/library?type=blog", "Study tips"], ["/courses", "Courses A1–C2"], ["/level-test", "Free level check"], ["/play", "Pig Talk speaking game"]]],
   ["School", [["/about", "About us"], ["/hall-of-fame", "Hall of Fame"], ["/teach", "Teach with us"], ["/contact", "Contact"]]],
   ["Account", [["/login", "Sign in"], ["/join", "Create a student account"], ["/teach", "Apply as a teacher"]]],
 ];

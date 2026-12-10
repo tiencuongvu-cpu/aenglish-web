@@ -51,6 +51,53 @@ cause :: an idea or goal that people support :: Climate has not been a major cau
 ( ) Hockey should only be played outside.
 ( ) The Olympics should stop.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Jacquie Pierri played for Italy at the 2026 Winter Olympics.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Pierri studied medicine before becoming an athlete.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Pierri plans to stop playing hockey after the Olympics.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Ice rinks use a lot of energy.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("Her two worlds…")
+( ) Life in Milan
+( ) The history of ice hockey
+( ) A day of training
+(x) How sport and climate are connected
+
+? Paragraph D ("Pierri works with EcoAthletes…")
+( ) Young people and sport
+(x) Using fame for a cause
+( ) Why athletes earn so much
+( ) A new hockey team
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ Pierri has a master's degree in [[sustainable engineering]].
+_ Ice rinks need powerful [[refrigeration]] systems.
+_ EcoAthletes use their fame to raise [[awareness]] about climate change.
+
 ## Grammar spot: "As she puts it, …"
 
 Use **as ... puts it** to introduce someone's words in a natural way.
@@ -69,3 +116,16 @@ Use **as ... puts it** to introduce someone's words in a natural way.
 ## Write
 
 Write 80–120 words: a message from a famous person you admire to young people about the environment.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the average number of days with natural snow cover per winter at three ski resorts (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Resort | 1980s | 2000s | 2020s |
+| Resort A (1,200 m) | 120 | 98 | 75 |
+| Resort B (1,800 m) | 150 | 138 | 120 |
+| Resort C (2,400 m) | 185 | 180 | 172 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Famous sportspeople should use their fame to support social and environmental causes. To what extent do you agree or disagree?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

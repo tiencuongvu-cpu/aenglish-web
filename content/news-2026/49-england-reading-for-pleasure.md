@@ -61,6 +61,53 @@ pay dividends :: bring good results in the future :: an investment that will pay
 ( ) Only authors should decide what children read.
 ( ) Children should only read on screens.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? The new curriculum is the first big rewrite in more than ten years.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Secondary schools must set aside reading time every single day.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Most children in England prefer reading on screens.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The new reading check will be in Year 8.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("Why now?…")
+( ) The cost of books
+(x) The reasons behind the change
+( ) A famous author
+( ) Reading on screens
+
+? Paragraph D ("There will also be a new reading check…")
+( ) Primary schools
+( ) Reading for fun
+( ) A ticking time bomb
+(x) Testing and targets
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ More than [[2.2 million]] children took part in the National Year of Reading.
+_ The government wants to halve the reading gap for [[disadvantaged]] pupils by 2035.
+_ At least [[80%|80 percent]] of pupils should reach the expected standard in reading.
+
 ## Grammar spot: "be expected to" for rules and duties
 
 - Primary schools **will be expected to** set aside reading time every day.
@@ -79,3 +126,17 @@ pay dividends :: bring good results in the future :: an investment that will pay
 ## Write
 
 Write 150–180 words: "Should every school have a daily reading time? Give your opinion and two reasons."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the percentage of children who said they enjoy reading in their free time (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Year | Boys (%) | Girls (%) |
+| 2016 | 52 | 64 |
+| 2020 | 45 | 58 |
+| 2024 | 35 | 48 |
+| 2026 | 40 | 52 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think children should be free to read whatever they enjoy, while others believe schools should choose the books students read. Discuss both views and give your own opinion.* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

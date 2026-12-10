@@ -53,6 +53,53 @@ transition :: a change from one state to another :: regions facing the same tran
 (x) Industrial damage can be repaired, though it takes time.
 ( ) Other regions cannot copy the idea.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Planners started turning disused mines into lakes in 1967.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? The Lusatian Lakeland consists of 23 natural lakes.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Lake Como receives more tourists each year than the Lusatian Lakeland.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Some of the lakes release water into rivers during droughts.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("The lakes are not only for leisure…")
+(x) A water store for dry periods
+( ) The end of coal
+( ) Canals for boats
+( ) Swimming in the lakes
+
+? Paragraph E ("Perhaps most importantly…")
+( ) Why mines are dangerous
+( ) The cost of tourism
+( ) A model for Italy
+(x) A new economy after coal
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The lakes cover around [[14,000|14000]] hectares of water.
+_ Ten of the lakes will be linked by [[canals]].
+_ The region is a model for other coal regions facing the same [[transition]].
+
 ## Grammar spot: present perfect with "since"
 
 - Tourism and water sports **have since brought** new businesses. (from that time until now)
@@ -69,3 +116,16 @@ transition :: a change from one state to another :: regions facing the same tran
 ## Write
 
 Write 150–180 words: a proposal to turn an old or unused place in your city into something useful.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows employment in a former coal-mining region by sector (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Sector | 1990 (jobs) | 2010 (jobs) | 2025 (jobs) |
+| Coal mining | 45,000 | 8,000 | 1,500 |
+| Tourism and leisure | 2,000 | 9,000 | 16,000 |
+| Renewable energy | 0 | 3,000 | 7,500 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *When traditional industries such as coal mining close, governments should be responsible for creating new jobs in those regions. To what extent do you agree or disagree?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Band 7 tip: in Task 1, group the data and compare it rather than listing every number. In Task 2, keep one clear position from the introduction to the conclusion and use precise vocabulary from the article.

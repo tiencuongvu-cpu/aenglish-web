@@ -53,6 +53,53 @@ achieve :: to succeed in doing something :: The country has basically achieved i
 (x) Big changes can happen faster than expected.
 ( ) Petrol cars will never disappear.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? In 2025, more than 95% of new cars registered in Norway were fully electric.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? Plug-in hybrids made up most of the remaining new cars in Norway.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? Most electric cars sold in Norway were made in China.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? By December 2025 there were more electric cars than diesel cars on Norway's roads.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph D ("There was another milestone…")
+( ) A record month for sales
+( ) Why diesel cars are cheaper
+(x) A turning point for the cars already on the road
+( ) How charging points were built
+
+? Paragraph F ("How did Norway do it?…")
+(x) The policies behind the change
+( ) Why other countries cannot follow
+( ) Problems with electric batteries
+( ) The end of public transport
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ In 2025, Norway registered 179,549 new [[passenger cars]].
+_ In December, [[97.6%|97.6 percent]] of new cars sold were all-electric.
+_ Norway made electric cars cheaper and built [[charging points]] across the country.
+
 ## Grammar spot: comparing numbers
 
 - **up from** 88.9% (it was 88.9% before, now it is higher)
@@ -70,3 +117,16 @@ achieve :: to succeed in doing something :: The country has basically achieved i
 ## Write
 
 Write 80–120 words comparing transport in your city now and ten years ago.
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the share of new cars that were fully electric in Norway in 2024 and 2025 (figures from the article). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Measure | 2024 | 2025 |
+| Fully electric new cars (%) | 88.9 | 95.9 |
+| Cars that can be charged from a plug (%) | – | 97.5 |
+| Fully electric, December only (%) | – | 97.6 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think governments should ban the sale of new petrol and diesel cars as soon as possible. Others believe people should be free to choose. To what extent do you agree or disagree that a ban is the right policy?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Level tip (B1–B2): aim for band 5.5–6.5. In Task 1, start with an overview: the biggest number or the biggest change. In Task 2, give your opinion in the introduction and support it with two clear reasons and examples.

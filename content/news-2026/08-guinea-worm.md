@@ -51,6 +51,53 @@ eradicate :: to destroy something completely :: the second human disease ever er
 (x) smallpox
 ( ) polio
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? About 3.5 million people a year had Guinea worm disease in 1986.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? There is now an effective vaccine against Guinea worm disease.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? All ten cases in 2025 were in children.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? Smallpox is the only human disease that has been eradicated so far.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("Guinea worm disease spreads…")
+( ) A new medicine
+(x) How the parasite infects people
+( ) The life of Jimmy Carter
+( ) Clean water in cities
+
+? Paragraph D ("That is precisely why…")
+( ) A laboratory breakthrough
+( ) Volunteers who became doctors
+(x) Simple methods, great results
+( ) Why the campaign failed
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ The ten cases in 2025 were confined to [[three]] countries.
+_ People get the disease by drinking water with tiny water [[fleas]].
+_ Success depended on education, water [[filters]] and village volunteers.
+
 ## Grammar spot: "not ... but ..." for contrast
 
 - Its success depended **not on** a laboratory breakthrough **but on** education and simple tools.
@@ -67,3 +114,18 @@ eradicate :: to destroy something completely :: the second human disease ever er
 ## Write
 
 Write 120–150 words: "A simple idea that could solve a big problem in my community."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows reported human cases of Guinea worm disease in selected years (1986 and 2025 from the article; other years are practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Year | Reported cases |
+| 1986 | 3,500,000 (estimated) |
+| 1995 | 130,000 |
+| 2005 | 10,700 |
+| 2015 | 22 |
+| 2025 | 10 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think that preventing disease is more important than treating it. To what extent do you agree or disagree?* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Band 7 tip: in Task 1, group the data and compare it rather than listing every number. In Task 2, keep one clear position from the introduction to the conclusion and use precise vocabulary from the article.

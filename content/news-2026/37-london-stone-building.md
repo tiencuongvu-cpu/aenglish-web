@@ -53,6 +53,53 @@ innovative :: new and original :: the most innovative material
 ( ) Stone is too expensive to use.
 ( ) Steel will never be used again.
 
+
+## IELTS Reading practice
+
+> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+
+**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+
+? Concrete and steel are responsible for around 16% of humanity's carbon emissions.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+? The London building uses steel beams to support some floors.
+( ) TRUE
+(x) FALSE
+( ) NOT GIVEN
+
+? The volcanic stone for the building came from Italy.
+( ) TRUE
+( ) FALSE
+(x) NOT GIVEN
+
+? The designers say stone is the second most sustainable building material after timber.
+(x) TRUE
+( ) FALSE
+( ) NOT GIVEN
+
+**Matching headings.** Choose the best heading for each paragraph.
+
+? Paragraph C ("Using stone in this way…")
+( ) Why concrete is strong
+(x) An ancient material, modern engineering
+( ) Temples and cathedrals in London
+( ) A cheap new material
+
+? Paragraph E ("The reason is simple…")
+( ) Rules for tall buildings
+(x) Why stone has a low carbon cost
+( ) The future of timber
+( ) Transport problems
+
+**Sentence completion.** Complete the sentences below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.
+
+_ About [[1,000|1000]] tonnes of volcanic stone carry the building's weight.
+_ Stone can cut a structure's carbon footprint by up to [[95%|95 percent]].
+_ This depends on the stone being sourced [[domestically]].
+
 ## Grammar spot: "provided (that)" for conditions
 
 - It can cut emissions by up to 95%, **provided** the stone is sourced domestically.
@@ -69,3 +116,17 @@ innovative :: new and original :: the most innovative material
 ## Write
 
 Write 150–180 words: "Old ideas that could solve modern problems."
+
+## IELTS Writing practice
+
+**Task 1 · about 20 minutes.** The table below shows the estimated carbon footprint of the structure of a ten-storey building made from different materials, in tonnes of CO2 (practice data invented for this task). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.
+
+| Main structural material | Carbon footprint (tonnes CO2) |
+| Concrete | 1,800 |
+| Steel | 1,500 |
+| Timber | 300 |
+| Load-bearing stone | 350 |
+
+**Task 2 · about 40 minutes.** Write about the following topic: *Some people think new buildings should be built in traditional styles with local materials, while others prefer modern designs and materials. Discuss both views and give your own opinion.* Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+
+> Band 7 tip: in Task 1, group the data and compare it rather than listing every number. In Task 2, keep one clear position from the introduction to the conclusion and use precise vocabulary from the article.

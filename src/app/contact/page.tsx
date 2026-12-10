@@ -47,7 +47,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
               <p className="font-display text-lg font-bold">Quicker answers</p>
               <ul className="mt-2 space-y-1.5 text-sm font-semibold">
                 <li><Link href="/level-test" className="underline decoration-2 underline-offset-4 hover:text-brand-700">Find your level in 3 minutes</Link></li>
-                <li><Link href="/courses" className="underline decoration-2 underline-offset-4 hover:text-brand-700">See all courses, A2 to C1</Link></li>
+                <li><Link href="/courses" className="underline decoration-2 underline-offset-4 hover:text-brand-700">See all courses, A1 to C2</Link></li>
                 <li><Link href="/#faq" className="underline decoration-2 underline-offset-4 hover:text-brand-700">Read the questions people ask most</Link></li>
               </ul>
             </div>

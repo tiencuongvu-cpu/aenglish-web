@@ -92,7 +92,7 @@ The reason it made me so happy is the amount of time and thought that went into 
       {
         approach: "Practical gift that changed a habit",
         notes: ["Kindle", "uncle working in Japan", "after university entrance exam", "read 30 books, English novels", "rewarded effort, new habit"],
-        text: `I'm going to talk about an e-reader that my uncle gave me about two years ago. He works as an engineer in Japan, and he brought it back when he visited at Tet, just after I'd finished my university entrance exams.
+        text: `I'm going to talk about an e-reader that my uncle gave me about two years ago. He works as an engineer in Japan, and he brought it back when he came home for the summer, just after I'd finished my university entrance exams.
 
 At first I wasn't sure what to think. I'd always loved paper books, and I couldn't imagine reading on a screen. But he'd already loaded it with about twenty English novels, mostly easy classics and detective stories, because he knew I wanted to improve my English. He said, "Read one a month and tell me about it when I come back."
 
@@ -169,7 +169,7 @@ I think it's so useful because it doesn't just help me do things faster; it has 
       { q: "How has technology changed the way students learn?", tip: "Positive and negative.", sample: "It's made information far more accessible. A student today can watch a lecture from a top university for free or ask an AI tool to explain a concept in simpler words. The downside is distraction: the same device that holds your textbook also holds social media, so students need much more self-discipline than in the past." },
       { q: "Are older people slower to adopt new technology? Why?", tip: "Explain causes, avoid stereotypes.", sample: "On average, yes, but I don't think it's about ability. Older people didn't grow up with these tools, so they lack the basic patterns, like knowing that you can swipe or that most mistakes can be undone. They may also see less reason to change if their current way works. When they have a strong motivation, like video-calling grandchildren, many learn very quickly." },
       { q: "Do we rely too much on technology?", tip: "Give a clear view with an example.", sample: "In some areas, I think we do. Many people can't find their way around their own city without a map app, or remember a phone number. That's fine until the battery dies or the network goes down. I'm not against technology, but it's worth keeping some basic skills so that we're not completely helpless without it." },
-      { q: "What technology do you think will be important in the future?", tip: "Predict with a reason.", sample: "Artificial intelligence is the obvious answer, especially in education and healthcare, where it could give personalised support to huge numbers of people. I'd also say battery technology, because cleaner transport and renewable energy both depend on storing electricity cheaply." },
+      { q: "What technology do you think will be important in the future?", tip: "Predict with a reason.", sample: "Artificial intelligence is the obvious answer, especially in education and healthcare, where it could give personalised support to huge numbers of people. I'd also say battery technology, because cleaner transport and renewable energy both depend on storing electricity cheaply. Either of them could change daily life as much as smartphones did, so how carefully they're regulated really matters." },
     ],
   },
   {
@@ -193,7 +193,7 @@ I think it's so useful because it doesn't just help me do things faster; it has 
 
 The story is told by a man in his forties who looks back on his childhood in a small village with his three best friends. They invent games, play tricks on the adults and make up their own rules about how the world should work. On the surface it's a very simple, funny book, but there's a sadness underneath it, because the narrator knows those days can never come back, and he gradually realises that he's become exactly the kind of serious adult he used to laugh at.
 
-I enjoyed it for a couple of reasons. Firstly, it's genuinely funny. There's one scene where the children decide to treat their parents as if they were the children, and I laughed out loud reading it. Secondly, and more importantly, it made me see my own parents differently. Until then I'd thought of them simply as parents, but the book made me think about the children they'd once been and the things they'd had to give up to become responsible adults.
+I enjoyed it for a couple of reasons. Firstly, it's genuinely funny. Some of the games the children invent, and the serious logic they use to defend them, are so absurd that I laughed out loud more than once. Secondly, and more importantly, it made me see my own parents differently. Until then I'd thought of them simply as parents, but the book made me think about the children they'd once been and the things they'd had to give up to become responsible adults.
 
 It's the kind of book you can read in an afternoon but think about for years. I've reread it twice since then, and each time I notice something new, probably because I'm a bit older each time.`,
         why: {

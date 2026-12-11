@@ -144,7 +144,7 @@ I'd like to do this job because it would combine three things I love: history, t
 
 I set this goal at the end of my second year at university, after a guest lecture by a professor from a British university. She talked about research on how children learn languages and about teaching methods I'd never heard of, and I remember thinking that I wanted to study at that level and then bring those ideas back to Vietnam.
 
-I've broken the plan down into several steps. The first is my IELTS score: most scholarships require at least 7.0 overall, so I'm aiming for 7.5 to be safe, and I'm practising every day, especially speaking and writing. The second is keeping my grades high, because scholarship committees look closely at academic records. Thirdly, I'm trying to get some research experience, so I've joined a project with one of my lecturers on student motivation. Finally, I'm planning to apply in the autumn of my final year, which gives me about eighteen months to prepare my application and personal statement.
+I've broken the plan down into several steps. The first is my IELTS score: most scholarships require at least 7.0 overall, so I'm aiming for 7.5 to be safe, and I'm practising every day, especially speaking and writing. The second is keeping my grades high, because scholarship committees look closely at academic records. Thirdly, I'm trying to get some research experience, so I've joined a project with one of my lecturers on student motivation. Finally, I'm planning to apply in the autumn of my final year, which still gives me time to draft my personal statement properly and get feedback on it from my lecturers.
 
 It's important to me for both professional and personal reasons. Professionally, I believe that studying in a different education system would make me a much better teacher, and I'd like to help train other teachers when I come back. Personally, nobody in my family has ever studied abroad. My parents grew up in a small village and left school quite young, so achieving this would mean a lot to them as well as to me. Even if I don't succeed the first time, I know that working towards it is already making me more disciplined and focused.`,
         why: {
@@ -256,7 +256,7 @@ I like this tradition for two reasons. Firstly, it's one of the few celebrations
       {
         approach: "Suspense → news → reaction → feelings",
         notes: ["passed university entrance, ULIS", "July, results online, midnight", "website crashed, refreshed 1 hour", "told mum first, she cried", "relief, pride, then nervous"],
-        text: `I'd like to describe the night I found out that I'd been accepted into the university I'm studying at now.
+        text: `I'd like to describe the night I got my national exam results, which was when I found out I'd be able to study at the university I'm at now.
 
 It was in July, after the national high school exam. The results were due to be published online at midnight, and I'd been waiting for weeks, going over every answer in my head and imagining the worst. That night I couldn't sit still. I sat in front of my laptop from about half past eleven, and when midnight came, the website crashed because hundreds of thousands of students were trying to log in at the same time. I must have refreshed the page a hundred times over the next hour.
 

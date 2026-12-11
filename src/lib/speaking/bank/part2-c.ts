@@ -135,16 +135,16 @@ I felt a bit humbled, because I'd been very confident in my original opinion wit
     samples: [
       {
         approach: "Journey as a story with a problem",
-        notes: ["Hanoi → Hue, overnight train", "with mum and sister, Grade 10", "14 hours, delay 3 h, flood", "card games, strangers, Hai Van pass", "exhausting but best part"],
-        text: `I'd like to describe a train journey I took from Hanoi to Hue with my mum and my younger sister when I was in Grade 10.
+        notes: ["Hanoi → Da Nang, overnight train", "with mum and sister, Grade 10", "16 hours, delay 3 h, flood", "card games, strangers, Hai Van pass", "exhausting but best part"],
+        text: `I'd like to describe a train journey I took from Hanoi to Da Nang with my mum and my younger sister when I was in Grade 10.
 
-We were visiting my aunt, who'd just moved to Hue for work, and my mum decided we should go by train rather than fly, partly to save money and partly because she wanted us to see the countryside. We booked a sleeper cabin on the overnight train, which was supposed to take about fourteen hours.
+We were visiting my aunt, who'd just moved to Da Nang for work, and my mum decided we should go by train rather than fly, partly to save money and partly because she wanted us to see the countryside. We booked a sleeper cabin on the overnight train, which was supposed to take about sixteen hours.
 
 We set off in the early evening. The cabin was tiny, with four narrow bunks, and we shared it with an elderly couple from Thanh Hoa who were going to visit their grandchildren. At first I was a bit annoyed, because I'd wanted privacy, but they turned out to be lovely. They shared their sticky rice with us and taught us a card game that we played until almost midnight.
 
-The problems started in the early morning, when heavy rain flooded part of the track and we had to wait for nearly three hours in the middle of nowhere. There was no air conditioning, the toilet stopped working, and my sister was completely bored. But once we started moving again, we came to the coastal section near Hai Van, and the view was incredible: mist over the mountains on one side and the sea on the other.
+The problems started in the early morning, when heavy rain flooded part of the track and we had to wait for nearly three hours in the middle of nowhere. There was no air conditioning, the toilet stopped working, and my sister was completely bored. But once we started moving again, we passed Hue and came to the coastal section around the Hai Van Pass, and the view was incredible: mist over the mountains on one side and the sea on the other.
 
-Overall, I'd say I felt two things. Physically, the journey was exhausting, and by the time we arrived I just wanted a shower and a bed. But looking back, it's one of the trips I remember best, much more than the time in Hue itself. I think slow travel gives you time to notice things and meet people you'd never talk to otherwise.`,
+Overall, I'd say I felt two things. Physically, the journey was exhausting, and by the time we arrived I just wanted a shower and a bed. But looking back, it's one of the trips I remember best, much more than the time in Da Nang itself. I think slow travel gives you time to notice things and meet people you'd never talk to otherwise.`,
         why: {
           fc: "Narrates a long, detailed journey in clear stages with natural time markers ('We set off…', 'The problems started…', 'once we started moving again…') and a thoughtful conclusion.",
           lr: "Accurate travel vocabulary: 'sleeper cabin', 'bunks', 'set off', 'flooded part of the track', 'in the middle of nowhere', 'coastal section', 'slow travel'.",
@@ -157,7 +157,7 @@ Overall, I'd say I felt two things. Physically, the journey was exhausting, and 
         notes: ["motorbike, Ha Giang loop, 4 days", "3 university friends, hired driver for 1", "300 km, mountain passes", "rain, flat tyre, homestay", "freedom, small, proud"],
         text: `The longest journey I've been on was a four-day motorbike trip around the Ha Giang loop in the far north of Vietnam, which I did with three friends from university last year.
 
-None of us were confident enough to ride the mountain roads ourselves, so two of us rode with local drivers, known as "easy riders", and the others rode their own bikes. Altogether we covered about three hundred and fifty kilometres, going over some very steep mountain passes with sharp bends and huge drops on one side.
+Only two of us were confident enough to ride the mountain roads ourselves, so the other two sat behind local drivers, known as "easy riders", while we followed on our own bikes. Altogether we covered about three hundred and fifty kilometres, going over some very steep mountain passes with sharp bends and huge drops on one side.
 
 Each day followed a similar pattern. We'd set off early in the morning, stop every hour or so to take photos and stretch our legs, have lunch in a small roadside restaurant and arrive at a homestay before dark. On the second day it poured with rain for hours, and one of the bikes got a flat tyre on a remote road. We had to wait almost an hour until a farmer with a repair kit came past and helped us, refusing to accept any money.
 
@@ -167,7 +167,7 @@ I felt a mixture of things. During the hard parts, especially in the rain, I was
         why: {
           fc: "Coherent, organised talk that moves from logistics to routine to an incident to reflection. Fluent with varied, appropriate discourse markers.",
           lr: "Rich vocabulary: 'covered', 'steep mountain passes', 'sharp bends', 'stretch our legs', 'poured with rain', 'flat tyre', 'limestone', 'rice terraces', 'clinging to the hillsides'.",
-          gra: "Accurate range: 'would' for repeated past actions, participle clauses ('refusing to accept any money', 'clinging to…'), past perfect, 'None of us were confident enough to…'.",
+          gra: "Accurate range: 'would' for repeated past actions, participle clauses ('refusing to accept any money', 'clinging to…'), past perfect, 'Only two of us were confident enough to…'.",
           pr: "To imitate: say numbers clearly ('three hundred and FIFTY'), and use a slower, wondering tone for 'layer after layer of limestone mountains'.",
         },
       },

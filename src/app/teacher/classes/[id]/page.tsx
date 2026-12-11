@@ -6,6 +6,7 @@ import ConfirmButton from "@/components/ConfirmButton";
 import MaterialUpload from "@/components/MaterialUpload";
 import { AddStudentForm, ImportStudentsForm } from "@/components/StudentForms";
 import { requireRole } from "@/lib/auth";
+import { getPrompt } from "@/lib/writing";
 import { fmtDate, initials, levelColor, SKILL_COLOR, SKILL_LABEL, SKILLS } from "@/lib/format";
 import {
   addLinkMaterial,
@@ -41,6 +42,28 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
     .filter((p): p is Student => !!p)
     .sort((a, b) => a.full_name.localeCompare(b.full_name, "vi"));
 
+  const { data: writingRows } = students.length
+    ? await supabase
+        .from("writing_attempts")
+        .select("id, user_id, task, prompt_id, overall, engine, created_at")
+        .in("user_id", students.map((s) => s.id))
+        .order("created_at", { ascending: false })
+        .limit(200)
+    : { data: [] };
+  const writing = (writingRows ?? []) as { id: string; user_id: string; task: number; prompt_id: string; overall: number; engine: string; created_at: string }[];
+  const nameOf = new Map(students.map((s) => [s.id, s.full_name]));
+  const writingBy = students
+    .map((s) => {
+      const mine = writing.filter((w) => w.user_id === s.id);
+      const avg = (t: number) => {
+        const list = mine.filter((w) => w.task === t).slice(0, 5);
+        return list.length ? Math.round((list.reduce((x, w) => x + Number(w.overall), 0) / list.length) * 2) / 2 : null;
+      };
+      return { s, n: mine.length, t1: avg(1), t2: avg(2) };
+    })
+    .filter((r) => r.n > 0)
+    .sort((a, b) => b.n - a.n);
+
   const tasks = assignments ?? [];
   const now = Date.now();
   const dueTasks = tasks.filter((a) => a.due_at && new Date(a.due_at).getTime() < now);
@@ -71,7 +94,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const attention = ranking.filter((r) => r.missing >= 1 || (r.pct != null && r.pct < 65)).slice(0, 4);
   const col = levelColor(cls.level);
 
-  const NAV = [["overview", "Overview"], ["tasks", `Tasks (${tasks.length})`], ["students", `Students (${students.length})`], ["materials", `Materials (${materials?.length ?? 0})`]];
+  const NAV = [["overview", "Overview"], ["tasks", `Tasks (${tasks.length})`], ["students", `Students (${students.length})`], ["writing", `IELTS Writing (${writing.length})`], ["materials", `Materials (${materials?.length ?? 0})`]];
 
   return (
     <>
@@ -251,6 +274,59 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             <AddStudentForm action={addStudent.bind(null, id)} />
             <ImportStudentsForm action={importStudents.bind(null, id)} />
           </div>
+        </section>
+
+        {/* IELTS Writing */}
+        <section id="writing" className="card scroll-mt-24 space-y-5">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <h2 className="h2 text-2xl">IELTS Writing practice</h2>
+              <p className="text-sm text-mute">Answers your students wrote on the <Link href="/writing" className="font-semibold underline">IELTS Writing</Link> page, with their estimated bands (average of the last 5).</p>
+            </div>
+          </div>
+          {writingBy.length ? (
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[420px] text-sm">
+                <thead>
+                  <tr className="border-b border-line text-left text-xs font-extrabold tracking-wide text-mute uppercase">
+                    <th className="py-2 pr-3">Student</th>
+                    <th className="py-2 pr-3">Answers</th>
+                    <th className="py-2 pr-3">Task 1</th>
+                    <th className="py-2">Task 2</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {writingBy.map((r) => (
+                    <tr key={r.s.id}>
+                      <td className="py-2 pr-3 font-semibold">{r.s.full_name}</td>
+                      <td className="py-2 pr-3">{r.n}</td>
+                      <td className="py-2 pr-3 font-bold">{r.t1 == null ? "–" : r.t1.toFixed(1)}</td>
+                      <td className="py-2 font-bold">{r.t2 == null ? "–" : r.t2.toFixed(1)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ) : (
+            <p className="text-mute">No writing answers yet. Share the link /writing with your class.</p>
+          )}
+          {writing.length > 0 && (
+            <div className="space-y-2">
+              <h3 className="font-bold">Latest answers</h3>
+              <ul className="divide-y divide-line rounded-2xl border border-line">
+                {writing.slice(0, 10).map((w) => (
+                  <li key={w.id}>
+                    <Link href={`/writing/attempts/${w.id}`} className="flex items-center justify-between gap-3 px-4 py-2.5 text-sm hover:bg-paper-2">
+                      <span className="min-w-0 truncate">
+                        <b>{nameOf.get(w.user_id) ?? "Student"}</b> · Task {w.task} · {getPrompt(w.prompt_id)?.title ?? w.prompt_id}
+                      </span>
+                      <span className="shrink-0 text-mute">{fmtDate(w.created_at)} · <b className="text-ink">Band {Number(w.overall).toFixed(1)}</b></span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </section>
 
         {/* Materials */}

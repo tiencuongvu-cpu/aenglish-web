@@ -1,0 +1,170 @@
+/**
+ * IELTS Academic Writing practice: types shared by the question bank, the pages and the marker.
+ * All prompts are original (written for Aenglish in the style of real IELTS questions).
+ */
+
+export type TaskNo = 1 | 2;
+
+export const TASK1_TYPES = ["line", "bar", "pie", "table", "mixed", "process", "map"] as const;
+export const TASK2_TYPES = ["opinion", "discussion", "advantages", "problem", "two-part"] as const;
+export type Task1Type = (typeof TASK1_TYPES)[number];
+export type Task2Type = (typeof TASK2_TYPES)[number];
+export type QType = Task1Type | Task2Type;
+
+export const TYPE_LABEL: Record<QType, string> = {
+  line: "Line graph",
+  bar: "Bar chart",
+  pie: "Pie chart",
+  table: "Table",
+  mixed: "Mixed charts",
+  process: "Process diagram",
+  map: "Maps",
+  opinion: "Opinion (agree or disagree)",
+  discussion: "Discuss both views",
+  advantages: "Advantages and disadvantages",
+  problem: "Problem and solution",
+  "two-part": "Two-part question",
+};
+
+export const WRITING_TOPICS = [
+  { id: "education", label: "Education" },
+  { id: "technology", label: "Technology & science" },
+  { id: "environment", label: "Environment" },
+  { id: "energy", label: "Energy & resources" },
+  { id: "health", label: "Health & food" },
+  { id: "work", label: "Work & economy" },
+  { id: "society", label: "Family & society" },
+  { id: "government", label: "Government & crime" },
+  { id: "media", label: "Media & advertising" },
+  { id: "globalisation", label: "Travel & globalisation" },
+  { id: "culture", label: "Culture, arts & sport" },
+  { id: "cities", label: "Cities, housing & transport" },
+] as const;
+export type WritingTopic = (typeof WRITING_TOPICS)[number]["id"];
+export const WTOPIC_LABEL = Object.fromEntries(WRITING_TOPICS.map((t) => [t.id, t.label])) as Record<WritingTopic, string>;
+
+// ---------------------------------------------------------------------------
+// Task 1 visuals (drawn as SVG by TaskVisual)
+// ---------------------------------------------------------------------------
+export type Series = { name: string; values: number[] };
+
+export type LineChart = { kind: "line"; title: string; unit: string; x: string[]; series: Series[]; yMax?: number; yLabel?: string };
+export type BarChart = { kind: "bar"; title: string; unit: string; categories: string[]; series: Series[]; horizontal?: boolean; yMax?: number; yLabel?: string };
+export type PieChart = { kind: "pie"; title: string; pies: { label: string; slices: { name: string; value: number }[] }[] };
+export type TableVisual = { kind: "table"; title: string; columns: string[]; rows: (string | number)[][]; note?: string };
+export type ProcessVisual = { kind: "process"; title: string; steps: { label: string; note?: string }[]; cycle?: boolean; natural?: boolean };
+/** Map features sit on a 100 x 70 grid. */
+export type MapFeature = {
+  type: "building" | "area" | "trees" | "water" | "road" | "path" | "field" | "car" | "sport";
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  label?: string;
+};
+export type MapVisual = { kind: "map"; title: string; maps: { label: string; features: MapFeature[] }[] };
+export type Visual = LineChart | BarChart | PieChart | TableVisual | ProcessVisual | MapVisual;
+
+// ---------------------------------------------------------------------------
+// Plans, samples and prompts
+// ---------------------------------------------------------------------------
+export type PlanParagraph = {
+  /** e.g. "Introduction", "Overview", "Body 1" */
+  role: string;
+  /** The ONE main idea (or the job) of this paragraph. */
+  idea: string;
+  /** How to develop it: explanation → example/evidence → result, or the data to select. */
+  develop: string[];
+};
+
+export type Plan = {
+  /** How to think about this question before writing (analyse the task). */
+  thinking: string[];
+  /** Task 2: the position (thesis) in one sentence. Task 1: the overview in one sentence. */
+  thesis: string;
+  paragraphs: PlanParagraph[];
+  /** Useful topic language (collocations), with no copying of whole sentences. */
+  language: string[];
+};
+
+export type Criterion = "ta" | "cc" | "lr" | "gra";
+
+export type Sample = {
+  /** Short name of the approach, e.g. "Grouped by trend" or "Agree completely". */
+  approach: string;
+  /** Paragraphs separated by a blank line. */
+  text: string;
+  /** Why this sample is Band 9, one note per criterion, quoting the text. */
+  notes: Record<Criterion, string>;
+};
+
+type Base = {
+  id: string;
+  topic: WritingTopic;
+  /** Short title for lists. */
+  title: string;
+  /** The task as the candidate sees it (without the standard rubric lines). */
+  prompt: string;
+  plan: Plan;
+  samples: [Sample, Sample];
+};
+export type Task1Prompt = Base & { task: 1; type: Task1Type; visuals: Visual[] };
+export type Task2Prompt = Base & { task: 2; type: Task2Type };
+export type WritingPrompt = Task1Prompt | Task2Prompt;
+
+// ---------------------------------------------------------------------------
+// Marking result (what the AI marker returns, after validation)
+// ---------------------------------------------------------------------------
+export type CriterionFeedback = {
+  band: number;
+  strengths: string[];
+  weaknesses: string[];
+  /** The single most useful change to reach the next band, with an example. */
+  next_step: string;
+};
+
+export type Feedback = {
+  summary: string;
+  criteria: Record<Criterion, CriterionFeedback>;
+  paragraphs: { paragraph: number; main_idea: string; comment: string }[];
+  corrections: { original: string; better: string; why: string; criterion: Criterion }[];
+  band9_rewrite: { original: string; rewrite: string; what_changed: string };
+  action_plan: string[];
+};
+
+export type Attempt = {
+  id: string;
+  user_id: string;
+  task: TaskNo;
+  prompt_id: string;
+  essay: string;
+  word_count: number;
+  minutes: number | null;
+  ta: number | null;
+  cc: number | null;
+  lr: number | null;
+  gra: number | null;
+  overall: number | null;
+  feedback: Feedback | null;
+  engine: "ai" | "estimate";
+  created_at: string;
+};
+
+export const CRITERIA: Criterion[] = ["ta", "cc", "lr", "gra"];
+export const CRITERION_LABEL = (task: TaskNo): Record<Criterion, string> => ({
+  ta: task === 1 ? "Task Achievement" : "Task Response",
+  cc: "Coherence & Cohesion",
+  lr: "Lexical Resource",
+  gra: "Grammatical Range & Accuracy",
+});
+export const CRITERION_SHORT = (task: TaskNo): Record<Criterion, string> => ({ ta: task === 1 ? "TA" : "TR", cc: "CC", lr: "LR", gra: "GRA" });
+
+/** Task band = mean of the four criteria, rounded DOWN to the nearest half band (the usual examiner convention). */
+export function taskBand(b: Pick<Attempt, Criterion>) {
+  const v = CRITERIA.map((c) => b[c]);
+  if (v.some((x) => x == null)) return null;
+  const mean = (v as number[]).reduce((a, x) => a + x, 0) / 4;
+  return Math.floor(mean * 2) / 2;
+}
+
+export const countWords = (s: string) => (s.match(/[A-Za-z0-9][A-Za-z0-9'’\-%.,]*/g) ?? []).length;

@@ -5,6 +5,7 @@ const NAV: [string, string][] = [
   ["/library", "Lessons"],
   ["/courses", "Courses"],
   ["/level-test", "Level check"],
+  ["/writing", "IELTS Writing"],
   ["/hall-of-fame", "Hall of Fame"],
   ["/teach", "Teach with us"],
   ["/about", "About"],
@@ -15,9 +16,9 @@ export default function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
       <div className="container-x flex h-[70px] items-center justify-between gap-4">
         <Logo />
-        <nav className="hidden items-center gap-1 text-[15px] font-semibold lg:flex" aria-label="Main">
+        <nav className="hidden items-center gap-0.5 text-[15px] font-semibold xl:flex" aria-label="Main">
           {NAV.map(([href, label]) => (
-            <Link key={href} href={href} className="rounded-lg px-3.5 py-2 text-ink-2 transition hover:bg-paper-2 hover:text-ink">
+            <Link key={href} href={href} className="rounded-lg px-2.5 py-2 whitespace-nowrap text-ink-2 transition hover:bg-paper-2 hover:text-ink">
               {label}
             </Link>
           ))}
@@ -25,7 +26,7 @@ export default function SiteHeader() {
         <div className="flex items-center gap-2">
           <Link href="/login" className="hidden rounded-lg px-3.5 py-2 text-[15px] font-bold hover:bg-paper-2 sm:inline-flex">Log in</Link>
           <Link href="/join" className="btn btn-accent hidden min-h-10 sm:inline-flex">Start learning</Link>
-          <details className="group relative lg:hidden">
+          <details className="group relative xl:hidden">
             <summary className="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-xl border border-line bg-white [&::-webkit-details-marker]:hidden" aria-label="Menu">
               <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true">
                 <path d="M4 7h16M4 12h16M4 17h16" className="group-open:hidden" />

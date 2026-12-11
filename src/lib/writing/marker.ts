@@ -39,7 +39,7 @@ function providers(): Provider[] {
       model: process.env.WRITING_AI_MODEL || "openai/gpt-oss-120b",
       // Groq's free tier allows ~8,000 tokens per minute for this model, counting the prompt (~4,300)
       // plus max_tokens, so the answer budget is kept under that and reasoning stays short.
-      extra: { reasoning_effort: "low", max_tokens: Number(process.env.WRITING_AI_MAX_TOKENS) || 3600 },
+      extra: { reasoning_effort: "low", max_tokens: Number(process.env.WRITING_AI_MAX_TOKENS) || 3300 },
     });
   return out;
 }
@@ -84,7 +84,11 @@ ${EXAMINER_RULES[task].map((r) => `- ${r}`).join("\n")}
 
 # CALIBRATION
 ${CALIBRATION.map((r) => `- ${r}`).join("\n")}
-- Do not inflate. A typical learner essay is Band 5–6.5. Give 8 or 9 only when the descriptor is fully met.
+- Be a STRICT, demanding senior examiner, the kind whose marks are never later raised on appeal. When a criterion sits between two bands, award the LOWER band. Every band must be justified by evidence quoted from the response.
+- Do not inflate. A typical learner essay is Band 5–6.5. Band 8 needs a script where almost nothing is wrong; Band 9 needs a script where you cannot find a single meaningful weakness in that criterion.
+- Check relevance line by line: an idea that does not directly answer THIS question (or a Task 1 detail not in the data) is a weakness in TA/TR even if it is well written. A memorised or generic paragraph that could fit many questions caps TR at 6.
+- Check logic: every claim must be explained and supported; a jump in reasoning, an over-generalisation ("everyone", "always") or an example that does not prove the point is a weakness in TR/CC.
+- Count errors honestly: three or more grammar or word-choice errors cap that criterion at 7; frequent errors cap it at 6.
 - Do not punish British or American spelling, as long as it is consistent.
 - A good essay may use a different approach from the reference plan: judge it on the descriptors, not on whether it matches the plan.
 

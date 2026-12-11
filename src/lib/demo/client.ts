@@ -7,6 +7,7 @@
 import { NEWS_2026 } from "@/lib/content/news-2026";
 import { SAMPLE_POSTS } from "@/lib/content/sample-posts";
 import { demoWritingAttempts } from "./writing";
+import { demoIeltsSubmission, demoIeltsTask, demoNotes, demoSpeakingAttempts, demoSummaries } from "./speaking";
 import {
   FX_ASSIGNMENTS,
   FX_CLASSES,
@@ -30,14 +31,14 @@ function db(): Record<string, Row[]> {
       storage_path: m.kind === "file" ? `${m.class_id}/sample.pdf` : null,
       created_at: iso(-24 * m.daysAgo),
     })),
-    assignments: FX_ASSIGNMENTS.map((a) => ({ ...a, due_at: iso(24 * a.dueDays), created_at: iso(-24 * a.createdDays) })),
+    assignments: [...FX_ASSIGNMENTS.map((a) => ({ ...a, due_at: iso(24 * a.dueDays), created_at: iso(-24 * a.createdDays) })), demoIeltsTask()],
     submissions: FX_SUBMISSIONS.map((s) => ({
       ...s,
       file_path: null,
       audio_path: null,
       submitted_at: iso(-s.submittedHoursAgo),
       graded_at: s.gradedHoursAgo == null ? null : iso(-s.gradedHoursAgo),
-    })),
+    }) as Row).concat([demoIeltsSubmission()]),
     posts: SAMPLE_POSTS.map((p, i) => ({
       id: `dp000000-0000-4000-8000-00000000000${i}`,
       ...p,
@@ -64,6 +65,9 @@ function db(): Record<string, Row[]> {
     ),
     pig_pens: demoPens(),
     writing_attempts: demoWritingAttempts(),
+    speaking_attempts: demoSpeakingAttempts(),
+    student_notes: demoNotes(),
+    progress_summaries: demoSummaries(),
     site_settings: [],
     messages: [
       { id: "dm000000-0000-4000-8000-000000000001", name: "Hoàng Thị Lan", email: "lan.parent@example.com", topic: "course", body: "Hello, my son is in grade 8 and got 6/12 on your level check. Is there an A2 or B1 class at the weekend? Thank you.", handled: false, created_at: iso(-5) },
@@ -114,7 +118,7 @@ function demoPens(): Row[] {
 }
 
 /** Primary keys, for upserts and new rows. */
-const PK: Record<string, string> = { pig_pens: "student_id", site_settings: "key", class_members: "class_id,student_id" };
+const PK: Record<string, string> = { pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id" };
 
 // relation name -> [table, local key, foreign key, one|many]
 const REL: Record<string, Record<string, [string, string, string, "one" | "many"]>> = {
@@ -167,7 +171,11 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
     case "pig_pens":
       return row.student_id === uid;
     case "writing_attempts":
+    case "speaking_attempts":
       return row.user_id === uid || (me?.role === "teacher" && data.class_members.some((m) => m.student_id === row.user_id && myClasses.includes(m.class_id)));
+    case "student_notes":
+    case "progress_summaries":
+      return row.student_id === uid || (me?.role === "teacher" && data.class_members.some((m) => m.student_id === row.student_id && myClasses.includes(m.class_id)));
     case "posts":
       return row.published === true || row.author_id === uid;
     case "classes":

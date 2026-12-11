@@ -1,4 +1,4 @@
--- Aenglish – migration 006: new students wait for the teacher's approval
+-- Aenglish – migration 007: new students wait for the teacher's approval
 -- Run once in Supabase: SQL Editor > New query > paste > Run. Safe to run again.
 --
 -- Before: a student who signed up on /join could use the student area at once.

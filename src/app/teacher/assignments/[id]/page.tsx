@@ -6,6 +6,7 @@ import FeedbackField from "@/components/FeedbackField";
 import { requireRole } from "@/lib/auth";
 import { fmtDate, initials, SKILL_COLOR, SKILL_LABEL } from "@/lib/format";
 import { deleteAssignment, gradeSubmission } from "../../actions";
+import { ieltsHref } from "@/lib/ielts-links";
 
 export default async function AssignmentMarking({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -60,6 +61,12 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
             </div>
           </div>
           {a.instructions && <p className="mt-5 rounded-2xl bg-paper p-4 leading-7 whitespace-pre-wrap">{a.instructions}</p>}
+          {a.ielts_kind && a.ielts_item && (
+            <p className="mt-4 text-sm">
+              IELTS {a.ielts_kind} task: students&apos; answers are marked by the AI examiner and handed in automatically.{" "}
+              <Link className="font-bold underline" href={ieltsHref(a.ielts_kind, a.ielts_item)}>Open the question</Link>
+            </p>
+          )}
         </header>
 
         {missing.length > 0 && (
@@ -84,7 +91,18 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
                   {s.graded_at ? <span className="badge bg-lime-300 text-ink">Marked · {s.score}/{a.max_score}</span> : <span className="badge bg-tang-500 text-ink">To mark</span>}
                 </span>
               </div>
-              {s.text_answer && <div className="rounded-2xl bg-paper p-4 leading-7 whitespace-pre-wrap">{s.text_answer}</div>}
+              {s.attempt_path && (
+                <div className="flex flex-wrap items-center gap-2 rounded-2xl bg-lime-100 p-3 text-sm">
+                  <span className="font-semibold">AI band: {s.score ?? "–"}/9 (provisional).</span>
+                  <Link href={s.attempt_path} className="btn-soft">Open the full feedback</Link>
+                  {who && <Link href={`/teacher/students/${s.student_id}`} className="btn-soft">Progress &amp; notes</Link>}
+                </div>
+              )}
+              {s.text_answer && (s.attempt_path ? (
+                <details className="rounded-2xl bg-paper p-4"><summary className="cursor-pointer font-semibold">Show the answer</summary><div className="mt-3 leading-7 whitespace-pre-wrap">{s.text_answer}</div></details>
+              ) : (
+                <div className="rounded-2xl bg-paper p-4 leading-7 whitespace-pre-wrap">{s.text_answer}</div>
+              ))}
               {s.file_path && signed.get(s.file_path) && (
                 <a href={signed.get(s.file_path)} target="_blank" rel="noreferrer" className="btn-soft">📎 Open attached file</a>
               )}

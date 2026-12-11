@@ -1,0 +1,83 @@
+/** The IELTS Speaking question bank: lookup, filters and mock tests. */
+import { PART1 } from "./bank/part1";
+import { PART2_A } from "./bank/part2-a";
+import { PART2_B } from "./bank/part2-b";
+import { PART2_C } from "./bank/part2-c";
+import { PART2_D } from "./bank/part2-d";
+import type { Part1Topic, Part2Card, SpeakSet, SpeakTopic } from "./types";
+
+export { PART1 };
+export const PART2: Part2Card[] = [...PART2_A, ...PART2_B, ...PART2_C, ...PART2_D];
+export const ALL_SETS: SpeakSet[] = [...PART1, ...PART2];
+
+const BY_ID = new Map<string, SpeakSet>(ALL_SETS.map((s) => [s.id, s]));
+export const getSet = (id: string) => BY_ID.get(id) ?? null;
+export const getPart1 = (id: string) => (BY_ID.get(id)?.part === 1 ? (BY_ID.get(id) as Part1Topic) : null);
+export const getPart2 = (id: string) => (BY_ID.get(id)?.part === 2 ? (BY_ID.get(id) as Part2Card) : null);
+
+export function filterSets(f: { part?: 1 | 2 | null; topic?: SpeakTopic | null; q?: string }) {
+  const q = (f.q ?? "").trim().toLowerCase();
+  return ALL_SETS.filter(
+    (s) =>
+      (!f.part || s.part === f.part) &&
+      (!f.topic || s.topic === f.topic) &&
+      (!q || `${s.title} ${s.part === 1 ? s.questions.map((x) => x.q).join(" ") : `${s.cue} ${s.part3.map((x) => x.q).join(" ")}`}`.toLowerCase().includes(q)),
+  );
+}
+
+export function neighbours(s: SpeakSet) {
+  const list: SpeakSet[] = s.part === 1 ? PART1 : PART2;
+  const i = list.findIndex((x) => x.id === s.id);
+  return { prev: list[i - 1] ?? null, next: list[i + 1] ?? null };
+}
+
+/**
+ * A full mock test = one Part 1 topic + one Part 2 card (with its Part 3 questions).
+ * Mock ids look like "mock-p1-food--p2-gift". Without ids, a set is picked from the date so
+ * everyone gets the same "test of the day".
+ */
+export function mockSet(id?: string | null) {
+  const m = /^mock-(p1-[a-z0-9-]+)--(p2-[a-z0-9-]+)$/.exec(id ?? "");
+  if (m) {
+    const p1 = getPart1(m[1]);
+    const p2 = getPart2(m[2]);
+    if (p1 && p2) return { id: id!, p1, p2 };
+  }
+  const day = Math.floor((Date.now() + 7 * 3600_000) / 86_400_000);
+  const p1 = PART1[day % PART1.length];
+  const p2 = PART2[(day * 7) % PART2.length];
+  return { id: `mock-${p1.id}--${p2.id}`, p1, p2 };
+}
+
+/** Any id students can practise: a Part 1 topic, a Part 2 card or a mock. */
+export function setTitle(id: string) {
+  if (id.startsWith("mock-")) {
+    const m = mockSet(id);
+    return `Mock test: ${m.p1.title} + ${m.p2.title}`;
+  }
+  const s = getSet(id);
+  return s ? s.title : id;
+}
+
+export const PART_RUBRIC = {
+  1: { time: "4–5 minutes", what: "The examiner asks about familiar topics: you, your home, studies, hobbies and daily life." },
+  2: { time: "3–4 minutes", what: "You get a task card and 1 minute to make notes, then speak for 1–2 minutes without interruption. The examiner may ask one or two short follow-up questions." },
+  3: { time: "4–5 minutes", what: "A two-way discussion of more abstract questions linked to the Part 2 topic: society, causes, comparisons and the future." },
+} as const;
+
+/** The questions of a practice, in order, as the examiner asks them (the server trusts only these). */
+export function questionsFor(mode: "part1" | "part23" | "mock", setId: string): { part: 1 | 2 | 3; q: string }[] | null {
+  const p2qs = (c: Part2Card) => [{ part: 2 as const, q: `${c.cue} You should say: ${c.points.join("; ")}; ${c.explain}` }, ...c.part3.map((x) => ({ part: 3 as const, q: x.q }))];
+  if (mode === "part1") {
+    const t = getPart1(setId);
+    return t ? t.questions.map((x) => ({ part: 1 as const, q: x.q })) : null;
+  }
+  if (mode === "part23") {
+    const c = getPart2(setId);
+    return c ? p2qs(c) : null;
+  }
+  if (!/^mock-p1-[a-z0-9-]+--p2-[a-z0-9-]+$/.test(setId)) return null;
+  const m = mockSet(setId);
+  if (m.id !== setId) return null;
+  return [...m.p1.questions.map((x) => ({ part: 1 as const, q: x.q })), ...p2qs(m.p2)];
+}

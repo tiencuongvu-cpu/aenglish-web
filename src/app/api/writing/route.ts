@@ -2,7 +2,9 @@
  * IELTS Writing marking API. Signed-in members send an essay; the server marks it (free AI,
  * or the rule-based estimate) and saves the attempt with the service role, so bands cannot be faked.
  */
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
+import { findIeltsTask, handIn } from "@/lib/ielts-tasks";
+import { refreshSummary } from "@/lib/progress/summary";
 import { getPrompt } from "@/lib/writing";
 import { markEssay, writingAiEnabled } from "@/lib/writing/marker";
 import { countWords } from "@/lib/writing/types";
@@ -14,7 +16,7 @@ export const maxDuration = 90;
 const bad = (error: string, status = 400) => NextResponse.json({ error }, { status });
 const perDay = () => Math.max(1, Number(process.env.WRITING_DAILY_LIMIT ?? 8) || 8);
 
-type Body = { action?: "mark" | "remark"; promptId?: string; essay?: string; minutes?: number | null; attemptId?: string };
+type Body = { action?: "mark" | "remark"; promptId?: string; essay?: string; minutes?: number | null; attemptId?: string; assignmentId?: string | null };
 
 export async function POST(req: Request) {
   let body: Body;
@@ -55,6 +57,7 @@ export async function POST(req: Request) {
       .from("writing_attempts")
       .update({ ...r.bands, overall: r.overall, feedback: r.feedback, engine: r.engine, model: r.model ?? null })
       .eq("id", att.id);
+    after(() => refreshSummary(user.id).catch((e) => console.error("Summary:", (e as Error).message)));
     return NextResponse.json({ id: att.id, engine: r.engine });
   }
 
@@ -67,6 +70,7 @@ export async function POST(req: Request) {
   if (usedToday >= perDay()) return bad(`You have used today's ${perDay()} markings. Come back tomorrow, or read the Band 9 samples meanwhile.`, 429);
   const minutes = body.minutes == null ? null : Math.max(0, Math.min(600, Math.round(Number(body.minutes) || 0)));
 
+  const assignmentId = await findIeltsTask(admin, user.id, body.assignmentId, "writing", p.id);
   const r = await markEssay(p, essay, minutes);
   const { data: row, error } = await admin
     .from("writing_attempts")
@@ -82,6 +86,7 @@ export async function POST(req: Request) {
       feedback: r.feedback,
       engine: r.engine,
       model: r.model ?? null,
+      ...(assignmentId ? { assignment_id: assignmentId } : {}),
     })
     .select("id")
     .single();
@@ -89,5 +94,7 @@ export async function POST(req: Request) {
     console.error("Saving writing attempt failed:", error?.message);
     return bad("Your essay was marked but could not be saved. Please try again.", 500);
   }
+  if (assignmentId) await handIn(admin, { assignmentId, userId: user.id, path: `/writing/attempts/${row.id}`, overall: r.overall, text: essay });
+  after(() => refreshSummary(user.id).catch((e) => console.error("Summary:", (e as Error).message)));
   return NextResponse.json({ id: row.id, engine: r.engine });
 }

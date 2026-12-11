@@ -280,7 +280,7 @@ In conclusion, nuclear energy can contribute to a clean energy future, but it is
       },
       {
         approach: "Agree: renewables alone cannot do it",
-        text: `Global demand for electricity is rising as populations grow and as cars and heating systems switch from fuel to electric power. Some people believe that only nuclear energy can provide enough clean power to meet this demand. I largely agree with this view, because renewable sources alone cannot yet supply the steady electricity that modern societies require.
+        text: `Global demand for electricity is rising as populations grow and as cars and heating systems switch from fuel to electric power. Some people believe that only nuclear energy can provide enough clean power to meet this demand. I agree with this view, because renewable sources alone cannot yet supply the steady electricity that modern societies require.
 
 The central difficulty with relying on renewable energy is that its output depends on the weather. A country powered mainly by solar and wind may have more electricity than it needs on a sunny, windy afternoon but far too little on a still winter night, when demand for heating and lighting is at its highest. Batteries can bridge short gaps, but storing enough power to last through several cloudy, windless days would require enormous and extremely costly systems. In practice, countries that have invested heavily in renewables still keep coal or gas plants running as a backup, which undermines the aim of cutting emissions. Nuclear power avoids this problem because it produces large amounts of electricity continuously.
 

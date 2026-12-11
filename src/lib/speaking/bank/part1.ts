@@ -191,7 +191,7 @@ export const PART1: Part1Topic[] = [
     questions: [
       { q: "Do you like travelling?", tip: "Answer and say what you enjoy about it.", sample: "I love it. What I enjoy most is trying local food and seeing how people live somewhere else; it always makes me look at my own life a little differently." },
       { q: "Where did you go on your last holiday?", tip: "Past tense with one highlight.", sample: "I went to Da Lat with my family last summer. The highlight was cycling around the lake early in the morning when the mist was still hanging over the water." },
-      { q: "Do you prefer travelling in your own country or abroad?", tip: "Choose, with reasons.", sample: "So far I've mostly travelled in Vietnam, and there's still so much I haven't seen. But I'd love to go abroad more, because travelling somewhere where you don't speak the language teaches you a lot." },
+      { q: "Do you prefer travelling in your own country or abroad?", tip: "Choose, with reasons.", sample: "Abroad, if I had the choice, even though so far I've mostly travelled in Vietnam. Being somewhere where you don't speak the language pushes you out of your comfort zone, and I think that teaches you far more than a trip where everything feels familiar." },
       { q: "Where would you like to visit in the future?", tip: "Name the place and why.", sample: "Japan is at the top of my list. I'm fascinated by the way traditional culture and modern technology seem to exist side by side there, and I'd love to see the autumn leaves in Kyoto." },
     ],
     language: ["look at my life differently", "the highlight was", "mist hanging over the water", "at the top of my list", "side by side", "fascinated by"],
@@ -218,7 +218,7 @@ export const PART1: Part1Topic[] = [
       { q: "Do you know your neighbours?", tip: "Answer honestly with detail.", sample: "I know a few of them by sight, and I chat with the elderly couple next door quite often. In an apartment building, people tend to keep to themselves more than in a village." },
       { q: "How do neighbours help each other?", tip: "Give examples.", sample: "Little things, mostly, like keeping an eye on someone's flat when they're away, or taking in a parcel. When my grandmother was ill, her neighbours brought her soup almost every day." },
       { q: "Are neighbours as close as they used to be?", tip: "Compare past and present.", sample: "Probably not. In the past, people lived in the same street for generations and their children played together outside. Now people move more often and spend more time indoors." },
-      { q: "What makes a good neighbour?", tip: "Name one or two qualities.", sample: "Someone who's friendly but respects your privacy, and who's considerate about noise, especially late at night. It's also nice to have neighbours you can rely on, for example to keep an eye on your house when you're away." },
+      { q: "What makes a good neighbour?", tip: "Name one or two qualities.", sample: "Someone who's friendly but respects your privacy, and who's considerate about noise, especially late at night. Ideally, they'd also lend a hand without being asked, like helping an older resident carry their shopping up the stairs." },
     ],
     language: ["know by sight", "keep to themselves", "keep an eye on", "take in a parcel", "for generations", "considerate"],
   },

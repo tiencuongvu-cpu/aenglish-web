@@ -14,7 +14,7 @@ const STAGES = [
   "Writing your feedback and a Band 9 rewrite…",
 ];
 
-export default function WritingDesk({ promptId, task, signedIn }: { promptId: string; task: 1 | 2; signedIn: boolean }) {
+export default function WritingDesk({ promptId, task, signedIn, assignmentId = null }: { promptId: string; task: 1 | 2; signedIn: boolean; assignmentId?: string | null }) {
   const router = useRouter();
   const key = `aw-draft-${promptId}`;
   const min = task === 1 ? 150 : 250;
@@ -73,7 +73,7 @@ export default function WritingDesk({ promptId, task, signedIn }: { promptId: st
       const res = await fetch("/api/writing", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "mark", promptId, essay: text, minutes: startedAt ? Math.round(secs / 60) : null }),
+        body: JSON.stringify({ action: "mark", promptId, essay: text, minutes: startedAt ? Math.round(secs / 60) : null, assignmentId }),
       });
       const data = (await res.json()) as { id?: string; error?: string };
       if (!res.ok || !data.id) throw new Error(data.error ?? "Something went wrong. Please try again.");

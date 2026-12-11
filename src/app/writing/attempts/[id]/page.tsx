@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import RemarkButton from "@/components/writing/RemarkButton";
+import { honourAttempt } from "@/app/teacher/ielts-actions";
 import TaskVisual from "@/components/writing/TaskVisual";
 import { BandPill, CRIT_STYLE, PromptTags, WritingShell } from "@/components/writing/parts";
 import { getSessionProfile } from "@/lib/auth";
@@ -13,7 +14,7 @@ export const metadata = { title: "Your IELTS Writing feedback", robots: { index:
 
 export default async function AttemptPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const { supabase, user } = await getSessionProfile();
+  const { supabase, user, profile } = await getSessionProfile();
   if (!user) redirect("/login");
   const { data } = await supabase.from("writing_attempts").select("*").eq("id", id).maybeSingle();
   const a = data as Attempt | null;
@@ -78,6 +79,15 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
             <p className="text-xs text-mute lg:col-span-2">
               The band is the average of the four criteria, rounded down to the nearest half band. It is an estimate by an AI trained on the public IELTS band descriptors, not an official IELTS score.
             </p>
+            {!mine && (profile?.role === "teacher" || profile?.role === "admin") && (
+              <div className="flex flex-wrap gap-2 rounded-2xl border-2 border-ink bg-lime-100 p-4 lg:col-span-2">
+                <p className="w-full text-sm font-bold">Teacher tools</p>
+                <form action={honourAttempt.bind(null, "writing", a.id)}>
+                  <button className="btn btn-accent">🏆 Honour in the Hall of Fame</button>
+                </form>
+                <Link href={`/teacher/students/${a.user_id}`} className="btn-ghost">Write a note to {owner.split(" ").pop()}</Link>
+              </div>
+            )}
           </section>
 
           {/* Criteria */}

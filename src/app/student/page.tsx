@@ -8,6 +8,10 @@ import { requireRole } from "@/lib/auth";
 import { firstName, fmtDate, relTime, SKILL_COLOR, SKILL_LABEL, SKILLS, youtubeEmbed } from "@/lib/format";
 import type { Post } from "@/lib/posts";
 import { getPrompt } from "@/lib/writing";
+import { setTitle } from "@/lib/speaking";
+import ProgressSummaryCard from "@/components/ProgressSummaryCard";
+import type { ProgressSummary } from "@/lib/progress/summary";
+import { refreshMySummary } from "./summary-actions";
 
 export const metadata = { title: "My dashboard" };
 
@@ -54,6 +58,13 @@ export default async function StudentHome() {
     .order("created_at", { ascending: false })
     .limit(3);
   const writing = (writingRows ?? []) as { id: string; task: number; prompt_id: string; overall: number; created_at: string }[];
+  const [{ data: speakingRows }, { data: summaryRow }, { data: noteRows }] = await Promise.all([
+    supabase.from("speaking_attempts").select("id, mode, set_id, overall, created_at").eq("user_id", user.id).order("created_at", { ascending: false }).limit(3),
+    supabase.from("progress_summaries").select("summary, engine, updated_at").eq("student_id", user.id).maybeSingle(),
+    supabase.from("student_notes").select("id, kind, body, author_name, created_at").eq("student_id", user.id).order("created_at", { ascending: false }).limit(6),
+  ]);
+  const speaking = (speakingRows ?? []) as { id: string; mode: string; set_id: string; overall: number; created_at: string }[];
+  const notes = (noteRows ?? []) as { id: string; kind: string; body: string; author_name: string; created_at: string }[];
 
   const subBy = new Map((subs ?? []).map((s) => [s.assignment_id, s]));
   const filePaths = (materials ?? []).filter((m) => m.storage_path).map((m) => m.storage_path as string);
@@ -144,6 +155,40 @@ export default async function StudentHome() {
             <div className="rounded-3xl border border-line bg-white p-6">
               <JoinClassForm />
             </div>
+          </div>
+        </section>
+
+        {/* IELTS progress: automatic summary + teacher notes */}
+        <section className="grid gap-6 lg:grid-cols-[1.5fr_1fr] [&>*]:min-w-0" id="progress">
+          <div className="card">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="h2 text-2xl">My IELTS progress</h2>
+              {summaryRow && (
+                <form action={refreshMySummary}><button className="btn-soft" title="Update the summary (once every 10 minutes)">↻ Update</button></form>
+              )}
+            </div>
+            <div className="mt-3">
+              <ProgressSummaryCard summary={(summaryRow?.summary as ProgressSummary) ?? null} engine={summaryRow?.engine} updatedAt={summaryRow?.updated_at}>
+                {!summaryRow && (writing.length > 0 || speaking.length > 0) && (
+                  <form action={refreshMySummary} className="mt-3"><button className="btn-soft">Make my summary now</button></form>
+                )}
+              </ProgressSummaryCard>
+            </div>
+          </div>
+          <div className="rounded-3xl border border-line bg-butter-100 p-6">
+            <div className="flex items-center justify-between gap-3">
+              <h2 className="h2 text-2xl">From your teacher</h2>
+              <span className="text-2xl" aria-hidden="true">💌</span>
+            </div>
+            <ul className="mt-3 space-y-2">
+              {notes.map((n) => (
+                <li key={n.id} className="rounded-2xl bg-white p-3">
+                  <p className="text-xs font-bold text-mute">{n.kind === "praise" ? "🎉 Well done" : n.kind === "reminder" ? "⏰ Reminder" : "💡 Advice"} · {n.author_name || "Your teacher"} · {fmtDate(n.created_at)}</p>
+                  <p className="mt-1 text-sm leading-6 whitespace-pre-wrap">{n.body}</p>
+                </li>
+              ))}
+              {!notes.length && <li className="text-sm text-ink-2">Advice, reminders and encouragement from your teacher will appear here.</li>}
+            </ul>
           </div>
         </section>
 
@@ -265,6 +310,32 @@ export default async function StudentHome() {
               <div className="mt-4 flex gap-2">
                 <Link href="/writing" className="btn btn-accent flex-1">{writing.length ? "Write again" : "Start writing"}</Link>
                 {writing.length > 0 && <Link href="/writing/progress" className="btn-ghost flex-1">My progress</Link>}
+              </div>
+            </section>
+
+            {/* IELTS Speaking */}
+            <section className="rounded-3xl border border-line bg-lime-100 p-6">
+              <div className="flex items-center justify-between gap-3">
+                <h2 className="h2 text-2xl">IELTS Speaking</h2>
+                <span className="text-2xl" aria-hidden="true">🎤</span>
+              </div>
+              {speaking.length ? (
+                <ul className="mt-3 space-y-2">
+                  {speaking.map((w) => (
+                    <li key={w.id}>
+                      <Link href={`/speaking/attempts/${w.id}`} className="flex items-center justify-between gap-3 rounded-xl bg-white px-3 py-2 text-sm hover:bg-paper-2">
+                        <span className="min-w-0 truncate font-semibold">{setTitle(w.set_id)}</span>
+                        <span className="shrink-0 font-extrabold">Band {Number(w.overall).toFixed(1)}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="mt-2 text-sm text-ink-2">Part 1, 2 and 3 practice with Band 9 answers to listen to, a full mock test and instant marking.</p>
+              )}
+              <div className="mt-4 flex gap-2">
+                <Link href="/speaking/mock" className="btn btn-accent flex-1">{speaking.length ? "Mock test" : "Start speaking"}</Link>
+                <Link href={speaking.length ? "/speaking/progress" : "/speaking"} className="btn-ghost flex-1">{speaking.length ? "My progress" : "All questions"}</Link>
               </div>
             </section>
 

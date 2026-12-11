@@ -13,7 +13,7 @@ import { getSet, mockSet } from "./index";
 import { MEASURE_NOTES, SPEAK_DESCRIPTORS, SPEAK_FOCUS, SPEAK_RULES } from "./rubric";
 import { SPEAK_CRITERIA, SPEAK_LABEL, speakBand, wordCount, type SpeakCriterion, type SpeakFeedback, type SpeakMode, type SpokenAnswer } from "./types";
 
-const providers = () => aiProviders({ gemini: 8000, groq: Number(process.env.SPEAKING_AI_MAX_TOKENS) || 3600 });
+const providers = () => aiProviders({ gemini: 8000, groq: Number(process.env.SPEAKING_AI_MAX_TOKENS) || 3300 });
 const dailyLimit = () => Math.max(0, Number(process.env.SPEAKING_AI_DAILY_LIMIT ?? 120) || 0);
 export const speakingAiEnabled = () => providers().length > 0 && dailyLimit() > 0;
 
@@ -75,7 +75,11 @@ ${SPEAK_RULES.map((r) => `- ${r}`).join("\n")}
 # ABOUT THE TRANSCRIPT
 ${MEASURE_NOTES.map((r) => `- ${r}`).join("\n")}
 - Speech-to-text has no punctuation errors and may drop or change small words (a, the, -s, -ed). Only count a grammar error when you are confident the speaker made it (for example, the wrong tense throughout a story, or a clearly wrong structure). When unsure, do not penalise.
-- Do not inflate. Typical learners are Band 5–6.5. Give 8 or 9 only when the descriptor is fully met across the whole performance. Very short answers (under 15 words in Part 1, under 100 words in Part 2) clearly limit FC and LR.
+- Be a STRICT, demanding senior examiner. When a criterion sits between two bands, award the LOWER band. Every band must be justified by evidence quoted from the transcript.
+- Do not inflate. Typical learners are Band 5–6.5. Band 8 needs speech where almost nothing is wrong; Band 9 needs a performance in which you cannot find a single meaningful weakness in that criterion.
+- Relevance and development: an answer that does not directly answer THIS question, or that lists ideas without explaining them (reason, example, consequence), limits FC. A memorised-sounding or generic answer that could fit many questions caps FC and LR at 6.
+- Very short answers (under 15 words in Part 1, under 120 words in Part 2, under 35 words in Part 3) cap FC at 5; several of them cap LR at 6 as well.
+- Count clear grammar and word-choice errors honestly: three or more clear errors cap that criterion at 7; frequent errors cap it at 6.
 
 # FEEDBACK RULES
 - Write in clear, simple English that a B1–B2 learner can follow. Be warm, honest and specific.

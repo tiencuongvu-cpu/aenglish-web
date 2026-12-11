@@ -90,6 +90,8 @@ Chạy thêm `supabase/migrations/003-pig-talk-and-site-settings.sql` (12/2026):
 
 Chạy thêm `supabase/migrations/005-writing-practice.sql` (11/12/2026): bảng `writing_attempts` lưu bài luyện viết IELTS và điểm của học viên. Học viên chỉ xem được bài của mình, giáo viên xem được bài của học viên trong lớp mình, admin xem tất cả. Chưa chạy thì trang `/writing` vẫn mở được (đề, dàn ý, bài mẫu), nhưng nộp bài sẽ báo lỗi.
 
+Chạy thêm `supabase/migrations/006-speaking-and-progress.sql` (12/12/2026, cần chạy 005 trước): bảng `speaking_attempts` (bài luyện nói), `student_notes` (nhận xét, dặn dò, cổ vũ của giáo viên), `progress_summaries` (tổng kết tự động trên dashboard), và thêm cột để giáo viên giao bài IELTS cho lớp. File chỉ thêm bảng và cột mới, không xoá dữ liệu nào. Phần chấm nói dùng chung khoá Groq (`GROK`) hoặc Gemini như phần Writing; không có khoá thì dùng điểm ước lượng.
+
 ### Luyện viết IELTS (`/writing`)
 
 100 đề (50 Task 1, 50 Task 2), mỗi đề có dàn ý, 2 bài mẫu Band 9 kèm giải thích theo 4 tiêu chí. Thành viên đã đăng nhập được nộp bài và nhận điểm + nhận xét; kết quả lưu ở **My writing** (`/writing/progress`), trên trang học viên và trong trang lớp của giáo viên (mục IELTS Writing).

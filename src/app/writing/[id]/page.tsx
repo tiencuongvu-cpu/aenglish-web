@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import TaskVisual from "@/components/writing/TaskVisual";
 import WritingDesk from "@/components/writing/WritingDesk";
+import { ClassTaskBanner, classTaskFor } from "@/components/ClassTask";
 import { BandPill, PlanView, PromptTags, SampleView, WritingShell } from "@/components/writing/parts";
 import { fmtDate } from "@/lib/format";
 import { getSessionProfile } from "@/lib/auth";
@@ -39,10 +40,11 @@ function Step({ n, title, lead, children, open = false, cta }: { n: number; titl
   );
 }
 
-export default async function WritingPromptPage({ params }: { params: Promise<{ id: string }> }) {
+export default async function WritingPromptPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ task?: string }> }) {
   const p = getPrompt((await params).id);
   if (!p) notFound();
   const { supabase, user } = await getSessionProfile();
+  const classTask = user ? await classTaskFor(supabase, (await searchParams).task, "writing", p.id) : null;
   const { data } = user
     ? await supabase.from("writing_attempts").select("id, overall, ta, cc, lr, gra, word_count, engine, created_at").eq("user_id", user.id).eq("prompt_id", p.id).order("created_at", { ascending: false })
     : { data: null };
@@ -129,7 +131,8 @@ export default async function WritingPromptPage({ params }: { params: Promise<{ 
               </div>
               <p className="text-sm text-mute">An AI examiner gives a band for each criterion, corrections and a Band 9 rewrite.</p>
             </div>
-            <WritingDesk promptId={p.id} task={p.task} signedIn={!!user} />
+            {classTask && <ClassTaskBanner task={classTask} />}
+            <WritingDesk promptId={p.id} task={p.task} signedIn={!!user} assignmentId={classTask?.id ?? null} />
           </section>
 
           {attempts.length > 0 && (

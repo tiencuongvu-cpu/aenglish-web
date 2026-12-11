@@ -4,6 +4,7 @@ import AppHeader from "@/components/AppHeader";
 import SubmissionForm from "@/components/SubmissionForm";
 import { requireRole } from "@/lib/auth";
 import { fmtDate, relTime, SKILL_COLOR, SKILL_LABEL } from "@/lib/format";
+import { ieltsHref } from "@/lib/ielts-links";
 
 export default async function StudentAssignment({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -57,7 +58,20 @@ export default async function StudentAssignment({ params }: { params: Promise<{ 
           </section>
         )}
 
-        {sub?.graded_at ? (
+        {a.ielts_kind && a.ielts_item ? (
+          <section className="card-pop space-y-3">
+            <h2 className="h2">{sub ? "Your answer has been handed in" : "Do this IELTS task"}</h2>
+            <p className="text-ink-2">
+              {sub
+                ? `The AI examiner gave it Band ${sub.score ?? "–"}. ${sub.graded_at ? "Your teacher has marked it." : "Your teacher will check it and may add feedback. You can try again to improve it until your teacher marks it."}`
+                : "Open the question, study the Band 9 answers if you like, then answer. Your marked answer is handed in automatically."}
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {sub?.attempt_path && <Link href={sub.attempt_path} className="btn-ghost">See my feedback</Link>}
+              {!sub?.graded_at && <Link href={`${ieltsHref(a.ielts_kind, a.ielts_item)}${ieltsHref(a.ielts_kind, a.ielts_item).includes("?") ? "&" : "?"}task=${a.id}`} className="btn btn-accent">{sub ? "Try again" : "Start the task"}</Link>}
+            </div>
+          </section>
+        ) : sub?.graded_at ? (
           <p className="text-sm text-mute">This task has been marked, so it can no longer be changed.</p>
         ) : (
           <SubmissionForm

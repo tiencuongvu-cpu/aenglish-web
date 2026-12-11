@@ -6,7 +6,9 @@ import ConfirmButton from "@/components/ConfirmButton";
 import MaterialUpload from "@/components/MaterialUpload";
 import { AddStudentForm, ImportStudentsForm } from "@/components/StudentForms";
 import { requireRole } from "@/lib/auth";
-import { getPrompt } from "@/lib/writing";
+import { getPrompt, TASK1, TASK2 } from "@/lib/writing";
+import { mockSet, PART1, PART2, setTitle } from "@/lib/speaking";
+import { createIeltsTask } from "../../ielts-actions";
 import { fmtDate, initials, levelColor, SKILL_COLOR, SKILL_LABEL, SKILLS } from "@/lib/format";
 import {
   addLinkMaterial,
@@ -51,18 +53,33 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
         .limit(200)
     : { data: [] };
   const writing = (writingRows ?? []) as { id: string; user_id: string; task: number; prompt_id: string; overall: number; engine: string; created_at: string }[];
+  const { data: speakingRows } = students.length
+    ? await supabase
+        .from("speaking_attempts")
+        .select("id, user_id, mode, set_id, overall, created_at")
+        .in("user_id", students.map((s) => s.id))
+        .order("created_at", { ascending: false })
+        .limit(200)
+    : { data: [] };
+  const speaking = (speakingRows ?? []) as { id: string; user_id: string; mode: string; set_id: string; overall: number; created_at: string }[];
   const nameOf = new Map(students.map((s) => [s.id, s.full_name]));
-  const writingBy = students
+  const todayMock = mockSet();
+  const latestIelts = [
+    ...writing.map((w) => ({ href: `/writing/attempts/${w.id}`, user_id: w.user_id, overall: w.overall, created_at: w.created_at, label: `Writing Task ${w.task} · ${getPrompt(w.prompt_id)?.title ?? w.prompt_id}` })),
+    ...speaking.map((w) => ({ href: `/speaking/attempts/${w.id}`, user_id: w.user_id, overall: w.overall, created_at: w.created_at, label: `Speaking · ${setTitle(w.set_id)}` })),
+  ].sort((a, b) => b.created_at.localeCompare(a.created_at));
+  const ieltsBy = students
     .map((s) => {
       const mine = writing.filter((w) => w.user_id === s.id);
       const avg = (t: number) => {
         const list = mine.filter((w) => w.task === t).slice(0, 5);
         return list.length ? Math.round((list.reduce((x, w) => x + Number(w.overall), 0) / list.length) * 2) / 2 : null;
       };
-      return { s, n: mine.length, t1: avg(1), t2: avg(2) };
+      const sp = speaking.filter((w) => w.user_id === s.id).slice(0, 5);
+      return { s, n: mine.length, t1: avg(1), t2: avg(2), sn: speaking.filter((w) => w.user_id === s.id).length, sp: sp.length ? Math.round((sp.reduce((x, w) => x + Number(w.overall), 0) / sp.length) * 2) / 2 : null };
     })
-    .filter((r) => r.n > 0)
-    .sort((a, b) => b.n - a.n);
+    .filter((r) => r.n > 0 || r.sn > 0)
+    .sort((a, b) => b.n + b.sn - a.n - a.sn);
 
   const tasks = assignments ?? [];
   const now = Date.now();
@@ -94,7 +111,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const attention = ranking.filter((r) => r.missing >= 1 || (r.pct != null && r.pct < 65)).slice(0, 4);
   const col = levelColor(cls.level);
 
-  const NAV = [["overview", "Overview"], ["tasks", `Tasks (${tasks.length})`], ["students", `Students (${students.length})`], ["writing", `IELTS Writing (${writing.length})`], ["materials", `Materials (${materials?.length ?? 0})`]];
+  const NAV = [["overview", "Overview"], ["tasks", `Tasks (${tasks.length})`], ["students", `Students (${students.length})`], ["ielts", `IELTS (${writing.length + speaking.length})`], ["materials", `Materials (${materials?.length ?? 0})`]];
 
   return (
     <>
@@ -239,6 +256,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                       <span className="block truncate font-bold">{s.full_name}</span>
                       {s.username && <span className="block text-xs font-semibold text-mute">@{s.username}</span>}
                     </span>
+                    <Link href={`/teacher/students/${s.id}`} className="btn-soft hidden sm:inline-flex">Progress &amp; notes</Link>
                     <span className="btn-soft pointer-events-none group-open:bg-ink group-open:text-paper">Manage</span>
                   </summary>
                   <div className="mt-3 grid gap-3 rounded-2xl bg-paper p-4 sm:grid-cols-2">
@@ -276,49 +294,79 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
           </div>
         </section>
 
-        {/* IELTS Writing */}
-        <section id="writing" className="card scroll-mt-24 space-y-5">
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <h2 className="h2 text-2xl">IELTS Writing practice</h2>
-              <p className="text-sm text-mute">Answers your students wrote on the <Link href="/writing" className="font-semibold underline">IELTS Writing</Link> page, with their estimated bands (average of the last 5).</p>
-            </div>
+        {/* IELTS practice */}
+        <section id="ielts" className="card scroll-mt-24 space-y-5">
+          <div>
+            <h2 className="h2 text-2xl">IELTS Writing and Speaking</h2>
+            <p className="text-sm text-mute">
+              Everything your students did on the <Link href="/writing" className="font-semibold underline">IELTS Writing</Link> and <Link href="/speaking" className="font-semibold underline">IELTS Speaking</Link> pages, with estimated bands (average of the last 5). Open a student for their AI summary and to write notes.
+            </p>
           </div>
-          {writingBy.length ? (
+          <form action={createIeltsTask.bind(null, id)} className="grid gap-3 rounded-3xl border-2 border-dashed border-ink/40 p-5 sm:grid-cols-4">
+            <p className="font-display text-lg font-bold sm:col-span-4">Set an IELTS task</p>
+            <p className="-mt-2 text-sm text-mute sm:col-span-4">Students open it from their dashboard. Their marked answer is handed in automatically with the AI band (out of 9); you can add feedback and change the score on the task page.</p>
+            <div className="sm:col-span-2">
+              <label className="label" htmlFor="ielts-item">Question or speaking set</label>
+              <select className="input" id="ielts-item" name="item" required defaultValue="">
+                <option value="" disabled>Choose…</option>
+                <option value={`speaking:${todayMock.id}`}>Speaking: full mock test ({todayMock.p1.title} + {todayMock.p2.title})</option>
+                <optgroup label="Speaking Part 1">{PART1.map((x) => <option key={x.id} value={`speaking:${x.id}`}>{x.title}</option>)}</optgroup>
+                <optgroup label="Speaking Parts 2 & 3">{PART2.map((x) => <option key={x.id} value={`speaking:${x.id}`}>{x.title}</option>)}</optgroup>
+                <optgroup label="Writing Task 1">{TASK1.map((x) => <option key={x.id} value={`writing:${x.id}`}>{x.title}</option>)}</optgroup>
+                <optgroup label="Writing Task 2">{TASK2.map((x) => <option key={x.id} value={`writing:${x.id}`}>{x.title}</option>)}</optgroup>
+              </select>
+            </div>
+            <div>
+              <label className="label" htmlFor="ielts-due">Deadline (Vietnam time)</label>
+              <input className="input" id="ielts-due" name="due_at" type="datetime-local" />
+            </div>
+            <div className="flex items-end"><button className="btn w-full">Set IELTS task</button></div>
+            <div className="sm:col-span-4">
+              <label className="label" htmlFor="ielts-ins">Note for students (optional)</label>
+              <input className="input" id="ielts-ins" name="instructions" placeholder="e.g. Study the Band 9 answers first, then answer without looking." />
+            </div>
+          </form>
+          {ieltsBy.length ? (
             <div className="overflow-x-auto">
-              <table className="w-full min-w-[420px] text-sm">
+              <table className="w-full min-w-[560px] text-sm">
                 <thead>
                   <tr className="border-b border-line text-left text-xs font-extrabold tracking-wide text-mute uppercase">
                     <th className="py-2 pr-3">Student</th>
-                    <th className="py-2 pr-3">Answers</th>
+                    <th className="py-2 pr-3">Writing</th>
                     <th className="py-2 pr-3">Task 1</th>
-                    <th className="py-2">Task 2</th>
+                    <th className="py-2 pr-3">Task 2</th>
+                    <th className="py-2 pr-3">Speaking</th>
+                    <th className="py-2 pr-3">Band</th>
+                    <th className="py-2" />
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-line">
-                  {writingBy.map((r) => (
+                  {ieltsBy.map((r) => (
                     <tr key={r.s.id}>
                       <td className="py-2 pr-3 font-semibold">{r.s.full_name}</td>
                       <td className="py-2 pr-3">{r.n}</td>
                       <td className="py-2 pr-3 font-bold">{r.t1 == null ? "–" : r.t1.toFixed(1)}</td>
-                      <td className="py-2 font-bold">{r.t2 == null ? "–" : r.t2.toFixed(1)}</td>
+                      <td className="py-2 pr-3 font-bold">{r.t2 == null ? "–" : r.t2.toFixed(1)}</td>
+                      <td className="py-2 pr-3">{r.sn}</td>
+                      <td className="py-2 pr-3 font-bold">{r.sp == null ? "–" : r.sp.toFixed(1)}</td>
+                      <td className="py-2 text-right"><Link href={`/teacher/students/${r.s.id}`} className="btn-soft">Progress &amp; notes</Link></td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
           ) : (
-            <p className="text-mute">No writing answers yet. Share the link /writing with your class.</p>
+            <p className="text-mute">No IELTS answers yet. Set an IELTS task above, or share the links /writing and /speaking with your class.</p>
           )}
-          {writing.length > 0 && (
+          {latestIelts.length > 0 && (
             <div className="space-y-2">
               <h3 className="font-bold">Latest answers</h3>
               <ul className="divide-y divide-line rounded-2xl border border-line">
-                {writing.slice(0, 10).map((w) => (
-                  <li key={w.id}>
-                    <Link href={`/writing/attempts/${w.id}`} className="flex items-center justify-between gap-3 px-4 py-2.5 text-sm hover:bg-paper-2">
+                {latestIelts.slice(0, 12).map((w) => (
+                  <li key={w.href}>
+                    <Link href={w.href} className="flex items-center justify-between gap-3 px-4 py-2.5 text-sm hover:bg-paper-2">
                       <span className="min-w-0 truncate">
-                        <b>{nameOf.get(w.user_id) ?? "Student"}</b> · Task {w.task} · {getPrompt(w.prompt_id)?.title ?? w.prompt_id}
+                        <b>{nameOf.get(w.user_id) ?? "Student"}</b> · {w.label}
                       </span>
                       <span className="shrink-0 text-mute">{fmtDate(w.created_at)} · <b className="text-ink">Band {Number(w.overall).toFixed(1)}</b></span>
                     </Link>

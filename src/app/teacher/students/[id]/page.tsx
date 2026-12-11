@@ -1,0 +1,119 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import AppHeader from "@/components/AppHeader";
+import ConfirmButton from "@/components/ConfirmButton";
+import NoteForm from "@/components/NoteForm";
+import ProgressSummaryCard from "@/components/ProgressSummaryCard";
+import { addStudentNote, deleteStudentNote, honourAttempt, refreshStudentSummary } from "@/app/teacher/ielts-actions";
+import { requireRole } from "@/lib/auth";
+import { firstName, fmtDate } from "@/lib/format";
+import type { ProgressSummary } from "@/lib/progress/summary";
+import { setTitle } from "@/lib/speaking";
+import { getPrompt } from "@/lib/writing";
+
+export const metadata = { title: "Student progress", robots: { index: false } };
+const NOTE_STYLE: Record<string, [string, string]> = { praise: ["🎉 Praise", "bg-lime-100"], advice: ["💡 Advice", "bg-sky-100"], reminder: ["⏰ Reminder", "bg-butter-100"] };
+
+export default async function StudentProgressForTeacher({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  const { supabase, profile, user } = await requireRole("teacher");
+  const { data: st } = await supabase.from("profiles").select("id, full_name, username, role").eq("id", id).maybeSingle();
+  if (!st || st.role !== "student") notFound();
+
+  const [{ data: classes }, { data: sum }, { data: notes }, { data: w }, { data: s }] = await Promise.all([
+    supabase.from("class_members").select("classes(id, name, level)").eq("student_id", id),
+    supabase.from("progress_summaries").select("summary, engine, updated_at").eq("student_id", id).maybeSingle(),
+    supabase.from("student_notes").select("id, kind, body, author_id, author_name, created_at").eq("student_id", id).order("created_at", { ascending: false }),
+    supabase.from("writing_attempts").select("id, task, prompt_id, overall, ta, cc, lr, gra, engine, created_at").eq("user_id", id).order("created_at", { ascending: false }).limit(30),
+    supabase.from("speaking_attempts").select("id, mode, set_id, overall, fc, lr, gra, pr, engine, created_at").eq("user_id", id).order("created_at", { ascending: false }).limit(30),
+  ]);
+  const cls = (classes ?? []).map((c) => c.classes as unknown as { id: string; name: string; level: string } | null).filter(Boolean) as { id: string; name: string; level: string }[];
+  const writing = (w ?? []) as { id: string; task: number; prompt_id: string; overall: number; ta: number; cc: number; lr: number; gra: number; engine: string; created_at: string }[];
+  const speaking = (s ?? []) as { id: string; mode: string; set_id: string; overall: number; fc: number; lr: number; gra: number; pr: number; engine: string; created_at: string }[];
+  const fname = firstName(st.full_name);
+
+  return (
+    <>
+      <AppHeader name={profile.full_name} role={profile.role} />
+      <main className="container-x space-y-6 py-8 sm:py-10">
+        {cls[0] && <Link href={`/teacher/classes/${cls[0].id}#ielts`} className="text-sm font-bold text-brand-600 hover:underline">← {cls[0].name}</Link>}
+        <header className="card-pop flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="eyebrow">Student progress</p>
+            <h1 className="h1 mt-1">{st.full_name}</h1>
+            <p className="text-sm text-mute">{st.username ? `@${st.username} · ` : ""}{cls.map((c) => `${c.name} (${c.level})`).join(", ") || "Not in a class"}</p>
+          </div>
+          <div className="flex gap-3">
+            {[["Writing", writing.length, "bg-sky-100"], ["Speaking", speaking.length, "bg-lime-100"], ["Notes", notes?.length ?? 0, "bg-butter-100"]].map(([l, v, bg]) => (
+              <div key={l as string} className={`rounded-2xl border border-line px-4 py-2 ${bg}`}>
+                <p className="text-xs font-bold text-mute">{l}</p>
+                <p className="font-display text-2xl font-bold">{v}</p>
+              </div>
+            ))}
+          </div>
+        </header>
+
+        <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr] [&>*]:min-w-0">
+          <section className="card space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="h2">AI summary</h2>
+              <form action={refreshStudentSummary.bind(null, id)}><button className="btn-soft">↻ Update now</button></form>
+            </div>
+            <ProgressSummaryCard summary={(sum?.summary as ProgressSummary) ?? null} engine={sum?.engine} updatedAt={sum?.updated_at} you={false} />
+          </section>
+
+          <section className="card space-y-4">
+            <h2 className="h2">Notes for {fname}</h2>
+            <p className="-mt-2 text-sm text-mute">Advice, reminders and encouragement. {fname} sees them on their dashboard.</p>
+            <NoteForm action={addStudentNote.bind(null, id)} firstName={fname} />
+            <ul className="space-y-2">
+              {(notes ?? []).map((n) => {
+                const [label, bg] = NOTE_STYLE[n.kind] ?? NOTE_STYLE.advice;
+                const by = n.author_name || "Teacher";
+                return (
+                  <li key={n.id} className={`rounded-2xl p-3 ${bg}`}>
+                    <div className="flex items-center justify-between gap-2 text-xs font-bold">
+                      <span>{label} · {by} · {fmtDate(n.created_at)}</span>
+                      {(n.author_id === user.id || profile.role === "admin") && (
+                        <form action={deleteStudentNote.bind(null, id, n.id)}><ConfirmButton className="text-xs underline" message="Delete this note?">Delete</ConfirmButton></form>
+                      )}
+                    </div>
+                    <p className="mt-1 text-sm leading-6 whitespace-pre-wrap">{n.body}</p>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        </div>
+
+        <section className="grid gap-6 lg:grid-cols-2 [&>*]:min-w-0">
+          {([
+            ["IELTS Writing", writing.map((x) => ({ id: x.id, kind: "writing" as const, href: `/writing/attempts/${x.id}`, label: `Task ${x.task} · ${getPrompt(x.prompt_id)?.title ?? x.prompt_id}`, detail: `TA/TR ${x.ta} · CC ${x.cc} · LR ${x.lr} · GRA ${x.gra}`, overall: x.overall, engine: x.engine, created_at: x.created_at }))],
+            ["IELTS Speaking", speaking.map((x) => ({ id: x.id, kind: "speaking" as const, href: `/speaking/attempts/${x.id}`, label: setTitle(x.set_id), detail: `FC ${x.fc} · LR ${x.lr} · GRA ${x.gra} · P ${x.pr}`, overall: x.overall, engine: x.engine, created_at: x.created_at }))],
+          ] as const).map(([title, rows]) => (
+            <div key={title} className="card">
+              <h2 className="h2">{title}</h2>
+              <ul className="mt-3 divide-y divide-line">
+                {rows.map((r) => (
+                  <li key={r.id} className="flex flex-wrap items-center gap-3 py-2.5">
+                    <span className="flex h-9 min-w-9 items-center justify-center rounded-xl bg-paper-2 px-1.5 font-display font-extrabold">{Number(r.overall).toFixed(1)}</span>
+                    <Link href={r.href} className="min-w-0 flex-1 hover:text-brand-600">
+                      <span className="block truncate text-sm font-semibold">{r.label}</span>
+                      <span className="block text-xs text-mute">{fmtDate(r.created_at)} · {r.detail}{r.engine === "estimate" ? " · quick estimate" : ""}</span>
+                    </Link>
+                    {Number(r.overall) >= 6.5 && (
+                      <form action={honourAttempt.bind(null, r.kind, r.id)}>
+                        <button className="btn-soft" title="Create a Hall of Fame shout-out">🏆 Honour</button>
+                      </form>
+                    )}
+                  </li>
+                ))}
+                {!rows.length && <li className="py-2 text-sm text-mute">Nothing yet.</li>}
+              </ul>
+            </div>
+          ))}
+        </section>
+      </main>
+    </>
+  );
+}

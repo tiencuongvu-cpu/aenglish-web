@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 
 /** Ask the AI examiner to mark an attempt that only has a quick estimate. */
-export default function RemarkButton({ attemptId }: { attemptId: string }) {
+export default function RemarkButton({ attemptId, api = "/api/writing" }: { attemptId: string; api?: string }) {
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<string | null>(null);
@@ -12,7 +12,7 @@ export default function RemarkButton({ attemptId }: { attemptId: string }) {
     setBusy(true);
     setMsg(null);
     try {
-      const res = await fetch("/api/writing", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "remark", attemptId }) });
+      const res = await fetch(api, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "remark", attemptId }) });
       const data = (await res.json()) as { error?: string };
       if (!res.ok) throw new Error(data.error ?? "Please try again later.");
       router.refresh();

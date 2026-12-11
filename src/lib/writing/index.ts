@@ -1,0 +1,54 @@
+/** The IELTS Writing question bank: lookup and filters. */
+import { TASK1_BAR } from "./bank/task1-bar";
+import { TASK1_LINE } from "./bank/task1-line";
+import { TASK1_MAP } from "./bank/task1-map";
+import { TASK1_MIXED } from "./bank/task1-mixed";
+import { TASK1_PIE } from "./bank/task1-pie";
+import { TASK1_PROCESS } from "./bank/task1-process";
+import { TASK1_TABLE } from "./bank/task1-table";
+import { TASK2_OPINION_A } from "./bank/task2-opinion-a";
+import { TASK2_OPINION_B } from "./bank/task2-opinion-b";
+import { TASK2_DISCUSSION } from "./bank/task2-discussion";
+import { TASK2_ADVANTAGES } from "./bank/task2-advantages";
+import { TASK2_PROBLEM } from "./bank/task2-problem";
+import { TASK2_TWOPART } from "./bank/task2-twopart";
+import type { QType, Task1Prompt, Task2Prompt, WritingPrompt, WritingTopic } from "./types";
+
+export const TASK1: Task1Prompt[] = [...TASK1_LINE, ...TASK1_BAR, ...TASK1_PIE, ...TASK1_TABLE, ...TASK1_MIXED, ...TASK1_PROCESS, ...TASK1_MAP];
+export const TASK2: Task2Prompt[] = [...TASK2_OPINION_A, ...TASK2_OPINION_B, ...TASK2_DISCUSSION, ...TASK2_ADVANTAGES, ...TASK2_PROBLEM, ...TASK2_TWOPART];
+export const ALL_PROMPTS: WritingPrompt[] = [...TASK1, ...TASK2];
+
+const BY_ID = new Map(ALL_PROMPTS.map((p) => [p.id, p]));
+export const getPrompt = (id: string) => BY_ID.get(id) ?? null;
+
+export function filterPrompts(f: { task?: 1 | 2 | null; type?: QType | null; topic?: WritingTopic | null; q?: string }) {
+  const q = (f.q ?? "").trim().toLowerCase();
+  return ALL_PROMPTS.filter(
+    (p) =>
+      (!f.task || p.task === f.task) &&
+      (!f.type || p.type === f.type) &&
+      (!f.topic || p.topic === f.topic) &&
+      (!q || `${p.title} ${p.prompt}`.toLowerCase().includes(q)),
+  );
+}
+
+/** Previous and next prompt in the same task, for "next question" links. */
+export function neighbours(p: WritingPrompt) {
+  const list = p.task === 1 ? TASK1 : TASK2;
+  const i = list.findIndex((x) => x.id === p.id);
+  return { prev: list[i - 1] ?? null, next: list[i + 1] ?? null };
+}
+
+/** The standard exam wording around each prompt. */
+export const TASK_RUBRIC: Record<1 | 2, { time: string; before: string | null; after: string[] }> = {
+  1: {
+    time: "You should spend about 20 minutes on this task.",
+    before: null,
+    after: ["Summarise the information by selecting and reporting the main features, and make comparisons where relevant.", "Write at least 150 words."],
+  },
+  2: {
+    time: "You should spend about 40 minutes on this task.",
+    before: "Write about the following topic:",
+    after: ["Give reasons for your answer and include any relevant examples from your own knowledge or experience.", "Write at least 250 words."],
+  },
+};

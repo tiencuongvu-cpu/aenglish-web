@@ -6,6 +6,7 @@
  */
 import { NEWS_2026 } from "@/lib/content/news-2026";
 import { SAMPLE_POSTS } from "@/lib/content/sample-posts";
+import { demoWritingAttempts } from "./writing";
 import {
   FX_ASSIGNMENTS,
   FX_CLASSES,
@@ -62,6 +63,7 @@ function db(): Record<string, Row[]> {
       })),
     ),
     pig_pens: demoPens(),
+    writing_attempts: demoWritingAttempts(),
     site_settings: [],
     messages: [
       { id: "dm000000-0000-4000-8000-000000000001", name: "Hoàng Thị Lan", email: "lan.parent@example.com", topic: "course", body: "Hello, my son is in grade 8 and got 6/12 on your level check. Is there an A2 or B1 class at the weekend? Thank you.", handled: false, created_at: iso(-5) },
@@ -164,6 +166,8 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
       return false;
     case "pig_pens":
       return row.student_id === uid;
+    case "writing_attempts":
+      return row.user_id === uid || (me?.role === "teacher" && data.class_members.some((m) => m.student_id === row.user_id && myClasses.includes(m.class_id)));
     case "posts":
       return row.published === true || row.author_id === uid;
     case "classes":

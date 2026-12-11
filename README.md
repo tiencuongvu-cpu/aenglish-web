@@ -88,6 +88,19 @@ Chạy thêm `supabase/migrations/002-contact-messages.sql` (lưu tin nhắn g�
 
 Chạy thêm `supabase/migrations/003-pig-talk-and-site-settings.sql` (12/2026): bảng điểm Pig Talk, bảng xếp hạng heo cho Hall of Fame, và bảng lưu chữ trên web mà admin sửa ở **Admin > Site text**. Chưa chạy thì web vẫn mở bình thường với chữ mặc định, nhưng heo của học viên chưa được lưu.
 
+Chạy thêm `supabase/migrations/005-writing-practice.sql` (11/12/2026): bảng `writing_attempts` lưu bài luyện viết IELTS và điểm của học viên. Học viên chỉ xem được bài của mình, giáo viên xem được bài của học viên trong lớp mình, admin xem tất cả. Chưa chạy thì trang `/writing` vẫn mở được (đề, dàn ý, bài mẫu), nhưng nộp bài sẽ báo lỗi.
+
+### Luyện viết IELTS (`/writing`)
+
+100 đề (50 Task 1, 50 Task 2), mỗi đề có dàn ý, 2 bài mẫu Band 9 kèm giải thích theo 4 tiêu chí. Thành viên đã đăng nhập được nộp bài và nhận điểm + nhận xét; kết quả lưu ở **My writing** (`/writing/progress`), trên trang học viên và trong trang lớp của giáo viên (mục IELTS Writing).
+
+Chấm bằng AI miễn phí, thử lần lượt:
+1. **Google Gemini** (khuyên dùng, miễn phí): tạo khoá ở https://aistudio.google.com/apikey, đặt biến môi trường `GEMINI_API_KEY` trên Hostinger. Model mặc định `gemini-2.5-flash` (đổi bằng `WRITING_GEMINI_MODEL`).
+2. **Groq** (đã có khoá `GROK` cho Pig Talk, dùng chung): model `openai/gpt-oss-120b`. Gói miễn phí của Groq chỉ chấm được khoảng 1 bài mỗi phút.
+3. Không có AI hoặc AI bận: web tự chấm nhanh theo quy tắc (tối đa Band 7, ghi rõ là "Quick estimate"); khi có AI, học viên bấm "Mark again with AI".
+
+Giới hạn: mỗi thành viên 8 bài/ngày (`WRITING_DAILY_LIMIT`), cả web 120 lần chấm AI/ngày (`WRITING_AI_DAILY_LIMIT`). Toàn bộ hướng dẫn chấm cho AI nằm ở `src/lib/writing/rubric.ts` và `src/lib/writing/marker.ts`. Thêm hoặc sửa đề trong `src/lib/writing/bank/`, rồi chạy `node --experimental-strip-types scripts/check-writing-bank.ts` để kiểm tra.
+
 Khi đã có tên miền và hộp thư: sửa email liên hệ trong `src/lib/content/site.ts` (`CONTACT.email`), và đặt biến môi trường `NEXT_PUBLIC_SITE_URL=https://aenglish.online` trên Hostinger (dùng cho sitemap và ảnh chia sẻ Facebook/Zalo). Trang About có "lời nhắn của người sáng lập" viết sẵn bằng giọng của bạn ở `src/app/about/page.tsx`, bạn sửa lại cho đúng ý mình.
 
 ### Trang quản trị (Admin)

@@ -1,0 +1,214 @@
+import Link from "next/link";
+import { notFound, redirect } from "next/navigation";
+import RemarkButton from "@/components/writing/RemarkButton";
+import TaskVisual from "@/components/writing/TaskVisual";
+import { BandPill, CRIT_STYLE, PromptTags, WritingShell } from "@/components/writing/parts";
+import { getSessionProfile } from "@/lib/auth";
+import { fmtDate } from "@/lib/format";
+import { getPrompt } from "@/lib/writing";
+import { writingAiEnabled } from "@/lib/writing/marker";
+import { CRITERIA, CRITERION_LABEL, CRITERION_SHORT, type Attempt } from "@/lib/writing/types";
+
+export const metadata = { title: "Your IELTS Writing feedback", robots: { index: false } };
+
+export default async function AttemptPage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  const { supabase, user } = await getSessionProfile();
+  if (!user) redirect("/login");
+  const { data } = await supabase.from("writing_attempts").select("*").eq("id", id).maybeSingle();
+  const a = data as Attempt | null;
+  if (!a) notFound();
+  const p = getPrompt(a.prompt_id);
+  if (!p) notFound();
+  const mine = a.user_id === user.id;
+  let owner = "";
+  if (!mine) {
+    const { data: prof } = await supabase.from("profiles").select("full_name").eq("id", a.user_id).maybeSingle();
+    owner = (prof?.full_name as string) ?? "Student";
+  }
+  const f = a.feedback;
+  const L = CRITERION_LABEL(p.task);
+  const S = CRITERION_SHORT(p.task);
+  const paras = a.essay.split(/\n\s*\n/);
+  const min = p.task === 1 ? 150 : 250;
+
+  return (
+    <WritingShell>
+      <main className="bg-paper-2/60">
+        <div className="container-x space-y-6 py-8 sm:py-10">
+          <nav className="text-sm font-semibold text-mute" aria-label="Breadcrumb">
+            <Link href="/writing" className="hover:text-ink">IELTS Writing</Link> › <Link href={`/writing/${p.id}`} className="hover:text-ink">{p.title}</Link> › Feedback
+          </nav>
+
+          {/* Score */}
+          <section className="card-pop grid gap-6 p-6 sm:p-8 lg:grid-cols-[auto_1fr] lg:items-center">
+            <div className="flex items-center gap-5">
+              <BandPill band={a.overall == null ? null : Number(a.overall)} size="lg" />
+              <div>
+                <p className="text-xs font-extrabold tracking-wide text-mute uppercase">{a.engine === "ai" ? "Estimated band" : "Quick estimate"} · Task {p.task}</p>
+                <h1 className="font-display text-2xl font-extrabold sm:text-3xl">{mine ? "Your result" : `${owner}'s result`}</h1>
+                <p className="text-sm text-mute">
+                  {fmtDate(a.created_at)} · {a.word_count} words{a.word_count < min ? ` (below ${min})` : ""}
+                  {a.minutes ? ` · ${a.minutes} min` : ""}
+                </p>
+              </div>
+            </div>
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {CRITERIA.map((c) => (
+                <a key={c} href={`#c-${c}`} className={`rounded-2xl p-3 transition hover:-translate-y-0.5 ${CRIT_STYLE[c].soft}`}>
+                  <p className={`text-xs font-extrabold ${CRIT_STYLE[c].text}`}>{S[c]}</p>
+                  <p className="font-display text-3xl font-extrabold">{a[c] ?? "–"}</p>
+                  <p className="text-xs leading-4 font-semibold text-ink-2">{L[c]}</p>
+                </a>
+              ))}
+            </div>
+            {f?.summary && <p className="text-[16px] leading-7 lg:col-span-2">{f.summary}</p>}
+            {a.engine === "estimate" && mine && (
+              <div className="rounded-2xl bg-butter-100 p-4 lg:col-span-2">
+                {writingAiEnabled() ? (
+                  <>
+                    <p className="mb-2 text-sm font-semibold">This is a quick automatic estimate. The AI examiner was busy, so you have not yet had full feedback.</p>
+                    <RemarkButton attemptId={a.id} />
+                  </>
+                ) : (
+                  <p className="text-sm font-semibold">This is a quick automatic estimate (capped at Band 7). Full AI feedback will appear here when AI marking is switched on. Compare your answer with the two Band 9 samples to see what to improve.</p>
+                )}
+              </div>
+            )}
+            <p className="text-xs text-mute lg:col-span-2">
+              The band is the average of the four criteria, rounded down to the nearest half band. It is an estimate by an AI trained on the public IELTS band descriptors, not an official IELTS score.
+            </p>
+          </section>
+
+          {/* Criteria */}
+          {f && (
+            <section className="grid gap-4 md:grid-cols-2">
+              {CRITERIA.map((c) => {
+                const x = f.criteria[c];
+                return (
+                  <div key={c} id={`c-${c}`} className="card scroll-mt-24">
+                    <div className="flex items-center justify-between gap-3">
+                      <h2 className="h2">{L[c]}</h2>
+                      <span className={`rounded-xl px-3 py-1 font-display text-xl font-extrabold ${CRIT_STYLE[c].strong}`}>{a[c]}</span>
+                    </div>
+                    {x.strengths.length > 0 && (
+                      <ul className="mt-3 space-y-1.5 text-sm leading-6">
+                        {x.strengths.map((s, i) => (
+                          <li key={i} className="flex gap-2"><span className="text-lime-700" aria-hidden="true">✓</span><span>{s}</span></li>
+                        ))}
+                      </ul>
+                    )}
+                    {x.weaknesses.length > 0 && (
+                      <ul className="mt-2 space-y-1.5 text-sm leading-6">
+                        {x.weaknesses.map((s, i) => (
+                          <li key={i} className="flex gap-2"><span className="text-rose-500" aria-hidden="true">✗</span><span>{s}</span></li>
+                        ))}
+                      </ul>
+                    )}
+                    {x.next_step && (
+                      <p className={`mt-3 rounded-xl p-3 text-sm leading-6 ${CRIT_STYLE[c].soft}`}>
+                        <b>Next step to Band {Math.min(9, (a[c] ?? 0) + 1)}:</b> {x.next_step}
+                      </p>
+                    )}
+                  </div>
+                );
+              })}
+            </section>
+          )}
+
+          {/* Paragraph by paragraph */}
+          <section className="card">
+            <h2 className="h2 text-2xl">Your answer, paragraph by paragraph</h2>
+            <p className="text-sm text-mute">{p.task === 2 ? "A Band 9 body paragraph has one central idea, developed with explanation, an example and a result." : "A Band 9 report: introduction, overview, then two body paragraphs that group the data."}</p>
+            <ol className="mt-4 space-y-4">
+              {paras.map((t, i) => {
+                const fb = f?.paragraphs.find((x) => Number(x.paragraph) === i + 1);
+                return (
+                  <li key={i} className="grid gap-3 lg:grid-cols-[1.4fr_1fr]">
+                    <p className="rounded-2xl border border-line bg-white p-4 font-serif text-[16px] leading-8">{t}</p>
+                    <div className="rounded-2xl bg-paper-2 p-4 text-sm leading-6">
+                      <p className="text-xs font-extrabold text-mute uppercase">Paragraph {i + 1}</p>
+                      {fb ? (
+                        <>
+                          <p className="mt-1 font-bold">{fb.main_idea}</p>
+                          {fb.comment && <p className="mt-1">{fb.comment}</p>}
+                        </>
+                      ) : (
+                        <p className="mt-1 text-mute">No comment.</p>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
+
+          {/* Corrections */}
+          {f && f.corrections.length > 0 && (
+            <section className="card">
+              <h2 className="h2 text-2xl">Corrections</h2>
+              <ul className="mt-4 space-y-3">
+                {f.corrections.map((c, i) => (
+                  <li key={i} className="rounded-2xl border border-line p-4">
+                    <p className="text-sm leading-6"><span className="mr-2 badge bg-rose-100 text-rose-500">You wrote</span><span className="line-through decoration-rose-500/60">{c.original}</span></p>
+                    {c.better && <p className="mt-1.5 text-sm leading-6 font-semibold"><span className="mr-2 badge bg-lime-300 text-ink">Better</span>{c.better}</p>}
+                    <p className="mt-1.5 text-sm text-ink-2"><span className={`mr-2 badge ${CRIT_STYLE[c.criterion].soft} ${CRIT_STYLE[c.criterion].text}`}>{S[c.criterion]}</span>{c.why}</p>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {/* Band 9 rewrite */}
+          {f?.band9_rewrite?.rewrite && (
+            <section className="card-pop">
+              <h2 className="h2 text-2xl">Your paragraph at Band 9</h2>
+              <p className="text-sm text-mute">Your own idea, rewritten by the examiner so you can see the difference.</p>
+              <div className="mt-4 grid gap-4 lg:grid-cols-2">
+                <div className="rounded-2xl bg-paper-2 p-4">
+                  <p className="text-xs font-extrabold text-mute uppercase">Before</p>
+                  <p className="mt-1 font-serif leading-8">{f.band9_rewrite.original}</p>
+                </div>
+                <div className="rounded-2xl border-2 border-ink bg-lime-100 p-4">
+                  <p className="text-xs font-extrabold uppercase">After (Band 9)</p>
+                  <p className="mt-1 font-serif leading-8">{f.band9_rewrite.rewrite}</p>
+                </div>
+              </div>
+              {f.band9_rewrite.what_changed && <p className="mt-4 text-[15px] leading-7"><b>What changed:</b> {f.band9_rewrite.what_changed}</p>}
+            </section>
+          )}
+
+          {/* Action plan */}
+          {f && f.action_plan.length > 0 && (
+            <section className="rounded-3xl border border-line bg-brand-600 p-6 text-white sm:p-8">
+              <h2 className="font-display text-2xl font-extrabold">Your plan for next time</h2>
+              <ol className="mt-4 space-y-3">
+                {f.action_plan.map((t, i) => (
+                  <li key={i} className="flex gap-3">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-tang-500 text-sm font-extrabold text-ink">{i + 1}</span>
+                    <span className="leading-7">{t}</span>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          )}
+
+          <details className="card">
+            <summary className="cursor-pointer font-bold">Show the question{p.task === 1 ? " and the chart" : ""}</summary>
+            <div className="mt-4 space-y-4">
+              <PromptTags p={p} />
+              <p className="text-lg font-semibold whitespace-pre-line">{p.prompt}</p>
+              {p.task === 1 && p.visuals.map((v, i) => <TaskVisual key={i} visual={v} />)}
+            </div>
+          </details>
+
+          <div className="flex flex-wrap gap-3">
+            <Link href={`/writing/${p.id}#write`} className="btn btn-accent">Try this question again</Link>
+            <Link href={`/writing/${p.id}`} className="btn-ghost">Compare with the Band 9 samples</Link>
+            <Link href="/writing/progress" className="btn-ghost">My writing progress</Link>
+          </div>
+        </div>
+      </main>
+    </WritingShell>
+  );
+}

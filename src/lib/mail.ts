@@ -1,8 +1,8 @@
 import nodemailer from "nodemailer";
 
 /**
- * Email from the website (server only). Uses any SMTP mailbox, e.g. Hostinger Business Email:
- * SMTP_HOST=smtp.hostinger.com, SMTP_PORT=465, SMTP_USER=hello@aenglish.online, SMTP_PASS=<mailbox password>.
+ * Email from the website (server only). Uses any SMTP mailbox; Aenglish sends from the teacher's Gmail:
+ * SMTP_HOST=smtp.gmail.com, SMTP_PORT=465, SMTP_USER=anvuthai0212@gmail.com, SMTP_PASS=<16-letter Google app password>.
  * Without SMTP settings nothing is sent and the request only shows in Admin > People.
  */
 const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { BandPill, PromptTags, WritingShell, WritingTabs } from "@/components/writing/parts";
-import { getSessionProfile } from "@/lib/auth";
+import { getSessionProfile, isMember } from "@/lib/auth";
 import { ALL_PROMPTS, filterPrompts, TASK1, TASK2 } from "@/lib/writing";
 import { TASK1_TYPES, TASK2_TYPES, TYPE_LABEL, WRITING_TOPICS, type QType, type WritingTopic } from "@/lib/writing/types";
 
@@ -27,7 +27,10 @@ export default async function WritingHub({ searchParams }: { searchParams: Promi
   const list = filterPrompts({ task, type, topic, q });
   const clean: SP = { task: task ? String(task) : undefined, type: type ?? undefined, topic: topic ?? undefined, q: q || undefined };
 
-  const { supabase, user } = await getSessionProfile();
+  const session = await getSessionProfile();
+  const supabase = session.supabase;
+  // Students waiting for approval see the bank like visitors.
+  const user = isMember(session.profile) ? session.user : null;
   const best = new Map<string, number>();
   let done = 0;
   if (user) {

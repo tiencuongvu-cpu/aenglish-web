@@ -48,6 +48,9 @@ export const FX_PROFILES: FxProfile[] = [
     status: "active",
     bio: "",
   })),
+  // Signed up on /join and waiting for the teacher's approval.
+  { id: S(51), email: "linh.tran@demo.aenglish.online", username: null, full_name: "Trần Mỹ Linh", role: "student", status: "pending", bio: "" },
+  { id: S(52), email: "khoa.nguyen@demo.aenglish.online", username: null, full_name: "Nguyễn Đăng Khoa", role: "student", status: "pending", bio: "" },
 ];
 
 export const C1 = "dc000000-0000-4000-8000-000000000001";

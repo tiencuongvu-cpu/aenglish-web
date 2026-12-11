@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { BandPill, CRIT_STYLE, WritingShell, WritingTabs } from "@/components/writing/parts";
-import { getSessionProfile } from "@/lib/auth";
+import { getSessionProfile, isMember } from "@/lib/auth";
 import { fmtDate } from "@/lib/format";
 import { getPrompt } from "@/lib/writing";
 import { CRITERIA, CRITERION_LABEL, TYPE_LABEL, type Attempt, type Criterion } from "@/lib/writing/types";
@@ -34,7 +34,10 @@ function BandTrend({ rows }: { rows: Row[] }) {
 const avg = (xs: number[]) => (xs.length ? Math.round((xs.reduce((a, b) => a + b, 0) / xs.length) * 10) / 10 : null);
 
 export default async function WritingProgress() {
-  const { supabase, user } = await getSessionProfile();
+  const session = await getSessionProfile();
+  const supabase = session.supabase;
+  // Students waiting for approval see the bank like visitors.
+  const user = isMember(session.profile) ? session.user : null;
   if (!user) {
     return (
       <WritingShell>

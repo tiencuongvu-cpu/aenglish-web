@@ -17,7 +17,7 @@ begin
   -- 1. Accounts (the trigger creates each profile)
   for u in
     select * from (values
-      ('d0000000-0000-4000-8000-000000000001'::uuid, 'an@demo.aenglish.online', 'An Vũ', null, 'teacher', 'Founder and head teacher of Aenglish. English teacher-training student at the University of Languages and International Studies, VNU Hanoi.'),
+      ('d0000000-0000-4000-8000-000000000001'::uuid, 'an@demo.aenglish.online', 'An Vũ', null, 'teacher', 'Founder and head teacher of Aenglish. English teacher-training student at the University of Languages and International Studies (ULIS), Vietnam National University, Hanoi.'),
       ('d0000000-0000-4000-8000-000000000002', 'ha@demo.aenglish.online', 'Trần Thu Hà', null, 'teacher', 'Lower-secondary English teacher with four years of experience teaching grades 6–9. TKT certificate.'),
       ('d0000000-0000-4000-8000-000000000003', 'huy@demo.aenglish.online', 'Lê Quang Huy', null, 'teacher', 'Final-year English teacher-training student, IELTS 8.0 (Speaking 8.5). I would like to run an evening B2 Speaking class.'),
       ('d0000000-0000-4000-8000-000000000004', 'mai@demo.aenglish.online', 'Phạm Ngọc Mai', null, 'teacher', 'Primary English teacher for three years. I would like to open an A2 class for students in grades 5–6.'),
@@ -32,7 +32,9 @@ begin
       ('d1000000-0000-4000-8000-000000000009', 'phuongvy@students.aenglish.online', 'Hồ Phương Vy', 'phuongvy', 'student', ''),
       ('d1000000-0000-4000-8000-000000000010', 'giabao@students.aenglish.online', 'Đặng Gia Bảo', 'giabao', 'student', ''),
       ('d1000000-0000-4000-8000-000000000011', 'bichngoc@students.aenglish.online', 'Mai Bích Ngọc', 'bichngoc', 'student', ''),
-      ('d1000000-0000-4000-8000-000000000012', 'thanhdat@students.aenglish.online', 'Lý Thành Đạt', 'thanhdat', 'student', '')
+      ('d1000000-0000-4000-8000-000000000012', 'thanhdat@students.aenglish.online', 'Lý Thành Đạt', 'thanhdat', 'student', ''),
+      ('d1000000-0000-4000-8000-000000000051', 'linh.tran@demo.aenglish.online', 'Trần Mỹ Linh', null, 'student', ''),
+      ('d1000000-0000-4000-8000-000000000052', 'khoa.nguyen@demo.aenglish.online', 'Nguyễn Đăng Khoa', null, 'student', '')
     ) as t(id, email, full_name, username, role, bio)
   loop
     insert into auth.users (
@@ -55,6 +57,20 @@ begin
   update public.profiles set role = 'teacher', status = 'active' where id = 'd0000000-0000-4000-8000-000000000002';
   update public.profiles set role = 'teacher', status = 'pending' where id = 'd0000000-0000-4000-8000-000000000003';
   update public.profiles set role = 'teacher', status = 'pending' where id = 'd0000000-0000-4000-8000-000000000004';
+  update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000001';
+  update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000002';
+  update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000003';
+  update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000004';
+  update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000005';
+  update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000006';
+  update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000007';
+  update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000008';
+  update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000009';
+  update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000010';
+  update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000011';
+  update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000012';
+  update public.profiles set role = 'student', status = 'pending' where id = 'd1000000-0000-4000-8000-000000000051';
+  update public.profiles set role = 'student', status = 'pending' where id = 'd1000000-0000-4000-8000-000000000052';
 
   -- 2. Classes and members
   insert into public.classes (id, teacher_id, name, level, description, join_code) values

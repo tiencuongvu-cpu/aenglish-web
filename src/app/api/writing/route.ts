@@ -31,6 +31,7 @@ export async function POST(req: Request) {
   if (!user) return bad("Please sign in to submit your writing.", 401);
   const { data: me } = await supabase.from("profiles").select("id, role, status").eq("id", user.id).single();
   if (!me) return bad("Please sign in to submit your writing.", 401);
+  if (me.status !== "active") return bad("Your account is waiting for your teacher's approval. You can submit writing once it is approved.", 403);
 
   const admin = createAdminClient();
 

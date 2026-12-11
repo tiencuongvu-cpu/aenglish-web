@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { CRIT_STYLE, WritingShell, WritingTabs } from "@/components/writing/parts";
-import { getSessionProfile } from "@/lib/auth";
+import { getSessionProfile, isMember } from "@/lib/auth";
 import { TYPE_GUIDE } from "@/lib/writing/guide";
 import { CRITERION_FOCUS, DESCRIPTORS, EXAMINER_RULES, PARAGRAPH_METHOD, THINKING_STEPS } from "@/lib/writing/rubric";
 import { CRITERIA, CRITERION_LABEL, CRITERION_SHORT, TASK1_TYPES, TASK2_TYPES, TYPE_LABEL } from "@/lib/writing/types";
@@ -23,7 +23,8 @@ const WORKED = {
 
 export default async function WritingGuide({ searchParams }: { searchParams: Promise<{ task?: string }> }) {
   const task = (await searchParams).task === "1" ? 1 : 2;
-  const { user } = await getSessionProfile();
+  const session = await getSessionProfile();
+  const user = isMember(session.profile) ? session.user : null;
   const L = CRITERION_LABEL(task);
   const S = CRITERION_SHORT(task);
 

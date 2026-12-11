@@ -53,8 +53,8 @@ async function whoAmI() {
     data: { user },
   } = await supabase.auth.getUser();
   if (!user) return null;
-  const { data: p } = await supabase.from("profiles").select("id, full_name, role").eq("id", user.id).single();
-  return p as { id: string; full_name: string; role: string } | null;
+  const { data: p } = await supabase.from("profiles").select("id, full_name, role, status").eq("id", user.id).single();
+  return p as { id: string; full_name: string; role: string; status: string } | null;
 }
 
 /** Load (or create) a student's pen with the service role, applying hunger for missed days. */
@@ -100,7 +100,8 @@ export async function POST(req: Request) {
   if (!settings.game.enabled) return bad("Pig Talk is resting right now. Please come back later.", 403);
 
   const me = await whoAmI();
-  const student = me?.role === "student" ? me : null;
+  // Students waiting for approval play like guests (pig kept in the browser, not on the board).
+  const student = me?.role === "student" && me.status === "active" ? me : null;
   const action = body.action ?? "state";
 
   if (action === "state") {

@@ -6,6 +6,7 @@ import { createClient } from "@/lib/supabase/server";
 import { homeFor, loginToEmail, type Profile } from "@/lib/auth";
 import { FX_PROFILES } from "@/lib/demo/fixtures";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
+import { notifyNewStudent } from "@/lib/mail";
 
 export type AuthState = { error?: string; ok?: string } | undefined;
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
@@ -65,13 +66,15 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
     if (error.message.toLowerCase().includes("registered")) return { error: "This email already has an account. Please sign in." };
     return { error: `We couldn't create your account: ${error.message}` };
   }
-  if (data.session) {
-    redirect(role === "student" ? "/student" : "/pending");
+  // New students wait for the teacher: email her a request (skipped if the email already had an account).
+  if (role === "student" && data.user && (data.user.identities?.length ?? 0) > 0) {
+    await notifyNewStudent({ id: data.user.id, full_name, email });
   }
+  if (data.session) redirect("/pending");
   return {
     ok:
       role === "student"
-        ? "You're in! Open the email we just sent to confirm your account, then sign in."
+        ? "Thank you! Please open the email we just sent to confirm your address. Your teacher will then review your request, and you can use the student area as soon as it is approved."
         : "Application sent! Please confirm your email. The admin will review your teacher profile, and you can use the teacher area as soon as it is approved.",
   };
 }

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { requireRole } from "@/lib/auth";
 import { initials, relTime } from "@/lib/format";
+import StudentApproval, { loadClassOptions } from "@/components/admin/StudentApproval";
+import { createAdminClient } from "@/lib/supabase/server";
 import { setTeacherStatus } from "../actions";
 
 export const metadata = { title: "People" };
@@ -32,6 +34,14 @@ export default async function People({ searchParams }: { searchParams: Promise<{
     if (m.classes) classesOf.set(m.student_id, [...(classesOf.get(m.student_id) ?? []), m.classes.name]);
   }
   const pending = people.filter((p) => p.role === "teacher" && p.status === "pending");
+  const waitingStudents = people.filter((p) => p.role === "student" && p.status === "pending");
+  const classOptions = waitingStudents.length ? await loadClassOptions(supabase) : [];
+  const admin = waitingStudents.length ? createAdminClient() : null;
+  const emails = new Map<string, string>(
+    admin
+      ? await Promise.all(waitingStudents.map(async (p) => [p.id, (await admin.auth.admin.getUserById(p.id)).data?.user?.email ?? ""] as [string, string]))
+      : [],
+  );
 
   return (
     <>
@@ -40,6 +50,24 @@ export default async function People({ searchParams }: { searchParams: Promise<{
         <h1 className="h1 mt-2">Students, teachers and admins</h1>
         <p className="mt-2 max-w-2xl text-mute">Click a name to change it, change someone&apos;s role, set a new password or delete the account. Teachers add students to their classes from <Link href="/teacher" className="font-bold text-brand-700 underline">My classes</Link>.</p>
       </div>
+
+      {waitingStudents.length > 0 && (
+        <section id="waiting-students" className="card-pop space-y-3">
+          <div>
+            <h2 className="h2 text-2xl">Students waiting for approval</h2>
+            <p className="mt-1 text-sm text-mute">They signed up on the website and can&apos;t open the student area yet. Put each one in a class, or choose &ldquo;Free learner&rdquo; to give them lessons and practice without a class.</p>
+          </div>
+          {waitingStudents.map((p) => (
+            <div key={p.id} className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-paper p-3">
+              <div className="min-w-0">
+                <Link href={`/admin/people/${p.id}`} className="font-bold hover:underline">{p.full_name || "(no name)"}</Link>
+                <p className="text-xs text-mute">{emails.get(p.id) || "no email"} · signed up {relTime(p.created_at)}</p>
+              </div>
+              <StudentApproval studentId={p.id} classes={classOptions} compact />
+            </div>
+          ))}
+        </section>
+      )}
 
       {pending.length > 0 && (
         <section className="card-pop space-y-3">
@@ -79,7 +107,7 @@ export default async function People({ searchParams }: { searchParams: Promise<{
                     <p className="font-semibold">{p.full_name || "(no name)"}</p>
                     <p className="text-xs text-mute">
                       {p.username ? `@${p.username} · ` : ""}
-                      {classesOf.get(p.id)?.join(", ") || (p.role === "student" ? "No class yet" : "")} · joined {relTime(p.created_at)}
+                      {classesOf.get(p.id)?.join(", ") || (p.role === "student" ? (p.status === "active" ? "Free learner" : "No class yet") : "")} · joined {relTime(p.created_at)}
                     </p>
                   </div>
                   <span className="badge bg-sky-100 text-ink capitalize">{p.role}</span>

@@ -19,8 +19,8 @@ export function loginToEmail(login: string) {
 }
 
 export function homeFor(p: Pick<Profile, "role" | "status">) {
-  if (p.role === "student") return "/student";
   if (p.status !== "active") return "/pending";
+  if (p.role === "student") return "/student";
   return p.role === "admin" ? "/admin" : "/teacher";
 }
 
@@ -40,7 +40,7 @@ export async function getSessionProfile() {
 
 /**
  * Page guard. "teacher" pages also admit the admin (Vu teaches too).
- * Pending or rejected teachers are sent to the waiting page.
+ * Pending or rejected teachers and students are sent to the waiting page.
  */
 export async function requireRole(role: Role) {
   const ctx = await getSessionProfile();
@@ -48,10 +48,15 @@ export async function requireRole(role: Role) {
   const p = ctx.profile;
   const allowed =
     role === "student"
-      ? p.role === "student"
+      ? p.role === "student" && p.status === "active"
       : role === "teacher"
         ? (p.role === "teacher" || p.role === "admin") && p.status === "active"
         : p.role === "admin";
   if (!allowed) redirect(homeFor(p));
   return { supabase: ctx.supabase, user: ctx.user, profile: p };
+}
+
+/** Approved student, teacher or admin: may use members-only features (writing marking, saved progress). */
+export function isMember(p: Pick<Profile, "status"> | null | undefined) {
+  return p?.status === "active";
 }

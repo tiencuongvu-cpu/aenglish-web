@@ -5,24 +5,38 @@ import { signOut } from "@/app/auth/actions";
 import { getSessionProfile, homeFor } from "@/lib/auth";
 import { firstName } from "@/lib/format";
 
-export const metadata = { title: "Application received" };
+export const metadata = { title: "Waiting for approval" };
 
 export default async function PendingPage() {
   const { profile } = await getSessionProfile();
-  if (!profile) redirect("/teach");
-  if (profile.role === "student" || profile.status === "active") redirect(homeFor(profile));
+  if (!profile) redirect("/login");
+  if (profile.status === "active") redirect(homeFor(profile));
   const rejected = profile.status === "rejected";
+  const student = profile.role === "student";
   return (
     <main className="dot-grid flex min-h-screen items-center justify-center px-4">
       <div className="card-pop max-w-lg space-y-5 p-8 text-center sm:p-10">
         <div className="flex justify-center"><Logo /></div>
         <p className="font-hand text-3xl text-tang-600">{rejected ? "Sorry!" : "Thank you!"}</p>
-        <h1 className="font-display text-4xl font-bold">{rejected ? "Your application wasn't approved" : `Nice to meet you, ${firstName(profile.full_name)}`}</h1>
+        <h1 className="font-display text-4xl font-bold">
+          {rejected ? (student ? "Your sign-up wasn't accepted" : "Your application wasn't approved") : `Nice to meet you, ${firstName(profile.full_name)}`}
+        </h1>
         <p className="text-ink-2">
           {rejected
-            ? "Unfortunately your teacher profile isn't a match for us right now. If you'd like to talk about it, please contact Aenglish."
-            : "We've received your teacher application. The Aenglish admin will review it soon. Once it's approved, sign in again to open the teacher area."}
+            ? student
+              ? "Your teacher couldn't accept your request this time. If you think this is a mistake, please contact Aenglish."
+              : "Unfortunately your teacher profile isn't a match for us right now. If you'd like to talk about it, please contact Aenglish."
+            : student
+              ? "Your request has been sent to your teacher, who will put you in a class or give you free-learner access. We'll email you when it's done, then sign in again to open your student area."
+              : "We've received your teacher application. The Aenglish admin will review it soon. Once it's approved, sign in again to open the teacher area."}
         </p>
+        {!rejected && student && (
+          <p className="text-sm text-mute">
+            While you wait, the <Link href="/library" className="font-bold text-brand-700 underline">free lessons</Link> and the{" "}
+            <Link href="/level-test" className="font-bold text-brand-700 underline">level check</Link> are open to everyone.
+          </p>
+        )}
+        {rejected && <p><Link href="/contact" className="font-bold text-brand-700 underline">Contact Aenglish</Link></p>}
         <div className="flex justify-center gap-3">
           <Link href="/" className="btn-ghost">Back to home</Link>
           <form action={signOut}><button className="btn">Sign out</button></form>

@@ -10,7 +10,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
   const [{ count: drafts }, { count: msgs }, { count: waiting }] = await Promise.all([
     supabase.from("posts").select("id", { count: "exact", head: true }).eq("published", false),
     supabase.from("messages").select("id", { count: "exact", head: true }).eq("handled", false),
-    supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "teacher").eq("status", "pending"),
+    supabase.from("profiles").select("id", { count: "exact", head: true }).in("role", ["teacher", "student"]).eq("status", "pending"),
   ]);
   return (
     <>

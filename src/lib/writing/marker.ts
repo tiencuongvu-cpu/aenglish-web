@@ -273,6 +273,10 @@ function estimate(p: WritingPrompt, essay: string): MarkResult {
   let gra = complex >= 6 && perSentence < 0.1 ? 7 : complex >= 3 ? 6 : 5;
   if (perSentence > 0.3) gra = Math.min(gra, 5);
   if (words < 60) [ta, cc, lr, gra] = [Math.min(ta, 3), Math.min(cc, 3), Math.min(lr, 4), Math.min(gra, 4)];
+  // Copied or repeated sentences pad the word count without adding ideas: a strict examiner ignores them.
+  const norm = sentences.map((x) => x.toLowerCase().replace(/[^a-z ]/g, "").trim());
+  const repeated = sentences.length >= 4 && new Set(norm).size / norm.length < 0.7;
+  if (repeated) [ta, cc, lr, gra] = [Math.min(ta, 3), Math.min(cc, 3), Math.min(lr, 4), Math.min(gra, 4)];
 
   const bands = { ta, cc, lr, gra };
   const L = CRITERION_LABEL(p.task);
@@ -283,7 +287,7 @@ function estimate(p: WritingPrompt, essay: string): MarkResult {
       ta: crit(
         "ta",
         [words >= min ? `You wrote ${words} words, which meets the ${min}-word minimum.` : "", p.task === 1 ? (hasOverview ? "There seems to be an overview sentence." : "") : hasPosition ? "Your position seems to be stated." : ""].filter(Boolean),
-        [words < min ? `Only ${words} words: below the ${min}-word minimum, so ${L.ta} is limited.` : "", p.task === 1 && !hasOverview ? "No clear overview found. Without one, Task Achievement is usually Band 5." : "", p.task === 2 && !hasPosition ? "Your position is not stated clearly (e.g. 'I firmly believe that…')." : ""].filter(Boolean),
+        [words < min ? `Only ${words} words: below the ${min}-word minimum, so ${L.ta} is limited.` : "", p.task === 1 && !hasOverview ? "No clear overview found. Without one, Task Achievement is usually Band 5." : "", p.task === 2 && !hasPosition ? "Your position is not stated clearly (e.g. 'I firmly believe that…')." : "", repeated ? "Many sentences are repeated. Examiners do not count repeated or memorised text, so every criterion is capped." : ""].filter(Boolean),
         p.task === 1 ? "Add an overview after your introduction: 'Overall, … while …' with the two most important features and no numbers." : "State your answer in the introduction and repeat it, in new words, at the start of the conclusion.",
       ),
       cc: crit("cc", paras.length >= 4 ? [`Your answer has ${paras.length} paragraphs.`] : [], [paras.length < 4 ? "Use four paragraphs (introduction, two body paragraphs, conclusion or overview)." : "", mechanical > 2 ? `${mechanical} sentences start with 'Firstly/Moreover/Furthermore…': this feels mechanical.` : ""].filter(Boolean), "Link sentences with reference words (this, such, these) more than with linking words at the start of sentences."),

@@ -5,12 +5,12 @@ import SiteHeader from "@/components/SiteHeader";
 
 export const metadata = {
   title: "About us",
-  description: "Aenglish is a small online English school in Vietnam that teaches with one real news story every week.",
+  description: "Aenglish is a small online English school in Vietnam that teaches with at least one real news story every week.",
 };
 
 const BELIEFS: [string, string, string][] = [
   ["Real English, from real life", "Every week starts with a true story from the news, rewritten for each level. You learn the words people actually use right now, not lists from an old textbook.", "bg-lime-100"],
-  ["A little every week", "Short, regular practice beats long, rare cramming. One story, five steps, every week: that is how small wins turn into big results by the end of the year.", "bg-sky-100"],
+  ["A little every week", "Short, regular practice beats long, rare cramming. At least one story, five steps, every week: that is how small wins turn into big results by the end of the year.", "bg-sky-100"],
   ["Feedback you can use", "A mark alone does not help you improve. Every piece of work gets a short, clear comment: one thing you did well and one thing to do next.", "bg-butter-100"],
   ["Everyone can see progress", "Your dashboard shows your streak, your strongest skill and your next focus, so you always know where you are and what to do next.", "bg-lilac-100"],
 ];
@@ -33,7 +33,7 @@ export default function AboutPage() {
             <div>
               <p className="font-hand text-2xl text-lime-300">About Aenglish</p>
               <h1 className="mt-2 font-display text-[clamp(2.4rem,6vw,4.4rem)] leading-[1.04] font-bold tracking-tight">
-                We teach English with one true story a week.
+                We teach English with at least one true story a week.
               </h1>
               <p className="mt-6 max-w-xl text-lg text-white/85">
                 Aenglish is a small online school from Vietnam for teenagers and adults, from A1 to C2. We believe the best way to learn a language is to use it for things that matter.

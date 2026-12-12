@@ -44,7 +44,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
   if (topic) posts = posts.filter((p) => topicsOf(p).includes(topic));
   const filtered = Boolean(level || topic || q);
 
-  // Many lessons (one a week): group them by month, unless the list is short or a search is active.
+  // Many lessons (at least one a week): group them by month, unless the list is short or a search is active.
   const byMonth = new Map<string, Post[]>();
   if (!q && posts.length > 9) {
     for (const p of posts) {

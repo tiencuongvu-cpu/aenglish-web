@@ -33,6 +33,7 @@ export default async function AdminHome() {
   ];
 
   const quick: [string, string, string][] = [
+    ["/admin/posts/generate", "Make a lesson with AI", "✨"],
     ["/admin/posts/new?kind=news", "Write a news lesson", "📰"],
     ["/admin/posts/new?kind=shoutout", "Add a Hall of Fame note", "⭐"],
     ["/admin/posts/new?kind=blog", "Write a study tip", "💡"],

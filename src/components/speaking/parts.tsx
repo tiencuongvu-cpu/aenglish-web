@@ -45,15 +45,18 @@ export function LongTurnView({ t, n }: { t: LongTurn; n: number }) {
       <p className="text-xs font-extrabold tracking-wide text-mute uppercase">Band 9 answer {n}</p>
       <h4 className="font-display text-xl font-bold">{t.approach}</h4>
       <div className="mt-3 rounded-xl bg-butter-100 p-3">
-        <p className="text-xs font-extrabold uppercase">The 1-minute notes</p>
-        <p className="mt-1 text-sm leading-6">{t.notes.join(" · ")}</p>
+        <p className="text-xs font-extrabold uppercase">Main ideas: the 1-minute notes</p>
+        <ListenText text={t.notes.join(". ")} label="Listen to the notes" startShown className="mt-1">
+          <p className="flex flex-wrap gap-1.5">{t.notes.map((x) => <span key={x} className="chip bg-white text-sm">{x}</span>)}</p>
+        </ListenText>
       </div>
       <ListenText text={t.text} label="Listen to the answer" className="mt-4">
         <div className="space-y-3 font-serif text-[16px] leading-8">
           {t.text.split(/\n\s*\n/).map((p, i) => <p key={i}>{highlight(p, t.study)}</p>)}
         </div>
       </ListenText>
-      <div className="mt-4 grid gap-2 sm:grid-cols-2">
+      <p className="mt-4 text-xs font-extrabold tracking-wide text-mute uppercase">Why this talk scores Band 9</p>
+      <div className="mt-2 grid gap-2 sm:grid-cols-2">
         {SPEAK_CRITERIA.map((c) => (
           <div key={c} className={`rounded-xl p-3 text-sm leading-6 ${SCRIT_STYLE[c].soft}`}>
             <p className={`text-xs font-extrabold ${SCRIT_STYLE[c].text}`}>{SPEAK_SHORT[c]} · {SPEAK_LABEL[c]}</p>

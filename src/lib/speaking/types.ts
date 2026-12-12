@@ -32,7 +32,16 @@ export type SpeakQuestion = {
   tip: string;
   /** A Band 9 answer, written as natural speech. */
   sample: string;
+  /** Main ideas to plan the answer (keywords a candidate could think of in 2 seconds). */
+  ideas?: string[];
+  /** A second Band 9 answer that takes a different angle. */
+  sample2?: string;
+  /** Why both answers would score Band 9 (examiner's view, text only). */
+  why?: string;
 };
+
+/** Plan, second answer and examiner notes for a question, kept outside the bank file. */
+export type QuestionExtra = { ideas: string[]; sample2: string; why: string };
 
 export type Part1Topic = {
   id: string;

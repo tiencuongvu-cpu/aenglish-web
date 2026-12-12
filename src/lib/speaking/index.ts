@@ -4,14 +4,20 @@ import { PART2_A } from "./bank/part2-a";
 import { PART2_B } from "./bank/part2-b";
 import { PART2_C } from "./bank/part2-c";
 import { PART2_D } from "./bank/part2-d";
+/* new bank files */
+import { SPEAKING_EXTRA } from "./extra";
 import { SPEAKING_STUDY } from "./study";
-import type { Part1Topic, Part2Card, SpeakSet, SpeakTopic } from "./types";
+import type { Part1Topic, Part2Card, SpeakQuestion, SpeakSet, SpeakTopic } from "./types";
+
+/** Add the plan, second answer and examiner note kept in ./extra to questions that lack them. */
+const withExtra = (qs: SpeakQuestion[], key: string): SpeakQuestion[] => qs.map((q, i) => (q.sample2 ? q : { ...q, ...SPEAKING_EXTRA[key]?.[i] }));
 
 /** Attach the "Language to remember" notes kept in ./study to sets that do not carry their own. */
-export const PART1: Part1Topic[] = PART1_RAW.map((t) => (t.study ? t : { ...t, study: SPEAKING_STUDY[t.id] }));
+export const PART1: Part1Topic[] = PART1_RAW.map((t) => ({ ...t, questions: withExtra(t.questions, t.id), study: t.study ?? SPEAKING_STUDY[t.id] }));
 export const PART2: Part2Card[] = [...PART2_A, ...PART2_B, ...PART2_C, ...PART2_D].map((c) => ({
   ...c,
   samples: c.samples.map((s, i) => (s.study ? s : { ...s, study: SPEAKING_STUDY[`${c.id}#${i + 1}`] })) as Part2Card["samples"],
+  part3: withExtra(c.part3, `${c.id}#p3`),
   part3Study: c.part3Study ?? SPEAKING_STUDY[`${c.id}#p3`],
 }));
 export const ALL_SETS: SpeakSet[] = [...PART1, ...PART2];

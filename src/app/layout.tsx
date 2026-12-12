@@ -5,16 +5,20 @@ import PigLauncher from "@/components/pig/PigLauncher";
 import { getSettings } from "@/lib/content/settings";
 import "./globals.css";
 
+// Only the basic Latin files are preloaded (the site is in English); Vietnamese and other
+// letters still display, their font files load only on pages that use them.
 const sans = Plus_Jakarta_Sans({
-  subsets: ["latin", "latin-ext", "vietnamese"],
+  subsets: ["latin"],
   style: ["normal", "italic"],
   variable: "--font-jakarta",
   display: "swap",
 });
 
+// Handwriting font is only for Hall of Fame notes: don't preload it on every page.
 const hand = Patrick_Hand({
-  subsets: ["latin", "latin-ext", "vietnamese"],
+  subsets: ["latin"],
   weight: "400",
+  preload: false,
   variable: "--font-patrick",
   display: "swap",
 });

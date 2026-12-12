@@ -1,6 +1,7 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { revalidatePath, revalidateTag } from "next/cache";
+import { POSTS_TAG } from "@/lib/content/cache";
 import { redirect } from "next/navigation";
 import { slugify } from "@/lib/posts";
 import { refreshSummary } from "@/lib/progress/summary";
@@ -82,6 +83,7 @@ export async function honourAttempt(kind: "writing" | "speaking", attemptId: str
     .select("id")
     .single();
   if (error || !post) throw new Error(`Could not create the shout-out: ${error?.message ?? "unknown error"}`);
+  revalidateTag(POSTS_TAG);
   revalidatePath("/hall-of-fame");
   revalidatePath("/teacher/posts");
   redirect(isAdmin ? `/admin/posts/${post.id}` : "/teacher/posts?honoured=1");

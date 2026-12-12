@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Always written into the browser code (empty on the live site), so the build can leave the
+  // demo data out of the JavaScript that phones download.
+  env: { NEXT_PUBLIC_DEMO_MODE: process.env.NEXT_PUBLIC_DEMO_MODE ?? "" },
   // Old Vietnamese addresses keep working and point to the new English pages.
   async redirects() {
     return [

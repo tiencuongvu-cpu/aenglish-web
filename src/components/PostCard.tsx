@@ -12,7 +12,7 @@ const KIND_STYLE: Record<Post["kind"], string> = {
 export default function PostCard({ post, index = 0 }: { post: Post; index?: number }) {
   if (post.kind === "shoutout") {
     return (
-      <Link
+      <Link prefetch={false}
         href={`/library/${post.slug}`}
         className={`relative flex h-full flex-col rounded-md p-6 shadow-[0_14px_24px_-16px_rgba(23,21,43,0.6)] transition hover:rotate-0 ${NOTES[index % NOTES.length]}`}
       >
@@ -25,7 +25,7 @@ export default function PostCard({ post, index = 0 }: { post: Post; index?: numb
     );
   }
   return (
-    <Link
+    <Link prefetch={false}
       href={`/library/${post.slug}`}
       className="group flex h-full flex-col rounded-3xl border border-line bg-white p-6 transition hover:-translate-y-1 "
     >

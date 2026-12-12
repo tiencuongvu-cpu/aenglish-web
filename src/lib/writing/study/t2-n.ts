@@ -79,7 +79,7 @@ export const STUDY_T2_N: Record<string, Study> = {
       ["mock elections", "practice elections"],
       ["polling stations", "places where people vote"],
     ],
-    phrases: ["a sense of disconnection from politics", "a vicious circle", "practical obstacles", "register automatically", "civic education"],
+    phrases: ["a sense of disconnection from politics", "a vicious circle", "practical obstacles", "registering citizens automatically", "civic education"],
     sentences: ["This creates a vicious circle: because young people do not vote, politicians have little reason to listen to them, and because they are not listened to, young people become even less interested in voting."],
   },
   "t2-problem-09#2": {

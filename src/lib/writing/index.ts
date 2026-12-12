@@ -22,6 +22,7 @@ import { TASK2_ADVANTAGES_C } from "./bank/task2-advantages-c";
 import { TASK2_PROBLEM_B } from "./bank/task2-problem-b";
 import { TASK2_PROBLEM_C } from "./bank/task2-problem-c";
 import { TASK2_TWOPART_B } from "./bank/task2-twopart-b";
+import { TASK2_TWOPART_C } from "./bank/task2-twopart-c";
 import { WRITING_STUDY } from "./study";
 import type { QType, Task1Prompt, Task2Prompt, WritingPrompt, WritingTopic } from "./types";
 
@@ -31,7 +32,13 @@ function withStudy<T extends WritingPrompt>(list: T[]): T[] {
 }
 
 export const TASK1: Task1Prompt[] = withStudy([...TASK1_LINE, ...TASK1_BAR, ...TASK1_PIE, ...TASK1_TABLE, ...TASK1_MIXED, ...TASK1_PROCESS, ...TASK1_MAP]);
-export const TASK2: Task2Prompt[] = withStudy([...TASK2_OPINION_A, ...TASK2_OPINION_B, ...TASK2_OPINION_C, ...TASK2_OPINION_D, ...TASK2_DISCUSSION, ...TASK2_ADVANTAGES, ...TASK2_PROBLEM, ...TASK2_TWOPART, ...TASK2_OPINION_E, ...TASK2_DISCUSSION_B, ...TASK2_DISCUSSION_C, ...TASK2_ADVANTAGES_B, ...TASK2_ADVANTAGES_C, ...TASK2_PROBLEM_B, ...TASK2_PROBLEM_C, ...TASK2_TWOPART_B]);
+export const TASK2: Task2Prompt[] = withStudy([
+  ...TASK2_OPINION_A, ...TASK2_OPINION_B, ...TASK2_OPINION_C, ...TASK2_OPINION_D, ...TASK2_OPINION_E,
+  ...TASK2_DISCUSSION, ...TASK2_DISCUSSION_B, ...TASK2_DISCUSSION_C,
+  ...TASK2_ADVANTAGES, ...TASK2_ADVANTAGES_B, ...TASK2_ADVANTAGES_C,
+  ...TASK2_PROBLEM, ...TASK2_PROBLEM_B, ...TASK2_PROBLEM_C,
+  ...TASK2_TWOPART, ...TASK2_TWOPART_B, ...TASK2_TWOPART_C,
+]);
 export const ALL_PROMPTS: WritingPrompt[] = [...TASK1, ...TASK2];
 
 const BY_ID = new Map(ALL_PROMPTS.map((p) => [p.id, p]));

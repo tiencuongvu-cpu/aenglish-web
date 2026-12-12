@@ -4,20 +4,12 @@ import PostCard from "@/components/PostCard";
 import { Star } from "@/components/ShoutoutBoard";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
-import { createClient } from "@/lib/supabase/server";
-import type { Post } from "@/lib/posts";
+import { publishedPosts } from "@/lib/content/cache";
 
 export const metadata = { title: "Hall of Fame" };
 
 export default async function HallOfFame() {
-  const supabase = await createClient();
-  const { data } = await supabase
-    .from("posts")
-    .select("*")
-    .eq("published", true)
-    .eq("kind", "shoutout")
-    .order("published_at", { ascending: false });
-  const notes = (data as Post[]) ?? [];
+  const notes = (await publishedPosts()).filter((p) => p.kind === "shoutout");
 
   return (
     <>

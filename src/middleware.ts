@@ -11,6 +11,11 @@ export async function middleware(request: NextRequest) {
     if (isPrivate && !request.cookies.get(DEMO_COOKIE)) return NextResponse.redirect(new URL("/login", request.url));
     return NextResponse.next();
   }
+  // Visitors who never signed in have no Supabase cookie: nothing to refresh, so don't call Supabase at all.
+  const hasSession = request.cookies.getAll().some((c) => c.name.startsWith("sb-") && c.name.includes("auth-token"));
+  if (!hasSession) {
+    return isPrivate ? NextResponse.redirect(new URL("/login", request.url)) : NextResponse.next();
+  }
   let response = NextResponse.next({ request });
   const supabase = createServerClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -31,9 +36,10 @@ export async function middleware(request: NextRequest) {
     },
   );
 
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  // Refreshes the session cookie when needed. getClaims() verifies the token locally when the project
+  // uses JWT signing keys (no network call); otherwise it asks Supabase Auth like getUser() did.
+  const { data } = await supabase.auth.getClaims();
+  const user = data?.claims?.sub ?? null;
 
   if (!user && isPrivate) {
     const url = request.nextUrl.clone();

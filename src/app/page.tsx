@@ -11,21 +11,12 @@ import { getSettings } from "@/lib/content/settings";
 import { levelColor } from "@/lib/format";
 import { parseLesson } from "@/lib/lesson";
 import { postDate, readingMinutes, type Post } from "@/lib/posts";
-import { createClient } from "@/lib/supabase/server";
+import { publishedPosts } from "@/lib/content/cache";
 
 async function loadPosts(): Promise<Post[]> {
-  try {
-    const supabase = await createClient();
-    // one query per kind, so a long news archive never pushes tips or shout-outs off the page
-    const res = await Promise.all(
-      (["news", "blog", "shoutout"] as const).map((kind) =>
-        supabase.from("posts").select("*").eq("published", true).eq("kind", kind).order("published_at", { ascending: false }).limit(6),
-      ),
-    );
-    return res.flatMap((r) => (r.data as Post[]) ?? []);
-  } catch {
-    return [];
-  }
+  // up to 6 of each kind, so a long news archive never pushes tips or shout-outs off the page
+  const all = await publishedPosts();
+  return (["news", "blog", "shoutout"] as const).flatMap((kind) => all.filter((p) => p.kind === kind).slice(0, 6));
 }
 
 function Ticker({ items }: { items: string[] }) {

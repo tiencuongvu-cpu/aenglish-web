@@ -1,7 +1,8 @@
 "use server";
 
 import { createHash } from "node:crypto";
-import { revalidatePath } from "next/cache";
+import { revalidatePath, revalidateTag } from "next/cache";
+import { PIG_TAG, POSTS_TAG, SETTINGS_TAG } from "@/lib/content/cache";
 import { redirect } from "next/navigation";
 import { DEFAULT_SETTINGS, SETTING_KEYS, type Settings } from "@/lib/content/settings";
 import { notifyStudentDecision } from "@/lib/mail";
@@ -28,6 +29,9 @@ const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
 type Result = { ok?: string; error?: string } | undefined;
 
 function refreshSite() {
+  revalidateTag(POSTS_TAG);
+  revalidateTag(SETTINGS_TAG);
+  revalidateTag(PIG_TAG);
   revalidatePath("/", "layout");
 }
 
@@ -229,6 +233,7 @@ export async function resetSetting(key: string) {
 export async function setPigHidden(studentId: string, hidden: boolean) {
   const supabase = await adminClient();
   await supabase.from("pig_pens").update({ hidden }).eq("student_id", studentId);
+  revalidateTag(PIG_TAG);
   revalidatePath("/admin/game");
   revalidatePath("/hall-of-fame");
   revalidatePath("/");
@@ -241,6 +246,7 @@ export async function resetPig(studentId: string) {
     .from("pig_pens")
     .update({ kg: fresh.kg, best_kg: fresh.kg, talks: 0, week_gain: 0, streak: 0, day_answers: 0, last_answer: "" })
     .eq("student_id", studentId);
+  revalidateTag(PIG_TAG);
   revalidatePath("/admin/game");
   revalidatePath("/hall-of-fame");
   revalidatePath("/");

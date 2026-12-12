@@ -1,6 +1,6 @@
 import { PigFace, PlayPigButton } from "@/components/pig/PigLauncher";
 import { stageOf } from "@/lib/pig/engine";
-import { createClient } from "@/lib/supabase/server";
+import { getPigBoard } from "@/lib/content/cache";
 
 type Row = { student_id: string; display_name: string; pig_name: string; kg: number; best_kg: number; talks: number; week_gain: number; streak: number };
 
@@ -8,10 +8,8 @@ const MEDAL = ["bg-butter-300", "bg-paper-2", "bg-tang-100"];
 
 async function loadBoard(): Promise<Row[]> {
   try {
-    const supabase = await createClient();
-    const { data, error } = await supabase.rpc("pig_leaderboard", { lim: 50 });
-    if (error || !data) return [];
-    return (data as Row[]).map((r) => ({ ...r, kg: Number(r.kg), week_gain: Number(r.week_gain), best_kg: Number(r.best_kg) }));
+    const data = (await getPigBoard(50)) as Row[];
+    return data.map((r) => ({ ...r, kg: Number(r.kg), week_gain: Number(r.week_gain), best_kg: Number(r.best_kg) }));
   } catch {
     return [];
   }

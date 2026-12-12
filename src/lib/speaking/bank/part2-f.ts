@@ -338,7 +338,7 @@ In the end, we raised about thirty million dong, which was far more than we'd ex
       },
       {
         approach: "A sports team and the role I didn't want",
-        notes: ["high school volleyball, regional tournament", "coach made me captain? no: substitute", "disappointed, sat on bench", "cheered, analysed other team, gave tips", "final: we won; every role matters"],
+        notes: ["high school volleyball, regional tournament", "named a substitute, not a starter", "disappointed, sat on bench", "cheered, analysed other team, gave tips", "final: we won; every role matters"],
         text: `I'm going to talk about the time I played for my high school volleyball team in a regional tournament, when I was in Grade 11.
 
 I'd been playing for about two years, and I really expected to be in the starting team. But a week before the tournament, our coach announced the line-up, and I was a substitute. I was honestly gutted. I remember going home and seriously thinking about quitting.

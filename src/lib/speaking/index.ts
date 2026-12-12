@@ -5,6 +5,7 @@ import { PART2_B } from "./bank/part2-b";
 import { PART2_C } from "./bank/part2-c";
 import { PART2_D } from "./bank/part2-d";
 /* new bank files */
+import { PART2_H } from "./bank/part2-h";
 import { PART2_G } from "./bank/part2-g";
 import { PART2_F } from "./bank/part2-f";
 import { PART2_E } from "./bank/part2-e";
@@ -23,7 +24,7 @@ const withExtra = (qs: SpeakQuestion[], key: string): SpeakQuestion[] => qs.map(
 
 /** Attach the "Language to remember" notes kept in ./study to sets that do not carry their own. */
 export const PART1: Part1Topic[] = [...PART1_RAW, ...PART1_B, ...PART1_C, ...PART1_D, ...PART1_E, ...PART1_F, ...PART1_G].map((t) => ({ ...t, questions: withExtra(t.questions, t.id), study: t.study ?? SPEAKING_STUDY[t.id] }));
-export const PART2: Part2Card[] = [...PART2_A, ...PART2_B, ...PART2_C, ...PART2_D, ...PART2_E, ...PART2_F, ...PART2_G].map((c) => ({
+export const PART2: Part2Card[] = [...PART2_A, ...PART2_B, ...PART2_C, ...PART2_D, ...PART2_E, ...PART2_F, ...PART2_G, ...PART2_H].map((c) => ({
   ...c,
   samples: c.samples.map((s, i) => (s.study ? s : { ...s, study: SPEAKING_STUDY[`${c.id}#${i + 1}`] })) as Part2Card["samples"],
   part3: withExtra(c.part3, `${c.id}#p3`),

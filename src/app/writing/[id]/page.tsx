@@ -119,7 +119,7 @@ export default async function WritingPromptPage({ params, searchParams }: { para
               </p>
               <div className="space-y-6">
                 {p.samples.map((s, i) => (
-                  <SampleView key={i} s={s} n={i + 1} task={p.task} />
+                  <SampleView key={i} s={s} n={i + 1} p={p} />
                 ))}
               </div>
             </Step>

@@ -1,4 +1,7 @@
 import { StudyBox } from "@/components/StudyBox";
+import { BandProof } from "@/components/BandProof";
+import { speakingProof } from "@/lib/band-proof";
+import type { Study } from "@/lib/study";
 import { highlight } from "@/lib/study-highlight";
 import Link from "next/link";
 import ListenText from "@/components/speaking/ListenText";
@@ -39,7 +42,14 @@ export function SetTags({ s }: { s: SpeakSet }) {
 }
 
 /** One Band 9 long turn: notes, audio with hidden text, and examiner notes per criterion. */
-export function LongTurnView({ t, n }: { t: LongTurn; n: number }) {
+export const SPEAK_LABELS = Object.fromEntries(SPEAK_CRITERIA.map((c) => [c, { short: SPEAK_SHORT[c], long: SPEAK_LABEL[c] }]));
+
+/** Detailed marking for one spoken answer. */
+export function SpeakProof({ part, question, text, study, title, summary, extra }: { part: 1 | 2 | 3; question: string; text: string; study?: Study; title?: string; summary?: Record<string, string>; extra?: string[] }) {
+  return <BandProof proof={speakingProof({ part, question, text, study, extra })} labels={SPEAK_LABELS} styles={SCRIT_STYLE} title={title} summary={summary} />;
+}
+
+export function LongTurnView({ t, n, cue, extra }: { t: LongTurn; n: number; cue: string; extra?: string[] }) {
   return (
     <article className="rounded-2xl border border-line bg-white p-5">
       <p className="text-xs font-extrabold tracking-wide text-mute uppercase">Band 9 answer {n}</p>
@@ -64,6 +74,7 @@ export function LongTurnView({ t, n }: { t: LongTurn; n: number }) {
           </div>
         ))}
       </div>
+      <div className="mt-4"><SpeakProof part={2} question={cue} text={t.text} study={t.study} extra={extra} /></div>
       <div className="mt-4"><StudyBox study={t.study} text={t.text} /></div>
     </article>
   );

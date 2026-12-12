@@ -13,6 +13,7 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith(".ts")).sort()) {
 }
 // "Language to remember" notes: inline on a sample, or in src/lib/writing/study/*.ts keyed "<id>#<n>"
 const { studyIssues } = await import(new URL("../src/lib/study.ts", import.meta.url).href);
+const { classifyFigures } = await import(new URL("../src/lib/band-proof.ts", import.meta.url).href);
 const sdir = new URL("../src/lib/writing/study/", import.meta.url);
 const STUDY: Record<string, any> = {};
 for (const f of readdirSync(sdir).filter((f) => f.endsWith(".ts") && f !== "index.ts")) {
@@ -53,6 +54,10 @@ for (const p of all) {
       if (v.kind === "table") v.rows.forEach((r: any[], i: number) => r.length !== v.columns.length && problems.push(`${at}: table row ${i} has ${r.length} cells`));
       if (v.kind === "map") v.maps.forEach((m: any) => m.features.forEach((f: any) => (f.x < 0 || f.y < 0 || f.x + f.w > 100 || f.y + f.h > 70) && problems.push(`${at}: map feature ${f.label ?? f.type} outside the grid`)));
     }
+    // Every number in a data report must come from the visual (directly, or as a difference, total or ratio).
+    if (!["process", "map"].includes(p.type)) p.samples.forEach((s: any, i: number) => {
+      for (const u of classifyFigures(s.text, p.visuals).unknown) problems.push(`${at}: sample ${i + 1} figure not found in the visual: ${u}`);
+    });
   }
 }
 for (const k of Object.keys(STUDY)) if (!ids.has(k.split("#")[0])) problems.push(`study note for unknown sample ${k}`);

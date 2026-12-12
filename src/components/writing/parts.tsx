@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { StudyBox } from "@/components/StudyBox";
+import { BandProof } from "@/components/BandProof";
+import { writingProof } from "@/lib/band-proof";
 import { highlight } from "@/lib/study-highlight";
 import AppHeader from "@/components/AppHeader";
 import SiteFooter from "@/components/SiteFooter";
@@ -109,8 +111,11 @@ export function PlanView({ plan, task }: { plan: Plan; task: TaskNo }) {
 const words = (s: string) => (s.match(/[A-Za-z0-9][A-Za-z0-9'’\-%.,]*/g) ?? []).length;
 
 /** Step 2: a Band 9 sample with the examiner-style explanation. */
-export function SampleView({ s, n, task }: { s: Sample; n: number; task: TaskNo }) {
+export function SampleView({ s, n, p }: { s: Sample; n: number; p: WritingPrompt }) {
+  const task = p.task;
   const paras = s.text.split(/\n\s*\n/);
+  const proof = writingProof({ task, text: s.text, study: s.study, prompt: p.prompt, visuals: p.task === 1 ? p.visuals : undefined, kind: p.type, extra: p.plan.language });
+  const labels = Object.fromEntries(CRITERIA.map((c) => [c, { short: CRITERION_SHORT(task)[c], long: CRITERION_LABEL(task)[c] }]));
   return (
     <article className="rounded-2xl border border-line bg-white">
       <header className="flex flex-wrap items-center justify-between gap-2 border-b border-line px-5 py-3">
@@ -139,6 +144,7 @@ export function SampleView({ s, n, task }: { s: Sample; n: number; task: TaskNo 
           ))}
         </aside>
       </div>
+      <div className="border-t border-line p-4"><BandProof proof={proof} labels={labels} styles={CRIT_STYLE} /></div>
       {s.study && <div className="border-t border-line p-4"><StudyBox study={s.study} text={s.text} /></div>}
     </article>
   );

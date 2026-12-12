@@ -76,7 +76,7 @@ export default async function Home() {
       <SiteHeader />
       <Ticker
         items={[
-          lead ? `This week: ${lead.title}` : "A new news lesson every week",
+          lead ? `This week: ${lead.title}` : "At least one new lesson every week",
           `Word of the week: ${w.word} ${w.ipa}`,
           shoutouts[0] ? `Hall of Fame: ${shoutouts[0].title}` : "Celebrate your progress in the Hall of Fame",
           ...home.ticker.filter(Boolean),

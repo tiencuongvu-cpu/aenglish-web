@@ -14,7 +14,7 @@ export default async function JoinPage({ searchParams }: { searchParams: Promise
       title="Start learning with Aenglish"
       formTitle="Join as a student"
       lead="Learn English from the news every week, hand in your work online and watch your progress grow."
-      points={["A new story every week at your level", "Hand in writing and voice recordings online", "Scores, feedback, streaks and skill charts"]}
+      points={["At least one new story every week at your level", "Hand in writing and voice recordings online", "Scores, feedback, streaks and skill charts"]}
     >
       <AuthPanel role="student" notice={error ? "That confirmation link has expired or is not valid. Please sign in again." : undefined} />
     </PortalShell>

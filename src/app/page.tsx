@@ -1,4 +1,5 @@
 import AnAvatar from "@/components/AnAvatar";
+import BookPromo from "@/components/BookPromo";
 import Link from "next/link";
 import LevelChip from "@/components/LevelChip";
 import PostCard from "@/components/PostCard";
@@ -274,6 +275,13 @@ export default async function Home() {
             ) : (
               <p className="mt-8 text-mute">Our first lesson is coming soon.</p>
             )}
+          </div>
+        </section>
+
+        {/* THE IELTS BOOK */}
+        <section className="bg-paper-2 py-20">
+          <div className="container-x">
+            <BookPromo />
           </div>
         </section>
 

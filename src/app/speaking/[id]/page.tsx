@@ -5,7 +5,7 @@ import ListenText, { SpeakingSpeedSwitch, SpeakingTextSwitch } from "@/component
 import { StudyBox } from "@/components/StudyBox";
 import { highlight } from "@/lib/study-highlight";
 import type { Study } from "@/lib/study";
-import { LongTurnView, SetTags, SpeakBand } from "@/components/speaking/parts";
+import { LongTurnView, SetTags, SpeakBand, SpeakProof } from "@/components/speaking/parts";
 import SpeakingRoom, { type RoomStep } from "@/components/speaking/SpeakingRoom";
 import { WritingShell } from "@/components/writing/parts";
 import { getSessionProfile, isMember } from "@/lib/auth";
@@ -45,7 +45,7 @@ function Step({ n, title, lead, cta, children, open = false }: { n: number; titl
 /** Both Band 9 answers of a question, for the "Language to remember" box. */
 const answersOf = (qs: SpeakQuestion[]) => qs.map((x) => [x.sample, x.sample2 ?? ""].join(" ")).join(" ");
 
-function QuestionBlock({ x, n, study }: { x: SpeakQuestion; n: number; study?: Study }) {
+function QuestionBlock({ x, n, study, part, extra }: { x: SpeakQuestion; n: number; study?: Study; part: 1 | 3; extra?: string[] }) {
   const plan = [x.tip, x.ideas?.length ? `Main ideas: ${x.ideas.join(", ")}.` : ""].filter(Boolean).join(" ");
   const answers: [string, string][] = [["A", x.sample], ...(x.sample2 ? ([["B", x.sample2]] as [string, string][]) : [])];
   return (
@@ -79,6 +79,11 @@ function QuestionBlock({ x, n, study }: { x: SpeakQuestion; n: number; study?: S
       {x.why && (
         <p className="mt-3 rounded-xl bg-sky-100 p-3 text-sm leading-6"><b>Why Band 9:</b> {x.why}</p>
       )}
+      <div className="mt-3 space-y-2">
+        {answers.map(([k, a]) => (
+          <SpeakProof key={k} part={part} question={x.q} text={a} study={study} extra={extra} title={`Detailed marking${answers.length > 1 ? ` of answer ${k}` : ""}: why every criterion is Band 9`} />
+        ))}
+      </div>
     </li>
   );
 }
@@ -179,16 +184,16 @@ export default async function SpeakingSetPage({ params, searchParams }: { params
               <p className="mb-4 rounded-xl bg-butter-100 p-3 text-sm leading-6"><b>Tip:</b> answer each question yourself first. Then listen to the Band 9 answer, notice how it develops the idea (reason, example, contrast), and shadow it sentence by sentence: pause after each sentence and repeat it with the same stress and rhythm.</p>
               {s.part === 1 ? (
                 <div className="space-y-4">
-                  <ol className="space-y-4">{s.questions.map((x, k) => <QuestionBlock key={k} x={x} n={k + 1} study={s.study} />)}</ol>
+                  <ol className="space-y-4">{s.questions.map((x, k) => <QuestionBlock key={k} x={x} n={k + 1} study={s.study} part={1} extra={s.language} />)}</ol>
                   <StudyBox study={s.study} text={answersOf(s.questions)} title="Language to remember from these answers" />
                 </div>
               ) : (
                 <div className="space-y-6">
-                  {s.samples.map((t, k) => <LongTurnView key={k} t={t} n={k + 1} />)}
+                  {s.samples.map((t, k) => <LongTurnView key={k} t={t} n={k + 1} cue={s.cue} extra={s.language} />)}
                   <div>
                     <h3 className="font-display text-2xl font-extrabold">Part 3 discussion</h3>
                     <p className="text-sm text-mute">{ANSWER_METHODS[3].name}: {ANSWER_METHODS[3].steps.map((x) => x.step).join(" → ")}.</p>
-                    <ol className="mt-3 space-y-4">{s.part3.map((x, k) => <QuestionBlock key={k} x={x} n={k + 1} study={s.part3Study} />)}</ol>
+                    <ol className="mt-3 space-y-4">{s.part3.map((x, k) => <QuestionBlock key={k} x={x} n={k + 1} study={s.part3Study} part={3} extra={s.language} />)}</ol>
                     <div className="mt-4"><StudyBox study={s.part3Study} text={answersOf(s.part3)} title="Language to remember from Part 3" /></div>
                   </div>
                 </div>

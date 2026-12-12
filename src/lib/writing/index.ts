@@ -8,14 +8,22 @@ import { TASK1_PROCESS } from "./bank/task1-process";
 import { TASK1_TABLE } from "./bank/task1-table";
 import { TASK2_OPINION_A } from "./bank/task2-opinion-a";
 import { TASK2_OPINION_B } from "./bank/task2-opinion-b";
+import { TASK2_OPINION_C } from "./bank/task2-opinion-c";
+import { TASK2_OPINION_D } from "./bank/task2-opinion-d";
 import { TASK2_DISCUSSION } from "./bank/task2-discussion";
 import { TASK2_ADVANTAGES } from "./bank/task2-advantages";
 import { TASK2_PROBLEM } from "./bank/task2-problem";
 import { TASK2_TWOPART } from "./bank/task2-twopart";
+import { WRITING_STUDY } from "./study";
 import type { QType, Task1Prompt, Task2Prompt, WritingPrompt, WritingTopic } from "./types";
 
-export const TASK1: Task1Prompt[] = [...TASK1_LINE, ...TASK1_BAR, ...TASK1_PIE, ...TASK1_TABLE, ...TASK1_MIXED, ...TASK1_PROCESS, ...TASK1_MAP];
-export const TASK2: Task2Prompt[] = [...TASK2_OPINION_A, ...TASK2_OPINION_B, ...TASK2_DISCUSSION, ...TASK2_ADVANTAGES, ...TASK2_PROBLEM, ...TASK2_TWOPART];
+/** Attach the "Language to remember" notes kept in ./study to samples that do not carry their own. */
+function withStudy<T extends WritingPrompt>(list: T[]): T[] {
+  return list.map((p) => ({ ...p, samples: p.samples.map((s, i) => (s.study ? s : { ...s, study: WRITING_STUDY[`${p.id}#${i + 1}`] })) as T["samples"] }));
+}
+
+export const TASK1: Task1Prompt[] = withStudy([...TASK1_LINE, ...TASK1_BAR, ...TASK1_PIE, ...TASK1_TABLE, ...TASK1_MIXED, ...TASK1_PROCESS, ...TASK1_MAP]);
+export const TASK2: Task2Prompt[] = withStudy([...TASK2_OPINION_A, ...TASK2_OPINION_B, ...TASK2_OPINION_C, ...TASK2_OPINION_D, ...TASK2_DISCUSSION, ...TASK2_ADVANTAGES, ...TASK2_PROBLEM, ...TASK2_TWOPART]);
 export const ALL_PROMPTS: WritingPrompt[] = [...TASK1, ...TASK2];
 
 const BY_ID = new Map(ALL_PROMPTS.map((p) => [p.id, p]));

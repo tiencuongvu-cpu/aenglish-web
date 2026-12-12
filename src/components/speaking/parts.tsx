@@ -1,3 +1,5 @@
+import { StudyBox } from "@/components/StudyBox";
+import { highlight } from "@/lib/study-highlight";
 import Link from "next/link";
 import ListenText from "@/components/speaking/ListenText";
 import { SPEAK_CRITERIA, SPEAK_LABEL, SPEAK_SHORT, STOPIC_LABEL, type LongTurn, type SpeakCriterion, type SpeakSet } from "@/lib/speaking/types";
@@ -48,7 +50,7 @@ export function LongTurnView({ t, n }: { t: LongTurn; n: number }) {
       </div>
       <ListenText text={t.text} label="Listen to the answer" className="mt-4">
         <div className="space-y-3 font-serif text-[16px] leading-8">
-          {t.text.split(/\n\s*\n/).map((p, i) => <p key={i}>{p}</p>)}
+          {t.text.split(/\n\s*\n/).map((p, i) => <p key={i}>{highlight(p, t.study)}</p>)}
         </div>
       </ListenText>
       <div className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -59,6 +61,7 @@ export function LongTurnView({ t, n }: { t: LongTurn; n: number }) {
           </div>
         ))}
       </div>
+      <div className="mt-4"><StudyBox study={t.study} text={t.text} /></div>
     </article>
   );
 }

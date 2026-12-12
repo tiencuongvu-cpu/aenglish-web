@@ -11,6 +11,15 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith(".ts")).sort()) {
   const mod = await import(new URL(f, dir).href);
   for (const v of Object.values(mod)) if (Array.isArray(v)) all.push(...(v as any[]));
 }
+// "Language to remember" notes: inline on a sample, or in src/lib/writing/study/*.ts keyed "<id>#<n>"
+const { studyIssues } = await import(new URL("../src/lib/study.ts", import.meta.url).href);
+const sdir = new URL("../src/lib/writing/study/", import.meta.url);
+const STUDY: Record<string, any> = {};
+for (const f of readdirSync(sdir).filter((f) => f.endsWith(".ts") && f !== "index.ts")) {
+  const mod = await import(new URL(f, sdir).href);
+  for (const v of Object.values(mod)) if (v && typeof v === "object" && !Array.isArray(v)) Object.assign(STUDY, v);
+}
+let missingStudy = 0;
 const words = (s: string) => (s.match(/[A-Za-z0-9][A-Za-z0-9'’\-%.,]*/g) ?? []).length;
 const problems: string[] = [];
 const ids = new Set<string>();
@@ -31,6 +40,9 @@ for (const p of all) {
     if (s.text.split(/\n\s*\n/).length < 4) problems.push(`${at}: sample ${i + 1} has fewer than 4 paragraphs`);
     for (const c of ["ta", "cc", "lr", "gra"]) if (!s.notes[c] || s.notes[c].length < 60 || /PLACEHOLDER/.test(s.notes[c])) problems.push(`${at}: sample ${i + 1} note ${c} missing`);
     if (/PLACEHOLDER|\.\.\./.test(s.text)) problems.push(`${at}: sample ${i + 1} contains a placeholder or "..."`);
+    const study = s.study ?? STUDY[`${p.id}#${i + 1}`];
+    if (!study) missingStudy++;
+    else problems.push(...studyIssues(study, s.text, `${at} sample ${i + 1}`));
   }
   if (p.task === 1) {
     if (!p.visuals?.length) problems.push(`${at}: no visual`);
@@ -43,6 +55,8 @@ for (const p of all) {
     }
   }
 }
+for (const k of Object.keys(STUDY)) if (!ids.has(k.split("#")[0])) problems.push(`study note for unknown sample ${k}`);
 console.log(`${all.length} prompts`, count);
+console.log(`Language to remember: ${all.length * 2 - missingStudy}/${all.length * 2} samples done`);
 console.log(problems.length ? problems.join("\n") : "No problems found.");
 process.exitCode = problems.length ? 1 : 0;

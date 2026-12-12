@@ -1,3 +1,4 @@
+import type { Study } from "../study";
 /** IELTS Speaking practice: question bank types, marking types and helpers. */
 
 export type SpeakCriterion = "fc" | "lr" | "gra" | "pr";
@@ -40,6 +41,8 @@ export type Part1Topic = {
   title: string;
   questions: SpeakQuestion[];
   language: string[];
+  /** Language to learn from the four Band 9 answers together. */
+  study?: Study;
 };
 
 export type LongTurn = {
@@ -50,6 +53,8 @@ export type LongTurn = {
   text: string;
   /** Why this answer is Band 9, one note per criterion. */
   why: Record<SpeakCriterion, string>;
+  /** Words, phrases, idioms and sentences to learn from this answer. */
+  study?: Study;
 };
 
 export type Part2Card = {
@@ -69,6 +74,8 @@ export type Part2Card = {
   language: string[];
   /** Part 3 discussion questions linked to the card. */
   part3: SpeakQuestion[];
+  /** Language to learn from the four Part 3 answers together. */
+  part3Study?: Study;
 };
 
 export type SpeakSet = Part1Topic | Part2Card;

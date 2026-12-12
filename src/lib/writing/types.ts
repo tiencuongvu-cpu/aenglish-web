@@ -1,3 +1,5 @@
+import type { Study } from "../study";
+
 /**
  * IELTS Academic Writing practice: types shared by the question bank, the pages and the marker.
  * All prompts are original (written for Aenglish in the style of real IELTS questions).
@@ -96,6 +98,8 @@ export type Sample = {
   text: string;
   /** Why this sample is Band 9, one note per criterion, quoting the text. */
   notes: Record<Criterion, string>;
+  /** Grammar, vocabulary, phrases and idioms to learn from this sample. */
+  study?: Study;
 };
 
 type Base = {

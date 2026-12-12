@@ -1,13 +1,19 @@
 /** The IELTS Speaking question bank: lookup, filters and mock tests. */
-import { PART1 } from "./bank/part1";
+import { PART1 as PART1_RAW } from "./bank/part1";
 import { PART2_A } from "./bank/part2-a";
 import { PART2_B } from "./bank/part2-b";
 import { PART2_C } from "./bank/part2-c";
 import { PART2_D } from "./bank/part2-d";
+import { SPEAKING_STUDY } from "./study";
 import type { Part1Topic, Part2Card, SpeakSet, SpeakTopic } from "./types";
 
-export { PART1 };
-export const PART2: Part2Card[] = [...PART2_A, ...PART2_B, ...PART2_C, ...PART2_D];
+/** Attach the "Language to remember" notes kept in ./study to sets that do not carry their own. */
+export const PART1: Part1Topic[] = PART1_RAW.map((t) => (t.study ? t : { ...t, study: SPEAKING_STUDY[t.id] }));
+export const PART2: Part2Card[] = [...PART2_A, ...PART2_B, ...PART2_C, ...PART2_D].map((c) => ({
+  ...c,
+  samples: c.samples.map((s, i) => (s.study ? s : { ...s, study: SPEAKING_STUDY[`${c.id}#${i + 1}`] })) as Part2Card["samples"],
+  part3Study: c.part3Study ?? SPEAKING_STUDY[`${c.id}#p3`],
+}));
 export const ALL_SETS: SpeakSet[] = [...PART1, ...PART2];
 
 const BY_ID = new Map<string, SpeakSet>(ALL_SETS.map((s) => [s.id, s]));

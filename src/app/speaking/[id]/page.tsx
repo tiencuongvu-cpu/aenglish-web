@@ -2,6 +2,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ClassTaskBanner, classTaskFor } from "@/components/ClassTask";
 import ListenText, { SpeakingTextSwitch } from "@/components/speaking/ListenText";
+import { StudyBox } from "@/components/StudyBox";
+import { highlight } from "@/lib/study-highlight";
+import type { Study } from "@/lib/study";
 import { LongTurnView, SetTags, SpeakBand } from "@/components/speaking/parts";
 import SpeakingRoom, { type RoomStep } from "@/components/speaking/SpeakingRoom";
 import { WritingShell } from "@/components/writing/parts";
@@ -39,7 +42,7 @@ function Step({ n, title, lead, cta, children, open = false }: { n: number; titl
   );
 }
 
-function QuestionBlock({ x, n }: { x: SpeakQuestion; n: number }) {
+function QuestionBlock({ x, n, study }: { x: SpeakQuestion; n: number; study?: Study }) {
   return (
     <li className="rounded-2xl border border-line bg-white p-5">
       <p className="text-xs font-extrabold text-mute uppercase">Question {n}</p>
@@ -49,7 +52,9 @@ function QuestionBlock({ x, n }: { x: SpeakQuestion; n: number }) {
       <p className="mt-3 rounded-xl bg-butter-100 p-3 text-sm leading-6"><b>How to answer:</b> {x.tip}</p>
       <div className="mt-3 rounded-xl border-2 border-ink bg-lime-100 p-4">
         <p className="text-xs font-extrabold uppercase">Band 9 answer</p>
-        <ListenText text={x.sample} label="Listen" className="mt-2" />
+        <ListenText text={x.sample} label="Listen" className="mt-2">
+          <p className="leading-8 whitespace-pre-line">{highlight(x.sample, study)}</p>
+        </ListenText>
       </div>
     </li>
   );
@@ -147,14 +152,18 @@ export default async function SpeakingSetPage({ params, searchParams }: { params
             <Step n={2} title={s.part === 1 ? "Listen to Band 9 answers" : "Listen to two Band 9 talks and the Part 3 answers"} lead="Listen first with the text hidden, then tap Show text to check what you heard." cta="Show Band 9 answers">
               <p className="mb-4 rounded-xl bg-butter-100 p-3 text-sm leading-6"><b>Tip:</b> answer each question yourself first. Then listen to the Band 9 answer, notice how it develops the idea (reason, example, contrast), and shadow it sentence by sentence: pause after each sentence and repeat it with the same stress and rhythm.</p>
               {s.part === 1 ? (
-                <ol className="space-y-4">{s.questions.map((x, k) => <QuestionBlock key={k} x={x} n={k + 1} />)}</ol>
+                <div className="space-y-4">
+                  <ol className="space-y-4">{s.questions.map((x, k) => <QuestionBlock key={k} x={x} n={k + 1} study={s.study} />)}</ol>
+                  <StudyBox study={s.study} text={s.questions.map((x) => x.sample).join(" ")} title="Language to remember from these answers" />
+                </div>
               ) : (
                 <div className="space-y-6">
                   {s.samples.map((t, k) => <LongTurnView key={k} t={t} n={k + 1} />)}
                   <div>
                     <h3 className="font-display text-2xl font-extrabold">Part 3 discussion</h3>
                     <p className="text-sm text-mute">{ANSWER_METHODS[3].name}: {ANSWER_METHODS[3].steps.map((x) => x.step).join(" → ")}.</p>
-                    <ol className="mt-3 space-y-4">{s.part3.map((x, k) => <QuestionBlock key={k} x={x} n={k + 1} />)}</ol>
+                    <ol className="mt-3 space-y-4">{s.part3.map((x, k) => <QuestionBlock key={k} x={x} n={k + 1} study={s.part3Study} />)}</ol>
+                    <div className="mt-4"><StudyBox study={s.part3Study} text={s.part3.map((x) => x.sample).join(" ")} title="Language to remember from Part 3" /></div>
                   </div>
                 </div>
               )}

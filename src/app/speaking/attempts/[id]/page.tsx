@@ -209,6 +209,11 @@ export default async function SpeakingAttemptPage({ params }: { params: Promise<
 
           <div className="flex flex-wrap gap-3">
             <Link href={`${back}${back.includes("?") ? "" : "#speak"}`} className="btn btn-accent">Practise again</Link>
+            {(a.set_id.startsWith("mock-") ? a.set_id.slice(5).split("--") : [a.set_id]).map((sid, i, arr) => (
+              <Link key={sid} href={`/speaking/${sid}`} className="btn-ghost">
+                {arr.length > 1 ? `Band 9 answers: ${i === 0 ? "Part 1" : "Parts 2 & 3"}` : "Compare with the Band 9 answers"}
+              </Link>
+            ))}
             <Link href="/speaking/progress" className="btn-ghost">My speaking progress</Link>
             <Link href="/speaking" className="btn-ghost">All questions</Link>
           </div>

@@ -20,5 +20,8 @@ import { STUDY_T2_H } from "./t2-h";
 import { STUDY_T2_I } from "./t2-i";
 import { STUDY_T2_J } from "./t2-j";
 import { STUDY_T2_K } from "./t2-k";
+import { STUDY_T2_L } from "./t2-l";
+import { STUDY_T2_M } from "./t2-m";
+import { STUDY_T2_N } from "./t2-n";
 
-export const WRITING_STUDY: Record<string, Study> = { ...STUDY_T2_A, ...STUDY_T1_LINE_A, ...STUDY_T1_LINE_B, ...STUDY_T1_BAR_A, ...STUDY_T1_BAR_B, ...STUDY_T1_PIE_A, ...STUDY_T1_TABLE_A, ...STUDY_T1_MIXED_A, ...STUDY_T1_PROCESS_A, ...STUDY_T1_MAP_A, ...STUDY_T2_B, ...STUDY_T2_C, ...STUDY_T2_D, ...STUDY_T2_E, ...STUDY_T2_F, ...STUDY_T2_G, ...STUDY_T2_H, ...STUDY_T2_I, ...STUDY_T2_J, ...STUDY_T2_K };
+export const WRITING_STUDY: Record<string, Study> = { ...STUDY_T2_A, ...STUDY_T1_LINE_A, ...STUDY_T1_LINE_B, ...STUDY_T1_BAR_A, ...STUDY_T1_BAR_B, ...STUDY_T1_PIE_A, ...STUDY_T1_TABLE_A, ...STUDY_T1_MIXED_A, ...STUDY_T1_PROCESS_A, ...STUDY_T1_MAP_A, ...STUDY_T2_B, ...STUDY_T2_C, ...STUDY_T2_D, ...STUDY_T2_E, ...STUDY_T2_F, ...STUDY_T2_G, ...STUDY_T2_H, ...STUDY_T2_I, ...STUDY_T2_J, ...STUDY_T2_K, ...STUDY_T2_L, ...STUDY_T2_M, ...STUDY_T2_N };

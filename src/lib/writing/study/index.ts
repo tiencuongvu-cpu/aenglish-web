@@ -1,5 +1,10 @@
 /** "Language to remember" for the original 100 Writing prompts, keyed "<prompt id>#<sample number>". */
 import type { Study } from "../../study";
 import { STUDY_T2_A } from "./t2-a";
+import { STUDY_T1_LINE_A } from "./t1-line-a";
+import { STUDY_T1_LINE_B } from "./t1-line-b";
+import { STUDY_T1_BAR_A } from "./t1-bar-a";
+import { STUDY_T1_BAR_B } from "./t1-bar-b";
+import { STUDY_T1_PIE_A } from "./t1-pie-a";
 
-export const WRITING_STUDY: Record<string, Study> = { ...STUDY_T2_A };
+export const WRITING_STUDY: Record<string, Study> = { ...STUDY_T2_A, ...STUDY_T1_LINE_A, ...STUDY_T1_LINE_B, ...STUDY_T1_BAR_A, ...STUDY_T1_BAR_B, ...STUDY_T1_PIE_A };

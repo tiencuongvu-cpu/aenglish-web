@@ -135,9 +135,9 @@ export function levelFromScore(score: number, total: number = LEVEL_TEST.length)
   return "C2";
 }
 
-/** Contact details shown on /contact and in the footer. Change the email once the aenglish.online mailbox is set up. */
+/** Contact details shown on /contact and in the footer. One address for everything (Vu, 2026-12-11). */
 export const CONTACT = {
-  email: "hello@aenglish.online",
+  email: "anvuthai0212@gmail.com",
   hours: "Monday to Saturday, 9:00 am – 9:00 pm (Vietnam time)",
   replyTime: "We usually reply within one working day.",
 };

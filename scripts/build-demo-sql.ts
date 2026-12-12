@@ -19,7 +19,7 @@ out.push(`-- Aenglish – DEMO DATA for trying out the website (not for real cla
 -- Demo accounts (shared password: Demo@2026):
 --   Admin   : an@demo.aenglish.online
 --   Teacher : ha@demo.aenglish.online (approved); huy@demo.aenglish.online, mai@demo.aenglish.online (waiting for approval)
---   Students: usernames ${FX_PROFILES.filter((p) => p.role === "student").map((p) => p.username).join(", ")}
+--   Students: usernames ${FX_PROFILES.filter((p) => p.role === "student" && p.username).map((p) => p.username).join(", ")}
 --
 -- Remove all demo data before real classes start: run supabase/demo-data-remove.sql
 
@@ -55,7 +55,7 @@ out.push(`    ) as t(id, email, full_name, username, role, bio)
     on conflict do nothing;
   end loop;
 `);
-for (const p of FX_PROFILES.filter((p) => p.role !== "student")) {
+for (const p of FX_PROFILES) {
   out.push(`  update public.profiles set role = ${q(p.role)}, status = ${q(p.status)} where id = ${q(p.id)};`);
 }
 out.push(`

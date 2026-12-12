@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PasswordForm, PersonForm } from "@/components/admin/PersonForms";
 import ConfirmButton from "@/components/ConfirmButton";
+import StudentApproval, { loadClassOptions } from "@/components/admin/StudentApproval";
+import { createAdminClient } from "@/lib/supabase/server";
 import { requireRole } from "@/lib/auth";
 import { relTime } from "@/lib/format";
 import { deleteAccount } from "../../actions";
@@ -21,6 +23,11 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   ]);
   const classes = ((memberships ?? []) as unknown as { classes: { id: string; name: string } | null }[]).map((m) => m.classes).filter(Boolean) as { id: string; name: string }[];
   const own = id === user.id;
+  const waiting = p.role === "student" && p.status !== "active";
+  const [classOptions, email] = await Promise.all([
+    waiting ? loadClassOptions(supabase) : Promise.resolve([]),
+    createAdminClient().auth.admin.getUserById(id).then((r) => r.data?.user?.email ?? ""),
+  ]);
 
   return (
     <>
@@ -28,9 +35,21 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
         <Link href="/admin/people" className="text-sm font-bold text-mute hover:text-ink">← All people</Link>
         <h1 className="h1 mt-2">{p.full_name || "(no name)"}</h1>
         <p className="mt-1 text-mute">
-          {p.username ? `Username: ${p.username} · ` : ""}Joined {relTime(p.created_at)}
+          {p.username ? `Username: ${p.username} · ` : email ? `${email} · ` : ""}Joined {relTime(p.created_at)}
         </p>
       </div>
+
+      {waiting && (
+        <section className="card-pop space-y-3 bg-butter-100">
+          <h2 className="h2 text-2xl">{p.status === "rejected" ? "This sign-up was declined" : "Waiting for your approval"}</h2>
+          <p className="text-sm text-ink-2">
+            {p.status === "rejected"
+              ? "You can still approve this student if you change your mind."
+              : `${p.full_name || "This student"} signed up on the website and can't open the student area yet. Put them in a class, or make them a free learner (lessons, practice and games, no class).`}
+          </p>
+          <StudentApproval studentId={p.id} classes={classOptions} />
+        </section>
+      )}
 
       <div className="grid gap-8 xl:grid-cols-[1.4fr_1fr]">
         <section className="card space-y-4">
@@ -42,7 +61,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
           <section className="card space-y-3">
             <h2 className="h2 text-2xl">Activity</h2>
             <ul className="space-y-2 text-sm">
-              {p.role === "student" && <li><b>Classes:</b> {classes.length ? classes.map((c) => c.name).join(", ") : "none yet"}</li>}
+              {p.role === "student" && <li><b>Classes:</b> {classes.length ? classes.map((c) => c.name).join(", ") : p.status === "active" ? "none (free learner)" : "none yet"}</li>}
               {p.role === "student" && <li><b>Work handed in:</b> {subs ?? 0}</li>}
               {p.role !== "student" && (
                 <li>

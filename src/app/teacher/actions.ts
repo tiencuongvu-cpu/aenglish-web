@@ -81,6 +81,8 @@ async function createOrFindStudent(s: NewStudent): Promise<{ id?: string; error?
     user_metadata: { full_name: s.full_name, username, role: "student" },
   });
   if (error || !data.user) return { error: `Could not create ${username}: ${error?.message ?? "unknown error"}` };
+  // New sign-ups start as "pending"; a student made by their teacher is approved straight away.
+  await admin.from("profiles").update({ status: "active" }).eq("id", data.user.id).eq("role", "student");
   return { id: data.user.id };
 }
 

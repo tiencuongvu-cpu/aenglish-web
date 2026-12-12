@@ -4,6 +4,7 @@ import { createHash } from "node:crypto";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { DEFAULT_SETTINGS, SETTING_KEYS, type Settings } from "@/lib/content/settings";
+import { notifyStudentDecision } from "@/lib/mail";
 import { NEW_PEN } from "@/lib/pig/engine";
 import { slugify } from "@/lib/posts";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
@@ -35,6 +36,44 @@ function refreshSite() {
 export async function setTeacherStatus(teacherId: string, status: "active" | "rejected" | "pending") {
   const supabase = await adminClient();
   await supabase.from("profiles").update({ status }).eq("id", teacherId).eq("role", "teacher");
+  revalidatePath("/admin", "layout");
+}
+
+/** Email of an account (profiles has no email column). */
+async function emailOf(id: string) {
+  const { data } = await createAdminClient().auth.admin.getUserById(id);
+  return data?.user?.email ?? "";
+}
+
+/**
+ * Approve a student who signed up on /join. The form sends class_id: a class id, or "free"
+ * for a free learner (no class: lessons, practice and games only).
+ */
+export async function approveStudent(studentId: string, formData: FormData) {
+  const supabase = await adminClient();
+  const classId = str(formData, "class_id") || "free";
+  const { data: p } = await supabase.from("profiles").select("full_name, role").eq("id", studentId).maybeSingle();
+  if (!p || p.role !== "student") throw new Error("This account is not a student.");
+  let className: string | undefined;
+  if (classId !== "free") {
+    const { data: c } = await supabase.from("classes").select("id, name").eq("id", classId).maybeSingle();
+    if (!c) throw new Error("That class doesn't exist any more.");
+    const { error } = await supabase.from("class_members").upsert({ class_id: c.id, student_id: studentId });
+    if (error) throw new Error(error.message);
+    className = c.name;
+  }
+  const { error } = await supabase.from("profiles").update({ status: "active" }).eq("id", studentId).eq("role", "student");
+  if (error) throw new Error(error.message);
+  await notifyStudentDecision({ full_name: p.full_name, email: await emailOf(studentId) }, true, className);
+  revalidatePath("/admin", "layout");
+}
+
+export async function rejectStudent(studentId: string) {
+  const supabase = await adminClient();
+  const { data: p } = await supabase.from("profiles").select("full_name, role, status").eq("id", studentId).maybeSingle();
+  if (!p || p.role !== "student") throw new Error("This account is not a student.");
+  await supabase.from("profiles").update({ status: "rejected" }).eq("id", studentId).eq("role", "student");
+  if (p.status === "pending") await notifyStudentDecision({ full_name: p.full_name, email: await emailOf(studentId) }, false);
   revalidatePath("/admin", "layout");
 }
 

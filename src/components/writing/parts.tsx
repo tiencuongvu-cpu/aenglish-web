@@ -2,7 +2,7 @@ import Link from "next/link";
 import AppHeader from "@/components/AppHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
-import { getSessionProfile } from "@/lib/auth";
+import { getSessionProfile, isMember } from "@/lib/auth";
 import { CRITERIA, CRITERION_LABEL, CRITERION_SHORT, TYPE_LABEL, WTOPIC_LABEL, type Criterion, type Plan, type Sample, type TaskNo, type WritingPrompt } from "@/lib/writing/types";
 
 export const CRIT_STYLE: Record<Criterion, { soft: string; strong: string; text: string }> = {
@@ -17,7 +17,7 @@ export async function WritingShell({ children }: { children: React.ReactNode }) 
   const { profile } = await getSessionProfile();
   return (
     <>
-      {profile ? <AppHeader name={profile.full_name} role={profile.role} /> : <SiteHeader />}
+      {profile && isMember(profile) ? <AppHeader name={profile.full_name} role={profile.role} /> : <SiteHeader />}
       {children}
       <SiteFooter />
     </>

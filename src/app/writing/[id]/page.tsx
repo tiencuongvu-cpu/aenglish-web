@@ -6,7 +6,7 @@ import WritingDesk from "@/components/writing/WritingDesk";
 import { ClassTaskBanner, classTaskFor } from "@/components/ClassTask";
 import { BandPill, PlanView, PromptTags, SampleView, WritingShell } from "@/components/writing/parts";
 import { fmtDate } from "@/lib/format";
-import { getSessionProfile } from "@/lib/auth";
+import { getSessionProfile, isMember } from "@/lib/auth";
 import { getPrompt, neighbours, TASK_RUBRIC } from "@/lib/writing";
 import { TYPE_GUIDE } from "@/lib/writing/guide";
 import { TYPE_LABEL, type Attempt } from "@/lib/writing/types";
@@ -43,7 +43,10 @@ function Step({ n, title, lead, children, open = false, cta }: { n: number; titl
 export default async function WritingPromptPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ task?: string }> }) {
   const p = getPrompt((await params).id);
   if (!p) notFound();
-  const { supabase, user } = await getSessionProfile();
+  const session = await getSessionProfile();
+  const supabase = session.supabase;
+  // Students waiting for approval see the bank like visitors.
+  const user = isMember(session.profile) ? session.user : null;
   const classTask = user ? await classTaskFor(supabase, (await searchParams).task, "writing", p.id) : null;
   const { data } = user
     ? await supabase.from("writing_attempts").select("id, overall, ta, cc, lr, gra, word_count, engine, created_at").eq("user_id", user.id).eq("prompt_id", p.id).order("created_at", { ascending: false })

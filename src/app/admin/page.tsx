@@ -10,9 +10,10 @@ type Person = { id: string; full_name: string; bio: string | null; status: strin
 
 export default async function AdminHome() {
   const { supabase, profile } = await requireRole("admin");
-  const [{ data: pendingT }, { count: studentCount }, { count: teacherCount }, { count: classCount }, { count: liveCount }, { data: drafts }, { data: msgs }] = await Promise.all([
+  const [{ count: waitingStudents }, { data: pendingT }, { count: studentCount }, { count: teacherCount }, { count: classCount }, { count: liveCount }, { data: drafts }, { data: msgs }] = await Promise.all([
+    supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "student").eq("status", "pending"),
     supabase.from("profiles").select("id, full_name, bio, status, created_at").eq("role", "teacher").eq("status", "pending").order("created_at", { ascending: false }),
-    supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "student"),
+    supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "student").eq("status", "active"),
     supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "teacher").eq("status", "active"),
     supabase.from("classes").select("id", { count: "exact", head: true }),
     supabase.from("posts").select("id", { count: "exact", head: true }).eq("published", true),
@@ -47,6 +48,15 @@ export default async function AdminHome() {
         <h1 className="h1 mt-2">Hello, {first || "admin"}!</h1>
         <p className="mt-2 text-mute">Here is what needs you today. Use the menu to change anything on the website.</p>
       </div>
+
+      {(waitingStudents ?? 0) > 0 && (
+        <Link href="/admin/people#waiting-students" className="card-pop flex flex-wrap items-center justify-between gap-3 bg-butter-300 transition hover:-translate-y-0.5">
+          <span className="font-display text-2xl font-bold">
+            {waitingStudents} new {waitingStudents === 1 ? "student is" : "students are"} waiting for your approval
+          </span>
+          <span className="btn btn-white">Review now →</span>
+        </Link>
+      )}
 
       <div className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6">
         {stats.map(([label, n, bg, href]) => (

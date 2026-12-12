@@ -4,7 +4,7 @@ import RemarkButton from "@/components/writing/RemarkButton";
 import { honourAttempt } from "@/app/teacher/ielts-actions";
 import TaskVisual from "@/components/writing/TaskVisual";
 import { BandPill, CRIT_STYLE, PromptTags, WritingShell } from "@/components/writing/parts";
-import { getSessionProfile } from "@/lib/auth";
+import { getSessionProfile, isMember } from "@/lib/auth";
 import { fmtDate } from "@/lib/format";
 import { getPrompt } from "@/lib/writing";
 import { writingAiEnabled } from "@/lib/writing/marker";
@@ -14,7 +14,11 @@ export const metadata = { title: "Your IELTS Writing feedback", robots: { index:
 
 export default async function AttemptPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const { supabase, user, profile } = await getSessionProfile();
+  const session = await getSessionProfile();
+  const supabase = session.supabase;
+  // Students waiting for approval see the bank like visitors.
+  const user = isMember(session.profile) ? session.user : null;
+  const profile = user ? session.profile : null;
   if (!user) redirect("/login");
   const { data } = await supabase.from("writing_attempts").select("*").eq("id", id).maybeSingle();
   const a = data as Attempt | null;

@@ -3,7 +3,7 @@ import { ClassTaskBanner, classTaskFor } from "@/components/ClassTask";
 import { SpeakingTabs } from "@/components/speaking/parts";
 import SpeakingRoom, { type RoomStep } from "@/components/speaking/SpeakingRoom";
 import { WritingShell } from "@/components/writing/parts";
-import { getSessionProfile } from "@/lib/auth";
+import { getSessionProfile, isMember } from "@/lib/auth";
 import { mockSet, PART1, PART2, PART_RUBRIC } from "@/lib/speaking";
 
 export const dynamic = "force-dynamic";
@@ -12,7 +12,10 @@ export const metadata = { title: "IELTS Speaking mock test", description: "A ful
 export default async function MockPage({ searchParams }: { searchParams: Promise<{ set?: string; task?: string; p1?: string; p2?: string }> }) {
   const sp = await searchParams;
   const m = mockSet(sp.set ?? (sp.p1 && sp.p2 ? `mock-${sp.p1}--${sp.p2}` : null));
-  const { supabase, user } = await getSessionProfile();
+  const session = await getSessionProfile();
+  const supabase = session.supabase;
+  // Students waiting for approval are treated like visitors.
+  const user = isMember(session.profile) ? session.user : null;
   const classTask = user ? await classTaskFor(supabase, sp.task, "speaking", m.id) : null;
   const steps: RoomStep[] = [
     ...m.p1.questions.map((x) => ({ part: 1 as const, q: x.q })),

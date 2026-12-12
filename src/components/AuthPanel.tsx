@@ -77,7 +77,7 @@ export default function AuthPanel({ role, notice }: { role: "student" | "teacher
           </button>
           <p className="text-xs leading-5 text-mute">
             {role === "student"
-              ? "After you sign up, enter the class code from your teacher to join your class. Students under 18 need permission from a parent."
+              ? "Your teacher reviews every new student. Once you're approved, you'll be placed in a class or given free-learner access. Students under 18 need permission from a parent."
               : "Teacher accounts are reviewed by the Aenglish admin before you can create classes."}
           </p>
         </form>

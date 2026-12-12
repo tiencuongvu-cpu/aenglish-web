@@ -2,7 +2,7 @@ import Link from "next/link";
 import BandTrend from "@/components/BandTrend";
 import { SCRIT_STYLE, SpeakBand, SpeakingTabs } from "@/components/speaking/parts";
 import { WritingShell } from "@/components/writing/parts";
-import { getSessionProfile } from "@/lib/auth";
+import { getSessionProfile, isMember } from "@/lib/auth";
 import { fmtDate } from "@/lib/format";
 import { setTitle } from "@/lib/speaking";
 import { BAND9_HABITS } from "@/lib/speaking/rubric";
@@ -13,7 +13,10 @@ type Row = Pick<SpeakAttempt, "id" | "mode" | "set_id" | "overall" | "fc" | "lr"
 const avg = (xs: number[]) => (xs.length ? Math.round((xs.reduce((a, b) => a + b, 0) / xs.length) * 10) / 10 : null);
 
 export default async function SpeakingProgress() {
-  const { supabase, user } = await getSessionProfile();
+  const session = await getSessionProfile();
+  const supabase = session.supabase;
+  // Students waiting for approval are treated like visitors.
+  const user = isMember(session.profile) ? session.user : null;
   if (!user) {
     return (
       <WritingShell>

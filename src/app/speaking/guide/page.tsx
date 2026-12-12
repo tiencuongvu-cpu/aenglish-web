@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { SCRIT_STYLE, SpeakingTabs } from "@/components/speaking/parts";
 import { WritingShell } from "@/components/writing/parts";
-import { getSessionProfile } from "@/lib/auth";
+import { getSessionProfile, isMember } from "@/lib/auth";
 import { PART_RUBRIC } from "@/lib/speaking";
 import { ANSWER_METHODS, BAND9_HABITS, MEASURE_NOTES, SPEAK_DESCRIPTORS, SPEAK_FOCUS, SPEAK_RULES, VN_TIPS } from "@/lib/speaking/rubric";
 import { SPEAK_CRITERIA, SPEAK_LABEL, SPEAK_SHORT } from "@/lib/speaking/types";
@@ -12,7 +12,8 @@ export const metadata = {
 };
 
 export default async function SpeakingGuide() {
-  const { user } = await getSessionProfile();
+  const session = await getSessionProfile();
+  const user = isMember(session.profile) ? session.user : null;
   return (
     <WritingShell>
       <main className="bg-paper-2/60">

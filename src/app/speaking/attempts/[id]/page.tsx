@@ -5,7 +5,7 @@ import { SCRIT_STYLE, SpeakBand } from "@/components/speaking/parts";
 import RemarkButton from "@/components/writing/RemarkButton";
 import { WritingShell } from "@/components/writing/parts";
 import { honourAttempt } from "@/app/teacher/ielts-actions";
-import { getSessionProfile } from "@/lib/auth";
+import { getSessionProfile, isMember } from "@/lib/auth";
 import { fmtDate } from "@/lib/format";
 import { getSet, setTitle } from "@/lib/speaking";
 import { measure, measureAll, speakingAiEnabled } from "@/lib/speaking/marker";
@@ -16,7 +16,11 @@ const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "
 
 export default async function SpeakingAttemptPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const { supabase, user, profile } = await getSessionProfile();
+  const session = await getSessionProfile();
+  const supabase = session.supabase;
+  // Students waiting for approval are treated like visitors.
+  const user = isMember(session.profile) ? session.user : null;
+  const profile = user ? session.profile : null;
   if (!user) redirect("/login");
   const { data } = await supabase.from("speaking_attempts").select("*").eq("id", id).maybeSingle();
   const a = data as SpeakAttempt | null;

@@ -5,7 +5,7 @@ import ListenText, { SpeakingTextSwitch } from "@/components/speaking/ListenText
 import { LongTurnView, SetTags, SpeakBand } from "@/components/speaking/parts";
 import SpeakingRoom, { type RoomStep } from "@/components/speaking/SpeakingRoom";
 import { WritingShell } from "@/components/writing/parts";
-import { getSessionProfile } from "@/lib/auth";
+import { getSessionProfile, isMember } from "@/lib/auth";
 import { fmtDate } from "@/lib/format";
 import { getSet, neighbours, PART_RUBRIC } from "@/lib/speaking";
 import { ANSWER_METHODS } from "@/lib/speaking/rubric";
@@ -58,7 +58,10 @@ function QuestionBlock({ x, n }: { x: SpeakQuestion; n: number }) {
 export default async function SpeakingSetPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ task?: string }> }) {
   const s = getSet((await params).id);
   if (!s) notFound();
-  const { supabase, user } = await getSessionProfile();
+  const session = await getSessionProfile();
+  const supabase = session.supabase;
+  // Students waiting for approval are treated like visitors.
+  const user = isMember(session.profile) ? session.user : null;
   const classTask = user ? await classTaskFor(supabase, (await searchParams).task, "speaking", s.id) : null;
   const { data } = user
     ? await supabase.from("speaking_attempts").select("id, overall, fc, lr, gra, pr, engine, created_at").eq("user_id", user.id).eq("set_id", s.id).order("created_at", { ascending: false })

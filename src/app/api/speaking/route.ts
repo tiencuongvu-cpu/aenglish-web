@@ -47,6 +47,8 @@ export async function POST(req: Request) {
     data: { user },
   } = await supabase.auth.getUser();
   if (!user) return bad("Please sign in to get your speaking marked.", 401);
+  const { data: me } = await supabase.from("profiles").select("status").eq("id", user.id).maybeSingle();
+  if (me?.status !== "active") return bad("Your account is waiting for your teacher's approval. You can get speaking marked once it is approved.", 403);
   const admin = createAdminClient();
 
   if (body.action === "remark") {

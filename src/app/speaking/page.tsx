@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { SetTags, SpeakBand, SpeakingTabs } from "@/components/speaking/parts";
 import { WritingShell } from "@/components/writing/parts";
-import { getSessionProfile } from "@/lib/auth";
+import { getSessionProfile, isMember } from "@/lib/auth";
 import { ALL_SETS, filterSets, mockSet, PART1, PART2 } from "@/lib/speaking";
 import { SPEAK_TOPICS, STOPIC_LABEL, type SpeakTopic } from "@/lib/speaking/types";
 
@@ -25,7 +25,10 @@ export default async function SpeakingHub({ searchParams }: { searchParams: Prom
   const list = filterSets({ part, topic, q });
   const clean: SP = { part: part ? String(part) : undefined, topic: topic ?? undefined, q: q || undefined };
 
-  const { supabase, user } = await getSessionProfile();
+  const session = await getSessionProfile();
+  const supabase = session.supabase;
+  // Students waiting for approval are treated like visitors.
+  const user = isMember(session.profile) ? session.user : null;
   const best = new Map<string, number>();
   if (user) {
     const { data } = await supabase.from("speaking_attempts").select("set_id, overall").eq("user_id", user.id);

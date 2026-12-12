@@ -18,7 +18,8 @@ create table if not exists public.profiles (
   created_at timestamptz not null default now()
 );
 
--- A new account is a student, or a PENDING teacher. Nobody can sign up as admin.
+-- A new account is a PENDING student or a PENDING teacher. Nobody can sign up as admin.
+-- Students created by a teacher (username accounts) are set to 'active' by the website.
 create or replace function public.handle_new_user()
 returns trigger
 language plpgsql
@@ -33,7 +34,7 @@ begin
     coalesce(new.raw_user_meta_data ->> 'full_name', ''),
     nullif(new.raw_user_meta_data ->> 'username', ''),
     case when wants_teacher then 'teacher' else 'student' end,
-    case when wants_teacher then 'pending' else 'active' end,
+    'pending',  -- teachers wait for the admin; self-registered students wait for approval (migration 007)
     coalesce(new.raw_user_meta_data ->> 'bio', '')
   );
   return new;
@@ -120,6 +121,7 @@ declare
 begin
   if auth.uid() is null then raise exception 'not signed in'; end if;
   if public.my_role() <> 'student' then raise exception 'only students can join classes'; end if;
+  if public.my_status() <> 'active' then raise exception 'your account is waiting for approval'; end if;
   select id into cid from public.classes where join_code = upper(trim(code));
   if cid is null then raise exception 'class code not found'; end if;
   insert into public.class_members (class_id, student_id) values (cid, auth.uid())

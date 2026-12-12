@@ -443,13 +443,17 @@ export function createDemoClient(uid: string | null) {
             username: (meta.username as string) ?? null,
             full_name: (meta.full_name as string) ?? "",
             role: meta.role === "teacher" ? "teacher" : "student",
-            status: meta.role === "teacher" ? "pending" : "active",
+            status: "pending", // like the real trigger: everyone who signs up waits for approval
             bio: "",
             created_at: new Date().toISOString(),
           });
           return { data: { user: { id } }, error: null };
         },
         updateUserById: async () => ({ data: null, error: null }),
+        getUserById: async (id: string) => {
+          const p = data.profiles.find((x) => x.id === id);
+          return { data: { user: p ? { id, email: (p.email as string) ?? `${p.username}@students.aenglish.online` } : null }, error: null };
+        },
         deleteUser: async (id: string) => {
           data.profiles = data.profiles.filter((p) => p.id !== id);
           data.class_members = data.class_members.filter((m) => m.student_id !== id);

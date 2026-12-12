@@ -11,11 +11,14 @@ import { highlight } from "@/lib/study-highlight";
 /** Page-number lookup: filled in on the second rendering pass. */
 export type Pages = Record<string, number>;
 
+/** CSS named page for a chapter or unit (each has its own running head). */
+export const pageName = (anchor: string) => `pg-${anchor.replace(/[^a-z0-9]/gi, "")}`;
+
 export function PageNo({ pages, id }: { pages: Pages; id: string }) {
   return <span className="bk-pageno">{pages[id] ?? "000"}</span>;
 }
 
-export function Chips({ items, tone = "plain" }: { items: string[]; tone?: "plain" | "brand" | "mint" }) {
+export function Chips({ items, tone = "plain" }: { items: string[]; tone?: "plain" | "brand" | "mint" | "colloc" }) {
   return (
     <ul className={`bk-chips bk-chips-${tone}`}>
       {items.map((x, i) => (
@@ -44,17 +47,37 @@ export function Box({ tone, title, children, className = "" }: { tone: "brand" |
   );
 }
 
+/**
+ * One colour per kind of box, used the same way in the whole book (the key is in "How to use this book"):
+ * think = how to approach it, plan = the plan, try = your turn, exam = examiner's view,
+ * grammar, vocab, colloc, idiom, learn = the parts of "Language to remember", trap = mistakes to avoid.
+ */
+export type Tone = "think" | "plan" | "try" | "exam" | "grammar" | "vocab" | "colloc" | "idiom" | "learn" | "trap" | "info";
+export const TONE_ICON: Record<Tone, string> = { think: "?", plan: "✎", try: "▶", exam: "✓", grammar: "G", vocab: "Aa", colloc: "+", idiom: "☺", learn: "★", trap: "!", info: "i" };
+
+export function Panel({ tone, title, children, className = "", sub }: { tone: Tone; title: ReactNode; children: ReactNode; className?: string; sub?: ReactNode }) {
+  return (
+    <div className={`bk-panel bk-t-${tone} ${className}`}>
+      <p className="bk-panel-h">
+        <span className="bk-panel-icon" aria-hidden="true">{TONE_ICON[tone]}</span>
+        <span>{title}</span>
+        {sub && <span className="bk-panel-sub">{sub}</span>}
+      </p>
+      <div className="bk-panel-body">{children}</div>
+    </div>
+  );
+}
+
 export const CRIT_TONE: Record<string, string> = { ta: "brand", cc: "mint", lr: "star", gra: "rose", fc: "brand", pr: "lilac" };
 
 /** The examiner's four criterion notes. */
 export function Commentary({ notes, labels, title = "Examiner's commentary" }: { notes: Record<string, string>; labels: Record<string, string>; title?: string }) {
   return (
-    <div className="bk-avoid">
-      <SecTitle icon="✓">{title}</SecTitle>
+    <Panel tone="exam" title={title} sub="Why each criterion is Band 9" className="bk-avoid">
       <div className="bk-crit-grid">
         {Object.entries(labels).map(([k, label]) =>
           notes[k] ? (
-            <div key={k} className={`bk-crit bk-crit-${CRIT_TONE[k]}`}>
+            <div key={k} className={`bk-crit bk-crit-white bk-crit-${CRIT_TONE[k]}`}>
               <p className="bk-crit-head">
                 <span>{label}</span>
                 <span className="bk-crit-band">9</span>
@@ -64,21 +87,22 @@ export function Commentary({ notes, labels, title = "Examiner's commentary" }: {
           ) : null,
         )}
       </div>
-    </div>
+    </Panel>
   );
 }
 
-/** "Language to remember": grammar, vocabulary, collocations, idioms and sentences to learn. */
+/** "Language to remember": grammar, vocabulary, collocations, idioms and sentences, each in its own colour. */
 export function StudyPanel({ study, title = "Language to remember" }: { study?: Study; title?: string }) {
   if (!study) return null;
+  const idioms = study.idioms ?? [];
+  const sentences = study.sentences ?? [];
   return (
     <div className="bk-study">
       <p className="bk-study-title">
         <span aria-hidden="true">★</span> {title}
       </p>
       {study.grammar.length > 0 && (
-        <div className="bk-study-block">
-          <p className="bk-study-h">Grammar in use</p>
+        <Panel tone="grammar" title="Grammar in use">
           <table className="bk-gtable">
             <tbody>
               {study.grammar.map(([form, ex, use], i) => (
@@ -86,18 +110,17 @@ export function StudyPanel({ study, title = "Language to remember" }: { study?: 
                   <th>{form}</th>
                   <td>
                     <em>“{ex}”</em>
-                    <span className="bk-gtable-use">{use}</span>
+                    <span className="bk-gtable-use">→ {use}</span>
                   </td>
                 </tr>
               ))}
             </tbody>
           </table>
-        </div>
+        </Panel>
       )}
       <div className="bk-study-cols">
         {study.vocab.length > 0 && (
-          <div className="bk-study-block">
-            <p className="bk-study-h">Precise vocabulary</p>
+          <Panel tone="vocab" title="Precise vocabulary">
             <dl className="bk-vocab">
               {study.vocab.map(([t, m], i) => (
                 <div key={i}>
@@ -106,39 +129,36 @@ export function StudyPanel({ study, title = "Language to remember" }: { study?: 
                 </div>
               ))}
             </dl>
-          </div>
+          </Panel>
         )}
-        <div>
+        <div className="bk-study-stack">
           {study.phrases.length > 0 && (
-            <div className="bk-study-block">
-              <p className="bk-study-h">Collocations and phrases</p>
-              <Chips items={study.phrases} tone="mint" />
-            </div>
+            <Panel tone="colloc" title="Collocations and phrases">
+              <Chips items={study.phrases} tone="colloc" />
+            </Panel>
           )}
-          {(study.idioms?.length ?? 0) > 0 && (
-            <div className="bk-study-block">
-              <p className="bk-study-h">Idiomatic language</p>
+          {idioms.length > 0 && (
+            <Panel tone="idiom" title="Idiomatic language">
               <dl className="bk-vocab">
-                {study.idioms!.map(([t, m], i) => (
+                {idioms.map(([t, m], i) => (
                   <div key={i}>
                     <dt>{t}</dt>
                     <dd>{m}</dd>
                   </div>
                 ))}
               </dl>
-            </div>
+            </Panel>
           )}
         </div>
       </div>
-      {(study.sentences?.length ?? 0) > 0 && (
-        <div className="bk-study-block">
-          <p className="bk-study-h">Sentences to learn by heart</p>
+      {sentences.length > 0 && (
+        <Panel tone="learn" title="Sentences to learn by heart">
           <ul className="bk-learn">
-            {study.sentences!.map((s, i) => (
-              <li key={i}>{s}</li>
+            {sentences.map((x, i) => (
+              <li key={i}>{x}</li>
             ))}
           </ul>
-        </div>
+        </Panel>
       )}
     </div>
   );

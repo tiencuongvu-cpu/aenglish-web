@@ -9,5 +9,10 @@ import { STUDY_T1_PIE_A } from "./t1-pie-a";
 import { STUDY_T1_TABLE_A } from "./t1-table-a";
 import { STUDY_T1_MIXED_A } from "./t1-mixed-a";
 import { STUDY_T1_PROCESS_A } from "./t1-process-a";
+import { STUDY_T1_MAP_A } from "./t1-map-a";
+import { STUDY_T2_B } from "./t2-b";
+import { STUDY_T2_C } from "./t2-c";
+import { STUDY_T2_D } from "./t2-d";
+import { STUDY_T2_E } from "./t2-e";
 
-export const WRITING_STUDY: Record<string, Study> = { ...STUDY_T2_A, ...STUDY_T1_LINE_A, ...STUDY_T1_LINE_B, ...STUDY_T1_BAR_A, ...STUDY_T1_BAR_B, ...STUDY_T1_PIE_A, ...STUDY_T1_TABLE_A, ...STUDY_T1_MIXED_A, ...STUDY_T1_PROCESS_A };
+export const WRITING_STUDY: Record<string, Study> = { ...STUDY_T2_A, ...STUDY_T1_LINE_A, ...STUDY_T1_LINE_B, ...STUDY_T1_BAR_A, ...STUDY_T1_BAR_B, ...STUDY_T1_PIE_A, ...STUDY_T1_TABLE_A, ...STUDY_T1_MIXED_A, ...STUDY_T1_PROCESS_A, ...STUDY_T1_MAP_A, ...STUDY_T2_B, ...STUDY_T2_C, ...STUDY_T2_D, ...STUDY_T2_E };

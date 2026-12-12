@@ -6,5 +6,8 @@ import { STUDY_T1_LINE_B } from "./t1-line-b";
 import { STUDY_T1_BAR_A } from "./t1-bar-a";
 import { STUDY_T1_BAR_B } from "./t1-bar-b";
 import { STUDY_T1_PIE_A } from "./t1-pie-a";
+import { STUDY_T1_TABLE_A } from "./t1-table-a";
+import { STUDY_T1_MIXED_A } from "./t1-mixed-a";
+import { STUDY_T1_PROCESS_A } from "./t1-process-a";
 
-export const WRITING_STUDY: Record<string, Study> = { ...STUDY_T2_A, ...STUDY_T1_LINE_A, ...STUDY_T1_LINE_B, ...STUDY_T1_BAR_A, ...STUDY_T1_BAR_B, ...STUDY_T1_PIE_A };
+export const WRITING_STUDY: Record<string, Study> = { ...STUDY_T2_A, ...STUDY_T1_LINE_A, ...STUDY_T1_LINE_B, ...STUDY_T1_BAR_A, ...STUDY_T1_BAR_B, ...STUDY_T1_PIE_A, ...STUDY_T1_TABLE_A, ...STUDY_T1_MIXED_A, ...STUDY_T1_PROCESS_A };

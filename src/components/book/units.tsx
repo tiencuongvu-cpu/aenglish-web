@@ -4,7 +4,7 @@ import { CRITERION_LABEL, TYPE_LABEL, WTOPIC_LABEL } from "@/lib/writing/types";
 import { SPEAK_LABEL, STOPIC_LABEL, type SpeakQuestion } from "@/lib/speaking/types";
 import type { P1Unit, P2Unit, WUnit } from "@/lib/book/build";
 import type { Study } from "@/lib/study";
-import { Box, Chips, Commentary, ModelText, SecTitle, SpokenText, StudyPanel, Visuals, words } from "./parts";
+import { Chips, Commentary, pageName, Panel, ModelText, SecTitle, SpokenText, StudyPanel, Visuals, words } from "./parts";
 
 function UnitHead({ code, anchor, kicker, title, topic }: { code: string; anchor: string; kicker: string; title: string; topic: string }) {
   return (
@@ -28,7 +28,7 @@ export function WritingUnit({ u }: { u: WUnit }) {
   const p = u.p;
   const r = TASK_RUBRIC[p.task];
   return (
-    <section className="bk-unit">
+    <section className="bk-unit" style={{ page: pageName(u.anchor) }}>
       <UnitHead code={u.code} anchor={u.anchor} kicker={`Writing Task ${p.task} · ${TYPE_LABEL[p.type]}`} title={p.title} topic={WTOPIC_LABEL[p.topic]} />
 
       <div className="bk-exam">
@@ -43,28 +43,27 @@ export function WritingUnit({ u }: { u: WUnit }) {
         ))}
         {p.task === 1 && <Visuals visuals={p.visuals} />}
       </div>
-      <Box tone="grey" className="bk-yourturn" title="Try it first">
+      <Panel tone="try" className="bk-yourturn" title="Try it first">
         <p>
           {p.task === 1
             ? "Before you read on, spend 2 minutes finding the main features and write your overview in one sentence. Then write the whole report in 20 minutes and compare it with the plan and the models."
             : "Before you read on, spend 5 minutes deciding your position and planning two body paragraphs. Then write the essay in 35 minutes and compare it with the plan and the models."}
         </p>
-      </Box>
+      </Panel>
 
-      <div className="bk-avoid">
-        <SecTitle icon="?">Before you write</SecTitle>
+      <Panel tone="think" title="Before you write" sub="How a strong candidate reads this question" className="bk-avoid">
         <ul className="bk-think">
           {p.plan.thinking.map((t, i) => (
             <li key={i}>{t}</li>
           ))}
         </ul>
-      </div>
+      </Panel>
 
-      <div className="bk-avoid">
-        <SecTitle icon="✎">The plan</SecTitle>
-        <Box tone="star" title={p.task === 1 ? "Overview in one sentence" : "Position in one sentence"}>
+      <Panel tone="plan" title="The plan" className="bk-avoid">
+        <div className="bk-thesis-box">
+          <p className="bk-thesis-label">{p.task === 1 ? "Overview in one sentence" : "Position in one sentence"}</p>
           <p className="bk-thesis">{p.plan.thesis}</p>
-        </Box>
+        </div>
         <table className="bk-plan">
           <tbody>
             {p.plan.paragraphs.map((x, i) => (
@@ -84,7 +83,7 @@ export function WritingUnit({ u }: { u: WUnit }) {
         </table>
         <p className="bk-mini-h">Useful language for this question</p>
         <Chips items={p.plan.language} tone="brand" />
-      </div>
+      </Panel>
 
       {p.samples.map((s, i) => (
         <div key={i} className="bk-sample">
@@ -113,16 +112,19 @@ function SpeakQ({ n, q, part }: { n: number; q: SpeakQuestion; part: 1 | 3 }) {
           <span className="bk-sq-n">{part === 1 ? `Q${n}` : `${n}`}</span>
           {q.q}
         </p>
-        <p className="bk-sq-tip">
-          <strong>How to answer: </strong>
-          {q.tip}
-        </p>
-        {q.ideas && q.ideas.length > 0 && (
-          <div className="bk-sq-ideas">
-            <span className="bk-mini-h">Ideas</span>
-            <Chips items={q.ideas} />
-          </div>
-        )}
+        <div className="bk-sq-think">
+          <p className="bk-sq-tip">
+            <span className="bk-inline-icon" aria-hidden="true">?</span>
+            <strong>How to answer: </strong>
+            {q.tip}
+          </p>
+          {q.ideas && q.ideas.length > 0 && (
+            <div className="bk-sq-ideas">
+              <span className="bk-mini-h">Ideas</span>
+              <Chips items={q.ideas} />
+            </div>
+          )}
+        </div>
       </div>
       <div className="bk-sq-answers">
         <div className="bk-answer">
@@ -138,6 +140,7 @@ function SpeakQ({ n, q, part }: { n: number; q: SpeakQuestion; part: 1 | 3 }) {
       </div>
       {q.why && (
         <p className="bk-sq-why">
+          <span className="bk-inline-icon" aria-hidden="true">✓</span>
           <strong>Why both are Band 9: </strong>
           {q.why}
         </p>
@@ -149,14 +152,14 @@ function SpeakQ({ n, q, part }: { n: number; q: SpeakQuestion; part: 1 | 3 }) {
 export function Part1Unit({ u }: { u: P1Unit }) {
   const t = u.t;
   return (
-    <section className="bk-unit">
+    <section className="bk-unit" style={{ page: pageName(u.anchor) }}>
       <UnitHead code={u.code} anchor={u.anchor} kicker="Speaking Part 1 · Interview" title={t.title} topic={STOPIC_LABEL[t.topic]} />
-      <Box tone="brand" title="Topic language to use">
-        <Chips items={t.language} />
-      </Box>
-      <Box tone="grey" className="bk-yourturn" title="Try it first">
+      <Panel tone="colloc" title="Topic language to use">
+        <Chips items={t.language} tone="colloc" />
+      </Panel>
+      <Panel tone="try" className="bk-yourturn" title="Try it first">
         <p>Cover the answers. Record yourself answering each question in 2–4 sentences (15–30 seconds), then compare: did you answer in the first few words and add a reason and a detail?</p>
-      </Box>
+      </Panel>
       {t.questions.map((q, i) => (
         <SpeakQ key={i} n={i + 1} q={q} part={1} />
       ))}
@@ -168,7 +171,7 @@ export function Part1Unit({ u }: { u: P1Unit }) {
 export function Part2Unit({ u }: { u: P2Unit }) {
   const c = u.c;
   return (
-    <section className="bk-unit">
+    <section className="bk-unit" style={{ page: pageName(u.anchor) }}>
       <UnitHead code={u.code} anchor={u.anchor} kicker="Speaking Parts 2 and 3" title={c.title} topic={STOPIC_LABEL[c.topic]} />
       <div className="bk-cue">
         <p className="bk-cue-head">PART 2 · Candidate task card</p>
@@ -182,12 +185,11 @@ export function Part2Unit({ u }: { u: P2Unit }) {
         <p className="bk-cue-main bk-cue-explain">{c.explain}</p>
         <p className="bk-cue-foot">You will have to talk about the topic for one to two minutes. You have one minute to think about what you are going to say. You can make some notes to help you if you wish.</p>
       </div>
-      <Box tone="grey" className="bk-yourturn" title="Try it first">
+      <Panel tone="try" className="bk-yourturn" title="Try it first">
         <p>Set a timer for one minute and write your own notes. Speak for two minutes and record yourself before you read the models. Answer the Part 3 questions the same way, using position, explanation, example and nuance.</p>
-      </Box>
+      </Panel>
 
-      <div className="bk-avoid">
-        <SecTitle icon="?">Choosing your story and using the minute</SecTitle>
+      <Panel tone="think" title="Choosing your story and using the minute" className="bk-avoid">
         <ul className="bk-think">
           {c.thinking.map((t, i) => (
             <li key={i}>{t}</li>
@@ -195,7 +197,7 @@ export function Part2Unit({ u }: { u: P2Unit }) {
         </ul>
         <p className="bk-mini-h">Topic language</p>
         <Chips items={c.language} tone="brand" />
-      </div>
+      </Panel>
 
       {c.samples.map((s, i) => (
         <div key={i} className="bk-sample">

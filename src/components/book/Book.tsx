@@ -1,5 +1,6 @@
 /** The whole printable book. Rendered by /book-print/[vol] and printed to PDF by scripts/build-ielts-book.mjs. */
 import { Fragment } from "react";
+import { LogoMark } from "@/components/Logo";
 import { speakingProof, writingProof } from "@/lib/band-proof";
 import { allUnits, bookCounts, unitTitle, VOLUME_TITLE, type BookVolume, type Chapter, type Part, type Unit, type WUnit } from "@/lib/book/build";
 import * as C from "@/lib/book/content";
@@ -8,20 +9,27 @@ import { SPEAK_CRITERIA, SPEAK_LABEL, STOPIC_LABEL, SPEAK_TOPICS } from "@/lib/s
 import { TYPE_GUIDE } from "@/lib/writing/guide";
 import { CALIBRATION, CRITERION_FOCUS, DESCRIPTORS, EXAMINER_RULES, PARAGRAPH_METHOD, THINKING_STEPS } from "@/lib/writing/rubric";
 import { CRITERIA, CRITERION_LABEL, TYPE_LABEL, WRITING_TOPICS } from "@/lib/writing/types";
-import { Box, Chips, PageNo, ProofTable, SecTitle, type Pages } from "./parts";
+import { Box, Chips, PageNo, pageName, Panel, ProofTable, SecTitle, TONE_ICON, type Tone, type Pages } from "./parts";
 import { Part1Unit, Part2Unit, WritingUnit } from "./units";
 
 type Ctx = { pages: Pages; vol: BookVolume; parts: Part[] };
 
-/** Named pages give each chapter its own running head (see the generated @page rules). */
-export const pageName = (anchor: string) => `pg-${anchor.replace(/[^a-z0-9]/gi, "")}`;
-
-export function runningHeads(parts: Part[], vol: BookVolume): { name: string; left: string }[] {
+/**
+ * Running heads. Every chapter and every unit is a CSS named page, so each page shows where you are:
+ * the chapter on the left, the unit (or the part) on the right.
+ */
+export function runningHeads(parts: Part[], vol: BookVolume): { name: string; left: string; right: string }[] {
+  const book = `Academic IELTS ${VOLUME_TITLE[vol]}`;
   const out = [
-    { name: pageName("intro"), left: "Introduction" },
-    { name: pageName("appx"), left: "Appendices" },
+    { name: pageName("intro"), left: "Introduction", right: book },
+    { name: pageName("appx"), left: "Appendices", right: "Reference" },
   ];
-  for (const p of parts) for (const c of p.chapters) out.push({ name: pageName(c.anchor), left: `${vol === "complete" ? `${p.title} · ` : ""}Chapter ${c.no} · ${c.title}` });
+  for (const p of parts)
+    for (const c of p.chapters) {
+      const left = `Chapter ${c.no} · ${c.title}`;
+      out.push({ name: pageName(c.anchor), left, right: `Part ${p.letter} · ${p.title}` });
+      if ("groups" in c) for (const g of c.groups) for (const u of g.units) out.push({ name: pageName(u.anchor), left, right: `${u.code} · ${unitTitle(u)}` });
+    }
   return out;
 }
 
@@ -30,8 +38,8 @@ function Cover({ vol }: { vol: BookVolume }) {
   return (
     <section className="bk-cover">
       <div className="bk-cover-top">
-        <span className="bk-cover-logo">A<span>*</span></span>
-        <span>Aenglish</span>
+        <LogoMark size={46} light />
+        <span>English</span>
       </div>
       <div className="bk-cover-main">
         <p className="bk-cover-kicker">IELTS Academic · Bands 6 to 9</p>
@@ -65,6 +73,19 @@ function Cover({ vol }: { vol: BookVolume }) {
     </section>
   );
 }
+
+const COLOUR_KEY: [Tone, string, string][] = [
+  ["try", "Try it first", "Your turn: do the task before you read on."],
+  ["think", "Before you write / How to answer", "How a strong candidate thinks about the question."],
+  ["plan", "The plan", "Overview or position, and the job of every paragraph."],
+  ["exam", "Examiner's commentary", "Why the answer is Band 9 on each criterion."],
+  ["grammar", "Grammar in use", "Structures from the model, quoted, with why they work."],
+  ["vocab", "Precise vocabulary", "Less common words with simple meanings."],
+  ["colloc", "Collocations and phrases", "Word partnerships to reuse in your own answers."],
+  ["idiom", "Idiomatic language", "Natural idioms, with their meaning."],
+  ["learn", "Sentences to learn", "Whole sentences worth memorising."],
+  ["trap", "The trap", "The mistake that holds most candidates back."],
+];
 
 function TitlePage({ vol }: { vol: BookVolume }) {
   return (
@@ -188,6 +209,19 @@ function Intro({ vol }: { vol: BookVolume }) {
         <p className="bk-note">
           In every model, the <mark className="study-mark">highlighted words</mark> are explained in the &lsquo;Language to remember&rsquo; panel that follows it.
         </p>
+        <SecTitle>The colour key</SecTitle>
+        <p>Every kind of box has its own colour, everywhere in the book, so you can find what you need at a glance.</p>
+        <div className="bk-key-grid">
+          {COLOUR_KEY.map(([tone, name, text]) => (
+            <div key={tone} className={`bk-keychip bk-t-${tone}`}>
+              <span className="bk-panel-icon" aria-hidden="true">{TONE_ICON[tone]}</span>
+              <span>
+                <strong>{name}</strong>
+                {text}
+              </span>
+            </div>
+          ))}
+        </div>
         <SecTitle>Six habits of learners who improve fast</SecTitle>
         <ol className="bk-steps">
           {C.ACTIVE_STUDY.map(([h, t]) => (
@@ -402,7 +436,7 @@ function T1Guide({ c }: { c: Chapter }) {
         </div>
       </div>
       <div className="bk-avoid">
-        <SecTitle>Common mistakes and how to fix them</SecTitle>
+        <SecTitle icon="!">Common mistakes and how to fix them</SecTitle>
         <Mistakes rows={C.T1_MISTAKES} />
       </div>
       <TypeSummary task={1} />
@@ -475,7 +509,7 @@ function T2Guide({ c }: { c: Chapter }) {
         </div>
       </div>
       <div className="bk-avoid">
-        <SecTitle>Common mistakes and how to fix them</SecTitle>
+        <SecTitle icon="!">Common mistakes and how to fix them</SecTitle>
         <Mistakes rows={C.T2_MISTAKES} />
       </div>
       <TypeSummary task={2} />
@@ -578,9 +612,9 @@ function WritingTypeChapter({ c, pages }: { c: Extract<Chapter, { kind: "w-type"
       <section className="bk-chapter">
         <ChapterHead c={c} kicker={`Writing Task ${c.task} · ${TYPE_LABEL[c.type]}`} />
         <div className="bk-opener">
-          <Box tone="brand" title="What this question asks">
+          <Panel tone="info" title="What this question asks">
             <p className="bk-what">{g.what}</p>
-          </Box>
+          </Panel>
           <div className="bk-avoid">
             <SecTitle>The best structure</SecTitle>
             <ol className="bk-structure">
@@ -595,9 +629,9 @@ function WritingTypeChapter({ c, pages }: { c: Extract<Chapter, { kind: "w-type"
               })}
             </ol>
           </div>
-          <Box tone="rose" title="⚠ The trap">
+          <Panel tone="trap" title="The trap">
             <p>{g.trap}</p>
-          </Box>
+          </Panel>
           <div className="bk-avoid">
             <SecTitle>Key language for this type</SecTitle>
             <Chips items={C.TYPE_LANGUAGE[c.type]} tone="brand" />
@@ -618,11 +652,6 @@ function WritingTypeChapter({ c, pages }: { c: Extract<Chapter, { kind: "w-type"
         <Fragment key={gr.anchor}>
           {gr.units.map((u, i) => (
             <Fragment key={u.anchor}>
-              {i === 0 && (
-                <h3 className="bk-group-h" id={gr.anchor}>
-                  {TYPE_LABEL[c.type]} · {gr.label}
-                </h3>
-              )}
               <WritingUnit u={u as WUnit} />
             </Fragment>
           ))}
@@ -797,11 +826,6 @@ function SpeakingChapter({ c, pages }: { c: Extract<Chapter, { kind: "p1" | "p23
         <Fragment key={gr.anchor}>
           {gr.units.map((u, i) => (
             <Fragment key={u.anchor}>
-              {i === 0 && (
-                <h3 className="bk-group-h" id={gr.anchor}>
-                  {c.kind === "p1" ? "Part 1" : "Parts 2 and 3"} · {gr.label}
-                </h3>
-              )}
               {u.kind === "p1" ? <Part1Unit u={u} /> : u.kind === "p2" ? <Part2Unit u={u} /> : null}
             </Fragment>
           ))}
@@ -1026,7 +1050,13 @@ function BackCover({ vol }: { vol: BookVolume }) {
         </ul>
         <p className="bk-back-note">Practise every question online with strict AI marking at aenglish.online/writing and aenglish.online/speaking.</p>
       </div>
-      <p className="bk-back-foot">{C.BOOK.publisher} · Free for Aenglish members · Not for sale</p>
+      <div className="bk-back-foot">
+        <span className="bk-back-brand">
+          <LogoMark size={30} light />
+          <span>English</span>
+        </span>
+        <span>{C.BOOK.publisher} · Free for Aenglish members · Not for sale</span>
+      </div>
     </section>
   );
 }

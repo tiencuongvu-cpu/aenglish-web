@@ -254,3 +254,16 @@ dialog.pig-window::backdrop {
 @media (prefers-reduced-motion: reduce) {
   .pig-eye, .pig-tail, .pig-hop, .pig-wobble, .pig-bob { animation: none; }
 }
+
+/* "Language to remember": terms in Band 9 samples, visible only when the student switches highlights on */
+.study-mark {
+  background: transparent;
+  color: inherit;
+  border-radius: 4px;
+  padding: 0 1px;
+  transition: background-color 0.2s;
+}
+:root[data-study-marks="on"] .study-mark {
+  background: var(--color-lime-300);
+  box-shadow: 0 2px 0 var(--color-lime-500);
+}

@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ClassTaskBanner, classTaskFor } from "@/components/ClassTask";
-import ListenText, { SpeakingTextSwitch } from "@/components/speaking/ListenText";
+import ListenText, { SpeakingSpeedSwitch, SpeakingTextSwitch } from "@/components/speaking/ListenText";
+import { StudyBox } from "@/components/StudyBox";
+import { highlight } from "@/lib/study-highlight";
+import type { Study } from "@/lib/study";
 import { LongTurnView, SetTags, SpeakBand } from "@/components/speaking/parts";
 import SpeakingRoom, { type RoomStep } from "@/components/speaking/SpeakingRoom";
 import { WritingShell } from "@/components/writing/parts";
@@ -39,18 +42,43 @@ function Step({ n, title, lead, cta, children, open = false }: { n: number; titl
   );
 }
 
-function QuestionBlock({ x, n }: { x: SpeakQuestion; n: number }) {
+/** Both Band 9 answers of a question, for the "Language to remember" box. */
+const answersOf = (qs: SpeakQuestion[]) => qs.map((x) => [x.sample, x.sample2 ?? ""].join(" ")).join(" ");
+
+function QuestionBlock({ x, n, study }: { x: SpeakQuestion; n: number; study?: Study }) {
+  const plan = [x.tip, x.ideas?.length ? `Main ideas: ${x.ideas.join(", ")}.` : ""].filter(Boolean).join(" ");
+  const answers: [string, string][] = [["A", x.sample], ...(x.sample2 ? ([["B", x.sample2]] as [string, string][]) : [])];
   return (
     <li className="rounded-2xl border border-line bg-white p-5">
       <p className="text-xs font-extrabold text-mute uppercase">Question {n}</p>
       <ListenText text={x.q} label="Hear the question" className="mt-1">
         <p className="font-display text-lg font-bold">{x.q}</p>
       </ListenText>
-      <p className="mt-3 rounded-xl bg-butter-100 p-3 text-sm leading-6"><b>How to answer:</b> {x.tip}</p>
-      <div className="mt-3 rounded-xl border-2 border-ink bg-lime-100 p-4">
-        <p className="text-xs font-extrabold uppercase">Band 9 answer</p>
-        <ListenText text={x.sample} label="Listen" className="mt-2" />
+      <div className="mt-3 rounded-xl bg-butter-100 p-3 text-sm leading-6">
+        <p className="text-xs font-extrabold uppercase">Plan in 3 seconds</p>
+        <ListenText text={plan} label="Listen to the plan" startShown className="mt-1">
+          <p>{x.tip}</p>
+          {x.ideas?.length ? (
+            <p className="mt-2 flex flex-wrap items-center gap-1.5">
+              <span className="font-bold">Main ideas:</span>
+              {x.ideas.map((i) => <span key={i} className="chip bg-white text-sm">{i}</span>)}
+            </p>
+          ) : null}
+        </ListenText>
       </div>
+      <div className={`mt-3 grid gap-3 ${answers.length > 1 ? "lg:grid-cols-2" : ""}`}>
+        {answers.map(([k, a]) => (
+          <div key={k} className="rounded-xl border-2 border-ink bg-lime-100 p-4">
+            <p className="text-xs font-extrabold uppercase">Band 9 answer {answers.length > 1 ? k : ""}</p>
+            <ListenText text={a} label="Listen" className="mt-2">
+              <p className="leading-8 whitespace-pre-line">{highlight(a, study)}</p>
+            </ListenText>
+          </div>
+        ))}
+      </div>
+      {x.why && (
+        <p className="mt-3 rounded-xl bg-sky-100 p-3 text-sm leading-6"><b>Why Band 9:</b> {x.why}</p>
+      )}
     </li>
   );
 }
@@ -90,6 +118,7 @@ export default async function SpeakingSetPage({ params, searchParams }: { params
                 <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight sm:text-4xl">{s.title}</h1>
               </div>
               <div className="flex flex-wrap items-center gap-2">
+                <SpeakingSpeedSwitch />
                 <SpeakingTextSwitch />
                 <Link href="/speaking/guide" className="btn-soft">How it&apos;s marked</Link>
               </div>
@@ -132,10 +161,12 @@ export default async function SpeakingSetPage({ params, searchParams }: { params
               </ol>
               {s.part === 2 && (
                 <div className="mt-5">
-                  <h3 className="text-sm font-extrabold tracking-wide text-mute uppercase">Think before you speak</h3>
-                  <ul className="mt-2 space-y-2">
+                  <h3 className="text-sm font-extrabold tracking-wide text-mute uppercase">Plan: think before you speak</h3>
+                  <ListenText text={s.thinking.join(" ")} label="Listen to the plan" startShown className="mt-2">
+                  <ul className="space-y-2">
                     {s.thinking.map((t, k) => <li key={k} className="flex gap-3 text-[15px] leading-7"><span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-ink text-xs font-bold text-white">{k + 1}</span><span>{t}</span></li>)}
                   </ul>
+                  </ListenText>
                 </div>
               )}
               <div className="mt-5">
@@ -147,14 +178,18 @@ export default async function SpeakingSetPage({ params, searchParams }: { params
             <Step n={2} title={s.part === 1 ? "Listen to Band 9 answers" : "Listen to two Band 9 talks and the Part 3 answers"} lead="Listen first with the text hidden, then tap Show text to check what you heard." cta="Show Band 9 answers">
               <p className="mb-4 rounded-xl bg-butter-100 p-3 text-sm leading-6"><b>Tip:</b> answer each question yourself first. Then listen to the Band 9 answer, notice how it develops the idea (reason, example, contrast), and shadow it sentence by sentence: pause after each sentence and repeat it with the same stress and rhythm.</p>
               {s.part === 1 ? (
-                <ol className="space-y-4">{s.questions.map((x, k) => <QuestionBlock key={k} x={x} n={k + 1} />)}</ol>
+                <div className="space-y-4">
+                  <ol className="space-y-4">{s.questions.map((x, k) => <QuestionBlock key={k} x={x} n={k + 1} study={s.study} />)}</ol>
+                  <StudyBox study={s.study} text={answersOf(s.questions)} title="Language to remember from these answers" />
+                </div>
               ) : (
                 <div className="space-y-6">
                   {s.samples.map((t, k) => <LongTurnView key={k} t={t} n={k + 1} />)}
                   <div>
                     <h3 className="font-display text-2xl font-extrabold">Part 3 discussion</h3>
                     <p className="text-sm text-mute">{ANSWER_METHODS[3].name}: {ANSWER_METHODS[3].steps.map((x) => x.step).join(" → ")}.</p>
-                    <ol className="mt-3 space-y-4">{s.part3.map((x, k) => <QuestionBlock key={k} x={x} n={k + 1} />)}</ol>
+                    <ol className="mt-3 space-y-4">{s.part3.map((x, k) => <QuestionBlock key={k} x={x} n={k + 1} study={s.part3Study} />)}</ol>
+                    <div className="mt-4"><StudyBox study={s.part3Study} text={answersOf(s.part3)} title="Language to remember from Part 3" /></div>
                   </div>
                 </div>
               )}

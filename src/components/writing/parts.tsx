@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { StudyBox } from "@/components/StudyBox";
+import { highlight } from "@/lib/study-highlight";
 import AppHeader from "@/components/AppHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -122,7 +124,7 @@ export function SampleView({ s, n, task }: { s: Sample; n: number; task: TaskNo 
       <div className="grid gap-0 lg:grid-cols-[1.3fr_1fr]">
         <div className="space-y-4 px-5 py-5 font-serif text-[16.5px] leading-8 text-ink">
           {paras.map((p, i) => (
-            <p key={i}>{p}</p>
+            <p key={i}>{highlight(p, s.study)}</p>
           ))}
         </div>
         <aside className="space-y-3 border-t border-line bg-paper-2 px-5 py-5 lg:border-t-0 lg:border-l">
@@ -137,6 +139,7 @@ export function SampleView({ s, n, task }: { s: Sample; n: number; task: TaskNo 
           ))}
         </aside>
       </div>
+      {s.study && <div className="border-t border-line p-4"><StudyBox study={s.study} text={s.text} /></div>}
     </article>
   );
 }

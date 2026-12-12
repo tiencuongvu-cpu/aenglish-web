@@ -192,7 +192,7 @@ In conclusion, although hosting a major sports event involves high costs and the
     id: "t2-advantages-12",
     task: 2,
     type: "advantages",
-    topic: "transport",
+    topic: "cities",
     title: "Self-driving vehicles",
     prompt:
       "In the future, self-driving cars and lorries may replace human drivers on the roads.\n\nDo the advantages of this development outweigh the disadvantages?",

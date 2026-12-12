@@ -184,7 +184,7 @@ In conclusion, while money, background and luck all influence success, I believe
     id: "t2-discussion-18",
     task: 2,
     type: "discussion",
-    topic: "transport",
+    topic: "cities",
     title: "Should public transport be free?",
     prompt: "Some people think that public transport should be free for everyone, paid for by taxes. Others believe that passengers should pay the full cost of their journeys.\n\nDiscuss both these views and give your own opinion.",
     plan: {

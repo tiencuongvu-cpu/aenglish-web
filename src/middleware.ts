@@ -6,6 +6,8 @@ const PRIVATE = ["/teacher", "/student", "/admin"];
 
 export async function middleware(request: NextRequest) {
   const path = request.nextUrl.pathname;
+  // The book's print view only exists while scripts/build-ielts-book.mjs runs (BOOK_PRINT=1).
+  if (path.startsWith("/book-print") && process.env.BOOK_PRINT !== "1") return new NextResponse("Not found", { status: 404 });
   const isPrivate = PRIVATE.some((p) => path.startsWith(p));
   if (DEMO) {
     if (isPrivate && !request.cookies.get(DEMO_COOKIE)) return NextResponse.redirect(new URL("/login", request.url));

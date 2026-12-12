@@ -12,5 +12,6 @@ import { STUDY_P2_B } from "./p2-b";
 import { STUDY_P2_B2 } from "./p2-b2";
 import { STUDY_P2_C } from "./p2-c";
 import { STUDY_P2_C2 } from "./p2-c2";
+import { STUDY_P2_D } from "./p2-d";
 
-export const SPEAKING_STUDY: Record<string, Study> = { ...STUDY_P1_A, ...STUDY_P1_B, ...STUDY_P1_C, ...STUDY_P2_A, ...STUDY_P2_A2, ...STUDY_P2_B, ...STUDY_P2_B2, ...STUDY_P2_C, ...STUDY_P2_C2 };
+export const SPEAKING_STUDY: Record<string, Study> = { ...STUDY_P1_A, ...STUDY_P1_B, ...STUDY_P1_C, ...STUDY_P2_A, ...STUDY_P2_A2, ...STUDY_P2_B, ...STUDY_P2_B2, ...STUDY_P2_C, ...STUDY_P2_C2, ...STUDY_P2_D };

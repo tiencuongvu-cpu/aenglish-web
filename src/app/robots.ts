@@ -4,7 +4,7 @@ const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://aenglish.online";
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: { userAgent: "*", allow: "/", disallow: ["/student", "/teacher", "/admin", "/pending", "/auth"] },
+    rules: { userAgent: "*", allow: "/", disallow: ["/student", "/teacher", "/admin", "/pending", "/auth", "/downloads/file", "/book-print"] },
     sitemap: `${BASE}/sitemap.xml`,
   };
 }

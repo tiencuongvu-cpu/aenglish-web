@@ -57,6 +57,9 @@ export default async function SpeakingHub({ searchParams }: { searchParams: Prom
                 <Link prefetch={false} href="/speaking?part=1" className="btn btn-white btn-lg">Part 1 topics</Link>
                 <Link prefetch={false} href="/speaking?part=2" className="btn btn-white btn-lg">Part 2 cards</Link>
               </div>
+              <p className="mt-4 text-sm font-semibold text-white/85">
+                <Link href="/downloads" className="underline decoration-tang-400 decoration-2 underline-offset-4 hover:text-white">Download the whole bank as a book (PDF) →</Link>
+              </p>
             </div>
             <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
               {[

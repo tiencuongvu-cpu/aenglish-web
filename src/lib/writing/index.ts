@@ -39,6 +39,8 @@ import { TASK1_MIXED_C } from "./bank/task1-mixed-c";
 import { TASK1_MIXED_D } from "./bank/task1-mixed-d";
 import { TASK1_PROCESS_B } from "./bank/task1-process-b";
 import { TASK1_PROCESS_C } from "./bank/task1-process-c";
+import { TASK1_MAP_B } from "./bank/task1-map-b";
+import { TASK1_MAP_C } from "./bank/task1-map-c";
 import { WRITING_STUDY } from "./study";
 import type { QType, Task1Prompt, Task2Prompt, WritingPrompt, WritingTopic } from "./types";
 
@@ -47,7 +49,15 @@ function withStudy<T extends WritingPrompt>(list: T[]): T[] {
   return list.map((p) => ({ ...p, samples: p.samples.map((s, i) => (s.study ? s : { ...s, study: WRITING_STUDY[`${p.id}#${i + 1}`] })) as T["samples"] }));
 }
 
-export const TASK1: Task1Prompt[] = withStudy([...TASK1_LINE, ...TASK1_BAR, ...TASK1_PIE, ...TASK1_TABLE, ...TASK1_MIXED, ...TASK1_PROCESS, ...TASK1_MAP, ...TASK1_LINE_B, ...TASK1_LINE_C, ...TASK1_LINE_D, ...TASK1_BAR_B, ...TASK1_BAR_C, ...TASK1_BAR_D, ...TASK1_PIE_B, ...TASK1_PIE_C, ...TASK1_TABLE_B, ...TASK1_TABLE_C, ...TASK1_TABLE_D, ...TASK1_MIXED_B, ...TASK1_MIXED_C, ...TASK1_MIXED_D, ...TASK1_PROCESS_B, ...TASK1_PROCESS_C]);
+export const TASK1: Task1Prompt[] = withStudy([
+  ...TASK1_LINE, ...TASK1_LINE_B, ...TASK1_LINE_C, ...TASK1_LINE_D,
+  ...TASK1_BAR, ...TASK1_BAR_B, ...TASK1_BAR_C, ...TASK1_BAR_D,
+  ...TASK1_PIE, ...TASK1_PIE_B, ...TASK1_PIE_C,
+  ...TASK1_TABLE, ...TASK1_TABLE_B, ...TASK1_TABLE_C, ...TASK1_TABLE_D,
+  ...TASK1_MIXED, ...TASK1_MIXED_B, ...TASK1_MIXED_C, ...TASK1_MIXED_D,
+  ...TASK1_PROCESS, ...TASK1_PROCESS_B, ...TASK1_PROCESS_C,
+  ...TASK1_MAP, ...TASK1_MAP_B, ...TASK1_MAP_C,
+]);
 export const TASK2: Task2Prompt[] = withStudy([
   ...TASK2_OPINION_A, ...TASK2_OPINION_B, ...TASK2_OPINION_C, ...TASK2_OPINION_D, ...TASK2_OPINION_E,
   ...TASK2_DISCUSSION, ...TASK2_DISCUSSION_B, ...TASK2_DISCUSSION_C,

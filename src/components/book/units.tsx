@@ -4,7 +4,7 @@ import { CRITERION_LABEL, TYPE_LABEL, WTOPIC_LABEL } from "@/lib/writing/types";
 import { SPEAK_LABEL, STOPIC_LABEL, type SpeakQuestion } from "@/lib/speaking/types";
 import type { P1Unit, P2Unit, WUnit } from "@/lib/book/build";
 import type { Study } from "@/lib/study";
-import { Chips, Commentary, pageName, Panel, ModelText, SecTitle, SpokenText, StudyPanel, Visuals, words } from "./parts";
+import { Chips, Commentary, pageName, Panel, ModelText, SpokenText, StudyPanel, Visuals, words } from "./parts";
 
 function UnitHead({ code, anchor, kicker, title, topic }: { code: string; anchor: string; kicker: string; title: string; topic: string }) {
   return (

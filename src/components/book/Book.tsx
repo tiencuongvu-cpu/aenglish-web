@@ -650,7 +650,7 @@ function WritingTypeChapter({ c, pages }: { c: Extract<Chapter, { kind: "w-type"
       </section>
       {c.groups.map((gr) => (
         <Fragment key={gr.anchor}>
-          {gr.units.map((u, i) => (
+          {gr.units.map((u) => (
             <Fragment key={u.anchor}>
               <WritingUnit u={u as WUnit} />
             </Fragment>
@@ -824,7 +824,7 @@ function SpeakingChapter({ c, pages }: { c: Extract<Chapter, { kind: "p1" | "p23
       </section>
       {c.groups.map((gr) => (
         <Fragment key={gr.anchor}>
-          {gr.units.map((u, i) => (
+          {gr.units.map((u) => (
             <Fragment key={u.anchor}>
               {u.kind === "p1" ? <Part1Unit u={u} /> : u.kind === "p2" ? <Part2Unit u={u} /> : null}
             </Fragment>

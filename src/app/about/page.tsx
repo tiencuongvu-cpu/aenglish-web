@@ -1,4 +1,5 @@
 import AnAvatar from "@/components/AnAvatar";
+import BookPromo from "@/components/BookPromo";
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -19,6 +20,7 @@ const PROMISES = [
   "Lessons are written by our own teachers and checked against the CEFR.",
   "Small online classes, so the teacher knows every student by name.",
   "Exam practice in the style of Cambridge English and IELTS, never copied material.",
+  "Our own IELTS Writing & Speaking book, free for every member, updated whenever we add new questions.",
   "We only celebrate students in the Hall of Fame when they (or their parents) agree.",
   "Honest advice: if a course is not right for you, we will tell you.",
 ];
@@ -77,7 +79,7 @@ export default function AboutPage() {
                   &ldquo;I started Aenglish while training to be an English teacher at the University of Languages and International Studies (ULIS), Vietnam National University, Hanoi. I wanted lessons that feel alive: about the world my students read about every day, at a level they can really use.
                 </p>
                 <p>
-                  Twice a week we take a real story or a big IELTS topic and turn it into a full lesson, from A1 to C2. I hope it helps you enjoy English as much as I do.&rdquo;
+                  Twice a week we take a real story or a big IELTS topic and turn it into a full lesson, from A1 to C2. For students aiming high, my team and I also wrote <Link href="/downloads" className="font-bold text-brand-600 underline">Academic IELTS Writing &amp; Speaking</Link>, a book with a plan and two Band 9 answers for every question, and a clear explanation of why each one works. I hope it helps you enjoy English as much as I do.&rdquo;
                 </p>
               </blockquote>
               <div className="mt-5 flex flex-wrap items-center gap-3">
@@ -101,6 +103,12 @@ export default function AboutPage() {
                 Aenglish is an independent school. We are not an official Cambridge English or IELTS test centre. Cambridge English and IELTS are trademarks of their respective owners.
               </p>
             </div>
+          </div>
+        </section>
+
+        <section className="bg-paper-2 py-16 sm:py-20">
+          <div className="container-x">
+            <BookPromo from="about" />
           </div>
         </section>
 

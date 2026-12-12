@@ -1,4 +1,5 @@
 import { redirect } from "next/navigation";
+import { cache } from "react";
 import { createClient } from "@/lib/supabase/server";
 
 export type Role = "admin" | "teacher" | "student";
@@ -24,11 +25,16 @@ export function homeFor(p: Pick<Profile, "role" | "status">) {
   return p.role === "admin" ? "/admin" : "/teacher";
 }
 
-export async function getSessionProfile() {
+/**
+ * The signed-in user and their profile, read once per request (React cache) however many
+ * components ask. getClaims() checks the login token's signature locally when the project uses
+ * signing keys, so most page views skip a round trip to Supabase Auth (it falls back to getUser()).
+ */
+export const getSessionProfile = cache(async () => {
   const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const { data } = await supabase.auth.getClaims();
+  const sub = data?.claims?.sub;
+  const user = sub ? { id: sub, email: (data?.claims?.email as string | undefined) ?? undefined } : null;
   if (!user) return { supabase, user: null, profile: null };
   const { data: profile } = await supabase
     .from("profiles")
@@ -36,7 +42,7 @@ export async function getSessionProfile() {
     .eq("id", user.id)
     .single<Profile>();
   return { supabase, user, profile };
-}
+});
 
 /**
  * Page guard. "teacher" pages also admit the admin (Vu teaches too).

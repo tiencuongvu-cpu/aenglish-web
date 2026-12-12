@@ -9,25 +9,22 @@ import SiteHeader from "@/components/SiteHeader";
 import { ListenBar } from "@/components/Speak";
 import { parseLesson, readingText } from "@/lib/lesson";
 import { KIND_LABEL, postDate, readingMinutes, type Post } from "@/lib/posts";
+import { cache } from "react";
+import { publishedPosts } from "@/lib/content/cache";
 import { createClient } from "@/lib/supabase/server";
 import { TOPIC_LABEL, topicsOf } from "@/lib/topics";
 
-async function getPost(slug: string) {
+/** Published lessons come from the shared cache; drafts only for their author or the admin (RLS decides). */
+const getPost = cache(async (slug: string) => {
+  const live = (await publishedPosts()).find((p) => p.slug === slug);
+  if (live) return live;
   const supabase = await createClient();
   const { data } = await supabase.from("posts").select("*").eq("slug", slug).maybeSingle();
   return data as Post | null;
-}
+});
 
 async function getRelated(post: Post) {
-  const supabase = await createClient();
-  const { data } = await supabase
-    .from("posts")
-    .select("*")
-    .eq("published", true)
-    .neq("id", post.id)
-    .order("published_at", { ascending: false })
-    .limit(60);
-  const list = (data as Post[]) ?? [];
+  const list = (await publishedPosts()).filter((p) => p.id !== post.id).slice(0, 60);
   // Prefer lessons on the same topic, newest first.
   const mine = topicsOf(post);
   const shared = (p: Post) => topicsOf(p).filter((t) => mine.includes(t)).length;

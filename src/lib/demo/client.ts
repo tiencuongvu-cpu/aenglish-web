@@ -432,6 +432,7 @@ export function createDemoClient(uid: string | null) {
     },
     auth: {
       getUser: async () => ({ data: { user } }),
+      getClaims: async () => ({ data: user ? { claims: { sub: user.id, email: user.email } } : null, error: null }),
       signOut: async () => ({ error: null }),
       admin: {
         createUser: async (attrs: { email?: string; user_metadata?: Record<string, unknown> }) => {

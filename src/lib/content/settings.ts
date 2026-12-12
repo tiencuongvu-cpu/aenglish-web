@@ -3,7 +3,7 @@
  * Defaults come from site.ts; anything saved in the `site_settings` table replaces them.
  */
 import { cache } from "react";
-import { createClient } from "@/lib/supabase/server";
+import { getSettingRows } from "./cache";
 import { CONTACT, FAQ, LEVEL_INFO, LEVEL_TEST, WEEKLY_LOOP, WORD_OF_THE_WEEK } from "./site";
 
 export type HomeText = {
@@ -65,20 +65,17 @@ function merge<K extends keyof Settings>(key: K, saved: unknown): Settings[K] {
   return { ...clone(def), ...(saved as object) } as Settings[K];
 }
 
-/** All editable site text, read once per request. Falls back to defaults if the table is missing. */
+/** All editable site text. Saved rows are cached for every visitor (see cache.ts); defaults if the table is missing. */
 export const getSettings = cache(async (): Promise<Settings> => {
   const out = clone(DEFAULT_SETTINGS);
   try {
-    const supabase = await createClient();
-    const { data, error } = await supabase.from("site_settings").select("key, value");
-    if (error || !data) return out;
-    for (const row of data as { key: string; value: unknown }[]) {
+    for (const row of await getSettingRows()) {
       if (SETTING_KEYS.includes(row.key as keyof Settings)) {
         (out as Record<string, unknown>)[row.key] = merge(row.key as keyof Settings, row.value);
       }
     }
   } catch {
-    // table not created yet (migration 003 not run): use defaults
+    // table not created yet (migration 003 not run) or database unreachable: use defaults
   }
   return out;
 });

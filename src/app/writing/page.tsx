@@ -56,8 +56,8 @@ export default async function WritingHub({ searchParams }: { searchParams: Promi
                 {TASK1.length} Task 1 reports and {TASK2.length} Task 2 essays, written in the style of the real test. Every question has a plan, two Band 9 answers explained criterion by criterion, and an AI examiner for members.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
-                <Link href="/writing?task=1" className="btn btn-accent btn-lg">Task 1 questions</Link>
-                <Link href="/writing?task=2" className="btn btn-white btn-lg">Task 2 questions</Link>
+                <Link prefetch={false} href="/writing?task=1" className="btn btn-accent btn-lg">Task 1 questions</Link>
+                <Link prefetch={false} href="/writing?task=2" className="btn btn-white btn-lg">Task 2 questions</Link>
               </div>
               <p className="mt-4 text-sm font-semibold text-white/85">
                 <Link href="/downloads" className="underline decoration-tang-400 decoration-2 underline-offset-4 hover:text-white">Download the whole bank as a book (PDF) →</Link>
@@ -96,23 +96,23 @@ export default async function WritingHub({ searchParams }: { searchParams: Promi
               <label htmlFor="wq" className="sr-only">Search questions</label>
               <input id="wq" name="q" defaultValue={q} placeholder="Search, e.g. tourism, recycling, online learning" className="input max-w-md flex-1" />
               <button className="btn">Search</button>
-              {(task || type || topic || q) && <Link href="/writing" className="btn-ghost">Clear all</Link>}
+              {(task || type || topic || q) && <Link prefetch={false} href="/writing" className="btn-ghost">Clear all</Link>}
             </form>
             <div className="flex flex-wrap items-center gap-2">
               <span className="w-16 text-xs font-extrabold text-mute uppercase">Task</span>
               {([null, 1, 2] as const).map((t) => (
-                <Link key={String(t)} href={href(clean, { task: t ? String(t) : undefined, type: undefined })} className={`chip text-sm ${task === t ? "border-ink bg-ink text-white" : ""}`}>
+                <Link prefetch={false} key={String(t)} href={href(clean, { task: t ? String(t) : undefined, type: undefined })} className={`chip text-sm ${task === t ? "border-ink bg-ink text-white" : ""}`}>
                   {t ? `Task ${t}` : "Both tasks"}
                 </Link>
               ))}
             </div>
             <div className="flex flex-wrap items-center gap-2">
               <span className="w-16 text-xs font-extrabold text-mute uppercase">Type</span>
-              <Link href={href(clean, { type: undefined })} className={`chip text-sm ${!type ? "border-ink bg-ink text-white" : ""}`}>All types</Link>
+              <Link prefetch={false} href={href(clean, { type: undefined })} className={`chip text-sm ${!type ? "border-ink bg-ink text-white" : ""}`}>All types</Link>
               {typeList.map((t) => {
                 const n = typeCount(t);
                 return (
-                  <Link key={t} href={href(clean, { type: t })} className={`chip text-sm ${type === t ? "border-ink bg-ink text-white" : n ? "" : "opacity-40"}`}>
+                  <Link prefetch={false} key={t} href={href(clean, { type: t })} className={`chip text-sm ${type === t ? "border-ink bg-ink text-white" : n ? "" : "opacity-40"}`}>
                     {TYPE_LABEL[t]} <span className="opacity-60">{n}</span>
                   </Link>
                 );
@@ -120,11 +120,11 @@ export default async function WritingHub({ searchParams }: { searchParams: Promi
             </div>
             <div className="flex flex-wrap items-center gap-2">
               <span className="w-16 text-xs font-extrabold text-mute uppercase">Topic</span>
-              <Link href={href(clean, { topic: undefined })} className={`chip text-sm ${!topic ? "border-ink bg-ink text-white" : ""}`}>All topics</Link>
+              <Link prefetch={false} href={href(clean, { topic: undefined })} className={`chip text-sm ${!topic ? "border-ink bg-ink text-white" : ""}`}>All topics</Link>
               {WRITING_TOPICS.map((t) => {
                 const n = topicCount(t.id);
                 return (
-                  <Link key={t.id} href={href(clean, { topic: t.id })} className={`chip text-sm ${topic === t.id ? "border-ink bg-ink text-white" : n ? "" : "opacity-40"}`}>
+                  <Link prefetch={false} key={t.id} href={href(clean, { topic: t.id })} className={`chip text-sm ${topic === t.id ? "border-ink bg-ink text-white" : n ? "" : "opacity-40"}`}>
                     {t.label} <span className="opacity-60">{n}</span>
                   </Link>
                 );
@@ -138,7 +138,7 @@ export default async function WritingHub({ searchParams }: { searchParams: Promi
               const b = best.get(p.id);
               return (
                 <li key={p.id}>
-                  <Link href={`/writing/${p.id}`} className="group flex h-full flex-col rounded-2xl border border-line bg-white p-5 transition hover:-translate-y-0.5 hover:border-ink">
+                  <Link prefetch={false} href={`/writing/${p.id}`} className="group flex h-full flex-col rounded-2xl border border-line bg-white p-5 transition hover:-translate-y-0.5 hover:border-ink">
                     <div className="flex items-start justify-between gap-2">
                       <PromptTags p={p} />
                       {b != null && <BandPill band={b} size="sm" />}
@@ -151,7 +151,7 @@ export default async function WritingHub({ searchParams }: { searchParams: Promi
               );
             })}
           </ul>
-          {!list.length && <p className="card text-center">No questions match. <Link href="/writing" className="font-bold underline">Show all questions</Link></p>}
+          {!list.length && <p className="card text-center">No questions match. <Link prefetch={false} href="/writing" className="font-bold underline">Show all questions</Link></p>}
         </div>
       </main>
     </WritingShell>

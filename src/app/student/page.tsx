@@ -4,6 +4,7 @@ import { SkillBars, Sparkline } from "@/components/Charts";
 import JoinClassForm from "@/components/JoinClassForm";
 import { PigFace, PlayPigButton } from "@/components/pig/PigLauncher";
 import { stageOf } from "@/lib/pig/engine";
+import { publishedPosts } from "@/lib/content/cache";
 import { requireRole } from "@/lib/auth";
 import { firstName, fmtDate, relTime, SKILL_COLOR, SKILL_LABEL, SKILLS, youtubeEmbed } from "@/lib/format";
 import type { Post } from "@/lib/posts";
@@ -34,35 +35,36 @@ function greeting() {
 export default async function StudentHome() {
   const { supabase, user, profile } = await requireRole("student");
 
-  const { data: memberships } = await supabase.from("class_members").select("classes(id, name, level, description)").eq("student_id", user.id);
-  const classes = (memberships ?? []).map((m) => m.classes as unknown as Cls | null).filter((c): c is Cls => !!c);
-  const classIds = classes.map((c) => c.id);
-
-  const [{ data: assignments }, { data: subs }, { data: materials }, { data: latest }, board] = await Promise.all([
-    classIds.length
-      ? supabase.from("assignments").select("*").in("class_id", classIds).order("due_at", { ascending: true, nullsFirst: false })
-      : Promise.resolve({ data: [] as never[] }),
+  // Everything that only needs the student's id starts at once, alongside the class list.
+  const mine = Promise.all([
     supabase.from("submissions").select("assignment_id, score, feedback, graded_at, submitted_at").eq("student_id", user.id),
-    classIds.length
-      ? supabase.from("materials").select("*").in("class_id", classIds).order("created_at", { ascending: false })
-      : Promise.resolve({ data: [] as never[] }),
-    supabase.from("posts").select("*").eq("published", true).eq("kind", "news").order("published_at", { ascending: false }).limit(1),
-    classIds.length ? supabase.rpc("class_leaderboard", { cid: classIds[0] }) : Promise.resolve({ data: null, error: null }),
-  ]);
-  const { data: pigRow } = await supabase.from("pig_pens").select("pig_name, kg, streak, talks").eq("student_id", user.id).maybeSingle();
-  const pig = pigRow as { pig_name: string; kg: number; streak: number; talks: number } | null;
-  const { data: writingRows } = await supabase
-    .from("writing_attempts")
-    .select("id, task, prompt_id, overall, created_at")
-    .eq("user_id", user.id)
-    .order("created_at", { ascending: false })
-    .limit(3);
-  const writing = (writingRows ?? []) as { id: string; task: number; prompt_id: string; overall: number; created_at: string }[];
-  const [{ data: speakingRows }, { data: summaryRow }, { data: noteRows }] = await Promise.all([
+    publishedPosts().then((all) => ({ data: all.filter((p) => p.kind === "news").slice(0, 1) })),
+    supabase.from("pig_pens").select("pig_name, kg, streak, talks").eq("student_id", user.id).maybeSingle(),
+    supabase.from("writing_attempts").select("id, task, prompt_id, overall, created_at").eq("user_id", user.id).order("created_at", { ascending: false }).limit(3),
     supabase.from("speaking_attempts").select("id, mode, set_id, overall, created_at").eq("user_id", user.id).order("created_at", { ascending: false }).limit(3),
     supabase.from("progress_summaries").select("summary, engine, updated_at").eq("student_id", user.id).maybeSingle(),
     supabase.from("student_notes").select("id, kind, body, author_name, created_at").eq("student_id", user.id).order("created_at", { ascending: false }).limit(6),
   ]);
+
+  const { data: memberships } = await supabase.from("class_members").select("classes(id, name, level, description)").eq("student_id", user.id);
+  const classes = (memberships ?? []).map((m) => m.classes as unknown as Cls | null).filter((c): c is Cls => !!c);
+  const classIds = classes.map((c) => c.id);
+
+  const [[{ data: assignments }, { data: materials }, board], [{ data: subs }, { data: latest }, { data: pigRow }, { data: writingRows }, { data: speakingRows }, { data: summaryRow }, { data: noteRows }]] =
+    await Promise.all([
+      Promise.all([
+        classIds.length
+          ? supabase.from("assignments").select("*").in("class_id", classIds).order("due_at", { ascending: true, nullsFirst: false })
+          : Promise.resolve({ data: [] as never[] }),
+        classIds.length
+          ? supabase.from("materials").select("*").in("class_id", classIds).order("created_at", { ascending: false })
+          : Promise.resolve({ data: [] as never[] }),
+        classIds.length ? supabase.rpc("class_leaderboard", { cid: classIds[0] }) : Promise.resolve({ data: null, error: null }),
+      ]),
+      mine,
+    ]);
+  const pig = pigRow as { pig_name: string; kg: number; streak: number; talks: number } | null;
+  const writing = (writingRows ?? []) as { id: string; task: number; prompt_id: string; overall: number; created_at: string }[];
   const speaking = (speakingRows ?? []) as { id: string; mode: string; set_id: string; overall: number; created_at: string }[];
   const notes = (noteRows ?? []) as { id: string; kind: string; body: string; author_name: string; created_at: string }[];
 

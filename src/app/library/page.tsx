@@ -2,7 +2,7 @@ import Link from "next/link";
 import PostCard from "@/components/PostCard";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
-import { createClient } from "@/lib/supabase/server";
+import { publishedPosts } from "@/lib/content/cache";
 import { CEFR, levelColor, levelsCovered } from "@/lib/format";
 import { KIND_LABEL, type Post } from "@/lib/posts";
 import { TOPICS, TOPIC_LABEL, isTopic, searchScore, topicsOf } from "@/lib/topics";
@@ -24,11 +24,8 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
   const topic = isTopic(sp.topic) ? sp.topic : null;
   const q = (sp.q ?? "").trim().slice(0, 60);
 
-  const supabase = await createClient();
-  let query = supabase.from("posts").select("*").eq("published", true).order("published_at", { ascending: false });
-  if (kind) query = query.eq("kind", kind);
-  const { data } = await query;
-  let posts = (data as Post[]) ?? [];
+  let posts = await publishedPosts();
+  if (kind) posts = posts.filter((p) => p.kind === kind);
   if (level) posts = posts.filter((p) => levelsCovered(p.level).includes(level));
   if (q) {
     // Search title, summary and lesson text; best matches (title hits) first.
@@ -88,7 +85,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
             <div className="mt-8 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
               <nav className="flex flex-wrap gap-2" aria-label="Type">
                 {([["", "Everything"], ...Object.entries(KIND_LABEL)] as [string, string][]).map(([k, label]) => (
-                  <Link
+                  <Link prefetch={false}
                     key={k}
                     href={href({ type: k || undefined })}
                     className={`rounded-full border border-line px-4 py-2 text-sm font-bold transition ${(kind ?? "") === k ? "bg-ink text-paper" : "bg-white hover:bg-paper-2"}`}
@@ -115,7 +112,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
             <div className="mt-4 flex flex-wrap items-center gap-2 text-sm font-semibold">
               <span className="text-mute">Level:</span>
               {[null, ...CEFR].map((l) => (
-                <Link
+                <Link prefetch={false}
                   key={l ?? "all"}
                   href={href({ level: l ?? undefined })}
                   className={pill(level === l)}
@@ -127,7 +124,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
             </div>
             <div className="-mx-4 mt-3 flex items-center gap-2 overflow-x-auto px-4 pb-1 text-sm font-semibold whitespace-nowrap sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:whitespace-normal">
               <span className="text-mute">Topic:</span>
-              <Link href={href({ topic: undefined })} className={pill(!topic)}>
+              <Link prefetch={false} href={href({ topic: undefined })} className={pill(!topic)}>
                 All
               </Link>
               {/* The chosen topic comes first so it stays visible in the scrolling row on phones. */}
@@ -135,7 +132,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
                 const n = topicCount.get(t.id) ?? 0;
                 if (!n && topic !== t.id) return null;
                 return (
-                  <Link key={t.id} href={href({ topic: t.id })} className={pill(topic === t.id)}>
+                  <Link prefetch={false} key={t.id} href={href({ topic: t.id })} className={pill(topic === t.id)}>
                     {t.label} <span className={topic === t.id ? "text-white/75" : "text-mute"}>{n}</span>
                   </Link>
                 );
@@ -149,7 +146,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
                   {topic && <> in {TOPIC_LABEL[topic]}</>}
                   {level && <> at level {level}</>}
                 </span>
-                <Link href={href({ level: undefined, topic: undefined, q: undefined })} className="text-brand-600 hover:underline">
+                <Link prefetch={false} href={href({ level: undefined, topic: undefined, q: undefined })} className="text-brand-600 hover:underline">
                   Clear filters
                 </Link>
               </p>

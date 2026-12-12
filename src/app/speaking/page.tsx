@@ -53,9 +53,9 @@ export default async function SpeakingHub({ searchParams }: { searchParams: Prom
                 {PART1.length} Part 1 topics and {PART2.length} Part 2 cards with Part 3 discussions, written in the style of the real test. Every question has a Band 9 answer you can listen to with the text hidden, and an AI examiner marks you on all four criteria.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
-                <Link href="/speaking/mock" className="btn btn-accent btn-lg">Take a full mock test</Link>
-                <Link href="/speaking?part=1" className="btn btn-white btn-lg">Part 1 topics</Link>
-                <Link href="/speaking?part=2" className="btn btn-white btn-lg">Part 2 cards</Link>
+                <Link prefetch={false} href="/speaking/mock" className="btn btn-accent btn-lg">Take a full mock test</Link>
+                <Link prefetch={false} href="/speaking?part=1" className="btn btn-white btn-lg">Part 1 topics</Link>
+                <Link prefetch={false} href="/speaking?part=2" className="btn btn-white btn-lg">Part 2 cards</Link>
               </div>
               <p className="mt-4 text-sm font-semibold text-white/85">
                 <Link href="/downloads" className="underline decoration-tang-400 decoration-2 underline-offset-4 hover:text-white">Download the whole bank as a book (PDF) →</Link>
@@ -83,7 +83,7 @@ export default async function SpeakingHub({ searchParams }: { searchParams: Prom
             {user && <p className="text-sm font-bold text-mute">You have practised {[...best.keys()].filter((k) => ALL_SETS.some((s) => s.id === k)).length} of {ALL_SETS.length} sets.</p>}
           </div>
 
-          <Link href={`/speaking/mock?set=${today.id}`} className="group flex flex-wrap items-center gap-4 rounded-3xl border-2 border-ink bg-lime-300 p-5 transition hover:-translate-y-0.5">
+          <Link prefetch={false} href={`/speaking/mock?set=${today.id}`} className="group flex flex-wrap items-center gap-4 rounded-3xl border-2 border-ink bg-lime-300 p-5 transition hover:-translate-y-0.5">
             <span className="text-4xl" aria-hidden="true">🎤</span>
             <span className="min-w-0 flex-1">
               <span className="block text-xs font-extrabold tracking-wide uppercase">Mock test of the day · about 12 minutes</span>
@@ -99,23 +99,23 @@ export default async function SpeakingHub({ searchParams }: { searchParams: Prom
               <label htmlFor="sq" className="sr-only">Search questions</label>
               <input id="sq" name="q" defaultValue={q} placeholder="Search, e.g. music, a gift, technology" className="input max-w-md flex-1" />
               <button className="btn">Search</button>
-              {(part || topic || q) && <Link href="/speaking" className="btn-ghost">Clear all</Link>}
+              {(part || topic || q) && <Link prefetch={false} href="/speaking" className="btn-ghost">Clear all</Link>}
             </form>
             <div className="flex flex-wrap items-center gap-2">
               <span className="w-16 text-xs font-extrabold text-mute uppercase">Part</span>
               {([null, 1, 2] as const).map((p) => (
-                <Link key={String(p)} href={href(clean, { part: p ? String(p) : undefined })} className={`chip text-sm ${part === p ? "border-ink bg-ink text-white" : ""}`}>
+                <Link prefetch={false} key={String(p)} href={href(clean, { part: p ? String(p) : undefined })} className={`chip text-sm ${part === p ? "border-ink bg-ink text-white" : ""}`}>
                   {p === 1 ? "Part 1" : p === 2 ? "Parts 2 & 3" : "All parts"}
                 </Link>
               ))}
             </div>
             <div className="flex flex-wrap items-center gap-2">
               <span className="w-16 text-xs font-extrabold text-mute uppercase">Topic</span>
-              <Link href={href(clean, { topic: undefined })} className={`chip text-sm ${!topic ? "border-ink bg-ink text-white" : ""}`}>All topics</Link>
+              <Link prefetch={false} href={href(clean, { topic: undefined })} className={`chip text-sm ${!topic ? "border-ink bg-ink text-white" : ""}`}>All topics</Link>
               {SPEAK_TOPICS.map((t) => {
                 const n = topicCount(t);
                 return (
-                  <Link key={t} href={href(clean, { topic: t })} className={`chip text-sm ${topic === t ? "border-ink bg-ink text-white" : n ? "" : "opacity-40"}`}>
+                  <Link prefetch={false} key={t} href={href(clean, { topic: t })} className={`chip text-sm ${topic === t ? "border-ink bg-ink text-white" : n ? "" : "opacity-40"}`}>
                     {STOPIC_LABEL[t]} <span className="opacity-60">{n}</span>
                   </Link>
                 );
@@ -129,7 +129,7 @@ export default async function SpeakingHub({ searchParams }: { searchParams: Prom
               const b = best.get(s.id);
               return (
                 <li key={s.id}>
-                  <Link href={`/speaking/${s.id}`} className="group flex h-full flex-col rounded-2xl border border-line bg-white p-5 transition hover:-translate-y-0.5 hover:border-ink">
+                  <Link prefetch={false} href={`/speaking/${s.id}`} className="group flex h-full flex-col rounded-2xl border border-line bg-white p-5 transition hover:-translate-y-0.5 hover:border-ink">
                     <div className="flex items-start justify-between gap-2">
                       <SetTags s={s} />
                       {b != null && <SpeakBand band={b} size="sm" />}
@@ -142,7 +142,7 @@ export default async function SpeakingHub({ searchParams }: { searchParams: Prom
               );
             })}
           </ul>
-          {!list.length && <p className="card text-center">No sets match. <Link href="/speaking" className="font-bold underline">Show all</Link></p>}
+          {!list.length && <p className="card text-center">No sets match. <Link prefetch={false} href="/speaking" className="font-bold underline">Show all</Link></p>}
         </div>
       </main>
     </WritingShell>

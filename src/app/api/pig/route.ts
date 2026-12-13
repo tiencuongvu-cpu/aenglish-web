@@ -9,6 +9,7 @@ import { getSettings } from "@/lib/content/settings";
 import { aiEnabled, coach, toStory, type Story, type Turn } from "@/lib/pig/coach";
 import { computeDelta, feedPen, hunger, NEW_PEN, TARGETS, vnDay, vnWeek, type Pen, type QuestionType, type Target } from "@/lib/pig/engine";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
+import { logStudy } from "@/lib/progress/study";
 
 export const dynamic = "force-dynamic";
 
@@ -200,7 +201,9 @@ export async function POST(req: Request) {
       last_answer: fingerprint(answer),
       updated_at: new Date().toISOString(),
     };
-    await createAdminClient().from("pig_pens").update(row).eq("student_id", pen.student_id);
+    const admin = createAdminClient();
+    await admin.from("pig_pens").update(row).eq("student_id", pen.student_id);
+    if (dayAnswers === 1) await logStudy(admin, pen.student_id, "pig");
     pen = { ...pen, ...row };
   }
 

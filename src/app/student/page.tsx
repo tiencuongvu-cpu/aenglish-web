@@ -13,6 +13,9 @@ import { setTitle } from "@/lib/speaking";
 import ProgressSummaryCard from "@/components/ProgressSummaryCard";
 import type { ProgressSummary } from "@/lib/progress/summary";
 import { refreshMySummary } from "./summary-actions";
+import LevelSync from "@/components/progress/LevelSync";
+import { LessonResultsList, StudyWeekCard, type LevelCheck } from "@/components/progress/StudyCards";
+import { loadStudyStats, EMPTY_STATS, type LessonResult } from "@/lib/progress/study";
 
 export const metadata = { title: "My dashboard" };
 
@@ -45,6 +48,11 @@ export default async function StudentHome() {
     supabase.from("progress_summaries").select("summary, engine, updated_at").eq("student_id", user.id).maybeSingle(),
     supabase.from("student_notes").select("id, kind, body, author_name, created_at").eq("student_id", user.id).order("created_at", { ascending: false }).limit(6),
   ]);
+  const study = Promise.all([
+    loadStudyStats(supabase, [user.id]),
+    supabase.from("lesson_results").select("slug, title, level, score, total, done_parts, all_parts, updated_at").eq("student_id", user.id).order("updated_at", { ascending: false }).limit(200),
+    supabase.from("level_checks").select("level, score, total, taken_at").eq("student_id", user.id).order("taken_at", { ascending: false }).limit(1),
+  ]);
 
   const { data: memberships } = await supabase.from("class_members").select("classes(id, name, level, description)").eq("student_id", user.id);
   const classes = (memberships ?? []).map((m) => m.classes as unknown as Cls | null).filter((c): c is Cls => !!c);
@@ -63,6 +71,10 @@ export default async function StudentHome() {
       ]),
       mine,
     ]);
+  const [statsMap, { data: lessonRows }, { data: levelRows }] = await study;
+  const stats = statsMap.get(user.id) ?? EMPTY_STATS;
+  const lessons = (lessonRows ?? []) as LessonResult[];
+  const levelCheck = ((levelRows ?? []) as LevelCheck[])[0] ?? null;
   const pig = pigRow as { pig_name: string; kg: number; streak: number; talks: number } | null;
   const writing = (writingRows ?? []) as { id: string; task: number; prompt_id: string; overall: number; created_at: string }[];
   const speaking = (speakingRows ?? []) as { id: string; mode: string; set_id: string; overall: number; created_at: string }[];
@@ -122,7 +134,7 @@ export default async function StudentHome() {
             <p className="mt-3 max-w-lg text-white/85">
               {classes.length
                 ? todo.length
-                  ? `You have ${todo.length} task${todo.length > 1 ? "s" : ""} to do. Keep your streak alive!`
+                  ? `You have ${todo.length} task${todo.length > 1 ? "s" : ""} to do.${streak > 1 ? ` ${streak} weeks in a row of handing in work!` : " Keep your streak alive!"}`
                   : "You're all caught up. Why not read this week's story again?"
                 : "You're not in a class yet. Enter the code from your teacher to get started."}
             </p>
@@ -133,7 +145,7 @@ export default async function StudentHome() {
             </div>
             <div className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-4">
               {[
-                ["🔥", `${streak}`, `week streak`],
+                ["🔥", `${stats.streak}`, `day streak`],
                 ["⭐", points.toLocaleString("en-GB"), "points"],
                 ["🎯", avg == null ? "–" : `${avg}%`, "average"],
                 ["🏆", myRank ? `#${myRank}` : "–", "in class"],
@@ -158,6 +170,21 @@ export default async function StudentHome() {
               <JoinClassForm />
             </div>
           </div>
+        </section>
+
+        <LevelSync />
+        {/* Saved study progress: streak, weekly goal, lessons (migration 008) */}
+        <section className="grid gap-6 lg:grid-cols-[1fr_1.2fr] [&>*]:min-w-0" id="my-week">
+          <div className="space-y-3">
+            <StudyWeekCard stats={stats} you level={levelCheck} />
+            {!levelCheck && (
+              <Link href="/level-test" className="flex items-center justify-between gap-3 rounded-3xl border border-line bg-sky-100 p-4 font-bold transition hover:-translate-y-0.5">
+                <span>Take the free level check. Your teacher sees your result.</span>
+                <span aria-hidden="true">→</span>
+              </Link>
+            )}
+          </div>
+          <LessonResultsList rows={lessons} you limit={6} />
         </section>
 
         {/* IELTS progress: automatic summary + teacher notes */}

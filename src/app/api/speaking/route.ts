@@ -3,6 +3,7 @@
  * speech-to-text, with timing); the server marks it (free AI, or the rule-based estimate) and
  * saves the attempt with the service role, so bands cannot be faked.
  */
+import { logStudy } from "@/lib/progress/study";
 import { after, NextResponse } from "next/server";
 import { z } from "zod";
 import { findIeltsTask, handIn } from "@/lib/ielts-tasks";
@@ -121,6 +122,7 @@ export async function POST(req: Request) {
     console.error("Saving speaking attempt failed:", error?.message);
     return bad("Your speaking was marked but could not be saved. Please try again.", 500);
   }
+  await logStudy(admin, user.id, "speaking", row.id);
   if (assignmentId)
     await handIn(admin, { assignmentId, userId: user.id, path: `/speaking/attempts/${row.id}`, overall: r.overall, text: answers.map((a, i) => `${i + 1}. ${a.q}\n${a.transcript}`).join("\n\n") });
   after(() => refreshSummary(user.id).catch((e) => console.error("Summary:", (e as Error).message)));

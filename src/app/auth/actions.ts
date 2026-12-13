@@ -21,6 +21,8 @@ export async function signIn(_prev: AuthState, formData: FormData): Promise<Auth
     const p = FX_PROFILES.find((x) => x.email === v || x.username === v);
     if (!p) return { error: "Demo mode: use one of the demo accounts shown below." };
     (await cookies()).set(DEMO_COOKIE, p.id, { path: "/", httpOnly: true, sameSite: "lax" });
+    // Lets static pages know (in the browser) that someone is signed in, like the real Supabase cookie does.
+    (await cookies()).set("an_demo_hint", "1", { path: "/", sameSite: "lax" });
     redirect(homeFor(p));
   }
 
@@ -90,6 +92,7 @@ export async function signUpTeacher(_prev: AuthState, formData: FormData) {
 export async function signOut() {
   if (DEMO) {
     (await cookies()).delete(DEMO_COOKIE);
+    (await cookies()).delete("an_demo_hint");
     redirect("/");
   }
   const supabase = await createClient();

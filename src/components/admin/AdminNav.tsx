@@ -8,6 +8,7 @@ const ITEMS: [string, string, string, keyof Badges | null][] = [
   ["/admin/posts", "Posts & lessons", "📰", "posts"],
   ["/admin/site", "Site text", "✏️", null],
   ["/admin/people", "People", "👥", "people"],
+  ["/admin/progress", "Student progress", "📈", null],
   ["/admin/classes", "Classes", "🏫", null],
   ["/admin/game", "Pig Talk", "🐷", null],
   ["/admin/messages", "Messages", "✉️", "messages"],

@@ -10,12 +10,15 @@ import { fmtDate } from "@/lib/format";
 import { getPrompt } from "@/lib/writing";
 import { writingAiEnabled } from "@/lib/writing/marker";
 import { CRITERIA, CRITERION_LABEL, CRITERION_SHORT, type Attempt } from "@/lib/writing/types";
+import { loadCustomIelts, storedItem } from "@/lib/ielts-custom";
+import type { WritingPrompt } from "@/lib/writing/types";
 
 export const metadata = { title: "Your IELTS Writing feedback", robots: { index: false } };
 
 export default async function AttemptPage({ params }: { params: Promise<{ id: string }> }) {
   const gate = await membersGate("Writing");
   if (gate) return gate;
+  await loadCustomIelts();
   const { id } = await params;
   const session = await getSessionProfile();
   const supabase = session.supabase;
@@ -26,7 +29,7 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
   const { data } = await supabase.from("writing_attempts").select("*").eq("id", id).maybeSingle();
   const a = data as Attempt | null;
   if (!a) notFound();
-  const p = getPrompt(a.prompt_id);
+  const p = getPrompt(a.prompt_id) ?? ((await storedItem(a.prompt_id)) as WritingPrompt | null);
   if (!p) notFound();
   const mine = a.user_id === user.id;
   let owner = "";

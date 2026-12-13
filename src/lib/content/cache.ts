@@ -13,7 +13,7 @@ export const SETTINGS_TAG = "settings";
 export const PIG_TAG = "pig-board";
 
 /** Demo mode keeps edits in memory, so it always reads live. */
-function cached<A extends unknown[], R>(fn: (...a: A) => Promise<R>, key: string, tags: string[], revalidate: number) {
+export function cached<A extends unknown[], R>(fn: (...a: A) => Promise<R>, key: string, tags: string[], revalidate: number) {
   return DEMO ? fn : unstable_cache(fn, [key], { tags, revalidate });
 }
 

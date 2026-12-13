@@ -8,6 +8,7 @@ import { refreshSummary } from "@/lib/progress/summary";
 import { setTitle } from "@/lib/speaking";
 import { createClient } from "@/lib/supabase/server";
 import { getPrompt } from "@/lib/writing";
+import { loadCustomIelts } from "@/lib/ielts-custom";
 
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
 
@@ -60,6 +61,7 @@ export async function refreshStudentSummary(studentId: string) {
 /** Honour a great IELTS answer: creates a Hall of Fame shout-out (a draft for teachers; published at once by the admin). */
 export async function honourAttempt(kind: "writing" | "speaking", attemptId: string) {
   const { supabase, userId, isAdmin } = await teacherCtx();
+  await loadCustomIelts();
   const { data: a } = await supabase.from(kind === "writing" ? "writing_attempts" : "speaking_attempts").select("*").eq("id", attemptId).maybeSingle();
   if (!a) throw new Error("Attempt not found.");
   const { data: st } = await supabase.from("profiles").select("full_name").eq("id", a.user_id).maybeSingle();
@@ -92,6 +94,7 @@ export async function honourAttempt(kind: "writing" | "speaking", attemptId: str
 /** Set an IELTS Writing question or Speaking set as a class task (marked out of 9, handed in automatically). */
 export async function createIeltsTask(classId: string, formData: FormData) {
   const { supabase } = await teacherCtx();
+  await loadCustomIelts();
   const [kind, item] = str(formData, "item").split(":");
   if (kind !== "writing" && kind !== "speaking") return;
   let title = "";

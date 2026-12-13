@@ -11,6 +11,8 @@ import { fmtDate } from "@/lib/format";
 import { getSet, setTitle } from "@/lib/speaking";
 import { measure, measureAll, speakingAiEnabled } from "@/lib/speaking/marker";
 import { MODE_LABEL, SPEAK_CRITERIA, SPEAK_LABEL, SPEAK_SHORT, type SpeakAttempt } from "@/lib/speaking/types";
+import { loadCustomIelts, storedItem } from "@/lib/ielts-custom";
+import type { SpeakSet } from "@/lib/speaking/types";
 
 export const metadata = { title: "Your IELTS Speaking feedback", robots: { index: false } };
 const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
@@ -18,6 +20,7 @@ const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "
 export default async function SpeakingAttemptPage({ params }: { params: Promise<{ id: string }> }) {
   const gate = await membersGate("Speaking");
   if (gate) return gate;
+  await loadCustomIelts();
   const { id } = await params;
   const session = await getSessionProfile();
   const supabase = session.supabase;
@@ -38,7 +41,7 @@ export default async function SpeakingAttemptPage({ params }: { params: Promise<
   const f = a.feedback;
   const all = measureAll(a.answers);
   const back = a.set_id.startsWith("mock-") ? `/speaking/mock?set=${a.set_id}` : `/speaking/${a.set_id}`;
-  const set = getSet(a.set_id);
+  const set = getSet(a.set_id) ?? ((await storedItem(a.set_id)) as SpeakSet | null);
 
   return (
     <WritingShell>

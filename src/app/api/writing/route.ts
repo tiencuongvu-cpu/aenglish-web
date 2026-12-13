@@ -9,6 +9,7 @@ import { getPrompt } from "@/lib/writing";
 import { markEssay, writingAiEnabled } from "@/lib/writing/marker";
 import { countWords } from "@/lib/writing/types";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
+import { loadCustomIelts } from "@/lib/ielts-custom";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 90;
@@ -19,6 +20,7 @@ const perDay = () => Math.max(1, Number(process.env.WRITING_DAILY_LIMIT ?? 8) ||
 type Body = { action?: "mark" | "remark"; promptId?: string; essay?: string; minutes?: number | null; attemptId?: string; assignmentId?: string | null };
 
 export async function POST(req: Request) {
+  await loadCustomIelts();
   let body: Body;
   try {
     body = (await req.json()) as Body;

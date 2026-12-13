@@ -5,6 +5,7 @@ import { WritingShell } from "@/components/writing/parts";
 import { getSessionProfile, isMember } from "@/lib/auth";
 import { ALL_SETS, filterSets, mockSet, PART1, PART2 } from "@/lib/speaking";
 import { SPEAK_TOPICS, STOPIC_LABEL, type SpeakTopic } from "@/lib/speaking/types";
+import { loadCustomIelts } from "@/lib/ielts-custom";
 
 export const metadata = {
   title: "IELTS Speaking practice",
@@ -21,6 +22,7 @@ function href(sp: SP, patch: Partial<SP>) {
 export default async function SpeakingHub({ searchParams }: { searchParams: Promise<SP> }) {
   const gate = await membersGate("Speaking");
   if (gate) return gate;
+  await loadCustomIelts();
   const sp = await searchParams;
   const part = sp.part === "1" ? 1 : sp.part === "2" ? 2 : null;
   const topic = (SPEAK_TOPICS as readonly string[]).includes(sp.topic ?? "") ? (sp.topic as SpeakTopic) : null;

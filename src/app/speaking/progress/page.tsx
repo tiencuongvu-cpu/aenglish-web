@@ -8,6 +8,7 @@ import { fmtDate } from "@/lib/format";
 import { setTitle } from "@/lib/speaking";
 import { BAND9_HABITS } from "@/lib/speaking/rubric";
 import { MODE_LABEL, SPEAK_CRITERIA, SPEAK_LABEL, SPEAK_SHORT, type SpeakAttempt, type SpeakCriterion } from "@/lib/speaking/types";
+import { loadCustomIelts } from "@/lib/ielts-custom";
 
 export const metadata = { title: "My IELTS Speaking progress", robots: { index: false } };
 type Row = Pick<SpeakAttempt, "id" | "mode" | "set_id" | "overall" | "fc" | "lr" | "gra" | "pr" | "engine" | "created_at">;
@@ -16,6 +17,7 @@ const avg = (xs: number[]) => (xs.length ? Math.round((xs.reduce((a, b) => a + b
 export default async function SpeakingProgress() {
   const gate = await membersGate("Speaking");
   if (gate) return gate;
+  await loadCustomIelts();
   const session = await getSessionProfile();
   const supabase = session.supabase;
   // Students waiting for approval are treated like visitors.

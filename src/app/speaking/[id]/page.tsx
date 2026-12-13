@@ -12,12 +12,17 @@ import { WritingShell } from "@/components/writing/parts";
 import { getSessionProfile, isMember } from "@/lib/auth";
 import { fmtDate } from "@/lib/format";
 import { getSet, neighbours, PART_RUBRIC } from "@/lib/speaking";
+import { isCustomItem } from "@/lib/writing";
+import { draftItem } from "@/lib/ielts-custom";
+import DraftBanner from "@/components/admin/DraftBanner";
 import { ANSWER_METHODS } from "@/lib/speaking/rubric";
-import type { SpeakQuestion } from "@/lib/speaking/types";
+import type { SpeakQuestion, SpeakSet } from "@/lib/speaking/types";
+import { loadCustomIelts } from "@/lib/ielts-custom";
 
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
+  await loadCustomIelts();
   const s = getSet((await params).id);
   if (!s) return { title: "IELTS Speaking" };
   return {
@@ -92,9 +97,13 @@ function QuestionBlock({ x, n, study, part, extra }: { x: SpeakQuestion; n: numb
 export default async function SpeakingSetPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ task?: string }> }) {
   const gate = await membersGate("Speaking");
   if (gate) return gate;
-  const s = getSet((await params).id);
-  if (!s) notFound();
+  await loadCustomIelts();
+  const id = (await params).id;
   const session = await getSessionProfile();
+  // The admin can open a draft set (not yet published) to check it.
+  const draft = !getSet(id) && isCustomItem(id) && session.profile?.role === "admin" ? await draftItem(session.supabase, id) : null;
+  const s = getSet(id) ?? ((draft?.data as SpeakSet | undefined) ?? null);
+  if (!s) notFound();
   const supabase = session.supabase;
   // Students waiting for approval are treated like visitors.
   const user = isMember(session.profile) ? session.user : null;
@@ -103,7 +112,7 @@ export default async function SpeakingSetPage({ params, searchParams }: { params
     ? await supabase.from("speaking_attempts").select("id, overall, fc, lr, gra, pr, engine, created_at").eq("user_id", user.id).eq("set_id", s.id).order("created_at", { ascending: false })
     : { data: null };
   const attempts = (data ?? []) as { id: string; overall: number; fc: number; lr: number; gra: number; pr: number; engine: string; created_at: string }[];
-  const { prev, next } = neighbours(s);
+  const { prev, next } = draft ? { prev: null, next: null } : neighbours(s);
 
   const steps: RoomStep[] =
     s.part === 1
@@ -119,6 +128,7 @@ export default async function SpeakingSetPage({ params, searchParams }: { params
             <Link href="/speaking" className="hover:text-ink">IELTS Speaking</Link> › <Link href={`/speaking?part=${s.part}`} className="hover:text-ink">{s.part === 1 ? "Part 1" : "Parts 2 & 3"}</Link> › {s.title}
           </nav>
 
+          {draft && <DraftBanner id={s.id} published={draft.published} />}
           <section className="card-pop space-y-5 p-5 sm:p-8">
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div>

@@ -22,12 +22,14 @@ import {
   resetPassword,
   updateStudentName,
 } from "../../actions";
+import { loadCustomIelts } from "@/lib/ielts-custom";
 
 type Student = { id: string; full_name: string; username: string | null };
 
 export default async function ClassPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const { supabase, profile } = await requireRole("teacher");
+  await loadCustomIelts();
 
   const { data: cls } = await supabase.from("classes").select("*").eq("id", id).single();
   if (!cls) notFound();

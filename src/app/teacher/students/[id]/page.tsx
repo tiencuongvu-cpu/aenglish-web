@@ -10,6 +10,7 @@ import { firstName, fmtDate } from "@/lib/format";
 import type { ProgressSummary } from "@/lib/progress/summary";
 import { setTitle } from "@/lib/speaking";
 import { getPrompt } from "@/lib/writing";
+import { loadCustomIelts } from "@/lib/ielts-custom";
 
 export const metadata = { title: "Student progress", robots: { index: false } };
 const NOTE_STYLE: Record<string, [string, string]> = { praise: ["🎉 Praise", "bg-lime-100"], advice: ["💡 Advice", "bg-sky-100"], reminder: ["⏰ Reminder", "bg-butter-100"] };
@@ -17,6 +18,7 @@ const NOTE_STYLE: Record<string, [string, string]> = { praise: ["🎉 Praise", "
 export default async function StudentProgressForTeacher({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const { supabase, profile, user } = await requireRole("teacher");
+  await loadCustomIelts();
   const { data: st } = await supabase.from("profiles").select("id, full_name, username, role").eq("id", id).maybeSingle();
   if (!st || st.role !== "student") notFound();
 

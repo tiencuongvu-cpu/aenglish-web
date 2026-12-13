@@ -10,6 +10,8 @@ type Who = "loading" | "guest" | "student" | "pending" | "other";
 type Ctx = {
   who: Who;
   result: Result | null;
+  words: Set<string>;
+  toggleWord: (word: string) => Promise<string | null>;
   save: (ex: number, answers: unknown[]) => Promise<{ ok: boolean; part?: Part; error?: string }>;
 };
 
@@ -27,6 +29,7 @@ export function hasLoginCookie() {
 export function LessonProgressProvider({ slug, children }: { slug: string; children: ReactNode }) {
   const [who, setWho] = useState<Who>("loading");
   const [result, setResult] = useState<Result | null>(null);
+  const [words, setWords] = useState<Set<string>>(new Set());
 
   useEffect(() => {
     if (!hasLoginCookie()) {
@@ -38,6 +41,7 @@ export function LessonProgressProvider({ slug, children }: { slug: string; child
       .then((d) => {
         setWho(!d.signedIn ? "guest" : d.member ? "student" : d.pending && d.role === "student" ? "pending" : "other");
         setResult(d.result ?? null);
+        setWords(new Set(d.words ?? []));
       })
       .catch(() => setWho("guest"));
   }, [slug]);
@@ -57,7 +61,24 @@ export function LessonProgressProvider({ slug, children }: { slug: string; child
     [slug],
   );
 
-  return <LessonCtx.Provider value={{ who, result, save }}>{children}</LessonCtx.Provider>;
+  const toggleWord = useCallback(
+    async (word: string) => {
+      const has = words.has(word);
+      setWords((w) => { const n = new Set(w); if (has) n.delete(word); else n.add(word); return n; });
+      try {
+        const r = await fetch("/api/words", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: has ? "remove" : "add", slug, word }) });
+        if (r.ok) return null;
+        const d = await r.json().catch(() => ({}));
+        throw new Error(d.error ?? "Could not save the word.");
+      } catch (e) {
+        setWords((w) => { const n = new Set(w); if (has) n.add(word); else n.delete(word); return n; });
+        return (e as Error).message;
+      }
+    },
+    [slug, words],
+  );
+
+  return <LessonCtx.Provider value={{ who, result, save, words, toggleWord }}>{children}</LessonCtx.Provider>;
 }
 
 export const useLessonProgress = () => useContext(LessonCtx);

@@ -34,7 +34,7 @@ export default async function LessonPage({ post }: { post: Post }) {
   const listenText = readingText(blocks);
   const exerciseCount = exercisesOf(blocks).length;
   // Only published lessons save scores (drafts and previews are for the teacher).
-  const saves = post.published && !isNote && exerciseCount > 0;
+  const saves = post.published && !isNote && (exerciseCount > 0 || blocks.some((b) => b.type === "vocab"));
 
   return (
     <>

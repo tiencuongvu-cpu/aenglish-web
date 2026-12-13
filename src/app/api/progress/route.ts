@@ -11,6 +11,7 @@ import { getSessionProfile, isMember } from "@/lib/auth";
 import { publishedPosts } from "@/lib/content/cache";
 import { getSettings } from "@/lib/content/settings";
 import { levelFromScore } from "@/lib/content/site";
+import { parseLesson } from "@/lib/lesson";
 import { exercisePoints, exercisesOfBody, gradeExercise, logStudy, type LessonResult, type PartResult } from "@/lib/progress/study";
 import { handInLesson } from "@/lib/ielts-tasks";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
@@ -34,8 +35,13 @@ export async function GET(req: Request) {
   }
   const slug = String(url.searchParams.get("slug") ?? "").slice(0, 200);
   if (!slug) return bad("Which lesson?");
-  const { data } = await supabase.from("lesson_results").select("parts, score, total, done_parts, all_parts, updated_at").eq("student_id", profile.id).eq("slug", slug).maybeSingle();
-  return NextResponse.json({ ...base, result: data ?? null }, noStore);
+  const post = (await publishedPosts()).find((p) => p.slug === slug);
+  const vocab = post ? parseLesson(post.body).flatMap((b) => (b.type === "vocab" ? b.items.map((v) => v.word) : [])) : [];
+  const [{ data }, { data: words }] = await Promise.all([
+    supabase.from("lesson_results").select("parts, score, total, done_parts, all_parts, updated_at").eq("student_id", profile.id).eq("slug", slug).maybeSingle(),
+    vocab.length ? supabase.from("word_bank").select("word").eq("student_id", profile.id).in("word", vocab) : Promise.resolve({ data: [] as { word: string }[] }),
+  ]);
+  return NextResponse.json({ ...base, result: data ?? null, words: ((words ?? []) as { word: string }[]).map((w) => w.word) }, noStore);
 }
 
 type Body = { action?: string; slug?: string; ex?: number; answers?: unknown };

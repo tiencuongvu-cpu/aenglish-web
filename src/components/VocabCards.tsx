@@ -2,7 +2,9 @@
 
 import { useState } from "react";
 import type { VocabItem } from "@/lib/lesson";
+import Link from "next/link";
 import { SayButton } from "./Speak";
+import { useLessonProgress } from "./progress/LessonProgress";
 
 const TONES = ["bg-lime-100", "bg-sky-100", "bg-butter-100", "bg-lilac-100", "bg-tang-100", "bg-rose-100"];
 
@@ -10,6 +12,10 @@ const TONES = ["bg-lime-100", "bg-sky-100", "bg-butter-100", "bg-lilac-100", "bg
 export default function VocabCards({ items }: { items: VocabItem[] }) {
   const [open, setOpen] = useState<Set<number>>(new Set());
   const allOpen = open.size === items.length;
+  const ctx = useLessonProgress();
+  const [msg, setMsg] = useState<string | null>(null);
+  const canSave = ctx?.who === "student";
+  const saved = items.filter((v) => ctx?.words.has(v.word)).length;
   return (
     <div data-vocab className="not-prose my-8">
       <div className="mb-4 flex items-center justify-between gap-3">
@@ -33,6 +39,19 @@ export default function VocabCards({ items }: { items: VocabItem[] }) {
                   {v.word}
                 </button>
                 <SayButton text={v.word} />
+                {canSave && (
+                  <button
+                    type="button"
+                    onClick={() => ctx!.toggleWord(v.word).then(setMsg)}
+                    className={`flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-full border border-line text-base transition ${ctx!.words.has(v.word) ? "bg-tang-500" : "bg-white hover:bg-butter-300"}`}
+                    aria-pressed={ctx!.words.has(v.word)}
+                    aria-label={ctx!.words.has(v.word) ? `Remove "${v.word}" from my words` : `Save "${v.word}" to my words`}
+                    title={ctx!.words.has(v.word) ? "Saved to My words" : "Save to My words"}
+                    data-save-word={v.word}
+                  >
+                    {ctx!.words.has(v.word) ? "★" : "☆"}
+                  </button>
+                )}
               </div>
               {/* Both parts are always in the page (good for search engines); only one is shown. */}
               <div className="mt-2 space-y-1.5 text-[15px]" hidden={!shown} data-meaning>
@@ -44,6 +63,12 @@ export default function VocabCards({ items }: { items: VocabItem[] }) {
           );
         })}
       </div>
+      {canSave && (
+        <p className="mt-3 text-sm text-mute" data-word-note>
+          {msg ? <span className="font-bold text-rose-600">{msg}</span> : saved ? <>★ {saved} saved. Review them in <Link href="/student/words" className="font-bold text-brand-600 underline">My words</Link>.</> : "Tap ☆ to save a word to My words and review it later."}
+        </p>
+      )}
+      {ctx?.who === "guest" && <p className="mt-3 text-sm text-mute"><Link href="/login" className="font-bold text-brand-600 underline">Log in</Link> to save words and review them later.</p>}
     </div>
   );
 }

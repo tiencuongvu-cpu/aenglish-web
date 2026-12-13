@@ -39,6 +39,7 @@ export default async function AdminHome() {
     ["/admin/posts/new?kind=blog", "Write a study tip", "💡"],
     ["/admin/site#home", "Change the home page text", "✏️"],
     ["/admin/site#word", "Change the word of the week", "🔤"],
+    ["/admin/progress", "See who studied this week", "📈"],
     ["/admin/game", "Check the Pig Talk board", "🐷"],
   ];
 

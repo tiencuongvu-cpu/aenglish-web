@@ -1,17 +1,53 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { hasLoginCookie, LEVEL_KEY } from "@/components/progress/LessonProgress";
 import type { Level, TestQ } from "@/lib/content/settings";
 import { levelFromScore } from "@/lib/content/site";
 import { levelColor } from "@/lib/format";
 
 /** Free level check (A1–C2), one question at a time. */
 
-export default function LevelTest({ questions: LEVEL_TEST, levels: LEVEL_INFO }: { questions: TestQ[]; levels: Level[] }) {
+type Pick = { slug: string; title: string; excerpt: string | null };
+
+export default function LevelTest({ questions: LEVEL_TEST, levels: LEVEL_INFO, picks = {} }: { questions: TestQ[]; levels: Level[]; picks?: Record<string, Pick[]> }) {
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<number[]>([]);
+  const [saved, setSaved] = useState<"no" | "saving" | "saved" | "later" | "guest">("no");
+  const sent = useRef(false);
   const done = step >= LEVEL_TEST.length;
+
+  // Save the result: in the student's account if signed in, otherwise in this browser until they log in.
+  useEffect(() => {
+    if (!done || sent.current) return;
+    sent.current = true;
+    const keep = () => {
+      try {
+        localStorage.setItem(LEVEL_KEY, JSON.stringify({ answers, at: Date.now() }));
+      } catch {}
+    };
+    if (!hasLoginCookie()) {
+      keep();
+      setSaved("guest");
+      return;
+    }
+    setSaved("saving");
+    fetch("/api/progress", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "level", answers }) })
+      .then((r) => {
+        if (r.ok) {
+          localStorage.removeItem(LEVEL_KEY);
+          setSaved("saved");
+        } else {
+          keep();
+          setSaved(r.status === 401 ? "guest" : "later");
+        }
+      })
+      .catch(() => {
+        keep();
+        setSaved("later");
+      });
+  }, [done, answers]);
   const score = answers.filter((a, i) => a === LEVEL_TEST[i].a).length;
 
   if (done) {
@@ -37,9 +73,30 @@ export default function LevelTest({ questions: LEVEL_TEST, levels: LEVEL_INFO }:
           ))}
         </ul>
         <p className="mt-5 text-sm text-mute">This quick check looks at grammar and vocabulary only. Your teacher will confirm your level in the first lesson.</p>
+        {saved === "saved" && <p className="mt-4 rounded-2xl bg-lime-100 p-3 text-sm font-bold" data-level-saved>✓ Saved to your progress. Your teacher can see it too.</p>}
+        {saved === "guest" && <p className="mt-4 rounded-2xl bg-butter-100 p-3 text-sm font-semibold">We keep this result in your browser. Create an account or log in and it is saved to your progress, so your teacher can see it.</p>}
+        {(picks[code] ?? []).length > 0 && (
+          <div className="mt-7">
+            <p className="font-display text-xl font-bold">Start with these {code} lessons</p>
+            <ul className="mt-3 grid gap-3 sm:grid-cols-3">
+              {picks[code].map((p) => (
+                <li key={p.slug}>
+                  <Link href={`/library/${p.slug}`} prefetch={false} className="block h-full rounded-2xl border border-line bg-white p-4 transition hover:-translate-y-0.5 hover:bg-lime-100">
+                    <p className="font-bold leading-snug">{p.title}</p>
+                    {p.excerpt && <p className="mt-1 line-clamp-2 text-xs text-mute">{p.excerpt}</p>}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         <div className="mt-7 flex flex-wrap gap-3">
-          <Link href="/join" className="btn btn-accent btn-lg">Create my free account</Link>
-          <button type="button" className="btn-ghost btn-lg" onClick={() => { setStep(0); setAnswers([]); }}>Take it again</button>
+          {saved === "saved" ? (
+            <Link href="/student" className="btn btn-accent btn-lg">Go to my dashboard</Link>
+          ) : (
+            <Link href="/join" className="btn btn-accent btn-lg">Create my free account</Link>
+          )}
+          <button type="button" className="btn-ghost btn-lg" onClick={() => { sent.current = false; setSaved("no"); setStep(0); setAnswers([]); }}>Take it again</button>
         </div>
       </div>
     );

@@ -10,6 +10,8 @@ import { parseLesson, readingText } from "@/lib/lesson";
 import { KIND_LABEL, postDate, readingMinutes, type Post } from "@/lib/posts";
 import { publishedPosts } from "@/lib/content/cache";
 import { TOPIC_LABEL, topicsOf } from "@/lib/topics";
+import { exercisesOf } from "@/lib/progress/study";
+import { LessonProgressProvider, LessonScoreCard } from "@/components/progress/LessonProgress";
 
 async function getRelated(post: Post) {
   const list = (await publishedPosts()).filter((p) => p.id !== post.id).slice(0, 60);
@@ -30,6 +32,9 @@ export default async function LessonPage({ post }: { post: Post }) {
   const sections = blocks.flatMap((b) => (b.type === "h2" ? [b] : []));
   const isNote = post.kind === "shoutout";
   const listenText = readingText(blocks);
+  const exerciseCount = exercisesOf(blocks).length;
+  // Only published lessons save scores (drafts and previews are for the teacher).
+  const saves = post.published && !isNote && exerciseCount > 0;
 
   return (
     <>
@@ -72,6 +77,7 @@ export default async function LessonPage({ post }: { post: Post }) {
           </div>
         </header>
 
+        <Saves on={saves} slug={post.slug}>
         <div className="container-x grid gap-12 py-12 lg:grid-cols-[minmax(0,1fr)_300px]">
           <article id="top" className="max-w-[46rem] scroll-mt-28">
             {!isNote && listenText && (
@@ -83,6 +89,7 @@ export default async function LessonPage({ post }: { post: Post }) {
           </article>
 
           <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
+            {saves && <LessonScoreCard exercises={exerciseCount} />}
             {sections.length > 1 && (
               <nav className="rounded-3xl border border-line bg-white p-6" aria-label="In this lesson">
                 <p className="font-display text-lg font-bold">In this lesson</p>
@@ -103,6 +110,7 @@ export default async function LessonPage({ post }: { post: Post }) {
             </div>
           </aside>
         </div>
+        </Saves>
 
         {related.length > 0 && (
           <section className="border-t border-line bg-paper-2 py-16">
@@ -120,4 +128,8 @@ export default async function LessonPage({ post }: { post: Post }) {
       <SiteFooter />
     </>
   );
+}
+
+function Saves({ on, slug, children }: { on: boolean; slug: string; children: React.ReactNode }) {
+  return on ? <LessonProgressProvider slug={slug}>{children}</LessonProgressProvider> : <>{children}</>;
 }

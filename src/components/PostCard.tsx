@@ -1,5 +1,6 @@
 import Link from "next/link";
 import LevelChip from "./LevelChip";
+import DoneBadge from "./progress/DoneBadge";
 import { KIND_LABEL, postDate, readingMinutes, type Post } from "@/lib/posts";
 
 const NOTES = ["bg-butter-300", "bg-lime-300", "bg-sky-300", "bg-lilac-300"];
@@ -32,6 +33,7 @@ export default function PostCard({ post, index = 0 }: { post: Post; index?: numb
       <div className="flex flex-wrap items-center gap-2">
         <span className={`badge ${KIND_STYLE[post.kind]}`}>{KIND_LABEL[post.kind]}</span>
         {post.level && <LevelChip level={post.level} className="border px-2 py-0.5" />}
+        {post.kind !== "blog" && <span className="ml-auto"><DoneBadge slug={post.slug} /></span>}
       </div>
       <h3 className="mt-4 font-display text-[22px] leading-snug font-bold tracking-tight text-ink group-hover:text-brand-700">{post.title}</h3>
       {post.excerpt && <p className="mt-2.5 text-sm leading-6 text-mute">{post.excerpt}</p>}

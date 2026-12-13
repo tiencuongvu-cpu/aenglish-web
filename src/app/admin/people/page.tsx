@@ -37,6 +37,12 @@ export default async function People({ searchParams }: { searchParams: Promise<{
   const waitingStudents = people.filter((p) => p.role === "student" && p.status === "pending");
   const classOptions = waitingStudents.length ? await loadClassOptions(supabase) : [];
   const admin = waitingStudents.length ? createAdminClient() : null;
+  // Level checks taken while waiting help to pick the right class.
+  const { data: checks } = waitingStudents.length
+    ? await supabase.from("level_checks").select("student_id, level, score, total").in("student_id", waitingStudents.map((p) => p.id)).order("taken_at", { ascending: false })
+    : { data: [] };
+  const levelOf = new Map<string, { level: string; score: number; total: number }>();
+  for (const c of (checks ?? []) as { student_id: string; level: string; score: number; total: number }[]) if (!levelOf.has(c.student_id)) levelOf.set(c.student_id, c);
   const emails = new Map<string, string>(
     admin
       ? await Promise.all(waitingStudents.map(async (p) => [p.id, (await admin.auth.admin.getUserById(p.id)).data?.user?.email ?? ""] as [string, string]))
@@ -61,7 +67,10 @@ export default async function People({ searchParams }: { searchParams: Promise<{
             <div key={p.id} className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-paper p-3">
               <div className="min-w-0">
                 <Link href={`/admin/people/${p.id}`} className="font-bold hover:underline">{p.full_name || "(no name)"}</Link>
-                <p className="text-xs text-mute">{emails.get(p.id) || "no email"} · signed up {relTime(p.created_at)}</p>
+                <p className="text-xs text-mute">
+                  {emails.get(p.id) || "no email"} · signed up {relTime(p.created_at)} ·{" "}
+                  {levelOf.get(p.id) ? <b className="text-ink">level check {levelOf.get(p.id)!.level} ({levelOf.get(p.id)!.score}/{levelOf.get(p.id)!.total})</b> : "no level check yet"}
+                </p>
               </div>
               <StudentApproval studentId={p.id} classes={classOptions} compact />
             </div>

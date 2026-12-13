@@ -2,9 +2,11 @@
 
 import { useState } from "react";
 import { sameAnswer, type GapItem } from "@/lib/lesson";
+import { ExerciseSaveLine, useExerciseSave } from "./progress/LessonProgress";
 
 /** IELTS-style sentence / summary completion: type the missing words, then check. */
-export default function GapFill({ items }: { items: GapItem[] }) {
+export default function GapFill({ items, ex }: { items: GapItem[]; ex?: number }) {
+  const saver = useExerciseSave(ex);
   const gapCount = items.reduce((n, it) => n + it.filter((p) => "answers" in p).length, 0);
   const [values, setValues] = useState<string[]>(() => Array(gapCount).fill(""));
   const [checked, setChecked] = useState(false);
@@ -56,18 +58,19 @@ export default function GapFill({ items }: { items: GapItem[] }) {
               {score}/{gaps.length} correct {score === gaps.length ? "🎉" : ""}
             </p>
             <p className="text-sm text-mute">Spelling counts in IELTS. Check the word limit in the instructions.</p>
-            <button type="button" className="btn-ghost ml-auto" onClick={() => { setChecked(false); setValues(Array(gapCount).fill("")); }}>
+            <button type="button" className="btn-ghost ml-auto" onClick={() => { setChecked(false); setValues(Array(gapCount).fill("")); saver.reset(); }}>
               Try again
             </button>
           </>
         ) : (
           <>
             <p className="text-sm font-semibold text-mute">{answered}/{gaps.length} filled in</p>
-            <button type="button" className="btn ml-auto" disabled={answered === 0} onClick={() => setChecked(true)}>
+            <button type="button" className="btn ml-auto" disabled={answered === 0} onClick={() => { setChecked(true); saver.check(values); }}>
               Check my answers
             </button>
           </>
         )}
+        <ExerciseSaveLine ex={ex} state={saver.state} />
       </div>
     </div>
   );

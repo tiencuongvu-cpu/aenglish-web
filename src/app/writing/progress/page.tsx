@@ -1,3 +1,4 @@
+import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import { BandPill, CRIT_STYLE, WritingShell, WritingTabs } from "@/components/writing/parts";
 import { getSessionProfile, isMember } from "@/lib/auth";
@@ -34,6 +35,8 @@ function BandTrend({ rows }: { rows: Row[] }) {
 const avg = (xs: number[]) => (xs.length ? Math.round((xs.reduce((a, b) => a + b, 0) / xs.length) * 10) / 10 : null);
 
 export default async function WritingProgress() {
+  const gate = await membersGate("Writing");
+  if (gate) return gate;
   const session = await getSessionProfile();
   const supabase = session.supabase;
   // Students waiting for approval see the bank like visitors.

@@ -9,11 +9,17 @@ const WHAT = {
   Downloads: { eyebrow: "Downloads", opens: "Downloads open", title: "Sign in to download the IELTS books" },
 } as const;
 
-/** IELTS Writing, Speaking and the downloadable books are for signed-in members only (Vu's rule, 2026-12-11). */
-export default async function MembersOnly({ skill, children }: { skill: keyof typeof WHAT; children: React.ReactNode }) {
+/**
+ * IELTS Writing, Speaking and the downloadable books are for signed-in members only (Vu's rule, 2026-12-11).
+ * Every page in those areas starts with `const gate = await membersGate("Writing"); if (gate) return gate;`.
+ * It must be the page itself that stops: Next.js renders a page even when its layout hides it, so a
+ * gate in the layout alone still sent visitors the whole hidden page (up to 400 KB of Band 9 answers).
+ * Returns null for members, otherwise the sign-in (or waiting-for-approval) card.
+ */
+export async function membersGate(skill: keyof typeof WHAT): Promise<React.ReactElement | null> {
   const w = WHAT[skill];
   const { user, profile } = await getSessionProfile();
-  if (user && isMember(profile)) return <>{children}</>;
+  if (user && isMember(profile)) return null;
   if (user) {
     // Signed in but still waiting for the teacher's approval.
     return (

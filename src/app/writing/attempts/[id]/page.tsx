@@ -1,3 +1,4 @@
+import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import RemarkButton from "@/components/writing/RemarkButton";
@@ -13,6 +14,8 @@ import { CRITERIA, CRITERION_LABEL, CRITERION_SHORT, type Attempt } from "@/lib/
 export const metadata = { title: "Your IELTS Writing feedback", robots: { index: false } };
 
 export default async function AttemptPage({ params }: { params: Promise<{ id: string }> }) {
+  const gate = await membersGate("Writing");
+  if (gate) return gate;
   const { id } = await params;
   const session = await getSessionProfile();
   const supabase = session.supabase;

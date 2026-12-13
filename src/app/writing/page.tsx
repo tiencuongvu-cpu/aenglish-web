@@ -1,3 +1,4 @@
+import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import { BandPill, PromptTags, WritingShell, WritingTabs } from "@/components/writing/parts";
 import { getSessionProfile, isMember } from "@/lib/auth";
@@ -18,6 +19,8 @@ function href(sp: SP, patch: Partial<SP>) {
 }
 
 export default async function WritingHub({ searchParams }: { searchParams: Promise<SP> }) {
+  const gate = await membersGate("Writing");
+  if (gate) return gate;
   const sp = await searchParams;
   const task = sp.task === "1" ? 1 : sp.task === "2" ? 2 : null;
   const typeList: readonly QType[] = task === 1 ? TASK1_TYPES : task === 2 ? TASK2_TYPES : [...TASK1_TYPES, ...TASK2_TYPES];

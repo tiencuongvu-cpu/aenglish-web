@@ -4,6 +4,17 @@ const nextConfig: NextConfig = {
   // Always written into the browser code (empty on the live site), so the build can leave the
   // demo data out of the JavaScript that phones download.
   env: { NEXT_PUBLIC_DEMO_MODE: process.env.NEXT_PUBLIC_DEMO_MODE ?? "" },
+  // Plain /library (no filter or search) is served from the ready-made /lesson-index page.
+  async rewrites() {
+    const none = (key: string) => ({ type: "query" as const, key });
+    return {
+      beforeFiles: [
+        { source: "/library", destination: "/lesson-index", missing: [none("type"), none("level"), none("topic"), none("q")] },
+      ],
+      afterFiles: [],
+      fallback: [],
+    };
+  },
   // Old Vietnamese addresses keep working and point to the new English pages.
   async redirects() {
     return [

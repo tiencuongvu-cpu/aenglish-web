@@ -1,3 +1,4 @@
+import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import BandTrend from "@/components/BandTrend";
 import { SCRIT_STYLE, SpeakBand, SpeakingTabs } from "@/components/speaking/parts";
@@ -13,6 +14,8 @@ type Row = Pick<SpeakAttempt, "id" | "mode" | "set_id" | "overall" | "fc" | "lr"
 const avg = (xs: number[]) => (xs.length ? Math.round((xs.reduce((a, b) => a + b, 0) / xs.length) * 10) / 10 : null);
 
 export default async function SpeakingProgress() {
+  const gate = await membersGate("Speaking");
+  if (gate) return gate;
   const session = await getSessionProfile();
   const supabase = session.supabase;
   // Students waiting for approval are treated like visitors.

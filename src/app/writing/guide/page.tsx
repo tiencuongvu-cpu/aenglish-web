@@ -1,3 +1,4 @@
+import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import { CRIT_STYLE, WritingShell, WritingTabs } from "@/components/writing/parts";
 import { getSessionProfile, isMember } from "@/lib/auth";
@@ -22,6 +23,8 @@ const WORKED = {
 };
 
 export default async function WritingGuide({ searchParams }: { searchParams: Promise<{ task?: string }> }) {
+  const gate = await membersGate("Writing");
+  if (gate) return gate;
   const task = (await searchParams).task === "1" ? 1 : 2;
   const session = await getSessionProfile();
   const user = isMember(session.profile) ? session.user : null;

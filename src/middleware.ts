@@ -38,10 +38,11 @@ export async function middleware(request: NextRequest) {
     },
   );
 
-  // Refreshes the session cookie when needed. getClaims() verifies the token locally when the project
-  // uses JWT signing keys (no network call); otherwise it asks Supabase Auth like getUser() did.
-  const { data } = await supabase.auth.getClaims();
-  const user = data?.claims?.sub ?? null;
+  // Refreshes the session cookie only when the login token is about to expire. getSession() reads the
+  // cookie and calls Supabase only to refresh, so most clicks (and the many link prefetches each page
+  // makes) no longer wait for Supabase Auth. Pages still verify the login themselves (getSessionProfile).
+  const { data } = await supabase.auth.getSession();
+  const user = data.session?.access_token ? true : null;
 
   if (!user && isPrivate) {
     const url = request.nextUrl.clone();

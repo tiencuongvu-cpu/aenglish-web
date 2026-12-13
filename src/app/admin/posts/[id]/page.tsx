@@ -39,10 +39,10 @@ word :: meaning :: example sentence from the story
   shoutout: { title: "", level: null, excerpt: "", body: "Write a few warm sentences about what this student achieved and how they did it." },
 };
 
-export default async function EditPost({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ kind?: string; saved?: string }> }) {
+export default async function EditPost({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ kind?: string; saved?: string; ai?: string }> }) {
   const { supabase } = await requireRole("admin");
   const { id } = await params;
-  const { kind = "news", saved } = await searchParams;
+  const { kind = "news", saved, ai } = await searchParams;
   let post: EditablePost;
   if (id === "new") {
     const k = TEMPLATES[kind] ? kind : "news";
@@ -60,6 +60,11 @@ export default async function EditPost({ params, searchParams }: { params: Promi
           <Link href="/admin/posts" className="text-sm font-bold text-mute hover:text-ink">← All posts</Link>
           <h1 className="h1 mt-2">{id === "new" ? "New post" : "Edit post"}</h1>
           {saved && <p className="mt-2 font-semibold text-lime-700">Saved.</p>}
+          {ai && !post.published && (
+            <p className="mt-3 max-w-2xl rounded-xl border-2 border-ink bg-butter-300 p-3 text-sm">
+              <strong>AI draft.</strong> Read it all before you publish: check the facts and names, the right answers (x), the gap-fill answers and the Task 1 table. Use Preview to see it as students will. Tick &quot;Show on the website&quot; and save when it is ready.
+            </p>
+          )}
         </div>
         {id !== "new" && (
           <div className="flex gap-2">

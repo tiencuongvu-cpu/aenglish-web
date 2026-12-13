@@ -58,7 +58,18 @@ export default async function StudentAssignment({ params }: { params: Promise<{ 
           </section>
         )}
 
-        {a.ielts_kind && a.ielts_item ? (
+        {a.ielts_kind === "lesson" && a.ielts_item ? (
+          <section className="card-pop space-y-3">
+            <h2 className="h2">{sub ? "Your lesson score has been handed in" : "Do this lesson"}</h2>
+            <p className="text-ink-2">
+              {sub
+                ? `Your best score so far is ${sub.score ?? "–"} out of ${a.max_score}. ${sub.graded_at ? "Your teacher has marked it." : "You can redo any exercise to improve it until your teacher marks it."}`
+                : "Open the lesson and do every exercise. Press “Check” after each one: your best score is sent to your teacher automatically."}
+            </p>
+            {sub?.text_answer && <p className="rounded-2xl bg-paper p-3 text-sm whitespace-pre-wrap">{sub.text_answer}</p>}
+            <Link href={`/library/${a.ielts_item}`} className="btn btn-accent">{sub ? "Open the lesson again" : "Start the lesson"}</Link>
+          </section>
+        ) : a.ielts_kind && a.ielts_item ? (
           <section className="card-pop space-y-3">
             <h2 className="h2">{sub ? "Your answer has been handed in" : "Do this IELTS task"}</h2>
             <p className="text-ink-2">

@@ -12,6 +12,7 @@ import { publishedPosts } from "@/lib/content/cache";
 import { getSettings } from "@/lib/content/settings";
 import { levelFromScore } from "@/lib/content/site";
 import { exercisePoints, exercisesOfBody, gradeExercise, logStudy, type LessonResult, type PartResult } from "@/lib/progress/study";
+import { handInLesson } from "@/lib/ielts-tasks";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
@@ -107,5 +108,6 @@ export async function POST(req: Request) {
     return bad("Your score could not be saved. Please try again.", 500);
   }
   await logStudy(admin, user.id, "lesson", slug);
+  await handInLesson(admin, user.id, slug, row);
   return NextResponse.json({ saved: true, part: parts[ex], score: row.score, total: row.total, done_parts: row.done_parts, all_parts: row.all_parts });
 }

@@ -40,6 +40,9 @@ alter table public.assignments add constraint assignments_ielts_kind_check
 alter table public.assignments drop constraint if exists assignments_ielts_item_check;
 alter table public.assignments add constraint assignments_ielts_item_check
   check (ielts_item is null or char_length(ielts_item) between 1 and 200);
+alter table public.submissions drop constraint if exists submissions_attempt_path_check;
+alter table public.submissions add constraint submissions_attempt_path_check
+  check (attempt_path is null or char_length(attempt_path) <= 300);
 
 -- 3) class_emails: every email a teacher sends to a student from the website (task notices,
 --    reminders, feedback). Used for the "sent" marks and a fair daily limit. Only the website

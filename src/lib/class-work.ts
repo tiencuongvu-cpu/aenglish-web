@@ -1,0 +1,186 @@
+/**
+ * Class work helpers (server only): what a task is about, AI-drafted task notes and feedback
+ * comments, and emails to students. The AI is the shared free one (Gemini or Groq); when it is
+ * busy or not set up, a clear ready-made text is written instead, so the buttons always work.
+ */
+import { z } from "zod";
+import { aiProviders, askJson, takeBudget } from "@/lib/ai/chat";
+import { publishedPosts } from "@/lib/content/cache";
+import { ieltsHref } from "@/lib/ielts-links";
+import { sendMail } from "@/lib/mail";
+import { getSet, mockSet, setTitle } from "@/lib/speaking";
+import { getPrompt, TASK_RUBRIC } from "@/lib/writing";
+import { SKILL_LABEL } from "@/lib/format";
+
+const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
+const STUDENT_DOMAIN = process.env.STUDENT_EMAIL_DOMAIN || "students.aenglish.online";
+export const hasRealEmail = (email: string | null | undefined) => !!email && email.includes("@") && !email.endsWith(`@${STUDENT_DOMAIN}`);
+export const emailDailyLimit = () => Number(process.env.CLASS_EMAIL_DAILY_LIMIT ?? 200) || 0;
+
+export type TaskInfo = { kind: "lesson" | "writing" | "speaking" | "other"; title: string; what: string; href: string | null; level: string | null };
+
+/** What a class task is (title, a short description for the AI, and where students open it). */
+export async function describeTask(a: { title: string; instructions?: string | null; skill: string; ielts_kind?: string | null; ielts_item?: string | null }): Promise<TaskInfo> {
+  if (a.ielts_kind === "lesson" && a.ielts_item) {
+    const post = (await publishedPosts()).find((p) => p.slug === a.ielts_item);
+    const sections = post ? [...post.body.matchAll(/^## (.+)$/gm)].map((m) => m[1]).join(", ") : "";
+    return { kind: "lesson", title: post?.title ?? a.title, what: `Library lesson "${post?.title ?? a.title}" (level ${post?.level ?? "?"}). ${post?.excerpt ?? ""} Sections: ${sections}.`, href: `/library/${a.ielts_item}`, level: post?.level ?? null };
+  }
+  if (a.ielts_kind === "writing" && a.ielts_item) {
+    const p = getPrompt(a.ielts_item);
+    return {
+      kind: "writing",
+      title: p ? `IELTS Writing Task ${p.task}: ${p.title}` : a.title,
+      what: p ? `IELTS Academic Writing Task ${p.task}. ${p.prompt} ${TASK_RUBRIC[p.task].after.join(" ")} The page has a plan, two Band 9 samples with notes and Language to remember; the AI examiner marks the answer.` : a.title,
+      href: ieltsHref("writing", a.ielts_item),
+      level: null,
+    };
+  }
+  if (a.ielts_kind === "speaking" && a.ielts_item) {
+    const s = a.ielts_item.startsWith("mock-") ? null : getSet(a.ielts_item);
+    const m = a.ielts_item.startsWith("mock-") ? mockSet(a.ielts_item) : null;
+    const what = s
+      ? s.part === 1
+        ? `IELTS Speaking Part 1 on "${s.title}": ${s.questions.map((q) => q.q).join(" ")}`
+        : `IELTS Speaking Part 2 card "${s.cue} You should say: ${s.points.join("; ")}; ${s.explain}" followed by Part 3 questions.`
+      : m
+        ? `A full IELTS Speaking mock test: Part 1 on ${m.p1.title}, Part 2 card "${m.p2.cue}", and Part 3.`
+        : a.title;
+    return { kind: "speaking", title: `IELTS Speaking: ${setTitle(a.ielts_item)}`, what: `${what} Students answer aloud; the AI examiner marks it.`, href: ieltsHref("speaking", a.ielts_item), level: null };
+  }
+  return { kind: "other", title: a.title, what: `${SKILL_LABEL[a.skill] ?? a.skill} task: ${a.title}. ${a.instructions ?? ""}`, href: null, level: null };
+}
+
+const NoteSchema = z.object({ text: z.string().min(20).max(1600) });
+const SYSTEM = `You help Aenglish teachers (teacher An's English school for Vietnamese learners) write short messages to students. Write warm, clear, simple English (about B1 level), no emojis except at most one, no markdown headings, no Vietnamese. Never invent facts about the student. Reply with ONE JSON object only.`;
+
+/** A note for students when a task is set: what to do, how, and what a good answer looks like. */
+export async function draftTaskNote(t: TaskInfo, ctx: { className: string; classLevel: string; due: string | null; teacher: string }): Promise<{ text: string; ai: boolean }> {
+  const fallback = () => {
+    const due = ctx.due ? ` by ${ctx.due}` : "";
+    if (t.kind === "lesson")
+      return `Please study the lesson "${t.title}"${due}. Read the story carefully, learn the key words, then do every exercise: the quiz, the gap fills and the IELTS Reading questions. Press "Check" after each one; your best score is sent to me automatically. Finish with the speaking and writing practice at the end. Good luck!`;
+    if (t.kind === "writing")
+      return `Please do this IELTS Writing task${due}. First read the question and the plan, then study ONE of the Band 9 answers and its "Language to remember". Close the samples and write your own answer in the box (keep to the word count and the time). The AI examiner marks it and your answer is handed in automatically. Read the feedback and try one more time if you have time.`;
+    if (t.kind === "speaking")
+      return `Please do this IELTS Speaking practice${due}. Listen to each question, think for a few seconds, then answer aloud: give a direct answer, a reason and an example. Use a quiet room and speak clearly. The AI examiner marks your answers and they are handed in automatically. Afterwards, listen to the Band 9 answers and note two phrases you can use next time.`;
+    return `Please complete "${t.title}"${due}. Read the instructions carefully and hand in your work on the task page.`;
+  };
+  const providers = aiProviders({ gemini: 2000, groq: 900 });
+  if (!providers.length || !takeBudget("class-note", Number(process.env.CLASS_AI_DAILY_LIMIT ?? 60))) return { text: fallback(), ai: false };
+  const r = await askJson({
+    feature: "class-note",
+    system: SYSTEM,
+    user: `Write the instructions a teacher gives with this homework, addressed to the class ("you").
+Class: ${ctx.className} (level ${ctx.classLevel}). Teacher: ${ctx.teacher || "your teacher"}. Deadline: ${ctx.due ?? "none"}.
+The task: ${t.what.slice(0, 1500)}
+How the website works: ${t.kind === "lesson" ? "students press Check on each exercise; their best score goes to the teacher automatically." : t.kind === "other" ? "students hand in their work on the task page." : "the AI examiner marks the answer and it is handed in automatically; students may try again until the teacher marks it."}
+Write 60–110 words: one friendly opening line, 3–4 clear steps (as short sentences, each on a new line starting with "1.", "2."…), what a good answer includes, and a short encouraging close. Return {"text":""}.`,
+    schema: NoteSchema,
+    providers,
+    timeoutMs: 30_000,
+  });
+  return r ? { text: r.data.text.trim(), ai: true } : { text: fallback(), ai: false };
+}
+
+export type FeedbackContext = {
+  task: TaskInfo;
+  student: string;
+  score: number | null;
+  max: number;
+  answer: string;
+  examiner: string; // AI examiner summary / bands for IELTS answers
+  current: string; // what the teacher has typed so far
+};
+
+/** A feedback comment the teacher can edit: praise, one or two things to improve, one next step. */
+export async function draftFeedback(c: FeedbackContext): Promise<{ text: string; ai: boolean }> {
+  const first = c.student.trim().split(/\s+/).pop() || "there";
+  const fallback = () => {
+    const pct = c.score != null && c.max ? Math.round((c.score / c.max) * 100) : null;
+    const opener = pct == null ? `Thank you for your work, ${first}.` : pct >= 80 ? `Excellent work, ${first}!` : pct >= 60 ? `Good effort, ${first}.` : `Thank you for trying, ${first}. Let's keep working on this together.`;
+    const next =
+      c.task.kind === "writing"
+        ? "Next step: read the examiner's corrections, rewrite one paragraph using them, and compare it with the Band 9 sample."
+        : c.task.kind === "speaking"
+          ? "Next step: listen to the Band 9 answers, note two useful phrases, and record your answer again using them."
+          : c.task.kind === "lesson"
+            ? "Next step: redo the exercises you got wrong and learn the key words with their example sentences."
+            : "Next step: read my comments carefully and try the task again.";
+    return [opener, c.examiner ? `The AI examiner says: ${c.examiner.split(/(?<=\.)\s/)[0]}` : "", next].filter(Boolean).join(" ");
+  };
+  const providers = aiProviders({ gemini: 2000, groq: 1000 });
+  if (!providers.length || !takeBudget("class-feedback", Number(process.env.CLASS_AI_DAILY_LIMIT ?? 60))) return { text: fallback(), ai: false };
+  const r = await askJson({
+    feature: "class-feedback",
+    system: SYSTEM,
+    user: `Write the teacher's feedback comment to a student, addressed to them ("you"), first name ${first}.
+Task: ${c.task.what.slice(0, 900)}
+Score: ${c.score ?? "not marked yet"} out of ${c.max}.
+${c.examiner ? `The AI examiner's marking: ${c.examiner.slice(0, 1500)}` : ""}
+The student's work: """${c.answer.slice(0, 2500) || "(not shown)"}"""
+${c.current.trim() ? `The teacher has already written: """${c.current.slice(0, 600)}""" Keep its ideas and improve it.` : ""}
+Write 50–100 words: specific praise (quote one good thing if you can), the one or two most important things to improve (with a short example of a better version where useful), and one clear next step. Be honest and kind; do not repeat the score. Return {"text":""}.`,
+    schema: NoteSchema,
+    providers,
+    timeoutMs: 30_000,
+  });
+  return r ? { text: r.data.text.trim(), ai: true } : { text: fallback(), ai: false };
+}
+
+// ---------------------------------------------------------------- emails
+
+const esc = (s: string) => s.replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]!);
+const paras = (s: string) => s.split(/\n+/).filter(Boolean).map((p) => `<p style="margin:0 0 10px">${esc(p)}</p>`).join("");
+
+function layout(title: string, body: string, button?: [string, string]) {
+  return `<div style="font-family:Arial,sans-serif;max-width:560px;margin:0 auto;padding:24px;background:#fbf7ee;border:2px solid #1b1a2e;border-radius:16px;color:#1b1a2e">
+<p style="font-weight:bold;font-size:18px;margin:0 0 12px">A* English</p>
+<h1 style="font-size:22px;margin:0 0 12px">${esc(title)}</h1>
+${body}
+${button ? `<p style="margin:24px 0"><a href="${button[1]}" style="background:#4f46e5;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:bold">${esc(button[0])}</a></p>` : ""}
+<p style="font-size:12px;color:#6b6880;margin-top:24px">Sent by your teacher from aenglish.online</p></div>`;
+}
+
+export function taskEmail(o: { student: string; teacher: string; className: string; title: string; note: string; due: string | null; assignmentId: string; reminder: boolean }) {
+  const first = o.student.trim().split(/\s+/).pop() || "there";
+  const link = `${SITE}/student/assignments/${o.assignmentId}`;
+  const subject = o.reminder ? `Reminder: ${o.title}${o.due ? ` (due ${o.due})` : ""}` : `New task from ${o.teacher || "your teacher"}: ${o.title}`;
+  const lead = o.reminder ? `Hi ${first}, this is a friendly reminder: you haven't handed in this task yet.` : `Hi ${first}, ${o.teacher || "your teacher"} has set a new task for ${o.className}.`;
+  const text = `${lead}\n\n${o.title}${o.due ? `\nDue: ${o.due}` : ""}\n\n${o.note}\n\nOpen it here: ${link}`;
+  const html = layout(o.title, `<p>${esc(lead)}</p>${o.due ? `<p><b>Due:</b> ${esc(o.due)}</p>` : ""}${o.note ? `<div style="background:#fff;border-radius:12px;padding:12px 14px">${paras(o.note)}</div>` : ""}`, ["Open the task", link]);
+  return { subject, text, html };
+}
+
+export function feedbackEmail(o: { student: string; teacher: string; title: string; score: number | null; max: number; feedback: string; assignmentId: string }) {
+  const first = o.student.trim().split(/\s+/).pop() || "there";
+  const link = `${SITE}/student/assignments/${o.assignmentId}`;
+  const subject = `Feedback on ${o.title}`;
+  const scoreLine = o.score != null ? `Score: ${o.score} out of ${o.max}` : "";
+  const text = `Hi ${first},\n\n${o.teacher || "Your teacher"} has marked "${o.title}".\n${scoreLine}\n\n${o.feedback}\n\nSee it here: ${link}`;
+  const html = layout(`Feedback on ${o.title}`, `<p>Hi ${esc(first)}, ${esc(o.teacher || "your teacher")} has marked your work.</p>${scoreLine ? `<p style="font-size:18px"><b>${esc(scoreLine)}</b></p>` : ""}<div style="background:#fff;border-radius:12px;padding:12px 14px">${paras(o.feedback)}</div>`, ["See my feedback", link]);
+  return { subject, text, html };
+}
+
+export async function sendClassEmail(to: string, m: { subject: string; text: string; html: string }, replyTo?: string) {
+  return sendMail(to, m.subject, m.text, m.html, replyTo);
+}
+
+/** Everything a teacher can set from the website's library, for the "Set work" picker. */
+export async function libraryOptions(classLevel: string): Promise<{ value: string; label: string; group: string }[]> {
+  const { PART1, PART2 } = await import("@/lib/speaking");
+  const { TASK1, TASK2 } = await import("@/lib/writing");
+  const { TYPE_LABEL } = await import("@/lib/writing/types");
+  const posts = (await publishedPosts()).filter((p) => p.kind === "news");
+  const levels = [...new Set(posts.map((p) => p.level ?? "Other"))].sort((a, b) => (a.includes(classLevel) ? -1 : b.includes(classLevel) ? 1 : a.localeCompare(b)));
+  const mock = mockSet();
+  const isNew = (id: string) => (/-x-/.test(id) ? " (new)" : "");
+  return [
+    ...levels.flatMap((lv) => posts.filter((p) => (p.level ?? "Other") === lv).map((p) => ({ value: `lesson:${p.slug}`, label: p.title, group: `Lessons · ${lv}${lv.includes(classLevel) ? " (this class)" : ""}` }))),
+    ...TASK1.map((p) => ({ value: `writing:${p.id}`, label: `${p.title}${isNew(p.id)}`, group: `Task 1 · ${TYPE_LABEL[p.type]}` })),
+    ...TASK2.map((p) => ({ value: `writing:${p.id}`, label: `${p.title}${isNew(p.id)}`, group: `Task 2 · ${TYPE_LABEL[p.type]}` })),
+    { value: `speaking:${mock.id}`, label: `Full mock test (${mock.p1.title} + ${mock.p2.title})`, group: "Mock test" },
+    ...PART1.map((s) => ({ value: `speaking:${s.id}`, label: `${s.title}${isNew(s.id)}`, group: "Part 1" })),
+    ...PART2.map((s) => ({ value: `speaking:${s.id}`, label: `${s.title}${isNew(s.id)}`, group: "Parts 2 & 3" })),
+  ];
+}

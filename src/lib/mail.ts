@@ -18,7 +18,7 @@ export function mailReady() {
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
-export async function sendMail(to: string, subject: string, text: string, html: string) {
+export async function sendMail(to: string, subject: string, text: string, html: string, replyTo?: string) {
   if (!to || !mailReady()) return { sent: false as const, reason: "Email is not set up." };
   const port = Number(process.env.SMTP_PORT || 465);
   try {
@@ -28,7 +28,7 @@ export async function sendMail(to: string, subject: string, text: string, html: 
       secure: port === 465,
       auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS },
     });
-    await transport.sendMail({ from: process.env.MAIL_FROM || `Aenglish <${process.env.SMTP_USER}>`, to, subject, text, html });
+    await transport.sendMail({ from: process.env.MAIL_FROM || `Aenglish <${process.env.SMTP_USER}>`, to, subject, text, html, ...(replyTo ? { replyTo } : {}) });
     return { sent: true as const };
   } catch (e) {
     console.error("[mail] could not send:", e instanceof Error ? e.message : e);

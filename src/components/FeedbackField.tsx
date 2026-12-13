@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef, useState, useTransition } from "react";
 
 /** Ready-made comments a teacher can click to add, grouped by what they are about. */
 const BANK: Record<string, string[]> = {
@@ -11,8 +11,19 @@ const BANK: Record<string, string[]> = {
   "Next step": ["Rewrite your introduction using this feedback.", "Record your answer again and compare.", "Review this week's materials, then try again."],
 };
 
-export default function FeedbackField({ name = "feedback", defaultValue = "" }: { name?: string; defaultValue?: string }) {
+export default function FeedbackField({
+  name = "feedback",
+  defaultValue = "",
+  draft,
+}: {
+  name?: string;
+  defaultValue?: string;
+  /** Optional: asks the AI for a feedback comment (keeps the teacher's own words as a starting point). */
+  draft?: (current: string) => Promise<{ text?: string; ai?: boolean; error?: string }>;
+}) {
   const [value, setValue] = useState(defaultValue);
+  const [drafting, start] = useTransition();
+  const [msg, setMsg] = useState("");
   const [group, setGroup] = useState<string>("Praise");
   const ref = useRef<HTMLTextAreaElement>(null);
 
@@ -23,7 +34,27 @@ export default function FeedbackField({ name = "feedback", defaultValue = "" }: 
 
   return (
     <div>
-      <label className="label">Feedback</label>
+      <div className="flex flex-wrap items-end justify-between gap-2">
+        <label className="label">Feedback</label>
+        {draft && (
+          <button
+            type="button"
+            className="btn-soft min-h-8 px-3 text-xs"
+            disabled={drafting}
+            onClick={() =>
+              start(async () => {
+                setMsg("");
+                const r = await draft(value);
+                if (r.text) setValue(r.text);
+                setMsg(r.error ?? (r.ai === false ? "Ready-made comment (the AI is busy or not set up). Edit it as you like." : "Drafted by AI from the student's work. Read and edit it before you send."));
+              })
+            }
+          >
+            {drafting ? "Writing…" : value.trim() ? "✨ Improve with AI" : "✨ Draft with AI"}
+          </button>
+        )}
+      </div>
+      {msg && <p className="mb-1 text-xs text-mute">{msg}</p>}
       <textarea ref={ref} className="input h-28" name={name} value={value} onChange={(e) => setValue(e.target.value)} placeholder="Write a comment, or click the ready-made comments below" />
       <div className="mt-2 flex flex-wrap gap-1.5">
         {Object.keys(BANK).map((g) => (

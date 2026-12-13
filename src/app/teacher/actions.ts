@@ -225,5 +225,10 @@ export async function gradeSubmission(assignmentId: string, submissionId: string
       graded_at: new Date().toISOString(),
     })
     .eq("id", submissionId);
+  if (formData.get("email") === "on") {
+    const { emailFeedback } = await import("./class-work-actions");
+    const r = await emailFeedback(submissionId);
+    if (r?.error) console.error("Feedback email:", r.error);
+  }
   revalidatePath(`/teacher/assignments/${assignmentId}`);
 }

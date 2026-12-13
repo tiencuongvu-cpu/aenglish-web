@@ -25,3 +25,24 @@ export async function handIn(admin: Admin, opts: { assignmentId: string; userId:
   if (existing) await admin.from("submissions").update(row).eq("id", existing.id);
   else await admin.from("submissions").insert({ assignment_id: opts.assignmentId, student_id: opts.userId, ...row });
 }
+
+/**
+ * A Library lesson set as a class task (assignments.ielts_kind = 'lesson', ielts_item = slug):
+ * every time the student checks an exercise, their best lesson score is handed in (or updated)
+ * as a % of the task's marks, until the teacher marks it. Never throws.
+ */
+export async function handInLesson(admin: Admin, userId: string, slug: string, r: { score: number; total: number; done_parts: number; all_parts: number; title: string }) {
+  try {
+    const { data: tasks } = await admin.from("assignments").select("id, class_id, max_score").eq("ielts_kind", "lesson").eq("ielts_item", slug);
+    if (!tasks?.length) return;
+    const { data: mem } = await admin.from("class_members").select("class_id").eq("student_id", userId).in("class_id", tasks.map((t) => t.class_id));
+    const mine = new Set((mem ?? []).map((m) => m.class_id));
+    for (const t of tasks.filter((x) => mine.has(x.class_id))) {
+      const score = r.total ? Math.round((r.score / r.total) * Number(t.max_score) * 2) / 2 : 0;
+      const text = `Lesson: ${r.title}\nBest score so far: ${r.score}/${r.total} (${r.total ? Math.round((r.score / r.total) * 100) : 0}%)\nExercises checked: ${r.done_parts} of ${r.all_parts}${r.done_parts >= r.all_parts ? " (all done)" : ""}`;
+      await handIn(admin, { assignmentId: t.id, userId, path: `/library/${slug}`, overall: score, text });
+    }
+  } catch (e) {
+    console.error("Lesson hand-in:", (e as Error).message);
+  }
+}

@@ -1,3 +1,4 @@
+import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import { SCRIT_STYLE, SpeakingTabs } from "@/components/speaking/parts";
 import { WritingShell } from "@/components/writing/parts";
@@ -12,6 +13,8 @@ export const metadata = {
 };
 
 export default async function SpeakingGuide() {
+  const gate = await membersGate("Speaking");
+  if (gate) return gate;
   const session = await getSessionProfile();
   const user = isMember(session.profile) ? session.user : null;
   return (

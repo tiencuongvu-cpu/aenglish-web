@@ -1,38 +1,18 @@
-import Link from "next/link";
-import { notFound } from "next/navigation";
-import LessonBody from "@/components/LessonBody";
-import LevelChip from "@/components/LevelChip";
-import PostCard from "@/components/PostCard";
-import { Star } from "@/components/ShoutoutBoard";
-import SiteFooter from "@/components/SiteFooter";
-import SiteHeader from "@/components/SiteHeader";
-import { ListenBar } from "@/components/Speak";
-import { parseLesson, readingText } from "@/lib/lesson";
-import { KIND_LABEL, postDate, readingMinutes, type Post } from "@/lib/posts";
-import { cache } from "react";
+import { redirect } from "next/navigation";
+import LessonPage from "@/components/LessonPage";
 import { publishedPosts } from "@/lib/content/cache";
-import { createClient } from "@/lib/supabase/server";
-import { TOPIC_LABEL, topicsOf } from "@/lib/topics";
 
-/** Published lessons come from the shared cache; drafts only for their author or the admin (RLS decides). */
-const getPost = cache(async (slug: string) => {
-  const live = (await publishedPosts()).find((p) => p.slug === slug);
-  if (live) return live;
-  const supabase = await createClient();
-  const { data } = await supabase.from("posts").select("*").eq("slug", slug).maybeSingle();
-  return data as Post | null;
-});
+// Lesson pages are built once and kept as ready-made HTML (refreshed at most every 10 minutes, and at
+// once when the admin publishes or edits a post, through the "posts" cache tag). They no longer
+// read the visitor's cookies, so every visitor gets the same fast page and links can prefetch it.
+export const revalidate = 600;
 
-async function getRelated(post: Post) {
-  const list = (await publishedPosts()).filter((p) => p.id !== post.id).slice(0, 60);
-  // Prefer lessons on the same topic, newest first.
-  const mine = topicsOf(post);
-  const shared = (p: Post) => topicsOf(p).filter((t) => mine.includes(t)).length;
-  return list
-    .map((p, i) => ({ p, i, s: shared(p) }))
-    .sort((a, b) => b.s - a.s || a.i - b.i)
-    .slice(0, 3)
-    .map((x) => x.p);
+export async function generateStaticParams() {
+  return (await publishedPosts()).map((p) => ({ slug: p.slug }));
+}
+
+async function getPost(slug: string) {
+  return (await publishedPosts()).find((p) => p.slug === slug) ?? null;
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
@@ -41,101 +21,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 export default async function PostPage({ params }: { params: Promise<{ slug: string }> }) {
-  const post = await getPost((await params).slug);
-  if (!post) notFound();
-  const related = await getRelated(post);
-  const blocks = parseLesson(post.body);
-  const sections = blocks.flatMap((b) => (b.type === "h2" ? [b] : []));
-  const isNote = post.kind === "shoutout";
-  const listenText = readingText(blocks);
-
-  return (
-    <>
-      <SiteHeader />
-      <main>
-        <header className={`border-b border-line ${isNote ? "paper-grid" : "bg-white"}`}>
-          <div className="container-x py-10 sm:py-14">
-            <nav className="flex flex-wrap items-center gap-2 text-sm font-semibold text-mute" aria-label="Breadcrumb">
-              <Link href="/" className="hover:text-ink">Home</Link>
-              <span aria-hidden="true">/</span>
-              <Link href={isNote ? "/hall-of-fame" : `/library?type=${post.kind}`} className="text-brand-600 hover:underline">{KIND_LABEL[post.kind]}</Link>
-            </nav>
-            {isNote ? (
-              <div className="relative mt-8 max-w-2xl">
-                <Star className="absolute -top-6 -right-6 z-10 h-14 w-14 rotate-12" />
-                <div className="relative -rotate-1 rounded-md bg-butter-300 p-8 shadow-[0_20px_32px_-18px_rgba(23,21,43,0.6)] sm:p-10">
-                  <span className="absolute -top-3 left-1/2 h-6 w-28 -translate-x-1/2 -rotate-3 bg-white/70 shadow-sm" aria-hidden="true" />
-                  <p className="font-hand text-2xl text-tang-600">Congratulations!</p>
-                  <h1 className="mt-1 font-hand text-[42px] leading-tight text-ink sm:text-5xl">{post.title}</h1>
-                  {post.excerpt && <p className="mt-4 font-hand text-2xl leading-snug text-ink/75">{post.excerpt}</p>}
-                </div>
-              </div>
-            ) : (
-              <div className="mt-6 max-w-4xl">
-                <div className="flex flex-wrap items-center gap-2">
-                  {post.level && <LevelChip level={post.level} />}
-                  <span className="chip bg-paper-2">{readingMinutes(post.body)} min read</span>
-                  {!post.published && <span className="chip bg-butter-300">Draft</span>}
-                  {topicsOf(post).map((t) => (
-                    <Link key={t} href={`/library?topic=${t}`} className="chip bg-paper-2 hover:bg-line" title="More lessons on this topic">
-                      # {TOPIC_LABEL[t]}
-                    </Link>
-                  ))}
-                </div>
-                <h1 className="mt-5 font-display text-[38px] leading-[1.06] font-bold tracking-tight text-balance sm:text-[58px]">{post.title}</h1>
-                {post.excerpt && <p className="mt-5 max-w-3xl text-xl leading-8 text-ink-2">{post.excerpt}</p>}
-                <p className="mt-5 text-sm font-semibold text-mute">Aenglish · {postDate(post)}</p>
-              </div>
-            )}
-          </div>
-        </header>
-
-        <div className="container-x grid gap-12 py-12 lg:grid-cols-[minmax(0,1fr)_300px]">
-          <article id="top" className="max-w-[46rem] scroll-mt-28">
-            {!isNote && listenText && (
-              <div className="mb-8">
-                <ListenBar text={listenText} />
-              </div>
-            )}
-            <LessonBody blocks={blocks} dropCap={post.kind === "news"} letters={post.kind === "news"} />
-          </article>
-
-          <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
-            {sections.length > 1 && (
-              <nav className="rounded-3xl border border-line bg-white p-6" aria-label="In this lesson">
-                <p className="font-display text-lg font-bold">In this lesson</p>
-                <ol className="mt-3 space-y-1">
-                  <li><a href="#top" className="block rounded-lg px-2 py-1.5 text-sm font-semibold hover:bg-paper-2">The story</a></li>
-                  {sections.map((s) => (
-                    <li key={s.id}>
-                      <a href={`#${s.id}`} className="block rounded-lg px-2 py-1.5 text-sm font-semibold hover:bg-paper-2">{s.text}</a>
-                    </li>
-                  ))}
-                </ol>
-              </nav>
-            )}
-            <div className="rounded-3xl border border-line bg-brand-600 p-6 text-white shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
-              <p className="font-hand text-2xl text-lime-300">Learn with a teacher</p>
-              <p className="mt-1 font-display text-xl leading-snug font-bold">Hand in your speaking and writing, get personal feedback, and watch your progress grow.</p>
-              <Link href="/join" className="btn btn-white mt-5">Join a class</Link>
-            </div>
-          </aside>
-        </div>
-
-        {related.length > 0 && (
-          <section className="border-t border-line bg-paper-2 py-16">
-            <div className="container-x">
-              <h2 className="section-title">Keep reading</h2>
-              <div className="mt-8 grid gap-6 md:grid-cols-3">
-                {related.map((p, i) => (
-                  <PostCard key={p.id} post={p} index={i} />
-                ))}
-              </div>
-            </div>
-          </section>
-        )}
-      </main>
-      <SiteFooter />
-    </>
-  );
+  const slug = (await params).slug;
+  const post = await getPost(slug);
+  // Not published: a draft can still be previewed by its author or the admin (RLS decides there).
+  if (!post) redirect(`/library/${encodeURIComponent(slug)}/preview`);
+  return <LessonPage post={post} />;
 }

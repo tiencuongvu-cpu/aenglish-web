@@ -1,3 +1,4 @@
+import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import { ClassTaskBanner, classTaskFor } from "@/components/ClassTask";
 import { SpeakingTabs } from "@/components/speaking/parts";
@@ -10,6 +11,8 @@ export const dynamic = "force-dynamic";
 export const metadata = { title: "IELTS Speaking mock test", description: "A full IELTS Speaking practice test (Parts 1, 2 and 3, about 12 minutes) with an examiner voice, a real 1-minute preparation for Part 2 and AI marking on all four criteria." };
 
 export default async function MockPage({ searchParams }: { searchParams: Promise<{ set?: string; task?: string; p1?: string; p2?: string }> }) {
+  const gate = await membersGate("Speaking");
+  if (gate) return gate;
   const sp = await searchParams;
   const m = mockSet(sp.set ?? (sp.p1 && sp.p2 ? `mock-${sp.p1}--${sp.p2}` : null));
   const session = await getSessionProfile();

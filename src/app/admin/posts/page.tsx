@@ -4,6 +4,7 @@ import LevelChip from "@/components/LevelChip";
 import { requireRole } from "@/lib/auth";
 import { KIND_LABEL, postDate, type Post } from "@/lib/posts";
 import { createHash } from "node:crypto";
+import { publishedPosts } from "@/lib/content/cache";
 import { NEWS_2026 } from "@/lib/content/news-2026";
 import { PREVIOUS_VERSIONS } from "@/lib/content/news-2026-previous";
 import { deletePost, importNewsArchive, setPublished } from "../actions";
@@ -37,13 +38,19 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
   if (kind) query = query.eq("kind", kind);
   if (status) query = query.eq("published", status === "live");
   if (q.trim()) query = query.ilike("title", `%${q.trim().replace(/[%,()]/g, " ")}%`);
-  const { data } = await query;
+  // All at once, and without downloading every lesson's full text (about 700 KB) on each visit:
+  // which archive lessons exist needs only their slugs; the texts of published ones are in the cache.
+  const [{ data }, { data: archiveRows }, published] = await Promise.all([
+    query,
+    supabase.from("posts").select("slug").in("slug", NEWS_2026.map((l) => l.slug)),
+    publishedPosts(),
+  ]);
   const posts = (data ?? []) as unknown as Row[];
-  const { data: archiveRows } = await supabase.from("posts").select("slug, body").in("slug", NEWS_2026.map((l) => l.slug));
-  const liveArchive = new Map(((archiveRows ?? []) as { slug: string; body: string }[]).map((r) => [r.slug, r.body]));
-  const archiveMissing = NEWS_2026.length - liveArchive.size;
+  const archiveSlugs = new Set(((archiveRows ?? []) as { slug: string }[]).map((r) => r.slug));
+  const publishedBody = new Map(published.map((p) => [p.slug, p.body]));
+  const archiveMissing = NEWS_2026.length - archiveSlugs.size;
   const archiveOutdated = NEWS_2026.filter((l) => {
-    const body = liveArchive.get(l.slug);
+    const body = publishedBody.get(l.slug);
     return body != null && body !== l.body && PREVIOUS_VERSIONS[l.slug]?.includes(createHash("md5").update(body).digest("hex"));
   }).length;
   const link = (patch: Record<string, string>) => {
@@ -112,7 +119,7 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
               </div>
               <div className="flex flex-wrap items-center gap-2">
                 <Link href={`/admin/posts/${p.id}`} className="btn-soft">Edit</Link>
-                <Link href={`/library/${p.slug}`} className="btn-soft" target="_blank">{p.published ? "View" : "Preview"}</Link>
+                <Link href={p.published ? `/library/${p.slug}` : `/library/${p.slug}/preview`} className="btn-soft" target="_blank" prefetch={false}>{p.published ? "View" : "Preview"}</Link>
                 {p.published ? (
                   <form action={setPublished.bind(null, p.id, false)}><button className="btn-soft">Unpublish</button></form>
                 ) : (

@@ -1,3 +1,4 @@
+import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import { SetTags, SpeakBand, SpeakingTabs } from "@/components/speaking/parts";
 import { WritingShell } from "@/components/writing/parts";
@@ -18,6 +19,8 @@ function href(sp: SP, patch: Partial<SP>) {
 }
 
 export default async function SpeakingHub({ searchParams }: { searchParams: Promise<SP> }) {
+  const gate = await membersGate("Speaking");
+  if (gate) return gate;
   const sp = await searchParams;
   const part = sp.part === "1" ? 1 : sp.part === "2" ? 2 : null;
   const topic = (SPEAK_TOPICS as readonly string[]).includes(sp.topic ?? "") ? (sp.topic as SpeakTopic) : null;

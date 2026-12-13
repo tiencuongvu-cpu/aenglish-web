@@ -1,3 +1,4 @@
+import { membersGate } from "@/components/MembersOnly";
 import Image from "next/image";
 import Link from "next/link";
 import { WritingShell } from "@/components/writing/parts";
@@ -28,7 +29,9 @@ function DownloadButtons({ vol, big }: { vol: BookVolume; big?: boolean }) {
   );
 }
 
-export default function DownloadsPage() {
+export default async function DownloadsPage() {
+  const gate = await membersGate("Downloads");
+  if (gate) return gate;
   const n = bookCounts();
   const parts = bookParts("complete");
   const main = BOOK_FILES.complete;

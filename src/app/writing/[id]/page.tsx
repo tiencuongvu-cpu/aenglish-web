@@ -1,3 +1,4 @@
+import { membersGate } from "@/components/MembersOnly";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -41,6 +42,8 @@ function Step({ n, title, lead, children, open = false, cta }: { n: number; titl
 }
 
 export default async function WritingPromptPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ task?: string }> }) {
+  const gate = await membersGate("Writing");
+  if (gate) return gate;
   const p = getPrompt((await params).id);
   if (!p) notFound();
   const session = await getSessionProfile();

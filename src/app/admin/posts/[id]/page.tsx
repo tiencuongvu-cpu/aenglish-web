@@ -68,7 +68,7 @@ export default async function EditPost({ params, searchParams }: { params: Promi
         </div>
         {id !== "new" && (
           <div className="flex gap-2">
-            <Link href={`/library/${post.slug}`} target="_blank" className="btn-ghost">{post.published ? "View on website" : "Preview page"}</Link>
+            <Link href={post.published ? `/library/${post.slug}` : `/library/${post.slug}/preview`} target="_blank" className="btn-ghost">{post.published ? "View on website" : "Preview page"}</Link>
             <form action={deletePostAndReturn.bind(null, post.id)}>
               <ConfirmButton message="Delete this post for good?">Delete</ConfirmButton>
             </form>

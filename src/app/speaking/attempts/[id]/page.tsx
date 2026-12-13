@@ -1,3 +1,4 @@
+import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import ListenText from "@/components/speaking/ListenText";
@@ -15,6 +16,8 @@ export const metadata = { title: "Your IELTS Speaking feedback", robots: { index
 const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
 export default async function SpeakingAttemptPage({ params }: { params: Promise<{ id: string }> }) {
+  const gate = await membersGate("Speaking");
+  if (gate) return gate;
   const { id } = await params;
   const session = await getSessionProfile();
   const supabase = session.supabase;

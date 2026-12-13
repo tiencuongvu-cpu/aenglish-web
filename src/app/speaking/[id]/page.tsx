@@ -1,3 +1,4 @@
+import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ClassTaskBanner, classTaskFor } from "@/components/ClassTask";
@@ -89,6 +90,8 @@ function QuestionBlock({ x, n, study, part, extra }: { x: SpeakQuestion; n: numb
 }
 
 export default async function SpeakingSetPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ task?: string }> }) {
+  const gate = await membersGate("Speaking");
+  if (gate) return gate;
   const s = getSet((await params).id);
   if (!s) notFound();
   const session = await getSessionProfile();

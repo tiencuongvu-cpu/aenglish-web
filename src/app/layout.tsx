@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Patrick_Hand, Plus_Jakarta_Sans } from "next/font/google";
 import DemoBanner from "@/components/DemoBanner";
 import PigLauncher from "@/components/pig/PigLauncher";
+import SpeedReport from "@/components/SpeedReport";
 import { getSettings } from "@/lib/content/settings";
 import "./globals.css";
 
@@ -41,6 +42,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         <DemoBanner />
         {children}
         {game.enabled && <PigLauncher showButton={game.launcher} />}
+        <SpeedReport />
       </body>
     </html>
   );

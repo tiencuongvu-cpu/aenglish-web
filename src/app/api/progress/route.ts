@@ -1,0 +1,111 @@
+/**
+ * Saved study progress API (migration 008).
+ * GET  ?slug=<lesson>   -> this member's saved result for one lesson
+ * GET  ?list=1          -> slugs of lessons this member has worked on (for "Done" marks in lists)
+ * POST {action:"lesson", slug, ex, answers}  -> the server marks one exercise and saves the best score
+ * POST {action:"level", answers}             -> the server marks the level check and saves the level
+ * The browser never sends a score: the server works it out from the answers.
+ */
+import { NextResponse } from "next/server";
+import { getSessionProfile, isMember } from "@/lib/auth";
+import { publishedPosts } from "@/lib/content/cache";
+import { getSettings } from "@/lib/content/settings";
+import { levelFromScore } from "@/lib/content/site";
+import { exercisePoints, exercisesOfBody, gradeExercise, logStudy, type LessonResult, type PartResult } from "@/lib/progress/study";
+import { createAdminClient, createClient } from "@/lib/supabase/server";
+
+export const dynamic = "force-dynamic";
+
+const bad = (msg: string, status = 400) => NextResponse.json({ error: msg }, { status });
+const noStore = { headers: { "Cache-Control": "private, no-store" } };
+
+export async function GET(req: Request) {
+  const url = new URL(req.url);
+  const { supabase, profile } = await getSessionProfile();
+  if (!profile) return NextResponse.json({ signedIn: false }, noStore);
+  const member = isMember(profile) && profile.role === "student";
+  const base = { signedIn: true, member, pending: profile.status !== "active", role: profile.role };
+  if (!member) return NextResponse.json(base, noStore);
+
+  if (url.searchParams.get("list")) {
+    const { data } = await supabase.from("lesson_results").select("slug, score, total, done_parts, all_parts").eq("student_id", profile.id).limit(2000);
+    return NextResponse.json({ ...base, results: data ?? [] }, noStore);
+  }
+  const slug = String(url.searchParams.get("slug") ?? "").slice(0, 200);
+  if (!slug) return bad("Which lesson?");
+  const { data } = await supabase.from("lesson_results").select("parts, score, total, done_parts, all_parts, updated_at").eq("student_id", profile.id).eq("slug", slug).maybeSingle();
+  return NextResponse.json({ ...base, result: data ?? null }, noStore);
+}
+
+type Body = { action?: string; slug?: string; ex?: number; answers?: unknown };
+
+export async function POST(req: Request) {
+  let body: Body;
+  try {
+    body = (await req.json()) as Body;
+  } catch {
+    return bad("Bad request.");
+  }
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) return bad("Log in to save your score.", 401);
+  const { data: me } = await supabase.from("profiles").select("id, role, status").eq("id", user.id).single();
+  if (!me || me.role !== "student") return bad("Scores are saved for student accounts.", 403);
+  // Students waiting for approval may save a level check (it helps the teacher place them), nothing else.
+  if (me.status === "rejected" || (me.status !== "active" && body.action !== "level")) return bad("Your score will be saved once your teacher approves your account.", 403);
+  const admin = createAdminClient();
+
+  if (body.action === "level") {
+    const { levelTest } = await getSettings();
+    const answers = body.answers;
+    if (!Array.isArray(answers) || answers.length !== levelTest.length) return bad("Please answer every question.");
+    const score = levelTest.filter((q, i) => answers[i] === q.a).length;
+    const level = levelFromScore(score, levelTest.length);
+    const { error } = await admin.from("level_checks").insert({ student_id: user.id, level, score, total: levelTest.length, taken_at: new Date().toISOString() });
+    if (error) {
+      console.error("Saving level check failed:", error.message);
+      return bad("Your result could not be saved. Please try again.", 500);
+    }
+    await logStudy(admin, user.id, "level");
+    return NextResponse.json({ saved: true, level, score, total: levelTest.length });
+  }
+
+  if (body.action !== "lesson") return bad("Unknown action.");
+  const slug = String(body.slug ?? "").slice(0, 200);
+  const post = (await publishedPosts()).find((p) => p.slug === slug);
+  if (!post) return bad("Lesson not found.", 404);
+  const exercises = exercisesOfBody(post.body);
+  const ex = Number(body.ex);
+  if (!Number.isInteger(ex) || !exercises[ex]) return bad("Exercise not found.", 404);
+  const marked = gradeExercise(exercises[ex], body.answers);
+  if (!marked) return bad("Please answer the questions first.");
+
+  const { data: old } = await admin.from("lesson_results").select("parts, first_at").eq("student_id", user.id).eq("slug", slug).maybeSingle();
+  const now = new Date().toISOString();
+  const parts: Record<string, PartResult> = { ...((old?.parts as Record<string, PartResult>) ?? {}) };
+  const prev = parts[ex];
+  parts[ex] = { s: marked.score, b: Math.max(marked.score, prev?.b ?? 0), t: marked.total, n: (prev?.n ?? 0) + 1, at: now };
+  // Drop parts that no longer exist (the lesson was edited), then add up the best scores.
+  for (const k of Object.keys(parts)) if (!exercises[Number(k)]) delete parts[k];
+  const row: Omit<LessonResult, "first_at"> & { student_id: string; first_at?: string } = {
+    student_id: user.id,
+    slug,
+    title: post.title,
+    level: post.level ?? null,
+    parts,
+    score: Object.values(parts).reduce((n, p) => n + p.b, 0),
+    total: exercises.reduce((n, e) => n + exercisePoints(e), 0),
+    done_parts: Object.keys(parts).length,
+    all_parts: exercises.length,
+    updated_at: now,
+  };
+  const { error } = await admin.from("lesson_results").upsert(old ? row : Object.assign(row, { first_at: now }), { onConflict: "student_id,slug" });
+  if (error) {
+    console.error("Saving lesson result failed:", error.message);
+    return bad("Your score could not be saved. Please try again.", 500);
+  }
+  await logStudy(admin, user.id, "lesson", slug);
+  return NextResponse.json({ saved: true, part: parts[ex], score: row.score, total: row.total, done_parts: row.done_parts, all_parts: row.all_parts });
+}

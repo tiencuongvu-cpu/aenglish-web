@@ -23,6 +23,7 @@ export default function LessonBody({ blocks, dropCap = false, letters = false }:
   let firstP = true;
   let inReading = true;
   let para = 0;
+  let ex = 0; // exercise number, in the same order as exercisesOf() on the server
   return (
     <div className="prose-article">
       {blocks.map((b, i) => {
@@ -52,9 +53,9 @@ export default function LessonBody({ blocks, dropCap = false, letters = false }:
           case "vocab":
             return <VocabCards key={i} items={b.items} />;
           case "quiz":
-            return <QuizSet key={i} items={b.items} />;
+            return <QuizSet key={i} items={b.items} ex={ex++} />;
           case "gaps":
-            return <GapFill key={i} items={b.items} />;
+            return <GapFill key={i} items={b.items} ex={ex++} />;
           case "table":
             return (
               <div key={i} className="not-prose my-7 overflow-x-auto rounded-2xl border border-line bg-white">

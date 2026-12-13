@@ -7,6 +7,7 @@
 import { NEWS_2026 } from "@/lib/content/news-2026";
 import { SAMPLE_POSTS } from "@/lib/content/sample-posts";
 import { demoWritingAttempts } from "./writing";
+import { demoLessonResults, demoLevelChecks, demoStudyLog } from "./study";
 import { demoIeltsSubmission, demoIeltsTask, demoNotes, demoSpeakingAttempts, demoSummaries } from "./speaking";
 import {
   FX_ASSIGNMENTS,
@@ -68,6 +69,9 @@ function db(): Record<string, Row[]> {
     speaking_attempts: demoSpeakingAttempts(),
     student_notes: demoNotes(),
     progress_summaries: demoSummaries(),
+    lesson_results: demoLessonResults(),
+    level_checks: demoLevelChecks(),
+    study_log: demoStudyLog(),
     site_settings: [],
     messages: [
       { id: "dm000000-0000-4000-8000-000000000001", name: "Hoàng Thị Lan", email: "lan.parent@example.com", topic: "course", body: "Hello, my son is in grade 8 and got 6/12 on your level check. Is there an A2 or B1 class at the weekend? Thank you.", handled: false, created_at: iso(-5) },
@@ -118,7 +122,7 @@ function demoPens(): Row[] {
 }
 
 /** Primary keys, for upserts and new rows. */
-const PK: Record<string, string> = { pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id" };
+const PK: Record<string, string> = { lesson_results: "student_id,slug", study_log: "student_id,day,kind,ref", pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id" };
 
 // relation name -> [table, local key, foreign key, one|many]
 const REL: Record<string, Record<string, [string, string, string, "one" | "many"]>> = {
@@ -175,6 +179,9 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
       return row.user_id === uid || (me?.role === "teacher" && data.class_members.some((m) => m.student_id === row.user_id && myClasses.includes(m.class_id)));
     case "student_notes":
     case "progress_summaries":
+    case "lesson_results":
+    case "level_checks":
+    case "study_log":
       return row.student_id === uid || (me?.role === "teacher" && data.class_members.some((m) => m.student_id === row.student_id && myClasses.includes(m.class_id)));
     case "posts":
       return row.published === true || row.author_id === uid;
@@ -246,6 +253,10 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
   }
   in(c: string, vs: unknown[]) {
     this.filters.push((r) => vs.includes(get(r, c)));
+    return this;
+  }
+  gte(c: string, v: unknown) {
+    this.filters.push((r) => String(get(r, c) ?? "") >= String(v));
     return this;
   }
   is(c: string, v: unknown) {

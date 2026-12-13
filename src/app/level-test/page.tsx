@@ -1,12 +1,23 @@
 import LevelTest from "@/components/LevelTest";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
+import { publishedPosts } from "@/lib/content/cache";
 import { getSettings } from "@/lib/content/settings";
+import { levelsCovered } from "@/lib/format";
 
 export const metadata = { title: "Free level check", description: "18 quick questions from A1 to C2. Find the right Aenglish class in about 3 minutes." };
 
 export default async function LevelTestPage() {
-  const { levelTest, levels } = await getSettings();
+  const [{ levelTest, levels }, posts] = await Promise.all([getSettings(), publishedPosts()]);
+  // Three recent lessons for each level, suggested with the result.
+  const picks: Record<string, { slug: string; title: string; excerpt: string | null }[]> = {};
+  for (const p of posts) {
+    if (p.kind !== "news" || !p.level) continue;
+    for (const lv of levelsCovered(p.level)) {
+      const list = (picks[lv] ??= []);
+      if (list.length < 3 && !list.some((x) => x.slug === p.slug)) list.push({ slug: p.slug, title: p.title, excerpt: p.excerpt });
+    }
+  }
   return (
     <>
       <SiteHeader />
@@ -22,7 +33,7 @@ export default async function LevelTestPage() {
               <li>✓ Based on the CEFR scale</li>
             </ul>
           </div>
-          <LevelTest questions={levelTest} levels={levels} />
+          <LevelTest questions={levelTest} levels={levels} picks={picks} />
         </div>
       </main>
       <SiteFooter />

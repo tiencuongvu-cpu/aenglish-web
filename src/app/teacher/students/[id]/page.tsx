@@ -11,6 +11,8 @@ import type { ProgressSummary } from "@/lib/progress/summary";
 import { setTitle } from "@/lib/speaking";
 import { getPrompt } from "@/lib/writing";
 import { loadCustomIelts } from "@/lib/ielts-custom";
+import { LessonResultsList, StudyWeekCard, type LevelCheck } from "@/components/progress/StudyCards";
+import { EMPTY_STATS, loadStudyStats, type LessonResult } from "@/lib/progress/study";
 
 export const metadata = { title: "Student progress", robots: { index: false } };
 const NOTE_STYLE: Record<string, [string, string]> = { praise: ["🎉 Praise", "bg-lime-100"], advice: ["💡 Advice", "bg-sky-100"], reminder: ["⏰ Reminder", "bg-butter-100"] };
@@ -22,13 +24,19 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
   const { data: st } = await supabase.from("profiles").select("id, full_name, username, role").eq("id", id).maybeSingle();
   if (!st || st.role !== "student") notFound();
 
-  const [{ data: classes }, { data: sum }, { data: notes }, { data: w }, { data: s }] = await Promise.all([
+  const [{ data: classes }, { data: sum }, { data: notes }, { data: w }, { data: s }, statsMap, { data: lessonRows }, { data: levelRows }] = await Promise.all([
     supabase.from("class_members").select("classes(id, name, level)").eq("student_id", id),
     supabase.from("progress_summaries").select("summary, engine, updated_at").eq("student_id", id).maybeSingle(),
     supabase.from("student_notes").select("id, kind, body, author_id, author_name, created_at").eq("student_id", id).order("created_at", { ascending: false }),
     supabase.from("writing_attempts").select("id, task, prompt_id, overall, ta, cc, lr, gra, engine, created_at").eq("user_id", id).order("created_at", { ascending: false }).limit(30),
     supabase.from("speaking_attempts").select("id, mode, set_id, overall, fc, lr, gra, pr, engine, created_at").eq("user_id", id).order("created_at", { ascending: false }).limit(30),
+    loadStudyStats(supabase, [id]),
+    supabase.from("lesson_results").select("slug, title, level, score, total, done_parts, all_parts, updated_at").eq("student_id", id).order("updated_at", { ascending: false }).limit(200),
+    supabase.from("level_checks").select("level, score, total, taken_at").eq("student_id", id).order("taken_at", { ascending: false }).limit(5),
   ]);
+  const stats = statsMap.get(id) ?? EMPTY_STATS;
+  const lessons = (lessonRows ?? []) as LessonResult[];
+  const levelChecks = (levelRows ?? []) as LevelCheck[];
   const cls = (classes ?? []).map((c) => c.classes as unknown as { id: string; name: string; level: string } | null).filter(Boolean) as { id: string; name: string; level: string }[];
   const writing = (w ?? []) as { id: string; task: number; prompt_id: string; overall: number; ta: number; cc: number; lr: number; gra: number; engine: string; created_at: string }[];
   const speaking = (s ?? []) as { id: string; mode: string; set_id: string; overall: number; fc: number; lr: number; gra: number; pr: number; engine: string; created_at: string }[];
@@ -46,7 +54,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
             <p className="text-sm text-mute">{st.username ? `@${st.username} · ` : ""}{cls.map((c) => `${c.name} (${c.level})`).join(", ") || "Not in a class"}</p>
           </div>
           <div className="flex gap-3">
-            {[["Writing", writing.length, "bg-sky-100"], ["Speaking", speaking.length, "bg-lime-100"], ["Notes", notes?.length ?? 0, "bg-butter-100"]].map(([l, v, bg]) => (
+            {[["Lessons", lessons.length, "bg-lilac-100"], ["Writing", writing.length, "bg-sky-100"], ["Speaking", speaking.length, "bg-lime-100"], ["Notes", notes?.length ?? 0, "bg-butter-100"]].map(([l, v, bg]) => (
               <div key={l as string} className={`rounded-2xl border border-line px-4 py-2 ${bg}`}>
                 <p className="text-xs font-bold text-mute">{l}</p>
                 <p className="font-display text-2xl font-bold">{v}</p>
@@ -54,6 +62,16 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
             ))}
           </div>
         </header>
+
+        <div className="grid gap-6 lg:grid-cols-[1fr_1.4fr] [&>*]:min-w-0" id="study">
+          <div className="space-y-3">
+            <StudyWeekCard stats={stats} you={false} name={fname} level={levelChecks[0] ?? null} />
+            {levelChecks.length > 1 && (
+              <p className="px-2 text-xs text-mute">Earlier level checks: {levelChecks.slice(1).map((l) => `${l.level} (${fmtDate(l.taken_at)})`).join(", ")}</p>
+            )}
+          </div>
+          <LessonResultsList rows={lessons} you={false} />
+        </div>
 
         <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr] [&>*]:min-w-0">
           <section className="card space-y-3">

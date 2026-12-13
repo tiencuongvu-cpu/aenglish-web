@@ -2,11 +2,13 @@
 
 import { useState } from "react";
 import type { QuizItem } from "@/lib/lesson";
+import { ExerciseSaveLine, useExerciseSave } from "./progress/LessonProgress";
 
 const LETTERS = "ABCDEFGH";
 
 /** Multiple-choice questions that mark themselves. */
-export default function QuizSet({ items }: { items: QuizItem[] }) {
+export default function QuizSet({ items, ex }: { items: QuizItem[]; ex?: number }) {
+  const saver = useExerciseSave(ex);
   const [picked, setPicked] = useState<(number | null)[]>(items.map(() => null));
   const [checked, setChecked] = useState(false);
   const score = picked.filter((p, i) => p != null && items[i].options[p]?.correct).length;
@@ -60,18 +62,19 @@ export default function QuizSet({ items }: { items: QuizItem[] }) {
               {score}/{items.length} correct {score === items.length ? "🎉" : ""}
             </p>
             <p className="text-sm text-mute">{score === items.length ? "Perfect! You understood the story." : "Read the story again and look for the right answers."}</p>
-            <button type="button" className="btn-ghost ml-auto" onClick={() => { setChecked(false); setPicked(items.map(() => null)); }}>
+            <button type="button" className="btn-ghost ml-auto" onClick={() => { setChecked(false); setPicked(items.map(() => null)); saver.reset(); }}>
               Try again
             </button>
           </>
         ) : (
           <>
             <p className="text-sm font-semibold text-mute">{answered}/{items.length} answered</p>
-            <button type="button" className="btn ml-auto" disabled={answered === 0} onClick={() => setChecked(true)}>
+            <button type="button" className="btn ml-auto" disabled={answered === 0} onClick={() => { setChecked(true); saver.check(picked); }}>
               Check my answers
             </button>
           </>
         )}
+        <ExerciseSaveLine ex={ex} state={saver.state} />
       </div>
     </div>
   );

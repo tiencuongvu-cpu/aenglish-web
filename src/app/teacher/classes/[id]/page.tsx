@@ -9,6 +9,8 @@ import { requireRole } from "@/lib/auth";
 import { getPrompt, TASK1, TASK2 } from "@/lib/writing";
 import { mockSet, PART1, PART2, setTitle } from "@/lib/speaking";
 import { createIeltsTask } from "../../ielts-actions";
+import { PulseTable } from "@/components/progress/StudyCards";
+import { lastSeen as lastSeenText, loadPulse, quietFor } from "@/lib/progress/study";
 import { fmtDate, initials, levelColor, SKILL_COLOR, SKILL_LABEL, SKILLS } from "@/lib/format";
 import {
   addLinkMaterial,
@@ -64,6 +66,9 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
         .limit(200)
     : { data: [] };
   const speaking = (speakingRows ?? []) as { id: string; user_id: string; mode: string; set_id: string; overall: number; created_at: string }[];
+  const pulse = await loadPulse(supabase, students);
+  const quietIds = new Set(pulse.filter((r) => quietFor(r)).map((r) => r.id));
+  const pulseBy = new Map(pulse.map((r) => [r.id, r]));
   const nameOf = new Map(students.map((s) => [s.id, s.full_name]));
   const todayMock = mockSet();
   const latestIelts = [
@@ -110,7 +115,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
     const v = gradedSubs.filter((s) => s.assignments.skill === sk).map(pctOf);
     skillData[sk] = v.length ? Math.round(v.reduce((x, y) => x + y, 0) / v.length) : null;
   }
-  const attention = ranking.filter((r) => r.missing >= 1 || (r.pct != null && r.pct < 65)).slice(0, 4);
+  const attention = ranking.filter((r) => r.missing >= 1 || (r.pct != null && r.pct < 65) || quietIds.has(r.id)).slice(0, 6);
   const col = levelColor(cls.level);
 
   const NAV = [["overview", "Overview"], ["tasks", `Tasks (${tasks.length})`], ["students", `Students (${students.length})`], ["ielts", `IELTS (${writing.length + speaking.length})`], ["materials", `Materials (${materials?.length ?? 0})`]];
@@ -162,7 +167,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             </div>
             <div className="card">
               <h2 className="h2">Needs attention</h2>
-              <p className="mb-4 text-sm text-mute">Missing work or an average below 65%.</p>
+              <p className="mb-4 text-sm text-mute">Missing work, an average below 65%, or no study for 7 days.</p>
               <ul className="space-y-2">
                 {attention.map((r) => (
                   <li key={r.id} className="flex items-center justify-between gap-2 rounded-2xl bg-paper px-3 py-2.5 text-sm">
@@ -170,6 +175,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                     <span className="flex gap-1.5">
                       {r.missing > 0 && <span className="badge bg-rose-100 text-rose-500">{r.missing} missing</span>}
                       {r.pct != null && r.pct < 65 && <span className="badge bg-butter-300">{r.pct}%</span>}
+                      {quietIds.has(r.id) && <span className="badge bg-paper-2 text-ink">quiet {pulseBy.get(r.id)?.stats.lastDay ? "7+ days" : "· never studied"}</span>}
                     </span>
                   </li>
                 ))}
@@ -191,6 +197,11 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                 {!ranking.length && <li className="text-sm text-mute">No students yet.</li>}
               </ol>
             </div>
+          </div>
+          <div className="card" id="study-week">
+            <h2 className="h2">Study this week</h2>
+            <p className="mb-4 text-sm text-mute">Saved automatically when students check lesson quizzes, get Writing or Speaking marked, chat with Pig Talk or take the level check.</p>
+            <PulseTable rows={pulse} />
           </div>
         </section>
 
@@ -256,7 +267,11 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                     <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line bg-lilac-100 text-xs font-extrabold">{initials(s.full_name)}</span>
                     <span className="min-w-0 flex-1">
                       <span className="block truncate font-bold">{s.full_name}</span>
-                      {s.username && <span className="block text-xs font-semibold text-mute">@{s.username}</span>}
+                      <span className="block text-xs font-semibold text-mute">
+                        {s.username ? `@${s.username} · ` : ""}
+                        {pulseBy.get(s.id)?.stats.streak ? `🔥 ${pulseBy.get(s.id)!.stats.streak} · ` : ""}active {pulseBy.get(s.id) ? lastSeenText(pulseBy.get(s.id)!.stats.lastDay) : "never"}
+                        {pulseBy.get(s.id)?.level ? ` · level check ${pulseBy.get(s.id)!.level!.level}` : ""}
+                      </span>
                     </span>
                     <Link href={`/teacher/students/${s.id}`} className="btn-soft hidden sm:inline-flex">Progress &amp; notes</Link>
                     <span className="btn-soft pointer-events-none group-open:bg-ink group-open:text-paper">Manage</span>

@@ -6,6 +6,7 @@ import StudentApproval, { loadClassOptions } from "@/components/admin/StudentApp
 import { createAdminClient } from "@/lib/supabase/server";
 import { requireRole } from "@/lib/auth";
 import { relTime } from "@/lib/format";
+import { EMPTY_STATS, lastSeen, loadStudyStats } from "@/lib/progress/study";
 import { deleteAccount } from "../../actions";
 
 export const metadata = { title: "Person" };
@@ -15,12 +16,17 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   const { id } = await params;
   const { data: p } = await supabase.from("profiles").select("id, full_name, username, role, status, bio, created_at").eq("id", id).maybeSingle();
   if (!p) notFound();
-  const [{ data: memberships }, { data: teaches }, { data: pen }, { count: subs }] = await Promise.all([
+  const [{ data: memberships }, { data: teaches }, { data: pen }, { count: subs }, statsMap, { count: lessonCount }, { data: levelRows }] = await Promise.all([
     supabase.from("class_members").select("classes(id, name)").eq("student_id", id),
     supabase.from("classes").select("id, name").eq("teacher_id", id),
     supabase.from("pig_pens").select("pig_name, kg, talks").eq("student_id", id).maybeSingle(),
     supabase.from("submissions").select("id", { count: "exact", head: true }).eq("student_id", id),
+    loadStudyStats(supabase, [id]),
+    supabase.from("lesson_results").select("slug", { count: "exact", head: true }).eq("student_id", id),
+    supabase.from("level_checks").select("level, score, total").eq("student_id", id).order("taken_at", { ascending: false }).limit(1),
   ]);
+  const stats = statsMap.get(id) ?? EMPTY_STATS;
+  const level = ((levelRows ?? []) as { level: string; score: number; total: number }[])[0] ?? null;
   const classes = ((memberships ?? []) as unknown as { classes: { id: string; name: string } | null }[]).map((m) => m.classes).filter(Boolean) as { id: string; name: string }[];
   const own = id === user.id;
   const waiting = p.role === "student" && p.status !== "active";
@@ -63,6 +69,17 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
             <ul className="space-y-2 text-sm">
               {p.role === "student" && <li><b>Classes:</b> {classes.length ? classes.map((c) => c.name).join(", ") : p.status === "active" ? "none (free learner)" : "none yet"}</li>}
               {p.role === "student" && <li><b>Work handed in:</b> {subs ?? 0}</li>}
+              {p.role === "student" && (
+                <li>
+                  <b>Study:</b> {stats.streak ? `🔥 ${stats.streak}-day streak · ` : ""}last active {lastSeen(stats.lastDay)} · {lessonCount ?? 0} lesson{lessonCount === 1 ? "" : "s"} checked
+                  {level ? ` · level check ${level.level} (${level.score}/${level.total})` : " · no level check yet"}
+                  {p.status === "active" && (
+                    <>
+                      {" "}· <Link href={`/teacher/students/${p.id}`} className="text-brand-700 underline">full progress</Link>
+                    </>
+                  )}
+                </li>
+              )}
               {p.role !== "student" && (
                 <li>
                   <b>Teaches:</b>{" "}

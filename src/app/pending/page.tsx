@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import Logo from "@/components/Logo";
+import LevelSync from "@/components/progress/LevelSync";
 import { signOut } from "@/app/auth/actions";
 import { getSessionProfile, homeFor } from "@/lib/auth";
 import { firstName } from "@/lib/format";
@@ -32,8 +33,9 @@ export default async function PendingPage() {
         </p>
         {!rejected && student && (
           <p className="text-sm text-mute">
-            While you wait, the <Link href="/library" className="font-bold text-brand-700 underline">free lessons</Link> and the{" "}
-            <Link href="/level-test" className="font-bold text-brand-700 underline">level check</Link> are open to everyone.
+            While you wait, take the <Link href="/level-test" className="font-bold text-brand-700 underline">level check</Link>: your teacher sees the result and can put you in the right class. The{" "}
+            <Link href="/library" className="font-bold text-brand-700 underline">free lessons</Link> are open to everyone.
+            <LevelSync />
           </p>
         )}
         {rejected && <p><Link href="/contact" className="font-bold text-brand-700 underline">Contact Aenglish</Link></p>}

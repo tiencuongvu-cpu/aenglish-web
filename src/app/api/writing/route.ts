@@ -2,6 +2,7 @@
  * IELTS Writing marking API. Signed-in members send an essay; the server marks it (free AI,
  * or the rule-based estimate) and saves the attempt with the service role, so bands cannot be faked.
  */
+import { logStudy } from "@/lib/progress/study";
 import { after, NextResponse } from "next/server";
 import { findIeltsTask, handIn } from "@/lib/ielts-tasks";
 import { refreshSummary } from "@/lib/progress/summary";
@@ -96,6 +97,7 @@ export async function POST(req: Request) {
     console.error("Saving writing attempt failed:", error?.message);
     return bad("Your essay was marked but could not be saved. Please try again.", 500);
   }
+  await logStudy(admin, user.id, "writing", row.id);
   if (assignmentId) await handIn(admin, { assignmentId, userId: user.id, path: `/writing/attempts/${row.id}`, overall: r.overall, text: essay });
   after(() => refreshSummary(user.id).catch((e) => console.error("Summary:", (e as Error).message)));
   return NextResponse.json({ id: row.id, engine: r.engine });

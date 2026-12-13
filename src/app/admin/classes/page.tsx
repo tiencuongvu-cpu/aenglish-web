@@ -43,6 +43,7 @@ export default async function Classes() {
                 </p>
               </div>
               <div className="flex gap-2">
+                <Link href={`/teacher/classes/${c.id}/dashboard`} className="btn-soft">📊 Dashboard</Link>
                 <Link href={`/teacher/classes/${c.id}`} className="btn-soft">Open class</Link>
                 <form action={deleteClassAdmin.bind(null, c.id)}>
                   <ConfirmButton message={`Delete the class "${c.name}"? Its materials, homework and marks are deleted too. Student accounts stay.`}>Delete</ConfirmButton>

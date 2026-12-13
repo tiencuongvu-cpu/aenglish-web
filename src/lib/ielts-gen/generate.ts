@@ -301,7 +301,7 @@ function part3(frame: Record<string, unknown>): Promise<StepResult> {
   return run(
     (fix) => `Write the IELTS Speaking Part 3 discussion for this Part 2 card: ${frame.cue}
 Return:
-- "part3": exactly 4 abstract discussion questions linked to the card (society, causes, comparisons, the future), each with "q", "tip" (one line), "ideas" (3 keyword ideas), "sample" (Band 9 answer, 60–100 words: direct answer, reason, example, a nuance), "sample2" (a second Band 9 answer, 60–100 words, a DIFFERENT angle), "why" (2 sentences, quoting short phrases).
+- "part3": exactly 4 abstract discussion questions linked to the card (society, causes, comparisons, the future), each with "q", "tip" (one line), "ideas" (3 keyword ideas), "sample" (Band 9 answer, 40–75 words: direct answer, reason, example, a nuance), "sample2" (a second Band 9 answer, 40–75 words, a DIFFERENT angle), "why" (2 sentences, quoting short phrases).
 - "part3Study": "Language to remember" for the eight answers together. ${STUDY_RULES.replace('"study" = "Language to remember": ', "")}
 
 Shape: {"part3":[${QSHAPE}],"part3Study":${STUDY_SHAPE}}${fix}`,
@@ -312,7 +312,7 @@ Shape: {"part3":[${QSHAPE}],"part3Study":${STUDY_SHAPE}}${fix}`,
       d.part3.forEach((q, k) => {
         for (const [name, t] of [["sample", q.sample], ["sample2", q.sample2]] as const) {
           const w = wordCount(t);
-          if (w < 45 || w > 130) problems.push(`Question ${k + 1} ${name} has ${w} words; it must have 60–100.`);
+          if (w < 30 || w > 110) problems.push(`Question ${k + 1} ${name} has ${w} words; it must have 40–75.`);
         }
       });
       const text = d.part3.map((q) => `${q.sample}\n${q.sample2}`).join("\n");

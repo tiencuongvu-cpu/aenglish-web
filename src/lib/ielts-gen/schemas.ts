@@ -121,12 +121,6 @@ export const Part2Schema = z.object({
 });
 export const SpeakingItemSchema = z.union([Part1Schema, Part2Schema]);
 
-export type ItemKind = "t1" | "t2" | "p1" | "p2";
-export const KIND_LABEL: Record<ItemKind, string> = {
-  t1: "Writing Task 1",
-  t2: "Writing Task 2",
-  p1: "Speaking Part 1",
-  p2: "Speaking Parts 2 & 3",
-};
+export { KIND_LABEL, kindOfId, type ItemKind } from "./kinds";
+import type { ItemKind } from "./kinds";
 export const schemaFor = (k: ItemKind) => ({ t1: Task1Schema, t2: Task2Schema, p1: Part1Schema, p2: Part2Schema })[k];
-export const kindOfId = (id: string) => (/^(t1|t2|p1|p2)-x-/.exec(id)?.[1] ?? null) as ItemKind | null;

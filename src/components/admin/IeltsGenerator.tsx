@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { readIeltsImages, runIeltsStep, saveIeltsDraft } from "@/app/admin/ielts-actions";
 import type { GenInput, StepName } from "@/lib/ielts-gen/generate";
-import { KIND_LABEL, type ItemKind } from "@/lib/ielts-gen/schemas";
+import { KIND_LABEL, type ItemKind } from "@/lib/ielts-gen/kinds";
 
 type Status = "todo" | "doing" | "done" | "error";
 

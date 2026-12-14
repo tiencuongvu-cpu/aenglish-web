@@ -14,8 +14,10 @@ function refresh() {
  * Save MY email for tasks and messages. Only the signed-in person, only their own row, only the
  * contact_email column (service role after the check, so nothing else in the profile can change).
  * Students and teachers who are approved or still waiting can do it; a declined account cannot.
+ * From the reminder card ("reminder") the dashboard is not refreshed, so the card stays to show the
+ * thank-you line; it is gone on the next visit (the dashboards are rendered fresh every time).
  */
-export async function saveMyEmail(_prev: unknown, formData: FormData): Promise<Result> {
+export async function saveMyEmail(where: "account" | "reminder", _prev: unknown, formData: FormData): Promise<Result> {
   const supabase = await createClient();
   const {
     data: { user },
@@ -36,8 +38,10 @@ export async function saveMyEmail(_prev: unknown, formData: FormData): Promise<R
 
   const { error } = await admin.from("profiles").update({ contact_email: c.email }).eq("id", user.id);
   if (error) return { error: missingColumn(error.message) && !/check/i.test(error.message) ? MIGRATION_HINT : "Could not save. Please check the address and try again.", value };
-  refresh();
-  if (c.email) return { ok: `Saved. Tasks and messages from your teacher will go to ${c.email}.`, value: c.email };
+  if (where === "reminder") {
+    if (c.email) return { ok: `Thank you! Tasks and messages will now come to ${c.email}. You can change it any time in My account.`, value: c.email };
+  } else refresh();
+  if (c.email) return { ok: `Saved. Tasks and messages will go to ${c.email}.`, value: c.email };
   const fallback = contactEmailOf(null, user.email);
   return {
     ok: fallback ? `Removed. Emails will go to your sign-in email, ${fallback}.` : "Removed. You have no email for tasks now, so you'll only see new tasks on your dashboard.",

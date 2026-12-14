@@ -30,7 +30,7 @@ export default async function EmailReminderCard() {
               It doesn&apos;t change how you sign in.
             </p>
           </div>
-          <ContactEmailForm action={saveMyEmail} id="reminder-email" label="Your email" />
+          <ContactEmailForm action={saveMyEmail.bind(null, "reminder")} id="reminder-email" label="Your email" />
           <p className="text-xs text-mute">You can change it any time in <Link href="/account" className="font-bold underline">My account</Link>.</p>
         </div>
       </div>

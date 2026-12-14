@@ -72,7 +72,7 @@ export default async function AccountPage() {
             {address ? <span className="badge bg-lime-300">Set</span> : <span className="badge bg-tang-100">Not set yet</span>}
           </div>
           <p className="text-sm text-ink-2">{WHO[profile.role]} It doesn&apos;t change how you sign in.</p>
-          <ContactEmailForm action={saveMyEmail} initial={address ?? ""} />
+          <ContactEmailForm action={saveMyEmail.bind(null, "account")} initial={address ?? ""} />
           <p className="text-xs text-mute">
             {saved
               ? signIn && signIn !== saved

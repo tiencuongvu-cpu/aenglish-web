@@ -1,5 +1,15 @@
 /** Academic IELTS Listening: the full plan of the book. */
 import type { BookOutline, LangChapterBody, OutlineChapter } from "../types";
+import { SENTENCES } from "./ch11-sentences";
+import { MAPS } from "./ch10-maps";
+import { MATCHING } from "./ch09-matching";
+import { MULTIPLE_CHOICE } from "./ch08-multiple-choice";
+import { COMPLETION } from "./ch07-completion";
+import { REAL_SPEECH } from "./ch06-real-speech";
+import { PARAPHRASE } from "./ch05-paraphrase";
+import { FOLLOWING } from "./ch04-following";
+import { PREDICTING } from "./ch03-predicting";
+import { ANSWERS } from "./ch02-answers";
 import { MARKING } from "./ch01-marking";
 
 const ch = (no: number, title: string, blurb: string, units: [string, string][], body?: LangChapterBody): OutlineChapter => ({
@@ -41,7 +51,7 @@ export const LISTENING: BookOutline = {
       blurb: "How Listening is scored, where the marks go, and how to write every answer correctly.",
       chapters: [
         ch(1, "How Listening is marked", "The format, the score table and what separates Band 8 from Band 9.", [["L-01", "The test, the score and what Band 9 needs"], ["L-02", "From 6.5 to 9: where the marks go"]], MARKING),
-        ch(2, "Getting the answer onto the page", "Spelling, plurals, word limits, numbers and dates: the marks lost after the answer was heard.", [["L-03", "Spelling, plurals and word limits"], ["L-04", "Numbers, dates, times and prices"]]),
+        ch(2, "Getting the answer onto the page", "Spelling, plurals, word limits, numbers and dates: the marks lost after the answer was heard.", [["L-03", "Spelling, plurals and word limits"], ["L-04", "Numbers, dates, times and prices"]], ANSWERS),
       ],
     },
     {
@@ -51,10 +61,10 @@ export const LISTENING: BookOutline = {
       blurb: "Predicting, following the speaker, resisting distractors and hearing paraphrase.",
       tint: true,
       chapters: [
-        ch(3, "Predicting before you listen", "Use the 30 seconds before each section to know what you are listening for.", [["L-05", "Predicting the type of answer"], ["L-06", "Predicting the paraphrase"]]),
-        ch(4, "Following the speaker", "Signposts that tell you where you are, and the distractors placed before the answer.", [["L-07", "Signposts and the order of answers"], ["L-08", "Distractors and corrections"]]),
-        ch(5, "Paraphrase in listening", "When the question and the recording use different words for the same idea.", [["L-09", "Hearing the same idea in different words"]]),
-        ch(6, "Real speech", "Accents, linking, weak forms and fast speech.", [["L-10", "Accents, connected speech and weak forms"]]),
+        ch(3, "Predicting before you listen", "Use the 30 seconds before each section to know what you are listening for.", [["L-05", "Predicting the type of answer"], ["L-06", "Predicting the paraphrase"]], PREDICTING),
+        ch(4, "Following the speaker", "Signposts that tell you where you are, and the distractors placed before the answer.", [["L-07", "Signposts and the order of answers"], ["L-08", "Distractors and corrections"]], FOLLOWING),
+        ch(5, "Paraphrase in listening", "When the question and the recording use different words for the same idea.", [["L-09", "Hearing the same idea in different words"]], PARAPHRASE),
+        ch(6, "Real speech", "Accents, linking, weak forms and fast speech.", [["L-10", "Accents, connected speech and weak forms"]], REAL_SPEECH),
       ],
     },
     {
@@ -63,11 +73,11 @@ export const LISTENING: BookOutline = {
       title: "Question types",
       blurb: "Each question type: what it tests, the method, a worked example and practice.",
       chapters: [
-        ch(7, "Form, note and table completion", "The most common question type, and the one where spelling matters most.", [["L-11", "Form completion"], ["L-12", "Note and table completion"]]),
-        ch(8, "Multiple choice", "Choosing one answer from three, and two or three from a list.", [["L-13", "One answer from three"], ["L-14", "Two or three answers from a list"]]),
-        ch(9, "Matching", "Matching speakers, places or items to a list of options.", [["L-15", "Matching features and options"]]),
-        ch(10, "Maps, plans and diagrams", "Following directions and describing how something works.", [["L-16", "Map and plan labelling"], ["L-17", "Diagram and process labelling"]]),
-        ch(11, "Sentence, summary and flow-chart completion", "Completing someone else's summary of what you hear, and short answers.", [["L-18", "Sentence, summary and flow-chart completion"], ["L-19", "Short-answer questions"]]),
+        ch(7, "Form, note and table completion", "The most common question type, and the one where spelling matters most.", [["L-11", "Form completion"], ["L-12", "Note and table completion"]], COMPLETION),
+        ch(8, "Multiple choice", "Choosing one answer from three, and two or three from a list.", [["L-13", "One answer from three"], ["L-14", "Two or three answers from a list"]], MULTIPLE_CHOICE),
+        ch(9, "Matching", "Matching speakers, places or items to a list of options.", [["L-15", "Matching features and options"]], MATCHING),
+        ch(10, "Maps, plans and diagrams", "Following directions and describing how something works.", [["L-16", "Map and plan labelling"], ["L-17", "Diagram and process labelling"]], MAPS),
+        ch(11, "Sentence, summary and flow-chart completion", "Completing someone else's summary of what you hear, and short answers.", [["L-18", "Sentence, summary and flow-chart completion"], ["L-19", "Short-answer questions"]], SENTENCES),
       ],
     },
     {

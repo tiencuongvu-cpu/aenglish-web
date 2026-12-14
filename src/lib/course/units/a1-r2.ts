@@ -14,7 +14,7 @@ export const A1_R2: CourseCheck = {
     title: "A message from Khoa",
     paras: [
       "Hi Emma! It's the second of February, and it's raining in Hà Nội today. I'm sitting in a café near the lake.",
-      "Last weekend was great. On Saturday, I played badminton with my cousins. I can't play very well, but I always have fun. On Sunday, we walked to the market and I bought a new jacket. It was cheap!",
+      "Last weekend was great. On Saturday, I played badminton with my cousins. I can't play very well, but I always have fun. On Sunday, we walked to the market and I looked at the clothes. I wanted a new jacket, and I liked a blue one. It was cheap, and I loved it!",
       "Tết is next week. We're going to visit my grandparents in Nam Định. Would you like to come to Hà Nội in the summer? Write soon! Khoa",
     ],
     tasks: [
@@ -24,7 +24,7 @@ export const A1_R2: CourseCheck = {
         instruction: "Choose the correct answer.",
         items: [
           { q: "What is the weather like in Hà Nội today?", options: ["It's sunny.", "It's raining.", "It's snowing."], answer: 1 },
-          { q: "What did Khoa do on Saturday?", options: ["He played badminton.", "He walked to the market.", "He visited his grandparents."], answer: 0 },
+          { q: "On Saturday, Khoa …", options: ["played badminton.", "walked to the market.", "visited his grandparents."], answer: 0 },
           { q: "Where is Khoa going to go for Tết?", options: ["to Emma's home", "to a café", "to Nam Định"], answer: 2 },
         ],
       },
@@ -35,14 +35,14 @@ export const A1_R2: CourseCheck = {
         items: [
           { q: "Khoa is sitting in a café now.", answer: "TRUE" },
           { q: "Khoa can play badminton very well.", answer: "FALSE" },
-          { q: "The new jacket was expensive.", answer: "FALSE" },
+          { q: "The blue jacket was expensive.", answer: "FALSE" },
         ],
       },
       {
         kind: "gaps",
         title: "C. Complete the sentences",
         instruction: "Write ONE or TWO WORDS from the text in each gap.",
-        items: ["Khoa's grandparents live in [[Nam Định]].", "On Sunday, Khoa bought a new [[jacket]] at the market."],
+        items: ["Khoa's grandparents live in [[Nam Định]].", "On Sunday, Khoa liked a blue [[jacket]] at the market."],
       },
     ],
   },
@@ -94,7 +94,7 @@ export const A1_R2: CourseCheck = {
         { q: "It's 38°C today. It's very ___.", options: ["cold", "cool", "hot"], answer: 2 },
         { q: "Which month comes after March?", options: ["May", "April", "February"], answer: 1 },
         { q: "In Hà Nội, the leaves fall from the trees in ___.", options: ["autumn", "spring", "summer"], answer: 0 },
-        { q: "I saw that film three days ___.", options: ["last", "yesterday", "ago"], answer: 2 },
+        { q: "I watched that film three days ___.", options: ["last", "yesterday", "ago"], answer: 2 },
         { q: "My birthday is on the 3rd of May. That's the ___ of May.", options: ["three", "third", "thirtieth"], answer: 1 },
         { q: "At Tết, children often get ___ in red envelopes.", options: ["lucky money", "a ticket", "a receipt"], answer: 0 },
       ],
@@ -129,7 +129,7 @@ export const A1_R2: CourseCheck = {
     "What sports can you play? What can't you do?",
     "What do you usually do at the weekend?",
     "Is there a market near your home? How do you get there?",
-    "What did you do last weekend?",
+    "Tell me about last weekend. Where were you? Who was with you?",
     "What are you going to do at Tết this year?",
   ],
 

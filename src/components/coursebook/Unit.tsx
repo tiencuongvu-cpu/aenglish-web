@@ -3,6 +3,7 @@
  * (Panel, SecTitle, Chips, StudyPanel, the task box, the cue card, the model answer with margin labels).
  */
 import { Chips, ModelText, pageName, Panel, SecTitle, SpokenText, StudyPanel, words } from "@/components/book/parts";
+import { band9Links } from "@/lib/course/band9";
 import type { CourseUnit, Exercise } from "@/lib/course/types";
 import { highlight } from "@/lib/study-highlight";
 import { TOPIC_LABEL } from "@/lib/topics";
@@ -32,6 +33,7 @@ function Exercises({ list, prefix }: { list: Exercise[]; prefix: string }) {
 }
 
 export default function Unit({ u, vn = true }: { u: CourseUnit; vn?: boolean }) {
+  const band9 = band9Links(u.code);
   const anchor = u.code.toLowerCase();
   const vocabStudy = { grammar: [], vocab: u.vocab.items.map(([w, , m]) => [w, m] as [string, string]), phrases: [] };
   const readingWords = u.reading.paras.reduce((n, p) => n + words(p), 0);
@@ -349,6 +351,18 @@ export default function Unit({ u, vn = true }: { u: CourseUnit; vn?: boolean }) 
           ))}
         </ul>
       </div>
+      {band9.length > 0 && (
+        <div className="bk-box bk-box-brand bk-avoid">
+          <p className="bk-box-title">Go further toward Band 9 in the Academic IELTS series</p>
+          <ul className="cb-ticks">
+            {band9.map((l) => (
+              <li key={l.href}>
+                <b>{l.book}</b>: {l.label}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       {vn && <VnNote text={u.vnTip} />}
     </section>
   );

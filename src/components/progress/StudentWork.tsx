@@ -26,8 +26,8 @@ const href = (base: string, tab: WorkTab, extra = "") => `${base}${tab === "rece
 
 type LessonRow = { slug: string; title: string; level: string | null; parts: Record<string, PartResult> | null; score: number; total: number; done_parts: number; all_parts: number; updated_at: string };
 type WritingRow = { id: string; slug: string; title: string; part: string; prompt: string; body: string; word_count: number; updated_at: string };
-type WRow = { id: string; task: number; prompt_id: string; overall: number | null; word_count: number; engine: string; created_at: string };
-type SRow = { id: string; mode: string; set_id: string; overall: number | null; word_count: number; engine: string; created_at: string };
+type WRow = { id: string; task: number; prompt_id: string; overall: number | null; word_count: number; engine: string; created_at: string; teacher_feedback_at?: string | null };
+type SRow = { id: string; mode: string; set_id: string; overall: number | null; word_count: number; engine: string; created_at: string; teacher_feedback_at?: string | null };
 type SubRow = {
   id: string;
   assignment_id: string;
@@ -304,25 +304,25 @@ async function LessonWritings({ db, id, you }: { db: Db; id: string; you: boolea
 // ---------------------------------------------------------------- IELTS Writing and Speaking (links)
 
 async function IeltsWriting({ db, id, you }: { db: Db; id: string; you: boolean }) {
-  const { data } = await db.from("writing_attempts").select("id, task, prompt_id, overall, word_count, engine, created_at").eq("user_id", id).order("created_at", { ascending: false }).limit(LIMIT);
+  const { data } = await db.from("writing_attempts").select("id, task, prompt_id, overall, word_count, engine, created_at, teacher_feedback_at").eq("user_id", id).order("created_at", { ascending: false }).limit(LIMIT);
   const rows = (data ?? []) as WRow[];
   if (!rows.length) return <Empty>{you ? <>No IELTS Writing yet. <Link href="/writing" className="font-bold text-brand-600 underline">Practise a task</Link> and get a band score.</> : "No IELTS Writing yet."}</Empty>;
   return (
     <AttemptList
       title="IELTS Writing"
-      rows={rows.map((r) => ({ id: r.id, href: `/writing/attempts/${r.id}`, label: `Task ${r.task} · ${getPrompt(r.prompt_id)?.title ?? r.prompt_id}`, detail: `${r.word_count} words${r.engine === "estimate" ? " · quick estimate" : ""}`, overall: r.overall, at: r.created_at }))}
+      rows={rows.map((r) => ({ id: r.id, href: `/writing/attempts/${r.id}`, label: `Task ${r.task} · ${getPrompt(r.prompt_id)?.title ?? r.prompt_id}`, detail: `${r.word_count} words${r.engine === "estimate" ? " · quick estimate" : ""}${r.teacher_feedback_at ? " · 💬 teacher feedback" : ""}`, overall: r.overall, at: r.created_at }))}
     />
   );
 }
 
 async function IeltsSpeaking({ db, id, you }: { db: Db; id: string; you: boolean }) {
-  const { data } = await db.from("speaking_attempts").select("id, mode, set_id, overall, word_count, engine, created_at").eq("user_id", id).order("created_at", { ascending: false }).limit(LIMIT);
+  const { data } = await db.from("speaking_attempts").select("id, mode, set_id, overall, word_count, engine, created_at, teacher_feedback_at").eq("user_id", id).order("created_at", { ascending: false }).limit(LIMIT);
   const rows = (data ?? []) as SRow[];
   if (!rows.length) return <Empty>{you ? <>No IELTS Speaking yet. <Link href="/speaking" className="font-bold text-brand-600 underline">Try a speaking set</Link>.</> : "No IELTS Speaking yet."}</Empty>;
   return (
     <AttemptList
       title="IELTS Speaking"
-      rows={rows.map((r) => ({ id: r.id, href: `/speaking/attempts/${r.id}`, label: setTitle(r.set_id), detail: `${r.word_count} words spoken${r.engine === "estimate" ? " · quick estimate" : ""}`, overall: r.overall, at: r.created_at }))}
+      rows={rows.map((r) => ({ id: r.id, href: `/speaking/attempts/${r.id}`, label: setTitle(r.set_id), detail: `${r.word_count} words spoken${r.engine === "estimate" ? " · quick estimate" : ""}${r.teacher_feedback_at ? " · 💬 teacher feedback" : ""}`, overall: r.overall, at: r.created_at }))}
     />
   );
 }

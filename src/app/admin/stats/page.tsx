@@ -61,7 +61,10 @@ export default async function StatsPage() {
   ]);
 
   const s = viewStats(views, lessons as Post[]);
-  const study = studyDaysByKind(studyRows);
+  // Test accounts (migration 011) don't count as learning activity.
+  const { data: testRows } = await supabase.from("profiles").select("id").eq("is_test", true);
+  const testIds = new Set(((testRows ?? []) as { id: string }[]).map((r) => r.id));
+  const study = studyDaysByKind(studyRows.filter((r) => !testIds.has(r.student_id)));
   const tiles: [string, string | number, string, string][] = [
     ["Views, last 7 days", s.last7.views, `${s.last7.members} by members`, "bg-sky-100"],
     ["Views, last 30 days", s.last30.views, `${s.last30.members} by members`, "bg-brand-50"],

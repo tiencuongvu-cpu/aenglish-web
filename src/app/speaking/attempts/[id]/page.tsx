@@ -1,5 +1,6 @@
 import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
+import PracticeTeacherFeedback from "@/components/PracticeTeacherFeedback";
 import { notFound, redirect } from "next/navigation";
 import ListenText from "@/components/speaking/ListenText";
 import { SCRIT_STYLE, SpeakBand } from "@/components/speaking/parts";
@@ -109,6 +110,17 @@ export default async function SpeakingAttemptPage({ params }: { params: Promise<
               </div>
             )}
           </section>
+
+          {/* Teacher feedback on this practice (Vu, 14 Dec 2026) */}
+          <PracticeTeacherFeedback
+            kind="speaking"
+            id={a.id}
+            text={(a as { teacher_feedback?: string | null }).teacher_feedback}
+            at={(a as { teacher_feedback_at?: string | null }).teacher_feedback_at}
+            mine={mine}
+            teacher={teacher}
+            owner={owner}
+          />
 
           {f && (
             <section className="grid gap-4 md:grid-cols-2">

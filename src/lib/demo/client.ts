@@ -532,6 +532,13 @@ export function createDemoClient(uid: string | null) {
   return {
     from: (table: string) => new Query(data, table, uid),
     rpc: async (name: string, args: Record<string, unknown>) => {
+      if (name === "auth_user_id_by_email") {
+        // Like the real function: service role only; finds the account that signs in with this email.
+        if (uid !== SERVICE_UID) return { data: null, error: { message: "permission denied for function auth_user_id_by_email" } };
+        const e = String(args.e ?? "").toLowerCase();
+        const p = data.profiles.find((x) => String(x.email ?? (x.username ? `${x.username}@students.aenglish.online` : "")).toLowerCase() === e);
+        return { data: p ? p.id : null, error: null };
+      }
       if (name === "class_leaderboard") return { data: demoLeaderboard(data, String(args.cid)), error: null };
       if (name === "pig_leaderboard") return { data: demoPigBoard(data, Number(args?.lim ?? 10)), error: null };
       if (name === "count_post_view") {

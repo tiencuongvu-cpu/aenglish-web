@@ -7,6 +7,9 @@ import NoteForm from "@/components/NoteForm";
 import ProgressSummaryCard from "@/components/ProgressSummaryCard";
 import { addStudentNote, deleteStudentNote, honourAttempt, refreshStudentSummary } from "@/app/teacher/ielts-actions";
 import { setStudentEmail } from "@/app/teacher/actions";
+import { setParentEmail } from "@/app/teacher/parent-report-actions";
+import ParentReportCard from "@/components/teacher/ParentReportCard";
+import { monthName, vnMonth } from "@/lib/parent-report";
 import { loadContactEmails } from "@/lib/contact-email";
 import { requireRole } from "@/lib/auth";
 import { firstName, fmtDate } from "@/lib/format";
@@ -24,7 +27,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
   const { id } = await params;
   const { supabase, profile, user } = await requireRole("teacher");
   await loadCustomIelts();
-  const { data: st } = await supabase.from("profiles").select("id, full_name, username, role").eq("id", id).maybeSingle();
+  const { data: st } = await supabase.from("profiles").select("id, full_name, username, role, parent_email").eq("id", id).maybeSingle();
   if (!st || st.role !== "student") notFound();
 
   const [{ data: classes }, { data: sum }, { data: notes }, { data: w }, { data: s }, statsMap, { data: lessonRows }, { data: levelRows }] = await Promise.all([
@@ -38,6 +41,9 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
     supabase.from("level_checks").select("level, score, total, taken_at").eq("student_id", id).order("taken_at", { ascending: false }).limit(5),
   ]);
   const stats = statsMap.get(id) ?? EMPTY_STATS;
+  // Monthly report for parents: this month and the two before (Vietnam time).
+  const reportMonths = [0, -1, -2].map((o) => vnMonth(o)).map((v) => ({ value: v, label: monthName(v) }));
+  const { data: reportRows } = await supabase.from("parent_reports").select("period, body, sent_at, sent_to").eq("student_id", id).in("period", reportMonths.map((m) => m.value));
   const lessons = (lessonRows ?? []) as LessonResult[];
   const levelChecks = (levelRows ?? []) as LevelCheck[];
   const cls = (classes ?? []).map((c) => c.classes as unknown as { id: string; name: string; level: string } | null).filter(Boolean) as { id: string; name: string; level: string }[];
@@ -124,6 +130,23 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
             </ul>
           </section>
         </div>
+
+        <section className="card space-y-4" id="parent-report">
+          <div>
+            <h2 className="h2">Monthly report for parents</h2>
+            <p className="mt-1 text-sm text-mute">The AI writes a short letter from {fname}&apos;s saved work for the month. You read and edit it; nothing is sent until you press Send.</p>
+          </div>
+          <div className="max-w-md">
+            <ContactEmailForm action={setParentEmail.bind(null, id)} id="parent-email" label={(st as { parent_email?: string | null }).parent_email ? "👪 Parent's email" : "👪 Parent's email: not set yet"} initial={(st as { parent_email?: string | null }).parent_email ?? ""} placeholder="e.g. parent@gmail.com" compact />
+          </div>
+          <ParentReportCard
+            studentId={id}
+            firstName={fname}
+            months={reportMonths}
+            saved={(reportRows ?? []) as { period: string; body: string; sent_at: string | null; sent_to: string | null }[]}
+            parentEmail={(st as { parent_email?: string | null }).parent_email ?? null}
+          />
+        </section>
 
         <section className="grid gap-6 lg:grid-cols-2 [&>*]:min-w-0">
           {([

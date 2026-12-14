@@ -1,5 +1,6 @@
 "use server";
 
+import { emailAccount, twoAccounts } from "@/lib/student-accounts";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
@@ -114,6 +115,10 @@ export async function addStudent(classId: string, _prev: unknown, formData: Form
   await assertOwnsClass(supabase, classId);
   const mail = cleanEmail(formData.get("contact_email"));
   if (mail.error !== undefined) return { error: `${mail.error} The student was not added yet.` };
+  if (mail.email) {
+    const other = await emailAccount(mail.email, str(formData, "username"));
+    if (other) return { error: `${twoAccounts(other.full_name, mail.email)} Nobody was added yet.` };
+  }
   const res = await createOrFindStudent({
     full_name: str(formData, "full_name"),
     username: str(formData, "username"),
@@ -201,6 +206,11 @@ export async function importStudents(classId: string, _prev: unknown, formData: 
     const mail = cleanEmail(email);
     if (mail.error !== undefined) {
       errors.push(`${username || line}: ${mail.error} This line was skipped.`);
+      continue;
+    }
+    const other = mail.email ? await emailAccount(mail.email, username) : null;
+    if (other) {
+      errors.push(`${username}: ${twoAccounts(other.full_name, mail.email!)} This line was skipped.`);
       continue;
     }
     const res = await createOrFindStudent({ full_name, username, password });

@@ -21,6 +21,7 @@ export default async function LoginPage() {
       <div className="w-full max-w-md">
         <p className="mb-6 text-sm text-mute">If your teacher created your account, sign in with the username they gave you.</p>
         <LoginFields />
+        <p className="mt-3 text-sm"><Link href="/forgot" className="font-bold text-brand-600 underline" data-forgot-link>Forgot your password?</Link></p>
         {DEMO && (
           <div className="mt-6 rounded-2xl border-2 border-dashed border-ink bg-butter-100 p-4 text-sm">
             <p className="font-bold">Demo accounts (any password)</p>

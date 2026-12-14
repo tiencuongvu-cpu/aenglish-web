@@ -4,7 +4,10 @@
  * have something to show. Days are relative to today (Vietnam time).
  */
 import { NEWS_2026 } from "@/lib/content/news-2026";
-import { exercisePoints, exercisesOfBody } from "@/lib/progress/study";
+import { LEVEL_TEST } from "@/lib/content/site";
+import { parseLesson, sameAnswer } from "@/lib/lesson";
+import { countWords, writingPartsOf } from "@/lib/lesson-writing";
+import { exercisePoints, exercisesOfBody, type Exercise } from "@/lib/progress/study";
 import { FX_PROFILES } from "./fixtures";
 
 type Row = Record<string, unknown>;
@@ -64,7 +67,16 @@ export function demoLessonResults(): Row[] {
       exercises.slice(0, doneParts).forEach((ex, j) => {
         const t = exercisePoints(ex);
         const b = Math.min(t, Math.round(t * (ability + ((j * 5) % 9) / 100)));
-        parts[j] = { s: b, b, t, n: 1 + (j % 2), at: at(-(days[k] ?? 3)) };
+        const n = 1 + (j % 2);
+        // Tried twice: the last try was one point lower than the best (so "Best try" shows in My work).
+        const s = n > 1 ? Math.max(0, b - 1) : b;
+        const part: Record<string, unknown> = { s, b, t, n, at: at(-(days[k] ?? 3)) };
+        // Answers are kept from 14 Dec 2026; every fourth lesson stays "score only", like older rows.
+        if (k % 4 !== 3) {
+          part.a = demoAnswers(ex, s);
+          part.ba = demoAnswers(ex, b);
+        }
+        parts[j] = part;
       });
       const score = Object.values(parts).reduce((t: number, p) => t + (p as { b: number }).b, 0);
       out.push({
@@ -85,13 +97,29 @@ export function demoLessonResults(): Row[] {
   return out;
 }
 
+/** Answers that score exactly `right` points: the right option / word first, then wrong ones. */
+function demoAnswers(ex: Exercise, right: number): (number | string | null)[] {
+  if (ex.kind === "quiz")
+    return ex.items.map((q, i) => {
+      const good = q.options.findIndex((o) => o.correct);
+      return i < right ? good : q.options.length > 1 ? (good + 1) % q.options.length : null;
+    });
+  const gaps = ex.items.flat().filter((p): p is { answers: string[] } => "answers" in p);
+  const WRONG = ["most", "the people", "two", "plastic", ""];
+  return gaps.map((g, i) => {
+    if (i < right) return g.answers[0];
+    const w = WRONG[i % WRONG.length];
+    return g.answers.some((x) => sameAnswer(w, x)) ? "" : w;
+  });
+}
+
 export function demoLevelChecks(): Row[] {
   const out: Row[] = students()
-    .map((s, i) => (LEVELS[i] ? { id: `dl000000-0000-4000-8000-${String(i + 1).padStart(12, "0")}`, student_id: s.id, level: LEVELS[i], score: 6 + i, total: 18, taken_at: at(-18 - i) } : null))
+    .map((s, i) => (LEVELS[i] ? { id: `dl000000-0000-4000-8000-${String(i + 1).padStart(12, "0")}`, student_id: s.id, level: LEVELS[i], score: 6 + i, total: 18, answers: levelAnswers(6 + i), taken_at: at(-18 - i) } : null))
     .filter((x) => x !== null) as Row[];
   // One of the students waiting for approval took the level check while waiting.
   const waiting = FX_PROFILES.find((p) => p.role === "student" && p.status === "pending");
-  if (waiting) out.push({ id: "dl000000-0000-4000-8000-000000000099", student_id: waiting.id, level: "B1", score: 10, total: 18, taken_at: at(0, 9) });
+  if (waiting) out.push({ id: "dl000000-0000-4000-8000-000000000099", student_id: waiting.id, level: "B1", score: 10, total: 18, answers: levelAnswers(10), taken_at: at(0, 9) });
   return out;
 }
 
@@ -111,5 +139,78 @@ export function demoPostViews(): Row[] {
       out.push({ slug: l.slug, day: vnDay(-d), views: base, members: Math.floor(base * (0.25 + ((i + d) % 4) / 10)) });
     }
   });
+  return out;
+}
+
+/** Level check answers as /api/progress keeps them: the first `right` questions answered correctly. */
+function levelAnswers(right: number) {
+  return LEVEL_TEST.map((q, i) => ({ q: q.q, o: [...q.o], a: q.a, pick: i < right ? q.a : (q.a + 1) % q.o.length }));
+}
+
+const SAMPLE_WRITING = [
+  "I think one animal in my country that needs more protection is the Asian elephant. There are not many elephants left in Vietnam because people cut down the forests where they live. Also, some people still hunt them. The government should make bigger national parks and give money to farmers who live near the forest, so they do not need to hurt the elephants. Schools can also teach children why elephants are important.",
+  "The table shows four different numbers. Overall, the biggest figure is in the first row and the smallest is in the last one. The first two rows are quite similar, while the third row is much higher than the others. In conclusion, there are clear differences between the groups, and the highest figure is almost twice the lowest.",
+  "Some people think this is a good idea, while others disagree. In my opinion, it has more advantages than disadvantages. Firstly, it helps young people to learn new skills, for example using computers. Secondly, it saves time and money for families. However, there are also some problems. People may spend too much time online and feel tired. To sum up, I believe the benefits are bigger, but we should use it carefully.",
+];
+
+/** Writing done inside lessons (migration 010 lesson_writings) by the first few sample students. */
+export function demoLessonWritings(): Row[] {
+  const out: Row[] = [];
+  students()
+    .slice(0, 5)
+    .forEach((s, i) => {
+      const [days, nLessons] = PLAN[i % PLAN.length];
+      lessonsFor(i, nLessons)
+        .slice(0, 2)
+        .forEach((l, k) => {
+          writingPartsOf(parseLesson(l.body))
+            .slice(0, i % 2 ? 1 : 3)
+            .forEach((w, j) => {
+              const body = SAMPLE_WRITING[w.ielts === 1 ? 1 : w.ielts === 2 ? 2 : 0];
+              out.push({
+                id: `dw000000-0000-4000-8000-${String(i * 100 + k * 10 + j + 1).padStart(12, "0")}`,
+                student_id: s.id,
+                slug: l.slug,
+                title: l.title,
+                part: w.part,
+                prompt: w.prompt,
+                body,
+                word_count: countWords(body),
+                created_at: at(-(days[k] ?? 3), 19),
+                updated_at: at(-(days[k] ?? 3), 20),
+              });
+            });
+        });
+    });
+  return out;
+}
+
+/** Pig Talk answers (migration 010 pig_answers) for the first sample students. */
+export function demoPigAnswers(): Row[] {
+  const talk: [string, string, boolean, number, string, { original: string; better: string; why: string } | null][] = [
+    ["What do you think about the story?", "I think it is very interesting because the bees help the forest.", true, 1.2, "Great idea! Bees really do help plants grow.", null],
+    ["Would you like to visit this place? Why?", "Yes, I want to go there because I like nature and I want see the animals.", true, 0.8, "Nature lovers unite!", { original: "I want see the animals", better: "I want to see the animals", why: "after 'want' we use 'to' + verb" }],
+    ["What is one thing your city could do better?", "More bus and less motorbike.", false, 0.3, "Short and clear! Can you say a bit more?", { original: "More bus and less motorbike.", better: "We need more buses and fewer motorbikes.", why: "use plurals and 'fewer' for things you can count" }],
+    ["What did you learn from the story?", "I learned that small changes can make a big difference.", true, 0, "Same answer as last time? Nice try!", null],
+  ];
+  const out: Row[] = [];
+  students()
+    .slice(0, 3)
+    .forEach((s, i) => {
+      const lesson = lessonsFor(i, 2)[0] ?? NEWS_2026[0];
+      talk.forEach(([question, answer, spoken, delta, reaction, correction], k) => {
+        out.push({
+          id: `dp100000-0000-4000-8000-${String(i * 10 + k + 1).padStart(12, "0")}`,
+          student_id: s.id,
+          slug: lesson.slug,
+          question,
+          answer,
+          spoken,
+          delta,
+          reply: { reaction, next_question: "", question_type: "personal", new_word: null, mood: "happy", correction: correction ? { needed: true, ...correction } : null },
+          created_at: at(-k, 17 + k),
+        });
+      });
+    });
   return out;
 }

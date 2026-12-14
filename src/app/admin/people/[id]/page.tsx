@@ -76,6 +76,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
                   {p.status === "active" && (
                     <>
                       {" "}· <Link href={`/teacher/students/${p.id}`} className="text-brand-700 underline">full progress</Link>
+                      {" "}· <Link href={`/teacher/students/${p.id}/work`} className="text-brand-700 underline">all work</Link>
                     </>
                   )}
                 </li>

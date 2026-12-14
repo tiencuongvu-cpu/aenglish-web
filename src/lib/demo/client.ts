@@ -7,7 +7,7 @@
 import { NEWS_2026 } from "@/lib/content/news-2026";
 import { NEWS_LESSON_BODY, SAMPLE_POSTS } from "@/lib/content/sample-posts";
 import { demoWritingAttempts } from "./writing";
-import { demoLessonResults, demoLevelChecks, demoPostViews, demoStudyLog } from "./study";
+import { demoLessonResults, demoLessonWritings, demoLevelChecks, demoPigAnswers, demoPostViews, demoStudyLog } from "./study";
 import { demoIeltsSubmission, demoIeltsTask, demoNotes, demoSpeakingAttempts, demoSummaries } from "./speaking";
 import {
   FX_ASSIGNMENTS,
@@ -72,6 +72,8 @@ function db(): Record<string, Row[]> {
     progress_summaries: demoSummaries(),
     lesson_results: demoLessonResults(),
     level_checks: demoLevelChecks(),
+    lesson_writings: demoLessonWritings(),
+    pig_answers: demoPigAnswers(),
     study_log: demoStudyLog(),
     post_views: demoPostViews(),
     site_settings: [],
@@ -237,6 +239,8 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
     case "lesson_results":
     case "level_checks":
     case "study_log":
+    case "lesson_writings":
+    case "pig_answers":
       return row.student_id === uid || (me?.role === "teacher" && data.class_members.some((m) => m.student_id === row.student_id && myClasses.includes(m.class_id)));
     case "posts":
       return row.published === true || row.author_id === uid;

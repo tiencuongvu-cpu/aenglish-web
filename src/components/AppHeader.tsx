@@ -9,7 +9,7 @@ const ROLE_LABEL: Record<Role, string> = { admin: "Admin", teacher: "Teacher", s
 export default function AppHeader({ name, role }: { name: string; role: Role }) {
   const links: [string, string][] =
     role === "student"
-      ? [["/student", "My dashboard"], ["/library?type=news", "Lessons"], ["/writing", "IELTS Writing"], ["/speaking", "IELTS Speaking"], ["/downloads", "Downloads"], ["/level-test", "Level check"]]
+      ? [["/student", "My dashboard"], ["/student/work", "My work"], ["/library?type=news", "Lessons"], ["/writing", "IELTS Writing"], ["/speaking", "IELTS Speaking"], ["/downloads", "Downloads"], ["/level-test", "Level check"]]
       : role === "admin"
         ? [["/admin", "Admin"], ["/teacher", "My classes"], ["/admin/posts", "Posts"], ["/writing", "IELTS Writing"], ["/speaking", "IELTS Speaking"], ["/", "View website"]]
         : [["/teacher", "My classes"], ["/teacher/posts", "Posts"], ["/library", "Library"], ["/writing", "IELTS Writing"], ["/speaking", "IELTS Speaking"], ["/downloads", "Downloads"]];

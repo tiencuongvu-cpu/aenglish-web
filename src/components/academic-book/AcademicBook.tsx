@@ -47,6 +47,33 @@ export function langOutline(o: BookOutline) {
 }
 
 export function CoverArt({ book }: { book: BookOutline["book"] }) {
+  if (book === "listening")
+    return (
+      <svg viewBox="0 0 400 260" width="100%">
+        {[30, 70, 110, 60, 140, 90, 170, 120, 80, 150, 100, 60, 130, 90, 50, 110, 70, 40].map((h, i) => (
+          <rect key={i} x={22 + i * 20} y={130 - h / 2} width="11" height={h} rx="5.5" fill={i % 5 === 2 ? "#ffc629" : i % 7 === 4 ? "#22b573" : "#ffffff"} />
+        ))}
+        <rect x="120" y="214" width="160" height="34" rx="17" fill="#ffc629" />
+        <text x="200" y="237" textAnchor="middle" fontSize="16" fontWeight="800" fill="#121117">Part 1 · 2 · 3 · 4</text>
+      </svg>
+    );
+  if (book === "reading")
+    return (
+      <svg viewBox="0 0 400 260" width="100%">
+        <rect x="40" y="16" width="200" height="228" rx="10" fill="#ffffff" />
+        {[44, 66, 88, 110, 150, 172, 194, 216].map((y, i) => (
+          <rect key={y} x="62" y={y} width={i % 4 === 3 ? 100 : 156} height="8" rx="4" fill={i === 1 || i === 5 ? "#ffc629" : "#d8d6e3"} />
+        ))}
+        <text x="52" y="52" fontSize="14" fontWeight="800" fill="#121117">A</text>
+        <text x="52" y="158" fontSize="14" fontWeight="800" fill="#121117">B</text>
+        {["TRUE", "FALSE", "NOT GIVEN"].map((w, i) => (
+          <g key={w}>
+            <rect x="260" y={40 + i * 64} width="120" height="40" rx="20" fill={i === 2 ? "#ffc629" : i === 0 ? "#22b573" : "#ffffff"} />
+            <text x="320" y={66 + i * 64} textAnchor="middle" fontSize="15" fontWeight="800" fill="#121117">{w}</text>
+          </g>
+        ))}
+      </svg>
+    );
   if (book === "vocabulary")
     return (
       <svg viewBox="0 0 400 260" width="100%">
@@ -101,7 +128,7 @@ function Cover({ o, sample }: { o: BookOutline; sample: boolean }) {
         <p className="bk-cover-title">
           Academic IELTS
           <br />
-          <span>{o.book === "vocabulary" ? "Vocabulary" : "Grammar"}</span>
+          <span>{o.short}</span>
         </p>
         <p className="bk-cover-sub">{o.subtitle}</p>
         <ul className="bk-cover-facts">
@@ -116,9 +143,9 @@ function Cover({ o, sample }: { o: BookOutline; sample: boolean }) {
             each on its own pages
           </li>
           <li>
-            <strong>294</strong> Band 9 models
+            <strong>{o.coverFact[0]}</strong> {o.coverFact[1]}
             <br />
-            quoted as examples
+            {o.coverFact[2]}
           </li>
         </ul>
         {sample && <p className="lb-sample-flag">Sample edition: contents and one complete chapter</p>}
@@ -228,6 +255,24 @@ const COLOUR_KEY: Record<BookOutline["book"], [Tone, string, string][]> = {
     ["plan", "Punctuation", "The punctuation rule that goes with the structure."],
     ["trap", "Common mistakes", "Errors Vietnamese learners often make, and the fix."],
     ["learn", "Sentences to learn", "Whole sentences from the models worth memorising."],
+  ],
+  listening: [
+    ["try", "Try it first / Practice", "Your turn: questions on a recording written for this book."],
+    ["info", "The skill", "What the skill or question type tests, explained in plain English."],
+    ["plan", "Step by step", "The method to use before, during and after the recording."],
+    ["exam", "Worked example", "A script with the answers found and explained, line by line."],
+    ["think", "Why this is Band 9", "What a Band 9 listener does that a Band 7 listener misses."],
+    ["trap", "Traps", "Distractors and errors that cost Vietnamese learners marks, and the fix."],
+    ["vocab", "Words to know", "Topic words and paraphrases that recordings use."],
+  ],
+  reading: [
+    ["try", "Try it first / Practice", "Your turn: questions on a passage written for this book."],
+    ["info", "The skill", "What the skill or question type tests, explained in plain English."],
+    ["plan", "Step by step", "The method, with timing, for this question type."],
+    ["exam", "Worked example", "A passage with each answer located and explained."],
+    ["think", "Why this is Band 9", "What a Band 9 reader does that a Band 7 reader misses."],
+    ["trap", "Traps", "Distractors and errors that cost Vietnamese learners marks, and the fix."],
+    ["vocab", "Words to know", "Academic words and paraphrase chains from the passages."],
   ],
 };
 
@@ -447,7 +492,7 @@ function BackCover({ o }: { o: BookOutline }) {
     <section className="bk-back">
       <div>
         <p className="bk-cover-kicker">Aenglish · IELTS Academic</p>
-        <p className="bk-back-title">{o.book === "vocabulary" ? "Learn the words Band 9 answers really use, and use them precisely." : "Build every sentence with control, from the word to the whole paragraph."}</p>
+        <p className="bk-back-title">{o.back}</p>
         <ul className="bk-back-list">
           {o.parts.map((p) => (
             <li key={p.anchor}>

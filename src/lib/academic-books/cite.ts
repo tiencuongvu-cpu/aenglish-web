@@ -91,7 +91,47 @@ export function chapterIssues(body: LangChapterBody, chapter: string): string[] 
   };
   for (const u of body.units) walk(u.blocks, `${chapter} ${u.code}`);
   if (body.review) walk(body.review, `${chapter} review`);
+  out.push(...evidenceIssues(body, chapter));
   for (const s of body.sources ?? []) for (const code of s.codes) if (!unitByCode(code)) out.push(`${chapter}: source ${code} does not exist`);
+  return out;
+}
+
+const plain = (s: string) => norm(s.replace(/\[\[|\]\]|\*\*|\{\{|\}\}/g, ""));
+
+/** Every string inside a list of blocks (for the evidence check). */
+function stringsIn(x: unknown, acc: string[] = []): string[] {
+  if (typeof x === "string") acc.push(x);
+  else if (Array.isArray(x)) for (const y of x) stringsIn(y, acc);
+  else if (x && typeof x === "object") for (const y of Object.values(x)) stringsIn(y, acc);
+  return acc;
+}
+
+/**
+ * Listening and Reading books: every {{evidence}} must be copied exactly from a passage or script
+ * in the same chapter, and passage and script ids must be unique in the chapter.
+ */
+export function evidenceIssues(body: LangChapterBody, chapter: string): string[] {
+  const out: string[] = [];
+  const sources: string[] = [];
+  const ids = new Set<string>();
+  const collect = (blocks: Block[]) => {
+    for (const b of blocks) {
+      if (b.k === "panel") collect(b.body);
+      if (b.k === "passage" || b.k === "script") {
+        if (ids.has(b.id)) out.push(`${chapter}: duplicate passage or script id ${b.id}`);
+        ids.add(b.id);
+        sources.push(plain(b.k === "passage" ? b.paras.map((x) => x.text).join(" ") : b.lines.map((x) => x.text).join(" ")));
+      }
+    }
+  };
+  for (const u of body.units) collect(u.blocks);
+  if (body.review) collect(body.review);
+  const all = stringsIn([body.units.map((u) => u.blocks), body.review ?? []]);
+  for (const s of all)
+    for (const m of s.matchAll(/\{\{(.+?)\}\}/g)) {
+      const ev = plain(m[1]);
+      if (!sources.some((t) => t.includes(ev))) out.push(`${chapter}: evidence not found in any passage or script: "${m[1].slice(0, 70)}"`);
+    }
   return out;
 }
 

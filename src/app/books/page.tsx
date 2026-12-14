@@ -5,8 +5,8 @@ import { CoverArt } from "@/components/academic-book/AcademicBook";
 import { BOOK_ORDER, bookOf, bookStats } from "@/lib/academic-books/web";
 
 export const metadata = {
-  title: "IELTS books: Academic Vocabulary and Academic Grammar",
-  description: "Two free Aenglish books for IELTS Academic Writing and Speaking: Academic IELTS Vocabulary and Academic IELTS Grammar, with examples from Band 9 models. For members.",
+  title: "IELTS books: the Academic IELTS series",
+  description: "The Aenglish Academic IELTS series: Listening, Reading, Vocabulary and Grammar books aimed at Band 9, the companions to Academic IELTS Writing & Speaking. For members.",
   robots: { index: false },
 };
 
@@ -19,9 +19,13 @@ export default async function BooksPage() {
         <section className="border-b border-line bg-brand-600 text-white">
           <div className="container-x py-10 sm:py-14">
             <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Members · IELTS books</p>
-            <h1 className="mt-3 max-w-3xl font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">Vocabulary and grammar for Band 9.</h1>
+            <h1 className="mt-3 max-w-3xl font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">The Academic IELTS series, aimed at Band 9.</h1>
             <p className="mt-4 max-w-2xl text-lg text-white/85">
-              Two complete books for IELTS Academic Writing and Speaking. Every example comes from the Band 9 models in our practice bank, and every unit ends with practice and answers.
+              Six books that work as one course: Listening, Reading, Vocabulary and Grammar here, and Writing &amp; Speaking on the{" "}
+              <Link href="/downloads" className="underline">
+                Downloads
+              </Link>{" "}
+              page. Every unit ends with practice and answers, and the books point to each other where they help.
             </p>
           </div>
         </section>
@@ -31,7 +35,7 @@ export default async function BooksPage() {
             const s = bookStats(o);
             return (
               <article key={b} className="card-pop flex flex-col overflow-hidden">
-                <div className={`${b === "vocabulary" ? "bg-brand-600" : "bg-ink"} px-6 pt-6 pb-2 text-white`}>
+                <div className={`${b === "vocabulary" || b === "listening" ? "bg-brand-600" : "bg-ink"} px-6 pt-6 pb-2 text-white`}>
                   <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">{o.kicker}</p>
                   <h2 className="mt-2 font-display text-3xl leading-tight font-extrabold">{o.title}</h2>
                   <div className="mx-auto mt-3 max-w-xs opacity-95" aria-hidden="true">

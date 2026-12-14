@@ -2,7 +2,7 @@
 import { LANG_BOOKS } from ".";
 import type { BookOutline, LangBook, OutlineChapter, OutlinePart } from "./types";
 
-export const BOOK_ORDER: LangBook[] = ["vocabulary", "grammar"];
+export const BOOK_ORDER: LangBook[] = ["listening", "reading", "vocabulary", "grammar"];
 
 export function bookOf(slug: string): BookOutline | undefined {
   return (BOOK_ORDER as string[]).includes(slug) ? LANG_BOOKS[slug as LangBook] : undefined;

@@ -2,6 +2,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PasswordForm, PersonForm } from "@/components/admin/PersonForms";
 import ConfirmButton from "@/components/ConfirmButton";
+import ContactEmailForm from "@/components/ContactEmailForm";
+import { setStudentEmail } from "@/app/teacher/actions";
+import { loadContactEmails } from "@/lib/contact-email";
 import StudentApproval, { loadClassOptions } from "@/components/admin/StudentApproval";
 import { createAdminClient } from "@/lib/supabase/server";
 import { requireRole } from "@/lib/auth";
@@ -30,9 +33,10 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   const classes = ((memberships ?? []) as unknown as { classes: { id: string; name: string } | null }[]).map((m) => m.classes).filter(Boolean) as { id: string; name: string }[];
   const own = id === user.id;
   const waiting = p.role === "student" && p.status !== "active";
-  const [classOptions, email] = await Promise.all([
+  const [classOptions, email, mail] = await Promise.all([
     waiting ? loadClassOptions(supabase) : Promise.resolve([]),
     createAdminClient().auth.admin.getUserById(id).then((r) => r.data?.user?.email ?? ""),
+    loadContactEmails([id]).then((m) => m.get(id)),
   ]);
 
   return (
@@ -43,6 +47,20 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
         <p className="mt-1 text-mute">
           {p.username ? `Username: ${p.username} · ` : email ? `${email} · ` : ""}Joined {relTime(p.created_at)}
         </p>
+        {p.role === "student" ? (
+          <div className="mt-3 max-w-md">
+            <ContactEmailForm
+              action={setStudentEmail.bind(null, p.id)}
+              id="person-email"
+              label={mail?.email ? (mail.source === "signin" ? "✉️ Email for tasks (their sign-in email)" : "✉️ Email for tasks") : "✉️ Email for tasks: not set yet"}
+              initial={mail?.email ?? ""}
+              placeholder="e.g. name@gmail.com"
+              compact
+            />
+          </div>
+        ) : (
+          <p className="mt-1 text-sm">✉️ Email for tasks: {mail?.email ? <b>{mail.email}</b> : <span className="text-rose-500">not set yet</span>}</p>
+        )}
       </div>
 
       {waiting && (

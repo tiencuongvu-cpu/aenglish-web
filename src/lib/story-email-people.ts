@@ -1,9 +1,10 @@
 /**
  * Who gets the weekly story email (server only, service role; call only after an admin check).
- * Active students with email_prefs.weekly = true and a real email address.
+ * Active students with email_prefs.weekly = true and an email for tasks and messages
+ * (their saved contact email, else a real sign-in email: see src/lib/contact-email.ts).
  */
 import { createAdminClient } from "@/lib/supabase/server";
-import { isRealEmail } from "./story-email";
+import { contactEmails } from "./contact-email";
 
 export type Recipient = { id: string; name: string; email: string };
 export type Audience = { ready: boolean; optedIn: number; noEmail: number; recipients: Recipient[]; error?: string };
@@ -16,17 +17,7 @@ export async function storyAudience(): Promise<Audience> {
   if (!ids.length) return { ready: true, optedIn: 0, noEmail: 0, recipients: [] };
   const { data: people } = await admin.from("profiles").select("id, full_name, role, status").in("id", ids);
   const active = ((people ?? []) as { id: string; full_name: string; role: string; status: string }[]).filter((p) => p.role === "student" && p.status === "active");
-  const recipients: Recipient[] = [];
-  // Profiles have no email column: read each account's email, a few at a time.
-  for (let i = 0; i < active.length; i += 10) {
-    const batch = await Promise.all(
-      active.slice(i, i + 10).map(async (p) => {
-        const { data } = await admin.auth.admin.getUserById(p.id);
-        const email = data?.user?.email ?? "";
-        return isRealEmail(email) ? { id: p.id, name: String(p.full_name ?? ""), email } : null;
-      }),
-    );
-    recipients.push(...batch.filter((r): r is Recipient => r !== null));
-  }
+  const emails = await contactEmails(active.map((p) => p.id));
+  const recipients: Recipient[] = active.filter((p) => emails.has(p.id)).map((p) => ({ id: p.id, name: String(p.full_name ?? ""), email: emails.get(p.id)! }));
   return { ready: true, optedIn: active.length, noEmail: active.length - recipients.length, recipients };
 }

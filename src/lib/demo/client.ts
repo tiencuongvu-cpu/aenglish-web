@@ -25,8 +25,10 @@ const iso = (hoursFromNow: number) => new Date(Date.now() + hoursFromNow * HOUR)
 
 function db(): Record<string, Row[]> {
   return {
-    // Demo only: two username students also have an email address, so the weekly story email can be tried.
-    profiles: FX_PROFILES.map((p) => ({ ...p, email: p.email ?? DEMO_STUDENT_EMAILS[p.username ?? ""] ?? null, created_at: iso(-24 * 20) })),
+    // `email` is the sign-in (auth) email; username accounts have none (the internal address is used).
+    // contact_email = "Email for tasks and messages": two username students already added one, so the
+    // task emails and the weekly story email can be tried; the other username students have none yet.
+    profiles: FX_PROFILES.map((p) => ({ ...p, contact_email: DEMO_STUDENT_EMAILS[p.username ?? ""] ?? null, created_at: iso(-24 * 20) })),
     classes: FX_CLASSES.map((c) => ({ ...c, created_at: iso(-24 * 20) })),
     class_members: FX_MEMBERS.map((m) => ({ ...m, joined_at: iso(-24 * 19) })),
     materials: FX_MATERIALS.map((m) => ({
@@ -560,6 +562,7 @@ export function createDemoClient(uid: string | null) {
             role: meta.role === "teacher" ? "teacher" : "student",
             status: "pending", // like the real trigger: everyone who signs up waits for approval
             bio: "",
+            contact_email: null,
             created_at: new Date().toISOString(),
           });
           return { data: { user: { id } }, error: null };

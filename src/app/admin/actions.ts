@@ -4,6 +4,7 @@ import { createHash } from "node:crypto";
 import { revalidatePath, revalidateTag } from "next/cache";
 import { PIG_TAG, POSTS_TAG, SETTINGS_TAG } from "@/lib/content/cache";
 import { redirect } from "next/navigation";
+import { contactEmailFor } from "@/lib/contact-email";
 import { DEFAULT_SETTINGS, SETTING_KEYS, type Settings } from "@/lib/content/settings";
 import { notifyStudentDecision } from "@/lib/mail";
 import { NEW_PEN } from "@/lib/pig/engine";
@@ -44,10 +45,9 @@ export async function setTeacherStatus(teacherId: string, status: "active" | "re
   revalidatePath("/admin", "layout");
 }
 
-/** Email of an account (profiles has no email column). */
+/** Where an account's emails go: the saved email for tasks and messages, else a real sign-in email. */
 async function emailOf(id: string) {
-  const { data } = await createAdminClient().auth.admin.getUserById(id);
-  return data?.user?.email ?? "";
+  return (await contactEmailFor(id)) ?? "";
 }
 
 /**

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import AppHeader from "@/components/AppHeader";
+import EmailReminderCard from "@/components/EmailReminderCard";
 import { SkillBars, Sparkline } from "@/components/Charts";
 import JoinClassForm from "@/components/JoinClassForm";
 import { PigFace, PlayPigButton } from "@/components/pig/PigLauncher";
@@ -140,6 +141,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
     <>
       <AppHeader name={profile.full_name} role={profile.role} />
       <main className="container-x space-y-8 py-8 sm:py-10">
+        <EmailReminderCard />
         {/* Today: what to do now. Always at the top, whichever tab is open. */}
         <section className="card-pop p-6 sm:p-8" id="today" data-today>
           <div className="flex flex-wrap items-end justify-between gap-4">

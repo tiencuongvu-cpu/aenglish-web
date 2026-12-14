@@ -4,6 +4,7 @@ import AppHeader from "@/components/AppHeader";
 import { PulseTable } from "@/components/progress/StudyCards";
 import { requireRole } from "@/lib/auth";
 import { loadClassBoard, type Cell } from "@/lib/class-board";
+import { contactEmails, nameList } from "@/lib/contact-email";
 import { fmtDate, levelColor, relTime } from "@/lib/format";
 
 export const metadata = { title: "Class dashboard", robots: { index: false } };
@@ -39,6 +40,9 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
   const { supabase, profile } = await requireRole("teacher");
   const b = await loadClassBoard(supabase, id);
   if (!b) notFound();
+  // Who can get task emails (service role, after the class check above).
+  const emails = await contactEmails(b.students.map((s) => s.id));
+  const noEmail = b.students.filter((s) => !emails.has(s.id));
   const col = levelColor(b.cls.level);
   const n = b.students.length;
   const tiles: [string, string, string, string][] = [
@@ -62,6 +66,18 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
               <span className={`badge text-white ${col.solid}`}>{b.cls.level}</span>
               <h1 className="h1 mt-2">{b.cls.name}: dashboard</h1>
               <p className="mt-1 text-mute">{n} students · {b.tasks.length} tasks{b.cls.teacher ? ` · teacher ${b.cls.teacher}` : ""}</p>
+              {n > 0 && (
+                <p className="mt-1 text-sm" data-email-count>
+                  ✉️ {n - noEmail.length}/{n} have an email for tasks
+                  {noEmail.length > 0 && (
+                    <>
+                      {" · "}
+                      <span className="text-mute">no email yet: {nameList(noEmail.map((s) => s.name), 6)}</span>{" "}
+                      <Link href={`/teacher/classes/${id}#students`} className="font-bold text-brand-600 underline">Add emails</Link>
+                    </>
+                  )}
+                </p>
+              )}
             </div>
             <div className="flex flex-wrap gap-2">
               <Link href={`/teacher/classes/${id}#tasks`} className="btn btn-accent">+ Set work</Link>

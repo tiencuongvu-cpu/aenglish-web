@@ -51,12 +51,15 @@ export function AssignWorkForm({
   draftOwn,
   options,
   isAdmin = false,
+  emailNote = "",
 }: {
   action: (prev: unknown, f: FormData) => Promise<Result>;
   draft: (picked: string, due: string) => Promise<Draft>;
   draftOwn: (topic: string, skill: string) => Promise<OwnDraft>;
   options: PickOption[];
   isAdmin?: boolean;
+  /** Who has an email for tasks, e.g. "2 of 12 students have no email yet (…)". */
+  emailNote?: string;
 }) {
   const [state, formAction, pending] = useActionState(action, undefined);
   const [kind, setKind] = useState<"lesson" | "writing" | "speaking" | "own">("lesson");
@@ -236,9 +239,12 @@ export function AssignWorkForm({
         </>
       )}
       <div className="flex flex-wrap items-center gap-4">
-        <label className="flex items-center gap-2 text-sm font-semibold">
-          <input type="checkbox" name="email" className="h-4 w-4" /> Also email it to students who have an email address
-        </label>
+        <div className="min-w-0 flex-1 space-y-1">
+          <label className="flex items-center gap-2 text-sm font-semibold">
+            <input type="checkbox" name="email" className="h-4 w-4" /> Also email it to the students
+          </label>
+          {emailNote && <p className="text-xs text-mute" data-email-note>{emailNote}</p>}
+        </div>
         <button className="btn ml-auto" disabled={pending || (own ? !title.trim() || !ownText.trim() : !picked)}>{pending ? "Setting…" : "Set this task"}</button>
       </div>
       {state?.ok && <p className="rounded-xl bg-lime-100 p-3 text-sm font-semibold">✓ {state.ok}</p>}

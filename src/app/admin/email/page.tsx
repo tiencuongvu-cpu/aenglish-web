@@ -6,6 +6,7 @@ import { DEMO } from "@/lib/demo/mode";
 import { fmtDate, fmtDay } from "@/lib/format";
 import { mailReady } from "@/lib/mail";
 import { storyAudience } from "@/lib/story-email-people";
+import { contactEmailFor } from "@/lib/contact-email";
 
 export const metadata = { title: "Weekly email" };
 
@@ -14,10 +15,11 @@ type Sent = { id: string; slug: string; title: string; recipients: number; sent_
 /** The weekly story email: the admin generates, edits, previews and sends it by hand. */
 export default async function WeeklyEmail() {
   const { supabase, user } = await requireRole("admin");
-  const [posts, audience, { data: hist, error: histError }] = await Promise.all([
+  const [posts, audience, { data: hist, error: histError }, myEmail] = await Promise.all([
     publishedPosts(),
     storyAudience(),
     supabase.from("story_emails").select("id, slug, title, recipients, sent_at").order("sent_at", { ascending: false }).limit(30),
+    contactEmailFor(user.id),
   ]);
   const lessons: LessonOption[] = posts
     .filter((p) => p.kind === "news")
@@ -45,8 +47,8 @@ export default async function WeeklyEmail() {
         {(
           [
             ["Turned it on", audience.optedIn, "Active students who asked for the email", "bg-lime-100"],
-            ["Will get it", count, "Turned on and have a real email address", "bg-sky-100"],
-            ["No email address", audience.noEmail, "Username accounts: they can't get emails", "bg-butter-100"],
+            ["Will get it", count, "Turned on and have an email for tasks and messages", "bg-sky-100"],
+            ["No email yet", audience.noEmail, "Turned on but have no email: they can add one in My account", "bg-butter-100"],
           ] as const
         ).map(([label, n, help, bg]) => (
           <div key={label} className={`rounded-2xl border border-line p-4 ${bg}`}>
@@ -60,7 +62,7 @@ export default async function WeeklyEmail() {
 
       <section className="card space-y-4">
         {lessons.length ? (
-          <StoryEmailComposer lessons={lessons} count={count} mail={mail} sentBefore={sentBefore} myEmail={user.email ?? ""} />
+          <StoryEmailComposer lessons={lessons} count={count} mail={mail} sentBefore={sentBefore} myEmail={myEmail ?? ""} />
         ) : (
           <p className="text-mute">There are no published news lessons yet.</p>
         )}

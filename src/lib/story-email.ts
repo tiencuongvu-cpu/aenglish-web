@@ -1,8 +1,8 @@
 /**
  * Weekly story email (server only): who gets it, the AI draft, and the facts the draft is built from.
  *
- * Recipients = ACTIVE students who turned the email on (email_prefs.weekly) AND have a real email
- * address (not the internal <username>@STUDENT_EMAIL_DOMAIN address of username accounts).
+ * Recipients = ACTIVE students who turned the email on (email_prefs.weekly) AND have an email for
+ * tasks and messages (src/lib/contact-email.ts; never the internal address of username accounts).
  * The admin always sees, edits and sends the email by hand on /admin/email; nothing is automatic.
  */
 import { z } from "zod";
@@ -11,8 +11,6 @@ import { contentDailyLimit, stripLinks } from "./content-ai";
 import { parseLesson, type VocabItem } from "./lesson";
 import { SITE_URL } from "./story-email-format";
 
-const STUDENT_DOMAIN = process.env.STUDENT_EMAIL_DOMAIN || "students.aenglish.online";
-export const isRealEmail = (email: string | null | undefined) => !!email && email.includes("@") && !email.toLowerCase().endsWith(`@${STUDENT_DOMAIN}`);
 /** Gmail allows about 500 emails a day; keep room for class emails. */
 export const storyEmailMax = () => Number(process.env.STORY_EMAIL_MAX ?? 400) || 0;
 /** Pause between two emails, so Gmail doesn't see a burst. */

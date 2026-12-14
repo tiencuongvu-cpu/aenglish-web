@@ -1,6 +1,6 @@
 -- Aenglish – migration 010: word bank, lesson views and the weekly story email
 -- Run once in Supabase (after 008): SQL Editor > New query > paste > Run. Safe to run again.
--- Only adds tables and widens one check; nothing is deleted or rewritten.
+-- Only adds tables, one column and widens one check; nothing is deleted or rewritten.
 --
 -- word_bank:    words a student saves from lesson vocabulary cards, with a review schedule
 --               (spaced repetition: a word you know comes back later and later).
@@ -8,6 +8,7 @@
 -- email_prefs:  students who asked for the weekly story email.
 -- story_emails: when the admin sent the weekly story email, and to how many students.
 -- study_log:    two new kinds, 'review' (word review) and 'game' (Word Match).
+-- profiles:     contact_email, the address for task and feedback emails (section 6).
 
 -- 1) Word bank
 create table if not exists public.word_bank (
@@ -134,3 +135,22 @@ create policy "pig answers: read own, taught or admin" on public.pig_answers
   for select to authenticated
   using (student_id = (select auth.uid()) or public.is_admin() or public.teaches_student(student_id));
 grant select on public.pig_answers to authenticated;
+
+-- 6) Email for tasks and messages (Vu, 2026-12-14: every student and teacher registers an email,
+--    and the teacher's or admin's task emails go to that address).
+--    contact_email is the address the website sends class emails to. It does NOT change how anyone
+--    signs in: username accounts keep signing in with their username. Empty = use the sign-in
+--    email if it is a real address. The website writes it with the service role after checking
+--    who is asking (the person themselves, their teacher or the admin). The existing profiles
+--    policies already stop anyone changing their own role or status.
+alter table public.profiles add column if not exists contact_email text;
+alter table public.profiles drop constraint if exists profiles_contact_email_check;
+alter table public.profiles add constraint profiles_contact_email_check
+  check (
+    contact_email is null
+    or (
+      char_length(contact_email) <= 254
+      and contact_email = lower(contact_email)
+      and contact_email ~ '^[^[:space:]@]+@[^[:space:]@]+\.[^[:space:]@]+$'
+    )
+  );

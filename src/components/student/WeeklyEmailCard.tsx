@@ -1,6 +1,7 @@
 import WeeklyEmailToggle from "@/components/student/WeeklyEmailToggle";
 import { getSessionProfile } from "@/lib/auth";
-import { isRealEmail } from "@/lib/story-email";
+import Link from "next/link";
+import { contactEmailOf } from "@/lib/contact-email";
 
 /**
  * Student dashboard: "Weekly story email: on/off". Server component with no props:
@@ -11,15 +12,23 @@ export default async function WeeklyEmailCard() {
   if (!user || profile?.role !== "student" || profile.status !== "active") return null;
   const { data, error } = await supabase.from("email_prefs").select("weekly").eq("student_id", user.id).maybeSingle();
   if (error) return null; // migration 010 not run yet: show nothing
-  const real = isRealEmail(user.email);
+  const { data: me } = await supabase.from("profiles").select("contact_email").eq("id", user.id).maybeSingle();
+  const address = contactEmailOf(me as { contact_email?: string | null } | null, user.email);
   return (
     <section id="weekly-email" className="card scroll-mt-24 space-y-2">
       <h2 className="font-display text-xl font-bold">📬 Weekly story email</h2>
       <p className="text-sm text-mute">One short email a week with the new news story, 3 key words and a link to the Word of the Week game. You can turn it off any time.</p>
-      {real ? (
-        <WeeklyEmailToggle initial={!!data?.weekly} />
+      {address ? (
+        <>
+          <WeeklyEmailToggle initial={!!data?.weekly} />
+          <p className="text-xs text-mute">
+            It goes to <b>{address}</b>. <Link href="/account" className="font-bold text-brand-700 underline">Change it in My account</Link>
+          </p>
+        </>
       ) : (
-        <p className="rounded-xl bg-paper-2 p-3 text-sm">Your account signs in with a username and has no email address, so we can&apos;t send you emails. Ask your teacher if you would like to add one.</p>
+        <p className="rounded-xl bg-paper-2 p-3 text-sm">
+          You have no email address yet, so we can&apos;t send you emails. <Link href="/account" className="font-bold text-brand-700 underline">Add your email in My account</Link>.
+        </p>
       )}
     </section>
   );

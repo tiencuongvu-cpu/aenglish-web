@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
 import { SkillBars } from "@/components/Charts";
 import ConfirmButton from "@/components/ConfirmButton";
+import ContactEmailForm from "@/components/ContactEmailForm";
 import MaterialUpload from "@/components/MaterialUpload";
 import { AddStudentForm, ImportStudentsForm, PickStudentsForm } from "@/components/StudentForms";
 import { requireRole } from "@/lib/auth";
@@ -12,6 +13,7 @@ import { AssignWorkForm } from "@/components/ClassWork";
 import { libraryOptions } from "@/lib/class-work";
 import { aiOwnTask, aiTaskNote, assignWork } from "../../class-work-actions";
 import { studentCandidates } from "@/lib/class-roster";
+import { loadContactEmails, nameList } from "@/lib/contact-email";
 import { PulseTable } from "@/components/progress/StudyCards";
 import { lastSeen as lastSeenText, loadPulse, quietFor } from "@/lib/progress/study";
 import { fmtDate, initials, levelColor, SKILL_COLOR, SKILL_LABEL, SKILLS } from "@/lib/format";
@@ -25,6 +27,7 @@ import {
   importStudents,
   removeFromClass,
   resetPassword,
+  setStudentEmail,
   updateStudentName,
 } from "../../actions";
 import { loadCustomIelts } from "@/lib/ielts-custom";
@@ -53,7 +56,8 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const ids = students.map((s) => s.id);
 
   // Then everything that needs the student list, together.
-  const [{ data: writingRows }, { data: speakingRows }, pulse, picker, workOptions] = await Promise.all([
+  // Emails are read with the service role, only after the class check above (notFound for other classes).
+  const [{ data: writingRows }, { data: speakingRows }, pulse, picker, workOptions, emailInfo] = await Promise.all([
     ids.length
       ? supabase.from("writing_attempts").select("id, user_id, task, prompt_id, overall, engine, created_at").in("user_id", ids).order("created_at", { ascending: false }).limit(200)
       : Promise.resolve({ data: [] }),
@@ -63,7 +67,14 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
     loadPulse(supabase, students),
     studentCandidates(supabase, id),
     libraryOptions(cls.level),
+    loadContactEmails(ids),
   ]);
+  const noEmail = students.filter((s) => !emailInfo.get(s.id)?.email);
+  const emailNote = !students.length
+    ? ""
+    : noEmail.length
+      ? `${noEmail.length} of ${students.length} student${students.length === 1 ? "" : "s"} ${noEmail.length === 1 ? "has" : "have"} no email yet (${nameList(noEmail.map((s) => s.full_name))}): they see the task on their dashboard but don't get the email.`
+      : `All ${students.length} student${students.length === 1 ? " has" : "s have"} an email for tasks.`;
   const writing = (writingRows ?? []) as { id: string; user_id: string; task: number; prompt_id: string; overall: number; engine: string; created_at: string }[];
   const speaking = (speakingRows ?? []) as { id: string; user_id: string; mode: string; set_id: string; overall: number; created_at: string }[];
   const quietIds = new Set(pulse.filter((r) => quietFor(r)).map((r) => r.id));
@@ -225,12 +236,17 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             })}
             {!tasks.length && <li className="text-mute">No tasks yet.</li>}
           </ul>
-          <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} draftOwn={aiOwnTask.bind(null, id)} options={workOptions} isAdmin={profile.role === "admin"} />
+          <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} draftOwn={aiOwnTask.bind(null, id)} options={workOptions} isAdmin={profile.role === "admin"} emailNote={emailNote} />
         </section>
 
         {/* Students */}
         <section id="students" className="card scroll-mt-24 space-y-5">
           <h2 className="h2 text-2xl">Students</h2>
+          {noEmail.length > 0 && (
+            <p className="rounded-2xl bg-butter-100 p-3 text-sm" data-no-email>
+              <b>✉️ {noEmail.length} student{noEmail.length === 1 ? " has" : "s have"} no email yet:</b> {nameList(noEmail.map((s) => s.full_name), 8)}. They see every task on their dashboard but don&apos;t get task emails. Add an email under <b>Manage</b>, or ask them to add one in <b>My account</b> (they see a reminder when they sign in).
+            </p>
+          )}
           <ul className="divide-y divide-line">
             {students.map((s) => (
               <li key={s.id} className="py-3">
@@ -243,6 +259,8 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                         {s.username ? `@${s.username} · ` : ""}
                         {pulseBy.get(s.id)?.stats.streak ? `🔥 ${pulseBy.get(s.id)!.stats.streak} · ` : ""}active {pulseBy.get(s.id) ? lastSeenText(pulseBy.get(s.id)!.stats.lastDay) : "never"}
                         {pulseBy.get(s.id)?.level ? ` · level check ${pulseBy.get(s.id)!.level!.level}` : ""}
+                        {" · "}
+                        {emailInfo.get(s.id)?.email ? <span className="text-lime-700">✉️ has email</span> : <span className="text-rose-500">no email yet</span>}
                       </span>
                     </span>
                     <Link href={`/teacher/students/${s.id}`} className="btn-soft hidden sm:inline-flex">Progress &amp; notes</Link>
@@ -263,6 +281,16 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                         <button className="btn-soft shrink-0">Reset</button>
                       </div>
                     </form>
+                    <div className="sm:col-span-2">
+                      <ContactEmailForm
+                        action={setStudentEmail.bind(null, s.id)}
+                        id={`email-${s.id}`}
+                        label={emailInfo.get(s.id)?.source === "signin" ? "Email for tasks (their sign-in email)" : "Email for tasks"}
+                        initial={emailInfo.get(s.id)?.email ?? ""}
+                        placeholder="Not set yet: e.g. name@gmail.com"
+                        compact
+                      />
+                    </div>
                     <div className="flex flex-wrap gap-2 sm:col-span-2">
                       <form action={removeFromClass.bind(null, id, s.id)}>
                         <ConfirmButton className="btn-soft" message="Remove this student from the class? Their account stays.">Remove from class</ConfirmButton>

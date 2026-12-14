@@ -2,9 +2,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
 import ConfirmButton from "@/components/ConfirmButton";
+import ContactEmailForm from "@/components/ContactEmailForm";
 import NoteForm from "@/components/NoteForm";
 import ProgressSummaryCard from "@/components/ProgressSummaryCard";
 import { addStudentNote, deleteStudentNote, honourAttempt, refreshStudentSummary } from "@/app/teacher/ielts-actions";
+import { setStudentEmail } from "@/app/teacher/actions";
+import { loadContactEmails } from "@/lib/contact-email";
 import { requireRole } from "@/lib/auth";
 import { firstName, fmtDate } from "@/lib/format";
 import type { ProgressSummary } from "@/lib/progress/summary";
@@ -41,6 +44,9 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
   const writing = (w ?? []) as { id: string; task: number; prompt_id: string; overall: number; ta: number; cc: number; lr: number; gra: number; engine: string; created_at: string }[];
   const speaking = (s ?? []) as { id: string; mode: string; set_id: string; overall: number; fc: number; lr: number; gra: number; pr: number; engine: string; created_at: string }[];
   const fname = firstName(st.full_name);
+  // The email for tasks: only for the admin or a teacher of one of this student's classes (RLS shows only those classes).
+  const canEmail = profile.role === "admin" || cls.length > 0;
+  const mail = canEmail ? (await loadContactEmails([id])).get(id) : undefined;
 
   return (
     <>
@@ -53,6 +59,18 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
             <h1 className="h1 mt-1">{st.full_name}</h1>
             <p className="text-sm text-mute">{st.username ? `@${st.username} · ` : ""}{cls.map((c) => `${c.name} (${c.level})`).join(", ") || "Not in a class"}</p>
             <Link href={`/teacher/students/${id}/work`} className="btn btn-accent mt-3">All work: answers and writing →</Link>
+            {canEmail && (
+              <div className="mt-4 max-w-md" data-student-email>
+                <ContactEmailForm
+                  action={setStudentEmail.bind(null, id)}
+                  id="student-email"
+                  label={mail?.email ? (mail.source === "signin" ? "✉️ Email for tasks (their sign-in email)" : "✉️ Email for tasks") : "✉️ Email for tasks: not set yet"}
+                  initial={mail?.email ?? ""}
+                  placeholder="e.g. name@gmail.com"
+                  compact
+                />
+              </div>
+            )}
           </div>
           <div className="flex flex-wrap gap-3">
             {[["Lessons", lessons.length, "bg-lilac-100"], ["Writing", writing.length, "bg-sky-100"], ["Speaking", speaking.length, "bg-lime-100"], ["Notes", notes?.length ?? 0, "bg-butter-100"]].map(([l, v, bg]) => (

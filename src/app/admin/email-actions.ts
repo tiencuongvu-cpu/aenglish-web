@@ -10,7 +10,8 @@ import { publishedPosts } from "@/lib/content/cache";
 import { DEMO } from "@/lib/demo/mode";
 import { firstName } from "@/lib/format";
 import { mailReady, sendMail } from "@/lib/mail";
-import { draftStoryEmail, isRealEmail, lessonFacts, lessonUrl, storyEmailMax, storyEmailPaceMs } from "@/lib/story-email";
+import { contactEmailFor } from "@/lib/contact-email";
+import { draftStoryEmail, lessonFacts, lessonUrl, storyEmailMax, storyEmailPaceMs } from "@/lib/story-email";
 import { fillName, storyEmailHtml, storyEmailText } from "@/lib/story-email-format";
 import { storyAudience } from "@/lib/story-email-people";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
@@ -57,7 +58,7 @@ export async function sendMessageReply(messageId: string, subject: string, body:
     .split(/\n{2,}/)
     .map((p) => `<p style="margin:0 0 12px;line-height:1.55">${esc(p).replace(/\n/g, "<br>")}</p>`)
     .join("")}</div>`;
-  const r = await sendMail(to, sub, text, html, ctx.email || undefined);
+  const r = await sendMail(to, sub, text, html, (await contactEmailFor(ctx.userId)) ?? undefined);
   if (!r.sent) return { error: r.reason };
   await ctx.supabase.from("messages").update({ handled: true }).eq("id", messageId);
   revalidatePath("/admin", "layout");
@@ -94,12 +95,13 @@ export async function sendStoryTest(slug: string, subject: string, body: string)
   if (!post) return { error: "Choose a published lesson first." };
   const c = check(subject, body);
   if ("error" in c) return { error: c.error };
-  if (!isRealEmail(ctx.email)) return { error: "Your account has no email address to send a test to." };
-  if (DEMO) return { ok: `Demo mode: a test would be emailed to ${ctx.email}.` };
+  const me = await contactEmailFor(ctx.userId);
+  if (!me) return { error: "Your account has no email address to send a test to. Add one in My account." };
+  if (DEMO) return { ok: `Demo mode: a test would be emailed to ${me}.` };
   if (!mailReady()) return { error: NO_MAIL };
   const name = firstName(ctx.name);
-  const r = await sendMail(ctx.email, `[Test] ${fillName(c.sub, name)}`, storyEmailText(c.text, name), storyEmailHtml(fillName(c.sub, name), c.text, name, lessonUrl(post.slug)));
-  return r.sent ? { ok: `Test sent to ${ctx.email}. Check your inbox (and Spam).` } : { error: r.reason };
+  const r = await sendMail(me, `[Test] ${fillName(c.sub, name)}`, storyEmailText(c.text, name), storyEmailHtml(fillName(c.sub, name), c.text, name, lessonUrl(post.slug)));
+  return r.sent ? { ok: `Test sent to ${me}. Check your inbox (and Spam).` } : { error: r.reason };
 }
 
 /**

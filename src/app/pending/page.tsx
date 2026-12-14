@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import EmailReminderCard from "@/components/EmailReminderCard";
 import Logo from "@/components/Logo";
 import LevelSync from "@/components/progress/LevelSync";
 import { signOut } from "@/app/auth/actions";
@@ -15,7 +16,12 @@ export default async function PendingPage() {
   const rejected = profile.status === "rejected";
   const student = profile.role === "student";
   return (
-    <main className="dot-grid flex min-h-screen items-center justify-center px-4">
+    <main className="dot-grid flex min-h-screen flex-col items-center justify-center gap-6 px-4 py-10">
+      {!rejected && (
+        <div className="w-full max-w-lg">
+          <EmailReminderCard />
+        </div>
+      )}
       <div className="card-pop max-w-lg space-y-5 p-8 text-center sm:p-10">
         <div className="flex justify-center"><Logo /></div>
         <p className="font-hand text-3xl text-tang-600">{rejected ? "Sorry!" : "Thank you!"}</p>
@@ -40,8 +46,9 @@ export default async function PendingPage() {
           </p>
         )}
         {rejected && <p><Link href="/contact" className="font-bold text-brand-700 underline">Contact Aenglish</Link></p>}
-        <div className="flex justify-center gap-3">
+        <div className="flex flex-wrap justify-center gap-3">
           <Link href="/" className="btn-ghost">Back to home</Link>
+          {!rejected && <Link href="/account" className="btn-ghost">My account</Link>}
           <form action={signOut}><button className="btn">Sign out</button></form>
         </div>
       </div>

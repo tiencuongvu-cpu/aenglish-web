@@ -13,8 +13,6 @@ import { getPrompt, TASK_RUBRIC } from "@/lib/writing";
 import { SKILL_LABEL } from "@/lib/format";
 
 const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
-const STUDENT_DOMAIN = process.env.STUDENT_EMAIL_DOMAIN || "students.aenglish.online";
-export const hasRealEmail = (email: string | null | undefined) => !!email && email.includes("@") && !email.endsWith(`@${STUDENT_DOMAIN}`);
 export const emailDailyLimit = () => Number(process.env.CLASS_EMAIL_DAILY_LIMIT ?? 200) || 0;
 
 export type TaskInfo = { kind: "lesson" | "writing" | "speaking" | "other"; title: string; what: string; href: string | null; level: string | null };

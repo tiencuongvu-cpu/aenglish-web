@@ -1,4 +1,7 @@
 import ConfirmButton from "@/components/ConfirmButton";
+import ReplyComposer from "@/components/admin/ReplyComposer";
+import { DEMO } from "@/lib/demo/mode";
+import { mailReady } from "@/lib/mail";
 import { requireRole } from "@/lib/auth";
 import { MESSAGE_TOPICS } from "@/lib/content/site";
 import { relTime } from "@/lib/format";
@@ -14,6 +17,7 @@ export default async function Messages() {
   const { data } = await supabase.from("messages").select("id, name, email, topic, body, handled, created_at").order("created_at", { ascending: false }).limit(200);
   const messages = (data ?? []) as Message[];
   const unread = messages.filter((m) => !m.handled).length;
+  const mail = DEMO || mailReady();
 
   return (
     <>
@@ -39,7 +43,8 @@ export default async function Messages() {
             </div>
             <p className="mt-3 text-sm leading-6 whitespace-pre-wrap">{m.body}</p>
             <div className="mt-3 flex flex-wrap gap-2">
-              <a href={`mailto:${m.email}?subject=${encodeURIComponent("Re: your message to Aenglish")}`} className="btn min-h-9 px-4">Reply by email</a>
+              <ReplyComposer messageId={m.id} email={m.email} mail={mail} />
+              <a href={`mailto:${m.email}?subject=${encodeURIComponent("Re: your message to Aenglish")}`} className="btn-soft">Reply from my email app</a>
               <form action={setMessageHandled.bind(null, m.id, !m.handled)}><button className="btn-soft">{m.handled ? "Mark as new" : "Mark as done"}</button></form>
               <form action={deleteMessage.bind(null, m.id)}><ConfirmButton message="Delete this message?">Delete</ConfirmButton></form>
             </div>

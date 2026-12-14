@@ -1,19 +1,36 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useEffect, useRef, useState } from "react";
 import { savePost } from "@/app/teacher/post-actions";
+import AiWriter from "@/components/ai/AiWriter";
 
 export default function PostEditor({ isAdmin }: { isAdmin: boolean }) {
   const [state, action, pending] = useActionState(savePost, undefined);
+  const [kind, setKind] = useState("shoutout");
+  const [title, setTitle] = useState("");
+  const [excerpt, setExcerpt] = useState("");
+  const [level, setLevel] = useState("");
+  const [body, setBody] = useState("");
+  const area = useRef<HTMLTextAreaElement>(null);
+
+  // After a successful save the form starts again empty, ready for the next post.
+  useEffect(() => {
+    if (!state?.ok) return;
+    setTitle("");
+    setExcerpt("");
+    setLevel("");
+    setBody("");
+  }, [state]);
+
   return (
     <form action={action} className="grid gap-4 sm:grid-cols-4">
       <div className="sm:col-span-3">
         <label className="label" htmlFor="title">Title</label>
-        <input className="input" id="title" name="title" required placeholder="e.g. Congratulations Lan: Writing up from 5.5 to 6.5" />
+        <input className="input" id="title" name="title" required value={title} onChange={(e) => setTitle(e.target.value)} placeholder="e.g. Congratulations Lan: Writing up from 5.5 to 6.5" />
       </div>
       <div>
         <label className="label" htmlFor="kind">Type</label>
-        <select className="input" id="kind" name="kind" defaultValue="shoutout">
+        <select className="input" id="kind" name="kind" value={kind} onChange={(e) => setKind(e.target.value)}>
           <option value="shoutout">Hall of Fame shout-out</option>
           <option value="news">English from the News</option>
           <option value="blog">Study tip</option>
@@ -21,15 +38,32 @@ export default function PostEditor({ isAdmin }: { isAdmin: boolean }) {
       </div>
       <div className="sm:col-span-3">
         <label className="label" htmlFor="excerpt">Summary (shown on cards)</label>
-        <input className="input" id="excerpt" name="excerpt" />
+        <input className="input" id="excerpt" name="excerpt" value={excerpt} onChange={(e) => setExcerpt(e.target.value)} />
       </div>
       <div>
         <label className="label" htmlFor="level">Level (lessons and tips)</label>
-        <input className="input" id="level" name="level" placeholder="e.g. B1–B2" />
+        <input className="input" id="level" name="level" value={level} onChange={(e) => setLevel(e.target.value)} placeholder="e.g. B1–B2" />
+      </div>
+      <div className="sm:col-span-4">
+        <AiWriter
+          kind={kind === "blog" || kind === "shoutout" ? kind : "news"}
+          level={level}
+          generatorHref={isAdmin ? "/admin/posts/generate" : undefined}
+          get={() => {
+            const el = area.current;
+            const sel: [number, number] | undefined = el && el.selectionEnd > el.selectionStart ? [el.selectionStart, el.selectionEnd] : undefined;
+            return { title, excerpt, body, selection: sel };
+          }}
+          onUse={(p) => {
+            if (p.title !== undefined) setTitle(p.title);
+            if (p.excerpt !== undefined) setExcerpt(p.excerpt);
+            if (p.body !== undefined) setBody(p.body);
+          }}
+        />
       </div>
       <div className="sm:col-span-4">
         <label className="label" htmlFor="body">Text</label>
-        <textarea className="input h-72 font-mono text-sm leading-6" id="body" name="body" />
+        <textarea ref={area} className="input h-72 font-mono text-sm leading-6" id="body" name="body" value={body} onChange={(e) => setBody(e.target.value)} />
         <details className="mt-2 rounded-xl bg-paper p-3 text-sm">
           <summary className="cursor-pointer font-bold">How to add headings, vocabulary cards and quizzes</summary>
           <pre className="mt-3 overflow-x-auto text-xs leading-6 whitespace-pre-wrap">{`Leave an empty line between paragraphs.

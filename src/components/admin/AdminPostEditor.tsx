@@ -2,6 +2,7 @@
 
 import { useActionState, useRef, useState } from "react";
 import LessonBody from "@/components/LessonBody";
+import AiWriter from "@/components/ai/AiWriter";
 import { savePostAdmin } from "@/app/admin/actions";
 import { parseLesson } from "@/lib/lesson";
 import PublishChoice from "./PublishChoice";
@@ -40,6 +41,9 @@ const KIND_HELP: Record<string, string> = {
 export default function AdminPostEditor({ post }: { post: EditablePost }) {
   const [state, action, pending] = useActionState(savePostAdmin.bind(null, post.id), undefined);
   const [body, setBody] = useState(post.body);
+  const [title, setTitle] = useState(post.title);
+  const [excerpt, setExcerpt] = useState(post.excerpt);
+  const [level, setLevel] = useState(post.level ?? "");
   const [kind, setKind] = useState(post.kind);
   const [tab, setTab] = useState<"write" | "preview">("write");
   const area = useRef<HTMLTextAreaElement>(null);
@@ -68,7 +72,7 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
       <section className="card grid gap-4 sm:grid-cols-6">
         <div className="sm:col-span-4">
           <label className="label" htmlFor="title">Title</label>
-          <input className="input text-lg font-semibold" id="title" name="title" required defaultValue={post.title} />
+          <input className="input text-lg font-semibold" id="title" name="title" required value={title} onChange={(e) => setTitle(e.target.value)} />
         </div>
         <div className="sm:col-span-2">
           <label className="label" htmlFor="kind">Type</label>
@@ -81,11 +85,11 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
         <p className="-mt-2 text-sm text-mute sm:col-span-6">{KIND_HELP[kind]}</p>
         <div className="sm:col-span-4">
           <label className="label" htmlFor="excerpt">Short summary (shown on cards)</label>
-          <input className="input" id="excerpt" name="excerpt" defaultValue={post.excerpt} />
+          <input className="input" id="excerpt" name="excerpt" value={excerpt} onChange={(e) => setExcerpt(e.target.value)} />
         </div>
         <div className="sm:col-span-2">
           <label className="label" htmlFor="level">Level</label>
-          <input className="input" id="level" name="level" list="levels" defaultValue={post.level ?? ""} placeholder="e.g. B1–B2" />
+          <input className="input" id="level" name="level" list="levels" value={level} onChange={(e) => setLevel(e.target.value)} placeholder="e.g. B1–B2" />
           <datalist id="levels">
             {["A1", "A1–A2", "A2", "A2–B1", "B1", "B1–B2", "B2", "B2–C1", "C1", "C1–C2", "C2"].map((l) => (
               <option key={l} value={l} />
@@ -100,6 +104,23 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
           </div>
         </div>
       </section>
+
+      <AiWriter
+        kind={kind === "blog" || kind === "shoutout" ? kind : "news"}
+        level={level}
+        generatorHref="/admin/posts/generate"
+        get={() => {
+          const el = area.current;
+          const sel: [number, number] | undefined = el && tab === "write" && touched.current && el.selectionEnd > el.selectionStart ? [el.selectionStart, el.selectionEnd] : undefined;
+          return { title, excerpt, body, selection: sel };
+        }}
+        onUse={(p) => {
+          if (p.title !== undefined) setTitle(p.title);
+          if (p.excerpt !== undefined) setExcerpt(p.excerpt);
+          if (p.body !== undefined) setBody(p.body);
+          setTab("preview");
+        }}
+      />
 
       <section className="card space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-3">

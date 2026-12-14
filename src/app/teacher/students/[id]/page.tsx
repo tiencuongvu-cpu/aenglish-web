@@ -86,7 +86,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
           <section className="card space-y-4">
             <h2 className="h2">Notes for {fname}</h2>
             <p className="-mt-2 text-sm text-mute">Advice, reminders and encouragement. {fname} sees them on their dashboard.</p>
-            <NoteForm action={addStudentNote.bind(null, id)} firstName={fname} />
+            <NoteForm action={addStudentNote.bind(null, id)} firstName={fname} studentId={id} />
             <ul className="space-y-2">
               {(notes ?? []).map((n) => {
                 const [label, bg] = NOTE_STYLE[n.kind] ?? NOTE_STYLE.advice;

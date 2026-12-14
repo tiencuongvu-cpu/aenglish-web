@@ -1,5 +1,8 @@
 /** Academic IELTS Vocabulary for Writing & Speaking: the full plan of the book. */
 import type { BookOutline } from "../types";
+import { PART3 } from "./ch24-part3";
+import { PART2 } from "./ch23-part2";
+import { NATURAL } from "./ch22-natural";
 import { CITIES } from "./ch21-cities";
 import { CULTURE } from "./ch20-culture";
 import { TRAVEL } from "./ch19-travel";
@@ -104,9 +107,9 @@ export const VOCABULARY: BookOutline = {
       title: "Vocabulary for Speaking",
       blurb: "Natural spoken English for all three parts: discourse markers, phrasal verbs, idioms, description and speculation.",
       chapters: [
-        { no: 22, anchor: "ch-22", title: "Sounding natural", blurb: "The small words that make speech fluent and personal.", units: [{ code: "V-61", title: "Discourse markers and thinking time" }, { code: "V-62", title: "Phrasal verbs for everyday topics" }, { code: "V-63", title: "Idioms: when they help and when they hurt" }] },
-        { no: 23, anchor: "ch-23", title: "Describing in Part 2", blurb: "People, places, objects, events and feelings.", units: [{ code: "V-64", title: "People: appearance, character and influence" }, { code: "V-65", title: "Places and atmosphere" }, { code: "V-66", title: "Objects, events and experiences" }, { code: "V-67", title: "Feelings and reactions" }] },
-        { no: 24, anchor: "ch-24", title: "Discussing ideas in Part 3", blurb: "Abstract talk: generalising, comparing and speculating.", units: [{ code: "V-68", title: "Generalising and giving reasons" }, { code: "V-69", title: "Comparing past, present and future" }, { code: "V-70", title: "Speculating and weighing up" }] },
+        { no: 22, anchor: "ch-22", title: "Sounding natural", blurb: "The small words that make speech fluent and personal.", units: [{ code: "V-61", title: "Discourse markers and thinking time" }, { code: "V-62", title: "Phrasal verbs for everyday topics" }, { code: "V-63", title: "Idioms: when they help and when they hurt" }], body: NATURAL },
+        { no: 23, anchor: "ch-23", title: "Describing in Part 2", blurb: "People, places, objects, events and feelings.", units: [{ code: "V-64", title: "People: appearance, character and influence" }, { code: "V-65", title: "Places and atmosphere" }, { code: "V-66", title: "Objects, events and experiences" }, { code: "V-67", title: "Feelings and reactions" }], body: PART2 },
+        { no: 24, anchor: "ch-24", title: "Discussing ideas in Part 3", blurb: "Abstract talk: generalising, comparing and speculating.", units: [{ code: "V-68", title: "Generalising and giving reasons" }, { code: "V-69", title: "Comparing past, present and future" }, { code: "V-70", title: "Speculating and weighing up" }], body: PART3 },
       ],
     },
   ],

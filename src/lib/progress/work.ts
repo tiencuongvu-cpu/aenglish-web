@@ -87,3 +87,35 @@ export function levelAnswers(raw: unknown, current: { q: string; o: string[]; a:
     })
     .filter((x): x is LevelAnswer => x !== null);
 }
+
+/**
+ * A short plain-text account of a student's lesson work, for the AI feedback draft on a lesson
+ * task: each exercise's score, the answers they got wrong (with the right ones) and their writing.
+ */
+export function lessonWorkText(
+  exercises: Exercise[],
+  parts: Record<string, PartResult> | null | undefined,
+  writings: { part: string; body: string }[],
+  max = 2400,
+): string {
+  const lines: string[] = [];
+  for (const e of reviewLesson(exercises, parts)) {
+    if (!e.part) {
+      lines.push(`${e.section}: not tried.`);
+      continue;
+    }
+    const wrong: string[] = [];
+    for (const l of e.last ?? []) {
+      if (l.kind === "quiz" && !l.ok) {
+        const right = l.options.find((o) => o.correct)?.text ?? "";
+        const pick = l.pick != null ? l.options[l.pick]?.text : "no answer";
+        wrong.push(`"${l.question}" chose "${pick}" (right: "${right}")`);
+      } else if (l.kind === "gap") {
+        for (const s of l.segs) if ("typed" in s && !s.ok) wrong.push(`wrote "${s.typed || "nothing"}" (right: "${s.answers[0]}")`);
+      }
+    }
+    lines.push(`${e.section}: ${e.part.s}/${e.part.t}${wrong.length ? `. Mistakes: ${wrong.slice(0, 4).join("; ")}` : ""}.`);
+  }
+  for (const w of writings) if (w.body.trim()) lines.push(`${partLabel(w.part)} (student's writing): """${w.body.trim().slice(0, 900)}"""`);
+  return lines.join("\n").slice(0, max);
+}

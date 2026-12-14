@@ -8,6 +8,7 @@ import { fmtDate, initials, SKILL_COLOR, SKILL_LABEL } from "@/lib/format";
 import { deleteAssignment, gradeSubmission } from "../../actions";
 import { ieltsHref } from "@/lib/ielts-links";
 import { ActionButton, TaskNoteEditor } from "@/components/ClassWork";
+import { deadlineNote } from "@/lib/class-work";
 import { aiFeedback, aiNoteForTask, emailFeedback, emailTask, saveTaskNote } from "../../class-work-actions";
 
 export default async function AssignmentMarking({ params }: { params: Promise<{ id: string }> }) {
@@ -106,7 +107,11 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
                 </div>
                 <span className="flex flex-wrap items-center gap-1.5 text-sm text-mute">
                   Handed in {fmtDate(s.submitted_at)}
-                  {late && <span className="badge bg-rose-100 text-rose-500">Late</span>}
+                  {late ? (
+                    <span className="badge bg-rose-100 text-rose-500">{deadlineNote(a.due_at, s.submitted_at).text.replace("Handed in ", "").replace(" after the deadline (late).", " late")}</span>
+                  ) : a.due_at ? (
+                    <span className="badge bg-lime-100 text-ink">On time</span>
+                  ) : null}
                   {s.graded_at ? <span className="badge bg-lime-300 text-ink">Marked · {s.score}/{a.max_score}</span> : <span className="badge bg-tang-500 text-ink">To mark</span>}
                 </span>
               </div>

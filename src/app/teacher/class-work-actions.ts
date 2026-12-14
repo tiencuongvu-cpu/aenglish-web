@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { DEMO } from "@/lib/demo/mode";
-import { describeTask, draftFeedback, draftOwnTask, draftTaskNote, emailDailyLimit, feedbackEmail, sendClassEmail, taskEmail } from "@/lib/class-work";
+import { deadlineNote, describeTask, draftFeedback, draftOwnTask, draftTaskNote, emailDailyLimit, feedbackEmail, sendClassEmail, taskEmail } from "@/lib/class-work";
 import { contactEmailFor, contactEmails, nameList } from "@/lib/contact-email";
 import { publishedPosts } from "@/lib/content/cache";
 import { parseLesson } from "@/lib/lesson";
@@ -168,7 +168,7 @@ export async function aiFeedback(submissionId: string, current: string): Promise
   const { data: s } = await ctx.supabase.from("submissions").select("*, assignments(*), profiles(full_name)").eq("id", submissionId).maybeSingle();
   if (!s) return { error: "This work is not in your classes." };
   await loadCustomIelts();
-  const a = s.assignments as unknown as { title: string; instructions: string; skill: string; max_score: number; ielts_kind: string | null; ielts_item: string | null };
+  const a = s.assignments as unknown as { title: string; instructions: string; skill: string; max_score: number; ielts_kind: string | null; ielts_item: string | null; due_at: string | null };
   let examiner = "";
   const path = String(s.attempt_path ?? "");
   const m = /^\/(writing|speaking)\/attempts\/([0-9a-f-]{36})$/.exec(path);
@@ -196,7 +196,8 @@ export async function aiFeedback(submissionId: string, current: string): Promise
   }
   const t = await describeTask(a);
   const student = (s.profiles as unknown as { full_name: string } | null)?.full_name ?? "";
-  return draftFeedback({ task: t, student, score: s.score == null ? null : Number(s.score), max: Number(a.max_score), answer, examiner, current });
+  const timing = deadlineNote(a.due_at, s.submitted_at).text;
+  return draftFeedback({ task: t, student, score: s.score == null ? null : Number(s.score), max: Number(a.max_score), answer, examiner, current, timing });
 }
 
 // ---------------------------------------------------------------- emails

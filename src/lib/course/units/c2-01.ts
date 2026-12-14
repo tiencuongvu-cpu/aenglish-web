@@ -1,0 +1,470 @@
+/** C2 Unit 1, "What do we know?". Original material, written to the CEFR. */
+import type { CourseUnit } from "../types";
+
+export const C2_01: CourseUnit = {
+  level: "C2",
+  no: 1,
+  code: "C2-01",
+  title: "What do we know?",
+  theme: "Knowledge",
+  topic: "science",
+  ielts: "Reading at Band 8–9: recognising distractors in multiple choice and Yes / No / Not Given",
+  goals: [
+    "read a dense academic text on knowledge and evidence and see through Band 8–9 distractors",
+    "use modal verbs, reporting verbs and stance adverbials to make a claim exactly as strong as the evidence",
+    "follow a public lecture on trust and testimony and note precise details",
+    "move sentence stress to sharpen or change what you mean",
+    "talk for two minutes about changing your mind, with natural precision",
+    "write a Band 9 Task 1 report on survey data and a Task 2 essay on the value of expertise",
+  ],
+
+  warmup: {
+    intro: "Work in small groups. Think about the facts you feel completely sure of.",
+    questions: [
+      "Name one thing you are certain is true. How, exactly, do you know it?",
+      "Which sources of information do you trust most, and what have they done to earn that trust?",
+      "Can you remember a 'fact' you once believed that turned out to be false?",
+    ],
+  },
+
+  reading: {
+    title: "Knowing, believing and the space between",
+    lead: "We are surrounded by claims that something has been 'proven'. An old philosophical question, how we know what we think we know, has rarely been more practical.",
+    paras: [
+      "Ask a room of educated adults whether they know that the Earth orbits the Sun, and almost every hand will go up. Ask them how they know, and the hands come down rather more slowly. Very few people have observed the evidence directly; fewer still could reconstruct the reasoning that persuaded astronomers centuries ago. What most of us possess, on reflection, is not knowledge in the strict sense but well-placed trust: we accept the claim because people we have good reason to rely on assert it. This is not a scandal. It is simply how knowledge works in a complex society, and it may well be the only way it could work. It does mean, however, that the line between knowing and believing is far less sharp than everyday language suggests.",
+      "Philosophers have argued over that line for more than two thousand years. One classical answer holds that to know something, three conditions must be met: the claim must be true, you must believe it, and your belief must be justified. Each condition sounds modest, yet each conceals difficulties. Truth is not something we can inspect directly; we only ever have access to our reasons for thinking a claim true. Justification, meanwhile, comes in degrees. A belief supported by a single anecdote and one supported by decades of careful measurement are both 'justified' in a loose sense, but it would be odd to say that they amount to the same kind of knowledge. It is in this grey zone of partial justification that most practical decisions are made.",
+      "The difficulty is compounded by the fact that human beings are poor judges of their own certainty. In one experiment, a team of psychologists in Hà Nội asked volunteers to answer general-knowledge questions and to rate how confident they felt about each answer. When participants declared themselves 'completely certain', they turned out to be right only about four times in five. More striking still, the gap between confidence and accuracy was widest among those who had just read a short, persuasive article on the subject. A little information, it seems, does less to improve what we know than to inflate how sure we feel.",
+      "Experts are not immune. Indeed, there is some evidence that expertise brings its own characteristic blind spots. Specialists are, quite rightly, better than amateurs at answering questions inside their field, but they tend to carry the same confidence across its borders, where their advantage largely disappears. A senior engineer may speak about economics with an assurance that her training in materials science does nothing to justify. None of this means that expert opinion should be discounted; on questions within their competence, experts remain far more reliable than the alternatives. It does suggest, however, that we ought to ask not merely whether someone is an expert, but what precisely they are an expert in.",
+      "Science is often presented as a machine for producing certainty, but this description would surprise most working scientists. The strength of scientific method lies less in any single result than in the habit of checking results again. When findings are repeated by independent teams using different samples, confidence in them rises; when repeated attempts fail, confidence ought to fall. In recent decades, several fields have discovered that a worrying proportion of their published findings could not be reproduced. Critics have seized on this as proof that science is unreliable. A fairer reading would be the reverse: the failures came to light precisely because scientists went back and checked. The process is slow and untidy, but it corrects itself, which is more than can be said for most other ways of forming beliefs.",
+      "How, then, should a careful reader treat the claims that reach them every day? One useful habit is to distinguish between the strength of a claim and the strength of the evidence behind it. Headlines prefer strong verbs: a food 'causes' illness, a habit 'proves' a personality type. The research underneath is usually more modest. It may show only that two things tend to occur together in a particular group, which is consistent with one causing the other but equally consistent with a third factor driving both. Readers who learn to translate 'proves' back into 'suggests', and 'causes' back into 'is associated with', will rarely be misled, although they may find the news rather less exciting.",
+      "A second habit is to notice what kind of source is speaking. Testimony is not all of a kind. A claim made by someone who has nothing to gain from it, who states it in a form that others can check, and who has been right about similar matters before deserves more weight than one that lacks these features. This is not a formula that guarantees the truth; it is a way of allocating trust in proportion to the reasons for it. Such allocation is unavoidable. No one can personally verify more than a tiny fraction of what they believe, so the real choice is not whether to trust others, but whom, and how far.",
+      "Some commentators conclude from all this that certainty is an illusion and that every opinion is therefore as good as any other. The conclusion does not follow, and it would be dangerous if it did. That we cannot be absolutely certain of a claim does not mean we have no reason to prefer it. A weather forecast that gives a seventy per cent chance of rain is not useless because it might be wrong; it is useful precisely because it tells us how wrong it might be. The aim is not to abolish confidence but to calibrate it, so that we are as sure as the evidence allows and no surer.",
+      "Perhaps the most valuable intellectual virtue, then, is not cleverness but a particular kind of honesty: the willingness to say 'I don't know' when that is the case, and 'I was wrong' when the evidence turns. It is an uncomfortable virtue, because it is rarely rewarded in debate or online, where conviction is easily mistaken for competence. Yet a society in which more people could say those two sentences without embarrassment would, in all likelihood, be both wiser and kinder. Knowledge, after all, is not a possession to be defended but a position to be revised.",
+    ],
+    words: 0,
+    tasks: [
+      {
+        kind: "choice",
+        title: "IELTS Reading: Multiple choice (Band 8–9 distractors)",
+        instruction:
+          "Choose the correct answer. Each wrong option uses words from the text: before you choose, find the exact sentence and check that the option says the same thing, no more and no less.",
+        items: [
+          {
+            q: "According to paragraph A, most people's belief that the Earth orbits the Sun is based on",
+            options: ["evidence they have observed for themselves.", "reasoning they could reconstruct if asked.", "trust in people they have good reason to rely on."],
+            answer: 2,
+          },
+          {
+            q: "What does the writer say about justification in paragraph B?",
+            options: ["It can be stronger or weaker.", "It matters less than truth in practical decisions.", "It requires decades of careful measurement."],
+            answer: 0,
+          },
+          {
+            q: "What did the experiment described in paragraph C find?",
+            options: [
+              "Participants who felt completely certain were right about nine times in ten.",
+              "A short persuasive article raised confidence more than it raised accuracy.",
+              "Reading about a subject made participants less accurate than before.",
+            ],
+            answer: 1,
+          },
+          {
+            q: "What is the writer's main point about experts in paragraph D?",
+            options: [
+              "Their opinions should generally be treated with suspicion.",
+              "Their confidence often extends beyond the area in which they are skilled.",
+              "Outside their own field they are less reliable than amateurs.",
+            ],
+            answer: 1,
+          },
+        ],
+      },
+      {
+        kind: "tfng",
+        title: "IELTS Reading: Yes / No / Not Given",
+        instruction:
+          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        items: [
+          { q: "It is a serious problem that most people's beliefs rest on trust rather than direct evidence.", answer: "NO" },
+          { q: "The three-condition account of knowledge is accepted by most philosophers today.", answer: "NOT GIVEN" },
+          { q: "On questions within their own field, experts are more reliable than other people.", answer: "YES" },
+          { q: "Failures to reproduce published findings show that science cannot be relied on.", answer: "NO" },
+          { q: "News headlines tend to make research findings sound stronger than they are.", answer: "YES" },
+          { q: "Online platforms should find ways to reward people who admit their mistakes.", answer: "NOT GIVEN" },
+        ],
+      },
+      {
+        kind: "gaps",
+        title: "IELTS Reading: Summary completion",
+        instruction: "Complete the summary of paragraphs F to H. Choose NO MORE THAN TWO WORDS from the text for each answer.",
+        items: [
+          "A careful reader separates the strength of a claim from the strength of the [[evidence]] behind it.",
+          "Two things that occur together may both be driven by a [[third factor]].",
+          "Trust in a source should be given in [[proportion]] to the reasons for it.",
+          "The aim is not to abolish confidence but to [[calibrate]] it.",
+        ],
+      },
+    ],
+  },
+
+  vocab: {
+    items: [
+      ["well-placed", "adj", "sensible and justified, because it rests on good reasons", "Her confidence in the new manager turned out to be well-placed."],
+      ["conceal", "verb", "hide; keep something from being seen or known", "The calm tone of the report conceals some worrying figures."],
+      ["compound", "verb", "make a problem or difficulty worse", "Heavy rain compounded the delays on the motorway."],
+      ["inflate", "verb", "make something seem bigger or more important than it really is", "Vivid news stories can inflate our fear of rare events."],
+      ["immune (to)", "adj", "not affected or influenced by something", "No researcher is immune to the wish for an exciting result."],
+      ["blind spot", "noun", "an area in which someone fails to notice or understand something", "Many talented engineers have a blind spot when it comes to costs."],
+      ["discount", "verb", "treat something as unimportant or not worth believing", "We shouldn't discount her view simply because she is young."],
+      ["seize on", "phrasal verb", "eagerly use something, often to support your own argument", "Rival firms seized on the delay as proof of poor management."],
+      ["come to light", "phrase", "become known, often after being hidden", "The mistake only came to light during the final audit."],
+      ["anecdote", "noun", "a short personal story, not systematic evidence", "One anecdote about a patient who recovered is not evidence that a treatment works."],
+      ["testimony", "noun", "what other people tell us is true; evidence given by a witness", "Most of what we know about history rests on the testimony of others."],
+      ["verify", "verb", "check that something is true or accurate", "The journalist phoned three sources to verify the figures."],
+      ["calibrate", "verb", "adjust something so that it matches a standard accurately", "Good forecasters calibrate their predictions against their past results."],
+      ["conviction", "noun", "a strong belief, or the quality of seeming very sure", "He spoke with such conviction that nobody thought to ask for evidence."],
+    ],
+    practice: [
+      {
+        kind: "gaps",
+        title: "Use the new words",
+        instruction: "Complete each sentence with a word or phrase from the list above. Change the form if you need to.",
+        items: [
+          "The shortage of nurses was [[compounded]] by a sudden rise in winter illnesses.",
+          "Months after publication, serious errors in the calculations [[came to light]].",
+          "Journalists were quick to [[seize on]] the minister's careless remark.",
+          "Even the most experienced judges have [[blind spots]] when a case falls outside their usual work.",
+          "It is simply impossible to [[verify]] every claim we read online.",
+          "A single dramatic story can [[inflate]] our sense of how common a danger really is.",
+        ],
+      },
+    ],
+  },
+
+  grammar: {
+    title: "Precise modality and stance",
+    notice:
+      "Find these phrases in the text. Which show that the writer is fairly sure, which show caution, and which describe what should happen in principle? it may well be the only way / it seems / confidence ought to fall / quite rightly / would, in all likelihood, be",
+    rules: [
+      ["may well / might well / could well + infinitive", "it may well be the only way it could work", "A strong possibility, more likely than may alone. Well adds weight here; it has nothing to do with quality."],
+      ["ought to / should for logical expectation", "when repeated attempts fail, confidence ought to fall", "What we expect to happen if the reasoning is sound, or what is right in principle."],
+      ["would for a tentative judgement", "this description would surprise most working scientists", "A softened claim: the writer is confident but avoids sounding absolute or rude."],
+      ["Stance adverbials (hedges and boosters)", "Specialists are, quite rightly, better than amateurs", "Short comments that show attitude or certainty: quite rightly, arguably, admittedly, in all likelihood, indeed."],
+      ["Reporting verbs and limiters", "It may show only that two things tend to occur together", "Match the verb to the evidence: prove / demonstrate (strong), suggest / indicate (moderate), hint at (weak). Only and tend to narrow the claim further."],
+    ],
+    signals: {
+      head: ["Weaker", "Moderate", "Stronger"],
+      rows: [
+        ["might, could", "may, it seems, appears to", "may well, will almost certainly"],
+        ["hint at, raise the possibility", "suggest, indicate, point to", "show, demonstrate, establish"],
+        ["conceivably, arguably", "probably, in all likelihood", "undoubtedly, clearly, indeed"],
+      ],
+    },
+    trap: [
+      {
+        wrong: "Too much screen time can be the reason for her headaches.",
+        right: "Too much screen time could be (or may be) the reason for her headaches.",
+        why: "can describes what is generally possible (Screen time can cause headaches). For one particular case, use could, may or might.",
+      },
+      {
+        wrong: "This survey proves that young people trust social media.",
+        right: "This survey suggests that many young people trust social media.",
+        why: "One survey rarely proves anything. At Band 8–9 the strength of the verb and the quantifier must match the evidence; overclaiming counts as imprecision.",
+      },
+      {
+        wrong: "The results may well to change our view.",
+        right: "The results may well change our view.",
+        why: "may well, might well and could well are modals, so the bare infinitive follows, with no to.",
+      },
+    ],
+    practice: [
+      {
+        kind: "choice",
+        title: "A. Choose the most precise option",
+        instruction: "Choose the option that matches the evidence in the sentence.",
+        items: [
+          { q: "Given the tiny sample, the study ___ a link between diet and sleep, nothing more.", options: ["proves", "hints at", "demonstrates"], answer: 1 },
+          { q: "If the bridge has been designed correctly, it ___ carry forty tonnes without difficulty.", options: ["ought to", "might", "can't"], answer: 0 },
+          { q: "The results have been repeated by five independent teams, so they ___ reliable.", options: ["may possibly be", "are almost certainly", "could conceivably be"], answer: 1 },
+          { q: "The fall in sales ___ partly explained by the weather, but we need more data to be sure.", options: ["must be", "will be", "may be"], answer: 2 },
+          { q: "She ___ be at the conference; her name is on the list of speakers.", options: ["might well", "can", "needn't"], answer: 0 },
+        ],
+      },
+      {
+        kind: "gaps",
+        title: "B. One word for precise stance",
+        instruction: "Complete each sentence with ONE word.",
+        items: [
+          "The new drug may [[well]] become the standard treatment within a decade.",
+          "Critics argue, quite [[rightly]], that the sample was far too small.",
+          "These results, it [[seems|appears]], are less robust than first thought.",
+          "Most researchers would, in all [[likelihood]], accept the revised figures.",
+          "The data [[suggest|suggests|indicate|indicates]] a link, although they do not prove one.",
+        ],
+      },
+      {
+        kind: "open",
+        title: "C. Make the claim match the evidence",
+        instruction: "Rewrite each sentence so that the claim is no stronger than the evidence in brackets.",
+        items: [
+          {
+            q: "Eating fish makes children cleverer. (One study found that children who ate fish scored slightly higher on tests.)",
+            answer: "One study suggests that eating fish may be associated with slightly higher test scores in children.",
+          },
+          {
+            q: "The new metro line will definitely reduce traffic. (Planners expect this, but the line has not opened yet.)",
+            answer: "The new metro line ought to reduce traffic, although this remains to be seen.",
+          },
+          {
+            q: "Social media is the reason why trust in newspapers fell. (Trust fell during the same years that social media grew.)",
+            answer: "The fall in trust in newspapers may be linked to the growth of social media, although other factors could also be involved.",
+          },
+          {
+            q: "All experts are overconfident. (Some evidence shows that experts are overconfident outside their own field.)",
+            answer: "There is some evidence that experts tend to be overconfident outside their own field.",
+          },
+        ],
+      },
+    ],
+  },
+
+  listening: {
+    title: "Public lecture: Second-hand knowledge",
+    context:
+      "You will hear part of a public lecture at a university in Hà Nội. A philosopher, Dr Eleanor Marsh, talks about how we decide whom to trust, and then answers a question from the audience.",
+    speakers: {
+      Chair: "female, Vietnamese accent, chair of the evening, brief and formal",
+      "Dr Marsh": "female, British, philosopher, calm, precise and slightly dry",
+      "Khôi": "male, Vietnamese accent, postgraduate student, confident",
+    },
+    script: [
+      ["Chair", "Good evening, everyone, and thank you for coming. Tonight's speaker is Dr Eleanor Marsh, who works on the philosophy of knowledge. Her lecture is called 'Second-hand knowledge'. Dr Marsh."],
+      ["Dr Marsh", "Thank you. Well, let me start with a small confession. I've never seen a virus. I've never measured the distance to the Moon, and I've certainly never counted the population of Brazil. And yet I'd say I know quite a lot about all three. So the question I want to look at tonight is a simple one, at least on the surface: what entitles us to call that knowledge, when almost all of it is second-hand?"],
+      ["Dr Marsh", "Now, for a long time philosophers rather looked down on what they called testimony, that is, knowledge we get from other people. The ideal knower, so the story went, was someone who checked everything for themselves. I'd suggest that picture isn't just unrealistic; it's actually misleading. If you really tried to verify everything you believed, you'd get through perhaps a dozen facts before you died. Dependence on others isn't a weakness in human knowledge. It's the very thing that makes it possible."],
+      ["Dr Marsh", "But, and this is the crucial point, dependence has to be intelligent. So how do we tell good testimony from bad? I want to suggest three questions. The first is about track record: has this source been right before, on similar questions? Notice the word similar. A brilliant heart surgeon has an excellent track record on hearts. On interest rates, she's just another voice in the room."],
+      ["Dr Marsh", "The second question is about incentives. Does the source gain anything if I believe them? That doesn't automatically disqualify them, by the way. A company selling a medicine obviously has an incentive, but it may well be telling the truth. It simply means I should look for confirmation from someone without that interest."],
+      ["Dr Marsh", "And the third, which I think is the most neglected, is about checkability. Is the claim made in a form that someone, somewhere, could test? 'This bridge can carry forty tonnes' is checkable. 'This bridge has a wonderful spirit' isn't. Sources that expose their claims to testing deserve more trust, precisely because they're taking a risk."],
+      ["Dr Marsh", "Let me finish with a warning. In a small survey my team ran last year, we asked about two hundred students where they'd learned a set of facts. Nearly half couldn't remember the source of a claim they were sure was true. We call this source amnesia, and it matters, because once we forget where a belief came from, we can no longer judge how far to trust it. So my practical advice is rather unglamorous: when you learn something that matters, make a note of where it came from. Thank you."],
+      ["Chair", "Thank you, Dr Marsh. We have time for one question. Yes, at the front."],
+      ["Khôi", "Thanks. I'm Khôi, I'm doing a master's in public health. You said a source with an incentive might still be telling the truth. But in practice, isn't it safer just to ignore those sources altogether?"],
+      ["Dr Marsh", "That's a fair challenge. It might feel safer, but I don't think it is. If you ignore everyone with an interest, you'll often be left with nobody at all, because nearly everyone has some stake in what they say. The better strategy, I'd argue, is to treat the incentive as a reason to look for independent confirmation, not as a verdict. Suspicion should send you looking for more evidence. It shouldn't replace the search."],
+      ["Khôi", "So, trust, but check where you can."],
+      ["Dr Marsh", "Exactly. Though I'd add: and remember where you checked."],
+    ],
+    tasks: [
+      {
+        kind: "choice",
+        title: "IELTS Listening: Multiple choice",
+        instruction: "Choose the correct answer.",
+        items: [
+          {
+            q: "What is Dr Marsh's main point about depending on other people for knowledge?",
+            options: ["It is a weakness that we should try to reduce.", "It is what makes most human knowledge possible.", "It is acceptable only for trained experts."],
+            answer: 1,
+          },
+          {
+            q: "What does the example of the heart surgeon show?",
+            options: ["A good track record counts only on similar questions.", "Experts are often wrong about their own field.", "Doctors should not comment on the economy."],
+            answer: 0,
+          },
+          {
+            q: "According to Dr Marsh, if a source has an incentive, we should",
+            options: ["ignore what it says.", "assume it is not telling the truth.", "look for confirmation from someone without that interest."],
+            answer: 2,
+          },
+          {
+            q: "In her answer to Khôi, Dr Marsh says that ignoring every source with an interest would",
+            options: ["often leave us with no sources at all.", "be the safest strategy in practice.", "be the usual approach in public health."],
+            answer: 0,
+          },
+        ],
+      },
+      {
+        kind: "gaps",
+        title: "IELTS Listening: Note completion",
+        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        items: [
+          "Question 1: the source's [[track record]] on similar questions",
+          "Question 3, the most neglected: [[checkability]]",
+          "Example of a checkable claim: a bridge can carry [[forty tonnes|40 tonnes]]",
+          "Survey: about [[two hundred|200]] students",
+          "Forgetting where a belief came from is called [[source amnesia]]",
+          "Practical advice: make a [[note]] of where important information came from",
+        ],
+      },
+    ],
+  },
+
+  pron: {
+    title: "Subtle stress for meaning",
+    explain: [
+      "In a neutral sentence, the main stress falls on the last important word. Moving it to another word adds meaning: contrast, correction or an unspoken 'but'.",
+      "Compare: I didn't say she was WRONG (I said something milder). I didn't say SHE was wrong (someone else was). I didn't SAY she was wrong (but I may have implied it).",
+      "Stress on a modal or auxiliary often shows stance: It MAY be true (but I have my doubts). It IS true (whatever you may think).",
+    ],
+    drill: [
+      "The study SUGGESTS a link; it doesn't PROVE one.",
+      "I didn't say the data were WRONG. I said they were INCOMPLETE.",
+      "She MIGHT be right, I suppose.",
+      "We DO know a great deal, despite what the critics say.",
+      "Experts in MEDICINE are reliable. On ECONOMICS, it's another story.",
+      "It's not WHETHER we trust others, but WHOM.",
+      "I was SURE. I just wasn't RIGHT.",
+    ],
+    practice: [
+      {
+        kind: "choice",
+        title: "Where is the main stress?",
+        instruction: "Read the meaning in brackets. Choose the word that should carry the main stress.",
+        items: [
+          { q: "She might be right. (but I doubt it)", options: ["She", "might", "right"], answer: 1 },
+          { q: "I didn't say the data were wrong. (someone else said it)", options: ["I", "say", "wrong"], answer: 0 },
+          { q: "I didn't say the data were wrong. (I said they were incomplete)", options: ["I", "say", "wrong"], answer: 2 },
+          { q: "The study suggests a link. (it does not prove one)", options: ["study", "suggests", "link"], answer: 1 },
+          { q: "We do know a great deal. (whatever the critics claim)", options: ["We", "do", "deal"], answer: 1 },
+          { q: "Most people trust doctors. (but not all of them do)", options: ["Most", "trust", "doctors"], answer: 0 },
+        ],
+      },
+    ],
+  },
+
+  speaking: {
+    part1: [
+      "Where do you usually get your news from?",
+      "Do you ever check whether something you read online is true?",
+      "Is there a subject you would like to know much more about?",
+      "Did you enjoy science at school? Why or why not?",
+    ],
+    card: {
+      cue: "Describe a time when you changed your mind about something important.",
+      points: ["what you used to believe", "what made you change your mind", "how you checked the new information"],
+      explain: "and explain how you felt about changing your mind.",
+    },
+    notes: [
+      "used to think: breakfast = most important meal",
+      "grandmother's golden rule; never questioned it",
+      "uni nutrition module: trace one 'fact' to its source",
+      "studies: healthier people also slept, exercised more; depends on the person",
+      "felt: embarrassed, then oddly liberating",
+    ],
+    model: {
+      band: "Band 9",
+      text:
+        "I'd like to talk about something fairly ordinary, actually, which is breakfast. For most of my life I was absolutely convinced that breakfast was the most important meal of the day. It was one of my grandmother's golden rules, and it never occurred to me to question it. If I skipped breakfast, I genuinely believed I'd be useless by ten o'clock.\n\nWhat changed my mind was a nutrition module I took in my second year at university. Our lecturer asked us to bring in one health 'fact' we were completely sure of, and then trace it back to its source. I chose breakfast, assuming it'd be the easiest one to back up. It turned out to be anything but. When I actually sat down with the research summaries she recommended, the picture was far murkier than I'd expected. Some studies found that people who ate breakfast were healthier, but they also tended to exercise more and sleep better, so it was hard to say which was doing the work. The more carefully designed studies seemed to suggest it depends a great deal on the individual.\n\nSo I didn't swing to the opposite extreme and decide breakfast was pointless. That would've been just as unjustified. What I concluded was something more modest: that it's probably fine either way, and that I should listen to my own body rather than a slogan.\n\nAs for how I felt, I have to admit I was a bit embarrassed at first. It's humbling to realise you've been repeating something for twenty years without a shred of evidence. But after a while it felt oddly liberating. It made me far more curious about where my other 'facts' come from, and I think I'm a slightly more careful thinker as a result. Though I should say, I still eat breakfast most days, simply because I enjoy it.",
+    },
+    part3: [
+      "Why do people sometimes go on believing information that has clearly been shown to be false?",
+      "Should schools teach students how to judge the reliability of a source? How might they do it?",
+      "Are experts trusted more or less than they were a generation ago? Why might that be?",
+    ],
+    phrases: [
+      "It never occurred to me to question …",
+      "It turned out to be anything but.",
+      "The picture was far murkier than I'd expected.",
+      "I didn't swing to the opposite extreme and …",
+      "What I concluded was something more modest: …",
+      "It's humbling to realise that …",
+    ],
+  },
+
+  writing: {
+    tasks: [
+      {
+        label: "Writing 1 · IELTS Task 1 (table)",
+        task: 1,
+        prompt:
+          "The table below shows the percentage of adults in Thành Lâm, a medium-sized city, who said they trusted seven sources of information 'a great deal' or 'quite a lot' in 2015 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+        table: {
+          caption: "Adults who trust each source 'a great deal' or 'quite a lot', Thành Lâm (%)",
+          head: ["Source of information", "2015", "2025"],
+          rows: [
+            ["Doctors and nurses", "82", "79"],
+            ["Scientists", "74", "71"],
+            ["Teachers", "70", "72"],
+            ["Friends and family", "66", "68"],
+            ["Television news", "61", "44"],
+            ["National newspapers", "55", "36"],
+            ["Social media", "29", "33"],
+          ],
+        },
+        target: "170–200 words",
+        plan: [
+          { role: "Intro", idea: "Paraphrase what the table shows", develop: ["the proportion of adults who placed a high degree of trust in …"] },
+          { role: "Overview", idea: "Two or three big ideas, no figures", develop: ["health, science, education: most trusted, stable", "news media: sharp fall", "social media: lowest, small rise"] },
+          { role: "Body 1", idea: "The stable, trusted group", develop: ["doctors 82 → 79, scientists 74 → 71", "teachers 70 → 72, friends and family 66 → 68"] },
+          { role: "Body 2", idea: "The big changes", develop: ["TV news 61 → 44; newspapers 55 → 36 (−19 points)", "social media 29 → 33, still last"] },
+        ],
+        model:
+          "The table compares the proportion of adults in Thành Lâm who placed a high degree of trust in seven sources of information in 2015 and 2025.\n\nOverall, people working in health, science and education remained the most trusted sources throughout the period, whereas confidence in the traditional news media fell markedly. Social media was the least trusted source in both years, despite a modest rise.\n\nIn 2015, doctors and nurses enjoyed the trust of 82% of adults, followed by scientists at 74% and teachers at 70%. A decade later, these figures had barely changed: the first two slipped slightly, to 79% and 71% respectively, while teachers edged up to 72%. Friends and family showed similar stability, rising marginally from 66% to 68%.\n\nBy far the most significant shifts concerned the news media. Trust in television news dropped from 61% to 44%, and national newspapers saw an even sharper decline, from 55% to just 36%, a fall of 19 percentage points. Social media, by contrast, gained some ground, climbing from 29% to 33%, although it remained the least trusted source of all.",
+        trap: "A Band 9 overview states the big picture without figures. Do not open the overview with \"Overall, 82% of adults trusted doctors\": that is a detail, not a key feature.",
+      },
+      {
+        label: "Writing 2 · IELTS Task 2 (opinion)",
+        task: 2,
+        prompt:
+          "Some people argue that, because so much information is now freely available online, expert knowledge is less valuable than it used to be. To what extent do you agree or disagree?",
+        target: "280–330 words",
+        plan: [
+          { role: "Introduction", idea: "Paraphrase the claim; give a clear, qualified position", develop: ["disagree: expertise is more valuable, but its value has changed"] },
+          { role: "Body 1", idea: "Information is not knowledge", develop: ["search engines retrieve; experts judge and sift", "the more information, the more we need interpreters"] },
+          { role: "Body 2", idea: "Concession: the monopoly on facts has gone", develop: ["It must be conceded that …", "a healthy change: experts must explain their reasoning"] },
+          { role: "Body 3 and conclusion", idea: "What has changed is how expertise is used", develop: ["store of information → interpreter and guide", "restate the position in one sentence"] },
+        ],
+        model:
+          "It is often claimed that the internet has made expertise obsolete: if anyone can look up the symptoms of an illness or the principles of engineering in seconds, why should we defer to specialists? I disagree with this view. Easy access to information has, if anything, made genuine expertise more valuable, although it has changed what that value consists of.\n\nThe argument for the decline of experts rests on a confusion between information and knowledge. A search engine can retrieve thousands of pages on a medical condition, but it cannot tell a frightened patient which of them apply to their case, which are out of date and which are simply wrong. That judgement depends on years of training and, crucially, on experience of how general principles play out in particular situations. The more information there is, the more we need people who can sift it.\n\nIt must be conceded that the internet has eroded one traditional source of expert authority: the monopoly on facts. A doctor can no longer rely on patients knowing nothing, and a teacher can no longer present themselves as the only route into a subject. This is, on balance, a healthy development. Experts who are questioned by well-informed non-specialists are more likely to explain their reasoning, and less likely to hide behind their status.\n\nWhat has changed, then, is not whether expertise matters but how it is exercised. The expert of the past was valued as a store of information; the expert of today is valued as an interpreter and a guide, someone who can weigh conflicting evidence and say how confident we are entitled to be. Far from making such people redundant, the flood of information online may well make them indispensable.\n\nIn conclusion, while the internet has rightly ended the expert's monopoly on facts, it has increased rather than reduced our need for informed judgement.",
+        trap: "\"Experts are always right\" and \"the internet makes experts useless\" are both overclaims. A Band 9 position is qualified: state what you concede and how far.",
+      },
+    ],
+  },
+
+  study: {
+    grammar: [
+      ["may well + infinitive", "it may well be the only way it could work", "a strong possibility; more confident than may alone"],
+      ["ought to for logical expectation", "when repeated attempts fail, confidence ought to fall", "what should happen if the reasoning is sound"],
+      ["stance adverbial", "would, in all likelihood, be both wiser and kinder", "a cautious but confident prediction"],
+      ["concession frame", "It must be conceded that the internet has eroded one traditional source of expert authority", "accept part of the other side before you develop your own view"],
+    ],
+    vocab: [
+      ["well-placed", "sensible and justified"],
+      ["compound", "make a problem worse"],
+      ["inflate", "make something seem bigger than it is"],
+      ["blind spot", "an area someone fails to notice or understand"],
+      ["testimony", "what other people tell us is true"],
+      ["calibrate", "adjust something to match a standard accurately"],
+    ],
+    phrases: [
+      "well-placed trust",
+      "in a loose sense",
+      "a grey zone",
+      "come to light",
+      "in proportion to",
+      "seize on something as proof",
+      "without a shred of evidence",
+      "defer to specialists",
+    ],
+    sentences: [
+      "A little information, it seems, does less to improve what we know than to inflate how sure we feel.",
+      "The aim is not to abolish confidence but to calibrate it, so that we are as sure as the evidence allows and no surer.",
+      "Knowledge, after all, is not a possession to be defended but a position to be revised.",
+    ],
+  },
+
+  review: [
+    {
+      kind: "gaps",
+      title: "Unit review",
+      instruction: "Complete the sentences. Use ONE word in each gap.",
+      items: [
+        "The new findings may [[well]] change how doctors treat the condition.",
+        "Nobody is [[immune]] to overconfidence, not even experts.",
+        "If the theory is correct, the temperature [[ought]] to rise by two degrees.",
+        "Problems with the data only came to [[light]] years later.",
+        "We should trust a source in [[proportion]] to the evidence it offers.",
+        "The study [[suggests|indicates]] a link between sleep and memory, but it does not prove one.",
+      ],
+    },
+  ],
+
+  vnTip:
+    "Ở mức Band 8–9, phương án sai thường dùng lại đúng từ trong bài nhưng đổi mức độ chắc chắn (may → will, some → all, suggests → proves, largely disappears → less reliable). Khi làm bài, hãy gạch chân các từ chỉ mức độ (may, tend to, largely, only, some) trong câu gốc rồi so sánh từng phương án với chúng.",
+};

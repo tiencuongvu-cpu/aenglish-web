@@ -5,11 +5,11 @@
  * from the browser. Same rules as /api/progress: active students only.
  */
 import { NextResponse } from "next/server";
-import { publishedPosts } from "@/lib/content/cache";
 import { parseLesson } from "@/lib/lesson";
 import { countWords, MAX_WRITING, writingPartsOf } from "@/lib/lesson-writing";
 import { logStudy } from "@/lib/progress/study";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
+import { findLessonPost } from "@/lib/course/lesson-source";
 
 export const dynamic = "force-dynamic";
 
@@ -34,7 +34,7 @@ export async function POST(req: Request) {
   if (me.status !== "active") return bad("Your writing will be saved once your teacher approves your account.", 403);
 
   const slug = String(input.slug ?? "").slice(0, 200);
-  const post = (await publishedPosts()).find((p) => p.slug === slug);
+  const post = await findLessonPost(slug);
   if (!post) return bad("Lesson not found.", 404);
   const part = writingPartsOf(parseLesson(post.body)).find((p) => p.part === String(input.part ?? ""));
   if (!part) return bad("This writing task is not in the lesson any more.", 404);

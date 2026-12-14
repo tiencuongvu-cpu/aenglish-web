@@ -58,6 +58,23 @@ export default function LessonBody({ blocks, dropCap = false, letters = false }:
             return <QuizSet key={i} items={b.items} ex={ex++} />;
           case "gaps":
             return <GapFill key={i} items={b.items} ex={ex++} />;
+          case "audio":
+            return (
+              <audio key={i} className="my-6 w-full" controls preload="none" src={b.src}>
+                Your browser cannot play this recording.
+              </audio>
+            );
+          case "details":
+            return (
+              <details key={i} className="not-prose my-6 rounded-2xl border border-line bg-white p-4 text-[16px] leading-7 open:bg-paper-2/40">
+                <summary className="cursor-pointer font-bold text-brand-700">{b.summary}</summary>
+                <div className="mt-3 space-y-2">
+                  {b.lines.map((l, j) => (
+                    <p key={j}><Rich text={l} /></p>
+                  ))}
+                </div>
+              </details>
+            );
           case "table":
             return (
               <div key={i} className="not-prose my-7 overflow-x-auto rounded-2xl border border-line bg-white">

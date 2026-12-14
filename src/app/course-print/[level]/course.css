@@ -1,0 +1,103 @@
+/* Extra print styles for the course books (A1–C2). Everything else comes from book.css. */
+
+/* Goals + IELTS focus side by side */
+.cb-goals { display: grid; grid-template-columns: 1.6fr 1fr; gap: 3mm; margin-bottom: 3mm; }
+.cb-goals .bk-box { margin: 0; }
+
+/* Reading text */
+.cb-article { border: 1.5px solid var(--ink); border-radius: 2.5mm; padding: 4mm 5mm 3mm; margin-bottom: 3mm; background: #fff; }
+.cb-article-title { font-size: 15pt; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 1mm !important; }
+.cb-article-lead { font-family: var(--font-serif), serif; font-style: italic; font-size: 10pt; color: var(--ink2); border-left: 1mm solid var(--star); padding-left: 3mm; margin-bottom: 3mm !important; }
+.cb-para { font-size: 11pt !important; text-align: center !important; }
+.cb-article .bk-model-row p { font-family: var(--font-serif), serif; font-size: 10pt; line-height: 1.55; color: var(--ink); }
+.cb-article-note { font-size: 7.5pt; color: var(--mute); margin: 1mm 0 0 !important; }
+.cb-article mark, .cb-article .study-mark { background: linear-gradient(transparent 62%, #fff0b3 62%); color: inherit; }
+
+/* Exercises */
+.cb-ex { margin: 3mm 0 4mm; }
+.cb-ex-title { font-size: 9.5pt; font-weight: 800; color: var(--ink); margin-bottom: 0.6mm !important; break-after: avoid; }
+.cb-ex-instr { font-size: 8.4pt; color: var(--mute); font-style: italic; margin-bottom: 1.6mm !important; break-after: avoid; }
+.cb-items { list-style: none; }
+.cb-items > li { display: flex; gap: 2.2mm; align-items: baseline; padding: 1.1mm 0; border-bottom: 1px dotted var(--line); }
+.cb-n { flex: none; display: inline-grid; place-items: center; width: 4.6mm; height: 4.6mm; border-radius: 50%; background: var(--brand-50); color: var(--brand); font-size: 7pt; font-weight: 800; }
+.cb-grow { flex: 1; }
+.cb-line { flex: none; display: inline-block; min-width: 32mm; width: 32mm; border-bottom: 1px solid var(--ink2); height: 3.5mm; }
+.cb-opts { display: flex; flex-wrap: wrap; gap: 1mm 5mm; margin-top: 0.8mm; }
+.cb-opt b { color: var(--brand); margin-right: 0.8mm; }
+.cb-blank { display: inline-block; min-width: 22mm; border-bottom: 1px solid var(--ink2); text-align: center; font-size: 6.5pt; font-weight: 800; color: var(--brand); line-height: 1; padding: 0 1mm; margin: 0 0.6mm; vertical-align: baseline; }
+.cb-write { display: block; height: 6mm; border-bottom: 1px solid var(--ink2); }
+.cb-headings { border: 1px solid var(--line); border-radius: 2mm; padding: 1mm 3mm 2mm; margin-bottom: 2mm; break-inside: avoid; }
+.cb-headings ol { list-style: none; columns: 2; column-gap: 6mm; }
+.cb-headings li { padding: 0.4mm 0; break-inside: avoid; }
+.cb-roman { display: inline-block; width: 6mm; font-weight: 800; color: var(--brand); }
+
+/* Vocabulary list */
+.cb-vocab { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6mm 6mm; margin: 0; }
+.cb-vocab > div { break-inside: avoid; }
+.cb-vocab dt { font-weight: 800; color: var(--ink); }
+.cb-vocab dt span { font-weight: 600; font-style: italic; color: var(--mute); font-size: 7.5pt; margin-left: 1mm; }
+.cb-vocab dd { margin: 0; }
+.cb-vocab dd em { display: block; color: var(--mute); font-size: 8pt; }
+
+/* Grammar */
+.cb-signals td { width: 50%; }
+.cb-trap { width: 100%; border-collapse: collapse; font-size: 8.4pt; }
+.cb-trap td { vertical-align: top; padding: 1.4mm 2mm; border-bottom: 1px solid var(--line); }
+.cb-wrong { color: var(--rose); text-decoration: line-through; text-decoration-thickness: 0.6pt; width: 28%; }
+.cb-right { color: var(--mint-700); font-weight: 700; width: 30%; }
+.cb-why { color: var(--ink2); }
+
+/* Vietnamese notes */
+.cb-vn { display: flex; gap: 2.5mm; align-items: flex-start; background: #fff7f0; border: 1px dashed #f0b07a; border-radius: 2mm; padding: 2mm 3mm; margin: 0 0 3mm; break-inside: avoid; }
+.cb-vn p { margin: 0 !important; font-size: 8.4pt; color: var(--ink2); }
+.cb-vn-tag { flex: none; font-size: 6.5pt; font-weight: 800; letter-spacing: 0.08em; color: #fff; background: #e0701f; border-radius: 1mm; padding: 0.5mm 1.2mm; margin-top: 0.5mm; }
+
+/* Listening */
+.cb-audio { display: flex; align-items: center; gap: 2mm; font-weight: 700; color: var(--ink); margin: 1mm 0 0 !important; }
+.cb-audio-icon { display: inline-grid; place-items: center; width: 5mm; height: 5mm; border-radius: 50%; background: var(--ink); color: #fff; font-size: 8pt; }
+
+/* Speaking questions */
+.cb-qs { list-style: none; }
+.cb-qs li { padding: 0.8mm 0; font-weight: 600; color: var(--ink); }
+.cb-qs .bk-sq-n { margin-right: 1.5mm; }
+
+/* Writing */
+.cb-writing { margin-bottom: 4mm; }
+.cb-data { margin: 2mm auto 1mm; width: 80%; }
+.cb-data caption { caption-side: top; font-size: 8pt; font-weight: 800; color: var(--ink); text-align: left; padding-bottom: 1mm; }
+.cb-data td, .cb-data thead th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+.cb-letter { padding: 2mm 4mm; font-family: var(--font-serif), serif; font-size: 9.6pt; line-height: 1.55; color: var(--ink); white-space: pre-line; }
+
+/* Self-check */
+.cb-ticks { list-style: none; }
+.cb-ticks li { position: relative; padding: 0.6mm 0 0.6mm 6mm; }
+.cb-ticks li::before { content: ""; position: absolute; left: 0; top: 1.4mm; width: 3mm; height: 3mm; border: 1.2px solid var(--mint-700); border-radius: 0.6mm; background: #fff; }
+
+/* Map of the book */
+.cb-maptable { width: 100%; border-collapse: collapse; font-size: 7pt; line-height: 1.35; }
+.cb-maptable thead th { font-size: 6.5pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mute); text-align: left; border-bottom: 1.5px solid var(--ink); padding: 1.2mm 1.5mm; }
+.cb-maptable tbody th, .cb-maptable td { vertical-align: top; text-align: left; padding: 1.1mm 1.3mm; border-bottom: 1px solid var(--line); }
+.cb-maptable tbody th { width: 24%; color: var(--ink); font-weight: 800; font-size: 8pt; }
+.cb-maptable tr { break-inside: avoid; }
+.cb-map-no { display: inline-grid; place-items: center; width: 5mm; height: 5mm; border-radius: 1.4mm; background: var(--brand); color: #fff; font-size: 7pt; margin-right: 1.5mm; }
+.cb-map-theme { display: block; font-weight: 600; color: var(--mute); font-size: 7pt; margin-top: 0.5mm; padding-left: 6.5mm; }
+.cb-map-ielts { display: block; color: var(--brand); font-weight: 700; margin-top: 0.6mm; }
+.cb-map-page { text-align: right !important; font-weight: 800; color: var(--ink); width: 8mm; }
+.cb-have { background: var(--star-100); }
+.cb-pageref::after { content: target-counter(attr(href url), page); }
+
+/* Back of the book */
+.cb-script { margin-bottom: 5mm; }
+.cb-script-head { font-size: 11pt; font-weight: 800; color: var(--ink); margin-bottom: 2mm !important; display: flex; align-items: center; gap: 2mm; }
+.cb-script-line { margin: 0 0 1.4mm !important; font-family: var(--font-serif), serif; font-size: 9.4pt; color: var(--ink); }
+.cb-script-line b { font-family: var(--font-jakarta), sans-serif; font-size: 8pt; color: var(--brand); }
+.cb-key-cols { }
+.cb-key-ex { margin: 0 0 2.4mm; padding-bottom: 2mm; border-bottom: 1px solid var(--line); }
+.cb-key-title { font-weight: 800; color: var(--ink); font-size: 8.4pt; margin-bottom: 0.6mm !important; }
+.cb-key-ex ol { list-style: none; counter-reset: k; font-size: 8.4pt; }
+.cb-key-ex li { display: inline; counter-increment: k; margin-right: 4mm; }
+.cb-key-ex li::before { content: counter(k) "  "; font-weight: 800; color: var(--brand); }
+
+.cb-goallist { list-style: none; }
+.cb-goallist li { position: relative; padding: 0.3mm 0 0.3mm 4.5mm; }
+.cb-goallist li::before { content: "✓"; position: absolute; left: 0; color: var(--brand); font-weight: 800; }

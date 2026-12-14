@@ -12,6 +12,7 @@ import { ieltsHref } from "@/lib/ielts-links";
 import { ActionButton, TaskNoteEditor } from "@/components/ClassWork";
 import { deadlineNote } from "@/lib/class-work";
 import { aiFeedback, aiNoteForTask, emailFeedback, emailTask, saveTaskNote } from "../../class-work-actions";
+import { lessonHref } from "@/lib/course/online";
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -38,7 +39,7 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
   const emails = (mails ?? []) as { kind: string; student_id: string; submission_id: string | null; created_at: string }[];
   const lastTaskMail = emails.find((e) => e.kind !== "feedback");
   const feedbackMailed = new Map(emails.filter((e) => e.kind === "feedback" && e.submission_id).map((e) => [e.submission_id!, e.created_at]));
-  const openHref = a.ielts_kind === "lesson" && a.ielts_item ? `/library/${a.ielts_item}` : a.ielts_kind && a.ielts_item ? ieltsHref(a.ielts_kind, a.ielts_item) : null;
+  const openHref = a.ielts_kind === "lesson" && a.ielts_item ? lessonHref(a.ielts_item) : a.ielts_kind && a.ielts_item ? ieltsHref(a.ielts_kind, a.ielts_item) : null;
 
   // Short-lived links so the teacher can open uploaded files and recordings.
   const paths = (subs ?? []).flatMap((s) => [s.file_path, s.audio_path].filter(Boolean) as string[]);

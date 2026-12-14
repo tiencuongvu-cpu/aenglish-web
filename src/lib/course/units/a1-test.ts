@@ -1,0 +1,168 @@
+/** A1 End-of-level test: Units 1–12. Original material, written to the CEFR. */
+import type { CourseCheck } from "../types";
+
+export const A1_TEST: CourseCheck = {
+  level: "A1",
+  kind: "test",
+  code: "A1-T",
+  title: "End-of-level test",
+  covers: "Units 1–12",
+  intro:
+    "This test checks what you learnt in Units 1–12. It takes about 90 minutes: reading, language exercises, writing, and a short speaking test with your teacher. The pass mark is 60%. The language exercises start easy and get harder.",
+
+  reading: {
+    title: "Hương's life",
+    paras: [
+      "My name is Hương, and I'm fifteen. I live with my parents and my little brother, Tú, in a flat in Hải Phòng. Our flat is on the fourth floor. There are three bedrooms, and there is a big window in the living room.",
+      "On weekdays, I get up at a quarter past six. I have breakfast with my family, and then I go to school by bike. My brother goes by bus. After school, I usually play volleyball. I can play well, but I can't swim.",
+      "Last Sunday was my mum's birthday. It was sunny and warm, so we had a picnic in the park. My dad cooked chicken and rice, and I made a cake.",
+      "Next month, we're going to visit my aunt in Đà Nẵng. I'd like to see the beach and the bridges there.",
+    ],
+    tasks: [
+      {
+        kind: "choice",
+        title: "A. Read and choose",
+        instruction: "Choose the correct answer.",
+        items: [
+          { q: "Where does Hương live?", options: ["in a house in Hải Phòng", "in a flat in Hải Phòng", "in a flat in Đà Nẵng"], answer: 1 },
+          { q: "How does Hương go to school?", options: ["by bus", "on foot", "by bike"], answer: 2 },
+          { q: "Why did the family have a picnic last Sunday?", options: ["It was her mum's birthday.", "It was Tết.", "It was Tú's birthday."], answer: 0 },
+        ],
+      },
+      {
+        kind: "tfng",
+        title: "B. True or false?",
+        instruction: "Write TRUE or FALSE.",
+        items: [
+          { q: "Hương has a little brother.", answer: "TRUE" },
+          { q: "The flat is on the third floor.", answer: "FALSE" },
+          { q: "Hương can swim.", answer: "FALSE" },
+          { q: "Hương's dad cooked chicken and rice.", answer: "TRUE" },
+        ],
+      },
+      {
+        kind: "gaps",
+        title: "C. Complete the sentences",
+        instruction: "Write ONE WORD from the text in each gap.",
+        items: [
+          "On weekdays, Hương gets up at a quarter past [[six]].",
+          "After school, Hương usually plays [[volleyball]].",
+          "Next month, the family is going to visit Hương's [[aunt]] in Đà Nẵng.",
+        ],
+      },
+    ],
+  },
+
+  exercises: [
+    {
+      kind: "choice",
+      title: "Part 1. Words",
+      instruction: "Choose the correct answer.",
+      items: [
+        { q: "Nine + six = ___", options: ["fifteen", "sixteen", "fifty"], answer: 0 },
+        { q: "Strawberries are ___.", options: ["blue", "red", "black"], answer: 1 },
+        { q: "My father's sister is my ___.", options: ["uncle", "cousin", "aunt"], answer: 2 },
+        { q: "You have a shower in the ___.", options: ["bathroom", "kitchen", "garden"], answer: 0 },
+        { q: "It's 9.15. It's a quarter ___ nine.", options: ["to", "past", "half"], answer: 1 },
+        { q: "You can borrow books at the ___.", options: ["bank", "chemist's", "library"], answer: 2 },
+        { q: "It's very cold today. Wear your ___.", options: ["coat", "shorts", "sandals"], answer: 0 },
+        { q: "You need a ball to play ___.", options: ["chess", "football", "the guitar"], answer: 1 },
+        { q: "December, January and February are ___ months in Hà Nội.", options: ["summer", "spring", "winter"], answer: 2 },
+        { q: "Việt Nam's National Day is on 2 September. That's the ___ of September.", options: ["two", "second", "twelfth"], answer: 1 },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Part 2. be, possessives, a / an, there is / are, prepositions",
+      instruction: "Choose the correct answer.",
+      items: [
+        { q: "They ___ my friends.", options: ["is", "am", "are"], answer: 2 },
+        { q: "This is my brother. ___ name is Long.", options: ["His", "Her", "He"], answer: 0 },
+        { q: "That is ___ car. It belongs to my father.", options: ["my father", "my father's", "my fathers"], answer: 1 },
+        { q: "I'd like ___ egg, please.", options: ["a", "an", "two"], answer: 1 },
+        { q: "___ shoes over there are very nice.", options: ["This", "That", "Those"], answer: 2 },
+        { q: "There ___ two parks near my school.", options: ["is", "are", "am"], answer: 1 },
+        { q: "Where is my phone? Oh, it's ___ the table.", options: ["on", "into", "to"], answer: 0 },
+        { q: "The bank is ___ the café and the cinema.", options: ["next", "between", "under"], answer: 1 },
+      ],
+    },
+    {
+      kind: "gaps",
+      title: "Part 3. Present simple, can and present continuous",
+      instruction: "Complete the sentences. Write one to three words in each gap. Use the words in brackets.",
+      items: [
+        "My mother (work) [[works]] in a hospital.",
+        "We (not / have) [[don't have|do not have]] classes on Sunday.",
+        "(do) [[Does]] your brother like fish?",
+        "I (often / go) [[often go]] to the park after school.",
+        "My grandfather likes (read) [[reading|to read]] the newspaper.",
+        "My little sister (can / not) [[can't|cannot]] read. She is only three.",
+        "Be quiet! The baby (sleep) [[is sleeping|'s sleeping]].",
+        "Look! Tom and Lan (dance) [[are dancing|'re dancing]] in the rain.",
+      ],
+    },
+    {
+      kind: "gaps",
+      title: "Part 4. Shopping, directions and plans",
+      instruction: "Complete the sentences. Write one to four words in each gap. Use the words in brackets if there are any.",
+      items: [
+        "How [[much]] are these shoes?",
+        "How [[many]] students are there in your class?",
+        "\"What would you like?\" \"I'd [[like]] a cup of tea, please.\"",
+        "[[Turn|Go]] left at the traffic lights, and the museum is on your right.",
+        "Please [[don't|do not]] eat in the library.",
+        "Next year, I (be going to / learn) [[am going to learn|'m going to learn]] Chinese.",
+        "My parents (be going to / buy) [[are going to buy|'re going to buy]] a new car.",
+        "Would you like [[to]] come to my party on Friday?",
+      ],
+    },
+    {
+      kind: "gaps",
+      title: "Part 5. The past",
+      instruction: "Complete the sentences. Write one or two words in each gap. Use the verb in brackets if there is one.",
+      items: [
+        "I (be) [[was]] at home yesterday evening.",
+        "My friends (be) [[were]] at the cinema last night.",
+        "We (watch) [[watched]] a football match on TV last night.",
+        "She (study) [[studied]] English for two hours yesterday.",
+        "They (stop) [[stopped]] at a café on the way home.",
+        "The weather (not / be) [[wasn't|was not]] good last weekend, so we stayed at home.",
+        "I visited Huế two years [[ago]].",
+        "[[Last]] summer, my family travelled to Phú Quốc. This summer, we're going to Đà Lạt.",
+      ],
+    },
+    {
+      kind: "open",
+      title: "Part 6. Find and correct the mistake",
+      instruction: "Each sentence has one mistake. Write the correct sentence.",
+      items: [
+        { q: "My sister have two cats.", answer: "My sister has two cats." },
+        { q: "There are a lamp next to my bed.", answer: "There is a lamp next to my bed." },
+        { q: "He cans play the piano.", answer: "He can play the piano." },
+        { q: "Every day I am getting up at six o'clock.", answer: "Every day I get up at six o'clock." },
+        { q: "We are going to visiting our grandparents at Tết.", answer: "We are going to visit our grandparents at Tết." },
+        { q: "Yesterday I play football with my friends.", answer: "Yesterday I played football with my friends." },
+      ],
+    },
+  ],
+
+  speaking: [
+    "What's your name, and where are you from?",
+    "Tell me about your family.",
+    "What do you do every morning?",
+    "What can you do well? What can't you do?",
+    "What did you do last weekend?",
+    "What are you going to do in your next holiday?",
+  ],
+
+  writing: {
+    prompt:
+      "You are on holiday. Write a postcard to a friend. Say where you are, what the weather is like, what you did yesterday and what you are going to do tomorrow.",
+    target: "35–50 words",
+    model:
+      "Dear Phong,\nI'm in Sa Pa with my family. It's cold and windy, but it's beautiful. Yesterday we walked to a village and visited a market. I bought a warm hat! Tomorrow we're going to climb a mountain. See you next week!\nBest wishes,\nNgọc",
+  },
+
+  vnTip:
+    "Trước khi chọn đáp án, hãy tìm từ chỉ thời gian trong câu: every day, usually → hiện tại đơn; now, Look! → hiện tại tiếp diễn; yesterday, last…, … ago → quá khứ đơn; tomorrow, next… → be going to. Làm phần dễ trước, rồi quay lại câu khó.",
+};

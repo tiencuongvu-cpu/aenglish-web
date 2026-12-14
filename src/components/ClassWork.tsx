@@ -62,7 +62,7 @@ export function AssignWorkForm({
   emailNote?: string;
 }) {
   const [state, formAction, pending] = useActionState(action, undefined);
-  const [kind, setKind] = useState<"lesson" | "writing" | "speaking" | "own">("lesson");
+  const [kind, setKind] = useState<"course" | "lesson" | "writing" | "speaking" | "own">("course");
   const [q, setQ] = useState("");
   const [picked, setPicked] = useState("");
   const [due, setDue] = useState("");
@@ -99,12 +99,13 @@ export function AssignWorkForm({
       <div>
         <p className="font-display text-lg font-bold">Set work</p>
         <p className="text-sm text-mute">
-          Pick a lesson, an IELTS Writing question or a Speaking set from the website&apos;s bank (results come back to you by themselves: lesson scores when students press Check, IELTS answers with the AI examiner&apos;s band), or make your own task.
+          Pick a Core English unit, a lesson, an IELTS Writing question or a Speaking set from the website&apos;s bank (results come back to you by themselves: lesson scores when students press Check, IELTS answers with the AI examiner&apos;s band), or make your own task.
         </p>
       </div>
       <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="Kind of work">
         {(
           [
+            ["course", "📘 Course unit"],
             ["lesson", "📰 Lesson"],
             ["writing", "✍️ IELTS Writing"],
             ["speaking", "🎤 IELTS Speaking"],
@@ -194,10 +195,10 @@ export function AssignWorkForm({
           <div className="grid gap-3 sm:grid-cols-[1fr_2fr]">
             <div>
               <label className="label" htmlFor="aw-search">Search</label>
-              <input id="aw-search" className="input" value={q} onChange={(e) => setQ(e.target.value)} placeholder={kind === "lesson" ? "e.g. B1, climate, food" : "e.g. education, bar chart, hometown"} />
+              <input id="aw-search" className="input" value={q} onChange={(e) => setQ(e.target.value)} placeholder={kind === "course" ? "e.g. B1, unit 3, review" : kind === "lesson" ? "e.g. B1, climate, food" : "e.g. education, bar chart, hometown"} />
             </div>
             <div>
-              <label className="label" htmlFor="aw-item">{kind === "lesson" ? "Lesson" : kind === "writing" ? "Question" : "Speaking set"} ({list.length})</label>
+              <label className="label" htmlFor="aw-item">{kind === "course" ? "Unit" : kind === "lesson" ? "Lesson" : kind === "writing" ? "Question" : "Speaking set"} ({list.length})</label>
               <select id="aw-item" className="input" name="item" required value={picked} onChange={(e) => setPicked(e.target.value)}>
                 <option value="" disabled>Choose…</option>
                 {groups.map((g) => (
@@ -216,7 +217,7 @@ export function AssignWorkForm({
               <input id="aw-due" className="input" name="due_at" type="datetime-local" value={due} onChange={(e) => setDue(e.target.value)} />
               <DueQuick set={setDue} />
             </div>
-            {kind === "lesson" ? (
+            {kind === "lesson" || kind === "course" ? (
               <div>
                 <label className="label" htmlFor="aw-max">Marked out of</label>
                 <input id="aw-max" className="input" name="max_score" type="number" min={1} max={100} defaultValue={10} />

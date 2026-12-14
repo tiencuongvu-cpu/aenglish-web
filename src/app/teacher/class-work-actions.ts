@@ -15,6 +15,8 @@ import { setTitle } from "@/lib/speaking";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { canManage, classRole } from "@/lib/class-access";
 import { getPrompt } from "@/lib/writing";
+import { coursePost } from "@/lib/course/online";
+import { findLessonPost } from "@/lib/course/lesson-source";
 
 type Supa = Awaited<ReturnType<typeof createClient>>;
 
@@ -47,6 +49,10 @@ async function checkItem(kind: string, item: string) {
     const post = (await publishedPosts()).find((p) => p.slug === item && p.kind === "news");
     return post ? { title: `Lesson: ${post.title}`, skill: "reading", max: 10 } : null;
   }
+  if (kind === "course") {
+    const post = coursePost(item);
+    return post ? { title: `Core English ${post.title}`, skill: "reading", max: 10 } : null;
+  }
   await loadCustomIelts();
   if (kind === "writing") {
     const p = getPrompt(item);
@@ -65,10 +71,12 @@ export async function assignWork(classId: string, _prev: unknown, formData: Form
   const cls = await myClass(ctx.supabase, classId);
   if (!cls) return { error: "This is not one of your classes." };
   if (str(formData, "mode") === "own") return setOwnTask(ctx, classId, formData);
-  const [kind, ...rest] = str(formData, "item").split(":");
+  const [picked, ...rest] = str(formData, "item").split(":");
   const item = rest.join(":");
-  const info = await checkItem(kind, item);
+  const info = await checkItem(picked, item);
   if (!info) return { error: "Please choose a lesson or question from the list." };
+  // A Core English unit is a lesson task: same marking and automatic hand-in (ielts_item = "course-b1-03").
+  const kind = picked === "course" ? "lesson" : picked;
   const due = str(formData, "due_at");
   const dueIso = due ? new Date(`${due}:00+07:00`).toISOString() : null;
   const max = kind === "lesson" ? Math.min(100, Math.max(1, Number(str(formData, "max_score")) || 10)) : 9;
@@ -137,7 +145,7 @@ export async function aiTaskNote(classId: string, picked: string, due: string): 
   const item = rest.join(":");
   const info = await checkItem(kind, item);
   if (!info) return { error: "Choose a lesson or question first." };
-  const t = await describeTask({ title: info.title, skill: info.skill, ielts_kind: kind, ielts_item: item });
+  const t = await describeTask({ title: info.title, skill: info.skill, ielts_kind: kind === "course" ? "lesson" : kind, ielts_item: item });
   return draftTaskNote(t, { className: cls.name, classLevel: cls.level, due: due ? fmtDate(new Date(`${due}:00+07:00`).toISOString()) : null, teacher: ctx.name });
 }
 
@@ -187,7 +195,7 @@ export async function aiFeedback(submissionId: string, current: string): Promise
   if (a.ielts_kind === "lesson" && a.ielts_item) {
     const slug = a.ielts_item;
     const [post, lr, lw] = await Promise.all([
-      publishedPosts().then((ps) => ps.find((p) => p.slug === slug)),
+      findLessonPost(slug),
       ctx.supabase.from("lesson_results").select("parts").eq("student_id", s.student_id).eq("slug", slug).maybeSingle(),
       ctx.supabase.from("lesson_writings").select("part, body").eq("student_id", s.student_id).eq("slug", slug),
     ]);

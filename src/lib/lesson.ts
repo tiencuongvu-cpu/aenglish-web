@@ -12,6 +12,9 @@
  *                            [[answer|other answer]] accepts several answers
  *   | a | b | c |            table row (first row = headings), e.g. for IELTS Writing Task 1
  *   **bold** and *italic*    inside any text
+ *   @audio /path.mp3         an audio player (course units; the file is loaded only when played)
+ *   + Summary                a closed box that opens on a click; the lines below it are inside
+ *                            (course units: listening scripts and model answers)
  */
 
 export type VocabItem = { word: string; meaning: string; example: string };
@@ -28,7 +31,9 @@ export type Block =
   | { type: "vocab"; items: VocabItem[] }
   | { type: "quiz"; items: QuizItem[] }
   | { type: "gaps"; items: GapItem[] }
-  | { type: "table"; head: string[]; rows: string[][] };
+  | { type: "table"; head: string[]; rows: string[][] }
+  | { type: "audio"; src: string }
+  | { type: "details"; summary: string; lines: string[] };
 
 function parseGapLine(line: string): GapItem {
   const parts: GapPart[] = [];
@@ -76,6 +81,14 @@ export function parseLesson(body: string): Block[] {
       const text = first.slice(3).trim();
       blocks.push({ type: "h2", text, id: anchor(text) });
       if (lines.length > 1) blocks.push({ type: "p", text: lines.slice(1).join("\n") });
+      continue;
+    }
+    if (first.startsWith("@audio ") && lines.length === 1) {
+      blocks.push({ type: "audio", src: first.slice(7).trim() });
+      continue;
+    }
+    if (first.startsWith("+ ")) {
+      blocks.push({ type: "details", summary: first.slice(2).trim(), lines: lines.slice(1) });
       continue;
     }
     if (first.startsWith("? ")) {

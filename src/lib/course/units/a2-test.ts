@@ -1,0 +1,162 @@
+/** A2 End-of-level test: Units 1–12. Original material, written to the CEFR. */
+import type { CourseCheck } from "../types";
+
+export const A2_TEST: CourseCheck = {
+  level: "A2",
+  kind: "test",
+  code: "A2-T",
+  title: "End-of-level test",
+  covers: "Units 1–12",
+  intro:
+    "This test checks the language and skills from Units 1–12. It takes about 90 minutes: reading, language exercises, writing, and a short three-part speaking test with your teacher. The pass mark is 60%. The language exercises start easy and get harder.",
+
+  reading: {
+    title: "From the rice fields to the bakery",
+    paras: [
+      "Phương was born in 1995 in a small village near Thái Bình. Her parents were rice farmers, and life was quiet. \"I didn't have much money as a child,\" she says, \"but I had a lot of time to help my grandmother in the kitchen. She taught me how to make cakes.\"",
+      "In 2013, Phương moved to Hà Nội to study accounting. The city was noisier and more expensive than her village, and at first she felt lonely. One evening, while she was walking home from class, she saw a small bakery with a sign in the window: \"Weekend help wanted\". She went in and asked for the job.",
+      "Phương worked there every weekend for four years. She had to start at five in the morning, but she loved it. After she graduated, she worked in an office for two years, but she was bored. \"I wasn't interested in numbers,\" she laughs. \"I wanted to bake.\"",
+      "In 2021, she opened her own bakery, Bánh Nhà Quê. It is one of the most popular bakeries in her street, and it uses no plastic bags. Customers have to bring their own bags or buy a paper one.",
+      "Have her plans changed? \"Next year, I'm going to open a second shop,\" she says. \"If it goes well, I'll teach baking classes for children too.\"",
+    ],
+    tasks: [
+      {
+        kind: "choice",
+        title: "A. Read and choose",
+        instruction: "Choose the correct answer.",
+        items: [
+          { q: "Who taught Phương how to make cakes?", options: ["her mother", "her grandmother", "a baker in Hà Nội"], answer: 1 },
+          { q: "How did Phương feel when she first moved to Hà Nội?", options: ["lonely", "excited", "bored"], answer: 0 },
+          { q: "Why did Phương leave her office job?", options: ["The pay was too low.", "She moved back to her village.", "She wasn't interested in the work."], answer: 2 },
+        ],
+      },
+      {
+        kind: "tfng",
+        title: "B. True, False or Not Given?",
+        instruction:
+          "Write TRUE if the sentence agrees with the text, FALSE if it does not, or NOT GIVEN if the text does not say.",
+        items: [
+          { q: "Phương's parents grew rice.", answer: "TRUE" },
+          { q: "Phương found the job at the bakery on the internet.", answer: "FALSE" },
+          { q: "Bánh Nhà Quê sells cakes to hotels.", answer: "NOT GIVEN" },
+          { q: "Customers at Bánh Nhà Quê can buy a paper bag.", answer: "TRUE" },
+        ],
+      },
+      {
+        kind: "gaps",
+        title: "C. Complete the sentences",
+        instruction: "Write ONE or TWO WORDS from the text in each gap.",
+        items: [
+          "In 2013, Phương moved to Hà Nội to study [[accounting]].",
+          "At the first bakery, Phương had to start work at [[five]] in the morning.",
+          "Next year, Phương is going to open a [[second shop]].",
+        ],
+      },
+    ],
+  },
+
+  exercises: [
+    {
+      kind: "choice",
+      title: "Part 1. Vocabulary",
+      instruction: "Choose the correct answer.",
+      items: [
+        { q: "My brother always helps other people. He's very ___.", options: ["lazy", "kind", "rude"], answer: 1 },
+        { q: "My grandparents got ___ in 1970.", options: ["married", "born", "graduated"], answer: 0 },
+        { q: "I'd like a ___ of orange juice, please.", options: ["glass", "slice", "piece"], answer: 0 },
+        { q: "Life in the countryside is ___. There isn't much noise.", options: ["crowded", "peaceful", "polluted"], answer: 1 },
+        { q: "The train was very ___, so we had to stand all the way.", options: ["crowded", "delayed", "cancelled"], answer: 0 },
+        { q: "A ___ looks after people's teeth.", options: ["nurse", "vet", "dentist"], answer: 2 },
+        { q: "Please don't tell anyone your ___. Keep your account safe.", options: ["password", "screen", "charger"], answer: 0 },
+        { q: "We go swimming at the sports centre. It has a big ___.", options: ["court", "pool", "track"], answer: 1 },
+        { q: "Bears and deer live in the ___.", options: ["ocean", "forest", "sky"], answer: 1 },
+        { q: "I felt very ___ when I won the prize.", options: ["lonely", "bored", "proud"], answer: 2 },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Part 2. Grammar",
+      instruction: "Choose the correct answer.",
+      items: [
+        { q: "Hurry up! Everyone ___ for you.", options: ["waits", "is waiting", "wait"], answer: 1 },
+        { q: "I ___ my homework yesterday evening.", options: ["did", "have done", "do"], answer: 0 },
+        { q: "How ___ sugar do you put in your coffee?", options: ["many", "a lot", "much"], answer: 2 },
+        { q: "My village is ___ than Hà Nội.", options: ["smaller", "more small", "smallest"], answer: 0 },
+        { q: "I ___ TV when my friend called me, so I didn't hear the phone at first.", options: ["watched", "was watching", "am watching"], answer: 1 },
+        { q: "You ___ smoke in the hospital. It isn't allowed.", options: ["mustn't", "don't have to", "should"], answer: 0 },
+        { q: "Have you ___ eaten durian?", options: ["never", "yet", "ever"], answer: 2 },
+        { q: "\"I'm thirsty.\" \"Wait a minute. I ___ get you some water.\"", options: ["am going", "'ll", "am"], answer: 1 },
+        { q: "She is the ___ student in the class.", options: ["goodest", "better", "best"], answer: 2 },
+        { q: "If you ___ hard, you'll pass the exam.", options: ["will study", "study", "studied"], answer: 1 },
+      ],
+    },
+    {
+      kind: "gaps",
+      title: "Part 3. Verb forms",
+      instruction: "Complete the sentences with the correct form of the verb in brackets. Write one to four words in each gap.",
+      items: [
+        "My sister (live) [[lives]] in Đà Lạt. She's a teacher there.",
+        "Listen! Somebody (sing) [[is singing|'s singing]] in the next room.",
+        "We (go) [[went]] to Hạ Long Bay two years ago.",
+        "It (rain) [[was raining]] when we left the cinema, so we took a taxi.",
+        "I (never / try) [[have never tried|'ve never tried]] Indian food.",
+        "(you / ever / see) [[Have you ever seen]] a panda?",
+        "I (meet) [[am meeting|'m meeting|am going to meet|'m going to meet]] Tom at the café at four o'clock this afternoon. We booked a table yesterday.",
+        "If you (not / hurry) [[don't hurry|do not hurry]], you'll miss the bus.",
+        "If it's sunny on Sunday, we (have) [[will have|'ll have]] a picnic.",
+        "Where (you / be) [[were you]] born?",
+      ],
+    },
+    {
+      kind: "gaps",
+      title: "Part 4. Quantities, comparing, advice and verb patterns",
+      instruction: "Complete the sentences. Write one or two words in each gap. Use the word in brackets if there is one.",
+      items: [
+        "How [[many]] people came to your party?",
+        "Bikes are (cheap) [[cheaper]] than cars.",
+        "This is the [[most]] beautiful beach in Việt Nam.",
+        "In my country, children [[have|need]] to wear a uniform at school.",
+        "You look ill. You [[should|ought to|must]] see a doctor.",
+        "I can't reach the top shelf. I'm not tall [[enough]].",
+        "This coffee is [[too]] hot to drink. Wait a minute.",
+        "Please speak (quiet) [[quietly]]. The baby is sleeping.",
+        "I enjoy (read) [[reading]] in bed before I go to sleep.",
+        "We hope (visit) [[to visit]] you next summer.",
+        "The football match was very (excite) [[exciting]]. Our team won 3–2.",
+      ],
+    },
+    {
+      kind: "open",
+      title: "Part 5. Find and correct the mistake",
+      instruction: "Each sentence has one mistake. Write the correct sentence.",
+      items: [
+        { q: "I am agree with you.", answer: "I agree with you." },
+        { q: "When did you moved to Hà Nội?", answer: "When did you move to Hà Nội?" },
+        { q: "There are too much cars in the city centre.", answer: "There are too many cars in the city centre." },
+        { q: "She has gone to Japan last year.", answer: "She went to Japan last year." },
+        { q: "If you will come early, we can talk.", answer: "If you come early, we can talk." },
+        { q: "I was very boring at the party, so I went home early.", answer: "I was very bored at the party, so I went home early." },
+      ],
+    },
+  ],
+
+  speaking: [
+    "Part 1: Do you live in a house or a flat? Do you like it? Why?",
+    "Part 1: What do you usually do at the weekend?",
+    "Part 1: Have you ever tried a new sport or hobby? What was it?",
+    "Part 2: Describe a person you know well. Say who they are, what they look like, what they are like, and why you like them. Talk for one to two minutes.",
+    "Part 3: Is it better to live in a city or in the countryside? Why?",
+    "Part 3: What should young people do to stay healthy?",
+  ],
+
+  writing: {
+    prompt:
+      "You moved to a new town last month. Write an email to a friend. Describe the town, compare it with your old home, and tell your friend about your plans for next weekend.",
+    target: "70–90 words",
+    model:
+      "Hi Bình,\nHow are you? I moved to Vinh with my parents last month. It's smaller and quieter than Hà Nội, but the people are very friendly. There isn't much traffic, so I can cycle to school. The food here is great, too! I miss our football team, though.\nNext weekend, my cousins are visiting us. We're going to swim in the sea at Cửa Lò. If you have time in the summer, you should come and stay with us!\nBest wishes,\nAn",
+  },
+
+  vnTip:
+    "Khi làm bài True / False / Not Given: chọn FALSE khi bài đọc nói điều ngược lại; chọn NOT GIVEN khi bài đọc không nhắc đến. Đừng dùng hiểu biết của bản thân để đoán. Ở phần viết, hãy kiểm tra lại thì của động từ và -s ở cuối danh từ số nhiều trước khi nộp bài.",
+};

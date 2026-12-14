@@ -8,6 +8,7 @@ import { exercisesOf, pct, type PartResult } from "@/lib/progress/study";
 import { KEPT_SINCE, levelAnswers, partLabel, reviewLesson, WORK_TABS, type ReviewLine, type WorkTab } from "@/lib/progress/work";
 import { setTitle } from "@/lib/speaking";
 import { getPrompt } from "@/lib/writing";
+import { findLessonPost } from "@/lib/course/lesson-source";
 
 /**
  * Everything one student has done: lessons with their answers, writing in lessons, IELTS Writing
@@ -167,7 +168,7 @@ async function Lessons({ db, id, you, base, open }: { db: Db; id: string; you: b
   const rows = (data ?? []) as LessonRow[];
   if (!rows.length) return <Empty>{you ? <>No lessons yet. Open <Link href="/library" className="font-bold text-brand-600 underline">a lesson</Link> and check a quiz: your answers are kept here.</> : "No lesson exercises checked yet."}</Empty>;
   const openRow = open ? rows.find((r) => r.slug === open) : null;
-  const post = openRow ? (await publishedPosts()).find((p) => p.slug === openRow.slug) : null;
+  const post = openRow ? await findLessonPost(openRow.slug) : null;
   return (
     <section className="card">
       <h2 className="h2 text-2xl">Lessons</h2>

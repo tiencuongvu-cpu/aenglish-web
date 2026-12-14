@@ -1,0 +1,109 @@
+import Link from "next/link";
+import ConfirmButton from "@/components/ConfirmButton";
+import { requireRole } from "@/lib/auth";
+import { fmtDate } from "@/lib/format";
+import { schoolReport } from "@/lib/school-report";
+import { setTeacherStatus } from "../actions";
+import { setCanCreateClasses } from "../teacher-actions";
+
+export const metadata = { title: "Teachers" };
+
+const STATUS: Record<string, [string, string]> = {
+  active: ["Active", "bg-lime-100"],
+  pending: ["Waiting for approval", "bg-butter-100"],
+  rejected: ["Stopped", "bg-rose-100"],
+};
+
+/** The admin's teacher management: who teaches what, how much they set and mark, and what they may do. */
+export default async function TeachersPage() {
+  const { supabase, profile } = await requireRole("admin");
+  const { teachers } = await schoolReport(supabase);
+
+  return (
+    <>
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p className="eyebrow">Teachers</p>
+          <h1 className="h1 mt-2">Teachers</h1>
+          <p className="mt-2 max-w-2xl text-mute">Each teacher sees only the classes you give them. Give a class on the Classes page: as its main teacher, with full rights, or for marking only. New teachers sign up at /teach and wait here for your approval.</p>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <Link href="/admin/classes#new-class" className="btn">+ Open a class for a teacher</Link>
+          <Link href="/admin/report" className="btn-ghost">📋 Report on all classes</Link>
+        </div>
+      </div>
+
+      <div className="space-y-4">
+        {teachers.map((t) => {
+          const [label, bg] = STATUS[t.status] ?? [t.status, "bg-white"];
+          const me = t.id === profile.id;
+          return (
+            <section key={t.id} className="card space-y-3" data-teacher-row>
+              <div className="flex flex-wrap items-start justify-between gap-3">
+                <div className="min-w-0">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <h2 className="font-display text-xl font-bold">{t.name || "(no name)"}</h2>
+                    <span className={`badge ${bg}`}>{label}</span>
+                    {t.role === "admin" && <span className="badge bg-ink text-paper">Admin</span>}
+                    {t.isTest && <span className="badge bg-butter-100">Test</span>}
+                  </div>
+                  <p className="mt-1 text-sm text-mute">Joined {fmtDate(t.joined)}</p>
+                </div>
+                <Link href={`/admin/people/${t.id}`} className="btn-soft">Profile</Link>
+              </div>
+              <dl className="grid grid-cols-2 gap-2 text-sm sm:grid-cols-4">
+                {[
+                  ["Students", t.students],
+                  ["Tasks set (30 days)", t.tasks30],
+                  ["Marked (30 days)", t.marked30],
+                  ["Waiting for marking", t.toMark],
+                ].map(([k, v]) => (
+                  <div key={k as string} className="rounded-2xl bg-paper p-2.5">
+                    <dt className="text-xs font-bold text-mute">{k}</dt>
+                    <dd className={`font-bold ${k === "Waiting for marking" && Number(v) > 0 ? "text-rose-500" : ""}`}>{v}</dd>
+                  </div>
+                ))}
+              </dl>
+              <p className="text-sm">
+                <b>Main teacher of:</b>{" "}
+                {t.main.length ? t.main.map((c, i) => (<span key={c.id}>{i ? ", " : ""}<Link href={`/teacher/classes/${c.id}`} className="text-brand-700 underline">{c.name}</Link></span>)) : <span className="text-mute">no class yet</span>}
+                {t.co.length > 0 && (
+                  <>
+                    <br />
+                    <b>Also helps in:</b>{" "}
+                    {t.co.map((c, i) => (<span key={c.id}>{i ? ", " : ""}<Link href={`/teacher/classes/${c.id}`} className="text-brand-700 underline">{c.name}</Link> ({c.role === "marking" ? "marking only" : "full rights"})</span>))}
+                  </>
+                )}
+              </p>
+              {t.role === "teacher" && !me && (
+                <div className="flex flex-wrap items-center gap-2 border-t border-line pt-3">
+                  <form action={setCanCreateClasses.bind(null, t.id, !t.canCreate)}>
+                    <button className="btn-soft" data-can-create={t.canCreate ? "on" : "off"}>
+                      {t.canCreate ? "✓ May open own classes (switch off)" : "✗ Only classes you give (allow own classes)"}
+                    </button>
+                  </form>
+                  {t.status === "pending" && (
+                    <form action={setTeacherStatus.bind(null, t.id, "active")}>
+                      <button className="btn">Approve</button>
+                    </form>
+                  )}
+                  {t.status === "active" && (
+                    <form action={setTeacherStatus.bind(null, t.id, "rejected")}>
+                      <ConfirmButton className="btn-soft" message="Stop this teacher? They can't sign in to their classes until you allow them again. Their classes and students stay.">Stop access</ConfirmButton>
+                    </form>
+                  )}
+                  {t.status === "rejected" && (
+                    <form action={setTeacherStatus.bind(null, t.id, "active")}>
+                      <button className="btn-soft">Allow again</button>
+                    </form>
+                  )}
+                </div>
+              )}
+            </section>
+          );
+        })}
+        {!teachers.length && <p className="card text-center text-mute">No teachers yet.</p>}
+      </div>
+    </>
+  );
+}

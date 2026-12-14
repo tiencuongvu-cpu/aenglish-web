@@ -31,6 +31,7 @@ import {
   updateStudentName,
 } from "../../actions";
 import { loadCustomIelts } from "@/lib/ielts-custom";
+import { canManage, classRole, ROLE_LABEL } from "@/lib/class-access";
 
 type Student = { id: string; full_name: string; username: string | null };
 
@@ -48,6 +49,11 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
     loadCustomIelts(),
   ]);
   if (!cls) notFound();
+  // What this teacher may do here (the database enforces the same rules).
+  const [role, { data: staffRows }] = await Promise.all([classRole(supabase, id), supabase.rpc("class_staff", { cid: id })]);
+  if (!role) notFound();
+  const manage = canManage(role);
+  const staff = ((staffRows ?? []) as { teacher_id: string; full_name: string; role: "main" | "full" | "marking" }[]);
 
   const students = (members ?? [])
     .map((m) => m.profiles as unknown as Student | null)
@@ -140,6 +146,18 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               <span className={`badge text-white ${col.solid}`}>{cls.level}</span>
               <h1 className="h1 mt-2">{cls.name}</h1>
               {cls.description && <p className="mt-1 text-mute">{cls.description}</p>}
+              {staff.length > 0 && (
+                <p className="mt-1 text-sm text-mute" data-class-staff>
+                  Teachers: {staff.map((t, i) => (
+                    <span key={t.teacher_id}>{i ? " · " : ""}<b className="text-ink">{t.full_name || "Teacher"}</b> ({ROLE_LABEL[t.role].toLowerCase()})</span>
+                  ))}
+                </p>
+              )}
+              {role === "marking" && (
+                <p className="mt-2 rounded-2xl bg-butter-100 px-3 py-2 text-sm" data-marking-only>
+                  You can see this class, its students and their work, and mark and give feedback. Adding students, setting tasks and changing materials are done by the class&apos;s main teacher.
+                </p>
+              )}
               <Link href={`/teacher/classes/${id}/dashboard`} className="btn btn-accent mt-3">📊 Class dashboard</Link>
             </div>
             <div className="rounded-3xl border border-line bg-ink px-5 py-3 text-paper">
@@ -236,7 +254,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             })}
             {!tasks.length && <li className="text-mute">No tasks yet.</li>}
           </ul>
-          <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} draftOwn={aiOwnTask.bind(null, id)} options={workOptions} isAdmin={profile.role === "admin"} emailNote={emailNote} />
+          {manage && <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} draftOwn={aiOwnTask.bind(null, id)} options={workOptions} isAdmin={profile.role === "admin"} emailNote={emailNote} />}
         </section>
 
         {/* Students */}
@@ -264,9 +282,9 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                       </span>
                     </span>
                     <Link href={`/teacher/students/${s.id}`} className="btn-soft hidden sm:inline-flex">Progress &amp; notes</Link>
-                    <span className="btn-soft pointer-events-none group-open:bg-ink group-open:text-paper">Manage</span>
+                    {manage && <span className="btn-soft pointer-events-none group-open:bg-ink group-open:text-paper">Manage</span>}
                   </summary>
-                  <div className="mt-3 grid gap-3 rounded-2xl bg-paper p-4 sm:grid-cols-2">
+                  {manage && <div className="mt-3 grid gap-3 rounded-2xl bg-paper p-4 sm:grid-cols-2">
                     <form action={updateStudentName.bind(null, id, s.id)} className="space-y-1.5">
                       <label className="label" htmlFor={`name-${s.id}`}>Full name</label>
                       <div className="flex gap-2">
@@ -299,13 +317,13 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                         <ConfirmButton message="Delete this account and all its work? This cannot be undone.">Delete account</ConfirmButton>
                       </form>
                     </div>
-                  </div>
+                  </div>}
                 </details>
               </li>
             ))}
             {!students.length && <li className="py-3 text-mute">No students yet. Share the class code, or add students below.</li>}
           </ul>
-          <div className="rounded-3xl bg-paper p-5">
+          {manage && <><div className="rounded-3xl bg-paper p-5">
             <PickStudentsForm action={addExistingStudents.bind(null, id)} candidates={picker.list} more={picker.more} />
           </div>
           <div className="space-y-5 rounded-3xl border-2 border-dashed border-ink/40 p-5">
@@ -315,7 +333,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             </div>
             <AddStudentForm action={addStudent.bind(null, id)} />
             <ImportStudentsForm action={importStudents.bind(null, id)} />
-          </div>
+          </div></>}
         </section>
 
         {/* IELTS practice */}
@@ -388,14 +406,14 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                 <span className="min-w-0 flex-1 text-sm font-semibold">
                   {m.url ? <a href={m.url} target="_blank" rel="noreferrer" className="hover:text-brand-600">{m.title}</a> : m.title}
                 </span>
-                <form action={deleteMaterial.bind(null, id, m.id)}>
+                {manage && <form action={deleteMaterial.bind(null, id, m.id)}>
                   <ConfirmButton className="btn-soft" message="Delete this material?">Delete</ConfirmButton>
-                </form>
+                </form>}
               </li>
             ))}
             {!materials?.length && <li className="text-mute">No materials yet.</li>}
           </ul>
-          <div className="space-y-5 rounded-3xl bg-paper p-5">
+          {manage && <div className="space-y-5 rounded-3xl bg-paper p-5">
             <MaterialUpload classId={id} />
             <form action={addLinkMaterial.bind(null, id)} className="grid gap-3 sm:grid-cols-3 sm:items-end">
               <div>
@@ -408,15 +426,15 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               </div>
               <button className="btn-ghost">Add link</button>
             </form>
-          </div>
+          </div>}
         </section>
 
-        <section className="flex flex-wrap items-center justify-between gap-4 rounded-3xl border-2 border-rose-500/40 bg-rose-100/50 p-5">
+        {role === "owner" && <section className="flex flex-wrap items-center justify-between gap-4 rounded-3xl border-2 border-rose-500/40 bg-rose-100/50 p-5">
           <p className="text-sm"><span className="font-bold">Delete this class.</span> All its tasks and handed-in work are deleted too.</p>
           <form action={deleteClass.bind(null, id)}>
             <ConfirmButton message="Delete this class with all its tasks and handed-in work? This cannot be undone.">Delete class</ConfirmButton>
           </form>
-        </section>
+        </section>}
       </main>
     </>
   );

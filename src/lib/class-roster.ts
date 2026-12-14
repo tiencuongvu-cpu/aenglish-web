@@ -5,6 +5,7 @@
  * own client has shown that they manage this class (RLS hides other teachers' classes; the admin sees all).
  */
 import { createAdminClient, createClient } from "@/lib/supabase/server";
+import { canManage, classRole } from "@/lib/class-access";
 
 type Supa = Awaited<ReturnType<typeof createClient>>;
 
@@ -20,8 +21,7 @@ const maskEmail = (e: string) => {
 export const PICKER_LIMIT = 500;
 
 export async function studentCandidates(supabase: Supa, classId: string): Promise<{ list: StudentCandidate[]; more: boolean }> {
-  const { data: cls } = await supabase.from("classes").select("id").eq("id", classId).maybeSingle();
-  if (!cls) return { list: [], more: false };
+  if (!canManage(await classRole(supabase, classId))) return { list: [], more: false };
 
   const admin = createAdminClient();
   const [{ data: rows }, { data: inClass }] = await Promise.all([

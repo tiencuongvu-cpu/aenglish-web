@@ -181,7 +181,10 @@ export async function updateClass(classId: string, _prev: Result, formData: Form
     .update({ name, level: str(formData, "level") || "B1", description: str(formData, "description"), ...(teacher_id ? { teacher_id } : {}) })
     .eq("id", classId);
   if (error) return { error: error.message };
+  // The new main teacher no longer needs a co-teacher row on the same class.
+  if (teacher_id) await supabase.from("class_teachers").delete().eq("class_id", classId).eq("teacher_id", teacher_id);
   revalidatePath("/admin", "layout");
+  revalidatePath("/teacher", "layout");
   return { ok: "Saved." };
 }
 

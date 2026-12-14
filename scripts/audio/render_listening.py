@@ -11,7 +11,7 @@ CACHE = os.environ.get("KOKORO_CACHE", "/tmp/kokoro-cache")
 NARRATOR = {"voice": "bm_george", "accent": "UK"}
 # Each voice reads at its own pace; these bring every speaker to about 165-180 words a minute,
 # the pace of IELTS recordings (measured on Listening Test 1).
-SPEED = {"bm_george": 0.9, "bf_emma": 0.8, "am_michael": 0.9, "bm_fable": 0.78, "bf_isabella": 0.86, "am_puck": 0.8, "af_bella": 0.9}
+SPEED = {"bm_george": 0.9, "bf_emma": 0.8, "am_michael": 0.9, "bm_fable": 0.78, "bf_isabella": 0.86, "am_puck": 0.8, "af_bella": 0.9, "af_heart": 0.9}
 os.makedirs(CACHE, exist_ok=True)
 k = Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
 SR = 24000

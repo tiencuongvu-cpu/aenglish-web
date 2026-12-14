@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import TaskVisual from "@/components/writing/TaskVisual";
 import WritingDesk from "@/components/writing/WritingDesk";
+import { getMock, isMockId } from "@/lib/ielts-tests/mock";
 import { ClassTaskBanner, classTaskFor } from "@/components/ClassTask";
 import { BandPill, PlanView, PromptTags, SampleView, WritingShell } from "@/components/writing/parts";
 import { fmtDate } from "@/lib/format";
@@ -45,7 +46,7 @@ function Step({ n, title, lead, children, open = false, cta }: { n: number; titl
   );
 }
 
-export default async function WritingPromptPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ task?: string }> }) {
+export default async function WritingPromptPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ task?: string; mock?: string }> }) {
   const gate = await membersGate("Writing");
   if (gate) return gate;
   await loadCustomIelts();
@@ -58,7 +59,10 @@ export default async function WritingPromptPage({ params, searchParams }: { para
   const supabase = session.supabase;
   // Students waiting for approval see the bank like visitors.
   const user = isMember(session.profile) ? session.user : null;
-  const classTask = user ? await classTaskFor(supabase, (await searchParams).task, "writing", p.id) : null;
+  const sp = await searchParams;
+  const classTask = user ? await classTaskFor(supabase, sp.task, "writing", p.id) : null;
+  // In a full mock test the student sees the task only: no plan, no Band 9 answers, no past attempts.
+  const mock = isMockId(sp.mock) ? getMock(sp.mock) : undefined;
   const { data } = user
     ? await supabase.from("writing_attempts").select("id, overall, ta, cc, lr, gra, word_count, engine, created_at").eq("user_id", user.id).eq("prompt_id", p.id).order("created_at", { ascending: false })
     : { data: null };
@@ -70,11 +74,17 @@ export default async function WritingPromptPage({ params, searchParams }: { para
     <WritingShell>
       <main className="bg-paper-2/60">
         <div className="container-x py-8 sm:py-10">
+          {mock ? (
+            <nav className="mb-4 text-sm font-semibold text-mute" aria-label="Breadcrumb">
+              <Link href={`/tests/mock/${mock.id}`} className="hover:text-ink">← {mock.title}</Link> · Writing Task {p.task}
+            </nav>
+          ) : (
           <nav className="mb-4 text-sm font-semibold text-mute" aria-label="Breadcrumb">
             <Link href="/writing" className="hover:text-ink">IELTS Writing</Link> ›{" "}
             <Link href={`/writing?task=${p.task}`} className="hover:text-ink">Task {p.task}</Link> ›{" "}
             <Link href={`/writing?task=${p.task}&type=${p.type}`} className="hover:text-ink">{TYPE_LABEL[p.type]}</Link>
           </nav>
+          )}
 
           {draft && <DraftBanner id={p.id} published={draft.published} />}
           {/* The task, as in the exam */}
@@ -84,7 +94,7 @@ export default async function WritingPromptPage({ params, searchParams }: { para
                 <PromptTags p={p} />
                 <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight sm:text-4xl">{p.title}</h1>
               </div>
-              <Link href="/writing/guide" className="btn-soft">How it&apos;s marked</Link>
+              {!mock && <Link href="/writing/guide" className="btn-soft">How it&apos;s marked</Link>}
             </div>
             <div className="rounded-2xl border border-line bg-paper p-5">
               <p className="text-xs font-extrabold tracking-wide text-mute uppercase">Writing Task {p.task}</p>
@@ -104,6 +114,7 @@ export default async function WritingPromptPage({ params, searchParams }: { para
             )}
           </section>
 
+          {!mock && (<>
           {/* Type strategy */}
           <section className="mt-6 grid gap-4 rounded-3xl border border-line bg-white p-5 sm:p-6 md:grid-cols-[1fr_1.4fr]">
             <div>
@@ -136,21 +147,22 @@ export default async function WritingPromptPage({ params, searchParams }: { para
               </div>
             </Step>
           </div>
+          </>)}
 
           {/* Write */}
           <section className="mt-8" id="write">
             <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
               <div>
-                <p className="eyebrow">Step 3</p>
+                <p className="eyebrow">{mock ? `${mock.title} · ${p.task === 1 ? "20" : "40"} minutes` : "Step 3"}</p>
                 <h2 className="font-display text-3xl font-extrabold">Write your answer</h2>
               </div>
               <p className="text-sm text-mute">An AI examiner gives a band for each criterion, corrections and a Band 9 rewrite.</p>
             </div>
             {classTask && <ClassTaskBanner task={classTask} />}
-            <WritingDesk promptId={p.id} task={p.task} signedIn={!!user} assignmentId={classTask?.id ?? null} />
+            <WritingDesk promptId={p.id} task={p.task} signedIn={!!user} assignmentId={mock ? null : (classTask?.id ?? null)} mock={mock?.id} />
           </section>
 
-          {attempts.length > 0 && (
+          {!mock && attempts.length > 0 && (
             <section className="card mt-8">
               <h2 className="h2">Your attempts at this question</h2>
               <ul className="mt-3 divide-y divide-line">
@@ -170,10 +182,10 @@ export default async function WritingPromptPage({ params, searchParams }: { para
             </section>
           )}
 
-          <nav className="mt-8 flex flex-wrap justify-between gap-3">
+          {!mock && <nav className="mt-8 flex flex-wrap justify-between gap-3">
             {prev ? <Link href={`/writing/${prev.id}`} className="btn-ghost">← {prev.title}</Link> : <span />}
             {next && <Link href={`/writing/${next.id}`} className="btn-ghost">{next.title} →</Link>}
-          </nav>
+          </nav>}
         </div>
       </main>
     </WritingShell>

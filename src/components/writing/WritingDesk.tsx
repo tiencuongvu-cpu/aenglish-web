@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { saveMockPart } from "@/lib/ielts-tests/mock-store";
 
 const countWords = (s: string) => (s.match(/[A-Za-z0-9][A-Za-z0-9'’\-%.,]*/g) ?? []).length;
 
@@ -14,7 +15,7 @@ const STAGES = [
   "Writing your feedback and a Band 9 rewrite…",
 ];
 
-export default function WritingDesk({ promptId, task, signedIn, assignmentId = null }: { promptId: string; task: 1 | 2; signedIn: boolean; assignmentId?: string | null }) {
+export default function WritingDesk({ promptId, task, signedIn, assignmentId = null, mock }: { promptId: string; task: 1 | 2; signedIn: boolean; assignmentId?: string | null; mock?: string }) {
   const router = useRouter();
   const key = `aw-draft-${promptId}`;
   const min = task === 1 ? 150 : 250;
@@ -75,9 +76,14 @@ export default function WritingDesk({ promptId, task, signedIn, assignmentId = n
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ action: "mark", promptId, essay: text, minutes: startedAt ? Math.round(secs / 60) : null, assignmentId }),
       });
-      const data = (await res.json()) as { id?: string; error?: string };
+      const data = (await res.json()) as { id?: string; overall?: number | null; error?: string };
       if (!res.ok || !data.id) throw new Error(data.error ?? "Something went wrong. Please try again.");
       localStorage.removeItem(key);
+      if (mock && typeof data.overall === "number") {
+        saveMockPart(mock, task === 1 ? "writing1" : "writing2", { band: data.overall, href: `/writing/attempts/${data.id}`, at: new Date().toISOString(), detail: `${words} words` });
+        router.push(`/tests/mock/${mock}`);
+        return;
+      }
       router.push(`/writing/attempts/${data.id}`);
     } catch (e) {
       setError((e as Error).message);

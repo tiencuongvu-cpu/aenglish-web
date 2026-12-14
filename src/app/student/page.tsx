@@ -415,9 +415,10 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 <h2 className="h2 text-2xl">IELTS Reading &amp; Listening tests</h2>
                 <p className="text-sm text-ink-2">Full 40-question tests with real timing, natural UK and US voices, your band at once and every answer explained.</p>
               </div>
-              <div className="flex gap-2">
+              <div className="flex flex-wrap gap-2">
                 <Link href="/tests" className="btn btn-accent">Take a test</Link>
                 <Link href="/tests/progress" className="btn-ghost">My results</Link>
+                <Link href="/student/plan" className="btn-ghost">My study plan</Link>
               </div>
             </section>
 

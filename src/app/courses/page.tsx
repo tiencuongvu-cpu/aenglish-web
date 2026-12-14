@@ -24,7 +24,10 @@ export default async function CoursesPage() {
             <div className="card-pop bg-lime-100">
               <p className="font-display text-xl font-bold">Not sure which one?</p>
               <p className="mt-1 text-sm text-ink-2">Take our free level check and get a suggestion straight away.</p>
-              <Link href="/level-test" className="btn mt-4">Check my level</Link>
+              <div className="mt-4 flex flex-wrap gap-2">
+                <Link href="/level-test" className="btn">Check my level</Link>
+                <Link href="/trial" className="btn-ghost">Book a free trial</Link>
+              </div>
             </div>
           </div>
           <nav className="container-x flex flex-wrap gap-2 pb-8" aria-label="Levels">
@@ -70,7 +73,10 @@ export default async function CoursesPage() {
                         ))}
                       </ul>
                       <p className="mt-5 text-sm"><span className="font-bold">Exam focus:</span> {l.exams}</p>
-                      <Link href="/join" className="btn mt-6">Join a {l.code} class</Link>
+                      <div className="mt-6 flex flex-wrap gap-2">
+                      <Link href="/join" className="btn">Join a {l.code} class</Link>
+                      <Link href={`/trial?level=${l.code}`} className="btn-ghost">Free trial</Link>
+                    </div>
                     </div>
                   </div>
                 </div>

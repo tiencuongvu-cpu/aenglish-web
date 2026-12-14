@@ -1,0 +1,110 @@
+import { notFound } from "next/navigation";
+import { monthFacts, monthName, vnMonth, type MonthFacts } from "@/lib/parent-report";
+import { createAdminClient } from "@/lib/supabase/server";
+import { firstName } from "@/lib/format";
+
+/**
+ * A student's progress for their parents, opened from the private link a teacher made (migration 013).
+ * No sign-in: the long random token is the key. Read with the service role, only for that one student.
+ */
+export const dynamic = "force-dynamic";
+export const metadata = { title: "Progress report", robots: { index: false, follow: false } };
+
+function MonthCard({ f, highlight }: { f: MonthFacts; highlight?: boolean }) {
+  const t = f.tasks;
+  const rows: [string, string][] = [
+    ["Days studied", String(f.studyDays)],
+    ["Lessons practised", String(f.lessons)],
+    ["Class tasks handed in", t.set ? `${t.handedIn} (of ${t.set} set)` : String(t.handedIn)],
+    ["On time / late", `${t.onTime} / ${t.late}`],
+    ...(t.missing ? ([["Not handed in yet", String(t.missing)]] as [string, string][]) : []),
+    ...(t.avgPct != null ? ([["Average task mark", `${t.avgPct}%`]] as [string, string][]) : []),
+    ...(f.writing.n ? ([["IELTS Writing practice", `${f.writing.n} essays, average band ${f.writing.avg}`]] as [string, string][]) : []),
+    ...(f.speaking.n ? ([["IELTS Speaking practice", `${f.speaking.n} tries, average band ${f.speaking.avg}`]] as [string, string][]) : []),
+  ];
+  return (
+    <section className={`card ${highlight ? "card-pop" : ""}`}>
+      <h2 className="h2">{f.month}</h2>
+      <dl className="mt-3 divide-y divide-line">
+        {rows.map(([k, v]) => (
+          <div key={k} className="flex justify-between gap-4 py-2 text-sm">
+            <dt className="text-ink-2">{k}</dt>
+            <dd className="text-right font-bold">{v}</dd>
+          </div>
+        ))}
+      </dl>
+      {f.teacherNotes.length > 0 && (
+        <div className="mt-4">
+          <p className="text-sm font-bold">Notes from the teacher</p>
+          <ul className="mt-2 space-y-2">
+            {f.teacherNotes.map((n, i) => (
+              <li key={i} className="rounded-xl bg-paper-2 px-3 py-2 text-sm leading-6 whitespace-pre-wrap">{n}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </section>
+  );
+}
+
+export default async function ParentPage({ params }: { params: Promise<{ token: string }> }) {
+  const { token } = await params;
+  if (!/^[A-Za-z0-9_-]{24,64}$/.test(token)) notFound();
+  const db = createAdminClient();
+  const { data: link } = await db.from("parent_links").select("student_id").eq("token", token).maybeSingle();
+  if (!link) notFound();
+  const sid = (link as { student_id: string }).student_id;
+  const { data: st } = await db.from("profiles").select("full_name, role").eq("id", sid).maybeSingle();
+  if (!st || (st as { role: string }).role !== "student") notFound();
+  const name = String((st as { full_name: string }).full_name ?? "");
+  const [now, prev] = [vnMonth(0), vnMonth(-1)];
+  const [a, b, { data: letters }, { data: cls }] = await Promise.all([
+    monthFacts(sid, name, now),
+    monthFacts(sid, name, prev),
+    db.from("parent_reports").select("period, body, sent_at").eq("student_id", sid).order("period", { ascending: false }).limit(6),
+    db.from("class_members").select("classes(name, level)").eq("student_id", sid),
+  ]);
+  const letter = ((letters ?? []) as { period: string; body: string; sent_at: string | null }[]).find((l) => l.sent_at);
+  const classes = ((cls ?? []) as unknown as { classes: { name: string; level: string } | null }[]).map((c) => c.classes).filter(Boolean) as { name: string; level: string }[];
+  const strengths = a.strengths.length ? a.strengths : b.strengths;
+  const next = a.nextSteps.length ? a.nextSteps : b.nextSteps;
+
+  return (
+    <main className="paper-grid min-h-screen">
+      <div className="container-x max-w-3xl space-y-6 py-10 sm:py-14">
+        <header>
+          <p className="eyebrow">A* English · Progress report</p>
+          <h1 className="section-title mt-3">{name}</h1>
+          {classes.length > 0 && <p className="mt-2 text-ink-2">{classes.map((c) => `${c.name} (${c.level})`).join(" · ")}</p>}
+        </header>
+        <div className="grid gap-6 sm:grid-cols-2">
+          <MonthCard f={a} highlight />
+          <MonthCard f={b} />
+        </div>
+        {(strengths.length > 0 || next.length > 0) && (
+          <section className="card grid gap-6 sm:grid-cols-2">
+            {strengths.length > 0 && (
+              <div>
+                <h2 className="font-display text-lg font-bold">Doing well</h2>
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-6">{strengths.map((x) => <li key={x}>{x}</li>)}</ul>
+              </div>
+            )}
+            {next.length > 0 && (
+              <div>
+                <h2 className="font-display text-lg font-bold">Next steps</h2>
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-6">{next.map((x) => <li key={x}>{x}</li>)}</ul>
+              </div>
+            )}
+          </section>
+        )}
+        {letter && (
+          <section className="card">
+            <h2 className="h2">Teacher&apos;s letter for {monthName(letter.period)}</h2>
+            <p className="mt-3 text-sm leading-7 whitespace-pre-wrap">{letter.body}</p>
+          </section>
+        )}
+        <p className="text-xs text-mute">This page updates every time {firstName(name)} studies. It is private: please do not share the link. Questions? Reply to the teacher&apos;s email or message.</p>
+      </div>
+    </main>
+  );
+}

@@ -172,7 +172,29 @@ export function gradeExercise(ex: Exercise, answers: unknown): { score: number; 
   return { score, total };
 }
 
-export type PartResult = { s: number; b: number; t: number; n: number; at: string };
+/**
+ * One exercise's saved result in lesson_results.parts. s/b/t = last, best and total score, n = tries.
+ * a = the answers of the last try, ba = the answers of the best try (kept from 14 Dec 2026; older rows have neither).
+ * Quiz answers are option numbers (null = not answered), gap-fill answers are the typed words.
+ */
+export type SavedAnswer = number | string | null;
+export type PartResult = { s: number; b: number; t: number; n: number; at: string; a?: SavedAnswer[]; ba?: SavedAnswer[] };
+
+/** The answers to keep for one exercise: only numbers for a quiz, short strings for a gap fill. */
+export function cleanAnswers(ex: Exercise, answers: unknown[]): SavedAnswer[] {
+  return ex.kind === "quiz"
+    ? answers.map((a) => (typeof a === "number" && Number.isInteger(a) && a >= 0 && a < 20 ? a : null))
+    : answers.map((a) => (typeof a === "string" ? a.slice(0, 200) : ""));
+}
+
+/** The next saved result of an exercise after a new try (keeps the best try's answers). */
+export function nextPart(prev: PartResult | undefined, score: number, total: number, answers: SavedAnswer[], at: string): PartResult {
+  const best = score >= (prev?.b ?? 0);
+  const part: PartResult = { s: score, b: Math.max(score, prev?.b ?? 0), t: total, n: (prev?.n ?? 0) + 1, at, a: answers };
+  const ba = best ? answers : prev?.ba;
+  if (ba) part.ba = ba;
+  return part;
+}
 export type LessonResult = {
   slug: string;
   title: string;

@@ -1,5 +1,10 @@
 /** Academic IELTS Vocabulary for Writing & Speaking: the full plan of the book. */
 import type { BookOutline } from "../types";
+import { EXPLAINING } from "./ch09-explaining";
+import { POSITION } from "./ch08-position";
+import { PROCESSES_MAPS } from "./ch07-processes-maps";
+import { COMPARING } from "./ch06-comparing";
+import { DESCRIBING_CHANGE } from "./ch05-describing-change";
 import { PARAPHRASING } from "./ch04-paraphrasing";
 import { STYLE_PRECISION } from "./ch03-style-precision";
 import { WORD_KNOWLEDGE } from "./ch02-word-knowledge";
@@ -45,9 +50,9 @@ export const VOCABULARY: BookOutline = {
       title: "Vocabulary for Writing Task 1",
       blurb: "The language of trends, comparisons, proportions, processes and maps, from 100 Band 9 reports.",
       chapters: [
-        { no: 5, anchor: "ch-5", title: "Describing change", blurb: "Rises, falls, peaks and plateaus, with the right degree and speed.", units: [{ code: "V-15", title: "Verbs and nouns of change" }, { code: "V-16", title: "Degree and speed: sharp, steady, slight" }, { code: "V-17", title: "Peaks, plateaus, fluctuations and time phrases" }] },
-        { no: 6, anchor: "ch-6", title: "Comparing figures", blurb: "Comparisons, proportions and approximations that stay accurate.", units: [{ code: "V-18", title: "Comparison and contrast" }, { code: "V-19", title: "Proportions, fractions and percentages" }, { code: "V-20", title: "Approximation and ranking" }] },
-        { no: 7, anchor: "ch-7", title: "Processes and maps", blurb: "Sequence, location and development.", units: [{ code: "V-21", title: "Process verbs and sequencing" }, { code: "V-22", title: "Natural cycles and life cycles" }, { code: "V-23", title: "Location, direction and change on maps" }] },
+        { no: 5, anchor: "ch-5", title: "Describing change", blurb: "Rises, falls, peaks and plateaus, with the right degree and speed.", units: [{ code: "V-15", title: "Verbs and nouns of change" }, { code: "V-16", title: "Degree and speed: sharp, steady, slight" }, { code: "V-17", title: "Peaks, plateaus, fluctuations and time phrases" }], body: DESCRIBING_CHANGE },
+        { no: 6, anchor: "ch-6", title: "Comparing figures", blurb: "Comparisons, proportions and approximations that stay accurate.", units: [{ code: "V-18", title: "Comparison and contrast" }, { code: "V-19", title: "Proportions, fractions and percentages" }, { code: "V-20", title: "Approximation and ranking" }], body: COMPARING },
+        { no: 7, anchor: "ch-7", title: "Processes and maps", blurb: "Sequence, location and development.", units: [{ code: "V-21", title: "Process verbs and sequencing" }, { code: "V-22", title: "Natural cycles and life cycles" }, { code: "V-23", title: "Location, direction and change on maps" }], body: PROCESSES_MAPS },
       ],
     },
     {
@@ -56,8 +61,8 @@ export const VOCABULARY: BookOutline = {
       title: "Vocabulary for Writing Task 2",
       blurb: "The words that do the work of an argument: position, concession, cause, effect, problem, solution and evidence.",
       chapters: [
-        { no: 8, anchor: "ch-8", title: "Taking a position", blurb: "Stating, qualifying and defending a view.", units: [{ code: "V-24", title: "Giving and supporting an opinion" }, { code: "V-25", title: "Conceding and rebutting" }, { code: "V-26", title: "Evaluating: advantages, drawbacks and trade-offs" }] },
-        { no: 9, anchor: "ch-9", title: "Explaining and proposing", blurb: "Cause, effect, problem, solution and examples.", units: [{ code: "V-27", title: "Cause and effect" }, { code: "V-28", title: "Problems and solutions" }, { code: "V-29", title: "Examples, evidence and generalisation" }] },
+        { no: 8, anchor: "ch-8", title: "Taking a position", blurb: "Stating, qualifying and defending a view.", units: [{ code: "V-24", title: "Giving and supporting an opinion" }, { code: "V-25", title: "Conceding and rebutting" }, { code: "V-26", title: "Evaluating: advantages, drawbacks and trade-offs" }], body: POSITION },
+        { no: 9, anchor: "ch-9", title: "Explaining and proposing", blurb: "Cause, effect, problem, solution and examples.", units: [{ code: "V-27", title: "Cause and effect" }, { code: "V-28", title: "Problems and solutions" }, { code: "V-29", title: "Examples, evidence and generalisation" }], body: EXPLAINING },
       ],
     },
     {

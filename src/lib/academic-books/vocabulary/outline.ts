@@ -1,5 +1,9 @@
 /** Academic IELTS Vocabulary for Writing & Speaking: the full plan of the book. */
 import type { BookOutline } from "../types";
+import { CITIES } from "./ch21-cities";
+import { CULTURE } from "./ch20-culture";
+import { TRAVEL } from "./ch19-travel";
+import { MEDIA } from "./ch18-media";
 import { TECHNOLOGY } from "./ch17-technology";
 import { GOVERNMENT } from "./ch16-government";
 import { SOCIETY } from "./ch15-society";
@@ -87,10 +91,10 @@ export const VOCABULARY: BookOutline = {
         { no: 15, anchor: "ch-15", title: "Family and society", blurb: "Families, generations, communities and social change.", units: [{ code: "V-44", title: "Family, children and ageing" }, { code: "V-45", title: "Communities, equality and social change" }, { code: "V-46", title: "Speaking about people in your life" }], body: SOCIETY },
         { no: 16, anchor: "ch-16", title: "Government, law and crime", blurb: "Policy, public spending, crime and punishment.", units: [{ code: "V-47", title: "Government, policy and public spending" }, { code: "V-48", title: "Crime, punishment and the law" }], body: GOVERNMENT },
         { no: 17, anchor: "ch-17", title: "Technology and science", blurb: "Digital life, research and innovation.", units: [{ code: "V-49", title: "Technology, science and innovation" }, { code: "V-50", title: "Speaking about phones, apps and the internet" }], body: TECHNOLOGY },
-        { no: 18, anchor: "ch-18", title: "Media and advertising", blurb: "News, social media, advertising and consumers.", units: [{ code: "V-51", title: "News and social media" }, { code: "V-52", title: "Advertising and consumers" }] },
-        { no: 19, anchor: "ch-19", title: "Travel and globalisation", blurb: "Tourism, migration, languages and global culture.", units: [{ code: "V-53", title: "Tourism and its effects" }, { code: "V-54", title: "Globalisation, migration and language" }, { code: "V-55", title: "Speaking about trips and places" }] },
-        { no: 20, anchor: "ch-20", title: "Culture, arts and sport", blurb: "Heritage, the arts, leisure and sport.", units: [{ code: "V-56", title: "Culture, heritage and the arts" }, { code: "V-57", title: "Sport, leisure and free time" }] },
-        { no: 21, anchor: "ch-21", title: "Cities, housing and transport", blurb: "Urban life, housing, traffic and planning.", units: [{ code: "V-58", title: "Urban growth, housing and planning" }, { code: "V-59", title: "Transport and traffic" }, { code: "V-60", title: "Speaking about your hometown" }] },
+        { no: 18, anchor: "ch-18", title: "Media and advertising", blurb: "News, social media, advertising and consumers.", units: [{ code: "V-51", title: "News and social media" }, { code: "V-52", title: "Advertising and consumers" }], body: MEDIA },
+        { no: 19, anchor: "ch-19", title: "Travel and globalisation", blurb: "Tourism, migration, languages and global culture.", units: [{ code: "V-53", title: "Tourism and its effects" }, { code: "V-54", title: "Globalisation, migration and language" }, { code: "V-55", title: "Speaking about trips and places" }], body: TRAVEL },
+        { no: 20, anchor: "ch-20", title: "Culture, arts and sport", blurb: "Heritage, the arts, leisure and sport.", units: [{ code: "V-56", title: "Culture, heritage and the arts" }, { code: "V-57", title: "Sport, leisure and free time" }], body: CULTURE },
+        { no: 21, anchor: "ch-21", title: "Cities, housing and transport", blurb: "Urban life, housing, traffic and planning.", units: [{ code: "V-58", title: "Urban growth, housing and planning" }, { code: "V-59", title: "Transport and traffic" }, { code: "V-60", title: "Speaking about your hometown" }], body: CITIES },
       ],
     },
     {

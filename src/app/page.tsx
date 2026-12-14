@@ -11,13 +11,17 @@ import PigBoard from "@/components/pig/PigBoard";
 import { getSettings } from "@/lib/content/settings";
 import { levelColor } from "@/lib/format";
 import { parseLesson } from "@/lib/lesson";
-import { postDate, readingMinutes, type Post } from "@/lib/posts";
+import { HELLO_SLUG, postDate, readingMinutes, type Post } from "@/lib/posts";
 import { publishedPosts } from "@/lib/content/cache";
 
-async function loadPosts(): Promise<Post[]> {
+async function loadPosts(): Promise<{ posts: Post[]; helloHref: string }> {
   // up to 6 of each kind, so a long news archive never pushes tips or shout-outs off the page
   const all = await publishedPosts();
-  return (["news", "blog", "shoutout"] as const).flatMap((kind) => all.filter((p) => p.kind === kind).slice(0, 6));
+  return {
+    posts: (["news", "blog", "shoutout"] as const).flatMap((kind) => all.filter((p) => p.kind === kind).slice(0, 6)),
+    // An's hello letter is a blog post; until it is live, the link goes to An's note on the About page.
+    helloHref: all.some((p) => p.slug === HELLO_SLUG) ? `/library/${HELLO_SLUG}` : "/about#founder",
+  };
 }
 
 function Ticker({ items }: { items: string[] }) {
@@ -51,7 +55,7 @@ function Highlight({ text, word }: { text: string; word: string }) {
 }
 
 export default async function Home() {
-  const [posts, settings] = await Promise.all([loadPosts(), getSettings()]);
+  const [{ posts, helloHref }, settings] = await Promise.all([loadPosts(), getSettings()]);
   const { home, faq: FAQ, levels: LEVEL_INFO, loop: WEEKLY_LOOP, word: WORD_OF_THE_WEEK, game } = settings;
   const levelTestCount = settings.levelTest.length;
   const news = posts.filter((p) => p.kind === "news");
@@ -85,7 +89,7 @@ export default async function Home() {
           <div className="container-x relative grid items-center gap-14 py-14 lg:grid-cols-[1.1fr_1fr] lg:py-20">
             <div>
               <Link
-                href="/library/hello-from-an-vu"
+                href={helloHref}
                 className="group mb-5 inline-flex items-center gap-3 rounded-full border border-line bg-white py-1.5 pr-4 pl-1.5 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] transition hover:border-tang-400"
               >
                 <AnAvatar size={44} className="shrink-0 transition group-hover:rotate-[-6deg]" />

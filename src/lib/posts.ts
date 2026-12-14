@@ -13,6 +13,9 @@ export type Post = {
   created_at: string;
 };
 
+/** An's hello letter (a blog post written in the admin area), linked from the home and About pages. */
+export const HELLO_SLUG = "hello-from-an-vu";
+
 export const KIND_LABEL: Record<Post["kind"], string> = {
   news: "English from the News",
   blog: "Study Tips",

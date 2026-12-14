@@ -25,13 +25,14 @@ const avg = (xs: number[]) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.le
 const half = (x: number | null) => (x == null ? null : Math.round(x * 2) / 2);
 
 export async function loadClassBoard(supabase: Supa, classId: string): Promise<ClassBoard | null> {
-  const { data: cls } = await supabase.from("classes").select("id, name, level, description, teacher_id, profiles(full_name)").eq("id", classId).maybeSingle();
-  if (!cls) return null;
-  const [{ data: members }, { data: assignments }, { data: subs }] = await Promise.all([
+  // All at once; Row Level Security keeps another teacher's class (and its rows) out.
+  const [{ data: cls }, { data: members }, { data: assignments }, { data: subs }] = await Promise.all([
+    supabase.from("classes").select("id, name, level, description, teacher_id, profiles(full_name)").eq("id", classId).maybeSingle(),
     supabase.from("class_members").select("student_id, profiles(id, full_name, username)").eq("class_id", classId),
     supabase.from("assignments").select("id, title, skill, max_score, due_at, created_at, ielts_kind").eq("class_id", classId).order("created_at", { ascending: false }),
     supabase.from("submissions").select("id, student_id, assignment_id, score, graded_at, submitted_at, assignments!inner(class_id)").eq("assignments.class_id", classId),
   ]);
+  if (!cls) return null;
   const people = (members ?? [])
     .map((m) => m.profiles as unknown as { id: string; full_name: string; username: string | null } | null)
     .filter((p): p is { id: string; full_name: string; username: string | null } => !!p)

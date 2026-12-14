@@ -1,5 +1,9 @@
 /** Academic IELTS Grammar for Writing & Speaking: the full plan of the book. */
 import type { BookOutline } from "../types";
+import { NON_FINITE } from "./ch10-non-finite";
+import { PREP_PHRASES } from "./ch09-prep-phrases";
+import { VERB_ADJ_PHRASES } from "./ch08-verb-adj-phrases";
+import { NOUN_PHRASES } from "./ch07-noun-phrases";
 import { PREPOSITIONS } from "./ch06-prepositions";
 import { ADJECTIVES } from "./ch05-adjectives";
 import { VERBS } from "./ch04-verbs";
@@ -57,10 +61,10 @@ export const GRAMMAR: BookOutline = {
       title: "Phrases",
       blurb: "How words group into noun, verb, adjective, adverb and prepositional phrases, and the non-finite phrases that make writing dense and precise.",
       chapters: [
-        { no: 7, anchor: "ch-7", title: "Noun phrases", blurb: "The longest, most important phrases in academic English.", units: [{ code: "G-17", title: "Building noun phrases: pre- and post-modifiers" }, { code: "G-18", title: "Nominalisation: from verbs to nouns" }] },
-        { no: 8, anchor: "ch-8", title: "Verb, adjective and adverb phrases", blurb: "Phrases built around a verb, an adjective or an adverb.", units: [{ code: "G-19", title: "Verb phrases: auxiliaries, modals and phrasal verbs" }, { code: "G-20", title: "Adjective and adverb phrases: too, enough, so, such" }] },
-        { no: 9, anchor: "ch-9", title: "Prepositional phrases", blurb: "Adding time, place, cause and comparison in a few words.", units: [{ code: "G-21", title: "Prepositional phrases as modifiers and adverbials" }] },
-        { no: 10, anchor: "ch-10", title: "Non-finite phrases", blurb: "Phrases with no tense that add information without a new clause.", units: [{ code: "G-22", title: "Participle phrases: -ing and -ed" }, { code: "G-23", title: "Infinitive phrases: purpose, comment and result" }, { code: "G-24", title: "Appositive phrases" }, { code: "G-25", title: "Absolute phrases" }] },
+        { no: 7, anchor: "ch-7", title: "Noun phrases", blurb: "The longest, most important phrases in academic English.", units: [{ code: "G-17", title: "Building noun phrases: pre- and post-modifiers" }, { code: "G-18", title: "Nominalisation: from verbs to nouns" }], body: NOUN_PHRASES },
+        { no: 8, anchor: "ch-8", title: "Verb, adjective and adverb phrases", blurb: "Phrases built around a verb, an adjective or an adverb.", units: [{ code: "G-19", title: "Verb phrases: auxiliaries, modals and phrasal verbs" }, { code: "G-20", title: "Adjective and adverb phrases: too, enough, so, such" }], body: VERB_ADJ_PHRASES },
+        { no: 9, anchor: "ch-9", title: "Prepositional phrases", blurb: "Adding time, place, cause and comparison in a few words.", units: [{ code: "G-21", title: "Prepositional phrases as modifiers and adverbials" }], body: PREP_PHRASES },
+        { no: 10, anchor: "ch-10", title: "Non-finite phrases", blurb: "Phrases with no tense that add information without a new clause.", units: [{ code: "G-22", title: "Participle phrases: -ing and -ed" }, { code: "G-23", title: "Infinitive phrases: purpose, comment and result" }, { code: "G-24", title: "Appositive phrases" }, { code: "G-25", title: "Absolute phrases" }], body: NON_FINITE },
       ],
     },
     {

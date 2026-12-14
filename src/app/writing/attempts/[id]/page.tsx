@@ -1,6 +1,7 @@
 import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import PracticeTeacherFeedback from "@/components/PracticeTeacherFeedback";
+import InlineMarks, { type InlineMark } from "@/components/InlineMarks";
 import { notFound, redirect } from "next/navigation";
 import RemarkButton from "@/components/writing/RemarkButton";
 import { honourAttempt } from "@/app/teacher/ielts-actions";
@@ -110,6 +111,15 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
             mine={mine}
             teacher={!mine && (profile?.role === "teacher" || profile?.role === "admin")}
             owner={owner}
+          />
+
+          {/* Teacher's highlights and notes on the essay (Vu, 14 Dec 2026) */}
+          <InlineMarks
+            id={a.id}
+            essay={a.essay}
+            initial={((a as { teacher_marks?: InlineMark[] | null }).teacher_marks ?? []) as InlineMark[]}
+            at={(a as { teacher_marks_at?: string | null }).teacher_marks_at}
+            canEdit={!mine && (profile?.role === "teacher" || profile?.role === "admin")}
           />
 
           {/* Criteria */}

@@ -1,5 +1,11 @@
 /** Academic IELTS Grammar for Writing & Speaking: the full plan of the book. */
 import type { BookOutline } from "../types";
+import { PREPOSITIONS } from "./ch06-prepositions";
+import { ADJECTIVES } from "./ch05-adjectives";
+import { VERBS } from "./ch04-verbs";
+import { PRONOUNS } from "./ch03-pronouns";
+import { NOUNS } from "./ch02-nouns";
+import { MARKING } from "./ch01-marking";
 import { SENTENCE_TYPES } from "./ch11-sentence-types";
 
 export const GRAMMAR: BookOutline = {
@@ -29,7 +35,7 @@ export const GRAMMAR: BookOutline = {
       title: "Grammar and your score",
       blurb: "What examiners mean by range and accuracy, and how to find your own weak points.",
       chapters: [
-        { no: 1, anchor: "ch-1", title: "How Grammatical Range and Accuracy is marked", blurb: "The band descriptors in plain English, and the errors that matter most.", units: [{ code: "G-00", title: "Range and accuracy, from Band 5 to Band 9" }] },
+        { no: 1, anchor: "ch-1", title: "How Grammatical Range and Accuracy is marked", blurb: "The band descriptors in plain English, and the errors that matter most.", units: [{ code: "G-00", title: "Range and accuracy, from Band 5 to Band 9" }], body: MARKING },
       ],
     },
     {
@@ -38,11 +44,11 @@ export const GRAMMAR: BookOutline = {
       title: "Parts of speech",
       blurb: "The eight word classes and the grammar each one carries: the building blocks of every phrase and sentence.",
       chapters: [
-        { no: 2, anchor: "ch-2", title: "Nouns and determiners", blurb: "Countable and uncountable nouns, articles and quantifiers.", units: [{ code: "G-01", title: "Countable and uncountable nouns" }, { code: "G-02", title: "Articles: a, an, the and no article" }, { code: "G-03", title: "Determiners and quantifiers: much, many, a number of, the majority of" }] },
-        { no: 3, anchor: "ch-3", title: "Pronouns and reference", blurb: "Pointing back clearly with it, this, they, which and one.", units: [{ code: "G-04", title: "Personal, possessive and reflexive pronouns" }, { code: "G-05", title: "Reference words: this, these, such, the former, the latter" }] },
-        { no: 4, anchor: "ch-4", title: "Verbs", blurb: "Tense, aspect, modality, voice and the patterns verbs take.", units: [{ code: "G-06", title: "Tense and aspect: the twelve forms and the six you really need" }, { code: "G-07", title: "Tenses for Task 1 data, past events and future predictions" }, { code: "G-08", title: "Modal verbs: certainty, obligation and advice" }, { code: "G-09", title: "The passive: when and why to use it" }, { code: "G-10", title: "Verb patterns: -ing, to + verb, that-clauses" }, { code: "G-11", title: "Subject–verb agreement" }] },
-        { no: 5, anchor: "ch-5", title: "Adjectives and adverbs", blurb: "Describing, grading and adding precision.", units: [{ code: "G-12", title: "Adjectives: position, order and -ed/-ing forms" }, { code: "G-13", title: "Adverbs: manner, degree and sentence adverbs" }] },
-        { no: 6, anchor: "ch-6", title: "Prepositions and conjunctions", blurb: "The small words that link ideas, and the grammar after each one.", units: [{ code: "G-14", title: "Prepositions of time, place, change and data" }, { code: "G-15", title: "Coordinating and subordinating conjunctions" }, { code: "G-16", title: "Although, however, despite: same meaning, different grammar" }] },
+        { no: 2, anchor: "ch-2", title: "Nouns and determiners", blurb: "Countable and uncountable nouns, articles and quantifiers.", units: [{ code: "G-01", title: "Countable and uncountable nouns" }, { code: "G-02", title: "Articles: a, an, the and no article" }, { code: "G-03", title: "Determiners and quantifiers: much, many, a number of, the majority of" }], body: NOUNS },
+        { no: 3, anchor: "ch-3", title: "Pronouns and reference", blurb: "Pointing back clearly with it, this, they, which and one.", units: [{ code: "G-04", title: "Personal, possessive and reflexive pronouns" }, { code: "G-05", title: "Reference words: this, these, such, the former, the latter" }], body: PRONOUNS },
+        { no: 4, anchor: "ch-4", title: "Verbs", blurb: "Tense, aspect, modality, voice and the patterns verbs take.", units: [{ code: "G-06", title: "Tense and aspect: the twelve forms and the six you really need" }, { code: "G-07", title: "Tenses for Task 1 data, past events and future predictions" }, { code: "G-08", title: "Modal verbs: certainty, obligation and advice" }, { code: "G-09", title: "The passive: when and why to use it" }, { code: "G-10", title: "Verb patterns: -ing, to + verb, that-clauses" }, { code: "G-11", title: "Subject–verb agreement" }], body: VERBS },
+        { no: 5, anchor: "ch-5", title: "Adjectives and adverbs", blurb: "Describing, grading and adding precision.", units: [{ code: "G-12", title: "Adjectives: position, order and -ed/-ing forms" }, { code: "G-13", title: "Adverbs: manner, degree and sentence adverbs" }], body: ADJECTIVES },
+        { no: 6, anchor: "ch-6", title: "Prepositions and conjunctions", blurb: "The small words that link ideas, and the grammar after each one.", units: [{ code: "G-14", title: "Prepositions of time, place, change and data" }, { code: "G-15", title: "Coordinating and subordinating conjunctions" }, { code: "G-16", title: "Although, however, despite: same meaning, different grammar" }], body: PREPOSITIONS },
       ],
     },
     {

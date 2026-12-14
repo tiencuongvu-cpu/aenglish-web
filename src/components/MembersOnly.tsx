@@ -7,6 +7,7 @@ const WHAT = {
   Writing: { eyebrow: "IELTS Writing", opens: "IELTS Writing opens", title: "Sign in to practise IELTS Writing" },
   Speaking: { eyebrow: "IELTS Speaking", opens: "IELTS Speaking opens", title: "Sign in to practise IELTS Speaking" },
   Downloads: { eyebrow: "Downloads", opens: "Downloads open", title: "Sign in to download the IELTS books" },
+  Books: { eyebrow: "IELTS books", opens: "The books open", title: "Sign in to read the IELTS books" },
 } as const;
 
 /**
@@ -31,7 +32,7 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
             <h1 className="h1 mt-3">Your account is waiting for approval</h1>
             <p className="mx-auto mt-3 max-w-lg text-ink-2">
               {profile?.status === "rejected"
-                ? `Your sign-up wasn't accepted, so ${skill === "Downloads" ? "downloads aren't" : "IELTS practice isn't"} open for this account. Please contact Aenglish if you think this is a mistake.`
+                ? `Your sign-up wasn't accepted, so ${skill === "Downloads" ? "downloads aren't" : skill === "Books" ? "the books aren't" : "IELTS practice isn't"} open for this account. Please contact Aenglish if you think this is a mistake.`
                 : `Your teacher will review your sign-up soon. ${w.opens} as soon as you're approved. Meanwhile, the free lessons are open to everyone.`}
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
@@ -56,7 +57,9 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
               ? "200 Task 1 and Task 2 questions with plans, two Band 9 answers each and strict examiner-style marking."
               : skill === "Speaking"
                 ? "Part 1, 2 and 3 questions with Band 9 answers to listen to, full mock tests and strict examiner-style marking."
-                : "Academic IELTS Writing & Speaking: a complete PDF book with every question, plan, Band 9 model and examiner's commentary from the practice bank."}{" "}
+                : skill === "Books"
+                  ? "Academic IELTS Vocabulary and Academic IELTS Grammar: two complete books for Writing and Speaking, with examples from our Band 9 models and practice with answers."
+                  : "Academic IELTS Writing & Speaking: a complete PDF book with every question, plan, Band 9 model and examiner's commentary from the practice bank."}{" "}
             It&apos;s free: create an account or sign in with the details from your teacher.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">

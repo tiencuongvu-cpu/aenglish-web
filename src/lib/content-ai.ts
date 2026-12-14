@@ -240,14 +240,20 @@ export function fallbackPost(r: WriteRequest): AiDraft {
       body: `Here is some great news from our classes: ${brief}.\n\nThis shows what steady practice can do. Every lesson, every new word and every speaking answer adds up.\n\nCongratulations, and keep going! Everyone at Aenglish is cheering for you.`,
       notes: [FALLBACK_NOTE, "Check the name and add one detail about how the student did it."],
     };
-  const topic = clip(brief, 70);
+  // "a study tip about phrasal verbs for B1 students" → "phrasal verbs"
+  const topic = clip(
+    brief
+      .replace(/^(please\s+)?(write|make|create)?\s*(me\s+)?(a|an|some)?\s*(short|long|quick)?\s*(study\s+)?(tip|tips|article|post|blog post)\s+(about|on)\s+/i, "")
+      .replace(/\s+for\s+(A1|A2|B1|B2|C1|C2)(\s+students|\s+learners)?$/i, "") || brief,
+    70,
+  );
   return {
     ai: false,
     title: `Study tip: ${cap(topic)}`,
-    excerpt: clip(`A short, practical tip for ${r.level || "B1"} learners: ${brief}.`, 160),
+    excerpt: clip(`A short, practical tip for ${r.level || "B1"} learners: ${topic}.`, 160),
     body: `## Why this matters
 
-Write one or two sentences about why this helps ${r.level || "B1"} learners: ${brief}.
+Write one or two sentences about why ${topic.toLowerCase()} helps ${r.level || "B1"} learners.
 
 ## How to practise
 

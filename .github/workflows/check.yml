@@ -1,0 +1,37 @@
+name: Check
+
+# Runs on every pull request and every push to main: types, lint, the content checks and a full build
+# (in demo mode, so no secrets are needed). A red check means: do not merge.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_PUBLIC_DEMO_MODE: "1"
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Types
+        run: npx tsc --noEmit
+      - name: Lint
+        run: npm run lint
+      - name: Writing bank
+        run: node --experimental-strip-types scripts/check-writing-bank.ts
+      - name: Speaking bank
+        run: node --experimental-strip-types scripts/check-speaking-bank.ts
+      - name: Build
+        run: npm run build

@@ -135,6 +135,9 @@ export default async function Home() {
                 <Link href="/join" className="btn btn-lg">Start learning free</Link>
                 <Link href="/level-test" className="btn-ghost btn-lg">Take the 3-minute level check</Link>
               </div>
+              <p className="mt-3 text-sm text-ink-2">
+                Want to meet the teacher first? <Link href="/trial" className="font-bold text-ink underline decoration-2 underline-offset-4 hover:text-brand-700">Book a free trial lesson</Link>
+              </p>
             </div>
 
             {/* A real lesson card, the way students see it */}
@@ -525,7 +528,10 @@ export default async function Home() {
                 <p className="font-display text-4xl font-bold">I want to learn</p>
                 <p className="mt-2 text-lg text-ink/80">Create your account, enter the class code from your teacher and start this week&apos;s story.</p>
               </div>
-              <Link href="/join" className="btn btn-white self-start">Join as a student</Link>
+              <div className="flex flex-wrap gap-3">
+                <Link href="/join" className="btn btn-white">Join as a student</Link>
+                <Link href="/trial" className="btn-ghost">Book a free trial</Link>
+              </div>
             </div>
             <div className="flex flex-col justify-between gap-8 rounded-3xl border border-line bg-lilac-300 p-8 sm:p-10">
               <div>

@@ -9,12 +9,14 @@ import { deleteMessage, setMessageHandled } from "../actions";
 
 export const metadata = { title: "Messages" };
 
-type Message = { id: string; name: string; email: string; topic: string; body: string; handled: boolean; created_at: string };
-const TOPIC_LABEL = Object.fromEntries(MESSAGE_TOPICS) as Record<string, string>;
+type Message = { id: string; name: string; email: string; topic: string; body: string; handled: boolean; created_at: string; phone?: string | null };
+const TOPIC_LABEL = { ...Object.fromEntries(MESSAGE_TOPICS), trial: "Free trial lesson" } as Record<string, string>;
 
 export default async function Messages() {
   const { supabase } = await requireRole("admin");
-  const { data } = await supabase.from("messages").select("id, name, email, topic, body, handled, created_at").order("created_at", { ascending: false }).limit(200);
+  // "phone" comes with migration 013; until it is run, read the messages without it.
+  const first = await supabase.from("messages").select("id, name, email, topic, body, handled, created_at, phone").order("created_at", { ascending: false }).limit(200);
+  const data: unknown = first.error ? (await supabase.from("messages").select("id, name, email, topic, body, handled, created_at").order("created_at", { ascending: false }).limit(200)).data : first.data;
   const messages = (data ?? []) as Message[];
   const unread = messages.filter((m) => !m.handled).length;
   const mail = DEMO || mailReady();
@@ -24,7 +26,7 @@ export default async function Messages() {
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="eyebrow">Messages</p>
-          <h1 className="h1 mt-2">From the Contact page</h1>
+          <h1 className="h1 mt-2">Contact and trial requests</h1>
         </div>
         <span className="badge bg-rose-100 text-ink">{unread} new</span>
       </div>
@@ -35,6 +37,7 @@ export default async function Messages() {
               <div className="min-w-0">
                 <p className="font-bold text-ink">{m.name}</p>
                 <a href={`mailto:${m.email}`} className="text-sm break-all text-brand-700 hover:underline">{m.email}</a>
+                {m.phone && <a href={`tel:${m.phone.replace(/[^\d+]/g, "")}`} className="block text-sm text-brand-700 hover:underline">{m.phone}</a>}
               </div>
               <div className="text-right text-xs">
                 <span className="badge bg-sky-100 text-ink">{TOPIC_LABEL[m.topic] ?? m.topic}</span>

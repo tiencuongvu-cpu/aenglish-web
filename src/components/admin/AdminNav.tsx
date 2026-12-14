@@ -18,6 +18,7 @@ const ITEMS: [string, string, string, keyof Badges | null][] = [
   ["/admin/game", "Pig Talk", "🐷", null],
   ["/admin/messages", "Messages", "✉️", "messages"],
   ["/admin/email", "Weekly email", "📬", null],
+  ["/admin/cleanup", "Clean up", "🧹", null],
 ];
 type Badges = { posts: number; messages: number; people: number };
 

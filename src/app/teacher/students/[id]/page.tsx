@@ -9,6 +9,7 @@ import { addStudentNote, deleteStudentNote, honourAttempt, refreshStudentSummary
 import { setStudentEmail } from "@/app/teacher/actions";
 import { setParentEmail } from "@/app/teacher/parent-report-actions";
 import ParentReportCard from "@/components/teacher/ParentReportCard";
+import ParentLinkCard from "@/components/teacher/ParentLinkCard";
 import { monthName, vnMonth } from "@/lib/parent-report";
 import { loadContactEmails } from "@/lib/contact-email";
 import { requireRole } from "@/lib/auth";
@@ -43,7 +44,11 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
   const stats = statsMap.get(id) ?? EMPTY_STATS;
   // Monthly report for parents: this month and the two before (Vietnam time).
   const reportMonths = [0, -1, -2].map((o) => vnMonth(o)).map((v) => ({ value: v, label: monthName(v) }));
-  const { data: reportRows } = await supabase.from("parent_reports").select("period, body, sent_at, sent_to").eq("student_id", id).in("period", reportMonths.map((m) => m.value));
+  const [{ data: reportRows }, { data: linkRow }] = await Promise.all([
+    supabase.from("parent_reports").select("period, body, sent_at, sent_to").eq("student_id", id).in("period", reportMonths.map((m) => m.value)),
+    supabase.from("parent_links").select("token").eq("student_id", id).maybeSingle(),
+  ]);
+  const site = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
   const lessons = (lessonRows ?? []) as LessonResult[];
   const levelChecks = (levelRows ?? []) as LevelCheck[];
   const cls = (classes ?? []).map((c) => c.classes as unknown as { id: string; name: string; level: string } | null).filter(Boolean) as { id: string; name: string; level: string }[];
@@ -146,6 +151,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
             saved={(reportRows ?? []) as { period: string; body: string; sent_at: string | null; sent_to: string | null }[]}
             parentEmail={(st as { parent_email?: string | null }).parent_email ?? null}
           />
+          <ParentLinkCard studentId={id} firstName={fname} initialToken={(linkRow as { token?: string } | null)?.token ?? null} site={site} />
         </section>
 
         <section className="grid gap-6 lg:grid-cols-2 [&>*]:min-w-0">

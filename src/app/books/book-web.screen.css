@@ -1,0 +1,34 @@
+/* Screen rules for the web pages of the Vocabulary and Grammar books (/books). Hand-written;
+   scripts/make-book-web-css.mjs appends this file to the generated book-web.css. */
+.bkw { background: var(--color-paper, #fbf8f1); }
+.bkw .bk {
+  max-width: 182mm;
+  margin: 0 auto;
+  font-family: var(--font-jakarta), "Plus Jakarta Sans", sans-serif;
+  zoom: 1.32;
+}
+.bkw .bk-sheet { background: #fff; border: 2px solid #121117; border-radius: 18px; box-shadow: 6px 6px 0 #121117; padding: 9mm 11mm 10mm; }
+.bkw .bk-sheet + .bk-sheet { margin-top: 7mm; }
+.bkw .bk-pageno, .bkw .lb-planned, .bkw .lb-planned-light { display: none; }
+.bkw .bk-unit, .bkw .bk-chapter { break-before: auto; }
+.bkw .bk-unit + .bk-unit { margin-top: 9mm; }
+.bkw .bk-unit-head { scroll-margin-top: 90px; }
+.bkw [id] { scroll-margin-top: 90px; }
+.bkw a.lb-link { color: var(--brand); text-decoration: underline; text-underline-offset: 2px; }
+.bkw .lb-web-nav { display: flex; flex-wrap: wrap; gap: 3mm; justify-content: space-between; align-items: center; margin: 6mm 0; font-weight: 800; }
+.bkw .lb-web-nav a { display: inline-flex; align-items: center; gap: 2mm; border: 2px solid #121117; border-radius: 999px; padding: 2mm 4mm; background: #fff; box-shadow: 2px 2px 0 #121117; color: #121117; font-size: 9pt; }
+.bkw .lb-web-nav a:hover { background: var(--brand-50); }
+.bkw .lb-web-crumbs { font-size: 8pt; font-weight: 700; color: var(--mute); margin-bottom: 4mm; }
+.bkw .lb-web-crumbs a { color: var(--brand); }
+.bkw .lb-web-toc a { display: flex; gap: 3mm; padding: 1.6mm 0; border-bottom: 1px solid var(--line); }
+.bkw .lb-web-toc a:hover .bk-toc-label { color: var(--brand); text-decoration: underline; }
+
+/* Phones and small tablets: no zoom, single columns. */
+@media (max-width: 860px) {
+  .bkw .bk { zoom: 1.18; max-width: none; }
+  .bkw .bk-sheet { padding: 5mm 4mm 6mm; border-radius: 14px; box-shadow: 4px 4px 0 #121117; }
+  .bkw .lb-forks, .bkw .lb-key-cols, .bkw .bk-finder-cols, .bkw .bk-crit-grid, .bkw .bk-study-cols { grid-template-columns: 1fr !important; columns: 1 !important; }
+  .bkw .lb-fork { grid-template-columns: 1fr; text-align: center; }
+  .bkw .bk-ch-no { width: 14mm; height: 14mm; font-size: 17pt; }
+  .bkw table { display: block; overflow-x: auto; }
+}

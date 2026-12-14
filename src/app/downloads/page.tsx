@@ -40,7 +40,7 @@ export default async function DownloadsPage() {
       <main>
         <section className="border-b border-line bg-brand-600 text-white">
           <div className="container-x py-10 sm:py-14">
-            <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Members · Downloads</p>
+            <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase"><Link href="/books" className="hover:underline">Books</Link> · Academic IELTS Writing &amp; Speaking</p>
             <h1 className="mt-3 max-w-3xl font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">Your IELTS book, free to keep.</h1>
             <p className="mt-4 max-w-2xl text-lg text-white/85">
               Everything in our Writing and Speaking practice bank, edited into one professional PDF book: {n.task1 + n.task2} Writing questions, {n.part1 + n.part2} Speaking sets and {n.models.toLocaleString("en-GB")} Band 9 models, each with a plan, an examiner&apos;s commentary and the language worth learning.

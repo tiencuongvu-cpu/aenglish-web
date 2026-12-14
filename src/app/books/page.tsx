@@ -1,14 +1,100 @@
+import Image from "next/image";
 import Link from "next/link";
+import LevelChip from "@/components/LevelChip";
 import { membersGate } from "@/components/MembersOnly";
 import { WritingShell } from "@/components/writing/parts";
 import { CoverArt } from "@/components/academic-book/AcademicBook";
+import { BOOK_FILES, BOOK_INFO } from "@/lib/book/files";
+import { COURSE_FRAMEWORK } from "@/lib/course/framework";
 import { BOOK_ORDER, bookOf, bookStats } from "@/lib/academic-books/web";
+import type { LangBook } from "@/lib/academic-books/types";
 
 export const metadata = {
-  title: "IELTS books: the Academic IELTS series",
-  description: "The Aenglish Academic IELTS series: Listening, Reading, Vocabulary and Grammar books aimed at Band 9, the companions to Academic IELTS Writing & Speaking. For members.",
+  title: "Books: Academic IELTS series and Core English A1–C2",
+  description: "All Aenglish books in one place: the six-book Academic IELTS series (Writing, Speaking, Reading, Listening, Vocabulary, Grammar) and the Core English course books from A1 to C2. For members.",
   robots: { index: false },
 };
+
+/** The six Academic IELTS books, in the order learners meet them. */
+const IELTS_ORDER = ["writing", "speaking", "reading", "listening", "vocabulary", "grammar"] as const;
+type IeltsBook = (typeof IELTS_ORDER)[number];
+
+function Status({ written, total }: { written: number; total: number }) {
+  if (total > 0 && written >= total) return <span className="chip bg-lime-100">Complete</span>;
+  if (written === 0) return <span className="chip bg-butter-100">Coming soon</span>;
+  return (
+    <span className="chip bg-butter-100">
+      {written} of {total} chapters ready
+    </span>
+  );
+}
+
+function PdfBook({ vol }: { vol: "writing" | "speaking" }) {
+  const info = BOOK_INFO[vol];
+  const f = BOOK_FILES[vol];
+  return (
+    <article className="card-pop flex flex-col overflow-hidden">
+      <div className="flex justify-center bg-paper-2 px-6 pt-6 pb-4">
+        <Image src={`/book/${vol}-cover.png`} alt={`Cover of ${info.title}`} width={595} height={842} className="w-36 rounded border border-line shadow-[5px_5px_0_var(--color-tang-500)]" />
+      </div>
+      <div className="flex flex-1 flex-col p-6">
+        <h3 className="font-display text-2xl leading-tight font-extrabold">{info.title}</h3>
+        <p className="mt-2 text-ink-2">{info.blurb}</p>
+        <ul className="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
+          {f ? <li className="chip bg-lime-100">Complete · {f.pages.toLocaleString("en-GB")} pages</li> : <li className="chip bg-butter-100">Coming soon</li>}
+          <li className="chip">PDF</li>
+        </ul>
+        {f && (
+          <div className="mt-auto flex flex-wrap gap-2 pt-6">
+            <a href={`/downloads/file/${vol}`} className="btn btn-accent" download>
+              Download PDF
+            </a>
+            <a href={`/downloads/file/${vol}?view=1`} className="btn-ghost" target="_blank" rel="noopener">
+              Read online
+            </a>
+          </div>
+        )}
+      </div>
+    </article>
+  );
+}
+
+function WebBook({ b }: { b: LangBook }) {
+  const o = bookOf(b);
+  if (!o) return null;
+  const s = bookStats(o);
+  return (
+    <article className="card-pop flex flex-col overflow-hidden">
+      <div className={`${b === "vocabulary" || b === "listening" ? "bg-brand-600" : "bg-ink"} px-6 pt-5 pb-2 text-white`}>
+        <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">{o.kicker}</p>
+        <div className="mx-auto mt-2 max-w-[15rem] opacity-95" aria-hidden="true">
+          <CoverArt book={b} />
+        </div>
+      </div>
+      <div className="flex flex-1 flex-col p-6">
+        <h3 className="font-display text-2xl leading-tight font-extrabold">{o.title}</h3>
+        <p className="mt-2 text-ink-2">{o.subtitle}</p>
+        <ul className="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
+          <li>
+            <Status written={s.written} total={s.chapters} />
+          </li>
+          <li className="chip">{s.units} units</li>
+          <li className="chip">Read online</li>
+        </ul>
+        <div className="mt-auto pt-6">
+          <Link href={`/books/${b}`} className={s.written > 0 ? "btn btn-accent" : "btn-ghost"}>
+            {s.written > 0 ? "Open the book" : "See the contents"}
+          </Link>
+        </div>
+      </div>
+    </article>
+  );
+}
+
+function IeltsCard({ b }: { b: IeltsBook }) {
+  if (b === "writing" || b === "speaking") return <PdfBook vol={b} />;
+  return (BOOK_ORDER as string[]).includes(b) ? <WebBook b={b as LangBook} /> : null;
+}
 
 export default async function BooksPage() {
   const gate = await membersGate("Books");
@@ -18,47 +104,81 @@ export default async function BooksPage() {
       <main>
         <section className="border-b border-line bg-brand-600 text-white">
           <div className="container-x py-10 sm:py-14">
-            <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Members · IELTS books</p>
-            <h1 className="mt-3 max-w-3xl font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">The Academic IELTS series, aimed at Band 9.</h1>
-            <p className="mt-4 max-w-2xl text-lg text-white/85">
-              Six books that work as one course: Listening, Reading, Vocabulary and Grammar here, and Writing &amp; Speaking on the{" "}
-              <Link href="/downloads" className="underline">
-                Downloads
-              </Link>{" "}
-              page. Every unit ends with practice and answers, and the books point to each other where they help.
-            </p>
+            <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Members · Books</p>
+            <h1 className="mt-3 max-w-3xl font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">All our books in one place.</h1>
+            <p className="mt-4 max-w-2xl text-lg text-white/85">The six-book Academic IELTS series aimed at Band 9, and the Core English course books from A1 to C2. Read online or download the PDFs.</p>
+            <nav className="mt-6 flex flex-wrap gap-2" aria-label="Book sections">
+              <a href="#ielts" className="btn btn-white">
+                Academic IELTS (6 books)
+              </a>
+              <a href="#core" className="btn btn-white">
+                Core English A1–C2
+              </a>
+            </nav>
           </div>
         </section>
-        <div className="container-x grid gap-6 py-10 sm:py-12 md:grid-cols-2">
-          {BOOK_ORDER.map((b) => {
-            const o = bookOf(b)!;
-            const s = bookStats(o);
-            return (
-              <article key={b} className="card-pop flex flex-col overflow-hidden">
-                <div className={`${b === "vocabulary" || b === "listening" ? "bg-brand-600" : "bg-ink"} px-6 pt-6 pb-2 text-white`}>
-                  <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">{o.kicker}</p>
-                  <h2 className="mt-2 font-display text-3xl leading-tight font-extrabold">{o.title}</h2>
-                  <div className="mx-auto mt-3 max-w-xs opacity-95" aria-hidden="true">
-                    <CoverArt book={b} />
-                  </div>
-                </div>
-                <div className="flex flex-1 flex-col p-6">
-                  <p className="text-ink-2">{o.subtitle}</p>
-                  <ul className="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
-                    <li className="chip">{s.chapters} chapters</li>
-                    <li className="chip">{s.units} units</li>
-                    <li className="chip">Answer keys</li>
-                  </ul>
-                  <div className="mt-auto pt-6">
-                    <Link href={`/books/${b}`} className="btn btn-accent">
-                      Open the book
-                    </Link>
-                  </div>
-                </div>
-              </article>
-            );
-          })}
-        </div>
+
+        <section id="ielts" className="container-x scroll-mt-24 py-10 sm:py-12">
+          <p className="eyebrow">Series 1</p>
+          <h2 className="h2 mt-1">Academic IELTS</h2>
+          <p className="mt-2 max-w-2xl text-ink-2">Six books that work as one course: one for each skill, plus Vocabulary and Grammar. The books point to each other where they help.</p>
+          <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {IELTS_ORDER.map((b) => (
+              <IeltsCard key={b} b={b} />
+            ))}
+          </div>
+          {BOOK_FILES.complete && (
+            <p className="mt-6 text-ink-2">
+              Want Writing and Speaking in one file?{" "}
+              <Link href="/downloads" className="font-semibold text-brand-600 underline">
+                Get the complete Writing &amp; Speaking book
+              </Link>
+              .
+            </p>
+          )}
+        </section>
+
+        <section id="core" className="scroll-mt-24 border-t border-line bg-white">
+          <div className="container-x py-10 sm:py-12">
+            <p className="eyebrow">Series 2</p>
+            <h2 className="h2 mt-1">Core English A1–C2</h2>
+            <p className="mt-2 max-w-2xl text-ink-2">
+              One book for each level of the{" "}
+              <Link href="/course" className="font-semibold text-brand-600 underline">
+                Core English course
+              </Link>
+              : 12 units, reviews and tests, with answers.
+            </p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {COURSE_FRAMEWORK.map((l) => {
+                const lv = l.code.toLowerCase();
+                return (
+                  <article key={l.code} className="card flex flex-col p-5">
+                    <div className="flex items-center gap-2">
+                      <LevelChip level={l.code} />
+                      <span className="text-sm font-semibold text-mute">IELTS {l.ielts}</span>
+                    </div>
+                    <h3 className="mt-3 font-display text-xl font-extrabold">
+                      {l.code} {l.name}
+                    </h3>
+                    <p className="mt-1 text-[15px] text-ink-2">{l.aim}</p>
+                    <div className="mt-auto flex flex-wrap gap-2 pt-4">
+                      <a href={`/course/${lv}/book`} className="btn btn-accent" download>
+                        Download PDF
+                      </a>
+                      <a href={`/course/${lv}/book?view=1`} className="btn-ghost" target="_blank" rel="noopener">
+                        Read online
+                      </a>
+                      <Link href={`/course/${lv}`} className="btn-soft">
+                        Units
+                      </Link>
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+        </section>
       </main>
     </WritingShell>
   );

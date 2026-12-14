@@ -23,7 +23,7 @@ export default async function BookContents({ params }: { params: Promise<{ book:
       <main className="bkw py-8 sm:py-10">
         <div className="bk px-3">
           <p className="lb-web-crumbs">
-            <Link href="/books">IELTS books</Link> › {o.title}
+            <Link href="/books">Books</Link> › {o.title}
           </p>
           <section className="bk-sheet">
             <p className="bk-eyebrow">{o.kicker}</p>

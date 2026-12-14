@@ -47,7 +47,7 @@ function waitFrom(res: Response, body: string) {
 }
 
 /** One JSON call to the first provider that is free. Short waits are taken here; long ones go back to the page. */
-async function callJson<T>(opts: { system: string; user: string; schema: ZodType<T>; maxTokens: number; temperature: number }): Promise<{ data: T; model: string } | { wait: number; error: string } | { error: string }> {
+export async function callJson<T>(opts: { system: string; user: string; schema: ZodType<T>; maxTokens: number; temperature: number }): Promise<{ data: T; model: string } | { wait: number; error: string } | { error: string }> {
   const providers: Provider[] = aiProviders({ gemini: Math.max(opts.maxTokens * 2, 8000), groq: opts.maxTokens });
   if (!providers.length) return { error: "No free AI key is set on the server (GROK or GEMINI_API_KEY)." };
   let wait = 0;

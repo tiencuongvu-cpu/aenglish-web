@@ -6,9 +6,11 @@ import ConfirmButton from "@/components/ConfirmButton";
 import MaterialUpload from "@/components/MaterialUpload";
 import { AddStudentForm, ImportStudentsForm } from "@/components/StudentForms";
 import { requireRole } from "@/lib/auth";
-import { getPrompt, TASK1, TASK2 } from "@/lib/writing";
-import { mockSet, PART1, PART2, setTitle } from "@/lib/speaking";
-import { createIeltsTask } from "../../ielts-actions";
+import { getPrompt } from "@/lib/writing";
+import { setTitle } from "@/lib/speaking";
+import { AssignWorkForm } from "@/components/ClassWork";
+import { libraryOptions } from "@/lib/class-work";
+import { aiTaskNote, assignWork } from "../../class-work-actions";
 import { PulseTable } from "@/components/progress/StudyCards";
 import { lastSeen as lastSeenText, loadPulse, quietFor } from "@/lib/progress/study";
 import { fmtDate, initials, levelColor, SKILL_COLOR, SKILL_LABEL, SKILLS } from "@/lib/format";
@@ -24,12 +26,14 @@ import {
   resetPassword,
   updateStudentName,
 } from "../../actions";
+import { loadCustomIelts } from "@/lib/ielts-custom";
 
 type Student = { id: string; full_name: string; username: string | null };
 
 export default async function ClassPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const { supabase, profile } = await requireRole("teacher");
+  await loadCustomIelts();
 
   const { data: cls } = await supabase.from("classes").select("*").eq("id", id).single();
   if (!cls) notFound();
@@ -68,7 +72,6 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const quietIds = new Set(pulse.filter((r) => quietFor(r)).map((r) => r.id));
   const pulseBy = new Map(pulse.map((r) => [r.id, r]));
   const nameOf = new Map(students.map((s) => [s.id, s.full_name]));
-  const todayMock = mockSet();
   const latestIelts = [
     ...writing.map((w) => ({ href: `/writing/attempts/${w.id}`, user_id: w.user_id, overall: w.overall, created_at: w.created_at, label: `Writing Task ${w.task} · ${getPrompt(w.prompt_id)?.title ?? w.prompt_id}` })),
     ...speaking.map((w) => ({ href: `/speaking/attempts/${w.id}`, user_id: w.user_id, overall: w.overall, created_at: w.created_at, label: `Speaking · ${setTitle(w.set_id)}` })),
@@ -129,6 +132,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               <span className={`badge text-white ${col.solid}`}>{cls.level}</span>
               <h1 className="h1 mt-2">{cls.name}</h1>
               {cls.description && <p className="mt-1 text-mute">{cls.description}</p>}
+              <Link href={`/teacher/classes/${id}/dashboard`} className="btn btn-accent mt-3">📊 Class dashboard</Link>
             </div>
             <div className="rounded-3xl border border-line bg-ink px-5 py-3 text-paper">
               <p className="text-xs font-bold text-paper/70">Class code</p>
@@ -224,8 +228,9 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             })}
             {!tasks.length && <li className="text-mute">No tasks yet.</li>}
           </ul>
+          <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} options={await libraryOptions(cls.level)} />
           <form action={createAssignment.bind(null, id)} className="grid gap-3 rounded-3xl border-2 border-dashed border-ink/40 p-5 sm:grid-cols-4">
-            <p className="font-display text-lg font-bold sm:col-span-4">Set a new task</p>
+            <p className="font-display text-lg font-bold sm:col-span-4">Or set your own task</p>
             <div className="sm:col-span-2">
               <label className="label">Title</label>
               <input className="input" name="title" required placeholder="e.g. Writing Task 2 – Online learning" />
@@ -317,30 +322,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               Everything your students did on the <Link href="/writing" className="font-semibold underline">IELTS Writing</Link> and <Link href="/speaking" className="font-semibold underline">IELTS Speaking</Link> pages, with estimated bands (average of the last 5). Open a student for their AI summary and to write notes.
             </p>
           </div>
-          <form action={createIeltsTask.bind(null, id)} className="grid gap-3 rounded-3xl border-2 border-dashed border-ink/40 p-5 sm:grid-cols-4">
-            <p className="font-display text-lg font-bold sm:col-span-4">Set an IELTS task</p>
-            <p className="-mt-2 text-sm text-mute sm:col-span-4">Students open it from their dashboard. Their marked answer is handed in automatically with the AI band (out of 9); you can add feedback and change the score on the task page.</p>
-            <div className="sm:col-span-2">
-              <label className="label" htmlFor="ielts-item">Question or speaking set</label>
-              <select className="input" id="ielts-item" name="item" required defaultValue="">
-                <option value="" disabled>Choose…</option>
-                <option value={`speaking:${todayMock.id}`}>Speaking: full mock test ({todayMock.p1.title} + {todayMock.p2.title})</option>
-                <optgroup label="Speaking Part 1">{PART1.map((x) => <option key={x.id} value={`speaking:${x.id}`}>{x.title}</option>)}</optgroup>
-                <optgroup label="Speaking Parts 2 & 3">{PART2.map((x) => <option key={x.id} value={`speaking:${x.id}`}>{x.title}</option>)}</optgroup>
-                <optgroup label="Writing Task 1">{TASK1.map((x) => <option key={x.id} value={`writing:${x.id}`}>{x.title}</option>)}</optgroup>
-                <optgroup label="Writing Task 2">{TASK2.map((x) => <option key={x.id} value={`writing:${x.id}`}>{x.title}</option>)}</optgroup>
-              </select>
-            </div>
-            <div>
-              <label className="label" htmlFor="ielts-due">Deadline (Vietnam time)</label>
-              <input className="input" id="ielts-due" name="due_at" type="datetime-local" />
-            </div>
-            <div className="flex items-end"><button className="btn w-full">Set IELTS task</button></div>
-            <div className="sm:col-span-4">
-              <label className="label" htmlFor="ielts-ins">Note for students (optional)</label>
-              <input className="input" id="ielts-ins" name="instructions" placeholder="e.g. Study the Band 9 answers first, then answer without looking." />
-            </div>
-          </form>
+          <p className="rounded-2xl bg-paper p-3 text-sm">To set an IELTS Writing question, a Speaking set or a mock test as homework, use <a href="#tasks" className="font-bold underline">Set work from the library</a> in Tasks.</p>
           {ieltsBy.length ? (
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm">

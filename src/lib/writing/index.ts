@@ -70,6 +70,23 @@ export const ALL_PROMPTS: WritingPrompt[] = [...TASK1, ...TASK2];
 const BY_ID = new Map(ALL_PROMPTS.map((p) => [p.id, p]));
 export const getPrompt = (id: string) => BY_ID.get(id) ?? null;
 
+const BASE_T1 = [...TASK1];
+const BASE_T2 = [...TASK2];
+/** Ids of questions the admin added (stored in the database, ielts_items). */
+export const isCustomItem = (id: string) => /^(t1|t2|p1|p2)-x-/.test(id);
+
+/**
+ * Add the admin's published questions (from the database) to the bank, after the built-in ones.
+ * Called by src/lib/ielts-custom.ts; every list and lookup above then includes them.
+ */
+export function registerCustomPrompts(list: WritingPrompt[]) {
+  TASK1.splice(0, TASK1.length, ...BASE_T1, ...(list.filter((p) => p.task === 1) as Task1Prompt[]));
+  TASK2.splice(0, TASK2.length, ...BASE_T2, ...(list.filter((p) => p.task === 2) as Task2Prompt[]));
+  ALL_PROMPTS.splice(0, ALL_PROMPTS.length, ...TASK1, ...TASK2);
+  BY_ID.clear();
+  for (const p of ALL_PROMPTS) BY_ID.set(p.id, p);
+}
+
 export function filterPrompts(f: { task?: 1 | 2 | null; type?: QType | null; topic?: WritingTopic | null; q?: string }) {
   const q = (f.q ?? "").trim().toLowerCase();
   return ALL_PROMPTS.filter(

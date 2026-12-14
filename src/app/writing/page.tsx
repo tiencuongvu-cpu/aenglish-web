@@ -4,6 +4,7 @@ import { BandPill, PromptTags, WritingShell, WritingTabs } from "@/components/wr
 import { getSessionProfile, isMember } from "@/lib/auth";
 import { ALL_PROMPTS, filterPrompts, TASK1, TASK2 } from "@/lib/writing";
 import { TASK1_TYPES, TASK2_TYPES, TYPE_LABEL, WRITING_TOPICS, type QType, type WritingTopic } from "@/lib/writing/types";
+import { loadCustomIelts } from "@/lib/ielts-custom";
 
 export const metadata = {
   title: "IELTS Academic Writing practice",
@@ -21,6 +22,7 @@ function href(sp: SP, patch: Partial<SP>) {
 export default async function WritingHub({ searchParams }: { searchParams: Promise<SP> }) {
   const gate = await membersGate("Writing");
   if (gate) return gate;
+  await loadCustomIelts();
   const sp = await searchParams;
   const task = sp.task === "1" ? 1 : sp.task === "2" ? 2 : null;
   const typeList: readonly QType[] = task === 1 ? TASK1_TYPES : task === 2 ? TASK2_TYPES : [...TASK1_TYPES, ...TASK2_TYPES];

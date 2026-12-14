@@ -4,6 +4,8 @@ const nextConfig: NextConfig = {
   // Always written into the browser code (empty on the live site), so the build can leave the
   // demo data out of the JavaScript that phones download.
   env: { NEXT_PUBLIC_DEMO_MODE: process.env.NEXT_PUBLIC_DEMO_MODE ?? "" },
+  // Admin "Add an IELTS question" sends up to 3 photos (shrunk in the browser) to a server action.
+  experimental: { serverActions: { bodySizeLimit: "6mb" } },
   // Plain /library (no filter or search) is served from the ready-made /lesson-index page.
   async rewrites() {
     const none = (key: string) => ({ type: "query" as const, key });

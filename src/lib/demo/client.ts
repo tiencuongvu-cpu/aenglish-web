@@ -73,6 +73,8 @@ function db(): Record<string, Row[]> {
     level_checks: demoLevelChecks(),
     study_log: demoStudyLog(),
     site_settings: [],
+    ielts_items: [],
+    class_emails: [],
     messages: [
       { id: "dm000000-0000-4000-8000-000000000001", name: "Hoàng Thị Lan", email: "lan.parent@example.com", topic: "course", body: "Hello, my son is in grade 8 and got 6/12 on your level check. Is there an A2 or B1 class at the weekend? Thank you.", handled: false, created_at: iso(-5) },
       { id: "dm000000-0000-4000-8000-000000000002", name: "Đỗ Minh Quân", email: "quan.do@example.com", topic: "level", body: "I scored 6.0 in IELTS last year and want 7.0 by summer. Which class should I join?", handled: false, created_at: iso(-30) },
@@ -172,6 +174,10 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
   switch (table) {
     case "messages":
       return false;
+    case "ielts_items":
+      return row.published === true;
+    case "class_emails":
+      return row.sender_id === uid;
     case "pig_pens":
       return row.student_id === uid;
     case "writing_attempts":

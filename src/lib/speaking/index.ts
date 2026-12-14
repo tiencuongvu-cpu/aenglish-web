@@ -36,6 +36,17 @@ export const PART2: Part2Card[] = [...PART2_A, ...PART2_B, ...PART2_C, ...PART2_
 export const ALL_SETS: SpeakSet[] = [...PART1, ...PART2];
 
 const BY_ID = new Map<string, SpeakSet>(ALL_SETS.map((s) => [s.id, s]));
+
+const BASE_P1 = [...PART1];
+const BASE_P2 = [...PART2];
+/** Add the admin's published Speaking sets (from the database) after the built-in ones. Called by src/lib/ielts-custom.ts. */
+export function registerCustomSets(list: SpeakSet[]) {
+  PART1.splice(0, PART1.length, ...BASE_P1, ...(list.filter((s) => s.part === 1) as Part1Topic[]));
+  PART2.splice(0, PART2.length, ...BASE_P2, ...(list.filter((s) => s.part === 2) as Part2Card[]));
+  ALL_SETS.splice(0, ALL_SETS.length, ...PART1, ...PART2);
+  BY_ID.clear();
+  for (const s of ALL_SETS) BY_ID.set(s.id, s);
+}
 export const getSet = (id: string) => BY_ID.get(id) ?? null;
 export const getPart1 = (id: string) => (BY_ID.get(id)?.part === 1 ? (BY_ID.get(id) as Part1Topic) : null);
 export const getPart2 = (id: string) => (BY_ID.get(id)?.part === 2 ? (BY_ID.get(id) as Part2Card) : null);
@@ -69,8 +80,8 @@ export function mockSet(id?: string | null) {
     if (p1 && p2) return { id: id!, p1, p2 };
   }
   const day = Math.floor((Date.now() + 7 * 3600_000) / 86_400_000);
-  const p1 = PART1[day % PART1.length];
-  const p2 = PART2[(day * 7) % PART2.length];
+  const p1 = BASE_P1[day % BASE_P1.length];
+  const p2 = BASE_P2[(day * 7) % BASE_P2.length];
   return { id: `mock-${p1.id}--${p2.id}`, p1, p2 };
 }
 

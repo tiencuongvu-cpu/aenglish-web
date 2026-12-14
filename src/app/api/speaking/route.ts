@@ -12,6 +12,7 @@ import { questionsFor } from "@/lib/speaking";
 import { markSpeaking, speakingAiEnabled } from "@/lib/speaking/marker";
 import { wordCount, type SpeakMode, type SpokenAnswer } from "@/lib/speaking/types";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
+import { loadCustomIelts } from "@/lib/ielts-custom";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 90;
@@ -36,6 +37,7 @@ const Body = z.object({
 });
 
 export async function POST(req: Request) {
+  await loadCustomIelts();
   let body: z.infer<typeof Body>;
   try {
     body = Body.parse(await req.json());

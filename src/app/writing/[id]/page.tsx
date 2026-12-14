@@ -8,14 +8,18 @@ import { ClassTaskBanner, classTaskFor } from "@/components/ClassTask";
 import { BandPill, PlanView, PromptTags, SampleView, WritingShell } from "@/components/writing/parts";
 import { fmtDate } from "@/lib/format";
 import { getSessionProfile, isMember } from "@/lib/auth";
-import { getPrompt, neighbours, TASK_RUBRIC } from "@/lib/writing";
+import { getPrompt, isCustomItem, neighbours, TASK_RUBRIC } from "@/lib/writing";
+import { draftItem } from "@/lib/ielts-custom";
+import DraftBanner from "@/components/admin/DraftBanner";
 import { TYPE_GUIDE } from "@/lib/writing/guide";
-import { TYPE_LABEL, type Attempt } from "@/lib/writing/types";
+import { TYPE_LABEL, type Attempt, type WritingPrompt } from "@/lib/writing/types";
+import { loadCustomIelts } from "@/lib/ielts-custom";
 
 // Rendered per request: the page shows the signed-in member's own attempts.
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
+  await loadCustomIelts();
   const p = getPrompt((await params).id);
   if (!p) return { title: "Question not found" };
   return {
@@ -44,9 +48,13 @@ function Step({ n, title, lead, children, open = false, cta }: { n: number; titl
 export default async function WritingPromptPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ task?: string }> }) {
   const gate = await membersGate("Writing");
   if (gate) return gate;
-  const p = getPrompt((await params).id);
-  if (!p) notFound();
+  await loadCustomIelts();
+  const id = (await params).id;
   const session = await getSessionProfile();
+  // The admin can open a draft question (not yet published) to check it.
+  const draft = !getPrompt(id) && isCustomItem(id) && session.profile?.role === "admin" ? await draftItem(session.supabase, id) : null;
+  const p = getPrompt(id) ?? ((draft?.data as WritingPrompt | undefined) ?? null);
+  if (!p) notFound();
   const supabase = session.supabase;
   // Students waiting for approval see the bank like visitors.
   const user = isMember(session.profile) ? session.user : null;
@@ -55,7 +63,7 @@ export default async function WritingPromptPage({ params, searchParams }: { para
     ? await supabase.from("writing_attempts").select("id, overall, ta, cc, lr, gra, word_count, engine, created_at").eq("user_id", user.id).eq("prompt_id", p.id).order("created_at", { ascending: false })
     : { data: null };
   const attempts = (data ?? []) as Pick<Attempt, "id" | "overall" | "ta" | "cc" | "lr" | "gra" | "word_count" | "engine" | "created_at">[];
-  const { prev, next } = neighbours(p);
+  const { prev, next } = draft ? { prev: null, next: null } : neighbours(p);
   const guide = TYPE_GUIDE[p.type];
 
   return (
@@ -68,6 +76,7 @@ export default async function WritingPromptPage({ params, searchParams }: { para
             <Link href={`/writing?task=${p.task}&type=${p.type}`} className="hover:text-ink">{TYPE_LABEL[p.type]}</Link>
           </nav>
 
+          {draft && <DraftBanner id={p.id} published={draft.published} />}
           {/* The task, as in the exam */}
           <section className="card-pop space-y-5 p-5 sm:p-8">
             <div className="flex flex-wrap items-start justify-between gap-3">

@@ -13,6 +13,7 @@ import { setTitle } from "@/lib/speaking";
 import ProgressSummaryCard from "@/components/ProgressSummaryCard";
 import type { ProgressSummary } from "@/lib/progress/summary";
 import { refreshMySummary } from "./summary-actions";
+import { loadCustomIelts } from "@/lib/ielts-custom";
 import LevelSync from "@/components/progress/LevelSync";
 import { LessonResultsList, StudyWeekCard, type LevelCheck } from "@/components/progress/StudyCards";
 import { loadStudyStats, EMPTY_STATS, type LessonResult } from "@/lib/progress/study";
@@ -37,6 +38,7 @@ function greeting() {
 
 export default async function StudentHome() {
   const { supabase, user, profile } = await requireRole("student");
+  await loadCustomIelts();
 
   // Everything that only needs the student's id starts at once, alongside the class list.
   const mine = Promise.all([

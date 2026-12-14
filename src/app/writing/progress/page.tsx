@@ -5,6 +5,7 @@ import { getSessionProfile, isMember } from "@/lib/auth";
 import { fmtDate } from "@/lib/format";
 import { getPrompt } from "@/lib/writing";
 import { CRITERIA, CRITERION_LABEL, TYPE_LABEL, type Attempt, type Criterion } from "@/lib/writing/types";
+import { loadCustomIelts } from "@/lib/ielts-custom";
 
 export const metadata = { title: "My IELTS Writing progress", robots: { index: false } };
 
@@ -37,6 +38,7 @@ const avg = (xs: number[]) => (xs.length ? Math.round((xs.reduce((a, b) => a + b
 export default async function WritingProgress() {
   const gate = await membersGate("Writing");
   if (gate) return gate;
+  await loadCustomIelts();
   const session = await getSessionProfile();
   const supabase = session.supabase;
   // Students waiting for approval see the bank like visitors.

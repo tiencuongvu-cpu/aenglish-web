@@ -14,6 +14,8 @@ import { exercisesOf } from "@/lib/progress/study";
 import { LessonProgressProvider, LessonScoreCard } from "@/components/progress/LessonProgress";
 import ShareLesson from "@/components/ShareLesson";
 import StoryPracticeLoader from "@/components/story-practice/StoryPracticeLoader";
+import ViewBeacon from "@/components/ViewBeacon";
+import { fmtVnShort, isLive, isScheduled } from "@/lib/schedule";
 
 async function getRelated(post: Post) {
   const list = (await publishedPosts()).filter((p) => p.id !== post.id).slice(0, 60);
@@ -35,8 +37,9 @@ export default async function LessonPage({ post }: { post: Post }) {
   const isNote = post.kind === "shoutout";
   const listenText = readingText(blocks);
   const exerciseCount = exercisesOf(blocks).length;
-  // Only published lessons save scores (drafts and previews are for the teacher).
-  const saves = post.published && !isNote && (exerciseCount > 0 || blocks.some((b) => b.type === "vocab"));
+  // Only live lessons save scores and count views (drafts, scheduled lessons and previews are for the teacher).
+  const live = isLive(post);
+  const saves = live && !isNote && (exerciseCount > 0 || blocks.some((b) => b.type === "vocab"));
 
   return (
     <>
@@ -65,6 +68,7 @@ export default async function LessonPage({ post }: { post: Post }) {
                   {post.level && <LevelChip level={post.level} />}
                   <span className="chip bg-paper-2">{readingMinutes(post.body)} min read</span>
                   {!post.published && <span className="chip bg-butter-300">Draft</span>}
+                  {isScheduled(post) && post.published_at && <span className="chip bg-sky-100">Scheduled · {fmtVnShort(post.published_at)}</span>}
                   {topicsOf(post).map((t) => (
                     <Link key={t} href={`/library?topic=${t}`} className="chip bg-paper-2 hover:bg-line" title="More lessons on this topic">
                       # {TOPIC_LABEL[t]}
@@ -130,6 +134,7 @@ export default async function LessonPage({ post }: { post: Post }) {
         )}
       </main>
       <SiteFooter />
+      {live && <ViewBeacon slug={post.slug} />}
     </>
   );
 }

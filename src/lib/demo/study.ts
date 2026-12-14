@@ -94,3 +94,22 @@ export function demoLevelChecks(): Row[] {
   if (waiting) out.push({ id: "dl000000-0000-4000-8000-000000000099", student_id: waiting.id, level: "B1", score: 10, total: 18, taken_at: at(0, 9) });
   return out;
 }
+
+/**
+ * Lesson views for the last 40 days (migration 010 post_views), so Admin > Lesson views has a chart.
+ * Newer lessons get more views; a few lessons are left with none on purpose.
+ */
+export function demoPostViews(): Row[] {
+  const out: Row[] = [];
+  const lessons = [...NEWS_2026].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 24);
+  lessons.forEach((l, i) => {
+    if (i % 7 === 5) return; // never opened
+    for (let d = 0; d < 40; d++) {
+      if (vnDay(-d) < l.date) continue;
+      const base = Math.max(0, 14 - i) + ((d * 7 + i * 3) % 6) - (d > 20 ? 4 : 0) + (new Date(Date.parse(vnDay(-d))).getUTCDay() === 1 ? 5 : 0);
+      if (base <= 0) continue;
+      out.push({ slug: l.slug, day: vnDay(-d), views: base, members: Math.floor(base * (0.25 + ((i + d) % 4) / 10)) });
+    }
+  });
+  return out;
+}

@@ -6,6 +6,8 @@ import { usePathname } from "next/navigation";
 const ITEMS: [string, string, string, keyof Badges | null][] = [
   ["/admin", "Overview", "🏠", null],
   ["/admin/posts", "Posts & lessons", "📰", "posts"],
+  ["/admin/calendar", "Calendar", "🗓️", null],
+  ["/admin/stats", "Lesson views", "📊", null],
   ["/admin/ielts", "IELTS questions", "🎓", null],
   ["/admin/site", "Site text", "✏️", null],
   ["/admin/people", "People", "👥", "people"],

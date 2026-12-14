@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import AdminPostEditor, { type EditablePost } from "@/components/admin/AdminPostEditor";
 import ConfirmButton from "@/components/ConfirmButton";
 import { requireRole } from "@/lib/auth";
+import { fmtVnShort, fromVn, isLive, isScheduled } from "@/lib/schedule";
 import { deletePostAndReturn } from "../../actions";
 
 export const metadata = { title: "Edit post" };
@@ -39,14 +40,15 @@ word :: meaning :: example sentence from the story
   shoutout: { title: "", level: null, excerpt: "", body: "Write a few warm sentences about what this student achieved and how they did it." },
 };
 
-export default async function EditPost({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ kind?: string; saved?: string; ai?: string }> }) {
+export default async function EditPost({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ kind?: string; saved?: string; ai?: string; date?: string }> }) {
   const { supabase } = await requireRole("admin");
   const { id } = await params;
-  const { kind = "news", saved, ai } = await searchParams;
+  const { kind = "news", saved, ai, date } = await searchParams;
   let post: EditablePost;
   if (id === "new") {
     const k = TEMPLATES[kind] ? kind : "news";
-    post = { id: "new", kind: k, slug: "", published: false, published_at: null, ...TEMPLATES[k] };
+    // From the content calendar: "+ add lesson" on a day opens a draft planned for that day (7:00).
+    post = { id: "new", kind: k, slug: "", published: false, published_at: date ? fromVn(date, "07:00") : null, ...TEMPLATES[k] };
   } else {
     const { data } = await supabase.from("posts").select("id, kind, title, slug, excerpt, body, level, published, published_at").eq("id", id).maybeSingle();
     if (!data) notFound();
@@ -60,15 +62,16 @@ export default async function EditPost({ params, searchParams }: { params: Promi
           <Link href="/admin/posts" className="text-sm font-bold text-mute hover:text-ink">← All posts</Link>
           <h1 className="h1 mt-2">{id === "new" ? "New post" : "Edit post"}</h1>
           {saved && <p className="mt-2 font-semibold text-lime-700">Saved.</p>}
+          {isScheduled(post) && post.published_at && <p className="mt-2"><span className="badge bg-sky-100">Scheduled · {fmtVnShort(post.published_at)}</span></p>}
           {ai && !post.published && (
             <p className="mt-3 max-w-2xl rounded-xl border-2 border-ink bg-butter-300 p-3 text-sm">
-              <strong>AI draft.</strong> Read it all before you publish: check the facts and names, the right answers (x), the gap-fill answers and the Task 1 table. Use Preview to see it as students will. Tick &quot;Show on the website&quot; and save when it is ready.
+              <strong>AI draft.</strong> Read it all before you publish: check the facts and names, the right answers (x), the gap-fill answers and the Task 1 table. Use Preview to see it as students will. When it is ready, choose Publish now or Schedule and save.
             </p>
           )}
         </div>
         {id !== "new" && (
           <div className="flex gap-2">
-            <Link href={post.published ? `/library/${post.slug}` : `/library/${post.slug}/preview`} target="_blank" className="btn-ghost">{post.published ? "View on website" : "Preview page"}</Link>
+            <Link href={isLive(post) ? `/library/${post.slug}` : `/library/${post.slug}/preview`} target="_blank" className="btn-ghost">{isLive(post) ? "View on website" : "Preview page"}</Link>
             <form action={deletePostAndReturn.bind(null, post.id)}>
               <ConfirmButton message="Delete this post for good?">Delete</ConfirmButton>
             </form>

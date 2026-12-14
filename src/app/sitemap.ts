@@ -3,7 +3,8 @@ import { publishedPosts } from "@/lib/content/cache";
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://aenglish.online";
 
-export const revalidate = 3600;
+// 10 minutes, so a scheduled lesson is listed soon after its time (publishedPosts() hides it before).
+export const revalidate = 600;
 
 /** Tells Google which public pages exist (served at /sitemap.xml). */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

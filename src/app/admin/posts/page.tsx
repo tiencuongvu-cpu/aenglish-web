@@ -4,7 +4,8 @@ import LevelChip from "@/components/LevelChip";
 import { requireRole } from "@/lib/auth";
 import { KIND_LABEL, postDate, type Post } from "@/lib/posts";
 import { createHash } from "node:crypto";
-import { publishedPosts } from "@/lib/content/cache";
+import { allPublishedPosts } from "@/lib/content/cache";
+import { fmtVnShort, isLive, isScheduled } from "@/lib/schedule";
 import { NEWS_2026 } from "@/lib/content/news-2026";
 import { PREVIOUS_VERSIONS } from "@/lib/content/news-2026-previous";
 import { deletePost, importNewsArchive, setPublished } from "../actions";
@@ -22,6 +23,7 @@ const KINDS: [string, string][] = [
 const STATUS: [string, string][] = [
   ["", "Everything"],
   ["live", "On the website"],
+  ["scheduled", "Scheduled"],
   ["draft", "Drafts"],
 ];
 
@@ -36,14 +38,17 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
     .order("created_at", { ascending: false })
     .limit(200);
   if (kind) query = query.eq("kind", kind);
-  if (status) query = query.eq("published", status === "live");
+  const nowIso = new Date().toISOString();
+  if (status === "live") query = query.eq("published", true).lte("published_at", nowIso);
+  if (status === "scheduled") query = query.eq("published", true).gt("published_at", nowIso);
+  if (status === "draft") query = query.eq("published", false);
   if (q.trim()) query = query.ilike("title", `%${q.trim().replace(/[%,()]/g, " ")}%`);
   // All at once, and without downloading every lesson's full text (about 700 KB) on each visit:
   // which archive lessons exist needs only their slugs; the texts of published ones are in the cache.
   const [{ data }, { data: archiveRows }, published] = await Promise.all([
     query,
     supabase.from("posts").select("slug").in("slug", NEWS_2026.map((l) => l.slug)),
-    publishedPosts(),
+    allPublishedPosts(),
   ]);
   const posts = (data ?? []) as unknown as Row[];
   const archiveSlugs = new Set(((archiveRows ?? []) as { slug: string }[]).map((r) => r.slug));
@@ -109,7 +114,11 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
             <li key={p.id} className="flex flex-wrap items-center justify-between gap-3 py-3">
               <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className={`badge ${p.published ? "bg-lime-300 text-ink" : "bg-butter-300 text-ink"}`}>{p.published ? "Live" : "Draft"}</span>
+                  {isScheduled(p) && p.published_at ? (
+                    <span className="badge border-2 border-sky-700 bg-sky-100 text-ink">Scheduled · {fmtVnShort(p.published_at)}</span>
+                  ) : (
+                    <span className={`badge ${p.published ? "bg-lime-300 text-ink" : "bg-butter-300 text-ink"}`}>{p.published ? "Live" : "Draft"}</span>
+                  )}
                   {p.level && <LevelChip level={p.level} />}
                   <Link href={`/admin/posts/${p.id}`} className="font-semibold hover:underline">{p.title}</Link>
                 </div>
@@ -119,7 +128,7 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
               </div>
               <div className="flex flex-wrap items-center gap-2">
                 <Link href={`/admin/posts/${p.id}`} className="btn-soft">Edit</Link>
-                <Link href={p.published ? `/library/${p.slug}` : `/library/${p.slug}/preview`} className="btn-soft" target="_blank" prefetch={false}>{p.published ? "View" : "Preview"}</Link>
+                <Link href={isLive(p) ? `/library/${p.slug}` : `/library/${p.slug}/preview`} className="btn-soft" target="_blank" prefetch={false}>{isLive(p) ? "View" : "Preview"}</Link>
                 {p.published ? (
                   <form action={setPublished.bind(null, p.id, false)}><button className="btn-soft">Unpublish</button></form>
                 ) : (

@@ -5,6 +5,9 @@ import { DEMO } from "@/lib/demo/mode";
 import { describeTask, draftFeedback, draftOwnTask, draftTaskNote, emailDailyLimit, feedbackEmail, sendClassEmail, taskEmail } from "@/lib/class-work";
 import { contactEmailFor, contactEmails, nameList } from "@/lib/contact-email";
 import { publishedPosts } from "@/lib/content/cache";
+import { parseLesson } from "@/lib/lesson";
+import { exercisesOf, type PartResult } from "@/lib/progress/study";
+import { lessonWorkText } from "@/lib/progress/work";
 import { fmtDate, SKILLS } from "@/lib/format";
 import { loadCustomIelts } from "@/lib/ielts-custom";
 import { mailReady } from "@/lib/mail";
@@ -177,9 +180,23 @@ export async function aiFeedback(submissionId: string, current: string): Promise
       examiner = `Band ${att.overall} (${bands}). ${f?.summary ?? ""} Main weaknesses: ${Object.values(f?.criteria ?? {}).flatMap((c) => c.weaknesses?.slice(0, 1) ?? []).join(" ")} Plan: ${(f?.action_plan ?? []).join(" ")}`;
     }
   }
+  let answer = String(s.text_answer ?? "");
+  // A lesson task: let the AI see what the student actually did in the lesson (scores, mistakes, writing).
+  if (a.ielts_kind === "lesson" && a.ielts_item) {
+    const slug = a.ielts_item;
+    const [post, lr, lw] = await Promise.all([
+      publishedPosts().then((ps) => ps.find((p) => p.slug === slug)),
+      ctx.supabase.from("lesson_results").select("parts").eq("student_id", s.student_id).eq("slug", slug).maybeSingle(),
+      ctx.supabase.from("lesson_writings").select("part, body").eq("student_id", s.student_id).eq("slug", slug),
+    ]);
+    if (post) {
+      const work = lessonWorkText(exercisesOf(parseLesson(post.body)), (lr.data?.parts ?? null) as Record<string, PartResult> | null, (lw.data ?? []) as { part: string; body: string }[]);
+      if (work) answer = `${answer ? `${answer}\n` : ""}${work}`;
+    }
+  }
   const t = await describeTask(a);
   const student = (s.profiles as unknown as { full_name: string } | null)?.full_name ?? "";
-  return draftFeedback({ task: t, student, score: s.score == null ? null : Number(s.score), max: Number(a.max_score), answer: String(s.text_answer ?? ""), examiner, current });
+  return draftFeedback({ task: t, student, score: s.score == null ? null : Number(s.score), max: Number(a.max_score), answer, examiner, current });
 }
 
 // ---------------------------------------------------------------- emails

@@ -4,6 +4,7 @@ import ConfirmButton from "@/components/ConfirmButton";
 import PostEditor from "@/components/PostEditor";
 import { requireRole } from "@/lib/auth";
 import { KIND_LABEL, postDate } from "@/lib/posts";
+import { fmtVnShort, isScheduled } from "@/lib/schedule";
 import { deleteDraft } from "../post-actions";
 
 export const metadata = { title: "My posts" };
@@ -39,10 +40,13 @@ export default async function TeacherPosts() {
                   <p className="text-xs text-mute">{KIND_LABEL[p.kind as keyof typeof KIND_LABEL] ?? p.kind} · {postDate(p)}</p>
                 </div>
                 <div className="flex items-center gap-3">
-                  {p.published ? (
+                  {isScheduled(p) && p.published_at ? (
+                    <Link href={`/library/${p.slug}/preview`} className="badge bg-sky-100 text-ink">Scheduled · {fmtVnShort(p.published_at)}</Link>
+                  ) : p.published ? (
                     <Link href={`/library/${p.slug}`} className="badge bg-lime-300 text-ink">Published · view</Link>
                   ) : (
                     <>
+                      <Link href={`/library/${p.slug}/preview`} className="badge bg-white text-ink">Preview</Link>
                       <span className="badge bg-butter-300 text-ink">Waiting for review</span>
                       <form action={deleteDraft.bind(null, p.id)}><ConfirmButton message="Delete this draft?">Delete</ConfirmButton></form>
                     </>

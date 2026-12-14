@@ -61,7 +61,7 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
                 : skill === "Tests"
                   ? "Full Academic Reading and Listening tests with natural UK and US voices, instant band scores, an explanation for every answer and a dashboard that tracks your progress."
                   : skill === "Books"
-                  ? "Academic IELTS Vocabulary and Academic IELTS Grammar: two complete books for Writing and Speaking, with examples from our Band 9 models and practice with answers."
+                  ? "All our books: the six-book Academic IELTS series aimed at Band 9 (Writing, Speaking, Reading, Listening, Vocabulary, Grammar) and the Core English course books from A1 to C2, to read online or download, with practice and answers."
                   : "Academic IELTS Writing & Speaking: a complete PDF book with every question, plan, Band 9 model and examiner's commentary from the practice bank."}{" "}
             It&apos;s free: create an account or sign in with the details from your teacher.
           </p>

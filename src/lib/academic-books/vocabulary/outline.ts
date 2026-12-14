@@ -30,11 +30,11 @@ export const VOCABULARY: BookOutline = {
   title: "Academic IELTS Vocabulary",
   short: "Vocabulary",
   back: "Learn the words Band 9 answers really use, and use them precisely.",
-  coverFact: ["294", "Band 9 models", "quoted as examples"],
+  coverFact: ["300", "questions with Band 9 models", "quoted as examples"],
   subtitle: "The words, collocations and phrases Band 9 answers really use, for Writing and Speaking",
   kicker: "IELTS Academic · Writing & Speaking · Bands 6 to 9",
   intro: [
-    "Lexical Resource is a quarter of your Writing and Speaking score, and it is not about rare words. Examiners reward vocabulary that is precise, natural and used with the right partners. This book teaches the words and word partnerships that real Band 9 answers use, by taking them straight from the 294 models in Academic IELTS Writing & Speaking.",
+    "Lexical Resource is a quarter of your Writing and Speaking score, and it is not about rare words. Examiners reward vocabulary that is precise, natural and used with the right partners. This book teaches the words and word partnerships that real Band 9 answers use, by taking them straight from the Band 9 models for the 300 questions in Academic IELTS Writing & Speaking.",
     "Part A shows how words work: families, collocation, register, precision and paraphrase. Parts B and C give the language of Task 1 and Task 2. Part D teaches topic vocabulary for the twelve topics that IELTS returns to again and again, always in both a written and a spoken form. Part E is the vocabulary of natural speech.",
     "Every unit starts with a short test, teaches a small set of words in depth, shows them in Band 9 models, warns you about the mistakes Vietnamese learners make most and ends with practice. Answers are in the key at the end of each chapter.",
   ],
@@ -118,7 +118,7 @@ export const VOCABULARY: BookOutline = {
   ],
   appendices: [
     ["A", "Word index from A to Z", "Every key word in the book with its unit."],
-    ["B", "Topic word lists", "The useful language from all 294 plans and models, by topic."],
+    ["B", "Topic word lists", "The useful language from the plans and models for all 300 questions, by topic."],
     ["C", "Academic word families", "The most useful families with all their forms."],
     ["D", "Vocabulary notebook and progress tracker", "Pages for recording and reviewing your own words."],
   ],

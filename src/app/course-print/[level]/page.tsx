@@ -5,37 +5,63 @@
 import { notFound } from "next/navigation";
 import CourseBook from "@/components/coursebook/CourseBook";
 import { pageName } from "@/components/book/parts";
-import { COURSE_UNITS } from "@/lib/course/units";
+import { COURSE_CHECKS, COURSE_UNITS } from "@/lib/course/units";
 import "../../book-print/[vol]/book-fonts.css";
 import "../../book-print/[vol]/book.css";
 import "./course.css";
 
 export const dynamic = "force-dynamic";
-export const metadata = { title: "Course book print view", robots: { index: false, follow: false } };
+export const metadata = {
+  title: "Course book print view",
+  robots: { index: false, follow: false },
+};
 
 const LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"];
 
-export default async function CoursePrint({ params, searchParams }: { params: Promise<{ level: string }>; searchParams: Promise<{ vn?: string }> }) {
+export default async function CoursePrint({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ level: string }>;
+  searchParams: Promise<{ vn?: string }>;
+}) {
   if (process.env.BOOK_PRINT !== "1") notFound();
   const { level } = await params;
   const { vn } = await searchParams;
   if (!LEVELS.includes(level)) notFound();
   const L = level.toUpperCase();
   const units = COURSE_UNITS.filter((u) => u.level === L);
+  const checks = COURSE_CHECKS.filter((c) => c.level === L);
   const title = `Core English ${L}`;
   const J = JSON.stringify;
   const heads = [
     { name: pageName("intro"), left: "How to use this book", right: title },
-    { name: pageName("appx"), left: "Audio scripts and answer key", right: title },
-    ...units.map((u) => ({ name: pageName(u.code.toLowerCase()), left: `Unit ${u.no} · ${u.theme}`, right: `${u.code} · ${u.title}` })),
+    {
+      name: pageName("appx"),
+      left: "Audio scripts and answer key",
+      right: title,
+    },
+    ...units.map((u) => ({
+      name: pageName(u.code.toLowerCase()),
+      left: `Unit ${u.no} · ${u.theme}`,
+      right: `${u.code} · ${u.title}`,
+    })),
+    ...checks.map((c) => ({
+      name: pageName(c.code.toLowerCase()),
+      left: c.covers,
+      right: `${c.code} · ${c.title}`,
+    })),
   ]
-    .map((h) => `@page ${h.name} { @top-left { content: ${J(h.left)}; } @top-right { content: ${J(h.right)}; } }`)
+    .map(
+      (h) =>
+        `@page ${h.name} { @top-left { content: ${J(h.left)}; } @top-right { content: ${J(h.right)}; } }`,
+    )
     .join("\n");
   const css = `@page { @top-right { content: ${J(title)}; } @bottom-left { content: ${J(`Aenglish · ${title}`)}; } }\n${heads}`;
   return (
     <div className="bk-root">
       <style dangerouslySetInnerHTML={{ __html: css }} />
-      <CourseBook level={L} units={units} vn={vn !== "0"} />
+      <CourseBook level={L} units={units} checks={checks} vn={vn !== "0"} />
     </div>
   );
 }

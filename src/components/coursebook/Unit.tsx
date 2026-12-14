@@ -2,7 +2,16 @@
  * One unit of a course book, built from the same parts and colours as the Academic IELTS book
  * (Panel, SecTitle, Chips, StudyPanel, the task box, the cue card, the model answer with margin labels).
  */
-import { Chips, ModelText, pageName, Panel, SecTitle, SpokenText, StudyPanel, words } from "@/components/book/parts";
+import {
+  Chips,
+  ModelText,
+  pageName,
+  Panel,
+  SecTitle,
+  SpokenText,
+  StudyPanel,
+  words,
+} from "@/components/book/parts";
 import { band9Links } from "@/lib/course/band9";
 import type { CourseUnit, Exercise } from "@/lib/course/types";
 import { highlight } from "@/lib/study-highlight";
@@ -32,10 +41,20 @@ function Exercises({ list, prefix }: { list: Exercise[]; prefix: string }) {
   );
 }
 
-export default function Unit({ u, vn = true }: { u: CourseUnit; vn?: boolean }) {
+export default function Unit({
+  u,
+  vn = true,
+}: {
+  u: CourseUnit;
+  vn?: boolean;
+}) {
   const band9 = band9Links(u.code);
   const anchor = u.code.toLowerCase();
-  const vocabStudy = { grammar: [], vocab: u.vocab.items.map(([w, , m]) => [w, m] as [string, string]), phrases: [] };
+  const vocabStudy = {
+    grammar: [],
+    vocab: u.vocab.items.map(([w, , m]) => [w, m] as [string, string]),
+    phrases: [],
+  };
   const readingWords = u.reading.paras.reduce((n, p) => n + words(p), 0);
   return (
     <section className="bk-unit" style={{ page: pageName(anchor) }}>
@@ -89,7 +108,9 @@ export default function Unit({ u, vn = true }: { u: CourseUnit; vn?: boolean }) 
             </div>
           ))}
         </div>
-        <p className="cb-article-note">The highlighted words are in the Vocabulary section.</p>
+        <p className="cb-article-note">
+          The highlighted words are in the Vocabulary section.
+        </p>
       </article>
       <Exercises list={u.reading.tasks} prefix={`${anchor}-r`} />
 
@@ -159,7 +180,12 @@ export default function Unit({ u, vn = true }: { u: CourseUnit; vn?: boolean }) 
         )}
       </Panel>
       {vn && <VnNote text={u.grammar.vn} />}
-      <Panel tone="trap" title="The trap" sub="Mistakes Vietnamese learners often make" className="bk-avoid">
+      <Panel
+        tone="trap"
+        title="The trap"
+        sub="Mistakes Vietnamese learners often make"
+        className="bk-avoid"
+      >
         <table className="cb-trap">
           <tbody>
             {u.grammar.trap.map((t) => (
@@ -181,8 +207,11 @@ export default function Unit({ u, vn = true }: { u: CourseUnit; vn?: boolean }) 
       <Panel tone="info" title="Before you listen">
         <p>{u.listening.context}</p>
         <p className="cb-audio">
-          <span className="cb-audio-icon" aria-hidden="true">♪</span>
-          Audio {u.code} on aenglish.online · The audio script is at the back of the book.
+          <span className="cb-audio-icon" aria-hidden="true">
+            ♪
+          </span>
+          Audio {u.code} on aenglish.online · The audio script is at the back of
+          the book.
         </p>
       </Panel>
       <Exercises list={u.listening.tasks} prefix={`${anchor}-l`} />
@@ -209,7 +238,11 @@ export default function Unit({ u, vn = true }: { u: CourseUnit; vn?: boolean }) 
       <SecTitle icon="6" sub="IELTS Speaking style">
         Speaking
       </SecTitle>
-      <Panel tone="try" title="Part 1 · Answer with a reason and an example" className="bk-avoid">
+      <Panel
+        tone="try"
+        title="Part 1 · Answer with a reason and an example"
+        className="bk-avoid"
+      >
         <ol className="cb-qs">
           {u.speaking.part1.map((q, i) => (
             <li key={q}>
@@ -228,7 +261,10 @@ export default function Unit({ u, vn = true }: { u: CourseUnit; vn?: boolean }) 
           ))}
         </ul>
         <p className="bk-cue-main bk-cue-explain">{u.speaking.card.explain}</p>
-        <p className="bk-cue-foot">Talk for one to two minutes. You have one minute to think and make notes.</p>
+        <p className="bk-cue-foot">
+          Talk for one to two minutes. You have one minute to think and make
+          notes.
+        </p>
       </div>
       <div className="bk-sample">
         <div className="bk-sample-head">
@@ -265,79 +301,93 @@ export default function Unit({ u, vn = true }: { u: CourseUnit; vn?: boolean }) 
 
       {/* 7 Writing */}
       <SecTitle icon="7">Writing</SecTitle>
-      {u.writing.tasks.map((t) => (
-        <div key={t.label} className="cb-writing">
-          <div className="bk-exam">
-            <p className="bk-exam-head">
-              <span>{t.label.toUpperCase()}</span>
-              <span>{t.target}</span>
-            </p>
-            <p className="bk-exam-prompt">{t.prompt}</p>
-            {t.table && (
-              <table className="bk-key bk-key-tight cb-data">
-                <caption>{t.table.caption}</caption>
-                <thead>
-                  <tr>
-                    {t.table.head.map((h) => (
-                      <th key={h}>{h}</th>
+      {u.writing.tasks.map((t) => {
+        const essay = t.task === 2 && /task 2/i.test(t.label);
+        return (
+          <div key={t.label} className="cb-writing">
+            <div className="bk-exam">
+              <p className="bk-exam-head">
+                <span>{t.label.toUpperCase()}</span>
+                <span>{t.target}</span>
+              </p>
+              <p className="bk-exam-prompt">{t.prompt}</p>
+              {t.table && (
+                <table className="bk-key bk-key-tight cb-data">
+                  <caption>{t.table.caption}</caption>
+                  <thead>
+                    <tr>
+                      {t.table.head.map((h) => (
+                        <th key={h}>{h}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {t.table.rows.map((r) => (
+                      <tr key={r[0]}>
+                        {r.map((c, j) =>
+                          j ? <td key={j}>{c}</td> : <th key={j}>{c}</th>,
+                        )}
+                      </tr>
                     ))}
-                  </tr>
-                </thead>
+                  </tbody>
+                </table>
+              )}
+            </div>
+            <Panel tone="plan" title="The plan" className="bk-avoid">
+              <table className="bk-plan">
                 <tbody>
-                  {t.table.rows.map((r) => (
-                    <tr key={r[0]}>
-                      {r.map((c, j) => (j ? <td key={j}>{c}</td> : <th key={j}>{c}</th>))}
+                  {t.plan.map((x) => (
+                    <tr key={x.role}>
+                      <th>{x.role}</th>
+                      <td>
+                        <p className="bk-plan-idea">{x.idea}</p>
+                        <ul>
+                          {x.develop.map((d) => (
+                            <li key={d}>{d}</li>
+                          ))}
+                        </ul>
+                      </td>
                     </tr>
                   ))}
                 </tbody>
               </table>
-            )}
-          </div>
-          <Panel tone="plan" title="The plan" className="bk-avoid">
-            <table className="bk-plan">
-              <tbody>
-                {t.plan.map((x) => (
-                  <tr key={x.role}>
-                    <th>{x.role}</th>
-                    <td>
-                      <p className="bk-plan-idea">{x.idea}</p>
-                      <ul>
-                        {x.develop.map((d) => (
-                          <li key={d}>{d}</li>
-                        ))}
-                      </ul>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </Panel>
-          <Panel tone="try" title="Try it first">
-            <p>Write your own answer before you read the model. Then compare: did you follow the plan and use this unit&apos;s grammar?</p>
-          </Panel>
-          <div className="bk-sample">
-            <div className="bk-sample-head">
-              <span className="bk-sample-tag">Model answer</span>
-              <span className="bk-sample-approach">{t.task === 1 ? "Overview first, then falls and rises" : "Friendly, clear, in four short parts"}</span>
-              <span className="bk-sample-meta">{words(t.model)} words</span>
-            </div>
-            {t.task === 1 ? (
-              <ModelText text={t.model} task={1} />
-            ) : (
-              <div className="cb-letter">
-                {t.model.split(/\n\s*\n/).map((p, i) => (
-                  <p key={i}>{p}</p>
-                ))}
-              </div>
-            )}
-          </div>
-          {t.trap && (
-            <Panel tone="trap" title="The trap">
-              <p>{t.trap}</p>
             </Panel>
-          )}
-        </div>
-      ))}
+            <Panel tone="try" title="Try it first">
+              <p>
+                Write your own answer before you read the model. Then compare:
+                did you follow the plan and use this unit&apos;s grammar?
+              </p>
+            </Panel>
+            <div className="bk-sample">
+              <div className="bk-sample-head">
+                <span className="bk-sample-tag">Model answer</span>
+                <span className="bk-sample-approach">
+                  {t.task === 1
+                    ? "Overview first, then the key details"
+                    : essay
+                      ? "A clear position from the first paragraph to the last"
+                      : "Clear and friendly, one idea in each paragraph"}
+                </span>
+                <span className="bk-sample-meta">{words(t.model)} words</span>
+              </div>
+              {t.task === 1 || essay ? (
+                <ModelText text={t.model} task={essay ? 2 : 1} />
+              ) : (
+                <div className="cb-letter">
+                  {t.model.split(/\n\s*\n/).map((p, i) => (
+                    <p key={i}>{p}</p>
+                  ))}
+                </div>
+              )}
+            </div>
+            {t.trap && (
+              <Panel tone="trap" title="The trap">
+                <p>{t.trap}</p>
+              </Panel>
+            )}
+          </div>
+        );
+      })}
 
       {/* 8 Language to remember + review */}
       <StudyPanel study={u.study} title="Language to remember from this unit" />
@@ -353,7 +403,9 @@ export default function Unit({ u, vn = true }: { u: CourseUnit; vn?: boolean }) 
       </div>
       {band9.length > 0 && (
         <div className="bk-box bk-box-brand bk-avoid">
-          <p className="bk-box-title">Go further toward Band 9 in the Academic IELTS series</p>
+          <p className="bk-box-title">
+            Go further toward Band 9 in the Academic IELTS series
+          </p>
           <ul className="cb-ticks">
             {band9.map((l) => (
               <li key={l.href}>

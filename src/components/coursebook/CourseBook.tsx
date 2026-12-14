@@ -1,32 +1,50 @@
 /** A whole course book for one level (A1–C2), in the layout of the Academic IELTS book. */
+import { Fragment } from "react";
 import { LogoMark } from "@/components/Logo";
-import { pageName, Panel, SecTitle, TONE_ICON, type Tone } from "@/components/book/parts";
+import {
+  pageName,
+  Panel,
+  SecTitle,
+  TONE_ICON,
+  type Tone,
+} from "@/components/book/parts";
 import { COURSE_FRAMEWORK, UNIT_PARTS } from "@/lib/course/framework";
-import type { CourseUnit, Exercise } from "@/lib/course/types";
+import type { CourseCheck, CourseUnit, Exercise } from "@/lib/course/types";
 import { answersOf } from "./Exercise";
+import Check from "./Check";
 import Unit from "./Unit";
 
 export const COURSE_BOOK = {
   series: "Aenglish Core English",
   publisher: "Aenglish · aenglish.online",
-  edition: "Sample edition · December 2026",
+  edition: "First edition · December 2026",
   author: "Written and edited by the Aenglish team",
 };
 
 const COLOUR_KEY: [Tone, string, string][] = [
-  ["try", "Your turn", "Warm-ups, speaking tasks and writing: do it before you read on."],
+  [
+    "try",
+    "Your turn",
+    "Warm-ups, speaking tasks and writing: do it before you read on.",
+  ],
   ["think", "Notice", "Find the grammar in the text before you read the rule."],
   ["grammar", "Grammar", "The rules, with examples from the unit."],
   ["vocab", "Vocabulary", "Key words with simple meanings and examples."],
   ["colloc", "Phrases", "Word partnerships to reuse when you speak and write."],
-  ["info", "Listening and pronunciation", "What you will hear and how to say it."],
+  [
+    "info",
+    "Listening and pronunciation",
+    "What you will hear and how to say it.",
+  ],
   ["plan", "The plan", "How to organise your writing, paragraph by paragraph."],
   ["trap", "The trap", "The mistake that holds most learners back."],
   ["learn", "Sentences to learn", "Whole sentences worth learning by heart."],
 ];
 
 /** Page reference that WeasyPrint fills in with target-counter() (see course.css). */
-const PageRef = ({ id }: { id: string }) => <a className="cb-pageref" href={`#${id}`} />;
+const PageRef = ({ id }: { id: string }) => (
+  <a className="cb-pageref" href={`#${id}`} />
+);
 
 function Cover({ level }: { level: string }) {
   const L = COURSE_FRAMEWORK.find((l) => l.code === level)!;
@@ -37,7 +55,9 @@ function Cover({ level }: { level: string }) {
         <span>English</span>
       </div>
       <div className="bk-cover-main">
-        <p className="bk-cover-kicker">Core English · CEFR {L.code} · IELTS {L.ielts}</p>
+        <p className="bk-cover-kicker">
+          Core English · CEFR {L.code} · IELTS {L.ielts}
+        </p>
         <p className="bk-cover-title">
           {L.code}
           <br />
@@ -47,11 +67,12 @@ function Cover({ level }: { level: string }) {
         <ul className="bk-cover-facts">
           <li>
             <strong>12</strong> units
-            <br />2 review units
+            <br />2 reviews and a test
           </li>
           <li>
             <strong>IELTS</strong> task types
-            <br />from the first unit
+            <br />
+            from the first unit
           </li>
         </ul>
       </div>
@@ -59,8 +80,23 @@ function Cover({ level }: { level: string }) {
         <svg viewBox="0 0 400 260" width="100%">
           {["A1", "A2", "B1", "B2", "C1", "C2"].map((c, i) => (
             <g key={c}>
-              <rect x={10 + i * 64} y={220 - i * 34} width="54" height={30 + i * 34} rx="6" fill={c === level ? "#ffc629" : "#ffffff"} opacity={c === level ? 1 : 0.85} />
-              <text x={37 + i * 64} y={212 - i * 34} textAnchor="middle" fontSize="18" fontWeight="800" fill={c === level ? "#ffc629" : "#ffffff"}>
+              <rect
+                x={10 + i * 64}
+                y={220 - i * 34}
+                width="54"
+                height={30 + i * 34}
+                rx="6"
+                fill={c === level ? "#ffc629" : "#ffffff"}
+                opacity={c === level ? 1 : 0.85}
+              />
+              <text
+                x={37 + i * 64}
+                y={212 - i * 34}
+                textAnchor="middle"
+                fontSize="18"
+                fontWeight="800"
+                fill={c === level ? "#ffc629" : "#ffffff"}
+              >
                 {c}
               </text>
             </g>
@@ -105,26 +141,47 @@ function BookMap({ level, have }: { level: string; have: Set<number> }) {
               <td>{x.vocab}</td>
               <td>
                 {x.skills}
-                {x.ielts && <span className="cb-map-ielts">IELTS: {x.ielts}</span>}
+                {x.ielts && (
+                  <span className="cb-map-ielts">IELTS: {x.ielts}</span>
+                )}
               </td>
               <td>{x.pron}</td>
-              <td className="cb-map-page">{have.has(x.no) ? <PageRef id={`${level.toLowerCase()}-${String(x.no).padStart(2, "0")}`} /> : "–"}</td>
+              <td className="cb-map-page">
+                {have.has(x.no) ? (
+                  <PageRef
+                    id={`${level.toLowerCase()}-${String(x.no).padStart(2, "0")}`}
+                  />
+                ) : (
+                  "–"
+                )}
+              </td>
             </tr>
           ))}
         </tbody>
       </table>
-      <p className="bk-toc-note">Review units come after Unit 6 and Unit 12. The audio scripts and the answer key are at the back of the book.</p>
+      <p className="bk-toc-note">
+        Review 1 comes after Unit 6; Review 2 and the end-of-level test come
+        after Unit 12. The audio scripts and the answer key are at the back of
+        the book.
+      </p>
     </section>
   );
 }
 
 function HowToUse() {
   return (
-    <section className="bk-chapter bk-newpage" style={{ page: pageName("intro") }}>
+    <section
+      className="bk-chapter bk-newpage"
+      style={{ page: pageName("intro") }}
+    >
       <h2 className="bk-ch-title bk-ch-title-plain" id="intro">
         How to use this book
       </h2>
-      <p>Every unit is built the same way, from A1 to C2, so you always know where to look. One unit takes two weeks: four classes and about two hours of online practice each week.</p>
+      <p>
+        Every unit is built the same way, from A1 to C2, so you always know
+        where to look. One unit takes two weeks: four classes and about two
+        hours of online practice each week.
+      </p>
       <table className="bk-key">
         <tbody>
           {UNIT_PARTS.map(([k, v], i) => (
@@ -139,7 +196,10 @@ function HowToUse() {
         </tbody>
       </table>
       <SecTitle>The colour key</SecTitle>
-      <p>Every kind of box has its own colour, everywhere in the book and in the Academic IELTS book, so you can find what you need at a glance.</p>
+      <p>
+        Every kind of box has its own colour, everywhere in the book and in the
+        Academic IELTS book, so you can find what you need at a glance.
+      </p>
       <div className="bk-key-grid">
         {COLOUR_KEY.map(([tone, name, text]) => (
           <div key={tone} className={`bk-keychip bk-t-${tone}`}>
@@ -155,7 +215,11 @@ function HowToUse() {
       </div>
       <Panel tone="info" title="Online with every unit">
         <ul className="bk-bullets">
-          <li>Exercises are marked automatically on aenglish.online, the audio plays on the unit page, key words go to your Word bank with one tap, and your teacher can set any unit as class work.</li>
+          <li>
+            Exercises are marked automatically on aenglish.online, the audio
+            plays on the unit page, key words go to your Word bank with one tap,
+            and your teacher can set any unit as class work.
+          </li>
         </ul>
       </Panel>
     </section>
@@ -173,7 +237,13 @@ function exercisesOf(u: CourseUnit): [string, Exercise][] {
   ];
 }
 
-function Back({ units }: { units: CourseUnit[] }) {
+function Back({
+  units,
+  checks,
+}: {
+  units: CourseUnit[];
+  checks: CourseCheck[];
+}) {
   return (
     <div style={{ page: pageName("appx") }}>
       <section className="bk-chapter bk-newpage">
@@ -218,12 +288,50 @@ function Back({ units }: { units: CourseUnit[] }) {
             </div>
           </div>
         ))}
+        {checks.map((c) => (
+          <div key={c.code} className="cb-key">
+            <p className="cb-script-head">
+              <span className="bk-code">{c.code}</span> {c.title}
+            </p>
+            <div className="cb-key-cols">
+              {[
+                ...(c.reading?.tasks ?? []).map(
+                  (e) => ["Reading", e] as [string, Exercise],
+                ),
+                ...c.exercises.map(
+                  (e) => ["Language in use", e] as [string, Exercise],
+                ),
+              ].map(([part, ex], i) => (
+                <div key={i} className="cb-key-ex bk-avoid">
+                  <p className="cb-key-title">
+                    {part} · {ex.title}
+                  </p>
+                  <ol>
+                    {answersOf(ex).map((a, j) => (
+                      <li key={j}>{a}</li>
+                    ))}
+                  </ol>
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
       </section>
     </div>
   );
 }
 
-export default function CourseBook({ level, units, vn = true }: { level: string; units: CourseUnit[]; vn?: boolean }) {
+export default function CourseBook({
+  level,
+  units,
+  checks = [],
+  vn = true,
+}: {
+  level: string;
+  units: CourseUnit[];
+  checks?: CourseCheck[];
+  vn?: boolean;
+}) {
   return (
     <div className="bk">
       <Cover level={level} />
@@ -231,21 +339,45 @@ export default function CourseBook({ level, units, vn = true }: { level: string;
         <div>
           <p className="bk-eyebrow">Aenglish</p>
           <p className="bk-tp-title">Core English {level}</p>
-          <p className="bk-tp-sub">{COURSE_FRAMEWORK.find((l) => l.code === level)!.name} · one of six books from A1 to C2</p>
+          <p className="bk-tp-sub">
+            {COURSE_FRAMEWORK.find((l) => l.code === level)!.name} · one of six
+            books from A1 to C2
+          </p>
           <p className="bk-tp-author">{COURSE_BOOK.author}</p>
         </div>
         <div className="bk-imprint">
           <p className="bk-tp-ed">{COURSE_BOOK.edition}</p>
-          <p>© 2026 Aenglish (aenglish.online). For Aenglish students and teachers. All texts, recordings, exercises and model answers are original and were written for Aenglish to the CEFR. People and places in the texts are invented unless stated; figures in charts and tables are practice data.</p>
-          <p>IELTS is a registered trademark of the University of Cambridge, the British Council and IDP Education Australia. This book is independent and not endorsed by them.</p>
+          <p>
+            © 2026 Aenglish (aenglish.online). For Aenglish students and
+            teachers. All texts, recordings, exercises and model answers are
+            original and were written for Aenglish to the CEFR. People and
+            places in the texts are invented unless stated; figures in charts
+            and tables are practice data.
+          </p>
+          <p>
+            IELTS is a registered trademark of the University of Cambridge, the
+            British Council and IDP Education Australia. This book is
+            independent and not endorsed by them.
+          </p>
         </div>
       </section>
       <BookMap level={level} have={new Set(units.map((u) => u.no))} />
       <HowToUse />
       {units.map((u) => (
-        <Unit key={u.code} u={u} vn={vn} />
+        <Fragment key={u.code}>
+          <Unit u={u} vn={vn} />
+          {checks
+            .filter(
+              (c) =>
+                (u.no === 6 && c.code.endsWith("-R1")) ||
+                (u.no === 12 && !c.code.endsWith("-R1")),
+            )
+            .map((c) => (
+              <Check key={c.code} c={c} vn={vn} />
+            ))}
+        </Fragment>
       ))}
-      <Back units={units} />
+      <Back units={units} checks={checks} />
     </div>
   );
 }

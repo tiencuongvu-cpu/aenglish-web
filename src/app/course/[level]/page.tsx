@@ -48,7 +48,8 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
               <li><b>Speaking:</b> {plan.speaking}</li>
             </ul>
             <div className="mt-6 flex flex-wrap gap-3">
-              <Link href="/downloads" className="btn btn-white">Download the book (PDF, members)</Link>
+              <a href={`/course/${lv.toLowerCase()}/book`} className="btn btn-white" download>Download the {lv} book (PDF, members)</a>
+              <a href={`/course/${lv.toLowerCase()}/book?view=1`} className="btn-ghost" target="_blank" rel="noopener">Read online</a>
               <div className="flex flex-wrap gap-2">
                 {LEVELS.filter((l) => l !== lv).map((l) => (
                   <Link key={l} href={`/course/${l.toLowerCase()}`} className="chip bg-paper-2 hover:bg-line">{l}</Link>

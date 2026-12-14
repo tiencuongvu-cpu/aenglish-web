@@ -4,17 +4,20 @@ import ConfirmButton from "@/components/ConfirmButton";
 import WordReview from "@/components/progress/WordReview";
 import { requireRole } from "@/lib/auth";
 import { vnDay } from "@/lib/pig/engine";
-import { MASTERED_BOX, wordStats, type WordRow } from "@/lib/progress/words";
+import { dueLabel, MASTERED_BOX, wordStats, type WordRow } from "@/lib/progress/words";
 import { removeWord } from "../actions";
 
-export const metadata = { title: "My words" };
+export const metadata = { title: "My words", robots: { index: false } };
+const REVIEW_MAX = 30;
 
 export default async function MyWords() {
   const { supabase, user, profile } = await requireRole("student");
   const { data } = await supabase.from("word_bank").select("word, meaning, example, slug, box, due, reps, lapses, added_at, reviewed_at").eq("student_id", user.id).order("added_at", { ascending: false }).limit(2000);
   const rows = (data ?? []) as WordRow[];
   const today = vnDay();
-  const due = rows.filter((r) => String(r.due).slice(0, 10) <= today).sort((a, b) => a.box - b.box).slice(0, 30);
+  // Oldest due first, then the least known: a long break does not bury the words that came due first.
+  const allDue = rows.filter((r) => String(r.due).slice(0, 10) <= today).sort((a, b) => String(a.due).localeCompare(String(b.due)) || a.box - b.box);
+  const due = allDue.slice(0, REVIEW_MAX);
   const st = wordStats(rows, today);
 
   return (
@@ -39,15 +42,20 @@ export default async function MyWords() {
         </header>
 
         <div className="grid gap-8 lg:grid-cols-[1.2fr_1fr] [&>*]:min-w-0">
-          <WordReview cards={due.map(({ word, meaning, example, box }) => ({ word, meaning, example, box }))} />
+          <div className="space-y-3">
+            {/* A new key after "Done" (the list is read again) starts a fresh review. */}
+            <WordReview key={due.map((d) => d.word).join("|")} cards={due.map(({ word, meaning, example, box }) => ({ word, meaning, example, box }))} hasWords={rows.length > 0} nextDue={st.nextDue ? dueLabel(st.nextDue, today) : null} />
+            {allDue.length > REVIEW_MAX && <p className="text-sm text-mute">{allDue.length - REVIEW_MAX} more words are due. They come up after these {REVIEW_MAX}.</p>}
+          </div>
           <section className="card">
-            <h2 className="h2 text-2xl">All my words</h2>
+            <h2 className="h2 text-2xl">All my words{rows.length ? ` (${rows.length})` : ""}</h2>
             <ul className="mt-4 divide-y divide-line">
               {rows.map((r) => (
                 <li key={r.word} className="flex items-center gap-3 py-2.5">
                   <div className="min-w-0 flex-1">
                     <p className="font-bold">{r.word}</p>
                     <p className="truncate text-xs text-mute">{r.meaning}</p>
+                    <p className="text-xs font-semibold text-ink-2" data-next-review>Next review: {dueLabel(r.due, today)}</p>
                   </div>
                   <span className="flex gap-0.5" title={r.box >= MASTERED_BOX ? "Mastered" : `Step ${r.box} of ${MASTERED_BOX}`} aria-label={`Step ${Math.min(r.box, MASTERED_BOX)} of ${MASTERED_BOX}`}>
                     {Array.from({ length: MASTERED_BOX }, (_, i) => (
@@ -62,7 +70,7 @@ export default async function MyWords() {
               ))}
               {!rows.length && (
                 <li className="py-3 text-sm text-mute">
-                  No words yet. Open <Link href="/library" className="font-bold text-brand-600 underline">a lesson</Link> and tap ☆ on a vocabulary card.
+                  No words yet. Open <Link href="/library" className="font-bold text-brand-600 underline">a lesson</Link>, find the vocabulary cards and tap ☆ to save a word here.
                 </li>
               )}
             </ul>

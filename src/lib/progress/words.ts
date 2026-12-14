@@ -3,7 +3,7 @@
  * Leitner schedule. Box 0 = new or forgotten (today), each "Good" moves a word up one box and
  * the gap until the next review roughly doubles. Box 5 or more counts as "mastered".
  */
-import { vnDay } from "@/lib/pig/engine";
+import { dayDiff, vnDay } from "@/lib/pig/engine";
 
 export const INTERVALS = [0, 1, 2, 4, 8, 16, 32, 64]; // days until the next review, by box
 export const MASTERED_BOX = 5;
@@ -38,11 +38,20 @@ export function schedule(box: number, grade: Grade, today = vnDay()) {
 }
 
 export function wordStats(rows: Pick<WordRow, "box" | "due">[], today = vnDay()) {
+  const later = rows.map((r) => String(r.due).slice(0, 10)).filter((d) => d > today).sort();
   return {
     total: rows.length,
     due: rows.filter((r) => String(r.due).slice(0, 10) <= today).length,
     mastered: rows.filter((r) => r.box >= MASTERED_BOX).length,
+    /** The next day a word comes back, when nothing is due today. */
+    nextDue: later[0] ?? null,
   };
+}
+
+/** "today", "tomorrow", "in 5 days" for a review day. */
+export function dueLabel(due: string, today = vnDay()) {
+  const n = dayDiff(today, String(due).slice(0, 10));
+  return n <= 0 ? "today" : n === 1 ? "tomorrow" : `in ${n} days`;
 }
 
 /** Same word, ignoring case and extra spaces. */

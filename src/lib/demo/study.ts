@@ -214,3 +214,49 @@ export function demoPigAnswers(): Row[] {
     });
   return out;
 }
+
+/**
+ * Word bank (migration 010 word_bank) for the first sample students: words saved from the vocabulary
+ * cards of lessons they studied, at different review steps, some due today, so My words and the
+ * dashboard's "Today" card have something to show.
+ */
+export function demoWordBank(): Row[] {
+  const out: Row[] = [];
+  students()
+    .slice(0, 4)
+    .forEach((s, i) => {
+      const [days, nLessons] = PLAN[i % PLAN.length];
+      const seen = new Set<string>();
+      lessonsFor(i, nLessons)
+        .slice(0, 3)
+        .forEach((l, k) => {
+          parseLesson(l.body)
+            .flatMap((b) => (b.type === "vocab" ? b.items : []))
+            .slice(0, i === 3 ? 2 : 6)
+            .forEach((v, j) => {
+              const key = v.word.trim().toLowerCase();
+              if (seen.has(key)) return;
+              seen.add(key);
+              const n = k * 6 + j;
+              // Steps 0..6: a few words mastered (step 5+), some due today or overdue, the rest later.
+              const box = (n * 3 + i) % 7;
+              const dueIn = n % 3 === 0 ? -(n % 2) : 1 + ((n * 5) % 9);
+              const added = (days[k] ?? 5) + 1;
+              out.push({
+                student_id: s.id,
+                word: v.word,
+                meaning: v.meaning,
+                example: v.example ?? "",
+                slug: l.slug,
+                box,
+                due: vnDay(dueIn),
+                reps: box + (n % 2),
+                lapses: n % 4 === 1 ? 1 : 0,
+                added_at: at(-added, 20),
+                reviewed_at: box ? at(-Math.max(0, added - 2), 21) : null,
+              });
+            });
+        });
+    });
+  return out;
+}

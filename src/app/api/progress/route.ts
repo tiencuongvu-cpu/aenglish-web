@@ -14,9 +14,16 @@ import { levelFromScore } from "@/lib/content/site";
 import { parseLesson } from "@/lib/lesson";
 import { cleanAnswers, exercisePoints, exercisesOfBody, gradeExercise, logStudy, nextPart, type LessonResult, type PartResult } from "@/lib/progress/study";
 import { handInLesson } from "@/lib/ielts-tasks";
+import { wordKey } from "@/lib/progress/words";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
+
+/** The lesson's vocabulary words (as the lesson spells them) that the student has saved. */
+function savedOf(vocab: string[], saved: { word: string }[]) {
+  const keys = new Set(saved.map((w) => wordKey(w.word)));
+  return vocab.filter((v) => keys.has(wordKey(v)));
+}
 
 const bad = (msg: string, status = 400) => NextResponse.json({ error: msg }, { status });
 const noStore = { headers: { "Cache-Control": "private, no-store" } };
@@ -39,10 +46,11 @@ export async function GET(req: Request) {
   const vocab = post ? parseLesson(post.body).flatMap((b) => (b.type === "vocab" ? b.items.map((v) => v.word) : [])) : [];
   const [{ data }, { data: words }, { data: writings }] = await Promise.all([
     supabase.from("lesson_results").select("parts, score, total, done_parts, all_parts, updated_at").eq("student_id", profile.id).eq("slug", slug).maybeSingle(),
-    vocab.length ? supabase.from("word_bank").select("word").eq("student_id", profile.id).in("word", vocab) : Promise.resolve({ data: [] as { word: string }[] }),
+    // All saved words (only the word): a word saved from another lesson with other capitals still shows ★.
+    vocab.length ? supabase.from("word_bank").select("word").eq("student_id", profile.id).limit(2000) : Promise.resolve({ data: [] as { word: string }[] }),
     supabase.from("lesson_writings").select("part, body, word_count, updated_at").eq("student_id", profile.id).eq("slug", slug).limit(20),
   ]);
-  return NextResponse.json({ ...base, result: data ?? null, words: ((words ?? []) as { word: string }[]).map((w) => w.word), writings: writings ?? [] }, noStore);
+  return NextResponse.json({ ...base, result: data ?? null, words: savedOf(vocab, (words ?? []) as { word: string }[]), writings: writings ?? [] }, noStore);
 }
 
 type Body = { action?: string; slug?: string; ex?: number; answers?: unknown };

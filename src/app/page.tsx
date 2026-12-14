@@ -201,6 +201,7 @@ export default async function Home() {
               <div>
                 <p className="eyebrow">English from the News</p>
                 <h2 className="section-title mt-3">This week&apos;s story</h2>
+                <Link href="/word-game" className="mt-3 inline-block text-sm font-bold text-brand-600 underline decoration-2 underline-offset-4 hover:text-brand-700">Play the Word of the Week →</Link>
               </div>
               <Link href="/library?type=news" className="btn-soft">All news lessons →</Link>
             </div>

@@ -1,0 +1,47 @@
+/**
+ * "Pick from your students" on the class page (server only): active student accounts that are not
+ * in this class yet, with the classes they are in now. Teachers cannot read other students' profiles
+ * through Row Level Security, so the list is read with the service role, but ONLY after the caller's
+ * own client has shown that they manage this class (RLS hides other teachers' classes; the admin sees all).
+ */
+import { createAdminClient, createClient } from "@/lib/supabase/server";
+
+type Supa = Awaited<ReturnType<typeof createClient>>;
+
+export type StudentCandidate = { id: string; full_name: string; username: string | null; classes: string[] };
+
+/** How many accounts the picker loads (newest first); search happens in the browser. */
+export const PICKER_LIMIT = 500;
+
+export async function studentCandidates(supabase: Supa, classId: string): Promise<{ list: StudentCandidate[]; more: boolean }> {
+  const { data: cls } = await supabase.from("classes").select("id").eq("id", classId).maybeSingle();
+  if (!cls) return { list: [], more: false };
+
+  const admin = createAdminClient();
+  const [{ data: rows }, { data: inClass }] = await Promise.all([
+    admin.from("profiles").select("id, full_name, username, created_at").eq("role", "student").eq("status", "active").order("created_at", { ascending: false }).limit(PICKER_LIMIT + 1),
+    admin.from("class_members").select("student_id").eq("class_id", classId),
+  ]);
+  const members = new Set((inClass ?? []).map((m) => m.student_id as string));
+  const all = (rows ?? []) as { id: string; full_name: string | null; username: string | null }[];
+  const more = all.length > PICKER_LIMIT;
+  const people = all.slice(0, PICKER_LIMIT).filter((p) => !members.has(p.id));
+
+  // Their current classes, in small batches so the request address stays short.
+  const classesOf = new Map<string, string[]>();
+  const ids = people.map((p) => p.id);
+  for (let i = 0; i < ids.length; i += 100) {
+    const { data } = await admin.from("class_members").select("student_id, classes(name)").in("student_id", ids.slice(i, i + 100));
+    for (const m of data ?? []) {
+      const name = (m.classes as unknown as { name: string } | null)?.name;
+      if (!name) continue;
+      const sid = m.student_id as string;
+      classesOf.set(sid, [...(classesOf.get(sid) ?? []), name]);
+    }
+  }
+
+  const list = people
+    .map((p) => ({ id: p.id, full_name: String(p.full_name ?? "").trim() || "(no name)", username: p.username, classes: (classesOf.get(p.id) ?? []).sort() }))
+    .sort((a, b) => a.full_name.localeCompare(b.full_name, "vi"));
+  return { list, more };
+}

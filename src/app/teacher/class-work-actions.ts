@@ -2,9 +2,9 @@
 
 import { revalidatePath } from "next/cache";
 import { DEMO } from "@/lib/demo/mode";
-import { describeTask, draftFeedback, draftTaskNote, emailDailyLimit, feedbackEmail, hasRealEmail, sendClassEmail, taskEmail } from "@/lib/class-work";
+import { describeTask, draftFeedback, draftOwnTask, draftTaskNote, emailDailyLimit, feedbackEmail, hasRealEmail, sendClassEmail, taskEmail } from "@/lib/class-work";
 import { publishedPosts } from "@/lib/content/cache";
-import { fmtDate } from "@/lib/format";
+import { fmtDate, SKILLS } from "@/lib/format";
 import { loadCustomIelts } from "@/lib/ielts-custom";
 import { mailReady } from "@/lib/mail";
 import { setTitle } from "@/lib/speaking";
@@ -58,6 +58,7 @@ export async function assignWork(classId: string, _prev: unknown, formData: Form
   const ctx = await teacherCtx();
   const cls = await myClass(ctx.supabase, classId);
   if (!cls) return { error: "This is not one of your classes." };
+  if (str(formData, "mode") === "own") return setOwnTask(ctx, classId, formData);
   const [kind, ...rest] = str(formData, "item").split(":");
   const item = rest.join(":");
   const info = await checkItem(kind, item);
@@ -83,6 +84,42 @@ export async function assignWork(classId: string, _prev: unknown, formData: Form
     msg += ` ${r?.ok ?? r?.error ?? ""}`;
   }
   return { ok: msg };
+}
+
+/** "My own task" tab: the teacher's own title, skill, question/instructions, mark and deadline (no library item). */
+async function setOwnTask(ctx: Ctx, classId: string, formData: FormData): Promise<Result> {
+  const title = str(formData, "title").slice(0, 200);
+  if (!title) return { error: "Please give the task a title." };
+  const skill = str(formData, "skill");
+  if (!(SKILLS as readonly string[]).includes(skill)) return { error: "Please choose a skill." };
+  const instructions = str(formData, "instructions").slice(0, 4000);
+  if (!instructions) return { error: "Please write the question or instructions for students." };
+  const max = Math.min(100, Math.max(1, Math.round(Number(str(formData, "max_score")) || 10)));
+  const due = str(formData, "due_at");
+  const dueDate = due ? new Date(`${due}:00+07:00`) : null;
+  if (dueDate && Number.isNaN(dueDate.getTime())) return { error: "The deadline is not a valid date." };
+  const dueIso = dueDate ? dueDate.toISOString() : null;
+  const { data: a, error } = await ctx.supabase.from("assignments").insert({ class_id: classId, title, instructions, skill, max_score: max, due_at: dueIso }).select("id").single();
+  if (error || !a) return { error: `Could not set the task: ${error?.message ?? "unknown error"}` };
+  revalidatePath(`/teacher/classes/${classId}`);
+  revalidatePath(`/teacher/classes/${classId}/dashboard`);
+  let msg = "Task set. Students see it on their dashboard and hand in their work on the task page.";
+  if (formData.get("email") === "on") {
+    const r = await sendTaskEmails(ctx, a.id as string, "all");
+    msg += ` ${r?.ok ?? r?.error ?? ""}`;
+  }
+  return { ok: msg };
+}
+
+/** "✨ Write with AI" on the My own task tab: a draft title + question + instructions on the teacher's topic. Nothing is saved. */
+export async function aiOwnTask(classId: string, topic: string, skill: string): Promise<{ title?: string; text?: string; ai?: boolean; error?: string }> {
+  const ctx = await teacherCtx();
+  const cls = await myClass(ctx.supabase, classId);
+  if (!cls) return { error: "This is not one of your classes." };
+  const t = String(topic ?? "").trim();
+  if (t.length < 3) return { error: "Type a topic or idea first (for example: city life, a holiday email, online learning)." };
+  const sk = (SKILLS as readonly string[]).includes(skill) ? skill : "writing";
+  return draftOwnTask({ topic: t.slice(0, 300), skill: sk, className: cls.name, classLevel: cls.level, teacher: ctx.name });
 }
 
 /** AI (or ready-made) instructions for the task the teacher is about to set. */

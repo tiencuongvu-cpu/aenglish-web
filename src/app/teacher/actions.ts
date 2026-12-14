@@ -105,6 +105,40 @@ export async function addStudent(classId: string, _prev: unknown, formData: Form
   return { ok: "Student added." };
 }
 
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
+/** "Pick from your students": add existing, active student accounts (ticked in the picker) to this class. */
+export async function addExistingStudents(classId: string, _prev: unknown, formData: FormData) {
+  const supabase = await teacherClient();
+  const { data: cls } = await supabase.from("classes").select("id").eq("id", classId).maybeSingle();
+  if (!cls) return { error: "You do not manage this class." };
+  const ids = [...new Set(formData.getAll("student_id").map((v) => String(v).trim()).filter(Boolean))];
+  if (!ids.length) return { error: "Tick at least one student first." };
+  if (ids.length > 500) return { error: "Please add at most 500 students at a time." };
+  if (ids.some((x) => !UUID.test(x))) return { error: "Some of the chosen accounts were not found. Nothing was added." };
+
+  // Checked with the service role (teachers cannot read profiles outside their classes), after the class check above.
+  // In batches of 100 so the request address stays short.
+  const admin = createAdminClient();
+  const batches = Array.from({ length: Math.ceil(ids.length / 100) }, (_, i) => ids.slice(i * 100, i * 100 + 100));
+  const people = (await Promise.all(batches.map((b) => admin.from("profiles").select("id, role, status").in("id", b)))).flatMap((r) => r.data ?? []);
+  const ok = new Set(people.filter((p) => p.role === "student" && p.status === "active").map((p) => p.id as string));
+  const bad = ids.filter((x) => !ok.has(x)).length;
+  if (bad) return { error: `${bad} of the chosen accounts ${bad === 1 ? "is" : "are"} not an active student account. Nothing was added. Reload the page and try again.` };
+
+  const { data: already } = await supabase.from("class_members").select("student_id").eq("class_id", classId);
+  const have = new Set((already ?? []).map((m) => m.student_id as string));
+  const fresh = ids.filter((x) => !have.has(x));
+  if (fresh.length) {
+    const { error } = await supabase.from("class_members").upsert(fresh.map((student_id) => ({ class_id: classId, student_id })));
+    if (error) return { error: `Could not add the students: ${error.message}` };
+  }
+  revalidatePath(`/teacher/classes/${classId}`);
+  revalidatePath(`/teacher/classes/${classId}/dashboard`);
+  const skipped = ids.length - fresh.length;
+  return { ok: `Added ${fresh.length} student${fresh.length === 1 ? "" : "s"} to this class.${skipped ? ` ${skipped} ${skipped === 1 ? "was" : "were"} already in it.` : ""}` };
+}
+
 /** CSV lines: Full name,username,password */
 export async function importStudents(classId: string, _prev: unknown, formData: FormData) {
   const supabase = await teacherClient();

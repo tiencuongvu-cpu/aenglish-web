@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState, useMemo, useState, useTransition } from "react";
 
 type Result = { ok?: string; error?: string } | undefined;
@@ -31,23 +32,47 @@ function AiDraft({ onDraft, label, disabled }: { onDraft: () => Promise<Draft>; 
 }
 
 export type PickOption = { value: string; label: string; group: string };
+type OwnDraft = { title?: string; text?: string; ai?: boolean; error?: string };
 
-/** Class page: set a Library lesson, an IELTS Writing question or an IELTS Speaking set as a task. */
+const OWN_SKILLS = [
+  ["writing", "Writing"],
+  ["speaking", "Speaking"],
+  ["reading", "Reading"],
+  ["listening", "Listening"],
+] as const;
+
+/**
+ * Class page: set work in one place. Three tabs pick from the bank (a Library lesson, an IELTS
+ * Writing question, an IELTS Speaking set); the fourth is the teacher's own task, typed or drafted with AI.
+ */
 export function AssignWorkForm({
   action,
   draft,
+  draftOwn,
   options,
+  isAdmin = false,
 }: {
   action: (prev: unknown, f: FormData) => Promise<Result>;
   draft: (picked: string, due: string) => Promise<Draft>;
+  draftOwn: (topic: string, skill: string) => Promise<OwnDraft>;
   options: PickOption[];
+  isAdmin?: boolean;
 }) {
   const [state, formAction, pending] = useActionState(action, undefined);
-  const [kind, setKind] = useState<"lesson" | "writing" | "speaking">("lesson");
+  const [kind, setKind] = useState<"lesson" | "writing" | "speaking" | "own">("lesson");
   const [q, setQ] = useState("");
   const [picked, setPicked] = useState("");
   const [due, setDue] = useState("");
   const [note, setNote] = useState("");
+  // My own task
+  const [title, setTitle] = useState("");
+  const [skill, setSkill] = useState("writing");
+  const [maxScore, setMaxScore] = useState("10");
+  const [ownText, setOwnText] = useState("");
+  const [topic, setTopic] = useState("");
+  const [aiBusy, startAi] = useTransition();
+  const [aiMsg, setAiMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const own = kind === "own";
 
   const list = useMemo(() => {
     const words = q.toLowerCase().split(/\s+/).filter(Boolean);
@@ -55,18 +80,30 @@ export function AssignWorkForm({
   }, [options, kind, q]);
   const groups = [...new Set(list.map((o) => o.group))];
 
+  const writeWithAi = () =>
+    startAi(async () => {
+      setAiMsg(null);
+      const r = await draftOwn(topic, skill);
+      if (r.title) setTitle(r.title);
+      if (r.text) setOwnText(r.text);
+      setAiMsg(r.text ? { ok: true, text: "Drafted by AI. Read it, change anything you like, then press “Set this task”. Nothing is sent until you do." } : { ok: false, text: r.error ?? "The AI could not write a draft. Type the task yourself below." });
+    });
+
   return (
     <form action={formAction} className="grid gap-4 rounded-3xl border-2 border-dashed border-ink/40 p-5">
       <div>
-        <p className="font-display text-lg font-bold">Set work from the library</p>
-        <p className="text-sm text-mute">Lessons, IELTS Writing questions and Speaking sets already on the website. Results come back to you by themselves: lesson scores when students press Check, IELTS answers with the AI examiner&apos;s band.</p>
+        <p className="font-display text-lg font-bold">Set work</p>
+        <p className="text-sm text-mute">
+          Pick a lesson, an IELTS Writing question or a Speaking set from the website&apos;s bank (results come back to you by themselves: lesson scores when students press Check, IELTS answers with the AI examiner&apos;s band), or make your own task.
+        </p>
       </div>
-      <div className="flex flex-wrap gap-2" role="tablist" aria-label="Kind of work">
+      <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="Kind of work">
         {(
           [
             ["lesson", "📰 Lesson"],
             ["writing", "✍️ IELTS Writing"],
             ["speaking", "🎤 IELTS Speaking"],
+            ["own", "✏️ My own task"],
           ] as const
         ).map(([k, l]) => (
           <button
@@ -83,60 +120,126 @@ export function AssignWorkForm({
             {l}
           </button>
         ))}
-      </div>
-      <div className="grid gap-3 sm:grid-cols-[1fr_2fr]">
-        <div>
-          <label className="label" htmlFor="aw-search">Search</label>
-          <input id="aw-search" className="input" value={q} onChange={(e) => setQ(e.target.value)} placeholder={kind === "lesson" ? "e.g. B1, climate, food" : "e.g. education, bar chart, hometown"} />
-        </div>
-        <div>
-          <label className="label" htmlFor="aw-item">{kind === "lesson" ? "Lesson" : kind === "writing" ? "Question" : "Speaking set"} ({list.length})</label>
-          <select id="aw-item" className="input" name="item" required value={picked} onChange={(e) => setPicked(e.target.value)}>
-            <option value="" disabled>Choose…</option>
-            {groups.map((g) => (
-              <optgroup key={g} label={g}>
-                {list.filter((o) => o.group === g).map((o) => (
-                  <option key={o.value} value={o.value}>{o.label}</option>
-                ))}
-              </optgroup>
-            ))}
-          </select>
-        </div>
-      </div>
-      <div className="grid gap-3 sm:grid-cols-3">
-        <div>
-          <label className="label" htmlFor="aw-due">Deadline (Vietnam time)</label>
-          <input id="aw-due" className="input" name="due_at" type="datetime-local" value={due} onChange={(e) => setDue(e.target.value)} />
-        </div>
-        {kind === "lesson" ? (
-          <div>
-            <label className="label" htmlFor="aw-max">Marked out of</label>
-            <input id="aw-max" className="input" name="max_score" type="number" min={1} max={100} defaultValue={10} />
-          </div>
-        ) : (
-          <p className="self-end text-sm text-mute">Marked out of 9 (the IELTS band).</p>
+        {isAdmin && (kind === "writing" || kind === "speaking") && (
+          <Link href="/admin/ielts/new" className="ml-auto text-sm font-bold text-brand-700 underline">
+            + Add a new question to the bank
+          </Link>
         )}
       </div>
-      <div>
-        <div className="flex flex-wrap items-end justify-between gap-2">
-          <label className="label" htmlFor="aw-note">Note for students</label>
-          <AiDraft
-            label="✨ Draft the note with AI"
-            disabled={!picked}
-            onDraft={async () => {
-              const r = await draft(picked, due);
-              if (r.text) setNote(r.text);
-              return r;
-            }}
-          />
-        </div>
-        <textarea id="aw-note" className="input mt-1 h-32" name="instructions" value={note} onChange={(e) => setNote(e.target.value)} placeholder="What to do, how, and what a good answer looks like. Choose a lesson or question, then press “Draft the note with AI”." />
-      </div>
+      {own ? (
+        <>
+          <input type="hidden" name="mode" value="own" />
+          <div className="space-y-2 rounded-2xl bg-paper p-4">
+            <label className="label" htmlFor="aw-topic">Topic or idea for the AI (optional)</label>
+            <div className="flex flex-wrap gap-2">
+              <input
+                id="aw-topic"
+                className="input min-w-0 flex-1"
+                value={topic}
+                maxLength={300}
+                onChange={(e) => setTopic(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") {
+                    e.preventDefault();
+                    if (topic.trim().length >= 3 && !aiBusy) writeWithAi();
+                  }
+                }}
+                placeholder="e.g. a holiday email to a friend, city vs countryside, healthy eating"
+              />
+              <button type="button" className="btn-soft shrink-0" disabled={aiBusy || topic.trim().length < 3} onClick={writeWithAi}>
+                {aiBusy ? "Writing…" : "✨ Write with AI"}
+              </button>
+            </div>
+            <p className="text-xs text-mute">The AI writes a title, the question and instructions at this class&apos;s level for the skill you choose. You check and edit everything before saving.</p>
+            {aiMsg && <p className={`rounded-xl p-2.5 text-sm font-semibold ${aiMsg.ok ? "bg-lime-100" : "bg-butter-300/60"}`}>{aiMsg.text}</p>}
+          </div>
+          <div className="grid gap-3 sm:grid-cols-4">
+            <div className="sm:col-span-2">
+              <label className="label" htmlFor="aw-title">Title</label>
+              <input id="aw-title" className="input" name="title" required maxLength={200} value={title} onChange={(e) => setTitle(e.target.value)} placeholder="e.g. Writing – An email about your weekend" />
+            </div>
+            <div>
+              <label className="label" htmlFor="aw-skill">Skill</label>
+              <select id="aw-skill" className="input" name="skill" value={skill} onChange={(e) => setSkill(e.target.value)}>
+                {OWN_SKILLS.map(([v, l]) => (
+                  <option key={v} value={v}>{l}</option>
+                ))}
+              </select>
+            </div>
+            <div>
+              <label className="label" htmlFor="aw-own-max">Marked out of</label>
+              <input id="aw-own-max" className="input" name="max_score" type="number" min={1} max={100} value={maxScore} onChange={(e) => setMaxScore(e.target.value)} />
+            </div>
+          </div>
+          <div>
+            <label className="label" htmlFor="aw-own-text">Question and instructions for students</label>
+            <textarea id="aw-own-text" className="input mt-1 h-44" name="instructions" required value={ownText} onChange={(e) => setOwnText(e.target.value)} placeholder="The question or task, what to include, how long, which materials to use…" />
+          </div>
+          <div className="grid gap-3 sm:grid-cols-3">
+            <div>
+              <label className="label" htmlFor="aw-own-due">Deadline (Vietnam time)</label>
+              <input id="aw-own-due" className="input" name="due_at" type="datetime-local" value={due} onChange={(e) => setDue(e.target.value)} />
+            </div>
+            <p className="self-end text-sm text-mute sm:col-span-2">Students hand in their work on the task page; you mark it and write feedback.</p>
+          </div>
+        </>
+      ) : (
+        <>
+          <div className="grid gap-3 sm:grid-cols-[1fr_2fr]">
+            <div>
+              <label className="label" htmlFor="aw-search">Search</label>
+              <input id="aw-search" className="input" value={q} onChange={(e) => setQ(e.target.value)} placeholder={kind === "lesson" ? "e.g. B1, climate, food" : "e.g. education, bar chart, hometown"} />
+            </div>
+            <div>
+              <label className="label" htmlFor="aw-item">{kind === "lesson" ? "Lesson" : kind === "writing" ? "Question" : "Speaking set"} ({list.length})</label>
+              <select id="aw-item" className="input" name="item" required value={picked} onChange={(e) => setPicked(e.target.value)}>
+                <option value="" disabled>Choose…</option>
+                {groups.map((g) => (
+                  <optgroup key={g} label={g}>
+                    {list.filter((o) => o.group === g).map((o) => (
+                      <option key={o.value} value={o.value}>{o.label}</option>
+                    ))}
+                  </optgroup>
+                ))}
+              </select>
+            </div>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-3">
+            <div>
+              <label className="label" htmlFor="aw-due">Deadline (Vietnam time)</label>
+              <input id="aw-due" className="input" name="due_at" type="datetime-local" value={due} onChange={(e) => setDue(e.target.value)} />
+            </div>
+            {kind === "lesson" ? (
+              <div>
+                <label className="label" htmlFor="aw-max">Marked out of</label>
+                <input id="aw-max" className="input" name="max_score" type="number" min={1} max={100} defaultValue={10} />
+              </div>
+            ) : (
+              <p className="self-end text-sm text-mute">Marked out of 9 (the IELTS band).</p>
+            )}
+          </div>
+          <div>
+            <div className="flex flex-wrap items-end justify-between gap-2">
+              <label className="label" htmlFor="aw-note">Note for students</label>
+              <AiDraft
+                label="✨ Draft the note with AI"
+                disabled={!picked}
+                onDraft={async () => {
+                  const r = await draft(picked, due);
+                  if (r.text) setNote(r.text);
+                  return r;
+                }}
+              />
+            </div>
+            <textarea id="aw-note" className="input mt-1 h-32" name="instructions" value={note} onChange={(e) => setNote(e.target.value)} placeholder="What to do, how, and what a good answer looks like. Choose a lesson or question, then press “Draft the note with AI”." />
+          </div>
+        </>
+      )}
       <div className="flex flex-wrap items-center gap-4">
         <label className="flex items-center gap-2 text-sm font-semibold">
           <input type="checkbox" name="email" className="h-4 w-4" /> Also email it to students who have an email address
         </label>
-        <button className="btn ml-auto" disabled={pending || !picked}>{pending ? "Setting…" : "Set this task"}</button>
+        <button className="btn ml-auto" disabled={pending || (own ? !title.trim() || !ownText.trim() : !picked)}>{pending ? "Setting…" : "Set this task"}</button>
       </div>
       {state?.ok && <p className="rounded-xl bg-lime-100 p-3 text-sm font-semibold">✓ {state.ok}</p>}
       {state?.error && <p className="rounded-xl bg-rose-100 p-3 text-sm font-semibold">{state.error}</p>}

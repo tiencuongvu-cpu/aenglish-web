@@ -83,6 +83,45 @@ Write 60–110 words: one friendly opening line, 3–4 clear steps (as short sen
   return r ? { text: r.data.text.trim(), ai: true } : { text: fallback(), ai: false };
 }
 
+const OwnTaskSchema = z.object({
+  title: z.string().min(3).max(120),
+  question: z.string().min(10).max(1800),
+  instructions: z.string().min(10).max(1200),
+});
+
+const OWN_TASK_HINT: Record<string, string> = {
+  writing: "a writing question (IELTS Writing Task 2 style for B2 and above, a short email, story or opinion paragraph for lower levels) with the word count",
+  speaking: "4–6 speaking questions on the topic that students answer aloud and record, from easy to harder",
+  reading: "a short reading text you write yourself (100–180 words, at the class level) followed by 4–5 questions (True/False/Not Given or short answers)",
+  listening: "a listening task: students find or are given a short audio or video on the topic (write [link] where the teacher will paste it), then 4–5 questions to answer while listening",
+};
+
+/**
+ * "My own task" on the class page: the AI drafts a title, the question and instructions on the
+ * teacher's topic at the class level. No ready-made text: without the AI the teacher simply types it.
+ */
+export async function draftOwnTask(o: { topic: string; skill: string; className: string; classLevel: string; teacher: string }): Promise<{ title?: string; text?: string; ai: boolean; error?: string }> {
+  const providers = aiProviders({ gemini: 2500, groq: 1400 });
+  if (!providers.length) return { ai: false, error: "The AI is not set up on this server, so nothing was written. Type the task yourself in the boxes below." };
+  if (!takeBudget("class-own-task", Number(process.env.CLASS_AI_DAILY_LIMIT ?? 60))) return { ai: false, error: "Today's AI limit is used up, so nothing was written. Type the task yourself, or try again tomorrow." };
+  const r = await askJson({
+    feature: "class-own-task",
+    system: SYSTEM,
+    user: `Write a homework task a teacher sets for an English class. Write everything yourself; do not copy any published exam or textbook material.
+Class: ${o.className} (CEFR level ${o.classLevel}). Teacher: ${o.teacher || "the teacher"}. Skill: ${SKILL_LABEL[o.skill] ?? o.skill}.
+The teacher's topic or idea: """${o.topic.slice(0, 300)}"""
+"title": a short task title (max 10 words).
+"question": ${OWN_TASK_HINT[o.skill] ?? OWN_TASK_HINT.writing}. Use language at level ${o.classLevel}. Put each question on a new line.
+"instructions": 40–80 words to the students ("you"): what to do, how to hand it in on the task page, and what a good answer includes.
+Return {"title":"","question":"","instructions":""}.`,
+    schema: OwnTaskSchema,
+    providers,
+    timeoutMs: 30_000,
+  });
+  if (!r) return { ai: false, error: "The AI is busy right now, so nothing was written. Type the task yourself, or try again in a minute." };
+  return { title: r.data.title.trim(), text: `${r.data.question.trim()}\n\n${r.data.instructions.trim()}`, ai: true };
+}
+
 export type FeedbackContext = {
   task: TaskInfo;
   student: string;

@@ -4,20 +4,21 @@ import AppHeader from "@/components/AppHeader";
 import { SkillBars } from "@/components/Charts";
 import ConfirmButton from "@/components/ConfirmButton";
 import MaterialUpload from "@/components/MaterialUpload";
-import { AddStudentForm, ImportStudentsForm } from "@/components/StudentForms";
+import { AddStudentForm, ImportStudentsForm, PickStudentsForm } from "@/components/StudentForms";
 import { requireRole } from "@/lib/auth";
 import { getPrompt } from "@/lib/writing";
 import { setTitle } from "@/lib/speaking";
 import { AssignWorkForm } from "@/components/ClassWork";
 import { libraryOptions } from "@/lib/class-work";
-import { aiTaskNote, assignWork } from "../../class-work-actions";
+import { aiOwnTask, aiTaskNote, assignWork } from "../../class-work-actions";
+import { studentCandidates } from "@/lib/class-roster";
 import { PulseTable } from "@/components/progress/StudyCards";
 import { lastSeen as lastSeenText, loadPulse, quietFor } from "@/lib/progress/study";
 import { fmtDate, initials, levelColor, SKILL_COLOR, SKILL_LABEL, SKILLS } from "@/lib/format";
 import {
+  addExistingStudents,
   addLinkMaterial,
   addStudent,
-  createAssignment,
   deleteClass,
   deleteMaterial,
   deleteStudent,
@@ -69,6 +70,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
     : { data: [] };
   const speaking = (speakingRows ?? []) as { id: string; user_id: string; mode: string; set_id: string; overall: number; created_at: string }[];
   const pulse = await loadPulse(supabase, students);
+  const picker = await studentCandidates(supabase, id);
   const quietIds = new Set(pulse.filter((r) => quietFor(r)).map((r) => r.id));
   const pulseBy = new Map(pulse.map((r) => [r.id, r]));
   const nameOf = new Map(students.map((s) => [s.id, s.full_name]));
@@ -228,35 +230,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             })}
             {!tasks.length && <li className="text-mute">No tasks yet.</li>}
           </ul>
-          <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} options={await libraryOptions(cls.level)} />
-          <form action={createAssignment.bind(null, id)} className="grid gap-3 rounded-3xl border-2 border-dashed border-ink/40 p-5 sm:grid-cols-4">
-            <p className="font-display text-lg font-bold sm:col-span-4">Or set your own task</p>
-            <div className="sm:col-span-2">
-              <label className="label">Title</label>
-              <input className="input" name="title" required placeholder="e.g. Writing Task 2 – Online learning" />
-            </div>
-            <div>
-              <label className="label">Skill</label>
-              <select className="input" name="skill" defaultValue="writing">
-                {SKILLS.map((k) => (
-                  <option key={k} value={k}>{SKILL_LABEL[k]}</option>
-                ))}
-              </select>
-            </div>
-            <div>
-              <label className="label">Marked out of</label>
-              <input className="input" name="max_score" type="number" min={1} defaultValue={9} />
-            </div>
-            <div className="sm:col-span-3">
-              <label className="label">Instructions</label>
-              <textarea className="input h-24" name="instructions" placeholder="The task, what to include, which materials to use…" />
-            </div>
-            <div>
-              <label className="label">Deadline (Vietnam time)</label>
-              <input className="input" name="due_at" type="datetime-local" />
-              <button className="btn mt-3 w-full">Set task</button>
-            </div>
-          </form>
+          <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} draftOwn={aiOwnTask.bind(null, id)} options={await libraryOptions(cls.level)} isAdmin={profile.role === "admin"} />
         </section>
 
         {/* Students */}
@@ -308,7 +282,14 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             ))}
             {!students.length && <li className="py-3 text-mute">No students yet. Share the class code, or add students below.</li>}
           </ul>
-          <div className="space-y-5 rounded-3xl bg-paper p-5">
+          <div className="rounded-3xl bg-paper p-5">
+            <PickStudentsForm action={addExistingStudents.bind(null, id)} candidates={picker.list} more={picker.more} />
+          </div>
+          <div className="space-y-5 rounded-3xl border-2 border-dashed border-ink/40 p-5">
+            <div>
+              <p className="font-display text-lg font-bold">New student</p>
+              <p className="text-sm text-mute">Make an account with a username and password (or many at once), and it joins this class straight away.</p>
+            </div>
             <AddStudentForm action={addStudent.bind(null, id)} />
             <ImportStudentsForm action={importStudents.bind(null, id)} />
           </div>
@@ -322,7 +303,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               Everything your students did on the <Link href="/writing" className="font-semibold underline">IELTS Writing</Link> and <Link href="/speaking" className="font-semibold underline">IELTS Speaking</Link> pages, with estimated bands (average of the last 5). Open a student for their AI summary and to write notes.
             </p>
           </div>
-          <p className="rounded-2xl bg-paper p-3 text-sm">To set an IELTS Writing question, a Speaking set or a mock test as homework, use <a href="#tasks" className="font-bold underline">Set work from the library</a> in Tasks.</p>
+          <p className="rounded-2xl bg-paper p-3 text-sm">To set an IELTS Writing question, a Speaking set or a mock test as homework, use <a href="#tasks" className="font-bold underline">Set work</a> in Tasks.</p>
           {ieltsBy.length ? (
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm">

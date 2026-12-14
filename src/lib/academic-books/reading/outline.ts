@@ -1,5 +1,13 @@
 /** Academic IELTS Reading: the full plan of the book. */
 import type { BookOutline, LangChapterBody, OutlineChapter } from "../types";
+import { DIAGRAMS_SHORT } from "./ch14-diagrams-short";
+import { COMPLETION } from "./ch13-completion";
+import { MULTIPLE_CHOICE } from "./ch12-multiple-choice";
+import { FEATURES_ENDINGS } from "./ch11-features-endings";
+import { MATCHING_INFO } from "./ch10-matching-info";
+import { HEADINGS } from "./ch09-headings";
+import { YNNG } from "./ch08-ynng";
+import { TFNG } from "./ch07-tfng";
 import { ARGUMENT } from "./ch06-argument";
 import { PRECISE } from "./ch05-precise";
 import { PARAPHRASE } from "./ch04-paraphrase";
@@ -68,14 +76,14 @@ export const READING: BookOutline = {
       title: "Question types",
       blurb: "Each question type: what it tests, the method, a worked example and practice.",
       chapters: [
-        ch(7, "True, False, Not Given", "Facts in the passage: agree, contradict or not there at all.", [["R-08", "True, False, Not Given"], ["R-09", "False or Not Given?"]]),
-        ch(8, "Yes, No, Not Given", "The writer's claims and opinions, not the facts.", [["R-10", "Yes, No, Not Given"]]),
-        ch(9, "Matching headings", "The main idea of each paragraph, not its details.", [["R-11", "Matching headings"]]),
-        ch(10, "Matching information", "Which paragraph contains a detail, in any order.", [["R-12", "Matching information to paragraphs"]]),
-        ch(11, "Matching features and sentence endings", "People to ideas, and the grammar and meaning of a sentence's end.", [["R-13", "Matching features"], ["R-14", "Matching sentence endings"]]),
-        ch(12, "Multiple choice", "One answer from four, and questions about the whole passage.", [["R-15", "Multiple choice on details"], ["R-16", "The writer's purpose and the best title"]]),
-        ch(13, "Completion questions", "Sentences, summaries, notes, tables and flow-charts.", [["R-17", "Sentence and summary completion"], ["R-18", "Summaries with a word list"], ["R-19", "Notes, tables and flow-charts"]]),
-        ch(14, "Diagrams and short answers", "Labelling a diagram, and answering in a few words.", [["R-20", "Diagram labelling"], ["R-21", "Short-answer questions"]]),
+        ch(7, "True, False, Not Given", "Facts in the passage: agree, contradict or not there at all.", [["R-08", "True, False, Not Given"], ["R-09", "False or Not Given?"]], TFNG),
+        ch(8, "Yes, No, Not Given", "The writer's claims and opinions, not the facts.", [["R-10", "Yes, No, Not Given"]], YNNG),
+        ch(9, "Matching headings", "The main idea of each paragraph, not its details.", [["R-11", "Matching headings"]], HEADINGS),
+        ch(10, "Matching information", "Which paragraph contains a detail, in any order.", [["R-12", "Matching information to paragraphs"]], MATCHING_INFO),
+        ch(11, "Matching features and sentence endings", "People to ideas, and the grammar and meaning of a sentence's end.", [["R-13", "Matching features"], ["R-14", "Matching sentence endings"]], FEATURES_ENDINGS),
+        ch(12, "Multiple choice", "One answer from four, and questions about the whole passage.", [["R-15", "Multiple choice on details"], ["R-16", "The writer's purpose and the best title"]], MULTIPLE_CHOICE),
+        ch(13, "Completion questions", "Sentences, summaries, notes, tables and flow-charts.", [["R-17", "Sentence and summary completion"], ["R-18", "Summaries with a word list"], ["R-19", "Notes, tables and flow-charts"]], COMPLETION),
+        ch(14, "Diagrams and short answers", "Labelling a diagram, and answering in a few words.", [["R-20", "Diagram labelling"], ["R-21", "Short-answer questions"]], DIAGRAMS_SHORT),
       ],
     },
     {

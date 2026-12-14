@@ -98,14 +98,25 @@ export function ExerciseBlock({ ex, id }: { ex: Exercise; id: string }) {
 export function answersOf(ex: Exercise): string[] {
   switch (ex.kind) {
     case "choice":
-      return ex.items.map((it) => `${LETTER[it.answer]} (${it.options[it.answer]})`);
+      return ex.items.map(
+        (it) => `${LETTER[it.answer]} (${it.options[it.answer]})`,
+      );
     case "tfng":
       return ex.items.map((it) => it.answer);
     case "headings":
-      return ex.items.map((it) => `${ROMAN[it.answer]} (${ex.headings[it.answer]})`);
+      return ex.items.map(
+        (it) => `${ROMAN[it.answer]} (${ex.headings[it.answer]})`,
+      );
     case "gaps":
       return ex.items.map((it) =>
-        [...it.matchAll(/\[\[(.+?)\]\]/g)].map((m) => m[1].split("|").map((a) => a.trim()).join(" / ")).join("; "),
+        [...it.matchAll(/\[\[(.+?)\]\]/g)]
+          .map((m) =>
+            m[1]
+              .split("|")
+              .map((a) => a.trim())
+              .join(" / "),
+          )
+          .join("; "),
       );
     case "open":
       return ex.items.map((it) => it.answer);

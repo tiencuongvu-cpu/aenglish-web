@@ -128,7 +128,24 @@ export type FeedbackContext = {
   answer: string;
   examiner: string; // AI examiner summary / bands for IELTS answers
   current: string; // what the teacher has typed so far
+  /** How the hand-in compares with the deadline, from deadlineNote(). Empty = no deadline. */
+  timing?: string;
 };
+
+/** "on time" / "late" wording for a hand-in, in whole hours or days (Vu, 14 Dec 2026). */
+export function deadlineNote(dueAt: string | null | undefined, submittedAt: string | null | undefined): { text: string; late: boolean | null } {
+  if (!dueAt) return { text: "", late: null };
+  if (!submittedAt) return { text: "Not handed in yet.", late: null };
+  const diff = new Date(submittedAt).getTime() - new Date(dueAt).getTime();
+  const span = (ms: number) => {
+    const h = Math.round(Math.abs(ms) / 3_600_000);
+    if (h < 1) return "less than an hour";
+    if (h < 48) return `${h} hour${h === 1 ? "" : "s"}`;
+    const d = Math.round(h / 24);
+    return `${d} days`;
+  };
+  return diff > 0 ? { text: `Handed in ${span(diff)} after the deadline (late).`, late: true } : { text: `Handed in on time, ${span(diff)} before the deadline.`, late: false };
+}
 
 /** A feedback comment the teacher can edit: praise, one or two things to improve, one next step. */
 export async function draftFeedback(c: FeedbackContext): Promise<{ text: string; ai: boolean }> {
@@ -144,7 +161,8 @@ export async function draftFeedback(c: FeedbackContext): Promise<{ text: string;
           : c.task.kind === "lesson"
             ? "Next step: redo the exercises you got wrong and learn the key words with their example sentences."
             : "Next step: read my comments carefully and try the task again.";
-    return [opener, c.examiner ? `The AI examiner says: ${c.examiner.split(/(?<=\.)\s/)[0]}` : "", next].filter(Boolean).join(" ");
+    const timing = !c.timing ? "" : c.timing.includes("(late)") ? "This came in after the deadline, so please plan your time so the next task arrives on time." : c.timing.startsWith("Handed in on time") ? "Thank you for handing it in on time." : "";
+    return [opener, timing, c.examiner ? `The AI examiner says: ${c.examiner.split(/(?<=\.)\s/)[0]}` : "", next].filter(Boolean).join(" ");
   };
   const providers = aiProviders({ gemini: 2000, groq: 1000 });
   if (!providers.length || !takeBudget("class-feedback", Number(process.env.CLASS_AI_DAILY_LIMIT ?? 60))) return { text: fallback(), ai: false };
@@ -154,10 +172,11 @@ export async function draftFeedback(c: FeedbackContext): Promise<{ text: string;
     user: `Write the teacher's feedback comment to a student, addressed to them ("you"), first name ${first}.
 Task: ${c.task.what.slice(0, 900)}
 Score: ${c.score ?? "not marked yet"} out of ${c.max}.
+Deadline: ${c.timing || "no deadline was set"}
 ${c.examiner ? `The AI examiner's marking: ${c.examiner.slice(0, 1500)}` : ""}
 The student's work: """${c.answer.slice(0, 2500) || "(not shown)"}"""
 ${c.current.trim() ? `The teacher has already written: """${c.current.slice(0, 600)}""" Keep its ideas and improve it.` : ""}
-Write 50–100 words: specific praise (quote one good thing if you can), the one or two most important things to improve (with a short example of a better version where useful), and one clear next step. Be honest and kind; do not repeat the score. Return {"text":""}.`,
+Write 50–100 words: specific praise (quote one good thing if you can), the one or two most important things to improve (with a short example of a better version where useful), and one clear next step. If there was a deadline, add one short sentence on how they met it (thank them for being on time, or kindly say it was late and how late, and how to plan better). Be honest and kind; do not repeat the score. Return {"text":""}.`,
     schema: NoteSchema,
     providers,
     timeoutMs: 30_000,

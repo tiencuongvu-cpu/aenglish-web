@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useActionState, useMemo, useState, useTransition } from "react";
+import { useActionState, useEffect, useMemo, useState, useTransition } from "react";
 
 type Result = { ok?: string; error?: string } | undefined;
 type Draft = { text?: string; ai?: boolean; error?: string };
@@ -66,6 +66,8 @@ export function AssignWorkForm({
   const [q, setQ] = useState("");
   const [picked, setPicked] = useState("");
   const [due, setDue] = useState("");
+  // Start every task with a deadline (one week ahead, 9 PM Vietnam time); the teacher can change or clear it.
+  useEffect(() => setDue((d) => d || defaultDue()), []);
   const [note, setNote] = useState("");
   // My own task
   const [title, setTitle] = useState("");
@@ -182,6 +184,7 @@ export function AssignWorkForm({
             <div>
               <label className="label" htmlFor="aw-own-due">Deadline (Vietnam time)</label>
               <input id="aw-own-due" className="input" name="due_at" type="datetime-local" value={due} onChange={(e) => setDue(e.target.value)} />
+              <DueQuick set={setDue} />
             </div>
             <p className="self-end text-sm text-mute sm:col-span-2">Students hand in their work on the task page; you mark it and write feedback.</p>
           </div>
@@ -211,6 +214,7 @@ export function AssignWorkForm({
             <div>
               <label className="label" htmlFor="aw-due">Deadline (Vietnam time)</label>
               <input id="aw-due" className="input" name="due_at" type="datetime-local" value={due} onChange={(e) => setDue(e.target.value)} />
+              <DueQuick set={setDue} />
             </div>
             {kind === "lesson" ? (
               <div>
@@ -303,5 +307,30 @@ export function ActionButton({ run, children, className = "btn-soft", confirmTex
       {res?.ok && <span className="text-xs font-semibold text-lime-700">✓ {res.ok}</span>}
       {res?.error && <span className="text-xs font-semibold text-rose-500">{res.error}</span>}
     </span>
+  );
+}
+
+/** "YYYY-MM-DDTHH:mm" in Vietnam time, `days` from today at 21:00. */
+function defaultDue(days = 7) {
+  const vn = new Date(Date.now() + 7 * 3_600_000 + days * 86_400_000);
+  return `${vn.toISOString().slice(0, 10)}T21:00`;
+}
+
+function DueQuick({ set }: { set: (v: string) => void }) {
+  return (
+    <div className="mt-1.5 flex flex-wrap gap-1.5 text-xs">
+      {[
+        ["3 days", 3],
+        ["1 week", 7],
+        ["2 weeks", 14],
+      ].map(([label, d]) => (
+        <button key={label} type="button" className="chip" onClick={() => set(defaultDue(Number(d)))}>
+          {label}
+        </button>
+      ))}
+      <button type="button" className="chip" onClick={() => set("")}>
+        No deadline
+      </button>
+    </div>
   );
 }

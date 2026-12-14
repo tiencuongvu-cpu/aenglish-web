@@ -17,7 +17,12 @@ async function getPost(slug: string) {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const post = await getPost((await params).slug);
-  return { title: post?.title ?? "Lesson", description: post?.excerpt };
+  return {
+    title: post?.title ?? "Lesson",
+    description: post?.excerpt,
+    // og:title/description for shared links (the picture comes from ./opengraph-image.tsx)
+    openGraph: { title: post?.title ?? "Lesson", description: post?.excerpt, type: "article", siteName: "Aenglish", locale: "en_GB" },
+  };
 }
 
 export default async function PostPage({ params }: { params: Promise<{ slug: string }> }) {

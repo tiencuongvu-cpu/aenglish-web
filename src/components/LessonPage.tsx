@@ -12,6 +12,7 @@ import { publishedPosts } from "@/lib/content/cache";
 import { TOPIC_LABEL, topicsOf } from "@/lib/topics";
 import { exercisesOf } from "@/lib/progress/study";
 import { LessonProgressProvider, LessonScoreCard } from "@/components/progress/LessonProgress";
+import ShareLesson from "@/components/ShareLesson";
 import StoryPracticeLoader from "@/components/story-practice/StoryPracticeLoader";
 
 async function getRelated(post: Post) {
@@ -75,6 +76,7 @@ export default async function LessonPage({ post }: { post: Post }) {
                 <p className="mt-5 text-sm font-semibold text-mute">Aenglish · {postDate(post)}</p>
               </div>
             )}
+            {post.published && <ShareLesson path={`/library/${post.slug}`} title={post.title} className="mt-6" />}
           </div>
         </header>
 

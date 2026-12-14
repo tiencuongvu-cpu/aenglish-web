@@ -1,0 +1,80 @@
+import Link from "next/link";
+import { membersGate } from "@/components/MembersOnly";
+import SiteFooter from "@/components/SiteFooter";
+import SiteHeader from "@/components/SiteHeader";
+import { RecentTests } from "@/components/tests/History";
+import { LISTENING_TESTS, READING_TESTS } from "@/lib/ielts-tests";
+import { listeningMinutes } from "@/lib/ielts-tests/audio";
+
+export const metadata = {
+  title: "IELTS Academic Reading and Listening practice tests",
+  description: "Full-length IELTS Academic Reading and Listening practice tests, written for A* English, with natural UK and US voices, instant band scores and an explanation for every answer.",
+};
+
+export default async function TestsHub() {
+  const gate = await membersGate("Tests");
+  if (gate) return gate;
+  const names = Object.fromEntries([...READING_TESTS, ...LISTENING_TESTS].map((t) => [t.id, t.title]));
+  return (
+    <>
+      <SiteHeader />
+      <main>
+        <section className="border-b border-line bg-brand-600 text-white">
+          <div className="container-x grid gap-8 py-10 sm:py-14 lg:grid-cols-[1.4fr_1fr] lg:items-center">
+            <div>
+              <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">IELTS Academic · Reading & Listening</p>
+              <h1 className="mt-3 font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">Full tests. Real timing. Every answer explained.</h1>
+              <p className="mt-4 max-w-xl text-lg text-white/85">
+                40 questions per test, the same question types as the real exam, and your band the moment you finish. After marking you see the exact words in the passage or recording that give each answer.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <a href="#listening" className="btn btn-accent btn-lg">Listening tests</a>
+                <a href="#reading" className="btn btn-white btn-lg">Reading tests</a>
+              </div>
+            </div>
+            <div className="rounded-3xl bg-white p-5 text-ink">
+              <div className="flex items-center justify-between gap-3">
+                <p className="font-display text-xl font-extrabold">My recent tests</p>
+                <Link href="/tests/progress" className="text-sm font-bold text-brand-600">Dashboard →</Link>
+              </div>
+              <div className="mt-3"><RecentTests names={names} /></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="listening" className="container-x scroll-mt-24 py-10">
+          <p className="eyebrow">Listening · 4 parts · 40 questions</p>
+          <h2 className="h2 mt-1">Listening tests</h2>
+          <p className="mt-1 max-w-2xl text-ink-2">Voices from the UK and the US, a phone call, a talk, a discussion and a lecture, with reading time before each set of questions, as in the real test.</p>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {LISTENING_TESTS.map((t) => (
+              <Link key={t.id} href={`/tests/listening/${t.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">
+                <p className="flex items-center justify-between text-sm font-bold text-mute"><span>{t.level}</span><span>about {listeningMinutes(t)} min</span></p>
+                <p className="mt-1 font-display text-2xl font-extrabold">🎧 {t.title}</p>
+                <ol className="mt-2 list-decimal space-y-0.5 pl-5 text-sm text-ink-2">{t.topics.map((x) => <li key={x}>{x}</li>)}</ol>
+                <span className="btn btn-accent mt-4">Start the test</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        <section id="reading" className="container-x scroll-mt-24 pb-12">
+          <p className="eyebrow">Academic Reading · 3 passages · 60 minutes</p>
+          <h2 className="h2 mt-1">Reading tests</h2>
+          <p className="mt-1 max-w-2xl text-ink-2">Three long passages from science, society and ideas, with True/False/Not Given, matching headings, summaries and more. The clock stops at 60 minutes.</p>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {READING_TESTS.map((t) => (
+              <Link key={t.id} href={`/tests/reading/${t.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">
+                <p className="flex items-center justify-between text-sm font-bold text-mute"><span>{t.level}</span><span>60 min</span></p>
+                <p className="mt-1 font-display text-2xl font-extrabold">📖 {t.title}</p>
+                <ol className="mt-2 list-decimal space-y-0.5 pl-5 text-sm text-ink-2">{t.topics.map((x) => <li key={x}>{x}</li>)}</ol>
+                <span className="btn mt-4">Start the test</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      </main>
+      <SiteFooter />
+    </>
+  );
+}

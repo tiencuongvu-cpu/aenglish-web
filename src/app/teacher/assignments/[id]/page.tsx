@@ -1,3 +1,4 @@
+import { createClient } from "@/lib/supabase/server";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
@@ -11,6 +12,13 @@ import { ieltsHref } from "@/lib/ielts-links";
 import { ActionButton, TaskNoteEditor } from "@/components/ClassWork";
 import { deadlineNote } from "@/lib/class-work";
 import { aiFeedback, aiNoteForTask, emailFeedback, emailTask, saveTaskNote } from "../../class-work-actions";
+
+export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  const supabase = await createClient();
+  const { data } = await supabase.from("assignments").select("title").eq("id", id).maybeSingle();
+  return { title: data?.title ? `${data.title} · Marking` : "Marking", robots: { index: false } };
+}
 
 export default async function AssignmentMarking({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;

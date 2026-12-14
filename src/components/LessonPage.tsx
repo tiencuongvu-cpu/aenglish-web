@@ -12,6 +12,7 @@ import { publishedPosts } from "@/lib/content/cache";
 import { TOPIC_LABEL, topicsOf } from "@/lib/topics";
 import { exercisesOf } from "@/lib/progress/study";
 import { LessonProgressProvider, LessonScoreCard } from "@/components/progress/LessonProgress";
+import StoryPracticeLoader from "@/components/story-practice/StoryPracticeLoader";
 
 async function getRelated(post: Post) {
   const list = (await publishedPosts()).filter((p) => p.id !== post.id).slice(0, 60);
@@ -85,6 +86,7 @@ export default async function LessonPage({ post }: { post: Post }) {
                 <ListenBar text={listenText} />
               </div>
             )}
+            {post.kind === "news" && listenText && <StoryPracticeLoader text={listenText} />}
             <LessonBody blocks={blocks} dropCap={post.kind === "news"} letters={post.kind === "news"} />
           </article>
 

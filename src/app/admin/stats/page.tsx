@@ -15,7 +15,7 @@ const KIND_NAMES: [string, string][] = [
   ["speaking", "IELTS Speaking"],
   ["pig", "Pig Talk"],
   ["review", "Word review"],
-  ["game", "Word Match"],
+  ["game", "Word of the Week"],
   ["level", "Level check"],
 ];
 

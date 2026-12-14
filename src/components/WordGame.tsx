@@ -48,6 +48,7 @@ export default function WordGame() {
   const [error, setError] = useState<string | null>(null);
   const [flash, setFlash] = useState<string | null>(null);
   const [shared, setShared] = useState<string | null>(null);
+  const [kept, setKept] = useState<"idle" | "saving" | "saved" | string>("idle"); // "Save to My words"
   const [loadKey, setLoadKey] = useState(0); // bump to load the game again (a new week started)
   const flashTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -150,6 +151,18 @@ export default function WordGame() {
     return () => window.removeEventListener("keydown", onKey);
   }, [press]);
 
+  async function keepWord() {
+    if (!game.answer) return;
+    setKept("saving");
+    try {
+      const res = await fetch("/api/words", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "add", slug: game.answer.slug, word: game.answer.word }) });
+      const data = await res.json().catch(() => ({}));
+      setKept(res.ok ? "saved" : (data.error ?? "The word could not be saved."));
+    } catch {
+      setKept("No connection: the word was not saved.");
+    }
+  }
+
   async function share() {
     if (!info) return;
     const text = shareText(info.number, game.marks, game.solved, `${SITE}/word-game`);
@@ -238,7 +251,18 @@ export default function WordGame() {
           <div className="mt-5 flex flex-wrap justify-center gap-3">
             <button type="button" className="btn btn-accent" onClick={share}>Share</button>
             <Link href={`/library/${game.answer.slug}`} className="btn-ghost">Read the lesson</Link>
+            {game.saved && kept !== "saved" && (
+              <button type="button" className="btn-ghost" onClick={keepWord} disabled={kept === "saving"}>
+                {kept === "saving" ? "Saving…" : "☆ Save to My words"}
+              </button>
+            )}
           </div>
+          {kept === "saved" && (
+            <p className="mt-3 text-sm font-bold text-lime-700" aria-live="polite">
+              ★ Saved. Review it in <Link href="/student/words" className="underline">My words</Link>.
+            </p>
+          )}
+          {kept !== "idle" && kept !== "saving" && kept !== "saved" && <p className="mt-3 text-sm font-bold text-rose-600" aria-live="polite">{kept}</p>}
           {shared && (shared.startsWith("Copied") ? <p className="mt-3 text-sm font-bold text-lime-700" aria-live="polite">{shared}</p> : <textarea readOnly className="input mt-3 h-40 text-sm" value={shared} aria-label="Your result to copy" />)}
           <p className="mt-5 text-sm text-mute">
             {game.saved ? "Saved to your study days." : "A new word every Monday. Students who log in get this game counted in their study streak."}

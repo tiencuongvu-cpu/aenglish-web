@@ -26,7 +26,7 @@ export default function WordGamePage() {
             <WordGame />
           </div>
           <p className="mt-8 text-center text-sm font-semibold text-mute">
-            Want more words? <Link href="/library?type=news" className="text-brand-600 underline decoration-2 underline-offset-4 hover:text-brand-700">Read this week&apos;s news lessons</Link>.
+            Want more words? <Link href="/library?type=news" className="text-brand-600 underline decoration-2 underline-offset-4 hover:text-brand-700">Read this week&apos;s news lessons</Link> or <Link href="/play" className="text-brand-600 underline decoration-2 underline-offset-4 hover:text-brand-700">talk about them with Pig Talk</Link>.
           </p>
         </div>
       </main>

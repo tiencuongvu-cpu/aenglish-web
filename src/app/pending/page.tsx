@@ -34,7 +34,8 @@ export default async function PendingPage() {
         {!rejected && student && (
           <p className="text-sm text-mute">
             While you wait, take the <Link href="/level-test" className="font-bold text-brand-700 underline">level check</Link>: your teacher sees the result and can put you in the right class. The{" "}
-            <Link href="/library" className="font-bold text-brand-700 underline">free lessons</Link> are open to everyone.
+            <Link href="/library" className="font-bold text-brand-700 underline">free lessons</Link> and the{" "}
+            <Link href="/word-game" className="font-bold text-brand-700 underline">Word of the Week</Link> game are open to everyone.
             <LevelSync />
           </p>
         )}

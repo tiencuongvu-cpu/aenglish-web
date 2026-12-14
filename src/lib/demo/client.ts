@@ -17,6 +17,9 @@ import {
   FX_PROFILES,
   FX_SUBMISSIONS,
 } from "./fixtures";
+import { C2 } from "./fixtures";
+
+const T = (n: number) => `d0000000-0000-4000-8000-00000000000${n}`;
 
 type Row = Record<string, unknown>;
 const DEMO_STUDENT_EMAILS: Record<string, string> = { minhanh: "minhanh.nguyen@example.com", ducthang: "thang.tran@example.com" };
@@ -28,9 +31,11 @@ function db(): Record<string, Row[]> {
     // `email` is the sign-in (auth) email; username accounts have none (the internal address is used).
     // contact_email = "Email for tasks and messages": two username students already added one, so the
     // task emails and the weekly story email can be tried; the other username students have none yet.
-    profiles: FX_PROFILES.map((p) => ({ ...p, contact_email: DEMO_STUDENT_EMAILS[p.username ?? ""] ?? null, created_at: iso(-24 * 20) })),
+    profiles: FX_PROFILES.map((p) => ({ ...p, contact_email: DEMO_STUDENT_EMAILS[p.username ?? ""] ?? null, can_create_classes: true, is_test: false, created_at: iso(-24 * 20) })),
     classes: FX_CLASSES.map((c) => ({ ...c, created_at: iso(-24 * 20) })),
     class_members: FX_MEMBERS.map((m) => ({ ...m, joined_at: iso(-24 * 19) })),
+    // Trần Thu Hà helps An mark the Speaking Club (a "marking only" teacher, migration 012).
+    class_teachers: [{ class_id: C2, teacher_id: T(2), role: "marking", added_by: T(1), added_at: iso(-24 * 5) }],
     materials: FX_MATERIALS.map((m) => ({
       ...m,
       storage_path: m.kind === "file" ? `${m.class_id}/sample.pdf` : null,
@@ -173,7 +178,7 @@ function demoPens(): Row[] {
 }
 
 /** Primary keys, for upserts and new rows. */
-const PK: Record<string, string> = { lesson_results: "student_id,slug", study_log: "student_id,day,kind,ref", pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id", email_prefs: "student_id", word_bank: "student_id,word" };
+const PK: Record<string, string> = { lesson_results: "student_id,slug", study_log: "student_id,day,kind,ref", pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id", class_teachers: "class_id,teacher_id", email_prefs: "student_id", word_bank: "student_id,word" };
 
 // relation name -> [table, local key, foreign key, one|many]
 const REL: Record<string, Record<string, [string, string, string, "one" | "many"]>> = {
@@ -182,7 +187,9 @@ const REL: Record<string, Record<string, [string, string, string, "one" | "many"
     class_members: ["class_members", "id", "class_id", "many"],
     assignments: ["assignments", "id", "class_id", "many"],
     profiles: ["profiles", "teacher_id", "id", "one"],
+    class_teachers: ["class_teachers", "id", "class_id", "many"],
   },
+  class_teachers: { classes: ["classes", "class_id", "id", "one"], profiles: ["profiles", "teacher_id", "id", "one"] },
   assignments: { submissions: ["submissions", "id", "assignment_id", "many"], classes: ["classes", "class_id", "id", "one"] },
   submissions: { assignments: ["assignments", "assignment_id", "id", "one"], profiles: ["profiles", "student_id", "id", "one"] },
   posts: { profiles: ["profiles", "author_id", "id", "one"] },
@@ -226,7 +233,7 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
   if (me?.role === "admin") return true;
   const myClasses =
     me?.role === "teacher"
-      ? data.classes.filter((c) => c.teacher_id === uid).map((c) => c.id)
+      ? data.classes.filter((c) => c.teacher_id === uid || (data.class_teachers ?? []).some((t) => t.class_id === c.id && t.teacher_id === uid)).map((c) => c.id)
       : data.class_members.filter((m) => m.student_id === uid).map((m) => m.class_id);
   const classOfAssignment = (aid: unknown) => data.assignments.find((a) => a.id === aid)?.class_id;
   switch (table) {
@@ -258,6 +265,8 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
       return row.published === true || row.author_id === uid;
     case "classes":
       return myClasses.includes(row.id);
+    case "class_teachers":
+      return myClasses.includes(row.class_id);
     case "class_members":
       return me?.role === "teacher" ? myClasses.includes(row.class_id) : row.student_id === uid;
     case "materials":
@@ -532,6 +541,16 @@ export function createDemoClient(uid: string | null) {
   return {
     from: (table: string) => new Query(data, table, uid),
     rpc: async (name: string, args: Record<string, unknown>) => {
+      if (name === "class_staff") {
+        const cid = String(args.cid);
+        const cls = data.classes.find((c) => c.id === cid);
+        const can = me?.role === "admin" || (cls && (cls.teacher_id === uid || (data.class_teachers ?? []).some((t) => t.class_id === cid && t.teacher_id === uid)));
+        if (!cls || !can) return { data: [], error: null };
+        const nameOf = (id: unknown) => String(data.profiles.find((p) => p.id === id)?.full_name ?? "");
+        const rows = [{ teacher_id: cls.teacher_id, full_name: nameOf(cls.teacher_id), role: "main" }];
+        for (const t of data.class_teachers ?? []) if (t.class_id === cid) rows.push({ teacher_id: t.teacher_id, full_name: nameOf(t.teacher_id), role: String(t.role) });
+        return { data: rows, error: null };
+      }
       if (name === "auth_user_id_by_email") {
         // Like the real function: service role only; finds the account that signs in with this email.
         if (uid !== SERVICE_UID) return { data: null, error: { message: "permission denied for function auth_user_id_by_email" } };

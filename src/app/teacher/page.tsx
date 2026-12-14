@@ -17,7 +17,7 @@ type Queue = {
 
 export default async function TeacherHome() {
   const { supabase, profile } = await requireRole("teacher");
-  const [{ data: classes }, { data: queue, count: toMark }, { data: assignments }, { data: subs }] = await Promise.all([
+  const [{ data: classes }, { data: queue, count: toMark }, { data: assignments }, { data: subs }, { data: me }, { data: coRows }] = await Promise.all([
     supabase
       .from("classes")
       .select("id, name, level, description, join_code, class_members(count), assignments(count)")
@@ -30,7 +30,12 @@ export default async function TeacherHome() {
       .limit(8),
     supabase.from("assignments").select("id, class_id, due_at"),
     supabase.from("submissions").select("assignment_id"),
+    supabase.from("profiles").select("can_create_classes").eq("id", profile.id).maybeSingle(),
+    supabase.from("class_teachers").select("class_id, role").eq("teacher_id", profile.id),
   ]);
+  // Classes the admin added this teacher to (not their own): show how they help there.
+  const coRole = new Map((coRows ?? []).map((r) => [r.class_id as string, r.role as "full" | "marking"]));
+  const canCreate = profile.role === "admin" || (me as { can_create_classes?: boolean } | null)?.can_create_classes !== false;
 
   const list = classes ?? [];
   const students = list.reduce((t, c) => t + (c.class_members?.[0]?.count ?? 0), 0);
@@ -59,7 +64,7 @@ export default async function TeacherHome() {
           </div>
           <div className="flex flex-wrap gap-2">
             <Link href="/teacher/posts" className="btn-ghost">✍️ Write a post or shout-out</Link>
-            <a href="#new-class" className="btn">+ New class</a>
+            {canCreate && <a href="#new-class" className="btn">+ New class</a>}
           </div>
         </div>
 
@@ -92,6 +97,11 @@ export default async function TeacherHome() {
                     </div>
                     <div className="p-5">
                       <p className="font-display text-xl font-bold group-hover:text-brand-700">{c.name}</p>
+                      {coRole.has(c.id) && (
+                        <span className={`badge mt-1 ${coRole.get(c.id) === "marking" ? "bg-butter-100" : "bg-sky-100"}`} data-co-teacher>
+                          {coRole.get(c.id) === "marking" ? "You help with marking" : "You co-teach this class"}
+                        </span>
+                      )}
                       {c.description && <p className="mt-1 line-clamp-2 text-sm text-mute">{c.description}</p>}
                       <p className="mt-4 text-sm font-semibold">
                         {c.class_members?.[0]?.count ?? 0} students · {c.assignments?.[0]?.count ?? 0} tasks
@@ -106,7 +116,7 @@ export default async function TeacherHome() {
                   </Link>
                 );
               })}
-              {!list.length && <p className="card text-mute sm:col-span-2">No classes yet. Create your first class below.</p>}
+              {!list.length && <p className="card text-mute sm:col-span-2">{canCreate ? "No classes yet. Create your first class below." : "No classes yet. The admin will add you to a class."}</p>}
             </div>
           </section>
 
@@ -135,7 +145,7 @@ export default async function TeacherHome() {
           </section>
         </div>
 
-        <form id="new-class" action={createClass} className="card grid scroll-mt-24 gap-4 sm:grid-cols-4 sm:items-end">
+        {canCreate && <form id="new-class" action={createClass} className="card grid scroll-mt-24 gap-4 sm:grid-cols-4 sm:items-end">
           <h2 className="h2 sm:col-span-4">Create a new class</h2>
           <div className="sm:col-span-2">
             <label className="label" htmlFor="name">Class name</label>
@@ -154,7 +164,7 @@ export default async function TeacherHome() {
             <label className="label" htmlFor="description">Description (optional)</label>
             <input className="input" id="description" name="description" placeholder="Schedule, goals of the course…" />
           </div>
-        </form>
+        </form>}
       </main>
     </>
   );

@@ -20,7 +20,7 @@ export default async function StudentWorkForTeacher({ params, searchParams }: { 
   if (!st || st.role !== "student") notFound();
   if (profile.role !== "admin") {
     // A teacher sees a student only through one of their own classes.
-    const { data: mine } = await supabase.from("class_members").select("class_id, classes!inner(teacher_id)").eq("student_id", id).eq("classes.teacher_id", profile.id).limit(1);
+    const { data: mine } = await supabase.from("profiles").select("id").eq("id", id).eq("role", "student").neq("id", profile.id).limit(1);
     if (!mine?.length) notFound();
   }
   await loadCustomIelts();

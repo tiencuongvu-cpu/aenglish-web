@@ -4,6 +4,7 @@ import AppHeader from "@/components/AppHeader";
 import ConfirmButton from "@/components/ConfirmButton";
 import FeedbackField from "@/components/FeedbackField";
 import { requireRole } from "@/lib/auth";
+import { canManage, classRole } from "@/lib/class-access";
 import { fmtDate, initials, SKILL_COLOR, SKILL_LABEL } from "@/lib/format";
 import { deleteAssignment, gradeSubmission } from "../../actions";
 import { ieltsHref } from "@/lib/ielts-links";
@@ -18,6 +19,8 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
   const { data: a } = await supabase.from("assignments").select("*, classes(id, name)").eq("id", id).single();
   if (!a) notFound();
   const cls = a.classes as unknown as { id: string; name: string };
+  // A "marking only" teacher marks here but doesn't change or delete the task.
+  const manage = canManage(await classRole(supabase, cls.id));
 
   const [{ data: subs }, { data: members }, { data: mails }] = await Promise.all([
     supabase.from("submissions").select("*, profiles(full_name, username)").eq("assignment_id", id).order("submitted_at"),
@@ -68,9 +71,9 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
               ))}
             </div>
           </div>
-          <div className="mt-5 rounded-2xl bg-paper p-4">
+          {manage && <div className="mt-5 rounded-2xl bg-paper p-4">
             <TaskNoteEditor action={saveTaskNote.bind(null, id)} draft={aiNoteForTask.bind(null, id)} initial={a.instructions ?? ""} />
-          </div>
+          </div>}
           <div className="mt-4 flex flex-wrap items-center gap-3">
             <ActionButton run={emailTask.bind(null, id, "missing")} confirmText="Email a reminder to every student who has not handed in yet?">⏰ Email a reminder to who hasn&apos;t handed in</ActionButton>
             {lastTaskMail && <span className="text-xs text-mute">Last email: {fmtDate(lastTaskMail.created_at)}</span>}
@@ -161,11 +164,11 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
         })}
         {!subs?.length && <p className="card text-mute">Nothing has been handed in yet.</p>}
 
-        <div className="flex justify-end">
+        {manage && <div className="flex justify-end">
           <form action={deleteAssignment.bind(null, cls.id, id)}>
             <ConfirmButton message="Delete this task and all handed-in work?">Delete task</ConfirmButton>
           </form>
-        </div>
+        </div>}
       </main>
     </>
   );

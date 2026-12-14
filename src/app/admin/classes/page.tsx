@@ -4,6 +4,9 @@ import ConfirmButton from "@/components/ConfirmButton";
 import LevelChip from "@/components/LevelChip";
 import { requireRole } from "@/lib/auth";
 import { deleteClassAdmin } from "../actions";
+import { addClassTeacher, createClassFor, removeClassTeacher, setClassTeacherRole } from "../teacher-actions";
+import { AddClassTeacher, CreateClassForTeacher } from "@/components/admin/ClassTeacherForms";
+import { ROLE_LABEL } from "@/lib/class-access";
 
 export const metadata = { title: "Classes" };
 
@@ -11,10 +14,12 @@ type Cls = { id: string; name: string; level: string; description: string; join_
 
 export default async function Classes() {
   const { supabase } = await requireRole("admin");
-  const [{ data }, { data: staff }] = await Promise.all([
+  const [{ data }, { data: staff }, { data: coRows }] = await Promise.all([
     supabase.from("classes").select("id, name, level, description, join_code, teacher_id, profiles!classes_teacher_id_fkey(full_name), class_members(count)").order("created_at", { ascending: false }),
     supabase.from("profiles").select("id, full_name").in("role", ["teacher", "admin"]).eq("status", "active").order("full_name"),
+    supabase.from("class_teachers").select("class_id, teacher_id, role"),
   ]);
+  const co = (coRows ?? []) as { class_id: string; teacher_id: string; role: "full" | "marking" }[];
   const classes = (data ?? []) as unknown as Cls[];
   const teachers = (staff ?? []) as { id: string; full_name: string }[];
 
@@ -24,10 +29,19 @@ export default async function Classes() {
         <div>
           <p className="eyebrow">Classes</p>
           <h1 className="h1 mt-2">All classes</h1>
-          <p className="mt-2 max-w-2xl text-mute">Every class in the school, whoever teaches it. Open a class to add students, materials and homework. To start a new class of your own, go to <Link href="/teacher" className="font-bold text-brand-700 underline">My classes</Link>.</p>
+          <p className="mt-2 max-w-2xl text-mute">Every class in the school, whoever teaches it. Open a class for a teacher, add more teachers to a class and choose what each may do. The teacher then runs the class from their own My classes page.</p>
         </div>
-        <Link href="/teacher" className="btn">+ New class</Link>
+        <div className="flex flex-wrap gap-2">
+          <Link href="/admin/report" className="btn-ghost">📋 Report on all classes</Link>
+          <Link href="/admin/teachers" className="btn-ghost">🧑‍🏫 Teachers</Link>
+        </div>
       </div>
+
+      <section className="card-pop space-y-3" id="new-class">
+        <h2 className="h2 text-2xl">Open a new class</h2>
+        <p className="text-sm text-mute">Choose its main teacher. They see the class straight away and can add students, set tasks, mark and send emails.</p>
+        <CreateClassForTeacher action={createClassFor} teachers={teachers} />
+      </section>
 
       <div className="space-y-4">
         {classes.map((c) => (
@@ -50,8 +64,32 @@ export default async function Classes() {
                 </form>
               </div>
             </div>
+            <div className="rounded-2xl border border-line bg-white p-3" data-class-teachers>
+              <p className="text-sm font-bold">Teachers of this class</p>
+              <ul className="mt-2 space-y-2 text-sm">
+                <li className="flex flex-wrap items-center gap-2"><b>{c.profiles?.full_name ?? "—"}</b><span className="badge bg-lime-100">{ROLE_LABEL.main}</span></li>
+                {co.filter((t) => t.class_id === c.id).map((t) => (
+                  <li key={t.teacher_id} className="flex flex-wrap items-center gap-2">
+                    <b>{teachers.find((x) => x.id === t.teacher_id)?.full_name ?? "Teacher"}</b>
+                    <form action={setClassTeacherRole.bind(null, c.id, t.teacher_id)} className="flex items-center gap-1">
+                      <select name="role" defaultValue={t.role} className="input min-h-8 py-1 text-sm" aria-label="Rights">
+                        <option value="full">{ROLE_LABEL.full}</option>
+                        <option value="marking">{ROLE_LABEL.marking}</option>
+                      </select>
+                      <button className="btn-soft min-h-8 py-1">Save</button>
+                    </form>
+                    <form action={removeClassTeacher.bind(null, c.id, t.teacher_id)}>
+                      <ConfirmButton className="btn-soft min-h-8 py-1" message="Take this teacher off the class? The class and its work stay.">Remove</ConfirmButton>
+                    </form>
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-3">
+                <AddClassTeacher action={addClassTeacher.bind(null, c.id)} classId={c.id} teachers={teachers.filter((t) => t.id !== c.teacher_id && !co.some((x) => x.class_id === c.id && x.teacher_id === t.id))} />
+              </div>
+            </div>
             <details className="rounded-2xl bg-paper p-3">
-              <summary className="cursor-pointer text-sm font-bold">Edit name, level, teacher or description</summary>
+              <summary className="cursor-pointer text-sm font-bold">Edit name, level, main teacher or description</summary>
               <div className="mt-3">
                 <ClassForm c={c} teachers={teachers} />
               </div>

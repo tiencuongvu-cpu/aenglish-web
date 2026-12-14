@@ -6,6 +6,7 @@ import { redirect } from "next/navigation";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { loginToEmail } from "@/lib/auth";
 import { cleanEmail, MIGRATION_HINT, missingColumn } from "@/lib/contact-email";
+import { canManage, classRole } from "@/lib/class-access";
 
 /** Every teacher action starts here: signed in, teacher or admin, approved. */
 async function teacherCtx() {
@@ -24,8 +25,9 @@ async function teacherClient() {
   return (await teacherCtx()).supabase;
 }
 
-/** True only if this student is in a class the caller owns (RLS hides other classes). */
+/** True only if this student is in a class the caller manages (main teacher, full-rights teacher or admin). */
 async function ownsStudent(supabase: Awaited<ReturnType<typeof createClient>>, classId: string, studentId: string) {
+  if (!canManage(await classRole(supabase, classId))) return false;
   const { data } = await supabase
     .from("class_members")
     .select("student_id, profiles(role)")
@@ -42,9 +44,14 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 // ---------- Classes ----------
 
 export async function createClass(formData: FormData) {
-  const { supabase, userId } = await teacherCtx();
+  const { supabase, userId, isAdmin } = await teacherCtx();
   const name = str(formData, "name");
   if (!name) return;
+  if (!isAdmin) {
+    // The admin can switch this off for a teacher (Teachers page); the database checks it too.
+    const { data: me } = await supabase.from("profiles").select("can_create_classes").eq("id", userId).maybeSingle();
+    if (me && me.can_create_classes === false) return;
+  }
   await supabase.from("classes").insert({
     teacher_id: userId,
     name,
@@ -90,8 +97,7 @@ async function createOrFindStudent(s: NewStudent): Promise<{ id?: string; error?
 }
 
 async function assertOwnsClass(supabase: Awaited<ReturnType<typeof createClient>>, classId: string) {
-  const { data } = await supabase.from("classes").select("id").eq("id", classId).maybeSingle();
-  if (!data) throw new Error("You do not manage this class.");
+  if (!canManage(await classRole(supabase, classId))) throw new Error("You do not manage this class.");
 }
 
 /**
@@ -142,8 +148,9 @@ export async function setStudentEmail(studentId: string, _prev: unknown, formDat
   const value = String(formData.get("contact_email") ?? "").trim();
   if (!UUID.test(studentId)) return { error: "Student not found.", value };
   if (!isAdmin) {
-    const { data: mine } = await supabase.from("class_members").select("class_id, classes!inner(teacher_id)").eq("student_id", studentId).eq("classes.teacher_id", userId).limit(1);
-    if (!mine?.length) return { error: "You can only change the email of students in your own classes.", value };
+    // A teacher can read only the profiles of students in classes they teach (Row Level Security).
+    const { data: mine } = await supabase.from("profiles").select("id").eq("id", studentId).eq("role", "student").neq("id", userId).maybeSingle();
+    if (!mine) return { error: "You can only change the email of students in your own classes.", value };
   }
   const admin = createAdminClient();
   const { data: st } = await admin.from("profiles").select("role").eq("id", studentId).maybeSingle();
@@ -160,8 +167,7 @@ export async function setStudentEmail(studentId: string, _prev: unknown, formDat
 /** "Pick from your students": add existing, active student accounts (ticked in the picker) to this class. */
 export async function addExistingStudents(classId: string, _prev: unknown, formData: FormData) {
   const supabase = await teacherClient();
-  const { data: cls } = await supabase.from("classes").select("id").eq("id", classId).maybeSingle();
-  if (!cls) return { error: "You do not manage this class." };
+  if (!canManage(await classRole(supabase, classId))) return { error: "You do not manage this class." };
   const ids = [...new Set(formData.getAll("student_id").map((v) => String(v).trim()).filter(Boolean))];
   if (!ids.length) return { error: "Tick at least one student first." };
   if (ids.length > 500) return { error: "Please add at most 500 students at a time." };

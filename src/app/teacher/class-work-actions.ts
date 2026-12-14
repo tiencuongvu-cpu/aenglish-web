@@ -13,6 +13,7 @@ import { loadCustomIelts } from "@/lib/ielts-custom";
 import { mailReady } from "@/lib/mail";
 import { setTitle } from "@/lib/speaking";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
+import { canManage, classRole } from "@/lib/class-access";
 import { getPrompt } from "@/lib/writing";
 
 type Supa = Awaited<ReturnType<typeof createClient>>;
@@ -29,8 +30,9 @@ async function teacherCtx() {
   return { supabase, userId: user.id, email: user.email ?? "", name: String(p.full_name ?? ""), isAdmin: p.role === "admin" };
 }
 
-/** The class, if the caller teaches it (RLS hides other classes; the admin sees all). */
+/** The class, if the caller manages it (main teacher, full-rights teacher or admin; not "marking only"). */
 async function myClass(supabase: Supa, classId: string) {
+  if (!canManage(await classRole(supabase, classId))) return null;
   const { data } = await supabase.from("classes").select("id, name, level").eq("id", classId).maybeSingle();
   return data as { id: string; name: string; level: string } | null;
 }

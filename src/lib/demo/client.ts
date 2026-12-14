@@ -390,7 +390,7 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
   private embed(row: Row): Row {
     const out: Row = { ...row };
     for (const token of splitTop(this.cols)) {
-      const m = token.match(/^(\w+)(?:!inner)?\((.*)\)$/);
+      const m = token.match(/^(\w+)(?:!\w+)?\((.*)\)$/);
       if (!m) continue;
       const [, rel, inner] = m;
       const def = REL[this.table]?.[rel];

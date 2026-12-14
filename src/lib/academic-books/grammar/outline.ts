@@ -1,5 +1,8 @@
 /** Academic IELTS Grammar for Writing & Speaking: the full plan of the book. */
 import type { BookOutline } from "../types";
+import { SPEAKING } from "./ch24-speaking";
+import { TASK2 } from "./ch23-task2";
+import { TASK1 } from "./ch22-task1";
 import { COHESION } from "./ch21-cohesion";
 import { ERRORS } from "./ch20-errors";
 import { PUNCTUATION } from "./ch19-punctuation";
@@ -112,9 +115,9 @@ export const GRAMMAR: BookOutline = {
       title: "Grammar for each part of the test",
       blurb: "The structures each task needs, and how to show range without losing control.",
       chapters: [
-        { no: 22, anchor: "ch-22", title: "Grammar for Task 1", blurb: "Tenses, comparison, approximation and the passive for data and processes.", units: [{ code: "G-56", title: "The grammar of a Band 9 report" }] },
-        { no: 23, anchor: "ch-23", title: "Grammar for Task 2", blurb: "Hedging, concession, cause and effect, and complex sentences that stay clear.", units: [{ code: "G-57", title: "Stating and hedging a position" }, { code: "G-58", title: "Building a paragraph with sentence variety" }] },
-        { no: 24, anchor: "ch-24", title: "Grammar for Speaking", blurb: "Spoken grammar is different: shorter clauses, more tenses, natural ellipsis.", units: [{ code: "G-59", title: "Part 1: present habits, likes and quick reasons" }, { code: "G-60", title: "Part 2: narrative tenses and description" }, { code: "G-61", title: "Part 3: speculation, conditionals and comparison" }] },
+        { no: 22, anchor: "ch-22", title: "Grammar for Task 1", blurb: "Tenses, comparison, approximation and the passive for data and processes.", units: [{ code: "G-56", title: "The grammar of a Band 9 report" }], body: TASK1 },
+        { no: 23, anchor: "ch-23", title: "Grammar for Task 2", blurb: "Hedging, concession, cause and effect, and complex sentences that stay clear.", units: [{ code: "G-57", title: "Stating and hedging a position" }, { code: "G-58", title: "Building a paragraph with sentence variety" }], body: TASK2 },
+        { no: 24, anchor: "ch-24", title: "Grammar for Speaking", blurb: "Spoken grammar is different: shorter clauses, more tenses, natural ellipsis.", units: [{ code: "G-59", title: "Part 1: present habits, likes and quick reasons" }, { code: "G-60", title: "Part 2: narrative tenses and description" }, { code: "G-61", title: "Part 3: speculation, conditionals and comparison" }], body: SPEAKING },
       ],
     },
   ],

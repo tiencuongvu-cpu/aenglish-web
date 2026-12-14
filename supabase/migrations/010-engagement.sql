@@ -87,3 +87,50 @@ grant select on public.story_emails to authenticated;
 alter table public.study_log drop constraint if exists study_log_kind_check;
 alter table public.study_log add constraint study_log_kind_check
   check (kind in ('lesson', 'writing', 'speaking', 'pig', 'level', 'review', 'game'));
+
+-- 5) Every answer a student gives is kept (Vu, 2026-12-14: "toàn bộ bài tập, bài viết của học sinh
+--    làm được lưu lại"). Lesson exercise answers live in lesson_results.parts (jsonb, no change here).
+--    Level check answers:
+alter table public.level_checks add column if not exists answers jsonb not null default '[]'::jsonb;
+
+--    Writing a student does inside a lesson (the "Write" / IELTS Writing practice boxes).
+create table if not exists public.lesson_writings (
+  id uuid primary key default gen_random_uuid(),
+  student_id uuid not null references public.profiles (id) on delete cascade,
+  slug text not null check (char_length(slug) between 1 and 200),
+  title text not null default '' check (char_length(title) <= 300),
+  part text not null check (char_length(part) between 1 and 80),
+  prompt text not null default '' check (char_length(prompt) <= 4000),
+  body text not null default '' check (char_length(body) <= 15000),
+  word_count int not null default 0,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now(),
+  unique (student_id, slug, part)
+);
+create index if not exists lesson_writings_student_idx on public.lesson_writings (student_id, updated_at desc);
+alter table public.lesson_writings enable row level security;
+drop policy if exists "lesson writings: read own, taught or admin" on public.lesson_writings;
+create policy "lesson writings: read own, taught or admin" on public.lesson_writings
+  for select to authenticated
+  using (student_id = (select auth.uid()) or public.is_admin() or public.teaches_student(student_id));
+grant select on public.lesson_writings to authenticated;
+
+--    Every Pig Talk answer (the pen only kept the last one).
+create table if not exists public.pig_answers (
+  id uuid primary key default gen_random_uuid(),
+  student_id uuid not null references public.profiles (id) on delete cascade,
+  slug text not null default '' check (char_length(slug) <= 200),
+  question text not null default '' check (char_length(question) <= 400),
+  answer text not null check (char_length(answer) between 1 and 1200),
+  spoken boolean not null default false,
+  delta numeric not null default 0,
+  reply jsonb,
+  created_at timestamptz not null default now()
+);
+create index if not exists pig_answers_student_idx on public.pig_answers (student_id, created_at desc);
+alter table public.pig_answers enable row level security;
+drop policy if exists "pig answers: read own, taught or admin" on public.pig_answers;
+create policy "pig answers: read own, taught or admin" on public.pig_answers
+  for select to authenticated
+  using (student_id = (select auth.uid()) or public.is_admin() or public.teaches_student(student_id));
+grant select on public.pig_answers to authenticated;

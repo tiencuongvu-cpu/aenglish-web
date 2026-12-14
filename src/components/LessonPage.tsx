@@ -80,7 +80,7 @@ export default async function LessonPage({ post }: { post: Post }) {
                 <p className="mt-5 text-sm font-semibold text-mute">Aenglish · {postDate(post)}</p>
               </div>
             )}
-            {post.published && <ShareLesson path={`/library/${post.slug}`} title={post.title} className="mt-6" />}
+            {live && <ShareLesson path={`/library/${post.slug}`} title={post.title} className="mt-6" />}
           </div>
         </header>
 

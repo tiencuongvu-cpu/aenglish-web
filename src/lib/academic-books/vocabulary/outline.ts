@@ -1,5 +1,9 @@
 /** Academic IELTS Vocabulary for Writing & Speaking: the full plan of the book. */
 import type { BookOutline } from "../types";
+import { PARAPHRASING } from "./ch04-paraphrasing";
+import { STYLE_PRECISION } from "./ch03-style-precision";
+import { WORD_KNOWLEDGE } from "./ch02-word-knowledge";
+import { LEXICAL_RESOURCE } from "./ch01-lexical-resource";
 import { ENVIRONMENT } from "./ch11-environment";
 
 export const VOCABULARY: BookOutline = {
@@ -29,10 +33,10 @@ export const VOCABULARY: BookOutline = {
       title: "How words work",
       blurb: "What examiners reward, and the skills behind a wide, precise vocabulary: word families, collocation, register and paraphrase.",
       chapters: [
-        { no: 1, anchor: "ch-1", title: "How Lexical Resource is marked", blurb: "Range, precision, collocation, style and word formation, band by band.", units: [{ code: "V-01", title: "What examiners look for, from Band 6 to Band 9" }, { code: "V-02", title: "Less common words: when they help and when they hurt" }] },
-        { no: 2, anchor: "ch-2", title: "Building word knowledge", blurb: "Learning a word properly: its family, its partners and its grammar.", units: [{ code: "V-03", title: "Word families and word formation" }, { code: "V-04", title: "Prefixes and suffixes that build academic words" }, { code: "V-05", title: "Collocation: words that belong together" }, { code: "V-06", title: "Dependent prepositions: responsible for, impact on" }] },
-        { no: 3, anchor: "ch-3", title: "Style and precision", blurb: "Choosing the word that says exactly what you mean, in the right register.", units: [{ code: "V-07", title: "Formal and informal: choosing the right register" }, { code: "V-08", title: "Precise verbs instead of get, make, do and have" }, { code: "V-09", title: "Precise adjectives and adverbs instead of good, bad, big and very" }, { code: "V-10", title: "Hedging and boosting: tend to, arguably, undoubtedly" }, { code: "V-11", title: "Abstract nouns for academic writing" }] },
-        { no: 4, anchor: "ch-4", title: "Paraphrasing", blurb: "Saying the same thing in new words without changing the meaning.", units: [{ code: "V-12", title: "Synonyms that really match" }, { code: "V-13", title: "Changing the word class" }, { code: "V-14", title: "Paraphrasing the question in your introduction" }] },
+        { no: 1, anchor: "ch-1", title: "How Lexical Resource is marked", blurb: "Range, precision, collocation, style and word formation, band by band.", units: [{ code: "V-01", title: "What examiners look for, from Band 6 to Band 9" }, { code: "V-02", title: "Less common words: when they help and when they hurt" }], body: LEXICAL_RESOURCE },
+        { no: 2, anchor: "ch-2", title: "Building word knowledge", blurb: "Learning a word properly: its family, its partners and its grammar.", units: [{ code: "V-03", title: "Word families and word formation" }, { code: "V-04", title: "Prefixes and suffixes that build academic words" }, { code: "V-05", title: "Collocation: words that belong together" }, { code: "V-06", title: "Dependent prepositions: responsible for, impact on" }], body: WORD_KNOWLEDGE },
+        { no: 3, anchor: "ch-3", title: "Style and precision", blurb: "Choosing the word that says exactly what you mean, in the right register.", units: [{ code: "V-07", title: "Formal and informal: choosing the right register" }, { code: "V-08", title: "Precise verbs instead of get, make, do and have" }, { code: "V-09", title: "Precise adjectives and adverbs instead of good, bad, big and very" }, { code: "V-10", title: "Hedging and boosting: tend to, arguably, undoubtedly" }, { code: "V-11", title: "Abstract nouns for academic writing" }], body: STYLE_PRECISION },
+        { no: 4, anchor: "ch-4", title: "Paraphrasing", blurb: "Saying the same thing in new words without changing the meaning.", units: [{ code: "V-12", title: "Synonyms that really match" }, { code: "V-13", title: "Changing the word class" }, { code: "V-14", title: "Paraphrasing the question in your introduction" }], body: PARAPHRASING },
       ],
     },
     {

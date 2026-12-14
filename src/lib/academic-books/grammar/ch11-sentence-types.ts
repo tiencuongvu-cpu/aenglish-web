@@ -4,7 +4,7 @@ import type { LangChapterBody } from "../types";
 export const SENTENCE_TYPES: LangChapterBody = {
   kicker: "Part D · Clauses and sentences",
   intro: [
-    "Every sentence in English is one of four types: simple, compound, complex or compound-complex. The type depends on how many clauses the sentence has, and how they are joined. Knowing the four types is the quickest way to control your sentences, and the band descriptors mention them directly: Band 6 uses “a mix of simple and complex sentence forms”; Band 7 and above use “a variety of complex structures” with frequent error-free sentences.",
+    "Every sentence in English is one of four types: simple, compound, complex or compound-complex. The type depends on how many clauses the sentence has, and how they are joined. Knowing the four types is the quickest way to control your sentences, and examiners look at them directly: at Band 6 you mix simple and complex sentences; from Band 7 you use many kinds of complex sentence, and most of your sentences have no errors at all.",
     "Unit G-26 explains what a clause is and shows that a simple sentence can still be long and impressive. G-27 joins clauses as equals, G-28 makes one clause depend on another, and G-29 combines both methods and shows how Band 9 writers mix the four types in a paragraph.",
   ],
   covers: [

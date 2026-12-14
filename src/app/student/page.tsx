@@ -17,6 +17,7 @@ import { refreshMySummary } from "./summary-actions";
 import { loadCustomIelts } from "@/lib/ielts-custom";
 import LevelSync from "@/components/progress/LevelSync";
 import { LessonResultsList, StudyWeekCard } from "@/components/progress/StudyCards";
+import NextLesson from "@/components/schedule/NextLesson";
 import BadgesCard from "@/components/progress/Badges";
 import WeeklyEmailCard from "@/components/student/WeeklyEmailCard";
 import { loadAchievements } from "@/lib/progress/badges";
@@ -275,6 +276,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
             <span><span aria-hidden="true">📘</span> My course book: Aenglish Core English{courseLevel ? ` ${courseLevel}` : ""}</span>
             <span className="text-sm text-brand-600">Open the units →</span>
           </Link>
+          <NextLesson userId={user.id} classes={classes} />
         </section>
 
         <LevelSync />

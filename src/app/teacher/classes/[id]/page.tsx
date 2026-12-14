@@ -166,7 +166,10 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                   You can see this class, its students and their work, and mark and give feedback. Adding students, setting tasks and changing materials are done by the class&apos;s main teacher.
                 </p>
               )}
-              <Link href={`/teacher/classes/${id}/dashboard`} className="btn btn-accent mt-3">📊 Class dashboard</Link>
+              <div className="mt-3 flex flex-wrap gap-2">
+                <Link href={`/teacher/classes/${id}/dashboard`} className="btn btn-accent">📊 Class dashboard</Link>
+                <Link href={`/teacher/classes/${id}/schedule`} className="btn">📅 Timetable &amp; attendance</Link>
+              </div>
             </div>
             <div className="rounded-3xl border border-line bg-ink px-5 py-3 text-paper">
               <p className="text-xs font-bold text-paper/70">Class code</p>

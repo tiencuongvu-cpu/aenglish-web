@@ -274,6 +274,12 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
       return myClasses.includes(row.class_id);
     case "submissions":
       return me?.role === "teacher" ? myClasses.includes(classOfAssignment(row.assignment_id)) : row.student_id === uid;
+    case "class_sessions":
+      return myClasses.includes(row.class_id);
+    case "attendance":
+      return row.student_id === uid || (me?.role === "teacher" && myClasses.includes((data.class_sessions ?? []).find((x) => x.id === row.session_id)?.class_id));
+    case "fee_records":
+      return row.student_id === uid;
     default:
       return true;
   }

@@ -1,3 +1,4 @@
+import { createClient } from "@/lib/supabase/server";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
@@ -34,6 +35,13 @@ import { loadCustomIelts } from "@/lib/ielts-custom";
 import { canManage, classRole, ROLE_LABEL } from "@/lib/class-access";
 
 type Student = { id: string; full_name: string; username: string | null };
+
+export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  const supabase = await createClient();
+  const { data } = await supabase.from("classes").select("name").eq("id", id).maybeSingle();
+  return { title: data?.name ? `${data.name} · Class` : "Class", robots: { index: false } };
+}
 
 export default async function ClassPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;

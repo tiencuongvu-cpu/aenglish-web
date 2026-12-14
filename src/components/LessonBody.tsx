@@ -1,5 +1,7 @@
 import { inline, type Block } from "@/lib/lesson";
+import { writingPartsOf } from "@/lib/lesson-writing";
 import GapFill from "./GapFill";
+import LessonWritingBox from "./progress/LessonWritingBox";
 import QuizSet from "./QuizSet";
 import VocabCards from "./VocabCards";
 
@@ -18,15 +20,15 @@ const LETTERS = "ABCDEFGHIJKLMNOP";
 /**
  * Renders a post written in the Aenglish lesson format.
  * `letters` labels the reading paragraphs A, B, C… (as in IELTS) so questions can refer to them.
+ * Writing tasks get a "Write your answer" box after them (shown only in a lesson that saves progress).
  */
 export default function LessonBody({ blocks, dropCap = false, letters = false }: { blocks: Block[]; dropCap?: boolean; letters?: boolean }) {
   let firstP = true;
   let inReading = true;
   let para = 0;
   let ex = 0; // exercise number, in the same order as exercisesOf() on the server
-  return (
-    <div className="prose-article">
-      {blocks.map((b, i) => {
+  const writing = writingPartsOf(blocks);
+  const rendered = blocks.map((b, i) => {
         switch (b.type) {
           case "h2":
             inReading = false;
@@ -101,7 +103,13 @@ export default function LessonBody({ blocks, dropCap = false, letters = false }:
             );
           }
         }
-      })}
+      });
+  return (
+    <div className="prose-article">
+      {rendered.flatMap((el, i) => [
+        el,
+        ...writing.filter((w) => w.after === i).map((w) => <LessonWritingBox key={`write-${w.part}`} part={w.part} label={w.label} target={w.target} ielts={w.ielts} />),
+      ])}
     </div>
   );
 }

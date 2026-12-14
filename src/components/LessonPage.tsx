@@ -11,6 +11,7 @@ import { KIND_LABEL, postDate, readingMinutes, type Post } from "@/lib/posts";
 import { publishedPosts } from "@/lib/content/cache";
 import { TOPIC_LABEL, topicsOf } from "@/lib/topics";
 import { exercisesOf } from "@/lib/progress/study";
+import { writingPartsOf } from "@/lib/lesson-writing";
 import { LessonProgressProvider, LessonScoreCard } from "@/components/progress/LessonProgress";
 import ShareLesson from "@/components/ShareLesson";
 import StoryPracticeLoader from "@/components/story-practice/StoryPracticeLoader";
@@ -39,7 +40,7 @@ export default async function LessonPage({ post }: { post: Post }) {
   const exerciseCount = exercisesOf(blocks).length;
   // Only live lessons save scores and count views (drafts, scheduled lessons and previews are for the teacher).
   const live = isLive(post);
-  const saves = live && !isNote && (exerciseCount > 0 || blocks.some((b) => b.type === "vocab"));
+  const saves = live && !isNote && (exerciseCount > 0 || blocks.some((b) => b.type === "vocab") || writingPartsOf(blocks).length > 0);
 
   return (
     <>

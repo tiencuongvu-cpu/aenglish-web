@@ -151,7 +151,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   ? todo.length
                     ? `You have ${todo.length} task${todo.length > 1 ? "s" : ""} to do.${streak > 1 ? ` ${streak} weeks in a row of handing in work!` : ""}`
                     : "You're all caught up with your class work."
-                  : "You're not in a class yet. Enter the code from your teacher to get started."}
+                  : <>You&apos;re a free learner: every lesson, IELTS practice and game is open to you. Got a class code from a teacher? <Link href="/student#join" className="font-bold text-brand-600 underline">Join a class</Link>.</>}
               </p>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -259,7 +259,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                     <p className="mt-3 text-sm font-bold">Read, listen and take the quiz <span className="inline-block transition group-hover:translate-x-1">→</span></p>
                   </Link>
                 )}
-                <div className="rounded-3xl border border-line bg-white p-6">
+                <div className="scroll-mt-24 rounded-3xl border border-line bg-white p-6" id="join">
                   <JoinClassForm />
                 </div>
               </div>
@@ -351,7 +351,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
 
         {tab === "work" && (
           <div className="space-y-8" data-tab="work">
-            <section className="grid gap-3 sm:grid-cols-4">
+            <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
               {[
                 ["⭐", points.toLocaleString("en-GB"), "points"],
                 ["🎯", avg == null ? "–" : `${avg}%`, "average mark"],

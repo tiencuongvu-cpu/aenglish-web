@@ -53,7 +53,7 @@ export function composeBody(f: LessonFacts, intro: string, question: string, sig
     intro.trim(),
     words ? `3 words from this week's story:\n${words}` : "",
     question.trim() ? `Think about it: ${question.trim()}` : "",
-    `Read the lesson: ${lessonUrl(f.slug)}\nPlay the word game: ${GAME_URL}`,
+    `Read the lesson: ${lessonUrl(f.slug)}\nPlay the Word of the Week: ${GAME_URL}`,
     `Have a great week!\n${signer}`,
   ]
     .filter(Boolean)

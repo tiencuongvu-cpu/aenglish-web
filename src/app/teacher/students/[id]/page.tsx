@@ -54,7 +54,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
             <p className="text-sm text-mute">{st.username ? `@${st.username} · ` : ""}{cls.map((c) => `${c.name} (${c.level})`).join(", ") || "Not in a class"}</p>
             <Link href={`/teacher/students/${id}/work`} className="btn btn-accent mt-3">All work: answers and writing →</Link>
           </div>
-          <div className="flex gap-3">
+          <div className="flex flex-wrap gap-3">
             {[["Lessons", lessons.length, "bg-lilac-100"], ["Writing", writing.length, "bg-sky-100"], ["Speaking", speaking.length, "bg-lime-100"], ["Notes", notes?.length ?? 0, "bg-butter-100"]].map(([l, v, bg]) => (
               <div key={l as string} className={`rounded-2xl border border-line px-4 py-2 ${bg}`}>
                 <p className="text-xs font-bold text-mute">{l}</p>

@@ -7,7 +7,7 @@ import { SITE_URL, storyEmailHtml } from "@/lib/story-email-format";
 export type LessonOption = { slug: string; title: string; level: string | null; date: string };
 
 /**
- * The weekly story email: pick a lesson → "✨ Generate with AI" → edit subject and text with a live
+ * The weekly story email: pick a lesson → "✨ Draft with AI" → edit subject and text with a live
  * preview → "Send test to me" → "Send to N students" (asks first, showing the number).
  * Nothing is ever sent by itself.
  */
@@ -74,7 +74,7 @@ export default function StoryEmailComposer({
           </select>
         </label>
         <button type="button" className="btn btn-accent" disabled={!slug || generating} onClick={generate}>
-          {generating ? "Writing…" : "✨ Generate with AI"}
+          {generating ? "Writing…" : "✨ Draft with AI"}
         </button>
       </div>
       {before.length > 0 && (
@@ -83,7 +83,7 @@ export default function StoryEmailComposer({
         </p>
       )}
       {draftFor && draftFor !== slug && body.trim() && (
-        <p className="rounded-xl bg-rose-100 p-3 text-sm font-semibold">The text below was written for another lesson. Press “Generate with AI” again, or change the text by hand.</p>
+        <p className="rounded-xl bg-rose-100 p-3 text-sm font-semibold">The text below was written for another lesson. Press “Draft with AI” again, or change the text by hand.</p>
       )}
       {note && <p className="rounded-xl bg-lilac-100 p-3 text-sm">{note}</p>}
 
@@ -102,7 +102,7 @@ export default function StoryEmailComposer({
           </label>
           <label className="block">
             <span className="label">Email text</span>
-            <textarea className="input h-96 font-mono text-sm leading-6" value={body} onChange={(e) => setBody(e.target.value)} placeholder="Press “Generate with AI”, or write the email here." />
+            <textarea className="input h-96 font-mono text-sm leading-6" value={body} onChange={(e) => setBody(e.target.value)} placeholder="Press “Draft with AI”, or write the email here." />
           </label>
           <p className="text-xs text-mute">
             <b>{"{name}"}</b> becomes each student&apos;s first name. Lines starting with “- ” become a list; **word** is bold; web addresses become links. The line about switching the email off is added at the end automatically.

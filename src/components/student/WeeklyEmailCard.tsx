@@ -15,7 +15,7 @@ export default async function WeeklyEmailCard() {
   return (
     <section id="weekly-email" className="card scroll-mt-24 space-y-2">
       <h2 className="font-display text-xl font-bold">📬 Weekly story email</h2>
-      <p className="text-sm text-mute">One short email a week with the new news story, 3 key words and a link to the word game. You can turn it off any time.</p>
+      <p className="text-sm text-mute">One short email a week with the new news story, 3 key words and a link to the Word of the Week game. You can turn it off any time.</p>
       {real ? (
         <WeeklyEmailToggle initial={!!data?.weekly} />
       ) : (

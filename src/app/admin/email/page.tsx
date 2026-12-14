@@ -37,7 +37,7 @@ export default async function WeeklyEmail() {
         <h1 className="h1 mt-2">This week&apos;s story, by email</h1>
         <p className="mt-2 max-w-2xl text-mute">
           Choose a lesson, let the AI write a short email (the story&apos;s hook, 3 key words, a question and links to the lesson and the{" "}
-          <Link href="/word-game" className="font-bold text-brand-700 underline" target="_blank">word game</Link>), change what you like and send it. Only students who turned it on get it, each in their own email. Nothing is sent until you press Send.
+          <Link href="/word-game" className="font-bold text-brand-700 underline" target="_blank">Word of the Week</Link>), change what you like and send it. Only students who turned it on get it, each in their own email. Nothing is sent until you press Send.
         </p>
       </div>
 

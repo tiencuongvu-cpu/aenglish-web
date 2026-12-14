@@ -70,7 +70,7 @@ async function lessonBySlug(slug: string) {
   return (await publishedPosts()).find((p) => p.slug === slug) ?? null;
 }
 
-/** "✨ Generate with AI": subject + body for the chosen lesson (or a ready-made one). */
+/** "✨ Draft with AI": subject + body for the chosen lesson (or a ready-made one). */
 export async function generateStoryEmail(slug: string): Promise<{ ai?: boolean; subject?: string; body?: string; error?: string }> {
   const ctx = await adminCtx();
   const post = await lessonBySlug(String(slug));
@@ -82,7 +82,7 @@ function check(subject: string, body: string) {
   const sub = String(subject ?? "").replace(/\s+/g, " ").trim().slice(0, 200);
   const text = String(body ?? "").replace(/\r\n/g, "\n").trim().slice(0, 10000);
   if (sub.length < 3) return { error: "Write a subject first." };
-  if (text.length < 30) return { error: "Write the email first (or press Generate with AI)." };
+  if (text.length < 30) return { error: "Write the email first (or press Draft with AI)." };
   if (/\[[^\]\n]{2,40}\]/.test(text)) return { error: "The email still has a [placeholder] in square brackets. Fill it in or delete it first." };
   return { sub, text };
 }

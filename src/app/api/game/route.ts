@@ -23,7 +23,7 @@ async function thisWeek() {
 
 export async function GET() {
   const pick = await thisWeek();
-  if (!pick) return bad("The word game is resting this week. Please come back soon!", 503);
+  if (!pick) return bad("The Word of the Week is resting this week. Please come back soon!", 503);
   return NextResponse.json({ week: pick.week, number: pick.number, length: pick.word.length, level: pick.level, tries: MAX_TRIES }, noStore);
 }
 
@@ -35,7 +35,7 @@ export async function POST(req: Request) {
     return bad("Bad request.");
   }
   const pick = await thisWeek();
-  if (!pick) return bad("The word game is resting this week. Please come back soon!", 503);
+  if (!pick) return bad("The Word of the Week is resting this week. Please come back soon!", 503);
   // A game started last week can't be finished with this week's word.
   if (body.week !== pick.week) return bad("A new word is ready! Your board has been cleared.", 409, { newWeek: true, week: pick.week });
   if (!Array.isArray(body.guesses) || body.guesses.length < 1 || body.guesses.length > MAX_TRIES) return bad(`Send 1 to ${MAX_TRIES} guesses.`);

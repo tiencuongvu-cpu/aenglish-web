@@ -31,7 +31,7 @@ export default async function MyWords() {
             <h1 className="h1 mt-1">My words</h1>
             <p className="mt-2 max-w-xl text-mute">Words you saved from lessons. A few minutes a day is enough: words you know come back less and less often, words you forget come back soon.</p>
           </div>
-          <div className="flex gap-3">
+          <div className="flex flex-wrap gap-3">
             {[["Saved", st.total, "bg-white"], ["To review today", st.due, st.due ? "bg-tang-100" : "bg-white"], ["Mastered", st.mastered, "bg-lime-100"]].map(([l, v, bg]) => (
               <div key={l as string} className={`rounded-2xl border border-line px-4 py-2 ${bg}`}>
                 <p className="text-xs font-bold text-mute">{l}</p>

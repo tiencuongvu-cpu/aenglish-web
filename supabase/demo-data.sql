@@ -34,7 +34,8 @@ begin
       ('d1000000-0000-4000-8000-000000000011', 'bichngoc@students.aenglish.online', 'Mai Bích Ngọc', 'bichngoc', 'student', ''),
       ('d1000000-0000-4000-8000-000000000012', 'thanhdat@students.aenglish.online', 'Lý Thành Đạt', 'thanhdat', 'student', ''),
       ('d1000000-0000-4000-8000-000000000051', 'linh.tran@demo.aenglish.online', 'Trần Mỹ Linh', null, 'student', ''),
-      ('d1000000-0000-4000-8000-000000000052', 'khoa.nguyen@demo.aenglish.online', 'Nguyễn Đăng Khoa', null, 'student', '')
+      ('d1000000-0000-4000-8000-000000000052', 'khoa.nguyen@demo.aenglish.online', 'Nguyễn Đăng Khoa', null, 'student', ''),
+      ('d1000000-0000-4000-8000-000000000053', 'tam.phan@demo.aenglish.online', 'Phan Thanh Tâm', null, 'student', '')
     ) as t(id, email, full_name, username, role, bio)
   loop
     insert into auth.users (
@@ -71,6 +72,7 @@ begin
   update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000012';
   update public.profiles set role = 'student', status = 'pending' where id = 'd1000000-0000-4000-8000-000000000051';
   update public.profiles set role = 'student', status = 'pending' where id = 'd1000000-0000-4000-8000-000000000052';
+  update public.profiles set role = 'student', status = 'active' where id = 'd1000000-0000-4000-8000-000000000053';
 
   -- 2. Classes and members
   insert into public.classes (id, teacher_id, name, level, description, join_code) values

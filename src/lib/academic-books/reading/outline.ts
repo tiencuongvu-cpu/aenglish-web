@@ -1,5 +1,8 @@
 /** Academic IELTS Reading: the full plan of the book. */
 import type { BookOutline, LangChapterBody, OutlineChapter } from "../types";
+import { ROUTE } from "./ch17-route";
+import { ERRORS } from "./ch16-errors";
+import { PASSAGE3 } from "./ch15-passage3";
 import { DIAGRAMS_SHORT } from "./ch14-diagrams-short";
 import { COMPLETION } from "./ch13-completion";
 import { MULTIPLE_CHOICE } from "./ch12-multiple-choice";
@@ -93,9 +96,9 @@ export const READING: BookOutline = {
       blurb: "The hardest passage, the last marks and your plan from 6.5 to 9.",
       tint: true,
       chapters: [
-        ch(15, "Passage 3", "Longer, more abstract and full of argument: how to keep control.", [["R-22", "Reading a difficult argument"]]),
-        ch(16, "Twelve errors that cost Band 9", "A checklist of the mistakes that stop strong readers at 8 or 8.5.", [["R-23", "Twelve errors that cost Band 9"]]),
-        ch(17, "Your route to Band 9", "A six-week plan, and how to use the site's tests and the other five books.", [["R-24", "A six-week plan from 6.5 to 9"], ["R-25", "Using the tests and the rest of the series"]]),
+        ch(15, "Passage 3", "Longer, more abstract and full of argument: how to keep control.", [["R-22", "Reading a difficult argument"]], PASSAGE3),
+        ch(16, "Twelve errors that cost Band 9", "A checklist of the mistakes that stop strong readers at 8 or 8.5.", [["R-23", "Twelve errors that cost Band 9"]], ERRORS),
+        ch(17, "Your route to Band 9", "A six-week plan, and how to use the site's tests and the other five books.", [["R-24", "A six-week plan from 6.5 to 9"], ["R-25", "Using the tests and the rest of the series"]], ROUTE),
       ],
     },
   ],

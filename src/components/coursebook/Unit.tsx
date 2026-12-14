@@ -1,0 +1,355 @@
+/**
+ * One unit of a course book, built from the same parts and colours as the Academic IELTS book
+ * (Panel, SecTitle, Chips, StudyPanel, the task box, the cue card, the model answer with margin labels).
+ */
+import { Chips, ModelText, pageName, Panel, SecTitle, SpokenText, StudyPanel, words } from "@/components/book/parts";
+import type { CourseUnit, Exercise } from "@/lib/course/types";
+import { highlight } from "@/lib/study-highlight";
+import { TOPIC_LABEL } from "@/lib/topics";
+import { ExerciseBlock } from "./Exercise";
+
+const PARA = "ABCDEFGHIJ";
+
+/** A Vietnamese note for Vietnamese learners (only printed when the school keeps VN notes). */
+export function VnNote({ text }: { text?: string }) {
+  if (!text) return null;
+  return (
+    <div className="cb-vn">
+      <span className="cb-vn-tag">VN</span>
+      <p lang="vi">{text}</p>
+    </div>
+  );
+}
+
+function Exercises({ list, prefix }: { list: Exercise[]; prefix: string }) {
+  return (
+    <>
+      {list.map((ex, i) => (
+        <ExerciseBlock key={i} ex={ex} id={`${prefix}-${i}`} />
+      ))}
+    </>
+  );
+}
+
+export default function Unit({ u, vn = true }: { u: CourseUnit; vn?: boolean }) {
+  const anchor = u.code.toLowerCase();
+  const vocabStudy = { grammar: [], vocab: u.vocab.items.map(([w, , m]) => [w, m] as [string, string]), phrases: [] };
+  const readingWords = u.reading.paras.reduce((n, p) => n + words(p), 0);
+  return (
+    <section className="bk-unit" style={{ page: pageName(anchor) }}>
+      <header className="bk-unit-head" id={anchor}>
+        <div className="bk-unit-kicker">
+          <span className="bk-code">{u.code}</span>
+          <span>
+            Unit {u.no} · {u.theme}
+          </span>
+          <span className="bk-topic">{TOPIC_LABEL[u.topic]}</span>
+        </div>
+        <h4 className="bk-unit-title">{u.title}</h4>
+      </header>
+
+      <div className="cb-goals">
+        <div className="bk-box bk-box-brand">
+          <p className="bk-box-title">In this unit you will</p>
+          <ul className="cb-goallist">
+            {u.goals.map((g) => (
+              <li key={g}>{g}</li>
+            ))}
+          </ul>
+        </div>
+        <div className="bk-box bk-box-star">
+          <p className="bk-box-title">IELTS focus</p>
+          <p>{u.ielts}</p>
+        </div>
+      </div>
+
+      <Panel tone="try" title="Warm-up" className="bk-yourturn">
+        <p>{u.warmup.intro}</p>
+        <ul className="bk-think">
+          {u.warmup.questions.map((q) => (
+            <li key={q}>{q}</li>
+          ))}
+        </ul>
+      </Panel>
+
+      {/* 1 Reading */}
+      <SecTitle icon="1" sub={`${readingWords} words`}>
+        Reading
+      </SecTitle>
+      <article className="cb-article">
+        <p className="cb-article-title">{u.reading.title}</p>
+        <p className="cb-article-lead">{u.reading.lead}</p>
+        <div className="bk-model">
+          {u.reading.paras.map((p, i) => (
+            <div key={i} className="bk-model-row">
+              <span className="bk-model-role cb-para">{PARA[i]}</span>
+              <p>{highlight(p, vocabStudy)}</p>
+            </div>
+          ))}
+        </div>
+        <p className="cb-article-note">The highlighted words are in the Vocabulary section.</p>
+      </article>
+      <Exercises list={u.reading.tasks} prefix={`${anchor}-r`} />
+
+      {/* 2 Vocabulary */}
+      <SecTitle icon="2">Vocabulary</SecTitle>
+      <Panel tone="vocab" title="Key words from the text">
+        <dl className="cb-vocab">
+          {u.vocab.items.map(([w, pos, m, ex]) => (
+            <div key={w}>
+              <dt>
+                {w} <span>{pos}</span>
+              </dt>
+              <dd>
+                {m}
+                <em>{ex}</em>
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </Panel>
+      {vn && <VnNote text={u.vocab.vn} />}
+      <Exercises list={u.vocab.practice} prefix={`${anchor}-v`} />
+
+      {/* 3 Grammar */}
+      <SecTitle icon="3" sub={u.grammar.title}>
+        Grammar
+      </SecTitle>
+      <Panel tone="think" title="Notice" sub="Find it in the text first">
+        <p>{u.grammar.notice}</p>
+      </Panel>
+      <Panel tone="grammar" title={u.grammar.title} className="bk-avoid">
+        <table className="bk-gtable">
+          <tbody>
+            {u.grammar.rules.map(([form, ex, use]) => (
+              <tr key={form}>
+                <th>{form}</th>
+                <td>
+                  <em>“{ex}”</em>
+                  <span className="bk-gtable-use">→ {use}</span>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        {u.grammar.signals && (
+          <>
+            <p className="bk-mini-h">Words that often go with each tense</p>
+            <table className="bk-key bk-key-tight cb-signals">
+              <thead>
+                <tr>
+                  {u.grammar.signals.head.map((h) => (
+                    <th key={h}>{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {u.grammar.signals.rows.map((r, i) => (
+                  <tr key={i}>
+                    {r.map((c, j) => (
+                      <td key={j}>{c}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </>
+        )}
+      </Panel>
+      {vn && <VnNote text={u.grammar.vn} />}
+      <Panel tone="trap" title="The trap" sub="Mistakes Vietnamese learners often make" className="bk-avoid">
+        <table className="cb-trap">
+          <tbody>
+            {u.grammar.trap.map((t) => (
+              <tr key={t.wrong}>
+                <td className="cb-wrong">✗ {t.wrong}</td>
+                <td className="cb-right">✓ {t.right}</td>
+                <td className="cb-why">{t.why}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </Panel>
+      <Exercises list={u.grammar.practice} prefix={`${anchor}-g`} />
+
+      {/* 4 Listening */}
+      <SecTitle icon="4" sub={u.listening.title}>
+        Listening
+      </SecTitle>
+      <Panel tone="info" title="Before you listen">
+        <p>{u.listening.context}</p>
+        <p className="cb-audio">
+          <span className="cb-audio-icon" aria-hidden="true">♪</span>
+          Audio {u.code} on aenglish.online · The audio script is at the back of the book.
+        </p>
+      </Panel>
+      <Exercises list={u.listening.tasks} prefix={`${anchor}-l`} />
+
+      {/* 5 Pronunciation */}
+      <SecTitle icon="5" sub={u.pron.title}>
+        Pronunciation
+      </SecTitle>
+      <Panel tone="info" title={u.pron.title} className="bk-avoid">
+        {u.pron.explain.map((x, i) => (
+          <p key={i}>{x}</p>
+        ))}
+        <p className="bk-mini-h">Listen and repeat</p>
+        <ul className="bk-learn">
+          {u.pron.drill.map((x) => (
+            <li key={x}>{x}</li>
+          ))}
+        </ul>
+      </Panel>
+      {vn && <VnNote text={u.pron.vn} />}
+      <Exercises list={u.pron.practice} prefix={`${anchor}-p`} />
+
+      {/* 6 Speaking */}
+      <SecTitle icon="6" sub="IELTS Speaking style">
+        Speaking
+      </SecTitle>
+      <Panel tone="try" title="Part 1 · Answer with a reason and an example" className="bk-avoid">
+        <ol className="cb-qs">
+          {u.speaking.part1.map((q, i) => (
+            <li key={q}>
+              <span className="bk-sq-n">Q{i + 1}</span> {q}
+            </li>
+          ))}
+        </ol>
+      </Panel>
+      <div className="bk-cue">
+        <p className="bk-cue-head">PART 2 · Candidate task card</p>
+        <p className="bk-cue-main">{u.speaking.card.cue}</p>
+        <p className="bk-cue-say">You should say:</p>
+        <ul>
+          {u.speaking.card.points.map((x) => (
+            <li key={x}>{x}</li>
+          ))}
+        </ul>
+        <p className="bk-cue-main bk-cue-explain">{u.speaking.card.explain}</p>
+        <p className="bk-cue-foot">Talk for one to two minutes. You have one minute to think and make notes.</p>
+      </div>
+      <div className="bk-sample">
+        <div className="bk-sample-head">
+          <span className="bk-sample-tag">Model long turn</span>
+          <span className="bk-sample-approach">One story, in time order</span>
+          <span className="bk-sample-meta">
+            {words(u.speaking.model.text)} words · {u.speaking.model.band}
+          </span>
+        </div>
+        <div className="bk-longturn">
+          <div className="bk-notes">
+            <p className="bk-notes-h">1-minute notes</p>
+            <ul>
+              {u.speaking.notes.map((n) => (
+                <li key={n}>{n}</li>
+              ))}
+            </ul>
+          </div>
+          <SpokenText text={u.speaking.model.text} />
+        </div>
+      </div>
+      <Panel tone="colloc" title="Useful phrases for this topic">
+        <Chips items={u.speaking.phrases} tone="colloc" />
+      </Panel>
+      <Panel tone="try" title="Part 3 · Discussion" className="bk-avoid">
+        <ol className="cb-qs">
+          {u.speaking.part3.map((q, i) => (
+            <li key={q}>
+              <span className="bk-sq-n">{i + 1}</span> {q}
+            </li>
+          ))}
+        </ol>
+      </Panel>
+
+      {/* 7 Writing */}
+      <SecTitle icon="7">Writing</SecTitle>
+      {u.writing.tasks.map((t) => (
+        <div key={t.label} className="cb-writing">
+          <div className="bk-exam">
+            <p className="bk-exam-head">
+              <span>{t.label.toUpperCase()}</span>
+              <span>{t.target}</span>
+            </p>
+            <p className="bk-exam-prompt">{t.prompt}</p>
+            {t.table && (
+              <table className="bk-key bk-key-tight cb-data">
+                <caption>{t.table.caption}</caption>
+                <thead>
+                  <tr>
+                    {t.table.head.map((h) => (
+                      <th key={h}>{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {t.table.rows.map((r) => (
+                    <tr key={r[0]}>
+                      {r.map((c, j) => (j ? <td key={j}>{c}</td> : <th key={j}>{c}</th>))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
+          </div>
+          <Panel tone="plan" title="The plan" className="bk-avoid">
+            <table className="bk-plan">
+              <tbody>
+                {t.plan.map((x) => (
+                  <tr key={x.role}>
+                    <th>{x.role}</th>
+                    <td>
+                      <p className="bk-plan-idea">{x.idea}</p>
+                      <ul>
+                        {x.develop.map((d) => (
+                          <li key={d}>{d}</li>
+                        ))}
+                      </ul>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </Panel>
+          <Panel tone="try" title="Try it first">
+            <p>Write your own answer before you read the model. Then compare: did you follow the plan and use this unit&apos;s grammar?</p>
+          </Panel>
+          <div className="bk-sample">
+            <div className="bk-sample-head">
+              <span className="bk-sample-tag">Model answer</span>
+              <span className="bk-sample-approach">{t.task === 1 ? "Overview first, then falls and rises" : "Friendly, clear, in four short parts"}</span>
+              <span className="bk-sample-meta">{words(t.model)} words</span>
+            </div>
+            {t.task === 1 ? (
+              <ModelText text={t.model} task={1} />
+            ) : (
+              <div className="cb-letter">
+                {t.model.split(/\n\s*\n/).map((p, i) => (
+                  <p key={i}>{p}</p>
+                ))}
+              </div>
+            )}
+          </div>
+          {t.trap && (
+            <Panel tone="trap" title="The trap">
+              <p>{t.trap}</p>
+            </Panel>
+          )}
+        </div>
+      ))}
+
+      {/* 8 Language to remember + review */}
+      <StudyPanel study={u.study} title="Language to remember from this unit" />
+      <SecTitle icon="8">Review and self-check</SecTitle>
+      <Exercises list={u.review} prefix={`${anchor}-x`} />
+      <div className="bk-box bk-box-mint bk-avoid">
+        <p className="bk-box-title">Can you do it? Tick what you can do now.</p>
+        <ul className="cb-ticks">
+          {u.goals.map((g) => (
+            <li key={g}>I can {g}.</li>
+          ))}
+        </ul>
+      </div>
+      {vn && <VnNote text={u.vnTip} />}
+    </section>
+  );
+}

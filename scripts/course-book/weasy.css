@@ -1,0 +1,16 @@
+/* Fixes for printing the course books with WeasyPrint (no CSS grid centring, one font file per face). */
+.bk-root, .bk { --font-jakarta: "BookSansW"; --font-serif: "BookSerifW"; --font-hand: "BookHandW"; font-family: "BookSansW", sans-serif; }
+.bk-sec-icon, .bk-panel-icon, .bk-sq-n, .cb-n, .cb-map-no, .cb-audio-icon, .bk-ch-no {
+  display: inline-block !important; text-align: center; vertical-align: middle;
+}
+.bk-sec-icon { line-height: 5.2mm; }
+.bk-panel-icon { line-height: 5mm; }
+.bk-sq-n { line-height: 6mm; }
+.cb-n { line-height: 4.6mm; }
+.cb-map-no { line-height: 5mm; }
+.cb-audio-icon { line-height: 5mm; }
+@page { @top-left { width: 60%; } @top-right { width: 40%; } }
+.bk-cover { box-sizing: border-box; }
+.bk-sec { display: block !important; }
+.bk-sec > span { margin-right: 2mm; vertical-align: middle; }
+.bk-sec > .bk-sec-icon { display: inline-block; }

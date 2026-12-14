@@ -5,12 +5,12 @@
  * POST {action:"review", word, grade}  -> again | hard | good | easy; the server works out the next review day
  */
 import { NextResponse } from "next/server";
-import { publishedPosts } from "@/lib/content/cache";
 import { parseLesson } from "@/lib/lesson";
 import { vnDay } from "@/lib/pig/engine";
 import { logStudy } from "@/lib/progress/study";
 import { GRADES, schedule, wordKey, type Grade } from "@/lib/progress/words";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
+import { findLessonPost } from "@/lib/course/lesson-source";
 
 export const dynamic = "force-dynamic";
 const bad = (msg: string, status = 400) => NextResponse.json({ error: msg }, { status });
@@ -48,7 +48,7 @@ export async function POST(req: Request) {
   if (!word.trim()) return bad("Which word?");
 
   if (body.action === "add") {
-    const post = (await publishedPosts()).find((p) => p.slug === String(body.slug ?? ""));
+    const post = await findLessonPost(String(body.slug ?? ""));
     if (!post) return bad("Lesson not found.", 404);
     const card = parseLesson(post.body)
       .flatMap((b) => (b.type === "vocab" ? b.items : []))

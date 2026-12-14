@@ -142,6 +142,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   const fresh = news.filter((p) => !started.has(p.slug));
   // The level from the latest level check, or else the lowest level of the student's class.
   const myLevel = levelCheck?.level?.toUpperCase() ?? levelsCovered(classes[0]?.level)[0];
+  const courseLevel = myLevel && ["A1", "A2", "B1", "B2", "C1", "C2"].includes(myLevel) ? myLevel : null;
   const suggested = (myLevel && fresh.find((p) => levelsCovered(p.level).includes(myLevel))) || fresh[0] || lesson || null;
 
   return (
@@ -270,6 +271,10 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
               <Link href="/library" className="rounded-2xl border border-line bg-lime-300 p-4 font-bold">📰 Find a lesson →</Link>
             )}
           </div>
+          <Link href={courseLevel ? `/course/${courseLevel.toLowerCase()}` : "/course"} className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-line bg-white p-4 font-bold hover:bg-paper-2" data-today-course>
+            <span><span aria-hidden="true">📘</span> My course book: Aenglish Core English{courseLevel ? ` ${courseLevel}` : ""}</span>
+            <span className="text-sm text-brand-600">Open the units →</span>
+          </Link>
         </section>
 
         <LevelSync />

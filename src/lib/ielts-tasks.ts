@@ -5,6 +5,7 @@
  * change the score on the usual task page.
  */
 import type { createAdminClient } from "@/lib/supabase/server";
+import { lessonHref } from "@/lib/course/online";
 
 type Admin = ReturnType<typeof createAdminClient>;
 
@@ -40,7 +41,7 @@ export async function handInLesson(admin: Admin, userId: string, slug: string, r
     for (const t of tasks.filter((x) => mine.has(x.class_id))) {
       const score = r.total ? Math.round((r.score / r.total) * Number(t.max_score) * 2) / 2 : 0;
       const text = `Lesson: ${r.title}\nBest score so far: ${r.score}/${r.total} (${r.total ? Math.round((r.score / r.total) * 100) : 0}%)\nExercises checked: ${r.done_parts} of ${r.all_parts}${r.done_parts >= r.all_parts ? " (all done)" : ""}`;
-      await handIn(admin, { assignmentId: t.id, userId, path: `/library/${slug}`, overall: score, text });
+      await handIn(admin, { assignmentId: t.id, userId, path: lessonHref(slug), overall: score, text });
     }
   } catch (e) {
     console.error("Lesson hand-in:", (e as Error).message);

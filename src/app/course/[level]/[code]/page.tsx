@@ -1,0 +1,122 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import LessonBody from "@/components/LessonBody";
+import LevelChip from "@/components/LevelChip";
+import SiteFooter from "@/components/SiteFooter";
+import SiteHeader from "@/components/SiteHeader";
+import { LessonProgressProvider, LessonScoreCard } from "@/components/progress/LessonProgress";
+import { parseLesson } from "@/lib/lesson";
+import { exercisesOf } from "@/lib/progress/study";
+import { COURSE_FRAMEWORK, UNIT_PARTS } from "@/lib/course/framework";
+import { COURSE_NAME, coursePath, coursePost, findCheck, findUnit, isLevel, levelItems, LEVELS, unitSlug } from "@/lib/course/online";
+
+export const dynamicParams = false;
+export function generateStaticParams() {
+  return LEVELS.flatMap((lv) => levelItems(lv).filter((i) => i.ready).map((i) => ({ level: lv.toLowerCase(), code: i.code.toLowerCase() })));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ level: string; code: string }> }) {
+  const post = coursePost(unitSlug((await params).code));
+  return { title: post ? `${post.title} · ${COURSE_NAME}` : COURSE_NAME, description: post?.excerpt };
+}
+
+export default async function CourseUnitPage({ params }: { params: Promise<{ level: string; code: string }> }) {
+  const { level, code } = await params;
+  const lv = level.toUpperCase();
+  const slug = unitSlug(code);
+  const post = coursePost(slug);
+  if (!isLevel(lv) || !post || !code.toUpperCase().startsWith(lv)) notFound();
+  const unit = findUnit(code);
+  const check = unit ? null : findCheck(code);
+  const plan = COURSE_FRAMEWORK.find((l) => l.code === lv)!;
+  const blocks = parseLesson(post.body);
+  const sections = blocks.flatMap((b) => (b.type === "h2" ? [b] : []));
+  const exercises = exercisesOf(blocks).length;
+  const items = levelItems(lv).filter((i) => i.ready);
+  const at = items.findIndex((i) => i.code.toLowerCase() === code.toLowerCase());
+  const prev = at > 0 ? items[at - 1] : null;
+  const next = at >= 0 && at < items.length - 1 ? items[at + 1] : null;
+  const readingTitle = unit?.reading.title ?? check?.reading?.title;
+  const lead = unit?.reading.lead;
+
+  return (
+    <>
+      <SiteHeader />
+      <main>
+        <header className="border-b border-line bg-white">
+          <div className="container-x py-10 sm:py-14">
+            <nav className="flex flex-wrap items-center gap-2 text-sm font-semibold text-mute" aria-label="Breadcrumb">
+              <Link href="/course" className="text-brand-600 hover:underline">{COURSE_NAME}</Link>
+              <span aria-hidden="true">/</span>
+              <Link href={`/course/${lv.toLowerCase()}`} className="text-brand-600 hover:underline">{lv} {plan.name}</Link>
+            </nav>
+            <div className="mt-6 flex flex-wrap items-center gap-2">
+              <LevelChip level={lv} />
+              <span className="chip bg-ink font-mono text-paper">{(unit?.code ?? check?.code)!}</span>
+              <span className="chip bg-paper-2">{unit ? `Unit ${unit.no} · ${unit.theme}` : check!.covers}</span>
+            </div>
+            <h1 className="mt-5 font-display text-[38px] leading-[1.06] font-bold tracking-tight text-balance sm:text-[54px]">{unit?.title ?? check!.title}</h1>
+            {unit && <p className="mt-3 text-lg font-semibold text-brand-700">IELTS focus: {unit.ielts}</p>}
+            {check && <p className="mt-4 max-w-3xl text-xl leading-8 text-ink-2">{check.intro}</p>}
+            {unit && (
+              <div className="mt-6 grid max-w-4xl gap-5 md:grid-cols-2">
+                <div className="rounded-2xl border border-line bg-lime-100/60 p-5">
+                  <p className="font-display text-lg font-bold">In this unit you will</p>
+                  <ul className="mt-2 space-y-1 text-[15px]">
+                    {unit.goals.map((g) => (
+                      <li key={g}>✓ {g}</li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="rounded-2xl border border-line bg-sky-100/60 p-5">
+                  <p className="font-display text-lg font-bold">Warm-up</p>
+                  <p className="mt-2 text-[15px]">{unit.warmup.intro}</p>
+                  <ol className="mt-2 list-decimal space-y-1 pl-5 text-[15px]">
+                    {unit.warmup.questions.map((q) => (
+                      <li key={q}>{q}</li>
+                    ))}
+                  </ol>
+                </div>
+              </div>
+            )}
+          </div>
+        </header>
+
+        <LessonProgressProvider slug={slug}>
+          <div className="container-x grid gap-12 py-12 lg:grid-cols-[minmax(0,1fr)_300px]">
+            <article id="top" className="max-w-[46rem] scroll-mt-28">
+              {readingTitle && (
+                <div className="mb-6">
+                  <p className="eyebrow">Reading</p>
+                  <h2 className="mt-1 font-display text-3xl font-bold">{readingTitle}</h2>
+                  {lead && <p className="mt-2 text-lg text-ink-2">{lead}</p>}
+                </div>
+              )}
+              <LessonBody blocks={blocks} letters />
+            </article>
+            <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
+              <LessonScoreCard exercises={exercises} />
+              <nav className="rounded-3xl border border-line bg-white p-6" aria-label="In this unit">
+                <p className="font-display text-lg font-bold">In this {unit ? "unit" : check?.kind === "test" ? "test" : "review"}</p>
+                <ol className="mt-3 space-y-1">
+                  {readingTitle && <li><a href="#top" className="block rounded-lg px-2 py-1.5 text-sm font-semibold hover:bg-paper-2">The text</a></li>}
+                  {sections.map((s) => (
+                    <li key={s.id}>
+                      <a href={`#${s.id}`} className="block rounded-lg px-2 py-1.5 text-sm font-semibold hover:bg-paper-2">{s.text}</a>
+                    </li>
+                  ))}
+                </ol>
+                {unit && <p className="mt-4 text-xs text-mute">Every unit has the same {UNIT_PARTS.length} parts, so you always know where you are.</p>}
+              </nav>
+              <div className="flex gap-2">
+                {prev && <Link href={coursePath(prev.code)} className="btn-soft flex-1 text-center">← {prev.kind === "unit" ? `Unit ${prev.no}` : prev.kind === "test" ? "Test" : "Review"}</Link>}
+                {next && <Link href={coursePath(next.code)} className="btn flex-1 text-center">{next.kind === "unit" ? `Unit ${next.no}` : next.kind === "test" ? "Test" : "Review"} →</Link>}
+              </div>
+            </aside>
+          </div>
+        </LessonProgressProvider>
+      </main>
+      <SiteFooter />
+    </>
+  );
+}

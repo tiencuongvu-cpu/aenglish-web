@@ -11,6 +11,8 @@ import { sendMail } from "@/lib/mail";
 import { getSet, mockSet, setTitle } from "@/lib/speaking";
 import { getPrompt, TASK_RUBRIC } from "@/lib/writing";
 import { SKILL_LABEL } from "@/lib/format";
+import { findLessonPost } from "@/lib/course/lesson-source";
+import { courseWorkOptions, lessonHref } from "@/lib/course/online";
 
 const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
 export const emailDailyLimit = () => Number(process.env.CLASS_EMAIL_DAILY_LIMIT ?? 200) || 0;
@@ -20,9 +22,9 @@ export type TaskInfo = { kind: "lesson" | "writing" | "speaking" | "other"; titl
 /** What a class task is (title, a short description for the AI, and where students open it). */
 export async function describeTask(a: { title: string; instructions?: string | null; skill: string; ielts_kind?: string | null; ielts_item?: string | null }): Promise<TaskInfo> {
   if (a.ielts_kind === "lesson" && a.ielts_item) {
-    const post = (await publishedPosts()).find((p) => p.slug === a.ielts_item);
+    const post = await findLessonPost(a.ielts_item);
     const sections = post ? [...post.body.matchAll(/^## (.+)$/gm)].map((m) => m[1]).join(", ") : "";
-    return { kind: "lesson", title: post?.title ?? a.title, what: `Library lesson "${post?.title ?? a.title}" (level ${post?.level ?? "?"}). ${post?.excerpt ?? ""} Sections: ${sections}.`, href: `/library/${a.ielts_item}`, level: post?.level ?? null };
+    return { kind: "lesson", title: post?.title ?? a.title, what: `${a.ielts_item.startsWith("course-") ? "Core English course item" : "Library lesson"} "${post?.title ?? a.title}" (level ${post?.level ?? "?"}). ${post?.excerpt ?? ""} Sections: ${sections}.`, href: lessonHref(a.ielts_item), level: post?.level ?? null };
   }
   if (a.ielts_kind === "writing" && a.ielts_item) {
     const p = getPrompt(a.ielts_item);
@@ -243,6 +245,7 @@ export async function libraryOptions(classLevel: string): Promise<{ value: strin
   const mock = mockSet();
   const isNew = (id: string) => (/-x-/.test(id) ? " (new)" : "");
   return [
+    ...courseWorkOptions(classLevel),
     ...levels.flatMap((lv) => posts.filter((p) => (p.level ?? "Other") === lv).map((p) => ({ value: `lesson:${p.slug}`, label: p.title, group: `Lessons · ${lv}${lv.includes(classLevel) ? " (this class)" : ""}` }))),
     ...TASK1.map((p) => ({ value: `writing:${p.id}`, label: `${p.title}${isNew(p.id)}`, group: `Task 1 · ${TYPE_LABEL[p.type]}` })),
     ...TASK2.map((p) => ({ value: `writing:${p.id}`, label: `${p.title}${isNew(p.id)}`, group: `Task 2 · ${TYPE_LABEL[p.type]}` })),

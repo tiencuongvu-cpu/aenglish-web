@@ -1,0 +1,196 @@
+/**
+ * The course map, A1 to C2: what every level and every unit teaches.
+ * 12 units per level, a review unit after units 6 and 12, and an end-of-level test.
+ * One unit = two weeks = four 90-minute classes + about 2 hours of online practice a week.
+ */
+import type { Level } from "./types";
+
+export type UnitPlan = {
+  no: number;
+  title: string;
+  theme: string;
+  grammar: string;
+  vocab: string;
+  skills: string; // reading / listening / speaking / writing focus
+  pron: string;
+  ielts?: string; // the IELTS task type the unit introduces or practises (B1+; A1–A2 = starter tasks)
+};
+
+export type LevelPlan = {
+  code: Level;
+  name: string;
+  ielts: string; // approximate IELTS band at the END of the level
+  hours: string; // guided learning hours (class + online)
+  newWords: string; // productive vocabulary target for the level
+  readingWords: string; // length of the main reading text
+  writing: string; // writing length target
+  speaking: string;
+  aim: string;
+  units: UnitPlan[];
+};
+
+export const COURSE_FRAMEWORK: LevelPlan[] = [
+  {
+    code: "A1",
+    name: "Beginner",
+    ielts: "below 3.0 (foundation)",
+    hours: "about 80 class hours + 50 hours online",
+    newWords: "about 600 words and phrases",
+    readingWords: "80–150 words",
+    writing: "20–40 words: sentences, a profile, a short message",
+    speaking: "short questions and answers about yourself",
+    aim: "Understand and use everyday words and very simple sentences about yourself, your family and your day.",
+    units: [
+      { no: 1, title: "Hello!", theme: "Meeting people", grammar: "be (I am, you are), subject pronouns, my / your", vocab: "greetings, the alphabet, numbers 1–20, countries", skills: "spell your name; a form; a first conversation", pron: "the alphabet; spelling names aloud" },
+      { no: 2, title: "My family", theme: "Family", grammar: "be (he / she / they), possessive 's, his / her / their", vocab: "family members, ages, numbers 20–100", skills: "a family photo text; describe your family", pron: "/ð/ in this, that, mother" },
+      { no: 3, title: "Things around me", theme: "Everyday objects", grammar: "a / an, plural nouns, this / that / these / those", vocab: "classroom and personal objects, colours", skills: "ask about objects; label pictures", pron: "plural -s: /s/, /z/, /ɪz/" },
+      { no: 4, title: "My home", theme: "Home", grammar: "there is / there are, prepositions of place", vocab: "rooms, furniture, in / on / under / next to", skills: "describe a room; read a flat advert", pron: "final consonants /t/, /d/, /k/" },
+      { no: 5, title: "My day", theme: "Daily routines", grammar: "present simple (I / you / we / they), time phrases", vocab: "daily routines, telling the time", skills: "a day in the life; write your timetable", pron: "thirteen / thirty: word stress in numbers" },
+      { no: 6, title: "Food I like", theme: "Food and drink", grammar: "present simple (he / she, -s), like + noun / -ing", vocab: "food, drinks, meals", skills: "a menu; order at a café", pron: "third person -s" },
+      { no: 7, title: "Free time", theme: "Hobbies", grammar: "can / can't for ability; adverbs of frequency", vocab: "free-time activities, sports", skills: "a club notice; talk about hobbies", pron: "can /kən/ and can't /kɑːnt/" },
+      { no: 8, title: "In town", theme: "Places and directions", grammar: "imperatives; prepositions of place (revision)", vocab: "places in town, directions", skills: "follow directions on a map", pron: "final consonant clusters: -st, -ts" },
+      { no: 9, title: "Shopping", theme: "Clothes and money", grammar: "How much / How many; I'd like…", vocab: "clothes, prices, shop language", skills: "buy something in a shop", pron: "rising intonation in questions" },
+      { no: 10, title: "Weather and seasons", theme: "Weather", grammar: "present continuous (now)", vocab: "weather, months, seasons", skills: "a weather report; a holiday postcard", pron: "-ing /ɪŋ/" },
+      { no: 11, title: "Last weekend", theme: "The past", grammar: "past simple: was / were, regular verbs", vocab: "weekend activities, past time phrases", skills: "a diary page; tell your weekend", pron: "-ed endings /t/, /d/, /ɪd/" },
+      { no: 12, title: "Celebrations", theme: "Festivals and plans", grammar: "be going to (plans); would like to", vocab: "Tết and festivals, dates and ordinal numbers", skills: "an invitation; plan a party", pron: "ordinal numbers and /θ/" },
+    ],
+  },
+  {
+    code: "A2",
+    name: "Elementary",
+    ielts: "about 3.0–3.5",
+    hours: "about 80 class hours + 60 hours online",
+    newWords: "about 900 more (1,500 in total)",
+    readingWords: "150–250 words",
+    writing: "50–80 words: emails, short stories, descriptions",
+    speaking: "short conversations; IELTS Part 1 style answers",
+    aim: "Talk and write about familiar topics, past events and plans in simple connected sentences.",
+    units: [
+      { no: 1, title: "People I know", theme: "Personality", grammar: "present simple vs present continuous", vocab: "personality and appearance adjectives", skills: "describe a friend; a profile page", pron: "word stress in adjectives", ielts: "Speaking Part 1 starter: answer + one reason" },
+      { no: 2, title: "Life stories", theme: "Life events", grammar: "past simple: irregular verbs, questions", vocab: "life events (be born, move, graduate)", skills: "a short biography; interview a classmate", pron: "weak forms of was / were" },
+      { no: 3, title: "Eating well", theme: "Food and health", grammar: "countable / uncountable; some, any, much, many, a lot of", vocab: "healthy habits, quantities", skills: "a health tips article; a food diary", pron: "/ʃ/ and /s/ (fish, sea)", ielts: "Reading starter: True / False" },
+      { no: 4, title: "City or country?", theme: "Places to live", grammar: "comparative adjectives", vocab: "city and countryside", skills: "compare two places", pron: "weak /ə/ in than", ielts: "Writing starter: compare two things in a short table" },
+      { no: 5, title: "Journeys", theme: "Travel", grammar: "past continuous and past simple", vocab: "transport, travel problems", skills: "a travel story", pron: "sentence stress" },
+      { no: 6, title: "At work", theme: "Jobs", grammar: "have to, don't have to, must, mustn't", vocab: "jobs and workplaces", skills: "a job advert; ask about a job", pron: "have to /hæftə/" },
+      { no: 7, title: "My gadgets", theme: "Technology", grammar: "present perfect with ever / never", vocab: "devices, apps, online activities", skills: "a survey; talk about experiences", pron: "contractions I've, she's" },
+      { no: 8, title: "Plans and dreams", theme: "The future", grammar: "be going to, present continuous for arrangements, will for quick decisions", vocab: "plans, events, invitations", skills: "make arrangements by message", pron: "'ll contraction" },
+      { no: 9, title: "Get active", theme: "Sport", grammar: "superlatives; adverbs of manner", vocab: "sports, places to do sport", skills: "a sports record article", pron: "consonant clusters: str-, spl-, -sts" },
+      { no: 10, title: "Wild world", theme: "Animals and nature", grammar: "should / shouldn't; too and enough", vocab: "animals, nature, the countryside", skills: "a nature park leaflet", pron: "/l/ and /n/ at the end of words", ielts: "Reading starter: True / False / Not Given" },
+      { no: 11, title: "Reduce, reuse", theme: "The environment", grammar: "first conditional", vocab: "recycling, waste, shopping", skills: "a school notice; give advice", pron: "linking consonant to vowel" },
+      { no: 12, title: "Friends and feelings", theme: "Relationships", grammar: "-ed / -ing adjectives; verb + -ing / to", vocab: "feelings, friendship", skills: "a problem page; write a reply", pron: "intonation to show feeling", ielts: "Speaking Part 2 starter: talk for one minute" },
+    ],
+  },
+  {
+    code: "B1",
+    name: "Intermediate",
+    ielts: "about 4.0–5.0",
+    hours: "about 80 class hours + 80 hours online",
+    newWords: "about 1,000 more (2,500 in total), with collocations",
+    readingWords: "350–500 words",
+    writing: "100–150 words: emails, stories, short essays; IELTS Task 1 and Task 2 (short versions)",
+    speaking: "IELTS Parts 1, 2 and 3 (shorter answers)",
+    aim: "Deal with most everyday situations, describe experiences and give reasons for opinions; start IELTS task types.",
+    units: [
+      { no: 1, title: "Learning for life", theme: "Education", grammar: "present tenses review; stative verbs", vocab: "school and study collocations", skills: "an article on learning; an informal email", pron: "word stress in -tion words", ielts: "Speaking Part 1: extend your answer" },
+      { no: 2, title: "Food and memory", theme: "Food and culture", grammar: "used to and would for past habits", vocab: "food, cooking, traditions", skills: "describe a tradition", pron: "used to /ˈjuːstə/", ielts: "Reading: sentence completion" },
+      { no: 3, title: "Same street, new life", theme: "Cities and change", grammar: "present perfect vs past simple; for and since", vocab: "urban life, change", skills: "a neighbourhood article; a radio interview; email about changes", pron: "contractions; -ed endings", ielts: "Speaking Part 2 (a place that has changed); Writing Task 1: a table (intro)" },
+      { no: 4, title: "Healthy habits", theme: "Health", grammar: "should, ought to, have to, need to", vocab: "health, lifestyle, advice", skills: "a health podcast; an advice letter", pron: "sentence stress on content words", ielts: "Writing Task 2: opinion essay (intro)" },
+      { no: 5, title: "Work and careers", theme: "Work", grammar: "future forms: will, going to, present continuous", vocab: "jobs, skills, career collocations", skills: "a careers fair talk; compare two jobs", pron: "contracted will ('ll)", ielts: "Writing Task 1: bar chart" },
+      { no: 6, title: "Life online", theme: "Technology", grammar: "first and second conditional", vocab: "technology, social media", skills: "an opinion article; a discussion", pron: "chunking long sentences", ielts: "Writing Task 2: advantages and disadvantages" },
+      { no: 7, title: "Our planet", theme: "Environment", grammar: "passive: present and past simple", vocab: "environment, materials, processes", skills: "a report on recycling", pron: "stress in long words (environmental)", ielts: "Writing Task 1: a simple process" },
+      { no: 8, title: "Places to visit", theme: "Travel and tourism", grammar: "defining relative clauses", vocab: "tourism, sights, describing places", skills: "a travel blog; plan a trip", pron: "linking in fast speech", ielts: "Speaking Part 2: describe a place" },
+      { no: 9, title: "News and media", theme: "Media", grammar: "reported speech (statements and questions)", vocab: "news, headlines, media", skills: "news reports; report what people said", pron: "/ɜː/ in word, world, heard", ielts: "Reading: True / False / Not Given" },
+      { no: 10, title: "Spend or save?", theme: "Money and shopping", grammar: "verb + -ing or to-infinitive", vocab: "money, shopping habits", skills: "a survey report; a discussion", pron: "saying large numbers and percentages", ielts: "Writing Task 2: discussion essay (intro)" },
+      { no: 11, title: "Arts and entertainment", theme: "Culture", grammar: "present perfect continuous", vocab: "film, music, art, opinion adjectives", skills: "a review", pron: "intonation in lists", ielts: "Speaking Part 3: give reasons and examples" },
+      { no: 12, title: "Trends and changes", theme: "Society", grammar: "language of change (rise, fall, slightly, sharply); contrast linkers", vocab: "describing data and trends", skills: "a line graph report", pron: "stress shift: an increase / to increase", ielts: "Writing Task 1: line graph" },
+    ],
+  },
+  {
+    code: "B2",
+    name: "Upper-Intermediate",
+    ielts: "about 5.5–6.5",
+    hours: "about 90 class hours + 100 hours online",
+    newWords: "about 1,500 more (4,000 in total), with academic collocations",
+    readingWords: "600–800 words",
+    writing: "IELTS Task 1 (150+ words) and Task 2 (250+ words); formal emails",
+    speaking: "full IELTS Speaking test",
+    aim: "Understand the main ideas of complex texts, argue a point clearly and write organised essays and reports.",
+    units: [
+      { no: 1, title: "Who are you?", theme: "Identity", grammar: "narrative tenses (past perfect, past continuous)", vocab: "personality, identity, upbringing", skills: "a personal story; Speaking Part 2", pron: "weak forms of had", ielts: "Speaking Part 2: describe a person" },
+      { no: 2, title: "Schools of thought", theme: "Education systems", grammar: "comparison: the more… the more, far / much / slightly", vocab: "education systems", skills: "compare data on schools", pron: "contrastive stress", ielts: "Writing Task 1: comparing two charts" },
+      { no: 3, title: "Global health", theme: "Health", grammar: "passives in all tenses; It is said that…", vocab: "medicine, public health", skills: "an academic-style article", pron: "stress in medical words", ielts: "Reading: matching headings" },
+      { no: 4, title: "The future of work", theme: "Work", grammar: "future continuous and future perfect", vocab: "automation, careers", skills: "a podcast; a problem-solution essay", pron: "weak will have /wɪləv/", ielts: "Writing Task 2: problem and solution" },
+      { no: 5, title: "Changing landscapes", theme: "Environment", grammar: "second, third and mixed conditionals", vocab: "land use, climate", skills: "maps and plans", pron: "contracted would have", ielts: "Writing Task 1: maps" },
+      { no: 6, title: "Bright ideas", theme: "Science and innovation", grammar: "non-defining and reduced relative clauses", vocab: "inventions, research", skills: "a science lecture", pron: "pausing in non-defining clauses", ielts: "Writing Task 1: processes; Listening Section 4" },
+      { no: 7, title: "Crime and justice", theme: "Society", grammar: "modals of deduction: present and past", vocab: "crime, law, punishment", skills: "a news story; speculation", pron: "must have /mʌstəv/", ielts: "Speaking Part 3: speculate" },
+      { no: 8, title: "A smaller world", theme: "Globalisation and culture", grammar: "wish and if only", vocab: "culture, globalisation", skills: "a debate; discuss both views", pron: "intonation for regret", ielts: "Writing Task 2: discuss both views" },
+      { no: 9, title: "Selling dreams", theme: "Media and advertising", grammar: "reporting verbs (claim, deny, suggest)", vocab: "advertising, persuasion", skills: "analyse adverts", pron: "persuasive stress", ielts: "Reading: Yes / No / Not Given" },
+      { no: 10, title: "Moving cities", theme: "Transport and urban planning", grammar: "cohesion: reference words, substitution", vocab: "transport, planning", skills: "mixed charts", pron: "linking and catenation", ielts: "Writing Task 1: two different charts" },
+      { no: 11, title: "Generations", theme: "Family and ageing", grammar: "gerund and infinitive with a change in meaning", vocab: "family, ageing, generations", skills: "a long turn with fluency", pron: "fillers and natural pausing", ielts: "Speaking Part 2: fluency strategies" },
+      { no: 12, title: "Money matters", theme: "Economy", grammar: "noun phrases and nominalisation (intro); hedging", vocab: "economics, consumers", skills: "an economics article; a two-part question essay", pron: "stress in word families (economy, economic)", ielts: "Writing Task 2: two-part question" },
+    ],
+  },
+  {
+    code: "C1",
+    name: "Advanced",
+    ielts: "about 7.0–8.0",
+    hours: "about 90 class hours + 120 hours online",
+    newWords: "about 2,000 more, with academic and less common vocabulary",
+    readingWords: "800–1,000 words",
+    writing: "Band 7+ Task 1 and Task 2 under time, with detailed feedback",
+    speaking: "extended, abstract discussion; full mock tests",
+    aim: "Understand long, demanding texts and implied meaning; use language flexibly and precisely for study and work.",
+    units: [
+      { no: 1, title: "Language and thought", theme: "Language and the mind", grammar: "tense and aspect for stance and distance", vocab: "cognition, communication", skills: "an academic article", pron: "nuclear stress", ielts: "Reading: Yes / No / Not Given (writer's views)" },
+      { no: 2, title: "Megacities", theme: "Urbanisation", grammar: "nominalisation for academic style", vocab: "urban growth, infrastructure", skills: "a report on urban data", pron: "stress in compound nouns", ielts: "Writing Task 1: dynamic data at Band 7+" },
+      { no: 3, title: "Science and ethics", theme: "Science", grammar: "inversion for emphasis (Not only…, Rarely…)", vocab: "ethics, research", skills: "a lecture; an opinion essay with nuance", pron: "emphatic stress", ielts: "Writing Task 2: opinion with a clear, qualified position" },
+      { no: 4, title: "The global economy", theme: "Economics", grammar: "hedging and boosting (tend to, arguably, undoubtedly)", vocab: "academic word list: economy", skills: "a long article; summary", pron: "intonation for tentative claims", ielts: "Reading: summary completion" },
+      { no: 5, title: "Health systems", theme: "Health", grammar: "participle clauses", vocab: "healthcare, policy", skills: "process and map at precision", pron: "word stress in academic word families", ielts: "Writing Task 1: process and map (Band 7+)" },
+      { no: 6, title: "Learning machines", theme: "Education and AI", grammar: "conditionals without if (Should…, Were it not for…)", vocab: "artificial intelligence, education", skills: "a seminar discussion", pron: "chunking and pausing in long turns", ielts: "Speaking Part 3: abstract ideas" },
+      { no: 7, title: "Saving species", theme: "Conservation", grammar: "collocation and register (formal vs informal)", vocab: "biodiversity, conservation", skills: "a documentary; a problem-cause-solution essay", pron: "connected speech", ielts: "Writing Task 2: causes and solutions" },
+      { no: 8, title: "Who pays for art?", theme: "Arts and funding", grammar: "concession and contrast (albeit, whereas, even though)", vocab: "the arts, public money", skills: "a debate", pron: "contrastive intonation", ielts: "Writing Task 2: discuss both views (Band 7+)" },
+      { no: 9, title: "Work and wellbeing", theme: "Work", grammar: "modals for criticism and regret (should have, needn't have)", vocab: "wellbeing, workplace", skills: "a case study", pron: "weak forms in past modals", ielts: "Listening Section 3: academic discussion" },
+      { no: 10, title: "People on the move", theme: "Migration", grammar: "complex noun phrases; prepositional phrases", vocab: "migration, identity", skills: "a research summary", pron: "stress and rhythm in long noun phrases", ielts: "Reading: matching features and information" },
+      { no: 11, title: "Truth and trust", theme: "Media", grammar: "reporting and evaluating sources (claim, contend, allegedly)", vocab: "media, evidence, bias", skills: "critical reading", pron: "attitude through intonation", ielts: "Reading: writer's purpose and opinion" },
+      { no: 12, title: "Taking risks", theme: "Innovation", grammar: "cohesion across paragraphs; ellipsis", vocab: "risk, innovation", skills: "full mock test", pron: "fluency review", ielts: "Full IELTS mock test with feedback" },
+    ],
+  },
+  {
+    code: "C2",
+    name: "Proficiency",
+    ielts: "about 8.0–9.0",
+    hours: "about 100 class hours + 150 hours online",
+    newWords: "precise, idiomatic and specialised vocabulary",
+    readingWords: "1,000+ words, dense academic texts",
+    writing: "Band 8–9 Task 1 and Task 2; editing your own writing",
+    speaking: "precise, natural, nuanced discussion at examiner level",
+    aim: "Understand virtually everything; express fine shades of meaning precisely, naturally and persuasively.",
+    units: [
+      { no: 1, title: "What do we know?", theme: "Knowledge", grammar: "precise modality and stance", vocab: "epistemology, evidence", skills: "a dense academic text", pron: "subtle stress for meaning", ielts: "Reading: Band 8–9 distractors" },
+      { no: 2, title: "Cities of tomorrow", theme: "Urban futures", grammar: "information structure: fronting, end-weight", vocab: "planning, sustainability", skills: "a policy paper", pron: "rhythm in formal speech", ielts: "Writing Task 1: Band 9 selection of key features" },
+      { no: 3, title: "Living language", theme: "Language change", grammar: "idiomatic and figurative language", vocab: "language, register", skills: "an essay on language change", pron: "idioms in connected speech", ielts: "Speaking: natural idiomatic language" },
+      { no: 4, title: "Bioethics", theme: "Science and ethics", grammar: "the subjunctive; complex conditionals", vocab: "medicine, ethics", skills: "a formal argument", pron: "measured, persuasive delivery", ielts: "Writing Task 2: complex opinion questions" },
+      { no: 5, title: "Measuring happiness", theme: "Economics and wellbeing", grammar: "approximation and precise quantifiers", vocab: "data, wellbeing", skills: "complex data sets", pron: "numbers in fluent speech", ielts: "Writing Task 1: multiple data sets at Band 9" },
+      { no: 6, title: "Heritage and memory", theme: "History and culture", grammar: "narrative and descriptive style; rhetorical devices", vocab: "heritage, memory", skills: "a feature article", pron: "storytelling intonation", ielts: "Speaking Part 2 at Band 9" },
+      { no: 7, title: "Who governs?", theme: "Global governance", grammar: "argument: refutation and counter-argument", vocab: "politics, institutions", skills: "a debate", pron: "emphasis and contrast", ielts: "Writing Task 2: rebut the opposing view" },
+      { no: 8, title: "Explaining science", theme: "Science communication", grammar: "paraphrase and summary at precision", vocab: "science, public understanding", skills: "summarise a lecture", pron: "clarity in technical speech", ielts: "Listening Section 4 at Band 8–9" },
+      { no: 9, title: "Privacy", theme: "Technology and rights", grammar: "lexical precision; near-synonyms", vocab: "data, rights, surveillance", skills: "a position paper", pron: "word stress in near-synonyms", ielts: "Lexical Resource at Band 9" },
+      { no: 10, title: "The creative mind", theme: "Creativity", grammar: "discourse markers in speech", vocab: "creativity, psychology", skills: "a seminar", pron: "natural fluency devices", ielts: "Speaking Part 3 at Band 9" },
+      { no: 11, title: "Fair shares", theme: "Environment and justice", grammar: "evaluation and hedging at expert level", vocab: "justice, climate policy", skills: "an extended essay", pron: "tone and attitude", ielts: "Writing Task 2: Band 9 coherence" },
+      { no: 12, title: "Leading well", theme: "Leadership", grammar: "editing for accuracy and style", vocab: "leadership, power", skills: "full mock test and self-editing", pron: "final fluency check", ielts: "Full IELTS mock test at Band 8–9" },
+    ],
+  },
+];
+
+/** The same nine parts in every unit, so students always know where they are (A1 to C2). */
+export const UNIT_PARTS = [
+  ["Warm-up and goals", "Start talking; see what you will be able to do"],
+  ["Reading", "An original text, comprehension and IELTS-style questions"],
+  ["Vocabulary", "Key words with meanings, examples and practice"],
+  ["Grammar", "Notice the grammar in the text, the rules, the trap, practice"],
+  ["Listening", "An original recording with IELTS-style questions"],
+  ["Pronunciation", "One sound or feature Vietnamese learners find hard"],
+  ["Speaking", "IELTS-style Part 1, Part 2 card and Part 3, with a model answer"],
+  ["Writing", "A task with a plan and a model answer"],
+  ["Language to remember and review", "The unit's key language, a review test and a self-check"],
+] as const;

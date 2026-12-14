@@ -8,7 +8,6 @@
  */
 import { NextResponse } from "next/server";
 import { getSessionProfile, isMember } from "@/lib/auth";
-import { publishedPosts } from "@/lib/content/cache";
 import { getSettings } from "@/lib/content/settings";
 import { levelFromScore } from "@/lib/content/site";
 import { parseLesson } from "@/lib/lesson";
@@ -16,6 +15,7 @@ import { cleanAnswers, exercisePoints, exercisesOfBody, gradeExercise, logStudy,
 import { handInLesson } from "@/lib/ielts-tasks";
 import { wordKey } from "@/lib/progress/words";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
+import { findLessonPost } from "@/lib/course/lesson-source";
 
 export const dynamic = "force-dynamic";
 
@@ -42,7 +42,7 @@ export async function GET(req: Request) {
   }
   const slug = String(url.searchParams.get("slug") ?? "").slice(0, 200);
   if (!slug) return bad("Which lesson?");
-  const post = (await publishedPosts()).find((p) => p.slug === slug);
+  const post = await findLessonPost(slug);
   const vocab = post ? parseLesson(post.body).flatMap((b) => (b.type === "vocab" ? b.items.map((v) => v.word) : [])) : [];
   const [{ data }, { data: words }, { data: writings }] = await Promise.all([
     supabase.from("lesson_results").select("parts, score, total, done_parts, all_parts, updated_at").eq("student_id", profile.id).eq("slug", slug).maybeSingle(),
@@ -100,7 +100,7 @@ export async function POST(req: Request) {
 
   if (body.action !== "lesson") return bad("Unknown action.");
   const slug = String(body.slug ?? "").slice(0, 200);
-  const post = (await publishedPosts()).find((p) => p.slug === slug);
+  const post = await findLessonPost(slug);
   if (!post) return bad("Lesson not found.", 404);
   const exercises = exercisesOfBody(post.body);
   const ex = Number(body.ex);

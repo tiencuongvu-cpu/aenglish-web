@@ -74,9 +74,10 @@ export default async function CoursesPage() {
                       </ul>
                       <p className="mt-5 text-sm"><span className="font-bold">Exam focus:</span> {l.exams}</p>
                       <div className="mt-6 flex flex-wrap gap-2">
-                      <Link href="/join" className="btn">Join a {l.code} class</Link>
-                      <Link href={`/trial?level=${l.code}`} className="btn-ghost">Free trial</Link>
-                    </div>
+                        <Link href="/join" className="btn">Join a {l.code} class</Link>
+                        <Link href={`/trial?level=${l.code}`} className="btn-ghost">Free trial</Link>
+                        <Link href={`/course/${l.code.toLowerCase()}`} className="btn-soft">Open the {l.code} course book</Link>
+                      </div>
                     </div>
                   </div>
                 </div>

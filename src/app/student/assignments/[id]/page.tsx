@@ -7,6 +7,7 @@ import { requireRole } from "@/lib/auth";
 import { fmtDate, relTime, SKILL_COLOR, SKILL_LABEL } from "@/lib/format";
 import { ieltsHref } from "@/lib/ielts-links";
 import { deadlineNote } from "@/lib/class-work";
+import { lessonHref } from "@/lib/course/online";
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -108,7 +109,7 @@ export default async function StudentAssignment({ params }: { params: Promise<{ 
             {sub?.text_answer && <p className="rounded-2xl bg-paper p-3 text-sm whitespace-pre-wrap">{sub.text_answer}</p>}
             <div className="flex flex-wrap gap-2">
               {sub && <Link href={`/student/work?tab=lessons&open=${encodeURIComponent(a.ielts_item)}#open`} className="btn-ghost">See my answers</Link>}
-              <Link href={`/library/${a.ielts_item}`} className="btn btn-accent">{sub ? "Open the lesson again" : "Start the lesson"}</Link>
+              <Link href={lessonHref(a.ielts_item)} className="btn btn-accent">{sub ? "Open the lesson again" : "Start the lesson"}</Link>
             </div>
           </section>
         ) : a.ielts_kind && a.ielts_item ? (

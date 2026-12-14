@@ -5,9 +5,9 @@
  * server restarts, so the admin pages and the game can be tried out; nothing reaches a database.
  */
 import { NEWS_2026 } from "@/lib/content/news-2026";
-import { SAMPLE_POSTS } from "@/lib/content/sample-posts";
+import { NEWS_LESSON_BODY, SAMPLE_POSTS } from "@/lib/content/sample-posts";
 import { demoWritingAttempts } from "./writing";
-import { demoLessonResults, demoLevelChecks, demoStudyLog } from "./study";
+import { demoLessonResults, demoLevelChecks, demoPostViews, demoStudyLog } from "./study";
 import { demoIeltsSubmission, demoIeltsTask, demoNotes, demoSpeakingAttempts, demoSummaries } from "./speaking";
 import {
   FX_ASSIGNMENTS,
@@ -40,13 +40,13 @@ function db(): Record<string, Row[]> {
       submitted_at: iso(-s.submittedHoursAgo),
       graded_at: s.gradedHoursAgo == null ? null : iso(-s.gradedHoursAgo),
     }) as Row).concat([demoIeltsSubmission()]),
-    posts: SAMPLE_POSTS.map((p, i) => ({
+    posts: (SAMPLE_POSTS.map((p, i) => ({
       id: `dp000000-0000-4000-8000-00000000000${i}`,
       ...p,
       author_id: p.author === "an" ? FX_PROFILES[0].id : FX_PROFILES[1].id,
       published_at: p.published ? iso(-p.hoursAgo) : null,
       created_at: iso(-p.hoursAgo - 1),
-    })).concat(
+    })) as Row[]).concat(
       // the 2026 news archive (supabase/news-2026.sql on the real site)
       NEWS_2026.map((l, i) => ({
         id: `dn000000-0000-4000-8000-${String(i + 1).padStart(12, "0")}`,
@@ -62,7 +62,8 @@ function db(): Record<string, Row[]> {
         author_id: FX_PROFILES[0].id,
         published_at: `${l.date}T00:00:00.000Z`,
         created_at: `${l.date}T00:00:00.000Z`,
-      })),
+      })) as Row[],
+      demoPlannedPosts(),
     ),
     pig_pens: demoPens(),
     writing_attempts: demoWritingAttempts(),
@@ -72,6 +73,7 @@ function db(): Record<string, Row[]> {
     lesson_results: demoLessonResults(),
     level_checks: demoLevelChecks(),
     study_log: demoStudyLog(),
+    post_views: demoPostViews(),
     site_settings: [],
     ielts_items: [],
     class_emails: [],
@@ -81,6 +83,43 @@ function db(): Record<string, Row[]> {
       { id: "dm000000-0000-4000-8000-000000000003", name: "Vương Thảo", email: "thao.v@example.com", topic: "general", body: "Love the news lessons! Could you add more about the environment?", handled: true, created_at: iso(-24 * 4) },
     ],
   };
+}
+
+/**
+ * Two posts for the content calendar: a lesson SCHEDULED for next Monday 7:00 (Vietnam time; hidden on
+ * the public site until then) and a DRAFT planned for the Thursday after.
+ */
+function demoPlannedPosts(): Row[] {
+  const monday = vnWeekKey(new Date(Date.now() + 7 * 24 * HOUR));
+  const at = (date: string, plus: number) => new Date(Date.parse(`${date}T00:00:00Z`) + plus * 24 * HOUR).toISOString();
+  return [
+    {
+      id: "dq000000-0000-4000-8000-000000000001",
+      kind: "news",
+      title: "Teachers learn to teach AI (coming next Monday)",
+      slug: "teachers-learn-to-teach-ai-next-week",
+      excerpt: "A scheduled lesson: it goes live by itself next Monday at 7:00.",
+      body: NEWS_LESSON_BODY,
+      level: "B1–B2",
+      author_id: FX_PROFILES[0].id,
+      published: true,
+      published_at: at(monday, 0), // 00:00 UTC = 7:00 in Vietnam
+      created_at: iso(-3),
+    },
+    {
+      id: "dq000000-0000-4000-8000-000000000002",
+      kind: "news",
+      title: "Hobbies that help you relax (draft)",
+      slug: "hobbies-that-help-you-relax",
+      excerpt: "A topic lesson still being written.",
+      body: "## The story\n\nWrite the story here.",
+      level: "A2–B1",
+      author_id: FX_PROFILES[0].id,
+      published: false,
+      published_at: at(monday, 3),
+      created_at: iso(-2),
+    },
+  ];
 }
 
 /** Monday of this week in Vietnam time, as YYYY-MM-DD (same rule as the real database). */
@@ -155,6 +194,15 @@ function splitTop(s: string) {
   return out;
 }
 
+/** Compare like Postgres would: timestamps as instants (they come in different ISO spellings), the rest as text. */
+function cmp(a: unknown, b: unknown) {
+  const ts = (x: unknown) => (typeof x === "string" && /^\d{4}-\d\d-\d\dT/.test(x) ? Date.parse(x) : NaN);
+  const [x, y] = [ts(a), ts(b)];
+  if (!Number.isNaN(x) && !Number.isNaN(y)) return x - y;
+  const [p, q] = [String(a ?? ""), String(b ?? "")];
+  return p < q ? -1 : p > q ? 1 : 0;
+}
+
 function get(row: Row, path: string): unknown {
   return path.split(".").reduce<unknown>((v, k) => (v && typeof v === "object" ? (v as Row)[k] : undefined), row);
 }
@@ -173,6 +221,7 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
   const classOfAssignment = (aid: unknown) => data.assignments.find((a) => a.id === aid)?.class_id;
   switch (table) {
     case "messages":
+    case "post_views":
       return false;
     case "ielts_items":
       return row.published === true;
@@ -209,6 +258,7 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
   private filters: ((r: Row) => boolean)[] = [];
   private sorts: [string, boolean, boolean][] = [];
   private max: number | null = null;
+  private skip = 0;
   private mode: "many" | "single" | "maybe" = "many";
   private cols = "*";
   private countOnly = false;
@@ -262,7 +312,19 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
     return this;
   }
   gte(c: string, v: unknown) {
-    this.filters.push((r) => String(get(r, c) ?? "") >= String(v));
+    this.filters.push((r) => get(r, c) != null && cmp(get(r, c), v) >= 0);
+    return this;
+  }
+  lte(c: string, v: unknown) {
+    this.filters.push((r) => get(r, c) != null && cmp(get(r, c), v) <= 0);
+    return this;
+  }
+  gt(c: string, v: unknown) {
+    this.filters.push((r) => get(r, c) != null && cmp(get(r, c), v) > 0);
+    return this;
+  }
+  lt(c: string, v: unknown) {
+    this.filters.push((r) => get(r, c) != null && cmp(get(r, c), v) < 0);
     return this;
   }
   is(c: string, v: unknown) {
@@ -291,6 +353,11 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
   }
   limit(n: number) {
     this.max = n;
+    return this;
+  }
+  range(from: number, to: number) {
+    this.skip = from;
+    this.max = to - from + 1;
     return this;
   }
   single() {
@@ -368,7 +435,7 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
       });
     }
     const count = rows.length;
-    if (this.max != null) rows = rows.slice(0, this.max);
+    if (this.max != null || this.skip) rows = rows.slice(this.skip, this.max == null ? undefined : this.skip + this.max);
     if (this.countOnly) return { data: null, error: null, count };
     if (this.mode !== "many") return { data: rows[0] ?? null, error: null, count };
     return { data: rows, error: null, count };
@@ -445,6 +512,16 @@ export function createDemoClient(uid: string | null) {
     rpc: async (name: string, args: Record<string, unknown>) => {
       if (name === "class_leaderboard") return { data: demoLeaderboard(data, String(args.cid)), error: null };
       if (name === "pig_leaderboard") return { data: demoPigBoard(data, Number(args?.lim ?? 10)), error: null };
+      if (name === "count_post_view") {
+        // Like the real function: service role only, one statement adds the view.
+        if (uid !== SERVICE_UID) return { data: null, error: { message: "permission denied for function count_post_view" } };
+        const row = data.post_views.find((r) => r.slug === args.p_slug && r.day === args.p_day);
+        if (row) {
+          row.views = Number(row.views) + 1;
+          row.members = Number(row.members) + (args.p_member ? 1 : 0);
+        } else data.post_views.push({ slug: args.p_slug, day: args.p_day, views: 1, members: args.p_member ? 1 : 0 });
+        return { data: null, error: null };
+      }
       return { data: null, error: null };
     },
     auth: {

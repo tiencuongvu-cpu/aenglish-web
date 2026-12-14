@@ -7,6 +7,7 @@ import { unstable_cache } from "next/cache";
 import { DEMO } from "@/lib/demo/mode";
 import type { Post } from "@/lib/posts";
 import { createPublicClient } from "@/lib/supabase/public";
+import { isLive } from "@/lib/schedule";
 
 export const POSTS_TAG = "posts";
 export const SETTINGS_TAG = "settings";
@@ -17,7 +18,12 @@ export function cached<A extends unknown[], R>(fn: (...a: A) => Promise<R>, key:
   return DEMO ? fn : unstable_cache(fn, [key], { tags, revalidate });
 }
 
-/** Every published post, newest first. Throws on a database error so a failure is never cached. */
+/**
+ * Every published post, newest first, INCLUDING scheduled ones (published_at in the future).
+ * Never show this list to visitors: use publishedPosts(), which drops scheduled posts at read time,
+ * so a scheduled lesson appears by itself once its time comes, even from this cached copy.
+ * Throws on a database error so a failure is never cached.
+ */
 export const getPublishedPosts = cached(
   async (): Promise<Post[]> => {
     const { data, error } = await createPublicClient()
@@ -33,8 +39,14 @@ export const getPublishedPosts = cached(
   600,
 );
 
-/** Published posts, or an empty list if the database can't be reached. */
+/** Live posts (published and their time has come), or an empty list if the database can't be reached. */
 export async function publishedPosts(): Promise<Post[]> {
+  const now = Date.now();
+  return (await allPublishedPosts()).filter((p) => isLive(p, now));
+}
+
+/** Published posts including scheduled ones (admin use, and to answer 404 for a scheduled lesson). */
+export async function allPublishedPosts(): Promise<Post[]> {
   try {
     return await getPublishedPosts();
   } catch {

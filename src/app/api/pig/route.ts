@@ -5,6 +5,7 @@
  */
 import { createHash } from "node:crypto";
 import { NextResponse } from "next/server";
+import { publishedPosts } from "@/lib/content/cache";
 import { getSettings } from "@/lib/content/settings";
 import { aiEnabled, coach, toStory, type Story, type Turn } from "@/lib/pig/coach";
 import { computeDelta, feedPen, hunger, NEW_PEN, TARGETS, vnDay, vnWeek, type Pen, type QuestionType, type Target } from "@/lib/pig/engine";
@@ -36,16 +37,12 @@ const clip = (s: unknown, n: number) => String(s ?? "").slice(0, n);
 const fingerprint = (s: string) => createHash("sha256").update(s.toLowerCase().replace(/\s+/g, " ").trim()).digest("hex").slice(0, 24);
 const bad = (msg: string, status = 400) => NextResponse.json({ error: msg }, { status });
 
+/** The 12 newest LIVE news lessons (scheduled ones wait for their time), from the shared cache. */
 async function loadStories(): Promise<Story[]> {
-  const supabase = await createClient();
-  const { data } = await supabase
-    .from("posts")
-    .select("slug, title, excerpt, body, level, published_at")
-    .eq("published", true)
-    .eq("kind", "news")
-    .order("published_at", { ascending: false })
-    .limit(12);
-  return ((data ?? []) as Parameters<typeof toStory>[0][]).map(toStory);
+  return (await publishedPosts())
+    .filter((p) => p.kind === "news")
+    .slice(0, 12)
+    .map(toStory);
 }
 
 async function whoAmI() {

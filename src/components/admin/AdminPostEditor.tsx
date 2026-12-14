@@ -4,6 +4,7 @@ import { useActionState, useRef, useState } from "react";
 import LessonBody from "@/components/LessonBody";
 import { savePostAdmin } from "@/app/admin/actions";
 import { parseLesson } from "@/lib/lesson";
+import PublishChoice from "./PublishChoice";
 
 export type EditablePost = {
   id: string;
@@ -91,16 +92,12 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
             ))}
           </datalist>
         </div>
-        <div className="sm:col-span-4">
+        <div className="sm:col-span-6">
           <label className="label" htmlFor="slug">Web address</label>
           <div className="flex items-center gap-1 text-sm text-mute">
             <span className="shrink-0">aenglish.online/library/</span>
             <input className="input" id="slug" name="slug" defaultValue={post.slug} placeholder="made from the title if empty" />
           </div>
-        </div>
-        <div className="sm:col-span-2">
-          <label className="label" htmlFor="published_at">Date shown</label>
-          <input className="input" type="date" id="published_at" name="published_at" defaultValue={post.published_at ? new Date(new Date(post.published_at).getTime() + 7 * 3600_000).toISOString().slice(0, 10) : ""} />
         </div>
       </section>
 
@@ -144,9 +141,7 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
       </section>
 
       <div className="sticky bottom-4 z-10 flex flex-wrap items-center gap-4 rounded-2xl border border-line bg-white p-4 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
-        <label className="flex items-center gap-2 font-bold">
-          <input type="checkbox" name="published" defaultChecked={post.published} className="h-5 w-5 accent-brand-600" /> Show on the website
-        </label>
+        <PublishChoice published={post.published} publishedAt={post.published_at} />
         <button className="btn btn-accent" disabled={pending}>{pending ? "Saving…" : "Save"}</button>
         {state?.ok && <span className="text-sm font-semibold text-lime-700">{state.ok}</span>}
         {state?.error && <span className="text-sm font-semibold text-rose-500">{state.error}</span>}

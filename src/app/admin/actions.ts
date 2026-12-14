@@ -8,6 +8,7 @@ import { DEFAULT_SETTINGS, SETTING_KEYS, type Settings } from "@/lib/content/set
 import { notifyStudentDecision } from "@/lib/mail";
 import { NEW_PEN } from "@/lib/pig/engine";
 import { slugify } from "@/lib/posts";
+import { fmtVnShort, publishFields } from "@/lib/schedule";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 /** Every admin action starts here: signed in and the admin. */
@@ -116,7 +117,8 @@ export async function deleteAccount(personId: string) {
 
 export async function setPublished(postId: string, published: boolean) {
   const supabase = await adminClient();
-  await supabase.from("posts").update({ published, published_at: published ? new Date().toISOString() : null }).eq("id", postId);
+  // Unpublishing keeps the date, so the post stays on its day in the content calendar (as a draft).
+  await supabase.from("posts").update(published ? { published, published_at: new Date().toISOString() } : { published }).eq("id", postId);
   revalidatePath("/admin", "layout");
   refreshSite();
 }
@@ -138,8 +140,10 @@ export async function savePostAdmin(id: string, _prev: Result, formData: FormDat
   let slug = slugify(str(formData, "slug") || title);
   const { data: clash } = await supabase.from("posts").select("id").eq("slug", slug).maybeSingle();
   if (clash && clash.id !== id) slug = `${slug}-${Date.now().toString(36).slice(-4)}`;
-  const published = formData.get("published") === "on";
-  const dateField = str(formData, "published_at");
+  // Draft / Publish now / Schedule (Vietnam date and time); see src/lib/schedule.ts.
+  const when = publishFields((k) => str(formData, k));
+  if (when.error) return { error: when.error };
+  const { published, published_at } = when;
   const row = {
     kind,
     title,
@@ -148,7 +152,7 @@ export async function savePostAdmin(id: string, _prev: Result, formData: FormDat
     body: String(formData.get("body") ?? "").replace(/\r\n/g, "\n").trim(),
     level: str(formData, "level") || null,
     published,
-    published_at: published ? (dateField ? new Date(`${dateField}T08:00:00+07:00`).toISOString() : new Date().toISOString()) : null,
+    published_at,
   };
   if (id === "new") {
     const { data, error } = await supabase.from("posts").insert({ ...row, author_id: userId }).select("id").single();
@@ -161,6 +165,7 @@ export async function savePostAdmin(id: string, _prev: Result, formData: FormDat
   if (error) return { error: `Could not save: ${error.message}` };
   revalidatePath("/admin", "layout");
   refreshSite();
+  if (when.mode === "schedule" && published_at) return { ok: `Scheduled: it goes live by itself on ${fmtVnShort(published_at)} (Vietnam time).` };
   return { ok: published ? "Saved and live on the website." : "Saved as a draft (not on the website yet)." };
 }
 

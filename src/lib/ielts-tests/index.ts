@@ -4,8 +4,9 @@ import { L01 } from "./listening/l01";
 import { L02 } from "./listening/l02";
 import { R01 } from "./reading/r01";
 import { R02 } from "./reading/r02";
+import { R03 } from "./reading/r03";
 
-export const READING_TESTS: ReadingTest[] = [R01, R02];
+export const READING_TESTS: ReadingTest[] = [R01, R02, R03];
 export const LISTENING_TESTS: ListeningTest[] = [L01, L02];
 
 export function testsFor(skill: Skill): Test[] {

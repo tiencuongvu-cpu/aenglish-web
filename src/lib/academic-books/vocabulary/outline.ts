@@ -1,5 +1,12 @@
 /** Academic IELTS Vocabulary for Writing & Speaking: the full plan of the book. */
 import type { BookOutline } from "../types";
+import { TECHNOLOGY } from "./ch17-technology";
+import { GOVERNMENT } from "./ch16-government";
+import { SOCIETY } from "./ch15-society";
+import { WORK } from "./ch14-work";
+import { HEALTH } from "./ch13-health";
+import { ENERGY } from "./ch12-energy";
+import { EDUCATION } from "./ch10-education";
 import { EXPLAINING } from "./ch09-explaining";
 import { POSITION } from "./ch08-position";
 import { PROCESSES_MAPS } from "./ch07-processes-maps";
@@ -72,14 +79,14 @@ export const VOCABULARY: BookOutline = {
       title: "Topic vocabulary",
       blurb: "The twelve IELTS topic areas, each taught for Writing and for Speaking, with every word shown in a Band 9 model.",
       chapters: [
-        { no: 10, anchor: "ch-10", title: "Education", blurb: "Schools, universities, skills and lifelong learning.", units: [{ code: "V-30", title: "Schools, teachers and learning" }, { code: "V-31", title: "Universities, skills and careers" }, { code: "V-32", title: "Speaking about your studies" }] },
+        { no: 10, anchor: "ch-10", title: "Education", blurb: "Schools, universities, skills and lifelong learning.", units: [{ code: "V-30", title: "Schools, teachers and learning" }, { code: "V-31", title: "Universities, skills and careers" }, { code: "V-32", title: "Speaking about your studies" }], body: EDUCATION },
         { no: 11, anchor: "ch-11", title: "The environment", blurb: "Pollution, waste, climate, wildlife and the solutions to them.", units: [{ code: "V-33", title: "Environmental problems: pollution, waste and climate" }, { code: "V-34", title: "Protecting nature: solutions and responsibility" }, { code: "V-35", title: "Speaking about weather, nature and green habits" }], body: ENVIRONMENT },
-        { no: 12, anchor: "ch-12", title: "Energy and resources", blurb: "Fossil fuels, renewables, water and food supply.", units: [{ code: "V-36", title: "Energy: sources, supply and efficiency" }, { code: "V-37", title: "Resources: water, food and materials" }] },
-        { no: 13, anchor: "ch-13", title: "Health and food", blurb: "Lifestyle, healthcare, diet and public health.", units: [{ code: "V-38", title: "Lifestyle, diet and fitness" }, { code: "V-39", title: "Healthcare and public health policy" }, { code: "V-40", title: "Speaking about health, food and sport" }] },
-        { no: 14, anchor: "ch-14", title: "Work and the economy", blurb: "Jobs, careers, business and money.", units: [{ code: "V-41", title: "Work, careers and the workplace" }, { code: "V-42", title: "Business, trade and the economy" }, { code: "V-43", title: "Speaking about your work or future job" }] },
-        { no: 15, anchor: "ch-15", title: "Family and society", blurb: "Families, generations, communities and social change.", units: [{ code: "V-44", title: "Family, children and ageing" }, { code: "V-45", title: "Communities, equality and social change" }, { code: "V-46", title: "Speaking about people in your life" }] },
-        { no: 16, anchor: "ch-16", title: "Government, law and crime", blurb: "Policy, public spending, crime and punishment.", units: [{ code: "V-47", title: "Government, policy and public spending" }, { code: "V-48", title: "Crime, punishment and the law" }] },
-        { no: 17, anchor: "ch-17", title: "Technology and science", blurb: "Digital life, research and innovation.", units: [{ code: "V-49", title: "Technology, science and innovation" }, { code: "V-50", title: "Speaking about phones, apps and the internet" }] },
+        { no: 12, anchor: "ch-12", title: "Energy and resources", blurb: "Fossil fuels, renewables, water and food supply.", units: [{ code: "V-36", title: "Energy: sources, supply and efficiency" }, { code: "V-37", title: "Resources: water, food and materials" }], body: ENERGY },
+        { no: 13, anchor: "ch-13", title: "Health and food", blurb: "Lifestyle, healthcare, diet and public health.", units: [{ code: "V-38", title: "Lifestyle, diet and fitness" }, { code: "V-39", title: "Healthcare and public health policy" }, { code: "V-40", title: "Speaking about health, food and sport" }], body: HEALTH },
+        { no: 14, anchor: "ch-14", title: "Work and the economy", blurb: "Jobs, careers, business and money.", units: [{ code: "V-41", title: "Work, careers and the workplace" }, { code: "V-42", title: "Business, trade and the economy" }, { code: "V-43", title: "Speaking about your work or future job" }], body: WORK },
+        { no: 15, anchor: "ch-15", title: "Family and society", blurb: "Families, generations, communities and social change.", units: [{ code: "V-44", title: "Family, children and ageing" }, { code: "V-45", title: "Communities, equality and social change" }, { code: "V-46", title: "Speaking about people in your life" }], body: SOCIETY },
+        { no: 16, anchor: "ch-16", title: "Government, law and crime", blurb: "Policy, public spending, crime and punishment.", units: [{ code: "V-47", title: "Government, policy and public spending" }, { code: "V-48", title: "Crime, punishment and the law" }], body: GOVERNMENT },
+        { no: 17, anchor: "ch-17", title: "Technology and science", blurb: "Digital life, research and innovation.", units: [{ code: "V-49", title: "Technology, science and innovation" }, { code: "V-50", title: "Speaking about phones, apps and the internet" }], body: TECHNOLOGY },
         { no: 18, anchor: "ch-18", title: "Media and advertising", blurb: "News, social media, advertising and consumers.", units: [{ code: "V-51", title: "News and social media" }, { code: "V-52", title: "Advertising and consumers" }] },
         { no: 19, anchor: "ch-19", title: "Travel and globalisation", blurb: "Tourism, migration, languages and global culture.", units: [{ code: "V-53", title: "Tourism and its effects" }, { code: "V-54", title: "Globalisation, migration and language" }, { code: "V-55", title: "Speaking about trips and places" }] },
         { no: 20, anchor: "ch-20", title: "Culture, arts and sport", blurb: "Heritage, the arts, leisure and sport.", units: [{ code: "V-56", title: "Culture, heritage and the arts" }, { code: "V-57", title: "Sport, leisure and free time" }] },

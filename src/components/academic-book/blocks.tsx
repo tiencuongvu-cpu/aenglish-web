@@ -7,10 +7,10 @@ import { Chips, Panel, SecTitle } from "@/components/book/parts";
 import { citeLabel, sourceHref, titleOf } from "@/lib/academic-books/cite";
 import type { Block, Seg } from "@/lib/academic-books/types";
 
-/** Inline markup: [[highlight]], **bold**, __ (a gap to write in). */
+/** Inline markup: [[highlight]], **bold**, __ (a gap to write in), {{evidence from the passage or script}}. */
 export function rich(text: string): ReactNode {
   const out: ReactNode[] = [];
-  const re = /\[\[(.+?)\]\]|\*\*(.+?)\*\*|__+/g;
+  const re = /\[\[(.+?)\]\]|\*\*(.+?)\*\*|\{\{(.+?)\}\}|__+/g;
   let last = 0;
   let m: RegExpExecArray | null;
   let i = 0;
@@ -18,6 +18,7 @@ export function rich(text: string): ReactNode {
     if (m.index > last) out.push(text.slice(last, m.index));
     if (m[1] !== undefined) out.push(<mark key={i++} className="study-mark">{m[1]}</mark>);
     else if (m[2] !== undefined) out.push(<strong key={i++}>{m[2]}</strong>);
+    else if (m[3] !== undefined) out.push(<span key={i++} className="lb-evidence">{m[3]}</span>);
     else out.push(<span key={i++} className="lb-gap" />);
     last = re.lastIndex;
   }
@@ -329,6 +330,45 @@ function BlockView({ b, chapter }: { b: Block; chapter: string }): ReactNode {
       return <Chips items={b.items} tone={b.tone} />;
     case "newpage":
       return <div className="bk-newpage" />;
+    case "passage":
+      return (
+        <article className="lb-passage" id={b.id}>
+          <header className="lb-passage-h">
+            <span className="lb-passage-id">{b.id}</span>
+            <span className="lb-passage-title">{b.title}</span>
+            {b.sub && <span className="lb-passage-sub">{b.sub}</span>}
+          </header>
+          {b.paras.map((x, i) => (
+            <p key={i} className="lb-passage-p">
+              {x.label && <span className="lb-passage-label">{x.label}</span>}
+              {rich(x.text)}
+            </p>
+          ))}
+        </article>
+      );
+    case "script":
+      return (
+        <article className="lb-script" id={b.id}>
+          <header className="lb-passage-h">
+            <span className="lb-passage-id">{b.id}</span>
+            <span className="lb-passage-title">{b.title}</span>
+            {b.sub && <span className="lb-passage-sub">{b.sub}</span>}
+          </header>
+          {b.audio && (
+            <audio className="lb-audio" controls preload="none" src={b.audio}>
+              Your browser cannot play this recording.
+            </audio>
+          )}
+          <dl className="lb-script-lines">
+            {b.lines.map((x, i) => (
+              <Fragment key={i}>
+                <dt>{x.who ?? ""}</dt>
+                <dd>{rich(x.text)}</dd>
+              </Fragment>
+            ))}
+          </dl>
+        </article>
+      );
   }
 }
 

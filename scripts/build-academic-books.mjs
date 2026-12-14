@@ -3,7 +3,7 @@
  * the same way as scripts/build-ielts-book.mjs builds the Writing & Speaking book.
  *
  *   node scripts/build-academic-books.mjs             (both books)
- *   node scripts/build-academic-books.mjs grammar     (one book: vocabulary | grammar)
+ *   node scripts/build-academic-books.mjs grammar     (one book: listening | reading | vocabulary | grammar)
  *   node scripts/build-academic-books.mjs --out DIR   (write the PDFs to DIR only; no manifest or covers)
  *
  * Output: private/downloads/*.pdf (members only, served by /downloads/file/[vol]),
@@ -23,7 +23,7 @@ try {
   ({ chromium } = require(path.join(execFileSync("npm", ["root", "-g"]).toString().trim(), "playwright")));
 }
 
-const VOLS = ["vocabulary", "grammar"];
+const VOLS = ["listening", "reading", "vocabulary", "grammar"];
 const wanted = process.argv.slice(2).filter((v) => VOLS.includes(v));
 const vols = wanted.length ? wanted : VOLS;
 const outArg = process.argv.indexOf("--out");
@@ -34,9 +34,9 @@ const buildDir = path.join(root, ".book-build");
 const manifestFile = path.join(root, "src/lib/academic-books/manifest.json");
 const outDir = previewDir ?? path.join(root, "private", "downloads");
 const coverDir = path.join(root, "public", "book");
-const FILE = { vocabulary: "aenglish-academic-ielts-vocabulary.pdf", grammar: "aenglish-academic-ielts-grammar.pdf" };
-const TITLE = { vocabulary: "Academic IELTS Vocabulary", grammar: "Academic IELTS Grammar" };
-const SUBJECT = { vocabulary: "IELTS Academic vocabulary for Writing and Speaking, with examples from Band 9 models", grammar: "IELTS Academic grammar for Writing and Speaking, with examples from Band 9 models" };
+const FILE = { listening: "aenglish-academic-ielts-listening.pdf", reading: "aenglish-academic-ielts-reading.pdf", vocabulary: "aenglish-academic-ielts-vocabulary.pdf", grammar: "aenglish-academic-ielts-grammar.pdf" };
+const TITLE = { listening: "Academic IELTS Listening", reading: "Academic IELTS Reading", vocabulary: "Academic IELTS Vocabulary", grammar: "Academic IELTS Grammar" };
+const SUBJECT = { listening: "IELTS Academic Listening: every question type and every part, aimed at Band 9", reading: "IELTS Academic Reading: every question type, with original passages, aimed at Band 9", vocabulary: "IELTS Academic vocabulary for Writing and Speaking, with examples from Band 9 models", grammar: "IELTS Academic grammar for Writing and Speaking, with examples from Band 9 models" };
 for (const d of [buildDir, outDir, coverDir]) mkdirSync(d, { recursive: true });
 
 function startServer() {

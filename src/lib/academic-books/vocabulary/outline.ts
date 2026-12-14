@@ -28,6 +28,9 @@ import { ENVIRONMENT } from "./ch11-environment";
 export const VOCABULARY: BookOutline = {
   book: "vocabulary",
   title: "Academic IELTS Vocabulary",
+  short: "Vocabulary",
+  back: "Learn the words Band 9 answers really use, and use them precisely.",
+  coverFact: ["294", "Band 9 models", "quoted as examples"],
   subtitle: "The words, collocations and phrases Band 9 answers really use, for Writing and Speaking",
   kicker: "IELTS Academic · Writing & Speaking · Bands 6 to 9",
   intro: [

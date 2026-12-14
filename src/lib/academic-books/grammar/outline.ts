@@ -28,6 +28,9 @@ import { SENTENCE_TYPES } from "./ch11-sentence-types";
 export const GRAMMAR: BookOutline = {
   book: "grammar",
   title: "Academic IELTS Grammar",
+  short: "Grammar",
+  back: "Build every sentence with control, from the word to the whole paragraph.",
+  coverFact: ["294", "Band 9 models", "quoted as examples"],
   subtitle: "From the word to the whole sentence: the grammar Band 9 answers are built on, for Writing and Speaking",
   kicker: "IELTS Academic · Writing & Speaking · Bands 6 to 9",
   intro: [

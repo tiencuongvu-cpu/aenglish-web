@@ -1,13 +1,14 @@
 /**
- * The two Academic IELTS language books (Vocabulary, Grammar). They use the same page design as the
+ * The Academic IELTS series books written as data (Vocabulary, Grammar, Listening, Reading). They use the same page design as the
  * Writing & Speaking book (src/components/book, book.css) and quote its Band 9 models by unit code.
  *
  * A chapter is written as data: a list of blocks. The renderer is src/components/academic-book/.
- * Inline markup inside any text: [[words]] = highlighter, **words** = bold, __words__ = a gap line.
+ * Inline markup inside any text: [[words]] = highlighter, **words** = bold, __words__ = a gap line,
+ * {{words}} = evidence quoted from a passage or script (checked by scripts/check-academic-books.ts).
  */
 import type { Tone } from "@/components/book/parts";
 
-export type LangBook = "vocabulary" | "grammar";
+export type LangBook = "vocabulary" | "grammar" | "listening" | "reading";
 
 /**
  * A quotation from a Band 9 model in the Writing & Speaking book.
@@ -58,6 +59,13 @@ export type Block =
   /** Written vs spoken, or formal vs informal, side by side. */
   | { k: "register"; head: [string, string]; rows: [string, string][] }
   | { k: "chips"; items: string[]; tone?: "plain" | "brand" | "mint" | "colloc" }
+  /**
+   * A reading passage written for the book (Reading book). Paragraph labels (A, B …) are optional.
+   * Answer-key evidence written as {{words}} must be copied exactly from a passage or script in the same unit.
+   */
+  | { k: "passage"; id: string; title: string; sub?: string; paras: { label?: string; text: string }[] }
+  /** A listening script written for the book. audio: path of a compressed MP3 under /public (loaded only on play). */
+  | { k: "script"; id: string; title: string; sub?: string; audio?: string; lines: { who?: string; text: string }[] }
   | { k: "newpage" };
 
 export type LangUnit = {
@@ -88,6 +96,12 @@ export type OutlinePart = { letter: string; anchor: string; title: string; blurb
 export type BookOutline = {
   book: LangBook;
   title: string;
+  /** The book's own word on the cover (Vocabulary, Grammar, Listening, Reading). */
+  short: string;
+  /** The line on the back cover. */
+  back: string;
+  /** The third fact on the cover: [number, line 1, line 2]. */
+  coverFact: [string, string, string];
   subtitle: string;
   kicker: string;
   intro: string[];

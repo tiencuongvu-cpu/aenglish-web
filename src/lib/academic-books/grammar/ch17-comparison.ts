@@ -18,7 +18,7 @@ export const COMPARISON: LangChapterBody = {
   sources: [
     { label: "Writing Task 1", codes: ["T1-06", "T1-09", "T1-12", "T1-14", "T1-15", "T1-17", "T1-22", "T1-30", "T1-34", "T1-57", "T1-58", "T1-60"] },
     { label: "Writing Task 2", codes: ["T2-01", "T2-03", "T2-07", "T2-12", "T2-13", "T2-17", "T2-20", "T2-23", "T2-24", "T2-31", "T2-61"] },
-    { label: "Speaking", codes: ["P1-20", "P2-34"] },
+    { label: "Speaking", codes: ["P1-20", "P2-39"] },
   ],
   units: [
     {
@@ -77,7 +77,7 @@ export const COMPARISON: LangChapterBody = {
                 { code: "T2-24", where: "A", quote: "A fee, however small, makes this kind of casual, repeated use far less likely.", mark: ["far less likely"] },
                 { code: "T2-17", where: "B", quote: "In countries where youth unemployment is already high, this could make it even harder for graduates to find secure work.", mark: ["even harder"], note: "even: harder than the already difficult situation." },
                 { code: "T2-61", where: "B", quote: "Hosting the Olympic Games or a football World Cup is one of the most ambitious projects a country can undertake.", mark: ["one of the most ambitious projects"] },
-                { code: "P2-34", where: "P3Q2B", quote: "It's not as popular as it used to be in daily life, but there's growing pride in it.", mark: ["not as popular as it used to be"], note: "Speaking: not as … as + clause compares now with the past." },
+                { code: "P2-39", where: "P3Q2B", quote: "It's not as popular as it used to be in daily life, but there's growing pride in it.", mark: ["not as popular as it used to be"], note: "Speaking: not as … as + clause compares now with the past." },
               ],
             },
           ],

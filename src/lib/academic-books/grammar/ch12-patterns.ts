@@ -17,7 +17,7 @@ export const PATTERNS: LangChapterBody = {
   sources: [
     { label: "Writing Task 1", codes: ["T1-47"] },
     { label: "Writing Task 2", codes: ["T2-05", "T2-19", "T2-21", "T2-24", "T2-26", "T2-30", "T2-34", "T2-42", "T2-44", "T2-45", "T2-52", "T2-70", "T2-78"] },
-    { label: "Speaking", codes: ["P1-12", "P1-15", "P1-44", "P2-02", "P2-27"] },
+    { label: "Speaking", codes: ["P1-12", "P1-15", "P1-44", "P2-02", "P2-31"] },
   ],
   units: [
     {

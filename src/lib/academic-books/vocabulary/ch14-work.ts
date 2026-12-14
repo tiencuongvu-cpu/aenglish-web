@@ -15,7 +15,7 @@ export const WORK: LangChapterBody = {
   ],
   sources: [
     { label: "Writing Task 2", codes: ["T2-16", "T2-17", "T2-18", "T2-37"] },
-    { label: "Speaking", codes: ["P1-39", "P2-35"] },
+    { label: "Speaking", codes: ["P1-39", "P2-40"] },
   ],
   units: [
     {
@@ -311,15 +311,15 @@ export const WORK: LangChapterBody = {
             {
               k: "cites",
               items: [
-                { code: "P2-35", where: "A", quote: "A teacher's job involves much more than standing in front of a class.", mark: ["involves much more than"] },
+                { code: "P2-40", where: "A", quote: "A teacher's job involves much more than standing in front of a class.", mark: ["involves much more than"] },
                 {
-                  code: "P2-35",
+                  code: "P2-40",
                   where: "A",
                   quote: "Outside lessons, there's a lot of planning, marking homework and giving feedback, and many teachers also run clubs or meet parents.",
                   mark: ["marking homework", "giving feedback"],
                 },
                 {
-                  code: "P2-35",
+                  code: "P2-40",
                   where: "A",
                   quote: "Patience is probably the most important, because students learn at very different speeds and some need the same thing explained five times in five different ways.",
                   mark: ["Patience is probably the most important"],

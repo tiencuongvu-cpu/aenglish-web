@@ -17,7 +17,7 @@ export const NON_FINITE: LangChapterBody = {
   sources: [
     { label: "Writing Task 1", codes: ["T1-01", "T1-05", "T1-07", "T1-08", "T1-13", "T1-17", "T1-28", "T1-31", "T1-85"] },
     { label: "Writing Task 2", codes: ["T2-08", "T2-20", "T2-25", "T2-52", "T2-57", "T2-67", "T2-69", "T2-77"] },
-    { label: "Speaking", codes: ["P1-03", "P2-17", "P2-22", "P2-32"] },
+    { label: "Speaking", codes: ["P1-03", "P2-19", "P2-24", "P2-37"] },
   ],
   units: [
     {
@@ -74,7 +74,7 @@ export const NON_FINITE: LangChapterBody = {
                 { code: "T2-52", where: "A", quote: "Used in this way, the technology supports learning rather than replacing it.", mark: ["Used in this way"], note: "The subject of used is the technology: no dangling." },
                 { code: "T2-77", where: "B", quote: "Rent, transport and food can take up almost all of a starting salary in a big city, leaving very little at the end of the month.", mark: ["leaving very little at the end of the month"] },
                 { code: "T1-08", where: "A", quote: "Brazil followed a similar but lower path, climbing steadily by a total of 21 years to finish at 75.", mark: ["climbing steadily by a total of 21 years"] },
-                { code: "P2-32", where: "B", quote: "Their parents had fed them the plastic, thinking it was food.", mark: ["thinking it was food"], note: "Speaking: a participle phrase gives the reason in a natural, spoken way." },
+                { code: "P2-37", where: "B", quote: "Their parents had fed them the plastic, thinking it was food.", mark: ["thinking it was food"], note: "Speaking: a participle phrase gives the reason in a natural, spoken way." },
               ],
             },
           ],
@@ -261,7 +261,7 @@ export const NON_FINITE: LangChapterBody = {
                 { code: "T1-85", where: "B", quote: "In the following stage, each larva turns into a pupa, a non-feeding form in which the adult body develops over two to three days.", mark: ["a non-feeding form in which the adult body develops over two to three days"], note: "Process diagram: the appositive defines a technical word." },
                 { code: "T1-13", where: "A", quote: "In 2022, however, sales plummeted to 98 million, a fall of more than 40%.", mark: ["a fall of more than 40%"], note: "The appositive renames the whole change and gives its size." },
                 { code: "T1-01", where: "B", quote: "Full-time enrolment showed modest but continuous growth, from 820,000 students in 2005 to just over one million by 2025, an increase of roughly a quarter.", mark: ["an increase of roughly a quarter"] },
-                { code: "P2-17", where: "A", quote: "But the moment I remember best came at the end, when my grandfather, who is usually a man of very few words, stood up to make a short speech.", mark: ["who is usually a man of very few words"], note: "Speaking: the same job done with a relative clause." },
+                { code: "P2-19", where: "A", quote: "But the moment I remember best came at the end, when my grandfather, who is usually a man of very few words, stood up to make a short speech.", mark: ["who is usually a man of very few words"], note: "Speaking: the same job done with a relative clause." },
               ],
             },
           ],

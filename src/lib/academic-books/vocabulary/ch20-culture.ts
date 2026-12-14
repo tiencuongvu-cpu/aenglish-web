@@ -15,7 +15,7 @@ export const CULTURE: LangChapterBody = {
   ],
   sources: [
     { label: "Writing Task 2", codes: ["T2-24", "T2-25", "T2-61", "T2-80"] },
-    { label: "Speaking", codes: ["P1-22", "P2-25"] },
+    { label: "Speaking", codes: ["P1-22", "P2-29"] },
   ],
   units: [
     {

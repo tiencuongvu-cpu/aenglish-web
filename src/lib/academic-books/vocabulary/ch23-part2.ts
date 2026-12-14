@@ -15,7 +15,7 @@ export const PART2: LangChapterBody = {
   ],
   sources: [
     { label: "Speaking Part 2: people and places", codes: ["P2-02", "P2-03", "P2-05", "P2-06", "P2-08", "P2-10"] },
-    { label: "Speaking Part 2: objects and experiences", codes: ["P2-11", "P2-13", "P2-17", "P2-19", "P2-20", "P2-23"] },
+    { label: "Speaking Part 2: objects and experiences", codes: ["P2-13", "P2-15", "P2-19", "P2-21", "P2-22", "P2-25"] },
   ],
   units: [
     {
@@ -250,26 +250,26 @@ export const PART2: LangChapterBody = {
               k: "cites",
               items: [
                 {
-                  code: "P2-11",
+                  code: "P2-13",
                   where: "A",
                   quote: "It's a thick, heavy book with a dark blue cover that's starting to come apart at the spine, and the pages have turned slightly yellow with age.",
                   mark: ["come apart at the spine", "turned slightly yellow with age"],
                 },
                 {
-                  code: "P2-11",
+                  code: "P2-13",
                   where: "B",
                   quote: "It's nothing special to look at, just a dark green second-hand city bike with a basket on the front and a slightly squeaky back wheel, but it means a lot to me.",
                   mark: ["nothing special to look at", "a slightly squeaky back wheel", "it means a lot to me"],
                 },
-                { code: "P2-11", where: "A", quote: "Whenever I feel like complaining about my workload, that dictionary puts things in perspective.", mark: ["puts things in perspective"] },
+                { code: "P2-13", where: "A", quote: "Whenever I feel like complaining about my workload, that dictionary puts things in perspective.", mark: ["puts things in perspective"] },
                 {
-                  code: "P2-13",
+                  code: "P2-15",
                   where: "A",
                   quote: "Compared with the plastic toys my friends had, it looked quite simple, but to me it was the most impressive thing in the world.",
                   mark: ["Compared with the plastic toys my friends had"],
                 },
                 {
-                  code: "P2-17",
+                  code: "P2-19",
                   where: "A",
                   quote: "In everyday life we're scattered across different cities and busy with our own lives, but that day it felt as if we were all part of the same story.",
                   mark: ["scattered across different cities", "part of the same story"],
@@ -303,7 +303,7 @@ export const PART2: LangChapterBody = {
           tone: "think",
           title: "Why this is Band 9",
           body: [
-            { k: "p", text: "P2-11 · Model B opens by admitting the bike is “nothing special to look at”, then lists three tiny details: dark green, a basket, a squeaky back wheel. The honest, slightly funny detail makes the description believable. A Band 9 description does not need rare words. It needs exact ones: a colour, a material, a sign of age." },
+            { k: "p", text: "P2-13 · Model B opens by admitting the bike is “nothing special to look at”, then lists three tiny details: dark green, a basket, a squeaky back wheel. The honest, slightly funny detail makes the description believable. A Band 9 description does not need rare words. It needs exact ones: a colour, a material, a sign of age." },
           ],
         },
         {
@@ -367,12 +367,12 @@ export const PART2: LangChapterBody = {
             {
               k: "cites",
               items: [
-                { code: "P2-20", where: "A", quote: "First, there was just enormous relief that all the hard work had paid off.", mark: ["enormous relief", "had paid off"] },
-                { code: "P2-20", where: "A", quote: "Then I felt proud, especially when I saw how happy my grandparents were.", mark: ["Then I felt proud"] },
-                { code: "P2-20", where: "B", quote: "And, if I'm honest, I felt a little sad, because we're very close and I knew I'd miss her.", mark: ["if I'm honest, I felt a little sad"] },
-                { code: "P2-19", where: "B", quote: "But overall I felt an incredible sense of freedom, and also of being very small next to nature.", mark: ["an incredible sense of freedom"] },
-                { code: "P2-23", where: "A", quote: "At the time, it felt like I was giving up my future, and I cried quite a lot.", mark: ["At the time, it felt like"] },
-                { code: "P2-23", where: "B", quote: "Losing a year feels like a very small price to pay for doing something I genuinely care about.", mark: ["a very small price to pay"] },
+                { code: "P2-22", where: "A", quote: "First, there was just enormous relief that all the hard work had paid off.", mark: ["enormous relief", "had paid off"] },
+                { code: "P2-22", where: "A", quote: "Then I felt proud, especially when I saw how happy my grandparents were.", mark: ["Then I felt proud"] },
+                { code: "P2-22", where: "B", quote: "And, if I'm honest, I felt a little sad, because we're very close and I knew I'd miss her.", mark: ["if I'm honest, I felt a little sad"] },
+                { code: "P2-21", where: "B", quote: "But overall I felt an incredible sense of freedom, and also of being very small next to nature.", mark: ["an incredible sense of freedom"] },
+                { code: "P2-25", where: "A", quote: "At the time, it felt like I was giving up my future, and I cried quite a lot.", mark: ["At the time, it felt like"] },
+                { code: "P2-25", where: "B", quote: "Losing a year feels like a very small price to pay for doing something I genuinely care about.", mark: ["a very small price to pay"] },
               ],
             },
           ],
@@ -402,7 +402,7 @@ export const PART2: LangChapterBody = {
           tone: "think",
           title: "Why this is Band 9",
           body: [
-            { k: "p", text: "In P2-20 · Model A the feeling moves: “First … enormous relief”, “Then I felt proud”, “after a week or so, I started feeling a bit nervous”. Three different feelings, each with a time marker, turn the last line of the card into thirty seconds of rich speech. Band 9 speakers describe how a feeling changed, and they use exact feeling words, not just happy and sad." },
+            { k: "p", text: "In P2-22 · Model A the feeling moves: “First … enormous relief”, “Then I felt proud”, “after a week or so, I started feeling a bit nervous”. Three different feelings, each with a time marker, turn the last line of the card into thirty seconds of rich speech. Band 9 speakers describe how a feeling changed, and they use exact feeling words, not just happy and sad." },
           ],
         },
         {
@@ -450,7 +450,7 @@ export const PART2: LangChapterBody = {
             {
               k: "learn",
               items: [
-                { text: "First, there was just enormous relief that all the hard work had paid off.", code: "P2-20 A" },
+                { text: "First, there was just enormous relief that all the hard work had paid off.", code: "P2-22 A" },
               ],
             },
           ],

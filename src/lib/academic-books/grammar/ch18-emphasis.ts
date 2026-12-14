@@ -18,7 +18,7 @@ export const EMPHASIS: LangChapterBody = {
   sources: [
     { label: "Writing Task 1", codes: ["T1-81"] },
     { label: "Writing Task 2", codes: ["T2-01", "T2-05", "T2-09", "T2-11", "T2-14", "T2-17", "T2-20", "T2-23", "T2-25", "T2-29", "T2-36", "T2-39", "T2-47", "T2-70", "T2-76", "T2-78"] },
-    { label: "Speaking", codes: ["P2-01", "P2-03", "P2-11", "P2-18", "P2-33", "P2-43"] },
+    { label: "Speaking", codes: ["P2-01", "P2-03", "P2-13", "P2-20", "P2-38", "P2-49"] },
   ],
   units: [
     {
@@ -74,8 +74,8 @@ export const EMPHASIS: LangChapterBody = {
                 { code: "T2-36", where: "B", quote: "It is only when individuals accept that their daily choices are their own responsibility that lasting change becomes possible.", mark: ["It is only when", "that lasting change becomes possible"], note: "The focus is a whole when-clause; the rest of the sentence waits for it." },
                 { code: "T2-25", where: "A", quote: "What would make a difference is a political decision to value essential work more highly and to fund it properly.", mark: ["What would make a difference is"] },
                 { code: "T2-78", where: "B", quote: "What they often reject is the formal political system.", mark: ["What they often reject is"], note: "Correcting a belief: young people are not rejecting politics, only the formal system." },
-                { code: "P2-33", where: "A", quote: "What made the story remarkable was not just her effort but the results.", mark: ["What made the story remarkable was"] },
-                { code: "P2-43", where: "A", quote: "What shocked me most was that a lot of it was exactly the kind of stuff I used every day without thinking.", mark: ["What shocked me most was that"] },
+                { code: "P2-38", where: "A", quote: "What made the story remarkable was not just her effort but the results.", mark: ["What made the story remarkable was"] },
+                { code: "P2-49", where: "A", quote: "What shocked me most was that a lot of it was exactly the kind of stuff I used every day without thinking.", mark: ["What shocked me most was that"] },
               ],
             },
           ],

@@ -1,5 +1,6 @@
 /** Academic IELTS Grammar for Writing & Speaking: the full plan of the book. */
 import type { BookOutline } from "../types";
+import { COHESION } from "./ch21-cohesion";
 import { ERRORS } from "./ch20-errors";
 import { PUNCTUATION } from "./ch19-punctuation";
 import { EMPHASIS } from "./ch18-emphasis";
@@ -101,7 +102,7 @@ export const GRAMMAR: BookOutline = {
       chapters: [
         { no: 19, anchor: "ch-19", title: "Punctuation", blurb: "Commas, semicolons, colons, dashes, brackets, apostrophes and capitals.", units: [{ code: "G-46", title: "The comma: eight rules that cover almost everything" }, { code: "G-47", title: "Semicolons and colons" }, { code: "G-48", title: "Dashes, brackets and quotation marks" }, { code: "G-49", title: "Apostrophes, hyphens, capitals and numbers" }], body: PUNCTUATION },
         { no: 20, anchor: "ch-20", title: "Sentence errors", blurb: "Finding and fixing the mistakes that pull your score down.", units: [{ code: "G-50", title: "Fragments, run-ons and comma splices" }, { code: "G-51", title: "Missing subjects, double subjects and word order" }, { code: "G-52", title: "Dangling modifiers and faulty parallelism" }, { code: "G-53", title: "The ten most common errors of Vietnamese learners" }], body: ERRORS },
-        { no: 21, anchor: "ch-21", title: "The grammar of cohesion", blurb: "Linking sentences and paragraphs with grammar, not only linking words.", units: [{ code: "G-54", title: "Linking adverbials and their punctuation" }, { code: "G-55", title: "Substitution and ellipsis" }] },
+        { no: 21, anchor: "ch-21", title: "The grammar of cohesion", blurb: "Linking sentences and paragraphs with grammar, not only linking words.", units: [{ code: "G-54", title: "Linking adverbials and their punctuation" }, { code: "G-55", title: "Substitution and ellipsis" }], body: COHESION },
       ],
     },
     {

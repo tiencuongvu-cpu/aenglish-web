@@ -40,7 +40,10 @@ export default async function People({ searchParams }: { searchParams: Promise<{
     ? await Promise.all([
         loadClassOptions(supabase),
         supabase.from("level_checks").select("student_id, level, score, total").in("student_id", waitingStudents.map((p) => p.id)).order("taken_at", { ascending: false }),
-        Promise.all(waitingStudents.map(async (p) => [p.id, (await createAdminClient().auth.admin.getUserById(p.id)).data?.user?.email ?? ""] as [string, string])),
+        (async () => {
+          const admin = createAdminClient();
+          return Promise.all(waitingStudents.map(async (p) => [p.id, (await admin.auth.admin.getUserById(p.id)).data?.user?.email ?? ""] as [string, string]));
+        })(),
       ])
     : [[], { data: [] }, []];
   const levelOf = new Map<string, { level: string; score: number; total: number }>();

@@ -1,5 +1,10 @@
 /** Academic IELTS Grammar for Writing & Speaking: the full plan of the book. */
 import type { BookOutline } from "../types";
+import { ERRORS } from "./ch20-errors";
+import { PUNCTUATION } from "./ch19-punctuation";
+import { EMPHASIS } from "./ch18-emphasis";
+import { COMPARISON } from "./ch17-comparison";
+import { NOUN_CLAUSES } from "./ch16-noun-clauses";
 import { CONDITIONALS } from "./ch15-conditionals";
 import { ADVERBIAL } from "./ch14-adverbial";
 import { RELATIVE } from "./ch13-relative";
@@ -83,9 +88,9 @@ export const GRAMMAR: BookOutline = {
         { no: 13, anchor: "ch-13", title: "Relative clauses", blurb: "Adding information about a noun.", units: [{ code: "G-32", title: "Defining and non-defining relative clauses" }, { code: "G-33", title: "Relative clauses with prepositions, whose, which and reduced forms" }], body: RELATIVE },
         { no: 14, anchor: "ch-14", title: "Adverbial clauses", blurb: "Time, reason, contrast, purpose and result.", units: [{ code: "G-34", title: "Time, reason and contrast clauses" }, { code: "G-35", title: "Purpose, result and manner clauses" }], body: ADVERBIAL },
         { no: 15, anchor: "ch-15", title: "Conditionals", blurb: "Real, unreal and mixed conditions, and the alternatives to if.", units: [{ code: "G-36", title: "The four conditionals and mixed conditionals" }, { code: "G-37", title: "Unless, provided that, otherwise, inverted conditionals" }], body: CONDITIONALS },
-        { no: 16, anchor: "ch-16", title: "Noun clauses and reporting", blurb: "Clauses that act as subjects and objects.", units: [{ code: "G-38", title: "That-clauses, wh-clauses and whether" }, { code: "G-39", title: "Reporting views: it is argued that, some claim that" }] },
-        { no: 17, anchor: "ch-17", title: "Comparison", blurb: "Comparing figures, trends and ideas precisely.", units: [{ code: "G-40", title: "Comparatives, superlatives and as … as" }, { code: "G-41", title: "Comparing data: twice as many, the more … the more" }] },
-        { no: 18, anchor: "ch-18", title: "Emphasis and information flow", blurb: "Putting the important idea in the right place.", units: [{ code: "G-42", title: "Cleft sentences: It is … that, What … is" }, { code: "G-43", title: "Inversion: not only, rarely, only when" }, { code: "G-44", title: "There is / it is, and the given-new principle" }, { code: "G-45", title: "Parallel structure" }] },
+        { no: 16, anchor: "ch-16", title: "Noun clauses and reporting", blurb: "Clauses that act as subjects and objects.", units: [{ code: "G-38", title: "That-clauses, wh-clauses and whether" }, { code: "G-39", title: "Reporting views: it is argued that, some claim that" }], body: NOUN_CLAUSES },
+        { no: 17, anchor: "ch-17", title: "Comparison", blurb: "Comparing figures, trends and ideas precisely.", units: [{ code: "G-40", title: "Comparatives, superlatives and as … as" }, { code: "G-41", title: "Comparing data: twice as many, the more … the more" }], body: COMPARISON },
+        { no: 18, anchor: "ch-18", title: "Emphasis and information flow", blurb: "Putting the important idea in the right place.", units: [{ code: "G-42", title: "Cleft sentences: It is … that, What … is" }, { code: "G-43", title: "Inversion: not only, rarely, only when" }, { code: "G-44", title: "There is / it is, and the given-new principle" }, { code: "G-45", title: "Parallel structure" }], body: EMPHASIS },
       ],
     },
     {
@@ -94,8 +99,8 @@ export const GRAMMAR: BookOutline = {
       title: "Punctuation and accuracy",
       blurb: "Every punctuation mark you need, the sentence errors that cost the most marks, and the grammar of cohesion.",
       chapters: [
-        { no: 19, anchor: "ch-19", title: "Punctuation", blurb: "Commas, semicolons, colons, dashes, brackets, apostrophes and capitals.", units: [{ code: "G-46", title: "The comma: eight rules that cover almost everything" }, { code: "G-47", title: "Semicolons and colons" }, { code: "G-48", title: "Dashes, brackets and quotation marks" }, { code: "G-49", title: "Apostrophes, hyphens, capitals and numbers" }] },
-        { no: 20, anchor: "ch-20", title: "Sentence errors", blurb: "Finding and fixing the mistakes that pull your score down.", units: [{ code: "G-50", title: "Fragments, run-ons and comma splices" }, { code: "G-51", title: "Missing subjects, double subjects and word order" }, { code: "G-52", title: "Dangling modifiers and faulty parallelism" }, { code: "G-53", title: "The ten most common errors of Vietnamese learners" }] },
+        { no: 19, anchor: "ch-19", title: "Punctuation", blurb: "Commas, semicolons, colons, dashes, brackets, apostrophes and capitals.", units: [{ code: "G-46", title: "The comma: eight rules that cover almost everything" }, { code: "G-47", title: "Semicolons and colons" }, { code: "G-48", title: "Dashes, brackets and quotation marks" }, { code: "G-49", title: "Apostrophes, hyphens, capitals and numbers" }], body: PUNCTUATION },
+        { no: 20, anchor: "ch-20", title: "Sentence errors", blurb: "Finding and fixing the mistakes that pull your score down.", units: [{ code: "G-50", title: "Fragments, run-ons and comma splices" }, { code: "G-51", title: "Missing subjects, double subjects and word order" }, { code: "G-52", title: "Dangling modifiers and faulty parallelism" }, { code: "G-53", title: "The ten most common errors of Vietnamese learners" }], body: ERRORS },
         { no: 21, anchor: "ch-21", title: "The grammar of cohesion", blurb: "Linking sentences and paragraphs with grammar, not only linking words.", units: [{ code: "G-54", title: "Linking adverbials and their punctuation" }, { code: "G-55", title: "Substitution and ellipsis" }] },
       ],
     },

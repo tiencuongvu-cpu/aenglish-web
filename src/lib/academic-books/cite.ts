@@ -1,5 +1,5 @@
 /**
- * Looks up the Band 9 models of the Writing & Speaking book by unit code (T2-70, P1-46, P2-44)
+ * Looks up the Band 9 models of the Writing & Speaking book by unit code (T2-70, P1-46, P2-50)
  * so the language books can quote them, and checks that every quotation is exact.
  * Server-only: imports the whole question bank.
  */
@@ -46,7 +46,7 @@ export function sourceText(code: string, where: string): string | undefined {
   return undefined;
 }
 
-/** "T2-70 · Model A", "P1-46 · Question 3, Answer A", "P2-44 · Long turn A", "P2-44 · Part 3, Q2". */
+/** "T2-70 · Model A", "P1-46 · Question 3, Answer A", "P2-50 · Long turn A", "P2-50 · Part 3, Q2". */
 export function citeLabel(code: string, where: string): string {
   const u = unitByCode(code);
   if (!u) return code;

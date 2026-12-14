@@ -17,7 +17,7 @@ export const CONDITIONALS: LangChapterBody = {
   ],
   sources: [
     { label: "Writing Task 2", codes: ["T2-02", "T2-12", "T2-17", "T2-18", "T2-23", "T2-26", "T2-28", "T2-32", "T2-35", "T2-40", "T2-45", "T2-48", "T2-100"] },
-    { label: "Speaking", codes: ["P1-36", "P1-40", "P2-04", "P2-09", "P2-14", "P2-22", "P2-29"] },
+    { label: "Speaking", codes: ["P1-36", "P1-40", "P2-04", "P2-09", "P2-16", "P2-24", "P2-34"] },
   ],
   units: [
     {
@@ -193,7 +193,7 @@ export const CONDITIONALS: LangChapterBody = {
                 { code: "T2-40", where: "B", quote: "In my opinion, regular organised activities are more beneficial, as long as children help to choose them.", mark: ["as long as children help to choose them"] },
                 { code: "T2-45", where: "A", quote: "This global attention brings income, and it frequently encourages young people to value and continue traditions that they might otherwise have abandoned.", mark: ["might otherwise have abandoned"] },
                 { code: "T2-32", where: "B", quote: "They argue that pupils who constantly compete for marks and prizes may become selfish, unwilling to share ideas in case others benefit, and anxious about failure.", mark: ["in case others benefit"] },
-                { code: "P2-14", where: "B", quote: "Without her, I definitely would have turned back.", mark: ["Without her, I definitely would have turned back"], note: "Speaking: an implied third conditional sounds natural and concise." },
+                { code: "P2-16", where: "B", quote: "Without her, I definitely would have turned back.", mark: ["Without her, I definitely would have turned back"], note: "Speaking: an implied third conditional sounds natural and concise." },
               ],
             },
           ],

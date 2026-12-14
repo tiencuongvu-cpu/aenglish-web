@@ -19,7 +19,7 @@ export const ENVIRONMENT: LangChapterBody = {
     { label: "Writing Task 2", codes: ["T2-11", "T2-12", "T2-35", "T2-68", "T2-69", "T2-70", "T2-88"] },
     { label: "Writing Task 1", codes: ["T1-05", "T1-23", "T1-44", "T1-70"] },
     { label: "Speaking Part 1", codes: ["P1-46"] },
-    { label: "Speaking Parts 2 and 3", codes: ["P2-43", "P2-44"] },
+    { label: "Speaking Parts 2 and 3", codes: ["P2-49", "P2-50"] },
   ],
   units: [
     // ------------------------------------------------------------------------------------------
@@ -568,27 +568,27 @@ export const ENVIRONMENT: LangChapterBody = {
                   mark: ["grey and drizzly"],
                 },
                 {
-                  code: "P2-44",
+                  code: "P2-50",
                   where: "B",
                   quote: "Stepping outside at noon felt like opening an oven door, and the air was so heavy that walking for five minutes left me soaked in sweat.",
                   mark: ["felt like opening an oven door", "soaked in sweat"],
                   note: "A vivid comparison does more than “very, very hot”. This is what examiners mean by **idiomatic** language: natural, not memorised.",
                 },
                 {
-                  code: "P2-44",
+                  code: "P2-50",
                   where: "A",
                   quote: "My family taped the windows, brought all the plants and chairs inside from the balcony, and stocked up on water, instant noodles and candles.",
                   mark: ["stocked up on"],
                 },
                 {
-                  code: "P2-43",
+                  code: "P2-49",
                   where: "A",
                   quote: "I worked out that I probably avoid around five hundred plastic items a year, which isn't huge, but it's not nothing either.",
                   mark: ["worked out", "it's not nothing either"],
                   note: "Modest, honest phrases like **it's not nothing either** sound natural and show control of tone.",
                 },
                 {
-                  code: "P2-43",
+                  code: "P2-49",
                   where: "B",
                   quote: "I know a rooftop garden won't save the planet, but it's taught us to see waste as a resource, and I think that way of thinking is exactly what we need more of.",
                   mark: ["won't save the planet", "see waste as a resource"],
@@ -627,14 +627,14 @@ export const ENVIRONMENT: LangChapterBody = {
               k: "cites",
               items: [
                 {
-                  code: "P2-43",
+                  code: "P2-49",
                   where: "P3Q2A",
                   quote: "Mainly governments, in my opinion, because they can make changes on a large scale through laws, taxes and investment in clean energy.",
                   mark: ["on a large scale", "through laws, taxes and investment in clean energy"],
                   note: "The answer comes first (**Mainly governments**), then the reason, using the same collocations as the essays in V-34, but in a shorter, spoken sentence.",
                 },
                 {
-                  code: "P2-44",
+                  code: "P2-50",
                   where: "P3Q2A",
                   quote: "Early warning systems are essential, so people have time to prepare or evacuate.",
                   mark: ["Early warning systems"],
@@ -708,8 +708,8 @@ export const ENVIRONMENT: LangChapterBody = {
             {
               k: "learn",
               items: [
-                { text: "Stepping outside at noon felt like opening an oven door", code: "P2-44 B" },
-                { text: "I know a rooftop garden won't save the planet, but it's taught us to see waste as a resource", code: "P2-43 B" },
+                { text: "Stepping outside at noon felt like opening an oven door", code: "P2-50 B" },
+                { text: "I know a rooftop garden won't save the planet, but it's taught us to see waste as a resource", code: "P2-49 B" },
               ],
             },
           ],

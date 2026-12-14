@@ -18,7 +18,7 @@ export const SENTENCE_TYPES: LangChapterBody = {
   sources: [
     { label: "Writing Task 1", codes: ["T1-02", "T1-06", "T1-10", "T1-12"] },
     { label: "Writing Task 2", codes: ["T2-02", "T2-10", "T2-12", "T2-14", "T2-21", "T2-76"] },
-    { label: "Speaking", codes: ["P1-01", "P1-03", "P1-49", "P2-44"] },
+    { label: "Speaking", codes: ["P1-01", "P1-03", "P1-49", "P2-50"] },
   ],
   units: [
     // ------------------------------------------------------------------------------------------
@@ -429,7 +429,7 @@ export const SENTENCE_TYPES: LangChapterBody = {
                   note: "The classic Task 2 position sentence: concede with **Although**, then state your own view in the main clause. Notice the noun clauses inside each part (**[that] such a tax can be …**, **[that] it is the best way …**).",
                 },
                 {
-                  code: "P2-44",
+                  code: "P2-50",
                   where: "A",
                   type: "Complex",
                   segs: [["phrase", "To be honest"], ["plain", ", "], ["ind", "I didn't take it very seriously at first"], ["punct", ", "], ["dep", "because we get storms every year"], ["plain", "."]],

@@ -17,7 +17,7 @@ export const NOUN_PHRASES: LangChapterBody = {
   sources: [
     { label: "Writing Task 1", codes: ["T1-01", "T1-07", "T1-15", "T1-31", "T1-53", "T1-73"] },
     { label: "Writing Task 2", codes: ["T2-07", "T2-13", "T2-28", "T2-35", "T2-39", "T2-45", "T2-55", "T2-56", "T2-62", "T2-70", "T2-89", "T2-92", "T2-94"] },
-    { label: "Speaking Part 3", codes: ["P2-07", "P2-37", "P2-42"] },
+    { label: "Speaking Part 3", codes: ["P2-07", "P2-42", "P2-48"] },
   ],
   units: [
     {
@@ -106,7 +106,7 @@ export const NOUN_PHRASES: LangChapterBody = {
                 { code: "T2-70", where: "A", quote: "The greatest threat to wildlife is the loss of the places where animals live.", mark: ["The greatest threat to wildlife", "the loss of the places where animals live"], note: "Two noun phrases joined by is. The second one contains a relative clause inside a prepositional phrase." },
                 { code: "T2-53", where: "B", quote: "In countries facing a severe shortage of care workers, they could reduce pressure on overworked staff and lower the cost of care.", mark: ["countries facing a severe shortage of care workers", "overworked staff", "the cost of care"], note: "An -ing phrase (facing …), a noun modifier (care workers) and an -ed adjective (overworked)." },
                 { code: "T1-53", where: "A", quote: "The table compares the number of people using an online learning platform in five world regions and the average weekly time each user spent on it in 2020 and 2025.", mark: ["the number of people using an online learning platform in five world regions", "the average weekly time each user spent on it"], note: "Two long objects of compares. In the second, the relative pronoun is left out: the time (that) each user spent." },
-                { code: "P2-42", where: "P3Q3B", quote: "Turning empty land or rooftops into small gardens would give everyone access to green space within walking distance.", mark: ["access to green space within walking distance"], note: "In Speaking too, a noun phrase lets you say a lot in a natural way." },
+                { code: "P2-48", where: "P3Q3B", quote: "Turning empty land or rooftops into small gardens would give everyone access to green space within walking distance.", mark: ["access to green space within walking distance"], note: "In Speaking too, a noun phrase lets you say a lot in a natural way." },
               ],
             },
           ],

@@ -19,7 +19,7 @@ export const ADVERBIAL: LangChapterBody = {
   sources: [
     { label: "Writing Task 1", codes: ["T1-03", "T1-04", "T1-11", "T1-12"] },
     { label: "Writing Task 2", codes: ["T2-06", "T2-07", "T2-08", "T2-11", "T2-24", "T2-27", "T2-41", "T2-52", "T2-53", "T2-64", "T2-70", "T2-74", "T2-86", "T2-97"] },
-    { label: "Speaking", codes: ["P1-19", "P1-22", "P1-47", "P2-05", "P2-17", "P2-22"] },
+    { label: "Speaking", codes: ["P1-19", "P1-22", "P1-47", "P2-05", "P2-19", "P2-24"] },
   ],
   units: [
     {
@@ -94,7 +94,7 @@ export const ADVERBIAL: LangChapterBody = {
                 { code: "T2-41", where: "A", quote: "While there is good evidence that we inherit certain tendencies, I believe upbringing and environment play the greater role in shaping who we become.", mark: ["While there is good evidence that we inherit certain tendencies"] },
                 { code: "T2-86", where: "B", quote: "Now that their children have grown up and their finances are more stable, they finally have the opportunity to fulfil this ambition.", mark: ["Now that their children have grown up"] },
                 { code: "P1-47", where: "Q1B", quote: "As soon as I have a place of my own, I'd love to adopt one.", mark: ["As soon as I have a place of my own"], note: "Present tense after as soon as, even though the meaning is future." },
-                { code: "P2-22", where: "B", quote: "By the time we finally found the right house, the formal part was over and the speeches had already started.", mark: ["By the time we finally found the right house", "had already started"] },
+                { code: "P2-24", where: "B", quote: "By the time we finally found the right house, the formal part was over and the speeches had already started.", mark: ["By the time we finally found the right house", "had already started"] },
               ],
             },
           ],
@@ -203,7 +203,7 @@ export const ADVERBIAL: LangChapterBody = {
                 { code: "T2-08", where: "A", quote: "Parents often say that their child needs a phone for safety, so that they can contact them on the way to and from school.", mark: ["so that they can contact them"] },
                 { code: "T2-06", where: "B", quote: "In a large class, a teacher must aim lessons at the middle, so quick learners are often bored and slower ones fall behind.", mark: ["so quick learners are often bored and slower ones fall behind"], note: "Result: two consequences joined by and." },
                 { code: "P1-19", where: "Q4B", quote: "People talk about childhood as if it were completely carefree, but I remember being quite anxious about exams and what my parents thought of me.", mark: ["as if it were completely carefree"], note: "were after as if: the speaker does not think it is true." },
-                { code: "P2-17", where: "A", quote: "In everyday life we're scattered across different cities and busy with our own lives, but that day it felt as if we were all part of the same story.", mark: ["it felt as if we were all part of the same story"] },
+                { code: "P2-19", where: "A", quote: "In everyday life we're scattered across different cities and busy with our own lives, but that day it felt as if we were all part of the same story.", mark: ["it felt as if we were all part of the same story"] },
               ],
             },
           ],

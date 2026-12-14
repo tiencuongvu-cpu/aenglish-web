@@ -14,7 +14,7 @@ export const PART3: LangChapterBody = {
     "Weighing up: the downside is, on the other hand, a trade-off, a loss for both sides.",
   ],
   sources: [
-    { label: "Speaking Part 3", codes: ["P2-01", "P2-02", "P2-05", "P2-08", "P2-11", "P2-18", "P2-19", "P2-27", "P2-29"] },
+    { label: "Speaking Part 3", codes: ["P2-01", "P2-02", "P2-05", "P2-08", "P2-13", "P2-20", "P2-21", "P2-31", "P2-34"] },
   ],
   units: [
     {
@@ -46,13 +46,13 @@ export const PART3: LangChapterBody = {
                   mark: ["which is why", "people tend to"],
                 },
                 {
-                  code: "P2-18",
+                  code: "P2-20",
                   where: "P3Q1A",
                   quote: "People also tend to look for information that supports what they already believe and ignore the rest.",
                   mark: ["tend to look for"],
                 },
                 {
-                  code: "P2-27",
+                  code: "P2-31",
                   where: "P3Q3A",
                   quote: "It can work brilliantly, because people who love what they do tend to work harder and be more creative.",
                   mark: ["It can work brilliantly", "people who love what they do"],
@@ -172,12 +172,12 @@ export const PART3: LangChapterBody = {
                   mark: ["a loss for both sides", "miss out on"],
                 },
                 {
-                  code: "P2-11",
+                  code: "P2-13",
                   where: "P3Q4A",
                   quote: "People used to value owning physical things like CDs, books and DVDs, but now a lot of that has moved to streaming and subscriptions.",
                   mark: ["used to value", "has moved to"],
                 },
-                { code: "P2-11", where: "P3Q4A", quote: "In a sense, we own less but access more.", mark: ["In a sense, we own less but access more."] },
+                { code: "P2-13", where: "P3Q4A", quote: "In a sense, we own less but access more.", mark: ["In a sense, we own less but access more."] },
                 {
                   code: "P2-08",
                   where: "P3Q3A",
@@ -213,7 +213,7 @@ export const PART3: LangChapterBody = {
           tone: "think",
           title: "Why this is Band 9",
           body: [
-            { k: "p", text: "“In a sense, we own less but access more.” (P2-11 · P3Q4A) sums up twenty years of change in seven words. It uses a simple contrast (own / access, less / more) that shows the speaker has thought about the idea, not just listed examples. In Part 3, a short summary sentence like this after your examples is one of the clearest signs of Band 9 range and flexibility." },
+            { k: "p", text: "“In a sense, we own less but access more.” (P2-13 · P3Q4A) sums up twenty years of change in seven words. It uses a simple contrast (own / access, less / more) that shows the speaker has thought about the idea, not just listed examples. In Part 3, a short summary sentence like this after your examples is one of the clearest signs of Band 9 range and flexibility." },
           ],
         },
         {
@@ -285,15 +285,15 @@ export const PART3: LangChapterBody = {
                 },
                 { code: "P2-08", where: "P3Q3B", quote: "Technology will change how cities work more than how they look.", mark: ["how cities work more than how they look"] },
                 { code: "P2-08", where: "P3Q3B", quote: "Sensors may control traffic lights and lighting, and deliveries might be made by drones.", mark: ["may control", "might be made"] },
-                { code: "P2-19", where: "P3Q2A", quote: "The downside is that popular places are now overcrowded.", mark: ["The downside is that"] },
+                { code: "P2-21", where: "P3Q2A", quote: "The downside is that popular places are now overcrowded.", mark: ["The downside is that"] },
                 {
-                  code: "P2-29",
+                  code: "P2-34",
                   where: "P3Q1A",
                   quote: "The downside is distraction: the same device that holds your textbook also holds social media, so students need much more self-discipline than in the past.",
                   mark: ["The downside is distraction", "self-discipline"],
                 },
                 {
-                  code: "P2-27",
+                  code: "P2-31",
                   where: "P3Q4A",
                   quote: "On the downside, some hobbies have become more about getting likes than enjoying the activity.",
                   mark: ["On the downside"],

@@ -7,7 +7,7 @@
 import { NEWS_2026 } from "@/lib/content/news-2026";
 import { NEWS_LESSON_BODY, SAMPLE_POSTS } from "@/lib/content/sample-posts";
 import { demoWritingAttempts } from "./writing";
-import { demoLessonResults, demoLessonWritings, demoLevelChecks, demoPigAnswers, demoPostViews, demoStudyLog } from "./study";
+import { demoLessonResults, demoLessonWritings, demoLevelChecks, demoPigAnswers, demoPostViews, demoStudyLog, demoWordBank } from "./study";
 import { demoIeltsSubmission, demoIeltsTask, demoNotes, demoSpeakingAttempts, demoSummaries } from "./speaking";
 import {
   FX_ASSIGNMENTS,
@@ -77,6 +77,7 @@ function db(): Record<string, Row[]> {
     lesson_writings: demoLessonWritings(),
     pig_answers: demoPigAnswers(),
     study_log: demoStudyLog(),
+    word_bank: demoWordBank(),
     post_views: demoPostViews(),
     site_settings: [],
     ielts_items: [],
@@ -170,7 +171,7 @@ function demoPens(): Row[] {
 }
 
 /** Primary keys, for upserts and new rows. */
-const PK: Record<string, string> = { lesson_results: "student_id,slug", study_log: "student_id,day,kind,ref", pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id", email_prefs: "student_id" };
+const PK: Record<string, string> = { lesson_results: "student_id,slug", study_log: "student_id,day,kind,ref", pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id", email_prefs: "student_id", word_bank: "student_id,word" };
 
 // relation name -> [table, local key, foreign key, one|many]
 const REL: Record<string, Record<string, [string, string, string, "one" | "many"]>> = {
@@ -249,6 +250,7 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
     case "study_log":
     case "lesson_writings":
     case "pig_answers":
+    case "word_bank":
       return row.student_id === uid || (me?.role === "teacher" && data.class_members.some((m) => m.student_id === row.student_id && myClasses.includes(m.class_id)));
     case "posts":
       return row.published === true || row.author_id === uid;
@@ -277,6 +279,7 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
   private write: null | "insert" | "update" | "upsert" | "delete" = null;
   private payload: Row | Row[] | null = null;
   private conflict: string | null = null;
+  private ignoreDuplicates = false;
   private returning = false;
 
   constructor(
@@ -301,10 +304,11 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
     this.payload = patch;
     return this;
   }
-  upsert(rows: Row | Row[], opts?: { onConflict?: string }) {
+  upsert(rows: Row | Row[], opts?: { onConflict?: string; ignoreDuplicates?: boolean }) {
     this.write = "upsert";
     this.payload = rows;
     this.conflict = opts?.onConflict ?? null;
+    this.ignoreDuplicates = !!opts?.ignoreDuplicates;
     return this;
   }
   delete() {
@@ -422,6 +426,8 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
       const keys = (this.conflict ?? PK[this.table] ?? "id").split(",").map((k) => k.trim());
       for (const r of ([] as Row[]).concat(this.payload as Row | Row[])) {
         const found = rows.find((x) => keys.every((k) => x[k] === r[k]));
+        // Like Postgres "on conflict do nothing": an existing row stays exactly as it was.
+        if (found && this.ignoreDuplicates) continue;
         if (found) Object.assign(found, r);
         else rows.push(this.newRow(r));
         affected.push(found ?? rows[rows.length - 1]);

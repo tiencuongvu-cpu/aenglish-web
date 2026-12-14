@@ -23,4 +23,5 @@ export async function removeWord(word: string) {
   const { createAdminClient } = await import("@/lib/supabase/server");
   await createAdminClient().from("word_bank").delete().eq("student_id", user.id).eq("word", String(word).slice(0, 80));
   revalidatePath("/student/words");
+  revalidatePath("/student");
 }

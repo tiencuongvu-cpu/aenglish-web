@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { SayButton } from "@/components/Speak";
@@ -10,7 +11,7 @@ const STYLE = { again: "bg-rose-100", hard: "bg-butter-300", good: "bg-lime-300"
 const HINT = { again: "today", hard: "soon", good: "later", easy: "much later" } as const;
 
 /** Flashcard review: see the word, say what it means, flip, then tell us how well you knew it. */
-export default function WordReview({ cards: start }: { cards: Card[] }) {
+export default function WordReview({ cards: start, hasWords = true, nextDue = null }: { cards: Card[]; hasWords?: boolean; nextDue?: string | null }) {
   const router = useRouter();
   const [queue, setQueue] = useState(start);
   const [flipped, setFlipped] = useState(false);
@@ -42,12 +43,22 @@ export default function WordReview({ cards: start }: { cards: Card[] }) {
   if (!card)
     return (
       <div className="card-pop p-8 text-center" data-review-done>
-        <p className="text-5xl" aria-hidden="true">🎉</p>
-        <p className="mt-3 font-display text-3xl font-bold">{done ? `${done} word${done > 1 ? "s" : ""} reviewed!` : "Nothing to review today"}</p>
-        <p className="mt-2 text-mute">{done ? `You knew ${known} well. They will come back when it is time to review them again.` : "Save words from the vocabulary cards in any lesson, and they appear here."}</p>
-        <button type="button" className="btn mt-5" onClick={() => router.refresh()}>
-          Done
-        </button>
+        <p className="text-5xl" aria-hidden="true">{done || hasWords ? "🎉" : "📚"}</p>
+        <p className="mt-3 font-display text-3xl font-bold">{done ? `${done} word${done > 1 ? "s" : ""} reviewed!` : hasWords ? "Nothing to review today" : "No words yet"}</p>
+        <p className="mt-2 text-mute">
+          {done
+            ? `You knew ${known} well. They will come back when it is time to review them again.`
+            : hasWords
+              ? `You are up to date.${nextDue ? ` The next word comes back ${nextDue}.` : ""}`
+              : "Save words from the vocabulary cards in any lesson, and they appear here."}
+        </p>
+        {done > 0 ? (
+          <button type="button" className="btn mt-5" onClick={() => router.refresh()}>
+            Done
+          </button>
+        ) : (
+          !hasWords && <Link href="/library" className="btn mt-5">Find a lesson</Link>
+        )}
       </div>
     );
 

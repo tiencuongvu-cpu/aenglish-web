@@ -1,7 +1,7 @@
 /**
  * Word bank API (migration 010). Students save words from a lesson's vocabulary cards and review them.
  * POST {action:"add", slug, word}      -> save a word (the meaning and example come from the lesson itself)
- * POST {action:"remove", word}         -> take a word out of the bank
+ * POST {action:"remove", word}         -> take a word out of the bank (any capitals)
  * POST {action:"review", word, grade}  -> again | hard | good | easy; the server works out the next review day
  */
 import { NextResponse } from "next/server";
@@ -15,6 +15,17 @@ import { createAdminClient, createClient } from "@/lib/supabase/server";
 export const dynamic = "force-dynamic";
 const bad = (msg: string, status = 400) => NextResponse.json({ error: msg }, { status });
 const MAX_WORDS = 2000;
+
+type Admin = ReturnType<typeof createAdminClient>;
+
+/** The student's saved spellings of this word, ignoring capitals and extra spaces. */
+async function sameWords(admin: Admin, studentId: string, word: string): Promise<string[]> {
+  const key = wordKey(word);
+  if (!key) return [];
+  // ilike finds the word whatever its capitals (a % or _ in it only widens the search); then compare exactly.
+  const { data } = await admin.from("word_bank").select("word").eq("student_id", studentId).ilike("word", word.trim()).limit(20);
+  return ((data ?? []) as { word: string }[]).map((r) => r.word).filter((w) => wordKey(w) === key);
+}
 
 type Body = { action?: string; slug?: string; word?: string; grade?: string };
 
@@ -34,6 +45,7 @@ export async function POST(req: Request) {
   if (!me || me.role !== "student" || me.status !== "active") return bad("The word bank is for approved student accounts.", 403);
   const admin = createAdminClient();
   const word = String(body.word ?? "").slice(0, 80);
+  if (!word.trim()) return bad("Which word?");
 
   if (body.action === "add") {
     const post = (await publishedPosts()).find((p) => p.slug === String(body.slug ?? ""));
@@ -42,6 +54,9 @@ export async function POST(req: Request) {
       .flatMap((b) => (b.type === "vocab" ? b.items : []))
       .find((v) => wordKey(v.word) === wordKey(word));
     if (!card) return bad("That word is not in this lesson.", 404);
+    // The same word saved from another lesson (maybe with a capital letter) is not saved twice.
+    const twin = await sameWords(admin, user.id, card.word);
+    if (twin.length) return NextResponse.json({ saved: true, word: twin[0], already: true });
     const { count } = await admin.from("word_bank").select("word", { count: "exact", head: true }).eq("student_id", user.id);
     if ((count ?? 0) >= MAX_WORDS) return bad(`Your word bank is full (${MAX_WORDS} words). Remove some mastered words first.`);
     const { error } = await admin
@@ -58,7 +73,11 @@ export async function POST(req: Request) {
   }
 
   if (body.action === "remove") {
-    await admin.from("word_bank").delete().eq("student_id", user.id).eq("word", word);
+    const words = await sameWords(admin, user.id, word);
+    if (words.length) {
+      const { error } = await admin.from("word_bank").delete().eq("student_id", user.id).in("word", words);
+      if (error) return bad("The word could not be removed. Please try again.", 500);
+    }
     return NextResponse.json({ removed: true });
   }
 

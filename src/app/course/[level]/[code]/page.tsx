@@ -8,6 +8,7 @@ import { LessonProgressProvider, LessonScoreCard } from "@/components/progress/L
 import { parseLesson } from "@/lib/lesson";
 import { exercisesOf } from "@/lib/progress/study";
 import { COURSE_FRAMEWORK, UNIT_PARTS } from "@/lib/course/framework";
+import { band9Links } from "@/lib/course/band9";
 import { COURSE_NAME, coursePath, coursePost, findCheck, findUnit, isLevel, levelItems, LEVELS, unitSlug } from "@/lib/course/online";
 
 export const dynamicParams = false;
@@ -38,6 +39,7 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
   const next = at >= 0 && at < items.length - 1 ? items[at + 1] : null;
   const readingTitle = unit?.reading.title ?? check?.reading?.title;
   const lead = unit?.reading.lead;
+  const links = unit ? band9Links(unit.code) : [];
 
   return (
     <>
@@ -93,6 +95,27 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
                 </div>
               )}
               <LessonBody blocks={blocks} letters />
+              {links.length > 0 && (
+                <section className="mt-12 rounded-3xl border-2 border-ink bg-butter-100 p-6 sm:p-8" aria-labelledby="band9" data-band9>
+                  <p className="eyebrow">Academic IELTS series</p>
+                  <h2 id="band9" className="mt-1 font-display text-2xl font-bold">Go further toward Band 9</h2>
+                  <p className="mt-2 text-ink-2">This unit leads straight into these chapters and practice sets. They use the same terms, so you can carry on where the unit stops.</p>
+                  <ul className="mt-4 grid gap-2">
+                    {links.map((l) => (
+                      <li key={l.href}>
+                        <Link href={l.href} className="flex flex-wrap items-baseline justify-between gap-x-3 rounded-xl bg-white px-4 py-3 hover:bg-paper-2">
+                          <span>
+                            <span className="block text-xs font-extrabold tracking-[0.08em] text-mute uppercase">{l.book}</span>
+                            <span className="font-semibold">{l.label}</span>
+                          </span>
+                          <span className="text-sm font-bold text-brand-600">{l.ready ? "Open →" : "Coming soon"}</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-3 text-xs text-mute">The books and practice sets are for members.</p>
+                </section>
+              )}
             </article>
             <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
               <LessonScoreCard exercises={exercises} />

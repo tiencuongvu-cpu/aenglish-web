@@ -15,8 +15,9 @@ export async function storyAudience(): Promise<Audience> {
   if (error) return { ready: false, optedIn: 0, noEmail: 0, recipients: [], error: /email_prefs/.test(error.message) ? "Run supabase/migrations/010-engagement.sql in Supabase first." : error.message };
   const ids = [...new Set((prefs ?? []).map((p) => String(p.student_id)))];
   if (!ids.length) return { ready: true, optedIn: 0, noEmail: 0, recipients: [] };
-  const { data: people } = await admin.from("profiles").select("id, full_name, role, status").in("id", ids);
-  const active = ((people ?? []) as { id: string; full_name: string; role: string; status: string }[]).filter((p) => p.role === "student" && p.status === "active");
+  const { data: people } = await admin.from("profiles").select("id, full_name, role, status, is_test").in("id", ids);
+  // Test accounts never get the weekly email.
+  const active = ((people ?? []) as { id: string; full_name: string; role: string; status: string; is_test?: boolean }[]).filter((p) => p.role === "student" && p.status === "active" && !p.is_test);
   const emails = await contactEmails(active.map((p) => p.id));
   const recipients: Recipient[] = active.filter((p) => emails.has(p.id)).map((p) => ({ id: p.id, name: String(p.full_name ?? ""), email: emails.get(p.id)! }));
   return { ready: true, optedIn: active.length, noEmail: active.length - recipients.length, recipients };

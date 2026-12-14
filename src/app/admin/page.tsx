@@ -13,8 +13,8 @@ export default async function AdminHome() {
   const [{ count: waitingStudents }, { data: pendingT }, { count: studentCount }, { count: teacherCount }, { count: classCount }, { count: liveCount }, { data: drafts }, { data: msgs }] = await Promise.all([
     supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "student").eq("status", "pending"),
     supabase.from("profiles").select("id, full_name, bio, status, created_at").eq("role", "teacher").eq("status", "pending").order("created_at", { ascending: false }),
-    supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "student").eq("status", "active"),
-    supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "teacher").eq("status", "active"),
+    supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "student").eq("status", "active").eq("is_test", false),
+    supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "teacher").eq("status", "active").eq("is_test", false),
     supabase.from("classes").select("id", { count: "exact", head: true }),
     supabase.from("posts").select("id", { count: "exact", head: true }).eq("published", true),
     supabase.from("posts").select("id, kind, title, slug, created_at, published_at, profiles(full_name)").eq("published", false).order("created_at", { ascending: false }).limit(6),

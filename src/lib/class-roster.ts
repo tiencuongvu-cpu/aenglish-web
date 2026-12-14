@@ -8,7 +8,13 @@ import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 type Supa = Awaited<ReturnType<typeof createClient>>;
 
-export type StudentCandidate = { id: string; full_name: string; username: string | null; classes: string[] };
+export type StudentCandidate = { id: string; full_name: string; username: string | null; classes: string[]; hint?: string };
+
+/** "h•••@gmail.com": enough to tell two accounts with the same name apart, without showing the address. */
+const maskEmail = (e: string) => {
+  const [user, domain] = e.split("@");
+  return domain ? `${user.slice(0, 1)}•••@${domain}` : "";
+};
 
 /** How many accounts the picker loads (newest first); search happens in the browser. */
 export const PICKER_LIMIT = 500;
@@ -40,8 +46,28 @@ export async function studentCandidates(supabase: Supa, classId: string): Promis
     }
   }
 
+  // Sign-in emails (masked) for accounts without a username, so two students with the same name can be told apart.
+  const emailOf = new Map<string, string>();
+  if (people.some((p) => !p.username)) {
+    try {
+      for (let page = 1; page <= 5; page++) {
+        const { data } = await admin.auth.admin.listUsers({ page, perPage: 1000 });
+        for (const u of data?.users ?? []) if (u.email) emailOf.set(u.id, u.email);
+        if ((data?.users?.length ?? 0) < 1000) break;
+      }
+    } catch {
+      // no hint, the list still works
+    }
+  }
+
   const list = people
-    .map((p) => ({ id: p.id, full_name: String(p.full_name ?? "").trim() || "(no name)", username: p.username, classes: (classesOf.get(p.id) ?? []).sort() }))
+    .map((p) => ({
+      id: p.id,
+      full_name: String(p.full_name ?? "").trim() || "(no name)",
+      username: p.username,
+      classes: (classesOf.get(p.id) ?? []).sort(),
+      hint: !p.username && emailOf.get(p.id) ? maskEmail(emailOf.get(p.id)!) : undefined,
+    }))
     .sort((a, b) => a.full_name.localeCompare(b.full_name, "vi"));
   return { list, more };
 }

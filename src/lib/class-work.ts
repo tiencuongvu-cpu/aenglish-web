@@ -218,6 +218,17 @@ export function feedbackEmail(o: { student: string; teacher: string; title: stri
   return { subject, text, html };
 }
 
+/** Teacher feedback on a student's own IELTS practice (not a class task). */
+export function practiceFeedbackEmail(o: { student: string; teacher: string; title: string; band: number | null; feedback: string; path: string }) {
+  const first = o.student.trim().split(/\s+/).pop() || "there";
+  const link = `${SITE}${o.path}`;
+  const subject = `Feedback on your practice: ${o.title}`;
+  const bandLine = o.band != null ? `Practice band: ${o.band.toFixed(1)}` : "";
+  const text = `Hi ${first},\n\n${o.teacher || "Your teacher"} has read your practice "${o.title}" and left feedback.\n${bandLine}\n\n${o.feedback}\n\nSee it here: ${link}`;
+  const html = layout(subject, `<p>Hi ${esc(first)}, ${esc(o.teacher || "your teacher")} has read your practice and left feedback.</p>${bandLine ? `<p style="font-size:18px"><b>${esc(bandLine)}</b></p>` : ""}<div style="background:#fff;border-radius:12px;padding:12px 14px">${paras(o.feedback)}</div>`, ["See my feedback", link]);
+  return { subject, text, html };
+}
+
 export async function sendClassEmail(to: string, m: { subject: string; text: string; html: string }, replyTo?: string) {
   return sendMail(to, m.subject, m.text, m.html, replyTo);
 }

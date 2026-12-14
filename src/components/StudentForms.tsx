@@ -47,7 +47,7 @@ export function ImportStudentsForm({ action }: { action: Action }) {
   );
 }
 
-export type Candidate = { id: string; full_name: string; username: string | null; classes: string[] };
+export type Candidate = { id: string; full_name: string; username: string | null; classes: string[]; hint?: string };
 
 /** Strip Vietnamese accents so "thang" finds "Thắng". */
 const fold = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase();
@@ -125,7 +125,7 @@ export function PickStudentsForm({ action, candidates, more }: { action: Action;
                   <span className="min-w-0 flex-1">
                     <span className="block truncate text-sm font-bold">{c.full_name}</span>
                     <span className="block truncate text-xs text-mute">
-                      {c.username ? `@${c.username}` : "email sign-in"} · {c.classes.length ? c.classes.join(", ") : "no class yet"}
+                      {c.username ? `@${c.username}` : `email sign-in${c.hint ? ` (${c.hint})` : ""}`} · {c.classes.length ? c.classes.join(", ") : "no class yet"}
                     </span>
                   </span>
                 </label>

@@ -4,10 +4,11 @@ import { initials, relTime } from "@/lib/format";
 import StudentApproval, { loadClassOptions } from "@/components/admin/StudentApproval";
 import { createAdminClient } from "@/lib/supabase/server";
 import { setTeacherStatus } from "../actions";
+import TestAccountsCard from "@/components/admin/TestAccountsCard";
 
 export const metadata = { title: "People" };
 
-type Person = { id: string; full_name: string; username: string | null; email?: string | null; role: string; status: string; created_at: string };
+type Person = { id: string; full_name: string; username: string | null; email?: string | null; role: string; status: string; created_at: string; is_test?: boolean };
 
 const ROLES: [string, string][] = [
   ["", "Everyone"],
@@ -24,7 +25,7 @@ const STATUS_BADGE: Record<string, [string, string]> = {
 export default async function People({ searchParams }: { searchParams: Promise<{ role?: string; q?: string }> }) {
   const { supabase } = await requireRole("admin");
   const { role = "", q = "" } = await searchParams;
-  let query = supabase.from("profiles").select("id, full_name, username, role, status, created_at").order("created_at", { ascending: false }).limit(500);
+  let query = supabase.from("profiles").select("id, full_name, username, role, status, created_at, is_test").order("created_at", { ascending: false }).limit(500);
   if (role) query = query.eq("role", role);
   if (q.trim()) query = query.ilike("full_name", `%${q.trim().replace(/[%,()]/g, " ")}%`);
   const [{ data }, { data: members }] = await Promise.all([query, supabase.from("class_members").select("student_id, classes(name)")]);
@@ -57,6 +58,8 @@ export default async function People({ searchParams }: { searchParams: Promise<{
         <h1 className="h1 mt-2">Students, teachers and admins</h1>
         <p className="mt-2 max-w-2xl text-mute">Click a name to change it, change someone&apos;s role, set a new password or delete the account. Teachers add students to their classes from <Link href="/teacher" className="font-bold text-brand-700 underline">My classes</Link>.</p>
       </div>
+
+      <TestAccountsCard exists={people.some((p) => p.is_test)} />
 
       {waitingStudents.length > 0 && (
         <section id="waiting-students" className="card-pop space-y-3">
@@ -114,7 +117,7 @@ export default async function People({ searchParams }: { searchParams: Promise<{
                 <Link href={`/admin/people/${p.id}`} className="flex flex-wrap items-center gap-3 py-3 hover:bg-paper">
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line bg-lime-300 text-sm font-extrabold">{initials(p.full_name)}</span>
                   <div className="min-w-0 flex-1">
-                    <p className="font-semibold">{p.full_name || "(no name)"}</p>
+                    <p className="font-semibold">{p.full_name || "(no name)"}{p.is_test && <span className="badge ml-2 bg-sky-100 text-ink">Test</span>}</p>
                     <p className="text-xs text-mute">
                       {p.username ? `@${p.username} · ` : ""}
                       {classesOf.get(p.id)?.join(", ") || (p.role === "student" ? (p.status === "active" ? "Free learner" : "No class yet") : "")} · joined {relTime(p.created_at)}

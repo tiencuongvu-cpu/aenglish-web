@@ -1,5 +1,6 @@
 import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
+import PracticeTeacherFeedback from "@/components/PracticeTeacherFeedback";
 import { notFound, redirect } from "next/navigation";
 import RemarkButton from "@/components/writing/RemarkButton";
 import { honourAttempt } from "@/app/teacher/ielts-actions";
@@ -99,6 +100,17 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
               </div>
             )}
           </section>
+
+          {/* Teacher feedback on this practice (Vu, 14 Dec 2026) */}
+          <PracticeTeacherFeedback
+            kind="writing"
+            id={a.id}
+            text={(a as { teacher_feedback?: string | null }).teacher_feedback}
+            at={(a as { teacher_feedback_at?: string | null }).teacher_feedback_at}
+            mine={mine}
+            teacher={!mine && (profile?.role === "teacher" || profile?.role === "admin")}
+            owner={owner}
+          />
 
           {/* Criteria */}
           {f && (

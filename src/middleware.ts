@@ -1,6 +1,7 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
+import { missingLesson } from "@/lib/lesson-404";
 
 const PRIVATE = ["/teacher", "/student", "/admin"];
 
@@ -16,7 +17,9 @@ export async function middleware(request: NextRequest) {
   // Visitors who never signed in have no Supabase cookie: nothing to refresh, so don't call Supabase at all.
   const hasSession = request.cookies.getAll().some((c) => c.name.startsWith("sb-") && c.name.includes("auth-token"));
   if (!hasSession) {
-    return isPrivate ? NextResponse.redirect(new URL("/login", request.url)) : NextResponse.next();
+    if (isPrivate) return NextResponse.redirect(new URL("/login", request.url));
+    // Signed-in authors and the admin may still open a draft or scheduled lesson (its preview).
+    return (await missingLesson(request, path)) ?? NextResponse.next();
   }
   let response = NextResponse.next({ request });
   const supabase = createServerClient(

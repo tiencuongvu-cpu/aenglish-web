@@ -16,7 +16,7 @@ import { getPrompt } from "@/lib/writing";
  * so Row Level Security decides what can be seen. Call loadCustomIelts() before rendering.
  */
 
-type Db = { from: (t: string) => any }; // eslint-disable-line @typescript-eslint/no-explicit-any
+type Db = { from: (t: string) => any; storage?: any }; // eslint-disable-line @typescript-eslint/no-explicit-any
 type Props = { supabase: Db; studentId: string; you: boolean; base: string; tab: WorkTab; open?: string | null };
 
 const LIMIT = 300;
@@ -363,6 +363,13 @@ async function Tasks({ db, id, you }: { db: Db; id: string; you: boolean }) {
   const classIds = [...new Set(rows.map((r) => r.assignments?.class_id).filter(Boolean))] as string[];
   const { data: cls } = classIds.length ? await db.from("classes").select("id, name").in("id", classIds) : { data: [] };
   const className = new Map(((cls ?? []) as { id: string; name: string }[]).map((c) => [c.id, c.name]));
+  // Signed links to uploaded files and recordings (private bucket; RLS decides who may open them).
+  const paths = rows.flatMap((r) => [r.file_path, r.audio_path]).filter((p): p is string => !!p);
+  const signed = new Map<string, string>();
+  if (paths.length && db.storage) {
+    const { data: urls } = await db.storage.from("submissions").createSignedUrls(paths, 3600);
+    ((urls ?? []) as { path: string | null; signedUrl: string | null }[]).forEach((d) => d.path && d.signedUrl && signed.set(d.path, d.signedUrl));
+  }
   return (
     <div className="space-y-4">
       {rows.map((r) => {
@@ -384,14 +391,17 @@ async function Tasks({ db, id, you }: { db: Db; id: string; you: boolean }) {
             <p className="mt-1 text-xs text-mute">Handed in {when(r.submitted_at)}{r.graded_at ? ` · marked ${when(r.graded_at)}` : ""}</p>
             {r.text_answer && <p className="mt-3 rounded-xl bg-paper-2 p-3 text-[15px] leading-7 whitespace-pre-wrap break-words">{r.text_answer}</p>}
             <div className="mt-2 flex flex-wrap gap-2 text-xs font-semibold text-mute">
-              {r.file_path && <span className="chip bg-paper-2">📎 File attached</span>}
-              {r.audio_path && <span className="chip bg-paper-2">🎤 Recording attached</span>}
+              {r.file_path && (signed.get(r.file_path)
+                ? <a href={signed.get(r.file_path)} target="_blank" rel="noreferrer" className="chip bg-paper-2 hover:underline">📎 Open the file</a>
+                : <span className="chip bg-paper-2">📎 File attached</span>)}
+              {r.audio_path && !signed.get(r.audio_path) && <span className="chip bg-paper-2">🎤 Recording attached</span>}
               {r.attempt_path && /^\/[a-z]/.test(r.attempt_path) && (
                 <Link href={r.attempt_path} prefetch={false} className="chip bg-sky-100 hover:underline">
                   {a?.ielts_kind === "lesson" ? "Open the lesson" : "Open the marked answer"} →
                 </Link>
               )}
             </div>
+            {r.audio_path && signed.get(r.audio_path) && <audio controls src={signed.get(r.audio_path)} className="mt-2 w-full" />}
             {r.feedback && (
               <div className="mt-3 rounded-xl border border-line bg-lime-100 p-3">
                 <p className="text-xs font-bold">Teacher&apos;s feedback</p>

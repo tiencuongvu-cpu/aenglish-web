@@ -129,8 +129,15 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   const news = (latest as Post[] | null) ?? [];
   const lesson = news[0];
 
-  // "Today": the next task to hand in, and a lesson to study (not started yet, at the student's level if known).
-  const nextTask = todo[0] ?? null;
+  // Handed-in tasks, newest first, for "My tasks" at the top of the dashboard.
+  const handedIn = all
+    .filter((a) => subBy.has(a.id))
+    .map((a) => ({ a, s: subBy.get(a.id)! }))
+    .sort((x, y) => String(y.s.graded_at ?? y.s.submitted_at).localeCompare(String(x.s.graded_at ?? x.s.submitted_at)));
+  const waiting = handedIn.filter((h) => !h.s.graded_at).length;
+  const feedbackCount = handedIn.filter((h) => h.s.graded_at).length;
+
+  // "Today": a lesson to study (not started yet, at the student's level if known).
   const started = new Set(lessons.map((l) => l.slug));
   const fresh = news.filter((p) => !started.has(p.slug));
   // The level from the latest level check, or else the lowest level of the student's class.
@@ -141,10 +148,8 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
     <>
       <AppHeader name={profile.full_name} role={profile.role} />
       <main className="container-x space-y-8 py-8 sm:py-10">
-        <EmailReminderCard />
-        {/* Today: what to do now. Always at the top, whichever tab is open. */}
-        <section className="card-pop p-6 sm:p-8" id="today" data-today>
-          <div className="flex flex-wrap items-end justify-between gap-4">
+        {/* Greeting, then the teacher's tasks first (Vu, 14 Dec 2026), then Today. */}
+        <header className="flex flex-wrap items-end justify-between gap-4" data-greeting>
             <div>
               <p className="font-hand text-2xl text-brand-600">{greeting()},</p>
               <h1 className="font-display text-4xl font-bold tracking-tight sm:text-5xl">{firstName(profile.full_name)}!</h1>
@@ -162,8 +167,81 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
               ))}
               {levelCheck && <span className="chip bg-sky-100">My level: {levelCheck.level}</span>}
             </div>
-          </div>
-          <h2 className="mt-6 text-xs font-extrabold tracking-[0.12em] text-mute uppercase">Today</h2>
+        </header>
+
+        {classes.length > 0 && (
+          <section className="card-pop scroll-mt-24 p-6 sm:p-8" id="tasks" data-teacher-tasks>
+            <div className="flex flex-wrap items-end justify-between gap-3">
+              <div>
+                <p className="eyebrow">From your teacher</p>
+                <h2 className="h2 mt-1 text-3xl">My tasks</h2>
+              </div>
+              <span className="text-sm font-bold text-mute">
+                {done}/{all.length} handed in{waiting ? ` · ${waiting} waiting for marking` : ""}
+              </span>
+            </div>
+            <div className="mt-5 grid gap-6 lg:grid-cols-[1.3fr_1fr] [&>*]:min-w-0">
+              <div>
+                <h3 className="text-xs font-extrabold tracking-[0.12em] text-mute uppercase">To do</h3>
+                <ul className="mt-2 space-y-2">
+                  {todo.slice(0, 5).map((a) => {
+                    const late = !!a.due_at && new Date(a.due_at).getTime() < now;
+                    return (
+                      <li key={a.id}>
+                        <Link href={`/student/assignments/${a.id}`} className="group flex items-center gap-3 rounded-2xl border border-line bg-white p-3 transition hover:bg-paper" data-task-todo>
+                          <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-line text-xs font-extrabold ${SKILL_COLOR[a.skill][1]}`}>
+                            {SKILL_LABEL[a.skill].slice(0, 2).toUpperCase()}
+                          </span>
+                          <span className="min-w-0 flex-1">
+                            <span className="block truncate font-bold">{a.title}</span>
+                            <span className="block text-sm text-mute">{a.due_at ? `Deadline ${fmtDate(a.due_at)}` : "No deadline"}</span>
+                          </span>
+                          {a.due_at && (
+                            <span className={`badge shrink-0 ${late ? "bg-rose-100 text-rose-500" : "bg-butter-300"}`}>{late ? `Late · ${relTime(a.due_at)}` : `Due ${relTime(a.due_at)}`}</span>
+                          )}
+                        </Link>
+                      </li>
+                    );
+                  })}
+                  {!todo.length && <li className="rounded-2xl bg-lime-100 p-4 font-semibold">Nothing to do right now. Great job! 🎉</li>}
+                </ul>
+                {todo.length > 5 && (
+                  <Link href="/student?tab=work" className="mt-2 inline-block text-sm font-bold text-brand-600 hover:underline">See all {todo.length} tasks to do →</Link>
+                )}
+              </div>
+              <div>
+                <h3 className="text-xs font-extrabold tracking-[0.12em] text-mute uppercase">Handed in: marks and feedback</h3>
+                <ul className="mt-2 space-y-2">
+                  {handedIn.slice(0, 4).map(({ a, s }) => (
+                    <li key={a.id}>
+                      <Link href={`/student/assignments/${a.id}`} className="block rounded-2xl border border-line bg-butter-100 p-3 transition hover:-translate-y-0.5" data-task-done>
+                        <span className="flex items-center justify-between gap-2">
+                          <span className="truncate text-sm font-bold">{a.title}</span>
+                          <span className={`badge shrink-0 ${s.graded_at ? "bg-lime-300 text-ink" : "bg-white text-ink"}`}>
+                            {s.graded_at ? (s.score != null ? `${s.score}/${a.max_score}` : "Marked") : "Waiting for marking"}
+                          </span>
+                        </span>
+                        {s.feedback && <span className="mt-1 line-clamp-2 block text-sm leading-6 text-ink-2">{s.feedback}</span>}
+                        <span className="mt-1 block text-sm font-bold text-brand-600">{s.graded_at ? "See my answer and feedback →" : "See what I handed in →"}</span>
+                      </Link>
+                    </li>
+                  ))}
+                  {!handedIn.length && <li className="text-sm text-mute">When you hand in a task, it appears here. Your score and your teacher&apos;s comments are added when it is marked.</li>}
+                </ul>
+              </div>
+            </div>
+            <div className="mt-5 flex flex-wrap gap-2">
+              <Link href="/student/work?tab=tasks" className="btn btn-accent" data-review-link>Review all my work and feedback</Link>
+              <Link href="/student?tab=work" className="btn-ghost">All tasks and marks</Link>
+            </div>
+          </section>
+        )}
+
+        <EmailReminderCard />
+
+        {/* Today: what to do now. */}
+        <section className="card-pop p-6 sm:p-8" id="today" data-today>
+          <h2 className="text-xs font-extrabold tracking-[0.12em] text-mute uppercase">Today</h2>
           <div className="mt-2 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             <div className={`rounded-2xl border border-line p-4 ${stats.today ? "bg-lime-100" : "bg-tang-100"}`} data-today-streak>
               <p className="text-xs font-bold text-mute"><span aria-hidden="true">🔥</span> Study streak</p>
@@ -177,21 +255,11 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 {words.due ? "Review now" : words.total ? "My words" : "Save words from lessons"} <span className="inline-block transition group-hover:translate-x-1">→</span>
               </p>
             </Link>
-            {nextTask ? (
-              <Link href={`/student/assignments/${nextTask.id}`} className="group rounded-2xl border border-line bg-sky-100 p-4 transition hover:-translate-y-0.5" data-today-task>
-                <p className="text-xs font-bold text-mute"><span aria-hidden="true">📝</span> Next task</p>
-                <p className="mt-1 line-clamp-2 font-bold">{nextTask.title}</p>
-                <p className={`mt-1 text-sm font-semibold ${nextTask.due_at && new Date(nextTask.due_at).getTime() < now ? "text-rose-500" : "text-ink-2"}`}>
-                  {nextTask.due_at ? (new Date(nextTask.due_at).getTime() < now ? `Late · ${relTime(nextTask.due_at)}` : `Due ${relTime(nextTask.due_at)}`) : "No due date"}
-                </p>
-              </Link>
-            ) : (
-              <div className="rounded-2xl border border-line bg-sky-100 p-4" data-today-task>
-                <p className="text-xs font-bold text-mute"><span aria-hidden="true">📝</span> Next task</p>
-                <p className="mt-1 font-bold">{classes.length ? "Nothing due. Great job!" : "No class yet"}</p>
-                <p className="mt-1 text-sm text-ink-2">{classes.length ? "New tasks from your teacher appear here." : "Join a class to get tasks from a teacher."}</p>
-              </div>
-            )}
+            <Link href={classes.length ? "/student/work?tab=tasks" : "/student/work"} className="group rounded-2xl border border-line bg-sky-100 p-4 transition hover:-translate-y-0.5" data-today-work>
+              <p className="text-xs font-bold text-mute"><span aria-hidden="true">📂</span> My work</p>
+              <p className="mt-1 font-bold">{feedbackCount ? `${feedbackCount} marked task${feedbackCount > 1 ? "s" : ""} with feedback` : "Every answer you give is kept"}</p>
+              <p className="mt-1 text-sm font-bold text-brand-600">Look back at my work <span className="inline-block transition group-hover:translate-x-1">→</span></p>
+            </Link>
             {suggested ? (
               <Link href={`/library/${suggested.slug}`} className="group rounded-2xl border border-line bg-lime-300 p-4 transition hover:-translate-y-0.5" data-today-lesson>
                 <p className="text-xs font-bold text-ink/70"><span aria-hidden="true">📰</span> Suggested lesson{suggested.level ? ` · ${suggested.level}` : ""}</p>

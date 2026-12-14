@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { createClient } from "@/lib/supabase/client";
 import { recordFileMaterial } from "@/app/teacher/actions";
 
 export default function MaterialUpload({ classId }: { classId: string }) {
@@ -20,6 +19,8 @@ export default function MaterialUpload({ classId }: { classId: string }) {
     setMsg(null);
     const safe = file.name.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^\w.-]+/g, "_");
     const path = `${classId}/${Date.now()}-${safe}`;
+    // Loaded only when needed, so the page itself opens faster (the upload library is about 70 KB).
+    const { createClient } = await import("@/lib/supabase/client");
     const supabase = createClient();
     const { error } = await supabase.storage.from("materials").upload(path, file);
     if (error) {

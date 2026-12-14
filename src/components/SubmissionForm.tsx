@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { createClient } from "@/lib/supabase/client";
 
 type Props = {
   assignmentId: string;
@@ -82,6 +81,8 @@ export default function SubmissionForm({ assignmentId, userId, skill, existing }
     if (file && file.size > 20 * 1024 * 1024) return setMsg("That file is bigger than 20 MB.");
     setBusy(true);
     setMsg(null);
+    // Loaded only when needed, so the page itself opens faster (the upload library is about 70 KB).
+    const { createClient } = await import("@/lib/supabase/client");
     const supabase = createClient();
     const row: Record<string, unknown> = {
       assignment_id: assignmentId,

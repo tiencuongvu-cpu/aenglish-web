@@ -17,6 +17,15 @@ const nextConfig: NextConfig = {
       fallback: [],
     };
   },
+  // Sound files and book covers rarely change: let phones keep them, so a second visit doesn't download them again.
+  async headers() {
+    const keep = (days: number) => [{ key: "Cache-Control", value: `public, max-age=${days * 86400}, stale-while-revalidate=${days * 86400}` }];
+    return [
+      { source: "/voice/:path*", headers: keep(30) },
+      { source: "/listening/:path*", headers: keep(7) },
+      { source: "/book/:path*", headers: keep(7) },
+    ];
+  },
   // Old Vietnamese addresses keep working and point to the new English pages.
   async redirects() {
     return [

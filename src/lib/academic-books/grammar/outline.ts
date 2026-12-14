@@ -1,5 +1,9 @@
 /** Academic IELTS Grammar for Writing & Speaking: the full plan of the book. */
 import type { BookOutline } from "../types";
+import { CONDITIONALS } from "./ch15-conditionals";
+import { ADVERBIAL } from "./ch14-adverbial";
+import { RELATIVE } from "./ch13-relative";
+import { PATTERNS } from "./ch12-patterns";
 import { NON_FINITE } from "./ch10-non-finite";
 import { PREP_PHRASES } from "./ch09-prep-phrases";
 import { VERB_ADJ_PHRASES } from "./ch08-verb-adj-phrases";
@@ -75,10 +79,10 @@ export const GRAMMAR: BookOutline = {
       blurb: "The four sentence types and every kind of clause: the heart of grammatical range.",
       chapters: [
         { no: 11, anchor: "ch-11", title: "The four sentence types", blurb: "Simple, compound, complex and compound-complex sentences.", units: [{ code: "G-26", title: "Clauses and the simple sentence" }, { code: "G-27", title: "Compound sentences" }, { code: "G-28", title: "Complex sentences" }, { code: "G-29", title: "Compound-complex sentences and sentence variety" }], body: SENTENCE_TYPES },
-        { no: 12, anchor: "ch-12", title: "Sentence patterns and functions", blurb: "The five clause patterns, and statements, questions and commands.", units: [{ code: "G-30", title: "The five basic clause patterns (SV, SVO, SVC, SVOO, SVOC)" }, { code: "G-31", title: "Questions, indirect questions and commands" }] },
-        { no: 13, anchor: "ch-13", title: "Relative clauses", blurb: "Adding information about a noun.", units: [{ code: "G-32", title: "Defining and non-defining relative clauses" }, { code: "G-33", title: "Relative clauses with prepositions, whose, which and reduced forms" }] },
-        { no: 14, anchor: "ch-14", title: "Adverbial clauses", blurb: "Time, reason, contrast, purpose and result.", units: [{ code: "G-34", title: "Time, reason and contrast clauses" }, { code: "G-35", title: "Purpose, result and manner clauses" }] },
-        { no: 15, anchor: "ch-15", title: "Conditionals", blurb: "Real, unreal and mixed conditions, and the alternatives to if.", units: [{ code: "G-36", title: "The four conditionals and mixed conditionals" }, { code: "G-37", title: "Unless, provided that, otherwise, inverted conditionals" }] },
+        { no: 12, anchor: "ch-12", title: "Sentence patterns and functions", blurb: "The five clause patterns, and statements, questions and commands.", units: [{ code: "G-30", title: "The five basic clause patterns (SV, SVO, SVC, SVOO, SVOC)" }, { code: "G-31", title: "Questions, indirect questions and commands" }], body: PATTERNS },
+        { no: 13, anchor: "ch-13", title: "Relative clauses", blurb: "Adding information about a noun.", units: [{ code: "G-32", title: "Defining and non-defining relative clauses" }, { code: "G-33", title: "Relative clauses with prepositions, whose, which and reduced forms" }], body: RELATIVE },
+        { no: 14, anchor: "ch-14", title: "Adverbial clauses", blurb: "Time, reason, contrast, purpose and result.", units: [{ code: "G-34", title: "Time, reason and contrast clauses" }, { code: "G-35", title: "Purpose, result and manner clauses" }], body: ADVERBIAL },
+        { no: 15, anchor: "ch-15", title: "Conditionals", blurb: "Real, unreal and mixed conditions, and the alternatives to if.", units: [{ code: "G-36", title: "The four conditionals and mixed conditionals" }, { code: "G-37", title: "Unless, provided that, otherwise, inverted conditionals" }], body: CONDITIONALS },
         { no: 16, anchor: "ch-16", title: "Noun clauses and reporting", blurb: "Clauses that act as subjects and objects.", units: [{ code: "G-38", title: "That-clauses, wh-clauses and whether" }, { code: "G-39", title: "Reporting views: it is argued that, some claim that" }] },
         { no: 17, anchor: "ch-17", title: "Comparison", blurb: "Comparing figures, trends and ideas precisely.", units: [{ code: "G-40", title: "Comparatives, superlatives and as … as" }, { code: "G-41", title: "Comparing data: twice as many, the more … the more" }] },
         { no: 18, anchor: "ch-18", title: "Emphasis and information flow", blurb: "Putting the important idea in the right place.", units: [{ code: "G-42", title: "Cleft sentences: It is … that, What … is" }, { code: "G-43", title: "Inversion: not only, rarely, only when" }, { code: "G-44", title: "There is / it is, and the given-new principle" }, { code: "G-45", title: "Parallel structure" }] },

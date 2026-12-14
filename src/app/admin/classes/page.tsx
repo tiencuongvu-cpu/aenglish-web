@@ -12,7 +12,7 @@ type Cls = { id: string; name: string; level: string; description: string; join_
 export default async function Classes() {
   const { supabase } = await requireRole("admin");
   const [{ data }, { data: staff }] = await Promise.all([
-    supabase.from("classes").select("id, name, level, description, join_code, teacher_id, profiles(full_name), class_members(count)").order("created_at", { ascending: false }),
+    supabase.from("classes").select("id, name, level, description, join_code, teacher_id, profiles!classes_teacher_id_fkey(full_name), class_members(count)").order("created_at", { ascending: false }),
     supabase.from("profiles").select("id, full_name").in("role", ["teacher", "admin"]).eq("status", "active").order("full_name"),
   ]);
   const classes = (data ?? []) as unknown as Cls[];

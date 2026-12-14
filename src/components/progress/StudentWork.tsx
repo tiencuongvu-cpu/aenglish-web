@@ -61,28 +61,12 @@ async function counts(db: Db, id: string): Promise<Record<WorkTab, number>> {
   return { recent: 0, lessons, writing, "ielts-writing": iw, "ielts-speaking": is, tasks, level, pig };
 }
 
-export default async function StudentWork({ supabase: db, studentId: id, you, base, tab, open }: Props) {
-  const n = await counts(db, id);
-  const total = Object.values(n).reduce((a, b) => a + b, 0);
+export default function StudentWork({ supabase: db, studentId: id, you, base, tab, open }: Props) {
+  // The tab counts and the open tab load at the same time (two async parts), not one after the other.
   return (
     <div className="space-y-6" data-student-work>
-      <nav className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1" aria-label="Kinds of work">
-        {WORK_TABS.map((t) => {
-          const on = t.id === tab;
-          return (
-            <Link
-              key={t.id}
-              href={href(base, t.id)}
-              aria-current={on ? "page" : undefined}
-              className={`chip shrink-0 whitespace-nowrap border-2 ${on ? "border-ink bg-ink text-paper" : "border-line bg-white hover:border-ink"}`}
-            >
-              {t.label}
-              {t.id !== "recent" && <span className={`ml-1.5 text-xs ${on ? "text-paper/70" : "text-mute"}`}>{n[t.id]}</span>}
-            </Link>
-          );
-        })}
-      </nav>
-      {tab === "recent" && <Recent db={db} id={id} you={you} base={base} empty={total === 0} />}
+      <WorkTabs n={counts(db, id)} tab={tab} base={base} />
+      {tab === "recent" && <Recent db={db} id={id} you={you} base={base} />}
       {tab === "lessons" && <Lessons db={db} id={id} you={you} base={base} open={open ?? null} />}
       {tab === "writing" && <LessonWritings db={db} id={id} you={you} />}
       {tab === "ielts-writing" && <IeltsWriting db={db} id={id} you={you} />}
@@ -94,6 +78,28 @@ export default async function StudentWork({ supabase: db, studentId: id, you, ba
   );
 }
 
+async function WorkTabs({ n: counted, tab, base }: { n: Promise<Record<WorkTab, number>>; tab: WorkTab; base: string }) {
+  const n = await counted;
+  return (
+    <nav className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1" aria-label="Kinds of work">
+      {WORK_TABS.map((t) => {
+        const on = t.id === tab;
+        return (
+          <Link
+            key={t.id}
+            href={href(base, t.id)}
+            aria-current={on ? "page" : undefined}
+            className={`chip shrink-0 whitespace-nowrap border-2 ${on ? "border-ink bg-ink text-paper" : "border-line bg-white hover:border-ink"}`}
+          >
+            {t.label}
+            {t.id !== "recent" && <span className={`ml-1.5 text-xs ${on ? "text-paper/70" : "text-mute"}`}>{n[t.id]}</span>}
+          </Link>
+        );
+      })}
+    </nav>
+  );
+}
+
 function Empty({ children }: { children: React.ReactNode }) {
   return <p className="card text-sm text-mute">{children}</p>;
 }
@@ -102,17 +108,7 @@ function Empty({ children }: { children: React.ReactNode }) {
 
 type Item = { at: string; kind: string; title: string; detail: string; href: string; bg: string };
 
-async function Recent({ db, id, you, base, empty }: { db: Db; id: string; you: boolean; base: string; empty: boolean }) {
-  if (empty)
-    return (
-      <Empty>
-        {you ? (
-          <>Nothing yet. Open <Link href="/library" className="font-bold text-brand-600 underline">a lesson</Link>, check a quiz or write an answer, and it is kept here.</>
-        ) : (
-          "Nothing yet."
-        )}
-      </Empty>
-    );
+async function Recent({ db, id, you, base }: { db: Db; id: string; you: boolean; base: string }) {
   const k = 10;
   const [l, w, iw, is, sub, lc, pig] = await Promise.all([
     db.from("lesson_results").select("slug, title, score, total, done_parts, all_parts, updated_at").eq("student_id", id).order("updated_at", { ascending: false }).limit(k),
@@ -134,6 +130,16 @@ async function Recent({ db, id, you, base, empty }: { db: Db; id: string; you: b
   ]
     .sort((a, b) => Date.parse(b.at) - Date.parse(a.at))
     .slice(0, 40);
+  if (!items.length)
+    return (
+      <Empty>
+        {you ? (
+          <>Nothing yet. Open <Link href="/library" className="font-bold text-brand-600 underline">a lesson</Link>, check a quiz or write an answer, and it is kept here.</>
+        ) : (
+          "Nothing yet."
+        )}
+      </Empty>
+    );
   return (
     <section className="card">
       <h2 className="h2 text-2xl">Newest first</h2>

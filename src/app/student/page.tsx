@@ -19,7 +19,6 @@ import { LessonResultsList, StudyWeekCard } from "@/components/progress/StudyCar
 import BadgesCard from "@/components/progress/Badges";
 import WeeklyEmailCard from "@/components/student/WeeklyEmailCard";
 import { loadAchievements } from "@/lib/progress/badges";
-import type { LessonResult } from "@/lib/progress/study";
 
 export const metadata = { title: "My dashboard" };
 
@@ -47,7 +46,7 @@ function greeting() {
 
 export default async function StudentHome({ searchParams }: { searchParams: Promise<{ tab?: string }> }) {
   const { supabase, user, profile } = await requireRole("student");
-  await loadCustomIelts();
+  const customIelts = loadCustomIelts(); // needed only for the titles below, so it loads alongside the rest
   const sp = await searchParams;
   const tab: Tab = TABS.some(([t]) => t === sp.tab) ? (sp.tab as Tab) : "overview";
 
@@ -61,10 +60,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
     supabase.from("progress_summaries").select("summary, engine, updated_at").eq("student_id", user.id).maybeSingle(),
     supabase.from("student_notes").select("id, kind, body, author_name, created_at").eq("student_id", user.id).order("created_at", { ascending: false }).limit(6),
   ]);
-  const study = Promise.all([
-    loadAchievements(supabase, user.id),
-    supabase.from("lesson_results").select("slug, title, level, score, total, done_parts, all_parts, updated_at").eq("student_id", user.id).order("updated_at", { ascending: false }).limit(2000),
-  ]);
+  const study = loadAchievements(supabase, user.id);
 
   const { data: memberships } = await supabase.from("class_members").select("classes(id, name, level, description)").eq("student_id", user.id);
   const classes = (memberships ?? []).map((m) => m.classes as unknown as Cls | null).filter((c): c is Cls => !!c);
@@ -83,8 +79,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
       ]),
       mine,
     ]);
-  const [{ stats, badges, words, latestLevel: levelCheck }, { data: lessonRows }] = await study;
-  const lessons = (lessonRows ?? []) as LessonResult[];
+  const [{ stats, badges, words, latestLevel: levelCheck, lessons }] = await Promise.all([study, customIelts]);
   const pig = pigRow as { pig_name: string; kg: number; streak: number; talks: number } | null;
   const writing = (writingRows ?? []) as { id: string; task: number; prompt_id: string; overall: number; created_at: string }[];
   const speaking = (speakingRows ?? []) as { id: string; mode: string; set_id: string; overall: number; created_at: string }[];
@@ -346,6 +341,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   <Link href="/student/work" className="btn-soft">My work: every answer and piece of writing →</Link>
                   <Link href="/student/words" className="btn-soft">My words: {words.total} saved{words.due ? `, ${words.due} to review today` : ""} →</Link>
                   <Link href="/student/certificate" className="btn-soft">My level certificate →</Link>
+                  <Link href="/word-game" className="btn-soft">Play the Word of the Week →</Link>
                 </div>
               </div>
               <WeeklyEmailCard />

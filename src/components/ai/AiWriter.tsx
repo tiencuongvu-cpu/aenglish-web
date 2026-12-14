@@ -1,10 +1,14 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useState, useTransition } from "react";
-import LessonBody from "@/components/LessonBody";
 import { aiContent, type AiRequest, type AiResponse } from "@/app/content-ai-actions";
 import { parseLesson } from "@/lib/lesson";
+
+// The lesson preview (quizzes, cards, gap fills…) loads only when there is an AI result to show,
+// so the editors that carry this helper stay light.
+const LessonBody = dynamic(() => import("@/components/LessonBody"), { loading: () => <p className="text-sm text-mute">Loading the preview…</p> });
 
 export type PostFields = { title: string; excerpt: string; body: string };
 type Kind = "blog" | "shoutout" | "news";

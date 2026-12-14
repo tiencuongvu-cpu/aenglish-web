@@ -1,11 +1,14 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useActionState, useRef, useState } from "react";
-import LessonBody from "@/components/LessonBody";
 import AiWriter from "@/components/ai/AiWriter";
 import { savePostAdmin } from "@/app/admin/actions";
 import { parseLesson } from "@/lib/lesson";
 import PublishChoice from "./PublishChoice";
+
+// The preview loads the first time the Preview tab is opened, so the editor itself opens faster.
+const LessonBody = dynamic(() => import("@/components/LessonBody"), { loading: () => <p className="text-mute">Loading the preview…</p> });
 
 export type EditablePost = {
   id: string;

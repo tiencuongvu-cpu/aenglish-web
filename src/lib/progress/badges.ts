@@ -4,7 +4,7 @@
  * a badge is earned the moment the numbers reach it, and the same numbers always give the same badges.
  */
 import { vnDay } from "@/lib/pig/engine";
-import { computeStats, type LogRow } from "./study";
+import { computeStats, type LessonResult, type LogRow } from "./study";
 import { wordStats } from "./words";
 
 export type BadgeInput = {
@@ -104,7 +104,8 @@ export type LevelRow = { level: string; score: number; total: number; taken_at: 
 export async function loadAchievements(supabase: Reader, studentId: string, now = new Date()) {
   const [{ data: logRows }, { data: lessonRows }, { data: wordRows }, { count: writing }, { count: speaking }, { data: levelRows }] = await Promise.all([
     supabase.from("study_log").select("day, kind, ref").eq("student_id", studentId).limit(10000),
-    supabase.from("lesson_results").select("done_parts, all_parts").eq("student_id", studentId).limit(2000),
+    // Full rows, newest first: the dashboard lists them too, so it needs no second read.
+    supabase.from("lesson_results").select("slug, title, level, score, total, done_parts, all_parts, updated_at").eq("student_id", studentId).order("updated_at", { ascending: false }).limit(2000),
     supabase.from("word_bank").select("box, due").eq("student_id", studentId).limit(2000),
     supabase.from("writing_attempts").select("id", { count: "exact", head: true }).eq("user_id", studentId),
     supabase.from("speaking_attempts").select("id", { count: "exact", head: true }).eq("user_id", studentId),
@@ -112,7 +113,7 @@ export async function loadAchievements(supabase: Reader, studentId: string, now 
   ]);
   const log = ((logRows ?? []) as LogRow[]).map((r) => ({ ...r, day: String(r.day).slice(0, 10) }));
   const stats = computeStats(log, now);
-  const lessons = (lessonRows ?? []) as { done_parts: number; all_parts: number }[];
+  const lessons = (lessonRows ?? []) as LessonResult[];
   const words = (wordRows ?? []) as { box: number; due: string }[];
   const wstats = wordStats(words, vnDay(now));
   const levels = (levelRows ?? []) as LevelRow[];
@@ -130,5 +131,5 @@ export async function loadAchievements(supabase: Reader, studentId: string, now 
     levelChecks: levels.length,
     levelUp: !!first && levels.slice(0, -1).some((l) => levelRank(l.level) > levelRank(first.level)),
   };
-  return { stats, input, badges: computeBadges(input), words: wstats, levels, latestLevel: levels[0] ?? null };
+  return { stats, input, badges: computeBadges(input), words: wstats, levels, latestLevel: levels[0] ?? null, lessons };
 }

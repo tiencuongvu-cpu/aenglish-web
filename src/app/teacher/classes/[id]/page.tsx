@@ -34,43 +34,38 @@ type Student = { id: string; full_name: string; username: string | null };
 export default async function ClassPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const { supabase, profile } = await requireRole("teacher");
-  await loadCustomIelts();
 
-  const { data: cls } = await supabase.from("classes").select("*").eq("id", id).single();
-  if (!cls) notFound();
-
-  const [{ data: members }, { data: materials }, { data: assignments }, { data: subs }] = await Promise.all([
+  // Everything that only needs the class id starts at once (Row Level Security keeps other teachers' classes out).
+  const [{ data: cls }, { data: members }, { data: materials }, { data: assignments }, { data: subs }] = await Promise.all([
+    supabase.from("classes").select("*").eq("id", id).single(),
     supabase.from("class_members").select("student_id, profiles(id, full_name, username)").eq("class_id", id),
     supabase.from("materials").select("*").eq("class_id", id).order("created_at", { ascending: false }),
     supabase.from("assignments").select("id, title, skill, due_at, max_score, submissions(count)").eq("class_id", id).order("created_at", { ascending: false }),
     supabase.from("submissions").select("student_id, assignment_id, score, graded_at, assignments!inner(class_id, max_score, skill)").eq("assignments.class_id", id),
+    loadCustomIelts(),
   ]);
+  if (!cls) notFound();
 
   const students = (members ?? [])
     .map((m) => m.profiles as unknown as Student | null)
     .filter((p): p is Student => !!p)
     .sort((a, b) => a.full_name.localeCompare(b.full_name, "vi"));
+  const ids = students.map((s) => s.id);
 
-  const { data: writingRows } = students.length
-    ? await supabase
-        .from("writing_attempts")
-        .select("id, user_id, task, prompt_id, overall, engine, created_at")
-        .in("user_id", students.map((s) => s.id))
-        .order("created_at", { ascending: false })
-        .limit(200)
-    : { data: [] };
+  // Then everything that needs the student list, together.
+  const [{ data: writingRows }, { data: speakingRows }, pulse, picker, workOptions] = await Promise.all([
+    ids.length
+      ? supabase.from("writing_attempts").select("id, user_id, task, prompt_id, overall, engine, created_at").in("user_id", ids).order("created_at", { ascending: false }).limit(200)
+      : Promise.resolve({ data: [] }),
+    ids.length
+      ? supabase.from("speaking_attempts").select("id, user_id, mode, set_id, overall, created_at").in("user_id", ids).order("created_at", { ascending: false }).limit(200)
+      : Promise.resolve({ data: [] }),
+    loadPulse(supabase, students),
+    studentCandidates(supabase, id),
+    libraryOptions(cls.level),
+  ]);
   const writing = (writingRows ?? []) as { id: string; user_id: string; task: number; prompt_id: string; overall: number; engine: string; created_at: string }[];
-  const { data: speakingRows } = students.length
-    ? await supabase
-        .from("speaking_attempts")
-        .select("id, user_id, mode, set_id, overall, created_at")
-        .in("user_id", students.map((s) => s.id))
-        .order("created_at", { ascending: false })
-        .limit(200)
-    : { data: [] };
   const speaking = (speakingRows ?? []) as { id: string; user_id: string; mode: string; set_id: string; overall: number; created_at: string }[];
-  const pulse = await loadPulse(supabase, students);
-  const picker = await studentCandidates(supabase, id);
   const quietIds = new Set(pulse.filter((r) => quietFor(r)).map((r) => r.id));
   const pulseBy = new Map(pulse.map((r) => [r.id, r]));
   const nameOf = new Map(students.map((s) => [s.id, s.full_name]));
@@ -230,7 +225,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             })}
             {!tasks.length && <li className="text-mute">No tasks yet.</li>}
           </ul>
-          <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} draftOwn={aiOwnTask.bind(null, id)} options={await libraryOptions(cls.level)} isAdmin={profile.role === "admin"} />
+          <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} draftOwn={aiOwnTask.bind(null, id)} options={workOptions} isAdmin={profile.role === "admin"} />
         </section>
 
         {/* Students */}

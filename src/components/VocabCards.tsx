@@ -45,7 +45,7 @@ export default function VocabCards({ items }: { items: VocabItem[] }) {
                     onClick={() => ctx!.toggleWord(v.word).then(setMsg)}
                     className={`flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-full border border-line text-base transition ${ctx!.words.has(v.word) ? "bg-tang-500" : "bg-white hover:bg-butter-300"}`}
                     aria-pressed={ctx!.words.has(v.word)}
-                    aria-label={ctx!.words.has(v.word) ? `Remove "${v.word}" from my words` : `Save "${v.word}" to my words`}
+                    aria-label={ctx!.words.has(v.word) ? `Remove "${v.word}" from My words` : `Save "${v.word}" to My words`}
                     title={ctx!.words.has(v.word) ? "Saved to My words" : "Save to My words"}
                     data-save-word={v.word}
                   >
@@ -68,6 +68,7 @@ export default function VocabCards({ items }: { items: VocabItem[] }) {
           {msg ? <span className="font-bold text-rose-600">{msg}</span> : saved ? <>★ {saved} saved. Review them in <Link href="/student/words" className="font-bold text-brand-600 underline">My words</Link>.</> : "Tap ☆ to save a word to My words and review it later."}
         </p>
       )}
+      {ctx?.who === "pending" && <p className="mt-3 text-sm text-mute">You can save words to My words once your teacher approves your account.</p>}
       {ctx?.who === "guest" && <p className="mt-3 text-sm text-mute"><Link href="/login" className="font-bold text-brand-600 underline">Log in</Link> to save words and review them later.</p>}
     </div>
   );

@@ -145,7 +145,7 @@ export function useSavedAnswers(ex: number | undefined, length: number) {
 
 /** The label over an exercise that shows saved answers. */
 export function SavedAnswersBar({ at, score, total, onRetry }: { at: string; score: number; total: number; onRetry: () => void }) {
-  const day = new Date(at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+  const day = new Date(at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Ho_Chi_Minh" });
   return (
     <div className="mb-5 flex flex-wrap items-center gap-3 rounded-2xl border-2 border-ink bg-lime-100 px-4 py-2.5" data-saved-answers>
       <span className="text-sm font-extrabold">Your saved answers</span>

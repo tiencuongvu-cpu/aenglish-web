@@ -1,5 +1,11 @@
 /** Academic IELTS Reading: the full plan of the book. */
 import type { BookOutline, LangChapterBody, OutlineChapter } from "../types";
+import { ARGUMENT } from "./ch06-argument";
+import { PRECISE } from "./ch05-precise";
+import { PARAPHRASE } from "./ch04-paraphrase";
+import { SCANNING } from "./ch03-scanning";
+import { SKIMMING } from "./ch02-skimming";
+import { MARKING } from "./ch01-marking";
 
 const ch = (no: number, title: string, blurb: string, units: [string, string][], body?: LangChapterBody): OutlineChapter => ({
   no,
@@ -39,7 +45,7 @@ export const READING: BookOutline = {
       title: "The test and Band 9",
       blurb: "How Academic Reading is scored, where the marks go, and how to manage sixty minutes.",
       chapters: [
-        ch(1, "How Reading is marked", "The format, the score table and what separates Band 8 from Band 9.", [["R-01", "The test, the score and what Band 9 needs"], ["R-02", "Sixty minutes, three passages: a time plan"]]),
+        ch(1, "How Reading is marked", "The format, the score table and what separates Band 8 from Band 9.", [["R-01", "The test, the score and what Band 9 needs"], ["R-02", "Sixty minutes, three passages: a time plan"]], MARKING),
       ],
     },
     {
@@ -49,11 +55,11 @@ export const READING: BookOutline = {
       blurb: "Skimming, scanning, paraphrase, precise reading and following an argument.",
       tint: true,
       chapters: [
-        ch(2, "Skimming for structure", "Find what each paragraph is for before you answer anything.", [["R-03", "Reading for the shape of a passage"]]),
-        ch(3, "Scanning", "Find names, numbers, dates and key terms in seconds.", [["R-04", "Finding the right place fast"]]),
-        ch(4, "Paraphrase", "The question never uses the passage's words. Learn the ways it changes them.", [["R-05", "Synonym chains and changed word classes"]]),
-        ch(5, "Reading sentences precisely", "Qualifiers, negatives, comparisons and reference words decide most answers.", [["R-06", "Small words that change the answer"]]),
-        ch(6, "Following an argument", "Separate the writer's view from the views the writer reports.", [["R-07", "Claims, evidence and the writer's view"]]),
+        ch(2, "Skimming for structure", "Find what each paragraph is for before you answer anything.", [["R-03", "Reading for the shape of a passage"]], SKIMMING),
+        ch(3, "Scanning", "Find names, numbers, dates and key terms in seconds.", [["R-04", "Finding the right place fast"]], SCANNING),
+        ch(4, "Paraphrase", "The question never uses the passage's words. Learn the ways it changes them.", [["R-05", "Synonym chains and changed word classes"]], PARAPHRASE),
+        ch(5, "Reading sentences precisely", "Qualifiers, negatives, comparisons and reference words decide most answers.", [["R-06", "Small words that change the answer"]], PRECISE),
+        ch(6, "Following an argument", "Separate the writer's view from the views the writer reports.", [["R-07", "Claims, evidence and the writer's view"]], ARGUMENT),
       ],
     },
     {

@@ -1,0 +1,99 @@
+/**
+ * IELTS Academic Reading and Listening practice tests (Vu, 14 Dec 2026).
+ * Every passage, script, question and explanation is written for A* English; nothing is copied.
+ * Question numbers run 1 to 40 across a whole test, as in the real exam.
+ */
+
+export type Skill = "reading" | "listening";
+
+/** Why an answer is right: a short explanation plus the exact words in the passage or script. */
+export type Why = { why: string; quote?: string };
+
+export type TfItem = Why & { n: number; text: string; answer: "TRUE" | "FALSE" | "NOT GIVEN" | "YES" | "NO" };
+export type McqItem = Why & { n: number; text: string; options: string[]; answer: string };
+export type MatchItem = Why & { n: number; text: string; answer: string };
+export type GapAnswer = Why & { a: string[] };
+
+export type QGroup =
+  /** True / False / Not Given (facts) or Yes / No / Not Given (the writer's views). */
+  | { kind: "tfng" | "ynng"; items: TfItem[] }
+  /** One answer from A, B, C (or D). */
+  | { kind: "mcq"; items: McqItem[] }
+  /** Choose TWO (or THREE) letters; each correct letter scores one mark, in any order. */
+  | ({ kind: "multi"; ns: number[]; text: string; options: string[]; answer: string[] } & Why)
+  /** Match each item to a letter from a list (paragraphs, people, features, sentence endings). */
+  | { kind: "match"; prompt: string; options: { key: string; text: string }[]; items: MatchItem[]; reuse?: boolean }
+  /** Match paragraphs to headings (i, ii, iii…). Items are "Paragraph B" etc. */
+  | { kind: "headings"; options: { key: string; text: string }[]; items: MatchItem[] }
+  /**
+   * Completion: form, notes, table, flow chart, summary or sentences. Lines use {n} for a gap;
+   * "## " starts a heading, "- " a bullet and "| a | b |" a table row (the first row is the header).
+   */
+  | { kind: "gap"; limit: string; title?: string; lines: string[]; answers: Record<number, GapAnswer> };
+
+export type Section = {
+  /** e.g. "Questions 1–7". Filled in from the numbers when left out. */
+  label?: string;
+  /** The task instruction, e.g. "Do the following statements agree with the information given in Reading Passage 1?" */
+  instruction: string;
+  group: QGroup;
+};
+
+export type Paragraph = { label?: string; text: string };
+
+export type ReadingPassage = {
+  title: string;
+  subtitle?: string;
+  paragraphs: Paragraph[];
+  sections: Section[];
+};
+
+export type ReadingTest = {
+  id: string;
+  skill: "reading";
+  title: string;
+  /** Topics of the three passages, for the list page. */
+  topics: string[];
+  level: "Band 5–6" | "Band 6–7" | "Band 7–8+";
+  passages: [ReadingPassage, ReadingPassage, ReadingPassage];
+};
+
+/** A speaker in a listening part, with the voice that reads their lines. */
+export type Speaker = { name: string; voice: string; accent: "UK" | "US" };
+export type Line = { who: string; text: string };
+
+export type ListeningPart = {
+  /** What the candidate is told before the part starts. */
+  context: string;
+  speakers: Speaker[];
+  /** The script in order. A line from "Narrator" is read by the exam narrator voice. */
+  script: Line[];
+  sections: Section[];
+};
+
+export type ListeningTest = {
+  id: string;
+  skill: "listening";
+  title: string;
+  topics: string[];
+  level: "Band 5–6" | "Band 6–7" | "Band 7–8+";
+  parts: [ListeningPart, ListeningPart, ListeningPart, ListeningPart];
+};
+
+export type Test = ReadingTest | ListeningTest;
+
+/** A question as the browser sees it before marking (no answers, no explanations). */
+export type Answers = Record<number, string>;
+
+export type MarkedQuestion = {
+  n: number;
+  type: string;
+  given: string;
+  correct: boolean;
+  /** The accepted answer, as shown to the student. */
+  answer: string;
+  why: string;
+  quote?: string;
+  /** Passage (reading, 1–3) or part (listening, 1–4). */
+  where: number;
+};

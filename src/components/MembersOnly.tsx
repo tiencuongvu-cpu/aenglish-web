@@ -8,6 +8,7 @@ const WHAT = {
   Speaking: { eyebrow: "IELTS Speaking", opens: "IELTS Speaking opens", title: "Sign in to practise IELTS Speaking" },
   Downloads: { eyebrow: "Downloads", opens: "Downloads open", title: "Sign in to download the IELTS books" },
   Books: { eyebrow: "IELTS books", opens: "The books open", title: "Sign in to read the IELTS books" },
+  Tests: { eyebrow: "IELTS Reading & Listening", opens: "The practice tests open", title: "Sign in to take the IELTS practice tests" },
 } as const;
 
 /**
@@ -57,7 +58,9 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
               ? "200 Task 1 and Task 2 questions with plans, two Band 9 answers each and strict examiner-style marking."
               : skill === "Speaking"
                 ? "Part 1, 2 and 3 questions with Band 9 answers to listen to, full mock tests and strict examiner-style marking."
-                : skill === "Books"
+                : skill === "Tests"
+                  ? "Full Academic Reading and Listening tests with natural UK and US voices, instant band scores, an explanation for every answer and a dashboard that tracks your progress."
+                  : skill === "Books"
                   ? "Academic IELTS Vocabulary and Academic IELTS Grammar: two complete books for Writing and Speaking, with examples from our Band 9 models and practice with answers."
                   : "Academic IELTS Writing & Speaking: a complete PDF book with every question, plan, Band 9 model and examiner's commentary from the practice bank."}{" "}
             It&apos;s free: create an account or sign in with the details from your teacher.

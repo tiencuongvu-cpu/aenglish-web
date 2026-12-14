@@ -33,5 +33,7 @@ jobs:
         run: node --experimental-strip-types scripts/check-writing-bank.ts
       - name: Speaking bank
         run: node --experimental-strip-types scripts/check-speaking-bank.ts
+      - name: Reading and Listening tests
+        run: npx jiti scripts/check-ielts-tests.ts
       - name: Build
         run: npm run build

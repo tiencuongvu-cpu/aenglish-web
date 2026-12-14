@@ -1,0 +1,66 @@
+/**
+ * Checks every Reading and Listening test: questions 1–40 with no gaps, valid answer letters,
+ * every quote really in the passage or script, gap answers within the word limit, and a full
+ * marking run (all answers right = 40, band 9). Run: npx jiti scripts/check-ielts-tests.ts
+ */
+import { LISTENING_TESTS, READING_TESTS } from "../src/lib/ielts-tests/index";
+import { keyOf, markTest, norm, sectionsOf } from "../src/lib/ielts-tests/marking";
+import type { Test } from "../src/lib/ielts-tests/types";
+
+const problems: string[] = [];
+const flat = (s: string) => s.replace(/[’‘]/g, "'").replace(/\s+/g, " ").toLowerCase();
+const limitWords: Record<string, number> = { "ONE WORD ONLY": 1, "ONE WORD AND/OR A NUMBER": 1, "NO MORE THAN TWO WORDS": 2, "NO MORE THAN TWO WORDS AND/OR A NUMBER": 2, "NO MORE THAN THREE WORDS": 3 };
+
+function textOf(t: Test, where: number) {
+  return t.skill === "reading" ? t.passages[where - 1].paragraphs.map((p) => p.text).join(" ") : t.parts[where - 1].script.map((l) => l.text).join(" ");
+}
+
+for (const t of [...READING_TESTS, ...LISTENING_TESTS]) {
+  const p = (m: string) => problems.push(`${t.id}: ${m}`);
+  const key = keyOf(t);
+  const ns = key.map((k) => k.n);
+  ns.forEach((n, i) => n !== i + 1 && p(`question numbers jump at ${n}`));
+  if (ns.length !== 40) p(`${ns.length} questions, not 40`);
+  for (const k of key) if (k.quote && !flat(textOf(t, k.where)).includes(flat(k.quote))) p(`Q${k.n} quote not found: "${k.quote}"`);
+  for (const { where, section } of sectionsOf(t)) {
+    const g = section.group;
+    if (g.kind === "mcq") for (const i of g.items) if (!"ABCDEFG".slice(0, i.options.length).includes(i.answer)) p(`Q${i.n} answer ${i.answer} not an option`);
+    if (g.kind === "match" || g.kind === "headings") {
+      const keys = new Set(g.options.map((o) => o.key));
+      for (const i of g.items) if (!keys.has(i.answer)) p(`Q${i.n} answer ${i.answer} not in the list`);
+      if (g.kind === "match" && !g.reuse) {
+        const used = g.items.map((i) => i.answer);
+        if (new Set(used).size !== used.length) p(`a letter is used twice in ${section.instruction.slice(0, 30)} but reuse is off`);
+      }
+    }
+    if (g.kind === "gap") {
+      const max = limitWords[g.limit];
+      if (!max) p(`unknown limit ${g.limit}`);
+      const body = g.lines.join(" ");
+      for (const [n, a] of Object.entries(g.answers)) {
+        if (!body.includes(`{${n}}`)) p(`Q${n} gap missing from the lines`);
+        // The first accepted answer is the main one; others are spellings of the same thing.
+        const words = norm(a.a[0]).split(" ").filter((w) => !/^\d+(th|st|nd|rd)?$/.test(w));
+        if (words.length > max) p(`Q${n} answer "${a.a[0]}" is longer than ${g.limit}`);
+        // Reading answers must be words from the passage; listening answers must be heard in the script.
+        if (!flat(textOf(t, where)).includes(flat(a.a[0])) && !/^\d/.test(a.a[0])) p(`Q${n} answer "${a.a[0]}" not in the text`);
+      }
+    }
+  }
+  const all = Object.fromEntries(key.map((k) => [k.n, k.type === "multi" ? "" : k.shown]));
+  // Multi sets: hand out the letters one per box.
+  for (const k of key.filter((k) => k.type === "multi")) {
+    const set = key.filter((x) => x.set === k.set);
+    all[k.n] = k.setAnswers![set.indexOf(k)] ?? "";
+  }
+  const r = markTest(t, all);
+  if (r.score !== 40 || r.band !== 9) p(`full marks gives ${r.score}/40, band ${r.band}`);
+  const none = markTest(t, {});
+  if (none.score !== 0) p(`empty answers score ${none.score}`);
+}
+
+if (problems.length) {
+  console.log(problems.join("\n"));
+  process.exit(1);
+}
+console.log(`Checked ${READING_TESTS.length} reading and ${LISTENING_TESTS.length} listening tests. No problems found.`);

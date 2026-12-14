@@ -6,7 +6,7 @@
 import { parseLesson, sameAnswer, type Block, type GapItem, type QuizItem } from "@/lib/lesson";
 import { dayDiff, vnDay, vnWeek } from "@/lib/pig/engine";
 
-export type StudyKind = "lesson" | "writing" | "speaking" | "pig" | "level";
+export type StudyKind = "lesson" | "writing" | "speaking" | "pig" | "level" | "review" | "game";
 
 /** What a student aims for each week (Monday to Sunday, Vietnam time). */
 export const WEEKLY_GOAL = { lesson: 2, writing: 1, speaking: 1 } as const;
@@ -41,7 +41,7 @@ export type StudyStats = {
   best: number; // longest run in the period read
   today: boolean; // studied today
   lastDay: string | null;
-  week: { lesson: number; writing: number; speaking: number; pig: number };
+  week: { lesson: number; writing: number; speaking: number; pig: number; review: number; game: number };
   weekDays: boolean[]; // Monday..Sunday of this week
   goalDone: number; // how many of the weekly goal items are reached
   goalTotal: number;
@@ -53,7 +53,7 @@ export const EMPTY_STATS: StudyStats = {
   best: 0,
   today: false,
   lastDay: null,
-  week: { lesson: 0, writing: 0, speaking: 0, pig: 0 },
+  week: { lesson: 0, writing: 0, speaking: 0, pig: 0, review: 0, game: 0 },
   weekDays: Array(7).fill(false),
   goalDone: 0,
   goalTotal: Object.values(WEEKLY_GOAL).reduce((a, b) => a + b, 0),
@@ -81,15 +81,16 @@ export function computeStats(rows: Omit<LogRow, "student_id">[], now = new Date(
     best = Math.max(best, run);
   }
 
-  const week = { lesson: 0, writing: 0, speaking: 0, pig: 0 };
+  const week = { lesson: 0, writing: 0, speaking: 0, pig: 0, review: 0, game: 0 };
   const seen = new Set<string>();
   for (const r of rows) {
     if (r.day < monday || r.kind === "level") continue;
     // A lesson studied on two days still counts as one lesson this week.
-    const key = r.kind === "pig" ? `${r.kind}:${r.day}` : `${r.kind}:${r.ref ?? r.day}`;
-    if (seen.has(key)) continue;
+    // Pig Talk, word reviews and the game count once a day; lessons and tasks once per item.
+    const key = r.kind === "pig" || r.kind === "review" || r.kind === "game" ? `${r.kind}:${r.day}` : `${r.kind}:${r.ref ?? r.day}`;
+    if (seen.has(key) || !(r.kind in week)) continue;
     seen.add(key);
-    week[r.kind]++;
+    week[r.kind as keyof typeof week]++;
   }
   const weekDays = Array.from({ length: 7 }, (_, i) => set.has(new Date(Date.parse(monday + "T00:00:00Z") + i * 86400000).toISOString().slice(0, 10)));
   const goalDone = (Object.keys(WEEKLY_GOAL) as (keyof typeof WEEKLY_GOAL)[]).reduce((n, k) => n + Math.min(WEEKLY_GOAL[k], week[k]), 0);
@@ -171,7 +172,29 @@ export function gradeExercise(ex: Exercise, answers: unknown): { score: number; 
   return { score, total };
 }
 
-export type PartResult = { s: number; b: number; t: number; n: number; at: string };
+/**
+ * One exercise's saved result in lesson_results.parts. s/b/t = last, best and total score, n = tries.
+ * a = the answers of the last try, ba = the answers of the best try (kept from 14 Dec 2026; older rows have neither).
+ * Quiz answers are option numbers (null = not answered), gap-fill answers are the typed words.
+ */
+export type SavedAnswer = number | string | null;
+export type PartResult = { s: number; b: number; t: number; n: number; at: string; a?: SavedAnswer[]; ba?: SavedAnswer[] };
+
+/** The answers to keep for one exercise: only numbers for a quiz, short strings for a gap fill. */
+export function cleanAnswers(ex: Exercise, answers: unknown[]): SavedAnswer[] {
+  return ex.kind === "quiz"
+    ? answers.map((a) => (typeof a === "number" && Number.isInteger(a) && a >= 0 && a < 20 ? a : null))
+    : answers.map((a) => (typeof a === "string" ? a.slice(0, 200) : ""));
+}
+
+/** The next saved result of an exercise after a new try (keeps the best try's answers). */
+export function nextPart(prev: PartResult | undefined, score: number, total: number, answers: SavedAnswer[], at: string): PartResult {
+  const best = score >= (prev?.b ?? 0);
+  const part: PartResult = { s: score, b: Math.max(score, prev?.b ?? 0), t: total, n: (prev?.n ?? 0) + 1, at, a: answers };
+  const ba = best ? answers : prev?.ba;
+  if (ba) part.ba = ba;
+  return part;
+}
 export type LessonResult = {
   slug: string;
   title: string;

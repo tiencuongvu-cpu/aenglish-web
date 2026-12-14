@@ -2,6 +2,7 @@
 
 import { useActionState, useState } from "react";
 import { saveSetting } from "@/app/admin/actions";
+import AiTextHelper from "@/components/ai/AiTextHelper";
 
 /**
  * One editable section of site text. Plain boxes for single pieces of text, and
@@ -9,8 +10,21 @@ import { saveSetting } from "@/app/admin/actions";
  */
 
 type Field =
-  | { k: string; label: string; type: "text" | "textarea" | "lines" | "checkbox" | "number" | "index1"; help?: string }
-  | { k: string; label: string; type: "select"; options: [string, string][]; help?: string };
+  | { k: string; label: string; type: "text" | "textarea" | "lines" | "checkbox" | "number" | "index1"; help?: string; ai?: boolean }
+  | { k: string; label: string; type: "select"; options: [string, string][]; help?: string; ai?: boolean };
+
+/** Text boxes get "✨ Improve with AI": every paragraph box, and the one-line boxes marked ai: true. */
+const hasAi = (f: Field) => (f.type === "textarea" ? f.ai !== false : f.type === "text" && f.ai === true);
+const SECTION_NAME: Record<string, string> = {
+  home: "Home page top",
+  word: "Word of the week card",
+  faq: "Questions and answers (FAQ) on the home page",
+  loop: "How a week works (steps)",
+  levels: "Course levels",
+  levelTest: "Level check questions",
+  contact: "Contact details",
+  game: "Pig Talk game settings",
+};
 
 type Section = { list?: { item: Field[]; addLabel: string; title: (v: Record<string, unknown>, i: number) => string; blank: Record<string, unknown> }; fields?: Field[] };
 
@@ -26,9 +40,9 @@ const COLORS: [string, string][] = [
 const SECTIONS: Record<string, Section> = {
   home: {
     fields: [
-      { k: "announcement", label: "Announcement bar (top of the home page)", type: "text", help: "e.g. “Enrolment for the January course is open!” Leave empty to hide it." },
-      { k: "chip", label: "Small label above the headline", type: "text" },
-      { k: "headline", label: "Big headline", type: "text" },
+      { k: "announcement", label: "Announcement bar (top of the home page)", type: "text", ai: true, help: "e.g. “Enrolment for the January course is open!” Leave empty to hide it." },
+      { k: "chip", label: "Small label above the headline", type: "text", ai: true },
+      { k: "headline", label: "Big headline", type: "text", ai: true },
       { k: "highlight", label: "Word to highlight in the headline", type: "text", help: "Must be a word that appears in the headline. Leave empty for no highlight." },
       { k: "subline", label: "Text under the headline", type: "textarea" },
       { k: "ticker", label: "Moving news ticker (one message per line)", type: "lines", help: "This week's story, the word of the week and the newest Hall of Fame note are added automatically." },
@@ -40,7 +54,7 @@ const SECTIONS: Record<string, Section> = {
       { k: "ipa", label: "Pronunciation (IPA)", type: "text", help: "e.g. /ˌɡær.ənˈtiː/" },
       { k: "type", label: "Word type", type: "text", help: "noun, verb, adjective…" },
       { k: "level", label: "Level", type: "text" },
-      { k: "meaning", label: "Meaning", type: "text" },
+      { k: "meaning", label: "Meaning", type: "text", ai: true },
       { k: "example", label: "Example sentence", type: "textarea" },
       { k: "slug", label: "Lesson it comes from (web address after /library/, optional)", type: "text" },
     ],
@@ -48,7 +62,7 @@ const SECTIONS: Record<string, Section> = {
   faq: {
     list: {
       item: [
-        { k: "q", label: "Question", type: "text" },
+        { k: "q", label: "Question", type: "text", ai: true },
         { k: "a", label: "Answer", type: "textarea" },
       ],
       addLabel: "Add a question",
@@ -60,7 +74,7 @@ const SECTIONS: Record<string, Section> = {
     list: {
       item: [
         { k: "n", label: "Number", type: "text" },
-        { k: "t", label: "Step name", type: "text" },
+        { k: "t", label: "Step name", type: "text", ai: true },
         { k: "d", label: "What happens", type: "textarea" },
         { k: "c", label: "Colour", type: "select", options: COLORS },
       ],
@@ -74,7 +88,7 @@ const SECTIONS: Record<string, Section> = {
       item: [
         { k: "code", label: "Level code", type: "select", options: [["A1", "A1"], ["A2", "A2"], ["B1", "B1"], ["B2", "B2"], ["C1", "C1"], ["C2", "C2"]] },
         { k: "name", label: "Name", type: "text" },
-        { k: "tagline", label: "Tagline", type: "text" },
+        { k: "tagline", label: "Tagline", type: "text", ai: true },
         { k: "who", label: "Who it is for", type: "textarea" },
         { k: "exams", label: "Exam focus", type: "text" },
         { k: "can", label: "By the end you can… (one per line)", type: "lines" },
@@ -116,8 +130,20 @@ const SECTIONS: Record<string, Section> = {
 
 type V = Record<string, unknown>;
 
-function FieldInput({ f, value, onChange, id }: { f: Field; value: unknown; onChange: (v: unknown) => void; id: string }) {
+function FieldInput({ f, value, onChange, id, ai }: { f: Field; value: unknown; onChange: (v: unknown) => void; id: string; ai?: { section: string; context: string } }) {
   const help = f.help ? <p className="mt-1 text-xs text-mute">{f.help}</p> : null;
+  const helper =
+    ai && hasAi(f) ? (
+      <AiTextHelper
+        compact
+        request={(brief, current) => ({ op: "site", section: SECTION_NAME[ai.section] ?? ai.section, label: f.label, current, brief, short: f.type === "text", context: ai.context })}
+        getCurrent={() => String(value ?? "")}
+        onUse={(t) => onChange(t)}
+        draftLabel="✨ Suggest with AI"
+        improveLabel="✨ Improve with AI"
+        briefPlaceholder="What do you want? (optional, e.g. “shorter and friendlier”)"
+      />
+    ) : null;
   if (f.type === "checkbox")
     return (
       <div>
@@ -153,8 +179,18 @@ function FieldInput({ f, value, onChange, id }: { f: Field; value: unknown; onCh
         <input id={id} className="input" value={String(value ?? "")} onChange={(e) => onChange(e.target.value)} />
       )}
       {help}
+      {helper && <div className="mt-1">{helper}</div>}
     </div>
   );
+}
+
+/** Other text in the same part of the site, so the AI knows what it is writing for. */
+function contextOf(v: unknown, skip: string) {
+  if (!v || typeof v !== "object" || Array.isArray(v)) return "";
+  return Object.entries(v as Record<string, unknown>)
+    .filter(([k, x]) => k !== skip && typeof x === "string" && x.trim())
+    .map(([k, x]) => `${k}: ${String(x).slice(0, 160)}`)
+    .join("; ");
 }
 
 /** Clean lists before saving: drop empty lines. */
@@ -189,7 +225,7 @@ export default function SettingsForm({ sectionKey, initial, isDefault }: { secti
       {section.fields && (
         <div className="grid gap-4">
           {section.fields.map((f) => (
-            <FieldInput key={f.k} id={`${sectionKey}-${f.k}`} f={f} value={(value as V)[f.k]} onChange={(v) => setValue({ ...(value as V), [f.k]: v })} />
+            <FieldInput key={f.k} id={`${sectionKey}-${f.k}`} f={f} value={(value as V)[f.k]} onChange={(v) => setValue({ ...(value as V), [f.k]: v })} ai={{ section: sectionKey, context: contextOf(value, f.k) }} />
           ))}
         </div>
       )}
@@ -219,7 +255,7 @@ export default function SettingsForm({ sectionKey, initial, isDefault }: { secti
               {open === i && (
                 <div className="grid gap-3 border-t border-line bg-white p-4">
                   {list.item.map((f) => (
-                    <FieldInput key={f.k} id={`${sectionKey}-${i}-${f.k}`} f={f} value={it[f.k]} onChange={(v) => setItem(i, { [f.k]: v })} />
+                    <FieldInput key={f.k} id={`${sectionKey}-${i}-${f.k}`} f={f} value={it[f.k]} onChange={(v) => setItem(i, { [f.k]: v })} ai={{ section: sectionKey, context: contextOf(it, f.k) }} />
                   ))}
                 </div>
               )}

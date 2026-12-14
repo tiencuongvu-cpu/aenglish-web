@@ -25,13 +25,15 @@ export default function AppHeader({ name, role }: { name: string; role: Role }) 
           </nav>
         </div>
         <div className="flex items-center gap-3">
-          <div className="hidden text-right sm:block">
-            <p className="text-sm leading-tight font-bold">{name || "My account"}</p>
-            <p className="text-xs font-semibold text-mute">{ROLE_LABEL[role]}</p>
-          </div>
-          <span className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-lime-300 text-sm font-extrabold">
-            {initials(name)}
-          </span>
+          <Link href="/account" className="group flex items-center gap-3 rounded-full" title="My account: name and email for tasks" aria-label={`My account: ${name || "signed in"}`} data-account-link>
+            <span className="hidden text-right sm:block">
+              <span className="block text-sm leading-tight font-bold group-hover:underline">{name || "My account"}</span>
+              <span className="block text-xs font-semibold text-mute">{ROLE_LABEL[role]} · My account</span>
+            </span>
+            <span className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-lime-300 text-sm font-extrabold transition group-hover:-translate-y-0.5" aria-hidden="true">
+              {initials(name)}
+            </span>
+          </Link>
           <form action={signOut}>
             <button className="btn-soft">Sign out</button>
           </form>

@@ -11,7 +11,12 @@ import { KIND_LABEL, postDate, readingMinutes, type Post } from "@/lib/posts";
 import { publishedPosts } from "@/lib/content/cache";
 import { TOPIC_LABEL, topicsOf } from "@/lib/topics";
 import { exercisesOf } from "@/lib/progress/study";
+import { writingPartsOf } from "@/lib/lesson-writing";
 import { LessonProgressProvider, LessonScoreCard } from "@/components/progress/LessonProgress";
+import ShareLesson from "@/components/ShareLesson";
+import StoryPracticeLoader from "@/components/story-practice/StoryPracticeLoader";
+import ViewBeacon from "@/components/ViewBeacon";
+import { fmtVnShort, isLive, isScheduled } from "@/lib/schedule";
 
 async function getRelated(post: Post) {
   const list = (await publishedPosts()).filter((p) => p.id !== post.id).slice(0, 60);
@@ -33,8 +38,9 @@ export default async function LessonPage({ post }: { post: Post }) {
   const isNote = post.kind === "shoutout";
   const listenText = readingText(blocks);
   const exerciseCount = exercisesOf(blocks).length;
-  // Only published lessons save scores (drafts and previews are for the teacher).
-  const saves = post.published && !isNote && exerciseCount > 0;
+  // Only live lessons save scores and count views (drafts, scheduled lessons and previews are for the teacher).
+  const live = isLive(post);
+  const saves = live && !isNote && (exerciseCount > 0 || blocks.some((b) => b.type === "vocab") || writingPartsOf(blocks).length > 0);
 
   return (
     <>
@@ -63,6 +69,7 @@ export default async function LessonPage({ post }: { post: Post }) {
                   {post.level && <LevelChip level={post.level} />}
                   <span className="chip bg-paper-2">{readingMinutes(post.body)} min read</span>
                   {!post.published && <span className="chip bg-butter-300">Draft</span>}
+                  {isScheduled(post) && post.published_at && <span className="chip bg-sky-100">Scheduled · {fmtVnShort(post.published_at)}</span>}
                   {topicsOf(post).map((t) => (
                     <Link key={t} href={`/library?topic=${t}`} className="chip bg-paper-2 hover:bg-line" title="More lessons on this topic">
                       # {TOPIC_LABEL[t]}
@@ -74,6 +81,7 @@ export default async function LessonPage({ post }: { post: Post }) {
                 <p className="mt-5 text-sm font-semibold text-mute">Aenglish · {postDate(post)}</p>
               </div>
             )}
+            {live && <ShareLesson path={`/library/${post.slug}`} title={post.title} className="mt-6" />}
           </div>
         </header>
 
@@ -85,6 +93,7 @@ export default async function LessonPage({ post }: { post: Post }) {
                 <ListenBar text={listenText} />
               </div>
             )}
+            {post.kind === "news" && listenText && <StoryPracticeLoader text={listenText} />}
             <LessonBody blocks={blocks} dropCap={post.kind === "news"} letters={post.kind === "news"} />
           </article>
 
@@ -126,6 +135,7 @@ export default async function LessonPage({ post }: { post: Post }) {
         )}
       </main>
       <SiteFooter />
+      {live && <ViewBeacon slug={post.slug} />}
     </>
   );
 }

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import AppHeader from "@/components/AppHeader";
+import EmailReminderCard from "@/components/EmailReminderCard";
 import { requireRole } from "@/lib/auth";
 import { firstName, levelColor, LEVELS, relTime, SKILL_COLOR, SKILL_LABEL } from "@/lib/format";
 import { createClass } from "./actions";
@@ -50,6 +51,7 @@ export default async function TeacherHome() {
     <>
       <AppHeader name={profile.full_name} role={profile.role} />
       <main className="container-x space-y-8 py-8 sm:py-10">
+        <EmailReminderCard />
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="font-hand text-2xl text-tang-600">Hello, {firstName(profile.full_name)}!</p>

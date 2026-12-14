@@ -67,3 +67,47 @@ export function Ring({ value, label, color = "#a3dc2f" }: { value: number; label
     </div>
   );
 }
+
+/** Bars per day (e.g. lesson views), with the members' share drawn darker inside each bar. */
+export function DayBars({ data, label = "views" }: { data: { day: string; views: number; members: number }[]; label?: string }) {
+  const w = 600;
+  const h = 160;
+  const top = 12;
+  const bottom = 22;
+  const max = Math.max(1, ...data.map((d) => d.views));
+  const step = w / Math.max(1, data.length);
+  const bar = Math.max(2, step * 0.7);
+  const y = (v: number) => h - bottom - (v / max) * (h - top - bottom);
+  const short = (day: string) => `${Number(day.slice(8))}/${Number(day.slice(5, 7))}`;
+  const total = data.reduce((t, d) => t + d.views, 0);
+  return (
+    <figure>
+      <svg viewBox={`0 0 ${w} ${h}`} className="h-44 w-full" role="img" aria-label={`${total} ${label} in the last ${data.length} days`}>
+        {[0.5, 1].map((g) => (
+          <g key={g}>
+            <line x1={0} x2={w} y1={y(max * g)} y2={y(max * g)} stroke="#e4e4ea" strokeDasharray="3 4" />
+            <text x={2} y={y(max * g) - 3} fontSize="10" fill="#646370">{Math.round(max * g)}</text>
+          </g>
+        ))}
+        <line x1={0} x2={w} y1={h - bottom} y2={h - bottom} stroke="#121117" strokeWidth="1.5" />
+        {data.map((d, i) => {
+          const x = i * step + (step - bar) / 2;
+          return (
+            <g key={d.day}>
+              <title>{`${short(d.day)}: ${d.views} ${label}, ${d.members} by members`}</title>
+              {d.views > 0 && <rect x={x} y={y(d.views)} width={bar} height={h - bottom - y(d.views)} rx="2" fill="#bdc9ff" />}
+              {d.members > 0 && <rect x={x} y={y(d.members)} width={bar} height={h - bottom - y(d.members)} rx="2" fill="#2643f5" />}
+              {(i % 7 === 0 || i === data.length - 1) && (
+                <text x={x + bar / 2} y={h - 6} fontSize="10" textAnchor="middle" fill="#646370">{short(d.day)}</text>
+              )}
+            </g>
+          );
+        })}
+      </svg>
+      <figcaption className="mt-2 flex flex-wrap gap-4 text-xs font-semibold text-mute">
+        <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-sm bg-brand-200" aria-hidden="true" /> All {label}</span>
+        <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-sm bg-brand-600" aria-hidden="true" /> By signed-in members</span>
+      </figcaption>
+    </figure>
+  );
+}

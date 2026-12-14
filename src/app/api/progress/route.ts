@@ -1,9 +1,9 @@
 /**
  * Saved study progress API (migration 008).
- * GET  ?slug=<lesson>   -> this member's saved result for one lesson
+ * GET  ?slug=<lesson>   -> this member's saved result for one lesson (scores, last answers, saved writing)
  * GET  ?list=1          -> slugs of lessons this member has worked on (for "Done" marks in lists)
  * POST {action:"lesson", slug, ex, answers}  -> the server marks one exercise and saves the best score
- * POST {action:"level", answers}             -> the server marks the level check and saves the level
+ * POST {action:"level", answers}             -> the server marks the level check and saves the level and answers
  * The browser never sends a score: the server works it out from the answers.
  */
 import { NextResponse } from "next/server";
@@ -11,11 +11,19 @@ import { getSessionProfile, isMember } from "@/lib/auth";
 import { publishedPosts } from "@/lib/content/cache";
 import { getSettings } from "@/lib/content/settings";
 import { levelFromScore } from "@/lib/content/site";
-import { exercisePoints, exercisesOfBody, gradeExercise, logStudy, type LessonResult, type PartResult } from "@/lib/progress/study";
+import { parseLesson } from "@/lib/lesson";
+import { cleanAnswers, exercisePoints, exercisesOfBody, gradeExercise, logStudy, nextPart, type LessonResult, type PartResult } from "@/lib/progress/study";
 import { handInLesson } from "@/lib/ielts-tasks";
+import { wordKey } from "@/lib/progress/words";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
+
+/** The lesson's vocabulary words (as the lesson spells them) that the student has saved. */
+function savedOf(vocab: string[], saved: { word: string }[]) {
+  const keys = new Set(saved.map((w) => wordKey(w.word)));
+  return vocab.filter((v) => keys.has(wordKey(v)));
+}
 
 const bad = (msg: string, status = 400) => NextResponse.json({ error: msg }, { status });
 const noStore = { headers: { "Cache-Control": "private, no-store" } };
@@ -34,8 +42,15 @@ export async function GET(req: Request) {
   }
   const slug = String(url.searchParams.get("slug") ?? "").slice(0, 200);
   if (!slug) return bad("Which lesson?");
-  const { data } = await supabase.from("lesson_results").select("parts, score, total, done_parts, all_parts, updated_at").eq("student_id", profile.id).eq("slug", slug).maybeSingle();
-  return NextResponse.json({ ...base, result: data ?? null }, noStore);
+  const post = (await publishedPosts()).find((p) => p.slug === slug);
+  const vocab = post ? parseLesson(post.body).flatMap((b) => (b.type === "vocab" ? b.items.map((v) => v.word) : [])) : [];
+  const [{ data }, { data: words }, { data: writings }] = await Promise.all([
+    supabase.from("lesson_results").select("parts, score, total, done_parts, all_parts, updated_at").eq("student_id", profile.id).eq("slug", slug).maybeSingle(),
+    // All saved words (only the word): a word saved from another lesson with other capitals still shows ★.
+    vocab.length ? supabase.from("word_bank").select("word").eq("student_id", profile.id).limit(2000) : Promise.resolve({ data: [] as { word: string }[] }),
+    supabase.from("lesson_writings").select("part, body, word_count, updated_at").eq("student_id", profile.id).eq("slug", slug).limit(20),
+  ]);
+  return NextResponse.json({ ...base, result: data ?? null, words: savedOf(vocab, (words ?? []) as { word: string }[]), writings: writings ?? [] }, noStore);
 }
 
 type Body = { action?: string; slug?: string; ex?: number; answers?: unknown };
@@ -64,7 +79,17 @@ export async function POST(req: Request) {
     if (!Array.isArray(answers) || answers.length !== levelTest.length) return bad("Please answer every question.");
     const score = levelTest.filter((q, i) => answers[i] === q.a).length;
     const level = levelFromScore(score, levelTest.length);
-    const { error } = await admin.from("level_checks").insert({ student_id: user.id, level, score, total: levelTest.length, taken_at: new Date().toISOString() });
+    // Keep each answer with its question, options and key: the admin may change the test later.
+    const kept = levelTest.map((q, i) => ({
+      q: q.q.slice(0, 400),
+      o: q.o.map((o) => String(o).slice(0, 200)),
+      a: q.a,
+      pick: typeof answers[i] === "number" && Number.isInteger(answers[i]) ? (answers[i] as number) : null,
+    }));
+    const row = { student_id: user.id, level, score, total: levelTest.length, taken_at: new Date().toISOString() };
+    let { error } = await admin.from("level_checks").insert({ ...row, answers: kept });
+    // Before migration 010 there is no answers column: still save the level.
+    if (error && /answers/.test(error.message)) ({ error } = await admin.from("level_checks").insert(row));
     if (error) {
       console.error("Saving level check failed:", error.message);
       return bad("Your result could not be saved. Please try again.", 500);
@@ -86,8 +111,8 @@ export async function POST(req: Request) {
   const { data: old } = await admin.from("lesson_results").select("parts, first_at").eq("student_id", user.id).eq("slug", slug).maybeSingle();
   const now = new Date().toISOString();
   const parts: Record<string, PartResult> = { ...((old?.parts as Record<string, PartResult>) ?? {}) };
-  const prev = parts[ex];
-  parts[ex] = { s: marked.score, b: Math.max(marked.score, prev?.b ?? 0), t: marked.total, n: (prev?.n ?? 0) + 1, at: now };
+  // Keep this try's answers (and the best try's), so the student, the teacher and the admin can look back.
+  parts[ex] = nextPart(parts[ex], marked.score, marked.total, cleanAnswers(exercises[ex], body.answers as unknown[]), now);
   // Drop parts that no longer exist (the lesson was edited), then add up the best scores.
   for (const k of Object.keys(parts)) if (!exercises[Number(k)]) delete parts[k];
   const row: Omit<LessonResult, "first_at"> & { student_id: string; first_at?: string } = {

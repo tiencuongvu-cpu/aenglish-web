@@ -25,7 +25,10 @@ export default async function PlayPage() {
                 Your pig tells you a piece of this week&apos;s news and asks you about it. Answer out loud: clear, correct English makes it grow, short or wrong answers make it shrink.
               </p>
             </div>
-            <Link href="/hall-of-fame#pig-board" className="btn-ghost">See the biggest pigs →</Link>
+            <div className="flex flex-wrap gap-2">
+              <Link href="/hall-of-fame#pig-board" className="btn-ghost">See the biggest pigs →</Link>
+              <Link href="/word-game" className="btn-ghost">Word of the Week →</Link>
+            </div>
           </div>
           {game.enabled ? (
             <div className="card-pop p-3 sm:p-5">

@@ -1,4 +1,6 @@
 import AnAvatar from "@/components/AnAvatar";
+import { HELLO_SLUG } from "@/lib/posts";
+import { publishedPosts } from "@/lib/content/cache";
 import BookPromo from "@/components/BookPromo";
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
@@ -25,7 +27,9 @@ const PROMISES = [
   "Honest advice: if a course is not right for you, we will tell you.",
 ];
 
-export default function AboutPage() {
+export default async function AboutPage() {
+  // The hello letter is a normal blog post; show the button only while it is live, so it never leads to a missing page.
+  const hasHello = (await publishedPosts()).some((p) => p.slug === HELLO_SLUG);
   return (
     <>
       <SiteHeader />
@@ -70,7 +74,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="border-y border-line bg-white py-16 sm:py-20">
+        <section id="founder" className="border-y border-line bg-white py-16 sm:py-20">
           <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.2fr] lg:items-start">
             <div className="card-pop bg-butter-100">
               <p className="font-hand text-2xl text-tang-600">A note from the founder</p>
@@ -86,7 +90,7 @@ export default function AboutPage() {
                 <AnAvatar size={52} />
                 <p className="font-bold">An Vũ <span className="font-normal text-mute">· Founder and head teacher</span></p>
               </div>
-              <Link href="/library/hello-from-an-vu" className="btn btn-accent mt-5">Read An&apos;s hello letter →</Link>
+              {hasHello && <Link href={`/library/${HELLO_SLUG}`} className="btn btn-accent mt-5">Read An&apos;s hello letter →</Link>}
             </div>
             <div>
               <p className="eyebrow">Our promise</p>

@@ -3,27 +3,31 @@ import { notFound } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
 import { SkillBars } from "@/components/Charts";
 import ConfirmButton from "@/components/ConfirmButton";
+import ContactEmailForm from "@/components/ContactEmailForm";
 import MaterialUpload from "@/components/MaterialUpload";
-import { AddStudentForm, ImportStudentsForm } from "@/components/StudentForms";
+import { AddStudentForm, ImportStudentsForm, PickStudentsForm } from "@/components/StudentForms";
 import { requireRole } from "@/lib/auth";
 import { getPrompt } from "@/lib/writing";
 import { setTitle } from "@/lib/speaking";
 import { AssignWorkForm } from "@/components/ClassWork";
 import { libraryOptions } from "@/lib/class-work";
-import { aiTaskNote, assignWork } from "../../class-work-actions";
+import { aiOwnTask, aiTaskNote, assignWork } from "../../class-work-actions";
+import { studentCandidates } from "@/lib/class-roster";
+import { loadContactEmails, nameList } from "@/lib/contact-email";
 import { PulseTable } from "@/components/progress/StudyCards";
 import { lastSeen as lastSeenText, loadPulse, quietFor } from "@/lib/progress/study";
 import { fmtDate, initials, levelColor, SKILL_COLOR, SKILL_LABEL, SKILLS } from "@/lib/format";
 import {
+  addExistingStudents,
   addLinkMaterial,
   addStudent,
-  createAssignment,
   deleteClass,
   deleteMaterial,
   deleteStudent,
   importStudents,
   removeFromClass,
   resetPassword,
+  setStudentEmail,
   updateStudentName,
 } from "../../actions";
 import { loadCustomIelts } from "@/lib/ielts-custom";
@@ -33,42 +37,46 @@ type Student = { id: string; full_name: string; username: string | null };
 export default async function ClassPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const { supabase, profile } = await requireRole("teacher");
-  await loadCustomIelts();
 
-  const { data: cls } = await supabase.from("classes").select("*").eq("id", id).single();
-  if (!cls) notFound();
-
-  const [{ data: members }, { data: materials }, { data: assignments }, { data: subs }] = await Promise.all([
+  // Everything that only needs the class id starts at once (Row Level Security keeps other teachers' classes out).
+  const [{ data: cls }, { data: members }, { data: materials }, { data: assignments }, { data: subs }] = await Promise.all([
+    supabase.from("classes").select("*").eq("id", id).single(),
     supabase.from("class_members").select("student_id, profiles(id, full_name, username)").eq("class_id", id),
     supabase.from("materials").select("*").eq("class_id", id).order("created_at", { ascending: false }),
     supabase.from("assignments").select("id, title, skill, due_at, max_score, submissions(count)").eq("class_id", id).order("created_at", { ascending: false }),
     supabase.from("submissions").select("student_id, assignment_id, score, graded_at, assignments!inner(class_id, max_score, skill)").eq("assignments.class_id", id),
+    loadCustomIelts(),
   ]);
+  if (!cls) notFound();
 
   const students = (members ?? [])
     .map((m) => m.profiles as unknown as Student | null)
     .filter((p): p is Student => !!p)
     .sort((a, b) => a.full_name.localeCompare(b.full_name, "vi"));
+  const ids = students.map((s) => s.id);
 
-  const { data: writingRows } = students.length
-    ? await supabase
-        .from("writing_attempts")
-        .select("id, user_id, task, prompt_id, overall, engine, created_at")
-        .in("user_id", students.map((s) => s.id))
-        .order("created_at", { ascending: false })
-        .limit(200)
-    : { data: [] };
+  // Then everything that needs the student list, together.
+  // Emails are read with the service role, only after the class check above (notFound for other classes).
+  const [{ data: writingRows }, { data: speakingRows }, pulse, picker, workOptions, emailInfo] = await Promise.all([
+    ids.length
+      ? supabase.from("writing_attempts").select("id, user_id, task, prompt_id, overall, engine, created_at").in("user_id", ids).order("created_at", { ascending: false }).limit(200)
+      : Promise.resolve({ data: [] }),
+    ids.length
+      ? supabase.from("speaking_attempts").select("id, user_id, mode, set_id, overall, created_at").in("user_id", ids).order("created_at", { ascending: false }).limit(200)
+      : Promise.resolve({ data: [] }),
+    loadPulse(supabase, students),
+    studentCandidates(supabase, id),
+    libraryOptions(cls.level),
+    loadContactEmails(ids),
+  ]);
+  const noEmail = students.filter((s) => !emailInfo.get(s.id)?.email);
+  const emailNote = !students.length
+    ? ""
+    : noEmail.length
+      ? `${noEmail.length} of ${students.length} student${students.length === 1 ? "" : "s"} ${noEmail.length === 1 ? "has" : "have"} no email yet (${nameList(noEmail.map((s) => s.full_name))}): they see the task on their dashboard but don't get the email.`
+      : `All ${students.length} student${students.length === 1 ? " has" : "s have"} an email for tasks.`;
   const writing = (writingRows ?? []) as { id: string; user_id: string; task: number; prompt_id: string; overall: number; engine: string; created_at: string }[];
-  const { data: speakingRows } = students.length
-    ? await supabase
-        .from("speaking_attempts")
-        .select("id, user_id, mode, set_id, overall, created_at")
-        .in("user_id", students.map((s) => s.id))
-        .order("created_at", { ascending: false })
-        .limit(200)
-    : { data: [] };
   const speaking = (speakingRows ?? []) as { id: string; user_id: string; mode: string; set_id: string; overall: number; created_at: string }[];
-  const pulse = await loadPulse(supabase, students);
   const quietIds = new Set(pulse.filter((r) => quietFor(r)).map((r) => r.id));
   const pulseBy = new Map(pulse.map((r) => [r.id, r]));
   const nameOf = new Map(students.map((s) => [s.id, s.full_name]));
@@ -228,40 +236,17 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             })}
             {!tasks.length && <li className="text-mute">No tasks yet.</li>}
           </ul>
-          <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} options={await libraryOptions(cls.level)} />
-          <form action={createAssignment.bind(null, id)} className="grid gap-3 rounded-3xl border-2 border-dashed border-ink/40 p-5 sm:grid-cols-4">
-            <p className="font-display text-lg font-bold sm:col-span-4">Or set your own task</p>
-            <div className="sm:col-span-2">
-              <label className="label">Title</label>
-              <input className="input" name="title" required placeholder="e.g. Writing Task 2 – Online learning" />
-            </div>
-            <div>
-              <label className="label">Skill</label>
-              <select className="input" name="skill" defaultValue="writing">
-                {SKILLS.map((k) => (
-                  <option key={k} value={k}>{SKILL_LABEL[k]}</option>
-                ))}
-              </select>
-            </div>
-            <div>
-              <label className="label">Marked out of</label>
-              <input className="input" name="max_score" type="number" min={1} defaultValue={9} />
-            </div>
-            <div className="sm:col-span-3">
-              <label className="label">Instructions</label>
-              <textarea className="input h-24" name="instructions" placeholder="The task, what to include, which materials to use…" />
-            </div>
-            <div>
-              <label className="label">Deadline (Vietnam time)</label>
-              <input className="input" name="due_at" type="datetime-local" />
-              <button className="btn mt-3 w-full">Set task</button>
-            </div>
-          </form>
+          <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} draftOwn={aiOwnTask.bind(null, id)} options={workOptions} isAdmin={profile.role === "admin"} emailNote={emailNote} />
         </section>
 
         {/* Students */}
         <section id="students" className="card scroll-mt-24 space-y-5">
           <h2 className="h2 text-2xl">Students</h2>
+          {noEmail.length > 0 && (
+            <p className="rounded-2xl bg-butter-100 p-3 text-sm" data-no-email>
+              <b>✉️ {noEmail.length} student{noEmail.length === 1 ? " has" : "s have"} no email yet:</b> {nameList(noEmail.map((s) => s.full_name), 8)}. They see every task on their dashboard but don&apos;t get task emails. Add an email under <b>Manage</b>, or ask them to add one in <b>My account</b> (they see a reminder when they sign in).
+            </p>
+          )}
           <ul className="divide-y divide-line">
             {students.map((s) => (
               <li key={s.id} className="py-3">
@@ -274,6 +259,8 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                         {s.username ? `@${s.username} · ` : ""}
                         {pulseBy.get(s.id)?.stats.streak ? `🔥 ${pulseBy.get(s.id)!.stats.streak} · ` : ""}active {pulseBy.get(s.id) ? lastSeenText(pulseBy.get(s.id)!.stats.lastDay) : "never"}
                         {pulseBy.get(s.id)?.level ? ` · level check ${pulseBy.get(s.id)!.level!.level}` : ""}
+                        {" · "}
+                        {emailInfo.get(s.id)?.email ? <span className="text-lime-700">✉️ has email</span> : <span className="text-rose-500">no email yet</span>}
                       </span>
                     </span>
                     <Link href={`/teacher/students/${s.id}`} className="btn-soft hidden sm:inline-flex">Progress &amp; notes</Link>
@@ -294,6 +281,16 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                         <button className="btn-soft shrink-0">Reset</button>
                       </div>
                     </form>
+                    <div className="sm:col-span-2">
+                      <ContactEmailForm
+                        action={setStudentEmail.bind(null, s.id)}
+                        id={`email-${s.id}`}
+                        label={emailInfo.get(s.id)?.source === "signin" ? "Email for tasks (their sign-in email)" : "Email for tasks"}
+                        initial={emailInfo.get(s.id)?.email ?? ""}
+                        placeholder="Not set yet: e.g. name@gmail.com"
+                        compact
+                      />
+                    </div>
                     <div className="flex flex-wrap gap-2 sm:col-span-2">
                       <form action={removeFromClass.bind(null, id, s.id)}>
                         <ConfirmButton className="btn-soft" message="Remove this student from the class? Their account stays.">Remove from class</ConfirmButton>
@@ -308,7 +305,14 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             ))}
             {!students.length && <li className="py-3 text-mute">No students yet. Share the class code, or add students below.</li>}
           </ul>
-          <div className="space-y-5 rounded-3xl bg-paper p-5">
+          <div className="rounded-3xl bg-paper p-5">
+            <PickStudentsForm action={addExistingStudents.bind(null, id)} candidates={picker.list} more={picker.more} />
+          </div>
+          <div className="space-y-5 rounded-3xl border-2 border-dashed border-ink/40 p-5">
+            <div>
+              <p className="font-display text-lg font-bold">New student</p>
+              <p className="text-sm text-mute">Make an account with a username and password (or many at once), and it joins this class straight away.</p>
+            </div>
             <AddStudentForm action={addStudent.bind(null, id)} />
             <ImportStudentsForm action={importStudents.bind(null, id)} />
           </div>
@@ -322,7 +326,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               Everything your students did on the <Link href="/writing" className="font-semibold underline">IELTS Writing</Link> and <Link href="/speaking" className="font-semibold underline">IELTS Speaking</Link> pages, with estimated bands (average of the last 5). Open a student for their AI summary and to write notes.
             </p>
           </div>
-          <p className="rounded-2xl bg-paper p-3 text-sm">To set an IELTS Writing question, a Speaking set or a mock test as homework, use <a href="#tasks" className="font-bold underline">Set work from the library</a> in Tasks.</p>
+          <p className="rounded-2xl bg-paper p-3 text-sm">To set an IELTS Writing question, a Speaking set or a mock test as homework, use <a href="#tasks" className="font-bold underline">Set work</a> in Tasks.</p>
           {ieltsBy.length ? (
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm">

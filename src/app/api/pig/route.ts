@@ -5,6 +5,7 @@
  */
 import { createHash } from "node:crypto";
 import { NextResponse } from "next/server";
+import { publishedPosts } from "@/lib/content/cache";
 import { getSettings } from "@/lib/content/settings";
 import { aiEnabled, coach, toStory, type Story, type Turn } from "@/lib/pig/coach";
 import { computeDelta, feedPen, hunger, NEW_PEN, TARGETS, vnDay, vnWeek, type Pen, type QuestionType, type Target } from "@/lib/pig/engine";
@@ -36,16 +37,12 @@ const clip = (s: unknown, n: number) => String(s ?? "").slice(0, n);
 const fingerprint = (s: string) => createHash("sha256").update(s.toLowerCase().replace(/\s+/g, " ").trim()).digest("hex").slice(0, 24);
 const bad = (msg: string, status = 400) => NextResponse.json({ error: msg }, { status });
 
+/** The 12 newest LIVE news lessons (scheduled ones wait for their time), from the shared cache. */
 async function loadStories(): Promise<Story[]> {
-  const supabase = await createClient();
-  const { data } = await supabase
-    .from("posts")
-    .select("slug, title, excerpt, body, level, published_at")
-    .eq("published", true)
-    .eq("kind", "news")
-    .order("published_at", { ascending: false })
-    .limit(12);
-  return ((data ?? []) as Parameters<typeof toStory>[0][]).map(toStory);
+  return (await publishedPosts())
+    .filter((p) => p.kind === "news")
+    .slice(0, 12)
+    .map(toStory);
 }
 
 async function whoAmI() {
@@ -89,6 +86,18 @@ const publicPen = (p: PenRow): Pen => ({
   last_day: p.last_day,
   show_on_board: p.show_on_board,
 });
+
+/** Save one Pig Talk answer (migration 010, pig_answers). Never throws: the game goes on if this fails. */
+async function keepAnswer(studentId: string, a: { slug: string; question: string; answer: string; spoken: boolean; delta: number; reply: unknown }) {
+  try {
+    const { error } = await createAdminClient()
+      .from("pig_answers")
+      .insert({ student_id: studentId, slug: a.slug.slice(0, 200), question: a.question.slice(0, 400), answer: a.answer.slice(0, 1200), spoken: a.spoken, delta: Number.isFinite(a.delta) ? a.delta : 0, reply: a.reply ?? null });
+    if (error) console.error("Pig answer:", error.message);
+  } catch (e) {
+    console.error("Pig answer:", (e as Error).message);
+  }
+}
 
 export async function POST(req: Request) {
   let body: Body;
@@ -206,6 +215,8 @@ export async function POST(req: Request) {
     if (dayAnswers === 1) await logStudy(admin, pen.student_id, "pig");
     pen = { ...pen, ...row };
   }
+  // Keep every answer of a signed-in student (also ones that don't count for weight), for My work.
+  if (pen) await keepAnswer(pen.student_id, { slug: story?.slug ?? "", question, answer, spoken: !!body.spoken, delta: counts ? delta : 0, reply });
 
   return NextResponse.json({ reply, delta: counts || !pen ? delta : 0, pen: pen ? publicPen(pen) : null, note: limitNote });
 }

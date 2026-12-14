@@ -2,9 +2,10 @@
 
 import { revalidatePath } from "next/cache";
 import { DEMO } from "@/lib/demo/mode";
-import { describeTask, draftFeedback, draftTaskNote, emailDailyLimit, feedbackEmail, hasRealEmail, sendClassEmail, taskEmail } from "@/lib/class-work";
+import { describeTask, draftFeedback, draftOwnTask, draftTaskNote, emailDailyLimit, feedbackEmail, sendClassEmail, taskEmail } from "@/lib/class-work";
+import { contactEmailFor, contactEmails, nameList } from "@/lib/contact-email";
 import { publishedPosts } from "@/lib/content/cache";
-import { fmtDate } from "@/lib/format";
+import { fmtDate, SKILLS } from "@/lib/format";
 import { loadCustomIelts } from "@/lib/ielts-custom";
 import { mailReady } from "@/lib/mail";
 import { setTitle } from "@/lib/speaking";
@@ -58,6 +59,7 @@ export async function assignWork(classId: string, _prev: unknown, formData: Form
   const ctx = await teacherCtx();
   const cls = await myClass(ctx.supabase, classId);
   if (!cls) return { error: "This is not one of your classes." };
+  if (str(formData, "mode") === "own") return setOwnTask(ctx, classId, formData);
   const [kind, ...rest] = str(formData, "item").split(":");
   const item = rest.join(":");
   const info = await checkItem(kind, item);
@@ -83,6 +85,42 @@ export async function assignWork(classId: string, _prev: unknown, formData: Form
     msg += ` ${r?.ok ?? r?.error ?? ""}`;
   }
   return { ok: msg };
+}
+
+/** "My own task" tab: the teacher's own title, skill, question/instructions, mark and deadline (no library item). */
+async function setOwnTask(ctx: Ctx, classId: string, formData: FormData): Promise<Result> {
+  const title = str(formData, "title").slice(0, 200);
+  if (!title) return { error: "Please give the task a title." };
+  const skill = str(formData, "skill");
+  if (!(SKILLS as readonly string[]).includes(skill)) return { error: "Please choose a skill." };
+  const instructions = str(formData, "instructions").slice(0, 4000);
+  if (!instructions) return { error: "Please write the question or instructions for students." };
+  const max = Math.min(100, Math.max(1, Math.round(Number(str(formData, "max_score")) || 10)));
+  const due = str(formData, "due_at");
+  const dueDate = due ? new Date(`${due}:00+07:00`) : null;
+  if (dueDate && Number.isNaN(dueDate.getTime())) return { error: "The deadline is not a valid date." };
+  const dueIso = dueDate ? dueDate.toISOString() : null;
+  const { data: a, error } = await ctx.supabase.from("assignments").insert({ class_id: classId, title, instructions, skill, max_score: max, due_at: dueIso }).select("id").single();
+  if (error || !a) return { error: `Could not set the task: ${error?.message ?? "unknown error"}` };
+  revalidatePath(`/teacher/classes/${classId}`);
+  revalidatePath(`/teacher/classes/${classId}/dashboard`);
+  let msg = "Task set. Students see it on their dashboard and hand in their work on the task page.";
+  if (formData.get("email") === "on") {
+    const r = await sendTaskEmails(ctx, a.id as string, "all");
+    msg += ` ${r?.ok ?? r?.error ?? ""}`;
+  }
+  return { ok: msg };
+}
+
+/** "✨ Write with AI" on the My own task tab: a draft title + question + instructions on the teacher's topic. Nothing is saved. */
+export async function aiOwnTask(classId: string, topic: string, skill: string): Promise<{ title?: string; text?: string; ai?: boolean; error?: string }> {
+  const ctx = await teacherCtx();
+  const cls = await myClass(ctx.supabase, classId);
+  if (!cls) return { error: "This is not one of your classes." };
+  const t = String(topic ?? "").trim();
+  if (t.length < 3) return { error: "Type a topic or idea first (for example: city life, a holiday email, online learning)." };
+  const sk = (SKILLS as readonly string[]).includes(skill) ? skill : "writing";
+  return draftOwnTask({ topic: t.slice(0, 300), skill: sk, className: cls.name, classLevel: cls.level, teacher: ctx.name });
 }
 
 /** AI (or ready-made) instructions for the task the teacher is about to set. */
@@ -148,17 +186,9 @@ export async function aiFeedback(submissionId: string, current: string): Promise
 
 type Ctx = Awaited<ReturnType<typeof teacherCtx>>;
 
-async function emailsOf(ids: string[]) {
-  const admin = createAdminClient();
-  const out = new Map<string, string>();
-  await Promise.all(
-    ids.map(async (id) => {
-      const { data } = await admin.auth.admin.getUserById(id);
-      const e = data?.user?.email;
-      if (hasRealEmail(e)) out.set(id, e!);
-    }),
-  );
-  return out;
+/** Where the teacher's replies go: their email for tasks and messages (or real sign-in email). */
+async function replyTo(ctx: Ctx) {
+  return (await contactEmailFor(ctx.userId)) ?? undefined;
 }
 
 async function sentToday(senderId: string) {
@@ -183,20 +213,27 @@ async function sendTaskEmails(ctx: Ctx, assignmentId: string, mode: "all" | "mis
   const handed = new Set((subs ?? []).map((s) => s.student_id));
   const targets = (members ?? []).filter((m) => mode === "all" || !handed.has(m.student_id));
   if (!targets.length) return { ok: mode === "missing" ? "Everyone has handed in: no reminders needed." : "There are no students in this class yet." };
-  const emails = await emailsOf(targets.map((t) => t.student_id));
-  const noEmail = targets.length - emails.size;
-  const tail = noEmail ? ` ${noEmail} student${noEmail === 1 ? " has" : "s have"} no email address (username accounts), so they only see it on their dashboard.` : "";
-  if (!emails.size) return { error: `None of these students has an email address.${tail}` };
-  if (DEMO || !mailReady()) return { ok: `${DEMO ? "Demo mode" : "Email is not set up on the server"}: ${emails.size} email${emails.size === 1 ? "" : "s"} would be sent.${tail}` };
+  const emails = await contactEmails(targets.map((t) => t.student_id));
+  const nameOf = (t: (typeof targets)[number]) => (t.profiles as unknown as { full_name: string } | null)?.full_name ?? "";
+  const without = targets.filter((t) => !emails.has(t.student_id)).map(nameOf);
+  const tail = without.length
+    ? ` ${without.length} student${without.length === 1 ? " has" : "s have"} no email yet (${nameList(without)}), so ${without.length === 1 ? "this student only sees" : "they only see"} it on the dashboard. Add an email on the class page (Students > Manage), or ask them to add one in My account.`
+    : "";
+  if (!emails.size) return { error: `None of these students has an email address yet.${tail}` };
+  if (DEMO || !mailReady()) {
+    const to = targets.filter((t) => emails.has(t.student_id)).map((t) => `${nameOf(t)} <${emails.get(t.student_id)}>`);
+    return { ok: `${DEMO ? "Demo mode" : "Email is not set up on the server"}: ${emails.size} email${emails.size === 1 ? "" : "s"} would be sent, to ${nameList(to, 8)}.${tail}` };
+  }
   if ((await sentToday(ctx.userId)) + emails.size > emailDailyLimit()) return { error: `That would pass today's limit of ${emailDailyLimit()} emails (Gmail allows about 500 a day). Try again tomorrow.` };
   const cls = a.classes as unknown as { name: string };
+  const reply = await replyTo(ctx);
   let sent = 0;
   const log: Record<string, unknown>[] = [];
   for (const t of targets) {
     const to = emails.get(t.student_id);
     if (!to) continue;
-    const m = taskEmail({ student: (t.profiles as unknown as { full_name: string } | null)?.full_name ?? "", teacher: ctx.name, className: cls.name, title: a.title, note: a.instructions ?? "", due: vnDue(a.due_at), assignmentId, reminder: mode === "missing" });
-    const r = await sendClassEmail(to, m, ctx.email || undefined);
+    const m = taskEmail({ student: nameOf(t), teacher: ctx.name, className: cls.name, title: a.title, note: a.instructions ?? "", due: vnDue(a.due_at), assignmentId, reminder: mode === "missing" });
+    const r = await sendClassEmail(to, m, reply);
     if (r.sent) {
       sent++;
       log.push({ sender_id: ctx.userId, student_id: t.student_id, assignment_id: assignmentId, kind: mode === "missing" ? "reminder" : "task", subject: m.subject.slice(0, 300) });
@@ -218,13 +255,13 @@ export async function emailFeedback(submissionId: string): Promise<Result> {
   const { data: s } = await ctx.supabase.from("submissions").select("id, student_id, score, feedback, graded_at, assignment_id, assignments(title, max_score), profiles(full_name)").eq("id", submissionId).maybeSingle();
   if (!s) return { error: "This work is not in your classes." };
   if (!s.graded_at || !String(s.feedback ?? "").trim()) return { error: "Save the score and feedback first, then email it." };
-  const to = (await emailsOf([s.student_id])).get(s.student_id);
-  if (!to) return { error: "This student has no email address (a username account). They see the feedback on their dashboard." };
+  const to = await contactEmailFor(s.student_id);
+  if (!to) return { error: "This student has no email yet, so they see the feedback on their dashboard only. Add their email on the class page (Students > Manage), or ask them to add one in My account." };
   if (DEMO || !mailReady()) return { ok: `${DEMO ? "Demo mode" : "Email is not set up on the server"}: the feedback would be emailed to ${to}.` };
   if ((await sentToday(ctx.userId)) >= emailDailyLimit()) return { error: `Today's limit of ${emailDailyLimit()} emails is reached. Try again tomorrow.` };
   const a = s.assignments as unknown as { title: string; max_score: number };
   const m = feedbackEmail({ student: (s.profiles as unknown as { full_name: string } | null)?.full_name ?? "", teacher: ctx.name, title: a.title, score: s.score == null ? null : Number(s.score), max: Number(a.max_score), feedback: String(s.feedback), assignmentId: s.assignment_id });
-  const r = await sendClassEmail(to, m, ctx.email || undefined);
+  const r = await sendClassEmail(to, m, await replyTo(ctx));
   if (!r.sent) return { error: r.reason };
   await logEmails([{ sender_id: ctx.userId, student_id: s.student_id, assignment_id: s.assignment_id, submission_id: s.id, kind: "feedback", subject: m.subject.slice(0, 300) }]);
   revalidatePath(`/teacher/assignments/${s.assignment_id}`);

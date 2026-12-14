@@ -2,14 +2,21 @@
 
 import { useState } from "react";
 import { sameAnswer, type GapItem } from "@/lib/lesson";
-import { ExerciseSaveLine, useExerciseSave } from "./progress/LessonProgress";
+import { ExerciseSaveLine, SavedAnswersBar, useExerciseSave, useSavedAnswers } from "./progress/LessonProgress";
 
 /** IELTS-style sentence / summary completion: type the missing words, then check. */
 export default function GapFill({ items, ex }: { items: GapItem[]; ex?: number }) {
   const saver = useExerciseSave(ex);
   const gapCount = items.reduce((n, it) => n + it.filter((p) => "answers" in p).length, 0);
-  const [values, setValues] = useState<string[]>(() => Array(gapCount).fill(""));
-  const [checked, setChecked] = useState(false);
+  const [mine, setValues] = useState<string[]>(() => Array(gapCount).fill(""));
+  const [checkedNow, setChecked] = useState(false);
+  // Until the student starts again, a signed-in student sees the answers they saved last time.
+  const [fresh, setFresh] = useState(false);
+  const saved = useSavedAnswers(ex, gapCount);
+  const showSaved = !!saved && !fresh;
+  const values = showSaved ? saved.answers.map((a) => (typeof a === "string" ? a : "")) : mine;
+  const checked = showSaved || checkedNow;
+  const retry = () => { setFresh(true); setChecked(false); setValues(Array(gapCount).fill("")); saver.reset(); };
 
   // Give every gap a running number across all lines.
   let g = 0;
@@ -21,6 +28,7 @@ export default function GapFill({ items, ex }: { items: GapItem[]; ex?: number }
 
   return (
     <div data-gapfill className="not-prose my-8 rounded-3xl border border-line bg-white p-5 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] sm:p-7">
+      {showSaved && <SavedAnswersBar at={saved.at} score={saved.score} total={saved.total} onRetry={retry} />}
       <ol className="space-y-5">
         {numbered.map((line, li) => (
           <li key={li} className="flex gap-3 text-[16px] leading-9">
@@ -36,7 +44,7 @@ export default function GapFill({ items, ex }: { items: GapItem[]; ex?: number }
                       type="text"
                       value={values[p.n]}
                       disabled={checked}
-                      onChange={(e) => setValues((v) => v.map((x, i) => (i === p.n ? e.target.value : x)))}
+                      onChange={(e) => { setFresh(true); setValues((v) => v.map((x, i) => (i === p.n ? e.target.value : x))); }}
                       aria-label={`Gap ${p.n + 1}`}
                       autoComplete="off"
                       spellCheck={false}
@@ -58,7 +66,7 @@ export default function GapFill({ items, ex }: { items: GapItem[]; ex?: number }
               {score}/{gaps.length} correct {score === gaps.length ? "🎉" : ""}
             </p>
             <p className="text-sm text-mute">Spelling counts in IELTS. Check the word limit in the instructions.</p>
-            <button type="button" className="btn-ghost ml-auto" onClick={() => { setChecked(false); setValues(Array(gapCount).fill("")); saver.reset(); }}>
+            <button type="button" className="btn-ghost ml-auto" onClick={retry}>
               Try again
             </button>
           </>

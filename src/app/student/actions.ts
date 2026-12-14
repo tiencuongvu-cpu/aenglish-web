@@ -12,3 +12,16 @@ export async function joinClass(_prev: unknown, formData: FormData) {
   revalidatePath("/student");
   return { ok: "You've joined the class!" };
 }
+
+/** Take a word out of My words (the student's own word bank). */
+export async function removeWord(word: string) {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) return;
+  const { createAdminClient } = await import("@/lib/supabase/server");
+  await createAdminClient().from("word_bank").delete().eq("student_id", user.id).eq("word", String(word).slice(0, 80));
+  revalidatePath("/student/words");
+  revalidatePath("/student");
+}

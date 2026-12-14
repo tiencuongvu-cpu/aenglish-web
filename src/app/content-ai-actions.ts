@@ -1,0 +1,145 @@
+"use server";
+
+/**
+ * The one server action behind every "✨ Write with AI" button (AiWriter, AiTextHelper).
+ * Admin and approved teachers only; site text and message replies are admin only; a note to a
+ * student only for a teacher of that student. Returns a draft to look at: nothing is saved,
+ * published or sent here.
+ */
+import { MESSAGE_TOPICS } from "@/lib/content/site";
+import { getSettings } from "@/lib/content/settings";
+import {
+  draftNote,
+  draftReply,
+  draftSiteText,
+  improveText,
+  IMPROVE_MAX,
+  writePost,
+  type AiDraft,
+  type ImproveHow,
+  type Length,
+  type NoteKind,
+  type StudentFacts,
+  type Tone,
+} from "@/lib/content-ai";
+import { firstName } from "@/lib/format";
+import type { ProgressSummary } from "@/lib/progress/summary";
+import { loadStudyStats } from "@/lib/progress/study";
+import { createClient } from "@/lib/supabase/server";
+
+const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
+
+export type AiRequest =
+  | { op: "write"; kind: "blog" | "shoutout"; brief: string; level?: string; length?: Length; tone?: Tone }
+  | { op: "improve"; how: ImproveHow; text: string; lessonFormat: boolean; level?: string; what?: string }
+  | { op: "note"; studentId: string; noteKind: NoteKind; brief?: string; current?: string }
+  | { op: "site"; section: string; label: string; current: string; brief?: string; short: boolean; context?: string }
+  | { op: "reply"; messageId: string; brief?: string; current?: string };
+
+export type AiResponse = ({ ok: true } & AiDraft) | { ok: false; error: string };
+
+/** Signed in, active, teacher or admin. */
+async function writerCtx() {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) throw new Error("You are not signed in.");
+  const { data: p } = await supabase.from("profiles").select("role, status, full_name").eq("id", user.id).single();
+  if (!p || !["teacher", "admin"].includes(p.role) || p.status !== "active") throw new Error("Only approved teachers can use the AI writer.");
+  return { supabase, userId: user.id, isAdmin: p.role === "admin", name: String(p.full_name ?? "") };
+}
+
+const s = (v: unknown, n: number) => String(v ?? "").slice(0, n);
+const oneOf = <T extends string>(v: unknown, list: readonly T[], d: T): T => (list.includes(v as T) ? (v as T) : d);
+const level = (v: unknown) => {
+  const t = s(v, 12).trim();
+  return /^(A1|A2|B1|B2|C1|C2)([–-](A1|A2|B1|B2|C1|C2))?$/.test(t) ? t : undefined;
+};
+
+export async function aiContent(req: AiRequest): Promise<AiResponse> {
+  let ctx: Awaited<ReturnType<typeof writerCtx>>;
+  try {
+    ctx = await writerCtx();
+  } catch (e) {
+    return { ok: false, error: (e as Error).message };
+  }
+  try {
+    switch (req?.op) {
+      case "write": {
+        const brief = s(req.brief, 1500).trim();
+        if (brief.length < 8) return { ok: false, error: req.kind === "shoutout" ? "Write a few facts about the student first (who, what they achieved, how)." : "Tell the AI what to write about first (one sentence is enough)." };
+        const kind = oneOf(req.kind, ["blog", "shoutout"] as const, "blog");
+        return { ok: true, ...(await writePost({ kind, brief, level: level(req.level), length: oneOf(req.length, ["short", "medium", "long"] as const, "medium"), tone: oneOf(req.tone, ["friendly", "neutral", "fun", "serious"] as const, "friendly") })) };
+      }
+      case "improve": {
+        const text = String(req.text ?? "");
+        if (!text.trim()) return { ok: false, error: "There is no text to improve yet." };
+        if (text.length > IMPROVE_MAX) return { ok: false, error: `This text is long (${text.length.toLocaleString("en-GB")} characters). Select one part of it (for example one section, up to ${IMPROVE_MAX.toLocaleString("en-GB")} characters) and press Improve again.` };
+        return { ok: true, ...(await improveText({ how: oneOf(req.how, ["rewrite", "shorten", "grammar", "simpler"] as const, "rewrite"), text, lessonFormat: !!req.lessonFormat, level: level(req.level), what: s(req.what, 80) || undefined })) };
+      }
+      case "note":
+        return await noteDraft(ctx, req);
+      case "site": {
+        if (!ctx.isAdmin) return { ok: false, error: "Only the admin can change the site text." };
+        return { ok: true, ...(await draftSiteText({ section: s(req.section, 80), label: s(req.label, 160), current: s(req.current, 2000), brief: s(req.brief, 400), short: !!req.short, context: s(req.context, 800) })) };
+      }
+      case "reply":
+        return await replyDraft(ctx, req);
+      default:
+        return { ok: false, error: "Unknown request." };
+    }
+  } catch (e) {
+    console.error("aiContent:", (e as Error).message);
+    return { ok: false, error: "Something went wrong. Please try again." };
+  }
+}
+
+async function noteDraft(ctx: Awaited<ReturnType<typeof writerCtx>>, req: Extract<AiRequest, { op: "note" }>): Promise<AiResponse> {
+  const id = s(req.studentId, 40);
+  // RLS: a teacher only sees the profiles of students in their own classes (the admin sees all).
+  const { data: st } = await ctx.supabase.from("profiles").select("id, full_name, role").eq("id", id).maybeSingle();
+  if (!st || st.role !== "student") return { ok: false, error: "This student is not in your classes." };
+  const [{ data: sum }, { data: w }, { data: sp }, { data: lr }, stats] = await Promise.all([
+    ctx.supabase.from("progress_summaries").select("summary").eq("student_id", id).maybeSingle(),
+    ctx.supabase.from("writing_attempts").select("overall").eq("user_id", id).order("created_at", { ascending: false }).limit(3),
+    ctx.supabase.from("speaking_attempts").select("overall").eq("user_id", id).order("created_at", { ascending: false }).limit(3),
+    ctx.supabase.from("lesson_results").select("title, score, total, updated_at").eq("student_id", id).order("updated_at", { ascending: false }).limit(50),
+    loadStudyStats(ctx.supabase, [id]),
+  ]);
+  const summary = (sum?.summary ?? null) as ProgressSummary | null;
+  const lessons = (lr ?? []) as { title: string; score: number; total: number }[];
+  const pcts = lessons.filter((l) => Number(l.total) > 0).map((l) => (Number(l.score) / Number(l.total)) * 100);
+  const st7 = stats.get(id);
+  const facts: StudentFacts = {
+    first: firstName(st.full_name),
+    headline: summary?.headline,
+    strengths: summary?.strengths ?? [],
+    weaknesses: summary?.weaknesses ?? [],
+    nextSteps: summary?.next_steps ?? [],
+    writing: (w ?? []).map((r) => Number(r.overall)).filter((n) => !Number.isNaN(n)),
+    speaking: (sp ?? []).map((r) => Number(r.overall)).filter((n) => !Number.isNaN(n)),
+    lessons: { done: lessons.length, avgPct: pcts.length ? Math.round(pcts.reduce((a, b) => a + b, 0) / pcts.length) : null, latest: lessons[0]?.title ?? null },
+    week: { days: st7 ? st7.weekDays.filter(Boolean).length : 0, streak: st7?.streak ?? 0 },
+  };
+  return { ok: true, ...(await draftNote(oneOf(req.noteKind, ["praise", "advice", "reminder"] as const, "advice"), facts, s(req.brief, 400), s(req.current, 2000))) };
+}
+
+async function replyDraft(ctx: Awaited<ReturnType<typeof writerCtx>>, req: Extract<AiRequest, { op: "reply" }>): Promise<AiResponse> {
+  if (!ctx.isAdmin) return { ok: false, error: "Only the admin can answer messages." };
+  const { data: m } = await ctx.supabase.from("messages").select("name, topic, body").eq("id", s(req.messageId, 40)).maybeSingle();
+  if (!m) return { ok: false, error: "Message not found." };
+  const topics = Object.fromEntries(MESSAGE_TOPICS) as Record<string, string>;
+  const settings = await getSettings();
+  const facts = [
+    `Courses: ${settings.levels.map((l) => `${l.code} ${l.name}`).join(", ")}.`,
+    settings.contact.hours && `Opening hours: ${settings.contact.hours}.`,
+    `Free level check: ${SITE}/level-test. Free lessons: ${SITE}/library. Courses page: ${SITE}/courses.`,
+  ]
+    .filter(Boolean)
+    .join(" ");
+  return {
+    ok: true,
+    ...(await draftReply({ name: String(m.name ?? ""), topic: topics[m.topic] ?? String(m.topic ?? ""), message: String(m.body ?? ""), brief: s(req.brief, 500), current: s(req.current, 3000), signer: ctx.name || "Aenglish", facts }, SITE)),
+  };
+}

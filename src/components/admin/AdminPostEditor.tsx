@@ -1,9 +1,14 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useActionState, useRef, useState } from "react";
-import LessonBody from "@/components/LessonBody";
+import AiWriter from "@/components/ai/AiWriter";
 import { savePostAdmin } from "@/app/admin/actions";
 import { parseLesson } from "@/lib/lesson";
+import PublishChoice from "./PublishChoice";
+
+// The preview loads the first time the Preview tab is opened, so the editor itself opens faster.
+const LessonBody = dynamic(() => import("@/components/LessonBody"), { loading: () => <p className="text-mute">Loading the preview…</p> });
 
 export type EditablePost = {
   id: string;
@@ -39,6 +44,9 @@ const KIND_HELP: Record<string, string> = {
 export default function AdminPostEditor({ post }: { post: EditablePost }) {
   const [state, action, pending] = useActionState(savePostAdmin.bind(null, post.id), undefined);
   const [body, setBody] = useState(post.body);
+  const [title, setTitle] = useState(post.title);
+  const [excerpt, setExcerpt] = useState(post.excerpt);
+  const [level, setLevel] = useState(post.level ?? "");
   const [kind, setKind] = useState(post.kind);
   const [tab, setTab] = useState<"write" | "preview">("write");
   const area = useRef<HTMLTextAreaElement>(null);
@@ -67,7 +75,7 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
       <section className="card grid gap-4 sm:grid-cols-6">
         <div className="sm:col-span-4">
           <label className="label" htmlFor="title">Title</label>
-          <input className="input text-lg font-semibold" id="title" name="title" required defaultValue={post.title} />
+          <input className="input text-lg font-semibold" id="title" name="title" required value={title} onChange={(e) => setTitle(e.target.value)} />
         </div>
         <div className="sm:col-span-2">
           <label className="label" htmlFor="kind">Type</label>
@@ -80,29 +88,42 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
         <p className="-mt-2 text-sm text-mute sm:col-span-6">{KIND_HELP[kind]}</p>
         <div className="sm:col-span-4">
           <label className="label" htmlFor="excerpt">Short summary (shown on cards)</label>
-          <input className="input" id="excerpt" name="excerpt" defaultValue={post.excerpt} />
+          <input className="input" id="excerpt" name="excerpt" value={excerpt} onChange={(e) => setExcerpt(e.target.value)} />
         </div>
         <div className="sm:col-span-2">
           <label className="label" htmlFor="level">Level</label>
-          <input className="input" id="level" name="level" list="levels" defaultValue={post.level ?? ""} placeholder="e.g. B1–B2" />
+          <input className="input" id="level" name="level" list="levels" value={level} onChange={(e) => setLevel(e.target.value)} placeholder="e.g. B1–B2" />
           <datalist id="levels">
             {["A1", "A1–A2", "A2", "A2–B1", "B1", "B1–B2", "B2", "B2–C1", "C1", "C1–C2", "C2"].map((l) => (
               <option key={l} value={l} />
             ))}
           </datalist>
         </div>
-        <div className="sm:col-span-4">
+        <div className="sm:col-span-6">
           <label className="label" htmlFor="slug">Web address</label>
           <div className="flex items-center gap-1 text-sm text-mute">
             <span className="shrink-0">aenglish.online/library/</span>
             <input className="input" id="slug" name="slug" defaultValue={post.slug} placeholder="made from the title if empty" />
           </div>
         </div>
-        <div className="sm:col-span-2">
-          <label className="label" htmlFor="published_at">Date shown</label>
-          <input className="input" type="date" id="published_at" name="published_at" defaultValue={post.published_at ? new Date(new Date(post.published_at).getTime() + 7 * 3600_000).toISOString().slice(0, 10) : ""} />
-        </div>
       </section>
+
+      <AiWriter
+        kind={kind === "blog" || kind === "shoutout" ? kind : "news"}
+        level={level}
+        generatorHref="/admin/posts/generate"
+        get={() => {
+          const el = area.current;
+          const sel: [number, number] | undefined = el && tab === "write" && touched.current && el.selectionEnd > el.selectionStart ? [el.selectionStart, el.selectionEnd] : undefined;
+          return { title, excerpt, body, selection: sel };
+        }}
+        onUse={(p) => {
+          if (p.title !== undefined) setTitle(p.title);
+          if (p.excerpt !== undefined) setExcerpt(p.excerpt);
+          if (p.body !== undefined) setBody(p.body);
+          setTab("preview");
+        }}
+      />
 
       <section className="card space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-3">
@@ -144,9 +165,7 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
       </section>
 
       <div className="sticky bottom-4 z-10 flex flex-wrap items-center gap-4 rounded-2xl border border-line bg-white p-4 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
-        <label className="flex items-center gap-2 font-bold">
-          <input type="checkbox" name="published" defaultChecked={post.published} className="h-5 w-5 accent-brand-600" /> Show on the website
-        </label>
+        <PublishChoice published={post.published} publishedAt={post.published_at} />
         <button className="btn btn-accent" disabled={pending}>{pending ? "Saving…" : "Save"}</button>
         {state?.ok && <span className="text-sm font-semibold text-lime-700">{state.ok}</span>}
         {state?.error && <span className="text-sm font-semibold text-rose-500">{state.error}</span>}

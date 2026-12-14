@@ -2,20 +2,28 @@
 
 import { useState } from "react";
 import type { QuizItem } from "@/lib/lesson";
-import { ExerciseSaveLine, useExerciseSave } from "./progress/LessonProgress";
+import { ExerciseSaveLine, SavedAnswersBar, useExerciseSave, useSavedAnswers } from "./progress/LessonProgress";
 
 const LETTERS = "ABCDEFGH";
 
 /** Multiple-choice questions that mark themselves. */
 export default function QuizSet({ items, ex }: { items: QuizItem[]; ex?: number }) {
   const saver = useExerciseSave(ex);
-  const [picked, setPicked] = useState<(number | null)[]>(items.map(() => null));
-  const [checked, setChecked] = useState(false);
+  const [mine, setPicked] = useState<(number | null)[]>(items.map(() => null));
+  const [checkedNow, setChecked] = useState(false);
+  // Until the student starts again, a signed-in student sees the answers they saved last time.
+  const [fresh, setFresh] = useState(false);
+  const saved = useSavedAnswers(ex, items.length);
+  const showSaved = !!saved && !fresh;
+  const picked = showSaved ? saved.answers.map((a) => (typeof a === "number" ? a : null)) : mine;
+  const checked = showSaved || checkedNow;
+  const retry = () => { setFresh(true); setChecked(false); setPicked(items.map(() => null)); saver.reset(); };
   const score = picked.filter((p, i) => p != null && items[i].options[p]?.correct).length;
   const answered = picked.filter((p) => p != null).length;
 
   return (
     <div data-quiz className="not-prose my-8 rounded-3xl border border-line bg-white p-5 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] sm:p-7">
+      {showSaved && <SavedAnswersBar at={saved.at} score={saved.score} total={saved.total} onRetry={retry} />}
       <ol className="space-y-7">
         {items.map((q, qi) => (
           <li key={qi}>
@@ -38,7 +46,7 @@ export default function QuizSet({ items, ex }: { items: QuizItem[]; ex?: number 
                     key={oi}
                     type="button"
                     disabled={checked}
-                    onClick={() => setPicked((p) => p.map((v, i) => (i === qi ? oi : v)))}
+                    onClick={() => { setFresh(true); setPicked((p) => p.map((v, i) => (i === qi ? oi : v))); }}
                     className={`flex cursor-pointer items-start gap-2.5 rounded-xl border-2 px-3 py-2.5 text-left text-[15px] transition disabled:cursor-default ${cls}`}
                     aria-pressed={isPicked}
                     data-q={qi}
@@ -62,7 +70,7 @@ export default function QuizSet({ items, ex }: { items: QuizItem[]; ex?: number 
               {score}/{items.length} correct {score === items.length ? "🎉" : ""}
             </p>
             <p className="text-sm text-mute">{score === items.length ? "Perfect! You understood the story." : "Read the story again and look for the right answers."}</p>
-            <button type="button" className="btn-ghost ml-auto" onClick={() => { setChecked(false); setPicked(items.map(() => null)); saver.reset(); }}>
+            <button type="button" className="btn-ghost ml-auto" onClick={retry}>
               Try again
             </button>
           </>

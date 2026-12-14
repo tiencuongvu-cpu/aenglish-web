@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { loginToEmail } from "@/lib/auth";
+import { cleanEmail, MIGRATION_HINT, missingColumn } from "@/lib/contact-email";
 
 /** Every teacher action starts here: signed in, teacher or admin, approved. */
 async function teacherCtx() {
@@ -16,7 +17,7 @@ async function teacherCtx() {
   if (!profile || !["teacher", "admin"].includes(profile.role) || profile.status !== "active") {
     throw new Error("Only approved teachers can do this.");
   }
-  return { supabase, userId: user.id };
+  return { supabase, userId: user.id, isAdmin: profile.role === "admin" };
 }
 async function teacherClient() {
   return (await teacherCtx()).supabase;
@@ -35,6 +36,7 @@ async function ownsStudent(supabase: Awaited<ReturnType<typeof createClient>>, c
 }
 
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 // ---------- Classes ----------
 
@@ -91,9 +93,27 @@ async function assertOwnsClass(supabase: Awaited<ReturnType<typeof createClient>
   if (!data) throw new Error("You do not manage this class.");
 }
 
+/**
+ * Save a student's email for tasks (service role, after the caller's check). With onlyIfEmpty an
+ * address the student (or another teacher) already saved is kept. Returns a short note, or an error.
+ */
+async function writeStudentEmail(studentId: string, email: string, onlyIfEmpty: boolean): Promise<{ note?: string; error?: string }> {
+  const admin = createAdminClient();
+  if (onlyIfEmpty) {
+    const { data, error } = await admin.from("profiles").select("contact_email").eq("id", studentId).maybeSingle();
+    if (error) return { error: missingColumn(error.message) ? MIGRATION_HINT : error.message };
+    if ((data as { contact_email: string | null } | null)?.contact_email) return { note: "They already had an email for tasks, so it was kept." };
+  }
+  const { error } = await admin.from("profiles").update({ contact_email: email }).eq("id", studentId).eq("role", "student");
+  if (error) return { error: missingColumn(error.message) && !/check/i.test(error.message) ? MIGRATION_HINT : `Could not save the email: ${error.message}` };
+  return {};
+}
+
 export async function addStudent(classId: string, _prev: unknown, formData: FormData) {
   const supabase = await teacherClient();
   await assertOwnsClass(supabase, classId);
+  const mail = cleanEmail(formData.get("contact_email"));
+  if (mail.error !== undefined) return { error: `${mail.error} The student was not added yet.` };
   const res = await createOrFindStudent({
     full_name: str(formData, "full_name"),
     username: str(formData, "username"),
@@ -102,10 +122,69 @@ export async function addStudent(classId: string, _prev: unknown, formData: Form
   if (res.error || !res.id) return { error: res.error };
   await supabase.from("class_members").upsert({ class_id: classId, student_id: res.id });
   revalidatePath(`/teacher/classes/${classId}`);
-  return { ok: "Student added." };
+  if (!mail.email) return { ok: "Student added. Add their email under Manage when you have it, so they get task emails." };
+  const w = await writeStudentEmail(res.id, mail.email, true);
+  if (w.error) return { ok: "Student added.", error: w.error };
+  return { ok: w.note ? `Student added. ${w.note}` : `Student added. Task emails will go to ${mail.email}.` };
 }
 
-/** CSV lines: Full name,username,password */
+/**
+ * Set or fix the email for tasks of a student. A teacher may do it only for a student in one of
+ * their own classes; the admin for any student. Clearing the box removes the saved address.
+ */
+export async function setStudentEmail(studentId: string, _prev: unknown, formData: FormData): Promise<{ ok?: string; error?: string; value?: string }> {
+  const { supabase, userId, isAdmin } = await teacherCtx();
+  const value = String(formData.get("contact_email") ?? "").trim();
+  if (!UUID.test(studentId)) return { error: "Student not found.", value };
+  if (!isAdmin) {
+    const { data: mine } = await supabase.from("class_members").select("class_id, classes!inner(teacher_id)").eq("student_id", studentId).eq("classes.teacher_id", userId).limit(1);
+    if (!mine?.length) return { error: "You can only change the email of students in your own classes.", value };
+  }
+  const admin = createAdminClient();
+  const { data: st } = await admin.from("profiles").select("role").eq("id", studentId).maybeSingle();
+  if (st?.role !== "student") return { error: "This account is not a student.", value };
+  const mail = cleanEmail(value);
+  if (mail.error !== undefined) return { error: mail.error, value };
+  const { error } = await admin.from("profiles").update({ contact_email: mail.email }).eq("id", studentId).eq("role", "student");
+  if (error) return { error: missingColumn(error.message) && !/check/i.test(error.message) ? MIGRATION_HINT : `Could not save: ${error.message}`, value };
+  revalidatePath("/teacher", "layout");
+  if (isAdmin) revalidatePath("/admin", "layout");
+  return mail.email ? { ok: `Saved. Task emails will go to ${mail.email}.`, value: mail.email } : { ok: "Removed. Emails go to their sign-in email if they have a real one.", value: "" };
+}
+
+/** "Pick from your students": add existing, active student accounts (ticked in the picker) to this class. */
+export async function addExistingStudents(classId: string, _prev: unknown, formData: FormData) {
+  const supabase = await teacherClient();
+  const { data: cls } = await supabase.from("classes").select("id").eq("id", classId).maybeSingle();
+  if (!cls) return { error: "You do not manage this class." };
+  const ids = [...new Set(formData.getAll("student_id").map((v) => String(v).trim()).filter(Boolean))];
+  if (!ids.length) return { error: "Tick at least one student first." };
+  if (ids.length > 500) return { error: "Please add at most 500 students at a time." };
+  if (ids.some((x) => !UUID.test(x))) return { error: "Some of the chosen accounts were not found. Nothing was added." };
+
+  // Checked with the service role (teachers cannot read profiles outside their classes), after the class check above.
+  // In batches of 100 so the request address stays short.
+  const admin = createAdminClient();
+  const batches = Array.from({ length: Math.ceil(ids.length / 100) }, (_, i) => ids.slice(i * 100, i * 100 + 100));
+  const people = (await Promise.all(batches.map((b) => admin.from("profiles").select("id, role, status").in("id", b)))).flatMap((r) => r.data ?? []);
+  const ok = new Set(people.filter((p) => p.role === "student" && p.status === "active").map((p) => p.id as string));
+  const bad = ids.filter((x) => !ok.has(x)).length;
+  if (bad) return { error: `${bad} of the chosen accounts ${bad === 1 ? "is" : "are"} not an active student account. Nothing was added. Reload the page and try again.` };
+
+  const { data: already } = await supabase.from("class_members").select("student_id").eq("class_id", classId);
+  const have = new Set((already ?? []).map((m) => m.student_id as string));
+  const fresh = ids.filter((x) => !have.has(x));
+  if (fresh.length) {
+    const { error } = await supabase.from("class_members").upsert(fresh.map((student_id) => ({ class_id: classId, student_id })));
+    if (error) return { error: `Could not add the students: ${error.message}` };
+  }
+  revalidatePath(`/teacher/classes/${classId}`);
+  revalidatePath(`/teacher/classes/${classId}/dashboard`);
+  const skipped = ids.length - fresh.length;
+  return { ok: `Added ${fresh.length} student${fresh.length === 1 ? "" : "s"} to this class.${skipped ? ` ${skipped} ${skipped === 1 ? "was" : "were"} already in it.` : ""}` };
+}
+
+/** CSV lines: Full name,username,password[,email] (the email for tasks is optional). */
 export async function importStudents(classId: string, _prev: unknown, formData: FormData) {
   const supabase = await teacherClient();
   await assertOwnsClass(supabase, classId);
@@ -115,9 +194,15 @@ export async function importStudents(classId: string, _prev: unknown, formData: 
     .filter(Boolean);
   const errors: string[] = [];
   let added = 0;
+  let withEmail = 0;
   for (const line of lines) {
-    const [full_name = "", username = "", password = ""] = line.split(",").map((x) => x.trim());
+    const [full_name = "", username = "", password = "", email = ""] = line.split(",").map((x) => x.trim());
     if (username.toLowerCase() === "username") continue; // header row
+    const mail = cleanEmail(email);
+    if (mail.error !== undefined) {
+      errors.push(`${username || line}: ${mail.error} This line was skipped.`);
+      continue;
+    }
     const res = await createOrFindStudent({ full_name, username, password });
     if (res.error || !res.id) {
       errors.push(res.error ?? line);
@@ -125,9 +210,15 @@ export async function importStudents(classId: string, _prev: unknown, formData: 
     }
     await supabase.from("class_members").upsert({ class_id: classId, student_id: res.id });
     added++;
+    if (mail.email) {
+      const w = await writeStudentEmail(res.id, mail.email, true);
+      if (w.error) errors.push(`${username}: ${w.error}`);
+      else if (!w.note) withEmail++;
+    }
   }
   revalidatePath(`/teacher/classes/${classId}`);
-  return { ok: `Added ${added} student${added === 1 ? "" : "s"}.`, error: errors.length ? errors.join(" ") : undefined };
+  const emails = withEmail ? ` ${withEmail} with an email for tasks.` : "";
+  return { ok: `Added ${added} student${added === 1 ? "" : "s"}.${emails}`, error: errors.length ? errors.join(" ") : undefined };
 }
 
 export async function updateStudentName(classId: string, studentId: string, formData: FormData) {

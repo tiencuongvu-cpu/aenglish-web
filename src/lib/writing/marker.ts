@@ -195,18 +195,34 @@ async function callProvider(p: Provider, system: string, user: string) {
   return Reply.parse(JSON.parse(json));
 }
 
+/**
+ * AI marking only, with no daily budget and no estimate: tries each provider once and throws if none
+ * answers. Used by markEssay and by the marker calibration check (src/lib/calibration).
+ */
+export async function aiMarkEssay(p: WritingPrompt, essay: string, minutes: number | null, opts: { ignorePause?: boolean } = {}): Promise<MarkResult> {
+  const list = providers().filter((x) => opts.ignorePause || (usage.pausedUntil[x.name] ?? 0) < Date.now());
+  if (!list.length) throw new Error("No AI provider is available.");
+  const system = systemPrompt(p.task);
+  const user = userPrompt(p, essay, minutes);
+  const errors: string[] = [];
+  for (const prov of list) {
+    try {
+      return toResult(await callProvider(prov, system, user), "ai", `${prov.name}:${prov.model}`);
+    } catch (e) {
+      errors.push((e as Error).message);
+      console.error("Writing marker:", (e as Error).message);
+    }
+  }
+  throw new Error(errors.join(" | "));
+}
+
 /** Mark an essay: free AI first, then the rule-based estimate. */
 export async function markEssay(p: WritingPrompt, essay: string, minutes: number | null): Promise<MarkResult> {
-  const list = providers().filter((x) => (usage.pausedUntil[x.name] ?? 0) < Date.now());
-  if (list.length && takeBudget()) {
-    const system = systemPrompt(p.task);
-    const user = userPrompt(p, essay, minutes);
-    for (const prov of list) {
-      try {
-        return toResult(await callProvider(prov, system, user), "ai", `${prov.name}:${prov.model}`);
-      } catch (e) {
-        console.error("Writing marker:", (e as Error).message);
-      }
+  if (providers().length && takeBudget()) {
+    try {
+      return await aiMarkEssay(p, essay, minutes);
+    } catch {
+      /* fall back to the estimate */
     }
   }
   return estimate(p, essay);

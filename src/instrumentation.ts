@@ -1,6 +1,13 @@
 import type { Instrumentation } from "next";
 
-export function register() {}
+export async function register() {
+  // Once per server start: re-check the AI examiner against the calibration set when its version is
+  // new (see src/lib/calibration/run.ts). Runs in the background; never during a build.
+  if (process.env.NEXT_RUNTIME === "nodejs" && process.env.NEXT_PHASE !== "phase-production-build") {
+    const { calibrateOnBoot } = await import("./lib/calibration/run");
+    void calibrateOnBoot();
+  }
+}
 
 /** Every server error on a page, route or action: email the owner (see src/lib/ops/error-alert.ts). */
 export const onRequestError: Instrumentation.onRequestError = async (err, request, context) => {

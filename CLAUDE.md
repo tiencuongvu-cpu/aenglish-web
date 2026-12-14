@@ -46,6 +46,7 @@ Public site + classroom platform for aenglish.online. Roles: admin (Vu; approves
 - Error alerts: `src/instrumentation.ts` `onRequestError` → `src/lib/ops/error-alert.ts` emails ERROR_ALERT_EMAIL (else APPROVAL_EMAIL) through the site SMTP; one email per error kind per hour, 12 a day, secrets and long ids scrubbed; off in demo mode or without SMTP.
 
 
+- AI marking check (migration 016): `src/lib/calibration/` holds Writing (Task 1 + Task 2) and Speaking answers written at every band 1–9 with intended bands; `run.ts` marks them with the live AI examiner (`aiMarkEssay`/`aiMarkSpeaking`, no student budget, no estimate) and saves to `calibration_runs`/`calibration_results`. A run starts by itself after a deploy when `CALIBRATION_VERSION` is new (instrumentation `register`), or by hand in `/admin/calibration` (max 4 a day). Bump `CALIBRATION_VERSION` whenever the examiner prompts or rubric change.
 ## Rules
 - Never commit `.env*` files or print the service role key.
 - Every new table gets RLS enabled and policies in the same change.

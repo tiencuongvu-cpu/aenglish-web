@@ -162,22 +162,28 @@ function capTyped(bands: Record<SpeakCriterion, number>, answers: SpokenAnswer[]
   return bands;
 }
 
-export async function markSpeaking(mode: SpeakMode, setId: string, answers: SpokenAnswer[]): Promise<SpeakMark> {
+/** AI marking only (no budget, no estimate); null when no provider answers. Used by the calibration check too. */
+export async function aiMarkSpeaking(mode: SpeakMode, setId: string, answers: SpokenAnswer[]): Promise<SpeakMark | null> {
   const list = providers();
-  if (list.length && takeBudget("speaking", dailyLimit())) {
-    const r = await askJson({ feature: "speaking", system: speakingSystemPrompt(), user: speakingUserPrompt(mode, setId, answers), schema: Reply, providers: list, timeoutMs: 80_000 });
-    if (r) {
-      const bands = capTyped(r.data.bands as Record<SpeakCriterion, number>, answers);
-      const feedback: SpeakFeedback = {
-        summary: r.data.summary,
-        criteria: Object.fromEntries(SPEAK_CRITERIA.map((c) => [c, { band: bands[c], ...r.data.criteria[c] }])) as unknown as SpeakFeedback["criteria"],
-        answers: r.data.answers.filter((a) => a.index >= 1 && a.index <= answers.length).slice(0, answers.length),
-        corrections: r.data.corrections.filter((c) => c.original && c.better && c.original.trim() !== c.better.trim()).slice(0, 8),
-        pronunciation_tips: r.data.pronunciation_tips.slice(0, 4),
-        action_plan: r.data.action_plan.slice(0, 3),
-      };
-      return { bands, overall: speakBand(bands)!, feedback, engine: "ai", model: r.model };
-    }
+  if (!list.length) return null;
+  const r = await askJson({ feature: "speaking", system: speakingSystemPrompt(), user: speakingUserPrompt(mode, setId, answers), schema: Reply, providers: list, timeoutMs: 80_000 });
+  if (!r) return null;
+  const bands = capTyped(r.data.bands as Record<SpeakCriterion, number>, answers);
+  const feedback: SpeakFeedback = {
+    summary: r.data.summary,
+    criteria: Object.fromEntries(SPEAK_CRITERIA.map((c) => [c, { band: bands[c], ...r.data.criteria[c] }])) as unknown as SpeakFeedback["criteria"],
+    answers: r.data.answers.filter((a) => a.index >= 1 && a.index <= answers.length).slice(0, answers.length),
+    corrections: r.data.corrections.filter((c) => c.original && c.better && c.original.trim() !== c.better.trim()).slice(0, 8),
+    pronunciation_tips: r.data.pronunciation_tips.slice(0, 4),
+    action_plan: r.data.action_plan.slice(0, 3),
+  };
+  return { bands, overall: speakBand(bands)!, feedback, engine: "ai", model: r.model };
+}
+
+export async function markSpeaking(mode: SpeakMode, setId: string, answers: SpokenAnswer[]): Promise<SpeakMark> {
+  if (providers().length && takeBudget("speaking", dailyLimit())) {
+    const r = await aiMarkSpeaking(mode, setId, answers);
+    if (r) return r;
   }
   return estimate(answers);
 }

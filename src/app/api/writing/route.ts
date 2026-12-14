@@ -61,7 +61,7 @@ export async function POST(req: Request) {
       .update({ ...r.bands, overall: r.overall, feedback: r.feedback, engine: r.engine, model: r.model ?? null })
       .eq("id", att.id);
     after(() => refreshSummary(user.id).catch((e) => console.error("Summary:", (e as Error).message)));
-    return NextResponse.json({ id: att.id, engine: r.engine });
+    return NextResponse.json({ id: att.id, engine: r.engine, overall: r.overall });
   }
 
   const p = getPrompt(String(body.promptId ?? ""));
@@ -100,5 +100,5 @@ export async function POST(req: Request) {
   await logStudy(admin, user.id, "writing", row.id);
   if (assignmentId) await handIn(admin, { assignmentId, userId: user.id, path: `/writing/attempts/${row.id}`, overall: r.overall, text: essay });
   after(() => refreshSummary(user.id).catch((e) => console.error("Summary:", (e as Error).message)));
-  return NextResponse.json({ id: row.id, engine: r.engine });
+  return NextResponse.json({ id: row.id, engine: r.engine, overall: r.overall });
 }

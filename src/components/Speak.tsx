@@ -1,8 +1,9 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { voiceKey, voiceText } from "@/lib/voice/key";
 
-/** Read English text aloud with the browser's built-in voices (free, works offline on most phones). */
+/** Read English text aloud: a natural recorded voice when the text has one, otherwise the browser's built-in voice. */
 function pickVoice(accent: string) {
   const voices = typeof speechSynthesis !== "undefined" ? speechSynthesis.getVoices() : [];
   const en = voices.filter((v) => /^en[-_]/i.test(v.lang));
@@ -41,7 +42,10 @@ export function chunkText(text: string, max = 220) {
   return out;
 }
 
-export function speak(text: string, opts: { rate?: number; pitch?: number; accent?: "en-GB" | "en-US"; onEnd?: () => void } = {}) {
+type SpeakOpts = { rate?: number; pitch?: number; accent?: "en-GB" | "en-US"; onEnd?: () => void };
+
+/** The browser's own voice: the fallback for any text without a natural recording. */
+function browserSpeak(text: string, opts: SpeakOpts) {
   if (typeof speechSynthesis === "undefined" || typeof SpeechSynthesisUtterance === "undefined") return false;
   speechSynthesis.cancel();
   const parts = chunkText(text);
@@ -65,8 +69,69 @@ export function speak(text: string, opts: { rate?: number; pitch?: number; accen
   return true;
 }
 
+// Natural voices: texts the site reads often (examiner questions, key words) are pre-recorded with a
+// natural voice in /voice/<key>.mp3; /voice/index.json lists which ones exist (scripts/audio/render_voice.py).
+let recorded: Set<string> | null = null;
+let loadingRecorded: Promise<void> | null = null;
+function loadRecorded() {
+  if (!loadingRecorded && typeof window !== "undefined")
+    loadingRecorded = fetch("/voice/index.json")
+      .then((r) => (r.ok ? r.json() : []))
+      .then((keys: string[]) => void (recorded = new Set(keys)))
+      .catch(() => void (recorded = new Set()));
+  return loadingRecorded ?? Promise.resolve();
+}
+if (typeof window !== "undefined") {
+  const w = window as Window & { requestIdleCallback?: (cb: () => void) => void };
+  (w.requestIdleCallback ?? ((cb: () => void) => setTimeout(cb, 1500)))(() => void loadRecorded());
+}
+
+let current: HTMLAudioElement | null = null;
+let ticket = 0;
+
+function speakNow(text: string, opts: SpeakOpts, mine: number) {
+  if (mine !== ticket) return; // stopped or replaced while the list was loading
+  const key = voiceKey(text, opts.accent ?? "en-GB");
+  if (!recorded?.has(key) || typeof Audio === "undefined") {
+    browserSpeak(text, opts);
+    return;
+  }
+  const a = new Audio(`/voice/${key}.mp3`);
+  a.playbackRate = opts.rate ?? 1;
+  current = a;
+  let fellBack = false;
+  const fallBack = () => {
+    if (fellBack || current !== a || mine !== ticket) return;
+    fellBack = true;
+    current = null;
+    browserSpeak(text, opts);
+  };
+  a.onended = () => {
+    if (current === a) current = null;
+    opts.onEnd?.();
+  };
+  a.onerror = fallBack;
+  a.play().catch((e: Error) => {
+    if (e?.name !== "AbortError") fallBack();
+  });
+}
+
+export function speak(text: string, opts: SpeakOpts = {}) {
+  stopSpeaking();
+  if (!voiceText(text)) return false;
+  const mine = ++ticket;
+  if (recorded) speakNow(text, opts, mine);
+  else void loadRecorded().then(() => speakNow(text, opts, mine));
+  return typeof Audio !== "undefined" || typeof speechSynthesis !== "undefined";
+}
+
 /** Stop any reading. */
 export function stopSpeaking() {
+  ticket++;
+  if (current) {
+    current.pause();
+    current = null;
+  }
   if (typeof speechSynthesis !== "undefined") speechSynthesis.cancel();
 }
 
@@ -101,7 +166,7 @@ export function ListenBar({ text }: { text: string }) {
     setSupported(typeof speechSynthesis !== "undefined");
     return () => {
       alive.current = false;
-      if (typeof speechSynthesis !== "undefined") speechSynthesis.cancel();
+      stopSpeaking();
     };
   }, []);
 

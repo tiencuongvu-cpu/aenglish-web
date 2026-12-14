@@ -6,12 +6,13 @@ import QuestionGroup from "./QuestionGroup";
 import { BandBadge, TypeBars } from "./bits";
 import { numbersOf } from "@/lib/ielts-tests/marking";
 import { LOCAL_KEY, type AttemptRow, type TestResult } from "@/lib/ielts-tests/result";
+import { saveMockPart } from "@/lib/ielts-tests/mock-store";
 import type { MarkedQuestion, Test } from "@/lib/ielts-tests/types";
 
 import type { PartAudio } from "@/lib/ielts-tests/audio";
 export type { PartAudio };
 
-type Props = { test: Test; audio?: PartAudio[]; minutes: number; reviewId?: string };
+type Props = { test: Test; audio?: PartAudio[]; minutes: number; reviewId?: string; mock?: string };
 
 const fmt = (s: number) => `${Math.floor(Math.max(0, s) / 60)}:${String(Math.floor(Math.max(0, s) % 60)).padStart(2, "0")}`;
 const flat = (s: string) => s.replace(/[’‘]/g, "'").toLowerCase();
@@ -38,7 +39,7 @@ function readLocal(): AttemptRow[] {
   }
 }
 
-export default function TestRunner({ test, audio, minutes, reviewId }: Props) {
+export default function TestRunner({ test, audio, minutes, reviewId, mock }: Props) {
   const reading = test.skill === "reading";
   const blocks = reading ? test.passages : test.parts;
   const draftKey = `aenglish.tests.draft.${test.id}`;
@@ -81,6 +82,7 @@ export default function TestRunner({ test, audio, minutes, reviewId }: Props) {
             localStorage.setItem(LOCAL_KEY, JSON.stringify([row, ...readLocal()].slice(0, 100)));
             localStorage.removeItem(draftKey);
           } catch {}
+          if (mock) saveMockPart(mock, test.skill, { band: r.band, href: `/tests/${test.skill}/${test.id}?review=${row.id}`, at: row.created_at, detail: `${r.score}/${r.total} correct` });
         }
         window.scrollTo({ top: 0, behavior: "smooth" });
       } catch (e) {
@@ -90,7 +92,7 @@ export default function TestRunner({ test, audio, minutes, reviewId }: Props) {
         setBusy(false);
       }
     },
-    [test.skill, test.id, draftKey],
+    [test.skill, test.id, draftKey, mock],
   );
 
   // Load a saved draft, or the attempt being reviewed.
@@ -334,7 +336,11 @@ export default function TestRunner({ test, audio, minutes, reviewId }: Props) {
               </p>
               {!reviewId && !result.saved && <p className="mt-1 text-sm text-mute">Saved on this device.</p>}
               <div className="mt-3 flex flex-wrap gap-2">
-                <button type="button" className="btn-ghost" onClick={restart}>Try this test again</button>
+                {mock ? (
+                  <Link href={`/tests/mock/${mock}`} className="btn btn-accent">Back to your mock test</Link>
+                ) : (
+                  <button type="button" className="btn-ghost" onClick={restart}>Try this test again</button>
+                )}
                 <Link href="/tests/progress" className="btn">My test progress</Link>
               </div>
             </div>

@@ -63,7 +63,7 @@ export async function POST(req: Request) {
     if (r.engine !== "ai") return bad("The AI examiner is still busy. Please try again in a few minutes.", 503);
     await admin.from("speaking_attempts").update({ ...r.bands, overall: r.overall, feedback: r.feedback, engine: r.engine, model: r.model ?? null }).eq("id", att.id);
     after(() => refreshSummary(user.id).catch((e) => console.error("Summary:", (e as Error).message)));
-    return NextResponse.json({ id: att.id, engine: r.engine });
+    return NextResponse.json({ id: att.id, engine: r.engine, overall: r.overall });
   }
 
   const mode = body.mode;
@@ -128,5 +128,5 @@ export async function POST(req: Request) {
   if (assignmentId)
     await handIn(admin, { assignmentId, userId: user.id, path: `/speaking/attempts/${row.id}`, overall: r.overall, text: answers.map((a, i) => `${i + 1}. ${a.q}\n${a.transcript}`).join("\n\n") });
   after(() => refreshSummary(user.id).catch((e) => console.error("Summary:", (e as Error).message)));
-  return NextResponse.json({ id: row.id, engine: r.engine });
+  return NextResponse.json({ id: row.id, engine: r.engine, overall: r.overall });
 }

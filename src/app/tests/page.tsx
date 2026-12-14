@@ -5,6 +5,7 @@ import SiteHeader from "@/components/SiteHeader";
 import { RecentTests } from "@/components/tests/History";
 import { LISTENING_TESTS, READING_TESTS } from "@/lib/ielts-tests";
 import { listeningMinutes } from "@/lib/ielts-tests/audio";
+import { MOCK_TESTS } from "@/lib/ielts-tests/mock";
 
 export const metadata = {
   title: "IELTS Academic Reading and Listening practice tests",
@@ -30,6 +31,7 @@ export default async function TestsHub() {
               <div className="mt-6 flex flex-wrap gap-3">
                 <a href="#listening" className="btn btn-accent btn-lg">Listening tests</a>
                 <a href="#reading" className="btn btn-white btn-lg">Reading tests</a>
+                <a href="#mock" className="btn btn-white btn-lg">Full mock test</a>
               </div>
             </div>
             <div className="rounded-3xl bg-white p-5 text-ink">
@@ -69,6 +71,21 @@ export default async function TestsHub() {
                 <p className="mt-1 font-display text-2xl font-extrabold">📖 {t.title}</p>
                 <ol className="mt-2 list-decimal space-y-0.5 pl-5 text-sm text-ink-2">{t.topics.map((x) => <li key={x}>{x}</li>)}</ol>
                 <span className="btn mt-4">Start the test</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        <section id="mock" className="container-x scroll-mt-24 pb-12">
+          <p className="eyebrow">Listening + Reading + Writing + Speaking</p>
+          <h2 className="h2 mt-1">Full mock tests</h2>
+          <p className="mt-1 max-w-2xl text-ink-2">The whole IELTS Academic test in the real order, with the real timing. Writing and Speaking are marked by the AI examiner, and you get an overall band at the end.</p>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2">
+            {MOCK_TESTS.map((m) => (
+              <Link key={m.id} href={`/tests/mock/${m.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">
+                <p className="text-sm font-bold text-mute">4 skills · about 2 hours 45 minutes</p>
+                <p className="mt-1 font-display text-2xl font-extrabold">🏁 {m.title}</p>
+                <span className="btn btn-accent mt-4">Open the mock test</span>
               </Link>
             ))}
           </div>

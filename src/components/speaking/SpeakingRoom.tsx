@@ -1,9 +1,11 @@
 "use client";
 
+import { saveMockPart } from "@/lib/ielts-tests/mock-store";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { speak, stopSpeaking } from "@/components/Speak";
+import { part2Intro, START_LONG_TURN } from "@/lib/speaking/examiner";
 import { useLongRecorder, type Recording } from "./useLongRecorder";
 
 export type RoomStep = { part: 1 | 2 | 3; q: string; card?: { title: string; cue: string; points: string[]; explain: string } };
@@ -16,7 +18,7 @@ const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "
 const words = (s: string) => (s.match(/[A-Za-z0-9][A-Za-z0-9'’\-%.,]*/g) ?? []).length;
 const PART_NAME = { 1: "Part 1 · Interview", 2: "Part 2 · Long turn", 3: "Part 3 · Discussion" } as const;
 
-export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentId = null, loginHref }: { mode: "part1" | "part23" | "mock"; setId: string; steps: RoomStep[]; signedIn: boolean; assignmentId?: string | null; loginHref: string }) {
+export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentId = null, loginHref, mockTest }: { mode: "part1" | "part23" | "mock"; setId: string; steps: RoomStep[]; signedIn: boolean; assignmentId?: string | null; loginHref: string; mockTest?: string }) {
   const router = useRouter();
   const [started, setStarted] = useState(false);
   const [i, setI] = useState(0);
@@ -56,7 +58,7 @@ export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentI
     if (!started) return;
     setTyping(false);
     setTyped("");
-    if (voiceOn) speak(step.card ? `Now I'm going to give you a topic, and I'd like you to talk about it for one to two minutes. ${step.card.cue}` : step.q, { rate: 0.95 });
+    if (voiceOn) speak(step.card ? part2Intro(step.card.cue) : step.q, { rate: 0.95 });
     top.current?.scrollIntoView({ behavior: "smooth", block: "start" });
     return () => stopSpeaking();
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -67,7 +69,7 @@ export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentI
     if (prep == null) return;
     if (prep <= 0) {
       setPrep(null);
-      if (voiceOn) speak("All right. Remember you have one to two minutes for this. Please start speaking now.", { rate: 0.95, onEnd: () => void rec.start() });
+      if (voiceOn) speak(START_LONG_TURN, { rate: 0.95, onEnd: () => void rec.start() });
       else void rec.start();
       return;
     }
@@ -112,8 +114,13 @@ export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentI
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ action: "mark", mode, setId, assignmentId, answers: answers.map((a) => ({ transcript: a?.transcript ?? "", seconds: a?.seconds ?? 0, long_pauses: a?.long_pauses ?? 0, conf: a?.conf ?? null, typed: a?.typed ?? false })) }),
       });
-      const data = (await res.json()) as { id?: string; error?: string };
+      const data = (await res.json()) as { id?: string; overall?: number | null; error?: string };
       if (!res.ok || !data.id) throw new Error(data.error ?? "Something went wrong. Please try again.");
+      if (mockTest && data.id && typeof data.overall === "number") {
+        saveMockPart(mockTest, "speaking", { band: data.overall, href: `/speaking/attempts/${data.id}`, at: new Date().toISOString() });
+        router.push(`/tests/mock/${mockTest}`);
+        return;
+      }
       router.push(`/speaking/attempts/${data.id}`);
     } catch (e) {
       setError((e as Error).message);

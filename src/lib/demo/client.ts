@@ -19,12 +19,14 @@ import {
 } from "./fixtures";
 
 type Row = Record<string, unknown>;
+const DEMO_STUDENT_EMAILS: Record<string, string> = { minhanh: "minhanh.nguyen@example.com", ducthang: "thang.tran@example.com" };
 const HOUR = 3600_000;
 const iso = (hoursFromNow: number) => new Date(Date.now() + hoursFromNow * HOUR).toISOString();
 
 function db(): Record<string, Row[]> {
   return {
-    profiles: FX_PROFILES.map((p) => ({ ...p, created_at: iso(-24 * 20) })),
+    // Demo only: two username students also have an email address, so the weekly story email can be tried.
+    profiles: FX_PROFILES.map((p) => ({ ...p, email: p.email ?? DEMO_STUDENT_EMAILS[p.username ?? ""] ?? null, created_at: iso(-24 * 20) })),
     classes: FX_CLASSES.map((c) => ({ ...c, created_at: iso(-24 * 20) })),
     class_members: FX_MEMBERS.map((m) => ({ ...m, joined_at: iso(-24 * 19) })),
     materials: FX_MATERIALS.map((m) => ({
@@ -77,6 +79,9 @@ function db(): Record<string, Row[]> {
     site_settings: [],
     ielts_items: [],
     class_emails: [],
+    // Weekly story email: three students turned it on (one has no email address, so two would get it).
+    email_prefs: ["minhanh", "ducthang", "quocbao"].map((u) => ({ student_id: FX_PROFILES.find((p) => p.username === u)!.id, weekly: true, updated_at: iso(-24 * 3) })),
+    story_emails: [],
     messages: [
       { id: "dm000000-0000-4000-8000-000000000001", name: "Hoàng Thị Lan", email: "lan.parent@example.com", topic: "course", body: "Hello, my son is in grade 8 and got 6/12 on your level check. Is there an A2 or B1 class at the weekend? Thank you.", handled: false, created_at: iso(-5) },
       { id: "dm000000-0000-4000-8000-000000000002", name: "Đỗ Minh Quân", email: "quan.do@example.com", topic: "level", body: "I scored 6.0 in IELTS last year and want 7.0 by summer. Which class should I join?", handled: false, created_at: iso(-30) },
@@ -163,7 +168,7 @@ function demoPens(): Row[] {
 }
 
 /** Primary keys, for upserts and new rows. */
-const PK: Record<string, string> = { lesson_results: "student_id,slug", study_log: "student_id,day,kind,ref", pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id" };
+const PK: Record<string, string> = { lesson_results: "student_id,slug", study_log: "student_id,day,kind,ref", pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id", email_prefs: "student_id" };
 
 // relation name -> [table, local key, foreign key, one|many]
 const REL: Record<string, Record<string, [string, string, string, "one" | "many"]>> = {
@@ -222,7 +227,10 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
   switch (table) {
     case "messages":
     case "post_views":
+    case "story_emails":
       return false;
+    case "email_prefs":
+      return row.student_id === uid;
     case "ielts_items":
       return row.published === true;
     case "class_emails":
@@ -506,7 +514,9 @@ export function demoData() {
 
 export function createDemoClient(uid: string | null) {
   const data = demoData();
-  const user = uid && uid !== SERVICE_UID ? { id: uid, email: (data.profiles.find((p) => p.id === uid)?.email as string) ?? `${uid}@demo` } : null;
+  const me = uid && uid !== SERVICE_UID ? data.profiles.find((p) => p.id === uid) : undefined;
+  // Same address as auth.admin.getUserById below: username accounts get the internal student address.
+  const user = uid && uid !== SERVICE_UID ? { id: uid, email: (me?.email as string) ?? (me?.username ? `${me.username}@students.aenglish.online` : `${uid}@demo`) } : null;
   return {
     from: (table: string) => new Query(data, table, uid),
     rpc: async (name: string, args: Record<string, unknown>) => {

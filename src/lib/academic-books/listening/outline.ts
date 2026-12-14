@@ -1,5 +1,11 @@
 /** Academic IELTS Listening: the full plan of the book. */
 import type { BookOutline, LangChapterBody, OutlineChapter } from "../types";
+import { ROUTE } from "./ch17-route";
+import { ERRORS } from "./ch16-errors";
+import { PART4 } from "./ch15-part4";
+import { PART3 } from "./ch14-part3";
+import { PART2 } from "./ch13-part2";
+import { PART1 } from "./ch12-part1";
 import { SENTENCES } from "./ch11-sentences";
 import { MAPS } from "./ch10-maps";
 import { MATCHING } from "./ch09-matching";
@@ -87,10 +93,10 @@ export const LISTENING: BookOutline = {
       blurb: "What each part sounds like, and how to manage it from start to finish.",
       tint: true,
       chapters: [
-        ch(12, "Part 1: an everyday conversation", "Two speakers, personal details and practical arrangements.", [["L-20", "Managing Part 1"]]),
-        ch(13, "Part 2: a talk in a social context", "One speaker giving information about a place, a service or an event.", [["L-21", "Managing Part 2"]]),
-        ch(14, "Part 3: an academic discussion", "Two to four speakers discussing a study task, with opinions and agreement.", [["L-22", "Managing Part 3"]]),
-        ch(15, "Part 4: an academic lecture", "One speaker, an academic topic, ten answers and no pause.", [["L-23", "Managing Part 4"]]),
+        ch(12, "Part 1: an everyday conversation", "Two speakers, personal details and practical arrangements.", [["L-20", "Managing Part 1"]], PART1),
+        ch(13, "Part 2: a talk in a social context", "One speaker giving information about a place, a service or an event.", [["L-21", "Managing Part 2"]], PART2),
+        ch(14, "Part 3: an academic discussion", "Two to four speakers discussing a study task, with opinions and agreement.", [["L-22", "Managing Part 3"]], PART3),
+        ch(15, "Part 4: an academic lecture", "One speaker, an academic topic, ten answers and no pause.", [["L-23", "Managing Part 4"]], PART4),
       ],
     },
     {
@@ -99,8 +105,8 @@ export const LISTENING: BookOutline = {
       title: "The last marks",
       blurb: "The errors that separate 37 from 40, and your plan from 6.5 to 9.",
       chapters: [
-        ch(16, "Twelve errors that cost Band 9", "A checklist of the mistakes that stop strong listeners at 8 or 8.5.", [["L-24", "Twelve errors that cost Band 9"]]),
-        ch(17, "Your route to Band 9", "A six-week plan, and how to use the site's tests and the other five books.", [["L-25", "A six-week plan from 6.5 to 9"], ["L-26", "Using the tests and the rest of the series"]]),
+        ch(16, "Twelve errors that cost Band 9", "A checklist of the mistakes that stop strong listeners at 8 or 8.5.", [["L-24", "Twelve errors that cost Band 9"]], ERRORS),
+        ch(17, "Your route to Band 9", "A six-week plan, and how to use the site's tests and the other five books.", [["L-25", "A six-week plan from 6.5 to 9"], ["L-26", "Using the tests and the rest of the series"]], ROUTE),
       ],
     },
   ],

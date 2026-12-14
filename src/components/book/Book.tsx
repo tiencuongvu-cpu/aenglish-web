@@ -4,12 +4,13 @@ import { LogoMark } from "@/components/Logo";
 import { speakingProof, writingProof } from "@/lib/band-proof";
 import { allUnits, bookCounts, unitTitle, VOLUME_TITLE, type BookVolume, type Chapter, type Part, type Unit, type WUnit } from "@/lib/book/build";
 import * as C from "@/lib/book/content";
+import { introText, volumeImprint, volumeSubtitle } from "@/lib/book/intro";
 import { ANSWER_METHODS, BAND9_HABITS, SPEAK_DESCRIPTORS, SPEAK_FOCUS, SPEAK_RULES, VN_TIPS } from "@/lib/speaking/rubric";
 import { SPEAK_CRITERIA, SPEAK_LABEL, STOPIC_LABEL, SPEAK_TOPICS } from "@/lib/speaking/types";
 import { TYPE_GUIDE } from "@/lib/writing/guide";
 import { CALIBRATION, CRITERION_FOCUS, DESCRIPTORS, EXAMINER_RULES, PARAGRAPH_METHOD, THINKING_STEPS } from "@/lib/writing/rubric";
 import { CRITERIA, CRITERION_LABEL, TYPE_LABEL, WRITING_TOPICS } from "@/lib/writing/types";
-import { Box, Chips, PageNo, pageName, Panel, ProofTable, SecTitle, TONE_ICON, type Tone, type Pages } from "./parts";
+import { Box, Chips, PageNo, pageName, Panel, ProofTable, SecTitle, TONE_ICON, type Pages } from "./parts";
 import { Part1Unit, Part2Unit, WritingUnit } from "./units";
 
 type Ctx = { pages: Pages; vol: BookVolume; parts: Part[] };
@@ -48,7 +49,7 @@ function Cover({ vol }: { vol: BookVolume }) {
           <br />
           <span>{VOLUME_TITLE[vol]}</span>
         </p>
-        <p className="bk-cover-sub">{C.BOOK.subtitle}</p>
+        <p className="bk-cover-sub">{volumeSubtitle(vol)}</p>
         <ul className="bk-cover-facts">
           {vol !== "speaking" && <li><strong>{n.task1 + n.task2}</strong> Writing questions<br />{n.task1} Task 1 · {n.task2} Task 2</li>}
           {vol !== "writing" && <li><strong>{n.part1 + n.part2}</strong> Speaking sets<br />{n.part1} Part 1 · {n.part2} Part 2 + 3</li>}
@@ -74,18 +75,6 @@ function Cover({ vol }: { vol: BookVolume }) {
   );
 }
 
-const COLOUR_KEY: [Tone, string, string][] = [
-  ["try", "Try it first", "Your turn: do the task before you read on."],
-  ["think", "Before you write / How to answer", "How a strong candidate thinks about the question."],
-  ["plan", "The plan", "Overview or position, and the job of every paragraph."],
-  ["exam", "Examiner's commentary", "Why the answer is Band 9 on each criterion."],
-  ["grammar", "Grammar in use", "Structures from the model, quoted, with why they work."],
-  ["vocab", "Precise vocabulary", "Less common words with simple meanings."],
-  ["colloc", "Collocations and phrases", "Word partnerships to reuse in your own answers."],
-  ["idiom", "Idiomatic language", "Natural idioms, with their meaning."],
-  ["learn", "Sentences to learn", "Whole sentences worth memorising."],
-  ["trap", "The trap", "The mistake that holds most candidates back."],
-];
 
 function TitlePage({ vol }: { vol: BookVolume }) {
   return (
@@ -95,7 +84,7 @@ function TitlePage({ vol }: { vol: BookVolume }) {
         <p className="bk-tp-title">
           {C.BOOK.title} {VOLUME_TITLE[vol]}
         </p>
-        <p className="bk-tp-sub">{C.BOOK.subtitle}</p>
+        <p className="bk-tp-sub">{volumeSubtitle(vol)}</p>
         <p className="bk-tp-author">{C.BOOK.author}</p>
         <p className="bk-tp-link">
           <a href="#contents">Contents →</a>
@@ -103,7 +92,7 @@ function TitlePage({ vol }: { vol: BookVolume }) {
       </div>
       <div className="bk-imprint">
         <p className="bk-tp-ed">{C.BOOK.edition}</p>
-        {C.IMPRINT.map((x, i) => (
+        {volumeImprint(vol).map((x, i) => (
           <p key={i}>{x}</p>
         ))}
       </div>
@@ -132,7 +121,7 @@ function Contents({ pages, parts, vol }: Ctx) {
         <TocLine pages={pages} id="appx" label="Appendices" part />
         <TocLine pages={pages} id="appx-a" label="A  Language bank" strong />
         <TocLine pages={pages} id="appx-b" label="B  Topic vocabulary" strong />
-        <TocLine pages={pages} id="appx-c" label="C  Self-check lists and progress tracker" strong />
+        <TocLine pages={pages} id="appx-c" label={vol === "speaking" ? "C  Self-check list and progress tracker" : "C  Self-check lists and progress tracker"} strong />
         <TocLine pages={pages} id="appx-d" label="D  Question index by topic" strong />
       </ol>
       {vol === "complete" && <p className="bk-toc-note">Each chapter opens with a guide to the task type and a question finder listing every unit with its page.</p>}
@@ -157,14 +146,15 @@ function TocLine({ pages, id, label, strong, indent, part, sub }: { pages: Pages
 
 function Intro({ vol }: { vol: BookVolume }) {
   const n = bookCounts();
+  const t = introText(vol, n);
   return (
     <div style={{ page: pageName("intro") }}>
       <section className="bk-chapter">
         <h2 className="bk-ch-title bk-ch-title-plain" id="intro">
           Introduction
         </h2>
-        <p className="bk-lead">{C.WELCOME[0]}</p>
-        {C.WELCOME.slice(1).map((x, i) => (
+        <p className="bk-lead">{t.welcome[0]}</p>
+        {t.welcome.slice(1).map((x, i) => (
           <p key={i}>{x}</p>
         ))}
         <div className="bk-stats">
@@ -183,9 +173,9 @@ function Intro({ vol }: { vol: BookVolume }) {
         </div>
         <SecTitle>Who this book is for</SecTitle>
         <div className="bk-three">
-          {C.AUDIENCE.map(([h, t]) => (
+          {t.audience.map(([h, x]) => (
             <Box key={h} tone="grey" title={h}>
-              <p>{t}</p>
+              <p>{x}</p>
             </Box>
           ))}
         </div>
@@ -195,10 +185,10 @@ function Intro({ vol }: { vol: BookVolume }) {
         <h3 className="bk-h3" id="intro-use">
           How to use this book
         </h3>
-        <p>Every question in the book is a self-contained unit that starts on a new page. Each unit is built the same way, so you always know where to look:</p>
+        <p>{t.featureIntro}</p>
         <table className="bk-key">
           <tbody>
-            {C.FEATURE_KEY.map(([k, v]) => (
+            {t.featureKey.map(([k, v]) => (
               <tr key={k}>
                 <th>{k}</th>
                 <td>{v}</td>
@@ -212,7 +202,7 @@ function Intro({ vol }: { vol: BookVolume }) {
         <SecTitle>The colour key</SecTitle>
         <p>Every kind of box has its own colour, everywhere in the book, so you can find what you need at a glance.</p>
         <div className="bk-key-grid">
-          {COLOUR_KEY.map(([tone, name, text]) => (
+          {t.colourKey.map(([tone, name, text]) => (
             <div key={tone} className={`bk-keychip bk-t-${tone}`}>
               <span className="bk-panel-icon" aria-hidden="true">{TONE_ICON[tone]}</span>
               <span>
@@ -222,11 +212,11 @@ function Intro({ vol }: { vol: BookVolume }) {
             </div>
           ))}
         </div>
-        <SecTitle>Six habits of learners who improve fast</SecTitle>
+        <SecTitle>{t.habitsTitle}</SecTitle>
         <ol className="bk-steps">
-          {C.ACTIVE_STUDY.map(([h, t]) => (
+          {t.activeStudy.map(([h, x]) => (
             <li key={h}>
-              <strong>{h}.</strong> {t}
+              <strong>{h}.</strong> {x}
             </li>
           ))}
         </ol>
@@ -234,7 +224,7 @@ function Intro({ vol }: { vol: BookVolume }) {
 
       <section className="bk-chapter bk-newpage">
         <SecTitle>Study routes</SecTitle>
-        {C.STUDY_PLANS.map((pl) => (
+        {t.studyPlans.map((pl) => (
           <div key={pl.name} className="bk-avoid bk-plan-route">
             <p className="bk-route-name">
               {pl.name} <span>{pl.who}</span>
@@ -267,7 +257,7 @@ function Intro({ vol }: { vol: BookVolume }) {
           </thead>
           <tbody>
             {C.TEST_AT_A_GLANCE.map(([a, b, c]) => (
-              <tr key={a} className={a === "Writing" || a === "Speaking" ? "bk-row-hi" : ""}>
+              <tr key={a} className={(a === "Writing" && vol !== "speaking") || (a === "Speaking" && vol !== "writing") ? "bk-row-hi" : ""}>
                 <th>{a}</th>
                 <td>{b}</td>
                 <td>{c}</td>
@@ -277,7 +267,7 @@ function Intro({ vol }: { vol: BookVolume }) {
         </table>
         <SecTitle>How the scores work</SecTitle>
         <ul className="bk-bullets">
-          {C.SCORE_NOTES.map((x, i) => (
+          {t.scoreNotes.map((x, i) => (
             <li key={i}>{x}</li>
           ))}
         </ul>
@@ -285,21 +275,60 @@ function Intro({ vol }: { vol: BookVolume }) {
         <table className="bk-key bk-ladder">
           <thead>
             <tr>
-              <th>Band</th>
-              <th>Writing</th>
-              <th>Speaking</th>
+              {t.ladderHead.map((h) => (
+                <th key={h}>{h}</th>
+              ))}
             </tr>
           </thead>
           <tbody>
-            {C.BAND_LADDER.map(([b, w, s]) => (
+            {t.ladder.map(([b, ...cells]) => (
               <tr key={b}>
                 <th className="bk-band-cell">{b}</th>
-                <td>{w}</td>
-                <td>{s}</td>
+                {cells.map((x, i) => (
+                  <td key={i}>{x}</td>
+                ))}
               </tr>
             ))}
           </tbody>
         </table>
+        {t.band8vs9 && (
+          <div className="bk-avoid">
+            <SecTitle>{t.band8vs9.title}</SecTitle>
+            <p>{t.band8vs9.lead}</p>
+            <table className="bk-key bk-key-tight">
+              <thead>
+                <tr>
+                  <th>Criterion</th>
+                  <th>Band 8</th>
+                  <th>Band 9</th>
+                </tr>
+              </thead>
+              <tbody>
+                {t.band8vs9.rows.map(([c, b8, b9]) => (
+                  <tr key={c}>
+                    <th>{c}</th>
+                    <td>{b8}</td>
+                    <td>{b9}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+        <div className="bk-avoid">
+          <SecTitle>{t.series.title}</SecTitle>
+          <p>{t.series.lead}</p>
+          <table className="bk-key bk-key-tight">
+            <tbody>
+              {t.series.rows.map(([b, x]) => (
+                <tr key={b}>
+                  <th>{b}</th>
+                  <td>{x}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </section>
     </div>
   );
@@ -856,6 +885,7 @@ function Checklist({ groups }: { groups: { crit: string; items: string[] }[] }) 
 }
 
 function Appendices({ pages, parts, vol }: Ctx) {
+  const t = introText(vol, bookCounts());
   const units = allUnits(parts);
   const writing = units.filter((u): u is WUnit => u.kind === "w");
   const speaking = units.filter((u) => u.kind !== "w");
@@ -874,26 +904,43 @@ function Appendices({ pages, parts, vol }: Ctx) {
         <h2 className="bk-ch-title bk-ch-title-plain" id="appx-a">
           A · Language bank
         </h2>
-        <SecTitle>Linking ideas: written and spoken</SecTitle>
+        <SecTitle>{vol === "complete" ? "Linking ideas: written and spoken" : vol === "writing" ? "Linking ideas in writing" : "Linking ideas in speech"}</SecTitle>
         <table className="bk-key bk-key-tight">
           <thead>
             <tr>
               <th>Job</th>
-              <th>In writing</th>
-              <th>In speaking</th>
+              {vol !== "speaking" && <th>{vol === "complete" ? "In writing" : "Useful linkers"}</th>}
+              {vol !== "writing" && <th>{vol === "complete" ? "In speaking" : "Useful markers"}</th>}
             </tr>
           </thead>
           <tbody>
             {C.LINKING_BANK.map(([j, w, s]) => (
               <tr key={j}>
                 <th>{j}</th>
-                <td>{w}</td>
-                <td>{s}</td>
+                {vol !== "speaking" && <td>{w}</td>}
+                {vol !== "writing" && <td>{s}</td>}
               </tr>
             ))}
           </tbody>
         </table>
-        <p className="bk-note">Linking words are tools, not decoration. Band 9 writers use them only where the logic needs signposting and rely on reference words (this, such, these, the former) for the rest.</p>
+        <p className="bk-note">{t.linkingNote}</p>
+        {vol === "speaking" && (
+          <div className="bk-avoid">
+            <SecTitle>Spoken toolkit</SecTitle>
+            <div className="bk-lang-grid">
+              {C.SPOKEN_TOOLKIT.map((g) => (
+                <div key={g.group}>
+                  <p className="bk-mini-h">{g.group}</p>
+                  <ul className="bk-list-tight">
+                    {g.items.map((x) => (
+                      <li key={x}>{x}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
         {vol !== "speaking" && (
           <div className="bk-avoid">
             <SecTitle>Task 1 data language</SecTitle>
@@ -944,9 +991,9 @@ function Appendices({ pages, parts, vol }: Ctx) {
 
       <section className="bk-chapter bk-newpage">
         <h2 className="bk-ch-title bk-ch-title-plain" id="appx-c">
-          C · Self-check lists and progress tracker
+          C · {vol === "speaking" ? "Self-check list" : "Self-check lists"} and progress tracker
         </h2>
-        <p>Use these after every answer you write or record. Tick only what you can prove with a sentence from your answer.</p>
+        <p>{vol === "writing" ? "Use these after every answer you write. Tick only what you can prove with a sentence from your answer." : vol === "speaking" ? "Use this after every answer you record. Listen back and tick only what you can prove with a sentence from your recording." : "Use these after every answer you write or record. Tick only what you can prove with a sentence from your answer."}</p>
         {vol !== "speaking" && (
           <>
             <h3 className="bk-h3">Writing Task 1</h3>
@@ -1034,21 +1081,18 @@ function IndexGroup({ label, units, pages, sub }: { label: string; units: Unit[]
 }
 
 function BackCover({ vol }: { vol: BookVolume }) {
-  const n = bookCounts();
+  const t = introText(vol, bookCounts());
   return (
     <section className="bk-back">
       <div>
         <p className="bk-cover-kicker">Aenglish · IELTS Academic</p>
-        <p className="bk-back-title">Understand why a Band 9 answer works. Then write and speak like one.</p>
+        <p className="bk-back-title">{t.backTitle}</p>
         <ul className="bk-back-list">
-          {vol !== "speaking" && <li>{n.task1 + n.task2} original Writing questions: every Task 1 visual type and every Task 2 essay type, organised by topic</li>}
-          {vol !== "writing" && <li>{n.part1} Part 1 topics and {n.part2} Part 2 cue cards with Part 3 discussions</li>}
-          <li>A plan and two different Band 9 models for every question</li>
-          <li>An examiner&apos;s commentary on all four criteria for every model</li>
-          <li>&lsquo;Language to remember&rsquo; panels: grammar, vocabulary, collocations and idioms in context</li>
-          <li>Guides to every task type, band descriptors in plain English, study routes and checklists</li>
+          {t.backList.map((x) => (
+            <li key={x}>{x}</li>
+          ))}
         </ul>
-        <p className="bk-back-note">Practise every question online with strict AI marking at aenglish.online/writing and aenglish.online/speaking.</p>
+        <p className="bk-back-note">{t.backNote}</p>
       </div>
       <div className="bk-back-foot">
         <span className="bk-back-brand">

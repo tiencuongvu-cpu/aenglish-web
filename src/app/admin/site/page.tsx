@@ -3,11 +3,14 @@ import SettingsForm from "@/components/admin/SettingsForm";
 import ConfirmButton from "@/components/ConfirmButton";
 import { requireRole } from "@/lib/auth";
 import { getSettings, type Settings } from "@/lib/content/settings";
+import { LISTENING_TESTS, READING_TESTS } from "@/lib/ielts-tests";
+import { MOCK_TESTS } from "@/lib/ielts-tests/mock";
 import { resetSetting } from "../actions";
 
 export const metadata = { title: "Site text" };
 
 const SECTIONS: [keyof Settings, string, string, string][] = [
+  ["promo", "Top page advertisement", "The big banner at the very top of the home page. Write it with AI or by hand, check the preview, then Save. Untick “Show the banner” to hide it.", "/"],
   ["home", "Home page", "The announcement bar, headline and moving ticker at the top of the home page.", "/"],
   ["word", "Word of the week", "The green card next to this week's story on the home page.", "/#this-week"],
   ["faq", "Questions and answers", "The “Good to know” questions at the bottom of the home page.", "/#faq"],
@@ -56,7 +59,7 @@ export default async function SiteText({ searchParams }: { searchParams: Promise
               )}
             </div>
           </div>
-          <SettingsForm key={`${key}-${reset}`} sectionKey={key} initial={settings[key]} isDefault={!changed.has(key)} />
+          <SettingsForm key={`${key}-${reset}`} sectionKey={key} initial={settings[key]} isDefault={!changed.has(key)} promoStats={key === "promo" ? { reading: READING_TESTS.length, listening: LISTENING_TESTS.length, mock: MOCK_TESTS.length } : undefined} />
         </section>
       ))}
     </>

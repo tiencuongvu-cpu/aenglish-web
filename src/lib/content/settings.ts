@@ -21,8 +21,25 @@ export type LoopStep = { n: string; t: string; d: string; c: string };
 export type TestQ = { q: string; o: string[]; a: number };
 export type Contact = { email: string; hours: string; replyTime: string };
 export type GameSettings = { enabled: boolean; launcher: boolean; dailyLimit: number; pigName: string };
+/** The big advertisement at the very top of the home page (Admin > Site text > Top page advertisement). */
+export type Promo = {
+  enabled: boolean;
+  badge: string;
+  title: string;
+  highlight: string;
+  text: string;
+  points: string[];
+  ctaLabel: string;
+  ctaHref: string;
+  cta2Label: string;
+  cta2Href: string;
+  theme: "blue" | "dark" | "yellow";
+  showCard: boolean;
+  showStats: boolean;
+};
 
 export type Settings = {
+  promo: Promo;
   home: HomeText;
   faq: Faq;
   word: Word;
@@ -36,6 +53,21 @@ export type Settings = {
 const clone = <T,>(v: T): T => JSON.parse(JSON.stringify(v));
 
 export const DEFAULT_SETTINGS: Settings = {
+  promo: {
+    enabled: true,
+    badge: "New · Free for members",
+    title: "Free IELTS Academic tests, marked in seconds",
+    highlight: "marked in seconds",
+    text: "Take full Reading and Listening tests with real exam timing. The moment you finish, you get your band score, and every answer is explained with the exact words in the passage or recording.",
+    points: ["Instant band score for every test", "Every answer explained, word for word", "Your progress on one dashboard"],
+    ctaLabel: "Start a free test",
+    ctaHref: "/tests",
+    cta2Label: "Not a member? Join free",
+    cta2Href: "/join",
+    theme: "blue",
+    showCard: true,
+    showStats: true,
+  },
   home: {
     announcement: "",
     chip: "CEFR A1 to C2 · Two new lessons every week",

@@ -72,7 +72,7 @@ export function systemPrompt(task: 1 | 2) {
 # HOW TO MARK (follow these steps in order)
 1. Read the task and, for Task 1, the data. Identify what a complete answer must contain (${task === 1 ? "an overview of the main trends/differences/stages, and the key features supported by accurate data" : "every part of the question, a clear position from start to end, and relevant, extended, supported ideas"}).
 2. Read the whole response once without judging. Note its paragraphs and the main idea of each.
-3. Mark each of the four criteria SEPARATELY with a whole band from 0 to 9. For each criterion start at Band 9 and move down until the response matches ALL the positive features of a band and NONE of the features that would limit it. Use "best fit" and the calibration notes below.
+3. Mark each of the four criteria SEPARATELY with a whole band from 0 to 9. For each criterion, find the band description that fits the response best overall, then check the bands just above and just below before you decide. Use the calibration notes below.
 4. Check the hard rules below (overview, position, word count, relevance, accuracy). A limiting feature caps that criterion.
 5. Only then write the feedback.
 
@@ -84,11 +84,12 @@ ${EXAMINER_RULES[task].map((r) => `- ${r}`).join("\n")}
 
 # CALIBRATION
 ${CALIBRATION.map((r) => `- ${r}`).join("\n")}
-- Be a STRICT, demanding senior examiner, the kind whose marks are never later raised on appeal. When a criterion sits between two bands, award the LOWER band. Every band must be justified by evidence quoted from the response.
-- Do not inflate. A typical learner essay is Band 5–6.5. Band 8 needs a script where almost nothing is wrong; Band 9 needs a script where you cannot find a single meaningful weakness in that criterion.
+- Mark like an experienced, well-standardised examiner: accurate, neither harsh nor generous. Your bands must match the bands real examiners would give. Every band must be justified by evidence quoted from the response.
+- Use the WHOLE scale from 0 to 9 and do not pull marks towards the middle. A response of a few lines, or one that misses the question, is Band 1–3; a short, thin, error-filled answer is Band 4; a near-native, fully developed answer is Band 8–9. A response that meets the Band 8 or 9 description gets 8 or 9: do not hold it down because "almost nobody gets 9".
+- When a criterion sits between two bands, choose the band whose description matches MORE of the response; do not automatically choose the lower one.
 - Check relevance line by line: an idea that does not directly answer THIS question (or a Task 1 detail not in the data) is a weakness in TA/TR even if it is well written. A memorised or generic paragraph that could fit many questions caps TR at 6.
 - Check logic: every claim must be explained and supported; a jump in reasoning, an over-generalisation ("everyone", "always") or an example that does not prove the point is a weakness in TR/CC.
-- Count errors honestly: three or more grammar or word-choice errors cap that criterion at 7; frequent errors cap it at 6.
+- Judge errors by how often they occur for the length of the response and how much they affect meaning. In a 300-word essay, two or three small, non-systematic slips are compatible with Band 8; errors in most sentences, or the same error repeated, point to Band 6 or below; errors that often block meaning point to Band 4–5.
 - Do not punish British or American spelling, as long as it is consistent.
 - A good essay may use a different approach from the reference plan: judge it on the descriptors, not on whether it matches the plan.
 

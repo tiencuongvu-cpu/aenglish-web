@@ -81,6 +81,7 @@ ${MEASURE_NOTES.map((r) => `- ${r}`).join("\n")}
 - Band 9 is possible: if the only weaknesses you can find are one or two debatable or very minor slips, that criterion is Band 9, not 8. Natural spoken features (contractions, "you know", starting with "Well", singular "they", informal but appropriate phrasing) are not errors.
 - Relevance and development: an answer that does not directly answer THIS question, or that lists ideas without explaining them (reason, example, consequence), limits FC. A memorised-sounding or generic answer that could fit many questions caps FC and LR at 6.
 - Very short answers (under 15 words in Part 1, under 120 words in Part 2, under 35 words in Part 3) cap FC at 5; several of them cap LR at 6 as well.
+- Very little language: when the learner produces only fragments or isolated words (for example a Part 2 talk of under 20 words, or almost no complete sentences), every criterion is Band 2–3. Lexical Resource and Grammar cannot be Band 4 or higher without a reasonable number of complete sentences to judge.
 - Judge errors by how often they occur for the amount of speech and how much they affect meaning. Across several minutes of speech, a few small, non-systematic slips are compatible with Band 8; errors in most sentences, or the same error repeated, point to Band 6 or below.
 
 # FEEDBACK RULES

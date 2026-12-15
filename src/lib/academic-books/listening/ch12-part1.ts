@@ -37,6 +37,7 @@ export const PART1: LangChapterBody = {
             {
               k: "script",
               id: "Recording 12.1",
+              audio: "/academic-listening/rec-12-1.mp3",
               title: "Renting a flat",
               sub: "Part 1 · a letting agent and a student, Questions 1 to 10",
               lines: [

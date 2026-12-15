@@ -57,6 +57,7 @@ export const MAPS: LangChapterBody = {
             {
               k: "script",
               id: "Recording 10.1",
+              audio: "/academic-listening/rec-10-1.mp3",
               title: "Finding your way around the science park",
               sub: "Part 2 · a site guide",
               lines: [
@@ -109,6 +110,7 @@ export const MAPS: LangChapterBody = {
             {
               k: "script",
               id: "Recording 10.2",
+              audio: "/academic-listening/rec-10-2.mp3",
               title: "The science park: more places",
               sub: "Part 2 · the same guide",
               lines: [
@@ -156,6 +158,7 @@ export const MAPS: LangChapterBody = {
             {
               k: "script",
               id: "Recording 10.3",
+              audio: "/academic-listening/rec-10-3.mp3",
               title: "A solar water heater",
               sub: "Part 4 style · a lecture",
               lines: [

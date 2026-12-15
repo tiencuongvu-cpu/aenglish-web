@@ -47,6 +47,7 @@ export const FOLLOWING: LangChapterBody = {
             {
               k: "script",
               id: "Recording 4.1",
+              audio: "/academic-listening/rec-4-1.mp3",
               title: "Orientation for new students",
               sub: "Part 2 style · a student services officer",
               lines: [
@@ -179,6 +180,7 @@ export const FOLLOWING: LangChapterBody = {
             {
               k: "script",
               id: "Recording 4.2",
+              audio: "/academic-listening/rec-4-2.mp3",
               title: "Planning a field trip",
               sub: "Part 3 style · two students and a tutor",
               lines: [
@@ -233,6 +235,7 @@ export const FOLLOWING: LangChapterBody = {
             {
               k: "script",
               id: "Recording 4.3",
+              audio: "/academic-listening/rec-4-3.mp3",
               title: "Booking a room for a party",
               sub: "Part 1 style · a caller and a hotel events manager",
               lines: [

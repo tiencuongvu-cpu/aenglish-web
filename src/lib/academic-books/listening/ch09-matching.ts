@@ -37,6 +37,7 @@ export const MATCHING: LangChapterBody = {
             {
               k: "script",
               id: "Recording 9.1",
+              audio: "/academic-listening/rec-9-1.mp3",
               title: "Day trips from the city",
               sub: "Part 2 · a tourist information officer",
               lines: [
@@ -91,6 +92,7 @@ export const MATCHING: LangChapterBody = {
             {
               k: "script",
               id: "Recording 9.2",
+              audio: "/academic-listening/rec-9-2.mp3",
               title: "Choosing a dissertation supervisor",
               sub: "Part 3 · two students",
               lines: [

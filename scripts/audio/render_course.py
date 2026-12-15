@@ -156,7 +156,7 @@ for u in data:
     wav = f"/tmp/course-{u['code']}.wav"
     sf.write(wav, audio, SR)
     mp3 = f"{out_dir}/{u['code']}.mp3"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-18:TP=-1.5:LRA=11,alimiter=limit=0.8:level=false",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-18:TP=-1.5:LRA=11,alimiter=limit=0.7:level=false:attack=1:release=50",
                     "-ac", "1", "-ar", "24000", "-b:a", "48k", mp3], check=True)
     os.remove(wav)
     q = {"minutes": round(len(audio) / SR / 60, 2), "wpm": round(wpm), "target": target,

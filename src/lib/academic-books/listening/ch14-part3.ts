@@ -48,6 +48,7 @@ export const PART3: LangChapterBody = {
             {
               k: "script",
               id: "Recording 14.1",
+              audio: "/academic-listening/rec-14-1.mp3",
               title: "Planning a presentation on food waste",
               sub: "Part 3 · two students, Lena and Omar, Questions 21 to 26",
               lines: [
@@ -112,6 +113,7 @@ export const PART3: LangChapterBody = {
             {
               k: "script",
               id: "Recording 14.2",
+              audio: "/academic-listening/rec-14-2.mp3",
               title: "A tutorial on a dissertation plan",
               sub: "Part 3 · a tutor and a student, Questions 27 to 30",
               lines: [

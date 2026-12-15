@@ -50,6 +50,7 @@ export const PART4: LangChapterBody = {
             {
               k: "script",
               id: "Recording 15.1",
+              audio: "/academic-listening/rec-15-1.mp3",
               title: "Green roofs in cities",
               sub: "Part 4 · a lecture, Questions 31 to 40",
               lines: [
@@ -119,6 +120,7 @@ export const PART4: LangChapterBody = {
             {
               k: "script",
               id: "Recording 15.2",
+              audio: "/academic-listening/rec-15-2.mp3",
               title: "The history of the paper clip",
               sub: "Part 4 · part of a lecture on design",
               lines: [

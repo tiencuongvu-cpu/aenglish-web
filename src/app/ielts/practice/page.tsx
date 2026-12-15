@@ -1,4 +1,5 @@
 import Link from "next/link";
+import IeltsTabs from "@/components/ielts/IeltsTabs";
 import { membersGate } from "@/components/MembersOnly";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -43,8 +44,8 @@ export default async function PracticeHub() {
       <main>
         <section className="border-b border-line bg-paper-2/60">
           <div className="container-x py-10">
-            <Link href="/ielts" className="text-sm font-semibold text-mute hover:text-ink">← IELTS centre</Link>
-            <p className="eyebrow mt-3">Practise · one type at a time</p>
+            <IeltsTabs active="practice" />
+            <p className="eyebrow mt-5">Practise · one type at a time</p>
             <h1 className="h1 mt-1">Practice by question type</h1>
             <p className="mt-2 max-w-2xl text-ink-2">
               Pick the question type you find hardest. Each set is one passage or one recording, marked the moment you finish, with the exact words that give every answer. Practice sets do not count as full tests.

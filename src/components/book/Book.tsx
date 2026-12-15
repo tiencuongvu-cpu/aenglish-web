@@ -14,6 +14,8 @@ import { Box, Chips, PageNo, pageName, Panel, ProofTable, SecTitle, TONE_ICON, t
 import { Part1Unit, Part2Unit, WritingUnit } from "./units";
 
 type Ctx = { pages: Pages; vol: BookVolume; parts: Part[] };
+/** On the web, each unit has its own page: chapters then list their units as links instead of printing them. */
+export type UnitHref = (u: Unit) => string;
 
 /**
  * Running heads. Every chapter and every unit is a CSS named page, so each page shows where you are:
@@ -602,7 +604,7 @@ function Mistakes({ rows }: { rows: [string, string][] }) {
   );
 }
 
-function Finder({ c, pages }: { c: Extract<Chapter, { groups: unknown }>; pages: Pages }) {
+function Finder({ c, pages, unitHref }: { c: Extract<Chapter, { groups: unknown }>; pages: Pages; unitHref?: UnitHref }) {
   return (
     <div className="bk-finder">
       <SecTitle icon="⌕">Question finder</SecTitle>
@@ -613,7 +615,7 @@ function Finder({ c, pages }: { c: Extract<Chapter, { groups: unknown }>; pages:
             <ul>
               {g.units.map((u) => (
                 <li key={u.anchor}>
-                  <a href={`#${u.anchor}`}>
+                  <a href={unitHref ? unitHref(u) : `#${u.anchor}`}>
                     <span className="bk-finder-code">{u.code}</span>
                     <span className="bk-toc-label">{unitTitle(u)}</span>
                     <PageNo pages={pages} id={u.anchor} />
@@ -630,7 +632,7 @@ function Finder({ c, pages }: { c: Extract<Chapter, { groups: unknown }>; pages:
 
 const W_LABELS = (task: 1 | 2) => Object.fromEntries(CRITERIA.map((k) => [k, CRITERION_LABEL(task)[k]]));
 
-function WritingTypeChapter({ c, pages }: { c: Extract<Chapter, { kind: "w-type" }>; pages: Pages }) {
+function WritingTypeChapter({ c, pages, unitHref }: { c: Extract<Chapter, { kind: "w-type" }>; pages: Pages; unitHref?: UnitHref }) {
   const g = TYPE_GUIDE[c.type];
   const first = c.groups[0].units[0] as WUnit;
   const p = first.p;
@@ -666,18 +668,26 @@ function WritingTypeChapter({ c, pages }: { c: Extract<Chapter, { kind: "w-type"
             <Chips items={C.TYPE_LANGUAGE[c.type]} tone="brand" />
           </div>
         </div>
-        <Finder c={c} pages={pages} />
+        <Finder c={c} pages={pages} unitHref={unitHref} />
       </section>
       <section className="bk-chapter bk-newpage">
         <SecTitle icon="⌕" sub={`${first.code} · ${p.title} · Model answer A`}>
           Detailed marking: a worked example
         </SecTitle>
         <p>
-          Here is how an examiner would check one Band 9 model in this chapter feature by feature. Read the model on page <PageNo pages={pages} id={first.anchor} /> first, then use this table to see what each criterion needs at Band 9, the evidence in the answer and what a Band 7 answer usually does instead. Use the same questions on your own writing.
+          Here is how an examiner would check one Band 9 model in this chapter feature by feature. {unitHref ? (
+            <>
+              Read <a className="lb-link" href={unitHref(first)}>the model in {first.code}</a> first,
+            </>
+          ) : (
+            <>
+              Read the model on page <PageNo pages={pages} id={first.anchor} /> first,
+            </>
+          )} then use this table to see what each criterion needs at Band 9, the evidence in the answer and what a Band 7 answer usually does instead. Use the same questions on your own writing.
         </p>
         <ProofTable proof={proof} labels={W_LABELS(c.task)} />
       </section>
-      {c.groups.map((gr) => (
+      {!unitHref && c.groups.map((gr) => (
         <Fragment key={gr.anchor}>
           {gr.units.map((u) => (
             <Fragment key={u.anchor}>
@@ -796,7 +806,7 @@ function Method({ part }: { part: 1 | 2 | 3 }) {
   );
 }
 
-function SpeakingChapter({ c, pages }: { c: Extract<Chapter, { kind: "p1" | "p23" }>; pages: Pages }) {
+function SpeakingChapter({ c, pages, unitHref }: { c: Extract<Chapter, { kind: "p1" | "p23" }>; pages: Pages; unitHref?: UnitHref }) {
   const first = c.groups[0].units[0];
   const proof =
     first.kind === "p1"
@@ -840,18 +850,18 @@ function SpeakingChapter({ c, pages }: { c: Extract<Chapter, { kind: "p1" | "p23
             ))}
           </div>
         </div>
-        <Finder c={c} pages={pages} />
+        <Finder c={c} pages={pages} unitHref={unitHref} />
       </section>
       <section className="bk-chapter bk-newpage">
         <SecTitle icon="⌕" sub={`${first.code} · ${unitTitle(first)} · ${first.kind === "p1" ? "Question 1, Answer A" : "Long turn A"}`}>
           Detailed marking: a worked example
         </SecTitle>
         <p>
-          How an examiner would check one Band 9 answer from this chapter (page <PageNo pages={pages} id={first.anchor} />), feature by feature. Pronunciation can only be judged when you speak, so for that criterion the table shows how to deliver the answer: where to pause, what to stress and how to link words.
+          How an examiner would check one Band 9 answer from this chapter ({unitHref ? <a className="lb-link" href={unitHref(first)}>{first.code}</a> : <>page <PageNo pages={pages} id={first.anchor} /></>}), feature by feature. Pronunciation can only be judged when you speak, so for that criterion the table shows how to deliver the answer: where to pause, what to stress and how to link words.
         </p>
         <ProofTable proof={proof} labels={SPEAK_LABEL} />
       </section>
-      {c.groups.map((gr) => (
+      {!unitHref && c.groups.map((gr) => (
         <Fragment key={gr.anchor}>
           {gr.units.map((u) => (
             <Fragment key={u.anchor}>
@@ -884,7 +894,7 @@ function Checklist({ groups }: { groups: { crit: string; items: string[] }[] }) 
   );
 }
 
-function Appendices({ pages, parts, vol }: Ctx) {
+function Appendices({ pages, parts, vol, unitHref }: Ctx & { unitHref?: UnitHref }) {
   const t = introText(vol, bookCounts());
   const units = allUnits(parts);
   const writing = units.filter((u): u is WUnit => u.kind === "w");
@@ -1046,12 +1056,12 @@ function Appendices({ pages, parts, vol }: Ctx) {
           {vol !== "speaking" &&
             WRITING_TOPICS.map((t) => {
               const us = writing.filter((u) => u.p.topic === t.id);
-              return us.length ? <IndexGroup key={t.id} label={`Writing · ${t.label}`} units={us} pages={pages} sub={(u) => (u.kind === "w" ? TYPE_LABEL[u.p.type] : "")} /> : null;
+              return us.length ? <IndexGroup key={t.id} label={`Writing · ${t.label}`} units={us} pages={pages} unitHref={unitHref} sub={(u) => (u.kind === "w" ? TYPE_LABEL[u.p.type] : "")} /> : null;
             })}
           {vol !== "writing" &&
             SPEAK_TOPICS.map((t) => {
               const us = speaking.filter((u) => (u.kind === "p1" ? u.t.topic : u.kind === "p2" ? u.c.topic : null) === t);
-              return us.length ? <IndexGroup key={t} label={`Speaking · ${STOPIC_LABEL[t]}`} units={us} pages={pages} sub={(u) => (u.kind === "p1" ? "Part 1" : "Parts 2–3")} /> : null;
+              return us.length ? <IndexGroup key={t} label={`Speaking · ${STOPIC_LABEL[t]}`} units={us} pages={pages} unitHref={unitHref} sub={(u) => (u.kind === "p1" ? "Part 1" : "Parts 2–3")} /> : null;
             })}
         </div>
       </section>
@@ -1059,14 +1069,14 @@ function Appendices({ pages, parts, vol }: Ctx) {
   );
 }
 
-function IndexGroup({ label, units, pages, sub }: { label: string; units: Unit[]; pages: Pages; sub: (u: Unit) => string }) {
+function IndexGroup({ label, units, pages, sub, unitHref }: { label: string; units: Unit[]; pages: Pages; sub: (u: Unit) => string; unitHref?: UnitHref }) {
   return (
     <div className="bk-index-group">
       <p className="bk-finder-topic">{label}</p>
       <ul>
         {units.map((u) => (
           <li key={u.anchor}>
-            <a href={`#${u.anchor}`}>
+            <a href={unitHref ? unitHref(u) : `#${u.anchor}`}>
               <span className="bk-finder-code">{u.code}</span>
               <span className="bk-toc-label">
                 {unitTitle(u)} <span className="bk-index-sub">{sub(u)}</span>
@@ -1140,3 +1150,28 @@ export default function Book({ vol, parts, pages }: Ctx) {
   );
 }
 
+
+/** One chapter on its own, for the web reader (/books/writing, /books/speaking). */
+export function BookChapter({ c, unitHref }: { c: Chapter; unitHref: UnitHref }) {
+  switch (c.kind) {
+    case "w-marked":
+      return <WritingMarked c={c} />;
+    case "t1-guide":
+      return <T1Guide c={c} />;
+    case "t2-guide":
+      return <T2Guide c={c} />;
+    case "w-type":
+      return <WritingTypeChapter c={c} pages={{}} unitHref={unitHref} />;
+    case "s-marked":
+      return <SpeakingMarked c={c} />;
+    case "p1":
+    case "p23":
+      return <SpeakingChapter c={c} pages={{}} unitHref={unitHref} />;
+  }
+}
+
+/** The introduction and the appendices on their own, for the web reader. */
+export const BookIntro = Intro;
+export function BookAppendices({ vol, parts, unitHref }: { vol: BookVolume; parts: Part[]; unitHref: UnitHref }) {
+  return <Appendices pages={{}} parts={parts} vol={vol} unitHref={unitHref} />;
+}

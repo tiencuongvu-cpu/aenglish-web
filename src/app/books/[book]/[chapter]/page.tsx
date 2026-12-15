@@ -1,9 +1,13 @@
 import Link from "next/link";
+import IeltsTabs from "@/components/ielts/IeltsTabs";
 import { notFound } from "next/navigation";
 import { membersGate } from "@/components/MembersOnly";
 import { WritingShell } from "@/components/writing/parts";
 import { Chapter } from "@/components/academic-book/AcademicBook";
 import { bookOf, chapterHref, chapterNav, chaptersOf } from "@/lib/academic-books/web";
+import { CoreAnswers, CoreItemPage, VolAppendices, VolChapter } from "@/components/book-web/Readers";
+import { BOOK_INFO } from "@/lib/book/files";
+import { coreItemCode, coreItems, coreItemTitle, coreLevelOf, isVolBook, volChapters } from "@/lib/book/web";
 import "../../book-web.css";
 
 export const dynamic = "force-dynamic";
@@ -12,6 +16,15 @@ type P = { params: Promise<{ book: string; chapter: string }> };
 
 export async function generateMetadata({ params }: P) {
   const { book, chapter } = await params;
+  if (isVolBook(book)) {
+    const vc = volChapters(book).find((x) => String(x.c.no) === chapter)?.c;
+    return { title: `${vc ? `${vc.no}. ${vc.title}` : "Appendices"} · ${BOOK_INFO[book].title}`, robots: { index: false } };
+  }
+  const lv = coreLevelOf(book);
+  if (lv) {
+    const it = coreItems(lv).find((x) => coreItemCode(x).toLowerCase() === chapter);
+    return { title: `${it ? coreItemTitle(it) : "Answer key"} · Core English ${lv}`, robots: { index: false } };
+  }
   const o = bookOf(book);
   const c = o && chaptersOf(o).find((x) => String(x.c.no) === chapter)?.c;
   return { title: o && c ? `${c.no}. ${c.title} · ${o.title}` : "Book", robots: { index: false } };
@@ -21,6 +34,36 @@ export default async function BookChapter({ params }: P) {
   const gate = await membersGate("Books");
   if (gate) return gate;
   const { book, chapter } = await params;
+  if (isVolBook(book)) {
+    if (chapter === "appendices")
+      return (
+        <WritingShell>
+          <VolAppendices v={book} />
+        </WritingShell>
+      );
+    const no = Number(chapter);
+    if (!volChapters(book).some((x) => x.c.no === no)) notFound();
+    return (
+      <WritingShell>
+        <VolChapter v={book} no={no} />
+      </WritingShell>
+    );
+  }
+  const lv = coreLevelOf(book);
+  if (lv) {
+    if (chapter === "answers")
+      return (
+        <WritingShell>
+          <CoreAnswers level={lv} />
+        </WritingShell>
+      );
+    if (!coreItems(lv).some((x) => coreItemCode(x).toLowerCase() === chapter)) notFound();
+    return (
+      <WritingShell>
+        <CoreItemPage level={lv} code={chapter} />
+      </WritingShell>
+    );
+  }
   const o = bookOf(book);
   if (!o) notFound();
   const ref = chaptersOf(o).find((x) => String(x.c.no) === chapter);
@@ -35,6 +78,9 @@ export default async function BookChapter({ params }: P) {
   return (
     <WritingShell>
       <main className="bkw py-8 sm:py-10">
+        <div className="container-x mb-6 max-w-4xl">
+          <IeltsTabs active="books" />
+        </div>
         <div className="bk px-3">
           <p className="lb-web-crumbs">
             <Link href="/books">Books</Link> › <Link href={`/books/${o.book}`}>{o.title}</Link> › Part {ref.p.letter} · {ref.p.title}

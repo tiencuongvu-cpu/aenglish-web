@@ -1,6 +1,5 @@
 import type { Lesson } from "./types";
 
-const GUIDE = { href: "/speaking/guide", label: "Speaking guide" };
 
 export const SPEAKING_LESSONS: Lesson[] = [
   {
@@ -26,7 +25,7 @@ export const SPEAKING_LESSONS: Lesson[] = [
     ],
     band9: "Band 9 Part 1 answers sound effortless and natural, with idiomatic language used accurately ('I'm not much of a cook, to be honest').",
     check: [{ q: "\"Do you live in a house or a flat?\" Which answer is best?", options: ["A flat.", "I live in a flat on the eighth floor in the city centre, which is handy for work, though it's a bit small.", "I will now describe my home in detail…"], answer: 1, why: "Direct, then a detail and a reason, in natural language." }],
-    book: GUIDE,
+    book: { href: "/books/speaking/2", label: "Speaking book, chapter 2: Part 1 interview" },
     practice: { href: "/speaking?part=1", label: "Practise Part 1" },
   },
   {
@@ -52,7 +51,7 @@ export const SPEAKING_LESSONS: Lesson[] = [
     ],
     band9: "Band 9 long turns are coherent stories with precise vocabulary and a range of structures, and they run to the full two minutes without effort.",
     check: [{ q: "What should you write in the preparation minute?", options: ["Full sentences", "Key words for each prompt", "Nothing"], answer: 1, why: "Key words give you a plan without making you read aloud." }],
-    book: GUIDE,
+    book: { href: "/books/speaking/3", label: "Speaking book, chapter 3: Parts 2 and 3" },
     practice: { href: "/speaking?part=2", label: "Practise Part 2" },
   },
   {
@@ -75,7 +74,7 @@ export const SPEAKING_LESSONS: Lesson[] = [
     mistakes: [{ mistake: "Talking only about your own life.", fix: "Part 3 asks about people in general. Talk about society, then use yourself as one example." }],
     band9: "Band 9 Part 3 answers develop ideas fully and flexibly, with precise, natural language for opinion, contrast and speculation.",
     check: [{ q: "Part 3 questions are mainly about…", options: ["your daily routine", "society and general ideas", "your Part 2 notes"], answer: 1, why: "Part 3 is a discussion of broader issues." }],
-    book: GUIDE,
+    book: { href: "/books/speaking/3", label: "Speaking book, chapter 3: Parts 2 and 3" },
     practice: { href: "/speaking?part=2", label: "Practise Parts 2 and 3" },
   },
 ];

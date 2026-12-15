@@ -1,4 +1,6 @@
 import Link from "next/link";
+import IeltsTabs from "@/components/ielts/IeltsTabs";
+import { skillBook } from "@/lib/ielts-learn/books";
 import { notFound } from "next/navigation";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -24,7 +26,8 @@ export default async function LearnSkill({ params }: P) {
       <SiteHeader />
       <main className="bg-paper-2/60">
         <div className="container-x max-w-4xl py-8 sm:py-10">
-          <Link href="/ielts" className="text-sm font-semibold text-mute hover:text-ink">← IELTS centre</Link>
+          <IeltsTabs active="learn" />
+          <Link href="/ielts" className="mt-4 inline-block text-sm font-semibold text-mute hover:text-ink">← IELTS centre</Link>
           <p className="eyebrow mt-3">Learn · {list.length} lessons</p>
           <h1 className="h1 mt-1">Learn IELTS {SKILL_NAME[skill]}</h1>
           <p className="mt-2 max-w-2xl text-ink-2">Each lesson takes about ten minutes: the method, a worked example, the mistakes learners often make, and a quick check. Then practise on real questions.</p>
@@ -44,6 +47,17 @@ export default async function LearnSkill({ params }: P) {
               </li>
             ))}
           </ol>
+          <section className="mt-8 flex flex-wrap items-center gap-3 rounded-2xl border-2 border-ink bg-white p-5">
+            <div className="min-w-0 flex-1">
+              <p className="eyebrow">The book for this skill</p>
+              <p className="font-display text-lg font-extrabold">{skillBook(skill).title}</p>
+              <p className="text-sm text-ink-2">Every lesson above links to the matching chapter.</p>
+            </div>
+            <Link href={skillBook(skill).read} className="btn">Read online</Link>
+            {skillBook(skill).pdf && (
+              <a href={skillBook(skill).pdf!} className="btn-ghost" download>Download PDF</a>
+            )}
+          </section>
         </div>
       </main>
       <SiteFooter />

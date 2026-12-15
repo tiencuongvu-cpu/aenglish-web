@@ -1,4 +1,5 @@
 import Link from "next/link";
+import CourseTabs from "@/components/course/CourseTabs";
 import LevelChip from "@/components/LevelChip";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -17,7 +18,8 @@ export default function CoursePage() {
       <main>
         <header className="border-b border-line bg-white">
           <div className="container-x py-12 sm:py-16">
-            <p className="eyebrow">The course book, online</p>
+            <CourseTabs active="learn" />
+            <p className="eyebrow mt-6">Learn online · A1 to C2</p>
             <h1 className="h1 mt-3">{COURSE_NAME}</h1>
             <p className="mt-5 max-w-3xl text-xl leading-8 text-ink-2">
               Six levels, A1 to C2. Every unit has the same nine parts: warm-up, reading, vocabulary, grammar, listening, pronunciation, speaking, writing and a review. IELTS skills start at A2 and grow with every level.

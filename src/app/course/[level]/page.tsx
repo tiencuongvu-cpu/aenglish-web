@@ -1,4 +1,5 @@
 import Link from "next/link";
+import CourseTabs from "@/components/course/CourseTabs";
 import { notFound } from "next/navigation";
 import LevelChip from "@/components/LevelChip";
 import SiteFooter from "@/components/SiteFooter";
@@ -27,6 +28,9 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
       <main>
         <header className="border-b border-line bg-white">
           <div className="container-x py-10 sm:py-14">
+            <div className="mb-5">
+              <CourseTabs active="learn" level={lv} />
+            </div>
             <nav className="flex flex-wrap items-center gap-2 text-sm font-semibold text-mute" aria-label="Breadcrumb">
               <Link href="/course" className="text-brand-600 hover:underline">{COURSE_NAME}</Link>
               <span aria-hidden="true">/</span>
@@ -49,7 +53,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
             </ul>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href={`/course/${lv.toLowerCase()}/book`} className="btn btn-white" download>Download the {lv} book (PDF, members)</a>
-              <a href={`/course/${lv.toLowerCase()}/book?view=1`} className="btn-ghost" target="_blank" rel="noopener">Read online</a>
+              <a href={`/books/core-${lv.toLowerCase()}`} className="btn-ghost">Read the book online</a>
               <div className="flex flex-wrap gap-2">
                 {LEVELS.filter((l) => l !== lv).map((l) => (
                   <Link key={l} href={`/course/${l.toLowerCase()}`} className="chip bg-paper-2 hover:bg-line">{l}</Link>

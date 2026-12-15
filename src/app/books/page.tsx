@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import LevelChip from "@/components/LevelChip";
+import IeltsTabs from "@/components/ielts/IeltsTabs";
 import { membersGate } from "@/components/MembersOnly";
 import { WritingShell } from "@/components/writing/parts";
 import { CoverArt } from "@/components/academic-book/AcademicBook";
@@ -31,7 +32,7 @@ function Status({ written, total }: { written: number; total: number }) {
 }
 
 /** "Read online" and "Download PDF" side by side, for every book on this page. */
-function BookActions({ read, readLabel = "Read online", readNote, pdf, pdfNote }: { read: string; readLabel?: string; readNote?: string; pdf: string | null; pdfNote?: string | null }) {
+function BookActions({ read, readLabel = "Read online", readNote, pdf, pdfNote, practice, practiceLabel = "Learn and practise" }: { read: string; readLabel?: string; readNote?: string; pdf: string | null; pdfNote?: string | null; practice?: string; practiceLabel?: string }) {
   return (
     <div className="mt-auto pt-6">
       <div className="flex flex-wrap gap-2">
@@ -48,6 +49,13 @@ function BookActions({ read, readLabel = "Read online", readNote, pdf, pdfNote }
           </span>
         )}
       </div>
+      {practice && (
+        <p className="mt-3 text-sm">
+          <Link href={practice} className="font-semibold text-brand-600 underline">
+            {practiceLabel} →
+          </Link>
+        </p>
+      )}
       {readNote && <p className="mt-2 text-sm text-mute">{readNote}</p>}
       {pdfNote && <p className="mt-2 text-sm text-mute">{pdfNote}</p>}
     </div>
@@ -70,8 +78,8 @@ function PdfBook({ vol }: { vol: "writing" | "speaking" }) {
           {f && <li className="chip">PDF · {f.pages.toLocaleString("en-GB")} pages</li>}
         </ul>
         <BookActions
-          read={vol === "writing" ? "/writing" : "/speaking"}
-          readNote={vol === "writing" ? "All 200 questions, plans and Band 9 models on the web." : "All 100 Speaking sets and Band 9 answers on the web."}
+          read={`/books/${vol}`}
+          practice={vol === "writing" ? "/ielts/learn/writing" : "/ielts/learn/speaking"}
           pdf={f ? `/downloads/file/${vol}` : null}
           pdfNote={pdfIsOutdated(f) ? `This PDF is from ${new Date(f!.built).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })} and is being updated with the newest questions. The web version is always up to date.` : null}
         />
@@ -105,6 +113,7 @@ function WebBook({ b }: { b: LangBook }) {
         </ul>
         <BookActions
           read={`/books/${b}`}
+          practice={b === "reading" || b === "listening" ? `/ielts/learn/${b}` : "/ielts"}
           readLabel={s.written > 0 ? "Read online" : "See the contents"}
           pdf={f ? `/downloads/file/${b}` : null}
           pdfNote={f ? null : "The PDF is being prepared. The online book is the newest version."}
@@ -129,7 +138,7 @@ export default async function BooksPage() {
           <div className="container-x py-10 sm:py-14">
             <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Members · Books</p>
             <h1 className="mt-3 max-w-3xl font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">All our books in one place.</h1>
-            <p className="mt-4 max-w-2xl text-lg text-white/85">The six-book Academic IELTS series aimed at Band 9, and the Core English course books from A1 to C2. Every book can be read online, and you can download it as a PDF.</p>
+            <p className="mt-4 max-w-2xl text-lg text-white/85">The six-book Academic IELTS series aimed at Band 9, and the Core English course books from A1 to C2. Every book can be read online, and you can download it as a PDF. Lessons, practice and tests are in the IELTS centre and the Core English course.</p>
             <nav className="mt-6 flex flex-wrap gap-2" aria-label="Book sections">
               <a href="#ielts" className="btn btn-white">
                 Academic IELTS (6 books)
@@ -144,6 +153,9 @@ export default async function BooksPage() {
         <section id="ielts" className="container-x scroll-mt-24 py-10 sm:py-12">
           <p className="eyebrow">Series 1</p>
           <h2 className="h2 mt-1">Academic IELTS</h2>
+          <div className="mt-3">
+            <IeltsTabs active="books" />
+          </div>
           <p className="mt-2 max-w-2xl text-ink-2">Six books that work as one course: one for each skill, plus Vocabulary and Grammar. The books point to each other where they help.</p>
           <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {IELTS_ORDER.map((b) => (
@@ -185,7 +197,7 @@ export default async function BooksPage() {
                       {l.code} {l.name}
                     </h3>
                     <p className="mt-1 text-[15px] text-ink-2">{l.aim}</p>
-                    <BookActions read={`/course/${lv}`} pdf={`/course/${lv}/book`} />
+                    <BookActions read={`/books/core-${lv}`} pdf={`/course/${lv}/book`} practice={`/course/${lv}`} practiceLabel={`Learn ${l.code} online`} />
                   </article>
                 );
               })}

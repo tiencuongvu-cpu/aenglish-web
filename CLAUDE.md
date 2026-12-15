@@ -47,6 +47,8 @@ Public site + classroom platform for aenglish.online. Roles: admin (Vu; approves
 
 
 - AI marking check (migration 016): `src/lib/calibration/` holds Writing (Task 1 + Task 2) and Speaking answers written at every band 1–9 with intended bands; `run.ts` marks them with the live AI examiner (`aiMarkEssay`/`aiMarkSpeaking`, no student budget, no estimate) and saves to `calibration_runs`/`calibration_results`. A run starts by itself after a deploy when `CALIBRATION_VERSION` is new (instrumentation `register`), or by hand in `/admin/calibration` (max 4 a day). Bump `CALIBRATION_VERSION` whenever the examiner prompts or rubric change.
+- Security (15 Dec 2026, migration 018): security headers + CSP in `next.config.ts` (add a host there before loading code, frames or sound from a new site); in-memory per-IP limits for sign-in, sign-up, contact, trial and password reset (`src/lib/ops/rate-limit.ts`); contact/trial forms are saved by the server with the service role (no anon insert on `messages`); teachers can add only student accounts to classes (`private.is_student`).
+
 ## Rules
 - Never commit `.env*` files or print the service role key.
 - Every new table gets RLS enabled and policies in the same change.

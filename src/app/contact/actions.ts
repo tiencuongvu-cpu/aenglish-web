@@ -1,6 +1,7 @@
 "use server";
 
-import { createClient } from "@/lib/supabase/server";
+import { createAdminClient } from "@/lib/supabase/server";
+import { allowForm, HOUR } from "@/lib/ops/rate-limit";
 import { DEMO } from "@/lib/demo/mode";
 
 export type ContactState = { error?: string; ok?: string } | undefined;
@@ -21,7 +22,9 @@ export async function sendMessage(_prev: ContactState, formData: FormData): Prom
 
   if (DEMO) return { ok: "Thank you! (Demo mode: messages are not saved.)" };
 
-  const supabase = await createClient();
+  if (!(await allowForm("contact", 5, HOUR))) return { error: "You have sent several messages already. Please try again in an hour, or email us." };
+  // Saved by the server after the checks above; visitors can no longer write to the table directly (migration 018).
+  const supabase = createAdminClient();
   const { error } = await supabase.from("messages").insert({ name, email, topic, body });
   if (error) return { error: "Sorry, we could not send your message. Please try again or email us." };
   return { ok: `Thank you, ${name.split(" ").pop()}! We will reply to ${email} soon.` };

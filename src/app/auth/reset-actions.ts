@@ -11,6 +11,7 @@ import { DEMO } from "@/lib/demo/mode";
 import { mailReady, sendMail } from "@/lib/mail";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { getSessionProfile, homeFor } from "@/lib/auth";
+import { allowForm, HOUR } from "@/lib/ops/rate-limit";
 
 const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
 const PER_HOUR = 3;
@@ -36,6 +37,8 @@ export async function requestPasswordReset(_prev: unknown, formData: FormData): 
   const v = String(formData.get("login") ?? "").trim().toLowerCase().slice(0, 254);
   if (!v) return { error: "Type your email or username." };
   if (DEMO) return { ok: `Demo mode: no email is sent. ${SAME}` };
+  // Per visitor as well as per account (below), so nobody can use this form to send lots of emails.
+  if (!(await allowForm("reset", 10, HOUR))) return { ok: SAME };
   try {
     const id = await findAccount(v);
     if (!id) return { ok: SAME };

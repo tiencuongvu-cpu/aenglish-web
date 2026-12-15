@@ -6,7 +6,8 @@
  */
 import { DEMO } from "@/lib/demo/mode";
 import { approvalEmail, mailReady, sendMail } from "@/lib/mail";
-import { createClient } from "@/lib/supabase/server";
+import { createAdminClient } from "@/lib/supabase/server";
+import { allowForm, HOUR } from "@/lib/ops/rate-limit";
 import { TRIAL_GOALS, TRIAL_LEVELS, TRIAL_WHO } from "@/lib/trial";
 
 export type TrialState = { error?: string; ok?: string } | undefined;
@@ -47,7 +48,9 @@ export async function requestTrial(_prev: TrialState, formData: FormData): Promi
 
   if (DEMO) return { ok: "Thank you! (Demo mode: requests are not saved.)" };
 
-  const supabase = await createClient();
+  if (!(await allowForm("trial", 5, HOUR))) return { error: "You have sent several requests already. Please try again in an hour, or email us." };
+  // Saved by the server after the checks above; visitors can no longer write to the table directly (migration 018).
+  const supabase = createAdminClient();
   const { error } = await supabase.from("messages").insert({
     name,
     email,

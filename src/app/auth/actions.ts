@@ -7,6 +7,7 @@ import { homeFor, loginToEmail, type Profile } from "@/lib/auth";
 import { FX_PROFILES } from "@/lib/demo/fixtures";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
 import { notifyNewStudent } from "@/lib/mail";
+import { allow, allowForm, HOUR, MINUTE, visitorIp } from "@/lib/ops/rate-limit";
 
 export type AuthState = { error?: string; ok?: string } | undefined;
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
@@ -26,6 +27,10 @@ export async function signIn(_prev: AuthState, formData: FormData): Promise<Auth
     redirect(homeFor(p));
   }
 
+  // Slow down password guessing: 10 tries a minute per visitor, 20 an hour per account.
+  if (!allow(`signin:${await visitorIp()}`, 10, MINUTE) || !allow(`signin-user:${login.toLowerCase()}`, 20, HOUR)) {
+    return { error: "Too many sign-in tries. Please wait a few minutes and try again." };
+  }
   const supabase = await createClient();
   const { data, error } = await supabase.auth.signInWithPassword({ email: loginToEmail(login), password });
   if (error || !data.user) {
@@ -51,6 +56,7 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
     return { error: "Please tell us about your qualifications and teaching experience (at least 20 characters) so the admin can review your application." };
   }
   if (DEMO) return { ok: "Demo mode: accounts are not created. Sign in with a demo account instead." };
+  if (!(await allowForm("signup", 5, HOUR))) return { error: "Too many new accounts from this connection. Please try again in an hour." };
 
   const h = await headers();
   // Behind Hostinger's proxy the host can be "localhost", so prefer the public site address.

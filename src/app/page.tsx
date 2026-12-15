@@ -520,7 +520,7 @@ export default async function Home() {
                 <Link href="/level-test" className="btn btn-lime btn-lg mt-8">Start the level check</Link>
               </div>
               <div className=" rounded-3xl border border-line bg-white p-6 text-ink" aria-hidden="true">
-                <p className="text-xs font-bold text-mute">Question 7 of 12</p>
+                <p className="text-xs font-bold text-mute">Question 7 of 18</p>
                 <p className="mt-3 font-display text-2xl font-bold">By the time we arrived, the film <span className="inline-block w-14 border-b-4 border-tang-500" />.</p>
                 <div className="mt-5 grid gap-2">
                   {["has already started", "had already started", "already started"].map((o, i) => (

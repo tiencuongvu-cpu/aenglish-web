@@ -1,5 +1,5 @@
 /* Fixes for printing the course books with WeasyPrint (no CSS grid centring, one font file per face). */
-.bk-root, .bk { --font-jakarta: "BookSansW"; --font-serif: "BookSerifW"; --font-hand: "BookHandW"; font-family: "BookSansW", sans-serif; }
+.bk-root, .bk { --font-jakarta: "BookSansW"; --font-serif: "BookSerifW"; --font-hand: "BookHandW"; --font-patrick: "BookHandW"; font-family: "BookSansW", sans-serif; }
 .bk-sec-icon, .bk-panel-icon, .bk-sq-n, .cb-n, .cb-map-no, .cb-audio-icon, .bk-ch-no {
   display: inline-block !important; text-align: center; vertical-align: middle;
 }

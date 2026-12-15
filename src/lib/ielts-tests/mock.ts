@@ -10,6 +10,9 @@ export const MOCK_TESTS: MockTest[] = [
   { id: "mock-3", title: "Mock Test 3", listening: "listening-03", reading: "reading-03", writing1: "t1-pie-01", writing2: "t2-advantages-01", speaking: "mock-p1-hometown--p2-teacher" },
   { id: "mock-4", title: "Mock Test 4", listening: "listening-04", reading: "reading-04", writing1: "t1-process-01", writing2: "t2-problem-01", speaking: "mock-p1-music--p2-journey" },
   { id: "mock-5", title: "Mock Test 5", listening: "listening-05", reading: "reading-05", writing1: "t1-map-01", writing2: "t2-twopart-01", speaking: "mock-p1-reading--p2-book" },
+  { id: "mock-6", title: "Mock Test 6", listening: "listening-06", reading: "reading-06", writing1: "t1-table-01", writing2: "t2-opinion-02", speaking: "mock-p1-sport--p2-healthy-habit" },
+  { id: "mock-7", title: "Mock Test 7", listening: "listening-07", reading: "reading-07", writing1: "t1-mixed-01", writing2: "t2-discussion-02", speaking: "mock-p1-languages--p2-foreign-language-use" },
+  { id: "mock-8", title: "Mock Test 8", listening: "listening-08", reading: "reading-08", writing1: "t1-line-02", writing2: "t2-advantages-02", speaking: "mock-p1-work-study--p2-teamwork" },
 ];
 
 export const getMock = (id: string) => MOCK_TESTS.find((m) => m.id === id);

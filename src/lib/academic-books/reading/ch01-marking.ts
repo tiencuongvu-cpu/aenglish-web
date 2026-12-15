@@ -79,6 +79,24 @@ export const MARKING: LangChapterBody = {
         },
         {
           k: "panel",
+          tone: "exam",
+          title: "Band 8 or Band 9: what makes the difference",
+          body: [
+            { k: "p", text: "Moving from Band 8 to Band 9 means finding the last four or five marks. They are rarely lost because a passage was not understood; they are lost to small words, word limits and time." },
+            {
+              k: "table",
+              head: ["", "Band 8", "Band 9"],
+              rows: [
+                ["Score", "35 or 36 out of 40: four or five marks lost.", "39 or 40 out of 40: one mark lost at most."],
+                ["Where marks go", "Mostly in Passage 3: one hard TRUE/FALSE/NOT GIVEN set, a heading that sounded right, a word over the limit.", "Every answer is checked against the exact words in the passage before it is written."],
+                ["Time", "Passage 3 is rushed or a few answers are guessed at the end.", "A time plan is followed, so Passage 3 gets the most time."],
+                ["Evidence", "Most answers can be proved; a few are chosen because they feel right.", "Every answer can be proved by pointing to the words that make it right and the other options wrong."],
+              ],
+            },
+          ],
+        },
+        {
+          k: "panel",
           tone: "trap",
           title: "Traps",
           body: [

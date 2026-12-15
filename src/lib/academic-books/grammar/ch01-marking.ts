@@ -136,6 +136,24 @@ export const MARKING: LangChapterBody = {
         },
         {
           k: "panel",
+          tone: "exam",
+          title: "Band 8 or Band 9: what makes the difference",
+          body: [
+            { k: "p", text: "Band 8 grammar is already strong. What separates it from Band 9 is consistency: the same control in the last paragraph as in the first, and structures that serve the meaning." },
+            {
+              k: "table",
+              head: ["Feature", "Band 8", "Band 9"],
+              rows: [
+                ["Range", "A wide range of structures, used flexibly.", "Full range used naturally: each structure is chosen because the meaning needs it, not to impress."],
+                ["Accuracy", "Most sentences are error-free; occasional small errors remain.", "Errors are so rare that they read as slips, and they never affect meaning."],
+                ["Control in long sentences", "A long sentence occasionally becomes heavy or unclear.", "Long sentences stay clear: the main idea comes first and the extra information is placed where the reader expects it."],
+                ["Punctuation", "Generally good, with an occasional missing or extra comma.", "Punctuation guides the reader through every sentence."],
+              ],
+            },
+          ],
+        },
+        {
+          k: "panel",
           tone: "plan",
           title: "Climbing from 6.5 to 9",
           body: [

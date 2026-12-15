@@ -4,6 +4,7 @@ import EmailReminderCard from "@/components/EmailReminderCard";
 import { requireRole } from "@/lib/auth";
 import { firstName, levelColor, LEVELS, relTime, SKILL_COLOR, SKILL_LABEL } from "@/lib/format";
 import { createClass } from "./actions";
+import HowToUse from "@/components/HowToUse";
 
 export const metadata = { title: "My classes" };
 
@@ -68,6 +69,8 @@ export default async function TeacherHome() {
           </div>
         </div>
 
+        <HowToUse role="teacher" />
+
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
           {[
             ["Classes", list.length, "bg-sky-100"],
@@ -83,7 +86,7 @@ export default async function TeacherHome() {
         </div>
 
         <div className="grid gap-8 lg:grid-cols-[1.6fr_1fr] [&>*]:min-w-0">
-          <section className="space-y-4">
+          <section className="scroll-mt-24 space-y-4" id="classes">
             <h2 className="h2 text-2xl">Your classes</h2>
             <div className="grid gap-4 sm:grid-cols-2">
               {list.map((c) => {

@@ -21,6 +21,7 @@ import NextLesson from "@/components/schedule/NextLesson";
 import BadgesCard from "@/components/progress/Badges";
 import WeeklyEmailCard from "@/components/student/WeeklyEmailCard";
 import { loadAchievements } from "@/lib/progress/badges";
+import HowToUse from "@/components/HowToUse";
 
 export const metadata = { title: "My dashboard" };
 
@@ -170,6 +171,8 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
               {levelCheck && <span className="chip bg-sky-100">My level: {levelCheck.level}</span>}
             </div>
         </header>
+
+        <HowToUse role="student" />
 
         {classes.length > 0 && (
           <section className="card-pop scroll-mt-24 p-6 sm:p-8" id="tasks" data-teacher-tasks>

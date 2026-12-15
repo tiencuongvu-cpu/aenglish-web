@@ -4,6 +4,7 @@ import SiteHeader from "@/components/SiteHeader";
 import { LEARN, LEARN_SKILLS, SKILL_NAME } from "@/lib/ielts-learn";
 import type { LearnSkill } from "@/lib/ielts-learn/types";
 import { readyMocks, testCounts } from "@/lib/ielts-tests/ready";
+import { TASK1, TASK2 } from "@/lib/writing";
 
 export const metadata = {
   title: "IELTS Academic centre: learn, practise and test all four skills",
@@ -18,7 +19,7 @@ export default function IeltsCentre() {
   const TEST: Record<LearnSkill, { href: string; label: string; note: string }> = {
     listening: { href: "/tests#listening", label: "Full Listening tests", note: `${c.listening} full tests, 40 questions each` },
     reading: { href: "/tests#reading", label: "Full Reading tests", note: `${c.reading} full tests, 60 minutes each` },
-    writing: { href: "/writing", label: "Writing questions with AI marking", note: "100 questions, a band for each criterion and the steps to Band 9" },
+    writing: { href: "/writing", label: "Writing questions with AI marking", note: `${TASK1.length + TASK2.length} questions, a band for each criterion and the steps to Band 9` },
     speaking: { href: "/speaking/mock", label: "Speaking mock", note: "Parts 1, 2 and 3 with an examiner voice and AI marking" },
   };
   return (

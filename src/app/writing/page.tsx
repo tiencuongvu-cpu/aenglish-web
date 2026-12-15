@@ -8,7 +8,7 @@ import { loadCustomIelts } from "@/lib/ielts-custom";
 
 export const metadata = {
   title: "IELTS Academic Writing practice",
-  description: "100 original IELTS Academic Writing Task 1 and Task 2 questions, sorted by question type and topic, each with a plan, two Band 9 samples with examiner notes, and AI marking for members.",
+  description: "200 original IELTS Academic Writing Task 1 and Task 2 questions, sorted by question type and topic, each with a plan, two Band 9 samples with examiner notes, and AI marking for members.",
 };
 
 type SP = { task?: string; type?: string; topic?: string; q?: string };

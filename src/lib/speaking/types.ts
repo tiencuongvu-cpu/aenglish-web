@@ -105,7 +105,7 @@ export type SpokenAnswer = {
 
 export type SpeakFeedback = {
   summary: string;
-  criteria: Record<SpeakCriterion, { band: number; strengths: string[]; weaknesses: string[]; next_step: string }>;
+  criteria: Record<SpeakCriterion, import("@/lib/ai/criterion-detail").CriterionDetail>;
   answers: { index: number; comment: string; better: string }[];
   corrections: { original: string; better: string; why: string; criterion: SpeakCriterion }[];
   pronunciation_tips: string[];

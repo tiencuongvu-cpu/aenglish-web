@@ -119,13 +119,8 @@ export type WritingPrompt = Task1Prompt | Task2Prompt;
 // ---------------------------------------------------------------------------
 // Marking result (what the AI marker returns, after validation)
 // ---------------------------------------------------------------------------
-export type CriterionFeedback = {
-  band: number;
-  strengths: string[];
-  weaknesses: string[];
-  /** The single most useful change to reach the next band, with an example. */
-  next_step: string;
-};
+/** Detailed feedback on one criterion: evidence, why this band, what is missing, next step. */
+export type CriterionFeedback = import("@/lib/ai/criterion-detail").CriterionDetail;
 
 export type Feedback = {
   summary: string;

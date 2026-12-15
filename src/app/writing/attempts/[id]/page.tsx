@@ -1,4 +1,5 @@
 import { membersGate } from "@/components/MembersOnly";
+import { NextBandExample, WhyBand } from "@/components/feedback/CriterionDetail";
 import Link from "next/link";
 import PracticeTeacherFeedback from "@/components/PracticeTeacherFeedback";
 import InlineMarks, { type InlineMark } from "@/components/InlineMarks";
@@ -135,6 +136,7 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
                       <h2 className="h2">{L[c]}</h2>
                       <span className={`rounded-xl px-3 py-1 font-display text-xl font-extrabold ${CRIT_STYLE[c].strong}`}>{a[c]}</span>
                     </div>
+                    {x.band === a[c] && <WhyBand x={x} />}
                     {x.strengths.length > 0 && (
                       <ul className="mt-3 space-y-1.5 text-sm leading-6">
                         {x.strengths.map((s, i) => (
@@ -154,6 +156,7 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
                         <b>Next step to Band {Math.min(9, (a[c] ?? 0) + 1)}:</b> {x.next_step}
                       </p>
                     )}
+                    {x.band === a[c] && <NextBandExample x={x} soft={CRIT_STYLE[c].soft} />}
                   </div>
                 );
               })}

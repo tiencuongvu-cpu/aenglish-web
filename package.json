@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "voice": "jiti scripts/audio/export-voice-lines.ts /tmp/voice-lines.json && python3 scripts/audio/render_voice.py /tmp/voice-lines.json public/voice"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

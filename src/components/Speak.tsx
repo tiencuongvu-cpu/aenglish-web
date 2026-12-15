@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { voiceKey, voiceText } from "@/lib/voice/key";
+import { splitSentences } from "@/lib/story-practice";
 
 /** Read English text aloud: a natural recorded voice when the text has one, otherwise the browser's built-in voice. */
 function pickVoice(accent: string) {
@@ -125,6 +126,25 @@ export function speak(text: string, opts: SpeakOpts = {}) {
   return typeof Audio !== "undefined" || typeof speechSynthesis !== "undefined";
 }
 
+/**
+ * Read several pieces one after another (a lesson story, sentence by sentence). Each piece plays its natural
+ * recording when it has one, so long texts never fall back to the browser voice as a whole.
+ */
+export function speakParts(parts: string[], opts: SpeakOpts = {}) {
+  stopSpeaking();
+  const list = parts.map(voiceText).filter(Boolean);
+  if (!list.length) return false;
+  const mine = ++ticket;
+  const run = (i: number) => {
+    if (mine !== ticket) return;
+    if (i >= list.length) return opts.onEnd?.();
+    speakNow(list[i], { ...opts, onEnd: () => setTimeout(() => run(i + 1), 180) }, mine);
+  };
+  if (recorded) run(0);
+  else void loadRecorded().then(() => run(0));
+  return typeof Audio !== "undefined" || typeof speechSynthesis !== "undefined";
+}
+
 /** Stop any reading. */
 export function stopSpeaking() {
   ticket++;
@@ -157,14 +177,14 @@ export function SayButton({ text, label, accent, small }: { text: string; label?
 /** "Listen to this story" player with speed and accent controls. */
 export function ListenBar({ text }: { text: string }) {
   const [playing, setPlaying] = useState(false);
-  const [rate, setRate] = useState(0.9);
+  const [rate, setRate] = useState(1);
   const [accent, setAccent] = useState<"en-GB" | "en-US">("en-GB");
   const [supported, setSupported] = useState(true);
   const alive = useRef(true);
 
   useEffect(() => {
     alive.current = true;
-    setSupported(typeof speechSynthesis !== "undefined");
+    setSupported(typeof Audio !== "undefined" || typeof speechSynthesis !== "undefined");
     return () => {
       alive.current = false;
       stopSpeaking();
@@ -179,7 +199,7 @@ export function ListenBar({ text }: { text: string }) {
       setPlaying(false);
       return;
     }
-    setPlaying(speak(text, { rate, accent, onEnd: () => alive.current && setPlaying(false) }));
+    setPlaying(speakParts(splitSentences(text), { rate, accent, onEnd: () => alive.current && setPlaying(false) }));
   }
 
   return (
@@ -195,9 +215,9 @@ export function ListenBar({ text }: { text: string }) {
       <label className="flex items-center gap-1.5 text-xs font-bold text-mute">
         Speed
         <select className="rounded-lg border border-line bg-paper px-2 py-1 text-ink" value={rate} onChange={(e) => { setRate(Number(e.target.value)); if (playing) { stopSpeaking(); setPlaying(false); } }}>
-          <option value={0.75}>Slow</option>
-          <option value={0.9}>Normal</option>
-          <option value={1.1}>Fast</option>
+          <option value={0.8}>Slow</option>
+          <option value={1}>Normal</option>
+          <option value={1.2}>Fast</option>
         </select>
       </label>
       <label className="flex items-center gap-1.5 text-xs font-bold text-mute">

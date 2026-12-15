@@ -1,7 +1,9 @@
 """Render the site's read-aloud texts to MP3 with Kokoro (free, open voice model).
-Usage: python3 render_voice.py lines.json public/voice
-lines.json comes from scripts/audio/export-voice-lines.ts. Files already made are skipped, so it can be
-run again after the bank grows. Writes public/voice/index.json, the list of keys the browser can play.
+Usage: python3 render_voice.py lines.json public/voice [kind[:accent] ...]
+lines.json comes from scripts/audio/export-voice-lines.ts (src/lib/voice/lines.ts). Files already made are
+skipped, so it can be run again after content grows. Optional filters record only some kinds first
+(e.g. story-sentence:en-GB). Writes public/voice/index.json, the list of keys the browser can play.
+This is the site's one voice: use it for every new recording so the whole site sounds the same.
 """
 import json, os, subprocess, sys, tempfile
 import numpy as np, soundfile as sf
@@ -14,12 +16,15 @@ SR = 24000
 
 lines = json.load(open(sys.argv[1]))
 out = sys.argv[2]
+only = sys.argv[3:]
+def wanted(l):
+    return not only or any(f == l["kind"] or f == f"{l['kind']}:{l['accent']}" for f in only)
 os.makedirs(out, exist_ok=True)
 k = Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
 done = 0
 for i, l in enumerate(lines):
     mp3 = f"{out}/{l['key']}.mp3"
-    if os.path.exists(mp3):
+    if os.path.exists(mp3) or not wanted(l):
         continue
     voice, lang, speed = VOICE[l["accent"]]
     s, sr = k.create(l["text"], voice=voice, speed=speed, lang=lang)

@@ -15,10 +15,10 @@ async function adminCtx() {
   return { supabase, userId: user.id };
 }
 
-const missing = (m: string) => (m.includes("fee_records") ? "Fee records are not switched on yet (database update 015)." : m);
+const missing = (m: string) => (m.includes("fee_records") ? "Fee records are not switched on yet (database update 015)." : m.includes("due_date") ? "Due dates need database update 017 first." : m);
 const today = () => new Date(Date.now() + 7 * 3600_000).toISOString().slice(0, 10);
 
-export async function addFees(form: { studentIds: string[]; classId: string; period: string; amount: number; status: string; note: string }): Promise<Result> {
+export async function addFees(form: { studentIds: string[]; classId: string; period: string; amount: number; due?: string; status?: string; note: string }): Promise<Result> {
   try {
     const { supabase, userId } = await adminCtx();
     const period = form.period.trim().slice(0, 40);
@@ -27,7 +27,8 @@ export async function addFees(form: { studentIds: string[]; classId: string; per
     if (!ids.length) return { error: "Pick at least one student." };
     if (!period) return { error: "Write what the fee is for, e.g. “January 2027”." };
     if (!Number.isFinite(amount) || amount < 0 || amount > 1e9) return { error: "Write the amount in đồng, e.g. 1200000." };
-    const status = ["due", "paid", "waived"].includes(form.status) ? form.status : "due";
+    const status = ["due", "paid", "waived"].includes(form.status ?? "") ? form.status! : "due";
+    const due = form.due && /^\d{4}-\d{2}-\d{2}$/.test(form.due) ? form.due : null;
     const rows = ids.map((student_id) => ({
       student_id,
       class_id: form.classId || null,
@@ -35,12 +36,14 @@ export async function addFees(form: { studentIds: string[]; classId: string; per
       amount,
       status,
       paid_on: status === "paid" ? today() : null,
+      ...(due ? { due_date: due } : {}),
       note: form.note.trim().slice(0, 300) || null,
       created_by: userId,
     }));
     const { error } = await supabase.from("fee_records").insert(rows);
     if (error) return { error: missing(error.message) };
     revalidatePath("/admin/fees");
+    revalidatePath("/student");
     return { ok: ids.length === 1 ? "Fee added." : `Fee added for ${ids.length} students.` };
   } catch (e) {
     return { error: (e as Error).message };

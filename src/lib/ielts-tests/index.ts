@@ -15,6 +15,7 @@ import { L12 } from "./listening/l12";
 import { L13 } from "./listening/l13";
 import { L14 } from "./listening/l14";
 import { L15 } from "./listening/l15";
+import { L16 } from "./listening/l16";
 import { R01 } from "./reading/r01";
 import { R02 } from "./reading/r02";
 import { R03 } from "./reading/r03";
@@ -34,9 +35,10 @@ import { R16 } from "./reading/r16";
 import { R17 } from "./reading/r17";
 import { R18 } from "./reading/r18";
 import { R19 } from "./reading/r19";
+import { R20 } from "./reading/r20";
 
-export const READING_TESTS: ReadingTest[] = [R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19];
-export const LISTENING_TESTS: ListeningTest[] = [L01, L02, L03, L04, L05, L06, L07, L08, L09, L10, L11, L12, L13, L14, L15];
+export const READING_TESTS: ReadingTest[] = [R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20];
+export const LISTENING_TESTS: ListeningTest[] = [L01, L02, L03, L04, L05, L06, L07, L08, L09, L10, L11, L12, L13, L14, L15, L16];
 
 export function testsFor(skill: Skill): Test[] {
   return skill === "reading" ? READING_TESTS : LISTENING_TESTS;

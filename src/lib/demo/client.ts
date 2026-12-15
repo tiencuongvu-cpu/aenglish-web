@@ -17,7 +17,8 @@ import {
   FX_PROFILES,
   FX_SUBMISSIONS,
 } from "./fixtures";
-import { C2 } from "./fixtures";
+import { C1, C2 } from "./fixtures";
+import { demoFees } from "./fees";
 
 const T = (n: number) => `d0000000-0000-4000-8000-00000000000${n}`;
 
@@ -32,7 +33,8 @@ function db(): Record<string, Row[]> {
     // contact_email = "Email for tasks and messages": two username students already added one, so the
     // task emails and the weekly story email can be tried; the other username students have none yet.
     profiles: FX_PROFILES.map((p) => ({ ...p, contact_email: DEMO_STUDENT_EMAILS[p.username ?? ""] ?? null, can_create_classes: true, is_test: false, created_at: iso(-24 * 20) })),
-    classes: FX_CLASSES.map((c) => ({ ...c, created_at: iso(-24 * 20) })),
+    classes: FX_CLASSES.map((c) => ({ ...c, created_at: iso(-24 * 20), ...(c.id === C1 ? { fee_amount: 1_500_000, fee_cycle: "month", fee_due_day: 5 } : {}) })),
+    ...demoFees(),
     class_members: FX_MEMBERS.map((m) => ({ ...m, joined_at: iso(-24 * 19) })),
     // Trần Thu Hà helps An mark the Speaking Club (a "marking only" teacher, migration 012).
     class_teachers: [{ class_id: C2, teacher_id: T(2), role: "marking", added_by: T(1), added_at: iso(-24 * 5) }],
@@ -279,7 +281,12 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
     case "attendance":
       return row.student_id === uid || (me?.role === "teacher" && myClasses.includes((data.class_sessions ?? []).find((x) => x.id === row.session_id)?.class_id));
     case "fee_records":
-      return row.student_id === uid;
+    case "fee_discounts":
+      return row.student_id === uid || (me?.role === "teacher" && myClasses.includes(row.class_id));
+    case "fee_payments": {
+      const bill = (data.fee_records ?? []).find((f) => f.id === row.fee_id);
+      return !!bill && (bill.student_id === uid || (me?.role === "teacher" && myClasses.includes(bill.class_id)));
+    }
     default:
       return true;
   }

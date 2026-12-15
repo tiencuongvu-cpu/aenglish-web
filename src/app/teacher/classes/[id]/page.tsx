@@ -33,6 +33,8 @@ import {
 } from "../../actions";
 import { loadCustomIelts } from "@/lib/ielts-custom";
 import { canManage, classRole, ROLE_LABEL } from "@/lib/class-access";
+import ClassFees from "@/components/fees/ClassFees";
+import { loadFees } from "@/lib/fees-data";
 
 type Student = { id: string; full_name: string; username: string | null };
 
@@ -71,6 +73,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
 
   // Then everything that needs the student list, together.
   // Emails are read with the service role, only after the class check above (notFound for other classes).
+  const feesP = manage ? loadFees(supabase, { classIds: [id] }) : Promise.resolve(null);
   const [{ data: writingRows }, { data: speakingRows }, pulse, picker, workOptions, emailInfo] = await Promise.all([
     ids.length
       ? supabase.from("writing_attempts").select("id, user_id, task, prompt_id, overall, engine, created_at").in("user_id", ids).order("created_at", { ascending: false }).limit(200)
@@ -141,7 +144,8 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const attention = ranking.filter((r) => r.missing >= 1 || (r.pct != null && r.pct < 65) || quietIds.has(r.id)).slice(0, 6);
   const col = levelColor(cls.level);
 
-  const NAV = [["overview", "Overview"], ["tasks", `Tasks (${tasks.length})`], ["students", `Students (${students.length})`], ["ielts", `IELTS (${writing.length + speaking.length})`], ["materials", `Materials (${materials?.length ?? 0})`]];
+  const fees = await feesP;
+  const NAV = [["overview", "Overview"], ["tasks", `Tasks (${tasks.length})`], ["students", `Students (${students.length})`], ...(fees ? [["fees", "Fees"]] : []), ["ielts", `IELTS (${writing.length + speaking.length})`], ["materials", `Materials (${materials?.length ?? 0})`]];
 
   return (
     <>
@@ -346,6 +350,30 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             <ImportStudentsForm action={importStudents.bind(null, id)} />
           </div></>}
         </section>
+
+        {/* Fees: main and full teachers, and the admin (Row Level Security gives marking-only teachers no fee rows) */}
+        {fees && (
+          <section id="fees" className="card scroll-mt-24 space-y-5">
+            <div>
+              <h2 className="h2 text-2xl">Fees</h2>
+              <p className="mt-1 text-sm text-mute">A record of what each student owes and has paid. Nothing here takes or sends money. Students see only their own bills.</p>
+            </div>
+            {fees.enabled ? (
+              <ClassFees
+                classId={id}
+                plan={{ amount: (cls as { fee_amount?: number | null }).fee_amount ?? null, cycle: (cls as { fee_cycle?: "month" | "term" | "course" | null }).fee_cycle ?? null, dueDay: (cls as { fee_due_day?: number | null }).fee_due_day ?? null }}
+                students={students.map((s) => ({ id: s.id, name: s.full_name, email: emailInfo.get(s.id)?.email ?? null }))}
+                bills={fees.bills}
+                payments={fees.payments}
+                discounts={fees.discounts}
+                manage={manage}
+                isAdmin={profile.role === "admin"}
+              />
+            ) : (
+              <p className="rounded-2xl bg-butter-100 p-4 text-sm font-semibold">Fee tracking is ready but not switched on yet: it needs database update 017.</p>
+            )}
+          </section>
+        )}
 
         {/* IELTS practice */}
         <section id="ielts" className="card scroll-mt-24 space-y-5">

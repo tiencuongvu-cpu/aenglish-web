@@ -1,31 +1,50 @@
-import FeeBoard, { type Fee } from "@/components/admin/FeeBoard";
+import FeeBoard from "@/components/admin/FeeBoard";
+import FeeReport from "@/components/fees/FeeReport";
 import { requireRole } from "@/lib/auth";
+import { contactEmails } from "@/lib/contact-email";
+import { loadFees } from "@/lib/fees-data";
 
 export const metadata = { title: "Fees", robots: { index: false } };
 export const dynamic = "force-dynamic";
 
 export default async function FeesPage() {
   const { supabase } = await requireRole("admin");
-  const [fees, { data: people }, { data: classes }, { data: members }] = await Promise.all([
-    supabase.from("fee_records").select("id, student_id, class_id, period, amount, status, paid_on, note, created_at").order("created_at", { ascending: false }).limit(2000),
-    supabase.from("profiles").select("id, full_name").eq("role", "student").eq("status", "active").order("full_name"),
-    supabase.from("classes").select("id, name").order("name"),
+  const [fees, { data: people }, { data: classes }, { data: members }, { data: staff }] = await Promise.all([
+    loadFees(supabase),
+    supabase.from("profiles").select("id, full_name, status").eq("role", "student").order("full_name"),
+    supabase.from("classes").select("id, name, teacher_id").order("name"),
     supabase.from("class_members").select("class_id, student_id"),
+    supabase.from("profiles").select("id, full_name").in("role", ["teacher", "admin"]),
   ]);
   const byStudent = new Map<string, string[]>();
   for (const m of members ?? []) byStudent.set(m.student_id, [...(byStudent.get(m.student_id) ?? []), m.class_id]);
-  const students = (people ?? []).map((p) => ({ id: p.id, full_name: p.full_name, classIds: byStudent.get(p.id) ?? [] }));
+  const active = (people ?? []).filter((p) => p.status === "active");
+  const emails = await contactEmails([...new Set(fees.bills.map((b) => b.student_id))]);
+  const studentMap = Object.fromEntries((people ?? []).map((p) => [p.id, { name: p.full_name, email: emails.get(p.id) ?? null }]));
+
   return (
     <>
       <div>
         <p className="eyebrow">Fees</p>
-        <h1 className="h1 mt-2">Fee records</h1>
-        <p className="mt-2 max-w-2xl text-sm text-mute">A simple record of who has paid. Nothing here takes or sends money, and only you can see it. Each student sees only their own records on their dashboard.</p>
+        <h1 className="h1 mt-2">Fees and revenue</h1>
+        <p className="mt-2 max-w-2xl text-sm text-mute">
+          What each student owes and has paid, by class, teacher and month. Nothing here takes or sends money. Class teachers see the same for their own classes; each student sees only their own bills.
+        </p>
       </div>
-      {fees.error ? (
-        <p className="rounded-2xl bg-butter-100 p-4 font-semibold">Fee records are ready but not switched on yet: they need database update 015.</p>
+      {!fees.enabled ? (
+        <p className="rounded-2xl bg-butter-100 p-4 font-semibold">Fee tracking is ready but not switched on yet: it needs database update 017.</p>
       ) : (
-        <FeeBoard fees={(fees.data ?? []) as Fee[]} students={students} classes={classes ?? []} />
+        <>
+          <FeeReport
+            bills={fees.bills}
+            payments={fees.payments}
+            students={studentMap}
+            classes={(classes ?? []).map((c) => ({ id: c.id, name: c.name, teacherId: c.teacher_id }))}
+            teachers={Object.fromEntries((staff ?? []).map((t) => [t.id, t.full_name]))}
+            isAdmin
+          />
+          <FeeBoard students={active.map((p) => ({ id: p.id, full_name: p.full_name, classIds: byStudent.get(p.id) ?? [] }))} classes={(classes ?? []).map((c) => ({ id: c.id, name: c.name }))} />
+        </>
       )}
     </>
   );

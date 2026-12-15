@@ -1,11 +1,12 @@
 "use client";
 
-import { useActionState, useState } from "react";
+import { useState } from "react";
 import { saveSetting } from "@/app/admin/actions";
 import AiTextHelper from "@/components/ai/AiTextHelper";
 import PromoAiBox from "@/components/admin/PromoAiBox";
 import PromoBanner, { type PromoStats } from "@/components/PromoBanner";
 import type { Promo } from "@/lib/content/settings";
+import { stateLabel, useFormAction } from "@/lib/use-action";
 
 /**
  * One editable section of site text. Plain boxes for single pieces of text, and
@@ -225,7 +226,7 @@ export default function SettingsForm({ sectionKey, initial, isDefault, promoStat
   const section = SECTIONS[sectionKey];
   const [value, setValue] = useState<unknown>(initial);
   const [open, setOpen] = useState<number | null>(null);
-  const [state, action, pending] = useActionState(saveSetting.bind(null, sectionKey), undefined);
+  const [state, action, pending, done] = useFormAction(saveSetting.bind(null, sectionKey), undefined);
   if (!section) return null;
 
   const list = section.list;
@@ -241,7 +242,7 @@ export default function SettingsForm({ sectionKey, initial, isDefault, promoStat
   };
 
   return (
-    <form action={action} className="space-y-4">
+    <form onSubmit={action} className="space-y-4">
       <input type="hidden" name="value" value={JSON.stringify(tidy(value))} />
       {sectionKey === "promo" && (
         <PromoAiBox
@@ -310,7 +311,7 @@ export default function SettingsForm({ sectionKey, initial, isDefault, promoStat
         </div>
       )}
       <div className="flex flex-wrap items-center gap-3 border-t border-line pt-4">
-        <button className="btn" disabled={pending}>{pending ? "Saving…" : "Save this section"}</button>
+        <button className="btn" disabled={pending}>{stateLabel(pending, done, "Save this section", "Saving…", "Saved")}</button>
         {state?.ok && <span className="text-sm font-semibold text-lime-700">{state.ok}</span>}
         {state?.error && <span className="text-sm font-semibold text-rose-500">{state.error}</span>}
         {!isDefault && !state && <span className="text-xs text-mute">You have changed this section before.</span>}

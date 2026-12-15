@@ -9,6 +9,7 @@ import { fmtVnShort, isLive, isScheduled } from "@/lib/schedule";
 import { NEWS_2026 } from "@/lib/content/news-2026";
 import { PREVIOUS_VERSIONS } from "@/lib/content/news-2026-previous";
 import { deletePost, importNewsArchive, setPublished } from "../actions";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Posts & lessons" };
 
@@ -81,14 +82,14 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
       </div>
 
       {(archiveMissing > 0 || archiveOutdated > 0) && (
-        <form action={importNewsArchive} className="card flex flex-wrap items-center justify-between gap-4 border-tang-400 bg-tang-100">
+        <ActionForm action={importNewsArchive} className="card flex flex-wrap items-center justify-between gap-4 border-tang-400 bg-tang-100">
           <p className="text-ink-2">
             <strong>2026 lesson archive:</strong>{" "}
             {archiveMissing > 0 && <>{archiveMissing} of {NEWS_2026.length} lessons are not on the website yet. </>}
             {archiveOutdated > 0 && <>{archiveOutdated} lessons have a newer version (IELTS practice added). Lessons you edited yourself are not changed.</>}
           </p>
           <button className="btn btn-accent">Load and update the 2026 lessons</button>
-        </form>
+        </ActionForm>
       )}
 
       <section className="card space-y-4">
@@ -130,11 +131,11 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
                 <Link href={`/admin/posts/${p.id}`} className="btn-soft">Edit</Link>
                 <Link href={isLive(p) ? `/library/${p.slug}` : `/library/${p.slug}/preview`} className="btn-soft" target="_blank" prefetch={false}>{isLive(p) ? "View" : "Preview"}</Link>
                 {p.published ? (
-                  <form action={setPublished.bind(null, p.id, false)}><button className="btn-soft">Unpublish</button></form>
+                  <ActionForm action={setPublished.bind(null, p.id, false)}><button className="btn-soft">Unpublish</button></ActionForm>
                 ) : (
-                  <form action={setPublished.bind(null, p.id, true)}><button className="btn min-h-9 px-4">Publish</button></form>
+                  <ActionForm action={setPublished.bind(null, p.id, true)}><button className="btn min-h-9 px-4">Publish</button></ActionForm>
                 )}
-                <form action={deletePost.bind(null, p.id)}><ConfirmButton message={`Delete "${p.title}" for good?`}>Delete</ConfirmButton></form>
+                <ActionForm action={deletePost.bind(null, p.id)}><ConfirmButton message={`Delete "${p.title}" for good?`}>Delete</ConfirmButton></ActionForm>
               </div>
             </li>
           ))}

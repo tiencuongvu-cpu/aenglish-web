@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState, useTransition } from "react";
+import { useEffect, useRef, useState } from "react";
 import { saveInlineMarks } from "@/app/teacher/inline-mark-actions";
+import { stateLabel, useBusy } from "@/lib/use-action";
 
 export type InlineMark = { start: number; end: number; kind: string; note: string; quote?: string };
 
@@ -20,7 +21,7 @@ export default function InlineMarks({ id, essay, initial, canEdit, at }: { id: s
   const [draft, setDraft] = useState({ kind: "grammar", note: "" });
   const [msg, setMsg] = useState<{ ok?: string; error?: string }>({});
   const [dirty, setDirty] = useState(false);
-  const [pending, start] = useTransition();
+  const [pending, start, done] = useBusy();
   const box = useRef<HTMLDivElement>(null);
 
   // Remember the last text selected inside the essay (works with a mouse and on phones).
@@ -132,10 +133,11 @@ export default function InlineMarks({ id, essay, initial, canEdit, at }: { id: s
                 const r = await saveInlineMarks(id, marks.map(({ start: s, end, kind, note }) => ({ start: s, end, kind, note })));
                 setMsg(r);
                 if (r.ok) setDirty(false);
+                return r;
               })
             }
           >
-            {pending ? "Saving…" : "Save marks"}
+            {stateLabel(pending, done, "Save marks", "Saving…", "Saved")}
           </button>
           {dirty && !pending && <span className="text-sm text-mute">Not saved yet.</span>}
           {msg.ok && <span className="text-sm font-semibold text-lime-700">{msg.ok}</span>}

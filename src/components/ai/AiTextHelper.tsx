@@ -1,7 +1,8 @@
 "use client";
 
-import { useState, useTransition } from "react";
+import { useState } from "react";
 import { aiContent, type AiRequest, type AiResponse } from "@/app/content-ai-actions";
+import { useBusy } from "@/lib/use-action";
 
 type Done = Extract<AiResponse, { ok: true }>;
 
@@ -32,7 +33,7 @@ export default function AiTextHelper({
   const [brief, setBrief] = useState("");
   const [result, setResult] = useState<Done | null>(null);
   const [error, setError] = useState("");
-  const [pending, start] = useTransition();
+  const [pending, start] = useBusy();
   const [hasText, setHasText] = useState(false);
 
   function run() {

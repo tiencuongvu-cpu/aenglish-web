@@ -15,6 +15,7 @@ import { writingAiEnabled } from "@/lib/writing/marker";
 import { CRITERIA, CRITERION_LABEL, CRITERION_SHORT, type Attempt } from "@/lib/writing/types";
 import { loadCustomIelts, storedItem } from "@/lib/ielts-custom";
 import type { WritingPrompt } from "@/lib/writing/types";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Your IELTS Writing feedback", robots: { index: false } };
 
@@ -95,9 +96,9 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
             {!mine && (profile?.role === "teacher" || profile?.role === "admin") && (
               <div className="flex flex-wrap gap-2 rounded-2xl border-2 border-ink bg-lime-100 p-4 lg:col-span-2">
                 <p className="w-full text-sm font-bold">Teacher tools</p>
-                <form action={honourAttempt.bind(null, "writing", a.id)}>
+                <ActionForm action={honourAttempt.bind(null, "writing", a.id)}>
                   <button className="btn btn-accent">🏆 Honour in the Hall of Fame</button>
-                </form>
+                </ActionForm>
                 <Link href={`/teacher/students/${a.user_id}`} className="btn-ghost">Write a note to {owner.split(" ").pop()}</Link>
               </div>
             )}

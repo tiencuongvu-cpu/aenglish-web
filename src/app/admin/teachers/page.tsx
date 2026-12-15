@@ -5,6 +5,7 @@ import { fmtDate } from "@/lib/format";
 import { schoolReport } from "@/lib/school-report";
 import { setTeacherStatus } from "../actions";
 import { setCanCreateClasses } from "../teacher-actions";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Teachers" };
 
@@ -77,25 +78,25 @@ export default async function TeachersPage() {
               </p>
               {t.role === "teacher" && !me && (
                 <div className="flex flex-wrap items-center gap-2 border-t border-line pt-3">
-                  <form action={setCanCreateClasses.bind(null, t.id, !t.canCreate)}>
+                  <ActionForm action={setCanCreateClasses.bind(null, t.id, !t.canCreate)}>
                     <button className="btn-soft" data-can-create={t.canCreate ? "on" : "off"}>
                       {t.canCreate ? "✓ May open own classes (switch off)" : "✗ Only classes you give (allow own classes)"}
                     </button>
-                  </form>
+                  </ActionForm>
                   {t.status === "pending" && (
-                    <form action={setTeacherStatus.bind(null, t.id, "active")}>
+                    <ActionForm action={setTeacherStatus.bind(null, t.id, "active")}>
                       <button className="btn">Approve</button>
-                    </form>
+                    </ActionForm>
                   )}
                   {t.status === "active" && (
-                    <form action={setTeacherStatus.bind(null, t.id, "rejected")}>
+                    <ActionForm action={setTeacherStatus.bind(null, t.id, "rejected")}>
                       <ConfirmButton className="btn-soft" message="Stop this teacher? They can't sign in to their classes until you allow them again. Their classes and students stay.">Stop access</ConfirmButton>
-                    </form>
+                    </ActionForm>
                   )}
                   {t.status === "rejected" && (
-                    <form action={setTeacherStatus.bind(null, t.id, "active")}>
+                    <ActionForm action={setTeacherStatus.bind(null, t.id, "active")}>
                       <button className="btn-soft">Allow again</button>
-                    </form>
+                    </ActionForm>
                   )}
                 </div>
               )}

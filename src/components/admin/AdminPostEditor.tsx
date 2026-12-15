@@ -1,11 +1,12 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useActionState, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import AiWriter from "@/components/ai/AiWriter";
 import { savePostAdmin } from "@/app/admin/actions";
 import { parseLesson } from "@/lib/lesson";
 import PublishChoice from "./PublishChoice";
+import { stateLabel, useFormAction } from "@/lib/use-action";
 
 // The preview loads the first time the Preview tab is opened, so the editor itself opens faster.
 const LessonBody = dynamic(() => import("@/components/LessonBody"), { loading: () => <p className="text-mute">Loading the preview…</p> });
@@ -42,7 +43,7 @@ const KIND_HELP: Record<string, string> = {
 
 /** Write or change any post, with buttons that insert lesson parts and a live preview. */
 export default function AdminPostEditor({ post }: { post: EditablePost }) {
-  const [state, action, pending] = useActionState(savePostAdmin.bind(null, post.id), undefined);
+  const [state, action, pending, done] = useFormAction(savePostAdmin.bind(null, post.id), undefined);
   const [body, setBody] = useState(post.body);
   const [title, setTitle] = useState(post.title);
   const [excerpt, setExcerpt] = useState(post.excerpt);
@@ -71,7 +72,7 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
   }
 
   return (
-    <form action={action} className="space-y-6">
+    <form onSubmit={action} className="space-y-6">
       <section className="card grid gap-4 sm:grid-cols-6">
         <div className="sm:col-span-4">
           <label className="label" htmlFor="title">Title</label>
@@ -166,7 +167,7 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
 
       <div className="sticky bottom-4 z-10 flex flex-wrap items-center gap-4 rounded-2xl border border-line bg-white p-4 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
         <PublishChoice published={post.published} publishedAt={post.published_at} />
-        <button className="btn btn-accent" disabled={pending}>{pending ? "Saving…" : "Save"}</button>
+        <button className="btn btn-accent" disabled={pending}>{stateLabel(pending, done, "Save", "Saving…", "Saved")}</button>
         {state?.ok && <span className="text-sm font-semibold text-lime-700">{state.ok}</span>}
         {state?.error && <span className="text-sm font-semibold text-rose-500">{state.error}</span>}
       </div>

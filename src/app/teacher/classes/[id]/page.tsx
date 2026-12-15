@@ -33,6 +33,7 @@ import {
 } from "../../actions";
 import { loadCustomIelts } from "@/lib/ielts-custom";
 import { canManage, classRole, ROLE_LABEL } from "@/lib/class-access";
+import ActionForm from "@/components/ActionForm";
 
 type Student = { id: string; full_name: string; username: string | null };
 
@@ -296,20 +297,20 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                     {manage && <span className="btn-soft pointer-events-none group-open:bg-ink group-open:text-paper">Manage</span>}
                   </summary>
                   {manage && <div className="mt-3 grid gap-3 rounded-2xl bg-paper p-4 sm:grid-cols-2">
-                    <form action={updateStudentName.bind(null, id, s.id)} className="space-y-1.5">
+                    <ActionForm action={updateStudentName.bind(null, id, s.id)} className="space-y-1.5">
                       <label className="label" htmlFor={`name-${s.id}`}>Full name</label>
                       <div className="flex gap-2">
                         <input className="input" id={`name-${s.id}`} name="full_name" defaultValue={s.full_name} />
                         <button className="btn-soft shrink-0">Save</button>
                       </div>
-                    </form>
-                    <form action={resetPassword.bind(null, id, s.id)} className="space-y-1.5">
+                    </ActionForm>
+                    <ActionForm reset action={resetPassword.bind(null, id, s.id)} className="space-y-1.5">
                       <label className="label" htmlFor={`pw-${s.id}`}>New password</label>
                       <div className="flex gap-2">
                         <input className="input" id={`pw-${s.id}`} name="password" placeholder="At least 6 characters" minLength={6} required />
                         <button className="btn-soft shrink-0">Reset</button>
                       </div>
-                    </form>
+                    </ActionForm>
                     <div className="sm:col-span-2">
                       <ContactEmailForm
                         action={setStudentEmail.bind(null, s.id)}
@@ -321,12 +322,12 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                       />
                     </div>
                     <div className="flex flex-wrap gap-2 sm:col-span-2">
-                      <form action={removeFromClass.bind(null, id, s.id)}>
+                      <ActionForm action={removeFromClass.bind(null, id, s.id)}>
                         <ConfirmButton className="btn-soft" message="Remove this student from the class? Their account stays.">Remove from class</ConfirmButton>
-                      </form>
-                      <form action={deleteStudent.bind(null, id, s.id)}>
+                      </ActionForm>
+                      <ActionForm action={deleteStudent.bind(null, id, s.id)}>
                         <ConfirmButton message="Delete this account and all its work? This cannot be undone.">Delete account</ConfirmButton>
-                      </form>
+                      </ActionForm>
                     </div>
                   </div>}
                 </details>
@@ -417,16 +418,16 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                 <span className="min-w-0 flex-1 text-sm font-semibold">
                   {m.url ? <a href={m.url} target="_blank" rel="noreferrer" className="hover:text-brand-600">{m.title}</a> : m.title}
                 </span>
-                {manage && <form action={deleteMaterial.bind(null, id, m.id)}>
+                {manage && <ActionForm action={deleteMaterial.bind(null, id, m.id)}>
                   <ConfirmButton className="btn-soft" message="Delete this material?">Delete</ConfirmButton>
-                </form>}
+                </ActionForm>}
               </li>
             ))}
             {!materials?.length && <li className="text-mute">No materials yet.</li>}
           </ul>
           {manage && <div className="space-y-5 rounded-3xl bg-paper p-5">
             <MaterialUpload classId={id} />
-            <form action={addLinkMaterial.bind(null, id)} className="grid gap-3 sm:grid-cols-3 sm:items-end">
+            <ActionForm reset action={addLinkMaterial.bind(null, id)} className="grid gap-3 sm:grid-cols-3 sm:items-end">
               <div>
                 <label className="label">Video or link title</label>
                 <input className="input" name="title" required />
@@ -436,15 +437,15 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                 <input className="input" name="url" type="url" required />
               </div>
               <button className="btn-ghost">Add link</button>
-            </form>
+            </ActionForm>
           </div>}
         </section>
 
         {role === "owner" && <section className="flex flex-wrap items-center justify-between gap-4 rounded-3xl border-2 border-rose-500/40 bg-rose-100/50 p-5">
           <p className="text-sm"><span className="font-bold">Delete this class.</span> All its tasks and handed-in work are deleted too.</p>
-          <form action={deleteClass.bind(null, id)}>
+          <ActionForm action={deleteClass.bind(null, id)}>
             <ConfirmButton message="Delete this class with all its tasks and handed-in work? This cannot be undone.">Delete class</ConfirmButton>
-          </form>
+          </ActionForm>
         </section>}
       </main>
     </>

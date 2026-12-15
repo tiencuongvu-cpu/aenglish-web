@@ -6,6 +6,7 @@ import { requireRole } from "@/lib/auth";
 import { KIND_LABEL, postDate } from "@/lib/posts";
 import { fmtVnShort, isScheduled } from "@/lib/schedule";
 import { deleteDraft } from "../post-actions";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "My posts" };
 
@@ -48,7 +49,7 @@ export default async function TeacherPosts() {
                     <>
                       <Link href={`/library/${p.slug}/preview`} className="badge bg-white text-ink">Preview</Link>
                       <span className="badge bg-butter-300 text-ink">Waiting for review</span>
-                      <form action={deleteDraft.bind(null, p.id)}><ConfirmButton message="Delete this draft?">Delete</ConfirmButton></form>
+                      <ActionForm action={deleteDraft.bind(null, p.id)}><ConfirmButton message="Delete this draft?">Delete</ConfirmButton></ActionForm>
                     </>
                   )}
                 </div>

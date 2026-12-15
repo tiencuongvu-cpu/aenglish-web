@@ -27,10 +27,15 @@ export default function MaterialUpload({ classId }: { classId: string }) {
       setBusy(false);
       return setMsg(`Upload failed: ${error.message}`);
     }
-    await recordFileMaterial(classId, title, path);
-    form.reset();
-    setBusy(false);
-    setMsg("Uploaded.");
+    try {
+      await recordFileMaterial(classId, title, path);
+      form.reset();
+      setMsg("✓ Uploaded.");
+    } catch (e) {
+      setMsg(`Upload failed: ${(e as Error).message}`);
+    } finally {
+      setBusy(false);
+    }
   }
 
   return (

@@ -1,4 +1,5 @@
 import { approveStudent, rejectStudent } from "@/app/admin/actions";
+import ActionForm from "@/components/ActionForm";
 
 export type ClassOption = { id: string; name: string; level: string; teacher: string };
 
@@ -6,7 +7,7 @@ export type ClassOption = { id: string; name: string; level: string; teacher: st
 export default function StudentApproval({ studentId, classes, compact = false }: { studentId: string; classes: ClassOption[]; compact?: boolean }) {
   return (
     <div className={`flex flex-wrap items-end gap-2 ${compact ? "" : "pt-1"}`}>
-      <form action={approveStudent.bind(null, studentId)} className="flex flex-wrap items-end gap-2">
+      <ActionForm action={approveStudent.bind(null, studentId)} className="flex flex-wrap items-end gap-2">
         <label className="block">
           {!compact && <span className="label">Place them in</span>}
           <select name="class_id" defaultValue="free" className="input min-h-10 w-64 py-1.5" aria-label="Class for this student">
@@ -19,10 +20,10 @@ export default function StudentApproval({ studentId, classes, compact = false }:
           </select>
         </label>
         <button className="btn btn-lime min-h-10 px-4">Approve</button>
-      </form>
-      <form action={rejectStudent.bind(null, studentId)}>
+      </ActionForm>
+      <ActionForm action={rejectStudent.bind(null, studentId)}>
         <button className="btn-soft min-h-10">Decline</button>
-      </form>
+      </ActionForm>
     </div>
   );
 }

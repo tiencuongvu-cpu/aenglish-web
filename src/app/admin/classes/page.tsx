@@ -7,6 +7,7 @@ import { deleteClassAdmin } from "../actions";
 import { addClassTeacher, createClassFor, removeClassTeacher, setClassTeacherRole } from "../teacher-actions";
 import { AddClassTeacher, CreateClassForTeacher } from "@/components/admin/ClassTeacherForms";
 import { ROLE_LABEL } from "@/lib/class-access";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Classes" };
 
@@ -59,9 +60,9 @@ export default async function Classes() {
               <div className="flex gap-2">
                 <Link href={`/teacher/classes/${c.id}/dashboard`} className="btn-soft">📊 Dashboard</Link>
                 <Link href={`/teacher/classes/${c.id}`} className="btn-soft">Open class</Link>
-                <form action={deleteClassAdmin.bind(null, c.id)}>
+                <ActionForm action={deleteClassAdmin.bind(null, c.id)}>
                   <ConfirmButton message={`Delete the class "${c.name}"? Its materials, homework and marks are deleted too. Student accounts stay.`}>Delete</ConfirmButton>
-                </form>
+                </ActionForm>
               </div>
             </div>
             <div className="rounded-2xl border border-line bg-white p-3" data-class-teachers>
@@ -71,16 +72,16 @@ export default async function Classes() {
                 {co.filter((t) => t.class_id === c.id).map((t) => (
                   <li key={t.teacher_id} className="flex flex-wrap items-center gap-2">
                     <b>{teachers.find((x) => x.id === t.teacher_id)?.full_name ?? "Teacher"}</b>
-                    <form action={setClassTeacherRole.bind(null, c.id, t.teacher_id)} className="flex items-center gap-1">
+                    <ActionForm action={setClassTeacherRole.bind(null, c.id, t.teacher_id)} className="flex items-center gap-1">
                       <select name="role" defaultValue={t.role} className="input min-h-8 py-1 text-sm" aria-label="Rights">
                         <option value="full">{ROLE_LABEL.full}</option>
                         <option value="marking">{ROLE_LABEL.marking}</option>
                       </select>
                       <button className="btn-soft min-h-8 py-1">Save</button>
-                    </form>
-                    <form action={removeClassTeacher.bind(null, c.id, t.teacher_id)}>
+                    </ActionForm>
+                    <ActionForm action={removeClassTeacher.bind(null, c.id, t.teacher_id)}>
                       <ConfirmButton className="btn-soft min-h-8 py-1" message="Take this teacher off the class? The class and its work stay.">Remove</ConfirmButton>
-                    </form>
+                    </ActionForm>
                   </li>
                 ))}
               </ul>

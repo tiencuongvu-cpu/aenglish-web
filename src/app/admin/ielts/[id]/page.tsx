@@ -7,6 +7,7 @@ import { fmtDate } from "@/lib/format";
 import { itemWarnings } from "@/lib/ielts-gen/generate";
 import { KIND_LABEL, kindOfId, schemaFor } from "@/lib/ielts-gen/schemas";
 import { deleteIeltsItem, saveIeltsJson, saveIeltsText, setIeltsPublished } from "../../ielts-actions";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "IELTS question" };
 
@@ -55,9 +56,9 @@ export default async function IeltsItemPage({ params }: { params: Promise<{ id: 
 
       <section className="card-pop flex flex-wrap items-center gap-3">
         <Link href={href} className="btn btn-white">👀 See it as students will</Link>
-        <form action={setIeltsPublished.bind(null, id, !row.published)}>
+        <ActionForm action={setIeltsPublished.bind(null, id, !row.published)}>
           <button className={row.published ? "btn-ghost" : "btn btn-accent"} disabled={!valid && !row.published}>{row.published ? "Take it off the website" : "✅ Publish"}</button>
-        </form>
+        </ActionForm>
         <p className="text-sm text-mute">{row.published ? "Students see it on the practice pages and teachers can set it as a class task." : "Check it first: open the preview, read the answers and the notes."}</p>
       </section>
 
@@ -92,9 +93,9 @@ export default async function IeltsItemPage({ params }: { params: Promise<{ id: 
       )}
 
       <div className="flex justify-end">
-        <form action={deleteIeltsItem.bind(null, id)}>
+        <ActionForm action={deleteIeltsItem.bind(null, id)}>
           <ConfirmButton message="Delete this question for good? Students' feedback pages for it will stop opening. If students have used it, choose 'Take it off the website' instead.">Delete question</ConfirmButton>
-        </form>
+        </ActionForm>
       </div>
     </>
   );

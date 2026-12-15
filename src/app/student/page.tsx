@@ -24,6 +24,7 @@ import BadgesCard from "@/components/progress/Badges";
 import WeeklyEmailCard from "@/components/student/WeeklyEmailCard";
 import { loadAchievements } from "@/lib/progress/badges";
 import HowToUse from "@/components/HowToUse";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "My dashboard" };
 
@@ -581,13 +582,13 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="h2 text-2xl">My IELTS progress</h2>
                 {summaryRow && (
-                  <form action={refreshMySummary}><button className="btn-soft" title="Update the summary (once every 10 minutes)">↻ Update</button></form>
+                  <ActionForm action={refreshMySummary}><button className="btn-soft" title="Update the summary (once every 10 minutes)">↻ Update</button></ActionForm>
                 )}
               </div>
               <div className="mt-3">
                 <ProgressSummaryCard summary={(summaryRow?.summary as ProgressSummary) ?? null} engine={summaryRow?.engine} updatedAt={summaryRow?.updated_at}>
                   {!summaryRow && (writing.length > 0 || speaking.length > 0) && (
-                    <form action={refreshMySummary} className="mt-3"><button className="btn-soft">Make my summary now</button></form>
+                    <ActionForm action={refreshMySummary} className="mt-3"><button className="btn-soft">Make my summary now</button></ActionForm>
                   )}
                 </ProgressSummaryCard>
               </div>

@@ -1,13 +1,14 @@
 "use client";
 
-import { useState, useTransition } from "react";
+import { useState } from "react";
 import { makeParentLink, removeParentLink } from "@/app/teacher/parent-link-actions";
+import { stateLabel, useBusy } from "@/lib/use-action";
 
 /** Teacher: make, copy or turn off the private progress link for a student's parents. */
 export default function ParentLinkCard({ studentId, firstName, initialToken, site }: { studentId: string; firstName: string; initialToken: string | null; site: string }) {
   const [token, setToken] = useState(initialToken);
   const [msg, setMsg] = useState("");
-  const [busy, start] = useTransition();
+  const [busy, start, busyDone] = useBusy();
   const url = token ? `${site}/parent/${token}` : "";
 
   return (
@@ -47,7 +48,7 @@ export default function ParentLinkCard({ studentId, firstName, initialToken, sit
           disabled={busy}
           onClick={() => start(async () => { const r = await makeParentLink(studentId); if (r.token) { setToken(r.token); setMsg("Link ready. Copy it and send it to the parents."); } else setMsg(r.error ?? "Could not make a link."); })}
         >
-          {busy ? "Making…" : "Make a parent link"}
+          {stateLabel(busy, busyDone, "Make a parent link", "Making…", "Made")}
         </button>
       )}
       {msg && <p className="mt-2 text-sm font-semibold text-ink-2">{msg}</p>}

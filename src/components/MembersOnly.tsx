@@ -7,7 +7,7 @@ const WHAT = {
   Writing: { eyebrow: "IELTS Writing", opens: "IELTS Writing opens", title: "Sign in to practise IELTS Writing" },
   Speaking: { eyebrow: "IELTS Speaking", opens: "IELTS Speaking opens", title: "Sign in to practise IELTS Speaking" },
   Downloads: { eyebrow: "Downloads", opens: "Downloads open", title: "Sign in to download the IELTS books" },
-  Books: { eyebrow: "IELTS books", opens: "The books open", title: "Sign in to read the IELTS books" },
+  Books: { eyebrow: "Books", opens: "The books open", title: "Sign in to read our books" },
   Tests: { eyebrow: "IELTS Reading & Listening", opens: "The practice tests open", title: "Sign in to take the IELTS practice tests" },
 } as const;
 
@@ -61,7 +61,7 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
                 : skill === "Tests"
                   ? "Full Academic Reading and Listening tests with natural UK and US voices, instant band scores, an explanation for every answer and a dashboard that tracks your progress."
                   : skill === "Books"
-                  ? "The Academic IELTS series aimed at Band 9: Listening, Reading, Vocabulary and Grammar books to read online, with original recordings, passages, examples from our Band 9 models and practice with answers."
+                  ? "All our books: the six-book Academic IELTS series aimed at Band 9 (Writing, Speaking, Reading, Listening, Vocabulary, Grammar) and the Core English course books from A1 to C2, to read online or download, with practice and answers."
                   : "Academic IELTS Writing & Speaking: a complete PDF book with every question, plan, Band 9 model and examiner's commentary from the practice bank."}{" "}
             It&apos;s free: create an account or sign in with the details from your teacher.
           </p>

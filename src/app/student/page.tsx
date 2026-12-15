@@ -17,6 +17,8 @@ import { refreshMySummary } from "./summary-actions";
 import { loadCustomIelts } from "@/lib/ielts-custom";
 import LevelSync from "@/components/progress/LevelSync";
 import { LessonResultsList, StudyWeekCard } from "@/components/progress/StudyCards";
+import BandTracker from "@/components/ielts/BandTracker";
+import { loadBandSeries } from "@/lib/progress/bands";
 import NextLesson from "@/components/schedule/NextLesson";
 import BadgesCard from "@/components/progress/Badges";
 import WeeklyEmailCard from "@/components/student/WeeklyEmailCard";
@@ -63,6 +65,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
     supabase.from("progress_summaries").select("summary, engine, updated_at").eq("student_id", user.id).maybeSingle(),
     supabase.from("student_notes").select("id, kind, body, author_name, created_at").eq("student_id", user.id).order("created_at", { ascending: false }).limit(6),
   ]);
+  const bandSeries = loadBandSeries(supabase, user.id);
   const study = loadAchievements(supabase, user.id);
 
   const { data: memberships } = await supabase.from("class_members").select("classes(id, name, level, description)").eq("student_id", user.id);
@@ -344,6 +347,8 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 </div>
               </div>
             </section>
+
+            <BandTracker series={await bandSeries} />
 
             {/* Practice */}
             <section className="grid gap-6 md:grid-cols-3 [&>*]:min-w-0" id="practice">

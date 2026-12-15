@@ -385,7 +385,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                     ))}
                   </ul>
                 ) : (
-                  <p className="mt-2 text-sm text-ink-2">100 Task 1 and Task 2 questions with plans, Band 9 samples and instant marking.</p>
+                  <p className="mt-2 text-sm text-ink-2">200 Task 1 and Task 2 questions with plans, Band 9 samples and instant marking.</p>
                 )}
                 <div className="mt-4 flex gap-2">
                   <Link href="/writing" className="btn btn-accent flex-1">{writing.length ? "Write again" : "Start writing"}</Link>

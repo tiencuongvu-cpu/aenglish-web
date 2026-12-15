@@ -22,7 +22,7 @@ const PROMISES = [
   "Lessons are written by our own teachers and checked against the CEFR.",
   "Small online classes, so the teacher knows every student by name.",
   "Exam practice in the style of Cambridge English and IELTS, never copied material.",
-  "Our own IELTS Writing & Speaking book, free for every member, updated whenever we add new questions.",
+  "Our own six-book Academic IELTS series and A1–C2 course books, free for every member and updated whenever we add new material.",
   "We only celebrate students in the Hall of Fame when they (or their parents) agree.",
   "Honest advice: if a course is not right for you, we will tell you.",
 ];
@@ -83,7 +83,7 @@ export default async function AboutPage() {
                   &ldquo;I started Aenglish while training to be an English teacher at the University of Languages and International Studies (ULIS), Vietnam National University, Hanoi. I wanted lessons that feel alive: about the world my students read about every day, at a level they can really use.
                 </p>
                 <p>
-                  Twice a week we take a real story or a big IELTS topic and turn it into a full lesson, from A1 to C2. For students aiming high, my team and I also wrote <Link href="/downloads" className="font-bold text-brand-600 underline">Academic IELTS Writing &amp; Speaking</Link>, a book with a plan and two Band 9 answers for every question, and a clear explanation of why each one works. I hope it helps you enjoy English as much as I do.&rdquo;
+                  Twice a week we take a real story or a big IELTS topic and turn it into a full lesson, from A1 to C2. For students aiming high, my team and I also wrote the <Link href="/books" className="font-bold text-brand-600 underline">Academic IELTS series</Link>: six books on Writing, Speaking, Reading, Listening, Vocabulary and Grammar, with Band 9 answers and a clear explanation of why each one works. I hope it helps you enjoy English as much as I do.&rdquo;
                 </p>
               </blockquote>
               <div className="mt-5 flex flex-wrap items-center gap-3">
@@ -120,7 +120,7 @@ export default async function AboutPage() {
           <div className="grid gap-5 md:grid-cols-3">
             <Link href="/level-test" className="group rounded-3xl border border-line bg-tang-500 p-7 transition hover:-translate-y-1 ">
               <p className="font-display text-2xl font-bold">Find your level</p>
-              <p className="mt-2 text-ink/80">12 questions, about 3 minutes.</p>
+              <p className="mt-2 text-ink/80">18 questions, about 10 minutes.</p>
               <p className="mt-6 font-bold">Start the check →</p>
             </Link>
             <Link href="/courses" className="group rounded-3xl border border-line bg-sky-100 p-7 transition hover:-translate-y-1 ">

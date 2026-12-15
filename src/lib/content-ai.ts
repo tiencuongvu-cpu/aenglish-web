@@ -451,3 +451,52 @@ export async function draftReply(r: ReplyRequest, site: string): Promise<AiDraft
   }
   return fallbackReply(r, site);
 }
+
+// ---------------------------------------------------------------- the top page advertisement
+
+export type PromoRequest = { brief: string; current: string; facts: string };
+const PromoSchema = z.object({
+  badge: z.string().min(2).max(40),
+  title: z.string().min(8).max(90),
+  highlight: z.string().max(40),
+  text: z.string().min(20).max(320),
+  points: z.array(z.string().min(3).max(60)).min(2).max(4),
+  ctaLabel: z.string().min(2).max(30),
+});
+export type PromoDraft = z.infer<typeof PromoSchema>;
+
+export function promoPrompt(r: PromoRequest) {
+  return `Write the big advertisement banner at the very top of an English school's home page.
+What the admin wants it to promote: """${r.brief.slice(0, 600)}"""
+${r.facts ? `True facts about the school and the feature (use only these, never invent numbers, prices or dates): ${r.facts.slice(0, 900)}` : ""}
+${r.current.trim() ? `The banner now (keep what is good, make it better): ${r.current.slice(0, 900)}` : ""}
+Audience: Vietnamese students and parents with B1–C1 English, so use short, simple, lively words.
+Return JSON {"badge":"","title":"","highlight":"","text":"","points":[],"ctaLabel":""}:
+- badge: 2–5 words, e.g. "New · Free for members".
+- title: an eye-catching headline, under 60 characters.
+- highlight: 1–4 words copied exactly from the title, to be highlighted.
+- text: 1–2 sentences, under 220 characters, saying what you get and why it helps.
+- points: 3 short benefits, each under 40 characters.
+- ctaLabel: the main button, 2–4 words, starting with a verb.
+Plain text only: no markdown, no emoji, no links, no quotes around the text.`;
+}
+
+export async function draftPromo(r: PromoRequest): Promise<{ ai: boolean; draft: PromoDraft | null; notes: string[] }> {
+  const d = await ask("content-promo", promoPrompt(r), PromoSchema, 700);
+  if (!d) return { ai: false, draft: null, notes: ["The AI is busy, not set up or today's AI limit is used up, so there is no suggestion. Change the words yourself, or try again in a minute."] };
+  const clean = (x: string, n: number) => stripLinks(x).replace(/\*\*/g, "").replace(/^["“]|["”]$/g, "").replace(/\s+/g, " ").trim().slice(0, n);
+  const title = clean(d.title, 90);
+  const hl = clean(d.highlight, 40);
+  return {
+    ai: true,
+    draft: {
+      badge: clean(d.badge, 40),
+      title,
+      highlight: hl && title.toLowerCase().includes(hl.toLowerCase()) ? hl : "",
+      text: clean(d.text, 320),
+      points: d.points.map((p) => clean(p, 60)).filter(Boolean).slice(0, 4),
+      ctaLabel: clean(d.ctaLabel, 30),
+    },
+    notes: [],
+  };
+}

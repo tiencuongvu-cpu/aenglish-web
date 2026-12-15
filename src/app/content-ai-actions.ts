@@ -8,8 +8,11 @@
  */
 import { MESSAGE_TOPICS } from "@/lib/content/site";
 import { getSettings } from "@/lib/content/settings";
+import { LISTENING_TESTS, READING_TESTS } from "@/lib/ielts-tests";
+import { MOCK_TESTS } from "@/lib/ielts-tests/mock";
 import {
   draftNote,
+  draftPromo,
   draftReply,
   draftSiteText,
   improveText,
@@ -19,6 +22,7 @@ import {
   type ImproveHow,
   type Length,
   type NoteKind,
+  type PromoDraft,
   type StudentFacts,
   type Tone,
 } from "@/lib/content-ai";
@@ -142,4 +146,30 @@ async function replyDraft(ctx: Awaited<ReturnType<typeof writerCtx>>, req: Extra
     ok: true,
     ...(await draftReply({ name: String(m.name ?? ""), topic: topics[m.topic] ?? String(m.topic ?? ""), message: String(m.body ?? ""), brief: s(req.brief, 500), current: s(req.current, 3000), signer: ctx.name || "Aenglish", facts }, SITE)),
   };
+}
+
+export type PromoResponse = { ok: true; ai: boolean; draft: PromoDraft | null; notes: string[] } | { ok: false; error: string };
+
+/** "✨ Write the banner with AI" in Admin > Site text > Top page advertisement. Admin only; returns a draft, saves nothing. */
+export async function aiPromo(brief: string, current: string): Promise<PromoResponse> {
+  let ctx: Awaited<ReturnType<typeof writerCtx>>;
+  try {
+    ctx = await writerCtx();
+  } catch (e) {
+    return { ok: false, error: (e as Error).message };
+  }
+  if (!ctx.isAdmin) return { ok: false, error: "Only the admin can change the site text." };
+  const b = s(brief, 600).trim();
+  if (b.length < 8) return { ok: false, error: "Write one sentence about what the banner should promote first." };
+  const facts = [
+    `Members (joining is free) can take full IELTS Academic practice tests online: ${READING_TESTS.length} Reading tests, ${LISTENING_TESTS.length} Listening tests and ${MOCK_TESTS.length} full mock tests.`,
+    "Each Reading and Listening test has 40 questions and real exam timing; the band score appears the moment you finish; every answer is explained with the exact words from the passage or recording; results are saved on a progress dashboard.",
+    "Members also get the Academic IELTS books (Writing, Speaking, Vocabulary, Grammar, Listening, Reading) and two new English lessons every week, from A1 to C2.",
+  ].join(" ");
+  try {
+    return { ok: true, ...(await draftPromo({ brief: b, current: s(current, 900), facts })) };
+  } catch (e) {
+    console.error("aiPromo:", (e as Error).message);
+    return { ok: false, error: "Something went wrong. Please try again." };
+  }
 }

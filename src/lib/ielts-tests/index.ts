@@ -8,6 +8,8 @@ import { L05 } from "./listening/l05";
 import { L06 } from "./listening/l06";
 import { L07 } from "./listening/l07";
 import { L08 } from "./listening/l08";
+import { L09 } from "./listening/l09";
+import { L10 } from "./listening/l10";
 import { R01 } from "./reading/r01";
 import { R02 } from "./reading/r02";
 import { R03 } from "./reading/r03";
@@ -16,9 +18,11 @@ import { R05 } from "./reading/r05";
 import { R06 } from "./reading/r06";
 import { R07 } from "./reading/r07";
 import { R08 } from "./reading/r08";
+import { R09 } from "./reading/r09";
+import { R10 } from "./reading/r10";
 
-export const READING_TESTS: ReadingTest[] = [R01, R02, R03, R04, R05, R06, R07, R08];
-export const LISTENING_TESTS: ListeningTest[] = [L01, L02, L03, L04, L05, L06, L07, L08];
+export const READING_TESTS: ReadingTest[] = [R01, R02, R03, R04, R05, R06, R07, R08, R09, R10];
+export const LISTENING_TESTS: ListeningTest[] = [L01, L02, L03, L04, L05, L06, L07, L08, L09, L10];
 
 export function testsFor(skill: Skill): Test[] {
   return skill === "reading" ? READING_TESTS : LISTENING_TESTS;

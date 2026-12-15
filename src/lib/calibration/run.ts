@@ -110,40 +110,60 @@ async function withRetry<T>(fn: () => Promise<T | null>): Promise<{ value: T | n
 
 let running = false;
 
-/** Start a run in the background. Returns false if this version has already run or one is running. */
-export async function startCalibration(version: string): Promise<{ started: boolean; reason?: string }> {
+type StoredRow = Row & { sample_id: string; error: string | null };
+
+/**
+ * Start a run in the background. With resume, a run of this version that was cut off (for example by a
+ * site update restarting the server) carries on where it stopped instead of starting again.
+ */
+export async function startCalibration(version: string, opts: { resume?: boolean } = {}): Promise<{ started: boolean; reason?: string }> {
   if (running) return { started: false, reason: "A check is already running." };
   if (!writingAiEnabled()) return { started: false, reason: "No AI examiner key is set up on the server." };
   const db = createAdminClient();
-  const { data: run, error } = await db.from("calibration_runs").insert({ version, status: "running", started_at: new Date().toISOString() }).select("id").single();
-  if (error || !run) return { started: false, reason: error?.code === "23505" ? "This version has already been checked." : error?.message ?? "Could not start." };
+  let runId: string | null = null;
+  if (opts.resume) {
+    const { data: old } = await db.from("calibration_runs").select("id, status").eq("version", version).maybeSingle();
+    if (old?.status === "done") return { started: false, reason: "This version has already been checked." };
+    if (old) {
+      runId = old.id as string;
+      await db.from("calibration_runs").update({ status: "running", finished_at: null }).eq("id", runId);
+    }
+  }
+  if (!runId) {
+    const { data: run, error } = await db.from("calibration_runs").insert({ version, status: "running", started_at: new Date().toISOString() }).select("id").single();
+    if (error || !run) return { started: false, reason: error?.code === "23505" ? "This version has already been checked." : error?.message ?? "Could not start." };
+    runId = run.id as string;
+  }
+  const id = runId;
   running = true;
   void (async () => {
-    const rows: Row[] = [];
+    const { data: prev } = await db.from("calibration_results").select("sample_id, kind, intended, given, intended_overall, given_overall, error").eq("run_id", id);
+    const kept = ((prev ?? []) as StoredRow[]).filter((r) => !r.error && r.given);
+    const done = new Set(kept.map((r) => r.sample_id));
+    const rows: Row[] = kept.map((r) => ({ ...r, intended_overall: Number(r.intended_overall), given_overall: r.given_overall == null ? null : Number(r.given_overall) }));
     let model: string | null = null;
+    const save = async (sample: string, row: Row, value: { model?: string; feedback?: unknown } | null, err: string | null) => {
+      rows.push(row);
+      model = value?.model ?? model;
+      await db.from("calibration_results").upsert({ run_id: id, sample_id: sample, ...row, model: value?.model ?? null, error: err, feedback: value?.feedback ?? null }, { onConflict: "run_id,sample_id" });
+    };
     try {
       for (const w of resolvedWriting()) {
         const p = getPrompt(w.promptId);
-        if (!p || !w.text) continue;
+        if (!p || !w.text || done.has(w.id)) continue;
         const { value, error: err } = await withRetry(() => aiMarkEssay(p, w.text, null, { ignorePause: true }));
-        const row: Row = { kind: "writing", intended: w.intended, given: value?.bands ?? null, intended_overall: taskBand(w.intended as Record<Criterion, number>)!, given_overall: value?.overall ?? null };
-        rows.push(row);
-        model = value?.model ?? model;
-        await db.from("calibration_results").insert({ run_id: run.id, sample_id: w.id, ...row, model: value?.model ?? null, error: err, feedback: value?.feedback ?? null });
+        await save(w.id, { kind: "writing", intended: w.intended, given: value?.bands ?? null, intended_overall: taskBand(w.intended as Record<Criterion, number>)!, given_overall: value?.overall ?? null }, value, err);
         await sleep(8_000);
       }
       for (const s of resolvedSpeaking()) {
-        const mode = "part23" as const;
-        const { value, error: err } = await withRetry(() => aiMarkSpeaking(mode, s.setId, s.answers));
-        const row: Row = { kind: "speaking", intended: s.intended, given: value?.bands ?? null, intended_overall: speakBand(s.intended as Record<SpeakCriterion, number>)!, given_overall: value?.overall ?? null };
-        rows.push(row);
-        model = value?.model ?? model;
-        await db.from("calibration_results").insert({ run_id: run.id, sample_id: s.id, ...row, model: value?.model ?? null, error: err, feedback: value?.feedback ?? null });
+        if (done.has(s.id)) continue;
+        const { value, error: err } = await withRetry(() => aiMarkSpeaking("part23", s.setId, s.answers));
+        await save(s.id, { kind: "speaking", intended: s.intended, given: value?.bands ?? null, intended_overall: speakBand(s.intended as Record<SpeakCriterion, number>)!, given_overall: value?.overall ?? null }, value, err);
         await sleep(8_000);
       }
-      await db.from("calibration_runs").update({ status: "done", model, summary: summarise(rows), finished_at: new Date().toISOString() }).eq("id", run.id);
+      await db.from("calibration_runs").update({ status: "done", model, summary: summarise(rows), finished_at: new Date().toISOString() }).eq("id", id);
     } catch (e) {
-      await db.from("calibration_runs").update({ status: "failed", model, summary: { ...summarise(rows), error: (e as Error).message.slice(0, 300) }, finished_at: new Date().toISOString() }).eq("id", run.id);
+      await db.from("calibration_runs").update({ status: "failed", model, summary: { ...summarise(rows), error: (e as Error).message.slice(0, 300) }, finished_at: new Date().toISOString() }).eq("id", id);
     } finally {
       running = false;
     }
@@ -151,13 +171,15 @@ export async function startCalibration(version: string): Promise<{ started: bool
   return { started: true };
 }
 
-/** Called once when the server starts: check this version of the examiner if it has not been checked yet. */
+/** Called once when the server starts: check this version of the examiner, or finish its check if a restart cut it off. */
 export async function calibrateOnBoot() {
   if (process.env.NEXT_PUBLIC_DEMO_MODE === "1" || !process.env.SUPABASE_SERVICE_ROLE_KEY) return;
   if (process.env.CALIBRATION_ON_BOOT === "0") return;
   await sleep(90_000);
   try {
-    await startCalibration(CALIBRATION_VERSION);
+    // Older versions still marked "running" were cut off by a restart and will not be finished: close them.
+    await createAdminClient().from("calibration_runs").update({ status: "failed", finished_at: new Date().toISOString() }).eq("status", "running").neq("version", CALIBRATION_VERSION);
+    await startCalibration(CALIBRATION_VERSION, { resume: true });
   } catch (e) {
     console.error("Calibration:", (e as Error).message);
   }

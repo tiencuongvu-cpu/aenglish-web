@@ -37,7 +37,7 @@ export default async function BookChapter({ params }: P) {
       <main className="bkw py-8 sm:py-10">
         <div className="bk px-3">
           <p className="lb-web-crumbs">
-            <Link href="/books">IELTS books</Link> › <Link href={`/books/${o.book}`}>{o.title}</Link> › Part {ref.p.letter} · {ref.p.title}
+            <Link href="/books">Books</Link> › <Link href={`/books/${o.book}`}>{o.title}</Link> › Part {ref.p.letter} · {ref.p.title}
           </p>
           {ref.c.body ? (
             <section className="bk-sheet">

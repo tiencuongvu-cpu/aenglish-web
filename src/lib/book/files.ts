@@ -10,7 +10,7 @@ export const BOOK_INFO: Record<BookVolume, { title: string; sub: string; blurb: 
   complete: {
     title: "Academic IELTS Writing & Speaking",
     sub: "The complete book",
-    blurb: "Everything in one file: the Writing and Speaking guides, all 200 Writing questions and all 94 Speaking sets with plans, two Band 9 models each, examiner's commentary and language notes.",
+    blurb: "Everything in one file: the Writing and Speaking guides, all 200 Writing questions and all 100 Speaking sets, each with two Band 9 models, an examiner's commentary and language notes.",
   },
   writing: {
     title: "Academic IELTS Writing",
@@ -20,7 +20,7 @@ export const BOOK_INFO: Record<BookVolume, { title: string; sub: string; blurb: 
   speaking: {
     title: "Academic IELTS Speaking",
     sub: "Volume 2",
-    blurb: "How Speaking is marked, the Part 1 and Part 2–3 methods, then 50 Part 1 topics and 44 cue cards with their Part 3 discussions, by theme.",
+    blurb: "How Speaking is marked, the Part 1 and Part 2–3 methods, then 50 Part 1 topics and 50 cue cards with their Part 3 discussions, by theme.",
   },
 };
 

@@ -30,13 +30,13 @@ export const GRAMMAR: BookOutline = {
   title: "Academic IELTS Grammar",
   short: "Grammar",
   back: "Build every sentence with control, from the word to the whole paragraph.",
-  coverFact: ["294", "Band 9 models", "quoted as examples"],
+  coverFact: ["300", "questions with Band 9 models", "quoted as examples"],
   subtitle: "From the word to the whole sentence: the grammar Band 9 answers are built on, for Writing and Speaking",
   kicker: "IELTS Academic · Writing & Speaking · Bands 6 to 9",
   intro: [
     "Grammatical Range and Accuracy is a quarter of your Writing and Speaking score. Examiners look for two things at once: a wide range of structures, and control of them. A Band 9 answer is not full of rare structures; it uses ordinary ones, of every kind, almost without error.",
     "This book builds that control from the bottom up. Part B starts with the parts of speech. Part C shows how words join into phrases, and Part D how phrases and clauses join into the four sentence types and the structures that give writing its variety. Part E covers punctuation and the sentence errors that cost the most marks. Part F puts it all together for each part of the test.",
-    "Every example sentence marked with a code (for example **T2-70 · Model A**) is taken word for word from the 294 Band 9 models in Academic IELTS Writing & Speaking, so you see each structure doing real work in a real answer. Every unit starts with a short test, explains the rule in plain English, shows the patterns, warns you about the mistakes Vietnamese learners make most and ends with practice. Answers are in the key at the end of each chapter.",
+    "Every example sentence marked with a code (for example **T2-70 · Model A**) is taken word for word from the Band 9 models for the 300 questions in Academic IELTS Writing & Speaking, so you see each structure doing real work in a real answer. Every unit starts with a short test, explains the rule in plain English, shows the patterns, warns you about the mistakes Vietnamese learners make most and ends with practice. Answers are in the key at the end of each chapter.",
   ],
   howTo: [
     ["Try it first", "A short task to find out what you already know."],

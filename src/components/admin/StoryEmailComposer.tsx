@@ -1,8 +1,9 @@
 "use client";
 
-import { useMemo, useState, useTransition } from "react";
+import { useMemo, useState } from "react";
 import { generateStoryEmail, sendStoryEmail, sendStoryTest } from "@/app/admin/email-actions";
 import { SITE_URL, storyEmailHtml } from "@/lib/story-email-format";
+import { stateLabel, useBusy } from "@/lib/use-action";
 
 export type LessonOption = { slug: string; title: string; level: string | null; date: string };
 
@@ -33,8 +34,8 @@ export default function StoryEmailComposer({
   const [note, setNote] = useState("");
   const [result, setResult] = useState<{ ok?: string; error?: string } | null>(null);
   const [tab, setTab] = useState<"edit" | "preview">("edit");
-  const [generating, startGen] = useTransition();
-  const [sending, startSend] = useTransition();
+  const [generating, startGen, generatingDone] = useBusy();
+  const [sending, startSend, sendingDone] = useBusy();
   const lesson = lessons.find((l) => l.slug === slug);
   const before = sentBefore[slug] ?? [];
   const html = useMemo(() => storyEmailHtml(subject.replace(/\{name\}/gi, "Minh Anh") || "(no subject yet)", body || "(The email text will show here.)", "Minh Anh", `${SITE_URL}/library/${slug}`), [subject, body, slug]);
@@ -74,7 +75,7 @@ export default function StoryEmailComposer({
           </select>
         </label>
         <button type="button" className="btn btn-accent" disabled={!slug || generating} onClick={generate}>
-          {generating ? "Writing…" : "✨ Draft with AI"}
+          {stateLabel(generating, generatingDone, "✨ Draft with AI", "Writing…", "Written")}
         </button>
       </div>
       {before.length > 0 && (
@@ -121,7 +122,7 @@ export default function StoryEmailComposer({
           disabled={!ready || sending || !mail}
           onClick={() => {
             setResult(null);
-            startSend(async () => setResult(await sendStoryTest(slug, subject, body)));
+            startSend(async () => { const r = await sendStoryTest(slug, subject, body); setResult(r); return r; });
           }}
         >
           Send test to me{myEmail ? ` (${myEmail})` : ""}
@@ -134,10 +135,10 @@ export default function StoryEmailComposer({
             const again = before.length ? `\n\nThis lesson was already emailed on ${before.join(", ")}.` : "";
             if (!confirm(`Send “${subject}” to ${count} student${count === 1 ? "" : "s"} now? Each student gets their own email.${again}`)) return;
             setResult(null);
-            startSend(async () => setResult(await sendStoryEmail(slug, subject, body, count)));
+            startSend(async () => { const r = await sendStoryEmail(slug, subject, body, count); setResult(r); return r; });
           }}
         >
-          {sending ? "Sending…" : `Send to ${count} student${count === 1 ? "" : "s"}`}
+          {stateLabel(sending, sendingDone, `Send to ${count} student${count === 1 ? "" : "s"}`, "Sending…", "Sent")}
         </button>
         {lesson && <span className="text-xs text-mute">Lesson: {lesson.title}</span>}
         {!mail && <p className="basis-full text-sm font-semibold text-rose-500">Email is not set up on the server (SMTP_HOST, SMTP_USER, SMTP_PASS), so nothing can be sent. You can still write and preview the email.</p>}

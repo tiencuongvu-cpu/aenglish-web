@@ -11,6 +11,7 @@ import { requireRole } from "@/lib/auth";
 import { relTime } from "@/lib/format";
 import { EMPTY_STATS, lastSeen, loadStudyStats } from "@/lib/progress/study";
 import { deleteAccount } from "../../actions";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Person" };
 
@@ -121,9 +122,9 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
             <section className="card space-y-3 border-rose-500/40">
               <h2 className="h2 text-2xl">Delete account</h2>
               <p className="text-sm text-mute">Removes the account, their class places, handed-in work and pig. This can&apos;t be undone.</p>
-              <form action={deleteAccount.bind(null, p.id)}>
+              <ActionForm action={deleteAccount.bind(null, p.id)}>
                 <ConfirmButton message={`Delete ${p.full_name}'s account and all their work for good?`}>Delete this account</ConfirmButton>
-              </form>
+              </ActionForm>
             </section>
           )}
         </div>

@@ -1,8 +1,9 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useMemo, useState, useTransition } from "react";
+import { useMemo, useState } from "react";
 import { addFees, deleteFee, setFeeStatus } from "@/app/admin/fee-actions";
+import { stateLabel, useBusy } from "@/lib/use-action";
 
 export type Fee = { id: string; student_id: string; class_id: string | null; period: string; amount: number; status: "due" | "paid" | "waived"; paid_on: string | null; note: string | null; created_at: string };
 type Person = { id: string; full_name: string; classIds: string[] };
@@ -13,7 +14,7 @@ const TONE = { due: "bg-tang-400", paid: "bg-lime-300", waived: "bg-paper-2" } a
 
 export default function FeeBoard({ fees, students, classes }: { fees: Fee[]; students: Person[]; classes: Cls[] }) {
   const router = useRouter();
-  const [pending, start] = useTransition();
+  const [pending, start, done] = useBusy();
   const [msg, setMsg] = useState<{ ok?: string; error?: string }>({});
   const [form, setForm] = useState({ classId: "", studentIds: [] as string[], period: "", amount: "", status: "due", note: "" });
   const [show, setShow] = useState<"due" | "all">("due");
@@ -34,6 +35,7 @@ export default function FeeBoard({ fees, students, classes }: { fees: Fee[]; stu
       const r = await fn();
       setMsg(r);
       if (r.ok) router.refresh();
+      return r;
     });
 
   return (
@@ -90,7 +92,7 @@ export default function FeeBoard({ fees, students, classes }: { fees: Fee[]; stu
         </label>
         <label className="sm:col-span-4"><span className="label">Note (optional)</span><input className="input" maxLength={300} value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })} placeholder="e.g. paid in cash, sibling discount" /></label>
         <div className="flex flex-wrap items-center gap-3 sm:col-span-6">
-          <button className="btn btn-accent" disabled={pending}>{pending ? "Saving…" : "Add fee"}</button>
+          <button className="btn btn-accent" disabled={pending}>{stateLabel(pending, done, "Add fee", "Saving…", "Saved")}</button>
           {msg.ok && <span className="text-sm font-semibold text-lime-700">{msg.ok}</span>}
           {msg.error && <span className="text-sm font-semibold text-rose-500">{msg.error}</span>}
         </div>

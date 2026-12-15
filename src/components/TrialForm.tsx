@@ -1,13 +1,14 @@
 "use client";
 
-import { useActionState, useState } from "react";
-import { requestTrial, type TrialState } from "@/app/trial/actions";
+import { useState } from "react";
+import { requestTrial } from "@/app/trial/actions";
 import { TRIAL_GOALS, TRIAL_LEVELS, TRIAL_WHO } from "@/lib/trial";
+import { stateLabel, useFormAction } from "@/lib/use-action";
 
 const chip = "chip cursor-pointer px-4 py-2 text-sm has-[:checked]:border-ink has-[:checked]:bg-ink has-[:checked]:text-paper";
 
 export default function TrialForm({ defaultLevel }: { defaultLevel?: string }) {
-  const [state, action, pending] = useActionState<TrialState, FormData>(requestTrial, undefined);
+  const [state, action, pending, done] = useFormAction(requestTrial, undefined, { reset: true });
   const [who, setWho] = useState("me");
   const [goal, setGoal] = useState("ielts");
 
@@ -20,7 +21,7 @@ export default function TrialForm({ defaultLevel }: { defaultLevel?: string }) {
     );
 
   return (
-    <form action={action} className="grid gap-4 sm:grid-cols-2">
+    <form onSubmit={action} className="grid gap-4 sm:grid-cols-2">
       <fieldset className="sm:col-span-2">
         <legend className="label">The lesson is for</legend>
         <div className="flex flex-wrap gap-2">
@@ -92,7 +93,7 @@ export default function TrialForm({ defaultLevel }: { defaultLevel?: string }) {
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
       {state?.error && <p className="rounded-xl bg-rose-100 px-4 py-3 text-sm font-semibold text-rose-500 sm:col-span-2">{state.error}</p>}
       <div className="flex flex-wrap items-center gap-4 sm:col-span-2">
-        <button className="btn btn-accent btn-lg" disabled={pending}>{pending ? "Sending…" : "Book my free trial"}</button>
+        <button className="btn btn-accent btn-lg" disabled={pending}>{stateLabel(pending, done, "Book my free trial", "Sending…", "Sent")}</button>
         <p className="text-xs text-mute">We only use your details to arrange the lesson.</p>
       </div>
     </form>

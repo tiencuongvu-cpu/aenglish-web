@@ -1,8 +1,9 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState, useTransition } from "react";
+import { useState } from "react";
 import { addSessions, deleteSession, saveAttendance } from "@/app/teacher/schedule-actions";
+import { stateLabel, useBusy } from "@/lib/use-action";
 
 export type Session = { id: string; starts_at: string; minutes: number; topic: string | null; place: string | null };
 export type Mark = { session_id: string; student_id: string; status: string; note: string | null };
@@ -20,7 +21,7 @@ const fmt = (iso: string) =>
 
 function Register({ classId, s, students, marks, canEdit }: { classId: string; s: Session; students: Student[]; marks: Mark[]; canEdit: boolean }) {
   const router = useRouter();
-  const [pending, start] = useTransition();
+  const [pending, start, done] = useBusy();
   const [msg, setMsg] = useState<{ ok?: string; error?: string }>({});
   const saved = new Map(marks.filter((m) => m.session_id === s.id).map((m) => [m.student_id, m]));
   const [state, setState] = useState<Record<string, { status: string; note: string }>>(() =>
@@ -73,7 +74,7 @@ function Register({ classId, s, students, marks, canEdit }: { classId: string; s
               })
             }
           >
-            {pending ? "Saving…" : saved.size ? "Update the register" : "Save the register"}
+            {stateLabel(pending, done, saved.size ? "Update the register" : "Save the register", "Saving…", "Saved")}
           </button>
           {msg.ok && <span className="text-sm font-semibold text-lime-700">{msg.ok}</span>}
           {msg.error && <span className="text-sm font-semibold text-rose-500">{msg.error}</span>}
@@ -85,7 +86,7 @@ function Register({ classId, s, students, marks, canEdit }: { classId: string; s
 
 export default function ClassSchedule({ classId, sessions, marks, students, canEdit, now }: { classId: string; sessions: Session[]; marks: Mark[]; students: Student[]; canEdit: boolean; now: number }) {
   const router = useRouter();
-  const [pending, start] = useTransition();
+  const [pending, start, done] = useBusy();
   const [msg, setMsg] = useState<{ ok?: string; error?: string }>({});
   const today = new Date(now + 7 * 3600_000).toISOString().slice(0, 10);
   const [form, setForm] = useState({ date: today, time: "18:00", minutes: 90, topic: "", place: "", weeks: 1 });
@@ -130,7 +131,7 @@ export default function ClassSchedule({ classId, sessions, marks, students, canE
             </select>
           </label>
           <div className="flex flex-wrap items-end gap-3 sm:col-span-4">
-            <button className="btn btn-accent" disabled={pending}>{pending ? "Adding…" : "Add to the timetable"}</button>
+            <button className="btn btn-accent" disabled={pending}>{stateLabel(pending, done, "Add to the timetable", "Adding…", "Added")}</button>
             {msg.ok && <span className="text-sm font-semibold text-lime-700">{msg.ok}</span>}
             {msg.error && <span className="text-sm font-semibold text-rose-500">{msg.error}</span>}
           </div>

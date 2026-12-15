@@ -5,6 +5,7 @@ import { requireRole } from "@/lib/auth";
 import { getSettings, type Settings } from "@/lib/content/settings";
 import { testCounts } from "@/lib/ielts-tests/ready";
 import { resetSetting } from "../actions";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Site text" };
 
@@ -52,9 +53,9 @@ export default async function SiteText({ searchParams }: { searchParams: Promise
             <div className="flex items-center gap-2">
               <Link href={href} target="_blank" className="btn-soft">See it →</Link>
               {changed.has(key) && (
-                <form action={resetSetting.bind(null, key)}>
+                <ActionForm action={resetSetting.bind(null, key)}>
                   <ConfirmButton message={`Put "${title}" back to the original text?`} className="btn-soft">Reset to original</ConfirmButton>
-                </form>
+                </ActionForm>
               )}
             </div>
           </div>

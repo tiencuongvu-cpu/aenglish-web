@@ -5,6 +5,7 @@ import ConfirmButton from "@/components/ConfirmButton";
 import { requireRole } from "@/lib/auth";
 import { fmtVnShort, fromVn, isLive, isScheduled } from "@/lib/schedule";
 import { deletePostAndReturn } from "../../actions";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Edit post" };
 
@@ -72,9 +73,9 @@ export default async function EditPost({ params, searchParams }: { params: Promi
         {id !== "new" && (
           <div className="flex gap-2">
             <Link href={isLive(post) ? `/library/${post.slug}` : `/library/${post.slug}/preview`} target="_blank" className="btn-ghost">{isLive(post) ? "View on website" : "Preview page"}</Link>
-            <form action={deletePostAndReturn.bind(null, post.id)}>
+            <ActionForm action={deletePostAndReturn.bind(null, post.id)}>
               <ConfirmButton message="Delete this post for good?">Delete</ConfirmButton>
-            </form>
+            </ActionForm>
           </div>
         )}
       </div>

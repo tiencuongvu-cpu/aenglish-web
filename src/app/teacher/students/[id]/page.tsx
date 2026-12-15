@@ -20,6 +20,7 @@ import { getPrompt } from "@/lib/writing";
 import { loadCustomIelts } from "@/lib/ielts-custom";
 import { LessonResultsList, StudyWeekCard, type LevelCheck } from "@/components/progress/StudyCards";
 import { EMPTY_STATS, loadStudyStats, type LessonResult } from "@/lib/progress/study";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Student progress", robots: { index: false } };
 const NOTE_STYLE: Record<string, [string, string]> = { praise: ["🎉 Praise", "bg-lime-100"], advice: ["💡 Advice", "bg-sky-100"], reminder: ["⏰ Reminder", "bg-butter-100"] };
@@ -107,7 +108,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
           <section className="card space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 className="h2">AI summary</h2>
-              <form action={refreshStudentSummary.bind(null, id)}><button className="btn-soft">↻ Update now</button></form>
+              <ActionForm action={refreshStudentSummary.bind(null, id)}><button className="btn-soft">↻ Update now</button></ActionForm>
             </div>
             <ProgressSummaryCard summary={(sum?.summary as ProgressSummary) ?? null} engine={sum?.engine} updatedAt={sum?.updated_at} you={false} />
           </section>
@@ -125,7 +126,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
                     <div className="flex items-center justify-between gap-2 text-xs font-bold">
                       <span>{label} · {by} · {fmtDate(n.created_at)}</span>
                       {(n.author_id === user.id || profile.role === "admin") && (
-                        <form action={deleteStudentNote.bind(null, id, n.id)}><ConfirmButton className="text-xs underline" message="Delete this note?">Delete</ConfirmButton></form>
+                        <ActionForm action={deleteStudentNote.bind(null, id, n.id)}><ConfirmButton className="text-xs underline" message="Delete this note?">Delete</ConfirmButton></ActionForm>
                       )}
                     </div>
                     <p className="mt-1 text-sm leading-6 whitespace-pre-wrap">{n.body}</p>
@@ -170,9 +171,9 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
                       <span className="block text-xs text-mute">{fmtDate(r.created_at)} · {r.detail}{r.engine === "estimate" ? " · quick estimate" : ""}</span>
                     </Link>
                     {Number(r.overall) >= 6.5 && (
-                      <form action={honourAttempt.bind(null, r.kind, r.id)}>
+                      <ActionForm action={honourAttempt.bind(null, r.kind, r.id)}>
                         <button className="btn-soft" title="Create a Hall of Fame shout-out">🏆 Honour</button>
-                      </form>
+                      </ActionForm>
                     )}
                   </li>
                 ))}

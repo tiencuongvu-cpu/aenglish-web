@@ -1,14 +1,14 @@
 "use client";
 
-import { useActionState } from "react";
 import { updateClass } from "@/app/admin/actions";
+import { stateLabel, useFormAction } from "@/lib/use-action";
 
 type C = { id: string; name: string; level: string; description: string; teacher_id: string };
 
 export default function ClassForm({ c, teachers }: { c: C; teachers: { id: string; full_name: string }[] }) {
-  const [state, action, pending] = useActionState(updateClass.bind(null, c.id), undefined);
+  const [state, action, pending, done] = useFormAction(updateClass.bind(null, c.id), undefined);
   return (
-    <form action={action} className="grid gap-3 sm:grid-cols-4">
+    <form onSubmit={action} className="grid gap-3 sm:grid-cols-4">
       <div className="sm:col-span-2">
         <label className="label" htmlFor={`n-${c.id}`}>Class name</label>
         <input className="input" id={`n-${c.id}`} name="name" defaultValue={c.name} required />
@@ -34,7 +34,7 @@ export default function ClassForm({ c, teachers }: { c: C; teachers: { id: strin
         <input className="input" id={`d-${c.id}`} name="description" defaultValue={c.description} />
       </div>
       <div className="flex items-center gap-3 sm:col-span-4">
-        <button className="btn min-h-10" disabled={pending}>{pending ? "Saving…" : "Save class"}</button>
+        <button className="btn min-h-10" disabled={pending}>{stateLabel(pending, done, "Save class", "Saving…", "Saved")}</button>
         {state?.ok && <span className="text-sm font-semibold text-lime-700">{state.ok}</span>}
         {state?.error && <span className="text-sm font-semibold text-rose-500">{state.error}</span>}
       </div>

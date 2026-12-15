@@ -4,6 +4,7 @@ import { KIND_LABEL, postDate } from "@/lib/posts";
 import { firstName, initials, relTime } from "@/lib/format";
 import { setPublished, setTeacherStatus } from "./actions";
 import HowToUse from "@/components/HowToUse";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Overview" };
 
@@ -98,8 +99,8 @@ export default async function AdminHome() {
               </div>
               <p className="mt-3 text-sm leading-6 whitespace-pre-wrap">{t.bio || "No introduction."}</p>
               <div className="mt-4 flex gap-2">
-                <form action={setTeacherStatus.bind(null, t.id, "active")}><button className="btn btn-lime min-h-9 px-4">Approve</button></form>
-                <form action={setTeacherStatus.bind(null, t.id, "rejected")}><button className="btn-soft">Decline</button></form>
+                <ActionForm action={setTeacherStatus.bind(null, t.id, "active")}><button className="btn btn-lime min-h-9 px-4">Approve</button></ActionForm>
+                <ActionForm action={setTeacherStatus.bind(null, t.id, "rejected")}><button className="btn-soft">Decline</button></ActionForm>
               </div>
             </div>
           ))}
@@ -121,7 +122,7 @@ export default async function AdminHome() {
                 </div>
                 <div className="flex gap-2">
                   <Link href={`/admin/posts/${p.id}`} className="btn-soft">Edit</Link>
-                  <form action={setPublished.bind(null, p.id, true)}><button className="btn min-h-9 px-4">Publish</button></form>
+                  <ActionForm action={setPublished.bind(null, p.id, true)}><button className="btn min-h-9 px-4">Publish</button></ActionForm>
                 </div>
               </li>
             ))}

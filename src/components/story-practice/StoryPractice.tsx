@@ -15,7 +15,7 @@ export default function StoryPractice({ text }: { text: string }) {
   const [canSpeak, setCanSpeak] = useState(true);
 
   useEffect(() => {
-    setCanSpeak(typeof speechSynthesis !== "undefined");
+    setCanSpeak(typeof Audio !== "undefined" || typeof speechSynthesis !== "undefined");
     return () => stopSpeaking();
   }, []);
 

@@ -11,6 +11,7 @@
  */
 import { z } from "zod";
 import { GEMINI_BASE, geminiModel, pickGeminiModel } from "@/lib/ai/chat";
+import { CRIT_SHAPE, CritDetail, TOP_BAND_RULES, checkTopBands, cleanDetail, detailRules } from "@/lib/ai/criterion-detail";
 import { CALIBRATION, CRITERION_FOCUS, DESCRIPTORS, EXAMINER_RULES, PARAGRAPH_METHOD } from "./rubric";
 import { visualAsText } from "./text";
 import { CRITERIA, CRITERION_LABEL, countWords, taskBand, type Criterion, type Feedback, type WritingPrompt } from "./types";
@@ -91,6 +92,7 @@ ${CALIBRATION.map((r) => `- ${r}`).join("\n")}
 - Check relevance line by line: an idea that does not directly answer THIS question (or a Task 1 detail not in the data) is a weakness in TA/TR even if it is well written. A memorised or generic paragraph that could fit many questions caps TR at 6.
 - Check logic: every claim must be explained and supported; a jump in reasoning, an over-generalisation ("everyone", "always") or an example that does not prove the point is a weakness in TR/CC.
 - A good essay may use a different approach from the reference plan: judge it on the descriptors, not on whether it matches the plan.
+${TOP_BAND_RULES.map((r) => `- ${r}`).join("\n")}
 
 # HOW WE TEACH (use this to write next steps and the rewrite)
 ${task === 2 ? `Each body paragraph should contain ONE central idea, developed in depth: ${PARAGRAPH_METHOD.map((s) => `${s.step} (${s.text})`).join(" → ")}. Clear, rigorous reasoning: every sentence follows logically from the one before; cohesion comes mostly from reference (this, such, these), substitution and logical sequencing rather than from stacking linkers.` : "A Band 9 report has a short paraphrased introduction, a clear overview (2–3 key features, no detailed figures), and two body paragraphs that group the data logically (by trend, category or stage) with accurate, selective figures and comparisons. No opinions or causes."}
@@ -98,8 +100,7 @@ ${task === 2 ? `Each body paragraph should contain ONE central idea, developed i
 # FEEDBACK RULES
 - Write in clear, simple English that a B1–B2 learner can follow. Be warm, direct and specific. No vague praise.
 - Quote the learner's exact words in "original" fields (copy them exactly, at most 25 words each).
-- strengths and weaknesses: 1–3 items each, each one a full sentence with evidence.
-- next_step: the single most useful change to reach the next band for that criterion, with a short example taken from or written for this essay.
+${detailRules("response")}
 - paragraphs: one entry for every paragraph of the response, in order: its main idea in a few words, and a comment on whether it does its job${task === 2 ? " (one central idea, developed deeply with explanation, example and result)" : ""}.
 - corrections: up to 6 of the most important language or logic errors, most serious first. "better" is a corrected, natural version; "why" is a short rule the learner can remember; "criterion" is the criterion it affects (ta, cc, lr or gra). If there are no errors, return an empty list.
 - band9_rewrite: take the weakest ${task === 2 ? "body paragraph" : "paragraph (or the overview if it is missing or weak)"} and rewrite it at Band 9, keeping the learner's own idea${task === 1 ? " and the real data" : ""}. In what_changed, say in 1–2 sentences what makes the rewrite better.
@@ -110,9 +111,9 @@ ${task === 2 ? `Each body paragraph should contain ONE central idea, developed i
 
 # ANSWER FORMAT
 Reply with ONE JSON object and nothing else, in exactly this shape:
-{"bands":{"ta":0-9,"cc":0-9,"lr":0-9,"gra":0-9},
+{"criteria":{"ta":${CRIT_SHAPE},"cc":{...same},"lr":{...same},"gra":{...same}},
+ "bands":{"ta":0-9,"cc":0-9,"lr":0-9,"gra":0-9},
  "summary":string,
- "criteria":{"ta":{"strengths":[string],"weaknesses":[string],"next_step":string},"cc":{...same},"lr":{...same},"gra":{...same}},
  "paragraphs":[{"paragraph":1,"main_idea":string,"comment":string}],
  "corrections":[{"original":string,"better":string,"why":string,"criterion":"ta"|"cc"|"lr"|"gra"}],
  "band9_rewrite":{"original":string,"rewrite":string,"what_changed":string},
@@ -142,14 +143,13 @@ Mark this response now, following every step and rule. Reply with the JSON objec
 // ---------------------------------------------------------------------------
 const Band = z.coerce.number().transform((n) => Math.max(0, Math.min(9, Math.round(n - 0.01))));
 const Strs = z.array(z.coerce.string()).catch([]);
-const Crit = z.object({ strengths: Strs, weaknesses: Strs, next_step: z.coerce.string().catch("") });
 const CritKey = z.enum(["ta", "cc", "lr", "gra"]).catch("gra");
 const Txt = z.coerce.string().catch("");
 const Gap = z.object({ criterion: CritKey, now: Txt, band9: Txt, why: Txt, how: Txt, before: Txt, after: Txt });
 const Reply = z.object({
   bands: z.object({ ta: Band, cc: Band, lr: Band, gra: Band }),
   summary: z.coerce.string(),
-  criteria: z.object({ ta: Crit, cc: Crit, lr: Crit, gra: Crit }),
+  criteria: z.object({ ta: CritDetail, cc: CritDetail, lr: CritDetail, gra: CritDetail }),
   paragraphs: z.array(z.object({ paragraph: z.coerce.number(), main_idea: z.coerce.string(), comment: z.coerce.string() })).catch([]),
   corrections: z.array(z.object({ original: z.coerce.string(), better: z.coerce.string(), why: z.coerce.string(), criterion: CritKey })).catch([]),
   band9_rewrite: z.object({ original: z.coerce.string(), rewrite: z.coerce.string(), what_changed: z.coerce.string() }).catch({ original: "", rewrite: "", what_changed: "" }),
@@ -160,10 +160,10 @@ const Reply = z.object({
 export type MarkResult = { bands: Record<Criterion, number>; overall: number; feedback: Feedback; engine: "ai" | "estimate"; model?: string; note?: string };
 
 function toResult(r: z.infer<typeof Reply>, engine: "ai" | "estimate", model?: string): MarkResult {
-  const bands = r.bands as Record<Criterion, number>;
+  const bands = checkTopBands(r.bands as Record<Criterion, number>, r.criteria);
   const feedback: Feedback = {
     summary: r.summary,
-    criteria: Object.fromEntries(CRITERIA.map((c) => [c, { band: bands[c], ...r.criteria[c] }])) as Feedback["criteria"],
+    criteria: Object.fromEntries(CRITERIA.map((c) => [c, cleanDetail(bands[c], r.criteria[c])])) as Feedback["criteria"],
     paragraphs: r.paragraphs.slice(0, 8),
     corrections: r.corrections.slice(0, 8),
     band9_rewrite: r.band9_rewrite,

@@ -1,4 +1,5 @@
 import { membersGate } from "@/components/MembersOnly";
+import { NextBandExample, WhyBand } from "@/components/feedback/CriterionDetail";
 import Link from "next/link";
 import PracticeTeacherFeedback from "@/components/PracticeTeacherFeedback";
 import { notFound, redirect } from "next/navigation";
@@ -134,6 +135,7 @@ export default async function SpeakingAttemptPage({ params }: { params: Promise<
                       <h2 className="h2">{SPEAK_LABEL[c]}</h2>
                       <span className={`rounded-xl px-3 py-1 font-display text-xl font-extrabold ${SCRIT_STYLE[c].strong}`}>{a[c]}</span>
                     </div>
+                    {x.band === a[c] && <WhyBand x={x} />}
                     {x.strengths.length > 0 && (
                       <ul className="mt-3 space-y-1.5 text-sm leading-6">
                         {x.strengths.map((s, i) => <li key={i} className="flex gap-2"><span className="text-lime-700" aria-hidden="true">✓</span><span>{s}</span></li>)}
@@ -145,6 +147,7 @@ export default async function SpeakingAttemptPage({ params }: { params: Promise<
                       </ul>
                     )}
                     {x.next_step && <p className={`mt-3 rounded-xl p-3 text-sm leading-6 ${SCRIT_STYLE[c].soft}`}><b>Next step to Band {Math.min(9, (a[c] ?? 0) + 1)}:</b> {x.next_step}</p>}
+                    {x.band === a[c] && <NextBandExample x={x} soft={SCRIT_STYLE[c].soft} />}
                   </div>
                 );
               })}

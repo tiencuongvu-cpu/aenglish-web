@@ -9,6 +9,7 @@
  */
 import { z } from "zod";
 import { aiProviders, askJson, takeBudget } from "@/lib/ai/chat";
+import { CRIT_SHAPE, CritDetail, TOP_BAND_RULES, checkTopBands, cleanDetail, detailRules } from "@/lib/ai/criterion-detail";
 import { getSet, mockSet } from "./index";
 import { MEASURE_NOTES, SPEAK_DESCRIPTORS, SPEAK_FOCUS, SPEAK_RULES } from "./rubric";
 import { SPEAK_CRITERIA, SPEAK_LABEL, speakBand, wordCount, type SpeakCriterion, type SpeakFeedback, type SpeakMode, type SpokenAnswer } from "./types";
@@ -78,16 +79,18 @@ ${MEASURE_NOTES.map((r) => `- ${r}`).join("\n")}
 - Mark like an experienced, well-standardised examiner: accurate, neither harsh nor generous. Every band must be justified by evidence quoted from the transcript.
 - Use the WHOLE scale from 0 to 9 and do not pull marks towards the middle. Isolated words or a few memorised phrases are Band 1–3; short, simple answers with frequent errors are Band 4; fluent, natural, well-developed answers with rare slips are Band 8–9. A performance that meets the Band 8 or 9 description gets 8 or 9.
 - Our accuracy checks found that speakers in the Band 3–6 range are easily marked one band too high. For each criterion, read the description of the band BELOW your first choice: if its key features (frequent pauses to find words, simple or repeated vocabulary, errors in most sentences, short undeveloped answers) describe the speaker, give the lower band. Do not raise a band only because the speaker keeps talking or makes no serious mistakes.
-- Band 9 is possible: if the only weaknesses you can find are one or two debatable or very minor slips, that criterion is Band 9, not 8. Natural spoken features (contractions, "you know", starting with "Well", singular "they", informal but appropriate phrasing) are not errors.
+- Band 9 is possible: if the only weakness you can find is one tiny, debatable slip, that criterion is Band 9. Natural spoken features (contractions, "you know", starting with "Well", singular "they", informal but appropriate phrasing) are not errors.
 - Relevance and development: an answer that does not directly answer THIS question, or that lists ideas without explaining them (reason, example, consequence), limits FC. A memorised-sounding or generic answer that could fit many questions caps FC and LR at 6.
 - Very short answers (under 15 words in Part 1, under 120 words in Part 2, under 35 words in Part 3) cap FC at 5; several of them cap LR at 6 as well.
 - Very little language: when the learner produces only fragments or isolated words (for example a Part 2 talk of under 20 words, or almost no complete sentences), every criterion is Band 2–3. Lexical Resource and Grammar cannot be Band 4 or higher without a reasonable number of complete sentences to judge.
 - Error anchors for Grammar (apply the same idea to word choice for Lexical Resource): errors in most sentences, some making meaning hard to follow = 4; frequent errors but meaning usually clear = 5; a mix of correct complex sentences and frequent errors = 6; frequent error-free sentences with a few repeated slips = 7; most sentences error-free = 8. Fillers and self-corrections in most answers ("um", "er", restarts) keep Fluency at 5 or below; some, but answers still flow = 6.
 
+${TOP_BAND_RULES.map((r) => `- ${r}`).join("\n")}
+
 # FEEDBACK RULES
 - Write in clear, simple English that a B1–B2 learner can follow. Be warm, honest and specific.
-- strengths and weaknesses: 1–3 each per criterion, full sentences with a short quotation as evidence.
-- next_step: one concrete change for that criterion, with a short example sentence.
+${detailRules("transcript")}
+- For Pronunciation, why_band must say that it is an estimate from the transcript and timing.
 - answers: one entry for EVERY answer, by its index number. "comment" (1–2 sentences) says what worked and what to add (a reason, an example, a contrast). "better" is an improved Band 8–9 version of THAT answer in natural spoken English that keeps the learner's own idea: 2–4 sentences for Part 1 and Part 3, 5–7 sentences for Part 2.
 - corrections: up to 8 of the most useful language corrections. "original" copies the learner's exact words (max 20 words); "better" is the natural version; "why" is a short rule; "criterion" is lr or gra (fc for discourse markers). Skip anything that may be a speech-to-text mistake.
 - pronunciation_tips: 2–4 practical tips based on likely problems (e.g. words the recogniser seems to have misheard, final consonants, word stress of words they used), each with an example word from their answers.
@@ -98,9 +101,9 @@ ${MEASURE_NOTES.map((r) => `- ${r}`).join("\n")}
 
 # ANSWER FORMAT
 Reply with ONE JSON object and nothing else, in exactly this shape:
-{"bands":{"fc":0-9,"lr":0-9,"gra":0-9,"pr":0-9},
+{"criteria":{"fc":${CRIT_SHAPE},"lr":{...same},"gra":{...same},"pr":{...same}},
+ "bands":{"fc":0-9,"lr":0-9,"gra":0-9,"pr":0-9},
  "summary":string,
- "criteria":{"fc":{"strengths":[string],"weaknesses":[string],"next_step":string},"lr":{...},"gra":{...},"pr":{...}},
  "answers":[{"index":1,"comment":string,"better":string}],
  "corrections":[{"original":string,"better":string,"why":string,"criterion":"fc"|"lr"|"gra"|"pr"}],
  "pronunciation_tips":[string],
@@ -147,12 +150,11 @@ Mark this performance now, following every step and rule. Reply with the JSON ob
 // ---------------------------------------------------------------------------
 const Band = z.coerce.number().transform((n) => Math.max(0, Math.min(9, Math.round(n - 0.01))));
 const Strs = z.array(z.coerce.string()).catch([]);
-const Crit = z.object({ strengths: Strs, weaknesses: Strs, next_step: z.coerce.string().catch("") });
 const Txt = z.coerce.string().catch("");
 const Reply = z.object({
   bands: z.object({ fc: Band, lr: Band, gra: Band, pr: Band }),
   summary: z.coerce.string(),
-  criteria: z.object({ fc: Crit, lr: Crit, gra: Crit, pr: Crit }),
+  criteria: z.object({ fc: CritDetail, lr: CritDetail, gra: CritDetail, pr: CritDetail }),
   answers: z.array(z.object({ index: z.coerce.number(), comment: z.coerce.string().catch(""), better: z.coerce.string().catch("") })).catch([]),
   corrections: z.array(z.object({ original: z.coerce.string(), better: z.coerce.string(), why: z.coerce.string().catch(""), criterion: z.enum(["fc", "lr", "gra", "pr"]).catch("gra") })).catch([]),
   pronunciation_tips: Strs,
@@ -175,10 +177,10 @@ export async function aiMarkSpeaking(mode: SpeakMode, setId: string, answers: Sp
   if (!list.length) return null;
   const r = await askJson({ feature: "speaking", system: speakingSystemPrompt(), user: speakingUserPrompt(mode, setId, answers), schema: Reply, providers: list, timeoutMs: 80_000 });
   if (!r) return null;
-  const bands = capTyped(r.data.bands as Record<SpeakCriterion, number>, answers);
+  const bands = capTyped(checkTopBands(r.data.bands as Record<SpeakCriterion, number>, r.data.criteria), answers);
   const feedback: SpeakFeedback = {
     summary: r.data.summary,
-    criteria: Object.fromEntries(SPEAK_CRITERIA.map((c) => [c, { band: bands[c], ...r.data.criteria[c] }])) as unknown as SpeakFeedback["criteria"],
+    criteria: Object.fromEntries(SPEAK_CRITERIA.map((c) => [c, cleanDetail(bands[c], r.data.criteria[c])])) as SpeakFeedback["criteria"],
     answers: r.data.answers.filter((a) => a.index >= 1 && a.index <= answers.length).slice(0, answers.length),
     corrections: r.data.corrections.filter((c) => c.original && c.better && c.original.trim() !== c.better.trim()).slice(0, 8),
     pronunciation_tips: r.data.pronunciation_tips.slice(0, 4),

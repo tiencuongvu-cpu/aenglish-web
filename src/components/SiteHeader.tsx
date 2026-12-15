@@ -5,9 +5,8 @@ const NAV: [string, string][] = [
   ["/library", "Lessons"],
   ["/courses", "Courses"],
   ["/level-test", "Level check"],
-  ["/writing", "IELTS Writing"],
-  ["/speaking", "IELTS Speaking"],
-  ["/tests", "IELTS Tests"],
+  ["/ielts", "IELTS"],
+  ["/books", "Books"],
   ["/hall-of-fame", "Hall of Fame"],
   ["/about", "About"],
 ];

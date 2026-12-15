@@ -1,0 +1,232 @@
+import type { Lesson } from "./types";
+
+const PT = (t: string) => ({ href: `/ielts/practice#listening-${t}`, label: "Practise this type" });
+const PP = (n: number) => ({ href: `/ielts/practice#listening-part${n}`, label: `Practise Part ${n}` });
+
+export const LISTENING_LESSONS: Lesson[] = [
+  {
+    skill: "listening",
+    slug: "gap",
+    title: "Form, note, table and sentence completion",
+    blurb: "Write the words you hear into a form or notes, within a word limit.",
+    what: "The most common Listening type. You complete a form, notes, a table, a flow chart or sentences with words you hear. You hear the recording once. Spelling must be correct, and names or numbers are often spelled out or said slowly.",
+    steps: [
+      "Use the time before the recording to read every gap and predict the answer type: a number, a date, a name, a plural noun.",
+      "Check the word limit, and notice the words just before and after each gap. You will hear a paraphrase of them.",
+      "Listen for the answer, not the first number or name you hear: speakers often correct themselves ('no, sorry, Thursday').",
+      "Write quickly in the gap, then check spelling, plurals and the word limit in the transfer time.",
+    ],
+    example: {
+      task: "Form: Delivery day: ______\nRecording: \"We can deliver on Tuesday… oh, actually, Tuesday is fully booked, so it would have to be Wednesday morning.\"",
+      think: [
+        "The first day mentioned is Tuesday, but the speaker corrects it.",
+        "The final arrangement is Wednesday. 'Morning' is extra information the form does not ask for.",
+      ],
+      answer: "Wednesday",
+    },
+    mistakes: [
+      { mistake: "Writing the first answer you hear when the speaker then changes it.", fix: "Keep listening for words like 'actually', 'sorry' or 'no, wait', which signal a correction." },
+      { mistake: "Spelling names and common words wrongly (accommodation, necessary, Wednesday).", fix: "Practise the alphabet and dictation of names every day. A misspelt answer scores zero." },
+      { mistake: "Missing the plural -s.", fix: "If the notes say 'two ______', the answer is plural. Listen for the final s." },
+    ],
+    band9: "At Band 9 you hear through distractors and corrections and still spell every answer perfectly. Most lost marks at Band 7–8 are spelling and plurals.",
+    check: [
+      { q: "Recording: \"The fee is fifteen pounds… sorry, fifty, five-oh.\" What do you write?", options: ["15", "50", "55"], answer: 1, why: "The speaker corrects 'fifteen' to 'fifty'." },
+      { q: "The gap is 'Bring two ______'. What will the answer be?", options: ["A plural noun", "A verb", "A number"], answer: 0, why: "'Two' needs a plural noun." },
+    ],
+    book: { href: "/books/listening/7", label: "Listening book, chapter 7" },
+    practice: PT("gap"),
+  },
+  {
+    skill: "listening",
+    slug: "mcq",
+    title: "Multiple choice",
+    blurb: "Choose A, B or C, or two or three answers from a list, while you listen.",
+    what: "You choose one answer from three options, or two or three answers from a longer list. Speakers often mention every option, so you must listen for which one they finally choose, prefer or agree on.",
+    steps: [
+      "Before the part starts, underline the key idea in each question and the difference between the options.",
+      "Expect all the options to be mentioned. Listen for the reason one is right and the others are rejected.",
+      "Watch for words that change the answer: but, although, the main reason, in the end, we decided.",
+      "If you miss a question, guess and move on at once so you do not miss the next one.",
+    ],
+    example: {
+      task: "Question: What does the student want to change about her project?\nA the topic  B the deadline  C her partner\nRecording: \"I'm happy with the topic, and my partner's great. The real problem is that I need another week.\"",
+      think: [
+        "The topic and the partner are mentioned, but she is happy with both.",
+        "'Another week' is a paraphrase of a later deadline.",
+      ],
+      answer: "B.",
+    },
+    mistakes: [
+      { mistake: "Choosing the first option you hear.", fix: "Wait for the speaker's final decision. The first option mentioned is often a distractor." },
+      { mistake: "Choosing an option because you hear its exact word.", fix: "The right answer is usually paraphrased. The option you hear word for word is often wrong." },
+    ],
+    band9: "Band 9 listeners follow the whole line of thought (suggest, reject, decide) instead of reacting to single words.",
+    check: [
+      { q: "You hear: \"I thought about the bus, but in the end I took a taxi.\" How did the speaker travel?", options: ["Bus", "Taxi", "Both"], answer: 1, why: "'In the end' gives the final choice." },
+      { q: "What should you do if you miss an answer?", options: ["Stop and think about it", "Guess and follow the next question", "Leave it blank"], answer: 1, why: "A blank scores nothing, and stopping loses the next answer too." },
+    ],
+    book: { href: "/books/listening/8", label: "Listening book, chapter 8" },
+    practice: PT("mcq"),
+  },
+  {
+    skill: "listening",
+    slug: "match",
+    title: "Matching",
+    blurb: "Match a list of items to options such as opinions, places or features.",
+    what: "You match a numbered list (people, places, stages) to a box of options (A–G). There are usually more options than questions. The numbered items come in the order you hear them; the options do not.",
+    steps: [
+      "Read the options and note the key idea of each in a word or two.",
+      "Follow the numbered list: they come in order, so each name tells you where you are in the recording.",
+      "Listen for the speaker's opinion or description of each item and match its meaning, not its words.",
+      "Write a letter for every question, even if you have to guess.",
+    ],
+    example: {
+      task: "Options: A too expensive  B hard to reach  C crowded\nItem: The castle\nRecording: \"The castle's lovely, but you'll need a car, because there's no bus out there.\"",
+      think: [
+        "Nothing about price or crowds.",
+        "'You'll need a car, no bus' means it is hard to reach.",
+      ],
+      answer: "B.",
+    },
+    mistakes: [
+      { mistake: "Trying to follow the options in order.", fix: "Follow the numbered items instead. The options are in random order." },
+      { mistake: "Losing your place after missing one item.", fix: "Listen for the next item's name and jump to it." },
+    ],
+    band9: "At Band 9 you match quick paraphrases ('you'll need a car' = hard to reach) without hesitating.",
+    check: [
+      { q: "In Listening matching, which list comes in the order you hear it?", options: ["The numbered items", "The lettered options", "Neither"], answer: 0, why: "Numbered questions follow the recording." },
+      { q: "\"It's always packed at weekends.\" Which option fits?", options: ["Too expensive", "Crowded", "Hard to reach"], answer: 1, why: "'Packed' means crowded." },
+    ],
+    book: { href: "/books/listening/9", label: "Listening book, chapter 9" },
+    practice: PT("match"),
+  },
+  {
+    skill: "listening",
+    slug: "maps",
+    title: "Maps and plans",
+    blurb: "Label places on a map or plan by following directions.",
+    what: "You see a map or plan with some places lettered or blank, and you label them from a description. You must follow direction language: opposite, next to, at the end of, on your left as you enter.",
+    steps: [
+      "Before you listen, find the starting point (often 'You are here' or the entrance) and the compass if there is one.",
+      "Say the direction words to yourself: north, opposite, between, at the far end, just past.",
+      "Follow the speaker with your finger or pencil, moving from the start point.",
+      "Write only the letter or word asked for.",
+    ],
+    example: {
+      task: "Recording: \"Go in through the main entrance. The café is straight ahead, and the shop is on your right, just before the café.\"",
+      think: [
+        "Start at the entrance and move straight ahead to the café.",
+        "The shop is on the right, before you reach the café.",
+      ],
+      answer: "Label the place on the right between the entrance and the café as the shop.",
+    },
+    mistakes: [
+      { mistake: "Mixing up left and right because the map faces a different way.", fix: "Imagine yourself standing at the start point, facing the way the speaker says." },
+      { mistake: "Not knowing direction words.", fix: "Learn: opposite, adjacent to, alongside, at the junction, in the corner, beyond." },
+    ],
+    band9: "Band 9 listeners keep their position on the map even when the speaker changes the starting point.",
+    check: [
+      { q: "'Opposite the library' means…", options: ["next to it", "facing it across the road or room", "behind it"], answer: 1, why: "Opposite means facing, on the other side." },
+      { q: "What should you find first on the map?", options: ["The starting point", "The largest building", "The car park"], answer: 0, why: "All directions are given from the starting point." },
+    ],
+    book: { href: "/books/listening/10", label: "Listening book, chapter 10" },
+    practice: { href: "/ielts/practice#listening-part2", label: "Practise Part 2" },
+  },
+  {
+    skill: "listening",
+    slug: "part1",
+    title: "Part 1: a conversation about everyday needs",
+    blurb: "Two people talk about a booking, an enquiry or a form. The easiest marks in the test.",
+    what: "Part 1 is a conversation between two people in an everyday situation, such as booking a room or joining a club. It is usually form or note completion with names, numbers, dates and addresses.",
+    steps: [
+      "Know your numbers, dates, the alphabet and how phone numbers and postcodes are read ('double three', 'oh').",
+      "Predict each answer: a surname is spelled out, a time needs am or pm, a price needs digits.",
+      "Watch for corrections and changes of plan.",
+      "Aim for 9 or 10 out of 10 here: these are the easiest marks in the test.",
+    ],
+    example: {
+      task: "Form: Surname: ______\nRecording: \"My name's Tran, that's T-R-A-N.\"",
+      think: ["The surname is spelled out letter by letter."],
+      answer: "Tran",
+    },
+    mistakes: [
+      { mistake: "Confusing letters that sound alike: E and I, A and R, G and J.", fix: "Practise spelling dictations with names you do not know." },
+      { mistake: "Writing 13 for 'thirty' or 30 for 'thirteen'.", fix: "Listen to the stress: thirTEEN (end) and THIRty (start)." },
+    ],
+    band9: "Band 9 candidates lose nothing in Part 1. If you drop marks here, practise dictation for a week before anything else.",
+    check: [
+      { q: "\"Double five, oh, seven\" is…", options: ["5507", "55007", "5570"], answer: 0, why: "Double five = 55, oh = 0, then 7." },
+      { q: "Which is stressed on the first syllable?", options: ["fourteen", "forty", "both"], answer: 1, why: "FORty has first-syllable stress; fourTEEN has it at the end." },
+    ],
+    book: { href: "/books/listening/12", label: "Listening book, chapter 12" },
+    practice: PP(1),
+  },
+  {
+    skill: "listening",
+    slug: "part2",
+    title: "Part 2: one speaker on a local topic",
+    blurb: "A talk or announcement about a place, a service or an event, often with a map.",
+    what: "Part 2 is one person speaking about a social or local topic, such as a tour, a new facility or a festival. Question types include multiple choice, matching and maps.",
+    steps: [
+      "Read the questions in the time given and picture the situation (a guide, a radio presenter, a manager).",
+      "Signposting words show when the speaker moves on: 'now, moving on to', 'the second thing', 'finally'.",
+      "For maps, find the starting point before the talk begins.",
+    ],
+    example: {
+      task: "Question: Why has the swimming pool closed?\nA repairs  B low numbers  C new rules\nRecording: \"Lots of people still use the pool, but the roof is leaking, so it's shut until the work is done.\"",
+      think: ["Low numbers is rejected ('lots of people still use it').", "'The roof is leaking… until the work is done' means repairs."],
+      answer: "A.",
+    },
+    mistakes: [{ mistake: "Getting lost when the speaker moves to a new topic.", fix: "Listen for signpost words and look at the next question when you hear them." }],
+    band9: "At Band 9 you follow the talk's structure and hear each answer even when it is said quickly as part of a longer sentence.",
+    check: [{ q: "\"Moving on to the gardens…\" tells you that…", options: ["the speaker is starting a new topic", "the talk is ending", "this is a correction"], answer: 0, why: "It is a signpost to a new section." }],
+    book: { href: "/books/listening/13", label: "Listening book, chapter 13" },
+    practice: PP(2),
+  },
+  {
+    skill: "listening",
+    slug: "part3",
+    title: "Part 3: a discussion about study",
+    blurb: "Two to four people, often students and a tutor, discuss an assignment or research.",
+    what: "Part 3 is a discussion in an academic setting. People agree, disagree and change their minds, so you must follow who thinks what. Multiple choice and matching are common.",
+    steps: [
+      "Note who the speakers are and how many there are.",
+      "Listen for agreement and disagreement: 'I'm not sure about that', 'that's a good point', 'exactly'.",
+      "The answer is often what the speakers finally agree on, not the first suggestion.",
+    ],
+    example: {
+      task: "Question: What do the students decide to do first?\nRecording: Student A: \"Let's start with the interviews.\" Student B: \"Hmm, we need the questionnaire ready first, don't we?\" Student A: \"True, OK, let's do that.\"",
+      think: ["Interviews are suggested, then rejected.", "Both agree on the questionnaire."],
+      answer: "Prepare the questionnaire.",
+    },
+    mistakes: [{ mistake: "Choosing the first idea that is suggested.", fix: "Wait for the reply: agreement, disagreement or a change of plan." }],
+    band9: "Band 9 listeners track each speaker's opinion through the whole discussion.",
+    check: [{ q: "\"That's a fair point, but…\" usually means the speaker…", options: ["fully agrees", "partly agrees, then disagrees", "has no opinion"], answer: 1, why: "'But' introduces a different view." }],
+    book: { href: "/books/listening/14", label: "Listening book, chapter 14" },
+    practice: PP(3),
+  },
+  {
+    skill: "listening",
+    slug: "part4",
+    title: "Part 4: an academic lecture",
+    blurb: "One speaker gives a lecture with no break. Usually note completion.",
+    what: "Part 4 is a lecture on an academic topic, with ten questions and no break in the middle. It is usually note or sentence completion, and the vocabulary is the most difficult in the test.",
+    steps: [
+      "Use the reading time to see the structure of the notes: the headings tell you the order of the lecture.",
+      "Predict each gap's word class and topic.",
+      "Answers come in order and can be close together, so keep your eyes one question ahead.",
+      "Learn academic word families (economy, economic, economical) and check spelling at the end.",
+    ],
+    example: {
+      task: "Notes: Early maps were drawn on ______.\nRecording: \"The earliest maps we have were not on paper but scratched onto clay tablets.\"",
+      think: ["Paper is mentioned but rejected ('not on paper').", "The answer is what they were drawn on: clay tablets."],
+      answer: "clay tablets",
+    },
+    mistakes: [{ mistake: "Missing two answers that come close together.", fix: "Read ahead. When one answer is written, move your eyes to the next gap at once." }],
+    band9: "Part 4 decides Band 8.5 and 9: every answer there needs exact spelling of academic words.",
+    check: [{ q: "In Part 4, the lecture…", options: ["has a break halfway", "runs without a break", "is repeated"], answer: 1, why: "Part 4 is one continuous lecture." }],
+    book: { href: "/books/listening/15", label: "Listening book, chapter 15" },
+    practice: PP(4),
+  },
+];

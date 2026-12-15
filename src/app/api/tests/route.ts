@@ -6,7 +6,7 @@
  */
 import { NextResponse } from "next/server";
 import { getTest } from "@/lib/ielts-tests";
-import { markTest } from "@/lib/ielts-tests/marking";
+import { markTest, sliceTest } from "@/lib/ielts-tests/marking";
 import type { TestResult } from "@/lib/ielts-tests/result";
 import type { Answers, Skill } from "@/lib/ielts-tests/types";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
@@ -37,15 +37,19 @@ function cleanAnswers(raw: unknown): Answers {
 }
 
 export async function POST(req: Request) {
-  let body: { skill?: string; id?: string; answers?: unknown; seconds?: number; save?: boolean };
+  let body: { skill?: string; id?: string; answers?: unknown; seconds?: number; save?: boolean; practice?: unknown };
   try {
     body = await req.json();
   } catch {
     return bad("Bad request.");
   }
   const skill = body.skill === "reading" || body.skill === "listening" ? (body.skill as Skill) : null;
-  const test = skill ? getTest(skill, String(body.id ?? "")) : undefined;
+  const full = skill ? getTest(skill, String(body.id ?? "")) : undefined;
+  // Practice: one passage or part only, marked but never saved as a test attempt.
+  const practice = Number.isInteger(body.practice) ? Number(body.practice) : null;
+  const test = full && practice != null ? sliceTest(full, practice) : full;
   if (!skill || !test) return bad("Test not found.", 404);
+  if (practice != null) body.save = false;
 
   const { user, error } = await member();
   if (error) return error;

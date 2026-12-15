@@ -136,17 +136,18 @@ export function stopSpeaking() {
 }
 
 /** Small round button that says one word or phrase. */
-export function SayButton({ text, label }: { text: string; label?: string }) {
+export function SayButton({ text, label, accent, small }: { text: string; label?: string; accent?: "en-GB" | "en-US"; small?: boolean }) {
   return (
     <button
       type="button"
-      onClick={() => speak(text)}
+      onClick={() => speak(text, accent ? { accent } : {})}
       data-say={text}
-      className="flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-full border border-line bg-white transition hover:bg-lime-300"
-      aria-label={label ?? `Listen to "${text}"`}
-      title="Listen"
+      data-accent={accent}
+      className={`flex shrink-0 cursor-pointer items-center justify-center rounded-full border border-line bg-white transition hover:bg-lime-300 print:hidden ${small ? "h-6 w-6" : "h-8 w-8"}`}
+      aria-label={label ?? `Listen to "${text}"${accent === "en-US" ? " (US)" : accent === "en-GB" ? " (UK)" : ""}`}
+      title={accent === "en-US" ? "Listen (US)" : accent === "en-GB" ? "Listen (UK)" : "Listen"}
     >
-      <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <svg viewBox="0 0 24 24" className={small ? "h-3 w-3" : "h-4 w-4"} fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <path d="M11 5 6 9H3v6h3l5 4V5ZM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" />
       </svg>
     </button>

@@ -1,4 +1,6 @@
 import AnAvatar from "@/components/AnAvatar";
+import { PosTag, PronPair } from "@/components/dictionary/DictLine";
+import { lookup } from "@/lib/dictionary";
 import BookPromo from "@/components/BookPromo";
 import PromoBanner from "@/components/PromoBanner";
 import { testCounts } from "@/lib/ielts-tests/ready";
@@ -70,6 +72,7 @@ export default async function Home() {
   const leadVocab = leadBlocks.flatMap((b) => (b.type === "vocab" ? b.items : [])).slice(0, 5);
   const leadQuiz = leadBlocks.flatMap((b) => (b.type === "quiz" ? b.items : [])).length;
   const w = WORD_OF_THE_WEEK;
+  const wd = lookup(w.word, w.meaning).uk ? lookup(w.word, w.meaning) : lookup(w.word);
 
   return (
     <>
@@ -260,9 +263,17 @@ export default async function Home() {
                     <p className="text-xs font-extrabold tracking-[0.12em] uppercase">Word of the week</p>
                     <div className="mt-3 flex items-center gap-3">
                       <p className="font-display text-[40px] leading-none font-bold">{w.word}</p>
-                      <SayButton text={w.word} />
+                      {!(wd.uk || wd.us) && <SayButton text={w.word} />}
                     </div>
-                    <p className="mt-2 text-sm font-semibold">{w.ipa} · {w.type} · {w.level}</p>
+                    {wd.uk || wd.us ? (
+                      <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-semibold" data-dict>
+                        {wd.pos ? <PosTag pos={wd.pos} className="font-bold italic" /> : <span>{w.type}</span>}
+                        <span>{w.level}</span>
+                        <PronPair word={w.word} uk={wd.uk} us={wd.us} />
+                      </div>
+                    ) : (
+                      <p className="mt-2 text-sm font-semibold">{w.ipa} · {w.type} · {w.level}</p>
+                    )}
                     <p className="mt-4 text-[17px] font-semibold">{w.meaning}</p>
                     <p className="mt-2 text-ink-2 italic">“{w.example}”</p>
                   </div>

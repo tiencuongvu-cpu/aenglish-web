@@ -6,6 +6,7 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { LessonProgressProvider, LessonScoreCard } from "@/components/progress/LessonProgress";
 import { parseLesson } from "@/lib/lesson";
+import { enrichVocab } from "@/lib/dictionary/enrich";
 import { exercisesOf } from "@/lib/progress/study";
 import { COURSE_FRAMEWORK, UNIT_PARTS } from "@/lib/course/framework";
 import { band9Links } from "@/lib/course/band9";
@@ -94,7 +95,7 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
                   {lead && <p className="mt-2 text-lg text-ink-2">{lead}</p>}
                 </div>
               )}
-              <LessonBody blocks={blocks} letters />
+              <LessonBody blocks={enrichVocab(blocks)} letters />
               {links.length > 0 && (
                 <section className="mt-12 rounded-3xl border-2 border-ink bg-butter-100 p-6 sm:p-8" aria-labelledby="band9" data-band9>
                   <p className="eyebrow">Academic IELTS series</p>

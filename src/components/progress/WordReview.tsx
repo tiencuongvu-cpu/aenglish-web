@@ -4,8 +4,10 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { SayButton } from "@/components/Speak";
+import { PosTag, PronPair } from "@/components/dictionary/DictLine";
+import type { DictEntry } from "@/lib/dictionary/pos";
 
-type Card = { word: string; meaning: string; example: string; box: number };
+type Card = { word: string; meaning: string; example: string; box: number; entry?: DictEntry };
 const LABEL = { again: "Again", hard: "Hard", good: "Good", easy: "Easy" } as const;
 const STYLE = { again: "bg-rose-100", hard: "bg-butter-300", good: "bg-lime-300", easy: "bg-sky-300" } as const;
 const HINT = { again: "today", hard: "soon", good: "later", easy: "much later" } as const;
@@ -78,9 +80,22 @@ export default function WordReview({ cards: start, hasWords = true, nextDue = nu
           </span>
         )}
       </button>
-      <div className="mt-4 flex justify-center">
-        <SayButton text={card.word} />
+      <div className="mt-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm" data-dict>
+        {card.entry?.uk || card.entry?.us ? (
+          <>
+            <PosTag pos={card.entry.pos} />
+            <PronPair word={card.word} uk={card.entry.uk} us={card.entry.us} small={false} />
+          </>
+        ) : (
+          <SayButton text={card.word} />
+        )}
       </div>
+      {flipped && card.entry?.vi && (
+        <p className="mt-2 text-center text-ink/80" lang="vi" data-vi>
+          <span className="mr-1.5 text-[11px] font-extrabold tracking-wide text-mute">VN</span>
+          {card.entry.vi}
+        </p>
+      )}
       {flipped ? (
         <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
           {(Object.keys(LABEL) as (keyof typeof LABEL)[]).map((g) => (

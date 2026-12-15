@@ -350,6 +350,16 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
 
             <BandTracker series={await bandSeries} />
 
+            <section className="flex flex-wrap items-center gap-3 rounded-3xl border border-line bg-white p-5">
+              <p className="min-w-0 flex-1 text-sm text-ink-2">
+                <span className="font-bold text-ink">Learn before you practise.</span> The IELTS centre has a short lesson for every question type, then practice and full mock tests with an Aenglish Predicted Score Report.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                <Link href="/ielts" className="btn btn-accent">IELTS centre</Link>
+                <Link href="/books" className="btn-ghost">Books</Link>
+              </div>
+            </section>
+
             {/* Practice */}
             <section className="grid gap-6 md:grid-cols-3 [&>*]:min-w-0" id="practice">
               <section className="rounded-3xl border border-line bg-rose-100 p-6">

@@ -6,6 +6,9 @@ export async function register() {
   if (process.env.NEXT_RUNTIME === "nodejs" && process.env.NEXT_PHASE !== "phase-production-build") {
     const { calibrateOnBoot } = await import("./lib/calibration/run");
     void calibrateOnBoot();
+    // Daily database backup to a private folder on the server (src/lib/ops/backup.ts).
+    const { startBackupSchedule } = await import("./lib/ops/backup");
+    startBackupSchedule();
   }
 }
 

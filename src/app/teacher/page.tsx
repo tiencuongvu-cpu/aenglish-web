@@ -5,6 +5,7 @@ import { requireRole } from "@/lib/auth";
 import { firstName, levelColor, LEVELS, relTime, SKILL_COLOR, SKILL_LABEL } from "@/lib/format";
 import { createClass } from "./actions";
 import HowToUse from "@/components/HowToUse";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "My classes" };
 
@@ -149,7 +150,7 @@ export default async function TeacherHome() {
           </section>
         </div>
 
-        {canCreate && <form id="new-class" action={createClass} className="card grid scroll-mt-24 gap-4 sm:grid-cols-4 sm:items-end">
+        {canCreate && <ActionForm id="new-class" action={createClass} className="card grid scroll-mt-24 gap-4 sm:grid-cols-4 sm:items-end">
           <h2 className="h2 sm:col-span-4">Create a new class</h2>
           <div className="sm:col-span-2">
             <label className="label" htmlFor="name">Class name</label>
@@ -168,7 +169,7 @@ export default async function TeacherHome() {
             <label className="label" htmlFor="description">Description (optional)</label>
             <input className="input" id="description" name="description" placeholder="Schedule, goals of the course…" />
           </div>
-        </form>}
+        </ActionForm>}
       </main>
     </>
   );

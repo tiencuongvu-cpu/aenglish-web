@@ -1,8 +1,9 @@
 "use client";
 
-import { useState, useTransition } from "react";
+import { useState } from "react";
 import { aiPromo } from "@/app/content-ai-actions";
 import type { PromoDraft } from "@/lib/content-ai";
+import { useBusy } from "@/lib/use-action";
 
 /**
  * "✨ Write the banner with AI": a short brief in, a whole banner draft out (badge, headline,
@@ -13,7 +14,7 @@ export default function PromoAiBox({ current, onUse }: { current: string; onUse:
   const [brief, setBrief] = useState("");
   const [draft, setDraft] = useState<PromoDraft | null>(null);
   const [msg, setMsg] = useState("");
-  const [pending, start] = useTransition();
+  const [pending, start] = useBusy();
 
   function run() {
     setMsg("");

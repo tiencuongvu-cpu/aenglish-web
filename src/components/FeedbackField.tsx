@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState, useTransition } from "react";
+import { useEffect, useRef, useState } from "react";
 import { myComments, removeComment, saveComment, type MyComment } from "@/app/teacher/comment-actions";
+import { stateLabel, useBusy } from "@/lib/use-action";
 
 const MY = "My comments";
 
@@ -25,12 +26,12 @@ export default function FeedbackField({
   draft?: (current: string) => Promise<{ text?: string; ai?: boolean; error?: string }>;
 }) {
   const [value, setValue] = useState(defaultValue);
-  const [drafting, start] = useTransition();
+  const [drafting, start, draftingDone] = useBusy();
   const [msg, setMsg] = useState("");
   const [group, setGroup] = useState<string>("Praise");
   const ref = useRef<HTMLTextAreaElement>(null);
   const [mine, setMine] = useState<MyComment[] | null>(null);
-  const [saving, startSave] = useTransition();
+  const [saving, startSave, savingDone] = useBusy();
 
   useEffect(() => {
     myComments().then(setMine).catch(() => setMine([]));
@@ -47,6 +48,7 @@ export default function FeedbackField({
         setGroup(MY);
         setMsg("Saved to My comments. Click it next time to add it.");
       } else setMsg(r.error ?? "Could not save.");
+      return r;
     });
   }
 
@@ -73,7 +75,7 @@ export default function FeedbackField({
               })
             }
           >
-            {drafting ? "Writing…" : value.trim() ? "✨ Improve with AI" : "✨ Draft with AI"}
+            {drafting ? "Writing…" : draftingDone ? "✓ Drafted" : value.trim() ? "✨ Improve with AI" : "✨ Draft with AI"}
           </button>
         )}
       </div>
@@ -116,7 +118,7 @@ export default function FeedbackField({
         )}
       </div>
       <button type="button" onClick={keep} disabled={saving || !value.trim()} className="mt-2 cursor-pointer text-xs font-bold text-brand underline-offset-2 hover:underline disabled:cursor-default disabled:opacity-40">
-        {saving ? "Saving…" : "★ Save to My comments"} <span className="font-normal text-mute">(select words to save just those)</span>
+        {stateLabel(saving, savingDone, "★ Save to My comments", "Saving…", "Saved")} <span className="font-normal text-mute">(select words to save just those)</span>
       </button>
     </div>
   );

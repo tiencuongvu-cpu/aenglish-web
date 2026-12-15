@@ -1,9 +1,10 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState, useTransition } from "react";
+import { useState } from "react";
 import { deletePayment, editBill, recordPayment, setBillStatus } from "@/app/fees/actions";
 import { billState, dmy, owed, received, STATE_LABEL, STATE_TONE, vnd, vnToday, type Bill, type Payment } from "@/lib/fees";
+import { stateLabel, useBusy } from "@/lib/use-action";
 
 type Res = { ok?: string; error?: string };
 const METHOD = { cash: "cash", bank: "bank transfer", other: "other" } as const;
@@ -27,7 +28,7 @@ export default function BillList({
   empty?: string;
 }) {
   const router = useRouter();
-  const [pending, start] = useTransition();
+  const [pending, start, done] = useBusy();
   const [open, setOpen] = useState<{ id: string; mode: "pay" | "edit" | "history" } | null>(null);
   const [msg, setMsg] = useState<Res & { id?: string }>({});
   const today = vnToday();
@@ -40,6 +41,7 @@ export default function BillList({
         if (close) setOpen(null);
         router.refresh();
       }
+      return r;
     });
 
   if (!bills.length) return <p className="text-sm text-mute">{empty}</p>;
@@ -97,7 +99,7 @@ export default function BillList({
                   <select name="method" className="input" defaultValue="cash"><option value="cash">Cash</option><option value="bank">Bank transfer</option><option value="other">Other</option></select>
                 </label>
                 <label><span className="label">Note</span><input name="note" className="input" maxLength={300} placeholder="optional" /></label>
-                <div className="flex items-end"><button className="btn btn-accent w-full" disabled={pending}>{pending ? "Saving…" : "Save payment"}</button></div>
+                <div className="flex items-end"><button className="btn btn-accent w-full" disabled={pending}>{stateLabel(pending, done, "Save payment", "Saving…", "Saved")}</button></div>
                 <p className="text-xs text-mute sm:col-span-5">A smaller amount is saved as a part payment. The bill turns “Paid” when the full {vnd(b.amount)} has been received.</p>
               </form>
             )}
@@ -115,7 +117,7 @@ export default function BillList({
                 <label><span className="label">Amount (đồng)</span><input name="amount" className="input" inputMode="numeric" defaultValue={String(b.amount)} required /></label>
                 <label><span className="label">Due date</span><input name="due" type="date" className="input" defaultValue={b.due_date ?? ""} /></label>
                 <label><span className="label">Note</span><input name="note" className="input" maxLength={300} defaultValue={b.note ?? ""} /></label>
-                <div className="flex items-end"><button className="btn w-full" disabled={pending}>{pending ? "Saving…" : "Save"}</button></div>
+                <div className="flex items-end"><button className="btn w-full" disabled={pending}>{stateLabel(pending, done, "Save", "Saving…", "Saved")}</button></div>
               </form>
             )}
 

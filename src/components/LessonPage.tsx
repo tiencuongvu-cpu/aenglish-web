@@ -7,6 +7,7 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { ListenBar } from "@/components/Speak";
 import { parseLesson, readingText } from "@/lib/lesson";
+import { enrichVocab } from "@/lib/dictionary/enrich";
 import { KIND_LABEL, postDate, readingMinutes, type Post } from "@/lib/posts";
 import { publishedPosts } from "@/lib/content/cache";
 import { TOPIC_LABEL, topicsOf } from "@/lib/topics";
@@ -94,7 +95,7 @@ export default async function LessonPage({ post }: { post: Post }) {
               </div>
             )}
             {post.kind === "news" && listenText && <StoryPracticeLoader text={listenText} />}
-            <LessonBody blocks={blocks} dropCap={post.kind === "news"} letters={post.kind === "news"} />
+            <LessonBody blocks={enrichVocab(blocks)} dropCap={post.kind === "news"} letters={post.kind === "news"} />
           </article>
 
           <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">

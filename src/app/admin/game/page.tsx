@@ -5,6 +5,7 @@ import { getSettings } from "@/lib/content/settings";
 import { aiUsage } from "@/lib/pig/coach";
 import { stageOf, vnWeek } from "@/lib/pig/engine";
 import { renamePig, resetPig, setPigHidden } from "../actions";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Pig Talk" };
 
@@ -85,10 +86,10 @@ export default async function GameAdmin() {
                     <Link href={`/admin/people/${p.student_id}`} className="hover:underline">{names.get(p.student_id) ?? "—"}</Link>
                   </td>
                   <td>
-                    <form action={renamePig.bind(null, p.student_id)} className="flex items-center gap-1">
+                    <ActionForm action={renamePig.bind(null, p.student_id)} className="flex items-center gap-1">
                       <input name="pig_name" defaultValue={p.pig_name} maxLength={24} className="w-28 rounded-lg border border-line bg-paper px-2 py-1" aria-label="Pig name" />
                       <button className="rounded-lg px-2 py-1 text-xs font-bold hover:bg-lime-300">Save</button>
-                    </form>
+                    </ActionForm>
                   </td>
                   <td className="text-right font-mono whitespace-nowrap">{Number(p.kg).toFixed(1)} kg<br /><span className="font-sans text-xs text-mute">{stageOf(Number(p.kg)).name}</span></td>
                   <td className="text-right font-mono">+{(p.week_key === week ? Number(p.week_gain) : 0).toFixed(1)}</td>
@@ -99,8 +100,8 @@ export default async function GameAdmin() {
                   </td>
                   <td className="py-2.5">
                     <div className="flex justify-end gap-1.5">
-                      <form action={setPigHidden.bind(null, p.student_id, !p.hidden)}><button className="btn-soft">{p.hidden ? "Show" : "Hide"}</button></form>
-                      <form action={resetPig.bind(null, p.student_id)}><ConfirmButton message="Reset this pig to 3 kg and 0 answers?" className="btn-soft">Reset</ConfirmButton></form>
+                      <ActionForm action={setPigHidden.bind(null, p.student_id, !p.hidden)}><button className="btn-soft">{p.hidden ? "Show" : "Hide"}</button></ActionForm>
+                      <ActionForm action={resetPig.bind(null, p.student_id)}><ConfirmButton message="Reset this pig to 3 kg and 0 answers?" className="btn-soft">Reset</ConfirmButton></ActionForm>
                     </div>
                   </td>
                 </tr>

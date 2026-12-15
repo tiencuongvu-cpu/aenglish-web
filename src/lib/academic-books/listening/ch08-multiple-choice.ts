@@ -38,6 +38,7 @@ export const MULTIPLE_CHOICE: LangChapterBody = {
             {
               k: "script",
               id: "Recording 8.1",
+              audio: "/academic-listening/rec-8-1.mp3",
               title: "A presentation on urban trees",
               sub: "Part 3 · two students, Mai and Josh",
               lines: [
@@ -94,6 +95,7 @@ export const MULTIPLE_CHOICE: LangChapterBody = {
             {
               k: "script",
               id: "Recording 8.2",
+              audio: "/academic-listening/rec-8-2.mp3",
               title: "A part-time job",
               sub: "Part 1 · two friends",
               lines: [
@@ -148,6 +150,7 @@ export const MULTIPLE_CHOICE: LangChapterBody = {
             {
               k: "script",
               id: "Recording 8.3",
+              audio: "/academic-listening/rec-8-3.mp3",
               title: "Changes at the leisure centre",
               sub: "Part 2 · a centre manager",
               lines: [
@@ -202,6 +205,7 @@ export const MULTIPLE_CHOICE: LangChapterBody = {
             {
               k: "script",
               id: "Recording 8.4",
+              audio: "/academic-listening/rec-8-4.mp3",
               title: "Advice for a first conference",
               sub: "Part 3 · a tutor and a student",
               lines: [

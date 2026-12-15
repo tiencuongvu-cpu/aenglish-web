@@ -128,6 +128,7 @@ export const MARKING: LangChapterBody = {
             {
               k: "script",
               id: "Recording 1.1",
+              audio: "/academic-listening/rec-1-1.mp3",
               title: "Joining a sports centre",
               sub: "Part 1 style · a receptionist and a caller",
               lines: [

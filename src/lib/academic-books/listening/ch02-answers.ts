@@ -65,6 +65,7 @@ export const ANSWERS: LangChapterBody = {
             {
               k: "script",
               id: "Recording 2.1",
+              audio: "/academic-listening/rec-2-1.mp3",
               title: "A walking holiday",
               sub: "Part 2 style · a tour leader",
               lines: [
@@ -194,6 +195,7 @@ export const ANSWERS: LangChapterBody = {
             {
               k: "script",
               id: "Recording 2.2",
+              audio: "/academic-listening/rec-2-2.mp3",
               title: "Booking a language course",
               sub: "Part 1 style · a course adviser and a student",
               lines: [
@@ -256,6 +258,7 @@ export const ANSWERS: LangChapterBody = {
             {
               k: "script",
               id: "Recording 2.3",
+              audio: "/academic-listening/rec-2-3.mp3",
               title: "Renting a bicycle",
               sub: "Part 1 style · a shop assistant and a customer",
               lines: [

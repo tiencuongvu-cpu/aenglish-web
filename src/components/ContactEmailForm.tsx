@@ -1,6 +1,6 @@
 "use client";
+import { stateLabel, useFormAction } from "@/lib/use-action";
 
-import { useActionState } from "react";
 
 /** `value` = what was sent, so the field keeps it after the form resets (also after an error). */
 type State = { ok?: string; error?: string; value?: string } | undefined;
@@ -26,9 +26,9 @@ export default function ContactEmailForm({
   id?: string;
   compact?: boolean;
 }) {
-  const [state, formAction, pending] = useActionState(action, undefined);
+  const [state, formAction, pending, done] = useFormAction(action, undefined);
   return (
-    <form action={formAction} noValidate className="space-y-1.5" data-contact-email-form>
+    <form onSubmit={formAction} noValidate className="space-y-1.5" data-contact-email-form>
       <label className="label" htmlFor={id}>{label}</label>
       <div className={`flex gap-2 ${compact ? "" : "flex-wrap sm:flex-nowrap"}`}>
         <input
@@ -44,7 +44,7 @@ export default function ContactEmailForm({
           aria-invalid={state?.error ? true : undefined}
           aria-describedby={state ? `${id}-msg` : undefined}
         />
-        <button className={compact ? "btn-soft shrink-0" : "btn shrink-0"} disabled={pending}>{pending ? "Saving…" : button}</button>
+        <button className={compact ? "btn-soft shrink-0" : "btn shrink-0"} disabled={pending}>{stateLabel(pending, done, button, "Saving…", "Saved")}</button>
       </div>
       {state?.ok && <p id={`${id}-msg`} role="status" className="text-sm font-semibold text-lime-700">✓ {state.ok}</p>}
       {state?.error && <p id={`${id}-msg`} role="alert" className="text-sm font-semibold text-rose-500">{state.error}</p>}

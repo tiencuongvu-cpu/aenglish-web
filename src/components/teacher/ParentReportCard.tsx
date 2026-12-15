@@ -1,7 +1,8 @@
 "use client";
 
-import { useActionState, useState, useTransition } from "react";
+import { useState } from "react";
 import { aiParentReport, saveParentReport } from "@/app/teacher/parent-report-actions";
+import { stateLabel, useBusy, useFormAction } from "@/lib/use-action";
 
 type Saved = { period: string; body: string; sent_at: string | null; sent_to: string | null };
 
@@ -11,12 +12,12 @@ export default function ParentReportCard({ studentId, firstName, months, saved, 
   const [period, setPeriod] = useState(months[0]?.value ?? "");
   const [body, setBody] = useState(byMonth.get(period)?.body ?? "");
   const [msg, setMsg] = useState("");
-  const [drafting, start] = useTransition();
-  const [state, action, pending] = useActionState(saveParentReport.bind(null, studentId), undefined);
+  const [drafting, start, draftingDone] = useBusy();
+  const [state, action, pending, done] = useFormAction(saveParentReport.bind(null, studentId), undefined);
   const sent = byMonth.get(period);
 
   return (
-    <form action={action} className="space-y-3" data-parent-report>
+    <form onSubmit={action} className="space-y-3" data-parent-report>
       <div className="flex flex-wrap items-end gap-3">
         <label className="block">
           <span className="label">Month</span>
@@ -48,7 +49,7 @@ export default function ParentReportCard({ studentId, firstName, months, saved, 
             })
           }
         >
-          {drafting ? "Writing…" : body.trim() ? "✨ Improve with AI" : "✨ Draft with AI"}
+          {drafting ? "Writing…" : draftingDone ? "✓ Drafted" : body.trim() ? "✨ Improve with AI" : "✨ Draft with AI"}
         </button>
       </div>
       {sent?.sent_at && <p className="text-xs font-semibold text-lime-700">Sent to {sent.sent_to} on {new Date(sent.sent_at).toLocaleDateString("en-GB", { timeZone: "Asia/Ho_Chi_Minh" })}.</p>}
@@ -66,7 +67,7 @@ export default function ParentReportCard({ studentId, firstName, months, saved, 
             if (!confirm(`Send this report to ${parentEmail}?`)) e.preventDefault();
           }}
         >
-          {pending ? "Working…" : parentEmail ? `Send to ${parentEmail}` : "Add the parent's email to send"}
+          {stateLabel(pending, done, parentEmail ? `Send to ${parentEmail}` : "Add the parent's email to send", "Working…", "Done")}
         </button>
       </div>
       {state?.ok && <p className="text-sm font-semibold text-lime-700" role="status">{state.ok}</p>}

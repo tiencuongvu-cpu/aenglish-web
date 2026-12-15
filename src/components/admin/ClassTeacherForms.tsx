@@ -1,6 +1,6 @@
 "use client";
+import { stateLabel, useFormAction } from "@/lib/use-action";
 
-import { useActionState } from "react";
 
 type Action = (prev: unknown, formData: FormData) => Promise<{ ok?: string; error?: string } | undefined>;
 type Teacher = { id: string; full_name: string };
@@ -14,9 +14,9 @@ function Note({ state }: { state: { ok?: string; error?: string } | undefined })
 
 /** Admin: open a class for any approved teacher. */
 export function CreateClassForTeacher({ action, teachers }: { action: Action; teachers: Teacher[] }) {
-  const [state, formAction, pending] = useActionState(action, undefined);
+  const [state, formAction, pending, done] = useFormAction(action, undefined, { reset: true });
   return (
-    <form action={formAction} className="grid gap-3 sm:grid-cols-4 sm:items-end" data-create-class-for>
+    <form onSubmit={formAction} className="grid gap-3 sm:grid-cols-4 sm:items-end" data-create-class-for>
       <div className="sm:col-span-2">
         <label className="label" htmlFor="nc-name">Class name</label>
         <input className="input" id="nc-name" name="name" required placeholder="e.g. W502 IELTS Writing" />
@@ -42,7 +42,7 @@ export function CreateClassForTeacher({ action, teachers }: { action: Action; te
         <label className="label" htmlFor="nc-desc">Description (days, times, goal)</label>
         <input className="input" id="nc-desc" name="description" />
       </div>
-      <button className="btn" disabled={pending}>{pending ? "Creating…" : "Create class"}</button>
+      <button className="btn" disabled={pending}>{stateLabel(pending, done, "Create class", "Creating…", "Created")}</button>
       <div className="sm:col-span-4">
         <Note state={state} />
       </div>
@@ -52,9 +52,9 @@ export function CreateClassForTeacher({ action, teachers }: { action: Action; te
 
 /** Admin: add another teacher to a class, with full rights or for marking only. */
 export function AddClassTeacher({ action, teachers, classId }: { action: Action; teachers: Teacher[]; classId: string }) {
-  const [state, formAction, pending] = useActionState(action, undefined);
+  const [state, formAction, pending, done] = useFormAction(action, undefined, { reset: true });
   return (
-    <form action={formAction} className="flex flex-wrap items-end gap-2" data-add-class-teacher>
+    <form onSubmit={formAction} className="flex flex-wrap items-end gap-2" data-add-class-teacher>
       <div className="min-w-0 flex-1">
         <label className="label" htmlFor={`at-${classId}`}>Add a teacher</label>
         <select className="input" id={`at-${classId}`} name="teacher_id" required defaultValue="">
@@ -71,7 +71,7 @@ export function AddClassTeacher({ action, teachers, classId }: { action: Action;
           <option value="marking">Marking only</option>
         </select>
       </div>
-      <button className="btn-soft min-h-10" disabled={pending}>{pending ? "Adding…" : "Add"}</button>
+      <button className="btn-soft min-h-10" disabled={pending}>{stateLabel(pending, done, "Add", "Adding…", "Added")}</button>
       <div className="w-full">
         <Note state={state} />
       </div>

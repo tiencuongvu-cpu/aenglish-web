@@ -1,8 +1,9 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState, useTransition } from "react";
+import { useState } from "react";
 import { draftReminder, markReminded } from "@/app/fees/actions";
+import { stateLabel, useBusy } from "@/lib/use-action";
 
 /**
  * Draft a fee reminder with AI for one student. Staff read and edit it, then send it themselves
@@ -10,7 +11,7 @@ import { draftReminder, markReminded } from "@/app/fees/actions";
  */
 export default function ReminderBox({ studentId, studentName, email, classId, onClose }: { studentId: string; studentName: string; email?: string | null; classId: string | null; onClose?: () => void }) {
   const router = useRouter();
-  const [pending, start] = useTransition();
+  const [pending, start, done] = useBusy();
   const [lang, setLang] = useState<"en" | "vi">("vi");
   const [text, setText] = useState("");
   const [ids, setIds] = useState<string[]>([]);
@@ -21,7 +22,10 @@ export default function ReminderBox({ studentId, studentName, email, classId, on
     start(async () => {
       setNote({});
       const r = await draftReminder(studentId, classId, l);
-      if (r.error) return setNote({ error: r.error });
+      if (r.error) {
+        setNote({ error: r.error });
+        return r;
+      }
       setText(r.text ?? "");
       setIds(r.feeIds ?? []);
       setNote({ ok: r.byAi ? "Written by AI. Please read it and change anything before you send it." : "The AI is busy, so this is our standard polite message. You can edit it." });
@@ -43,7 +47,7 @@ export default function ReminderBox({ studentId, studentName, email, classId, on
         {onClose && <button type="button" className="text-sm font-bold text-mute hover:underline" onClick={onClose}>Close</button>}
       </div>
       {!text ? (
-        <button type="button" className="btn btn-accent" disabled={pending} onClick={() => draft()}>{pending ? "Writing…" : "✨ Draft a reminder with AI"}</button>
+        <button type="button" className="btn btn-accent" disabled={pending} onClick={() => draft()}>{stateLabel(pending, done, "✨ Draft a reminder with AI", "Writing…", "Written")}</button>
       ) : (
         <>
           <textarea className="input min-h-48 font-sans text-sm" value={text} onChange={(e) => setText(e.target.value)} aria-label="Reminder message" />
@@ -70,6 +74,7 @@ export default function ReminderBox({ studentId, studentName, email, classId, on
                   const r = await markReminded(ids);
                   setNote(r);
                   if (r.ok) router.refresh();
+                  return r;
                 })
               }
             >

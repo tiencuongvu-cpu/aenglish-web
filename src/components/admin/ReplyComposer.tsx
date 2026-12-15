@@ -1,8 +1,9 @@
 "use client";
 
-import { useState, useTransition } from "react";
+import { useState } from "react";
 import { aiContent } from "@/app/content-ai-actions";
 import { sendMessageReply } from "@/app/admin/email-actions";
+import { stateLabel, useBusy } from "@/lib/use-action";
 
 /**
  * Answer a Contact message: "✨ Draft a reply with AI" (or write it yourself), edit it, then
@@ -16,8 +17,8 @@ export default function ReplyComposer({ messageId, email, mail }: { messageId: s
   const [brief, setBrief] = useState("");
   const [note, setNote] = useState("");
   const [result, setResult] = useState<{ ok?: string; error?: string } | null>(null);
-  const [drafting, startDraft] = useTransition();
-  const [sending, startSend] = useTransition();
+  const [drafting, startDraft, draftingDone] = useBusy();
+  const [sending, startSend, sendingDone] = useBusy();
 
   function draft() {
     if (body.trim() && !confirm("Replace the reply you have written with a new draft? (Your text is used as a starting point.)")) return;
@@ -54,7 +55,7 @@ export default function ReplyComposer({ messageId, email, mail }: { messageId: s
     <div className="basis-full space-y-2 rounded-2xl border-2 border-dashed border-ink/40 bg-lilac-100/60 p-3">
       <div className="flex flex-wrap items-center gap-2">
         <input className="input min-h-10 flex-1 py-1.5 text-sm" value={brief} onChange={(e) => setBrief(e.target.value)} placeholder="What should the reply say? (optional, e.g. “B1 class on Saturday mornings, ask for a level check”)" maxLength={500} aria-label="What the reply should say" />
-        <button type="button" className="btn-soft" disabled={drafting} onClick={draft}>{drafting ? "Writing…" : "✨ Draft a reply with AI"}</button>
+        <button type="button" className="btn-soft" disabled={drafting} onClick={draft}>{stateLabel(drafting, draftingDone, "✨ Draft a reply with AI", "Writing…", "Written")}</button>
       </div>
       {note && <p className="rounded-lg bg-butter-100 p-2 text-xs">{note}</p>}
       <label className="block">
@@ -74,10 +75,10 @@ export default function ReplyComposer({ messageId, email, mail }: { messageId: s
             onClick={() => {
               if (!confirm(`Send this reply to ${email} now?`)) return;
               setResult(null);
-              startSend(async () => setResult(await sendMessageReply(messageId, subject, body)));
+              startSend(async () => { const r = await sendMessageReply(messageId, subject, body); setResult(r); return r; });
             }}
           >
-            {sending ? "Sending…" : "Send reply"}
+            {stateLabel(sending, sendingDone, "Send reply", "Sending…", "Sent")}
           </button>
         ) : (
           <>

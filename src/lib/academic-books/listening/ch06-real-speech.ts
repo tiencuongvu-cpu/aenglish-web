@@ -48,6 +48,7 @@ export const REAL_SPEECH: LangChapterBody = {
             {
               k: "script",
               id: "Recording 6.1",
+              audio: "/academic-listening/rec-6-1.mp3",
               title: "Lost property",
               sub: "Part 1 style · a station officer and a passenger",
               lines: [

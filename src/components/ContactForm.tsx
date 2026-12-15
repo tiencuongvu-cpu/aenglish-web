@@ -1,11 +1,11 @@
 "use client";
 
-import { useActionState } from "react";
-import { sendMessage, type ContactState } from "@/app/contact/actions";
+import { sendMessage } from "@/app/contact/actions";
 import { MESSAGE_TOPICS } from "@/lib/content/site";
+import { stateLabel, useFormAction } from "@/lib/use-action";
 
 export default function ContactForm({ defaultTopic = "course" }: { defaultTopic?: string }) {
-  const [state, action, pending] = useActionState<ContactState, FormData>(sendMessage, undefined);
+  const [state, action, pending, done] = useFormAction(sendMessage, undefined, { reset: true });
 
   if (state?.ok)
     return (
@@ -16,7 +16,7 @@ export default function ContactForm({ defaultTopic = "course" }: { defaultTopic?
     );
 
   return (
-    <form action={action} className="grid gap-4 sm:grid-cols-2">
+    <form onSubmit={action} className="grid gap-4 sm:grid-cols-2">
       <div>
         <label className="label" htmlFor="c-name">Your name</label>
         <input className="input" id="c-name" name="name" autoComplete="name" required maxLength={120} />
@@ -43,7 +43,7 @@ export default function ContactForm({ defaultTopic = "course" }: { defaultTopic?
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
       {state?.error && <p className="rounded-xl bg-rose-100 px-4 py-3 text-sm font-semibold text-rose-500 sm:col-span-2">{state.error}</p>}
       <div className="flex flex-wrap items-center gap-4 sm:col-span-2">
-        <button className="btn btn-accent btn-lg" disabled={pending}>{pending ? "Sending…" : "Send message"}</button>
+        <button className="btn btn-accent btn-lg" disabled={pending}>{stateLabel(pending, done, "Send message", "Sending…", "Sent")}</button>
         <p className="text-xs text-mute">We only use your email to reply to you.</p>
       </div>
     </form>

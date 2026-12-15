@@ -267,3 +267,18 @@ dialog.pig-window::backdrop {
   background: var(--color-lime-300);
   box-shadow: 0 2px 0 var(--color-lime-500);
 }
+
+/* ActionForm: the pressed button shows "…" while the action runs, then "✓" when it is done. */
+form [data-state="busy"] {
+  cursor: progress;
+  opacity: 0.7;
+}
+form [data-state="busy"]::after {
+  content: " …";
+}
+form [data-state="done"]::after {
+  content: " ✓";
+}
+form[data-busy] button {
+  pointer-events: none;
+}

@@ -6,6 +6,7 @@ import { requireRole } from "@/lib/auth";
 import { MESSAGE_TOPICS } from "@/lib/content/site";
 import { relTime } from "@/lib/format";
 import { deleteMessage, setMessageHandled } from "../actions";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Messages" };
 
@@ -48,8 +49,8 @@ export default async function Messages() {
             <div className="mt-3 flex flex-wrap gap-2">
               <ReplyComposer messageId={m.id} email={m.email} mail={mail} />
               <a href={`mailto:${m.email}?subject=${encodeURIComponent("Re: your message to Aenglish")}`} className="btn-soft">Reply from my email app</a>
-              <form action={setMessageHandled.bind(null, m.id, !m.handled)}><button className="btn-soft">{m.handled ? "Mark as new" : "Mark as done"}</button></form>
-              <form action={deleteMessage.bind(null, m.id)}><ConfirmButton message="Delete this message?">Delete</ConfirmButton></form>
+              <ActionForm action={setMessageHandled.bind(null, m.id, !m.handled)}><button className="btn-soft">{m.handled ? "Mark as new" : "Mark as done"}</button></ActionForm>
+              <ActionForm action={deleteMessage.bind(null, m.id)}><ConfirmButton message="Delete this message?">Delete</ConfirmButton></ActionForm>
             </div>
           </li>
         ))}

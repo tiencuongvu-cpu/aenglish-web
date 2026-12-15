@@ -13,6 +13,7 @@ import { ActionButton, TaskNoteEditor } from "@/components/ClassWork";
 import { deadlineNote } from "@/lib/class-work";
 import { aiFeedback, aiNoteForTask, emailFeedback, emailTask, saveTaskNote } from "../../class-work-actions";
 import { lessonHref } from "@/lib/course/online";
+import ActionForm from "@/components/ActionForm";
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -149,7 +150,7 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
                 <a href={signed.get(s.file_path)} target="_blank" rel="noreferrer" className="btn-soft">📎 Open attached file</a>
               )}
               {s.audio_path && signed.get(s.audio_path) && <audio controls src={signed.get(s.audio_path)} className="w-full" />}
-              <form action={gradeSubmission.bind(null, id, s.id)} className="grid gap-4 border-t border-line pt-4 sm:grid-cols-[8rem_1fr_auto] sm:items-start">
+              <ActionForm action={gradeSubmission.bind(null, id, s.id)} className="grid gap-4 border-t border-line pt-4 sm:grid-cols-[8rem_1fr_auto] sm:items-start">
                 <div>
                   <label className="label">Score / {a.max_score}</label>
                   <input className="input text-lg font-bold" name="score" type="number" step="0.5" min={0} max={a.max_score} defaultValue={s.score ?? ""} />
@@ -161,7 +162,7 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
                     <input type="checkbox" name="email" className="h-4 w-4" /> Also email it
                   </label>
                 </div>
-              </form>
+              </ActionForm>
               {s.graded_at && (
                 <div className="flex flex-wrap items-center gap-2 text-sm">
                   <ActionButton run={emailFeedback.bind(null, s.id)}>✉️ Email the feedback to the student</ActionButton>
@@ -174,9 +175,9 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
         {!subs?.length && <p className="card text-mute">Nothing has been handed in yet.</p>}
 
         {manage && <div className="flex justify-end">
-          <form action={deleteAssignment.bind(null, cls.id, id)}>
+          <ActionForm action={deleteAssignment.bind(null, cls.id, id)}>
             <ConfirmButton message="Delete this task and all handed-in work?">Delete task</ConfirmButton>
-          </form>
+          </ActionForm>
         </div>}
       </main>
     </>

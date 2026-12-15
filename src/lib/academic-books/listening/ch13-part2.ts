@@ -36,6 +36,7 @@ export const PART2: LangChapterBody = {
             {
               k: "script",
               id: "Recording 13.1",
+              audio: "/academic-listening/rec-13-1.mp3",
               title: "The Riverside Arts Festival",
               sub: "Part 2 · a festival organiser on local radio, Questions 11 to 16",
               lines: [

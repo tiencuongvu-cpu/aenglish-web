@@ -15,6 +15,7 @@ import { measure, measureAll, speakingAiEnabled } from "@/lib/speaking/marker";
 import { MODE_LABEL, SPEAK_CRITERIA, SPEAK_LABEL, SPEAK_SHORT, type SpeakAttempt } from "@/lib/speaking/types";
 import { loadCustomIelts, storedItem } from "@/lib/ielts-custom";
 import type { SpeakSet } from "@/lib/speaking/types";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Your IELTS Speaking feedback", robots: { index: false } };
 const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
@@ -104,9 +105,9 @@ export default async function SpeakingAttemptPage({ params }: { params: Promise<
             {teacher && (
               <div className="flex flex-wrap gap-2 rounded-2xl border-2 border-ink bg-lime-100 p-4 lg:col-span-2">
                 <p className="w-full text-sm font-bold">Teacher tools</p>
-                <form action={honourAttempt.bind(null, "speaking", a.id)}>
+                <ActionForm action={honourAttempt.bind(null, "speaking", a.id)}>
                   <button className="btn btn-accent">🏆 Honour in the Hall of Fame</button>
-                </form>
+                </ActionForm>
                 <Link href={`/teacher/students/${a.user_id}`} className="btn-ghost">Write a note to {owner.split(" ").pop()}</Link>
               </div>
             )}

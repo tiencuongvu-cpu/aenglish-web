@@ -1,11 +1,12 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useMemo, useState, useTransition } from "react";
+import { useMemo, useState } from "react";
 import { createBills, setClassPlan, setDiscount } from "@/app/fees/actions";
 import BillList from "@/components/fees/BillList";
 import ReminderBox from "@/components/fees/ReminderBox";
 import { addToTotals, billState, CYCLE_LABEL, discountText, emptyTotals, nextPeriod, owed, STATE_LABEL, STATE_TONE, vnd, vnToday, type Bill, type BillState, type Discount, type FeeCycle, type Payment } from "@/lib/fees";
+import { stateLabel, useBusy } from "@/lib/use-action";
 
 type Student = { id: string; name: string; email: string | null };
 type Plan = { amount: number | null; cycle: FeeCycle | null; dueDay: number | null };
@@ -16,7 +17,7 @@ const WORST: BillState[] = ["overdue", "partial", "due", "paid", "waived"];
 /** The Fees part of a class page: fee plan, discounts, bills for each student, payments and AI reminder drafts. */
 export default function ClassFees({ classId, plan, students, bills, payments, discounts, manage, isAdmin }: { classId: string; plan: Plan; students: Student[]; bills: Bill[]; payments: Payment[]; discounts: Discount[]; manage: boolean; isAdmin: boolean }) {
   const router = useRouter();
-  const [pending, start] = useTransition();
+  const [pending, start, done] = useBusy();
   const [msg, setMsg] = useState<Res & { where?: string }>({});
   const [editPlan, setEditPlan] = useState(plan.amount == null);
   const [panel, setPanel] = useState<{ id: string; kind: "bills" | "remind" | "discount" } | null>(null);
@@ -36,6 +37,7 @@ export default function ClassFees({ classId, plan, students, bills, payments, di
         after?.();
         router.refresh();
       }
+      return r;
     });
   const Note = ({ where }: { where: string }) => (msg.where === where && (msg.ok || msg.error) ? <p className={`text-sm font-semibold ${msg.ok ? "text-lime-700" : "text-rose-500"}`} role="status">{msg.ok ?? msg.error}</p> : null);
 
@@ -106,7 +108,7 @@ export default function ClassFees({ classId, plan, students, bills, payments, di
           <label><span className="label">Due date</span><input type="date" className="input" required value={bill.due} onChange={(e) => setBill({ ...bill, due: e.target.value })} /></label>
           <label><span className="label">Amount (đồng)</span><input className="input" inputMode="numeric" value={bill.amount} onChange={(e) => setBill({ ...bill, amount: e.target.value })} placeholder={plan.amount != null ? `plan: ${plan.amount}` : "e.g. 1200000"} /></label>
           <label><span className="label">Note</span><input className="input" maxLength={300} value={bill.note} onChange={(e) => setBill({ ...bill, note: e.target.value })} placeholder="optional" /></label>
-          <div className="flex items-end"><button className="btn btn-accent w-full" disabled={pending || !students.length}>{pending ? "Creating…" : `Create for ${students.length} student${students.length === 1 ? "" : "s"}`}</button></div>
+          <div className="flex items-end"><button className="btn btn-accent w-full" disabled={pending || !students.length}>{stateLabel(pending, done, `Create for ${students.length} student${students.length === 1 ? "" : "s"}`, "Creating…", "Created")}</button></div>
           <p className="text-xs text-mute sm:col-span-5">Each student&apos;s discount is taken off. Students who already have a bill with the same name are skipped, so pressing twice is safe.</p>
           <div className="sm:col-span-5"><Note where="create" /></div>
         </form>

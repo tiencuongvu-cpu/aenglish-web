@@ -55,6 +55,7 @@ export const COMPLETION: LangChapterBody = {
             {
               k: "script",
               id: "Recording 7.1",
+              audio: "/academic-listening/rec-7-1.mp3",
               title: "Registering at a dental practice",
               sub: "Part 1 · a receptionist and a new patient",
               lines: [
@@ -125,6 +126,7 @@ export const COMPLETION: LangChapterBody = {
             {
               k: "script",
               id: "Recording 7.2",
+              audio: "/academic-listening/rec-7-2.mp3",
               title: "Hiring a van",
               sub: "Part 1 · a hire company agent and a customer",
               lines: [
@@ -185,6 +187,7 @@ export const COMPLETION: LangChapterBody = {
             {
               k: "script",
               id: "Recording 7.3",
+              audio: "/academic-listening/rec-7-3.mp3",
               title: "Traditional building materials",
               sub: "Part 4 · a lecture",
               lines: [

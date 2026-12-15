@@ -5,6 +5,7 @@ import type { VocabItem } from "@/lib/lesson";
 import Link from "next/link";
 import { SayButton } from "./Speak";
 import { useLessonProgress } from "./progress/LessonProgress";
+import { PosTag, PronPair } from "./dictionary/DictLine";
 
 const TONES = ["bg-lime-100", "bg-sky-100", "bg-butter-100", "bg-lilac-100", "bg-tang-100", "bg-rose-100"];
 
@@ -38,7 +39,7 @@ export default function VocabCards({ items }: { items: VocabItem[] }) {
                 >
                   {v.word}
                 </button>
-                <SayButton text={v.word} />
+                {!(v.entry?.uk || v.entry?.us) && <SayButton text={v.word} />}
                 {canSave && (
                   <button
                     type="button"
@@ -53,9 +54,21 @@ export default function VocabCards({ items }: { items: VocabItem[] }) {
                   </button>
                 )}
               </div>
+              {v.entry && (v.entry.pos || v.entry.uk || v.entry.us) && (
+                <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[14px]" data-dict>
+                  <PosTag pos={v.entry.pos} />
+                  <PronPair word={v.word} uk={v.entry.uk} us={v.entry.us} />
+                </div>
+              )}
               {/* Both parts are always in the page (good for search engines); only one is shown. */}
               <div className="mt-2 space-y-1.5 text-[15px]" hidden={!shown} data-meaning>
                 <p className="font-semibold text-ink">{v.meaning}</p>
+                {v.entry?.vi && (
+                  <p className="text-ink/80" lang="vi" data-vi>
+                    <span className="mr-1.5 text-[11px] font-extrabold tracking-wide text-mute">VN</span>
+                    {v.entry.vi}
+                  </p>
+                )}
                 {v.example && <p className="text-mute italic">“{v.example}”</p>}
               </div>
               <p className="mt-2 text-xs font-bold tracking-wide text-ink/50 uppercase" hidden={shown} data-hint>Tap to reveal</p>

@@ -1,7 +1,8 @@
 "use client";
 
-import { useActionState, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import AiTextHelper from "@/components/ai/AiTextHelper";
+import { stateLabel, useFormAction } from "@/lib/use-action";
 
 type State = { ok?: string; error?: string } | undefined;
 type Kind = "praise" | "advice" | "reminder";
@@ -17,14 +18,14 @@ const STARTERS: Record<string, string[]> = {
  * With studentId, "✨ Draft with AI" writes the note from the student's progress summary and results.
  */
 export default function NoteForm({ action, firstName, studentId }: { action: (prev: State, f: FormData) => Promise<State>; firstName: string; studentId?: string }) {
-  const [state, formAction, pending] = useActionState(action, undefined);
+  const [state, formAction, pending, done] = useFormAction(action, undefined, { reset: true });
   const [kind, setKind] = useState<Kind>("advice");
   const [body, setBody] = useState("");
   useEffect(() => {
     if (state?.ok) setBody("");
   }, [state]);
   return (
-    <form action={formAction} className="space-y-3">
+    <form onSubmit={formAction} className="space-y-3">
       <fieldset className="flex flex-wrap gap-2">
         <legend className="label">Type of note</legend>
         {([["praise", "🎉 Praise"], ["advice", "💡 Advice"], ["reminder", "⏰ Reminder"]] as const).map(([v, l]) => (
@@ -54,7 +55,7 @@ export default function NoteForm({ action, firstName, studentId }: { action: (pr
           <button key={t} type="button" className="rounded-full border border-line bg-white px-2 py-0.5 hover:border-ink" onClick={() => setBody(t)}>{t.trim()}</button>
         ))}
       </p>
-      <button className="btn" disabled={pending}>{pending ? "Saving…" : "Save note"}</button>
+      <button className="btn" disabled={pending}>{stateLabel(pending, done, "Save note", "Saving…", "Saved")}</button>
       {state?.ok && <p className="text-sm font-semibold text-lime-700">{state.ok}</p>}
       {state?.error && <p className="text-sm font-semibold text-rose-500">{state.error}</p>}
     </form>

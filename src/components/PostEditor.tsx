@@ -1,11 +1,12 @@
 "use client";
 
-import { useActionState, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { savePost } from "@/app/teacher/post-actions";
 import AiWriter from "@/components/ai/AiWriter";
+import { stateLabel, useFormAction } from "@/lib/use-action";
 
 export default function PostEditor({ isAdmin }: { isAdmin: boolean }) {
-  const [state, action, pending] = useActionState(savePost, undefined);
+  const [state, action, pending, done] = useFormAction(savePost, undefined);
   const [kind, setKind] = useState("shoutout");
   const [title, setTitle] = useState("");
   const [excerpt, setExcerpt] = useState("");
@@ -23,7 +24,7 @@ export default function PostEditor({ isAdmin }: { isAdmin: boolean }) {
   }, [state]);
 
   return (
-    <form action={action} className="grid gap-4 sm:grid-cols-4">
+    <form onSubmit={action} className="grid gap-4 sm:grid-cols-4">
       <div className="sm:col-span-3">
         <label className="label" htmlFor="title">Title</label>
         <input className="input" id="title" name="title" required value={title} onChange={(e) => setTitle(e.target.value)} placeholder="e.g. Congratulations Lan: Writing up from 5.5 to 6.5" />
@@ -87,7 +88,7 @@ region :: a large area of a country :: two northern regions
             <input type="checkbox" name="publish" className="h-4 w-4 accent-brand-600" /> Publish on the website now
           </label>
         )}
-        <button className="btn" disabled={pending}>{pending ? "Saving…" : "Save post"}</button>
+        <button className="btn" disabled={pending}>{stateLabel(pending, done, "Save post", "Saving…", "Saved")}</button>
         {state?.ok && <span className="text-sm font-semibold text-lime-700">{state.ok}</span>}
         {state?.error && <span className="text-sm font-semibold text-rose-500">{state.error}</span>}
       </div>

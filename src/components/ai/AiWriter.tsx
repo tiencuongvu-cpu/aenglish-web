@@ -2,9 +2,10 @@
 
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import { useState, useTransition } from "react";
+import { useState } from "react";
 import { aiContent, type AiRequest, type AiResponse } from "@/app/content-ai-actions";
 import { parseLesson } from "@/lib/lesson";
+import { useBusy } from "@/lib/use-action";
 
 // The lesson preview (quizzes, cards, gap fills…) loads only when there is an AI result to show,
 // so the editors that carry this helper stay light.
@@ -63,7 +64,7 @@ export default function AiWriter({
   const [view, setView] = useState<"preview" | "text">("preview");
   const [error, setError] = useState("");
   const [msg, setMsg] = useState("");
-  const [pending, start] = useTransition();
+  const [pending, start] = useBusy();
   const t = tab === "write" && canWrite ? "write" : "improve";
 
   function run() {

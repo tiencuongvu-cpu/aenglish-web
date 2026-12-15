@@ -9,13 +9,15 @@ import { NextResponse, type NextRequest } from "next/server";
 import { getSessionProfile, isMember } from "@/lib/auth";
 import type { BookVolume } from "@/lib/book/build";
 import { BOOK_FILES } from "@/lib/book/files";
+import { LANG_BOOK_FILES } from "@/lib/academic-books/files";
+import type { LangBook } from "@/lib/academic-books/types";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function GET(req: NextRequest, { params }: { params: Promise<{ vol: string }> }) {
   const { vol } = await params;
-  const entry = BOOK_FILES[vol as BookVolume];
+  const entry = BOOK_FILES[vol as BookVolume] ?? LANG_BOOK_FILES[vol as LangBook];
   if (!entry) return new NextResponse("Not found", { status: 404 });
 
   const { user, profile } = await getSessionProfile();

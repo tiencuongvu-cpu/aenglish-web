@@ -38,6 +38,13 @@
 .cb-vocab dt span { font-weight: 600; font-style: italic; color: var(--mute); font-size: 7.5pt; margin-left: 1mm; }
 .cb-vocab dd { margin: 0; }
 .cb-vocab dd em { display: block; color: var(--mute); font-size: 8pt; }
+.cb-vocab dt .cb-pos { font-weight: 600; font-style: italic; color: var(--mute); font-size: 7.5pt; margin-left: 1mm; }
+.cb-vocab dd.cb-ipa { font-size: 7.4pt; color: var(--ink2); }
+.cb-ipa .dict-pron { display: flex; flex-wrap: wrap; gap: 0.4mm 2.4mm; }
+.cb-ipa .dict-acc { white-space: nowrap; }
+.cb-ipa .dict-acc > span:first-child { font-size: 6pt; font-weight: 800; letter-spacing: 0.05em; color: var(--mute); margin-right: 0.8mm; }
+.dict-ipa { font-family: "DejaVu Sans", "Noto Sans", "Segoe UI", "Lucida Sans Unicode", sans-serif; }
+.cb-vi { color: var(--mute); }
 
 /* Grammar */
 .cb-signals td { width: 50%; }

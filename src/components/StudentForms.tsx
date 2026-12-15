@@ -1,14 +1,15 @@
 "use client";
 
-import { useActionState, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
+import { stateLabel, useFormAction } from "@/lib/use-action";
 
 type State = { ok?: string; error?: string } | undefined;
 type Action = (prev: State, formData: FormData) => Promise<State>;
 
 export function AddStudentForm({ action }: { action: Action }) {
-  const [state, formAction, pending] = useActionState(action, undefined);
+  const [state, formAction, pending, done] = useFormAction(action, undefined, { reset: true });
   return (
-    <form action={formAction} className="grid gap-3 sm:grid-cols-2 sm:items-end lg:grid-cols-5">
+    <form onSubmit={formAction} className="grid gap-3 sm:grid-cols-2 sm:items-end lg:grid-cols-5">
       <div>
         <label className="label">Full name</label>
         <input className="input" name="full_name" required />
@@ -25,7 +26,7 @@ export function AddStudentForm({ action }: { action: Action }) {
         <label className="label">Email (for tasks)</label>
         <input className="input" name="contact_email" type="email" inputMode="email" autoComplete="off" maxLength={254} placeholder="Optional" />
       </div>
-      <button className="btn" disabled={pending}>{pending ? "Adding…" : "Add student"}</button>
+      <button className="btn" disabled={pending}>{stateLabel(pending, done, "Add student", "Adding…", "Added")}</button>
       {state?.ok && <p className="text-sm font-semibold text-lime-700 sm:col-span-2 lg:col-span-5">{state.ok}</p>}
       {state?.error && <p className="text-sm font-semibold text-rose-500 sm:col-span-2 lg:col-span-5">{state.error}</p>}
     </form>
@@ -33,14 +34,14 @@ export function AddStudentForm({ action }: { action: Action }) {
 }
 
 export function ImportStudentsForm({ action }: { action: Action }) {
-  const [state, formAction, pending] = useActionState(action, undefined);
+  const [state, formAction, pending, done] = useFormAction(action, undefined, { reset: true });
   return (
-    <form action={formAction} className="space-y-2">
+    <form onSubmit={formAction} className="space-y-2">
       <label className="label">
         Add many students at once: one per line, <code className="rounded bg-paper-2 px-1">Full name,username,password,email</code> (the email is optional; you can paste from a CSV file)
       </label>
       <textarea className="input h-28 font-mono text-sm" name="csv" placeholder={"Nguyễn Thị Lan,lan.nguyen,lan12345,lan.nguyen@gmail.com\nTrần Minh Đức,duc.tran,duc12345"} />
-      <button className="btn-ghost" disabled={pending}>{pending ? "Importing…" : "Import list"}</button>
+      <button className="btn-ghost" disabled={pending}>{stateLabel(pending, done, "Import list", "Importing…", "Imported")}</button>
       {state?.ok && <p className="text-sm font-semibold text-lime-700">{state.ok}</p>}
       {state?.error && <p className="text-sm font-semibold text-rose-500">{state.error}</p>}
     </form>
@@ -57,7 +58,7 @@ export function PickStudentsForm({ action, candidates, more }: { action: Action;
   const [picked, setPicked] = useState<Set<string>>(new Set());
   const [q, setQ] = useState("");
   const [onlyFree, setOnlyFree] = useState(false);
-  const [state, formAction, pending] = useActionState(action, undefined);
+  const [state, formAction, pending, done] = useFormAction(action, undefined, { reset: true });
   // Clear the ticks once students were added (adjusting state when the result changes).
   const [seen, setSeen] = useState(state);
   if (state !== seen) {
@@ -79,7 +80,7 @@ export function PickStudentsForm({ action, candidates, more }: { action: Action;
   const allShown = shown.length > 0 && shown.every((c) => picked.has(c.id));
 
   return (
-    <form action={formAction} className="space-y-3">
+    <form onSubmit={formAction} className="space-y-3">
       <div>
         <p className="font-display text-lg font-bold">Pick from your students</p>
         <p className="text-sm text-mute">Students who already have an account on the website and are not in this class yet. Search, tick, then add them.</p>
@@ -138,7 +139,7 @@ export function PickStudentsForm({ action, candidates, more }: { action: Action;
             <input key={id} type="hidden" name="student_id" value={id} />
           ))}
           <button className="btn" disabled={pending || !picked.size}>
-            {pending ? "Adding…" : `Add selected to this class${picked.size ? ` (${picked.size})` : ""}`}
+            {stateLabel(pending, done, `Add selected to this class${picked.size ? ` (${picked.size})` : ""}`, "Adding…", "Added")}
           </button>
         </>
       ) : (

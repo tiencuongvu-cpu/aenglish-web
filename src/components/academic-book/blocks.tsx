@@ -4,6 +4,8 @@
  */
 import { Fragment, type ReactNode } from "react";
 import { Chips, Panel, SecTitle } from "@/components/book/parts";
+import { PosTag, PronPair } from "@/components/dictionary/DictLine";
+import { lookup } from "@/lib/dictionary";
 import { citeLabel, sourceHref, titleOf } from "@/lib/academic-books/cite";
 import type { Block, Seg } from "@/lib/academic-books/types";
 
@@ -119,18 +121,32 @@ function BlockView({ b, chapter }: { b: Block; chapter: string }): ReactNode {
       return (
         <table className="lb-words">
           <tbody>
-            {b.rows.map(([t, c, m, e], i) => (
-              <tr key={i}>
-                <th>
-                  {t}
-                  <span className="lb-cls">{c}</span>
-                </th>
-                <td>
-                  <span className="lb-mean">{m}</span>
-                  {e && <span className="lb-eg">{rich(e)}</span>}
-                </td>
-              </tr>
-            ))}
+            {b.rows.map(([t, c, m, e], i) => {
+              const d = lookup(t, m);
+              return (
+                <tr key={i}>
+                  <th>
+                    {t}
+                    {d.pos ? <PosTag pos={d.pos} className="lb-cls" /> : <span className="lb-cls">{c}</span>}
+                    {(d.uk || d.us) && (
+                      <span className="lb-ipa">
+                        <PronPair word={t} uk={d.uk} us={d.us} />
+                      </span>
+                    )}
+                  </th>
+                  <td>
+                    <span className="lb-mean">{m}</span>
+                    {d.vi && (
+                      <span className="lb-vi" lang="vi">
+                        <span className="lb-vi-tag">VN</span>
+                        {d.vi}
+                      </span>
+                    )}
+                    {e && <span className="lb-eg">{rich(e)}</span>}
+                  </td>
+                </tr>
+              );
+            })}
           </tbody>
         </table>
       );

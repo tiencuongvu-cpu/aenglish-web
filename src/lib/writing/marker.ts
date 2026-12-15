@@ -10,6 +10,7 @@
  * The server always computes the overall band itself from the four criteria.
  */
 import { z } from "zod";
+import { GEMINI_BASE, geminiModel, pickGeminiModel } from "@/lib/ai/chat";
 import { CALIBRATION, CRITERION_FOCUS, DESCRIPTORS, EXAMINER_RULES, PARAGRAPH_METHOD } from "./rubric";
 import { visualAsText } from "./text";
 import { CRITERIA, CRITERION_LABEL, countWords, taskBand, type Criterion, type Feedback, type WritingPrompt } from "./types";
@@ -17,7 +18,7 @@ import { CRITERIA, CRITERION_LABEL, countWords, taskBand, type Criterion, type F
 // ---------------------------------------------------------------------------
 // Providers
 // ---------------------------------------------------------------------------
-type Provider = { name: string; base: string; key: string; model: string; extra?: Record<string, unknown> };
+type Provider = { name: string; base: string; key: string; model: string; extra?: Record<string, unknown>; retried?: boolean };
 
 function providers(): Provider[] {
   const out: Provider[] = [];
@@ -25,9 +26,9 @@ function providers(): Provider[] {
   if (gemini)
     out.push({
       name: "gemini",
-      base: "https://generativelanguage.googleapis.com/v1beta/openai",
+      base: GEMINI_BASE,
       key: gemini,
-      model: process.env.WRITING_GEMINI_MODEL || "gemini-2.5-flash",
+      model: geminiModel(process.env.WRITING_GEMINI_MODEL),
       extra: { reasoning_effort: "low", max_tokens: 8000 },
     });
   const groq = process.env.WRITING_AI_API_KEY || process.env.AI_API_KEY || process.env.GROQ_API_KEY || process.env.GROQ || process.env.GROK || process.env.GROK_API_KEY || "";
@@ -192,6 +193,10 @@ async function callProvider(p: Provider, system: string, user: string) {
   if (res.status === 429) {
     usage.pausedUntil[p.name] = Date.now() + 2 * 60_000;
     throw new Error(`${p.name} is busy (free quota)`);
+  }
+  if (res.status === 404 && p.name === "gemini" && !p.retried) {
+    const m = await pickGeminiModel(p.key, p.model);
+    if (m && m !== p.model) return callProvider({ ...p, model: m, retried: true }, system, user);
   }
   if (!res.ok) throw new Error(`${p.name} answered ${res.status}: ${(await res.text()).slice(0, 200)}`);
   const data = (await res.json()) as { choices?: { message?: { content?: string } }[] };

@@ -5,6 +5,7 @@ import StudentApproval, { loadClassOptions } from "@/components/admin/StudentApp
 import { createAdminClient } from "@/lib/supabase/server";
 import { setTeacherStatus } from "../actions";
 import TestAccountsCard from "@/components/admin/TestAccountsCard";
+import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "People" };
 
@@ -89,8 +90,8 @@ export default async function People({ searchParams }: { searchParams: Promise<{
             <div key={t.id} className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-paper p-3">
               <Link href={`/admin/people/${t.id}`} className="font-bold hover:underline">{t.full_name}</Link>
               <div className="flex gap-2">
-                <form action={setTeacherStatus.bind(null, t.id, "active")}><button className="btn btn-lime min-h-9 px-4">Approve</button></form>
-                <form action={setTeacherStatus.bind(null, t.id, "rejected")}><button className="btn-soft">Decline</button></form>
+                <ActionForm action={setTeacherStatus.bind(null, t.id, "active")}><button className="btn btn-lime min-h-9 px-4">Approve</button></ActionForm>
+                <ActionForm action={setTeacherStatus.bind(null, t.id, "rejected")}><button className="btn-soft">Decline</button></ActionForm>
               </div>
             </div>
           ))}

@@ -1,6 +1,37 @@
 import type { NextConfig } from "next";
 
+// Security headers for every page (added 15 Dec 2026 before go-live). The Content-Security-Policy says
+// which sites the browser may load code, pictures, sound and frames from: our own site, Supabase (sign-in,
+// uploads) and YouTube's no-cookie player for class videos. Next.js needs 'unsafe-inline' for its own
+// small inline scripts; 'unsafe-eval' only on a developer's computer.
+const SUPABASE = "https://*.supabase.co";
+const csp = [
+  "default-src 'self'",
+  `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === "production" ? "" : " 'unsafe-eval'"}`,
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob: https:",
+  "font-src 'self' data:",
+  `media-src 'self' blob: data: ${SUPABASE}`,
+  `connect-src 'self' ${SUPABASE} wss://*.supabase.co`,
+  "frame-src https://www.youtube-nocookie.com https://www.youtube.com",
+  "worker-src 'self' blob:",
+  "frame-ancestors 'self'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+].join("; ");
+const SECURITY_HEADERS = [
+  { key: "Content-Security-Policy", value: csp },
+  { key: "Strict-Transport-Security", value: "max-age=31536000" },
+  { key: "X-Frame-Options", value: "SAMEORIGIN" },
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  // The microphone is needed for Speaking practice and Pig Talk; nothing else.
+  { key: "Permissions-Policy", value: "camera=(), microphone=(self), geolocation=(), payment=(), usb=()" },
+];
+
 const nextConfig: NextConfig = {
+  poweredByHeader: false,
   // Always written into the browser code (empty on the live site), so the build can leave the
   // demo data out of the JavaScript that phones download.
   env: { NEXT_PUBLIC_DEMO_MODE: process.env.NEXT_PUBLIC_DEMO_MODE ?? "" },
@@ -21,6 +52,7 @@ const nextConfig: NextConfig = {
   async headers() {
     const keep = (days: number) => [{ key: "Cache-Control", value: `public, max-age=${days * 86400}, stale-while-revalidate=${days * 86400}` }];
     return [
+      { source: "/:path*", headers: SECURITY_HEADERS },
       { source: "/voice/:path*", headers: keep(30) },
       { source: "/listening/:path*", headers: keep(7) },
       { source: "/book/:path*", headers: keep(7) },

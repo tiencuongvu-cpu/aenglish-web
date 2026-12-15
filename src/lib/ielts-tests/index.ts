@@ -20,8 +20,9 @@ import { R07 } from "./reading/r07";
 import { R08 } from "./reading/r08";
 import { R09 } from "./reading/r09";
 import { R10 } from "./reading/r10";
+import { R11 } from "./reading/r11";
 
-export const READING_TESTS: ReadingTest[] = [R01, R02, R03, R04, R05, R06, R07, R08, R09, R10];
+export const READING_TESTS: ReadingTest[] = [R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11];
 export const LISTENING_TESTS: ListeningTest[] = [L01, L02, L03, L04, L05, L06, L07, L08, L09, L10];
 
 export function testsFor(skill: Skill): Test[] {

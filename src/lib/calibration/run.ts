@@ -93,9 +93,16 @@ export function summarise(rows: Row[]): Summary {
 }
 
 /** Try one marking up to 3 times, waiting between tries (free tiers allow only a few calls a minute). */
+/**
+ * Try a marking call up to 3 times. When the free AI says its quota is used up ("busy"), wait 10 minutes
+ * and try again without counting it as a failure, for up to 8 hours, so a run pauses until the quota
+ * comes back instead of filling the report with errors.
+ */
 async function withRetry<T>(fn: () => Promise<T | null>): Promise<{ value: T | null; error: string | null }> {
   let error = "";
-  for (let i = 0; i < 3; i++) {
+  let fails = 0;
+  let waits = 0;
+  while (fails < 3) {
     try {
       const v = await fn();
       if (v) return { value: v, error: null };
@@ -103,6 +110,12 @@ async function withRetry<T>(fn: () => Promise<T | null>): Promise<{ value: T | n
     } catch (e) {
       error = (e as Error).message;
     }
+    if (/busy|429|quota/i.test(error) && waits < 48) {
+      waits++;
+      await sleep(10 * 60_000);
+      continue;
+    }
+    fails++;
     await sleep(75_000);
   }
   return { value: null, error: error.slice(0, 480) };
@@ -142,7 +155,14 @@ export async function startCalibration(version: string, opts: { resume?: boolean
     const done = new Set(kept.map((r) => r.sample_id));
     const rows: Row[] = kept.map((r) => ({ ...r, intended_overall: Number(r.intended_overall), given_overall: r.given_overall == null ? null : Number(r.given_overall) }));
     let model: string | null = null;
+    // The host can run two copies of the server for a while after a deploy, and both resume the run.
+    // So check the database before marking a sample, and never let an error replace a saved result.
+    const doneElsewhere = async (sample: string) => {
+      const { data } = await db.from("calibration_results").select("given").eq("run_id", id).eq("sample_id", sample).maybeSingle();
+      return !!(data as { given: unknown } | null)?.given;
+    };
     const save = async (sample: string, row: Row, value: { model?: string; feedback?: unknown } | null, err: string | null) => {
+      if (err && (await doneElsewhere(sample))) return;
       rows.push(row);
       model = value?.model ?? model;
       await db.from("calibration_results").upsert({ run_id: id, sample_id: sample, ...row, model: value?.model ?? null, error: err, feedback: value?.feedback ?? null }, { onConflict: "run_id,sample_id" });
@@ -150,18 +170,21 @@ export async function startCalibration(version: string, opts: { resume?: boolean
     try {
       for (const w of resolvedWriting()) {
         const p = getPrompt(w.promptId);
-        if (!p || !w.text || done.has(w.id)) continue;
+        if (!p || !w.text || done.has(w.id) || (await doneElsewhere(w.id))) continue;
         const { value, error: err } = await withRetry(() => aiMarkEssay(p, w.text, null, { ignorePause: true }));
         await save(w.id, { kind: "writing", intended: w.intended, given: value?.bands ?? null, intended_overall: taskBand(w.intended as Record<Criterion, number>)!, given_overall: value?.overall ?? null }, value, err);
         await sleep(8_000);
       }
       for (const s of resolvedSpeaking()) {
-        if (done.has(s.id)) continue;
+        if (done.has(s.id) || (await doneElsewhere(s.id))) continue;
         const { value, error: err } = await withRetry(() => aiMarkSpeaking("part23", s.setId, s.answers));
         await save(s.id, { kind: "speaking", intended: s.intended, given: value?.bands ?? null, intended_overall: speakBand(s.intended as Record<SpeakCriterion, number>)!, given_overall: value?.overall ?? null }, value, err);
         await sleep(8_000);
       }
-      await db.from("calibration_runs").update({ status: "done", model, summary: summarise(rows), finished_at: new Date().toISOString() }).eq("id", id);
+      // Summarise from the database, which also holds results saved by another copy of the server.
+      const { data: all } = await db.from("calibration_results").select("sample_id, kind, intended, given, intended_overall, given_overall, error").eq("run_id", id);
+      const final: Row[] = ((all ?? []) as StoredRow[]).map((r) => ({ ...r, intended_overall: Number(r.intended_overall), given_overall: r.given_overall == null ? null : Number(r.given_overall) }));
+      await db.from("calibration_runs").update({ status: "done", model, summary: summarise(final.length ? final : rows), finished_at: new Date().toISOString() }).eq("id", id);
     } catch (e) {
       await db.from("calibration_runs").update({ status: "failed", model, summary: { ...summarise(rows), error: (e as Error).message.slice(0, 300) }, finished_at: new Date().toISOString() }).eq("id", id);
     } finally {

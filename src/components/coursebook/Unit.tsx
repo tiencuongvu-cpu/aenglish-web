@@ -2,6 +2,8 @@
  * One unit of a course book, built from the same parts and colours as the Academic IELTS book
  * (Panel, SecTitle, Chips, StudyPanel, the task box, the cue card, the model answer with margin labels).
  */
+import { PosTag, PronPair } from "@/components/dictionary/DictLine";
+import { lookup } from "@/lib/dictionary";
 import {
   Chips,
   ModelText,
@@ -118,17 +120,26 @@ export default function Unit({
       <SecTitle icon="2">Vocabulary</SecTitle>
       <Panel tone="vocab" title="Key words from the text">
         <dl className="cb-vocab">
-          {u.vocab.items.map(([w, pos, m, ex]) => (
-            <div key={w}>
-              <dt>
-                {w} <span>{pos}</span>
-              </dt>
-              <dd>
-                {m}
-                <em>{ex}</em>
-              </dd>
-            </div>
-          ))}
+          {u.vocab.items.map(([w, pos, m, ex]) => {
+            const d = lookup(w, m);
+            return (
+              <div key={w}>
+                <dt>
+                  {w} {d.pos ? <PosTag pos={d.pos} className="cb-pos" /> : <span>{pos}</span>}
+                </dt>
+                {(d.uk || d.us) && (
+                  <dd className="cb-ipa">
+                    <PronPair word={w} uk={d.uk} us={d.us} />
+                  </dd>
+                )}
+                <dd>
+                  {m}
+                  {vn && d.vi && <span className="cb-vi"> · {d.vi}</span>}
+                  <em>{ex}</em>
+                </dd>
+              </div>
+            );
+          })}
         </dl>
       </Panel>
       {vn && <VnNote text={u.vocab.vn} />}

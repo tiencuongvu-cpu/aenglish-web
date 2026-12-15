@@ -2,6 +2,8 @@ import Link from "next/link";
 import AppHeader from "@/components/AppHeader";
 import ConfirmButton from "@/components/ConfirmButton";
 import WordReview from "@/components/progress/WordReview";
+import DictLine from "@/components/dictionary/DictLine";
+import { lookup } from "@/lib/dictionary";
 import { requireRole } from "@/lib/auth";
 import { vnDay } from "@/lib/pig/engine";
 import { dueLabel, MASTERED_BOX, wordStats, type WordRow } from "@/lib/progress/words";
@@ -44,7 +46,7 @@ export default async function MyWords() {
         <div className="grid gap-8 lg:grid-cols-[1.2fr_1fr] [&>*]:min-w-0">
           <div className="space-y-3">
             {/* A new key after "Done" (the list is read again) starts a fresh review. */}
-            <WordReview key={due.map((d) => d.word).join("|")} cards={due.map(({ word, meaning, example, box }) => ({ word, meaning, example, box }))} hasWords={rows.length > 0} nextDue={st.nextDue ? dueLabel(st.nextDue, today) : null} />
+            <WordReview key={due.map((d) => d.word).join("|")} cards={due.map(({ word, meaning, example, box }) => ({ word, meaning, example, box, entry: lookup(word, meaning).pos ? lookup(word, meaning) : lookup(word) }))} hasWords={rows.length > 0} nextDue={st.nextDue ? dueLabel(st.nextDue, today) : null} />
             {allDue.length > REVIEW_MAX && <p className="text-sm text-mute">{allDue.length - REVIEW_MAX} more words are due. They come up after these {REVIEW_MAX}.</p>}
           </div>
           <section className="card">
@@ -54,6 +56,7 @@ export default async function MyWords() {
                 <li key={r.word} className="flex items-center gap-3 py-2.5">
                   <div className="min-w-0 flex-1">
                     <p className="font-bold">{r.word}</p>
+                    <DictLine word={r.word} entry={lookup(r.word, r.meaning).pos ? lookup(r.word, r.meaning) : lookup(r.word)} className="text-xs" />
                     <p className="truncate text-xs text-mute">{r.meaning}</p>
                     <p className="text-xs font-semibold text-ink-2" data-next-review>Next review: {dueLabel(r.due, today)}</p>
                   </div>

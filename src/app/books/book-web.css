@@ -480,6 +480,14 @@
 .lb-cls { display: block; font-size: 6.8pt; font-weight: 700; color: var(--mute); letter-spacing: 0.04em; margin-top: 0.3mm; }
 .lb-mean { display: block; color: var(--ink2); }
 .lb-eg { display: block; font-family: var(--font-serif), serif; font-style: italic; color: var(--ink); margin-top: 0.5mm; }
+.lb-cls .dict-gram { margin-left: 0.8mm; font-weight: 600; }
+.lb-ipa { display: block; margin-top: 0.6mm; font-size: 7.2pt; font-weight: 400; color: var(--ink2); }
+.lb-ipa .dict-pron { display: flex; flex-wrap: wrap; gap: 0.4mm 2.4mm; }
+.lb-ipa .dict-acc { display: inline-flex; align-items: center; gap: 0.8mm; white-space: nowrap; }
+.lb-ipa .dict-acc > span:first-child { font-size: 5.8pt; font-weight: 800; letter-spacing: 0.05em; color: var(--mute); }
+.dict-ipa { font-family: "DejaVu Sans", "Noto Sans", "Segoe UI", "Lucida Sans Unicode", sans-serif; }
+.lb-vi { display: block; color: var(--mute); font-size: 7.6pt; margin-top: 0.3mm; }
+.lb-vi-tag { font-size: 5.8pt; font-weight: 800; letter-spacing: 0.05em; margin-right: 1mm; }
 
 /* Word families */
 .lb-family { width: 100%; border-collapse: collapse; font-size: 8.2pt; background: #fff; border-radius: 2mm; }

@@ -17,7 +17,8 @@
  *                            (course units: listening scripts and model answers)
  */
 
-export type VocabItem = { word: string; meaning: string; example: string };
+/** `entry` (part of speech, UK/US IPA, Vietnamese) is added on the server by enrichVocab() in lib/dictionary/enrich. */
+export type VocabItem = { word: string; meaning: string; example: string; entry?: import("./dictionary/pos").DictEntry };
 export type QuizItem = { question: string; options: { text: string; correct: boolean }[] };
 /** A gap-fill line: plain text parts and gaps (each gap lists the accepted answers). */
 export type GapPart = { t: string } | { answers: string[] };

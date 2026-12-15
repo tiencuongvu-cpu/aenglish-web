@@ -1,8 +1,7 @@
 import AnAvatar from "@/components/AnAvatar";
 import BookPromo from "@/components/BookPromo";
 import PromoBanner from "@/components/PromoBanner";
-import { LISTENING_TESTS, READING_TESTS } from "@/lib/ielts-tests";
-import { MOCK_TESTS } from "@/lib/ielts-tests/mock";
+import { testCounts } from "@/lib/ielts-tests/ready";
 import Link from "next/link";
 import LevelChip from "@/components/LevelChip";
 import PostCard from "@/components/PostCard";
@@ -74,7 +73,7 @@ export default async function Home() {
     <>
       <SiteHeader />
       {settings.promo.enabled && (
-        <PromoBanner promo={settings.promo} stats={{ reading: READING_TESTS.length, listening: LISTENING_TESTS.length, mock: MOCK_TESTS.length }} />
+        <PromoBanner promo={settings.promo} stats={testCounts()} />
       )}
       <Ticker
         items={[

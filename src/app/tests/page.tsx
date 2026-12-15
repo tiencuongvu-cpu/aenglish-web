@@ -5,7 +5,7 @@ import SiteHeader from "@/components/SiteHeader";
 import { RecentTests } from "@/components/tests/History";
 import { LISTENING_TESTS, READING_TESTS } from "@/lib/ielts-tests";
 import { listeningMinutes } from "@/lib/ielts-tests/audio";
-import { MOCK_TESTS } from "@/lib/ielts-tests/mock";
+import { readyListening, readyMocks } from "@/lib/ielts-tests/ready";
 
 export const metadata = {
   title: "IELTS Academic Reading and Listening practice tests",
@@ -49,7 +49,7 @@ export default async function TestsHub() {
           <h2 className="h2 mt-1">Listening tests</h2>
           <p className="mt-1 max-w-2xl text-ink-2">Voices from the UK and the US, a phone call, a talk, a discussion and a lecture, with reading time before each set of questions, as in the real test.</p>
           <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {LISTENING_TESTS.map((t) => (
+            {readyListening().map((t) => (
               <Link key={t.id} href={`/tests/listening/${t.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">
                 <p className="flex items-center justify-between text-sm font-bold text-mute"><span>{t.level}</span><span>about {listeningMinutes(t)} min</span></p>
                 <p className="mt-1 font-display text-2xl font-extrabold">🎧 {t.title}</p>
@@ -81,7 +81,7 @@ export default async function TestsHub() {
           <h2 className="h2 mt-1">Full mock tests</h2>
           <p className="mt-1 max-w-2xl text-ink-2">The whole IELTS Academic test in the real order, with the real timing. Writing and Speaking are marked by the AI examiner, and you get an overall band at the end.</p>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            {MOCK_TESTS.map((m) => (
+            {readyMocks().map((m) => (
               <Link key={m.id} href={`/tests/mock/${m.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">
                 <p className="text-sm font-bold text-mute">4 skills · about 2 hours 45 minutes</p>
                 <p className="mt-1 font-display text-2xl font-extrabold">🏁 {m.title}</p>

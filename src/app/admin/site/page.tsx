@@ -3,8 +3,7 @@ import SettingsForm from "@/components/admin/SettingsForm";
 import ConfirmButton from "@/components/ConfirmButton";
 import { requireRole } from "@/lib/auth";
 import { getSettings, type Settings } from "@/lib/content/settings";
-import { LISTENING_TESTS, READING_TESTS } from "@/lib/ielts-tests";
-import { MOCK_TESTS } from "@/lib/ielts-tests/mock";
+import { testCounts } from "@/lib/ielts-tests/ready";
 import { resetSetting } from "../actions";
 
 export const metadata = { title: "Site text" };
@@ -59,7 +58,7 @@ export default async function SiteText({ searchParams }: { searchParams: Promise
               )}
             </div>
           </div>
-          <SettingsForm key={`${key}-${reset}`} sectionKey={key} initial={settings[key]} isDefault={!changed.has(key)} promoStats={key === "promo" ? { reading: READING_TESTS.length, listening: LISTENING_TESTS.length, mock: MOCK_TESTS.length } : undefined} />
+          <SettingsForm key={`${key}-${reset}`} sectionKey={key} initial={settings[key]} isDefault={!changed.has(key)} promoStats={key === "promo" ? testCounts() : undefined} />
         </section>
       ))}
     </>

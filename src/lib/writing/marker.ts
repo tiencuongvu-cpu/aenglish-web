@@ -63,7 +63,7 @@ export const writingAiStatus = () => ({ enabled: writingAiEnabled(), providers: 
 const bandTable = (task: 1 | 2) =>
   CRITERIA.map(
     (c) =>
-      `### ${CRITERION_LABEL(task)[c]} (${c.toUpperCase()})\nWhat it measures: ${CRITERION_FOCUS[task][c]}\n${DESCRIPTORS[task][c].map((r) => `- Band ${r.band}: ${r.text}`).join("\n")}\n- Band 3 and below: the feature is barely present; Band 1–2 for responses of 20 words or fewer or almost no relevant content.`,
+      `### ${CRITERION_LABEL(task)[c]} (${c.toUpperCase()})\nWhat it measures: ${CRITERION_FOCUS[task][c]}\n${DESCRIPTORS[task][c].filter((r) => r.band >= 3).map((r) => `- Band ${r.band}: ${r.text}`).join("\n")}`,
   ).join("\n\n");
 
 export function systemPrompt(task: 1 | 2) {
@@ -77,6 +77,7 @@ export function systemPrompt(task: 1 | 2) {
 5. Only then write the feedback.
 
 # BAND DESCRIPTORS FOR TASK ${task}
+(Below Band 3: Band 2 = barely related to the task or almost no usable language; Band 1 = 20 words or fewer, or wholly unrelated; Band 0 = no attempt or wholly memorised.)
 ${bandTable(task)}
 
 # HARD RULES
@@ -85,12 +86,9 @@ ${EXAMINER_RULES[task].map((r) => `- ${r}`).join("\n")}
 # CALIBRATION
 ${CALIBRATION.map((r) => `- ${r}`).join("\n")}
 - Mark like an experienced, well-standardised examiner: accurate, neither harsh nor generous. Your bands must match the bands real examiners would give. Every band must be justified by evidence quoted from the response.
-- Use the WHOLE scale from 0 to 9 and do not pull marks towards the middle. A response of a few lines, or one that misses the question, is Band 1–3; a short, thin, error-filled answer is Band 4; a near-native, fully developed answer is Band 8–9. A response that meets the Band 8 or 9 description gets 8 or 9: do not hold it down because "almost nobody gets 9".
-- When a criterion sits between two bands, choose the band whose description matches MORE of the response; do not automatically choose the lower one.
+- Use the WHOLE scale from 0 to 9. A response that meets the Band 8 or 9 description gets 8 or 9: do not hold it down because "almost nobody gets 9".
 - Check relevance line by line: an idea that does not directly answer THIS question (or a Task 1 detail not in the data) is a weakness in TA/TR even if it is well written. A memorised or generic paragraph that could fit many questions caps TR at 6.
 - Check logic: every claim must be explained and supported; a jump in reasoning, an over-generalisation ("everyone", "always") or an example that does not prove the point is a weakness in TR/CC.
-- Judge errors by how often they occur for the length of the response and how much they affect meaning. In a 300-word essay, two or three small, non-systematic slips are compatible with Band 8; errors in most sentences, or the same error repeated, point to Band 6 or below; errors that often block meaning point to Band 4–5.
-- Do not punish British or American spelling, as long as it is consistent.
 - A good essay may use a different approach from the reference plan: judge it on the descriptors, not on whether it matches the plan.
 
 # HOW WE TEACH (use this to write next steps and the rewrite)

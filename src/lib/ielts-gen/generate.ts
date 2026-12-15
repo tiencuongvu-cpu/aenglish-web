@@ -10,6 +10,7 @@
  * problems listed; small study-note slips are repaired by dropping the bad lines.
  */
 import { z, type ZodType } from "zod";
+import { GEMINI_BASE, geminiModel } from "@/lib/ai/chat";
 import { classifyFigures } from "@/lib/band-proof";
 import { callJson } from "@/lib/lesson-gen/generate";
 import { SPEAK_TOPICS, STOPIC_LABEL, wordCount } from "@/lib/speaking/types";
@@ -398,7 +399,7 @@ export type ReadResult = { ok: true; question: string; data: string; notes: stri
 function visionProviders() {
   const out: { name: string; base: string; key: string; model: string }[] = [];
   const gemini = process.env.GEMINI_API_KEY || process.env.GOOGLE_AI_API_KEY || "";
-  if (gemini) out.push({ name: "gemini", base: "https://generativelanguage.googleapis.com/v1beta/openai", key: gemini, model: process.env.VISION_GEMINI_MODEL || "gemini-2.5-flash" });
+  if (gemini) out.push({ name: "gemini", base: GEMINI_BASE, key: gemini, model: geminiModel(process.env.VISION_GEMINI_MODEL) });
   const groq = process.env.WRITING_AI_API_KEY || process.env.AI_API_KEY || process.env.GROQ_API_KEY || process.env.GROQ || process.env.GROK || process.env.GROK_API_KEY || "";
   if (groq) out.push({ name: "groq", base: (process.env.WRITING_AI_BASE_URL || process.env.AI_BASE_URL || "https://api.groq.com/openai/v1").replace(/\/+$/, ""), key: groq, model: process.env.VISION_AI_MODEL || "qwen/qwen3.8-27b" });
   return out;

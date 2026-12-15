@@ -25,3 +25,13 @@ export const BOOK_INFO: Record<BookVolume, { title: string; sub: string; blurb: 
 };
 
 export const mb = (bytes: number) => `${(bytes / 1_000_000).toFixed(bytes > 10_000_000 ? 0 : 1)} MB`;
+
+/**
+ * The date the book's material last changed (questions, models, introductions). A PDF built before this
+ * date is out of date: the Books and Downloads pages say so and point to the web version, which is always
+ * current. Rebuilding with scripts/build-ielts-book.mjs writes a newer "built" date and the notice goes.
+ * Bump this whenever the Writing or Speaking bank or the book text changes.
+ */
+export const BOOK_SOURCE_DATE = "2026-12-14";
+
+export const pdfIsOutdated = (f: BookFile | undefined) => !!f && f.built < BOOK_SOURCE_DATE;

@@ -68,7 +68,7 @@ export const WEEKLY_LOOP = [
 export const FAQ = [
   {
     q: "What level do I need to start?",
-    a: "Classes run at all six CEFR levels, from A1 (Beginner) to C2 (Proficiency). Not sure where you are? Take the free 3-minute level check and we will suggest a class.",
+    a: "Classes run at all six CEFR levels, from A1 (Beginner) to C2 (Proficiency). Not sure where you are? Take the free 5-minute level check and we will suggest a class.",
   },
   {
     q: "Is Aenglish an official Cambridge or IELTS centre?",

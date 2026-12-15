@@ -2,6 +2,8 @@ import AnAvatar from "@/components/AnAvatar";
 import BookPromo from "@/components/BookPromo";
 import PromoBanner from "@/components/PromoBanner";
 import { testCounts } from "@/lib/ielts-tests/ready";
+import { TASK1, TASK2 } from "@/lib/writing";
+import { PART1, PART2 } from "@/lib/speaking";
 import Link from "next/link";
 import LevelChip from "@/components/LevelChip";
 import PostCard from "@/components/PostCard";
@@ -138,7 +140,7 @@ export default async function Home() {
               </div>
               <div className="mt-6 flex flex-col gap-3 sm:flex-row">
                 <Link href="/join" className="btn btn-lg">Start learning free</Link>
-                <Link href="/level-test" className="btn-ghost btn-lg">Take the 3-minute level check</Link>
+                <Link href="/level-test" className="btn-ghost btn-lg">Take the 5-minute level check</Link>
               </div>
               <p className="mt-3 text-sm text-ink-2">
                 Want to meet the teacher first? <Link href="/trial" className="font-bold text-ink underline decoration-2 underline-offset-4 hover:text-brand-700">Book a free trial lesson</Link>
@@ -291,7 +293,54 @@ export default async function Home() {
           </div>
         </section>
 
-        {/* THE IELTS BOOK */}
+        {/* IELTS CENTRE */}
+        {(() => {
+          const c = testCounts();
+          const skills: [string, string, string, string][] = [
+            ["Writing", `${TASK1.length + TASK2.length} Task 1 and Task 2 questions. The AI examiner gives a band for each criterion and shows, line by line, what a Band 9 answer does differently.`, "/ielts/learn/writing", "/writing"],
+            ["Speaking", `${PART1.length + PART2.length} Part 1 topics and Part 2 cards. Speak into your phone, get a band for each criterion and a better version of every answer.`, "/ielts/learn/speaking", "/speaking"],
+            ["Reading", `${c.reading} full Academic tests, plus practice by question type: True/False/Not Given, headings, matching and more.`, "/ielts/learn/reading", "/tests"],
+            ["Listening", `${c.listening} full tests with natural voices, plus practice by part and question type, with the script for every answer.`, "/ielts/learn/listening", "/tests"],
+          ];
+          return (
+            <section className="bg-white py-20">
+              <div className="container-x">
+                <div className="flex flex-wrap items-end justify-between gap-6">
+                  <div className="max-w-2xl">
+                    <p className="eyebrow">IELTS Academic</p>
+                    <h2 className="section-title mt-3">The IELTS centre: learn, practise, test</h2>
+                    <p className="mt-4 text-lg text-ink-2">
+                      Learn each question type, practise it, then take a full test. Writing and Speaking are marked in about a minute, with clear steps from your band to Band 9.
+                    </p>
+                  </div>
+                  <Link href="/ielts" className="btn btn-accent btn-lg">Open the IELTS centre</Link>
+                </div>
+                <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                  {skills.map(([name, text, learn, practise]) => (
+                    <div key={name} className="card flex flex-col p-6">
+                      <h3 className="font-display text-2xl font-bold">{name}</h3>
+                      <p className="mt-2 flex-1 text-sm text-ink-2">{text}</p>
+                      <div className="mt-5 flex gap-2">
+                        <Link href={learn} className="btn-soft">Learn</Link>
+                        <Link href={practise} className="btn-ghost">Practise</Link>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+                {c.mock > 0 && (
+                  <div className="card-pop mt-8 flex flex-col gap-4 bg-butter-100 p-6 sm:flex-row sm:items-center sm:justify-between">
+                    <p className="text-lg font-semibold">
+                      {c.mock} full mock tests of all four skills, each ending with an Aenglish Predicted Score Report: a band for every skill, your overall band and what to work on next.
+                    </p>
+                    <Link href="/tests" className="btn shrink-0">Try a mock test</Link>
+                  </div>
+                )}
+              </div>
+            </section>
+          );
+        })()}
+
+        {/* OUR BOOKS */}
         <section className="bg-paper-2 py-20">
           <div className="container-x">
             <BookPromo />
@@ -466,7 +515,7 @@ export default async function Home() {
             <div className="grid items-center gap-10 overflow-hidden rounded-3xl border border-line bg-brand-600 p-8 text-white shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] sm:p-12 lg:grid-cols-[1.2fr_1fr]">
               <div>
                 <p className="font-hand text-2xl text-tang-400">Not sure where to start?</p>
-                <h2 className="mt-2 font-display text-4xl leading-tight font-bold sm:text-5xl">Find your level in about 3 minutes.</h2>
+                <h2 className="mt-2 font-display text-4xl leading-tight font-bold sm:text-5xl">Find your level in about 5 minutes.</h2>
                 <p className="mt-4 max-w-lg text-lg text-white/80">{levelTestCount} quick questions from A1 to C2. Free, instant, no account needed. We&apos;ll suggest the right class for you.</p>
                 <Link href="/level-test" className="btn btn-lime btn-lg mt-8">Start the level check</Link>
               </div>

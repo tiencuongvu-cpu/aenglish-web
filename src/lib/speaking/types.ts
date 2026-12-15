@@ -109,6 +109,8 @@ export type SpeakFeedback = {
   answers: { index: number; comment: string; better: string }[];
   corrections: { original: string; better: string; why: string; criterion: SpeakCriterion }[];
   pronunciation_tips: string[];
+  /** The gap to Band 9: the changes that would raise the band most, each with what, why and how. */
+  band9_gap?: import("@/lib/writing/types").Band9Step<SpeakCriterion>[];
   action_plan: string[];
 };
 

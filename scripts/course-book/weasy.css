@@ -14,3 +14,16 @@
 .bk-sec { display: block !important; }
 .bk-sec > span { margin-right: 2mm; vertical-align: middle; }
 .bk-sec > .bk-sec-icon { display: inline-block; }
+/* Band ladder: Chromium shrinks the band column; WeasyPrint needs a width. */
+.bk-ladder td { width: auto; }
+.bk-ladder .bk-band-cell { width: 12mm; }
+/* Contents leaders: WeasyPrint misplaces a transformed empty flex item, so the rule lands on the wrong line. */
+.bk-toc-line a { align-items: flex-end !important; }
+.bk-toc-dots { transform: none !important; position: static !important; align-self: flex-end; height: 0; margin-bottom: 1.4mm; }
+/* Part openers: keep long titles inside the page. */
+.bk-part { box-sizing: border-box; }
+.bk .bk-part-title { max-width: 166mm; }
+/* Model answers: WeasyPrint splits grid rows badly across pages, so lay each row out as a block. */
+.bk-model-row { display: block; position: relative; padding-left: 25mm; margin-bottom: 1mm; }
+.bk-model-role { position: absolute; left: 0; top: 0; width: 22mm; box-sizing: border-box; border-right: 0; }
+.bk-model-row p { border-left: 1.5px solid var(--brand-100); padding-left: 3mm; orphans: 2; widows: 2; }

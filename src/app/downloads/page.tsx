@@ -4,6 +4,9 @@ import Link from "next/link";
 import { WritingShell } from "@/components/writing/parts";
 import { bookCounts, bookParts, type BookVolume } from "@/lib/book/build";
 import { BOOK_FILES, BOOK_INFO, mb, pdfIsOutdated } from "@/lib/book/files";
+import { LANG_BOOK_FILES } from "@/lib/academic-books/files";
+import { bookOf } from "@/lib/academic-books/web";
+import type { LangBook } from "@/lib/academic-books/types";
 
 export const metadata = {
   title: "Downloads: Academic IELTS Writing & Speaking book",
@@ -12,8 +15,9 @@ export const metadata = {
 };
 
 const VOLS: BookVolume[] = ["complete", "writing", "speaking"];
+const LANG: LangBook[] = ["reading", "listening", "vocabulary", "grammar"];
 
-function DownloadButtons({ vol, big }: { vol: BookVolume; big?: boolean }) {
+function DownloadButtons({ vol, big }: { vol: string; big?: boolean }) {
   return (
     <div className="flex flex-wrap gap-2">
       <a href={`/downloads/file/${vol}`} className={`btn btn-accent ${big ? "btn-lg" : ""}`} download>
@@ -101,6 +105,36 @@ export default async function DownloadsPage() {
               })}
             </div>
           </section>
+
+          {LANG.some((b) => LANG_BOOK_FILES[b]) && (
+            <section aria-labelledby="series-books" data-series-books>
+              <p className="eyebrow">Academic IELTS series</p>
+              <h2 id="series-books" className="section-title mt-1">Reading, Listening, Vocabulary and Grammar</h2>
+              <p className="mt-2 max-w-3xl text-ink-2">The other four books of the series as PDFs. Each one is also online, where the Listening recordings play.</p>
+              <div className="mt-5 grid gap-5 md:grid-cols-2">
+                {LANG.map((b) => {
+                  const f = LANG_BOOK_FILES[b];
+                  const o = bookOf(b);
+                  if (!f || !o) return null;
+                  return (
+                    <article key={b} className="card flex gap-5 p-5">
+                      <Image src={`/book/${b}-cover.png`} alt={`Cover of ${o.title}`} width={595} height={842} className="w-24 shrink-0 self-start rounded-md border border-line sm:w-28" />
+                      <div className="min-w-0">
+                        <h3 className="text-xl font-extrabold">{o.title}</h3>
+                        <p className="mt-2 text-sm text-ink-2">{o.subtitle}</p>
+                        <p className="mt-2 text-sm font-semibold text-mute">
+                          {f.pages.toLocaleString("en-GB")} pages · PDF · {mb(f.bytes)}
+                        </p>
+                        <div className="mt-4">
+                          <DownloadButtons vol={b} />
+                        </div>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </section>
+          )}
 
           <section aria-labelledby="core-books" data-core-books>
             <p className="eyebrow">A1 to C2 · Aenglish Core English</p>

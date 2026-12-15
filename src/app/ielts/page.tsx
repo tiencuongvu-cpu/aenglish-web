@@ -1,4 +1,6 @@
 import Link from "next/link";
+import IeltsTabs from "@/components/ielts/IeltsTabs";
+import { skillBook } from "@/lib/ielts-learn/books";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { LEARN, LEARN_SKILLS, SKILL_NAME } from "@/lib/ielts-learn";
@@ -28,7 +30,8 @@ export default function IeltsCentre() {
       <main>
         <section className="border-b border-line bg-brand-600 text-white">
           <div className="container-x py-10 sm:py-14">
-            <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">IELTS Academic centre</p>
+            <IeltsTabs active="learn" dark />
+            <p className="mt-6 text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">IELTS Academic centre</p>
             <h1 className="mt-3 max-w-3xl font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">Learn it. Practise it. Test it.</h1>
             <p className="mt-4 max-w-2xl text-lg text-white/85">
               Every skill in three steps: a short lesson for each question type, practice sets marked the moment you finish, and full tests. Then take a full mock test and get your Aenglish Predicted Score Report.
@@ -69,6 +72,20 @@ export default function IeltsCentre() {
                     </div>
                   </li>
                 </ol>
+                <p className="mt-4 rounded-xl bg-paper-2 px-3 py-2 text-sm">
+                  📘 Book:{" "}
+                  <Link href={skillBook(s).read} className="font-bold text-brand-600 underline">
+                    read {skillBook(s).title} online
+                  </Link>
+                  {skillBook(s).pdf && (
+                    <>
+                      {" "}or{" "}
+                      <a href={skillBook(s).pdf!} className="font-bold text-brand-600 underline" download>
+                        download the PDF
+                      </a>
+                    </>
+                  )}
+                </p>
                 <Link href={`/ielts/learn/${s}`} className="btn mt-4 self-start">Start with lesson 1</Link>
               </article>
             ))}

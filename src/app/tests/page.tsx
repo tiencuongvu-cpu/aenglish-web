@@ -1,4 +1,5 @@
 import Link from "next/link";
+import IeltsTabs from "@/components/ielts/IeltsTabs";
 import { membersGate } from "@/components/MembersOnly";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -23,7 +24,8 @@ export default async function TestsHub() {
         <section className="border-b border-line bg-brand-600 text-white">
           <div className="container-x grid gap-8 py-10 sm:py-14 lg:grid-cols-[1.4fr_1fr] lg:items-center">
             <div>
-              <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">IELTS Academic · Reading & Listening</p>
+              <IeltsTabs active="tests" dark />
+              <p className="mt-6 text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">IELTS Academic · Reading & Listening</p>
               <h1 className="mt-3 font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">Full tests. Real timing. Every answer explained.</h1>
               <p className="mt-4 max-w-xl text-lg text-white/85">
                 40 questions per test, the same question types as the real exam, and your band the moment you finish. After marking you see the exact words in the passage or recording that give each answer.

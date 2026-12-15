@@ -145,7 +145,7 @@ export default async function DownloadsPage() {
                 <div key={l} className="card flex flex-col gap-2 p-4">
                   <p className="font-display text-2xl font-bold">{l}</p>
                   <a href={`/course/${l.toLowerCase()}/book`} className="btn btn-accent" download>Download</a>
-                  <a href={`/course/${l.toLowerCase()}/book?view=1`} className="btn-ghost" target="_blank" rel="noopener">Read online</a>
+                  <a href={`/books/core-${l.toLowerCase()}`} className="btn-ghost">Read online</a>
                   <Link href={`/course/${l.toLowerCase()}`} className="text-sm font-bold text-brand-600 hover:underline">Units online →</Link>
                 </div>
               ))}

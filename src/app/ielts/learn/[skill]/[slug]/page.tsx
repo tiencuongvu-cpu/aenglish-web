@@ -1,4 +1,6 @@
 import Link from "next/link";
+import IeltsTabs from "@/components/ielts/IeltsTabs";
+import { skillBook } from "@/lib/ielts-learn/books";
 import { notFound, redirect } from "next/navigation";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -31,6 +33,7 @@ export default async function LessonPage({ params }: P) {
       <SiteHeader />
       <main className="bg-paper-2/60">
         <div className="container-x max-w-3xl space-y-6 py-8 sm:py-10">
+          <IeltsTabs active="learn" />
           <nav className="text-sm font-semibold text-mute">
             <Link href="/ielts" className="hover:text-ink">IELTS centre</Link> / <Link href={`/ielts/learn/${l.skill}`} className="hover:text-ink">Learn {SKILL_NAME[l.skill]}</Link>
           </nav>
@@ -82,8 +85,22 @@ export default async function LessonPage({ params }: P) {
           <section className="card-pop flex flex-wrap items-center gap-3 p-5">
             <p className="flex-1 font-extrabold">Ready? Use the method on real questions.</p>
             <Link href={l.practice.href} className="btn btn-accent">{l.practice.label}</Link>
-            {l.book && <Link href={l.book.href} className="btn-ghost">{l.book.label}</Link>}
           </section>
+
+          {l.book && (
+            <section className="rounded-2xl border-2 border-ink bg-white p-5">
+              <p className="eyebrow">Read more in the book</p>
+              <p className="mt-1 font-display text-lg font-extrabold">{l.book.label}</p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                <Link href={l.book.href} className="btn">Read online</Link>
+                {skillBook(l.skill).pdf && (
+                  <a href={skillBook(l.skill).pdf!} className="btn-ghost" download>
+                    Download the {skillBook(l.skill).title} PDF
+                  </a>
+                )}
+              </div>
+            </section>
+          )}
 
           {next && (
             <Link href={`/ielts/learn/${l.skill}/${next.slug}`} className="block text-right font-bold text-brand-600">Next lesson: {next.title} →</Link>

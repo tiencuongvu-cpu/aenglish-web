@@ -1,26 +1,50 @@
 import Link from "next/link";
+import IeltsTabs from "@/components/ielts/IeltsTabs";
 import { notFound } from "next/navigation";
 import { membersGate } from "@/components/MembersOnly";
 import { WritingShell } from "@/components/writing/parts";
 import { Intro } from "@/components/academic-book/AcademicBook";
 import { bookOf, chapterHref } from "@/lib/academic-books/web";
+import { CoreContents, VolContents } from "@/components/book-web/Readers";
+import { BOOK_INFO } from "@/lib/book/files";
+import { coreLevelOf, isVolBook } from "@/lib/book/web";
 import "../book-web.css";
 
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: { params: Promise<{ book: string }> }) {
-  const o = bookOf((await params).book);
-  return { title: o ? `${o.title}: contents` : "Book", robots: { index: false } };
+  const slug = (await params).book;
+  const o = bookOf(slug);
+  const lv = coreLevelOf(slug);
+  const title = o ? o.title : isVolBook(slug) ? BOOK_INFO[slug].title : lv ? `Core English ${lv}` : null;
+  return { title: title ? `${title}: read online` : "Book", robots: { index: false } };
 }
 
 export default async function BookContents({ params }: { params: Promise<{ book: string }> }) {
   const gate = await membersGate("Books");
   if (gate) return gate;
-  const o = bookOf((await params).book);
+  const slug = (await params).book;
+  if (isVolBook(slug))
+    return (
+      <WritingShell>
+        <VolContents v={slug} />
+      </WritingShell>
+    );
+  const lv = coreLevelOf(slug);
+  if (lv)
+    return (
+      <WritingShell>
+        <CoreContents level={lv} />
+      </WritingShell>
+    );
+  const o = bookOf(slug);
   if (!o) notFound();
   return (
     <WritingShell>
       <main className="bkw py-8 sm:py-10">
+        <div className="container-x mb-6 max-w-4xl">
+          <IeltsTabs active="books" />
+        </div>
         <div className="bk px-3">
           <p className="lb-web-crumbs">
             <Link href="/books">Books</Link> › {o.title}

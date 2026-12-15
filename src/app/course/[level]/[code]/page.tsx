@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { coreItemHref } from "@/lib/book/web";
 import { notFound } from "next/navigation";
 import LessonBody from "@/components/LessonBody";
 import LevelChip from "@/components/LevelChip";
@@ -132,6 +133,14 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
                 </ol>
                 {unit && <p className="mt-4 text-xs text-mute">Every unit has the same {UNIT_PARTS.length} parts, so you always know where you are.</p>}
               </nav>
+              <div className="rounded-3xl border-2 border-ink bg-white p-5">
+                <p className="eyebrow">In the {code.slice(0, 2).toUpperCase()} book</p>
+                <p className="mt-1 text-sm text-ink-2">The same {unit ? "unit" : check?.kind === "test" ? "test" : "review"} as a book page, with the answer key at the back.</p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  <Link href={coreItemHref(code)} className="btn">Read in the book</Link>
+                  <a href={`/course/${code.slice(0, 2).toLowerCase()}/book`} className="btn-ghost" download>PDF</a>
+                </div>
+              </div>
               <div className="flex gap-2">
                 {prev && <Link href={coursePath(prev.code)} className="btn-soft flex-1 text-center">← {prev.kind === "unit" ? `Unit ${prev.no}` : prev.kind === "test" ? "Test" : "Review"}</Link>}
                 {next && <Link href={coursePath(next.code)} className="btn flex-1 text-center">{next.kind === "unit" ? `Unit ${next.no}` : next.kind === "test" ? "Test" : "Review"} →</Link>}

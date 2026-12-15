@@ -168,7 +168,7 @@ function BookMap({ level, have }: { level: string; have: Set<number> }) {
   );
 }
 
-function HowToUse() {
+export function HowToUse() {
   return (
     <section
       className="bk-chapter bk-newpage"
@@ -237,7 +237,7 @@ function exercisesOf(u: CourseUnit): [string, Exercise][] {
   ];
 }
 
-function Back({
+export function Back({
   units,
   checks,
 }: {

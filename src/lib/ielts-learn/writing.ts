@@ -1,7 +1,6 @@
 import type { Lesson } from "./types";
 
 const W = (task: 1 | 2, type?: string) => ({ href: `/writing?task=${task}${type ? `&type=${type}` : ""}`, label: "Practise with AI marking" });
-const GUIDE = { href: "/writing/guide", label: "Writing guide" };
 
 export const WRITING_LESSONS: Lesson[] = [
   {
@@ -35,7 +34,7 @@ export const WRITING_LESSONS: Lesson[] = [
       { q: "Where should the overview go?", options: ["After the introduction", "Only at the end", "It is optional"], answer: 0, why: "Either place works, but straight after the introduction makes sure you write it." },
       { q: "Which sentence belongs in Task 1?", options: ["Sales fell because of the crisis.", "Sales fell by a quarter between 2010 and 2015.", "I think sales should rise."], answer: 1, why: "Task 1 reports data, not causes or opinions." },
     ],
-    book: GUIDE,
+    book: { href: "/books/writing/2", label: "Writing book, chapters 2–7: Task 1 essentials and every chart type" },
     practice: W(1),
   },
   {
@@ -61,7 +60,7 @@ export const WRITING_LESSONS: Lesson[] = [
     ],
     band9: "Band 9 process reports link stages with varied structures (once, having been, which is then) instead of 'then… then… then'.",
     check: [{ q: "Which is best for a man-made process?", options: ["Workers put the bottles in boxes.", "The bottles are packed into boxes.", "Put the bottles in boxes."], answer: 1, why: "The passive is natural for a process." }],
-    book: GUIDE,
+    book: { href: "/books/writing/8", label: "Writing book, chapter 8: Process diagrams" },
     practice: W(1, "process"),
   },
   {
@@ -84,7 +83,7 @@ export const WRITING_LESSONS: Lesson[] = [
     mistakes: [{ mistake: "Listing every small building.", fix: "Describe the main changes and group the small ones ('several shops were added')." }],
     band9: "Band 9 map reports give a clear picture of the whole place with precise location language (to the north-west of, adjacent to).",
     check: [{ q: "Which verb fits a building that no longer exists?", options: ["was demolished", "was expanded", "was relocated to"], answer: 0, why: "Demolished means pulled down." }],
-    book: GUIDE,
+    book: { href: "/books/writing/9", label: "Writing book, chapter 9: Maps" },
     practice: W(1, "map"),
   },
   {
@@ -112,7 +111,7 @@ export const WRITING_LESSONS: Lesson[] = [
     ],
     band9: "Band 9 essays have a fully developed position: each idea is explained, extended and supported, and the writer handles the other side with care.",
     check: [{ q: "What does Task Response reward most?", options: ["A clear, fully developed position", "Many different ideas", "Long, difficult words"], answer: 0, why: "Development and a clear position matter more than the number of ideas." }],
-    book: GUIDE,
+    book: { href: "/books/writing/11", label: "Writing book, chapter 11: Opinion essays" },
     practice: W(2, "opinion"),
   },
   {
@@ -135,7 +134,7 @@ export const WRITING_LESSONS: Lesson[] = [
     mistakes: [{ mistake: "Forgetting to give your own opinion.", fix: "The question asks for it. No opinion limits Task Response." }],
     band9: "Band 9 discussion essays treat both views fairly and still show a clear, reasoned personal position.",
     check: [{ q: "Must you give your own view in a discussion essay?", options: ["Yes", "No, only discuss", "Only if you agree with one view fully"], answer: 0, why: "The task says 'give your own opinion'." }],
-    book: GUIDE,
+    book: { href: "/books/writing/12", label: "Writing book, chapter 12: Discussion essays" },
     practice: W(2, "discussion"),
   },
   {
@@ -158,7 +157,7 @@ export const WRITING_LESSONS: Lesson[] = [
     mistakes: [{ mistake: "Listing advantages and disadvantages without a judgement on an 'outweigh' question.", fix: "Say clearly which side is stronger and why." }],
     band9: "At Band 9 the judgement is not just stated but argued: you explain why one side matters more.",
     check: [{ q: "'Do the advantages outweigh the disadvantages?' needs…", options: ["a clear judgement", "only a list", "no opinion"], answer: 0, why: "It asks you to decide which is greater." }],
-    book: GUIDE,
+    book: { href: "/books/writing/13", label: "Writing book, chapter 13: Advantages and disadvantages" },
     practice: W(2, "advantages"),
   },
   {
@@ -181,7 +180,7 @@ export const WRITING_LESSONS: Lesson[] = [
     mistakes: [{ mistake: "Solutions that do not match the problems, or are vague ('the government should do something').", fix: "Name who should act and what exactly they should do." }],
     band9: "Band 9 answers give specific, realistic solutions that clearly answer the causes described.",
     check: [{ q: "Which solution is most specific?", options: ["People should change.", "Schools could teach cooking for one hour a week.", "Things must improve."], answer: 1, why: "It names who, what and how much." }],
-    book: GUIDE,
+    book: { href: "/books/writing/14", label: "Writing book, chapter 14: Problem and solution" },
     practice: W(2, "problem"),
   },
   {
@@ -203,7 +202,7 @@ export const WRITING_LESSONS: Lesson[] = [
     mistakes: [{ mistake: "Answering one question in detail and the other in one sentence.", fix: "Balance the two body paragraphs." }],
     band9: "Band 9 two-part essays answer both questions directly and fully, with no part treated briefly.",
     check: [{ q: "How many body paragraphs suit a two-part question best?", options: ["One for each question", "One for both", "As many as possible"], answer: 0, why: "Give each question its own developed paragraph." }],
-    book: GUIDE,
+    book: { href: "/books/writing/15", label: "Writing book, chapter 15: Two-part questions" },
     practice: W(2, "two-part"),
   },
 ];

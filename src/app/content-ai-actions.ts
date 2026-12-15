@@ -8,8 +8,7 @@
  */
 import { MESSAGE_TOPICS } from "@/lib/content/site";
 import { getSettings } from "@/lib/content/settings";
-import { LISTENING_TESTS, READING_TESTS } from "@/lib/ielts-tests";
-import { MOCK_TESTS } from "@/lib/ielts-tests/mock";
+import { testCounts } from "@/lib/ielts-tests/ready";
 import {
   draftNote,
   draftPromo,
@@ -161,8 +160,9 @@ export async function aiPromo(brief: string, current: string): Promise<PromoResp
   if (!ctx.isAdmin) return { ok: false, error: "Only the admin can change the site text." };
   const b = s(brief, 600).trim();
   if (b.length < 8) return { ok: false, error: "Write one sentence about what the banner should promote first." };
+  const c = testCounts();
   const facts = [
-    `Members (joining is free) can take full IELTS Academic practice tests online: ${READING_TESTS.length} Reading tests, ${LISTENING_TESTS.length} Listening tests and ${MOCK_TESTS.length} full mock tests.`,
+    `Members (joining is free) can take full IELTS Academic practice tests online: ${c.reading} Reading tests, ${c.listening} Listening tests and ${c.mock} full mock tests.`,
     "Each Reading and Listening test has 40 questions and real exam timing; the band score appears the moment you finish; every answer is explained with the exact words from the passage or recording; results are saved on a progress dashboard.",
     "Members also get the Academic IELTS books (Writing, Speaking, Vocabulary, Grammar, Listening, Reading) and two new English lessons every week, from A1 to C2.",
   ].join(" ");

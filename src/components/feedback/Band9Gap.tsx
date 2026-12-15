@@ -23,7 +23,7 @@ export default function Band9Gap<C extends string>({
   if (!steps.length) return null;
   return (
     <section className="card-pop" id="band9-gap">
-      <h2 className="h2 text-2xl">Compare with Band 9: your next {steps.length} steps</h2>
+      <h2 className="h2 text-2xl">Compare with Band 9: {steps.length === 1 ? "your next step" : `your next ${steps.length} steps`}</h2>
       <p className="text-sm text-mute">{intro ?? "The changes that would raise your band the most, biggest gain first. For each: what you do now, what a Band 9 answer does, why examiners reward it, and how to do it."}</p>
       <ol className="mt-5 space-y-5">
         {steps.map((g, i) => {

@@ -9,8 +9,9 @@
  *
  * The target project must already have the schema: run supabase/schema.sql in its SQL Editor first
  * (for a fresh project). Order: sign-in accounts (same ids and password hashes, so everyone keeps
- * their password), then every table parents-first (upsert on the primary key, so running it twice is
- * safe), then Storage files. Steps are explained in docs/BACKUP-RESTORE.md.
+ * their password), then schema.sql's two sample posts are removed where they clash with the backup,
+ * then every table parents-first (upsert on the primary key, so running it twice is safe), then
+ * Storage files. Steps are explained in docs/BACKUP-RESTORE.md.
  */
 import { readFileSync } from "node:fs";
 import { gunzipSync } from "node:zlib";
@@ -68,7 +69,21 @@ async function main() {
   }
   console.log(`  accounts: ${made} created, ${snap.auth_users.length - made} already there or skipped`);
 
-  // 2. Tables, parents first.
+  // 2. supabase/schema.sql adds two sample posts with new ids. When the backup has a post with the same
+  //    slug, the backup's post can't go in (unique slug). Remove only those samples (found in the
+  //    restore test of 15 Dec 2026). Other posts are never removed.
+  const SAMPLE_SLUGS = ["road-to-band-9-week-1", "teaching-the-teachers-ai-colombia"];
+  const posts = snap.tables.find((t) => t.name === "posts");
+  for (const slug of SAMPLE_SLUGS) {
+    const mine = posts?.rows.find((r) => r.slug === slug);
+    if (!mine) continue;
+    const { data, error } = await db.from("posts").delete().eq("slug", slug).neq("id", String(mine.id)).select("id");
+    if (error) throw new Error(`posts: ${error.message}`);
+    if (data?.length) console.log(`  removed the sample post "${slug}" so the backup's copy can go in`);
+  }
+
+  // 3. Tables, parents first. A chunk that fails is reported and the rest still goes in.
+  const failed: string[] = [];
   for (const t of snap.tables) {
     let done = 0;
     for (let i = 0; i < t.rows.length; i += 500) {
@@ -76,15 +91,16 @@ async function main() {
       const q = t.pk?.length ? db.from(t.name).upsert(chunk, { onConflict: t.pk.join(",") }) : db.from(t.name).insert(chunk);
       const { error } = await q;
       if (error) {
-        console.log(`  ${t.name}: ${error.message}`);
-        break;
+        console.log(`  ${t.name}: rows ${i + 1}-${i + chunk.length} failed: ${error.message}`);
+        failed.push(t.name);
+        continue;
       }
       done += chunk.length;
     }
     console.log(`  ${t.name}: ${done}/${t.rows.length}`);
   }
 
-  // 3. Storage files.
+  // 4. Storage files.
   let files = 0;
   for (const f of snap.storage) {
     if (!f.content_base64) continue;
@@ -93,7 +109,10 @@ async function main() {
     else files++;
   }
   console.log(`  storage files: ${files}`);
-  console.log("\nFinished. Sign in on the site and check a few pages.");
+  if (failed.length) {
+    console.log(`\nFinished WITH PROBLEMS in: ${[...new Set(failed)].join(", ")}. Fix the cause and run again (safe to repeat).`);
+    process.exitCode = 1;
+  } else console.log("\nFinished. Sign in on the site and check a few pages.");
 }
 
 main().catch((e) => {

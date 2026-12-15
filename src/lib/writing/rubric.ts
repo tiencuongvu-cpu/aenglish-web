@@ -33,6 +33,10 @@ export const DESCRIPTORS: Record<TaskNo, Record<Criterion, BandRow[]>> = {
       { band: 6, text: "Deals with the task. An overview is tried but it is weak, partial or only implied; key features are there, but some details are irrelevant or wrong, or the report reads like a list of numbers." },
       { band: 5, text: "Partly deals with the task. Numbers are recounted mechanically and there is no clear overview; some key features are missing, misread or lost among small details." },
       { band: 4, text: "Tries the task but misses several key features, confuses key features with minor detail, or is repetitive, unclear or inaccurate." },
+      { band: 3, text: "Does not answer the task well: the report may misread the visual, describe things that are not there, or give only a few loosely related points with no overview." },
+      { band: 2, text: "The answer barely relates to the task; at most one or two relevant facts can be found." },
+      { band: 1, text: "The answer is unrelated to the task, or is 20 words or fewer." },
+      { band: 0, text: "Nothing written, the task is copied, or the answer is wholly memorised and unrelated." },
     ],
     cc: [
       { band: 9, text: "The reader never has to work to follow the report. Linking is so natural it goes unnoticed, and paragraphing is handled with real skill." },
@@ -41,6 +45,10 @@ export const DESCRIPTORS: Record<TaskNo, Record<Criterion, BandRow[]>> = {
       { band: 6, text: "Coherent overall, but linking is mechanical or sometimes faulty, referencing is repetitive or unclear, and paragraphs are not always logical." },
       { band: 5, text: "Some organisation, but the order is not always logical; linking is limited, over-used or inaccurate and paragraphs may be missing." },
       { band: 4, text: "Not arranged coherently and there is no clear progression; basic linkers are used inaccurately or repetitively." },
+      { band: 3, text: "Ideas are not organised; linking is almost absent or confusing, so the reader cannot follow the information." },
+      { band: 2, text: "Very little control of organisation; only isolated sentences or phrases." },
+      { band: 1, text: "No organisation is shown; the message cannot be followed." },
+      { band: 0, text: "Nothing to assess." },
     ],
     lr: [
       { band: 9, text: "Vocabulary is wide, precise and completely natural for describing data; collocation and register are handled with sophistication. Spelling or word-form slips are extremely rare." },
@@ -49,6 +57,10 @@ export const DESCRIPTORS: Record<TaskNo, Record<Criterion, BandRow[]>> = {
       { band: 6, text: "Adequate vocabulary with clear meaning, but the range is restricted (the same verbs of change again and again) and precision is limited; some spelling or word-form errors." },
       { band: 5, text: "Limited, repetitive range that is only just adequate; noticeable errors in word choice, spelling or word form may make some sentences hard to read." },
       { band: 4, text: "Basic vocabulary used repetitively or wrongly; errors may strain the reader." },
+      { band: 3, text: "Very limited words and expressions with very little control of word formation or spelling; errors often distort the meaning." },
+      { band: 2, text: "An extremely limited range; almost no control of word formation or spelling." },
+      { band: 1, text: "Only a few isolated words can be used." },
+      { band: 0, text: "Nothing to assess." },
     ],
     gra: [
       { band: 9, text: "A wide range of structures used with complete control and flexibility; grammar and punctuation are right throughout, with only extremely rare minor slips." },
@@ -57,6 +69,10 @@ export const DESCRIPTORS: Record<TaskNo, Record<Criterion, BandRow[]>> = {
       { band: 6, text: "A mix of simple and complex sentences; complex ones contain more errors, but meaning is rarely blocked." },
       { band: 5, text: "A limited, repetitive range; complex sentences are tried but are often faulty; frequent errors may confuse the reader." },
       { band: 4, text: "Mostly simple sentences; errors are frequent and may block meaning." },
+      { band: 3, text: "Sentence forms are tried but errors in grammar and punctuation are everywhere and often block the meaning." },
+      { band: 2, text: "Almost no sentence forms are used correctly except in memorised phrases." },
+      { band: 1, text: "No rateable sentences, only isolated words." },
+      { band: 0, text: "Nothing to assess." },
     ],
   },
   2: {
@@ -67,6 +83,10 @@ export const DESCRIPTORS: Record<TaskNo, Record<Criterion, BandRow[]>> = {
       { band: 6, text: "Deals with the main parts, some more fully than others. A relevant position is given, but the conclusion may be unclear, unjustified or repetitive; some main ideas are not developed enough or not clear." },
       { band: 5, text: "Only partly answers the question. A position is given but not always clearly developed; ideas are few, thin, repetitive or partly irrelevant." },
       { band: 4, text: "Answers the question minimally or goes off it. The reader has to search for the position; main ideas are hard to find, unclear or unsupported." },
+      { band: 3, text: "Does not answer the question adequately: the position is unclear or missing, ideas are few, largely undeveloped or irrelevant, or the essay misunderstands the question." },
+      { band: 2, text: "Barely responds to the question; no clear position and very little relevant content, or mostly memorised material." },
+      { band: 1, text: "The answer is unrelated to the question, or is 20 words or fewer." },
+      { band: 0, text: "Nothing written, the question is copied, or the answer is wholly memorised and unrelated." },
     ],
     cc: [
       { band: 9, text: "The argument is effortless to follow. Linking is so natural it is almost invisible, any lapses are tiny, and paragraphing is used with skill." },
@@ -75,6 +95,10 @@ export const DESCRIPTORS: Record<TaskNo, Record<Criterion, BandRow[]>> = {
       { band: 6, text: "Clear overall progression, but linking within or between sentences is mechanical or faulty, referencing lacks flexibility, and the central topic of a paragraph is not always clear." },
       { band: 5, text: "Some organisation but not fully logical; sentences are not smoothly linked; linkers are limited or over-used; referencing is weak; paragraphing may be poor or missing." },
       { band: 4, text: "Ideas are present but not arranged coherently; no clear progression; basic linkers used inaccurately or repetitively; paragraphing absent or confusing." },
+      { band: 3, text: "Ideas are not organised logically; linkers, if any, are very basic or used wrongly, so the argument is very hard to follow." },
+      { band: 2, text: "Very little control of organisation; linking is minimal and often meaningless." },
+      { band: 1, text: "No organisation is shown; the message cannot be followed." },
+      { band: 0, text: "Nothing to assess." },
     ],
     lr: [
       { band: 9, text: "Vocabulary is wide, precise and completely natural throughout; sophisticated control of collocation, register and idiom. Spelling or word-form slips are extremely rare." },
@@ -83,6 +107,10 @@ export const DESCRIPTORS: Record<TaskNo, Record<Criterion, BandRow[]>> = {
       { band: 6, text: "Adequate and appropriate vocabulary; meaning is clear despite a fairly restricted range or imprecise word choice. A writer who takes risks shows more range but more errors." },
       { band: 5, text: "Limited but just adequate vocabulary; simple words may be accurate, but there is little variety, frequent poor word choices and noticeable spelling or word-form errors." },
       { band: 4, text: "Basic, repetitive vocabulary, or memorised phrases used where they do not fit; errors may block meaning." },
+      { band: 3, text: "Very limited vocabulary with very little control of word formation or spelling; errors often distort the meaning." },
+      { band: 2, text: "An extremely limited range; almost no control of word formation or spelling." },
+      { band: 1, text: "Only a few isolated words can be used." },
+      { band: 0, text: "Nothing to assess." },
     ],
     gra: [
       { band: 9, text: "A wide range of structures used with complete flexibility and control; grammar and punctuation are appropriate throughout, with extremely rare minor slips." },
@@ -91,6 +119,10 @@ export const DESCRIPTORS: Record<TaskNo, Record<Criterion, BandRow[]>> = {
       { band: 6, text: "A mix of simple and complex sentences with limited flexibility; complex structures are less accurate than simple ones; errors rarely block meaning." },
       { band: 5, text: "A limited, repetitive range; complex sentences are attempted but often faulty; errors may be frequent and cause difficulty; punctuation may be faulty." },
       { band: 4, text: "A very limited range, mostly simple sentences with few subordinate clauses; errors are frequent and may block meaning." },
+      { band: 3, text: "Sentence forms are tried but errors in grammar and punctuation are everywhere and often block the meaning." },
+      { band: 2, text: "Almost no sentence forms are used correctly except in memorised phrases." },
+      { band: 1, text: "No rateable sentences, only isolated words." },
+      { band: 0, text: "Nothing to assess." },
     ],
   },
 };
@@ -119,9 +151,13 @@ export const EXAMINER_RULES: Record<TaskNo, string[]> = {
 
 /** Why a band is not higher: the features that most often hold learners back. Fed to the marker as calibration. */
 export const CALIBRATION = [
-  "Band 9 is rare but possible: award it only when the feature is fully and consistently present, with errors extremely rare. Do not refuse a 9 to a script that truly meets the descriptor, and do not give 9 for 'very good but with a few slips' (that is 8).",
+  "Band 9 is rare but possible: award it when the feature is fully and consistently present, with errors extremely rare. If the only weaknesses you can find are one or two debatable or very minor slips, that criterion is Band 9, not 8. Give 8 (not 9) when there are several small slips or a clear, if minor, weakness.",
+  "Do not count correct usage as an error: singular 'they' after 'a child' or 'a person', British or American spelling, a conclusion that restates the position in new words, and the use of 'I' in an opinion essay are all correct.",
+  "Short responses: judge each criterion on what is there. Only 20 words or fewer, or a response wholly unrelated to the task, is Band 1. A response of about 50–100 words in Task 1 (100–150 in Task 2) that is on the topic usually gets Band 3–4 for Task Achievement/Response, while Lexical Resource and Grammar are judged on the language actually shown (often Band 3–5); do not give Band 1 just because the response is under length.",
   "Each criterion is marked separately. A script can be 8 for Grammar and 6 for Task Response.",
-  "A band is awarded only when the script fits ALL the positive features of that band. Any limiting feature of a band (e.g. no overview in Task 1, unclear position in Task 2, mechanical linkers) caps the criterion at that band.",
+  "Use best fit across the description of each band. A clear limiting feature (e.g. no overview in Task 1, an unclear position in Task 2, mechanical linkers) holds that criterion at the band where the feature is described.",
+  "Typical Band 4 essay: a position that is unclear or only appears at the end; ideas listed with little or no support, some irrelevant; basic linkers repeated (Firstly, Also, In addition); basic, repetitive vocabulary; errors in most sentences (verb forms, agreement, word order), and some sentences are hard to understand.",
+  "Typical Band 5 essay: a position is given but development is thin, general or repetitive; organisation is visible but linking is limited or over-used; vocabulary is limited, with noticeable word-choice and word-form errors; errors appear in most complex sentences and many simple ones, though the meaning is usually clear.",
   "Typical Band 6 essay: clear position, ideas relevant but some under-developed or general; linkers mechanical ('Firstly', 'Moreover'); vocabulary adequate with some wrong collocations; mix of simple and complex sentences with frequent errors in articles, plurals and agreement.",
   "Typical Band 7 essay: clear position throughout; each body paragraph has a central idea that is extended, though support may over-generalise; good range of linkers with some over-use; some less common vocabulary with a few collocation slips; frequent error-free complex sentences.",
   "Typical Band 8 essay: fully relevant, well-extended ideas with specific support; paragraphing and cohesion well managed; wide, precise vocabulary with occasional slips; majority of sentences error-free.",

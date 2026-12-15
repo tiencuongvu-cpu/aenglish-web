@@ -6,6 +6,7 @@ import { notFound, redirect } from "next/navigation";
 import RemarkButton from "@/components/writing/RemarkButton";
 import { honourAttempt } from "@/app/teacher/ielts-actions";
 import TaskVisual from "@/components/writing/TaskVisual";
+import Band9Gap from "@/components/feedback/Band9Gap";
 import { BandPill, CRIT_STYLE, PromptTags, WritingShell } from "@/components/writing/parts";
 import { getSessionProfile, isMember } from "@/lib/auth";
 import { fmtDate } from "@/lib/format";
@@ -219,6 +220,9 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
               {f.band9_rewrite.what_changed && <p className="mt-4 text-[15px] leading-7"><b>What changed:</b> {f.band9_rewrite.what_changed}</p>}
             </section>
           )}
+
+          {/* Compare with Band 9: what, why, how (Vu, 15 Dec 2026) */}
+          {f?.band9_gap && f.band9_gap.length > 0 && <Band9Gap steps={f.band9_gap} labels={L} styles={CRIT_STYLE} bands={{ ta: a.ta, cc: a.cc, lr: a.lr, gra: a.gra }} />}
 
           {/* Action plan */}
           {f && f.action_plan.length > 0 && (

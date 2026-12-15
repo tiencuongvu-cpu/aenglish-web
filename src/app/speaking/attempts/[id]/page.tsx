@@ -3,6 +3,7 @@ import Link from "next/link";
 import PracticeTeacherFeedback from "@/components/PracticeTeacherFeedback";
 import { notFound, redirect } from "next/navigation";
 import ListenText from "@/components/speaking/ListenText";
+import Band9Gap from "@/components/feedback/Band9Gap";
 import { SCRIT_STYLE, SpeakBand } from "@/components/speaking/parts";
 import RemarkButton from "@/components/writing/RemarkButton";
 import { WritingShell } from "@/components/writing/parts";
@@ -210,6 +211,9 @@ export default async function SpeakingAttemptPage({ params }: { params: Promise<
               </ul>
             </section>
           )}
+
+          {/* Compare with Band 9: what, why, how (Vu, 15 Dec 2026) */}
+          {f?.band9_gap && f.band9_gap.length > 0 && <Band9Gap steps={f.band9_gap} labels={SPEAK_LABEL} styles={SCRIT_STYLE} bands={{ fc: a.fc, lr: a.lr, gra: a.gra, pr: a.pr }} />}
 
           {f && f.action_plan.length > 0 && (
             <section className="rounded-3xl border border-line bg-brand-600 p-6 text-white sm:p-8">

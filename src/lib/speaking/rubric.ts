@@ -22,6 +22,10 @@ export const SPEAK_DESCRIPTORS: Record<SpeakCriterion, BandRow[]> = {
     { band: 6, text: "Willing to speak at length, but may lose coherence at times because of repetition, self-correction or hesitation. Uses a range of connectives and discourse markers, but not always appropriately." },
     { band: 5, text: "Usually keeps going, but relies on repetition, self-correction or slow speech to do so. May over-use certain connectives. Simple speech is fluent, but more complex communication causes problems." },
     { band: 4, text: "Cannot respond without noticeable pauses and may speak slowly, with frequent repetition and self-correction. Links basic sentences with repetitive simple connectives; coherence often breaks down." },
+    { band: 3, text: "Speaks with long pauses and can link only simple sentences; answers are very short and often fail to get the basic message across." },
+    { band: 2, text: "Pauses for a long time before most words; almost no communication is possible." },
+    { band: 1, text: "No communication is possible; there is no language that can be assessed." },
+    { band: 0, text: "No answer was given." },
   ],
   lr: [
     { band: 9, text: "Uses vocabulary with full flexibility and precision on every topic. Uses idiomatic language naturally and accurately." },
@@ -30,6 +34,10 @@ export const SPEAK_DESCRIPTORS: Record<SpeakCriterion, BandRow[]> = {
     { band: 6, text: "Has a wide enough vocabulary to discuss topics at length and make meaning clear in spite of inappropriacies. Generally paraphrases successfully." },
     { band: 5, text: "Manages to talk about familiar and unfamiliar topics but uses vocabulary with limited flexibility. Attempts to paraphrase with mixed success." },
     { band: 4, text: "Can talk about familiar topics but can only convey basic meaning on unfamiliar topics; makes frequent errors in word choice. Rarely attempts paraphrase." },
+    { band: 3, text: "Uses simple words to give personal information but does not have enough vocabulary for less familiar topics." },
+    { band: 2, text: "Uses only isolated words or memorised phrases." },
+    { band: 1, text: "No language that can be assessed." },
+    { band: 0, text: "No answer was given." },
   ],
   gra: [
     { band: 9, text: "Uses a full range of structures naturally and appropriately. Produces consistently accurate structures, apart from 'slips' of the kind native speakers make." },
@@ -38,6 +46,10 @@ export const SPEAK_DESCRIPTORS: Record<SpeakCriterion, BandRow[]> = {
     { band: 6, text: "Uses a mix of simple and complex structures, but with limited flexibility. May make frequent mistakes with complex structures, though these rarely cause comprehension problems." },
     { band: 5, text: "Produces basic sentence forms with reasonable accuracy. Uses a limited range of more complex structures, but these usually contain errors and may cause some comprehension problems." },
     { band: 4, text: "Produces basic sentence forms and some correct simple sentences, but subordinate structures are rare. Errors are frequent and may lead to misunderstanding." },
+    { band: 3, text: "Tries basic sentence forms with little success, or relies on memorised phrases; errors are everywhere outside those phrases." },
+    { band: 2, text: "Cannot produce basic sentence forms." },
+    { band: 1, text: "No language that can be assessed." },
+    { band: 0, text: "No answer was given." },
   ],
   pr: [
     { band: 9, text: "Uses a full range of pronunciation features with precision and subtlety. Sustains flexible use of features throughout. Is effortless to understand." },
@@ -46,6 +58,10 @@ export const SPEAK_DESCRIPTORS: Record<SpeakCriterion, BandRow[]> = {
     { band: 6, text: "Uses a range of pronunciation features with mixed control. Shows some effective use of features, but this is not sustained. Can generally be understood throughout, though mispronunciation of individual words or sounds reduces clarity at times." },
     { band: 5, text: "Shows all the positive features of Band 4 and some, but not all, of the positive features of Band 6." },
     { band: 4, text: "Uses a limited range of pronunciation features. Attempts to control features but lapses are frequent. Mispronunciations are frequent and cause some difficulty for the listener." },
+    { band: 3, text: "Shows some of the features of Band 2 and some, but not all, of the features of Band 4; the listener often struggles to understand." },
+    { band: 2, text: "Speech is often impossible to understand." },
+    { band: 1, text: "Speech cannot be understood." },
+    { band: 0, text: "No answer was given." },
   ],
 };
 

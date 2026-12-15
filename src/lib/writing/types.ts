@@ -133,7 +133,20 @@ export type Feedback = {
   paragraphs: { paragraph: number; main_idea: string; comment: string }[];
   corrections: { original: string; better: string; why: string; criterion: Criterion }[];
   band9_rewrite: { original: string; rewrite: string; what_changed: string };
+  /** The gap to Band 9: the changes that would raise the band most, each with what, why and how. */
+  band9_gap?: Band9Step<Criterion>[];
   action_plan: string[];
+};
+
+/** One step on the road to Band 9: what the answer does now, what Band 9 does, why it matters and how to do it. */
+export type Band9Step<C extends string = string> = {
+  criterion: C;
+  now: string;
+  band9: string;
+  why: string;
+  how: string;
+  before: string;
+  after: string;
 };
 
 export type Attempt = {

@@ -68,31 +68,31 @@ In conclusion, I strongly believe that handwriting should not be replaced by typ
     id: "w2-band6",
     promptId: "t2-opinion-01",
     intended: { ta: 6, cc: 6, lr: 6, gra: 6 },
-    why: "About 280 words. Clear position throughout and relevant ideas, but development is uneven and partly general; linking is accurate but mechanical; vocabulary is adequate with some awkward collocations; a mix of complex and simple sentences with a fair number of errors that rarely block meaning.",
-    text: `It is argued that schools should no longer teach children how to write by hand and should focus on keyboard skills instead. Although I agree that typing is an essential skill today, I do not think it should completely replace handwriting.
+    why: "About 270 words. A relevant position, but it is only partly clear ('partly agree') and several ideas are listed rather than developed (creativity, culture); mechanical linking (Firstly, Secondly, Moreover, In addition, Furthermore); adequate but repetitive vocabulary ('important' six times); a mix of simple and complex sentences with regular errors (comma splices, 'it look', 'handwriting help', 'exams is') that rarely block meaning.",
+    text: `Nowadays, computers are used in almost every area of life, so some people think that schools should stop teaching children to write by hand and teach them how to type instead. I partly agree with this idea, but I think handwriting is still important.
 
-On the one hand, there are some reasons why typing should be taught at school. Firstly, most of the jobs nowadays are done on computers, so employees who can type quickly will have more advantages than others. Secondly, many international exams, such as IELTS, now have a computer version, and students who type slowly may not finish their essays on time. Therefore, it is reasonable that schools pay more attention to this skill.
+Firstly, typing is a very important skill for students today. Most of the jobs in the future will need computer skills, so if students can type fast, they will find a job more easily. Secondly, typing is faster than writing, students can write more ideas in a short time. Moreover, it is easy to correct mistakes on a computer, while on paper you have to cross out the wrong words and it look untidy.
 
-On the other hand, I believe handwriting still plays an important role in children's education. The main reason is that writing by hand helps young learners to remember new knowledge more effectively. When a child copies a new word with a pen, he has to focus on each letter, and this process makes the word stay in his memory for a longer time. In contrast, typing is very quick, so children can type a word without really paying attention to it. In addition, handwriting can improve fine motor skills, which are necessary for other activities like drawing or playing instruments.
+However, handwriting also has many benefits for children. When children write by hand, they remember the information better than when they type, because they need to concentrate more. In addition, handwriting help children to develop their creativity and it is a part of our culture. Many important exams in Vietnam is still done on paper, so students must be able to write quickly and clearly by hand, otherwise they will get a low mark.
 
-Moreover, not every family can afford a computer, especially in rural areas. If schools stop teaching handwriting, the children from poor families will have a big disadvantage, because they have no device to practise at home.
+Furthermore, not all students have a computer at home. In the countryside, many families are poor and they cannot buy a computer for their children. If schools only teach typing, these students cannot practise at home and they will be left behind.
 
-In conclusion, while typing is undoubtedly important in the digital age, I believe schools should teach both skills, and handwriting should not be removed from the curriculum, because it brings many benefits for children's learning and development.`,
+In conclusion, typing is an important skill in the modern world, but I believe handwriting is also important. Schools should teach both of them, so that students can use both skills in their study and their future work.`,
   },
   {
     id: "w2-band7",
     promptId: "t2-opinion-01",
     intended: { ta: 7, cc: 7, lr: 7, gra: 7 },
-    why: "About 300 words. A clear position that is developed in each paragraph; ideas are extended and supported, though one example over-generalises; a range of cohesive devices with slight over-use; some less common vocabulary with a few collocation slips; frequent error-free complex sentences with a few errors.",
-    text: `In an increasingly digital world, some people argue that schools should abandon handwriting lessons and teach pupils to type instead. While I accept that keyboard skills have become indispensable, I largely disagree with this view, as handwriting offers learning benefits that typing cannot replace.
+    why: "About 300 words. A clear position, developed in each main paragraph, though the last body paragraph is thin and one claim over-generalises ('everyone'); clear progression with a range of linkers and some over-use; adequate to good vocabulary with a few less common items and some slips ('most of communication', 'a clear handwriting'); frequent error-free complex sentences, with a comma splice and an agreement error.",
+    text: `These days, some people believe that schools should stop teaching handwriting and spend the time on teaching children to type. Although typing is clearly a necessary skill in the modern world, I disagree that it should replace handwriting completely.
 
-The main argument in favour of handwriting is its positive effect on memory and understanding. When children form letters with a pen, they need to concentrate on the shape of each letter and the order of letters in a word, and this slower process seems to help information stay in their long-term memory. A pupil who copies a list of new vocabulary by hand, for instance, is generally more likely to recall it a week later than one who simply types it. As a result, removing handwriting from the curriculum could make it harder for young learners to build the basic literacy on which all other subjects depend.
+The main reason why handwriting should stay in schools is its effect on learning. When children write by hand, they have to concentrate on every letter, which helps them to remember new words and ideas better. For example, a pupil who copies new vocabulary into a notebook will usually remember it longer than a pupil who types it, because writing is slower and requires more attention. Therefore, if schools remove handwriting, children may find it more difficult to learn the basic skills which all other subjects depend on.
 
-That said, it would be unrealistic to ignore the importance of typing. The vast majority of written communication in adult life, from emails to reports, now takes place on a keyboard, and an increasing number of examinations are taken on computers. Students who type slowly may therefore be at a disadvantage both in their studies and later in the workplace. However, this is a reason to add typing to the timetable rather than to replace handwriting with it. Touch-typing could be introduced from around the age of nine, when children have already mastered writing by hand.
+Admittedly, typing has become an essential skill for nearly every job. Most of communication at work, such as emails and reports, is done on a computer, and many exams are also taken on computers nowadays. As a result, students who cannot type quickly will be at a disadvantage, they may not finish their tests on time. However, this only shows that typing should be added to the curriculum, not that handwriting should be taken out. Schools could teach typing in computer lessons once children can already write well by hand.
 
-Furthermore, handwriting remains necessary in many everyday situations, such as taking quick notes in a meeting or filling in official documents, so everyone still needs to be able to write legibly.
+Moreover, handwriting is still needed in daily life. People often need to write a quick note, fill in a form or sign a document, and in these situations a computer is not always available. Everyone needs to have a clear handwriting for these reasons.
 
-In conclusion, although typing is an essential modern skill, it should complement handwriting rather than replace it, since writing by hand plays a key role in how children learn and remember.`,
+In conclusion, while typing is an important skill for the future, I believe it should be taught together with handwriting rather than instead of it, because writing by hand play a key role in children's learning.`,
   },
   {
     id: "w2-band8",
@@ -170,27 +170,27 @@ In general, all four countries increased their internet access in this period.`,
     id: "w1-band6",
     promptId: "t1-line-01",
     intended: { ta: 6, cc: 6, lr: 6, gra: 6 },
-    why: "About 175 words. An overview is there but only partly captures the key features; the data is accurate but the report still reads a little like a list; linking is clear but mechanical; adequate vocabulary with some repetition; some errors.",
-    text: `The line graph compares the proportion of households that had access to the internet in Sweden, Italy, Mexico and India between 2000 and 2020.
+    why: "About 175 words. The overview only states that all figures rose and misses the key contrast between the countries; the data is accurate but reported country by country, year by year, like a list; linking is clear but repetitive (and, then, it); adequate vocabulary that repeats increase/rise; some errors (rised, reached to, it increase)",
+    text: `The line graph shows the percentage of households which had internet access in Sweden, Italy, Mexico and India from 2000 to 2020.
 
-Overall, the percentage of households with internet access rose in all four countries, and Sweden had the highest figure during the period.
+Overall, the percentage of internet access increased in all four countries during the period.
 
-In 2000, nearly half of households in Sweden had internet access (48%), while the figure for Italy was 18%. Over the next eight years, the Swedish figure increased sharply to 84%, and then it grew more slowly to 97% in 2020. Similarly, Italy saw a steady increase and the percentage reached 88% at the end of the period.
+In 2000, Sweden had the highest percentage of households with internet access, at 48%, and it rose quickly to 72% in 2004 and 84% in 2008. After that, the increase was slower and it reached 97% in 2020. Italy started at 18% and it increased steadily during the period. It went up to 47% in 2008 and then 79% in 2016, and finally it was 88% at the end.
 
-On the other hand, Mexico and India started at a very low level, with only 5% and 1% respectively. Mexico's figure increased gradually to 30% in 2012 and then rised more quickly to 62% in 2020. As for India, the percentage remained under 10% until 2012, but after that it increased significantly to 38% in 2020, which was still the lowest of the four countries.`,
+Mexico and India had a much lower percentage than the other two countries. Mexico was 5% in 2000 and it increased to 30% in 2012, then it rised faster and reached to 62% in 2020. India only had 1% in 2000 and the number did not change much until 2008. However, from 2012 it increase quickly and reached 38% in 2020, which was the lowest figure in the graph.`,
   },
   {
     id: "w1-band7",
     promptId: "t1-line-01",
     intended: { ta: 7, cc: 7, lr: 7, gra: 7 },
-    why: "About 185 words. Clear overview with the two main features, key features selected and supported with accurate data (one small detail missing); logical grouping with a range of linking; good data vocabulary with a slip or two; frequent error-free complex sentences.",
-    text: `The line graph illustrates how the proportion of households with internet access changed in four countries, namely Sweden, Italy, Mexico and India, over a twenty-year period from 2000.
+    why: "About 180 words. A clear overview of the main trend and the highest/lowest countries, though it misses how differently the countries grew; key features are well selected and supported with accurate data; logical grouping with clear linking; good but not wide data vocabulary (a more steady increase); a comma splice (however) and mostly error-free complex sentences.",
+    text: `The line graph illustrates the proportion of households with internet access in four countries, namely Sweden, Italy, Mexico and India, between 2000 and 2020.
 
-Overall, internet access increased in every country, but there were large differences between them throughout. Sweden remained the most connected country for the whole period, while India stayed in last place despite a rapid rise in the later years.
+Overall, internet access increased significantly in all four countries over the period. Sweden had the highest level of access throughout, while India remained the lowest.
 
-At the start of the period, almost half of Swedish households were online, compared with 18% in Italy and only 5% and 1% in Mexico and India. The figure for Sweden climbed steeply to 84% by 2008, after which the growth slowed down considerably as it came close to 100%, finishing at 97%.
+In 2000, almost half of the households in Sweden had internet access, compared with just 18% in Italy. Sweden's figure rose sharply to 84% by 2008, and after that the growth slowed down, reaching 97% in 2020. Italy experienced a more steady increase, with the percentage climbing to 47% in 2008 and 88% at the end of the period.
 
-Italy and Mexico both experienced steady growth. Access in Italy rose by roughly 15 percentage points every four years, reaching 88% in 2020, while Mexico's figure increased more than twelve times to 62%. India, by contrast, showed little change until 2008, when only 4% of homes had internet, but the figure then roughly doubled in each period, ending at 38%.`,
+Mexico and India started from a much lower base, at 5% and 1% respectively. The figure for Mexico grew gradually to 30% in 2012 before rising more rapidly to 62% in 2020. In India, access was almost unchanged until 2008, when it was only 4%, however it increased quickly in the last twelve years and finished at 38%, which was still less than half of Italy's figure.`,
   },
   {
     id: "w1-band8",

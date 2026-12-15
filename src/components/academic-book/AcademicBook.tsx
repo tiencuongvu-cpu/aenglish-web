@@ -3,6 +3,7 @@
  * Rendered by /academic-book-print/[book] and printed to PDF by scripts/build-academic-books.mjs.
  */
 import { Fragment } from "react";
+import { SERIES, SERIES_LEAD } from "@/lib/academic-books/series";
 import { LogoMark } from "@/components/Logo";
 import { PageNo, pageName, Panel, SecTitle, TONE_ICON, type Pages, type Tone } from "@/components/book/parts";
 import * as C from "@/lib/book/content";
@@ -313,9 +314,25 @@ export function Intro({ o }: { o: BookOutline }) {
             ))}
           </div>
         </div>
-        <p className="bk-note">
-          A code such as <strong>T2-70 · Model A</strong> or <strong>P1-46 · Q3, Answer A</strong> tells you where a quotation comes from in Academic IELTS Writing &amp; Speaking. Read the whole answer there to see the language in context.
-        </p>
+        {(o.book === "vocabulary" || o.book === "grammar") && (
+          <p className="bk-note">
+            A code such as <strong>T2-70 · Model A</strong> or <strong>P1-46 · Q3, Answer A</strong> tells you where a quotation comes from in Academic IELTS Writing &amp; Speaking. Read the whole answer there to see the language in context.
+          </p>
+        )}
+        <div className="bk-avoid">
+          <SecTitle>{SERIES[o.book].title}</SecTitle>
+          <p>{SERIES_LEAD}</p>
+          <table className="bk-key bk-key-tight">
+            <tbody>
+              {SERIES[o.book].rows.map(([b, x]) => (
+                <tr key={b}>
+                  <th>{b}</th>
+                  <td>{x}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </section>
     </div>
   );

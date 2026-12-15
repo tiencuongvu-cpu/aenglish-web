@@ -3,6 +3,7 @@ import { requireRole } from "@/lib/auth";
 import { KIND_LABEL, postDate } from "@/lib/posts";
 import { firstName, initials, relTime } from "@/lib/format";
 import { setPublished, setTeacherStatus } from "./actions";
+import HowToUse from "@/components/HowToUse";
 
 export const metadata = { title: "Overview" };
 
@@ -50,6 +51,8 @@ export default async function AdminHome() {
         <h1 className="h1 mt-2">Hello, {first || "admin"}!</h1>
         <p className="mt-2 text-mute">Here is what needs you today. Use the menu to change anything on the website.</p>
       </div>
+
+      <HowToUse role="admin" />
 
       {(waitingStudents ?? 0) > 0 && (
         <Link href="/admin/people#waiting-students" className="card-pop flex flex-wrap items-center justify-between gap-3 bg-butter-300 transition hover:-translate-y-0.5">

@@ -81,6 +81,24 @@ export const LEXICAL_RESOURCE: LangChapterBody = {
         {
           k: "panel",
           tone: "exam",
+          title: "Band 8 or Band 9: what makes the difference",
+          body: [
+            { k: "p", text: "Candidates at Band 8 already know plenty of words. The last band is about control: choosing the precise word every time and putting it with the right partners. These are the four places where Band 8 answers usually fall short." },
+            {
+              k: "table",
+              head: ["Feature", "Band 8", "Band 9"],
+              rows: [
+                ["Range", "Wide, used fluently; now and then a safer, more general word where a precise one was available.", "Full flexibility: the exact word for each idea, even on an unfamiliar topic."],
+                ["Collocation and style", "Less common words used skilfully, with rare slips in collocation or tone.", "Every word sits with its natural partners and fits the register, written or spoken."],
+                ["Paraphrase", "Paraphrases well, with an occasional phrase repeated from the question.", "Restates the question and its own points naturally, without visible effort."],
+                ["Errors", "Rare errors in word choice, word form or spelling.", "Only the kind of slip a careful native user might make."],
+              ],
+            },
+          ],
+        },
+        {
+          k: "panel",
+          tone: "exam",
           title: "From the Band 9 models",
           sub: "Ordinary words, used precisely",
           body: [

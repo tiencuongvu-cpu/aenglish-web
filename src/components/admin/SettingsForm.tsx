@@ -3,6 +3,9 @@
 import { useActionState, useState } from "react";
 import { saveSetting } from "@/app/admin/actions";
 import AiTextHelper from "@/components/ai/AiTextHelper";
+import PromoAiBox from "@/components/admin/PromoAiBox";
+import PromoBanner, { type PromoStats } from "@/components/PromoBanner";
+import type { Promo } from "@/lib/content/settings";
 
 /**
  * One editable section of site text. Plain boxes for single pieces of text, and
@@ -16,6 +19,7 @@ type Field =
 /** Text boxes get "✨ Improve with AI": every paragraph box, and the one-line boxes marked ai: true. */
 const hasAi = (f: Field) => (f.type === "textarea" ? f.ai !== false : f.type === "text" && f.ai === true);
 const SECTION_NAME: Record<string, string> = {
+  promo: "Top page advertisement (big banner at the very top of the home page)",
   home: "Home page top",
   word: "Word of the week card",
   faq: "Questions and answers (FAQ) on the home page",
@@ -118,6 +122,23 @@ const SECTIONS: Record<string, Section> = {
       { k: "replyTime", label: "How fast you reply", type: "text" },
     ],
   },
+  promo: {
+    fields: [
+      { k: "enabled", label: "Show the banner on the home page", type: "checkbox", help: "Untick and save to hide it. The words stay here for next time." },
+      { k: "badge", label: "Small label above the headline", type: "text", ai: true },
+      { k: "title", label: "Headline", type: "text", ai: true, help: "Short and exciting, under 60 characters." },
+      { k: "highlight", label: "Words to highlight in the headline", type: "text", ai: false, help: "Copy 1–4 words from the headline exactly. Leave empty for none." },
+      { k: "text", label: "Text under the headline", type: "textarea", help: "One or two sentences." },
+      { k: "points", label: "Ticked points (one per line, up to 4)", type: "lines" },
+      { k: "ctaLabel", label: "Main button text", type: "text", ai: true },
+      { k: "ctaHref", label: "Main button goes to", type: "text", help: "A page of the site, e.g. /tests, /books, /level-test, /join." },
+      { k: "cta2Label", label: "Second button text", type: "text", help: "Leave empty for one button only." },
+      { k: "cta2Href", label: "Second button goes to", type: "text" },
+      { k: "theme", label: "Colours", type: "select", options: [["blue", "Blue (Aenglish blue)"], ["dark", "Dark"], ["yellow", "Yellow"]] },
+      { k: "showCard", label: "Show the example score card on the right (computers and tablets)", type: "checkbox" },
+      { k: "showStats", label: "Show how many tests there are", type: "checkbox", help: "Counted from the site, so it updates by itself when new tests are added." },
+    ],
+  },
   game: {
     fields: [
       { k: "enabled", label: "Pig Talk is on", type: "checkbox", help: "Turn off to hide the game everywhere." },
@@ -200,7 +221,7 @@ function tidy(v: unknown): unknown {
   return v;
 }
 
-export default function SettingsForm({ sectionKey, initial, isDefault }: { sectionKey: string; initial: unknown; isDefault: boolean }) {
+export default function SettingsForm({ sectionKey, initial, isDefault, promoStats }: { sectionKey: string; initial: unknown; isDefault: boolean; promoStats?: PromoStats }) {
   const section = SECTIONS[sectionKey];
   const [value, setValue] = useState<unknown>(initial);
   const [open, setOpen] = useState<number | null>(null);
@@ -222,6 +243,12 @@ export default function SettingsForm({ sectionKey, initial, isDefault }: { secti
   return (
     <form action={action} className="space-y-4">
       <input type="hidden" name="value" value={JSON.stringify(tidy(value))} />
+      {sectionKey === "promo" && (
+        <PromoAiBox
+          current={contextOf(value, "")}
+          onUse={(d) => setValue({ ...(value as V), ...d, enabled: (value as V).enabled })}
+        />
+      )}
       {section.fields && (
         <div className="grid gap-4">
           {section.fields.map((f) => (
@@ -271,6 +298,15 @@ export default function SettingsForm({ sectionKey, initial, isDefault }: { secti
           >
             + {list.addLabel}
           </button>
+        </div>
+      )}
+      {sectionKey === "promo" && (
+        <div>
+          <p className="label">Preview {(value as V).enabled ? "" : "(hidden on the website now)"}</p>
+          <div className={(value as V).enabled ? "" : "opacity-60"}>
+            <PromoBanner promo={value as Promo} stats={promoStats} preview />
+          </div>
+          <p className="mt-1 text-xs text-mute">The example score card shows on computers and tablets; phones show the words and buttons only.</p>
         </div>
       )}
       <div className="flex flex-wrap items-center gap-3 border-t border-line pt-4">

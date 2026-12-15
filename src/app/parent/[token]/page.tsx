@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { monthFacts, monthName, vnMonth, type MonthFacts } from "@/lib/parent-report";
 import { createAdminClient } from "@/lib/supabase/server";
 import { firstName } from "@/lib/format";
+import HowToUse from "@/components/HowToUse";
 
 /**
  * A student's progress for their parents, opened from the private link a teacher made (migration 013).
@@ -77,6 +78,7 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
           <h1 className="section-title mt-3">{name}</h1>
           {classes.length > 0 && <p className="mt-2 text-ink-2">{classes.map((c) => `${c.name} (${c.level})`).join(" · ")}</p>}
         </header>
+        <HowToUse role="parent" />
         <div className="grid gap-6 sm:grid-cols-2">
           <MonthCard f={a} highlight />
           <MonthCard f={b} />

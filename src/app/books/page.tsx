@@ -4,7 +4,7 @@ import LevelChip from "@/components/LevelChip";
 import { membersGate } from "@/components/MembersOnly";
 import { WritingShell } from "@/components/writing/parts";
 import { CoverArt } from "@/components/academic-book/AcademicBook";
-import { BOOK_FILES, BOOK_INFO } from "@/lib/book/files";
+import { BOOK_FILES, BOOK_INFO, pdfIsOutdated } from "@/lib/book/files";
 import { COURSE_FRAMEWORK } from "@/lib/course/framework";
 import { BOOK_ORDER, bookOf, bookStats } from "@/lib/academic-books/web";
 import type { LangBook } from "@/lib/academic-books/types";
@@ -29,6 +29,30 @@ function Status({ written, total }: { written: number; total: number }) {
   );
 }
 
+/** "Read online" and "Download PDF" side by side, for every book on this page. */
+function BookActions({ read, readLabel = "Read online", readNote, pdf, pdfNote }: { read: string; readLabel?: string; readNote?: string; pdf: string | null; pdfNote?: string | null }) {
+  return (
+    <div className="mt-auto pt-6">
+      <div className="flex flex-wrap gap-2">
+        <Link href={read} className="btn btn-accent">
+          {readLabel}
+        </Link>
+        {pdf ? (
+          <a href={pdf} className="btn-ghost" download>
+            Download PDF
+          </a>
+        ) : (
+          <span className="btn-ghost cursor-not-allowed opacity-60" aria-disabled="true">
+            PDF coming soon
+          </span>
+        )}
+      </div>
+      {readNote && <p className="mt-2 text-sm text-mute">{readNote}</p>}
+      {pdfNote && <p className="mt-2 text-sm text-mute">{pdfNote}</p>}
+    </div>
+  );
+}
+
 function PdfBook({ vol }: { vol: "writing" | "speaking" }) {
   const info = BOOK_INFO[vol];
   const f = BOOK_FILES[vol];
@@ -41,19 +65,15 @@ function PdfBook({ vol }: { vol: "writing" | "speaking" }) {
         <h3 className="font-display text-2xl leading-tight font-extrabold">{info.title}</h3>
         <p className="mt-2 text-ink-2">{info.blurb}</p>
         <ul className="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
-          {f ? <li className="chip bg-lime-100">Complete · {f.pages.toLocaleString("en-GB")} pages</li> : <li className="chip bg-butter-100">Coming soon</li>}
-          <li className="chip">PDF</li>
+          <li className="chip bg-lime-100">Complete</li>
+          {f && <li className="chip">PDF · {f.pages.toLocaleString("en-GB")} pages</li>}
         </ul>
-        {f && (
-          <div className="mt-auto flex flex-wrap gap-2 pt-6">
-            <a href={`/downloads/file/${vol}`} className="btn btn-accent" download>
-              Download PDF
-            </a>
-            <a href={`/downloads/file/${vol}?view=1`} className="btn-ghost" target="_blank" rel="noopener">
-              Read online
-            </a>
-          </div>
-        )}
+        <BookActions
+          read={vol === "writing" ? "/writing" : "/speaking"}
+          readNote={vol === "writing" ? "All 200 questions, plans and Band 9 models on the web." : "All 100 Speaking sets and Band 9 answers on the web."}
+          pdf={f ? `/downloads/file/${vol}` : null}
+          pdfNote={pdfIsOutdated(f) ? `This PDF is from ${new Date(f!.built).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })} and is being updated with the newest questions. The web version is always up to date.` : null}
+        />
       </div>
     </article>
   );
@@ -79,13 +99,8 @@ function WebBook({ b }: { b: LangBook }) {
             <Status written={s.written} total={s.chapters} />
           </li>
           <li className="chip">{s.units} units</li>
-          <li className="chip">Read online</li>
         </ul>
-        <div className="mt-auto pt-6">
-          <Link href={`/books/${b}`} className={s.written > 0 ? "btn btn-accent" : "btn-ghost"}>
-            {s.written > 0 ? "Open the book" : "See the contents"}
-          </Link>
-        </div>
+        <BookActions read={`/books/${b}`} readLabel={s.written > 0 ? "Read online" : "See the contents"} pdf={null} pdfNote="The PDF is being prepared. The online book is the newest version." />
       </div>
     </article>
   );
@@ -106,7 +121,7 @@ export default async function BooksPage() {
           <div className="container-x py-10 sm:py-14">
             <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Members · Books</p>
             <h1 className="mt-3 max-w-3xl font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">All our books in one place.</h1>
-            <p className="mt-4 max-w-2xl text-lg text-white/85">The six-book Academic IELTS series aimed at Band 9, and the Core English course books from A1 to C2. Read online or download the PDFs.</p>
+            <p className="mt-4 max-w-2xl text-lg text-white/85">The six-book Academic IELTS series aimed at Band 9, and the Core English course books from A1 to C2. Every book can be read online, and you can download it as a PDF.</p>
             <nav className="mt-6 flex flex-wrap gap-2" aria-label="Book sections">
               <a href="#ielts" className="btn btn-white">
                 Academic IELTS (6 books)
@@ -162,17 +177,7 @@ export default async function BooksPage() {
                       {l.code} {l.name}
                     </h3>
                     <p className="mt-1 text-[15px] text-ink-2">{l.aim}</p>
-                    <div className="mt-auto flex flex-wrap gap-2 pt-4">
-                      <a href={`/course/${lv}/book`} className="btn btn-accent" download>
-                        Download PDF
-                      </a>
-                      <a href={`/course/${lv}/book?view=1`} className="btn-ghost" target="_blank" rel="noopener">
-                        Read online
-                      </a>
-                      <Link href={`/course/${lv}`} className="btn-soft">
-                        Units
-                      </Link>
-                    </div>
+                    <BookActions read={`/course/${lv}`} pdf={`/course/${lv}/book`} />
                   </article>
                 );
               })}

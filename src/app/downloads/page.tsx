@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { WritingShell } from "@/components/writing/parts";
 import { bookCounts, bookParts, type BookVolume } from "@/lib/book/build";
-import { BOOK_FILES, BOOK_INFO, mb } from "@/lib/book/files";
+import { BOOK_FILES, BOOK_INFO, mb, pdfIsOutdated } from "@/lib/book/files";
 
 export const metadata = {
   title: "Downloads: Academic IELTS Writing & Speaking book",
@@ -49,6 +49,12 @@ export default async function DownloadsPage() {
         </section>
 
         <div className="container-x space-y-12 py-10 sm:py-12">
+          {pdfIsOutdated(main) && (
+            <p className="card bg-butter-100 p-5 font-semibold" role="status">
+              We are updating these PDFs with the newest questions and introductions. The current files are from {new Date(main!.built).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}. Everything new is already on the web:{" "}
+              <Link href="/writing" className="underline">Writing questions</Link> and <Link href="/speaking" className="underline">Speaking sets</Link>.
+            </p>
+          )}
           {main && (
             <section className="card-pop grid gap-8 p-6 sm:p-8 md:grid-cols-[240px_1fr] md:items-center">
               <Image src="/book/complete-cover.png" alt="Cover of Academic IELTS Writing & Speaking" width={595} height={842} className="mx-auto w-48 rounded-lg border border-line shadow-[6px_6px_0_var(--color-tang-500)] md:w-full" />

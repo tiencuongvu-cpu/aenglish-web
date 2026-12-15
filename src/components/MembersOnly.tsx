@@ -6,7 +6,7 @@ import { getSessionProfile, isMember } from "@/lib/auth";
 const WHAT = {
   Writing: { eyebrow: "IELTS Writing", opens: "IELTS Writing opens", title: "Sign in to practise IELTS Writing" },
   Speaking: { eyebrow: "IELTS Speaking", opens: "IELTS Speaking opens", title: "Sign in to practise IELTS Speaking" },
-  Downloads: { eyebrow: "Downloads", opens: "Downloads open", title: "Sign in to download the IELTS books" },
+  Downloads: { eyebrow: "Downloads", opens: "Downloads open", title: "Sign in to download the books" },
   Books: { eyebrow: "Books", opens: "The books open", title: "Sign in to read our books" },
   Tests: { eyebrow: "IELTS Reading & Listening", opens: "The practice tests open", title: "Sign in to take the IELTS practice tests" },
 } as const;

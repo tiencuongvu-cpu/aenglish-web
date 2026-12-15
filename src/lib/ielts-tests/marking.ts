@@ -150,3 +150,9 @@ export function bandFor(skill: "reading" | "listening", score: number, total = 4
   for (const [min, band] of skill === "listening" ? LISTENING : READING) if (s >= min) return band;
   return 0;
 }
+
+/** One passage (Reading) or one part (Listening) of a test, for practice by question type. idx starts at 0. */
+export function sliceTest<T extends Test>(t: T, idx: number): T | undefined {
+  if (t.skill === "reading") return t.passages[idx] ? ({ ...t, passages: [t.passages[idx]] } as T) : undefined;
+  return t.parts[idx] ? ({ ...t, parts: [t.parts[idx]] } as T) : undefined;
+}

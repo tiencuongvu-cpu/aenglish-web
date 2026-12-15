@@ -12,7 +12,8 @@ import type { MarkedQuestion, Test } from "@/lib/ielts-tests/types";
 import type { PartAudio } from "@/lib/ielts-tests/audio";
 export type { PartAudio };
 
-type Props = { test: Test; audio?: PartAudio[]; minutes: number; reviewId?: string; mock?: string };
+/** practice: the test is one passage or part (number `part`, from 1), marked without saving; `back` is the practice page. */
+type Props = { test: Test; audio?: PartAudio[]; minutes: number; reviewId?: string; mock?: string; practice?: { part: number; back: string } };
 
 const fmt = (s: number) => `${Math.floor(Math.max(0, s) / 60)}:${String(Math.floor(Math.max(0, s) % 60)).padStart(2, "0")}`;
 const flat = (s: string) => s.replace(/[’‘]/g, "'").toLowerCase();
@@ -39,10 +40,11 @@ function readLocal(): AttemptRow[] {
   }
 }
 
-export default function TestRunner({ test, audio, minutes, reviewId, mock }: Props) {
+export default function TestRunner({ test, audio, minutes, reviewId, mock, practice }: Props) {
   const reading = test.skill === "reading";
   const blocks = reading ? test.passages : test.parts;
-  const draftKey = `aenglish.tests.draft.${test.id}`;
+  const draftKey = `aenglish.tests.draft.${test.id}${practice ? `.p${practice.part}` : ""}`;
+  const off = practice ? practice.part - 1 : 0;
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [part, setPart] = useState(0);
   const [pane, setPane] = useState<"text" | "questions">("text");
@@ -64,6 +66,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock }: Pro
   }, [blocks]);
   const marked = useMemo(() => (result ? new Map(result.questions.map((q) => [q.n, q])) : undefined), [result]);
   const answered = Object.values(answers).filter((v) => v.trim()).length;
+  const nums = useMemo(() => [...where.keys()].sort((a, b) => a - b), [where]);
   const limit = minutes * 60;
 
   const mark = useCallback(
@@ -71,12 +74,12 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock }: Pro
       setBusy(true);
       setError("");
       try {
-        const res = await fetch("/api/tests", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ skill: test.skill, id: test.id, answers: ans, seconds, save }) });
+        const res = await fetch("/api/tests", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ skill: test.skill, id: test.id, answers: ans, seconds, save: practice ? false : save, practice: practice ? practice.part - 1 : undefined }) });
         const data = await res.json();
         if (!res.ok) throw new Error(data.error ?? "Marking failed. Please try again.");
         const r = data as TestResult;
         setResult(r);
-        if (save) {
+        if (save && !practice) {
           const row: AttemptRow = { id: r.attemptId ?? `local-${Date.now()}`, skill: test.skill, test_id: test.id, score: r.score, total: r.total, band: r.band, by_type: r.byType, seconds, created_at: new Date().toISOString(), answers: ans, local: !r.attemptId };
           try {
             localStorage.setItem(LOCAL_KEY, JSON.stringify([row, ...readLocal()].slice(0, 100)));
@@ -92,7 +95,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock }: Pro
         setBusy(false);
       }
     },
-    [test.skill, test.id, draftKey, mock],
+    [test.skill, test.id, draftKey, mock, practice],
   );
 
   // Load a saved draft, or the attempt being reviewed.
@@ -198,7 +201,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock }: Pro
   const textPane = reading ? (
     <article className="space-y-4">
       <div>
-        <p className="text-xs font-extrabold tracking-[0.14em] text-brand-600 uppercase">Reading Passage {part + 1}</p>
+        <p className="text-xs font-extrabold tracking-[0.14em] text-brand-600 uppercase">Reading Passage {part + off + 1}</p>
         <h2 className="mt-1 font-display text-2xl leading-tight font-extrabold sm:text-3xl">{test.passages[part].title}</h2>
         {test.passages[part].subtitle && <p className="mt-1 text-ink-2 italic">{test.passages[part].subtitle}</p>}
       </div>
@@ -212,7 +215,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock }: Pro
   ) : (
     <div className="space-y-4">
       <div>
-        <p className="text-xs font-extrabold tracking-[0.14em] text-brand-600 uppercase">Part {part + 1}</p>
+        <p className="text-xs font-extrabold tracking-[0.14em] text-brand-600 uppercase">Part {part + off + 1}</p>
         <p className="mt-1 text-ink-2">{test.parts[part].context}</p>
       </div>
       {audio?.[part] && (
@@ -239,7 +242,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock }: Pro
       )}
       {result ? (
         <div className="rounded-2xl border border-line bg-white p-4">
-          <p className="mb-2 font-extrabold">Transcript · Part {part + 1}</p>
+          <p className="mb-2 font-extrabold">Transcript · Part {part + off + 1}</p>
           <div className="space-y-2">
             {transcript.map((l, i) => (
               <p key={i} className={`text-[15.5px] leading-relaxed ${i === focusLine ? "rounded-lg bg-tang-100 p-1.5" : ""}`}>
@@ -279,7 +282,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock }: Pro
       <div className="flex flex-wrap gap-2 pb-4">
         {part > 0 && <button type="button" className="btn-ghost" onClick={() => { setPart(part - 1); window.scrollTo({ top: 0 }); }}>← {reading ? "Passage" : "Part"} {part}</button>}
         {part < blocks.length - 1 && <button type="button" className="btn" onClick={() => { setPart(part + 1); setPane("text"); window.scrollTo({ top: 0 }); }}>{reading ? "Passage" : "Part"} {part + 2} →</button>}
-        {part === blocks.length - 1 && !result && <button type="button" className="btn btn-accent" disabled={busy} onClick={() => submit()}>{busy ? "Marking…" : "Finish and see my band"}</button>}
+        {part === blocks.length - 1 && !result && <button type="button" className="btn btn-accent" disabled={busy} onClick={() => submit()}>{busy ? "Marking…" : practice ? "Check my answers" : "Finish and see my band"}</button>}
       </div>
     </div>
   );
@@ -290,7 +293,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock }: Pro
     <div className="min-h-screen bg-paper-2">
       <header className="sticky top-0 z-30 border-b-2 border-ink bg-white">
         <div className="container-x flex flex-wrap items-center gap-x-4 gap-y-2 py-2.5">
-          <Link href="/tests" className="text-sm font-bold text-mute hover:text-ink">← Tests</Link>
+          <Link href={practice ? practice.back : "/tests"} className="text-sm font-bold text-mute hover:text-ink">{practice ? "← Practice" : "← Tests"}</Link>
           <p className="min-w-0 flex-1 truncate font-display text-lg font-extrabold">{test.title}</p>
           {!result && !loading && (
             <p className={`rounded-xl px-3 py-1 font-mono text-lg font-bold tabular-nums ${reading && timeLeft < 300 ? "bg-rose-100 text-rose-500" : "bg-paper-2"}`} aria-live="off" title={reading ? "Time left" : "Time so far"}>
@@ -306,7 +309,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock }: Pro
         <div className="container-x flex gap-1.5 overflow-x-auto pb-2">
           {blocks.map((_, i) => (
             <button key={i} type="button" onClick={() => { setPart(i); window.scrollTo({ top: 0 }); }} className={`rounded-full border px-3.5 py-1.5 text-sm font-bold whitespace-nowrap ${i === part ? "border-ink bg-ink text-white" : "border-line bg-white hover:border-ink"}`}>
-              {reading ? "Passage" : "Part"} {i + 1}
+              {reading ? "Passage" : "Part"} {i + off + 1}
             </button>
           ))}
           {reading && (
@@ -327,21 +330,26 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock }: Pro
       {result && (
         <section className="container-x mt-5">
           <div className="card-pop grid gap-5 p-5 sm:grid-cols-[auto_1fr] sm:items-center">
-            <BandBadge band={result.band} />
-            <div>
-              <p className="eyebrow">{reading ? "Academic Reading" : "Listening"} · your result</p>
+            {!practice && <BandBadge band={result.band} />}
+            <div className={practice ? "sm:col-span-2" : ""}>
+              <p className="eyebrow">{reading ? "Academic Reading" : "Listening"} · {practice ? "practice" : "your result"}</p>
               <p className="mt-1 font-display text-3xl font-extrabold">{result.score} / {result.total} correct</p>
               <p className="mt-1 text-ink-2">
-                Time: {fmt(elapsed)}. {result.band >= 7 ? "Strong work." : result.band >= 6 ? "A solid base to build on." : "Every test makes the next one easier."} Tap <b>Show me where</b> under any answer to see the words that give it.
+                Time: {fmt(elapsed)}. {practice ? (result.score / Math.max(result.total, 1) >= 0.75 ? "Well done." : "Read the explanations, then try another set of this type.") : result.band >= 7 ? "Strong work." : result.band >= 6 ? "A solid base to build on." : "Every test makes the next one easier."} Tap <b>Show me where</b> under any answer to see the words that give it.
               </p>
               {!reviewId && !result.saved && <p className="mt-1 text-sm text-mute">Saved on this device.</p>}
               <div className="mt-3 flex flex-wrap gap-2">
-                {mock ? (
+                {practice ? (
+                  <>
+                    <button type="button" className="btn-ghost" onClick={restart}>Try again</button>
+                    <Link href={practice.back} className="btn btn-accent">More practice</Link>
+                  </>
+                ) : mock ? (
                   <Link href={`/tests/mock/${mock}`} className="btn btn-accent">Back to your mock test</Link>
                 ) : (
                   <button type="button" className="btn-ghost" onClick={restart}>Try this test again</button>
                 )}
-                <Link href="/tests/progress" className="btn">My test progress</Link>
+                {!practice && <Link href="/tests/progress" className="btn">My test progress</Link>}
               </div>
             </div>
           </div>
@@ -362,8 +370,8 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock }: Pro
       {!loading && (
         <nav className="sticky bottom-0 z-30 border-t-2 border-ink bg-white" aria-label="Questions">
           <div className="container-x flex items-center gap-1 overflow-x-auto py-2">
-            <span className="mr-1 shrink-0 text-xs font-bold text-mute">{result ? `${result.score}/40` : `${answered}/40`}</span>
-            {Array.from({ length: 40 }, (_, i) => i + 1).map((n) => {
+            <span className="mr-1 shrink-0 text-xs font-bold text-mute">{result ? `${result.score}/${nums.length}` : `${answered}/${nums.length}`}</span>
+            {nums.map((n) => {
               const m = marked?.get(n);
               const has = !!answers[n]?.trim();
               const tone = m ? (m.correct ? "border-lime-500 bg-lime-500 text-white" : "border-rose-500 bg-rose-500 text-white") : has ? "border-ink bg-ink text-white" : "border-line bg-white";

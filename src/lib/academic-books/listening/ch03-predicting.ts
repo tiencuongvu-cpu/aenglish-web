@@ -64,6 +64,7 @@ export const PREDICTING: LangChapterBody = {
             {
               k: "script",
               id: "Recording 3.1",
+              audio: "/academic-listening/rec-3-1.mp3",
               title: "Visiting the city museum",
               sub: "Part 2 style · a museum guide",
               lines: [
@@ -116,6 +117,7 @@ export const PREDICTING: LangChapterBody = {
             {
               k: "script",
               id: "Recording 3.2",
+              audio: "/academic-listening/rec-3-2.mp3",
               title: "A community garden",
               sub: "Part 2 style · a volunteer organiser",
               lines: [
@@ -181,6 +183,7 @@ export const PREDICTING: LangChapterBody = {
             {
               k: "script",
               id: "Recording 3.3",
+              audio: "/academic-listening/rec-3-3.mp3",
               title: "Choosing a summer course",
               sub: "Part 3 style · two students",
               lines: [

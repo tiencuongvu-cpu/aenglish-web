@@ -57,6 +57,7 @@ export const PARAPHRASE: LangChapterBody = {
             {
               k: "script",
               id: "Recording 5.1",
+              audio: "/academic-listening/rec-5-1.mp3",
               title: "The history of the bicycle",
               sub: "Part 4 style · a lecture",
               lines: [

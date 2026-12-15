@@ -37,6 +37,7 @@ export const SENTENCES: LangChapterBody = {
             {
               k: "script",
               id: "Recording 11.1",
+              audio: "/academic-listening/rec-11-1.mp3",
               title: "How coffee is processed",
               sub: "Part 4 · a lecture",
               lines: [
@@ -135,6 +136,7 @@ export const SENTENCES: LangChapterBody = {
             {
               k: "script",
               id: "Recording 11.2",
+              audio: "/academic-listening/rec-11-2.mp3",
               title: "A volunteer beach clean",
               sub: "Part 2 · an organiser",
               lines: [

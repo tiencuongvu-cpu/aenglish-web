@@ -8,6 +8,7 @@ import { BOOK_FILES, BOOK_INFO, pdfIsOutdated } from "@/lib/book/files";
 import { COURSE_FRAMEWORK } from "@/lib/course/framework";
 import { BOOK_ORDER, bookOf, bookStats } from "@/lib/academic-books/web";
 import type { LangBook } from "@/lib/academic-books/types";
+import { LANG_BOOK_FILES } from "@/lib/academic-books/files";
 
 export const metadata = {
   title: "Books: Academic IELTS series and Core English A1–C2",
@@ -83,6 +84,7 @@ function WebBook({ b }: { b: LangBook }) {
   const o = bookOf(b);
   if (!o) return null;
   const s = bookStats(o);
+  const f = LANG_BOOK_FILES[b];
   return (
     <article className="card-pop flex flex-col overflow-hidden">
       <div className={`${b === "vocabulary" || b === "listening" ? "bg-brand-600" : "bg-ink"} px-6 pt-5 pb-2 text-white`}>
@@ -99,8 +101,14 @@ function WebBook({ b }: { b: LangBook }) {
             <Status written={s.written} total={s.chapters} />
           </li>
           <li className="chip">{s.units} units</li>
+          {f && <li className="chip">PDF · {f.pages.toLocaleString("en-GB")} pages</li>}
         </ul>
-        <BookActions read={`/books/${b}`} readLabel={s.written > 0 ? "Read online" : "See the contents"} pdf={null} pdfNote="The PDF is being prepared. The online book is the newest version." />
+        <BookActions
+          read={`/books/${b}`}
+          readLabel={s.written > 0 ? "Read online" : "See the contents"}
+          pdf={f ? `/downloads/file/${b}` : null}
+          pdfNote={f ? null : "The PDF is being prepared. The online book is the newest version."}
+        />
       </div>
     </article>
   );

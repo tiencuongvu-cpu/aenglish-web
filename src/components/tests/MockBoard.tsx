@@ -27,6 +27,7 @@ export default function MockBoard({ mock }: { mock: MockTest }) {
             <p className="eyebrow">{mock.title} · overall band</p>
             <p className="mt-1 font-display text-3xl font-extrabold">Listening {rec.listening!.band} · Reading {rec.reading!.band} · Writing {w} · Speaking {rec.speaking!.band}</p>
             <p className="mt-1 text-ink-2">The overall band is the average of the four skills, rounded to the nearest half band, as in the real test. Open each section below to see your feedback.</p>
+            <Link href={`/tests/mock/${mock.id}/report`} className="btn btn-accent mt-3">See your Predicted Score Report</Link>
           </div>
         </section>
       )}

@@ -131,7 +131,7 @@ export const LISTENING_LESSONS: Lesson[] = [
       { q: "What should you find first on the map?", options: ["The starting point", "The largest building", "The car park"], answer: 0, why: "All directions are given from the starting point." },
     ],
     book: { href: "/books/listening/10", label: "Listening book, chapter 10" },
-    practice: { href: "/ielts/practice#listening-part2", label: "Practise Part 2" },
+    practice: PT("map"),
   },
   {
     skill: "listening",

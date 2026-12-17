@@ -13,7 +13,7 @@ export const metadata = {
 };
 
 const R_TYPES = ["tfng", "ynng", "headings", "match", "mcq", "multi", "gap"];
-const L_TYPES = ["gap", "mcq", "multi", "match"];
+const L_TYPES = ["gap", "mcq", "multi", "match", "map"];
 const L_PARTS = ["Part 1: a conversation about everyday needs", "Part 2: one speaker on a local or social topic", "Part 3: a discussion about study", "Part 4: an academic lecture"];
 
 function SetList({ sets, type }: { sets: PracticeSet[]; type?: string }) {
@@ -103,7 +103,7 @@ export default async function PracticeHub() {
                   <div key={t} id={`listening-${t}`} className="card scroll-mt-24 p-5">
                     <div className="flex items-baseline justify-between gap-2">
                       <p className="font-display text-xl font-extrabold">{TYPE_LABEL[t]}</p>
-                      <Link href={`/ielts/learn/listening/${t === "multi" ? "mcq" : t}`} className="text-sm font-bold text-brand-600">Learn the method →</Link>
+                      <Link href={`/ielts/learn/listening/${t === "multi" ? "mcq" : t === "map" ? "maps" : t}`} className="text-sm font-bold text-brand-600">Learn the method →</Link>
                     </div>
                     <SetList sets={sets} type={t} />
                   </div>

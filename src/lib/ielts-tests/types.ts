@@ -27,8 +27,11 @@ export type QGroup =
   | { kind: "mcq"; items: McqItem[] }
   /** Choose TWO (or THREE) letters; each correct letter scores one mark, in any order. */
   | ({ kind: "multi"; ns: number[]; text: string; options: string[]; answer: string[] } & Why)
-  /** Match each item to a letter from a list (paragraphs, people, features, sentence endings). */
-  | { kind: "match"; prompt: string; options: { key: string; text: string }[]; items: MatchItem[]; reuse?: boolean }
+  /**
+   * Match each item to a letter from a list (paragraphs, people, features, sentence endings).
+   * With `plan`, it is map or plan labelling: the letters sit on the drawing and option texts stay empty.
+   */
+  | { kind: "match"; prompt: string; options: { key: string; text: string }[]; items: MatchItem[]; reuse?: boolean; plan?: PlanSpec }
   /** Match paragraphs to headings (i, ii, iii…). Items are "Paragraph B" etc. */
   | { kind: "headings"; options: { key: string; text: string }[]; items: MatchItem[] }
   /**
@@ -36,6 +39,34 @@ export type QGroup =
    * "## " starts a heading, "- " a bullet and "| a | b |" a table row (the first row is the header).
    */
   | { kind: "gap"; limit: string; title?: string; lines: string[]; answers: Record<number, GapAnswer> };
+
+/**
+ * A simple map or plan for labelling questions, drawn like the exam: plain outlines, a few named
+ * places, letters A, B, C… on the places to find, paths and roads, an entrance and a north arrow.
+ * Coordinates are in a w × h box (top left is 0, 0).
+ */
+export type PlanShape = {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  /** A place named on the map (printed inside the shape). */
+  name?: string;
+  /** A letter to find (A, B, C…). */
+  key?: string;
+  look?: "building" | "green" | "water" | "parking" | "room" | "field";
+};
+export type PlanSpec = {
+  title: string;
+  w: number;
+  h: number;
+  shapes: PlanShape[];
+  /** Roads and paths as SVG path data, with an optional name printed at (x, y). */
+  roads?: { d: string; name?: string; x?: number; y?: number; wide?: boolean; angle?: number }[];
+  /** Entrances or "You are here" markers. */
+  marks?: { x: number; y: number; text: string }[];
+  north?: boolean;
+};
 
 export type Section = {
   /** e.g. "Questions 1–7". Filled in from the numbers when left out. */

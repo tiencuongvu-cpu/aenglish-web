@@ -17,7 +17,7 @@ import { LANG_BOOK_FILES } from "@/lib/academic-books/files";
 
 export const metadata = {
   title: "Books: Academic IELTS series and Core English A1–C2",
-  description: "All Aenglish books in one place: the six-book Academic IELTS series (Writing, Speaking, Reading, Listening, Vocabulary, Grammar) and the Core English course books from A1 to C2. For members.",
+  description: "All Aenglish books in one place: the six-book Academic IELTS series, the Core English books from A1 to C2 with Grammar and Vocabulary, the three Academic IELTS course books and a homework book for every course. For members.",
   robots: { index: false },
 };
 

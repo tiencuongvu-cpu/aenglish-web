@@ -176,7 +176,7 @@ export default async function AboutPage() {
           <div className="grid gap-5 md:grid-cols-3">
             <Link href="/level-test" className="group rounded-3xl border border-line bg-tang-500 p-7 transition hover:-translate-y-1 ">
               <p className="font-display text-2xl font-bold">Find your level</p>
-              <p className="mt-2 text-ink/80">Free, about 5 minutes.</p>
+              <p className="mt-2 text-ink/80">Free, 20 to 45 minutes, with your result and a detailed report straight away.</p>
               <p className="mt-6 font-bold">Start the check →</p>
             </Link>
             <Link href="/courses" className="group rounded-3xl border border-line bg-sky-100 p-7 transition hover:-translate-y-1 ">

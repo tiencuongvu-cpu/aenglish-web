@@ -82,7 +82,7 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
     <main className="paper-grid min-h-screen">
       <div className="container-x max-w-3xl space-y-6 py-10 sm:py-14">
         <header>
-          <p className="eyebrow">A* English · Progress report</p>
+          <p className="eyebrow">Aenglish · Progress report</p>
           <h1 className="section-title mt-3">{name}</h1>
           {classes.length > 0 && <p className="mt-2 text-ink-2">{classes.map((c) => `${c.name} (${c.level})`).join(" · ")}</p>}
         </header>

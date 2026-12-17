@@ -161,7 +161,7 @@ const ROWS: Row[] = [
 ];
 
 export function demoWritingAttempts(): Record<string, unknown>[] {
-  return ROWS.map((r) => {
+  return ROWS.map((r, i) => {
     const [ta, cc, lr, gra] = r.bands;
     return {
       id: A(r.n),
@@ -173,7 +173,8 @@ export function demoWritingAttempts(): Record<string, unknown>[] {
       minutes: r.minutes,
       ta, cc, lr, gra,
       overall: taskBand({ ta, cc, lr, gra }),
-      feedback: r.feedback,
+      // The first demo essay shows how a split decision looks: the examiners were a band apart, so a teacher should check.
+      feedback: i === 0 ? { ...r.feedback, check: { marks: [{ model: "examiner 1", bands: {}, overall: (taskBand({ ta, cc, lr, gra }) ?? 6) + 0.5 }, { model: "examiner 2", bands: {}, overall: (taskBand({ ta, cc, lr, gra }) ?? 6) - 0.5 }], agreed: false, review: true } } : r.feedback,
       engine: "ai",
       model: "demo",
       created_at: ago(r.days),

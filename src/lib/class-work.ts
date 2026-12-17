@@ -193,7 +193,7 @@ const paras = (s: string) => s.split(/\n+/).filter(Boolean).map((p) => `<p style
 
 function layout(title: string, body: string, button?: [string, string]) {
   return `<div style="font-family:Arial,sans-serif;max-width:560px;margin:0 auto;padding:24px;background:#fbf7ee;border:2px solid #1b1a2e;border-radius:16px;color:#1b1a2e">
-<p style="font-weight:bold;font-size:18px;margin:0 0 12px">A* English</p>
+<p style="font-weight:bold;font-size:18px;margin:0 0 12px">Aenglish</p>
 <h1 style="font-size:22px;margin:0 0 12px">${esc(title)}</h1>
 ${body}
 ${button ? `<p style="margin:24px 0"><a href="${button[1]}" style="background:#4f46e5;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:bold">${esc(button[0])}</a></p>` : ""}

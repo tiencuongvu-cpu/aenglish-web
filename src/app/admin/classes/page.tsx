@@ -3,7 +3,9 @@ import ClassForm from "@/components/admin/ClassForm";
 import ConfirmButton from "@/components/ConfirmButton";
 import LevelChip from "@/components/LevelChip";
 import { requireRole } from "@/lib/auth";
-import { deleteClassAdmin } from "../actions";
+import { deleteClassAdmin, setClassCourse } from "../actions";
+import ClassCoursePicker from "@/components/admin/ClassCoursePicker";
+import { courseOfLevel } from "@/lib/course/catalogue";
 import { addClassTeacher, createClassFor, removeClassTeacher, setClassTeacherRole } from "../teacher-actions";
 import { AddClassTeacher, CreateClassForTeacher } from "@/components/admin/ClassTeacherForms";
 import { ROLE_LABEL } from "@/lib/class-access";
@@ -15,11 +17,14 @@ type Cls = { id: string; name: string; level: string; description: string; join_
 
 export default async function Classes() {
   const { supabase } = await requireRole("admin");
-  const [{ data }, { data: staff }, { data: coRows }] = await Promise.all([
+  const [{ data }, { data: staff }, { data: coRows }, courseRows] = await Promise.all([
     supabase.from("classes").select("id, name, level, description, join_code, teacher_id, profiles!classes_teacher_id_fkey(full_name), class_members(count)").order("created_at", { ascending: false }),
     supabase.from("profiles").select("id, full_name").in("role", ["teacher", "admin"]).eq("status", "active").order("full_name"),
     supabase.from("class_teachers").select("class_id, teacher_id, role"),
+    // "course" comes with update 021; before it, every class shows "No course yet".
+    supabase.from("classes").select("id, course"),
   ]);
+  const courseOf = new Map(((courseRows.error ? [] : courseRows.data) ?? []).map((r) => [String(r.id), (r.course as string | null) ?? null]));
   const co = (coRows ?? []) as { class_id: string; teacher_id: string; role: "full" | "marking" }[];
   const classes = (data ?? []) as unknown as Cls[];
   const teachers = (staff ?? []) as { id: string; full_name: string }[];
@@ -56,6 +61,10 @@ export default async function Classes() {
                 <p className="mt-1 text-sm text-mute">
                   {c.profiles?.full_name ?? "—"} · {c.class_members?.[0]?.count ?? 0} students · join code <b className="font-mono text-ink">{c.join_code}</b>
                 </p>
+                <div className="mt-2 flex flex-wrap items-center gap-2 text-sm" data-class-course>
+                  <span className={courseOf.get(c.id) ? "badge bg-lime-100" : "badge bg-butter-100"}>{courseOf.get(c.id) ? courseOfLevel(courseOf.get(c.id)!)?.name ?? courseOf.get(c.id) : "No course yet"}</span>
+                  <ClassCoursePicker compact action={setClassCourse.bind(null, c.id)} course={courseOf.get(c.id) ?? null} />
+                </div>
               </div>
               <div className="flex gap-2">
                 <Link href={`/teacher/classes/${c.id}/dashboard`} className="btn-soft">📊 Dashboard</Link>

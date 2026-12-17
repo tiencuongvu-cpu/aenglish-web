@@ -29,7 +29,7 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
   const slug = unitSlug(code);
   const post = coursePost(slug);
   if (!isLevel(lv) || !post || !code.toUpperCase().startsWith(lv)) notFound();
-  const gate = await courseGate();
+  const gate = await courseGate(lv);
   if (gate) return gate;
   const COURSE_NAME = courseNameOf(lv);
   const unit = findUnit(code);

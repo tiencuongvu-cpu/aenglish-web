@@ -38,7 +38,9 @@ import { loadFees } from "@/lib/fees-data";
 import ActionForm from "@/components/ActionForm";
 import CoursePlanForm from "@/components/course/CoursePlanForm";
 import { courseHomework } from "../../course-plan-actions";
-import { COURSES } from "@/lib/course/catalogue";
+import { COURSES, courseOfLevel, learnHref } from "@/lib/course/catalogue";
+import ClassCoursePicker from "@/components/admin/ClassCoursePicker";
+import { setClassCourse } from "@/app/admin/actions";
 
 type Student = { id: string; full_name: string; username: string | null };
 
@@ -162,6 +164,12 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               <span className={`badge text-white ${col.solid}`}>{cls.level}</span>
               <h1 className="h1 mt-2">{cls.name}</h1>
               {cls.description && <p className="mt-1 text-mute">{cls.description}</p>}
+              <div className="mt-2 flex flex-wrap items-center gap-2 text-sm" data-class-course>
+                <span className="text-mute">Course:</span>
+                {cls.course ? <Link href={learnHref(courseOfLevel(cls.course) ?? COURSES[0])} className="badge bg-lime-100 hover:underline">{courseOfLevel(cls.course)?.name ?? cls.course}</Link> : <span className="badge bg-butter-100">No course yet</span>}
+                {profile.role === "admin" && <ClassCoursePicker compact action={setClassCourse.bind(null, id)} course={cls.course ?? null} />}
+                {profile.role !== "admin" && !cls.course && <span className="text-mute">The admin sets the course. Students open only their class&apos;s course.</span>}
+              </div>
               {staff.length > 0 && (
                 <p className="mt-1 text-sm text-mute" data-class-staff>
                   Teachers: {staff.map((t, i) => (
@@ -276,7 +284,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
           {manage && (
             <CoursePlanForm
               action={courseHomework.bind(null, id)}
-              classLevel={cls.level}
+              classLevel={cls.course ?? cls.level}
               planned={COURSES.map((c) => ({ name: c.name, units: 15, set: tasks.filter((a) => a.ielts_kind === "lesson" && String(a.ielts_item ?? "").startsWith(`course-${c.level.toLowerCase()}-`)).length })).filter((p) => p.set > 0)}
             />
           )}

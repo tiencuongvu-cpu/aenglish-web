@@ -67,10 +67,10 @@ export async function registerCourse(_prev: RegisterState, formData: FormData): 
 
   if (mailReady() && approvalEmail()) {
     const html = `<div style="font-family:Arial,sans-serif;max-width:560px;margin:0 auto;padding:24px;background:#fbf7ee;border:2px solid #1b1a2e;border-radius:16px;color:#1b1a2e">
-<p style="font-weight:bold;font-size:18px;margin:0 0 12px">A* English</p><h1 style="font-size:22px;margin:0 0 12px">New course registration</h1>
+<p style="font-weight:bold;font-size:18px;margin:0 0 12px">Aenglish</p><h1 style="font-size:22px;margin:0 0 12px">New course registration</h1>
 <p style="white-space:pre-wrap">${esc(body)}</p><p>Email: ${esc(email)}</p>
-<p style="margin:24px 0"><a href="${SITE}/admin/messages" style="background:#4f46e5;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:bold">Open in Admin</a></p></div>`;
-    await sendMail(approvalEmail(), `Course registration: ${course.short}, ${forChild ? learner : name}`, `${body}\nEmail: ${email}\n\n${SITE}/admin/messages`, html, email);
+<p style="margin:24px 0"><a href="${SITE}/admin/registrations" style="background:#4f46e5;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:bold">Open in Admin</a></p></div>`;
+    await sendMail(approvalEmail(), `Course registration: ${course.short}, ${forChild ? learner : name}`, `${body}\nEmail: ${email}\n\n${SITE}/admin/registrations`, html, email);
   }
   return { ok: `Thank you, ${name.split(" ").pop()}! You're registered for ${course.name}. We will email ${email} within a day to confirm your place, the class times and the fee.` };
 }

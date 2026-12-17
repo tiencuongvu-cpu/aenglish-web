@@ -1,6 +1,6 @@
 /**
  * Calibration set for the IELTS Speaking marker (Vu, 15 Dec 2026).
- * Performances written by A* English at every band from 2 to 9 against the public band descriptors,
+ * Performances written by Aenglish at every band from 2 to 9 against the public band descriptors,
  * all on the same Part 2 card and two Part 3 questions, so only the quality changes. They are fed
  * to the marker exactly as the browser sends a student's answers: what speech-to-text heard
  * (no punctuation errors, hesitations kept as "um/uh"), seconds spoken, long pauses and the

@@ -63,7 +63,7 @@ export function storyEmailHtml(subject: string, body: string, name: string, less
     ? `<p style="margin:20px 0"><a href="${esc(lessonUrl)}" style="background:#4f46e5;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:bold">Read this week's story</a></p>`
     : "";
   return `<div style="font-family:Arial,sans-serif;max-width:560px;margin:0 auto;padding:24px;background:#fbf7ee;border:2px solid #1b1a2e;border-radius:16px;color:#1b1a2e">
-<p style="font-weight:bold;font-size:18px;margin:0 0 12px">A* English</p>
+<p style="font-weight:bold;font-size:18px;margin:0 0 12px">Aenglish</p>
 <h1 style="font-size:22px;margin:0 0 14px">${esc(subject)}</h1>
 ${parts}${button}
 <p style="font-size:12px;color:#6b6880;margin-top:24px;border-top:1px solid #e5e0d4;padding-top:12px">${rich(unsubscribeLine())}</p></div>`;

@@ -2,6 +2,7 @@ import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { getSessionProfile, isMember } from "@/lib/auth";
+import { courseOfLevel, introHref, learnHref } from "@/lib/course/catalogue";
 
 const WHAT = {
   Writing: { eyebrow: "IELTS Writing", opens: "IELTS Writing opens", title: "Sign in to practise IELTS Writing" },
@@ -84,30 +85,51 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
 }
 
 /**
- * Course units, reviews and tests open only to students on a paid course: an approved member (cô An
- * accepts the sign-up) who is in a class. Teachers and the admin always see them. The intro pages
- * (/courses, /courses/[slug]) and each course's programme (/course/[level]) stay open to everyone.
+ * Course units, reviews and tests open only to students on that course: an approved member (cô An accepts
+ * the sign-up) in a class whose course is this one (classes.course, set by the admin, update 021). Teachers
+ * and the admin always see them. The intro pages (/courses, /courses/[slug]) and each course's programme
+ * (/course/[level]) stay open to everyone. Before update 021 any class opened every course.
  */
-export async function courseGate(): Promise<React.ReactElement | null> {
+export async function courseGate(level?: string): Promise<React.ReactElement | null> {
   const gate = await membersGate("Course");
   if (gate) return gate;
   const { supabase, user, profile } = await getSessionProfile();
   if (!user || profile?.role !== "student") return null;
-  const { count } = await supabase.from("class_members").select("class_id", { count: "exact", head: true }).eq("student_id", user.id);
-  if ((count ?? 0) > 0) return null;
+  const lv = (level ?? "").toUpperCase();
+  const mine = await supabase.rpc("my_courses");
+  let open: string[] = [];
+  if (mine.error) {
+    // Update 021 not run yet: the old rule (any class opens the courses).
+    const { count } = await supabase.from("class_members").select("class_id", { count: "exact", head: true }).eq("student_id", user.id);
+    if ((count ?? 0) > 0) return null;
+  } else {
+    open = ((mine.data ?? []) as unknown[]).map((r) => String(typeof r === "string" ? r : Object.values(r as object)[0])).filter(Boolean);
+    if (open.length && (!lv || open.includes(lv))) return null;
+  }
+  const mineCourses = open.map((l) => courseOfLevel(l)).filter((c): c is NonNullable<typeof c> => !!c);
+  const thisCourse = lv ? courseOfLevel(lv) : undefined;
+  const other = mineCourses.length > 0;
   return (
     <>
       <SiteHeader />
       <main className="container-x py-12 sm:py-16">
         <section className="card-pop mx-auto max-w-2xl p-8 text-center">
           <p className="eyebrow justify-center">Aenglish courses · students on a course</p>
-          <h1 className="h1 mt-3">This course opens when you join a class</h1>
+          <h1 className="h1 mt-3">{other ? `This unit is part of ${thisCourse?.name ?? "another course"}` : "This course opens when you join its class"}</h1>
           <p className="mx-auto mt-3 max-w-lg text-ink-2">
-            Course units open for students who have registered for a course. Once you have registered, your teacher gives you a class code: enter it on your dashboard and the course opens. You can read every course&apos;s programme and schedule now.
+            {other
+              ? `Your class studies ${mineCourses.map((c) => c.name).join(" and ")}, so that course is open for you. To study ${thisCourse?.name ?? "this course"} as well, register for it and your teacher adds you to its class.`
+              : "Course units open for students who have registered for a course. Once you're accepted, your teacher adds you to the class for your course (or gives you its class code to enter on your dashboard) and the course opens. You can read every course's programme and schedule now."}
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
-            <Link href="/student#join" className="btn btn-accent btn-lg">Enter a class code</Link>
-            <Link href="/courses" className="btn-ghost btn-lg">See the courses</Link>
+            {other ? (
+              mineCourses.map((c) => (
+                <Link key={c.slug} href={learnHref(c)} className="btn btn-accent btn-lg">Go to {c.short}</Link>
+              ))
+            ) : (
+              <Link href="/student#join" className="btn btn-accent btn-lg">Enter a class code</Link>
+            )}
+            <Link href={thisCourse ? introHref(thisCourse) : "/courses"} className="btn-ghost btn-lg">{thisCourse ? `About ${thisCourse.short}` : "See the courses"}</Link>
           </div>
         </section>
       </main>

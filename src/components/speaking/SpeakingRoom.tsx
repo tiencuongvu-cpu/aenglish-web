@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import { speak, stopSpeaking } from "@/components/Speak";
 import { part2Intro, START_LONG_TURN } from "@/lib/speaking/examiner";
 import { useLongRecorder, type Recording } from "./useLongRecorder";
+import { uploadRecordings } from "@/lib/speaking/recordings";
 
 export type RoomStep = { part: 1 | 2 | 3; q: string; card?: { title: string; cue: string; points: string[]; explain: string } };
 type Answer = { transcript: string; seconds: number; long_pauses: number; conf: number | null; typed: boolean; audioUrl: string | null };
@@ -116,6 +117,8 @@ export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentI
       });
       const data = (await res.json()) as { id?: string; overall?: number | null; error?: string };
       if (!res.ok || !data.id) throw new Error(data.error ?? "Something went wrong. Please try again.");
+      // Keep the recordings for your teacher (private, deleted after about six months). A failed upload never stops you.
+      await Promise.race([uploadRecordings(data.id, answers.map((a) => (a?.typed ? null : a?.audioUrl))), new Promise((r) => setTimeout(r, 20_000))]);
       if (mockTest && data.id && typeof data.overall === "number") {
         saveMockPart(mockTest, "speaking", { band: data.overall, href: `/speaking/attempts/${data.id}`, at: new Date().toISOString() });
         router.push(`/tests/mock/${mockTest}`);
@@ -137,6 +140,7 @@ export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentI
           <li>🎙️ Tap <b>Answer</b> and speak. It stops by itself when you go quiet, or tap <b>Done</b>.{steps.some((s) => s.part === 2) ? " In Part 2 you get 1 minute to make notes, then speak for up to 2 minutes." : ""}</li>
           <li>📝 After each answer you see what the browser heard. Record again if it misheard you badly.</li>
           <li>✅ At the end, {signedIn ? "send your answers for an estimated band and feedback on every answer." : "sign in to get an estimated band and feedback on every answer."}</li>
+          {signedIn && <li>🔒 Your recordings are saved privately with your result, so you and your teacher can listen again. Only you and your teachers can play them, and they are deleted after six months.</li>}
         </ul>
         {rec.supported === false && (
           <p className="rounded-xl bg-butter-100 p-3 text-sm font-semibold">Your browser can&apos;t turn speech into text. Use Chrome, Edge or Safari for speaking, or type your answers (your Fluency and Pronunciation bands will be limited).</p>

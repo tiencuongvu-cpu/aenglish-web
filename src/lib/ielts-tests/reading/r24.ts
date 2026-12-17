@@ -1,6 +1,6 @@
 import type { ReadingTest } from "../types";
 
-/** Academic Reading Test 24. Original passages written for A* English. */
+/** Academic Reading Test 24. Original passages written for Aenglish. */
 export const R24: ReadingTest = {
   id: "reading-24",
   skill: "reading",

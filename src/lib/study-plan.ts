@@ -12,7 +12,7 @@ type Pool = Record<Skill | "language", PlanTask[]>;
 
 const FOUNDATION: Pool = {
   language: [
-    { label: "Do one unit of the A* English course at your level", minutes: 60, href: "/course", skill: "language" },
+    { label: "Do one unit of the Aenglish course at your level", minutes: 60, href: "/course", skill: "language" },
     { label: "Read one news lesson and do its exercises", minutes: 40, href: "/library", skill: "language" },
     { label: "Review the words that are due today", minutes: 15, href: "/student/words", skill: "language" },
     { label: "Play the word game for new vocabulary", minutes: 15, href: "/word-game", skill: "language" },

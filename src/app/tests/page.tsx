@@ -10,7 +10,7 @@ import { readyListening, readyMocks } from "@/lib/ielts-tests/ready";
 
 export const metadata = {
   title: "IELTS Academic Reading and Listening practice tests",
-  description: "Full-length IELTS Academic Reading and Listening practice tests, written for A* English, with natural UK and US voices, instant band scores and an explanation for every answer.",
+  description: "Full-length IELTS Academic Reading and Listening practice tests, written for Aenglish, with natural UK and US voices, instant band scores and an explanation for every answer.",
 };
 
 export default async function TestsHub() {

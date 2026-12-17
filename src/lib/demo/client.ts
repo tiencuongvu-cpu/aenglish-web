@@ -17,7 +17,7 @@ import {
   FX_PROFILES,
   FX_SUBMISSIONS,
 } from "./fixtures";
-import { C1, C2 } from "./fixtures";
+import { C1, C2, C3 } from "./fixtures";
 import { demoFees } from "./fees";
 import { boardName, computePoints, percentFor } from "@/lib/points";
 
@@ -34,7 +34,7 @@ function db(): Record<string, Row[]> {
     // contact_email = "Email for tasks and messages": two username students already added one, so the
     // task emails and the weekly story email can be tried; the other username students have none yet.
     profiles: FX_PROFILES.map((p) => ({ ...p, contact_email: DEMO_STUDENT_EMAILS[p.username ?? ""] ?? null, can_create_classes: true, is_test: false, created_at: iso(-24 * 20) })),
-    classes: FX_CLASSES.map((c) => ({ ...c, created_at: iso(-24 * 20), ...(c.id === C1 ? { fee_amount: 1_500_000, fee_cycle: "month", fee_due_day: 5, fee_early_until: "2026-12-31", fee_early_percent: 30, teacher_share: 40 } : {}) })),
+    classes: FX_CLASSES.map((c) => ({ ...c, course: c.id === C1 ? "B2" : c.id === C3 ? "A2" : null, created_at: iso(-24 * 20), ...(c.id === C1 ? { fee_amount: 1_500_000, fee_cycle: "month", fee_due_day: 5, fee_early_until: "2026-12-31", fee_early_percent: 30, teacher_share: 40 } : {}) })),
     ...demoFees(),
     // Aenglish points (migration 020): two teacher awards; and last month's teacher pay for An.
     points_ledger: [
@@ -103,6 +103,8 @@ function db(): Record<string, Row[]> {
     story_emails: [],
     messages: [
       { id: "dm000000-0000-4000-8000-000000000001", name: "Hoàng Thị Lan", email: "lan.parent@example.com", topic: "course", body: "Hello, my son is in grade 8 and got 6/12 on your level check. Is there an A2 or B1 class at the weekend? Thank you.", handled: false, created_at: iso(-5) },
+      { id: "dm000000-0000-4000-8000-000000000004", name: "Nguyễn Minh Anh", email: "minhanh.nguyen@example.com", phone: "0900 000 111", topic: "course", status: "new", body: "Course registration: Core English B2 Upper-Intermediate. Evenings suit me best.", details: { kind: "course-registration", course: "b2", courseName: "Core English B2 Upper-Intermediate", price: 3_000_000, offer: 30, registeredAt: iso(-3) }, handled: false, created_at: iso(-3) },
+      { id: "dm000000-0000-4000-8000-000000000005", name: "Trần Mỹ Linh", email: "linh.tran@demo.aenglish.online", topic: "course", status: "new", body: "Course registration: Academic IELTS Band 5–7. Weekends please.", details: { kind: "course-registration", course: "ielts-band-5-7", courseName: "Academic IELTS Band 5–7", price: 6_000_000, offer: 30, registeredAt: iso(-8) }, handled: false, created_at: iso(-8) },
       { id: "dm000000-0000-4000-8000-000000000002", name: "Đỗ Minh Quân", email: "quan.do@example.com", topic: "level", body: "I scored 6.0 in IELTS last year and want 7.0 by summer. Which class should I join?", handled: false, created_at: iso(-30) },
       { id: "dm000000-0000-4000-8000-000000000003", name: "Vương Thảo", email: "thao.v@example.com", topic: "general", body: "Love the news lessons! Could you add more about the environment?", handled: true, created_at: iso(-24 * 4) },
     ],
@@ -589,6 +591,21 @@ export function createDemoClient(uid: string | null) {
         const e = String(args.e ?? "").toLowerCase();
         const p = data.profiles.find((x) => String(x.email ?? (x.username ? `${x.username}@students.aenglish.online` : "")).toLowerCase() === e);
         return { data: p ? p.id : null, error: null };
+      }
+      if (name === "my_courses") {
+        // Like the real function (update 021): the courses of the signed-in student's classes.
+        const ids = new Set(data.class_members.filter((m) => m.student_id === uid).map((m) => m.class_id));
+        return { data: [...new Set(data.classes.filter((c) => ids.has(c.id) && c.course).map((c) => String(c.course)))], error: null };
+      }
+      if (name === "registration_matches") {
+        // Admin only: student accounts whose sign-in or contact email matches the registration.
+        const m = (data.messages ?? []).find((x) => x.id === args.mid);
+        if (me?.role !== "admin" || !m) return { data: [], error: null };
+        const e = String(m.email ?? "").toLowerCase();
+        const rows = data.profiles
+          .filter((p) => p.role === "student" && [p.email, p.contact_email].some((x) => String(x ?? "").toLowerCase() === e))
+          .map((p) => ({ id: p.id, full_name: p.full_name, username: p.username ?? null, status: p.status, email: String(p.email ?? p.contact_email ?? "") }));
+        return { data: rows, error: null };
       }
       if (name === "student_points") {
         // Like the real function: own points, or a student of one of the signed-in teacher's classes.

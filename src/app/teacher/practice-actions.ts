@@ -98,3 +98,13 @@ export async function savePracticeFeedback(kind: string, id: string, _prev: unkn
   await logEmail({ sender_id: ctx.userId, student_id: student.id, kind: "feedback", subject: m.subject });
   return { ok: `Saved and emailed to ${to}.` };
 }
+
+/** From the review list: the teacher checked an AI mark the two examiners disagreed on and keeps it. */
+export async function confirmAiMark(kind: string, id: string) {
+  const fd = new FormData();
+  fd.set("feedback", "I checked this mark myself and it stands.");
+  const r = await savePracticeFeedback(kind, id, undefined, fd);
+  if (r?.error) throw new Error(r.error);
+  revalidatePath("/teacher/review");
+  revalidatePath("/teacher");
+}

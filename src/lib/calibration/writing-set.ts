@@ -1,6 +1,6 @@
 /**
  * Calibration set for the IELTS Writing marker (Vu, 15 Dec 2026).
- * Answers written by A* English at every band from 1 to 9, against the public band descriptors,
+ * Answers written by Aenglish at every band from 1 to 9, against the public band descriptors,
  * all on two questions from our bank, so only the quality changes. The Band 9 answers are the
  * bank's own Band 9 samples. The site marks this set with the live AI examiner and compares the
  * result with the intended bands (see run.ts and /admin/calibration).

@@ -2,6 +2,7 @@ import Link from "next/link";
 import AppHeader from "@/components/AppHeader";
 import EmailReminderCard from "@/components/EmailReminderCard";
 import { requireRole } from "@/lib/auth";
+import { loadReviewQueue } from "@/lib/review-queue";
 import { firstName, levelColor, LEVELS, relTime, SKILL_COLOR, SKILL_LABEL } from "@/lib/format";
 import { createClass } from "./actions";
 import HowToUse from "@/components/HowToUse";
@@ -19,7 +20,8 @@ type Queue = {
 };
 
 export default async function TeacherHome() {
-  const { supabase, profile } = await requireRole("teacher");
+  const { supabase, profile, user } = await requireRole("teacher");
+  const toCheck = (await loadReviewQueue(supabase, user.id, 100)).length;
   const [{ data: classes }, { data: queue, count: toMark }, { data: assignments }, { data: subs }, { data: me }, { data: coRows }] = await Promise.all([
     supabase
       .from("classes")
@@ -73,6 +75,13 @@ export default async function TeacherHome() {
         </div>
 
         <HowToUse role="teacher" />
+
+        {toCheck > 0 && (
+          <Link href="/teacher/review" className="card-pop flex flex-wrap items-center justify-between gap-3 bg-butter-300 transition hover:-translate-y-0.5" data-review-banner>
+            <span className="font-display text-xl font-bold">{toCheck} AI {toCheck === 1 ? "mark needs" : "marks need"} your check: the two AI examiners disagreed</span>
+            <span className="btn btn-white">Check now →</span>
+          </Link>
+        )}
 
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
           {[

@@ -47,6 +47,7 @@ import PickedForYou from "@/components/student/PickedForYou";
 import AssessmentList, { ScaleNote } from "@/components/assess/AssessmentList";
 import type { EntryRow } from "@/lib/assessment-entries";
 import ClassCourseMaterials from "@/components/classes/ClassCourseMaterials";
+import CourseGuide from "@/components/CourseGuide";
 import { recommend } from "@/lib/recommend";
 
 export const metadata = { title: "My dashboard" };
@@ -296,6 +297,9 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 ))}
               </div>
             )}
+            {tab === "today" && courseCards.filter((c) => !courseFilter || c.code === courseFilter).map((c) => (
+              <CourseGuide key={`g-${c.code}`} code={c.code} />
+            ))}
             {tab === "today" && courseCards.filter((c) => !courseFilter || c.code === courseFilter).map((c) => (
               <details key={`m-${c.code}`} id={`materials-${c.code.toLowerCase()}`} className="scroll-mt-24 rounded-3xl border border-line bg-white" data-student-materials={c.code}>
                 <summary className="cursor-pointer p-4 font-bold">📚 All materials for {courseOfLevel(c.code)?.name ?? c.code}: units, Listening, books, practice</summary>
@@ -905,7 +909,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
             </section>
           </div>
         )}
-        <HowToUse role="student" />
+        <HowToUse role="student" free={!classes.length} />
       </main>
     </>
   );

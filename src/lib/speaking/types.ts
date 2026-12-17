@@ -112,6 +112,8 @@ export type SpeakFeedback = {
   /** The gap to Band 9: the changes that would raise the band most, each with what, why and how. */
   band9_gap?: import("@/lib/writing/types").Band9Step<SpeakCriterion>[];
   action_plan: string[];
+  /** The two examiners' marks and whether a teacher should check (marking model v4, 2026-12-17). */
+  check?: import("@/lib/ai/examiner").MarkCheck;
 };
 
 export type SpeakMode = "part1" | "part23" | "mock";

@@ -131,6 +131,8 @@ export type Feedback = {
   /** The gap to Band 9: the changes that would raise the band most, each with what, why and how. */
   band9_gap?: Band9Step<Criterion>[];
   action_plan: string[];
+  /** The two examiners' marks and whether a teacher should check (marking model v4, 2026-12-17). */
+  check?: import("@/lib/ai/examiner").MarkCheck;
 };
 
 /** One step on the road to Band 9: what the answer does now, what Band 9 does, why it matters and how to do it. */

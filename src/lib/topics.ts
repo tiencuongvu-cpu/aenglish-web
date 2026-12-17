@@ -34,6 +34,8 @@ export const TOPIC_OVERRIDES: Record<string, TopicId[]> = {
   "2026-10-bleached-coral-recovers-by-touch": ["nature"],
   "2026-01-good-night-sleep-well": ["health"],
   "2026-01-story-of-the-bicycle": ["culture", "places"],
+  "2026-12-the-silk-roads": ["culture", "work"],
+  "2026-12-do-trees-talk": ["science", "nature"],
   "2026-02-tragedy-of-the-commons": ["environment", "society"],
   "2026-03-drinking-the-sea": ["environment", "science"],
   "2026-03-the-journey-of-tea": ["food", "culture"],

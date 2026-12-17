@@ -221,7 +221,7 @@ export async function aiScoreSpeaking(mode: SpeakMode, setId: string, answers: S
   const c = combine(SPEAK_CRITERIA, a.bands, second?.bands ?? null, (x) => speakBand(x)!);
   const marks = [{ model: a.model, bands: a.bands, overall: speakBand(a.bands)! }, ...(second ? [{ model: second.model, bands: second.bands, overall: speakBand(second.bands)! }] : [])];
   const detail = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, second && c.bands[k] === second.bands[k] && c.bands[k] !== a.bands[k] ? second.detail[k] : a.detail[k]])) as ScoreDetail;
-  return { bands: c.bands, overall: speakBand(c.bands)!, check: { marks, agreed: c.agreed, review: c.review, ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) }, detail };
+  return { bands: c.bands, overall: c.overall, check: { marks, agreed: c.agreed, review: c.review, ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) }, detail };
 }
 
 // ---------------------------------------------------------------------------

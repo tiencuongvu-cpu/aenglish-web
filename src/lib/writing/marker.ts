@@ -179,7 +179,7 @@ export async function aiScoreEssay(p: WritingPrompt, essay: string, minutes: num
   const marks = [{ model: a.model, bands: a.bands, overall: taskBand(a.bands)! }, ...(second ? [{ model: second.model, bands: second.bands, overall: taskBand(second.bands)! }] : [])];
   // The explanation comes from the examiner whose bands were kept (the first, unless the combined band differs).
   const detail = Object.fromEntries(CRITERIA.map((k) => [k, second && c.bands[k] === second.bands[k] && c.bands[k] !== a.bands[k] ? second.detail[k] : a.detail[k]])) as ScoreDetail;
-  return { bands: c.bands, overall: taskBand(c.bands)!, check: { marks, agreed: c.agreed, review: c.review, ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) }, detail };
+  return { bands: c.bands, overall: c.overall, check: { marks, agreed: c.agreed, review: c.review, ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) }, detail };
 }
 
 export function userPrompt(p: WritingPrompt, essay: string, minutes: number | null) {

@@ -200,3 +200,8 @@
 /* Task 1 process drawings: print the wide layout, never the phone column. */
 .tv-wide { display: block !important; }
 .tv-narrow { display: none !important; }
+/* Develop and link (components/coursebook/DevelopFocus.tsx). */
+.cb-develop-method { font-size: 8.6pt; margin: 0 0 1mm; }
+.cb-develop-more { font-size: 8pt; color: var(--mute); margin: 1mm 0 0; }
+.cb-develop .ws-wrong { color: #a14444; text-decoration: line-through; }
+.cb-develop .ws-right { color: #22704f; font-weight: 600; }

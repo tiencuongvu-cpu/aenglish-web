@@ -21,6 +21,9 @@ import { highlight } from "@/lib/study-highlight";
 import { TOPIC_LABEL } from "@/lib/topics";
 import { ExerciseBlock, numberedThrough, startsOf } from "./Exercise";
 import TaskBody from "./TaskBody";
+import { DevelopFocus } from "./DevelopFocus";
+
+const unitNo = (code: string) => Number(code.split("-")[1]) || 0;
 
 const PARA = "ABCDEFGHIJ";
 
@@ -283,7 +286,7 @@ export default function Unit({
           <CambridgeSpeakingSection s={u.speaking} />
         </>
       ) : (
-        <IeltsSpeaking s={u.speaking} />
+        <IeltsSpeaking s={u.speaking} n={u.level.startsWith("I") ? unitNo(u.code) : undefined} />
       )}
 
       {/* 7 Writing */}
@@ -318,6 +321,7 @@ export default function Unit({
                 </tbody>
               </table>
             </Panel>
+            {u.level.startsWith("I") && /^Writing Task [12]/.test(t.label) && <DevelopFocus which={t.task === 1 ? "task1" : "task2"} n={unitNo(u.code) + ti} />}
             <Panel tone="try" title="Try it first">
               <p>
                 Write your own answer before you read the model. Then compare:
@@ -387,7 +391,7 @@ export default function Unit({
 }
 
 /** Speaking for A1–B1 and the Academic IELTS courses: IELTS Parts 1, 2 and 3. */
-function IeltsSpeaking({ s }: { s: IeltsSpeakingT }) {
+function IeltsSpeaking({ s, n }: { s: IeltsSpeakingT; n?: number }) {
   return (
     <>
 
@@ -454,6 +458,7 @@ function IeltsSpeaking({ s }: { s: IeltsSpeakingT }) {
           ))}
         </ol>
       </Panel>
+      {n !== undefined && <DevelopFocus which="speaking" n={n} />}
     </>
   );
 }

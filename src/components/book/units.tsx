@@ -1,4 +1,5 @@
 /** One unit of the book: a Writing question, a Part 1 topic or a Part 2 card with its Part 3. */
+import { SayButton } from "@/components/Speak";
 import { TASK_RUBRIC } from "@/lib/writing";
 import { CRITERION_LABEL, TYPE_LABEL, WTOPIC_LABEL } from "@/lib/writing/types";
 import { SPEAK_LABEL, STOPIC_LABEL, type SpeakQuestion } from "@/lib/speaking/types";
@@ -128,12 +129,16 @@ function SpeakQ({ n, q, part }: { n: number; q: SpeakQuestion; part: 1 | 3 }) {
       </div>
       <div className="bk-sq-answers">
         <div className="bk-answer">
-          <p className="bk-answer-tag">Answer A</p>
+          <p className="bk-answer-tag">
+            Answer A <SayButton text={q.sample} small label="Listen to Answer A" />
+          </p>
           <SpokenText text={q.sample} />
         </div>
         {q.sample2 && (
           <div className="bk-answer">
-            <p className="bk-answer-tag">Answer B</p>
+            <p className="bk-answer-tag">
+              Answer B <SayButton text={q.sample2} small label="Listen to Answer B" />
+            </p>
             <SpokenText text={q.sample2} />
           </div>
         )}
@@ -203,6 +208,7 @@ export function Part2Unit({ u }: { u: P2Unit }) {
         <div key={i} className="bk-sample">
           <div className="bk-sample-head">
             <span className="bk-sample-tag">Long turn {i ? "B" : "A"}</span>
+            <SayButton text={s.text} small label={`Listen to long turn ${i ? "B" : "A"}`} />
             <span className="bk-sample-approach">{s.approach}</span>
             <span className="bk-sample-meta">{words(s.text)} words · about {Math.round((words(s.text) / 150) * 60 / 10) * 10} seconds</span>
           </div>

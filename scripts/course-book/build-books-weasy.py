@@ -3,7 +3,7 @@ Same two-pass method as scripts/build-ielts-book.mjs: print, read where every an
 write .book-build/pages-<vol>.json, print again until no page number moves.
 
   python3 scripts/course-book/build-books-weasy.py BASE_URL vol [vol ...]
-  vols: complete writing speaking (served at /book-print) and listening reading vocabulary grammar
+  vols: complete writing speaking teachers (served at /book-print) and listening reading vocabulary grammar
   (served at /academic-book-print). The server must run with BOOK_PRINT=1.
 Needs: WeasyPrint, pypdf, poppler (pdftoppm), fonts from scripts/course-book/mergefonts.py.
 """
@@ -16,17 +16,19 @@ RENDER = os.path.join(ROOT, "scripts/course-book/render.py")
 FONTS, FIXES = "/tmp/cbfonts/fonts.css", os.path.join(ROOT, "scripts/course-book/weasy.css")
 BUILD = os.path.join(ROOT, ".book-build")
 os.makedirs(BUILD, exist_ok=True)
-WS = {"complete", "writing", "speaking"}
+WS = {"complete", "writing", "speaking", "teachers"}
 FILE = {
     "complete": "aenglish-academic-ielts-writing-speaking.pdf", "writing": "aenglish-academic-ielts-writing.pdf",
     "speaking": "aenglish-academic-ielts-speaking.pdf", "listening": "aenglish-academic-ielts-listening.pdf",
     "reading": "aenglish-academic-ielts-reading.pdf", "vocabulary": "aenglish-academic-ielts-vocabulary.pdf",
     "grammar": "aenglish-academic-ielts-grammar.pdf",
+    "teachers": "aenglish-academic-ielts-writing-speaking-teachers-notes.pdf",
 }
 TITLE = {
     "complete": "Academic IELTS Writing & Speaking", "writing": "Academic IELTS Writing", "speaking": "Academic IELTS Speaking",
     "listening": "Academic IELTS Listening", "reading": "Academic IELTS Reading",
     "vocabulary": "Academic IELTS Vocabulary", "grammar": "Academic IELTS Grammar",
+    "teachers": "Academic IELTS Writing & Speaking: Teacher's notes",
 }
 SUBJECT = {
     "complete": "Academic IELTS Writing and Speaking: Band 9 models, plans and examiner-style marking",
@@ -36,6 +38,7 @@ SUBJECT = {
     "reading": "Academic IELTS Reading: every question type, with original passages, aimed at Band 9",
     "vocabulary": "Academic IELTS vocabulary for Writing and Speaking, with examples from Band 9 models",
     "grammar": "Academic IELTS grammar for Writing and Speaking, with examples from Band 9 models",
+    "teachers": "Lesson plans for every chapter of Academic IELTS Writing & Speaking (teachers only)",
 }
 
 def markers(pdf):

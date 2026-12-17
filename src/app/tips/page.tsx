@@ -192,6 +192,9 @@ export default async function TipsPage({ searchParams }: { searchParams: Promise
             <div className="card text-center">
               <p className="font-display text-2xl font-bold">{filtered ? "No tips found" : "Tips are on the way"}</p>
               <p className="mt-2 text-mute">{filtered ? "Try another skill, question type or course, or a shorter search word." : "Our teachers are writing the first tips. Come back soon."}</p>
+              {!filtered && role === "admin" && (
+                <Link href="/admin/posts?kind=blog" className="btn btn-accent mt-4">Add the ready-made study tips</Link>
+              )}
             </div>
           )}
         </div>

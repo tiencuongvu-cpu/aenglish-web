@@ -302,6 +302,31 @@ const md5 = (text: string) => createHash("md5").update(text).digest("hex");
  * Loads the 2026 lesson archive (content/news-2026) as published posts. New slugs are added;
  * existing lessons get the newest text only if they were not edited on the site (see news-2026-previous.ts).
  */
+/** Puts the ready-made Study tips on the site. Tips already there (same slug) are left exactly as they are. */
+export async function importStudyTips() {
+  const { supabase, userId } = await adminCtx();
+  const { STUDY_TIPS } = await import("@/lib/content/tips");
+  const now = Date.now();
+  const rows = STUDY_TIPS.map((t, i) => ({
+    kind: "blog",
+    title: t.title,
+    slug: t.slug,
+    excerpt: t.excerpt,
+    body: t.body,
+    level: t.level,
+    tags: t.tags,
+    author_id: userId,
+    published: true,
+    // One second apart, so the list keeps the planned order (skill, then question type).
+    published_at: new Date(now - i * 1000).toISOString(),
+  }));
+  const { error } = await supabase.from("posts").upsert(rows, { onConflict: "slug", ignoreDuplicates: true });
+  if (error) throw new Error(error.message);
+  refreshSite();
+  revalidatePath("/admin", "layout");
+  revalidatePath("/tips");
+}
+
 export async function importNewsArchive() {
   const { supabase, userId } = await adminCtx();
   const { NEWS_2026 } = await import("@/lib/content/news-2026");

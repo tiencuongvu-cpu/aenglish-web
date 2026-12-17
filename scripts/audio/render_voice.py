@@ -43,6 +43,10 @@ for i, l in enumerate(lines):
     done += 1
     if done % 50 == 0:
         print(f"{i + 1}/{len(lines)}", flush=True)
-keys = sorted(f[:-4] for f in os.listdir(out) if f.endswith(".mp3") and f[:-4] in {l["key"] for l in lines})
-json.dump(keys, open(f"{out}/index.json", "w"), separators=(",", ":"))
+# Merge with the existing list, so a run over only some lines never drops the rest.
+idx = f"{out}/index.json"
+old = set(json.load(open(idx))) if os.path.exists(idx) else set()
+have = {f[:-4] for f in os.listdir(out) if f.endswith(".mp3")}
+keys = sorted((old | {l["key"] for l in lines}) & have)
+json.dump(keys, open(idx, "w"), separators=(",", ":"))
 print("done", len(keys), "files")

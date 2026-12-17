@@ -86,7 +86,7 @@ SPELL = ["ICCT", "CSIRO", "ULIS", "CEFR", "VND", "HCMC", "GPA", "WID", "ZOF"]
 # Written the way natives say them (the voice reads the right-hand side).
 SAY = {
     r"\(WHO\)": "(W H O)",
-    r"\bthe WHO\b": "the W H O",
+    r"\b([Tt])he WHO\b": r"\1he W H O",
     r"\bSEA Games\b": "Sea Games",
     r"\be\.g\.,?": "for example,",
     r"\bi\.e\.,?": "that is,",

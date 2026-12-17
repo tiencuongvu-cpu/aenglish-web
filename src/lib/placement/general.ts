@@ -325,14 +325,14 @@ export function generalResult(m: GeneralMark): Omit<Placement, "course" | "cours
       score: m.reading.score,
       total: m.reading.total,
       level: m.reading.level,
-      note: `A ${m.at} text: ${m.reading.score} of ${m.reading.total} (${pct(m.reading.score, m.reading.total)}%).`,
+      note: `The ${m.at} text: ${m.reading.score} of ${m.reading.total} (${pct(m.reading.score, m.reading.total)}%).`,
     },
     listening: {
       label: "Listening",
       score: m.listening.score,
       total: m.listening.total,
       level: m.listening.level,
-      note: `A ${m.at} recording: ${m.listening.score} of ${m.listening.total} (${pct(m.listening.score, m.listening.total)}%).`,
+      note: `The ${m.at} recording: ${m.listening.score} of ${m.listening.total} (${pct(m.listening.score, m.listening.total)}%).`,
     },
   };
   const order = (x: Cefr) => CEFR_ORDER.indexOf(x);

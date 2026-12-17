@@ -6,8 +6,8 @@ import Price from "@/components/course/Price";
 import { getSettings } from "@/lib/content/settings";
 import { COURSES, courseBySlug, courseColor, homeworkPerWeek, included, introHref, learnHref, schedule, SERIES_NAME, type DayKind } from "@/lib/course/catalogue";
 
-export const dynamicParams = false;
-// The spring offer ends on 31 Dec 2026: re-render every 10 minutes so it disappears on time.
+// No dynamicParams = false: with it, saving site text (revalidatePath of the layout) made these pages 404 until the next deploy. Unknown slugs still get notFound() below.
+// Re-render every 10 minutes so the offer price disappears on time when the offer ends.
 export const revalidate = 600;
 export function generateStaticParams() {
   return COURSES.map((c) => ({ slug: c.slug }));
@@ -24,7 +24,7 @@ const DAY = ["Day 1", "Day 2", "Day 3", "Day 4", "Day 5", "Day 6", "Day 7"];
 export default async function CourseIntroPage({ params }: { params: Promise<{ slug: string }> }) {
   const c = courseBySlug((await params).slug);
   if (!c) notFound();
-  const { levels } = await getSettings();
+  const { levels, pricing } = await getSettings();
   const info = c.series === "core" ? levels.find((l) => l.code === c.level) : undefined;
   const col = courseColor(c);
   const weeks = schedule(c);
@@ -66,7 +66,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
                 {info?.tagline && <p className="mt-3 font-hand text-2xl">{info.tagline}</p>}
               </div>
               <div className="card-pop bg-white">
-                <Price course={c} size="lg" />
+                <Price course={c} pricing={pricing} size="lg" />
                 <div className="mt-5 flex flex-wrap gap-2">
                   <Link href={`/courses/register?course=${c.slug}`} className="btn btn-accent btn-lg">Register</Link>
                   <Link href={c.series === "ielts" ? "/level-test/ielts" : "/level-test/english"} className="btn-ghost btn-lg">Check my level</Link>

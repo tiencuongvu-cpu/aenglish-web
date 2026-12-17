@@ -12,7 +12,7 @@ import { coreBookHref } from "@/lib/book/web";
 import CourseProgress from "@/components/course/CourseProgress";
 import { PASS_PCT } from "@/lib/course/certificate";
 
-export const dynamicParams = false;
+// No dynamicParams = false: with it, saving site text (revalidatePath of the layout) made these pages 404 until the next deploy. Unknown slugs still get notFound() below.
 export const generateStaticParams = () => ALL_LEVELS.map((l) => ({ level: l.toLowerCase() }));
 
 export async function generateMetadata({ params }: { params: Promise<{ level: string }> }) {

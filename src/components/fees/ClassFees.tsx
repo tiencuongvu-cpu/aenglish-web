@@ -12,16 +12,13 @@ type Student = { id: string; name: string; email: string | null };
 type Plan = { amount: number | null; cycle: FeeCycle | null; dueDay: number | null; earlyPercent?: number | null; earlyUntil?: string | null; teacherShare?: number | null };
 type Res = { ok?: string; error?: string };
 
-/** Course prices (Vu, 17 Dec 2026) with the spring early-bird: 30% off for joining by 31 December 2026. */
-const PRESETS = [
-  { label: "Core English course: 3,000,000 đ", amount: 3_000_000 },
-  { label: "Academic IELTS course: 6,000,000 đ", amount: 6_000_000 },
-];
+/** One-tap fee amounts: the course prices from Admin > Prices and offers (passed in by the page). */
+export type FeePreset = { label: string; amount: number; earlyPercent: number; earlyUntil: string };
 
 const WORST: BillState[] = ["overdue", "partial", "due", "paid", "waived"];
 
 /** The Fees part of a class page: fee plan, discounts, bills for each student, payments and AI reminder drafts. */
-export default function ClassFees({ classId, plan, students, bills, payments, discounts, manage, isAdmin }: { classId: string; plan: Plan; students: Student[]; bills: Bill[]; payments: Payment[]; discounts: Discount[]; manage: boolean; isAdmin: boolean }) {
+export default function ClassFees({ classId, plan, students, bills, payments, discounts, manage, isAdmin, presets = [] }: { classId: string; plan: Plan; students: Student[]; bills: Bill[]; payments: Payment[]; discounts: Discount[]; manage: boolean; isAdmin: boolean; presets?: FeePreset[] }) {
   const router = useRouter();
   const [pending, start, done] = useBusy();
   const [msg, setMsg] = useState<Res & { where?: string }>({});
@@ -86,7 +83,7 @@ export default function ClassFees({ classId, plan, students, bills, payments, di
           >
             <p className="font-bold sm:col-span-4">Fee plan for this class</p>
             <div className="flex flex-wrap gap-2 sm:col-span-4">
-              {PRESETS.map((p) => (
+              {presets.map((p) => (
                 <button
                   key={p.label}
                   type="button"
@@ -95,8 +92,8 @@ export default function ClassFees({ classId, plan, students, bills, payments, di
                     const form = e.currentTarget.form!;
                     (form.elements.namedItem("amount") as HTMLInputElement).value = String(p.amount);
                     (form.elements.namedItem("cycle") as HTMLSelectElement).value = "course";
-                    (form.elements.namedItem("earlyPercent") as HTMLInputElement).value = "30";
-                    (form.elements.namedItem("earlyUntil") as HTMLInputElement).value = "2026-12-31";
+                    (form.elements.namedItem("earlyPercent") as HTMLInputElement).value = p.earlyPercent ? String(p.earlyPercent) : "";
+                    (form.elements.namedItem("earlyUntil") as HTMLInputElement).value = p.earlyPercent ? p.earlyUntil : "";
                   }}
                 >
                   {p.label}

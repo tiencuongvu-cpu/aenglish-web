@@ -468,7 +468,7 @@ export type PromoDraft = z.infer<typeof PromoSchema>;
 export function promoPrompt(r: PromoRequest) {
   return `Write the big advertisement banner at the very top of an English school's home page.
 What the admin wants it to promote: """${r.brief.slice(0, 600)}"""
-${r.facts ? `True facts about the school and the feature (use only these, never invent numbers, prices or dates): ${r.facts.slice(0, 900)}` : ""}
+${r.facts ? `True facts about the school and the feature (use only these, never invent numbers, prices or dates): ${r.facts.slice(0, 1500)}` : ""}
 ${r.current.trim() ? `The banner now (keep what is good, make it better): ${r.current.slice(0, 900)}` : ""}
 Audience: Vietnamese students and parents with B1–C1 English, so use short, simple, lively words.
 Return JSON {"badge":"","title":"","highlight":"","text":"","points":[],"ctaLabel":""}:

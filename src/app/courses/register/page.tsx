@@ -2,19 +2,22 @@ import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import RegisterForm from "./RegisterForm";
-import { COURSES, OFFER, offerOpen, offerPrice, SERIES_NAME, vnd } from "@/lib/course/catalogue";
+import { COURSES, SERIES_NAME, vnd } from "@/lib/course/catalogue";
+import { listPrice, offerLabel, offerOpen, offerPrice } from "@/lib/course/pricing";
+import { getPricing } from "@/lib/course/pricing-server";
 
 export const metadata = { title: "Register for a course", description: "Register for an Aenglish Core English or Academic IELTS course. We confirm your place, class times and fee by email within a day." };
 export const dynamic = "force-dynamic";
 
 export default async function RegisterPage({ searchParams }: { searchParams: Promise<{ course?: string }> }) {
   const { course } = await searchParams;
-  const open = offerOpen();
+  const pricing = await getPricing();
+  const open = offerOpen(pricing);
   const options = COURSES.map((c) => ({
     slug: c.slug,
     label: c.name,
     group: SERIES_NAME[c.series],
-    price: open ? `${vnd(offerPrice(c.price))} with the spring offer (${OFFER.pct}% off ${vnd(c.price)}, register by ${OFFER.label})` : `${vnd(c.price)}`,
+    price: open ? `${vnd(offerPrice(listPrice(c, pricing), pricing))} with the ${pricing.offer.name.toLowerCase()} (${pricing.offer.pct}% off ${vnd(listPrice(c, pricing))}, register by ${offerLabel(pricing)})` : `${vnd(listPrice(c, pricing))}`,
   }));
   return (
     <>
@@ -39,7 +42,7 @@ export default async function RegisterPage({ searchParams }: { searchParams: Pro
                 </li>
               ))}
             </ol>
-            {open && <p className="rounded-2xl bg-butter-100 p-4 text-sm"><b>Spring offer:</b> {OFFER.pct}% off for registrations by {OFFER.label}, and up to {OFFER.pointsMax}% more off with Aenglish points.</p>}
+            {open && <p className="rounded-2xl bg-butter-100 p-4 text-sm"><b>{pricing.offer.name}:</b> {pricing.offer.pct}% off for registrations by {offerLabel(pricing)}, {pricing.pointsMax > 0 ? `, and up to ${pricing.pointsMax}% more off with Aenglish points` : ""}.</p>}
             <p className="text-sm text-mute">
               Not sure which course? <Link href="/level-test" className="font-bold text-ink underline decoration-2 underline-offset-4">Take the level check</Link> or <Link href="/courses" className="font-bold text-ink underline decoration-2 underline-offset-4">compare the courses</Link>.
             </p>

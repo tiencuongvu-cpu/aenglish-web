@@ -228,6 +228,7 @@ export async function deleteMessage(messageId: string) {
 export async function saveSetting(key: string, _prev: Result, formData: FormData): Promise<Result> {
   const supabase = await adminClient();
   if (!SETTING_KEYS.includes(key as keyof Settings)) return { error: "Unknown section." };
+  if (key === "pricing") return { error: "Prices are changed in Admin > Prices and offers." };
   let value: unknown;
   try {
     value = JSON.parse(String(formData.get("value") ?? ""));

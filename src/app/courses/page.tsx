@@ -3,18 +3,21 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import Price from "@/components/course/Price";
 import { getSettings } from "@/lib/content/settings";
-import { COURSES, courseColor, homeworkPerWeek, introHref, OFFER, offerOpen, offerPrice, PRICE, SERIES_NAME, vnd, type Course } from "@/lib/course/catalogue";
+import { COURSES, courseColor, homeworkPerWeek, introHref, SERIES_NAME, vnd, type Course } from "@/lib/course/catalogue";
+import { offerLabel, offerOpen, offerPrice, type Pricing } from "@/lib/course/pricing";
+import { getPricing } from "@/lib/course/pricing-server";
 
 export const metadata = {
   title: "Courses: Core English A1–C2 and Academic IELTS",
   description: "Aenglish courses: six Core English levels from A1 to C2 and three Academic IELTS courses (Band 5–7, Band 7–8, Band 8+). Programme, schedule, homework, tests and prices.",
 };
-// The spring offer ends on 31 Dec 2026: re-render every 10 minutes so it disappears on time.
+// The offer ends on the day set in Admin > Prices and offers: re-render every 10 minutes so it disappears on time.
 export const revalidate = 600;
 
 export default async function CoursesPage() {
   const { levels } = await getSettings();
-  const open = offerOpen();
+  const pricing = await getPricing();
+  const open = offerOpen(pricing);
   const core = COURSES.filter((c) => c.series === "core");
   const ielts = COURSES.filter((c) => c.series === "ielts");
   return (
@@ -46,10 +49,10 @@ export default async function CoursesPage() {
           <section className="border-b border-line bg-butter-100">
             <div className="container-x grid gap-6 py-10 md:grid-cols-[1.3fr_1fr] md:items-center">
               <div>
-                <p className="eyebrow">Spring offer · until {OFFER.label}</p>
-                <h2 className="h1 mt-2">{OFFER.pct}% off every course when you register by {OFFER.label}</h2>
+                <p className="eyebrow">{pricing.offer.name} · until {offerLabel(pricing)}</p>
+                <h2 className="h1 mt-2">{pricing.offer.pct}% off every course when you register by {offerLabel(pricing)}</h2>
                 <p className="mt-3 text-ink-2">
-                  Core English: <b>{vnd(offerPrice(PRICE.core))}</b> instead of {vnd(PRICE.core)}. Academic IELTS: <b>{vnd(offerPrice(PRICE.ielts))}</b> instead of {vnd(PRICE.ielts)}. Active learners can take up to {OFFER.pointsMax}% more off with Aenglish points, earned by finishing lessons and tests and by doing well in them.
+                  Core English: <b>{vnd(offerPrice(pricing.core, pricing))}</b> instead of {vnd(pricing.core)}. Academic IELTS: <b>{vnd(offerPrice(pricing.ielts, pricing))}</b> instead of {vnd(pricing.ielts)}. Active learners can take up to {pricing.pointsMax}% more off with Aenglish points, earned by finishing lessons and tests and by doing well in them.
                 </p>
               </div>
               <div className="flex flex-wrap gap-3 md:justify-end">
@@ -89,7 +92,7 @@ export default async function CoursesPage() {
             <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {core.map((c) => {
                 const info = levels.find((l) => l.code === c.level);
-                return <CourseCard key={c.slug} c={c} tagline={info?.tagline} who={info?.who ?? c.entry[0]} />;
+                return <CourseCard key={c.slug} pricing={pricing} c={c} tagline={info?.tagline} who={info?.who ?? c.entry[0]} />;
               })}
             </div>
           </div>
@@ -102,7 +105,7 @@ export default async function CoursesPage() {
             <p className="mt-2 max-w-2xl text-ink-2">15 weeks a course: one unit a week covering all four skills, two review weeks and a test week with a full mock exam. 30 classes of 2 hours, about {homeworkPerWeek(ielts[0])} minutes of homework a week, linked to the six Academic IELTS books and the practice tests.</p>
             <div className="mt-8 grid gap-5 md:grid-cols-3">
               {ielts.map((c) => (
-                <CourseCard key={c.slug} c={c} tagline={c.plan.aim} who={c.entry[0]} />
+                <CourseCard key={c.slug} pricing={pricing} c={c} tagline={c.plan.aim} who={c.entry[0]} />
               ))}
             </div>
           </div>
@@ -129,10 +132,10 @@ export default async function CoursesPage() {
             <div className="card-pop bg-paper-2">
               <p className="font-display text-xl font-bold">Prices</p>
               <ul className="mt-3 space-y-2 text-ink-2">
-                <li><b>Core English</b>, each level: {vnd(PRICE.core)}{open && <> · <b>{vnd(offerPrice(PRICE.core))}</b> with the spring offer</>}</li>
-                <li><b>Academic IELTS</b>, each course: {vnd(PRICE.ielts)}{open && <> · <b>{vnd(offerPrice(PRICE.ielts))}</b> with the spring offer</>}</li>
-                {open && <li>The spring offer is for registrations by {OFFER.label}.</li>}
-                <li><Link href="/points" className="font-semibold text-brand-600 underline">Aenglish points</Link>: 100 points take 1% off, up to {OFFER.pointsMax}% more off for active learners with good results.</li>
+                <li><b>Core English</b>, each level: {vnd(pricing.core)}{open && <> · <b>{vnd(offerPrice(pricing.core, pricing))}</b> with the {pricing.offer.name.toLowerCase()}</>}</li>
+                <li><b>Academic IELTS</b>, each course: {vnd(pricing.ielts)}{open && <> · <b>{vnd(offerPrice(pricing.ielts, pricing))}</b> with the {pricing.offer.name.toLowerCase()}</>}</li>
+                {open && <li>The {pricing.offer.name.toLowerCase()} is for registrations by {offerLabel(pricing)}.</li>}
+                <li><Link href="/points" className="font-semibold text-brand-600 underline">Aenglish points</Link>: 100 points take 1% off, up to {pricing.pointsMax}% more off for active learners with good results.</li>
               </ul>
               <Link href="/courses/register" className="btn btn-accent mt-5">Register for a course</Link>
             </div>
@@ -145,7 +148,7 @@ export default async function CoursesPage() {
   );
 }
 
-function CourseCard({ c, tagline, who }: { c: Course; tagline?: string; who: string }) {
+function CourseCard({ c, tagline, who, pricing }: { c: Course; tagline?: string; who: string; pricing: Pricing }) {
   const col = courseColor(c);
   return (
     <article className="flex flex-col overflow-hidden rounded-3xl border border-line bg-white shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
@@ -158,7 +161,7 @@ function CourseCard({ c, tagline, who }: { c: Course; tagline?: string; who: str
         {tagline && <p className="font-semibold">{tagline}</p>}
         <p className="text-sm text-ink-2"><b>For:</b> {who}</p>
         <div className="mt-auto">
-          <Price course={c} />
+          <Price course={c} pricing={pricing} />
         </div>
         <div className="flex flex-wrap gap-2">
           <Link href={introHref(c)} className="btn">Programme & schedule</Link>

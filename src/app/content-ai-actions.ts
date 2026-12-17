@@ -1,4 +1,6 @@
 "use server";
+import { getPricing } from "@/lib/course/pricing-server";
+import { priceFacts } from "@/lib/course/pricing";
 
 /**
  * The one server action behind every "✨ Write with AI" button (AiWriter, AiTextHelper).
@@ -165,6 +167,7 @@ export async function aiPromo(brief: string, current: string): Promise<PromoResp
     `Members (joining is free) can take full IELTS Academic practice tests online: ${c.reading} Reading tests, ${c.listening} Listening tests and ${c.mock} full mock tests.`,
     "Each Reading and Listening test has 40 questions and real exam timing; the band score appears the moment you finish; every answer is explained with the exact words from the passage or recording; results are saved on a progress dashboard.",
     "Members also get the Academic IELTS books (Writing, Speaking, Vocabulary, Grammar, Listening, Reading) and two new English lessons every week, from A1 to C2.",
+    priceFacts(await getPricing()),
   ].join(" ");
   try {
     return { ok: true, ...(await draftPromo({ brief: b, current: s(current, 900), facts })) };

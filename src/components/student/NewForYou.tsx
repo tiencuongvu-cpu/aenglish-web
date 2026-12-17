@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { Post } from "@/lib/posts";
 import { levelsCovered } from "@/lib/format";
-import { courseOfLevel, offerOpen, offerPrice, OFFER, vnd } from "@/lib/course/catalogue";
+import { courseOfLevel, vnd } from "@/lib/course/catalogue";
+import { listPrice, offerLabel, offerOpen, offerPrice, type Pricing } from "@/lib/course/pricing";
 
 type LessonRow = { slug: string; done_parts?: number | null; all_parts?: number | null };
 
@@ -55,10 +56,12 @@ export function NewForYou({ items }: { items: ReturnType<typeof newLessons>["lis
 }
 
 /** A quiet suggestion for free learners, shown only after they have finished 3 lessons or taken a level check. */
-export function CourseNudge({ level, lessonsDone, checked }: { level?: string; lessonsDone: number; checked: boolean }) {
+export function CourseNudge({ level, lessonsDone, checked, pricing }: { level?: string; lessonsDone: number; checked: boolean; pricing: Pricing }) {
   if (lessonsDone < 3 && !checked) return null;
   const c = level ? courseOfLevel(level) : undefined;
-  const open = offerOpen();
+  const open = offerOpen(pricing);
+  const list = c ? listPrice(c, pricing) : 0;
+  const pts = pricing.pointsMax > 0;
   return (
     <section className="rounded-3xl border-2 border-dashed border-line bg-white p-5 sm:p-6" data-course-nudge>
       <p className="text-sm font-bold text-mute">
@@ -69,7 +72,7 @@ export function CourseNudge({ level, lessonsDone, checked }: { level?: string; l
       </p>
       <p className="mt-2 text-sm text-ink-2">
         12 units in order, a teacher who marks your work, homework that keeps you going and a certificate at the end.
-        {c && (open ? ` ${vnd(offerPrice(c.price))} instead of ${vnd(c.price)} if you register by ${OFFER.label}, and your points can take up to ${OFFER.pointsMax}% more off.` : ` ${vnd(c.price)}, and your points can take up to ${OFFER.pointsMax}% off.`)}
+        {c && (open ? ` ${vnd(offerPrice(list, pricing))} instead of ${vnd(list)} if you register by ${offerLabel(pricing)}${pts ? `, and your points can take up to ${pricing.pointsMax}% more off` : ""}.` : ` ${vnd(list)}${pts ? `, and your points can take up to ${pricing.pointsMax}% off` : ""}.`)}
       </p>
       <Link href={c ? `/courses/${c.slug}` : "/courses"} className="btn-soft mt-3 inline-flex">See the course</Link>
     </section>

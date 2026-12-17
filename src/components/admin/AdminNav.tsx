@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 type Badges = { posts: number; messages: number; people: number; registrations: number };
 type Item = [href: string, label: string, icon: string, badge: keyof Badges | null];
 
-/** The admin menu in four groups, so the 19 pages are easy to find: today's work, classes and money, website content, system. */
+/** The admin menu in four groups, so the 20 pages are easy to find: today's work, classes and money, website content, system. */
 const GROUPS: [string, Item[]][] = [
   [
     "Today",
@@ -25,6 +25,7 @@ const GROUPS: [string, Item[]][] = [
       ["/admin/report", "Class report", "📋", null],
       ["/admin/progress", "Student progress", "📈", null],
       ["/admin/fees", "Fees and revenue", "💵", null],
+      ["/admin/prices", "Prices and offers", "🏷️", null],
     ],
   ],
   [

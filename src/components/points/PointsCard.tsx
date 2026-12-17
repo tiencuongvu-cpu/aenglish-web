@@ -1,9 +1,9 @@
 import Link from "next/link";
-import { MAX_PERCENT, POINTS_PER_PERCENT, RULES, type PointsSummary } from "@/lib/points";
+import { POINTS_PER_PERCENT, RULES, type PointsSummary } from "@/lib/points";
 
 /** A student's Aenglish points: balance, the % off it gives now, progress to the next 1%, and where the points came from. */
 export default function PointsCard({ s, title = "Your Aenglish points", detail = true, link = true }: { s: PointsSummary; title?: string; detail?: boolean; link?: boolean }) {
-  const capped = s.percent >= MAX_PERCENT;
+  const capped = s.percent >= s.max;
   const into = capped ? POINTS_PER_PERCENT : POINTS_PER_PERCENT - s.next;
   const byRule = new Map(s.rows.map((r) => [r.rule, r]));
   return (
@@ -23,7 +23,7 @@ export default function PointsCard({ s, title = "Your Aenglish points", detail =
           <div className="h-full bg-lime-300" style={{ width: `${(into / POINTS_PER_PERCENT) * 100}%` }} />
         </div>
         <p className="mt-1 text-sm text-ink-2">
-          {capped ? `You have reached the top discount of ${MAX_PERCENT}%. Well done!` : `${s.next} more points for ${s.percent + 1}% off.`}
+          {capped ? (s.max > 0 ? `You have reached the top discount of ${s.max}%. Well done!` : "Points discounts are paused at the moment. Keep earning: your points stay with you.") : `${s.next} more points for ${s.percent + 1}% off.`}
           {s.spent > 0 && ` You have used ${s.spent.toLocaleString("en-US")} points on fees so far.`}
         </p>
       </div>

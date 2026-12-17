@@ -7,6 +7,12 @@ import { setPublished, setTeacherStatus } from "./actions";
 import HowToUse from "@/components/HowToUse";
 import PointsBoardCard from "@/components/points/PointsBoardCard";
 import ActionForm from "@/components/ActionForm";
+import LevelChip from "@/components/LevelChip";
+import { schoolReport } from "@/lib/school-report";
+import { loadStudyStats } from "@/lib/progress/study";
+import { loadFees } from "@/lib/fees-data";
+import { addToTotals, emptyTotals, receivedInMonth, vnd, vnToday } from "@/lib/fees";
+import { courseOfLevel } from "@/lib/course/catalogue";
 
 export const metadata = { title: "Overview" };
 
@@ -31,13 +37,56 @@ export default async function AdminHome() {
   const pending = (pendingT ?? []) as Person[];
   const first = firstName(profile.full_name);
 
-  const stats: [string, number, string, string][] = [
-    ["Students", studentCount ?? 0, "bg-lime-100", "/admin/people?role=student"],
-    ["Teachers", teacherCount ?? 0, "bg-lilac-100", "/admin/people?role=teacher"],
-    ["Classes", classCount ?? 0, "bg-sky-100", "/admin/classes"],
-    ["Posts on the website", liveCount ?? 0, "bg-white", "/admin/posts?status=live"],
-    ["Drafts to review", drafts?.length ?? 0, drafts?.length ? "bg-butter-300" : "bg-white", "/admin/posts?status=draft"],
-    ["New messages", msgs?.length ?? 0, msgs?.length ? "bg-rose-100" : "bg-white", "/admin/messages"],
+  // The whole school today: classes, study this week and money, each read once.
+  const [report, fees, { data: courseRows }, { data: activeIds }] = await Promise.all([
+    schoolReport(supabase),
+    loadFees(supabase),
+    supabase.from("classes").select("id, course"),
+    supabase.from("profiles").select("id").eq("role", "student").eq("status", "active").eq("is_test", false),
+  ]);
+  const courseOf = new Map(((courseRows ?? []) as { id: string; course?: string | null }[]).map((c) => [c.id, c.course ?? null]));
+  const ids = ((activeIds ?? []) as { id: string }[]).map((r) => r.id);
+  const study = await loadStudyStats(supabase, ids);
+  const studiedWeek = ids.filter((id) => study.get(id)?.weekDays.some(Boolean)).length;
+  const today = vnToday();
+  const money = emptyTotals();
+  for (const b of fees.bills) addToTotals(money, b, fees.payments, today);
+  const owedByClass = new Map<string, number>();
+  for (const b of fees.bills) {
+    const t = addToTotals(emptyTotals(), b, fees.payments, today);
+    if (b.class_id && t.owed) owedByClass.set(b.class_id, (owedByClass.get(b.class_id) ?? 0) + t.owed);
+  }
+  const thisMonth = receivedInMonth(fees.bills, fees.payments, today.slice(0, 7));
+  const handed = report.classes.reduce((t, c) => t + c.handedDue, 0);
+  const expected = report.classes.reduce((t, c) => t + c.expected, 0);
+  const toMark = report.classes.reduce((t, c) => t + c.toMark, 0);
+  const noCourse = report.classes.filter((c) => !courseOf.get(c.id)).length;
+
+  // One list of everything that waits on the admin, most urgent first; empty lines are left out.
+  const todo: [number, string, string, string][] = [
+    [newRegs, "new course registration", "Place in a class", "/admin/registrations"],
+    [waitingStudents ?? 0, "student waiting for approval", "Review", "/admin/people#waiting-students"],
+    [pending.length, "teacher application", "Review", "#teacher-applications"],
+    [money.overdueBills, "overdue bill", "See fees", "/admin/fees"],
+    [toCheck, "AI mark to check", "Check", "/teacher/review"],
+    [toMark, "hand-in waiting for marking", "See classes", "/admin/report"],
+    [drafts?.length ?? 0, "draft to review", "Open drafts", "/admin/posts?status=draft"],
+    [msgs?.length ?? 0, "new message", "Open inbox", "/admin/messages"],
+    [noCourse, "class with no course set", "Set course", "/admin/classes"],
+  ];
+  const todoNow = todo.filter(([n]) => n > 0);
+
+  const tiles: [string, string, string, string][] = [
+    ["Studied this week", `${studiedWeek}/${ids.length}`, "bg-lime-100", "/admin/progress"],
+    ["Homework handed in", expected ? `${Math.round((handed / expected) * 100)}%` : "No deadlines yet", "bg-sky-100", "/admin/report"],
+    ["Received this month", fees.enabled ? vnd(thisMonth) : "Not on yet", "bg-butter-100", "/admin/fees"],
+    ["Owed (overdue)", fees.enabled ? `${vnd(money.owed)} (${vnd(money.overdue)})` : "Not on yet", money.overdue ? "bg-rose-100" : "bg-white", "/admin/fees"],
+  ];
+  const counts: [string, number, string][] = [
+    ["Students", studentCount ?? 0, "/admin/people?role=student"],
+    ["Teachers", teacherCount ?? 0, "/admin/people?role=teacher"],
+    ["Classes", classCount ?? 0, "/admin/classes"],
+    ["Posts on the website", liveCount ?? 0, "/admin/posts?status=live"],
   ];
 
   const quick: [string, string, string][] = [
@@ -56,41 +105,94 @@ export default async function AdminHome() {
       <div>
         <p className="eyebrow">Aenglish admin</p>
         <h1 className="h1 mt-2">Hello, {first || "admin"}!</h1>
-        <p className="mt-2 text-mute">Here is what needs you today. Use the menu to change anything on the website.</p>
+        <p className="mt-2 text-mute">The whole school today: what waits on you, how classes are doing and the money. The menu has everything else.</p>
       </div>
 
-      <HowToUse role="admin" />
+      <section className="card-pop space-y-3" data-needs-you>
+        <h2 className="h2 text-2xl">{todoNow.length ? "Needs you today" : "Nothing waits on you today"}</h2>
+        {todoNow.length > 0 ? (
+          <ul className="divide-y divide-line">
+            {todoNow.map(([n, what, act, href]) => (
+              <li key={what} className="flex flex-wrap items-center justify-between gap-3 py-2.5">
+                <span className="font-bold">
+                  <span className="mr-2 inline-flex min-w-8 justify-center rounded-full bg-tang-100 px-2 py-0.5 font-display text-lg">{n}</span>
+                  {what}
+                  {n === 1 ? "" : "s"}
+                </span>
+                <Link href={href} className="btn-soft">{act} →</Link>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="text-mute">No registrations, approvals, overdue bills or drafts are waiting.</p>
+        )}
+      </section>
 
-      {(waitingStudents ?? 0) > 0 && (
-        <Link href="/admin/people#waiting-students" className="card-pop flex flex-wrap items-center justify-between gap-3 bg-butter-300 transition hover:-translate-y-0.5">
-          <span className="font-display text-2xl font-bold">
-            {waitingStudents} new {waitingStudents === 1 ? "student is" : "students are"} waiting for your approval
-          </span>
-          <span className="btn btn-white">Review now →</span>
-        </Link>
-      )}
-
-      {newRegs > 0 && (
-        <Link href="/admin/registrations" className="card-pop flex flex-wrap items-center justify-between gap-3 bg-tang-100 transition hover:-translate-y-0.5" data-registrations-banner>
-          <span className="font-display text-2xl font-bold">{newRegs} new course {newRegs === 1 ? "registration" : "registrations"}</span>
-          <span className="btn btn-white">Place in a class →</span>
-        </Link>
-      )}
-      {toCheck > 0 && (
-        <Link href="/teacher/review" className="card-pop flex flex-wrap items-center justify-between gap-3 bg-sky-100 transition hover:-translate-y-0.5" data-review-banner>
-          <span className="font-display text-xl font-bold">{toCheck} AI {toCheck === 1 ? "mark needs" : "marks need"} a teacher&apos;s check</span>
-          <span className="btn btn-white">Check now →</span>
-        </Link>
-      )}
-
-      <div className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6">
-        {stats.map(([label, n, bg, href]) => (
+      <div className="grid grid-cols-2 gap-3 xl:grid-cols-4" data-school-today>
+        {tiles.map(([label, n, bg, href]) => (
           <Link key={label} href={href} className={`rounded-3xl border border-line p-4 transition hover:-translate-y-0.5 ${bg}`}>
             <p className="text-xs font-bold text-mute">{label}</p>
-            <p className="mt-1 font-display text-4xl font-bold">{n}</p>
+            <p className="mt-1 font-display text-2xl font-bold break-words sm:text-3xl">{n}</p>
           </Link>
         ))}
       </div>
+
+      <section className="card space-y-3" data-class-table>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <h2 className="h2 text-2xl">Classes</h2>
+          <div className="flex flex-wrap gap-2">
+            <Link href="/admin/report" className="btn-soft">Full report →</Link>
+            <Link href="/admin/classes" className="btn-soft">Manage →</Link>
+          </div>
+        </div>
+        {report.classes.length === 0 ? (
+          <p className="text-mute">No classes yet. Make one in Classes.</p>
+        ) : (
+          <div className="-mx-2 overflow-x-auto px-2">
+            <table className="w-full min-w-[640px] text-left text-sm">
+              <thead className="text-xs text-mute uppercase">
+                <tr>
+                  <th className="py-2 pr-3">Class</th>
+                  <th className="py-2 pr-3">Course</th>
+                  <th className="py-2 pr-3">Students</th>
+                  <th className="py-2 pr-3">Handed in</th>
+                  <th className="py-2 pr-3">To mark</th>
+                  <th className="py-2 pr-3">Quiet 7 days</th>
+                  <th className="py-2">Owed</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {report.classes.map((c) => {
+                  const course = courseOf.get(c.id);
+                  const owedHere = owedByClass.get(c.id) ?? 0;
+                  return (
+                    <tr key={c.id}>
+                      <td className="py-2 pr-3">
+                        <Link href={`/teacher/classes/${c.id}`} className="font-bold underline-offset-2 hover:underline">{c.name}</Link>
+                        <span className="ml-2 align-middle"><LevelChip level={c.level} /></span>
+                      </td>
+                      <td className="py-2 pr-3">{course ? courseOfLevel(course)?.short ?? course : <Link href="/admin/classes" className="font-bold text-tang-600">Set course</Link>}</td>
+                      <td className="py-2 pr-3">{c.students}</td>
+                      <td className="py-2 pr-3">{c.expected ? `${Math.round((c.handedDue / c.expected) * 100)}%` : "–"}</td>
+                      <td className={`py-2 pr-3 ${c.toMark ? "font-bold" : ""}`}>{c.toMark}</td>
+                      <td className={`py-2 pr-3 ${c.quiet.length ? "font-bold text-tang-600" : ""}`}>{c.quiet.length}</td>
+                      <td className="py-2">{owedHere ? vnd(owedHere) : "–"}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        )}
+        <p className="text-xs text-mute">
+          {counts.map(([label, n, href], i) => (
+            <span key={label}>
+              {i > 0 && " · "}
+              <Link href={href} className="hover:underline">{n} {label.toLowerCase()}</Link>
+            </span>
+          ))}
+        </p>
+      </section>
 
       <section className="card space-y-4">
         <h2 className="h2 text-2xl">Quick actions</h2>
@@ -104,7 +206,7 @@ export default async function AdminHome() {
       </section>
 
       <div className="grid gap-8 xl:grid-cols-2">
-        <section className="card-pop space-y-4">
+        <section className="card space-y-4" id="teacher-applications">
           <h2 className="h2 text-2xl">Teacher applications</h2>
           {pending.length === 0 && <p className="text-mute">No applications waiting.</p>}
           {pending.map((t) => (
@@ -166,6 +268,7 @@ export default async function AdminHome() {
         </ul>
       </section>
       <PointsBoardCard />
+      <HowToUse role="admin" />
     </>
   );
 }

@@ -7,7 +7,7 @@
  * at the end and cannot be edited away.
  */
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
-export const SETTINGS_URL = `${SITE_URL}/student#weekly-email`;
+export const SETTINGS_URL = `${SITE_URL}/student?tab=work#weekly-email`;
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 

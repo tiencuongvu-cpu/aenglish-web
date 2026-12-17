@@ -12,9 +12,9 @@ export const metadata = { title: "My level certificate", robots: { index: false 
 const longDate = (d: string | Date) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Ho_Chi_Minh" });
 
 /**
- * A printable An English level certificate for the signed-in student: their name, their level from
+ * A printable Aenglish level certificate for the signed-in student: their name, their level from
  * the latest level check, the date and what they have done on the site. It is a certificate from
- * An English only, not an exam result.
+ * Aenglish only, not an exam result.
  */
 export default async function Certificate() {
   const { supabase, user, profile } = await requireRole("student");
@@ -62,16 +62,16 @@ export default async function Certificate() {
               <header className="relative flex items-center gap-3">
                 <LogoMark size={52} />
                 <div>
-                  <p className="font-display text-2xl leading-none font-extrabold tracking-tight">An English</p>
+                  <p className="font-display text-2xl leading-none font-extrabold tracking-tight">Aenglish</p>
                   <p className="text-xs font-bold tracking-[0.14em] text-mute uppercase">aenglish.online</p>
                 </div>
               </header>
 
               <div className="relative flex flex-1 flex-col items-center justify-center text-center">
-                <p className="text-xs font-extrabold tracking-[0.22em] text-brand-600 uppercase sm:text-sm">An English level certificate</p>
+                <p className="text-xs font-extrabold tracking-[0.22em] text-brand-600 uppercase sm:text-sm">Aenglish level certificate</p>
                 <p className="mt-3 text-sm text-mute sm:text-base">Awarded to</p>
                 <h1 className="mt-2 font-display text-3xl leading-tight font-bold tracking-tight sm:text-5xl" data-cert-name>{profile.full_name || profile.username}</h1>
-                <p className="mt-3 max-w-xl text-sm text-ink-2 sm:text-base">took the An English level check and is working at</p>
+                <p className="mt-3 max-w-xl text-sm text-ink-2 sm:text-base">took the Aenglish level check and is working at</p>
                 <div className="mt-4 flex items-center gap-4">
                   <span className={`rounded-2xl border-2 border-ink px-5 py-2 font-display text-4xl font-bold text-white sm:text-6xl ${colour.solid}`} data-cert-level>{level}</span>
                   <span className="text-left">
@@ -94,11 +94,11 @@ export default async function Certificate() {
                   <p className="mt-1 border-t-2 border-ink pt-1 text-mute">Date</p>
                 </div>
                 <div className="text-right">
-                  <p className="font-display text-base font-bold sm:text-lg">An English</p>
+                  <p className="font-display text-base font-bold sm:text-lg">Aenglish</p>
                   <p className="mt-1 border-t-2 border-ink pt-1 text-mute">Certificate no. {ref}</p>
                 </div>
                 <p className="col-span-2 text-center text-[10px] leading-snug text-mute sm:text-xs">
-                  Given by An English for learning on aenglish.online. It shows the result of our own level check and is not an exam result or an official qualification.
+                  Given by Aenglish for learning on aenglish.online. It shows the result of our own level check and is not an exam result or an official qualification.
                 </p>
               </footer>
             </article>

@@ -8,6 +8,10 @@ import { createClass } from "./actions";
 import HowToUse from "@/components/HowToUse";
 import PointsBoardCard from "@/components/points/PointsBoardCard";
 import ActionForm from "@/components/ActionForm";
+import { loadStudyStats } from "@/lib/progress/study";
+import { loadFees } from "@/lib/fees-data";
+import { addToTotals, emptyTotals, vnd, vnToday } from "@/lib/fees";
+import { courseOfLevel } from "@/lib/course/catalogue";
 
 export const metadata = { title: "My classes" };
 
@@ -43,6 +47,25 @@ export default async function TeacherHome() {
   const canCreate = profile.role === "admin" || (me as { can_create_classes?: boolean } | null)?.can_create_classes !== false;
 
   const list = classes ?? [];
+  const ids = list.map((c) => c.id);
+  // Who has been quiet for a week, what is overdue and which course each class studies (update 021), for "Needs you today".
+  const [{ data: memberRows }, { data: courseRows }, fees] = await Promise.all([
+    ids.length ? supabase.from("class_members").select("class_id, student_id").in("class_id", ids) : Promise.resolve({ data: [] as { class_id: string; student_id: string }[] }),
+    ids.length ? supabase.from("classes").select("id, course").in("id", ids) : Promise.resolve({ data: [] as { id: string; course: string | null }[] }),
+    loadFees(supabase, { classIds: ids }),
+  ]);
+  const members = (memberRows ?? []) as { class_id: string; student_id: string }[];
+  const courseOf = new Map(((courseRows ?? []) as { id: string; course?: string | null }[]).map((c) => [c.id, c.course ?? null]));
+  const study = await loadStudyStats(supabase, [...new Set(members.map((m) => m.student_id))]);
+  const today = vnToday();
+  const quietIn = (classId: string) =>
+    members.filter((m) => m.class_id === classId && (() => {
+      const last = study.get(m.student_id)?.lastDay;
+      return !last || (Date.parse(today) - Date.parse(last)) / 86_400_000 >= 7;
+    })()).length;
+  const money = emptyTotals();
+  for (const b of fees.bills) addToTotals(money, b, fees.payments, today);
+  const quietTotal = list.reduce((t, c) => t + quietIn(c.id), 0);
   const students = list.reduce((t, c) => t + (c.class_members?.[0]?.count ?? 0), 0);
   const className = new Map(list.map((c) => [c.id, c.name]));
 
@@ -74,28 +97,39 @@ export default async function TeacherHome() {
           </div>
         </div>
 
-        <HowToUse role="teacher" />
-
-        {toCheck > 0 && (
-          <Link href="/teacher/review" className="card-pop flex flex-wrap items-center justify-between gap-3 bg-butter-300 transition hover:-translate-y-0.5" data-review-banner>
-            <span className="font-display text-xl font-bold">{toCheck} AI {toCheck === 1 ? "mark needs" : "marks need"} your check: the two AI examiners disagreed</span>
-            <span className="btn btn-white">Check now →</span>
-          </Link>
-        )}
-
-        <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-          {[
-            ["Classes", list.length, "bg-sky-100"],
-            ["Students", students, "bg-lime-100"],
-            ["Waiting for marking", toMark ?? 0, toMark ? "bg-tang-100" : "bg-white"],
-            ["Tasks set", assignments?.length ?? 0, "bg-lilac-100"],
-          ].map(([label, n, bg]) => (
-            <div key={label as string} className={`rounded-3xl border border-line p-5 ${bg}`}>
-              <p className="text-sm font-bold text-mute">{label}</p>
-              <p className="mt-1 font-display text-4xl font-bold">{n}</p>
-            </div>
-          ))}
-        </div>
+        {(() => {
+          const todo: [number, string, string, string][] = [
+            [toMark ?? 0, "hand-in waiting for marking", "Mark", "#needs-marking"],
+            [toCheck, "AI mark to check (the two AI examiners disagreed)", "Check", "/teacher/review"],
+            [money.overdueBills, "overdue fee bill in your classes", "See fees", "/teacher/fees"],
+            [quietTotal, "student quiet for 7 days or more", "See classes", "#classes"],
+          ];
+          const now = todo.filter(([n]) => n > 0);
+          return (
+            <section className="card-pop space-y-3" data-needs-you>
+              <h2 className="h2 text-2xl">{now.length ? "Needs you today" : "Nothing waits on you today"}</h2>
+              {now.length ? (
+                <ul className="divide-y divide-line">
+                  {now.map(([n, what, act, href]) => (
+                    <li key={what} className="flex flex-wrap items-center justify-between gap-3 py-2.5">
+                      <span className="font-bold">
+                        <span className="mr-2 inline-flex min-w-8 justify-center rounded-full bg-tang-100 px-2 py-0.5 font-display text-lg">{n}</span>
+                        {n === 1 ? what : what.replace(/^(hand-in|AI mark|overdue fee bill|student)/, "$1s")}
+                      </span>
+                      <Link href={href} className="btn-soft">{act} →</Link>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="text-mute">Everything is marked and every student has studied this week. Well done!</p>
+              )}
+              <p className="text-sm text-mute">
+                {list.length} class{list.length === 1 ? "" : "es"} · {students} student{students === 1 ? "" : "s"} · {assignments?.length ?? 0} tasks set
+                {fees.enabled && money.owed ? ` · ${vnd(money.owed)} still to pay` : ""}
+              </p>
+            </section>
+          );
+        })()}
 
         <div className="grid gap-8 lg:grid-cols-[1.6fr_1fr] [&>*]:min-w-0">
           <section className="scroll-mt-24 space-y-4" id="classes">
@@ -118,8 +152,12 @@ export default async function TeacherHome() {
                         </span>
                       )}
                       {c.description && <p className="mt-1 line-clamp-2 text-sm text-mute">{c.description}</p>}
-                      <p className="mt-4 text-sm font-semibold">
+                      <p className="mt-2 text-sm">
+                        <span className="font-bold">Course:</span> {courseOf.get(c.id) ? courseOfLevel(courseOf.get(c.id)!)?.name ?? courseOf.get(c.id) : <span className="text-mute">not set yet</span>}
+                      </p>
+                      <p className="mt-2 text-sm font-semibold">
                         {c.class_members?.[0]?.count ?? 0} students · {c.assignments?.[0]?.count ?? 0} tasks
+                        {quietIn(c.id) > 0 && <span className="text-tang-600"> · {quietIn(c.id)} quiet this week</span>}
                       </p>
                       <div className="mt-2 flex items-center gap-2 text-xs font-bold text-mute">
                         <span className="h-2.5 flex-1 overflow-hidden rounded-full bg-paper-2">
@@ -135,7 +173,7 @@ export default async function TeacherHome() {
             </div>
           </section>
 
-          <section className="card-pop h-fit">
+          <section className="card-pop h-fit scroll-mt-24" id="needs-marking">
             <div className="flex items-center justify-between">
               <h2 className="h2">Needs marking</h2>
               <span className="badge bg-tang-500 text-ink">{toMark ?? 0}</span>
@@ -180,7 +218,8 @@ export default async function TeacherHome() {
             <input className="input" id="description" name="description" placeholder="Schedule, goals of the course…" />
           </div>
         </ActionForm>}
-      <PointsBoardCard />
+        <PointsBoardCard />
+        <HowToUse role="teacher" />
       </main>
     </>
   );

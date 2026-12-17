@@ -5,7 +5,8 @@ import { firstName } from "@/lib/format";
 import HowToUse from "@/components/HowToUse";
 import StudentFees from "@/components/fees/StudentFees";
 import { getSettings } from "@/lib/content/settings";
-import type { Bill, Payment } from "@/lib/fees";
+import { billState, owed, vnd, type Bill, type Payment } from "@/lib/fees";
+import { courseOfLevel } from "@/lib/course/catalogue";
 
 /**
  * A student's progress for their parents, opened from the private link a teacher made (migration 013).
@@ -66,7 +67,7 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
     monthFacts(sid, name, now),
     monthFacts(sid, name, prev),
     db.from("parent_reports").select("period, body, sent_at").eq("student_id", sid).order("period", { ascending: false }).limit(6),
-    db.from("class_members").select("classes(name, level)").eq("student_id", sid),
+    db.from("class_members").select("classes(*)").eq("student_id", sid),
     db.from("fee_records").select("*").eq("student_id", sid).order("created_at", { ascending: false }).limit(50),
     getSettings(),
   ]);
@@ -74,7 +75,17 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
   const bills = feeRes.error ? [] : ((feeRes.data ?? []) as Bill[]);
   const { data: payRows } = bills.length ? await db.from("fee_payments").select("id, fee_id, amount, paid_on, method, note").in("fee_id", bills.map((x) => x.id)) : { data: [] };
   const letter = ((letters ?? []) as { period: string; body: string; sent_at: string | null }[]).find((l) => l.sent_at);
-  const classes = ((cls ?? []) as unknown as { classes: { name: string; level: string } | null }[]).map((c) => c.classes).filter(Boolean) as { name: string; level: string }[];
+  const classes = ((cls ?? []) as unknown as { classes: { name: string; level: string; course?: string | null } | null }[]).map((c) => c.classes).filter(Boolean) as { name: string; level: string; course?: string | null }[];
+  const payments = (payRows ?? []) as Payment[];
+  const open = bills.filter((x) => ["due", "partial", "overdue"].includes(billState(x, payments)));
+  const toPay = open.reduce((t, x) => t + owed(x, payments), 0);
+  const late = open.some((x) => billState(x, payments) === "overdue");
+  const t = a.tasks;
+  const glance: [string, string, string][] = [
+    ["Days studied this month", String(a.studyDays), a.studyDays ? "bg-lime-100" : "bg-white"],
+    ["Homework handed in", t.set ? `${t.handedIn} of ${t.set}` : String(t.handedIn), t.missing ? "bg-butter-100" : "bg-sky-100"],
+    ["Fees", open.length ? `${vnd(toPay)} to pay` : bills.length ? "All paid" : "No bills", late ? "bg-rose-100" : "bg-white"],
+  ];
   const strengths = a.strengths.length ? a.strengths : b.strengths;
   const next = a.nextSteps.length ? a.nextSteps : b.nextSteps;
 
@@ -84,10 +95,27 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
         <header>
           <p className="eyebrow">Aenglish · Progress report</p>
           <h1 className="section-title mt-3">{name}</h1>
-          {classes.length > 0 && <p className="mt-2 text-ink-2">{classes.map((c) => `${c.name} (${c.level})`).join(" · ")}</p>}
+          {classes.length > 0 && (
+            <p className="mt-2 text-ink-2">
+              {classes.map((c) => `${c.name}${c.course && courseOfLevel(c.course) ? `: ${courseOfLevel(c.course)!.name}` : ` (${c.level})`}`).join(" · ")}
+            </p>
+          )}
         </header>
-        <HowToUse role="parent" />
-        <div className="grid gap-6 sm:grid-cols-2">
+        <div className="grid grid-cols-3 gap-3" data-parent-glance>
+          {glance.map(([k, v, bg]) => (
+            <a key={k} href={k === "Fees" && bills.length ? "#fees" : "#months"} className={`rounded-2xl border border-line p-3 sm:p-4 ${bg}`}>
+              <p className="text-xs font-bold text-mute">{k}</p>
+              <p className="mt-1 font-display text-lg font-bold sm:text-2xl">{v}</p>
+            </a>
+          ))}
+        </div>
+        {letter && (
+          <section className="card">
+            <h2 className="h2">Teacher&apos;s letter for {monthName(letter.period)}</h2>
+            <p className="mt-3 text-sm leading-7 whitespace-pre-wrap">{letter.body}</p>
+          </section>
+        )}
+        <div className="grid scroll-mt-6 gap-6 sm:grid-cols-2" id="months">
           <MonthCard f={a} highlight />
           <MonthCard f={b} />
         </div>
@@ -107,13 +135,8 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
             )}
           </section>
         )}
-        {bills.length > 0 && <StudentFees bills={bills} payments={(payRows ?? []) as Payment[]} classNames={{}} points={null} howToPay={settings.fees.howToPay} who={firstName(name)} />}
-        {letter && (
-          <section className="card">
-            <h2 className="h2">Teacher&apos;s letter for {monthName(letter.period)}</h2>
-            <p className="mt-3 text-sm leading-7 whitespace-pre-wrap">{letter.body}</p>
-          </section>
-        )}
+        {bills.length > 0 && <StudentFees bills={bills} payments={payments} classNames={{}} points={null} howToPay={settings.fees.howToPay} who={firstName(name)} />}
+        <HowToUse role="parent" />
         <p className="text-xs text-mute">This page updates every time {firstName(name)} studies. It is private: please do not share the link. Questions? Reply to the teacher&apos;s email or message.</p>
       </div>
     </main>

@@ -382,7 +382,7 @@ function TitleTicker({ items, current, big, onPick, onClose }: { items: { title:
   const list = moving ? [...items, ...items] : items;
 
   return (
-    <div className="tv-scene absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/70 to-transparent px-2 pt-5 pb-2" data-tv-titles>
+    <div className="tv-scene absolute inset-x-0 bottom-0 bg-black/85 backdrop-blur-sm border-t border-paper/15 px-2 pt-1.5 pb-2" data-tv-titles>
       <div className="mb-1 flex items-center justify-between px-0.5">
         <p className={`font-extrabold tracking-wide text-paper uppercase ${big ? "text-[10px]" : "text-[9px]"}`}>Choose a video</p>
         <button type="button" onClick={onClose} className="rounded px-1 text-xs font-bold text-paper/80 hover:text-paper" aria-label="Hide the video list">×</button>

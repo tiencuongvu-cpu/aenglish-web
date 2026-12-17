@@ -7,7 +7,8 @@
 import type { Study } from "@/lib/study";
 import type { TopicId } from "@/lib/topics";
 
-export type Level = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
+/** A1–C2 = Core English. I5, I7, I8 = the Academic IELTS courses Band 5–7, Band 7–8 and Band 8+. */
+export type Level = "A1" | "A2" | "B1" | "B2" | "C1" | "C2" | "I5" | "I7" | "I8";
 
 /** One multiple-choice item. `answer` is the index of the right option. */
 export type Choice = { q: string; options: string[]; answer: number };

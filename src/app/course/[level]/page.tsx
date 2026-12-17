@@ -5,45 +5,51 @@ import LevelChip from "@/components/LevelChip";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import DoneBadge from "@/components/progress/DoneBadge";
-import { COURSE_FRAMEWORK } from "@/lib/course/framework";
-import { COURSE_NAME, coursePath, isLevel, LEVELS, levelItems, unitSlug } from "@/lib/course/online";
+import { planOf } from "@/lib/course/framework";
+import { courseOfLevel, introHref } from "@/lib/course/catalogue";
+import { ALL_LEVELS, courseNameOf, coursePath, IELTS_LEVELS, isIeltsLevel, isLevel, LEVELS, levelItems, levelLabel, unitSlug } from "@/lib/course/online";
 
 export const dynamicParams = false;
-export const generateStaticParams = () => LEVELS.map((l) => ({ level: l.toLowerCase() }));
+export const generateStaticParams = () => ALL_LEVELS.map((l) => ({ level: l.toLowerCase() }));
 
 export async function generateMetadata({ params }: { params: Promise<{ level: string }> }) {
   const lv = (await params).level.toUpperCase();
-  const plan = COURSE_FRAMEWORK.find((l) => l.code === lv);
-  return { title: plan ? `${COURSE_NAME} ${plan.code} ${plan.name}` : COURSE_NAME, description: plan?.aim };
+  const plan = planOf(lv);
+  return { title: plan ? `${courseNameOf(lv)} ${levelLabel(lv)}` : courseNameOf(lv), description: plan?.aim };
 }
 
 export default async function LevelPage({ params }: { params: Promise<{ level: string }> }) {
   const lv = (await params).level.toUpperCase();
   if (!isLevel(lv)) notFound();
-  const plan = COURSE_FRAMEWORK.find((l) => l.code === lv)!;
+  const plan = planOf(lv)!;
   const items = levelItems(lv);
+  const ielts = isIeltsLevel(lv);
+  const COURSE_NAME = courseNameOf(lv);
+  const course = courseOfLevel(lv)!;
+  // A level's book (web reader + PDF) is listed once all its units are written.
+  const hasBook = !ielts || items.every((i) => i.ready);
   return (
     <>
       <SiteHeader />
       <main>
         <header className="border-b border-line bg-white">
           <div className="container-x py-10 sm:py-14">
-            <div className="mb-5">
-              <CourseTabs active="learn" level={lv} />
-            </div>
+            {hasBook && (
+              <div className="mb-5">
+                <CourseTabs active="learn" level={lv} />
+              </div>
+            )}
             <nav className="flex flex-wrap items-center gap-2 text-sm font-semibold text-mute" aria-label="Breadcrumb">
               <Link href="/course" className="text-brand-600 hover:underline">{COURSE_NAME}</Link>
               <span aria-hidden="true">/</span>
-              <span>{lv}</span>
+              <span>{ielts ? plan.name : lv}</span>
             </nav>
             <div className="mt-5 flex flex-wrap items-center gap-2">
               <LevelChip level={lv} />
               <span className="chip bg-paper-2">IELTS {plan.ielts}</span>
               <span className="chip bg-paper-2">{plan.hours}</span>
             </div>
-            <h1 className="h1 mt-4">
-              {lv} {plan.name}
-            </h1>
+            <h1 className="h1 mt-4">{ielts ? `Academic IELTS ${plan.name}` : `${lv} ${plan.name}`}</h1>
             <p className="mt-4 max-w-3xl text-xl leading-8 text-ink-2">{plan.aim}</p>
             <ul className="mt-5 grid max-w-3xl gap-1 text-[15px] text-ink-2 sm:grid-cols-2">
               <li><b>Vocabulary:</b> {plan.newWords}</li>
@@ -52,11 +58,16 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
               <li><b>Speaking:</b> {plan.speaking}</li>
             </ul>
             <div className="mt-6 flex flex-wrap gap-3">
-              <a href={`/course/${lv.toLowerCase()}/book`} className="btn btn-white" download>Download the {lv} book (PDF, members)</a>
-              <a href={`/books/core-${lv.toLowerCase()}`} className="btn-ghost">Read the book online</a>
+              <Link href={introHref(course)} className="btn">Programme, schedule and price</Link>
+              {hasBook && (
+                <>
+                  <a href={`/course/${lv.toLowerCase()}/book`} className="btn btn-white" download>Download the {ielts ? "course" : lv} book (PDF, members)</a>
+                  <a href={ielts ? `/books/course-${lv.toLowerCase()}` : `/books/core-${lv.toLowerCase()}`} className="btn-ghost">Read the book online</a>
+                </>
+              )}
               <div className="flex flex-wrap gap-2">
-                {LEVELS.filter((l) => l !== lv).map((l) => (
-                  <Link key={l} href={`/course/${l.toLowerCase()}`} className="chip bg-paper-2 hover:bg-line">{l}</Link>
+                {(ielts ? IELTS_LEVELS : LEVELS).filter((l) => l !== lv).map((l) => (
+                  <Link key={l} href={`/course/${l.toLowerCase()}`} className="chip bg-paper-2 hover:bg-line">{ielts ? planOf(l)?.name : l}</Link>
                 ))}
               </div>
             </div>

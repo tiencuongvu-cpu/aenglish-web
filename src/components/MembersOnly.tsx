@@ -8,6 +8,7 @@ const WHAT = {
   Speaking: { eyebrow: "IELTS Speaking", opens: "IELTS Speaking opens", title: "Sign in to practise IELTS Speaking" },
   Downloads: { eyebrow: "Downloads", opens: "Downloads open", title: "Sign in to download the books" },
   Books: { eyebrow: "Books", opens: "The books open", title: "Sign in to read our books" },
+  Course: { eyebrow: "Aenglish courses", opens: "Your course opens", title: "Sign in to study your course" },
   Tests: { eyebrow: "IELTS Reading & Listening", opens: "The practice tests open", title: "Sign in to take the IELTS practice tests" },
 } as const;
 
@@ -33,7 +34,7 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
             <h1 className="h1 mt-3">Your account is waiting for approval</h1>
             <p className="mx-auto mt-3 max-w-lg text-ink-2">
               {profile?.status === "rejected"
-                ? `Your sign-up wasn't accepted, so ${skill === "Downloads" ? "downloads aren't" : skill === "Books" ? "the books aren't" : "IELTS practice isn't"} open for this account. Please contact Aenglish if you think this is a mistake.`
+                ? `Your sign-up wasn't accepted, so ${skill === "Downloads" ? "downloads aren't" : skill === "Books" ? "the books aren't" : skill === "Course" ? "the courses aren't" : "IELTS practice isn't"} open for this account. Please contact Aenglish if you think this is a mistake.`
                 : `Your teacher will review your sign-up soon. ${w.opens} as soon as you're approved. Meanwhile, the free lessons are open to everyone.`}
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
@@ -60,14 +61,53 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
                 ? "Part 1, 2 and 3 questions with Band 9 answers to listen to, full mock tests and strict examiner-style marking."
                 : skill === "Tests"
                   ? "Full Academic Reading and Listening tests with natural UK and US voices, instant band scores, an explanation for every answer and a dashboard that tracks your progress."
+                  : skill === "Course"
+                  ? "The course units, reviews and tests are for students who have joined a course. Read each course's programme, schedule and price on the Courses page, then register; your teacher opens the course once you're accepted."
                   : skill === "Books"
                   ? "All our books: the six-book Academic IELTS series aimed at Band 9 (Writing, Speaking, Reading, Listening, Vocabulary, Grammar) and the Core English course books from A1 to C2, to read online or download, with practice and answers."
                   : "Academic IELTS Writing & Speaking: a complete PDF book with every question, plan, Band 9 model and examiner's commentary from the practice bank."}{" "}
-            It&apos;s free: create an account or sign in with the details from your teacher.
+            {skill === "Course" ? "Already registered? Sign in with the details from your teacher." : "It's free: create an account or sign in with the details from your teacher."}
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Link href="/login" className="btn btn-accent btn-lg">Sign in</Link>
-            <Link href="/join" className="btn-ghost btn-lg">Create a free account</Link>
+            {skill === "Course" ? (
+              <Link href="/courses" className="btn-ghost btn-lg">See the courses</Link>
+            ) : (
+              <Link href="/join" className="btn-ghost btn-lg">Create a free account</Link>
+            )}
+          </div>
+        </section>
+      </main>
+      <SiteFooter />
+    </>
+  );
+}
+
+/**
+ * Course units, reviews and tests open only to students on a paid course: an approved member (cô An
+ * accepts the sign-up) who is in a class. Teachers and the admin always see them. The intro pages
+ * (/courses, /courses/[slug]) and each course's programme (/course/[level]) stay open to everyone.
+ */
+export async function courseGate(): Promise<React.ReactElement | null> {
+  const gate = await membersGate("Course");
+  if (gate) return gate;
+  const { supabase, user, profile } = await getSessionProfile();
+  if (!user || profile?.role !== "student") return null;
+  const { count } = await supabase.from("class_members").select("class_id", { count: "exact", head: true }).eq("student_id", user.id);
+  if ((count ?? 0) > 0) return null;
+  return (
+    <>
+      <SiteHeader />
+      <main className="container-x py-12 sm:py-16">
+        <section className="card-pop mx-auto max-w-2xl p-8 text-center">
+          <p className="eyebrow justify-center">Aenglish courses · students on a course</p>
+          <h1 className="h1 mt-3">This course opens when you join a class</h1>
+          <p className="mx-auto mt-3 max-w-lg text-ink-2">
+            Course units open for students who have registered for a course. Once you have registered, your teacher gives you a class code: enter it on your dashboard and the course opens. You can read every course&apos;s programme and schedule now.
+          </p>
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
+            <Link href="/student#join" className="btn btn-accent btn-lg">Enter a class code</Link>
+            <Link href="/courses" className="btn-ghost btn-lg">See the courses</Link>
           </div>
         </section>
       </main>

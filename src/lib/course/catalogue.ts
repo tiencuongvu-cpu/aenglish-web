@@ -1,0 +1,312 @@
+/**
+ * The course catalogue: every course Aenglish sells, with its price, entry level, what it includes and a
+ * day-by-day schedule built from the course framework. Public intro pages (/courses, /courses/[slug]) read
+ * this; the course content itself (/course/[level]/[code]) is for approved members only.
+ * Prices and the spring offer are the owner's (Vu, 15 Dec 2026): Core English 3,000,000đ, Academic IELTS
+ * 6,000,000đ, 30% off for registrations before 31 Dec 2026, up to 20% more off with Aenglish points.
+ */
+import { COURSE_FRAMEWORK, type LevelPlan } from "./framework";
+import { IELTS_FRAMEWORK } from "./framework-ielts";
+import type { Level } from "./types";
+import { levelColor } from "@/lib/format";
+
+export type Series = "core" | "ielts";
+
+export type Course = {
+  slug: string;
+  level: Level;
+  series: Series;
+  name: string; // "Core English B1 Intermediate", "Academic IELTS Band 7–8"
+  short: string; // "B1", "Band 7–8"
+  price: number; // VND
+  weeks: number;
+  classes: number;
+  classMinutes: number;
+  onlineHours: string;
+  entry: string[]; // who can join
+  check: string; // how to check your level
+  next?: string; // slug of the next course
+  plan: LevelPlan;
+};
+
+export const SERIES_NAME: Record<Series, string> = { core: "Aenglish Core English", ielts: "Aenglish Academic IELTS" };
+
+export const PRICE: Record<Series, number> = { core: 3_000_000, ielts: 6_000_000 };
+
+/** Spring offer: 30% off for registrations before the end of 31 Dec 2026 (Hà Nội time). */
+export const OFFER = { pct: 30, ends: "2026-12-31T23:59:59+07:00", label: "31 December 2026", pointsMax: 20 } as const;
+export const offerOpen = (now = new Date()) => now.getTime() <= new Date(OFFER.ends).getTime();
+export const offerPrice = (price: number) => Math.round((price * (100 - OFFER.pct)) / 100 / 1000) * 1000;
+export const vnd = (n: number) => `${n.toLocaleString("en-US")}đ`;
+
+const CORE_ENTRY: Record<string, { entry: string[]; check: string }> = {
+  A1: { entry: ["Complete beginners, or learners who know only a few words.", "Age 12 and up; adults welcome."], check: "No test needed. If you already know some English, take the free level check: A1 is right if it suggests Pre-A1 or A1." },
+  A2: { entry: ["You finished A1, or you can talk about yourself, your family and your day in simple sentences.", "Level check result: A2."], check: "Take the free level check, or finish the A1 end-of-level test." },
+  B1: { entry: ["You finished A2, or you can handle everyday situations and write a short email.", "Level check result: B1, or IELTS around 4.0."], check: "Take the free level check, or finish the A2 end-of-level test." },
+  B2: { entry: ["You finished B1, or you can follow the main points of clear talks and write simple connected texts.", "Level check result: B2, or IELTS around 5.0–5.5."], check: "Take the free level check, or finish the B1 end-of-level test." },
+  C1: { entry: ["You finished B2, or you can follow most talks and write clear, detailed texts.", "Level check result: C1, or IELTS around 6.5."], check: "Take the free level check, or finish the B2 end-of-level test." },
+  C2: { entry: ["You finished C1, or you use English fluently for study or work.", "IELTS around 7.0–7.5, or a C1 certificate."], check: "Take the free level check and a short speaking interview with the teacher." },
+};
+
+const IELTS_ENTRY: Record<string, { entry: string[]; check: string; next?: string }> = {
+  I5: { entry: ["IELTS around 4.5–5.5 (or a B1 to B2 level), aiming at 6.5–7.0.", "You can read a short article and write a paragraph without much help."], check: "Take a free IELTS practice test (Reading and Listening are marked at once) or the level check.", next: "ielts-band-7-8" },
+  I7: { entry: ["IELTS 6.5 overall (or about 6.0 with no skill below 5.5), aiming at 7.5–8.0.", "Or you finished the Band 5–7 course."], check: "Send us a recent IELTS result, or take a free full practice test and a Writing task marked by the site.", next: "ielts-band-8-plus" },
+  I8: { entry: ["IELTS 7.5 overall, or 7.0 with two skills at 7.5 or more, aiming at 8.5–9.0.", "Or you finished the Band 7–8 course."], check: "Send us a recent IELTS result, or take a full practice test; the teacher reviews one Writing task and a short speaking interview." },
+};
+
+const CORE_SLUGS: Level[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
+/** Class length grows with the level, to match the framework's class hours (54 classes a level). */
+const CORE_MINUTES: Record<string, number> = { A1: 90, A2: 90, B1: 90, B2: 100, C1: 100, C2: 110 };
+
+function core(plan: LevelPlan, i: number): Course {
+  const e = CORE_ENTRY[plan.code];
+  return {
+    slug: plan.code.toLowerCase(),
+    level: plan.code,
+    series: "core",
+    name: `Core English ${plan.code} ${plan.name}`,
+    short: plan.code,
+    price: PRICE.core,
+    weeks: 27,
+    classes: 54,
+    classMinutes: CORE_MINUTES[plan.code],
+    onlineHours: "about 2 hours a week",
+    entry: e.entry,
+    check: e.check,
+    next: CORE_SLUGS[i + 1]?.toLowerCase() ?? "ielts-band-7-8",
+    plan,
+  };
+}
+
+const IELTS_SLUG: Record<string, string> = { I5: "ielts-band-5-7", I7: "ielts-band-7-8", I8: "ielts-band-8-plus" };
+
+function ielts(plan: LevelPlan): Course {
+  const e = IELTS_ENTRY[plan.code];
+  return {
+    slug: IELTS_SLUG[plan.code],
+    level: plan.code,
+    series: "ielts",
+    name: `Academic IELTS ${plan.name}`,
+    short: plan.name,
+    price: PRICE.ielts,
+    weeks: 15,
+    classes: 30,
+    classMinutes: 120,
+    onlineHours: "about 4 hours a week",
+    entry: e.entry,
+    check: e.check,
+    next: e.next,
+    plan,
+  };
+}
+
+export const COURSES: Course[] = [...COURSE_FRAMEWORK.map(core), ...IELTS_FRAMEWORK.map(ielts)];
+export const courseBySlug = (slug: string) => COURSES.find((c) => c.slug === slug);
+export const courseOfLevel = (level: string) => COURSES.find((c) => c.level === level.toUpperCase());
+export const learnHref = (c: Course) => `/course/${c.level.toLowerCase()}`;
+export const introHref = (c: Course) => `/courses/${c.slug}`;
+
+/** What every course includes. */
+export function included(c: Course): string[] {
+  const hours = (c.classes * c.classMinutes) / 60;
+  const common = [
+    `${c.classes} live classes of ${c.classMinutes} minutes (${hours} hours) in a small group, over ${c.weeks} weeks`,
+    `Every unit online: ${c.series === "ielts" ? "Reading, Listening, Writing and Speaking with IELTS-style questions" : "the nine parts of each unit"}, marked at once, with your progress saved`,
+    "Writing marked by AI against the IELTS band descriptors, then checked by your teacher",
+    "Listening recordings in natural voices, and Speaking practice with feedback",
+    `The ${c.series === "ielts" ? "course book" : "level book"} to read online and as a PDF to download`,
+    "A homework plan for every day, two reviews and an end-of-course test with a written report",
+  ];
+  if (c.series === "ielts") common.push("Linked practice: the six Academic IELTS books and the full Reading, Listening, Writing and Speaking practice tests");
+  else common.push("From B1 up, each unit links to the Academic IELTS Grammar and Vocabulary books to go further toward Band 9");
+  return common;
+}
+
+// ---------- the schedule ----------
+
+export type DayKind = "class" | "homework" | "test" | "rest";
+export type Day = { day: number; kind: DayKind; title: string; tasks: string[]; minutes: number };
+export type Week = { no: number; title: string; code?: string; kind: "unit" | "review" | "test"; days: Day[] };
+
+const cls = (title: string, tasks: string[], minutes: number): Omit<Day, "day"> => ({ kind: "class", title, tasks, minutes });
+const hw = (title: string, tasks: string[], minutes = 30): Omit<Day, "day"> => ({ kind: "homework", title, tasks, minutes });
+const rest = (tasks: string[] = ["Rest, or catch up on anything you missed this week."]): Omit<Day, "day"> => ({ kind: "rest", title: "Rest day", tasks, minutes: 0 });
+const days = (list: Omit<Day, "day">[]): Day[] => list.map((d, i) => ({ ...d, day: i + 1 }));
+
+function coreUnitWeeks(level: Level, no: number, startWeek: number): Week[] {
+  const m = CORE_MINUTES[level];
+  const p = COURSE_FRAMEWORK.find((l) => l.code === level)!.units.find((u) => u.no === no)!;
+  const code = `${level}-${String(no).padStart(2, "0")}`;
+  const t = `Unit ${no}: ${p.title}`;
+  return [
+    {
+      no: startWeek,
+      title: `${t} (part 1)`,
+      code,
+      kind: "unit",
+      days: days([
+        cls("Class 1: warm-up and reading", [`Warm-up and goals: ${p.theme}`, "Read the text and answer the questions together", "Find the new words in the text"], m),
+        hw("Learn the words", ["Vocabulary: learn the unit's words with their examples", "Vocabulary practice online (marks itself)"]),
+        hw("Read again", ["Read the text again, out loud for 5 minutes", "Reading questions online: check every wrong answer in the text"]),
+        cls("Class 2: vocabulary and grammar", ["Quick word check", `Grammar: ${p.grammar}`, "Notice the grammar in the text, the rules and the common traps"], m),
+        hw("Grammar practice", ["Grammar practice online (marks itself)", "Write 5 true sentences about yourself with the new grammar"]),
+        hw("Pronunciation", [`Pronunciation: ${p.pron}`, "Say the drill lines aloud; record yourself once and listen back"], 20),
+        rest(),
+      ]),
+    },
+    {
+      no: startWeek + 1,
+      title: `${t} (part 2)`,
+      code,
+      kind: "unit",
+      days: days([
+        cls("Class 3: listening and speaking", ["Listening: answer the questions, then listen with the script", "Pronunciation check", "Speaking Part 1 and the Part 2 card in pairs"], m),
+        hw("Listen again", ["Listen to the recording twice more, once with the script", "Listening questions online"]),
+        hw("Speaking", ["Record your Part 2 long turn (1 to 2 minutes)", "Compare it with the model answer and note 3 phrases to use"]),
+        cls("Class 4: writing", [`Writing: ${p.skills}`, "Plan the task together and look at the model", "Speaking Part 3 discussion"], m),
+        hw("Write and hand in", ["Write the unit's writing task", "Hand it in online: the AI marks it, then your teacher checks it"], 45),
+        hw("Language to remember", ["Learn the 'Language to remember' sentences by heart", "Unit review quiz online (marks itself)"], 25),
+        rest(["Rest. Read your teacher's feedback before the next class."]),
+      ]),
+    },
+  ];
+}
+
+function coreCheckWeek(level: Level, kind: "R1" | "R2" | "T", week: number): Week {
+  const m = CORE_MINUTES[level];
+  const code = `${level}-${kind}`;
+  if (kind === "T")
+    return {
+      no: week,
+      title: "End-of-level test",
+      code,
+      kind: "test",
+      days: days([
+        { kind: "test", title: "Test, part 1", tasks: ["Reading test", "Grammar and vocabulary test"], minutes: m },
+        hw("Look back", ["Read your marked test and correct your mistakes", "Re-read the 'Language to remember' pages of the units you found hard"]),
+        hw("Get ready to speak", ["Practise the speaking questions with a friend or record yourself"]),
+        { kind: "test", title: "Test, part 2", tasks: ["Writing task, timed", "Short speaking test with the teacher"], minutes: m },
+        hw("Your report", ["Read your end-of-level report: scores, strengths and what to work on next"], 20),
+        hw("Next step", ["Talk to the teacher about your next course"], 15),
+        rest(["Rest. Well done on finishing the level."]),
+      ]),
+    };
+  const covers = kind === "R1" ? "Units 1–6" : "Units 7–12";
+  return {
+    no: week,
+    title: `Review ${kind === "R1" ? 1 : 2}: ${covers}`,
+    code,
+    kind: "review",
+    days: days([
+      cls("Review class 1", [`Reading and language review: ${covers}`, "Look again at the mistakes you made most often"], m),
+      hw("Review online", ["Review exercises online (marks itself)", "Learn again any words you forgot"]),
+      hw("Fix your writing", ["Re-read your marked writing from these units and rewrite one paragraph"]),
+      cls("Review class 2", ["Speaking review in pairs", "Writing task in class, timed"], m),
+      hw("Self-check", ["Fill in the self-check: what you can do now and what to practise"], 20),
+      hw("Catch up", ["Finish any unit you did not complete online"], 30),
+      rest(),
+    ]),
+  };
+}
+
+function ieltsUnitWeek(level: Level, no: number, week: number): Week {
+  const p = IELTS_FRAMEWORK.find((l) => l.code === level)!.units.find((u) => u.no === no)!;
+  const code = `${level}-${String(no).padStart(2, "0")}`;
+  const parts = Object.fromEntries(
+    (p.ielts ?? "").split("·").map((s) => {
+      const t = s.trim().replace(/^Full practice:\s*/i, "");
+      const k = /^Reading/i.test(t) ? "r" : /^Listening/i.test(t) ? "l" : /^(Task|Writing)/i.test(t) ? "w" : /^Speaking/i.test(t) ? "s" : "x";
+      return [k, t];
+    }),
+  ) as Record<string, string>;
+  return {
+    no: week,
+    title: `Unit ${no}: ${p.title}`,
+    code,
+    kind: "unit",
+    days: days([
+      cls("Class 1: reading and vocabulary", [`Warm-up: ${p.theme}`, `${parts.r ?? "Reading"}: the strategy, then the passage against the clock`, `Vocabulary: ${p.vocab}`], 120),
+      hw("Words and grammar", ["Vocabulary practice online", `Grammar: ${p.grammar}, practice online`], 40),
+      hw("Reading practice", ["The linked passage from the practice tests, timed (20 minutes)", "Read the linked chapter of the Academic IELTS Reading book"], 45),
+      cls("Class 2: listening and speaking", [`${parts.l ?? "Listening"}: predict, listen, check with the script`, `Pronunciation: ${p.pron}`, `${parts.s ?? "Speaking"} in pairs, then a short run through Parts 1 to 3`], 120),
+      hw("Writing", [`${parts.w ?? "Writing"}: write it in the exam time`, "Hand in online: the AI marks it to the band descriptors, then your teacher checks it"], 60),
+      hw("Listening and speaking practice", ["The linked Listening part from the practice tests", "Record your Part 2 long turn and compare it with the model"], 40),
+      { kind: "homework", title: "Unit review", tasks: ["Unit review quiz online (15 minutes)", "Learn the 'Language to remember' sentences"], minutes: 20 },
+    ]),
+  };
+}
+
+function ieltsCheckWeek(level: Level, kind: "R1" | "R2" | "T", week: number): Week {
+  const code = `${level}-${kind}`;
+  if (kind === "T")
+    return {
+      no: week,
+      title: "End-of-course test and full mock test",
+      code,
+      kind: "test",
+      days: days([
+        { kind: "test", title: "Course test", tasks: ["Reading passage and questions", "Grammar and vocabulary", "Writing Task 2, timed"], minutes: 120 },
+        hw("Full mock: Listening and Reading", ["A full Listening test (30 minutes) and a full Reading test (60 minutes) online, timed"], 90),
+        hw("Full mock: Writing", ["Task 1 (20 minutes) and Task 2 (40 minutes), handed in for marking"], 60),
+        { kind: "test", title: "Speaking test", tasks: ["A full Speaking test with the teacher, Parts 1 to 3"], minutes: 120 },
+        hw("Your report", ["Read your band report for each skill and the teacher's plan for your exam"], 30),
+        hw("Exam plan", ["Book your exam date, or plan the next course with the teacher"], 15),
+        rest(["Rest. Well done on finishing the course."]),
+      ]),
+    };
+  const covers = kind === "R1" ? "Units 1–6" : "Units 7–12";
+  return {
+    no: week,
+    title: `Review ${kind === "R1" ? 1 : 2}: ${covers}`,
+    code,
+    kind: "review",
+    days: days([
+      cls("Review class 1", [`Reading passage, timed, with the question types of ${covers}`, "Grammar and vocabulary review"], 120),
+      hw("Review online", ["Review exercises online (marks itself)"], 40),
+      hw("Mini mock: Listening", ["Two Listening parts from the practice tests, timed"], 40),
+      cls("Review class 2", ["Speaking: a full test in pairs, with feedback", "Writing Task 2, timed"], 120),
+      hw("Rewrite", ["Rewrite your Task 2 using the teacher's feedback"], 45),
+      hw("Self-check", ["Fill in the self-check: your band in each skill and your next targets"], 20),
+      rest(),
+    ]),
+  };
+}
+
+const scheduleCache = new Map<string, Week[]>();
+
+/** The whole course, week by week and day by day. */
+export function schedule(c: Course): Week[] {
+  if (scheduleCache.has(c.slug)) return scheduleCache.get(c.slug)!;
+  const out: Week[] = [];
+  if (c.series === "core") {
+    let w = 1;
+    for (let n = 1; n <= 6; n++) { out.push(...coreUnitWeeks(c.level, n, w)); w += 2; }
+    out.push(coreCheckWeek(c.level, "R1", w++));
+    for (let n = 7; n <= 12; n++) { out.push(...coreUnitWeeks(c.level, n, w)); w += 2; }
+    out.push(coreCheckWeek(c.level, "R2", w++));
+    out.push(coreCheckWeek(c.level, "T", w++));
+  } else {
+    let w = 1;
+    for (let n = 1; n <= 6; n++) out.push(ieltsUnitWeek(c.level, n, w++));
+    out.push(ieltsCheckWeek(c.level, "R1", w++));
+    for (let n = 7; n <= 12; n++) out.push(ieltsUnitWeek(c.level, n, w++));
+    out.push(ieltsCheckWeek(c.level, "R2", w++));
+    out.push(ieltsCheckWeek(c.level, "T", w++));
+  }
+  scheduleCache.set(c.slug, out);
+  return out;
+}
+
+/** Minutes of homework a week, on average, from the schedule. */
+export function homeworkPerWeek(c: Course): number {
+  const s = schedule(c);
+  const total = s.reduce((n, w) => n + w.days.filter((d) => d.kind === "homework").reduce((m, d) => m + d.minutes, 0), 0);
+  return Math.round(total / s.length / 5) * 5;
+}
+
+/** Card colours: Core English uses the level colours; the IELTS courses have their own. */
+export function courseColor(c: Course): { solid: string; soft: string; text: string } {
+  if (c.series === "ielts")
+    return ({ I5: { solid: "bg-brand-600", soft: "bg-brand-50", text: "text-brand-700" }, I7: { solid: "bg-lv-c1", soft: "bg-rose-100", text: "text-rose-500" }, I8: { solid: "bg-ink", soft: "bg-paper-2", text: "text-ink" } } as Record<string, { solid: string; soft: string; text: string }>)[c.level];
+  return levelColor(c.level);
+}

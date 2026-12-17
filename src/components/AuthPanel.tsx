@@ -71,6 +71,19 @@ export default function AuthPanel({ role, notice }: { role: "student" | "teacher
               />
             </div>
           )}
+          {role === "teacher" && (
+            <div>
+              <label className="label" htmlFor="cv">Your CV (optional)</label>
+              <input
+                className="input py-2 file:mr-3 file:rounded-full file:border-0 file:bg-lilac-300 file:px-3 file:py-1 file:font-bold"
+                id="cv"
+                name="cv"
+                type="file"
+                accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+              />
+              <p className="mt-1 text-xs text-mute">PDF or Word, up to 5 MB. Only cô An sees it. You can also send it later.</p>
+            </div>
+          )}
           {regState?.error && <p className="rounded-xl bg-rose-100 px-3 py-2 text-sm font-semibold text-rose-500">{regState.error}</p>}
           <button className="btn btn-accent w-full py-3" disabled={regPending}>
             {regPending ? "Sending…" : role === "student" ? "Create my student account" : "Send my application"}

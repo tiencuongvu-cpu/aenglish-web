@@ -68,7 +68,7 @@ export const WEEKLY_LOOP = [
 export const FAQ = [
   {
     q: "What level do I need to start?",
-    a: "Any level. Core English runs at all six CEFR levels, from A1 (Beginner) to C2 (Proficiency), and Academic IELTS has three courses: Band 5–7, Band 7–8 and Band 8+. Not sure where you are? Take the free 5-minute level check and we will suggest a course.",
+    a: "Any level. Core English runs at all six CEFR levels, from A1 (Beginner) to C2 (Proficiency), and Academic IELTS has three courses: Band 5–7, Band 7–8 and Band 8+. Not sure where you are? Take a free level check and we will suggest a course.",
   },
   {
     q: "Is Aenglish an official Cambridge or IELTS centre?",

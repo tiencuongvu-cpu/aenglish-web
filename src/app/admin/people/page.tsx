@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { cvOwners } from "@/lib/teacher-cv";
 import { latestPlacements, placementLine, type PlacementRow } from "@/lib/placement/store";
 import { resultHref } from "@/lib/placement/types";
 import { requireRole } from "@/lib/auth";
@@ -38,6 +39,7 @@ export default async function People({ searchParams }: { searchParams: Promise<{
     if (m.classes) classesOf.set(m.student_id, [...(classesOf.get(m.student_id) ?? []), m.classes.name]);
   }
   const pending = people.filter((p) => p.role === "teacher" && p.status === "pending");
+  const withCv = pending.length ? await cvOwners(pending.map((t) => t.id)) : new Set<string>();
   const waitingStudents = people.filter((p) => p.role === "student" && p.status === "pending");
   // For waiting students, together: class choices, level checks taken while waiting (they help to pick the right class) and emails.
   const [classOptions, levelOf, emailPairs] = waitingStudents.length
@@ -88,7 +90,14 @@ export default async function People({ searchParams }: { searchParams: Promise<{
           <h2 className="h2 text-2xl">Teachers waiting for approval</h2>
           {pending.map((t) => (
             <div key={t.id} className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-paper p-3">
-              <Link href={`/admin/people/${t.id}`} className="font-bold hover:underline">{t.full_name}</Link>
+              <span className="flex flex-wrap items-center gap-2">
+                <Link href={`/admin/people/${t.id}`} className="font-bold hover:underline">{t.full_name}</Link>
+                {withCv.has(t.id) ? (
+                  <a href={`/admin/people/${t.id}/cv`} className="chip bg-lilac-300">CV</a>
+                ) : (
+                  <span className="text-xs text-mute">no CV</span>
+                )}
+              </span>
               <div className="flex gap-2">
                 <ActionForm action={setTeacherStatus.bind(null, t.id, "active")}><button className="btn btn-lime min-h-9 px-4">Approve</button></ActionForm>
                 <ActionForm action={setTeacherStatus.bind(null, t.id, "rejected")}><button className="btn-soft">Decline</button></ActionForm>

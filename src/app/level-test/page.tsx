@@ -65,7 +65,7 @@ export default async function LevelChecks() {
           </div>
 
           <p className="mt-6 text-sm text-ink-2">
-            Not sure which? If you are aiming at an IELTS score and can read a newspaper article in English, take the IELTS check. Otherwise start with the English check: it tells you when you are ready for IELTS. In a hurry? Try the <Link href="/level-test/quick" className="font-bold underline">5-minute quick guess</Link>.
+            Not sure which? If you are aiming at an IELTS score and can read a newspaper article in English, take the IELTS check. Otherwise start with the English check: it tells you when you are ready for IELTS. In a hurry? Try the <Link href="/level-test/quick" className="font-bold underline">quick level guess</Link>.
           </p>
 
           {mine.length > 0 && (

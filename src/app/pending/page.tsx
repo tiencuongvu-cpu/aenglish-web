@@ -3,11 +3,13 @@ import { redirect } from "next/navigation";
 import EmailReminderCard from "@/components/EmailReminderCard";
 import Logo from "@/components/Logo";
 import LevelSync from "@/components/progress/LevelSync";
+import CvUpload from "@/components/teacher/CvUpload";
 import { signOut } from "@/app/auth/actions";
 import { getSessionProfile, homeFor } from "@/lib/auth";
 import { firstName } from "@/lib/format";
 import { placementLine, placementsOf } from "@/lib/placement/store";
 import { resultHref } from "@/lib/placement/types";
+import { findCv } from "@/lib/teacher-cv";
 
 export const metadata = { title: "Waiting for approval" };
 
@@ -17,6 +19,7 @@ export default async function PendingPage() {
   if (profile.status === "active" || (profile.role === "student" && profile.status === "pending")) redirect(homeFor(profile));
   const rejected = profile.status === "rejected";
   const student = profile.role === "student";
+  const hasCv = !student && !rejected ? !!(await findCv(profile.id)) : false;
   const placed = student && !rejected ? (await placementsOf(supabase, profile.id, 5)).find((r) => r.result) ?? null : null;
   return (
     <main className="dot-grid flex min-h-screen flex-col items-center justify-center gap-6 px-4 py-10">
@@ -56,6 +59,7 @@ export default async function PendingPage() {
             <LevelSync />
           </p>
         )}
+        {!rejected && !student && <CvUpload has={hasCv} />}
         {rejected && <p><Link href="/contact" className="font-bold text-brand-700 underline">Contact Aenglish</Link></p>}
         <div className="flex flex-wrap justify-center gap-3">
           <Link href="/" className="btn-ghost">Back to home</Link>

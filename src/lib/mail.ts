@@ -59,6 +59,21 @@ export async function notifyNewStudent(s: { id: string; full_name: string; email
   return sendMail(approvalEmail(), subject, text, html);
 }
 
+/** Tell the admin a teacher has applied (with or without a CV). */
+export async function notifyNewTeacher(t: { id: string; full_name: string; email: string; cv: boolean; later?: boolean }) {
+  const link = `${SITE}/admin/people/${t.id}`;
+  const subject = t.later ? `CV sent by teacher applicant: ${t.full_name}` : `New teacher application: ${t.full_name}`;
+  const cvLine = t.cv ? "They sent a CV: open it from their page." : "They didn't send a CV.";
+  const text = `${t.full_name} (${t.email}) has applied to teach on Aenglish. ${cvLine}\n\nReview the application, then approve or decline:\n${link}`;
+  const html = layout(
+    "A new teacher has applied",
+    `<p><b>${esc(t.full_name)}</b> (${esc(t.email)}) has applied to teach on Aenglish.</p>
+<p>${t.cv ? "They sent a CV. You can open it from their page in Admin &gt; People." : "They didn't send a CV."}</p>`,
+    ["Review this application", link],
+  );
+  return sendMail(approvalEmail(), subject, text, html);
+}
+
 /** Tell the student the result (only for students who signed up with a real email). */
 export async function notifyStudentDecision(s: { full_name: string; email: string }, approved: boolean, className?: string) {
   if (!s.email || s.email.endsWith(`@${process.env.STUDENT_EMAIL_DOMAIN || "students.aenglish.online"}`)) return { sent: false as const };

@@ -6,8 +6,9 @@ import { createClient } from "@/lib/supabase/server";
 import { homeFor, loginToEmail, type Profile } from "@/lib/auth";
 import { FX_PROFILES } from "@/lib/demo/fixtures";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
-import { notifyNewStudent } from "@/lib/mail";
+import { notifyNewStudent, notifyNewTeacher } from "@/lib/mail";
 import { allow, allowForm, HOUR, MINUTE, visitorIp } from "@/lib/ops/rate-limit";
+import { checkCv, hasCv, saveCv } from "@/lib/teacher-cv";
 
 export type AuthState = { error?: string; ok?: string } | undefined;
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
@@ -55,6 +56,10 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
   if (role === "teacher" && bio.length < 20) {
     return { error: "Please tell us about your qualifications and teaching experience (at least 20 characters) so the admin can review your application." };
   }
+  // Optional CV (teachers only): checked before the account is made, so a bad file never leaves half an application.
+  const cvFile = role === "teacher" ? formData.get("cv") : null;
+  const cv = hasCv(cvFile) ? await checkCv(cvFile) : null;
+  if (cv && "error" in cv) return { error: cv.error };
   if (DEMO) return { ok: "Demo mode: accounts are not created. Sign in with a demo account instead." };
   if (!(await allowForm("signup", 5, HOUR))) return { error: "Too many new accounts from this connection. Please try again in an hour." };
 
@@ -77,6 +82,11 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
   // New students wait for the teacher: email her a request (skipped if the email already had an account).
   if (role === "student" && data.user && (data.user.identities?.length ?? 0) > 0) {
     await notifyNewStudent({ id: data.user.id, full_name, email });
+  }
+  // New teachers: save the CV (private, admin only) and tell the admin.
+  if (role === "teacher" && data.user && (data.user.identities?.length ?? 0) > 0) {
+    const saved = cv ? await saveCv(data.user.id, cv) : false;
+    await notifyNewTeacher({ id: data.user.id, full_name, email, cv: saved });
   }
   // Students go straight to the free part of their dashboard while they wait; teachers wait on /pending.
   if (data.session) redirect(role === "student" ? "/student" : "/pending");
@@ -105,4 +115,22 @@ export async function signOut() {
   const supabase = await createClient();
   await supabase.auth.signOut();
   redirect("/");
+}
+
+/** A teacher who already applied sends or replaces their CV from the waiting page. */
+export async function uploadMyCv(_prev: AuthState, formData: FormData): Promise<AuthState> {
+  const supabase = await createClient();
+  const { data: { user } } = await supabase.auth.getUser();
+  if (!user) return { error: "Please sign in again." };
+  const { data: p } = await supabase.from("profiles").select("role, full_name").eq("id", user.id).maybeSingle();
+  if (p?.role !== "teacher") return { error: "Only teacher applicants can send a CV here." };
+  const file = formData.get("cv");
+  if (!hasCv(file)) return { error: "Please choose your CV file first." };
+  if (!(await allowForm("cv", 5, HOUR))) return { error: "Too many uploads from this connection. Please try again in an hour." };
+  const cv = await checkCv(file);
+  if ("error" in cv) return { error: cv.error };
+  if (DEMO) return { ok: "Demo mode: your CV was checked but not saved." };
+  if (!(await saveCv(user.id, cv))) return { error: "We couldn't save your CV just now. Please try again later." };
+  await notifyNewTeacher({ id: user.id, full_name: p.full_name ?? "A teacher", email: user.email ?? "", cv: true, later: true });
+  return { ok: "Thank you! Your CV is with cô An now." };
 }

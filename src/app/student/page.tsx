@@ -44,6 +44,7 @@ import { getPricing } from "@/lib/course/pricing-server";
 import { courseOfLevel } from "@/lib/course/catalogue";
 import { CourseNudge, NewForYou, newLessons } from "@/components/student/NewForYou";
 import PickedForYou from "@/components/student/PickedForYou";
+import ClassCourseMaterials from "@/components/classes/ClassCourseMaterials";
 import { recommend } from "@/lib/recommend";
 
 export const metadata = { title: "My dashboard" };
@@ -286,10 +287,17 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                       {myCourses.length > 1 && <Link href={`/student?tab=today&course=${c.code}`} className="btn-ghost">Only this course</Link>}
                       {c.status.eligible && <Link href={`/course/${c.code.toLowerCase()}/certificate`} className="btn-ghost">🎓 Certificate</Link>}
                     </div>
+                    <a href={`#materials-${c.code.toLowerCase()}`} className="mt-3 inline-block text-sm font-bold text-brand-600 hover:underline">All materials for this course ↓</a>
                   </div>
                 ))}
               </div>
             )}
+            {tab === "today" && courseCards.filter((c) => !courseFilter || c.code === courseFilter).map((c) => (
+              <details key={`m-${c.code}`} id={`materials-${c.code.toLowerCase()}`} className="scroll-mt-24 rounded-3xl border border-line bg-white" data-student-materials={c.code}>
+                <summary className="cursor-pointer p-4 font-bold">📚 All materials for {courseOfLevel(c.code)?.name ?? c.code}: units, Listening, books, practice</summary>
+                <ClassCourseMaterials course={c.code} teacher={false} className="border-0 shadow-none" />
+              </details>
+            ))}
           </section>
         )}
 

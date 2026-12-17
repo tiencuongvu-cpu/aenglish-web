@@ -31,8 +31,11 @@ export function examinerProviders(geminiEnv?: string, groqEnv?: string): ExProvi
   const groq = groqKey();
   if (groq) {
     out.push({ name: "groq", base: groqBase(), key: groq, model: groqEnv || "openai/gpt-oss-120b" });
-    const second = process.env.EXAMINER_SECOND_MODEL ?? "moonshotai/kimi-k2-instruct-0905";
-    if (second && second !== "0") out.push({ name: "groq", base: groqBase(), key: groq, model: second, second: true });
+    // Second-opinion models, tried in order (a comma list in EXAMINER_SECOND_MODEL; "0" turns it off).
+    // Each has its own free per-minute limit; both take the ~7K-token scoring request.
+    const second = process.env.EXAMINER_SECOND_MODEL ?? "moonshotai/kimi-k2-instruct-0905,llama-3.3-70b-versatile";
+    if (second !== "0")
+      for (const m of second.split(",").map((x) => x.trim()).filter(Boolean)) out.push({ name: "groq", base: groqBase(), key: groq, model: m, second: true });
   }
   return out;
 }
@@ -104,11 +107,11 @@ export async function callJson(p: ExProvider, system: string, user: string, opts
 }
 
 /** Try providers in order; the first good answer wins. Throws with every reason if none answers. */
-export async function firstAnswer<T>(list: ExProvider[], run: (p: ExProvider) => Promise<T>): Promise<{ value: T; provider: ExProvider }> {
+export async function firstAnswer<T>(list: ExProvider[], run: (p: ExProvider) => Promise<T>): Promise<{ value: T; provider: ExProvider; errors: string[] }> {
   const errors: string[] = [];
   for (const p of list) {
     try {
-      return { value: await run(p), provider: p };
+      return { value: await run(p), provider: p, errors };
     } catch (e) {
       errors.push((e as Error).message);
       console.error("AI examiner:", (e as Error).message);
@@ -120,6 +123,8 @@ export async function firstAnswer<T>(list: ExProvider[], run: (p: ExProvider) =>
 export type MarkCheck = {
   /** Each examiner's bands, first one first. */
   marks: { model: string; bands: Record<string, number>; overall: number }[];
+  /** Why a model did not answer (busy, error), so the calibration page can show it. */
+  notes?: string[];
   /** Both examiners agreed within half a band overall and one band on every criterion. */
   agreed: boolean;
   /** The examiners differed a lot: a teacher should look at this mark. */

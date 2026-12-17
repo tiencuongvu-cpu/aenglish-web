@@ -167,15 +167,19 @@ export async function aiScoreEssay(p: WritingPrompt, essay: string, minutes: num
   const system = scoringPrompt(p.task);
   const user = userPrompt(p, essay, minutes);
   const first = await firstAnswer(all.filter((x) => !x.second), (x) => scoreWith(x, system, user, !!opts.wait));
+  const notes = [...first.errors];
   let second: Awaited<ReturnType<typeof scoreWith>> | null = null;
   if (opts.second !== false) {
     const others = all.filter((x) => label(x) !== label(first.provider));
     // Prefer a model in another per-minute bucket; the same Groq model would have to wait a minute.
     others.sort((a, b) => Number(a.name === first.provider.name && !a.second) - Number(b.name === first.provider.name && !b.second));
     try {
-      second = (await firstAnswer(others, (x) => scoreWith(x, system, user, !!opts.wait))).value;
-    } catch {
+      const r = await firstAnswer(others, (x) => scoreWith(x, system, user, !!opts.wait));
+      second = r.value;
+      notes.push(...r.errors);
+    } catch (e) {
       second = null;
+      notes.push(...(e as Error).message.split(" | "));
     }
   }
   const a = first.value;
@@ -183,7 +187,7 @@ export async function aiScoreEssay(p: WritingPrompt, essay: string, minutes: num
   const marks = [{ model: a.model, bands: a.bands, overall: taskBand(a.bands)! }, ...(second ? [{ model: second.model, bands: second.bands, overall: taskBand(second.bands)! }] : [])];
   // The explanation comes from the examiner whose bands were kept (the first, unless the combined band differs).
   const detail = Object.fromEntries(CRITERIA.map((k) => [k, second && c.bands[k] === second.bands[k] && c.bands[k] !== a.bands[k] ? second.detail[k] : a.detail[k]])) as ScoreDetail;
-  return { bands: c.bands, overall: taskBand(c.bands)!, check: { marks, agreed: c.agreed, review: c.review }, detail };
+  return { bands: c.bands, overall: taskBand(c.bands)!, check: { marks, agreed: c.agreed, review: c.review, ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) }, detail };
 }
 
 export function userPrompt(p: WritingPrompt, essay: string, minutes: number | null) {

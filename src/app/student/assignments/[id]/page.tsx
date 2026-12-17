@@ -1,6 +1,7 @@
 import { createClient } from "@/lib/supabase/server";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
+import { PARENT_GATE_URL, parentGate } from "@/lib/parent-details";
 import AppHeader from "@/components/AppHeader";
 import SubmissionForm from "@/components/SubmissionForm";
 import { requireRole } from "@/lib/auth";
@@ -22,6 +23,7 @@ export default async function StudentAssignment({ params }: { params: Promise<{ 
 
   const { data: a } = await supabase.from("assignments").select("*").eq("id", id).single();
   if (!a) notFound();
+  if (await parentGate(supabase, user.id, (a as { class_id: string }).class_id)) redirect(PARENT_GATE_URL);
   const { data: sub } = await supabase.from("submissions").select("*").eq("assignment_id", id).eq("student_id", user.id).maybeSingle();
 
   const steps = [

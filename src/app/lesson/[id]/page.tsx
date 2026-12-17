@@ -6,6 +6,7 @@ import NoteText from "@/components/notes/NoteText";
 import NotesEditor from "@/components/notes/NotesEditor";
 import { getSessionProfile } from "@/lib/auth";
 import { joinLink, lessonFor } from "@/lib/class-lesson";
+import { PARENT_GATE_URL, parentGate } from "@/lib/parent-details";
 import {
   LATE_AFTER_MIN,
   lessonState,
@@ -49,6 +50,8 @@ export default async function LessonPage({
   const access = await lessonFor(supabase, user.id, id);
   if (!access) notFound();
   const { lesson, className } = access;
+  // Paid class, under 18 or no date of birth yet: parent details first (Vu, 17 Dec 2026).
+  if (access.student && !access.classRole && (await parentGate(supabase, user.id, lesson.class_id))) redirect(PARENT_GATE_URL);
   const teacher = !!access.classRole;
   const now = Date.now();
   const state = lessonState(lesson, now);

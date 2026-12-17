@@ -56,14 +56,15 @@ POOL = {
     ("UK", "M"): ["bm_george", "bm_fable", "bm_lewis"],
 }
 UK_WORDS = ("british", "australian", "irish", "nigerian", "indian", "italian", "english teacher")
-# Words a minute for each level: slow and clear at A1, close to IELTS pace from B2.
+# Words a minute for each level: slow and clear at A1 to B1, then the reference pace below.
 # Kokoro starts to drag its vowels below about 0.7, so the slowest levels stop a little above that and get longer pauses.
 FLOOR = {"A1": 0.66, "A2": 0.7}
+# B2 and above, the Academic IELTS courses and the Listening book: the site's reference pace, the Aenglish TV 60-second
+# intro (bf_emma at speed 0.85, about 173 words a minute while speaking). Vu, 17 Dec 2026: that voice and speed everywhere.
+REFERENCE_WPM = 173
 TARGET_WPM = {"A1": 120, "A2": 132, "B1": 145,
-              # B2 and above: natural speed (17 Dec 2026), rising to the IELTS test pace at C2.
-              "B2": 172, "C1": 182, "C2": 190,
-              # Academic IELTS courses: the pace of the IELTS practice tests (about 195 words a minute while speaking), a touch gentler in Band 5–7.
-              "I5": 185, "I7": 195, "I8": 195}
+              "B2": REFERENCE_WPM, "C1": REFERENCE_WPM, "C2": REFERENCE_WPM,
+              "I5": REFERENCE_WPM, "I7": REFERENCE_WPM, "I8": REFERENCE_WPM}
 
 def cast(speakers):
     used, out = set(), {}

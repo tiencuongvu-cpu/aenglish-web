@@ -196,6 +196,7 @@ export default function HomeTV({ videos, offerEnds, autoplay }: { videos: TvVide
   const S = scenes[scene];
   const playingItem = item === 0 ? null : videos[item - 1];
   const big = box.w >= 340;
+  const huge = box.w >= 460;
 
   return (
     <section
@@ -232,7 +233,7 @@ export default function HomeTV({ videos, offerEnds, autoplay }: { videos: TvVide
             <div key={`${offer}-${scene}`} className={`tv-scene absolute inset-0 flex flex-col items-center justify-center px-4 text-center ${BG[S.color] ?? BG.brand}`}>
               <span className="tv-pop absolute top-2 left-2 rounded-md bg-ink/85 px-1.5 py-0.5 font-display text-[10px] font-bold text-paper">Aenglish</span>
               <span className={`tv-bounce ${big ? "text-5xl" : "text-3xl"}`} aria-hidden="true">{S.icon}</span>
-              <p className={`tv-rise mt-1 font-display font-black leading-tight ${big ? "text-2xl" : "text-base"}`}>{S.title}</p>
+              <p className={`tv-rise mt-1 font-display font-black leading-tight ${huge ? "text-2xl" : big ? "text-xl" : "text-base"}`}>{S.title}</p>
               <ul className="mt-2 flex flex-wrap justify-center gap-1">
                 {S.chips.map((c, i) => (
                   <li key={c} className={`tv-chip rounded-full border-2 border-ink bg-white px-2 py-0.5 font-bold text-ink ${big ? "text-xs" : "text-[10px]"}`} style={{ animationDelay: `${0.5 + i * 0.35}s` }}>
@@ -240,7 +241,6 @@ export default function HomeTV({ videos, offerEnds, autoplay }: { videos: TvVide
                   </li>
                 ))}
               </ul>
-              {cc && <p className={`absolute inset-x-2 bottom-2 rounded-md bg-ink/80 px-2 py-1 leading-snug text-paper ${big ? "text-xs" : "text-[10px]"}`}>{S.say}</p>}
               {!playing && time === 0 && (
                 <button type="button" onClick={play} className="absolute inset-0 flex items-center justify-center bg-ink/30" aria-label="Play the Aenglish intro">
                   <span className="flex h-14 w-14 items-center justify-center rounded-full border-2 border-ink bg-tang-400 text-2xl text-ink shadow-[3px_3px_0_0_var(--color-ink)]">▶</span>
@@ -262,6 +262,13 @@ export default function HomeTV({ videos, offerEnds, autoplay }: { videos: TvVide
             )
           )}
         </div>
+
+        {/* Words of the intro, under the picture like subtitles, so they never cover it. */}
+        {item === 0 && cc && (
+          <p aria-live="off" className={`mt-1.5 min-h-[2.6rem] rounded-md bg-paper/10 px-2 py-1 text-center leading-snug text-paper ${big ? "text-xs" : "text-[10px]"}`}>
+            {S.say}
+          </p>
+        )}
 
         {/* Controls. */}
         <div className="mt-1.5 flex items-center gap-1 px-0.5 text-paper">
@@ -348,6 +355,6 @@ function clamp(b: Box): Box {
   const vw = window.innerWidth;
   const vh = window.innerHeight;
   const w = Math.round(Math.min(Math.max(b.w, MIN_W), Math.min(720, vw - 16)));
-  const h = w * 0.5625 + 90;
+  const h = w * 0.5625 + 150;
   return { w, x: Math.round(Math.min(Math.max(b.x, 8), vw - w - 8)), y: Math.round(Math.min(Math.max(b.y, 8), Math.max(8, vh - h - 8))) };
 }

@@ -77,7 +77,7 @@ export function recommend(input: {
   if (!level) {
     out.push({ key: "level", icon: "🧭", kind: "Level check", title: "Find your level", href: "/level-test", cta: "Take the level check",
       why: "We don't know your level yet, so these suggestions are general.",
-      intro: "18 questions, about 5 minutes. Afterwards the lessons, books and course suggested here match your level." });
+      intro: "20 to 45 minutes, with your result and a detailed report straight away. Afterwards the lessons, books and course suggested here match your level." });
   } else if (input.member && input.course) {
     out.push({ key: "course-book", icon: "📘", kind: "Book", title: `${bookName(input.course)} book`, href: `/books/${coreSlug(input.course)}`, cta: "Read online",
       why: `Your class studies ${bookName(input.course)}.`,

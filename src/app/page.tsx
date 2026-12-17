@@ -5,7 +5,13 @@ import BookPromo from "@/components/BookPromo";
 import PromoBanner from "@/components/PromoBanner";
 import HomeTV from "@/components/tv/HomeTV";
 import { parseVideos } from "@/lib/tv/videos";
-import { fillPrices, offerEndsAt, offerOpen } from "@/lib/course/pricing";
+import { fillPrices, offerEndsAt, offerLabel, offerOpen, offerPrice, type Pricing } from "@/lib/course/pricing";
+import { COURSES, courseColor, introHref, vnd } from "@/lib/course/catalogue";
+
+const IELTS_COURSES = COURSES.filter((c) => c.series === "ielts");
+/** "3,000,000đ a course · 2,100,000đ if you register by 31 December 2026" (follows Admin > Prices and offers). */
+const seriesPriceLine = (price: number, p: Pricing) =>
+  offerOpen(p) ? `${vnd(price)} a course · ${vnd(offerPrice(price, p))} if you register by ${offerLabel(p)}` : `${vnd(price)} a course`;
 import { testCounts } from "@/lib/ielts-tests/ready";
 import { TASK1, TASK2 } from "@/lib/writing";
 import { PART1, PART2 } from "@/lib/speaking";
@@ -66,7 +72,6 @@ function Highlight({ text, word }: { text: string; word: string }) {
 export default async function Home() {
   const [{ posts, helloHref }, settings] = await Promise.all([loadPosts(), getSettings()]);
   const { home, faq: FAQ, levels: LEVEL_INFO, loop: WEEKLY_LOOP, word: WORD_OF_THE_WEEK, game } = settings;
-  const levelTestCount = settings.levelTest.length;
   const news = posts.filter((p) => p.kind === "news");
   const tips = posts.filter((p) => p.kind === "blog").slice(0, 3);
   const shoutouts = posts.filter((p) => p.kind === "shoutout").slice(0, 3);
@@ -129,18 +134,22 @@ export default async function Home() {
               {/* Level finder: the first thing a new student does */}
               <div className="mt-8 max-w-xl rounded-2xl border border-line bg-white p-2 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
                 <p className="px-3 pt-2 text-sm font-bold text-mute">What&apos;s your level?</p>
-                <div className="mt-2 grid grid-cols-3 gap-2 sm:grid-cols-7">
+                <div className="mt-2 grid grid-cols-3 gap-2 sm:grid-cols-8">
                   {LEVEL_INFO.map((l) => (
                     <Link
                       key={l.code}
-                      href={`/courses#${l.code.toLowerCase()}`}
+                      href={`/courses/${l.code.toLowerCase()}`}
                       className="flex items-center justify-center gap-2 rounded-xl border border-line px-3 py-3 font-extrabold transition hover:border-ink hover:bg-paper-2"
                     >
                       <span className={`h-2.5 w-2.5 rounded-full ${levelColor(l.code).solid}`} />
                       {l.code}
                     </Link>
                   ))}
-                  <Link href="/level-test" className="col-span-3 flex items-center justify-center rounded-xl bg-tang-500 px-3 py-3 text-sm font-extrabold transition hover:bg-tang-400 sm:col-span-1">
+                  <Link href="/courses#ielts" className="flex items-center justify-center gap-2 rounded-xl border border-line px-3 py-3 font-extrabold transition hover:border-ink hover:bg-paper-2">
+                    <span className="h-2.5 w-2.5 rounded-full bg-brand-500" />
+                    IELTS
+                  </Link>
+                  <Link href="/level-test" className="col-span-2 flex items-center justify-center rounded-xl bg-tang-500 px-3 py-3 text-sm font-extrabold transition hover:bg-tang-400 sm:col-span-1">
                     Not sure?
                   </Link>
                 </div>
@@ -478,24 +487,31 @@ export default async function Home() {
           </div>
         </section>
 
-        {/* COURSES */}
+        {/* COURSES: both series, Core English A1–C2 and Academic IELTS (Vu, 17 Dec 2026) */}
         <section id="courses" className="scroll-mt-24 border-t border-line bg-paper-2 py-20">
           <div className="container-x">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div className="max-w-2xl">
                 <p className="eyebrow">Courses</p>
-                <h2 className="section-title mt-3">A clear path from A1 to C2</h2>
-                <p className="mt-4 text-lg text-mute">Every class follows the Common European Framework (CEFR) and practises Cambridge English and IELTS task types.</p>
+                <h2 className="section-title mt-3">Nine courses, two clear paths</h2>
+                <p className="mt-4 text-lg text-mute">
+                  <b className="text-ink">Core English</b> takes you through the six CEFR levels from A1 to C2. <b className="text-ink">Academic IELTS</b> trains you for the exam in three steps, from Band 5 to Band 9. Every course has small online classes with a teacher, a unit online each week and homework for every day.
+                </p>
               </div>
-              <Link href="/courses" className="btn-soft">Compare courses →</Link>
+              <Link href="/courses" className="btn-soft">Compare all courses →</Link>
             </div>
-            <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+            <div className="mt-12 flex flex-wrap items-baseline justify-between gap-2">
+              <h3 className="font-display text-2xl font-bold">Core English A1–C2</h3>
+              <p className="text-sm font-semibold text-ink-2" data-home-price="core">{seriesPriceLine(settings.pricing.core, settings.pricing)}</p>
+            </div>
+            <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {LEVEL_INFO.map((l, i) => {
                 const c = levelColor(l.code);
                 return (
                   <Link
                     key={l.code}
-                    href={`/courses#${l.code.toLowerCase()}`}
+                    href={`/courses/${l.code.toLowerCase()}`}
                     className="group flex flex-col overflow-hidden rounded-3xl border border-line bg-white transition hover:-translate-y-1 "
                   >
                     <div className={`flex items-end justify-between border-b border-line p-5 ${c.solid}`}>
@@ -520,7 +536,42 @@ export default async function Home() {
                 );
               })}
             </div>
-            <p className="mt-8 text-center text-xs text-mute">Courses are written by Aenglish to the CEFR. Aenglish is not an official Cambridge or IELTS exam centre.</p>
+
+            <div className="mt-14 flex flex-wrap items-baseline justify-between gap-2" id="ielts-courses">
+              <h3 className="font-display text-2xl font-bold">Academic IELTS: three steps to Band 9</h3>
+              <p className="text-sm font-semibold text-ink-2" data-home-price="ielts">{seriesPriceLine(settings.pricing.ielts, settings.pricing)}</p>
+            </div>
+            <div className="mt-5 grid gap-5 md:grid-cols-3">
+              {IELTS_COURSES.map((ic, i) => {
+                const col = courseColor(ic);
+                return (
+                  <Link
+                    key={ic.slug}
+                    href={introHref(ic)}
+                    className="group flex flex-col overflow-hidden rounded-3xl border border-line bg-white transition hover:-translate-y-1"
+                    data-home-ielts-course
+                  >
+                    <div className={`flex items-end justify-between border-b border-line p-5 text-white ${col.solid}`}>
+                      <span className="font-display text-4xl font-bold">{ic.short}</span>
+                      <span className="flex items-end gap-1" aria-hidden="true">
+                        {IELTS_COURSES.map((_, b) => (
+                          <span key={b} className={`w-2.5 rounded-sm border border-line ${b <= i ? "bg-white" : "bg-white/30"}`} style={{ height: `${10 + b * 8}px` }} />
+                        ))}
+                      </span>
+                    </div>
+                    <div className="flex flex-1 flex-col p-5">
+                      <p className="font-display text-xl font-bold">Aim: IELTS {ic.plan.ielts}</p>
+                      <p className="text-sm font-semibold text-mute">{ic.weeks} weeks · {ic.classes} classes of {ic.classMinutes / 60} hours</p>
+                      <p className="mt-4 text-sm text-ink-2">{ic.plan.aim}</p>
+                      <p className={`mt-auto rounded-xl px-3 py-2 text-xs font-bold ${col.soft}`}>For: {ic.entry[0]}</p>
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
+            <p className="mt-8 text-center text-xs text-mute">
+              Not sure which course? <Link href="/level-test" className="font-semibold underline">Take a free level check</Link> for English (A1 to C2) or IELTS. Courses are written by Aenglish to the CEFR and the IELTS band descriptors. Aenglish is not an official Cambridge or IELTS exam centre.
+            </p>
           </div>
         </section>
 
@@ -530,12 +581,12 @@ export default async function Home() {
             <div className="grid items-center gap-10 overflow-hidden rounded-3xl border border-line bg-brand-600 p-8 text-white shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] sm:p-12 lg:grid-cols-[1.2fr_1fr]">
               <div>
                 <p className="font-hand text-2xl text-tang-400">Not sure where to start?</p>
-                <h2 className="mt-2 font-display text-4xl leading-tight font-bold sm:text-5xl">Find your level in about 5 minutes.</h2>
-                <p className="mt-4 max-w-lg text-lg text-white/80">{levelTestCount} quick questions from A1 to C2. Free, instant, no account needed. We&apos;ll suggest the right class for you.</p>
+                <h2 className="mt-2 font-display text-4xl leading-tight font-bold sm:text-5xl">Find your level in 20 to 45 minutes.</h2>
+                <p className="mt-4 max-w-lg text-lg text-white/80">Two free checks: Core English A1 to C2 (20 to 30 minutes) and Academic IELTS (about 45 minutes). You get your result and a detailed explanation straight away: your level, a report on each skill and the course that fits you. No account needed.</p>
                 <Link href="/level-test" className="btn btn-lime btn-lg mt-8">Start the level check</Link>
               </div>
               <div className=" rounded-3xl border border-line bg-white p-6 text-ink" aria-hidden="true">
-                <p className="text-xs font-bold text-mute">Question 7 of 18</p>
+                <p className="text-xs font-bold text-mute">Grammar and vocabulary · question 7</p>
                 <p className="mt-3 font-display text-2xl font-bold">By the time we arrived, the film <span className="inline-block w-14 border-b-4 border-tang-500" />.</p>
                 <div className="mt-5 grid gap-2">
                   {["has already started", "had already started", "already started"].map((o, i) => (

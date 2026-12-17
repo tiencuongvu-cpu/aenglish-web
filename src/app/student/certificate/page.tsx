@@ -45,7 +45,7 @@ export default async function Certificate() {
           <section className="card-pop mx-auto max-w-2xl p-8 text-center" data-cert-missing>
             <p className="text-5xl" aria-hidden="true">🎯</p>
             <h1 className="h1 mt-3 text-3xl">Your level certificate</h1>
-            <p className="mt-3 text-mute">Take the free level check first (18 questions, about 5 minutes). Your certificate shows the level from your latest check, so you can take it again later to show your progress.</p>
+            <p className="mt-3 text-mute">Take a free level check first (20 to 45 minutes, result straight away). Your certificate shows the level from your latest check, so you can take it again later to show your progress.</p>
             <Link href="/level-test" className="btn btn-lg mt-6">Take the level check</Link>
           </section>
         ) : (

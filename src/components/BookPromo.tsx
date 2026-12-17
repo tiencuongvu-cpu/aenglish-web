@@ -1,8 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import { BOOK_FILES } from "@/lib/book/files";
+import { refHref } from "@/lib/book/reference";
+import { coreBookHref } from "@/lib/book/web";
+import { IELTS_FRAMEWORK } from "@/lib/course/framework-ielts";
 
-const SERIES: [string, string][] = [
+const IELTS_BOOKS: [string, string][] = [
   ["Writing", "/books#ielts"],
   ["Speaking", "/books#ielts"],
   ["Reading", "/books/reading"],
@@ -10,8 +13,33 @@ const SERIES: [string, string][] = [
   ["Vocabulary", "/books/vocabulary"],
   ["Grammar", "/books/grammar"],
 ];
+const CORE_BOOKS: [string, string][] = [
+  ...(["A1", "A2", "B1", "B2", "C1", "C2"].map((l) => [l, coreBookHref(l)]) as [string, string][]),
+  ["Grammar A1–C2", refHref("grammar")],
+  ["Vocabulary A1–C2", refHref("vocabulary")],
+];
+const COURSE_BOOKS: [string, string][] = IELTS_FRAMEWORK.map((l) => [l.name, coreBookHref(l.code)]);
 
-/** "Our books" feature: the Academic IELTS series (members only). Used on the home and About pages. */
+function Shelf({ title, note, books }: { title: string; note: string; books: [string, string][] }) {
+  return (
+    <div>
+      <p className="font-display text-lg font-bold">{title}</p>
+      <p className="text-sm text-mute">{note}</p>
+      <ul className="mt-3 flex flex-wrap gap-2">
+        {books.map(([name, href]) => (
+          <li key={name}>
+            <Link href={href} className="flex items-center gap-2 rounded-xl border-2 border-line bg-paper px-3 py-1.5 text-sm font-bold hover:border-ink">
+              <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-lime-300 text-xs font-extrabold" aria-hidden="true">✓</span>
+              {name}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+/** "Our books" feature: every Aenglish book (Academic IELTS series, Core English A1–C2, IELTS course books). Home and About pages. */
 export default function BookPromo({ from = "home" }: { from?: "home" | "about" }) {
   const pages = BOOK_FILES.complete?.pages;
   return (
@@ -27,21 +55,16 @@ export default function BookPromo({ from = "home" }: { from?: "home" | "about" }
       </Link>
       <div>
         <p className="eyebrow">{from === "about" ? "Written by An and the Aenglish team" : "Free with an account"}</p>
-        <h2 className="section-title mt-3">Our books: the Academic IELTS series</h2>
+        <h2 className="section-title mt-3">Our books, from A1 to Band 9</h2>
         <p className="mt-4 max-w-2xl text-lg text-ink-2">
-          Six books we wrote ourselves, one for each part of IELTS Academic. They show not just what a Band 9 answer looks like, but why it gets Band 9, so you can do the same. Members also get our Core English course books from A1 to C2.
-          {pages ? ` The Writing & Speaking book alone runs to ${pages.toLocaleString("en-US")} pages.` : ""}
+          Seventeen books we wrote ourselves, to read on the web or download as PDF, plus a homework book for each of our nine courses. They show not just the right answer but why it is right, so you can do the same.
+          {pages ? ` The Academic IELTS Writing & Speaking book alone runs to ${pages.toLocaleString("en-US")} pages.` : ""}
         </p>
-        <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
-          {SERIES.map(([name, href]) => (
-            <li key={name}>
-              <Link href={href} className="flex items-center gap-2 rounded-xl border-2 border-line bg-paper px-3 py-2 font-bold hover:border-ink">
-                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-lime-300 text-sm font-extrabold" aria-hidden="true">✓</span>
-                {name}
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <div className="mt-6 space-y-5">
+          <Shelf title="Academic IELTS series" note="Six books, one for each paper plus Vocabulary and Grammar, with Band 9 answers explained." books={IELTS_BOOKS} />
+          <Shelf title="Core English A1–C2" note="A book for each level of the Core English course, and a Grammar and a Vocabulary book for all six levels." books={CORE_BOOKS} />
+          <Shelf title="Academic IELTS course books" note="One for each IELTS course: 12 units, reviews and a final test." books={COURSE_BOOKS} />
+        </div>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <Link href="/books" className="btn btn-accent btn-lg">See all books</Link>
           <Link href="/ielts" className="btn-ghost btn-lg">Start free IELTS practice</Link>

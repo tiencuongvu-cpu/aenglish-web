@@ -26,7 +26,7 @@ export default function BookPromo({ from = "home" }: { from?: "home" | "about" }
         />
       </Link>
       <div>
-        <p className="eyebrow">{from === "about" ? "Written by An and the Aenglish team" : "Free for members"}</p>
+        <p className="eyebrow">{from === "about" ? "Written by An and the Aenglish team" : "Free with an account"}</p>
         <h2 className="section-title mt-3">Our books: the Academic IELTS series</h2>
         <p className="mt-4 max-w-2xl text-lg text-ink-2">
           Six books we wrote ourselves, one for each part of IELTS Academic. They show not just what a Band 9 answer looks like, but why it gets Band 9, so you can do the same. Members also get our Core English course books from A1 to C2.

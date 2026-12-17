@@ -9,6 +9,9 @@ import { courseOfLevel } from "@/lib/course/catalogue";
 import { planOf } from "@/lib/course/framework";
 import { SHEET_NAME } from "@/lib/course/practice";
 import { checkGuide, unitGuide } from "@/lib/course/teacher";
+import { courseSessions, stageForms, SCALE } from "@/lib/course/assessment";
+import { TARGET } from "@/lib/course/descriptors";
+import { SessionExtras, SessionFormView, StageFormView } from "@/components/course/AssessmentForm";
 import type { CourseCheck, CourseUnit } from "@/lib/course/types";
 import { Cover } from "./CourseBook";
 
@@ -16,6 +19,9 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
   const course = courseOfLevel(level)!;
   const ielts = level.startsWith("I");
   const plan = planOf(level)!;
+  const sessions = courseSessions(level);
+  const stages = stageForms(level);
+  const t = TARGET[level as keyof typeof TARGET];
   const byNo = (n: number) => checks.filter((c) => (n === 6 ? c.code.endsWith("R1") : n === 12 ? c.code.endsWith("R2") : false));
   return (
     <div className="bk">
@@ -32,6 +38,14 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
             <li><b>Homework:</b> set the whole course homework once from your class page; students see each day on their dashboard and their scores come back to you.</li>
             <li><b>More practice:</b> {SHEET_NAME.extra} gives every unit dozens more self-marking questions, for students who need more or finish early.</li>
             <li><b>Marking:</b> writing is handed in online, marked with AI help and then by you; speaking is assessed in class with the criteria in each unit.</li>
+          </ul>
+        </Panel>
+        <Panel tone="exam" title="How students are assessed">
+          <ul className="bk-bullets">
+            <li><b>The standard:</b> {ielts ? `the public Academic IELTS band descriptors (Writing Task 1 and 2, Speaking) and band scores for Reading and Listening; the band counted as "met" rises through the course to ${t.bandLabel}.` : t.exam ? `the CEFR ${t.cefr} can-do statements, and the Cambridge ${t.exam} assessment scales for writing and speaking.` : `the CEFR ${t.cefr} can-do statements for each skill.`} Entry: {t.entry}. Exit: {t.exit}.</li>
+            <li><b>Every class</b> has a session form: 3 to 6 criteria, each with what &quot;developing&quot;, &quot;met&quot; and &quot;above&quot; look like and the evidence to look at, and a 2-minute exit check.</li>
+            <li><b>Every unit</b> ends with a unit form (all skills, the unit goals, study habits, next step). <b>Review 1</b> is the mid-course assessment, <b>Review 2</b> the second, and the <b>final test</b> gives the {ielts ? "band for each skill" : "level reached"}.</li>
+            <li><b>The scale</b> is the same everywhere: {SCALE.map((x) => `${x.score} ${x.label}`).join(", ")}. Score what you saw today, not what the student usually does.</li>
           </ul>
         </Panel>
         <Panel tone="info" title="On the site">
@@ -66,10 +80,12 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
               <Panel tone="info" title="Before the first class">
                 <ul className="bk-bullets">{g.before.map((x) => <li key={x}>{x}</li>)}</ul>
               </Panel>
-              {g.classes.map((c) => (
+              {g.classes.map((c, ci) => {
+                const ses = sessions.filter((x) => x.code === u.code)[ci];
+                return (
                 <div key={c.title} className="tg-class">
-                  <p className="tg-class-h">{c.title.replace(/^./, (x) => x.toUpperCase())} <span>{c.minutes} min</span></p>
-                  <p className="tg-aims"><b>Aims:</b> {c.aims.join("; ")}.</p>
+                  <p className="tg-class-h">{c.title.replace(/^./, (x) => x.toUpperCase())} <span>{ses ? `Week ${ses.week}, ${ses.dayName} · ` : ""}{c.minutes} min</span></p>
+                  {ses ? <SessionExtras s={ses} print /> : <p className="tg-aims"><b>Aims:</b> {c.aims.join("; ")}.</p>}
                   <table className="tg-stages">
                     <tbody>
                       {c.stages.map((s, i) => (
@@ -86,8 +102,10 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
                     </tbody>
                   </table>
                   <p className="tg-diff"><b>Help weaker students:</b> {c.support} <b>Stretch:</b> {c.stretch}</p>
+                  {ses?.form && <SessionFormView f={ses.form} print />}
                 </div>
-              ))}
+                );
+              })}
               <Panel tone="plan" title="Homework to set">
                 <ul className="bk-bullets">{g.homework.map((h) => <li key={h.day}><b>{h.day}</b> ({h.minutes} min): {h.tasks.join("; ")}</li>)}</ul>
                 <p>{g.extra}</p>
@@ -105,6 +123,10 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
               <Panel tone="exam" title="Marking">
                 <ul className="bk-bullets">{g.marking.map((x) => <li key={x}>{x}</li>)}</ul>
               </Panel>
+              {(() => {
+                const f = stages.find((x) => x.id === `${u.code}-unit`);
+                return f ? <StageFormView f={f} print /> : null;
+              })()}
             </section>
             {byNo(u.no).map((c) => <CheckGuide key={c.code} c={c} />)}
           </Fragment>
@@ -140,6 +162,10 @@ function CheckGuide({ c }: { c: CourseCheck }) {
           <p key={k.title} className="tg-key"><b>{k.title}:</b> {k.answers.join(" · ")}</p>
         ))}
       </Panel>
+      {(() => {
+        const f = stageForms(c.level).find((x) => x.id === c.code);
+        return f ? <StageFormView f={f} print /> : null;
+      })()}
     </section>
   );
 }

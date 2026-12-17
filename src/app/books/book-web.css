@@ -836,6 +836,32 @@
 .cb-develop .ws-wrong { color: #a14444; text-decoration: line-through; }
 .cb-develop .ws-right { color: #22704f; font-weight: 600; }
 
+/* Assessment forms and session extras in the teacher's book (components/course/AssessmentForm) */
+.af-extra { margin: 1mm 0 2mm; }
+.af-aims { width: 100%; border-collapse: collapse; font-size: 8.3pt; margin-bottom: 1.5mm; }
+.af-aims th { width: 55mm; text-align: left; vertical-align: top; padding: 1mm 2mm; background: var(--brand-50); border-bottom: 1px solid #fff; font-weight: 700; }
+.af-aims th span { display: block; font-weight: 600; color: var(--mute); font-size: 7.3pt; }
+.af-aims td { vertical-align: top; padding: 1mm 2mm; border-bottom: 1px solid var(--line); color: var(--ink2); }
+.af { margin: 2.5mm 0 3mm; border: 1.2px solid var(--ink); border-radius: 1.5mm; padding: 2mm 2.5mm; break-inside: auto; }
+.af-stage { break-before: page; }
+.af-h { font-weight: 800; font-size: 10pt; margin: 0 0 1mm !important; break-after: avoid; }
+.af-h span { float: right; font-size: 7.5pt; color: var(--mute); font-weight: 700; }
+.af-rec, .af-exit, .af-com, .af-can, .af-scale { font-size: 8.2pt; margin: 0.8mm 0 !important; }
+.af-com { min-height: 8mm; border-bottom: 1px dotted var(--mute); }
+.af-table { width: 100%; border-collapse: collapse; font-size: 8pt; margin: 1mm 0; }
+.af-table thead th { text-align: left; background: #1f1d2b; color: #fff; padding: 1mm 2mm; font-size: 8.3pt; }
+.af-table tbody th { width: 38mm; text-align: left; vertical-align: top; padding: 1mm 1.5mm; border-top: 1px solid var(--line); font-weight: 700; }
+.af-table tbody th span { display: block; font-weight: 600; color: var(--mute); font-size: 7pt; }
+.af-table td { vertical-align: top; padding: 1mm 1.5mm; border-top: 1px solid var(--line); }
+.af-table tr { break-inside: avoid; }
+.af-table td p { margin: 0 0 0.6mm !important; }
+.af-side { color: var(--ink2); font-size: 7.4pt; }
+.af-ev { color: var(--mute); font-size: 7.2pt; }
+.af-boxes { width: 22mm; white-space: nowrap; text-align: center; }
+.af-boxes span { display: inline-block; width: 4.2mm; height: 4.2mm; line-height: 4.2mm; border: 0.8px solid var(--ink); border-radius: 0.6mm; margin: 0 0.3mm; font-size: 7pt; font-weight: 700; }
+.af-list { margin: 0 0 1mm; padding-left: 2mm; list-style: none; font-size: 8.2pt; }
+.af-list li { margin: 0.3mm 0; }
+
 /* ---------- Screen rules (book-web.screen.css) ---------- */
 /* Screen rules for the web pages of the Vocabulary and Grammar books (/books). Hand-written;
    scripts/make-book-web-css.mjs appends this file to the generated book-web.css. */

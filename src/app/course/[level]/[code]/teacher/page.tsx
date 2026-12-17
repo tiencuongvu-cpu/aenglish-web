@@ -9,6 +9,7 @@ import { coreItemHref } from "@/lib/book/web";
 import { courseNameOf, coursePath, findUnit, isLevel, levelItems, levelLabel } from "@/lib/course/online";
 import { SHEET_NAME } from "@/lib/course/practice";
 import { unitGuide } from "@/lib/course/teacher";
+import { courseSessions, stageForms } from "@/lib/course/assessment";
 
 // Teachers and the admin only: the answer keys are on this page.
 export const dynamic = "force-dynamic";
@@ -22,6 +23,8 @@ export default async function TeacherGuidePage({ params }: { params: Promise<{ l
   await requireRole("teacher");
   const g = unitGuide(unit);
   if (!g) notFound();
+  const sessions = courseSessions(lv).filter((s) => s.code === unit.code);
+  const unitForm = stageForms(lv).find((f) => f.id === `${unit.code}-unit`);
   const units = levelItems(lv).filter((i) => i.kind === "unit" && i.ready);
   const at = units.findIndex((i) => i.code === unit.code);
   const prev = units[at - 1];
@@ -43,18 +46,19 @@ export default async function TeacherGuidePage({ params }: { params: Promise<{ l
               <span className="chip bg-paper-2">Unit {unit.no}</span>
             </div>
             <h1 className="h1 mt-4">{unit.title}</h1>
-            <p className="mt-2 max-w-3xl text-lg text-ink-2">Everything to teach this unit: each class step by step with timing, the answer keys, homework to set and what to watch for.</p>
+            <p className="mt-2 max-w-3xl text-lg text-ink-2">Everything to teach this unit: each class step by step with timing, the standard behind each aim, materials, answer keys, homework, and a ready-made form to assess each class and the unit.</p>
             <div className="mt-5 flex flex-wrap gap-2">
               <Link href={coursePath(unit.code)} className="btn">Student unit</Link>
               <Link href={coursePath(`${unit.code}-prep`)} className="btn btn-white">{SHEET_NAME.prep}</Link>
               <Link href={coursePath(`${unit.code}-extra`)} className="btn btn-white">{SHEET_NAME.extra}</Link>
               <Link href={coreItemHref(unit.code)} className="btn-ghost">Book page</Link>
               <a href={`/course/${lv.toLowerCase()}/book?part=teacher`} className="btn-ghost" download>Teacher&apos;s book (PDF)</a>
+              <Link href={`/course/${lv.toLowerCase()}/assessment`} className="btn-ghost">Course plan and assessment</Link>
             </div>
           </div>
         </header>
         <div className="container-x py-10">
-          <TeacherGuide g={g} />
+          <TeacherGuide g={g} sessions={sessions} unitForm={unitForm} />
           <div className="mt-10 flex flex-wrap justify-between gap-2">
             {prev ? <Link href={`${coursePath(prev.code)}/teacher`} className="btn-soft">← Unit {prev.no}</Link> : <span />}
             {next && <Link href={`${coursePath(next.code)}/teacher`} className="btn">Unit {next.no} →</Link>}

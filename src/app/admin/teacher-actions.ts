@@ -6,6 +6,8 @@
  * Every action checks that the caller is the admin; the database checks it again (migration 012).
  */
 import { revalidatePath } from "next/cache";
+import { readCourseChoice } from "@/lib/class-course";
+import { courseOfLevel } from "@/lib/course/catalogue";
 import { createClient } from "@/lib/supabase/server";
 
 type Result = { ok?: string; error?: string } | undefined;
@@ -40,13 +42,17 @@ export async function createClassFor(_prev: unknown, formData: FormData): Promis
   const { supabase } = await adminCtx();
   const name = str(formData, "name");
   if (!name) return { error: "The class needs a name." };
-  const level = LEVELS.includes(str(formData, "level")) ? str(formData, "level") : "B1";
+  const pick = readCourseChoice(formData, LEVELS);
+  if (!pick.course && !pick.other) return { error: "Choose the course this class teaches, or Other class." };
   const t = await activeTeacher(supabase, str(formData, "teacher_id"));
   if (!t) return { error: "Choose an approved teacher." };
-  const { error } = await supabase.from("classes").insert({ name, level, teacher_id: t.id, description: str(formData, "description") });
+  const { error } = await supabase
+    .from("classes")
+    .insert({ name, level: pick.level, teacher_id: t.id, description: str(formData, "description"), ...(pick.course ? { course: pick.course } : { course_request: "NONE" }) });
   if (error) return { error: `Could not create the class: ${error.message}` };
   refresh();
-  return { ok: `Class "${name}" created for ${t.full_name}. It is on their My classes page now.` };
+  const what = pick.course ? (courseOfLevel(pick.course)?.name ?? pick.course) : "extra practice, no course";
+  return { ok: `Class "${name}" (${what}) created for ${t.full_name}. Students you add open this course straight away.` };
 }
 
 export async function addClassTeacher(classId: string, _prev: unknown, formData: FormData): Promise<Result> {

@@ -5,6 +5,7 @@ import { requireRole } from "@/lib/auth";
 import { loadReviewQueue } from "@/lib/review-queue";
 import { firstName, levelColor, LEVELS, relTime, SKILL_COLOR, SKILL_LABEL } from "@/lib/format";
 import { createClass } from "./actions";
+import ClassCourseFields from "@/components/course/ClassCourseFields";
 import HowToUse from "@/components/HowToUse";
 import PointsBoardCard from "@/components/points/PointsBoardCard";
 import ActionForm from "@/components/ActionForm";
@@ -51,11 +52,12 @@ export default async function TeacherHome() {
   // Who has been quiet for a week, what is overdue and which course each class studies (update 021), for "Needs you today".
   const [{ data: memberRows }, { data: courseRows }, fees] = await Promise.all([
     ids.length ? supabase.from("class_members").select("class_id, student_id").in("class_id", ids) : Promise.resolve({ data: [] as { class_id: string; student_id: string }[] }),
-    ids.length ? supabase.from("classes").select("id, course").in("id", ids) : Promise.resolve({ data: [] as { id: string; course: string | null }[] }),
+    ids.length ? supabase.from("classes").select("id, course, course_request").in("id", ids).then((r) => (r.error ? supabase.from("classes").select("id, course").in("id", ids) : r)) : Promise.resolve({ data: [] as { id: string; course: string | null }[] }),
     loadFees(supabase, { classIds: ids }),
   ]);
   const members = (memberRows ?? []) as { class_id: string; student_id: string }[];
   const courseOf = new Map(((courseRows ?? []) as { id: string; course?: string | null }[]).map((c) => [c.id, c.course ?? null]));
+  const requestOf = new Map(((courseRows ?? []) as { id: string; course_request?: string | null }[]).map((c) => [c.id, c.course_request ?? null]));
   const study = await loadStudyStats(supabase, [...new Set(members.map((m) => m.student_id))]);
   const today = vnToday();
   const quietIn = (classId: string) =>
@@ -154,7 +156,7 @@ export default async function TeacherHome() {
                       )}
                       {c.description && <p className="mt-1 line-clamp-2 text-sm text-mute">{c.description}</p>}
                       <p className="mt-2 text-sm">
-                        <span className="font-bold">Course:</span> {courseOf.get(c.id) ? courseOfLevel(courseOf.get(c.id)!)?.name ?? courseOf.get(c.id) : <span className="text-mute">not set yet</span>}
+                        <span className="font-bold">Course:</span> {courseOf.get(c.id) ? courseOfLevel(courseOf.get(c.id)!)?.name ?? courseOf.get(c.id) : requestOf.get(c.id) === "NONE" ? <span className="text-mute">Other class (no course)</span> : requestOf.get(c.id) ? <span className="text-mute">{courseOfLevel(requestOf.get(c.id)!)?.name ?? requestOf.get(c.id)}, waiting for the school to confirm</span> : <span className="text-mute">not set yet</span>}
                       </p>
                       <p className="mt-2 text-sm font-semibold">
                         {c.class_members?.[0]?.count ?? 0} students · {c.assignments?.[0]?.count ?? 0} tasks
@@ -203,17 +205,10 @@ export default async function TeacherHome() {
           <h2 className="h2 sm:col-span-4">Create a new class</h2>
           <div className="sm:col-span-2">
             <label className="label" htmlFor="name">Class name</label>
-            <input className="input" id="name" name="name" placeholder="e.g. IELTS B2 · Cohort 2" required />
+            <input className="input" id="name" name="name" placeholder="e.g. B1 Evening · Cohort 2" required />
           </div>
-          <div>
-            <label className="label" htmlFor="level">CEFR level</label>
-            <select className="input" id="level" name="level" defaultValue="B1">
-              {LEVELS.map((l) => (
-                <option key={l}>{l}</option>
-              ))}
-            </select>
-          </div>
-          <button className="btn">Create class</button>
+          <ClassCourseFields levels={LEVELS} idPrefix="new" teacherNote={profile.role !== "admin"} />
+          <button className="btn sm:col-start-4">Create class</button>
           <div className="sm:col-span-4">
             <label className="label" htmlFor="description">Description (optional)</label>
             <input className="input" id="description" name="description" placeholder="Schedule, goals of the course…" />

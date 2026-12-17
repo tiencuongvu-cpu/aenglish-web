@@ -2,7 +2,8 @@ import Link from "next/link";
 import PlacementCard from "@/components/placement/PlacementCard";
 import { placementLine, placementsOf } from "@/lib/placement/store";
 import { resultHref } from "@/lib/placement/types";
-import { coursesStarted, courseTitle } from "@/lib/course/certificate";
+import { coursesStarted, courseTitle, statusFromRows, type Row as CourseRow } from "@/lib/course/certificate";
+import { byCourseOrder, isCourseCode, type CourseCode } from "@/lib/class-course";
 import { isPlanTask, todayLine } from "@/lib/course/homework-plan";
 import AppHeader from "@/components/AppHeader";
 import EmailReminderCard from "@/components/EmailReminderCard";
@@ -70,7 +71,7 @@ function greeting() {
   return h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
 }
 
-export default async function StudentHome({ searchParams }: { searchParams: Promise<{ tab?: string }> }) {
+export default async function StudentHome({ searchParams }: { searchParams: Promise<{ tab?: string; course?: string }> }) {
   const { supabase, user, profile } = await requireRole("student", { allowPending: true });
   // Waiting for approval (Vu, 17 Dec 2026): the free part of the dashboard now; class, marking and courses after approval.
   const waitingApproval = profile.status === "pending";
@@ -95,8 +96,13 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   const parentInfo = loadParentState(supabase, user.id);
 
   const { data: memberships } = await supabase.from("class_members").select("classes(*)").eq("student_id", user.id);
-  const classes = (memberships ?? []).map((m) => m.classes as unknown as Cls | null).filter((c): c is Cls => !!c);
-  const classIds = classes.map((c) => c.id);
+  const allClasses = (memberships ?? []).map((m) => m.classes as unknown as Cls | null).filter((c): c is Cls => !!c);
+  // Several courses (Vu, 17 Dec 2026): one dashboard for all of them, with a filter for one course at a time.
+  const myCourses = [...new Set(allClasses.flatMap((c) => (isCourseCode(c.course) ? [c.course] : [])))].sort(byCourseOrder);
+  const courseFilter = myCourses.length > 1 && sp.course && myCourses.includes(sp.course.toUpperCase() as CourseCode) ? sp.course.toUpperCase() : null;
+  const classes = courseFilter ? allClasses.filter((c) => c.course === courseFilter) : allClasses;
+  const classIds = allClasses.map((c) => c.id);
+  const shownIds = new Set(classes.map((c) => c.id));
 
   const [[{ data: assignments }, { data: materials }, board], [{ data: subs }, { data: latest }, { data: pigRow }, { data: writingRows }, { data: speakingRows }, { data: summaryRow }, { data: noteRows }]] =
     await Promise.all([
@@ -107,7 +113,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
         classIds.length
           ? supabase.from("materials").select("*").in("class_id", classIds).order("created_at", { ascending: false })
           : Promise.resolve({ data: [] as never[] }),
-        classIds.length ? supabase.rpc("class_leaderboard", { cid: classIds[0] }) : Promise.resolve({ data: null, error: null }),
+        classes.length ? supabase.rpc("class_leaderboard", { cid: classes[0].id }) : Promise.resolve({ data: null, error: null }),
       ]),
       mine,
     ]);
@@ -120,14 +126,16 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   const notes = (noteRows ?? []) as { id: string; kind: string; body: string; author_name: string; created_at: string }[];
 
   const subBy = new Map((subs ?? []).map((s) => [s.assignment_id, s]));
-  const filePaths = (materials ?? []).filter((m) => m.storage_path).map((m) => m.storage_path as string);
+  const shownMaterials = (materials ?? []).filter((m) => shownIds.has(m.class_id));
+  const filePaths = shownMaterials.filter((m) => m.storage_path).map((m) => m.storage_path as string);
   const signed = new Map<string, string>();
   if (filePaths.length) {
     const { data } = await supabase.storage.from("materials").createSignedUrls(filePaths, 3600);
     data?.forEach((d) => d.path && d.signedUrl && signed.set(d.path, d.signedUrl));
   }
 
-  const all = assignments ?? [];
+  const everything = assignments ?? [];
+  const all = everything.filter((a) => shownIds.has(a.class_id));
   const now = Date.now();
   // Course homework is set for the whole course at once: count only what is due within 8 days (or handed in).
   const current = all.filter((a) => subBy.has(a.id) || !a.due_at || new Date(a.due_at).getTime() <= now + 8 * 86_400_000);
@@ -187,6 +195,17 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   const myLevel = levelCheck?.level?.toUpperCase() ?? levelsCovered(classes[0]?.level)[0];
   // The course they worked on most recently; otherwise the Core English book for their level.
   const courseLevel = coursesStarted(lessons)[0] ?? (myLevel && ["A1", "A2", "B1", "B2", "C1", "C2"].includes(myLevel) ? myLevel : null);
+  const courseCards = myCourses.map((code) => {
+    const ids = new Set(allClasses.filter((c) => c.course === code).map((c) => c.id));
+    const work = everything.filter((a) => ids.has(a.class_id));
+    return {
+      code,
+      status: statusFromRows(lessons as CourseRow[], code),
+      todo: work.filter((a) => !subBy.has(a.id)).length,
+      today: work.filter((a) => !!todayLine(a.instructions)).length,
+      classNames: allClasses.filter((c) => ids.has(c.id)).map((c) => c.name),
+    };
+  });
   const suggested = (myLevel && fresh.find((p) => levelsCovered(p.level).includes(myLevel))) || fresh[0] || lesson || null;
   // Free lessons not finished yet ("New for you"); each counts for points once, because lesson_results has one row per lesson.
   const pricing = await getPricing();
@@ -223,13 +242,56 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
             </div>
             <div className="flex flex-wrap gap-2">
               {classes.map((c) => (
-                <span key={c.id} className="chip bg-paper-2">{c.name} · {c.level}</span>
+                <span key={c.id} className="chip bg-paper-2">{c.name} · {isCourseCode(c.course) ? courseOfLevel(c.course)?.short ?? c.course : c.level}</span>
               ))}
               {levelCheck && <span className="chip bg-sky-100">My level: {levelCheck.level}</span>}
             </div>
         </header>
 
         <LevelSync />
+
+        {!waitingApproval && myCourses.length > 0 && (
+          <section className="space-y-3" id="my-courses" data-my-courses>
+            <div className="flex flex-wrap items-end justify-between gap-3">
+              <h2 className="h2 text-2xl">{myCourses.length > 1 ? "My courses" : "My course"}</h2>
+              {myCourses.length > 1 && (
+                <nav aria-label="Show one course" className="flex flex-wrap gap-2" data-course-filter>
+                  <Link href={`/student?tab=${tab}`} className={`chip ${!courseFilter ? "bg-ink text-white" : "bg-white"}`} aria-current={!courseFilter ? "page" : undefined}>All my courses</Link>
+                  {myCourses.map((code) => (
+                    <Link key={code} href={`/student?tab=${tab}&course=${code}`} className={`chip ${courseFilter === code ? "bg-ink text-white" : "bg-white"}`} aria-current={courseFilter === code ? "page" : undefined}>
+                      {code.startsWith("I") ? `IELTS ${courseOfLevel(code)?.short ?? code}` : `Core English ${code}`}
+                    </Link>
+                  ))}
+                </nav>
+              )}
+            </div>
+            {courseFilter && <p className="text-sm text-ink-2">Showing only <b>{courseOfLevel(courseFilter)?.name}</b>: its tasks, homework, timetable and marks. <Link href={`/student?tab=${tab}`} className="font-bold text-brand-600 hover:underline">Show all my courses</Link></p>}
+            {tab === "today" && (
+              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {courseCards.filter((c) => !courseFilter || c.code === courseFilter).map((c) => (
+                  <div key={c.code} className="rounded-3xl border-2 border-ink bg-white p-5 shadow-[4px_4px_0_0_var(--color-ink)]" data-course-card={c.code}>
+                    <p className="text-xs font-extrabold tracking-[0.12em] text-mute uppercase">{c.classNames.join(" · ")}</p>
+                    <p className="mt-1 font-display text-xl font-bold">{courseOfLevel(c.code)?.name ?? c.code}</p>
+                    <div className="mt-3 h-2 overflow-hidden rounded-full bg-paper-2" aria-hidden="true">
+                      <div className="h-full bg-lime-300" style={{ width: `${Math.round((c.status.doneUnits / 12) * 100)}%` }} />
+                    </div>
+                    <p className="mt-1 text-sm text-ink-2">
+                      {c.status.doneUnits} of 12 units done{c.status.test ? ` · final test ${c.status.test.pct}%` : ""}
+                    </p>
+                    <p className="mt-1 text-sm text-ink-2">
+                      {c.today ? `${c.today} homework for today` : "No homework for today"} · {c.todo ? `${c.todo} task${c.todo > 1 ? "s" : ""} to do` : "all tasks done"}
+                    </p>
+                    <div className="mt-3 flex flex-wrap gap-2">
+                      <Link href={`/course/${c.code.toLowerCase()}`} className="btn-soft">Open the units</Link>
+                      {myCourses.length > 1 && <Link href={`/student?tab=today&course=${c.code}`} className="btn-ghost">Only this course</Link>}
+                      {c.status.eligible && <Link href={`/course/${c.code.toLowerCase()}/certificate`} className="btn-ghost">🎓 Certificate</Link>}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+          </section>
+        )}
 
         {waitingApproval && (
           <section className="rounded-3xl border-2 border-ink bg-butter-100 p-5 sm:p-6" data-waiting-approval>
@@ -423,7 +485,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   <Link href="/library" className="rounded-2xl border border-line bg-lime-300 p-4 font-bold">📰 Find a lesson →</Link>
                 )}
               </div>
-              {classes.length > 0 && (<Link href={courseLevel ? `/course/${courseLevel.toLowerCase()}` : "/course"} className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-line bg-white p-4 font-bold hover:bg-paper-2" data-today-course>
+              {classes.length > 0 && !myCourses.length && (<Link href={courseLevel ? `/course/${courseLevel.toLowerCase()}` : "/course"} className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-line bg-white p-4 font-bold hover:bg-paper-2" data-today-course>
                 <span><span aria-hidden="true">📘</span> My course: {courseLevel ? courseTitle(courseLevel) : "Aenglish Core English"}</span>
                 <span className="text-sm text-brand-600">Open the units →</span>
               </Link>)}
@@ -661,7 +723,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 <section className="card">
                   <h2 className="h2">Class materials</h2>
                   <ul className="mt-4 space-y-2">
-                    {(materials ?? []).map((m) => {
+                    {shownMaterials.map((m) => {
                       const embed = m.kind === "video" ? youtubeEmbed(m.url) : null;
                       const href = m.storage_path ? signed.get(m.storage_path) : m.url;
                       const icon = m.kind === "file" ? "📄" : m.kind === "video" ? "▶️" : "🔗";
@@ -682,7 +744,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                         </li>
                       );
                     })}
-                    {!materials?.length && <li className="text-sm text-mute">No materials yet.</li>}
+                    {!shownMaterials.length && <li className="text-sm text-mute">No materials yet.</li>}
                   </ul>
                 </section>
               </div>

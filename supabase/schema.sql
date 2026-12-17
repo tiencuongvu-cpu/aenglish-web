@@ -2325,3 +2325,9 @@ alter table public.profiles add constraint profiles_parent_phone_check
   check (parent_phone is null or parent_phone ~ '^0(3|5|7|8|9)[0-9]{8}$');
 
 alter table public.profiles add column if not exists parent_details_at timestamptz;
+
+-- 29. A teacher's course choice for a new class, waiting for the admin to confirm ('NONE' = Other class).
+alter table public.classes add column if not exists course_request text;
+alter table public.classes drop constraint if exists classes_course_request_check;
+alter table public.classes add constraint classes_course_request_check
+  check (course_request is null or course_request in ('A1','A2','B1','B2','C1','C2','I5','I7','I8','NONE'));

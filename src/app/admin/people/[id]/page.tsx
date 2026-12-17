@@ -1,3 +1,4 @@
+import { courseOfLevel } from "@/lib/course/catalogue";
 import ParentInfoLine from "@/components/student/ParentInfoLine";
 import type { ParentFields } from "@/lib/parent-details";
 import Link from "next/link";
@@ -28,7 +29,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   const parentFields = (pf as ParentFields | null) ?? null;
   if (!p) notFound();
   const [{ data: memberships }, { data: teaches }, { data: pen }, { count: subs }, statsMap, { count: lessonCount }, levelRows] = await Promise.all([
-    supabase.from("class_members").select("classes(id, name)").eq("student_id", id),
+    supabase.from("class_members").select("classes(id, name, course)").eq("student_id", id),
     supabase.from("classes").select("id, name").eq("teacher_id", id),
     supabase.from("pig_pens").select("pig_name, kg, talks").eq("student_id", id).maybeSingle(),
     supabase.from("submissions").select("id", { count: "exact", head: true }).eq("student_id", id),
@@ -39,7 +40,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   const stats = statsMap.get(id) ?? EMPTY_STATS;
   const placements = levelRows;
   const level = placements[0] ?? null;
-  const classes = ((memberships ?? []) as unknown as { classes: { id: string; name: string } | null }[]).map((m) => m.classes).filter(Boolean) as { id: string; name: string }[];
+  const classes = ((memberships ?? []) as unknown as { classes: { id: string; name: string; course?: string | null } | null }[]).map((m) => m.classes).filter(Boolean) as { id: string; name: string; course?: string | null }[];
   const own = id === user.id;
   const waiting = p.role === "student" && p.status !== "active";
   const cv = p.role === "teacher" ? await findCv(p.id) : null;
@@ -95,7 +96,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
           <section className="card space-y-3">
             <h2 className="h2 text-2xl">Activity</h2>
             <ul className="space-y-2 text-sm">
-              {p.role === "student" && <li><b>Classes:</b> {classes.length ? classes.map((c) => c.name).join(", ") : p.status === "active" ? "none (free learner)" : "none yet"}</li>}
+              {p.role === "student" && <li><b>Classes:</b> {classes.length ? classes.map((c) => (c.course && courseOfLevel(c.course) ? `${c.name} (${courseOfLevel(c.course)!.name})` : c.name)).join(", ") : p.status === "active" ? "none (free learner)" : "none yet"}</li>}
               {p.role === "student" && <li><b>Work handed in:</b> {subs ?? 0}</li>}
               {p.role === "student" && <li><ParentInfoLine fields={parentFields} /></li>}
               {p.role === "student" && (

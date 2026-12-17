@@ -169,9 +169,9 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               {cls.description && <p className="mt-1 text-mute">{cls.description}</p>}
               <div className="mt-2 flex flex-wrap items-center gap-2 text-sm" data-class-course>
                 <span className="text-mute">Course:</span>
-                {cls.course ? <Link href={learnHref(courseOfLevel(cls.course) ?? COURSES[0])} className="badge bg-lime-100 hover:underline">{courseOfLevel(cls.course)?.name ?? cls.course}</Link> : <span className="badge bg-butter-100">No course yet</span>}
+                {cls.course ? <Link href={learnHref(courseOfLevel(cls.course) ?? COURSES[0])} className="badge bg-lime-100 hover:underline">{courseOfLevel(cls.course)?.name ?? cls.course}</Link> : (cls as { course_request?: string | null }).course_request === "NONE" ? <span className="badge bg-paper-2">Other class (no course)</span> : (cls as { course_request?: string | null }).course_request ? <span className="badge bg-butter-100">{courseOfLevel((cls as { course_request?: string | null }).course_request!)?.name ?? "Course"}: waiting for the school to confirm</span> : <span className="badge bg-butter-100">No course yet</span>}
                 {profile.role === "admin" && <ClassCoursePicker compact action={setClassCourse.bind(null, id)} course={cls.course ?? null} />}
-                {profile.role !== "admin" && !cls.course && <span className="text-mute">The admin sets the course. Students open only their class&apos;s course.</span>}
+                {profile.role !== "admin" && !cls.course && (cls as { course_request?: string | null }).course_request !== "NONE" && <span className="text-mute">The school confirms the course. Students then open exactly that course.</span>}
               </div>
               {staff.length > 0 && (
                 <p className="mt-1 text-sm text-mute" data-class-staff>

@@ -22,9 +22,14 @@ export default async function Classes() {
     supabase.from("profiles").select("id, full_name").in("role", ["teacher", "admin"]).eq("status", "active").order("full_name"),
     supabase.from("class_teachers").select("class_id, teacher_id, role"),
     // "course" comes with update 021; before it, every class shows "No course yet".
-    supabase.from("classes").select("id, course"),
+    // "course_request" (update 029): the course a teacher picked when opening the class, waiting for the admin.
+    supabase.from("classes").select("id, course, course_request").then((r) => (r.error ? supabase.from("classes").select("id, course") : r)),
   ]);
-  const courseOf = new Map(((courseRows.error ? [] : courseRows.data) ?? []).map((r) => [String(r.id), (r.course as string | null) ?? null]));
+  type CourseRow = { id: string; course: string | null; course_request?: string | null };
+  const courseList = ((courseRows.error ? [] : courseRows.data) ?? []) as CourseRow[];
+  const courseOf = new Map(courseList.map((r) => [String(r.id), r.course ?? null]));
+  const otherOf = new Set(courseList.filter((r) => !r.course && r.course_request === "NONE").map((r) => String(r.id)));
+  const requestOf = new Map(courseList.filter((r) => !r.course && r.course_request && r.course_request !== "NONE").map((r) => [String(r.id), String(r.course_request)]));
   const co = (coRows ?? []) as { class_id: string; teacher_id: string; role: "full" | "marking" }[];
   const classes = (data ?? []) as unknown as Cls[];
   const teachers = (staff ?? []) as { id: string; full_name: string }[];
@@ -62,9 +67,19 @@ export default async function Classes() {
                   {c.profiles?.full_name ?? "—"} · {c.class_members?.[0]?.count ?? 0} students · join code <b className="font-mono text-ink">{c.join_code}</b>
                 </p>
                 <div className="mt-2 flex flex-wrap items-center gap-2 text-sm" data-class-course>
-                  <span className={courseOf.get(c.id) ? "badge bg-lime-100" : "badge bg-butter-100"}>{courseOf.get(c.id) ? courseOfLevel(courseOf.get(c.id)!)?.name ?? courseOf.get(c.id) : "No course yet"}</span>
+                  <span className={courseOf.get(c.id) ? "badge bg-lime-100" : "badge bg-butter-100"}>{courseOf.get(c.id) ? courseOfLevel(courseOf.get(c.id)!)?.name ?? courseOf.get(c.id) : otherOf.has(c.id) ? "Other class (no course)" : "No course yet"}</span>
                   <ClassCoursePicker compact action={setClassCourse.bind(null, c.id)} course={courseOf.get(c.id) ?? null} />
                 </div>
+                {requestOf.has(c.id) && (
+                  <ActionForm action={setClassCourse.bind(null, c.id)} className="mt-2 flex flex-wrap items-center gap-2 rounded-2xl border-2 border-ink bg-tang-100 p-2 text-sm" data-course-request>
+                    <input type="hidden" name="course" value={requestOf.get(c.id)} />
+                    <span>
+                      <b>{c.profiles?.full_name ?? "The teacher"}</b> chose{" "}
+                      <b>{courseOfLevel(requestOf.get(c.id)!)?.name ?? requestOf.get(c.id)}</b>. Confirm it so the students open the right course.
+                    </span>
+                    <button className="btn-soft min-h-9 py-1">Confirm</button>
+                  </ActionForm>
+                )}
               </div>
               <div className="flex gap-2">
                 <Link href={`/teacher/classes/${c.id}/dashboard`} className="btn-soft">📊 Dashboard</Link>

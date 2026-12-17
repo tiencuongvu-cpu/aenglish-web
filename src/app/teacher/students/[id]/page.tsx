@@ -1,3 +1,4 @@
+import { courseOfLevel } from "@/lib/course/catalogue";
 import ParentInfoLine from "@/components/student/ParentInfoLine";
 import type { ParentFields } from "@/lib/parent-details";
 import Link from "next/link";
@@ -44,7 +45,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
   if (!st || st.role !== "student") notFound();
 
   const [{ data: classes }, { data: sum }, { data: notes }, { data: w }, { data: s }, statsMap, { data: lessonRows }, placements] = await Promise.all([
-    supabase.from("class_members").select("classes(id, name, level)").eq("student_id", id),
+    supabase.from("class_members").select("classes(id, name, level, course)").eq("student_id", id),
     supabase.from("progress_summaries").select("summary, engine, updated_at").eq("student_id", id).maybeSingle(),
     supabase.from("student_notes").select("id, kind, body, author_id, author_name, created_at").eq("student_id", id).order("created_at", { ascending: false }),
     supabase.from("writing_attempts").select("id, task, prompt_id, overall, ta, cc, lr, gra, engine, created_at").eq("user_id", id).order("created_at", { ascending: false }).limit(30),
@@ -65,7 +66,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
   const site = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
   const lessons = (lessonRows ?? []) as LessonResult[];
   const levelChecks: LevelCheck[] = placements;
-  const cls = (classes ?? []).map((c) => c.classes as unknown as { id: string; name: string; level: string } | null).filter(Boolean) as { id: string; name: string; level: string }[];
+  const cls = (classes ?? []).map((c) => c.classes as unknown as { id: string; name: string; level: string; course?: string | null } | null).filter(Boolean) as { id: string; name: string; level: string; course?: string | null }[];
   const writing = (w ?? []) as { id: string; task: number; prompt_id: string; overall: number; ta: number; cc: number; lr: number; gra: number; engine: string; created_at: string }[];
   const speaking = (s ?? []) as { id: string; mode: string; set_id: string; overall: number; fc: number; lr: number; gra: number; pr: number; engine: string; created_at: string }[];
   const fname = firstName(st.full_name);
@@ -82,7 +83,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
           <div>
             <p className="eyebrow">Student progress</p>
             <h1 className="h1 mt-1">{st.full_name}</h1>
-            <p className="text-sm text-mute">{st.username ? `@${st.username} · ` : ""}{cls.map((c) => `${c.name} (${c.level})`).join(", ") || "Not in a class"}</p>
+            <p className="text-sm text-mute">{st.username ? `@${st.username} · ` : ""}{cls.map((c) => `${c.name} (${c.course && courseOfLevel(c.course) ? courseOfLevel(c.course)!.name : c.level})`).join(", ") || "Not in a class"}</p>
             <div className="mt-3 flex flex-wrap gap-2">
               <Link href={`/teacher/students/${id}/work`} className="btn btn-accent">All work: answers and writing →</Link>
               <Link href={`/record?student=${id}`} className="btn-ghost">🖨️ Study record (print or PDF)</Link>

@@ -9,6 +9,7 @@
  * Both are lesson posts (online.coursePost), so they save progress, can be set as class work and are
  * handed in like a unit. They never change a unit's own exercises, so unit progress is not affected.
  */
+import { DEVELOP_CLAIMS, DEVELOP_PAIRS } from "@/lib/book/workshop/develop";
 import type { Choice, CourseUnit, Exercise } from "./types";
 
 export type Sheet = "prep" | "extra";
@@ -188,6 +189,23 @@ export function extraExercises(u: CourseUnit): Exercise[] {
   }
   if (dict.length >= 3)
     out.push({ kind: "gaps", title: "Listen again and complete", instruction: "Play the unit's recording again. Write the missing word or words you hear.", items: dict });
+
+  // Develop and link (Academic IELTS courses): four weak/strong pairs and one claim to extend, in turn through the course.
+  if (u.level.startsWith("I")) {
+    const n = (Number(u.code.split("-")[1]) || 0) + (u.level === "I7" ? 3 : u.level === "I8" ? 7 : 0);
+    const pairs = [0, 1, 2, 3].map((k) => DEVELOP_PAIRS[(n * 4 + k) % DEVELOP_PAIRS.length]);
+    out.push({
+      kind: "choice",
+      title: "Develop and link",
+      instruction: "Choose the version an examiner would reward: developed ideas, natural linking, no piled-up linking words.",
+      items: pairs.map((p, i) => {
+        const options = shuffle([p.strong, p.weak], `${seed}-d${i}`);
+        return { q: "Which is better?", options, answer: options.indexOf(p.strong) };
+      }),
+    });
+    const c = DEVELOP_CLAIMS[n % DEVELOP_CLAIMS.length];
+    out.push({ kind: "open", title: "Go one level deeper", instruction: "Add a reason and a specific example to the claim (2–3 sentences). Then compare with the model.", items: [{ q: c.q, answer: c.answer }] });
+  }
 
   // Pronunciation drill lines as a quick check of the sounds is kept in the unit; here the words go into sentences.
   return out;

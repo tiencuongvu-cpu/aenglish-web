@@ -540,3 +540,43 @@ body { overflow: visible !important; }
 .bk-key-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 3mm; margin: 2mm 0 4mm; }
 .bk-keychip { display: flex; gap: 2.2mm; align-items: flex-start; background: var(--bg); border-left: 1.3mm solid var(--c); border-radius: 0 2mm 2mm 0; padding: 2mm 2.6mm; font-size: 8pt; break-inside: avoid; }
 .bk-keychip strong { display: block; color: var(--c); font-size: 8.2pt; }
+
+/* Chapter workshop and "Developing and linking ideas" (components/book/Workshop.tsx). */
+.ws-step { margin: 3mm 0 4mm; padding: 2.5mm 3mm 1mm; border-left: 3px solid var(--line); break-inside: auto; }
+.ws-b6 { border-left-color: #d98a8a; }
+.ws-b7 { border-left-color: #e2b04a; }
+.ws-b8 { border-left-color: #4aa37c; }
+.ws-band { margin: 0 0 1.5mm; }
+.ws-band span { display: inline-block; font-size: 7.5pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.6mm 2.2mm; border-radius: 99px; background: var(--ink); color: #fff; }
+.ws-b6 .ws-band span { background: #b85c5c; }
+.ws-b7 .ws-band span { background: #b8861f; }
+.ws-b8 .ws-band span { background: #2f7d5b; }
+.ws-text p { font-size: 8.8pt; line-height: 1.5; margin: 0 0 1.6mm; }
+.ws-notes tbody th { width: 26%; font-size: 8pt; }
+.ws-lift th, .ws-lift td { background: #f3f7f5; font-weight: 600; }
+.ws-err td { font-size: 8.2pt; }
+.ws-wrong { color: #a14444; text-decoration: line-through; text-decoration-color: rgba(161, 68, 68, 0.45); }
+.ws-right { color: #22704f; font-weight: 600; }
+.ws-frame tbody th { width: 30%; }
+.ws-prompt { display: block; color: var(--mute); font-size: 8.2pt; }
+.ws-line { display: block; height: 7mm; border-bottom: 1px dotted #9aa; }
+.ws-plan tbody th { width: 12%; white-space: nowrap; }
+.ws-eg { display: block; margin-top: 0.8mm; font-style: italic; color: #3d5361; }
+.ws-eg-cell { font-style: italic; color: #3d5361; }
+.ws-method tbody th { width: 26%; }
+.ws-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.ws-ex ol, .ws-key ol { padding-left: 5mm; font-size: 8.6pt; }
+.ws-ex li { margin-bottom: 1.5mm; }
+.ws-key { margin-top: 4mm; padding: 2.5mm 3mm; background: #f6f7f8; border-radius: 2mm; }
+.ws-key li { margin-bottom: 1mm; }
+.ws-key-h { font-weight: 700; font-size: 8.4pt; margin: 1.5mm 0 0.5mm; }
+/* Teacher's notes (components/book/TeacherNotes.tsx). */
+.tn-cover { padding: 30mm 0 10mm; }
+.tn-cover h1 { font-size: 26pt; font-weight: 900; margin: 4mm 0 2mm; }
+.tn-sub { font-size: 13pt; color: var(--mute); }
+.tn-lesson { margin: 5mm 0; }
+.tn-h { font-size: 12pt; font-weight: 800; border-bottom: 1.5px solid var(--ink); padding-bottom: 1mm; margin-bottom: 1.5mm; }
+.tn-h span { float: right; font-size: 8.5pt; font-weight: 700; color: var(--mute); }
+.tn-where { font-size: 8.5pt; color: var(--brand); margin: 0 0 1.5mm; }
+
+@media print { .bk-root button[data-say] { display: none !important; } }

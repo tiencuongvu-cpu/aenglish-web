@@ -12,6 +12,7 @@ import { CALIBRATION, CRITERION_FOCUS, DESCRIPTORS, EXAMINER_RULES, PARAGRAPH_ME
 import { CRITERIA, CRITERION_LABEL, TYPE_LABEL, WRITING_TOPICS } from "@/lib/writing/types";
 import { Box, Chips, PageNo, pageName, Panel, ProofTable, SecTitle, TONE_ICON, type Pages } from "./parts";
 import { Part1Unit, Part2Unit, WritingUnit } from "./units";
+import { ChapterWorkshop, DevelopLink } from "./Workshop";
 
 type Ctx = { pages: Pages; vol: BookVolume; parts: Part[] };
 /** On the web, each unit has its own page: chapters then list their units as links instead of printing them. */
@@ -435,6 +436,7 @@ function WritingMarked({ c }: { c: Chapter }) {
 
 function T1Guide({ c }: { c: Chapter }) {
   return (
+    <>
     <section className="bk-chapter" style={{ page: pageName(c.anchor) }}>
       <ChapterHead c={c} kicker="Writing Task 1 · General guide" />
       <p className="bk-lead">In Task 1 you have about 20 minutes to write a report of at least 150 words on a visual: a line graph, bar chart, pie chart, table, a combination of these, a process diagram or maps. You report what the visual shows, select the most important features and compare them. You never give opinions or reasons.</p>
@@ -472,11 +474,14 @@ function T1Guide({ c }: { c: Chapter }) {
       </div>
       <TypeSummary task={1} />
     </section>
+    <DevelopLink which="task1" page={pageName(c.anchor)} />
+    </>
   );
 }
 
 function T2Guide({ c }: { c: Chapter }) {
   return (
+    <>
     <section className="bk-chapter" style={{ page: pageName(c.anchor) }}>
       <ChapterHead c={c} kicker="Writing Task 2 · General guide" />
       <p className="bk-lead">In Task 2 you have about 40 minutes to write an essay of at least 250 words in response to a point of view, argument or problem. It is worth twice as much as Task 1. The essay must answer the exact question, take a clear position and develop a small number of ideas in depth.</p>
@@ -545,6 +550,8 @@ function T2Guide({ c }: { c: Chapter }) {
       </div>
       <TypeSummary task={2} />
     </section>
+    <DevelopLink which="task2" page={pageName(c.anchor)} />
+    </>
   );
 }
 
@@ -687,6 +694,7 @@ function WritingTypeChapter({ c, pages, unitHref }: { c: Extract<Chapter, { kind
         </p>
         <ProofTable proof={proof} labels={W_LABELS(c.task)} />
       </section>
+      <ChapterWorkshop kind={c.type} task={c.task} worked={first} next={c.groups.flatMap((g) => g.units)[1]} pages={pages} unitHref={unitHref} />
       {!unitHref && c.groups.map((gr) => (
         <Fragment key={gr.anchor}>
           {gr.units.map((u) => (
@@ -702,6 +710,7 @@ function WritingTypeChapter({ c, pages, unitHref }: { c: Extract<Chapter, { kind
 
 function SpeakingMarked({ c }: { c: Chapter }) {
   return (
+    <>
     <section className="bk-chapter" style={{ page: pageName(c.anchor) }}>
       <ChapterHead c={c} kicker="Speaking · The test and the criteria" />
       <p className="bk-lead">The Speaking test is a recorded, face-to-face conversation with an examiner that lasts 11 to 14 minutes. It has three parts, and the whole interview is marked on four equally weighted criteria.</p>
@@ -785,6 +794,8 @@ function SpeakingMarked({ c }: { c: Chapter }) {
         <Checklist groups={C.SPEAKING_CHECKLIST} />
       </div>
     </section>
+    <DevelopLink which="speaking" page={pageName(c.anchor)} />
+    </>
   );
 }
 
@@ -861,6 +872,7 @@ function SpeakingChapter({ c, pages, unitHref }: { c: Extract<Chapter, { kind: "
         </p>
         <ProofTable proof={proof} labels={SPEAK_LABEL} />
       </section>
+      <ChapterWorkshop kind={c.kind} worked={first} next={c.groups.flatMap((g) => g.units)[1]} pages={pages} unitHref={unitHref} />
       {!unitHref && c.groups.map((gr) => (
         <Fragment key={gr.anchor}>
           {gr.units.map((u) => (

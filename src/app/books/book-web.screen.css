@@ -33,7 +33,7 @@
 @media (max-width: 860px) {
   .bkw .bk { zoom: 1.18; max-width: none; }
   .bkw .bk-sheet { padding: 5mm 4mm 6mm; border-radius: 14px; box-shadow: 4px 4px 0 #121117; }
-  .bkw .lb-forks, .bkw .lb-key-cols, .bkw .bk-finder-cols, .bkw .bk-crit-grid, .bkw .bk-study-cols { grid-template-columns: 1fr !important; columns: 1 !important; }
+  .bkw .lb-forks, .bkw .lb-key-cols, .bkw .bk-finder-cols, .bkw .bk-crit-grid, .bkw .bk-study-cols, .bkw .ws-pair, .bkw .bk-lang-grid, .bkw .bk-check { grid-template-columns: 1fr !important; columns: 1 !important; }
   .bkw .lb-fork { grid-template-columns: 1fr; text-align: center; }
   .bkw .bk-ch-no { width: 14mm; height: 14mm; font-size: 17pt; }
   .bkw table { display: block; overflow-x: auto; }

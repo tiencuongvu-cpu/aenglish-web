@@ -1,3 +1,4 @@
+import { OFFER, PRICE, SERIES_NAME } from "./course/catalogue";
 /**
  * Aenglish points (migration 020). Students earn points for study and good results, and can turn them into
  * extra money off a course fee: 100 points = 1% off the course price, at most 20%, once per bill.
@@ -133,10 +134,9 @@ export function boardSince(range: "month" | "week" | "all", today = new Date(Dat
   return weekOf(today);
 }
 
-/** Prices used in the examples on /points (the course pages hold the full catalogue). */
+/** Prices and the spring offer come from the course catalogue, so /points always matches the course pages. */
 export const EXAMPLE_PRICES = [
-  { name: "Core English (A1–C2), one level", list: 3_000_000 },
-  { name: "Academic IELTS course", list: 6_000_000 },
+  { name: `${SERIES_NAME.core} (A1–C2), one level`, list: PRICE.core },
+  { name: `${SERIES_NAME.ielts} course`, list: PRICE.ielts },
 ];
-/** The spring early-bird offer: 30% off for registering by 31 December 2026. */
-export const EARLY_BIRD = { percent: 30, until: "2026-12-31", label: "31 December 2026" };
+export const EARLY_BIRD = { percent: OFFER.pct, until: OFFER.ends.slice(0, 10), label: OFFER.label };

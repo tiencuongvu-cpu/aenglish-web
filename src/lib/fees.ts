@@ -42,7 +42,9 @@ export const STATE_TONE: Record<BillState, string> = {
 
 /** Today in Vietnam time, as YYYY-MM-DD. */
 export const vnToday = () => new Date(Date.now() + 7 * 3600_000).toISOString().slice(0, 10);
-export const vnd = (n: number) => `${Math.round(n).toLocaleString("vi-VN")} đ`;
+/** Money on the site: "3,000,000đ", the same as the course pages. Vietnamese reminder texts use vndVi ("3.000.000 đ"). */
+export const vnd = (n: number) => `${Math.round(n).toLocaleString("en-US")}đ`;
+export const vndVi = (n: number) => `${Math.round(n).toLocaleString("vi-VN")} đ`;
 export const dmy = (d: string | null | undefined) => (d ? d.slice(0, 10).split("-").reverse().join("/") : "");
 
 export function paidSoFar(bill: Bill, payments: Payment[]) {
@@ -155,7 +157,7 @@ export function billsCsv(rows: { student: string; cls: string; teacher: string; 
 export function templateReminder(opts: { lang: "en" | "vi"; student: string; school: string; items: { period: string; owed: number; due: string | null }[]; overdue: boolean }) {
   const total = opts.items.reduce((a, i) => a + i.owed, 0);
   if (opts.lang === "vi") {
-    const list = opts.items.map((i) => `- ${i.period}: ${vnd(i.owed)}${i.due ? ` (hạn ${dmy(i.due)})` : ""}`).join("\n");
+    const list = opts.items.map((i) => `- ${i.period}: ${vndVi(i.owed)}${i.due ? ` (hạn ${dmy(i.due)})` : ""}`).join("\n");
     return `Kính gửi phụ huynh và em ${opts.student},\n\n${opts.school} xin gửi lời nhắc nhẹ về học phí${opts.overdue ? " đã quá hạn" : " sắp đến hạn"}:\n${list}\nTổng còn lại: ${vnd(total)}.\n\nNếu gia đình đã nộp, xin vui lòng bỏ qua tin này và báo lại để trung tâm cập nhật. Nếu cần thêm thời gian, gia đình cứ nhắn cho cô nhé.\n\nTrân trọng cảm ơn.`;
   }
   const list = opts.items.map((i) => `- ${i.period}: ${vnd(i.owed)}${i.due ? ` (due ${dmy(i.due)})` : ""}`).join("\n");

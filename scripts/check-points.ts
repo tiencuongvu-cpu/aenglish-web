@@ -1,4 +1,4 @@
-/** Checks the Aenglish points rules in src/lib/points.ts (the same rules as the SQL in update 020). Run: npx jiti scripts/check-points.ts */
+/** Checks the Aenglish points rules in src/lib/points.ts (the same rules as the SQL in update 020). Run: JITI_ALIAS={\"@/\":\"$PWD/src/\"} npx jiti scripts/check-points.ts */
 import { boardName, boardSince, computePoints, percentFor, priceExample, summarise, toNextPercent } from "../src/lib/points";
 
 let fails = 0;

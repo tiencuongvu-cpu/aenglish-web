@@ -47,7 +47,7 @@ eq("csv has BOM and quoting", csv.startsWith("﻿Student,") && csv.includes('"L�
 const vi = templateReminder({ lang: "vi", student: "Linh", school: "Aenglish", items: [{ period: "December 2026", owed: 1_000_000, due: "2026-12-05" }], overdue: true });
 eq("vi template has amount and date", vi.includes("1.000.000 đ") && vi.includes("05/12/2026") && vi.includes("quá hạn"), true);
 const en = templateReminder({ lang: "en", student: "Linh", school: "Aenglish", items: [{ period: "December 2026", owed: 1_000_000, due: null }], overdue: false });
-eq("en template", en.startsWith("Dear Linh") && en.includes("1.000.000 đ"), true);
+eq("en template", en.startsWith("Dear Linh") && en.includes("1,000,000đ"), true);
 
 // Update 020: early-bird, breakdown, revenue by month/quarter, teacher pay.
 eq("early-bird joined in time", earlyBirdOff(3_000_000, 30, "2026-12-31", "2026-12-31T16:00:00Z"), 900_000);

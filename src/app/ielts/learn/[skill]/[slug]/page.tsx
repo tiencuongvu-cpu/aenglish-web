@@ -35,7 +35,7 @@ export default async function LessonPage({ params }: P) {
         <div className="container-x max-w-3xl space-y-6 py-8 sm:py-10">
           <IeltsTabs active="learn" />
           <nav className="text-sm font-semibold text-mute">
-            <Link href="/ielts" className="hover:text-ink">IELTS centre</Link> / <Link href={`/ielts/learn/${l.skill}`} className="hover:text-ink">Learn {SKILL_NAME[l.skill]}</Link>
+            <Link href="/ielts" className="hover:text-ink">IELTS practice</Link> / <Link href={`/ielts/learn/${l.skill}`} className="hover:text-ink">Learn {SKILL_NAME[l.skill]}</Link>
           </nav>
           <header>
             <p className="eyebrow">Learn · {SKILL_NAME[l.skill]} · lesson {i + 1} of {list.length}</p>

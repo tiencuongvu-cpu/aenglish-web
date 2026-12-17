@@ -2,7 +2,7 @@ import Link from "next/link";
 import Logo from "./Logo";
 
 const COLS: [string, [string, string][]][] = [
-  ["Learn", [["/library?type=news", "English from the News"], ["/library?type=blog", "Study tips"], ["/courses", "Courses A1–C2"], ["/course", "Core English course book"], ["/level-test", "Free level check"], ["/ielts", "IELTS centre: learn, practise, test"], ["/writing", "IELTS Writing practice"], ["/speaking", "IELTS Speaking practice"], ["/tests", "IELTS Reading & Listening tests"], ["/books", "Books: IELTS series and A1–C2 (members)"], ["/points", "Aenglish points: study well, pay less"], ["/play", "Pig Talk speaking game"], ["/dictionary", "Dictionary: every word, UK and US"], ["/word-game", "Word of the Week game"]]],
+  ["Learn", [["/library?type=news", "English from the News"], ["/library?type=blog", "Study tips"], ["/courses", "Courses: Core A1–C2 and IELTS (enrol)"], ["/course", "Core English course book"], ["/level-test", "Free level check"], ["/ielts", "Free IELTS practice: learn, practise, test"], ["/writing", "IELTS Writing practice"], ["/speaking", "IELTS Speaking practice"], ["/tests", "IELTS Reading & Listening tests"], ["/books", "Books: IELTS series and A1–C2 (free account)"], ["/points", "Aenglish points: study well, pay less"], ["/play", "Pig Talk speaking game"], ["/dictionary", "Dictionary: every word, UK and US"], ["/word-game", "Word of the Week game"]]],
   ["School", [["/about", "About us"], ["/hall-of-fame", "Hall of Fame"], ["/teach", "Teach with us"], ["/contact", "Contact"]]],
   ["Account", [["/login", "Sign in"], ["/join", "Create a student account"], ["/teach", "Apply as a teacher"]]],
 ];

@@ -395,10 +395,10 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
 
             <section className="flex flex-wrap items-center gap-3 rounded-3xl border border-line bg-white p-5">
               <p className="min-w-0 flex-1 text-sm text-ink-2">
-                <span className="font-bold text-ink">Learn before you practise.</span> The IELTS centre has a short lesson for every question type, then practice and full mock tests with an Aenglish Predicted Score Report.
+                <span className="font-bold text-ink">Learn before you practise.</span> Free IELTS practice has a short lesson for every question type, then practice and full mock tests with an Aenglish Predicted Score Report.
               </p>
               <div className="flex flex-wrap gap-2">
-                <Link href="/ielts" className="btn btn-accent">IELTS centre</Link>
+                <Link href="/ielts" className="btn btn-accent">IELTS practice</Link>
                 <Link href="/books" className="btn-ghost">Books</Link>
               </div>
             </section>

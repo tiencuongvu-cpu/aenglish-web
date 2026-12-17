@@ -7,6 +7,8 @@ import PromoAiBox from "@/components/admin/PromoAiBox";
 import PromoBanner, { type PromoStats } from "@/components/PromoBanner";
 import type { Promo } from "@/lib/content/settings";
 import { stateLabel, useFormAction } from "@/lib/use-action";
+import { TITLE_MAX, toItem, youtubeId } from "@/lib/tv/videos";
+import type { TvVideoItem } from "@/lib/content/settings";
 
 /**
  * One editable section of site text. Plain boxes for single pieces of text, and
@@ -14,7 +16,7 @@ import { stateLabel, useFormAction } from "@/lib/use-action";
  */
 
 type Field =
-  | { k: string; label: string; type: "text" | "textarea" | "lines" | "checkbox" | "number" | "index1" | "date"; help?: string; ai?: boolean }
+  | { k: string; label: string; type: "text" | "textarea" | "lines" | "checkbox" | "number" | "index1" | "date" | "videos"; help?: string; ai?: boolean }
   | { k: string; label: string; type: "select"; options: [string, string][]; help?: string; ai?: boolean };
 
 /** Text boxes get "✨ Improve with AI": every paragraph box, and the one-line boxes marked ai: true. */
@@ -147,7 +149,7 @@ const SECTIONS: Record<string, Section> = {
     fields: [
       { k: "enabled", label: "Show Aenglish TV on the home page", type: "checkbox", help: "The small floating screen at the top right of the home page. It is never shown on other pages." },
       { k: "autoplay", label: "Start the 60-second intro by itself (sound off until the visitor turns it on)", type: "checkbox" },
-      { k: "videos", label: "More videos from YouTube (one per line: Title | link)", type: "lines", help: "e.g. “How to plan an IELTS essay | https://www.youtube.com/watch?v=…”. Links from youtube.com, youtu.be and YouTube Shorts work; other lines are skipped. Up to 12 videos." },
+      { k: "videos", label: "Your YouTube videos", type: "videos", help: "Each video needs a short title (it floats on the TV screen so visitors can pick it) and a link from youtube.com, youtu.be or YouTube Shorts. Untick “Show” to hide a video without deleting it. Up to 20 are shown, in this order." },
     ],
   },
   fees: {
@@ -181,6 +183,7 @@ function FieldInput({ f, value, onChange, id, ai }: { f: Field; value: unknown; 
         briefPlaceholder="What do you want? (optional, e.g. “shorter and friendlier”)"
       />
     ) : null;
+  if (f.type === "videos") return <VideoListEditor label={f.label} help={help} value={value} onChange={onChange} />;
   if (f.type === "checkbox")
     return (
       <div>
@@ -222,6 +225,67 @@ function FieldInput({ f, value, onChange, id, ai }: { f: Field; value: unknown; 
       )}
       {help}
       {helper && <div className="mt-1">{helper}</div>}
+    </div>
+  );
+}
+
+/** Aenglish TV videos: one row per video with its own short title box, link box, Show tick, order and Remove. */
+function VideoListEditor({ label, help, value, onChange }: { label: string; help: React.ReactNode; value: unknown; onChange: (v: unknown) => void }) {
+  const rows = (Array.isArray(value) ? value : []).map((v) => toItem(v as string | TvVideoItem));
+  const set = (next: TvVideoItem[]) => onChange(next);
+  const patch = (i: number, p: Partial<TvVideoItem>) => set(rows.map((r, j) => (j === i ? { ...r, ...p } : r)));
+  const move = (i: number, d: number) => {
+    const j = i + d;
+    if (j < 0 || j >= rows.length) return;
+    const next = [...rows];
+    [next[i], next[j]] = [next[j], next[i]];
+    set(next);
+  };
+  return (
+    <div>
+      <p className="label">{label}</p>
+      {help}
+      <ol className="mt-3 space-y-3">
+        {rows.map((r, i) => {
+          const id = r.url ? youtubeId(r.url) : null;
+          return (
+            <li key={i} className={`rounded-2xl border border-line bg-paper p-3 ${r.show ? "" : "opacity-70"}`}>
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-ink text-xs font-extrabold text-paper">{i + 1}</span>
+                <label className="flex items-center gap-1.5 text-sm font-bold">
+                  <input type="checkbox" className="h-4 w-4 accent-brand-600" checked={r.show} onChange={(e) => patch(i, { show: e.target.checked })} /> Show
+                </label>
+                <span className="ml-auto flex gap-1">
+                  <button type="button" className="rounded-lg px-2 py-1 text-sm hover:bg-white" onClick={() => move(i, -1)} aria-label="Move up" disabled={i === 0}>↑</button>
+                  <button type="button" className="rounded-lg px-2 py-1 text-sm hover:bg-white" onClick={() => move(i, 1)} aria-label="Move down" disabled={i === rows.length - 1}>↓</button>
+                  <button type="button" className="rounded-lg px-2 py-1 text-sm font-bold text-rose-500 hover:bg-rose-100" onClick={() => confirm("Remove this video?") && set(rows.filter((_, j) => j !== i))}>Remove</button>
+                </span>
+              </div>
+              <div className="mt-2 grid gap-3 sm:grid-cols-[1fr_auto]">
+                <div className="grid gap-2">
+                  <label className="text-sm font-bold">
+                    Short title <span className="font-semibold text-mute">({r.title.length}/{TITLE_MAX})</span>
+                    <input className="input mt-1" maxLength={TITLE_MAX} placeholder="e.g. Plan a Task 2 essay" value={r.title} onChange={(e) => patch(i, { title: e.target.value })} />
+                  </label>
+                  <label className="text-sm font-bold">
+                    YouTube link
+                    <input className="input mt-1" inputMode="url" placeholder="https://www.youtube.com/watch?v=…" value={r.url} onChange={(e) => patch(i, { url: e.target.value })} />
+                  </label>
+                  <p className={`text-xs font-semibold ${id ? "text-lime-700" : r.url ? "text-rose-500" : "text-mute"}`}>
+                    {id ? "✓ YouTube video found" : r.url ? "✗ This is not a YouTube video link, so it will not be shown." : "Paste the video's link from YouTube."}
+                    {id && !r.title.trim() ? " Add a short title so visitors know what it is." : ""}
+                  </p>
+                </div>
+                {id && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={`https://i.ytimg.com/vi/${id}/mqdefault.jpg`} alt="" className="h-20 w-36 rounded-lg border border-line object-cover" loading="lazy" />
+                )}
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+      <button type="button" className="btn-ghost mt-3" onClick={() => set([...rows, { title: "", url: "", show: true }])}>+ Add a video</button>
     </div>
   );
 }

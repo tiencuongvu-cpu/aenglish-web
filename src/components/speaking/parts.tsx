@@ -19,7 +19,7 @@ export function SpeakingTabs({ active, signedIn }: { active: "bank" | "mock" | "
     ["/speaking", "Question bank", "bank"],
     ["/speaking/mock", "Full mock test", "mock"],
     ["/speaking/guide", "How marking works", "guide"],
-    ["/speaking/progress", signedIn ? "My speaking progress" : "Progress (members)", "progress"],
+    ["/speaking/progress", signedIn ? "My speaking progress" : "Progress (free account)", "progress"],
   ];
   return (
     <nav className="flex flex-wrap gap-2" aria-label="Speaking">

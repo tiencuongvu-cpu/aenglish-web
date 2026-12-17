@@ -41,8 +41,11 @@ export type Promo = {
 };
 /** How students pay their fees: shown under every fee notice (Admin > Site text > Fees). */
 export type FeeText = { howToPay: string };
-/** The floating "Aenglish TV" on the home page: the 60-second intro, then the admin's YouTube videos ("Title | link", one per line). */
-export type TvSettings = { enabled: boolean; autoplay: boolean; videos: string[] };
+/** One YouTube video on Aenglish TV: its short title (shown on the screen to pick it), the link, and whether it is shown. */
+export type TvVideoItem = { title: string; url: string; show: boolean };
+/** The floating "Aenglish TV" on the home page: the 60-second intro, then the admin's YouTube videos.
+ * Older saves keep videos as "Title | link" lines; both forms are read. */
+export type TvSettings = { enabled: boolean; autoplay: boolean; videos: (string | TvVideoItem)[] };
 
 export type Settings = {
   promo: Promo;
@@ -84,7 +87,7 @@ export const DEFAULT_SETTINGS: Settings = {
     highlight: "news",
     subline:
       "Two new lessons every week, from A1 to C2, on real stories and IELTS topics. Read, listen, learn the words, try IELTS Academic questions, then speak and write about it. Your teacher marks your work, and your dashboard shows exactly how you are improving.",
-    ticker: ["Free 5-minute level check", "Classes from A1 to C2", "New: six Academic IELTS books, free for members", "New: IELTS centre with lessons, practice and full mock tests", "Feed the pig in Pig Talk and get into the Hall of Fame"],
+    ticker: ["Free 5-minute level check", "Classes from A1 to C2", "New: six Academic IELTS books, free for members", "New: free IELTS practice with lessons, practice and full mock tests", "Feed the pig in Pig Talk and get into the Hall of Fame"],
   },
   faq: clone(FAQ) as unknown as Faq,
   word: clone(WORD_OF_THE_WEEK),

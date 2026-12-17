@@ -1,11 +1,12 @@
 import Link from "next/link";
 import Logo from "./Logo";
 
-const NAV: [string, string][] = [
+/** Main menu. A badge says who it is for: "Free" (free to use) or "Enrol" (a paid course you register for). */
+const NAV: [string, string, ("free" | "enrol")?][] = [
   ["/library", "Lessons"],
-  ["/courses", "Courses"],
+  ["/courses", "Courses", "enrol"],
   ["/level-test", "Level check"],
-  ["/ielts", "IELTS"],
+  ["/ielts", "IELTS practice", "free"],
   ["/books", "Books"],
   ["/hall-of-fame", "Hall of Fame"],
   ["/about", "About"],
@@ -17,9 +18,10 @@ export default function SiteHeader() {
       <div className="container-x flex h-[70px] items-center justify-between gap-4">
         <Logo />
         <nav className="hidden items-center gap-0.5 text-[15px] font-semibold xl:flex" aria-label="Main">
-          {NAV.map(([href, label]) => (
+          {NAV.map(([href, label, tag]) => (
             <Link key={href} href={href} className="rounded-lg px-2.5 py-2 whitespace-nowrap text-ink-2 transition hover:bg-paper-2 hover:text-ink">
               {label}
+              {tag && <NavTag tag={tag} />}
             </Link>
           ))}
         </nav>
@@ -34,9 +36,10 @@ export default function SiteHeader() {
               </svg>
             </summary>
             <div className="card-pop absolute top-14 right-0 w-64 space-y-1 p-3">
-              {[...NAV, ["/teach", "Teach with us"], ["/contact", "Contact"]].map(([href, label]) => (
+              {[...NAV, ["/teach", "Teach with us"] as const, ["/contact", "Contact"] as const].map(([href, label, tag]) => (
                 <Link key={href} href={href} className="block rounded-xl px-3 py-2.5 font-semibold hover:bg-paper-2">
                   {label}
+                  {tag && <NavTag tag={tag} />}
                 </Link>
               ))}
               <div className="grid gap-2 border-t border-line pt-3">
@@ -48,5 +51,16 @@ export default function SiteHeader() {
         </div>
       </div>
     </header>
+  );
+}
+
+/** Small label after a menu item: Free (lime) or Enrol (tangerine). */
+function NavTag({ tag }: { tag: "free" | "enrol" }) {
+  return (
+    <span
+      className={`ml-1.5 inline-block rounded-full border border-ink px-1.5 py-px align-[2px] text-[10px] leading-tight font-extrabold tracking-wide uppercase ${tag === "free" ? "bg-lime-300" : "bg-tang-400"}`}
+    >
+      {tag === "free" ? "Free" : "Enrol"}
+    </span>
   );
 }

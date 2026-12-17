@@ -7,6 +7,10 @@ import { LEARN, LEARN_SKILLS, SKILL_NAME } from "@/lib/ielts-learn";
 import type { LearnSkill } from "@/lib/ielts-learn/types";
 import { readyMocks, testCounts } from "@/lib/ielts-tests/ready";
 import { TASK1, TASK2 } from "@/lib/writing";
+import { PRICE, offerPrice, offerOpen, OFFER, vnd } from "@/lib/course/catalogue";
+
+// Re-render every 10 minutes so the early-bird price disappears on time after 31 December.
+export const revalidate = 600;
 
 export const metadata = {
   title: "IELTS Academic centre: learn, practise and test all four skills",
@@ -31,15 +35,42 @@ export default function IeltsCentre() {
         <section className="border-b border-line bg-brand-600 text-white">
           <div className="container-x py-10 sm:py-14">
             <IeltsTabs active="learn" dark />
-            <p className="mt-6 text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">IELTS Academic centre</p>
+            <p className="mt-6 text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Free IELTS Academic practice</p>
             <h1 className="mt-3 max-w-3xl font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">Learn it. Practise it. Test it.</h1>
             <p className="mt-4 max-w-2xl text-lg text-white/85">
-              Every skill in three steps: a short lesson for each question type, practice sets marked the moment you finish, and full tests. Then take a full mock test and get your Aenglish Predicted Score Report.
+              Free for every learner. Every skill in three steps: a short lesson for each question type, practice sets marked the moment you finish, and full tests. Then take a full mock test and get your Aenglish Predicted Score Report.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href="#skills" className="btn btn-accent btn-lg">Choose a skill</a>
               <Link href="/tests#mock" className="btn btn-white btn-lg">Full mock test</Link>
               <Link href="/tests/progress" className="btn btn-white btn-lg">My progress</Link>
+            </div>
+          </div>
+        </section>
+
+        <section className="container-x pt-8" aria-label="What is free and what is a course">
+          <div className="grid gap-3 md:grid-cols-3">
+            <div className="card p-4">
+              <Tag kind="open" />
+              <p className="mt-2 font-extrabold">Open to everyone</p>
+              <p className="mt-1 text-sm text-ink-2">Every IELTS lesson, the level check, the dictionary and the weekly English lessons. No account needed.</p>
+            </div>
+            <div className="card p-4">
+              <Tag kind="free" />
+              <p className="mt-2 font-extrabold">Free with an account</p>
+              <p className="mt-1 text-sm text-ink-2">
+                Practice sets, full Reading and Listening tests, {mocks} mock tests, Writing and Speaking with AI marking, and all the books.{" "}
+                <Link href="/join" className="font-bold text-brand-600 underline">Create a free account</Link>
+              </p>
+            </div>
+            <div className="card border-tang-500 p-4">
+              <Tag kind="enrol" />
+              <p className="mt-2 font-extrabold">Academic IELTS courses</p>
+              <p className="mt-1 text-sm text-ink-2">
+                A teacher, a class, a timetable, homework, progress reports and a certificate. {vnd(PRICE.ielts)} a course
+                {offerOpen() ? ` (${vnd(offerPrice(PRICE.ielts))} if you register by ${OFFER.label})` : ""}.{" "}
+                <Link href="/courses#ielts" className="font-bold text-brand-600 underline">See the IELTS courses</Link>
+              </p>
             </div>
           </div>
         </section>
@@ -53,21 +84,21 @@ export default function IeltsCentre() {
                   <li className="flex gap-3">
                     <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-lime-300 text-sm font-extrabold">1</span>
                     <div>
-                      <Link href={`/ielts/learn/${s}`} className="font-extrabold hover:underline">Learn</Link>
+                      <Link href={`/ielts/learn/${s}`} className="font-extrabold hover:underline">Learn</Link> <Tag kind="open" small />
                       <p className="text-sm text-ink-2">{LEARN[s].length} short lessons: the method, a worked example, common mistakes, a quick check.</p>
                     </div>
                   </li>
                   <li className="flex gap-3">
                     <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-sky-300 text-sm font-extrabold">2</span>
                     <div>
-                      <Link href={`/ielts/practice#${s}`} className="font-extrabold hover:underline">Practise</Link>
+                      <Link href={`/ielts/practice#${s}`} className="font-extrabold hover:underline">Practise</Link> <Tag kind="free" small />
                       <p className="text-sm text-ink-2">{s === "reading" || s === "listening" ? "One question type or one part at a time, marked at once." : "By task type, with AI marking and a Band 9 sample for every question."}</p>
                     </div>
                   </li>
                   <li className="flex gap-3">
                     <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-tang-400 text-sm font-extrabold">3</span>
                     <div>
-                      <Link href={TEST[s].href} className="font-extrabold hover:underline">Test: {TEST[s].label}</Link>
+                      <Link href={TEST[s].href} className="font-extrabold hover:underline">Test: {TEST[s].label}</Link> <Tag kind="free" small />
                       <p className="text-sm text-ink-2">{TEST[s].note}.</p>
                     </div>
                   </li>
@@ -112,5 +143,16 @@ export default function IeltsCentre() {
       </main>
       <SiteFooter />
     </>
+  );
+}
+
+/** Who a part is for: open to everyone, free with an account, or a course you enrol in. */
+function Tag({ kind, small = false }: { kind: "open" | "free" | "enrol"; small?: boolean }) {
+  const text = kind === "open" ? "Open to all" : kind === "free" ? "Free account" : "Enrol";
+  const colour = kind === "open" ? "bg-sky-300" : kind === "free" ? "bg-lime-300" : "bg-tang-400";
+  return (
+    <span className={`inline-block rounded-full border border-ink font-extrabold tracking-wide uppercase ${colour} ${small ? "ml-1 px-1.5 py-px align-[2px] text-[9px]" : "px-2 py-0.5 text-[10px]"}`}>
+      {text}
+    </span>
   );
 }

@@ -322,13 +322,13 @@ export default async function Home() {
               <div className="container-x">
                 <div className="flex flex-wrap items-end justify-between gap-6">
                   <div className="max-w-2xl">
-                    <p className="eyebrow">IELTS Academic</p>
-                    <h2 className="section-title mt-3">The IELTS centre: learn, practise, test</h2>
+                    <p className="eyebrow">IELTS Academic · free with an account</p>
+                    <h2 className="section-title mt-3">Free IELTS practice: learn, practise, test</h2>
                     <p className="mt-4 text-lg text-ink-2">
                       Learn each question type, practise it, then take a full test. Writing and Speaking are marked in about a minute, with clear steps from your band to Band 9.
                     </p>
                   </div>
-                  <Link href="/ielts" className="btn btn-accent btn-lg">Open the IELTS centre</Link>
+                  <Link href="/ielts" className="btn btn-accent btn-lg">Open free IELTS practice</Link>
                 </div>
                 <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
                   {skills.map(([name, text, learn, practise]) => (

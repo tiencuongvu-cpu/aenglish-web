@@ -40,6 +40,7 @@ export default function HomeTV({ videos, offerEnds, autoplay }: { videos: TvVide
   const [muted, setMuted] = useState(true);
   const [time, setTime] = useState(0);
   const [cc, setCc] = useState(true);
+  const [picker, setPicker] = useState(false); // the video titles floating on the screen
   const audio = useRef<HTMLAudioElement>(null);
   const frame = useRef<HTMLIFrameElement>(null);
   const drag = useRef<{ kind: "move" | "size"; px: number; py: number; box: Box } | null>(null);
@@ -114,6 +115,7 @@ export default function HomeTV({ videos, offerEnds, autoplay }: { videos: TvVide
   const goItem = useCallback(
     (i: number) => {
       audio.current?.pause();
+      setPicker(false);
       setItem(i);
       setTime(0);
       if (audio.current) audio.current.currentTime = 0;
@@ -261,6 +263,15 @@ export default function HomeTV({ videos, offerEnds, autoplay }: { videos: TvVide
               />
             )
           )}
+          {videos.length > 0 && (picker || (!playing && item === 0 && time > 0)) && (
+            <TitleTicker
+              items={[{ title: "Aenglish in 60 seconds", id: "intro" }, ...videos]}
+              current={item}
+              big={big}
+              onPick={goItem}
+              onClose={() => setPicker(false)}
+            />
+          )}
         </div>
 
         {/* Words of the intro, under the picture like subtitles, so they never cover it. */}
@@ -295,6 +306,11 @@ export default function HomeTV({ videos, offerEnds, autoplay }: { videos: TvVide
           ) : (
             <span className="ml-1 min-w-0 flex-1 truncate text-xs font-bold">{playingItem?.title}</span>
           )}
+          {videos.length > 0 && (
+            <TvBtn label={picker ? "Hide the video list" : "Choose a video"} onClick={() => setPicker(!picker)}>
+              <span className={picker ? "text-tang-400" : ""}>☰</span>
+            </TvBtn>
+          )}
           <span className="h-4 w-4 shrink-0 cursor-nwse-resize touch-none" onPointerDown={onDown("size")} aria-hidden="true" title="Drag to resize">
             <svg viewBox="0 0 16 16" className="h-4 w-4 text-paper/60"><path d="M15 6 6 15M15 11l-4 4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
           </span>
@@ -306,23 +322,6 @@ export default function HomeTV({ videos, offerEnds, autoplay }: { videos: TvVide
           </button>
         )}
 
-        {/* Playlist: the intro and the admin's YouTube videos. */}
-        {videos.length > 0 && (
-          <div className="mt-1.5 flex gap-1 overflow-x-auto pb-0.5" role="tablist" aria-label="Videos">
-            {[{ title: "Aenglish in 60 seconds", id: "intro" }, ...videos].map((v, i) => (
-              <button
-                key={v.id}
-                type="button"
-                role="tab"
-                aria-selected={item === i}
-                onClick={() => goItem(i)}
-                className={`shrink-0 rounded-full px-2.5 py-1 text-[11px] font-bold ${item === i ? "bg-tang-400 text-ink" : "bg-paper/10 text-paper hover:bg-paper/20"}`}
-              >
-                {v.title}
-              </button>
-            ))}
-          </div>
-        )}
       </div>
 
       <audio
@@ -335,10 +334,98 @@ export default function HomeTV({ videos, offerEnds, autoplay }: { videos: TvVide
         onVolumeChange={(e) => setMuted(e.currentTarget.muted)}
         onEnded={() => {
           setPlaying(false);
-          if (videos.length) goItem(1);
+          if (videos.length) setPicker(true);
         }}
       />
     </section>
+  );
+}
+
+/**
+ * The video titles, floating along the bottom of the screen. When they do not all fit, they move slowly from right to
+ * left so every title passes by; they stop while the pointer or a finger is on them, so a title is easy to tap.
+ */
+function TitleTicker({ items, current, big, onPick, onClose }: { items: { title: string; id: string }[]; current: number; big: boolean; onPick: (i: number) => void; onClose: () => void }) {
+  const box = useRef<HTMLDivElement>(null);
+  const track = useRef<HTMLUListElement>(null);
+  const [moving, setMoving] = useState(false);
+  const [held, setHeld] = useState(false);
+  const [secs, setSecs] = useState(20);
+  const release = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    const measure = () => {
+      const b = box.current;
+      const t = track.current;
+      if (!b || !t) return;
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      // The track holds the titles twice when moving; one copy's width decides.
+      const one = moving ? t.scrollWidth / 2 : t.scrollWidth;
+      const fits = one <= b.clientWidth - (moving ? 8 : 0); // a little slack so it never flips back and forth
+      setMoving(!fits && !reduce);
+      setSecs(Math.max(12, one / 22)); // about 22 pixels a second: slow enough to read and tap
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    if (box.current) ro.observe(box.current);
+    return () => ro.disconnect();
+  }, [items.length, moving]);
+
+  const hold = () => {
+    if (release.current) clearTimeout(release.current);
+    setHeld(true);
+  };
+  const letGo = (ms: number) => {
+    if (release.current) clearTimeout(release.current);
+    release.current = setTimeout(() => setHeld(false), ms);
+  };
+  const list = moving ? [...items, ...items] : items;
+
+  return (
+    <div className="tv-scene absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/70 to-transparent px-2 pt-5 pb-2" data-tv-titles>
+      <div className="mb-1 flex items-center justify-between px-0.5">
+        <p className={`font-extrabold tracking-wide text-paper uppercase ${big ? "text-[10px]" : "text-[9px]"}`}>Choose a video</p>
+        <button type="button" onClick={onClose} className="rounded px-1 text-xs font-bold text-paper/80 hover:text-paper" aria-label="Hide the video list">×</button>
+      </div>
+      <div
+        ref={box}
+        className={`overflow-hidden ${moving ? "" : "overflow-x-auto"}`}
+        onPointerEnter={hold}
+        onPointerLeave={() => letGo(300)}
+        onTouchStart={hold}
+        onTouchEnd={() => letGo(4000)}
+        onFocus={hold}
+        onBlur={() => letGo(300)}
+      >
+        <ul
+          ref={track}
+          className={`flex w-max gap-1.5 ${moving ? "tv-ticker" : ""}`}
+          style={moving ? { animationDuration: `${secs}s`, animationPlayState: held ? "paused" : "running" } : undefined}
+        >
+          {list.map((v, k) => {
+            const i = k % items.length;
+            const copy = k >= items.length;
+            return (
+              <li key={`${v.id}-${k}`}>
+                <button
+                  type="button"
+                  onClick={() => onPick(i)}
+                  tabIndex={copy ? -1 : 0}
+                  aria-hidden={copy || undefined}
+                  title={v.title}
+                  className={`max-w-[15rem] truncate rounded-full border-2 px-2.5 py-1 font-bold whitespace-nowrap shadow-[2px_2px_0_0_var(--color-ink)] transition hover:-translate-y-0.5 ${big ? "text-xs" : "text-[11px]"} ${
+                    i === current ? "border-ink bg-tang-400 text-ink" : "border-paper/70 bg-white text-ink"
+                  }`}
+                >
+                  {i === 0 ? "▶ " : ""}
+                  {v.title}
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </div>
   );
 }
 

@@ -355,7 +355,12 @@ function Detail({ s, row, map, onClose }: { s: RoadStop; row?: Row; map: Roadmap
         <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
           <Link href={`${s.lesson}-prep`} className="font-bold text-brand-600 hover:underline">Before class: read and learn first</Link>
           <Link href={`${s.lesson}-extra`} className="font-bold text-brand-600 hover:underline">Extra practice</Link>
-          <Link href={`${s.lesson}/teacher`} className="text-mute hover:underline">For teachers: lesson plan and answer keys</Link>
+          <Link href={`${s.lesson}/teacher`} className="text-mute hover:underline">For teachers: lesson plans, answer keys and forms</Link>
+        </div>
+      )}
+      {s.kind !== "unit" && (
+        <div className="mt-3 text-sm">
+          <Link href={`${s.lesson.split("/").slice(0, 3).join("/")}/assessment#${s.lesson.split("/").pop()}`} className="text-mute hover:underline">For teachers: how to run it and the assessment form</Link>
         </div>
       )}
       {s.audio && (

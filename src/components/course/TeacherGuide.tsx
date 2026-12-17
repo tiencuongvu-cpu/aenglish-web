@@ -3,9 +3,11 @@
  * stages, timing, steps and answer keys, then homework, what to watch for and marking. Used on the
  * teacher's guide page and in the teacher's book PDF, so both say the same thing.
  */
+import type { Session, StageForm } from "@/lib/course/assessment";
 import type { UnitGuide } from "@/lib/course/teacher";
+import { SessionExtras, SessionFormView, StageFormView } from "./AssessmentForm";
 
-export default function TeacherGuide({ g, print = false }: { g: UnitGuide; print?: boolean }) {
+export default function TeacherGuide({ g, print = false, sessions = [], unitForm }: { g: UnitGuide; print?: boolean; sessions?: Session[]; unitForm?: StageForm }) {
   return (
     <div className={print ? "tg tg-print" : "tg grid gap-8"} data-teacher-guide={g.code}>
       <section className="grid gap-4 md:grid-cols-2">
@@ -43,15 +45,23 @@ export default function TeacherGuide({ g, print = false }: { g: UnitGuide; print
         </ul>
       </section>
 
-      {g.classes.map((c) => (
-        <section key={c.title} className="tg-class rounded-2xl border-2 border-ink bg-white p-5">
+      {g.classes.map((c, ci) => {
+        const ses = sessions[ci];
+        return (
+        <section key={c.title} id={ses?.id.toLowerCase()} className="tg-class scroll-mt-24 rounded-2xl border-2 border-ink bg-white p-5">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <h3 className="font-display text-2xl font-bold">{c.title.replace(/^./, (x) => x.toUpperCase())}</h3>
-            <span className="chip bg-paper-2">{c.minutes} minutes</span>
+            <span className="chip bg-paper-2">{ses ? `Week ${ses.week}, ${ses.dayName} · ` : ""}{c.minutes} minutes</span>
           </div>
-          <p className="mt-2 text-[15px]">
-            <b>Aims:</b> {c.aims.join("; ")}.
-          </p>
+          {ses ? (
+            <div className="mt-4">
+              <SessionExtras s={ses} />
+            </div>
+          ) : (
+            <p className="mt-2 text-[15px]">
+              <b>Aims:</b> {c.aims.join("; ")}.
+            </p>
+          )}
           <ol className="mt-4 grid gap-3">
             {c.stages.map((s, i) => (
               <li key={s.name} className="tg-stage grid gap-2 rounded-xl bg-paper-2 p-4 sm:grid-cols-[7rem_1fr]">
@@ -85,8 +95,17 @@ export default function TeacherGuide({ g, print = false }: { g: UnitGuide; print
             <p className="rounded-xl bg-butter-100 p-3"><b>Help weaker students:</b> {c.support}</p>
             <p className="rounded-xl bg-lilac-100 p-3"><b>Stretch stronger students:</b> {c.stretch}</p>
           </div>
+          {ses?.form && (
+            <details className="mt-4 rounded-xl bg-paper-2 p-4">
+              <summary className="cursor-pointer font-bold">Session form: score each student from 1 to 4</summary>
+              <div className="mt-3">
+                <SessionFormView f={ses.form} />
+              </div>
+            </details>
+          )}
         </section>
-      ))}
+        );
+      })}
 
       <section className="grid gap-4 md:grid-cols-2">
         <div className="rounded-2xl border border-line bg-white p-5">
@@ -134,6 +153,16 @@ export default function TeacherGuide({ g, print = false }: { g: UnitGuide; print
           </div>
         </div>
       </section>
+
+      {unitForm && (
+        <section id="unit-form" className="scroll-mt-24 rounded-2xl border-2 border-ink bg-white p-5">
+          <h3 className="font-display text-2xl font-bold">End-of-unit form</h3>
+          <p className="mt-1 text-[15px] text-ink-2">Fill it in after the last class of the unit, with the scores the site shows. It goes to the student and parents.</p>
+          <div className="mt-4">
+            <StageFormView f={unitForm} />
+          </div>
+        </section>
+      )}
     </div>
   );
 }

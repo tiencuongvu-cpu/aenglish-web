@@ -53,6 +53,7 @@ export default function ParentReportCard({ studentId, firstName, months, saved, 
         </button>
       </div>
       {sent?.sent_at && <p className="text-xs font-semibold text-lime-700">Sent to {sent.sent_to} on {new Date(sent.sent_at).toLocaleDateString("en-GB", { timeZone: "Asia/Ho_Chi_Minh" })}.</p>}
+      {!sent?.sent_at && <p className="text-xs text-mute">Saved reports appear on the parent page two days after your last change, or straight away when you email them.</p>}
       {msg && <p className="text-xs text-mute">{msg}</p>}
       <textarea className="input h-72" name="body" value={body} onChange={(e) => setBody(e.target.value)} placeholder={`Press "Draft with AI" to write ${firstName}'s report for this month from their saved work, then edit it.`} />
       <div className="flex flex-wrap items-center gap-2">

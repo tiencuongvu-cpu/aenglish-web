@@ -9,6 +9,9 @@ export async function register() {
     // Daily database backup to a private folder on the server (src/lib/ops/backup.ts).
     const { startBackupSchedule } = await import("./lib/ops/backup");
     startBackupSchedule();
+    // Automatic email notices (late homework, fees, new reports), only when the admin switched them on.
+    const { startNoticeSchedule } = await import("./lib/notices");
+    startNoticeSchedule();
   }
 }
 

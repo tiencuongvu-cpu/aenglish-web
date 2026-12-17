@@ -27,6 +27,7 @@ import { loadBandSeries } from "@/lib/progress/bands";
 import NextLesson from "@/components/schedule/NextLesson";
 import BadgesCard from "@/components/progress/Badges";
 import WeeklyEmailCard from "@/components/student/WeeklyEmailCard";
+import NoticesCard from "@/components/student/NoticesCard";
 import { loadAchievements } from "@/lib/progress/badges";
 import HowToUse from "@/components/HowToUse";
 import ActionForm from "@/components/ActionForm";
@@ -676,6 +677,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 </div>
               </div>
               <WeeklyEmailCard />
+              <NoticesCard />
             </section>
           </div>
         )}
@@ -688,6 +690,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
               <Link href="/speaking/progress" className="chip bg-lime-100 hover:bg-white">🎤 Speaking bands</Link>
               <Link href="/tests/progress" className="chip bg-butter-100 hover:bg-white">🎧 Test results</Link>
               <Link href="/student/plan" className="chip bg-lilac-100 hover:bg-white">🗺️ My study plan</Link>
+              <Link href="/record" className="chip bg-rose-100 hover:bg-white">🖨️ My study record (print or PDF)</Link>
             </nav>
             <section className="grid gap-6 lg:grid-cols-[1fr_1.2fr] [&>*]:min-w-0" id="my-week">
               <div className="space-y-3">

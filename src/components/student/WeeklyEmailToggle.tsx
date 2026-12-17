@@ -4,8 +4,17 @@ import { useState } from "react";
 import { setWeeklyEmail } from "@/app/student/email-actions";
 import { useBusy } from "@/lib/use-action";
 
-/** The on/off switch for the weekly story email (saved straight away). */
-export default function WeeklyEmailToggle({ initial }: { initial: boolean }) {
+/** An on/off email switch (saved straight away): the weekly story email by default. */
+export default function WeeklyEmailToggle({
+  initial,
+  action = setWeeklyEmail,
+  label = "Weekly story email",
+}: {
+  initial: boolean;
+  /** Any on/off server action (the weekly email by default; also the automatic notices). */
+  action?: (on: boolean) => Promise<{ ok?: string; error?: string }>;
+  label?: string;
+}) {
   const [on, setOn] = useState(initial);
   const [msg, setMsg] = useState<{ ok?: string; error?: string } | null>(null);
   const [pending, start, done] = useBusy();
@@ -15,13 +24,13 @@ export default function WeeklyEmailToggle({ initial }: { initial: boolean }) {
         type="button"
         role="switch"
         aria-checked={on}
-        aria-label="Weekly story email"
+        aria-label={label}
         disabled={pending}
         onClick={() => {
           const next = !on;
           setMsg(null);
           start(async () => {
-            const r = await setWeeklyEmail(next);
+            const r = await action(next);
             if (r.ok) setOn(next);
             setMsg(r);
           });

@@ -79,7 +79,10 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
             <p className="eyebrow">Student progress</p>
             <h1 className="h1 mt-1">{st.full_name}</h1>
             <p className="text-sm text-mute">{st.username ? `@${st.username} · ` : ""}{cls.map((c) => `${c.name} (${c.level})`).join(", ") || "Not in a class"}</p>
-            <Link href={`/teacher/students/${id}/work`} className="btn btn-accent mt-3">All work: answers and writing →</Link>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <Link href={`/teacher/students/${id}/work`} className="btn btn-accent">All work: answers and writing →</Link>
+              <Link href={`/record?student=${id}`} className="btn-ghost">🖨️ Study record (print or PDF)</Link>
+            </div>
             {canEmail && (
               <div className="mt-4 max-w-md" data-student-email>
                 <ContactEmailForm

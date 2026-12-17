@@ -84,8 +84,8 @@ function db(): Record<string, Row[]> {
       demoPlannedPosts(),
     ),
     pig_pens: demoPens(),
-    writing_attempts: demoWritingAttempts(),
-    speaking_attempts: demoSpeakingAttempts(),
+    writing_attempts: demoWritingAttempts().map((r) => ({ teacher_scores: null, ...r })),
+    speaking_attempts: demoSpeakingAttempts().map((r) => ({ teacher_scores: null, ...r })),
     student_notes: demoNotes(),
     progress_summaries: demoSummaries(),
     lesson_results: demoLessonResults(),
@@ -101,6 +101,7 @@ function db(): Record<string, Row[]> {
     // Weekly story email: three students turned it on (one has no email address, so two would get it).
     email_prefs: ["minhanh", "ducthang", "quocbao"].map((u) => ({ student_id: FX_PROFILES.find((p) => p.username === u)!.id, weekly: true, updated_at: iso(-24 * 3) })),
     story_emails: [],
+    notify_log: [],
     messages: [
       { id: "dm000000-0000-4000-8000-000000000001", name: "Hoàng Thị Lan", email: "lan.parent@example.com", topic: "course", body: "Hello, my son is in grade 8 and got 6/12 on your level check. Is there an A2 or B1 class at the weekend? Thank you.", handled: false, created_at: iso(-5) },
       { id: "dm000000-0000-4000-8000-000000000004", name: "Nguyễn Minh Anh", email: "minhanh.nguyen@example.com", phone: "0900 000 111", topic: "course", status: "new", body: "Course registration: Core English B2 Upper-Intermediate. Evenings suit me best.", details: { kind: "course-registration", course: "b2", courseName: "Core English B2 Upper-Intermediate", price: 3_000_000, offer: 30, registeredAt: iso(-3) }, handled: false, created_at: iso(-3) },
@@ -189,7 +190,7 @@ function demoPens(): Row[] {
 }
 
 /** Primary keys, for upserts and new rows. */
-const PK: Record<string, string> = { lesson_results: "student_id,slug", study_log: "student_id,day,kind,ref", pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id", class_teachers: "class_id,teacher_id", email_prefs: "student_id", word_bank: "student_id,word" };
+const PK: Record<string, string> = { lesson_results: "student_id,slug", study_log: "student_id,day,kind,ref", pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id", class_teachers: "class_id,teacher_id", email_prefs: "student_id", notify_log: "kind,ref,student_id,recipient", word_bank: "student_id,word" };
 
 // relation name -> [table, local key, foreign key, one|many]
 const REL: Record<string, Record<string, [string, string, string, "one" | "many"]>> = {
@@ -259,6 +260,7 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
     case "messages":
     case "post_views":
     case "story_emails":
+    case "notify_log":
       return false;
     case "email_prefs":
       return row.student_id === uid;
@@ -584,6 +586,10 @@ export function createDemoClient(uid: string | null) {
         const rows = [{ teacher_id: cls.teacher_id, full_name: nameOf(cls.teacher_id), role: "main" }];
         for (const t of data.class_teachers ?? []) if (t.class_id === cid) rows.push({ teacher_id: t.teacher_id, full_name: nameOf(t.teacher_id), role: String(t.role) });
         return { data: rows, error: null };
+      }
+      if (name === "teaches_student") {
+        // Like the real function: an admin, or a teacher of one of the student's classes.
+        return { data: !!uid && (me?.role === "admin" || (me?.role === "teacher" && demoTeaches(data, uid, String(args?.sid ?? "")))), error: null };
       }
       if (name === "auth_user_id_by_email") {
         // Like the real function: service role only; finds the account that signs in with this email.

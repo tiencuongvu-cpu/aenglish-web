@@ -21,6 +21,33 @@ function diffClass(d: number) {
   return a <= 0.5 ? "bg-lime-100" : a <= 1 ? "bg-butter-100" : "bg-rose-100";
 }
 
+type Sb = Awaited<ReturnType<typeof requireRole>>["supabase"];
+type AgreeRow = { kind: string; key: string; n: number; gap: number; mae: number; within: number };
+
+/** Round 3: where a teacher gave their own bands, how far the AI estimate was from them. Null before update 024. */
+async function teacherAgreement(supabase: Sb): Promise<AgreeRow[] | null> {
+  const out: AgreeRow[] = [];
+  for (const kind of ["writing", "speaking"] as const) {
+    const keys = [...KEYS[kind], "overall"];
+    const { data, error } = await supabase.from(`${kind}_attempts`).select(`teacher_scores, ${keys.join(", ")}`).not("teacher_scores", "is", null).limit(1000);
+    if (error) return null;
+    const rows = (data ?? []) as unknown as Record<string, unknown>[];
+    for (const key of keys) {
+      const d = rows
+        .map((r) => {
+          const t = (r.teacher_scores as Record<string, number> | null)?.[key];
+          const ai = r[key];
+          return t == null || ai == null ? null : Number(ai) - Number(t);
+        })
+        .filter((x): x is number => x != null && Number.isFinite(x));
+      if (!d.length) continue;
+      const mean = (f: (x: number) => number) => Math.round((d.reduce((a, x) => a + f(x), 0) / d.length) * 100) / 100;
+      out.push({ kind, key, n: d.length, gap: mean((x) => x), mae: mean((x) => Math.abs(x)), within: Math.round((d.filter((x) => Math.abs(x) <= 0.5).length / d.length) * 100) });
+    }
+  }
+  return out;
+}
+
 export default async function CalibrationPage({ searchParams }: { searchParams: Promise<{ run?: string }> }) {
   const { supabase } = await requireRole("admin");
   const { run: pick } = await searchParams;
@@ -30,6 +57,7 @@ export default async function CalibrationPage({ searchParams }: { searchParams: 
   const results = current ? await supabase.from("calibration_results").select("sample_id, kind, intended, given, intended_overall, given_overall, error").eq("run_id", current.id).order("created_at") : null;
   const rows = (results?.data ?? []) as Result[];
   const s = current?.summary;
+  const agree = await teacherAgreement(supabase);
 
   return (
     <>
@@ -105,6 +133,39 @@ export default async function CalibrationPage({ searchParams }: { searchParams: 
             </div>
           )}
 
+          {agree && (
+            <div className="mt-8" data-teacher-vs-ai>
+              <p className="section-title">Teacher vs AI on real student work</p>
+              <p className="mt-1 max-w-3xl text-sm text-mute">
+                When a teacher gives their own bands on a student&apos;s Writing or Speaking practice, the site compares them with the AI estimate. A plus gap means the AI marked higher than the teacher.
+              </p>
+              {agree.length === 0 ? (
+                <p className="mt-3 rounded-2xl bg-paper p-4 text-sm">No teacher bands yet. Teachers add them on any student&apos;s practice page under &ldquo;Your own bands&rdquo;.</p>
+              ) : (
+                <div className="mt-3 overflow-x-auto">
+                  <table className="w-full min-w-[520px] text-sm">
+                    <thead>
+                      <tr className="text-left text-mute">
+                        <th className="p-2">Skill</th><th className="p-2">Criterion</th><th className="p-2">Marked by both</th><th className="p-2">Average gap</th><th className="p-2">Average distance</th><th className="p-2">Within half a band</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {agree.map((r) => (
+                        <tr key={r.kind + r.key} className="border-t border-ink/10">
+                          <td className="p-2 capitalize">{r.kind}</td>
+                          <td className="p-2 font-semibold">{({ ta: "Task", cc: "Coherence", lr: "Vocabulary", gra: "Grammar", fc: "Fluency", pr: "Pronunciation", overall: "Overall" } as Record<string, string>)[r.key] ?? r.key}</td>
+                          <td className="p-2">{r.n}</td>
+                          <td className="p-2">{r.gap > 0 ? "+" : ""}{r.gap}</td>
+                          <td className={`p-2 ${diffClass(r.mae)}`}>{r.mae}</td>
+                          <td className="p-2">{r.within}%</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+            </div>
+          )}
           {list.length > 1 && (
             <div className="mt-6">
               <p className="section-title">Earlier checks</p>

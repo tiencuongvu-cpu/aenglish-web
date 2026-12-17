@@ -1,6 +1,9 @@
 /** One exercise of a course unit, printed like a course book: numbered items, options, blanks, and its answers for the key. */
 import { Fragment } from "react";
 import type { Exercise } from "@/lib/course/types";
+import { questionsLabel } from "@/lib/course/numbering";
+
+export { numberedThrough, questionsLabel, startsOf } from "@/lib/course/numbering";
 
 const LETTER = "ABCDEFGH";
 const ROMAN = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"];
@@ -20,10 +23,11 @@ function GapLine({ line, n }: { line: string; n: number }) {
   );
 }
 
-export function ExerciseBlock({ ex, id }: { ex: Exercise; id: string }) {
+export function ExerciseBlock({ ex, id, start }: { ex: Exercise; id: string; start?: number }) {
+  const s = start ?? 1;
   return (
     <div className="cb-ex" id={id}>
-      <p className="cb-ex-title">{ex.title}</p>
+      <p className="cb-ex-title">{start ? `${questionsLabel(start, ex)} · ${ex.title}` : ex.title}</p>
       <p className="cb-ex-instr">{ex.instruction}</p>
       {ex.kind === "headings" && (
         <div className="cb-headings">
@@ -41,7 +45,7 @@ export function ExerciseBlock({ ex, id }: { ex: Exercise; id: string }) {
         {ex.kind === "choice" &&
           ex.items.map((it, i) => (
             <li key={i} className="bk-avoid">
-              <span className="cb-n">{i + 1}</span>
+              <span className="cb-n">{s + i}</span>
               <span>
                 {it.q}
                 <span className="cb-opts">
@@ -57,7 +61,7 @@ export function ExerciseBlock({ ex, id }: { ex: Exercise; id: string }) {
         {ex.kind === "tfng" &&
           ex.items.map((it, i) => (
             <li key={i}>
-              <span className="cb-n">{i + 1}</span>
+              <span className="cb-n">{s + i}</span>
               <span className="cb-grow">{it.q}</span>
               <span className="cb-line">{"\u00a0"}</span>
             </li>
@@ -65,7 +69,7 @@ export function ExerciseBlock({ ex, id }: { ex: Exercise; id: string }) {
         {ex.kind === "headings" &&
           ex.items.map((it, i) => (
             <li key={i}>
-              <span className="cb-n">{i + 1}</span>
+              <span className="cb-n">{s + i}</span>
               <span className="cb-grow">{it.para}</span>
               <span className="cb-line">{"\u00a0"}</span>
             </li>
@@ -73,16 +77,16 @@ export function ExerciseBlock({ ex, id }: { ex: Exercise; id: string }) {
         {ex.kind === "gaps" &&
           ex.items.map((it, i) => (
             <li key={i}>
-              <span className="cb-n">{i + 1}</span>
+              <span className="cb-n">{s + i}</span>
               <span>
-                <GapLine line={it} n={i + 1} />
+                <GapLine line={it} n={s + i} />
               </span>
             </li>
           ))}
         {ex.kind === "open" &&
           ex.items.map((it, i) => (
             <li key={i}>
-              <span className="cb-n">{i + 1}</span>
+              <span className="cb-n">{s + i}</span>
               <span className="cb-grow">
                 {it.q}
                 <span className="cb-write" />

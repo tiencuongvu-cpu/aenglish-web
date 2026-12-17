@@ -8,14 +8,14 @@ export const C2_10: CourseUnit = {
   title: "The creative mind",
   theme: "Creativity",
   topic: "language",
-  ielts: "Speaking Part 3 at Band 9: extended, natural answers held together by discourse markers; Reading: matching headings, True / False / Not Given and sentence completion",
+  ielts: "C2 Proficiency Writing: essay and article; C2 Proficiency Speaking: long turn and collaborative task; IELTS Reading: matching headings, True / False / Not Given and sentence completion",
   goals: [
     "read a long article on the psychology of creativity and separate evidence from popular myth",
     "use spoken discourse markers (actually, mind you, if anything, or rather, come to think of it) precisely and naturally",
     "follow a university seminar and identify each speaker's view and how it changes",
     "pause at chunk boundaries and give discourse markers their natural intonation",
-    "give a two-minute talk and extended Part 3 answers at Band 9",
-    "write a Band 9 Task 1 report on a table with three measures and a Task 2 essay that discusses both views",
+    "discuss what helps creativity with a partner, then give a two-minute talk on a question card and extended answers in the discussion (C2 Proficiency Speaking)",
+    "write a C2 Proficiency essay that evaluates two texts on creativity and education, and an article about a time a limit led to a better idea",
   ],
 
   warmup: {
@@ -150,7 +150,7 @@ export const C2_10: CourseUnit = {
     trap: [
       { wrong: "Creativity helps us at work. On the other hand, it makes daily life more enjoyable.", right: "Creativity helps us at work, and, on top of that, it makes daily life more enjoyable.", why: "\"mặt khác\" in Vietnamese can add a point, but on the other hand in English always introduces a contrast. For addition, use on top of that, what's more or besides." },
       { wrong: "Actually, many young people in Vietnam are learning to code.", right: "These days, many young people in Vietnam are learning to code.", why: "actually means \"in fact\" and usually corrects an expectation. For \"hiện nay\", use these days, currently or at the moment." },
-      { wrong: "Firstly, art lessons are enjoyable. Secondly, moreover, they reduce stress.", right: "Well, for one thing, art lessons are enjoyable, and on top of that, they help to reduce stress.", why: "Written connectors (firstly, moreover, furthermore) sound memorised in Speaking Part 3. Examiners reward markers that sound like real conversation." },
+      { wrong: "Firstly, art lessons are enjoyable. Secondly, moreover, they reduce stress.", right: "Well, for one thing, art lessons are enjoyable, and on top of that, they help to reduce stress.", why: "Written connectors (firstly, moreover, furthermore) sound memorised in the Speaking discussion. Examiners reward markers that sound like real conversation." },
     ],
     practice: [
       {
@@ -191,8 +191,8 @@ export const C2_10: CourseUnit = {
       },
       {
         kind: "open",
-        title: "D. Speaking Part 3 at Band 9",
-        instruction: "Answer each Part 3 question in four or five sentences. Use at least two discourse markers from this unit. Then compare your answer with the Band 9 model.",
+        title: "D. Speaking: the discussion at C2 level",
+        instruction: "Answer each discussion question in four or five sentences. Use at least two discourse markers from this unit. Then compare your answer with the model answer.",
         items: [
           { q: "Do you think schools in your country do enough to encourage creativity?", answer: "Well, I'd say they're getting better, but there's still some way to go. I mean, most of the timetable is built around exams, and exams tend to reward the single correct answer rather than an interesting wrong one. That said, I've noticed a lot of schools setting project work now, which is a step in the right direction. If anything, I think the bigger obstacle is marking: as long as neatness and accuracy carry most of the marks, students will quite sensibly avoid taking risks." },
           { q: "Some people say technology makes us less creative because it does the thinking for us. What's your view?", answer: "Actually, I'd see it almost the other way round. Technology takes over a lot of routine work, which in theory frees up time for the creative part. Mind you, it depends entirely on how people use it. If you ask an app for an answer every time you're stuck, you never get that period of struggling with a problem, which is, come to think of it, exactly where most good ideas come from. So it's less the tool itself than the habits we build around it." },
@@ -233,7 +233,7 @@ export const C2_10: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening Section 3: Multiple choice",
+        title: "IELTS Listening Part 3: Multiple choice",
         instruction: "Choose the correct answer, A, B or C.",
         items: [
           { q: "What was Linh's first reaction to the seminar question?", options: ["Creativity cannot be taught in the same way as an academic subject.", "Creativity depends mainly on natural talent.", "Creativity is best developed through science lessons."], answer: 0 },
@@ -244,7 +244,7 @@ export const C2_10: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening Section 3: Note completion",
+        title: "IELTS Listening Part 3: Note completion",
         instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
           "Marcus's school: art marks given mostly for [[neatness]]",
@@ -292,88 +292,97 @@ export const C2_10: CourseUnit = {
   },
 
   speaking: {
+    exam: "C2 Proficiency",
     part1: [
       "Do you think of yourself as a creative person?",
       "What creative activities did you enjoy as a child?",
       "Is it easier to come up with ideas alone or with other people?",
       "Where do you usually get your best ideas?",
     ],
-    card: {
-      cue: "Describe a time when you found a creative solution to a problem.",
-      points: ["what the problem was", "how you approached it", "who, if anyone, helped you"],
-      explain: "and explain why you think the solution worked.",
-    },
-    notes: [
-      "2nd yr uni: faculty English club",
-      "attendance 40 → about 12; zero budget",
-      "asked ex-members: felt like another class",
-      "new format: bring a real problem; Khoa's 10-min 'swap'",
-      "2 months: 30-odd regulars; ownership; constraint helped",
+    pictures: [
+      "A child is building an unusual structure out of cardboard boxes and tape on a living-room floor.",
+      "A team of engineers are sketching ideas on a glass wall covered with sticky notes.",
+      "An elderly calligrapher is practising the same character again and again on rice paper.",
+      "A young musician is recording a song alone in a small bedroom studio at night.",
+      "A class of students are sitting in rows, copying notes from the board.",
     ],
-    model: {
-      band: "Band 9",
-      text:
-        "Well, the example that springs to mind is from my second year at university, when I was running the English club in my faculty. When I took it over, attendance had dropped from around forty people a week to barely a dozen, and we had, quite literally, no budget at all, so the obvious solutions, like inviting guest speakers or offering snacks, were out of the question.\n\nInitially, I did what I suppose most people would do: I put up more posters and sent more messages. And, unsurprisingly, it made no difference whatsoever. So I stepped back and actually asked the people who'd stopped coming why they'd stopped. What came out of it, rather to my surprise, wasn't that the club was boring; it was that it felt like another class. Someone stood at the front and chose a topic, and everyone else was expected to talk about it.\n\nSo we turned the format on its head. Instead of a topic, every member had to bring a real problem they needed English for, a job application, say, or an email to a professor abroad, and we'd work on those in small groups. A friend of mine, Khoa, came up with the idea of a ten-minute \"swap\" at the end, where you'd explain somebody else's problem to the whole room. Mind you, people were quite nervous about that at first.\n\nWithin about two months, we were back up to thirty-odd regulars. Why did it work? Essentially, I think, because it gave people ownership. The club stopped being something that was done to them and became something they shaped themselves. And, if anything, the lack of money helped, because it forced us to rethink the format rather than just throw resources at it. In hindsight, the constraint was the best thing that could have happened to us.",
+    collab: {
+      first: "What kind of thinking does each activity encourage?",
+      task: "Now look at all the pictures. Imagine that an education magazine is publishing a special issue called “Where do ideas come from?”, and these pictures show possible articles.",
+      question: "Talk together about what each picture suggests about the conditions that help or hinder creativity.",
+      decide: "decide which picture would make the most striking cover for the issue.",
     },
-    part3: [
+    longTurn: {
+      task: "Here is a card with a question for you to talk about. You can use the ideas on the card if you like.",
+      question: "Can creativity be taught?",
+      ideas: ["natural talent", "practice and skill", "the role of schools"],
+      partner: "Do schools in your country encourage creativity?",
+    },
+    model: {
+      band: "C2 Proficiency: a strong answer (Grade A)",
+      text:
+        "Well, that's an interesting one, because the answer depends a great deal on what we mean by creativity. If we mean the rare genius who transforms an entire field, then probably not. But if we mean the everyday ability to come up with useful, original ideas, I'd say it can certainly be developed, if not taught in the narrow sense.\n\nNatural talent obviously plays a part. Some people seem to make unexpected connections almost effortlessly. Mind you, when you look closely at people we call naturally creative, you usually find years of intense practice behind what looks like spontaneous inspiration.\n\nThat brings me to skill. Paradoxically, creativity often depends on mastering conventions first. The calligrapher in the picture, for instance, has probably copied the same characters thousands of times, and only then can she break the rules in a way that's interesting rather than simply careless. So, if anything, creativity and discipline aren't opposites; one tends to grow out of the other.\n\nAs for schools, I think they can do a great deal, though not by adding a lesson called “creativity” to the timetable. What helps is giving students open-ended problems, tolerating wrong answers and allowing time for ideas to develop. That said, schools are under enormous pressure to produce exam results, and exams generally reward the single correct answer, which pulls in exactly the opposite direction.\n\nSo, come to think of it, the real question may not be whether creativity can be taught, but whether our education systems are willing to make room for it.",
+    },
+    part4: [
       "Do you think schools in your country do enough to encourage creativity?",
       "Some people say technology makes us less creative because it does the thinking for us. What's your view?",
       "Is creativity more important in some jobs than in others, or is it valuable in every kind of work?",
     ],
     phrases: [
       "Well, that's an interesting one, because …",
-      "If anything, …",
+      "if not … in the narrow sense",
       "Mind you, …",
+      "Paradoxically, …",
+      "So, if anything, …",
       "That said, …",
       "Come to think of it, …",
-      "What came out of it, rather to my surprise, was …",
+      "Wouldn't you agree that …?",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table with three measures)",
-        task: 1,
-        prompt:
-          "The table below shows three measures of creativity at work in five sectors in Northvale, a medium-sized city, in 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Creativity at work by sector, Northvale, 2025",
-          head: ["Sector", "Employees with regular time for creative thinking (%)", "Employees who proposed an idea that was adopted (%)", "Average days of creativity training per year"],
-          rows: [
-            ["Advertising and design", "71", "46", "4.5"],
-            ["Software", "58", "39", "3"],
-            ["Education", "34", "22", "1.5"],
-            ["Manufacturing", "23", "18", "1"],
-            ["Retail", "15", "7", "0.5"],
-          ],
-        },
-        target: "170–200 words (Band 9: group the data; do not list every number)",
+        label: "Writing 1 · C2 Proficiency Part 1 (essay)",
+        task: 2,
+        prompt: "Read the two texts below on creativity and education.",
+        texts: [
+          {
+            title: "Born, not made",
+            text: "Every teacher has met the student whose ideas seem to come from nowhere, and the hardworking classmate who, however hard they try, produces only competent imitations. Creativity, like perfect pitch, appears to be largely a gift. Schools can supply knowledge and technique, but they cannot manufacture originality, and attempts to do so often result in timetabled 'creative' activities that are anything but. It would be more honest, and more useful, for schools to concentrate on what can genuinely be taught, and to recognise and support the talented few when they appear.",
+          },
+          {
+            title: "A capacity in everyone",
+            text: "Research on creativity increasingly suggests that it is less a mysterious gift than a set of habits: asking unusual questions, tolerating uncertainty, combining ideas from different fields and persisting through failure. These habits can be encouraged or suppressed. Education systems that reward only correct answers and punish mistakes tend to suppress them. Where students are given open-ended problems, time to experiment and permission to fail, creative thinking develops in a far wider range of people than the label 'talented' would suggest.",
+          },
+        ],
+        instruction:
+          "Write an essay summarising and evaluating the key points from both texts. Use your own words throughout as far as possible, and include your own ideas in your answer.",
+        target: "Write your answer in 240–280 words.",
         plan: [
-          { role: "Intro", idea: "Paraphrase: five sectors, three measures", develop: ["time for creative thinking; ideas adopted; training days"] },
-          { role: "Overview", idea: "The pattern across all three measures", develop: ["same ranking on every measure: advertising top, retail bottom", "time always higher than ideas adopted"] },
-          { role: "Body 1", idea: "The two leading sectors", develop: ["advertising and design: 71%, 46%, 4.5 days", "software: 58%, 39%, 3 days"] },
-          { role: "Body 2", idea: "The middle and the bottom", develop: ["education: 34%, 22%", "manufacturing: smallest gap (23% vs 18%)", "retail: 15%, a mere 7%, half a day"] },
+          { role: "Intro", idea: "Gift or habit?", develop: [] },
+          { role: "Text 1", idea: "Summarise and evaluate", develop: ["talent like perfect pitch; tokenistic activities; teach technique", "honest about limits; anecdote, not evidence"] },
+          { role: "Text 2", idea: "Summarise and evaluate", develop: ["habits; suppressed by right-answer systems; open problems", "evidence-based; perhaps optimistic"] },
+          { role: "Own view", idea: "Both, in different proportions", develop: ["develop the habits in all, stretch the gifted"] },
         ],
         model:
-          "The table compares five sectors in Northvale in 2025 on three indicators of workplace creativity: the proportion of employees with regular time for creative thinking, the proportion who had proposed an idea that was adopted, and the average number of days of creativity training per year.\n\nOverall, the sectors ranked in exactly the same order on all three measures, with advertising and design at the top and retail at the bottom. In every sector, more employees had time for creative thinking than had seen an idea adopted.\n\nAdvertising and design led by a considerable margin. Almost three quarters of its staff (71%) had regular creative time and 46% had had an idea adopted, supported by 4.5 days of training a year. Software followed, at 58%, 39% and 3 days respectively.\n\nEducation occupied the middle position, with roughly a third of staff (34%) having creative time and 22% proposing a successful idea. Manufacturing showed the narrowest gap between the two percentages, at 23% and 18%. Retail trailed far behind: only 15% of its employees had time for creative thinking, a mere 7% had had an idea adopted, and training averaged just half a day.",
-        trap: "With three measures and five rows, the temptation is to report all fifteen numbers in order. A Band 9 answer finds the pattern that links them (the same ranking every time; time always higher than adopted ideas) and uses the numbers only to support it.",
+          "Whether creativity is an innate gift or a capacity that education can develop is a long-standing question, and the two texts offer sharply contrasting answers.\n\nThe first writer regards creativity as essentially inborn, comparing it to perfect pitch and drawing on the familiar contrast between the naturally inventive student and the diligent one who merely imitates. Schools, it is argued, can transmit knowledge and technique but not originality, and their efforts to schedule creativity are frequently counterproductive. The text is refreshingly candid about the limits of teaching, yet its case rests almost entirely on classroom anecdote rather than evidence.\n\nThe second text, by contrast, appeals to research suggesting that creativity consists of learnable habits, such as questioning, accepting uncertainty and persevering after failure. These habits, the writer argues, are stifled by systems that reward only correct answers, but flourish when students are set open-ended tasks and allowed to make mistakes. This is the better-supported argument, though it may be somewhat optimistic about how widely such habits can be developed, and it says little about the role of talent.\n\nIn my view, both positions contain an element of truth, but in different proportions from those either writer suggests. Exceptional creative ability does seem unevenly distributed. However, the everyday creativity that most jobs and lives require is far more widespread than the first text allows, and it can certainly be encouraged or crushed by schooling. The sensible aim, then, is not to choose between nurturing the many and supporting the gifted few, but to design an education that does both.",
+        trap: "Discourse markers in writing are more formal than in speech: \"by contrast\" and \"in my view\", not \"mind you\" or \"come to think of it\".",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (discuss both views and give your opinion)",
+        label: "Writing 2 · C2 Proficiency Part 2 (article)",
         task: 2,
         prompt:
-          "Some people believe that creativity is an inborn talent that cannot be taught. Others argue that schools can and should develop creativity in every student. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "280–330 words",
+          "A magazine for university students is publishing a series called “Thinking differently”. You have been asked to write an article about a time when a constraint, such as a lack of time, money or equipment, led you or someone you know to a more creative solution than would otherwise have been found. Your article should describe the situation, explain how the constraint helped, and consider what this suggests about creativity more generally.\n\nWrite your article.",
+        target: "Write your answer in 280–320 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Why the question matters; your position", develop: ["the answer decides whether schools try at all", "partly innate, but schools can and should cultivate it"] },
-          { role: "Body 1", idea: "The case for an inborn talent", develop: ["striking differences between children", "teaching reduces creativity to techniques"] },
-          { role: "Body 2", idea: "The case for teaching it", develop: ["a cluster of habits, not one gift", "assessment teaches students to avoid risk"] },
-          { role: "Body 3 and conclusion", idea: "Your view, which absorbs part of the first", develop: ["ability varies, as in maths, but we still teach maths", "open problems; assess originality; failure as learning"] },
+          { role: "Title and hook", idea: "No money, one week", develop: [] },
+          { role: "Situation", idea: "A theatre club with no budget", develop: [] },
+          { role: "How the constraint helped", idea: "Shadows instead of sets", develop: ["audience reaction"] },
+          { role: "General point", idea: "Limits focus the mind; incubation", develop: [] },
         ],
         model:
-          "Whether creativity is a gift or a skill is a question with practical consequences, since the answer determines whether schools should try to develop it at all. While there is some truth in the view that creative ability is partly innate, I am persuaded that schools can, and should, cultivate it deliberately.\n\nThose who regard creativity as inborn point to the striking differences between individuals. Some children seem to produce unusual ideas effortlessly, while others, given identical opportunities, rarely do. Proponents of this view also argue that attempts to teach creativity tend to reduce it to a set of techniques, such as brainstorming exercises, which can generate many ideas without generating good ones. On this account, the most a school can do is avoid stifling the talent that some pupils already possess.\n\nThe opposing view rests on a different understanding of what creativity is. If it is seen not as a single gift but as a cluster of habits, such as producing alternatives before judging them, combining ideas from different fields and persisting after failure, then it is no more mysterious than any other skill. Habits of this kind can be modelled, practised and improved. Moreover, the way schools assess work has a powerful influence: where marks reward neatness and the single correct answer, pupils quickly learn that taking risks is unwise.\n\nIn my view, the second position is the more convincing, although it need not deny the first entirely. Natural ability undoubtedly varies, as it does in mathematics or music, yet nobody concludes from this that mathematics should not be taught. The sensible response is to give every pupil regular open-ended problems, to assess originality as well as accuracy, and to treat unsuccessful attempts as part of learning.\n\nIn conclusion, creativity may have an innate component, but it is far from fixed, and schools are well placed to develop it.",
-        trap: "Discourse markers belong in speech; an essay needs written cohesion. Do not write \"Mind you\" or \"Actually\" in Task 2. Use their written equivalents: \"That said\", \"In fact\", \"Admittedly\", \"On this account\".",
+          "The play that had no set\n\nThree weeks before our university theatre club's end-of-year production, we discovered that the budget we had been promised had disappeared. There was no money for scenery, costumes or lighting, and the play we had chosen was set in five different locations, including a ship in a storm. Cancelling seemed the only sensible option.\n\nInstead, someone suggested, half as a joke, that we perform it entirely in shadow. We had a single old projector, a white bedsheet and a great deal of cardboard. What followed was the most intense, and most enjoyable, fortnight of rehearsals any of us could remember. A cardboard cut-out, moved slowly across the sheet, became a ship; two actors shaking the sheet itself became the storm. Because the audience could see only silhouettes, the actors had to communicate through movement and voice alone, and their performances became noticeably sharper.\n\nOn the night, the audience was spellbound. Several people told us afterwards that it was the most original production the club had staged in years, which was rather ironic, given that it had been born out of a financial disaster.\n\nLooking back, I don't think we were suddenly more talented than usual. What changed was that the constraint made the obvious solutions impossible. With money, we would simply have built a ship, as every previous production had done. Without it, we were forced to ask what a ship actually needed to do on stage, and that question led somewhere far more interesting.\n\nThis seems to me to say something about creativity in general. We tend to imagine that ideas need freedom and resources, and up to a point they do. But a limit can focus the mind in a way that unlimited choice rarely does. Sometimes the most useful thing a creative team can be given is not more, but less.",
       },
     ],
   },
@@ -406,7 +415,7 @@ export const C2_10: CourseUnit = {
     sentences: [
       "Constraints, it seems, push people away from the first and most obvious answer.",
       "Any risk you took was a risk to your grade.",
-      "In hindsight, the constraint was the best thing that could have happened to us.",
+      "Looking back, I don't think we were suddenly more talented than usual.",
     ],
   },
 
@@ -427,5 +436,5 @@ export const C2_10: CourseUnit = {
   ],
 
   vnTip:
-    "Đừng dịch \"mặt khác\" thành \"on the other hand\" khi bạn chỉ muốn thêm ý: \"on the other hand\" luôn dùng để đối lập. Khi luyện Speaking Part 3, hãy ghi âm câu trả lời, nghe lại và đếm: bao nhiêu lần \"er/um\", bao nhiêu từ nối viết (firstly, moreover)? Thay chúng bằng well, I mean, mind you, if anything, come to think of it, và ngắt hơi sau những từ này thay vì giữa cụm từ.",
+    "Đừng dịch \"mặt khác\" thành \"on the other hand\" khi bạn chỉ muốn thêm ý: \"on the other hand\" luôn dùng để đối lập. Khi luyện phần thảo luận (Speaking Part 3), hãy ghi âm câu trả lời, nghe lại và đếm: bao nhiêu lần \"er/um\", bao nhiêu từ nối viết (firstly, moreover)? Thay chúng bằng well, I mean, mind you, if anything, come to think of it, và ngắt hơi sau những từ này thay vì giữa cụm từ.",
 };

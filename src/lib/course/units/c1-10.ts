@@ -8,14 +8,14 @@ export const C1_10: CourseUnit = {
   title: "People on the move",
   theme: "Migration",
   topic: "society",
-  ielts: "Reading: matching features and matching information",
+  ielts: "C1 Advanced Writing: essay and email; C1 Advanced Speaking: long turn and collaborative task; IELTS Reading: matching features and matching information",
   goals: [
     "read a long research summary and locate specific information quickly",
     "build and understand complex noun phrases with pre-modifiers, prepositional phrases and reduced clauses",
     "use the right preposition after common nouns (a rise in, the reason for, access to)",
     "follow a research talk about language and identity and complete IELTS-style notes",
     "stress the last content word in long noun phrases and keep a natural rhythm",
-    "write a Band 8 report on a table and a problem and solution essay about rural migration",
+    "write a C1 Advanced essay on helping rural areas keep young people and an email advising a friend about working abroad",
   ],
 
   warmup: {
@@ -264,90 +264,93 @@ export const C1_10: CourseUnit = {
   },
 
   speaking: {
+    exam: "C1 Advanced",
     part1: [
       "Have you ever lived anywhere other than your hometown?",
       "Do many people from your area move away to work?",
       "Would you like to live in another country one day? Why or why not?",
       "What do you miss most when you are away from home?",
     ],
-    card: {
-      cue: "Describe someone you know who has moved to live in another city or country.",
-      points: ["who this person is", "where and why they moved", "how their life has changed"],
-      explain: "and explain how you feel about their decision.",
-    },
-    notes: [
-      "cousin Hằng, 6 yrs older, from Nam Định",
-      "2019 → Osaka, care worker; parents' debt + 'prove herself'",
-      "1st year: work Japanese, lonely, cold winter",
-      "now: fluent, promoted, trains new staff; parents paid off debt, new roof",
-      "feel: proud, miss her; 'a bit Japanese'; makes me think of studying abroad",
+    pictures: [
+      "A young man is saying goodbye to his parents at a bus station in a small town, carrying a large suitcase.",
+      "A woman is studying for a professional exam in a shared flat in a foreign city, with notes in two languages on the wall.",
+      "An older couple are working in a village shop that has new solar panels and a sign advertising fast internet.",
     ],
-    model: {
-      band: "around Band 8",
-      text:
-        "I'm going to talk about my cousin Hằng, who's about six years older than me and who I've always looked up to. She grew up in a small town in Nam Định, and in 2019 she moved to Osaka to work as a care worker in a home for elderly people.\n\nThe main reason she went was financial, to be honest. Her parents had borrowed money to open a shop, and the salary she was offered in Japan was roughly four times what she could earn at home. But she also told me she wanted to prove to herself that she could survive somewhere completely unfamiliar.\n\nThe first year was really tough. Although she'd studied Japanese for eight months before she left, she said it was nothing like the Japanese people actually speak at work, and she felt lonely, especially during her first winter, which was far colder than anything she was used to. There were times when she seriously considered coming home.\n\nThings are completely different now, though. She's fluent, she's been promoted to a senior position, and she's even training newer staff from Vietnam. Thanks to the money she sends home, her parents have paid off their debts and put a new roof on their house. What I find most interesting is how she's changed as a person. When she comes back for Tết, she's more direct and more organised, and she jokes that she's become a bit Japanese.\n\nAs for how I feel, I'm incredibly proud of her, but I do miss her, because we used to be very close. I think her decision was a brave one, and it's made me think much more seriously about studying abroad myself.",
+    longTurn: {
+      task: "Your pictures show people whose lives are affected by people moving away. Look at two of the pictures.",
+      question: "What might be difficult for the people in these situations? How might their lives change in the future?",
+      partner: "Would you like to live and work in another country? Why or why not?",
     },
-    part3: [
+    collab: {
+      task: "Here are some things that could encourage young people to stay in rural areas, and a question for you to discuss.",
+      question: "How effective would these things be in encouraging young people to stay in rural areas?",
+      prompts: ["fast internet", "new local businesses", "better schools and hospitals", "cheaper housing", "transport links to cities"],
+      decide: "Which one would make the biggest difference?",
+    },
+    model: {
+      band: "C1 Advanced: a strong answer (Grade A)",
+      text:
+        "I'll talk about the young man at the bus station and the woman studying abroad. For the young man, the most difficult thing is probably the separation itself. His parents look worried, and he's leaving behind his whole support network for a city where he may not know anyone. There's also the pressure to succeed and send money home, which can be a considerable burden.\n\nThe woman seems to be further along in the process. She's settled enough to be studying for a professional qualification, but the notes in two languages suggest she's still working hard to cope with the language. I imagine her biggest challenge is a lack of a sense of belonging, being neither fully at home there nor quite at home in her own country any more.\n\nIn the future, I suspect the woman's life will become easier once she's qualified, whereas the young man's situation is much harder to predict, because it depends on what kind of work he finds.",
+    },
+    part4: [
       "Why do people choose to move abroad for work, and what do they give up?",
       "How does migration change the places that people leave behind?",
       "Is it possible to belong fully to two countries at the same time?",
     ],
     phrases: [
-      "The main reason … was …, to be honest.",
-      "There were times when …",
-      "Things are completely different now, though.",
+      "leaving behind his whole support network",
+      "the pressure to succeed and send money home",
+      "a lack of a sense of belonging",
+      "neither fully at home there nor …",
+      "much harder to predict",
       "Thanks to …, …",
-      "What I find most interesting is …",
-      "As for how I feel, …",
+      "That would only work if …",
+      "I'd still go with …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the main reasons for moving given by people who arrived in three cities in 2024 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Main reason for moving given by new arrivals, 2024 (% of respondents)",
-          head: ["Reason", "Northport", "Eastvale", "Southbay"],
-          rows: [
-            ["Job opportunities", "46", "38", "29"],
-            ["Higher wages", "21", "27", "18"],
-            ["Education", "15", "8", "24"],
-            ["Joining family", "10", "17", "14"],
-            ["Better public services", "8", "10", "15"],
-          ],
-        },
-        target: "170–200 words (the test asks for at least 150)",
-        plan: [
-          { role: "Intro", idea: "Paraphrase the table", develop: ["main reasons for moving", "new arrivals, three cities, 2024"] },
-          { role: "Overview", idea: "Two key features, no numbers", develop: ["jobs: top reason everywhere", "jobs + wages = majority in Northport and Eastvale; Southbay more balanced"] },
-          { role: "Body 1", idea: "Northport and Eastvale", develop: ["Northport 46% + 21% = 67%", "Eastvale 65%; wages 27%; family 17% (highest)"] },
-          { role: "Body 2", idea: "Southbay", develop: ["jobs 29%, wages 18%", "education 24% = 3 × Eastvale (8%); services 15% vs 8% and 10%"] },
-        ],
-        model:
-          "The table shows the main reasons that people who moved to three cities, Northport, Eastvale and Southbay, gave for their move in 2024.\n\nOverall, job opportunities were the most frequently cited reason in all three cities, and economic motives (jobs and wages together) accounted for the majority of responses in Northport and Eastvale. Southbay, however, stood out because education and public services played a much larger role there.\n\nIn Northport, almost half of newcomers (46%) said they had moved for work, while a further 21% mentioned higher wages, giving a combined total of 67%. The equivalent figure for Eastvale was 65%, although wages mattered more there (27%), and the proportion who came to join family, at 17%, was the highest of the three cities.\n\nSouthbay presented a more balanced picture. Only 29% of arrivals moved for jobs and 18% for wages, whereas education accounted for 24%, three times the figure for Eastvale (8%). Better public services were also cited by 15% of respondents, compared with 8% in Northport and 10% in Eastvale. Finally, joining family was mentioned by between 10% and 17% of newcomers in every city.",
-        trap:
-          "Do not describe every number in the same order as the table. Group the data: here, the two economic reasons together, and Southbay as the city that breaks the pattern. Grouping is what lifts Coherence and Cohesion to Band 7+.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (problem and solution)",
+        label: "Writing 1 · C1 Advanced Part 1 (essay)",
         task: 2,
         prompt:
-          "In many countries, large numbers of young people are leaving rural areas to live and work in cities. What problems does this cause for rural communities? What measures could be taken to solve these problems? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "270–320 words (the test asks for at least 250)",
+          "Your class has attended a panel discussion on young people leaving the countryside. You have made the notes below.\n\nWhat could governments do to help rural communities that young people are leaving?",
+        notes: ["improve internet access", "create local jobs", "improve schools and hospitals"],
+        opinions: [
+          "With a good connection, you can work for a city company from anywhere.",
+          "Young people leave because there is no work, not because they want to.",
+          "Families won't stay where their children can't get a good education.",
+        ],
+        instruction:
+          "Write an essay discussing two of the measures in your notes. You should explain which measure you think would be more effective, giving reasons in support of your answer.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+        target: "Write your essay in 220–260 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Background + say the essay covers problems and measures", develop: ["income for families, but difficulties for those left behind"] },
-          { role: "Body 1", idea: "Two problems, explained", develop: ["demographic: elderly + children left; grandparents as carers; farms short of workers", "loss of skills and leadership: the likely innovators leave"] },
-          { role: "Body 2", idea: "Three measures, each linked to a problem", develop: ["loans + training for returnees", "rural internet and roads → jobs in the countryside", "care services for the elderly"] },
-          { role: "Conclusion", idea: "Summarise problems and solutions", develop: ["migration will not stop; make it benefit the countryside"] },
+          { role: "Intro", idea: "Ageing villages; internet and jobs", develop: [] },
+          { role: "Measure 1", idea: "Internet", develop: ["remote work, online sales for farmers", "only some jobs can be done online"] },
+          { role: "Measure 2", idea: "Local jobs", develop: ["food processing, tourism; incentives for firms"] },
+          { role: "Which more effective", idea: "Internet, because it makes jobs possible", develop: [] },
+          { role: "Conclusion", idea: "Connection first, then support local businesses", develop: [] },
         ],
         model:
-          "In many developing economies, including Vietnam, the steady movement of young adults from the countryside to the cities has become one of the defining trends of the past thirty years. While this migration brings income to rural families, it also creates serious difficulties for the communities left behind, which call for action from both national and local authorities.\n\nThe most visible problem is demographic. When most people aged between twenty and forty leave a village, those who remain are mainly elderly people and young children. Grandparents often become full-time carers for their grandchildren at an age when they themselves need support, and farms may be left without enough workers at harvest time. A second, less obvious consequence is the loss of skills and leadership. The young, educated residents most likely to start businesses or modernise farming methods are precisely those most likely to leave, so rural economies can become trapped in low-productivity activities.\n\nSeveral measures could reduce these problems. First, governments could encourage return migration by offering low-interest loans and business training to migrants who come home with savings and urban experience, since many already wish to return to care for ageing parents. Second, investment in rural infrastructure, particularly reliable internet connections and better roads, would allow some jobs, such as online sales or software support, to be done from the countryside. Finally, local authorities could strengthen care services for the elderly, so that the burden on grandparents is shared more fairly.\n\nIn conclusion, rural depopulation leaves villages short of both workers and future leaders, and places heavy demands on older residents. Although migration to the cities is unlikely to stop, well-designed support for returnees, better rural infrastructure and stronger care services could ensure that the countryside benefits from migration rather than simply losing its young people.",
-        trap:
-          "Answer BOTH questions with roughly equal weight, and link each measure to a problem you have described. A long list of problems with one short line of solutions loses marks for Task Response.",
+          "Across much of rural Việt Nam, villages are increasingly made up of grandparents and young children, as people of working age move to the cities. Two measures that could slow this trend are improving internet access and creating jobs in the countryside.\n\nReliable high-speed internet has the potential to change the economic geography of a country. A designer, programmer or translator with a good connection can work for a city company while living in a village, and farmers can sell their produce directly to customers online rather than through middlemen. The limitation is that only a minority of jobs can be done remotely, and many young people lack the skills to compete for them.\n\nCreating local jobs addresses the main reason most young people leave: the absence of paid work. Food-processing plants, tourism and small manufacturing businesses could all provide employment close to home, particularly if governments offered tax incentives to companies willing to locate in rural areas. However, such schemes are expensive, and businesses may leave as soon as the incentives end.\n\nIn my view, improving internet access would be the more effective measure, largely because it makes many other developments possible. A fast connection allows existing businesses to reach new markets, makes it easier to start new ones, and gives young people access to online training. Without it, rural communities remain cut off, however many factories are built. Governments should therefore treat rural internet as essential infrastructure, and then support the local businesses that it enables to grow.",
+        trap: "Long noun phrases (\"the absence of paid work\", \"tax incentives to companies willing to locate in rural areas\") pack in information, but each sentence still needs a clear main verb.",
+      },
+      {
+        label: "Writing 2 · C1 Advanced Part 2 (email)",
+        task: 2,
+        prompt:
+          "You have received this email from an English-speaking friend.\n\nI've just been offered a job in your country for two years! I'm excited but also a bit nervous, as I've never lived abroad before. What do you think I'll find hardest about settling in? What could I do to feel at home more quickly? And is there anything I should do before I arrive?\n\nWrite your email in reply.",
+        target: "Write your answer in 220–260 words in an appropriate style.",
+        plan: [
+          { role: "Opening", idea: "Congratulate", develop: [] },
+          { role: "Hardest things", idea: "Honest", develop: ["traffic, the language outside the office, loneliness at first"] },
+          { role: "Feeling at home", idea: "Practical tips", develop: ["learn 50 phrases, join a club, eat at local places"] },
+          { role: "Before arriving", idea: "Prepare", develop: ["documents, a SIM, accommodation near work"] },
+          { role: "Close", idea: "Offer help", develop: [] },
+        ],
+        model:
+          "Hi Jamie,\n\nCongratulations! That's brilliant news, and I'm so glad you'll be living just a few hours away from me.\n\nTo be honest, I think you'll find the first few weeks quite overwhelming. The traffic is the first thing that shocks most newcomers, and crossing the road will feel like a test of nerve! You'll probably manage fine with English at work, but outside the office, in markets or with your landlord, very few people will speak it. And although people are friendly, it can feel lonely at first, especially in the evenings.\n\nThe best way to feel at home is to stop being a tourist as quickly as possible. Learn fifty or so everyday phrases before you come; even a few words of Vietnamese make people warm to you immediately. Then find something regular to do, whether it's a running club, a language exchange or volunteering. That's how you'll make friends outside work. And eat where the locals eat: the small family places are far better than anything in the tourist areas.\n\nBefore you arrive, make sure your visa and work permit documents are in order, as they can take longer than you'd expect. It's also worth finding a flat close to your office, so you don't spend two hours a day commuting.\n\nI'll take you out for a proper welcome dinner as soon as you've settled in. Let me know your dates!\n\nTake care,\nMai",
       },
     ],
   },

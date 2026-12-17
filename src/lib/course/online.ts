@@ -4,11 +4,15 @@
  * marking (/api/progress) and class hand-in as Library lessons. Slugs: "course-b1-03", "course-b1-r1", "course-b1-t".
  * Vietnamese notes are for the printed book only and are left out here (owner's choice, Dec 2026).
  */
+import { task1Drawing } from "./task1-visuals";
+import { extraExercises, prepBody, SHEET_NAME, sheetSlug, type Sheet } from "./practice";
 import fs from "node:fs";
 import path from "node:path";
 import type { Post } from "@/lib/posts";
 import { planOf } from "./framework";
-import type { CourseCheck, CourseUnit, Exercise, Level } from "./types";
+import { numberedThrough, questionsLabel, startsOf } from "./numbering";
+import { CAMBRIDGE_TIMES } from "./cambridge";
+import { isCambridge, type CambridgeSpeaking, type CourseCheck, type CourseUnit, type Exercise, type Level } from "./types";
 import { COURSE_CHECKS, COURSE_UNITS } from "./units";
 
 /** Core English levels. The Academic IELTS courses (I5 = Band 5–7, I7 = Band 7–8, I8 = Band 8+) share the same pipeline. */
@@ -26,7 +30,12 @@ export const levelLabel = (lv: string) => {
 };
 
 export const unitSlug = (code: string) => `course-${code.toLowerCase()}`;
-export const isCourseSlug = (slug: string) => /^course-([abc][12]|i[578])-(\d\d|r[12]|t)$/.test(slug);
+export const isCourseSlug = (slug: string) => /^course-([abc][12]|i[578])-(\d\d(-(prep|extra))?|r[12]|t)$/.test(slug);
+/** "course-b1-03-prep" -> the unit code and the sheet ("Before class" or "Extra practice"), or null for a unit, review or test. */
+export const sheetOf = (slugOrCode: string): { code: string; sheet: Sheet } | null => {
+  const m = /([abci][12578]-\d\d)-(prep|extra)$/i.exec(slugOrCode);
+  return m ? { code: m[1].toUpperCase(), sheet: m[2].toLowerCase() as Sheet } : null;
+};
 export const levelOfCode = (code: string) => code.slice(0, 2).toUpperCase() as Level;
 export const coursePath = (code: string) => `/course/${code.slice(0, 2).toLowerCase()}/${code.toLowerCase()}`;
 export const isLevel = (s: string): s is Level => (ALL_LEVELS as string[]).includes(s);
@@ -76,8 +85,8 @@ const cell = (s: string) => one(s).replace(/\|/g, "/");
 const table = (head: string[], rows: string[][]) => [`| ${head.map(cell).join(" | ")} |`, ...rows.map((r) => `| ${r.map(cell).join(" | ")} |`)].join("\n");
 const bullets = (items: string[]) => items.map((i) => `- ${one(i)}`).join("\n");
 
-function exercise(ex: Exercise, n: number): string[] {
-  const head = `**${n}. ${one(ex.title)}** ${one(ex.instruction)}`;
+function exercise(ex: Exercise, n: number, start?: number): string[] {
+  const head = `**${n}. ${start ? `${questionsLabel(start, ex)} · ` : ""}${one(ex.title)}** ${one(ex.instruction)}`;
   switch (ex.kind) {
     case "choice":
       return [head, ...ex.items.map((it) => [`? ${one(it.q)}`, ...it.options.map((o, i) => `(${i === it.answer ? "x" : " "}) ${one(o)}`)].join("\n"))];
@@ -104,8 +113,10 @@ function exercise(ex: Exercise, n: number): string[] {
   }
 }
 
-function exercises(list: Exercise[]): string[] {
-  return list.flatMap((ex, i) => exercise(ex, i + 1));
+/** through: number the questions straight through the section, as the IELTS test does (Questions 1–6, 7–10). */
+function exercises(list: Exercise[], through = false): string[] {
+  const starts = startsOf(list);
+  return list.flatMap((ex, i) => exercise(ex, i + 1, through ? starts[i] : undefined));
 }
 
 const lettered = (paras: string[]) => paras.map((p) => one(p));
@@ -115,7 +126,7 @@ export function unitToLessonBody(u: CourseUnit): string {
   const b: string[] = [];
   b.push(...lettered(u.reading.paras));
 
-  b.push(`## Reading questions`, ...exercises(u.reading.tasks));
+  b.push(`## Reading questions`, ...exercises(u.reading.tasks, numberedThrough(u.level)));
 
   b.push(`## Vocabulary`, u.vocab.items.map(([w, pos, m, ex]) => `${one(w)} :: (${pos}) ${one(m)} :: ${one(ex)}`).join("\n"), ...exercises(u.vocab.practice));
 
@@ -129,32 +140,40 @@ export function unitToLessonBody(u: CourseUnit): string {
   const src = audioSrc(u.code);
   b.push(`## Listening: ${l.title}`, one(l.context));
   b.push(src ? `@audio ${src}` : `> The recording for this unit is coming soon. For now, read the script below with a partner, then answer the questions.`);
-  b.push(...exercises(l.tasks));
+  b.push(...exercises(l.tasks, numberedThrough(u.level)));
   b.push([`+ Show the script`, ...l.script.map(([s, line]) => `**${one(s)}:** ${one(line)}`)].join("\n"));
 
   const p = u.pron;
   b.push(`## Pronunciation: ${p.title}`, ...p.explain.map(one), `**Say these aloud.**`, bullets(p.drill), ...exercises(p.practice));
 
   const s = u.speaking;
-  b.push(
-    `## Speaking`,
-    `**Part 1.** Answer the questions. Give a reason or an example each time.`,
-    bullets(s.part1),
-    `**Part 2.** ${one(s.card.cue)} You should say:`,
-    bullets(s.card.points),
-    one(s.card.explain),
-    `> You have one minute to make notes. Then talk for one to two minutes. Record yourself on your phone and listen back.`,
-    [`+ Show the model answer (${s.model.band})`, ...s.model.text.split(/\n+/).map(one).filter(Boolean)].join("\n"),
-    `**Part 3.** Discuss these questions.`,
-    bullets(s.part3),
-    `**Useful phrases**`,
-    bullets(s.phrases),
-  );
+  if (isCambridge(s)) b.push(...cambridgeSpeaking(s));
+  else
+    b.push(
+      `## Speaking`,
+      `**Part 1.** Answer the questions. Give a reason or an example each time.`,
+      bullets(s.part1),
+      `**Part 2.** ${one(s.card.cue)} You should say:`,
+      bullets(s.card.points),
+      one(s.card.explain),
+      `> You have one minute to make notes. Then talk for one to two minutes. Record yourself on your phone and listen back.`,
+      [`+ Show the model answer (${s.model.band})`, ...s.model.text.split(/\n+/).map(one).filter(Boolean)].join("\n"),
+      `**Part 3.** Discuss these questions.`,
+      bullets(s.part3),
+      `**Useful phrases**`,
+      bullets(s.phrases),
+    );
 
-  u.writing.tasks.forEach((t) => {
+  u.writing.tasks.forEach((t, ti) => {
     const label = t.label.replace(/^Writing\s*\d*\s*·\s*/i, "");
-    b.push(`## Write: ${label}`, one(t.prompt));
-    if (t.table) b.push(`**${one(t.table.caption)}**`, table(t.table.head, t.table.rows));
+    const drawn = task1Drawing(u.code, ti, t);
+    b.push(`## Write: ${label}`, ...(drawn?.prompt ?? t.prompt).split(/\n\s*\n/).map(one));
+    if (t.notes) b.push(t.notes.map((n, k) => `${k + 1}. ${one(n)}`).join("\n"));
+    if (t.opinions) b.push(`Some opinions expressed in the discussion:`, bullets(t.opinions.map((o) => `*“${one(o)}”*`)));
+    t.texts?.forEach((x) => b.push(`**${one(x.title)}**`, `> ${one(x.text)}`));
+    if (t.instruction) b.push(...t.instruction.split(/\n\s*\n/).map(one));
+    if (drawn) b.push(...drawn.visuals.map((v) => `@visual ${JSON.stringify(v)}`));
+    else if (t.table) b.push(`**${one(t.table.caption)}**`, table(t.table.head, t.table.rows));
     b.push(`Write ${t.target}.`, `**Plan**`, bullets(t.plan.map((r) => `**${r.role}:** ${r.idea}${r.develop.length ? ` (${r.develop.join("; ")})` : ""}`)));
     if (t.trap) b.push(`> ${one(t.trap)}`);
     b.push(`## Model answer: ${label}`, [`+ Show the model answer`, ...t.model.split(/\n+/).map(one).filter(Boolean)].join("\n"));
@@ -170,14 +189,58 @@ export function unitToLessonBody(u: CourseUnit): string {
   return b.join("\n\n");
 }
 
+const PIC = "ABCDEFG";
+
+/** Cambridge English Speaking (B2 First, C1 Advanced, C2 Proficiency) in the order of the test. */
+function cambridgeSpeaking(s: CambridgeSpeaking): string[] {
+  const t = CAMBRIDGE_TIMES[s.exam];
+  const pics = bullets(s.pictures.map((p, i) => `**Picture ${PIC[i]}:** ${one(p)}`));
+  const c2 = s.exam === "C2 Proficiency";
+  const model = [`+ Show the model long turn (${s.model.band})`, ...s.model.text.split(/\n+/).map(one).filter(Boolean)].join("\n");
+  const longTurn = c2
+    ? [`**Part 3 · Long turn.** ${one(s.longTurn.question)}`, bullets(s.longTurn.ideas ?? []), `> ${one(s.longTurn.task)} Talk for ${t.longTurn}. Then your partner answers: “${one(s.longTurn.partner)}”`, model]
+    : [`**Part 2 · Long turn.** ${one(s.longTurn.task)} **${one(s.longTurn.question)}**`, pics, `> ${s.exam === "C1 Advanced" ? "Choose two of the pictures. " : ""}Talk for ${t.longTurn}. Then your partner answers: “${one(s.longTurn.partner)}” (${t.partner}). Record yourself and listen back.`, model];
+  const collab = [
+    `**${c2 ? "Part 2" : "Part 3"} · Collaborative task, with a partner.**`,
+    ...(c2 && s.collab.first ? [`First, look at pictures A and B and talk together for about a minute: **${one(s.collab.first)}**`, pics] : []),
+    `${one(s.collab.task)} **${one(s.collab.question)}**`,
+    ...(s.collab.prompts ? [bullets(s.collab.prompts)] : []),
+    `> ${c2 ? `Talk together for about ${t.decide}, then: ${one(s.collab.decide)}` : `Talk together for ${t.collab}. Then you have ${t.decide} to decide: ${one(s.collab.decide)}`}`,
+  ];
+  const discuss = [`**${c2 ? "Part 3 · Discussion" : "Part 4 · Discussion"}.** Discuss these questions.`, bullets(s.part4)];
+  return [
+    `## Speaking`,
+    `> The Speaking test of Cambridge ${s.exam}. In the test you see photographs; here each picture is described in words.`,
+    `**Part 1 · Interview.** Answer the questions. Give a reason or an example each time.`,
+    bullets(s.part1),
+    ...(c2 ? [...collab, ...longTurn] : [...longTurn, ...collab]),
+    ...discuss,
+    `**Useful phrases**`,
+    bullets(s.phrases),
+  ];
+}
+
 export function checkToLessonBody(c: CourseCheck): string {
   const b: string[] = [];
   if (c.reading) b.push(...lettered(c.reading.paras));
-  if (c.reading) b.push(`## Reading questions`, ...exercises(c.reading.tasks));
+  if (c.reading) b.push(`## Reading questions`, ...exercises(c.reading.tasks, numberedThrough(c.level)));
   b.push(`## Grammar and vocabulary`, ...exercises(c.exercises));
   b.push(`## Speaking`, bullets(c.speaking));
-  b.push(`## Write: your answer`, one(c.writing.prompt), `Write ${c.writing.target}.`);
+  b.push(`## Write: your answer`, ...c.writing.prompt.split(/\n\s*\n/).map(one), `Write ${c.writing.target}.`);
   b.push(`## Model answer`, [`+ Show the model answer`, ...c.writing.model.split(/\n+/).map(one).filter(Boolean)].join("\n"));
+  return b.join("\n\n");
+}
+
+/** Extra practice for a unit as a lesson body (the exercises come from lib/course/practice). */
+function extraBody(u: CourseUnit): string {
+  const list = extraExercises(u);
+  const src = audioSrc(u.code);
+  const b: string[] = [
+    `## More practice`,
+    `More practice on Unit ${u.no}: ${one(u.title)}. Every exercise uses the words, grammar, text and recording of the unit. Press Check after each one: it marks itself.`,
+  ];
+  if (src && list.some((e) => e.title === "Listen again and complete")) b.push(`@audio ${src}`);
+  b.push(...exercises(list));
   return b.join("\n\n");
 }
 
@@ -186,6 +249,14 @@ const FIXED_DATE = "2026-12-15T00:00:00.000Z";
 /** A course unit, review or test as a Post, so lesson code (progress, hand-in, writing boxes) can use it. */
 export function coursePost(slug: string): Post | null {
   if (!isCourseSlug(slug)) return null;
+  const sh = sheetOf(slug);
+  if (sh) {
+    const u = findUnit(sh.code);
+    if (!u) return null;
+    const body = sh.sheet === "prep" ? prepBody(u, table, (l) => exercises(l)) : extraBody(u);
+    const what = sh.sheet === "prep" ? "read and learn before the first class" : "more practice on the unit's words, grammar, reading and listening";
+    return { id: slug, kind: "blog", title: `${u.code} ${SHEET_NAME[sh.sheet]}: ${u.title}`, slug, excerpt: `${courseNameOf(u.level)} ${levelLabel(u.level)}, Unit ${u.no}: ${what}.`, body, level: u.level, published: true, published_at: FIXED_DATE, created_at: FIXED_DATE };
+  }
   const code = slug.slice(7).toUpperCase();
   const u = findUnit(code);
   if (u) return { id: slug, kind: "blog", title: `${u.code} ${u.title}`, slug, excerpt: `${courseNameOf(u.level)} ${levelLabel(u.level)}, Unit ${u.no}: ${u.theme}.`, body: unitToLessonBody(u), level: u.level, published: true, published_at: FIXED_DATE, created_at: FIXED_DATE };
@@ -205,10 +276,16 @@ export function courseWorkOptions(classLevel: string) {
   return order.flatMap((lv) =>
     levelItems(lv)
       .filter((i) => i.ready)
-      .map((i) => ({
-        value: `course:${unitSlug(i.code)}`,
-        label: i.kind === "unit" ? `Unit ${i.no}: ${i.title}` : i.title,
-        group: `${courseNameOf(lv)} ${levelLabel(lv)}${classLevel.includes(lv) ? " (this class)" : ""}`,
-      })),
+      .flatMap((i) => {
+        const group = `${courseNameOf(lv)} ${levelLabel(lv)}${classLevel.includes(lv) ? " (this class)" : ""}`;
+        const main = { value: `course:${unitSlug(i.code)}`, label: i.kind === "unit" ? `Unit ${i.no}: ${i.title}` : i.title, group };
+        if (i.kind !== "unit") return [main];
+        // Before class (to read before the first class of the unit), the unit, then its extra practice.
+        return [
+          { value: `course:${sheetSlug(i.code, "prep")}`, label: `Unit ${i.no} · ${SHEET_NAME.prep}: ${i.title}`, group },
+          main,
+          { value: `course:${sheetSlug(i.code, "extra")}`, label: `Unit ${i.no} · ${SHEET_NAME.extra}: ${i.title}`, group },
+        ];
+      }),
   );
 }

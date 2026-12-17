@@ -73,6 +73,20 @@
 .cb-data { margin: 2mm auto 1mm; width: 80%; }
 .cb-data caption { caption-side: top; font-size: 8pt; font-weight: 800; color: var(--ink); text-align: left; padding-bottom: 1mm; }
 .cb-data td, .cb-data thead th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+/* Cambridge English speaking (Core B2–C2): pictures described in words, the collaborative task, notes and texts in writing tasks */
+.cb-note { font-size: 8.6pt; color: var(--ink-soft, #555); margin: 1.5mm 0 2.5mm; font-style: italic; }
+.cb-pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(48mm, 1fr)); gap: 2mm; margin: 2mm 0; }
+.cb-pic { position: relative; border: 1px dashed var(--mint-700, #2f7d6b); border-radius: 1.5mm; padding: 2mm 3mm 2mm 9mm; background: #fff; font-size: 9pt; line-height: 1.45; break-inside: avoid; }
+.cb-pic p { margin: 0; }
+.cb-pic-tag { position: absolute; left: 2mm; top: 2mm; width: 5mm; height: 5mm; line-height: 5mm; text-align: center; border-radius: 50%; background: var(--mint-700, #2f7d6b); color: #fff; font-weight: 700; font-size: 8.5pt; }
+.cb-mindmap { list-style: none; display: flex; flex-wrap: wrap; gap: 1.5mm; padding: 0; margin: 2mm 0; }
+.cb-mindmap li { border: 1px solid var(--mint-700, #2f7d6b); border-radius: 4mm; padding: 0.8mm 3mm; font-size: 9pt; background: #fff; }
+.cb-wnotes { margin: 1.5mm 0 1mm; padding-left: 5mm; }
+.cb-wnotes li { margin: 0.4mm 0; }
+.cb-wquote { margin: 0.6mm 0; font-style: italic; }
+.cb-wtext { border-left: 2px solid var(--mint-700, #2f7d6b); padding: 1mm 0 1mm 3mm; margin: 2mm 0; break-inside: avoid; }
+.cb-wtext-title { font-weight: 700; margin: 0 0 1mm; }
+.cb-wtext p { margin: 0; }
 .cb-letter { padding: 2mm 4mm; font-family: var(--font-serif), serif; font-size: 9.6pt; line-height: 1.55; color: var(--ink); white-space: pre-line; }
 
 /* Self-check */
@@ -146,3 +160,43 @@
 .wb-plan tr { break-inside: avoid; }
 .wb-self td { height: 12mm; border: 1px solid var(--line); }
 .wb-self th { width: 26%; }
+
+/* Teacher's book */
+.tg-table { width: 100%; border-collapse: collapse; margin: 0 0 3mm; font-size: 9pt; }
+.tg-table th { text-align: left; width: 32mm; padding: 1mm 2mm; color: var(--ink); background: var(--brand-50); border-bottom: 1px solid #fff; }
+.tg-table td { padding: 1mm 2mm; border-bottom: 1px solid var(--line); }
+.tg-class { margin: 4mm 0; break-inside: auto; }
+.tg-class-h { font-size: 12pt; font-weight: 800; color: var(--ink); border-bottom: 1.5px solid var(--ink); padding-bottom: 1mm; margin-bottom: 1.5mm !important; break-after: avoid; }
+.tg-class-h span { float: right; font-size: 8.5pt; font-weight: 700; color: var(--mute); }
+.tg-aims { font-size: 9pt; margin-bottom: 2mm !important; }
+.tg-stages { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+.tg-stages th { width: 30mm; vertical-align: top; text-align: left; padding: 1.5mm 2mm; background: var(--paper2, #f5f5f8); border-bottom: 1px solid #fff; font-weight: 800; }
+.tg-stages th span { display: block; font-weight: 600; color: var(--mute); font-size: 7.5pt; }
+.tg-stages td { vertical-align: top; padding: 1.5mm 2mm; border-bottom: 1px solid var(--line); }
+.tg-stages tr { break-inside: avoid; }
+.tg-stages ul { margin: 0; padding-left: 4mm; }
+.tg-stages li { margin: 0.4mm 0; }
+.tg-key { font-size: 8.2pt; background: #fff8dc; border-radius: 1mm; padding: 1mm 2mm; margin: 1mm 0 0 !important; }
+.tg-diff { font-size: 8.5pt; color: var(--ink2); margin-top: 1.5mm !important; }
+
+/* Writing Task 1 drawings (charts, process diagrams, maps) as in the test paper */
+.cb-visuals { margin: 3mm 0; }
+.cb-visual { margin: 0 0 3mm; break-inside: avoid; }
+.cb-visual figure { border: 0.3mm solid #121117; border-radius: 2mm; padding: 3mm; background: #fff; }
+.cb-visual figcaption { font-weight: 800; text-align: center; margin-bottom: 2mm; font-size: 10pt; }
+.cb-visual svg { width: 100%; min-width: 0 !important; height: auto; }
+.cb-visual .sm\:hidden { display: none; }
+.cb-visual ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 1mm 4mm; list-style: none; padding: 0; margin: 2mm 0 0; font-size: 8.5pt; }
+.cb-visual li span { display: inline-block; width: 3mm; height: 3mm; margin-right: 1mm; vertical-align: middle; }
+.cb-visual table { width: 100%; border-collapse: collapse; font-size: 9pt; }
+.cb-visual th, .cb-visual td { border: 0.25mm solid #9a9aa6; padding: 1mm 2mm; }
+.cb-visual figure > div.grid { display: flex; gap: 4mm; }
+.cb-visual figure > div.grid > div { flex: 1 1 0; }
+.cb-visual .tv-pies svg { max-width: 62mm; display: block; margin: 0 auto; }
+.cb-visual .tv-maps > div { flex: 1 1 0; }
+.bk-exam-head, .bk-exam-prompt { break-after: avoid; }
+.cb-visual svg.max-w-\[260px\] { max-width: 70mm; display: block; margin: 0 auto; }
+
+/* Task 1 process drawings: print the wide layout, never the phone column. */
+.tv-wide { display: block !important; }
+.tv-narrow { display: none !important; }

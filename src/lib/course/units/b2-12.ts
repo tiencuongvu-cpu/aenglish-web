@@ -8,14 +8,14 @@ export const B2_12: CourseUnit = {
   title: "Money matters",
   theme: "Economy",
   topic: "work",
-  ielts: "Writing Task 2: two-part question essays; academic style with noun phrases and hedging",
+  ielts: "B2 First Writing: essay and email; B2 First Speaking: long turn and collaborative task",
   goals: [
     "read an economics article about digital payment and match ideas to the people who expressed them",
     "use noun phrases and nominalisation (the rapid growth of …) and hedge claims with may, tend to and is likely to",
     "follow a short lecture on how inflation is measured and complete notes",
     "stress words in the same family correctly: economy, economic, economist",
-    "talk about something you saved up to buy",
-    "write a report on a table of spending and a two-part question essay about young people and money",
+    "compare photographs of people dealing with money, and discuss with a partner how young people can manage money better (B2 First Speaking)",
+    "write a B2 First essay on teaching money management in schools and an email giving a friend advice on saving",
   ],
 
   warmup: {
@@ -46,10 +46,10 @@ export const B2_12: CourseUnit = {
         title: "IELTS Reading: Matching features",
         instruction: "Look at the following statements and the list of people. Match each statement with the correct person, A, B or C.",
         items: [
-          { q: "1. warns that research results should not be applied too widely", options: ["A Professor Anna Berg", "B Dr Lê Hoàng Nam", "C Trần Mai Phương"], answer: 1 },
-          { q: "2. believes that people pay more easily when paying does not feel like losing something", options: ["A Professor Anna Berg", "B Dr Lê Hoàng Nam", "C Trần Mai Phương"], answer: 0 },
-          { q: "3. asks young people to look at their spending regularly", options: ["A Professor Anna Berg", "B Dr Lê Hoàng Nam", "C Trần Mai Phương"], answer: 2 },
-          { q: "4. says that people, not technology, decide how their money is used", options: ["A Professor Anna Berg", "B Dr Lê Hoàng Nam", "C Trần Mai Phương"], answer: 0 },
+          { q: "1. warns that research results should not be applied too widely", options: ["Professor Anna Berg", "Dr Lê Hoàng Nam", "Trần Mai Phương"], answer: 1 },
+          { q: "2. believes that people pay more easily when paying does not feel like losing something", options: ["Professor Anna Berg", "Dr Lê Hoàng Nam", "Trần Mai Phương"], answer: 0 },
+          { q: "3. asks young people to look at their spending regularly", options: ["Professor Anna Berg", "Dr Lê Hoàng Nam", "Trần Mai Phương"], answer: 2 },
+          { q: "4. says that people, not technology, decide how their money is used", options: ["Professor Anna Berg", "Dr Lê Hoàng Nam", "Trần Mai Phương"], answer: 0 },
         ],
       },
       {
@@ -193,7 +193,7 @@ export const B2_12: CourseUnit = {
   listening: {
     title: "Lecture: measuring inflation",
     context:
-      "You will hear part of an introductory economics lecture about how inflation is measured. (IELTS Listening Section 4 style)",
+      "You will hear part of an introductory economics lecture about how inflation is measured. (IELTS Listening Part 4 style)",
     speakers: {
       "Dr Whitfield": "female, British, university economics lecturer, clear and lively",
     },
@@ -268,89 +268,84 @@ export const B2_12: CourseUnit = {
   },
 
   speaking: {
+    exam: "B2 First",
     part1: [
       "Do you prefer paying in cash or with your phone?",
       "Is it easy for young people in your country to save money?",
       "What do you usually spend most of your money on?",
       "Did you get pocket money when you were a child?",
     ],
-    card: {
-      cue: "Describe something you saved up to buy.",
-      points: ["what it was", "how long it took you to save", "how you saved the money"],
-      explain: "and explain how you felt when you finally bought it.",
-    },
-    notes: [
-      "second-hand laptop, Year 11",
-      "price 8 million; 7 months",
-      "Tết money + tutoring maths on Saturdays",
-      "stopped bubble tea; notebook to track",
-      "felt proud; still use it; learnt value of money",
+    pictures: [
+      "A young woman is paying for clothes in a shopping centre by tapping her phone on a card machine. She is holding several bags.",
+      "A teenager is putting coins into a glass jar labelled \"New laptop\". There is a notebook with numbers next to it.",
     ],
-    model: {
-      band: "around Band 7",
-      text:
-        "I'm going to talk about a laptop I saved up for when I was in Year 11. It was a second-hand one, actually, but for me at that time it felt like the most expensive thing in the world.\n\nThe reason I needed it was that I'd started learning graphic design online, and our family computer was really old and slow. The laptop I wanted cost about eight million đồng, and my parents said they'd pay half if I could save the other half myself. So I had to find four million, which seemed like an impossible amount.\n\nIn the end, it took me about seven months. I kept all my lucky money from Tết, which was a good start, and I also started tutoring a younger neighbour in maths every Saturday morning. On top of that, I had to cut back on a few things. I think the hardest part was giving up bubble tea, because I used to buy one almost every day after school. I even kept a little notebook to track every đồng I spent, which sounds a bit extreme, but it really helped.\n\nWhen I finally bought it, I felt incredibly proud, probably prouder than if someone had just given it to me. I still use it now, so it's lasted more than four years. Looking back, I think the experience taught me the value of money, and, to some extent, it's the reason I'm quite careful with my spending today.",
+    longTurn: {
+      task: "Your photographs show people dealing with money in different ways. Compare the photographs, and say what the people might be thinking about.",
+      question: "What might the people be thinking about?",
+      partner: "Are you better at saving money or spending it?",
     },
-    part3: [
+    collab: {
+      task: "Here are some things that could help young people to manage their money, and a question for you to discuss.",
+      question: "How useful would these things be in helping young people to manage their money?",
+      prompts: ["money lessons at school", "a budgeting app", "a part-time job", "advice from parents", "using cash instead of cards"],
+      decide: "Which one would help young people the most?",
+    },
+    model: {
+      band: "B2 First: a strong answer (Grade A)",
+      text:
+        "Both photographs show people and money, but they're doing opposite things. The first shows a young woman paying for clothes with her phone, while in the second, a teenager is saving coins in a jar.\n\nThe woman is probably thinking about her new clothes rather than the cost. Paying with a phone is so convenient that you hardly notice the money leaving your account. She has a lot of bags, so she might regret it later in the month.\n\nThe teenager, on the other hand, seems very cautious. The jar says \"new laptop\", and there's a notebook, so he's probably keeping track of every coin and working out how long it will take. He might be thinking about all the things he's giving up to buy it.\n\nI'd say the teenager is more sensible, but saving coins in a jar seems a bit slow these days. A savings app might be more motivating for him.",
+    },
+    part4: [
       "Why do some people find it difficult to save money?",
       "Should schools teach children how to manage money?",
       "Do you think cash will disappear completely in the future?",
     ],
     phrases: [
-      "The reason I needed it was that …",
-      "In the end, it took me about …",
-      "On top of that, …",
-      "I had to cut back on …",
-      "which sounds a bit extreme, but …",
-      "Looking back, I think the experience taught me …",
+      "they're doing opposite things",
+      "so convenient that you hardly notice …",
+      "she might regret it later",
+      "keeping track of every coin",
+      "It seems to me that …",
+      "That would probably work for some people.",
+      "I'm not entirely sure about that one.",
+      "Shall we say … then?",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows how the average household in Lakeport divided its monthly spending between six categories in 2015 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Average monthly household spending in Lakeport, by category (% of total)",
-          head: ["Category", "2015", "2025"],
-          rows: [
-            ["Food", "40", "31"],
-            ["Housing", "22", "27"],
-            ["Transport", "12", "13"],
-            ["Education", "10", "12"],
-            ["Health", "8", "9"],
-            ["Leisure", "8", "8"],
-          ],
-        },
-        target: "160–190 words",
-        plan: [
-          { role: "Intro", idea: "Paraphrase the task", develop: ["divided its monthly spending → the proportion of a typical household budget spent on"] },
-          { role: "Overview", idea: "Main change + biggest category", develop: ["food: largest but a much smaller share", "housing: the main increase"] },
-          { role: "Body 1", idea: "Food and housing", develop: ["food 40 → 31 (a fall of nine percentage points)", "housing 22 → 27"] },
-          { role: "Body 2", idea: "Small changes and no change", develop: ["transport 12 → 13, education 10 → 12, health 8 → 9", "leisure stayed at 8"] },
-        ],
-        model:
-          "The table shows the proportion of a typical household budget in Lakeport that was spent on six categories in 2015 and 2025.\n\nOverall, food remained the largest item of spending in both years, although its share fell considerably. The most significant increase was in the proportion spent on housing, while the other categories changed only slightly.\n\nIn 2015, food accounted for 40% of household spending, but this figure had dropped to 31% by 2025, a fall of nine percentage points. Over the same period, the share of the budget that went on housing rose from 22% to 27%. As a result, the gap between these two categories narrowed from 18 to just four percentage points.\n\nThe remaining categories showed only minor changes. Spending on education increased from 10% to 12%, while transport and health each rose by one percentage point, to 13% and 9% respectively. The proportion spent on leisure was the only figure that did not change, remaining at 8% in both years. Taken together, the data suggest that rising housing costs may have been met partly by a reduction in the share spent on food.",
-        trap: "Do not write \"food fell by 9%\". It fell from 40% to 31%, which is a fall of nine percentage points (and actually a fall of more than 20% in its share). Use \"percentage points\" when you subtract one percentage from another.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (two-part question)",
+        label: "Writing 1 · B2 First Part 1 (essay)",
         task: 2,
         prompt:
-          "Many young people today spend more money than they earn and borrow to pay for everyday items. Why is this happening? What can be done to help young people manage their money better? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "260–300 words",
+          "In your English class you have been talking about money and young people. Now, your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nShould schools teach young people how to manage money?\n\nNotes. Write about:",
+        notes: ["borrowing and debt", "what families can teach", "your own idea"],
+        target: "Write your essay in 140–190 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase; say you will answer both questions", develop: ["spending beyond their means; relying on credit"] },
-          { role: "Body 1", idea: "Question 1: causes", develop: ["ease of spending: apps, pay-later schemes", "social media pressure", "lack of financial education"] },
-          { role: "Body 2", idea: "Question 2: solutions", develop: ["personal finance in schools", "rules for lenders: show the total cost", "families: talk about money, give an allowance"] },
-          { role: "Conclusion", idea: "Sum up both answers", develop: ["easy credit + social pressure + little knowledge → education + rules + support at home"] },
+          { role: "Intro", idea: "Yes: young people borrow more than ever", develop: [] },
+          { role: "Note 1", idea: "Borrowing and debt", develop: ["buy now, pay later; consequences not clear"] },
+          { role: "Note 2", idea: "Families", develop: ["some parents teach well; others cannot"] },
+          { role: "Own idea", idea: "Practical lessons", develop: ["a budget for a month; a real phone contract"] },
+          { role: "Conclusion", idea: "Schools should teach it, in practical lessons", develop: [] },
         ],
         model:
-          "In many countries, a growing number of young adults are spending beyond their means and relying on credit to pay for everyday purchases. This essay will suggest some reasons for this trend and then consider how young people could be helped to manage their finances more wisely.\n\nThe main cause appears to be the ease with which money can now be spent. Payment apps and online shops allow purchases to be made in seconds, and \"buy now, pay later\" schemes make expensive items seem affordable by dividing the cost into small payments. In addition, social media tends to expose young people to a constant stream of advertising and to the lifestyles of influencers, which can create pressure to own the latest phone or fashionable clothes. A further factor may be a lack of financial education, since many schools teach complex mathematics but say very little about budgets, interest or debt.\n\nSeveral measures could reduce the problem. First, personal finance should become a compulsory part of the secondary-school curriculum, so that students understand how interest works before they are offered their first loan. Second, governments could require lenders and pay-later services to show the total cost of borrowing clearly and to check whether customers can actually afford to repay. Finally, families have an important role to play. Parents who discuss money openly and give their children a small allowance to manage are likely to raise adults who think carefully before they spend.\n\nIn conclusion, overspending among young people seems to result mainly from easy credit, social pressure and limited financial knowledge. A combination of education, stricter rules for lenders and support at home would probably help the next generation to develop a healthier attitude towards money.",
-        trap: "A two-part question has two questions, and both must be answered fully. A common mistake is to write two long paragraphs about the causes and only two sentences about the solutions. Give each question its own paragraph of similar length.",
+          "Many young people today borrow money to pay for everyday items, often without understanding what it will cost them. For this reason, I strongly believe that schools should teach money management.\n\nThe main concern is debt. With \"buy now, pay later\" apps, a teenager can buy a new phone with a few taps, and the consequences only become clear months later. A lack of awareness of interest rates can turn a small purchase into a large debt.\n\nSome people would argue that this is the job of families. Certainly, some parents set an excellent example. However, many others have never been taught about money themselves, so they cannot pass on what they do not know.\n\nThe lessons would also need to be practical. Students could plan a budget for a month, compare two phone contracts or track their own spending for a week. Experiences like these are far more memorable than a list of rules.\n\nIn conclusion, schools are the only place where every young person can learn these skills, so they should teach them.",
+        trap: "Nominalisation (\"a lack of awareness of interest rates\") makes writing sound more formal, but too much of it makes sentences hard to read. Use it once or twice, not in every sentence.",
+      },
+      {
+        label: "Writing 2 · B2 First Part 2 (email)",
+        task: 2,
+        prompt:
+          "You have received this email from your English-speaking friend, Chris.\n\nI really want to buy a good camera before my trip next summer, but it costs about six months of my pocket money and I always seem to spend everything. You saved up for something big last year, didn't you? How did you do it, and do you have any tips for me?\n\nWrite your email.",
+        target: "Write your answer in 140–190 words in an appropriate style.",
+        plan: [
+          { role: "Opening", idea: "React", develop: ["a camera: great idea"] },
+          { role: "My story", idea: "How I saved", develop: ["a bike; eight months; a jar and a notebook"] },
+          { role: "Tips", idea: "Two or three practical tips", develop: ["save first, spend later", "track spending in an app", "sell old things"] },
+          { role: "Close", idea: "Encourage", develop: ["send me photos"] },
+        ],
+        model:
+          "Hi Chris,\n\nA camera for your trip is a great idea! And yes, I saved up for a bike last year, so I know exactly how you feel.\n\nIt took me about eight months. The first thing I did was open a separate savings account, so the money wasn't in my wallet tempting me. Every time I got my pocket money, I put half of it into that account straight away, before I could spend it.\n\nHere are a few tips. First, save first and spend later, not the other way round. Second, track your spending for a couple of weeks. I used a free app and was shocked at how much I spent on snacks and bubble tea! Cutting back on those alone saved me quite a lot. Finally, think about selling things you no longer use. I sold my old games online and made enough for the bike's lights and lock.\n\nGood luck, and send me some of your photos from the trip!\n\nBest wishes,\nAn",
       },
     ],
   },
@@ -359,7 +354,7 @@ export const B2_12: CourseUnit = {
     grammar: [
       ["nominalisation: the + adjective + noun + of", "The rapid growth of digital payment has been one of the most visible changes in Vietnam's economy", "digital payment has grown rapidly → the rapid growth of digital payment"],
       ["noun phrase with increase in", "a steady increase in household debt is likely to reduce families' ability to cope with unexpected costs", "an increase / rise / fall IN something; is likely to = a hedge"],
-      ["hedging verb: appear to", "The main cause appears to be the ease with which money can now be spent", "sounds less certain than \"The main cause is\""],
+      ["hedging verb: appear to", "this experience appears to act as a natural brake on spending", "sounds less certain than \"this experience acts as\""],
       ["hedging verb: tend to", "the effect tends to weaken over time", "usually happens, but not always"],
     ],
     vocab: [
@@ -404,5 +399,5 @@ export const B2_12: CourseUnit = {
   ],
 
   vnTip:
-    "Khi học từ mới, hãy học cả \"gia đình từ\" và đánh dấu trọng âm của từng từ, ví dụ: eCONomy, ecoNOMic, eCONomist. Trong bài viết Task 2, đọc lại và tìm 2–3 câu khẳng định quá mạnh (always, everyone, will definitely), rồi sửa bằng may, tend to hoặc is likely to.",
+    "Khi học từ mới, hãy học cả \"gia đình từ\" và đánh dấu trọng âm của từng từ, ví dụ: eCONomy, ecoNOMic, eCONomist. Trong bài luận, đọc lại và tìm 2–3 câu khẳng định quá mạnh (always, everyone, will definitely), rồi sửa bằng may, tend to hoặc is likely to.",
 };

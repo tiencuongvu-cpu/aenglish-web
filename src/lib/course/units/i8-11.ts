@@ -64,22 +64,22 @@ export const I8_11: CourseUnit = {
         items: [
           {
             q: "found that older learners were more often driven by curiosity than by the need for a qualification",
-            options: ["A Dr Ana Ferreira-Holt", "B Professor Lê Minh Châu", "C Tobias Wren", "D the researchers in the three-city survey"],
+            options: ["Dr Ana Ferreira-Holt", "Professor Lê Minh Châu", "Tobias Wren", "the researchers in the three-city survey"],
             answer: 0,
           },
           {
             q: "suggested that the main value of a class may lie in keeping people connected to others",
-            options: ["A Dr Ana Ferreira-Holt", "B Professor Lê Minh Châu", "C Tobias Wren", "D the researchers in the three-city survey"],
+            options: ["Dr Ana Ferreira-Holt", "Professor Lê Minh Châu", "Tobias Wren", "the researchers in the three-city survey"],
             answer: 1,
           },
           {
             q: "identified the use of learners' own experience as a feature of effective courses",
-            options: ["A Dr Ana Ferreira-Holt", "B Professor Lê Minh Châu", "C Tobias Wren", "D the researchers in the three-city survey"],
+            options: ["Dr Ana Ferreira-Holt", "Professor Lê Minh Châu", "Tobias Wren", "the researchers in the three-city survey"],
             answer: 2,
           },
           {
             q: "concluded that people's view of themselves was a greater obstacle than their ability",
-            options: ["A Dr Ana Ferreira-Holt", "B Professor Lê Minh Châu", "C Tobias Wren", "D the researchers in the three-city survey"],
+            options: ["Dr Ana Ferreira-Holt", "Professor Lê Minh Châu", "Tobias Wren", "the researchers in the three-city survey"],
             answer: 3,
           },
         ],
@@ -221,7 +221,8 @@ export const I8_11: CourseUnit = {
       ["Lena", "Honestly, the biggest surprise was money, or rather, how little it came up. We'd assumed cost would be the main deterrent, but hardly anyone mentioned it. The fees are low, and most people over sixty get a discount anyway."],
       ["Khoa", "Several people actually said they'd have paid more for a course that suited them better."],
       ["Dr Harper", "Interesting. So what did come up?"],
-      ["Khoa", "It varied a lot, which is why we've grouped the reasons. Take Mr Đức, the retired engineer. You'd expect him to struggle with the pace, but no, he found it easy. His complaint was that the software they were teaching was a version he'd used at work fifteen years ago. He said it was obsolete before he'd even enrolled."],
+      ["Khoa", "It varied a lot, which is why we've grouped the reasons."],
+      ["Khoa", "Take Mr Đức, the retired engineer. You'd expect him to struggle with the pace, but no, he found it easy. His complaint was that the software they were teaching was a version he'd used at work fifteen years ago. He said it was obsolete before he'd even enrolled."],
       ["Lena", "Whereas Ms Hạnh, the nurse, really enjoyed the content. She left because the class moved to Thursday evenings, which is when she looks after her grandchildren. She said that if it had stayed on Tuesdays, she'd still be there."],
       ["Dr Harper", "And the shop owner? I think you mentioned him last week."],
       ["Khoa", "Mr Phong. He was quite funny about it. He said the teaching was excellent and the pace was fine, but everything outside the classroom happened on an online platform, homework, messages, even the timetable, and he never really worked out how to use it. After he'd missed two assignments, he gave up."],
@@ -247,10 +248,10 @@ export const I8_11: CourseUnit = {
           "Choose the correct letter, A, B or C. In Part 3, the right answer is often what the speakers finally agree on, not the first idea mentioned.",
         items: [
           { q: "Why did the students analyse only twenty-two interviews?", options: ["One participant turned out to be under fifty.", "One interview was too short to be useful.", "One participant asked to withdraw from the study."], answer: 1 },
+          { q: "What does Dr Harper tell them to do about this?", options: ["explain it in the methods section", "include the short interview anyway", "find another person to interview"], answer: 0 },
           { q: "What surprised the students most about their findings?", options: ["Cost was rarely given as a reason for leaving.", "Most people had left in their first week.", "Many interviewees wanted to return to the centre."], answer: 0 },
-          { q: "What does Lena say about mixing age groups in one class?", options: ["It should be avoided for older learners.", "It works better online than in person.", "It succeeds only if it is deliberately planned."], answer: 2 },
-          { q: "What does Dr Harper advise the students to do with their recommendations?", options: ["Separate the changes the centre can make from those it cannot.", "Reduce the list to the three most important changes.", "Discuss each one with the centre's director before writing."], answer: 0 },
-          { q: "What will the students do next?", options: ["start writing up their findings", "survey older learners who are still enrolled", "interview more people who dropped out"], answer: 1 },
+          { q: "What did several interviewees say about the fees?", options: ["They had stopped them from enrolling.", "They would have paid more for a course that suited them.", "They should be lower for people over sixty."], answer: 1 },
+          { q: "How have the students dealt with the variety of reasons?", options: ["They have put the reasons into groups.", "They have chosen the most common reason only.", "They have asked the centre to explain them."], answer: 0 },
         ],
       },
       {
@@ -259,14 +260,15 @@ export const I8_11: CourseUnit = {
         instruction:
           "What was the main reason each person gave for leaving the course? Choose from A to F. There is one extra option. Listen for the reason the speakers confirm, not every reason that is mentioned.",
         items: [
-          { q: "Mr Đức, the retired engineer", options: ["A the pace was too fast", "B a change to the timetable", "C feeling out of place", "D the online platform", "E out-of-date content", "F the cost"], answer: 4 },
-          { q: "Ms Hạnh, the nurse", options: ["A the pace was too fast", "B a change to the timetable", "C feeling out of place", "D the online platform", "E out-of-date content", "F the cost"], answer: 1 },
-          { q: "Mr Phong, the shop owner", options: ["A the pace was too fast", "B a change to the timetable", "C feeling out of place", "D the online platform", "E out-of-date content", "F the cost"], answer: 3 },
-          { q: "Mrs Lan, the former teacher", options: ["A the pace was too fast", "B a change to the timetable", "C feeling out of place", "D the online platform", "E out-of-date content", "F the cost"], answer: 2 },
-          { q: "Mr Tâm, the bus driver", options: ["A the pace was too fast", "B a change to the timetable", "C feeling out of place", "D the online platform", "E out-of-date content", "F the cost"], answer: 0 },
+          { q: "Mr Đức, the retired engineer", options: ["the pace was too fast", "a change to the timetable", "feeling out of place", "the online platform", "out-of-date content", "the cost"], answer: 4 },
+          { q: "Ms Hạnh, the nurse", options: ["the pace was too fast", "a change to the timetable", "feeling out of place", "the online platform", "out-of-date content", "the cost"], answer: 1 },
+          { q: "Mr Phong, the shop owner", options: ["the pace was too fast", "a change to the timetable", "feeling out of place", "the online platform", "out-of-date content", "the cost"], answer: 3 },
+          { q: "Mrs Lan, the former teacher", options: ["the pace was too fast", "a change to the timetable", "feeling out of place", "the online platform", "out-of-date content", "the cost"], answer: 2 },
+          { q: "Mr Tâm, the bus driver", options: ["the pace was too fast", "a change to the timetable", "feeling out of place", "the online platform", "out-of-date content", "the cost"], answer: 0 },
         ],
       },
     ],
+    pause: 8,
   },
 
   pron: {

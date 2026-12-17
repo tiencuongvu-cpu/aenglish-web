@@ -8,14 +8,14 @@ export const C1_07: CourseUnit = {
   title: "Saving species",
   theme: "Conservation",
   topic: "nature",
-  ielts: "Writing Task 2: causes and solutions",
+  ielts: "C1 Advanced Writing: essay and report; C1 Advanced Speaking: long turn and collaborative task",
   goals: [
     "follow a long article about conservation choices and complete a summary with words from the text",
     "choose strong collocations and the right register: formal for essays, informal for conversation",
     "follow a nature documentary that mixes formal narration with informal interviews",
     "hear and use connected speech: linking, lost sounds and extra sounds between words",
-    "talk about a natural place that should be protected, using precise collocations",
-    "describe trends in a line graph, and write a causes-and-solutions essay in a formal register",
+    "compare pictures of people protecting wildlife, using precise collocations, and discuss with a partner which measures work best (C1 Advanced Speaking)",
+    "write a C1 Advanced essay in a formal register on protecting endangered species and a report for future conservation volunteers",
   ],
 
   warmup: {
@@ -137,7 +137,7 @@ export const C1_07: CourseUnit = {
     },
     trap: [
       { wrong: "Scientists made a research on the turtles.", right: "Scientists conducted research on the turtles.", why: "research is uncountable (no a) and collocates with conduct, carry out or do, not make." },
-      { wrong: "The number of tigers went down a lot in the last century.", right: "The number of tigers declined sharply in the last century.", why: "In a Task 2 essay or a report, use the formal verb and a precise adverb instead of a phrasal verb and a lot." },
+      { wrong: "The number of tigers went down a lot in the last century.", right: "The number of tigers declined sharply in the last century.", why: "In an essay or a report, use the formal verb and a precise adverb instead of a phrasal verb and a lot." },
       { wrong: "Governments should do more efforts to protect wildlife.", right: "Governments should make greater efforts to protect wildlife.", why: "We make an effort, not do an effort. Check verb–noun pairs in a collocation dictionary." },
     ],
     practice: [
@@ -276,86 +276,92 @@ export const C1_07: CourseUnit = {
   },
 
   speaking: {
+    exam: "C1 Advanced",
     part1: [
       "Are there many wild animals or birds in the area where you live?",
       "Have you ever visited a national park or a nature reserve?",
       "Did you learn much about nature when you were at school?",
       "Do you think people who live in cities care about wildlife?",
     ],
-    card: {
-      cue: "Describe a natural place that you think should be protected.",
-      points: ["where it is", "what it is like", "what threatens it"],
-      explain: "and explain why you think it should be protected.",
-    },
-    notes: [
-      "mangroves near grandparents' village, Cà Mau",
-      "childhood: boat trips, crabs, birds, monkeys",
-      "threats: shrimp farms, cutting for firewood",
-      "now: fewer birds; coast washing away",
-      "why: protects coast and livelihoods; can't bring it back",
+    pictures: [
+      "Volunteers are planting mangrove seedlings in thick mud along a coastline at low tide.",
+      "A wildlife ranger is checking a camera trap attached to a tree in a dense tropical forest.",
+      "A family is looking at a rare bird in a zoo, reading an information board about the species.",
     ],
-    model: {
-      band: "around Band 8",
-      text:
-        "The place I'd like to talk about is a stretch of mangrove forest near my grandparents' village in Cà Mau, right at the southern tip of the country.\n\nWhen I was a kid, I spent most of my summer holidays there, and my grandfather used to take me out on his little boat through the channels between the trees. It's a very special kind of environment, because it's half land and half sea. At low tide, the mud is covered in crabs, and if you're quiet, you can see herons standing completely still, waiting for fish. Occasionally we'd even spot monkeys in the branches.\n\nUnfortunately, the forest has been under threat for quite a long time. The biggest problem, as far as I know, is shrimp farming. Shrimp are very profitable, so over the years a lot of the mangroves were cleared to make ponds. Some people also cut the trees for firewood. When I went back last year, I was genuinely shocked by how much smaller the forest was, and there seemed to be far fewer birds.\n\nThe reason I think it really should be protected isn't only about the wildlife, although that matters a lot to me. Mangroves act as a kind of natural wall against storms and rising sea levels, so in a sense they protect the whole community. My grandparents have already watched part of the coastline being washed away. What worries me most is that once a forest like that has gone, you can't simply bring it back. So I think the government and local people need to strike a balance between earning a living and keeping the forest alive, before it's too late.",
+    longTurn: {
+      task: "Your pictures show people involved in protecting wildlife. Look at two of the pictures.",
+      question: "Why might the people be doing these things? How much difference might their efforts make?",
+      partner: "Which of these activities would you most like to take part in? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some ways of protecting endangered animals and plants, and a question for you to discuss.",
+      question: "How effective are these ways of protecting endangered animals and plants?",
+      prompts: ["national parks", "banning the trade in wildlife", "breeding animals in zoos", "teaching children about nature", "paying farmers to protect land"],
+      decide: "Which way should receive the most money?",
+    },
+    model: {
+      band: "C1 Advanced: a strong answer (Grade A)",
+      text:
+        "I'll focus on the mangrove planting and the ranger. The volunteers are probably trying to restore a habitat that's been destroyed, perhaps for shrimp farms. Mangroves act as a kind of natural sea wall, so they're protecting the coastline as well as the birds and fish that live there. Their efforts could make a substantial difference, provided the seedlings survive, which apparently isn't always the case.\n\nThe ranger's work is quite different. Camera traps record which animals are still living in the forest, so he's gathering evidence rather than taking direct action. Without that kind of data, though, it's almost impossible to know which species are in danger, so in a sense his work is the foundation for everything else.\n\nIf I had to say which makes more difference, I'd probably say the volunteers, simply because they're physically bringing back a habitat. But to be honest, the two kinds of work depend on each other.",
+    },
+    part4: [
       "What are the main reasons why some animals are in danger of disappearing?",
       "Should governments spend money on protecting wildlife when there are other urgent problems to solve?",
       "Is it mainly the responsibility of individuals or of governments to protect the natural world?",
     ],
     phrases: [
-      "… has been under threat for …",
-      "The biggest problem, as far as I know, is …",
-      "I was genuinely shocked by how …",
-      "What worries me most is that …",
-      "… act as a kind of natural …",
-      "strike a balance between … and …",
+      "restore a habitat that's been destroyed",
+      "act as a kind of natural sea wall",
+      "a substantial difference, provided …",
+      "gathering evidence rather than taking direct action",
+      "the two depend on each other",
+      "We shouldn't write off …",
+      "I'm inclined to agree.",
+      "On reflection, I'd go for …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (line graph)",
-        task: 1,
-        prompt:
-          "The graph shows the number of birds in three groups counted each winter at a coastal wetland in Vietnam between 1995 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Birds counted each winter at a coastal wetland, 1995–2025 (practice data)",
-          head: ["Bird group", "1995", "2005", "2015", "2025"],
-          rows: [
-            ["Wading birds", "12,000", "9,500", "5,800", "4,100"],
-            ["Ducks", "3,200", "3,600", "4,400", "5,000"],
-            ["Herons and egrets", "2,000", "2,100", "2,000", "3,500"],
-          ],
-        },
-        target: "170–200 words (the test asks for at least 150)",
-        plan: [
-          { role: "Intro", idea: "Paraphrase the graph", develop: ["shows the number → shows how many birds from three groups were counted …"] },
-          { role: "Overview", idea: "Main trends", develop: ["wading birds: largest group for most of the period, but a dramatic fall", "ducks rose steadily and overtook them; herons and egrets rose only at the end"] },
-          { role: "Body 1", idea: "Wading birds", develop: ["12,000 → 9,500 → 5,800 → 4,100", "about a third of the 1995 total"] },
-          { role: "Body 2", idea: "Ducks; herons and egrets", develop: ["ducks 3,200 → 3,600 → 4,400 → 5,000, overtook waders", "herons and egrets flat at about 2,000, then 3,500"] },
-        ],
-        model:
-          "The line graph shows how many birds from three groups were counted each winter at a coastal wetland in Vietnam between 1995 and 2025.\n\nOverall, wading birds were by far the most numerous group for most of the period, but their numbers declined dramatically, and by 2025 they had been overtaken by ducks. Ducks increased steadily throughout, while herons and egrets rose only in the final decade.\n\nIn 1995, around 12,000 wading birds were recorded, almost four times as many as ducks. This figure fell steadily to 9,500 in 2005 before dropping more steeply to 5,800 in 2015. By 2025, only 4,100 wading birds were counted, roughly a third of the original total.\n\nDucks, by contrast, showed a gradual but consistent increase, rising from 3,200 in 1995 to 3,600 in 2005 and 4,400 in 2015. They reached 5,000 in 2025, outnumbering wading birds for the first time. Herons and egrets remained almost unchanged at around 2,000 for twenty years, before rising sharply to 3,500 by the end of the period.",
-        trap: "Choose verbs and adverbs that match the size of the change: \"fell steadily\" for 12,000 to 9,500, \"dropped more steeply\" for 9,500 to 5,800. Do not call a change of 100 birds (2,000 to 2,100) a rise; it is \"almost unchanged\".",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (causes and solutions)",
+        label: "Writing 1 · C1 Advanced Part 1 (essay)",
         task: 2,
         prompt:
-          "Many species of animals and plants are now in danger of disappearing. What are the main causes of this problem, and what measures could be taken to solve it? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "270–320 words (the test asks for at least 250)",
+          "Your class has attended a panel discussion on endangered species. You have made the notes below.\n\nWhich measures are most effective in protecting endangered species?",
+        notes: ["creating protected areas", "banning the trade in wild animals", "educating the public"],
+        opinions: [
+          "A park on paper protects nothing without rangers.",
+          "As long as people will pay for rare animals, someone will sell them.",
+          "Children who love nature become adults who protect it.",
+        ],
+        instruction:
+          "Write an essay discussing two of the measures in your notes. You should explain which measure you think is more effective, giving reasons in support of your answer.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+        target: "Write your essay in 220–260 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase; say what the essay will do", develop: ["examine the causes and suggest measures"] },
-          { role: "Body 1", idea: "Causes", develop: ["habitat destruction: farming, housing, aquaculture", "illegal wildlife trade; climate change makes both worse"] },
-          { role: "Body 2", idea: "Solutions", develop: ["enforce protected areas", "communities benefit: pay residents, employ former hunters", "cut demand: campaigns + penalties for buyers"] },
-          { role: "Conclusion", idea: "Summarise causes and the best combination of measures", develop: ["no single measure; a combination"] },
+          { role: "Intro", idea: "Formal register; habitat loss and trade", develop: [] },
+          { role: "Measure 1", idea: "Protected areas", develop: ["tackle the biggest cause: habitat loss", "only if enforced: rangers, funding"] },
+          { role: "Measure 2", idea: "Trade bans", develop: ["pangolins, ivory", "bans can push prices up"] },
+          { role: "Which more effective", idea: "Protected areas", develop: ["no habitat, no species"] },
+          { role: "Conclusion", idea: "Protected areas first, trade bans alongside", develop: [] },
         ],
         model:
-          "Across the world, a growing number of animal and plant species are being pushed towards extinction. This essay will examine the main causes of this decline and suggest measures that governments and individuals could take to address it.\n\nThe most significant cause is undoubtedly the destruction of natural habitats. As populations grow, forests are cleared for agriculture, wetlands are drained for housing and coastlines are enclosed for fish and shrimp farming, leaving wildlife with nowhere to feed or breed. A second major factor is the illegal wildlife trade, which continues to flourish because the demand for rare animals, whether as pets, food or ingredients in traditional remedies, makes poaching highly profitable. Climate change compounds both problems, as rising temperatures force species to move into areas that may already be occupied or degraded.\n\nTackling these problems requires action on several levels. Firstly, governments should expand protected areas and, crucially, enforce the laws that apply within them, since a reserve that exists only on paper offers no real protection. Secondly, conservation is far more likely to succeed when local communities benefit from it. Schemes that pay residents to protect forests or employ former hunters as rangers give people a financial stake in the survival of wildlife rather than its destruction. Finally, reducing demand is as important as reducing supply. Sustained public awareness campaigns, combined with heavy penalties for buyers as well as sellers, could make the trade in endangered species both socially unacceptable and economically unattractive.\n\nIn conclusion, the loss of species is driven chiefly by habitat destruction and illegal trade, both intensified by a changing climate. While no single measure will reverse this trend, a combination of well-enforced protected areas, community involvement and efforts to cut demand offers the most realistic prospect of success.",
-        trap: "A causes-and-solutions essay must answer both questions. Link each solution to a cause you have explained, and keep a formal register throughout: \"habitat destruction\", not \"people cutting down too many trees\".",
+          "The current rate of extinction is widely regarded as one of the most serious environmental problems of our time. Among the measures proposed to slow it, protected areas and bans on the wildlife trade are perhaps the most frequently discussed.\n\nProtected areas address what scientists consider the single greatest threat to wildlife: the loss of habitat. By setting aside forests, wetlands and coastlines where development is prohibited, governments can safeguard entire ecosystems rather than individual species. The weakness of this approach lies in enforcement. A national park that exists only on a map offers little protection if there are too few rangers to prevent illegal logging and hunting.\n\nTrade bans target a different threat. Species such as pangolins and elephants are hunted not for food but because their scales or tusks fetch high prices abroad, and international bans have helped to reduce this trade considerably. However, bans can have unintended consequences. When legal supply disappears, prices may rise, making illegal trading even more profitable for criminal networks.\n\nIn my judgement, protected areas are the more effective measure, for a simple reason: a species cannot survive without somewhere to live. Even if every form of trade were stopped tomorrow, animals would continue to disappear as their forests were cleared. Trade bans remain an important complement, particularly for the most heavily targeted species, but they can only succeed if there is still a habitat for those species to return to. Governments should therefore prioritise properly funded and properly guarded protected areas.",
+        trap: "Keep the register formal throughout. \"Loads of animals are dying out\" in an essay that otherwise uses \"habitat loss\" and \"enforcement\" is a register slip that examiners notice.",
+      },
+      {
+        label: "Writing 2 · C1 Advanced Part 2 (report)",
+        task: 2,
+        prompt:
+          "You recently spent two weeks as a volunteer on a conservation project. The organisation that runs the project has asked you to write a report for future volunteers. In your report, you should describe the work you did, explain what you found most and least rewarding, and give advice to people who are thinking of volunteering.\n\nWrite your report.",
+        target: "Write your answer in 220–260 words in an appropriate style.",
+        plan: [
+          { role: "Introduction", idea: "Purpose; the project", develop: ["sea turtle project, Côn Đảo"] },
+          { role: "The work", idea: "What volunteers do", develop: ["night patrols, moving nests, beach clean-ups"] },
+          { role: "Rewarding / less rewarding", idea: "Balance", develop: ["first hatchlings; repetitive cleaning, heat"] },
+          { role: "Advice", idea: "Practical", develop: ["fitness, sleep pattern, expectations"] },
+        ],
+        model:
+          "Report for future volunteers: sea turtle project, Côn Đảo\n\nIntroduction\nThe purpose of this report is to give prospective volunteers a realistic picture of the sea turtle conservation project, based on the two weeks I spent there in June.\n\nThe work\nVolunteers' main responsibility is to patrol the nesting beaches at night, recording each turtle that comes ashore to lay eggs. Where nests are at risk from high tides, volunteers help rangers to move the eggs to a protected hatchery. Daytime duties include maintaining the hatchery and collecting plastic from the beaches.\n\nThe most and least rewarding aspects\nWithout doubt, the highlight of my stay was watching the first hatchlings make their way to the sea, an experience that made every sleepless night worthwhile. Working alongside the rangers was also extremely rewarding, as they shared a great deal of knowledge about the islands' wildlife. By contrast, the beach cleaning could feel repetitive, particularly in the midday heat, and it was occasionally discouraging to see new rubbish arrive on every tide.\n\nAdvice\nAnyone considering the project should be aware that it is physically demanding. Patrols involve walking several kilometres on soft sand, often until three in the morning, so a reasonable level of fitness is essential. It is also advisable to adjust your sleeping pattern before arriving. Finally, volunteers should not expect to see turtles every night; patience is very much part of the job.\n\nConclusion\nDespite its challenges, I would strongly recommend the project to anyone with a genuine interest in conservation.",
       },
     ],
   },
@@ -388,7 +394,7 @@ export const C1_07: CourseUnit = {
     sentences: [
       "None of these approaches offers a complete answer",
       "A species that has taken millions of years to evolve can be lost within a single generation",
-      "Tackling these problems requires action on several levels.",
+      "The weakness of this approach lies in enforcement.",
     ],
   },
 
@@ -409,5 +415,5 @@ export const C1_07: CourseUnit = {
   ],
 
   vnTip:
-    "Đừng học từ đơn lẻ, hãy học cả cụm: pose a threat, face extinction, raise awareness, take drastic action. Người Việt hay dịch từng chữ (\"make a research\", \"do an effort\") nên sai kết hợp từ. Khi viết Task 2, gạch chân mọi cụm \"go down\", \"a lot of\", \"get rid of\" và thay bằng từ trang trọng hơn. Khi nghe, chú ý âm nối: \"last year\" thường nghe như \"las' year\".",
+    "Đừng học từ đơn lẻ, hãy học cả cụm: pose a threat, face extinction, raise awareness, take drastic action. Người Việt hay dịch từng chữ (\"make a research\", \"do an effort\") nên sai kết hợp từ. Khi viết bài luận hoặc báo cáo, gạch chân mọi cụm \"go down\", \"a lot of\", \"get rid of\" và thay bằng từ trang trọng hơn. Khi nghe, chú ý âm nối: \"last year\" thường nghe như \"las' year\".",
 };

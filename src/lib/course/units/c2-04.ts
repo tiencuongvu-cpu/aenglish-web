@@ -8,14 +8,14 @@ export const C2_04: CourseUnit = {
   title: "Bioethics",
   theme: "Science and ethics",
   topic: "science",
-  ielts: "Writing Task 2: complex opinion questions with a qualified position",
+  ielts: "C2 Proficiency Writing: essay and review; C2 Proficiency Speaking: long turn and collaborative task",
   goals: [
     "follow a long argumentative text about medical ethics and identify the writer's views",
     "use the subjunctive and complex, mixed and inverted conditionals precisely",
     "follow a formal debate and note the main arguments on each side",
     "deliver an argument in a measured, persuasive way, using pausing and stress",
-    "discuss ethical questions in science at length and with balance",
-    "write a precise Task 1 report and a Band 9 answer to a complex opinion question",
+    "discuss ethical questions in science with a partner at length and with balance, then speak for two minutes on a question card (C2 Proficiency Speaking)",
+    "write a C2 Proficiency essay that evaluates two texts on editing human embryos and a review of a book or documentary about an ethical question",
   ],
 
   warmup: {
@@ -282,87 +282,97 @@ export const C2_04: CourseUnit = {
   },
 
   speaking: {
+    exam: "C2 Proficiency",
     part1: [
       "Do you enjoy reading or watching programmes about science?",
       "Have you ever changed your mind about something after a discussion?",
       "Do you think people trust doctors as much as they used to?",
       "Would you like to know more about your own genes? Why or why not?",
     ],
-    card: {
-      cue: "Describe a scientific or medical development that you think raises difficult questions.",
-      points: ["what the development is", "how you learned about it", "what questions it raises"],
-      explain: "and explain what you personally think should be done about it.",
-    },
-    notes: [
-      "genetic testing kits sold online, saliva sample, results by app",
-      "cousin did one; found higher risk of a heart condition",
-      "questions: accuracy, who sees the data (insurers?), worry without support",
-      "my view: allow, but results only with a genetic counsellor",
-      "data must not be sold; law should require clear consent",
+    pictures: [
+      "A scientist in a laboratory is looking at human cells through a microscope, with a screen showing a DNA sequence.",
+      "A family is waiting anxiously outside an operating theatre in a hospital corridor.",
+      "Protesters are holding signs outside a building where a medical conference is taking place.",
+      "An elderly woman is being helped by a care robot to stand up from a chair.",
+      "A doctor and a nurse are looking at a list of patients waiting for organ transplants.",
     ],
-    model: {
-      band: "Band 9",
-      text:
-        "The development I'd like to talk about is the kind of genetic test you can now order online. You send off a small sample of saliva, and a few weeks later an app tells you about your ancestry and, more controversially, about your risk of developing certain diseases.\n\nI first came across it through my cousin, who did one of these tests largely out of curiosity. Most of the results were harmless, but one of them suggested that she had a higher than average risk of a particular heart condition. She was quite shaken by it, and the frustrating thing was that the app gave her a percentage and a link to an article, but nobody to talk to.\n\nThat, for me, captures the main problem. The first question is accuracy: a risk score is a probability, not a diagnosis, and most people aren't trained to interpret it. The second question is privacy. Who else gets to see this information? If it were ever shared with an insurance company or an employer, the consequences could be serious, and genetic data, unlike a password, can't simply be changed. And thirdly, there's the emotional side. Telling someone they might become ill, without any support, seems to me to be ethically questionable, even if it's technically legal.\n\nSo what should be done? I wouldn't ban these tests outright, because people have a legitimate interest in knowing about their own bodies. But I'd insist that any health-related result be given through a genetic counsellor rather than an app, and that companies be prohibited from selling or sharing the data without explicit consent. Had those safeguards been in place, I think my cousin's experience would have been far less stressful. Ultimately, the technology isn't the problem; it's the absence of rules around it.",
+    collab: {
+      first: "What hopes and fears might these people have?",
+      task: "Now look at all the pictures. Imagine that a university is organising a public debate series on science and ethics, and these pictures show possible themes.",
+      question: "Talk together about the ethical questions raised by each situation.",
+      decide: "decide which theme would provoke the most valuable debate.",
     },
-    part3: [
+    longTurn: {
+      task: "Here is a card with a question for you to talk about. You can use the ideas on the card if you like.",
+      question: "Should there be limits on what medical science is allowed to do?",
+      ideas: ["curing disease", "the cost of treatment", "personal choice"],
+      partner: "Who should decide where those limits lie?",
+    },
+    model: {
+      band: "C2 Proficiency: a strong answer (Grade A)",
+      text:
+        "I think there have to be limits, but the difficult part is deciding where they should lie and on what grounds, because almost every advance that now seems routine was once regarded as dangerous or unnatural.\n\nWhere the aim is to cure serious disease, I'd be very reluctant to set limits that are too tight. If a technique could spare a child a lifetime of suffering, the burden of proof ought to be on those who want to forbid it, not on the parents who want it. That said, it's essential that new treatments be tested thoroughly, and that patients understand the risks before agreeing to them.\n\nCost is a more uncomfortable question, and one that's often avoided. Resources are finite, so a treatment that costs a fortune for one patient may, in effect, mean that hundreds of others go without. Had health systems always been forced to justify spending in those terms, I suspect some choices would have been very different. So I'd argue that limits based on fairness are just as important as those based on safety.\n\nPersonal choice is where I find myself most torn. In principle, adults should be free to make decisions about their own bodies. But when a choice affects someone who can't consent, such as a future child, personal freedom can't be the whole story.\n\nSo, ultimately, I'd say the limits should be set not by what science is capable of, but by a combination of safety, fairness and respect for people who can't speak for themselves.",
+    },
+    part4: [
       "Should scientists be free to research anything they choose, or should some areas be off limits?",
       "Who should be responsible for deciding what is ethical in medicine: experts or the general public?",
       "Is it ever acceptable to limit individual choice for the benefit of society as a whole?",
     ],
     phrases: [
-      "more controversially, …",
-      "That, for me, captures the main problem.",
-      "… seems to me to be ethically questionable, even if …",
-      "I wouldn't go as far as to …, but I'd insist that …",
-      "Had those safeguards been in place, …",
-      "Ultimately, the … isn't the problem; it's …",
+      "the burden of proof ought to be on …",
+      "it's essential that new treatments be tested",
+      "a more uncomfortable question, and one that's often avoided",
+      "Had … been forced to …, I suspect …",
+      "This is where I find myself most torn.",
+      "… can't be the whole story.",
+      "Suppose, for the sake of argument, that …",
+      "I'd question whether …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the number of organ donors per million people in four countries in 2005, 2015 and 2025, and the type of donation system each country used in 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Organ donors per million people",
-          head: ["Country", "System in 2025", "2005", "2015", "2025"],
-          rows: [
-            ["Country A", "opt-out since 2010", "14", "26", "38"],
-            ["Country B", "opt-in", "17", "19", "21"],
-            ["Country C", "opt-out since 2020", "9", "11", "24"],
-            ["Country D", "opt-in", "22", "30", "34"],
-          ],
-        },
-        target: "170–200 words (at least 150 in the test)",
+        label: "Writing 1 · C2 Proficiency Part 1 (essay)",
+        task: 2,
+        prompt: "Read the two texts below on editing the genes of human embryos.",
+        texts: [
+          {
+            title: "A cure within reach",
+            text: "For families affected by serious inherited diseases, the ability to correct a faulty gene before birth offers something medicine has never been able to provide: not treatment, but prevention. To deny them this, once it has been shown to be safe, would be to choose suffering that could have been avoided. Fears about designer babies, while understandable, should not be allowed to block a technology whose first and most obvious use is to spare children pain. Careful regulation, not prohibition, is the responsible response.",
+          },
+          {
+            title: "A line we should not cross",
+            text: "Changes made to an embryo's genes are passed on to every future generation, and no one alive today can consent on their behalf. The line between preventing disease and enhancing children is far less clear than supporters suggest; once the technique is accepted for one purpose, commercial and social pressure will push it towards others. In a world where only the wealthy could afford such treatment, inequality would be written into our very biology. Some doors, once opened, cannot be closed again.",
+          },
+        ],
+        instruction:
+          "Write an essay summarising and evaluating the key points from both texts. Use your own words throughout as far as possible, and include your own ideas in your answer.",
+        target: "Write your answer in 240–280 words.",
         plan: [
-          { role: "Intro", idea: "Paraphrase what the table shows", develop: ["donors per million → donation rates; note the system column"] },
-          { role: "Overview", idea: "Two main features", develop: ["all four rose; the steepest rises followed a switch to opt-out", "A went from third to first; B lowest in 2025"] },
-          { role: "Body 1", idea: "The opt-out countries", develop: ["A: 14 → 26 → 38, highest in 2025", "C: 9 → 11, then jump to 24 after 2020"] },
-          { role: "Body 2", idea: "The opt-in countries", develop: ["D: 22 → 30 → 34, highest in 2005, overtaken by A", "B: modest 17 → 21, lowest in 2025"] },
+          { role: "Intro", idea: "Hope versus caution", develop: [] },
+          { role: "Text 1", idea: "Summarise and evaluate", develop: ["prevention, not treatment; regulate, don't ban", "morally powerful; 'once safe' is a big if"] },
+          { role: "Text 2", idea: "Summarise and evaluate", develop: ["future generations can't consent; slippery slope; inequality", "the inequality point is strongest; slope less certain"] },
+          { role: "Own view", idea: "Narrow permission with strict limits", develop: ["serious disease only, public funding, international rules"] },
         ],
         model:
-          "The table compares donation rates, measured in donors per million people, in four countries in 2005, 2015 and 2025, and also indicates whether each country operated an opt-in or an opt-out system in 2025.\n\nOverall, donation rates rose in all four countries, but the most striking increases occurred in the two countries that switched to an opt-out system. Country A, which changed its system in 2010, moved from third place to first over the period.\n\nCountry A's rate climbed steadily from 14 donors per million in 2005 to 26 in 2015, reaching 38 in 2025, the highest figure in the table. Country C followed a different pattern: its rate barely changed in the first decade, rising from 9 to 11, but after the introduction of an opt-out system in 2020 it more than doubled to 24.\n\nOf the opt-in countries, Country D began with the highest rate, at 22, and continued to grow to 34 in 2025, although it was overtaken by Country A. Country B, by contrast, recorded only a modest rise, from 17 to 21, leaving it with the lowest rate of the four in 2025.",
-        trap: "The table shows a link in time between the opt-out system and higher rates, not proof that the system caused them. In Task 1, report the pattern; do not explain causes that the data does not show.",
+          "The prospect of altering the genes of human embryos inspires both hope and alarm, and the two texts give eloquent expression to each of these reactions.\n\nThe first text approaches the issue from the perspective of families living with inherited illness. It argues that gene editing would, for the first time, allow such conditions to be prevented rather than merely managed, and that refusing it, provided it proves safe, would amount to accepting avoidable suffering. Concerns about parents selecting their children's characteristics are acknowledged but dismissed as no reason to ban the technique outright. The moral force of this argument is considerable; however, the qualification \"once it has been shown to be safe\" conceals enormous uncertainty, since effects on future generations could take decades to appear.\n\nThe second text focuses on precisely those generations. Because genetic changes would be inherited, it argues, decisions taken now would bind people who have no voice in them. It further warns that the boundary between therapy and enhancement would soon erode under commercial pressure, and that unequal access would turn social advantage into a biological one. The last point is, to my mind, the most compelling in either text, whereas the prediction of an inevitable slide towards enhancement is more speculative.\n\nOn balance, I believe a total ban would be hard to justify if the technique could reliably prevent devastating illness. Yet permission should be narrow: limited to serious disease, publicly funded so that it does not become a privilege of the rich, and governed by international rules rather than left to individual clinics.",
+        trap: "C2 writers qualify their evaluation precisely. \"The most compelling point\" and \"more speculative\" tell the reader exactly how far you accept each claim.",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (complex opinion)",
+        label: "Writing 2 · C2 Proficiency Part 2 (review)",
         task: 2,
         prompt:
-          "Scientists can now change the genes of human embryos. Some people argue that this should be allowed only to prevent serious diseases, while others believe parents should be free to use it in any way they choose. To what extent should the use of this technology be limited? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "280–330 words (at least 250 in the test)",
+          "A science magazine has invited readers to review a book or documentary that explores a difficult ethical question raised by modern science or medicine. Your review should briefly describe the work, assess how fairly it presents the different sides of the debate, and say who would benefit most from reading or watching it.\n\nWrite your review.",
+        target: "Write your answer in 280–320 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Frame the issue; give a qualified position", develop: ["strict limits: prevention of serious disease only, and only under public regulation"] },
-          { role: "Body 1", idea: "Why prevention is justified", develop: ["sparing a child a severe inherited disease: a legitimate medical aim", "but changes are inherited → consent impossible → strong safeguards"] },
-          { role: "Body 2", idea: "Why free choice should be rejected", develop: ["enhancement: cost → advantages become biological", "the eyesight argument: the line is blurred, but blurred lines can still be drawn by law"] },
-          { role: "Conclusion", idea: "Restate the qualified position", develop: ["permitted for prevention, decided openly, reviewed as evidence grows"] },
+          { role: "Title and opening", idea: "Hook with the central question", develop: [] },
+          { role: "Description", idea: "What the documentary covers", develop: ["three families, scientists, a regulator"] },
+          { role: "Fairness", idea: "Assessment", develop: ["balanced voices; but music and editing tilt the viewer"] },
+          { role: "Recommendation", idea: "Who should watch", develop: ["students, policymakers; not as a final word"] },
         ],
         model:
-          "The ability to alter the genes of human embryos is one of the most consequential developments in the history of medicine, and it would be naive to imagine that it can simply be ignored. In my view, however, its use should be confined to the prevention of serious disease, and even then only under strict public regulation.\n\nThe case for allowing genetic editing to prevent illness is strong. Were a technique to become safe enough to spare a child a severe inherited condition, it would be difficult to argue that parents should be denied it, any more than they should be denied a vaccine. At the same time, such changes would be passed on to future generations, who cannot consent to them. It is therefore essential that every proposed use be approved in advance by an independent body, and that long-term outcomes be monitored openly rather than left to private clinics.\n\nThe argument for unrestricted parental choice is far weaker. If enhancement of traits such as height or intelligence were permitted, it would inevitably be available first to the wealthy, and existing social advantages would gradually become inherited biological ones. Defenders of free choice point out that the line between treatment and enhancement is blurred; correcting poor eyesight, for instance, could be described as either. This is true, but it is not a reason to abandon the line altogether. Laws frequently draw boundaries through grey areas, as they do with age limits or speed limits, and those boundaries can be reviewed as understanding improves.\n\nIn conclusion, I believe that genetic editing of embryos should be allowed, but only to prevent serious disease and only with transparent, independent oversight. Had such questions been debated before the technology arrived, the rules might already be in place; since they were not, it is all the more important that society decide them now, deliberately and in public.",
-        trap: "A complex opinion question asks to what extent. A Band 9 answer gives a clear but qualified position (allowed, but only if …) and keeps exactly that position from the introduction to the conclusion.",
+          "Before They Are Born: a documentary that asks the right questions\n\nShould parents be allowed to change their children's genes? Few questions in modern science are as unsettling, and Before They Are Born, a ninety-minute documentary released last year, tackles it with more intelligence and compassion than most.\n\nThe film follows three families over two years. One couple, both carriers of a severe muscle-wasting disease, are desperate for a treatment that would ensure their next child is healthy. A second family has a disabled teenage son who, in one of the film's most memorable scenes, asks quietly whether the technology means people like him should never have been born. The third strand follows a scientist whose laboratory is developing the technique, as well as the government official responsible for deciding whether it should be licensed.\n\nWhat the documentary does exceptionally well is to let each side make its strongest case. The scientists are neither heroes nor villains, and the disability campaigners are given time to explain their objections rather than being reduced to a single angry quote. Viewers are left in no doubt that this is a genuine dilemma, not a battle between progress and prejudice.\n\nIf the film has a weakness, it lies in its use of music and editing. The scenes with the first family are accompanied by a swelling, hopeful score, while the critics are often filmed in harsh light. The effect, whether intended or not, is to nudge the audience gently towards approval, and attentive viewers may feel that the balance in the script is not quite matched by the balance in the filmmaking.\n\nNevertheless, this is essential viewing for anyone studying medicine, law or ethics, and for policymakers who will soon have to make decisions in this area. It should be treated not as the final word on the subject, but as a thoughtful and humane place to begin.",
       },
     ],
   },

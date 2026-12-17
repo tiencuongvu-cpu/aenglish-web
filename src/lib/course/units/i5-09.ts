@@ -225,7 +225,6 @@ export const I5_09: CourseUnit = {
           "Most extra power comes from fossil fuels, mainly [[coal]]",
           "Emissions → warmer climate → more cooling: a [[feedback]] loop",
           "Solution 1, design: shaded windows, good [[insulation]] and light-coloured roofs",
-          "Solution 3, pricing: some schemes keep the first [[block]] of electricity each month cheap",
         ],
       },
       {
@@ -236,6 +235,7 @@ export const I5_09: CourseUnit = {
           { q: "What was the average fall in temperature in top-floor flats with white roofs?", options: ["about two degrees", "about one and a half degrees", "three to four degrees"], answer: 1 },
           { q: "What does the lecturer say about modern inverter air conditioners?", options: ["Governments should ban older models immediately.", "They are too expensive for most households.", "They use around thirty percent less electricity than older models."], answer: 2 },
           { q: "What criticism of higher evening prices does the lecturer mention?", options: ["They may be unfair on poorer families.", "They make washing machines more expensive.", "They increase demand at night too much."], answer: 0 },
+          { q: "How do some pricing schemes protect poorer families?", options: ["They keep the first block of electricity each month cheap.", "They give poorer families a discount on new air conditioners.", "They charge less in the evening than at night."], answer: 0 },
         ],
       },
     ],

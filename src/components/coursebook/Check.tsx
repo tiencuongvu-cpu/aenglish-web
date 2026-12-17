@@ -7,7 +7,7 @@ import {
   words,
 } from "@/components/book/parts";
 import type { CourseCheck } from "@/lib/course/types";
-import { ExerciseBlock } from "./Exercise";
+import { ExerciseBlock, numberedThrough, startsOf } from "./Exercise";
 import { VnNote } from "./Unit";
 
 const PARA = "ABCDEFGHIJ";
@@ -62,7 +62,7 @@ export default function Check({
             </div>
           </article>
           {c.reading.tasks.map((ex, i) => (
-            <ExerciseBlock key={i} ex={ex} id={`${anchor}-r-${i}`} />
+            <ExerciseBlock key={i} ex={ex} id={`${anchor}-r-${i}`} start={numberedThrough(c.level) ? startsOf(c.reading!.tasks)[i] : undefined} />
           ))}
         </>
       )}
@@ -86,7 +86,9 @@ export default function Check({
 
       <SecTitle icon={String(++n)}>Writing</SecTitle>
       <div className="bk-task bk-avoid">
-        <p>{c.writing.prompt}</p>
+        {c.writing.prompt.split(/\n\s*\n/).map((x, i) => (
+          <p key={i}>{x}</p>
+        ))}
         <p className="cb-target">{c.writing.target}</p>
       </div>
       <SecTitle sub={`${words(c.writing.model)} words`}>Model answer</SecTitle>

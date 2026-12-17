@@ -8,7 +8,7 @@ export const B2_TEST: CourseCheck = {
   title: "End-of-level test",
   covers: "Units 1–12",
   intro:
-    "This test covers all twelve units of Level B2. It takes about 2 hours: Reading (30 minutes), Language in use (40 minutes) and Writing (40 minutes), followed by a speaking test of about 12 minutes with your teacher. Work without a dictionary or your notes. The pass mark is 60%. The exercises go from easier to harder, so do not spend too long on any one question.",
+    "This test covers all twelve units of Level B2. It takes about 2 hours: Reading (30 minutes), Language in use (40 minutes) and Writing (40 minutes), followed by a speaking test of about 14 minutes with a partner and your teacher. The speaking and writing follow the Cambridge B2 First format. Work without a dictionary or your notes. The pass mark is 60%. The exercises go from easier to harder, so do not spend too long on any one question.",
 
   reading: {
     title: "Back to the classroom at sixty",
@@ -165,21 +165,22 @@ export const B2_TEST: CourseCheck = {
   ],
 
   speaking: [
-    "Part 1: Where did you grow up, and what was your childhood home like?",
-    "Part 1: Do you prefer studying alone or with other people? Why?",
-    "Part 1: How do you usually travel around your city?",
-    "Part 2: Describe a skill you learned outside school. You should say what the skill is, when and how you learned it and who helped you, and explain how it has been useful to you.",
-    "Part 3: Why do you think more older people are going back to study?",
-    "Part 3: How will technology have changed the way people work by 2040?",
-    "Part 3: Do you think advertising aimed at children should be controlled? Why or why not?",
+    "Part 1 (interview): Where did you grow up, and what was your childhood home like?",
+    "Part 1 (interview): Do you prefer studying alone or with other people? Why?",
+    "Part 1 (interview): How do you usually travel around your city?",
+    "Part 2 (long turn, the pictures are described in words): Picture A shows an older man learning to use a computer in a community class; picture B shows a teenager practising the guitar alone in her bedroom. Compare the pictures and say why these people might have decided to learn these skills. Talk for about a minute. Your partner then answers: Which of these skills would you rather learn? (about 30 seconds)",
+    "Part 3 (collaborative task): Here are some ways of learning a new skill: online videos, a teacher, learning from friends, books and trial and error. Talk together for two minutes about the advantages of each way. Then you have one minute to decide which way works best for most people.",
+    "Part 4 (discussion): Why do you think more older people are going back to study?",
+    "Part 4 (discussion): How will technology have changed the way people work by 2040?",
+    "Part 4 (discussion): Do you think advertising aimed at children should be controlled? Why or why not?",
   ],
 
   writing: {
     prompt:
-      "Some people believe that international brands and global culture are making every country look the same. Others feel that globalisation helps local cultures to grow. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-    target: "at least 250 words in 40 minutes (around Band 7: the model has about 280 words)",
+      "B2 First Part 1 (essay). In your English class you have been talking about global brands and local culture. Now, your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nAre international brands making every country the same?\n\nNotes. Write about:\n1. what people buy and eat\n2. local businesses\n3. ........................ (your own idea)",
+    target: "140–190 words in about 40 minutes (B2 First Part 1: the model has about 180 words)",
     model:
-      "It is often said that globalisation is turning the world into one large shopping centre, where every city has the same coffee chains, films and fashions. Others, however, argue that contact with other cultures actually helps local traditions survive and develop. Both views have some merit, but I lean towards the second.\n\nThose who believe globalisation makes countries alike point to what we can see in any large city. In Hà Nội, as in Bangkok or Seoul, young people wear the same brands, watch the same series and eat in the same fast-food restaurants. Traditional markets and small family shops sometimes close because they cannot compete with multinational companies. If this trend continues, the critics say, local cultures will gradually disappear.\n\nOn the other hand, globalisation can give local culture a much larger audience. Vietnamese dishes such as phở and bánh mì are now sold in cities all over the world, and many young designers mix traditional patterns, like those of the áo dài, with modern styles and sell them online to international buyers. In addition, when people see their culture through foreign eyes, they often become prouder of it. Many visitors come to Vietnam precisely because they want to experience something different, which gives communities a reason to protect their festivals and crafts.\n\nIn my opinion, globalisation does not automatically destroy local culture; rather, it changes the conditions in which culture lives. Countries that invest in their heritage and help small businesses go online can benefit from global contact, while those that do nothing may well see their traditions fade. The result therefore depends largely on the choices that people and governments make.",
+      "Walk through any big city today and you will find the same coffee chains, clothes shops and burger restaurants. But does this mean that every country is becoming the same? In my view, the answer is only partly yes.\n\nIt is true that young people around the world often buy the same brands and eat the same fast food. In Hà Nội, as in Seoul or Bangkok, teenagers wear the same trainers and watch the same series.\n\nLocal businesses also face strong competition. Small family shops sometimes close because they cannot offer the low prices of international companies.\n\nHowever, local culture is not disappearing. In fact, global contact can help it grow. Vietnamese dishes such as phở and bánh mì are now popular all over the world, and many young designers mix traditional patterns with modern styles and sell them online.\n\nTo sum up, international brands are certainly changing how we shop, but they are not making every country the same. As long as people value their own traditions, local culture will continue to live alongside global brands.",
   },
 
   vnTip:

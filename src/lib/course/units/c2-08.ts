@@ -8,14 +8,14 @@ export const C2_08: CourseUnit = {
   title: "Explaining science",
   theme: "Science communication",
   topic: "science",
-  ielts: "Listening Section 4 at Band 8–9: following and summarising an academic lecture",
+  ielts: "C2 Proficiency Writing: essay and review; C2 Proficiency Speaking: long turn and collaborative task; IELTS Listening Part 4 at Band 8–9: following and summarising an academic lecture",
   goals: [
     "read a long article on science communication and follow the writer's line of argument",
     "paraphrase and summarise with precision, keeping the exact strength and scope of a claim",
     "follow an academic lecture and complete notes at Band 8–9 level",
     "speak clearly about technical subjects, using chunking, stress and signposting",
-    "explain a complex idea simply in IELTS Speaking Parts 2 and 3",
-    "write a Task 1 report, a Task 2 essay and a short, accurate summary of a lecture",
+    "explain a complex idea simply, discussing pictures with a partner and speaking for two minutes on a question card (C2 Proficiency Speaking)",
+    "write a C2 Proficiency essay on scientists and the public, a review of a popular science work and a short, accurate summary of a lecture",
   ],
 
   warmup: {
@@ -207,7 +207,7 @@ export const C2_08: CourseUnit = {
     tasks: [
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion (Section 4)",
+        title: "IELTS Listening: Note completion (Part 4)",
         instruction: "Complete the notes. Write ONE WORD ONLY for each answer.",
         items: [
           "The temperature difference is usually greatest at [[night]].",
@@ -266,87 +266,97 @@ export const C2_08: CourseUnit = {
   },
 
   speaking: {
+    exam: "C2 Proficiency",
     part1: [
       "Were you good at science subjects at school?",
       "Do you prefer learning from books, videos or people?",
       "Is there a subject you find difficult to explain to others?",
       "How do you usually check whether something you read online is true?",
     ],
-    card: {
-      cue: "Describe a time when someone explained something complicated to you very clearly.",
-      points: ["who the person was", "what they explained", "how they made it clear"],
-      explain: "and explain why their explanation was so effective.",
-    },
-    notes: [
-      "grandfather, retired hydrologist, flood season in central Vietnam",
-      "why the river floods faster now: deforestation upstream, concrete",
-      "kitchen sink demo: sponge = forest, tray = concrete",
-      "admitted what scientists still don't know",
-      "effective: started from my question, one image, honest about uncertainty",
+    pictures: [
+      "A scientist is explaining her research to a television presenter in front of a camera.",
+      "A teenager is watching a popular science video on a tablet late at night.",
+      "Visitors are trying hands-on experiments at an interactive science museum.",
+      "A newspaper headline reads “Coffee causes cancer!” on a newsstand.",
+      "A doctor is drawing a simple diagram to explain an illness to a worried patient.",
     ],
-    model: {
-      band: "Band 9",
-      text:
-        "I'd like to talk about my grandfather, who spent most of his career as a hydrologist, studying rivers in central Vietnam. A few years ago, during an unusually severe flood season, I asked him why the floods seemed to arrive so much faster than they used to, and his answer has stayed with me ever since.\n\nRather than launching into a lecture, he took me into the kitchen. He put a dry sponge in one baking tray and left the other tray empty, and then poured the same amount of water into each. The water in the empty tray rushed straight to the corner, whereas the sponge soaked most of it up and released it slowly. \"The sponge is the forest upstream,\" he said, \"and the empty tray is what happens when the forest is cleared and the towns are paved over.\" In about two minutes, I understood something I'd read about several times without really grasping.\n\nWhat made it so effective, I think, was a combination of three things. First, he started from my question, not from what he happened to know, so I was curious rather than passive. Second, he chose a single, concrete image and stuck to it, instead of piling up technical terms. And third, and this is what impressed me most, he was honest about the limits of the explanation. He pointed out that a real river basin is far more complicated than a sponge, and that scientists still argue about how much of the change is due to land use and how much to heavier rainfall.\n\nLooking back, I'd say that's the mark of genuine expertise: being able to make something simple without making it false. It's a skill I try, not always successfully, to copy when I explain things to my younger cousins.",
+    collab: {
+      first: "How effective might these ways of communicating science be?",
+      task: "Now look at all the pictures. Imagine that a university is planning a training course for scientists called “Explaining your work to the public”, and these pictures show some of the topics.",
+      question: "Talk together about what each picture shows about the challenges of explaining science.",
+      decide: "decide which challenge the course should spend most time on.",
     },
-    part3: [
+    longTurn: {
+      task: "Here is a card with a question for you to talk about. You can use the ideas on the card if you like.",
+      question: "Whose responsibility is it to make sure the public understands science?",
+      ideas: ["scientists", "the media", "schools"],
+      partner: "Can complicated science ever be explained simply without being distorted?",
+    },
+    model: {
+      band: "C2 Proficiency: a strong answer (Grade A)",
+      text:
+        "I'd say the responsibility is shared, but that each group has a distinct role, and problems arise when one of them assumes another will do the work.\n\nScientists are the obvious starting point, since they understand their research better than anyone. Increasingly, I think they have a duty to explain it, particularly when it's publicly funded. The difficulty is that explaining clearly to a non-specialist audience is a skill in itself, one that most researchers have never been trained in, and there's very little reward for it in academic careers. So while I'd want scientists to engage, I'd also want universities to value that work properly.\n\nThe media have enormous reach, but their incentives aren't always aligned with accuracy. A headline claiming that a common food causes cancer attracts far more attention than one explaining that a small study found a weak association in mice. The distortion often isn't deliberate; it comes from compressing a qualified finding into a few dramatic words.\n\nSchools, in my view, have the most important role of all, though perhaps the least obvious one. Rather than teaching science purely as a collection of facts, they could teach how science works: how evidence is gathered, why single studies are rarely conclusive and how to tell a reliable source from a doubtful one. That kind of understanding protects people against misleading headlines far more effectively than any number of corrections.\n\nSo, in summary, scientists should explain, journalists should report responsibly, but it's schools that give the public the tools to judge what they're told.",
+    },
+    part4: [
       "Why do you think some scientific ideas are misunderstood by the public?",
       "Should scientists be required to explain their research to the public, or is that the job of journalists?",
       "How has the internet changed the way people learn about science?",
     ],
     phrases: [
-      "Rather than launching into a lecture, …",
-      "In about two minutes, I understood something I'd …",
-      "What made it so effective, I think, was a combination of …",
-      "… and this is what impressed me most, …",
-      "Looking back, I'd say that's the mark of …",
-      "… without making it false.",
+      "problems arise when one of them assumes …",
+      "explaining clearly is a skill in itself",
+      "their incentives aren't always aligned with accuracy",
+      "compressing a qualified finding into a few dramatic words",
+      "the most important role of all, though perhaps the least obvious one",
+      "the tools to judge what they're told",
+      "Would it be fair to say that …?",
+      "To put it another way, …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the main source of science news for people in three age groups in a city in 2015 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Main source of science news, by age group (% of people)",
-          head: ["Source", "18–29 (2015)", "18–29 (2025)", "30–59 (2015)", "30–59 (2025)", "60+ (2015)", "60+ (2025)"],
-          rows: [
-            ["Television", "22", "8", "45", "31", "70", "61"],
-            ["Social media", "48", "71", "20", "39", "5", "14"],
-            ["News websites", "25", "17", "28", "25", "10", "12"],
-            ["Print newspapers", "5", "4", "7", "5", "15", "13"],
-          ],
-        },
-        target: "170–200 words (at least 150 in the test)",
+        label: "Writing 1 · C2 Proficiency Part 1 (essay)",
+        task: 2,
+        prompt: "Read the two texts below on scientists and the public.",
+        texts: [
+          {
+            title: "Scientists must speak up",
+            text: "Much scientific research is paid for by the public, and the public has a right to understand what its money has produced. When scientists stay silent, the space is filled by commentators with no expertise and, sometimes, with something to sell. Researchers who explain their work clearly can correct misunderstandings at their source and show that science is a living process, not a list of fixed facts. Communicating with non-specialists should be treated as a core part of every scientist's job, not an optional extra.",
+          },
+          {
+            title: "Leave it to the communicators",
+            text: "Research and communication are different skills, and there is no reason to expect the same person to excel at both. A brilliant laboratory scientist may be a hesitant speaker who, under pressure from an interviewer, oversimplifies or overstates a finding. Specialist science journalists and teachers are trained to translate complex ideas for general audiences while preserving their meaning. Asking every researcher to become a public communicator would take time away from research itself and might well produce more confusion, not less.",
+          },
+        ],
+        instruction:
+          "Write an essay summarising and evaluating the key points from both texts. Use your own words throughout as far as possible, and include your own ideas in your answer.",
+        target: "Write your answer in 240–280 words.",
         plan: [
-          { role: "Intro", idea: "Paraphrase", develop: ["main source of science news → where people mainly obtained news about science"] },
-          { role: "Overview", idea: "Two main features", develop: ["social media rose in every group, television fell in every group", "young: social media dominant; 60+: television still dominant"] },
-          { role: "Body 1", idea: "Under 60s", develop: ["18–29: social media 48 → 71; TV 22 → 8", "30–59: TV 45 → 31, still largest but social media 20 → 39 overtook it"] },
-          { role: "Body 2", idea: "60+ and minor sources", develop: ["TV 70 → 61, social media 5 → 14", "websites and print small and broadly stable"] },
+          { role: "Intro", idea: "Who should explain science?", develop: [] },
+          { role: "Text 1", idea: "Summarise and evaluate", develop: ["public funding, filling the vacuum, science as process", "strong on duty; assumes the skill"] },
+          { role: "Text 2", idea: "Summarise and evaluate", develop: ["different skills; trained communicators; time cost", "realistic; communicators also distort"] },
+          { role: "Own view", idea: "Partnership plus training", develop: [] },
         ],
         model:
-          "The table illustrates where people in three age groups in a city mainly obtained news about science in 2015 and 2025.\n\nOverall, social media became a more important source in every age group over the decade, while television declined in all three. By 2025, social media dominated among younger adults, whereas television remained the main source for those aged 60 and over.\n\nAmong 18 to 29-year-olds, social media was already the leading source in 2015, at 48%, and this figure rose to 71% in 2025. Over the same period, the share relying on television fell from 22% to just 8%, and news websites also lost ground, from 25% to 17%. In the 30 to 59 group, television was the most common source in 2015, at 45%, but by 2025 it had fallen to 31% and had been overtaken by social media, which almost doubled from 20% to 39%.\n\nTelevision remained by far the most popular source for people aged 60 and over, although its share dropped from 70% to 61%. Social media nearly tripled in this group, from 5% to 14%. Print newspapers were a minor source throughout, never exceeding 15% in any group.",
-        trap: "With six columns of figures, do not describe every number. Choose the changes that matter (the rise of social media, the fall of television) and group the rest in one sentence.",
+          "Whether scientists themselves should explain their research to the public, or leave this task to professional communicators, is the question on which the two texts disagree.\n\nThe first text maintains that public funding of research creates an obligation to make its results understandable to non-specialists. If researchers remain silent, the writer argues, unqualified voices, including some with commercial motives, will dominate the discussion. Scientists who communicate directly can also convey that knowledge develops over time rather than consisting of settled facts. The argument from public funding is persuasive, though the text takes for granted that researchers possess the skills needed to communicate effectively.\n\nThe second text questions precisely that assumption. It contends that conducting research and explaining it to general audiences are distinct abilities, and that an inexperienced scientist facing a journalist may distort a finding through oversimplification. Trained intermediaries, such as science journalists and teachers, are presented as better equipped to make complex ideas accessible without changing their substance, while requiring all researchers to communicate would divert time from their work. This view is realistic, yet it overlooks the fact that intermediaries themselves are a frequent source of exaggeration, particularly in headlines.\n\nIn my view, the choice is a false one. The most effective science communication tends to involve collaboration: researchers who understand their work in depth working alongside communicators who understand their audience. Not every scientist needs to appear on television, but basic training in explaining research clearly would benefit all of them, if only by making their conversations with journalists more accurate.",
+        trap: "Paraphrase at C2 changes word class as well as words: \"public funding creates an obligation\" for \"the public has a right to understand what its money has produced\".",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (opinion)",
+        label: "Writing 2 · C2 Proficiency Part 2 (review)",
         task: 2,
         prompt:
-          "Some people believe that scientists have a duty to explain their research to the general public, while others think this should be left to journalists and teachers. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "280–330 words (at least 250 in the test)",
+          "A website for students has invited reviews of a popular science book, podcast or video series. Your review should describe the work and its main subject, assess how successfully it makes complex ideas accessible without oversimplifying them, and say what kind of audience it would suit.\n\nWrite your review.",
+        target: "Write your answer in 280–320 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Frame the question; position", develop: ["scientists share the duty, but need training and support from professional communicators"] },
-          { role: "Body 1", idea: "Case for leaving it to others", develop: ["scientists' time; communication is a separate skill", "journalists know their audience"] },
-          { role: "Body 2", idea: "Case for scientists", develop: ["exaggeration often starts before journalists; scientists know the limits", "public funding → accountability; trust in direct voices"] },
-          { role: "Conclusion", idea: "Partnership", develop: ["scientists responsible for accuracy, communicators for reach"] },
+          { role: "Title and opening", idea: "What it is", develop: [] },
+          { role: "Description", idea: "Format and subject", develop: ["podcast on the brain; episodes of 25 minutes"] },
+          { role: "Assessment", idea: "Accessibility vs accuracy", develop: ["analogies and guests; corrections episode; occasional overreach"] },
+          { role: "Audience", idea: "Who it suits", develop: [] },
         ],
         model:
-          "As public decisions come to depend more and more on scientific evidence, the question of who should explain that evidence has become increasingly important. While there are sound reasons for leaving much of this work to professional communicators, I believe that scientists themselves bear a responsibility that cannot be entirely delegated.\n\nThose who argue that explanation should be left to journalists and teachers make a reasonable point. Research is demanding, and time spent giving interviews or writing for the public is time taken away from the laboratory. Moreover, communication is a distinct skill. A brilliant researcher may be a poor explainer, whereas an experienced journalist knows what readers already understand, which examples will resonate with them and how much detail they can absorb.\n\nNevertheless, there are compelling reasons for scientists to be involved directly. Firstly, they are the only people who know precisely what their findings do and do not show. Exaggeration often enters a story before it ever reaches a journalist, for instance in a press release written in haste, and a researcher who checks the wording can prevent a cautious finding from becoming a misleading headline. Secondly, much research is funded by taxpayers, who arguably have a right to hear from the people spending that money. Finally, trust in science tends to be higher when the public can hear from scientists themselves, particularly when they are candid about what remains uncertain.\n\nIn my view, the most effective approach is a partnership in which each side does what it does best. Scientists should take responsibility for the accuracy of what is said about their work, and universities should train and reward them for doing so, while journalists and teachers take responsibility for reaching a wide audience. Explanation, in other words, is too important to be left to either group alone.",
-        trap: "Discuss both views means giving each view a fair paragraph. Your own opinion can appear in the introduction and conclusion, but it must not replace one of the two views.",
+          "Inside the Grey Matter: a podcast that respects its listeners\n\nScience podcasts are not in short supply, but few manage to be as entertaining and as scrupulous as Inside the Grey Matter, a weekly series about the human brain presented by a neuroscientist and a former radio journalist.\n\nEach episode lasts around twenty-five minutes and takes a single question as its starting point: why we forget names, whether multitasking is a myth, what actually happens when we sleep. The presenters typically begin with a familiar experience, introduce a researcher working on the topic, and then gradually build up an explanation of the underlying science.\n\nThe programme's greatest strength is the way it handles complexity. Analogies are used generously, but they are always followed by an honest account of where the analogy breaks down. When the presenters compare memory to a library, for instance, they immediately point out that, unlike books, memories are rebuilt every time we recall them, and often altered in the process. The result is an explanation that is simple without being false.\n\nEqually impressive is the series' willingness to admit uncertainty. Guests are regularly asked how confident they are in their findings, and one memorable episode was devoted entirely to correcting claims made in earlier programmes in the light of new research. That alone sets it apart from most popular science.\n\nThe podcast is not flawless. Occasionally, in an effort to end an episode on a practical note, the presenters offer advice that goes slightly beyond what the research they have described can support, and listeners would be wise to treat these tips with a degree of scepticism.\n\nThese are minor reservations, however. Inside the Grey Matter would suit curious secondary-school students, university students outside the sciences and anyone who wants to understand the brain without wading through textbooks. It is popular science at its most intelligent.",
       },
       {
         label: "Writing 3 · Summarise a lecture",
@@ -402,5 +412,5 @@ export const C2_08: CourseUnit = {
     },
   ],
 
-  vnTip: "Khi tóm tắt hoặc paraphrase, đừng chỉ thay từ đồng nghĩa: hãy kiểm tra ba thứ của câu gốc là độ chắc chắn (may, suggest, show), phạm vi (some, most, all) và điều kiện (in this study, under these conditions). Ở IELTS Listening Section 4, đọc trước các chỗ trống và đoán loại từ cần điền, vì bài giảng chỉ nói một lần.",
+  vnTip: "Khi tóm tắt hoặc paraphrase, đừng chỉ thay từ đồng nghĩa: hãy kiểm tra ba thứ của câu gốc là độ chắc chắn (may, suggest, show), phạm vi (some, most, all) và điều kiện (in this study, under these conditions). Ở IELTS Listening Part 4, đọc trước các chỗ trống và đoán loại từ cần điền, vì bài giảng chỉ nói một lần.",
 };

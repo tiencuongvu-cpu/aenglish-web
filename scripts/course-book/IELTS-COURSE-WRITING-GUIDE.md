@@ -29,7 +29,7 @@ Content must be original: invented studies, people, cities' data ("practice data
 
 ## Part by part
 1. **goals** 5–6 "can" statements tied to the IELTS skills of the unit. **warmup** intro + 3 questions.
-2. **reading**: one IELTS Academic passage (title, one-line lead, lettered paragraphs as plain strings) with
+2. **reading**: one Academic IELTS passage (title, one-line lead, lettered paragraphs as plain strings) with
    13 questions in total, in 2–3 sets. The FIRST set is the question type named first in the unit's `ielts`
    line (e.g. TFNG, headings, matching information, summary completion). Write the strategy for that type in
    the first set's `instruction` (one or two sentences, e.g. "NOT GIVEN means the passage does not say. Do not

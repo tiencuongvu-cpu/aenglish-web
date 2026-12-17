@@ -242,11 +242,12 @@ export const I5_07: CourseUnit = {
         instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "How did Mai hear about the project?", options: ["from a poster", "from her lecturer", "from her grandfather"], answer: 1 },
-          { q: "Why does Mai ask for the interview to take place outside the museum?", options: ["Her grandfather finds stairs difficult.", "Her grandfather is nervous in public places.", "The museum is closed in the morning."], answer: 0 },
+          { q: "Who will be with Mai's grandfather during the interview?", options: ["a doctor from the clinic", "Mai herself", "a student volunteer"], answer: 1 },
           { q: "What will the family receive after the interview?", options: ["a video and a certificate", "copies of the exhibition photographs", "a recording and a printed booklet"], answer: 2 },
         ],
       },
     ],
+    pause: 18,
   },
 
   pron: {

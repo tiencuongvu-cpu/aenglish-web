@@ -8,7 +8,7 @@ export const C1_R2: CourseCheck = {
   title: "Review 2: Units 7–12",
   covers: "Units 7–12",
   intro:
-    "This review covers Units 7–12: collocation and register, concession and contrast, modals for criticism and regret, complex noun phrases, reporting and evaluating sources, and cohesion and ellipsis, with the vocabulary of conservation, arts funding, wellbeing at work, migration, the media and innovation. Work without the units, then check your answers and revisit any unit where you lost marks. Allow about 90 minutes: reading 20 minutes, language exercises 30 minutes and writing 40 minutes. Practise the speaking questions with a partner in class.",
+    "This review covers Units 7–12: collocation and register, concession and contrast, modals for criticism and regret, complex noun phrases, reporting and evaluating sources, and cohesion and ellipsis, with the vocabulary of conservation, arts funding, wellbeing at work, migration, the media and innovation. Work without the units, then check your answers and revisit any unit where you lost marks. Allow about 90 minutes: reading 20 minutes, language exercises 30 minutes and writing 40 minutes. Practise the speaking questions with a partner in class. The speaking and writing in this review use the IELTS format, so you can see how your C1 skills transfer to the IELTS test.",
 
   reading: {
     title: "Who speaks for the lagoon?",

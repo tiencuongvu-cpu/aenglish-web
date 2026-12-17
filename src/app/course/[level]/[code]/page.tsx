@@ -12,7 +12,8 @@ import { exercisesOf } from "@/lib/progress/study";
 import { UNIT_PARTS } from "@/lib/course/framework";
 import { courseGate } from "@/components/MembersOnly";
 import { band9Links } from "@/lib/course/band9";
-import { courseNameOf, coursePath, coursePost, findCheck, findUnit, isLevel, levelItems, levelLabel, unitSlug } from "@/lib/course/online";
+import { courseNameOf, coursePath, coursePost, findCheck, findUnit, isLevel, levelItems, levelLabel, sheetOf, unitSlug } from "@/lib/course/online";
+import { SHEET_NAME } from "@/lib/course/practice";
 
 // Course units are for students on a course (courseGate), so the page is rendered per request.
 export const dynamic = "force-dynamic";
@@ -32,6 +33,8 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
   const gate = await courseGate(lv);
   if (gate) return gate;
   const COURSE_NAME = courseNameOf(lv);
+  const sheet = sheetOf(code);
+  if (sheet) return <SheetPage lv={lv} code={sheet.code} sheet={sheet.sheet} slug={slug} body={post.body} />;
   const unit = findUnit(code);
   const check = unit ? null : findCheck(code);
   const blocks = parseLesson(post.body);
@@ -135,6 +138,15 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
                 </ol>
                 {unit && <p className="mt-4 text-xs text-mute">Every unit has the same {UNIT_PARTS.length} parts, so you always know where you are.</p>}
               </nav>
+              {unit && (
+                <div className="rounded-3xl border border-line bg-white p-5" data-unit-sheets>
+                  <p className="eyebrow">With this unit</p>
+                  <ul className="mt-2 grid gap-2 text-sm">
+                    <li><Link href={coursePath(`${unit.code}-prep`)} className="font-bold text-brand-600 hover:underline">{SHEET_NAME.prep}</Link><span className="block text-mute">The words, grammar and text to look at before the first class.</span></li>
+                    <li><Link href={coursePath(`${unit.code}-extra`)} className="font-bold text-brand-600 hover:underline">{SHEET_NAME.extra}</Link><span className="block text-mute">More self-marking practice on this unit.</span></li>
+                  </ul>
+                </div>
+              )}
               <div className="rounded-3xl border-2 border-ink bg-white p-5">
                 <p className="eyebrow">In the {code.slice(0, 2).toUpperCase()} book</p>
                 <p className="mt-1 text-sm text-ink-2">The same {unit ? "unit" : check?.kind === "test" ? "test" : "review"} as a book page, with the answer key at the back.</p>
@@ -146,6 +158,70 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
               <div className="flex gap-2">
                 {prev && <Link href={coursePath(prev.code)} className="btn-soft flex-1 text-center">← {prev.kind === "unit" ? `Unit ${prev.no}` : prev.kind === "test" ? "Test" : "Review"}</Link>}
                 {next && <Link href={coursePath(next.code)} className="btn flex-1 text-center">{next.kind === "unit" ? `Unit ${next.no}` : next.kind === "test" ? "Test" : "Review"} →</Link>}
+              </div>
+            </aside>
+          </div>
+        </LessonProgressProvider>
+      </main>
+      <SiteFooter />
+    </>
+  );
+}
+
+/** A unit's "Before class" or "Extra practice" sheet: the same lesson format, so it marks itself and can be set as class work. */
+function SheetPage({ lv, code, sheet, slug, body }: { lv: string; code: string; sheet: "prep" | "extra"; slug: string; body: string }) {
+  const unit = findUnit(code)!;
+  const blocks = parseLesson(body);
+  const exercises = exercisesOf(blocks).length;
+  const sections = blocks.flatMap((b) => (b.type === "h2" ? [b] : []));
+  const other = sheet === "prep" ? "extra" : "prep";
+  return (
+    <>
+      <SiteHeader />
+      <main>
+        <header className="border-b border-line bg-white">
+          <div className="container-x py-10 sm:py-12">
+            <nav className="flex flex-wrap items-center gap-2 text-sm font-semibold text-mute" aria-label="Breadcrumb">
+              <Link href="/course" className="text-brand-600 hover:underline">{courseNameOf(lv)}</Link>
+              <span aria-hidden="true">/</span>
+              <Link href={`/course/${lv.toLowerCase()}`} className="text-brand-600 hover:underline">{levelLabel(lv)}</Link>
+              <span aria-hidden="true">/</span>
+              <Link href={coursePath(code)} className="text-brand-600 hover:underline">Unit {unit.no}</Link>
+            </nav>
+            <div className="mt-5 flex flex-wrap items-center gap-2">
+              <LevelChip level={lv} />
+              <span className={`chip ${sheet === "prep" ? "bg-sky-100" : "bg-lime-100"}`}>{SHEET_NAME[sheet]}</span>
+            </div>
+            <h1 className="mt-4 font-display text-[34px] leading-[1.08] font-bold tracking-tight text-balance sm:text-[46px]">
+              Unit {unit.no}: {unit.title}
+            </h1>
+            <p className="mt-3 max-w-3xl text-lg text-ink-2">
+              {sheet === "prep"
+                ? "Read and learn this before your first class on the unit. It takes about 30 minutes."
+                : `${exercises} exercises on the unit's words, grammar, text and recording. They mark themselves.`}
+            </p>
+          </div>
+        </header>
+        <LessonProgressProvider slug={slug}>
+          <div className="container-x grid gap-12 py-12 lg:grid-cols-[minmax(0,1fr)_300px]">
+            <article className="max-w-[46rem]">
+              <LessonBody blocks={enrichVocab(blocks)} />
+            </article>
+            <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
+              {exercises > 0 && <LessonScoreCard exercises={exercises} />}
+              <nav className="rounded-3xl border border-line bg-white p-6" aria-label="On this page">
+                <p className="font-display text-lg font-bold">On this page</p>
+                <ol className="mt-3 space-y-1">
+                  {sections.map((x) => (
+                    <li key={x.id}>
+                      <a href={`#${x.id}`} className="block rounded-lg px-2 py-1.5 text-sm font-semibold hover:bg-paper-2">{x.text}</a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+              <div className="grid gap-2">
+                <Link href={coursePath(code)} className="btn text-center">Open Unit {unit.no}</Link>
+                <Link href={coursePath(`${code}-${other}`)} className="btn-soft text-center">{SHEET_NAME[other]}</Link>
               </div>
             </aside>
           </div>

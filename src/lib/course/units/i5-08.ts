@@ -47,12 +47,12 @@ export const I5_08: CourseUnit = {
         instruction:
           "Match each statement with the correct person, A–E. You may use any letter more than once. First, find and underline every person's name in the passage, because their ideas may appear in more than one place. The statements paraphrase what each person says or believes, so match the meaning, not the words.",
         items: [
-          { q: "Tourism allows young people to find work without leaving home.", options: ["A Trịnh Mai Anh", "B Hugo Lindqvist", "C Võ Quang Hải", "D Rosa Mendes", "E Đinh Văn Sáu"], answer: 0 },
-          { q: "Much of the money that tourists spend does not stay in the local area.", options: ["A Trịnh Mai Anh", "B Hugo Lindqvist", "C Võ Quang Hải", "D Rosa Mendes", "E Đinh Văn Sáu"], answer: 1 },
-          { q: "Charging visitors extra may mean that only rich people can travel.", options: ["A Trịnh Mai Anh", "B Hugo Lindqvist", "C Võ Quang Hải", "D Rosa Mendes", "E Đinh Văn Sáu"], answer: 3 },
-          { q: "Local families can no longer afford the best fish caught near the island.", options: ["A Trịnh Mai Anh", "B Hugo Lindqvist", "C Võ Quang Hải", "D Rosa Mendes", "E Đinh Văn Sáu"], answer: 4 },
-          { q: "Money paid by visitors will be spent on water and rubbish services.", options: ["A Trịnh Mai Anh", "B Hugo Lindqvist", "C Võ Quang Hải", "D Rosa Mendes", "E Đinh Văn Sáu"], answer: 2 },
-          { q: "When visitors arrive matters more than how many of them there are in total.", options: ["A Trịnh Mai Anh", "B Hugo Lindqvist", "C Võ Quang Hải", "D Rosa Mendes", "E Đinh Văn Sáu"], answer: 1 },
+          { q: "Tourism allows young people to find work without leaving home.", options: ["Trịnh Mai Anh", "Hugo Lindqvist", "Võ Quang Hải", "Rosa Mendes", "Đinh Văn Sáu"], answer: 0 },
+          { q: "Much of the money that tourists spend does not stay in the local area.", options: ["Trịnh Mai Anh", "Hugo Lindqvist", "Võ Quang Hải", "Rosa Mendes", "Đinh Văn Sáu"], answer: 1 },
+          { q: "Charging visitors extra may mean that only rich people can travel.", options: ["Trịnh Mai Anh", "Hugo Lindqvist", "Võ Quang Hải", "Rosa Mendes", "Đinh Văn Sáu"], answer: 3 },
+          { q: "Local families can no longer afford the best fish caught near the island.", options: ["Trịnh Mai Anh", "Hugo Lindqvist", "Võ Quang Hải", "Rosa Mendes", "Đinh Văn Sáu"], answer: 4 },
+          { q: "Money paid by visitors will be spent on water and rubbish services.", options: ["Trịnh Mai Anh", "Hugo Lindqvist", "Võ Quang Hải", "Rosa Mendes", "Đinh Văn Sáu"], answer: 2 },
+          { q: "When visitors arrive matters more than how many of them there are in total.", options: ["Trịnh Mai Anh", "Hugo Lindqvist", "Võ Quang Hải", "Rosa Mendes", "Đinh Văn Sáu"], answer: 1 },
         ],
       },
       {
@@ -204,6 +204,15 @@ export const I5_08: CourseUnit = {
     ],
     tasks: [
       {
+        kind: "choice",
+        title: "IELTS Listening Part 2: Multiple choice",
+        instruction: "Choose the correct letter, A, B or C.",
+        items: [
+          { q: "Why does the group leave at seven o'clock?", options: ["to avoid walking in the greatest heat", "to catch a bus to the village", "because the path closes later in the day"], answer: 0 },
+          { q: "Why is the first day's walk longer than planned?", options: ["The group will visit the waterfall first.", "The lower path is closed.", "The homestay has moved."], answer: 1 },
+        ],
+      },
+      {
         kind: "gaps",
         title: "IELTS Listening Part 2: Note completion",
         instruction:
@@ -213,7 +222,6 @@ export const I5_08: CourseUnit = {
           "Evening meal in the homestays: not before half past [[seven]]",
           "Village contribution: [[100,000]] dong per person, paid in cash",
           "Last year the fund paid for solar lights and a new roof for the [[school]]",
-          "Each walker will receive a cloth [[bag]] for rubbish",
         ],
       },
       {
@@ -221,14 +229,14 @@ export const I5_08: CourseUnit = {
         title: "IELTS Listening Part 2: Multiple choice",
         instruction: "Choose the correct letter, A, B or C.",
         items: [
-          { q: "Why does the group leave at seven o'clock?", options: ["to avoid walking in the greatest heat", "to catch a bus to the village", "because the path closes later in the day"], answer: 0 },
-          { q: "Why is the first day's walk longer than planned?", options: ["The group will visit the waterfall first.", "The lower path is closed.", "The homestay has moved."], answer: 1 },
           { q: "According to Claire, what is the best way to help the village?", options: ["give money to the children", "donate clothes to the school", "buy goods from the women's cooperative"], answer: 2 },
           { q: "What will the group do if it rains heavily on the second day?", options: ["stay in the homestay", "go to the rice terraces", "walk to the waterfall in the afternoon"], answer: 1 },
           { q: "What kind of shoes does Claire say walkers will need?", options: ["waterproof shoes", "trainers for the whole trip", "light sandals"], answer: 0 },
+          { q: "What will each walker be given tomorrow morning?", options: ["a map of the route", "a bag for their own rubbish", "a raincoat"], answer: 1 },
         ],
       },
     ],
+    pause: 4,
   },
 
   pron: {

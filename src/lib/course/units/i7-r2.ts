@@ -26,7 +26,7 @@ export const I7_R2: CourseCheck = {
     tasks: [
       {
         kind: "choice",
-        title: "Questions 1–4: Matching features",
+        title: "Matching features",
         instruction:
           "Match each statement with the correct person. You may choose any person more than once. Find every mention of each person (including she, he and the surname alone), then compare the MEANING of the statement with what that person says; an idea that appears near a name may belong to someone else.",
         items: [
@@ -38,7 +38,7 @@ export const I7_R2: CourseCheck = {
       },
       {
         kind: "gaps",
-        title: "Questions 5–8: Flow-chart completion",
+        title: "Flow-chart completion",
         instruction:
           "Complete the flow chart of a visit to the old quarter. Choose ONE WORD ONLY from the passage for each answer. The stages are all in one paragraph and in order, so look for first, on arrival, inside and when; copy each word in exactly the form the passage uses.",
         items: [
@@ -50,7 +50,7 @@ export const I7_R2: CourseCheck = {
       },
       {
         kind: "tfng",
-        title: "Questions 9–12: Yes / No / Not Given",
+        title: "Yes / No / Not Given",
         instruction:
           "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN. The writer's own views are mainly in the last two paragraphs; a view reported from Dr Yến, Professor Ellery or Ms Mai Anh is not automatically the writer's.",
         items: [

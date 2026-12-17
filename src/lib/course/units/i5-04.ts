@@ -235,20 +235,6 @@ export const I5_04: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening Part 3: Multiple choice",
-        instruction:
-          "Choose the correct letter, A, B or C. In Part 3, the speakers often mention all three options, so listen for the final decision, not the first idea (at first we wanted…, we were going to…, instead).",
-        items: [
-          { q: "Why did the students decide to focus on three industries?", options: ["Their tutor asked them to.", "There was too much information about the whole economy.", "Those industries had the most recent data."], answer: 1 },
-          { q: "Where will most of their data come from?", options: ["a recent survey of employers", "a large international report", "interviews with bank staff"], answer: 0 },
-          { q: "How will they show the figures?", options: ["in a table", "in a bar chart", "in a line graph"], answer: 2 },
-          { q: "What does the tutor advise about forecasts?", options: ["Avoid giving exact numbers.", "Show that they are not certain.", "Use only forecasts from governments."], answer: 1 },
-          { q: "Who will give the conclusion?", options: ["Linh", "Tom", "both students"], answer: 0 },
-          { q: "How will the students make the presentation shorter?", options: ["by removing the banking section", "by answering fewer questions", "by cutting some logistics examples"], answer: 2 },
-        ],
-      },
-      {
-        kind: "choice",
         title: "IELTS Listening Part 3: Matching",
         instruction: "What do the students say about each kind of job? Choose A (likely to decline), B (likely to grow) or C (changing rather than disappearing).",
         items: [
@@ -258,7 +244,22 @@ export const I5_04: CourseUnit = {
           { q: "nurses", options: ["likely to decline", "likely to grow", "changing rather than disappearing"], answer: 1 },
         ],
       },
+      {
+        kind: "choice",
+        title: "IELTS Listening Part 3: Multiple choice",
+        instruction:
+          "Choose the correct letter, A, B or C. In Part 3, the speakers often mention all three options, so listen for the final decision, not the first idea (at first we wanted…, we were going to…, instead).",
+        items: [
+                    { q: "Where will most of their data come from?", options: ["a recent survey of employers", "a large international report", "interviews with bank staff"], answer: 0 },
+          { q: "How will they show the figures?", options: ["in a table", "in a bar chart", "in a line graph"], answer: 2 },
+          { q: "What does the tutor advise about forecasts?", options: ["Avoid giving exact numbers.", "Show that they are not certain.", "Use only forecasts from governments."], answer: 1 },
+          { q: "Who will answer questions from the audience?", options: ["Linh", "Tom", "both students"], answer: 2 },
+          { q: "Who will give the conclusion?", options: ["Linh", "Tom", "both students"], answer: 0 },
+          { q: "How will the students make the presentation shorter?", options: ["by removing the banking section", "by answering fewer questions", "by cutting some logistics examples"], answer: 2 },
+        ],
+      },
     ],
+    pause: 11,
   },
 
   pron: {

@@ -8,14 +8,14 @@ export const C1_03: CourseUnit = {
   title: "Science and ethics",
   theme: "Science",
   topic: "science",
-  ielts: "Writing Task 2: opinion with a clear, qualified position",
+  ielts: "C1 Advanced Writing: essay and report; C1 Advanced Speaking: long turn and collaborative task",
   goals: [
     "read a long article about research ethics and follow how the writer balances different arguments",
     "use inversion after negative and limiting adverbials for emphasis (Not only…, Rarely…, Only after…)",
     "take notes on a lecture about the questions researchers must ask before a study begins",
     "use emphatic stress to stress a contrast or to insist that something is true",
-    "talk about a scientific development that has improved people's lives",
-    "write a Task 2 opinion essay with a clear but qualified position, and a Task 1 report on a table",
+    "compare pictures of science in people's lives, and discuss with a partner why some research raises difficult questions (C1 Advanced Speaking)",
+    "write a C1 Advanced essay on which research needs the strictest rules and a report on a college science week",
   ],
 
   warmup: {
@@ -257,88 +257,93 @@ export const C1_03: CourseUnit = {
   },
 
   speaking: {
+    exam: "C1 Advanced",
     part1: [
       "Did you enjoy science subjects at school? Which one did you like most?",
       "Do you read or watch anything about science in your free time?",
       "What piece of technology could you not live without?",
       "Do you think science is more interesting now than when you were a child?",
     ],
-    card: {
-      cue: "Describe a scientific development that has improved people's lives.",
-      points: ["what the development is", "how you learned about it or how it works", "who it helps"],
-      explain: "and explain why you think it is important.",
-    },
-    notes: [
-      "satellite weather forecasts; grandparents in Quảng Bình",
-      "satellites photograph clouds → computers predict path",
-      "aged 12: typhoon, text 3 days before, moved things upstairs",
-      "grandfather: only a few hours' warning in the past",
-      "invisible but valuable; reservation: people must act on warnings",
+    pictures: [
+      "A scientist in a protective suit is examining plants in a laboratory where crops are being genetically modified.",
+      "A doctor is explaining a consent form to a patient who is about to take part in a trial of a new medicine.",
+      "A woman is wearing a smartwatch that is recording her heart rate and sleep, and looking at the data on her phone.",
     ],
-    model: {
-      band: "around Band 8",
-      text:
-        "I'm going to talk about satellite weather forecasting, which might not sound very exciting, but which I genuinely think has transformed life in my grandparents' province, Quảng Bình, in central Vietnam.\n\nThe basic idea is that satellites orbiting the Earth photograph cloud systems continuously, and computers use those images to predict where a storm will go and how strong it'll be. I first became aware of how much it mattered when I was about twelve. A typhoon was heading towards the coast, and three days beforehand my grandparents got a text message warning them to move their rice, their motorbike and their important documents upstairs. When the flood came, the ground floor of their house was under nearly a metre of water, but they didn't lose anything that really mattered.\n\nMy grandfather often says that when he was young, things were completely different. People had perhaps a few hours' warning, sometimes none at all, and whole villages lost their harvests. Not only are the forecasts far more accurate now, but they also reach people much faster, through phones and local loudspeakers.\n\nWhat impresses me most, I suppose, is that it's a fairly invisible technology. Nobody ever thanks a satellite. But in a country with a coastline as long as ours, it has almost certainly saved a great many lives and an enormous amount of money.\n\nThe only reservation I'd have is that a forecast is only useful if people act on it. Some older residents still don't trust the warnings, so I think there's work to be done on communication. Overall, though, I'd say it's one of the most valuable developments of the last few decades, even if most people never give it a second thought.",
+    longTurn: {
+      task: "Your pictures show situations in which science affects people's lives. Look at two of the pictures.",
+      question: "What benefits might these developments bring? What concerns might people have about them?",
+      partner: "Which of these developments would you be happiest to be part of? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some areas of science that raise difficult questions, and a question for you to discuss.",
+      question: "Why do these areas of science raise difficult questions?",
+      prompts: ["testing medicines on people", "editing human genes", "collecting health data", "animal research", "artificial intelligence"],
+      decide: "Which area most needs strict rules?",
+    },
+    model: {
+      band: "C1 Advanced: a strong answer (Grade A)",
+      text:
+        "I'll look at the medicine trial and the smartwatch. In both cases, science could bring real benefits. The trial might lead to a treatment for a disease that currently has none, and the smartwatch can spot problems like an irregular heartbeat long before the person notices any symptoms.\n\nThe concerns, though, are quite different. With the trial, the main worry is safety. Not only is the patient taking a medicine that hasn't been fully tested, but she may not fully understand the risks, however carefully the doctor explains the form. That's why informed consent matters so much.\n\nWith the smartwatch, the issue is privacy rather than physical risk. Health data is extremely valuable, and people rarely read who it's shared with. Even if it's anonymised, I've read that it can sometimes be traced back to individuals. So while the smartwatch looks far less dramatic than a medical trial, in the long run it might raise the more difficult questions.",
+    },
+    part4: [
       "Should there be limits on what scientists are allowed to research? Why or why not?",
       "Who should pay for scientific research: governments or private companies?",
       "How could ordinary people be more involved in decisions about science?",
     ],
     phrases: [
-      "which might not sound very exciting, but …",
-      "The basic idea is that …",
-      "I first became aware of how much it mattered when …",
-      "Not only are …, but they also …",
-      "What impresses me most, I suppose, is that …",
-      "The only reservation I'd have is that …",
+      "In both cases, science could bring …",
+      "Not only is she taking …, but she may also …",
+      "That's why informed consent matters so much.",
+      "the issue is privacy rather than physical risk",
+      "Even if it's anonymised, …",
+      "Let's think about the risks first.",
+      "That's a valid point, although …",
+      "I think we can agree that … needs the strictest rules.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the percentage of adults in three age groups who support public funding for five types of scientific research (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Support for public funding of research, by age group (% of adults)",
-          head: ["Type of research", "18–34", "35–54", "55 and over"],
-          rows: [
-            ["Renewable energy", "84", "78", "70"],
-            ["Artificial intelligence in hospitals", "71", "58", "44"],
-            ["Space exploration", "66", "60", "49"],
-            ["Gene editing in food crops", "58", "40", "24"],
-            ["Testing medicines on animals", "38", "46", "55"],
-          ],
-        },
-        target: "170–200 words",
-        plan: [
-          { role: "Intro", idea: "Paraphrase the prompt", develop: ["shows → compares the proportion of adults", "three age groups, five fields"] },
-          { role: "Overview", idea: "Renewable energy most popular in every group; support falls with age, except animal testing", develop: ["the only exception"] },
-          { role: "Body 1", idea: "Gradual falls", develop: ["renewable 84 → 70", "AI 71 → 44 vs space 66 → 49"] },
-          { role: "Body 2", idea: "Biggest gap and the reverse trend", develop: ["gene editing 58 → 40 → 24", "animal testing 38 → 46 → 55"] },
-        ],
-        model:
-          "The table compares the proportion of adults in three age groups who support public funding for five kinds of scientific research.\n\nOverall, renewable energy was the most popular field among all ages, while support for most of the other areas declined with age. The one exception was the testing of medicines on animals, which older respondents were more likely to favour than younger ones.\n\nRenewable energy enjoyed strong backing in every group, ranging from 84% of 18- to 34-year-olds to 70% of those aged 55 and over. Artificial intelligence in hospitals and space exploration followed a similar downward pattern, although the decline was steeper for AI: support fell from 71% among the youngest adults to just 44% among the oldest, compared with a drop from 66% to 49% for space research.\n\nThe sharpest generational divide concerned gene editing in food crops. Almost three in five of the youngest respondents (58%) were in favour, but this figure fell to 40% in the middle group and to less than a quarter (24%) among the over-55s. Animal testing for medicines showed the reverse trend, with support rising from 38% to 46% and then to 55%.",
-        trap: "Do not describe the five rows one by one. Look for the pattern (support falls with age), the exception (animal testing) and the extreme (the largest gap), and organise your paragraphs around them.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (opinion, qualified position)",
+        label: "Writing 1 · C1 Advanced Part 1 (essay)",
         task: 2,
         prompt:
-          "Scientists should be allowed to carry out any research they consider important, without restrictions. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "270–320 words",
+          "Your class has attended a panel discussion on rules for scientific research. You have made the notes below.\n\nWhich kinds of research should be most strictly controlled?",
+        notes: ["testing new medicines on people", "collecting people's personal data", "genetically modifying crops"],
+        opinions: [
+          "Strict rules slow down research that could save lives.",
+          "People's data is used in ways they never agreed to.",
+          "We don't know the long-term effects of changing our food.",
+        ],
+        instruction:
+          "Write an essay discussing two of the kinds of research in your notes. You should explain which kind you think needs stricter control, giving reasons in support of your answer.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+        target: "Write your essay in 220–260 words in an appropriate style.",
         plan: [
-          { role: "Intro", idea: "Clear but qualified position", develop: ["support freedom to choose WHAT to study", "disagree that HOW research is done should be unlimited"] },
-          { role: "Body 1", idea: "The partial agreement", develop: ["valuable discoveries from 'pointless' research", "committees cannot predict usefulness"] },
-          { role: "Body 2", idea: "Why limits are still needed", develop: ["harm to participants", "loss of public trust (Rarely does …)"] },
-          { role: "Body 3 + conclusion", idea: "What kind of limits", develop: ["on methods, not on ideas", "proportionate: survey vs first human trial", "restate the position"] },
+          { role: "Intro", idea: "Science should be free, within limits; medicines and data", develop: [] },
+          { role: "Research 1", idea: "Medicine trials", develop: ["risk to volunteers; already tightly controlled", "rules can slow life-saving work"] },
+          { role: "Research 2", idea: "Personal data", develop: ["millions affected without knowing; anonymised data traced back"] },
+          { role: "Which needs stricter control", idea: "Data, with inversion for emphasis", develop: ["Rarely are people asked…"] },
+          { role: "Conclusion", idea: "Data rules should catch up with medical ones", develop: [] },
         ],
         model:
-          "It is sometimes argued that scientists should be free to investigate whatever they consider important, without any restrictions. While I strongly support the freedom of researchers to choose what they study, I disagree that research should be free of all limits, particularly where human participants or the wider public are affected.\n\nThere are good reasons to give scientists a great deal of independence. Many valuable discoveries have emerged from research that seemed pointless at the time, and governments or committees are rarely well placed to predict which questions will prove useful. If every project had to justify its practical value in advance, curiosity-driven work would quickly disappear. On this point, those who defend unrestricted research are right.\n\nHowever, freedom to choose a question is not the same as freedom to pursue it by any means. Not only can research cause direct harm to participants, but its methods can also damage public trust in science as a whole. A study that collects personal data without meaningful consent, for instance, may be legal and scientifically sound, yet still leave people feeling exploited. Rarely does such a loss of trust remain confined to a single project; it tends to make the public suspicious of research in general.\n\nThe restrictions I have in mind are therefore limited in scope. They should apply to how research is carried out, not to what scientists may think about, and they should be proportionate: a survey of reading habits needs far less scrutiny than the first human trial of a new drug. Only when restrictions are designed in this way can they protect people without slowing science unnecessarily.\n\nIn conclusion, scientists deserve wide freedom in deciding what to investigate, but this freedom should be balanced by sensible, proportionate rules on how research is conducted.",
-        trap: "A qualified position is still a clear position. Say exactly which part you agree with and which part you disagree with in the introduction, and keep the same position in every paragraph and in the conclusion.",
+          "Scientific progress depends on a degree of freedom, yet some kinds of research carry risks that society cannot ignore. Two areas which are often discussed in this context are trials of new medicines and the collection of personal data.\n\nTesting medicines on human volunteers is perhaps the most obvious case for regulation, since a mistake can cost lives. For this reason, trials are already subject to strict controls: volunteers must give informed consent, independent committees approve each stage, and trials can be stopped at the first sign of danger. Some researchers complain that these rules delay treatments that could save lives, and there is some truth in this. Nevertheless, the system generally works, and serious harm to volunteers is now rare.\n\nThe collection of personal data, by contrast, has grown far faster than the rules designed to control it. Researchers and companies routinely gather information about people's health, movements and habits, often through apps that few users read the conditions of. Even data described as anonymised can, in some cases, be traced back to individuals.\n\nIn my view, it is data collection that most urgently needs stricter control. Rarely are people asked directly whether their information may be used for research, and seldom do they know who holds it. Unlike a medicine trial, which affects a few hundred volunteers who have chosen to take part, data research can affect millions of people who are entirely unaware of it. The rules governing personal data should therefore be brought up to the standard that has long been expected in medicine.",
+        trap: "Inversion (\"Rarely are people asked…\") is a strong C1 structure, but one or two examples are enough. Used in every paragraph, it sounds unnatural.",
+      },
+      {
+        label: "Writing 2 · C1 Advanced Part 2 (report)",
+        task: 2,
+        prompt:
+          "Your college recently held a science week to make science more interesting for students. The principal has asked you to write a report on the event. In your report, you should describe the most successful activities, explain what was less successful, and recommend how the event could be improved next year.\n\nWrite your report.",
+        target: "Write your answer in 220–260 words in an appropriate style.",
+        plan: [
+          { role: "Introduction", idea: "Purpose; sources (feedback forms)", develop: [] },
+          { role: "Successful", idea: "What worked", develop: ["hands-on lab sessions; the debate on gene editing"] },
+          { role: "Less successful", idea: "What didn't", develop: ["long lectures; poor publicity"] },
+          { role: "Recommendations", idea: "Two or three", develop: ["shorter talks with demonstrations; involve students in planning; advertise online"] },
+          { role: "Conclusion", idea: "Worth repeating", develop: [] },
+        ],
+        model:
+          "Report on the college science week\n\nIntroduction\nThe aim of this report is to assess the science week held last month and to suggest how it could be improved. It is based on feedback forms completed by around 120 students and on conversations with the organising staff.\n\nThe most successful activities\nBy far the most popular events were the hands-on sessions in the laboratories, where students extracted DNA from fruit and built simple circuits. Almost all participants rated these as excellent, mainly because they were able to do real experiments rather than simply watch. The evening debate on gene editing also attracted a large audience and led to lively discussion, which suggests that students are keen to explore the ethical side of science.\n\nLess successful aspects\nThe guest lectures, on the other hand, were poorly attended. Several students described them as too long and too technical, and some speakers made little attempt to connect their research to everyday life. In addition, many students only found out about the event after it had begun, as it was advertised mainly on posters.\n\nRecommendations\nFirstly, lectures should be limited to thirty minutes and include a demonstration or a question session. Secondly, a group of students could be invited to help plan the programme, which would ensure that the topics reflect their interests. Finally, the event should be promoted through the college's social media channels at least two weeks in advance.\n\nConclusion\nOverall, the science week was a worthwhile initiative, and with these changes it could become a highlight of the college year.",
       },
     ],
   },
@@ -391,5 +396,5 @@ export const C1_03: CourseUnit = {
     },
   ],
 
-  vnTip: "Câu đảo ngữ (Not only…, Rarely…, Only after…) giúp bài viết Task 2 có điểm ngữ pháp cao hơn, nhưng chỉ dùng 1–2 câu mỗi bài. Lỗi người Việt hay mắc là quên trợ động từ: viết \"Rarely scientists agree\" thay vì \"Rarely do scientists agree\". Mẹo: đọc phần sau trạng từ phủ định như một câu hỏi (do scientists agree?).",
+  vnTip: "Câu đảo ngữ (Not only…, Rarely…, Only after…) giúp bài luận được đánh giá cao hơn về ngôn ngữ (Language), nhưng chỉ dùng 1–2 câu mỗi bài. Lỗi người Việt hay mắc là quên trợ động từ: viết \"Rarely scientists agree\" thay vì \"Rarely do scientists agree\". Mẹo: đọc phần sau trạng từ phủ định như một câu hỏi (do scientists agree?).",
 };

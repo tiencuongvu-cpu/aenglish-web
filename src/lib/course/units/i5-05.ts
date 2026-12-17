@@ -213,31 +213,32 @@ export const I5_05: CourseUnit = {
     ],
     tasks: [
       {
-        kind: "gaps",
-        title: "IELTS Listening Part 2: Flow-chart completion",
-        instruction:
-          "Complete the flow chart. Write ONE WORD ONLY for each answer. The stages come in the same order as the talk, so follow the arrows as you listen. Listen for sequencers (the next stage, after that, then, finally): they tell you which box you are on.",
-        items: [
-          "1 Arrival → lorries are [[weighed]] at the gate, full and empty",
-          "2 Yard → paper is sorted by hand into different [[grades]]",
-          "3 Pulper → paper and warm water become a thick liquid called [[pulp]]",
-          "4 Cleaning → pulp passes through [[screens]] that remove staples and plastic",
-          "5 Ink removal → ink sticks to air [[bubbles]] and is skimmed off as foam",
-          "6 Drying → water is pressed out and the sheet passes over heated [[rollers]]",
-          "7 Storage → finished paper is wound onto large [[reels]]",
-        ],
-      },
-      {
         kind: "choice",
         title: "IELTS Listening Part 2: Multiple choice",
         instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Where are visitors NOT allowed to take photographs?", options: ["the pulping hall", "the yard", "the control room"], answer: 2 },
+          { q: "Where does most of the paper delivered to the plant come from?", options: ["printing companies", "schools and offices", "supermarkets"], answer: 1 },
           { q: "What happens to cardboard from supermarkets?", options: ["It is recycled at another plant.", "It is mixed with office paper.", "It is used to make egg boxes."], answer: 0 },
-          { q: "According to the guide, how many times can paper usually be recycled?", options: ["about ten times", "five to seven times", "only two or three times"], answer: 1 },
+        ],
+      },
+      {
+        kind: "gaps",
+        title: "IELTS Listening Part 2: Flow-chart completion",
+        instruction:
+          "Complete the flow chart. Write ONE WORD ONLY for each answer. The stages come in the same order as the talk, so follow the arrows as you listen. Listen for sequencers (the next stage, after that, then, finally): they tell you which box you are on.",
+        items: [
+          "Arrival → lorries are [[weighed]] at the gate, full and empty",
+          "Yard → paper is sorted by hand into different [[grades]]",
+          "Pulper → paper and warm water become a thick liquid called [[pulp]]",
+          "Cleaning → pulp passes through [[screens]] that remove staples and plastic",
+          "Ink removal → ink sticks to air [[bubbles]] and is skimmed off as foam",
+          "Drying → water is pressed out and the sheet passes over heated [[rollers]]",
+          "Storage → finished paper is wound onto large [[reels]]",
         ],
       },
     ],
+    pause: 3,
   },
 
   pron: {

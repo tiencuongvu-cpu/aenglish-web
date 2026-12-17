@@ -49,11 +49,11 @@ export const I8_05: CourseUnit = {
         instruction:
           "The passage has nine paragraphs, A–I. Which paragraph contains the following information? Choose the correct letter. The statements describe the KIND of information (an example, a reason, figures), not the topic, so read for function: decide what each paragraph does before you match. NB You may use any letter more than once.",
         items: [
-          { q: "1. a reference to an earlier belief that preparing for climate impacts amounted to giving up", options: ["A", "B", "C", "D", "E", "F", "G", "H", "I"], answer: 0 },
-          { q: "2. an example of a protective scheme that made conditions worse for people elsewhere", options: ["A", "B", "C", "D", "E", "F", "G", "H", "I"], answer: 2 },
-          { q: "3. a comparison between conditions in different parts of one city", options: ["A", "B", "C", "D", "E", "F", "G", "H", "I"], answer: 4 },
-          { q: "4. a reason why administrative requirements may disadvantage some countries", options: ["A", "B", "C", "D", "E", "F", "G", "H", "I"], answer: 5 },
-          { q: "5. the conditions under which moving people to new land has worked", options: ["A", "B", "C", "D", "E", "F", "G", "H", "I"], answer: 7 },
+          { q: "a reference to an earlier belief that preparing for climate impacts amounted to giving up", options: ["A", "B", "C", "D", "E", "F", "G", "H", "I"], answer: 0 },
+          { q: "an example of a protective scheme that made conditions worse for people elsewhere", options: ["A", "B", "C", "D", "E", "F", "G", "H", "I"], answer: 2 },
+          { q: "a comparison between conditions in different parts of one city", options: ["A", "B", "C", "D", "E", "F", "G", "H", "I"], answer: 4 },
+          { q: "a reason why administrative requirements may disadvantage some countries", options: ["A", "B", "C", "D", "E", "F", "G", "H", "I"], answer: 5 },
+          { q: "the conditions under which moving people to new land has worked", options: ["A", "B", "C", "D", "E", "F", "G", "H", "I"], answer: 7 },
         ],
       },
       {
@@ -62,7 +62,7 @@ export const I8_05: CourseUnit = {
         instruction: "Choose the correct letter, A, B or C. The right option usually paraphrases the passage; an option that repeats its words may still be wrong.",
         items: [
           {
-            q: "6. Why were some campaigners once suspicious of adaptation?",
+            q: "Why were some campaigners once suspicious of adaptation?",
             options: [
               "They believed the cost of adapting would be greater than the cost of cutting emissions.",
               "They feared it would weaken the will to tackle the causes of the problem.",
@@ -71,7 +71,7 @@ export const I8_05: CourseUnit = {
             answer: 1,
           },
           {
-            q: "7. How do the Halvorsen researchers respond to the debate about historical responsibility?",
+            q: "How do the Halvorsen researchers respond to the debate about historical responsibility?",
             options: [
               "They accept that earlier generations could not have known the consequences of their actions.",
               "They argue that culpability should be the main basis for deciding who pays.",
@@ -80,7 +80,7 @@ export const I8_05: CourseUnit = {
             answer: 2,
           },
           {
-            q: "8. According to paragraph G, why did the forests planted by contractors disappear?",
+            q: "According to paragraph G, why did the forests planted by contractors disappear?",
             options: [
               "Local people cut them down because their own needs had been ignored.",
               "The fishing cooperatives no longer had an interest in protecting them.",

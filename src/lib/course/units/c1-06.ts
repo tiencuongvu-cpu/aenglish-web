@@ -8,14 +8,14 @@ export const C1_06: CourseUnit = {
   title: "Learning machines",
   theme: "Education and AI",
   topic: "education",
-  ielts: "Speaking Part 3: abstract ideas",
+  ielts: "C1 Advanced Writing: essay and review; C1 Advanced Speaking: long turn and collaborative task",
   goals: [
     "follow an argument about AI in education, find specific information and identify the writer's views",
     "use conditionals without if (Should…, Had…, Were it not for…, provided that, otherwise) in formal speech and writing",
     "follow a seminar discussion in which speakers agree, disagree and change their minds",
     "divide long answers into clear chunks and pause in natural places",
-    "talk about technology and learning, and discuss abstract questions in Speaking Part 3",
-    "describe a bar chart with clear comparisons, and weigh advantages against disadvantages in an essay",
+    "compare pictures of technology in education, and discuss with a partner how useful artificial intelligence could be in schools (C1 Advanced Speaking)",
+    "write a C1 Advanced essay on the most useful uses of artificial intelligence in education and a review of an online course",
   ],
 
   warmup: {
@@ -275,87 +275,92 @@ export const C1_06: CourseUnit = {
   },
 
   speaking: {
+    exam: "C1 Advanced",
     part1: [
       "Do you use any apps or websites to help you study?",
       "Which subject did you find hardest at school, and why?",
       "Do you prefer studying on your own or with other people?",
       "How has technology changed the way you learn compared with five years ago?",
     ],
-    card: {
-      cue: "Describe a piece of technology that helped you learn something.",
-      points: ["what it was", "what you used it to learn", "how you used it"],
-      explain: "and explain whether you think you would have learnt it as well without it.",
-    },
-    notes: [
-      "flashcard app, Japanese elective at uni",
-      "notebook method: exhausting, not effective",
-      "hard words come back next day; known words after weeks",
-      "15 min on the bus; about 800 words in a term",
-      "without it: probably given up; but people taught me to speak",
+    pictures: [
+      "A teenager is doing maths homework at night while an AI tutor on her laptop explains each step.",
+      "A teacher is marking a pile of exam papers by hand at her kitchen table late in the evening.",
+      "A class of young children are wearing virtual reality headsets during a history lesson about ancient cities.",
     ],
-    model: {
-      band: "around Band 8",
-      text:
-        "I'd like to talk about a fairly simple piece of technology, a flashcard app, which helped me get through the vocabulary side of a Japanese course I took at university a couple of years ago.\n\nI'd chosen Japanese as an elective, mainly out of curiosity, and I completely underestimated how much memorising it involved. In the first month, I was trying to learn new words by writing them out again and again in a notebook, which was exhausting and, frankly, not very effective. A classmate suggested this app, so I gave it a go.\n\nThe way it works is actually quite clever. You see a word, try to recall the meaning, and then tell the app how easy it was. Words you find hard come back the next day, while words you know well only reappear after a few weeks. So rather than revising everything all the time, you're always working on the things you're about to forget. I used it on the bus every morning, maybe fifteen minutes a day, and within a term I'd built up a vocabulary of around eight hundred words.\n\nAs for whether I'd have learnt as well without it, honestly, I doubt it. Had I stuck with the notebook, I think I'd have given up by the second month. That said, the app only helped with one part of the language. It couldn't teach me how to actually hold a conversation, and for that, nothing really replaced my teacher and those slightly embarrassing practice sessions with classmates. So I'd say it was a brilliant tool for memorising, but it was the people who taught me to use what I'd memorised.",
+    longTurn: {
+      task: "Your pictures show technology being used, or not used, in education. Look at two of the pictures.",
+      question: "How might technology be helping or limiting learning in these situations? How might the people be feeling?",
+      partner: "Which of these situations would you have liked when you were at school? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some ways in which artificial intelligence could be used in schools, and a question for you to discuss.",
+      question: "How useful would these uses of artificial intelligence be in schools?",
+      prompts: ["marking homework", "personal tutoring", "planning lessons", "translating for new students", "spotting students who are struggling"],
+      decide: "Which use should schools be most careful about?",
+    },
+    model: {
+      band: "C1 Advanced: a strong answer (Grade A)",
+      text:
+        "I'll talk about the girl with the AI tutor and the teacher marking by hand. In the first picture, the technology is clearly helping in one sense: the girl gets an explanation the moment she's stuck, which she wouldn't get otherwise at that time of night. Were she to rely on it for every step, though, she might never learn to struggle with a problem on her own, and that's an important part of learning maths.\n\nThe teacher, on the other hand, isn't using technology at all, and she looks exhausted. Marking by hand means she knows exactly what each student can do, which no program can fully replace. But had she been able to outsource some of the routine marking, she'd probably have more energy for actually teaching.\n\nSo in a way, the girl may have too much help and the teacher too little. The real question is how to find the balance between the two.",
+    },
+    part4: [
       "In what ways might artificial intelligence change the role of teachers in the future?",
       "Some people say that if information is always available online, there is no need to memorise anything. What is your view?",
       "Who should be responsible when an AI system gives students wrong or unfair information: the company, the school or the student?",
     ],
     phrases: [
-      "It depends to a large extent on …",
-      "On a broader level, …",
-      "Were that to happen, …",
-      "Had I …, I think I'd have …",
-      "That said, …",
-      "The real question is not whether …, but …",
+      "the technology is clearly helping in one sense",
+      "Were she to rely on it for every step, …",
+      "Had she been able to outsource …, she'd …",
+      "which no program can fully replace",
+      "The real question is …",
+      "Should it happen, …",
+      "I'm a bit reluctant to agree there.",
+      "Let's not overlook …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (bar chart)",
-        task: 1,
-        prompt:
-          "The bar chart shows the percentage of students in three age groups at a language centre in Hà Nội who used AI tools for four study purposes in 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Students using AI tools for each purpose, by age group, 2025 (%, practice data)",
-          head: ["Purpose", "Aged 13–15", "Aged 16–18", "Aged 19–25"],
-          rows: [
-            ["Checking grammar", "42", "58", "71"],
-            ["Generating ideas for writing", "18", "35", "52"],
-            ["Practising speaking", "25", "22", "30"],
-            ["Translating texts", "55", "48", "33"],
-          ],
-        },
-        target: "170–200 words (the test asks for at least 150)",
-        plan: [
-          { role: "Intro", idea: "Paraphrase the chart", develop: ["shows the percentage → compares the proportion of students … who used AI tools for …"] },
-          { role: "Overview", idea: "Two contrasting patterns + one stable use", develop: ["grammar and ideas rise with age", "translation highest among the youngest", "speaking fairly uncommon at every age"] },
-          { role: "Body 1", idea: "Uses that rise with age", develop: ["grammar 42 → 58 → 71 (top for the two older groups)", "ideas 18 → 52 (almost tripled)"] },
-          { role: "Body 2", idea: "Uses that fall or stay stable", develop: ["translation 55 → 48 → 33 (top for 13–15)", "speaking 22–30%"] },
-        ],
-        model:
-          "The bar chart compares the proportion of students in three age groups at a Hà Nội language centre who used AI tools for four different study purposes in 2025.\n\nOverall, older students were considerably more likely to use AI for checking grammar and generating ideas, whereas translation was most popular among the youngest group. Speaking practice was relatively uncommon at every age.\n\nChecking grammar showed the clearest upward trend, rising from 42% of students aged 13–15 to 58% of those aged 16–18 and 71% of those aged 19–25, which made it the most common use in the two older groups. A similar pattern can be seen for generating ideas for writing, which almost tripled from 18% among the youngest learners to 52% among the oldest.\n\nBy contrast, the use of AI for translating texts declined with age. More than half of the 13–15 group (55%) used it for this purpose, the highest figure for that age group, but the proportion fell to 48% and then to just 33% among students aged 19–25. Speaking practice remained fairly stable, ranging only between 22% and 30%.",
-        trap: "Do not describe age groups as if they were years: the figures did not \"rise over time\". Write \"rose with age\" or \"was higher among older students\". Every percentage you mention must match the table exactly.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (advantages and disadvantages)",
+        label: "Writing 1 · C1 Advanced Part 1 (essay)",
         task: 2,
         prompt:
-          "Many schools now use artificial intelligence programs to mark students' homework and give them feedback. Do the advantages of this development outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "270–320 words (the test asks for at least 250)",
+          "Your class has attended a panel discussion on artificial intelligence in education. You have made the notes below.\n\nWhich uses of artificial intelligence would benefit students most?",
+        notes: ["marking homework and giving feedback", "personal tutoring", "helping teachers plan lessons"],
+        opinions: [
+          "Instant feedback is better than a mark two weeks later.",
+          "A tutor that never gets tired could help every student.",
+          "Students will stop thinking for themselves.",
+        ],
+        instruction:
+          "Write an essay discussing two of the uses in your notes. You should explain which use you think would benefit students more, giving reasons in support of your answer.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+        target: "Write your essay in 220–260 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase; clear answer with a condition", develop: ["advantages outweigh, provided AI supports teachers rather than replaces them"] },
-          { role: "Body 1", idea: "Advantages", develop: ["speed: feedback while the task is fresh", "teachers freed for discussion and for noticing struggling students"] },
-          { role: "Body 2", idea: "Disadvantages", develop: ["rewards surface features, not argument", "hidden bias against different writing"] },
-          { role: "Body 3", idea: "Weigh them", develop: ["risks manageable: practice tasks only, teachers check a sample"] },
-          { role: "Conclusion", idea: "Restate the judgement", develop: ["a tool, not a substitute"] },
+          { role: "Intro", idea: "AI already here; feedback and tutoring", develop: [] },
+          { role: "Use 1", idea: "Marking and feedback", develop: ["instant, frequent; but misses originality"] },
+          { role: "Use 2", idea: "Personal tutoring", develop: ["explains at each student's pace; risk of dependence"] },
+          { role: "Which benefits more", idea: "Feedback, with conditionals without if", develop: ["Were tutors to replace effort…"] },
+          { role: "Conclusion", idea: "Feedback, with teachers checking", develop: [] },
         ],
         model:
-          "A growing number of schools now rely on artificial intelligence to mark homework and provide feedback. Although this development raises genuine concerns about the quality and fairness of assessment, I believe its advantages outweigh its drawbacks, provided that the technology is used to support teachers rather than replace them.\n\nThe most obvious benefit is speed. Traditionally, students might wait a week or more for marked homework, by which time they have often forgotten the reasoning behind their answers. An AI system can return detailed comments within minutes, while the task is still fresh, which makes it far more likely that students will read the feedback and act on it. Equally importantly, freeing teachers from hours of routine marking gives them more time for the work that only a human can do: leading discussions, explaining difficult concepts face to face and noticing students who are struggling.\n\nThere are, however, real risks. AI programs tend to reward features that are easy to measure, such as sentence length or the use of linking words, rather than the quality of an argument or the originality of an idea. Were students to write mainly for the machine, they might learn to produce work that appears sophisticated but says very little. There is also a danger of hidden bias, since a system trained on a narrow range of texts may unfairly penalise students whose writing differs from that norm.\n\nNevertheless, these problems seem manageable rather than fatal. Should schools limit AI marking to practice tasks and ensure that teachers check a proportion of the results, most of the risks would be greatly reduced, while the benefits of rapid feedback would remain.\n\nIn conclusion, AI marking is no substitute for a teacher's judgement, but as a tool for routine practice it offers clear advantages that, on balance, outweigh its disadvantages.",
+          "Artificial intelligence is already present in many classrooms, whether schools have planned for it or not. Two of its most promising applications are marking homework and acting as a personal tutor, and both could transform the way students learn.\n\nAutomated marking and feedback has the advantage of speed. Instead of waiting a fortnight for a teacher to return an essay, a student can receive comments within seconds and correct mistakes while the task is still fresh in their mind. Because feedback is instant, students can also practise far more often. That said, current programs tend to reward correct, conventional answers and may overlook originality, so a teacher's judgement remains essential for more creative work.\n\nAI tutoring promises something even more ambitious: an explanation tailored to each student, available at any hour. For a student who is reluctant to ask questions in class, this could be invaluable. The risk, however, is dependence. Were students to ask the tutor whenever a problem became difficult, they would never develop the persistence that real learning requires.\n\nOn balance, I believe feedback would benefit students more. It responds to work that students have already done themselves, so it supports their effort rather than replacing it. Should schools adopt AI marking, though, they ought to ensure that teachers review a sample of the feedback, both to catch errors and to keep track of how their students are progressing. Used in this way, AI could give students more practice and teachers more time.",
+        trap: "\"Were students to …\" and \"Should schools …\" are conditionals without if. Check that the main clause still uses would or a modal, just as an if-sentence would.",
+      },
+      {
+        label: "Writing 2 · C1 Advanced Part 2 (review)",
+        task: 2,
+        prompt:
+          "An education website has asked readers to send in reviews of online courses. Write a review of an online course you have taken. Describe what the course offered, explain how effective you found the teaching methods, and say who you would recommend it to.\n\nWrite your review.",
+        target: "Write your answer in 220–260 words in an appropriate style.",
+        plan: [
+          { role: "Title", idea: "Name and verdict", develop: ["Data for Beginners: clear, but lonely"] },
+          { role: "What it offered", idea: "Facts", develop: ["eight weeks, videos, weekly projects, AI feedback"] },
+          { role: "Methods", idea: "What worked and didn't", develop: ["short videos and projects: excellent", "no contact with other learners; feedback repetitive"] },
+          { role: "Recommendation", idea: "Who for", develop: ["self-disciplined learners; not complete beginners in English"] },
+        ],
+        model:
+          "Data for Beginners: clear, practical, but rather lonely\n\nLast spring, I decided to learn the basics of data analysis and signed up for Data for Beginners, an eight-week online course aimed at people with no technical background. It consists of short video lessons, weekly practical projects and a final assignment, all marked by an automated feedback system.\n\nThe greatest strength of the course is its practical focus. Each video lasts no more than ten minutes, and it is immediately followed by a task using real data, such as analysing a city's bus timetables. This approach meant that I was applying each new technique before I had time to forget it, and by the end I had a portfolio of small projects to show for my effort.\n\nThe feedback system was less impressive. It was quick and helpful for spotting technical errors, but its comments soon became repetitive, and it rarely said anything about whether my conclusions actually made sense. More importantly, there was almost no contact with other learners. The discussion forum was practically empty, and I sometimes felt that I was studying in a vacuum, which made it hard to stay motivated in the middle weeks.\n\nOverall, I would recommend the course to self-disciplined learners who want a practical introduction to the subject and are comfortable working alone. Anyone who needs the encouragement of a teacher or a group, however, might be better off choosing a course with live classes.",
       },
     ],
   },
@@ -387,8 +392,8 @@ export const C1_06: CourseUnit = {
     ],
     sentences: [
       "The role of the human teacher, in this light, does not shrink; it shifts.",
-      "Had I stuck with the notebook, I think I'd have given up by the second month.",
-      "Nevertheless, these problems seem manageable rather than fatal.",
+      "Were students to ask the tutor whenever a problem became difficult, they would never develop the persistence that real learning requires.",
+      "Should schools adopt AI marking, though, they ought to ensure that teachers review a sample of the feedback, both to catch errors and to keep track of how their students are progressing.",
     ],
   },
 
@@ -409,5 +414,5 @@ export const C1_06: CourseUnit = {
   ],
 
   vnTip:
-    "Câu điều kiện đảo ngữ (Should you…, Had I known…, Were it not for…) làm bài viết trang trọng hơn, nhưng đừng lạm dụng: một bài Task 2 chỉ cần một hoặc hai câu như vậy là đủ. Khi luyện Speaking Part 3, hãy ghi âm câu trả lời, rồi nghe lại và đánh dấu chỗ ngắt nghỉ (/). Người Việt hay nói liền một mạch hoặc ngắt giữa \"the\" và danh từ; hãy ngắt sau mỗi cụm ý, không ngắt giữa cụm.",
+    "Câu điều kiện đảo ngữ (Should you…, Had I known…, Were it not for…) làm bài viết trang trọng hơn, nhưng đừng lạm dụng: một bài luận chỉ cần một hoặc hai câu như vậy là đủ. Khi luyện Speaking Part 4, hãy ghi âm câu trả lời, rồi nghe lại và đánh dấu chỗ ngắt nghỉ (/). Người Việt hay nói liền một mạch hoặc ngắt giữa \"the\" và danh từ; hãy ngắt sau mỗi cụm ý, không ngắt giữa cụm.",
 };

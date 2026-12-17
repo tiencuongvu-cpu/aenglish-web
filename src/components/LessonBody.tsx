@@ -3,6 +3,7 @@ import { writingPartsOf } from "@/lib/lesson-writing";
 import GapFill from "./GapFill";
 import LessonWritingBox from "./progress/LessonWritingBox";
 import QuizSet from "./QuizSet";
+import TaskVisual from "./writing/TaskVisual";
 import VocabCards from "./VocabCards";
 
 function Rich({ text }: { text: string }) {
@@ -63,6 +64,12 @@ export default function LessonBody({ blocks, dropCap = false, letters = false }:
               <audio key={i} className="my-6 w-full" controls preload="none" src={b.src}>
                 Your browser cannot play this recording.
               </audio>
+            );
+          case "visual":
+            return (
+              <div key={i} className="not-prose my-6">
+                <TaskVisual visual={b.visual} />
+              </div>
             );
           case "details":
             return (

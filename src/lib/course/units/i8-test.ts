@@ -26,7 +26,7 @@ export const I8_TEST: CourseCheck = {
     tasks: [
       {
         kind: "headings",
-        title: "Questions 1–5: Matching headings",
+        title: "Matching headings",
         instruction:
           "Choose the correct heading for paragraphs B–F from the list of headings. There are more headings than paragraphs, and some headings fit paragraphs you are not asked about. Read the whole paragraph and choose the heading that covers its main idea, not one that matches a single detail or repeats its words.",
         headings: [
@@ -49,19 +49,19 @@ export const I8_TEST: CourseCheck = {
       },
       {
         kind: "tfng",
-        title: "Questions 6–9: Yes / No / Not Given",
+        title: "Yes / No / Not Given",
         instruction:
           "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN. Separate the writer's own judgement from the findings and opinions of the researchers the writer reports.",
         items: [
-          { q: "6. The water utility's experience had little significance beyond its immediate cost.", answer: "NO" },
-          { q: "7. Organisations should not try to preserve everything that their experienced staff know.", answer: "YES" },
-          { q: "8. Younger engineers are less willing than older ones to stay with one employer for many years.", answer: "NOT GIVEN" },
-          { q: "9. Systems that learn from past data are least helpful in the situations where expert judgement matters most.", answer: "YES" },
+          { q: "The water utility's experience had little significance beyond its immediate cost.", answer: "NO" },
+          { q: "Organisations should not try to preserve everything that their experienced staff know.", answer: "YES" },
+          { q: "Younger engineers are less willing than older ones to stay with one employer for many years.", answer: "NOT GIVEN" },
+          { q: "Systems that learn from past data are least helpful in the situations where expert judgement matters most.", answer: "YES" },
         ],
       },
       {
         kind: "gaps",
-        title: "Questions 10–13: Summary completion",
+        title: "Summary completion",
         instruction:
           "Complete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. The summary paraphrases paragraphs D–F in order; check that each answer fits the grammar of the sentence.",
         items: [

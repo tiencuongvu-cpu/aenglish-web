@@ -11,7 +11,8 @@ export type ProcessIcon =
   | "can" | "shop" | "roof" | "pipe" | "drain" | "tank" | "pump" | "house" | "turtle" | "eggs"
   | "thermometer" | "hatchling" | "seaweed" | "heart" | "sort" | "mixer" | "bubbles" | "paperroll" | "flower" | "hive"
   | "honeycomb" | "smoke" | "knife" | "spinner" | "jar" | "filter" | "membrane" | "outlet" | "drop" | "larva"
-  | "pupa" | "mosquito" | "heap" | "field" | "bowl" | "grinder" | "stick" | "rack" | "flame" | "step";
+  | "pupa" | "mosquito" | "heap" | "field" | "bowl" | "grinder" | "stick" | "rack" | "flame" | "step"
+  | "brush" | "lathe" | "check" | "polish" | "layers" | "hills" | "spring" | "bolt" | "bag";
 
 const INK = "#2d2c36";
 const T = { sky: "#d6ecff", lime: "#e2f7b6", butter: "#fff1c2", rose: "#ffd9e2", lilac: "#e6e0ff", sand: "#f6e7c8", grey: "#eceaf2" };
@@ -462,6 +463,62 @@ const ICONS: Record<ProcessIcon, ReactNode> = {
       <path {...P} d="M14 58h36" />
     </>
   ),
+  brush: (
+    <>
+      <path {...P} fill={"#efe0c8"} d="M40 6l10 10-18 18-10-10z" />
+      <path {...P} fill={"#7a2a1f"} d="M22 24l10 10-6 6c-4 4-12 6-18 10 4-6 6-14 10-18z" />
+    </>
+  ),
+  lathe: (
+    <>
+      <path {...P} fill={"#efe0c8"} d="M20 22h24v20H20z" />
+      <path {...P} d="M8 32h12M44 32h12M6 50h52M14 42v8M50 42v8M26 22v20M32 22v20M38 22v20" />
+    </>
+  ),
+  check: (
+    <>
+      <circle {...P} fill={"#fff"} cx="28" cy="28" r="16" />
+      <path {...P} d="M40 40l14 14M21 28l5 5 9-10" />
+    </>
+  ),
+  polish: (
+    <>
+      <path {...P} fill={"#7a2a1f"} d="M10 30h44c0 14-10 22-22 22S10 44 10 30z" />
+      <path {...P} d="M44 8v10M39 13h10M54 20v6M51 23h6M18 36c2 6 6 9 10 10" />
+    </>
+  ),
+  layers: (
+    <>
+      <path {...P} fill={T.lime} d="M6 14h52v10H6z" />
+      <path {...P} fill={"#efe0c8"} d="M6 24h52v14H6z" />
+      <path {...P} fill={"#d9d2c6"} d="M6 38h52v14H6z" />
+      <path {...P} d="M20 18v24M32 18v28M44 18v22M17 39l3 4 3-4M29 43l3 4 3-4M41 37l3 4 3-4" />
+    </>
+  ),
+  hills: (
+    <>
+      <path {...P} fill={T.lime} d="M2 54l18-28 12 14 10-18 20 32z" />
+      <path {...P} d="M16 32l4 6 4-4M38 28l4 4 3-3" />
+    </>
+  ),
+  spring: (
+    <>
+      <path {...P} fill={"#d9d2c6"} d="M4 30h56v28H4z" />
+      <path {...P} fill={T.sky} d="M24 30c0-10 16-10 16 0" />
+      <path {...P} d="M32 30V14M26 18c2-4 10-4 12 0" />
+    </>
+  ),
+  bolt: (
+    <>
+      <path {...P} fill={"#fff2b8"} d="M36 6L16 36h14l-4 22 22-32H34z" />
+    </>
+  ),
+  bag: (
+    <>
+      <path {...P} fill={T.grey} d="M18 18h28l4 38H14z" />
+      <path {...P} d="M18 18l6-8h16l6 8M24 30h16M24 37h16" />
+    </>
+  ),
   step: <circle {...P} fill={T.grey} cx="32" cy="32" r="16" />,
 };
 
@@ -473,3 +530,6 @@ export function IconAt({ name, x, y, s }: { name: ProcessIcon; x: number; y: num
     </g>
   );
 }
+
+/** True when `name` is one of the drawings above. */
+export const isProcessIcon = (name: string | undefined): name is ProcessIcon => !!name && name in ICONS;

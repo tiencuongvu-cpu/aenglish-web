@@ -8,14 +8,14 @@ export const C1_05: CourseUnit = {
   title: "Health systems",
   theme: "Health",
   topic: "health",
-  ielts: "Writing Task 1: process and map (Band 7+)",
+  ielts: "C1 Advanced Writing: essay and proposal; C1 Advanced Speaking: long turn and collaborative task",
   goals: [
     "follow a long academic article about how health systems are organised, and match headings to paragraphs",
     "use present, past and perfect participle clauses to write concisely and link ideas",
     "follow an academic talk that describes a process stage by stage and complete a flow chart",
     "stress words in academic word families correctly (diagnose, diagnosis, diagnostic)",
-    "speak at length about a health worker who gave good care, with a range of precise language",
-    "describe changes on a map with precision, and write a qualified opinion essay on health policy",
+    "compare pictures of people receiving healthcare, and discuss with a partner how to reduce the pressure on large hospitals (C1 Advanced Speaking)",
+    "write a C1 Advanced essay on reducing hospital overcrowding and a proposal for a student health week",
   ],
 
   warmup: {
@@ -273,88 +273,93 @@ export const C1_05: CourseUnit = {
   },
 
   speaking: {
+    exam: "C1 Advanced",
     part1: [
       "What do you usually do when you catch a cold?",
       "Do you prefer to see the same doctor every time, or does it not matter to you?",
       "Have you ever used a health app or an online consultation?",
       "Do you think people in your country worry about their health more than they used to?",
     ],
-    card: {
-      cue: "Describe a health worker who looked after you or someone you know.",
-      points: ["who the person was", "when and where it happened", "what they did"],
-      explain: "and explain why you think they gave good care.",
-    },
-    notes: [
-      "nurse, Ms Hương, provincial hospital, Thái Bình",
-      "grandma: heart problem, nearly 10 days",
-      "packed ward, but time to explain medicine",
-      "showed aunt how to check blood pressure",
-      "why good: a person, not a case number",
+    pictures: [
+      "A crowded hospital waiting room with patients sitting on the floor because all the chairs are taken.",
+      "An older man is talking to a doctor on a video call from his kitchen, holding up a box of tablets to the camera.",
+      "A community nurse is visiting a family in a rural village, checking a baby's weight on portable scales.",
     ],
-    model: {
-      band: "around Band 8",
-      text:
-        "I'm going to talk about a nurse who looked after my grandmother about two years ago, when she was admitted to the provincial hospital in Thái Bình with a heart problem.\n\nThe problem itself came on quite suddenly. My grandmother had been feeling tired for weeks, but being rather stubborn, she kept insisting it was nothing. Then one evening she had trouble breathing, so my uncle rushed her to hospital, and she ended up staying there for nearly ten days.\n\nWhat really stood out for me was the way one particular nurse, Ms Hương, dealt with her. The ward was absolutely packed, and the staff were clearly run off their feet, yet she always found a few minutes to sit by the bed and explain what each medicine was for and why the doctors needed more tests. Having worked on that ward for about twenty years, she seemed to know exactly when a patient was frightened, even if they didn't say so. She also took the time to show my aunt how to check my grandmother's blood pressure at home, which turned out to be incredibly useful after she was discharged.\n\nLooking back, I'd say it was good care not because of any advanced equipment, but because she treated my grandmother as a person rather than just a case number. In a system where doctors often have only a few minutes per patient, that kind of patience is quite rare, and to be honest, I think it did as much for her recovery as the medication did. Since then, I've had enormous respect for nurses, and I'd argue they're probably the most undervalued people in the whole health system.",
+    longTurn: {
+      task: "Your pictures show people receiving healthcare in different situations. Look at two of the pictures.",
+      question: "What might be the advantages and disadvantages of receiving care in these ways? How might the patients be feeling?",
+      partner: "Which of these ways of receiving care would you prefer? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some ways of reducing the pressure on large hospitals, and a question for you to discuss.",
+      question: "How effective might these ideas be in reducing the pressure on large hospitals?",
+      prompts: ["more local clinics", "online appointments", "higher fees for minor problems", "health education in schools", "more nurses in villages"],
+      decide: "Which idea would be the best use of public money?",
+    },
+    model: {
+      band: "C1 Advanced: a strong answer (Grade A)",
+      text:
+        "I'll compare the crowded waiting room and the video call. The obvious advantage of the hospital is that every kind of specialist is available in one place. Having travelled a long way, though, many of these patients will probably wait for hours, and they're likely to feel exhausted and anxious, especially those sitting on the floor.\n\nThe man on the video call is in a completely different position. Sitting in his own kitchen, he's saved himself the journey and the wait, and he looks fairly relaxed. The disadvantage is that the doctor can't examine him properly. Showing a box of tablets is fine for a prescription, but if something serious were wrong, it could easily be missed.\n\nSo I'd say the video call is ideal for routine problems, whereas the hospital, for all its overcrowding, is still where you need to be when it really matters.",
+    },
+    part4: [
       "Why do you think many people prefer to go to a big hospital, even for a minor illness?",
       "Should basic health care be completely free, or should patients pay something towards it?",
       "How might technology change the relationship between doctors and patients in the future?",
     ],
     phrases: [
-      "What really stood out for me was …",
-      "Having worked … for …, she seemed to …",
-      "Looking back, I'd say …",
-      "… not because of …, but because …",
-      "… turned out to be incredibly useful",
-      "I'd argue that …",
+      "Having travelled a long way, many of them …",
+      "Sitting in his own kitchen, he's saved himself …",
+      "it could easily be missed",
+      "for all its overcrowding, …",
+      "ideal for routine problems",
+      "I'd put … at the top of the list.",
+      "That might work in cities, but what about …?",
+      "Let's weigh up the cost.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (map)",
-        task: 1,
-        prompt:
-          "The maps show the site of Đông Hòa District Hospital in 2006 and today (practice data). The main road runs along the south side of the site. In 2006 there was a two-storey main building in the centre, an open field with trees to the west, a car park to the north, staff housing to the east and a single entrance from the main road. Today the main building has a third floor, the field has become an emergency department, the car park has been replaced by an outpatient building with parking underneath, the staff housing has been replaced by a pharmacy and a patients' garden, there are two entrances, and a covered walkway links the buildings. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Đông Hòa District Hospital site, 2006 and today (practice data)",
-          head: ["Part of the site", "2006", "Today"],
-          rows: [
-            ["Centre", "Two-storey main building", "Same building, with a third floor added"],
-            ["West", "Open field with trees", "Emergency department with an ambulance bay"],
-            ["North", "Car park (about 80 spaces)", "Five-storey outpatient building, underground car park beneath it"],
-            ["East", "Staff housing", "Pharmacy and a small garden for patients"],
-            ["South (main road)", "One entrance for all vehicles", "Two entrances: ambulances (south-west), other traffic (south-east)"],
-            ["Across the site", "No covered paths between buildings", "Covered walkway linking all the buildings"],
-          ],
-        },
-        target: "170–200 words (the test asks for at least 150)",
-        plan: [
-          { role: "Intro", idea: "Paraphrase what the maps show", develop: ["the maps show → the maps compare the layout of … in 2006 with its present form"] },
-          { role: "Overview", idea: "The two biggest changes", develop: ["small hospital with open space → dense medical complex", "emergency and outpatient care now in separate purpose-built blocks"] },
-          { role: "Body 1", idea: "West and north: the new buildings", develop: ["field → emergency department + ambulance bay", "car park → five-storey outpatient block, parking moved underground"] },
-          { role: "Body 2", idea: "Centre, east, entrances, walkway", develop: ["main building kept, extra floor", "staff housing → pharmacy + garden", "one entrance → two; covered walkway"] },
-        ],
-        model:
-          "The maps compare the layout of Đông Hòa District Hospital in 2006 with its present form.\n\nOverall, the site has been transformed from a small hospital surrounded by open space into a much denser medical complex, with emergency and outpatient services now housed in separate, purpose-built blocks.\n\nThe most striking changes are to the west and north of the site. The open field with trees that once occupied the western side has given way to an emergency department, complete with its own ambulance bay. Meanwhile, the car park to the north, which held about 80 vehicles, has been replaced by a five-storey outpatient building, with parking relocated to an underground car park beneath it.\n\nElsewhere, the original two-storey main building in the centre has been retained but extended upwards by one floor. The staff housing to the east has been demolished to make way for a pharmacy and a small garden for patients. Access has also been improved: the single entrance from the main road has been replaced by two, one for ambulances in the south-west and one for other traffic in the south-east, and all the buildings are now linked by a covered walkway.",
-        trap: "A map task describes changes that have happened, so use the present perfect passive (has been replaced, has been demolished) and precise location language (to the north of, on the western side). Do not invent reasons for the changes: the maps do not tell you why they happened.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (opinion)",
+        label: "Writing 1 · C1 Advanced Part 1 (essay)",
         task: 2,
         prompt:
-          "In many countries, people go straight to large hospitals even for minor illnesses, and these hospitals are becoming overcrowded. Some people believe that patients should be required to visit a local clinic before they can see a hospital specialist. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "270–320 words (the test asks for at least 250)",
+          "Your class has attended a panel discussion on overcrowding in hospitals. You have made the notes below.\n\nWhich measures would most reduce overcrowding in large hospitals?",
+        notes: ["requiring patients to visit a local clinic first", "online consultations", "charging higher fees for minor problems"],
+        opinions: [
+          "People go to big hospitals because they don't trust local clinics.",
+          "A video call can deal with half of all appointments.",
+          "Charging more would only hurt the poor.",
+        ],
+        instruction:
+          "Write an essay discussing two of the measures in your notes. You should explain which measure you think would be more effective, giving reasons in support of your answer.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+        target: "Write your essay in 220–260 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase; give a qualified position", develop: ["agree in principle, but only with investment and exceptions"] },
-          { role: "Body 1", idea: "Why a clinic-first rule makes sense", develop: ["specialists' time used well", "lower cost; one professional follows the patient's history"] },
-          { role: "Body 2", idea: "Why a rule alone could fail", develop: ["weak clinics: the rule only adds a queue", "risk of delay for serious cases; emergencies must be excluded"] },
-          { role: "Conclusion", idea: "Restate the qualified view", develop: ["rule as the last step, after clinics earn trust"] },
+          { role: "Intro", idea: "Big hospitals overloaded; clinics first vs online", develop: [] },
+          { role: "Measure 1", idea: "Clinics first (referral)", develop: ["works only if clinics are trusted and staffed"] },
+          { role: "Measure 2", idea: "Online consultations", develop: ["saves travel; fails for examinations and older patients"] },
+          { role: "Which more effective", idea: "Clinic referral, with investment", develop: ["participle clause: Having seen a GP first, patients…"] },
+          { role: "Conclusion", idea: "Strengthen clinics, online as support", develop: [] },
         ],
         model:
-          "In many countries, central hospitals are overwhelmed by patients whose conditions could easily be treated closer to home. It has been suggested that people should be obliged to visit a local clinic before they can be referred to a hospital specialist. While I agree with this principle, I believe such a rule would only succeed if it were introduced gradually and backed by serious investment in local care.\n\nThe case for a clinic-first rule is strong. Specialists are among the most expensive and scarce resources in any health system, and every hour they spend treating a common cold is an hour taken from a patient who genuinely needs their expertise. A visit to a community clinic also costs a fraction of a hospital appointment, both for the state and for the patient, who may otherwise travel for hours. Furthermore, patients registered with a single clinic benefit from continuity of care, since one professional can follow their medical history over many years and notice problems early.\n\nNevertheless, a referral requirement on its own could easily make matters worse. People bypass local clinics not out of ignorance but because many clinics are understaffed, poorly equipped or closed at weekends. Forcing patients into such clinics would simply add another queue, delaying treatment for those with serious illnesses. Any rule would therefore need clear exceptions for emergencies, as well as a guarantee that a referral will be issued quickly when it is needed.\n\nIn conclusion, I agree that patients should normally begin their treatment at a local clinic, as this uses scarce medical skills more sensibly and costs everyone less. However, making it compulsory should be the final step rather than the first. Only when local clinics have earned the public's trust will a referral system protect hospitals without putting patients at risk.",
+          "In many countries, patients bypass local health centres altogether and go straight to large hospitals, even for minor illnesses. Two measures often proposed to reduce the resulting overcrowding are requiring patients to visit a local clinic first and expanding online consultations.\n\nA referral system, in which patients must see a local doctor before a hospital specialist, has worked well in several countries. Having been assessed locally, patients who genuinely need specialist care arrive at hospital with the right tests already done, while minor cases are treated close to home. However, such a system only succeeds if people trust their local clinics. Where clinics are poorly equipped or suffer from high staff turnover, patients will understandably try to avoid them.\n\nOnline consultations offer a quicker solution. A video call can deal with follow-up appointments and repeat prescriptions without any travel, saving patients a great deal of time. Nevertheless, their potential is easy to overstate. A doctor cannot listen to a patient's chest over a screen, and many older patients, who use hospitals most, are not comfortable with the technology.\n\nIn my view, the referral system would be more effective in the long term, since it addresses the underlying reason for overcrowding rather than simply moving some appointments online. It must, however, be accompanied by serious investment in local clinics, so that they become places patients choose rather than places they are sent. Online consultations can then play a useful supporting role.",
+        trap: "A participle clause must have the same subject as the main clause. \"Having been assessed locally, patients arrive…\" is correct; \"Having been assessed locally, the hospital receives…\" is not.",
+      },
+      {
+        label: "Writing 2 · C1 Advanced Part 2 (proposal)",
+        task: 2,
+        prompt:
+          "Your college is planning a health awareness week for students. The principal has asked students to send in proposals. In your proposal, you should identify the main health problems among students, suggest activities for the week, and explain how the college could measure whether it has been successful.\n\nWrite your proposal.",
+        target: "Write your answer in 220–260 words in an appropriate style.",
+        plan: [
+          { role: "Introduction", idea: "Purpose", develop: [] },
+          { role: "Problems", idea: "Based on a survey", develop: ["sleep, stress before exams, skipping breakfast"] },
+          { role: "Activities", idea: "Three ideas", develop: ["free breakfast; talks by a sleep specialist; mindfulness sessions"] },
+          { role: "Measuring success", idea: "Before and after survey", develop: [] },
+          { role: "Conclusion", idea: "Recommend", develop: [] },
+        ],
+        model:
+          "Proposal for a student health awareness week\n\nIntroduction\nThis proposal outlines the main health issues facing students at our college and suggests a programme of activities for the planned health awareness week.\n\nThe main health problems\nA short online survey, completed by 85 students, highlighted three concerns. Over half reported sleeping fewer than six hours a night during exam periods, and a similar proportion described their stress levels as high or very high. Perhaps more surprisingly, almost a third said they regularly skipped breakfast, citing lack of time.\n\nSuggested activities\nGiven these findings, I would propose the following. Firstly, the canteen could offer a free healthy breakfast every morning of the week, encouraging students to try the habit. Secondly, a specialist could give a short, practical talk on sleep, followed by questions. Finally, daily fifteen-minute relaxation sessions could be held at lunchtime, giving students simple techniques for managing stress that they could continue using afterwards.\n\nMeasuring success\nTo find out whether the week has made a lasting difference, the same survey could be repeated a month after the event. A rise in the number of students eating breakfast or sleeping longer would provide clear evidence of success. Attendance figures for each activity would also show which ones should be repeated.\n\nConclusion\nThe activities proposed are inexpensive and easy to organise, yet they address problems that clearly affect students' health and results. I hope they will be considered for this year's programme.",
       },
     ],
   },
@@ -387,7 +392,7 @@ export const C1_05: CourseUnit = {
     sentences: [
       "Seen in this light, the overcrowding of central hospitals is less a failure of individual judgement than a sensible response to a weak first point of contact.",
       "Building that belief takes years of consistent investment in people rather than buildings.",
-      "Overall, the site has been transformed from a small hospital surrounded by open space into a much denser medical complex",
+      "Having been assessed locally, patients who genuinely need specialist care arrive at hospital with the right tests already done, while minor cases are treated close to home.",
     ],
   },
 

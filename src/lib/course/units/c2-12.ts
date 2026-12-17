@@ -8,14 +8,14 @@ export const C2_12: CourseUnit = {
   title: "Leading well",
   theme: "Leadership",
   topic: "work",
-  ielts: "Full IELTS mock test at Band 8–9, with self-editing",
+  ielts: "Mock test: C2 Proficiency Writing (essay and article, timed) and Speaking (all parts), with IELTS-style Reading and Listening",
   goals: [
     "read a long argumentative text under test conditions and answer Band 8–9 questions",
     "edit your own writing for accuracy, concision, parallel structure and register",
-    "follow an academic discussion between three speakers (Listening Section 3)",
+    "follow an academic discussion between three speakers (IELTS Listening Part 3)",
     "speak fluently for two minutes, correcting yourself smoothly when you need to",
-    "discuss leadership and power in depth in IELTS Speaking Parts 2 and 3",
-    "write a full Task 1 and Task 2 in 60 minutes and check them in the last five",
+    "discuss leadership and power in depth in a full C2 Proficiency Speaking test",
+    "write a full C2 Proficiency Writing paper, an essay and an article, in 1 hour 30 minutes and check it in the last five minutes",
   ],
 
   warmup: {
@@ -194,7 +194,7 @@ export const C2_12: CourseUnit = {
 
   listening: {
     title: "A project on leadership: tutorial discussion",
-    context: "You will hear two students, Huy and Clara, discussing their research project on leadership with their tutor, Dr Wells. This is similar to IELTS Listening Section 3.",
+    context: "You will hear two students, Huy and Clara, discussing their research project on leadership with their tutor, Dr Wells. This is similar to IELTS Listening Part 3.",
     speakers: {
       "Dr Wells": "female, British, university tutor, warm but probing",
       Huy: "male, Vietnamese, postgraduate student, thoughtful",
@@ -224,7 +224,7 @@ export const C2_12: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice (Section 3)",
+        title: "IELTS Listening: Multiple choice (Part 3)",
         instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "What surprised the students most in their interviews?", options: ["how many managers mentioned the difficulty of getting staff to admit mistakes", "how many managers refused to be interviewed", "how little the managers knew about leadership research"], answer: 0 },
@@ -252,7 +252,7 @@ export const C2_12: CourseUnit = {
   pron: {
     title: "Final fluency check",
     explain: [
-      "At Band 8 and 9, examiners listen for speech that flows: pauses come at natural boundaries (between ideas), not in the middle of a phrase while you search for a word.",
+      "At C2 level, examiners listen for speech that flows: pauses come at natural boundaries (between ideas), not in the middle of a phrase while you search for a word.",
       "Everyone makes slips. Correct them smoothly and briefly, with or rather, I mean or sorry, and carry on. Do not stop, sigh or start the whole sentence again.",
       "If you need a moment to think, use a short natural phrase (That's an interesting question. / Let me think about that for a second.) once, not a long string of ums.",
     ],
@@ -283,88 +283,98 @@ export const C2_12: CourseUnit = {
   },
 
   speaking: {
+    exam: "C2 Proficiency",
     part1: [
       "Do you prefer working alone or in a team?",
       "Have you ever been the leader of a group?",
       "What makes a good teacher, in your opinion?",
       "Do you think you would make a good manager? Why or why not?",
     ],
-    card: {
-      cue: "Describe a person you know who is a good leader.",
-      points: ["who this person is", "what they lead", "what they do that makes them a good leader"],
-      explain: "and explain what you have learned from them.",
-    },
-    notes: [
-      "Ms Hạnh, head of the volunteer group, flood relief in Quảng Bình",
-      "40 students, 3 weeks, food, clean water, repairing classrooms",
-      "listened first, gave every new member a real job, admitted her own mistakes",
-      "the truck incident: wrong address, apologised, then fixed the system",
-      "learned: authority from trust, not from position; I now ask before I tell",
+    pictures: [
+      "A team captain is talking to her players in a huddle during a tense moment in a basketball match.",
+      "A manager is listening carefully as a junior employee presents an idea in a meeting.",
+      "A head teacher is greeting students at the school gate in the rain.",
+      "A politician is speaking at a crowded press conference with cameras flashing.",
+      "A community leader is organising neighbours to clean up a street after a flood.",
     ],
-    model: {
-      band: "Band 9",
-      text:
-        "The person I'd like to talk about is Ms Hạnh, who led a student volunteer group I joined during my second year at university. After severe flooding in Quảng Bình, she organised about forty of us to spend three weeks there, distributing food and clean water and helping to repair a couple of village schools.\n\nWhat struck me almost immediately was that she didn't behave the way I expected a leader to behave. On the first evening, rather than giving us a long speech about the plan, she asked each of us what we were good at and what we were nervous about, and she actually wrote the answers down. The next morning, every one of us, even the newest members, had a real job with genuine responsibility, not just carrying boxes.\n\nThe moment that really earned my respect, though, came about a week in. A truck carrying water had been sent to the wrong village, and an entire hamlet went without supplies for most of a day. It was, I think, partly a mistake in a list she had prepared herself. She called us together, explained exactly what had gone wrong, apologised, or rather, took full responsibility without making a drama of it, and then asked us to help her redesign the system. After that, people reported problems the moment they noticed them, because they'd seen that it was safe to do so.\n\nAs for what I learned, I'd say it's that authority comes from trust rather than from a title. Ms Hạnh was never the loudest person in the room, but nobody ever doubted that she was in charge. These days, whenever I'm leading a group project, I try to follow her example: I ask before I tell, I give people real responsibility, and when something goes wrong on my watch, I say so first.",
+    collab: {
+      first: "What qualities might these leaders need in these situations?",
+      task: "Now look at all the pictures. Imagine that a company is designing a leadership course for new managers, and these pictures show situations it might use for discussion.",
+      question: "Talk together about what each situation reveals about good leadership.",
+      decide: "decide which situation would teach new managers the most valuable lesson.",
     },
-    part3: [
+    longTurn: {
+      task: "Here is a card with a question for you to talk about. You can use the ideas on the card if you like.",
+      question: "Are good leaders born or made?",
+      ideas: ["personality", "experience", "training"],
+      partner: "Would you like to be a leader? Why or why not?",
+    },
+    model: {
+      band: "C2 Proficiency: a strong answer (Grade A)",
+      text:
+        "I'd say good leaders are mostly made, although personality obviously gives some people a head start, and it's worth being precise about what that head start actually consists of.\n\nPersonality is where the “born” argument is strongest. Some people are naturally confident and comfortable speaking in front of others, so they tend to be noticed and given responsibility early. The trouble is that confidence is easily mistaken for competence. Many of the most effective leaders I've come across were never the loudest person in the room. What they had instead was the ability to listen, to admit when they were wrong and to make other people feel that their contribution mattered.\n\nThose qualities are largely learned through experience, often through making mistakes. A new manager who handles a conflict badly, and reflects honestly on why, is likely to handle the next one far better. In that sense, leadership is less a fixed trait than a set of judgements that improve with practice, provided the person is willing to learn from what goes wrong.\n\nTraining can speed this process up, although it has its limits. A course can teach someone how to run a meeting or give feedback, but it can't make them care about the people they're responsible for. That has to come from the person themselves.\n\nSo, all things considered, I'd argue that personality may open the door, but it's experience, reflection and a genuine interest in other people that determine whether someone becomes a leader others actually want to follow.",
+    },
+    part4: [
       "Are good leaders born or made?",
       "Should leaders in politics and business be held to higher moral standards than ordinary people?",
       "How might the qualities needed in a leader change in the future?",
     ],
     phrases: [
-      "What struck me almost immediately was that …",
-      "The moment that really earned my respect, though, came …",
-      "… or rather, …",
-      "As for what I learned, I'd say it's that …",
-      "… was never the loudest person in the room, but …",
-      "These days, whenever I …, I try to follow her example.",
+      "it's worth being precise about …",
+      "confidence is easily mistaken for competence",
+      "… were never the loudest person in the room",
+      "less a fixed trait than a set of judgements",
+      "provided the person is willing to …",
+      "personality may open the door, but …",
+      "Let's look at it from another angle.",
+      "So, on balance, would you say …?",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table), mock test",
-        task: 1,
-        prompt:
-          "Mock test: 20 minutes. The table below shows the percentage of senior management positions held by women in five sectors of a country's economy in 2005, 2015 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Senior management positions held by women (%)",
-          head: ["Sector", "2005", "2015", "2025"],
-          rows: [
-            ["Education", "34", "45", "52"],
-            ["Healthcare", "29", "38", "47"],
-            ["Finance", "12", "21", "33"],
-            ["Technology", "6", "11", "19"],
-            ["Construction", "3", "5", "7"],
-          ],
-        },
-        target: "170–200 words (at least 150 in the test)",
-        plan: [
-          { role: "Intro", idea: "Paraphrase", develop: ["percentage of senior management positions held by women → women's share of senior roles"] },
-          { role: "Overview", idea: "Two main features", develop: ["rose in every sector", "large and persistent gap: education and healthcare far ahead, construction far behind"] },
-          { role: "Body 1", idea: "Highest sectors and fastest growth", develop: ["education 34 → 52, majority by 2025", "healthcare 29 → 47; finance 12 → 33, the largest rise (21 points)"] },
-          { role: "Body 2", idea: "Lowest sectors", develop: ["technology 6 → 19, more than tripled", "construction 3 → 7, still below one in ten"] },
-        ],
-        model:
-          "The table shows what proportion of senior management positions were held by women in five sectors of a country's economy in 2005, 2015 and 2025.\n\nOverall, women's share of senior roles increased in all five sectors over the twenty-year period. However, there was a wide and persistent gap between sectors: education and healthcare remained well ahead of the others throughout, while construction lagged far behind.\n\nEducation had the highest proportion of female senior managers in every year, rising from about a third (34%) in 2005 to 45% in 2015. By 2025, women held a majority of these posts, at 52%. Healthcare followed a similar upward path, from 29% to 47%. The most dramatic increase, however, was in finance, where the figure almost tripled, from 12% to 33%, a rise of 21 percentage points.\n\nAt the other end of the scale, technology also more than tripled its share, although from a much lower base, climbing from 6% to 19%. Construction saw the smallest change of all, edging up from just 3% in 2005 to 7% in 2025, so that fewer than one in ten senior managers in the sector were women by the end of the period.",
-        trap: "Self-edit in the last two minutes: check that every figure matches the table exactly, that percentages and percentage points are not confused, and that the overview contains no numbers.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (discuss both views), mock test",
+        label: "Writing mock · C2 Proficiency Part 1 (essay, 1 hour 30 minutes for both parts)",
         task: 2,
         prompt:
-          "Mock test: 40 minutes. Some people believe that good leaders are born with natural qualities that cannot be taught, while others argue that leadership is a set of skills that anyone can learn. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "280–330 words (at least 250 in the test)",
+          "In the exam you have 1 hour 30 minutes for both parts. Allow about 45 minutes for this task.\n\nRead the two texts below on leadership.",
+        texts: [
+          {
+            title: "The natural leader",
+            text: "Watch any group of children at play and leaders emerge within minutes. They are not chosen; they simply take charge, and the others follow. Studies of identical twins suggest that traits associated with leadership, such as confidence, energy and a willingness to take risks, are partly inherited. Training programmes can polish a manager's presentation skills, but they cannot give someone the presence that makes people want to follow them. Organisations would save a great deal of money by identifying those with natural ability early, rather than trying to create leaders from unpromising material.",
+          },
+          {
+            title: "Leadership as a craft",
+            text: "The idea of the natural leader is appealing but misleading. The qualities that make someone stand out in a playground, such as dominance and self-assurance, are not the qualities that make teams succeed over time. Effective leaders listen, explain decisions, admit mistakes and develop the people around them, and these are skills that can be observed, practised and improved. Organisations that promote only the most confident candidates often end up with leaders who are impressive in meetings and disastrous in practice.",
+          },
+        ],
+        instruction:
+          "Write an essay summarising and evaluating the key points from both texts. Use your own words throughout as far as possible, and include your own ideas in your answer.",
+        target: "Write your answer in 240–280 words.",
         plan: [
-          { role: "Introduction", idea: "Frame the debate; position", develop: ["temperament gives some people a head start, but the skills that matter most are learnable"] },
-          { role: "Body 1", idea: "The case for born leaders", develop: ["some people are naturally confident and sociable, chosen early, gain experience", "but confidence ≠ competence"] },
-          { role: "Body 2", idea: "The case for learning", develop: ["listening, delegating, admitting error: behaviours, not traits", "training, mentoring, feedback; example of a quiet person becoming effective"] },
-          { role: "Conclusion", idea: "Position restated", develop: ["natural qualities a head start; learned skills decide the outcome; organisations should train, not only select"] },
+          { role: "Intro", idea: "Born or made?", develop: [] },
+          { role: "Text 1", idea: "Summarise and evaluate", develop: ["leaders emerge early; heritable traits; select, don't train", "confuses emergence with effectiveness"] },
+          { role: "Text 2", idea: "Summarise and evaluate", develop: ["playground traits mislead; listening, explaining are skills", "more convincing; little evidence offered"] },
+          { role: "Own view", idea: "Select for willingness to learn, then develop", develop: [] },
         ],
         model:
-          "Whether leadership is an inborn gift or an acquired skill is a question with considerable practical importance, since the answer shapes how organisations select and train the people who will run them. In my view, although natural temperament gives some people an early advantage, the qualities that distinguish effective leaders are largely learned.\n\nThose who believe that leaders are born point to the fact that certain individuals seem to take charge naturally from a young age. They are confident, sociable and comfortable speaking in front of others, and they are therefore chosen to lead teams and projects early in life. This, in turn, gives them more experience than their peers, which reinforces the impression that they were destined to lead. There is some truth in this argument, but it confuses the qualities that make someone noticed with the qualities that make someone effective. Confidence, in particular, is only loosely related to competence.\n\nThe opposing view, that leadership can be learned, rests on the observation that most of what good leaders actually do consists of behaviours rather than personality traits. Listening carefully, delegating responsibility, giving clear feedback and admitting mistakes are all skills that can be practised and improved through training, mentoring and honest feedback. Many highly respected leaders, moreover, are naturally reserved people who developed these skills deliberately, often after an early failure taught them what not to do.\n\nIn conclusion, I would argue that natural qualities such as confidence may give some people a head start, but they do not determine who leads well. Since the skills that matter most can be taught, organisations would be wiser to invest in developing leadership across their staff than to search for a small number of supposedly born leaders.",
-        trap: "Self-edit in the last five minutes, in this order: your position is the same in the introduction and conclusion; every paragraph has one clear main idea; no comma splices; subject–verb agreement in long sentences; no repeated words in neighbouring sentences.",
+          "The debate over whether leaders are born or made has obvious practical consequences, since it determines whether organisations invest in selecting leaders or in developing them. The two texts come down on opposite sides.\n\nThe first writer argues that leadership is evident from childhood, when some individuals instinctively assume control of a group, and cites twin research indicating that characteristics such as confidence and appetite for risk are partly hereditary. Since training can refine technique but not instil the personal presence that inspires others, the text recommends that organisations identify naturally gifted individuals early. This argument has some intuitive appeal, but it rests on a questionable assumption: that the person who takes charge most readily is the one who leads most effectively.\n\nThe second text challenges exactly this assumption. It distinguishes between the assertiveness that attracts attention and the qualities that sustain a team's performance, namely listening, explaining, acknowledging errors and developing others, all of which, the writer argues, can be learned. It warns that promoting the most self-assured candidates can produce leaders who perform well in public but poorly in reality. I find this the more persuasive account, although the text offers no evidence of its own to match the research cited in the first.\n\nIn my view, both texts identify something real, but the second draws the more useful conclusion. Confidence may be partly inherited, yet it is only loosely related to good leadership. Organisations would do better to select people who show a willingness to learn and to take responsibility, and then invest seriously in developing the skills that the second text describes.",
+        trap: "In the exam, leave five minutes to edit. Check one thing at a time: verb forms, then articles and prepositions, then repetition of the texts' own words.",
+      },
+      {
+        label: "Writing mock · C2 Proficiency Part 2 (article, 1 hour 30 minutes for both parts)",
+        task: 2,
+        prompt:
+          "Allow about 45 minutes for this task, as in the exam.\n\nA professional magazine is publishing a series called “The best boss I ever had”. Readers are invited to write an article about a person who led them well, at work, at school or in a club. Your article should describe the person and a situation in which their leadership made a difference, and reflect on what this taught you about leading others.\n\nWrite your article.",
+        target: "Write your answer in 280–320 words in an appropriate style.",
+        plan: [
+          { role: "Title and hook", idea: "Quiet, not charismatic", develop: [] },
+          { role: "The person", idea: "First impression", develop: [] },
+          { role: "The situation", idea: "A mistake and how she handled it", develop: [] },
+          { role: "What I learned", idea: "Accountability, credit, listening", develop: [] },
+        ],
+        model:
+          "The manager who took the blame\n\nWhen I joined a small marketing agency as a graduate, my first impression of the head of our team, Ms Hạnh, was that she was oddly unremarkable. She rarely spoke first in meetings, never raised her voice and seemed to spend most of her time asking questions. It took me several months, and one disastrous mistake, to understand that this was exactly what made her so good.\n\nThe mistake was mine. Rushing to meet a deadline, I sent a client a campaign proposal containing figures from a different client's project. The client was furious, and a contract worth a significant part of our team's annual income was suddenly in doubt.\n\nWhat Ms Hạnh did next has stayed with me. She called the client herself, apologised without excuses and took full responsibility for the error, describing it as a failure in the team's checking process rather than naming me. Only afterwards did she sit down with me privately. She didn't lecture me. Instead, she asked me to walk her through exactly what had happened, and then we designed together a simple checklist that the whole team still uses. The client stayed, and, perhaps more remarkably, so did my confidence.\n\nOver the following years, I noticed the same pattern again and again. When things went well, she made sure the credit went to the people who had done the work; when they went wrong, she stepped forward. As a result, people told her about problems early, because they knew they would be helped rather than humiliated.\n\nWhat she taught me is that leadership has very little to do with being impressive. It is about accountability, about listening before deciding and about creating a team in which people are not afraid to admit what they don't know. Now that I manage a small team of my own, I try, not always successfully, to follow her example.",
       },
     ],
   },

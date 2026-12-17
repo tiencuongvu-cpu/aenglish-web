@@ -8,14 +8,14 @@ export const B2_07: CourseUnit = {
   title: "Crime and justice",
   theme: "Society",
   topic: "society",
-  ielts: "Speaking Part 3: speculating about causes and the future; modals of deduction for careful reasoning",
+  ielts: "B2 First Writing: essay and report; B2 First Speaking: long turn and collaborative task",
   goals: [
     "read a news feature about a theft and how the case ended, and match headings to paragraphs",
     "use modals of deduction (must, might, can't) to talk about the present and the past",
     "follow a radio discussion in which people work out what has happened",
     "say must have, might have and can't have in their weak forms",
-    "speculate about causes and the future in Speaking Part 3",
-    "write a report on a table of crime figures and an opinion essay about punishment",
+    "compare photographs of people dealing with crime, speculate about what happened, and discuss with a partner how to make a neighbourhood safer (B2 First Speaking)",
+    "write a B2 First essay on crime and punishment and a report on making a town centre safer in the evenings",
   ],
 
   warmup: {
@@ -285,89 +285,84 @@ export const B2_07: CourseUnit = {
   },
 
   speaking: {
+    exam: "B2 First",
     part1: [
       "Do you feel safe in the area where you live? Why?",
       "Have you ever lost something valuable?",
       "Do you enjoy watching crime films or reading detective stories?",
       "How do people in your neighbourhood help each other?",
     ],
-    card: {
-      cue: "Describe a time when you lost something important.",
-      points: ["what you lost", "when and where you lost it", "what you did to find it"],
-      explain: "and explain how you felt about the experience.",
-    },
-    notes: [
-      "wallet, first year at university",
-      "Đồng Xuân market with friends; noticed at lunch",
-      "worked it out: last used at T-shirt stall; zip closed",
-      "walked back; stallholder had kept it",
-      "relieved + embarrassed; inside pocket now",
+    pictures: [
+      "A police officer is talking to a woman outside a shop with a broken window. The woman is pointing down the street.",
+      "Several teenagers in bright orange jackets are cleaning graffiti off a wall in a park, watched by an adult with a clipboard.",
     ],
-    model: {
-      band: "around Band 7",
-      text:
-        "I'd like to talk about the time I lost my wallet, which happened about two years ago, when I was in my first year at university.\n\nIt was a Saturday, and I'd gone to Đồng Xuân market with two friends to buy some clothes. We spent the whole morning walking around, and when we stopped for lunch at a little phở place, I reached into my bag to pay and my wallet just wasn't there. It had my student card, my ID card and about five hundred thousand đồng inside.\n\nAt first, honestly, I panicked. Then my friends helped me think it through. I knew I'd had it at the last clothes stall, because I'd paid for a T-shirt there. So I must have lost it either at that stall or somewhere between there and the restaurant, which was only a few hundred metres. One friend said someone might have taken it from my bag in the crowd, but I didn't think so, because the zip was still closed. It can't have been stolen, I thought. I must have just dropped it.\n\nSo we walked back the same way, asking the stallholders. And amazingly, the woman at the T-shirt stall had it! She said I must have put it down on her table while I was looking at another shirt, and she'd kept it in case I came back.\n\nI felt hugely relieved, and also a bit embarrassed. Since then, I've been much more careful. I always keep my wallet in an inside pocket now.",
+    longTurn: {
+      task: "Your photographs show people dealing with crime in different ways. Compare the photographs, and say what might have happened in each situation.",
+      question: "What might have happened in each situation?",
+      partner: "Which situation do you think is more serious? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some ideas for making a neighbourhood safer, and a question for you to discuss.",
+      question: "How well might these ideas make a neighbourhood safer?",
+      prompts: ["more street lights", "security cameras", "more police on foot", "youth clubs for teenagers", "neighbours who know each other"],
+      decide: "Which idea would work best in the long term?",
+    },
+    model: {
+      band: "B2 First: a strong answer (Grade A)",
+      text:
+        "In both pictures, people are dealing with the results of a crime. The first shows a police officer talking to a woman outside a shop, while in the second, some teenagers are cleaning graffiti off a wall.\n\nIn the first photo, the shop window is broken, so someone must have tried to break in, perhaps during the night. The woman is pointing down the street, so she might have seen the person running away. She can't be the owner, though, because she doesn't look upset enough. Maybe she's a witness.\n\nThe teenagers in the second picture must have done something wrong, perhaps painting the graffiti themselves. They're wearing orange jackets, which suggests this is community service. They don't look very happy, but at least they're repairing the damage.\n\nI'd say the first situation is more serious, because breaking into a shop can't be compared with painting a wall.",
+    },
+    part4: [
       "Why do you think some young people break the law?",
       "How might crime change in the future as more people shop and bank online?",
       "Why do you think some people never report small crimes to the police?",
     ],
     phrases: [
-      "I'd say it's probably …",
-      "It might be because …",
-      "I can't be sure, but I imagine …",
-      "There must be a reason why …",
-      "That can't be the only reason, though.",
-      "In the future, it's quite likely that …",
+      "someone must have tried to …",
+      "she might have seen …",
+      "She can't be the owner, though.",
+      "which suggests this is …",
+      "They must have done something wrong.",
+      "What do you think about …?",
+      "I'm not convinced that would …",
+      "In the long term, …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the number of five types of offence reported to the police in the city of Westbrook in 2014 and 2024 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Offences reported to the police in Westbrook (number of cases)",
-          head: ["Type of offence", "2014", "2024"],
-          rows: [
-            ["Online fraud", "1,200", "6,800"],
-            ["Bicycle theft", "4,500", "2,100"],
-            ["Shoplifting", "3,800", "3,600"],
-            ["Burglary", "3,100", "1,700"],
-            ["Car theft", "2,600", "900"],
-            ["Total", "15,200", "15,100"],
-          ],
-        },
-        target: "at least 150 words (model: about 165)",
-        plan: [
-          { role: "Intro", idea: "Say what the table shows, in your own words", develop: ["the number of … reported → how many cases of … were reported"] },
-          { role: "Overview", idea: "Total almost the same, but a big shift", develop: ["online fraud: from least common to most common", "most traditional crimes fell"] },
-          { role: "Body 1", idea: "The big rise", develop: ["online fraud 1,200 → 6,800 (more than fivefold)", "overtook bicycle theft (4,500 in 2014)"] },
-          { role: "Body 2", idea: "The falls and the total", develop: ["bicycle theft, burglary, car theft (sharpest fall)", "shoplifting: little change", "total 15,200 → 15,100"] },
-        ],
-        model:
-          "The table compares the number of five types of offence reported to the police in Westbrook in 2014 and 2024.\n\nOverall, while the total number of reported offences hardly changed, there was a dramatic shift away from traditional crimes towards online fraud, which went from being the least common offence to the most common.\n\nOnline fraud rose more than fivefold, from 1,200 cases in 2014 to 6,800 in 2024. As a result, it overtook bicycle theft, which had been the most frequently reported crime at the start of the period, with 4,500 cases.\n\nBy contrast, most other offences fell. Bicycle theft more than halved to 2,100, and burglary dropped from 3,100 to 1,700. In proportional terms, the sharpest decline was in car theft, which fell by around two thirds, from 2,600 to just 900 cases. Shoplifting, however, changed very little, decreasing only slightly from 3,800 to 3,600.\n\nTaken together, these changes meant that the total number of reported offences fell marginally, from 15,200 to 15,100.",
-        trap: "Check every number against the table before you finish. Do not explain WHY online fraud rose (more people shopping online, for example): Task 1 reports the data only.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (opinion essay)",
+        label: "Writing 1 · B2 First Part 1 (essay)",
         task: 2,
         prompt:
-          "Some people believe that young people who commit minor crimes should do community service rather than be sent to prison. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "at least 250 words (model: about 295)",
+          "In your English class you have been talking about crime and punishment. Now, your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nShould young people who commit minor crimes do community service instead of going to prison?\n\nNotes. Write about:",
+        notes: ["the effect of prison on young people", "repairing the harm they have done", "your own idea"],
+        target: "Write your essay in 140–190 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Frame the question; give a clear position", develop: ["the aim of punishment: suffering or stopping reoffending?", "community service is far better for minor crimes"] },
-          { role: "Body 1", idea: "Main reason: less reoffending", develop: ["prison: older criminals, a criminal record, no job", "community service: stays in education, sees the harm"] },
-          { role: "Body 2", idea: "Second reason: society benefits", develop: ["prison places are expensive", "unpaid work produces something of value"] },
-          { role: "Body 3 + Conclusion", idea: "Answer the other side; restate", develop: ["\"too soft\": supervised, demanding, stronger consequences", "a chance to repair the damage"] },
+          { role: "Intro", idea: "Agree: community service for minor crimes", develop: [] },
+          { role: "Note 1", idea: "Prison", develop: ["meet older criminals; a record makes jobs hard; many reoffend"] },
+          { role: "Note 2", idea: "Repairing harm", develop: ["clean graffiti, help in a park: see the effect of what they did"] },
+          { role: "Own idea", idea: "Victims", develop: ["victims want to see justice; service must be properly supervised"] },
+          { role: "Conclusion", idea: "Community service, with prison for serious or repeated crimes", develop: [] },
         ],
         model:
-          "When a teenager is caught shoplifting or damaging property, society has to decide whether the main aim of punishment is to make the offender suffer or to stop them offending again. In my view, for minor crimes committed by young people, community service is a far better response than prison.\n\nThe strongest argument for community service is that it reduces the chance of reoffending. Young people who are sent to prison often meet older, more experienced criminals there, and they may leave with new contacts and fewer prospects than before. A criminal record can also make it very difficult to find work, which in turn makes further crime more likely. By contrast, an offender who spends weekends cleaning parks or helping at a care home can stay in education, keep in touch with family and see directly how their actions affect others.\n\nCommunity service also benefits society as a whole. Prison places are expensive, and every bed taken by a sixteen-year-old who stole a phone is a bed that is not available for a serious offender. Unpaid work, on the other hand, produces something of value for the local area.\n\nAdmittedly, some people feel that community service is too soft, and that victims deserve to see real punishment. This concern should be taken seriously. Community service must therefore be properly supervised and genuinely demanding, and offenders who repeatedly break the rules should face stronger consequences.\n\nIn conclusion, although it must not become an easy option, community service is a more effective and more humane punishment than prison for young people who commit minor offences. It gives them the chance to repair the damage they have done, rather than learning how to do more.",
-        trap: "\"Admittedly, …\" introduces the other side, but you must then answer it (\"This concern should be taken seriously. … therefore …\"). Do not simply list the other view and move on.",
+          "When a teenager is caught shoplifting or damaging property, should they be locked up? In my opinion, community service is a much better punishment for minor crimes.\n\nThe main problem with prison is that it can make young offenders worse. Inside, they spend their days with older criminals, and when they leave, a criminal record makes it very hard to find a job. It is hardly surprising that many of them reoffend.\n\nCommunity service, by contrast, asks young people to repair the harm they have done. Cleaning graffiti or working in a park shows them the effect of their actions on real people, and it keeps them in their families and schools.\n\nHowever, victims must also feel that justice has been done. For this reason, community service has to be properly supervised, and it cannot be a soft option that offenders can simply ignore.\n\nTo sum up, I believe community service should be the normal punishment for minor crimes, while prison should be kept for serious or repeated offences.",
+        trap: "Keep to the question: it is about minor crimes by young people. Writing about murder or prison in general goes off the point.",
+      },
+      {
+        label: "Writing 2 · B2 First Part 2 (report)",
+        task: 2,
+        prompt:
+          "Your town council wants to make the town centre safer and more pleasant in the evenings. You have been asked to write a report for the council. In your report, you should describe the main problems in the town centre at night and suggest what could be done about them.\n\nWrite your report.",
+        target: "Write your answer in 140–190 words in an appropriate style.",
+        plan: [
+          { role: "Introduction", idea: "Aim of the report; how the information was collected", develop: ["talked to 30 young people and shop owners"] },
+          { role: "Problems", idea: "Heading: Main problems", develop: ["dark side streets", "bikes stolen near the station", "nothing for teenagers to do"] },
+          { role: "Suggestions", idea: "Heading: Recommendations", develop: ["more lights", "guarded bike park", "a youth centre open until 10 pm"] },
+          { role: "Conclusion", idea: "Which one first", develop: ["lights: cheapest and quickest"] },
+        ],
+        model:
+          "Report on safety in the town centre\n\nIntroduction\nThis report describes the main problems in the town centre in the evenings and suggests some improvements. The information comes from conversations with thirty young people and several shop owners.\n\nMain problems\nMany people said they felt nervous in the side streets around the market, which are very dark after eight o'clock. Bicycles are often stolen near the station, and shop owners complained about groups of teenagers who gather outside their shops because there is nowhere else for them to go.\n\nRecommendations\nFirst of all, more street lights should be put up in the side streets, as most people felt this would make the biggest difference. Secondly, a guarded bicycle park near the station would reduce theft. Finally, the council could open a youth centre with sports and music until ten o'clock, giving teenagers somewhere to meet.\n\nConclusion\nThe new street lights would be the cheapest and quickest change, so I recommend starting with them.",
       },
     ],
   },
@@ -411,5 +406,5 @@ export const B2_07: CourseUnit = {
     },
   ],
 
-  vnTip: "Khi trả lời Speaking Part 3, đừng chỉ nói \"I think\". Hãy thay bằng các mức độ chắc chắn khác nhau: It must be…, It might be…, It can't be…, và với quá khứ: must have / might have / can't have + V3. Nói nhanh, nhẹ \"have\" thành /əv/.",
+  vnTip: "Khi thảo luận ở Speaking Part 3 và Part 4, đừng chỉ nói \"I think\". Hãy thay bằng các mức độ chắc chắn khác nhau: It must be…, It might be…, It can't be…, và với quá khứ: must have / might have / can't have + V3. Nói nhanh, nhẹ \"have\" thành /əv/.",
 };

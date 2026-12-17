@@ -8,13 +8,13 @@ export const C1_12: CourseUnit = {
   title: "Taking risks",
   theme: "Innovation",
   topic: "science",
-  ielts: "Full IELTS mock test with feedback: timed Reading, Listening, Speaking and Writing tasks",
+  ielts: "Mock test: C1 Advanced Writing (essay and letter, timed) and Speaking (all parts), with IELTS-style Reading and Listening",
   goals: [
     "complete a 13-question Reading passage in 20 minutes, using exam strategies for each task type",
     "link ideas across paragraphs with This / Such + summary nouns, the former / the latter, and ellipsis (most did not, I hope so)",
-    "follow a one-way lecture, heard once only, and complete IELTS Listening Section 4 tasks",
-    "speak fluently in all three parts of the Speaking test, using chunking, linking, weak forms and stress",
-    "write a Task 1 report in 20 minutes and a Task 2 opinion essay in 40 minutes at Band 7+",
+    "follow a one-way lecture, heard once only, and complete IELTS Listening Part 4 tasks",
+    "speak fluently in all four parts of the C1 Advanced Speaking test, using chunking, linking, weak forms and stress",
+    "write a C1 Advanced essay and letter under exam timing, about 45 minutes each",
     "check your own work against the exam tips and decide what to practise next",
   ],
 
@@ -190,7 +190,7 @@ export const C1_12: CourseUnit = {
   },
 
   listening: {
-    title: "Listening mock, Section 4: why new technology feels dangerous",
+    title: "Listening mock, Part 4: why new technology feels dangerous",
     context:
       "You will hear part of a university lecture on how people judge risk. In the real test you hear the recording ONCE only, so read Questions 31–40 before it starts. Exam tip: the answers come in the same order as the questions, and the speaker often signals a new point with words like The first is … or Now, ….",
     speakers: {
@@ -271,90 +271,93 @@ export const C1_12: CourseUnit = {
   },
 
   speaking: {
+    exam: "C1 Advanced",
     part1: [
       "Would you describe yourself as a careful person? Why or why not?",
       "Have you ever tried an adventurous activity, such as rock climbing or kayaking?",
       "Do you prefer to plan things carefully or to decide at the last minute?",
       "Are you more careful now than you were as a child?",
     ],
-    card: {
-      cue: "Describe a time when you took a risk that you were glad you took. (1 minute to prepare, 1 to 2 minutes to speak)",
-      points: ["what the risk was", "when and where you took it", "what happened as a result"],
-      explain: "and explain why you are glad that you took it.",
-    },
-    notes: [
-      "end of 1st year: accounting → graphic design",
-      "risk: parents worried (jobs); lose a year, few credits transferred",
-      "design for student club: 6 hrs = no time; deal with parents (1st semester)",
-      "hard start; near top of class; internship, part-time job offer",
-      "glad: love my work; parents now biggest fans",
+    pictures: [
+      "A young woman is jumping from a high rock into the sea while her friends watch nervously from above.",
+      "Two friends are opening a small café on its first day, standing proudly outside the door.",
+      "A man in his forties is sitting in a university lecture hall among much younger students on his first day of a new degree.",
     ],
-    model: {
-      band: "around Band 8",
-      text:
-        "I'd like to describe a decision I made at the end of my first year at university, when I switched from accounting, which I'd chosen mainly to please my parents, to graphic design.\n\nIt was definitely a risk. Accounting is seen as a safe, stable career in Vietnam, and my parents were genuinely worried that I'd struggle to find a job as a designer. On top of that, changing my course meant losing a year, because very few of my credits could be transferred, so I'd graduate later than all my friends.\n\nI'd been thinking about it for months, actually. I'd been doing design work for a student club in my spare time, and I noticed that I could spend six hours on a poster without even noticing the time, whereas an hour of accounting homework felt like a whole day. In the end, I made a deal with my parents: if my grades in the first semester of design weren't good, I'd go back to accounting.\n\nAs it turned out, I didn't need to. The first few months were hard, because my classmates were far more experienced than I was, but I worked incredibly hard and finished the year near the top of the class. Last summer I got an internship at a small agency in Hà Nội, and they've offered me a part-time job when I graduate.\n\nThe main reason I'm glad I did it is that I now get up every morning looking forward to my work, which I don't think would have happened if I'd stayed. And, interestingly, my parents are now my biggest fans. My mother shows my designs to everyone she meets!",
+    longTurn: {
+      task: "Your pictures show people taking risks. Look at two of the pictures.",
+      question: "Why might the people have decided to take these risks? What might they gain or lose?",
+      partner: "Which of these risks would you be most willing to take? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some risks that young people might take, and a question for you to discuss.",
+      question: "How worthwhile are these risks for young people?",
+      prompts: ["starting a business", "studying abroad", "changing career", "taking part in extreme sports", "leaving university to travel"],
+      decide: "Which risk is most likely to pay off in the long run?",
+    },
+    model: {
+      band: "C1 Advanced: a strong answer (Grade A)",
+      text:
+        "I'll talk about the café owners and the man starting a degree. The friends opening the café have probably taken a significant financial risk, perhaps using their savings or borrowing money. They might have decided to do it because they wanted to work for themselves, and the pride on their faces suggests it's something they've dreamt about for years. What they could lose is obvious: most new cafés close within a few years.\n\nThe man's risk is a different kind. It's less about money than about leaving a secure career to start again in a new field, in a room full of people half his age. He's probably gained a sense of purpose, but he's also lost several years of earnings, and he may find it hard to compete for jobs with younger graduates.\n\nOf the two, I'd say his is the more calculated risk. The café depends on factors the friends can't control, whereas his success depends largely on his own effort.",
+    },
+    part4: [
       "Why are some people more willing to take risks than others?",
       "Should schools encourage children to take more risks? Why or why not?",
       "Do you think societies today are too cautious about new technology?",
     ],
     phrases: [
-      "It was definitely a risk.",
-      "On top of that, …",
-      "In the end, I made a deal with …",
-      "As it turned out, I didn't need to.",
-      "The main reason I'm glad I did it is that …",
-      "…, which I don't think would have happened if I'd …",
+      "a significant financial risk",
+      "It's less about money than about …",
+      "a room full of people half his age",
+      "the more calculated risk",
+      "depends largely on his own effort",
+      "As it turned out, …",
+      "Not necessarily. Think about …",
+      "So, all things considered, …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing mock · Task 1 (20 minutes)",
-        task: 1,
-        prompt:
-          "You should spend about 20 minutes on this task. The table below gives information about start-ups in five sectors that were supported by a regional innovation fund between 2015 and 2019 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Start-ups supported by a regional innovation fund, 2015–2019",
-          head: ["Sector", "Start-ups funded", "Average investment (US$ thousands)", "Still operating after 5 years (%)"],
-          rows: [
-            ["Agricultural technology", "42", "180", "55"],
-            ["Education technology", "65", "90", "31"],
-            ["Health technology", "28", "320", "64"],
-            ["Clean energy", "19", "450", "47"],
-            ["Online retail", "86", "60", "22"],
-          ],
-        },
-        target: "170–200 words in 20 minutes (the test asks for at least 150)",
-        plan: [
-          { role: "Intro (2 min)", idea: "Paraphrase the three measures", develop: ["how many were funded, average investment, survival after five years"] },
-          { role: "Overview (3 min)", idea: "The relationships between the columns", develop: ["more firms → smaller investment each", "larger investment → generally higher survival", "online retail and health technology = the extremes"] },
-          { role: "Body 1 (6 min)", idea: "Many firms, small sums, low survival", develop: ["online retail 86 / $60,000 / 22%", "education technology 65 / $90,000 / 31%"] },
-          { role: "Body 2 (6 min) + check (3 min)", idea: "Few firms, large sums; the exception", develop: ["health 28 / $320,000 / 64% (highest)", "agriculture 42 / $180,000 / 55%", "clean energy 19 / $450,000 but only 47%"] },
-        ],
-        model:
-          "The table provides information about start-ups in five sectors supported by a regional innovation fund from 2015 to 2019, showing how many were funded, the average investment each received and the proportion still operating five years later.\n\nOverall, the more firms a sector had, the smaller the average investment each received, and sectors with larger investments generally had higher survival rates. Online retail and health technology represent the two extremes, while clean energy does not fit the general pattern.\n\nOnline retail accounted for the most start-ups, at 86, yet each received an average of only US$60,000, and just 22% survived five years. Education technology followed a similar but less extreme pattern, with 65 firms, average funding of US$90,000 and a survival rate of 31%.\n\nAt the other end of the scale, the 28 health technology firms received US$320,000 each on average, and 64% were still operating, the highest proportion in the table. Agricultural technology also performed well, with 55% of its 42 start-ups surviving on investments of US$180,000. Clean energy was the exception: although its 19 firms received the largest sums (US$450,000), fewer than half (47%) survived.",
-        trap:
-          "Exam tip: with three different measures, do not describe the table row by row. Find the relationships between the columns for your overview, then group the sectors that behave in the same way. Leave three minutes to check every figure against the table.",
-      },
-      {
-        label: "Writing mock · Task 2 (40 minutes)",
+        label: "Writing mock · C1 Advanced Part 1 (essay, 45 minutes)",
         task: 2,
         prompt:
-          "You should spend about 40 minutes on this task. Write about the following topic: Governments should fund scientific research only when it is likely to produce clear practical benefits. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "270–320 words in 40 minutes (the test asks for at least 250)",
+          "Allow about 45 minutes for this task, as in the exam.\n\nYour class has attended a panel discussion on the risks young people take. You have made the notes below.\n\nWhich risks are most worth taking for young people?",
+        notes: ["starting a business", "studying abroad", "changing career"],
+        opinions: [
+          "Failing at 25 teaches you more than succeeding at 45.",
+          "A few years abroad change the way you see everything.",
+          "It's better to change direction early than to regret it later.",
+        ],
+        instruction:
+          "Write an essay discussing two of the risks in your notes. You should explain which risk you think is more worth taking, giving reasons in support of your answer.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+        target: "Write your essay in 220–260 words in an appropriate style.",
         plan: [
-          { role: "Introduction (5 min planning + 3 min writing)", idea: "Paraphrase + clear position", develop: ["understandable pressure on budgets", "largely disagree: usefulness cannot be predicted"] },
-          { role: "Body 1: concession", idea: "When practical research should come first", develop: ["urgent needs: floods, shortage of doctors", "taxpayers expect results"] },
-          { role: "Body 2: main argument", idea: "We cannot know in advance what will be useful", develop: ["light, cells, codes → medicine, communications, computing", "companies already fund short-term research"] },
-          { role: "Body 3 and conclusion (+ 4 min checking)", idea: "A balanced portfolio", develop: ["most money for pressing problems, a protected share for curiosity", "calculated risk = investment"] },
+          { role: "Intro", idea: "Risk as investment; business and studying abroad", develop: [] },
+          { role: "Risk 1", idea: "Starting a business", develop: ["high chance of failure; failure itself teaches"] },
+          { role: "Risk 2", idea: "Studying abroad", develop: ["cost and loneliness; lifelong benefits"] },
+          { role: "Which more worth it", idea: "Studying abroad", develop: ["lower risk of total loss, benefits in every field"] },
+          { role: "Conclusion", idea: "Cohesion: refer back to the opening", develop: [] },
         ],
         model:
-          "Faced with limited budgets and urgent social needs, many governments are under pressure to justify all their spending on science. Some people therefore want public research funding restricted to projects with obvious practical benefits. However, I largely disagree with this view, since some of the most valuable discoveries have come from research whose usefulness could not have been predicted.\n\nAdmittedly, there is a strong case for putting applied research first in some areas. A country facing rising sea levels or a shortage of doctors has good reason to fund work on flood defences or medical training before it funds abstract theory. Taxpayers, after all, are entitled to expect that much of their money will improve their lives within a reasonable time.\n\nNevertheless, a policy of funding only useful research rests on the assumption that we can identify in advance which research will prove useful, and history suggests that we cannot. Studies of the behaviour of light, the structure of cells or the mathematics of codes were once regarded as purely academic; their applications in medicine, communications and computing emerged decades later. Had funding depended on immediate benefits, much of this work would never have taken place. Moreover, private companies already invest heavily in research with short-term commercial returns. If governments did the same, nobody would support the long-term, high-risk work on which future innovation depends.\n\nThe most sensible approach, in my view, is a balanced portfolio. Governments should certainly devote a substantial share of their science budgets to pressing practical problems, but they should also protect a portion for curiosity-driven research, accepting that much of it will fail and that a small part may transform the world.\n\nIn conclusion, while practical benefits are an important consideration, making them the only condition for funding would be short-sighted. Taking calculated risks with public money is not wasteful; it is an investment in discoveries that nobody can yet imagine.",
-        trap:
-          "Exam tip: spend the first five minutes planning, state your position in the introduction, and keep it the same to the end. A concession paragraph (Admittedly, …) shows a qualified view, but your main argument must be stronger and longer. Leave four minutes to check grammar and spelling.",
+          "Young people are often advised to play it safe: to find a stable job and avoid unnecessary risks. Yet some risks, taken at the right age, can be among the best investments a person ever makes. Two that are frequently discussed are starting a business and studying abroad.\n\nStarting a business is undoubtedly the riskier of the two. A large proportion of new businesses fail within their first few years, and a young founder may lose not only their own savings but money borrowed from family. Nevertheless, there is a strong argument that failure at twenty-five is far less damaging than failure later in life. A young person usually has fewer responsibilities, and the lessons learned from running a business, however briefly, can be invaluable in any future career.\n\nStudying abroad involves a different kind of risk. The financial cost is considerable, and many students experience loneliness and culture shock, particularly in their first year. However, the rewards extend well beyond a qualification. Living in another culture forces people to become independent, to communicate across differences and to question assumptions they had never noticed.\n\nWeighing the two, I believe studying abroad is more worth taking. Its potential benefits are similar in value, but the chance of losing everything is far smaller, and the skills it develops are useful in almost any field, including business. Indeed, it may well be the best preparation for the other risk. The safest advice, then, is not to avoid risk altogether, but to choose the risks that are most likely to pay off.",
+        trap: "In the exam you have 1 hour 30 minutes for both parts. Plan for five minutes before you write, and leave five minutes at the end to check your work.",
+      },
+      {
+        label: "Writing mock · C1 Advanced Part 2 (letter, 45 minutes)",
+        task: 2,
+        prompt:
+          "Allow about 45 minutes for this task, as in the exam.\n\nA youth organisation is offering grants to young people who want to start a social project in their community. You have decided to apply. Write a letter to the organisation. In your letter, you should describe your project, explain why it is needed, and say how you would use the money.\n\nWrite your letter.",
+        target: "Write your answer in 220–260 words in an appropriate style.",
+        plan: [
+          { role: "Opening", idea: "Dear Sir or Madam; reason for writing", develop: [] },
+          { role: "The project", idea: "Repair café", develop: ["monthly; volunteers fix appliances and bikes"] },
+          { role: "Why it is needed", idea: "Evidence", develop: ["waste, cost; older neighbours with skills"] },
+          { role: "The money", idea: "Breakdown", develop: ["tools, room rent, publicity"] },
+          { role: "Close", idea: "Yours faithfully", develop: [] },
+        ],
+        model:
+          "Dear Sir or Madam,\n\nI am writing to apply for one of your community grants in order to set up a repair café in my neighbourhood in Đà Nẵng.\n\nThe idea is simple. Once a month, residents would be able to bring broken household items, such as fans, rice cookers, clothes and bicycles, to a community hall, where volunteers would repair them free of charge. Visitors would be encouraged to watch and learn, so that they could carry out simple repairs themselves in future.\n\nI believe the project is genuinely needed. At present, many families throw away items that could easily be fixed, partly because repair shops have become scarce and partly because a new appliance often seems cheaper than a repair. This creates a considerable amount of waste. At the same time, our neighbourhood has a number of retired residents with excellent practical skills, several of whom have already offered to volunteer. The café would therefore bring different generations together as well as reducing waste.\n\nThe grant would be used in three ways. Approximately half would buy a basic set of tools and spare parts. A further third would cover the rent of the community hall for the first year, and the remainder would pay for posters and a simple website to publicise the events.\n\nI would be happy to provide further details or a full budget if required. Thank you for considering my application.\n\nYours faithfully,\nLê Thu Hà",
       },
     ],
   },
@@ -387,7 +390,7 @@ export const C1_12: CourseUnit = {
     sentences: [
       "The question for any organisation is not whether to take risks, but which ones, how large, and what it will do when they go wrong.",
       "A new product doesn't only have to be safe; people have to feel that it's safe",
-      "Taking calculated risks with public money is not wasteful; it is an investment in discoveries that nobody can yet imagine.",
+      "The safest advice, then, is not to avoid risk altogether, but to choose the risks that are most likely to pay off.",
     ],
   },
 
@@ -408,5 +411,5 @@ export const C1_12: CourseUnit = {
   ],
 
   vnTip:
-    "Hãy làm bài thi thử đúng giờ: Reading 20 phút một bài, Writing Task 1 20 phút, Task 2 40 phút. Khi viết, người Việt hay lặp lại danh từ (the company… the company…). Hãy thay bằng This/Such + danh từ tóm tắt (This decision, Such caution) hoặc lược bỏ (most did not). Sau mỗi bài thi thử, ghi lại 3 lỗi lớn nhất và luyện riêng 3 lỗi đó trong tuần sau.",
+    "Hãy làm bài thi thử đúng giờ: Reading 20 phút một bài, Writing mỗi phần khoảng 45 phút (Part 1 bài luận, Part 2 bài viết theo thể loại). Khi viết, người Việt hay lặp lại danh từ (the company… the company…). Hãy thay bằng This/Such + danh từ tóm tắt (This decision, Such caution) hoặc lược bỏ (most did not). Sau mỗi bài thi thử, ghi lại 3 lỗi lớn nhất và luyện riêng 3 lỗi đó trong tuần sau.",
 };

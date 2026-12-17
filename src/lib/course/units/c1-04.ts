@@ -8,14 +8,14 @@ export const C1_04: CourseUnit = {
   title: "The global economy",
   theme: "Economics",
   topic: "work",
-  ielts: "Reading: summary completion",
+  ielts: "C1 Advanced Writing: essay and letter; C1 Advanced Speaking: long turn and collaborative task; IELTS Reading: summary completion",
   goals: [
     "read a long article about global value chains and complete a summary of it",
     "hedge and boost claims precisely (tend to, may well, arguably, undoubtedly)",
     "follow a seminar in which a tutor helps students report research findings carefully",
     "use a fall-rise tone to sound tentative and a fall to sound certain",
-    "talk about a product made abroad and discuss why people choose foreign brands",
-    "write a Task 1 report on changing export data and a Task 2 essay with carefully hedged arguments",
+    "compare pictures of the global economy, and discuss with a partner how trade changes people's lives (C1 Advanced Speaking)",
+    "write a C1 Advanced essay with carefully hedged arguments on globalisation and a letter to a magazine about buying local",
   ],
 
   warmup: {
@@ -272,87 +272,93 @@ export const C1_04: CourseUnit = {
   },
 
   speaking: {
+    exam: "C1 Advanced",
     part1: [
       "Do you prefer to buy local products or foreign ones? Why?",
       "Do you ever check where the things you buy were made?",
       "What products is your country famous for?",
       "Have you ever bought anything from a shop in another country, online or in person?",
     ],
-    card: {
-      cue: "Describe a product you use every day that was made abroad.",
-      points: ["what the product is", "where it was made and how you got it", "what you use it for"],
-      explain: "and explain why you chose it rather than a similar local product.",
-    },
-    notes: [
-      "laptop, 3 years old, present from parents",
-      "label: assembled in China; parts probably from Korea, Japan",
-      "use: study, IELTS practice, editing videos",
-      "chose: battery life, reliability; fewer local options",
-      "realised: one product, many countries",
+    pictures: [
+      "Hundreds of containers are being loaded onto a huge cargo ship at a modern port at night.",
+      "Workers in a large factory are assembling smartphones on a long production line.",
+      "A woman is selling handmade baskets to tourists at a small stall in a village craft market.",
     ],
-    model: {
-      band: "around Band 8",
-      text:
-        "The product I'd like to talk about is my laptop, which I've had for about three years now. My parents gave it to me when I started university, and to be honest, I'm not sure how I'd manage without it.\n\nAs for where it was made, that turned out to be a surprisingly complicated question. The brand is foreign, and the label on the bottom says it was assembled in China. But when I looked into it for an economics assignment, I discovered that the screen was probably made in Korea and some of the chips in Japan, so in a sense it's been made almost everywhere. I found that quite eye-opening, actually.\n\nI use it for pretty much everything: writing assignments, doing IELTS practice tests, and editing short videos for my university's English club, which tends to take up most of my weekends.\n\nThe reason I chose it over a local alternative is mainly practical. I needed something with a long battery life, because I often work in cafés where it's hard to find a socket, and this model had a good reputation for reliability. Vietnamese companies have started making laptops, which is great, but when I was buying, there didn't seem to be many local models with the specifications I needed. I suspect that may well change in the next few years, though.\n\nWhat I find interesting, looking back, is that my laptop is a sort of small example of the global economy. A single object I use every day depends on factories and engineers in several different countries, and most of the time, I don't give that a moment's thought.",
+    longTurn: {
+      task: "Your pictures show different parts of the global economy. Look at two of the pictures.",
+      question: "How might these people's work be affected by global trade? What might the future hold for them?",
+      partner: "Which of these jobs do you think is most secure? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some effects that global trade can have on a country, and a question for you to discuss.",
+      question: "How do these effects of global trade change people's lives?",
+      prompts: ["cheaper products", "factory jobs", "competition for small businesses", "foreign brands", "pollution from transport"],
+      decide: "Which effect has the greatest impact on ordinary families?",
+    },
+    model: {
+      band: "C1 Advanced: a strong answer (Grade A)",
+      text:
+        "I'd like to talk about the factory workers and the woman selling baskets. The factory workers almost certainly owe their jobs to global trade. The phones they're assembling will probably be sold all over the world, so their income depends on demand in countries they may never visit. That's arguably a good thing, since factory wages are often considerably higher than in farming, but it also makes them vulnerable. If the company moves production somewhere cheaper, they could lose their jobs almost overnight.\n\nThe basket seller is affected in a less direct way. Global tourism brings her customers, but she's also competing with cheap imported souvenirs that look similar at first glance.\n\nAs for the future, I suspect the factory workers face the greater uncertainty, because assembly work is likely to be automated. The basket seller's products, on the other hand, can't really be copied, so if she can sell online, her future might well be brighter than it looks.",
+    },
+    part4: [
       "Why do many people prefer foreign brands to local ones?",
       "What are the advantages and disadvantages for a country of making products for foreign companies?",
       "Do you think the world economy will become more or less connected in the future?",
     ],
     phrases: [
-      "As for where it was made, …",
-      "That turned out to be a surprisingly complicated question.",
-      "In a sense, …",
-      "The reason I chose it over … is mainly …",
-      "I suspect that may well change …",
-      "What I find interesting, looking back, is that …",
+      "almost certainly owe their jobs to …",
+      "That's arguably a good thing, since …",
+      "it also makes them vulnerable",
+      "I suspect … face the greater uncertainty",
+      "might well be brighter than it looks",
+      "To some extent, yes, but …",
+      "I'd be inclined to say …",
+      "Shall we settle on …?",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (change over time)",
-        task: 1,
-        prompt:
-          "The table below shows the value of four groups of exports from a coastal province between 2010 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Value of exports by product group, 2010–2025 (US$ million)",
-          head: ["Product group", "2010", "2015", "2020", "2025"],
-          rows: [
-            ["Electronics", "420", "1,150", "2,380", "3,600"],
-            ["Textiles and clothing", "980", "1,260", "1,410", "1,450"],
-            ["Seafood", "610", "690", "640", "720"],
-            ["Coffee and tea", "150", "180", "260", "390"],
-          ],
-        },
-        target: "170–200 words",
-        plan: [
-          { role: "Intro", idea: "Paraphrase the prompt", develop: ["four groups of exports, one province, 2010–2025"] },
-          { role: "Overview", idea: "All rose; electronics grew fastest and became the leading export", develop: ["replaced textiles and clothing at the top"] },
-          { role: "Body 1", idea: "The two biggest groups", develop: ["2010: textiles 980 vs electronics 420", "electronics 1,150 → 3,600, more than eight times", "textiles levelled off: 1,410 → 1,450"] },
-          { role: "Body 2", idea: "The two smaller groups", develop: ["seafood fluctuated: 610, 690, 640, 720", "coffee and tea rose steadily: 150 → 390 (+160%)"] },
-        ],
-        model:
-          "The table shows the value of four categories of exports from a coastal province between 2010 and 2025.\n\nOverall, all four product groups were worth more at the end of the period than at the beginning, but electronics grew far faster than the others and replaced textiles and clothing as the province's leading export.\n\nIn 2010, textiles and clothing were the most valuable category, at US$980 million, more than double the figure for electronics (US$420 million). Over the following fifteen years, however, electronics exports rose dramatically, almost tripling to US$1,150 million by 2015 and reaching US$3,600 million in 2025, more than eight times their initial value. Textiles and clothing also grew, but at a much slower rate, and the figure levelled off after 2020, moving only from US$1,410 million to US$1,450 million.\n\nThe two smaller categories showed contrasting patterns. Seafood exports fluctuated, rising from US$610 million to US$690 million in 2015, dipping to US$640 million in 2020 and then recovering to US$720 million. Coffee and tea, the smallest group throughout, increased steadily from US$150 million to US$390 million, a rise of 160%.",
-        trap: "Check your calculations. If you write \"almost tripled\" or \"a rise of 160%\", work it out from the table first. A wrong calculation counts as an inaccurate figure.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (opinion, with hedging)",
+        label: "Writing 1 · C1 Advanced Part 1 (essay)",
         task: 2,
         prompt:
-          "Some people believe that globalisation has brought developing countries more benefits than problems. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "270–320 words",
+          "Your class has attended a panel discussion on globalisation and developing countries. You have made the notes below.\n\nWhich effects of globalisation matter most for a developing country?",
+        notes: ["new jobs", "local businesses", "the environment"],
+        opinions: [
+          "Factory jobs have lifted millions of families out of poverty.",
+          "Small local firms can't compete with global brands.",
+          "Rich countries have moved their pollution to poorer ones.",
+        ],
+        instruction:
+          "Write an essay discussing two of the effects in your notes. You should explain which effect you think matters more, giving reasons in support of your answer.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+        target: "Write your essay in 220–260 words in an appropriate style.",
         plan: [
-          { role: "Intro", idea: "Agree on balance; benefits arguably unequal", develop: ["On balance, I agree … although …"] },
-          { role: "Body 1", idea: "Benefits (boost where the evidence is strong)", develop: ["jobs that tend to pay more than farm work", "export earnings → infrastructure", "learning from foreign partners may well matter more"] },
-          { role: "Body 2", idea: "Problems (hedge carefully)", develop: ["low-value stages; profit appears to be made elsewhere", "vulnerable to falls in demand", "it could be argued … weak environmental standards"] },
-          { role: "Body 3 + conclusion", idea: "Improve participation, do not withdraw", develop: ["education and research are likely to help", "beneficial overall, provided that …"] },
+          { role: "Intro", idea: "Mixed effects; jobs and environment", develop: [] },
+          { role: "Effect 1", idea: "Jobs, with boosting", develop: ["undoubtedly the clearest benefit; wages above farming"] },
+          { role: "Effect 2", idea: "Environment, with hedging", develop: ["polluting industries tend to move; damage may be lasting"] },
+          { role: "Which matters more", idea: "Jobs, if environmental rules are enforced", develop: [] },
+          { role: "Conclusion", idea: "Growth that does not destroy the land and water", develop: [] },
         ],
         model:
-          "It is often claimed that developing countries have gained more than they have lost from globalisation. On balance, I agree with this view, although the benefits have arguably been shared less evenly than its strongest supporters suggest.\n\nThere is little doubt that integration into the world economy has raised living standards in many developing countries. Foreign investment in manufacturing has created millions of jobs, and these tend to pay more than the agricultural work they replace. Vietnam is a clear example: factories producing electronics and clothing have drawn workers from rural areas, and export earnings have helped to finance roads, ports and schools. Access to global markets has also given local firms the chance to learn from foreign partners, which may well prove even more valuable in the long term than the jobs themselves.\n\nNevertheless, the gains have not been distributed equally. Developing countries often carry out the lowest-value stages of production, such as assembly, while design, branding and marketing, where most of the profit appears to be made, remain elsewhere. In addition, workers in export industries can be vulnerable to sudden changes in demand, and when orders fall, factories may close with little warning. It could also be argued that intense competition for foreign investment sometimes leads to weak environmental standards.\n\nThese drawbacks are serious, but they seem to me to be reasons to improve the way countries take part in the global economy rather than to withdraw from it. Investment in education and research, for instance, is likely to help local firms move into more profitable activities.\n\nIn conclusion, I believe that globalisation has, overall, benefited developing countries, provided that they use the opportunities it offers to move beyond low-value work.",
-        trap: "Do not hedge every sentence, or your essay will sound as if you have no opinion. Boost the points with strong evidence, hedge the uncertain ones, and keep your overall position clear.",
+          "Globalisation has transformed the economies of many developing countries, although its effects are far from uniformly positive. Two of the most significant are the creation of new jobs and the impact on the environment.\n\nThe arrival of foreign manufacturers has undoubtedly created millions of jobs. In Việt Nam, for example, electronics and clothing factories now employ large numbers of people who would otherwise have depended on small-scale farming, and their wages, while modest by global standards, are generally considerably higher. These incomes allow families to educate their children and, arguably, have done more to reduce poverty than any aid programme.\n\nThe environmental effects are harder to measure but potentially more lasting. There is some evidence that polluting industries tend to move to countries where regulations are weaker or less strictly enforced. Rivers near industrial zones have, in some cases, become seriously contaminated, and the costs of cleaning them may eventually outweigh part of the economic gains.\n\nOn balance, I would argue that jobs matter more, because for a family living in poverty, a regular wage changes almost every aspect of life. However, this conclusion depends on an important condition. If environmental damage is allowed to continue unchecked, it will gradually undermine the health of the very workers whom globalisation was supposed to benefit. Developing countries should therefore welcome foreign investment while insisting, firmly, that it meets proper environmental standards.",
+        trap: "Hedging (\"arguably\", \"there is some evidence that\") shows you weigh evidence, but your position must still be clear. End with a firm conclusion, not another hedge.",
+      },
+      {
+        label: "Writing 2 · C1 Advanced Part 2 (letter)",
+        task: 2,
+        prompt:
+          "You have read an article in an international business magazine which claimed that \"buying local is a luxury that most families cannot afford\". You decide to write a letter to the editor. In your letter, you should say how far you agree with the claim, describe the situation in your area, and suggest what could encourage people to buy local products.\n\nWrite your letter.",
+        target: "Write your answer in 220–260 words in an appropriate style.",
+        plan: [
+          { role: "Opening", idea: "Dear Editor; refer to the article", develop: [] },
+          { role: "How far I agree", idea: "Partly", develop: ["imported goods often cheaper; but local food at markets is not"] },
+          { role: "My area", idea: "Example", develop: ["Đà Lạt: vegetables, coffee, clothes"] },
+          { role: "Suggestions", idea: "Two ideas", develop: ["clear labels; online platform for small producers"] },
+          { role: "Close", idea: "Yours faithfully", develop: [] },
+        ],
+        model:
+          "Dear Editor,\n\nI am writing in response to your recent article, which claimed that buying local is a luxury that most families cannot afford. While I agree with some of its points, I believe the situation is considerably more complicated than the article suggested.\n\nIt is certainly true that many imported products are cheaper than locally made ones. Clothes and electronics from large international manufacturers benefit from enormous economies of scale, and few small producers can match their prices. For families on low incomes, it would be unreasonable to expect them to pay more simply out of principle.\n\nHowever, the same is not true of every product. In my region, near Đà Lạt, locally grown vegetables, fruit and coffee are generally cheaper at traditional markets than imported alternatives in supermarkets, and they are far fresher. The real obstacle is not price but convenience: busy families find it easier to buy everything in one place.\n\nIn my view, two measures could make a real difference. Firstly, clear labelling showing where a product was made would allow shoppers to make informed choices. Secondly, local authorities could support an online platform through which small producers could sell directly to customers, combining the convenience of a supermarket with the prices of a market.\n\nBuying local should not be a luxury, and with a little support, it need not be.\n\nYours faithfully,\nTrần Quốc Huy",
       },
     ],
   },

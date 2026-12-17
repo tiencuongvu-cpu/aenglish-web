@@ -5,6 +5,7 @@
 import { notFound } from "next/navigation";
 import CourseBook from "@/components/coursebook/CourseBook";
 import Workbook from "@/components/coursebook/Workbook";
+import TeacherBook from "@/components/coursebook/TeacherBook";
 import { RefBookPrint } from "@/components/coursebook/RefBooks";
 import { REF_INFO } from "@/lib/book/reference";
 import { bookName } from "@/lib/book/web";
@@ -33,6 +34,7 @@ export default async function CoursePrint({
   const { level } = await params;
   const { vn, book } = await searchParams;
   const homework = book === "homework";
+  const teacher = book === "teacher";
   if (level === "grammar" || level === "vocabulary") {
     const t = REF_INFO[level].title;
     const J0 = JSON.stringify;
@@ -48,10 +50,10 @@ export default async function CoursePrint({
   const L = level.toUpperCase();
   const units = COURSE_UNITS.filter((u) => u.level === L);
   const checks = COURSE_CHECKS.filter((c) => c.level === L);
-  const title = homework ? `${bookName(L)} · Homework` : bookName(L);
+  const title = homework ? `${bookName(L)} · Homework` : teacher ? `${bookName(L)} · Teacher's book` : bookName(L);
   const J = JSON.stringify;
   const heads = [
-    { name: pageName("intro"), left: homework ? "How to use this homework book" : "How to use this book", right: title },
+    { name: pageName("intro"), left: homework ? "How to use this homework book" : teacher ? "How to use this teacher's book" : "How to use this book", right: title },
     {
       name: pageName("appx"),
       left: "Audio scripts and answer key",
@@ -59,12 +61,12 @@ export default async function CoursePrint({
     },
     { name: pageName("plan"), left: "Your homework plan", right: title },
     ...units.map((u) => ({
-      name: pageName((homework ? "hw" : "") + u.code.toLowerCase()),
+      name: pageName((homework ? "hw" : teacher ? "tg" : "") + u.code.toLowerCase()),
       left: `Unit ${u.no} · ${u.theme}`,
       right: `${u.code} · ${u.title}`,
     })),
     ...checks.map((c) => ({
-      name: pageName((homework ? "hw" : "") + c.code.toLowerCase()),
+      name: pageName((homework ? "hw" : teacher ? "tg" : "") + c.code.toLowerCase()),
       left: c.covers,
       right: `${c.code} · ${c.title}`,
     })),
@@ -78,7 +80,9 @@ export default async function CoursePrint({
   return (
     <div className="bk-root">
       <style dangerouslySetInnerHTML={{ __html: css }} />
-      {homework ? (
+      {teacher ? (
+        <TeacherBook level={L} units={units} checks={checks} />
+      ) : homework ? (
         <Workbook level={L} units={units} checks={checks} vn={vn !== "0"} />
       ) : (
         <CourseBook level={L} units={units} checks={checks} vn={vn !== "0"} />

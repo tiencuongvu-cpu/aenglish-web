@@ -74,7 +74,7 @@ export const I8_08: CourseUnit = {
         instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
-            q: "11. What does Lindqvist suggest about the team that struggled during the trial?",
+            q: "What does Lindqvist suggest about the team that struggled during the trial?",
             options: [
               "Its members were unwilling to change their schedules.",
               "The kind of work it did made the new arrangement unsuitable.",
@@ -83,7 +83,7 @@ export const I8_08: CourseUnit = {
             answer: 1,
           },
           {
-            q: "12. Why does Dr Asante mention nurses?",
+            q: "Why does Dr Asante mention nurses?",
             options: [
               "to show that some jobs cannot reduce hours without extra staff",
               "to argue that nurses suffer most from presenteeism",
@@ -92,7 +92,7 @@ export const I8_08: CourseUnit = {
             answer: 0,
           },
           {
-            q: "13. According to the passage, why do many wellbeing programmes have little effect?",
+            q: "According to the passage, why do many wellbeing programmes have little effect?",
             options: [
               "Most employees never use them.",
               "They are too cheap to be run properly.",
@@ -265,11 +265,11 @@ export const I8_08: CourseUnit = {
         title: "IELTS Listening Part 3: Multiple choice",
         instruction: "Choose the correct letter, A, B or C. Speakers often correct themselves or each other: wait for the final version.",
         items: [
-          { q: "1. Why does Minh want the presentation to take a clear position?", options: ["Their tutor said the best groups reach a conclusion.", "A list of pros and cons would take too long.", "Chloe has already made up her mind."], answer: 0 },
-          { q: "2. What does Minh say about claims that people are more productive at home?", options: ["They come mainly from employers.", "They are based largely on workers' own reports.", "They apply only to the banking sector."], answer: 1 },
-          { q: "3. According to the bank's report, recruitment costs fell by", options: ["a third.", "a half.", "a quarter."], answer: 2 },
-          { q: "4. What is Chloe's concern about the journal article on burnout?", options: ["Its data come from a period of full-time home working.", "It does not explain how burnout was measured.", "It focuses only on junior employees."], answer: 0 },
-          { q: "5. What conclusion do the students finally agree on?", options: ["The disadvantages are greater for employers.", "The advantages win, but only under certain conditions.", "The evidence is too weak to reach a conclusion."], answer: 1 },
+          { q: "Why does Minh want the presentation to take a clear position?", options: ["Their tutor said the best groups reach a conclusion.", "A list of pros and cons would take too long.", "Chloe has already made up her mind."], answer: 0 },
+          { q: "What does Minh say about claims that people are more productive at home?", options: ["They come mainly from employers.", "They are based largely on workers' own reports.", "They apply only to the banking sector."], answer: 1 },
+          { q: "According to the bank's report, recruitment costs fell by", options: ["a third.", "a half.", "a quarter."], answer: 2 },
+          { q: "According to Minh, the clearest benefit of hybrid working for employers is", options: ["higher productivity.", "keeping their staff.", "lower office costs."], answer: 1 },
+          { q: "What is Chloe's concern about the journal article on burnout?", options: ["Its data come from a period of full-time home working.", "It does not explain how burnout was measured.", "It focuses only on junior employees."], answer: 0 },
         ],
       },
       {
@@ -277,14 +277,15 @@ export const I8_08: CourseUnit = {
         title: "IELTS Listening Part 3: Matching",
         instruction: "What do the students decide to do with each source? Choose the correct letter, A–F. There are more options than you need.",
         items: [
-          { q: "6. the journal article on burnout", options: ["A use it as their main evidence", "B use it, but explain its context", "C mention it only as an example", "D treat it with caution because of possible bias", "E leave it out because of time", "F replace it with a newer source"], answer: 1 },
-          { q: "7. the government survey", options: ["A use it as their main evidence", "B use it, but explain its context", "C mention it only as an example", "D treat it with caution because of possible bias", "E leave it out because of time", "F replace it with a newer source"], answer: 0 },
-          { q: "8. the podcast interview", options: ["A use it as their main evidence", "B use it, but explain its context", "C mention it only as an example", "D treat it with caution because of possible bias", "E leave it out because of time", "F replace it with a newer source"], answer: 2 },
-          { q: "9. the newspaper article on pay", options: ["A use it as their main evidence", "B use it, but explain its context", "C mention it only as an example", "D treat it with caution because of possible bias", "E leave it out because of time", "F replace it with a newer source"], answer: 4 },
-          { q: "10. the bank's own report", options: ["A use it as their main evidence", "B use it, but explain its context", "C mention it only as an example", "D treat it with caution because of possible bias", "E leave it out because of time", "F replace it with a newer source"], answer: 3 },
+          { q: "the journal article on burnout", options: ["use it as their main evidence", "use it, but explain its context", "mention it only as an example", "treat it with caution because of possible bias", "leave it out because of time", "replace it with a newer source"], answer: 1 },
+          { q: "the government survey", options: ["use it as their main evidence", "use it, but explain its context", "mention it only as an example", "treat it with caution because of possible bias", "leave it out because of time", "replace it with a newer source"], answer: 0 },
+          { q: "the podcast interview", options: ["use it as their main evidence", "use it, but explain its context", "mention it only as an example", "treat it with caution because of possible bias", "leave it out because of time", "replace it with a newer source"], answer: 2 },
+          { q: "the newspaper article on pay", options: ["use it as their main evidence", "use it, but explain its context", "mention it only as an example", "treat it with caution because of possible bias", "leave it out because of time", "replace it with a newer source"], answer: 4 },
+          { q: "the bank's own report", options: ["use it as their main evidence", "use it, but explain its context", "mention it only as an example", "treat it with caution because of possible bias", "leave it out because of time", "replace it with a newer source"], answer: 3 },
         ],
       },
     ],
+    pause: 13,
   },
 
   pron: {

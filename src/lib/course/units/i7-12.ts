@@ -44,7 +44,7 @@ export const I7_12: CourseUnit = {
     tasks: [
       {
         kind: "tfng",
-        title: "Full practice · Reading Passage 3: Yes / No / Not Given (questions 1–5)",
+        title: "Full practice · Reading Passage 3: Yes / No / Not Given",
         instruction:
           "Timed practice: allow 20 minutes for the whole passage and all 13 questions. Skim it first (2–3 minutes) for the writer's argument: the first and last paragraphs usually state it. Then answer: do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN. Questions follow the order of the passage. Remember the course rule: NO needs a clear contradiction of the writer's view; NOT GIVEN means the writer says nothing on that exact point.",
         items: [
@@ -57,7 +57,7 @@ export const I7_12: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "Full practice · Reading Passage 3: Summary completion (questions 6–9)",
+        title: "Full practice · Reading Passage 3: Summary completion",
         instruction:
           "Complete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. Find the paragraph the summary comes from, then predict the type of word each gap needs before you look; copy the words exactly, with the same spelling.",
         items: [
@@ -69,14 +69,14 @@ export const I7_12: CourseUnit = {
       },
       {
         kind: "choice",
-        title: "Full practice · Reading Passage 3: Multiple choice (questions 10–13)",
+        title: "Full practice · Reading Passage 3: Multiple choice",
         instruction:
           "Choose the correct letter, A, B or C. Eliminate options that are true in the world but not stated, and options that use the passage's words with a different meaning. If time is short, guess: there is no penalty for a wrong answer.",
         items: [
-          { q: "10. What does the example of the bus services proposal illustrate?", options: ["Younger residents' preferences can lose out when they do not vote.", "Most residents prefer car parks to public transport.", "Surveys are a poor guide to what residents want."], answer: 0 },
-          { q: "11. What does the writer mean by 'nobody votes for a pipe'?", options: ["Residents do not understand engineering.", "Essential but invisible work rarely attracts votes.", "Water supply should be left to engineers."], answer: 1 },
-          { q: "12. The measures taken in the Vietnamese district show that", options: ["low participation cannot be solved.", "panels of residents are better than votes.", "good design can reduce some weaknesses of simple voting."], answer: 2 },
-          { q: "13. What is the writer's overall view of participatory budgeting?", options: ["It should gradually take over most spending decisions.", "It is a useful addition to representative government but not a replacement for it.", "It costs more than it achieves."], answer: 1 },
+          { q: "What does the example of the bus services proposal illustrate?", options: ["Younger residents' preferences can lose out when they do not vote.", "Most residents prefer car parks to public transport.", "Surveys are a poor guide to what residents want."], answer: 0 },
+          { q: "What does the writer mean by 'nobody votes for a pipe'?", options: ["Residents do not understand engineering.", "Essential but invisible work rarely attracts votes.", "Water supply should be left to engineers."], answer: 1 },
+          { q: "The measures taken in the Vietnamese district show that", options: ["low participation cannot be solved.", "panels of residents are better than votes.", "good design can reduce some weaknesses of simple voting."], answer: 2 },
+          { q: "What is the writer's overall view of participatory budgeting?", options: ["It should gradually take over most spending decisions.", "It is a useful addition to representative government but not a replacement for it.", "It costs more than it achieves."], answer: 1 },
         ],
       },
     ],
@@ -211,7 +211,7 @@ export const I7_12: CourseUnit = {
     tasks: [
       {
         kind: "gaps",
-        title: "Full practice · IELTS Listening Part 4: Note completion (questions 1–10)",
+        title: "Full practice · IELTS Listening Part 4: Note completion",
         instruction:
           "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer. Use the reading time to underline the headings and predict each answer. The lecturer will say several numbers and several categories, so wait for the one that matches the note exactly. If you miss an answer, leave it and move on to the next heading: never let one gap cost you three.",
         items: [

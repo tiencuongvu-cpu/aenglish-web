@@ -249,20 +249,23 @@ export const I7_03: CourseUnit = {
     ],
     tasks: [
       {
+        kind: "gaps",
+        title: "IELTS Listening Part 3: Note completion",
+        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        items: [
+          "Area of research chosen: [[health]]",
+          "Number of press releases analysed: [[sixty|60]]",
+          "Exaggeration type 1: saying that one thing [[causes]] another when the study found only a correlation",
+          "Releases with at least one exaggeration: roughly a [[third]]",
+          "Most common type of exaggeration: [[advice]] to readers",
+        ],
+      },
+      {
         kind: "choice",
         title: "IELTS Listening Part 3: Multiple choice",
         instruction:
           "Choose the correct letter, A, B or C. In Part 3, the first idea a speaker mentions is often rejected or changed by another speaker: wait until the speakers agree before you choose.",
         items: [
-          {
-            q: "Why did the students change the focus of their project?",
-            options: [
-              "The journal papers were too technical to analyse.",
-              "Comparing articles with journal papers would take too long.",
-              "Their tutor asked them to include Asian universities.",
-            ],
-            answer: 1,
-          },
           {
             q: "What does Dr Ellis say about the claim that journalists mostly copy exaggerations?",
             options: [
@@ -290,22 +293,28 @@ export const I7_03: CourseUnit = {
             ],
             answer: 1,
           },
-        ],
-      },
-      {
-        kind: "gaps",
-        title: "IELTS Listening Part 3: Note completion",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-        items: [
-          "Area of research chosen: [[health]]",
-          "Number of press releases analysed: [[sixty|60]]",
-          "Releases with at least one exaggeration: roughly a [[third]]",
-          "Most common type of exaggeration: [[advice]] to readers",
-          "Slides: no more than about [[thirty|30]] words each",
-          "Presentation: Friday the [[tenth|10th|10]], 2 pm",
+          {
+            q: "What does Dr Ellis say about the slides?",
+            options: [
+              "Twelve slides are too many.",
+              "They should not contain long paragraphs.",
+              "They need more charts.",
+            ],
+            answer: 1,
+          },
+          {
+            q: "Why has the date of the presentation changed?",
+            options: [
+              "Dr Ellis will be away on Thursday.",
+              "The room is needed for exams.",
+              "The students asked for more time.",
+            ],
+            answer: 1,
+          },
         ],
       },
     ],
+    pause: 9,
   },
 
   pron: {

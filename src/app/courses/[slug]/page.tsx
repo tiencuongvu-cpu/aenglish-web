@@ -4,6 +4,9 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import Price from "@/components/course/Price";
 import { getSettings } from "@/lib/content/settings";
+import CourseRoadmap from "@/components/course/CourseRoadmap";
+import { PASS_PCT } from "@/lib/course/certificate";
+import { courseRoadmap } from "@/lib/course/roadmap";
 import { COURSES, courseBySlug, courseColor, homeworkPerWeek, included, introHref, learnHref, schedule, SERIES_NAME, type DayKind } from "@/lib/course/catalogue";
 
 // No dynamicParams = false: with it, saving site text (revalidatePath of the layout) made these pages 404 until the next deploy. Unknown slugs still get notFound() below.
@@ -32,6 +35,8 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
   const test = weeks.find((w) => w.kind === "test")?.no;
   const next = c.next ? courseBySlug(c.next) : undefined;
   const hours = (c.classes * c.classMinutes) / 60;
+  const map = courseRoadmap(c.level);
+  const examWord = ["B2", "C1", "C2"].includes(c.level) ? "Exam" : "IELTS";
   const targets: [string, string][] = [
     ["IELTS", c.series === "ielts" ? c.plan.ielts : `${c.plan.ielts} by the end of the level`],
     ["Vocabulary", c.plan.newWords],
@@ -127,7 +132,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
             <div className="mt-6 overflow-x-auto rounded-2xl border border-line bg-white">
               <table className="w-full min-w-[720px] text-left text-sm">
                 <thead className="bg-paper-2 text-xs font-extrabold tracking-[0.08em] text-mute uppercase">
-                  <tr><th className="px-4 py-3">Unit</th><th className="px-4 py-3">Topic</th><th className="px-4 py-3">Grammar</th><th className="px-4 py-3">Skills and IELTS tasks</th></tr>
+                  <tr><th className="px-4 py-3">Unit</th><th className="px-4 py-3">Topic</th><th className="px-4 py-3">Grammar</th><th className="px-4 py-3">Skills and {examWord === "Exam" ? "exam" : "IELTS"} tasks</th></tr>
                 </thead>
                 <tbody>
                   {c.plan.units.map((u) => (
@@ -135,7 +140,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
                       <td className="px-4 py-3 font-display font-bold">{u.no}</td>
                       <td className="px-4 py-3"><b>{u.title}</b><br /><span className="text-ink-2">{u.theme}</span></td>
                       <td className="px-4 py-3 text-ink-2">{u.grammar}</td>
-                      <td className="px-4 py-3 text-ink-2">{c.series === "ielts" ? u.ielts : u.skills}{c.series === "core" && u.ielts ? <><br /><span className="text-mute">IELTS: {u.ielts}</span></> : null}</td>
+                      <td className="px-4 py-3 text-ink-2">{c.series === "ielts" ? u.ielts : u.skills}{c.series === "core" && u.ielts ? <><br /><span className="text-mute">{examWord}: {u.ielts}</span></> : null}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -146,6 +151,8 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
               <Link href={learnHref(c)} className="font-bold text-brand-600 underline">See the units</Link> (students on the course open them from there).
             </p>
           </section>
+
+          {map && <CourseRoadmap map={map} accent={col.solid} pass={PASS_PCT} title={`${c.name}: the route, stop by stop`} />}
 
           <section>
             <p className="eyebrow">Schedule</p>

@@ -13,6 +13,7 @@
  *   | a | b | c |            table row (first row = headings), e.g. for IELTS Writing Task 1
  *   **bold** and *italic*    inside any text
  *   @audio /path.mp3         an audio player (course units; the file is loaded only when played)
+ *   @visual {json}           a Writing Task 1 chart, process diagram or map (course units; one Visual as JSON)
  *   + Summary                a closed box that opens on a click; the lines below it are inside
  *                            (course units: listening scripts and model answers)
  */
@@ -34,6 +35,7 @@ export type Block =
   | { type: "gaps"; items: GapItem[] }
   | { type: "table"; head: string[]; rows: string[][] }
   | { type: "audio"; src: string }
+  | { type: "visual"; visual: import("./writing/types").Visual }
   | { type: "details"; summary: string; lines: string[] };
 
 function parseGapLine(line: string): GapItem {
@@ -86,6 +88,14 @@ export function parseLesson(body: string): Block[] {
     }
     if (first.startsWith("@audio ") && lines.length === 1) {
       blocks.push({ type: "audio", src: first.slice(7).trim() });
+      continue;
+    }
+    if (first.startsWith("@visual ") && lines.length === 1) {
+      try {
+        blocks.push({ type: "visual", visual: JSON.parse(first.slice(8)) });
+      } catch {
+        blocks.push({ type: "p", text: "(The chart could not be shown.)" });
+      }
       continue;
     }
     if (first.startsWith("+ ")) {

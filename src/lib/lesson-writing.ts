@@ -5,6 +5,7 @@
  * the boxes) and on the server (to find the prompt text: the server never trusts the browser's copy).
  */
 import type { Block } from "@/lib/lesson";
+import { visualText } from "@/lib/writing/visual-text";
 
 export type WritingPart = {
   part: string; // stable id inside one lesson, e.g. "ielts-task-1" or "write"
@@ -30,6 +31,8 @@ function blockText(b: Block): string {
       return b.items.map((x) => `- ${plain(x)}`).join("\n");
     case "table":
       return [b.head, ...b.rows].map((r) => r.map(plain).join(" | ")).join("\n");
+    case "visual":
+      return visualText(b.visual);
     default:
       return ""; // tips, vocab and exercises are not part of the task
   }

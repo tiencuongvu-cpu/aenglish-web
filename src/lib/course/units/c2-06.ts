@@ -8,14 +8,14 @@ export const C2_06: CourseUnit = {
   title: "Heritage and memory",
   theme: "History and culture",
   topic: "culture",
-  ielts: "Speaking Part 2 at Band 9: telling a vivid, well-shaped story with natural control",
+  ielts: "C2 Proficiency Writing: essay and review; C2 Proficiency Speaking: long turn and collaborative task",
   goals: [
     "read a feature article about heritage and memory and follow its argument, structure and style",
     "use narrative and rhetorical devices (inversion, participle clauses, groups of three, short sentences) for effect",
     "understand a talk by an oral historian and complete detailed notes",
     "use intonation, pausing and pace to tell a story that holds the listener",
-    "give a Band 9 Part 2 long turn about an object with a history",
-    "write a Task 1 report, a discussion essay and the opening of a feature article",
+    "discuss ways of connecting young people with the past, then speak for two minutes on a question card (C2 Proficiency Speaking)",
+    "write a C2 Proficiency essay on preserving historic buildings, a review of a museum or historic site and the opening of a feature article",
   ],
 
   warmup: {
@@ -135,7 +135,7 @@ export const C2_06: CourseUnit = {
       ["place adverbial + verb + subject (locative inversion)", "At the top, beneath a skylight furred with dust, sits a brass kettle.", "Leads the reader's eye through a scene and saves the important noun for the end. Only with verbs of place or movement: sit, stand, lie, come, appear."],
       ["participle clause at the start", "Climbing from room to room, visitors hear an old man describe queuing before dawn for bread", "Packs two actions into one sentence. The subject of the main clause must be the person doing the -ing action."],
       ["group of three (tricolon)", "what it values, what it fears and what it would rather forget", "Three parallel parts feel complete and memorable; the third is often the longest or most surprising."],
-      ["very short sentence or fragment after long ones", "Nothing else.", "A sudden change of rhythm creates emphasis. Use sparingly: once or twice in a piece, never in a Task 1 report."],
+      ["very short sentence or fragment after long ones", "Nothing else.", "A sudden change of rhythm creates emphasis. Use sparingly: once or twice in a piece, never in a formal report."],
     ],
     signals: {
       head: ["Opener", "Inversion pattern", "Example"],
@@ -280,88 +280,97 @@ export const C2_06: CourseUnit = {
   },
 
   speaking: {
+    exam: "C2 Proficiency",
     part1: [
       "Do you enjoy visiting museums or historical places? Why or why not?",
       "Is there a building in your hometown that is especially old or important?",
       "Do you keep things that remind you of the past, such as photographs or letters?",
       "Did you enjoy learning history at school?",
     ],
-    card: {
-      cue: "Describe an object that has been in your family for a long time.",
-      points: ["what the object is", "how your family came to have it", "where it is kept and whether it is still used"],
-      explain: "and explain why it is important to your family.",
-    },
-    notes: [
-      "grandfather's sewing machine, black, gold letters",
-      "bought second-hand 1960s, saved for two years",
-      "tailor's shop, Nam Định; made school uniforms",
-      "now: corner of parents' flat, Mum mends clothes",
-      "why: family's survival, grandfather's patience; mine one day",
+    pictures: [
+      "Workers are restoring the carved wooden roof of an old communal house in a village.",
+      "A bulldozer is demolishing a row of old shophouses to make way for a new road.",
+      "Schoolchildren are listening to a war veteran telling his story in a museum.",
+      "Tourists are taking selfies in front of a famous ancient temple, crowded together.",
+      "A young woman is scanning old family photographs to create a digital archive.",
     ],
-    model: {
-      band: "Band 9",
-      text:
-        "The object I'd like to talk about is my grandfather's sewing machine, which has been in our family for, I think, more than sixty years now. It's one of those old black machines with gold lettering on the side, most of which has worn away, and a treadle underneath that you push with your feet.\n\nThe story of how it came to us is one my grandmother loves telling. In the early sixties, my grandfather was working as a tailor's assistant in Nam Định, and he desperately wanted a machine of his own. A new one was completely out of reach, so he saved for nearly two years, and eventually bought this one second-hand from a tailor who was retiring. Apparently he carried it home on the back of a bicycle, which, given how heavy it is, I still find hard to believe.\n\nWith that machine, he opened a tiny shop and spent decades making school uniforms for half the neighbourhood. When I was little, I used to sit on the floor beside him, listening to that steady clatter, and I honestly thought it was the most important sound in the world.\n\nThese days, it lives in a corner of my parents' flat. It's not just for display, though. My mum still uses it to mend things, and every now and then I'll hear it start up in the evening and, just for a second, I'm about six again.\n\nAs for why it matters so much, I suppose it's because it isn't really a machine to us. It's the reason my father and his sisters could stay at school. It stands for my grandfather's patience, and for a kind of quiet, stubborn hard work that I'm not sure my generation always appreciates. My parents have already told me it'll be mine one day. I can't sew a button, to be honest, but I'll keep it. Not because it's valuable, but because, in a way, it's where our family story begins.",
+    collab: {
+      first: "What is gained and what is lost in each situation?",
+      task: "Now look at all the pictures. Imagine that a city is planning a campaign to encourage young people to take an interest in local history, and these pictures show possible approaches.",
+      question: "Talk together about how effective each approach might be in connecting young people with the past.",
+      decide: "decide which approach the campaign should focus on.",
     },
-    part3: [
+    longTurn: {
+      task: "Here is a card with a question for you to talk about. You can use the ideas on the card if you like.",
+      question: "Why is it important to preserve the past?",
+      ideas: ["identity", "tourism", "learning from mistakes"],
+      partner: "Is there anything from the past that should not be preserved?",
+    },
+    model: {
+      band: "C2 Proficiency: a strong answer (Grade A)",
+      text:
+        "I think preserving the past matters for reasons that go well beyond nostalgia, although I'd also argue that how we preserve it is at least as important as whether we do.\n\nThe most fundamental reason, for me, is identity. Old buildings, customs and stories are, in a sense, the memory of a community. Lose them, and people lose some of their understanding of who they are and where they've come from. You can see this in neighbourhoods where everything old has been cleared away: they may be cleaner and more convenient, but they often feel curiously placeless, as if they could be anywhere.\n\nTourism is the reason most often given, and it's certainly real, in that heritage sites bring in a great deal of money. But it's a double-edged sword. When a place is preserved mainly for visitors, it can turn into a kind of stage set, with the people who actually lived there pushed out by rising prices and souvenir shops. Preservation of that sort keeps the walls but loses the life.\n\nThen there's the question of learning from mistakes. Museums, memorials and the testimony of people who lived through difficult times remind us of what went wrong, and why. Not to remember them would be to risk repeating them, which is why I think uncomfortable history deserves preserving every bit as much as the parts we're proud of.\n\nSo in short, the past is worth protecting not as a relic to be admired from a distance, but as something that continues to shape how we live now.",
+    },
+    part4: [
       "Why do some people feel strongly attached to old objects, even when they have no financial value?",
       "Should governments spend public money protecting old buildings that few people visit?",
       "How might digital technology change the way future generations remember the past?",
     ],
     phrases: [
-      "The story of how it came to us is one my grandmother loves telling.",
-      "Apparently …, which, given …, I still find hard to believe.",
-      "When I was little, I used to …",
-      "Every now and then …, and, just for a second, …",
-      "As for why it matters so much, I suppose it's because …",
-      "Not because …, but because …",
+      "for reasons that go well beyond nostalgia",
+      "Lose them, and people lose …",
+      "they often feel curiously placeless",
+      "But it's a double-edged sword.",
+      "Preservation of that sort keeps the walls but loses the life.",
+      "Not to remember them would be to risk repeating them.",
+      "Where do you stand on …?",
+      "That's a fair point, though I'd add that …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the number of visitors to five heritage attractions in one province in 2014 and 2024, and the percentage of visitors in 2024 who came from abroad (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Visitors to five heritage attractions in one province (practice data)",
-          head: ["Attraction", "Visitors, 2014 (thousands)", "Visitors, 2024 (thousands)", "International visitors, 2024 (%)"],
-          rows: [
-            ["Temple complex", "420", "610", "35"],
-            ["Provincial history museum", "150", "95", "12"],
-            ["Craft village", "60", "230", "48"],
-            ["Citadel ruins", "210", "240", "20"],
-            ["Folk music centre", "35", "70", "30"],
-          ],
-        },
-        target: "170–200 words",
+        label: "Writing 1 · C2 Proficiency Part 1 (essay)",
+        task: 2,
+        prompt: "Read the two texts below on preserving historic buildings.",
+        texts: [
+          {
+            title: "Streets that remember",
+            text: "Historic buildings are more than attractive backdrops. They are physical evidence of how people lived, worked and worshipped, and once they are demolished, that evidence is lost for ever. A street of old shophouses tells a story that no textbook can, and it gives a city a character that visitors and residents alike value deeply. Public money spent on restoration is not a luxury but an investment, in a sense of identity and, very often, in a thriving local economy built on tourism and culture.",
+          },
+          {
+            title: "People before plaster",
+            text: "In cities where families still live in overcrowded, unsafe housing, spending large sums on restoring old buildings is difficult to justify. Many so-called heritage sites are preserved for the benefit of tourists, while the residents who gave them life are gradually priced out. The past deserves respect, but not at the expense of the present. Where funds are limited, the first duty of any government is to provide decent homes, schools and hospitals; history can be recorded in photographs, archives and museums.",
+          },
+        ],
+        instruction:
+          "Write an essay summarising and evaluating the key points from both texts. Use your own words throughout as far as possible, and include your own ideas in your answer.",
+        target: "Write your answer in 240–280 words.",
         plan: [
-          { role: "Intro", idea: "Paraphrase the two data sets", develop: ["visitor numbers at five attractions, 2014 and 2024", "share of international visitors in 2024"] },
-          { role: "Overview", idea: "Three key features", develop: ["temple: most visited in both years", "craft village: by far the fastest growth", "museum: the only fall, and the lowest foreign share"] },
-          { role: "Body 1", idea: "Visitor numbers", develop: ["temple 420 → 610", "craft village 60 → 230, almost fourfold; folk music doubled 35 → 70", "citadel modest rise 210 → 240; museum fell by over a third, 150 → 95"] },
-          { role: "Body 2", idea: "International share, 2024", develop: ["craft village 48% (almost half); temple 35%; folk music 30%", "citadel 20%; museum only 12%"] },
+          { role: "Intro", idea: "Heritage versus housing", develop: [] },
+          { role: "Text 1", idea: "Summarise and evaluate", develop: ["buildings as evidence, identity, tourism investment", "vivid; assumes tourism benefits residents"] },
+          { role: "Text 2", idea: "Summarise and evaluate", develop: ["urgent needs first; heritage gentrifies; archives instead", "morally strong; archives are a poor substitute"] },
+          { role: "Own view", idea: "Living heritage", develop: ["restore buildings people live and work in"] },
         ],
         model:
-          "The table shows how many people visited five heritage attractions in a province in 2014 and 2024, as well as the proportion of visitors in 2024 who were international.\n\nOverall, the temple complex remained the most popular attraction, while the craft village grew far faster than any other site. The provincial history museum was the only attraction to lose visitors, and it also drew the smallest share of foreign tourists.\n\nVisitor numbers at the temple complex rose from 420,000 to 610,000. The most dramatic growth, however, was at the craft village, where numbers almost quadrupled, from 60,000 to 230,000, and the folk music centre also doubled its total, from 35,000 to 70,000. The citadel ruins saw a more modest increase, from 210,000 to 240,000. By contrast, visits to the museum fell by more than a third, from 150,000 to 95,000.\n\nIn 2024, international tourists accounted for almost half of all visitors to the craft village (48%), and for 35% at the temple complex and 30% at the folk music centre. Their share was lower at the citadel (20%) and lowest of all at the museum, at just 12%.",
-        trap: "Do not explain the figures (for example, 'because foreigners love handicrafts'). The table gives no reasons, so a Band 9 report describes and compares only.",
+          "Few decisions about cities provoke stronger feelings than whether limited public money should be spent on old buildings or on meeting present needs, and the two texts take opposing sides in this debate.\n\nThe first text presents historic buildings as irreplaceable records of everyday life, arguing that their demolition destroys evidence that cannot be recovered. It further maintains that such buildings give cities their distinctive character, so that money spent on restoring them should be regarded as an investment in both identity and the local economy. This is an eloquent defence, yet it rests on the assumption that tourist income benefits the people who live in historic districts, which is by no means guaranteed.\n\nThe second text challenges exactly that assumption. Its author argues that, where many families lack adequate housing, large restoration budgets are hard to defend, particularly as heritage areas often become playgrounds for visitors from which original residents are gradually excluded. The text concludes that basic services must come first and that history can be adequately preserved through records and museums. The moral argument here is powerful; the claim that photographs can replace buildings, however, is far less convincing, since a street cannot be experienced in an archive.\n\nIn my view, the dilemma is partly a false one. The most successful heritage projects restore buildings that people continue to live and work in, rather than turning them into museums. If restoration funds were tied to keeping homes affordable and businesses local, a city could protect its past without sacrificing its present residents.",
+        trap: "Rhetorical devices belong in your conclusion only if they add meaning. One contrast (\"protect its past without sacrificing its present\") is enough; three would sound like a speech.",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (discuss both views)",
+        label: "Writing 2 · C2 Proficiency Part 2 (review)",
         task: 2,
         prompt:
-          "Some people believe that governments should spend money on preserving old buildings, while others think that this money would be better spent on new housing and modern facilities. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "280–330 words",
+          "A cultural website has asked readers to review a museum or historic site that tries to bring the past to life for visitors. Your review should describe the museum or site, assess how successfully it makes history meaningful for people today, and say whether it deserves its reputation.\n\nWrite your review.",
+        target: "Write your answer in 280–320 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase; signal a balanced but clear view", develop: ["the choice is less stark than it seems"] },
-          { role: "Body 1", idea: "The case for new housing", develop: ["urgent needs: overcrowding, rising rents", "public money is limited; a crumbling building helps no one"] },
-          { role: "Body 2", idea: "The case for preservation", develop: ["identity and memory; once demolished, gone for ever", "economic value: tourism, character that attracts residents and businesses"] },
-          { role: "Opinion / conclusion", idea: "Preserve selectively and keep buildings in use", develop: ["adaptive reuse: homes, schools, libraries inside old buildings", "heritage as a living part of the city"] },
+          { role: "Title and opening", idea: "Reputation and first impression", develop: [] },
+          { role: "Description", idea: "What you see", develop: ["rooms, objects, voices of former residents"] },
+          { role: "Assessment", idea: "What works and what doesn't", develop: ["personal stories; crowded; little context in the last room"] },
+          { role: "Verdict", idea: "Deserves it, with advice", develop: ["go early on a weekday"] },
         ],
         model:
-          "Whether public funds should go towards conserving historic buildings or towards new homes and amenities is a question that many fast-growing cities now face. While both positions have merit, I would argue that the choice is less stark than it first appears.\n\nThose who favour new construction point to the urgency of present needs. In many cities, families live in overcrowded rooms, rents consume an ever larger share of income, and schools and clinics are stretched to breaking point. From this perspective, spending large sums restoring a crumbling mansion that few people will ever enter seems difficult to justify, particularly when the same money could house dozens of families. Public budgets are finite, and the living, it is argued, should take priority over the past.\n\nOn the other hand, advocates of preservation stress that heritage, unlike housing, cannot be replaced. A street of old shophouses or a century-old school embodies the memory and identity of a community, and once demolished it is gone for ever. There is also a practical case: distinctive historic districts attract tourists, businesses and residents, generating income that can, in turn, fund modern services. A city that erases its past risks becoming indistinguishable from any other.\n\nIn my view, the most persuasive approach combines the two aims. Rather than preserving old buildings as empty monuments, governments should prioritise those that can be adapted for contemporary use, converting former warehouses into flats or colonial-era offices into libraries and schools. This allows historic fabric to be protected without diverting resources from pressing social needs. Buildings that are kept in use are also far more likely to be maintained.\n\nIn conclusion, although the demand for housing is undeniably urgent, I believe heritage and development need not compete. The wisest policy is to preserve selectively and keep historic buildings alive by giving them new purposes.",
-        trap: "'Discuss both views' means giving each view a fair, well-developed paragraph before your own opinion. Do not let your opinion leak into the paragraph about the view you disagree with.",
+          "A house full of voices: the Lantern Street Heritage House\n\nTucked between souvenir shops on one of Hà Nội's busiest streets, the restored merchant's house on Lantern Street receives glowing praise in almost every guidebook. Having finally visited last month, I can report that much of that praise is earned, though not quite all of it.\n\nThe building itself is the main attraction. Like many houses in the Old Quarter, it is extraordinarily narrow and deep, a sequence of rooms and open courtyards stretching back from the street. Restoration has been sensitive: the dark wooden beams, the steep staircase and the small family altar have been kept, and nothing feels artificially polished.\n\nWhat lifts the visit above a simple tour of old rooms is the use of personal testimony. In each room, short recordings play the voices of people who grew up in houses like this one, describing everything from how six families shared a single kitchen to the sound of rain in the courtyard at night. These fragments do more to make history tangible than any number of information panels could, and several visitors around me were visibly moved.\n\nThe house is not without its shortcomings. At busy times it becomes uncomfortably crowded, and the narrow layout means that groups block the rooms for long periods. More seriously, the final room, which deals with the changes of the last fifty years, offers very little context, leaving visitors to guess how and why the neighbourhood was transformed. It feels like a story that stops just as it becomes most interesting.\n\nOverall, however, the Lantern Street house thoroughly deserves its reputation. It succeeds where many museums fail, by connecting the past with ordinary human lives. My one piece of advice would be to go early on a weekday morning, when the voices can be heard properly and the house briefly feels lived in again.",
       },
       {
         label: "Writing 3 · Feature article opening",

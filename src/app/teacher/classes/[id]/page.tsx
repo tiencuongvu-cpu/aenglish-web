@@ -288,7 +288,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             <CoursePlanForm
               action={courseHomework.bind(null, id)}
               classLevel={cls.course ?? cls.level}
-              planned={COURSES.map((c) => ({ name: c.name, units: 15, set: tasks.filter((a) => a.ielts_kind === "lesson" && String(a.ielts_item ?? "").startsWith(`course-${c.level.toLowerCase()}-`)).length })).filter((p) => p.set > 0)}
+              planned={COURSES.map((c) => ({ name: c.name, units: 15, set: tasks.filter((a) => a.ielts_kind === "lesson" && String(a.ielts_item ?? "").startsWith(`course-${c.level.toLowerCase()}-`) && !/-(prep|extra)$/.test(String(a.ielts_item))).length })).filter((p) => p.set > 0)}
             />
           )}
           {manage && <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} draftOwn={aiOwnTask.bind(null, id)} options={workOptions} isAdmin={profile.role === "admin"} emailNote={emailNote} />}

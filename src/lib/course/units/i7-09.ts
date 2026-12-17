@@ -241,31 +241,32 @@ export const I7_09: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening Part 3: Multiple choice (questions 1–5)",
+        title: "IELTS Listening Part 3: Multiple choice",
         instruction:
           "Choose the correct letter, A, B or C. In Part 3 the speakers often mention every option, so listen for the one they finally agree on: a plan that changes, an idea one speaker rejects, or a word like 'actually' that corrects what came before.",
         items: [
-          { q: "1. Why did the students change their main argument?", options: ["Their tutor thought it would be too difficult to prove.", "Most of the sharing happened where no algorithm selects content.", "The platforms had already removed the story."], answer: 1 },
-          { q: "2. What is the students' argument now?", options: ["People judge a message mainly by the person who sends it.", "Messages that cause fear are shared more than other messages.", "Private groups spread rumours faster than public pages."], answer: 0 },
-          { q: "3. What does Dr Marsh say about the survey?", options: ["It needs more responses before Friday.", "It reflects the views of the whole city.", "It is adequate if its limits are made clear."], answer: 2 },
-          { q: "4. What surprised the students about who shared the rumour?", options: ["Older people shared it even more than they had expected.", "Younger people shared it as often as older people.", "Few people under twenty-five belonged to the groups."], answer: 1 },
-          { q: "5. What was the main weakness of the water company's response?", options: ["It was published too late.", "It did not explain where the photo had come from.", "It appeared where few group members would see it."], answer: 2 },
+          { q: "Why did the students change their main argument?", options: ["Their tutor thought it would be too difficult to prove.", "Most of the sharing happened where no algorithm selects content.", "The platforms had already removed the story."], answer: 1 },
+          { q: "What is the students' argument now?", options: ["People judge a message mainly by the person who sends it.", "Messages that cause fear are shared more than other messages.", "Private groups spread rumours faster than public pages."], answer: 0 },
+          { q: "What does Dr Marsh say about the survey?", options: ["It needs more responses before Friday.", "It reflects the views of the whole city.", "It is adequate if its limits are made clear."], answer: 2 },
+          { q: "What surprised the students about who shared the rumour?", options: ["Older people shared it even more than they had expected.", "Younger people shared it as often as older people.", "Few people under twenty-five belonged to the groups."], answer: 1 },
+          { q: "What was the main weakness of the water company's response?", options: ["It was published too late.", "It did not explain where the photo had come from.", "It appeared where few group members would see it."], answer: 2 },
         ],
       },
       {
         kind: "choice",
-        title: "IELTS Listening Part 3: Matching (questions 6–10)",
+        title: "IELTS Listening Part 3: Matching",
         instruction:
           "What does Dr Marsh say about each part of the presentation? Choose the correct letter, A–F. There is one letter you do not need. The parts are discussed in the order of the questions.",
         items: [
-          { q: "6. the timeline of the rumour", options: ["A It should be moved to the beginning.", "B It should be reduced.", "C It needs a properly cited source.", "D It can be removed.", "E It should not be changed.", "F It needs a clearer definition."], answer: 1 },
-          { q: "7. the comparison of the two photos", options: ["A It should be moved to the beginning.", "B It should be reduced.", "C It needs a properly cited source.", "D It can be removed.", "E It should not be changed.", "F It needs a clearer definition."], answer: 0 },
-          { q: "8. the interview with the group organiser", options: ["A It should be moved to the beginning.", "B It should be reduced.", "C It needs a properly cited source.", "D It can be removed.", "E It should not be changed.", "F It needs a clearer definition."], answer: 4 },
-          { q: "9. the figure for messaging app users", options: ["A It should be moved to the beginning.", "B It should be reduced.", "C It needs a properly cited source.", "D It can be removed.", "E It should not be changed.", "F It needs a clearer definition."], answer: 2 },
-          { q: "10. the section on algorithms", options: ["A It should be moved to the beginning.", "B It should be reduced.", "C It needs a properly cited source.", "D It can be removed.", "E It should not be changed.", "F It needs a clearer definition."], answer: 3 },
+          { q: "the timeline of the rumour", options: ["It should be moved to the beginning.", "It should be reduced.", "It needs a properly cited source.", "It can be removed.", "It should not be changed.", "It needs a clearer definition."], answer: 1 },
+          { q: "the comparison of the two photos", options: ["It should be moved to the beginning.", "It should be reduced.", "It needs a properly cited source.", "It can be removed.", "It should not be changed.", "It needs a clearer definition."], answer: 0 },
+          { q: "the interview with the group organiser", options: ["It should be moved to the beginning.", "It should be reduced.", "It needs a properly cited source.", "It can be removed.", "It should not be changed.", "It needs a clearer definition."], answer: 4 },
+          { q: "the figure for messaging app users", options: ["It should be moved to the beginning.", "It should be reduced.", "It needs a properly cited source.", "It can be removed.", "It should not be changed.", "It needs a clearer definition."], answer: 2 },
+          { q: "the section on algorithms", options: ["It should be moved to the beginning.", "It should be reduced.", "It needs a properly cited source.", "It can be removed.", "It should not be changed.", "It needs a clearer definition."], answer: 3 },
         ],
       },
     ],
+    pause: 15,
   },
 
   pron: {

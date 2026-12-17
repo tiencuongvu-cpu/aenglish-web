@@ -256,10 +256,10 @@ export const I8_04: CourseUnit = {
         instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why did the students choose the hospital case rather than delivery drones?", options: ["It raised more interesting questions about responsibility.", "More research had been published about it.", "Their tutor had recommended it."], answer: 0 },
+          { q: "What does the system do?", options: ["It takes measurements that nurses used to take by hand.", "It predicts which patients may become worse within a day.", "It decides which patients should see a senior doctor."], answer: 1 },
           { q: "What was the clearest effect of the system in the trial?", options: ["It was more accurate than experienced nurses.", "Staff responded faster at night.", "Staff responded faster during the day."], answer: 1 },
-          { q: "How many alerts a day did the system send on one ward in the first month?", options: ["four", "fourteen", "forty"], answer: 1 },
-          { q: "What does Dr Harris say about alarm fatigue?", options: ["It can be removed by choosing the right threshold.", "It is mainly a problem for inexperienced staff.", "It can be reduced but not avoided completely."], answer: 2 },
-          { q: "How do the students decide to organise their presentation?", options: ["around the three parts of a definition of responsible innovation", "in the order in which the trial took place", "as a list of advantages and disadvantages"], answer: 0 },
+          { q: "According to Sophie, why did the system make more difference at night?", options: ["Fewer senior staff are on duty then.", "More patients become ill at night.", "Night staff take fewer measurements."], answer: 0 },
+          { q: "What worries Minh most about the system?", options: ["how much it costs the hospital", "who is to blame if it misses a patient", "whether nurses will trust the alerts"], answer: 1 },
         ],
       },
       {
@@ -269,12 +269,13 @@ export const I8_04: CourseUnit = {
         items: [
           { q: "Nurses should be free to ignore an alert or to act without one.", options: ["Dr Harris", "Minh", "Sophie"], answer: 1 },
           { q: "Any decision to overrule the system should be recorded.", options: ["Dr Harris", "Minh", "Sophie"], answer: 0 },
-          { q: "The trial was too short to show the long-term benefits.", options: ["Dr Harris", "Minh", "Sophie"], answer: 2 },
+          { q: "The system may work less well for the patients most at risk.", options: ["Dr Harris", "Minh", "Sophie"], answer: 2 },
           { q: "A popular term is at risk of losing its meaning.", options: ["Dr Harris", "Minh", "Sophie"], answer: 0 },
           { q: "Patients should be told when software affects their care.", options: ["Dr Harris", "Minh", "Sophie"], answer: 2 },
         ],
       },
     ],
+    pause: 10,
   },
 
   pron: {

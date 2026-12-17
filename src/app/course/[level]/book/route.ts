@@ -1,5 +1,5 @@
 /**
- * Sends a course book PDF, or with ?part=homework its homework book PDF (Core English A1–C2, Academic IELTS Band 5–7, 7–8, 8+) to a signed-in, approved member.
+ * Sends a course book PDF, with ?part=homework its homework book PDF, or with ?part=teacher its teacher's book (teachers only) (Core English A1–C2, Academic IELTS Band 5–7, 7–8, 8+) to a signed-in, approved member.
  * The PDFs live outside /public (private/downloads) so nobody can fetch them without an account.
  */
 import { createReadStream, statSync } from "node:fs";
@@ -17,6 +17,9 @@ const fileOf = (level: string) => (/^i[578]$/.test(level) ? `aenglish-academic-i
 /** The homework book of a course (?part=homework): every homework day with its exercises and the answer key. */
 const homeworkOf = (level: string) => (/^i[578]$/.test(level) ? `aenglish-academic-ielts-homework-${level}.pdf` : `aenglish-core-english-homework-${level}.pdf`);
 
+/** The teacher's book of a course (?part=teacher): the teacher's guide of every unit, with the answer keys. */
+const teacherOf = (level: string) => (/^i[578]$/.test(level) ? `aenglish-academic-ielts-teachers-book-${level}.pdf` : `aenglish-core-english-teachers-book-${level}.pdf`);
+
 export async function GET(req: NextRequest, { params }: { params: Promise<{ level: string }> }) {
   const { level } = await params;
   if (!LEVELS.includes(level)) return new NextResponse("Not found", { status: 404 });
@@ -24,9 +27,13 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ leve
   const { user, profile } = await getSessionProfile();
   if (!user || !isMember(profile)) return NextResponse.redirect(new URL("/downloads", req.url));
 
-  const homework = req.nextUrl.searchParams.get("part") === "homework";
-  if (homework && !/^([abc][12]|i[578])$/.test(level)) return new NextResponse("Not found", { status: 404 });
-  const name = homework ? homeworkOf(level) : fileOf(level);
+  const part = req.nextUrl.searchParams.get("part");
+  const homework = part === "homework";
+  const teacher = part === "teacher";
+  if ((homework || teacher) && !/^([abc][12]|i[578])$/.test(level)) return new NextResponse("Not found", { status: 404 });
+  // The teacher's book has every answer key, so it is for teachers and the admin only.
+  if (teacher && !(profile && (profile.role === "teacher" || profile.role === "admin"))) return new NextResponse("The teacher's book is for teachers.", { status: 403 });
+  const name = teacher ? teacherOf(level) : homework ? homeworkOf(level) : fileOf(level);
   const file = path.join(process.cwd(), "private", "downloads", name);
   let size: number;
   try {

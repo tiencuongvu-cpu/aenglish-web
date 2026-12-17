@@ -29,13 +29,13 @@ TITLE = {
     "vocabulary": "Academic IELTS Vocabulary", "grammar": "Academic IELTS Grammar",
 }
 SUBJECT = {
-    "complete": "IELTS Academic Writing and Speaking: Band 9 models, plans and examiner-style marking",
-    "writing": "IELTS Academic Writing: Band 9 models, plans and examiner-style marking",
-    "speaking": "IELTS Academic Speaking: Band 9 models, methods and examiner-style marking",
-    "listening": "IELTS Academic Listening: every question type and every part, aimed at Band 9",
-    "reading": "IELTS Academic Reading: every question type, with original passages, aimed at Band 9",
-    "vocabulary": "IELTS Academic vocabulary for Writing and Speaking, with examples from Band 9 models",
-    "grammar": "IELTS Academic grammar for Writing and Speaking, with examples from Band 9 models",
+    "complete": "Academic IELTS Writing and Speaking: Band 9 models, plans and examiner-style marking",
+    "writing": "Academic IELTS Writing: Band 9 models, plans and examiner-style marking",
+    "speaking": "Academic IELTS Speaking: Band 9 models, methods and examiner-style marking",
+    "listening": "Academic IELTS Listening: every question type and every part, aimed at Band 9",
+    "reading": "Academic IELTS Reading: every question type, with original passages, aimed at Band 9",
+    "vocabulary": "Academic IELTS vocabulary for Writing and Speaking, with examples from Band 9 models",
+    "grammar": "Academic IELTS grammar for Writing and Speaking, with examples from Band 9 models",
 }
 
 def markers(pdf):

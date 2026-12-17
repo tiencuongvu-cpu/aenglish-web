@@ -228,7 +228,7 @@ export const I8_03: CourseUnit = {
   listening: {
     title: "IELTS Listening Part 2: The Urban Innovation Centre",
     context:
-      "You will hear a guide talking to visitors at the Urban Innovation Centre. Questions 1–5: look at the plan of the ground floor. The main entrance is in the middle of the south wall (the bottom of the plan) and opens into a large central hall. A is in the south-west corner, to the left of the entrance; B is in the north-west corner; C is in the middle of the west wall, between A and B; D is at the north end of the hall, opposite the entrance; E is in the north-east corner; F is in the middle of the east wall; G is in the south-east corner, to the right of the entrance; H is in the centre of the hall. Before you listen, imagine standing at the entrance, and listen for left, right, opposite, halfway and corner. Questions 6–10: complete the notes.",
+      "You will hear a guide talking to visitors at the Urban Innovation Centre. Questions 1–5: complete the notes. Questions 6–10: look at the plan of the ground floor. The main entrance is in the middle of the south wall (the bottom of the plan) and opens into a large central hall. A is in the south-west corner, to the left of the entrance; B is in the north-west corner; C is in the middle of the west wall, between A and B; D is at the north end of the hall, opposite the entrance; E is in the north-east corner; F is in the middle of the east wall; G is in the south-east corner, to the right of the entrance; H is in the centre of the hall. Before you listen, imagine standing at the entrance, and listen for left, right, opposite, halfway and corner.",
     speakers: {
       Clare: "female, British, visitor-centre guide, friendly and clear",
     },
@@ -243,30 +243,31 @@ export const I8_03: CourseUnit = {
     ],
     tasks: [
       {
-        kind: "choice",
-        title: "IELTS Listening Part 2: Plan labelling",
-        instruction: "Which letter, A–H, shows each place on the plan? Use the description of the plan above.",
-        items: [
-          { q: "the scale model of the city", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 7 },
-          { q: "the shop", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 6 },
-          { q: "the Traffic Lab", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 2 },
-          { q: "the children's workshop", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 1 },
-          { q: "the flood control room", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 4 },
-        ],
-      },
-      {
         kind: "gaps",
         title: "IELTS Listening Part 2: Note completion",
         instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
           "The building was originally a [[tram]] depot.",
+          "The riverside district now includes flats, offices and a [[university]] campus.",
+          "The street outside the centre has been [[pedestrianised]].",
           "The model shows live data from about [[four thousand|4,000|4000]] sensors.",
-          "The film now lasts [[eighteen|18]] minutes.",
-          "Children's workshop: book a place at the [[information]] desk.",
-          "No photography in the flood control room, because it is a [[working]] room.",
+          "The display on the model is updated every [[ten|10]] minutes.",
+        ],
+      },
+      {
+        kind: "choice",
+        title: "IELTS Listening Part 2: Plan labelling",
+        instruction: "Which letter, A–H, shows each place on the plan? Use the description of the plan above.",
+        items: [
+          { q: "the shop", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 6 },
+          { q: "the Traffic Lab", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 2 },
+          { q: "the children's workshop", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 1 },
+          { q: "the cinema", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 3 },
+          { q: "the flood control room", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 4 },
         ],
       },
     ],
+    pause: 2,
   },
 
   pron: {

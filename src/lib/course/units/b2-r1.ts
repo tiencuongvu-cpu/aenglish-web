@@ -8,7 +8,7 @@ export const B2_R1: CourseCheck = {
   title: "Review 1: Units 1–6",
   covers: "Units 1–6",
   intro:
-    "This review covers Units 1–6: narrative tenses, comparison, passives, future continuous and future perfect, conditionals and relative clauses, with the vocabulary of identity, education, health, work, the environment and innovation. Do it without looking back at the units, then check your answers and go back to any unit where you made several mistakes. Allow about 90 minutes: reading 20 minutes, language exercises 30 minutes and writing 40 minutes. Practise the speaking questions with a partner in class.",
+    "This review covers Units 1–6: narrative tenses, comparison, passives, future continuous and future perfect, conditionals and relative clauses, with the vocabulary of identity, education, health, work, the environment and innovation. Do it without looking back at the units, then check your answers and go back to any unit where you made several mistakes. Allow about 90 minutes: reading 20 minutes, language exercises 30 minutes and writing 40 minutes. Practise the speaking questions with a partner in class. The speaking and writing follow the Cambridge B2 First format.",
 
   reading: {
     title: "The clinic that comes to you",
@@ -132,19 +132,20 @@ export const B2_R1: CourseCheck = {
   ],
 
   speaking: [
-    "Part 1: Who do you take after more, your mother or your father? In what way?",
-    "Part 2: Describe a person who has had an important influence on you. You should say who this person is, how you know them and what they are like, and explain how they have influenced you.",
-    "Part 3: How will the job market in Vietnam have changed by the time today's children finish school?",
-    "Part 3: If cities had been planned differently in the past, what problems might we have avoided?",
-    "Part 3: Some people say that the more a country spends on research, the healthier its people become. Do you agree?",
+    "Part 1 (interview): Who do you take after more, your mother or your father? In what way?",
+    "Part 1 (interview): What do you enjoy most about the place where you live?",
+    "Part 2 (long turn, the pictures are described in words): Picture A shows a grandmother teaching her grandson to cook; picture B shows a student talking to a careers adviser at school. Compare the pictures and say how these people might be influencing the young person's future. Talk for about a minute. Your partner then answers: Who has influenced you most? (about 30 seconds)",
+    "Part 3 (collaborative task): Here are some things that can affect young people's health: sleep, social media, exercise, diet and exam pressure. Talk together for two minutes about how much each one matters. Then you have one minute to decide which one schools should do most about.",
+    "Part 4 (discussion): How will the job market in Vietnam have changed by the time today's children finish school?",
+    "Part 4 (discussion): If cities had been planned differently in the past, what problems might we have avoided?",
   ],
 
   writing: {
     prompt:
-      "In many countries, machines and computer programs are now doing jobs that people used to do. What problems does this cause for workers, and what can be done to solve them? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-    target: "at least 250 words in 40 minutes (around Band 7: the model has about 280 words)",
+      "B2 First Part 2 (article). You see this announcement on an English-language website for young people.\n\nArticles wanted: The job of the future\nWhat job do you think will be important in twenty years' time? Why will it matter, and what will people need to learn to do it? The best articles will be published on our website.\n\nWrite your article.",
+    target: "140–190 words in about 40 minutes (B2 First Part 2: the model has about 175 words)",
     model:
-      "Over the last two decades, machines and software have taken over a growing number of tasks that were once done by people, from scanning items at the supermarket to answering customer calls. While this has made many businesses more efficient, it has also created serious problems for workers. This essay will examine the main difficulties and suggest how governments and companies could deal with them.\n\nThe most obvious problem is job loss. When a factory installs robots, workers who had been doing routine tasks for years are often made redundant almost overnight. Many of them are in their forties or fifties, and they find it hard to retrain because they have family responsibilities and little free time. A second, less visible problem is pressure on those who keep their jobs. They are expected to supervise machines and learn new software quickly, which can cause stress and a fear that they will be replaced next.\n\nThere are, however, practical solutions. Firstly, governments should fund short, flexible training courses that people can attend in the evening or online, so that they can move into areas such as machine maintenance or customer support. If such courses had been available earlier, far fewer workers would be unemployed today. Secondly, companies that introduce automation should be required to give staff advance notice and help them find new roles within the business. Some factories, for instance, already retrain assembly workers as quality inspectors.\n\nIn conclusion, automation brings real risks of unemployment and stress, but these can be reduced. By the time today's students start work, many routine jobs will have disappeared, so training and fair company policies will be essential if workers are to benefit rather than suffer.",
+      "Tomorrow's most important job? Planet repairer\n\nIf you ask me which job will matter most in twenty years, my answer is simple: people who repair the damage we have done to the environment.\n\nBy 2045, many cities in Vietnam will have been fighting floods and heatwaves for years. We will need engineers who can design green roofs, drainage systems and cooler streets. Farmers will need experts who can help them grow rice with less water. And every company will want someone who can reduce its waste and energy use.\n\nSo what will these planet repairers need to learn? Science and maths, of course, but that is not enough. They will also need to work in teams, explain their ideas clearly to ordinary people and keep learning, because the technology will change all the time.\n\nThe good news is that you don't have to wait. You can start by joining a local clean-up group or a school science club. Who knows? In twenty years, you might be the person who keeps your city cool.",
   },
 
   vnTip:

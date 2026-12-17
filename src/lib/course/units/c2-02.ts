@@ -8,14 +8,14 @@ export const C2_02: CourseUnit = {
   title: "Cities of tomorrow",
   theme: "Urban futures",
   topic: "places",
-  ielts: "Writing Task 1 at Band 9: selecting and grouping the key features of a complex table",
+  ielts: "C2 Proficiency Writing: essay and report; C2 Proficiency Speaking: long turn and collaborative task",
   goals: [
     "read a policy brief on urban growth and match headings, check facts and complete sentences",
     "use fronting, inversion, cleft sentences and end-weight to control what the reader notices",
     "follow a panel discussion on urban density and note precise figures and positions",
     "use the rhythm of formal English: stressed content words, weak forms and well-placed pauses",
-    "describe a well-designed public place for two minutes",
-    "select the key features of a complex table for a Band 9 Task 1 report, and write a Task 2 essay and a policy recommendation",
+    "discuss new developments in cities with a partner, then speak for two minutes on a question card (C2 Proficiency Speaking)",
+    "write a C2 Proficiency essay that evaluates two texts on city growth, a report on a car-free town centre and a policy recommendation",
   ],
 
   warmup: {
@@ -308,89 +308,97 @@ export const C2_02: CourseUnit = {
   },
 
   speaking: {
+    exam: "C2 Proficiency",
     part1: [
       "Do you live in a city, a town or the countryside?",
       "What do you like most about the area where you live?",
       "How do you usually get around your city?",
       "Is there enough green space where you live?",
     ],
-    card: {
-      cue: "Describe a place in a city that you think is well designed.",
-      points: ["where it is and what it is used for", "what its design is like", "who uses it and how"],
-      explain: "and explain why you think it works well.",
-    },
-    notes: [
-      "small square, old part of Huế, near aunt's house",
-      "courtyard: covered market, primary school, row of cafés",
-      "four huge old trees kept; pale stone, not dark concrete",
-      "users change through the day: traders, children, families",
-      "works: many purposes, modest design, no cars",
+    pictures: [
+      "A wide road has been closed to cars on a Sunday morning, and families are cycling and walking along it.",
+      "A woman is watering plants on the roof garden of a tall apartment block, with the city spread out below.",
+      "Commuters are crowding onto a new elevated metro train during the morning rush hour.",
+      "An old street market is busy with shoppers, squeezed between modern glass office towers.",
+      "Construction workers are building a large housing estate on what used to be rice fields at the edge of a city.",
     ],
-    model: {
-      band: "Band 9",
-      text:
-        "The place I'd like to describe is a small square in the old part of Huế, not far from where my aunt lives. It's not the kind of place that turns up on postcards, which is partly why I'm so fond of it. It's essentially a paved courtyard about the size of two tennis courts, with a covered market along one side, a primary school along another, and a row of little cafés facing them.\n\nWhat strikes you first is how cool it is, even in the middle of summer. There are four enormous old trees, and whoever designed the square had the good sense to build around them rather than cut them down. So by eleven in the morning, when the rest of the city is baking, the whole square is in shade. The paving is a pale stone rather than dark concrete, too, which I gather makes a real difference to the temperature.\n\nAs for who uses it, the honest answer is everyone, just at different times of day. Early in the morning it belongs to the market traders and the older people doing their exercises. Around midday it's full of schoolchildren waiting to be picked up, and in the evening families drift in to eat and chat. Cars aren't allowed in, so parents can let small children run about without keeping one eye on the traffic.\n\nI think it works so well because it wasn't designed for a single purpose. It's a market, a playground and a living room all at once, and the design is modest enough to let people decide how to use it. If I had to sum it up, I'd say it shows that a good public space doesn't need to be grand. It needs shade, somewhere to sit and a reason for people to linger.",
+    collab: {
+      first: "How might these changes affect the quality of life of people living nearby?",
+      task: "Now look at all the pictures. Imagine that a city council is preparing a public consultation called “The city we want in 2050”, and these pictures show some of the issues it will raise.",
+      question: "Talk together about the advantages and disadvantages for residents of the developments shown in the pictures.",
+      decide: "decide which issue the council should ask residents about first.",
     },
-    part3: [
+    longTurn: {
+      task: "Here is a card with a question for you to talk about. You can use the ideas on the card if you like.",
+      question: "Should the growth of large cities be controlled?",
+      ideas: ["housing", "jobs", "the countryside"],
+      partner: "Would you rather live in a large city or a small town? Why?",
+    },
+    model: {
+      band: "C2 Proficiency: a strong answer (Grade A)",
+      text:
+        "My instinct is to say yes, but I think “controlled” needs some unpacking, because there's a world of difference between stopping a city from growing and shaping the way it grows.\n\nTake housing. When a city expands without any planning, what you tend to get is sprawl: estates built on farmland, miles from where people work, with no proper transport links. Residents then spend hours a day in traffic, and the city ends up both larger and less efficient. So there's a strong case for controlling where new housing goes, ideally close to existing transport and services.\n\nOn the other hand, trying to stop growth altogether would be a mistake, mainly because of jobs. People move to big cities because that's where the work is, and if you restrict building, you don't stop them coming. You simply push up rents, so that the people who most need the opportunities are the ones priced out of them.\n\nThen there's the countryside. Every hectare of rice field that disappears under concrete is, in practical terms, gone for good. That alone seems to me a compelling reason to build upwards rather than outwards, and to invest in smaller towns so that people have a genuine alternative to the capital.\n\nSo, to sum up, I wouldn't try to put a ceiling on a city's size. What I would do is plan its growth far more deliberately, concentrating development where it causes least damage and making sure that the countryside isn't treated as land that's simply waiting to be built on.",
+    },
+    part4: [
       "What are the biggest challenges facing large cities in Vietnam today?",
       "Should governments encourage people to settle in smaller towns rather than big cities?",
       "How might cities need to change to cope with hotter summers in the future?",
     ],
     phrases: [
-      "What strikes you first is …",
-      "… had the good sense to …",
-      "Early in the morning it belongs to …",
-      "The honest answer is …",
-      "It's a … and a … all at once.",
-      "If I had to sum it up, I'd say …",
+      "“…” needs some unpacking",
+      "there's a world of difference between … and …",
+      "what you tend to get is …",
+      "the people who … are the ones priced out of …",
+      "That alone seems to me a compelling reason to …",
+      "build upwards rather than outwards",
+      "Where would you draw the line, though?",
+      "That may be true in theory, but in practice …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows how land in Sông Mai, a provincial city, was used in 2005, 2015 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Land use in Sông Mai (% of the city's total area)",
-          head: ["Type of land use", "2005", "2015", "2025"],
-          rows: [
-            ["Farmland", "48", "36", "25"],
-            ["Housing", "18", "27", "34"],
-            ["Roads and car parks", "9", "13", "16"],
-            ["Industry", "8", "10", "10"],
-            ["Parks and green space", "6", "4", "6"],
-            ["Lakes and ponds", "7", "5", "4"],
-            ["Other", "4", "5", "5"],
-          ],
-        },
-        target: "170–200 words",
+        label: "Writing 1 · C2 Proficiency Part 1 (essay)",
+        task: 2,
+        prompt: "Read the two texts below on the growth of large cities.",
+        texts: [
+          {
+            title: "Let the cities grow",
+            text: "Attempts to limit the size of great cities have a poor record. Cities grow because they work: they bring together employers, workers, universities and markets in a way that smaller places cannot match. Restricting new building does not keep people away; it merely drives up rents and pushes the poor to the edges. The better course is to accept growth and plan for it, building upwards, investing in public transport and allowing dense, mixed neighbourhoods where people can live close to their work.",
+          },
+          {
+            title: "The case for the smaller town",
+            text: "When a single city absorbs most of a country's investment, everywhere else pays the price. Young people leave the provinces, villages age, and the capital struggles with congestion, pollution and land prices that rise faster than wages. Governments are not powerless here. By moving public offices, universities and hospitals to regional towns, and by improving the transport that links them, they can give people a genuine choice about where to build their lives, and relieve the pressure on the capital at the same time.",
+          },
+        ],
+        instruction:
+          "Write an essay summarising and evaluating the key points from both texts. Use your own words throughout as far as possible, and include your own ideas in your answer.",
+        target: "Write your answer in 240–280 words.",
         plan: [
-          { role: "Intro", idea: "Paraphrase the table", develop: ["how land … was used …, expressed as a percentage of …"] },
-          { role: "Overview", idea: "Select two big features, no figures", develop: ["farmland → housing and roads; housing becomes largest", "water area shrinks steadily"] },
-          { role: "Body 1", idea: "The main shift, with selected figures", develop: ["farmland 48 → 36 → 25", "housing 18 → 34 (nearly doubled); roads 9 → 16"] },
-          { role: "Body 2", idea: "Smaller trends; group the stable categories", develop: ["lakes 7 → 4; green space 6 → 4 → 6", "industry and other: one sentence, range 4–10%"] },
+          { role: "Intro", idea: "Both accept cities have problems; they disagree on the cure", develop: [] },
+          { role: "Text 1", idea: "Summarise and evaluate", develop: ["growth reflects success; limits raise rents; plan for density", "strong on economics, quiet on the provinces"] },
+          { role: "Text 2", idea: "Summarise and evaluate", develop: ["concentration hurts the regions; move institutions", "persuasive aim, but relocation is slow and costly"] },
+          { role: "Own view", idea: "Not either/or", develop: ["densify the capital and build up a few regional centres"] },
         ],
         model:
-          "The table shows how land in the city of Sông Mai was used in 2005, 2015 and 2025, expressed as a percentage of the city's total area.\n\nThe most striking development over the twenty-year period was the large-scale conversion of farmland into housing and roads. By 2025, housing had replaced farmland as the largest category of land use, while the area covered by water steadily shrank.\n\nFarmland accounted for almost half of the city (48%) in 2005, but its share fell continuously, to 36% in 2015 and just 25% in 2025. Over the same period, the proportion devoted to housing nearly doubled, rising from 18% to 34%, and roads and car parks expanded from 9% to 16%.\n\nWater followed a different but equally clear trend: lakes and ponds covered 7% of the city in 2005 but only 4% two decades later. Parks and green space, by contrast, showed a more mixed picture, falling from 6% to 4% in the first decade before recovering to their original level by 2025. The remaining categories, industry and other uses, changed relatively little, each accounting for between 4% and 10% throughout.",
-        trap: "There are 21 figures in this table. A Band 9 report does not mention them all: it selects the trends that matter, groups the stable categories in one sentence, and uses figures only to support its points.",
+          "Both texts accept that rapid urban growth brings serious problems, yet they propose fundamentally different responses: managing the expansion of large cities, or diverting growth towards smaller towns.\n\nThe first writer maintains that efforts to cap the size of major cities are largely futile, since cities expand precisely because they concentrate economic opportunity. Restrictions on construction, it is argued, do not reduce demand but raise housing costs, forcing poorer residents to the periphery. The proposed alternative is to embrace growth through high-density development and better public transport. This is a cogent economic argument, though it largely ignores what happens to the rest of the country while the capital prospers.\n\nIt is exactly this omission that the second text addresses. Here, the concentration of investment in one city is presented as the cause of decline elsewhere, draining the regions of young people while leaving the capital congested and expensive. The writer argues that governments can redress this imbalance by relocating public institutions and improving regional transport. The aim is admirable, but the text arguably underestimates how slow and costly such relocation can be, and how often businesses fail to follow.\n\nIn my view, the two positions are less incompatible than they first appear. A capital that builds densely and invests in transport can absorb growth without sprawling, while a handful of well-connected regional centres could offer a realistic alternative for those who would otherwise feel compelled to leave home. What seems unwise is to rely on either approach alone.",
+        trap: "Fronting changes the focus of a sentence (\"It is exactly this omission that the second text addresses\"). Use it to link the two texts, not in every sentence.",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (opinion)",
+        label: "Writing 2 · C2 Proficiency Part 2 (report)",
         task: 2,
         prompt:
-          "In many countries, large cities are spreading rapidly into the countryside. Some people believe that governments should limit the growth of large cities and invest in smaller towns instead. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "280–330 words",
+          "The local council is considering closing the main street in your town centre to cars at weekends. You have been asked to write a report for the council, based on the views of local residents and businesses. Your report should outline the likely benefits and drawbacks of the plan and recommend whether, and how, it should go ahead.\n\nWrite your report.",
+        target: "Write your answer in 280–320 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase; a qualified position", develop: ["support smaller towns, but limiting cities would be ineffective"] },
-          { role: "Body 1", idea: "Concede: the case for redirecting investment", develop: ["congestion, housing costs, lost farmland", "towns losing young people"] },
-          { role: "Body 2", idea: "Rebut: why people move to cities", develop: ["opportunity, not infrastructure alone", "restrictions push people into informal housing", "Far more effective, in my view, would be …"] },
-          { role: "Body 3 and conclusion", idea: "Invest in towns, but not to hold cities back", develop: ["choice, not necessity", "shape growth rather than limit it"] },
+          { role: "Introduction", idea: "Purpose and sources", develop: ["survey, meetings with traders"] },
+          { role: "Benefits", idea: "Residents' view", develop: ["safety, air, families, street life"] },
+          { role: "Drawbacks", idea: "Businesses and access", develop: ["deliveries, older and disabled residents, parking"] },
+          { role: "Recommendation", idea: "A trial with conditions", develop: ["six months, delivery hours, shuttle, review"] },
         ],
         model:
-          "As many of the world's major cities continue to spread into the surrounding countryside, it has become common to argue that governments should restrict their growth and direct investment towards smaller towns instead. While I accept that smaller towns deserve far more support than they currently receive, I believe that trying to limit the growth of large cities would be both ineffective and, in some respects, counterproductive.\n\nThe case for redirecting investment is not without merit. Large cities concentrate jobs and services, and the result is often congestion, rising housing costs and the loss of farmland at their edges. Smaller towns, meanwhile, lose their young people and struggle to fund schools and hospitals. Investing in these towns could, in principle, ease the pressure on cities while reviving regional economies.\n\nWhat this argument underestimates, however, is why people move to cities in the first place. They are drawn not by infrastructure alone but by opportunity: by the variety of employers, universities and social networks that only a large population can sustain. Restricting housing in big cities rarely stops people arriving; it merely pushes them into informal and overcrowded accommodation. Far more effective, in my view, would be to make large cities grow better rather than slower: denser, better served by public transport and planned around green space instead of roads.\n\nThis is not to say that smaller towns should be neglected. On the contrary, it is precisely because cities will keep growing that regional centres need investment, so that people move by choice rather than out of necessity. Good transport links, reliable internet and well-funded hospitals would allow many towns to attract residents on their own merits.\n\nIn conclusion, governments should invest generously in smaller towns, but not as a way of holding back the cities. The real challenge is not to limit urban growth, but to shape it.",
+          "Car-free weekends on Trần Phú Street: residents' and businesses' views\n\nIntroduction\nThe purpose of this report is to assess the proposal to close Trần Phú Street to motor vehicles on Saturdays and Sundays. It draws on an online survey completed by 412 residents and on meetings with representatives of around thirty local businesses.\n\nAnticipated benefits\nAmong residents, support for the proposal was strong, with roughly two thirds in favour. The benefit mentioned most frequently was safety, particularly for children, followed by cleaner air and reduced noise. Many respondents also felt that a car-free street would make the town centre more attractive as a place to spend time, and several pointed to cities in the region where similar schemes have revived street life.\n\nAnticipated drawbacks\nBusinesses were more divided. Cafés and restaurants generally welcomed the idea, anticipating more customers lingering in the street. Shops selling bulky goods, however, were concerned that deliveries would be disrupted and that customers who rely on cars would go elsewhere. A further concern, raised by residents' associations, was access for older and disabled people, for whom the nearest car park would be some distance away.\n\nRecommendation\nOn balance, the benefits appear to outweigh the drawbacks, provided that the concerns raised are addressed from the outset. It is therefore recommended that the council introduces the scheme as a six-month trial rather than a permanent change. During the trial, deliveries should be permitted before 9 a.m., and a free electric shuttle should run between the car park and the street. Disabled parking spaces should be provided at both ends of the closed section.\n\nConclusion\nA carefully monitored trial would allow the council to test the scheme's effects on footfall, trade and air quality before taking a final decision, and would reassure those businesses that are currently sceptical.",
       },
       {
         label: "Writing 3 · Policy recommendation",
@@ -438,7 +446,7 @@ export const C2_02: CourseUnit = {
     sentences: [
       "Sprawl, in short, is not merely an aesthetic problem.",
       "Small, visible successes build the trust on which larger changes depend.",
-      "The real challenge is not to limit urban growth, but to shape it.",
+      "It is exactly this omission that the second text addresses.",
     ],
   },
 

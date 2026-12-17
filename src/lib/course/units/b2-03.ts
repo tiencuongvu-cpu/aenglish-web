@@ -8,14 +8,14 @@ export const B2_03: CourseUnit = {
   title: "Global health",
   theme: "Health",
   topic: "health",
-  ielts: "Reading: matching headings; the passive in academic texts",
+  ielts: "B2 First Writing: essay and report; B2 First Speaking: long turn and collaborative task; IELTS Reading: matching headings",
   goals: [
     "read an academic-style article and match headings to paragraphs",
     "use the passive in all tenses and structures such as It is said that and is believed to have",
     "follow a talk about a community health event and complete notes",
     "stress long medical and scientific words correctly",
-    "talk about health habits and healthcare in IELTS Speaking Parts 2 and 3",
-    "write a Task 1 report on health data and a Task 2 opinion essay on prevention",
+    "compare photographs of people looking after their health, and discuss ideas for healthier living with a partner (B2 First Speaking)",
+    "write a B2 First essay on spending more on preventing illness and a report on students' lifestyle",
   ],
 
   warmup: {
@@ -281,87 +281,84 @@ export const B2_03: CourseUnit = {
   },
 
   speaking: {
+    exam: "B2 First",
     part1: [
       "What do you do to stay healthy?",
       "How often do you go to the doctor?",
       "Do people in your country eat more healthily than in the past?",
       "Is it easy to get good healthcare where you live?",
     ],
-    card: {
-      cue: "Describe something you did that was good for your health.",
-      points: ["what you did", "when and why you started doing it", "how it affected your health"],
-      explain: "and explain whether you would recommend it to other people.",
-    },
-    notes: [
-      "walk to work, not motorbike, about 2 years",
-      "why: company check-up, blood pressure a bit high, no symptoms",
-      "3 km, 40 minutes, part of the route along West Lake",
-      "after 3 months: lost 4 kilos, sleep better, blood pressure normal",
-      "recommend: yes, but pavements blocked by motorbikes",
+    pictures: [
+      "A nurse is giving an injection to a small child in a busy village health centre. The child's mother is holding his hand.",
+      "A group of older people are doing exercises together in a park early in the morning, led by a woman with a loudspeaker.",
     ],
-    model: {
-      band: "around Band 7",
-      text:
-        "I'm going to talk about a habit I started about two years ago, which is walking to work instead of riding my motorbike.\n\nIt actually started because of a health check-up at my company. Every year, all the staff are given a free check-up, and that year the doctor told me that my blood pressure was a bit higher than it should be for someone my age. I was quite surprised, because I didn't have any symptoms at all. She asked me how much exercise I did, and honestly, the answer was almost none. I was sitting at a desk all day and then sitting on a motorbike.\n\nSo she advised me to walk for at least thirty minutes a day. My office is about three kilometres from my flat, so I decided to leave the motorbike at home and walk. It takes me around forty minutes, and part of the route goes along West Lake, which is really pleasant early in the morning.\n\nThe effects were much bigger than I expected. After about three months, I'd lost four kilos, I was sleeping better, and when my blood pressure was checked again, it was completely normal. I also feel calmer when I get to work, because I'm not stuck in traffic.\n\nWould I recommend it? Definitely, although I have to admit it isn't always easy in Hà Nội. Some pavements are blocked by parked motorbikes, so you have to walk on the road. If the pavements were improved, I think a lot more people would walk.",
+    longTurn: {
+      task: "Your photographs show people looking after their health in different ways. Compare the photographs, and say how these activities might help people stay healthy.",
+      question: "How might these activities help people stay healthy?",
+      partner: "Which of these activities do you think is more important? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some ways a city could help people to be healthier, and a question for you to discuss.",
+      question: "How useful would these ideas be in helping people to be healthier?",
+      prompts: ["free health check-ups", "more cycle lanes", "a tax on sugary drinks", "healthy school lunches", "public sports facilities"],
+      decide: "Which idea should the city spend most money on?",
+    },
+    model: {
+      band: "B2 First: a strong answer (Grade A)",
+      text:
+        "In both photographs, people are doing something for their health. The first one shows a child being given an injection at a health centre, while the second shows a group of older people exercising in a park.\n\nThe injection is probably a vaccination, so it will protect the boy from a serious disease. It's the kind of thing that is organised by the government, and it's done once or twice, but the effect lasts for years. The boy doesn't look very happy about it, though!\n\nThe exercise in the park is different, because people have to do it every day for it to work. It's said to be very good for older people's hearts and joints, and it's also a chance to meet friends, which is good for their mental health.\n\nI'd say the vaccination is more urgent, but the exercise probably makes a bigger difference to how people feel every day.",
+    },
+    part4: [
       "Should governments spend more on preventing illness or on treating it?",
       "Why do some people ignore advice from doctors?",
       "How might healthcare change in the next twenty years?",
     ],
     phrases: [
-      "It actually started because of …",
-      "The doctor told me that …",
-      "I have to admit …",
-      "The effects were much bigger than I expected.",
-      "Would I recommend it? Definitely, although …",
-      "If … were improved, I think …",
+      "In both photographs, people are …",
+      "a child being given an injection",
+      "It's said to be very good for …",
+      "It's the kind of thing that is organised by …",
+      "What about …?",
+      "That's true, but don't you think …?",
+      "I'm not sure that would work, because …",
+      "Let's go for …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the percentage of children who were fully vaccinated in four regions of a country in 2000, 2010 and 2020 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Children fully vaccinated, by region (%)",
-          head: ["Region", "2000", "2010", "2020"],
-          rows: [
-            ["Northern", "78", "89", "96"],
-            ["Central", "70", "84", "93"],
-            ["Southern", "74", "86", "95"],
-            ["Highland", "52", "68", "85"],
-          ],
-        },
-        target: "160–190 words (at least 150 in the test)",
-        plan: [
-          { role: "Intro", idea: "Say what the table shows, in your own words", develop: ["shows the percentage → what proportion of children were fully vaccinated"] },
-          { role: "Overview", idea: "Two main features", develop: ["rates rose in every region", "Highland lowest, but biggest rise: the gap narrowed"] },
-          { role: "Body 1", idea: "2000 and 2010", develop: ["2000: Northern 78, Southern 74, Central 70; Highland 52", "2010: 84–89 in the other three; Highland 68"] },
-          { role: "Body 2", idea: "2020 and the gap", develop: ["96, 95, 93; Highland 85 (+33 points)", "gap: 26 points → 11 points"] },
-        ],
-        model:
-          "The table shows what proportion of children were fully vaccinated in four regions of a country in 2000, 2010 and 2020.\n\nOverall, vaccination rates increased in every region over the twenty-year period. The Highland region had the lowest rate in all three years, but it also saw the largest rise, so the gap between the regions became much narrower.\n\nIn 2000, the Northern region had the highest rate, at 78%, followed by the Southern and Central regions, with 74% and 70% respectively. In the Highland region, however, just over half of children (52%) were fully vaccinated. By 2010, the figures had risen to between 84% and 89% in the other three regions, and to 68% in the Highland region.\n\nBy 2020, more than nine in ten children were fully vaccinated in the Northern, Southern and Central regions, at 96%, 95% and 93% respectively. The Highland figure had increased by 33 percentage points over the period to reach 85%. As a result, the difference between the highest and lowest rates fell from 26 points in 2000 to just 11 points in 2020.",
-        trap: "The difference between two percentages is measured in percentage points: from 52% to 85% is a rise of 33 percentage points, not 33%.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (opinion)",
+        label: "Writing 1 · B2 First Part 1 (essay)",
         task: 2,
         prompt:
-          "Some people think that governments should spend more money on preventing illness, for example through public health campaigns, than on treating people who are already ill. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "260–300 words (at least 250 in the test)",
+          "In your English class you have been talking about public health. Now, your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nShould governments spend more money on preventing illness than on treating it?\n\nNotes. Write about:",
+        notes: ["the cost of treatment", "people's own responsibility for their health", "your own idea"],
+        target: "Write your essay in 140–190 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase; give a clear position", develop: ["largely agree, but treatment must not be cut"] },
-          { role: "Body 1", idea: "Why prevention deserves more", develop: ["cheaper in the long run: heart disease, diabetes linked to lifestyle", "a campaign reaches millions at low cost; better quality of life"] },
-          { role: "Body 2", idea: "The limit: treatment is still needed", develop: ["some illnesses cannot be prevented; accidents happen", "overcrowded hospitals: cuts would put lives at risk"] },
-          { role: "Conclusion", idea: "Repeat the position with the condition", develop: ["more on prevention, but not by cutting hospitals"] },
+          { role: "Intro", idea: "Both matter; prevention deserves more", develop: [] },
+          { role: "Note 1", idea: "Cost", develop: ["treating heart disease or diabetes costs far more than a campaign", "vaccination: a few dollars, saves years of care"] },
+          { role: "Note 2", idea: "Personal responsibility", develop: ["people choose what they eat; but they need information and safe places to exercise"] },
+          { role: "Own idea", idea: "Some illnesses cannot be prevented", develop: ["accidents, many cancers: hospitals must still be funded"] },
+          { role: "Conclusion", idea: "More for prevention, never at the expense of hospitals", develop: [] },
         ],
         model:
-          "Every government has to decide how to divide its health budget between treatment on the one hand and prevention on the other. I largely agree that more money should be spent on prevention, although treatment must never be neglected.\n\nThe main argument for prevention is that it is far cheaper in the long run. Many of the most common serious illnesses today, such as heart disease and type 2 diabetes, are closely linked to lifestyle, and they could often be avoided if people were given better information about diet and exercise. Treating these conditions in hospital for many years costs a huge amount, whereas a campaign that encourages people to eat less salt or to walk more can reach millions of people at a low cost. In addition, prevention protects people's quality of life, not only the national budget. It is clearly better never to develop an illness than to be cured of it.\n\nHowever, it would be wrong to suggest that spending on treatment can be reduced. Some illnesses cannot be prevented, and accidents will always happen. People who are already sick need good hospitals, modern equipment and well-trained staff, and they cannot be told to wait while prevention programmes take effect. In many areas, hospitals are already overcrowded, so cutting their budgets would put lives at risk.\n\nIn conclusion, I believe that governments should increase spending on prevention, since it is more cost-effective and leads to healthier societies. At the same time, this extra money should come from new sources or careful savings rather than from hospitals, because a fair health system must care for those who are ill today as well as protect the healthy people of tomorrow.",
-        trap: "\"I largely agree\" is a clear position, but you must show where you stop agreeing. Give the limit its own paragraph, and repeat the same position in the conclusion.",
+          "Every country has to decide how to divide its health budget. Although treatment will always be necessary, I believe more money should be spent on preventing illness.\n\nThe main reason is cost. Treating a patient with heart disease or diabetes for many years is extremely expensive, whereas a campaign that persuades people to eat less sugar costs very little. Vaccinations are an even clearer example: a single injection can protect a child from a disease that might otherwise need months of hospital care.\n\nSome people argue that our health is our own responsibility, so governments should not interfere. It is true that we choose what we eat. However, people can only make good choices if they are given clear information and have safe places to exercise, and these are things that only a government can provide.\n\nOn the other hand, many illnesses and accidents cannot be prevented, so hospitals must still be properly funded.\n\nIn conclusion, prevention should receive a larger share of the budget, but never at the expense of the care that sick people need.",
+        trap: "Write about the question on the paper. Here it is about spending, so every paragraph should come back to money and choices, not to health in general.",
+      },
+      {
+        label: "Writing 2 · B2 First Part 2 (report)",
+        task: 2,
+        prompt:
+          "Your college wants to help students live more healthily. The principal has asked you to write a report on the students' lifestyle. In your report, you should say what students do well, describe what is not so healthy, and recommend one or two changes the college could make.\n\nWrite your report.",
+        target: "Write your answer in 140–190 words in an appropriate style.",
+        plan: [
+          { role: "Title and aim", idea: "Report headings; say what the report is for", develop: ["based on a survey of 60 students"] },
+          { role: "What is good", idea: "Heading: Strengths", develop: ["most walk or cycle; sports clubs well attended"] },
+          { role: "What is not", idea: "Heading: Problems", develop: ["fried food and sweet drinks in the canteen", "late nights before exams"] },
+          { role: "Recommendations", idea: "Heading: Recommendations, with passives", develop: ["fruit and water should be offered at lower prices", "study rooms could be opened earlier"] },
+        ],
+        model:
+          "Report on students' health\n\nIntroduction\nThe aim of this report is to describe students' lifestyle and suggest how it could be improved. It is based on a survey of sixty students and on my own observations.\n\nWhat students do well\nMost students walk or cycle to college, and the sports clubs are well attended, especially football and badminton. Smoking is rare, and nearly everyone said they knew it was harmful.\n\nWhat is less healthy\nThe main problem is food. The canteen mainly sells fried snacks and sweet drinks, which are cheaper than healthier choices. In addition, many students said they slept fewer than six hours a night before exams.\n\nRecommendations\nFirstly, fruit and bottled water should be offered at lower prices, so that the healthy choice is also the cheap one. Secondly, I suggest that the library is opened earlier in the morning, so students can study at the start of the day rather than late at night. If these changes are made, I believe students will feel healthier and study better.",
       },
     ],
   },
@@ -382,7 +379,7 @@ export const B2_03: CourseUnit = {
       ["overuse", "use something too much"],
     ],
     phrases: ["public health experts", "carry out a blood test", "national programmes", "have no symptoms", "measure blood pressure", "be up to date", "make a huge difference", "public trust"],
-    sentences: ["Take handwashing.", "None of these measures works without public trust, however.", "It is clearly better never to develop an illness than to be cured of it."],
+    sentences: ["Take handwashing.", "None of these measures works without public trust, however.", "In conclusion, prevention should receive a larger share of the budget, but never at the expense of the care that sick people need."],
   },
 
   review: [

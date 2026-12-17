@@ -23,7 +23,7 @@ export const I5_R1: CourseCheck = {
     tasks: [
       {
         kind: "headings",
-        title: "Questions 1–4: Matching headings",
+        title: "Matching headings",
         instruction:
           "Choose the correct heading for paragraphs B–E from the list of headings. There are more headings than paragraphs, so you will not use them all. Read the whole paragraph and ask what it is mainly about; a heading that matches only one detail is usually wrong.",
         headings: [
@@ -45,7 +45,7 @@ export const I5_R1: CourseCheck = {
       },
       {
         kind: "tfng",
-        title: "Questions 5–8: True / False / Not Given",
+        title: "True / False / Not Given",
         instruction:
           "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. NOT GIVEN means the passage does not say; do not use your own knowledge.",
         items: [
@@ -57,7 +57,7 @@ export const I5_R1: CourseCheck = {
       },
       {
         kind: "gaps",
-        title: "Questions 9–12: Sentence completion",
+        title: "Sentence completion",
         instruction:
           "Complete the sentences. Choose NO MORE THAN TWO WORDS from the passage for each answer. Copy the words exactly as they are spelt in the passage.",
         items: [

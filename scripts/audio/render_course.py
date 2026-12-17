@@ -135,6 +135,7 @@ def main():
         factor = 1.0
         for attempt in range(3):
             chunks, t, prev, words, issues, speech = [silence(0.7)], 0.7, None, 0, [], 0.0
+            marks = []  # start and end of each line, in seconds
             for line in u["script"]:
                 sp = voices[line["who"]]
                 say = speakable(line["text"])
@@ -164,6 +165,7 @@ def main():
                     issues.append(f"long gap {longest/100:.1f}s: {line['text'][:60]}")
                 if float(np.max(np.abs(a))) > 0.99:
                     issues.append(f"clipping: {line['text'][:60]}")
+                marks.append([round(t, 3), round(t + dur, 3)])
                 chunks.append(a); t += dur; words += n; speech += dur
                 prev = line["who"]
             wpm = words / (speech / 60)
@@ -179,7 +181,8 @@ def main():
                         "-ac", "1", "-ar", "24000", "-b:a", "48k", mp3], check=True)
         os.remove(wav)
         q = {"minutes": round(len(audio) / SR / 60, 2), "wpm": round(wpm), "target": target,
-             "kb": os.path.getsize(mp3) // 1024, "voices": {n: v["voice"] for n, v in voices.items()}, "issues": issues}
+             "kb": os.path.getsize(mp3) // 1024, "voices": {n: v["voice"] for n, v in voices.items()}, "issues": issues,
+             "lines": marks}
         qa[u["code"]] = q
         json.dump(qa, open(qa_path, "w"), indent=1, ensure_ascii=False)
         print(u["code"], q["minutes"], "min", q["wpm"], "wpm (target", target, ")", q["kb"], "KB", q["voices"], issues or "", flush=True)

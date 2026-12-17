@@ -8,14 +8,14 @@ export const B2_05: CourseUnit = {
   title: "Changing landscapes",
   theme: "Environment",
   topic: "environment",
-  ielts: "Writing Task 1: describing changes on two maps; conditionals for talking about past choices and present results",
+  ielts: "B2 First Writing: essay and article; B2 First Speaking: long turn and collaborative task",
   goals: [
     "read an article about a coastline that has changed and match headings to paragraphs",
     "use second, third and mixed conditionals to talk about unreal situations, past choices and their results now",
     "follow a guided talk about a park and complete notes about places on a map",
     "say would have and had in their short spoken forms: would've, wouldn't have, you'd",
-    "describe a natural place that has changed and say how you feel about it",
-    "write a report comparing two maps and an opinion essay about land use",
+    "compare photographs of beaches used in different ways, and discuss with a partner how change affects a seaside town (B2 First Speaking)",
+    "write a B2 First essay on protecting farmland and an article about a place that has changed",
   ],
 
   warmup: {
@@ -277,89 +277,85 @@ export const B2_05: CourseUnit = {
   },
 
   speaking: {
+    exam: "B2 First",
     part1: [
       "Do you prefer spending time by the sea, in the mountains or in the city? Why?",
       "Are there many green spaces in the area where you live?",
       "Has the weather in your hometown changed since you were a child?",
       "What do people in your area do to protect the environment?",
     ],
-    card: {
-      cue: "Describe a natural place (a beach, a forest, a river or a park) that has changed.",
-      points: ["where it is", "what it was like before", "what changed it"],
-      explain: "and explain how you feel about the change.",
-    },
-    notes: [
-      "beach in Quảng Ngãi, near grandparents",
-      "childhood: casuarina trees, fields, dark sky, stars",
-      "8 years ago: resort, trees cut, cafés on the road",
-      "good: jobs (cousin = receptionist); bad: narrower sand, waves",
-      "mixed feelings; replant the trees",
+    pictures: [
+      "A family is having a picnic on a quiet beach with clean sand and palm trees. There is nobody else around.",
+      "Bulldozers are working on a beach where a large hotel is being built. Some fishing boats are pulled up on the sand nearby.",
     ],
-    model: {
-      band: "around Band 7",
-      text:
-        "Well, I'd like to describe a small beach in Quảng Ngãi province, about twenty minutes by motorbike from my grandparents' house. I spent every summer there until I was around fifteen, so it's a place that means a lot to me.\n\nWhen I was a kid, the beach was really wild. There was a long row of casuarina trees along the sand, and behind them there were just rice fields and a few fishing families. At night it was completely dark, and you could see thousands of stars.\n\nThe big change came about eight years ago, when a company built a resort right next to the beach. They cut down most of the trees to make space for a hotel and a swimming pool, and now there are restaurants and cafés all along the road. To be fair, it has brought jobs, and my cousin actually works as a receptionist there. But the sand has become much narrower, and local people told me the waves come further up the beach than they used to.\n\nHonestly, I have mixed feelings about it. If the resort hadn't been built, my cousin would probably have moved to Hồ Chí Minh City to find work, like most young people from the area. On the other hand, if the company had kept the trees, I think the beach would be in much better condition today. If I didn't love that place so much, I wouldn't have gone back there so often to see what's happening. What I'd really like is for the local government to plant the trees again, because then both the tourists and the villagers would benefit.",
+    longTurn: {
+      task: "Your photographs show beaches that are being used in different ways. Compare the photographs, and say how the people in each place might feel about the beach.",
+      question: "How might the people in each place feel about the beach?",
+      partner: "Would you prefer to spend a holiday at a quiet beach or a busy resort? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some things that could change a town by the sea, and a question for you to discuss.",
+      question: "How might these things change life in a town by the sea?",
+      prompts: ["a new airport", "large hotels", "a sea wall", "more fishing boats", "a national park"],
+      decide: "Which change would be the best for the people who live there?",
+    },
+    model: {
+      band: "B2 First: a strong answer (Grade A)",
+      text:
+        "Both photographs show beaches, but they're being used in completely different ways. In the first, a family is having a picnic on a quiet, empty beach, whereas the second shows a hotel being built right on the sand.\n\nThe family probably feel very lucky. If the beach were crowded, they wouldn't be able to relax like this. They might even think of it as their own secret place.\n\nThe fishermen in the second picture might have mixed feelings. On the one hand, the hotel could bring jobs and tourists who buy their fish. On the other hand, if the hotel hadn't been built there, they would still have space for their boats. I imagine some of them are worried that they'll have to move.\n\nPersonally, I'd feel sad about the second beach, because once a place like that changes, you can't undo it.",
+    },
+    part4: [
       "Should governments protect natural areas even if it means fewer jobs for local people?",
       "How do you think the coastline of Vietnam might look in fifty years' time?",
       "What could ordinary people do to reduce the effects of climate change where they live?",
     ],
     phrases: [
-      "When I was a kid, …",
-      "The big change came about … ago, when …",
-      "To be fair, it has brought …",
-      "Honestly, I have mixed feelings about it.",
-      "If … hadn't been built, … would probably have …",
-      "If they had kept …, it would be … today.",
+      "they're being used in completely different ways",
+      "If the beach were crowded, they wouldn't …",
+      "might have mixed feelings",
+      "If the hotel hadn't been built there, they would still …",
+      "once a place like that changes, you can't undo it",
+      "What would happen if …?",
+      "I hadn't thought of that.",
+      "I think we both agree that …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (maps)",
-        task: 1,
-        prompt:
-          "The two maps below show the village of Sơn Thủy in 2000 and in 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.\n\nMap 1 (2000): A river runs from north to south through the middle of the village. West of the river, houses line a main road that runs east to west. There is a primary school in the north-west and a forest in the south-west. A small wooden bridge crosses the river at the end of the main road. East of the river, the whole area is rice fields.\n\nMap 2 (2025): The river and the houses along the main road are still there. The forest in the south-west has been replaced by a housing estate. The primary school has been extended, and a sports ground has been built next to it. A park with a lake has been built beside the river, in the centre. The wooden bridge has been replaced by a concrete bridge, and the main road now continues across the river. In the north-east, the rice fields have become a factory with a car park. The rice fields in the south-east have not changed.",
-        table: {
-          caption: "Sơn Thủy village: main features in 2000 and 2025 (practice data)",
-          head: ["Area", "2000", "2025"],
-          rows: [
-            ["North-west", "primary school", "primary school (extended) + new sports ground next to it"],
-            ["South-west", "forest", "housing estate"],
-            ["Centre, west bank of the river", "houses along the main road", "houses along the main road + new park with a lake beside the river"],
-            ["River crossing", "small wooden bridge", "concrete bridge; main road continues east across the river"],
-            ["North-east", "rice fields", "factory and car park"],
-            ["South-east", "rice fields", "rice fields (no change)"],
-          ],
-        },
-        target: "at least 150 words (model: about 185)",
-        plan: [
-          { role: "Intro", idea: "Say what the maps show, in your own words", develop: ["show → how the village of Sơn Thủy changed between 2000 and 2025"] },
-          { role: "Overview", idea: "The biggest change and what stayed the same", develop: ["far more developed: housing, industry, leisure", "unchanged: the river, the houses on the main road, the south-east fields"] },
-          { role: "Body 1", idea: "West of the river", develop: ["forest → housing estate", "school extended + sports ground", "new park with a lake"] },
-          { role: "Body 2", idea: "The river and the east", develop: ["wooden bridge → concrete bridge, road extended", "north-east fields → factory + car park", "south-east fields: unchanged"] },
-        ],
-        model:
-          "The maps show how the village of Sơn Thủy changed between 2000 and 2025.\n\nOverall, the village became far more developed, with much of its natural and farming land replaced by housing, industry and leisure facilities. Only the river, the houses along the main road and the rice fields in the south-east stayed the same.\n\nIn 2000, the area west of the river consisted of houses along a main road, a primary school in the north-west and a forest in the south-west. By 2025, the forest had been cleared to make way for a housing estate, while the school had been extended and a sports ground had been added next to it. A park with a lake had also been built beside the river, close to the houses in the centre.\n\nEast of the river, the rice fields in the north-east were replaced by a factory and a car park. To give access to this site, the small wooden bridge was replaced by a concrete one, and the main road was extended across the river. The fields in the south-east, however, remained unchanged.",
-        trap: "Use the passive for changes to a place: \"the forest was cleared\", \"a park had been built\". Do not write \"the forest was disappeared\" or \"the school extended\" (without was / had been). Do not give reasons or opinions; describe only what the maps show.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (opinion essay)",
+        label: "Writing 1 · B2 First Part 1 (essay)",
         task: 2,
         prompt:
-          "In many countries, farmland on the edge of cities is being used to build new housing. Some people think this farmland should be protected. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "at least 250 words (model: about 290)",
+          "In your English class you have been talking about cities and the countryside. Now, your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nShould farmland around cities be protected from new building?\n\nNotes. Write about:",
+        notes: ["the need for new homes", "food and the environment", "your own idea"],
+        target: "Write your essay in 140–190 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase the issue; give a clear position", develop: ["I largely agree that farmland near cities should be protected"] },
-          { role: "Body 1", idea: "The other side: why people build on farmland", develop: ["housing shortage, long journeys", "farming near cities earns little", "a second conditional: If governments banned…, prices would…"] },
-          { role: "Body 2", idea: "Your main reasons", develop: ["fresh food, less transport", "fields absorb rain: a mixed conditional about floods", "concrete is almost impossible to undo"] },
-          { role: "Body 3 + Conclusion", idea: "A better solution; restate your view", develop: ["build upwards, not outwards; old factory sites", "public transport", "too valuable to lose"] },
+          { role: "Intro", idea: "Cities grow; my view: protect most farmland", develop: [] },
+          { role: "Note 1", idea: "New homes", develop: ["people need somewhere to live; prices are rising"] },
+          { role: "Note 2", idea: "Food and environment", develop: ["fresh food close to the city", "fields soak up rain: fewer floods"] },
+          { role: "Own idea", idea: "Build upwards and on old industrial land", develop: [] },
+          { role: "Conclusion", idea: "Protect it; once lost, it cannot be got back", develop: [] },
         ],
         model:
-          "As cities grow, the land around them is often sold to developers, and fields that once produced rice or vegetables quickly disappear under apartment blocks. While I accept that people need affordable homes, I largely agree that farmland on the edge of cities should be protected.\n\nThe main argument for building on farmland is that cities are short of housing. When young families cannot afford to live near their workplaces, they face long journeys every day, and prices in the city centre continue to rise. Supporters of development also point out that farming near a city often earns very little, so landowners understandably want to sell. If governments banned all building on these fields, house prices would almost certainly rise even further.\n\nHowever, I believe the long-term costs of losing this land are greater. Fields close to cities supply fresh food that does not need to travel long distances, which keeps prices down and reduces pollution from lorries. They also absorb rainwater. In several Asian cities, districts that flood every rainy season were rice fields only twenty years ago, and if they had been left as farmland, many of these floods would not happen today. Once land has been covered in concrete, it is almost impossible to turn it back into fields.\n\nA better solution, in my view, is to build upwards rather than outwards. Old factory sites and low-rise areas inside cities could be redeveloped with taller, well-designed apartment buildings, and good public transport would allow people to live a little further out without needing a car.\n\nIn conclusion, although new homes are urgently needed, I am convinced that farmland near cities is too valuable to lose. Governments should make better use of land that has already been built on instead.",
-        trap: "Keep your position the same from the introduction to the conclusion. If you \"largely agree\" in the introduction, do not finish with \"there are good arguments on both sides\".",
+          "As cities grow, fields on their edges are often covered with new housing. In my opinion, most of this farmland should be protected.\n\nOf course, people need somewhere to live. Housing in many cities is so expensive that young people cannot afford a home, and building on cheap farmland seems an easy answer.\n\nHowever, the farms around a city have an important role. They provide fresh food without long, polluting journeys, and the fields soak up heavy rain. If the land around my own city had been protected, the new suburbs would not flood every rainy season, as they do now.\n\nIn addition, there are other places to build. Old factories and empty warehouses could be turned into flats, and new apartment blocks could be taller rather than wider. This would give people homes without losing any more countryside.\n\nTo conclude, farmland should be protected, because once it is covered in concrete, it can never be farmed again.",
+        trap: "A mixed conditional is a good way to show range, but only if it fits the meaning: past cause (\"if the land had been protected\"), present result (\"would not flood now\").",
+      },
+      {
+        label: "Writing 2 · B2 First Part 2 (article)",
+        task: 2,
+        prompt:
+          "You see this announcement on an English-language travel website.\n\nArticles wanted: A place that has changed\nTell us about a place you know that has changed a lot. What was it like before, what is it like now, and do you think the changes have been good?\nWe will publish the most interesting articles.\n\nWrite your article.",
+        target: "Write your answer in 140–190 words in an appropriate style.",
+        plan: [
+          { role: "Title", idea: "Short and interesting", develop: ["Goodbye, fishing village"] },
+          { role: "Before", idea: "Childhood memories", develop: ["grandmother's village, wooden boats, empty beach"] },
+          { role: "Now", idea: "What changed", develop: ["resort, hotels, airport road"] },
+          { role: "Good or bad", idea: "Mixed feelings, with conditionals", develop: ["jobs for young people; if they hadn't built the hotels, my cousins would have moved away"] },
+          { role: "Ending", idea: "A question for the reader", develop: [] },
+        ],
+        model:
+          "Goodbye, fishing village\n\nWhen I was a child, I spent every summer at my grandmother's house in a small fishing village. In the mornings, the beach was covered with wooden boats, and in the afternoons we had it all to ourselves. If I didn't love that place so much, I wouldn't have gone back there so often as an adult.\n\nThe village is hardly recognisable today. A new road from the airport was built ten years ago, and now there are six hotels along the beach and dozens of restaurants. The boats have moved to a small harbour further down the coast.\n\nSo, have the changes been good? Honestly, I have mixed feelings. If the hotels hadn't been built, my cousins would probably have moved to the city to find work, and now they run a successful café. On the other hand, the beach is crowded and much less clean than it used to be.\n\nI suppose every place has to change. But if I could, I would bring back just one quiet morning on that empty beach. Is there a place you feel the same way about?",
       },
     ],
   },

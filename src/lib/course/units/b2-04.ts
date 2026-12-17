@@ -8,14 +8,14 @@ export const B2_04: CourseUnit = {
   title: "The future of work",
   theme: "Work",
   topic: "work",
-  ielts: "Writing Task 2: problem and solution essays; future forms for predictions",
+  ielts: "B2 First Writing: essay and letter of application; B2 First Speaking: long turn and collaborative task",
   goals: [
     "read an article about automation and find information in its paragraphs",
     "use the future continuous and the future perfect to talk about plans and predictions",
     "follow a podcast about careers and complete notes",
     "say will have and will be in their weak forms in fast speech",
-    "talk about jobs and the future in IELTS Speaking Parts 2 and 3",
-    "write a Task 1 report on employment data and a Task 2 problem and solution essay",
+    "compare photographs of people working or training for work, and discuss with a partner what will help people find good jobs (B2 First Speaking)",
+    "write a B2 First essay on how technology is changing work and a letter of application for a summer job",
   ],
 
   warmup: {
@@ -271,86 +271,85 @@ export const B2_04: CourseUnit = {
   },
 
   speaking: {
+    exam: "B2 First",
     part1: [
       "Do you work or are you a student?",
       "What kind of job did you want to do when you were a child?",
       "Would you prefer to work for a large company or a small one? Why?",
       "Do you think you will be doing the same job in ten years' time?",
     ],
-    card: {
-      cue: "Describe a job you would like to do in the future.",
-      points: ["what the job is", "what a person in this job does", "what you need to do to get this job"],
-      explain: "and explain why you would like to do this job.",
-    },
-    notes: [
-      "renewable energy engineer, solar power",
-      "designs and checks solar systems for factories, works outside and in the office",
-      "plan: finish degree in 2 years, internship at energy company, a certificate",
-      "uncle installs solar panels in Ninh Thuận, visited his work last summer",
-      "why: useful for the environment, growing area, not easy to automate",
+    pictures: [
+      "A man in his fifties is sitting at a computer in a training room, learning to use new software. A younger trainer is standing next to him.",
+      "A young woman is working on a laptop in a café. She is wearing headphones and has a coffee next to her.",
     ],
-    model: {
-      band: "around Band 7",
-      text:
-        "I'd like to talk about a job I'm really interested in, which is working as an engineer in renewable energy, especially solar power.\n\nBasically, a solar engineer designs systems that turn sunlight into electricity, for example for factories or office buildings. They visit the site, check how much sun the roof gets, plan where the panels should go and then make sure everything is working safely. So it's a mix of office work and being outside, which really suits me.\n\nI first became interested in it because my uncle installs solar panels in Ninh Thuận, which is one of the sunniest provinces in Vietnam. Last summer I spent a week with him, and I was amazed by how many new projects there were.\n\nAs for how to get the job, I'm studying electrical engineering at the moment, and I'll have finished my degree in about two years. Before that, I'm hoping to do an internship at an energy company, because employers say experience matters a lot. I'll probably also need a certificate in solar installation.\n\nThe main reason I'd like this job is that it's genuinely useful. Vietnam needs more clean energy, so I'd feel I was doing something good for the environment. It's also a growing industry, and it isn't the kind of job that a robot can easily do, because every building is different. I imagine that in ten years' time I'll be working on much bigger projects, maybe even offshore wind farms.",
+    longTurn: {
+      task: "Your photographs show people working or learning for work in different places. Compare the photographs, and say what might be difficult for the people in these situations.",
+      question: "What might be difficult for the people in these situations?",
+      partner: "Would you like to work in a café? Why or why not?",
     },
-    part3: [
+    collab: {
+      task: "Here are some things that people think will help them find a good job in the future, and a question for you to discuss.",
+      question: "How useful will these things be for finding a good job in the future?",
+      prompts: ["a university degree", "speaking another language", "computer skills", "work experience", "being good with people"],
+      decide: "Which one will be the most useful in twenty years' time?",
+    },
+    model: {
+      band: "B2 First: a strong answer (Grade A)",
+      text:
+        "Both photographs show people working with computers, but in quite different situations. In the first one, an older man is being trained to use new software, while the second shows a young woman working on her own in a café.\n\nFor the man, it might be difficult to learn something completely new at his age. Perhaps his job has changed, and he has to retrain. He looks a bit worried, so maybe he's afraid of making mistakes in front of a much younger trainer.\n\nThe woman seems more relaxed, but working in a café has its own problems. It can be noisy, the internet might be unreliable, and it's hard to concentrate when people are coming and going. She's wearing headphones, so I imagine she's trying to block out the noise.\n\nI think the man's situation is harder, but in ten years' time he'll probably be glad he learnt something new.",
+    },
+    part4: [
       "What kinds of jobs do you think will disappear in the future?",
       "Should schools teach practical job skills or general knowledge?",
       "Is it a good thing for people to change careers several times? Why?",
     ],
     phrases: [
-      "I'd like to talk about …",
-      "Basically, a … is someone who …",
-      "I first became interested in it because …",
-      "As for how to get the job, …",
-      "The main reason I'd like this job is that …",
-      "I imagine that in ten years' time I'll be …",
+      "Both photographs show …, but in quite different situations.",
+      "an older man is being trained to …",
+      "Perhaps he has to retrain.",
+      "has its own problems",
+      "In ten years' time, he'll probably …",
+      "I think … will be far more important than …",
+      "Do you agree?",
+      "Let's say … then.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the percentage of workers employed in three sectors in a country in 1995, 2010 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Share of workers by sector (%)",
-          head: ["Sector", "1995", "2010", "2025"],
-          rows: [
-            ["Agriculture", "68", "48", "27"],
-            ["Industry", "12", "22", "33"],
-            ["Services", "20", "30", "40"],
-          ],
-        },
-        target: "160–190 words (at least 150 in the test)",
-        plan: [
-          { role: "Intro", idea: "Say what the table shows, in your own words", develop: ["the percentage of workers employed → the proportion of the workforce in each sector"] },
-          { role: "Overview", idea: "Two main features", develop: ["agriculture fell sharply; industry and services both grew", "by 2025 services were the largest sector"] },
-          { role: "Body 1", idea: "Agriculture", develop: ["68 → 48 → 27: a fall of 41 points", "over two thirds → just over a quarter"] },
-          { role: "Body 2", idea: "Industry and services", develop: ["industry 12 → 22 → 33, almost tripled", "services 20 → 30 → 40, doubled; largest in 2025"] },
-        ],
-        model:
-          "The table shows what proportion of the workforce was employed in agriculture, industry and services in a country in 1995, 2010 and 2025.\n\nOverall, there was a dramatic shift away from farming over the thirty-year period. The share of workers in agriculture fell steadily, while the other two sectors both grew, and by 2025 services had become the largest employer.\n\nIn 1995, agriculture was by far the most important sector, employing more than two thirds of all workers (68%). This figure dropped to 48% in 2010 and then to just 27% in 2025, a fall of 41 percentage points.\n\nIn contrast, the proportion of people working in industry almost tripled, rising from 12% in 1995 to 22% in 2010 and 33% in 2025. The services sector also grew steadily, from a fifth of the workforce in 1995 to 30% in 2010. By 2025, it accounted for 40% of all jobs, which was double its original share and more than either of the other two sectors.",
-        trap: "Do not describe every number in the same way. Group the two sectors that grew together, and use different verbs: fell, dropped, rose, grew, almost tripled, doubled.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (problem and solution)",
+        label: "Writing 1 · B2 First Part 1 (essay)",
         task: 2,
         prompt:
-          "In many countries, machines and computers are now doing jobs that people used to do. What problems does this cause? What can be done to solve these problems? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "260–300 words (at least 250 in the test)",
+          "In your English class you have been talking about how technology is changing work. Now, your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nWill machines create more jobs than they take away?\n\nNotes. Write about:",
+        notes: ["jobs that are disappearing", "new kinds of jobs", "your own idea"],
+        target: "Write your essay in 140–190 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase; say the essay covers problems and solutions", develop: ["automation brings benefits, but also serious problems"] },
-          { role: "Body 1", idea: "Problems", develop: ["routine workers lose jobs; older workers find it hard to retrain", "new jobs are in cities; rural areas lose out → inequality"] },
-          { role: "Body 2", idea: "Solutions", develop: ["government and employers pay for retraining, short courses", "schools teach skills machines find hard; support for new businesses in rural areas"] },
-          { role: "Conclusion", idea: "Summary and final view", develop: ["problems are real but can be managed if acted on early"] },
+          { role: "Intro", idea: "Many people are worried; my view: more jobs overall, but different ones", develop: [] },
+          { role: "Note 1", idea: "Jobs that are disappearing", develop: ["cashiers, factory workers, some office jobs"] },
+          { role: "Note 2", idea: "New jobs", develop: ["app designers, data analysts, repairers of machines", "past example: computers"] },
+          { role: "Own idea", idea: "Retraining", develop: ["new jobs need new skills; older workers may lose out"] },
+          { role: "Conclusion", idea: "More jobs, if people are helped to retrain", develop: [] },
         ],
         model:
-          "In recent decades, machines and computers have taken over many tasks that were once done by people, from sorting goods in warehouses to answering customers' questions. Although this brings clear benefits, such as lower costs and safer working conditions, it also creates serious problems that need to be addressed.\n\nThe most obvious problem is unemployment among people who do routine work. When a factory installs robots, many of its workers may lose their jobs, and those who are older or less educated often find it very hard to retrain. A second problem is inequality. New jobs in technology tend to be created in large cities, so people in rural areas, where traditional factories are closing, may lose out completely. If nothing is done, the gap between rich and poor regions will grow.\n\nThere are, however, several practical solutions. Firstly, governments and employers should share the cost of retraining. Short, practical courses, for example in machine maintenance or customer service, can help workers move into new roles within the same company, as some manufacturers in Vietnam have already shown. Secondly, schools should place more emphasis on skills that machines find hard, such as communication, problem-solving and teamwork, so that the next generation is better prepared. Finally, governments could offer tax benefits to companies that open offices and training centres outside the big cities, which would spread new opportunities more fairly.\n\nIn conclusion, automation can lead to job losses and growing inequality, but these problems are not impossible to manage. If governments, businesses and schools act early, most workers will be able to benefit from new technology rather than suffer because of it.",
-        trap: "A problem and solution essay needs each solution to match a problem you described. Do not list solutions that answer a problem you never mentioned.",
+          "Many people are worried that robots and computers will soon be doing their jobs. In my view, machines will create more jobs than they destroy, but the new jobs will be very different.\n\nThere is no doubt that some jobs are disappearing. Self-service tills are replacing cashiers, and many factory and office tasks are already automated. By 2040, machines will probably have taken over most routine work.\n\nHowever, history shows that technology also creates work. When computers arrived, people feared mass unemployment, yet they led to millions of jobs that nobody had imagined, from web designers to data analysts. Similarly, someone will have to design, programme and repair tomorrow's machines.\n\nThe real problem is that the new jobs need new skills. A fifty-year-old factory worker cannot easily become a programmer, so without proper training, many people could lose out.\n\nIn conclusion, I believe there will be more jobs in the future, not fewer, but only if governments and companies help workers to retrain throughout their lives.",
+        trap: "Your own idea must be a new point, not the first two notes said again. Here retraining is new: it is about who gets the new jobs, not how many there are.",
+      },
+      {
+        label: "Writing 2 · B2 First Part 2 (letter of application)",
+        task: 2,
+        prompt:
+          "You see this advertisement on an international summer camp's website.\n\nSummer helpers wanted\nWe are looking for young people to help run activities for children aged 8 to 12 at our English-speaking camp in July. Write to us and tell us why you would be a good helper, what experience you have, and which activities you could help with.\n\nWrite your letter of application.",
+        target: "Write your answer in 140–190 words in an appropriate style.",
+        plan: [
+          { role: "Opening", idea: "Dear Sir or Madam; say what you are applying for", develop: [] },
+          { role: "Why me", idea: "Personal qualities", develop: ["patient, energetic, love working with children"] },
+          { role: "Experience", idea: "What you have done", develop: ["helped at a weekend English club for two years"] },
+          { role: "Activities", idea: "What you can help with, with future forms", develop: ["football, drama", "by July I will have finished my first year at university"] },
+          { role: "Close", idea: "Formal ending", develop: ["I look forward to hearing from you. Yours faithfully"] },
+        ],
+        model:
+          "Dear Sir or Madam,\n\nI am writing to apply for a position as a summer helper at your camp in July, which I saw advertised on your website.\n\nI am nineteen and I study English at university in Hà Nội. I am patient and energetic, and I really enjoy working with children. For the last two years, I have helped at a weekend English club for primary school pupils, where I plan games and help the teacher with lessons. This has taught me how to keep a group of excited children busy and happy.\n\nI could help with several activities. I have played football since I was a child, and I would be happy to organise matches. I am also a member of my university drama club, so I could help the children put on a short play at the end of the camp.\n\nBy July, I will have finished my exams, so I will be available for the whole month.\n\nI look forward to hearing from you.\n\nYours faithfully,\nNguyễn Minh Anh",
       },
     ],
   },
@@ -390,5 +389,5 @@ export const B2_04: CourseUnit = {
     },
   ],
 
-  vnTip: "Khi viết bài Task 2 dạng vấn đề và giải pháp, hãy kẻ hai cột: mỗi vấn đề bên trái phải có một giải pháp tương ứng bên phải. Khi nói, luyện đọc nhanh \"I'll have\" thành /aɪləv/, nhưng khi viết luôn dùng đầy đủ \"will have\".",
+  vnTip: "Khi viết bài luận (essay) có vấn đề và giải pháp, hãy kẻ hai cột: mỗi vấn đề bên trái phải có một giải pháp tương ứng bên phải. Khi nói, luyện đọc nhanh \"I'll have\" thành /aɪləv/, nhưng khi viết luôn dùng đầy đủ \"will have\".",
 };

@@ -235,7 +235,8 @@ export const I7_02: CourseUnit = {
       ["Kirra", "Hi everyone, and welcome to the Dockside Streets walk. I'm Kirra, and I work with the city's planning team, so if you've got questions about why things are where they are, I'm the person to blame. The walk takes about forty minutes, and we'll finish down by the river."],
       ["Kirra", "Right, if you'd all like to look at the plan in your leaflet. We're standing at the tram stop, at the southern end of Market Lane. Market Lane's the main street, and it runs straight north from here right up to the river. So the river's ahead of us, to the north."],
       ["Kirra", "Just beside the tram stop, on your right-hand side, is the health centre, the building with the green roof. Now, some of you might have an older leaflet that shows the health centre further up the lane. That was the original plan, but in the consultation a lot of older residents said they wanted it as close to the tram as possible, so it moved down here. And directly across the lane, on your left, the fenced-off area is where a housing co-operative will start building next year."],
-      ["Kirra", "OK, let's walk on. Halfway up Market Lane, on the left, you'll see a long brick building with arched windows. That's the old rope warehouse, built in 1911, and it's now the district library, with studios for artists on the two upper floors. The studios are let at half the market rent for the first five years, which is how we've managed to keep local artists here rather than losing them to the suburbs. Opposite the library, on the right, is one of the new mixed-use blocks, with shops at street level and flats above."],
+      ["Kirra", "OK, let's walk on. Halfway up Market Lane, on the left, you'll see a long brick building with arched windows. That's the old rope warehouse, built in 1911, and it's now the district library, with studios for artists on the two upper floors. The studios are let at half the market rent for the first five years, which is how we've managed to keep local artists here rather than losing them to the suburbs."],
+      ["Kirra", "Opposite the library, on the right, is one of the new mixed-use blocks, with shops at street level and flats above."],
       ["Kirra", "If you look past that block, right over at the eastern edge of the site, you'll see the sports courts. That area was originally going to be a multi-storey car park, but the teenagers who came to our workshops made such a convincing case that the plan was changed. The courts are floodlit until ten every night, and they're free."],
       ["Kirra", "Keep going and you'll reach the river, where Market Lane meets Quay Street. Right at the junction, on the water's edge, is the fish market. It's been on this exact spot, in one form or another, for well over a century, and keeping it here was the single most common request we received. It opens at four in the morning, so if you want the best fish, you need to be early. The new roof, by the way, collects rainwater, which is used to wash down the floors."],
       ["Kirra", "From the market, if you turn left and walk to the far western end of Quay Street, you come to the riverside park and the children's playground. I'd recommend it if you've got little ones with you. And at the other end of Quay Street, the eastern end, also by the water, is the new primary school. People often expect the school to be next to the playground, but we put it at the eastern end so that its entrance would be away from the market traffic."],
@@ -244,29 +245,38 @@ export const I7_02: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening Part 2: Plan labelling",
-        instruction:
-          "Label the plan. Choose the correct letter, A–H. The plan: the river runs along the northern edge of the site. Market Lane runs from the tram stop in the south straight north to the river. Quay Street runs west to east along the river. A = west side of Market Lane, beside the tram stop. B = east side of Market Lane, beside the tram stop. C = west side of Market Lane, halfway up. D = east side of Market Lane, halfway up. E = western end of Quay Street, by the river. F = on the river, where Market Lane meets Quay Street. G = eastern end of Quay Street, by the river. H = eastern edge of the site, behind D. Before you listen, decide which way the speaker is facing: if she faces north, on your right means east and on your left means west.",
-        items: [
-          { q: "health centre", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 1 },
-          { q: "library", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 2 },
-          { q: "sports courts", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 7 },
-          { q: "fish market", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 5 },
-          { q: "children's playground", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 4 },
-          { q: "primary school", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 6 },
-        ],
-      },
-      {
-        kind: "choice",
         title: "IELTS Listening Part 2: Multiple choice",
         instruction: "Choose the correct letter, A, B or C. The words in the options will not be the same as the words you hear: listen for the meaning.",
         items: [
+          {
+            q: "Kirra says visitors can ask her about",
+            options: [
+              "the history of the old docks.",
+              "why buildings are in their present positions.",
+              "how to rent a flat in the district.",
+            ],
+            answer: 1,
+          },
+          {
+            q: "Where will the walk end?",
+            options: ["at the tram stop", "beside the river", "in the old quarter"],
+            answer: 1,
+          },
           {
             q: "Why was the health centre built in its present position?",
             options: [
               "Older residents wanted it close to public transport.",
               "The original site was needed for the housing co-operative.",
               "The green roof needed more space than the first site allowed.",
+            ],
+            answer: 0,
+          },
+          {
+            q: "What will happen on the fenced-off land across the lane from the health centre?",
+            options: [
+              "A group of residents will build homes there.",
+              "A car park will be built there next year.",
+              "The fish market will move there.",
             ],
             answer: 0,
           },
@@ -279,23 +289,23 @@ export const I7_02: CourseUnit = {
             ],
             answer: 1,
           },
-          {
-            q: "What does Kirra say about the fish market?",
-            options: [
-              "It moved to its present site after the consultation.",
-              "It is open only in the early morning.",
-              "Water from its roof is used for cleaning.",
-            ],
-            answer: 2,
-          },
-          {
-            q: "When is the footbridge now expected to open?",
-            options: ["in March", "in January", "in October"],
-            answer: 0,
-          },
+        ],
+      },
+      {
+        kind: "choice",
+        title: "IELTS Listening Part 2: Plan labelling",
+        instruction:
+          "Label the plan. Choose the correct letter, A–H. The plan: the river runs along the northern edge of the site. Market Lane runs from the tram stop in the south straight north to the river. Quay Street runs west to east along the river. A = west side of Market Lane, beside the tram stop. B = east side of Market Lane, beside the tram stop. C = west side of Market Lane, halfway up. D = east side of Market Lane, halfway up. E = western end of Quay Street, by the river. F = on the river, where Market Lane meets Quay Street. G = eastern end of Quay Street, by the river. H = eastern edge of the site, behind D. Before you listen, decide which way the speaker is facing: if she faces north, on your right means east and on your left means west.",
+        items: [
+          { q: "shops and flats", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 3 },
+          { q: "sports courts", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 7 },
+          { q: "fish market", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 5 },
+          { q: "children's playground", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 4 },
+          { q: "primary school", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 6 },
         ],
       },
     ],
+    pause: 4,
   },
 
   pron: {

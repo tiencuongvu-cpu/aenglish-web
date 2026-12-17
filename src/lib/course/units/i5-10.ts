@@ -237,8 +237,8 @@ export const I5_10: CourseUnit = {
           { q: "How many responses could the students use?", options: ["100", "134", "142"], answer: 1 },
           { q: "What was the most successful way of finding people to take part?", options: ["putting up posters around the campus", "posting on social media", "asking lecturers to share the link"], answer: 2 },
           { q: "Which source did respondents trust most?", options: ["the national broadcaster", "newspapers' websites", "influencers"], answer: 0 },
+          { q: "Why was Daniel surprised by the results?", options: ["He expected people his age to trust influencers more.", "He expected fewer people to use social media.", "He expected newspapers to come last."], answer: 0 },
           { q: "Why did many respondents distrust influencers?", options: ["They post too often.", "They are paid to promote products.", "They are too young to be experts."], answer: 1 },
-          { q: "What does the tutor say about the students' conclusion?", options: ["It is too short.", "It needs a chart.", "It claims more than the data shows."], answer: 2 },
         ],
       },
       {
@@ -255,6 +255,7 @@ export const I5_10: CourseUnit = {
         ],
       },
     ],
+    pause: 9,
   },
 
   pron: {

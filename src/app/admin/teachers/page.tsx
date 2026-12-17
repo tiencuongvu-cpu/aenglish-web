@@ -26,7 +26,7 @@ export default async function TeachersPage() {
         <div>
           <p className="eyebrow">Teachers</p>
           <h1 className="h1 mt-2">Teachers</h1>
-          <p className="mt-2 max-w-2xl text-mute">Each teacher sees only the classes you give them. Give a class on the Classes page: as its main teacher, with full rights, or for marking only. New teachers sign up at /teach and wait here for your approval.</p>
+          <p className="mt-2 max-w-2xl text-mute">Each teacher sees only the classes you give them. Give a class on the Classes page: as a lead teacher (a class can have several) or as a teaching assistant. You are in the pool too: add yourself to a class you teach and it appears under Classes I teach. New teachers sign up at /teach and wait here for your approval.</p>
         </div>
         <div className="flex flex-wrap gap-2">
           <Link href="/admin/classes#new-class" className="btn">+ Open a class for a teacher</Link>
@@ -66,13 +66,13 @@ export default async function TeachersPage() {
                 ))}
               </dl>
               <p className="text-sm">
-                <b>Main teacher of:</b>{" "}
+                <b>First lead teacher of:</b>{" "}
                 {t.main.length ? t.main.map((c, i) => (<span key={c.id}>{i ? ", " : ""}<Link href={`/teacher/classes/${c.id}`} className="text-brand-700 underline">{c.name}</Link></span>)) : <span className="text-mute">no class yet</span>}
                 {t.co.length > 0 && (
                   <>
                     <br />
-                    <b>Also helps in:</b>{" "}
-                    {t.co.map((c, i) => (<span key={c.id}>{i ? ", " : ""}<Link href={`/teacher/classes/${c.id}`} className="text-brand-700 underline">{c.name}</Link> ({c.role === "marking" ? "marking only" : "full rights"})</span>))}
+                    <b>Also teaches in:</b>{" "}
+                    {t.co.map((c, i) => (<span key={c.id}>{i ? ", " : ""}<Link href={`/teacher/classes/${c.id}`} className="text-brand-700 underline">{c.name}</Link> ({c.role === "marking" ? "teaching assistant" : "lead teacher"})</span>))}
                   </>
                 )}
               </p>

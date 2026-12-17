@@ -212,7 +212,22 @@ export function lastPeriods(unit: Unit, n: number, today = vnToday()) {
 }
 
 export type Payout = { id: string; teacher_id: string; month: string; amount: number; paid_on: string; method: "cash" | "bank" | "other"; note: string | null };
-export type ClassPay = { teacherId: string | null; share: number | null };
+/**
+ * Who earns a class's teacher share (classes.teacher_share, % of money received). `split` lists the other lead
+ * teachers and teaching assistants with the % of that share the admin gave them (migration 031); the first lead
+ * teacher (teacherId) gets what is left, 100% when nobody else has a share.
+ */
+export type ClassPay = { teacherId: string | null; share: number | null; split?: { teacherId: string; pct: number }[] };
+
+/** Each teacher's % of the money received in a class, after the admin's split. */
+export function payShares(c: ClassPay): { teacherId: string; pct: number }[] {
+  if (c.share == null) return [];
+  const others = (c.split ?? []).filter((s) => s.pct > 0);
+  const given = Math.min(100, others.reduce((t, s) => t + s.pct, 0));
+  const out = others.map((s) => ({ teacherId: s.teacherId, pct: (c.share! * s.pct) / 100 }));
+  if (c.teacherId && given < 100) out.push({ teacherId: c.teacherId, pct: (c.share * (100 - given)) / 100 });
+  return out;
+}
 
 /**
  * Revenue for each month or quarter: money received, the teachers' share of it (class share × money received
@@ -247,10 +262,12 @@ export function teacherPay(bills: Bill[], payments: Payment[], classes: Map<stri
   const get = (t: string, m: string) => rows.get(key(t, m)) ?? rows.set(key(t, m), { teacherId: t, month: m, received: 0, earned: 0, paid: 0 }).get(key(t, m))!;
   for (const r of receipts(bills, payments)) {
     const c = r.bill.class_id ? classes.get(r.bill.class_id) : undefined;
-    if (!c?.teacherId || c.share == null) continue;
-    const row = get(c.teacherId, r.day.slice(0, 7));
-    row.received += r.amount;
-    row.earned += Math.round((r.amount * c.share) / 100);
+    if (!c) continue;
+    for (const s of payShares(c)) {
+      const row = get(s.teacherId, r.day.slice(0, 7));
+      row.received += r.amount;
+      row.earned += Math.round((r.amount * s.pct) / 100);
+    }
   }
   for (const p of payouts) get(p.teacher_id, p.month).paid += p.amount;
   return [...rows.values()].map((r) => ({ ...r, owed: Math.max(0, r.earned - r.paid) })).sort((a, b) => b.month.localeCompare(a.month));

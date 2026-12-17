@@ -115,7 +115,7 @@ export default function ClassFees({ classId, plan, students, bills, payments, di
             <p className="text-xs text-mute sm:col-span-4">The plan fills in new bills. Changing it does not change bills that already exist. Leave the fee empty to clear the plan.</p>
           </form>
         ) : (
-          <p><b>Fee plan:</b> not set yet. The class&apos;s main teacher or the admin sets it.</p>
+          <p><b>Fee plan:</b> not set yet. A lead teacher of the class or the admin sets it.</p>
         )}
         <Note where="plan" />
         {isAdmin && (
@@ -220,7 +220,7 @@ export default function ClassFees({ classId, plan, students, bills, payments, di
           </tbody>
         </table>
       </div>
-      {!manage && <p className="text-xs text-mute">You can see the fees for this class. Recording payments and sending reminders are done by the class&apos;s main teacher or the admin.</p>}
+      {!manage && <p className="text-xs text-mute">You can see the fees for this class. Recording payments and sending reminders are done by the class&apos;s lead teachers or the admin.</p>}
     </div>
   );
 }

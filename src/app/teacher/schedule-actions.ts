@@ -2,24 +2,26 @@
 
 /** Class timetable and attendance (Vu, 14 Dec 2026). Row Level Security lets only the class's teachers and the admin write. */
 import { revalidatePath } from "next/cache";
-import { classRole } from "@/lib/class-access";
+import { canManage, classRole } from "@/lib/class-access";
 import { teacherCtx } from "@/lib/teacher-ctx";
 
 type Result = { ok?: string; error?: string };
 const STATUS = ["present", "late", "absent", "excused"] as const;
 type Status = (typeof STATUS)[number];
 
-async function ctxFor(classId: string) {
+async function ctxFor(classId: string, manage = false) {
   const ctx = await teacherCtx();
   const role = await classRole(ctx.supabase, classId);
   if (!role) throw new Error("This is not one of your classes.");
+  // Teaching assistants take attendance; only lead teachers change the timetable.
+  if (manage && !canManage(role)) throw new Error("Only a lead teacher of this class can change the timetable.");
   return ctx;
 }
 
 /** Add one lesson, or the same lesson every week for a few weeks. Times are Vietnam time. */
 export async function addSessions(classId: string, form: { date: string; time: string; minutes: number; topic: string; place: string; weeks: number }): Promise<Result> {
   try {
-    const ctx = await ctxFor(classId);
+    const ctx = await ctxFor(classId, true);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(form.date) || !/^\d{2}:\d{2}$/.test(form.time)) return { error: "Pick a date and a time." };
     const minutes = Math.max(15, Math.min(300, Math.round(Number(form.minutes) || 90)));
     const weeks = Math.max(1, Math.min(26, Math.round(Number(form.weeks) || 1)));
@@ -44,7 +46,7 @@ export async function addSessions(classId: string, form: { date: string; time: s
 
 export async function updateSession(classId: string, id: string, form: { topic: string; place: string }): Promise<Result> {
   try {
-    const ctx = await ctxFor(classId);
+    const ctx = await ctxFor(classId, true);
     const { error } = await ctx.supabase.from("class_sessions").update({ topic: form.topic.trim().slice(0, 200) || null, place: form.place.trim().slice(0, 300) || null }).eq("id", id).eq("class_id", classId);
     if (error) return { error: error.message };
     revalidatePath(`/teacher/classes/${classId}/schedule`);
@@ -56,7 +58,7 @@ export async function updateSession(classId: string, id: string, form: { topic: 
 
 export async function deleteSession(classId: string, id: string): Promise<Result> {
   try {
-    const ctx = await ctxFor(classId);
+    const ctx = await ctxFor(classId, true);
     const { error } = await ctx.supabase.from("class_sessions").delete().eq("id", id).eq("class_id", classId);
     if (error) return { error: error.message };
     revalidatePath(`/teacher/classes/${classId}/schedule`);

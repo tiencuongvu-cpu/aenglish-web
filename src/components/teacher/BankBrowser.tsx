@@ -94,7 +94,7 @@ export default function BankBrowser({ items, classes }: { items: BankItem[]; cla
       {list.length > shown && (
         <button type="button" className="btn-ghost" onClick={() => setShown(shown + PAGE)}>Show {Math.min(PAGE, list.length - shown)} more</button>
       )}
-      {classes.length === 0 && <p className="text-sm text-mute">You can browse everything here. To set work you need a class of your own, or full rights in one.</p>}
+      {classes.length === 0 && <p className="text-sm text-mute">You can browse everything here. To set work you need to be a lead teacher of a class.</p>}
     </div>
   );
 }

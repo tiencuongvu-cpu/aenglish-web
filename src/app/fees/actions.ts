@@ -32,7 +32,7 @@ async function ctx() {
 
 async function managerOf(classId: string) {
   const c = await ctx();
-  if (!c.isAdmin && !canManage(await classRole(c.supabase, classId))) throw new Error("Only the class's main teacher, a teacher with full rights, or the admin can manage fees for this class.");
+  if (!c.isAdmin && !canManage(await classRole(c.supabase, classId))) throw new Error("Only a lead teacher of the class or the admin can manage fees for this class.");
   return c;
 }
 

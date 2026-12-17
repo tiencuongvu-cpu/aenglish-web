@@ -24,7 +24,7 @@ export function CreateClassForTeacher({ action, teachers }: { action: Action; te
       </div>
       <ClassCourseFields levels={LEVELS} idPrefix="nc" />
       <div>
-        <label className="label" htmlFor="nc-teacher">Main teacher</label>
+        <label className="label" htmlFor="nc-teacher">Lead teacher</label>
         <select className="input" id="nc-teacher" name="teacher_id" required defaultValue="">
           <option value="" disabled>Choose…</option>
           {teachers.map((t) => (
@@ -44,13 +44,13 @@ export function CreateClassForTeacher({ action, teachers }: { action: Action; te
   );
 }
 
-/** Admin: add another teacher to a class, with full rights or for marking only. */
+/** Admin: add another lead teacher or a teaching assistant to a class, from the approved teacher pool (the admin included). */
 export function AddClassTeacher({ action, teachers, classId }: { action: Action; teachers: Teacher[]; classId: string }) {
   const [state, formAction, pending, done] = useFormAction(action, undefined, { reset: true });
   return (
     <form onSubmit={formAction} className="flex flex-wrap items-end gap-2" data-add-class-teacher>
       <div className="min-w-0 flex-1">
-        <label className="label" htmlFor={`at-${classId}`}>Add a teacher</label>
+        <label className="label" htmlFor={`at-${classId}`}>Add a lead teacher or assistant</label>
         <select className="input" id={`at-${classId}`} name="teacher_id" required defaultValue="">
           <option value="" disabled>Choose…</option>
           {teachers.map((t) => (
@@ -59,10 +59,10 @@ export function AddClassTeacher({ action, teachers, classId }: { action: Action;
         </select>
       </div>
       <div>
-        <label className="label" htmlFor={`ar-${classId}`}>Rights</label>
+        <label className="label" htmlFor={`ar-${classId}`}>Role</label>
         <select className="input" id={`ar-${classId}`} name="role" defaultValue="full">
-          <option value="full">Full (like the main teacher)</option>
-          <option value="marking">Marking only</option>
+          <option value="full">Lead teacher</option>
+          <option value="marking">Teaching assistant</option>
         </select>
       </div>
       <button className="btn-soft min-h-10" disabled={pending}>{stateLabel(pending, done, "Add", "Adding…", "Added")}</button>

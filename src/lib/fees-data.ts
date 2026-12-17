@@ -32,3 +32,25 @@ export async function loadFees(supabase: Supa, opts: { classIds?: string[]; stud
   }
   return { enabled: true, bills: list, payments, discounts: (discounts ?? []) as Discount[] };
 }
+
+/** The admin's pay split per class (migration 031): other lead teachers and assistants with their % of the class share. */
+export async function loadPaySplits(supabase: Supa, classIds?: string[]): Promise<Map<string, { teacherId: string; pct: number }[]>> {
+  const out = new Map<string, { teacherId: string; pct: number }[]>();
+  if (classIds && !classIds.length) return out;
+  let q = supabase.from("class_teachers").select("class_id, teacher_id, share_pct");
+  if (classIds) q = q.in("class_id", classIds);
+  const { data, error } = await q;
+  if (error) return out; // before update 031: everything goes to the first lead teacher, as before
+  for (const r of (data ?? []) as { class_id: string; teacher_id: string; share_pct: number | null }[]) {
+    if (!r.share_pct) continue;
+    out.set(r.class_id, [...(out.get(r.class_id) ?? []), { teacherId: r.teacher_id, pct: r.share_pct }]);
+  }
+  return out;
+}
+
+/** Money received per class and month in classes where the signed-in teacher earns a share (migration 031). */
+export async function loadMyClassReceipts(supabase: Supa): Promise<{ class_id: string; month: string; received: number }[] | null> {
+  const { data, error } = await supabase.rpc("my_class_receipts");
+  if (error) return null;
+  return ((data ?? []) as { class_id: string; month: string; received: number | string }[]).map((r) => ({ ...r, received: Number(r.received) }));
+}

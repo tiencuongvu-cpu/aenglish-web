@@ -62,17 +62,30 @@ export async function addClassTeacher(classId: string, _prev: unknown, formData:
   if (!t) return { error: "Choose an approved teacher." };
   const { data: cls } = await supabase.from("classes").select("teacher_id, name").eq("id", classId).maybeSingle();
   if (!cls) return { error: "Class not found." };
-  if (cls.teacher_id === t.id) return { error: `${t.full_name} is already the main teacher of this class.` };
+  if (cls.teacher_id === t.id) return { error: `${t.full_name} is already the first lead teacher of this class.` };
   const { error } = await supabase.from("class_teachers").upsert({ class_id: classId, teacher_id: t.id, role, added_by: userId });
   if (error) return { error: `Could not add the teacher: ${error.message}` };
   refresh();
-  return { ok: `${t.full_name} now ${role === "full" ? "teaches" : "helps mark"} ${cls.name}.` };
+  return { ok: `${t.full_name} is now ${role === "full" ? "a lead teacher" : "a teaching assistant"} in ${cls.name}.` };
 }
 
-export async function setClassTeacherRole(classId: string, teacherId: string, formData: FormData) {
+/** Change an added teacher's role and, after update 031, their % of the class's teacher share. */
+export async function setClassTeacherRole(classId: string, teacherId: string, formData: FormData): Promise<{ error?: string } | void> {
   const { supabase } = await adminCtx();
   const role = str(formData, "role") === "marking" ? "marking" : "full";
-  await supabase.from("class_teachers").update({ role }).eq("class_id", classId).eq("teacher_id", teacherId);
+  const raw = formData.get("share_pct");
+  if (raw === null) {
+    await supabase.from("class_teachers").update({ role }).eq("class_id", classId).eq("teacher_id", teacherId);
+    refresh();
+    return;
+  }
+  const pct = Math.round(Number(raw));
+  if (!Number.isFinite(pct) || pct < 0 || pct > 100) return { error: "Give a share from 0 to 100%." };
+  const { data: others } = await supabase.from("class_teachers").select("teacher_id, share_pct").eq("class_id", classId).neq("teacher_id", teacherId);
+  const taken = ((others ?? []) as { share_pct: number | null }[]).reduce((t, r) => t + (r.share_pct ?? 0), 0);
+  if (taken + pct > 100) return { error: `The other teachers already have ${taken}%. This teacher can have at most ${100 - taken}%.` };
+  const { error } = await supabase.from("class_teachers").update({ role, share_pct: pct }).eq("class_id", classId).eq("teacher_id", teacherId);
+  if (error) return { error: error.message.includes("share_pct") ? "Pay shares need database update 031 first." : error.message };
   refresh();
 }
 

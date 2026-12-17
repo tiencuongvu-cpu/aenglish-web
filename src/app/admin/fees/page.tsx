@@ -2,7 +2,7 @@ import FeeBoard from "@/components/admin/FeeBoard";
 import FeeReport from "@/components/fees/FeeReport";
 import { requireRole } from "@/lib/auth";
 import { contactEmails } from "@/lib/contact-email";
-import { loadFees } from "@/lib/fees-data";
+import { loadFees, loadPaySplits } from "@/lib/fees-data";
 import type { Payout } from "@/lib/fees";
 
 export const metadata = { title: "Fees", robots: { index: false } };
@@ -10,8 +10,9 @@ export const dynamic = "force-dynamic";
 
 export default async function FeesPage() {
   const { supabase } = await requireRole("admin");
-  const [fees, { data: people }, { data: classes }, { data: members }, { data: staff }, payoutsRes] = await Promise.all([
+  const [fees, splits, { data: people }, { data: classes }, { data: members }, { data: staff }, payoutsRes] = await Promise.all([
     loadFees(supabase),
+    loadPaySplits(supabase),
     supabase.from("profiles").select("id, full_name, status").eq("role", "student").order("full_name"),
     supabase.from("classes").select("*").order("name"),
     supabase.from("class_members").select("class_id, student_id"),
@@ -43,7 +44,7 @@ export default async function FeesPage() {
             bills={fees.bills}
             payments={fees.payments}
             students={studentMap}
-            classes={(classes ?? []).map((c) => ({ id: c.id, name: c.name, teacherId: c.teacher_id, share: (c as { teacher_share?: number | null }).teacher_share ?? null }))}
+            classes={(classes ?? []).map((c) => ({ id: c.id, name: c.name, teacherId: c.teacher_id, share: (c as { teacher_share?: number | null }).teacher_share ?? null, split: splits.get(c.id) }))}
             payouts={payouts}
             teachers={Object.fromEntries((staff ?? []).map((t) => [t.id, t.full_name]))}
             isAdmin

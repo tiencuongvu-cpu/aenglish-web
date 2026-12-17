@@ -182,7 +182,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               )}
               {role === "marking" && (
                 <p className="mt-2 rounded-2xl bg-butter-100 px-3 py-2 text-sm" data-marking-only>
-                  You can see this class, its students and their work, and mark and give feedback. Adding students, setting tasks and changing materials are done by the class&apos;s main teacher.
+                  You are a teaching assistant in this class. You can see its materials, students and their work, take attendance, write lesson notes, mark and give feedback. Adding students, setting tasks, the timetable, course and fees are done by the lead teachers.
                 </p>
               )}
               <div className="mt-3 flex flex-wrap gap-2">

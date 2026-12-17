@@ -20,7 +20,7 @@ export default async function Classes() {
   const [{ data }, { data: staff }, { data: coRows }, courseRows] = await Promise.all([
     supabase.from("classes").select("id, name, level, description, join_code, teacher_id, profiles!classes_teacher_id_fkey(full_name), class_members(count)").order("created_at", { ascending: false }),
     supabase.from("profiles").select("id, full_name").in("role", ["teacher", "admin"]).eq("status", "active").order("full_name"),
-    supabase.from("class_teachers").select("class_id, teacher_id, role"),
+    supabase.from("class_teachers").select("*"),
     // "course" comes with update 021; before it, every class shows "No course yet".
     // "course_request" (update 029): the course a teacher picked when opening the class, waiting for the admin.
     supabase.from("classes").select("id, course, course_request").then((r) => (r.error ? supabase.from("classes").select("id, course") : r)),
@@ -30,7 +30,9 @@ export default async function Classes() {
   const courseOf = new Map(courseList.map((r) => [String(r.id), r.course ?? null]));
   const otherOf = new Set(courseList.filter((r) => !r.course && r.course_request === "NONE").map((r) => String(r.id)));
   const requestOf = new Map(courseList.filter((r) => !r.course && r.course_request && r.course_request !== "NONE").map((r) => [String(r.id), String(r.course_request)]));
-  const co = (coRows ?? []) as { class_id: string; teacher_id: string; role: "full" | "marking" }[];
+  const co = (coRows ?? []) as { class_id: string; teacher_id: string; role: "full" | "marking"; share_pct?: number | null }[];
+  // Pay split (migration 031): each added teacher's % of the class's teacher share; the first lead teacher gets the rest.
+  const hasShares = co.length === 0 || co.some((t) => t.share_pct !== undefined);
   const classes = (data ?? []) as unknown as Cls[];
   const teachers = (staff ?? []) as { id: string; full_name: string }[];
 
@@ -50,7 +52,7 @@ export default async function Classes() {
 
       <section className="card-pop space-y-3" id="new-class">
         <h2 className="h2 text-2xl">Open a new class</h2>
-        <p className="text-sm text-mute">Choose its main teacher. They see the class straight away and can add students, set tasks, mark and send emails.</p>
+        <p className="text-sm text-mute">Choose its first lead teacher (you can pick yourself). They see the class straight away and can add students, set tasks, mark and send emails. Add more lead teachers or teaching assistants on the class below.</p>
         <CreateClassForTeacher action={createClassFor} teachers={teachers} />
       </section>
 
@@ -90,9 +92,10 @@ export default async function Classes() {
               </div>
             </div>
             <div className="rounded-2xl border border-line bg-white p-3" data-class-teachers>
-              <p className="text-sm font-bold">Teachers of this class</p>
+              <p className="text-sm font-bold">Teaching team</p>
+              <p className="text-xs text-mute">Lead teachers teach and run the class. Teaching assistants take attendance, write lesson notes and mark, but can&apos;t change the course, timetable, tasks, students or fees. Pay: give each added teacher a % of the class&apos;s teacher share; the first lead teacher gets the rest.</p>
               <ul className="mt-2 space-y-2 text-sm">
-                <li className="flex flex-wrap items-center gap-2"><b>{c.profiles?.full_name ?? "—"}</b><span className="badge bg-lime-100">{ROLE_LABEL.main}</span></li>
+                <li className="flex flex-wrap items-center gap-2"><b>{c.profiles?.full_name ?? "—"}</b><span className="badge bg-lime-100">{ROLE_LABEL.main} (first)</span>{hasShares && <span className="text-xs text-mute" data-first-share>Pay: {100 - Math.min(100, co.filter((t) => t.class_id === c.id).reduce((n, t) => n + (t.share_pct ?? 0), 0))}% of the class&apos;s teacher share</span>}</li>
                 {co.filter((t) => t.class_id === c.id).map((t) => (
                   <li key={t.teacher_id} className="flex flex-wrap items-center gap-2">
                     <b>{teachers.find((x) => x.id === t.teacher_id)?.full_name ?? "Teacher"}</b>
@@ -101,6 +104,12 @@ export default async function Classes() {
                         <option value="full">{ROLE_LABEL.full}</option>
                         <option value="marking">{ROLE_LABEL.marking}</option>
                       </select>
+                      {hasShares && (
+                        <label className="flex items-center gap-1 text-xs text-mute">
+                          Pay
+                          <input name="share_pct" type="number" min={0} max={100} step={1} defaultValue={t.share_pct ?? 0} className="input min-h-8 w-16 py-1 text-sm" aria-label="Pay share %" />%
+                        </label>
+                      )}
                       <button className="btn-soft min-h-8 py-1">Save</button>
                     </ActionForm>
                     <ActionForm action={removeClassTeacher.bind(null, c.id, t.teacher_id)}>
@@ -114,7 +123,7 @@ export default async function Classes() {
               </div>
             </div>
             <details className="rounded-2xl bg-paper p-3">
-              <summary className="cursor-pointer text-sm font-bold">Edit name, level, main teacher or description</summary>
+              <summary className="cursor-pointer text-sm font-bold">Edit name, level, first lead teacher or description</summary>
               <div className="mt-3">
                 <ClassForm c={c} teachers={teachers} />
               </div>

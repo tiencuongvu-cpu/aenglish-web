@@ -292,6 +292,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             />
           )}
           {manage && <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} draftOwn={aiOwnTask.bind(null, id)} options={workOptions} isAdmin={profile.role === "admin"} emailNote={emailNote} />}
+          {manage && <p className="text-sm text-mute">Looking for something? <Link href="/teacher/bank" className="font-bold text-brand-600 underline">Search the whole teaching bank</Link> and set it from there.</p>}
         </section>
 
         {/* Students */}

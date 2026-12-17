@@ -108,3 +108,31 @@ export async function confirmAiMark(kind: string, id: string) {
   revalidatePath("/teacher/review");
   revalidatePath("/teacher");
 }
+
+const KEYS: Record<Kind, string[]> = { writing: ["ta", "cc", "lr", "gra"], speaking: ["fc", "lr", "gra", "pr"] };
+
+/**
+ * The teacher's own band for each criterion (Round 3, Vu 17 Dec 2026). Whole bands 0–9; the overall is
+ * the mean rounded down to the half band, the same rule the AI examiner uses. Empty clears them.
+ */
+export async function saveTeacherScores(kind: string, id: string, _prev: unknown, formData: FormData): Promise<Result> {
+  const { ctx, kind: k, a, student } = await load(kind, id);
+  if (!a || !student) return { error: "This practice is not by one of your students." };
+  const keys = KEYS[k as Kind];
+  const raw = keys.map((c) => String(formData.get(c) ?? "").trim());
+  const clear = raw.every((x) => x === "");
+  if (!clear && raw.some((x) => x === "")) return { error: "Give a band for all four criteria, or leave all four empty to remove your bands." };
+  const vals = raw.map(Number);
+  if (!clear && vals.some((v) => !Number.isInteger(v) || v < 0 || v > 9)) return { error: "Each band is a whole number from 0 to 9." };
+  const scores = clear
+    ? null
+    : { ...Object.fromEntries(keys.map((c, i) => [c, vals[i]])), overall: Math.floor((vals.reduce((s, v) => s + v, 0) / 4) * 2) / 2 };
+  const { error } = await createAdminClient()
+    .from(TABLE[k as Kind])
+    .update({ teacher_scores: scores, teacher_scores_by: scores ? ctx.userId : null, teacher_scores_at: scores ? new Date().toISOString() : null })
+    .eq("id", id);
+  if (error) return { error: /teacher_scores/.test(error.message) ? "Your own bands need database update 024 first." : error.message };
+  revalidatePath(`/${k}/attempts/${id}`);
+  revalidatePath("/admin/calibration");
+  return { ok: scores ? `Saved: Band ${(scores as { overall: number }).overall}. The student sees your bands above the AI estimate.` : "Your bands are removed." };
+}

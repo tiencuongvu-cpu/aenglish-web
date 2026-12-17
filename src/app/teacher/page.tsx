@@ -91,6 +91,7 @@ export default async function TeacherHome() {
             <h1 className="h1">My classes</h1>
           </div>
           <div className="flex flex-wrap gap-2">
+            <Link href="/teacher/bank" className="btn-ghost">📚 Teaching bank</Link>
             <Link href="/teacher/fees" className="btn-ghost">💵 Fees</Link>
             <Link href="/teacher/posts" className="btn-ghost">✍️ Write a post or shout-out</Link>
             {canCreate && <a href="#new-class" className="btn">+ New class</a>}

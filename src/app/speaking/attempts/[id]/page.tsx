@@ -127,6 +127,14 @@ export default async function SpeakingAttemptPage({ params }: { params: Promise<
             mine={mine}
             teacher={teacher}
             owner={owner}
+            scores={{
+              enabled: "teacher_scores" in a,
+              criteria: SPEAK_CRITERIA.map((c) => ({ key: c, label: SPEAK_SHORT[c] })),
+              value: ((a as { teacher_scores?: Record<string, number> | null }).teacher_scores ?? null),
+              at: (a as { teacher_scores_at?: string | null }).teacher_scores_at,
+              ai: Object.fromEntries(SPEAK_CRITERIA.map((c) => [c, a[c] ?? null])),
+              aiOverall: a.overall ?? null,
+            }}
           />
 
           {f && (

@@ -295,3 +295,11 @@ export async function emailFeedback(submissionId: string): Promise<Result> {
   revalidatePath(`/teacher/assignments/${s.assignment_id}`);
   return { ok: `Emailed to ${to}.` };
 }
+
+/** Teacher bank (Round 3): set any bank item for one of the teacher's classes, picked on the bank page. */
+export async function assignFromBank(_prev: unknown, formData: FormData): Promise<Result> {
+  const classId = str(formData, "class_id");
+  if (!classId) return { error: "Please choose a class." };
+  formData.delete("mode");
+  return assignWork(classId, _prev, formData);
+}

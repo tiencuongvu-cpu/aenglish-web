@@ -3,6 +3,7 @@ import { monthFacts, monthName, vnMonth, type MonthFacts } from "@/lib/parent-re
 import { createAdminClient } from "@/lib/supabase/server";
 import { firstName } from "@/lib/format";
 import HowToUse from "@/components/HowToUse";
+import ParentNoticeSwitch from "@/components/ParentNoticeSwitch";
 import StudentFees from "@/components/fees/StudentFees";
 import { getSettings } from "@/lib/content/settings";
 import { billState, owed, vnd, type Bill, type Payment } from "@/lib/fees";
@@ -59,14 +60,14 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
   const { data: link } = await db.from("parent_links").select("student_id").eq("token", token).maybeSingle();
   if (!link) notFound();
   const sid = (link as { student_id: string }).student_id;
-  const { data: st } = await db.from("profiles").select("full_name, role").eq("id", sid).maybeSingle();
+  const { data: st } = await db.from("profiles").select("full_name, role, parent_email").eq("id", sid).maybeSingle();
   if (!st || (st as { role: string }).role !== "student") notFound();
   const name = String((st as { full_name: string }).full_name ?? "");
   const [now, prev] = [vnMonth(0), vnMonth(-1)];
   const [a, b, { data: letters }, { data: cls }, feeRes, settings] = await Promise.all([
     monthFacts(sid, name, now),
     monthFacts(sid, name, prev),
-    db.from("parent_reports").select("period, body, sent_at").eq("student_id", sid).order("period", { ascending: false }).limit(6),
+    db.from("parent_reports").select("period, body, sent_at, updated_at").eq("student_id", sid).order("period", { ascending: false }).limit(6),
     db.from("class_members").select("classes(*)").eq("student_id", sid),
     db.from("fee_records").select("*").eq("student_id", sid).order("created_at", { ascending: false }).limit(50),
     getSettings(),
@@ -74,9 +75,16 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
   // Fee notices (update 017): the same bills the student sees on their dashboard. Empty if fees are not switched on.
   const bills = feeRes.error ? [] : ((feeRes.data ?? []) as Bill[]);
   const { data: payRows } = bills.length ? await db.from("fee_payments").select("id, fee_id, amount, paid_on, method, note").in("fee_id", bills.map((x) => x.id)) : { data: [] };
-  const letter = ((letters ?? []) as { period: string; body: string; sent_at: string | null }[]).find((l) => l.sent_at);
+  // A report shows once the teacher emailed it, or two days after their last change (then it counts as finished).
+  const settled = Date.now() - 2 * 86_400_000;
+  const letter = ((letters ?? []) as { period: string; body: string; sent_at: string | null; updated_at?: string | null }[]).find(
+    (l) => l.body.trim() && (l.sent_at || (l.updated_at && Date.parse(l.updated_at) < settled)),
+  );
   const classes = ((cls ?? []) as unknown as { classes: { name: string; level: string; course?: string | null } | null }[]).map((c) => c.classes).filter(Boolean) as { name: string; level: string; course?: string | null }[];
   const payments = (payRows ?? []) as Payment[];
+  // Email notices switch (update 024). Hidden until the database has it.
+  const prefs = await db.from("email_prefs").select("parent_notices").eq("student_id", sid).maybeSingle();
+  const notices = prefs.error ? null : { on: (prefs.data as { parent_notices?: boolean } | null)?.parent_notices ?? true, email: (st as { parent_email?: string | null }).parent_email ?? null };
   const open = bills.filter((x) => ["due", "partial", "overdue"].includes(billState(x, payments)));
   const toPay = open.reduce((t, x) => t + owed(x, payments), 0);
   const late = open.some((x) => billState(x, payments) === "overdue");
@@ -136,6 +144,15 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
           </section>
         )}
         {bills.length > 0 && <StudentFees bills={bills} payments={payments} classNames={{}} points={null} howToPay={settings.fees.howToPay} who={firstName(name)} />}
+        {notices && (
+          <section id="email-notices" className="card scroll-mt-6 space-y-2" data-parent-notices>
+            <h2 className="font-display text-lg font-bold">Email notices</h2>
+            <p className="text-sm text-mute">
+              {notices.email ? `We send a short email to ${notices.email}` : "When the teacher adds your email, we send a short email"} if homework is late, a fee is due or a new monthly report is ready. Switch it off to stop these emails.
+            </p>
+            <ParentNoticeSwitch token={token} initial={notices.on} />
+          </section>
+        )}
         <HowToUse role="parent" />
         <p className="text-xs text-mute">This page updates every time {firstName(name)} studies. It is private: please do not share the link. Questions? Reply to the teacher&apos;s email or message.</p>
       </div>

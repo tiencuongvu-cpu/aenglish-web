@@ -22,3 +22,18 @@ export async function setWeeklyEmail(on: boolean): Promise<{ ok?: string; error?
   revalidatePath("/student");
   return { ok: on ? "Done! You'll get one short email with each week's story." : "Done. You won't get the weekly email any more." };
 }
+
+/** Turn the automatic notices (late homework, fees) on or off for yourself. Any student can do it. */
+export async function setNotices(on: boolean): Promise<{ ok?: string; error?: string }> {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) return { error: "Please sign in again." };
+  const { data: p } = await supabase.from("profiles").select("role").eq("id", user.id).maybeSingle();
+  if (p?.role !== "student") return { error: "Only students have these notices." };
+  const { error } = await createAdminClient().from("email_prefs").upsert({ student_id: user.id, notices: !!on, updated_at: new Date().toISOString() }, { onConflict: "student_id" });
+  if (error) return { error: /notices/.test(error.message) ? "This switch is not ready yet. Please try again tomorrow." : "Could not save. Please try again later." };
+  revalidatePath("/student");
+  return { ok: on ? "Done. We'll email you if homework is late or a fee is due." : "Done. No more notice emails." };
+}

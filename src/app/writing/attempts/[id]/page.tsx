@@ -116,6 +116,14 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
             mine={mine}
             teacher={!mine && (profile?.role === "teacher" || profile?.role === "admin")}
             owner={owner}
+            scores={{
+              enabled: "teacher_scores" in a,
+              criteria: CRITERIA.map((c) => ({ key: c, label: S[c] })),
+              value: ((a as { teacher_scores?: Record<string, number> | null }).teacher_scores ?? null),
+              at: (a as { teacher_scores_at?: string | null }).teacher_scores_at,
+              ai: Object.fromEntries(CRITERIA.map((c) => [c, a[c] ?? null])),
+              aiOverall: a.overall ?? null,
+            }}
           />
 
           {/* Teacher's highlights and notes on the essay (Vu, 14 Dec 2026) */}

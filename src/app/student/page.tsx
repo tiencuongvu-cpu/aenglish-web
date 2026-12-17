@@ -34,10 +34,13 @@ import { loadFees } from "@/lib/fees-data";
 import { loadBoard, loadPoints } from "@/lib/points-data";
 import { getSettings } from "@/lib/content/settings";
 import { courseOfLevel } from "@/lib/course/catalogue";
+import { CourseNudge, NewForYou, newLessons } from "@/components/student/NewForYou";
+import PickedForYou from "@/components/student/PickedForYou";
+import { recommend } from "@/lib/recommend";
 
 export const metadata = { title: "My dashboard" };
 
-type Cls = { id: string; name: string; level: string; description: string };
+type Cls = { id: string; name: string; level: string; description: string; course?: string | null };
 type Tab = "today" | "practice" | "progress" | "work";
 const TABS: [Tab, string, string][] = [
   ["today", "Today", "📅"],
@@ -61,7 +64,9 @@ function greeting() {
 }
 
 export default async function StudentHome({ searchParams }: { searchParams: Promise<{ tab?: string }> }) {
-  const { supabase, user, profile } = await requireRole("student");
+  const { supabase, user, profile } = await requireRole("student", { allowPending: true });
+  // Waiting for approval (Vu, 17 Dec 2026): the free part of the dashboard now; class, marking and courses after approval.
+  const waitingApproval = profile.status === "pending";
   const customIelts = loadCustomIelts(); // needed only for the titles below, so it loads alongside the rest
   const sp = await searchParams;
   const tab: Tab = TABS.some(([t]) => t === sp.tab) ? (sp.tab as Tab) : "today";
@@ -81,7 +86,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   const feesAndPoints = Promise.all([loadFees(supabase, { studentId: user.id }), loadPoints(supabase), loadBoard(supabase, "month", 5), getSettings()]);
   const study = loadAchievements(supabase, user.id);
 
-  const { data: memberships } = await supabase.from("class_members").select("classes(id, name, level, description)").eq("student_id", user.id);
+  const { data: memberships } = await supabase.from("class_members").select("classes(*)").eq("student_id", user.id);
   const classes = (memberships ?? []).map((m) => m.classes as unknown as Cls | null).filter((c): c is Cls => !!c);
   const classIds = classes.map((c) => c.id);
 
@@ -173,6 +178,20 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   // The course they worked on most recently; otherwise the Core English book for their level.
   const courseLevel = coursesStarted(lessons)[0] ?? (myLevel && ["A1", "A2", "B1", "B2", "C1", "C2"].includes(myLevel) ? myLevel : null);
   const suggested = (myLevel && fresh.find((p) => levelsCovered(p.level).includes(myLevel))) || fresh[0] || lesson || null;
+  // Free lessons not finished yet ("New for you"); each counts for points once, because lesson_results has one row per lesson.
+  const forYou = newLessons(news, lessons, myLevel);
+  const lessonsFinished = lessons.filter((l) => l.all_parts > 0 && l.done_parts >= l.all_parts).length;
+  const todayBadge = todo.length + (classes.length ? 0 : forYou.newCount);
+  const recs = recommend({
+    level: myLevel,
+    levelDate: levelCheck ? new Date((levelCheck as { taken_at?: string }).taken_at ?? Date.now()).toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "Asia/Ho_Chi_Minh" }) : null,
+    lessons,
+    bands: await bandSeries,
+    posts: news,
+    course: classes.find((c) => c.course)?.course ?? null,
+    member: !waitingApproval,
+    shown: [...(classes.length ? [] : forYou.list.map((x) => x.p.slug)), ...(suggested ? [suggested.slug] : [])],
+  });
 
   return (
     <>
@@ -188,7 +207,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   ? todo.length
                     ? `You have ${todo.length} task${todo.length > 1 ? "s" : ""} to do.${streak > 1 ? ` ${streak} weeks in a row of handing in work!` : ""}`
                     : "You're all caught up with your class work."
-                  : <>You&apos;re a free learner: every lesson, IELTS practice and game is open to you. Got a class code from a teacher? <Link href="/student#join" className="font-bold text-brand-600 underline">Join a class</Link>.</>}
+                  : <>{forYou.newCount > 0 && <><Link href="/student#new-lessons" className="font-bold text-brand-600 underline">{forYou.newCount} new free lesson{forYou.newCount > 1 ? "s" : ""}</Link> waiting for you. </>}{waitingApproval ? "Welcome! Free lessons, the level check and Aenglish points are open to you now." : <>You&apos;re a free learner: every lesson, IELTS practice and game is open to you. Got a class code from a teacher? <Link href="/student#join" className="font-bold text-brand-600 underline">Join a class</Link>.</>}</>}
               </p>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -201,6 +220,20 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
 
         <LevelSync />
 
+        {waitingApproval && (
+          <section className="rounded-3xl border-2 border-ink bg-butter-100 p-5 sm:p-6" data-waiting-approval>
+            <p className="font-display text-xl font-bold">Your sign-up is with Aenglish for approval</p>
+            <p className="mt-1 text-sm text-ink-2">
+              While you wait, study the free lessons below (they count for Aenglish points) and take the level check, so your teacher can put you in the right class.
+              Classes, teacher marking, Writing and Speaking marking and the courses open once your account is approved. We&apos;ll email you.
+            </p>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <Link href="/level-test" className="btn-soft">Take the level check</Link>
+              <Link href="/courses" className="btn-ghost">See the courses</Link>
+            </div>
+          </section>
+        )}
+
         {/* Four sections, each with its own address (works without JavaScript). */}
         <nav aria-label="Dashboard sections" className="-mx-4 flex gap-2 overflow-x-auto border-b-2 border-ink px-4 pb-3 sm:mx-0 sm:px-0" data-tabs>
           {TABS.map(([t, label, icon]) => (
@@ -212,7 +245,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
               className={`shrink-0 rounded-full border-2 border-ink px-4 py-1.5 text-sm font-extrabold whitespace-nowrap transition ${tab === t ? "bg-ink text-paper" : "bg-paper hover:bg-butter-100"}`}
             >
               <span aria-hidden="true">{icon}</span> {label}
-              {t === "today" && todo.length > 0 && <span className={`ml-1.5 rounded-full px-1.5 text-xs ${tab === t ? "bg-tang-500 text-ink" : "bg-tang-100"}`}>{todo.length}</span>}
+              {t === "today" && todayBadge > 0 && <span className={`ml-1.5 rounded-full px-1.5 text-xs ${tab === t ? "bg-tang-500 text-ink" : "bg-tang-100"}`}>{todayBadge}</span>}
             </Link>
           ))}
         </nav>
@@ -249,6 +282,8 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 </ol>
               </section>
             )}
+            {!classes.length && <NewForYou items={forYou.list} />}
+            {!classes.length && <PickedForYou recs={recs} />}
             {classes.length > 0 && (
               <section className="card-pop scroll-mt-24 p-6 sm:p-8" id="tasks" data-teacher-tasks>
                 <div className="flex flex-wrap items-end justify-between gap-3">
@@ -326,6 +361,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 </div>
               </section>
             )}
+            {classes.length > 0 && <PickedForYou recs={recs} />}
 
             {/* Today: what to do now. */}
             <section className="card-pop p-6 sm:p-8" id="today" data-today>
@@ -358,10 +394,10 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   <Link href="/library" className="rounded-2xl border border-line bg-lime-300 p-4 font-bold">📰 Find a lesson →</Link>
                 )}
               </div>
-              <Link href={courseLevel ? `/course/${courseLevel.toLowerCase()}` : "/course"} className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-line bg-white p-4 font-bold hover:bg-paper-2" data-today-course>
+              {classes.length > 0 && (<Link href={courseLevel ? `/course/${courseLevel.toLowerCase()}` : "/course"} className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-line bg-white p-4 font-bold hover:bg-paper-2" data-today-course>
                 <span><span aria-hidden="true">📘</span> My course: {courseLevel ? courseTitle(courseLevel) : "Aenglish Core English"}</span>
                 <span className="text-sm text-brand-600">Open the units →</span>
-              </Link>
+              </Link>)}
               <NextLesson userId={user.id} classes={classes} />
             </section>
 
@@ -383,10 +419,15 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
               </div>
               <div className="flex flex-col gap-6">
                 <div className="scroll-mt-24 rounded-3xl border border-line bg-white p-6" id="join">
-                  <JoinClassForm />
+                  {waitingApproval ? (
+                    <p className="text-sm text-ink-2"><span className="font-bold text-ink">Joining a class</span> opens once Aenglish approves your account. Then you can enter your teacher&apos;s 6-character class code here.</p>
+                  ) : (
+                    <JoinClassForm />
+                  )}
                 </div>
               </div>
             </section>
+            {!classes.length && <CourseNudge level={myLevel} lessonsDone={lessonsFinished} checked={!!levelCheck} />}
           </div>
         )}
 

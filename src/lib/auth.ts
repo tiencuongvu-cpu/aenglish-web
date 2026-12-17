@@ -21,6 +21,8 @@ export function loginToEmail(login: string) {
 }
 
 export function homeFor(p: Pick<Profile, "role" | "status">) {
+  // Students waiting for approval (Vu, 17 Dec 2026) use the free part of the student dashboard while they wait.
+  if (p.role === "student" && p.status === "pending") return "/student";
   if (p.status !== "active") return "/pending";
   if (p.role === "student") return "/student";
   return p.role === "admin" ? "/admin" : "/teacher";
@@ -75,15 +77,15 @@ export const getSessionProfile = cache(async () => {
 
 /**
  * Page guard. "teacher" pages also admit the admin (Vu teaches too).
- * Pending or rejected teachers and students are sent to the waiting page.
+ * Pending or rejected teachers and students are sent to the waiting page; a page may let waiting students in (allowPending).
  */
-export async function requireRole(role: Role) {
+export async function requireRole(role: Role, opts: { allowPending?: boolean } = {}) {
   const ctx = await getSessionProfile();
   if (!ctx.user || !ctx.profile) redirect("/login");
   const p = ctx.profile;
   const allowed =
     role === "student"
-      ? p.role === "student" && p.status === "active"
+      ? p.role === "student" && (p.status === "active" || (!!opts.allowPending && p.status === "pending"))
       : role === "teacher"
         ? (p.role === "teacher" || p.role === "admin") && p.status === "active"
         : p.role === "admin";

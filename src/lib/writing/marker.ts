@@ -10,7 +10,7 @@
  * The server always computes the overall band itself from the four criteria.
  */
 import { z } from "zod";
-import { callJson, combine, examinerProviders, firstAnswer, isResting, label, toBand, type ExProvider, type MarkCheck } from "@/lib/ai/examiner";
+import { callJson, combine, examinerProviders, firstAnswer, secondOpinion, isResting, label, toBand, type ExProvider, type MarkCheck } from "@/lib/ai/examiner";
 import { CRIT_SHAPE, CritDetail, TOP_BAND_RULES, checkTopBands, cleanDetail, detailRules } from "@/lib/ai/criterion-detail";
 import { CALIBRATION, CRITERION_FOCUS, DESCRIPTORS, EXAMINER_RULES, PARAGRAPH_METHOD } from "./rubric";
 import { visualAsText } from "./text";
@@ -170,17 +170,9 @@ export async function aiScoreEssay(p: WritingPrompt, essay: string, minutes: num
   const notes = [...first.errors];
   let second: Awaited<ReturnType<typeof scoreWith>> | null = null;
   if (opts.second !== false) {
-    const others = all.filter((x) => label(x) !== label(first.provider));
-    // Prefer a model in another per-minute bucket; the same Groq model would have to wait a minute.
-    others.sort((a, b) => Number(a.name === first.provider.name && !a.second) - Number(b.name === first.provider.name && !b.second));
-    try {
-      const r = await firstAnswer(others, (x) => scoreWith(x, system, user, !!opts.wait));
-      second = r.value;
-      notes.push(...r.errors);
-    } catch (e) {
-      second = null;
-      notes.push(...(e as Error).message.split(" | "));
-    }
+    const r = await secondOpinion(all, first.provider, (x) => scoreWith(x, system, user, !!opts.wait));
+    second = r.value;
+    notes.push(...r.errors);
   }
   const a = first.value;
   const c = combine(CRITERIA, a.bands, second?.bands ?? null, (x) => taskBand(x)!);

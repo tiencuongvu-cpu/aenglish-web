@@ -1,3 +1,5 @@
+import ParentInfoLine from "@/components/student/ParentInfoLine";
+import type { ParentFields } from "@/lib/parent-details";
 import Link from "next/link";
 import PlacementCard from "@/components/placement/PlacementCard";
 import { placementsOf } from "@/lib/placement/store";
@@ -22,6 +24,8 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   const { supabase, user } = await requireRole("admin");
   const { id } = await params;
   const { data: p } = await supabase.from("profiles").select("id, full_name, username, role, status, bio, created_at").eq("id", id).maybeSingle();
+  const { data: pf } = await supabase.from("profiles").select("birth_date, parent_name, parent_email, parent_phone").eq("id", id).maybeSingle();
+  const parentFields = (pf as ParentFields | null) ?? null;
   if (!p) notFound();
   const [{ data: memberships }, { data: teaches }, { data: pen }, { count: subs }, statsMap, { count: lessonCount }, levelRows] = await Promise.all([
     supabase.from("class_members").select("classes(id, name)").eq("student_id", id),
@@ -93,6 +97,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
             <ul className="space-y-2 text-sm">
               {p.role === "student" && <li><b>Classes:</b> {classes.length ? classes.map((c) => c.name).join(", ") : p.status === "active" ? "none (free learner)" : "none yet"}</li>}
               {p.role === "student" && <li><b>Work handed in:</b> {subs ?? 0}</li>}
+              {p.role === "student" && <li><ParentInfoLine fields={parentFields} /></li>}
               {p.role === "student" && (
                 <li>
                   <b>Study:</b> {stats.streak ? `🔥 ${stats.streak}-day streak · ` : ""}last active {lastSeen(stats.lastDay)} · {lessonCount ?? 0} lesson{lessonCount === 1 ? "" : "s"} checked

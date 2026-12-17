@@ -28,6 +28,8 @@ import NextLesson from "@/components/schedule/NextLesson";
 import BadgesCard from "@/components/progress/Badges";
 import WeeklyEmailCard from "@/components/student/WeeklyEmailCard";
 import NoticesCard from "@/components/student/NoticesCard";
+import ParentDetailsForm from "@/components/student/ParentDetailsForm";
+import { loadParentState, showPhone } from "@/lib/parent-details";
 import { loadAchievements } from "@/lib/progress/badges";
 import HowToUse from "@/components/HowToUse";
 import ActionForm from "@/components/ActionForm";
@@ -90,6 +92,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   // Fee notices and Aenglish points (migrations 017 and 020); each comes back empty until its update has run.
   const feesAndPoints = Promise.all([loadFees(supabase, { studentId: user.id }), loadPoints(supabase), loadBoard(supabase, "month", 5), getSettings()]);
   const study = loadAchievements(supabase, user.id);
+  const parentInfo = loadParentState(supabase, user.id);
 
   const { data: memberships } = await supabase.from("class_members").select("classes(*)").eq("student_id", user.id);
   const classes = (memberships ?? []).map((m) => m.classes as unknown as Cls | null).filter((c): c is Cls => !!c);
@@ -108,6 +111,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
       ]),
       mine,
     ]);
+  const parent = await parentInfo;
   const [[{ stats, badges, words, latestLevel: levelCheck, lessons }], [fees, myPoints, pointsBoard, settings], placements] = await Promise.all([Promise.all([study, customIelts]), feesAndPoints, placementsOf(supabase, user.id, 10)]);
   const lastPlacement = placements.find((r) => r.result) ?? null;
   const pig = pigRow as { pig_name: string; kg: number; streak: number; talks: number } | null;
@@ -238,6 +242,24 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
               <Link href="/level-test" className="btn-soft">Take the level check</Link>
               <Link href="/courses" className="btn-ghost">See the courses</Link>
             </div>
+          </section>
+        )}
+
+        {parent.state.required && (
+          <section id="parent-details" className="card-pop scroll-mt-24 space-y-4 border-tang-500 bg-tang-100 p-5 sm:p-6" data-parent-required>
+            <div>
+              <p className="font-display text-xl font-bold">One step before your class: your parent&apos;s details</p>
+              <p className="text-sm font-semibold text-ink-2">Một bước trước khi vào lớp: thông tin phụ huynh</p>
+              <p className="mt-2 text-sm text-ink-2">
+                You are in a paid class. Please give your date of birth. If you are under 18, we also need your parent&apos;s name, email and mobile, so the school can send
+                them your monthly report and important notices. Only you, your teachers and the school can see these details. Your class pages open as soon as you save.
+              </p>
+              <p className="mt-1 text-sm text-mute">
+                Bạn đang học lớp có đóng phí. Vui lòng nhập ngày sinh. Nếu bạn dưới 18 tuổi, cần thêm họ tên, email và số di động của phụ huynh để trường gửi báo cáo hằng
+                tháng và các thông báo quan trọng. Chỉ bạn, giáo viên và nhà trường xem được thông tin này. Trang lớp học sẽ mở ngay khi bạn lưu.
+              </p>
+            </div>
+            <ParentDetailsForm initial={parent.fields ?? { birth_date: null, parent_name: null, parent_email: null, parent_phone: null }} />
           </section>
         )}
 
@@ -678,6 +700,23 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
               </div>
               <WeeklyEmailCard />
               <NoticesCard />
+              {!parent.state.required && (
+                <section id="parent-details" className="card scroll-mt-24 space-y-3" data-parent-details>
+                  <div>
+                    <h2 className="font-display text-lg font-bold">Parent details</h2>
+                    <p className="text-xs font-semibold text-mute">Thông tin phụ huynh</p>
+                    <p className="mt-1 text-sm text-ink-2">
+                      {parent.fields?.parent_email
+                        ? `${parent.fields.parent_name ?? "Your parent"} gets your monthly report${parent.fields.parent_phone ? ` (mobile ${showPhone(parent.fields.parent_phone)})` : ""}.`
+                        : "Add a parent so they can get your monthly report. Needed for paid classes if you are under 18."}
+                    </p>
+                    <p className="text-xs text-mute">
+                      {parent.fields?.parent_email ? "Phụ huynh của bạn nhận báo cáo hằng tháng." : "Thêm phụ huynh để họ nhận báo cáo hằng tháng. Bắt buộc với lớp có đóng phí nếu bạn dưới 18 tuổi."}
+                    </p>
+                  </div>
+                  <ParentDetailsForm initial={parent.fields ?? { birth_date: null, parent_name: null, parent_email: null, parent_phone: null }} />
+                </section>
+              )}
             </section>
           </div>
         )}

@@ -6,6 +6,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { getSessionProfile } from "@/lib/auth";
 import { joinLink, lessonFor } from "@/lib/class-lesson";
+import { PARENT_GATE_URL, parentGate } from "@/lib/parent-details";
 import { joinStatus, lessonState } from "@/lib/online-class";
 import { createAdminClient } from "@/lib/supabase/server";
 
@@ -31,6 +32,7 @@ export async function GET(
   const access = await lessonFor(supabase, user.id, id);
   if (!access) return NextResponse.redirect(new URL("/", req.url), 303);
   const { lesson } = access;
+  if (access.student && !access.classRole && (await parentGate(supabase, user.id, lesson.class_id))) return NextResponse.redirect(new URL(PARENT_GATE_URL, req.url), 303);
   const state = lessonState(lesson);
   if (state !== "open" && !access.classRole) return back(`closed=${state}`);
   const link = await joinLink(lesson);

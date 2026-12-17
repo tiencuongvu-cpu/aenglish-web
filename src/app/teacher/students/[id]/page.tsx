@@ -1,3 +1,5 @@
+import ParentInfoLine from "@/components/student/ParentInfoLine";
+import type { ParentFields } from "@/lib/parent-details";
 import Link from "next/link";
 import PlacementCard from "@/components/placement/PlacementCard";
 import { placementsOf } from "@/lib/placement/store";
@@ -37,6 +39,8 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
   const { supabase, profile, user } = await requireRole("teacher");
   await loadCustomIelts();
   const { data: st } = await supabase.from("profiles").select("id, full_name, username, role, parent_email").eq("id", id).maybeSingle();
+  const { data: pf } = await supabase.from("profiles").select("birth_date, parent_name, parent_email, parent_phone").eq("id", id).maybeSingle();
+  const parentFields = (pf as ParentFields | null) ?? null;
   if (!st || st.role !== "student") notFound();
 
   const [{ data: classes }, { data: sum }, { data: notes }, { data: w }, { data: s }, statsMap, { data: lessonRows }, placements] = await Promise.all([
@@ -195,6 +199,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
           </div>
           <div className="max-w-md">
             <ContactEmailForm action={setParentEmail.bind(null, id)} id="parent-email" label={(st as { parent_email?: string | null }).parent_email ? "👪 Parent's email" : "👪 Parent's email: not set yet"} initial={(st as { parent_email?: string | null }).parent_email ?? ""} placeholder="e.g. parent@gmail.com" compact />
+            <div className="mt-2"><ParentInfoLine fields={parentFields} /></div>
           </div>
           <ParentReportCard
             studentId={id}

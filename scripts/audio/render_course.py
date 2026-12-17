@@ -8,13 +8,13 @@ import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 from kokoro_onnx.tokenizer import Tokenizer
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from native_say import native  # IELTS, years, decades, spelled names, symbols: read the native way
+from pronounce import fix_text, fix_tokenizer, fix_voice  # the site-wide native pronunciation (IELTS, years, ranges, symbols…)
 
 MODELS = os.environ.get("KOKORO_MODELS", "/home/claude/tts/models")
 CACHE = os.environ.get("KOKORO_CACHE", "/tmp/kokoro-course-cache")
 os.makedirs(CACHE, exist_ok=True)
-k = Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
-tk = Tokenizer()
+k = fix_voice(Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin"))
+tk = fix_tokenizer(Tokenizer())
 SR = 24000
 
 # Kokoro cannot read Vietnamese letters, so names are respelled for the voice only (the page keeps the real spelling).
@@ -40,7 +40,7 @@ SAY["Huế"] = "Hoo-ay"
 SAY_KEYS = sorted(SAY, key=len, reverse=True)
 
 def speakable(text):
-    text = native(text)
+    text = fix_text(text)  # before the dashes below turn ranges like A1–C2 into commas
     for key in SAY_KEYS:
         text = text.replace(key, SAY[key])
     text = text.replace("…", "...").replace("—", ", ").replace("–", ", ")
@@ -96,7 +96,7 @@ def trimmed_len(s):
     return len(trim(s))
 
 def line_audio(text, voice, lang, speed):
-    h = hashlib.sha1(f"{voice}|{speed:.3f}|{text}".encode()).hexdigest()[:16]
+    h = hashlib.sha1(f"pron1|{voice}|{speed:.3f}|{text}".encode()).hexdigest()[:16]
     p = f"{CACHE}/{h}.npy"
     if os.path.exists(p):
         return np.load(p)

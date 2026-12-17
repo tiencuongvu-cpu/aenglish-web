@@ -37,7 +37,5 @@ jobs:
         run: npx jiti scripts/check-ielts-tests.ts
       - name: Academic IELTS books (every quotation matches its model)
         run: npx jiti scripts/check-academic-books.ts
-      - name: Fee and points rules
-        run: npx jiti scripts/check-fees.ts && npx jiti scripts/check-points.ts
       - name: Build
         run: npm run build

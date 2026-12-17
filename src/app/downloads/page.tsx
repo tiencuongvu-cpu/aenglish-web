@@ -139,12 +139,13 @@ export default async function DownloadsPage() {
           <section aria-labelledby="core-books" data-core-books>
             <p className="eyebrow">A1 to C2 · Aenglish Core English</p>
             <h2 id="core-books" className="section-title mt-1">Core English course books</h2>
-            <p className="mt-2 max-w-3xl text-ink-2">Six books, one for each level, with 12 units, two reviews and an end-of-level test each, the audio scripts and the answer key. Every unit is also online, with automatic marking.</p>
+            <p className="mt-2 max-w-3xl text-ink-2">Six books, one for each level, with 12 units, two reviews and an end-of-level test each, the audio scripts and the answer key, and a homework book for each level with every homework day of the course. Every unit is also online, with automatic marking.</p>
             <div className="mt-5 grid gap-3 sm:grid-cols-3 lg:grid-cols-6">
               {["A1", "A2", "B1", "B2", "C1", "C2"].map((l) => (
                 <div key={l} className="card flex flex-col gap-2 p-4">
                   <p className="font-display text-2xl font-bold">{l}</p>
                   <a href={`/course/${l.toLowerCase()}/book`} className="btn btn-accent" download>Download</a>
+                  <a href={`/course/${l.toLowerCase()}/book?part=homework`} className="btn-ghost" download data-homework-book>Homework book</a>
                   <a href={`/books/core-${l.toLowerCase()}`} className="btn-ghost">Read online</a>
                   <Link href={`/course/${l.toLowerCase()}`} className="text-sm font-bold text-brand-600 hover:underline">Units online →</Link>
                 </div>

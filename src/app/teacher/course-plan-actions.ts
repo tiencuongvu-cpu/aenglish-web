@@ -22,7 +22,7 @@ async function ctx(classId: string) {
   if (!user) return { error: "You are not signed in." } as const;
   const { data: p } = await supabase.from("profiles").select("role, status").eq("id", user.id).single();
   if (!p || !["teacher", "admin"].includes(p.role) || p.status !== "active") return { error: "Only approved teachers can do this." } as const;
-  if (!canManage(await classRole(supabase, classId))) return { error: "Only the class's main teacher (or a full-rights teacher) can set the course homework." } as const;
+  if (!canManage(await classRole(supabase, classId))) return { error: "Only a lead teacher of this class can set the course homework." } as const;
   return { supabase, userId: user.id } as const;
 }
 

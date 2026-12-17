@@ -45,7 +45,7 @@ function db(): Record<string, Row[]> {
     teacher_payouts: [{ id: "dq000000-0000-4000-8000-000000000001", teacher_id: FX_CLASSES[0].teacher_id, month: new Date(Date.now() - 24 * 3600_000 * 30).toISOString().slice(0, 7), amount: 3_000_000, paid_on: iso(-24 * 12).slice(0, 10), method: "bank", note: null, created_by: null, created_at: iso(-24 * 12) }],
     class_members: FX_MEMBERS.map((m) => ({ ...m, joined_at: iso(-24 * 19) })),
     // Trần Thu Hà helps An mark the Speaking Club (a "marking only" teacher, migration 012).
-    class_teachers: [{ class_id: C2, teacher_id: T(2), role: "marking", added_by: T(1), added_at: iso(-24 * 5) }],
+    class_teachers: [{ class_id: C2, teacher_id: T(2), role: "marking", share_pct: 0, added_by: T(1), added_at: iso(-24 * 5) }],
     materials: FX_MATERIALS.map((m) => ({
       ...m,
       storage_path: m.kind === "file" ? `${m.class_id}/sample.pdf` : null,

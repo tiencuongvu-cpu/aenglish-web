@@ -98,7 +98,7 @@ function Register({ classId, s, students, marks, canEdit }: { classId: string; s
   );
 }
 
-export default function ClassSchedule({ classId, sessions, marks, students, canEdit, now }: { classId: string; sessions: Session[]; marks: Mark[]; students: Student[]; canEdit: boolean; now: number }) {
+export default function ClassSchedule({ classId, sessions, marks, students, canEdit, canPlan = canEdit, now }: { classId: string; sessions: Session[]; marks: Mark[]; students: Student[]; canEdit: boolean; canPlan?: boolean; now: number }) {
   const router = useRouter();
   const [pending, start, done] = useBusy();
   const [msg, setMsg] = useState<{ ok?: string; error?: string }>({});
@@ -118,7 +118,7 @@ export default function ClassSchedule({ classId, sessions, marks, students, canE
 
   return (
     <div className="space-y-6">
-      {canEdit && (
+      {canPlan && (
         <form
           className="card grid gap-3 sm:grid-cols-6"
           onSubmit={(e) => {
@@ -163,7 +163,7 @@ export default function ClassSchedule({ classId, sessions, marks, students, canE
               {s.topic && <span className="text-sm">{s.topic}</span>}
               {s.place && <span className="text-sm text-mute">· {s.place}</span>}
               <Link href={`/lesson/${s.id}`} className="text-sm font-bold text-brand-700 underline">Lesson page</Link>
-              {canEdit && (
+              {canPlan && (
                 <button
                   type="button"
                   className="ml-auto text-sm font-semibold text-rose-500 hover:underline"

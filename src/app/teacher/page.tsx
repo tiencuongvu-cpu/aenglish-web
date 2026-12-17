@@ -24,20 +24,24 @@ type Queue = {
   assignments: { title: string; skill: string; class_id: string } | null;
 };
 
-export default async function TeacherHome() {
+export default async function TeacherHome({ searchParams }: { searchParams: Promise<{ view?: string }> }) {
   const { supabase, profile, user } = await requireRole("teacher");
+  // The admin (cô An) is also a teacher: by default she sees only the classes she teaches, like any teacher;
+  // "All classes" shows every class she manages (Vu, 17 Dec 2026: one account, two views).
+  const isAdmin = profile.role === "admin";
+  const showAll = isAdmin && (await searchParams).view === "all";
   const toCheck = (await loadReviewQueue(supabase, user.id, 100)).length;
-  const [{ data: classes }, { data: queue, count: toMark }, { data: assignments }, { data: subs }, { data: me }, { data: coRows }] = await Promise.all([
+  const [{ data: classes }, { data: queueRows, count: toMarkAll }, { data: assignments }, { data: subs }, { data: me }, { data: coRows }] = await Promise.all([
     supabase
       .from("classes")
-      .select("id, name, level, description, join_code, class_members(count), assignments(count)")
+      .select("id, name, level, description, join_code, teacher_id, class_members(count), assignments(count)")
       .order("created_at", { ascending: false }),
     supabase
       .from("submissions")
-      .select("id, submitted_at, assignment_id, profiles(full_name), assignments(title, skill, class_id)", { count: "exact" })
+      .select("id, submitted_at, assignment_id, profiles(full_name), assignments!inner(title, skill, class_id)", { count: "exact" })
       .is("graded_at", null)
       .order("submitted_at", { ascending: true })
-      .limit(8),
+      .limit(400),
     supabase.from("assignments").select("id, class_id, due_at"),
     supabase.from("submissions").select("assignment_id"),
     supabase.from("profiles").select("can_create_classes").eq("id", profile.id).maybeSingle(),
@@ -47,7 +51,13 @@ export default async function TeacherHome() {
   const coRole = new Map((coRows ?? []).map((r) => [r.class_id as string, r.role as "full" | "marking"]));
   const canCreate = profile.role === "admin" || (me as { can_create_classes?: boolean } | null)?.can_create_classes !== false;
 
-  const list = classes ?? [];
+  const allClasses = classes ?? [];
+  const mine = (c: { id: string; teacher_id: string | null }) => c.teacher_id === profile.id || coRole.has(c.id);
+  const list = isAdmin && !showAll ? allClasses.filter(mine) : allClasses;
+  const listIds = new Set(list.map((c) => c.id));
+  const queueAll = ((queueRows ?? []) as unknown as Queue[]).filter((q) => !q.assignments || listIds.has(q.assignments.class_id));
+  const queue = queueAll.slice(0, 8);
+  const toMark = isAdmin && !showAll ? queueAll.length : (toMarkAll ?? 0);
   const ids = list.map((c) => c.id);
   // Who has been quiet for a week, what is overdue and which course each class studies (update 021), for "Needs you today".
   const [{ data: memberRows }, { data: courseRows }, fees] = await Promise.all([
@@ -90,7 +100,14 @@ export default async function TeacherHome() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="font-hand text-2xl text-tang-600">Hello, {firstName(profile.full_name)}!</p>
-            <h1 className="h1">My classes</h1>
+            <h1 className="h1">{showAll ? "All classes" : "My classes"}</h1>
+            {isAdmin && (
+              <div className="mt-2 flex flex-wrap items-center gap-2 text-sm" data-class-view>
+                <Link href="/teacher" className={`chip ${showAll ? "" : "bg-ink text-white"}`} aria-current={showAll ? undefined : "page"}>Classes I teach ({allClasses.filter(mine).length})</Link>
+                <Link href="/teacher?view=all" className={`chip ${showAll ? "bg-ink text-white" : ""}`} aria-current={showAll ? "page" : undefined}>All classes ({allClasses.length})</Link>
+                <Link href="/admin/classes" className="font-semibold text-brand-700 underline">Manage classes and teachers →</Link>
+              </div>
+            )}
           </div>
           <div className="flex flex-wrap gap-2">
             <Link href="/teacher/bank" className="btn-ghost">📚 Teaching bank</Link>
@@ -136,7 +153,7 @@ export default async function TeacherHome() {
 
         <div className="grid gap-8 lg:grid-cols-[1.6fr_1fr] [&>*]:min-w-0">
           <section className="scroll-mt-24 space-y-4" id="classes">
-            <h2 className="h2 text-2xl">Your classes</h2>
+            <h2 className="h2 text-2xl">{showAll ? "Every class in the school" : "Your classes"}</h2>
             <div className="grid gap-4 sm:grid-cols-2">
               {list.map((c) => {
                 const col = levelColor(c.level);
@@ -151,7 +168,7 @@ export default async function TeacherHome() {
                       <p className="font-display text-xl font-bold group-hover:text-brand-700">{c.name}</p>
                       {coRole.has(c.id) && (
                         <span className={`badge mt-1 ${coRole.get(c.id) === "marking" ? "bg-butter-100" : "bg-sky-100"}`} data-co-teacher>
-                          {coRole.get(c.id) === "marking" ? "You help with marking" : "You co-teach this class"}
+                          {coRole.get(c.id) === "marking" ? "You are a teaching assistant" : "You are a lead teacher"}
                         </span>
                       )}
                       {c.description && <p className="mt-1 line-clamp-2 text-sm text-mute">{c.description}</p>}
@@ -172,7 +189,7 @@ export default async function TeacherHome() {
                   </Link>
                 );
               })}
-              {!list.length && <p className="card text-mute sm:col-span-2">{canCreate ? "No classes yet. Create your first class below." : "No classes yet. The admin will add you to a class."}</p>}
+              {!list.length && <p className="card text-mute sm:col-span-2">{isAdmin && !showAll ? "You don't teach a class yet. Add yourself as a lead teacher in Manage classes, or open All classes." : canCreate ? "No classes yet. Create your first class below." : "No classes yet. The admin will add you to a class."}</p>}
             </div>
           </section>
 

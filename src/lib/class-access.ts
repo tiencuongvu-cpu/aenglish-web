@@ -2,9 +2,10 @@
  * What the signed-in teacher may do in one class (migration 012). The database enforces the same
  * rules (owns_class / teaches_class in Row Level Security); this only decides what the page shows and
  * guards server actions that use the service role.
- *   "owner"   main teacher of the class, or the admin: everything, including deleting the class
- *   "full"    a teacher the admin added with full rights: same as the main teacher, but can't delete the class
- *   "marking" sees the class and its students, marks and gives feedback; changes nothing else
+ *   "owner"   the class's first lead teacher (classes.teacher_id), or the admin: everything, including deleting the class
+ *   "full"    another lead teacher the admin added: same teaching rights, but can't delete the class
+ *   "marking" teaching assistant: sees the class, materials and students, takes attendance, writes lesson notes,
+ *             marks and gives feedback; can't change the course, timetable, fees, tasks or students
  */
 import type { createClient } from "@/lib/supabase/server";
 
@@ -32,8 +33,8 @@ export async function classRole(supabase: Supa, classId: string): Promise<ClassR
 export const canManage = (r: ClassRole | null) => r === "owner" || r === "full";
 
 export const ROLE_LABEL: Record<ClassRole | "main", string> = {
-  owner: "Main teacher",
-  main: "Main teacher",
-  full: "Teacher (full rights)",
-  marking: "Marking only",
+  owner: "Lead teacher",
+  main: "Lead teacher",
+  full: "Lead teacher",
+  marking: "Teaching assistant",
 };

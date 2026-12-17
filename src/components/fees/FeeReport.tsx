@@ -8,7 +8,7 @@ import RevenueTable from "@/components/fees/RevenueTable";
 import TeacherPayPanel from "@/components/fees/TeacherPayPanel";
 import { addToTotals, billsCsv, billState, emptyTotals, lastMonths, receivedInMonth, totalsBy, vnd, vnToday, type Bill, type ClassPay, type Payment, type Payout, type Totals } from "@/lib/fees";
 
-type Cls = { id: string; name: string; teacherId: string | null; share?: number | null };
+type Cls = { id: string; name: string; teacherId: string | null; share?: number | null; split?: { teacherId: string; pct: number }[] };
 type Tab = "overview" | "revenue" | "pay" | "class" | "teacher" | "student" | "bills";
 
 /** Fee and revenue report: totals by month, class, teacher and student, every bill, and a CSV export. */
@@ -40,7 +40,7 @@ export default function FeeReport({
   const cls = useMemo(() => new Map(classes.map((c) => [c.id, c])), [classes]);
   const names = useMemo(() => Object.fromEntries(Object.entries(students).map(([k, v]) => [k, v.name])), [students]);
   const classNames = useMemo(() => Object.fromEntries(classes.map((c) => [c.id, c.name])), [classes]);
-  const pay = useMemo(() => new Map<string, ClassPay>(classes.map((c) => [c.id, { teacherId: c.teacherId, share: c.share ?? null }])), [classes]);
+  const pay = useMemo(() => new Map<string, ClassPay>(classes.map((c) => [c.id, { teacherId: c.teacherId, share: c.share ?? null, split: c.split }])), [classes]);
 
   const all = useMemo(() => bills.reduce((t, b) => addToTotals(t, b, payments, today), emptyTotals()), [bills, payments, today]);
   const byClass = useMemo(() => totalsBy(bills, payments, (b) => b.class_id ?? "none", today), [bills, payments, today]);
@@ -155,7 +155,7 @@ export default function FeeReport({
       {tab === "teacher" && (
         <section className="card overflow-x-auto">
           <table className="w-full text-sm">
-            <Head first="Main teacher" />
+            <Head first="First lead teacher" />
             <tbody className="divide-y divide-line">
               {sorted(byTeacher, (k) => teachers[k] ?? "").map(([k, t]) => (
                 <Row key={k} label={k === "none" ? "No class" : teachers[k] ?? "Former teacher"} t={t} />
@@ -163,7 +163,7 @@ export default function FeeReport({
             </tbody>
           </table>
           {!byTeacher.size && <p className="py-3 text-mute">No bills yet.</p>}
-          <p className="mt-2 text-xs text-mute">Each bill counts for the main teacher of its class.</p>
+          <p className="mt-2 text-xs text-mute">Each bill counts for the first lead teacher of its class. Teacher pay (in the Pay tab) follows the split you set for each class.</p>
         </section>
       )}
 

@@ -100,7 +100,7 @@ export default function TeacherPayPanel({ bills, payments, classes, payouts, tea
           </ul>
         </details>
       )}
-      <p className="text-xs text-mute">A record book only: no money moves on the site. Each class counts for its main teacher.</p>
+      <p className="text-xs text-mute">A record book only: no money moves on the site. Each class&apos;s teacher share goes to its first lead teacher, unless the admin splits it between the class&apos;s teachers on the Classes page.</p>
     </section>
   );
 }

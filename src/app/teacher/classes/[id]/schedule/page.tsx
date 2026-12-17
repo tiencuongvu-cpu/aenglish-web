@@ -43,7 +43,7 @@ export default async function SchedulePage({ params }: { params: Promise<{ id: s
           <p className="text-sm">
             <Link href={`/lesson/notebook/${id}`} className="font-bold text-brand-700 underline">📓 Class notebook</Link>: every lesson&apos;s notes and files in order. Open a lesson to write notes, attach files and start the class.
           </p>
-          <ClassSchedule classId={id} sessions={sessions} marks={(att ?? []) as Mark[]} students={students} canEdit={!!role && (canManage(role) || role === "marking")} now={Date.now()} />
+          <ClassSchedule classId={id} sessions={sessions} marks={(att ?? []) as Mark[]} students={students} canEdit={!!role && (canManage(role) || role === "marking")} canPlan={canManage(role)} now={Date.now()} />
           </>
         )}
       </main>

@@ -26,6 +26,10 @@ import { L23 } from "./listening/l23";
 import { L24 } from "./listening/l24";
 import { L25 } from "./listening/l25";
 import { L26 } from "./listening/l26";
+import { L27 } from "./listening/l27";
+import { L28 } from "./listening/l28";
+import { L29 } from "./listening/l29";
+import { L30 } from "./listening/l30";
 import { R01 } from "./reading/r01";
 import { R02 } from "./reading/r02";
 import { R03 } from "./reading/r03";
@@ -52,9 +56,11 @@ import { R23 } from "./reading/r23";
 import { R24 } from "./reading/r24";
 import { R25 } from "./reading/r25";
 import { R26 } from "./reading/r26";
+import { R27 } from "./reading/r27";
+import { R28 } from "./reading/r28";
 
-export const READING_TESTS: ReadingTest[] = [R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26];
-export const LISTENING_TESTS: ListeningTest[] = [L01, L02, L03, L04, L05, L06, L07, L08, L09, L10, L11, L12, L13, L14, L15, L16, L17, L18, L19, L20, L21, L22, L23, L24, L25, L26];
+export const READING_TESTS: ReadingTest[] = [R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28];
+export const LISTENING_TESTS: ListeningTest[] = [L01, L02, L03, L04, L05, L06, L07, L08, L09, L10, L11, L12, L13, L14, L15, L16, L17, L18, L19, L20, L21, L22, L23, L24, L25, L26, L27, L28, L29, L30];
 
 export function testsFor(skill: Skill): Test[] {
   return skill === "reading" ? READING_TESTS : LISTENING_TESTS;

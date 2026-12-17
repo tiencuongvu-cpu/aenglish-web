@@ -1,5 +1,6 @@
 "use client";
 
+import { createContext, useContext } from "react";
 import type { MarkedQuestion, QGroup, Section } from "@/lib/ielts-tests/types";
 import { numbersOf, sectionLabel } from "@/lib/ielts-tests/marking";
 
@@ -13,10 +14,39 @@ type Props = {
 
 const LETTERS = "ABCDEFGHIJ";
 
+/** Flag for review, as in the computer-delivered test: tap a question number to flag it. */
+export const FlagCtx = createContext<{ flags: Set<number>; toggle: (n: number) => void } | null>(null);
+
 function Num({ n, marked, anchor = true }: { n: number; marked?: Map<number, MarkedQuestion>; anchor?: boolean }) {
+  const fl = useContext(FlagCtx);
   const m = marked?.get(n);
-  const tone = !m ? "bg-ink text-white" : m.correct ? "bg-lime-500 text-white" : "bg-rose-500 text-white";
-  return <span id={anchor ? `q-${n}` : undefined} className={`inline-flex h-7 min-w-7 shrink-0 scroll-mt-40 items-center justify-center rounded-lg px-1.5 text-sm font-extrabold ${tone}`}>{n}</span>;
+  const flagged = !m && !!fl?.flags.has(n);
+  const tone = !m ? (flagged ? "bg-tang-400 text-ink ring-2 ring-ink" : "bg-ink text-white") : m.correct ? "bg-lime-500 text-white" : "bg-rose-500 text-white";
+  const cls = `inline-flex h-7 min-w-7 shrink-0 scroll-mt-40 items-center justify-center rounded-lg px-1.5 text-sm font-extrabold ${tone}`;
+  if (!fl || m) return <span id={anchor ? `q-${n}` : undefined} className={cls}>{n}</span>;
+  return (
+    <span
+      id={anchor ? `q-${n}` : undefined}
+      role="button"
+      tabIndex={0}
+      aria-pressed={flagged}
+      title={flagged ? "Flagged for review: tap to unflag" : "Tap to flag this question for review"}
+      onClick={(e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        fl.toggle(n);
+      }}
+      onKeyDown={(e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          fl.toggle(n);
+        }
+      }}
+      className={`${cls} cursor-pointer`}
+    >
+      {flagged ? `🚩${n}` : n}
+    </span>
+  );
 }
 
 /** The answer key and explanation under a question, after marking. */
@@ -59,7 +89,7 @@ export function Feedback({ q, onShow }: { q?: MarkedQuestion; onShow?: (q: Marke
 
 function Choice({ name, value, checked, label, disabled, onChange, type = "radio" }: { name: string; value: string; checked: boolean; label: React.ReactNode; disabled?: boolean; onChange: () => void; type?: "radio" | "checkbox" }) {
   return (
-    <label className={`flex cursor-pointer items-start gap-2.5 rounded-xl border px-3 py-2 text-[15px] transition ${checked ? "border-brand-500 bg-brand-50" : "border-line bg-white hover:border-ink"} ${disabled ? "cursor-default opacity-90" : ""}`}>
+    <label className={`flex cursor-pointer items-start gap-2.5 rounded-xl border px-3 py-2 text-[length:calc(15px*var(--ts,1))] transition ${checked ? "border-brand-500 bg-brand-50" : "border-line bg-white hover:border-ink"} ${disabled ? "cursor-default opacity-90" : ""}`}>
       <input type={type} name={name} value={value} checked={checked} disabled={disabled} onChange={onChange} className="mt-1 accent-brand-600" />
       <span>{label}</span>
     </label>
@@ -80,7 +110,7 @@ function GapLines({ g, answers, setAnswer, marked }: { g: Extract<QGroup, { kind
           autoComplete="off"
           spellCheck={false}
           onChange={(e) => setAnswer(n, e.target.value)}
-          className={`h-9 w-36 rounded-lg border-2 bg-white px-2 text-[15px] font-semibold outline-none focus:border-brand-500 ${m ? (m.correct ? "border-lime-500" : "border-rose-500") : "border-line"}`}
+          className={`h-9 w-36 rounded-lg border-2 bg-white px-2 text-[length:calc(15px*var(--ts,1))] font-semibold outline-none focus:border-brand-500 ${m ? (m.correct ? "border-lime-500" : "border-rose-500") : "border-line"}`}
         />
       </span>
     );
@@ -98,7 +128,7 @@ function GapLines({ g, answers, setAnswer, marked }: { g: Extract<QGroup, { kind
     const [head, ...rows] = table;
     blocks.push(
       <div key={`t${blocks.length}`} className="overflow-x-auto">
-        <table className="w-full border-collapse text-[15px]">
+        <table className="w-full border-collapse text-[length:calc(15px*var(--ts,1))]">
           <thead>
             <tr>{head.map((c, i) => <th key={i} className="border border-line bg-paper-2 px-2 py-1.5 text-left">{fill(c)}</th>)}</tr>
           </thead>
@@ -195,7 +225,7 @@ export default function QuestionGroup({ section, answers, setAnswer, marked, onS
         <>
           <div className="rounded-2xl border-2 border-ink bg-paper-2 p-3">
             <p className="mb-1.5 text-sm font-extrabold tracking-wide uppercase">{g.kind === "headings" ? "List of headings" : g.prompt}</p>
-            <ul className="grid gap-1 text-[15px]">
+            <ul className="grid gap-1 text-[length:calc(15px*var(--ts,1))]">
               {g.options.map((o) => (
                 <li key={o.key} className="flex gap-2"><b className="w-8 shrink-0">{o.key}</b><span>{o.text}</span></li>
               ))}
@@ -239,7 +269,7 @@ export default function QuestionGroup({ section, answers, setAnswer, marked, onS
     <section className="space-y-2.5">
       <div>
         <p className="text-sm font-extrabold tracking-wide text-brand-600 uppercase">{sectionLabel(section)}</p>
-        <p className="mt-0.5 text-[15px] text-ink-2">{section.instruction}</p>
+        <p className="mt-0.5 text-[length:calc(15px*var(--ts,1))] text-ink-2">{section.instruction}</p>
       </div>
       {body}
     </section>

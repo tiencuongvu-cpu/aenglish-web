@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import QuestionGroup from "./QuestionGroup";
+import QuestionGroup, { FlagCtx } from "./QuestionGroup";
+import { MarkableText, MarksProvider } from "./Marks";
 import { BandBadge, TypeBars } from "./bits";
 import { numbersOf } from "@/lib/ielts-tests/marking";
 import { LOCAL_KEY, type AttemptRow, type TestResult } from "@/lib/ielts-tests/result";
@@ -68,6 +69,9 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
   const playNext = useRef(false);
   const resumeAt = useRef<{ part: number; t: number } | null>(null);
   const submitted = useRef(false);
+  /** Computer-test tools: text size (1, 1.15, 1.3) and questions flagged for review. */
+  const [ts, setTs] = useState(1);
+  const [flags, setFlags] = useState<Set<number>>(new Set());
 
   const where = useMemo(() => {
     const m = new Map<number, number>();
@@ -149,6 +153,43 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
       }
     } catch {}
   }, [reviewId, draftKey, mark, exam, blocks.length]);
+
+  useEffect(() => {
+    try {
+      const f = JSON.parse(localStorage.getItem(`${draftKey}:flags`) ?? "[]");
+      if (Array.isArray(f)) setFlags(new Set(f.filter((n) => typeof n === "number")));
+      const z = Number(localStorage.getItem("aenglish:test-size"));
+      if ([1, 1.15, 1.3].includes(z)) setTs(z);
+    } catch {}
+  }, [draftKey]);
+  const toggleFlag = useCallback(
+    (n: number) =>
+      setFlags((old) => {
+        const f = new Set(old);
+        if (f.has(n)) f.delete(n);
+        else f.add(n);
+        try {
+          if (f.size) localStorage.setItem(`${draftKey}:flags`, JSON.stringify([...f]));
+          else localStorage.removeItem(`${draftKey}:flags`);
+        } catch {}
+        return f;
+      }),
+    [draftKey],
+  );
+  const flagCtx = useMemo(() => (result ? null : { flags, toggle: toggleFlag }), [result, flags, toggleFlag]);
+  const nextSize = () => {
+    const z = ts === 1 ? 1.15 : ts === 1.15 ? 1.3 : 1;
+    setTs(z);
+    try {
+      localStorage.setItem("aenglish:test-size", String(z));
+    } catch {}
+  };
+  const rootStyle = { "--ts": ts, fontSize: `${16 * ts}px` } as React.CSSProperties;
+  const sizeBtn = (
+    <button type="button" onClick={nextSize} className="rounded-xl border-2 border-line bg-white px-2.5 py-1 text-sm font-extrabold hover:border-ink" title="Text size" aria-label={`Text size ${ts === 1 ? "normal" : ts === 1.15 ? "large" : "extra large"}: change`}>
+      A<span className="text-base">A</span>{ts === 1 ? "" : ts === 1.15 ? "+" : "++"}
+    </button>
+  );
 
   // Clock, and keep the draft safe if the page is closed.
   useEffect(() => {
@@ -261,9 +302,9 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
         {test.passages[part].subtitle && <p className="mt-1 text-ink-2 italic">{test.passages[part].subtitle}</p>}
       </div>
       {test.passages[part].paragraphs.map((p, i) => (
-        <p key={i} className="text-[16.5px] leading-[1.75] text-ink">
+        <p key={i} className="text-[length:calc(16.5px*var(--ts,1))] leading-[1.75] text-ink">
           {p.label && <b className="mr-2 inline-flex h-6 w-6 items-center justify-center rounded-md bg-ink text-xs text-white">{p.label}</b>}
-          <Highlight text={p.text} quote={focus && focus.where - 1 === part ? focus.quote : null} />
+          {result ? <Highlight text={p.text} quote={focus && focus.where - 1 === part ? focus.quote : null} /> : <MarkableText id={`p${part}-${i}`} text={p.text} />}
         </p>
       ))}
     </article>
@@ -300,7 +341,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
           <p className="mb-2 font-extrabold">Transcript · Part {part + off + 1}</p>
           <div className="space-y-2">
             {transcript.map((l, i) => (
-              <p key={i} className={`text-[15.5px] leading-relaxed ${i === focusLine ? "rounded-lg bg-tang-100 p-1.5" : ""}`}>
+              <p key={i} className={`text-[length:calc(15.5px*var(--ts,1))] leading-relaxed ${i === focusLine ? "rounded-lg bg-tang-100 p-1.5" : ""}`}>
                 <b className={l.who === "Narrator" ? "text-mute" : "text-brand-700"}>{l.who}{l.accent ? ` (${l.accent})` : ""}:</b>{" "}
                 <Highlight text={l.text} quote={i === focusLine ? focus?.quote : null} />{" "}
                 {lineStarts[i] != null && (
@@ -348,13 +389,15 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
     <nav className="sticky bottom-0 z-30 border-t-2 border-ink bg-white" aria-label="Questions">
       <div className="container-x flex items-center gap-1 overflow-x-auto py-2">
         <span className="mr-1 shrink-0 text-xs font-bold text-mute">{result ? `${result.score}/${nums.length}` : `${answered}/${nums.length}`}</span>
+        {!result && flags.size > 0 && <span className="mr-1 shrink-0 text-xs font-bold text-tang-600">🚩 {flags.size} to review</span>}
         {nums.map((n) => {
           const m = marked?.get(n);
           const has = !!answers[n]?.trim();
-          const tone = m ? (m.correct ? "border-lime-500 bg-lime-500 text-white" : "border-rose-500 bg-rose-500 text-white") : has ? "border-ink bg-ink text-white" : "border-line bg-white";
+          const fl = !m && flags.has(n);
+          const tone = m ? (m.correct ? "border-lime-500 bg-lime-500 text-white" : "border-rose-500 bg-rose-500 text-white") : fl ? "border-ink bg-tang-400 text-ink" : has ? "border-ink bg-ink text-white" : "border-line bg-white";
           return (
-            <button key={n} type="button" onClick={() => goTo(n)} className={`h-8 min-w-8 shrink-0 rounded-md border text-xs font-bold ${tone} ${where.get(n) === part ? "ring-2 ring-tang-500 ring-offset-1" : ""}`} aria-label={`Question ${n}`}>
-              {n}
+            <button key={n} type="button" onClick={() => goTo(n)} className={`h-8 min-w-8 shrink-0 rounded-md border text-xs font-bold ${tone} ${where.get(n) === part ? "ring-2 ring-tang-500 ring-offset-1" : ""}`} aria-label={`Question ${n}${fl ? ", flagged for review" : ""}`} title={fl ? "Flagged for review" : undefined}>
+              {fl ? `🚩${n}` : n}
             </button>
           );
         })}
@@ -367,7 +410,9 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
     const heard = Math.min(audioTotal, partStart(part) + pos);
     const backHref = mock ? `/tests/mock/${mock}` : "/tests";
     return (
-      <div className="min-h-screen bg-paper-2">
+      <div className="min-h-screen bg-paper-2" style={rootStyle}>
+      <FlagCtx.Provider value={flagCtx}>
+      <MarksProvider storeKey={draftKey} enabled={reading && !result && !loading}>
         <header className="sticky top-0 z-30 border-b-2 border-ink bg-white">
           <div className="container-x flex flex-wrap items-center gap-x-4 gap-y-2 py-2.5">
             <Link href={backHref} className="text-sm font-bold text-mute hover:text-ink">{mock ? "← Mock test" : "← Tests"}</Link>
@@ -375,6 +420,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
             <p className={`rounded-xl px-3 py-1 font-mono text-lg font-bold tabular-nums ${left < 300 ? "bg-rose-100 text-rose-500" : "bg-paper-2"}`} title="Time left">
               {fmt(left)}
             </p>
+            {sizeBtn}
             {started && !paused ? (
               <button type="button" className="btn-ghost min-h-10" onClick={pauseExam}>❚❚ Pause</button>
             ) : (
@@ -434,12 +480,14 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
                   <li>Three passages and 40 questions on one page. Scroll down to move from one passage to the next.</li>
                   <li>You have <b>60 minutes</b>. There is no extra time to copy answers, so type them as you go.</li>
                   <li>The test ends and is marked when the time runs out.</li>
+                  <li>Tools as in the computer test: select words in a passage to <b>highlight</b> them or add a <b>note</b>, tap a question number to <b>flag it for review</b>, and use <b>AA</b> for bigger text.</li>
                 </ul>
               ) : (
                 <ul className="list-disc space-y-1 pl-5 text-ink-2">
                   <li>One recording with all four parts ({fmt(audioTotal)}) and 40 questions on one page. It plays straight through, once, and the page moves to each part as it starts.</li>
                   <li>The recording gives you time to read the questions before each part. Answer while you listen.</li>
                   <li>When the recording ends you have <b>2 minutes</b> to check, then the test is marked. Use headphones in a quiet room.</li>
+                  <li>Tap a question number to <b>flag it for review</b>, and use <b>AA</b> for bigger text, as in the computer test.</li>
                 </ul>
               )}
               <p className="text-sm text-mute">Pause is there for a phone call or the doorbell. The real test has no pause, so try to do it in one go.</p>
@@ -457,9 +505,9 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
                       <h2 className="font-display text-2xl leading-tight font-extrabold sm:text-3xl">{test.passages[i].title}</h2>
                       {test.passages[i].subtitle && <p className="text-ink-2 italic">{test.passages[i].subtitle}</p>}
                       {test.passages[i].paragraphs.map((p, j) => (
-                        <p key={j} className="text-[16.5px] leading-[1.75] text-ink">
+                        <p key={j} className="text-[length:calc(16.5px*var(--ts,1))] leading-[1.75] text-ink">
                           {p.label && <b className="mr-2 inline-flex h-6 w-6 items-center justify-center rounded-md bg-ink text-xs text-white">{p.label}</b>}
-                          {p.text}
+                          <MarkableText id={`p${i}-${j}`} text={p.text} />
                         </p>
                       ))}
                     </article>
@@ -485,12 +533,16 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
           </main>
         )}
         {started && numNav}
+      </MarksProvider>
+      </FlagCtx.Provider>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-paper-2">
+    <div className="min-h-screen bg-paper-2" style={rootStyle}>
+      <FlagCtx.Provider value={flagCtx}>
+      <MarksProvider storeKey={draftKey} enabled={reading && !result && !loading}>
       <header className="sticky top-0 z-30 border-b-2 border-ink bg-white">
         <div className="container-x flex flex-wrap items-center gap-x-4 gap-y-2 py-2.5">
           <Link href={practice ? practice.back : "/tests"} className="text-sm font-bold text-mute hover:text-ink">{practice ? "← Practice" : "← Tests"}</Link>
@@ -500,6 +552,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
               {reading ? fmt(timeLeft) : fmt(elapsed)}
             </p>
           )}
+          {!result && !loading && sizeBtn}
           {!result && !loading && !practice && !reviewId && answered === 0 && (
             <Link href={`/tests/${test.skill}/${test.id}?exam=1`} className="hidden text-sm font-bold text-brand-600 underline sm:inline" title="All parts on one page, real timing, Start and Pause">⏱ Timed exam view</Link>
           )}
@@ -571,6 +624,8 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
       )}
 
       {!loading && numNav}
+      </MarksProvider>
+      </FlagCtx.Provider>
     </div>
   );
 }

@@ -69,7 +69,7 @@ export function recommend(input: {
     }
   } else if (level && ["B1", "B2", "C1", "C2"].includes(level) && !input.bands.some((s) => s.bands.length)) {
     out.push({ key: "first-test", icon: "📝", kind: "IELTS test", title: "Your first IELTS Reading test", href: "/tests", cta: "Choose a test",
-      why: `Your level is ${level}, where IELTS Academic preparation can start, and you have no IELTS band yet.`,
+      why: `Your level is ${level}, where Academic IELTS preparation can start, and you have no IELTS band yet.`,
       intro: "One Reading test (3 passages, 40 questions, 60 minutes) gives you a first band. Your band tracker then follows every test you take." });
   }
 

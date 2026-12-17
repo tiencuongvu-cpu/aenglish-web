@@ -15,8 +15,8 @@ import { getPricing } from "@/lib/course/pricing-server";
 export const revalidate = 600;
 
 export const metadata = {
-  title: "Free IELTS Academic practice: learn, practise and test all four skills",
-  description: "Learn every IELTS Academic question type, practise one type at a time with instant marking, take full tests with AI marking for Writing and Speaking, and get an Aenglish Predicted Score Report.",
+  title: "Free Academic IELTS practice: learn, practise and test all four skills",
+  description: "Learn every Academic IELTS question type, practise one type at a time with instant marking, take full tests with AI marking for Writing and Speaking, and get an Aenglish Predicted Score Report.",
 };
 
 const ICON: Record<LearnSkill, string> = { listening: "🎧", reading: "📖", writing: "✍️", speaking: "🎤" };
@@ -37,7 +37,7 @@ export default async function IeltsCentre() {
         <section className="border-b border-line bg-brand-600 text-white">
           <div className="container-x py-10 sm:py-14">
             <IeltsTabs active="learn" dark />
-            <p className="mt-6 text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Free IELTS Academic practice</p>
+            <p className="mt-6 text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Free Academic IELTS practice</p>
             <h1 className="mt-3 max-w-3xl font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">Learn it. Practise it. Test it.</h1>
             <p className="mt-4 max-w-2xl text-lg text-white/85">
               Free for every learner. Every skill in three steps: a short lesson for each question type, practice sets marked the moment you finish, and full tests. Then take a full mock test and get your Aenglish Predicted Score Report.

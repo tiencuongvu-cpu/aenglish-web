@@ -508,7 +508,7 @@ function BackCover({ o }: { o: BookOutline }) {
   return (
     <section className="bk-back">
       <div>
-        <p className="bk-cover-kicker">Aenglish · IELTS Academic</p>
+        <p className="bk-cover-kicker">Aenglish · Academic IELTS</p>
         <p className="bk-back-title">{o.back}</p>
         <ul className="bk-back-list">
           {o.parts.map((p) => (

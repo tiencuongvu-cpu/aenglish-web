@@ -38,7 +38,7 @@ export default async function WritingGuide({ searchParams }: { searchParams: Pro
           <WritingTabs active="guide" signedIn={!!user} />
 
           <header className="max-w-3xl">
-            <p className="eyebrow">IELTS Academic Writing</p>
+            <p className="eyebrow">Academic IELTS Writing</p>
             <h1 className="section-title mt-2">How your writing is marked</h1>
             <p className="mt-3 text-lg text-ink-2">
               Examiners give a band from 0 to 9 for four criteria. Each criterion is worth a quarter of the task score, and Task 2 counts twice as much as Task 1. Here is what each band means, in plain English, and how to aim for 9.

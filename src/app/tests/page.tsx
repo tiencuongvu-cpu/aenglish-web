@@ -9,8 +9,8 @@ import { listeningMinutes } from "@/lib/ielts-tests/audio";
 import { readyListening, readyMocks } from "@/lib/ielts-tests/ready";
 
 export const metadata = {
-  title: "IELTS Academic Reading and Listening practice tests",
-  description: "Full-length IELTS Academic Reading and Listening practice tests, written for Aenglish, with natural UK and US voices, instant band scores and an explanation for every answer.",
+  title: "Academic IELTS Reading and Listening practice tests",
+  description: "Full-length Academic IELTS Reading and Listening practice tests, written for Aenglish, with natural UK and US voices, instant band scores and an explanation for every answer.",
 };
 
 export default async function TestsHub() {
@@ -25,7 +25,7 @@ export default async function TestsHub() {
           <div className="container-x grid gap-8 py-10 sm:py-14 lg:grid-cols-[1.4fr_1fr] lg:items-center">
             <div>
               <IeltsTabs active="tests" dark />
-              <p className="mt-6 text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">IELTS Academic · Reading & Listening</p>
+              <p className="mt-6 text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Academic IELTS · Reading & Listening</p>
               <h1 className="mt-3 font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">Full tests. Real timing. Every answer explained.</h1>
               <p className="mt-4 max-w-xl text-lg text-white/85">
                 40 questions per test, the same question types as the real exam, and your band the moment you finish. After marking you see the exact words in the passage or recording that give each answer.
@@ -81,7 +81,7 @@ export default async function TestsHub() {
         <section id="mock" className="container-x scroll-mt-24 pb-12">
           <p className="eyebrow">Listening + Reading + Writing + Speaking</p>
           <h2 className="h2 mt-1">Full mock tests</h2>
-          <p className="mt-1 max-w-2xl text-ink-2">The whole IELTS Academic test in the real order, with the real timing. Writing and Speaking are marked by the AI examiner, and you get an overall band at the end.</p>
+          <p className="mt-1 max-w-2xl text-ink-2">The whole Academic IELTS test in the real order, with the real timing. Writing and Speaking are marked by the AI examiner, and you get an overall band at the end.</p>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
             {readyMocks().map((m) => (
               <Link key={m.id} href={`/tests/mock/${m.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">

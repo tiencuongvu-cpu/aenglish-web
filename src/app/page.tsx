@@ -297,7 +297,7 @@ export default async function Home() {
                         ["The story at your level", "Lessons for every level from A1 to C2, two a week", "bg-lv-a2"],
                         ["Words and grammar", "Flashcards with audio, plus one grammar spot", "bg-lv-b1"],
                         ["Speaking", "IELTS Part 2 and 3 style questions, recorded online", "bg-lv-b2"],
-                        ["IELTS Academic practice", "True / False / Not Given, headings, gap fills, Task 1 and Task 2 writing", "bg-lv-c1"],
+                        ["Academic IELTS practice", "True / False / Not Given, headings, gap fills, Task 1 and Task 2 writing", "bg-lv-c1"],
                       ].map(([t, d, c]) => (
                         <li key={t} className="flex gap-3">
                           <span className={`mt-1 h-3.5 w-3.5 shrink-0 rounded-full border border-line ${c}`} />
@@ -331,7 +331,7 @@ export default async function Home() {
               <div className="container-x">
                 <div className="flex flex-wrap items-end justify-between gap-6">
                   <div className="max-w-2xl">
-                    <p className="eyebrow">IELTS Academic · free with an account</p>
+                    <p className="eyebrow">Academic IELTS · free with an account</p>
                     <h2 className="section-title mt-3">Free IELTS practice: learn, practise, test</h2>
                     <p className="mt-4 text-lg text-ink-2">
                       Learn each question type, practise it, then take a full test. Writing and Speaking are marked in about a minute, with clear steps from your band to Band 9.

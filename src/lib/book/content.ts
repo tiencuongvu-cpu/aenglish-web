@@ -17,13 +17,13 @@ export const BOOK = {
 
 export const IMPRINT = [
   "© 2026 Aenglish (aenglish.online). All rights reserved. This book is provided free of charge to registered Aenglish members for personal study and for use in their own classes. It may be printed for these purposes but may not be sold, uploaded to other websites or distributed in any modified form.",
-  "Every question, chart, map, diagram, cue card and model answer in this book is original and was written for Aenglish in the style of the IELTS Academic test. Any resemblance to real test material is coincidental. The band descriptors are explained in our own words, based on the public IELTS assessment criteria.",
+  "Every question, chart, map, diagram, cue card and model answer in this book is original and was written for Aenglish in the style of the Academic IELTS test. Any resemblance to real test material is coincidental. The band descriptors are explained in our own words, based on the public IELTS assessment criteria.",
   "IELTS is a registered trademark of the University of Cambridge, the British Council and IDP Education Australia. This book is independent: it is not produced, approved or endorsed by them, and Aenglish is not an official IELTS test centre.",
   "Figures in Task 1 charts are invented for practice. They are realistic but should not be quoted as facts.",
 ];
 
 export const WELCOME = [
-  "This book is for anyone who wants to write and speak at the top of the IELTS Academic scale, and for the teachers who help them get there. It brings together everything in the Aenglish IELTS practice bank: 200 Writing questions and 94 Speaking sets, each with a plan, two different Band 9 answers, an examiner's commentary on every criterion and the language worth stealing.",
+  "This book is for anyone who wants to write and speak at the top of the Academic IELTS scale, and for the teachers who help them get there. It brings together everything in the Aenglish IELTS practice bank: 200 Writing questions and 94 Speaking sets, each with a plan, two different Band 9 answers, an examiner's commentary on every criterion and the language worth stealing.",
   "Model answers on their own do not make you a better writer or speaker. What makes the difference is understanding why an answer works: how the writer chose what to say, how each paragraph is built, which words and structures carry the meaning, and what a Band 7 answer would have done instead. That is why every model in this book comes with a plan, a commentary and a 'Language to remember' panel, and why each chapter opens with a guide to the task type before you see a single sample.",
   "Two Band 9 answers are given for every question on purpose. They show that there is no single correct answer: one report may group lines by trend while the other works through time; one essay may agree completely while the other agrees only in part. Compare them, decide which approach suits you, and borrow the best of both.",
 ];

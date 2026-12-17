@@ -45,7 +45,7 @@ function Cover({ vol }: { vol: BookVolume }) {
         <span>English</span>
       </div>
       <div className="bk-cover-main">
-        <p className="bk-cover-kicker">IELTS Academic · Bands 6 to 9</p>
+        <p className="bk-cover-kicker">Academic IELTS · Bands 6 to 9</p>
         <p className="bk-cover-title">
           {C.BOOK.title}
           <br />
@@ -247,7 +247,7 @@ function Intro({ vol }: { vol: BookVolume }) {
 
       <section className="bk-chapter bk-newpage">
         <h3 className="bk-h3" id="intro-test">
-          The IELTS Academic test at a glance
+          The Academic IELTS test at a glance
         </h3>
         <table className="bk-key">
           <thead>
@@ -1095,7 +1095,7 @@ function BackCover({ vol }: { vol: BookVolume }) {
   return (
     <section className="bk-back">
       <div>
-        <p className="bk-cover-kicker">Aenglish · IELTS Academic</p>
+        <p className="bk-cover-kicker">Aenglish · Academic IELTS</p>
         <p className="bk-back-title">{t.backTitle}</p>
         <ul className="bk-back-list">
           {t.backList.map((x) => (

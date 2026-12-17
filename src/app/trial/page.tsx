@@ -5,7 +5,7 @@ import TrialForm from "@/components/TrialForm";
 
 export const metadata = {
   title: "Book a free trial lesson",
-  description: "Try a small-group English or IELTS Academic class for free. Tell us your level, goal and free times, and we will email you to book a lesson.",
+  description: "Try a small-group English or Academic IELTS class for free. Tell us your level, goal and free times, and we will email you to book a lesson.",
 };
 
 export default async function TrialPage({ searchParams }: { searchParams: Promise<{ level?: string }> }) {

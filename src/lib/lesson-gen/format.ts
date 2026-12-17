@@ -204,7 +204,7 @@ export function renderLesson(input: GenInput, s: Story, r: Reading, p: Practice)
   });
 
   out.push("## IELTS Reading practice");
-  out.push(`> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… ${readingIntro(level)}`);
+  out.push(`> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… ${readingIntro(level)}`);
   out.push(
     "**True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.",
   );

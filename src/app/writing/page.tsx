@@ -7,8 +7,8 @@ import { TASK1_TYPES, TASK2_TYPES, TYPE_LABEL, WRITING_TOPICS, type QType, type 
 import { loadCustomIelts } from "@/lib/ielts-custom";
 
 export const metadata = {
-  title: "IELTS Academic Writing practice",
-  description: "200 original IELTS Academic Writing Task 1 and Task 2 questions, sorted by question type and topic, each with a plan, two Band 9 samples with examiner notes, and AI marking for members.",
+  title: "Academic IELTS Writing practice",
+  description: "200 original Academic IELTS Writing Task 1 and Task 2 questions, sorted by question type and topic, each with a plan, two Band 9 samples with examiner notes, and AI marking for members.",
 };
 
 type SP = { task?: string; type?: string; topic?: string; q?: string };
@@ -55,7 +55,7 @@ export default async function WritingHub({ searchParams }: { searchParams: Promi
         <section className="border-b border-line bg-brand-600 text-white">
           <div className="container-x grid gap-8 py-10 sm:py-14 lg:grid-cols-[1.4fr_1fr] lg:items-center">
             <div>
-              <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">IELTS Academic · Writing</p>
+              <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Academic IELTS · Writing</p>
               <h1 className="mt-3 font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">Write it. Get marked. Reach Band 9.</h1>
               <p className="mt-4 max-w-xl text-lg text-white/85">
                 {TASK1.length} Task 1 reports and {TASK2.length} Task 2 essays, written in the style of the real test. Every question has a plan, two Band 9 answers explained criterion by criterion, and an AI examiner for members.

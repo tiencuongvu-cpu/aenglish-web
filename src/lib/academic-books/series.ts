@@ -5,7 +5,7 @@
 import type { LangBook } from "./types";
 
 export const SERIES_LEAD =
-  "This book is one of six Aenglish books for IELTS Academic. They use the same labels, the same colour key and the same Band 9 standard, so you can move between them without relearning anything. Listening, Reading, Vocabulary and Grammar are at aenglish.online/books; Writing and Speaking are PDF books at aenglish.online/downloads. Full practice tests are at aenglish.online/tests.";
+  "This book is one of six Aenglish books for Academic IELTS. They use the same labels, the same colour key and the same Band 9 standard, so you can move between them without relearning anything. Listening, Reading, Vocabulary and Grammar are at aenglish.online/books; Writing and Speaking are PDF books at aenglish.online/downloads. Full practice tests are at aenglish.online/tests.";
 
 export const SERIES: Record<LangBook, { title: string; rows: [book: string, how: string][] }> = {
   vocabulary: {

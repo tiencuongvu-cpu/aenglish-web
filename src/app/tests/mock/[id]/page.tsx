@@ -25,7 +25,7 @@ export default async function MockPage({ params }: P) {
         <div className="container-x max-w-3xl space-y-5 py-8 sm:py-10">
           <Link href="/tests#mock" className="text-sm font-semibold text-mute hover:text-ink">← All tests</Link>
           <header>
-            <p className="eyebrow">IELTS Academic · full mock test · about 2 hours 45 minutes</p>
+            <p className="eyebrow">Academic IELTS · full mock test · about 2 hours 45 minutes</p>
             <h1 className="mt-1 font-display text-4xl font-extrabold tracking-tight">{m.title}</h1>
             <p className="mt-2 text-ink-2">
               All four skills in the real order. You can do them in one sitting, like exam day, or one section at a time. Your bands are kept on this device, and each section&apos;s feedback is saved to your account.

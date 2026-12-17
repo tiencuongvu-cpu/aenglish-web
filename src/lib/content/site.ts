@@ -26,7 +26,7 @@ export const LEVEL_INFO = [
     who: "Students who want to use English for study, travel and work.",
     exams: "B1 Preliminary, IELTS 4.5–5.0",
     can: ["Follow the main points of a news report", "Describe experiences and give reasons for your opinions", "Write a 100-word article, email or story"],
-    week: ["B1 version of the story", "IELTS Academic reading: True / False / Not Given and sentence completion", "IELTS Writing Task 1 and Task 2 practice (shorter versions)", "IELTS Part 2 style recording"],
+    week: ["B1 version of the story", "Academic IELTS reading: True / False / Not Given and sentence completion", "IELTS Writing Task 1 and Task 2 practice (shorter versions)", "IELTS Part 2 style recording"],
   },
   {
     code: "B2",
@@ -35,7 +35,7 @@ export const LEVEL_INFO = [
     who: "University entrance, graduation requirements and study abroad.",
     exams: "B2 First, IELTS 5.5–6.5",
     can: ["Understand the main ideas of complex articles", "Argue for and against in a discussion", "Write a clear, well-organised 250-word essay"],
-    week: ["B2 version of the story", "IELTS Academic reading: headings, True / False / Not Given, completion", "IELTS Writing Task 1 report and Task 2 essay", "IELTS Part 3 discussion recording"],
+    week: ["B2 version of the story", "Academic IELTS reading: headings, True / False / Not Given, completion", "IELTS Writing Task 1 report and Task 2 essay", "IELTS Part 3 discussion recording"],
   },
   {
     code: "C1",
@@ -44,7 +44,7 @@ export const LEVEL_INFO = [
     who: "Academic writing, research, scholarships and band 7.0+.",
     exams: "C1 Advanced, IELTS 7.0+",
     can: ["Understand long, demanding texts and what is only implied", "Express ideas fluently without searching for words", "Write detailed, well-structured essays on complex topics"],
-    week: ["Original-level C1 article", "Full IELTS Academic reading set: headings, Yes / No / Not Given, summary", "Band 7+ Task 1 report and Task 2 essay with detailed feedback", "Extended discussion recording"],
+    week: ["Original-level C1 article", "Full Academic IELTS reading set: headings, Yes / No / Not Given, summary", "Band 7+ Task 1 report and Task 2 essay with detailed feedback", "Extended discussion recording"],
   },
   {
     code: "C2",
@@ -60,7 +60,7 @@ export const LEVEL_INFO = [
 export const WEEKLY_LOOP = [
   { n: "01", t: "Read", d: "Two stories a week on IELTS themes, written for your level from A1 to C2. Press Listen to hear it read aloud.", c: "bg-lime-300" },
   { n: "02", t: "Learn", d: "Key words with meanings and examples, plus one grammar point from the story.", c: "bg-sky-300" },
-  { n: "03", t: "Check", d: "Quiz and IELTS Academic reading questions that mark themselves: True / False / Not Given, headings and gap fills.", c: "bg-butter-300" },
+  { n: "03", t: "Check", d: "Quiz and Academic IELTS reading questions that mark themselves: True / False / Not Given, headings and gap fills.", c: "bg-butter-300" },
   { n: "04", t: "Speak & write", d: "Record your answer and write your task right on the website.", c: "bg-lilac-300" },
   { n: "05", t: "Get feedback", d: "Writing and speaking are marked at once, and on a course your teacher adds comments. Your dashboard shows your strengths and next steps.", c: "bg-tang-400" },
 ] as const;

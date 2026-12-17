@@ -10,6 +10,7 @@ const KINDS: [keyof NoticeConfig, string, string][] = [
   ["homework", "Late homework", "A class task is past its due date and not handed in (sent once, up to 7 days late)."],
   ["fees", "Fees", "A fee is due soon, and once more if it becomes overdue (not if a teacher reminded them in the last 3 days)."],
   ["reports", "New monthly report", "The teacher wrote a monthly report and has not emailed it: two days after their last change the parent gets a short note with the private page link."],
+  ["classes", "Lesson starts soon", "A class lesson on the timetable starts within 3 hours (the 7 PM run also covers lessons up to 10 AM the next morning): the student gets the time and the lesson page link."],
 ];
 
 /** Admin > Email notices: the switches, and the test and send buttons. */

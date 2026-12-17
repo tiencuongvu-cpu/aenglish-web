@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { coursesStarted, courseTitle } from "@/lib/course/certificate";
 import AppHeader from "@/components/AppHeader";
 import EmailReminderCard from "@/components/EmailReminderCard";
 import { SkillBars, Sparkline } from "@/components/Charts";
@@ -156,7 +157,8 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   const fresh = news.filter((p) => !started.has(p.slug));
   // The level from the latest level check, or else the lowest level of the student's class.
   const myLevel = levelCheck?.level?.toUpperCase() ?? levelsCovered(classes[0]?.level)[0];
-  const courseLevel = myLevel && ["A1", "A2", "B1", "B2", "C1", "C2"].includes(myLevel) ? myLevel : null;
+  // The course they worked on most recently; otherwise the Core English book for their level.
+  const courseLevel = coursesStarted(lessons)[0] ?? (myLevel && ["A1", "A2", "B1", "B2", "C1", "C2"].includes(myLevel) ? myLevel : null);
   const suggested = (myLevel && fresh.find((p) => levelsCovered(p.level).includes(myLevel))) || fresh[0] || lesson || null;
 
   return (
@@ -292,7 +294,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
             )}
           </div>
           <Link href={courseLevel ? `/course/${courseLevel.toLowerCase()}` : "/course"} className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-line bg-white p-4 font-bold hover:bg-paper-2" data-today-course>
-            <span><span aria-hidden="true">📘</span> My course book: Aenglish Core English{courseLevel ? ` ${courseLevel}` : ""}</span>
+            <span><span aria-hidden="true">📘</span> My course: {courseLevel ? courseTitle(courseLevel) : "Aenglish Core English"}</span>
             <span className="text-sm text-brand-600">Open the units →</span>
           </Link>
           <NextLesson userId={user.id} classes={classes} />

@@ -4,6 +4,9 @@
  */
 import { notFound } from "next/navigation";
 import CourseBook from "@/components/coursebook/CourseBook";
+import { RefBookPrint } from "@/components/coursebook/RefBooks";
+import { REF_INFO } from "@/lib/book/reference";
+import { bookName } from "@/lib/book/web";
 import { pageName } from "@/components/book/parts";
 import { COURSE_CHECKS, COURSE_UNITS } from "@/lib/course/units";
 import "../../book-print/[vol]/book-fonts.css";
@@ -16,7 +19,7 @@ export const metadata = {
   robots: { index: false, follow: false },
 };
 
-const LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"];
+const LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2", "i5", "i7", "i8"];
 
 export default async function CoursePrint({
   params,
@@ -28,11 +31,22 @@ export default async function CoursePrint({
   if (process.env.BOOK_PRINT !== "1") notFound();
   const { level } = await params;
   const { vn } = await searchParams;
+  if (level === "grammar" || level === "vocabulary") {
+    const t = REF_INFO[level].title;
+    const J0 = JSON.stringify;
+    const css0 = `@page { @top-right { content: ${J0(t)}; } @bottom-left { content: ${J0(`Aenglish · ${t}`)}; } }`;
+    return (
+      <div className="bk-root">
+        <style dangerouslySetInnerHTML={{ __html: css0 }} />
+        <RefBookPrint book={level} />
+      </div>
+    );
+  }
   if (!LEVELS.includes(level)) notFound();
   const L = level.toUpperCase();
   const units = COURSE_UNITS.filter((u) => u.level === L);
   const checks = COURSE_CHECKS.filter((c) => c.level === L);
-  const title = `Core English ${L}`;
+  const title = bookName(L);
   const J = JSON.stringify;
   const heads = [
     { name: pageName("intro"), left: "How to use this book", right: title },

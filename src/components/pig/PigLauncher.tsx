@@ -7,23 +7,55 @@ import { useEffect, useRef, useState } from "react";
 
 const PigGame = dynamic(() => import("./PigGame"), {
   ssr: false,
-  loading: () => <p className="p-10 text-center text-mute">Opening the pig pen…</p>,
+  loading: () => (
+    <p className="p-10 text-center text-mute">Opening the pig pen…</p>
+  ),
 });
 
 export const OPEN_EVENT = "open-pig-talk";
 
 /** Pages where the floating "Play" button would get in the way. */
-const HIDE_ON = ["/admin", "/teacher", "/play", "/login", "/join", "/teach", "/pending", "/student"];
+const HIDE_ON = [
+  "/admin",
+  "/teacher",
+  "/play",
+  "/login",
+  "/join",
+  "/teach",
+  "/pending",
+  "/student",
+];
 
 /** Little pig face used on buttons. */
 export function PigFace({ className = "h-9 w-9" }: { className?: string }) {
   return (
     <svg viewBox="0 0 64 64" className={className} aria-hidden="true">
-      <path d="M14 18 l-3 -12 l13 7z M50 18 l3 -12 l-13 7z" fill="#d8627e" stroke="#17152b" strokeWidth="2.5" strokeLinejoin="round" />
-      <circle cx="32" cy="35" r="24" fill="#f4a3b5" stroke="#17152b" strokeWidth="2.5" />
+      <path
+        d="M14 18 l-3 -12 l13 7z M50 18 l3 -12 l-13 7z"
+        fill="#d8627e"
+        stroke="#17152b"
+        strokeWidth="2.5"
+        strokeLinejoin="round"
+      />
+      <circle
+        cx="32"
+        cy="35"
+        r="24"
+        fill="#f4a3b5"
+        stroke="#17152b"
+        strokeWidth="2.5"
+      />
       <ellipse cx="22" cy="30" rx="3" ry="3.6" fill="#17152b" />
       <ellipse cx="42" cy="30" rx="3" ry="3.6" fill="#17152b" />
-      <ellipse cx="32" cy="42" rx="10" ry="7.5" fill="#d8627e" stroke="#17152b" strokeWidth="2.5" />
+      <ellipse
+        cx="32"
+        cy="42"
+        rx="10"
+        ry="7.5"
+        fill="#d8627e"
+        stroke="#17152b"
+        strokeWidth="2.5"
+      />
       <ellipse cx="28.5" cy="42" rx="1.8" ry="2.8" fill="#9c3b55" />
       <ellipse cx="35.5" cy="42" rx="1.8" ry="2.8" fill="#9c3b55" />
     </svg>
@@ -31,9 +63,20 @@ export function PigFace({ className = "h-9 w-9" }: { className?: string }) {
 }
 
 /** Any button on the site can open the game window with this. */
-export function PlayPigButton({ className = "btn", children }: { className?: string; children: React.ReactNode }) {
+export function PlayPigButton({
+  className = "btn",
+  children,
+}: {
+  className?: string;
+  children: React.ReactNode;
+}) {
   return (
-    <button type="button" data-pig-open className={className} onClick={() => window.dispatchEvent(new Event(OPEN_EVENT))}>
+    <button
+      type="button"
+      data-pig-open
+      className={className}
+      onClick={() => window.dispatchEvent(new Event(OPEN_EVENT))}
+    >
       {children}
     </button>
   );
@@ -68,13 +111,15 @@ export default function PigLauncher({ showButton }: { showButton: boolean }) {
         <button
           type="button"
           onClick={() => window.dispatchEvent(new Event(OPEN_EVENT))}
-          className="fixed right-4 bottom-4 z-40 flex items-center gap-2 rounded-full border border-line bg-white py-1.5 pr-4 pl-1.5 font-bold shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] transition hover:-translate-y-0.5 hover:bg-rose-100 sm:right-6 sm:bottom-6"
+          className="fixed right-4 print:hidden bottom-4 z-40 flex items-center gap-2 rounded-full border border-line bg-white py-1.5 pr-4 pl-1.5 font-bold shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)] transition hover:-translate-y-0.5 hover:bg-rose-100 sm:right-6 sm:bottom-6"
           aria-label="Play Pig Talk, a speaking game"
         >
           <PigFace className="pig-bob h-10 w-10" />
           <span className="text-left leading-tight">
             <span className="block text-sm">Pig Talk</span>
-            <span className="block text-[11px] font-semibold text-mute">Take a break &amp; speak</span>
+            <span className="block text-[11px] font-semibold text-mute">
+              Take a break &amp; speak
+            </span>
           </span>
         </button>
       )}
@@ -95,20 +140,35 @@ export default function PigLauncher({ showButton }: { showButton: boolean }) {
             <div className="flex items-center gap-2.5">
               <PigFace className="h-9 w-9" />
               <div>
-                <p className="font-display text-xl leading-none font-bold">Pig Talk</p>
-                <p className="hidden text-xs text-mute sm:block">Talk about the news. Good English makes your pig grow.</p>
+                <p className="font-display text-xl leading-none font-bold">
+                  Pig Talk
+                </p>
+                <p className="hidden text-xs text-mute sm:block">
+                  Talk about the news. Good English makes your pig grow.
+                </p>
               </div>
             </div>
             <div className="flex items-center gap-2">
-              <Link href="/play" className="btn-soft hidden sm:inline-flex" onClick={close}>
+              <Link
+                href="/play"
+                className="btn-soft hidden sm:inline-flex"
+                onClick={close}
+              >
                 Full screen
               </Link>
-              <button type="button" onClick={close} className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-white text-lg font-bold hover:bg-rose-100" aria-label="Close Pig Talk">
+              <button
+                type="button"
+                onClick={close}
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-white text-lg font-bold hover:bg-rose-100"
+                aria-label="Close Pig Talk"
+              >
                 ✕
               </button>
             </div>
           </div>
-          <div className="flex-1 overflow-y-auto p-3 sm:p-5">{mounted && <PigGame variant="window" />}</div>
+          <div className="flex-1 overflow-y-auto p-3 sm:p-5">
+            {mounted && <PigGame variant="window" />}
+          </div>
         </div>
       </dialog>
     </>

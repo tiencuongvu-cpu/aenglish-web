@@ -1,5 +1,5 @@
 /**
- * Sends the Core English course book PDF for one level to a signed-in, approved member.
+ * Sends a course book PDF (Core English A1–C2, Academic IELTS Band 5–7, 7–8, 8+) to a signed-in, approved member.
  * The PDFs live outside /public (private/downloads) so nobody can fetch them without an account.
  */
 import { createReadStream, statSync } from "node:fs";
@@ -11,7 +11,9 @@ import { getSessionProfile, isMember } from "@/lib/auth";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-const LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"];
+const LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2", "i5", "i7", "i8", "grammar", "vocabulary"];
+/** Core English A1–C2, the three Academic IELTS course books, and the Core English Grammar and Vocabulary books. */
+const fileOf = (level: string) => (/^i[578]$/.test(level) ? `aenglish-academic-ielts-course-${level}.pdf` : `aenglish-core-english-${level}.pdf`);
 
 export async function GET(req: NextRequest, { params }: { params: Promise<{ level: string }> }) {
   const { level } = await params;
@@ -20,7 +22,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ leve
   const { user, profile } = await getSessionProfile();
   if (!user || !isMember(profile)) return NextResponse.redirect(new URL("/downloads", req.url));
 
-  const name = `aenglish-core-english-${level}.pdf`;
+  const name = fileOf(level);
   const file = path.join(process.cwd(), "private", "downloads", name);
   let size: number;
   try {

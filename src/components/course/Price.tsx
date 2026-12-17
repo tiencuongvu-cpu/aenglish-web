@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { OFFER, offerOpen, offerPrice, vnd, type Course } from "@/lib/course/catalogue";
 
 /** A course's price, with the spring offer while it runs (until 31 Dec 2026, Hà Nội time). */
@@ -17,7 +18,12 @@ export default function Price({ course, size = "md", now }: { course: Course; si
       ) : (
         <p className={`font-display font-bold ${big}`}>{vnd(course.price)}</p>
       )}
-      <p className="mt-1 text-xs text-mute">per course · up to {OFFER.pointsMax}% more off with Aenglish points</p>
+      <p className="mt-1 text-xs text-mute">
+        per course · up to {OFFER.pointsMax}% more off with{" "}
+        <Link href="/points" className="font-semibold underline">
+          Aenglish points
+        </Link>
+      </p>
     </div>
   );
 }

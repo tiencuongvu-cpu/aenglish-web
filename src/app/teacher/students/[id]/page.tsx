@@ -25,6 +25,7 @@ import ActionForm from "@/components/ActionForm";
 import PointsCard from "@/components/points/PointsCard";
 import AwardForm from "@/components/points/AwardForm";
 import { loadPoints } from "@/lib/points-data";
+import { certificateNo, coursesStarted, courseTitle, PASS_PCT, statusFromRows } from "@/lib/course/certificate";
 
 export const metadata = { title: "Student progress", robots: { index: false } };
 const NOTE_STYLE: Record<string, [string, string]> = { praise: ["🎉 Praise", "bg-lime-100"], advice: ["💡 Advice", "bg-sky-100"], reminder: ["⏰ Reminder", "bg-butter-100"] };
@@ -109,6 +110,26 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
           </div>
           <LessonResultsList rows={lessons} you={false} />
         </div>
+
+        {coursesStarted(lessons).length > 0 && (
+          <section className="card space-y-3" id="courses">
+            <h2 className="h2">Course progress</h2>
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {coursesStarted(lessons).map((lv) => {
+                const cs = statusFromRows(lessons, lv);
+                return (
+                  <div key={lv} className="rounded-2xl bg-paper-2 p-4">
+                    <p className="font-bold">{courseTitle(lv)}</p>
+                    <p className="text-sm text-ink-2">
+                      Units done: {cs.doneUnits} of 12 · End-of-course test: {cs.test ? `${cs.test.pct}%` : "not taken yet"}
+                    </p>
+                    <p className="mt-1 text-sm font-semibold">{cs.eligible ? `✓ Certificate issued (${certificateNo(id, lv)})` : `Certificate when all 12 units are done and the test is ${PASS_PCT}% or more`}</p>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        )}
 
         <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr] [&>*]:min-w-0">
           <section className="card space-y-3">

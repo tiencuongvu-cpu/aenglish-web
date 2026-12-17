@@ -91,7 +91,7 @@ function exercise(ex: Exercise, n: number): string[] {
       return [
         head,
         bullets(ex.headings.map((h, i) => `**${ROMAN[i] ?? i + 1}** ${h}`)),
-        ...ex.items.map((it) => [`? Paragraph ${it.para}`, ...ex.headings.map((h, i) => `(${i === it.answer ? "x" : " "}) ${ROMAN[i] ?? i + 1}. ${one(h)}`)].join("\n")),
+        ...ex.items.map((it) => [`? ${/^paragraph /i.test(it.para) ? it.para : `Paragraph ${it.para}`}`, ...ex.headings.map((h, i) => `(${i === it.answer ? "x" : " "}) ${ROMAN[i] ?? i + 1}. ${one(h)}`)].join("\n")),
       ];
     case "gaps":
       return [head, ex.items.map((s) => `_ ${one(s)}`).join("\n")];

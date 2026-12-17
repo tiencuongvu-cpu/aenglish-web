@@ -47,7 +47,7 @@
 .cb-vi { color: var(--mute); }
 
 /* Grammar */
-.cb-signals td { width: 50%; }
+.cb-signals { table-layout: fixed; width: 100%; }
 .cb-trap { width: 100%; border-collapse: collapse; font-size: 8.4pt; }
 .cb-trap td { vertical-align: top; padding: 1.4mm 2mm; border-bottom: 1px solid var(--line); }
 .cb-wrong { color: var(--rose); text-decoration: line-through; text-decoration-thickness: 0.6pt; width: 28%; }
@@ -108,3 +108,20 @@
 .cb-goallist { list-style: none; }
 .cb-goallist li { position: relative; padding: 0.3mm 0 0.3mm 4.5mm; }
 .cb-goallist li::before { content: "✓"; position: absolute; left: 0; color: var(--brand); font-weight: 800; }
+
+/* Core English Grammar and Vocabulary books (A1–C2) */
+.cb-ref-lead { color: var(--ink2); margin: 0 0 4mm !important; }
+.cb-ref-unit { margin-bottom: 6mm; }
+.cb-ref-unit > .bk-h3, .cb-ref-from { break-after: avoid; page-break-after: avoid; }
+.cb-ref-from { font-size: 8.5pt; color: var(--mute); margin: -1.5mm 0 2.5mm !important; }
+.cb-ref-further { font-size: 8.5pt; color: var(--ink2); margin: 1mm 0 0 !important; padding-left: 3mm; border-left: 2px solid var(--brand-100, #dfe7ff); }
+.cb-ref-check { margin: 0; padding-left: 6mm; }
+.cb-ref-check li { margin: 0 0 1.4mm; }
+.cb-ref-code { font-size: 7pt; font-weight: 800; color: var(--mute); letter-spacing: 0.04em; white-space: nowrap; }
+.cb-ref-answers { margin: 0; padding-left: 6mm; columns: 2; column-gap: 8mm; font-size: 8.5pt; }
+.cb-ref-answers li { break-inside: avoid; margin: 0 0 1.2mm; }
+.cb-ref-why { display: block; color: var(--mute); font-size: 7.5pt; }
+.cb-ref-index { columns: 3; column-gap: 6mm; font-size: 8.5pt; }
+.cb-ref-index-group { break-inside: avoid-column; margin-bottom: 3mm; }
+.cb-ref-index-letter { font-weight: 800; font-size: 11pt; margin: 0 0 1mm !important; }
+.cb-ref-index-row { margin: 0 0 0.6mm !important; }

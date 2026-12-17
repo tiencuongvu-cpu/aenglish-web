@@ -5,9 +5,10 @@ import { membersGate } from "@/components/MembersOnly";
 import { WritingShell } from "@/components/writing/parts";
 import { Intro } from "@/components/academic-book/AcademicBook";
 import { bookOf, chapterHref } from "@/lib/academic-books/web";
-import { CoreContents, VolContents } from "@/components/book-web/Readers";
+import { CoreContents, RefContents, VolContents } from "@/components/book-web/Readers";
+import { REF_INFO, refOf } from "@/lib/book/reference";
 import { BOOK_INFO } from "@/lib/book/files";
-import { coreLevelOf, isVolBook } from "@/lib/book/web";
+import { bookName, coreLevelOf, isVolBook } from "@/lib/book/web";
 import "../book-web.css";
 
 export const dynamic = "force-dynamic";
@@ -16,7 +17,8 @@ export async function generateMetadata({ params }: { params: Promise<{ book: str
   const slug = (await params).book;
   const o = bookOf(slug);
   const lv = coreLevelOf(slug);
-  const title = o ? o.title : isVolBook(slug) ? BOOK_INFO[slug].title : lv ? `Core English ${lv}` : null;
+  const rb = refOf(slug);
+  const title = rb ? REF_INFO[rb].title : o ? o.title : isVolBook(slug) ? BOOK_INFO[slug].title : lv ? bookName(lv) : null;
   return { title: title ? `${title}: read online` : "Book", robots: { index: false } };
 }
 
@@ -28,6 +30,13 @@ export default async function BookContents({ params }: { params: Promise<{ book:
     return (
       <WritingShell>
         <VolContents v={slug} />
+      </WritingShell>
+    );
+  const rb = refOf(slug);
+  if (rb)
+    return (
+      <WritingShell>
+        <RefContents b={rb} />
       </WritingShell>
     );
   const lv = coreLevelOf(slug);

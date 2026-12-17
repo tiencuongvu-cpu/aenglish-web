@@ -8,14 +8,14 @@ export const C2_11: CourseUnit = {
   title: "Fair shares",
   theme: "Environment and justice",
   topic: "environment",
-  ielts: "Writing Task 2: Band 9 coherence across paragraphs; Reading: writer's views (Yes / No / Not Given), multiple choice and summary completion",
+  ielts: "C2 Proficiency Writing: essay and letter; C2 Proficiency Speaking: long turn and collaborative task; IELTS Reading: writer's views (Yes / No / Not Given), multiple choice and summary completion",
   goals: [
     "follow the argument of an extended essay on climate justice and identify the writer's evaluations",
     "hedge and evaluate claims at expert level, matching the strength of your language to the strength of the evidence",
     "follow a lecture on the design of a carbon tax and note the lecturer's degree of certainty",
     "use stress and tone to show attitude: confident, reserved, sceptical or critical",
-    "speak for two minutes about an environmental problem that affects people unequally",
-    "write a Band 9 Task 1 report, a tightly connected Task 2 essay and the introduction to an extended essay",
+    "discuss questions of fairness with a partner, then speak for two minutes on a question card about who should pay (C2 Proficiency Speaking)",
+    "write a C2 Proficiency essay that evaluates two texts on paying for climate change, a letter to a magazine editor and the introduction to an extended essay",
   ],
 
   warmup: {
@@ -139,7 +139,7 @@ export const C2_11: CourseUnit = {
     },
     trap: [
       { wrong: "In my opinion, I think rich countries should pay more.", right: "In my view, wealthy countries should pay more. / I would argue that wealthy countries should pay more.", why: "\"Theo tôi, tôi nghĩ\" translated word for word repeats the same idea twice. Use one stance marker only." },
-      { wrong: "Carbon taxes always hurt poor people.", right: "Carbon taxes tend to fall more heavily on low-income households unless the revenue is returned to them.", why: "Absolute words (always, never, all) are rarely true of policy. Band 9 writers limit the claim and state the condition." },
+      { wrong: "Carbon taxes always hurt poor people.", right: "Carbon taxes tend to fall more heavily on low-income households unless the revenue is returned to them.", why: "Absolute words (always, never, all) are rarely true of policy. Strong C2 writers limit the claim and state the condition." },
       { wrong: "It may possibly perhaps be true that the policy might help somewhat.", right: "The policy may well help.", why: "Stacking hedges does not make a claim more careful; it makes it empty. Choose one hedge of the right strength." },
     ],
     practice: [
@@ -170,7 +170,7 @@ export const C2_11: CourseUnit = {
       },
       {
         kind: "open",
-        title: "C. Rewrite at Band 9",
+        title: "C. Rewrite at C2 level",
         instruction: "Each sentence is too strong, too weak or repetitive. Rewrite it with precise evaluation or hedging.",
         items: [
           { q: "In my opinion, I think the government should help farmers in the Mekong Delta.", answer: "In my view, the government should help farmers in the Mekong Delta. / There is a strong case for government support for farmers in the Mekong Delta." },
@@ -202,7 +202,7 @@ export const C2_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening Section 4: Multiple choice",
+        title: "IELTS Listening Part 4: Multiple choice",
         instruction: "Choose the correct answer, A, B or C.",
         items: [
           { q: "Which question does the lecturer describe as more neglected?", options: ["whether to put a price on carbon at all", "how to spend the money a carbon price raises", "how to measure household energy use"], answer: 1 },
@@ -213,7 +213,7 @@ export const C2_11: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening Section 4: Note completion",
+        title: "IELTS Listening Part 4: Note completion",
         instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
           "Lowest income group: spent about [[eleven|11]] per cent of income on energy",
@@ -261,88 +261,98 @@ export const C2_11: CourseUnit = {
   },
 
   speaking: {
+    exam: "C2 Proficiency",
     part1: [
       "Has the weather in your hometown changed since you were a child?",
       "How do you keep cool in the summer?",
       "Do you think individuals can do much to protect the environment?",
       "Do you pay attention to news about the climate? Why or why not?",
     ],
-    card: {
-      cue: "Describe an environmental problem in your area that affects some people more than others.",
-      points: ["what the problem is", "who is most affected", "what, if anything, is being done about it"],
-      explain: "and explain what you think should be done.",
-    },
-    notes: [
-      "Hà Nội summer heat: 40°C+ in June, hot at night",
-      "worst hit: riders, vendors, builders; tiny rented rooms",
-      "my aunt: corn stall, only a plastic sheet",
-      "cafés: free iced tea for riders; trees on new streets (modest)",
-      "should: shaded rest points, limits in hottest hours, cool rooms",
+    pictures: [
+      "A delivery rider is resting in the shade of a tree on a very hot afternoon, drinking water.",
+      "Workers are building a sea wall to protect a coastal town from rising water.",
+      "A wealthy family is relaxing in an air-conditioned shopping centre while it is extremely hot outside.",
+      "A farmer is standing in a dry, cracked rice field, looking at the sky.",
+      "Engineers are installing solar panels on the roofs of houses in a low-income neighbourhood.",
     ],
-    model: {
-      band: "Band 9",
-      text:
-        "I'd like to talk about the summer heat in Hà Nội, which, I think it's fair to say, has become noticeably more severe over the last few years. In June, temperatures of over forty degrees are no longer unusual, and the city stays hot well into the night.\n\nWhat strikes me most is how unevenly that heat is felt. For someone like me, who studies in an air-conditioned library, a heatwave is, frankly, an inconvenience. But for the people who keep the city running outdoors, delivery riders, street vendors, construction workers, it's a genuine health risk. My aunt, for example, runs a small stall selling grilled corn near a busy junction, and on the worst days she has nowhere to shelter except under a plastic sheet. And then there are people renting tiny rooms with a single fan and a metal roof, where it barely cools down at all after dark.\n\nAs for what's being done, there are some encouraging signs, though I wouldn't want to overstate them. A few cafés have started offering free iced tea to delivery riders, and the newer streets are being planted with trees, which will help, eventually. But these are fairly modest, piecemeal measures, and they depend largely on goodwill.\n\nWhat I'd argue is needed is something more systematic. Shaded rest points with drinking water along the main roads would be relatively cheap and would make an immediate difference. Beyond that, I think there's a reasonable case for limiting outdoor work during the hottest hours, as some construction firms already do voluntarily. And it would seem sensible to open public buildings as cool rooms during heatwaves. None of this would solve the underlying problem, of course, but it would at least mean that the people who've done least to cause it aren't left to bear the brunt of it alone.",
+    collab: {
+      first: "Who is most affected by a changing climate in these situations?",
+      task: "Now look at all the pictures. Imagine that an environmental organisation is preparing an exhibition called “Who pays?”, about the fairness of climate change, and these pictures show some of the issues it will raise.",
+      question: "Talk together about the questions of fairness raised by each situation.",
+      decide: "decide which issue visitors should see first.",
     },
-    part3: [
+    longTurn: {
+      task: "Here is a card with a question for you to talk about. You can use the ideas on the card if you like.",
+      question: "Who should pay the cost of dealing with climate change?",
+      ideas: ["rich and poor countries", "businesses", "individuals"],
+      partner: "Is it fair to ask individuals to change their lifestyles?",
+    },
+    model: {
+      band: "C2 Proficiency: a strong answer (Grade A)",
+      text:
+        "I think it's fair to say that the cost should fall mainly on those who have contributed most to the problem and who are best able to pay, though I wouldn't want to suggest that this settles every difficult question.\n\nBetween countries, there's a reasonable case for wealthy nations bearing a larger share. They've been emitting for much longer, and their prosperity was built partly on that. Meanwhile, many poorer countries are bearing the brunt of floods and droughts they did very little to cause. That said, some fast-growing economies now produce a great deal, so the division can't simply be based on history.\n\nBusinesses are an interesting middle case. Large companies, particularly in energy, have made enormous profits from activities whose environmental costs were paid by others. It would seem sensible to make them pay for the damage, through a carbon price, for example, which also gives them a reason to change.\n\nIndividuals are where fairness becomes most contested. Measures like fuel taxes can be regressive, hitting low-income households disproportionately, because a larger share of their income goes on energy and transport. If individuals are asked to contribute, the money ought to be returned in ways that protect the most vulnerable, through cheaper public transport or direct payments.\n\nNone of this would be simple to agree, of course, but the principle seems clear enough: those with the greatest responsibility and the greatest means should carry the heaviest load, and no one should be pushed into hardship by the solution to a problem they did little to create.",
+    },
+    part4: [
       "Is it fair to ask poorer countries to limit their emissions in the same way as richer ones?",
       "Who should pay to protect people from extreme weather: governments, employers or individuals?",
       "Do you think future generations will judge us harshly for the way we have dealt with climate change?",
     ],
     phrases: [
       "I think it's fair to say that …",
-      "…, though I wouldn't want to overstate it.",
+      "though I wouldn't want to suggest that this settles …",
       "There's a reasonable case for …",
+      "bearing the brunt of …",
       "It would seem sensible to …",
-      "None of this would solve …, of course, but …",
-      "… bear the brunt of it",
+      "None of this would be simple to agree, of course, but …",
+      "How would you respond to the argument that …?",
+      "I'm not entirely convinced that …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the modelled effect of a carbon tax, combined with an equal dividend paid to every resident, on households in five income groups in an imaginary economy (practice data). All figures are percentages of household income. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Modelled effect of a carbon tax with an equal dividend, by household income group (% of household income)",
-          head: ["Income group", "Energy spending before the tax", "Carbon tax paid", "Dividend received", "Net gain (+) or loss (-)"],
-          rows: [
-            ["Lowest fifth", "11.2", "2.4", "3.6", "+1.2"],
-            ["Second fifth", "8.6", "1.9", "2.5", "+0.6"],
-            ["Middle fifth", "6.9", "1.5", "1.7", "+0.2"],
-            ["Fourth fifth", "5.1", "1.1", "1.0", "-0.1"],
-            ["Highest fifth", "3.4", "0.7", "0.4", "-0.3"],
-          ],
-        },
-        target: "170–200 words (Band 9: explain the relationship between the columns)",
+        label: "Writing 1 · C2 Proficiency Part 1 (essay)",
+        task: 2,
+        prompt: "Read the two texts below on paying for climate change.",
+        texts: [
+          {
+            title: "The polluter pays",
+            text: "The countries that industrialised first have released the great majority of the greenhouse gases now in the atmosphere, and their wealth today rests largely on that history. It is the poorer nations, however, with the fewest resources to adapt, that are suffering most from rising seas, failing harvests and extreme heat. Simple justice requires that those who caused the damage and benefited from it should pay most of the cost of repairing it, both by cutting their own emissions faster and by funding adaptation elsewhere.",
+          },
+          {
+            title: "A shared future, a shared bill",
+            text: "Assigning blame for the past is a poor basis for solving a problem that is growing fastest in the present. Several developing economies are now among the largest emitters, and no agreement that exempts them can succeed. Moreover, people living in wealthy countries today are not personally responsible for the actions of their great-grandparents. A workable approach must ask every country to contribute according to its current emissions and its capacity to pay, rather than reopening historical accounts that can never be settled to everyone's satisfaction.",
+          },
+        ],
+        instruction:
+          "Write an essay summarising and evaluating the key points from both texts. Use your own words throughout as far as possible, and include your own ideas in your answer.",
+        target: "Write your answer in 240–280 words.",
         plan: [
-          { role: "Intro", idea: "Paraphrase: what was modelled, and the unit", develop: ["carbon tax + equal dividend", "all figures = % of household income"] },
-          { role: "Overview", idea: "The key relationship", develop: ["energy and tax weigh more on poorer households", "dividend more than offsets the tax for the three lowest groups; top two slightly worse off"] },
-          { role: "Body 1", idea: "Energy spending and tax", develop: ["11.2% vs 3.4%: more than three times", "tax 2.4% vs 0.7%"] },
-          { role: "Body 2", idea: "Dividend and net result", develop: ["dividend 3.6% → 0.4%", "net: +1.2, +0.6, +0.2 vs -0.1, -0.3"] },
+          { role: "Intro", idea: "History versus the present", develop: [] },
+          { role: "Text 1", idea: "Summarise and evaluate", develop: ["historical emissions, wealth, unequal harm", "morally compelling; less practical"] },
+          { role: "Text 2", idea: "Summarise and evaluate", develop: ["current emitters; no inherited guilt; capacity to pay", "pragmatic; 'not personally responsible' sidesteps inherited benefit"] },
+          { role: "Own view", idea: "Combine: history, current emissions, capacity", develop: [] },
         ],
         model:
-          "The table presents modelled data on how a carbon tax, combined with an equal dividend paid to every resident, would affect households in five income groups in an imaginary economy, with all figures expressed as a percentage of household income.\n\nOverall, both energy spending and the tax itself weighed far more heavily on poorer households, yet the dividend more than offset the tax for the three lowest income groups, leaving only the two highest groups slightly worse off.\n\nBefore the tax, the poorest fifth of households devoted 11.2% of their income to energy, more than three times the figure for the richest fifth (3.4%), with the intermediate groups falling steadily between the two. The tax mirrored this pattern, absorbing 2.4% of income in the lowest group but only 0.7% in the highest.\n\nThe dividend, however, was even more steeply weighted towards lower incomes, ranging from 3.6% of income for the poorest households to just 0.4% for the wealthiest. As a result, the lowest group gained 1.2% of income overall, while the second and middle groups gained 0.6% and 0.2% respectively. The fourth and highest groups, by contrast, recorded small net losses of 0.1% and 0.3%.",
-        trap: "Every figure here is a percentage of income, not an amount of money. Write \"absorbed 2.4% of income\", not \"paid 2.4%\" or \"paid more money\": in fact richer households pay more tax in total, which is exactly why an equal dividend helps poorer ones.",
+          "Who should bear the cost of climate change is perhaps the most contested question in international environmental policy, and the two texts approach it from fundamentally different starting points.\n\nThe first text grounds its argument in history. It observes that early industrialised nations are responsible for most accumulated emissions and owe much of their present prosperity to them, while poorer countries, least able to adapt, suffer the worst consequences. On the principle that those who caused and profited from harm should remedy it, the writer concludes that wealthy nations should both reduce emissions more rapidly and finance adaptation abroad. The moral case is compelling; the practical question of how such obligations could be enforced, however, is left unaddressed.\n\nThe second text adopts a more pragmatic stance, arguing that a focus on past responsibility distracts from present realities, not least that some developing economies are now major emitters whose participation is essential. It also contends that current citizens of rich countries cannot fairly be blamed for their ancestors' conduct, proposing instead that contributions reflect present emissions and ability to pay. This is a realistic framework, although the point about individual blame arguably misses the mark: the issue is less one of guilt than of benefits that have been inherited.\n\nIn my view, a defensible approach would draw on both texts. Historical responsibility, current emissions and capacity to pay are all relevant, and an agreement that weighed all three would be more likely to be accepted as fair. It would seem reasonable, too, to protect the poorest within every country, rich or poor, from bearing costs they can least afford.",
+        trap: "Hedging is precise, not vague. \"Arguably misses the mark\" and \"less one of guilt than of benefits\" qualify a claim exactly; \"maybe it is a bit wrong\" does not.",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (opinion, Band 9 coherence)",
+        label: "Writing 2 · C2 Proficiency Part 2 (letter)",
         task: 2,
         prompt:
-          "Since wealthy countries have produced most of the emissions that cause climate change, they should pay most of the cost of dealing with it. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "280–330 words",
+          "A business magazine recently published an article arguing that the fairest way to reduce emissions is a single, high tax on fuel paid equally by everyone. Write a letter to the editor responding to the article. You should explain why you believe such a tax might be unfair, and propose how the cost of reducing emissions could be shared more fairly.\n\nWrite your letter.",
+        target: "Write your answer in 280–320 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Restate the logic; agree, but for wider reasons and with a qualification", develop: ["those who caused a problem should fix it", "agree largely; capacity and benefit; the meaning of \"most\""] },
-          { role: "Body 1", idea: "Concede: responsibility alone is weak", develop: ["earlier emitters could not have known", "link forward: \"If historical emissions were the only basis …\""] },
-          { role: "Body 2", idea: "Strengthen: capacity and benefit", develop: ["link back: \"That case becomes considerably stronger …\"", "resources vs schools and hospitals; continuing benefit"] },
-          { role: "Body 3 and conclusion", idea: "Qualify \"most\"; conclude", develop: ["growing economies are now major emitters", "contribution in proportion to circumstances"] },
+          { role: "Opening", idea: "Dear Editor; refer to the article", develop: [] },
+          { role: "Concede", idea: "Price signals work", develop: [] },
+          { role: "Unfairness", idea: "Regressive; rural; outdoor workers", develop: [] },
+          { role: "Proposal", idea: "Return the revenue", develop: ["dividend, public transport, support for affected trades"] },
+          { role: "Close", idea: "Yours faithfully", develop: [] },
         ],
         model:
-          "The claim that wealthy countries should bear most of the cost of climate action rests on an appealing moral logic: those who caused a problem should pay to fix it. I largely agree with this conclusion, but for reasons that go beyond historical blame, and with one important qualification.\n\nThe argument from responsibility is, on its own, less secure than it first appears. Much of the carbon now in the atmosphere was released by people who could not have known the consequences, and it seems unreasonable to judge them by knowledge they did not possess. If historical emissions were the only basis for allocating costs, the case would therefore be open to serious objection.\n\nThat case becomes considerably stronger, however, once two further considerations are added. The first is capacity. Wealthy countries have the financial and technical resources to invest in clean energy without sacrificing their citizens' basic needs, whereas for poorer nations the same investment may compete directly with schools and hospitals. The second is benefit. Even if today's populations did not produce past emissions themselves, they continue to enjoy the infrastructure and prosperity that cheap fossil energy made possible. Taken together, responsibility, capacity and benefit point firmly in the same direction.\n\nThe qualification concerns the meaning of \"most\". Accepting that wealthy countries should pay the larger share does not imply that others should pay nothing. Rapidly growing economies are now significant emitters in their own right, and their choices over the next two decades will largely determine whether global targets are met. A fair arrangement would therefore ask every country to contribute in proportion to its circumstances, while ensuring that the heaviest burden falls on those best able to carry it.\n\nIn conclusion, I agree that wealthy nations should meet most of the cost, not simply because of their past, but because of their present advantages. Fairness, however, requires contribution from all.",
-        trap: "Band 9 coherence lives at the joins between paragraphs. Look at how each paragraph opens by picking up the last one: \"the case would therefore be open to serious objection\" → \"That case becomes considerably stronger\"; \"one important qualification\" → \"The qualification concerns …\". Linking words inside paragraphs are not enough on their own.",
+          "Dear Editor,\n\nYour recent article, “One tax to cut them all”, made a forceful case for a single, high fuel tax as the simplest and fairest way to reduce emissions. I agree with much of the economic reasoning, but I would question whether a tax that falls equally on everyone can properly be described as fair.\n\nThe writer is right that putting a price on pollution works. When fuel becomes more expensive, people and businesses use less of it and invest in alternatives, and markets respond far faster than regulations. I have no quarrel with that principle.\n\nThe difficulty lies in who actually pays. A fuel tax charged at the same rate to everyone takes a much larger share of a low income than of a high one, since poorer households spend proportionately more on transport and energy. It would also hit hardest those with the fewest alternatives: rural families with no bus service, and workers such as delivery riders and market traders, for whom a motorbike is not a lifestyle choice but a necessity. A wealthy commuter might barely notice the increase; for these groups it could mean real hardship. Equal treatment, in other words, would produce markedly unequal outcomes.\n\nThis need not mean abandoning the tax. What matters is what happens to the money it raises. A proportion of the revenue could be returned to every household as an equal annual payment, which would leave most low-income families better off even after paying more for fuel. Further funds could be invested in public transport, particularly outside the major cities, and in temporary support to help those who depend on vehicles for their work switch to electric alternatives.\n\nDesigned in this way, a fuel tax could cut emissions without asking those who can least afford it to carry the heaviest burden.\n\nYours faithfully,\nTrương Thị Ngọc Anh",
       },
       {
         label: "Writing 3 · Extended essay: the introduction",
@@ -358,7 +368,7 @@ export const C2_11: CourseUnit = {
         ],
         model:
           "As summers in Vietnam's major cities grow longer and hotter, the risks faced by people who work outdoors, such as street vendors, construction workers and delivery riders, are becoming increasingly difficult to ignore. In this essay, \"protection\" refers to measures that reduce exposure to dangerous heat, including shaded rest areas, adjusted working hours and access to drinking water, rather than compensation after harm has occurred.\n\nThe essay considers three possible bearers of these costs: employers, city authorities and the workers themselves. It argues that responsibility should rest primarily with employers and the city, and that placing the burden on individual workers, while superficially consistent with personal freedom, is difficult to justify on grounds of fairness.\n\nThe discussion proceeds in four stages. Section 1 outlines the scale of the problem. Section 2 examines the case for employer responsibility, and Section 3 the role of the city. Section 4 evaluates the argument for individual responsibility, before the conclusion proposes a framework for sharing the costs.",
-        trap: "An extended essay needs a map in the introduction, but an IELTS Task 2 essay does not: in 40 minutes, \"Section 1 … Section 2 …\" wastes words. Keep the map for long essays, and keep the hedged thesis for both.",
+        trap: "An extended essay needs a map in the introduction, but a timed exam essay does not: in 240–280 words, \"Section 1 … Section 2 …\" wastes words. Keep the map for long essays, and keep the hedged thesis for both.",
       },
     ],
   },
@@ -391,7 +401,7 @@ export const C2_11: CourseUnit = {
     sentences: [
       "Design, rather than the tool itself, determines whether the outcome is fair.",
       "That is not a flaw so much as a recognition of how complex the problem is.",
-      "Fairness, however, requires contribution from all.",
+      "Equal treatment, in other words, would produce markedly unequal outcomes.",
     ],
   },
 
@@ -412,5 +422,5 @@ export const C2_11: CourseUnit = {
   ],
 
   vnTip:
-    "Người Việt hay viết \"In my opinion, I think …\" (dịch từ \"Theo tôi, tôi nghĩ\"): chỉ cần một cụm thôi. Khi viết Task 2, hãy tô màu các từ đánh giá trong bài (arguably, would seem to, serious but not fatal, clearly) và tự hỏi: bằng chứng của mình có đủ mạnh cho từ này không? Rồi đọc câu đầu của mỗi đoạn liên tiếp: câu đó có nối lại ý của đoạn trước không? Đó chính là coherence ở Band 9.",
+    "Người Việt hay viết \"In my opinion, I think …\" (dịch từ \"Theo tôi, tôi nghĩ\"): chỉ cần một cụm thôi. Khi viết bài luận, hãy tô màu các từ đánh giá trong bài (arguably, would seem to, serious but not fatal, clearly) và tự hỏi: bằng chứng của mình có đủ mạnh cho từ này không? Rồi đọc câu đầu của mỗi đoạn liên tiếp: câu đó có nối lại ý của đoạn trước không? Đó chính là sự mạch lạc (organisation) ở trình độ C2.",
 };

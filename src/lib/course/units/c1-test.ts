@@ -8,7 +8,7 @@ export const C1_TEST: CourseCheck = {
   title: "End-of-level test",
   covers: "Units 1–12",
   intro:
-    "This test covers all twelve units of Level C1. It takes about 2 hours: Reading (30 minutes), Language in use (40 minutes) and Writing (40 minutes), followed by a speaking test of about 14 minutes with your teacher. Work without a dictionary or your notes. The pass mark is 65%. The reading is at the level of IELTS Academic Passage 2 or 3, and the writing is marked with the four IELTS criteria, so your result gives a rough guide to your band score.",
+    "This test covers all twelve units of Level C1. It takes about 2 hours: Reading (30 minutes), Language in use (40 minutes) and Writing (45 minutes), followed by a speaking test of about 15 minutes with a partner and your teacher. Work without a dictionary or your notes. The pass mark is 65%. The speaking and writing follow the Cambridge C1 Advanced format, and the writing is marked for content, communicative achievement, organisation and language. The reading is at the level of Academic IELTS Passage 2 or 3.",
 
   reading: {
     title: "The night shift economy",
@@ -164,21 +164,22 @@ export const C1_TEST: CourseCheck = {
   ],
 
   speaking: [
-    "Part 1: Do you prefer working or studying in the morning or at night? Why?",
-    "Part 1: How has the area where you live changed in recent years?",
-    "Part 1: Where do you usually get your news from?",
-    "Part 2: Describe a risk you took that turned out well. You should say what the risk was, when you took it and why you decided to take it, and explain how you felt about the result.",
-    "Part 3: Should cities do more to support people who work at night, or should night work be limited?",
-    "Part 3: Has technology made it harder or easier for people to judge whether information is true?",
-    "Part 3: To what extent should governments, rather than individuals, be responsible for protecting endangered species?",
+    "Part 1 (interview): Do you prefer working or studying in the morning or at night? Why?",
+    "Part 1 (interview): How has the area where you live changed in recent years?",
+    "Part 1 (interview): Where do you usually get your news from?",
+    "Part 2 (long turn, the pictures are described in words): Picture A shows a nurse starting a night shift in a hospital; picture B shows a delivery rider waiting for an order at midnight; picture C shows a young programmer working late at home. Choose two of the pictures and say why these people might be working at night and how it might affect their lives. Talk for about a minute. Your partner then answers: Would you be willing to work at night? (about 30 seconds)",
+    "Part 3 (collaborative task): Here are some things that could make life better for people who work at night: night buses, health checks, extra pay, quiet housing and childcare. Talk together for two minutes about how helpful each one would be. Then you have one minute to decide which one employers should provide.",
+    "Part 4 (discussion): Should cities do more to support people who work at night, or should night work be limited?",
+    "Part 4 (discussion): Has technology made it harder or easier for people to judge whether information is true?",
+    "Part 4 (discussion): To what extent should governments, rather than individuals, be responsible for people's wellbeing?",
   ],
 
   writing: {
     prompt:
-      "In many cities, more and more people work at night, in jobs such as delivery, health care and customer service. Do the advantages of this development outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-    target: "at least 250 words in 40 minutes (around Band 8: the model has about 320 words)",
+      "C1 Advanced Part 1 (essay). Your class has attended a panel discussion on the growth of night work in cities. You have made the notes below.\n\nWhat are the most serious effects of more people working at night?\n\nNotes:\n1. health\n2. family life\n3. the city's economy\n\nSome opinions expressed in the discussion:\n“Our bodies were simply not designed to be awake all night.”\n“My parents worked nights and I hardly saw them.”\n“A city that never sleeps creates thousands of jobs.”\n\nWrite an essay discussing two of the effects in your notes. You should explain which effect you think is more important, giving reasons in support of your answer.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+    target: "220–260 words in about 45 minutes (C1 Advanced Part 1: the model has about 250 words)",
     model:
-      "In large cities across Asia, a growing proportion of the workforce now starts work when most people are going to bed. While this trend brings real economic benefits, I believe that, as it is currently managed, its disadvantages outweigh them.\n\nThe case for night work is not difficult to make. Some services, such as hospitals and emergency response, simply cannot stop at night, and their staff perform work that society depends on. In addition, global trade and online shopping have created demand that operates around the clock, and night shifts allow businesses to meet it. For individual workers, the higher pay that night work usually attracts can make a significant difference, and the flexibility it offers may allow students to attend classes or parents to care for young children during the day.\n\nHowever, these benefits come at a considerable cost, much of which is borne by the workers themselves. Research has consistently associated long-term night work with poor sleep and a range of chronic health problems. The social consequences are less visible but no less serious: night workers frequently miss family meals, festivals and the everyday contact that sustains relationships. Moreover, cities are rarely designed with night workers in mind. Public transport typically stops in the late evening, which leaves exhausted employees to travel home by motorbike on poorly lit roads.\n\nIt could be argued that these problems can be solved through better planning, and to some extent this is true. Yet much night work exists not because it is essential, but because it is cheaper than the alternatives. Unless rules on pay, rest periods and safe transport are strengthened, the benefits of the night-time economy will continue to accrue mainly to employers.\n\nIn conclusion, although night work is sometimes unavoidable and can benefit individual workers, its overall costs currently outweigh its advantages, and governments should act to limit it where it is not genuinely necessary.",
+      "As cities increasingly operate around the clock, a growing number of people work while others sleep. Of the many consequences of this trend, its effects on health and on the urban economy deserve particular attention.\n\nThe health risks of night work are well documented. Humans are biologically programmed to sleep at night, and those who repeatedly reverse this pattern tend to suffer from poorer sleep, digestive problems and a higher risk of long-term illness. Delivery riders and security guards, who often combine night shifts with long hours, are especially vulnerable, since they rarely have access to the health checks that larger employers provide.\n\nThe economic effects, by contrast, are largely positive. A city that functions at night creates employment in transport, health care, logistics and hospitality, and allows businesses to serve customers in other time zones. For many young people, night work offers a first job or a way to earn extra income while studying during the day.\n\nWeighing the two, I believe the effect on health is the more important, precisely because the economic benefits depend on it. A workforce that is chronically exhausted will be less productive, more prone to accidents and more likely to need medical care, eroding the very gains that night work is supposed to bring. Rather than limiting night work, therefore, cities and employers should take responsibility for reducing its harm, through regular health checks, limits on consecutive night shifts and safe transport home. Only then will the economic advantages prove sustainable.",
   },
 
   vnTip:

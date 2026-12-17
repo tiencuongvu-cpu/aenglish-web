@@ -8,14 +8,14 @@ export const B2_08: CourseUnit = {
   title: "A smaller world",
   theme: "Globalisation and culture",
   topic: "culture",
-  ielts: "Writing Task 2: discuss both views and give your own opinion",
+  ielts: "B2 First Writing: essay and article; B2 First Speaking: long turn and collaborative task",
   goals: [
     "read an article with several points of view on globalisation and match opinions to people",
     "use wish and if only to talk about present situations, past regrets and things you want others to change",
     "follow a debate and note the main arguments on each side",
     "use stress and falling intonation to sound sincere when you express regret",
-    "talk about a tradition that fewer people practise today",
-    "write a report on a table and a discussion essay that presents both views",
+    "compare photographs of food culture, and discuss with a partner how traditions can be kept alive (B2 First Speaking)",
+    "write a B2 First essay on globalisation and an article about a tradition worth keeping",
   ],
 
   warmup: {
@@ -267,87 +267,85 @@ export const B2_08: CourseUnit = {
   },
 
   speaking: {
+    exam: "B2 First",
     part1: [
       "What is your favourite traditional festival? Why?",
       "Do you prefer Vietnamese food or food from other countries?",
       "Do you listen to music in other languages?",
       "Would you like to live in another country one day?",
     ],
-    card: {
-      cue: "Describe a traditional skill or custom in your country that fewer people practise today.",
-      points: ["what it is", "who used to practise it and how", "why fewer people practise it now"],
-      explain: "and explain how you feel about this.",
-    },
-    notes: [
-      "wrapping bánh chưng before Tết",
-      "grandparents' house in Thái Bình; dong leaves, 10 hours on a wood fire",
-      "now: busy people, small flats, supermarkets",
-      "my family stopped 5 years ago",
-      "sad; wish I'd paid attention; ask grandmother to teach me",
+    pictures: [
+      "A grandmother is teaching her granddaughter to make traditional rice cakes in a kitchen. The girl is concentrating hard.",
+      "A group of young people are queuing outside a new international fast-food restaurant on opening day, taking photos with their phones.",
     ],
-    model: {
-      band: "around Band 7",
-      text:
-        "I'd like to talk about wrapping bánh chưng, the square sticky rice cakes that Vietnamese families make before Tết, the Lunar New Year.\n\nWhen I was small, my whole extended family used to gather at my grandparents' house in Thái Bình about a week before Tết. The adults soaked the rice and the green beans overnight, and the next day everyone sat on a big mat on the floor, wrapping the cakes in dong leaves and tying them with bamboo string. Then the cakes were boiled in a huge pot over a wood fire for about ten hours, and the children were allowed to stay up late to watch it.\n\nThese days, fewer families do this, especially in big cities like Hà Nội. People are busy, flats are small, and honestly, you can buy very good bánh chưng in any supermarket. My own family stopped making them about five years ago, after my grandparents moved in with my uncle.\n\nI have to say, I feel quite sad about it. I wish I had paid more attention when my grandmother was showing us how to fold the leaves, because now I'm not sure I could do it on my own. If only we lived closer to each other, we could still do it together every year. And sometimes I wish people wouldn't think of it as just food, because for me it was really about the family being together.\n\nSo this year, I'm actually planning to ask my grandmother to teach me properly, and maybe start the tradition again with my cousins.",
+    longTurn: {
+      task: "Your photographs show people enjoying different kinds of food culture. Compare the photographs, and say why the people might be enjoying these experiences.",
+      question: "Why might the people be enjoying these experiences?",
+      partner: "Do you prefer traditional food or international food? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some ways of keeping traditions alive, and a question for you to discuss.",
+      question: "How well might these things help to keep traditions alive?",
+      prompts: ["teaching them at school", "festivals and celebrations", "videos on social media", "museums", "families passing them down"],
+      decide: "Which way would be most effective for young people?",
+    },
+    model: {
+      band: "B2 First: a strong answer (Grade A)",
+      text:
+        "Both photographs are about food, but they show two very different kinds of experience. In the first, a grandmother is teaching her granddaughter to make rice cakes, while the second shows young people queuing outside a new fast-food restaurant.\n\nThe girl is probably enjoying learning a skill that's been passed down in her family for generations. It's also a special moment with her grandmother. I imagine one day she'll wish she had more time with her, so these moments really matter.\n\nThe young people in the second picture are enjoying something new and exciting. Opening day is a kind of event, and they're taking photos to share online, so being part of it is probably more important to them than the food itself.\n\nPersonally, I think the first experience is more meaningful. If only more young people learnt these recipes before they disappeared!",
+    },
+    part4: [
       "Why do you think young people are often more interested in international culture than local culture?",
       "Should governments spend money on protecting traditional crafts and festivals?",
       "Do you think the world will have one global culture in the future?",
     ],
     phrases: [
-      "When I was small, my family used to …",
-      "These days, fewer families …",
-      "I have to say, I feel quite sad about it.",
-      "I wish I had …",
-      "If only we …, we could …",
-      "So this year, I'm actually planning to …",
+      "a skill that's been passed down for generations",
+      "one day she'll wish she had …",
+      "being part of it is more important than …",
+      "If only more young people …",
+      "I wish we had …",
+      "That's a fair point.",
+      "Shall we think about … next?",
+      "So, which one shall we choose?",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the percentage of people in four age groups in the city of Northport who did three activities at least once a week in 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "People who did each activity at least once a week, Northport, 2025 (% of each age group)",
-          head: ["Age group", "Watched foreign films or series", "Listened to foreign music", "Ate at an international restaurant"],
-          rows: [
-            ["15–24", "82", "88", "45"],
-            ["25–39", "70", "64", "52"],
-            ["40–59", "48", "35", "30"],
-            ["60 and over", "22", "12", "10"],
-          ],
-        },
-        target: "at least 150 words (model: about 185)",
-        plan: [
-          { role: "Intro", idea: "Say what the table shows, in your own words", develop: ["the percentage of people who did … → the proportion of people who …"] },
-          { role: "Overview", idea: "Two main features", develop: ["younger groups much more likely; figures fall with age (one exception)", "restaurants: least common in every group"] },
-          { role: "Body 1", idea: "The two younger groups", develop: ["15–24: music 88%, films 82%, restaurants 45%", "25–39: films 70%, music 64%, restaurants 52% (highest)"] },
-          { role: "Body 2", idea: "The two older groups", develop: ["40–59: 48%, 35%, 30%", "60+: 22%, 12%, 10% (lowest)"] },
-        ],
-        model:
-          "The table shows the proportion of people in four age groups in Northport who watched foreign films or series, listened to foreign music and ate at international restaurants at least once a week in 2025.\n\nOverall, younger people were far more likely to take part in all three activities, and the figures generally fell with age. Of the three activities, eating at international restaurants was the least common in every age group.\n\nAmong 15- to 24-year-olds, foreign music was the most popular activity, at 88%, followed closely by foreign films or series, at 82%. In the 25–39 group, films and series came first (70%), while music fell to 64%. Interestingly, this group had the highest rate of eating at international restaurants, at 52%, compared with 45% of the youngest group.\n\nFor people aged 40 to 59, the figures were considerably lower: 48% for films, 35% for music and 30% for restaurants. The oldest group recorded the lowest figures of all, with only 22% watching foreign films, 12% listening to foreign music and just 10% eating at international restaurants.",
-        trap: "With a table of twelve numbers, do not list every figure in order. Group the information (younger / older groups), point out the exception (restaurants: 25–39 higher than 15–24), and compare.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (discuss both views)",
+        label: "Writing 1 · B2 First Part 1 (essay)",
         task: 2,
         prompt:
-          "Some people believe that the spread of international culture brings people from different countries closer together. Others think that it is causing local traditions to disappear. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "at least 250 words (model: about 285)",
+          "In your English class you have been talking about globalisation. Now, your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nIs international culture causing local traditions to disappear?\n\nNotes. Write about:",
+        notes: ["films, music and food from abroad", "how young people spend their free time", "your own idea"],
+        target: "Write your essay in 140–190 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase both views; say where you stand", develop: ["both have some truth; benefits outweigh the risks if communities protect their heritage"] },
-          { role: "Body 1", idea: "View A: traditions are disappearing", develop: ["huge advertising budgets", "craft villages without young apprentices", "lost knowledge is hard to recover"] },
-          { role: "Body 2", idea: "View B: people come closer together", develop: ["curiosity, less suspicion", "culture travels both ways: folk + modern music"] },
-          { role: "Body 3 + Conclusion", idea: "Your opinion; restate", develop: ["the enemy is neglect, not global culture", "schools and governments", "traditions can find new audiences"] },
+          { role: "Intro", idea: "Some traditions are under pressure, but not disappearing", develop: [] },
+          { role: "Note 1", idea: "Films, music, food from abroad", develop: ["Korean dramas, burgers, pop music everywhere"] },
+          { role: "Note 2", idea: "Young people's free time", develop: ["games and phones instead of folk games and crafts"] },
+          { role: "Own idea", idea: "Social media can also spread traditions", develop: ["young creators share recipes and music"] },
+          { role: "Conclusion", idea: "Traditions change; they need effort to survive", develop: [] },
         ],
         model:
-          "Thanks to the internet, cheap travel and international trade, people almost everywhere now watch the same films and follow the same brands. Some see this shared culture as a force that brings nations together, while others fear that it is wiping out local traditions. Both views contain some truth, but I believe the benefits outweigh the risks, as long as communities actively protect their own heritage.\n\nOn the one hand, there are good reasons to worry. Global entertainment companies have enormous advertising budgets, and local festivals, crafts and music cannot easily compete with them. When young people spend most of their free time on international platforms, they may lose interest in the songs and skills of their grandparents. In Vietnam, for example, many craft villages struggle to find young apprentices, and once such knowledge is lost, it is almost impossible to recover.\n\nOn the other hand, shared culture can create real understanding between people. A teenager in Hà Nội who loves Korean dramas, or a student in London who learns to cook phở, is likely to feel more curious and less suspicious about other countries. Moreover, culture does not only travel in one direction. Vietnamese musicians who mix folk melodies with modern styles can now reach listeners all over the world, which gives young people at home a new reason to value their own traditions.\n\nIn my opinion, global culture is not the enemy of local culture; neglect is. If schools teach local history and crafts, and if governments support traditional artists, people can enjoy international films and food while still knowing who they are.\n\nIn conclusion, the spread of international culture brings both opportunities and threats, but with the right support, local traditions can not only survive but also find new audiences.",
-        trap: "\"Discuss both views\" means a full paragraph for EACH view, and your own opinion as well. Say where you stand in the introduction, and make sure the conclusion says the same thing.",
+          "Today, people all over the world watch the same films and eat the same fast food. While some traditions are certainly under pressure, I do not believe they are disappearing.\n\nIt is true that international culture is everywhere. In my city, teenagers listen to Korean pop music and queue for burgers, and many of them know more about Hollywood films than about our own history.\n\nFree time has also changed. Young people now spend hours on their phones instead of playing traditional games or learning crafts from their grandparents. I sometimes wish I had learnt more of these skills myself.\n\nHowever, the same technology that spreads international culture can protect local traditions. Young video makers are sharing traditional recipes and folk songs online, and some of these videos are watched by millions of people, including foreigners.\n\nIn conclusion, traditions are not disappearing, but they are changing. If we want to keep them, families and schools need to make the effort to pass them on.",
+        trap: "Do not list everything you know about globalisation. Each paragraph answers the question with one idea and one example.",
+      },
+      {
+        label: "Writing 2 · B2 First Part 2 (article)",
+        task: 2,
+        prompt:
+          "You see this announcement in an international student magazine.\n\nArticles wanted: A tradition worth keeping\nTell us about a tradition from your country that you think young people should keep. What is it, why does it matter, and what could be done to keep it alive?\n\nWrite your article.",
+        target: "Write your answer in 140–190 words in an appropriate style.",
+        plan: [
+          { role: "Title", idea: "Short and lively", develop: ["Why we still need the New Year visit"] },
+          { role: "Opening", idea: "Question to the reader", develop: [] },
+          { role: "The tradition", idea: "What it is", develop: ["first visits to relatives at Tết"] },
+          { role: "Why it matters", idea: "Family ties, wish", develop: ["I wish I had listened more to my grandfather's stories"] },
+          { role: "How to keep it", idea: "Ideas", develop: ["phones away; record stories"] },
+        ],
+        model:
+          "Why we still need the New Year visit\n\nWhat do you do on the first days of the new year? In Việt Nam, the answer used to be simple: you visited your relatives, one house after another, eating sweets and drinking far too much tea.\n\nThese days, many young people would rather stay at home or go travelling. I understand why. The visits can be tiring, and older relatives always ask the same questions about exams and marriage!\n\nHowever, I believe this tradition is worth keeping. It is often the only time in the year when the whole family is together, and it is when the older generation tells the family stories. My grandfather died two years ago, and I wish I had listened more carefully to his stories while I had the chance.\n\nSo how can we keep the tradition alive? Put your phone away for a few hours, ask your grandparents about their childhood, and perhaps record their answers. If only I had done that, I would still have his voice today.",
       },
     ],
   },

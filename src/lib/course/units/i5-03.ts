@@ -201,6 +201,7 @@ export const I5_03: CourseUnit = {
       Mark: "male, British, friendly sports centre assistant",
       Mai: "female, American accent, young office worker in her twenties",
     },
+    pause: 13,
     script: [
       ["Mark", "Green Park Sports Centre, Mark speaking. How can I help you?"],
       ["Mai", "Hi. I saw a poster about your Healthy Lifestyle Programme, and I'd like to find out a bit more about it."],

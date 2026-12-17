@@ -8,14 +8,14 @@ export const C2_03: CourseUnit = {
   title: "Living language",
   theme: "Language change",
   topic: "language",
-  ielts: "Speaking at Band 8–9: using idiomatic language naturally and accurately",
+  ielts: "C2 Proficiency Writing: essay and letter; C2 Proficiency Speaking: long turn and collaborative task",
   goals: [
     "read an essay on language change and follow the writer's views and figurative language",
     "understand and use idioms, metaphors and figurative verbs accurately and in the right register",
     "follow a radio discussion about online language and note precise details",
     "say idioms as single chunks, with linking, weak forms and the right stress",
-    "talk for two minutes about an interesting word in your own language, using idiomatic English naturally",
-    "write a Band 9 Task 1 report on dictionary data and a Task 2 essay that discusses both views on language change",
+    "discuss how language is changing with a partner, then speak for two minutes on a question card, using idiomatic English naturally (C2 Proficiency Speaking)",
+    "write a C2 Proficiency essay that evaluates two texts on language change and a letter to a newspaper about English words in everyday speech",
   ],
 
   warmup: {
@@ -152,7 +152,7 @@ export const C2_03: CourseUnit = {
       {
         wrong: "It's raining cats and dogs, so I'm under the weather but over the moon to stay home.",
         right: "It's pouring today, and I'm feeling a bit under the weather, so I'm staying in.",
-        why: "Piling up idioms sounds memorised, not fluent. At Band 9, an idiom appears only when it is the most natural way to say something.",
+        why: "Piling up idioms sounds memorised, not fluent. At C2 level, an idiom appears only when it is the most natural way to say something.",
       },
     ],
     practice: [
@@ -299,90 +299,98 @@ export const C2_03: CourseUnit = {
   },
 
   speaking: {
+    exam: "C2 Proficiency",
     part1: [
       "Do you enjoy learning new words? Why or why not?",
       "How many languages can you speak, even a little?",
       "Do you talk differently to your friends and to your teachers?",
       "Is there an English expression you particularly like?",
     ],
-    card: {
-      cue: "Describe a word or expression in your own language that you find interesting.",
-      points: ["what it is and what it means", "when people use it", "how easy it is to translate into English"],
-      explain: "and explain why you find it interesting.",
-    },
-    notes: [
-      "'ăn' = to eat; turns up everywhere",
-      "ăn Tết, ăn ảnh, ăn ý (group projects!)",
-      "English equivalents: photogenic, on the same wavelength",
-      "lost in translation: the shared root",
-      "food central to the culture; English 'see' does the same",
+    pictures: [
+      "Three teenagers are laughing at messages on their phones, full of abbreviations and emojis.",
+      "An elderly man is teaching his grandson a traditional folk song from a handwritten notebook.",
+      "A newsreader is presenting the evening news in a television studio.",
+      "A teacher is correcting an essay with a red pen, circling a phrase in the margin.",
+      "Tourists are using a translation app to ask a street vendor for directions.",
     ],
-    model: {
-      band: "Band 9",
-      text:
-        "I'd like to talk about the Vietnamese verb 'ăn', which literally means 'to eat'. On the face of it, there's nothing remarkable about it, but once you start paying attention, you realise it turns up in all sorts of places that have nothing to do with food.\n\nFor example, we say 'ăn Tết', literally 'eat Tết', which really means to celebrate the New Year holiday. If someone looks good in photos, we say they 'ăn ảnh', they 'eat the photo'. And if two people work together really smoothly, they're 'ăn ý', literally something like 'eating ideas', which means they understand each other without having to explain. My friends and I use that one all the time when we're doing group projects, usually when things are going well, and rather sarcastically when they aren't.\n\nAs for translating it, that's where things get tricky. Each expression has a perfectly good English equivalent, so 'ăn ảnh' is simply 'photogenic', and 'ăn ý' is something like 'being on the same wavelength'. But what gets lost is the thread that ties them all together. In English they're completely unrelated words, whereas in Vietnamese you can feel that they all grow from the same root.\n\nI suppose the reason I find it so interesting is that it says something about what matters in a culture. Food is so central to Vietnamese life that the verb for eating has quietly stretched to cover celebrating, looking good and getting along with people. It struck me, when I was studying English, that the language does something similar with 'see': you 'see' what someone means, or you 'see' a friend for coffee. So perhaps every language has a handful of these hard-working verbs. Once you notice them, you can't stop seeing them everywhere, which, I have to say, makes learning a language a lot more fun.",
+    collab: {
+      first: "What does each picture suggest about how language is passed on?",
+      task: "Now look at all the pictures. Imagine that a radio station is planning a series of programmes called “The language we live in”, and these pictures show possible topics.",
+      question: "Talk together about what each topic could reveal about the way language is changing.",
+      decide: "decide which topic would make the most interesting first programme.",
     },
-    part3: [
+    longTurn: {
+      task: "Here is a card with a question for you to talk about. You can use the ideas on the card if you like.",
+      question: "Should we try to protect a language from change?",
+      ideas: ["new technology", "words from other languages", "the language of young people"],
+      partner: "Are there any changes in your own language that you dislike?",
+    },
+    model: {
+      band: "C2 Proficiency: a strong answer (Grade A)",
+      text:
+        "On the face of it, protecting a language sounds like a perfectly reasonable aim, but I'd argue that trying to stop it changing is rather like trying to stop the tide coming in. Languages have always shifted, and the versions we now regard as correct were once considered sloppy innovations themselves.\n\nNew technology is a good example. Every generation of technology brings a wave of new vocabulary, and people complain about it, but most of those words either become completely ordinary or quietly disappear. Nobody today thinks twice about words like “email”, even though they once sounded jarring.\n\nWords borrowed from other languages are a slightly different matter. Borrowing is entirely natural, and Vietnamese, like English, is a patchwork of words from many sources. Where I think concern is justified is when a borrowed term pushes out a perfectly good local word simply because the foreign one sounds more fashionable. That's not so much change as a kind of quiet loss.\n\nAs for the language of young people, I think it gets a lot of unfair criticism. Teenagers have always had their own slang, partly to mark themselves off from adults, and most of them are perfectly capable of switching to a more formal register when they need to. The real issue isn't whether they use slang, but whether schools give them enough practice in the formal language they'll need later.\n\nSo, to my mind, the answer isn't to protect a language from change, but to make sure people command its full range, from the playful to the precise.",
+    },
+    part4: [
       "Why do languages change over time?",
       "Is it important to protect a language from foreign words, or is borrowing natural?",
       "Do young people and older people in your country speak differently? Is that a problem?",
     ],
     phrases: [
       "On the face of it, …",
-      "… turns up in all sorts of places",
-      "That's where things get tricky.",
-      "What gets lost is …",
-      "It struck me that …",
-      "Once you notice …, you can't stop …",
+      "rather like trying to stop the tide coming in",
+      "Nobody today thinks twice about …",
+      "… is a slightly different matter.",
+      "That's not so much … as …",
+      "a patchwork of words from many sources",
+      "I'm with you up to a point, but …",
+      "Doesn't that depend on …?",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the number of new entries added to an online English dictionary in 2005, 2015 and 2025, by area of language (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "New entries added to an online English dictionary, by area of language",
-          head: ["Area of language", "2005", "2015", "2025"],
-          rows: [
-            ["Technology and the internet", "120", "310", "520"],
-            ["Slang and informal speech", "140", "260", "430"],
-            ["Borrowed from other languages", "85", "110", "180"],
-            ["Science and medicine", "95", "105", "150"],
-            ["Business and finance", "60", "75", "55"],
-            ["Other", "100", "140", "165"],
-            ["Total", "600", "1,000", "1,500"],
-          ],
-        },
-        target: "170–200 words",
+        label: "Writing 1 · C2 Proficiency Part 1 (essay)",
+        task: 2,
+        prompt: "Read the two texts below on language change.",
+        texts: [
+          {
+            title: "A language in decline?",
+            text: "Anyone who reads what young people write online will notice that punctuation has become optional, spelling a matter of taste and vocabulary strikingly narrow. Habits formed on a phone do not stay there; teachers report that they increasingly appear in exam essays. A language is a shared resource, and like any shared resource it can be degraded through neglect. Schools have a responsibility to insist on correct usage, not out of snobbery but because clear, accurate writing remains essential for anyone who wants to be taken seriously.",
+          },
+          {
+            title: "Nothing new under the sun",
+            text: "Complaints that young people are ruining the language are as old as writing itself. What looks like decline is usually change, and change is how languages stay alive. Online writing is not failed formal writing; it is a different register with its own conventions, much as conversation differs from a legal document. Research suggests that most young people move between registers with considerable skill. The task for schools is not to stamp out informal language but to make students aware of when each style is appropriate.",
+          },
+        ],
+        instruction:
+          "Write an essay summarising and evaluating the key points from both texts. Use your own words throughout as far as possible, and include your own ideas in your answer.",
+        target: "Write your answer in 240–280 words.",
         plan: [
-          { role: "Intro", idea: "Paraphrase the table", develop: ["the number of new entries … categorised by …"] },
-          { role: "Overview", idea: "Total growth; the two leading areas; the one exception", develop: ["600 → 1,500", "technology and informal speech drive the growth", "business: the only category to end lower"] },
-          { role: "Body 1", idea: "The two biggest categories", develop: ["slang leads in 2005 (140 v 120)", "technology takes the lead: 310, then 520 (over a third)", "slang roughly triples to 430"] },
-          { role: "Body 2", idea: "The smaller categories, grouped", develop: ["borrowings 85 → 180; science 95 → 150; other 100 → 165", "business 60 → 75 → 55"] },
+          { role: "Intro", idea: "Same evidence, different interpretation", develop: [] },
+          { role: "Text 1", idea: "Summarise and evaluate", develop: ["online habits spreading to exams; language as a shared resource", "a real concern, but anecdotal"] },
+          { role: "Text 2", idea: "Summarise and evaluate", develop: ["old complaint; register, not error; teach awareness", "better supported, maybe too relaxed"] },
+          { role: "Own view", idea: "Both; teach range", develop: ["explicit teaching of formal writing"] },
         ],
         model:
-          "The table shows the number of new entries added to an online English dictionary in 2005, 2015 and 2025, categorised by the area of language they came from.\n\nOverall, the number of new entries rose steeply, from 600 to 1,500, with words related to technology and informal speech accounting for most of the growth. Business and finance was the only category that ended the period lower than it began.\n\nIn 2005, slang and informal speech provided the largest group of new words (140), narrowly ahead of technology and the internet (120). By 2015, however, technology had taken the lead with 310 entries, and by 2025 it had reached 520, more than four times its original figure and over a third of all additions. Slang also grew strongly, roughly tripling from 140 to 430.\n\nThe remaining categories increased more modestly. Borrowings from other languages rose from 85 to 180, while science and medicine climbed from 95 to 150 and other entries from 100 to 165. Business and finance, by contrast, edged up from 60 to 75 before falling back to 55 in 2025.",
-        trap: "Use \"the number of\" with countable entries and \"the proportion of\" with percentages. Here the table gives numbers, so do not write \"technology rose to 520%\".",
+          "The two texts interpret the same phenomenon, the informal language young people use online, in strikingly different ways: as evidence of decline, or as a natural stage in the life of a language.\n\nThe first writer is clearly alarmed. Drawing on teachers' observations, the text claims that careless habits developed on phones are now spilling over into formal writing, and likens language to a common resource that can deteriorate if neglected. It concludes that schools must enforce correct usage, since accuracy in writing remains a prerequisite for being taken seriously. The concern is legitimate, but the evidence offered is largely anecdotal, and the text does not distinguish between students who cannot write formally and those who simply choose not to online.\n\nThe second writer takes a far more relaxed view, pointing out that such complaints have accompanied every generation. Rather than seeing online writing as a failed attempt at standard English, it treats it as a separate register, and cites research suggesting that young people switch between styles skilfully. Its recommendation is that schools should teach awareness of register rather than suppress informality. This argument is more persuasive and better supported, though it risks underestimating the students who genuinely struggle.\n\nIn my opinion, the truth lies somewhere between the two. Informal language is not a threat in itself, but the ability to write formally does not develop by accident; it requires explicit teaching and sustained practice. If schools provide that, students can enjoy the creativity of online language without being limited by it.",
+        trap: "Evaluate as you summarise: words like \"likens\", \"claims\", \"cites\" and \"risks underestimating\" show your view of each argument without saying \"I think\" every time.",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (discuss both views)",
+        label: "Writing 2 · C2 Proficiency Part 2 (letter)",
         task: 2,
         prompt:
-          "Some people believe that the informal language young people use online is lowering standards of written English, and that schools should correct it strictly. Others believe that it is simply a natural part of language change. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "280–330 words",
+          "A national newspaper recently published an article claiming that the growing use of English words in everyday conversation is damaging your country's language. You disagree with some of the points made but agree with others. Write a letter to the editor, responding to the article and giving your own views on how the national language can best be looked after.\n\nWrite your letter.",
+        target: "Write your answer in 280–320 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Present both views; signal a balanced position", develop: ["both partly right, but answering different questions"] },
-          { role: "Body 1", idea: "The case for strict correction", develop: ["formal English as gatekeeper to universities and jobs", "teachers protecting opportunities, not being pedantic"] },
-          { role: "Body 2", idea: "The case for natural change", develop: ["every generation accuses the next", "texting = a different register, a skill in its own right"] },
-          { role: "Body 3 and conclusion", idea: "Own view: teach register explicitly", develop: ["recognise and switch styles deliberately", "not to freeze the language but to give learners control over it"] },
+          { role: "Opening", idea: "Dear Editor; refer to the article", develop: [] },
+          { role: "Agree", idea: "Where the writer is right", develop: ["English replacing good Vietnamese words in advertising"] },
+          { role: "Disagree", idea: "Where the writer goes too far", develop: ["borrowing is ancient; Vietnamese absorbed Chinese and French"] },
+          { role: "Own proposal", idea: "Positive steps", develop: ["reading, media, reference resources"] },
+          { role: "Close", idea: "Yours faithfully", develop: [] },
         ],
         model:
-          "Few topics provoke stronger feelings among teachers and parents than the informal language young people use online. Some argue that abbreviations, slang and casual grammar are eroding standards of written English and must be corrected firmly at school. Others see these features as the latest chapter in the long story of language change. In my view, both sides are partly right, but they are often answering different questions.\n\nThose who favour strict correction have a point. Formal written English remains the gatekeeper to universities and many careers, and students who cannot produce it are at a real disadvantage. If informal habits slip into exam essays and job applications, the consequences are not merely stylistic. Teachers who insist on accuracy are therefore not being pedantic; they are protecting their students' opportunities.\n\nThose who defend online language, however, are right about the bigger picture. Languages have always changed, and every generation has accused the next of ruining them. The informal style of text messages is not a corrupted version of formal English but a different register, suited to fast, friendly exchanges, and using it well is a skill in its own right. Treating it as a mistake to be stamped out risks teaching students that their everyday language is worthless, which is neither accurate nor motivating.\n\nThe solution, I believe, lies in teaching register explicitly rather than policing it. Students should learn to recognise which style each situation calls for, and to switch between them deliberately. A student who can write a lively message to a friend and a precise, formal application on the same afternoon has a far richer command of English than one who knows only a single style.\n\nIn short, schools should correct informal language where it does not belong, but they should not treat it as the enemy. The goal is not to freeze the language but to give learners control over it.",
-        trap: "Figurative language helps an essay (gatekeeper, stamped out, the latest chapter), but conversational idioms do not: avoid phrases like \"a piece of cake\" or \"over the moon\" in Task 2.",
+          "Dear Editor,\n\nI read with interest last Saturday's article, “Speaking English in Vietnamese”, which argued that the increasing use of English words in everyday conversation is damaging our language. While I share some of the writer's concerns, I believe the article overstated the danger and overlooked what can actually be done.\n\nThe writer is right to point out that some English borrowings are unnecessary. When advertisements describe a café as having a “chill vibe” or a shop as offering “deal sốc”, the English words are not filling a gap; they are displacing perfectly good Vietnamese expressions simply because they sound more fashionable. If this continues unchecked, younger speakers may come to feel that their own language is somehow less modern, which would be a genuine loss.\n\nHowever, the article went too far in presenting borrowing itself as a threat. Vietnamese has absorbed words from other languages for centuries. A large proportion of our vocabulary comes from Chinese, and words such as “cà phê” and “ga” were adopted from French without anyone today regarding them as foreign. Far from weakening the language, this capacity to absorb and adapt has been one of its great strengths.\n\nRather than criticising young people for the words they use, I would suggest that we concentrate on making Vietnamese itself attractive and rich. Schools could do more to encourage wide reading, including contemporary writers whose language is inventive and current. Television and online media, which have enormous influence, could make a point of coining and popularising Vietnamese terms for new technologies. And a well-designed, freely available online dictionary of new words would help both journalists and the public find natural alternatives to imported terms.\n\nA language is not protected by building walls around it, but by giving its speakers reasons to be proud of using it.\n\nYours faithfully,\nNguyễn Minh Khang",
       },
     ],
   },

@@ -8,14 +8,14 @@ export const C1_08: CourseUnit = {
   title: "Who pays for art?",
   theme: "Arts and funding",
   topic: "culture",
-  ielts: "Writing Task 2: discuss both views (Band 7+)",
+  ielts: "C1 Advanced Writing: essay and review; C1 Advanced Speaking: long turn and collaborative task",
   goals: [
     "follow a long article that presents several sides of an argument, and identify the writer's own view",
     "express concession and contrast precisely with although, even though, whereas, despite, albeit and much as",
     "follow a public debate and identify which speaker holds which opinion",
     "use contrastive stress and intonation to make a point clearly in a discussion",
-    "describe a performance or exhibition, and discuss the value of the arts in Speaking Part 3",
-    "compare two pie charts, and write a balanced discuss-both-views essay with a clear opinion",
+    "compare pictures of people enjoying the arts, and discuss with a partner the best ways to pay for them (C1 Advanced Speaking)",
+    "write a C1 Advanced essay on who should pay for the arts and a review of an exhibition or performance",
   ],
 
   warmup: {
@@ -283,89 +283,92 @@ export const C1_08: CourseUnit = {
   },
 
   speaking: {
+    exam: "C1 Advanced",
     part1: [
       "Do you enjoy going to concerts, the theatre or exhibitions?",
       "Is there a traditional art form from your country that you like?",
       "Did you study art or music at school?",
       "Would you pay to see a performer who isn't famous?",
     ],
-    card: {
-      cue: "Describe a performance or exhibition that you enjoyed.",
-      points: ["what it was", "where and when you saw it", "who you went with"],
-      explain: "and explain why you enjoyed it.",
-    },
-    notes: [
-      "ca trù, old merchant's house, Old Quarter, last spring",
-      "friend from English class; low expectations",
-      "tiny room, ~30 people: elderly, students, tourists",
-      "surprise: tense voice, lively lute, drummer's taps",
-      "why: something fragile; few young singers; grant + tickets",
+    pictures: [
+      "An orchestra is performing in a grand concert hall. The audience are wearing formal clothes.",
+      "A street artist is painting a huge mural on the side of a building while people stop to watch.",
+      "Young people are queuing outside a free museum on a weekend morning, some of them with sketchbooks.",
     ],
-    model: {
-      band: "around Band 8",
-      text:
-        "I'd like to describe a ca trù performance I went to last spring, in an old merchant's house in the Old Quarter of Hà Nội. Ca trù, for anyone who doesn't know it, is a very old form of sung poetry, performed by a female singer who keeps the rhythm with small wooden clappers, a lute player and a drummer.\n\nI went with a friend from my English class who's really into traditional music, and to be honest, I wasn't expecting much. I'd always thought of ca trù as something for my grandparents' generation, and even though I'd heard recordings, I'd never actually seen it live. The room was tiny, maybe thirty people, and the audience was a real mix: a few elderly couples, some students and quite a lot of tourists.\n\nWhat surprised me most was how intense it was. The singer's voice was nothing like pop singing. It was tense and controlled, almost as if she was holding something back, whereas the lute sounded surprisingly free and lively. And the drummer would tap the side of his drum whenever he liked a particular line, which worked as a kind of running commentary on the performance.\n\nThe reason I enjoyed it so much wasn't so much the music itself, although that was beautiful, as the feeling that I was watching something fragile. Afterwards, the singer told us that there are very few young performers left, and that their group survives on ticket sales and a small grant from the city. Much as I love modern music, I came away thinking it would be a real loss if an art form like that simply disappeared because it didn't sell enough tickets.",
+    longTurn: {
+      task: "Your pictures show people experiencing the arts in different ways. Look at two of the pictures.",
+      question: "What might people get from these experiences? Who might find them difficult to access?",
+      partner: "Which of these experiences would you enjoy most? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some ways that the arts are paid for, and a question for you to discuss.",
+      question: "What are the advantages and disadvantages of paying for the arts in these ways?",
+      prompts: ["government money", "sponsorship by companies", "ticket sales", "donations from the public", "lotteries"],
+      decide: "Which way of paying for the arts is the fairest?",
+    },
+    model: {
+      band: "C1 Advanced: a strong answer (Grade A)",
+      text:
+        "I'll compare the orchestra and the street artist. Much as the concert hall looks rather formal, people probably get something quite profound from a live orchestra: the sheer scale of the sound, and the sense of a shared occasion. The mural offers something different. It isn't so much an event as part of daily life; people come across it on their way to work, and it might change how they feel about their own street.\n\nAs for access, the concert is likely to exclude quite a lot of people. Even when tickets are subsidised, some people feel they don't belong in a place like that, whereas nobody needs a ticket or the right clothes to look at a wall. On the other hand, the mural depends on the building owner's permission, and it might be painted over next year.\n\nSo while the orchestra might be the more intense experience, the mural is the more democratic one.",
+    },
+    part4: [
       "Should governments spend money on the arts when there are more urgent needs, such as health care?",
       "Why do you think many young people are less interested in traditional art forms than older people are?",
       "Could art created by machines ever be as valuable as art created by people?",
     ],
     phrases: [
-      "Much as I …, I …",
-      "even though I'd …, I'd never …",
-      "What surprised me most was …",
-      "… whereas …",
-      "It wasn't so much … as …",
-      "I came away thinking …",
+      "Much as the concert hall looks formal, …",
+      "It isn't so much an event as …",
+      "some people feel they don't belong",
+      "whereas nobody needs a ticket to …",
+      "the more democratic one",
+      "Even though I'd …, I'd never …",
+      "I see where you're coming from.",
+      "So it comes down to …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (two pie charts)",
-        task: 1,
-        prompt:
-          "The pie charts show the sources of income of a city arts centre in 2005 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Sources of income of a city arts centre, 2005 and 2025 (% of total income, practice data)",
-          head: ["Source of income", "2005", "2025"],
-          rows: [
-            ["Government grants", "62", "38"],
-            ["Ticket sales", "20", "27"],
-            ["Business sponsorship", "8", "15"],
-            ["Private donations", "4", "12"],
-            ["Café and shop", "6", "8"],
-          ],
-        },
-        target: "170–200 words (the test asks for at least 150)",
-        plan: [
-          { role: "Intro", idea: "Paraphrase the charts", develop: ["show the sources of income → compare where … got its money in 2005 and 2025"] },
-          { role: "Overview", idea: "Main change", develop: ["grants still largest, but much less dependence", "every other source grew"] },
-          { role: "Body 1", idea: "2005", develop: ["grants 62% (almost two thirds)", "tickets 20%; the other three 8%, 6%, 4% (under a fifth together)"] },
-          { role: "Body 2", idea: "2025 and the changes", develop: ["grants 38%; tickets 27%; sponsorship almost doubled to 15%", "donations tripled 4% → 12%; café and shop only 6% → 8%"] },
-        ],
-        model:
-          "The pie charts compare the sources of income of a city arts centre in 2005 and 2025.\n\nOverall, government grants remained the largest single source of funding in both years, but the centre became far less dependent on them, with every other source increasing its share.\n\nIn 2005, almost two thirds of the centre's income (62%) came from government grants. Ticket sales were a distant second at 20%, while business sponsorship, the café and shop, and private donations together accounted for less than a fifth of the total, at 8%, 6% and 4% respectively.\n\nBy 2025, the share provided by government grants had fallen sharply to 38%, although this was still the largest proportion. Ticket sales rose to 27%, and business sponsorship almost doubled to 15%. The most dramatic relative increase was in private donations, which tripled from 4% to 12%. The café and shop, by contrast, grew only slightly, from 6% to 8%, and remained the smallest source of income.",
-        trap: "Pie charts show shares, not amounts. If grants fell from 62% to 38%, you cannot say the centre received less money from the government: total income may have grown. Write \"the share / proportion of income from grants fell\".",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (discuss both views)",
+        label: "Writing 1 · C1 Advanced Part 1 (essay)",
         task: 2,
         prompt:
-          "Some people believe that governments should pay for the arts, such as theatres, museums and orchestras. Others think that the arts should be paid for by the people who enjoy them. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "270–320 words (the test asks for at least 250)",
+          "Your class has attended a panel discussion on paying for the arts. You have made the notes below.\n\nWho should pay for theatres, museums and orchestras?",
+        notes: ["the government", "private companies", "the people who use them"],
+        opinions: [
+          "Culture belongs to everyone, so everyone should pay through taxes.",
+          "When companies pay, they want to choose what is shown.",
+          "Why should I pay for an opera I'll never see?",
+        ],
+        instruction:
+          "Write an essay discussing two of the sources of money in your notes. You should explain which source you think should pay the larger share, giving reasons in support of your answer.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+        target: "Write your essay in 220–260 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase; state a qualified opinion", develop: ["governments should fund the arts, albeit selectively"] },
-          { role: "Body 1", idea: "View 1: users should pay", develop: ["fairness: all pay taxes, wealthier audiences benefit", "the market prevents waste on empty buildings"] },
-          { role: "Body 2", idea: "View 2: governments should pay", develop: ["value is not measured by ticket sales; today's heritage was once unpopular", "sponsors choose safe, prestigious events"] },
-          { role: "Body 3", idea: "My opinion", develop: ["Much as I accept…, the second view is stronger", "target money at what the market neglects"] },
-          { role: "Conclusion", idea: "Restate", develop: ["fund the arts, but target the spending"] },
+          { role: "Intro", idea: "Government vs audiences", develop: [] },
+          { role: "Source 1", idea: "Government, with concession", develop: ["access for all; though taxpayers may resent it"] },
+          { role: "Source 2", idea: "Audiences", develop: ["fair in theory; prices exclude many; risky programming disappears"] },
+          { role: "Which larger share", idea: "Government, with conditions", develop: ["free museums, cheap tickets for young people"] },
+          { role: "Conclusion", idea: "Mix, with public money as the base", develop: [] },
         ],
         model:
-          "Whether the arts should be supported by public money or left to survive on ticket sales and private generosity is a question that divides opinion sharply. While there are reasonable arguments on both sides, I believe that governments have a responsibility to fund the arts, albeit selectively.\n\nThose who oppose public funding make a powerful point about fairness. Taxes are paid by everyone, whereas the audiences for opera, ballet and classical music tend to be wealthier than average. Subsidising their tickets therefore means that people on modest incomes help to pay for the leisure of the comfortable. Moreover, when the market decides, institutions are forced to pay attention to what audiences actually want, which may prevent money from being wasted on expensive projects that few people visit.\n\nOn the other hand, supporters of public funding argue that the value of art cannot be measured by ticket sales alone. Much of what a society later treasures, from traditional music to experimental theatre, was unpopular or unprofitable when it was first created. Left entirely to the market, such work would disappear long before it found an audience. Private sponsors, meanwhile, tend to support safe, prestigious events in major cities rather than small local projects.\n\nMuch as I accept the fairness argument, I find the second view more convincing, provided that public money is directed carefully. Large, famous institutions can usually attract sponsors and sell tickets, so subsidy should be concentrated on what the market neglects: traditional art forms, community projects, and performances in rural areas or for children. Funded in this way, the arts would be not a luxury for the few but a shared resource for everyone.\n\nIn conclusion, although the concerns about fairness are valid, I believe governments should continue to support the arts, as long as their spending is targeted at the work and the audiences that would otherwise be left behind.",
-        trap: "In a discuss-both-views essay, give each view a fair, developed paragraph before you give your opinion, and make your opinion clear in the introduction and conclusion. A concession (Much as I accept…, although…) shows that you have weighed the other side.",
+          "Theatres, museums and orchestras are expensive to run, and few could survive on ticket sales alone. The question of who should make up the difference usually comes down to a choice between public money and the audiences themselves.\n\nThe argument for government funding rests on the idea that culture belongs to everyone. Public subsidies allow museums to remain free and theatres to keep prices low, so that a student or a retired worker can enjoy the same performance as a wealthy professional. Admittedly, not all taxpayers are happy with this arrangement. Some resent paying for art forms they never experience, and it is true that audiences for opera, for instance, tend to be relatively unrepresentative of the population as a whole.\n\nThe alternative, asking audiences to pay the full cost, may seem fairer in principle. Yet in practice it would make tickets so expensive that only the well-off could afford them. Moreover, it would discourage risk-taking: an orchestra that depends entirely on box office income is unlikely to perform new or unfamiliar music, however valuable it might be.\n\nOn balance, I believe the government should pay the larger share, although not unconditionally. Public funding should be linked to clear commitments, such as free entry to permanent collections or reduced prices for young people, to ensure that the money genuinely widens access. Audiences and private sponsors can then contribute the rest, but it is public funding that keeps the arts open to everyone rather than a privilege of the few.",
+        trap: "Concession is not the same as changing your mind. After \"Admittedly …\" or \"It is true that …\", return to your own position with \"Yet\" or \"However\".",
+      },
+      {
+        label: "Writing 2 · C1 Advanced Part 2 (review)",
+        task: 2,
+        prompt:
+          "An arts magazine has asked readers to review an exhibition or performance they have attended recently. Your review should describe the event, explain what made it memorable, and say whether it would appeal to people who do not usually go to such events.\n\nWrite your review.",
+        target: "Write your answer in 220–260 words in an appropriate style.",
+        plan: [
+          { role: "Title", idea: "Name and angle", develop: ["Water and Silk: an exhibition for people who don't go to exhibitions"] },
+          { role: "The event", idea: "What, where", develop: ["contemporary textile art in an old water tower"] },
+          { role: "Memorable", idea: "Two details", develop: ["touchable fabrics; the sound of water"] },
+          { role: "Appeal to newcomers", idea: "Yes, with reasons; one weakness", develop: ["labels too academic"] },
+        ],
+        model:
+          "Water and Silk: an exhibition for people who don't go to exhibitions\n\nI have to admit that I rarely visit art galleries. Much as I enjoy looking at paintings online, I usually find galleries too quiet and too serious. Water and Silk, a small exhibition of contemporary textile art currently on show in a converted water tower, completely changed my mind.\n\nThe exhibition brings together the work of six young artists who use traditional silk-weaving techniques to create large, flowing installations. What makes it memorable is that visitors are actively encouraged to engage with the work. In one room, you walk through curtains of silk that move as you pass, while in another, the recorded sound of the river that once supplied the tower fills the space. It is not so much an exhibition you look at as one you move through.\n\nThe venue itself adds to the experience. The circular building, with its high ceilings and narrow windows, gives each piece a sense of drama that a conventional gallery could never achieve.\n\nMy only criticism concerns the information panels, which are written in rather academic language. Visitors without an art background may find them hard to follow, although the friendly volunteers are happy to explain.\n\nWould it appeal to people who do not usually go to exhibitions? Absolutely. In fact, I would say it is ideal for them, since it requires no knowledge, only curiosity. I came away thinking that I had been visiting the wrong kind of galleries for years.",
       },
     ],
   },
@@ -398,7 +401,7 @@ export const C1_08: CourseUnit = {
     sentences: [
       "Public money should therefore be judged less by how much it spends than by where it goes.",
       "Public money doesn't replace the audience. It buys time for an audience to be found.",
-      "Much as I accept the fairness argument, I find the second view more convincing",
+      "Much as I enjoy looking at paintings online, I usually find galleries too quiet and too serious.",
     ],
   },
 

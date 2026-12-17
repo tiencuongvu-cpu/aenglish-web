@@ -15,10 +15,12 @@ import {
   words,
 } from "@/components/book/parts";
 import { band9Links } from "@/lib/course/band9";
-import type { CourseUnit, Exercise } from "@/lib/course/types";
+import { isCambridge, type CourseUnit, type Exercise, type IeltsSpeaking as IeltsSpeakingT } from "@/lib/course/types";
+import { CambridgeSpeakingSection } from "./CambridgeSpeaking";
 import { highlight } from "@/lib/study-highlight";
 import { TOPIC_LABEL } from "@/lib/topics";
-import { ExerciseBlock } from "./Exercise";
+import { ExerciseBlock, numberedThrough, startsOf } from "./Exercise";
+import TaskBody from "./TaskBody";
 
 const PARA = "ABCDEFGHIJ";
 
@@ -33,11 +35,12 @@ export function VnNote({ text }: { text?: string }) {
   );
 }
 
-function Exercises({ list, prefix }: { list: Exercise[]; prefix: string }) {
+function Exercises({ list, prefix, through }: { list: Exercise[]; prefix: string; through?: boolean }) {
+  const starts = startsOf(list);
   return (
     <>
       {list.map((ex, i) => (
-        <ExerciseBlock key={i} ex={ex} id={`${prefix}-${i}`} />
+        <ExerciseBlock key={i} ex={ex} id={`${prefix}-${i}`} start={through ? starts[i] : undefined} />
       ))}
     </>
   );
@@ -181,7 +184,7 @@ export default function Unit({
           </ul>
         </div>
         <div className="bk-box bk-box-star">
-          <p className="bk-box-title">IELTS focus</p>
+          <p className="bk-box-title">{isCambridge(u.speaking) ? "Exam focus" : "IELTS focus"}</p>
           <p>{u.ielts}</p>
         </div>
       </div>
@@ -214,7 +217,7 @@ export default function Unit({
           The highlighted words are in the Vocabulary section.
         </p>
       </article>
-      <Exercises list={u.reading.tasks} prefix={`${anchor}-r`} />
+      <Exercises list={u.reading.tasks} prefix={`${anchor}-r`} through={numberedThrough(u.level)} />
 
       {/* 2 Vocabulary */}
       <SecTitle icon="2">Vocabulary</SecTitle>
@@ -240,7 +243,7 @@ export default function Unit({
         <p>{u.listening.context}</p>
         <p>
           {u.level.startsWith("I")
-            ? "Play the recording once only, as in the real test. Like the test, it opens with time to read the questions, is read at the test's natural pace and ends with 30 seconds to check your answers."
+            ? "Play the recording once only, as in the real test. Like the test, it opens with time to read the first questions, stops halfway in Parts 1 to 3 so that you can read the rest, is read at the test's natural pace and ends with 30 seconds to check your answers. The questions follow the order of the recording."
             : "Play the recording twice, as in Cambridge English exams: once for the main idea, then again for the details."}
         </p>
         <p className="cb-audio">
@@ -251,7 +254,7 @@ export default function Unit({
           the book.
         </p>
       </Panel>
-      <Exercises list={u.listening.tasks} prefix={`${anchor}-l`} />
+      <Exercises list={u.listening.tasks} prefix={`${anchor}-l`} through={numberedThrough(u.level)} />
 
       {/* 5 Pronunciation */}
       <SecTitle icon="5" sub={u.pron.title}>
@@ -272,74 +275,21 @@ export default function Unit({
       <Exercises list={u.pron.practice} prefix={`${anchor}-p`} />
 
       {/* 6 Speaking */}
-      <SecTitle icon="6" sub="IELTS Speaking style">
-        Speaking
-      </SecTitle>
-      <Panel
-        tone="try"
-        title="Part 1 · Answer with a reason and an example"
-        className="bk-avoid"
-      >
-        <ol className="cb-qs">
-          {u.speaking.part1.map((q, i) => (
-            <li key={q}>
-              <span className="bk-sq-n">Q{i + 1}</span> {q}
-            </li>
-          ))}
-        </ol>
-      </Panel>
-      <div className="bk-cue">
-        <p className="bk-cue-head">PART 2 · Candidate task card</p>
-        <p className="bk-cue-main">{u.speaking.card.cue}</p>
-        <p className="bk-cue-say">You should say:</p>
-        <ul>
-          {u.speaking.card.points.map((x) => (
-            <li key={x}>{x}</li>
-          ))}
-        </ul>
-        <p className="bk-cue-main bk-cue-explain">{u.speaking.card.explain}</p>
-        <p className="bk-cue-foot">
-          Talk for one to two minutes. You have one minute to think and make
-          notes.
-        </p>
-      </div>
-      <div className="bk-sample">
-        <div className="bk-sample-head">
-          <span className="bk-sample-tag">Model long turn</span>
-          <span className="bk-sample-approach">One story, in time order</span>
-          <span className="bk-sample-meta">
-            {words(u.speaking.model.text)} words · {u.speaking.model.band}
-          </span>
-        </div>
-        <div className="bk-longturn">
-          <div className="bk-notes">
-            <p className="bk-notes-h">1-minute notes</p>
-            <ul>
-              {u.speaking.notes.map((n) => (
-                <li key={n}>{n}</li>
-              ))}
-            </ul>
-          </div>
-          <SpokenText text={u.speaking.model.text} />
-        </div>
-      </div>
-      <Panel tone="colloc" title="Useful phrases for this topic">
-        <Chips items={u.speaking.phrases} tone="colloc" />
-      </Panel>
-      <Panel tone="try" title="Part 3 · Discussion" className="bk-avoid">
-        <ol className="cb-qs">
-          {u.speaking.part3.map((q, i) => (
-            <li key={q}>
-              <span className="bk-sq-n">{i + 1}</span> {q}
-            </li>
-          ))}
-        </ol>
-      </Panel>
+      {isCambridge(u.speaking) ? (
+        <>
+          <SecTitle icon="6" sub={`Cambridge ${u.speaking.exam} style`}>
+            Speaking
+          </SecTitle>
+          <CambridgeSpeakingSection s={u.speaking} />
+        </>
+      ) : (
+        <IeltsSpeaking s={u.speaking} />
+      )}
 
       {/* 7 Writing */}
       <SecTitle icon="7">Writing</SecTitle>
-      {u.writing.tasks.map((t) => {
-        const essay = t.task === 2 && /task 2/i.test(t.label);
+      {u.writing.tasks.map((t, ti) => {
+        const essay = t.task === 2 && /task 2|essay/i.test(t.label);
         return (
           <div key={t.label} className="cb-writing">
             <div className="bk-exam">
@@ -347,28 +297,7 @@ export default function Unit({
                 <span>{t.label.toUpperCase()}</span>
                 <span>{t.target}</span>
               </p>
-              <p className="bk-exam-prompt">{t.prompt}</p>
-              {t.table && (
-                <table className="bk-key bk-key-tight cb-data">
-                  <caption>{t.table.caption}</caption>
-                  <thead>
-                    <tr>
-                      {t.table.head.map((h) => (
-                        <th key={h}>{h}</th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {t.table.rows.map((r) => (
-                      <tr key={r[0]}>
-                        {r.map((c, j) =>
-                          j ? <td key={j}>{c}</td> : <th key={j}>{c}</th>,
-                        )}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              )}
+              <TaskBody code={u.code} index={ti} t={t} />
             </div>
             <Panel tone="plan" title="The plan" className="bk-avoid">
               <table className="bk-plan">
@@ -454,5 +383,77 @@ export default function Unit({
       )}
       {vn && <VnNote text={u.vnTip} />}
     </section>
+  );
+}
+
+/** Speaking for A1–B1 and the Academic IELTS courses: IELTS Parts 1, 2 and 3. */
+function IeltsSpeaking({ s }: { s: IeltsSpeakingT }) {
+  return (
+    <>
+
+      <SecTitle icon="6" sub="IELTS Speaking style">
+        Speaking
+      </SecTitle>
+      <Panel
+        tone="try"
+        title="Part 1 · Answer with a reason and an example"
+        className="bk-avoid"
+      >
+        <ol className="cb-qs">
+          {s.part1.map((q, i) => (
+            <li key={q}>
+              <span className="bk-sq-n">Q{i + 1}</span> {q}
+            </li>
+          ))}
+        </ol>
+      </Panel>
+      <div className="bk-cue">
+        <p className="bk-cue-head">PART 2 · Candidate task card</p>
+        <p className="bk-cue-main">{s.card.cue}</p>
+        <p className="bk-cue-say">You should say:</p>
+        <ul>
+          {s.card.points.map((x) => (
+            <li key={x}>{x}</li>
+          ))}
+        </ul>
+        <p className="bk-cue-main bk-cue-explain">{s.card.explain}</p>
+        <p className="bk-cue-foot">
+          Talk for one to two minutes. You have one minute to think and make
+          notes.
+        </p>
+      </div>
+      <div className="bk-sample">
+        <div className="bk-sample-head">
+          <span className="bk-sample-tag">Model long turn</span>
+          <span className="bk-sample-approach">One story, in time order</span>
+          <span className="bk-sample-meta">
+            {words(s.model.text)} words · {s.model.band}
+          </span>
+        </div>
+        <div className="bk-longturn">
+          <div className="bk-notes">
+            <p className="bk-notes-h">1-minute notes</p>
+            <ul>
+              {s.notes.map((n) => (
+                <li key={n}>{n}</li>
+              ))}
+            </ul>
+          </div>
+          <SpokenText text={s.model.text} />
+        </div>
+      </div>
+      <Panel tone="colloc" title="Useful phrases for this topic">
+        <Chips items={s.phrases} tone="colloc" />
+      </Panel>
+      <Panel tone="try" title="Part 3 · Discussion" className="bk-avoid">
+        <ol className="cb-qs">
+          {s.part3.map((q, i) => (
+            <li key={q}>
+              <span className="bk-sq-n">{i + 1}</span> {q}
+            </li>
+          ))}
+        </ol>
+      </Panel>
+    </>
   );
 }

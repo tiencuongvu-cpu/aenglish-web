@@ -11,9 +11,11 @@ import { pageName, Panel, StudyPanel } from "@/components/book/parts";
 import { courseOfLevel, schedule, type Day, type Week } from "@/lib/course/catalogue";
 import { planOf } from "@/lib/course/framework";
 import { type Part, UNIT_DAY_PARTS } from "@/lib/course/homework-parts";
-import type { CourseCheck, CourseUnit, Exercise } from "@/lib/course/types";
+import { isCambridge, type CourseCheck, type CourseUnit, type Exercise } from "@/lib/course/types";
+import { LongTurnCard } from "./CambridgeSpeaking";
 import { Back, Cover, COURSE_BOOK } from "./CourseBook";
-import { ExerciseBlock } from "./Exercise";
+import { ExerciseBlock, numberedThrough, startsOf } from "./Exercise";
+import TaskBody from "./TaskBody";
 import { VnNote, VocabList } from "./Unit";
 
 const PARA = "ABCDEFGHIJ";
@@ -35,11 +37,12 @@ const linesFor = (target: string) => {
   return Math.max(10, Math.min(24, Math.round(n / 11)));
 };
 
-function Exercises({ list, prefix }: { list: Exercise[]; prefix: string }) {
+function Exercises({ list, prefix, through }: { list: Exercise[]; prefix: string; through?: boolean }) {
+  const starts = startsOf(list);
   return (
     <>
       {list.map((ex, i) => (
-        <ExerciseBlock key={i} ex={ex} id={`${prefix}-${i}`} />
+        <ExerciseBlock key={i} ex={ex} id={`${prefix}-${i}`} start={through ? starts[i] : undefined} />
       ))}
     </>
   );
@@ -102,7 +105,7 @@ function UnitPart({ part, u, vn }: { part: Part; u: CourseUnit; vn: boolean }) {
               ))}
             </div>
           </article>
-          <Exercises list={u.reading.tasks} prefix={`hw-${a}-r`} />
+          <Exercises list={u.reading.tasks} prefix={`hw-${a}-r`} through={numberedThrough(u.level)} />
         </>
       );
     case "grammar":
@@ -170,12 +173,15 @@ function UnitPart({ part, u, vn }: { part: Part; u: CourseUnit; vn: boolean }) {
               Audio {u.code} plays on the unit page on aenglish.online. The audio script is at the back of this book.
             </p>
           </Panel>
-          <Exercises list={u.listening.tasks} prefix={`hw-${a}-l`} />
+          <Exercises list={u.listening.tasks} prefix={`hw-${a}-l`} through={numberedThrough(u.level)} />
         </>
       );
     case "card":
       return (
         <>
+          {isCambridge(u.speaking) ? (
+            <LongTurnCard s={u.speaking} />
+          ) : (
           <div className="bk-cue">
             <p className="bk-cue-head">PART 2 · Candidate task card</p>
             <p className="bk-cue-main">{u.speaking.card.cue}</p>
@@ -188,8 +194,9 @@ function UnitPart({ part, u, vn }: { part: Part; u: CourseUnit; vn: boolean }) {
             <p className="bk-cue-main bk-cue-explain">{u.speaking.card.explain}</p>
             <p className="bk-cue-foot">Talk for one to two minutes. You have one minute to think and make notes.</p>
           </div>
+          )}
           <div className="cb-ex bk-avoid">
-            <p className="cb-ex-title">Your 1-minute notes</p>
+            <p className="cb-ex-title">{isCambridge(u.speaking) ? "Your notes for the long turn" : "Your 1-minute notes"}</p>
             <Lines n={4} />
             <p className="cb-ex-title">3 phrases from the model answer to use next time</p>
             <Lines n={3} />
@@ -199,31 +206,14 @@ function UnitPart({ part, u, vn }: { part: Part; u: CourseUnit; vn: boolean }) {
     case "writing":
       return (
         <>
-          {u.writing.tasks.map((t) => (
+          {u.writing.tasks.map((t, ti) => (
             <div key={t.label} className="cb-writing">
               <div className="bk-exam">
                 <p className="bk-exam-head">
                   <span>{t.label.toUpperCase()}</span>
                   <span>{t.target}</span>
                 </p>
-                <p className="bk-exam-prompt">{t.prompt}</p>
-                {t.table && (
-                  <table className="bk-key bk-key-tight cb-data">
-                    <caption>{t.table.caption}</caption>
-                    <thead>
-                      <tr>
-                        {t.table.head.map((h) => (
-                          <th key={h}>{h}</th>
-                        ))}
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {t.table.rows.map((r) => (
-                        <tr key={r[0]}>{r.map((c, j) => (j ? <td key={j}>{c}</td> : <th key={j}>{c}</th>))}</tr>
-                      ))}
-                    </tbody>
-                  </table>
-                )}
+                <TaskBody code={u.code} index={ti} t={t} />
               </div>
               <p className="wb-note">Plan it with the plan in the course book, then write. Hand it in online to get it marked; the model answer is in the course book.</p>
               <Lines n={linesFor(t.target)} />

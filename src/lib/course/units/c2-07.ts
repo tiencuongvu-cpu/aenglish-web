@@ -8,14 +8,14 @@ export const C2_07: CourseUnit = {
   title: "Who governs?",
   theme: "Global governance",
   topic: "society",
-  ielts: "Writing Task 2: presenting and rebutting the opposing view at Band 9",
+  ielts: "C2 Proficiency Writing: essay and letter; C2 Proficiency Speaking: long turn and collaborative task",
   goals: [
     "follow a closely argued text about how shared problems are governed and identify the writer's views",
     "present an opposing view fairly, concede a point and rebut it (It is often claimed that …, Far from …, It does not follow that …)",
     "follow a formal debate, including the speakers' rebuttals, and complete detailed notes",
     "use stress to show emphasis and contrast in argument",
-    "argue persuasively in speaking about decisions made by groups",
-    "write a Task 1 report and a Task 2 essay that rebuts the opposing view convincingly",
+    "argue persuasively with a partner about power and cooperation, then speak for two minutes on a question card (C2 Proficiency Speaking)",
+    "write a C2 Proficiency essay that evaluates two texts on international cooperation and a letter that rebuts a council decision convincingly",
   ],
 
   warmup: {
@@ -302,89 +302,98 @@ export const C2_07: CourseUnit = {
   },
 
   speaking: {
+    exam: "C2 Proficiency",
     part1: [
       "Do you prefer working alone or in a team? Why?",
       "When your friends make plans together, who usually makes the final decision?",
       "Are there any rules at your school or workplace that you think should be changed?",
       "Do you find it easy to change your mind when someone disagrees with you?",
     ],
-    card: {
-      cue: "Describe a time when you persuaded a group of people to change a decision.",
-      points: ["what the decision was", "who the people were", "how you persuaded them"],
-      explain: "and explain how you felt about the outcome.",
-    },
-    notes: [
-      "class graduation trip, final year",
-      "class committee: beach resort, expensive",
-      "problem: 8–9 classmates couldn't afford it",
-      "argued: admitted resort fun, but trip for everyone; costed homestay in Mai Châu",
-      "vote 31 to 6; everyone came; proud, learnt to listen first",
+    pictures: [
+      "Delegates from many countries are sitting around a large circular table at an international conference.",
+      "Volunteers are unloading boxes of emergency supplies from a plane after a natural disaster.",
+      "Fishing boats from two countries are anchored close together near a disputed island.",
+      "Customs officers are checking lorries at a busy border crossing.",
+      "Residents are queuing to vote in a local election in a school hall.",
     ],
-    model: {
-      band: "Band 9",
-      text:
-        "I'd like to talk about something that happened in my final year of high school, when our class was planning a graduation trip.\n\nThe class committee, which was five of my classmates, had more or less decided on a beach resort in Phú Quốc. It looked fantastic in the photos, admittedly, but it was going to cost about six million đồng per person, and I knew for a fact that at least eight or nine people in our class simply couldn't afford that. Some of them had quietly told me they'd probably just say they were busy.\n\nSo I asked for ten minutes at the next class meeting. What I didn't want to do was attack the committee, because they'd put a lot of work in. So I started by conceding the obvious: yes, the resort would be wonderful. But then I asked a fairly simple question: is this trip for the class, or for the part of the class that can pay? Far from being a minor detail, I said, the cost was the whole point, because a graduation trip that leaves people behind isn't really a class trip at all.\n\nThe crucial thing, though, was that I didn't just complain. I'd done my homework. I'd costed an alternative, a homestay in Mai Châu, with cycling, a bonfire and a cooking class, for well under half the price. And I'd checked it with two of the committee members beforehand, so it didn't feel like an ambush.\n\nIn the end, we voted thirty-one to six for Mai Châu, and every single person came. Looking back, I felt proud, obviously, but also slightly relieved, because it could easily have turned into an argument. I think what I learnt was that people are much more willing to change their minds when you take their view seriously first, rather than just telling them they're wrong.",
+    collab: {
+      first: "What makes cooperation between countries easy or difficult in situations like these?",
+      task: "Now look at all the pictures. Imagine that a television channel is making a documentary called “Who decides?”, about how decisions that affect many people are made, and these pictures show possible scenes.",
+      question: "Talk together about what each scene reveals about power and cooperation.",
+      decide: "decide which scene would make the strongest opening for the documentary.",
     },
-    part3: [
+    longTurn: {
+      task: "Here is a card with a question for you to talk about. You can use the ideas on the card if you like.",
+      question: "Can international organisations solve global problems?",
+      ideas: ["climate change", "health crises", "national interests"],
+      partner: "Should countries give up some of their power to international organisations?",
+    },
+    model: {
+      band: "C2 Proficiency: a strong answer (Grade A)",
+      text:
+        "I'd argue that international organisations can't solve global problems on their own, but that without them, most of those problems would be considerably worse. So the question is really how much we can reasonably expect of them.\n\nClimate change is the obvious test case, and admittedly the record is disappointing. Decades of negotiation have produced agreements that are frequently ignored, and emissions have kept rising. Critics take this as proof that such bodies are pointless. Far from proving that, though, it shows that they're only as effective as their members allow them to be. An agreement can set a common goal and make it embarrassing to fall short, but it can't force a government to act.\n\nHealth crises are more encouraging. When a new disease appears, organisations that share data, coordinate research and distribute vaccines can save an enormous number of lives, precisely because viruses ignore borders. No country, however wealthy, can protect itself entirely by acting alone.\n\nThe crucial obstacle, in every case, is national interest. Governments tend to cooperate when it costs them little and to withdraw when it becomes inconvenient, which is why so many alliances turn out to be fair-weather ones. That isn't a reason to abandon international institutions, but it is a reason to design them so that cooperation brings clear rewards and non-compliance real costs.\n\nSo, to answer the question, international organisations can't solve global problems single-handedly, but they remain the only framework within which a genuine solution is even conceivable.",
+    },
+    part4: [
       "Is it better for important decisions to be made by one leader or by a group? Why?",
       "Why do countries often find it difficult to cooperate on shared problems such as pollution?",
       "Should international organisations have the power to punish countries that break agreements?",
     ],
     phrases: [
-      "Admittedly, … but …",
-      "I started by conceding the obvious: …",
-      "Far from being a minor detail, …",
-      "The crucial thing, though, was that …",
-      "Looking back, I felt …, but also …",
-      "people are much more willing to … when …",
+      "So the question is really …",
+      "admittedly the record is disappointing",
+      "Far from proving that, it shows that …",
+      "they're only as effective as their members allow them to be",
+      "The crucial obstacle, in every case, is …",
+      "That isn't a reason to …, but it is a reason to …",
+      "Granted, but doesn't that overlook …?",
+      "If we accept that, then surely …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the number of agreements negotiated by a regional organisation of ten countries, by subject, in three ten-year periods (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Agreements negotiated by a regional organisation, by subject (practice data)",
-          head: ["Subject", "1995–2004", "2005–2014", "2015–2024"],
-          rows: [
-            ["Trade", "46", "38", "21"],
-            ["Environment", "8", "19", "34"],
-            ["Public health", "5", "11", "27"],
-            ["Transport", "22", "25", "24"],
-            ["Digital communications", "0", "6", "18"],
-            ["Total", "81", "99", "124"],
-          ],
-        },
-        target: "170–200 words",
+        label: "Writing 1 · C2 Proficiency Part 1 (essay)",
+        task: 2,
+        prompt: "Read the two texts below on international cooperation.",
+        texts: [
+          {
+            title: "Too slow for a fast world",
+            text: "International organisations were designed for a slower age. Their decisions require consensus among dozens of governments, each with its own priorities, and the result is often a vague compromise reached years too late. Meanwhile, the bodies themselves have grown expensive and remote from the people they claim to serve. Countries that act decisively on their own, adapting policies to local conditions, frequently achieve more in a year than global negotiations manage in a decade. Sovereignty is not an obstacle to solving problems; it is often the means of doing so.",
+          },
+          {
+            title: "No one is safe alone",
+            text: "The problems that matter most today, from pandemics to climate change to financial crises, do not respect national borders. A country that cuts its emissions while its neighbours do not gains little; a vaccine programme that stops at the border leaves everyone exposed. International organisations are undeniably slow and imperfect, but they provide the only forum in which shared rules can be agreed and shared costs distributed. The alternative is not faster action but a race in which every country waits for others to pay first.",
+          },
+        ],
+        instruction:
+          "Write an essay summarising and evaluating the key points from both texts. Use your own words throughout as far as possible, and include your own ideas in your answer.",
+        target: "Write your answer in 240–280 words.",
         plan: [
-          { role: "Intro", idea: "Paraphrase the table", develop: ["agreements … by subject over three decades"] },
-          { role: "Overview", idea: "Total rose; a shift away from trade", develop: ["trade: from most common to fourth", "environment and health: largest increases", "transport: stable"] },
-          { role: "Body 1", idea: "Growth areas", develop: ["environment 8 → 19 → 34 (more than fourfold)", "health 5 → 27 (more than fivefold)", "digital 0 → 6 → 18"] },
-          { role: "Body 2", idea: "Decline and stability; total", develop: ["trade 46 → 38 → 21, more than halved", "transport 22, 25, 24", "total 81 → 99 → 124"] },
+          { role: "Intro", idea: "Effectiveness versus necessity", develop: [] },
+          { role: "Text 1", idea: "Summarise and evaluate", develop: ["consensus slow and vague; costly, remote; national action faster", "fair on speed; ignores cross-border problems"] },
+          { role: "Text 2", idea: "Summarise and evaluate", develop: ["problems cross borders; only forum for shared rules; free-riding", "stronger; admits flaws"] },
+          { role: "Own view", idea: "Reform, not withdrawal", develop: ["smaller coalitions, incentives, refutation of text 1"] },
         ],
         model:
-          "The table shows how many agreements a regional organisation of ten countries negotiated in five subject areas during three consecutive ten-year periods.\n\nOverall, the total number of agreements rose steadily, but their focus shifted markedly. Trade, which accounted for the largest number in the first decade, declined continuously, whereas environmental and public health agreements increased dramatically. Transport, by contrast, remained broadly stable.\n\nThe most striking growth was in environmental agreements, which rose from just 8 in the first period to 19 and then 34, more than a fourfold increase, making the environment the most common subject by 2015–2024. Public health agreements grew even faster in relative terms, from 5 to 27. Digital communications, which did not feature at all in the first decade, accounted for 6 agreements in the second and 18 in the third.\n\nTrade agreements, meanwhile, more than halved, falling from 46 to 38 and then to 21, so that trade dropped from first place to fourth. Transport agreements fluctuated only slightly, at 22, 25 and 24 respectively.\n\nAs a result of these changes, the overall total increased from 81 to 99 and reached 124 in the final period.",
-        trap: "A 'Total' row is data, not a conclusion. Mention it, but build your overview on the pattern (the shift from trade towards environment and health), not only on the total.",
+          "Both texts accept that international organisations are slow, but they draw very different conclusions from that fact: one sees it as a reason to rely on national action, the other as a price worth paying.\n\nThe first writer argues that the need for agreement among many governments makes international bodies sluggish, producing diluted compromises that arrive too late, and that these institutions have become costly and detached from ordinary citizens. By contrast, countries acting independently are said to respond more quickly and appropriately to their own circumstances. The criticism of slowness is difficult to refute. However, the argument overlooks a crucial category of problems: those whose causes and effects cross borders, which no single government can resolve however decisively it acts.\n\nIt is precisely these problems that the second text places at the centre of its case. The writer points out that unilateral efforts on issues such as emissions or disease achieve little if neighbouring countries do nothing, and that international bodies, whatever their flaws, are the sole mechanism for agreeing common rules and sharing costs. Without them, it warns, each country would simply wait for others to act. This argument is the more convincing, not least because it acknowledges the weaknesses its opponents emphasise rather than ignoring them.\n\nIn my view, the slowness of international institutions is a reason to reform them rather than to abandon them. Smaller coalitions of willing countries can move faster on specific issues, and agreements can be designed to reward compliance. National action has its place, but on genuinely global problems it is a complement to cooperation, not a substitute for it.",
+        trap: "A refutation is fair only if you state the other view accurately first. Concede what is true (\"difficult to refute\") before you show what it overlooks.",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (opinion, with rebuttal)",
+        label: "Writing 2 · C2 Proficiency Part 2 (letter)",
         task: 2,
         prompt:
-          "Some people argue that international organisations are slow and ineffective, and that countries should deal with their problems independently. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "280–330 words",
+          "Your town council has announced that it will no longer fund the twinning partnership with a town in another country, describing the exchanges as “an expensive luxury with no practical benefit”. Write a letter to the council, responding to this claim, explaining what the partnership has achieved, and suggesting how it could be continued at lower cost.\n\nWrite your letter.",
+        target: "Write your answer in 280–320 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase; clear position", develop: ["disagree: the criticism has some truth, but the conclusion does not follow"] },
-          { role: "Body 1", idea: "Present the opposing view fairly, then concede", develop: ["slow, costly, unelected officials", "Admittedly, …"] },
-          { role: "Body 2", idea: "Rebut: many problems cross borders", develop: ["a river, a disease, a fish stock ignores borders", "far from protecting control, going alone leaves a country exposed"] },
-          { role: "Body 3 / conclusion", idea: "Reform, not abandonment", develop: ["transparency, capacity, subsidiarity", "slow cooperation is better than none"] },
+          { role: "Opening", idea: "Dear Councillors; purpose", develop: [] },
+          { role: "Rebut", idea: "Concede cost, refute 'no benefit'", develop: [] },
+          { role: "Achievements", idea: "Concrete examples", develop: ["school exchanges, a trade link, flood-warning know-how"] },
+          { role: "Lower cost", idea: "Proposals", develop: ["online classes, host families, business sponsors"] },
+          { role: "Close", idea: "Request to reconsider; Yours faithfully", develop: [] },
         ],
         model:
-          "It is sometimes argued that international organisations are too slow and inefficient to be of real value, and that nations would be better off tackling their problems alone. Although this criticism contains an element of truth, I largely disagree with the conclusion drawn from it.\n\nCritics of international bodies make several reasonable points. Negotiations among dozens of governments can take years, the officials involved are rarely elected, and agreements are sometimes ignored by the very countries that signed them. Admittedly, a government acting alone can move faster and answer more directly to its own citizens. On this view, independence offers both efficiency and accountability.\n\nHowever, this argument rests on the assumption that problems respect national borders, and the most serious ones plainly do not. A river polluted upstream damages farms downstream; an infectious disease can cross a continent in days; fish stocks in a shared sea collapse if every country takes as much as it can. In such cases, a country that insists on acting alone does not regain control. Far from protecting its interests, it leaves them exposed to the decisions of neighbours over whom it has no influence at all. Cooperation, however slow, is the only means of shaping those decisions.\n\nNor does it follow from the weaknesses of international organisations that they should be abandoned. The sensible response to a slow institution is to reform it: by publishing data so that compliance can be checked, by helping smaller states to participate fully, and by limiting international bodies to problems that genuinely require them. National decisions, meanwhile, remain the right level for issues that affect only one country.\n\nIn conclusion, while the frustrations with international organisations are understandable, the case for going it alone collapses once we recognise how many problems are shared. Imperfect cooperation is far preferable to the illusion of independence.",
-        trap: "A rebuttal is not a list of the other side's points followed by 'I disagree'. Present the view fairly, concede what is true, then attack its reasoning (here: the hidden assumption that problems stay inside borders).",
+          "Dear Councillors,\n\nI am writing in response to your recent decision to withdraw funding from our town's twinning partnership with Lindenfeld, which your statement described as “an expensive luxury with no practical benefit”. I would urge you to reconsider.\n\nI do not dispute that the council is under financial pressure, nor that every item of spending must be justified. However, the claim that the partnership has produced no practical benefit is, I believe, simply mistaken.\n\nOver the past ten years, more than three hundred secondary-school students have taken part in exchange visits. For many, it was their first experience of another country, and several have gone on to study languages or engineering as a direct result. Teachers from both towns now share lesson materials and run joint online projects throughout the year.\n\nThe benefits have not been confined to education. A furniture workshop in our town now exports to two retailers in Lindenfeld, a connection that began at a twinning trade fair. Furthermore, after the floods of 2023, engineers from Lindenfeld visited at their own expense to advise on the early-warning system that their town has used successfully for many years. It would be difficult to describe such advice as a luxury.\n\nI recognise, nevertheless, that the partnership could be run more economically. Much of the current budget is spent on official visits by council delegations, which could largely be replaced by video meetings. Students could stay with host families rather than in hotels, and local businesses that have benefited from the link might reasonably be invited to sponsor the annual exchange.\n\nWith changes of this kind, the cost to the council could be reduced substantially while the most valuable activities are preserved. I would be grateful if you would review the decision in that light.\n\nYours faithfully,\nĐặng Quốc Bảo",
       },
     ],
   },
@@ -417,7 +426,7 @@ export const C2_07: CourseUnit = {
     sentences: [
       "The sceptics are right that no one rules the world. They are wrong to conclude that no one governs it.",
       "Compliance, in such cases, is not imposed from above but sustained by self-interest.",
-      "Imperfect cooperation is far preferable to the illusion of independence.",
+      "National action has its place, but on genuinely global problems it is a complement to cooperation, not a substitute for it.",
     ],
   },
 
@@ -438,5 +447,5 @@ export const C2_07: CourseUnit = {
   ],
 
   vnTip:
-    "Bài Task 2 đạt Band 9 không chỉ nói \"tôi không đồng ý\". Hãy trình bày quan điểm đối lập một cách công bằng (It is often claimed that…), thừa nhận phần đúng (Admittedly…), rồi chỉ ra chỗ yếu trong lập luận (This argument rests on the assumption that…). Nhớ: không dùng \"Although… but…\" trong cùng một câu, dù tiếng Việt nói \"tuy… nhưng…\".",
+    "Bài luận C2 tốt không chỉ nói \"tôi không đồng ý\". Hãy trình bày quan điểm đối lập một cách công bằng (It is often claimed that…), thừa nhận phần đúng (Admittedly…), rồi chỉ ra chỗ yếu trong lập luận (This argument rests on the assumption that…). Nhớ: không dùng \"Although… but…\" trong cùng một câu, dù tiếng Việt nói \"tuy… nhưng…\".",
 };

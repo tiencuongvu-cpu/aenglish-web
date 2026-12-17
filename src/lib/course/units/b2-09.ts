@@ -8,14 +8,14 @@ export const B2_09: CourseUnit = {
   title: "Selling dreams",
   theme: "Media and advertising",
   topic: "work",
-  ielts: "Reading: Yes / No / Not Given with an opinion article; reporting claims in speaking and writing",
+  ielts: "B2 First Writing: essay and review; B2 First Speaking: long turn and collaborative task; IELTS Reading: Yes / No / Not Given with an opinion article",
   goals: [
     "read an opinion article about advertising and identify the writer's views (Yes / No / Not Given)",
     "report what people said with verbs such as claim, deny, suggest, persuade and refuse, using the right pattern",
     "follow a tutorial in which students analyse two adverts, and complete notes",
     "stress the key words in a sentence to sound persuasive",
-    "describe an advert you remember and explain why it worked",
-    "write a report on a bar chart and an opinion essay on advertising to children",
+    "compare photographs of different kinds of advertising, and discuss with a partner how much adverts influence what we buy (B2 First Speaking)",
+    "write a B2 First essay on advertising aimed at children and a review of something you bought after seeing an advert",
   ],
 
   warmup: {
@@ -215,7 +215,7 @@ export const B2_09: CourseUnit = {
   listening: {
     title: "Tutorial: analysing two adverts",
     context:
-      "You will hear two university students, Linh and Marco, talking to their tutor, Dr Evans, about a presentation in which they analyse two adverts. (IELTS Listening Section 3 style)",
+      "You will hear two university students, Linh and Marco, talking to their tutor, Dr Evans, about a presentation in which they analyse two adverts. (IELTS Listening Part 3 style)",
     speakers: {
       "Dr Evans": "male, British, university tutor, calm and encouraging",
       Linh: "female, Vietnamese, university student, clear and confident",
@@ -311,89 +311,84 @@ export const B2_09: CourseUnit = {
   },
 
   speaking: {
+    exam: "B2 First",
     part1: [
       "Do you often notice adverts when you are out in the street?",
       "Where do you see the most adverts these days?",
       "Have you ever bought something because of an advert?",
       "Do you think there are too many adverts on social media?",
     ],
-    card: {
-      cue: "Describe an advertisement that you remember well.",
-      points: ["where and when you saw it", "what happened in it", "who it was aimed at"],
-      explain: "and explain why you remember it so well.",
-    },
-    notes: [
-      "instant noodle advert, TV, around Tết",
-      "young man alone in HCMC, can't go home",
-      "video call: family eating same noodles, piano, slogan",
-      "aimed at young people working in big cities",
-      "feeling of missing family; I was a student away from home",
+    pictures: [
+      "A young man is filming himself as he unpacks a new pair of trainers in his bedroom, smiling at the camera on his phone.",
+      "A huge advertising screen over a busy road shows a smiling family in a new car. Drivers are waiting in traffic below it.",
     ],
-    model: {
-      band: "around Band 7",
-      text:
-        "I'm going to talk about an advert for instant noodles that I saw on TV a few years ago, around Tết. Actually, I still remember it quite clearly, which is probably exactly what the company wanted.\n\nIt was about a young man who works in Hồ Chí Minh City and can't afford to go home for the holiday. So, on New Year's Eve, he's sitting alone in his tiny rented room, and he makes a bowl of noodles. Then his phone rings, and it's his whole family on a video call, and they're all eating the same noodles at the same time, more than a thousand kilometres away. There was hardly any talking, just soft piano music, and at the end the slogan came up, something like \"Wherever you are, you're home.\"\n\nI think it was aimed at young people who've moved to big cities for work, and that's a huge group in Vietnam. To be honest, the noodles themselves weren't special at all. They didn't even mention the taste or the price.\n\nThe reason I remember it is that it appealed to a feeling almost everyone has, which is missing your family. When I first watched it, I was a student living away from home myself, so it really hit me. My roommate even admitted that he'd cried a bit. Looking back, I can see it was a clever piece of marketing, because it made a cheap product feel meaningful. But I wouldn't call it dishonest. It didn't claim the noodles would fix anything; it just reminded people to call home.",
+    longTurn: {
+      task: "Your photographs show different ways of advertising products. Compare the photographs, and say how effective you think each type of advertising might be.",
+      question: "How effective might each type of advertising be?",
+      partner: "Have you ever bought something because of an advert? What was it?",
     },
-    part3: [
+    collab: {
+      task: "Here are some kinds of advertising that people see every day, and a question for you to discuss.",
+      question: "How much do these kinds of advertising influence what people buy?",
+      prompts: ["adverts on social media", "TV commercials", "famous people using products", "free samples", "online reviews"],
+      decide: "Which kind of advertising should be more strictly controlled?",
+    },
+    model: {
+      band: "B2 First: a strong answer (Grade A)",
+      text:
+        "Both photographs show advertising, but in very different forms. The first shows a young man filming himself opening a box of trainers, while the second shows a giant advertising screen above a busy road.\n\nThe first kind of advert is probably very effective with young people. The man seems to be an ordinary person, so his followers trust him more than a company. Of course, he might have been paid to endorse the trainers, but he doesn't mention it, which some people would say is misleading.\n\nThe screen is more traditional. Thousands of drivers see it every day, so it's good for making people remember a brand. However, it's quite general: it targets everyone, not a particular group, so I doubt it persuades many people to actually buy a car.\n\nOverall, I'd say the video is more effective, simply because people don't realise they're being sold something.",
+    },
+    part4: [
       "Why do you think so many adverts sell a lifestyle rather than describing the product?",
       "Should famous people be responsible for the products they advertise?",
       "How might advertising change in the next twenty years?",
     ],
     phrases: [
-      "I still remember it quite clearly, which is probably …",
-      "It was aimed at … , and that's a huge group in …",
-      "The reason I remember it is that …",
-      "It appealed to a feeling that …",
-      "Looking back, I can see …",
-      "It didn't claim …; it just …",
+      "his followers trust him more than …",
+      "he might have been paid to endorse …",
+      "some people would say that's misleading",
+      "it targets everyone, not a particular group",
+      "I doubt it persuades many people to …",
+      "My friend recommended that I …",
+      "I'd suggest that we …",
+      "Let's agree on …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (bar chart)",
-        task: 1,
-        prompt:
-          "The bar chart below shows the share of advertising spending in Westland that went to five types of media in 2015 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Share of total advertising spending by type of media, Westland (%)",
-          head: ["Type of media", "2015", "2025"],
-          rows: [
-            ["Television", "48", "30"],
-            ["Online (search and social media)", "22", "55"],
-            ["Newspapers and magazines", "15", "4"],
-            ["Outdoor (billboards and posters)", "10", "8"],
-            ["Radio", "5", "3"],
-          ],
-        },
-        target: "160–190 words",
-        plan: [
-          { role: "Intro", idea: "Paraphrase the task", develop: ["share of advertising spending → how advertising spending was divided", "five types of media → five kinds of media"] },
-          { role: "Overview", idea: "Two main features", develop: ["online grew and became the largest", "every traditional medium lost share"] },
-          { role: "Body 1", idea: "The falls", develop: ["TV 48 → 30", "newspapers and magazines 15 → 4 (lost almost three quarters)", "outdoor 10 → 8, radio 5 → 3"] },
-          { role: "Body 2", idea: "The one rise", develop: ["online 22 → 55", "more than half in 2025 vs less than a quarter in 2015"] },
-        ],
-        model:
-          "The bar chart compares how advertising spending in Westland was divided between five types of media in 2015 and 2025.\n\nOverall, online advertising grew dramatically and replaced television as the largest category, while every traditional medium lost part of its share.\n\nIn 2015, television accounted for nearly half of all spending, at 48%, but by 2025 its share had fallen to 30%. The decline was even more striking for newspapers and magazines, which dropped from 15% to just 4%, meaning that they lost almost three quarters of their share. Outdoor advertising, such as billboards, and radio both fell more modestly, from 10% to 8% and from 5% to 3% respectively.\n\nBy contrast, the proportion spent on online advertising, including search and social media, rose from 22% to 55%, making it the only category that grew. As a result, in 2025 more than half of all advertising money went online, compared with less than a quarter ten years earlier. Taken together, the figures suggest that advertisers were following their audiences away from print and broadcast media and towards the internet.",
-        trap: "Do not list every number in the order of the table. Group the categories that behave in the same way (the four that fell, the one that rose) and put the biggest change first.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (opinion essay)",
+        label: "Writing 1 · B2 First Part 1 (essay)",
         task: 2,
         prompt:
-          "Some people think that all advertising aimed at children should be banned. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "260–300 words",
+          "In your English class you have been talking about advertising. Now, your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nShould all advertising aimed at children be banned?\n\nNotes. Write about:",
+        notes: ["children's ability to understand adverts", "the role of parents", "your own idea"],
+        target: "Write your essay in 140–190 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Background and a clear position", develop: ["children see adverts everywhere", "partly agree: strong protection, but a total ban is not realistic"] },
-          { role: "Body 1", idea: "Why limits are needed", develop: ["young children cannot recognise adverts", "pressure on parents; junk food", "supporters claim TV limits have worked"] },
-          { role: "Body 2", idea: "Problems with a total ban", develop: ["online adverts cross borders", "some adverts are useful: books, sports clubs"] },
-          { role: "Body 3", idea: "A better solution", develop: ["ban the most harmful types; labels on sponsored content", "media education in schools"] },
-          { role: "Conclusion", idea: "Repeat the position in new words", develop: ["neither realistic nor necessary; limits + education"] },
+          { role: "Intro", idea: "Partly agree: ban for young children, rules for older ones", develop: [] },
+          { role: "Note 1", idea: "Understanding adverts", develop: ["under-eights cannot tell an advert from a programme"] },
+          { role: "Note 2", idea: "Parents", develop: ["parents can explain, but cannot watch every screen"] },
+          { role: "Own idea", idea: "Unhealthy food", develop: ["sugary snacks: the strongest case for a ban"] },
+          { role: "Conclusion", idea: "Ban adverts for young children and junk food", develop: [] },
         ],
         model:
-          "Children today see adverts not only on television but also on phones, tablets and even inside the games they play. For this reason, some people argue that all advertising aimed at children should be banned. Although I agree that young children need strong protection, I believe a complete ban would be very hard to enforce, and that stricter rules combined with education would work better.\n\nOn the one hand, there are convincing reasons to limit this kind of advertising. Young children often cannot tell the difference between an advert and a programme, so they tend to believe whatever they are told. Adverts for sugary snacks and expensive toys also put pressure on parents, who may feel guilty when they say no. Some countries have already restricted television adverts for under-twelves, and supporters claim that children there ask for less junk food.\n\nOn the other hand, a total ban raises practical problems. Most advertising now happens online, where a company in one country can easily target children in another, so it is not clear who would enforce the law. Moreover, some adverts give useful information, for example about books, learning apps or sports clubs, and a ban would remove these as well.\n\nIn my view, a better approach would be to ban the most harmful types, such as junk food adverts during children's programmes, and to require clear labels on all sponsored content. At the same time, schools should teach pupils from an early age to ask who made an advert and why. A child who understands how persuasion works is protected even when the rules fail.\n\nIn conclusion, while I understand why people want a complete ban, I think it is neither realistic nor entirely necessary. Sensible limits and good media education would protect children more effectively.",
-        trap: "\"To what extent do you agree?\" needs a clear position in the introduction and the same position in the conclusion. Do not wait until the last paragraph to say what you think.",
+          "Children see hundreds of adverts every week, on television, online and even in games. I believe advertising aimed at young children should be banned, although older children need protection rather than a complete ban.\n\nThe main argument for a ban is that young children cannot understand what an advert is. Research suggests that many children under eight cannot tell the difference between a programme and a commercial, so they simply believe what they are told.\n\nSome people claim that it is the parents' job to explain advertising to their children. Parents certainly have a role, but they cannot watch every video their children see on a tablet, and adverts are often hidden inside games.\n\nThe strongest case of all concerns unhealthy food. Adverts for sugary snacks are designed to appeal to children, and they make it harder for families to eat well.\n\nIn conclusion, advertising aimed at children under twelve, and all advertising of junk food to children, should be banned.",
+        trap: "\"Some people claim that …\" and \"Research suggests that …\" report ideas. Make sure your own view is still clear in your own sentences.",
+      },
+      {
+        label: "Writing 2 · B2 First Part 2 (review)",
+        task: 2,
+        prompt:
+          "You see this announcement on a consumer website.\n\nDid the advert tell the truth?\nWrite a review of something you bought after seeing an advert for it. Tell us what the advert promised, what the product was really like, and whether you would recommend it.\n\nWrite your review.",
+        target: "Write your answer in 140–190 words in an appropriate style.",
+        plan: [
+          { role: "Title", idea: "Product name and verdict", develop: ["AquaPure water bottle: good, but not magic"] },
+          { role: "The advert", idea: "Reporting verbs", develop: ["claimed it would keep water cold for 24 hours", "persuaded me with a famous runner"] },
+          { role: "The reality", idea: "What it was like", develop: ["cold for about 12 hours; strong; lid leaks"] },
+          { role: "Recommend?", idea: "Balanced verdict", develop: ["yes, at a lower price"] },
+        ],
+        model:
+          "AquaPure bottle: good, but not magic\n\nLast summer, I kept seeing an advert for the AquaPure water bottle on my phone. A well-known marathon runner claimed that it would keep water ice-cold for twenty-four hours, even in the desert. The advert also suggested that using it would make me fitter, which, looking back, was rather optimistic! Anyway, it persuaded me to spend more than I normally would on a bottle.\n\nSo what is it really like? To be fair, it is very well made. I have dropped it several times and it still looks new. It keeps water cold for about twelve hours, which is good, but nowhere near the twenty-four promised in the advert. The biggest problem is the lid, which sometimes leaks into my bag.\n\nWould I recommend it? Yes, but only if you can find it on sale. It is a good bottle, but the advert promised a miracle, and it isn't one.",
       },
     ],
   },
@@ -426,7 +421,7 @@ export const B2_09: CourseUnit = {
     sentences: [
       "The advert had sold him a dream, and the shoes simply came with it.",
       "Today, much of the selling is far more subtle.",
-      "A child who understands how persuasion works is protected even when the rules fail.",
+      "Some people claim that it is the parents' job to explain advertising to their children.",
     ],
   },
 

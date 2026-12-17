@@ -73,7 +73,9 @@ function checkUnit(u: CourseUnit) {
   const lw = u.listening.script.reduce((n, [, l]) => n + words(l), 0);
   if (lw < lim.listening[0] || lw > lim.listening[1]) warns.push(`${w}: listening ${lw} words (aim ${lim.listening.join("–")})`);
   const sw = words(u.speaking.model.text);
-  if (sw < lim.longturn[0] || sw > lim.longturn[1]) warns.push(`${w}: long turn ${sw} words (aim ${lim.longturn.join("–")})`);
+  // Cambridge long turns are shorter at B2 and C1 (about a minute) and about two minutes at C2.
+  const lt: [number, number] = "exam" in u.speaking ? (u.level === "C2" ? [230, 300] : [120, 180]) : lim.longturn;
+  if (sw < lt[0] || sw > lt[1]) warns.push(`${w}: long turn ${sw} words (aim ${lt.join("–")})`);
   for (const [sp] of u.listening.script) if (!u.listening.speakers[sp]) errors.push(`${w}: listening speaker "${sp}" not in speakers`);
   const readingText = u.reading.paras.join(" ");
   const listenText = u.listening.script.map(([, l]) => l).join(" ");

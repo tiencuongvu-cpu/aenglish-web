@@ -8,14 +8,14 @@ export const B2_06: CourseUnit = {
   title: "Bright ideas",
   theme: "Science and innovation",
   topic: "science",
-  ielts: "Writing Task 1: describing a process; Listening Section 4: note completion in an academic lecture",
+  ielts: "B2 First Writing: essay and review; B2 First Speaking: long turn and collaborative task; IELTS Listening Part 4: note completion in an academic lecture",
   goals: [
     "read an article about how inventions happen and find which paragraph contains specific information",
     "add extra information with non-defining relative clauses and shorten clauses with -ing and past participles",
     "follow a short university lecture about a new material and complete lecture notes",
     "use pauses to show where a non-defining clause begins and ends",
-    "describe a useful invention for two minutes",
-    "write a report on a process and an opinion essay about funding research",
+    "compare photographs of people working with machines, and discuss with a partner how inventions have changed our lives (B2 First Speaking)",
+    "write a B2 First essay on funding scientific research and a review of a useful app or gadget",
   ],
 
   warmup: {
@@ -190,7 +190,7 @@ export const B2_06: CourseUnit = {
 
   listening: {
     title: "Lecture: plastic from cassava",
-    context: "IELTS Listening Section 4. You will hear part of a lecture in an environmental science course. The lecturer is talking about a type of bioplastic made from cassava.",
+    context: "IELTS Listening Part 4. You will hear part of a lecture in an environmental science course. The lecturer is talking about a type of bioplastic made from cassava.",
     speakers: {
       Lecturer: "female, British, university lecturer, clear and measured",
     },
@@ -264,91 +264,85 @@ export const B2_06: CourseUnit = {
   },
 
   speaking: {
+    exam: "B2 First",
     part1: [
       "What kind of technology do you use most in your daily life?",
       "Is there any piece of technology you find difficult to use?",
       "Did you enjoy science lessons at school? Why or why not?",
       "Would you like to invent something one day?",
     ],
-    card: {
-      cue: "Describe a useful invention or machine that you use every day.",
-      points: ["what it is", "how it works", "how often you use it and who else uses it"],
-      explain: "and explain why it is so useful.",
-    },
-    notes: [
-      "rice cooker: pot + heating plate + chip",
-      "wash rice, add water to the line, button, 30 mins",
-      "twice a day; Mum (bank) uses it after work",
-      "grandmother: wood fire, watch it constantly",
-      "saves time and attention; changed life quietly",
+    pictures: [
+      "A group of university students are testing a small robot they have built in a laboratory. One of them is writing notes.",
+      "An old man is mending a broken radio at a market stall. There are tools and old electrical parts all around him.",
     ],
-    model: {
-      band: "around Band 7",
-      text:
-        "I'm going to talk about something quite ordinary, which is the electric rice cooker. I know it doesn't sound very exciting, but in my family it's probably the machine we use most.\n\nBasically, it's a pot with a heating plate underneath and a small computer chip, which controls the temperature. You just wash the rice, add water up to a line marked inside the pot, and press a button. About thirty minutes later, the rice is perfectly cooked, and the cooker keeps it warm for hours.\n\nWe use it every single day, usually twice. My mum, who works long hours at a bank, puts the rice on as soon as she gets home, and while it's cooking she can prepare the other dishes. Ours is quite a modern one, made in Japan, so it can also cook porridge and even steam vegetables.\n\nWhat makes it so useful, I think, is that it saves both time and attention. My grandmother told me that when she was young, she had to cook rice over a wood fire, which meant watching it constantly so it didn't burn. If you looked away for a few minutes, the whole meal was ruined. These days, people living in busy cities simply don't have that kind of time.\n\nSo for me, it's a really good example of an invention that changed daily life quietly. Nobody really talks about it, but I honestly can't imagine our kitchen without it.",
+    longTurn: {
+      task: "Your photographs show people working with machines. Compare the photographs, and say what the people might enjoy about what they are doing.",
+      question: "What might the people enjoy about what they are doing?",
+      partner: "Are you good at fixing things? Why or why not?",
     },
-    part3: [
+    collab: {
+      task: "Here are some inventions that have changed people's lives, and a question for you to discuss.",
+      question: "How have these inventions changed people's lives?",
+      prompts: ["the smartphone", "the washing machine", "the bicycle", "the internet", "the refrigerator"],
+      decide: "Which invention would be the hardest to live without?",
+    },
+    model: {
+      band: "B2 First: a strong answer (Grade A)",
+      text:
+        "Both photographs show people working with machines, but the machines are very different. In the first picture, some students are testing a robot, which they've probably built themselves, while in the second, an old man is repairing a radio at a market stall.\n\nThe students probably enjoy the challenge of creating something completely new. It looks as if the robot is working, so this might be a breakthrough moment for them, after weeks of trying.\n\nThe man, who has probably been doing this job for many years, might enjoy something different: the satisfaction of making an old thing useful again. I imagine his customers are very grateful, because a repair is much cheaper than a new radio.\n\nIn both cases, I think they enjoy solving problems with their hands. But if I had to choose, I'd prefer the man's job, because you meet people every day.",
+    },
+    part4: [
       "Which inventions of the last fifty years have changed family life the most?",
       "Do you think young people today are more creative than young people in the past?",
       "Should scientific research be paid for by governments or by private companies?",
     ],
     phrases: [
-      "I'm going to talk about something quite ordinary, which is …",
-      "Basically, it's a … with …",
-      "My …, who …, uses it …",
-      "What makes it so useful, I think, is that …",
-      "…, which meant …",
-      "I honestly can't imagine … without it.",
+      "a robot, which they've probably built themselves",
+      "the man, who has probably been doing this job for years",
+      "a breakthrough moment",
+      "the satisfaction of making … useful again",
+      "In both cases, …",
+      "Why don't we start with …?",
+      "It's hard to imagine life without …",
+      "I'd rather go for …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (process)",
-        task: 1,
-        prompt:
-          "The diagram below shows how used coffee grounds are made into fuel pellets for heating (practice data). Summarise the information by selecting and reporting the main features. Write at least 150 words.\n\nThe diagram shows eight stages in a line, with a picture and a short label for each: a café bin, a lorry, a heated drum, a bottle of oil, a mixer, a press, a cooling tray and a pile of bags. An arrow from the oil stage points to a bar of soap.",
-        table: {
-          caption: "Making fuel pellets from used coffee grounds (practice data)",
-          head: ["Stage", "What happens"],
-          rows: [
-            ["1. Collection", "Used coffee grounds are collected from cafés in sealed bins."],
-            ["2. Transport", "The grounds are taken by lorry to a factory."],
-            ["3. Drying", "The grounds are dried in a heated drum; moisture falls from 60% to 10%."],
-            ["4. Oil removal", "Oil is removed from the dry grounds and sold separately to soap makers."],
-            ["5. Mixing", "The grounds are mixed with sawdust in a ratio of 3 to 1."],
-            ["6. Pressing", "The mixture is pressed through small holes to form pellets about 6 mm wide."],
-            ["7. Cooling", "The pellets are cooled for 20 minutes."],
-            ["8. Packing and sale", "The pellets are packed into 15 kg bags and sold to homes and businesses for heating stoves."],
-          ],
-        },
-        target: "at least 150 words (model: about 180)",
-        plan: [
-          { role: "Intro", idea: "Say what the diagram shows, in your own words", develop: ["shows how… → illustrates the process by which…"] },
-          { role: "Overview", idea: "How many stages; first and last; anything special", develop: ["eight stages: collection → sale", "one by-product: oil for soap"] },
-          { role: "Body 1", idea: "Stages 1 to 4", develop: ["passives: are collected, are transported, is extracted", "60% → 10% moisture"] },
-          { role: "Body 2", idea: "Stages 5 to 8", develop: ["sequencers: After this, Next, Finally", "3 to 1; 6 mm; 20 minutes; 15 kg"] },
-        ],
-        model:
-          "The diagram illustrates the process by which used coffee grounds are made into pellets that can be burnt for heating.\n\nOverall, there are eight stages, beginning with the collection of waste grounds from cafés and ending with the sale of the finished pellets. The process also produces one by-product, oil, which is used to make soap.\n\nFirst, used coffee grounds are collected from cafés in sealed bins and transported by lorry to a factory. There, they are dried in a heated drum, which lowers their moisture content from 60% to just 10%. Next, the oil contained in the dry grounds is extracted and sold separately to soap makers.\n\nAfter this, the grounds are combined with sawdust in a ratio of three to one. The resulting mixture is pressed through small holes, forming pellets measuring approximately 6 mm in width. These are left to cool for 20 minutes before being packed into 15 kg bags. Finally, the bags are sold to households and businesses, which use the pellets as fuel in heating stoves.",
-        trap: "A process report uses the present simple passive (are collected, is extracted), not the past. Do not copy the labels word for word: change some words (removed → extracted, mixed → combined) and join stages with which, before -ing and after this.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (opinion essay)",
+        label: "Writing 1 · B2 First Part 1 (essay)",
         task: 2,
         prompt:
-          "Some people believe that governments should only pay for scientific research that has clear practical benefits, such as new medicines or cleaner energy. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "at least 250 words (model: about 295)",
+          "In your English class you have been talking about science and research. Now, your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nShould governments only pay for research that has clear practical benefits?\n\nNotes. Write about:",
+        notes: ["new medicines and technology", "research to understand the world", "your own idea"],
+        target: "Write your essay in 140–190 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase the view; give your position", develop: ["I understand it, but I disagree"] },
-          { role: "Body 1", idea: "Why practical research is attractive", develop: ["disease, pollution, food: results now", "developing countries: hospitals and schools also need money"] },
-          { role: "Body 2", idea: "Why basic research matters", develop: ["value becomes clear decades later: light → lasers, scanners", "companies, which must make a profit, won't pay for it"] },
-          { role: "Body 3 + Conclusion", idea: "A balanced solution; restate your view", develop: ["fund both; ask scientists to explain their aims", "curiosity-driven science, which looks useless at first, …"] },
+          { role: "Intro", idea: "Understandable idea; I disagree", develop: [] },
+          { role: "Note 1", idea: "Practical research", develop: ["medicines, cleaner energy: obvious value"] },
+          { role: "Note 2", idea: "Research to understand the world", develop: ["the laser: pure physics first, later used everywhere"] },
+          { role: "Own idea", idea: "Nobody can predict what will be useful", develop: [] },
+          { role: "Conclusion", idea: "Fund both", develop: [] },
         ],
         model:
-          "Public money is limited, and it is natural for taxpayers to ask what they get in return for funding science. Some argue that governments should support only research with obvious practical uses. Although I understand this view, I disagree with it, because many of the most useful discoveries began as research with no clear purpose.\n\nThere are reasonable arguments for focusing on practical research. Problems such as disease, air pollution and food shortages affect millions of people now, and research aimed directly at these problems can produce results within a few years. In a developing country, where hospitals and schools also need funding, spending on projects that may never lead anywhere can be difficult to justify.\n\nHowever, this approach misunderstands how science works. Researchers studying a basic question often discover something whose value only becomes clear decades later. The scientists who first investigated how light behaves were not trying to build anything, yet their work eventually made lasers, fibre-optic cables and modern medical scanners possible. If governments funded only research with a predictable outcome, such accidental breakthroughs would become far rarer. Moreover, private companies, which must make a profit for their shareholders, are unlikely to pay for long-term basic research, so if the state does not support it, nobody will.\n\nThat said, governments are right to expect value for money. A sensible approach would be to fund both types of research, while asking all scientists, whatever their field, to explain clearly what they hope to learn and to share their results openly.\n\nIn conclusion, practical research deserves strong support, but limiting public funding to it would be short-sighted. Curiosity-driven science, which often looks useless at first, is frequently the source of tomorrow's most important inventions.",
-        trap: "Give a clear example to support each main idea. A general sentence such as \"Science is very important for the world\" does not prove anything; a specific example (light → lasers and medical scanners) does.",
+          "Governments have limited budgets, so it is understandable that some people want them to pay only for research with obvious benefits. However, I do not agree with this idea.\n\nResearch into new medicines and cleaner energy is clearly valuable. Projects like these improve people's lives quickly, and taxpayers can easily see what their money has paid for.\n\nNevertheless, many of the most important breakthroughs began as research which seemed to have no practical use at all. The laser, which is now used in everything from eye surgery to supermarket tills, was first developed by physicists who simply wanted to understand how light behaves. Nobody at the time could have predicted how useful it would become.\n\nIn addition, research that helps us understand the world, such as studying distant stars or ancient languages, has a value of its own. It inspires young people to become scientists and makes a country a more interesting place to live.\n\nIn conclusion, governments should certainly fund practical research, but they should keep some money for curiosity too.",
+        trap: "Use your own idea to add something new. Here the third body paragraph is about inspiration and culture, which neither note mentions.",
+      },
+      {
+        label: "Writing 2 · B2 First Part 2 (review)",
+        task: 2,
+        prompt:
+          "You see this announcement on a technology website for young people.\n\nReviews wanted: an app or gadget that makes life easier\nWrite a review of an app or gadget you use. Tell us what it does, what is good and not so good about it, and whether you would recommend it to other people.\n\nWrite your review.",
+        target: "Write your answer in 140–190 words in an appropriate style.",
+        plan: [
+          { role: "Title", idea: "Name it", develop: ["StudyTimer: small app, big difference"] },
+          { role: "What it is", idea: "Relative clauses to describe", develop: ["a timer app which splits study time into 25-minute blocks"] },
+          { role: "Good points", idea: "What works", develop: ["locks social media", "shows a weekly chart"] },
+          { role: "Not so good", idea: "One weakness", develop: ["free version shows adverts"] },
+          { role: "Recommend?", idea: "Who it is for", develop: ["anyone who gets distracted by their phone"] },
+        ],
+        model:
+          "StudyTimer: a small app that makes a big difference\n\nLike many students, I used to sit down to study and then spend an hour on my phone. That changed when a friend, who had the same problem, showed me StudyTimer.\n\nStudyTimer is a simple app which divides your study time into twenty-five-minute blocks, with a five-minute break after each one. The clever part is that while the timer is running, it blocks social media, so you simply cannot check your messages. At the end of each week, it shows you a chart of how many hours you have studied, which I find surprisingly motivating.\n\nThe app is not perfect. The free version shows quite a lot of adverts, and some of the sounds it makes are rather annoying. However, you can turn the sounds off, and the full version costs less than a coffee.\n\nOverall, I would definitely recommend StudyTimer to anyone who finds it hard to concentrate. It won't do your homework for you, but it will help you stop avoiding it!",
       },
     ],
   },
@@ -357,7 +351,7 @@ export const B2_06: CourseUnit = {
     grammar: [
       ["non-defining clause about a person (commas, who)", "Đặng Minh Khoa, who grew up on a rice farm in Quảng Nam, is a good example.", "extra information about someone we already know; never that"],
       ["quantity + of which / of whom", "Khoa built more than thirty prototypes, most of which failed in some way.", "most / some / all / none + of which (things) or of whom (people)"],
-      ["reduced clause with -ing", "people living in busy cities simply don't have that kind of time", "people living = people who live"],
+      ["reduced clause with -ing", "a surprising number came from people working outside their own field", "people working = people who work"],
       ["reduced clause with a past participle", "a regional innovation competition, held every year in Đà Nẵng, gave him a prize of 200 million đồng", "held = which is held"],
     ],
     vocab: [
@@ -372,7 +366,7 @@ export const B2_06: CourseUnit = {
     sentences: [
       "Outsiders ask questions that experts stopped asking years ago.",
       "Find a problem that makes people angry.",
-      "Curiosity-driven science, which often looks useless at first, is frequently the source of tomorrow's most important inventions.",
+      "Nevertheless, many of the most important breakthroughs began as research which seemed to have no practical use at all.",
     ],
   },
 
@@ -392,5 +386,5 @@ export const B2_06: CourseUnit = {
     },
   ],
 
-  vnTip: "Khi đọc to một câu có mệnh đề quan hệ, hãy dừng ngắn ở mỗi dấu phẩy. Thói quen này giúp bạn nghe Listening Section 4 tốt hơn, vì giảng viên thường thêm thông tin phụ giữa hai lần ngắt giọng, và đáp án hay nằm ngay sau đó.",
+  vnTip: "Khi đọc to một câu có mệnh đề quan hệ, hãy dừng ngắn ở mỗi dấu phẩy. Thói quen này giúp bạn nghe Listening Part 4 tốt hơn, vì giảng viên thường thêm thông tin phụ giữa hai lần ngắt giọng, và đáp án hay nằm ngay sau đó.",
 };

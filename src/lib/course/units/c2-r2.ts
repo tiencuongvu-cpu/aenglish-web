@@ -8,7 +8,7 @@ export const C2_R2: CourseCheck = {
   title: "Review 2: Units 7–12",
   covers: "Units 7–12",
   intro:
-    "This review covers Units 7–12: refutation and counter-argument, paraphrase and summary at precision, lexical precision with near-synonyms, discourse markers in speech, evaluation and hedging at expert level, and editing for accuracy and style, with the vocabulary of governance, science communication, privacy, creativity, climate justice and leadership. Work without the units, then check your answers and revisit any unit where you lost marks. Allow about 90 minutes: reading 20 minutes, language exercises 30 minutes and writing 40 minutes. Practise the speaking questions with a partner in class.",
+    "This review covers Units 7–12: refutation and counter-argument, paraphrase and summary at precision, lexical precision with near-synonyms, discourse markers in speech, evaluation and hedging at expert level, and editing for accuracy and style, with the vocabulary of governance, science communication, privacy, creativity, climate justice and leadership. Work without the units, then check your answers and revisit any unit where you lost marks. Allow about 90 minutes: reading 20 minutes, language exercises 30 minutes and writing 40 minutes. Practise the speaking questions with a partner in class. The speaking and writing in this review use the IELTS format, as a bridge to the Academic IELTS courses.",
 
   reading: {
     title: "The app that knew too much",

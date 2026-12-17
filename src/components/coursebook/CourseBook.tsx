@@ -10,7 +10,7 @@ import {
 } from "@/components/book/parts";
 import { planOf, UNIT_PARTS } from "@/lib/course/framework";
 import type { CourseCheck, CourseUnit, Exercise } from "@/lib/course/types";
-import { answersOf } from "./Exercise";
+import { answersOf, numberedThrough, questionsLabel, startsOf } from "./Exercise";
 import Check from "./Check";
 import Unit from "./Unit";
 
@@ -49,7 +49,7 @@ const PageRef = ({ id }: { id: string }) => (
 const isIeltsBook = (level: string) => level.startsWith("I");
 const IELTS_STEPS = ["I5", "I7", "I8"];
 
-export function Cover({ level, homework = false }: { level: string; homework?: boolean }) {
+export function Cover({ level, homework = false, teacher = false }: { level: string; homework?: boolean; teacher?: boolean }) {
   const L = planOf(level)!;
   const ielts = isIeltsBook(level);
   const steps = ielts ? IELTS_STEPS : ["A1", "A2", "B1", "B2", "C1", "C2"];
@@ -63,7 +63,7 @@ export function Cover({ level, homework = false }: { level: string; homework?: b
       <div className="bk-cover-main">
         <p className="bk-cover-kicker">
           {ielts ? `Academic IELTS · IELTS ${L.ielts}` : `Core English · CEFR ${L.code} · IELTS ${L.ielts}`}
-          {homework ? " · Homework book" : ""}
+          {homework ? " · Homework book" : teacher ? " · Teacher's book" : ""}
         </p>
         {ielts ? (
           <p className="bk-cover-title">
@@ -78,7 +78,7 @@ export function Cover({ level, homework = false }: { level: string; homework?: b
             <span>{L.name}</span>
           </p>
         )}
-        <p className="bk-cover-sub">{homework ? "Every homework day of the course, with its exercises, space to write and the answer key." : L.aim}</p>
+        <p className="bk-cover-sub">{homework ? "Every homework day of the course, with its exercises, space to write and the answer key." : teacher ? "Every class of the course step by step: aims, stages with timing, answer keys, homework to set, what to watch for and marking." : L.aim}</p>
         <ul className="bk-cover-facts">
           {homework ? (
             <li>
@@ -184,7 +184,7 @@ function BookMap({ level, have }: { level: string; have: Set<number> }) {
               <td>
                 {x.skills}
                 {x.ielts && (
-                  <span className="cb-map-ielts">IELTS: {x.ielts}</span>
+                  <span className="cb-map-ielts">{/^(B2|C1|C2) /.test(x.ielts) || x.ielts.startsWith("Mock test: ") ? "Exam" : "IELTS"}: {x.ielts}</span>
                 )}
               </td>
               <td>{x.pron}</td>
@@ -277,14 +277,23 @@ export function HowToUse({ ielts = false }: { ielts?: boolean }) {
   );
 }
 
-function exercisesOf(u: CourseUnit): [string, Exercise][] {
+type KeyEx = [string, Exercise, number | undefined];
+
+/** Tasks of one section for the key, with their first question number when the section is numbered straight through. */
+const keyPart = (part: string, list: Exercise[], through: boolean): KeyEx[] => {
+  const starts = startsOf(list);
+  return list.map((e, i) => [part, e, through ? starts[i] : undefined] as KeyEx);
+};
+
+function exercisesOf(u: CourseUnit): KeyEx[] {
+  const through = numberedThrough(u.level);
   return [
-    ...u.reading.tasks.map((e) => ["Reading", e] as [string, Exercise]),
-    ...u.vocab.practice.map((e) => ["Vocabulary", e] as [string, Exercise]),
-    ...u.grammar.practice.map((e) => ["Grammar", e] as [string, Exercise]),
-    ...u.listening.tasks.map((e) => ["Listening", e] as [string, Exercise]),
-    ...u.pron.practice.map((e) => ["Pronunciation", e] as [string, Exercise]),
-    ...u.review.map((e) => ["Review", e] as [string, Exercise]),
+    ...keyPart("Reading", u.reading.tasks, through),
+    ...keyPart("Vocabulary", u.vocab.practice, false),
+    ...keyPart("Grammar", u.grammar.practice, false),
+    ...keyPart("Listening", u.listening.tasks, through),
+    ...keyPart("Pronunciation", u.pron.practice, false),
+    ...keyPart("Review", u.review, false),
   ];
 }
 
@@ -324,12 +333,12 @@ export function Back({
               <span className="bk-code">{u.code}</span> {u.title}
             </p>
             <div className="cb-key-cols">
-              {exercisesOf(u).map(([part, ex], i) => (
+              {exercisesOf(u).map(([part, ex, start], i) => (
                 <div key={i} className="cb-key-ex bk-avoid">
                   <p className="cb-key-title">
-                    {part} · {ex.title}
+                    {part} · {start ? `${questionsLabel(start, ex)} · ` : ""}{ex.title}
                   </p>
-                  <ol>
+                  <ol style={start ? { counterReset: `k ${start - 1}` } : undefined}>
                     {answersOf(ex).map((a, j) => (
                       <li key={j}>{a}</li>
                     ))}
@@ -346,18 +355,14 @@ export function Back({
             </p>
             <div className="cb-key-cols">
               {[
-                ...(c.reading?.tasks ?? []).map(
-                  (e) => ["Reading", e] as [string, Exercise],
-                ),
-                ...c.exercises.map(
-                  (e) => ["Language in use", e] as [string, Exercise],
-                ),
-              ].map(([part, ex], i) => (
+                ...keyPart("Reading", c.reading?.tasks ?? [], numberedThrough(c.level)),
+                ...keyPart("Language in use", c.exercises, false),
+              ].map(([part, ex, start], i) => (
                 <div key={i} className="cb-key-ex bk-avoid">
                   <p className="cb-key-title">
-                    {part} · {ex.title}
+                    {part} · {start ? `${questionsLabel(start, ex)} · ` : ""}{ex.title}
                   </p>
-                  <ol>
+                  <ol style={start ? { counterReset: `k ${start - 1}` } : undefined}>
                     {answersOf(ex).map((a, j) => (
                       <li key={j}>{a}</li>
                     ))}

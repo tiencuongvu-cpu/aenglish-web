@@ -245,15 +245,16 @@ export const I7_07: CourseUnit = {
         instruction:
           "What special feature does each area of the market have? Choose the correct letter, A–H. There are more features than areas; two of the features are mentioned but do not belong to any area.",
         items: [
-          { q: "fish and meat hall", options: ["A prices reduced in the final hour", "B home delivery for larger orders", "C free tasting before buying", "D open only in the evening", "E staff who speak several languages", "F clothes made to measure in two days", "G cooking classes", "H fixed prices with no bargaining"], answer: 1 },
-          { q: "fruit and vegetables", options: ["A prices reduced in the final hour", "B home delivery for larger orders", "C free tasting before buying", "D open only in the evening", "E staff who speak several languages", "F clothes made to measure in two days", "G cooking classes", "H fixed prices with no bargaining"], answer: 0 },
-          { q: "dry goods", options: ["A prices reduced in the final hour", "B home delivery for larger orders", "C free tasting before buying", "D open only in the evening", "E staff who speak several languages", "F clothes made to measure in two days", "G cooking classes", "H fixed prices with no bargaining"], answer: 2 },
-          { q: "fabric and tailoring", options: ["A prices reduced in the final hour", "B home delivery for larger orders", "C free tasting before buying", "D open only in the evening", "E staff who speak several languages", "F clothes made to measure in two days", "G cooking classes", "H fixed prices with no bargaining"], answer: 5 },
-          { q: "craft corner", options: ["A prices reduced in the final hour", "B home delivery for larger orders", "C free tasting before buying", "D open only in the evening", "E staff who speak several languages", "F clothes made to measure in two days", "G cooking classes", "H fixed prices with no bargaining"], answer: 7 },
-          { q: "food court", options: ["A prices reduced in the final hour", "B home delivery for larger orders", "C free tasting before buying", "D open only in the evening", "E staff who speak several languages", "F clothes made to measure in two days", "G cooking classes", "H fixed prices with no bargaining"], answer: 6 },
+          { q: "fish and meat hall", options: ["prices reduced in the final hour", "home delivery for larger orders", "free tasting before buying", "open only in the evening", "staff who speak several languages", "clothes made to measure in two days", "cooking classes", "fixed prices with no bargaining"], answer: 1 },
+          { q: "fruit and vegetables", options: ["prices reduced in the final hour", "home delivery for larger orders", "free tasting before buying", "open only in the evening", "staff who speak several languages", "clothes made to measure in two days", "cooking classes", "fixed prices with no bargaining"], answer: 0 },
+          { q: "dry goods", options: ["prices reduced in the final hour", "home delivery for larger orders", "free tasting before buying", "open only in the evening", "staff who speak several languages", "clothes made to measure in two days", "cooking classes", "fixed prices with no bargaining"], answer: 2 },
+          { q: "fabric and tailoring", options: ["prices reduced in the final hour", "home delivery for larger orders", "free tasting before buying", "open only in the evening", "staff who speak several languages", "clothes made to measure in two days", "cooking classes", "fixed prices with no bargaining"], answer: 5 },
+          { q: "craft corner", options: ["prices reduced in the final hour", "home delivery for larger orders", "free tasting before buying", "open only in the evening", "staff who speak several languages", "clothes made to measure in two days", "cooking classes", "fixed prices with no bargaining"], answer: 7 },
+          { q: "food court", options: ["prices reduced in the final hour", "home delivery for larger orders", "free tasting before buying", "open only in the evening", "staff who speak several languages", "clothes made to measure in two days", "cooking classes", "fixed prices with no bargaining"], answer: 6 },
         ],
       },
     ],
+    pause: 5,
   },
 
   pron: {

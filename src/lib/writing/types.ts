@@ -54,7 +54,11 @@ export type LineChart = { kind: "line"; title: string; unit: string; x: string[]
 export type BarChart = { kind: "bar"; title: string; unit: string; categories: string[]; series: Series[]; horizontal?: boolean; yMax?: number; yLabel?: string };
 export type PieChart = { kind: "pie"; title: string; pies: { label: string; slices: { name: string; value: number }[] }[] };
 export type TableVisual = { kind: "table"; title: string; columns: string[]; rows: (string | number)[][]; note?: string };
-export type ProcessVisual = { kind: "process"; title: string; steps: { label: string; note?: string; icon?: string }[]; cycle?: boolean; natural?: boolean };
+/** One stage of a process diagram. `icon` picks the drawing (otherwise chosen from the words); `alt` is a second
+ *  branch that leaves the previous stage at the same point and ends there (e.g. gas and solid after digestion). */
+export type ProcessStep = { label: string; note?: string; icon?: string; alt?: { label: string; note?: string; icon?: string } };
+/** `loop` draws a return arrow from stage `from` back to stage `to` (1-based), e.g. faulty items sent back. */
+export type ProcessVisual = { kind: "process"; title: string; steps: ProcessStep[]; cycle?: boolean; natural?: boolean; loop?: { from: number; to: number; label?: string } };
 /** Map features sit on a 100 x 70 grid. */
 export type MapFeature = {
   type: "building" | "area" | "trees" | "water" | "road" | "path" | "field" | "car" | "sport";

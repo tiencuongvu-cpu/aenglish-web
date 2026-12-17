@@ -8,14 +8,14 @@ export const B2_10: CourseUnit = {
   title: "Moving cities",
   theme: "Transport and urban planning",
   topic: "places",
-  ielts: "Writing Task 1: two different charts in one report; cohesion with reference words and substitution",
+  ielts: "B2 First Writing: essay and report; B2 First Speaking: long turn and collaborative task",
   goals: [
     "read an article about city transport and match headings to paragraphs",
     "use reference words (this, these, it, such) and substitution (one, ones, do so) to avoid repetition",
     "follow a talk about a new bus line and complete notes",
     "link words together in fast, natural speech",
-    "describe a journey you make regularly and say how it could be improved",
-    "write a report on two different charts and an advantages and disadvantages essay",
+    "compare photographs of people travelling to work, and discuss with a partner ideas to reduce traffic in a city (B2 First Speaking)",
+    "write a B2 First essay on banning cars from city centres and a report on how students travel to school",
   ],
 
   warmup: {
@@ -203,7 +203,7 @@ export const B2_10: CourseUnit = {
   listening: {
     title: "Community meeting: the new Green Line",
     context:
-      "You will hear an official from the city transport department talking to residents of Vân Sơn, a new town, about a bus line that opens next month. (IELTS Listening Section 2 style)",
+      "You will hear an official from the city transport department talking to residents of Vân Sơn, a new town, about a bus line that opens next month. (IELTS Listening Part 2 style)",
     speakers: {
       Host: "male, Vietnamese, community centre manager, friendly",
       "Ms Quỳnh": "female, Vietnamese, transport department official, clear and professional",
@@ -284,86 +284,84 @@ export const B2_10: CourseUnit = {
   },
 
   speaking: {
+    exam: "B2 First",
     part1: [
       "How do you usually travel to school or work?",
       "Do you prefer travelling by motorbike or by public transport? Why?",
       "Has transport in your area improved in recent years?",
       "Do you ever walk long distances in your city?",
     ],
-    card: {
-      cue: "Describe a journey that you make regularly.",
-      points: ["where you go and why", "how you travel", "what usually happens on the way"],
-      explain: "and explain how this journey could be improved.",
-    },
-    notes: [
-      "Hà Đông → office near Cát Linh, five days a week",
-      "used to ride motorbike; switched to metro last year",
-      "walk 10 min to station, metro, then short walk",
-      "read or listen to podcasts; crowded at 7.30",
-      "improve: shade on the walk, bike-sharing at stations",
+    pictures: [
+      "Hundreds of motorbikes and cars are stuck in a traffic jam on a wide city road in the rain at rush hour.",
+      "Commuters are getting off a clean, modern metro train at an underground station. Some are holding coffee cups.",
     ],
-    model: {
-      band: "around Band 7",
-      text:
-        "I'd like to talk about my journey to work, which I make five days a week. I live in Hà Đông, and my office is near Cát Linh, so it's about twelve kilometres each way.\n\nUntil last year, I always went by motorbike, but to be honest, it was exhausting. The traffic on Nguyễn Trãi Street in the morning is terrible, and on rainy days I used to arrive at work completely soaked. So when my colleague told me the metro was actually faster, I decided to give it a try, and I've used it ever since.\n\nThese days, I walk about ten minutes to the station, take the metro, and then walk a short distance to my office. The whole journey takes roughly forty minutes, which is about the same as before, but it's much less stressful. On the train I usually read the news or listen to a podcast, so I feel like I'm getting that time back. The only problem is that it's quite crowded at around half past seven, so sometimes I have to stand the whole way.\n\nIf I could improve one thing, it would be the walk at each end. The pavements near my home are narrow and there's almost no shade, so in summer you arrive at the station already hot and sweaty. I think if the city planted more trees and put bike-sharing stations outside each exit, a lot more people would leave their motorbikes at home and do the same as me.",
+    longTurn: {
+      task: "Your photographs show people travelling to work in different ways. Compare the photographs, and say how the people might be feeling about their journey.",
+      question: "How might the people be feeling about their journey?",
+      partner: "How do you usually get to school or work? Do you enjoy it?",
     },
-    part3: [
+    collab: {
+      task: "Here are some ideas for reducing traffic in a city centre, and a question for you to discuss.",
+      question: "How well might these ideas reduce traffic in a city centre?",
+      prompts: ["a charge for driving into the centre", "cheaper bus tickets", "more cycle lanes", "working from home", "fewer car parks"],
+      decide: "Which idea would be most popular with people who live in the city?",
+    },
+    model: {
+      band: "B2 First: a strong answer (Grade A)",
+      text:
+        "Both photographs show people travelling to work, but their journeys look very different. The first shows a huge traffic jam on a city road in the rain, whereas the second shows commuters getting off a modern metro train.\n\nThe people in the traffic jam are probably feeling frustrated and stressed. They can't move, they're getting wet, and they might be late for work. Many of them must do this every day, which makes it even worse.\n\nThe metro passengers, on the other hand, seem quite relaxed. Some of them are holding coffee, so they've probably had time to read or rest during the journey. The metro is also far more reliable, because it doesn't get stuck in traffic.\n\nIf I had to choose, I'd definitely take the metro. The only advantage of the motorbike is that you can go door to door, but that doesn't make up for an hour in the rain.",
+    },
+    part4: [
       "Why do many people in Vietnamese cities still prefer motorbikes to public transport?",
       "Should governments spend more money on roads or on public transport?",
       "How do you think people will travel around cities fifty years from now?",
     ],
     phrases: [
-      "I'd like to talk about …, which I make …",
-      "Until last year, I always …, but to be honest, …",
-      "I decided to give it a try, and I've … ever since.",
-      "The whole journey takes roughly …",
-      "The only problem is that …",
-      "If I could improve one thing, it would be …",
+      "their journeys look very different",
+      "which makes it even worse",
+      "The metro passengers, on the other hand, …",
+      "The only advantage of … is that …",
+      "that doesn't make up for …",
+      "Let's start with this one.",
+      "That would be the most popular one.",
+      "We could both live with that.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (two different charts)",
-        task: 1,
-        prompt:
-          "The pie chart shows how commuters in Ferrington travelled to work in 2025, and the bar chart shows the average time each type of journey took (practice data). Both data sets are given in the table below. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Commuting in Ferrington, 2025: Chart 1 (pie) = share of commuters; Chart 2 (bar) = average journey time",
-          head: ["", "Car", "Bus", "Motorbike", "Bicycle", "Walking"],
-          rows: [
-            ["Chart 1: share of commuters (%)", "34", "26", "22", "10", "8"],
-            ["Chart 2: average journey time (minutes)", "38", "31", "24", "19", "14"],
-          ],
-        },
-        target: "160–190 words",
-        plan: [
-          { role: "Intro", idea: "Say what EACH chart shows", develop: ["the pie chart shows … , while the bar chart compares …"] },
-          { role: "Overview", idea: "Link the two charts", develop: ["car: most popular but slowest", "the less common the mode, the shorter the journey"] },
-          { role: "Body 1", idea: "The three main modes", develop: ["car 34% / 38 min", "bus 26% / 31 min (seven minutes less than car)", "motorbike 22% / 24 min"] },
-          { role: "Body 2", idea: "The two least common modes", develop: ["bicycle 10% / 19 min, walking 8% / 14 min", "walking: less than half the car time"] },
-        ],
-        model:
-          "The pie chart shows how commuters in Ferrington got to work in 2025, while the bar chart compares the average length of time that each type of journey took.\n\nOverall, the car was the most popular way of travelling to work, but it was also the slowest. In fact, the less common a form of transport was, the shorter the average journey.\n\nJust over a third of commuters (34%) drove to work, and their journeys lasted 38 minutes on average. Buses were the second most common choice, used by 26% of workers, and a bus journey took 31 minutes, which was seven minutes less than a car journey. Motorbikes accounted for a slightly smaller share, at 22%, with an average time of only 24 minutes.\n\nCycling and walking were much less popular, at 10% and 8% respectively. However, these were by far the quickest trips. Cyclists spent 19 minutes getting to work, and those who walked needed just 14 minutes, which was less than half the time of the average car journey.",
-        trap: "With two charts, the overview must connect them. Do not write one paragraph about the pie chart and a separate paragraph about the bar chart without ever comparing them.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (advantages and disadvantages)",
+        label: "Writing 1 · B2 First Part 1 (essay)",
         task: 2,
         prompt:
-          "Some cities have banned private cars from their central areas. Do the advantages of this policy outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "260–300 words",
+          "In your English class you have been talking about transport in cities. Now, your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nShould private cars be banned from city centres?\n\nNotes. Write about:",
+        notes: ["pollution and noise", "shops and businesses", "your own idea"],
+        target: "Write your essay in 140–190 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Explain the policy; give your answer", develop: ["only buses, bicycles, deliveries and pedestrians", "benefits are considerably greater"] },
-          { role: "Body 1", idea: "The disadvantages", develop: ["elderly and disabled residents; tradespeople", "shops fear losing customers"] },
-          { role: "Body 2", idea: "Why they can be reduced", develop: ["exceptions; park-and-ride", "pedestrians often spend more"] },
-          { role: "Body 3", idea: "The advantages", develop: ["cleaner air, e.g. Hà Nội", "quieter, safer streets; new public space; habits change"] },
-          { role: "Conclusion", idea: "Repeat the answer", develop: ["inconvenience can be managed → advantages clearly outweigh"] },
+          { role: "Intro", idea: "Yes, if public transport is good", develop: [] },
+          { role: "Note 1", idea: "Pollution and noise", develop: ["cleaner air, quieter streets"] },
+          { role: "Note 2", idea: "Shops", develop: ["owners fear fewer customers; but walkers spend more; footfall rises"] },
+          { role: "Own idea", idea: "People who need cars", develop: ["disabled people, deliveries: exceptions"] },
+          { role: "Conclusion", idea: "Ban, with good buses and exceptions", develop: [] },
         ],
         model:
-          "In recent years, a number of cities have closed their central areas to private cars, allowing only buses, bicycles, delivery vehicles and pedestrians. Although this policy creates some real difficulties, I believe its benefits are considerably greater.\n\nThe main disadvantages affect people who depend on driving. Elderly or disabled residents, for instance, may find it harder to reach shops and clinics in the centre, and tradespeople who carry heavy tools cannot easily switch to a bus. Some businesses also worry that customers who used to drive in will simply go to out-of-town shopping centres instead. These concerns are understandable, and a city that ignores them is likely to face strong opposition.\n\nHowever, most of these problems can be reduced through careful planning. Exceptions can be made for disabled drivers and essential services, and park-and-ride sites on the edge of the city allow drivers to leave their cars and finish the journey by bus. As for shops, the experience of several cities suggests that people on foot tend to spend more time in a car-free street than drivers do on a busy road, so trade often improves rather than declines.\n\nMeanwhile, the advantages are significant and affect everyone. Fewer cars mean cleaner air, which matters greatly in cities such as Hà Nội, where pollution is a serious health risk. Streets become quieter and safer, especially for children, and space once used for parking can be turned into trees, benches and cycle lanes. Over time, a car-free centre can also change people's habits, encouraging them to use public transport for other journeys too.\n\nIn conclusion, while banning cars from city centres may cause inconvenience for some groups, these difficulties can largely be managed. For this reason, I am convinced that the advantages clearly outweigh the disadvantages.",
-        trap: "\"Do the advantages outweigh the disadvantages?\" is a direct question: answer it in the introduction and again in the conclusion. Listing advantages and disadvantages without deciding which are greater will lower your Task Response score.",
+          "Several cities have closed their centres to private cars, and others are considering it. I believe this is a good idea, as long as public transport is reliable.\n\nThe clearest benefit is cleaner, quieter streets. Traffic is the main cause of air pollution in most city centres, and without it, people can walk and sit outside without breathing in fumes.\n\nShop owners often worry that a ban will keep customers away. However, this fear is usually unfounded. Studies of car-free streets show that pedestrians visit shops more often than drivers do, so footfall tends to rise rather than fall.\n\nNevertheless, a ban must not make life impossible for people who really need a car. Disabled people, delivery vans and emergency vehicles should all be allowed in, and these exceptions need to be clear.\n\nIn conclusion, banning private cars from city centres would make them healthier and more pleasant places, provided that good buses and trains are available and those who depend on cars are not forgotten.",
+        trap: "Link paragraphs with reference words (this fear, these exceptions) rather than repeating whole phrases. It is one of the things examiners mean by \"organisation\".",
+      },
+      {
+        label: "Writing 2 · B2 First Part 2 (report)",
+        task: 2,
+        prompt:
+          "The director of your language school wants to know how students travel to the school and whether this could be improved. You have been asked to write a report. In your report, you should describe how students travel to the school, say what problems they have, and recommend how the school could help.\n\nWrite your report.",
+        target: "Write your answer in 140–190 words in an appropriate style.",
+        plan: [
+          { role: "Introduction", idea: "Aim; survey of 50 students", develop: [] },
+          { role: "How students travel", idea: "Numbers in words", develop: ["over half by motorbike, a quarter by bus, the rest walk or cycle"] },
+          { role: "Problems", idea: "What students said", develop: ["motorbike park full; buses unreliable at 6 pm"] },
+          { role: "Recommendations", idea: "Two ideas", develop: ["rent the car park next door", "move evening classes 15 minutes later"] },
+        ],
+        model:
+          "Travelling to school: a report\n\nIntroduction\nThis report describes how students get to the school and suggests some improvements. It is based on a questionnaire completed by fifty students.\n\nHow students travel\nMore than half of the students come by motorbike, and about a quarter take the bus. The rest either walk or cycle, as they live nearby.\n\nProblems\nThe motorbike park is the biggest problem. It is full by half past five, so students who come to evening classes often have to park in the street and pay a fee. Those who come by bus said that it is unreliable in the rush hour, which means they often arrive late.\n\nRecommendations\nThe school could rent part of the car park next door, which is almost empty in the evenings. This would solve the parking problem at a low cost. In addition, starting evening classes fifteen minutes later would help bus users, who would then miss the worst traffic. I believe both changes would make students' journeys much easier.",
       },
     ],
   },
@@ -396,7 +394,7 @@ export const B2_10: CourseUnit = {
     sentences: [
       "Any new system has to compete with that.",
       "Every road we decided not to build gave us room for something better.",
-      "These concerns are understandable, and a city that ignores them is likely to face strong opposition.",
+      "However, this fear is usually unfounded.",
     ],
   },
 
@@ -417,5 +415,5 @@ export const B2_10: CourseUnit = {
   ],
 
   vnTip:
-    "Khi viết xong một bài Task 1 hoặc Task 2, hãy gạch chân mọi chữ \"it\", \"this\", \"they\" và tự hỏi: từ này chỉ đúng danh từ nào? Nếu có hai cách hiểu, thay bằng \"this + danh từ\" (this increase, these changes). Đồng thời, khi nói, hãy nối phụ âm cuối với nguyên âm đầu của từ sau (get on, park and ride) để nghe tự nhiên hơn.",
+    "Khi viết xong một bài luận, báo cáo hay bài báo, hãy gạch chân mọi chữ \"it\", \"this\", \"they\" và tự hỏi: từ này chỉ đúng danh từ nào? Nếu có hai cách hiểu, thay bằng \"this + danh từ\" (this increase, these changes). Đồng thời, khi nói, hãy nối phụ âm cuối với nguyên âm đầu của từ sau (get on, park and ride) để nghe tự nhiên hơn.",
 };

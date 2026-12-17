@@ -6,11 +6,12 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import DoneBadge from "@/components/progress/DoneBadge";
 import { planOf } from "@/lib/course/framework";
-import { courseOfLevel, introHref } from "@/lib/course/catalogue";
+import { courseColor, courseOfLevel, introHref } from "@/lib/course/catalogue";
 import { ALL_LEVELS, courseNameOf, coursePath, IELTS_LEVELS, isIeltsLevel, isLevel, LEVELS, levelItems, levelLabel, unitSlug } from "@/lib/course/online";
 import { coreBookHref } from "@/lib/book/web";
-import CourseProgress from "@/components/course/CourseProgress";
 import { PASS_PCT } from "@/lib/course/certificate";
+import CourseRoadmap from "@/components/course/CourseRoadmap";
+import { courseRoadmap } from "@/lib/course/roadmap";
 
 // No dynamicParams = false: with it, saving site text (revalidatePath of the layout) made these pages 404 until the next deploy. Unknown slugs still get notFound() below.
 export const generateStaticParams = () => ALL_LEVELS.map((l) => ({ level: l.toLowerCase() }));
@@ -31,6 +32,8 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
   const course = courseOfLevel(lv)!;
   // A level's book (web reader + PDF) is listed once all its units are written.
   const hasBook = !ielts || items.every((i) => i.ready);
+  const map = courseRoadmap(lv);
+  const examWord = ["B2", "C1", "C2"].includes(lv) ? "Exam" : "IELTS";
   return (
     <>
       <SiteHeader />
@@ -76,15 +79,15 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
                 ))}
               </div>
             </div>
-            <CourseProgress
-              level={lv}
-              unitSlugs={Array.from({ length: 12 }, (_, i) => unitSlug(`${lv}-${String(i + 1).padStart(2, "0")}`))}
-              testSlug={unitSlug(`${lv}-T`)}
-              pass={PASS_PCT}
-            />
           </div>
         </header>
+        {map && (
+          <div className="container-x pt-12">
+            <CourseRoadmap map={map} accent={courseColor(course).solid} pass={PASS_PCT} />
+          </div>
+        )}
         <section className="container-x py-12">
+          <h2 className="section-title mb-4">All units</h2>
           <ol className="grid gap-4">
             {items.map((i) => {
               const inner = (
@@ -100,7 +103,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
                     <span className="mt-1 block text-sm text-mute">
                       {i.theme}
                       {i.grammar ? ` · ${i.grammar}` : ""}
-                      {i.ielts ? ` · IELTS: ${i.ielts}` : ""}
+                      {i.ielts ? ` · ${examWord}: ${i.ielts}` : ""}
                     </span>
                   </span>
                 </>

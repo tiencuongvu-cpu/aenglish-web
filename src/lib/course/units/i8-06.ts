@@ -50,7 +50,7 @@ export const I8_06: CourseUnit = {
           "Choose the correct letter, A, B or C. These questions ask what the writer implies or suggests, so the answer is not stated in one sentence. Find the relevant lines, decide what they mean together, and reject options that go further than the text (\"entirely\", \"no influence\") or that are true but do not answer the question.",
         items: [
           {
-            q: "1. What does the writer suggest about the popularity of the idea described in paragraph A?",
+            q: "What does the writer suggest about the popularity of the idea described in paragraph A?",
             options: [
               "It was promoted mainly by academic psychologists.",
               "Part of its appeal lies in the simple remedy it seems to offer.",
@@ -59,7 +59,7 @@ export const I8_06: CourseUnit = {
             answer: 1,
           },
           {
-            q: "2. What does paragraph B imply about popular accounts of Varga's study?",
+            q: "What does paragraph B imply about popular accounts of Varga's study?",
             options: [
               "They claimed more than her findings demonstrated.",
               "They misreported how many children took part.",
@@ -68,7 +68,7 @@ export const I8_06: CourseUnit = {
             answer: 0,
           },
           {
-            q: "3. Why does the writer mention a child concluding that the task \"was not worth the effort\"?",
+            q: "Why does the writer mention a child concluding that the task \"was not worth the effort\"?",
             options: [
               "to criticise children who give up too easily",
               "to explain why Varga chose a puzzle that could not be solved",
@@ -77,7 +77,7 @@ export const I8_06: CourseUnit = {
             answer: 2,
           },
           {
-            q: "4. What does Châu's experiment suggest?",
+            q: "What does Châu's experiment suggest?",
             options: [
               "Children in different countries persist for very different lengths of time.",
               "A child's persistence can be affected by a recent experience of an adult.",
@@ -86,7 +86,7 @@ export const I8_06: CourseUnit = {
             answer: 1,
           },
           {
-            q: "5. What does Okafor imply about the theory of a limited reserve of willpower?",
+            q: "What does Okafor imply about the theory of a limited reserve of willpower?",
             options: [
               "It may mistake a fall in willingness for a fall in ability.",
               "It explains why people become tired after physical exercise.",
@@ -101,10 +101,10 @@ export const I8_06: CourseUnit = {
         title: "IELTS Reading: Matching features",
         instruction: "Match each statement with the correct person: A Elsa Varga, B Phạm Minh Châu, C Daniel Okafor, D Ruth Adler. NB You may use any letter more than once.",
         items: [
-          { q: "6. warned that the link she had found was weaker than others suggested", options: ["A Elsa Varga", "B Phạm Minh Châu", "C Daniel Okafor", "D Ruth Adler"], answer: 0 },
-          { q: "7. argues that telling people to try harder can make them blame themselves", options: ["A Elsa Varga", "B Phạm Minh Châu", "C Daniel Okafor", "D Ruth Adler"], answer: 3 },
-          { q: "8. believes that the skill of organising one's surroundings is easier to develop than character", options: ["A Elsa Varga", "B Phạm Minh Châu", "C Daniel Okafor", "D Ruth Adler"], answer: 2 },
-          { q: "9. claims that researchers wrongly assumed the test setting had no effect on behaviour", options: ["A Elsa Varga", "B Phạm Minh Châu", "C Daniel Okafor", "D Ruth Adler"], answer: 1 },
+          { q: "warned that the link she had found was weaker than others suggested", options: ["Elsa Varga", "Phạm Minh Châu", "Daniel Okafor", "Ruth Adler"], answer: 0 },
+          { q: "argues that telling people to try harder can make them blame themselves", options: ["Elsa Varga", "Phạm Minh Châu", "Daniel Okafor", "Ruth Adler"], answer: 3 },
+          { q: "believes that the skill of organising one's surroundings is easier to develop than character", options: ["Elsa Varga", "Phạm Minh Châu", "Daniel Okafor", "Ruth Adler"], answer: 2 },
+          { q: "claims that researchers wrongly assumed the test setting had no effect on behaviour", options: ["Elsa Varga", "Phạm Minh Châu", "Daniel Okafor", "Ruth Adler"], answer: 1 },
         ],
       },
       {
@@ -279,10 +279,11 @@ export const I8_06: CourseUnit = {
         title: "IELTS Listening Part 3: Multiple choice",
         instruction: "Choose the correct letter, A, B or C. In Part 3 the right answer is often what the speakers finally agree on, not the first thing they say.",
         items: [
-          { q: "1. What surprised the students most about their results?", options: ["the number of students who replied", "that the worst procrastinators were not lazy", "that most replies arrived on the last day"], answer: 1 },
-          { q: "2. Which factor was most strongly linked to procrastination?", options: ["being impulsive", "the reason for choosing a degree", "a low belief in one's own ability"], answer: 2 },
-          { q: "3. What does Dr Harris warn the students about?", options: ["claiming a cause from correlational data", "the small size of their sample", "the wording of their survey questions"], answer: 0 },
-          { q: "4. What does Dr Harris suggest they do with the literature review?", options: ["add more studies of young children", "cut most of the material on delayed gratification", "move it to the end of the report"], answer: 1 },
+          { q: "How many responses did the students receive?", options: ["100", "214", "240"], answer: 1 },
+          { q: "When did most of the responses arrive?", options: ["in the first week", "after a reminder from the tutor", "on the last day"], answer: 2 },
+          { q: "What surprised the students most about their results?", options: ["the number of students who replied", "that the worst procrastinators were not lazy", "that few students admitted to procrastinating"], answer: 1 },
+          { q: "Which factor was most strongly linked to procrastination?", options: ["being impulsive", "the reason for choosing a degree", "a low belief in one's own ability"], answer: 2 },
+          { q: "What does Dr Harris warn the students about?", options: ["claiming a cause from correlational data", "the small size of their sample", "the wording of their survey questions"], answer: 0 },
         ],
       },
       {
@@ -290,22 +291,22 @@ export const I8_06: CourseUnit = {
         title: "IELTS Listening Part 3: Matching",
         instruction: "What comment is made about each intervention? Choose the correct letter, A–E. There are more options than you need.",
         items: [
-          { q: "5. deadline-setting", options: ["A works only if others set the limits", "B costs nothing and needs one workshop", "C seemed unlikely to one student at first", "D has been tested only on children", "E tends to increase anxiety"], answer: 0 },
-          { q: "6. implementation intentions", options: ["A works only if others set the limits", "B costs nothing and needs one workshop", "C seemed unlikely to one student at first", "D has been tested only on children", "E tends to increase anxiety"], answer: 1 },
-          { q: "7. self-compassion", options: ["A works only if others set the limits", "B costs nothing and needs one workshop", "C seemed unlikely to one student at first", "D has been tested only on children", "E tends to increase anxiety"], answer: 2 },
+          { q: "deadline-setting", options: ["works only if others set the limits", "costs nothing and needs one workshop", "seemed unlikely to one student at first", "has been tested only on children", "tends to increase anxiety"], answer: 0 },
+          { q: "implementation intentions", options: ["works only if others set the limits", "costs nothing and needs one workshop", "seemed unlikely to one student at first", "has been tested only on children", "tends to increase anxiety"], answer: 1 },
+          { q: "self-compassion", options: ["works only if others set the limits", "costs nothing and needs one workshop", "seemed unlikely to one student at first", "has been tested only on children", "tends to increase anxiety"], answer: 2 },
         ],
       },
       {
-        kind: "gaps",
-        title: "IELTS Listening Part 3: Note completion",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        kind: "choice",
+        title: "IELTS Listening Part 3: Multiple choice",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
-          "Number of survey responses: [[214|two hundred and fourteen]]",
-          "Literature review: reduce to one [[paragraph]]",
-          "Deadline for the full draft: the [[twentieth|20th]]",
+          { q: "What does Dr Harris suggest they do with the literature review?", options: ["add more studies of young children", "cut most of the material on delayed gratification", "move it to the end of the report"], answer: 1 },
+          { q: "When is the full draft due?", options: ["the twentieth", "the twenty-seventh", "the end of the month"], answer: 0 },
         ],
       },
     ],
+    pause: 11,
   },
 
   pron: {

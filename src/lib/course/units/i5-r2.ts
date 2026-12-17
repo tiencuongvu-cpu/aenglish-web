@@ -23,7 +23,7 @@ export const I5_R2: CourseCheck = {
     tasks: [
       {
         kind: "tfng",
-        title: "Questions 1–5: Yes / No / Not Given",
+        title: "Yes / No / Not Given",
         instruction:
           "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if it contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this. These questions ask about the writer's opinions, so look for words such as \"in my view\", \"I suspect\" and \"yet\".",
         items: [
@@ -36,19 +36,19 @@ export const I5_R2: CourseCheck = {
       },
       {
         kind: "choice",
-        title: "Questions 6–9: Matching features",
+        title: "Matching features",
         instruction:
           "Match each statement with the correct person, A–D. You may use any letter more than once. First, underline every person's name in the passage; the statements paraphrase what each person says or believes, so match the meaning, not the words.",
         items: [
-          { q: "The explanations given to visitors are more important than the items themselves.", options: ["A Lại Văn Tình", "B Nguyễn Thị Lựu", "C Hồ Minh Châu", "D Lại Quốc An"], answer: 1 },
-          { q: "The collection needs to be kept somewhere with controlled conditions.", options: ["A Lại Văn Tình", "B Nguyễn Thị Lựu", "C Hồ Minh Châu", "D Lại Quốc An"], answer: 2 },
-          { q: "A new source of power could help to protect the objects at low cost.", options: ["A Lại Văn Tình", "B Nguyễn Thị Lựu", "C Hồ Minh Châu", "D Lại Quốc An"], answer: 3 },
-          { q: "Moving the museum would take away what makes it special.", options: ["A Lại Văn Tình", "B Nguyễn Thị Lựu", "C Hồ Minh Châu", "D Lại Quốc An"], answer: 0 },
+          { q: "The explanations given to visitors are more important than the items themselves.", options: ["Lại Văn Tình", "Nguyễn Thị Lựu", "Hồ Minh Châu", "Lại Quốc An"], answer: 1 },
+          { q: "The collection needs to be kept somewhere with controlled conditions.", options: ["Lại Văn Tình", "Nguyễn Thị Lựu", "Hồ Minh Châu", "Lại Quốc An"], answer: 2 },
+          { q: "A new source of power could help to protect the objects at low cost.", options: ["Lại Văn Tình", "Nguyễn Thị Lựu", "Hồ Minh Châu", "Lại Quốc An"], answer: 3 },
+          { q: "Moving the museum would take away what makes it special.", options: ["Lại Văn Tình", "Nguyễn Thị Lựu", "Hồ Minh Châu", "Lại Quốc An"], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Questions 10–12: Summary completion",
+        title: "Summary completion",
         instruction:
           "Complete the summary of paragraph D. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer. Decide first what kind of word each gap needs, then copy it exactly as it is written in the passage.",
         items: [

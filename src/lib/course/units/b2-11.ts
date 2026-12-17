@@ -8,14 +8,14 @@ export const B2_11: CourseUnit = {
   title: "Generations",
   theme: "Family and ageing",
   topic: "society",
-  ielts: "Speaking Part 2: fluency strategies for the long turn; Reading: matching information",
+  ielts: "B2 First Writing: essay and article; B2 First Speaking: long turn and collaborative task; IELTS Reading: matching information",
   goals: [
     "read a feature article about three generations of a family and find which paragraph contains specific information",
     "use verbs such as remember, forget, stop, try, mean and regret with -ing or a to-infinitive, and explain the change in meaning",
     "follow a speaking lesson and note down strategies for speaking fluently",
     "use natural fillers and pause in the right places when you speak",
-    "speak for two minutes about an older person without stopping, using fluency strategies",
-    "write a report on a line graph with projections and an essay on a positive or negative development",
+    "compare photographs of older people's lives without long pauses, using fluency strategies, and discuss with a partner what older people need (B2 First Speaking)",
+    "write a B2 First essay on where older people should live and an article about the best advice you ever got",
   ],
 
   warmup: {
@@ -184,7 +184,7 @@ export const B2_11: CourseUnit = {
   listening: {
     title: "Speaking class: keeping going in Part 2",
     context:
-      "You will hear an IELTS teacher, Ms Harper, with two students, Huy and Thảo. Huy practises a Part 2 long turn, and Ms Harper gives advice on fluency. (IELTS Listening Section 3 style)",
+      "You will hear an IELTS teacher, Ms Harper, with two students, Huy and Thảo. Huy practises a Part 2 long turn, and Ms Harper gives advice on fluency. (IELTS Listening Part 3 style)",
     speakers: {
       "Ms Harper": "female, British, experienced IELTS teacher, warm and direct",
       Huy: "male, Vietnamese, student, nervous at first",
@@ -269,88 +269,85 @@ export const B2_11: CourseUnit = {
   },
 
   speaking: {
+    exam: "B2 First",
     part1: [
       "Do you live with your family at the moment?",
       "How often do you see your grandparents or other older relatives?",
       "What do you usually do together as a family?",
       "Do you think families spend enough time together these days?",
     ],
-    card: {
-      cue: "Describe an older person in your family who taught you something important.",
-      points: ["who the person is", "what they taught you", "how they taught it"],
-      explain: "and explain why it was important to you.",
-    },
-    notes: [
-      "grandmother (mother's side), 76, Nam Định",
-      "taught: cooking → really patience",
-      "summers aged 10; clay stove; burnt the rice",
-      "no lessons: watch, mistakes, try again",
-      "now: remember her before exams; I cook for her",
+    pictures: [
+      "Three generations of a family are eating dinner together at a crowded table in a small flat.",
+      "An elderly woman is living on her own. She is talking to her grandson on a video call on a tablet in her tidy living room.",
     ],
-    model: {
-      band: "around Band 7",
-      text:
-        "OK, so I'd like to talk about my grandmother on my mother's side, who's seventy-six now and lives in Nam Định. She's the person who taught me how to cook, and, well, more importantly, how to be patient.\n\nWhen I was about ten, I used to spend every summer holiday at her house. She had a small kitchen with, um, what do you call it, a clay stove that burns wood, and every morning she let me help her make breakfast. At first, I just wanted to finish quickly so I could go out and play. I remember trying to make the fire bigger so the rice would cook faster, and of course I burnt the whole pot. I thought she'd be angry, but she just laughed and said, \"Good food doesn't like to be rushed.\"\n\nSo how did she teach me? I mean, she never really gave lessons. She just let me watch, make mistakes and try again. Actually, that's probably why I remember it so well, because I learnt everything by doing it myself.\n\nWhy was it important? Well, let me think. I'm quite an impatient person by nature, and to be honest I still am sometimes. But whenever I'm stressed, for example before an exam, I remember standing next to her in that hot little kitchen, waiting for the rice. It reminds me that some things simply take time. She's quite elderly now and can't cook much any more, so these days I cook for her when I visit, and I like to think she's proud of me.",
+    longTurn: {
+      task: "Your photographs show older people living in different situations. Compare the photographs, and say what might be good and difficult about each situation.",
+      question: "What might be good and difficult about each situation?",
+      partner: "Would you like to live with your grandparents? Why or why not?",
     },
-    part3: [
+    collab: {
+      task: "Here are some things that can help older people to have a good life, and a question for you to discuss.",
+      question: "How important are these things for older people to have a good life?",
+      prompts: ["living near family", "staying active", "having friends of the same age", "learning new skills", "feeling useful"],
+      decide: "Which one is the most important?",
+    },
+    model: {
+      band: "B2 First: a strong answer (Grade A)",
+      text:
+        "In both photographs, we can see older people, but their situations are quite different. In the first, a grandfather is having dinner with his whole family, while in the second, an elderly woman who lives alone is talking to her grandson on a video call.\n\nThe good thing about the first situation is that the grandfather never feels lonely, and he can help with the children. On the other hand, the flat looks very crowded, so there's probably not much privacy for anyone.\n\nThe woman in the second picture seems happy and independent. Her home is tidy and calm, and she can still keep in touch with her family. The difficult part might come if she falls ill, because there's nobody there to help her. I'd also imagine that a video call isn't the same as a hug.\n\nI remember visiting my own grandmother every Sunday, and I think that regular visits matter more than where people live.",
+    },
+    part4: [
       "What can young people learn from older people?",
       "Is it better for older people to live with their families or independently?",
       "How has the role of grandparents changed in your country?",
     ],
     phrases: [
-      "Well, more importantly, …",
-      "what do you call it, …",
-      "I remember … -ing …",
-      "I mean, …",
-      "Well, let me think.",
-      "Actually, that's probably why …",
+      "The good thing about … is that …",
+      "there's probably not much privacy",
+      "The difficult part might come if …",
+      "I remember visiting …",
+      "I'd never stop to think about …",
+      "Don't forget that …",
+      "I'd agree with you there.",
+      "It's between … and …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (line graph with projections)",
-        task: 1,
-        prompt:
-          "The graph below shows the percentage of the population aged 65 and over in three countries in 1990 and 2010, with projections for 2030 and 2050 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Population aged 65 and over (% of total population)",
-          head: ["Year", "Eastland", "Northia", "Southmere"],
-          rows: [
-            ["1990", "6", "12", "4"],
-            ["2010", "8", "16", "5"],
-            ["2030 (projected)", "14", "22", "7"],
-            ["2050 (projected)", "22", "27", "10"],
-          ],
-        },
-        target: "160–190 words",
-        plan: [
-          { role: "Intro", idea: "Paraphrase; mention the projections", develop: ["percentage of the population aged 65 and over → proportion of people aged 65 or older"] },
-          { role: "Overview", idea: "All rise; Northia oldest, Southmere youngest; Eastland fastest", develop: ["is expected to / is projected to for the future"] },
-          { role: "Body 1", idea: "The past: 1990 and 2010", develop: ["Northia 12 → 16 (twice Eastland, three times Southmere in 1990)", "Eastland 6 → 8, Southmere 4 → 5"] },
-          { role: "Body 2", idea: "The projections: 2030 and 2050", develop: ["Eastland 14 → 22 (almost triple from 2010)", "gap with Northia: 8 points → 5 points", "Southmere doubles to 10"] },
-        ],
-        model:
-          "The graph shows the proportion of people aged 65 or older in Eastland, Northia and Southmere in 1990 and 2010, together with projections for 2030 and 2050.\n\nOverall, the share of older people rose in all three countries and is expected to keep rising. Northia had the oldest population throughout the period, while Southmere had the youngest, but the fastest growth is predicted for Eastland.\n\nIn 1990, 12% of Northia's population were aged 65 or over, twice the figure for Eastland (6%) and three times that for Southmere (4%). By 2010, these figures had increased to 16%, 8% and 5% respectively.\n\nThe projections suggest much sharper growth in the following decades. Eastland's figure is expected to reach 14% by 2030 and 22% by 2050, almost three times its 2010 level. As a result, the gap between Eastland and Northia, which is predicted to reach 27%, will narrow from eight percentage points to just five. Southmere is likely to remain the youngest of the three, although its proportion of older people is projected to double, from 5% to 10%.",
-        trap: "Past figures need past tenses (rose, had increased by 2010). Projections need future forms: is expected to, is predicted to, is likely to, will. Do not describe a projection as if it has already happened.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (positive or negative development)",
+        label: "Writing 1 · B2 First Part 1 (essay)",
         task: 2,
         prompt:
-          "In many countries, more and more older people live alone rather than with their children or other relatives. Is this a positive or a negative development? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "260–300 words",
+          "In your English class you have been talking about families. Now, your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nIs it better for older people to live with their children than on their own?\n\nNotes. Write about:",
+        notes: ["loneliness and support", "independence and privacy", "your own idea"],
+        target: "Write your essay in 140–190 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase; clear answer", develop: ["some benefits, but mainly negative unless families stay connected"] },
-          { role: "Body 1", idea: "Positive side", develop: ["independence; less tension at home", "a sign of better pensions and healthcare"] },
-          { role: "Body 2", idea: "Negative side (stronger)", develop: ["loneliness → poorer health; nobody notices a fall", "children miss grandparents' stories and patience"] },
-          { role: "Body 3", idea: "What really matters", develop: ["regular contact: same neighbourhood, weekly visits, daily calls"] },
-          { role: "Conclusion", idea: "Repeat the answer", develop: ["largely negative because of isolation; families should stay close"] },
+          { role: "Intro", idea: "It depends on health; living close by may be best", develop: [] },
+          { role: "Note 1", idea: "Loneliness and support", develop: ["company, help if ill; grandchildren benefit"] },
+          { role: "Note 2", idea: "Independence and privacy", develop: ["own routine; no arguments about small things"] },
+          { role: "Own idea", idea: "Living close by", develop: ["the same street or building: both benefits"] },
+          { role: "Conclusion", idea: "Living near, not necessarily together", develop: [] },
         ],
         model:
-          "In many countries, it is becoming increasingly common for older people to live on their own instead of with their children. In my view, this trend has some clear benefits, but overall it is a negative development unless families make an effort to stay connected.\n\nThere are certainly positive aspects. Many older people value their independence and prefer to organise their days in their own way, without having to fit in with a busy family. Living separately can also reduce the tension that arises when three generations share a small home. Moreover, the fact that older people can afford to live alone often reflects better pensions and healthcare, which is a sign of progress.\n\nHowever, the disadvantages seem more serious to me. The greatest risk is loneliness, which is linked to poorer physical and mental health. An older person who lives alone may go for days without a proper conversation, and if they fall or become ill, nobody may notice for some time. The younger generation also loses out. Children who grow up without regular contact with their grandparents miss the chance to hear family stories and to learn patience from people with a lifetime of experience.\n\nThis does not mean that every family must live under one roof. What matters is regular contact. Living in the same neighbourhood, visiting every weekend or simply making a daily phone call can give older people many of the benefits of a shared home while protecting their independence.\n\nIn conclusion, although living alone gives older people more freedom, I believe it is largely a negative development, because it too often leads to isolation. Families should therefore try to stay close, even if they do not share a house.",
-        trap: "\"Is this positive or negative?\" asks for your judgement. You may mention both sides, but make it clear which side is stronger for you, and keep the same answer from the introduction to the conclusion.",
+          "In my grandparents' generation, it was normal for older people to live with their children. Today, more and more of them live alone. In my view, neither option is always better; what matters most is being close.\n\nLiving with family has clear advantages. Older people are less likely to feel lonely, and if they become ill, someone is there to help them immediately. Grandchildren also benefit from their stories and experience.\n\nOn the other hand, many older people want to keep their independence. They have their own routine, and they may not enjoy sharing a kitchen or a television with three generations. Small arguments can easily become big ones in a crowded home.\n\nPerhaps the best solution is for families to live near each other, in the same street or even the same building. That way, older people can keep their privacy, but their children can still drop in every day.\n\nIn conclusion, I believe living close to family is better than living either together or far apart.",
+        trap: "\"Neither option is always better\" is a real point of view, but only if you explain what you would choose instead. An essay that ends with \"it depends\" and nothing more has no conclusion.",
+      },
+      {
+        label: "Writing 2 · B2 First Part 2 (article)",
+        task: 2,
+        prompt:
+          "You see this announcement in an English-language magazine.\n\nArticles wanted: The best advice I ever got\nTell us about a piece of advice an older person gave you. Who gave it to you, what did they say, and how has it helped you?\n\nWrite your article.",
+        target: "Write your answer in 140–190 words in an appropriate style.",
+        plan: [
+          { role: "Title", idea: "The advice itself", develop: ["\"Stop to look\""] },
+          { role: "Who", idea: "Grandmother, the market", develop: [] },
+          { role: "The advice", idea: "Verb + -ing / to-infinitive", develop: ["stop to look before you decide; try asking"] },
+          { role: "How it helped", idea: "Choosing a university", develop: [] },
+          { role: "Ending", idea: "Advice for the reader", develop: [] },
+        ],
+        model:
+          "\"Stop to look\"\n\nMy grandmother never went to university, but she was the wisest person I have ever known. When I was ten, she used to take me to the market with her every Saturday, and that is where she gave me the best advice I have ever had.\n\nI remember watching her buy mangoes. While other customers grabbed the first ones they saw, she always stopped to look at every stall before she decided. \"If you stop to look,\" she told me, \"you will never regret what you choose.\"\n\nAt the time, I thought she was just talking about fruit. Years later, though, when I was trying to choose a university, I remembered her words. Instead of applying to the most famous one, I visited four, talked to students and compared the courses. I am now studying at the smallest of them, and I love it.\n\nSo, next time you have an important decision to make, try doing what she did. Stop to look.",
       },
     ],
   },
@@ -383,7 +380,7 @@ export const B2_11: CourseUnit = {
     sentences: [
       "What they regret losing is not the shared house but the shared time.",
       "Children who spend time with older people tend to be more patient and less afraid of getting old.",
-      "It reminds me that some things simply take time.",
+      "I remember watching her buy mangoes.",
     ],
   },
 

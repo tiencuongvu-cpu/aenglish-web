@@ -10,7 +10,7 @@ export const I7_TEST: CourseCheck = {
   title: "End-of-course test",
   covers: "Units 1–12",
   intro:
-    "This test covers all twelve units of the Band 7–8 course. Allow about 1 hour 25 minutes for the written part: Reading 20 minutes, language 25 minutes and Writing 40 minutes, followed by a speaking test of 11–14 minutes with your teacher. Work without a dictionary or your notes. The reading is at the level of IELTS Academic Passage 3, with 13 questions of three types; the writing and speaking are marked with the four IELTS criteria, so your result gives a rough guide to your band score. Aim for at least 10 of 13 in the reading and 75% in the language section before you sit the real test.",
+    "This test covers all twelve units of the Band 7–8 course. Allow about 1 hour 25 minutes for the written part: Reading 20 minutes, language 25 minutes and Writing 40 minutes, followed by a speaking test of 11–14 minutes with your teacher. Work without a dictionary or your notes. The reading is at the level of Academic IELTS Passage 3, with 13 questions of three types; the writing and speaking are marked with the four IELTS criteria, so your result gives a rough guide to your band score. Aim for at least 10 of 13 in the reading and 75% in the language section before you sit the real test.",
 
   reading: {
     title: "Learning at fifty",
@@ -27,7 +27,7 @@ export const I7_TEST: CourseCheck = {
     tasks: [
       {
         kind: "headings",
-        title: "Questions 1–5: Matching headings",
+        title: "Matching headings",
         instruction:
           "Choose the correct heading for paragraphs B–F from the list of headings. There are more headings than paragraphs. Decide the main idea of each paragraph before you look at the list, and be careful with headings that repeat a word from the paragraph but change its meaning.",
         headings: [
@@ -50,7 +50,7 @@ export const I7_TEST: CourseCheck = {
       },
       {
         kind: "tfng",
-        title: "Questions 6–9: Yes / No / Not Given",
+        title: "Yes / No / Not Given",
         instruction:
           "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN. The writer's own views are mainly in paragraphs A, G and H; what Dr Châu or her critics say is not automatically the writer's view.",
         items: [
@@ -62,7 +62,7 @@ export const I7_TEST: CourseCheck = {
       },
       {
         kind: "choice",
-        title: "Questions 10–13: Summary completion with a word list",
+        title: "Summary completion with a word list",
         instruction:
           "Complete the summary of paragraphs C–E using the list of words: evening, confidence, considerably, salary, workplace, productivity, marginally, supervision, volunteers. Choose ONE word for each gap. There are more words than gaps, and some words in the list appear in the passage but answer a different question, so check the exact meaning of each sentence.",
         items: [

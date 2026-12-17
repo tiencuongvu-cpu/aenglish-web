@@ -8,14 +8,14 @@ export const B2_01: CourseUnit = {
   title: "Who are you?",
   theme: "Identity",
   topic: "society",
-  ielts: "Speaking Part 2: describe a person; narrative tenses in a personal story",
+  ielts: "B2 First Writing: essay and article; B2 First Speaking: long turn and collaborative task",
   goals: [
     "read a personal story and follow the order of past events",
     "use the past simple, past continuous and past perfect to tell a story clearly",
     "understand a podcast in which two people describe someone who shaped them",
     "say the weak form of had in fluent speech",
-    "describe a person who influenced you for two minutes in IELTS Speaking Part 2",
-    "write a Task 1 report on survey data and a Task 2 opinion essay about character",
+    "compare photographs of young people learning about themselves, and discuss with a partner what shapes who we become (B2 First Speaking)",
+    "write a B2 First essay on what makes us who we are and an article about a person who changed your life",
   ],
 
   warmup: {
@@ -280,88 +280,85 @@ export const B2_01: CourseUnit = {
   },
 
   speaking: {
+    exam: "B2 First",
     part1: [
       "How would your friends describe you?",
       "Have you changed much since you were a teenager?",
       "Who do you spend most of your free time with?",
       "Do you prefer to spend time alone or with other people? Why?",
     ],
-    card: {
-      cue: "Describe a person who has had an important influence on your life.",
-      points: ["who this person is", "how you know them", "what they did or said that influenced you"],
-      explain: "and explain why this influence was important to you.",
-    },
-    notes: [
-      "Ms Hạnh, Year 10 English teacher, Thái Bình",
-      "very shy, froze in first speaking test, lowest mark",
-      "10 minutes after class, 2 months, recorded me, listened back on Fridays",
-      "debate competition: practised for weeks, came second in province",
-      "why: changed how I saw myself, now want to teach",
+    pictures: [
+      "A teenager is helping her grandfather in his small bicycle repair shop. They are both laughing, and her hands are covered in oil.",
+      "A group of students are on a school trip in the mountains. They are pointing at a map together, and one of them is holding a compass.",
     ],
-    model: {
-      band: "around Band 7",
-      text:
-        "I'd like to talk about my English teacher in Year 10, Ms Hạnh, who taught at my high school in Thái Bình. To be honest, she's probably the main reason I'm sitting here doing this test.\n\nWhen I first met her, I was an extremely shy student. I could read and write English quite well, but I'd never really spoken it in front of anyone. In our first speaking test, I was so nervous that I just stopped in the middle of a sentence, and I got the lowest mark in the class. I remember thinking that maybe languages just weren't for me.\n\nWhat made the difference was that she didn't give up on me. For about two months, she asked me to stay after class for ten minutes every day, and we just chatted about anything, like films or food. She recorded me on her phone, and every Friday we listened back together, which was quite embarrassing at first, but it really helped me to notice my mistakes.\n\nThen, near the end of the year, she persuaded me to join a debate competition. We'd been practising for weeks, and although I was shaking on the day, our team came second in the province.\n\nThe reason her influence was so important is that she changed how I saw myself. I'd always thought of myself as a quiet person who couldn't speak in public, but she showed me that confidence is something you can build step by step. Actually, that's why I'm now thinking about becoming a teacher myself.",
+    longTurn: {
+      task: "Your photographs show young people learning in different situations. Compare the photographs, and say what the young people might be learning about themselves in these situations.",
+      question: "What might the young people be learning about themselves in these situations?",
+      partner: "Which situation would you prefer to learn in? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some things that can shape the kind of person we become, and a question for you to discuss.",
+      question: "How much can these things shape the kind of person we become?",
+      prompts: ["parents and family", "friends at school", "the place we grow up in", "a difficult experience", "the books and films we love"],
+      decide: "Which two have the biggest effect on who we become?",
+    },
+    model: {
+      band: "B2 First: a strong answer (Grade A)",
+      text:
+        "Both photographs show young people learning outside a classroom, but in very different settings. In the first one, a girl is working in what looks like her grandfather's bike shop, whereas the second shows a group of students on a school trip in the mountains.\n\nIn the first picture, I think the girl might be discovering that she's good with her hands. Maybe she had never repaired anything before she started helping him, and now she realises she enjoys it. She's probably also learning to be patient, because fixing a bike can take a long time.\n\nThe students in the second picture seem to be lost, or at least they're trying to decide which way to go. So they might be learning how to work as a team and how to stay calm when things go wrong. I imagine one of them is finding out that he's a natural leader.\n\nPersonally, I think the girl is learning more about herself, because she's doing something real.",
+    },
+    part4: [
       "Do you think children are influenced more by their parents or by their friends?",
       "How has the internet changed the people young people look up to?",
       "Is it possible for an adult to change their personality? Why or why not?",
     ],
     phrases: [
-      "I'd like to talk about …",
-      "When I first met her, …",
-      "I'd never really … before.",
-      "What made the difference was that …",
-      "The reason … was so important is that …",
-      "She changed how I saw myself.",
+      "Both photographs show …, but …",
+      "In the first one …, whereas the second …",
+      "She might be discovering that …",
+      "It looks as if …",
+      "Maybe she had never … before",
+      "What do you think about …?",
+      "I see what you mean, but …",
+      "So, shall we decide on …?",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the results of a survey in which adults in three age groups were asked which one thing mattered most to their sense of identity (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "What matters most to my sense of identity? (% of each age group)",
-          head: ["Answer", "Aged 18–30", "Aged 31–50", "Aged 51 and over"],
-          rows: [
-            ["Family", "30", "42", "51"],
-            ["Work or studies", "28", "31", "14"],
-            ["Hometown", "9", "12", "22"],
-            ["Friends", "21", "9", "7"],
-            ["Hobbies and interests", "12", "6", "6"],
-          ],
-        },
-        target: "160–190 words (at least 150 in the test)",
-        plan: [
-          { role: "Intro", idea: "Say what the table shows, in your own words", develop: ["shows the results of a survey → adults were asked what mattered most"] },
-          { role: "Overview", idea: "The two big patterns", develop: ["family: top answer in every group, grows with age", "friends and hobbies: far more important to young adults"] },
-          { role: "Body 1", idea: "What rises with age", develop: ["family 30 → 42 → 51", "hometown 9 → 22"] },
-          { role: "Body 2", idea: "What falls with age", develop: ["work or studies 28 and 31, then 14", "friends 21 → 7; hobbies 12 → 6"] },
-        ],
-        model:
-          "The table shows the results of a survey in which adults from three age groups were asked what mattered most to their sense of identity.\n\nOverall, family was the most common answer in every age group, and its importance grew with age. By contrast, friends and hobbies were chosen far more often by young adults than by older people.\n\nFamily was named by 30% of those aged 18 to 30, and this figure rose to 42% among people aged 31 to 50 and to just over half (51%) of those aged 51 and over. A similar pattern can be seen for hometown, which was selected by only 9% of the youngest group but by 22% of the oldest.\n\nWork or studies was the second most popular answer in the two younger groups, at 28% and 31%, but it fell sharply to 14% among the over-50s. Friends were chosen by 21% of the youngest adults, three times the proportion of the oldest group (7%). Finally, hobbies and interests were the least important factor for adults over 30, at just 6%, compared with 12% of the youngest respondents.",
-        trap: "Do not describe every number in order. Group the answers that rise with age and the answers that fall, and keep the past simple for a survey that has finished: \"was named\", \"rose\", \"fell\".",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (opinion)",
+        label: "Writing 1 · B2 First Part 1 (essay)",
         task: 2,
         prompt:
-          "A person's character is mostly decided by the way they were brought up as a child. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "260–300 words (at least 250 in the test)",
+          "In your English class you have been talking about what makes us the people we are. Now, your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nIs a person's character mostly shaped by their family?\n\nNotes. Write about:",
+        notes: ["what children learn from their parents", "the influence of friends and teachers", "your own idea"],
+        target: "Write your essay in 140–190 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase the statement; give a clear position", develop: ["partly agree: upbringing is a strong starting point, but adult life also changes us"] },
-          { role: "Body 1", idea: "Why upbringing matters", develop: ["children copy adults: honesty, hard work", "how a family deals with problems becomes our habit"] },
-          { role: "Body 2", idea: "The limits: adult experience", develop: ["leaving home, work, another culture", "example: a shy friend who changed after working in a hotel"] },
-          { role: "Conclusion", idea: "Repeat the position in new words", develop: ["upbringing = starting point; people can and do change"] },
+          { role: "Intro", idea: "Turn the question round and say where you stand", develop: ["family matters most, but it is not the whole story"] },
+          { role: "Note 1", idea: "What children learn from their parents", develop: ["habits and values: working hard, being honest", "example: a child who sees a parent read every evening"] },
+          { role: "Note 2", idea: "Friends and teachers", develop: ["teenagers copy friends more than parents", "one good teacher can change how a student sees themselves"] },
+          { role: "Own idea", idea: "Experiences we choose ourselves", develop: ["travel, a first job, a mistake we learn from"] },
+          { role: "Conclusion", idea: "Answer the question clearly", develop: ["family lays the foundation; the rest is built later"] },
         ],
         model:
-          "It is often said that the kind of person we become is decided in childhood. While I accept that upbringing has a powerful effect on our character, I do not believe that it decides everything, because experiences in adult life can also change us in important ways.\n\nOn the one hand, the way we are raised clearly shapes many of our basic habits and values. Children learn by copying the adults around them, so a child whose parents are honest and hard-working is likely to see these qualities as normal. In the same way, the way a family deals with problems, whether calmly or angrily, often becomes the way the child deals with problems as an adult. These patterns are formed so early that many people are not even aware of them.\n\nOn the other hand, character is not fixed at the age of eighteen. Leaving home, starting a job or living in another culture can force people to develop qualities they did not need before. A friend of mine, for example, had always been extremely shy at school, partly because her parents had discouraged her from speaking up. However, after she had worked in a busy hotel for two years, she became one of the most confident people I know. Her upbringing had not prepared her for this, but her experience did. Difficult events, such as illness or losing a job, can have a similar effect by teaching people patience.\n\nIn conclusion, I only partly agree with the statement. Our upbringing gives us a starting point and influences our first reactions to the world, but adult experiences continue to shape who we are. For this reason, I believe that people can, and often do, change throughout their lives.",
-        trap: "An example from your own life is useful, but start each body paragraph with a general point and then use the example to support it. A whole essay about one friend is a story, not an argument.",
+          "Most people would agree that our families have a strong influence on us. However, I believe that our character is shaped by several things, and family is only one of them.\n\nThere is no doubt that children learn a great deal from their parents. They copy their habits and absorb their values, often without realising it. A child who sees a parent reading every evening, for example, is more likely to enjoy books later.\n\nOn the other hand, as children grow older, friends and teachers become just as important. Teenagers often care more about what their friends think than about their parents' advice, and a single inspiring teacher can change the way a student sees themselves.\n\nFinally, our own experiences matter too. Travelling, starting a first job or making a serious mistake can teach us lessons that no one else could have taught us.\n\nIn conclusion, I think family lays the foundation of our character, but the rest is built by the people we meet and the choices we make.",
+        trap: "Every note must be covered, including your own idea. An essay that leaves out one of the three points loses marks for Content, however good the English is.",
+      },
+      {
+        label: "Writing 2 · B2 First Part 2 (article)",
+        task: 2,
+        prompt:
+          "You see this announcement in an English-language magazine for young people.\n\nArticles wanted: Someone who changed my life\nWho is a person who changed the way you see yourself? What happened, and why was it so important?\nThe best articles will be published next month.\n\nWrite your article.",
+        target: "Write your answer in 140–190 words in an appropriate style.",
+        plan: [
+          { role: "Title", idea: "A title that makes people want to read on", develop: ["The teacher who made me talk"] },
+          { role: "Opening", idea: "Speak to the reader with a question", develop: ["Have you ever met someone who saw something in you that you couldn't see?"] },
+          { role: "The story", idea: "What happened, with narrative tenses", develop: ["shy at 14; had never spoken in front of the class", "Mr Tuấn made me join the debate club"] },
+          { role: "Why it mattered", idea: "What changed", develop: ["by the end of the year I had won a competition", "now I study law"] },
+          { role: "Ending", idea: "A thought for the reader", develop: ["one person's belief can be enough"] },
+        ],
+        model:
+          "The teacher who made me talk\n\nHave you ever met someone who saw something in you that you couldn't see yourself? For me, that person was my English teacher, Mr Tuấn.\n\nWhen I was fourteen, I was painfully shy. I had never spoken in front of the class, and whenever a teacher asked me a question, my face went red. Then one day, while we were packing up our bags, Mr Tuấn asked me to stay behind. He said he had read my essays and wanted me to join the school debate club. I was horrified, but somehow I couldn't say no.\n\nThe first few meetings were terrible. However, he never gave up on me, and slowly I started to enjoy arguing a point. By the end of the year, our team had won a city competition, and I had given the final speech.\n\nToday I'm studying law, which my fourteen-year-old self would never have believed. Sometimes all it takes is one person who believes in you.",
       },
     ],
   },
@@ -401,5 +398,5 @@ export const B2_01: CourseUnit = {
     },
   ],
 
-  vnTip: "Khi kể chuyện (Speaking Part 2 hoặc bài viết), hãy vẽ một đường thời gian nhỏ: đánh dấu mốc chính của câu chuyện, rồi tự hỏi việc nào xảy ra TRƯỚC mốc đó (had + V3) và việc nào đang diễn ra lúc đó (was/were + V-ing). Mỗi ngày kể lại một kỷ niệm trong 2 phút và ghi âm để nghe lại.",
+  vnTip: "Khi kể chuyện (phần nói dài, Speaking Part 2, hoặc bài viết), hãy vẽ một đường thời gian nhỏ: đánh dấu mốc chính của câu chuyện, rồi tự hỏi việc nào xảy ra TRƯỚC mốc đó (had + V3) và việc nào đang diễn ra lúc đó (was/were + V-ing). Mỗi ngày kể lại một kỷ niệm trong 2 phút và ghi âm để nghe lại.",
 };

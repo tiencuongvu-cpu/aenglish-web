@@ -231,9 +231,6 @@ export const I5_06: CourseUnit = {
         items: [
           { q: "How many replies to the questionnaire have the students received?", options: ["about 150", "214", "more than 300"], answer: 1 },
           { q: "What surprised the students about the devices that students use?", options: ["Most students do not own a laptop.", "Laptops are used mainly for reading.", "Phones are used for study more than laptops."], answer: 2 },
-          { q: "How does the tutor suggest organising the presentation?", options: ["around a few main themes", "one tool at a time", "starting with the conclusion"], answer: 0 },
-          { q: "What does the tutor say about the charts?", options: ["The students should make more of them.", "Most of them should go in an appendix.", "They should all be shown in the presentation."], answer: 1 },
-          { q: "When should the students send the tutor a draft of the report?", options: ["by the 13th", "by the 20th", "the week after the presentation"], answer: 0 },
         ],
       },
       {
@@ -249,7 +246,18 @@ export const I5_06: CourseUnit = {
           { q: "e-books", options: ["used by fewer students than expected", "disturbs some students at night", "the most widely used tool", "too few are available free of charge", "helps students to make new friends", "saves time but can reduce concentration"], answer: 3 },
         ],
       },
+      {
+        kind: "choice",
+        title: "IELTS Listening Part 3: Multiple choice",
+        instruction: "Choose the correct letter, A, B or C. In Part 3, the first idea a speaker mentions is often rejected or corrected, so wait for the decision.",
+        items: [
+          { q: "How does the tutor suggest organising the presentation?", options: ["around a few main themes", "one tool at a time", "starting with the conclusion"], answer: 0 },
+          { q: "What does the tutor say about the charts?", options: ["The students should make more of them.", "Most of them should go in an appendix.", "They should all be shown in the presentation."], answer: 1 },
+          { q: "When should the students send the tutor a draft of the report?", options: ["by the 13th", "by the 20th", "the week after the presentation"], answer: 0 },
+        ],
+      },
     ],
+    pause: 16,
   },
 
   pron: {

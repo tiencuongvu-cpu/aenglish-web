@@ -225,7 +225,7 @@ export const I5_11: CourseUnit = {
         title: "IELTS Listening Part 4: Multiple choice",
         instruction: "Choose the correct letter, A, B or C.",
         items: [
-          { q: "Which stage of papermaking needs the most skill?", options: ["pounding the bark", "lifting the fibres on the screen", "drying the sheets"], answer: 1 },
+          { q: "According to the lecturer, a craft is more likely to survive if", options: ["it is recorded in careful detail.", "it is used for something new.", "it is kept exactly as it was."], answer: 1 },
           { q: "According to the lecturer, what gives most hope for the future of the craft?", options: ["detailed written records of the process", "new museums of traditional paper", "workshops training young people"], answer: 2 },
         ],
       },

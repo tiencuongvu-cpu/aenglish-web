@@ -49,11 +49,11 @@ export const I8_07: CourseUnit = {
         instruction:
           "Match each statement with the correct person: A Ines Kowalczyk, B Trần Quốc Bảo, C Amara Osei, D Helen Fairbrook. NB You may use any letter more than once. First underline every place each name appears; the views are paraphrased, and one person's ideas may appear in two separate paragraphs.",
         items: [
-          { q: "1. describes a situation in which a place grows richer while losing its population", options: ["A Ines Kowalczyk", "B Trần Quốc Bảo", "C Amara Osei", "D Helen Fairbrook"], answer: 2 },
-          { q: "2. suggests that changes made to buildings over time have historical value of their own", options: ["A Ines Kowalczyk", "B Trần Quốc Bảo", "C Amara Osei", "D Helen Fairbrook"], answer: 1 },
-          { q: "3. argues that recording how things are made matters more than keeping the things themselves", options: ["A Ines Kowalczyk", "B Trần Quốc Bảo", "C Amara Osei", "D Helen Fairbrook"], answer: 3 },
-          { q: "4. warns that some customs lose their character if they are protected in the same way as monuments", options: ["A Ines Kowalczyk", "B Trần Quốc Bảo", "C Amara Osei", "D Helen Fairbrook"], answer: 0 },
-          { q: "5. accepts that adapting traditions for visitors is not always a betrayal of them", options: ["A Ines Kowalczyk", "B Trần Quốc Bảo", "C Amara Osei", "D Helen Fairbrook"], answer: 0 },
+          { q: "describes a situation in which a place grows richer while losing its population", options: ["Ines Kowalczyk", "Trần Quốc Bảo", "Amara Osei", "Helen Fairbrook"], answer: 2 },
+          { q: "suggests that changes made to buildings over time have historical value of their own", options: ["Ines Kowalczyk", "Trần Quốc Bảo", "Amara Osei", "Helen Fairbrook"], answer: 1 },
+          { q: "argues that recording how things are made matters more than keeping the things themselves", options: ["Ines Kowalczyk", "Trần Quốc Bảo", "Amara Osei", "Helen Fairbrook"], answer: 3 },
+          { q: "warns that some customs lose their character if they are protected in the same way as monuments", options: ["Ines Kowalczyk", "Trần Quốc Bảo", "Amara Osei", "Helen Fairbrook"], answer: 0 },
+          { q: "accepts that adapting traditions for visitors is not always a betrayal of them", options: ["Ines Kowalczyk", "Trần Quốc Bảo", "Amara Osei", "Helen Fairbrook"], answer: 0 },
         ],
       },
       {
@@ -61,10 +61,10 @@ export const I8_07: CourseUnit = {
         title: "IELTS Reading: True / False / Not Given",
         instruction: "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. A statement that adds a detail the passage does not mention (who, when, why) is NOT GIVEN, even if the rest of it matches.",
         items: [
-          { q: "6. A town's visitor numbers tend to increase after it is placed on an international heritage list.", answer: "TRUE" },
-          { q: "7. The pottery village first became known for its small decorative pieces.", answer: "FALSE" },
-          { q: "8. The council on which craftspeople hold half the seats was created by the national government.", answer: "NOT GIVEN" },
-          { q: "9. Tour operators supported limits on daily visitor numbers from the beginning.", answer: "FALSE" },
+          { q: "A town's visitor numbers tend to increase after it is placed on an international heritage list.", answer: "TRUE" },
+          { q: "The pottery village first became known for its small decorative pieces.", answer: "FALSE" },
+          { q: "The council on which craftspeople hold half the seats was created by the national government.", answer: "NOT GIVEN" },
+          { q: "Tour operators supported limits on daily visitor numbers from the beginning.", answer: "FALSE" },
         ],
       },
       {
@@ -215,25 +215,24 @@ export const I8_07: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening Part 2: Plan labelling",
-        instruction:
-          "The ground-floor plan in words: the entrance hall is in the middle of the south side. A corridor runs north from the entrance hall to a courtyard in the centre of the building. On the left (west) of the corridor are room A (nearest the entrance) and room B (further north). On the right (east) are room C (nearest the entrance) and room D (further north). Space E is on the west side of the courtyard and space F on its east side. Room G is in the north-west corner and room H in the north-east corner. Which letter, A–H, marks each place? Follow the speaker's route and listen for changes (used to be, has moved).",
+        title: "IELTS Listening Part 2: Multiple choice",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
-          { q: "1. shop", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 2 },
-          { q: "2. café", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 7 },
-          { q: "3. weaving studio", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 4 },
-          { q: "4. pottery studio", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 5 },
-          { q: "5. woodblock printing studio", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 1 },
+          { q: "What happened in 1962?", options: ["The warehouse was built.", "The building opened as a museum.", "The museum was renovated."], answer: 1 },
+          { q: "What does money from the shop pay for?", options: ["research into the collection", "the renovation of the building", "the training of apprentices"], answer: 2 },
         ],
       },
       {
         kind: "choice",
-        title: "IELTS Listening Part 2: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "IELTS Listening Part 2: Plan labelling",
+        instruction:
+          "The ground-floor plan in words: the entrance hall is in the middle of the south side. A corridor runs north from the entrance hall to a courtyard in the centre of the building. On the left (west) of the corridor are room A (nearest the entrance) and room B (further north). On the right (east) are room C (nearest the entrance) and room D (further north). Space E is on the west side of the courtyard and space F on its east side. Room G is in the north-west corner and room H in the north-east corner. Which letter, A–H, marks each place? Follow the speaker's route and listen for changes (used to be, has moved).",
         items: [
-          { q: "6. What happened in 1962?", options: ["The warehouse was built.", "The building opened as a museum.", "The museum was renovated."], answer: 1 },
-          { q: "7. What does money from the shop pay for?", options: ["research into the collection", "the renovation of the building", "the training of apprentices"], answer: 2 },
-          { q: "8. Why are some objects marked with a red dot?", options: ["Their origin has not been fully established.", "They are too fragile to be photographed.", "They were made by the museum's apprentices."], answer: 0 },
+          { q: "shop", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 2 },
+          { q: "café", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 7 },
+          { q: "weaving studio", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 4 },
+          { q: "pottery studio", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 5 },
+          { q: "woodblock printing studio", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 1 },
         ],
       },
       {
@@ -241,11 +240,13 @@ export const I8_07: CourseUnit = {
         title: "IELTS Listening Part 2: Note completion",
         instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
+          "Objects whose origin is still uncertain are marked with a small red [[dot]]",
           "Taster sessions on Saturday mornings: book at the [[information]] desk",
           "Maximum number of people per session: [[twelve|12]]",
         ],
       },
     ],
+    pause: 2,
   },
 
   pron: {

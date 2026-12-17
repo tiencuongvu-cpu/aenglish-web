@@ -245,10 +245,10 @@ export const I7_06: CourseUnit = {
           "Choose the correct letter, A, B or C. In Part 3 the speakers often mention all three options; listen for who agrees, what they decide and what they had expected but did not find.",
         items: [
           { q: "How did the students first become interested in the topic?", options: ["The tutor suggested studying advertising.", "A relative criticised the way Mai spoke.", "Tom was taking a course on Vietnamese slang."], answer: 1 },
+          { q: "Why did the students decide not to study advertising?", options: ["Adverts use language that is carefully planned.", "The tutor said it had been studied too often.", "They could not get permission to use adverts."], answer: 0 },
           { q: "What surprised the students about the survey?", options: ["Most students who disapproved of mixing still did it.", "Older students mixed languages more than younger ones.", "Most students were proud of mixing languages."], answer: 0 },
           { q: "What does the tutor advise about the recorded conversations?", options: ["Record more conversations in other places.", "Remove them from the project.", "Keep them but explain their weakness."], answer: 2 },
           { q: "What do they decide about the term code-switching?", options: ["Replace it with a simpler word.", "Define it and then use it consistently.", "Use it only in the method section."], answer: 1 },
-          { q: "What does the tutor think the conclusion should do?", options: ["recommend ways for schools to reduce mixing", "compare young people with their older relatives", "explain people's reasons without judging them"], answer: 2 },
         ],
       },
       {
@@ -257,14 +257,15 @@ export const I7_06: CourseUnit = {
         instruction:
           "What reason did the participants give for using English words of each type? Choose the correct letter, A–F. There is one extra reason that you do not need: it is mentioned, but nobody gave it.",
         items: [
-          { q: "technology words such as app and update", options: ["A there is no Vietnamese word in common use", "B it sounds more modern", "C it feels less direct", "D it is quicker to say", "E it is a habit from studying", "F it shows you belong to a group"], answer: 0 },
-          { q: "words for feelings such as stress", options: ["A there is no Vietnamese word in common use", "B it sounds more modern", "C it feels less direct", "D it is quicker to say", "E it is a habit from studying", "F it shows you belong to a group"], answer: 2 },
-          { q: "academic words such as assignment", options: ["A there is no Vietnamese word in common use", "B it sounds more modern", "C it feels less direct", "D it is quicker to say", "E it is a habit from studying", "F it shows you belong to a group"], answer: 4 },
-          { q: "short words such as OK and sorry", options: ["A there is no Vietnamese word in common use", "B it sounds more modern", "C it feels less direct", "D it is quicker to say", "E it is a habit from studying", "F it shows you belong to a group"], answer: 3 },
-          { q: "slang from online games", options: ["A there is no Vietnamese word in common use", "B it sounds more modern", "C it feels less direct", "D it is quicker to say", "E it is a habit from studying", "F it shows you belong to a group"], answer: 5 },
+          { q: "technology words such as app and update", options: ["there is no Vietnamese word in common use", "it sounds more modern", "it feels less direct", "it is quicker to say", "it is a habit from studying", "it shows you belong to a group"], answer: 0 },
+          { q: "words for feelings such as stress", options: ["there is no Vietnamese word in common use", "it sounds more modern", "it feels less direct", "it is quicker to say", "it is a habit from studying", "it shows you belong to a group"], answer: 2 },
+          { q: "academic words such as assignment", options: ["there is no Vietnamese word in common use", "it sounds more modern", "it feels less direct", "it is quicker to say", "it is a habit from studying", "it shows you belong to a group"], answer: 4 },
+          { q: "short words such as OK and sorry", options: ["there is no Vietnamese word in common use", "it sounds more modern", "it feels less direct", "it is quicker to say", "it is a habit from studying", "it shows you belong to a group"], answer: 3 },
+          { q: "slang from online games", options: ["there is no Vietnamese word in common use", "it sounds more modern", "it feels less direct", "it is quicker to say", "it is a habit from studying", "it shows you belong to a group"], answer: 5 },
         ],
       },
     ],
+    pause: 17,
   },
 
   pron: {

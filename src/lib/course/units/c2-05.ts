@@ -8,14 +8,14 @@ export const C2_05: CourseUnit = {
   title: "Measuring happiness",
   theme: "Economics and wellbeing",
   topic: "work",
-  ielts: "Writing Task 1: multiple data sets at Band 9, with precise approximation and quantifiers",
+  ielts: "C2 Proficiency Writing: essay and article; C2 Proficiency Speaking: long turn and collaborative task",
   goals: [
     "follow a dense academic article on how wellbeing is measured and identify the writer's views",
     "use approximation and precise quantifiers (just under, a fraction of, a handful of) accurately",
     "understand a public lecture that reports survey findings and answer IELTS-style questions on it",
     "say decimals, fractions, percentages and large numbers fluently and with natural stress",
-    "speak at length and with nuance about a time you felt content",
-    "write a Band 9 report on several data sets at once, selecting and comparing the key features",
+    "discuss what contributes to wellbeing with a partner, then speak with nuance for two minutes on a question card (C2 Proficiency Speaking)",
+    "write a C2 Proficiency essay that evaluates two texts on measuring progress and an article about what really matters in life",
   ],
 
   warmup: {
@@ -145,7 +145,7 @@ export const C2_05: CourseUnit = {
       "Find these phrases in the text. Which give an exact amount, which give an approximate amount, and which compare one amount with another? a sample of roughly 40,000 households / less than a tenth of a point / a fraction of the gap / only a handful of countries / some 6,000 adults / a fifth of a point",
     rules: [
       ["approximator + number: roughly, some, approximately, in the region of", "a sample of roughly 40,000 households", "Signals that a figure is rounded. 'Some' before a number means 'about' and sounds formal: some 6,000 adults."],
-      ["just under / just over / nearly / almost + figure", "just over a quarter of adults in Dunmere (27%) often felt lonely", "Positions a figure precisely in relation to a round number or fraction. Never combine two approximators."],
+      ["just under / just over / nearly / a full + figure", "scored, on average, a full 1.3 points lower", "Positions a figure against a round number, or (a full) stresses that it is bigger than the listener might expect. Never combine two approximators."],
       ["fraction or proportion: a tenth of, a fifth of, one in four, a fraction of", "less than a tenth of a point", "Turns raw numbers into proportions the reader can grasp. 'A fraction of' means a very small part of something."],
       ["vague but exact-feeling quantifiers: a handful of, a sizeable minority, the vast majority", "only a handful of countries have applied it systematically", "Gives scale without a number. A handful = very few; a sizeable minority = clearly less than half but significant."],
       ["degree of change: fractionally, marginally, by nearly a full point, by a third", "its score slipped fractionally, from 7.2 to 7.1", "Matches the size of the adverb to the size of the change. Do not call a 0.1 fall 'significant' or a doubling 'slight'."],
@@ -301,88 +301,97 @@ export const C2_05: CourseUnit = {
   },
 
   speaking: {
+    exam: "C2 Proficiency",
     part1: [
       "What kinds of things make you feel happy on an ordinary day?",
       "Do you think people today are happier than people were fifty years ago?",
       "Do you prefer spending your free time alone or with other people?",
       "Has what makes you happy changed since you were a child?",
     ],
-    card: {
-      cue: "Describe a time when you felt particularly content with your life.",
-      points: ["when it was", "where you were and what you were doing", "who you were with"],
-      explain: "and explain why you felt so content at that time.",
-    },
-    notes: [
-      "summer after final exams, three weeks",
-      "grandparents' village, Ninh Bình",
-      "no phone signal; cycling, fields, helping with harvest",
-      "grandparents, cousin Minh; cooking in the evenings",
-      "why: no deadlines, useful work, time with people, simple pleasures",
+    pictures: [
+      "A young office worker is eating a sandwich at her desk late in the evening, surrounded by paperwork.",
+      "Three generations of a family are sharing a meal together in a small courtyard.",
+      "A man is jogging alone along a lake at sunrise.",
+      "A group of volunteers are planting trees on a hillside and laughing together.",
+      "A couple are looking at the screen of a laptop showing a bank account balance.",
     ],
-    model: {
-      band: "Band 9",
-      text:
-        "The time that comes to mind straight away is the summer after I finished my final school exams. I'd spent roughly a year doing very little apart from revising, so when it was all over, my parents more or less packed me off to my grandparents' village in Ninh Bình for three weeks.\n\nNow, the village is beautiful, with those limestone hills rising straight out of the rice fields, but what I remember most isn't really the scenery. It's the rhythm of the days. The phone signal was patchy at best, so for the first time in years I wasn't checking anything. I'd get up just after five, cycle along the edge of the fields with my cousin Minh, and then spend the mornings helping my grandparents bring in the harvest. I was hopeless at first, to be honest; I probably did a fraction of the work my grandfather did, and he's in his seventies.\n\nIn the evenings, the four of us would cook together and eat outside, and my grandmother would tell stories about the village when she was young, some of which I'm fairly sure she'd improved over the years.\n\nAs for why I felt so content, I think there were a handful of reasons. Partly it was simply the absence of pressure: no deadlines, no results to wait for. But I think it went deeper than that. The work was physical and it was useful, so at the end of each day I could see exactly what I'd contributed. And I was surrounded by people who had all the time in the world for me. I've thought about it quite a lot since, actually, because nothing about those three weeks would look impressive on paper. If you'd measured my income or my achievements, the figures would have been close to zero. And yet, on a scale of nought to ten, I'd have put myself at a solid nine.",
+    collab: {
+      first: "What do these pictures suggest about the balance between work and personal life?",
+      task: "Now look at all the pictures. Imagine that a government is producing a booklet called “What makes a good life?”, and these pictures show ideas for its pages.",
+      question: "Talk together about how far each picture reflects something that contributes to wellbeing.",
+      decide: "decide which picture should go on the cover of the booklet.",
     },
-    part3: [
+    longTurn: {
+      task: "Here is a card with a question for you to talk about. You can use the ideas on the card if you like.",
+      question: "Is it possible to measure how happy a society is?",
+      ideas: ["surveys", "income", "culture"],
+      partner: "Should governments try to make people happy?",
+    },
+    model: {
+      band: "C2 Proficiency: a strong answer (Grade A)",
+      text:
+        "I'd say it's possible to measure some aspects of happiness, roughly and with considerable caution, but not to capture it completely, and the danger lies in forgetting the difference.\n\nThe most common method is simply to ask people, usually on a scale of nought to ten, how satisfied they are with their lives. It sounds crude, and in a sense it is, but these surveys turn out to be surprisingly consistent: people who report high scores also tend to sleep better, fall ill less often and have stronger relationships. So the numbers aren't meaningless, even if they're far from conclusive.\n\nIncome is the measure governments have traditionally relied on, and up to a point it's a reasonable proxy. Below a certain level, more money makes an enormous difference to people's lives. Beyond that, though, the link becomes much weaker, and a country can grow richer year after year without its citizens feeling any better off.\n\nCulture complicates comparisons enormously. In some societies, it's considered boastful to describe yourself as very happy, while in others it's almost expected. So when one country scores, say, half a point higher than another, it's very hard to tell whether people are genuinely more content or simply answering the question differently.\n\nOverall, then, I think measuring happiness is worth attempting, because it reminds governments that growth isn't an end in itself. But the figures should be treated as a rough guide, not a precise score, and certainly not as something to be maximised at all costs.",
+    },
+    part4: [
       "Should governments be responsible for their citizens' happiness, or is happiness a purely private matter?",
       "Why might people in wealthy countries not feel happier than their parents did, even though they have more money?",
       "How reliable do you think surveys are when they ask people how satisfied they are with their lives?",
     ],
     phrases: [
-      "The time that comes to mind straight away is …",
-      "What I remember most isn't really … It's …",
-      "As for why …, I think there were a handful of reasons.",
-      "Partly it was … But I think it went deeper than that.",
-      "I've thought about it quite a lot since, actually, because …",
-      "If you'd measured …, the figures would have been …",
+      "roughly and with considerable caution",
+      "It sounds crude, and in a sense it is, but …",
+      "up to a point it's a reasonable proxy",
+      "Beyond that, though, the link becomes much weaker.",
+      "when one country scores, say, half a point higher …",
+      "a rough guide, not a precise score",
+      "To what extent would you agree that …?",
+      "I'd put it slightly differently: …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (multiple data sets)",
-        task: 1,
-        prompt:
-          "The table below gives information about average income per person and average life satisfaction in four countries in 2015 and 2025, and the percentage of adults who often felt lonely in 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Income, life satisfaction and loneliness in four countries (practice data)",
-          head: ["Measure", "Aldera", "Bresk", "Corvanto", "Dunmere"],
-          rows: [
-            ["Income per person, 2015 (US$ thousand)", "18", "42", "9", "31"],
-            ["Income per person, 2025 (US$ thousand)", "24", "47", "16", "30"],
-            ["Life satisfaction, 2015 (score out of 10)", "6.1", "7.2", "5.4", "6.9"],
-            ["Life satisfaction, 2025 (score out of 10)", "6.8", "7.1", "6.3", "6.2"],
-            ["Adults who often felt lonely, 2025 (%)", "14", "22", "11", "27"],
-          ],
-        },
-        target: "170–200 words",
+        label: "Writing 1 · C2 Proficiency Part 1 (essay)",
+        task: 2,
+        prompt: "Read the two texts below on how countries should measure progress.",
+        texts: [
+          {
+            title: "Beyond growth",
+            text: "For decades, governments have judged their success by a single number: the growth of national income. Yet a country can grow richer while its citizens grow more anxious, more isolated and more exhausted. Measures of wellbeing, based on large surveys of how people feel about their lives, their health and their communities, offer a far fuller picture. If governments were judged by these measures, they would be forced to take seriously problems that growth figures ignore, from loneliness to long working hours.",
+          },
+          {
+            title: "Handle with care",
+            text: "Happiness is a worthy goal for individuals, but a dangerous target for governments. Survey answers are influenced by mood, culture and even the weather on the day the question is asked, and they are far easier to manipulate than income statistics. Moreover, a government that claims responsibility for its citizens' happiness may be tempted to tell them how to live. Growth figures are imperfect, but they measure something concrete: the resources a society has available to spend on whatever its people value.",
+          },
+        ],
+        instruction:
+          "Write an essay summarising and evaluating the key points from both texts. Use your own words throughout as far as possible, and include your own ideas in your answer.",
+        target: "Write your answer in 240–280 words.",
         plan: [
-          { role: "Intro", idea: "Paraphrase what the three data sets show", develop: ["compares four countries in terms of …", "together with the proportion of adults who …"] },
-          { role: "Overview", idea: "Link the data sets: who gained, who did not, where loneliness was worst", develop: ["poorer countries: largest gains in wellbeing", "richest: virtually no change; Dunmere: decline", "loneliness highest where satisfaction stagnated or fell"] },
-          { role: "Body 1", idea: "The two countries that improved", develop: ["Corvanto: income up almost four fifths, 9 → 16; score 5.4 → 6.3", "Aldera: income up a third, 18 → 24; score 6.1 → 6.8"] },
-          { role: "Body 2", idea: "The two that did not, then loneliness", develop: ["Bresk: 42 → 47, but 7.2 → 7.1 (fractionally)", "Dunmere: 31 → 30, score down 0.7 to 6.2", "loneliness: 27%, 22% vs 14%, 11%"] },
+          { role: "Intro", idea: "What should progress mean?", develop: [] },
+          { role: "Text 1", idea: "Summarise and evaluate", develop: ["growth misses anxiety, isolation; wellbeing surveys broader", "right that growth is narrow; trusts surveys too readily"] },
+          { role: "Text 2", idea: "Summarise and evaluate", develop: ["surveys unreliable, manipulable; danger of paternalism", "valid on reliability; paternalism risk overstated"] },
+          { role: "Own view", idea: "A dashboard, not a single number", develop: ["income, health, time, trust; approximate, not precise"] },
         ],
         model:
-          "The table compares four countries in terms of average income per person and life satisfaction in 2015 and 2025, as well as the proportion of adults who often felt lonely in 2025.\n\nOverall, the two poorer countries recorded the largest gains in wellbeing, whereas the wealthiest saw virtually no change and Dunmere declined. Loneliness was most widespread where satisfaction had stagnated or fallen.\n\nIn Corvanto, the poorest country, income rose by almost four fifths, from US$9,000 to US$16,000, and satisfaction climbed by nearly a full point, from 5.4 to 6.3. Aldera followed a similar but less dramatic pattern: income grew by a third to US$24,000 and satisfaction rose from 6.1 to 6.8.\n\nBy contrast, Bresk, by far the richest country, increased its income from US$42,000 to US$47,000, yet its score slipped fractionally, from 7.2 to 7.1. Dunmere was the only country where income edged down, from US$31,000 to US$30,000, and its score fell by seven tenths of a point to 6.2.\n\nIn 2025, just over a quarter of adults in Dunmere (27%) often felt lonely, as did more than one in five in Bresk (22%), compared with 14% in Aldera and 11% in Corvanto.",
-        trap: "With several data sets, do not describe each row in turn. A Band 9 overview connects them (income growth, the change in satisfaction and loneliness), and every approximation must be accurate: 22% is 'more than one in five', not 'about a quarter'.",
+          "How a country ought to measure its progress may sound like a technical question, but the two texts show that it is also a deeply political one.\n\nThe first writer criticises the long-standing reliance on economic growth as the principal indicator of national success, observing that rising incomes can coexist with worsening stress, isolation and fatigue. As an alternative, the text recommends wellbeing measures derived from large-scale surveys, arguing that these would compel governments to address neglected problems such as loneliness. The criticism of growth is well founded; however, the writer appears to place rather more faith in survey data than it can bear.\n\nThis is the very weakness the second text identifies. Its author contends that reported happiness fluctuates with mood, culture and even the weather, and that it is more open to manipulation than economic statistics. There is also, the text warns, a risk that governments responsible for happiness might become intrusive. While the point about reliability is persuasive, the fear of paternalism seems somewhat exaggerated: measuring how people feel is not the same as prescribing how they should live.\n\nIn my view, the choice need not be between a single crude figure and a single vague one. A more sensible approach would be a small set of indicators, such as income, health, working hours and trust in others, reported side by side. None of these would be precise, and survey results in particular should be treated as approximate rather than conclusive. Taken together, however, they would give a far more honest picture of whether life is improving than growth alone.",
+        trap: "Precise quantifiers make evaluation exact: \"rather more faith than it can bear\", \"somewhat exaggerated\", \"approximate rather than conclusive\". Avoid vague words like \"very\" and \"a lot\".",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (opinion)",
+        label: "Writing 2 · C2 Proficiency Part 2 (article)",
         task: 2,
         prompt:
-          "Some people argue that governments should judge a country's progress by the wellbeing of its citizens rather than by economic growth. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "280–330 words",
+          "An online magazine for young people is running a series of articles called “What really matters”. You have been asked to write an article discussing why so many people in modern societies feel that they are never quite satisfied, and suggesting what might help them lead more fulfilling lives.\n\nWrite your article.",
+        target: "Write your answer in 280–320 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase; state a qualified position", develop: ["wellbeing should be the goal", "growth remains an indispensable means, so 'rather than' goes too far"] },
-          { role: "Body 1", idea: "Why growth alone misleads", develop: ["counts activity, not welfare (traffic, clean-up after floods)", "averages and totals hide distribution and loneliness"] },
-          { role: "Body 2", idea: "Why growth cannot simply be replaced", develop: ["pays for hospitals, pensions, schools", "wellbeing scores can be manipulated or adapt to poor conditions"] },
-          { role: "Conclusion", idea: "A dashboard: wellbeing as the end, growth as one means", develop: ["restate the qualified view"] },
+          { role: "Title and hook", idea: "The finishing line that moves", develop: [] },
+          { role: "Why", idea: "Three causes", develop: ["comparison online, adaptation, busyness as status"] },
+          { role: "What helps", idea: "Evidence-based, not preachy", develop: ["relationships, purpose, noticing"] },
+          { role: "Close", idea: "Return to the image", develop: [] },
         ],
         model:
-          "It is increasingly argued that a country's success should be gauged by how its citizens' lives are going rather than by how fast its economy is expanding. I agree that wellbeing is the more meaningful goal, but I believe that abandoning economic growth as a measure would be a mistake; the two should be weighed together.\n\nThe case against relying on growth alone is compelling. National output records activity, not welfare: a city gridlocked by traffic or rebuilding after a flood produces impressive figures while its residents' quality of life declines. Moreover, a rising total can conceal deep inequalities. An economy may grow by several per cent a year while a sizeable minority of its people face insecure work, long commutes or isolation, none of which appears in the headline number. Asking citizens directly how satisfied they are, and how they spend their days, brings these hidden costs into view.\n\nNevertheless, it does not follow that growth should be replaced. Economic expansion is what finances the hospitals, pensions and schools on which wellbeing largely depends, and countries that have neglected it have rarely made their citizens happier as a result. Wellbeing data, for their part, have weaknesses of their own. People adapt to hardship and may report reasonable contentment in conditions that ought to be improved, and once a satisfaction score becomes an official target, there is a real risk that governments will pursue cosmetic gains or even reword the questions to flatter themselves.\n\nThe sensible course, in my view, is to treat wellbeing as the end and growth as one important means towards it. A government that publishes a small set of indicators, covering income, health, social connection and life satisfaction, is far less likely to be misled than one that trusts any single figure. Progress, in short, should be judged by whether prosperity is translating into better lives, which requires measuring both.",
-        trap: "The question says 'rather than'. A Band 9 answer notices this and takes a precise position on it (here: agree with the aim, reject the replacement). Avoid a vague 'both are important' essay that never answers the question.",
+          "The finishing line that keeps moving\n\nMost of us know the feeling. We tell ourselves that we'll be content once we've passed the exam, found the job or bought the flat. Then we achieve it, enjoy a brief glow of satisfaction, and find that the finishing line has quietly moved a little further away. Why does contentment seem so elusive, even for people who, by any historical standard, have a great deal?\n\nPart of the answer lies in comparison. Humans have always measured themselves against others, but never against so many, or such carefully edited versions of them. Scroll through social media and you are comparing your ordinary Tuesday with hundreds of other people's best moments.\n\nAnother factor is what psychologists call adaptation. A pay rise or a new phone delights us for a while, but we quickly come to take it for granted, and it becomes the new normal against which future improvements are judged. Add to this a culture in which being busy is treated as a sign of importance, and it is hardly surprising that many people feel permanently behind.\n\nSo what helps? The research is remarkably consistent, if a little unglamorous. Close relationships matter more than almost anything else, which means that time spent with friends and family is not a distraction from a successful life but a central part of it. A sense of purpose, whether it comes from work, volunteering or caring for others, also makes a considerable difference. And small habits of attention, such as noticing what has gone well in a day, appear to counteract our tendency to focus on what is missing.\n\nNone of this will stop the finishing line from moving. But it might persuade us that the point was never to reach it, and that the life we are living on the way is the one that counts.",
       },
     ],
   },
@@ -392,7 +401,7 @@ export const C2_05: CourseUnit = {
       ["approximator + number", "a sample of roughly 40,000 households", "shows a figure is rounded; one approximator only"],
       ["a fraction of + noun", "a fraction of the gap that routinely separates employed from unemployed respondents", "a very small part of something larger"],
       ["vague quantifier", "only a handful of countries have applied it systematically", "very few, without giving a number"],
-      ["just over + fraction", "just over a quarter of adults in Dunmere (27%) often felt lonely", "places an exact figure next to a familiar fraction"],
+      ["a full + figure", "scored, on average, a full 1.3 points lower", "stresses that a figure is bigger than the listener might expect"],
     ],
     vocab: [
       ["conclusive", "proving something beyond doubt"],
@@ -436,5 +445,5 @@ export const C2_05: CourseUnit = {
   ],
 
   vnTip:
-    "Khi viết Task 1 có nhiều bảng số liệu, đừng tả từng dòng. Trước khi viết, hãy tìm 2–3 mối liên hệ giữa các bộ số liệu (thu nhập tăng nhưng mức hài lòng không tăng…) và đưa vào phần overview. Luôn kiểm tra lại: 22% là \"more than one in five\", không phải \"about a quarter\". Chỉ dùng một từ ước lượng: không viết \"approximately about\".",
+    "Khi đưa số liệu vào bài luận hay bài báo, đừng liệt kê từng con số. Hãy chọn 2–3 con số làm rõ lập luận (thu nhập tăng nhưng mức hài lòng không tăng…). Luôn kiểm tra lại: 22% là \"more than one in five\", không phải \"about a quarter\". Chỉ dùng một từ ước lượng: không viết \"approximately about\".",
 };

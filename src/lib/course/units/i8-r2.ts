@@ -25,30 +25,30 @@ export const I8_R2: CourseCheck = {
     tasks: [
       {
         kind: "choice",
-        title: "Questions 1–4: Matching features",
+        title: "Matching features",
         instruction:
           "Match each statement with the correct person: A Helen Okonjo, B Tomás Brennan, C Lê Hoàng Yến. NB You may use any letter more than once. Underline each name in the passage first, then read the statements as paraphrases: the passage will not use the same words.",
         items: [
-          { q: "1. warned that a general finding may not hold for every individual case", options: ["A Helen Okonjo", "B Tomás Brennan", "C Lê Hoàng Yến"], answer: 0 },
-          { q: "2. suggested that the way a case was presented delayed the acceptance of a policy", options: ["A Helen Okonjo", "B Tomás Brennan", "C Lê Hoàng Yến"], answer: 2 },
-          { q: "3. explained a difference in results in terms of how learners see themselves", options: ["A Helen Okonjo", "B Tomás Brennan", "C Lê Hoàng Yến"], answer: 1 },
-          { q: "4. measured how long a new building needs to compensate for the emissions caused by its construction", options: ["A Helen Okonjo", "B Tomás Brennan", "C Lê Hoàng Yến"], answer: 0 },
+          { q: "warned that a general finding may not hold for every individual case", options: ["Helen Okonjo", "Tomás Brennan", "Lê Hoàng Yến"], answer: 0 },
+          { q: "suggested that the way a case was presented delayed the acceptance of a policy", options: ["Helen Okonjo", "Tomás Brennan", "Lê Hoàng Yến"], answer: 2 },
+          { q: "explained a difference in results in terms of how learners see themselves", options: ["Helen Okonjo", "Tomás Brennan", "Lê Hoàng Yến"], answer: 1 },
+          { q: "measured how long a new building needs to compensate for the emissions caused by its construction", options: ["Helen Okonjo", "Tomás Brennan", "Lê Hoàng Yến"], answer: 0 },
         ],
       },
       {
         kind: "tfng",
-        title: "Questions 5–7: True / False / Not Given",
+        title: "True / False / Not Given",
         instruction:
           "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. FALSE means the passage says the opposite; NOT GIVEN means it says nothing either way. Watch for statements that join two true details in a way the passage does not.",
         items: [
-          { q: "5. Comparisons between old and new buildings used to leave out the emissions involved in producing materials.", answer: "TRUE" },
-          { q: "6. Conservationists were the first group to argue that keeping old buildings benefits the environment.", answer: "NOT GIVEN" },
-          { q: "7. Under a retrofit-first policy, demolition can go ahead once an independent panel has approved it.", answer: "FALSE" },
+          { q: "Comparisons between old and new buildings used to leave out the emissions involved in producing materials.", answer: "TRUE" },
+          { q: "Conservationists were the first group to argue that keeping old buildings benefits the environment.", answer: "NOT GIVEN" },
+          { q: "Under a retrofit-first policy, demolition can go ahead once an independent panel has approved it.", answer: "FALSE" },
         ],
       },
       {
         kind: "gaps",
-        title: "Questions 8–10: Flow-chart completion",
+        title: "Flow-chart completion",
         instruction:
           "Complete the flow chart of the assessment process. Choose NO MORE THAN TWO WORDS from the passage for each answer. The stages follow the order of one paragraph: find it, then follow the sequence words (first, then, only if, otherwise).",
         items: [
@@ -59,7 +59,7 @@ export const I8_R2: CourseCheck = {
       },
       {
         kind: "gaps",
-        title: "Questions 11–12: Short-answer questions",
+        title: "Short-answer questions",
         instruction: "Answer the questions. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
         items: [
           "11. What has the conservationists' argument only recently begun to win among engineers and planners? [[a fair hearing|fair hearing]]",

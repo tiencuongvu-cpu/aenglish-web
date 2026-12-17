@@ -1,5 +1,5 @@
 /**
- * Checks every course unit, review and test as the website shows it:
+ * Checks every course unit, review and test, and every unit's "Before class" and "Extra practice" sheet, as the website shows them:
  * every quiz has exactly one right answer, every gap has an answer, and the right answers score full marks.
  * Run: JITI_ALIAS='{"@/": "<repo>/src/"}' npx jiti scripts/course-book/check-online.ts
  */
@@ -10,7 +10,8 @@ import { exercisesOf, gradeExercise } from "@/lib/progress/study";
 import { writingPartsOf } from "@/lib/lesson-writing";
 
 let errors = 0;
-const codes = [...COURSE_UNITS.map((u) => u.code), ...COURSE_CHECKS.map((c) => c.code)];
+const codes = [...COURSE_UNITS.map((u) => u.code), ...COURSE_CHECKS.map((c) => c.code), ...COURSE_UNITS.flatMap((u) => [`${u.code}-prep`, `${u.code}-extra`])];
+const sheet = (code: string) => /-(prep|extra)$/i.test(code);
 for (const code of codes) {
   const post = coursePost(unitSlug(code));
   if (!post) { console.log(code, "no post"); errors++; continue; }
@@ -34,7 +35,8 @@ for (const code of codes) {
     if (!r || r.score !== r.total) { console.log(code, `ex ${i}: right answers do not score full marks`, r); errors++; }
   });
   const writes = writingPartsOf(blocks).length;
-  if (!writes) { console.log(code, "no writing box"); errors++; }
+  if (!writes && !sheet(code)) { console.log(code, "no writing box"); errors++; }
+  if (sheet(code) && /-extra$/i.test(code) && exs.length < 3) { console.log(code, `only ${exs.length} exercises`); errors++; }
   if (/\]\]|\[\[/.test(blocks.filter((b) => b.type === "p").map((b) => JSON.stringify(b)).join(""))) { console.log(code, "stray [[ ]] in text"); errors++; }
 }
 console.log(`Checked ${codes.length} items online. ${errors ? errors + " errors." : "No errors."}`);

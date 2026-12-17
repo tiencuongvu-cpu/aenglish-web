@@ -232,7 +232,6 @@ export const I5_02: CourseUnit = {
           { q: "community hall", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 3 },
           { q: "primary school", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 7 },
           { q: "weekend market", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 4 },
-          { q: "bus interchange", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 2 },
         ],
       },
       {
@@ -240,6 +239,7 @@ export const I5_02: CourseUnit = {
         title: "IELTS Listening Part 2: Note completion",
         instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
+          "Bus interchange: at the far [[east]] end of Main Street, on the north side",
           "Buses to the city centre at peak times: every [[twelve|12]] minutes",
           "Metro station: now expected to open in [[September]]",
           "Cycle hire: the first [[thirty|30]] minutes are free",
@@ -248,6 +248,7 @@ export const I5_02: CourseUnit = {
         ],
       },
     ],
+    pause: 5,
   },
 
   pron: {

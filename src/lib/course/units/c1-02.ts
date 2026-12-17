@@ -8,14 +8,14 @@ export const C1_02: CourseUnit = {
   title: "Megacities",
   theme: "Urbanisation",
   topic: "places",
-  ielts: "Writing Task 1: dynamic data at Band 7+",
+  ielts: "C1 Advanced Writing: essay and proposal; C1 Advanced Speaking: long turn and collaborative task",
   goals: [
     "read a long report on urban growth and follow its line of argument",
     "use nominalisation to write in a compact, academic style (the expansion of, a sharp rise in)",
     "take detailed notes on a lecture about infrastructure in a delta city",
     "stress compound nouns (TRAFFIC jam) and noun phrases (public TRANSPORT) correctly",
-    "describe a big city you have visited and weigh up its advantages and drawbacks",
-    "write a Band 7+ Task 1 report on changes over time and a Task 2 essay with a qualified opinion",
+    "compare pictures of changing cities, and discuss with a partner the most serious problems of very large cities (C1 Advanced Speaking)",
+    "write a C1 Advanced essay on where governments should invest in big cities and a proposal for improving a run-down area",
   ],
 
   warmup: {
@@ -131,7 +131,7 @@ export const C1_02: CourseUnit = {
       ["verb → noun + of", "the extraction of groundwater", "Turn an action into a thing: extract → extraction, arrive → arrival, construct → construction, grow → growth."],
       ["adjective → noun + of", "The scarcity of affordable land near city centres", "Turn a quality into a thing: scarce → scarcity, dense → density, reliable → reliability."],
       ["a whole clause as the subject", "The rapid expansion of these cities has been driven less by births than by migration.", "\"These cities expanded rapidly\" becomes one noun phrase, so the sentence can say something new about it. The adverb (rapidly) becomes an adjective (rapid)."],
-      ["adjective + noun for trends", "a further fall to 6.9 million is forecast for 2030", "In Task 1, a noun (a fall, a rise, a peak) lets you vary your sentences: it fell further → a further fall."],
+      ["noun phrase as the subject of a new verb", "the absence of street lighting means that few people walk there after dark", "\"There are no street lights, so few people walk there\" becomes one noun phrase (the absence of street lighting) that can be the subject of a new verb (means). Reports and proposals use this a lot."],
     ],
     signals: {
       head: ["Noun", "Preposition that follows"],
@@ -267,88 +267,93 @@ export const C1_02: CourseUnit = {
   },
 
   speaking: {
+    exam: "C1 Advanced",
     part1: [
       "Do you live in a big city or a small town?",
       "What do you like most about the place where you live?",
       "How do most people in your city get to work or school?",
       "Has your city become more crowded in recent years? In what way?",
     ],
-    card: {
-      cue: "Describe a big city you have visited.",
-      points: ["when and why you went there", "what you did there", "what impressed you most"],
-      explain: "and explain whether you would like to live there.",
-    },
-    notes: [
-      "HCMC, cousin's wedding, about 2 years ago",
-      "stayed in District 7: new, wide roads; motorbike taxis",
-      "energy: streets full at 11 p.m.; building sites everywhere",
-      "downsides: rush hour, sudden flood",
-      "live there? torn: jobs vs Hà Nội's slower rhythm",
+    pictures: [
+      "Workers are building a new elevated metro line above a busy road in a huge city. The traffic below has almost stopped.",
+      "Families are relaxing in a new riverside park that has been created where old warehouses used to stand.",
+      "Two young people are carrying furniture up the stairs of an old apartment block, moving into a tiny flat in the city centre.",
     ],
-    model: {
-      band: "around Band 8",
-      text:
-        "I'd like to describe Hồ Chí Minh City, which I visited for the first time about two years ago, when my cousin was getting married there.\n\nComing from Hà Nội, I assumed it would feel fairly familiar, but the scale of the place really took me by surprise. We stayed with relatives in District 7, which is a relatively new area with wide roads and tall apartment blocks, and from there we explored the older districts by motorbike taxi.\n\nWhat impressed me most was the energy. Even at eleven o'clock at night, the pavements were full of people eating, shopping and chatting on tiny plastic stools. I also noticed how quickly the city is changing: there seemed to be building sites almost everywhere, and my cousin pointed out several shopping centres that hadn't existed when she moved there five years earlier.\n\nHaving said that, there were downsides. The traffic at rush hour was, honestly, even worse than in Hà Nội, and one afternoon a sudden storm flooded the street outside our building in about twenty minutes. Apparently that happens fairly regularly in the rainy season, which made me realise how much pressure the drainage system must be under.\n\nAs for whether I'd like to live there, I'm genuinely torn. On the one hand, the job opportunities are probably better than anywhere else in the country, and people seemed open and easy-going. On the other hand, I think I'd miss the slower rhythm of Hà Nội, particularly the lakes and the cooler winters. So perhaps the ideal arrangement would be to work there for a few years while I'm young, and then come home.",
+    longTurn: {
+      task: "Your pictures show changes in big cities. Look at two of the pictures.",
+      question: "How might these changes affect people's lives? Who might benefit most from them?",
+      partner: "Which change do you think would make the biggest difference to a city? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some problems that people living in very large cities often face, and a question for you to discuss.",
+      question: "How serious are these problems for people living in very large cities?",
+      prompts: ["the cost of housing", "traffic and long commutes", "air pollution", "flooding", "feeling lonely"],
+      decide: "Which problem should city governments deal with first?",
+    },
+    model: {
+      band: "C1 Advanced: a strong answer (Grade A)",
+      text:
+        "I'm going to compare the metro construction and the new riverside park. Both are large investments in a city's infrastructure, but they affect people's lives in quite different ways.\n\nThe metro will probably cause enormous disruption while it's being built. You can see the traffic has practically stopped underneath it. Once it's finished, though, the reduction in congestion could be dramatic, and people who currently spend two hours a day commuting might get some of their lives back. I'd say the biggest winners would be people living on the edges of the city, who have no real alternative to the roads at the moment.\n\nThe park is a smaller-scale change, but its effect on wellbeing shouldn't be underestimated. In a city with such high density, a green space by the river gives families somewhere to breathe. I suspect, however, that it might also push up property prices nearby, so the people who benefit most may not be the ones who lived there before.",
+    },
+    part4: [
       "Why do people continue to move to very large cities, despite the problems?",
       "What can governments do to reduce congestion in megacities?",
       "Do you think cities will keep growing in the future, or will more people choose to live in smaller towns?",
     ],
     phrases: [
-      "The scale of the place really took me by surprise.",
-      "What impressed me most was …",
-      "Having said that, there were downsides.",
-      "As for whether …, I'm genuinely torn.",
-      "On the one hand, … On the other hand, …",
-      "Perhaps the ideal arrangement would be to …",
+      "a large investment in the city's infrastructure",
+      "The reduction in congestion could be dramatic.",
+      "its effect on wellbeing shouldn't be underestimated",
+      "might push up property prices",
+      "the people who benefit most may not be …",
+      "Where shall we begin?",
+      "I take your point, but …",
+      "If we had to pick just one, …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (change over time)",
-        task: 1,
-        prompt:
-          "The table below shows the population of three cities between 1990 and 2020, with projections for 2030 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Population of three cities, 1990–2030 (millions)",
-          head: ["Year", "Northport", "Eastbay", "Lakeside"],
-          rows: [
-            ["1990", "4.2", "1.8", "6.5"],
-            ["2000", "6.1", "3.0", "7.0"],
-            ["2010", "8.7", "5.6", "7.2"],
-            ["2020", "11.4", "9.3", "7.1"],
-            ["2030 (projected)", "13.0", "14.2", "6.9"],
-          ],
-        },
-        target: "170–200 words",
-        plan: [
-          { role: "Intro", idea: "Paraphrase: three cities, 1990–2020, projections to 2030", develop: ["shows → compares", "population → number of inhabitants"] },
-          { role: "Overview", idea: "Two growing cities, one stagnating; Eastbay to become largest", develop: ["use nouns: the extraordinary expansion of Eastbay"] },
-          { role: "Body 1", idea: "Lakeside: largest at first, then flat and falling", develop: ["6.5 → peak 7.2 (2010) → 7.1 → 6.9 forecast"] },
-          { role: "Body 2", idea: "Northport and Eastbay: strong growth", develop: ["Northport almost tripled 4.2 → 11.4, then 13.0", "Eastbay more than fivefold 1.8 → 9.3, then 14.2, overtaking Northport"] },
-        ],
-        model:
-          "The table compares the population of three cities, Northport, Eastbay and Lakeside, between 1990 and 2020, and gives projections for 2030.\n\nOverall, Northport and Eastbay grew rapidly throughout the period, whereas Lakeside, initially the largest of the three, stagnated and is expected to shrink slightly. The most striking development is the extraordinary expansion of Eastbay, which is projected to become the largest city by 2030.\n\nIn 1990, Lakeside had 6.5 million inhabitants, well ahead of Northport (4.2 million) and Eastbay (1.8 million). Its population then rose only modestly, reaching a peak of 7.2 million in 2010, before edging down to 7.1 million in 2020, and a further fall to 6.9 million is forecast for 2030.\n\nNorthport, by contrast, saw steady growth, overtaking Lakeside by 2010 and almost tripling its population to 11.4 million by 2020. It is expected to reach 13.0 million in 2030. The rise in Eastbay's population was even more dramatic. Starting from the smallest base, it increased more than fivefold to 9.3 million in 2020, and it is projected to overtake Northport, reaching 14.2 million by the end of the period.",
-        trap: "For 2030 the figures are projections, so use future forms (is expected to, is projected to, is forecast) and never the past simple. Check every figure against the table before you finish.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (opinion)",
+        label: "Writing 1 · C1 Advanced Part 1 (essay)",
         task: 2,
         prompt:
-          "In many countries, people are moving from the countryside to one or two very large cities. Some people think that governments should invest in smaller cities and towns rather than in these megacities. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "270–320 words",
+          "Your class has attended a panel discussion on life in very large cities. You have made the notes below.\n\nWhich areas should governments invest in to improve life in very large cities?",
+        notes: ["public transport", "affordable housing", "green spaces"],
+        opinions: [
+          "Nothing will change until people can get around without a car.",
+          "Young people simply can't afford to live in the city where they work.",
+          "Parks are a luxury when people need homes.",
+        ],
+        instruction:
+          "Write an essay discussing two of the areas in your notes. You should explain which area you think is more important, giving reasons in support of your answer.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+        target: "Write your essay in 220–260 words in an appropriate style.",
         plan: [
-          { role: "Intro", idea: "Paraphrase; give a qualified position", develop: ["largely agree, but megacities cannot be neglected"] },
-          { role: "Body 1", idea: "Why invest in smaller cities", develop: ["uneven distribution of opportunity", "strong regional centres ease pressure on the megacity"] },
-          { role: "Body 2", idea: "Why megacities still need investment", develop: ["millions already live there", "flood protection is essential, not optional"] },
-          { role: "Body 3 + conclusion", idea: "A balance", develop: ["priority to regional cities; maintain essentials in megacities", "complement rather than replace"] },
+          { role: "Intro", idea: "Megacities growing; transport and housing compared", develop: [] },
+          { role: "Area 1", idea: "Public transport", develop: ["congestion costs time and health", "metro lines take a decade to build"] },
+          { role: "Area 2", idea: "Affordable housing", develop: ["key workers priced out; long commutes follow"] },
+          { role: "Which matters more", idea: "Transport, because it widens where people can afford to live", develop: [] },
+          { role: "Conclusion", idea: "Transport first; housing near stations", develop: [] },
         ],
         model:
-          "In many developing countries, the steady movement of people from rural areas into one or two enormous cities has become a defining feature of modern life. Some argue that public money would be better spent on smaller cities and towns than on these megacities. I largely agree, although I believe that megacities cannot simply be neglected.\n\nThe case for investing in smaller cities rests mainly on the uneven distribution of opportunity. When the best universities, hospitals and employers are concentrated in a single city, young people have little choice but to leave their home provinces, and the resulting overcrowding places severe strain on housing and transport. The development of strong regional centres, with good jobs and reliable services, would give people a genuine alternative. It would also ease the pressure on the megacity itself, since a reduction in the number of new arrivals would give its infrastructure time to catch up.\n\nNevertheless, a complete shift of investment away from megacities would be unwise. Millions of people already live in them, and the deterioration of their roads, drainage and public transport would harm both residents and the national economy, which typically depends heavily on these cities. Some spending, such as flood protection in low-lying delta cities, is not optional but essential.\n\nThe most sensible approach, in my view, is therefore one of balance. Governments should give priority to the improvement of regional cities, particularly through the relocation of public institutions and incentives for businesses, while continuing to maintain essential infrastructure in the largest cities.\n\nIn conclusion, investing in smaller cities is a wise long-term strategy, but it should complement rather than replace spending on the megacities where so many people already live.",
-        trap: "Nominalisation makes writing compact, but too many nouns in one sentence make it hard to read. Aim for one or two noun phrases per sentence, and keep a clear verb.",
+          "The rapid growth of megacities has placed enormous pressure on their infrastructure. Of the many areas that need investment, public transport and affordable housing are arguably the most urgent, since both determine whether ordinary people can live decent lives in the city.\n\nThe case for public transport rests largely on the cost of congestion. In cities such as Hà Nội or Jakarta, millions of people lose hours every day in traffic, and the resulting pollution damages their health. An efficient metro system reduces both problems at once. Its main drawback is the time it takes: a single line can take a decade to complete, and costs frequently rise far beyond the original estimates.\n\nAffordable housing addresses a different but related problem. As rents rise, nurses, teachers and young workers are forced further and further from the city centre. Some commentators argue that young people can no longer afford to live where they work, and in many cities this is hardly an exaggeration. Yet building cheap homes in central districts is extremely difficult when land is so scarce.\n\nIn my view, public transport deserves priority, precisely because it widens the area in which people can realistically live. A fast train line turns a distant suburb with low rents into a practical place to live, which eases the housing shortage without requiring land in the centre. The most effective strategy would therefore be to invest in transport first and then encourage affordable housing around the new stations, so that the two kinds of investment support each other.",
+        trap: "Use your own words for the opinions. Copying a quotation into your essay word for word shows the examiner nothing about your language.",
+      },
+      {
+        label: "Writing 2 · C1 Advanced Part 2 (proposal)",
+        task: 2,
+        prompt:
+          "Your city council has asked residents to suggest how a run-down area near the river could be improved. Write a proposal for the council. In your proposal, you should describe the area as it is now, suggest how it could be changed, and explain how local people would benefit.\n\nWrite your proposal.",
+        target: "Write your answer in 220–260 words in an appropriate style.",
+        plan: [
+          { role: "Introduction", idea: "Heading; purpose", develop: [] },
+          { role: "The area now", idea: "Nominalisation for formal style", develop: ["empty warehouses, broken pavements, no lighting"] },
+          { role: "Proposed changes", idea: "Two or three changes", develop: ["riverside park; small market in one warehouse; cycle path"] },
+          { role: "Benefits", idea: "Who gains", develop: ["families, small traders, commuters"] },
+          { role: "Conclusion", idea: "Persuade", develop: ["low cost, quick results"] },
+        ],
+        model:
+          "Proposal for the improvement of the Riverside district\n\nIntroduction\nThe purpose of this proposal is to suggest how the area between Bến Street and the river could be transformed into a space that local residents would use and value.\n\nThe area at present\nAt present, the district is largely abandoned. Four large warehouses have stood empty for several years, the pavements are broken, and the absence of street lighting means that few people walk there after dark. As a result, one of the most attractive parts of the city, its riverbank, is effectively closed to the public.\n\nProposed changes\nI would suggest three changes. Firstly, the land along the water could be turned into a park with trees, benches and a children's playground. Secondly, one of the warehouses could be converted into a covered market, offering low rents to small traders and food stalls. Finally, a cycle path along the river would connect the area to the city centre.\n\nBenefits for local people\nThe park would give families in this densely populated district a safe outdoor space, which they currently lack. The market would create jobs and attract visitors, providing a boost for local businesses. In addition, the cycle path would offer commuters a pleasant and healthy alternative to the main road.\n\nConclusion\nThese changes would require relatively modest investment, yet they would bring a neglected area back to life. I strongly recommend that the council considers them when planning next year's budget.",
       },
     ],
   },
@@ -358,7 +363,7 @@ export const C1_02: CourseUnit = {
       ["nominalised subject", "The rapid expansion of these cities has been driven less by births than by migration.", "a whole idea becomes the subject of a new sentence"],
       ["verb → noun + of", "the extraction of groundwater", "an action described as a thing; typical of academic writing"],
       ["adjective → noun + of", "The scarcity of affordable land near city centres", "a quality described as a thing"],
-      ["noun for a trend in Task 1", "a further fall to 6.9 million is forecast for 2030", "varies sentence structure in a report on changing data"],
+      ["nominalisation as the subject", "the absence of street lighting means that few people walk there after dark", "there are no street lights → the absence of street lighting; the noun phrase becomes the subject of means"],
     ],
     vocab: [
       ["infrastructure", "basic systems such as roads, water and power"],
@@ -381,7 +386,7 @@ export const C1_02: CourseUnit = {
     sentences: [
       "The central difficulty is one of timing.",
       "It would be a mistake, however, to treat megacities only as a list of problems.",
-      "The rise in Eastbay's population was even more dramatic.",
+      "In my view, public transport deserves priority, precisely because it widens the area in which people can realistically live.",
     ],
   },
 

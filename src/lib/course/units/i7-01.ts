@@ -246,11 +246,12 @@ export const I7_01: CourseUnit = {
         items: [
           "A projection shows what will happen if the [[assumptions]] hold.",
           "The media generally report projections as [[forecasts]].",
+          "Mortality: for older age groups, errors have usually been [[marginal]].",
           "The assumption that causes the most difficulty: [[fertility]]",
           "1970s projections: fertility fell further and then [[plateaued]] at a lower level.",
           "City example: actual population in 2025 = [[1.45]] million",
-          "Arrivals from the countryside began to fall after [[2012]].",
-          "Journalists usually report only the [[medium]] variant.",
+          "Main cause of the error: fewer young people arrived from the [[countryside]].",
+          "Arrivals began to fall after [[2012]].",
         ],
       },
       {
@@ -259,22 +260,13 @@ export const I7_01: CourseUnit = {
         instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
-            q: "What does the lecturer say about assumptions on mortality?",
+            q: "What does the lecturer say about the range between the high and low variants?",
             options: [
-              "They caused the largest errors in projections made in the 1970s.",
-              "They are more difficult to make than assumptions about migration.",
-              "They have usually produced only small errors for older age groups.",
+              "It is usually too wide to be useful.",
+              "It shows how reliable the assumptions are.",
+              "It is reported accurately by most journalists.",
             ],
-            answer: 2,
-          },
-          {
-            q: "What was the main reason for the error in the city projection?",
-            options: [
-              "Fewer young people moved to the city than expected.",
-              "The birth rate in the city fell faster than expected.",
-              "New factories in the city attracted more workers than expected.",
-            ],
-            answer: 0,
+            answer: 1,
           },
           {
             q: "In their assignment, students must",

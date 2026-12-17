@@ -8,7 +8,7 @@ export const C1_R1: CourseCheck = {
   title: "Review 1: Units 1–6",
   covers: "Units 1–6",
   intro:
-    "This review covers Units 1–6: tense and aspect for stance and distance, nominalisation, inversion for emphasis, hedging and boosting, participle clauses and conditionals without if, with the vocabulary of cognition and communication, urban growth, research ethics, the economy, healthcare policy and AI in education. Work without the units, then check your answers and revisit any unit where you lost marks. Allow about 90 minutes: reading 20 minutes, language exercises 30 minutes and writing 40 minutes. Practise the speaking questions with a partner in class.",
+    "This review covers Units 1–6: tense and aspect for stance and distance, nominalisation, inversion for emphasis, hedging and boosting, participle clauses and conditionals without if, with the vocabulary of cognition and communication, urban growth, research ethics, the economy, healthcare policy and AI in education. Work without the units, then check your answers and revisit any unit where you lost marks. Allow about 90 minutes: reading 20 minutes, language exercises 25 minutes and writing 45 minutes. The speaking and writing follow the Cambridge C1 Advanced format. Practise the speaking questions with a partner in class.",
 
   reading: {
     title: "Thinking with the machine",
@@ -118,19 +118,21 @@ export const C1_R1: CourseCheck = {
   ],
 
   speaking: [
-    "Part 1: Do you think the way you speak changes depending on who you are talking to?",
-    "Part 2: Describe a piece of technology that has changed the way you learn. You should say what it is, when you started using it and how you use it, and explain whether it has made you a better learner.",
-    "Part 3: Should a city's growth be planned centrally, or should it be left to develop naturally?",
-    "Part 3: Were AI to replace teachers in some subjects, what might be lost?",
-    "Part 3: To what extent should scientists be free to research whatever they choose?",
+    "Part 1 (interview): Do you think the way you speak changes depending on who you are talking to?",
+    "Part 1 (interview): How has technology changed the way you study?",
+    "Part 2 (long turn, the pictures are described in words): Picture A shows a student revising with an AI tutor on a laptop; picture B shows a group of students arguing about a problem in a library; picture C shows a teacher helping one student after class. Choose two of the pictures and say what the students might be learning in these situations and how effective this way of learning might be. Talk for about a minute. Your partner then answers: Which way of learning suits you best? (about 30 seconds)",
+    "Part 3 (collaborative task): Here are some things a city could spend money on: public transport, parks, housing, research centres and hospitals. Talk together for two minutes about how each one might improve life in the city. Then you have one minute to decide which one should come first.",
+    "Part 4 (discussion): Should a city's growth be planned centrally, or should it be left to develop naturally?",
+    "Part 4 (discussion): Were AI to replace teachers in some subjects, what might be lost?",
+    "Part 4 (discussion): To what extent should scientists be free to research whatever they choose?",
   ],
 
   writing: {
     prompt:
-      "Some people argue that governments should fund scientific research only if it is likely to produce practical benefits for society. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-    target: "at least 250 words in 40 minutes (around Band 8: the model has about 300 words)",
+      "C1 Advanced Part 2 (proposal). Your college has received money from a local company to improve the way students learn. The director has asked students to send in proposals. Your proposal should describe one way of using technology to help students learn, explain how it would benefit them, and suggest how to avoid any problems it might cause.\n\nWrite your proposal.",
+    target: "220–260 words in about 45 minutes (C1 Advanced Part 2: the model has about 245 words)",
     model:
-      "Governments face growing pressure to justify every item of public spending, and scientific research is no exception. It is therefore understandable that some people want public money to support only projects with obvious practical value. While I accept that applied research deserves a substantial share of funding, I disagree that it should be the only kind supported, largely because the value of research is so difficult to predict.\n\nThere is undeniably a strong case for prioritising practical work. Public money is limited, and citizens are entitled to expect a return on it, whether in the form of cheaper medicines, more resilient crops or safer buildings. In a country with pressing needs in health care and infrastructure, funding projects with no clear application might reasonably be seen as a luxury.\n\nNevertheless, this argument rests on the assumption that we can know in advance which research will prove useful, and experience suggests otherwise. Many technologies we now depend on grew out of curiosity-driven work whose applications only became apparent decades later. Had funding bodies insisted on immediate benefits, much of that work would never have taken place. Moreover, basic research trains the scientists who later solve applied problems; cut it, and the supply of expertise gradually dries up.\n\nA more sensible policy, in my view, would be to reserve a fixed proportion of the research budget for projects judged on scientific merit alone, while directing the remainder towards national priorities. This would allow governments to remain accountable without sacrificing discoveries that no one can plan for.\n\nIn conclusion, practical benefit is a legitimate criterion for funding, but it should not be the only one. Not only would an exclusively applied approach be short-sighted, but it would also undermine the very capacity that makes useful research possible.",
+      "Proposal: an AI study coach for every student\n\nIntroduction\nThe aim of this proposal is to recommend how the company's donation could be used to support learning. I suggest providing all students with access to an AI study coach, linked to the college's own course materials.\n\nWhat the coach would do\nThe coach would be available at any time through a simple app. Students could ask it to explain a difficult point again, set them practice questions on a topic and give instant feedback on short answers. Crucially, it would be limited to the content of our courses, so that its explanations matched what teachers actually teach.\n\nBenefits\nThe main advantage would be personalised support outside class hours, when most students do their revision. Those who are reluctant to ask questions in front of others would be able to do so privately. Teachers, in turn, would receive a weekly summary of the topics students found hardest, allowing them to plan lessons more effectively.\n\nAvoiding problems\nThere is, admittedly, a risk that some students would use the coach to do their work for them. To prevent this, it should be designed to guide students towards answers rather than supply them, and assignments should continue to be written in class. Students' data should also be stored securely and never shared with third parties.\n\nConclusion\nIf introduced carefully, an AI study coach would make expert help available to every student, at a fraction of the cost of individual tutoring.",
   },
 
   vnTip:

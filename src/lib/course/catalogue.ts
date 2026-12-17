@@ -7,6 +7,9 @@
  */
 import { COURSE_FRAMEWORK, type LevelPlan } from "./framework";
 import { IELTS_FRAMEWORK } from "./framework-ielts";
+
+/** Core English B2–C2 use the Cambridge English exam formats for Writing and Speaking. */
+const CAMBRIDGE_EXAM: Record<string, string> = { B2: "B2 First", C1: "C1 Advanced", C2: "C2 Proficiency" };
 import type { Level } from "./types";
 import { levelColor } from "@/lib/format";
 
@@ -112,7 +115,11 @@ export function included(c: Course): string[] {
   const common = [
     `${c.classes} live classes of ${c.classMinutes} minutes (${hours} hours) in a small group, over ${c.weeks} weeks`,
     `Every unit online: ${c.series === "ielts" ? "Reading, Listening, Writing and Speaking with IELTS-style questions" : "the nine parts of each unit"}, marked at once, with your progress saved`,
-    "Writing marked by AI against the IELTS band descriptors, then checked by your teacher",
+    c.series === "ielts"
+      ? "Writing marked by your teacher with AI help, plus IELTS band scores from the Writing practice, marked by AI against the band descriptors"
+      : CAMBRIDGE_EXAM[c.level]
+        ? `Writing and Speaking tasks in the Cambridge ${CAMBRIDGE_EXAM[c.level]} format, marked by your teacher with AI help`
+        : "Writing marked by your teacher with AI help",
     "Listening recordings in natural voices, and Speaking practice with feedback",
     `The ${c.series === "ielts" ? "course book" : "level book"} to read online and as a PDF to download`,
     "A homework plan for every day, two reviews and an end-of-course test with a written report",
@@ -142,6 +149,8 @@ function coreUnitWeeks(level: Level, no: number, startWeek: number): Week[] {
   const p = COURSE_FRAMEWORK.find((l) => l.code === level)!.units.find((u) => u.no === no)!;
   const code = `${level}-${String(no).padStart(2, "0")}`;
   const t = `Unit ${no}: ${p.title}`;
+  const cam = CAMBRIDGE_EXAM[level];
+  const c2 = level === "C2";
   return [
     {
       no: startWeek,
@@ -164,11 +173,11 @@ function coreUnitWeeks(level: Level, no: number, startWeek: number): Week[] {
       code,
       kind: "unit",
       days: days([
-        cls("Class 3: listening and speaking", ["Listening: answer the questions, then listen with the script", "Pronunciation check", "Speaking Part 1 and the Part 2 card in pairs"], m),
+        cls("Class 3: listening and speaking", ["Listening: answer the questions, then listen with the script", "Pronunciation check", cam ? (c2 ? "Speaking Part 1 and the collaborative task with pictures, in pairs" : "Speaking Part 1 and the long turn with pictures, in pairs") : "Speaking Part 1 and the Part 2 card in pairs"], m),
         hw("Listen again", ["Listen to the recording twice more, once with the script", "Listening questions online"]),
-        hw("Speaking", ["Record your Part 2 long turn (1 to 2 minutes)", "Compare it with the model answer and note 3 phrases to use"]),
-        cls("Class 4: writing", [`Writing: ${p.skills}`, "Plan the task together and look at the model", "Speaking Part 3 discussion"], m),
-        hw("Write and hand in", ["Write the unit's writing task", "Hand it in online: the AI marks it, then your teacher checks it"], 45),
+        hw("Speaking", [cam ? `Record your long turn (${c2 ? "about 2 minutes" : "about 1 minute"})` : "Record your Part 2 long turn (1 to 2 minutes)", "Compare it with the model answer and note 3 phrases to use"]),
+        cls("Class 4: writing", [cam ? `Writing: the ${cam} Part 1 essay and Part 2 task` : `Writing: ${p.skills}`, "Plan the task together and look at the model", cam ? (c2 ? "Speaking: the long turn and discussion (Part 3)" : "Speaking: the collaborative task and discussion (Parts 3 and 4)") : "Speaking Part 3 discussion"], m),
+        hw("Write and hand in", ["Write the unit's writing task", "Hand it in online: your teacher marks it, with AI help"], 45),
         hw("Language to remember", ["Learn the 'Language to remember' sentences by heart", "Unit review quiz online (marks itself)"], 25),
         rest(["Rest. Read your teacher's feedback before the next class."]),
       ]),
@@ -189,7 +198,7 @@ function coreCheckWeek(level: Level, kind: "R1" | "R2" | "T", week: number): Wee
         { kind: "test", title: "Test, part 1", tasks: ["Reading test", "Grammar and vocabulary test"], minutes: m },
         hw("Look back", ["Read your marked test and correct your mistakes", "Re-read the 'Language to remember' pages of the units you found hard"]),
         hw("Get ready to speak", ["Practise the speaking questions with a friend or record yourself"]),
-        { kind: "test", title: "Test, part 2", tasks: ["Writing task, timed", "Short speaking test with the teacher"], minutes: m },
+        { kind: "test", title: "Test, part 2", tasks: ["Writing task, timed", CAMBRIDGE_EXAM[level] ? `Speaking test in pairs, in the ${CAMBRIDGE_EXAM[level]} format` : "Short speaking test with the teacher"], minutes: m },
         hw("Your report", ["Read your end-of-level report: scores, strengths and what to work on next"], 20),
         hw("Next step", ["Talk to the teacher about your next course"], 15),
         rest(["Rest. Well done on finishing the level."]),

@@ -8,7 +8,7 @@ export const B2_R2: CourseCheck = {
   title: "Review 2: Units 7–12",
   covers: "Units 7–12",
   intro:
-    "This review covers Units 7–12: modals of deduction, wish and if only, reporting verbs, reference and substitution, gerunds and infinitives, and nominalisation and hedging, with the vocabulary of crime and the law, culture, advertising, transport, ageing and the economy. Do it without looking back at the units, then check your answers and go back to any unit where you made several mistakes. Allow about 90 minutes: reading 20 minutes, language exercises 30 minutes and writing 40 minutes. Practise the speaking questions with a partner in class.",
+    "This review covers Units 7–12: modals of deduction, wish and if only, reporting verbs, reference and substitution, gerunds and infinitives, and nominalisation and hedging, with the vocabulary of crime and the law, culture, advertising, transport, ageing and the economy. Do it without looking back at the units, then check your answers and go back to any unit where you made several mistakes. Allow about 90 minutes: reading 20 minutes, language exercises 30 minutes and writing 40 minutes. Practise the speaking questions with a partner in class. The speaking and writing in this review use the IELTS format, as a first taste of the test many learners take after B2.",
 
   reading: {
     title: "Why \"new and improved\" still works",

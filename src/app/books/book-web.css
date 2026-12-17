@@ -663,6 +663,20 @@
 .cb-data { margin: 2mm auto 1mm; width: 80%; }
 .cb-data caption { caption-side: top; font-size: 8pt; font-weight: 800; color: var(--ink); text-align: left; padding-bottom: 1mm; }
 .cb-data td, .cb-data thead th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+/* Cambridge English speaking (Core B2–C2): pictures described in words, the collaborative task, notes and texts in writing tasks */
+.cb-note { font-size: 8.6pt; color: var(--ink-soft, #555); margin: 1.5mm 0 2.5mm; font-style: italic; }
+.cb-pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(48mm, 1fr)); gap: 2mm; margin: 2mm 0; }
+.cb-pic { position: relative; border: 1px dashed var(--mint-700, #2f7d6b); border-radius: 1.5mm; padding: 2mm 3mm 2mm 9mm; background: #fff; font-size: 9pt; line-height: 1.45; break-inside: avoid; }
+.cb-pic p { margin: 0; }
+.cb-pic-tag { position: absolute; left: 2mm; top: 2mm; width: 5mm; height: 5mm; line-height: 5mm; text-align: center; border-radius: 50%; background: var(--mint-700, #2f7d6b); color: #fff; font-weight: 700; font-size: 8.5pt; }
+.cb-mindmap { list-style: none; display: flex; flex-wrap: wrap; gap: 1.5mm; padding: 0; margin: 2mm 0; }
+.cb-mindmap li { border: 1px solid var(--mint-700, #2f7d6b); border-radius: 4mm; padding: 0.8mm 3mm; font-size: 9pt; background: #fff; }
+.cb-wnotes { margin: 1.5mm 0 1mm; padding-left: 5mm; }
+.cb-wnotes li { margin: 0.4mm 0; }
+.cb-wquote { margin: 0.6mm 0; font-style: italic; }
+.cb-wtext { border-left: 2px solid var(--mint-700, #2f7d6b); padding: 1mm 0 1mm 3mm; margin: 2mm 0; break-inside: avoid; }
+.cb-wtext-title { font-weight: 700; margin: 0 0 1mm; }
+.cb-wtext p { margin: 0; }
 .cb-letter { padding: 2mm 4mm; font-family: var(--font-serif), serif; font-size: 9.6pt; line-height: 1.55; color: var(--ink); white-space: pre-line; }
 
 /* Self-check */

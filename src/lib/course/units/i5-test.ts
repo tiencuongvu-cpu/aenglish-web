@@ -8,7 +8,7 @@ export const I5_TEST: CourseCheck = {
   title: "End-of-course test",
   covers: "Units 1–12",
   intro:
-    "This test covers all twelve units of the Academic IELTS Band 5–7 course. Spend 20 minutes on the Reading passage and its 13 questions, 25 minutes on the language exercises and 40 minutes on the Writing task, then take a speaking test of about 12 minutes with your teacher. Work without a dictionary or your notes, and write your answers exactly as the instructions ask, because spelling and word limits count in the real test. The reading is at the level of an IELTS Academic passage, and the writing is marked with the four IELTS criteria, so your result gives a rough guide to your band score. If you score 65% or more in Reading and Language in use, and your essay reaches Band 6.5 or above, you are ready to move on to the Band 7–8 course.",
+    "This test covers all twelve units of the Academic IELTS Band 5–7 course. Spend 20 minutes on the Reading passage and its 13 questions, 25 minutes on the language exercises and 40 minutes on the Writing task, then take a speaking test of about 12 minutes with your teacher. Work without a dictionary or your notes, and write your answers exactly as the instructions ask, because spelling and word limits count in the real test. The reading is at the level of an Academic IELTS passage, and the writing is marked with the four IELTS criteria, so your result gives a rough guide to your band score. If you score 65% or more in Reading and Language in use, and your essay reaches Band 6.5 or above, you are ready to move on to the Band 7–8 course.",
 
   reading: {
     title: "Cooler streets",
@@ -24,7 +24,7 @@ export const I5_TEST: CourseCheck = {
     tasks: [
       {
         kind: "tfng",
-        title: "Questions 1–5: True / False / Not Given",
+        title: "True / False / Not Given",
         instruction:
           "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. FALSE means the passage says the opposite; NOT GIVEN means the passage does not say. Do not use your own knowledge.",
         items: [
@@ -37,7 +37,7 @@ export const I5_TEST: CourseCheck = {
       },
       {
         kind: "choice",
-        title: "Questions 6–9: Matching information",
+        title: "Matching information",
         instruction:
           "Which paragraph, A–G, contains the following information? You may use any letter more than once. The information is usually a detail inside a paragraph, not its main idea, so scan for the same meaning in different words.",
         items: [
@@ -49,7 +49,7 @@ export const I5_TEST: CourseCheck = {
       },
       {
         kind: "gaps",
-        title: "Questions 10–13: Summary completion",
+        title: "Summary completion",
         instruction:
           "Complete the summary of paragraph E. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer. The answers come in the same order as the passage.",
         items: [

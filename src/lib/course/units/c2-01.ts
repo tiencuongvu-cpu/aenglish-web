@@ -8,14 +8,14 @@ export const C2_01: CourseUnit = {
   title: "What do we know?",
   theme: "Knowledge",
   topic: "science",
-  ielts: "Reading at Band 8–9: recognising distractors in multiple choice and Yes / No / Not Given",
+  ielts: "C2 Proficiency Writing: essay and article; C2 Proficiency Speaking: long turn and collaborative task; IELTS Reading at Band 8–9: recognising distractors in multiple choice and Yes / No / Not Given",
   goals: [
     "read a dense academic text on knowledge and evidence and see through Band 8–9 distractors",
     "use modal verbs, reporting verbs and stance adverbials to make a claim exactly as strong as the evidence",
     "follow a public lecture on trust and testimony and note precise details",
     "move sentence stress to sharpen or change what you mean",
-    "talk for two minutes about changing your mind, with natural precision",
-    "write a Band 9 Task 1 report on survey data and a Task 2 essay on the value of expertise",
+    "discuss pictures of how people gain knowledge with a partner, then speak for two minutes on a question card with natural precision (C2 Proficiency Speaking)",
+    "write a C2 Proficiency essay that summarises and evaluates two texts on expertise, and an article about a belief you changed",
   ],
 
   warmup: {
@@ -169,7 +169,7 @@ export const C2_01: CourseUnit = {
       {
         wrong: "This survey proves that young people trust social media.",
         right: "This survey suggests that many young people trust social media.",
-        why: "One survey rarely proves anything. At Band 8–9 the strength of the verb and the quantifier must match the evidence; overclaiming counts as imprecision.",
+        why: "One survey rarely proves anything. At C2 level the strength of the verb and the quantifier must match the evidence; overclaiming counts as imprecision.",
       },
       {
         wrong: "The results may well to change our view.",
@@ -329,90 +329,97 @@ export const C2_01: CourseUnit = {
   },
 
   speaking: {
+    exam: "C2 Proficiency",
     part1: [
       "Where do you usually get your news from?",
       "Do you ever check whether something you read online is true?",
       "Is there a subject you would like to know much more about?",
       "Did you enjoy science at school? Why or why not?",
     ],
-    card: {
-      cue: "Describe a time when you changed your mind about something important.",
-      points: ["what you used to believe", "what made you change your mind", "how you checked the new information"],
-      explain: "and explain how you felt about changing your mind.",
-    },
-    notes: [
-      "used to think: breakfast = most important meal",
-      "grandmother's golden rule; never questioned it",
-      "uni nutrition module: trace one 'fact' to its source",
-      "studies: healthier people also slept, exercised more; depends on the person",
-      "felt: embarrassed, then oddly liberating",
+    pictures: [
+      "A doctor is pointing to a scan on a screen while a patient and her husband listen closely.",
+      "A teenager is following a video on a phone to repair the chain of a bicycle in a garage.",
+      "An elderly farmer is showing a group of students how to read the clouds before rain.",
+      "A contestant on a television quiz show is thinking hard, with the audience watching in silence.",
+      "Two researchers are disagreeing in front of a whiteboard covered with graphs.",
     ],
-    model: {
-      band: "Band 9",
-      text:
-        "I'd like to talk about something fairly ordinary, actually, which is breakfast. For most of my life I was absolutely convinced that breakfast was the most important meal of the day. It was one of my grandmother's golden rules, and it never occurred to me to question it. If I skipped breakfast, I genuinely believed I'd be useless by ten o'clock.\n\nWhat changed my mind was a nutrition module I took in my second year at university. Our lecturer asked us to bring in one health 'fact' we were completely sure of, and then trace it back to its source. I chose breakfast, assuming it'd be the easiest one to back up. It turned out to be anything but. When I actually sat down with the research summaries she recommended, the picture was far murkier than I'd expected. Some studies found that people who ate breakfast were healthier, but they also tended to exercise more and sleep better, so it was hard to say which was doing the work. The more carefully designed studies seemed to suggest it depends a great deal on the individual.\n\nSo I didn't swing to the opposite extreme and decide breakfast was pointless. That would've been just as unjustified. What I concluded was something more modest: that it's probably fine either way, and that I should listen to my own body rather than a slogan.\n\nAs for how I felt, I have to admit I was a bit embarrassed at first. It's humbling to realise you've been repeating something for twenty years without a shred of evidence. But after a while it felt oddly liberating. It made me far more curious about where my other 'facts' come from, and I think I'm a slightly more careful thinker as a result. Though I should say, I still eat breakfast most days, simply because I enjoy it.",
+    collab: {
+      first: "How much do these people need to trust the source of their information?",
+      task: "Now look at all the pictures. Imagine that a science museum is planning an exhibition called “How do we know?”, and these pictures show some ideas for it.",
+      question: "Talk together about what each picture suggests about the different ways people gain knowledge.",
+      decide: "decide which picture would make the most thought-provoking poster for the exhibition.",
     },
-    part3: [
+    longTurn: {
+      task: "Here is a card with a question for you to talk about. You can use the ideas on the card if you like.",
+      question: "How far should people rely on experts when making decisions about their own lives?",
+      ideas: ["health", "money", "information online"],
+      partner: "Is it ever right to ignore expert advice?",
+    },
+    model: {
+      band: "C2 Proficiency: a strong answer (Grade A)",
+      text:
+        "I'd say we should rely on experts a good deal more than we sometimes admit, but not unconditionally, and the extent depends very much on the area.\n\nHealth is the clearest case. Most of us simply aren't in a position to interpret a blood test or weigh up the risks of a treatment, so deferring to a doctor isn't naive; it's rational. That said, a good doctor will explain the options rather than dictate, and patients are entitled to ask questions, or to seek a second opinion when something doesn't add up.\n\nMoney is murkier. Financial advisers do have expertise, but they may also have an interest in selling particular products, so trust there ought to be conditional on knowing how the adviser is paid. In other words, it isn't only a question of competence but of incentives.\n\nThe internet complicates all of this, because it gives everyone the impression that the answer is a few clicks away. Reading a dozen articles on nutrition can make someone feel well informed, when in reality they've merely encountered a dozen opinions, some of them by people with no expertise whatsoever. Ironically, judging which online sources to trust is itself a kind of expertise.\n\nSo on balance, I'd argue that the sensible position lies somewhere between blind deference and reflexive suspicion. We should rely on experts where their knowledge is genuine and their interests are transparent, while keeping enough independence of mind to notice when something doesn't ring true.",
+    },
+    part4: [
       "Why do people sometimes go on believing information that has clearly been shown to be false?",
       "Should schools teach students how to judge the reliability of a source? How might they do it?",
       "Are experts trusted more or less than they were a generation ago? Why might that be?",
     ],
     phrases: [
-      "It never occurred to me to question …",
-      "It turned out to be anything but.",
-      "The picture was far murkier than I'd expected.",
-      "I didn't swing to the opposite extreme and …",
-      "What I concluded was something more modest: …",
-      "It's humbling to realise that …",
+      "it depends very much on the area",
+      "deferring to … isn't naive; it's rational",
+      "when something doesn't add up",
+      "it isn't only a question of … but of …",
+      "Ironically, …",
+      "somewhere between blind deference and reflexive suspicion",
+      "Wouldn't you say that …?",
+      "I take your point, but surely …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the percentage of adults in Thành Lâm, a medium-sized city, who said they trusted seven sources of information 'a great deal' or 'quite a lot' in 2015 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Adults who trust each source 'a great deal' or 'quite a lot', Thành Lâm (%)",
-          head: ["Source of information", "2015", "2025"],
-          rows: [
-            ["Doctors and nurses", "82", "79"],
-            ["Scientists", "74", "71"],
-            ["Teachers", "70", "72"],
-            ["Friends and family", "66", "68"],
-            ["Television news", "61", "44"],
-            ["National newspapers", "55", "36"],
-            ["Social media", "29", "33"],
-          ],
-        },
-        target: "170–200 words",
+        label: "Writing 1 · C2 Proficiency Part 1 (essay)",
+        task: 2,
+        prompt: "Read the two texts below on the value of expert knowledge.",
+        texts: [
+          {
+            title: "The end of the expert?",
+            text: "For most of history, knowledge was scarce and guarded by those who had spent years acquiring it. That world has gone. Anyone with a phone can now consult the same research papers, lectures and data that were once reserved for specialists. Experts, moreover, have hardly covered themselves in glory: economists failed to foresee financial crises, and dietary advice has reversed itself more than once. Collective intelligence, in which thousands of ordinary users check and correct one another, may now be a more reliable guide than the pronouncements of a few authorities.",
+          },
+          {
+            title: "Why expertise still matters",
+            text: "Access to information is not the same as understanding it. A research paper is of little use to a reader who cannot judge its methods or tell a strong finding from a weak one. It is precisely this judgement, built up over years of training and practice, that experts possess. That experts are sometimes wrong is undeniable, but their errors are usually exposed by other experts, not by the crowd. Online communities, for their part, are just as capable of spreading a confident mistake as of correcting one.",
+          },
+        ],
+        instruction:
+          "Write an essay summarising and evaluating the key points from both texts. Use your own words throughout as far as possible, and include your own ideas in your answer.",
+        target: "Write your answer in 240–280 words.",
         plan: [
-          { role: "Intro", idea: "Paraphrase what the table shows", develop: ["the proportion of adults who placed a high degree of trust in …"] },
-          { role: "Overview", idea: "Two or three big ideas, no figures", develop: ["health, science, education: most trusted, stable", "news media: sharp fall", "social media: lowest, small rise"] },
-          { role: "Body 1", idea: "The stable, trusted group", develop: ["doctors 82 → 79, scientists 74 → 71", "teachers 70 → 72, friends and family 66 → 68"] },
-          { role: "Body 2", idea: "The big changes", develop: ["TV news 61 → 44; newspapers 55 → 36 (−19 points)", "social media 29 → 33, still last"] },
+          { role: "Intro", idea: "The question both texts address", develop: [] },
+          { role: "Text 1", idea: "Summarise and evaluate", develop: ["information now open to all; experts' failures; collective checking", "fair on access, but overstates the crowd"] },
+          { role: "Text 2", idea: "Summarise and evaluate", develop: ["information is not understanding; experts correct experts", "persuasive, though a little defensive"] },
+          { role: "Own view", idea: "Expertise has changed, not disappeared", develop: ["experts must now explain, not just pronounce"] },
         ],
         model:
-          "The table compares the proportion of adults in Thành Lâm who placed a high degree of trust in seven sources of information in 2015 and 2025.\n\nOverall, people working in health, science and education remained the most trusted sources throughout the period, whereas confidence in the traditional news media fell markedly. Social media was the least trusted source in both years, despite a modest rise.\n\nIn 2015, doctors and nurses enjoyed the trust of 82% of adults, followed by scientists at 74% and teachers at 70%. A decade later, these figures had barely changed: the first two slipped slightly, to 79% and 71% respectively, while teachers edged up to 72%. Friends and family showed similar stability, rising marginally from 66% to 68%.\n\nBy far the most significant shifts concerned the news media. Trust in television news dropped from 61% to 44%, and national newspapers saw an even sharper decline, from 55% to just 36%, a fall of 19 percentage points. Social media, by contrast, gained some ground, climbing from 29% to 33%, although it remained the least trusted source of all.",
-        trap: "A Band 9 overview states the big picture without figures. Do not open the overview with \"Overall, 82% of adults trusted doctors\": that is a detail, not a key feature.",
+          "Whether expert knowledge has lost its value in an age of freely available information is the question at the heart of both texts, although they reach opposing conclusions.\n\nThe first text contends that the monopoly specialists once held over knowledge has been broken, since research and data are now within everyone's reach. It reinforces this claim by pointing to well-known failures of expert prediction and suggests that large online communities, correcting one another, may prove more dependable. The point about access is hard to dispute. However, the argument rests on a questionable assumption: that thousands of people checking a claim are necessarily better at it than a few who understand it deeply.\n\nThe second text exposes precisely this weakness. It distinguishes between having access to information and being able to interpret it, arguing that the capacity to evaluate evidence is what training provides. It concedes that experts make mistakes but observes that these are generally detected by other specialists rather than by the public, while online groups can amplify errors as easily as correct them. This is, to my mind, the more convincing case, although its tone is somewhat defensive and it says little about how experts might regain public trust.\n\nIn my view, expertise has not become less valuable, but the conditions under which it is accepted have changed. Experts can no longer expect to be believed simply because of their credentials; they must explain their reasoning openly and acknowledge uncertainty. Paradoxically, the more information people have, the more they need someone who can help them make sense of it.",
+        trap: "A C2 summary uses your own words. Change the structure of the original as well as the vocabulary: \"Anyone with a phone can now consult…\" becomes \"research and data are now within everyone's reach\".",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (opinion)",
+        label: "Writing 2 · C2 Proficiency Part 2 (article)",
         task: 2,
         prompt:
-          "Some people argue that, because so much information is now freely available online, expert knowledge is less valuable than it used to be. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "280–330 words",
+          "An international magazine is running a series called “I was wrong”. Readers are invited to send in articles describing a belief they once held firmly and later changed. Your article should explain what you believed and why, what made you change your mind, and what the experience taught you about how we form opinions.\n\nWrite your article.",
+        target: "Write your answer in 280–320 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase the claim; give a clear, qualified position", develop: ["disagree: expertise is more valuable, but its value has changed"] },
-          { role: "Body 1", idea: "Information is not knowledge", develop: ["search engines retrieve; experts judge and sift", "the more information, the more we need interpreters"] },
-          { role: "Body 2", idea: "Concession: the monopoly on facts has gone", develop: ["It must be conceded that …", "a healthy change: experts must explain their reasoning"] },
-          { role: "Body 3 and conclusion", idea: "What has changed is how expertise is used", develop: ["store of information → interpreter and guide", "restate the position in one sentence"] },
+          { role: "Title and hook", idea: "A confident belief, stated as it once felt", develop: [] },
+          { role: "The belief", idea: "Why it seemed obvious", develop: ["family, newspapers, the comfort of certainty"] },
+          { role: "The change", idea: "A specific moment", develop: ["a conversation and the evidence behind it"] },
+          { role: "The lesson", idea: "About opinions in general", develop: ["certainty is a feeling, not proof"] },
         ],
         model:
-          "It is often claimed that the internet has made expertise obsolete: if anyone can look up the symptoms of an illness or the principles of engineering in seconds, why should we defer to specialists? I disagree with this view. Easy access to information has, if anything, made genuine expertise more valuable, although it has changed what that value consists of.\n\nThe argument for the decline of experts rests on a confusion between information and knowledge. A search engine can retrieve thousands of pages on a medical condition, but it cannot tell a frightened patient which of them apply to their case, which are out of date and which are simply wrong. That judgement depends on years of training and, crucially, on experience of how general principles play out in particular situations. The more information there is, the more we need people who can sift it.\n\nIt must be conceded that the internet has eroded one traditional source of expert authority: the monopoly on facts. A doctor can no longer rely on patients knowing nothing, and a teacher can no longer present themselves as the only route into a subject. This is, on balance, a healthy development. Experts who are questioned by well-informed non-specialists are more likely to explain their reasoning, and less likely to hide behind their status.\n\nWhat has changed, then, is not whether expertise matters but how it is exercised. The expert of the past was valued as a store of information; the expert of today is valued as an interpreter and a guide, someone who can weigh conflicting evidence and say how confident we are entitled to be. Far from making such people redundant, the flood of information online may well make them indispensable.\n\nIn conclusion, while the internet has rightly ended the expert's monopoly on facts, it has increased rather than reduced our need for informed judgement.",
-        trap: "\"Experts are always right\" and \"the internet makes experts useless\" are both overclaims. A Band 9 position is qualified: state what you concede and how far.",
+          "The day I lost an argument and won something better\n\nUntil I was nineteen, I was absolutely certain that people who were poor were, in most cases, simply not working hard enough. It wasn't a view I had reasoned my way into. I had absorbed it, the way you absorb an accent, from relatives who had built small businesses from nothing and from a steady diet of success stories in the media. If they could do it, the logic went, anyone could.\n\nThe belief survived for years largely because I never put it to the test. It felt like common sense, and common sense, by its very nature, doesn't invite investigation.\n\nWhat finally shook it was not a book or a lecture but a conversation with a classmate at university. She had grown up in a village where the only secondary school was a two-hour walk away, and she described, without a trace of self-pity, how her older sisters had left school at thirteen to earn money for the family. When I trotted out my usual line about hard work, she didn't argue. She simply asked me how many hours a day I thought her sisters had worked. I had no answer.\n\nOver the following months, I began reading properly about social mobility, and the evidence was far more complicated than the stories I had grown up with. Effort matters, of course, but so do health, schooling, connections and plain luck.\n\nWhat the experience taught me is that certainty is a feeling, not a proof. The opinions I held most confidently were often the ones I had examined least, precisely because they had never been challenged. These days, whenever I notice that a view seems too obvious to question, I treat that as a sign that I probably should.",
       },
     ],
   },
@@ -422,7 +429,7 @@ export const C2_01: CourseUnit = {
       ["may well + infinitive", "it may well be the only way it could work", "a strong possibility; more confident than may alone"],
       ["ought to for logical expectation", "when repeated attempts fail, confidence ought to fall", "what should happen if the reasoning is sound"],
       ["stance adverbial", "would, in all likelihood, be both wiser and kinder", "a cautious but confident prediction"],
-      ["concession frame", "It must be conceded that the internet has eroded one traditional source of expert authority", "accept part of the other side before you develop your own view"],
+      ["concession frame", "The point about access is hard to dispute", "accept part of the other side before you develop your own view"],
     ],
     vocab: [
       ["well-placed", "sensible and justified"],

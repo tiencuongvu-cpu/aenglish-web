@@ -8,14 +8,14 @@ export const C1_09: CourseUnit = {
   title: "Work and wellbeing",
   theme: "Work",
   topic: "work",
-  ielts: "Listening Section 3: an academic discussion between a tutor and two students",
+  ielts: "C1 Advanced Writing: essay and proposal; C1 Advanced Speaking: long turn and collaborative task; IELTS Listening Part 3: an academic discussion between a tutor and two students",
   goals: [
     "read a business case study and follow its argument, causes and results",
     "use past modals precisely to criticise, regret and say something was unnecessary (should have, needn't have, didn't need to)",
-    "follow a tutorial discussion about a research project and complete IELTS Section 3 tasks",
+    "follow a tutorial discussion about a research project and complete IELTS Listening Part 3 tasks",
     "use weak forms in past modals (should have /ˈʃʊdəv/) so that you sound fluent and natural",
-    "speak for two minutes about a time you worked too hard, reflecting on what you should have done",
-    "write a Band 8 report on a table and a balanced advantages and disadvantages essay",
+    "compare pictures of people at work, saying what they should or shouldn't have done, and discuss wellbeing at work with a partner (C1 Advanced Speaking)",
+    "write a C1 Advanced essay on what matters most for employees' wellbeing and a proposal to reduce stress at work",
   ],
 
   warmup: {
@@ -192,7 +192,7 @@ export const C1_09: CourseUnit = {
   listening: {
     title: "Tutorial: a case study that went wrong",
     context:
-      "You will hear a tutorial at a university. Two business students, Minh and Sophie, discuss the draft of their case study on a delivery company with their tutor, Dr Carter. This is like IELTS Listening Section 3.",
+      "You will hear a tutorial at a university. Two business students, Minh and Sophie, discuss the draft of their case study on a delivery company with their tutor, Dr Carter. This is like IELTS Listening Part 3.",
     speakers: {
       "Dr Carter": "female, British, university tutor, calm and precise",
       Minh: "male, Vietnamese, business student, fluent and friendly",
@@ -234,7 +234,7 @@ export const C1_09: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening Section 3: Questions 1–4",
+        title: "IELTS Listening Part 3: Questions 1–4",
         instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why did the students choose Riverside Logistics for their case study?", options: ["It is the largest delivery firm in the region.", "One student has a relative who works there.", "Their tutor recommended it to them."], answer: 1 },
@@ -245,7 +245,7 @@ export const C1_09: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening Section 3: Questions 5–10",
+        title: "IELTS Listening Part 3: Questions 5–10",
         instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
         items: [
           "Number of employees surveyed: [[120|a hundred and twenty]]",
@@ -293,90 +293,93 @@ export const C1_09: CourseUnit = {
   },
 
   speaking: {
+    exam: "C1 Advanced",
     part1: [
       "Do you work, or are you a student?",
       "How many hours a day do you usually spend working or studying?",
       "What do you do to relax after a busy day?",
       "Has your attitude to work changed since you were younger?",
     ],
-    card: {
-      cue: "Describe a time when you worked or studied too hard.",
-      points: ["what you were working on", "why you worked so hard", "what effect it had on you"],
-      explain: "and explain what you should have done differently.",
-    },
-    notes: [
-      "final-year thesis: cafés in Hà Nội + social media",
-      "why: wanted distinction (scholarship); supervisor abroad",
-      "6 weeks: 4–5 hrs sleep, skipped meals, no badminton",
-      "flu the week before the deadline",
-      "should have: realistic plan, email supervisor; needn't have rewritten ch. 2",
+    pictures: [
+      "An office worker is still sitting at her desk late at night, surrounded by coffee cups, while the cleaners work around her.",
+      "A man is working on a laptop in a quiet room at home while his young daughter plays on the floor beside him.",
+      "Colleagues are playing table tennis in a bright, modern office break room in the middle of the day.",
     ],
-    model: {
-      band: "around Band 8",
-      text:
-        "I'd like to talk about the last few months of my final year at university, when I was writing my thesis. It was a study of how small cafés in Hà Nội use social media to attract customers, and I'd collected a huge amount of data, probably far more than I actually needed.\n\nThe reason I pushed myself so hard was partly ambition and partly bad luck. I really wanted a distinction, because I was hoping to apply for a scholarship, and on top of that my supervisor went abroad for a conference right at the critical point, so I felt I had to solve every problem on my own.\n\nFor about six weeks I was sleeping four or five hours a night, I was skipping meals, and I gave up badminton, which is usually the thing that keeps me sane. And then, the week before the deadline, I came down with a terrible flu and could barely look at a screen.\n\nSo what should I have done differently? Well, first of all, I should have made a realistic plan at the start instead of just working until I dropped. I also could have emailed my supervisor. She'd told us she was happy to answer questions while she was away, but I was too proud to ask. And the most frustrating thing is that I rewrote my second chapter completely, and I needn't have bothered, because when I finally got feedback, she said the original version was fine.\n\nIn the end I got a good mark, but not the distinction, and I honestly think I'd have done better if I'd rested more. It taught me that working longer isn't the same as working better, and these days I'm much stricter about switching off in the evenings.",
+    longTurn: {
+      task: "Your pictures show people at work in different situations. Look at two of the pictures.",
+      question: "How might these situations affect the people's wellbeing? What might their employers think?",
+      partner: "Which of these working situations would suit you best? Why?",
     },
-    part3: [
+    collab: {
+      task: "Here are some things that employers can do to support their staff's wellbeing, and a question for you to discuss.",
+      question: "How much would these things improve employees' wellbeing?",
+      prompts: ["flexible working hours", "working from home", "a limit on emails after work", "free sports facilities", "regular breaks"],
+      decide: "Which two would make the most difference?",
+    },
+    model: {
+      band: "C1 Advanced: a strong answer (Grade A)",
+      text:
+        "I'll compare the woman working late and the man working from home. The woman looks completely drained. If this is a regular pattern, she's heading for burnout, and she probably should have gone home hours ago. Her employer might see her as committed, but in hindsight, they may regret not noticing how much pressure she was under.\n\nThe man is in a much calmer situation, at least on the surface. Being at home with his daughter means he doesn't waste time commuting, and he can spend more time with his family, which must be good for his wellbeing. The risk, though, is that the boundary between work and home disappears. His employer might worry that he can't concentrate fully with a child in the room.\n\nSo neither situation is ideal. I'd say the man's is healthier, as long as he manages to switch off at the end of the day, which is easier said than done.",
+    },
+    part4: [
       "Who is more responsible for employees' wellbeing: the employer or the employees themselves?",
       "Why do some people find it so difficult to switch off from work in the evenings?",
       "How might the way people work change over the next twenty years?",
     ],
     phrases: [
-      "Looking back, …",
-      "I should have … instead of …",
-      "I needn't have bothered, because …",
-      "The reason I … was partly … and partly …",
-      "If I'd …, I think I'd have …",
-      "It taught me that …",
+      "She's heading for burnout.",
+      "she should have gone home hours ago",
+      "In hindsight, they may regret …",
+      "the boundary between work and home disappears",
+      "easier said than done",
+      "They needn't have …",
+      "That's a fair point, I suppose.",
+      "So we're down to … and …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows average weekly working hours and the percentage of employees reporting high work-related stress in five sectors of one country in 2015 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Working hours and work-related stress by sector, 2015 and 2025",
-          head: ["Sector", "Weekly hours 2015", "Weekly hours 2025", "High stress 2015 (%)", "High stress 2025 (%)"],
-          rows: [
-            ["Manufacturing", "48", "46", "22", "25"],
-            ["Retail", "44", "42", "30", "28"],
-            ["Information technology", "45", "49", "27", "41"],
-            ["Healthcare", "50", "51", "38", "44"],
-            ["Education", "42", "43", "24", "26"],
-          ],
-        },
-        target: "170–200 words (the test asks for at least 150)",
-        plan: [
-          { role: "Intro", idea: "Paraphrase what the table compares", develop: ["weekly hours + share reporting high stress", "five sectors, 2015 and 2025"] },
-          { role: "Overview", idea: "Three key features, no numbers", develop: ["healthcare: highest on both measures, both years", "IT: sharpest rise on both measures", "hours fell only in manufacturing and retail"] },
-          { role: "Body 1", idea: "Healthcare and IT: the rises", develop: ["healthcare 50 → 51 hrs, 38% → 44%", "IT 45 → 49 hrs, 27% → 41%, overtaking retail"] },
-          { role: "Body 2", idea: "Shorter hours did not always mean less stress", develop: ["manufacturing 48 → 46 hrs but stress 22% → 25%", "retail 44 → 42 hrs, stress 30% → 28%; education almost unchanged"] },
-        ],
-        model:
-          "The table compares average weekly working hours and the proportion of staff reporting high levels of work-related stress in five sectors in 2015 and 2025.\n\nOverall, healthcare workers had the longest hours and the highest stress in both years, while information technology saw by far the sharpest rise on both measures. Hours fell in manufacturing and retail but rose elsewhere.\n\nIn 2015, healthcare employees worked 50 hours a week on average, and 38% reported high stress; ten years later, these figures had risen to 51 hours and 44% respectively. The most dramatic change, however, occurred in IT, where the working week lengthened from 45 to 49 hours and the share of stressed employees jumped from 27% to 41%, overtaking retail.\n\nBy contrast, manufacturing and retail both cut their working week by two hours, to 46 and 42 hours respectively. Interestingly, this did not lead to a consistent fall in stress: the figure for retail dropped modestly from 30% to 28%, whereas in manufacturing it actually climbed from 22% to 25%. Education changed little, with hours rising from 42 to 43 and stress from 24% to 26%.",
-        trap:
-          "Do not explain the data with your own ideas (for example, \"because IT companies have tight deadlines\"). Task 1 reports and compares what the table shows; reasons belong in Task 2.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (advantages and disadvantages)",
+        label: "Writing 1 · C1 Advanced Part 1 (essay)",
         task: 2,
         prompt:
-          "In many countries, a growing number of employers now offer flexible working, such as allowing staff to choose their own hours or to work from home. Do the advantages of this development outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "270–320 words (the test asks for at least 250)",
+          "Your class has attended a panel discussion on wellbeing at work. You have made the notes below.\n\nWhich factors are most important for employees' wellbeing?",
+        notes: ["working hours", "flexibility about where and when to work", "relationships with colleagues"],
+        opinions: [
+          "Long hours are the main cause of stress, whatever the job.",
+          "Trusting people to organise their own time is what really matters.",
+          "A good team can make even a hard job enjoyable.",
+        ],
+        instruction:
+          "Write an essay discussing two of the factors in your notes. You should explain which factor you think is more important, giving reasons in support of your answer.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+        target: "Write your essay in 220–260 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Background + a clear answer to the question", develop: ["from rare privilege to normal expectation", "benefits clearly outweigh the risks"] },
-          { role: "Body 1", idea: "Advantages", develop: ["fit work around family life; no long commute", "trust → loyalty → lower recruitment costs", "employers: wider pool of applicants"] },
-          { role: "Body 2", idea: "Disadvantages (admitted honestly)", develop: ["work expands into every hour; hard to switch off", "junior staff lose informal learning"] },
-          { role: "Body 3 and conclusion", idea: "Why the drawbacks can be managed", develop: ["rules on messages; team days in the office", "restate the position with the main reasons"] },
+          { role: "Intro", idea: "Wellbeing now a business issue; hours vs relationships", develop: [] },
+          { role: "Factor 1", idea: "Hours", develop: ["long hours linked to burnout; but some love long hours"] },
+          { role: "Factor 2", idea: "Colleagues", develop: ["support as a buffer against stress; isolation hurts"] },
+          { role: "Which more important", idea: "Relationships", develop: ["hours matter less when work feels shared"] },
+          { role: "Conclusion", idea: "Employers should invest in teams, not only perks", develop: [] },
         ],
         model:
-          "Over the past decade, flexible working has moved from being a rare privilege to a normal expectation in many professions. While this shift brings genuine risks, I believe its benefits, for both employees and employers, clearly outweigh them.\n\nThe most obvious advantage is that flexibility allows people to fit work around the rest of their lives. A parent who can start at seven and finish at three is able to collect their children from school, and an employee who avoids a ninety-minute commute through Hà Nội's rush hour gains time that would otherwise be wasted in traffic. Staff who feel trusted in this way also tend to be more loyal, which reduces the considerable cost of recruiting and training replacements. For employers, flexible arrangements also widen the pool of potential applicants, since talented people no longer need to live near the office.\n\nThere are, admittedly, real drawbacks. When work can be done at any hour, it can easily expand into every hour, and many people who work from home report that they find it harder, not easier, to switch off. Teamwork may also suffer: junior staff in particular learn a great deal from informal conversations that rarely happen on a video call.\n\nHowever, these problems arise largely from poor management rather than from flexibility itself. Clear rules about when messages may be sent, together with regular days when whole teams meet in person, can protect both rest and collaboration. In other words, the disadvantages can be managed, whereas the advantages are built into the arrangement.\n\nIn conclusion, although flexible working needs careful design to stop it from eating into employees' free time, it offers greater independence, a better balance between work and family, and a wider talent pool. For these reasons, I consider it a positive development overall.",
-        trap:
-          "This question asks whether the advantages OUTWEIGH the disadvantages, so you must give a clear answer in the introduction and keep it in the conclusion. Listing both sides with no judgement keeps Task Response below Band 7.",
+          "Employee wellbeing was once regarded as a private matter, but many organisations now recognise that exhausted, unhappy staff are neither productive nor likely to stay. Of the many factors that affect wellbeing, working hours and relationships with colleagues are among the most influential.\n\nThe link between long hours and poor health is well established. Employees who regularly work late have little time to rest or see their families, and over months this can lead to burnout. Yet hours alone do not tell the whole story. Many people work long days in jobs they find meaningful without apparent harm, while others feel stressed in a standard working week.\n\nRelationships with colleagues may explain part of this difference. Supportive colleagues act as a buffer against pressure: they share heavy workloads, notice when someone is struggling and make difficult days more bearable. By contrast, isolation, or a team in which people compete rather than cooperate, can make even a reasonable job feel unbearable. Many people who leave a job, when asked why, mention a manager or a colleague rather than the work itself.\n\nFor these reasons, I believe relationships are the more important factor. Long hours are certainly harmful, but they are far easier to cope with when the work feels shared. Employers would therefore do well to invest in building strong teams, through good management and time for people to get to know each other, rather than relying on perks such as free snacks, which do little to address the causes of stress.",
+        trap: "Be careful with absolute claims. \"Everyone who works long hours gets ill\" is easy to disprove; \"long hours can lead to burnout\" is accurate.",
+      },
+      {
+        label: "Writing 2 · C1 Advanced Part 2 (proposal)",
+        task: 2,
+        prompt:
+          "The manager of the company where you work has noticed that many employees seem tired and stressed. She has asked staff to send in proposals. In your proposal, you should describe the main causes of stress in your workplace, suggest two or three changes, and explain why they would be worth the cost.\n\nWrite your proposal.",
+        target: "Write your answer in 220–260 words in an appropriate style.",
+        plan: [
+          { role: "Introduction", idea: "Purpose", develop: [] },
+          { role: "Causes", idea: "Evidence", develop: ["late emails, open-plan noise, no proper lunch break"] },
+          { role: "Changes", idea: "Three", develop: ["no emails after 7 pm; quiet room; protected lunch hour"] },
+          { role: "Worth the cost", idea: "Business case", develop: ["sick days, staff turnover"] },
+          { role: "Conclusion", idea: "Trial for three months", develop: [] },
+        ],
+        model:
+          "Proposal: reducing stress in the Hà Nội office\n\nIntroduction\nFollowing your request, this proposal identifies the main causes of stress among staff in our office and recommends some practical changes.\n\nMain causes of stress\nConversations with colleagues in several departments point to three recurring problems. Firstly, many people feel obliged to answer emails late in the evening, often because managers send them at that time. Secondly, the open-plan layout makes it very difficult to concentrate, particularly for those whose work involves detailed analysis. Finally, few people take a proper lunch break; most eat at their desks while continuing to work.\n\nRecommended changes\nI would like to suggest three changes. The first is a clear policy that emails sent after seven in the evening need not be answered until the next morning, with managers setting the example. The second is to convert the small storage room on the third floor into a quiet room that anyone can book for focused work. The third is to protect a lunch hour, during which no meetings may be scheduled.\n\nWhy these changes are worth it\nNone of these measures would be expensive. The quiet room would require only some furniture, and the other two cost nothing at all. On the other hand, the cost of stress is considerable: last year, sick days rose noticeably, and three experienced colleagues left the company, each of whom had to be replaced and trained.\n\nConclusion\nI recommend introducing these changes for a three-month trial, after which staff could be asked whether they have made a difference.",
       },
     ],
   },
@@ -408,8 +411,8 @@ export const C1_09: CourseUnit = {
     ],
     sentences: [
       "Wellbeing, the case suggests, is built into the working day, not added on top of it.",
-      "It taught me that working longer isn't the same as working better",
-      "In other words, the disadvantages can be managed, whereas the advantages are built into the arrangement.",
+      "If this is a regular pattern, she's heading for burnout, and she probably should have gone home hours ago.",
+      "Long hours are certainly harmful, but they are far easier to cope with when the work feels shared.",
     ],
   },
 

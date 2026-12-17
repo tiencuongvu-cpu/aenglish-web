@@ -8,14 +8,14 @@ export const C2_09: CourseUnit = {
   title: "Privacy",
   theme: "Technology and rights",
   topic: "society",
-  ielts: "Lexical Resource at Band 9: precise word choice and near-synonyms in speaking and writing; Reading: Yes / No / Not Given, headings and summary completion",
+  ielts: "C2 Proficiency Writing: essay and report; C2 Proficiency Speaking: long turn and collaborative task; IELTS Reading: Yes / No / Not Given, headings and summary completion",
   goals: [
     "follow the line of argument in a dense position paper on privacy and identify the writers' views",
     "choose between near-synonyms such as monitoring, surveillance and scrutiny, or consent and acquiescence, with precision",
     "follow a formal debate on cameras in classrooms and record each speaker's exact position",
     "place the stress correctly in near-synonyms and in word families where the stress moves",
-    "speak for two minutes about a time your privacy was not respected, with Band 9 lexical control",
-    "write a Band 9 Task 1 report, a Task 2 essay and a short position statement",
+    "discuss risks to privacy with a partner, then speak for two minutes on a question card with precise vocabulary (C2 Proficiency Speaking)",
+    "write a C2 Proficiency essay that evaluates two texts on personal data, a report on a college app and a short position statement",
   ],
 
   warmup: {
@@ -132,7 +132,7 @@ export const C2_09: CourseUnit = {
     rules: [
       ["Degree and intensity", "a nurse monitors a patient's heart rate after an operation", "monitor = limited, purposeful, usually open; surveillance = systematic, continuous, often hidden, with a power imbalance; scrutiny = close examination of one case. Choose the word that matches the scale of what happens."],
       ["Connotation: neutral, positive or critical", "Agreement obtained in such conditions is better described as acquiescence", "consent sounds active and informed; acquiescence sounds passive and reluctant. Near-synonyms often share a meaning but carry a different attitude, so your choice signals your judgement."],
-      ["Technical meaning", "the names have been removed, but the people have not", "Some words have fixed meanings in a field: anonymous data cannot be traced to anyone; pseudonymous data can. At Band 9, use the term the expert would use."],
+      ["Technical meaning", "the names have been removed, but the people have not", "Some words have fixed meanings in a field: anonymous data cannot be traced to anyone; pseudonymous data can. At C2 level, use the term the expert would use."],
       ["Collocation decides", "impose penalties proportionate to a company's turnover", "Near-synonyms rarely share partners: impose a penalty (not give), give or withdraw consent, raise a complaint, invade privacy, infringe a right."],
       ["Defining by contrast", "Privacy, in this sense, is less about secrecy than about discretion", "less about X than about Y, not X but Y, X rather than Y: place the near-synonym you reject next to the one you choose, so the reader sees the exact boundary."],
     ],
@@ -278,87 +278,97 @@ export const C2_09: CourseUnit = {
   },
 
   speaking: {
+    exam: "C2 Proficiency",
     part1: [
       "Do you think people of your age care much about privacy?",
       "How much personal information do you usually share online?",
       "Have you ever changed the privacy settings on your phone? Why?",
       "Is there anything you would never post on social media?",
     ],
-    card: {
-      cue: "Describe a time when you felt your privacy was not respected.",
-      points: ["what happened", "who was involved", "how you responded"],
-      explain: "and explain what you learned from the experience.",
-    },
-    notes: [
-      "3 yrs ago: language app, free trial",
-      "asked for contacts + location, 'to improve experience'",
-      "friends + old teacher got invitations in my name",
-      "deleted app, asked company to erase data, checked all permissions",
-      "lesson: consenting ≠ going along with it",
+    pictures: [
+      "A security camera is mounted above the entrance of a residential building, pointing at the door.",
+      "A woman is reading the long privacy terms of an app on her phone with a puzzled expression.",
+      "A smart speaker sits on a kitchen counter while a family talks over breakfast.",
+      "A man is posting photos of his young children on social media.",
+      "Passengers are using facial recognition gates to board a plane at an airport.",
     ],
-    model: {
-      band: "Band 9",
-      text:
-        "I'd like to talk about something fairly minor that nonetheless changed the way I use my phone. It happened about three years ago, when I downloaded a language-learning app that was offering a free trial. I was in a hurry, so when it asked for access to my contacts and my location, I just tapped \"allow\" without really thinking. The request was worded very reassuringly, something like \"to improve your learning experience\", which, in hindsight, should have set alarm bells ringing.\n\nA couple of days later, several friends and even one of my former teachers messaged me to ask why I'd invited them to join the app. I hadn't, of course, or at least not knowingly. The app had used my contact list to send out invitations in my name. Nobody was harmed, strictly speaking, but I felt genuinely embarrassed, and slightly violated, if that's not too strong a word. It wasn't that anything secret had been revealed; it was that someone else had decided who I would contact and what I would say to them.\n\nSo I responded on a few fronts. I deleted the app straight away, and I wrote to the company asking them to erase my data. To be fair to them, they did confirm within a week that they'd done so. Then I went through every app on my phone and revoked any permission that wasn't strictly necessary. A torch app, for instance, had access to my microphone, which is frankly absurd.\n\nWhat I took away from it, I think, is that there's a world of difference between consenting to something and merely going along with it. I'd technically agreed to everything, but I hadn't made an informed choice in any meaningful sense. These days I'm far more discerning: if an app asks for more than it could plausibly need, I simply don't install it.",
+    collab: {
+      first: "How comfortable might people feel in these situations?",
+      task: "Now look at all the pictures. Imagine that a consumer organisation is producing a guide called “Your data, your choice”, and these pictures show situations it might cover.",
+      question: "Talk together about the benefits and risks to privacy in each situation.",
+      decide: "decide which situation people most need advice about.",
     },
-    part3: [
+    longTurn: {
+      task: "Here is a card with a question for you to talk about. You can use the ideas on the card if you like.",
+      question: "Is privacy still possible in the modern world?",
+      ideas: ["technology companies", "governments", "our own choices"],
+      partner: "Do people worry too much or too little about their privacy?",
+    },
+    model: {
+      band: "C2 Proficiency: a strong answer (Grade A)",
+      text:
+        "Strictly speaking, I don't think the kind of privacy people took for granted a generation ago is possible any more. But privacy in a more limited and, perhaps, more meaningful sense is still achievable, provided we're clear about what we're trying to protect.\n\nTechnology companies are where most of the information goes. Every search, purchase and location is recorded, often in exchange for services we don't pay for. The problem isn't so much that data is collected as that it's combined and used in ways we never anticipated, and that the terms explaining this are designed to be agreed to rather than understood. Clearer rules about what can be combined and for how long it can be kept would make a real difference.\n\nGovernments raise a different concern. Some surveillance is legitimate, in investigating serious crime, for example, but it needs proper scrutiny. What worries me is not a single dramatic intrusion but the gradual expansion of monitoring, each step justified as reasonable, until people start to censor themselves without being told to. That chilling effect is hard to measure but very real.\n\nThen there's our own behaviour, which we tend to overlook. Many of us share a great deal voluntarily, including, sometimes, details about our children, who are in no position to consent. Privacy isn't only something others take from us; it's also something we give away with remarkable ease.\n\nSo, in short, privacy is still possible, but it no longer happens by default. It depends on sensible regulation, independent oversight and, not least, a little more discretion on our part.",
+    },
+    part4: [
       "Should governments be able to read citizens' private messages if it helps to prevent crime?",
       "Why do you think so many people accept intrusive terms and conditions so readily?",
       "How might attitudes to privacy differ between generations, and are those differences likely to last?",
     ],
     phrases: [
-      "There's a world of difference between … and …",
-      "…, if that's not too strong a word.",
-      "… in any meaningful sense.",
       "Strictly speaking, …",
-      "In hindsight, …",
-      "It wasn't that …; it was that …",
+      "provided we're clear about what we're trying to protect",
+      "The problem isn't so much … as …",
+      "designed to be agreed to rather than understood",
+      "That chilling effect is hard to measure but very real.",
+      "it no longer happens by default",
+      "Isn't there a distinction between … and …?",
+      "I'd go further than that: …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the percentage of smartphone users in four age groups in Eastport, a large coastal city, who took four different steps to protect their privacy in the previous twelve months (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Privacy actions taken in the previous 12 months, Eastport (% of smartphone users)",
-          head: ["Action", "18–24", "25–39", "40–59", "60+"],
-          rows: [
-            ["Changed privacy settings", "68", "57", "41", "22"],
-            ["Refused an app permission", "74", "63", "45", "19"],
-            ["Read a privacy policy in full", "6", "9", "12", "15"],
-            ["Used a password manager", "39", "48", "27", "8"],
-          ],
-        },
-        target: "170–200 words (Band 9 selection and precise vocabulary)",
+        label: "Writing 1 · C2 Proficiency Part 1 (essay)",
+        task: 2,
+        prompt: "Read the two texts below on personal data.",
+        texts: [
+          {
+            title: "Data that serves us",
+            text: "Personal data, used responsibly, makes life better. Traffic apps reduce congestion because millions of drivers share their location; health services detect outbreaks earlier by analysing patterns in patient records; online shops show us products we actually want. Most people understand this exchange and accept it willingly. Rather than treating every collection of data as a threat, we should focus on preventing genuine abuses, such as theft or discrimination, while allowing the benefits to flow. Excessive caution would leave us with slower, less useful and more expensive services.",
+          },
+          {
+            title: "The price we do not see",
+            text: "The benefits of data collection are visible and immediate; the costs are hidden and deferred. Information gathered for one harmless purpose can later be combined with other records, sold or leaked, and used in ways no one agreed to. People cannot meaningfully consent to risks they cannot foresee, especially when the terms are deliberately obscure. Moreover, knowing that they are constantly observed changes how people behave, making them less willing to explore, question or disagree. Privacy is not merely a personal preference but a condition of a free society.",
+          },
+        ],
+        instruction:
+          "Write an essay summarising and evaluating the key points from both texts. Use your own words throughout as far as possible, and include your own ideas in your answer.",
+        target: "Write your answer in 240–280 words.",
         plan: [
-          { role: "Intro", idea: "Paraphrase the table precisely", develop: ["proportion of smartphone users … took four steps to protect their privacy", "over a twelve-month period"] },
-          { role: "Overview", idea: "The general pattern and the one exception", develop: ["three actions fall markedly with age", "reading a policy in full: rare everywhere, but rises with age"] },
-          { role: "Body 1", idea: "The two actions that decline steadily", develop: ["refusing permissions: highest in every group except 60+ (74, 63, 45, 19)", "changing settings: 68 → 22"] },
-          { role: "Body 2", idea: "The different profiles", develop: ["password managers peak at 25–39 (48%)", "reading policies: 6% → 15%, still fewer than one in six"] },
+          { role: "Intro", idea: "Visible benefits, hidden costs", develop: [] },
+          { role: "Text 1", idea: "Summarise and evaluate", develop: ["traffic, health, shopping; target abuses, not collection", "real benefits; 'willingly' is doubtful"] },
+          { role: "Text 2", idea: "Summarise and evaluate", develop: ["combination and leaks; consent impossible; chilling effect", "more convincing; less on benefits"] },
+          { role: "Own view", idea: "Limit purpose and retention", develop: [] },
         ],
         model:
-          "The table compares the proportion of smartphone users in four age groups in Eastport who took four different steps to protect their privacy over a twelve-month period.\n\nOverall, younger users were considerably more active in managing their privacy, with participation in three of the four actions falling markedly with age. The exception was reading a privacy policy in full, which was rare in every group but slightly more common among older users.\n\nRefusing an app permission was the most common action in every age group except the oldest, reported by 74% of 18–24-year-olds and 63% of those aged 25–39. The figure dropped to 45% in the 40–59 group and to just 19% among the over-60s. Changing privacy settings followed a similar pattern, declining steadily from 68% to 22%.\n\nPassword managers showed a different profile, peaking at 48% in the 25–39 group, against 39% of the youngest users, before falling to 27% and then to a mere 8% among those aged 60 and above.\n\nBy contrast, the proportion who had read a privacy policy in full rose gradually with age, from 6% to 15%, although even the highest figure represented fewer than one user in six.",
-        trap: "Choose verbs and adjectives that fit the size of each change: \"declined steadily\" for 68 → 57 → 41 → 22, \"rose gradually\" for 6 → 15, \"a mere 8%\" for the lowest figure. Imprecise words such as \"big\" or \"a lot\" cost marks for Lexical Resource even when the numbers are right.",
+          "The two texts agree that personal data has real value, but they differ sharply on whether its collection should be regarded as broadly beneficial or as a serious threat.\n\nThe first writer emphasises the practical advantages of data sharing, citing reduced traffic, earlier detection of disease and more relevant online shopping. Most users, it is claimed, knowingly accept this trade, and regulation should therefore target clear misuse, such as theft or discrimination, rather than collection in general, since excessive restriction would make services worse and more costly. The benefits described are undeniable; however, the assertion that people accept the exchange willingly is questionable when few read, let alone understand, the terms they agree to.\n\nThis is exactly where the second text concentrates its argument. Its author contends that, whereas the advantages of data collection are immediate, its dangers emerge later, when information is merged with other sources, sold or exposed. Genuine consent is therefore impossible, particularly when terms are made intentionally unclear. The text also argues that constant observation discourages people from questioning or dissenting, making privacy a foundation of democratic life. This seems to me the more penetrating analysis, although it gives little credit to the benefits the first text describes.\n\nIn my view, the most sensible response is neither to halt data collection nor to trust it blindly, but to limit the purposes for which data may be used and the length of time it may be kept. Data gathered to manage traffic should be used to manage traffic, and then deleted. Such rules would preserve most of the benefits while greatly reducing the hidden costs.",
+        trap: "Near-synonyms carry different judgements: \"claims\" and \"asserts\" suggest doubt; \"shows\" and \"demonstrates\" accept the point. Choose the verb that matches your evaluation.",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (opinion)",
+        label: "Writing 2 · C2 Proficiency Part 2 (report)",
         task: 2,
         prompt:
-          "Some people argue that the benefits of collecting personal data, such as better public services and more convenient products, outweigh the risks to individual privacy. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "280–330 words",
+          "Your college is planning to introduce a new app that students would use for attendance, library loans and payments. The college director has asked you to write a report on students' concerns about how their personal data would be used. Your report should outline the main concerns, assess how serious they are, and recommend measures that would make students more willing to use the app.\n\nWrite your report.",
+        target: "Write your answer in 280–320 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase the claim; give a qualified position", develop: ["some benefits substantial", "but the argument rests on a false choice; risks underestimated"] },
-          { role: "Body 1", idea: "Where the case for data is strongest", develop: ["clear purpose, tangible public benefit", "traffic data, aggregated health records"] },
-          { role: "Body 2", idea: "Why commercial collection is different", develop: ["harvested, retained indefinitely, combined into profiles", "shift of power; pressure to modify behaviour"] },
-          { role: "Body 3 and conclusion", idea: "Benefits and risks need not be traded", develop: ["limits on purpose and retention; genuine consent", "benefits real but conditional"] },
+          { role: "Introduction", idea: "Purpose and method", develop: ["survey and two focus groups"] },
+          { role: "Concerns", idea: "Three", develop: ["location tracking, sharing with third parties, security"] },
+          { role: "Assessment", idea: "How serious", develop: ["location most serious; sharing depends on contract"] },
+          { role: "Recommendations", idea: "Concrete", develop: ["no location beyond check-in, plain-language notice, deletion, student rep"] },
         ],
         model:
-          "It is often claimed that the advantages of large-scale data collection, from more responsive public services to products tailored to individual needs, justify the loss of privacy that accompanies them. While I accept that some of these benefits are substantial, I believe the argument rests on a false choice, and that the risks are routinely underestimated.\n\nThe case for data collection is strongest where the purpose is clear and the public benefit tangible. Anonymised traffic data, for instance, allows city planners to time signals more efficiently, and aggregated health records can reveal the early spread of an infectious disease. In such cases, the information gathered is limited, its use is transparent, and the advantage accrues to society as a whole rather than to a single company.\n\nMuch commercial data collection, however, bears little resemblance to this model. Information is frequently harvested far beyond what a service requires, retained indefinitely and combined with other sources to build detailed profiles of individuals. The harm here is seldom immediate or visible. It lies in the gradual shift of power from citizens to organisations that know a great deal about them, and in the subtle pressure people feel to modify their behaviour when they suspect they are being observed. Convenience is a weak justification for such an imbalance: a slightly better product recommendation hardly compensates for the possibility that one's medical or financial history might be inferred and sold.\n\nThe more persuasive position, in my view, is that benefits and risks need not be traded against each other. Strict limits on purpose and retention, combined with genuine rather than nominal consent, would preserve most of the advantages while removing the gravest dangers.\n\nIn conclusion, the benefits of data collection are real but conditional. Without robust safeguards, they do not outweigh the risks; with them, the question largely ceases to arise.",
-        trap: "Band 9 Lexical Resource is not about rare words. It is about the exact word: \"harvested\" rather than \"taken\", \"retained indefinitely\" rather than \"kept for a long time\", \"genuine rather than nominal consent\". If a simpler word is more precise, use the simpler word.",
+          "Report on student concerns about the proposed college app\n\nIntroduction\nThis report outlines students' concerns regarding the personal data that would be collected by the proposed college app, assesses their seriousness and recommends measures to address them. It is based on an online survey completed by 268 students and on two focus-group discussions.\n\nMain concerns\nAlthough most students welcomed the convenience of combining attendance, library loans and payments in one place, three concerns were raised repeatedly. The most widespread, mentioned by over half of respondents, was that the app might track students' location continuously rather than only when they registered attendance. A second concern was that data might be shared with outside companies, for instance for advertising. Thirdly, a significant minority questioned whether payment details would be stored securely.\n\nAssessment\nThe concern about location tracking is, in my view, the most serious, since continuous monitoring would be disproportionate to the purpose of recording attendance and could make students feel under constant scrutiny. The risk of data sharing depends largely on the contract with the app's developer, which students have not been able to see. Fears about payment security are understandable but could be addressed relatively easily by using an established payment provider.\n\nRecommendations\nIt is recommended that the app should record location only at the moment of check-in and should not collect it at any other time. The college should publish a short, plain-language explanation of what data is collected, why and for how long it is kept, and should commit to deleting records when students leave. Furthermore, the contract with the developer should explicitly prohibit sharing data with third parties. Finally, a student representative should sit on the group overseeing the app.\n\nConclusion\nIf these measures are adopted and communicated clearly, students are likely to accept the app as a useful service rather than a form of surveillance.",
       },
       {
         label: "Writing 3 · Position statement",
@@ -383,7 +393,7 @@ export const C2_09: CourseUnit = {
       ["defining by contrast: less about X than about Y", "Privacy, in this sense, is less about secrecy than about discretion", "rejects the nearby word to fix the exact meaning of the chosen one"],
       ["connotation: the critical near-synonym", "Agreement obtained in such conditions is better described as acquiescence", "replaces a positive word (consent) with a more accurate, more critical one"],
       ["collocation: verb + noun + adjective phrase", "impose penalties proportionate to a company's turnover", "impose (not give) a penalty; proportionate to"],
-      ["precise contrast in speech", "there's a world of difference between consenting to something and merely going along with it", "a natural spoken frame for separating two near-synonyms"],
+      ["precise contrast in speech", "The problem isn't so much that data is collected as that it's combined and used in ways we never anticipated", "not so much X as Y: a natural spoken frame for separating two ideas that are easily confused"],
     ],
     vocab: [
       ["surveillance", "systematic, continuous watching of people"],
@@ -406,7 +416,7 @@ export const C2_09: CourseUnit = {
     sentences: [
       "Privacy, in this sense, is less about secrecy than about discretion.",
       "The real choice is not between privacy and progress.",
-      "I'd technically agreed to everything, but I hadn't made an informed choice in any meaningful sense.",
+      "Privacy isn't only something others take from us; it's also something we give away with remarkable ease.",
     ],
   },
 

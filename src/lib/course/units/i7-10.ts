@@ -235,30 +235,31 @@ export const I7_10: CourseUnit = {
     tasks: [
       {
         kind: "gaps",
-        title: "IELTS Listening Part 1: Form completion (questions 1–7)",
+        title: "IELTS Listening Part 1: Form completion",
         instruction:
           "Complete the booking form. Write ONE WORD AND/OR A NUMBER for each answer. At speed, words run together and speakers change their minds, so read the form first, predict each answer (a spelling, a date, a time, a price) and write the FINAL version you hear.",
         items: [
-          "Customer's surname: [[Pellow]]",
           "Tour: the [[Craft]] Villages tour",
+          "Customer's surname: [[Pellow]]",
           "Date: Saturday the [[19th|19|nineteenth]]",
           "Pick-up from: the [[Lantern]] House Hotel",
           "Pick-up time: [[7.45|seven forty-five|7:45]] am",
           "Total price: US$ [[165]]",
-          "Son is allergic to: [[peanuts]]",
         ],
       },
       {
         kind: "choice",
-        title: "IELTS Listening Part 1: Multiple choice (questions 8–10)",
+        title: "IELTS Listening Part 1: Multiple choice",
         instruction: "Choose the correct letter, A, B or C.",
         items: [
-          { q: "8. Why does Daniel choose the Craft Villages tour?", options: ["The River Villages tour is fully booked.", "The River Villages tour involves too much walking for his mother.", "His son wants to see how silk is made."], answer: 1 },
-          { q: "9. What is included in the price?", options: ["entrance fees and a temple visit", "lunch, drinks and entrance fees", "lunch, entrance fees and the pottery session"], answer: 2 },
-          { q: "10. How will Daniel pay the deposit?", options: ["through a link sent by email", "in cash at the company's office", "by card over the phone"], answer: 0 },
+          { q: "What is included in the price?", options: ["entrance fees and a temple visit", "lunch, drinks and entrance fees", "lunch, entrance fees and the pottery session"], answer: 2 },
+          { q: "What is Daniel's son allergic to?", options: ["all kinds of nuts", "peanuts only", "seafood"], answer: 1 },
+          { q: "Why does Daniel not add a temple visit to the tour?", options: ["The family will be too tired by then.", "It costs too much extra.", "The temple is closed on Saturdays."], answer: 0 },
+          { q: "How will Daniel pay the deposit?", options: ["through a link sent by email", "in cash at the company's office", "by card over the phone"], answer: 0 },
         ],
       },
     ],
+    pause: 23,
   },
 
   pron: {

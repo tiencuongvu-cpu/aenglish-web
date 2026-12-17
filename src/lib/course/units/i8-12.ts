@@ -233,23 +233,16 @@ export const I8_12: CourseUnit = {
         instruction:
           "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer. You hear the lecture once. Use the 30 seconds before you listen to predict the type of word for each gap, follow the headings in the notes, and if you miss an answer, move on at once: the next answer is already coming.",
         items: [
-          "Ring-fencing: a promise to protect a budget from [[cuts]]",
+          "Ring-fencing: a promise not to [[cut]] a budget below a certain level",
           "Earmarking: revenue from a particular [[tax]] is linked to a particular purpose",
+          "First argument in favour: [[predictability]]",
           "Second argument in favour: people's [[trust]] in what a tax pays for",
+          "Main difficulty: [[rigidity]]",
           "Unprotected departments: budgets fell by an average of [[twenty-two|22]] per cent over five years",
+          "Cuts to road maintenance led to more [[accidents]] and hospital admissions",
           "Weakness of earmarked taxes: revenue falls as [[behaviour]] changes",
           "Proposed compromise: a [[sunset]] clause",
-        ],
-      },
-      {
-        kind: "choice",
-        title: "Full practice · Listening Part 4: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
-        items: [
-          { q: "Why does the lecturer mention training a nurse?", options: ["to show that some services need to know their funding years in advance", "to argue that health spending should always be protected", "to explain why health budgets are so large"], answer: 0 },
-          { q: "What point does the lecturer make about road maintenance?", options: ["It was the only area that was not cut.", "Cutting it may have added to the pressure on a protected service.", "It should be funded entirely by a fuel tax."], answer: 1 },
-          { q: "What does the lecturer find ironic about successful earmarked taxes?", options: ["They are more popular than other taxes.", "They are expensive to collect.", "They reduce the funding of the service they support."], answer: 2 },
-          { q: "What is the lecturer's view of sunset clauses?", options: ["They are certain to be defeated by interest groups.", "They are an imperfect but useful compromise.", "They should replace ring-fencing for every service."], answer: 1 },
+          "Protection usually lapses after [[five|5]] years unless it is renewed",
         ],
       },
     ],

@@ -8,14 +8,14 @@ export const B2_02: CourseUnit = {
   title: "Schools of thought",
   theme: "Education systems",
   topic: "education",
-  ielts: "Writing Task 1: comparing two charts; comparison language for data",
+  ielts: "B2 First Writing: essay and email; B2 First Speaking: long turn and collaborative task",
   goals: [
     "read an article that compares two schools and identify the writer's main points",
     "use the more …, the more … and show the size of a difference with far, much, slightly and a bit",
     "follow a discussion between two students and a tutor about data on school systems",
     "use contrastive stress to correct information and compare ideas",
-    "describe and compare schools in IELTS Speaking Parts 1 to 3",
-    "write a Task 1 report comparing two charts and a Task 2 essay on the age children start school",
+    "compare photographs of students learning in different ways, and discuss with a partner what makes a good school (B2 First Speaking)",
+    "write a B2 First essay on the best age to start school and an email helping a friend choose a school",
   ],
 
   warmup: {
@@ -261,7 +261,7 @@ export const B2_02: CourseUnit = {
     explain: [
       "When we correct someone or compare two things, we put extra stress on the word that carries the contrast: It starts at SEVEN, not SIX.",
       "The stressed word is louder, longer and higher. The words around it become quieter and quicker.",
-      "In IELTS Speaking, contrastive stress makes your comparisons clear: My school had FORTY students in a class; my cousin's school had TWENTY.",
+      "In the Speaking test, contrastive stress makes your comparisons clear: My school had FORTY students in a class; my cousin's school had TWENTY.",
     ],
     drill: [
       "Country A starts at SEVEN, not SIX.",
@@ -290,88 +290,85 @@ export const B2_02: CourseUnit = {
   },
 
   speaking: {
+    exam: "B2 First",
     part1: [
       "What kind of school did you go to, or do you go to now?",
       "What was your favourite subject at school, and why?",
       "Were your classes large or small?",
       "Is there anything you would change about your school?",
     ],
-    card: {
-      cue: "Describe a school you have studied at.",
-      points: ["where it was and what kind of school it was", "what the teachers and classes were like", "how it was different from other schools you know"],
-      explain: "and explain whether you think it was a good school.",
-    },
-    notes: [
-      "lower secondary, state school, Long Biên, age 11 to 15",
-      "48 in a class: hot, noisy, strict teachers, copy from board",
-      "far more tests than cousin's school in Đà Nẵng: stress, but time management",
-      "English club, 15 students: the more I spoke, the more confident",
-      "good? yes for exams, not for creativity; change: smaller classes",
+    pictures: [
+      "A large class of about forty students are sitting in rows and listening to a teacher who is writing on the board.",
+      "Two students are working with a private tutor at a kitchen table at home in the evening. There are books and a laptop on the table.",
     ],
-    model: {
-      band: "around Band 7",
-      text:
-        "I'm going to talk about my lower secondary school, which was a state school in Long Biên, on the other side of the Red River from the city centre. I studied there from the age of eleven to fifteen.\n\nThe first thing I'd say is that it was very crowded. There were about forty-eight students in my class, so the room was always hot and noisy, and the teachers had to be quite strict just to keep everyone quiet. Most lessons were pretty traditional: the teacher explained, we copied from the board, and then we did exercises.\n\nWhat made it different from other schools I know was the number of tests. My cousin went to a school in Đà Nẵng at the same time, and I think we had far more tests than she did, almost one every week in maths. It was stressful, but to be fair, it made me much better at managing my time.\n\nThe part I enjoyed most was actually the English club after school. It was optional and only about fifteen students joined, so we had a lot more chances to speak. I noticed that the more I spoke, the more confident I became, and that's probably when I started to really like English.\n\nSo was it a good school? I'd say yes and no. It was excellent if your goal was to pass exams, but it didn't really encourage us to be creative or to ask questions. If I could change one thing, I'd make the classes smaller.",
+    longTurn: {
+      task: "Your photographs show students learning in different ways. Compare the photographs, and say what the advantages of learning in each situation might be.",
+      question: "What might the advantages of learning in each situation be?",
+      partner: "Have you ever had a private tutor? Did it help?",
     },
-    part3: [
+    collab: {
+      task: "Here are some things that might make a school a good place to study, and a question for you to discuss.",
+      question: "How important are these things in making a school a good place to study?",
+      prompts: ["small classes", "modern equipment", "friendly teachers", "after-school clubs", "a short journey from home"],
+      decide: "Which one would make the biggest difference to students?",
+    },
+    model: {
+      band: "B2 First: a strong answer (Grade A)",
+      text:
+        "Both photographs show students learning, but the situations are very different. The first one shows a big class in a school, while in the second, two students are having a lesson with a tutor at home.\n\nOne advantage of the big class is that students can hear lots of different opinions, and they probably make friends more easily. It's also much cheaper for families. However, with so many students, the teacher can't give much attention to each person.\n\nIn the second picture, the tutor can see exactly what each student finds difficult, so they can probably make progress far more quickly. The atmosphere also looks much more relaxed than in the classroom. On the other hand, the students are working late in the evening, so they might be quite tired.\n\nOverall, I'd say the tutor is better for solving a particular problem, but the classroom is better for learning to think and discuss.",
+    },
+    part4: [
       "Do you think class size is the most important factor in a good school? Why or why not?",
       "What are the advantages and disadvantages of a long school day?",
       "Should schools focus more on exam results or on practical skills?",
     ],
     phrases: [
-      "What made it different from … was …",
-      "far more / much less / slightly …",
-      "The more I …, the more …",
-      "To be fair, …",
-      "I'd say yes and no.",
-      "If I could change one thing, I'd …",
+      "The situations are very different.",
+      "One advantage of … is that …",
+      "far more quickly / much more relaxed",
+      "On the other hand, …",
+      "That's a good point, but …",
+      "Shall we move on to …?",
+      "I'd go for … because …",
+      "So, are we agreed that …?",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (two charts)",
-        task: 1,
-        prompt:
-          "The two charts below give information about secondary schools in five cities (practice data). Chart A shows the average number of students in a class, and Chart B shows the average number of hours students spend on homework each week. The figures from both charts are given in the table. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Secondary schools in five cities (practice data)",
-          head: ["City", "Chart A: average class size (students)", "Chart B: homework per week (hours)"],
-          rows: [
-            ["Northport", "42", "14"],
-            ["Riverside", "35", "11"],
-            ["Hillcrest", "28", "7"],
-            ["Lakeview", "24", "8"],
-            ["Seaton", "20", "4"],
-          ],
-        },
-        target: "160–190 words (at least 150 in the test)",
-        plan: [
-          { role: "Intro", idea: "Say what both charts show, in your own words", develop: ["compare … in terms of class size and homework"] },
-          { role: "Overview", idea: "The link between the two charts", develop: ["the larger the classes, the more homework (generally)", "Northport highest in both, Seaton lowest in both"] },
-          { role: "Body 1", idea: "Chart A: class size", develop: ["Northport 42: more than twice Seaton (20)", "Riverside 35; Hillcrest 28 and Lakeview 24"] },
-          { role: "Body 2", idea: "Chart B: homework, and the exception", develop: ["Northport 14, Riverside 11, Seaton 4", "exception: Lakeview 8 vs Hillcrest 7"] },
-        ],
-        model:
-          "The charts compare secondary schools in five cities in terms of average class size and the amount of homework students do each week.\n\nOverall, there is a clear link between the two: the larger the classes in a city, the more homework students generally do. Northport has both the biggest classes and the heaviest homework load, while Seaton has the lowest figures in both charts.\n\nClasses in Northport are by far the largest, with an average of 42 students, which is more than twice the figure for Seaton (20). Riverside comes second, at 35 students per class, followed by Hillcrest and Lakeview, where classes are considerably smaller, at 28 and 24 students respectively.\n\nThe homework figures follow a similar pattern. Students in Northport spend 14 hours a week on homework, three hours more than those in Riverside. By contrast, students in Seaton do only 4 hours. The one exception to the general trend is Lakeview: although its classes are smaller than those in Hillcrest, its students do slightly more homework, at 8 hours compared with 7.",
-        trap: "With two charts, do not describe them one number at a time. Look for the link between them and put it in the overview, then mention any exception.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (advantages and disadvantages)",
+        label: "Writing 1 · B2 First Part 1 (essay)",
         task: 2,
         prompt:
-          "In some countries, children start primary school at the age of five, while in others they start at seven. Do the advantages of starting school at an early age outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "260–300 words (at least 250 in the test)",
+          "In your English class you have been talking about the best age to start school. Now, your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nIs it better for children to start school at five rather than at seven?\n\nNotes. Write about:",
+        notes: ["learning to read and write", "time to play and be with family", "your own idea"],
+        target: "Write your essay in 140–190 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase; say clearly which side is stronger", develop: ["some benefits, but the disadvantages are greater"] },
-          { role: "Body 1", idea: "Advantages of an early start", develop: ["read and count sooner; classroom routines", "friends and social skills; parents can return to work"] },
-          { role: "Body 2", idea: "Disadvantages (stronger side)", develop: ["not ready to sit still; may dislike learning", "less time for play; the early lead often disappears", "example: tired six-year-olds after extra classes"] },
-          { role: "Conclusion", idea: "Repeat the position", develop: ["risks to motivation outweigh the gains"] },
+          { role: "Intro", idea: "Say that countries do it differently, then give your view", develop: ["I think seven is the better age"] },
+          { role: "Note 1", idea: "Reading and writing", develop: ["five-year-olds can learn, but children who start at seven catch up quickly"] },
+          { role: "Note 2", idea: "Play and family", develop: ["play teaches sharing and problem-solving", "the more time with family, the more secure they feel"] },
+          { role: "Own idea", idea: "Working parents", develop: ["the main argument for five: parents need childcare"] },
+          { role: "Conclusion", idea: "Seven, with good pre-school care for families who need it", develop: [] },
         ],
         model:
-          "Countries differ considerably in the age at which children begin formal education. Some start school at five, while others wait until seven. Although an early start has some clear benefits, I believe that, in most cases, its disadvantages are greater.\n\nStarting school early does have advantages. Children who begin at five usually learn to read and count sooner, and they get used to classroom routines such as listening to a teacher and following instructions. In addition, school gives them the chance to make friends and develop social skills, which is especially valuable for children with no brothers or sisters. There is also a practical benefit for families, as parents can return to full-time work earlier.\n\nHowever, these benefits seem much smaller when we consider the costs. Many five-year-olds are simply not ready to sit still for long periods, and forcing them to do so can make them dislike learning from the very beginning. Young children learn a great deal through play, such as building, drawing and inventing games, and a formal timetable leaves far less time for this. Moreover, the early lead in reading and maths often does not last, because children who start later tend to catch up within a few years. In my own country, where many parents send their children to extra classes even before Year 1, it is common to see six-year-olds who are already tired of studying.\n\nIn conclusion, while starting school at five can help children's early skills and support working parents, I believe the risks to their motivation and well-being outweigh these advantages. The later formal lessons begin, the more time children have to enjoy learning.",
-        trap: "The question asks which side is greater. \"There are both advantages and disadvantages\" is not an answer: say which side outweighs the other in the introduction and again in the conclusion.",
+          "In some countries, children start school at five, while in others they start two years later. In my opinion, seven is the better age.\n\nIt is true that five-year-olds can learn to read and write. However, research suggests that children who start formal lessons later catch up with the others very quickly, and they are often more motivated because they are ready to learn.\n\nPlay is also far more important than many people think. When young children play, they learn how to share, solve problems and use their imagination. Moreover, the more time they spend with their families, the more secure they feel when they finally go to school.\n\nOn the other hand, many parents work full-time and need somewhere for their children to go. This is probably the strongest argument for an early start, but it could be solved with good pre-school centres where children learn through play.\n\nTo sum up, I believe children benefit from starting school at seven, as long as families who need help with childcare can get it.",
+        trap: "Do not write \"In my opinion\" and then sit on the fence. B2 First essays need a clear point of view, given in the introduction and repeated in the conclusion.",
+      },
+      {
+        label: "Writing 2 · B2 First Part 2 (email)",
+        task: 2,
+        prompt:
+          "You have received this email from your English-speaking friend, Sam.\n\nMy family is moving to your city next year, and my parents can't decide between two schools for me: a big school in the city centre and a smaller one in the suburbs. You know both of them. Which one do you think would suit me better, and why? Is there anything I should know before I start?\n\nWrite your email.",
+        target: "Write your answer in 140–190 words in an appropriate style.",
+        plan: [
+          { role: "Opening", idea: "React to the news", develop: ["great news, can't wait"] },
+          { role: "The two schools", idea: "Compare them", develop: ["city school: far bigger, more clubs, classes of 40", "suburb school: slightly smaller, teachers know everyone"] },
+          { role: "Advice", idea: "Which one and why", develop: ["you love football and music, so the city school"] },
+          { role: "Tips", idea: "Something to know before starting", develop: ["school starts at 7 am", "bring a raincoat in summer"] },
+          { role: "Close", idea: "Friendly ending", develop: ["let me know when you arrive"] },
+        ],
+        model:
+          "Hi Sam,\n\nThat's fantastic news! I can't wait to have you here.\n\nI know both schools quite well, because my cousin goes to the one in the suburbs and I'm at the city one. The city school is far bigger, with around forty students in each class, but it has much better facilities, including a swimming pool and lots of clubs. The school in the suburbs is slightly smaller, and the teachers know every student by name, which makes it feel friendlier.\n\nTo be honest, I think the city school would suit you better. You love football and music, and its football team and orchestra are the best in the area. Also, the bigger the school, the easier it is to find people with the same interests as you.\n\nOne thing you should know is that lessons start at seven in the morning, so get used to early nights! And bring a raincoat, because it rains a lot in summer.\n\nLet me know when you arrive.\n\nBest wishes,\nLinh",
       },
     ],
   },

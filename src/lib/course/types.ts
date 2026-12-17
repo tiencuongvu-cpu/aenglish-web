@@ -54,16 +54,12 @@ export type CourseUnit = {
     speakers: Record<string, string>; // short name -> description (for the voice casting)
     script: [speaker: string, line: string][];
     tasks: Exercise[];
+    /** IELTS Parts 1–3: the script line before which the recording stops for "Now look at questions …", as in the real test.
+     *  Every answer to the first group comes before this line, and every answer to the later groups after it. */
+    pause?: number;
   };
   pron: { title: string; explain: string[]; drill: string[]; vn?: VnNote; practice: Exercise[] };
-  speaking: {
-    part1: string[];
-    card: { cue: string; points: string[]; explain: string };
-    notes: string[];
-    model: { text: string; band: string };
-    part3: string[];
-    phrases: string[];
-  };
+  speaking: IeltsSpeaking | CambridgeSpeaking;
   writing: {
     tasks: {
       label: string;
@@ -71,6 +67,14 @@ export type CourseUnit = {
       table?: { caption: string; head: string[]; rows: string[][] };
       target: string;
       plan: { role: string; idea: string; develop: string[] }[];
+      /** Cambridge English tasks: the notes under the question (B2 First "Write about", C1 Advanced notes). */
+      notes?: string[];
+      /** C1 Advanced Part 1: "Some opinions expressed in the discussion". */
+      opinions?: string[];
+      /** C2 Proficiency Part 1: the two short texts to summarise and evaluate. */
+      texts?: { title: string; text: string }[];
+      /** Cambridge English tasks: the instruction printed after the notes, opinions or texts. */
+      instruction?: string;
       model: string;
       task: 1 | 2; // margin labels (1 = report with overview, 2 = other writing)
       trap?: string;
@@ -80,6 +84,40 @@ export type CourseUnit = {
   review: Exercise[];
   vnTip?: VnNote; // one closing study tip in Vietnamese
 };
+
+/** IELTS Speaking: Part 1 questions, a Part 2 task card with a model long turn, Part 3 discussion. */
+export type IeltsSpeaking = {
+  part1: string[];
+  card: { cue: string; points: string[]; explain: string };
+  notes: string[];
+  model: { text: string; band: string };
+  part3: string[];
+  phrases: string[];
+};
+
+/**
+ * Cambridge English Speaking (Core English B2 to C2), in the order of the real test.
+ * B2 First and C1 Advanced: Part 1 interview; Part 2 long turn on two photographs (B2 has two, C1 three
+ * and the candidate talks about two); Part 3 collaborative task (two minutes on five prompts, then a
+ * minute to decide); Part 4 discussion.
+ * C2 Proficiency: Part 1 interview; Part 2 collaborative task on pictures (a minute on two of them, then
+ * three minutes on all of them); Part 3 long turn on a card with a question and three ideas, then discussion.
+ * The pictures are described in words, because the book prints no photographs.
+ */
+export type CambridgeSpeaking = {
+  exam: "B2 First" | "C1 Advanced" | "C2 Proficiency";
+  part1: string[];
+  pictures: string[]; // "A", "B", "C" in order
+  /** B2/C1: what the two pictures show and the printed question; C2: the card's question and ideas. */
+  longTurn: { task: string; question: string; ideas?: string[]; partner: string };
+  /** B2/C1 Part 3 (prompts around the question); C2 Part 2 (first = the one-minute question on pictures A and B). */
+  collab: { first?: string; task: string; question: string; prompts?: string[]; decide: string };
+  model: { text: string; band: string }; // the long turn
+  part4: string[]; // the discussion (C2: after the long turn)
+  phrases: string[];
+};
+
+export const isCambridge = (s: IeltsSpeaking | CambridgeSpeaking): s is CambridgeSpeaking => "exam" in s;
 
 /**
  * A review unit (after units 6 and 12) or the end-of-level test. Same exercise types as a unit,

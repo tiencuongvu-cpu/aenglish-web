@@ -4,13 +4,13 @@ import type { CourseUnit } from "../types";
 const WORDS = ["profit", "health", "half", "specialist", "spending", "resident", "motivation", "quarter", "local", "treatment"];
 const PEOPLE = ["Dr Trần Thị Mai", "Mr Vũ Đức Anh", "Professor Nguyễn Quốc Bảo", "Ms Rachel Hume"];
 const COMMENTS = [
-  "A too expensive to introduce quickly",
-  "B evidence comes mainly from other countries",
-  "C likely to face public opposition",
-  "D benefits only a small group of people",
-  "E already being tried locally",
-  "F cheap but difficult to evaluate",
-  "G could increase inequality",
+  "too expensive to introduce quickly",
+  "evidence comes mainly from other countries",
+  "likely to face public opposition",
+  "benefits only a small group of people",
+  "already being tried locally",
+  "cheap but difficult to evaluate",
+  "could increase inequality",
 ];
 
 export const I7_04: CourseUnit = {
@@ -260,6 +260,11 @@ export const I7_04: CourseUnit = {
         instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
+            q: "How long has the community health worker scheme been running?",
+            options: ["eight months", "eighteen months", "five years"],
+            answer: 1,
+          },
+          {
             q: "What does Dr Ramirez advise them to do about the weakness of the community health worker scheme?",
             options: [
               "mention it before the other team does",
@@ -278,6 +283,11 @@ export const I7_04: CourseUnit = {
             answer: 1,
           },
           {
+            q: "How long will each speaker have?",
+            options: ["three minutes", "four minutes", "five minutes"],
+            answer: 1,
+          },
+          {
             q: "Who will judge the debate?",
             options: [
               "three lecturers",
@@ -288,16 +298,8 @@ export const I7_04: CourseUnit = {
           },
         ],
       },
-      {
-        kind: "gaps",
-        title: "IELTS Listening Part 3: Note completion",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-        items: [
-          "Community health worker scheme: running for [[eighteen|18]] months",
-          "Time for each speaker: [[four|4]] minutes",
-        ],
-      },
     ],
+    pause: 22,
   },
 
   pron: {

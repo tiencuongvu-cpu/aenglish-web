@@ -248,9 +248,8 @@ export const I5_01: CourseUnit = {
           "Occupation: trainee [[accountant]]",
           "Reason for taking the test: applying for a [[scholarship]]",
           "Score needed: [[6.5]] overall, at least 6.0 in every paper",
+          "Course: evening, because the weekend course is [[full]]",
           "Classes: Tuesdays and [[Thursdays|Thursday]], 6 to 8 pm",
-          "Course starts: [[14th|14]] January",
-          "Bring to the placement test: [[passport]]",
         ],
       },
       {
@@ -258,12 +257,14 @@ export const I5_01: CourseUnit = {
         title: "IELTS Listening Part 1: Multiple choice",
         instruction: "Choose the correct letter, A, B or C.",
         items: [
-          { q: "Why does Huy choose the evening course?", options: ["He works on Saturday mornings.", "The weekend course is full.", "The evening course is cheaper."], answer: 1 },
+          { q: "When does Huy's course start?", options: ["7th January", "14th January", "21st January"], answer: 1 },
           { q: "When will Huy take the placement test?", options: ["Saturday at 8.30 am", "Sunday at 9.30 am", "Saturday at 9.30 am"], answer: 2 },
+          { q: "What must Huy bring to the placement test?", options: ["his ID card", "his passport", "a photo"], answer: 1 },
           { q: "Who first told Huy about the centre?", options: ["his cousin", "a colleague at work", "an advert on social media"], answer: 0 },
         ],
       },
     ],
+    pause: 21,
   },
 
   pron: {

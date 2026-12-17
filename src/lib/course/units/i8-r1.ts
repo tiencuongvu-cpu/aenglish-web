@@ -24,35 +24,35 @@ export const I8_R1: CourseCheck = {
     tasks: [
       {
         kind: "tfng",
-        title: "Questions 1–4: Yes / No / Not Given",
+        title: "Yes / No / Not Given",
         instruction:
           "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN. These questions ask what the WRITER thinks, not what a researcher found: look for the writer's own judgement (at best, quite reasonably, arguably, seldom). Choose NO only if you can point to words that contradict the statement; if the writer simply does not say, the answer is NOT GIVEN.",
         items: [
-          { q: "1. Making forecasts more accurate is the most effective way to reduce deaths from extreme heat.", answer: "NO" },
-          { q: "2. Linmouth's residents were wrong to pay less attention to the alerts as the summer went on.", answer: "NO" },
-          { q: "3. Sensor networks have provided information about urban heat that was not available before.", answer: "YES" },
-          { q: "4. Most cities will eventually replace text-message alerts with personal contact.", answer: "NOT GIVEN" },
+          { q: "Making forecasts more accurate is the most effective way to reduce deaths from extreme heat.", answer: "NO" },
+          { q: "Linmouth's residents were wrong to pay less attention to the alerts as the summer went on.", answer: "NO" },
+          { q: "Sensor networks have provided information about urban heat that was not available before.", answer: "YES" },
+          { q: "Most cities will eventually replace text-message alerts with personal contact.", answer: "NOT GIVEN" },
         ],
       },
       {
         kind: "choice",
-        title: "Questions 5–7: Matching information",
+        title: "Matching information",
         instruction:
           "Which paragraph, A–G, contains the following information? NB You may use any letter more than once. The statements describe the KIND of information (a reason, a contrast, a claim), so read for the idea, not for matching words; the answers are not in passage order.",
         items: [
-          { q: "5. evidence that some people did not see themselves as belonging to a group at risk", options: ["A", "B", "C", "D", "E", "F", "G"], answer: 3 },
-          { q: "6. a contrast between where a service was most used and where it was most needed", options: ["A", "B", "C", "D", "E", "F", "G"], answer: 2 },
-          { q: "7. a claim that a successful scheme could have been abandoned if it had been judged on a single measure", options: ["A", "B", "C", "D", "E", "F", "G"], answer: 5 },
+          { q: "evidence that some people did not see themselves as belonging to a group at risk", options: ["A", "B", "C", "D", "E", "F", "G"], answer: 3 },
+          { q: "a contrast between where a service was most used and where it was most needed", options: ["A", "B", "C", "D", "E", "F", "G"], answer: 2 },
+          { q: "a claim that a successful scheme could have been abandoned if it had been judged on a single measure", options: ["A", "B", "C", "D", "E", "F", "G"], answer: 5 },
         ],
       },
       {
         kind: "choice",
-        title: "Questions 8–9: Multiple choice (inference)",
+        title: "Multiple choice (inference)",
         instruction:
           "Choose the correct letter, A, B or C. The answer is implied, not stated in one sentence: decide what the lines mean together, and reject options that go further than the text or that are true but do not answer the question.",
         items: [
           {
-            q: "8. What does the writer imply in paragraph A about heat compared with other hazards?",
+            q: "What does the writer imply in paragraph A about heat compared with other hazards?",
             options: [
               "It causes fewer deaths than flooding does.",
               "It is more difficult to forecast accurately.",
@@ -61,7 +61,7 @@ export const I8_R1: CourseCheck = {
             answer: 2,
           },
           {
-            q: "9. What does the example of the construction worker in paragraph C illustrate?",
+            q: "What does the example of the construction worker in paragraph C illustrate?",
             options: [
               "Some people at risk are unable to follow the advice they receive.",
               "Outdoor workers pay less attention to warnings than older adults do.",
@@ -73,7 +73,7 @@ export const I8_R1: CourseCheck = {
       },
       {
         kind: "gaps",
-        title: "Questions 10–12: Summary completion",
+        title: "Summary completion",
         instruction:
           "Complete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. Predict the kind of word first (a number, a noun, a fraction), then copy it exactly from the passage.",
         items: [

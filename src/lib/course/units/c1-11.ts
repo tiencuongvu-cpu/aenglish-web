@@ -8,14 +8,14 @@ export const C1_11: CourseUnit = {
   title: "Truth and trust",
   theme: "Media",
   topic: "society",
-  ielts: "Reading: the writer's purpose and opinion (Yes / No / Not Given and multiple choice)",
+  ielts: "C1 Advanced Writing: essay and report; C1 Advanced Speaking: long turn and collaborative task; IELTS Reading: the writer's purpose and opinion (Yes / No / Not Given and multiple choice)",
   goals: [
     "read an opinion article critically and identify the writer's purpose, attitude and views",
     "report and evaluate sources precisely with verbs such as claim, contend, maintain and concede, and adverbs such as allegedly",
     "follow a tutorial in which students evaluate three sources, and complete IELTS-style tasks",
     "use intonation (fall, fall-rise, rise-fall) to show certainty, doubt and surprise",
-    "talk for two minutes about a piece of news that turned out to be untrue",
-    "write a Band 8 report on a table and a discuss-both-views essay about misinformation",
+    "compare pictures of people dealing with news, and discuss with a partner how far different sources can be trusted (C1 Advanced Speaking)",
+    "write a C1 Advanced essay on who should stop false information online and a report on how students get their news",
   ],
 
   warmup: {
@@ -182,7 +182,7 @@ export const C1_11: CourseUnit = {
   listening: {
     title: "Tutorial: following a claim back to its source",
     context:
-      "You will hear a tutorial. Two students, Linh and Raj, are writing an essay about whether music helps students remember. They discuss three sources with their tutor, Dr Wells. This is like IELTS Listening Section 3.",
+      "You will hear a tutorial. Two students, Linh and Raj, are writing an essay about whether music helps students remember. They discuss three sources with their tutor, Dr Wells. This is like IELTS Listening Part 3.",
     speakers: {
       "Dr Wells": "male, British, university tutor, dry sense of humour",
       Linh: "female, Vietnamese, media studies student, fluent and careful",
@@ -223,7 +223,7 @@ export const C1_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening Section 3: Questions 1–4",
+        title: "IELTS Listening Part 3: Questions 1–4",
         instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "What does Dr Wells say about the website's commercial interest?", options: ["It shows that the claim is false.", "It is not important for the essay.", "It does not by itself prove the claim is wrong."], answer: 2 },
@@ -234,7 +234,7 @@ export const C1_11: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening Section 3: Questions 5–10",
+        title: "IELTS Listening Part 3: Questions 5–10",
         instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
           "Blog post: claims memory improves by [[40|forty]] per cent",
@@ -283,90 +283,92 @@ export const C1_11: CourseUnit = {
   },
 
   speaking: {
+    exam: "C1 Advanced",
     part1: [
       "Where do you usually get your news?",
       "Do you prefer to read the news or watch it? Why?",
       "Do you ever share news stories with your friends?",
       "Is there a kind of news that you always follow?",
     ],
-    card: {
-      cue: "Describe a piece of news or information that you heard and that turned out to be untrue.",
-      points: ["what the news was", "where and when you heard it", "how you found out that it was untrue"],
-      explain: "and explain how you felt about it.",
-    },
-    notes: [
-      "last Nov: 'all Hà Nội schools closed tomorrow, typhoon'",
-      "brother's class group chat; photo of 'official notice'; I forwarded it",
-      "brother (14) spotted: odd date format, blurred logo",
-      "school + department websites: nothing; teacher: fake; storm weakened",
-      "felt embarrassed; wanted to believe it; new rule: check the official site first",
+    pictures: [
+      "A woman is reading a message on her phone with a worried expression. The screen shows a photo with the word \"BREAKING\".",
+      "A journalist is interviewing a witness in the street, holding a microphone and taking notes at the same time.",
+      "Students are learning how to check whether a news story is true, comparing websites in a school computer room.",
     ],
-    model: {
-      band: "around Band 8",
-      text:
-        "I'd like to talk about something that happened last November, when a message started going round claiming that every school in Hà Nội would be closed the next day because a typhoon was heading for the city.\n\nI first saw it in the evening, in a group chat for my younger brother's class. One of the parents had posted a photo of what looked like an official notice from the city's education department, and within about ten minutes it had been forwarded to at least five other groups. To be honest, I forwarded it too, to my cousins, without thinking twice, because it looked completely genuine and there really was a storm in the news.\n\nWhat made me suspicious was actually my brother. He's fourteen, and he pointed out that the date on the notice was written in a strange format and the logo was slightly blurred. So I checked the school's website and the department's page, and neither of them mentioned any closure. Later that night, his form teacher confirmed in the group that the notice was fake, and the next morning the local news reported that the storm had weakened and was expected to miss the city altogether.\n\nAs for how I felt, I was mainly embarrassed, because I'm the one in my family who's always telling everyone to check their sources, and I'd fallen for it immediately. I suppose it worked on me because it was the kind of news I wanted to hear. A day off is always welcome! Since then, I've made a rule for myself: I don't forward anything official-looking unless I can find it on the organisation's own website first.",
+    longTurn: {
+      task: "Your pictures show people dealing with news and information. Look at two of the pictures.",
+      question: "Why might these people need to be careful about the information they receive? How might they check it?",
+      partner: "Where do you usually get your news? Do you trust it?",
     },
-    part3: [
+    collab: {
+      task: "Here are some sources of news that people use, and a question for you to discuss.",
+      question: "How far can people trust these sources of news?",
+      prompts: ["social media posts", "television news", "newspaper websites", "friends and family", "videos made by individuals"],
+      decide: "Which source should young people be most careful about?",
+    },
+    model: {
+      band: "C1 Advanced: a strong answer (Grade A)",
+      text:
+        "I'm going to compare the woman reading the message and the students in the computer room. The woman has apparently received a \"breaking news\" message, possibly from a group chat. Messages like that are often designed to provoke a strong reaction, so she ought to be wary of sharing it before she knows where it came from. The fact that it's a photo with a dramatic word on it makes me even more sceptical, since images are easy to take out of context.\n\nThe students, on the other hand, are being taught to check information systematically. They seem to be comparing how different websites report the same story, which is probably the most reliable way to verify something quickly. If reputable sources don't mention it at all, that's usually a warning sign.\n\nSo while the woman needs to be careful, the students are learning the skills that would protect her. I suspect that kind of lesson is far more effective than simply telling people not to be gullible.",
+    },
+    part4: [
       "Why do false stories often spread faster than true ones?",
       "Whose job is it to stop false information: news organisations, technology companies or ordinary users?",
       "How can young people learn to judge whether a source is reliable?",
     ],
     phrases: [
-      "… a message started going round claiming that …",
-      "To be honest, I … without thinking twice.",
-      "What made me suspicious was …",
-      "Neither of them mentioned …",
-      "I suppose it worked on me because …",
-      "Since then, I've made a rule for myself: …",
+      "designed to provoke a strong reaction",
+      "she ought to be wary of …",
+      "makes me even more sceptical",
+      "easy to take out of context",
+      "that's usually a warning sign",
+      "According to …, but I'd question that.",
+      "I'm not sure I'd go that far.",
+      "Let's say … needs the most caution.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS Task 1 (table)",
-        task: 1,
-        prompt:
-          "The table below shows the percentage of adults in three age groups who said they trusted five sources of news 'a lot' or 'quite a lot' in 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-        table: {
-          caption: "Adults who trust each news source 'a lot' or 'quite a lot', by age group, 2025 (%)",
-          head: ["Source", "18–29", "30–49", "50 and over"],
-          rows: [
-            ["Television news", "34", "48", "67"],
-            ["Newspapers (print and online)", "29", "41", "58"],
-            ["Social media", "31", "22", "12"],
-            ["Video-sharing platforms", "38", "25", "9"],
-            ["Friends and family", "52", "44", "40"],
-          ],
-        },
-        target: "170–200 words (the test asks for at least 150)",
-        plan: [
-          { role: "Intro", idea: "Paraphrase the table", develop: ["proportion who trusted five news sources", "three age groups, 2025"] },
-          { role: "Overview", idea: "Two opposite patterns + the top source", develop: ["traditional media: trust rises with age", "online platforms: trust falls with age", "most trusted: friends and family (18–29), television (older groups)"] },
-          { role: "Body 1", idea: "Traditional media", develop: ["TV 34 → 48 → 67 (roughly double)", "newspapers 29 → 41 → 58"] },
-          { role: "Body 2", idea: "Online sources and personal contacts", develop: ["video 38 → 25 → 9; social media 31 → 22 → 12", "friends and family 52 → 44 → 40"] },
-        ],
-        model:
-          "The table compares the proportion of adults in three age groups who said they trusted five different sources of news in 2025.\n\nOverall, trust in traditional media such as television and newspapers rose steadily with age, whereas trust in online platforms showed the opposite pattern. Friends and family were the most trusted source for the youngest group, while television was the most trusted for both older groups.\n\nTelevision news was trusted by 67% of people aged 50 and over, roughly twice the figure for 18- to 29-year-olds (34%), with the middle group in between at 48%. Newspapers followed a similar pattern, rising from 29% among the youngest adults to 41% and 58% in the two older groups.\n\nThe picture for online sources was reversed. Video-sharing platforms were trusted by 38% of young adults, but by only 25% of those aged 30 to 49 and just 9% of the oldest group. Social media saw a similar decline, from 31% to 22% and then 12%. Personal contacts were relatively trusted across all ages, although the figure fell from 52% among the youngest to 44% and then 40%.",
-        trap:
-          "Each row is a separate percentage, not a share of 100%. Do not write that television news was \"the largest share of news\"; write that it was trusted by 67% of older adults.",
-      },
-      {
-        label: "Writing 2 · IELTS Task 2 (discuss both views)",
+        label: "Writing 1 · C1 Advanced Part 1 (essay)",
         task: 2,
         prompt:
-          "The spread of false information online has become a serious problem. Some people believe that individuals are responsible for checking information before they share it, while others think that this is the responsibility of technology companies. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-        target: "270–320 words (the test asks for at least 250)",
+          "Your class has attended a panel discussion on false information online. You have made the notes below.\n\nWho should be responsible for stopping the spread of false information online?",
+        notes: ["individual users", "technology companies", "governments"],
+        opinions: [
+          "Nobody forces people to share things they haven't checked.",
+          "The companies' own systems decide what millions of people see.",
+          "Laws against false information could be used to silence critics.",
+        ],
+        instruction:
+          "Write an essay discussing two of the groups in your notes. You should explain which group you think should take the greater responsibility, giving reasons in support of your answer.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+        target: "Write your essay in 220–260 words in an appropriate style.",
         plan: [
-          { role: "Introduction", idea: "Paraphrase the debate + give your position", develop: ["both have a role; companies' responsibility is greater"] },
-          { role: "Body 1", idea: "The case for individual responsibility", develop: ["stories go viral because users forward them", "simple checking habits prevent harm", "concern about companies deciding what is true"] },
-          { role: "Body 2", idea: "The case for company responsibility", develop: ["systems promote whatever attracts attention", "individuals lack time and expertise", "companies can slow, label and correct"] },
-          { role: "Conclusion", idea: "Restate a qualified opinion", develop: ["better habits, but platforms shape the environment"] },
+          { role: "Intro", idea: "Scale of the problem; users and companies", develop: [] },
+          { role: "Group 1", idea: "Users", develop: ["could check before sharing; but most lack time and skills"] },
+          { role: "Group 2", idea: "Companies", develop: ["algorithms promote what provokes reactions; they have the tools"] },
+          { role: "Which greater responsibility", idea: "Companies, with reporting verbs", develop: ["critics argue…; companies claim…"] },
+          { role: "Conclusion", idea: "Companies first; users still careful", develop: [] },
         ],
         model:
-          "As false stories, edited images and misleading health advice circulate ever more rapidly online, a debate has arisen over who should bear the main responsibility for stopping them. Some argue that the burden lies with the individuals who share content, while others insist that the technology companies which profit from it must act. In my view, both have a role, but the companies' responsibility is greater.\n\nThose who emphasise individual responsibility make a reasonable point. Every false story that goes viral does so because thousands of ordinary users choose to forward it, often without reading beyond the headline. Simple habits, such as checking whether a claim appears on an official website or asking where a photograph originally came from, would prevent a great deal of harm. Moreover, relying entirely on companies to decide what is true raises understandable concerns about who controls information.\n\nOn the other hand, there are strong arguments for placing the main responsibility on the platforms. Their systems are designed to promote whatever attracts attention, and sensational falsehoods tend to attract more attention than careful truths. It seems unreasonable to expect individuals, who have limited time and expertise, to make up for a design that actively rewards misleading content. Companies, by contrast, have the data and resources to slow the spread of suspicious posts, label disputed claims and make corrections as visible as the original errors.\n\nOn balance, I believe that while individuals should certainly develop better checking habits, the greater share of responsibility belongs to the technology companies, since they shape the environment in which people make their choices. Teaching users to think critically is valuable, but it is unlikely to succeed if the platforms themselves continue to reward exactly the opposite behaviour.",
-        trap:
-          "Discuss BOTH views fairly, each in its own paragraph, and make your own opinion clear in the introduction and the conclusion. An essay that only presents your side answers half the question.",
+          "False information now spreads faster than ever, with consequences ranging from minor embarrassment to real harm during elections and health crises. Opinion is divided as to whether the main responsibility for stopping it lies with ordinary users or with the technology companies whose platforms carry it.\n\nThose who place the responsibility on individuals argue, with some justification, that nobody is forced to share a message they have not checked. A few seconds spent looking at the source, or searching for the same story on a reputable news site, would stop much misinformation circulating. The difficulty is that most people lack the time, and often the skills, to verify everything they see, particularly when a message comes from a friend they trust.\n\nTechnology companies, by contrast, have both the power and the resources to act. Their algorithms determine which posts millions of people see, and critics have long argued that these systems promote content that provokes strong emotions, regardless of whether it is accurate. The companies themselves claim to be tackling the problem, yet false stories continue to be displayed prominently.\n\nIn my view, technology companies should bear the greater responsibility, since they shape the information environment in which individuals make their choices. Expecting each user to resist a system designed to capture their attention is unrealistic. This does not mean individuals are free of responsibility; they should still think before sharing. However, meaningful change is far more likely to come from altering the design of the platforms than from appealing to the good sense of billions of users.",
+        trap: "Reporting verbs show how far you accept a source: \"claim\" suggests doubt, \"show\" suggests proof. Choose them deliberately, not just for variety.",
+      },
+      {
+        label: "Writing 2 · C1 Advanced Part 2 (report)",
+        task: 2,
+        prompt:
+          "The director of your college is concerned about how students get their news. You have been asked to write a report. In your report, you should describe how students at the college get their news, explain why this might be a problem, and recommend what the college could do.\n\nWrite your report.",
+        target: "Write your answer in 220–260 words in an appropriate style.",
+        plan: [
+          { role: "Introduction", idea: "Purpose; survey", develop: [] },
+          { role: "How students get news", idea: "Findings", develop: ["social media 80%, video platforms, rarely news sites"] },
+          { role: "Why a problem", idea: "Evaluate", develop: ["short clips, no source; shared a false story last term"] },
+          { role: "Recommendations", idea: "Two", develop: ["workshop on checking sources; free access to a quality news site"] },
+        ],
+        model:
+          "Report on how students get their news\n\nIntroduction\nThis report outlines how students at the college obtain news and recommends steps to help them become more critical readers. It is based on a questionnaire answered by 150 students and on informal discussions with several class groups.\n\nCurrent habits\nThe findings suggest that around eighty per cent of students rely mainly on social media for news, with short video platforms being particularly popular. Fewer than one in ten regularly visit a newspaper website or watch television news. Many students reported that they rarely read beyond a headline or the first few seconds of a video.\n\nWhy this is a concern\nThe main problem is not the platforms themselves but the absence of context. News encountered in this way often appears without any indication of its source, and the most widely shared stories are frequently the most sensational rather than the most accurate. This is not merely a theoretical risk: last term, a false story about exam cancellations circulated widely among students and caused considerable confusion before staff were able to correct it.\n\nRecommendations\nIt is recommended that the college introduces a short workshop in the first term, showing students how to check the source of a story and compare it with reliable outlets. In addition, the college could arrange free student access to a quality news website, which would remove one practical barrier to using more reliable sources.\n\nConclusion\nThese measures would cost little, yet would equip students with skills that will remain valuable long after they leave the college.",
       },
     ],
   },

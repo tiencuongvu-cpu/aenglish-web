@@ -24,7 +24,7 @@ export const I7_R1: CourseCheck = {
     tasks: [
       {
         kind: "headings",
-        title: "Questions 1–4: Matching headings",
+        title: "Matching headings",
         instruction:
           "Choose the correct heading for paragraphs B–E from the list of headings. There are more headings than paragraphs. Read the whole paragraph and decide its MAIN idea; a heading that matches one detail or one repeated word is usually the trap.",
         headings: [
@@ -46,7 +46,7 @@ export const I7_R1: CourseCheck = {
       },
       {
         kind: "tfng",
-        title: "Questions 5–8: True / False / Not Given",
+        title: "True / False / Not Given",
         instruction:
           "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. Check every number and every limiting word (just under, almost, most): a statement that is nearly right is FALSE.",
         items: [
@@ -58,7 +58,7 @@ export const I7_R1: CourseCheck = {
       },
       {
         kind: "gaps",
-        title: "Questions 9–12: Summary completion",
+        title: "Summary completion",
         instruction: "Complete the summary of paragraphs E and F. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
         items: [
           "A year after the changes, the share of older residents who went out every day had risen by thirteen [[percentage points]].",

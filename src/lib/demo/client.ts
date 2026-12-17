@@ -7,7 +7,7 @@
 import { NEWS_2026 } from "@/lib/content/news-2026";
 import { NEWS_LESSON_BODY, SAMPLE_POSTS } from "@/lib/content/sample-posts";
 import { demoWritingAttempts } from "./writing";
-import { demoLessonResults, demoLessonWritings, demoLevelChecks, demoPigAnswers, demoPostViews, demoStudyLog, demoWordBank } from "./study";
+import { demoPlanTasks, demoLessonResults, demoLessonWritings, demoLevelChecks, demoPigAnswers, demoPostViews, demoStudyLog, demoWordBank } from "./study";
 import { demoIeltsSubmission, demoIeltsTask, demoNotes, demoSpeakingAttempts, demoSummaries } from "./speaking";
 import {
   FX_ASSIGNMENTS,
@@ -50,14 +50,14 @@ function db(): Record<string, Row[]> {
       storage_path: m.kind === "file" ? `${m.class_id}/sample.pdf` : null,
       created_at: iso(-24 * m.daysAgo),
     })),
-    assignments: [...FX_ASSIGNMENTS.map((a) => ({ ...a, due_at: iso(24 * a.dueDays), created_at: iso(-24 * a.createdDays) })), demoIeltsTask()],
+    assignments: [...FX_ASSIGNMENTS.map((a) => ({ ...a, due_at: iso(24 * a.dueDays), created_at: iso(-24 * a.createdDays) })), demoIeltsTask(), ...demoPlanTasks(C1, FX_MEMBERS[0].student_id).tasks],
     submissions: FX_SUBMISSIONS.map((s) => ({
       ...s,
       file_path: null,
       audio_path: null,
       submitted_at: iso(-s.submittedHoursAgo),
       graded_at: s.gradedHoursAgo == null ? null : iso(-s.gradedHoursAgo),
-    }) as Row).concat([demoIeltsSubmission()]),
+    }) as Row).concat([demoIeltsSubmission(), ...demoPlanTasks(C1, FX_MEMBERS[0].student_id).subs]),
     posts: (SAMPLE_POSTS.map((p, i) => ({
       id: `dp000000-0000-4000-8000-00000000000${i}`,
       ...p,

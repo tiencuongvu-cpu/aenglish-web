@@ -1,0 +1,103 @@
+/**
+ * The course homework plan for a class: the course's day-by-day schedule turned into dated class tasks.
+ *
+ * One task per unit (a Core unit runs over two weeks, an IELTS unit over one), plus the two reviews and the
+ * end-of-course test. Each task is the online unit itself, so it marks itself and is handed in automatically
+ * when the student checks the exercises (see handInLesson). Its instructions list every day with its date,
+ * so students see what to do each day and the dashboard can show "today's homework".
+ */
+import { schedule, type Course, type Day } from "./catalogue";
+/** Same as unitSlug in ./online (not imported: online.ts reads files and this module is also used in the browser demo). */
+const unitSlug = (code: string) => `course-${code.toLowerCase()}`;
+
+export const PLAN_MARK = "Course homework plan";
+const TZ = "Asia/Ho_Chi_Minh";
+const DAY_MS = 86_400_000;
+
+export type PlanTask = { item: string; code: string; title: string; dueIso: string; firstIso: string; instructions: string };
+export type PlanClass = { startsIso: string; minutes: number; topic: string };
+
+/** "2027-01-04" -> that day at hh:mm in Hà Nội (UTC+7, no daylight saving), as an ISO string. */
+export function hanoiIso(date: string, hm = "00:00") {
+  return new Date(`${date}T${hm}:00+07:00`).toISOString();
+}
+/** The date (YYYY-MM-DD) n days after the start date. */
+function addDays(start: string, n: number) {
+  return new Date(Date.parse(`${start}T00:00:00Z`) + n * DAY_MS).toISOString().slice(0, 10);
+}
+/** "Mon 5 Jan" for a YYYY-MM-DD date. */
+export function dayLabel(date: string) {
+  return new Intl.DateTimeFormat("en-GB", { timeZone: "UTC", weekday: "short", day: "numeric", month: "short" }).format(new Date(`${date}T00:00:00Z`));
+}
+/** Today in Hà Nội as YYYY-MM-DD. */
+export function hanoiToday(now = Date.now()) {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(now));
+}
+
+const dayLine = (date: string, d: Day) => {
+  const what = d.kind === "class" ? `In class (${d.title.replace(/^Class \d+: /, "").toLowerCase()})` : d.kind === "test" ? `Test in class (${d.title.toLowerCase()})` : `${d.title} (${d.minutes} min)`;
+  return `${dayLabel(date)} · ${what}: ${d.tasks.join("; ")}`;
+};
+
+/** Every task of the plan, in course order, for a course that starts on `start` (YYYY-MM-DD, day 1 of week 1). */
+export function buildHomeworkPlan(c: Course, start: string): PlanTask[] {
+  const weeks = schedule(c);
+  const byCode = new Map<string, typeof weeks>();
+  for (const w of weeks) if (w.code) byCode.set(w.code, [...(byCode.get(w.code) ?? []), w]);
+  const out: PlanTask[] = [];
+  for (const [code, ws] of byCode) {
+    const days = ws.flatMap((w) => w.days.filter((d) => d.kind !== "rest").map((d) => ({ d, date: addDays(start, (w.no - 1) * 7 + d.day - 1) })));
+    if (!days.length) continue;
+    const last = [...days].reverse().find((x) => x.d.kind === "homework") ?? days[days.length - 1];
+    const weekText = ws.length > 1 ? `Weeks ${ws[0].no}–${ws[ws.length - 1].no}` : `Week ${ws[0].no}`;
+    const name = ws[0].title.replace(/ \(part \d\)$/, "");
+    const kind = ws[0].kind;
+    const how =
+      kind === "test"
+        ? "Do the end-of-course test online in your test class. It marks itself, and your score is sent to your teacher."
+        : "Open the unit and do its exercises on the days below. Press Check after each one: it marks itself, and your best score is handed in to your teacher automatically.";
+    out.push({
+      item: unitSlug(code),
+      code,
+      title: `${weekText} · ${name}`,
+      firstIso: hanoiIso(days[0].date),
+      dueIso: hanoiIso(last.date, "21:00"),
+      instructions: [
+        `${PLAN_MARK}: ${c.name}, ${weekText.toLowerCase()}.`,
+        how,
+        `Deadline: ${dayLabel(last.date)} at 9 pm.`,
+        "",
+        ...days.map((x) => dayLine(x.date, x.d)),
+      ].join("\n"),
+    });
+  }
+  return out;
+}
+
+/** The class days of the plan, for the timetable. */
+export function planClasses(c: Course, start: string, time: string): PlanClass[] {
+  return schedule(c).flatMap((w) =>
+    w.days
+      .filter((d) => d.kind === "class" || d.kind === "test")
+      .filter((d) => d.minutes >= 15)
+      .map((d) => ({ startsIso: hanoiIso(addDays(start, (w.no - 1) * 7 + d.day - 1), time), minutes: Math.min(300, d.minutes), topic: `${w.title}: ${d.title}`.slice(0, 200) })),
+  );
+}
+
+/** Today's line from a plan task's instructions ("Learn the words (30 min): …"), if it has one. */
+export function todayLine(instructions: string | null | undefined, now = Date.now()): string | null {
+  if (!instructions?.startsWith(PLAN_MARK)) return null;
+  const today = dayLabel(hanoiToday(now));
+  const line = instructions.split("\n").find((l) => l.startsWith(`${today} · `));
+  return line ? line.slice(today.length + 3) : null;
+}
+
+/** Is this task part of a course homework plan? */
+export const isPlanTask = (instructions: string | null | undefined) => !!instructions?.startsWith(PLAN_MARK);
+
+/** The Monday on or after a date, as YYYY-MM-DD (the default start date). */
+export function nextMonday(now = Date.now()) {
+  const today = hanoiToday(now);
+  const dow = new Date(`${today}T00:00:00Z`).getUTCDay(); // 0 Sunday
+  return addDays(today, dow === 1 ? 0 : (8 - dow) % 7);
+}

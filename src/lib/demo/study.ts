@@ -13,6 +13,8 @@ import {
   type Exercise,
 } from "@/lib/progress/study";
 import { FX_PROFILES } from "./fixtures";
+import { courseBySlug } from "@/lib/course/catalogue";
+import { buildHomeworkPlan } from "@/lib/course/homework-plan";
 
 type Row = Record<string, unknown>;
 const DAY = 86400000;
@@ -464,4 +466,28 @@ export function demoWordBank(): Row[] {
         });
     });
   return out;
+}
+
+/** Course homework for the IELTS class (Academic IELTS Band 5–7, started 8 days ago), as the class page's "Course homework" sets it. */
+export function demoPlanTasks(classId: string, studentId: string) {
+  const c = courseBySlug("ielts-band-5-7")!;
+  const start = new Date(Date.now() - 8 * 86_400_000 + 7 * 3600_000).toISOString().slice(0, 10);
+  const plan = buildHomeworkPlan(c, start).slice(0, 4);
+  const tasks = plan.map((p, i) => ({
+    id: `dh000000-0000-4000-8000-${String(i + 1).padStart(12, "0")}`,
+    class_id: classId,
+    title: p.title,
+    instructions: p.instructions,
+    skill: "reading",
+    max_score: 10,
+    due_at: p.dueIso,
+    ielts_kind: "lesson",
+    ielts_item: p.item,
+    created_at: new Date(Date.now() - 8 * 86_400_000).toISOString(),
+  }));
+  const subs = [
+    { id: "dh100000-0000-4000-8000-000000000001", assignment_id: tasks[0].id, student_id: studentId, text_answer: "Lesson: Unit 1\nBest score so far: 34/40 (85%)\nExercises checked: 9 of 9 (all done)", attempt_path: "/course/i5/i5-01", score: 8.5, feedback: null, file_path: null, audio_path: null, submitted_at: new Date(Date.now() - 2 * 86_400_000).toISOString(), graded_at: null },
+    { id: "dh100000-0000-4000-8000-000000000002", assignment_id: tasks[1].id, student_id: studentId, text_answer: "Lesson: Unit 2\nBest score so far: 12/40 (30%)\nExercises checked: 3 of 9", attempt_path: "/course/i5/i5-02", score: 3, feedback: null, file_path: null, audio_path: null, submitted_at: new Date(Date.now() - 3600_000).toISOString(), graded_at: null },
+  ];
+  return { tasks, subs };
 }

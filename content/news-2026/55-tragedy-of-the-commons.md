@@ -51,7 +51,7 @@ graduated sanctions :: punishments that become stronger with repeated offences :
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 

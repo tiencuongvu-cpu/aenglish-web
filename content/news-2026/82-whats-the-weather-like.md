@@ -48,7 +48,7 @@ snow :: soft, white, frozen rain :: There is a lot of snow.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 

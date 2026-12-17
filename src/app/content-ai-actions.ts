@@ -164,7 +164,7 @@ export async function aiPromo(brief: string, current: string): Promise<PromoResp
   if (b.length < 8) return { ok: false, error: "Write one sentence about what the banner should promote first." };
   const c = testCounts();
   const facts = [
-    `Members (joining is free) can take full IELTS Academic practice tests online: ${c.reading} Reading tests, ${c.listening} Listening tests and many full mock tests (more are added over time, so never give a number for the mock tests).`,
+    `Members (joining is free) can take full Academic IELTS practice tests online: ${c.reading} Reading tests, ${c.listening} Listening tests and many full mock tests (more are added over time, so never give a number for the mock tests).`,
     "Each Reading and Listening test has 40 questions and real exam timing; the band score appears the moment you finish; every answer is explained with the exact words from the passage or recording; results are saved on a progress dashboard.",
     "Members also get the Academic IELTS books (Writing, Speaking, Vocabulary, Grammar, Listening, Reading) and two new News Lessons (English through today's news) every week, from A1 to C2.",
     priceFacts(await getPricing()),

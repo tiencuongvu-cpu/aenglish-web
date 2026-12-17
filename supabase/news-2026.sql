@@ -55,7 +55,7 @@ set a precedent :: be the first example that others can follow later :: Supporte
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -184,7 +184,7 @@ achieve :: to succeed in doing something :: The country has basically achieved i
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -311,7 +311,7 @@ prototype :: the first model of a new product, used for testing :: A single prot
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -437,7 +437,7 @@ coordinated :: organised so that people work well together :: patient, coordinat
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -566,7 +566,7 @@ reliable :: that you can trust to work well :: The supply is more reliable.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -694,7 +694,7 @@ engineer :: a person who designs machines or buildings :: help engineers choose 
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -819,7 +819,7 @@ cause :: an idea or goal that people support :: Climate has not been a major cau
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -945,7 +945,7 @@ eradicate :: to destroy something completely :: the second human disease ever er
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -1073,7 +1073,7 @@ original :: the first, before others :: similar to the original Floreana tortois
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -1199,7 +1199,7 @@ advantage :: something that makes one thing better than another :: The big advan
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -1334,7 +1334,7 @@ complacent :: too happy with a situation, so you stop trying :: "We can't be com
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -1465,7 +1465,7 @@ cargo :: goods carried by a ship or plane :: much larger cargoes
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -1585,7 +1585,7 @@ substitute :: something used instead of something else :: not a substitute for i
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -1722,7 +1722,7 @@ expand :: to become or make bigger :: expand her work into Jammu and Kashmir
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -1850,7 +1850,7 @@ determined :: having decided to do something and not letting anything stop you :
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -1977,7 +1977,7 @@ recover :: to become healthy again :: Marine life has a chance to recover.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -2105,7 +2105,7 @@ automatically :: without thinking or asking :: Shops give it to us automatically
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -2232,7 +2232,7 @@ sample :: a small amount of something used for testing :: Samples have been shar
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -2358,7 +2358,7 @@ variety :: many different types :: lose its variety of plants
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -2485,7 +2485,7 @@ transition :: a change from one state to another :: regions facing the same tran
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -2611,7 +2611,7 @@ afford :: to have enough money to pay for something :: communities that cannot a
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -2739,7 +2739,7 @@ platform :: a website or app where people share content :: use their platforms f
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -2866,7 +2866,7 @@ entertain :: to give people enjoyment :: The goal is not to entertain visitors.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -2990,7 +2990,7 @@ relief :: a happy feeling when something bad does not happen :: The high number 
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -3117,7 +3117,7 @@ rethink :: to think again about something in order to change it :: Europe is ret
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -3245,7 +3245,7 @@ scalable :: able to grow bigger and be used more widely :: a scalable solution
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -3372,7 +3372,7 @@ at once :: at the same time :: It solves two problems at once.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -3499,7 +3499,7 @@ nonetheless :: despite what has just been said :: Nonetheless, the message is ha
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -3625,7 +3625,7 @@ political will :: the determination of leaders to act :: What is needed now is p
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -3752,7 +3752,7 @@ victim :: a person or thing harmed by something :: victims of climate change
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -3880,7 +3880,7 @@ pay off :: to be successful after effort :: The work paid off.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -4008,7 +4008,7 @@ outbreak :: a sudden start of a disease among many people :: measles outbreaks c
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -4137,7 +4137,7 @@ transparency :: being open and honest so others can see what you do :: The law b
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -4267,7 +4267,7 @@ curious :: wanting to know or learn about something :: You only need curious eye
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -4396,7 +4396,7 @@ degraded :: damaged and in worse condition than before :: degraded land
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -4526,7 +4526,7 @@ harvest :: the time when crops are collected, or the crops themselves :: good ha
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -4654,7 +4654,7 @@ depot :: a place where buses or trains are kept :: the same depot every night
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -4782,7 +4782,7 @@ back-to-back :: one after another :: back-to-back heatwaves
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -4912,7 +4912,7 @@ value :: to think something is important :: They learn to value the turtles.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -5041,7 +5041,7 @@ innovative :: new and original :: the most innovative material
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -5168,7 +5168,7 @@ sufficient :: enough :: if supply is sufficient
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -5293,7 +5293,7 @@ strike :: when people stop working to protest :: national strikes
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -5420,7 +5420,7 @@ silently :: without making any sound :: often silently
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -5548,7 +5548,7 @@ transmission line :: a large cable that carries electricity over long distances 
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -5678,7 +5678,7 @@ persistent :: continuing for a long time :: persistent problems
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -5815,7 +5815,7 @@ severe :: very serious or bad :: more frequent and more severe
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -5940,7 +5940,7 @@ connected :: joined together :: large and connected protected areas
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -6065,7 +6065,7 @@ obstacle :: something that makes progress difficult :: one of the biggest obstac
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -6195,7 +6195,7 @@ rare :: not happening often :: Malaria is now rare in Vietnam.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -6324,7 +6324,7 @@ in turn :: as a result of the thing just mentioned :: These, in turn, attract bi
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -6449,7 +6449,7 @@ at the expense of :: causing harm or loss to :: at the planet's expense
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -6583,7 +6583,7 @@ pay dividends :: bring good results in the future :: an investment that will pay
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -6701,7 +6701,7 @@ quiet :: with very little noise :: My bedroom is quiet.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -6820,7 +6820,7 @@ strengthen :: make something stronger :: that effort strengthens the memory
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -6940,7 +6940,7 @@ unfounded :: not based on facts :: the old fears were unfounded
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -7068,7 +7068,7 @@ freedom :: being able to do what you want :: a new kind of freedom
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -7185,7 +7185,7 @@ worth it :: good enough to spend time or money on :: city farms are worth it
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -7304,7 +7304,7 @@ graduated sanctions :: punishments that become stronger with repeated offences :
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -7442,7 +7442,7 @@ together :: with each other :: They eat together.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -7560,7 +7560,7 @@ novelty :: the quality of being new and unusual :: once the novelty wears off
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -7680,7 +7680,7 @@ CV :: a document about your education and work :: look good on a CV
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -7799,7 +7799,7 @@ substitute :: something used instead of another thing :: no substitute for using
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -7926,7 +7926,7 @@ guest :: a person you invite to your home :: offer tea to every guest
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -8045,7 +8045,7 @@ subjective :: based on personal feelings rather than measurable facts :: subject
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -8186,7 +8186,7 @@ motion sensor :: a device that reacts when something moves :: timers or motion s
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -8302,7 +8302,7 @@ thirsty :: wanting a drink :: Drink before you are thirsty!
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -8419,7 +8419,7 @@ the best of both worlds :: the good parts of two different things :: the best of
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -8537,7 +8537,7 @@ trade-off :: a balance between two things you cannot have at the same time :: di
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -8665,7 +8665,7 @@ nearest :: the closest :: the nearest bánh mì shop
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -8784,7 +8784,7 @@ scrapyard :: a place where old machines are left :: a dangerous scrapyard
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -8903,7 +8903,7 @@ consensus :: an opinion that most people agree with :: the emerging consensus
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -9045,7 +9045,7 @@ food bank :: a place that gives free food to people in need :: give food to food
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -9158,7 +9158,7 @@ expensive :: costing a lot of money :: They are not expensive.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -9277,7 +9277,7 @@ concentration :: a large number of people or things in one place :: the deeper p
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -9406,7 +9406,7 @@ stretch :: make your arms or legs long and straight :: stand up and stretch
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -9526,7 +9526,7 @@ propaganda :: information used to persuade people, often unfairly :: propaganda 
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -9646,7 +9646,7 @@ agency :: the ability to act independently and make your own choices :: Individu
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -9788,7 +9788,7 @@ necessary :: needed :: is this sound necessary?
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -9902,7 +9902,7 @@ friendly :: kind and nice to other people :: The people are friendly.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -10021,7 +10021,7 @@ institution :: an important organisation such as a government or court :: trust 
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -10150,7 +10150,7 @@ melt :: change from ice to water :: Climate change is melting the sea ice.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -10269,7 +10269,7 @@ liable :: legally responsible :: Who should be liable for accidents?
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -10393,7 +10393,7 @@ stewardship :: careful and responsible management :: antibiotic stewardship
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -10535,7 +10535,7 @@ country of origin :: the country something comes from :: returned to their count
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -10651,7 +10651,7 @@ snow :: soft, white, frozen rain :: There is a lot of snow.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -10770,7 +10770,7 @@ locked in :: certain to happen because of earlier events :: already locked in by
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -10900,7 +10900,7 @@ fair :: right and equal for everyone :: a fairer price
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -11020,7 +11020,7 @@ enforce :: make sure a rule is obeyed :: difficult to enforce
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -11142,7 +11142,7 @@ entrench :: establish something so firmly that it is hard to change :: entrenchi
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -11284,7 +11284,7 @@ face to face :: meeting in the same place :: meet face to face
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -11397,7 +11397,7 @@ free :: costing no money :: Lunch at school is free.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -11515,7 +11515,7 @@ blur the line :: make the difference between two things less clear :: blurs the 
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -11644,7 +11644,7 @@ collector :: a person who collects things :: sell old paper to collectors
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -11763,7 +11763,7 @@ irreversible :: impossible to change back :: not always irreversible
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -11883,7 +11883,7 @@ synchronised :: happening at exactly the same time :: synchronised time signals
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -12026,7 +12026,7 @@ instrumental :: music with no singing :: quiet instrumental music
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -12139,7 +12139,7 @@ sweets :: small sweet things like candy :: Eat fruit, not sweets.
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is a gentle first step towards IELTS: short statements and one-word answers.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -12258,7 +12258,7 @@ retrofit :: add new parts to an old building or machine :: retrofitting of vulne
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -12388,7 +12388,7 @@ active :: (of a volcano) able to erupt :: active volcanoes
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… This is real IELTS practice, so some questions may feel hard at your level. Read the story again before you answer.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -12510,7 +12510,7 @@ community service :: unpaid work in the community instead of prison :: alternati
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -12630,7 +12630,7 @@ outpace :: go faster than something else :: enthusiasm has outpaced evidence
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 8 minutes. Watch out for paraphrases: the answers rarely use the same words as the question.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -12770,7 +12770,7 @@ tofu :: a soft white food made from soya :: rice, vegetables and tofu
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 

@@ -35,7 +35,7 @@ async function titleOf(kind: Kind, a: Record<string, unknown>) {
   await loadCustomIelts();
   if (kind === "writing") {
     const p = getPrompt(String(a.prompt_id));
-    return { title: p ? `IELTS Writing Task ${p.task}: ${p.title}` : "IELTS Writing practice", what: p ? `IELTS Academic Writing Task ${p.task}. ${p.prompt}` : "IELTS Writing practice" };
+    return { title: p ? `IELTS Writing Task ${p.task}: ${p.title}` : "IELTS Writing practice", what: p ? `Academic IELTS Writing Task ${p.task}. ${p.prompt}` : "IELTS Writing practice" };
   }
   const t = setTitle(String(a.set_id));
   return { title: `IELTS Speaking: ${t}`, what: `IELTS Speaking practice: ${t}.` };

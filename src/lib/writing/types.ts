@@ -1,7 +1,7 @@
 import type { Study } from "../study";
 
 /**
- * IELTS Academic Writing practice: types shared by the question bank, the pages and the marker.
+ * Academic IELTS Writing practice: types shared by the question bank, the pages and the marker.
  * All prompts are original (written for Aenglish in the style of real IELTS questions).
  */
 

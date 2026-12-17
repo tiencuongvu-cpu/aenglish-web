@@ -34,11 +34,11 @@ export const READING: BookOutline = {
   back: "Read like an examiner: locate every answer, prove it, and finish with time to check.",
   coverFact: ["30", "original passages", "with every answer proved"],
   subtitle: "Every skill and every question type, with original academic passages, located answers and a plan from 6.5 to 9",
-  kicker: "IELTS Academic Reading · Bands 6 to 9",
+  kicker: "Academic IELTS Reading · Bands 6 to 9",
   intro: [
     "Academic Reading gives you 60 minutes for three long passages and 40 questions. A score of 39 or 40 gives Band 9, 35 or 36 gives Band 8. As in Listening, nothing is judged on style: each answer is right or wrong, and the right answer can always be proved from the text. A Band 9 reader is not someone who reads faster than everyone else. It is someone who knows exactly what each question type tests, goes straight to the right part of the passage, and reads that part precisely.",
     "Part A explains the test, the score and the time plan. Part B trains the core skills: skimming for structure, scanning, paraphrase, reading sentences precisely and following an argument. Part C takes each question type in turn, with a method and a worked example. Part D deals with the hardest passages, the errors that cost the last marks, and your route from 6.5 to 9.",
-    "Every passage in this book was written for it, in the style and at the level of IELTS Academic texts. In every answer key the evidence is quoted word for word from the passage, so you can see exactly where the answer is and why the other options are wrong. The Vocabulary and Grammar books in this series explain the words and structures that make the hardest sentences hard.",
+    "Every passage in this book was written for it, in the style and at the level of Academic IELTS texts. In every answer key the evidence is quoted word for word from the passage, so you can see exactly where the answer is and why the other options are wrong. The Vocabulary and Grammar books in this series explain the words and structures that make the hardest sentences hard.",
   ],
   howTo: [
     ["Try it first", "A short task on a passage to find out what you already do well."],

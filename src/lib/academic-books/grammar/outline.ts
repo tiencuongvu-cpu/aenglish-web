@@ -32,7 +32,7 @@ export const GRAMMAR: BookOutline = {
   back: "Build every sentence with control, from the word to the whole paragraph.",
   coverFact: ["300", "questions with Band 9 models", "quoted as examples"],
   subtitle: "From the word to the whole sentence: the grammar Band 9 answers are built on, for Writing and Speaking",
-  kicker: "IELTS Academic · Writing & Speaking · Bands 6 to 9",
+  kicker: "Academic IELTS · Writing & Speaking · Bands 6 to 9",
   intro: [
     "Grammatical Range and Accuracy is a quarter of your Writing and Speaking score. Examiners look for two things at once: a wide range of structures, and control of them. A Band 9 answer is not full of rare structures; it uses ordinary ones, of every kind, almost without error.",
     "This book builds that control from the bottom up. Part B starts with the parts of speech. Part C shows how words join into phrases, and Part D how phrases and clauses join into the four sentence types and the structures that give writing its variety. Part E covers punctuation and the sentence errors that cost the most marks. Part F puts it all together for each part of the test.",

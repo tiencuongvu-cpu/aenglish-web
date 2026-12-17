@@ -31,7 +31,7 @@ export async function describeTask(a: { title: string; instructions?: string | n
     return {
       kind: "writing",
       title: p ? `IELTS Writing Task ${p.task}: ${p.title}` : a.title,
-      what: p ? `IELTS Academic Writing Task ${p.task}. ${p.prompt} ${TASK_RUBRIC[p.task].after.join(" ")} The page has a plan, two Band 9 samples with notes and Language to remember; the AI examiner marks the answer.` : a.title,
+      what: p ? `Academic IELTS Writing Task ${p.task}. ${p.prompt} ${TASK_RUBRIC[p.task].after.join(" ")} The page has a plan, two Band 9 samples with notes and Language to remember; the AI examiner marks the answer.` : a.title,
       href: ieltsHref("writing", a.ielts_item),
       level: null,
     };

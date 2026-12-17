@@ -36,7 +36,7 @@ const outDir = previewDir ?? path.join(root, "private", "downloads");
 const coverDir = path.join(root, "public", "book");
 const FILE = { listening: "aenglish-academic-ielts-listening.pdf", reading: "aenglish-academic-ielts-reading.pdf", vocabulary: "aenglish-academic-ielts-vocabulary.pdf", grammar: "aenglish-academic-ielts-grammar.pdf" };
 const TITLE = { listening: "Academic IELTS Listening", reading: "Academic IELTS Reading", vocabulary: "Academic IELTS Vocabulary", grammar: "Academic IELTS Grammar" };
-const SUBJECT = { listening: "IELTS Academic Listening: every question type and every part, aimed at Band 9", reading: "IELTS Academic Reading: every question type, with original passages, aimed at Band 9", vocabulary: "IELTS Academic vocabulary for Writing and Speaking, with examples from Band 9 models", grammar: "IELTS Academic grammar for Writing and Speaking, with examples from Band 9 models" };
+const SUBJECT = { listening: "Academic IELTS Listening: every question type and every part, aimed at Band 9", reading: "Academic IELTS Reading: every question type, with original passages, aimed at Band 9", vocabulary: "Academic IELTS vocabulary for Writing and Speaking, with examples from Band 9 models", grammar: "Academic IELTS grammar for Writing and Speaking, with examples from Band 9 models" };
 for (const d of [buildDir, outDir, coverDir]) mkdirSync(d, { recursive: true });
 
 function startServer() {

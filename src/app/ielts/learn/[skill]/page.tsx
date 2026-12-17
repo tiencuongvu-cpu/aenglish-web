@@ -14,7 +14,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: P) {
   const { skill } = await params;
-  return isSkill(skill) ? { title: `Learn IELTS ${SKILL_NAME[skill]}`, description: `Short lessons for every IELTS Academic ${SKILL_NAME[skill]} question type and task: the method, a worked example, common mistakes and a quick check.` } : { title: "Learn IELTS" };
+  return isSkill(skill) ? { title: `Learn IELTS ${SKILL_NAME[skill]}`, description: `Short lessons for every Academic IELTS ${SKILL_NAME[skill]} question type and task: the method, a worked example, common mistakes and a quick check.` } : { title: "Learn IELTS" };
 }
 
 export default async function LearnSkill({ params }: P) {

@@ -171,7 +171,7 @@ export function generateReading(i: GenInput, s: Story): Promise<StepResult<Readi
   const spec = LEVEL_SPEC[i.level];
   const maxWords = i.level === "A1" ? "ONE word (or a number)" : "ONE or TWO words (or a number)";
   return step(
-    (fix) => `Write IELTS Academic Reading questions for this ${i.level} lesson. The questions must be fair: every answer must be clearly decided by the text.
+    (fix) => `Write Academic IELTS Reading questions for this ${i.level} lesson. The questions must be fair: every answer must be clearly decided by the text.
 
 Text (paragraphs labelled A–${"ABCDEFGH"[s.paragraphs.length - 1]}):
 """

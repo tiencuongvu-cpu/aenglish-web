@@ -32,7 +32,7 @@ export const VOCABULARY: BookOutline = {
   back: "Learn the words Band 9 answers really use, and use them precisely.",
   coverFact: ["300", "questions with Band 9 models", "quoted as examples"],
   subtitle: "The words, collocations and phrases Band 9 answers really use, for Writing and Speaking",
-  kicker: "IELTS Academic · Writing & Speaking · Bands 6 to 9",
+  kicker: "Academic IELTS · Writing & Speaking · Bands 6 to 9",
   intro: [
     "Lexical Resource is a quarter of your Writing and Speaking score, and it is not about rare words. Examiners reward vocabulary that is precise, natural and used with the right partners. This book teaches the words and word partnerships that real Band 9 answers use, by taking them straight from the Band 9 models for the 300 questions in Academic IELTS Writing & Speaking.",
     "Part A shows how words work: families, collocation, register, precision and paraphrase. Parts B and C give the language of Task 1 and Task 2. Part D teaches topic vocabulary for the twelve topics that IELTS returns to again and again, always in both a written and a spoken form. Part E is the vocabulary of natural speech.",

@@ -86,7 +86,7 @@ def add(items, parent=None):
         if it.get("children"):
             add(it["children"], node)
 add(json.load(open(outline_file)))
-w.add_metadata({"/Title": title, "/Author": "Aenglish (aenglish.online)", "/Subject": "IELTS Academic Writing and Speaking: Band 9 models, plans and examiner-style marking", "/Keywords": "IELTS, Academic Writing, Speaking, Band 9"})
+w.add_metadata({"/Title": title, "/Author": "Aenglish (aenglish.online)", "/Subject": "Academic IELTS Writing and Speaking: Band 9 models, plans and examiner-style marking", "/Keywords": "IELTS, Academic Writing, Speaking, Band 9"})
 w.page_mode = "/UseOutlines"
 for p in w.pages:
     p.compress_content_streams(level=9)

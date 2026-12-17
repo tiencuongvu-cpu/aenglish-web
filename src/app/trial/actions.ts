@@ -27,7 +27,7 @@ export async function requestTrial(_prev: TrialState, formData: FormData): Promi
   const age = who === "My child" ? get("age", 3).replace(/\D/g, "") : "";
   const level = (TRIAL_LEVELS as readonly string[]).includes(get("level")) ? get("level") : "Not sure";
   const goal = TRIAL_GOALS.find(([v]) => v === get("goal"))?.[1] ?? "General English";
-  const band = goal === "IELTS Academic" ? get("band", 4).replace(/[^\d.]/g, "") : "";
+  const band = goal === "Academic IELTS" ? get("band", 4).replace(/[^\d.]/g, "") : "";
   const times = get("times", 300);
   const note = get("note", 1500);
 

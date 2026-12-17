@@ -9,7 +9,7 @@ import { TASK1_TYPES, TASK2_TYPES, TYPE_LABEL as W_TYPE } from "@/lib/writing/ty
 
 export const metadata = {
   title: "IELTS practice by question type",
-  description: "Practise IELTS Academic Reading and Listening one question type or one part at a time, with instant marking and an explanation for every answer, plus Writing and Speaking practice by task.",
+  description: "Practise Academic IELTS Reading and Listening one question type or one part at a time, with instant marking and an explanation for every answer, plus Writing and Speaking practice by task.",
 };
 
 const R_TYPES = ["tfng", "ynng", "headings", "match", "mcq", "multi", "gap"];

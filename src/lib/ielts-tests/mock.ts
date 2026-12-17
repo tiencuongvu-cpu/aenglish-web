@@ -1,4 +1,4 @@
-/** Full IELTS Academic mock tests: one Listening test, one Reading test, Writing Task 1 + 2 and a Speaking mock. */
+/** Full Academic IELTS mock tests: one Listening test, one Reading test, Writing Task 1 + 2 and a Speaking mock. */
 export type MockStep = "listening" | "reading" | "writing1" | "writing2" | "speaking";
 export const MOCK_STEPS: MockStep[] = ["listening", "reading", "writing1", "writing2", "speaking"];
 

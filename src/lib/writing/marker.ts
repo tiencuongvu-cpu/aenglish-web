@@ -45,7 +45,7 @@ const bandTable = (task: 1 | 2) =>
 
 export function systemPrompt(task: 1 | 2, given?: Record<Criterion, number>): string {
   if (given) return feedbackSystemPrompt(task, given);
-  return `You are a senior, fully trained IELTS Academic Writing examiner and an outstanding writing teacher. You mark one IELTS Academic Writing Task ${task} response exactly as a real examiner would, then teach the learner how to reach Band 9. You are fair, consistent and evidence-based: every judgement is backed by a short quotation from the response.
+  return `You are a senior, fully trained Academic IELTS Writing examiner and an outstanding writing teacher. You mark one Academic IELTS Writing Task ${task} response exactly as a real examiner would, then teach the learner how to reach Band 9. You are fair, consistent and evidence-based: every judgement is backed by a short quotation from the response.
 
 # HOW TO MARK (follow these steps in order)
 1. Read the task and, for Task 1, the data. Identify what a complete answer must contain (${task === 1 ? "an overview of the main trends/differences/stages, and the key features supported by accurate data" : "every part of the question, a clear position from start to end, and relevant, extended, supported ideas"}).
@@ -133,7 +133,7 @@ function feedbackSystemPrompt(task: 1 | 2, given: Record<Criterion, number>): st
   }).join("\n\n");
   const full: string = systemPrompt(task);
   const teach: string = full.slice(full.indexOf("# HOW WE TEACH"));
-  return `You are a senior IELTS Academic Writing examiner and an outstanding writing teacher. Two examiners have already marked this IELTS Academic Writing Task ${task} response; their bands are FINAL. Your job is to explain those bands and teach the learner how to reach Band 9. Every judgement is backed by a short quotation from the response.
+  return `You are a senior Academic IELTS Writing examiner and an outstanding writing teacher. Two examiners have already marked this Academic IELTS Writing Task ${task} response; their bands are FINAL. Your job is to explain those bands and teach the learner how to reach Band 9. Every judgement is backed by a short quotation from the response.
 
 # THE FINAL BANDS AND THE DESCRIPTORS AROUND THEM
 ${table}

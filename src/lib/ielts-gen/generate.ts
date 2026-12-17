@@ -49,7 +49,7 @@ export const STEPS: Record<ItemKind, { step: StepName; label: string }[]> = {
   ],
 };
 
-const SYSTEM = `You are a senior IELTS Academic examiner and materials writer for Aenglish, an online English school for Vietnamese learners (teacher An).
+const SYSTEM = `You are a senior Academic IELTS examiner and materials writer for Aenglish, an online English school for Vietnamese learners (teacher An).
 Write natural, precise British English. Every model answer must truly deserve Band 9 from a strict examiner: it answers the exact question, has one clear position or overview, logical paragraphing, precise vocabulary used naturally (never showy), a wide range of accurate grammar, and no errors.
 Write original material. Never copy from Cambridge or any published book; never mention Cambridge.
 Never invent statistics beyond the data given; use well-known general knowledge only.
@@ -125,7 +125,7 @@ const VISUAL_SHAPES = `Visual shapes (choose the one that matches; a "mixed" tas
 function frameWriting(i: GenInput): Promise<StepResult> {
   const t1 = i.kind === "t1";
   return run(
-    (fix) => `Turn this into a complete IELTS Academic Writing Task ${t1 ? 1 : 2} item for our question bank.
+    (fix) => `Turn this into a complete Academic IELTS Writing Task ${t1 ? 1 : 2} item for our question bank.
 ${questionBlock(i)}
 
 Return:
@@ -159,7 +159,7 @@ function sampleWriting(i: GenInput, frame: Record<string, unknown>, n: 1 | 2, ot
   const words = t1 ? [170, 220] : [270, 330];
   const guide = TYPE_GUIDE[frame.type as keyof typeof TYPE_GUIDE];
   return run(
-    (fix) => `Write Band 9 model answer ${n} of 2 for this IELTS Academic Writing Task ${t1 ? 1 : 2}.
+    (fix) => `Write Band 9 model answer ${n} of 2 for this Academic IELTS Writing Task ${t1 ? 1 : 2}.
 Task: ${frame.prompt}
 ${t1 ? `The visual(s):\n${visuals.map(visualAsText).join("\n\n")}\n` : ""}Question type: ${TYPE_LABEL[frame.type as keyof typeof TYPE_LABEL]}. Best structure: ${guide?.structure.join(" ")} Avoid: ${guide?.trap}
 Plan: ${plan.thesis} ${plan.paragraphs.map((p) => `${p.role}: ${p.idea}`).join(" | ")}
@@ -410,9 +410,9 @@ export const visionReady = () => visionProviders().length > 0;
 export async function readImages(kind: ItemKind, images: string[], typed: string): Promise<ReadResult> {
   const what =
     kind === "t1"
-      ? `an IELTS Academic Writing Task 1 question and its visual (chart, table, process diagram or map). Copy the question sentence(s) into "question". In "data", write out EVERYTHING the visual shows as plain text, so that someone could redraw it: the type of visual, its title, axis labels and units, every category or year, and every value (read values from gridlines as precisely as you can; say "about" where you estimate). For a process, list the steps in order; for maps, describe each feature with its position (north/south/east/west, near/next to) and what changed.`
+      ? `an Academic IELTS Writing Task 1 question and its visual (chart, table, process diagram or map). Copy the question sentence(s) into "question". In "data", write out EVERYTHING the visual shows as plain text, so that someone could redraw it: the type of visual, its title, axis labels and units, every category or year, and every value (read values from gridlines as precisely as you can; say "about" where you estimate). For a process, list the steps in order; for maps, describe each feature with its position (north/south/east/west, near/next to) and what changed.`
       : kind === "t2"
-        ? `an IELTS Academic Writing Task 2 question. Copy the statement and the question into "question" exactly, keeping line breaks.`
+        ? `an Academic IELTS Writing Task 2 question. Copy the statement and the question into "question" exactly, keeping line breaks.`
         : kind === "p1"
           ? `IELTS Speaking Part 1 questions. Copy the topic name and every question into "question", one per line.`
           : `an IELTS Speaking Part 2 cue card (and maybe Part 3 questions). Copy the card exactly into "question" ("Describe…", "You should say:", the points, "and explain…"), then any Part 3 questions, one per line.`;

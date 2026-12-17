@@ -47,12 +47,12 @@ const COLOUR_ALL: [ToneKey, string, string][] = [
   ["trap", "The trap", "The mistake that holds most candidates back."],
 ];
 
-const SERIES_LEAD = "This book is one of six Aenglish books for IELTS Academic. They use the same labels, the same colour key and the same Band 9 standard, so you can move between them without relearning anything. All six are free for members at aenglish.online/books and aenglish.online/downloads.";
+const SERIES_LEAD = "This book is one of six Aenglish books for Academic IELTS. They use the same labels, the same colour key and the same Band 9 standard, so you can move between them without relearning anything. All six are free for members at aenglish.online/books and aenglish.online/downloads.";
 
 function writingText(n: Counts): IntroText {
   return {
     welcome: [
-      `This book is for anyone who wants to write at the top of the IELTS Academic scale, and for the teachers who help them get there. It brings together all ${n.task1 + n.task2} Writing questions in the Aenglish practice bank: ${n.task1} Task 1 reports and ${n.task2} Task 2 essays, each with a plan, two different Band 9 answers, an examiner's commentary on every criterion and the language worth stealing.`,
+      `This book is for anyone who wants to write at the top of the Academic IELTS scale, and for the teachers who help them get there. It brings together all ${n.task1 + n.task2} Writing questions in the Aenglish practice bank: ${n.task1} Task 1 reports and ${n.task2} Task 2 essays, each with a plan, two different Band 9 answers, an examiner's commentary on every criterion and the language worth stealing.`,
       "Model answers on their own do not make you a better writer. What makes the difference is understanding why an answer works: how the writer chose what to say, how each paragraph is built, which words and structures carry the meaning, and what a Band 7 answer would have done instead. That is why every model comes with a plan, a commentary and a 'Language to remember' panel, and why each chapter opens with a guide to the question type before you see a single sample.",
       "Two Band 9 answers are given for every question on purpose. They show that there is no single correct answer: one report may group the lines by trend while the other works through time; one essay may agree completely while the other agrees only in part. Compare them, decide which approach suits you, and borrow the best of both.",
     ],
@@ -165,7 +165,7 @@ function writingText(n: Counts): IntroText {
 function speakingText(n: Counts): IntroText {
   return {
     welcome: [
-      `This book is for anyone who wants to speak at the top of the IELTS Academic scale, and for the teachers who help them get there. It brings together all ${n.part1 + n.part2} Speaking sets in the Aenglish practice bank: ${n.part1} Part 1 topics and ${n.part2} Part 2 cue cards with their Part 3 discussions, each with advice on how to answer, Band 9 answers, an examiner's commentary and the language worth stealing.`,
+      `This book is for anyone who wants to speak at the top of the Academic IELTS scale, and for the teachers who help them get there. It brings together all ${n.part1 + n.part2} Speaking sets in the Aenglish practice bank: ${n.part1} Part 1 topics and ${n.part2} Part 2 cue cards with their Part 3 discussions, each with advice on how to answer, Band 9 answers, an examiner's commentary and the language worth stealing.`,
       "Model answers on their own do not make you a better speaker. What makes the difference is understanding why an answer works: how the speaker gets to the point, how a two-minute story is organised, which words and structures carry the meaning, and how the answer should sound. That is why every answer comes with advice on how to approach the question, a commentary and a 'Language to remember' panel, and why each chapter opens with a guide to that part of the test before you hear a single sample.",
       "Two Band 9 answers are given for every question on purpose. They show that there is no single correct answer: one Part 2 talk may tell a story in time order while the other starts with the moment that mattered most; one Part 3 answer may take a clear side while the other weighs both. Say both aloud, decide which approach suits you, and borrow the best of both.",
     ],
@@ -330,7 +330,7 @@ export function volumeImprint(vol: BookVolume): string[] {
   const [rights, , trademark, figures] = C.IMPRINT;
   const original =
     vol === "writing"
-      ? "Every question, chart, map, diagram and model answer in this book is original and was written for Aenglish in the style of the IELTS Academic test. Any resemblance to real test material is coincidental. The band descriptors are explained in our own words, based on the public IELTS assessment criteria."
-      : "Every question, cue card and model answer in this book is original and was written for Aenglish in the style of the IELTS Academic test. Any resemblance to real test material is coincidental. The band descriptors are explained in our own words, based on the public IELTS assessment criteria.";
+      ? "Every question, chart, map, diagram and model answer in this book is original and was written for Aenglish in the style of the Academic IELTS test. Any resemblance to real test material is coincidental. The band descriptors are explained in our own words, based on the public IELTS assessment criteria."
+      : "Every question, cue card and model answer in this book is original and was written for Aenglish in the style of the Academic IELTS test. Any resemblance to real test material is coincidental. The band descriptors are explained in our own words, based on the public IELTS assessment criteria.";
   return vol === "writing" ? [rights, original, trademark, figures] : [rights, original, trademark];
 }

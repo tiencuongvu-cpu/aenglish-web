@@ -379,7 +379,7 @@ belief :: an idea that you think is true :: a growing belief that understanding 
 
 ## IELTS Reading practice
 
-> These questions follow the IELTS Academic Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
+> These questions follow the Academic IELTS Reading test. On a computer screen, the paragraphs of the story are labelled A, B, C… Aim to finish these questions in about 10 minutes, as in the real test.
 
 **True / False / Not Given.** Do the following statements agree with the information in the text? Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
 
@@ -1357,7 +1357,7 @@ create policy "parent links: teacher or admin reads" on public.parent_links
 grant select on public.parent_links to authenticated;
 
 -- ============================================================================
--- 17. IELTS Academic Reading and Listening practice tests (Vu, 2026-12-14).
+-- 17. Academic IELTS Reading and Listening practice tests (Vu, 2026-12-14).
 -- One row per finished test. The server marks the answers (src/lib/ielts-tests/marking.ts) and saves
 -- the row with the service role; students, their teachers and the admin can read it.
 -- Safe to run more than once.

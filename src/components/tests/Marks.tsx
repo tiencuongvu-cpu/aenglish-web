@@ -20,9 +20,22 @@ export type Marks = Record<string, Mark[]>;
 
 type Ctx = {
   marks: Marks;
+  enabled: boolean;
   open: (id: string, i: number, el: HTMLElement) => void;
 };
 const MarksCtx = createContext<Ctx | null>(null);
+
+/** One line under a passage title that tells students the tools exist (they are hidden until text is selected). */
+export function MarkTip() {
+  const ctx = useContext(MarksCtx);
+  if (!ctx?.enabled) return null;
+  return (
+    <p className="mt-2 rounded-lg bg-butter-100 px-3 py-1.5 text-xs font-semibold text-ink-2">
+      Tip: select words in the passage (on a phone, press and hold a word), then tap <b>Highlight</b> or{" "}
+      <b>✎ Note</b>. Tap a question number to flag it for review.
+    </p>
+  );
+}
 
 /** Text that can carry highlights. `id` names the paragraph, e.g. "p0-3". */
 export function MarkableText({ id, text }: { id: string; text: string }) {
@@ -95,6 +108,16 @@ export function MarksProvider({
 }) {
   const key = `${storeKey}:marks`;
   const [marks, setMarks] = useState<Marks>({});
+  const pressing = useRef(false);
+  // Phones and tablets: true when the main pointer is a finger.
+  const [touch, setTouch] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia("(pointer: coarse)");
+    const on = () => setTouch(mq.matches);
+    on();
+    mq.addEventListener("change", on);
+    return () => mq.removeEventListener("change", on);
+  }, []);
   const [bar, setBar] = useState<{
     id: string;
     s: number;
@@ -137,7 +160,10 @@ export function MarksProvider({
       clearTimeout(t);
       t = setTimeout(() => {
         const sel = window.getSelection();
-        if (!sel || sel.isCollapsed || !sel.rangeCount) return setBar(null);
+        if (!sel || sel.isCollapsed || !sel.rangeCount) {
+          if (!pressing.current) setBar(null);
+          return;
+        }
         const range = sel.getRangeAt(0);
         const startEl = (
           range.startContainer.nodeType === 1
@@ -172,7 +198,10 @@ export function MarksProvider({
     };
   }, [enabled, marks]);
 
-  const clearSel = () => window.getSelection()?.removeAllRanges();
+  const clearSel = () => {
+    pressing.current = false;
+    window.getSelection()?.removeAllRanges();
+  };
   const highlight = (withNote: boolean) => {
     if (!bar) return;
     const list = addMark(marks[bar.id] ?? [], bar.s, bar.e);
@@ -240,7 +269,7 @@ export function MarksProvider({
   };
 
   const ctx = useMemo<Ctx>(
-    () => ({ marks: enabled ? marks : {}, open }),
+    () => ({ marks: enabled ? marks : {}, enabled, open }),
     [marks, open, enabled],
   );
   const place = (x: number, y: number, w: number) => ({
@@ -261,9 +290,17 @@ export function MarksProvider({
         <div
           role="toolbar"
           aria-label="Highlight tools"
-          className="fixed z-50 flex gap-1 rounded-xl border-2 border-ink bg-white p-1 shadow-lg"
-          style={place(bar.x, bar.y, 250)}
+          className={`fixed z-50 flex gap-1 rounded-xl border-2 border-ink bg-white p-1 shadow-lg ${touch ? "gap-2 p-1.5 [&>button]:px-4 [&>button]:py-2.5 [&>button]:text-base" : ""}`}
+          style={
+            touch
+              ? // On phones the system's own copy menu sits above the selection, so the tools go at the bottom, above the question numbers.
+                { left: "50%", transform: "translateX(-50%)", bottom: "calc(env(safe-area-inset-bottom, 0px) + 88px)" }
+              : place(bar.x, bar.y, 250)
+          }
           onMouseDown={(e) => e.preventDefault()}
+          onPointerDown={() => {
+            pressing.current = true;
+          }}
         >
           <button
             type="button"
@@ -295,7 +332,11 @@ export function MarksProvider({
           role="dialog"
           aria-label="Note"
           className="fixed z-50 w-72 rounded-xl border-2 border-ink bg-white p-3 shadow-lg"
-          style={{ ...place(box.x, box.y, 288), top: Math.max(8, box.y - 190) }}
+          style={
+            touch
+              ? { left: "50%", transform: "translateX(-50%)", top: 72, width: "min(18rem, calc(100vw - 16px))" }
+              : { ...place(box.x, box.y, 288), top: Math.max(8, box.y - 190) }
+          }
         >
           <p className="text-sm font-extrabold">Note</p>
           <textarea

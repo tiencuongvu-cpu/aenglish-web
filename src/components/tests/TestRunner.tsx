@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import QuestionGroup, { FlagCtx } from "./QuestionGroup";
-import { MarkableText, MarksProvider } from "./Marks";
+import { MarkableText, MarksProvider, MarkTip } from "./Marks";
 import { BandBadge, TypeBars } from "./bits";
 import { numbersOf } from "@/lib/ielts-tests/marking";
 import { LOCAL_KEY, type AttemptRow, type TestResult } from "@/lib/ielts-tests/result";
@@ -300,6 +300,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
         <p className="text-xs font-extrabold tracking-[0.14em] text-brand-600 uppercase">Reading Passage {part + off + 1}</p>
         <h2 className="mt-1 font-display text-2xl leading-tight font-extrabold sm:text-3xl">{test.passages[part].title}</h2>
         {test.passages[part].subtitle && <p className="mt-1 text-ink-2 italic">{test.passages[part].subtitle}</p>}
+        <MarkTip />
       </div>
       {test.passages[part].paragraphs.map((p, i) => (
         <p key={i} className="text-[length:calc(16.5px*var(--ts,1))] leading-[1.75] text-ink">
@@ -504,6 +505,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
                     <article className="space-y-4 self-start rounded-2xl bg-white p-5 shadow-sm lg:sticky lg:top-36 lg:max-h-[calc(100vh-11rem)] lg:overflow-y-auto">
                       <h2 className="font-display text-2xl leading-tight font-extrabold sm:text-3xl">{test.passages[i].title}</h2>
                       {test.passages[i].subtitle && <p className="text-ink-2 italic">{test.passages[i].subtitle}</p>}
+                      {i === 0 && <MarkTip />}
                       {test.passages[i].paragraphs.map((p, j) => (
                         <p key={j} className="text-[length:calc(16.5px*var(--ts,1))] leading-[1.75] text-ink">
                           {p.label && <b className="mr-2 inline-flex h-6 w-6 items-center justify-center rounded-md bg-ink text-xs text-white">{p.label}</b>}

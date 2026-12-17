@@ -14,10 +14,13 @@ NARRATOR = {"voice": "bm_george", "accent": "UK"}
 SPEED = {"bm_george": 0.9, "bf_emma": 0.8, "am_michael": 0.9, "bm_fable": 0.78, "bf_isabella": 0.86, "am_puck": 0.8, "af_bella": 0.9, "af_heart": 0.9}
 os.makedirs(CACHE, exist_ok=True)
 k = Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pronounce import fix_voice  # native reading of IELTS, years, short forms, symbols
+fix_voice(k)
 SR = 24000
 
 def line_audio(text, voice, accent, speed):
-    h = hashlib.sha1(f"{voice}|{speed}|{text}".encode()).hexdigest()[:16]
+    h = hashlib.sha1(f"{voice}|{speed}|{text}|native-1".encode()).hexdigest()[:16]  # native-1: pronounce.py fix
     p = f"{CACHE}/{h}.npy"
     if os.path.exists(p):
         return np.load(p)

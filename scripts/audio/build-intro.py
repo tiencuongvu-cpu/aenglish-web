@@ -14,6 +14,9 @@ GAP = 0.6  # pause between scenes, seconds
 d = json.load(open("src/lib/tv/intro.json"))
 voice, lang, speed = VOICE[d["voice"]]
 k = Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pronounce import fix_voice  # native reading of IELTS, years, short forms, symbols
+fix_voice(k)
 
 def clip(text):
     s, _ = k.create(text, voice=voice, speed=speed, lang=lang)

@@ -9,6 +9,17 @@ import { ListenBar } from "@/components/Speak";
 import { parseLesson, readingText } from "@/lib/lesson";
 import { enrichVocab } from "@/lib/dictionary/enrich";
 import { KIND_LABEL, postDate, readingMinutes, type Post } from "@/lib/posts";
+import { COURSE_LABEL, readTags, SKILL_LABEL, TYPE_LABEL } from "@/lib/tips/taxonomy";
+
+/** A study tip's skill, question type and courses, each linking to the matching /tips filter. */
+function tipChips(tags: Post["tags"]): [string, string][] {
+  const t = readTags(tags);
+  return [
+    ...t.skills.map((x) => [`/tips?skill=${x}`, SKILL_LABEL[x]] as [string, string]),
+    ...t.types.map((x) => [`/tips?type=${x}`, TYPE_LABEL[x]] as [string, string]),
+    ...t.courses.map((x) => [`/tips?course=${x}`, COURSE_LABEL[x]] as [string, string]),
+  ];
+}
 import { publishedPosts } from "@/lib/content/cache";
 import { TOPIC_LABEL, topicsOf } from "@/lib/topics";
 import { exercisesOf } from "@/lib/progress/study";
@@ -52,7 +63,7 @@ export default async function LessonPage({ post }: { post: Post }) {
             <nav className="flex flex-wrap items-center gap-2 text-sm font-semibold text-mute" aria-label="Breadcrumb">
               <Link href="/" className="hover:text-ink">Home</Link>
               <span aria-hidden="true">/</span>
-              <Link href={isNote ? "/hall-of-fame" : `/library?type=${post.kind}`} className="text-brand-600 hover:underline">{KIND_LABEL[post.kind]}</Link>
+              <Link href={isNote ? "/hall-of-fame" : post.kind === "blog" ? "/tips" : `/library?type=${post.kind}`} className="text-brand-600 hover:underline">{KIND_LABEL[post.kind]}</Link>
             </nav>
             {isNote ? (
               <div className="relative mt-8 max-w-2xl">
@@ -71,7 +82,13 @@ export default async function LessonPage({ post }: { post: Post }) {
                   <span className="chip bg-paper-2">{readingMinutes(post.body)} min read</span>
                   {!post.published && <span className="chip bg-butter-300">Draft</span>}
                   {isScheduled(post) && post.published_at && <span className="chip bg-sky-100">Scheduled · {fmtVnShort(post.published_at)}</span>}
-                  {topicsOf(post).map((t) => (
+                  {post.kind === "blog" &&
+                    tipChips(post.tags).map(([href, label]) => (
+                      <Link key={href} href={href} className="chip bg-tang-100 hover:bg-butter-300" title="More study tips like this">
+                        {label}
+                      </Link>
+                    ))}
+                  {post.kind !== "blog" && topicsOf(post).map((t) => (
                     <Link key={t} href={`/library?topic=${t}`} className="chip bg-paper-2 hover:bg-line" title="More lessons on this topic">
                       # {TOPIC_LABEL[t]}
                     </Link>
@@ -104,7 +121,7 @@ export default async function LessonPage({ post }: { post: Post }) {
               <nav className="rounded-3xl border border-line bg-white p-6" aria-label="In this lesson">
                 <p className="font-display text-lg font-bold">In this lesson</p>
                 <ol className="mt-3 space-y-1">
-                  <li><a href="#top" className="block rounded-lg px-2 py-1.5 text-sm font-semibold hover:bg-paper-2">The story</a></li>
+                  <li><a href="#top" className="block rounded-lg px-2 py-1.5 text-sm font-semibold hover:bg-paper-2">{post.kind === "news" ? "The story" : "Top"}</a></li>
                   {sections.map((s) => (
                     <li key={s.id}>
                       <a href={`#${s.id}`} className="block rounded-lg px-2 py-1.5 text-sm font-semibold hover:bg-paper-2">{s.text}</a>

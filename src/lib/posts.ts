@@ -11,6 +11,8 @@ export type Post = {
   published: boolean;
   published_at: string | null;
   created_at: string;
+  /** Study tips: "skill:…", "course:…", "type:…" (migration 028). Empty for other posts. */
+  tags?: string[] | null;
 };
 
 /** An's hello letter (a blog post written in the admin area), linked from the home and About pages. */

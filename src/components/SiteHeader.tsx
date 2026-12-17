@@ -7,6 +7,7 @@ const NAV: [string, string, ("free" | "enrol")?][] = [
   ["/courses", "Courses", "enrol"],
   ["/level-test", "Level check"],
   ["/ielts", "IELTS practice", "free"],
+  ["/tips", "Study tips"],
   ["/books", "Books"],
   ["/hall-of-fame", "Hall of Fame"],
   ["/about", "About"],
@@ -17,9 +18,9 @@ export default function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
       <div className="container-x flex h-[70px] items-center justify-between gap-4">
         <Logo />
-        <nav className="hidden items-center gap-0.5 text-[15px] font-semibold xl:flex" aria-label="Main">
+        <nav className="hidden items-center gap-0 text-[14px] font-semibold xl:flex 2xl:gap-0.5 2xl:text-[15px]" aria-label="Main">
           {NAV.map(([href, label, tag]) => (
-            <Link key={href} href={href} className="rounded-lg px-2.5 py-2 whitespace-nowrap text-ink-2 transition hover:bg-paper-2 hover:text-ink">
+            <Link key={href} href={href} className="rounded-lg px-1.5 py-2 whitespace-nowrap text-ink-2 2xl:px-2.5 transition hover:bg-paper-2 hover:text-ink">
               {label}
               {tag && <NavTag tag={tag} />}
             </Link>

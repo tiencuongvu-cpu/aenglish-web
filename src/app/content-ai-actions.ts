@@ -28,6 +28,7 @@ import {
   type Tone,
 } from "@/lib/content-ai";
 import { firstName } from "@/lib/format";
+import { isCourse, isSkill, isType } from "@/lib/tips/taxonomy";
 import type { ProgressSummary } from "@/lib/progress/summary";
 import { loadStudyStats } from "@/lib/progress/study";
 import { createClient } from "@/lib/supabase/server";
@@ -35,7 +36,7 @@ import { createClient } from "@/lib/supabase/server";
 const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
 
 export type AiRequest =
-  | { op: "write"; kind: "blog" | "shoutout"; brief: string; level?: string; length?: Length; tone?: Tone }
+  | { op: "write"; kind: "blog" | "shoutout"; brief: string; level?: string; length?: Length; tone?: Tone; tip?: { skill?: string; type?: string; course?: string } }
   | { op: "improve"; how: ImproveHow; text: string; lessonFormat: boolean; level?: string; what?: string }
   | { op: "note"; studentId: string; noteKind: NoteKind; brief?: string; current?: string }
   | { op: "site"; section: string; label: string; current: string; brief?: string; short: boolean; context?: string }
@@ -73,9 +74,18 @@ export async function aiContent(req: AiRequest): Promise<AiResponse> {
     switch (req?.op) {
       case "write": {
         const brief = s(req.brief, 1500).trim();
-        if (brief.length < 8) return { ok: false, error: req.kind === "shoutout" ? "Write a few facts about the student first (who, what they achieved, how)." : "Tell the AI what to write about first (one sentence is enough)." };
+        const tip =
+          req.kind === "blog" && req.tip
+            ? {
+                skill: isSkill(req.tip.skill) ? req.tip.skill : undefined,
+                type: isType(req.tip.type) ? req.tip.type : undefined,
+                course: isCourse(req.tip.course) ? req.tip.course : undefined,
+              }
+            : undefined;
+        const tipChosen = !!(tip && (tip.type || tip.skill));
+        if (brief.length < 8 && !tipChosen) return { ok: false, error: req.kind === "shoutout" ? "Write a few facts about the student first (who, what they achieved, how)." : "Tell the AI what to write about first (one sentence is enough)." };
         const kind = oneOf(req.kind, ["blog", "shoutout"] as const, "blog");
-        return { ok: true, ...(await writePost({ kind, brief, level: level(req.level), length: oneOf(req.length, ["short", "medium", "long"] as const, "medium"), tone: oneOf(req.tone, ["friendly", "neutral", "fun", "serious"] as const, "friendly") })) };
+        return { ok: true, ...(await writePost({ kind, brief, level: level(req.level), length: oneOf(req.length, ["short", "medium", "long"] as const, "medium"), tone: oneOf(req.tone, ["friendly", "neutral", "fun", "serious"] as const, "friendly"), tip: tipChosen ? tip : undefined })) };
       }
       case "improve": {
         const text = String(req.text ?? "");

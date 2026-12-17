@@ -43,6 +43,7 @@ export default function AiWriter({
   get,
   onUse,
   generatorHref,
+  tip,
 }: {
   kind: Kind;
   level?: string | null;
@@ -51,6 +52,8 @@ export default function AiWriter({
   onUse: (patch: Partial<PostFields>) => void;
   /** News lessons: where the full lesson generator is (admin only). */
   generatorHref?: string;
+  /** Study tips: the skill, question type and course chosen in the editor. The AI follows the ready-made guide for them. */
+  tip?: { skill?: string; type?: string; course?: string };
 }) {
   const canWrite = kind !== "news";
   const [open, setOpen] = useState(false);
@@ -66,6 +69,7 @@ export default function AiWriter({
   const [msg, setMsg] = useState("");
   const [pending, start] = useBusy();
   const t = tab === "write" && canWrite ? "write" : "improve";
+  const tipChosen = kind === "blog" && !!(tip?.type || tip?.skill);
 
   function run() {
     setError("");
@@ -74,7 +78,7 @@ export default function AiWriter({
     let req: AiRequest;
     let original: string | undefined;
     if (t === "write") {
-      req = { op: "write", kind: kind as "blog" | "shoutout", brief, level: lv, length, tone };
+      req = { op: "write", kind: kind as "blog" | "shoutout", brief, level: lv, length, tone, tip: tipChosen ? tip : undefined };
     } else {
       const [a, b] = cur.selection ?? [0, 0];
       original = b > a ? cur.body.slice(a, b) : cur.body;
@@ -151,7 +155,12 @@ export default function AiWriter({
           {t === "write" ? (
             <div className="grid gap-3">
               <label className="block">
-                <span className="label">{kind === "shoutout" ? "A few facts about the student" : "What should it be about?"}</span>
+                <span className="label">{kind === "shoutout" ? "A few facts about the student" : tipChosen ? "Extra focus (optional)" : "What should it be about?"}</span>
+                {tipChosen && (
+                  <span className="mb-1 block text-xs text-mute">
+                    The AI follows the ready-made guide for the skill, question type and course chosen above. Add a focus only if you want one, e.g. &quot;numbers and dates in Part 1&quot;.
+                  </span>
+                )}
                 <textarea className="input h-24 leading-6" value={brief} onChange={(e) => setBrief(e.target.value)} placeholder={PLACEHOLDER[kind]} maxLength={1500} />
               </label>
               <div className="flex flex-wrap gap-3">
@@ -201,7 +210,7 @@ export default function AiWriter({
           )}
 
           <div className="flex flex-wrap items-center gap-3">
-            <button type="button" className="btn" disabled={pending || (t === "write" && brief.trim().length < 8)} onClick={run}>
+            <button type="button" className="btn" disabled={pending || (t === "write" && !tipChosen && brief.trim().length < 8)} onClick={run}>
               {pending ? "Writing…" : t === "write" ? "✨ Write it" : "✨ Improve"}
             </button>
             {pending && <span className="text-xs text-mute">This can take up to half a minute.</span>}

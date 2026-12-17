@@ -73,7 +73,7 @@ export default async function Home() {
   const [{ posts, helloHref }, settings] = await Promise.all([loadPosts(), getSettings()]);
   const { home, faq: FAQ, levels: LEVEL_INFO, loop: WEEKLY_LOOP, word: WORD_OF_THE_WEEK, game } = settings;
   const news = posts.filter((p) => p.kind === "news");
-  const tips = posts.filter((p) => p.kind === "blog").slice(0, 3);
+  const tips = posts.filter((p) => p.kind === "blog" && p.slug !== HELLO_SLUG).slice(0, 3);
   const shoutouts = posts.filter((p) => p.kind === "shoutout").slice(0, 3);
   const lead = news[0];
   const leadBlocks = lead ? parseLesson(lead.body) : [];
@@ -607,7 +607,7 @@ export default async function Home() {
                   <p className="eyebrow">Study tips</p>
                   <h2 className="section-title mt-3">Learn smarter</h2>
                 </div>
-                <Link href="/library?type=blog" className="btn-soft">All tips →</Link>
+                <Link href="/tips" className="btn-soft">All tips →</Link>
               </div>
               <div className="mt-10 grid gap-6 md:grid-cols-3">
                 {tips.map((p) => (

@@ -3,11 +3,15 @@
 import { useEffect, useRef, useState } from "react";
 import { savePost } from "@/app/teacher/post-actions";
 import AiWriter from "@/components/ai/AiWriter";
+import TipTagPicker, { type TipPick } from "@/components/tips/TipTagPicker";
 import { stateLabel, useFormAction } from "@/lib/use-action";
 
-export default function PostEditor({ isAdmin }: { isAdmin: boolean }) {
+const NO_TIP: TipPick = { skill: "", type: "", courses: [] };
+
+export default function PostEditor({ isAdmin, startKind }: { isAdmin: boolean; startKind?: string }) {
   const [state, action, pending, done] = useFormAction(savePost, undefined);
-  const [kind, setKind] = useState("shoutout");
+  const [kind, setKind] = useState(startKind === "blog" || startKind === "news" ? startKind : "shoutout");
+  const [tip, setTip] = useState<TipPick>(NO_TIP);
   const [title, setTitle] = useState("");
   const [excerpt, setExcerpt] = useState("");
   const [level, setLevel] = useState("");
@@ -21,6 +25,7 @@ export default function PostEditor({ isAdmin }: { isAdmin: boolean }) {
     setExcerpt("");
     setLevel("");
     setBody("");
+    setTip(NO_TIP);
   }, [state]);
 
   return (
@@ -45,8 +50,14 @@ export default function PostEditor({ isAdmin }: { isAdmin: boolean }) {
         <label className="label" htmlFor="level">Level (lessons and tips)</label>
         <input className="input" id="level" name="level" value={level} onChange={(e) => setLevel(e.target.value)} placeholder="e.g. B1–B2" />
       </div>
+      {kind === "blog" && (
+        <div className="sm:col-span-4">
+          <TipTagPicker value={tip} onChange={setTip} />
+        </div>
+      )}
       <div className="sm:col-span-4">
         <AiWriter
+          tip={kind === "blog" ? { skill: tip.skill, type: tip.type, course: tip.courses[0] } : undefined}
           kind={kind === "blog" || kind === "shoutout" ? kind : "news"}
           level={level}
           generatorHref={isAdmin ? "/admin/posts/generate" : undefined}

@@ -1,5 +1,6 @@
 "use server";
 
+import { makeTags, readTags } from "@/lib/tips/taxonomy";
 import { createHash } from "node:crypto";
 import { revalidatePath, revalidateTag } from "next/cache";
 import { PIG_TAG, POSTS_TAG, SETTINGS_TAG } from "@/lib/content/cache";
@@ -151,6 +152,8 @@ export async function savePostAdmin(id: string, _prev: Result, formData: FormDat
     excerpt: str(formData, "excerpt"),
     body: String(formData.get("body") ?? "").replace(/\r\n/g, "\n").trim(),
     level: str(formData, "level") || null,
+    // Study tips: skill / question type / course tags (migration 028). Other kinds keep none.
+    tags: kind === "blog" ? makeTags(readTags(str(formData, "tags").split(","))) : [],
     published,
     published_at,
   };

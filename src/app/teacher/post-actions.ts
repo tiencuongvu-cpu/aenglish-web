@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { slugify } from "@/lib/posts";
+import { makeTags, readTags } from "@/lib/tips/taxonomy";
 
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
 
@@ -31,6 +32,7 @@ export async function savePost(_prev: unknown, formData: FormData) {
     excerpt: str(formData, "excerpt"),
     body: str(formData, "body"),
     level: str(formData, "level") || null,
+    tags: kind === "blog" ? makeTags(readTags(str(formData, "tags").split(","))) : [],
     author_id: userId,
     published: publish,
     published_at: publish ? new Date().toISOString() : null,

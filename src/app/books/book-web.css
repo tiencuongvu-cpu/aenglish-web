@@ -496,6 +496,9 @@
 
 @media print { .bk-root button[data-say] { display: none !important; } }
 
+/* Mobile-only hints (Tailwind sm:hidden) never belong on a printed page. */
+@media print { .bk-root .sm\:hidden { display: none !important; } }
+
 /* Extra print styles for the Vocabulary and Grammar books (lb-*). Everything else comes from book.css. */
 
 .lb-sample-flag { display: inline-block; margin-top: 7mm !important; background: var(--star); color: var(--ink); font-weight: 800; font-size: 9pt; border-radius: 99px; padding: 1.2mm 4mm; }

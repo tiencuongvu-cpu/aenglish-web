@@ -32,6 +32,6 @@ export const mb = (bytes: number) => `${(bytes / 1_000_000).toFixed(bytes > 10_0
  * current. Rebuilding with scripts/build-ielts-book.mjs writes a newer "built" date and the notice goes.
  * Bump this whenever the Writing or Speaking bank or the book text changes.
  */
-export const BOOK_SOURCE_DATE = "2026-12-14";
+export const BOOK_SOURCE_DATE = "2026-12-17";
 
 export const pdfIsOutdated = (f: BookFile | undefined) => !!f && f.built < BOOK_SOURCE_DATE;

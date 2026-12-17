@@ -580,3 +580,6 @@ body { overflow: visible !important; }
 .tn-where { font-size: 8.5pt; color: var(--brand); margin: 0 0 1.5mm; }
 
 @media print { .bk-root button[data-say] { display: none !important; } }
+
+/* Mobile-only hints (Tailwind sm:hidden) never belong on a printed page. */
+@media print { .bk-root .sm\:hidden { display: none !important; } }

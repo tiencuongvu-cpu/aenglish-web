@@ -70,7 +70,7 @@ export const C1_04: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why does the writer call the label \"Made in Vietnam\" arguably misleading?", options: ["The phone was designed in Vietnam.", "The parts of the product come from many countries.", "The label is not required by law."], answer: 1 },
           { q: "What does the writer say about countries that have upgraded successfully?", options: ["They appear to have mastered production before developing their own products.", "They moved straight into design and branding.", "They avoided assembly work altogether."], answer: 0 },
@@ -214,7 +214,7 @@ export const C1_04: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "How were the firms in the survey chosen?", options: ["at random from an official list", "because they agreed to be interviewed", "because they were the largest in the park"], answer: 1 },
           { q: "Why does the tutor object to the word proves?", options: ["The sample is too small for such a strong claim.", "The managers gave inaccurate answers.", "The article disagrees with the finding."], answer: 0 },
@@ -342,7 +342,7 @@ export const C1_04: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (opinion, with hedging)",
         task: 2,
         prompt:
-          "Some people believe that globalisation has brought developing countries more benefits than problems. To what extent do you agree or disagree? Write at least 250 words.",
+          "Some people believe that globalisation has brought developing countries more benefits than problems. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "270–320 words",
         plan: [
           { role: "Intro", idea: "Agree on balance; benefits arguably unequal", develop: ["On balance, I agree … although …"] },

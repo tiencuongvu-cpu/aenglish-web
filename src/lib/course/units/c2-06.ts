@@ -223,7 +223,7 @@ export const C2_06: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct answer, a, b or c.",
+        instruction: "Choose the correct answer, A, B or C.",
         items: [
           { q: "What went wrong in Dr Mai Anh's first interview?", options: ["The man refused to sign the consent form.", "Her formal questions produced very little useful material.", "She forgot to bring her notebook."], answer: 1 },
           { q: "Why does she let people withdraw their recordings?", options: ["Some may later feel a story belongs to their family.", "The law requires it.", "Many recordings contain mistakes about dates."], answer: 0 },
@@ -351,7 +351,7 @@ export const C2_06: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (discuss both views)",
         task: 2,
         prompt:
-          "Some people believe that governments should spend money on preserving old buildings, while others think that this money would be better spent on new housing and modern facilities. Discuss both views and give your own opinion. Write at least 250 words.",
+          "Some people believe that governments should spend money on preserving old buildings, while others think that this money would be better spent on new housing and modern facilities. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "280–330 words",
         plan: [
           { role: "Introduction", idea: "Paraphrase; signal a balanced but clear view", develop: ["the choice is less stark than it seems"] },

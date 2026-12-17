@@ -209,7 +209,7 @@ export const C1_02: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "What is the main topic of the lecture?", options: ["housing in delta cities", "drainage in a fast-growing city", "the history of concrete channels"], answer: 1 },
           { q: "What is the main problem with bigger concrete channels, according to the lecturer?", options: ["They move the flood problem to other areas.", "They are too expensive to maintain.", "They take too long to build."], answer: 0 },
@@ -338,7 +338,7 @@ export const C1_02: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (opinion)",
         task: 2,
         prompt:
-          "In many countries, people are moving from the countryside to one or two very large cities. Some people think that governments should invest in smaller cities and towns rather than in these megacities. To what extent do you agree or disagree? Write at least 250 words.",
+          "In many countries, people are moving from the countryside to one or two very large cities. Some people think that governments should invest in smaller cities and towns rather than in these megacities. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "270–320 words",
         plan: [
           { role: "Intro", idea: "Paraphrase; give a qualified position", develop: ["largely agree, but megacities cannot be neglected"] },

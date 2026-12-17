@@ -56,15 +56,20 @@ POOL = {
     ("UK", "M"): ["bm_george", "bm_fable", "bm_lewis"],
 }
 UK_WORDS = ("british", "australian", "irish", "nigerian", "indian", "italian", "english teacher")
-# Words a minute for each level: slow and clear at A1 to B1, then the reference pace below.
+# Speaking pace for each level, in words a minute while speaking (pauses between lines not counted).
 # Kokoro starts to drag its vowels below about 0.7, so the slowest levels stop a little above that and get longer pauses.
 FLOOR = {"A1": 0.66, "A2": 0.7}
-# B2 and above, the Academic IELTS courses and the Listening book: the site's reference pace, the Aenglish TV 60-second
-# intro (bf_emma at speed 0.85, about 173 words a minute while speaking). Vu, 17 Dec 2026: that voice and speed everywhere.
-REFERENCE_WPM = 173
-TARGET_WPM = {"A1": 120, "A2": 132, "B1": 145,
-              "B2": REFERENCE_WPM, "C1": REFERENCE_WPM, "C2": REFERENCE_WPM,
-              "I5": REFERENCE_WPM, "I7": REFERENCE_WPM, "I8": REFERENCE_WPM}
+# Researched 17 Dec 2026 (Vu: "like the real test" for IELTS, "like the Cambridge courses" for A1 to C2).
+# Cambridge: A1 "very slow, clearly articulated, long pauses"; A2 Key "slow but not unnaturally so"; B1 Preliminary
+# and up "a natural pace". Timed official British Council IELTS samples: Part 1 conversation about 150 words a minute
+# overall, Part 4 lecture about 135 to 140. Overall pace with our pauses is about 5% below the speaking pace here:
+#   A1 ~105, A2 ~120, B1 ~140, B2 ~150, C1 ~155, C2 ~158 overall;
+#   IELTS courses and the Academic Listening book: conversations ~150, talks and lectures (one speaker) ~140 overall.
+# Voice stays bf_emma (the Aenglish TV intro voice) wherever one voice reads; dialogues keep one voice per speaker.
+TARGET_WPM = {"A1": 120, "A2": 132, "B1": 150, "B2": 158, "C1": 162, "C2": 166,
+              "I5": 158, "I7": 158, "I8": 158, "IB": 158}
+IELTS = ("I5", "I7", "I8", "IB")
+MONOLOGUE_WPM = 150  # IELTS talks and lectures: one speaker, a little slower, as in Parts 2 and 4 of the real test
 
 def cast(speakers):
     used, out = set(), {}
@@ -112,66 +117,73 @@ def line_audio(text, voice, lang, speed):
 def silence(sec):
     return np.zeros(int(SR * sec), dtype=np.float32)
 
-data = json.load(open(sys.argv[1]))
-out_dir = sys.argv[2]
-only = set(sys.argv[3:])
-os.makedirs(out_dir, exist_ok=True)
-qa_path = f"{out_dir}/qa.json"
-qa = json.load(open(qa_path)) if os.path.exists(qa_path) else {}
-for u in data:
-    if only and u["code"] not in only:
-        continue
-    voices = cast(u["speakers"])
-    target = TARGET_WPM[u["level"]]
-    slow = 1.0 if u["level"] not in ("A1", "A2") else 1.25  # longer pauses for beginners
-    factor = 1.0
-    for attempt in range(3):
-        chunks, t, prev, words, issues, speech = [silence(0.7)], 0.7, None, 0, [], 0.0
-        for line in u["script"]:
-            sp = voices[line["who"]]
-            say = speakable(line["text"])
-            ph = tk.phonemize(say, sp["lang"])
-            if "lˌɛtə" in ph or "lˌɛɾɚ" in ph:
-                issues.append(f"spelled out: {line['text'][:60]}")
-            speed = max(FLOOR.get(u["level"], 0.72), min(1.2, factor * target / base_wpm(sp["voice"], sp["lang"])))
-            gap = 0.0 if prev is None else (0.45 if prev != line["who"] else 0.7) * slow
-            chunks.append(silence(gap)); t += gap
-            a = line_audio(say, sp["voice"], sp["lang"], round(speed, 3))
-            n = len(line["text"].split())
-            dur = len(a) / SR
-            # Kokoro rushes some short questions; read those again a little slower.
-            if n >= 4 and n / (dur / 60) > target * 1.6:
-                a = line_audio(say, sp["voice"], sp["lang"], round(max(0.6, speed * target * 1.35 / (n / (dur / 60))), 3))
+def main():
+    data = json.load(open(sys.argv[1]))
+    out_dir = sys.argv[2]
+    only = set(sys.argv[3:])
+    os.makedirs(out_dir, exist_ok=True)
+    qa_path = f"{out_dir}/qa.json"
+    qa = json.load(open(qa_path)) if os.path.exists(qa_path) else {}
+    for u in data:
+        if only and u["code"] not in only:
+            continue
+        voices = cast(u["speakers"])
+        target = TARGET_WPM[u["level"]]
+        if u["level"] in IELTS and len(u["speakers"]) == 1:
+            target = MONOLOGUE_WPM
+        slow = 1.0 if u["level"] not in ("A1", "A2") else 1.25  # longer pauses for beginners
+        factor = 1.0
+        for attempt in range(3):
+            chunks, t, prev, words, issues, speech = [silence(0.7)], 0.7, None, 0, [], 0.0
+            for line in u["script"]:
+                sp = voices[line["who"]]
+                say = speakable(line["text"])
+                ph = tk.phonemize(say, sp["lang"])
+                if "lˌɛtə" in ph or "lˌɛɾɚ" in ph:
+                    issues.append(f"spelled out: {line['text'][:60]}")
+                speed = max(FLOOR.get(u["level"], 0.72), min(1.2, factor * target / base_wpm(sp["voice"], sp["lang"])))
+                gap = 0.0 if prev is None else (0.45 if prev != line["who"] else 0.7) * slow
+                chunks.append(silence(gap)); t += gap
+                a = line_audio(say, sp["voice"], sp["lang"], round(speed, 3))
+                n = len(line["text"].split())
                 dur = len(a) / SR
-            if n >= 4:
-                r = n / (dur / 60)
-                if r > target * 1.7 or r < target * 0.5:
-                    issues.append(f"odd pace {r:.0f} wpm: {line['text'][:60]}")
-            quiet = np.abs(a) < 0.004
-            run = longest = 0
-            for q in quiet[::240]:  # 10 ms steps
-                run = run + 1 if q else 0
-                longest = max(longest, run)
-            if longest > 120:  # more than 1.2 s of silence inside one line
-                issues.append(f"long gap {longest/100:.1f}s: {line['text'][:60]}")
-            if float(np.max(np.abs(a))) > 0.99:
-                issues.append(f"clipping: {line['text'][:60]}")
-            chunks.append(a); t += dur; words += n; speech += dur
-            prev = line["who"]
-        wpm = words / (speech / 60)
-        if abs(wpm - target) / target <= 0.05 or (wpm > target and factor * target / base_wpm(sp["voice"], sp["lang"]) <= FLOOR.get(u["level"], 0.72)):
-            break
-        factor *= target / wpm
-    chunks.append(silence(1.0))
-    audio = np.concatenate(chunks)
-    wav = f"/tmp/course-{u['code']}.wav"
-    sf.write(wav, audio, SR)
-    mp3 = f"{out_dir}/{u['code']}.mp3"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-18:TP=-1.5:LRA=11,alimiter=limit=0.7:level=false:attack=1:release=50",
-                    "-ac", "1", "-ar", "24000", "-b:a", "48k", mp3], check=True)
-    os.remove(wav)
-    q = {"minutes": round(len(audio) / SR / 60, 2), "wpm": round(wpm), "target": target,
-         "kb": os.path.getsize(mp3) // 1024, "voices": {n: v["voice"] for n, v in voices.items()}, "issues": issues}
-    qa[u["code"]] = q
-    json.dump(qa, open(qa_path, "w"), indent=1, ensure_ascii=False)
-    print(u["code"], q["minutes"], "min", q["wpm"], "wpm (target", target, ")", q["kb"], "KB", q["voices"], issues or "", flush=True)
+                # Kokoro rushes some short questions; read those again a little slower.
+                if n >= 4 and n / (dur / 60) > target * 1.6:
+                    a = line_audio(say, sp["voice"], sp["lang"], round(max(0.6, speed * target * 1.35 / (n / (dur / 60))), 3))
+                    dur = len(a) / SR
+                if n >= 4:
+                    r = n / (dur / 60)
+                    if r > target * 1.7 or r < target * 0.5:
+                        issues.append(f"odd pace {r:.0f} wpm: {line['text'][:60]}")
+                quiet = np.abs(a) < 0.004
+                run = longest = 0
+                for q in quiet[::240]:  # 10 ms steps
+                    run = run + 1 if q else 0
+                    longest = max(longest, run)
+                if longest > 120:  # more than 1.2 s of silence inside one line
+                    issues.append(f"long gap {longest/100:.1f}s: {line['text'][:60]}")
+                if float(np.max(np.abs(a))) > 0.99:
+                    issues.append(f"clipping: {line['text'][:60]}")
+                chunks.append(a); t += dur; words += n; speech += dur
+                prev = line["who"]
+            wpm = words / (speech / 60)
+            if abs(wpm - target) / target <= 0.05 or (wpm > target and factor * target / base_wpm(sp["voice"], sp["lang"]) <= FLOOR.get(u["level"], 0.72)):
+                break
+            factor *= target / wpm
+        chunks.append(silence(1.0))
+        audio = np.concatenate(chunks)
+        wav = f"/tmp/course-{u['code']}.wav"
+        sf.write(wav, audio, SR)
+        mp3 = f"{out_dir}/{u['code']}.mp3"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-18:TP=-1.5:LRA=11,alimiter=limit=0.7:level=false:attack=1:release=50",
+                        "-ac", "1", "-ar", "24000", "-b:a", "48k", mp3], check=True)
+        os.remove(wav)
+        q = {"minutes": round(len(audio) / SR / 60, 2), "wpm": round(wpm), "target": target,
+             "kb": os.path.getsize(mp3) // 1024, "voices": {n: v["voice"] for n, v in voices.items()}, "issues": issues}
+        qa[u["code"]] = q
+        json.dump(qa, open(qa_path, "w"), indent=1, ensure_ascii=False)
+        print(u["code"], q["minutes"], "min", q["wpm"], "wpm (target", target, ")", q["kb"], "KB", q["voices"], issues or "", flush=True)
+
+
+if __name__ == "__main__":
+    main()

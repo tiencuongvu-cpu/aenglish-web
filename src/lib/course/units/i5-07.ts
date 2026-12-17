@@ -69,7 +69,7 @@ export const I5_07: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "What does the writer say about young people who move to the cities?", options: ["Most of them return home after a few years.", "Many of them never go back to their villages.", "They usually live with relatives in the city."], answer: 1 },
           { q: "Why does the writer mention economists in paragraph D?", options: ["to show that grandparents' work is not recognised", "to explain why grandparents move to the cities", "to argue that the economy is growing too fast"], answer: 0 },
@@ -239,7 +239,7 @@ export const I5_07: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 1: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "How did Mai hear about the project?", options: ["from a poster", "from her lecturer", "from her grandfather"], answer: 1 },
           { q: "Why does Mai ask for the interview to take place outside the museum?", options: ["Her grandfather finds stairs difficult.", "Her grandfather is nervous in public places.", "The museum is closed in the morning."], answer: 0 },

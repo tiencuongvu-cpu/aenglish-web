@@ -61,7 +61,7 @@ export const I8_09: CourseUnit = {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
         instruction:
-          "Choose the correct letter, a, b or c. In argument questions, the wrong options are often things the passage mentions but does not claim, or claims the writer reports and then rejects.",
+          "Choose the correct letter, A, B or C. In argument questions, the wrong options are often things the passage mentions but does not claim, or claims the writer reports and then rejects.",
         items: [
           {
             q: "According to the writer, what is the main weakness of the classical view of persuasion?",
@@ -260,7 +260,7 @@ export const I8_09: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 4: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why did the water-saving notice fail?", options: ["Most households never saw it.", "People did not understand what they were being asked to do.", "It was sent out too late in the summer."], answer: 1 },
           { q: "What does the speaker say about spoken discourse markers?", options: ["They should be as formal as written ones.", "They matter less when a speaker uses slides.", "They help listeners follow the structure as it unfolds."], answer: 2 },

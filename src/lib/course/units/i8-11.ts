@@ -244,7 +244,7 @@ export const I8_11: CourseUnit = {
         kind: "choice",
         title: "IELTS Listening Part 3: Multiple choice",
         instruction:
-          "Choose the correct letter, a, b or c. In Part 3, the right answer is often what the speakers finally agree on, not the first idea mentioned.",
+          "Choose the correct letter, A, B or C. In Part 3, the right answer is often what the speakers finally agree on, not the first idea mentioned.",
         items: [
           { q: "Why did the students analyse only twenty-two interviews?", options: ["One participant turned out to be under fifty.", "One interview was too short to be useful.", "One participant asked to withdraw from the study."], answer: 1 },
           { q: "What surprised the students most about their findings?", options: ["Cost was rarely given as a reason for leaving.", "Most people had left in their first week.", "Many interviewees wanted to return to the centre."], answer: 0 },

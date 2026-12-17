@@ -228,7 +228,7 @@ export const C1_01: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "What is the main question of the students' project?", options: ["whether adults can learn to count in a second language", "whether people use their first language for speed or for accuracy", "whether bilingual people are better at mental arithmetic"], answer: 1 },
           { q: "Why does the tutor suggest recording the participants' level of English?", options: ["to separate the effect of language from the effect of proficiency", "to choose which students can take part", "to give each participant a score at the end"], answer: 0 },
@@ -357,7 +357,7 @@ export const C1_01: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (discuss both views)",
         task: 2,
         prompt:
-          "Some people believe that the language we speak shapes the way we think, so learning a foreign language can change a person's outlook. Others argue that a language is simply a tool for communication. Discuss both views and give your own opinion. Write at least 250 words.",
+          "Some people believe that the language we speak shapes the way we think, so learning a foreign language can change a person's outlook. Others argue that a language is simply a tool for communication. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "270–320 words",
         plan: [
           { role: "Intro", idea: "Present the debate; state a balanced view", develop: ["it has long been argued …", "my view: language influences habits of attention, not the limits of thought"] },

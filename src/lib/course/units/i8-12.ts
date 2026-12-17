@@ -244,7 +244,7 @@ export const I8_12: CourseUnit = {
       {
         kind: "choice",
         title: "Full practice · Listening Part 4: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why does the lecturer mention training a nurse?", options: ["to show that some services need to know their funding years in advance", "to argue that health spending should always be protected", "to explain why health budgets are so large"], answer: 0 },
           { q: "What point does the lecturer make about road maintenance?", options: ["It was the only area that was not cut.", "Cutting it may have added to the pressure on a protected service.", "It should be funded entirely by a fuel tax."], answer: 1 },

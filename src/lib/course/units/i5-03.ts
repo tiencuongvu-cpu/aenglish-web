@@ -58,7 +58,7 @@ export const I5_03: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "What does the comment about the delivery box suggest?", options: ["Vegetables are often left out of meals that are delivered.", "Delivery boxes are too small for a full meal.", "Green vegetables are too expensive for most restaurants."], answer: 0 },
           { q: "What was one result of the changes in the company?", options: ["Employees lost four kilograms on average.", "Employees ate a third less sugar each day.", "More employees started bringing food from home."], answer: 1 },
@@ -68,7 +68,7 @@ export const I5_03: CourseUnit = {
       {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
-        instruction: "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+        instruction: "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
           { q: "Thirty years ago, the main health problem for Vietnamese families was eating too much.", answer: "FALSE" },
           { q: "Milk tea was the sweet drink that participants chose most often.", answer: "TRUE" },

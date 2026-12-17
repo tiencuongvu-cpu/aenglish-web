@@ -45,7 +45,7 @@ export const I5_04: CourseUnit = {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
         instruction:
-          "Choose the correct letter, a, b or c. First find the part of the passage the question is about. Then check every option: wrong options often repeat words from the passage but change the meaning. The right option usually uses different words.",
+          "Choose the correct letter, A, B or C. First find the part of the passage the question is about. Then check every option: wrong options often repeat words from the passage but change the meaning. The right option usually uses different words.",
         items: [
           { q: "What does the writer say about Bảo's job?", options: ["It has been taken over by a camera and a computer.", "It now involves different tasks from the ones he started with.", "It is less well paid than it used to be."], answer: 1 },
           { q: "According to the survey, more nurses and carers will be needed because", options: ["there will be more older people", "many nurses are moving abroad", "hospitals are being automated"], answer: 0 },
@@ -57,7 +57,7 @@ export const I5_04: CourseUnit = {
       {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
-        instruction: "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+        instruction: "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
           { q: "Most of the companies in the survey trained all of their staff regularly.", answer: "FALSE" },
           { q: "Workers over forty-five face a greater risk from the changes than many other workers.", answer: "TRUE" },
@@ -237,7 +237,7 @@ export const I5_04: CourseUnit = {
         kind: "choice",
         title: "IELTS Listening Part 3: Multiple choice",
         instruction:
-          "Choose the correct letter, a, b or c. In Part 3, the speakers often mention all three options, so listen for the final decision, not the first idea (at first we wanted…, we were going to…, instead).",
+          "Choose the correct letter, A, B or C. In Part 3, the speakers often mention all three options, so listen for the final decision, not the first idea (at first we wanted…, we were going to…, instead).",
         items: [
           { q: "Why did the students decide to focus on three industries?", options: ["Their tutor asked them to.", "There was too much information about the whole economy.", "Those industries had the most recent data."], answer: 1 },
           { q: "Where will most of their data come from?", options: ["a recent survey of employers", "a large international report", "interviews with bank staff"], answer: 0 },
@@ -250,7 +250,7 @@ export const I5_04: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 3: Matching",
-        instruction: "What do the students say about each kind of job? Choose a (likely to decline), b (likely to grow) or c (changing rather than disappearing).",
+        instruction: "What do the students say about each kind of job? Choose A (likely to decline), B (likely to grow) or C (changing rather than disappearing).",
         items: [
           { q: "bank tellers", options: ["likely to decline", "likely to grow", "changing rather than disappearing"], answer: 0 },
           { q: "cyber security staff", options: ["likely to decline", "likely to grow", "changing rather than disappearing"], answer: 1 },

@@ -59,7 +59,7 @@ export const C1_03: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "What is the writer's main point about the step-counting app?", options: ["The company broke the law by sharing the data.", "Consent that is legal is not necessarily meaningful.", "Research using online data should not be allowed."], answer: 1 },
           { q: "What did the citizens' panel change about the wastewater project?", options: ["the method used to test the water", "the number of neighbourhoods tested", "how the results would be made public"], answer: 2 },
@@ -199,7 +199,7 @@ export const C1_03: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why does the lecturer stress the word genuinely?", options: ["A signature does not prove that someone understands.", "Consent forms are usually too long.", "Participants often change their minds."], answer: 0 },
           { q: "What does the lecturer say about researchers' optimism?", options: ["It helps them to recruit participants.", "It is usually justified by the results.", "It is the reason their plans need checking by others."], answer: 2 },
@@ -328,7 +328,7 @@ export const C1_03: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (opinion, qualified position)",
         task: 2,
         prompt:
-          "Scientists should be allowed to carry out any research they consider important, without restrictions. To what extent do you agree or disagree? Write at least 250 words.",
+          "Scientists should be allowed to carry out any research they consider important, without restrictions. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "270–320 words",
         plan: [
           { role: "Intro", idea: "Clear but qualified position", develop: ["support freedom to choose WHAT to study", "disagree that HOW research is done should be unlimited"] },

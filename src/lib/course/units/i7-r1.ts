@@ -48,7 +48,7 @@ export const I7_R1: CourseCheck = {
         kind: "tfng",
         title: "Questions 5–8: True / False / Not Given",
         instruction:
-          "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN. Check every number and every limiting word (just under, almost, most): a statement that is nearly right is FALSE.",
+          "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. Check every number and every limiting word (just under, almost, most): a statement that is nearly right is FALSE.",
         items: [
           { q: "When the city's first master plan was drawn up, more than 6% of residents were aged 65 or over.", answer: "FALSE" },
           { q: "According to the 2024 survey, poor health was the main reason why most older residents stayed indoors.", answer: "FALSE" },
@@ -74,7 +74,7 @@ export const I7_R1: CourseCheck = {
     {
       kind: "choice",
       title: "A. Grammar: choose the best answer",
-      instruction: "Choose the best answer, a, b or c.",
+      instruction: "Choose the best answer, A, B or C.",
       items: [
         { q: "The proportion of residents aged over 65 rose ___ 6% ___ 13% between 1995 and 2025.", options: ["by … to", "from … to", "from … at"], answer: 1 },
         { q: "The table shows 41%. Which description is accurate?", options: ["Nearly 40% of the residents were over 60.", "Well over 40% of the residents were over 60.", "Just over 40% of the residents were over 60."], answer: 2 },

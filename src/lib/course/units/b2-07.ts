@@ -227,7 +227,7 @@ export const B2_07: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Listen once. Choose the correct answer, a, b or c.",
+        instruction: "Listen once. Choose the correct answer, A, B or C.",
         items: [
           { q: "Why does Mr Bình think a stranger is not responsible?", options: ["Strangers cannot enter the building.", "A stranger would not know the guard's routine.", "The guard knows every visitor."], answer: 1 },
           { q: "What does the type of missing item suggest to Mr Bình?", options: ["The thief is probably not a professional.", "The thief sells the items online.", "The thief works for a delivery company."], answer: 0 },

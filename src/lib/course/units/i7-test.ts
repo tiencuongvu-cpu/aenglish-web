@@ -79,7 +79,7 @@ export const I7_TEST: CourseCheck = {
     {
       kind: "choice",
       title: "A. Grammar: choose the best answer",
-      instruction: "Choose the best answer, a, b or c.",
+      instruction: "Choose the best answer, A, B or C.",
       items: [
         { q: "Participation in training fell ___ 38% in 2015 ___ 21% in 2025.", options: ["from … to", "by … to", "at … to"], answer: 0 },
         { q: "___ in three provinces, the study followed 2,400 workers for five years.", options: ["Conducting", "Conducted", "Having conducted"], answer: 1 },

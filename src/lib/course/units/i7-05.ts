@@ -70,7 +70,7 @@ export const I7_05: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c. Check every option against the passage: a wrong option often uses words from the right paragraph.",
+        instruction: "Choose the correct letter, A, B or C. Check every option against the passage: a wrong option often uses words from the right paragraph.",
         items: [
           { q: "According to paragraph B, why have wells in the Central Highlands become deeper?", options: ["The dry season now lasts longer than it did in the early 2000s.", "Farmers have had to follow the groundwater as its level drops.", "Older coffee trees need more water than young ones."], answer: 1 },
           { q: "What is Dr Lan's view of the infiltration pits?", options: ["They are too costly for most small farmers.", "They could make limits on pumping unnecessary.", "They will only help if pumping is also controlled."], answer: 2 },
@@ -362,7 +362,7 @@ export const I7_05: CourseUnit = {
         label: "Writing Task 2 · Discuss both views and give your opinion",
         task: 2,
         prompt:
-          "Some people believe that water should be supplied free of charge because it is a basic human need. Others argue that charging for water is the only effective way to prevent it from being wasted. Discuss both views and give your own opinion. Write at least 250 words.",
+          "Some people believe that water should be supplied free of charge because it is a basic human need. Others argue that charging for water is the only effective way to prevent it from being wasted. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "280–320 words",
         plan: [
           { role: "Intro + position", idea: "Paraphrase both views; a clear position between them", develop: ["a basic amount should be free; heavier use should be charged"] },

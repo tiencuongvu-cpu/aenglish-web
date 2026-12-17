@@ -58,7 +58,7 @@ export const C2_04: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
             q: "What is the writer's main point in paragraph C?",
@@ -224,7 +224,7 @@ export const C2_04: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why does Professor Hartley mention a mountaineer?", options: ["to show that society accepts risky personal choices", "to argue that sport is more dangerous than surgery", "to explain why doctors dislike risky patients"], answer: 0 },
           { q: "What does Professor Hartley say is the right response to the risk of a bad decision?", options: ["giving doctors more power", "ensuring the patient is properly informed", "asking the family to decide"], answer: 1 },

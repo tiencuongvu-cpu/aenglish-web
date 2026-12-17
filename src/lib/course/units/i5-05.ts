@@ -58,7 +58,7 @@ export const I5_05: CourseUnit = {
       {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
-        instruction: "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+        instruction: "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
           { q: "Methane holds heat in the atmosphere better than carbon dioxide does.", answer: "TRUE" },
           { q: "Bottles made of several different types of plastic are the easiest kind to recycle.", answer: "FALSE" },
@@ -69,7 +69,7 @@ export const I5_05: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why does food packaging cause problems for plastic recycling?", options: ["It is much heavier than ordinary bottles.", "It reduces the value of a whole load of recyclable plastic.", "It melts at a lower temperature than other plastics."], answer: 1 },
           { q: "What does the company in Cần Thơ say about its boards?", options: ["They are stronger than any wood panel.", "They are mainly used for roofs.", "They cope with damp better than ordinary wood panels."], answer: 2 },
@@ -230,7 +230,7 @@ export const I5_05: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 2: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Where are visitors NOT allowed to take photographs?", options: ["the pulping hall", "the yard", "the control room"], answer: 2 },
           { q: "What happens to cardboard from supermarkets?", options: ["It is recycled at another plant.", "It is mixed with office paper.", "It is used to make egg boxes."], answer: 0 },

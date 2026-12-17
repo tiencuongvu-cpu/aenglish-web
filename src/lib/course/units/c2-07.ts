@@ -46,7 +46,7 @@ export const C2_07: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct answer, a, b or c.",
+        instruction: "Choose the correct answer, A, B or C.",
         items: [
           {
             q: "In paragraph A, the writer mentions letters and aircraft in order to",
@@ -245,7 +245,7 @@ export const C2_07: CourseUnit = {
       {
         kind: "choice",
         title: "Listen for the main ideas",
-        instruction: "Choose the correct answer, a, b or c.",
+        instruction: "Choose the correct answer, A, B or C.",
         items: [
           { q: "On which point do both speakers agree?", options: ["Satellites can solve the enforcement problem.", "Fines should go to a common fund.", "The decline in fish stocks is a serious problem."], answer: 2 },
           { q: "Why does Daniel oppose binding limits set by a regional body?", options: ["They would be decided by people far from the fishing communities.", "The fines would be too low to change behaviour.", "Fish stocks are already recovering."], answer: 0 },
@@ -374,7 +374,7 @@ export const C2_07: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (opinion, with rebuttal)",
         task: 2,
         prompt:
-          "Some people argue that international organisations are slow and ineffective, and that countries should deal with their problems independently. To what extent do you agree or disagree? Write at least 250 words.",
+          "Some people argue that international organisations are slow and ineffective, and that countries should deal with their problems independently. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "280–330 words",
         plan: [
           { role: "Introduction", idea: "Paraphrase; clear position", develop: ["disagree: the criticism has some truth, but the conclusion does not follow"] },

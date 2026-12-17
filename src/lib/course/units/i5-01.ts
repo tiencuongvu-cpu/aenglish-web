@@ -45,7 +45,7 @@ export const I5_01: CourseUnit = {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
         instruction:
-          "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN. FALSE means the passage says the opposite; NOT GIVEN means the passage does not say. Do not use your own knowledge, and look for the same meaning in different words.",
+          "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. FALSE means the passage says the opposite; NOT GIVEN means the passage does not say. Do not use your own knowledge, and look for the same meaning in different words.",
         items: [
           { q: "Some employers in Vietnam now want job applicants to have a band score.", answer: "TRUE" },
           { q: "Candidates can choose to take only the papers they need.", answer: "FALSE" },
@@ -59,7 +59,7 @@ export const I5_01: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "According to Ms Hà, what helps students most in Writing?", options: ["writing a very large number of essays", "a smaller number of essays with careful feedback", "learning model essays by heart"], answer: 1 },
           { q: "Why did the centre change the way it teaches Reading?", options: ["Students were reading the passages too slowly.", "Teachers wanted students to read in English every day.", "The questions usually express ideas in different words from the passage."], answer: 2 },
@@ -256,7 +256,7 @@ export const I5_01: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 1: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why does Huy choose the evening course?", options: ["He works on Saturday mornings.", "The weekend course is full.", "The evening course is cheaper."], answer: 1 },
           { q: "When will Huy take the placement test?", options: ["Saturday at 8.30 am", "Sunday at 9.30 am", "Saturday at 9.30 am"], answer: 2 },

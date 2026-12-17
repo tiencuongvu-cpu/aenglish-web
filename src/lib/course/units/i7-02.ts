@@ -83,7 +83,7 @@ export const I7_02: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
             q: "What did the city's engineers conclude?",
@@ -259,7 +259,7 @@ export const I7_02: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 2: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c. The words in the options will not be the same as the words you hear: listen for the meaning.",
+        instruction: "Choose the correct letter, A, B or C. The words in the options will not be the same as the words you hear: listen for the meaning.",
         items: [
           {
             q: "Why was the health centre built in its present position?",

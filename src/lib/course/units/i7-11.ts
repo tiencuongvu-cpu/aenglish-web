@@ -58,7 +58,7 @@ export const I7_11: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading Passage 3: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c. Questions about purpose (why does the writer mention …?) are answered by the point the example supports, not by the example itself.",
+        instruction: "Choose the correct letter, A, B or C. Questions about purpose (why does the writer mention …?) are answered by the point the example supports, not by the example itself.",
         items: [
           { q: "What point does the writer make with the example of the hospital in Đà Nẵng?", options: ["Software is still less accurate than human specialists.", "Automation can increase the demand for skilled workers.", "Hospitals should be cautious about adopting new technology."], answer: 1 },
           { q: "According to the writer, what do aggregate employment figures fail to show?", options: ["how many new posts automation creates", "the effect of automation on wages", "which individuals lose work and which gain it"], answer: 2 },

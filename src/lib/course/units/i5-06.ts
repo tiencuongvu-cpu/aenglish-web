@@ -58,7 +58,7 @@ export const I5_06: CourseUnit = {
       {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
-        instruction: "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+        instruction: "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
           { q: "Most of Mrs Hoa's income now comes from payments made by phone.", answer: "TRUE" },
           { q: "In the survey, older adults were less likely to own a smartphone than younger adults.", answer: "NOT GIVEN" },
@@ -227,7 +227,7 @@ export const I5_06: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 3: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c. In Part 3, the first idea a speaker mentions is often rejected or corrected, so wait for the decision.",
+        instruction: "Choose the correct letter, A, B or C. In Part 3, the first idea a speaker mentions is often rejected or corrected, so wait for the decision.",
         items: [
           { q: "How many replies to the questionnaire have the students received?", options: ["about 150", "214", "more than 300"], answer: 1 },
           { q: "What surprised the students about the devices that students use?", options: ["Most students do not own a laptop.", "Laptops are used mainly for reading.", "Phones are used for study more than laptops."], answer: 2 },

@@ -257,7 +257,7 @@ export const I7_04: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 3: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
             q: "What does Dr Ramirez advise them to do about the weakness of the community health worker scheme?",

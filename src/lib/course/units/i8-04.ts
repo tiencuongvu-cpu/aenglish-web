@@ -61,7 +61,7 @@ export const I8_04: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
             q: "Why does the writer mention the fire-retardant chemical in paragraph C?",
@@ -253,7 +253,7 @@ export const I8_04: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 3: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why did the students choose the hospital case rather than delivery drones?", options: ["It raised more interesting questions about responsibility.", "More research had been published about it.", "Their tutor had recommended it."], answer: 0 },
           { q: "What was the clearest effect of the system in the trial?", options: ["It was more accurate than experienced nurses.", "Staff responded faster at night.", "Staff responded faster during the day."], answer: 1 },

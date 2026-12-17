@@ -238,6 +238,11 @@ export default function Unit({
       </SecTitle>
       <Panel tone="info" title="Before you listen">
         <p>{u.listening.context}</p>
+        <p>
+          {u.level.startsWith("I")
+            ? "Play the recording once only, as in the real test. Like the test, it opens with time to read the questions, is read at the test's natural pace and ends with 30 seconds to check your answers."
+            : "Play the recording twice, as in Cambridge English exams: once for the main idea, then again for the details."}
+        </p>
         <p className="cb-audio">
           <span className="cb-audio-icon" aria-hidden="true">
             ♪

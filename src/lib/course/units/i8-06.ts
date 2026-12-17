@@ -47,7 +47,7 @@ export const I8_06: CourseUnit = {
         kind: "choice",
         title: "IELTS Reading: Multiple choice (inference)",
         instruction:
-          "Choose the correct letter, a, b or c. These questions ask what the writer implies or suggests, so the answer is not stated in one sentence. Find the relevant lines, decide what they mean together, and reject options that go further than the text (\"entirely\", \"no influence\") or that are true but do not answer the question.",
+          "Choose the correct letter, A, B or C. These questions ask what the writer implies or suggests, so the answer is not stated in one sentence. Find the relevant lines, decide what they mean together, and reject options that go further than the text (\"entirely\", \"no influence\") or that are true but do not answer the question.",
         items: [
           {
             q: "1. What does the writer suggest about the popularity of the idea described in paragraph A?",
@@ -277,7 +277,7 @@ export const I8_06: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 3: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c. In Part 3 the right answer is often what the speakers finally agree on, not the first thing they say.",
+        instruction: "Choose the correct letter, A, B or C. In Part 3 the right answer is often what the speakers finally agree on, not the first thing they say.",
         items: [
           { q: "1. What surprised the students most about their results?", options: ["the number of students who replied", "that the worst procrastinators were not lazy", "that most replies arrived on the last day"], answer: 1 },
           { q: "2. Which factor was most strongly linked to procrastination?", options: ["being impulsive", "the reason for choosing a degree", "a low belief in one's own ability"], answer: 2 },

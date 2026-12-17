@@ -70,7 +70,7 @@ export const I7_10: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c. Two options often use words from the right paragraph; only one matches its meaning.",
+        instruction: "Choose the correct letter, A, B or C. Two options often use words from the right paragraph; only one matches its meaning.",
         items: [
           { q: "Compared with building a concrete copy, the restoration was expected to", options: ["take less time but cost more.", "cost nearly twice as much.", "cost the same but last much longer."], answer: 1 },
           { q: "Why was the new ironwood left unstained?", options: ["so that it would match the old wood as it aged", "because stain would weaken the timber", "so that it could be told apart from the original"], answer: 2 },
@@ -251,7 +251,7 @@ export const I7_10: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 1: Multiple choice (questions 8–10)",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "8. Why does Daniel choose the Craft Villages tour?", options: ["The River Villages tour is fully booked.", "The River Villages tour involves too much walking for his mother.", "His son wants to see how silk is made."], answer: 1 },
           { q: "9. What is included in the price?", options: ["entrance fees and a temple visit", "lunch, drinks and entrance fees", "lunch, entrance fees and the pottery session"], answer: 2 },

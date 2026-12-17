@@ -44,7 +44,7 @@ export const B2_01: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
             q: "In paragraph A, the writer says that as a child she",
@@ -222,7 +222,7 @@ export const B2_01: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why did Daniel not want to make friends at his new school?", options: ["He had already changed schools several times.", "He preferred to spend his time on drama.", "The other students were older than him."], answer: 0 },
           { q: "What happened on the first night of the play?", options: ["Daniel's beard fell off.", "Daniel forgot some of his lines.", "Mrs Patel had to go on stage."], answer: 1 },

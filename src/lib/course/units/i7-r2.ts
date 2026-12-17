@@ -67,7 +67,7 @@ export const I7_R2: CourseCheck = {
     {
       kind: "choice",
       title: "A. Grammar: choose the best answer",
-      instruction: "Choose the best answer, a, b or c.",
+      instruction: "Choose the best answer, A, B or C.",
       items: [
         { q: "Visitors now stay ___ longer than before: 6.2 hours compared with 3.8.", options: ["marginally", "considerably", "slightly"], answer: 1 },
         { q: "In 2025, spending on rent was ___ that on transport.", options: ["double", "double than", "two times as"], answer: 0 },

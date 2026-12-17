@@ -64,7 +64,7 @@ export const I5_R2: CourseCheck = {
     {
       kind: "choice",
       title: "A. Grammar: choose the correct answer",
-      instruction: "Choose the correct answer, a, b or c.",
+      instruction: "Choose the correct answer, A, B or C.",
       items: [
         { q: "When I was a child, my family ___ in a small house near the river.", options: ["would live", "used to live", "was used to live"], answer: 1 },
         { q: "I ___ like vegetables, but now I eat them every day.", options: ["didn't use to", "didn't used to", "wasn't used to"], answer: 0 },

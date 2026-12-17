@@ -58,7 +58,7 @@ export const C2_08: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
             q: "What does the tapping exercise in paragraph A illustrate?",
@@ -222,7 +222,7 @@ export const C2_08: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "The lecturer compares evapotranspiration to", options: ["the way a fridge works.", "sweating in the human body.", "rain falling on a roof."], answer: 1 },
           { q: "What does the lecturer find ingenious?", options: ["fixing sensors to delivery motorbikes", "using fixed weather stations", "painting roofs white"], answer: 0 },

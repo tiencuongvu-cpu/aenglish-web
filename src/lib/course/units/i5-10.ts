@@ -45,7 +45,7 @@ export const I5_10: CourseUnit = {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
         instruction:
-          "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN. In a passage about a survey, watch the small words that change the meaning: most, some, only, all, never. A statement with all or most is FALSE if the passage says some or only a quarter, and NOT GIVEN if the passage does not mention that group at all.",
+          "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. In a passage about a survey, watch the small words that change the meaning: most, some, only, all, never. A statement with all or most is FALSE if the passage says some or only a quarter, and NOT GIVEN if the passage does not mention that group at all.",
         items: [
           { q: "The survey included young people from several different cities in Vietnam.", answer: "NOT GIVEN" },
           { q: "Most respondents said that they usually went directly to news websites.", answer: "FALSE" },
@@ -232,7 +232,7 @@ export const I5_10: CourseUnit = {
         kind: "choice",
         title: "IELTS Listening Part 3: Multiple choice",
         instruction:
-          "Choose the correct letter, a, b or c. In Part 3, speakers often mention all three options, so listen for the one they agree on in the end. Words like but, actually and in the end often come just before the right answer.",
+          "Choose the correct letter, A, B or C. In Part 3, speakers often mention all three options, so listen for the one they agree on in the end. Words like but, actually and in the end often come just before the right answer.",
         items: [
           { q: "How many responses could the students use?", options: ["100", "134", "142"], answer: 1 },
           { q: "What was the most successful way of finding people to take part?", options: ["putting up posters around the campus", "posting on social media", "asking lecturers to share the link"], answer: 2 },

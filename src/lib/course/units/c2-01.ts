@@ -373,7 +373,7 @@ export const C2_01: CourseUnit = {
         label: "Writing 1 · IELTS Task 1 (table)",
         task: 1,
         prompt:
-          "The table below shows the percentage of adults in Thành Lâm, a medium-sized city, who said they trusted seven sources of information 'a great deal' or 'quite a lot' in 2015 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "The table below shows the percentage of adults in Thành Lâm, a medium-sized city, who said they trusted seven sources of information 'a great deal' or 'quite a lot' in 2015 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
         table: {
           caption: "Adults who trust each source 'a great deal' or 'quite a lot', Thành Lâm (%)",
           head: ["Source of information", "2015", "2025"],
@@ -402,7 +402,7 @@ export const C2_01: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (opinion)",
         task: 2,
         prompt:
-          "Some people argue that, because so much information is now freely available online, expert knowledge is less valuable than it used to be. To what extent do you agree or disagree?",
+          "Some people argue that, because so much information is now freely available online, expert knowledge is less valuable than it used to be. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "280–330 words",
         plan: [
           { role: "Introduction", idea: "Paraphrase the claim; give a clear, qualified position", develop: ["disagree: expertise is more valuable, but its value has changed"] },

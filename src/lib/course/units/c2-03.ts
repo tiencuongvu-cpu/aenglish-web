@@ -343,7 +343,7 @@ export const C2_03: CourseUnit = {
         label: "Writing 1 · IELTS Task 1 (table)",
         task: 1,
         prompt:
-          "The table below shows the number of new entries added to an online English dictionary in 2005, 2015 and 2025, by area of language (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "The table below shows the number of new entries added to an online English dictionary in 2005, 2015 and 2025, by area of language (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
         table: {
           caption: "New entries added to an online English dictionary, by area of language",
           head: ["Area of language", "2005", "2015", "2025"],
@@ -372,7 +372,7 @@ export const C2_03: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (discuss both views)",
         task: 2,
         prompt:
-          "Some people believe that the informal language young people use online is lowering standards of written English, and that schools should correct it strictly. Others believe that it is simply a natural part of language change. Discuss both views and give your own opinion.",
+          "Some people believe that the informal language young people use online is lowering standards of written English, and that schools should correct it strictly. Others believe that it is simply a natural part of language change. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "280–330 words",
         plan: [
           { role: "Introduction", idea: "Present both views; signal a balanced position", develop: ["both partly right, but answering different questions"] },

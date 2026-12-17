@@ -58,7 +58,7 @@ export const I7_08: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c. For questions about the writer's purpose (Why does the writer mention …?), ask what the example PROVES in the argument, not what it describes.",
+        instruction: "Choose the correct letter, A, B or C. For questions about the writer's purpose (Why does the writer mention …?), ask what the example PROVES in the argument, not what it describes.",
         items: [
           { q: "What point does the writer make in paragraph C?", options: ["Teachers resist new forms of assessment.", "What is examined determines what receives attention in class.", "Policy documents ignore skills such as teamwork."], answer: 1 },
           { q: "Why does the writer mention the geography project in paragraph E?", options: ["to show that assessment can change without reducing the importance of knowledge", "to prove that project marking is fairer than written examinations", "to argue that geography should be taught through local issues"], answer: 0 },

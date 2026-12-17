@@ -110,6 +110,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
             )}
           </div>
           <div className="flex flex-wrap gap-2">
+            <Link href="/teacher/resources" className="btn-ghost">📘 Teaching resources</Link>
             <Link href="/teacher/bank" className="btn-ghost">📚 Teaching bank</Link>
             <Link href="/teacher/fees" className="btn-ghost">💵 Fees</Link>
             <Link href="/teacher/posts" className="btn-ghost">✍️ Write a post or shout-out</Link>

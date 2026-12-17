@@ -22,6 +22,7 @@ import { PART1_C } from "./bank/part1-c";
 import { PART1_B } from "./bank/part1-b";
 import { SPEAKING_EXTRA } from "./extra";
 import { SPEAKING_STUDY } from "./study";
+import { OPENING, topicLead } from "./examiner";
 import type { Part1Topic, Part2Card, SpeakQuestion, SpeakSet, SpeakTopic } from "./types";
 
 /** Add the plan, second answer and examiner note kept in ./extra to questions that lack them. */
@@ -70,21 +71,44 @@ export function neighbours(s: SpeakSet) {
 }
 
 /**
- * A full mock test = one Part 1 topic + one Part 2 card (with its Part 3 questions).
- * Mock ids look like "mock-p1-food--p2-gift". Without ids, a set is picked from the date so
- * everyone gets the same "test of the day".
+ * A full mock test, built like the real one (11–14 minutes): the examiner's opening, Part 1 on three
+ * topics (an opening topic about work or study, home or hometown, then the named topic, then one more),
+ * the Part 2 card and its Part 3 discussion.
+ * Mock ids stay "mock-p1-food--p2-gift": the opening and third topics are worked out from the ids,
+ * so a saved attempt or a class task always gets the same questions. Without ids, a set is picked
+ * from the date so everyone gets the same "test of the day".
  */
+const OPENERS = ["p1-work-study", "p1-home", "p1-hometown"];
+const hash = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+
 export function mockSet(id?: string | null) {
   const m = /^mock-(p1-[a-z0-9-]+)--(p2-[a-z0-9-]+)$/.exec(id ?? "");
+  let p1: Part1Topic | null = null;
+  let p2: Part2Card | null = null;
   if (m) {
-    const p1 = getPart1(m[1]);
-    const p2 = getPart2(m[2]);
-    if (p1 && p2) return { id: id!, p1, p2 };
+    p1 = getPart1(m[1]);
+    p2 = getPart2(m[2]);
   }
-  const day = Math.floor((Date.now() + 7 * 3600_000) / 86_400_000);
-  const p1 = BASE_P1[day % BASE_P1.length];
-  const p2 = BASE_P2[(day * 7) % BASE_P2.length];
-  return { id: `mock-${p1.id}--${p2.id}`, p1, p2 };
+  if (!p1 || !p2) {
+    const day = Math.floor((Date.now() + 7 * 3600_000) / 86_400_000);
+    p1 = BASE_P1[day % BASE_P1.length];
+    p2 = BASE_P2[(day * 7) % BASE_P2.length];
+  }
+  const h = hash(p2.id);
+  const openers = OPENERS.filter((o) => o !== p1!.id);
+  const opener = getPart1(openers[h % openers.length]) ?? p1;
+  const pool = BASE_P1.filter((t) => t.id !== p1!.id && t.id !== opener.id && !OPENERS.includes(t.id));
+  const third = pool[(hash(p1.id) + h) % pool.length];
+  return { id: `mock-${p1.id}--${p2.id}`, p1, p2, opener, third };
+}
+
+export type MockSet = ReturnType<typeof mockSet>;
+
+/** Part 1 of a mock, in order: 4 opening questions, 4 on the named topic, 3 on the third topic. */
+export function mockPart1(m: MockSet): { q: string; lead?: string[]; topic: string }[] {
+  const take = (t: Part1Topic, n: number, first: boolean) =>
+    t.questions.slice(0, n).map((x, i) => ({ q: x.q, topic: t.title, lead: i === 0 ? (first ? [OPENING, topicLead(t.title, true)] : [topicLead(t.title)]) : undefined }));
+  return [...take(m.opener, 4, true), ...take(m.p1, 4, false), ...take(m.third, 3, false)];
 }
 
 /** Any id students can practise: a Part 1 topic, a Part 2 card or a mock. */
@@ -117,5 +141,5 @@ export function questionsFor(mode: "part1" | "part23" | "mock", setId: string): 
   if (!/^mock-p1-[a-z0-9-]+--p2-[a-z0-9-]+$/.test(setId)) return null;
   const m = mockSet(setId);
   if (m.id !== setId) return null;
-  return [...m.p1.questions.map((x) => ({ part: 1 as const, q: x.q })), ...p2qs(m.p2)];
+  return [...mockPart1(m).map((x) => ({ part: 1 as const, q: x.q })), ...p2qs(m.p2)];
 }

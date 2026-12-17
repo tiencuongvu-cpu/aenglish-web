@@ -13,7 +13,12 @@ import type { PartAudio } from "@/lib/ielts-tests/audio";
 export type { PartAudio };
 
 /** practice: the test is one passage or part (number `part`, from 1), marked without saving; `back` is the practice page. */
-type Props = { test: Test; audio?: PartAudio[]; minutes: number; reviewId?: string; mock?: string; practice?: { part: number; back: string } };
+/** exam: the timed exam view. All parts on one page, one clock with Start and Pause, real IELTS timing
+ *  (Reading 60 minutes; Listening the whole recording, played straight through once, plus 2 minutes to check). */
+type Props = { test: Test; audio?: PartAudio[]; minutes: number; reviewId?: string; mock?: string; practice?: { part: number; back: string }; exam?: boolean };
+
+/** Minutes to check answers after the Listening recording, as in the computer-delivered test. */
+const CHECK_SECONDS = 120;
 
 const fmt = (s: number) => `${Math.floor(Math.max(0, s) / 60)}:${String(Math.floor(Math.max(0, s) % 60)).padStart(2, "0")}`;
 const flat = (s: string) => s.replace(/[’‘]/g, "'").toLowerCase();
@@ -40,7 +45,7 @@ function readLocal(): AttemptRow[] {
   }
 }
 
-export default function TestRunner({ test, audio, minutes, reviewId, mock, practice }: Props) {
+export default function TestRunner({ test, audio, minutes, reviewId, mock, practice, exam = false }: Props) {
   const reading = test.skill === "reading";
   const blocks = reading ? test.passages : test.parts;
   const draftKey = `aenglish.tests.draft.${test.id}${practice ? `.p${practice.part}` : ""}`;
@@ -55,8 +60,13 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
   const [focus, setFocus] = useState<MarkedQuestion | null>(null);
   const [autoNext, setAutoNext] = useState(true);
   const [loading, setLoading] = useState(!!reviewId);
+  const [started, setStarted] = useState(false);
+  const [paused, setPaused] = useState(false);
+  const [pos, setPos] = useState(0);
+  const [audioDone, setAudioDone] = useState(false);
   const audioRef = useRef<HTMLAudioElement>(null);
   const playNext = useRef(false);
+  const resumeAt = useRef<{ part: number; t: number } | null>(null);
   const submitted = useRef(false);
 
   const where = useMemo(() => {
@@ -67,7 +77,10 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
   const marked = useMemo(() => (result ? new Map(result.questions.map((q) => [q.n, q])) : undefined), [result]);
   const answered = Object.values(answers).filter((v) => v.trim()).length;
   const nums = useMemo(() => [...where.keys()].sort((a, b) => a - b), [where]);
-  const limit = minutes * 60;
+  const examLive = exam && !result && !reviewId;
+  const audioTotal = audio ? audio.reduce((n, a) => n + a.duration, 0) : minutes * 60;
+  const limit = exam && !reading ? Math.ceil(audioTotal) + CHECK_SECONDS : minutes * 60;
+  const partStart = (i: number) => (audio ?? []).slice(0, i).reduce((n, a) => n + a.duration, 0);
 
   const mark = useCallback(
     async (ans: Record<number, string>, save: boolean, seconds: number) => {
@@ -125,22 +138,31 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
       if (d?.answers) {
         setAnswers(d.answers);
         setElapsed(Number(d.elapsed) || 0);
+        if (exam && d.started) {
+          const p = Math.min(Math.max(Number(d.part) || 0, 0), blocks.length - 1);
+          resumeAt.current = { part: p, t: Number(d.t) || 0 };
+          setPart(p);
+          setAudioDone(!!d.audioDone);
+          setStarted(true);
+          setPaused(true);
+        }
       }
     } catch {}
-  }, [reviewId, draftKey, mark]);
+  }, [reviewId, draftKey, mark, exam, blocks.length]);
 
   // Clock, and keep the draft safe if the page is closed.
   useEffect(() => {
     if (result || loading) return;
+    if (exam && !reviewId && (!started || paused)) return;
     const t = setInterval(() => setElapsed((e) => e + 1), 1000);
     return () => clearInterval(t);
-  }, [result, loading]);
+  }, [result, loading, exam, reviewId, started, paused]);
   useEffect(() => {
     if (result || reviewId || loading) return;
     try {
-      localStorage.setItem(draftKey, JSON.stringify({ answers, elapsed }));
+      localStorage.setItem(draftKey, JSON.stringify({ answers, elapsed, started, part, t: Math.floor(audioRef.current?.currentTime ?? 0), audioDone }));
     } catch {}
-  }, [answers, elapsed, result, reviewId, loading, draftKey]);
+  }, [answers, elapsed, result, reviewId, loading, draftKey, started, part, audioDone]);
 
   const submit = useCallback(
     (force = false) => {
@@ -154,10 +176,10 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
     [answers, elapsed, mark, result],
   );
 
-  // Reading has a strict 60 minutes, as in the real test.
+  // Reading has a strict 60 minutes, as in the real test; in the timed exam view Listening ends when its time is up too.
   useEffect(() => {
-    if (reading && !result && !reviewId && elapsed >= limit) submit(true);
-  }, [reading, elapsed, limit, result, reviewId, submit]);
+    if ((reading || exam) && !result && !reviewId && elapsed >= limit) submit(true);
+  }, [reading, exam, elapsed, limit, result, reviewId, submit]);
 
   // Play the next part straight after the last one ends.
   useEffect(() => {
@@ -169,6 +191,10 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
 
   const setAnswer = (n: number, v: string) => !result && setAnswers((a) => ({ ...a, [n]: v }));
   const goTo = (n: number) => {
+    if (examLive) {
+      document.getElementById(`q-${n}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
     const p = where.get(n) ?? 0;
     setPart(p);
     setPane("questions");
@@ -192,6 +218,35 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
     } catch {}
     if (reviewId) window.location.href = `/tests/${test.skill}/${test.id}`;
   };
+
+  /** Timed exam: Start (or Continue after a reload) plays the recording from where it stopped and starts the clock. */
+  const startExam = () => {
+    setStarted(true);
+    setPaused(false);
+    if (!reading && audioRef.current) {
+      const a = audioRef.current;
+      const r = resumeAt.current;
+      resumeAt.current = null;
+      const go = () => {
+        if (r && r.t > 0) a.currentTime = r.t;
+        a.play().catch(() => {});
+      };
+      if (audioDone) return;
+      if (!r || a.readyState >= 1) go();
+      else a.addEventListener("loadedmetadata", go, { once: true });
+    }
+  };
+  const pauseExam = () => {
+    setPaused(true);
+    audioRef.current?.pause();
+  };
+  const jump = (i: number) => document.getElementById(`part-${i}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+
+  // In the exam view the recording moves the page: when a new part starts, its questions come into view.
+  useEffect(() => {
+    if (examLive && !reading && started) jump(part);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [part]);
 
   const block = blocks[part];
   const lineStarts = audio?.[part]?.starts ?? [];
@@ -289,6 +344,151 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
 
   const timeLeft = limit - elapsed;
 
+  const numNav = (
+    <nav className="sticky bottom-0 z-30 border-t-2 border-ink bg-white" aria-label="Questions">
+      <div className="container-x flex items-center gap-1 overflow-x-auto py-2">
+        <span className="mr-1 shrink-0 text-xs font-bold text-mute">{result ? `${result.score}/${nums.length}` : `${answered}/${nums.length}`}</span>
+        {nums.map((n) => {
+          const m = marked?.get(n);
+          const has = !!answers[n]?.trim();
+          const tone = m ? (m.correct ? "border-lime-500 bg-lime-500 text-white" : "border-rose-500 bg-rose-500 text-white") : has ? "border-ink bg-ink text-white" : "border-line bg-white";
+          return (
+            <button key={n} type="button" onClick={() => goTo(n)} className={`h-8 min-w-8 shrink-0 rounded-md border text-xs font-bold ${tone} ${where.get(n) === part ? "ring-2 ring-tang-500 ring-offset-1" : ""}`} aria-label={`Question ${n}`}>
+              {n}
+            </button>
+          );
+        })}
+      </div>
+    </nav>
+  );
+
+  if (examLive && !loading) {
+    const left = limit - elapsed;
+    const heard = Math.min(audioTotal, partStart(part) + pos);
+    const backHref = mock ? `/tests/mock/${mock}` : "/tests";
+    return (
+      <div className="min-h-screen bg-paper-2">
+        <header className="sticky top-0 z-30 border-b-2 border-ink bg-white">
+          <div className="container-x flex flex-wrap items-center gap-x-4 gap-y-2 py-2.5">
+            <Link href={backHref} className="text-sm font-bold text-mute hover:text-ink">{mock ? "← Mock test" : "← Tests"}</Link>
+            <p className="min-w-0 flex-1 truncate font-display text-lg font-extrabold">{test.title} <span className="font-sans text-sm font-bold text-mute">· timed</span></p>
+            <p className={`rounded-xl px-3 py-1 font-mono text-lg font-bold tabular-nums ${left < 300 ? "bg-rose-100 text-rose-500" : "bg-paper-2"}`} title="Time left">
+              {fmt(left)}
+            </p>
+            {started && !paused ? (
+              <button type="button" className="btn-ghost min-h-10" onClick={pauseExam}>❚❚ Pause</button>
+            ) : (
+              <button type="button" className="btn min-h-10" onClick={startExam}>▶ {started ? "Continue" : "Start"}</button>
+            )}
+            {started && (
+              <button type="button" className="btn btn-accent min-h-10" disabled={busy} onClick={() => submit()}>
+                {busy ? "Marking…" : "Finish"}
+              </button>
+            )}
+          </div>
+          {!reading && audio && (
+            <div className="container-x pb-2">
+              <audio
+                key={audio[part].src}
+                ref={audioRef}
+                src={audio[part].src}
+                preload="auto"
+                onTimeUpdate={(e) => setPos(e.currentTarget.currentTime)}
+                onEnded={() => {
+                  setPos(0);
+                  if (part < blocks.length - 1) {
+                    playNext.current = true;
+                    setPart(part + 1);
+                  } else setAudioDone(true);
+                }}
+              />
+              <div className="flex items-center gap-3 text-sm font-bold">
+                <span className="shrink-0">{audioDone ? "Recording finished: check your answers" : `🎧 Part ${part + 1} of ${blocks.length}`}</span>
+                <span className="h-2 flex-1 overflow-hidden rounded-full bg-paper-2" aria-hidden>
+                  <span className="block h-full rounded-full bg-brand-600 transition-[width]" style={{ width: `${audioDone ? 100 : (heard / Math.max(audioTotal, 1)) * 100}%` }} />
+                </span>
+                <span className="shrink-0 font-mono tabular-nums text-mute">{fmt(audioDone ? audioTotal : heard)} / {fmt(audioTotal)}</span>
+              </div>
+            </div>
+          )}
+          {started && (
+            <div className="container-x flex gap-1.5 overflow-x-auto pb-2">
+              {blocks.map((_, i) => (
+                <button key={i} type="button" onClick={() => jump(i)} className={`rounded-full border px-3.5 py-1.5 text-sm font-bold whitespace-nowrap ${!reading && i === part && !audioDone ? "border-ink bg-ink text-white" : "border-line bg-white hover:border-ink"}`}>
+                  {reading ? "Passage" : "Part"} {i + 1}
+                </button>
+              ))}
+            </div>
+          )}
+        </header>
+
+        {error && <p className="container-x mt-4 rounded-xl bg-rose-100 p-3 font-semibold text-rose-500" role="alert">{error}</p>}
+
+        {!started ? (
+          <section className="container-x max-w-2xl py-10">
+            <div className="card-pop space-y-3 p-6">
+              <p className="eyebrow">{reading ? "Academic Reading" : "Listening"} · timed, like the real test</p>
+              <h1 className="font-display text-3xl font-extrabold">{test.title}</h1>
+              {reading ? (
+                <ul className="list-disc space-y-1 pl-5 text-ink-2">
+                  <li>Three passages and 40 questions on one page. Scroll down to move from one passage to the next.</li>
+                  <li>You have <b>60 minutes</b>. There is no extra time to copy answers, so type them as you go.</li>
+                  <li>The test ends and is marked when the time runs out.</li>
+                </ul>
+              ) : (
+                <ul className="list-disc space-y-1 pl-5 text-ink-2">
+                  <li>One recording with all four parts ({fmt(audioTotal)}) and 40 questions on one page. It plays straight through, once, and the page moves to each part as it starts.</li>
+                  <li>The recording gives you time to read the questions before each part. Answer while you listen.</li>
+                  <li>When the recording ends you have <b>2 minutes</b> to check, then the test is marked. Use headphones in a quiet room.</li>
+                </ul>
+              )}
+              <p className="text-sm text-mute">Pause is there for a phone call or the doorbell. The real test has no pause, so try to do it in one go.</p>
+              <button type="button" className="btn btn-accent btn-lg" onClick={startExam}>▶ Start the {reading ? "60-minute" : "Listening"} test</button>
+            </div>
+          </section>
+        ) : (
+          <main className={`container-x space-y-8 py-5 ${paused ? "pointer-events-none blur-sm select-none" : ""}`} aria-hidden={paused}>
+            {blocks.map((b, i) => (
+              <section key={i} id={`part-${i}`} className="scroll-mt-44 space-y-4">
+                <p className="text-xs font-extrabold tracking-[0.14em] text-brand-600 uppercase">{reading ? "Reading Passage" : "Part"} {i + 1}</p>
+                {reading ? (
+                  <div className="grid gap-5 lg:grid-cols-2">
+                    <article className="space-y-4 self-start rounded-2xl bg-white p-5 shadow-sm lg:sticky lg:top-36 lg:max-h-[calc(100vh-11rem)] lg:overflow-y-auto">
+                      <h2 className="font-display text-2xl leading-tight font-extrabold sm:text-3xl">{test.passages[i].title}</h2>
+                      {test.passages[i].subtitle && <p className="text-ink-2 italic">{test.passages[i].subtitle}</p>}
+                      {test.passages[i].paragraphs.map((p, j) => (
+                        <p key={j} className="text-[16.5px] leading-[1.75] text-ink">
+                          {p.label && <b className="mr-2 inline-flex h-6 w-6 items-center justify-center rounded-md bg-ink text-xs text-white">{p.label}</b>}
+                          {p.text}
+                        </p>
+                      ))}
+                    </article>
+                    <div className="space-y-6">
+                      {b.sections.map((sec, j) => (
+                        <QuestionGroup key={`${i}-${j}`} section={sec} answers={answers} setAnswer={setAnswer} />
+                      ))}
+                    </div>
+                  </div>
+                ) : (
+                  <div className="space-y-6">
+                    <p className="text-ink-2">{test.parts[i].context}</p>
+                    {b.sections.map((sec, j) => (
+                      <QuestionGroup key={`${i}-${j}`} section={sec} answers={answers} setAnswer={setAnswer} />
+                    ))}
+                  </div>
+                )}
+              </section>
+            ))}
+            <div className="pb-4">
+              <button type="button" className="btn btn-accent" disabled={busy} onClick={() => submit()}>{busy ? "Marking…" : "Finish and see my band"}</button>
+            </div>
+          </main>
+        )}
+        {started && numNav}
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen bg-paper-2">
       <header className="sticky top-0 z-30 border-b-2 border-ink bg-white">
@@ -299,6 +499,9 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
             <p className={`rounded-xl px-3 py-1 font-mono text-lg font-bold tabular-nums ${reading && timeLeft < 300 ? "bg-rose-100 text-rose-500" : "bg-paper-2"}`} aria-live="off" title={reading ? "Time left" : "Time so far"}>
               {reading ? fmt(timeLeft) : fmt(elapsed)}
             </p>
+          )}
+          {!result && !loading && !practice && !reviewId && answered === 0 && (
+            <Link href={`/tests/${test.skill}/${test.id}?exam=1`} className="hidden text-sm font-bold text-brand-600 underline sm:inline" title="All parts on one page, real timing, Start and Pause">⏱ Timed exam view</Link>
           )}
           {!result && !loading && (
             <button type="button" className="btn btn-accent min-h-10" disabled={busy} onClick={() => submit()}>
@@ -367,23 +570,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
         </main>
       )}
 
-      {!loading && (
-        <nav className="sticky bottom-0 z-30 border-t-2 border-ink bg-white" aria-label="Questions">
-          <div className="container-x flex items-center gap-1 overflow-x-auto py-2">
-            <span className="mr-1 shrink-0 text-xs font-bold text-mute">{result ? `${result.score}/${nums.length}` : `${answered}/${nums.length}`}</span>
-            {nums.map((n) => {
-              const m = marked?.get(n);
-              const has = !!answers[n]?.trim();
-              const tone = m ? (m.correct ? "border-lime-500 bg-lime-500 text-white" : "border-rose-500 bg-rose-500 text-white") : has ? "border-ink bg-ink text-white" : "border-line bg-white";
-              return (
-                <button key={n} type="button" onClick={() => goTo(n)} className={`h-8 min-w-8 shrink-0 rounded-md border text-xs font-bold ${tone} ${where.get(n) === part ? "ring-2 ring-tang-500 ring-offset-1" : ""}`} aria-label={`Question ${n}`}>
-                  {n}
-                </button>
-              );
-            })}
-          </div>
-        </nav>
-      )}
+      {!loading && numNav}
     </div>
   );
 }

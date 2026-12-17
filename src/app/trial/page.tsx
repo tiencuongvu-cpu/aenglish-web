@@ -24,7 +24,7 @@ export default async function TrialPage({ searchParams }: { searchParams: Promis
             <ol className="space-y-3">
               {[
                 ["Send this form", "It takes one minute."],
-                ["We email you within a day", "with a time that suits you."],
+                ["We email you within one working day", "with a time that suits you."],
                 ["Join the lesson online", "and get a short note on your level and next steps."],
               ].map(([a, b], i) => (
                 <li key={a} className="flex gap-4 rounded-2xl border border-line bg-white p-4">

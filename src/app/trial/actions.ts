@@ -72,5 +72,5 @@ export async function requestTrial(_prev: TrialState, formData: FormData): Promi
 <p style="margin:24px 0"><a href="${SITE}/admin/messages" style="background:#4f46e5;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:bold">Open in Admin</a></p></div>`;
     await sendMail(approvalEmail(), `Free trial lesson request: ${who === "My child" ? learner : name}`, `${body}\nEmail: ${email}\n\n${SITE}/admin/messages`, html, email);
   }
-  return { ok: `Thank you, ${name.split(" ").pop()}! We will email ${email} within a day to book a time.` };
+  return { ok: `Thank you, ${name.split(" ").pop()}! We will email ${email} within one working day to book a time.` };
 }

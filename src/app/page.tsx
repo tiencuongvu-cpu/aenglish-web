@@ -156,7 +156,7 @@ export default async function Home() {
               </div>
               <div className="mt-6 flex flex-col gap-3 sm:flex-row">
                 <Link href="/join" className="btn btn-lg">Start learning free</Link>
-                <Link href="/level-test" className="btn-ghost btn-lg">Take the 5-minute level check</Link>
+                <Link href="/level-test" className="btn-ghost btn-lg">Take the free level check</Link>
               </div>
               <p className="mt-3 text-sm text-ink-2">
                 Want to meet the teacher first? <Link href="/trial" className="font-bold text-ink underline decoration-2 underline-offset-4 hover:text-brand-700">Book a free trial lesson</Link>
@@ -624,7 +624,7 @@ export default async function Home() {
             <div>
               <p className="eyebrow">Questions</p>
               <h2 className="section-title mt-3">Good to know</h2>
-              <p className="mt-4 text-mute">Can&apos;t find your answer? <Link href="/contact" className="font-semibold text-ink underline decoration-2 underline-offset-4 hover:text-brand-700">Send us a message</Link> and we&apos;ll get back to you within a day.</p>
+              <p className="mt-4 text-mute">Can&apos;t find your answer? <Link href="/contact" className="font-semibold text-ink underline decoration-2 underline-offset-4 hover:text-brand-700">Send us a message</Link> and we usually reply within one working day.</p>
             </div>
             <div className="space-y-3">
               {FAQ.map((f) => (

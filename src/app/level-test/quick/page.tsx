@@ -6,7 +6,7 @@ import { publishedPosts } from "@/lib/content/cache";
 import { getSettings } from "@/lib/content/settings";
 import { levelsCovered } from "@/lib/format";
 
-export const metadata = { title: "Quick level guess", description: "18 quick questions from A1 to C2: a first guess at your level in about 5 minutes." };
+export const metadata = { title: "Quick level guess", description: "18 quick questions from A1 to C2: a quick first guess at your level." };
 
 export default async function LevelTestPage() {
   const [{ levelTest, levels }, posts] = await Promise.all([getSettings(), publishedPosts()]);
@@ -26,7 +26,7 @@ export default async function LevelTestPage() {
         <div className="container-x grid gap-10 py-14 lg:grid-cols-[1fr_1.6fr] lg:py-20">
           <div>
             <p className="eyebrow">Quick level guess</p>
-            <h1 className="section-title mt-3">A first guess at your level in 5 minutes</h1>
+            <h1 className="section-title mt-3">A quick first guess at your level</h1>
             <p className="mt-5 text-lg text-ink-2">{levelTest.length} grammar and vocabulary questions, from A1 (Beginner) to C2 (Proficiency). The questions get harder as you go.</p>
             <ul className="mt-6 space-y-2 font-semibold">
               <li>✓ No account needed</li>

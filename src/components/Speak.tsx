@@ -87,6 +87,12 @@ if (typeof window !== "undefined") {
   (w.requestIdleCallback ?? ((cb: () => void) => setTimeout(cb, 1500)))(() => void loadRecorded());
 }
 
+/** Whether a text has a natural recording (waits for the list of recordings the first time). */
+export async function recordedCheck(accent: "en-GB" | "en-US" = "en-GB") {
+  await loadRecorded();
+  return (text: string) => !!recorded?.has(voiceKey(text, accent));
+}
+
 let current: HTMLAudioElement | null = null;
 let ticket = 0;
 

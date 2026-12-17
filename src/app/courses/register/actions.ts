@@ -76,5 +76,5 @@ export async function registerCourse(_prev: RegisterState, formData: FormData): 
 <p style="margin:24px 0"><a href="${SITE}/admin/registrations" style="background:#4f46e5;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:bold">Open in Admin</a></p></div>`;
     await sendMail(approvalEmail(), `Course registration: ${course.short}, ${forChild ? learner : name}`, `${body}\nEmail: ${email}\n\n${SITE}/admin/registrations`, html, email);
   }
-  return { ok: `Thank you, ${name.split(" ").pop()}! You're registered for ${course.name}. We will email ${email} within a day to confirm your place, the class times and the fee.` };
+  return { ok: `Thank you, ${name.split(" ").pop()}! You're registered for ${course.name}. We will email ${email} within one working day to confirm your place, the class times and the fee.` };
 }

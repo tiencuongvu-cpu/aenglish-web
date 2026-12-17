@@ -119,7 +119,7 @@ export default async function CoursesPage() {
                 {[
                   ["Check your level", "with the free level check or an IELTS practice test."],
                   ["Register for a course", "with the short form. It takes one minute."],
-                  ["We confirm your place", "by email within a day, with the class times and the fee."],
+                  ["We confirm your place", "by email within one working day, with the class times and the fee."],
                   ["Your course opens", "once your place is confirmed: you get a class code and the units appear on your dashboard."],
                 ].map(([a, b], i) => (
                   <li key={a} className="flex gap-4 rounded-2xl border border-line bg-paper p-4">

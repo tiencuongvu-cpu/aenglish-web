@@ -151,6 +151,11 @@ function GapLines({ g, answers, setAnswer, marked }: { g: Extract<QGroup, { kind
     flush();
     if (line.startsWith("## ")) blocks.push(<p key={i} className="mt-2 font-extrabold">{line.slice(3)}</p>);
     else if (line.startsWith("- ")) blocks.push(<p key={i} className="pl-4 leading-[2.6] -indent-3">• {fill(line.slice(2))}</p>);
+    else if (line.startsWith("> ")) {
+      // Flow-chart step: a box, with an arrow from the step before it.
+      if (i > 0 && g.lines[i - 1].startsWith("> ")) blocks.push(<p key={`a${i}`} aria-hidden className="text-center text-xl font-extrabold leading-6 text-ink/60">↓</p>);
+      blocks.push(<p key={i} className="mx-auto max-w-xl rounded-xl border-2 border-ink/70 px-3 py-1 text-center leading-[2.6]">{fill(line.slice(2))}</p>);
+    } else if (line.startsWith("_ ")) blocks.push(<p key={i} className="leading-[2.6]">{fill(line.slice(2))}</p>);
     else blocks.push(<p key={i} className="leading-[2.6]">{fill(line)}</p>);
   });
   flush();

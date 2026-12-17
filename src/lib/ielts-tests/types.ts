@@ -6,8 +6,14 @@
 
 export type Skill = "reading" | "listening";
 
-/** Why an answer is right: a short explanation plus the exact words in the passage or script. */
-export type Why = { why: string; quote?: string };
+/**
+ * Why an answer is right: a short explanation plus the exact words in the passage or script.
+ * The answer key ("bài chữa", Vu 17 Dec 2026) adds, where they help:
+ *   para: how the question's words match the text's words (the paraphrase to spot),
+ *   trap: why the tempting wrong answer is wrong,
+ *   tip:  a skill to use on the next question of this kind.
+ */
+export type Why = { why: string; quote?: string; para?: string; trap?: string; tip?: string };
 
 export type TfItem = Why & { n: number; text: string; answer: "TRUE" | "FALSE" | "NOT GIVEN" | "YES" | "NO" };
 export type McqItem = Why & { n: number; text: string; options: string[]; answer: string };
@@ -94,6 +100,9 @@ export type MarkedQuestion = {
   answer: string;
   why: string;
   quote?: string;
+  para?: string;
+  trap?: string;
+  tip?: string;
   /** Passage (reading, 1–3) or part (listening, 1–4). */
   where: number;
 };

@@ -36,6 +36,9 @@ import { canManage, classRole, ROLE_LABEL } from "@/lib/class-access";
 import ClassFees from "@/components/fees/ClassFees";
 import { loadFees } from "@/lib/fees-data";
 import ActionForm from "@/components/ActionForm";
+import CoursePlanForm from "@/components/course/CoursePlanForm";
+import { courseHomework } from "../../course-plan-actions";
+import { COURSES } from "@/lib/course/catalogue";
 
 type Student = { id: string; full_name: string; username: string | null };
 
@@ -55,7 +58,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
     supabase.from("classes").select("*").eq("id", id).single(),
     supabase.from("class_members").select("student_id, profiles(id, full_name, username)").eq("class_id", id),
     supabase.from("materials").select("*").eq("class_id", id).order("created_at", { ascending: false }),
-    supabase.from("assignments").select("id, title, skill, due_at, max_score, submissions(count)").eq("class_id", id).order("created_at", { ascending: false }),
+    supabase.from("assignments").select("id, title, skill, due_at, max_score, ielts_kind, ielts_item, submissions(count)").eq("class_id", id).order("created_at", { ascending: false }).order("due_at", { ascending: true }),
     supabase.from("submissions").select("student_id, assignment_id, score, graded_at, assignments!inner(class_id, max_score, skill)").eq("assignments.class_id", id),
     loadCustomIelts(),
   ]);
@@ -270,6 +273,13 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             })}
             {!tasks.length && <li className="text-mute">No tasks yet.</li>}
           </ul>
+          {manage && (
+            <CoursePlanForm
+              action={courseHomework.bind(null, id)}
+              classLevel={cls.level}
+              planned={COURSES.map((c) => ({ name: c.name, units: 15, set: tasks.filter((a) => a.ielts_kind === "lesson" && String(a.ielts_item ?? "").startsWith(`course-${c.level.toLowerCase()}-`)).length })).filter((p) => p.set > 0)}
+            />
+          )}
           {manage && <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} draftOwn={aiOwnTask.bind(null, id)} options={workOptions} isAdmin={profile.role === "admin"} emailNote={emailNote} />}
         </section>
 

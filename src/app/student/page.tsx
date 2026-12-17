@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { coursesStarted, courseTitle } from "@/lib/course/certificate";
+import { isPlanTask, todayLine } from "@/lib/course/homework-plan";
 import AppHeader from "@/components/AppHeader";
 import EmailReminderCard from "@/components/EmailReminderCard";
 import { SkillBars, Sparkline } from "@/components/Charts";
@@ -65,7 +66,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
 
   // Everything that only needs the student's id starts at once, alongside the class list.
   const mine = Promise.all([
-    supabase.from("submissions").select("assignment_id, score, feedback, graded_at, submitted_at").eq("student_id", user.id),
+    supabase.from("submissions").select("assignment_id, score, feedback, graded_at, submitted_at, text_answer").eq("student_id", user.id),
     publishedPosts().then((all) => ({ data: all.filter((p) => p.kind === "news") })),
     supabase.from("pig_pens").select("pig_name, kg, streak, talks").eq("student_id", user.id).maybeSingle(),
     supabase.from("writing_attempts").select("id, task, prompt_id, overall, created_at").eq("user_id", user.id).order("created_at", { ascending: false }).limit(3),
@@ -111,8 +112,18 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
 
   const all = assignments ?? [];
   const now = Date.now();
-  const todo = all.filter((a) => !subBy.has(a.id));
+  // Course homework is set for the whole course at once: count only what is due within 8 days (or handed in).
+  const current = all.filter((a) => subBy.has(a.id) || !a.due_at || new Date(a.due_at).getTime() <= now + 8 * 86_400_000);
+  // A course-homework unit is handed in at its first checked exercise; it stays on "To do" until every exercise is done.
+  const inProgress = (a: (typeof all)[number]) => {
+    const s = subBy.get(a.id);
+    if (!s || s.graded_at || a.ielts_kind !== "lesson" || !isPlanTask(a.instructions)) return null;
+    const m = /Exercises checked: (\d+) of (\d+)/.exec(String(s.text_answer ?? ""));
+    return m && !/\(all done\)/.test(String(s.text_answer ?? "")) ? `${m[1]} of ${m[2]} exercises done` : null;
+  };
+  const todo = all.filter((a) => !subBy.has(a.id) || inProgress(a));
   const done = all.length - todo.length;
+  const homeworkToday = all.map((a) => ({ a, line: todayLine(a.instructions) })).filter((t): t is { a: typeof t.a; line: string } => !!t.line);
   const graded = all
     .filter((a) => subBy.get(a.id)?.score != null)
     .map((a) => ({ a, s: subBy.get(a.id)!, pct: Math.round((Number(subBy.get(a.id)!.score) / Number(a.max_score)) * 100) }))
@@ -146,10 +157,10 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
 
   // Handed-in tasks, newest first, for "My tasks" at the top of the dashboard.
   const handedIn = all
-    .filter((a) => subBy.has(a.id))
+    .filter((a) => subBy.has(a.id) && !inProgress(a))
     .map((a) => ({ a, s: subBy.get(a.id)! }))
     .sort((x, y) => String(y.s.graded_at ?? y.s.submitted_at).localeCompare(String(x.s.graded_at ?? x.s.submitted_at)));
-  const waiting = handedIn.filter((h) => !h.s.graded_at).length;
+  const waiting = handedIn.filter((h) => !h.s.graded_at && h.a.ielts_kind !== "lesson").length;
   const feedbackCount = handedIn.filter((h) => h.s.graded_at).length;
 
   // "Today": a lesson to study (not started yet, at the student's level if known).
@@ -200,11 +211,21 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 <h2 className="h2 mt-1 text-3xl">My tasks</h2>
               </div>
               <span className="text-sm font-bold text-mute">
-                {done}/{all.length} handed in{waiting ? ` · ${waiting} waiting for marking` : ""}
+                {done}/{current.length} handed in{all.length > current.length ? ` · ${all.length - current.length} set for later weeks` : ""}{waiting ? ` · ${waiting} waiting for marking` : ""}
               </span>
             </div>
             <div className="mt-5 grid gap-6 lg:grid-cols-[1.3fr_1fr] [&>*]:min-w-0">
               <div>
+                {homeworkToday.length > 0 && (
+                  <div className="mb-4 rounded-2xl border-2 border-ink bg-lime-300 p-4" data-homework-today>
+                    <p className="text-xs font-extrabold tracking-[0.12em] uppercase">Today&apos;s homework</p>
+                    {homeworkToday.map(({ a, line }) => (
+                      <Link key={a.id} href={`/student/assignments/${a.id}`} className="mt-1 block leading-6 hover:underline">
+                        <b>{a.title.replace(/^Weeks? [\d–]+ · /, "")}:</b> {line}
+                      </Link>
+                    ))}
+                  </div>
+                )}
                 <h3 className="text-xs font-extrabold tracking-[0.12em] text-mute uppercase">To do</h3>
                 <ul className="mt-2 space-y-2">
                   {todo.slice(0, 5).map((a) => {
@@ -217,7 +238,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                           </span>
                           <span className="min-w-0 flex-1">
                             <span className="block truncate font-bold">{a.title}</span>
-                            <span className="block text-sm text-mute">{a.due_at ? `Deadline ${fmtDate(a.due_at)}` : "No deadline"}</span>
+                            <span className="block text-sm text-mute">{a.due_at ? `Deadline ${fmtDate(a.due_at)}` : "No deadline"}{inProgress(a) ? ` · ${inProgress(a)}` : ""}</span>
                           </span>
                           {a.due_at && (
                             <span className={`badge shrink-0 ${late ? "bg-rose-100 text-rose-500" : "bg-butter-300"}`}>{late ? `Late · ${relTime(a.due_at)}` : `Due ${relTime(a.due_at)}`}</span>
@@ -241,7 +262,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                         <span className="flex items-center justify-between gap-2">
                           <span className="truncate text-sm font-bold">{a.title}</span>
                           <span className={`badge shrink-0 ${s.graded_at ? "bg-lime-300 text-ink" : "bg-white text-ink"}`}>
-                            {s.graded_at ? (s.score != null ? `${s.score}/${a.max_score}` : "Marked") : "Waiting for marking"}
+                            {s.graded_at ? (s.score != null ? `${s.score}/${a.max_score}` : "Marked") : a.ielts_kind === "lesson" && s.score != null ? `Auto-marked ${s.score}/${a.max_score}` : "Waiting for marking"}
                           </span>
                         </span>
                         {s.feedback && <span className="mt-1 line-clamp-2 block text-sm leading-6 text-ink-2">{s.feedback}</span>}

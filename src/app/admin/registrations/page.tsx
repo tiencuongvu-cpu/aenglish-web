@@ -5,6 +5,8 @@ import { requireRole } from "@/lib/auth";
 import { vnd } from "@/lib/course/catalogue";
 import { getPricing } from "@/lib/course/pricing-server";
 import { relTime } from "@/lib/format";
+import { latestPlacements, placementLine } from "@/lib/placement/store";
+import { resultHref } from "@/lib/placement/types";
 import { isRegistration, REG_STATUS_LABEL, registrationPrice, type RegStatus } from "@/lib/registrations";
 import { setRegistrationStatus } from "../registration-actions";
 
@@ -38,6 +40,10 @@ export default async function Registrations() {
   const placedNames = new Map<string, string>();
   const placedIds = [...new Set(regs.map((r) => r.placed_student).filter(Boolean))] as string[];
   if (placedIds.length) for (const p of ((await supabase.from("profiles").select("id, full_name").in("id", placedIds)).data ?? [])) placedNames.set(p.id as string, p.full_name as string);
+  // The newest level check of the account each registration belongs to (placed, or the one match found).
+  const whoFor = (r: (typeof regs)[number]) => r.placed_student ?? (matches.get(r.id)?.length === 1 ? matches.get(r.id)![0].id : null);
+  const checkIds = [...new Set(regs.map(whoFor).filter(Boolean))] as string[];
+  const checks = await latestPlacements(supabase, checkIds);
   const due = dueDefault();
 
   return (
@@ -83,6 +89,12 @@ export default async function Registrations() {
                 <div><dt className="inline font-bold">Price: </dt><dd className="inline">{price.early ? <><s className="text-mute">{vnd(price.list)}</s> {vnd(price.amount)} ({price.pct}% early-bird)</> : vnd(price.list)}</dd></div>
                 {d.age && <div><dt className="inline font-bold">Age: </dt><dd className="inline">{String(d.age)}</dd></div>}
                 {d.level && <div><dt className="inline font-bold">Level now: </dt><dd className="inline">{String(d.level)}</dd></div>}
+                {(() => {
+                  const c = checks.get(whoFor(r) ?? "");
+                  return c ? (
+                    <div className="sm:col-span-2" data-reg-check><dt className="inline font-bold">Level check: </dt><dd className="inline"><Link href={resultHref(c.id)} className="text-brand-700 hover:underline">{placementLine(c)}</Link> <span className="text-mute">({relTime(c.taken_at)})</span></dd></div>
+                  ) : null;
+                })()}
                 {d.times && <div className="sm:col-span-2"><dt className="inline font-bold">Best times: </dt><dd className="inline">{String(d.times)}</dd></div>}
               </dl>
               {r.body && <p className="text-sm leading-6 whitespace-pre-wrap text-mute">{r.body}</p>}

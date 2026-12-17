@@ -5,6 +5,8 @@
  */
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { placementLine, placementsOf } from "@/lib/placement/store";
+import { resultHref } from "@/lib/placement/types";
 import AppHeader from "@/components/AppHeader";
 import { LogoMark } from "@/components/Logo";
 import PrintButton from "@/components/PrintButton";
@@ -47,7 +49,7 @@ export default async function RecordPage({ searchParams }: { searchParams: Promi
   const [{ data: classRows }, { data: lessons }, { data: checks }, { data: tests }, { data: writing }, { data: speaking }, { data: subs }, { data: att }, { data: notes }, stats] = await Promise.all([
     supabase.from("class_members").select("classes(id, name, level)").eq("student_id", sid),
     supabase.from("lesson_results").select("slug, score, total, done_parts, all_parts, updated_at").eq("student_id", sid),
-    supabase.from("level_checks").select("*").eq("student_id", sid).order("taken_at", { ascending: false }).limit(6),
+    placementsOf(supabase, sid, 6).then((data) => ({ data })),
     supabase.from("test_attempts").select("skill, band, created_at").eq("user_id", sid).order("created_at", { ascending: false }).limit(60),
     supabase.from("writing_attempts").select("task, overall, created_at").eq("user_id", sid).order("created_at", { ascending: false }).limit(60),
     supabase.from("speaking_attempts").select("overall, created_at").eq("user_id", sid).order("created_at", { ascending: false }).limit(60),
@@ -141,8 +143,7 @@ export default async function RecordPage({ searchParams }: { searchParams: Promi
               <ul className="space-y-1">
                 {(checks ?? []).map((c, i) => (
                   <li key={i}>
-                    {day(c.taken_at)}: {c.kind === "ielts" ? `IELTS check, Band ${c.band ?? "?"}` : `General English, level ${c.level}`} ({c.score}/{c.total})
-                    {c.course ? ` · suggested course: ${c.course}` : ""}
+                    {day(c.taken_at)}: <Link href={resultHref(c.id)} className="hover:underline">{placementLine(c)}</Link> ({c.score}/{c.total})
                   </li>
                 ))}
               </ul>

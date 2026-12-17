@@ -1,7 +1,8 @@
+import { latestPlacement, placementLine } from "@/lib/placement/store";
 import { notFound } from "next/navigation";
 import { monthFacts, monthName, vnMonth, type MonthFacts } from "@/lib/parent-report";
 import { createAdminClient } from "@/lib/supabase/server";
-import { firstName } from "@/lib/format";
+import { firstName, fmtDate } from "@/lib/format";
 import HowToUse from "@/components/HowToUse";
 import ParentNoticeSwitch from "@/components/ParentNoticeSwitch";
 import StudentFees from "@/components/fees/StudentFees";
@@ -72,6 +73,7 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
     db.from("fee_records").select("*").eq("student_id", sid).order("created_at", { ascending: false }).limit(50),
     getSettings(),
   ]);
+  const check = await latestPlacement(db, sid);
   // Fee notices (update 017): the same bills the student sees on their dashboard. Empty if fees are not switched on.
   const bills = feeRes.error ? [] : ((feeRes.data ?? []) as Bill[]);
   const { data: payRows } = bills.length ? await db.from("fee_payments").select("id, fee_id, amount, paid_on, method, note").in("fee_id", bills.map((x) => x.id)) : { data: [] };
@@ -106,6 +108,11 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
           {classes.length > 0 && (
             <p className="mt-2 text-ink-2">
               {classes.map((c) => `${c.name}${c.course && courseOfLevel(c.course) ? `: ${courseOfLevel(c.course)!.name}` : ` (${c.level})`}`).join(" · ")}
+            </p>
+          )}
+          {check && (
+            <p className="mt-1 text-sm text-mute" data-parent-check>
+              Latest level check ({fmtDate(check.taken_at)}): <b className="text-ink">{placementLine(check)}</b>
             </p>
           )}
         </header>

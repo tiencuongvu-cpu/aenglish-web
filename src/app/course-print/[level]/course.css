@@ -125,3 +125,24 @@
 .cb-ref-index-group { break-inside: avoid-column; margin-bottom: 3mm; }
 .cb-ref-index-letter { font-weight: 800; font-size: 11pt; margin: 0 0 1mm !important; }
 .cb-ref-index-row { margin: 0 0 0.6mm !important; }
+
+/* Homework book (course-print/[level]?book=homework) */
+.wb-day { margin: 5mm 0 2.5mm; border-top: 2px solid var(--ink); padding-top: 1.6mm; break-after: avoid; page-break-after: avoid; }
+.wb-day-head { display: block; font-weight: 800; }
+.wb-day-head > * { margin-right: 2.5mm; }
+.wb-day-when { font-size: 7pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mute); }
+.wb-day-title { font-size: 11pt; color: var(--ink); }
+.wb-day-min { float: right; margin-right: 0; font-size: 7.5pt; color: var(--brand); }
+.wb-day-tasks { margin: 1mm 0 0 7mm; font-size: 8.5pt; }
+.wb-day-online { margin: 0.8mm 0 0 7mm; font-size: 7pt; color: var(--mute); }
+.wb-tick { display: inline-block; width: 3.6mm; height: 3.6mm; border: 1.4px solid var(--ink); border-radius: 0.7mm; background: #fff; vertical-align: -0.6mm; }
+.wb-lines { margin: 1.5mm 0 3mm; }
+.wb-lines .cb-write { height: 7mm; }
+.wb-note { font-size: 7.5pt; color: var(--mute); margin: 1.5mm 0 0; }
+.wb-plan td:nth-child(4) { text-align: right; white-space: nowrap; }
+.wb-plan tbody th { width: 8%; }
+.wb-plan td:last-child { width: 8%; text-align: center; }
+.wb-plan-day { display: block; }
+.wb-plan tr { break-inside: avoid; }
+.wb-self td { height: 12mm; border: 1px solid var(--line); }
+.wb-self th { width: 26%; }

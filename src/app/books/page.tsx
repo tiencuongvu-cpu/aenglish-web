@@ -36,7 +36,7 @@ function Status({ written, total }: { written: number; total: number }) {
 }
 
 /** "Read online" and "Download PDF" side by side, for every book on this page. */
-function BookActions({ read, readLabel = "Read online", readNote, pdf, pdfNote, practice, practiceLabel = "Learn and practise" }: { read: string; readLabel?: string; readNote?: string; pdf: string | null; pdfNote?: string | null; practice?: string; practiceLabel?: string }) {
+function BookActions({ read, readLabel = "Read online", readNote, pdf, pdfNote, homework, practice, practiceLabel = "Learn and practise" }: { read: string; readLabel?: string; readNote?: string; pdf: string | null; pdfNote?: string | null; homework?: string; practice?: string; practiceLabel?: string }) {
   return (
     <div className="mt-auto pt-6">
       <div className="flex flex-wrap gap-2">
@@ -53,6 +53,14 @@ function BookActions({ read, readLabel = "Read online", readNote, pdf, pdfNote, 
           </span>
         )}
       </div>
+      {homework && (
+        <p className="mt-3 text-sm">
+          <a href={homework} className="font-semibold text-brand-600 underline" download data-homework-book>
+            Homework book (PDF)
+          </a>
+          <span className="text-mute">: every homework day, with its exercises and the answers</span>
+        </p>
+      )}
       {practice && (
         <p className="mt-3 text-sm">
           <Link href={practice} className="font-semibold text-brand-600 underline">
@@ -186,7 +194,7 @@ export default async function BooksPage() {
               <Link href="/course" className="font-semibold text-brand-600 underline">
                 Core English course
               </Link>
-              : 12 units, reviews and tests, with answers.
+              : 12 units, reviews and tests, with answers, and a homework book with every homework day of the course.
             </p>
             <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {COURSE_FRAMEWORK.map((l) => {
@@ -201,7 +209,7 @@ export default async function BooksPage() {
                       {l.code} {l.name}
                     </h3>
                     <p className="mt-1 text-[15px] text-ink-2">{l.aim}</p>
-                    <BookActions read={`/books/core-${lv}`} pdf={`/course/${lv}/book`} practice={`/course/${lv}`} practiceLabel={`Learn ${l.code} online`} />
+                    <BookActions read={`/books/core-${lv}`} pdf={`/course/${lv}/book`} homework={`/course/${lv}/book?part=homework`} practice={`/course/${lv}`} practiceLabel={`Learn ${l.code} online`} />
                   </article>
                 );
               })}
@@ -235,7 +243,7 @@ export default async function BooksPage() {
             <Link href="/courses#ielts" className="font-semibold text-brand-600 underline">
               Academic IELTS course
             </Link>
-            : 12 units with all four papers in every unit, two reviews and an end-of-course test, with answers. They point to the chapters of the Academic IELTS books above.
+            : 12 units with all four papers in every unit, two reviews and an end-of-course test, with answers, and a homework book for each. They point to the chapters of the Academic IELTS books above.
           </p>
           <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {IELTS_FRAMEWORK.map((l) => {
@@ -249,7 +257,7 @@ export default async function BooksPage() {
                   </div>
                   <h3 className="mt-3 font-display text-xl font-extrabold">Academic IELTS {l.name}</h3>
                   <p className="mt-1 text-[15px] text-ink-2">{l.aim}</p>
-                  <BookActions read={coreBookHref(l.code)} pdf={`/course/${lv}/book`} practice={`/course/${lv}`} practiceLabel="Learn the course online" />
+                  <BookActions read={coreBookHref(l.code)} pdf={`/course/${lv}/book`} homework={`/course/${lv}/book?part=homework`} practice={`/course/${lv}`} practiceLabel="Learn the course online" />
                   {c && (
                     <Link href={introHref(c)} className="mt-2 text-sm font-semibold text-brand-600 underline">
                       Programme and price

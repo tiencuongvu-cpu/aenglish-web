@@ -49,7 +49,7 @@ const PageRef = ({ id }: { id: string }) => (
 const isIeltsBook = (level: string) => level.startsWith("I");
 const IELTS_STEPS = ["I5", "I7", "I8"];
 
-function Cover({ level }: { level: string }) {
+export function Cover({ level, homework = false }: { level: string; homework?: boolean }) {
   const L = planOf(level)!;
   const ielts = isIeltsBook(level);
   const steps = ielts ? IELTS_STEPS : ["A1", "A2", "B1", "B2", "C1", "C2"];
@@ -63,6 +63,7 @@ function Cover({ level }: { level: string }) {
       <div className="bk-cover-main">
         <p className="bk-cover-kicker">
           {ielts ? `Academic IELTS · IELTS ${L.ielts}` : `Core English · CEFR ${L.code} · IELTS ${L.ielts}`}
+          {homework ? " · Homework book" : ""}
         </p>
         {ielts ? (
           <p className="bk-cover-title">
@@ -77,13 +78,27 @@ function Cover({ level }: { level: string }) {
             <span>{L.name}</span>
           </p>
         )}
-        <p className="bk-cover-sub">{L.aim}</p>
+        <p className="bk-cover-sub">{homework ? "Every homework day of the course, with its exercises, space to write and the answer key." : L.aim}</p>
         <ul className="bk-cover-facts">
-          <li>
-            <strong>12</strong> units
-            <br />2 reviews and a test
-          </li>
-          {ielts ? (
+          {homework ? (
+            <li>
+              <strong>{ielts ? 15 : 27}</strong> weeks
+              <br />
+              day by day
+            </li>
+          ) : (
+            <li>
+              <strong>12</strong> units
+              <br />2 reviews and a test
+            </li>
+          )}
+          {homework ? (
+            <li>
+              <strong>Answers</strong>
+              <br />
+              at the back
+            </li>
+          ) : ielts ? (
             <li>
               <strong>4</strong> papers
               <br />

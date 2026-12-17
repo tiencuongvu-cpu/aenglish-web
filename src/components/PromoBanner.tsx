@@ -89,12 +89,15 @@ function ScoreCard() {
 export default function PromoBanner({ promo, stats, preview = false }: { promo: Promo; stats?: PromoStats; preview?: boolean }) {
   const t = THEMES[promo.theme] ?? THEMES.blue;
   const points = (promo.points ?? []).map((p) => p.trim()).filter(Boolean).slice(0, 4);
-  const statRows: [number, string][] = stats
+  // Mock tests show no number (Vu, 17 Dec 2026): new ones keep being added.
+  const statRows: [string, string][] = stats
     ? ([
         [stats.reading, stats.reading === 1 ? "Reading test" : "Reading tests"],
         [stats.listening, stats.listening === 1 ? "Listening test" : "Listening tests"],
-        [stats.mock, stats.mock === 1 ? "Full mock test" : "Full mock tests"],
-      ] as [number, string][]).filter(([n]) => n > 0)
+        [stats.mock, "Full mock tests"],
+      ] as [number, string][])
+        .filter(([n]) => n > 0)
+        .map(([n, l]) => [l === "Full mock tests" ? "Many" : String(n), l])
     : [];
   const Cta = preview ? "span" : Link;
 

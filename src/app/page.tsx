@@ -354,7 +354,7 @@ export default async function Home() {
                 {c.mock > 0 && (
                   <div className="card-pop mt-8 flex flex-col gap-4 bg-butter-100 p-6 sm:flex-row sm:items-center sm:justify-between">
                     <p className="text-lg font-semibold">
-                      {c.mock} full mock tests of all four skills, each ending with an Aenglish Predicted Score Report: a band for every skill, your overall band and what to work on next.
+                      Full mock tests of all four skills, with new ones added over time. Each ends with an Aenglish Predicted Score Report: a band for every skill, your overall band and what to work on next.
                     </p>
                     <Link href="/tests" className="btn shrink-0">Try a mock test</Link>
                   </div>

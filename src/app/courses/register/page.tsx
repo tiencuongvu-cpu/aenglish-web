@@ -6,7 +6,7 @@ import { COURSES, SERIES_NAME, vnd } from "@/lib/course/catalogue";
 import { listPrice, offerLabel, offerOpen, offerPrice } from "@/lib/course/pricing";
 import { getPricing } from "@/lib/course/pricing-server";
 
-export const metadata = { title: "Register for a course", description: "Register for an Aenglish Core English or Academic IELTS course. We confirm your place, class times and fee by email within a day." };
+export const metadata = { title: "Register for a course", description: "Register for an Aenglish Core English or Academic IELTS course. We confirm your place, class times and fee by email within one working day." };
 export const dynamic = "force-dynamic";
 
 export default async function RegisterPage({ searchParams }: { searchParams: Promise<{ course?: string }> }) {
@@ -33,7 +33,7 @@ export default async function RegisterPage({ searchParams }: { searchParams: Pro
             <ol className="space-y-3">
               {[
                 ["Send this form", "It takes one minute."],
-                ["We email you within a day", "to confirm your place, the class times and the fee."],
+                ["We email you within one working day", "to confirm your place, the class times and the fee."],
                 ["Your course opens", "once your place is confirmed: you get a class code and the units appear on your dashboard."],
               ].map(([a, b], i) => (
                 <li key={a} className="flex gap-4 rounded-2xl border border-line bg-white p-4">

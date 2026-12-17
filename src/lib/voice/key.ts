@@ -3,6 +3,14 @@
  * text (spaces tidied, markdown marks removed) and the accent. scripts/audio/render_voice.py computes the
  * same key in Python, so keep the two in step.
  */
+/**
+ * The site's ONE voice (Vu's rule, 17 Dec 2026): the voice and speed of the Aenglish TV 60-second intro.
+ * Kokoro "bf_emma" (British English) recorded at speed 0.85 with scripts/audio/pronounce.py, played back
+ * at normal speed (1.0). Every new recording uses it (render_voice.py, build-intro.py); every player
+ * defaults to it (Speak.tsx). Only a button the learner picks as "Slow" plays it slower.
+ */
+export const SITE_VOICE = { accent: "en-GB", kokoroVoice: "bf_emma", kokoroSpeed: 0.85, playback: 1 } as const;
+
 export function voiceText(text: string) {
   return text.replace(/[*_#>`]/g, "").replace(/\s+/g, " ").trim();
 }

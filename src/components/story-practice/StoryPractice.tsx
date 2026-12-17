@@ -110,9 +110,9 @@ function PlayButtons({ sentence, slowLabel = "Slower" }: { sentence: string; slo
   const play = (rate: number) => setPlaying(speak(sentence, { rate, accent: ACCENT, onEnd: () => alive.current && setPlaying(null) }) ? rate : null);
   return (
     <div className="flex flex-wrap gap-2">
-      <button type="button" className="btn btn-lime min-h-10 px-4" onClick={() => play(0.9)} aria-pressed={playing === 0.9}>
+      <button type="button" className="btn btn-lime min-h-10 px-4" onClick={() => play(1)} aria-pressed={playing === 1}>
         <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5-13-7.5Z" /></svg>
-        {playing === 0.9 ? "Playing…" : "Play"}
+        {playing === 1 ? "Playing…" : "Play"}
       </button>
       <button type="button" className="btn-ghost min-h-10 px-4" onClick={() => play(0.65)} aria-pressed={playing === 0.65}>
         {playing === 0.65 ? "Playing…" : slowLabel}

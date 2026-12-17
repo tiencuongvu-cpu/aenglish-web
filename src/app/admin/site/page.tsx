@@ -16,7 +16,7 @@ const SECTIONS: [keyof Settings, string, string, string][] = [
   ["faq", "Questions and answers", "The “Good to know” questions at the bottom of the home page.", "/#faq"],
   ["levels", "Courses", "The four levels on the home page and the Courses page.", "/courses"],
   ["loop", "How a week works", "The five steps on the dark band of the home page.", "/"],
-  ["levelTest", "Level check questions", "The 5-minute quick guess (the English and IELTS level checks use the course reviews). The result depends on the share of right answers.", "/level-test/quick"],
+  ["levelTest", "Level check questions", "The quick level guess (the English and IELTS level checks use the course reviews). The result depends on the share of right answers.", "/level-test/quick"],
   ["tv", "Aenglish TV", "The floating screen on the home page: the 60-second intro and your YouTube videos.", "/"],
   ["fees", "Fee notices", "How students and parents pay. It shows under every fee notice on the student dashboard.", "/student#fees"],
   ["contact", "Contact details", "Email and opening hours on the Contact page.", "/contact"],

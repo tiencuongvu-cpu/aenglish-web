@@ -173,7 +173,7 @@ async function Lessons({ db, id, you, base, open }: { db: Db; id: string; you: b
   const post = openRow ? await findLessonPost(openRow.slug) : null;
   return (
     <section className="card">
-      <h2 className="h2 text-2xl">Lessons</h2>
+      <h2 className="h2 text-2xl">News Lessons</h2>
       <p className="mt-1 text-sm text-mute">Open a lesson to see every answer next to the right one. Answers are kept from {KEPT_SINCE}; older tries show the score only.</p>
       <ul className="mt-3 divide-y divide-line">
         {rows.map((r) => {

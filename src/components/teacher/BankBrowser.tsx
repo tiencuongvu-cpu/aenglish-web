@@ -11,7 +11,7 @@ type Cls = { id: string; name: string; level: string };
 const TYPES: [BankItem["type"] | "all", string][] = [
   ["all", "Everything"],
   ["course", "Course units"],
-  ["lesson", "Library lessons"],
+  ["lesson", "News Lessons"],
   ["task1", "Writing Task 1"],
   ["task2", "Writing Task 2"],
   ["speaking", "Speaking"],

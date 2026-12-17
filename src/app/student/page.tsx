@@ -218,7 +218,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   ? todo.length
                     ? `You have ${todo.length} task${todo.length > 1 ? "s" : ""} to do.${streak > 1 ? ` ${streak} weeks in a row of handing in work!` : ""}`
                     : "You're all caught up with your class work."
-                  : <>{forYou.newCount > 0 && <><Link href="/student#new-lessons" className="font-bold text-brand-600 underline">{forYou.newCount} new free lesson{forYou.newCount > 1 ? "s" : ""}</Link> waiting for you. </>}{waitingApproval ? "Welcome! Free lessons, the level check and Aenglish points are open to you now." : <>You&apos;re a free learner: every lesson, IELTS practice and game is open to you. Got a class code from a teacher? <Link href="/student#join" className="font-bold text-brand-600 underline">Join a class</Link>.</>}</>}
+                  : <>{forYou.newCount > 0 && <><Link href="/student#new-lessons" className="font-bold text-brand-600 underline">{forYou.newCount} new News Lesson{forYou.newCount > 1 ? "s" : ""}</Link> waiting for you. </>}{waitingApproval ? "Welcome! News Lessons, the level check and Aenglish points are open to you now." : <>You&apos;re a free learner: every lesson, IELTS practice and game is open to you. Got a class code from a teacher? <Link href="/student#join" className="font-bold text-brand-600 underline">Join a class</Link>.</>}</>}
               </p>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -235,7 +235,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
           <section className="rounded-3xl border-2 border-ink bg-butter-100 p-5 sm:p-6" data-waiting-approval>
             <p className="font-display text-xl font-bold">Your sign-up is with Aenglish for approval</p>
             <p className="mt-1 text-sm text-ink-2">
-              While you wait, study the free lessons below (they count for Aenglish points) and take the level check, so your teacher can put you in the right class.
+              While you wait, study the News Lessons below (they count for Aenglish points) and take the level check, so your teacher can put you in the right class.
               Classes, teacher marking, Writing and Speaking marking and the courses open once your account is approved. We&apos;ll email you.
             </p>
             <div className="mt-3 flex flex-wrap gap-2">
@@ -300,7 +300,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   </li>
                   <li className="rounded-2xl border border-line bg-white p-4">
                     <p className="text-xs font-extrabold text-mute uppercase">2 · Practise for free</p>
-                    <p className="mt-1 font-bold">News lessons, IELTS practice, tests and games</p>
+                    <p className="mt-1 font-bold">News Lessons, IELTS practice, tests and games</p>
                     <Link href="/student?tab=practice" className="mt-2 inline-block text-sm font-bold text-brand-600 hover:underline">Open Practice →</Link>
                   </li>
                   <li className="rounded-2xl border border-line bg-white p-4">

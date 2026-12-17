@@ -17,7 +17,7 @@ export type Post = {
 export const HELLO_SLUG = "hello-from-an-vu";
 
 export const KIND_LABEL: Record<Post["kind"], string> = {
-  news: "English from the News",
+  news: "News Lessons",
   blog: "Study Tips",
   shoutout: "Hall of Fame",
 };

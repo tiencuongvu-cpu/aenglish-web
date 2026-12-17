@@ -133,7 +133,7 @@ export default async function RecordPage({ searchParams }: { searchParams: Promi
                 ))}
               </ul>
             )}
-            {otherLessons.length > 0 && <p className="mt-2 text-mute">Also {otherLessons.length} free lesson{otherLessons.length === 1 ? "" : "s"} done in the Library.</p>}
+            {otherLessons.length > 0 && <p className="mt-2 text-mute">Also {otherLessons.length} News Lesson{otherLessons.length === 1 ? "" : "s"} done in the Library.</p>}
           </Box>
 
           <Box title="Level checks">

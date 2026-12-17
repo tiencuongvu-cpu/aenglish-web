@@ -33,7 +33,7 @@ export default function PostEditor({ isAdmin }: { isAdmin: boolean }) {
         <label className="label" htmlFor="kind">Type</label>
         <select className="input" id="kind" name="kind" value={kind} onChange={(e) => setKind(e.target.value)}>
           <option value="shoutout">Hall of Fame shout-out</option>
-          <option value="news">English from the News</option>
+          <option value="news">News Lesson</option>
           <option value="blog">Study tip</option>
         </select>
       </div>

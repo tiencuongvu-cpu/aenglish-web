@@ -9,10 +9,10 @@ const ROLE_LABEL: Record<Role, string> = { admin: "Admin", teacher: "Teacher", s
 export default function AppHeader({ name, role }: { name: string; role: Role }) {
   const links: [string, string][] =
     role === "student"
-      ? [["/student", "My dashboard"], ["/student/work", "My work"], ["/library?type=news", "Lessons"], ["/ielts", "IELTS practice"], ["/books", "Books"], ["/level-test", "Level check"]]
+      ? [["/student", "My dashboard"], ["/student/work", "My work"], ["/library?type=news", "News Lessons"], ["/ielts", "IELTS practice"], ["/books", "Books"], ["/level-test", "Level check"]]
       : role === "admin"
         ? [["/admin", "Admin"], ["/teacher", "My classes"], ["/admin/posts", "Posts"], ["/ielts", "IELTS practice"], ["/books", "Books"], ["/", "View website"]]
-        : [["/teacher", "My classes"], ["/teacher/bank", "Bank"], ["/teacher/posts", "Posts"], ["/library", "Library"], ["/ielts", "IELTS practice"], ["/books", "Books"]];
+        : [["/teacher", "My classes"], ["/teacher/bank", "Bank"], ["/teacher/posts", "Posts"], ["/library", "News Lessons"], ["/ielts", "IELTS practice"], ["/books", "Books"]];
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur">
       <div className="container-x flex h-16 items-center justify-between gap-4">

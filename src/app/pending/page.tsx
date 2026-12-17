@@ -54,7 +54,7 @@ export default async function PendingPage() {
                 While you wait, take a <Link href="/level-test" className="font-bold text-brand-700 underline">level check</Link> (English A1 to C2, or IELTS): your teacher and cô An see the result and the course it recommends. The{" "}
               </>
             )}
-            <Link href="/library" className="font-bold text-brand-700 underline">free lessons</Link> and the{" "}
+            <Link href="/library" className="font-bold text-brand-700 underline">free News Lessons</Link> and the{" "}
             <Link href="/word-game" className="font-bold text-brand-700 underline">Word of the Week</Link> game are open to everyone.
             <LevelSync />
           </p>

@@ -32,7 +32,7 @@ export function NewForYou({ items }: { items: ReturnType<typeof newLessons>["lis
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <p className="eyebrow">New for you</p>
-          <h2 className="h2 mt-1 text-2xl">Free lessons waiting for you</h2>
+          <h2 className="h2 mt-1 text-2xl">News Lessons waiting for you</h2>
         </div>
         <Link href="/points" className="text-sm font-bold text-brand-600 hover:underline">How points work →</Link>
       </div>
@@ -65,7 +65,7 @@ export function CourseNudge({ level, lessonsDone, checked, pricing }: { level?: 
   return (
     <section className="rounded-3xl border-2 border-dashed border-line bg-white p-5 sm:p-6" data-course-nudge>
       <p className="text-sm font-bold text-mute">
-        {lessonsDone >= 3 ? `You have finished ${lessonsDone} free lessons. Well done!` : `Your level check says ${level}.`}
+        {lessonsDone >= 3 ? `You have finished ${lessonsDone} News Lessons. Well done!` : `Your level check says ${level}.`}
       </p>
       <p className="mt-1 font-display text-xl font-bold">
         {c ? `Ready for more? ${c.name} takes you further.` : "Ready for more? A full course takes you further."}

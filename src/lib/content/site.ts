@@ -80,7 +80,7 @@ export const FAQ = [
   },
   {
     q: "What is free, and what costs money?",
-    a: "Free for everyone: the weekly lessons, the IELTS lessons, the level check and the word game. A free account saves your progress and earns Aenglish points, and once we approve it you also get our books, the practice and mock tests, and AI marking for Writing and Speaking. Courses with a teacher cost {core} (Core English A1–C2) or {ielts} (Academic IELTS) per course.{offer}{points}",
+    a: "Free for everyone: the weekly News Lessons, the IELTS lessons, the level check and the word game. A free account saves your progress and earns Aenglish points, and once we approve it you also get our books, the practice and mock tests, and AI marking for Writing and Speaking. Courses with a teacher cost {core} (Core English A1–C2) or {ielts} (Academic IELTS) per course.{offer}{points}",
   },
   {
     q: "Can I study online?",
@@ -88,7 +88,7 @@ export const FAQ = [
   },
   {
     q: "I'm a teacher. Can I teach with Aenglish?",
-    a: "Yes! Apply on the Teach with us page. After the admin approves your profile you can create classes, set work, give feedback and use the lesson library.",
+    a: "Yes! Apply on the Teach with us page. After the admin approves your profile you can create classes, set work, give feedback and use the News Lessons.",
   },
 ] as const;
 

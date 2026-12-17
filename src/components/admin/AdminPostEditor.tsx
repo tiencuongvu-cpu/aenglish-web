@@ -36,7 +36,7 @@ const SNIPPETS: [string, string, string][] = [
 ];
 
 const KIND_HELP: Record<string, string> = {
-  news: "A weekly lesson from a news story: story, key words, quiz and speaking questions. It also becomes a topic in Pig Talk.",
+  news: "A News Lesson from a news story or IELTS topic: story, key words, quiz and speaking questions. It also becomes a topic in Pig Talk.",
   blog: "A short study tip or article for students.",
   shoutout: "A Hall of Fame note celebrating a student. Only with their (and their parents') permission.",
 };
@@ -81,7 +81,7 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
         <div className="sm:col-span-2">
           <label className="label" htmlFor="kind">Type</label>
           <select className="input" id="kind" name="kind" value={kind} onChange={(e) => setKind(e.target.value)}>
-            <option value="news">English from the News (lesson)</option>
+            <option value="news">News Lesson</option>
             <option value="blog">Study tip</option>
             <option value="shoutout">Hall of Fame note</option>
           </select>

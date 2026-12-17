@@ -139,7 +139,7 @@ async function replyDraft(ctx: Awaited<ReturnType<typeof writerCtx>>, req: Extra
   const facts = [
     `Courses: ${settings.levels.map((l) => `${l.code} ${l.name}`).join(", ")}.`,
     settings.contact.hours && `Opening hours: ${settings.contact.hours}.`,
-    `Free level check: ${SITE}/level-test. Free lessons: ${SITE}/library. Courses page: ${SITE}/courses.`,
+    `Free level check: ${SITE}/level-test. Free News Lessons: ${SITE}/library. Courses page: ${SITE}/courses.`,
   ]
     .filter(Boolean)
     .join(" ");
@@ -166,7 +166,7 @@ export async function aiPromo(brief: string, current: string): Promise<PromoResp
   const facts = [
     `Members (joining is free) can take full IELTS Academic practice tests online: ${c.reading} Reading tests, ${c.listening} Listening tests and many full mock tests (more are added over time, so never give a number for the mock tests).`,
     "Each Reading and Listening test has 40 questions and real exam timing; the band score appears the moment you finish; every answer is explained with the exact words from the passage or recording; results are saved on a progress dashboard.",
-    "Members also get the Academic IELTS books (Writing, Speaking, Vocabulary, Grammar, Listening, Reading) and two new English lessons every week, from A1 to C2.",
+    "Members also get the Academic IELTS books (Writing, Speaking, Vocabulary, Grammar, Listening, Reading) and two new News Lessons (English through today's news) every week, from A1 to C2.",
     priceFacts(await getPricing()),
   ].join(" ");
   try {

@@ -28,7 +28,7 @@ const STYLE: Record<CalItem["kind"], Record<CalItem["status"], string>> = {
   },
 };
 const STATUS_WORD: Record<CalItem["status"], string> = { live: "Live", scheduled: "Scheduled", draft: "Draft" };
-const SLOT_LABEL = { news: "Weekly news lesson", topic: "Topic lesson" };
+const SLOT_LABEL = { news: "News Lesson (news)", topic: "News Lesson (IELTS topic)" };
 
 const dayLabel = (date: string) => {
   const d = new Date(`${date}T00:00:00Z`);
@@ -89,12 +89,12 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
           <p className="eyebrow">Admin</p>
           <h1 className="h1 mt-2">Content calendar</h1>
           <p className="mt-2 max-w-2xl text-mute">
-            Every post on its day (Vietnam time). Mondays are for the weekly news lesson, Thursdays for the topic lesson. Click a post to open it.
+            Every post on its day (Vietnam time). Mondays are for the News Lesson on a news story, Thursdays for the News Lesson on an IELTS topic. Click a post to open it.
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
           <Link href="/admin/posts/generate" className="btn btn-accent">✨ Make a lesson with AI</Link>
-          <Link href="/admin/posts/new?kind=news" className="btn-ghost">+ News lesson</Link>
+          <Link href="/admin/posts/new?kind=news" className="btn-ghost">+ News Lesson</Link>
         </div>
       </div>
 
@@ -112,7 +112,7 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
         </div>
 
         <ul className="flex flex-wrap gap-2 text-xs font-semibold" aria-label="Key">
-          <li className="rounded-lg border-2 border-brand-600 bg-brand-100 px-2 py-0.5">News lesson · live</li>
+          <li className="rounded-lg border-2 border-brand-600 bg-brand-100 px-2 py-0.5">News Lesson · live</li>
           <li className="rounded-lg border-2 border-sky-700 bg-sky-100 px-2 py-0.5">Study tip</li>
           <li className="rounded-lg border-2 border-tang-600 bg-butter-300 px-2 py-0.5">Hall of Fame</li>
           <li className="rounded-lg border-2 border-brand-600 bg-white px-2 py-0.5">⏰ Scheduled (outline)</li>

@@ -62,13 +62,13 @@ export const WEEKLY_LOOP = [
   { n: "02", t: "Learn", d: "Key words with meanings and examples, plus one grammar point from the story.", c: "bg-sky-300" },
   { n: "03", t: "Check", d: "Quiz and IELTS Academic reading questions that mark themselves: True / False / Not Given, headings and gap fills.", c: "bg-butter-300" },
   { n: "04", t: "Speak & write", d: "Record your answer and write your task right on the website.", c: "bg-lilac-300" },
-  { n: "05", t: "Get feedback", d: "Your teacher marks your work. Your dashboard shows your strengths and next steps.", c: "bg-tang-400" },
+  { n: "05", t: "Get feedback", d: "Writing and speaking are marked at once, and on a course your teacher adds comments. Your dashboard shows your strengths and next steps.", c: "bg-tang-400" },
 ] as const;
 
 export const FAQ = [
   {
     q: "What level do I need to start?",
-    a: "Classes run at all six CEFR levels, from A1 (Beginner) to C2 (Proficiency). Not sure where you are? Take the free 5-minute level check and we will suggest a class.",
+    a: "Any level. Core English runs at all six CEFR levels, from A1 (Beginner) to C2 (Proficiency), and Academic IELTS has three courses: Band 5–7, Band 7–8 and Band 8+. Not sure where you are? Take the free 5-minute level check and we will suggest a course.",
   },
   {
     q: "Is Aenglish an official Cambridge or IELTS centre?",
@@ -76,15 +76,15 @@ export const FAQ = [
   },
   {
     q: "How does feedback work?",
-    a: "You submit your writing or a voice recording on the website. Your teacher gives you a score and personal comments, and your dashboard updates your skills, streak and points.",
+    a: "You hand in your writing or a voice recording on the website. The AI marks it at once against the IELTS band descriptors and explains each mark, and on our courses your teacher checks the mark and adds personal comments. Your dashboard then updates your scores, streak and points.",
   },
   {
-    q: "How much does it cost?",
-    a: "Our first pilot course is free. Fees for later courses will be announced on this website before enrolment opens.",
+    q: "What is free, and what costs money?",
+    a: "Free for everyone: the weekly lessons, the IELTS lessons, the level check and the word game. A free account saves your progress and earns Aenglish points, and once we approve it you also get our books, the practice and mock tests, and AI marking for Writing and Speaking. Courses with a teacher cost 3,000,000đ (Core English A1–C2) or 6,000,000đ (Academic IELTS) per course. Register by 31 December 2026 for 30% off, and use your Aenglish points for up to 20% more.",
   },
   {
     q: "Can I study online?",
-    a: "Yes. Lessons, materials, homework and feedback are all online, so you can study on your phone or laptop wherever you are.",
+    a: "Yes. Lessons, books, homework, tests and feedback are all online, so you can study on your phone or laptop wherever you are. Every book can also be downloaded as a PDF.",
   },
   {
     q: "I'm a teacher. Can I teach with Aenglish?",

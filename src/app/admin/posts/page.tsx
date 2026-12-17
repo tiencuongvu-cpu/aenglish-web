@@ -8,7 +8,8 @@ import { allPublishedPosts } from "@/lib/content/cache";
 import { fmtVnShort, isLive, isScheduled } from "@/lib/schedule";
 import { NEWS_2026 } from "@/lib/content/news-2026";
 import { PREVIOUS_VERSIONS } from "@/lib/content/news-2026-previous";
-import { deletePost, importNewsArchive, setPublished } from "../actions";
+import { deletePost, importNewsArchive, importStudyTips, setPublished } from "../actions";
+import { STUDY_TIPS } from "@/lib/content/tips";
 import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Posts & lessons" };
@@ -46,11 +47,13 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
   if (q.trim()) query = query.ilike("title", `%${q.trim().replace(/[%,()]/g, " ")}%`);
   // All at once, and without downloading every lesson's full text (about 700 KB) on each visit:
   // which archive lessons exist needs only their slugs; the texts of published ones are in the cache.
-  const [{ data }, { data: archiveRows }, published] = await Promise.all([
+  const [{ data }, { data: archiveRows }, published, { data: tipRows }] = await Promise.all([
     query,
     supabase.from("posts").select("slug").in("slug", NEWS_2026.map((l) => l.slug)),
     allPublishedPosts(),
+    supabase.from("posts").select("slug").in("slug", STUDY_TIPS.map((t) => t.slug)),
   ]);
+  const tipsMissing = STUDY_TIPS.length - (tipRows?.length ?? 0);
   const posts = (data ?? []) as unknown as Row[];
   const archiveSlugs = new Set(((archiveRows ?? []) as { slug: string }[]).map((r) => r.slug));
   const publishedBody = new Map(published.map((p) => [p.slug, p.body]));
@@ -80,6 +83,15 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
           <Link href="/admin/posts/new?kind=blog" className="btn-ghost">+ Study tip</Link>
         </div>
       </div>
+
+      {tipsMissing > 0 && (
+        <ActionForm action={importStudyTips} className="card flex flex-wrap items-center justify-between gap-4 border-sky-300 bg-sky-100">
+          <p className="text-ink-2">
+            <strong>Study tips:</strong> {tipsMissing} of {STUDY_TIPS.length} ready-made tips are not on the website yet. They cover Listening, Reading, Writing and Speaking, every Academic IELTS question type and all 9 courses. Tips already on the site are not changed.
+          </p>
+          <button className="btn btn-accent">Add the study tips</button>
+        </ActionForm>
+      )}
 
       {(archiveMissing > 0 || archiveOutdated > 0) && (
         <ActionForm action={importNewsArchive} className="card flex flex-wrap items-center justify-between gap-4 border-tang-400 bg-tang-100">

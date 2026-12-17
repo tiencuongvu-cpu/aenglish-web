@@ -4,12 +4,13 @@ import { saveMockPart } from "@/lib/ielts-tests/mock-store";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { speak, stopSpeaking } from "@/components/Speak";
+import { speak, speakParts, stopSpeaking } from "@/components/Speak";
 import { part2Intro, START_LONG_TURN } from "@/lib/speaking/examiner";
 import { useLongRecorder, type Recording } from "./useLongRecorder";
 import { uploadRecordings } from "@/lib/speaking/recordings";
 
-export type RoomStep = { part: 1 | 2 | 3; q: string; card?: { title: string; cue: string; points: string[]; explain: string } };
+/** lead: what the examiner says before the question (the opening, "Now, let's talk about…"). */
+export type RoomStep = { part: 1 | 2 | 3; q: string; lead?: string[]; card?: { title: string; cue: string; points: string[]; explain: string } };
 type Answer = { transcript: string; seconds: number; long_pauses: number; conf: number | null; typed: boolean; audioUrl: string | null };
 
 const LIMITS = { 1: { max: 60, silence: 6 }, 2: { max: 125, silence: 12 }, 3: { max: 120, silence: 8 } } as const;
@@ -59,7 +60,11 @@ export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentI
     if (!started) return;
     setTyping(false);
     setTyped("");
-    if (voiceOn) speak(step.card ? part2Intro(step.card.cue) : step.q);
+    if (voiceOn) {
+      const said = step.card ? part2Intro(step.card.cue) : step.q;
+      if (step.lead?.length) speakParts([...step.lead, said]);
+      else speak(said);
+    }
     top.current?.scrollIntoView({ behavior: "smooth", block: "start" });
     return () => stopSpeaking();
     // eslint-disable-next-line react-hooks/exhaustive-deps

@@ -12,7 +12,7 @@ import { SAMPLE_POSTS } from "../content/sample-posts";
 import { parseLesson, readingText } from "../lesson";
 import { splitSentences } from "../story-practice";
 import { PART1, PART2 } from "../speaking/index";
-import { EXAMINER_LINES, part2Intro } from "../speaking/examiner";
+import { EXAMINER_LINES, part2Intro, topicLead } from "../speaking/examiner";
 import { COURSE_UNITS, COURSE_CHECKS } from "../course/units";
 import { coursePost, unitSlug } from "../course/online";
 import { LANG_BOOKS } from "../academic-books";
@@ -69,6 +69,10 @@ export function voiceLines(): VoiceLine[] {
     (c.part3 ?? []).forEach(question);
   }
   for (const l of EXAMINER_LINES) add(l, "examiner");
+  for (const t of PART1) {
+    add(topicLead(t.title, true), "examiner");
+    add(topicLead(t.title), "examiner");
+  }
 
   // Lessons: every story sentence in both accents. "Listen to the story" plays them one after another
   // (British or American); "Listen & repeat" and dictation use the British ones. Key words: both accents.

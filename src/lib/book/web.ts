@@ -6,6 +6,8 @@
 import { COURSE_CHECKS, COURSE_UNITS } from "@/lib/course/units";
 import type { CourseCheck, CourseUnit, Level } from "@/lib/course/types";
 import { bookParts, type Chapter, type Part, type Unit } from "./build";
+import { courseOfLevel } from "@/lib/course/catalogue";
+import { planOf } from "@/lib/course/framework";
 
 export type VolBook = "writing" | "speaking";
 export const VOL_BOOKS: VolBook[] = ["writing", "speaking"];
@@ -45,11 +47,18 @@ export function volUnit(v: VolBook, chapterNo: number, code: string): { u: Unit;
   return { u: units[i], c: ref.c, p: ref.p, prev: units[i - 1], next: units[i + 1] };
 }
 
-/* ---------- Core English A1–C2 ---------- */
+/* ---------- Course books: Core English A1–C2 and Academic IELTS Band 5–7, 7–8, 8+ ---------- */
 
 export const CORE_LEVELS: Level[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
-export const coreSlug = (level: string) => `core-${level.toLowerCase()}`;
-export const coreLevelOf = (slug: string): Level | undefined => CORE_LEVELS.find((l) => coreSlug(l) === slug);
+export const BOOK_LEVELS: Level[] = [...CORE_LEVELS, "I5", "I7", "I8"];
+const isIelts = (level: string) => /^I[578]$/i.test(level);
+/** /books/core-b1, /books/ielts-band-7-8: an IELTS course book shares its course's slug. */
+export const coreSlug = (level: string) => (isIelts(level) ? (courseOfLevel(level)?.slug ?? `core-${level.toLowerCase()}`) : `core-${level.toLowerCase()}`);
+export const coreLevelOf = (slug: string): Level | undefined => BOOK_LEVELS.find((l) => coreSlug(l) === slug);
+/** "Core English B1", "Academic IELTS Band 7–8". */
+export const bookName = (level: string) => (isIelts(level) ? `Academic IELTS ${planOf(level)?.name ?? level}` : `Core English ${level.toUpperCase()}`);
+/** Where the series sits on the /books page. */
+export const bookShelf = (level: string) => (isIelts(level) ? "/books#ielts-courses" : "/books#core");
 
 export type CoreItem = { kind: "unit"; u: CourseUnit } | { kind: "check"; c: CourseCheck };
 /** Units and reviews in book order: units 1–6, Review 1, units 7–12, Review 2, the test. */
@@ -65,5 +74,5 @@ export function coreItems(level: Level): CoreItem[] {
 }
 export const coreItemCode = (it: CoreItem) => (it.kind === "unit" ? it.u.code : it.c.code);
 export const coreItemTitle = (it: CoreItem) => (it.kind === "unit" ? `Unit ${it.u.no} · ${it.u.title}` : it.c.title);
-export const coreItemHref = (code: string) => `/books/${coreSlug(code.slice(0, 2))}/${code.toLowerCase()}`;
+export const coreItemHref = (code: string) => `/books/${coreSlug(code.split("-")[0])}/${code.toLowerCase()}`;
 export const coreBookHref = (level: string) => `/books/${coreSlug(level)}`;

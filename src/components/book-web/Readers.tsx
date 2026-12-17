@@ -12,12 +12,16 @@ import { Part1Unit, Part2Unit, WritingUnit } from "@/components/book/units";
 import Check from "@/components/coursebook/Check";
 import { Back, HowToUse } from "@/components/coursebook/CourseBook";
 import Unit from "@/components/coursebook/Unit";
+import { GrammarKey, GrammarLevel, VocabLevel, WordIndex } from "@/components/coursebook/RefBooks";
+import { levelName, REF_INFO, REF_LEVELS, refHref, refPdf, unitsOf, type RefBook } from "@/lib/book/reference";
 import { BOOK_FILES, BOOK_INFO } from "@/lib/book/files";
 import { unitTitle, type Unit as BookUnit } from "@/lib/book/build";
-import { COURSE_FRAMEWORK } from "@/lib/course/framework";
+import { planOf } from "@/lib/course/framework";
 import { coursePath } from "@/lib/course/online";
 import type { Level } from "@/lib/course/types";
 import {
+  bookName,
+  bookShelf,
   coreBookHref,
   coreItemCode,
   coreItemHref,
@@ -240,31 +244,32 @@ export function VolAppendices({ v }: { v: VolBook }) {
 const corePdf = (level: Level) => `/course/${level.toLowerCase()}/book`;
 
 export function CoreContents({ level }: { level: Level }) {
-  const L = COURSE_FRAMEWORK.find((l) => l.code === level)!;
+  const L = planOf(level)!;
+  const ielts = level.startsWith("I");
   const items = coreItems(level);
   return (
     <Shell
       tabs={<CourseTabs active="books" level={level} />}
       crumbs={
         <>
-          <Link href="/books#core">Books</Link> › Core English {level}
+          <Link href={bookShelf(level)}>Books</Link> › {bookName(level)}
         </>
       }
-      actions={<Actions pdf={corePdf(level)} practice={`/course/${level.toLowerCase()}`} practiceLabel={`Learn ${level} online`} />}
+      actions={<Actions pdf={corePdf(level)} practice={`/course/${level.toLowerCase()}`} practiceLabel={level.startsWith("I") ? "Learn the course online" : `Learn ${level} online`} />}
       nav={
         <nav className="lb-web-nav">
-          <Link href="/books#core">← All books</Link>
+          <Link href={bookShelf(level)}>← All books</Link>
           {items[0] && <Link href={coreItemHref(coreItemCode(items[0]))}>Start: Unit 1 →</Link>}
         </nav>
       }
     >
       <section className="bk-sheet">
-        <p className="bk-eyebrow">Core English · read online</p>
+        <p className="bk-eyebrow">{ielts ? "Aenglish Academic IELTS" : "Core English"} · read online</p>
         <h1 className="bk-tp-title" style={{ marginTop: "3mm" }}>
-          Core English {level}
+          {bookName(level)}
         </h1>
         <p className="bk-tp-sub">
-          {L.name} · IELTS {L.ielts}. {L.aim}
+          {ielts ? `IELTS ${L.ielts}` : `${L.name} · IELTS ${L.ielts}`}. {L.aim}
         </p>
         <h2 className="bk-h3" style={{ marginTop: "8mm" }}>
           Contents
@@ -300,7 +305,7 @@ export function CoreContents({ level }: { level: Level }) {
         </div>
       </section>
       <section className="bk-sheet" id="intro">
-        <HowToUse />
+        <HowToUse ielts={ielts} />
       </section>
     </Shell>
   );
@@ -319,7 +324,7 @@ export function CoreItemPage({ level, code }: { level: Level; code: string }) {
       tabs={<CourseTabs active="books" level={level} />}
       crumbs={
         <>
-          <Link href="/books#core">Books</Link> › <Link href={coreBookHref(level)}>Core English {level}</Link> › {coreItemTitle(it)}
+          <Link href={bookShelf(level)}>Books</Link> › <Link href={coreBookHref(level)}>{bookName(level)}</Link> › {coreItemTitle(it)}
         </>
       }
       actions={<Actions pdf={corePdf(level)} practice={coursePath(c)} practiceLabel="Do this unit online" />}
@@ -342,10 +347,10 @@ export function CoreAnswers({ level }: { level: Level }) {
       tabs={<CourseTabs active="books" level={level} />}
       crumbs={
         <>
-          <Link href="/books#core">Books</Link> › <Link href={coreBookHref(level)}>Core English {level}</Link> › Audio scripts and answer key
+          <Link href={bookShelf(level)}>Books</Link> › <Link href={coreBookHref(level)}>{bookName(level)}</Link> › Audio scripts and answer key
         </>
       }
-      actions={<Actions pdf={corePdf(level)} practice={`/course/${level.toLowerCase()}`} practiceLabel={`Learn ${level} online`} />}
+      actions={<Actions pdf={corePdf(level)} practice={`/course/${level.toLowerCase()}`} practiceLabel={level.startsWith("I") ? "Learn the course online" : `Learn ${level} online`} />}
       nav={
         <nav className="lb-web-nav">
           <Link href={coreBookHref(level)}>← Contents</Link>
@@ -354,6 +359,96 @@ export function CoreAnswers({ level }: { level: Level }) {
     >
       <section className="bk-sheet">
         <Back units={items.flatMap((x) => (x.kind === "unit" ? [x.u] : []))} checks={items.flatMap((x) => (x.kind === "check" ? [x.c] : []))} />
+      </section>
+    </Shell>
+  );
+}
+
+/* ---------- Core English Grammar and Vocabulary A1–C2 ---------- */
+
+const refBack = (b: RefBook) => (b === "grammar" ? { part: "answers", label: "Answers to Check yourself" } : { part: "index", label: "Index of words A–Z" });
+
+export function RefContents({ b }: { b: RefBook }) {
+  const info = REF_INFO[b];
+  const back = refBack(b);
+  return (
+    <Shell
+      tabs={<CourseTabs active="books" />}
+      crumbs={
+        <>
+          <Link href="/books#core-reference">Books</Link> › {info.title}
+        </>
+      }
+      actions={<Actions pdf={refPdf(b)} practice="/course" practiceLabel="Learn Core English online" />}
+      nav={
+        <nav className="lb-web-nav">
+          <Link href="/books#core-reference">← All books</Link>
+          <Link href={refHref(b, "a1")}>Start: A1 →</Link>
+        </nav>
+      }
+    >
+      <section className="bk-sheet">
+        <p className="bk-eyebrow">Core English · read online</p>
+        <h1 className="bk-tp-title" style={{ marginTop: "3mm" }}>
+          {info.title}
+        </h1>
+        <p className="bk-tp-sub">{info.blurb}</p>
+        <h2 className="bk-h3" style={{ marginTop: "8mm" }}>
+          Contents
+        </h2>
+        <div className="lb-web-toc">
+          {REF_LEVELS.map((lv) => (
+            <div key={lv}>
+              <Link href={refHref(b, lv)}>
+                <span className="bk-finder-code">{lv}</span>
+                <span className="bk-toc-label" style={{ fontWeight: 800 }}>
+                  {levelName(lv)}
+                </span>
+              </Link>
+              <p className="bk-toc-sub" style={{ margin: "0 0 1mm 14mm" }}>
+                {unitsOf(lv)
+                  .map((u) => (b === "grammar" ? u.grammar.title : u.theme))
+                  .join(" · ")}
+              </p>
+            </div>
+          ))}
+          <Link href={refHref(b, back.part)}>
+            <span className="bk-finder-code">★</span>
+            <span className="bk-toc-label" style={{ fontWeight: 800 }}>
+              {back.label}
+            </span>
+          </Link>
+        </div>
+      </section>
+    </Shell>
+  );
+}
+
+export function RefPage({ b, part }: { b: RefBook; part: string }) {
+  const info = REF_INFO[b];
+  const back = refBack(b);
+  const lv = REF_LEVELS.find((l) => l.toLowerCase() === part);
+  const i = lv ? REF_LEVELS.indexOf(lv) : REF_LEVELS.length;
+  const prev = REF_LEVELS[i - 1];
+  const next = REF_LEVELS[i + 1];
+  return (
+    <Shell
+      tabs={<CourseTabs active="books" level={lv} />}
+      crumbs={
+        <>
+          <Link href="/books#core-reference">Books</Link> › <Link href={refHref(b)}>{info.title}</Link> › {lv ? `${lv} ${levelName(lv)}` : back.label}
+        </>
+      }
+      actions={<Actions pdf={refPdf(b)} practice={lv ? `/course/${lv.toLowerCase()}` : "/course"} practiceLabel={lv ? `Learn ${lv} online` : "Learn Core English online"} />}
+      nav={
+        <nav className="lb-web-nav">
+          {prev ? <Link href={refHref(b, prev)}>← {prev}</Link> : <Link href={refHref(b)}>← Contents</Link>}
+          {lv ? next ? <Link href={refHref(b, next)}>{next} →</Link> : <Link href={refHref(b, back.part)}>{back.label} →</Link> : <Link href={refHref(b)}>Contents →</Link>}
+        </nav>
+      }
+    >
+      <section className="bk-sheet">
+        {lv ? b === "grammar" ? <GrammarLevel level={lv} web /> : <VocabLevel level={lv} web /> : b === "grammar" ? <GrammarKey levels={REF_LEVELS} /> : <WordIndex web />}
       </section>
     </Shell>
   );

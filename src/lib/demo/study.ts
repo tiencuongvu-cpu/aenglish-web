@@ -7,14 +7,23 @@ import { NEWS_2026 } from "@/lib/content/news-2026";
 import { LEVEL_TEST } from "@/lib/content/site";
 import { parseLesson, sameAnswer } from "@/lib/lesson";
 import { countWords, writingPartsOf } from "@/lib/lesson-writing";
-import { exercisePoints, exercisesOfBody, type Exercise } from "@/lib/progress/study";
+import {
+  exercisePoints,
+  exercisesOfBody,
+  type Exercise,
+} from "@/lib/progress/study";
 import { FX_PROFILES } from "./fixtures";
 
 type Row = Record<string, unknown>;
 const DAY = 86400000;
-const vnDay = (offset: number) => new Date(Date.now() + 7 * 3600_000 + offset * DAY).toISOString().slice(0, 10);
-const at = (offset: number, hour = 12) => new Date(Date.parse(vnDay(offset) + "T00:00:00Z") - 7 * 3600_000 + hour * 3600_000).toISOString();
-const students = () => FX_PROFILES.filter((p) => p.role === "student" && p.status === "active");
+const vnDay = (offset: number) =>
+  new Date(Date.now() + 7 * 3600_000 + offset * DAY).toISOString().slice(0, 10);
+const at = (offset: number, hour = 12) =>
+  new Date(
+    Date.parse(vnDay(offset) + "T00:00:00Z") - 7 * 3600_000 + hour * 3600_000,
+  ).toISOString();
+const students = () =>
+  FX_PROFILES.filter((p) => p.role === "student" && p.status === "active");
 
 // For each sample student: days ago they studied (0 = today), and how many lessons they worked on.
 const PLAN: [number[], number][] = [
@@ -31,11 +40,27 @@ const PLAN: [number[], number][] = [
   [[2, 3, 4], 2],
   [[12, 20], 1], // quiet
 ];
-const LEVELS = ["B1", "B2", "B1", "A2", "C1", null, "B1", "B2", null, "B2", "A2", "B1"];
+const LEVELS = [
+  "B1",
+  "B2",
+  "B1",
+  "A2",
+  "C1",
+  null,
+  "B1",
+  "B2",
+  null,
+  "B2",
+  "A2",
+  "B1",
+];
 
 function lessonsFor(n: number, count: number) {
   const pool = NEWS_2026.slice(0, 30);
-  return Array.from({ length: count }, (_, k) => pool[(n * 7 + k * 3) % pool.length]).filter((l, i, a) => a.indexOf(l) === i);
+  return Array.from(
+    { length: count },
+    (_, k) => pool[(n * 7 + k * 3) % pool.length],
+  ).filter((l, i, a) => a.indexOf(l) === i);
 }
 
 export function demoStudyLog(): Row[] {
@@ -44,11 +69,30 @@ export function demoStudyLog(): Row[] {
     const [days, nLessons] = PLAN[i % PLAN.length];
     const lessons = lessonsFor(i, nLessons);
     days.forEach((d, k) => {
-      const kind = k % 4 === 1 ? "writing" : k % 4 === 3 ? "speaking" : k % 5 === 2 ? "pig" : "lesson";
-      const ref = kind === "lesson" ? (lessons[k % Math.max(1, lessons.length)]?.slug ?? "") : kind === "pig" ? "" : `demo-${kind}-${i}-${k}`;
+      const kind =
+        k % 4 === 1
+          ? "writing"
+          : k % 4 === 3
+            ? "speaking"
+            : k % 5 === 2
+              ? "pig"
+              : "lesson";
+      const ref =
+        kind === "lesson"
+          ? (lessons[k % Math.max(1, lessons.length)]?.slug ?? "")
+          : kind === "pig"
+            ? ""
+            : `demo-${kind}-${i}-${k}`;
       out.push({ student_id: s.id, day: vnDay(-d), kind, ref, at: at(-d) });
       // Some days have a lesson as well as something else.
-      if (kind !== "lesson" && k % 2 === 0 && lessons.length) out.push({ student_id: s.id, day: vnDay(-d), kind: "lesson", ref: lessons[(k + 1) % lessons.length].slug, at: at(-d, 18) });
+      if (kind !== "lesson" && k % 2 === 0 && lessons.length)
+        out.push({
+          student_id: s.id,
+          day: vnDay(-d),
+          kind: "lesson",
+          ref: lessons[(k + 1) % lessons.length].slug,
+          at: at(-d, 18),
+        });
     });
   });
   return out;
@@ -62,7 +106,10 @@ export function demoLessonResults(): Row[] {
       const exercises = exercisesOfBody(l.body);
       if (!exercises.length) return;
       const ability = 0.55 + ((i * 13 + k * 7) % 40) / 100;
-      const doneParts = k % 3 === 2 ? Math.max(1, Math.floor(exercises.length / 2)) : exercises.length;
+      const doneParts =
+        k % 3 === 2
+          ? Math.max(1, Math.floor(exercises.length / 2))
+          : exercises.length;
       const parts: Record<string, unknown> = {};
       exercises.slice(0, doneParts).forEach((ex, j) => {
         const t = exercisePoints(ex);
@@ -70,7 +117,13 @@ export function demoLessonResults(): Row[] {
         const n = 1 + (j % 2);
         // Tried twice: the last try was one point lower than the best (so "Best try" shows in My work).
         const s = n > 1 ? Math.max(0, b - 1) : b;
-        const part: Record<string, unknown> = { s, b, t, n, at: at(-(days[k] ?? 3)) };
+        const part: Record<string, unknown> = {
+          s,
+          b,
+          t,
+          n,
+          at: at(-(days[k] ?? 3)),
+        };
         // Answers are kept from 14 Dec 2026; every fourth lesson stays "score only", like older rows.
         if (k % 4 !== 3) {
           part.a = demoAnswers(ex, s);
@@ -78,7 +131,10 @@ export function demoLessonResults(): Row[] {
         }
         parts[j] = part;
       });
-      const score = Object.values(parts).reduce((t: number, p) => t + (p as { b: number }).b, 0);
+      const score = Object.values(parts).reduce(
+        (t: number, p) => t + (p as { b: number }).b,
+        0,
+      );
       out.push({
         student_id: s.id,
         slug: l.slug,
@@ -94,6 +150,57 @@ export function demoLessonResults(): Row[] {
       });
     });
   });
+  // The first student finished the Academic IELTS Band 5–7 course (certificate earned) and is half way through Core B1.
+  const first = students()[0];
+  if (first) {
+    const course = (
+      code: string,
+      title: string,
+      level: string,
+      score: number,
+      total: number,
+      day: number,
+    ) =>
+      out.push({
+        student_id: first.id,
+        slug: `course-${code.toLowerCase()}`,
+        title,
+        level,
+        parts: {},
+        score,
+        total,
+        done_parts: 1,
+        all_parts: 1,
+        first_at: at(day - 1),
+        updated_at: at(day),
+      });
+    for (let u = 1; u <= 12; u++)
+      course(
+        `I5-${String(u).padStart(2, "0")}`,
+        `Academic IELTS Band 5–7, Unit ${u}`,
+        "B2",
+        8,
+        10,
+        -40 + u * 2,
+      );
+    course(
+      "I5-T",
+      "Academic IELTS Band 5–7: end-of-course test",
+      "B2",
+      29,
+      40,
+      -14,
+    );
+    for (let u = 1; u <= 5; u++)
+      course(
+        `B1-${String(u).padStart(2, "0")}`,
+        `Core English B1, Unit ${u}`,
+        "B1",
+        7,
+        10,
+        -12 + u * 2,
+      );
+  }
   return out;
 }
 
@@ -102,9 +209,15 @@ function demoAnswers(ex: Exercise, right: number): (number | string | null)[] {
   if (ex.kind === "quiz")
     return ex.items.map((q, i) => {
       const good = q.options.findIndex((o) => o.correct);
-      return i < right ? good : q.options.length > 1 ? (good + 1) % q.options.length : null;
+      return i < right
+        ? good
+        : q.options.length > 1
+          ? (good + 1) % q.options.length
+          : null;
     });
-  const gaps = ex.items.flat().filter((p): p is { answers: string[] } => "answers" in p);
+  const gaps = ex.items
+    .flat()
+    .filter((p): p is { answers: string[] } => "answers" in p);
   const WRONG = ["most", "the people", "two", "plastic", ""];
   return gaps.map((g, i) => {
     if (i < right) return g.answers[0];
@@ -115,11 +228,34 @@ function demoAnswers(ex: Exercise, right: number): (number | string | null)[] {
 
 export function demoLevelChecks(): Row[] {
   const out: Row[] = students()
-    .map((s, i) => (LEVELS[i] ? { id: `dl000000-0000-4000-8000-${String(i + 1).padStart(12, "0")}`, student_id: s.id, level: LEVELS[i], score: 6 + i, total: 18, answers: levelAnswers(6 + i), taken_at: at(-18 - i) } : null))
+    .map((s, i) =>
+      LEVELS[i]
+        ? {
+            id: `dl000000-0000-4000-8000-${String(i + 1).padStart(12, "0")}`,
+            student_id: s.id,
+            level: LEVELS[i],
+            score: 6 + i,
+            total: 18,
+            answers: levelAnswers(6 + i),
+            taken_at: at(-18 - i),
+          }
+        : null,
+    )
     .filter((x) => x !== null) as Row[];
   // One of the students waiting for approval took the level check while waiting.
-  const waiting = FX_PROFILES.find((p) => p.role === "student" && p.status === "pending");
-  if (waiting) out.push({ id: "dl000000-0000-4000-8000-000000000099", student_id: waiting.id, level: "B1", score: 10, total: 18, answers: levelAnswers(10), taken_at: at(0, 9) });
+  const waiting = FX_PROFILES.find(
+    (p) => p.role === "student" && p.status === "pending",
+  );
+  if (waiting)
+    out.push({
+      id: "dl000000-0000-4000-8000-000000000099",
+      student_id: waiting.id,
+      level: "B1",
+      score: 10,
+      total: 18,
+      answers: levelAnswers(10),
+      taken_at: at(0, 9),
+    });
   return out;
 }
 
@@ -129,14 +265,25 @@ export function demoLevelChecks(): Row[] {
  */
 export function demoPostViews(): Row[] {
   const out: Row[] = [];
-  const lessons = [...NEWS_2026].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 24);
+  const lessons = [...NEWS_2026]
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .slice(0, 24);
   lessons.forEach((l, i) => {
     if (i % 7 === 5) return; // never opened
     for (let d = 0; d < 40; d++) {
       if (vnDay(-d) < l.date) continue;
-      const base = Math.max(0, 14 - i) + ((d * 7 + i * 3) % 6) - (d > 20 ? 4 : 0) + (new Date(Date.parse(vnDay(-d))).getUTCDay() === 1 ? 5 : 0);
+      const base =
+        Math.max(0, 14 - i) +
+        ((d * 7 + i * 3) % 6) -
+        (d > 20 ? 4 : 0) +
+        (new Date(Date.parse(vnDay(-d))).getUTCDay() === 1 ? 5 : 0);
       if (base <= 0) continue;
-      out.push({ slug: l.slug, day: vnDay(-d), views: base, members: Math.floor(base * (0.25 + ((i + d) % 4) / 10)) });
+      out.push({
+        slug: l.slug,
+        day: vnDay(-d),
+        views: base,
+        members: Math.floor(base * (0.25 + ((i + d) % 4) / 10)),
+      });
     }
   });
   return out;
@@ -144,7 +291,12 @@ export function demoPostViews(): Row[] {
 
 /** Level check answers as /api/progress keeps them: the first `right` questions answered correctly. */
 function levelAnswers(right: number) {
-  return LEVEL_TEST.map((q, i) => ({ q: q.q, o: [...q.o], a: q.a, pick: i < right ? q.a : (q.a + 1) % q.o.length }));
+  return LEVEL_TEST.map((q, i) => ({
+    q: q.q,
+    o: [...q.o],
+    a: q.a,
+    pick: i < right ? q.a : (q.a + 1) % q.o.length,
+  }));
 }
 
 const SAMPLE_WRITING = [
@@ -166,7 +318,8 @@ export function demoLessonWritings(): Row[] {
           writingPartsOf(parseLesson(l.body))
             .slice(0, i % 2 ? 1 : 3)
             .forEach((w, j) => {
-              const body = SAMPLE_WRITING[w.ielts === 1 ? 1 : w.ielts === 2 ? 2 : 0];
+              const body =
+                SAMPLE_WRITING[w.ielts === 1 ? 1 : w.ielts === 2 ? 2 : 0];
               out.push({
                 id: `dw000000-0000-4000-8000-${String(i * 100 + k * 10 + j + 1).padStart(12, "0")}`,
                 student_id: s.id,
@@ -187,30 +340,82 @@ export function demoLessonWritings(): Row[] {
 
 /** Pig Talk answers (migration 010 pig_answers) for the first sample students. */
 export function demoPigAnswers(): Row[] {
-  const talk: [string, string, boolean, number, string, { original: string; better: string; why: string } | null][] = [
-    ["What do you think about the story?", "I think it is very interesting because the bees help the forest.", true, 1.2, "Great idea! Bees really do help plants grow.", null],
-    ["Would you like to visit this place? Why?", "Yes, I want to go there because I like nature and I want see the animals.", true, 0.8, "Nature lovers unite!", { original: "I want see the animals", better: "I want to see the animals", why: "after 'want' we use 'to' + verb" }],
-    ["What is one thing your city could do better?", "More bus and less motorbike.", false, 0.3, "Short and clear! Can you say a bit more?", { original: "More bus and less motorbike.", better: "We need more buses and fewer motorbikes.", why: "use plurals and 'fewer' for things you can count" }],
-    ["What did you learn from the story?", "I learned that small changes can make a big difference.", true, 0, "Same answer as last time? Nice try!", null],
+  const talk: [
+    string,
+    string,
+    boolean,
+    number,
+    string,
+    { original: string; better: string; why: string } | null,
+  ][] = [
+    [
+      "What do you think about the story?",
+      "I think it is very interesting because the bees help the forest.",
+      true,
+      1.2,
+      "Great idea! Bees really do help plants grow.",
+      null,
+    ],
+    [
+      "Would you like to visit this place? Why?",
+      "Yes, I want to go there because I like nature and I want see the animals.",
+      true,
+      0.8,
+      "Nature lovers unite!",
+      {
+        original: "I want see the animals",
+        better: "I want to see the animals",
+        why: "after 'want' we use 'to' + verb",
+      },
+    ],
+    [
+      "What is one thing your city could do better?",
+      "More bus and less motorbike.",
+      false,
+      0.3,
+      "Short and clear! Can you say a bit more?",
+      {
+        original: "More bus and less motorbike.",
+        better: "We need more buses and fewer motorbikes.",
+        why: "use plurals and 'fewer' for things you can count",
+      },
+    ],
+    [
+      "What did you learn from the story?",
+      "I learned that small changes can make a big difference.",
+      true,
+      0,
+      "Same answer as last time? Nice try!",
+      null,
+    ],
   ];
   const out: Row[] = [];
   students()
     .slice(0, 3)
     .forEach((s, i) => {
       const lesson = lessonsFor(i, 2)[0] ?? NEWS_2026[0];
-      talk.forEach(([question, answer, spoken, delta, reaction, correction], k) => {
-        out.push({
-          id: `dp100000-0000-4000-8000-${String(i * 10 + k + 1).padStart(12, "0")}`,
-          student_id: s.id,
-          slug: lesson.slug,
-          question,
-          answer,
-          spoken,
-          delta,
-          reply: { reaction, next_question: "", question_type: "personal", new_word: null, mood: "happy", correction: correction ? { needed: true, ...correction } : null },
-          created_at: at(-k, 17 + k),
-        });
-      });
+      talk.forEach(
+        ([question, answer, spoken, delta, reaction, correction], k) => {
+          out.push({
+            id: `dp100000-0000-4000-8000-${String(i * 10 + k + 1).padStart(12, "0")}`,
+            student_id: s.id,
+            slug: lesson.slug,
+            question,
+            answer,
+            spoken,
+            delta,
+            reply: {
+              reaction,
+              next_question: "",
+              question_type: "personal",
+              new_word: null,
+              mood: "happy",
+              correction: correction ? { needed: true, ...correction } : null,
+            },
+            created_at: at(-k, 17 + k),
+          });
+        },
+      );
     });
   return out;
 }

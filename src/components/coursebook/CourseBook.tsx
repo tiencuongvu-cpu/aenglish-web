@@ -8,7 +8,7 @@ import {
   TONE_ICON,
   type Tone,
 } from "@/components/book/parts";
-import { COURSE_FRAMEWORK, UNIT_PARTS } from "@/lib/course/framework";
+import { planOf, UNIT_PARTS } from "@/lib/course/framework";
 import type { CourseCheck, CourseUnit, Exercise } from "@/lib/course/types";
 import { answersOf } from "./Exercise";
 import Check from "./Check";
@@ -46,8 +46,14 @@ const PageRef = ({ id }: { id: string }) => (
   <a className="cb-pageref" href={`#${id}`} />
 );
 
+const isIeltsBook = (level: string) => level.startsWith("I");
+const IELTS_STEPS = ["I5", "I7", "I8"];
+
 function Cover({ level }: { level: string }) {
-  const L = COURSE_FRAMEWORK.find((l) => l.code === level)!;
+  const L = planOf(level)!;
+  const ielts = isIeltsBook(level);
+  const steps = ielts ? IELTS_STEPS : ["A1", "A2", "B1", "B2", "C1", "C2"];
+  const stepLabel = (c: string) => (ielts ? (planOf(c)?.name.replace("Band ", "") ?? c) : c);
   return (
     <section className="bk-cover">
       <div className="bk-cover-top">
@@ -56,51 +62,72 @@ function Cover({ level }: { level: string }) {
       </div>
       <div className="bk-cover-main">
         <p className="bk-cover-kicker">
-          Core English · CEFR {L.code} · IELTS {L.ielts}
+          {ielts ? `Academic IELTS · IELTS ${L.ielts}` : `Core English · CEFR ${L.code} · IELTS ${L.ielts}`}
         </p>
-        <p className="bk-cover-title">
-          {L.code}
-          <br />
-          <span>{L.name}</span>
-        </p>
+        {ielts ? (
+          <p className="bk-cover-title">
+            IELTS
+            <br />
+            <span>{L.name}</span>
+          </p>
+        ) : (
+          <p className="bk-cover-title">
+            {L.code}
+            <br />
+            <span>{L.name}</span>
+          </p>
+        )}
         <p className="bk-cover-sub">{L.aim}</p>
         <ul className="bk-cover-facts">
           <li>
             <strong>12</strong> units
             <br />2 reviews and a test
           </li>
-          <li>
-            <strong>IELTS</strong> task types
-            <br />
-            from the first unit
-          </li>
+          {ielts ? (
+            <li>
+              <strong>4</strong> papers
+              <br />
+              in every unit
+            </li>
+          ) : (
+            <li>
+              <strong>IELTS</strong> task types
+              <br />
+              from the first unit
+            </li>
+          )}
         </ul>
       </div>
       <div className="bk-cover-art" aria-hidden="true">
         <svg viewBox="0 0 400 260" width="100%">
-          {["A1", "A2", "B1", "B2", "C1", "C2"].map((c, i) => (
-            <g key={c}>
-              <rect
-                x={10 + i * 64}
-                y={220 - i * 34}
-                width="54"
-                height={30 + i * 34}
-                rx="6"
-                fill={c === level ? "#ffc629" : "#ffffff"}
-                opacity={c === level ? 1 : 0.85}
-              />
-              <text
-                x={37 + i * 64}
-                y={212 - i * 34}
-                textAnchor="middle"
-                fontSize="18"
-                fontWeight="800"
-                fill={c === level ? "#ffc629" : "#ffffff"}
-              >
-                {c}
-              </text>
-            </g>
-          ))}
+          {steps.map((c, i) => {
+            const w = ielts ? 110 : 54;
+            const gap = ielts ? 130 : 64;
+            const rise = ielts ? 60 : 34;
+            return (
+              <g key={c}>
+                <rect
+                  x={10 + i * gap}
+                  y={220 - i * rise}
+                  width={w}
+                  height={30 + i * rise}
+                  rx="6"
+                  fill={c === level ? "#ffc629" : "#ffffff"}
+                  opacity={c === level ? 1 : 0.85}
+                />
+                <text
+                  x={10 + w / 2 + i * gap}
+                  y={212 - i * rise}
+                  textAnchor="middle"
+                  fontSize="18"
+                  fontWeight="800"
+                  fill={c === level ? "#ffc629" : "#ffffff"}
+                >
+                  {stepLabel(c)}
+                </text>
+              </g>
+            );
+          })}
         </svg>
       </div>
       <div className="bk-cover-foot">
@@ -112,7 +139,7 @@ function Cover({ level }: { level: string }) {
 }
 
 function BookMap({ level, have }: { level: string; have: Set<number> }) {
-  const L = COURSE_FRAMEWORK.find((l) => l.code === level)!;
+  const L = planOf(level)!;
   return (
     <section className="bk-front cb-map">
       <h2 className="bk-front-h" id="contents">
@@ -160,15 +187,15 @@ function BookMap({ level, have }: { level: string; have: Set<number> }) {
         </tbody>
       </table>
       <p className="bk-toc-note">
-        Review 1 comes after Unit 6; Review 2 and the end-of-level test come
-        after Unit 12. The audio scripts and the answer key are at the back of
+        Review 1 comes after Unit 6; Review 2 and the{" "}
+        {isIeltsBook(level) ? "end-of-course" : "end-of-level"} test come after Unit 12. The audio scripts and the answer key are at the back of
         the book.
       </p>
     </section>
   );
 }
 
-export function HowToUse() {
+export function HowToUse({ ielts = false }: { ielts?: boolean }) {
   return (
     <section
       className="bk-chapter bk-newpage"
@@ -177,11 +204,20 @@ export function HowToUse() {
       <h2 className="bk-ch-title bk-ch-title-plain" id="intro">
         How to use this book
       </h2>
-      <p>
-        Every unit is built the same way, from A1 to C2, so you always know
-        where to look. One unit takes two weeks: four classes and about two
-        hours of online practice each week.
-      </p>
+      {ielts ? (
+        <p>
+          Every unit is built the same way as in the Core English books, so you
+          always know where to look. One unit takes one week: two classes of two
+          hours and about four hours of online practice, with a full IELTS task
+          for each paper.
+        </p>
+      ) : (
+        <p>
+          Every unit is built the same way, from A1 to C2, so you always know
+          where to look. One unit takes two weeks: four classes and about two
+          hours of online practice each week.
+        </p>
+      )}
       <table className="bk-key">
         <tbody>
           {UNIT_PARTS.map(([k, v], i) => (
@@ -337,11 +373,14 @@ export default function CourseBook({
       <Cover level={level} />
       <section className="bk-front bk-titlepage">
         <div>
-          <p className="bk-eyebrow">Aenglish</p>
-          <p className="bk-tp-title">Core English {level}</p>
+          <p className="bk-eyebrow">{isIeltsBook(level) ? "Aenglish Academic IELTS" : "Aenglish"}</p>
+          <p className="bk-tp-title">
+            {isIeltsBook(level) ? `Academic IELTS ${planOf(level)!.name}` : `Core English ${level}`}
+          </p>
           <p className="bk-tp-sub">
-            {COURSE_FRAMEWORK.find((l) => l.code === level)!.name} · one of six
-            books from A1 to C2
+            {isIeltsBook(level)
+              ? "one of three Aenglish Academic IELTS course books: Band 5–7, Band 7–8 and Band 8+"
+              : `${planOf(level)!.name} · one of six books from A1 to C2`}
           </p>
           <p className="bk-tp-author">{COURSE_BOOK.author}</p>
         </div>
@@ -362,7 +401,7 @@ export default function CourseBook({
         </div>
       </section>
       <BookMap level={level} have={new Set(units.map((u) => u.no))} />
-      <HowToUse />
+      <HowToUse ielts={isIeltsBook(level)} />
       {units.map((u) => (
         <Fragment key={u.code}>
           <Unit u={u} vn={vn} />

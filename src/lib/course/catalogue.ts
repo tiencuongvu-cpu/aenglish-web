@@ -118,7 +118,11 @@ export function included(c: Course): string[] {
     "A homework plan for every day, two reviews and an end-of-course test with a written report",
   ];
   if (c.series === "ielts") common.push("Linked practice: the six Academic IELTS books and the full Reading, Listening, Writing and Speaking practice tests");
-  else common.push("From B1 up, each unit links to the Academic IELTS Grammar and Vocabulary books to go further toward Band 9");
+  else {
+    common.push("From B1 up, each unit links to the Academic IELTS Grammar and Vocabulary books to go further toward Band 9");
+    common.push("The Core English Grammar and Vocabulary books A1–C2, for every grammar point and key word in the course");
+  }
+  common.push("An Aenglish certificate of completion, issued online as soon as you finish the 12 units and score 60% or more in the end-of-course test");
   return common;
 }
 

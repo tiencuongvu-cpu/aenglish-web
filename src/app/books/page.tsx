@@ -7,6 +7,10 @@ import { WritingShell } from "@/components/writing/parts";
 import { CoverArt } from "@/components/academic-book/AcademicBook";
 import { BOOK_FILES, BOOK_INFO, pdfIsOutdated } from "@/lib/book/files";
 import { COURSE_FRAMEWORK } from "@/lib/course/framework";
+import { IELTS_FRAMEWORK } from "@/lib/course/framework-ielts";
+import { coreBookHref } from "@/lib/book/web";
+import { grammarCount, REF_BOOKS, REF_INFO, refHref, refPdf, wordCount } from "@/lib/book/reference";
+import { courseOfLevel, introHref } from "@/lib/course/catalogue";
 import { BOOK_ORDER, bookOf, bookStats } from "@/lib/academic-books/web";
 import type { LangBook } from "@/lib/academic-books/types";
 import { LANG_BOOK_FILES } from "@/lib/academic-books/files";
@@ -202,6 +206,58 @@ export default async function BooksPage() {
                 );
               })}
             </div>
+          </div>
+        </section>
+
+        <section id="core-reference" className="container-x scroll-mt-24 py-10 sm:py-12">
+          <p className="eyebrow">Core English reference</p>
+          <h2 className="h2 mt-1">Grammar and Vocabulary A1–C2</h2>
+          <p className="mt-2 max-w-2xl text-ink-2">Two books for the whole Core English course, built from its units, so they always match what you study.</p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            {REF_BOOKS.map((b) => (
+              <article key={b} className="card flex flex-col p-5">
+                <h3 className="font-display text-xl font-extrabold">{REF_INFO[b].title}</h3>
+                <p className="mt-1 text-sm font-semibold text-mute">
+                  {b === "grammar" ? `${grammarCount()} grammar points` : `${wordCount()} words and phrases`} · 6 levels
+                </p>
+                <p className="mt-2 text-[15px] text-ink-2">{REF_INFO[b].blurb}</p>
+                <BookActions read={refHref(b)} pdf={refPdf(b)} practice="/course" practiceLabel="Learn Core English online" />
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="ielts-courses" className="container-x scroll-mt-24 py-10 sm:py-12">
+          <p className="eyebrow">Series 3</p>
+          <h2 className="h2 mt-1">Academic IELTS course books</h2>
+          <p className="mt-2 max-w-2xl text-ink-2">
+            One book for each{" "}
+            <Link href="/courses#ielts" className="font-semibold text-brand-600 underline">
+              Academic IELTS course
+            </Link>
+            : 12 units with all four papers in every unit, two reviews and an end-of-course test, with answers. They point to the chapters of the Academic IELTS books above.
+          </p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {IELTS_FRAMEWORK.map((l) => {
+              const lv = l.code.toLowerCase();
+              const c = courseOfLevel(l.code);
+              return (
+                <article key={l.code} className="card flex flex-col p-5">
+                  <div className="flex items-center gap-2">
+                    <LevelChip level={l.code} />
+                    <span className="text-sm font-semibold text-mute">IELTS {l.ielts}</span>
+                  </div>
+                  <h3 className="mt-3 font-display text-xl font-extrabold">Academic IELTS {l.name}</h3>
+                  <p className="mt-1 text-[15px] text-ink-2">{l.aim}</p>
+                  <BookActions read={coreBookHref(l.code)} pdf={`/course/${lv}/book`} practice={`/course/${lv}`} practiceLabel="Learn the course online" />
+                  {c && (
+                    <Link href={introHref(c)} className="mt-2 text-sm font-semibold text-brand-600 underline">
+                      Programme and price
+                    </Link>
+                  )}
+                </article>
+              );
+            })}
           </div>
         </section>
       </main>

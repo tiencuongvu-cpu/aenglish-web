@@ -43,6 +43,106 @@ function Exercises({ list, prefix }: { list: Exercise[]; prefix: string }) {
   );
 }
 
+/** The unit's key words with dictionary pronunciation (also used by the Core English Vocabulary book). */
+export function VocabList({ u, vn = true }: { u: CourseUnit; vn?: boolean }) {
+  return (
+    <Panel tone="vocab" title="Key words from the text">
+      <dl className="cb-vocab">
+        {u.vocab.items.map(([w, pos, m, ex]) => {
+          const d = lookup(w, m);
+          return (
+            <div key={w}>
+              <dt>
+                {w}{" "}
+                {d.pos ? (
+                  <PosTag pos={d.pos} className="cb-pos" />
+                ) : (
+                  <span>{pos}</span>
+                )}
+              </dt>
+              {(d.uk || d.us) && (
+                <dd className="cb-ipa">
+                  <PronPair word={w} uk={d.uk} us={d.us} />
+                </dd>
+              )}
+              <dd>
+                {m}
+                {vn && d.vi && <span className="cb-vi"> · {d.vi}</span>}
+                <em>{ex}</em>
+              </dd>
+            </div>
+          );
+        })}
+      </dl>
+    </Panel>
+  );
+}
+
+/** The unit's grammar rules, signal words and traps (also used by the Core English Grammar book). */
+export function GrammarRef({ u, vn = true }: { u: CourseUnit; vn?: boolean }) {
+  return (
+    <>
+      <Panel tone="grammar" title={u.grammar.title} className="bk-avoid">
+        <table className="bk-gtable">
+          <tbody>
+            {u.grammar.rules.map(([form, ex, use]) => (
+              <tr key={form}>
+                <th>{form}</th>
+                <td>
+                  <em>“{ex}”</em>
+                  <span className="bk-gtable-use">→ {use}</span>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        {u.grammar.signals && (
+          <>
+            <p className="bk-mini-h">At a glance</p>
+            <table className="bk-key bk-key-tight cb-signals">
+              <thead>
+                <tr>
+                  {u.grammar.signals.head.map((h) => (
+                    <th key={h}>{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {u.grammar.signals.rows.map((r, i) => (
+                  <tr key={i}>
+                    {r.map((c, j) => (
+                      <td key={j}>{c}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </>
+        )}
+      </Panel>
+      {vn && <VnNote text={u.grammar.vn} />}
+      <Panel
+        tone="trap"
+        title="The trap"
+        sub="Mistakes Vietnamese learners often make"
+        className="bk-avoid"
+      >
+        <table className="cb-trap">
+          <tbody>
+            {u.grammar.trap.map((t) => (
+              <tr key={t.wrong}>
+                <td className="cb-wrong">✗ {t.wrong}</td>
+                <td className="cb-right">✓ {t.right}</td>
+                <td className="cb-why">{t.why}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </Panel>
+    </>
+  );
+}
+
 export default function Unit({
   u,
   vn = true,
@@ -118,30 +218,7 @@ export default function Unit({
 
       {/* 2 Vocabulary */}
       <SecTitle icon="2">Vocabulary</SecTitle>
-      <Panel tone="vocab" title="Key words from the text">
-        <dl className="cb-vocab">
-          {u.vocab.items.map(([w, pos, m, ex]) => {
-            const d = lookup(w, m);
-            return (
-              <div key={w}>
-                <dt>
-                  {w} {d.pos ? <PosTag pos={d.pos} className="cb-pos" /> : <span>{pos}</span>}
-                </dt>
-                {(d.uk || d.us) && (
-                  <dd className="cb-ipa">
-                    <PronPair word={w} uk={d.uk} us={d.us} />
-                  </dd>
-                )}
-                <dd>
-                  {m}
-                  {vn && d.vi && <span className="cb-vi"> · {d.vi}</span>}
-                  <em>{ex}</em>
-                </dd>
-              </div>
-            );
-          })}
-        </dl>
-      </Panel>
+      <VocabList u={u} vn={vn} />
       {vn && <VnNote text={u.vocab.vn} />}
       <Exercises list={u.vocab.practice} prefix={`${anchor}-v`} />
 
@@ -152,63 +229,7 @@ export default function Unit({
       <Panel tone="think" title="Notice" sub="Find it in the text first">
         <p>{u.grammar.notice}</p>
       </Panel>
-      <Panel tone="grammar" title={u.grammar.title} className="bk-avoid">
-        <table className="bk-gtable">
-          <tbody>
-            {u.grammar.rules.map(([form, ex, use]) => (
-              <tr key={form}>
-                <th>{form}</th>
-                <td>
-                  <em>“{ex}”</em>
-                  <span className="bk-gtable-use">→ {use}</span>
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-        {u.grammar.signals && (
-          <>
-            <p className="bk-mini-h">Words that often go with each tense</p>
-            <table className="bk-key bk-key-tight cb-signals">
-              <thead>
-                <tr>
-                  {u.grammar.signals.head.map((h) => (
-                    <th key={h}>{h}</th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {u.grammar.signals.rows.map((r, i) => (
-                  <tr key={i}>
-                    {r.map((c, j) => (
-                      <td key={j}>{c}</td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </>
-        )}
-      </Panel>
-      {vn && <VnNote text={u.grammar.vn} />}
-      <Panel
-        tone="trap"
-        title="The trap"
-        sub="Mistakes Vietnamese learners often make"
-        className="bk-avoid"
-      >
-        <table className="cb-trap">
-          <tbody>
-            {u.grammar.trap.map((t) => (
-              <tr key={t.wrong}>
-                <td className="cb-wrong">✗ {t.wrong}</td>
-                <td className="cb-right">✓ {t.right}</td>
-                <td className="cb-why">{t.why}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </Panel>
+      <GrammarRef u={u} vn={vn} />
       <Exercises list={u.grammar.practice} prefix={`${anchor}-g`} />
 
       {/* 4 Listening */}

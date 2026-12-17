@@ -5,9 +5,10 @@ import { membersGate } from "@/components/MembersOnly";
 import { WritingShell } from "@/components/writing/parts";
 import { Chapter } from "@/components/academic-book/AcademicBook";
 import { bookOf, chapterHref, chapterNav, chaptersOf } from "@/lib/academic-books/web";
-import { CoreAnswers, CoreItemPage, VolAppendices, VolChapter } from "@/components/book-web/Readers";
+import { CoreAnswers, CoreItemPage, RefPage, VolAppendices, VolChapter } from "@/components/book-web/Readers";
+import { REF_INFO, REF_LEVELS, refOf } from "@/lib/book/reference";
 import { BOOK_INFO } from "@/lib/book/files";
-import { coreItemCode, coreItems, coreItemTitle, coreLevelOf, isVolBook, volChapters } from "@/lib/book/web";
+import { bookName, coreItemCode, coreItems, coreItemTitle, coreLevelOf, isVolBook, volChapters } from "@/lib/book/web";
 import "../../book-web.css";
 
 export const dynamic = "force-dynamic";
@@ -20,10 +21,15 @@ export async function generateMetadata({ params }: P) {
     const vc = volChapters(book).find((x) => String(x.c.no) === chapter)?.c;
     return { title: `${vc ? `${vc.no}. ${vc.title}` : "Appendices"} · ${BOOK_INFO[book].title}`, robots: { index: false } };
   }
+  const rb = refOf(book);
+  if (rb) {
+    const lvl = REF_LEVELS.find((l) => l.toLowerCase() === chapter);
+    return { title: `${lvl ?? (rb === "grammar" ? "Answers" : "Index")} · ${REF_INFO[rb].title}`, robots: { index: false } };
+  }
   const lv = coreLevelOf(book);
   if (lv) {
     const it = coreItems(lv).find((x) => coreItemCode(x).toLowerCase() === chapter);
-    return { title: `${it ? coreItemTitle(it) : "Answer key"} · Core English ${lv}`, robots: { index: false } };
+    return { title: `${it ? coreItemTitle(it) : "Answer key"} · ${bookName(lv)}`, robots: { index: false } };
   }
   const o = bookOf(book);
   const c = o && chaptersOf(o).find((x) => String(x.c.no) === chapter)?.c;
@@ -46,6 +52,16 @@ export default async function BookChapter({ params }: P) {
     return (
       <WritingShell>
         <VolChapter v={book} no={no} />
+      </WritingShell>
+    );
+  }
+  const rb = refOf(book);
+  if (rb) {
+    const ok = REF_LEVELS.some((l) => l.toLowerCase() === chapter) || chapter === (rb === "grammar" ? "answers" : "index");
+    if (!ok) notFound();
+    return (
+      <WritingShell>
+        <RefPage b={rb} part={chapter} />
       </WritingShell>
     );
   }

@@ -131,7 +131,7 @@ export default async function CoursesPage() {
                 <li><b>Core English</b>, each level: {vnd(PRICE.core)}{open && <> · <b>{vnd(offerPrice(PRICE.core))}</b> with the spring offer</>}</li>
                 <li><b>Academic IELTS</b>, each course: {vnd(PRICE.ielts)}{open && <> · <b>{vnd(offerPrice(PRICE.ielts))}</b> with the spring offer</>}</li>
                 {open && <li>The spring offer is for registrations by {OFFER.label}.</li>}
-                <li>Aenglish points: up to {OFFER.pointsMax}% more off for active learners with good results.</li>
+                <li><Link href="/points" className="font-semibold text-brand-600 underline">Aenglish points</Link>: 100 points take 1% off, up to {OFFER.pointsMax}% more off for active learners with good results.</li>
               </ul>
               <Link href="/courses/register" className="btn btn-accent mt-5">Register for a course</Link>
             </div>

@@ -1,15 +1,24 @@
 /**
- * "Go further toward Band 9": how each Core English unit (B1 to C2) leads into the Academic IELTS series
+ * "Go further toward Band 9": how each Core English unit (B1 to C2) and each Academic IELTS course unit (I5, I7, I8)
+ * leads into the Academic IELTS series
  * (the Grammar and Vocabulary books at /books, the Writing and Speaking practice banks and their guides).
  * One row per unit. Chapter numbers are the chapters in src/lib/academic-books/*\/outline.ts.
- * Add the Reading and Listening books here when they exist.
+ * IELTS course units also link a practice-test passage and part (tests in src/lib/ielts-tests) and, in Unit 12, a full mock.
  */
 import { LANG_BOOKS } from "@/lib/academic-books";
 import { chapterHref, chaptersOf } from "@/lib/academic-books/web";
 import type { LangBook } from "@/lib/academic-books/types";
+import { getTest } from "@/lib/ielts-tests";
+import { MOCK_TESTS } from "@/lib/ielts-tests/mock";
 
 type Practice = { writing?: { task: 1 | 2; type: string }; speaking?: 1 | 2 | 3; skill?: "reading" | "listening" | "mock" | "lexis" };
-type Row = { g: number[]; v: number[] } & Practice;
+/** A passage or part of a practice test: [test id, passage or part number, what to practise]. */
+type TestPart = [string, number, string];
+/**
+ * g, v: Grammar and Vocabulary chapters. The Academic IELTS course units (I5, I7, I8) also have
+ * r, l: Reading and Listening chapters; rt, lt: a practice-test passage and part; mock: a full mock test.
+ */
+type Row = { g: number[]; v: number[]; r?: number[]; l?: number[]; rt?: TestPart; lt?: TestPart; mock?: string } & Practice;
 
 const T1 = (type: string) => ({ writing: { task: 1 as const, type } });
 const T2 = (type: string) => ({ writing: { task: 2 as const, type } });
@@ -63,9 +72,59 @@ export const BAND9_LINKS: Record<string, Row> = {
   "C2-10": { g: [24], v: [22, 24], speaking: 3 },
   "C2-11": { g: [23, 21], v: [11, 9], ...T2("opinion") },
   "C2-12": { g: [20, 19], v: [1], skill: "mock", speaking: 2 },
+  /* Academic IELTS Band 5–7: tests at Band 5–6 and 6–7, none used twice in the course. */
+  "I5-01": { r: [7], rt: ["reading-14", 1, "True, False, Not Given"], l: [12, 7], lt: ["listening-12", 1, "form completion"], g: [4, 23], v: [10], ...T2("opinion"), speaking: 1 },
+  "I5-02": { r: [9], rt: ["reading-18", 2, "matching headings"], l: [10, 13], lt: ["listening-04", 2, "map labelling"], g: [17, 22], v: [21, 6], ...T1("bar"), speaking: 2 },
+  "I5-03": { r: [13], rt: ["reading-21", 2, "sentence completion"], l: [7, 12], lt: ["listening-05", 1, "note completion"], g: [2, 23], v: [13, 9], ...T2("problem"), speaking: 1 },
+  "I5-04": { r: [12], rt: ["reading-20", 2, "multiple choice"], l: [8, 14], lt: ["listening-14", 3, "multiple choice"], g: [4, 22], v: [14, 5], ...T1("line"), speaking: 3 },
+  "I5-05": { r: [13], rt: ["reading-01", 2, "summary completion"], l: [11], lt: ["listening-02", 3, "flow-chart completion"], g: [4, 22], v: [11, 7], ...T1("process"), speaking: 2 },
+  "I5-06": { r: [10], rt: ["reading-05", 2, "matching information"], l: [14], lt: ["listening-03", 3, "an academic discussion"], g: [13], v: [17, 8], ...T2("advantages"), speaking: 1 },
+  "I5-07": { r: [8], rt: ["reading-13", 3, "Yes, No, Not Given"], l: [12], lt: ["listening-06", 1, "an everyday conversation"], g: [4, 22], v: [15, 6], ...T1("pie"), speaking: 2 },
+  "I5-08": { r: [11], rt: ["reading-11", 2, "matching features"], l: [13], lt: ["listening-07", 2, "a talk"], g: [15], v: [19, 8], ...T2("discussion"), speaking: 2 },
+  "I5-09": { r: [14], rt: ["reading-07", 1, "table completion and short answers"], l: [15], lt: ["listening-09", 4, "a lecture"], g: [14], v: [12, 9], ...T2("problem"), speaking: 3 },
+  "I5-10": { r: [7, 9], rt: ["reading-24", 2, "matching headings"], l: [14], lt: ["listening-16", 3, "an academic discussion"], g: [16], v: [18, 4], ...T2("two-part"), speaking: 1 },
+  "I5-11": { r: [12, 13], rt: ["reading-22", 3, "multiple choice and summary"], l: [15], lt: ["listening-11", 4, "a lecture"], g: [7], v: [20], ...T1("map"), speaking: 2 },
+  "I5-12": { r: [17], l: [17], g: [20, 19], v: [1], mock: "mock-15", skill: "mock" },
+  /* Academic IELTS Band 7–8: mostly Band 7–8+ tests. */
+  "I7-01": { r: [7, 5], rt: ["reading-10", 1, "True, False, Not Given"], l: [15], lt: ["listening-08", 4, "a lecture"], g: [9, 22], v: [5, 15], ...T1("line"), speaking: 1 },
+  "I7-02": { r: [9], rt: ["reading-15", 2, "matching headings"], l: [10], lt: ["listening-18", 2, "plan labelling"], g: [10], v: [21, 7], ...T1("map"), speaking: 2 },
+  "I7-03": { r: [8], rt: ["reading-12", 3, "Yes, No, Not Given"], l: [14], lt: ["listening-10", 3, "an academic discussion"], g: [23], v: [17, 8], ...T2("discussion"), speaking: 3 },
+  "I7-04": { r: [13], rt: ["reading-17", 1, "summary with a word list"], l: [9, 14], lt: ["listening-01", 3, "matching"], g: [15], v: [13, 9], ...T2("problem"), speaking: 3 },
+  "I7-05": { r: [10], rt: ["reading-08", 2, "matching information"], l: [15], lt: ["listening-17", 4, "a lecture"], g: [7], v: [11, 12], ...T1("process"), speaking: 2 },
+  "I7-06": { r: [12, 6], rt: ["reading-19", 3, "multiple choice"], l: [14], lt: ["listening-21", 3, "an academic discussion"], g: [18], v: [20, 8], ...T2("opinion"), speaking: 2 },
+  "I7-07": { r: [11], rt: ["reading-04", 2, "matching features"], l: [13], lt: ["listening-19", 2, "a talk"], g: [17, 22], v: [14, 6], ...T1("mixed"), speaking: 1 },
+  "I7-08": { r: [6, 15], rt: ["reading-23", 3, "a Passage 3 argument"], l: [15], lt: ["listening-13", 4, "a lecture"], g: [21, 19], v: [10, 8], ...T2("advantages"), speaking: 3 },
+  "I7-09": { r: [4, 7, 9], rt: ["reading-25", 2, "matching headings"], l: [14], lt: ["listening-20", 3, "an academic discussion"], g: [16], v: [18, 4], ...T2("two-part"), speaking: 2 },
+  "I7-10": { r: [13, 14], rt: ["reading-07", 1, "table completion and short answers"], l: [12, 7], lt: ["listening-22", 1, "an everyday conversation"], g: [13], v: [19, 20], ...T1("table"), speaking: 2 },
+  "I7-11": { r: [15], rt: ["reading-26", 3, "Passage 3"], l: [15], lt: ["listening-03", 4, "a lecture"], g: [4, 22], v: [14, 5], ...T1("line"), speaking: 3 },
+  "I7-12": { r: [16, 17], l: [16, 17], g: [20, 19], v: [1], mock: "mock-16", skill: "mock" },
+  /* Academic IELTS Band 8+: every Band 7–8+ test once, then the hardest Band 6–7 passages. */
+  "I8-01": { r: [7, 16], rt: ["reading-23", 1, "True, False, Not Given"], l: [15], lt: ["listening-19", 4, "a lecture"], g: [1, 20], v: [1, 3], ...T2("opinion"), speaking: 1 },
+  "I8-02": { r: [8, 15], rt: ["reading-15", 3, "Yes, No, Not Given"], l: [15], lt: ["listening-21", 4, "a lecture"], g: [22], v: [12, 6], ...T1("mixed"), speaking: 2 },
+  "I8-03": { r: [9], rt: ["reading-10", 2, "matching headings"], l: [10], lt: ["listening-04", 2, "plan labelling"], g: [10, 13], v: [21, 7], ...T1("map"), speaking: 3 },
+  "I8-04": { r: [6, 8], rt: ["reading-25", 3, "Yes, No, Not Given"], l: [14], lt: ["listening-17", 3, "an academic discussion"], g: [23], v: [17, 8], ...T2("discussion"), speaking: 3 },
+  "I8-05": { r: [10], rt: ["reading-12", 2, "matching information"], l: [15], lt: ["listening-10", 4, "a lecture"], g: [7], v: [11, 9], ...T2("problem"), speaking: 2 },
+  "I8-06": { r: [12], rt: ["reading-19", 2, "multiple choice"], l: [14], lt: ["listening-13", 3, "an academic discussion"], g: [18], v: [15, 24], ...T2("two-part"), speaking: 2 },
+  "I8-07": { r: [11], rt: ["reading-17", 2, "matching features"], l: [13], lt: ["listening-08", 2, "a talk"], g: [13], v: [20, 19], ...T1("process"), speaking: 1 },
+  "I8-08": { r: [13], rt: ["reading-08", 2, "summary completion"], l: [11, 14], lt: ["listening-02", 3, "flow-chart completion"], g: [15], v: [14, 9], ...T2("advantages"), speaking: 3 },
+  "I8-09": { r: [6, 15], rt: ["reading-09", 3, "a Passage 3 argument"], l: [15], lt: ["listening-14", 4, "a lecture"], g: [21], v: [22, 8], ...T2("opinion"), speaking: 3 },
+  "I8-10": { r: [14], rt: ["reading-07", 1, "table completion and short answers"], l: [15], lt: ["listening-16", 4, "a lecture"], g: [17, 22], v: [12, 6], ...T1("table"), speaking: 2 },
+  "I8-11": { r: [15], rt: ["reading-20", 3, "Passage 3"], l: [14], lt: ["listening-09", 3, "an academic discussion"], g: [19], v: [10, 15], ...T1("pie"), speaking: 2 },
+  "I8-12": { r: [16, 17], l: [16, 17], g: [20, 1], v: [1, 22], mock: "mock-11", skill: "mock" },
 };
 
 export type Band9Link = { book: string; label: string; href: string; ready: boolean };
+
+function testPart(skill: "reading" | "listening", [id, n, what]: TestPart): Band9Link {
+  const t = getTest(skill, id);
+  const unit = skill === "reading" ? "Passage" : "Part";
+  return {
+    book: skill === "reading" ? "IELTS Reading practice" : "IELTS Listening practice",
+    label: `${t?.title ?? id}, ${unit} ${n}: ${what}, marked at once`,
+    href: `/ielts/practice/${skill}/${id}/${n}`,
+    ready: !!t,
+  };
+}
 
 function chapter(book: LangBook, no: number): Band9Link | null {
   const o = LANG_BOOKS[book];
@@ -84,6 +143,14 @@ export function band9Links(code: string): Band9Link[] {
   const r = BAND9_LINKS[code.toUpperCase()];
   if (!r) return [];
   const out: Band9Link[] = [];
+  for (const n of r.r ?? []) { const c = chapter("reading", n); if (c) out.push(c); }
+  if (r.rt) out.push(testPart("reading", r.rt));
+  for (const n of r.l ?? []) { const c = chapter("listening", n); if (c) out.push(c); }
+  if (r.lt) out.push(testPart("listening", r.lt));
+  if (r.mock) {
+    const m = MOCK_TESTS.find((x) => x.id === r.mock);
+    if (m) out.push({ book: "IELTS mock test", label: `${m.title}: all four papers, timed as in the exam`, href: `/tests/mock/${m.id}`, ready: true });
+  }
   for (const n of r.g) { const c = chapter("grammar", n); if (c) out.push(c); }
   for (const n of r.v) { const c = chapter("vocabulary", n); if (c) out.push(c); }
   if (r.writing) out.push({ book: "IELTS Writing practice", label: `Task ${r.writing.task}: ${TYPE_LABEL[r.writing.type] ?? r.writing.type}, marked to the band descriptors`, href: `/writing?task=${r.writing.task}&type=${r.writing.type}`, ready: true });
@@ -94,7 +161,7 @@ export function band9Links(code: string): Band9Link[] {
       href: `/speaking?part=${r.speaking === 1 ? 1 : 2}`,
       ready: true,
     });
-  if (r.skill === "mock") {
+  if (r.skill === "mock" && !r.mock) {
     out.push({ book: "IELTS Speaking mock test", label: "A full Speaking test, Parts 1 to 3", href: "/speaking/mock", ready: true });
     out.push({ book: "IELTS Writing guide", label: "What Band 9 means for each criterion", href: "/writing/guide", ready: true });
   }

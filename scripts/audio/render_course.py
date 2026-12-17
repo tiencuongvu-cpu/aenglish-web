@@ -7,6 +7,8 @@ import hashlib, json, os, re, subprocess, sys
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 from kokoro_onnx.tokenizer import Tokenizer
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from native_say import native  # IELTS, years, decades, spelled names, symbols: read the native way
 
 MODELS = os.environ.get("KOKORO_MODELS", "/home/claude/tts/models")
 CACHE = os.environ.get("KOKORO_CACHE", "/tmp/kokoro-course-cache")
@@ -30,11 +32,15 @@ SAY = {
     "mì": "mee", "phở": "fuh", "trù": "choo", "tuồng": "too-ong", "Đà": "Dah", "Đình": "Dinh", "Đạt": "Dat",
     "Định": "Dinh", "Đức": "Dook", "đàn": "dan", "đồng": "dong",
 }
+# Names and words in the Academic IELTS course recordings.
+SAY.update({"Dương": "Zoo-ung", "Hạnh": "Hun", "Mộc": "Mop", "Phát": "Fat", "Sùng": "Soong", "Thủy": "Twee",
+            "Tâm": "Tum", "Tết": "Tet", "dó": "zaw", "Hồng": "Hong"})
 # "Hway" is read as a letter H; spell Huế the way it sounds.
 SAY["Huế"] = "Hoo-ay"
 SAY_KEYS = sorted(SAY, key=len, reverse=True)
 
 def speakable(text):
+    text = native(text)
     for key in SAY_KEYS:
         text = text.replace(key, SAY[key])
     text = text.replace("…", "...").replace("—", ", ").replace("–", ", ")
@@ -53,7 +59,11 @@ UK_WORDS = ("british", "australian", "irish", "nigerian", "indian", "italian", "
 # Words a minute for each level: slow and clear at A1, close to IELTS pace from B2.
 # Kokoro starts to drag its vowels below about 0.7, so the slowest levels stop a little above that and get longer pauses.
 FLOOR = {"A1": 0.66, "A2": 0.7}
-TARGET_WPM = {"A1": 120, "A2": 132, "B1": 145, "B2": 158, "C1": 166, "C2": 172}
+TARGET_WPM = {"A1": 120, "A2": 132, "B1": 145,
+              # B2 and above: natural speed (17 Dec 2026), rising to the IELTS test pace at C2.
+              "B2": 172, "C1": 182, "C2": 190,
+              # Academic IELTS courses: the pace of the IELTS practice tests (about 195 words a minute while speaking), a touch gentler in Band 5–7.
+              "I5": 185, "I7": 195, "I8": 195}
 
 def cast(speakers):
     used, out = set(), {}

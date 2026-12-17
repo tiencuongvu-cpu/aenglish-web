@@ -8,6 +8,9 @@ import DoneBadge from "@/components/progress/DoneBadge";
 import { planOf } from "@/lib/course/framework";
 import { courseOfLevel, introHref } from "@/lib/course/catalogue";
 import { ALL_LEVELS, courseNameOf, coursePath, IELTS_LEVELS, isIeltsLevel, isLevel, LEVELS, levelItems, levelLabel, unitSlug } from "@/lib/course/online";
+import { coreBookHref } from "@/lib/book/web";
+import CourseProgress from "@/components/course/CourseProgress";
+import { PASS_PCT } from "@/lib/course/certificate";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => ALL_LEVELS.map((l) => ({ level: l.toLowerCase() }));
@@ -62,7 +65,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
               {hasBook && (
                 <>
                   <a href={`/course/${lv.toLowerCase()}/book`} className="btn btn-white" download>Download the {ielts ? "course" : lv} book (PDF, members)</a>
-                  <a href={ielts ? `/books/course-${lv.toLowerCase()}` : `/books/core-${lv.toLowerCase()}`} className="btn-ghost">Read the book online</a>
+                  <a href={coreBookHref(lv)} className="btn-ghost">Read the book online</a>
                 </>
               )}
               <div className="flex flex-wrap gap-2">
@@ -71,6 +74,12 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
                 ))}
               </div>
             </div>
+            <CourseProgress
+              level={lv}
+              unitSlugs={Array.from({ length: 12 }, (_, i) => unitSlug(`${lv}-${String(i + 1).padStart(2, "0")}`))}
+              testSlug={unitSlug(`${lv}-T`)}
+              pass={PASS_PCT}
+            />
           </div>
         </header>
         <section className="container-x py-12">

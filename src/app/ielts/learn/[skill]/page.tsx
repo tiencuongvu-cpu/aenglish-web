@@ -27,7 +27,7 @@ export default async function LearnSkill({ params }: P) {
       <main className="bg-paper-2/60">
         <div className="container-x max-w-4xl py-8 sm:py-10">
           <IeltsTabs active="learn" />
-          <Link href="/ielts" className="mt-4 inline-block text-sm font-semibold text-mute hover:text-ink">← IELTS centre</Link>
+          <Link href="/ielts" className="mt-4 inline-block text-sm font-semibold text-mute hover:text-ink">← IELTS practice</Link>
           <p className="eyebrow mt-3">Learn · {list.length} lessons</p>
           <h1 className="h1 mt-1">Learn IELTS {SKILL_NAME[skill]}</h1>
           <p className="mt-2 max-w-2xl text-ink-2">Each lesson takes about ten minutes: the method, a worked example, the mistakes learners often make, and a quick check. Then practise on real questions.</p>

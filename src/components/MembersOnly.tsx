@@ -30,7 +30,7 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
         <SiteHeader />
         <main className="container-x py-12 sm:py-16">
           <section className="card-pop mx-auto max-w-2xl p-8 text-center">
-            <p className="eyebrow justify-center">{w.eyebrow} · members only</p>
+            <p className="eyebrow justify-center">{w.eyebrow} · {skill === "Course" ? "enrolled students" : "free account"}</p>
             <h1 className="h1 mt-3">Your account is waiting for approval</h1>
             <p className="mx-auto mt-3 max-w-lg text-ink-2">
               {profile?.status === "rejected"
@@ -52,7 +52,7 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
       <SiteHeader />
       <main className="container-x py-12 sm:py-16">
         <section className="card-pop mx-auto max-w-2xl p-8 text-center">
-          <p className="eyebrow justify-center">{w.eyebrow} · members only</p>
+          <p className="eyebrow justify-center">{w.eyebrow} · {skill === "Course" ? "enrolled students" : "free account"}</p>
           <h1 className="h1 mt-3">{w.title}</h1>
           <p className="mx-auto mt-3 max-w-lg text-ink-2">
             {skill === "Writing"

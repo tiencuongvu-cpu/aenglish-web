@@ -44,7 +44,7 @@ export default function BookPromo({ from = "home" }: { from?: "home" | "about" }
         </ul>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <Link href="/books" className="btn btn-accent btn-lg">See all books</Link>
-          <Link href="/ielts" className="btn-ghost btn-lg">Start in the IELTS centre</Link>
+          <Link href="/ielts" className="btn-ghost btn-lg">Start free IELTS practice</Link>
         </div>
         <p className="mt-4 text-xs text-mute">Original material written by Aenglish. Not an official Cambridge or IELTS publication.</p>
       </div>

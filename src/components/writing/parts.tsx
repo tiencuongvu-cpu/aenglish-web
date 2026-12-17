@@ -32,7 +32,7 @@ export function WritingTabs({ active, signedIn }: { active: "bank" | "guide" | "
   const tabs: [string, string, typeof active][] = [
     ["/writing", "Question bank", "bank"],
     ["/writing/guide", "How marking works", "guide"],
-    ["/writing/progress", signedIn ? "My writing progress" : "Progress (members)", "progress"],
+    ["/writing/progress", signedIn ? "My writing progress" : "Progress (free account)", "progress"],
   ];
   return (
     <nav className="flex flex-wrap gap-2" aria-label="Writing">

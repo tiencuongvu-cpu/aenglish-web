@@ -21,7 +21,7 @@ export default async function TeachPage() {
     {
       icon: "📚",
       title: "Materials ready to teach",
-      text: `${COURSES.length} full courses (Core English A1 to C2 and ${ielts} Academic IELTS courses) with units, books and homework books, two new lessons every week, ${counts.reading} Reading and ${counts.listening} Listening tests and ${counts.mock} full mock tests, with every answer explained.`,
+      text: `${COURSES.length} full courses (Core English A1 to C2 and ${ielts} Academic IELTS courses) with units, books and homework books, two new lessons every week, ${counts.reading} Reading and ${counts.listening} Listening tests and a growing set of full mock tests, with every answer explained.`,
     },
     {
       icon: "✨",

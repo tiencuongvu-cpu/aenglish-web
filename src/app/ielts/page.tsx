@@ -5,7 +5,7 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { LEARN, LEARN_SKILLS, SKILL_NAME } from "@/lib/ielts-learn";
 import type { LearnSkill } from "@/lib/ielts-learn/types";
-import { readyMocks, testCounts } from "@/lib/ielts-tests/ready";
+import { testCounts } from "@/lib/ielts-tests/ready";
 import { TASK1, TASK2 } from "@/lib/writing";
 import { vnd } from "@/lib/course/catalogue";
 import { offerLabel, offerOpen, offerPrice } from "@/lib/course/pricing";
@@ -24,7 +24,6 @@ const ICON: Record<LearnSkill, string> = { listening: "🎧", reading: "📖", w
 export default async function IeltsCentre() {
   const pricing = await getPricing();
   const c = testCounts();
-  const mocks = readyMocks().length;
   const TEST: Record<LearnSkill, { href: string; label: string; note: string }> = {
     listening: { href: "/tests#listening", label: "Full Listening tests", note: `${c.listening} full tests, 40 questions each` },
     reading: { href: "/tests#reading", label: "Full Reading tests", note: `${c.reading} full tests, 60 minutes each` },
@@ -62,7 +61,7 @@ export default async function IeltsCentre() {
               <Tag kind="free" />
               <p className="mt-2 font-extrabold">Free with an account</p>
               <p className="mt-1 text-sm text-ink-2">
-                Practice sets, full Reading and Listening tests, {mocks} mock tests, Writing and Speaking with AI marking, and all the books.{" "}
+                Practice sets, full Reading and Listening tests, full mock tests, Writing and Speaking with AI marking, and all the books.{" "}
                 <Link href="/join" className="font-bold text-brand-600 underline">Create a free account</Link>
               </p>
             </div>
@@ -134,7 +133,7 @@ export default async function IeltsCentre() {
               <p className="mt-2 text-ink-2">
                 Listening, Reading, Writing and Speaking in the real order, in one sitting or over several days. When all four are done you get an Aenglish Predicted Score Report: each skill&apos;s band, your overall band, an approximate CEFR level and the next steps for each skill. It is a prediction from our mock test, not an official IELTS result.
               </p>
-              <Link href="/tests#mock" className="btn btn-accent mt-4">{mocks} full mock tests</Link>
+              <Link href="/tests#mock" className="btn btn-accent mt-4">Take a full mock test</Link>
             </div>
             <div className="card p-5">
               <p className="font-display text-lg font-extrabold">Study with the books</p>

@@ -5,7 +5,7 @@
  *      General English check does not use).
  *   2. Listening: Parts 2, 3 and 4 of Listening Test 22 (30 questions, about 8 minutes of audio).
  *   3. Reading: Passage 2 of Reading Test 26 (one passage, 20 minutes).
- * Neither test is part of the 20 full mock tests. Bands use the site's usual raw-score tables.
+ * Neither test is part of the full mock tests. Bands use the site's usual raw-score tables.
  */
 import { COURSE_CHECKS } from "@/lib/course/units";
 import { getTest } from "@/lib/ielts-tests";

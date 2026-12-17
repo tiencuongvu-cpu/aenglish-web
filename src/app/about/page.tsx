@@ -5,24 +5,30 @@ import BookPromo from "@/components/BookPromo";
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
+import { COURSES, OFFER, PRICE, SERIES_NAME, introHref, offerOpen, offerPrice, vnd } from "@/lib/course/catalogue";
+import { CONTACT } from "@/lib/content/site";
+
+/** Re-read every 10 minutes, so the early-registration offer disappears on time (same as /courses). */
+export const revalidate = 600;
 
 export const metadata = {
   title: "About us",
-  description: "Aenglish is a small online English school in Vietnam that teaches with at least one real news story every week.",
+  description: "Aenglish is a small online English school from Vietnam: free weekly lessons on real stories, Core English courses from A1 to C2 and Academic IELTS courses up to Band 8+.",
 };
 
 const BELIEFS: [string, string, string][] = [
   ["Real English, from real life", "Every week starts with a true story from the news, rewritten for each level. You learn the words people actually use right now, not lists from an old textbook.", "bg-lime-100"],
   ["A little every week", "Short, regular practice beats long, rare cramming. At least one story, five steps, every week: that is how small wins turn into big results by the end of the year.", "bg-sky-100"],
   ["Feedback you can use", "A mark alone does not help you improve. Every piece of work gets a short, clear comment: one thing you did well and one thing to do next.", "bg-butter-100"],
-  ["Everyone can see progress", "Your dashboard shows your streak, your strongest skill and your next focus, so you always know where you are and what to do next.", "bg-lilac-100"],
+  ["Everyone can see progress", "Your dashboard shows your streak, your scores and the lessons picked for you, each with the reason why, so you always know what to do next. Parents can follow along with a private link.", "bg-lilac-100"],
 ];
 
 const PROMISES = [
   "Lessons are written by our own teachers and checked against the CEFR.",
   "Small online classes, so the teacher knows every student by name.",
   "Exam practice in the style of Cambridge English and IELTS, never copied material.",
-  "Our own six-book Academic IELTS series and A1–C2 course books, free for every member and updated whenever we add new material.",
+  "Our own books: the six-book Academic IELTS series and a Core English book for every level from A1 to C2. Read them online or download the PDF, free for every member and updated whenever we add new material.",
+  "Writing and Speaking marked at once against the IELTS band descriptors, with the reason for every mark. On our courses, your teacher checks it too.",
   "We only celebrate students in the Hall of Fame when they (or their parents) agree.",
   "Honest advice: if a course is not right for you, we will tell you.",
 ];
@@ -42,7 +48,7 @@ export default async function AboutPage() {
                 We teach English with at least one true story a week.
               </h1>
               <p className="mt-6 max-w-xl text-lg text-white/85">
-                Aenglish is a small online school from Vietnam for teenagers and adults, from A1 to C2. We believe the best way to learn a language is to use it for things that matter.
+                Aenglish is a small online school from Vietnam for teenagers and adults, from A1 to C2 and on to Academic IELTS. We believe the best way to learn a language is to use it for things that matter.
               </p>
             </div>
             <figure className=" rounded-3xl border border-line bg-paper p-6 text-ink shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
@@ -71,6 +77,53 @@ export default async function AboutPage() {
                 <p className="mt-3 text-ink-2">{d}</p>
               </div>
             ))}
+          </div>
+        </section>
+
+        <section id="how-it-works" className="border-t border-line bg-paper-2/40 py-16 sm:py-20">
+          <div className="container-x">
+            <div className="max-w-2xl">
+              <p className="eyebrow">How Aenglish works</p>
+              <h2 className="section-title mt-3">Start free, then learn with a teacher</h2>
+            </div>
+            <div className="mt-10 grid gap-5 lg:grid-cols-3">
+              <div className="card bg-white" data-about-step="free">
+                <p className="chip bg-lime-100">Free for everyone</p>
+                <h3 className="mt-3 font-display text-2xl font-bold">Lessons and the level check</h3>
+                <p className="mt-3 text-ink-2">Two new lessons every week on real stories and IELTS topics, the free IELTS lessons, the level check and the word game.</p>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  <Link href="/library" className="btn-soft">Lessons</Link>
+                  <Link href="/ielts" className="btn-soft">IELTS</Link>
+                  <Link href="/level-test" className="btn-soft">Level check</Link>
+                </div>
+              </div>
+              <div className="card bg-white" data-about-step="account">
+                <p className="chip bg-sky-100">Free account</p>
+                <h3 className="mt-3 font-display text-2xl font-bold">Your own dashboard</h3>
+                <p className="mt-3 text-ink-2">Your progress is saved, you earn Aenglish points, and you get lessons picked for you. Once we approve your account you also get our books, the practice and mock tests, and AI marking for Writing and Speaking.</p>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  <Link href="/join" className="btn-soft">Create an account</Link>
+                  <Link href="/points" className="btn-soft">Aenglish points</Link>
+                </div>
+              </div>
+              <div className="card bg-white" data-about-step="courses">
+                <p className="chip bg-butter-100">Courses</p>
+                <h3 className="mt-3 font-display text-2xl font-bold">A full programme with a teacher</h3>
+                <p className="mt-3 text-ink-2">
+                  {SERIES_NAME.core}: {vnd(PRICE.core)} a course. {SERIES_NAME.ielts}: {vnd(PRICE.ielts)} a course. Live classes, a day-by-day plan, homework on the site, tests and a certificate when you finish.
+                </p>
+                {offerOpen() && (
+                  <p className="mt-3 rounded-2xl bg-tang-100 p-3 text-sm font-semibold" data-about-offer>
+                    Register by {OFFER.label}: {OFFER.pct}% off ({vnd(offerPrice(PRICE.core))} and {vnd(offerPrice(PRICE.ielts))}), plus up to {OFFER.pointsMax}% more with your Aenglish points.
+                  </p>
+                )}
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {COURSES.map((c) => (
+                    <Link key={c.slug} href={introHref(c)} className="chip bg-paper hover:bg-lime-100">{c.short}</Link>
+                  ))}
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -120,17 +173,17 @@ export default async function AboutPage() {
           <div className="grid gap-5 md:grid-cols-3">
             <Link href="/level-test" className="group rounded-3xl border border-line bg-tang-500 p-7 transition hover:-translate-y-1 ">
               <p className="font-display text-2xl font-bold">Find your level</p>
-              <p className="mt-2 text-ink/80">18 questions, about 5 minutes.</p>
+              <p className="mt-2 text-ink/80">Free, about 5 minutes.</p>
               <p className="mt-6 font-bold">Start the check →</p>
             </Link>
             <Link href="/courses" className="group rounded-3xl border border-line bg-sky-100 p-7 transition hover:-translate-y-1 ">
               <p className="font-display text-2xl font-bold">See the courses</p>
-              <p className="mt-2 text-ink-2">Six levels, one clear path.</p>
+              <p className="mt-2 text-ink-2">Nine courses: Core English A1 to C2 and Academic IELTS up to Band 8+.</p>
               <p className="mt-6 font-bold">Compare courses →</p>
             </Link>
             <Link href="/contact" className="group rounded-3xl border border-line bg-lilac-100 p-7 transition hover:-translate-y-1 ">
               <p className="font-display text-2xl font-bold">Ask us anything</p>
-              <p className="mt-2 text-ink-2">We reply within one working day.</p>
+              <p className="mt-2 text-ink-2">{CONTACT.replyTime}</p>
               <p className="mt-6 font-bold">Send a message →</p>
             </Link>
           </div>

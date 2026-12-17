@@ -14,7 +14,7 @@ export default async function TeachPage() {
       title="Teach with Aenglish"
       formTitle="Apply to teach"
       lead="Create classes, set work, mark it online and use our CEFR-aligned news lessons every week."
-      points={["Create classes and share a 6-character join code", "Weekly news lessons at three levels, plus materials", "Online marking with a comment bank, reports and shout-outs"]}
+      points={["Create classes and share a 6-character join code", "Two new lessons a week from A1 to C2, plus our course units and books", "AI first marks for Writing and Speaking, a comment bank, homework tracking and reports"]}
     >
       <AuthPanel role="teacher" />
     </PortalShell>

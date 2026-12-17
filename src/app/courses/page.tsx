@@ -24,15 +24,16 @@ export default async function CoursesPage() {
         <header className="border-b border-line bg-white">
           <div className="container-x grid gap-8 py-14 sm:py-20 lg:grid-cols-[1.4fr_1fr] lg:items-end">
             <div>
-              <p className="eyebrow">Aenglish courses</p>
+              <p className="eyebrow">Aenglish courses <span className="ml-1 inline-block rounded-full border border-ink bg-tang-400 px-1.5 py-px align-[2px] text-[10px] leading-tight font-extrabold tracking-wide text-ink uppercase">Enrol</span></p>
               <h1 className="section-title mt-3">A clear path from your first word to Band 9.</h1>
               <p className="mt-5 max-w-2xl text-lg text-ink-2">
                 Nine courses in two series. <b>Core English</b> takes you through the six CEFR levels, A1 to C2. <b>Academic IELTS</b> trains you for the exam in three steps: Band 5–7, Band 7–8 and Band 8+. Every course has small live classes, a unit online for every week, homework for every day, two reviews and a final test, so you always know where you are and what comes next.
               </p>
+              <p className="mt-3 max-w-2xl text-ink-2">Courses are paid programmes with a teacher. Want to practise first? <Link href="/ielts" className="font-bold text-ink underline">Free IELTS practice</Link> is open to everyone.</p>
             </div>
             <div className="card-pop bg-lime-100">
               <p className="font-display text-xl font-bold">Not sure which course?</p>
-              <p className="mt-1 text-sm text-ink-2">Take the free level check, or a free IELTS practice test, and we suggest a course straight away.</p>
+              <p className="mt-1 text-sm text-ink-2">Take a free level check: English (A1 to C2) or IELTS. You get your level, a report on each skill and the course that fits you, straight away.</p>
               <div className="mt-4 flex flex-wrap gap-2">
                 <Link href="/level-test" className="btn">Check my level</Link>
                 <Link href="/trial" className="btn-ghost">Free trial lesson</Link>

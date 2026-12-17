@@ -1,4 +1,6 @@
 import Link from "next/link";
+import PlacementCard from "@/components/placement/PlacementCard";
+import { placementsOf } from "@/lib/placement/store";
 import { notFound } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
 import ConfirmButton from "@/components/ConfirmButton";
@@ -37,7 +39,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
   const { data: st } = await supabase.from("profiles").select("id, full_name, username, role, parent_email").eq("id", id).maybeSingle();
   if (!st || st.role !== "student") notFound();
 
-  const [{ data: classes }, { data: sum }, { data: notes }, { data: w }, { data: s }, statsMap, { data: lessonRows }, { data: levelRows }] = await Promise.all([
+  const [{ data: classes }, { data: sum }, { data: notes }, { data: w }, { data: s }, statsMap, { data: lessonRows }, placements] = await Promise.all([
     supabase.from("class_members").select("classes(id, name, level)").eq("student_id", id),
     supabase.from("progress_summaries").select("summary, engine, updated_at").eq("student_id", id).maybeSingle(),
     supabase.from("student_notes").select("id, kind, body, author_id, author_name, created_at").eq("student_id", id).order("created_at", { ascending: false }),
@@ -45,7 +47,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
     supabase.from("speaking_attempts").select("id, mode, set_id, overall, fc, lr, gra, pr, engine, created_at").eq("user_id", id).order("created_at", { ascending: false }).limit(30),
     loadStudyStats(supabase, [id]),
     supabase.from("lesson_results").select("slug, title, level, score, total, done_parts, all_parts, updated_at").eq("student_id", id).order("updated_at", { ascending: false }).limit(200),
-    supabase.from("level_checks").select("level, score, total, taken_at").eq("student_id", id).order("taken_at", { ascending: false }).limit(5),
+    placementsOf(supabase, id, 10),
   ]);
   const stats = statsMap.get(id) ?? EMPTY_STATS;
   // Monthly report for parents: this month and the two before (Vietnam time).
@@ -58,7 +60,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
   ]);
   const site = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
   const lessons = (lessonRows ?? []) as LessonResult[];
-  const levelChecks = (levelRows ?? []) as LevelCheck[];
+  const levelChecks: LevelCheck[] = placements;
   const cls = (classes ?? []).map((c) => c.classes as unknown as { id: string; name: string; level: string } | null).filter(Boolean) as { id: string; name: string; level: string }[];
   const writing = (w ?? []) as { id: string; task: number; prompt_id: string; overall: number; ta: number; cc: number; lr: number; gra: number; engine: string; created_at: string }[];
   const speaking = (s ?? []) as { id: string; mode: string; set_id: string; overall: number; fc: number; lr: number; gra: number; pr: number; engine: string; created_at: string }[];
@@ -104,9 +106,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
         <div className="grid gap-6 lg:grid-cols-[1fr_1.4fr] [&>*]:min-w-0" id="study">
           <div className="space-y-3">
             <StudyWeekCard stats={stats} you={false} name={fname} level={levelChecks[0] ?? null} />
-            {levelChecks.length > 1 && (
-              <p className="px-2 text-xs text-mute">Earlier level checks: {levelChecks.slice(1).map((l) => `${l.level} (${fmtDate(l.taken_at)})`).join(", ")}</p>
-            )}
+            <PlacementCard rows={placements} who="staff" />
           </div>
           <LessonResultsList rows={lessons} you={false} />
         </div>

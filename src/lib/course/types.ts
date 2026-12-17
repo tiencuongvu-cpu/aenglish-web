@@ -1,5 +1,5 @@
 /**
- * The A* English core course, A1 to C2 (CEFR). One level = one course book of 12 units + 2 review units.
+ * The Aenglish Core English course, A1 to C2 (CEFR). One level = one course book of 12 units + 2 review units.
  * A unit is plain data, so the same unit feeds the printable course book (/course-print/[level], same
  * layout as the Academic IELTS book) and, later, the online unit page with auto-marked exercises.
  * All content is original and written to the CEFR. Nothing is copied from published course books.

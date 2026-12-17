@@ -56,6 +56,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
               <div>
                 <div className="flex flex-wrap items-center gap-2">
                   <span className={`chip font-bold text-white ${col.solid}`}>{c.short}</span>
+                  <span className="chip border border-ink bg-tang-400 text-[11px] font-extrabold tracking-wide uppercase">Enrol</span>
                   <span className="chip bg-paper-2">{c.weeks} weeks</span>
                   <span className="chip bg-paper-2">{c.classes} classes · {hours} hours</span>
                   <span className="chip bg-paper-2">12 units · 2 reviews · 1 test</span>
@@ -68,9 +69,10 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
                 <Price course={c} size="lg" />
                 <div className="mt-5 flex flex-wrap gap-2">
                   <Link href={`/courses/register?course=${c.slug}`} className="btn btn-accent btn-lg">Register</Link>
-                  <Link href="/level-test" className="btn-ghost btn-lg">Check my level</Link>
+                  <Link href={c.series === "ielts" ? "/level-test/ielts" : "/level-test/english"} className="btn-ghost btn-lg">Check my level</Link>
                 </div>
                 <p className="mt-4 text-xs text-mute">No payment online. We email you within a day to confirm your place, the class times and the fee.</p>
+                <p className="mt-2 text-xs text-mute">Courses are paid programmes with a teacher. Want to practise first? <Link href="/ielts" className="font-bold text-ink underline">Free IELTS practice</Link> is open to everyone.</p>
               </div>
             </div>
           </div>
@@ -104,7 +106,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
                     <li key={x} className="flex gap-2.5"><span className={`mt-0.5 font-bold ${col.text}`}>→</span>{x}</li>
                   ))}
                 </ul>
-                <p className="mt-4 rounded-xl bg-lime-100 px-4 py-3 text-sm"><b>Check first:</b> {c.check} <Link href="/level-test" className="font-bold underline">Level check</Link>{c.series === "ielts" && <> · <Link href="/ielts/practice" className="font-bold underline">IELTS practice tests</Link></>}</p>
+                <p className="mt-4 rounded-xl bg-lime-100 px-4 py-3 text-sm"><b>Check first:</b> {c.check} <Link href={c.series === "ielts" ? "/level-test/ielts" : "/level-test/english"} className="font-bold underline">{c.series === "ielts" ? "IELTS level check" : "English level check"}</Link>{c.series === "ielts" && <> · <Link href="/ielts/practice" className="font-bold underline">IELTS practice tests</Link></>}</p>
               </div>
               <div>
                 <p className="eyebrow">What&apos;s included</p>

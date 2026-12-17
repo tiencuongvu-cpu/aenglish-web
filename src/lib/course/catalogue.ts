@@ -40,18 +40,18 @@ export const offerPrice = (price: number) => Math.round((price * (100 - OFFER.pc
 export const vnd = (n: number) => `${n.toLocaleString("en-US")}đ`;
 
 const CORE_ENTRY: Record<string, { entry: string[]; check: string }> = {
-  A1: { entry: ["Complete beginners, or learners who know only a few words.", "Age 12 and up; adults welcome."], check: "No test needed. If you already know some English, take the free level check: A1 is right if it suggests Pre-A1 or A1." },
-  A2: { entry: ["You finished A1, or you can talk about yourself, your family and your day in simple sentences.", "Level check result: A2."], check: "Take the free level check, or finish the A1 end-of-level test." },
-  B1: { entry: ["You finished A2, or you can handle everyday situations and write a short email.", "Level check result: B1, or IELTS around 4.0."], check: "Take the free level check, or finish the A2 end-of-level test." },
-  B2: { entry: ["You finished B1, or you can follow the main points of clear talks and write simple connected texts.", "Level check result: B2, or IELTS around 5.0–5.5."], check: "Take the free level check, or finish the B1 end-of-level test." },
-  C1: { entry: ["You finished B2, or you can follow most talks and write clear, detailed texts.", "Level check result: C1, or IELTS around 6.5."], check: "Take the free level check, or finish the B2 end-of-level test." },
-  C2: { entry: ["You finished C1, or you use English fluently for study or work.", "IELTS around 7.0–7.5, or a C1 certificate."], check: "Take the free level check and a short speaking interview with the teacher." },
+  A1: { entry: ["Complete beginners, or learners who know only a few words.", "Age 12 and up; adults welcome."], check: "No test needed. If you already know some English, take the free English level check: it recommends A1 when you are not yet secure at A1." },
+  A2: { entry: ["You finished A1, or you can talk about yourself, your family and your day in simple sentences.", "English level check: secure at A1 (it then recommends A2)."], check: "Take the free English level check, or finish the A1 end-of-level test." },
+  B1: { entry: ["You finished A2, or you can handle everyday situations and write a short email.", "English level check: secure at A2 (it then recommends B1), or IELTS 3.5 or below."], check: "Take the free English level check, or finish the A2 end-of-level test." },
+  B2: { entry: ["You finished B1, or you can follow the main points of clear talks and write simple connected texts.", "English level check: secure at B1 (it then recommends B2), or IELTS around 4.0."], check: "Take the free English level check, or finish the B1 end-of-level test." },
+  C1: { entry: ["You finished B2, or you can follow most talks and write clear, detailed texts.", "English level check: secure at B2 (it then recommends C1), or IELTS around 5.5–6.5."], check: "Take the free English level check, or finish the B2 end-of-level test." },
+  C2: { entry: ["You finished C1, or you use English fluently for study or work.", "English level check: secure at C1 (it then recommends C2), or IELTS around 7.0–7.5, or a C1 certificate."], check: "Take the free English level check and a short speaking interview with the teacher." },
 };
 
 const IELTS_ENTRY: Record<string, { entry: string[]; check: string; next?: string }> = {
-  I5: { entry: ["IELTS around 4.5–5.5 (or a B1 to B2 level), aiming at 6.5–7.0.", "You can read a short article and write a paragraph without much help."], check: "Take a free IELTS practice test (Reading and Listening are marked at once) or the level check.", next: "ielts-band-7-8" },
-  I7: { entry: ["IELTS 6.5 overall (or about 6.0 with no skill below 5.5), aiming at 7.5–8.0.", "Or you finished the Band 5–7 course."], check: "Send us a recent IELTS result, or take a free full practice test and a Writing task marked by the site.", next: "ielts-band-8-plus" },
-  I8: { entry: ["IELTS 7.5 overall, or 7.0 with two skills at 7.5 or more, aiming at 8.5–9.0.", "Or you finished the Band 7–8 course."], check: "Send us a recent IELTS result, or take a full practice test; the teacher reviews one Writing task and a short speaking interview." },
+  I5: { entry: ["IELTS around 4.5–5.5 (or a B1 to B2 level), aiming at 6.5–7.0.", "You can read a short article and write a paragraph without much help."], check: "Take the free IELTS level check (Listening, Reading, grammar and vocabulary; marked at once), or send us a recent IELTS result.", next: "ielts-band-7-8" },
+  I7: { entry: ["IELTS 6.5 overall (or about 6.0 with no skill below 5.5), aiming at 7.5–8.0.", "Or you finished the Band 5–7 course."], check: "Take the free IELTS level check and one Writing Task 2 marked on the site, or send us a recent IELTS result.", next: "ielts-band-8-plus" },
+  I8: { entry: ["IELTS 7.5 overall, or 7.0 with two skills at 7.5 or more, aiming at 8.5–9.0.", "Or you finished the Band 7–8 course."], check: "Take the free IELTS level check, or send us a recent IELTS result; the teacher reviews one Writing task and a short speaking interview." },
 };
 
 const CORE_SLUGS: Level[] = ["A1", "A2", "B1", "B2", "C1", "C2"];

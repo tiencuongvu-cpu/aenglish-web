@@ -45,7 +45,7 @@ export async function noticeAction(_prev: Result, formData: FormData): Promise<R
   if (formData.get("do") === "test") {
     const to = await contactEmailFor(ctx.userId);
     if (!to) return { error: "Add your own email in My account first, so the test has somewhere to go." };
-    if (DEMO || !mailReady()) return { ok: `${DEMO ? "Demo mode" : "Email is not set up on the server"}: 5 sample emails would go to ${to}.` };
+    if (DEMO || !mailReady()) return { ok: `${DEMO ? "Demo mode" : "Email is not set up on the server"}: 6 sample emails would go to ${to}.` };
     let n = 0;
     for (const m of sampleNotices()) {
       const r = await sendMail(to, `[Test] ${m.subject}`, m.text, m.html);

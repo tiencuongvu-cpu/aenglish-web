@@ -50,6 +50,8 @@ export async function getNoticeConfig(): Promise<NoticeConfig> {
 export type Notice = {
   kind: NoticeKind;
   ref: string;
+  /** Every task id this one email covers (late homework is grouped: one email per person per run). */
+  refs?: string[];
   studentId: string;
   student: string;
   recipient: "student" | "parent";
@@ -207,10 +209,52 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
       // Parent copies of late homework only if the parent has a page to look at.
       const footer = rc === "student" ? studentFooter() : parentFooter(tok ?? "");
       const m = noticeMessage(r.kind, rc, name, r.detail, footer, tok);
-      items.push({ ...base, to, ...m, skip });
+      items.push({ ...base, to, ...m, skip, detail: r.detail, tok } as Notice & { detail: Record<string, string>; tok?: string });
     }
   }
-  return { items };
+  return { items: groupHomework(items as (Notice & { detail: Record<string, string>; tok?: string })[]) };
+}
+
+/** Several late tasks for one person become ONE email that lists them all, so nobody gets a pile of emails. */
+function groupHomework(items: (Notice & { detail: Record<string, string>; tok?: string })[]): Notice[] {
+  const out: Notice[] = [];
+  const groups = new Map<string, (Notice & { detail: Record<string, string>; tok?: string })[]>();
+  for (const n of items) {
+    if (n.kind !== "homework_late" || n.skip) {
+      out.push(strip(n));
+      continue;
+    }
+    const k = `${n.studentId}|${n.recipient}`;
+    groups.set(k, [...(groups.get(k) ?? []), n]);
+  }
+  for (const g of groups.values()) {
+    if (g.length === 1) {
+      out.push({ ...strip(g[0]), refs: [g[0].ref] });
+      continue;
+    }
+    const n = g[0];
+    const footer = n.recipient === "student" ? studentFooter() : parentFooter(n.tok ?? "");
+    const m = lateListMessage(n.recipient, n.student, g.map((x) => `${x.detail.title} (${x.detail.cls}, due ${x.detail.due})`), footer, n.tok);
+    out.push({ ...strip(n), ...m, about: `${g.length} tasks`, refs: g.map((x) => x.ref) });
+  }
+  return out;
+}
+function strip(n: Notice & { detail?: unknown; tok?: unknown }): Notice {
+  const { detail: _d, tok: _t, ...rest } = n;
+  void _d;
+  void _t;
+  return rest;
+}
+
+export function lateListMessage(rc: "student" | "parent", name: string, lines: string[], footer: { text: string; html: string }, tok?: string) {
+  const f = first(name);
+  const parentPage = tok ? `${SITE}/parent/${tok}` : SITE;
+  const title = `${lines.length} homework tasks not handed in yet`;
+  const b =
+    rc === "student"
+      ? build({ title, lead: `Hi ${f}, these tasks were due and we haven't got them yet. It's not too late: hand them in and your teacher will still mark them.`, lines, button: ["Open my tasks", `${SITE}/student?tab=work`], footer })
+      : build({ title, lead: `Hello, this is a short note from Aenglish. ${name} has ${lines.length} tasks that were due and have not been handed in yet.`, lines, button: [`See ${f}'s progress`, parentPage], footer });
+  return { subject: title, ...b };
 }
 
 export function noticeMessage(kind: NoticeKind, rc: "student" | "parent", name: string, d: Record<string, string>, footer: { text: string; html: string }, tok?: string) {
@@ -269,8 +313,10 @@ export async function runNotices(opts: { force?: boolean } = {}): Promise<{ sent
     // Exception: "no email" / "no parent link" may change later, so those stay unlogged and are tried again.
     const retryLater = !!n.skip && /no email|no parent|not approved/.test(n.skip);
     if (status === "sent" || status === "failed" || (!retryLater && !DEMO && mailReady())) {
-      const { error: logErr } = await db.from("notify_log").insert({ kind: n.kind, ref: n.ref, student_id: n.studentId, recipient: n.recipient, status, note });
-      if (logErr && !/duplicate|unique/i.test(logErr.message)) console.error("[notices] log:", logErr.message);
+      for (const ref of n.refs ?? [n.ref]) {
+        const { error: logErr } = await db.from("notify_log").insert({ kind: n.kind, ref, student_id: n.studentId, recipient: n.recipient, status, note });
+        if (logErr && !/duplicate|unique/i.test(logErr.message)) console.error("[notices] log:", logErr.message);
+      }
     }
     if (status === "sent") sent++;
     else if (status === "failed") failed++;
@@ -306,6 +352,7 @@ export function sampleNotices(): { subject: string; text: string; html: string }
   return [
     noticeMessage("homework_late", "student", name, { title: "Writing Task 1: the bar chart", due: "15/12/2026", cls: "Class B1", link: `${SITE}/student` }, sf),
     noticeMessage("homework_late", "parent", name, { title: "Writing Task 1: the bar chart", due: "15/12/2026", cls: "Class B1", link: `${SITE}/student` }, pf, "sample-link"),
+    lateListMessage("student", name, ["Writing Task 1: the bar chart (Class B1, due 15/12/2026)", "Unit 4 homework (Class B1, due 16/12/2026)"], sf),
     noticeMessage("fee_soon", "student", name, { period: "January 2027", left: "2,100,000đ", due: "05/01/2027" }, sf),
     noticeMessage("fee_late", "parent", name, { period: "December 2026", left: "1,000,000đ", due: "10/12/2026" }, pf, "sample-link"),
     noticeMessage("report_new", "parent", name, { period: "2026-12" }, pf, "sample-link"),

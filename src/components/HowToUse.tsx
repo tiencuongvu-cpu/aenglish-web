@@ -11,15 +11,15 @@ type Step = { title: string; text: string; href?: string; link?: string };
 const GUIDES: Record<GuideRole, { title: string; intro: string; steps: Step[] }> = {
   student: {
     title: "How to use Aenglish: a 2-minute guide for students",
-    intro: "Everything you need is one click from this dashboard. Start at the top and work down.",
+    intro: "Your dashboard has four parts: Today (tasks, homework and fees), Practice, Progress and My work.",
     steps: [
       { title: "Do your teacher's tasks first", text: "Tasks from your teacher are at the top of this page, with their deadlines. Open one, do it and hand it in before the deadline.", href: "#tasks", link: "See my tasks" },
       { title: "Read your feedback", text: "Every piece of work you hand in, with its score and your teacher's or the AI examiner's comments, is saved in My work. Open it any time to learn from your mistakes.", href: "/student/work", link: "My work" },
       { title: "Practise IELTS Writing and Speaking", text: "Learn each task in free IELTS practice, then write or speak your answer and get a band score with clear steps to Band 9 in about a minute.", href: "/ielts", link: "IELTS practice" },
       { title: "Take Reading and Listening tests", text: "Full Academic tests with instant scores and an explanation for every answer. When you are ready, try a full mock test of all four skills.", href: "/tests", link: "IELTS tests" },
       { title: "Learn with lessons and books", text: "Two new lessons every week, the Core English course from A1 to C2 and the Academic IELTS books.", href: "/books", link: "Books" },
-      { title: "Keep your streak", text: "Study a little every day. Your weekly goal, streak and study plan are on this page. Keep your email up to date in your account so you get your teacher's tasks.", href: "/student/plan", link: "My study plan" },
-      { title: "Earn Aenglish points", text: "Every study day, lesson, essay, test and homework task earns points. 100 points = 1% off a course, up to 20%. Use them on an unpaid course bill in the Fees part of this page.", href: "/points", link: "How points work" },
+      { title: "Keep your streak", text: "Study a little every day. Your weekly goal, streak and study plan are in Progress. Keep your email up to date in your account so you get your teacher's tasks.", href: "/student/plan", link: "My study plan" },
+      { title: "Earn Aenglish points", text: "Every study day, lesson, essay, test and homework task earns points. 100 points = 1% off a course, up to 20%. Use them on an unpaid course bill under Fees in Today.", href: "/points", link: "How points work" },
     ],
   },
   teacher: {

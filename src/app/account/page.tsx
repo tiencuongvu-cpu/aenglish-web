@@ -89,7 +89,7 @@ export default async function AccountPage() {
 
         {profile.role === "student" && active && (
           <p className="text-sm text-mute">
-            Want one short email a week with the new story? Turn on the <Link href="/student#weekly-email" className="font-bold text-brand-700 underline">weekly story email</Link> on your dashboard.
+            Want one short email a week with the new story? Turn on the <Link href="/student?tab=work#weekly-email" className="font-bold text-brand-700 underline">weekly story email</Link> on your dashboard.
           </p>
         )}
       </main>

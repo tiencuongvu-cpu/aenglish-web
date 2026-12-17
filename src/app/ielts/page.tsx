@@ -13,7 +13,7 @@ import { PRICE, offerPrice, offerOpen, OFFER, vnd } from "@/lib/course/catalogue
 export const revalidate = 600;
 
 export const metadata = {
-  title: "IELTS Academic centre: learn, practise and test all four skills",
+  title: "Free IELTS Academic practice: learn, practise and test all four skills",
   description: "Learn every IELTS Academic question type, practise one type at a time with instant marking, take full tests with AI marking for Writing and Speaking, and get an Aenglish Predicted Score Report.",
 };
 

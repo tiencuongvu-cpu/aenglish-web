@@ -14,6 +14,7 @@ import { relTime } from "@/lib/format";
 import { EMPTY_STATS, lastSeen, loadStudyStats } from "@/lib/progress/study";
 import { deleteAccount } from "../../actions";
 import ActionForm from "@/components/ActionForm";
+import { findCv } from "@/lib/teacher-cv";
 
 export const metadata = { title: "Person" };
 
@@ -37,6 +38,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   const classes = ((memberships ?? []) as unknown as { classes: { id: string; name: string } | null }[]).map((m) => m.classes).filter(Boolean) as { id: string; name: string }[];
   const own = id === user.id;
   const waiting = p.role === "student" && p.status !== "active";
+  const cv = p.role === "teacher" ? await findCv(p.id) : null;
   const [classOptions, email, mail] = await Promise.all([
     waiting ? loadClassOptions(supabase) : Promise.resolve([]),
     createAdminClient().auth.admin.getUserById(id).then((r) => r.data?.user?.email ?? ""),
@@ -100,6 +102,19 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
                       {" "}· <Link href={`/teacher/students/${p.id}`} className="text-brand-700 underline">full progress</Link>
                       {" "}· <Link href={`/teacher/students/${p.id}/work`} className="text-brand-700 underline">all work</Link>
                     </>
+                  )}
+                </li>
+              )}
+              {p.role === "teacher" && (
+                <li>
+                  <b>CV:</b>{" "}
+                  {cv ? (
+                    <>
+                      <a href={`/admin/people/${p.id}/cv`} className="font-bold text-brand-700 underline">Download CV ({cv.ext.toUpperCase()}{cv.size ? `, ${Math.max(1, Math.round(cv.size / 1024))} KB` : ""})</a>
+                      {cv.at ? <span className="text-mute"> · sent {relTime(cv.at)}</span> : null}
+                    </>
+                  ) : (
+                    "not sent"
                   )}
                 </li>
               )}

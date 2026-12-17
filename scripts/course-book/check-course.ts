@@ -3,7 +3,7 @@
  * Run: npx jiti scripts/course-book/check-course.ts [CODE-PREFIX]   (e.g. B2 or B2-04)
  * Errors = must fix. Warnings = look at it.
  */
-import { COURSE_FRAMEWORK } from "../../src/lib/course/framework";
+import { ALL_PLANS } from "../../src/lib/course/framework";
 import { COURSE_UNITS, COURSE_CHECKS } from "../../src/lib/course/units";
 import type { Exercise, CourseUnit, CourseCheck } from "../../src/lib/course/types";
 
@@ -20,6 +20,9 @@ const LIMITS: Record<string, { reading: [number, number]; listening: [number, nu
   B2: { reading: [550, 800], listening: [380, 600], longturn: [220, 300] },
   C1: { reading: [750, 1000], listening: [480, 700], longturn: [250, 340] },
   C2: { reading: [900, 1250], listening: [550, 800], longturn: [280, 380] },
+  I5: { reading: [650, 880], listening: [420, 620], longturn: [210, 290] },
+  I7: { reading: [800, 1050], listening: [500, 700], longturn: [250, 340] },
+  I8: { reading: [950, 1200], listening: [580, 800], longturn: [290, 380] },
 };
 
 function checkEx(where: string, ex: Exercise, sourceText?: string) {
@@ -60,7 +63,7 @@ function checkEx(where: string, ex: Exercise, sourceText?: string) {
 
 function checkUnit(u: CourseUnit) {
   const w = u.code;
-  const plan = COURSE_FRAMEWORK.find((l) => l.code === u.level)?.units.find((p) => p.no === u.no);
+  const plan = ALL_PLANS().find((l) => l.code === u.level)?.units.find((p) => p.no === u.no);
   if (!plan) errors.push(`${w}: not in the framework`);
   else if (plan.title !== u.title) errors.push(`${w}: title "${u.title}" ≠ framework "${plan.title}"`);
   if (u.code !== `${u.level}-${String(u.no).padStart(2, "0")}`) errors.push(`${w}: code should be ${u.level}-${String(u.no).padStart(2, "0")}`);
@@ -107,7 +110,7 @@ checks.forEach(checkCheck);
 const codes = [...COURSE_UNITS.map((u) => u.code), ...COURSE_CHECKS.map((c) => c.code)];
 const dup = codes.filter((c, i) => codes.indexOf(c) !== i);
 if (dup.length) errors.push(`duplicate codes: ${dup.join(", ")}`);
-for (const L of COURSE_FRAMEWORK) {
+for (const L of ALL_PLANS()) {
   const have = COURSE_UNITS.filter((u) => u.level === L.code).length;
   if (!only && have !== 12) warns.push(`${L.code}: ${have} of 12 units`);
 }

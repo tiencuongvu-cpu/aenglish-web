@@ -7,24 +7,35 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { Post } from "@/lib/posts";
-import { COURSE_FRAMEWORK } from "./framework";
+import { planOf } from "./framework";
 import type { CourseCheck, CourseUnit, Exercise, Level } from "./types";
 import { COURSE_CHECKS, COURSE_UNITS } from "./units";
 
+/** Core English levels. The Academic IELTS courses (I5 = Band 5–7, I7 = Band 7–8, I8 = Band 8+) share the same pipeline. */
 export const LEVELS: Level[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
+export const IELTS_LEVELS: Level[] = ["I5", "I7", "I8"];
+export const ALL_LEVELS: Level[] = [...LEVELS, ...IELTS_LEVELS];
 export const COURSE_NAME = "Aenglish Core English";
+export const IELTS_COURSE_NAME = "Aenglish Academic IELTS";
+export const isIeltsLevel = (lv: string) => /^I[578]$/i.test(lv);
+export const courseNameOf = (lv: string) => (isIeltsLevel(lv) ? IELTS_COURSE_NAME : COURSE_NAME);
+/** "B1 Intermediate", "Band 7–8". */
+export const levelLabel = (lv: string) => {
+  const p = planOf(lv);
+  return isIeltsLevel(lv) ? (p?.name ?? lv) : `${lv.toUpperCase()} ${p?.name ?? ""}`.trim();
+};
 
 export const unitSlug = (code: string) => `course-${code.toLowerCase()}`;
-export const isCourseSlug = (slug: string) => /^course-[abc][12]-(\d\d|r[12]|t)$/.test(slug);
+export const isCourseSlug = (slug: string) => /^course-([abc][12]|i[578])-(\d\d|r[12]|t)$/.test(slug);
 export const levelOfCode = (code: string) => code.slice(0, 2).toUpperCase() as Level;
 export const coursePath = (code: string) => `/course/${code.slice(0, 2).toLowerCase()}/${code.toLowerCase()}`;
-export const isLevel = (s: string): s is Level => (LEVELS as string[]).includes(s);
+export const isLevel = (s: string): s is Level => (ALL_LEVELS as string[]).includes(s);
 
 /** Everything in one level's book, in book order: units 1–6, Review 1, units 7–12, Review 2, the test. */
 export type BookItem = { code: string; kind: "unit" | "review" | "test"; no?: number; title: string; theme: string; grammar?: string; ielts?: string; ready: boolean };
 
 export function levelItems(level: Level): BookItem[] {
-  const plan = COURSE_FRAMEWORK.find((l) => l.code === level);
+  const plan = planOf(level);
   if (!plan) return [];
   const unit = (no: number): BookItem => {
     const p = plan.units.find((u) => u.no === no)!;
@@ -40,7 +51,7 @@ export function levelItems(level: Level): BookItem[] {
     check(`${level}-R1`, "review", "Review 1: Units 1–6", "Units 1–6"),
     ...[7, 8, 9, 10, 11, 12].map(unit),
     check(`${level}-R2`, "review", "Review 2: Units 7–12", "Units 7–12"),
-    check(`${level}-T`, "test", "End-of-level test", "Units 1–12"),
+    check(`${level}-T`, "test", isIeltsLevel(level) ? "End-of-course test" : "End-of-level test", "Units 1–12"),
   ];
 }
 
@@ -177,9 +188,9 @@ export function coursePost(slug: string): Post | null {
   if (!isCourseSlug(slug)) return null;
   const code = slug.slice(7).toUpperCase();
   const u = findUnit(code);
-  if (u) return { id: slug, kind: "blog", title: `${u.code} ${u.title}`, slug, excerpt: `${COURSE_NAME} ${u.level}, Unit ${u.no}: ${u.theme}.`, body: unitToLessonBody(u), level: u.level, published: true, published_at: FIXED_DATE, created_at: FIXED_DATE };
+  if (u) return { id: slug, kind: "blog", title: `${u.code} ${u.title}`, slug, excerpt: `${courseNameOf(u.level)} ${levelLabel(u.level)}, Unit ${u.no}: ${u.theme}.`, body: unitToLessonBody(u), level: u.level, published: true, published_at: FIXED_DATE, created_at: FIXED_DATE };
   const c = findCheck(code);
-  if (c) return { id: slug, kind: "blog", title: `${c.level} ${c.title}`, slug, excerpt: `${COURSE_NAME} ${c.level}: ${c.covers}.`, body: checkToLessonBody(c), level: c.level, published: true, published_at: FIXED_DATE, created_at: FIXED_DATE };
+  if (c) return { id: slug, kind: "blog", title: `${c.level} ${c.title}`, slug, excerpt: `${courseNameOf(c.level)} ${levelLabel(c.level)}: ${c.covers}.`, body: checkToLessonBody(c), level: c.level, published: true, published_at: FIXED_DATE, created_at: FIXED_DATE };
   return null;
 }
 
@@ -190,14 +201,14 @@ export function lessonHref(slug: string) {
 
 /** Course items for the teacher's "Set work" list, this class's level first. */
 export function courseWorkOptions(classLevel: string) {
-  const order = [...LEVELS].sort((a, b) => (classLevel.includes(a) ? -1 : classLevel.includes(b) ? 1 : 0));
+  const order = [...ALL_LEVELS].sort((a, b) => (classLevel.includes(a) ? -1 : classLevel.includes(b) ? 1 : 0));
   return order.flatMap((lv) =>
     levelItems(lv)
       .filter((i) => i.ready)
       .map((i) => ({
         value: `course:${unitSlug(i.code)}`,
         label: i.kind === "unit" ? `Unit ${i.no}: ${i.title}` : i.title,
-        group: `${COURSE_NAME} ${lv}${classLevel.includes(lv) ? " (this class)" : ""}`,
+        group: `${courseNameOf(lv)} ${levelLabel(lv)}${classLevel.includes(lv) ? " (this class)" : ""}`,
       })),
   );
 }

@@ -1,4 +1,7 @@
 import Link from "next/link";
+import PlacementCard from "@/components/placement/PlacementCard";
+import { placementLine, placementsOf } from "@/lib/placement/store";
+import { resultHref } from "@/lib/placement/types";
 import { coursesStarted, courseTitle } from "@/lib/course/certificate";
 import { isPlanTask, todayLine } from "@/lib/course/homework-plan";
 import AppHeader from "@/components/AppHeader";
@@ -103,7 +106,8 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
       ]),
       mine,
     ]);
-  const [[{ stats, badges, words, latestLevel: levelCheck, lessons }], [fees, myPoints, pointsBoard, settings]] = await Promise.all([Promise.all([study, customIelts]), feesAndPoints]);
+  const [[{ stats, badges, words, latestLevel: levelCheck, lessons }], [fees, myPoints, pointsBoard, settings], placements] = await Promise.all([Promise.all([study, customIelts]), feesAndPoints, placementsOf(supabase, user.id, 10)]);
+  const lastPlacement = placements.find((r) => r.result) ?? null;
   const pig = pigRow as { pig_name: string; kg: number; streak: number; talks: number } | null;
   const writing = (writingRows ?? []) as { id: string; task: number; prompt_id: string; overall: number; created_at: string }[];
   const speaking = (speakingRows ?? []) as { id: string; mode: string; set_id: string; overall: number; created_at: string }[];
@@ -266,8 +270,8 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 <ol className="grid gap-3 sm:grid-cols-3">
                   <li className="rounded-2xl border border-line bg-white p-4">
                     <p className="text-xs font-extrabold text-mute uppercase">1 · Find your level</p>
-                    <p className="mt-1 font-bold">{levelCheck ? `Your level: ${levelCheck.level}` : "18 questions, about 5 minutes"}</p>
-                    <Link href="/level-test" className="mt-2 inline-block text-sm font-bold text-brand-600 hover:underline">{levelCheck ? "Check again →" : "Take the level check →"}</Link>
+                    <p className="mt-1 font-bold">{lastPlacement ? placementLine(lastPlacement) : levelCheck ? `Your level: ${levelCheck.level}` : "English (A1 to C2) or IELTS: your level and the course for you"}</p>
+                    <Link href={lastPlacement ? resultHref(lastPlacement.id) : "/level-test"} className="mt-2 inline-block text-sm font-bold text-brand-600 hover:underline">{lastPlacement ? "Open my report →" : levelCheck ? "Take the full check →" : "Take a level check →"}</Link>
                   </li>
                   <li className="rounded-2xl border border-line bg-white p-4">
                     <p className="text-xs font-extrabold text-mute uppercase">2 · Practise for free</p>
@@ -686,12 +690,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
             <section className="grid gap-6 lg:grid-cols-[1fr_1.2fr] [&>*]:min-w-0" id="my-week">
               <div className="space-y-3">
                 <StudyWeekCard stats={stats} you level={levelCheck} />
-                {!levelCheck && (
-                  <Link href="/level-test" className="flex items-center justify-between gap-3 rounded-3xl border border-line bg-sky-100 p-4 font-bold transition hover:-translate-y-0.5">
-                    <span>Take the free level check. Your teacher sees your result.</span>
-                    <span aria-hidden="true">→</span>
-                  </Link>
-                )}
+                <PlacementCard rows={placements} who="student" />
               </div>
             </section>
 

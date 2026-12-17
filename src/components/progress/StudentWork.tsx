@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { placementLine, placementsOf } from "@/lib/placement/store";
+import { resultHref } from "@/lib/placement/types";
 import LevelChip from "@/components/LevelChip";
 import { publishedPosts } from "@/lib/content/cache";
 import { getSettings } from "@/lib/content/settings";
@@ -419,16 +421,20 @@ async function Tasks({ db, id, you }: { db: Db; id: string; you: boolean }) {
 // ---------------------------------------------------------------- level checks
 
 async function LevelChecks({ db, id, you }: { db: Db; id: string; you: boolean }) {
-  const [{ data }, { levelTest }] = await Promise.all([
+  const [{ data }, { levelTest }, placed] = await Promise.all([
     db.from("level_checks").select("id, level, score, total, answers, taken_at").eq("student_id", id).order("taken_at", { ascending: false }).limit(50),
     getSettings(),
+    placementsOf(db, id, 50),
   ]);
+  // English and IELTS level checks keep a full report; the quick guess keeps its answers.
+  const reports = new Map(placed.filter((p) => p.result).map((p) => [p.id, p]));
   const rows = (data ?? []) as LevelRow[];
-  if (!rows.length) return <Empty>{you ? <>No level check yet. <Link href="/level-test" className="font-bold text-brand-600 underline">Take the free level check</Link>.</> : "No level check yet."}</Empty>;
+  if (!rows.length) return <Empty>{you ? <>No level check yet. <Link href="/level-test" className="font-bold text-brand-600 underline">Take a free level check</Link>.</> : "No level check yet."}</Empty>;
   return (
     <div className="space-y-4">
       {rows.map((r) => {
-        const list = levelAnswers(r.answers, levelTest);
+        const report = reports.get(r.id);
+        const list = report ? [] : levelAnswers(r.answers, levelTest);
         return (
           <article key={r.id} id={`l-${r.id}`} className="card scroll-mt-24">
             <div className="flex flex-wrap items-center gap-3">
@@ -436,7 +442,12 @@ async function LevelChecks({ db, id, you }: { db: Db; id: string; you: boolean }
               <p className="font-display text-lg font-bold">{r.score}/{r.total} correct</p>
               <p className="ml-auto text-xs font-semibold text-mute">{when(r.taken_at)}</p>
             </div>
-            {list.length ? (
+            {report ? (
+              <p className="mt-2 text-sm">
+                <span className="font-semibold">{placementLine(report)}</span>{" "}
+                <Link href={resultHref(r.id)} className="font-bold text-brand-600 underline">Open the report</Link>
+              </p>
+            ) : list.length ? (
               <details className="mt-3">
                 <summary className="cursor-pointer text-sm font-bold text-brand-600">Show the answers</summary>
                 <ol className="mt-3 space-y-2.5 text-[15px] leading-6">

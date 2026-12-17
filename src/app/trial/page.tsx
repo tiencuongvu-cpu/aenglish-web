@@ -34,7 +34,7 @@ export default async function TrialPage({ searchParams }: { searchParams: Promis
               ))}
             </ol>
             <p className="text-sm text-mute">
-              Not sure of your level? <Link href="/level-test" className="font-bold text-ink underline decoration-2 underline-offset-4">Take the 5-minute level check</Link> first.
+              Not sure of your level? <Link href="/level-test" className="font-bold text-ink underline decoration-2 underline-offset-4">Take the free level check</Link> first.
             </p>
           </div>
           <div className="card-pop bg-white">

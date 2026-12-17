@@ -1,4 +1,6 @@
 import Link from "next/link";
+import PlacementCard from "@/components/placement/PlacementCard";
+import { placementsOf } from "@/lib/placement/store";
 import { notFound } from "next/navigation";
 import { PasswordForm, PersonForm } from "@/components/admin/PersonForms";
 import ConfirmButton from "@/components/ConfirmButton";
@@ -20,17 +22,18 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   const { id } = await params;
   const { data: p } = await supabase.from("profiles").select("id, full_name, username, role, status, bio, created_at").eq("id", id).maybeSingle();
   if (!p) notFound();
-  const [{ data: memberships }, { data: teaches }, { data: pen }, { count: subs }, statsMap, { count: lessonCount }, { data: levelRows }] = await Promise.all([
+  const [{ data: memberships }, { data: teaches }, { data: pen }, { count: subs }, statsMap, { count: lessonCount }, levelRows] = await Promise.all([
     supabase.from("class_members").select("classes(id, name)").eq("student_id", id),
     supabase.from("classes").select("id, name").eq("teacher_id", id),
     supabase.from("pig_pens").select("pig_name, kg, talks").eq("student_id", id).maybeSingle(),
     supabase.from("submissions").select("id", { count: "exact", head: true }).eq("student_id", id),
     loadStudyStats(supabase, [id]),
     supabase.from("lesson_results").select("slug", { count: "exact", head: true }).eq("student_id", id),
-    supabase.from("level_checks").select("level, score, total").eq("student_id", id).order("taken_at", { ascending: false }).limit(1),
+    placementsOf(supabase, id, 10),
   ]);
   const stats = statsMap.get(id) ?? EMPTY_STATS;
-  const level = ((levelRows ?? []) as { level: string; score: number; total: number }[])[0] ?? null;
+  const placements = levelRows;
+  const level = placements[0] ?? null;
   const classes = ((memberships ?? []) as unknown as { classes: { id: string; name: string } | null }[]).map((m) => m.classes).filter(Boolean) as { id: string; name: string }[];
   const own = id === user.id;
   const waiting = p.role === "student" && p.status !== "active";
@@ -91,7 +94,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
               {p.role === "student" && (
                 <li>
                   <b>Study:</b> {stats.streak ? `🔥 ${stats.streak}-day streak · ` : ""}last active {lastSeen(stats.lastDay)} · {lessonCount ?? 0} lesson{lessonCount === 1 ? "" : "s"} checked
-                  {level ? ` · level check ${level.level} (${level.score}/${level.total})` : " · no level check yet"}
+                  {level ? "" : " · no level check yet"}
                   {p.status === "active" && (
                     <>
                       {" "}· <Link href={`/teacher/students/${p.id}`} className="text-brand-700 underline">full progress</Link>
@@ -111,6 +114,8 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
               {pen && <li><b>Pig Talk:</b> {pen.pig_name}, {Number(pen.kg).toFixed(1)} kg after {pen.talks} answers · <Link href="/admin/game" className="text-brand-700 underline">manage</Link></li>}
             </ul>
           </section>
+
+          {p.role === "student" && <PlacementCard rows={placements} who="staff" />}
 
           <section className="card space-y-3">
             <h2 className="h2 text-2xl">Password</h2>

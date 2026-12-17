@@ -429,7 +429,7 @@ export function fallbackReply(r: ReplyRequest, site: string): AiDraft {
   const first = r.name.trim().split(/\s+/).pop() || "there";
   const extra =
     r.topic.toLowerCase().includes("level") || r.topic.toLowerCase().includes("course")
-      ? `\n\nA good first step is our free level check (about 10 minutes): ${site}/level-test. Tell me your result and I will suggest the right class.`
+      ? `\n\nA good first step is our free level check (English A1 to C2, or IELTS): ${site}/level-test. It recommends the right course, and your teacher sees the result.`
       : "";
   return {
     ai: false,

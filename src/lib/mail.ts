@@ -5,7 +5,7 @@ import nodemailer from "nodemailer";
  * SMTP_HOST=smtp.gmail.com, SMTP_PORT=465, SMTP_USER=anvuthai0212@gmail.com, SMTP_PASS=<16-letter Google app password>.
  * Without SMTP settings nothing is sent and the request only shows in Admin > People.
  */
-const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
+export const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
 
 /** Who approves new students. Set APPROVAL_EMAIL in the hosting settings; several addresses can be comma-separated. */
 export function approvalEmail() {
@@ -16,7 +16,7 @@ export function mailReady() {
   return Boolean(process.env.SMTP_HOST && process.env.SMTP_USER && process.env.SMTP_PASS);
 }
 
-const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+export const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
 export async function sendMail(to: string, subject: string, text: string, html: string, replyTo?: string) {
   if (!to || !mailReady()) return { sent: false as const, reason: "Email is not set up." };
@@ -36,7 +36,7 @@ export async function sendMail(to: string, subject: string, text: string, html: 
   }
 }
 
-function layout(title: string, body: string, button?: [string, string]) {
+export function layout(title: string, body: string, button?: [string, string]) {
   return `<div style="font-family:Arial,sans-serif;max-width:560px;margin:0 auto;padding:24px;background:#fbf7ee;border:2px solid #1b1a2e;border-radius:16px;color:#1b1a2e">
 <p style="font-weight:bold;font-size:18px;margin:0 0 12px">Aenglish</p>
 <h1 style="font-size:22px;margin:0 0 12px">${esc(title)}</h1>

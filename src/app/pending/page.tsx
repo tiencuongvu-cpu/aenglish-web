@@ -6,15 +6,18 @@ import LevelSync from "@/components/progress/LevelSync";
 import { signOut } from "@/app/auth/actions";
 import { getSessionProfile, homeFor } from "@/lib/auth";
 import { firstName } from "@/lib/format";
+import { placementLine, placementsOf } from "@/lib/placement/store";
+import { resultHref } from "@/lib/placement/types";
 
 export const metadata = { title: "Waiting for approval" };
 
 export default async function PendingPage() {
-  const { profile } = await getSessionProfile();
+  const { supabase, profile } = await getSessionProfile();
   if (!profile) redirect("/login");
   if (profile.status === "active" || (profile.role === "student" && profile.status === "pending")) redirect(homeFor(profile));
   const rejected = profile.status === "rejected";
   const student = profile.role === "student";
+  const placed = student && !rejected ? (await placementsOf(supabase, profile.id, 5)).find((r) => r.result) ?? null : null;
   return (
     <main className="dot-grid flex min-h-screen flex-col items-center justify-center gap-6 px-4 py-10">
       {!rejected && (
@@ -39,7 +42,15 @@ export default async function PendingPage() {
         </p>
         {!rejected && student && (
           <p className="text-sm text-mute">
-            While you wait, take the <Link href="/level-test" className="font-bold text-brand-700 underline">level check</Link>: your teacher sees the result and can put you in the right class. The{" "}
+            {placed ? (
+              <>
+                Your level check: <Link href={resultHref(placed.id)} className="font-bold text-brand-700 underline">{placementLine(placed)}</Link>. Your teacher and cô An see it too. The{" "}
+              </>
+            ) : (
+              <>
+                While you wait, take a <Link href="/level-test" className="font-bold text-brand-700 underline">level check</Link> (English A1 to C2, or IELTS): your teacher and cô An see the result and the course it recommends. The{" "}
+              </>
+            )}
             <Link href="/library" className="font-bold text-brand-700 underline">free lessons</Link> and the{" "}
             <Link href="/word-game" className="font-bold text-brand-700 underline">Word of the Week</Link> game are open to everyone.
             <LevelSync />

@@ -30,6 +30,7 @@ const SECTION_NAME: Record<string, string> = {
   contact: "Contact details",
   game: "Pig Talk game settings",
   fees: "Fee notices: how to pay",
+  tv: "Aenglish TV on the home page",
 };
 
 type Section = { list?: { item: Field[]; addLabel: string; title: (v: Record<string, unknown>, i: number) => string; blank: Record<string, unknown> }; fields?: Field[] };
@@ -140,6 +141,13 @@ const SECTIONS: Record<string, Section> = {
       { k: "theme", label: "Colours", type: "select", options: [["blue", "Blue (Aenglish blue)"], ["dark", "Dark"], ["yellow", "Yellow"]] },
       { k: "showCard", label: "Show the example score card on the right (computers and tablets)", type: "checkbox" },
       { k: "showStats", label: "Show how many tests there are", type: "checkbox", help: "Counted from the site, so it updates by itself when new tests are added." },
+    ],
+  },
+  tv: {
+    fields: [
+      { k: "enabled", label: "Show Aenglish TV on the home page", type: "checkbox", help: "The small floating screen at the top right of the home page. It is never shown on other pages." },
+      { k: "autoplay", label: "Start the 60-second intro by itself (sound off until the visitor turns it on)", type: "checkbox" },
+      { k: "videos", label: "More videos from YouTube (one per line: Title | link)", type: "lines", help: "e.g. “How to plan an IELTS essay | https://www.youtube.com/watch?v=…”. Links from youtube.com, youtu.be and YouTube Shorts work; other lines are skipped. Up to 12 videos." },
     ],
   },
   fees: {

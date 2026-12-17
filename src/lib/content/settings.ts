@@ -41,6 +41,8 @@ export type Promo = {
 };
 /** How students pay their fees: shown under every fee notice (Admin > Site text > Fees). */
 export type FeeText = { howToPay: string };
+/** The floating "Aenglish TV" on the home page: the 60-second intro, then the admin's YouTube videos ("Title | link", one per line). */
+export type TvSettings = { enabled: boolean; autoplay: boolean; videos: string[] };
 
 export type Settings = {
   promo: Promo;
@@ -53,6 +55,7 @@ export type Settings = {
   contact: Contact;
   game: GameSettings;
   fees: FeeText;
+  tv: TvSettings;
 };
 
 const clone = <T,>(v: T): T => JSON.parse(JSON.stringify(v));
@@ -91,6 +94,7 @@ export const DEFAULT_SETTINGS: Settings = {
   contact: clone(CONTACT),
   game: { enabled: true, launcher: true, dailyLimit: 40, pigName: "Bun" },
   fees: { howToPay: "Pay your teacher in class, or ask cô An for the school's bank details. Please write your full name and class in the transfer note." },
+  tv: { enabled: true, autoplay: true, videos: [] },
 };
 
 /** Is the top banner showing now? Ticked, and today (Vietnam time) is not after its last day. */

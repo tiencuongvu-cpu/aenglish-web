@@ -3,6 +3,9 @@ import { PosTag, PronPair } from "@/components/dictionary/DictLine";
 import { lookup } from "@/lib/dictionary";
 import BookPromo from "@/components/BookPromo";
 import PromoBanner from "@/components/PromoBanner";
+import HomeTV from "@/components/tv/HomeTV";
+import { parseVideos } from "@/lib/tv/videos";
+import { OFFER } from "@/lib/course/catalogue";
 import { testCounts } from "@/lib/ielts-tests/ready";
 import { TASK1, TASK2 } from "@/lib/writing";
 import { PART1, PART2 } from "@/lib/speaking";
@@ -77,6 +80,7 @@ export default async function Home() {
   return (
     <>
       <SiteHeader />
+      {settings.tv.enabled && <HomeTV videos={parseVideos(settings.tv.videos)} offerEnds={OFFER.ends} autoplay={settings.tv.autoplay} />}
       {promoLive(settings.promo) && (
         <PromoBanner promo={settings.promo} stats={testCounts()} />
       )}

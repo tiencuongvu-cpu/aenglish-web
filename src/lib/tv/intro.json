@@ -1,0 +1,23 @@
+{
+  "voice": "en-GB",
+  "scenes": [
+    { "id": "hello", "title": "Welcome to Aenglish", "icon": "👋", "chips": ["A1 to C2", "Academic IELTS", "Band 9 goals"], "color": "brand",
+      "say": "Hello, and welcome to Aenglish! We help you learn English that you can really use, from your very first words all the way to IELTS Band 9." },
+    { "id": "lessons", "title": "Two new lessons every week", "icon": "📰", "chips": ["Real news", "Key words", "Quizzes and gap fills"], "color": "tang",
+      "say": "Every week there are two new lessons. Read real news and big topics, learn the key words, then check yourself with quizzes and gap fills." },
+    { "id": "courses", "title": "Courses from A1 to C2", "icon": "📘", "chips": ["Core English A1–C2", "Academic IELTS", "Clear goals"], "color": "lime",
+      "say": "Follow a Core English course from A1 to C2, or an Academic IELTS course, with a clear timetable, books, and goals for every level." },
+    { "id": "ielts", "title": "Practise every IELTS skill", "icon": "🎯", "chips": ["Writing and Speaking feedback", "Reading and Listening tests", "20 full mock tests"], "color": "sky",
+      "say": "Practise IELTS Writing and Speaking and get detailed feedback in minutes. Take full Reading and Listening tests, and twenty complete mock tests with real exam timing." },
+    { "id": "books", "title": "Books, words and games", "icon": "📚", "chips": ["Read online or download", "UK and US dictionary", "Pig Talk"], "color": "lilac",
+      "say": "Read our books online or download them, look up any word in the dictionary, and play Pig Talk to speak with confidence." },
+    { "id": "class", "title": "Learn with your teacher", "icon": "🏆", "chips": ["Tasks and feedback", "Your progress", "Aenglish points"], "color": "butter",
+      "say": "Your teacher sets tasks and follows your progress. Study well, earn Aenglish points, and pay less for your next course." }
+  ],
+  "endings": {
+    "offer": { "id": "offer", "title": "30% off every course", "icon": "🎉", "chips": ["Register by 31 December 2026", "Up to 20% more with points"], "color": "rose",
+      "say": "Until the thirty-first of December, every course is thirty percent off. Join Aenglish today, and let's learn English together!" },
+    "plain": { "id": "join", "title": "Join Aenglish today", "icon": "🎉", "chips": ["Free to join", "Start with the level check"], "color": "rose",
+      "say": "Joining is free, so start with the level check today. Let's learn English together with Aenglish!" }
+  }
+}

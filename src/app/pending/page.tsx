@@ -12,7 +12,7 @@ export const metadata = { title: "Waiting for approval" };
 export default async function PendingPage() {
   const { profile } = await getSessionProfile();
   if (!profile) redirect("/login");
-  if (profile.status === "active") redirect(homeFor(profile));
+  if (profile.status === "active" || (profile.role === "student" && profile.status === "pending")) redirect(homeFor(profile));
   const rejected = profile.status === "rejected";
   const student = profile.role === "student";
   return (

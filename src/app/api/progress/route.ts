@@ -16,6 +16,7 @@ import { handInLesson } from "@/lib/ielts-tasks";
 import { wordKey } from "@/lib/progress/words";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { findLessonPost } from "@/lib/course/lesson-source";
+import { isCourseSlug } from "@/lib/course/online";
 
 export const dynamic = "force-dynamic";
 
@@ -32,7 +33,8 @@ export async function GET(req: Request) {
   const url = new URL(req.url);
   const { supabase, profile } = await getSessionProfile();
   if (!profile) return NextResponse.json({ signedIn: false }, noStore);
-  const member = isMember(profile) && profile.role === "student";
+  // Students waiting for approval save free lessons too (and earn points); writing marking stays for members.
+  const member = profile.role === "student" && (isMember(profile) || profile.status === "pending");
   const base = { signedIn: true, member, pending: profile.status !== "active", role: profile.role };
   if (!member) return NextResponse.json(base, noStore);
 
@@ -69,8 +71,8 @@ export async function POST(req: Request) {
   if (!user) return bad("Log in to save your score.", 401);
   const { data: me } = await supabase.from("profiles").select("id, role, status").eq("id", user.id).single();
   if (!me || me.role !== "student") return bad("Scores are saved for student accounts.", 403);
-  // Students waiting for approval may save a level check (it helps the teacher place them), nothing else.
-  if (me.status === "rejected" || (me.status !== "active" && body.action !== "level")) return bad("Your score will be saved once your teacher approves your account.", 403);
+  // Students waiting for approval may save a level check and free lessons (Vu, 17 Dec 2026); course units wait for approval.
+  if (me.status === "rejected") return bad("Your score can't be saved on this account.", 403);
   const admin = createAdminClient();
 
   if (body.action === "level") {
@@ -102,6 +104,13 @@ export async function POST(req: Request) {
   const slug = String(body.slug ?? "").slice(0, 200);
   const post = await findLessonPost(slug);
   if (!post) return bad("Lesson not found.", 404);
+  // A course unit counts only for students whose class studies that course (the same rule as the unit page).
+  if (isCourseSlug(slug)) {
+    if (me.status !== "active") return bad("Course units open once your teacher approves your account.", 403);
+    const mine = await supabase.rpc("my_courses");
+    const open = mine.error ? null : ((mine.data ?? []) as unknown[]).map((r) => String(typeof r === "string" ? r : Object.values(r as object)[0]).toUpperCase());
+    if (open && !open.includes(String(post.level ?? "").toUpperCase())) return bad("This unit is part of a course your class doesn't study.", 403);
+  }
   const exercises = exercisesOfBody(post.body);
   const ex = Number(body.ex);
   if (!Number.isInteger(ex) || !exercises[ex]) return bad("Exercise not found.", 404);

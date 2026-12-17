@@ -40,7 +40,7 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <Link href="/library" className="btn btn-accent btn-lg">Free lessons</Link>
-              <Link href="/pending" className="btn-ghost btn-lg">My sign-up</Link>
+              <Link href={profile?.role === "student" && profile.status === "pending" ? "/student" : "/pending"} className="btn-ghost btn-lg">{profile?.role === "student" && profile.status === "pending" ? "My dashboard" : "My sign-up"}</Link>
             </div>
           </section>
         </main>

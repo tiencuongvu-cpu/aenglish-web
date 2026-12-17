@@ -78,11 +78,12 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
   if (role === "student" && data.user && (data.user.identities?.length ?? 0) > 0) {
     await notifyNewStudent({ id: data.user.id, full_name, email });
   }
-  if (data.session) redirect("/pending");
+  // Students go straight to the free part of their dashboard while they wait; teachers wait on /pending.
+  if (data.session) redirect(role === "student" ? "/student" : "/pending");
   return {
     ok:
       role === "student"
-        ? "Thank you! Please open the email we just sent to confirm your address. Your teacher will then review your request, and you can use the student area as soon as it is approved."
+        ? "Thank you! Please open the email we just sent to confirm your address. Then sign in: free lessons, the level check and Aenglish points open at once, and your class opens when your teacher approves your request."
         : "Application sent! Please confirm your email. The admin will review your teacher profile, and you can use the teacher area as soon as it is approved.",
   };
 }

@@ -156,7 +156,7 @@ export default function LessonGenerator({ aiReady, dailyLimit }: { aiReady: bool
           <div className="mt-1 flex flex-wrap gap-2">
             {(
               [
-                ["news", "📰 News lesson", "Retells a real news story. Paste the facts below."],
+                ["news", "📰 News Lesson", "Retells a real news story. Paste the facts below."],
                 ["topic", "📚 Topic lesson", "An article on an IELTS theme (health, cities, work…)."],
               ] as const
             ).map(([v, label, help]) => (

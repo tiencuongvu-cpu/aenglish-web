@@ -90,7 +90,7 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
           </div>
           {a.ielts_kind === "lesson" && openHref && (
             <p className="mt-4 text-sm">
-              Library lesson: each time a student presses Check on an exercise, their best score is handed in here automatically (as a mark out of {a.max_score}).{" "}
+              News Lesson: each time a student presses Check on an exercise, their best score is handed in here automatically (as a mark out of {a.max_score}).{" "}
               <Link className="font-bold underline" href={openHref}>Open the lesson</Link>
             </p>
           )}

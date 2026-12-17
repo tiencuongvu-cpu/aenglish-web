@@ -93,7 +93,7 @@ export function recommend(input: {
   if (out.length < 3) {
     const opened = new Set([...lessons.map((l) => l.slug), ...(input.shown ?? [])]);
     const p = input.posts.find((x) => x.kind === "news" && !opened.has(x.slug) && (!level || levelsCovered(x.level).includes(level)));
-    if (p) out.push({ key: "lesson", icon: "📰", kind: "Free lesson", title: p.title, href: `/library/${p.slug}`, cta: "Start the lesson",
+    if (p) out.push({ key: "lesson", icon: "📰", kind: "News Lesson", title: p.title, href: `/library/${p.slug}`, cta: "Start the lesson",
       why: level ? `It is written for ${p.level}, which fits your level ${level}.` : "It is this week's newest lesson.",
       intro: p.excerpt || "A true story with vocabulary, quizzes and IELTS practice." });
   }

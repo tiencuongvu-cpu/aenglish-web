@@ -64,7 +64,7 @@ export default async function WeeklyEmail() {
         {lessons.length ? (
           <StoryEmailComposer lessons={lessons} count={count} mail={mail} sentBefore={sentBefore} myEmail={myEmail ?? ""} />
         ) : (
-          <p className="text-mute">There are no published news lessons yet.</p>
+          <p className="text-mute">There are no published News Lessons yet.</p>
         )}
       </section>
 

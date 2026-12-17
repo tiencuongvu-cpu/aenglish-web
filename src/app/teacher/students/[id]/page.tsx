@@ -101,7 +101,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
             )}
           </div>
           <div className="flex flex-wrap gap-3">
-            {[["Lessons", lessons.length, "bg-lilac-100"], ["Writing", writing.length, "bg-sky-100"], ["Speaking", speaking.length, "bg-lime-100"], ["Notes", notes?.length ?? 0, "bg-butter-100"]].map(([l, v, bg]) => (
+            {[["News Lessons", lessons.length, "bg-lilac-100"], ["Writing", writing.length, "bg-sky-100"], ["Speaking", speaking.length, "bg-lime-100"], ["Notes", notes?.length ?? 0, "bg-butter-100"]].map(([l, v, bg]) => (
               <div key={l as string} className={`rounded-2xl border border-line px-4 py-2 ${bg}`}>
                 <p className="text-xs font-bold text-mute">{l}</p>
                 <p className="font-display text-2xl font-bold">{v}</p>

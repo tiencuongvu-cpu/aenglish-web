@@ -3,7 +3,7 @@ import Logo from "./Logo";
 
 /** Main menu. A badge says who it is for: "Free" (free to use) or "Enrol" (a paid course you register for). */
 const NAV: [string, string, ("free" | "enrol")?][] = [
-  ["/library", "Lessons"],
+  ["/library", "News Lessons"],
   ["/courses", "Courses", "enrol"],
   ["/level-test", "Level check"],
   ["/ielts", "IELTS practice", "free"],

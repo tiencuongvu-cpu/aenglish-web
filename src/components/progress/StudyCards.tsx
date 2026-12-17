@@ -97,7 +97,7 @@ export function LessonResultsList({ rows, you, limit }: { rows: Pick<LessonResul
   return (
     <section className="card" data-lesson-results>
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h2 className="h2 text-2xl">{you ? "My lessons" : "Lessons"}</h2>
+        <h2 className="h2 text-2xl">{you ? "My News Lessons" : "News Lessons"}</h2>
         {rows.length > 0 && (
           <p className="text-sm font-semibold text-mute">
             {done} done · {rows.length - done} started{avg != null ? ` · average ${avg}%` : ""}
@@ -152,7 +152,7 @@ export function PulseTable({ rows, extraLabel }: { rows: PulseRow[]; extraLabel?
             <th className="py-2 pr-3">Streak</th>
             <th className="py-2 pr-3">This week</th>
             <th className="py-2 pr-3">Weekly goal</th>
-            <th className="py-2 pr-3">Lessons</th>
+            <th className="py-2 pr-3">News Lessons</th>
             <th className="py-2">Level check</th>
           </tr>
         </thead>

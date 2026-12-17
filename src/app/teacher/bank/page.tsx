@@ -55,7 +55,7 @@ export default async function BankPage() {
           <p className="eyebrow">Teaching bank</p>
           <h1 className="h1 mt-1">Find material and set it for a class</h1>
           <p className="mt-2 max-w-3xl text-ink-2">
-            Every course unit, Library lesson and IELTS Writing and Speaking question on the site, {items.length} in all. Search or filter, open one to
+            Every course unit, News Lesson and IELTS Writing and Speaking question on the site, {items.length} in all. Search or filter, open one to
             check it, then set it for a class in one step. Students see it on their dashboard straight away.
           </p>
         </header>

@@ -7,7 +7,7 @@ import type { Exercise, PartResult, SavedAnswer } from "./study";
 
 export const WORK_TABS = [
   { id: "recent", label: "Recent" },
-  { id: "lessons", label: "Lessons" },
+  { id: "lessons", label: "News Lessons" },
   { id: "writing", label: "Writing in lessons" },
   { id: "ielts-writing", label: "IELTS Writing" },
   { id: "ielts-speaking", label: "IELTS Speaking" },

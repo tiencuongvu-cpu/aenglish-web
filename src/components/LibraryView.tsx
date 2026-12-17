@@ -56,7 +56,7 @@ export default async function LibraryView({ sp }: { sp: LibrarySearch }) {
   const thisYear = String(new Date().getFullYear());
 
   const intro: Record<string, string> = {
-    news: "Two lessons every week from A1 to C2, built on real stories and IELTS themes, with vocabulary, a quiz and speaking and writing tasks.",
+    news: "Learn English through today's news. Two new News Lessons every week from A1 to C2, built on real stories and IELTS themes, with vocabulary, a quiz and speaking and writing tasks.",
     blog: "Study methods, exam strategies and practical advice from our teachers.",
     shoutout: "The students who made us proud this week.",
   };
@@ -81,9 +81,9 @@ export default async function LibraryView({ sp }: { sp: LibrarySearch }) {
       <main>
         <header className="border-b border-line bg-white">
           <div className="container-x py-12 sm:py-16">
-            <p className="eyebrow">Lesson library</p>
-            <h1 className="section-title mt-3 max-w-3xl">{kind ? KIND_LABEL[kind] : "Read, listen, practise"}</h1>
-            <p className="mt-4 max-w-2xl text-lg text-mute">{kind ? intro[kind] : "News lessons, study tips and the Hall of Fame, all in one place. Free to read."}</p>
+            <p className="eyebrow">News Lessons</p>
+            <h1 className="section-title mt-3 max-w-3xl">{kind ? KIND_LABEL[kind] : "Learn English through today's news"}</h1>
+            <p className="mt-4 max-w-2xl text-lg text-mute">{kind ? intro[kind] : "Two new News Lessons every week, plus study tips and the Hall of Fame, all in one place. Free to read."}</p>
 
             <div className="mt-8 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
               <nav className="flex flex-wrap gap-2" aria-label="Type">
@@ -196,7 +196,7 @@ export default async function LibraryView({ sp }: { sp: LibrarySearch }) {
             <div className="card text-center">
               <p className="font-display text-2xl font-bold">{filtered ? "No lessons found" : "Nothing here yet"}</p>
               <p className="mt-2 text-mute">
-                {filtered ? "Try a shorter or different word, or another level or topic." : "Come back next week for a new lesson."}
+                {filtered ? "Try a shorter or different word, or another level or topic." : "Come back next week for a new News Lesson."}
               </p>
             </div>
           )}

@@ -26,7 +26,7 @@ export default async function TeacherPosts() {
           <p className="eyebrow">Website posts</p>
           <h1 className="h1 mt-2">My posts</h1>
           <p className="mt-2 max-w-2xl text-mute">
-            Celebrate a student in the Hall of Fame, or write an English from the News lesson or a study tip.{" "}
+            Celebrate a student in the Hall of Fame, or write a News Lesson or a study tip.{" "}
             {profile.role === "admin" ? "As the admin, you can publish straight away." : "The admin reviews posts before they appear on the website."}
           </p>
         </div>

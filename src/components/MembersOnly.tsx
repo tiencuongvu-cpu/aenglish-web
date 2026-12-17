@@ -36,10 +36,10 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
             <p className="mx-auto mt-3 max-w-lg text-ink-2">
               {profile?.status === "rejected"
                 ? `Your sign-up wasn't accepted, so ${skill === "Downloads" ? "downloads aren't" : skill === "Books" ? "the books aren't" : skill === "Course" ? "the courses aren't" : "IELTS practice isn't"} open for this account. Please contact Aenglish if you think this is a mistake.`
-                : `Your teacher will review your sign-up soon. ${w.opens} as soon as you're approved. Meanwhile, the free lessons are open to everyone.`}
+                : `Your teacher will review your sign-up soon. ${w.opens} as soon as you're approved. Meanwhile, the free News Lessons are open to everyone.`}
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
-              <Link href="/library" className="btn btn-accent btn-lg">Free lessons</Link>
+              <Link href="/library" className="btn btn-accent btn-lg">Free News Lessons</Link>
               <Link href={profile?.role === "student" && profile.status === "pending" ? "/student" : "/pending"} className="btn-ghost btn-lg">{profile?.role === "student" && profile.status === "pending" ? "My dashboard" : "My sign-up"}</Link>
             </div>
           </section>

@@ -70,7 +70,7 @@ export function fallbackStoryEmail(f: LessonFacts, signer: string) {
 const Schema = z.object({ subject: z.string().min(5).max(140), intro: z.string().min(20).max(900), question: z.string().min(5).max(300) });
 
 export function storyPrompt(f: LessonFacts) {
-  return `Write the weekly email that invites students of an English school to read this week's news lesson.
+  return `Write the weekly email that invites students of an English school to read this week's News Lesson.
 Lesson title: ${f.title}. Level: ${f.level ?? "B1"}.
 Summary: ${f.excerpt}
 Start of the story: """${f.opening.slice(0, 700)}"""

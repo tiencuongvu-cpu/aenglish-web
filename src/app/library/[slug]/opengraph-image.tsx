@@ -15,7 +15,7 @@ export async function generateStaticParams() {
   return (await publishedPosts()).map((p) => ({ slug: p.slug }));
 }
 
-const KIND: Record<Post["kind"], string> = { news: "English from the News", blog: "Study tip", shoutout: "Hall of Fame" };
+const KIND: Record<Post["kind"], string> = { news: "News Lesson", blog: "Study tip", shoutout: "Hall of Fame" };
 const LEVEL_BG: Record<string, string> = { A1: "#f08c00", A2: "#22b573", B1: "#1e9be8", B2: "#5b4bff", C1: "#e83d72", C2: "#7a1fa2" };
 const INK = "#121117";
 const STAR = "m12 1.8 3.1 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.6l-6.4 3.6 1.5-7.1L1.7 9.2l7.2-.8L12 1.8Z";

@@ -13,8 +13,8 @@ export default async function JoinPage({ searchParams }: { searchParams: Promise
     <PortalShell
       title="Start learning with Aenglish"
       formTitle="Join as a student"
-      lead="Learn English from the news every week, hand in your work online and watch your progress grow."
-      points={["Two new lessons a week at your level, with Aenglish points for each one", "Your own dashboard with lessons picked for you and your scores", "Hand in writing and speaking online and get feedback"]}
+      lead="Learn English through today's news with two News Lessons every week, hand in your work online and watch your progress grow."
+      points={["Two new News Lessons a week at your level, with Aenglish points for each one", "Your own dashboard with lessons picked for you and your scores", "Hand in writing and speaking online and get feedback"]}
     >
       <AuthPanel role="student" notice={error ? "That confirmation link has expired or is not valid. Please sign in again." : undefined} />
     </PortalShell>

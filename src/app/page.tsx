@@ -91,7 +91,7 @@ export default async function Home() {
       )}
       <Ticker
         items={[
-          lead ? `This week: ${lead.title}` : "At least one new lesson every week",
+          lead ? `This week: ${lead.title}` : "Two new News Lessons every week",
           `Word of the week: ${w.word} ${w.ipa}`,
           shoutouts[0] ? `Hall of Fame: ${shoutouts[0].title}` : "Celebrate your progress in the Hall of Fame",
           ...home.ticker.filter(Boolean),
@@ -229,11 +229,11 @@ export default async function Home() {
           <div className="container-x">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
-                <p className="eyebrow">English from the News</p>
+                <p className="eyebrow">News Lessons</p>
                 <h2 className="section-title mt-3">This week&apos;s story</h2>
                 <Link href="/word-game" className="mt-3 inline-block text-sm font-bold text-brand-600 underline decoration-2 underline-offset-4 hover:text-brand-700">Play the Word of the Week →</Link>
               </div>
-              <Link href="/library?type=news" className="btn-soft">All news lessons →</Link>
+              <Link href="/library?type=news" className="btn-soft">All News Lessons →</Link>
             </div>
             {lead ? (
               <div className="mt-10 grid gap-6 lg:grid-cols-[1.65fr_1fr]">
@@ -656,7 +656,7 @@ export default async function Home() {
             <div className="flex flex-col justify-between gap-8 rounded-3xl border border-line bg-lilac-300 p-8 sm:p-10">
               <div>
                 <p className="font-display text-4xl font-bold">I want to teach</p>
-                <p className="mt-2 text-lg text-ink/80">Run your classes with ready-made news lessons, online marking and progress reports.</p>
+                <p className="mt-2 text-lg text-ink/80">Run your classes with ready-made News Lessons, online marking and progress reports.</p>
               </div>
               <Link href="/teach" className="btn btn-white self-start">Apply to teach</Link>
             </div>

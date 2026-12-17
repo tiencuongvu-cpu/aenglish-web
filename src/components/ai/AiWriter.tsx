@@ -27,7 +27,7 @@ const PLACEHOLDER: Record<Kind, string> = {
   shoutout: "A few facts: e.g. Lan, grade 9, B1 class. Practised IELTS Speaking every day for 6 weeks; went from Band 5.5 to 6.5 in our practice tests. Parents agreed to the post.",
   news: "",
 };
-const WHAT: Record<Kind, string> = { blog: "a study tip article", shoutout: "a Hall of Fame note about a student", news: "part of a news lesson" };
+const WHAT: Record<Kind, string> = { blog: "a study tip article", shoutout: "a Hall of Fame note about a student", news: "part of a News Lesson" };
 
 /** First CEFR level in a level field like "B1–B2". */
 const firstLevel = (lv?: string | null) => LEVELS.find((l) => (lv ?? "").toUpperCase().startsWith(l)) ?? "B1";
@@ -134,7 +134,7 @@ export default function AiWriter({
                   <Link href={generatorHref} className="font-bold text-brand-700 underline">lesson generator →</Link>. Here you can improve the text of this lesson.
                 </>
               ) : (
-                "Whole news lessons are made with the admin's lesson generator. Here you can improve the text you wrote."
+                "Whole News Lessons are made with the admin's lesson generator. Here you can improve the text you wrote."
               )}
             </p>
           )}

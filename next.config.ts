@@ -64,6 +64,7 @@ const nextConfig: NextConfig = {
       { source: "/dang-nhap", destination: "/login", permanent: true },
       { source: "/hoc-vien", destination: "/join", permanent: true },
       { source: "/giao-vien", destination: "/teach", permanent: true },
+      { source: "/news-lessons", destination: "/library?type=news", permanent: true },
       { source: "/tin-tuc", destination: "/library", permanent: true },
       { source: "/tin-tuc/:slug", destination: "/library/:slug", permanent: true },
       { source: "/quan-tri", destination: "/admin", permanent: true },

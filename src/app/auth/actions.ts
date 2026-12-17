@@ -93,7 +93,7 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
   return {
     ok:
       role === "student"
-        ? "Thank you! Please open the email we just sent to confirm your address. Then sign in: free lessons, the level check and Aenglish points open at once, and your class opens when your teacher approves your request."
+        ? "Thank you! Please open the email we just sent to confirm your address. Then sign in: free News Lessons, the level check and Aenglish points open at once, and your class opens when your teacher approves your request."
         : "Application sent! Please confirm your email. The admin will review your teacher profile, and you can use the teacher area as soon as it is approved.",
   };
 }

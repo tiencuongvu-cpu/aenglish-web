@@ -15,7 +15,7 @@ export const revalidate = 600;
 
 export const metadata = {
   title: "About us",
-  description: "Aenglish is a small online English school from Vietnam: free weekly lessons on real stories, Core English courses from A1 to C2 and Academic IELTS courses up to Band 8+.",
+  description: "Aenglish is a small online English school from Vietnam: free weekly News Lessons on real stories, Core English courses from A1 to C2 and Academic IELTS courses up to Band 8+.",
 };
 
 const BELIEFS: [string, string, string][] = [
@@ -93,9 +93,9 @@ export default async function AboutPage() {
               <div className="card bg-white" data-about-step="free">
                 <p className="chip bg-lime-100">Free for everyone</p>
                 <h3 className="mt-3 font-display text-2xl font-bold">Lessons and the level check</h3>
-                <p className="mt-3 text-ink-2">Two new lessons every week on real stories and IELTS topics, the free IELTS lessons, the level check and the word game.</p>
+                <p className="mt-3 text-ink-2">Two new News Lessons every week on real stories and IELTS topics, the free IELTS lessons, the level check and the word game.</p>
                 <div className="mt-5 flex flex-wrap gap-2">
-                  <Link href="/library" className="btn-soft">Lessons</Link>
+                  <Link href="/library" className="btn-soft">News Lessons</Link>
                   <Link href="/ielts" className="btn-soft">IELTS</Link>
                   <Link href="/level-test" className="btn-soft">Level check</Link>
                 </div>

@@ -17,7 +17,7 @@ type Row = Pick<Post, "id" | "kind" | "title" | "slug" | "level" | "published" |
 
 const KINDS: [string, string][] = [
   ["", "All types"],
-  ["news", "News lessons"],
+  ["news", "News Lessons"],
   ["blog", "Study tips"],
   ["shoutout", "Hall of Fame notes"],
 ];
@@ -71,11 +71,11 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
         <div>
           <p className="eyebrow">Posts & lessons</p>
           <h1 className="h1 mt-2">Everything on the website</h1>
-          <p className="mt-2 max-w-2xl text-mute">News lessons, study tips and Hall of Fame notes. Click a title to change it. Drafts stay hidden until you publish them.</p>
+          <p className="mt-2 max-w-2xl text-mute">News Lessons, study tips and Hall of Fame notes. Click a title to change it. Drafts stay hidden until you publish them.</p>
         </div>
         <div className="flex flex-wrap gap-2">
           <Link href="/admin/posts/generate" className="btn btn-accent">✨ Make a lesson with AI</Link>
-          <Link href="/admin/posts/new?kind=news" className="btn">+ News lesson</Link>
+          <Link href="/admin/posts/new?kind=news" className="btn">+ News Lesson</Link>
           <Link href="/admin/posts/new?kind=shoutout" className="btn btn-lime">+ Hall of Fame note</Link>
           <Link href="/admin/posts/new?kind=blog" className="btn-ghost">+ Study tip</Link>
         </div>

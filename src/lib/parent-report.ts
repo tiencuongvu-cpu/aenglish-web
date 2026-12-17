@@ -101,7 +101,7 @@ export function factLines(f: MonthFacts) {
   const t = f.tasks;
   return [
     `Days with study on the website: ${f.studyDays}`,
-    `Library lessons worked on: ${f.lessons}`,
+    `News Lessons worked on: ${f.lessons}`,
     `Class tasks handed in: ${t.handedIn}${t.onTime || t.late ? ` (${t.onTime} on time, ${t.late} late)` : ""}${t.avgPct != null ? `, average mark ${t.avgPct}%` : ""}`,
     t.missing ? `Class tasks due this month and not handed in: ${t.missing}` : "",
     f.writing.n ? `IELTS Writing practice: ${f.writing.n} answers, average band ${f.writing.avg}, best ${f.writing.best}` : "",

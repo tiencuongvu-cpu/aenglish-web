@@ -13,12 +13,12 @@ type Pool = Record<Skill | "language", PlanTask[]>;
 const FOUNDATION: Pool = {
   language: [
     { label: "Do one unit of the Aenglish course at your level", minutes: 60, href: "/course", skill: "language" },
-    { label: "Read one news lesson and do its exercises", minutes: 40, href: "/library", skill: "language" },
+    { label: "Read one News Lesson and do its exercises", minutes: 40, href: "/library", skill: "language" },
     { label: "Review the words that are due today", minutes: 15, href: "/student/words", skill: "language" },
     { label: "Play the word game for new vocabulary", minutes: 15, href: "/word-game", skill: "language" },
   ],
   listening: [{ label: "Listen to the Band 9 Speaking answers with the text hidden, then read along", minutes: 30, href: "/speaking", skill: "listening" }],
-  reading: [{ label: "Do the IELTS Reading practice at the end of a news lesson", minutes: 30, href: "/library", skill: "reading" }],
+  reading: [{ label: "Do the IELTS Reading practice at the end of a News Lesson", minutes: 30, href: "/library", skill: "reading" }],
   writing: [{ label: "Study one Writing question: read the plan and both Band 9 answers", minutes: 40, href: "/writing", skill: "writing" }],
   speaking: [{ label: "Practise one Part 1 topic out loud and get marked", minutes: 25, href: "/speaking?part=1", skill: "speaking" }],
 };
@@ -26,7 +26,7 @@ const FOUNDATION: Pool = {
 const SKILLS: Pool = {
   language: [
     { label: "Review the words that are due today", minutes: 15, href: "/student/words", skill: "language" },
-    { label: "Read one news lesson and do its IELTS Reading and Writing practice", minutes: 45, href: "/library", skill: "language" },
+    { label: "Read one News Lesson and do its IELTS Reading and Writing practice", minutes: 45, href: "/library", skill: "language" },
   ],
   listening: [
     { label: "Do one part of a Listening test, then read the transcript", minutes: 25, href: "/tests#listening", skill: "listening" },

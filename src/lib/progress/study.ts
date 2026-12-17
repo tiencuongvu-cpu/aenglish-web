@@ -11,7 +11,7 @@ export type StudyKind = "lesson" | "writing" | "speaking" | "pig" | "level" | "r
 /** What a student aims for each week (Monday to Sunday, Vietnam time). */
 export const WEEKLY_GOAL = { lesson: 2, writing: 1, speaking: 1 } as const;
 export const GOAL_LABEL: Record<keyof typeof WEEKLY_GOAL, [string, string]> = {
-  lesson: ["Lessons", "lesson"],
+  lesson: ["News Lessons", "News Lesson"],
   writing: ["Writing", "writing task"],
   speaking: ["Speaking", "speaking practice"],
 };

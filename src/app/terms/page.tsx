@@ -50,7 +50,7 @@ export default function TermsPage() {
         {
           id: "fees",
           title: "Courses and fees",
-          body: <p>The price, timetable and refund rules for each course are agreed with you before the course starts. Free lessons and the level check on this website are always free.</p>,
+          body: <p>The price, timetable and refund rules for each course are agreed with you before the course starts. News Lessons and the level check on this website are always free.</p>,
         },
         {
           id: "exams",

@@ -24,7 +24,7 @@ export async function describeTask(a: { title: string; instructions?: string | n
   if (a.ielts_kind === "lesson" && a.ielts_item) {
     const post = await findLessonPost(a.ielts_item);
     const sections = post ? [...post.body.matchAll(/^## (.+)$/gm)].map((m) => m[1]).join(", ") : "";
-    return { kind: "lesson", title: post?.title ?? a.title, what: `${a.ielts_item.startsWith("course-") ? "Core English course item" : "Library lesson"} "${post?.title ?? a.title}" (level ${post?.level ?? "?"}). ${post?.excerpt ?? ""} Sections: ${sections}.`, href: lessonHref(a.ielts_item), level: post?.level ?? null };
+    return { kind: "lesson", title: post?.title ?? a.title, what: `${a.ielts_item.startsWith("course-") ? "Core English course item" : "News Lesson"} "${post?.title ?? a.title}" (level ${post?.level ?? "?"}). ${post?.excerpt ?? ""} Sections: ${sections}.`, href: lessonHref(a.ielts_item), level: post?.level ?? null };
   }
   if (a.ielts_kind === "writing" && a.ielts_item) {
     const p = getPrompt(a.ielts_item);

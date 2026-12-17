@@ -3,8 +3,8 @@
   "scenes": [
     { "id": "hello", "title": "Welcome to Aenglish", "icon": "👋", "chips": ["A1 to C2", "Academic IELTS", "Band 9 goals"], "color": "brand",
       "say": "Hello, and welcome to Aenglish! We help you learn English that you can really use, from your very first words all the way to IELTS Band 9." },
-    { "id": "lessons", "title": "Two new lessons every week", "icon": "📰", "chips": ["Real news", "Key words", "Quizzes and gap fills"], "color": "tang",
-      "say": "Every week there are two new lessons. Read real news and big topics, learn the key words, then check yourself with quizzes and gap fills." },
+    { "id": "lessons", "title": "Two new News Lessons every week", "icon": "📰", "chips": ["Real news", "Key words", "Quizzes and gap fills"], "color": "tang",
+      "say": "Every week there are two new News Lessons. Learn English through today's news and big topics, learn the key words, then check yourself with quizzes and gap fills." },
     { "id": "courses", "title": "Nine courses, two paths", "icon": "📘", "chips": ["Core English A1–C2", "IELTS Band 5 to 8+", "Books and timetable"], "color": "lime",
       "say": "Choose from nine courses: Core English from A1 to C2, or Academic IELTS from Band 5 to Band 8 plus, each with a clear timetable, books, and goals." },
     { "id": "ielts", "title": "Practise every IELTS skill", "icon": "🎯", "chips": ["Writing and Speaking feedback", "Reading and Listening tests", "Many full mock tests"], "color": "sky",

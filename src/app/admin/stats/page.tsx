@@ -10,7 +10,7 @@ import { studyDaysByKind, viewStats, type ViewRow } from "@/lib/stats";
 export const metadata = { title: "Lesson views" };
 
 const KIND_NAMES: [string, string][] = [
-  ["lesson", "Library lessons"],
+  ["lesson", "News Lessons"],
   ["writing", "IELTS Writing"],
   ["speaking", "IELTS Speaking"],
   ["pig", "Pig Talk"],

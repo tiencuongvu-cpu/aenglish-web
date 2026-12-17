@@ -30,7 +30,7 @@ export default async function GameAdmin() {
         <div>
           <p className="eyebrow">Pig Talk</p>
           <h1 className="h1 mt-2">The speaking game</h1>
-          <p className="mt-2 max-w-2xl text-mute">Students talk about the week&apos;s news lessons with their pig. Good answers add kilograms; the biggest pigs appear in the Hall of Fame.</p>
+          <p className="mt-2 max-w-2xl text-mute">Students talk about the week&apos;s News Lessons with their pig. Good answers add kilograms; the biggest pigs appear in the Hall of Fame.</p>
         </div>
         <div className="flex gap-2">
           <Link href="/play" target="_blank" className="btn-ghost">Try the game</Link>

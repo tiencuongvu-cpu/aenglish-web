@@ -86,7 +86,7 @@ export const L29: ListeningTest = {
     },
     {
       context: "You will hear an organiser introducing an orienteering event in a country park.",
-      speakers: [{ name: "Organiser", voice: "bm_fable", accent: "UK" }],
+      speakers: [{ name: "Organiser", voice: "bm_george", accent: "UK" }],
       script: [
         { who: "Narrator", text: "Part 2. You will hear an organiser introducing an orienteering event in a country park. First you have some time to look at questions 11 to 15." },
         { who: "Organiser", text: "Good morning, everyone, and welcome to Ashdown Country Park for our spring orienteering event. My name's Greg, and I'm one of the organisers. For anyone who hasn't done orienteering before, it's a sport where you use a map to find a series of points in the countryside, called controls, as quickly as you can." },

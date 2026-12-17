@@ -83,7 +83,7 @@ export function ReportView({ mock, bands, overall, data, failed, last }: { mock:
       <article className="card-pop space-y-6 bg-white p-5 sm:p-8 print:border-0 print:shadow-none">
         <header className="flex flex-wrap items-start justify-between gap-4 border-b-2 border-ink pb-4">
           <div>
-            <p className="font-display text-2xl font-extrabold tracking-tight">A* English · Aenglish</p>
+            <p className="font-display text-2xl font-extrabold tracking-tight">Aenglish</p>
             <h2 className="mt-1 font-display text-3xl font-extrabold tracking-tight sm:text-4xl">Predicted Score Report</h2>
             <p className="mt-1 text-sm font-semibold text-ink-2">IELTS Academic format · {mock.title}</p>
           </div>

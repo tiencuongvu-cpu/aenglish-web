@@ -18,12 +18,13 @@ const ITEMS: [string, string, string, keyof Badges | null][] = [
   ["/admin/fees", "Fees", "💵", null],
   ["/admin/calibration", "AI marking check", "🎯", null],
   ["/admin/game", "Pig Talk", "🐷", null],
+  ["/admin/registrations", "Registrations", "📝", "registrations"],
   ["/admin/messages", "Messages", "✉️", "messages"],
   ["/admin/email", "Weekly email", "📬", null],
   ["/admin/backups", "Backups", "🛟", null],
   ["/admin/cleanup", "Clean up", "🧹", null],
 ];
-type Badges = { posts: number; messages: number; people: number };
+type Badges = { posts: number; messages: number; people: number; registrations: number };
 
 /** Admin menu: a column on big screens, a scrolling row on phones. */
 export default function AdminNav({ badges }: { badges: Badges }) {

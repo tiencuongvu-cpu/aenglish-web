@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { requireRole } from "@/lib/auth";
+import { loadReviewQueue } from "@/lib/review-queue";
 import { KIND_LABEL, postDate } from "@/lib/posts";
 import { firstName, initials, relTime } from "@/lib/format";
 import { setPublished, setTeacherStatus } from "./actions";
@@ -12,7 +13,11 @@ export const metadata = { title: "Overview" };
 type Person = { id: string; full_name: string; bio: string | null; status: string; created_at: string };
 
 export default async function AdminHome() {
-  const { supabase, profile } = await requireRole("admin");
+  const { supabase, profile, user } = await requireRole("admin");
+  const [toCheck, newRegs] = await Promise.all([
+    loadReviewQueue(supabase, user.id, 100).then((x) => x.length),
+    supabase.from("messages").select("id", { count: "exact", head: true }).eq("topic", "course").eq("status", "new").then((r) => (r.error ? 0 : (r.count ?? 0))),
+  ]);
   const [{ count: waitingStudents }, { data: pendingT }, { count: studentCount }, { count: teacherCount }, { count: classCount }, { count: liveCount }, { data: drafts }, { data: msgs }] = await Promise.all([
     supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "student").eq("status", "pending"),
     supabase.from("profiles").select("id, full_name, bio, status, created_at").eq("role", "teacher").eq("status", "pending").order("created_at", { ascending: false }),
@@ -62,6 +67,19 @@ export default async function AdminHome() {
             {waitingStudents} new {waitingStudents === 1 ? "student is" : "students are"} waiting for your approval
           </span>
           <span className="btn btn-white">Review now →</span>
+        </Link>
+      )}
+
+      {newRegs > 0 && (
+        <Link href="/admin/registrations" className="card-pop flex flex-wrap items-center justify-between gap-3 bg-tang-100 transition hover:-translate-y-0.5" data-registrations-banner>
+          <span className="font-display text-2xl font-bold">{newRegs} new course {newRegs === 1 ? "registration" : "registrations"}</span>
+          <span className="btn btn-white">Place in a class →</span>
+        </Link>
+      )}
+      {toCheck > 0 && (
+        <Link href="/teacher/review" className="card-pop flex flex-wrap items-center justify-between gap-3 bg-sky-100 transition hover:-translate-y-0.5" data-review-banner>
+          <span className="font-display text-xl font-bold">{toCheck} AI {toCheck === 1 ? "mark needs" : "marks need"} a teacher&apos;s check</span>
+          <span className="btn btn-white">Check now →</span>
         </Link>
       )}
 

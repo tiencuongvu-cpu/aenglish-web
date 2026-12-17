@@ -1,10 +1,10 @@
 import type { MetadataRoute } from "next";
 
-/** Lets phones add the website to the home screen with the A* English icon. */
+/** Lets phones add the website to the home screen with the Aenglish icon. */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "A* English – Aenglish",
-    short_name: "A* English",
+    name: "Aenglish",
+    short_name: "Aenglish",
     description: "Learn English from the news, two lessons a week. CEFR A1–C2.",
     start_url: "/",
     display: "standalone",

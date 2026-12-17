@@ -1,6 +1,6 @@
 import type { ListeningTest } from "../types";
 
-/** Listening Test 3. Original scripts written for A* English. */
+/** Listening Test 3. Original scripts written for Aenglish. */
 export const L03: ListeningTest = {
   id: "listening-03",
   skill: "listening",

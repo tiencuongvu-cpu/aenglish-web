@@ -188,6 +188,20 @@ export async function updateClass(classId: string, _prev: Result, formData: Form
   return { ok: "Saved." };
 }
 
+const COURSE_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2", "I5", "I7", "I8"];
+
+/** Which course a class studies (update 021). Its students then open that course and no other paid course. */
+export async function setClassCourse(classId: string, formData: FormData) {
+  const supabase = await adminClient();
+  const v = String(formData.get("course") ?? "").toUpperCase();
+  const course = COURSE_LEVELS.includes(v) ? v : null;
+  const { error } = await supabase.from("classes").update({ course }).eq("id", classId);
+  if (error) throw new Error(/course/.test(error.message) ? "The site needs database update 021 before a class can have a course." : error.message);
+  revalidatePath("/admin/classes");
+  revalidatePath(`/teacher/classes/${classId}`);
+  revalidatePath("/teacher");
+}
+
 export async function deleteClassAdmin(classId: string) {
   const supabase = await adminClient();
   await supabase.from("classes").delete().eq("id", classId);

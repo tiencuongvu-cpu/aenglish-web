@@ -1,3 +1,4 @@
+import Link from "next/link";
 import ConfirmButton from "@/components/ConfirmButton";
 import ReplyComposer from "@/components/admin/ReplyComposer";
 import { DEMO } from "@/lib/demo/mode";
@@ -29,7 +30,10 @@ export default async function Messages() {
           <p className="eyebrow">Messages</p>
           <h1 className="h1 mt-2">Contact and trial requests</h1>
         </div>
-        <span className="badge bg-rose-100 text-ink">{unread} new</span>
+        <div className="flex flex-wrap items-center gap-2">
+          <Link href="/admin/registrations" className="btn-ghost">📝 Course registrations</Link>
+          <span className="badge bg-rose-100 text-ink">{unread} new</span>
+        </div>
       </div>
       <ul className="grid gap-3 lg:grid-cols-2">
         {messages.map((m) => (

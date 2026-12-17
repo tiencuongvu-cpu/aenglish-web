@@ -18,6 +18,7 @@ import { MODE_LABEL, SPEAK_CRITERIA, SPEAK_LABEL, SPEAK_SHORT, type SpeakAttempt
 import { loadCustomIelts, storedItem } from "@/lib/ielts-custom";
 import type { SpeakSet } from "@/lib/speaking/types";
 import ActionForm from "@/components/ActionForm";
+import { recordingLinks } from "@/lib/speaking/recordings-server";
 
 export const metadata = { title: "Your IELTS Speaking feedback", robots: { index: false } };
 const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
@@ -47,6 +48,7 @@ export default async function SpeakingAttemptPage({ params }: { params: Promise<
   const all = measureAll(a.answers);
   const back = a.set_id.startsWith("mock-") ? `/speaking/mock?set=${a.set_id}` : `/speaking/${a.set_id}`;
   const set = getSet(a.set_id) ?? ((await storedItem(a.set_id)) as SpeakSet | null);
+  const audio = await recordingLinks(supabase, a.user_id, a.id);
 
   return (
     <WritingShell>
@@ -174,6 +176,7 @@ export default async function SpeakingAttemptPage({ params }: { params: Promise<
                           {x.typed ? "Typed" : "You said"} · {m.words} words{x.typed ? "" : ` · ${fmt(x.seconds)}`}{m.wpm ? ` · ${m.wpm} wpm` : ""}{x.long_pauses ? ` · ${x.long_pauses} long pause${x.long_pauses > 1 ? "s" : ""}` : ""}
                         </p>
                         <p className="mt-1 leading-7">{x.transcript || <span className="text-mute">No answer.</span>}</p>
+                        {audio.get(i + 1) && <audio className="mt-2 w-full" controls preload="none" src={audio.get(i + 1)} data-recording />}
                         {fb?.comment && <p className="mt-2 rounded-lg bg-butter-100 p-2 text-sm leading-6"><b>Examiner:</b> {fb.comment}</p>}
                       </div>
                       {fb?.better ? (

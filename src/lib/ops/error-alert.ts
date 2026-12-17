@@ -49,6 +49,6 @@ export async function sendErrorAlert(e: ErrorInfo) {
     "Students may have seen the 'Something went wrong' page. You get at most one email an hour about the same error.",
   ].filter((l, i) => l || i === 5);
   const text = `${lines.join("\n")}\n\n${stack}`;
-  const html = `<div style="font-family:Arial,sans-serif;max-width:640px;color:#1b1a2e"><p style="font-weight:bold">A* English: site error</p>${lines.map((l) => `<p style="margin:4px 0">${esc(l)}</p>`).join("")}${stack ? `<pre style="font-size:12px;background:#f5f5f8;padding:12px;border-radius:8px;white-space:pre-wrap">${esc(stack)}</pre>` : ""}</div>`;
+  const html = `<div style="font-family:Arial,sans-serif;max-width:640px;color:#1b1a2e"><p style="font-weight:bold">Aenglish: site error</p>${lines.map((l) => `<p style="margin:4px 0">${esc(l)}</p>`).join("")}${stack ? `<pre style="font-size:12px;background:#f5f5f8;padding:12px;border-radius:8px;white-space:pre-wrap">${esc(stack)}</pre>` : ""}</div>`;
   await sendMail(to, `Site error: ${e.routePath ?? e.path}`.slice(0, 120), text, html);
 }

@@ -21,6 +21,7 @@ import { gunzip, gzip } from "node:zlib";
 import { DEMO } from "@/lib/demo/mode";
 import { approvalEmail, mailReady, sendMail } from "@/lib/mail";
 import { createAdminClient } from "@/lib/supabase/server";
+import { cleanupOldRecordings } from "./recordings-cleanup";
 
 const gz = promisify(gzip);
 const gunz = promisify(gunzip);
@@ -102,6 +103,8 @@ export async function takeSnapshot(admin: Admin): Promise<Snapshot> {
   if (bErr) warnings.push(`Storage could not be listed: ${bErr.message}`);
   let total = 0;
   for (const b of buckets ?? []) {
+    // Speaking recordings are short-lived (deleted after six months) and large, so backups leave them out.
+    if (b.id === "speaking") continue;
     for (const f of await listBucket(admin, b.id)) {
       const entry: StorageFile = { bucket: b.id, path: f.path, size: f.size };
       if (total + f.size <= STORAGE_LIMIT) {
@@ -277,9 +280,15 @@ let started = false;
 export function startBackupSchedule() {
   if (started || DEMO || process.env.BACKUP_DISABLED === "1") return;
   started = true;
+  let cleanedDay = "";
   const tick = async () => {
     try {
       const { day, weekday } = vnStamp();
+      if (cleanedDay !== day) {
+        cleanedDay = day;
+        const n = await cleanupOldRecordings().catch(() => 0);
+        if (n) console.log(`[recordings] deleted ${n} Speaking recordings older than six months`);
+      }
       const { files } = await listBackups();
       if (files.some((f) => f.name.startsWith(`${BACKUP_PREFIX}${day}-`))) return;
       const r = await runBackup("daily");

@@ -37,7 +37,7 @@ export const S_LABEL: Record<string, string> = { fc: "Fluency and Coherence", lr
 
 /** Book chapter for each question type. */
 const READING_CH: Record<string, number> = { tfng: 7, ynng: 8, headings: 9, match: 10, mcq: 12, multi: 12, gap: 13 };
-const LISTENING_CH: Record<string, number> = { gap: 7, mcq: 8, multi: 8, match: 9 };
+const LISTENING_CH: Record<string, number> = { gap: 7, mcq: 8, multi: 8, match: 9, map: 10 };
 
 export type Step = { text: string; href?: string; link?: string };
 

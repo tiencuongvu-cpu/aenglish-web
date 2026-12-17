@@ -13,7 +13,7 @@ function setsOf(t: Test): PracticeSet[] {
   const blocks = t.skill === "reading" ? t.passages : t.parts;
   return blocks.map((b, i) => {
     const secs = sectionsOf(t).filter((s) => s.where === i + 1).map((s) => s.section);
-    const types = [...new Set(secs.map((s) => s.group.kind))];
+    const types = [...new Set(secs.map((s) => (s.group.kind === "match" && s.group.plan ? "map" : s.group.kind)))];
     const title = "title" in b && typeof b.title === "string" ? b.title : (t.topics[i] ?? `Part ${i + 1}`);
     return { skill: t.skill, testId: t.id, testTitle: t.title, part: i + 1, title, types, questions: secs.reduce((a, s) => a + numbersOf(s.group).length, 0) };
   });

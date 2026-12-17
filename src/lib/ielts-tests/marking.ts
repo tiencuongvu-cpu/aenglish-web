@@ -10,6 +10,7 @@ export const TYPE_LABEL: Record<string, string> = {
   mcq: "Multiple choice",
   multi: "Multiple choice (more than one answer)",
   match: "Matching",
+  map: "Map and plan labelling",
   headings: "Matching headings",
   gap: "Completion",
 };
@@ -48,7 +49,7 @@ export function keyOf(t: Test): Key[] {
       case "mcq":
       case "match":
       case "headings":
-        for (const i of g.items) out.push({ n: i.n, type: g.kind, accept: [i.answer], shown: i.answer, why: i.why, quote: i.quote, para: i.para, trap: i.trap, tip: i.tip, where });
+        for (const i of g.items) out.push({ n: i.n, type: g.kind === "match" && g.plan ? "map" : g.kind, accept: [i.answer], shown: i.answer, why: i.why, quote: i.quote, para: i.para, trap: i.trap, tip: i.tip, where });
         break;
       case "multi":
         g.ns.forEach((n) => out.push({ n, type: "multi", accept: g.answer, shown: g.answer.join(", "), why: g.why, quote: g.quote, para: g.para, trap: g.trap, tip: g.tip, where, set: g.ns.join("-"), setAnswers: g.answer }));
@@ -78,7 +79,7 @@ export function publicTest<T extends Test>(t: T): T {
         group = { kind: "multi", ns: g.ns, text: g.text, options: g.options, answer: [], why: "" };
         break;
       case "match":
-        group = { kind: "match", prompt: g.prompt, options: g.options, reuse: g.reuse, items: g.items.map((i) => ({ n: i.n, text: i.text, answer: "", why: "" })) };
+        group = { kind: "match", prompt: g.prompt, options: g.options, reuse: g.reuse, plan: g.plan, items: g.items.map((i) => ({ n: i.n, text: i.text, answer: "", why: "" })) };
         break;
       case "headings":
         group = { kind: "headings", options: g.options, items: g.items.map((i) => ({ n: i.n, text: i.text, answer: "", why: "" })) };

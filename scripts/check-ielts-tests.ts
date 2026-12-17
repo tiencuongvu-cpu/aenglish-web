@@ -42,6 +42,15 @@ for (const t of [...READING_TESTS, ...LISTENING_TESTS]) {
     if (g.kind === "match" || g.kind === "headings") {
       const keys = new Set(g.options.map((o) => o.key));
       for (const i of g.items) if (!keys.has(i.answer)) p(`Q${i.n} answer ${i.answer} not in the list`);
+      if (g.kind === "match" && g.plan) {
+        const onMap = g.plan.shapes.filter((x) => x.key).map((x) => x.key as string);
+        for (const k of keys) if (onMap.filter((x) => x === k).length !== 1) p(`map letter ${k} should be on the plan exactly once`);
+        for (const k of onMap) if (!keys.has(k)) p(`map letter ${k} is not in the options`);
+        for (const x of g.plan.shapes) {
+          if (x.x < 0 || x.y < 0 || x.x + x.w > g.plan.w || x.y + x.h > g.plan.h) p(`map shape ${x.name ?? x.key} is outside the plan`);
+          if (x.key && x.name) p(`map shape ${x.key} has both a letter and a name`);
+        }
+      }
       if (g.kind === "match" && !g.reuse) {
         const used = g.items.map((i) => i.answer);
         if (new Set(used).size !== used.length) p(`a letter is used twice in ${section.instruction.slice(0, 30)} but reuse is off`);

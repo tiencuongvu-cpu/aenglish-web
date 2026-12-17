@@ -3,6 +3,7 @@
 import { createContext, useContext } from "react";
 import type { MarkedQuestion, QGroup, Section } from "@/lib/ielts-tests/types";
 import { numbersOf, sectionLabel } from "@/lib/ielts-tests/marking";
+import PlanMap from "./PlanMap";
 
 type Props = {
   section: Section;
@@ -223,6 +224,9 @@ export default function QuestionGroup({ section, answers, setAnswer, marked, onS
     case "headings": {
       body = (
         <>
+          {g.kind === "match" && g.plan ? (
+            <PlanMap plan={g.plan} id={`plan-${ns[0]}`} />
+          ) : (
           <div className="rounded-2xl border-2 border-ink bg-paper-2 p-3">
             <p className="mb-1.5 text-sm font-extrabold tracking-wide uppercase">{g.kind === "headings" ? "List of headings" : g.prompt}</p>
             <ul className="grid gap-1 text-[length:calc(15px*var(--ts,1))]">
@@ -232,6 +236,7 @@ export default function QuestionGroup({ section, answers, setAnswer, marked, onS
             </ul>
             {g.kind === "match" && g.reuse && <p className="mt-2 text-xs font-semibold text-mute">You may use any letter more than once.</p>}
           </div>
+          )}
           {g.items.map((it) => (
             <div key={it.n} className="rounded-2xl border border-line bg-white p-3">
               <div className="flex flex-wrap items-center gap-2.5">

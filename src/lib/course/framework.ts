@@ -4,6 +4,7 @@
  * One unit = two weeks = four 90-minute classes + about 2 hours of online practice a week.
  */
 import type { Level } from "./types";
+import { IELTS_FRAMEWORK } from "./framework-ielts";
 
 export type UnitPlan = {
   no: number;
@@ -181,6 +182,11 @@ export const COURSE_FRAMEWORK: LevelPlan[] = [
     ],
   },
 ];
+
+/** Core English A1–C2 and the three Academic IELTS courses, for lookups by level code. */
+export const ALL_PLANS = (): LevelPlan[] => [...COURSE_FRAMEWORK, ...IELTS_FRAMEWORK];
+export const planOf = (level: string): LevelPlan | undefined => ALL_PLANS().find((l) => l.code === level.toUpperCase());
+export { IELTS_FRAMEWORK };
 
 /** The same nine parts in every unit, so students always know where they are (A1 to C2). */
 export const UNIT_PARTS = [

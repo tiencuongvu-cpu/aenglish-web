@@ -1,13 +1,22 @@
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
+import Price from "@/components/course/Price";
 import { getSettings } from "@/lib/content/settings";
-import { levelColor } from "@/lib/format";
+import { COURSES, courseColor, homeworkPerWeek, introHref, OFFER, offerOpen, offerPrice, PRICE, SERIES_NAME, vnd, type Course } from "@/lib/course/catalogue";
 
-export const metadata = { title: "Courses A1–C2" };
+export const metadata = {
+  title: "Courses: Core English A1–C2 and Academic IELTS",
+  description: "Aenglish courses: six Core English levels from A1 to C2 and three Academic IELTS courses (Band 5–7, Band 7–8, Band 8+). Programme, schedule, homework, tests and prices.",
+};
+// The spring offer ends on 31 Dec 2026: re-render every 10 minutes so it disappears on time.
+export const revalidate = 600;
 
 export default async function CoursesPage() {
-  const { levels: LEVEL_INFO } = await getSettings();
+  const { levels } = await getSettings();
+  const open = offerOpen();
+  const core = COURSES.filter((c) => c.series === "core");
+  const ielts = COURSES.filter((c) => c.series === "ielts");
   return (
     <>
       <SiteHeader />
@@ -15,79 +24,146 @@ export default async function CoursesPage() {
         <header className="border-b border-line bg-white">
           <div className="container-x grid gap-8 py-14 sm:py-20 lg:grid-cols-[1.4fr_1fr] lg:items-end">
             <div>
-              <p className="eyebrow">Courses</p>
-              <h1 className="section-title mt-3">Six levels. One clear path.</h1>
+              <p className="eyebrow">Aenglish courses</p>
+              <h1 className="section-title mt-3">A clear path from your first word to Band 9.</h1>
               <p className="mt-5 max-w-2xl text-lg text-ink-2">
-                Small online classes that follow the CEFR, from A1 (Beginner) to C2 (Proficiency). Each week you get two lessons at your own level, on the kinds of topics IELTS uses, and practise IELTS Academic reading and writing task types.
+                Nine courses in two series. <b>Core English</b> takes you through the six CEFR levels, A1 to C2. <b>Academic IELTS</b> trains you for the exam in three steps: Band 5–7, Band 7–8 and Band 8+. Every course has small live classes, a unit online for every week, homework for every day, two reviews and a final test, so you always know where you are and what comes next.
               </p>
             </div>
             <div className="card-pop bg-lime-100">
-              <p className="font-display text-xl font-bold">Not sure which one?</p>
-              <p className="mt-1 text-sm text-ink-2">Take our free level check and get a suggestion straight away.</p>
+              <p className="font-display text-xl font-bold">Not sure which course?</p>
+              <p className="mt-1 text-sm text-ink-2">Take the free level check, or a free IELTS practice test, and we suggest a course straight away.</p>
               <div className="mt-4 flex flex-wrap gap-2">
                 <Link href="/level-test" className="btn">Check my level</Link>
-                <Link href="/trial" className="btn-ghost">Book a free trial</Link>
+                <Link href="/trial" className="btn-ghost">Free trial lesson</Link>
               </div>
             </div>
           </div>
-          <nav className="container-x flex flex-wrap gap-2 pb-8" aria-label="Levels">
-            {LEVEL_INFO.map((l) => (
-              <a key={l.code} href={`#${l.code.toLowerCase()}`} className="chip hover:bg-paper-2">
-                <span className={`h-2.5 w-2.5 rounded-full ${levelColor(l.code).solid}`} />
-                {l.code} {l.name}
-              </a>
-            ))}
-          </nav>
         </header>
 
-        <div className="container-x space-y-10 py-16">
-          {LEVEL_INFO.map((l, i) => {
-            const c = levelColor(l.code);
-            return (
-              <section key={l.code} id={l.code.toLowerCase()} className="scroll-mt-24 overflow-hidden rounded-3xl border border-line bg-white shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
-                <div className="grid lg:grid-cols-[280px_1fr]">
-                  <div className={`flex flex-col justify-between gap-6 border-b border-line p-8 text-white lg:border-r-2 lg:border-b-0 ${c.solid}`}>
-                    <div>
-                      <p className="text-sm font-bold opacity-90">Level {i + 1} of {LEVEL_INFO.length}</p>
-                      <p className="font-display text-7xl font-bold">{l.code}</p>
-                      <p className="font-display text-2xl font-bold">{l.name}</p>
-                    </div>
-                    <p className="font-hand text-2xl">{l.tagline}</p>
-                  </div>
-                  <div className="grid gap-8 p-8 md:grid-cols-2">
-                    <div>
-                      <p className="text-xs font-extrabold tracking-[0.12em] text-mute uppercase">Who it&apos;s for</p>
-                      <p className="mt-2 text-lg">{l.who}</p>
-                      <p className="mt-6 text-xs font-extrabold tracking-[0.12em] text-mute uppercase">By the end, you can…</p>
-                      <ul className="mt-3 space-y-2.5">
-                        {l.can.map((x) => (
-                          <li key={x} className="flex gap-2.5"><span className={`mt-0.5 font-bold ${c.text}`}>✓</span>{x}</li>
-                        ))}
-                      </ul>
-                    </div>
-                    <div>
-                      <p className="text-xs font-extrabold tracking-[0.12em] text-mute uppercase">Each week</p>
-                      <ul className="mt-3 space-y-2">
-                        {l.week.map((x) => (
-                          <li key={x} className={`rounded-xl px-3.5 py-2.5 text-sm font-semibold ${c.soft}`}>{x}</li>
-                        ))}
-                      </ul>
-                      <p className="mt-5 text-sm"><span className="font-bold">Exam focus:</span> {l.exams}</p>
-                      <div className="mt-6 flex flex-wrap gap-2">
-                        <Link href="/join" className="btn">Join a {l.code} class</Link>
-                        <Link href={`/trial?level=${l.code}`} className="btn-ghost">Free trial</Link>
-                        <Link href={`/course/${l.code.toLowerCase()}`} className="btn-soft">Open the {l.code} course book</Link>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
-            );
-          })}
-          <p className="text-center text-xs text-mute">Courses are written by Aenglish to the CEFR. Aenglish is not an official Cambridge or IELTS exam centre.</p>
-        </div>
+        {open && (
+          <section className="border-b border-line bg-butter-100">
+            <div className="container-x grid gap-6 py-10 md:grid-cols-[1.3fr_1fr] md:items-center">
+              <div>
+                <p className="eyebrow">Spring offer · until {OFFER.label}</p>
+                <h2 className="h1 mt-2">{OFFER.pct}% off every course when you register by {OFFER.label}</h2>
+                <p className="mt-3 text-ink-2">
+                  Core English: <b>{vnd(offerPrice(PRICE.core))}</b> instead of {vnd(PRICE.core)}. Academic IELTS: <b>{vnd(offerPrice(PRICE.ielts))}</b> instead of {vnd(PRICE.ielts)}. Active learners can take up to {OFFER.pointsMax}% more off with Aenglish points, earned by finishing lessons and tests and by doing well in them.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-3 md:justify-end">
+                <Link href="/courses/register" className="btn btn-accent btn-lg">Register now</Link>
+                <a href="#core" className="btn-ghost btn-lg">See the courses</a>
+              </div>
+            </div>
+          </section>
+        )}
+
+        <section className="container-x py-14">
+          <p className="eyebrow">How every course works</p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              ["Live classes", "Small groups with your teacher: two classes a week, on reading, vocabulary, grammar, listening, speaking and writing."],
+              ["Every unit online too", "Each unit is also on the site: exercises mark themselves, recordings use natural voices, and your progress is saved."],
+              ["Homework for every day", "A day-by-day plan tells you what to do between classes. Writing is marked by AI to the IELTS descriptors, then checked by your teacher."],
+              ["Reviews, tests, reports", "Two reviews and a final test in every course, with a written report on what you can do and what to work on next."],
+            ].map(([t, d], i) => (
+              <div key={t} className="rounded-2xl border border-line bg-white p-5">
+                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-tang-500 font-display font-bold">{i + 1}</span>
+                <p className="mt-3 font-display text-lg font-bold">{t}</p>
+                <p className="mt-1 text-sm text-ink-2">{d}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 max-w-3xl text-sm text-ink-2">
+            Anyone can read each course&apos;s programme, schedule and price. The course units, reviews and tests open once you have registered and your place is confirmed: your teacher gives you a class code and the course appears on your dashboard. Teachers follow the same schedule, set each unit as class work and see every student&apos;s scores and writing on their dashboard.
+          </p>
+        </section>
+
+        <section id="core" className="scroll-mt-24 border-t border-line bg-paper-2/40">
+          <div className="container-x py-14">
+            <p className="eyebrow">{SERIES_NAME.core}</p>
+            <h2 className="h1 mt-2">Six levels, A1 to C2</h2>
+            <p className="mt-2 max-w-2xl text-ink-2">27 weeks a level: 12 units of two weeks each, two review weeks and a test week. 54 classes of 90 to 110 minutes (longer at higher levels), and about {homeworkPerWeek(core[2])} minutes of homework a week.</p>
+            <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {core.map((c) => {
+                const info = levels.find((l) => l.code === c.level);
+                return <CourseCard key={c.slug} c={c} tagline={info?.tagline} who={info?.who ?? c.entry[0]} />;
+              })}
+            </div>
+          </div>
+        </section>
+
+        <section id="ielts" className="scroll-mt-24 border-t border-line">
+          <div className="container-x py-14">
+            <p className="eyebrow">{SERIES_NAME.ielts}</p>
+            <h2 className="h1 mt-2">Three steps to Band 9</h2>
+            <p className="mt-2 max-w-2xl text-ink-2">15 weeks a course: one unit a week covering all four skills, two review weeks and a test week with a full mock exam. 30 classes of 2 hours, about {homeworkPerWeek(ielts[0])} minutes of homework a week, linked to the six Academic IELTS books and the practice tests.</p>
+            <div className="mt-8 grid gap-5 md:grid-cols-3">
+              {ielts.map((c) => (
+                <CourseCard key={c.slug} c={c} tagline={c.plan.aim} who={c.entry[0]} />
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="border-t border-line bg-white">
+          <div className="container-x grid gap-8 py-14 md:grid-cols-2">
+            <div>
+              <p className="eyebrow">How to join</p>
+              <ol className="mt-4 space-y-3">
+                {[
+                  ["Check your level", "with the free level check or an IELTS practice test."],
+                  ["Register for a course", "with the short form. It takes one minute."],
+                  ["We confirm your place", "by email within a day, with the class times and the fee."],
+                  ["Your course opens", "once your place is confirmed: you get a class code and the units appear on your dashboard."],
+                ].map(([a, b], i) => (
+                  <li key={a} className="flex gap-4 rounded-2xl border border-line bg-paper p-4">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-ink font-display font-bold text-paper">{i + 1}</span>
+                    <p><b>{a}</b> <span className="text-ink-2">{b}</span></p>
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <div className="card-pop bg-paper-2">
+              <p className="font-display text-xl font-bold">Prices</p>
+              <ul className="mt-3 space-y-2 text-ink-2">
+                <li><b>Core English</b>, each level: {vnd(PRICE.core)}{open && <> · <b>{vnd(offerPrice(PRICE.core))}</b> with the spring offer</>}</li>
+                <li><b>Academic IELTS</b>, each course: {vnd(PRICE.ielts)}{open && <> · <b>{vnd(offerPrice(PRICE.ielts))}</b> with the spring offer</>}</li>
+                {open && <li>The spring offer is for registrations by {OFFER.label}.</li>}
+                <li>Aenglish points: up to {OFFER.pointsMax}% more off for active learners with good results.</li>
+              </ul>
+              <Link href="/courses/register" className="btn btn-accent mt-5">Register for a course</Link>
+            </div>
+          </div>
+        </section>
+        <p className="container-x pb-10 text-center text-xs text-mute">Courses are written by Aenglish to the CEFR and the IELTS band descriptors. Aenglish is not an official Cambridge or IELTS exam centre.</p>
       </main>
       <SiteFooter />
     </>
+  );
+}
+
+function CourseCard({ c, tagline, who }: { c: Course; tagline?: string; who: string }) {
+  const col = courseColor(c);
+  return (
+    <article className="flex flex-col overflow-hidden rounded-3xl border border-line bg-white shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
+      <div className={`p-6 text-white ${col.solid}`}>
+        <p className="text-sm font-bold opacity-90">{c.series === "ielts" ? "Academic IELTS" : "Core English"} · {c.weeks} weeks</p>
+        <p className="font-display text-4xl font-bold">{c.short}</p>
+        <p className="font-display text-lg font-bold">{c.series === "ielts" ? `Aim: IELTS ${c.plan.ielts}` : c.plan.name}</p>
+      </div>
+      <div className="flex flex-1 flex-col gap-4 p-6">
+        {tagline && <p className="font-semibold">{tagline}</p>}
+        <p className="text-sm text-ink-2"><b>For:</b> {who}</p>
+        <div className="mt-auto">
+          <Price course={c} />
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <Link href={introHref(c)} className="btn">Programme & schedule</Link>
+          <Link href={`/courses/register?course=${c.slug}`} className="btn-ghost">Register</Link>
+        </div>
+      </div>
+    </article>
   );
 }

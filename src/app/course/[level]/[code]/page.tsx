@@ -9,18 +9,18 @@ import { LessonProgressProvider, LessonScoreCard } from "@/components/progress/L
 import { parseLesson } from "@/lib/lesson";
 import { enrichVocab } from "@/lib/dictionary/enrich";
 import { exercisesOf } from "@/lib/progress/study";
-import { COURSE_FRAMEWORK, UNIT_PARTS } from "@/lib/course/framework";
+import { UNIT_PARTS } from "@/lib/course/framework";
+import { courseGate } from "@/components/MembersOnly";
 import { band9Links } from "@/lib/course/band9";
-import { COURSE_NAME, coursePath, coursePost, findCheck, findUnit, isLevel, levelItems, LEVELS, unitSlug } from "@/lib/course/online";
+import { courseNameOf, coursePath, coursePost, findCheck, findUnit, isLevel, levelItems, levelLabel, unitSlug } from "@/lib/course/online";
 
-export const dynamicParams = false;
-export function generateStaticParams() {
-  return LEVELS.flatMap((lv) => levelItems(lv).filter((i) => i.ready).map((i) => ({ level: lv.toLowerCase(), code: i.code.toLowerCase() })));
-}
+// Course units are for students on a course (courseGate), so the page is rendered per request.
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: { params: Promise<{ level: string; code: string }> }) {
   const post = coursePost(unitSlug((await params).code));
-  return { title: post ? `${post.title} · ${COURSE_NAME}` : COURSE_NAME, description: post?.excerpt };
+  const name = post ? courseNameOf(post.level ?? "") : "Aenglish courses";
+  return { title: post ? `${post.title} · ${name}` : name, description: post?.excerpt };
 }
 
 export default async function CourseUnitPage({ params }: { params: Promise<{ level: string; code: string }> }) {
@@ -29,9 +29,11 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
   const slug = unitSlug(code);
   const post = coursePost(slug);
   if (!isLevel(lv) || !post || !code.toUpperCase().startsWith(lv)) notFound();
+  const gate = await courseGate();
+  if (gate) return gate;
+  const COURSE_NAME = courseNameOf(lv);
   const unit = findUnit(code);
   const check = unit ? null : findCheck(code);
-  const plan = COURSE_FRAMEWORK.find((l) => l.code === lv)!;
   const blocks = parseLesson(post.body);
   const sections = blocks.flatMap((b) => (b.type === "h2" ? [b] : []));
   const exercises = exercisesOf(blocks).length;
@@ -52,7 +54,7 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
             <nav className="flex flex-wrap items-center gap-2 text-sm font-semibold text-mute" aria-label="Breadcrumb">
               <Link href="/course" className="text-brand-600 hover:underline">{COURSE_NAME}</Link>
               <span aria-hidden="true">/</span>
-              <Link href={`/course/${lv.toLowerCase()}`} className="text-brand-600 hover:underline">{lv} {plan.name}</Link>
+              <Link href={`/course/${lv.toLowerCase()}`} className="text-brand-600 hover:underline">{levelLabel(lv)}</Link>
             </nav>
             <div className="mt-6 flex flex-wrap items-center gap-2">
               <LevelChip level={lv} />

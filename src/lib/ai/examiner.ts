@@ -120,6 +120,62 @@ export async function firstAnswer<T>(list: ExProvider[], run: (p: ExProvider) =>
   throw new Error(errors.join(" | ") || "No AI examiner is available.");
 }
 
+// Models on the Groq key, read once an hour, so a retired second-opinion model is replaced by itself.
+let modelCache: { at: number; ids: string[] } | null = null;
+async function groqModels(): Promise<string[]> {
+  if (modelCache && Date.now() - modelCache.at < 3_600_000) return modelCache.ids;
+  const key = groqKey();
+  if (!key) return [];
+  try {
+    const res = await fetch(`${groqBase()}/models`, { headers: { Authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(15_000) });
+    const j = (await res.json()) as { data?: { id: string; active?: boolean }[] };
+    const ids = (j.data ?? []).filter((m) => m.active !== false).map((m) => m.id);
+    modelCache = { at: Date.now(), ids };
+    return ids;
+  } catch {
+    return [];
+  }
+}
+// Strongest first. Speech, safety and tool-only models are left out.
+const SECOND_PREFERENCE = [/kimi-k2/i, /qwen3?-?(235|32)/i, /llama-4-maverick/i, /deepseek/i, /llama-3\.3-70b/i, /llama-4-scout/i, /gpt-oss-20b/i];
+const NOT_CHAT = /whisper|tts|guard|playai|orpheus|compound|distil|embed/i;
+
+/**
+ * The second examiner: another model scores the same answer on its own. Tries the configured second
+ * models and the first-choice models not used yet; if none answers, picks a model from the key's live
+ * model list. Returns null with the reasons when nobody answered.
+ */
+export async function secondOpinion<T>(all: ExProvider[], first: ExProvider, run: (p: ExProvider) => Promise<T>): Promise<{ value: T | null; errors: string[] }> {
+  const others = all.filter((x) => label(x) !== label(first) && !isResting(x));
+  // Prefer a model in another per-minute bucket; the same Groq model would have to wait a minute.
+  others.sort((a, b) => Number(!b.second) - Number(!a.second));
+  const errors: string[] = [];
+  for (const p of others) {
+    try {
+      return { value: await run(p), errors };
+    } catch (e) {
+      errors.push((e as Error).message);
+    }
+  }
+  const groq = all.find((x) => x.name === "groq");
+  if (groq) {
+    const tried = new Set([label(first), ...others.map(label)]);
+    const ids = (await groqModels()).filter((id) => !NOT_CHAT.test(id));
+    const picks = SECOND_PREFERENCE.flatMap((rx) => ids.filter((id) => rx.test(id))).filter((id, i, a) => a.indexOf(id) === i);
+    for (const id of picks.slice(0, 3)) {
+      const p: ExProvider = { ...groq, model: id, second: true };
+      if (tried.has(label(p)) || isResting(p)) continue;
+      try {
+        return { value: await run(p), errors };
+      } catch (e) {
+        errors.push((e as Error).message);
+      }
+    }
+    if (!picks.length) errors.push(`no second model on the key (${ids.slice(0, 12).join(", ")})`);
+  }
+  return { value: null, errors };
+}
+
 export type MarkCheck = {
   /** Each examiner's bands, first one first. */
   marks: { model: string; bands: Record<string, number>; overall: number }[];

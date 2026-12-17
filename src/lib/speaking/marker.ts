@@ -9,7 +9,7 @@
  */
 import { z } from "zod";
 import { takeBudget } from "@/lib/ai/chat";
-import { callJson, combine, examinerProviders, firstAnswer, isResting, label, toBand, type ExProvider, type MarkCheck } from "@/lib/ai/examiner";
+import { callJson, combine, examinerProviders, firstAnswer, secondOpinion, isResting, toBand, type ExProvider, type MarkCheck } from "@/lib/ai/examiner";
 import { CRIT_SHAPE, CritDetail, TOP_BAND_RULES, cleanDetail, detailRules } from "@/lib/ai/criterion-detail";
 import { getSet, mockSet } from "./index";
 import { MEASURE_NOTES, SPEAK_DESCRIPTORS, SPEAK_FOCUS, SPEAK_RULES } from "./rubric";
@@ -213,16 +213,9 @@ export async function aiScoreSpeaking(mode: SpeakMode, setId: string, answers: S
   const notes = [...first.errors];
   let second: Awaited<ReturnType<typeof scoreWith>> | null = null;
   if (opts.second !== false) {
-    const others = all.filter((x) => label(x) !== label(first.provider));
-    others.sort((a, b) => Number(a.name === first.provider.name && !a.second) - Number(b.name === first.provider.name && !b.second));
-    try {
-      const r = await firstAnswer(others, (x) => scoreWith(x, system, user, !!opts.wait, answers));
-      second = r.value;
-      notes.push(...r.errors);
-    } catch (e) {
-      second = null;
-      notes.push(...(e as Error).message.split(" | "));
-    }
+    const r = await secondOpinion(all, first.provider, (x) => scoreWith(x, system, user, !!opts.wait, answers));
+    second = r.value;
+    notes.push(...r.errors);
   }
   const a = first.value;
   const c = combine(SPEAK_CRITERIA, a.bands, second?.bands ?? null, (x) => speakBand(x)!);

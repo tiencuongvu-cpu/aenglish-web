@@ -8,6 +8,7 @@ import RemarkButton from "@/components/writing/RemarkButton";
 import { honourAttempt } from "@/app/teacher/ielts-actions";
 import TaskVisual from "@/components/writing/TaskVisual";
 import Band9Gap from "@/components/feedback/Band9Gap";
+import MarkCheckNote from "@/components/feedback/MarkCheckNote";
 import { BandPill, CRIT_STYLE, PromptTags, WritingShell } from "@/components/writing/parts";
 import { getSessionProfile, isMember } from "@/lib/auth";
 import { fmtDate } from "@/lib/format";
@@ -91,6 +92,7 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
                 )}
               </div>
             )}
+            {a.engine === "ai" && <MarkCheckNote check={f?.check} teacher={!mine && (profile?.role === "teacher" || profile?.role === "admin")} className="lg:col-span-2" />}
             <p className="text-xs text-mute lg:col-span-2">
               The band is the average of the four criteria, rounded down to the nearest half band. It is an estimate by an AI trained on the public IELTS band descriptors, not an official IELTS score.
             </p>

@@ -5,6 +5,7 @@ import PracticeTeacherFeedback from "@/components/PracticeTeacherFeedback";
 import { notFound, redirect } from "next/navigation";
 import ListenText from "@/components/speaking/ListenText";
 import Band9Gap from "@/components/feedback/Band9Gap";
+import MarkCheckNote from "@/components/feedback/MarkCheckNote";
 import { SCRIT_STYLE, SpeakBand } from "@/components/speaking/parts";
 import RemarkButton from "@/components/writing/RemarkButton";
 import { WritingShell } from "@/components/writing/parts";
@@ -100,6 +101,7 @@ export default async function SpeakingAttemptPage({ params }: { params: Promise<
                 )}
               </div>
             )}
+            {a.engine === "ai" && <MarkCheckNote check={f?.check} teacher={!mine && (profile?.role === "teacher" || profile?.role === "admin")} className="lg:col-span-2" />}
             <p className="text-xs text-mute lg:col-span-2">
               The band is the average of the four criteria, rounded down to the nearest half band. It is an estimate by an AI that reads what your browser heard and is guided by the public IELTS Speaking band descriptors. Pronunciation is estimated from indirect signs, so treat it as a rough guide. This is not an official IELTS score.
             </p>

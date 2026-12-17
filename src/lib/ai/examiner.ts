@@ -1,0 +1,154 @@
+/**
+ * The AI examiner's marking model for Writing and Speaking (server only). Vu, 2026-12-17: "dựng mô
+ * hình chuẩn nhất" (build the most accurate marking model).
+ *
+ * How a mark is made:
+ * 1. SCORE: an examiner model reads the answer against the band descriptors and returns, for each
+ *    criterion, quoted evidence, the reason for the band, what is missing for the next band, and the
+ *    band (reason first, score second). The answer is small, so it fits every free model.
+ * 2. SECOND OPINION: a different model scores the same answer independently. The two marks are
+ *    combined (see combine()). If they differ by 2 bands on a criterion, or by 1 band or more
+ *    overall, the mark is flagged so a teacher can check it.
+ * 3. FEEDBACK: with the final bands fixed, a model writes the teaching feedback.
+ * If no model answers, the caller falls back to its rule-based estimate.
+ *
+ * Free models: Google Gemini (GEMINI_API_KEY) first, then Groq (gpt-oss-120b), and a second Groq model
+ * (EXAMINER_SECOND_MODEL, default Kimi K2) used only for the second opinion. Each Groq model has its own
+ * per-minute limit, so the second opinion does not slow down the first.
+ */
+import { GEMINI_BASE, geminiModel, pickGeminiModel } from "./chat";
+
+export type ExProvider = { name: string; base: string; key: string; model: string; second?: boolean };
+export type Bands<K extends string> = Record<K, number>;
+
+const groqKey = () => process.env.WRITING_AI_API_KEY || process.env.AI_API_KEY || process.env.GROQ_API_KEY || process.env.GROQ || process.env.GROK || process.env.GROK_API_KEY || "";
+const groqBase = () => (process.env.WRITING_AI_BASE_URL || process.env.AI_BASE_URL || "https://api.groq.com/openai/v1").replace(/\/+$/, "");
+
+export function examinerProviders(geminiEnv?: string, groqEnv?: string): ExProvider[] {
+  const out: ExProvider[] = [];
+  const gemini = process.env.GEMINI_API_KEY || process.env.GOOGLE_AI_API_KEY || "";
+  if (gemini) out.push({ name: "gemini", base: GEMINI_BASE, key: gemini, model: geminiModel(geminiEnv) });
+  const groq = groqKey();
+  if (groq) {
+    out.push({ name: "groq", base: groqBase(), key: groq, model: groqEnv || "openai/gpt-oss-120b" });
+    const second = process.env.EXAMINER_SECOND_MODEL ?? "moonshotai/kimi-k2-instruct-0905";
+    if (second && second !== "0") out.push({ name: "groq", base: groqBase(), key: groq, model: second, second: true });
+  }
+  return out;
+}
+
+export const label = (p: ExProvider) => `${p.name}:${p.model}`;
+
+// Providers that answered "busy" (free quota) rest for a while; each model separately.
+const paused = new Map<string, number>();
+const unavailable = new Set<string>();
+export const isResting = (p: ExProvider) => (paused.get(label(p)) ?? 0) > Date.now() || unavailable.has(label(p));
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+/** Gemini models reason before answering; gpt-oss models too. Others ignore the setting, so it is only sent where it is known. */
+function reasoningFor(p: ExProvider, effort: "low" | "medium") {
+  if (p.name === "gemini") return { reasoning_effort: effort };
+  if (/gpt-oss/.test(p.model)) return { reasoning_effort: "low" };
+  return {};
+}
+
+/**
+ * One JSON answer from one provider. Throws with a short reason. A "busy" answer that says to retry
+ * within a minute is waited for once when `wait` is set (Groq counts tokens per minute).
+ */
+export async function callJson(p: ExProvider, system: string, user: string, opts: { maxTokens: number; effort?: "low" | "medium"; timeoutMs?: number; wait?: boolean }): Promise<{ data: unknown; model: string }> {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const res = await fetch(`${p.base}/chat/completions`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${p.key}` },
+      body: JSON.stringify({
+        model: p.model,
+        messages: [
+          { role: "system", content: system },
+          { role: "user", content: user },
+        ],
+        response_format: { type: "json_object" },
+        temperature: 0.2,
+        max_tokens: opts.maxTokens,
+        ...reasoningFor(p, opts.effort ?? "low"),
+      }),
+      signal: AbortSignal.timeout(opts.timeoutMs ?? 90_000),
+    });
+    if (res.status === 429) {
+      const after = Number(res.headers.get("retry-after") ?? "");
+      if (opts.wait && attempt === 0 && after > 0 && after <= 65) {
+        await sleep(after * 1000 + 500);
+        continue;
+      }
+      paused.set(label(p), Date.now() + (after > 0 && after < 3600 ? after * 1000 : 2 * 60_000));
+      throw new Error(`${label(p)} is busy (free quota)`);
+    }
+    if (res.status === 404 || res.status === 400) {
+      const body = (await res.text()).slice(0, 200);
+      if (p.name === "gemini" && res.status === 404) {
+        const m = await pickGeminiModel(p.key, p.model);
+        if (m && m !== p.model) return callJson({ ...p, model: m }, system, user, opts);
+      }
+      // A model the key may not use (retired or not on this plan): stop trying it until restart.
+      if (/model|not found|decommission|does not exist/i.test(body)) unavailable.add(label(p));
+      throw new Error(`${label(p)} answered ${res.status}: ${body}`);
+    }
+    if (!res.ok) throw new Error(`${label(p)} answered ${res.status}: ${(await res.text()).slice(0, 200)}`);
+    const json = (await res.json()) as { choices?: { message?: { content?: string } }[] };
+    const text = json.choices?.[0]?.message?.content ?? "";
+    const start = text.indexOf("{");
+    if (start < 0) throw new Error(`${label(p)} gave no JSON`);
+    return { data: JSON.parse(text.slice(start, text.lastIndexOf("}") + 1)), model: label(p) };
+  }
+  throw new Error(`${label(p)} is busy (free quota)`);
+}
+
+/** Try providers in order; the first good answer wins. Throws with every reason if none answers. */
+export async function firstAnswer<T>(list: ExProvider[], run: (p: ExProvider) => Promise<T>): Promise<{ value: T; provider: ExProvider }> {
+  const errors: string[] = [];
+  for (const p of list) {
+    try {
+      return { value: await run(p), provider: p };
+    } catch (e) {
+      errors.push((e as Error).message);
+      console.error("AI examiner:", (e as Error).message);
+    }
+  }
+  throw new Error(errors.join(" | ") || "No AI examiner is available.");
+}
+
+export type MarkCheck = {
+  /** Each examiner's bands, first one first. */
+  marks: { model: string; bands: Record<string, number>; overall: number }[];
+  /** Both examiners agreed within half a band overall and one band on every criterion. */
+  agreed: boolean;
+  /** The examiners differed a lot: a teacher should look at this mark. */
+  review: boolean;
+};
+
+/**
+ * Combine two independent marks. Same band: that band. One band apart: the first (stronger) examiner's
+ * band. Two apart: the band between them. Three or more apart: the first examiner's band. Two or more
+ * bands apart on a criterion, or 1 band or more apart overall, flags the mark for a teacher.
+ */
+export function combine<K extends string>(keys: readonly K[], a: Bands<K>, b: Bands<K> | null, overallOf: (x: Bands<K>) => number): { bands: Bands<K>; review: boolean; agreed: boolean } {
+  if (!b) return { bands: a, review: false, agreed: false };
+  const out = {} as Bands<K>;
+  let big = false;
+  for (const k of keys) {
+    const d = b[k] - a[k];
+    if (Math.abs(d) >= 2) big = true;
+    const mean = (a[k] + b[k]) / 2;
+    out[k] = Number.isInteger(mean) ? mean : a[k];
+  }
+  const oa = overallOf(a);
+  const ob = overallOf(b);
+  const review = big || Math.abs(oa - ob) >= 1;
+  return { bands: out, review, agreed: !review && Math.abs(oa - ob) <= 0.5 };
+}
+
+/** Clamp a model's band to a whole number 0–9. */
+export const toBand = (n: unknown) => {
+  const v = Number(n);
+  return Number.isFinite(v) ? Math.max(0, Math.min(9, Math.round(v - 0.01))) : NaN;
+};

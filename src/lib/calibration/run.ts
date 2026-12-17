@@ -8,17 +8,17 @@
  * AI budget and never falls back to the rule-based estimate: a failed answer is recorded as failed.
  */
 import { getSet } from "@/lib/speaking/index";
-import { aiMarkSpeaking } from "@/lib/speaking/marker";
+import { aiScoreSpeaking } from "@/lib/speaking/marker";
 import { speakBand, type SpeakCriterion, type SpokenAnswer } from "@/lib/speaking/types";
 import { createAdminClient } from "@/lib/supabase/server";
 import { getPrompt } from "@/lib/writing/index";
-import { aiMarkEssay, writingAiEnabled } from "@/lib/writing/marker";
+import { aiScoreEssay, writingAiEnabled } from "@/lib/writing/marker";
 import { taskBand, type Criterion } from "@/lib/writing/types";
 import { SPEAKING_SAMPLES } from "./speaking-set";
 import { WRITING_SAMPLES } from "./writing-set";
 
 /** Change this whenever the examiner instructions change: the next deploy then re-checks itself. */
-export const CALIBRATION_VERSION = "2026-12-15-tuned-3";
+export const CALIBRATION_VERSION = "2026-12-17-v4-two-examiners";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, process.env.CALIBRATION_FAST === "1" ? Math.min(ms, 50) : ms));
 const round = (n: number) => Math.round(n * 2) / 2;
@@ -168,17 +168,25 @@ export async function startCalibration(version: string, opts: { resume?: boolean
       await db.from("calibration_results").upsert({ run_id: id, sample_id: sample, ...row, model: value?.model ?? null, error: err, feedback: value?.feedback ?? null }, { onConflict: "run_id,sample_id" });
     };
     try {
-      for (const w of resolvedWriting()) {
+      // Writing and Speaking samples take turns, so a free quota that runs out part-way still leaves results for both.
+      type Job = { id: string; run: () => Promise<{ value: { bands: Record<string, number>; overall: number; check: unknown } | null; error: string | null }>; row: (v: { bands: Record<string, number>; overall: number } | null) => Row };
+      const writing: Job[] = resolvedWriting().flatMap((w) => {
         const p = getPrompt(w.promptId);
-        if (!p || !w.text || done.has(w.id) || (await doneElsewhere(w.id))) continue;
-        const { value, error: err } = await withRetry(() => aiMarkEssay(p, w.text, null, { ignorePause: true }));
-        await save(w.id, { kind: "writing", intended: w.intended, given: value?.bands ?? null, intended_overall: taskBand(w.intended as Record<Criterion, number>)!, given_overall: value?.overall ?? null }, value, err);
-        await sleep(8_000);
+        if (!p || !w.text) return [];
+        return [{ id: w.id, run: () => withRetry(() => aiScoreEssay(p, w.text, null, { ignorePause: true, wait: true })), row: (v) => ({ kind: "writing", intended: w.intended, given: v?.bands ?? null, intended_overall: taskBand(w.intended as Record<Criterion, number>)!, given_overall: v?.overall ?? null }) }];
+      });
+      const speaking: Job[] = resolvedSpeaking().map((s) => ({ id: s.id, run: () => withRetry(() => aiScoreSpeaking("part23", s.setId, s.answers, { wait: true })), row: (v) => ({ kind: "speaking", intended: s.intended, given: v?.bands ?? null, intended_overall: speakBand(s.intended as Record<SpeakCriterion, number>)!, given_overall: v?.overall ?? null }) }));
+      const jobs: Job[] = [];
+      for (let i = 0; i < Math.max(writing.length, speaking.length); i++) {
+        if (writing[i]) jobs.push(writing[i]);
+        if (i % 2 === 1 && speaking[(i - 1) / 2]) jobs.push(speaking[(i - 1) / 2]);
       }
-      for (const s of resolvedSpeaking()) {
-        if (done.has(s.id) || (await doneElsewhere(s.id))) continue;
-        const { value, error: err } = await withRetry(() => aiMarkSpeaking("part23", s.setId, s.answers));
-        await save(s.id, { kind: "speaking", intended: s.intended, given: value?.bands ?? null, intended_overall: speakBand(s.intended as Record<SpeakCriterion, number>)!, given_overall: value?.overall ?? null }, value, err);
+      for (const s of speaking.slice(Math.ceil(writing.length / 2))) if (!jobs.includes(s)) jobs.push(s);
+      for (const j of jobs) {
+        if (done.has(j.id) || (await doneElsewhere(j.id))) continue;
+        const { value, error: err } = await j.run();
+        const models = (value?.check as { marks?: { model: string }[] } | undefined)?.marks?.map((m) => m.model).join(" + ");
+        await save(j.id, j.row(value), value ? { model: models, feedback: { check: value.check } } : null, err);
         await sleep(8_000);
       }
       // Summarise from the database, which also holds results saved by another copy of the server.

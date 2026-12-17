@@ -2,6 +2,7 @@
  * Draws a Task 1 visual (line, bar, pie, table, process or map) as plain SVG/HTML.
  * Server component: no JavaScript is sent to the browser.
  */
+import { IconAt, type ProcessIcon } from "./process-icons";
 import type { BarChart, LineChart, MapFeature, MapVisual, PieChart, ProcessVisual, TableVisual, Visual } from "@/lib/writing/types";
 
 const COLORS = ["#2643f5", "#e83d72", "#22b573", "#f08c00", "#7a1fa2", "#1e9be8", "#b58200", "#646370"];
@@ -191,6 +192,8 @@ function Pie({ v }: { v: PieChart }) {
 }
 
 function Table({ v }: { v: TableVisual }) {
+  // A column of years (e.g. "Year opened") is written 1927, never 1,927.
+  const yearCol = v.columns.map((_, ci) => v.rows.every((r) => typeof r[ci] === "number" && Number.isInteger(r[ci]) && (r[ci] as number) >= 1800 && (r[ci] as number) <= 2100));
   return (
     <Frame title={v.title}>
       <div className="overflow-x-auto">
@@ -206,7 +209,7 @@ function Table({ v }: { v: TableVisual }) {
             {v.rows.map((r, ri) => (
               <tr key={ri}>
                 {r.map((c, ci) => (
-                  <td key={ci} className={`border border-line px-3 py-2 ${ci ? "text-right tabular-nums" : "font-semibold"}`}>{typeof c === "number" ? fmt(c) : c}</td>
+                  <td key={ci} className={`border border-line px-3 py-2 ${ci ? "text-right tabular-nums" : "font-semibold"}`}>{typeof c === "number" ? (yearCol[ci] ? String(c) : fmt(c)) : c}</td>
                 ))}
               </tr>
             ))}
@@ -218,24 +221,186 @@ function Table({ v }: { v: TableVisual }) {
   );
 }
 
+/** Splits text into lines of at most `max` characters, at spaces. */
+function wrap(text: string, max: number): string[] {
+  const out: string[] = [];
+  let line = "";
+  for (const w of text.split(/\s+/)) {
+    if (line && (line + " " + w).length > max) {
+      out.push(line);
+      line = w;
+    } else line = line ? `${line} ${w}` : w;
+  }
+  if (line) out.push(line);
+  return out;
+}
+
+const PINK = "#2d2c36";
+function iconOf(s: { label: string; icon?: string }): ProcessIcon {
+  return (s.icon as ProcessIcon) || "step";
+}
+
+/** One stage: picture, number + name, short note. (x, y) is the top-left of a w-wide cell. */
+function Stage({ s, i, x, y, w, natural, notes }: { s: ProcessVisual["steps"][number]; i: number; x: number; y: number; w: number; natural?: boolean; notes: number }) {
+  const cx = x + w / 2;
+  const label = wrap(s.label, 22);
+  const note = s.note ? wrap(s.note, notes) : [];
+  return (
+    <g>
+      <rect x={cx - 46} y={y} width="92" height="84" rx="14" fill="#fff" stroke={PINK} strokeWidth="1.6" />
+      <IconAt name={iconOf(s)} x={cx - 34} y={y + 8} s={68} />
+      <circle cx={cx - 44} cy={y + 4} r="13" fill={natural ? "#c6f07a" : "#9fd3ff"} stroke={PINK} strokeWidth="1.6" />
+      <text x={cx - 44} y={y + 9} textAnchor="middle" fontSize="14" fontWeight="800" fill={PINK}>{i + 1}</text>
+      {label.map((l, k) => (
+        <text key={k} x={cx} y={y + 106 + k * 18} textAnchor="middle" fontSize="15" fontWeight="800" fill={PINK}>{l}</text>
+      ))}
+      {note.map((l, k) => (
+        <text key={k} x={cx} y={y + 108 + label.length * 18 + k * 16} textAnchor="middle" fontSize="12.5" fill="#4a4955">{l}</text>
+      ))}
+    </g>
+  );
+}
+
+function Arrow({ d, id }: { d: string; id: string }) {
+  return <path d={d} fill="none" stroke={PINK} strokeWidth="2.4" markerEnd={`url(#${id})`} />;
+}
+
+function hashId(s: string) {
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0;
+  return `pa${(h >>> 0).toString(36)}`;
+}
+
+function Marker({ id }: { id: string }) {
+  return (
+    <defs>
+      <marker id={id} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0 0L10 5L0 10z" fill={PINK} />
+      </marker>
+    </defs>
+  );
+}
+
+/** Linear process on wide screens: stages in rows, snaking left to right, then right to left. */
+function SnakeDiagram({ v, id }: { v: ProcessVisual; id: string }) {
+  const n = v.steps.length;
+  const cols = n <= 6 ? 3 : 4;
+  const W = 240;
+  const H = 200;
+  const rows = Math.ceil(n / cols);
+  const width = cols * W;
+  const height = rows * H + 10;
+  const pos = (i: number) => {
+    const r = Math.floor(i / cols);
+    const c = r % 2 === 0 ? i % cols : cols - 1 - (i % cols);
+    return { x: c * W, y: r * H + 16, r, c };
+  };
+  return (
+    <svg viewBox={`-16 0 ${width + 32} ${height}`} className="h-auto w-full" role="img" aria-label={`${v.title}: ${v.steps.map((s, i) => `${i + 1} ${s.label}`).join(", ")}`}>
+      <Marker id={id} />
+      {v.steps.slice(0, -1).map((_, i) => {
+        const a = pos(i);
+        const b = pos(i + 1);
+        if (a.r === b.r) {
+          const dir = b.x > a.x ? 1 : -1;
+          const y = a.y + 42;
+          return <Arrow key={i} id={id} d={`M${a.x + W / 2 + dir * 54} ${y} L${b.x + W / 2 - dir * 58} ${y}`} />;
+        }
+        const side = a.c === cols - 1 ? 1 : -1;
+        const x = a.x + W / 2 + side * (W / 2 + 6);
+        return <Arrow key={i} id={id} d={`M${a.x + W / 2 + side * 50} ${a.y + 42} H${x} V${b.y + 42} H${b.x + W / 2 + side * 52}`} />;
+      })}
+      {v.steps.map((s, i) => {
+        const p = pos(i);
+        return <Stage key={i} s={s} i={i} x={p.x} y={p.y} w={W} natural={v.natural} notes={28} />;
+      })}
+    </svg>
+  );
+}
+
+/** A cycle on wide screens: stages round a circle, clockwise from the top, with curved arrows. */
+function CycleDiagram({ v, id }: { v: ProcessVisual; id: string }) {
+  const n = v.steps.length;
+  const R = Math.max(230, Math.round((n * 240) / (2 * Math.PI)));
+  const W = 220;
+  const cx = R + W / 2 + 10;
+  const cy = R + 84;
+  const width = cx * 2;
+  const height = cy + R + 120;
+  const ang = (i: number) => -Math.PI / 2 + (i * 2 * Math.PI) / n;
+  const rIn = R - 140;
+  const gap = ((2 * Math.PI) / n) * 0.2;
+  return (
+    <svg viewBox={`0 0 ${width} ${height}`} className="h-auto w-full" role="img" aria-label={`${v.title}, a cycle: ${v.steps.map((s, i) => `${i + 1} ${s.label}`).join(", ")}`}>
+      <Marker id={id} />
+      <circle cx={cx} cy={cy} r={rIn} fill="none" stroke="#eceaf2" strokeWidth="10" />
+      {v.steps.map((_, i) => {
+        const a0 = ang(i) + gap;
+        const a1 = ang(i + 1) - gap;
+        const p0 = { x: cx + rIn * Math.cos(a0), y: cy + rIn * Math.sin(a0) };
+        const p1 = { x: cx + rIn * Math.cos(a1), y: cy + rIn * Math.sin(a1) };
+        return <Arrow key={i} id={id} d={`M${p0.x.toFixed(1)} ${p0.y.toFixed(1)} A${rIn} ${rIn} 0 0 1 ${p1.x.toFixed(1)} ${p1.y.toFixed(1)}`} />;
+      })}
+      {v.steps.map((s, i) => {
+        const bx = cx + R * Math.cos(ang(i));
+        const by = cy + R * Math.sin(ang(i));
+        return <Stage key={i} s={s} i={i} x={bx - W / 2} y={by - 70} w={W} natural={v.natural} notes={28} />;
+      })}
+    </svg>
+  );
+}
+
+/** Phones: one column, picture on the left, arrows down; a cycle gets a return arrow. */
+function ColumnDiagram({ v, id }: { v: ProcessVisual; id: string }) {
+  const rows = v.steps.map((s) => ({ s, note: s.note ? wrap(s.note, 34) : [], label: wrap(s.label, 26) }));
+  const hs = rows.map((r) => Math.max(84, 14 + r.label.length * 19 + r.note.length * 17)) ;
+  const GAP = 30;
+  const ys: number[] = [];
+  let y = 8;
+  for (const h of hs) {
+    ys.push(y);
+    y += h + GAP;
+  }
+  const width = 360;
+  const height = y - GAP + 10;
+  const left = v.cycle ? 26 : 8;
+  return (
+    <svg viewBox={`0 0 ${width} ${height}`} className="h-auto w-full" role="img" aria-label={`${v.title}${v.cycle ? ", a cycle" : ""}: ${v.steps.map((s, i) => `${i + 1} ${s.label}`).join(", ")}`}>
+      <Marker id={id} />
+      {rows.map((r, i) => (
+        <g key={i}>
+          <rect x={left} y={ys[i]} width="80" height="76" rx="12" fill="#fff" stroke={PINK} strokeWidth="1.6" />
+          <IconAt name={iconOf(r.s)} x={left + 10} y={ys[i] + 6} s={60} />
+          <circle cx={left + 4} cy={ys[i] + 4} r="11" fill={v.natural ? "#c6f07a" : "#9fd3ff"} stroke={PINK} strokeWidth="1.4" />
+          <text x={left + 4} y={ys[i] + 8.5} textAnchor="middle" fontSize="12" fontWeight="800" fill={PINK}>{i + 1}</text>
+          {r.label.map((l, k) => (
+            <text key={k} x={left + 94} y={ys[i] + 18 + k * 19} fontSize="15" fontWeight="800" fill={PINK}>{l}</text>
+          ))}
+          {r.note.map((l, k) => (
+            <text key={k} x={left + 94} y={ys[i] + 22 + r.label.length * 19 + k * 17} fontSize="13" fill="#4a4955">{l}</text>
+          ))}
+          {i < rows.length - 1 && <Arrow id={id} d={`M${left + 40} ${ys[i] + 80} V${ys[i + 1] - 6}`} />}
+        </g>
+      ))}
+      {v.cycle && <Arrow id={id} d={`M${left - 2} ${ys[rows.length - 1] + 40} H8 V${ys[0] + 40} H${left - 6}`} />}
+    </svg>
+  );
+}
+
 function Process({ v }: { v: ProcessVisual }) {
+  const id = hashId(v.title + v.steps.length);
   return (
     <Frame title={v.title}>
-      <ol className="grid gap-x-2 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="hidden sm:block">{v.cycle ? <CycleDiagram v={v} id={`${id}w`} /> : <SnakeDiagram v={v} id={`${id}w`} />}</div>
+      <div className="sm:hidden">
+        <ColumnDiagram v={v} id={`${id}n`} />
+      </div>
+      <ol className="sr-only">
         {v.steps.map((s, i) => (
-          <li key={i} className="relative flex gap-3 rounded-xl border border-line bg-paper-2 p-3">
-            <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-extrabold ${v.natural ? "bg-lime-300" : "bg-sky-300"}`}>{i + 1}</span>
-            <span className="min-w-0">
-              <span className="block text-sm font-extrabold">{s.label}</span>
-              {s.note && <span className="mt-0.5 block text-xs leading-5 text-ink-2">{s.note}</span>}
-            </span>
-            {i < v.steps.length - 1 && <span className="absolute -bottom-3 left-6 text-mute sm:hidden" aria-hidden="true">↓</span>}
-          </li>
+          <li key={i}>{s.label}{s.note ? `: ${s.note}` : ""}</li>
         ))}
       </ol>
-      <p className="mt-3 text-center text-xs font-bold text-mute">
-        {v.cycle ? "↻ The process is a cycle: after the last stage it begins again at stage 1." : `Stages run in order from 1 to ${v.steps.length}.`}
-      </p>
+      {v.cycle && <p className="mt-2 text-center text-xs font-bold text-mute">↻ A cycle: after the last stage it begins again at stage 1.</p>}
     </Frame>
   );
 }
@@ -252,39 +417,106 @@ const FILL: Record<MapFeature["type"], [string, string]> = {
   sport: ["#ffe8ef", "#e83d72"],
 };
 
+/** Fits a label inside its box: one line if it fits, else two lines, shrinking the size down to a floor. */
+function fitLabel(text: string, w: number, h: number): { lines: string[]; size: number } {
+  const room = w - 1.6;
+  const width = (t: string, size: number) => t.length * size * 0.56;
+  for (const size of [2.9, 2.6, 2.3, 2.05, 1.85]) {
+    if (width(text, size) <= room && size + 0.6 <= h) return { lines: [text], size };
+    const words = text.split(" ");
+    if (words.length > 1 && h >= size * 2.3 + 0.6) {
+      let best: string[] | null = null;
+      for (let k = 1; k < words.length; k++) {
+        const two = [words.slice(0, k).join(" "), words.slice(k).join(" ")];
+        if (two.every((l) => width(l, size) <= room) && (!best || Math.max(...two.map((l) => l.length)) < Math.max(...best.map((l) => l.length)))) best = two;
+      }
+      if (best) return { lines: best, size };
+    }
+  }
+  return { lines: [text], size: 1.85 };
+}
+
+/** Small tree crowns on a grid, leaving the middle band free for the label. */
+function treeDots(f: MapFeature) {
+  const out: { x: number; y: number }[] = [];
+  const step = 4.2;
+  const cols = Math.max(1, Math.floor((f.w - 2) / step));
+  const rows = Math.max(1, Math.floor((f.h - 2) / step));
+  const ox = f.x + (f.w - (cols - 1) * step) / 2;
+  const oy = f.y + (f.h - (rows - 1) * step) / 2;
+  const midY = f.y + f.h / 2;
+  const fit = f.label ? fitLabel(f.label, f.w, f.h) : null;
+  const labelHalf = fit ? (Math.max(...fit.lines.map((l) => l.length)) * fit.size * 0.64) / 2 : 0;
+  for (let r = 0; r < rows; r++)
+    for (let c = 0; c < cols; c++) {
+      const x = ox + c * step + (r % 2 ? step / 2 : 0);
+      const y = oy + r * step;
+      if (x > f.x + f.w - 1.6) continue;
+      if (fit && Math.abs(y - midY) < fit.lines.length * fit.size * 0.6 + 1.6 && Math.abs(x - (f.x + f.w / 2)) < labelHalf + 2.4) continue;
+      out.push({ x, y });
+    }
+  return out;
+}
+
+const KEY: { type: MapFeature["type"]; name: string }[] = [
+  { type: "building", name: "Building" },
+  { type: "trees", name: "Trees" },
+  { type: "water", name: "Water" },
+  { type: "road", name: "Road" },
+  { type: "path", name: "Footpath / cycle path" },
+  { type: "field", name: "Field / open land" },
+  { type: "sport", name: "Sports area" },
+  { type: "car", name: "Car park" },
+  { type: "area", name: "Other area" },
+];
+
 function OneMap({ label, features }: { label: string; features: MapFeature[] }) {
   return (
     <div>
       <p className="mb-1 text-center text-sm font-extrabold">{label}</p>
-      <svg viewBox="-2 -2 104 74" className="w-full rounded-xl border border-line bg-[#fbfbf6]" role="img" aria-label={`${label}: ${features.filter((f) => f.label).map((f) => f.label).join(", ")}`}>
+      <svg viewBox="-2 -2 112 74" className="w-full rounded-xl border border-line bg-[#fbfbf6]" role="img" aria-label={`${label}: ${features.filter((f) => f.label).map((f) => f.label).join(", ")}`}>
         {features.map((f, i) => {
           const [fill, stroke] = FILL[f.type];
-          const r = f.type === "trees" || f.type === "water" ? 4 : f.type === "road" || f.type === "path" ? 0.6 : 1.2;
+          const r = f.type === "water" ? 4 : f.type === "trees" ? 3 : f.type === "road" || f.type === "path" ? 0.6 : 1.2;
           return (
             <g key={i}>
               <rect x={f.x} y={f.y} width={f.w} height={f.h} rx={r} fill={fill} stroke={stroke} strokeWidth={f.type === "road" ? 0 : 0.35} strokeDasharray={f.type === "path" ? "1 0.6" : undefined} />
               {f.type === "trees" &&
-                Array.from({ length: Math.max(1, Math.floor((f.w * f.h) / 60)) }, (_, k) => (
-                  <circle key={k} cx={f.x + ((k * 7.3) % Math.max(1, f.w - 3)) + 1.8} cy={f.y + ((k * 4.1) % Math.max(1, f.h - 3)) + 1.8} r="1.3" fill="#22b573" opacity="0.7" />
-                ))}
-              {f.label && (
-                <text
-                  x={f.x + f.w / 2}
-                  y={f.y + f.h / 2 + 1.1}
-                  textAnchor="middle"
-                  fontSize={f.h > f.w * 3 ? 2.4 : f.w < 14 || f.h < 5 ? 2.4 : 2.9}
-                  fontWeight="700"
-                  fill="#121117"
-                  transform={f.h > f.w * 3 ? `rotate(-90 ${f.x + f.w / 2} ${f.y + f.h / 2})` : undefined}
-                >
-                  {f.label}
-                </text>
-              )}
+                treeDots(f).map((d, k) => <circle key={k} cx={d.x} cy={d.y} r="1.35" fill="#22b573" stroke="#0f7446" strokeWidth="0.25" />)}
             </g>
           );
         })}
-        <g transform="translate(95 6)">
-          <path d="M0 -4 L2 2 L0 1 L-2 2 Z" fill="#121117" />
+        {features.map((f, i) => {
+          if (!f.label) return null;
+          const vertical = f.h > f.w * 3;
+          const fit = vertical ? fitLabel(f.label, f.h, f.w) : fitLabel(f.label, f.w, f.h);
+          const cx = f.x + f.w / 2;
+          const cy = f.y + f.h / 2;
+          const lh = fit.size * 1.15;
+          const top = cy - ((fit.lines.length - 1) * lh) / 2 + fit.size * 0.36;
+          return (
+            <text
+              key={`l${i}`}
+              textAnchor="middle"
+              fontSize={fit.size}
+              fontWeight="700"
+              fill="#121117"
+              stroke={FILL[f.type][0]}
+              strokeWidth={0.7}
+              paintOrder="stroke"
+              strokeLinejoin="round"
+              transform={vertical ? `rotate(-90 ${cx} ${cy})` : undefined}
+            >
+              {fit.lines.map((l, k) => (
+                <tspan key={k} x={cx} y={top + k * lh}>
+                  {l}
+                </tspan>
+              ))}
+            </text>
+          );
+        })}
+        <g transform="translate(105 8)">
+          <path d="M0 -4 L2.2 2.4 L0 1.2 L-2.2 2.4 Z" fill="#121117" />
           <text y="-5" textAnchor="middle" fontSize="3" fontWeight="800">N</text>
         </g>
       </svg>
@@ -300,6 +532,17 @@ function Maps({ v }: { v: MapVisual }) {
           <OneMap key={m.label} {...m} />
         ))}
       </div>
+      <ul className="mt-3 flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs font-bold text-mute" aria-label="Key">
+        {KEY.filter((k) => v.maps.some((m) => m.features.some((f) => f.type === k.type))).map((k) => (
+          <li key={k.type} className="flex items-center gap-1.5">
+            <svg viewBox="0 0 14 9" className="h-3 w-5" aria-hidden="true">
+              <rect x="0.5" y="0.5" width="13" height="8" rx="1.5" fill={FILL[k.type][0]} stroke={FILL[k.type][1]} strokeWidth="0.8" strokeDasharray={k.type === "path" ? "2 1" : undefined} />
+              {k.type === "trees" && <circle cx="7" cy="4.5" r="2.2" fill="#22b573" />}
+            </svg>
+            {k.name}
+          </li>
+        ))}
+      </ul>
     </Frame>
   );
 }

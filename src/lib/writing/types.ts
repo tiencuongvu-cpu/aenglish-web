@@ -54,7 +54,7 @@ export type LineChart = { kind: "line"; title: string; unit: string; x: string[]
 export type BarChart = { kind: "bar"; title: string; unit: string; categories: string[]; series: Series[]; horizontal?: boolean; yMax?: number; yLabel?: string };
 export type PieChart = { kind: "pie"; title: string; pies: { label: string; slices: { name: string; value: number }[] }[] };
 export type TableVisual = { kind: "table"; title: string; columns: string[]; rows: (string | number)[][]; note?: string };
-export type ProcessVisual = { kind: "process"; title: string; steps: { label: string; note?: string }[]; cycle?: boolean; natural?: boolean };
+export type ProcessVisual = { kind: "process"; title: string; steps: { label: string; note?: string; icon?: string }[]; cycle?: boolean; natural?: boolean };
 /** Map features sit on a 100 x 70 grid. */
 export type MapFeature = {
   type: "building" | "area" | "trees" | "water" | "road" | "path" | "field" | "car" | "sport";

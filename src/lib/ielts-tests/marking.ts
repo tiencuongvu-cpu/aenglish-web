@@ -14,7 +14,7 @@ export const TYPE_LABEL: Record<string, string> = {
   gap: "Completion",
 };
 
-type Key = { n: number; type: string; accept: string[]; shown: string; why: string; quote?: string; where: number; set?: string; setAnswers?: string[] };
+type Key = { n: number; type: string; accept: string[]; shown: string; why: string; quote?: string; para?: string; trap?: string; tip?: string; where: number; set?: string; setAnswers?: string[] };
 
 export function numbersOf(g: QGroup): number[] {
   switch (g.kind) {
@@ -48,13 +48,13 @@ export function keyOf(t: Test): Key[] {
       case "mcq":
       case "match":
       case "headings":
-        for (const i of g.items) out.push({ n: i.n, type: g.kind, accept: [i.answer], shown: i.answer, why: i.why, quote: i.quote, where });
+        for (const i of g.items) out.push({ n: i.n, type: g.kind, accept: [i.answer], shown: i.answer, why: i.why, quote: i.quote, para: i.para, trap: i.trap, tip: i.tip, where });
         break;
       case "multi":
-        g.ns.forEach((n) => out.push({ n, type: "multi", accept: g.answer, shown: g.answer.join(", "), why: g.why, quote: g.quote, where, set: g.ns.join("-"), setAnswers: g.answer }));
+        g.ns.forEach((n) => out.push({ n, type: "multi", accept: g.answer, shown: g.answer.join(", "), why: g.why, quote: g.quote, para: g.para, trap: g.trap, tip: g.tip, where, set: g.ns.join("-"), setAnswers: g.answer }));
         break;
       case "gap":
-        for (const [n, a] of Object.entries(g.answers) as [string, GapAnswer][]) out.push({ n: Number(n), type: "gap", accept: a.a, shown: a.a[0], why: a.why, quote: a.quote, where });
+        for (const [n, a] of Object.entries(g.answers) as [string, GapAnswer][]) out.push({ n: Number(n), type: "gap", accept: a.a, shown: a.a[0], why: a.why, quote: a.quote, para: a.para, trap: a.trap, tip: a.tip, where });
         break;
     }
   }
@@ -129,7 +129,7 @@ export function markTest(t: Test, answers: Answers): { score: number; total: num
       if (correct) seen.add(letter);
       used.set(k.set!, seen);
     } else correct = raw.toLowerCase() === k.accept[0].toLowerCase();
-    return { n: k.n, type: k.type, given: raw, correct, answer: k.shown, why: k.why, quote: k.quote, where: k.where };
+    return { n: k.n, type: k.type, given: raw, correct, answer: k.shown, why: k.why, quote: k.quote, para: k.para, trap: k.trap, tip: k.tip, where: k.where };
   });
   const score = questions.filter((q) => q.correct).length;
   const byType: Record<string, { right: number; total: number }> = {};

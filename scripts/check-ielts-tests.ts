@@ -22,6 +22,20 @@ for (const t of [...READING_TESTS, ...LISTENING_TESTS]) {
   ns.forEach((n, i) => n !== i + 1 && p(`question numbers jump at ${n}`));
   if (ns.length !== 40) p(`${ns.length} questions, not 40`);
   for (const k of key) if (k.quote && !flat(textOf(t, k.where)).includes(flat(k.quote))) p(`Q${k.n} quote not found: "${k.quote}"`);
+  // Full explanations ("bài chữa"): every answer has a reason, the paraphrase link, the trap and a skill tip.
+  const words = (x?: string) => (x ?? "").trim().split(/\s+/).filter(Boolean).length;
+  const tips = new Set<string>();
+  for (const k of key) {
+    const ng = /^NOT GIVEN$/.test(k.shown ?? "");
+    if (words(k.why) < 6) p(`Q${k.n} explanation too short`);
+    if (!k.para || words(k.para) < 3) p(`Q${k.n} has no paraphrase note`);
+    if (!k.trap || words(k.trap) < 5) p(`Q${k.n} has no trap note`);
+    if (!k.tip || words(k.tip) < 5) p(`Q${k.n} has no skill tip`);
+    if (!ng && !k.quote) p(`Q${k.n} has no quote from the ${t.skill === "reading" ? "passage" : "script"}`);
+    for (const [name, v] of [["why", k.why], ["para", k.para], ["trap", k.trap], ["tip", k.tip]] as const) if (words(v) > 45) p(`Q${k.n} ${name} longer than 45 words`);
+    if (k.tip) tips.add(k.tip);
+  }
+  if (tips.size < 12) p(`only ${tips.size} different skill tips; vary them by question`);
   for (const { where, section } of sectionsOf(t)) {
     const g = section.group;
     if (g.kind === "mcq") for (const i of g.items) if (!"ABCDEFG".slice(0, i.options.length).includes(i.answer)) p(`Q${i.n} answer ${i.answer} not an option`);

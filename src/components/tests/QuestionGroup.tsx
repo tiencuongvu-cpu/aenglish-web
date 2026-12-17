@@ -38,6 +38,21 @@ export function Feedback({ q, onShow }: { q?: MarkedQuestion; onShow?: (q: Marke
           )}
         </p>
       )}
+      {q.para && (
+        <p className="mt-1.5 text-ink-2">
+          <b>Paraphrase:</b> {q.para}
+        </p>
+      )}
+      {q.trap && (
+        <p className="mt-1 text-ink-2">
+          <b>Trap:</b> {q.trap}
+        </p>
+      )}
+      {q.tip && (
+        <p className="mt-1 rounded-lg bg-white/70 px-2 py-1 text-ink-2">
+          <b>Skill tip:</b> {q.tip}
+        </p>
+      )}
     </div>
   );
 }

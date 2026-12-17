@@ -21,6 +21,9 @@ def wanted(l):
     return not only or any(f == l["kind"] or f == f"{l['kind']}:{l['accent']}" for f in only)
 os.makedirs(out, exist_ok=True)
 k = Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pronounce import fix_voice  # native reading of IELTS, years, short forms, symbols
+fix_voice(k)
 done = 0
 for i, l in enumerate(lines):
     mp3 = f"{out}/{l['key']}.mp3"

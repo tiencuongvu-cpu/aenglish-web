@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { latestPlacements, placementLine, type PlacementRow } from "@/lib/placement/store";
+import { resultHref } from "@/lib/placement/types";
 import { requireRole } from "@/lib/auth";
 import { initials, relTime } from "@/lib/format";
 import StudentApproval, { loadClassOptions } from "@/components/admin/StudentApproval";
@@ -38,18 +40,16 @@ export default async function People({ searchParams }: { searchParams: Promise<{
   const pending = people.filter((p) => p.role === "teacher" && p.status === "pending");
   const waitingStudents = people.filter((p) => p.role === "student" && p.status === "pending");
   // For waiting students, together: class choices, level checks taken while waiting (they help to pick the right class) and emails.
-  const [classOptions, { data: checks }, emailPairs] = waitingStudents.length
+  const [classOptions, levelOf, emailPairs] = waitingStudents.length
     ? await Promise.all([
         loadClassOptions(supabase),
-        supabase.from("level_checks").select("student_id, level, score, total").in("student_id", waitingStudents.map((p) => p.id)).order("taken_at", { ascending: false }),
+        latestPlacements(supabase, waitingStudents.map((p) => p.id)),
         (async () => {
           const admin = createAdminClient();
           return Promise.all(waitingStudents.map(async (p) => [p.id, (await admin.auth.admin.getUserById(p.id)).data?.user?.email ?? ""] as [string, string]));
         })(),
       ])
-    : [[], { data: [] }, []];
-  const levelOf = new Map<string, { level: string; score: number; total: number }>();
-  for (const c of (checks ?? []) as { student_id: string; level: string; score: number; total: number }[]) if (!levelOf.has(c.student_id)) levelOf.set(c.student_id, c);
+    : [[], new Map<string, PlacementRow>(), []];
   const emails = new Map<string, string>(emailPairs);
 
   return (
@@ -74,7 +74,7 @@ export default async function People({ searchParams }: { searchParams: Promise<{
                 <Link href={`/admin/people/${p.id}`} className="font-bold hover:underline">{p.full_name || "(no name)"}</Link>
                 <p className="text-xs text-mute">
                   {emails.get(p.id) || "no email"} · signed up {relTime(p.created_at)} ·{" "}
-                  {levelOf.get(p.id) ? <b className="text-ink">level check {levelOf.get(p.id)!.level} ({levelOf.get(p.id)!.score}/{levelOf.get(p.id)!.total})</b> : "no level check yet"}
+                  {levelOf.get(p.id) ? <Link href={resultHref(levelOf.get(p.id)!.id)} className="font-bold text-ink hover:underline">{placementLine(levelOf.get(p.id)!)}</Link> : "no level check yet"}
                 </p>
               </div>
               <StudentApproval studentId={p.id} classes={classOptions} compact />

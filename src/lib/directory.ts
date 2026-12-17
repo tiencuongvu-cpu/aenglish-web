@@ -4,6 +4,7 @@
  * Built from live tables on each request, so it is always up to date and already in the daily backup.
  * Admin only: the page and the export both call requireRole("admin") / check the admin role.
  */
+import { formView, ratingSummary } from "@/lib/assessment-entries";
 import { createAdminClient, type createClient } from "@/lib/supabase/server";
 import { courseOfLevel } from "@/lib/course/catalogue";
 import { billState, owed, vnToday, type Bill, type Payment } from "@/lib/fees";
@@ -28,6 +29,7 @@ export type DirStudent = {
   attendance: { marked: number; present: number; late: number; absent: number };
   homework: { set: number; done: number; marked: number; avg: number | null };
   lastMark: { title: string; score: number | null; max: number | null; at: string } | null;
+  lastAssessment: { title: string; summary: string; at: string } | null; // the teacher's latest form (migration 032)
   fees: { owed: number; overdue: number; paid: number };
   isTest: boolean;
 };
@@ -89,7 +91,7 @@ type Prof = {
 export async function loadDirectory(supabase: Supa): Promise<Directory> {
   const today = vnToday();
   const nowIso = new Date().toISOString();
-  const [profs, cls, members, team, sessions, attendance, assignments, subs, fees, emails] = await Promise.all([
+  const [profs, cls, members, team, sessions, attendance, assignments, subs, fees, emails, assessed] = await Promise.all([
     supabase.from("profiles").select("id, full_name, username, role, status, created_at, contact_email, parent_email, parent_name, parent_phone, birth_date, is_test").order("full_name").limit(5000),
     supabase.from("classes").select("id, name, course, teacher_id").order("name"),
     supabase.from("class_members").select("class_id, student_id, joined_at").limit(20000),
@@ -100,7 +102,15 @@ export async function loadDirectory(supabase: Supa): Promise<Directory> {
     supabase.from("submissions").select("assignment_id, student_id, score, graded_at, submitted_at").limit(50000),
     loadFees(supabase),
     signInEmails(),
+    supabase.from("assessment_entries").select("student_id, form_id, ratings, updated_at").order("updated_at", { ascending: false }).limit(20000),
   ]);
+  // Newest assessment form per student; empty until migration 032 has run.
+  const lastForm = new Map<string, { title: string; summary: string; at: string }>();
+  for (const e of (assessed.error ? [] : (assessed.data ?? [])) as { student_id: string; form_id: string; ratings: Record<string, number>; updated_at: string }[]) {
+    if (lastForm.has(e.student_id)) continue;
+    const f = formView(e.form_id);
+    lastForm.set(e.student_id, { title: f ? `${f.stageLabel}: ${f.title}` : e.form_id, summary: ratingSummary(e.ratings ?? {}), at: e.updated_at });
+  }
 
   const people = (profs.data ?? []) as Prof[];
   const classes = (cls.data ?? []) as { id: string; name: string; course: string | null; teacher_id: string | null }[];
@@ -201,6 +211,7 @@ export async function loadDirectory(supabase: Supa): Promise<Directory> {
           avg: pcts.length ? Math.round(pcts.reduce((a, b) => a + b, 0) / pcts.length) : null,
         },
         lastMark: last && la ? { title: la.title, score: last.score, max: la.max_score, at: String(last.graded_at) } : null,
+        lastAssessment: lastForm.get(p.id) ?? null,
         fees: feeOf.get(p.id) ?? { owed: 0, overdue: 0, paid: 0 },
         isTest: !!p.is_test,
       });
@@ -297,7 +308,7 @@ const day = (iso: string) => iso.slice(0, 10);
 
 export function studentsCsv(list: DirStudent[]) {
   return csv([
-    ["Name", "Username", "Email", "Status", "Joined", "Age", "Classes", "Courses", "Parent name", "Parent email", "Parent mobile", "Attendance %", "Sessions marked", "Absent", "Homework set", "Homework done", "Average mark %", "Latest mark", "Fees owed (VND)", "Overdue (VND)", "Paid (VND)"],
+    ["Name", "Username", "Email", "Status", "Joined", "Age", "Classes", "Courses", "Parent name", "Parent email", "Parent mobile", "Attendance %", "Sessions marked", "Absent", "Homework set", "Homework done", "Average mark %", "Latest mark", "Latest assessment", "Fees owed (VND)", "Overdue (VND)", "Paid (VND)"],
     ...list.map((s) => [
       s.name, s.username ?? "", s.email, STATUS_LABEL[s.status] ?? s.status, day(s.joined), s.age ?? "",
       s.classes.map((c) => c.name).join("; "), [...new Set(s.classes.map((c) => courseName(c.course)))].join("; "),
@@ -305,6 +316,7 @@ export function studentsCsv(list: DirStudent[]) {
       attendancePct(s.attendance), s.attendance.marked, s.attendance.absent,
       s.homework.set, s.homework.done, s.homework.avg ?? "",
       s.lastMark ? `${s.lastMark.title}: ${s.lastMark.score ?? ""}/${s.lastMark.max ?? ""}` : "",
+      s.lastAssessment ? `${s.lastAssessment.title} (${day(s.lastAssessment.at)}): ${s.lastAssessment.summary}` : "",
       s.fees.owed, s.fees.overdue, s.fees.paid,
     ]),
   ]);

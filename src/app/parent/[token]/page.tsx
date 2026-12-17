@@ -4,6 +4,8 @@ import { monthFacts, monthName, vnMonth, type MonthFacts } from "@/lib/parent-re
 import { createAdminClient } from "@/lib/supabase/server";
 import { firstName, fmtDate } from "@/lib/format";
 import HowToUse from "@/components/HowToUse";
+import AssessmentList, { ScaleNote } from "@/components/assess/AssessmentList";
+import type { EntryRow } from "@/lib/assessment-entries";
 import ParentNoticeSwitch from "@/components/ParentNoticeSwitch";
 import StudentFees from "@/components/fees/StudentFees";
 import { getSettings } from "@/lib/content/settings";
@@ -74,6 +76,9 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
     getSettings(),
   ]);
   const check = await latestPlacement(db, sid);
+  // The teacher's shared assessment forms (migration 032); empty until that update has run.
+  const assessRes = await db.from("assessment_entries").select("*").eq("student_id", sid).eq("shared", true).order("updated_at", { ascending: false }).limit(5);
+  const assessed = assessRes.error ? [] : ((assessRes.data ?? []) as EntryRow[]);
   // Fee notices (update 017): the same bills the student sees on their dashboard. Empty if fees are not switched on.
   const bills = feeRes.error ? [] : ((feeRes.data ?? []) as Bill[]);
   const { data: payRows } = bills.length ? await db.from("fee_payments").select("id, fee_id, amount, paid_on, method, note").in("fee_id", bills.map((x) => x.id)) : { data: [] };
@@ -133,6 +138,16 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
         <div className="grid scroll-mt-6 gap-6 sm:grid-cols-2" id="months">
           <MonthCard f={a} highlight />
           <MonthCard f={b} />
+          {assessed.length > 0 && (
+            <section className="card space-y-3">
+              <h2 className="h2">
+                The teacher&apos;s assessments
+                <span className="block text-base font-normal text-mute">Đánh giá của giáo viên</span>
+              </h2>
+              <AssessmentList rows={assessed} />
+              <ScaleNote />
+            </section>
+          )}
         </div>
         {(strengths.length > 0 || next.length > 0) && (
           <section className="card grid gap-6 sm:grid-cols-2">

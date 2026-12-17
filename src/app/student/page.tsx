@@ -44,6 +44,8 @@ import { getPricing } from "@/lib/course/pricing-server";
 import { courseOfLevel } from "@/lib/course/catalogue";
 import { CourseNudge, NewForYou, newLessons } from "@/components/student/NewForYou";
 import PickedForYou from "@/components/student/PickedForYou";
+import AssessmentList, { ScaleNote } from "@/components/assess/AssessmentList";
+import type { EntryRow } from "@/lib/assessment-entries";
 import ClassCourseMaterials from "@/components/classes/ClassCourseMaterials";
 import { recommend } from "@/lib/recommend";
 
@@ -90,6 +92,8 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
     supabase.from("progress_summaries").select("summary, engine, updated_at").eq("student_id", user.id).maybeSingle(),
     supabase.from("student_notes").select("id, kind, body, author_name, created_at").eq("student_id", user.id).order("created_at", { ascending: false }).limit(6),
   ]);
+  // The teacher's assessment forms (migration 032); empty until that update has run.
+  const assessed = supabase.from("assessment_entries").select("*").eq("student_id", user.id).eq("shared", true).order("updated_at", { ascending: false }).limit(4).then((r) => (r.error ? [] : ((r.data ?? []) as EntryRow[])));
   const bandSeries = loadBandSeries(supabase, user.id);
   // Fee notices and Aenglish points (migrations 017 and 020); each comes back empty until its update has run.
   const feesAndPoints = Promise.all([loadFees(supabase, { studentId: user.id }), loadPoints(supabase), loadBoard(supabase, "month", 5), getSettings()]);
@@ -515,6 +519,16 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   ))}
                   {!notes.length && <li className="text-sm text-ink-2">Advice, reminders and encouragement from your teacher will appear here.</li>}
                 </ul>
+                {(await assessed).length > 0 && (
+                  <div className="mt-4 space-y-2">
+                    <h3 className="font-bold">
+                      Your teacher&apos;s assessments
+                      <span className="block text-sm font-normal text-mute">Đánh giá của giáo viên</span>
+                    </h3>
+                    <AssessmentList rows={await assessed} />
+                    <ScaleNote />
+                  </div>
+                )}
               </div>
               <div className="flex flex-col gap-6">
                 <div className="scroll-mt-24 rounded-3xl border border-line bg-white p-6" id="join">

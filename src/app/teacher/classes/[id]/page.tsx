@@ -203,7 +203,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
           </nav>
         </div>
 
-        {cls.course && courseOfLevel(cls.course) && <ClassCourseMaterials course={cls.course} teacher className="scroll-mt-24" />}
+        {cls.course && courseOfLevel(cls.course) && <ClassCourseMaterials course={cls.course} teacher classId={id} className="scroll-mt-24" />}
 
         {/* Overview */}
         <section id="overview" className="scroll-mt-24 space-y-6">

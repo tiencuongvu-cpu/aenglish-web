@@ -263,7 +263,7 @@ export default async function LessonPage({
         </section>
 
         {access.course && plan.length > 0 && at >= 0 && (
-          <CourseSessionCard level={access.course} session={planned} total={plan.length} lessonNo={at + 1} teacher={teacher} />
+          <CourseSessionCard level={access.course} session={planned} total={plan.length} lessonNo={at + 1} teacher={teacher} classId={lesson.class_id} lessonId={id} />
         )}
 
         <div className="grid gap-6 lg:grid-cols-[3fr_2fr]">

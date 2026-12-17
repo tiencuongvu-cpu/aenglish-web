@@ -55,7 +55,7 @@ function CourseResources({ c, open, classes }: { c: Course; open: boolean; class
   const items = levelItems(c.level);
   const col = courseColor(c);
   return (
-    <details open={open} className="card space-y-4" data-course-resources={c.level}>
+    <details open={open} id={c.level.toLowerCase()} className="card scroll-mt-24 space-y-4" data-course-resources={c.level}>
       <summary className="flex cursor-pointer flex-wrap items-center gap-2">
         <span className={`badge text-white ${col.solid}`}>{c.short}</span>
         <span className="font-display text-xl font-bold">{c.name}</span>

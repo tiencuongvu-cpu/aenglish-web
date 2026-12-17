@@ -46,6 +46,9 @@ export async function createClassFor(_prev: unknown, formData: FormData): Promis
   if (!pick.course && !pick.other) return { error: "Choose the course this class teaches, or Other class." };
   const t = await activeTeacher(supabase, str(formData, "teacher_id"));
   if (!t) return { error: "Choose an approved teacher." };
+  // A second press of Create (or the same form sent twice) must not make a second class.
+  const { data: twin } = await supabase.from("classes").select("id").eq("teacher_id", t.id).eq("name", name).gte("created_at", new Date(Date.now() - 10 * 60_000).toISOString()).limit(1);
+  if (twin?.length) return { ok: `Class "${name}" was already created a moment ago for ${t.full_name}, so no second copy was made.` };
   const { error } = await supabase
     .from("classes")
     .insert({ name, level: pick.level, teacher_id: t.id, description: str(formData, "description"), ...(pick.course ? { course: pick.course } : { course_request: "NONE" }) });

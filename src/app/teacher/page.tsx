@@ -219,7 +219,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
           </section>
         </div>
 
-        {canCreate && <ActionForm id="new-class" action={createClass} className="card grid scroll-mt-24 gap-4 sm:grid-cols-4 sm:items-end">
+        {canCreate && <ActionForm id="new-class" action={createClass} reset className="card grid scroll-mt-24 gap-4 sm:grid-cols-4 sm:items-end">
           <h2 className="h2 sm:col-span-4">Create a new class</h2>
           <div className="sm:col-span-2">
             <label className="label" htmlFor="name">Class name</label>

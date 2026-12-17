@@ -37,6 +37,7 @@ import ClassFees from "@/components/fees/ClassFees";
 import { loadFees } from "@/lib/fees-data";
 import ActionForm from "@/components/ActionForm";
 import CoursePlanForm from "@/components/course/CoursePlanForm";
+import ClassCourseMaterials from "@/components/classes/ClassCourseMaterials";
 import { courseHomework } from "../../course-plan-actions";
 import { COURSES, courseOfLevel, learnHref } from "@/lib/course/catalogue";
 import { getPricing } from "@/lib/course/pricing-server";
@@ -154,7 +155,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const col = levelColor(cls.level);
 
   const fees = await feesP;
-  const NAV = [["overview", "Overview"], ["tasks", `Tasks (${tasks.length})`], ["students", `Students (${students.length})`], ...(fees ? [["fees", "Fees"]] : []), ["ielts", `IELTS (${writing.length + speaking.length})`], ["materials", `Materials (${materials?.length ?? 0})`]];
+  const NAV = [...(cls.course && courseOfLevel(cls.course) ? [["course-materials", "Course materials"]] : []), ["overview", "Overview"], ["tasks", `Tasks (${tasks.length})`], ["students", `Students (${students.length})`], ...(fees ? [["fees", "Fees"]] : []), ["ielts", `IELTS (${writing.length + speaking.length})`], ["materials", `Materials (${materials?.length ?? 0})`]];
 
   return (
     <>
@@ -201,6 +202,8 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             ))}
           </nav>
         </div>
+
+        {cls.course && courseOfLevel(cls.course) && <ClassCourseMaterials course={cls.course} teacher className="scroll-mt-24" />}
 
         {/* Overview */}
         <section id="overview" className="scroll-mt-24 space-y-6">

@@ -45,6 +45,13 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 // ---------- Classes ----------
 
+/** True when this teacher made a class with the same name in the last 10 minutes (a double submit). */
+async function sameClassJustMade(supabase: Awaited<ReturnType<typeof teacherCtx>>["supabase"], teacherId: string, name: string) {
+  const since = new Date(Date.now() - 10 * 60_000).toISOString();
+  const { data } = await supabase.from("classes").select("id").eq("teacher_id", teacherId).eq("name", name).gte("created_at", since).limit(1);
+  return !!data?.length;
+}
+
 export async function createClass(formData: FormData) {
   const { supabase, userId, isAdmin } = await teacherCtx();
   const name = str(formData, "name");
@@ -57,6 +64,8 @@ export async function createClass(formData: FormData) {
   // Every class picks its course (Vu, 17 Dec 2026). The admin sets it at once; a teacher's pick waits for the
   // admin to confirm it (update 029), because the course decides what students open and pay.
   const pick = readCourseChoice(formData, LEVELS_ALL);
+  // A second press of Create (or the same form sent twice) must not make a second class.
+  if (await sameClassJustMade(supabase, userId, name)) return;
   const base = { teacher_id: userId, name, level: pick.level, description: str(formData, "description") };
   // "Other class" opens no paid course, so it needs no confirming (course_request NONE).
   const row: Record<string, string> = isAdmin && pick.course ? { ...base, course: pick.course } : { ...base, course_request: pick.course ?? OTHER_CLASS };

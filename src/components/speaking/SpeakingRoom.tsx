@@ -59,7 +59,7 @@ export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentI
     if (!started) return;
     setTyping(false);
     setTyped("");
-    if (voiceOn) speak(step.card ? part2Intro(step.card.cue) : step.q, { rate: 0.95 });
+    if (voiceOn) speak(step.card ? part2Intro(step.card.cue) : step.q);
     top.current?.scrollIntoView({ behavior: "smooth", block: "start" });
     return () => stopSpeaking();
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -70,7 +70,7 @@ export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentI
     if (prep == null) return;
     if (prep <= 0) {
       setPrep(null);
-      if (voiceOn) speak(START_LONG_TURN, { rate: 0.95, onEnd: () => void rec.start() });
+      if (voiceOn) speak(START_LONG_TURN, { onEnd: () => void rec.start() });
       else void rec.start();
       return;
     }
@@ -183,7 +183,7 @@ export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentI
           <div className="rounded-2xl bg-paper p-5">
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-2xl" aria-hidden="true">🧑‍🏫</span>
-              <button type="button" className="btn-soft" onClick={() => speak(step.q, { rate: 0.9 })}>▶ Repeat the question</button>
+              <button type="button" className="btn-soft" onClick={() => speak(step.q)}>▶ Repeat the question</button>
               <button type="button" className="btn-soft" onClick={() => setShowQ((v) => !v)} aria-expanded={showQ}>{showQ ? "🙈 Hide question text" : "👀 Show question text"}</button>
             </div>
             {showQ ? <p className="mt-3 font-display text-xl font-bold">{step.q}</p> : <p className="mt-3 text-sm text-mute">Listen to the examiner. The question text is hidden, as in the real test.</p>}

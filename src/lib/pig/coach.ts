@@ -7,8 +7,9 @@
  * service runs out, the built-in coach takes over automatically, so the game always works.
  */
 import { z } from "zod";
-import { parseLesson, type QuizItem, type VocabItem } from "@/lib/lesson";
+import { parseLesson, type QuizItem, type VocabItem } from "../lesson";
 import { TARGETS, type PigReply, type QuestionType, type Target } from "./engine";
+import { EVERYDAY, FACTS_RIGHT, FACTS_WRONG, MIC_UNSURE, NO_STORY, OPEN_LINES, OPINION, PERSONAL, REACTIONS, SKIP_LINE, UPGRADES, UPGRADE_WHY, quizQuestion, storyRetell, vocabQuestion } from "./lines";
 
 export type Story = {
   slug: string;
@@ -70,38 +71,6 @@ const STOP = new Set(
 );
 const content = (s: string) => words(s).filter((w) => w.length > 2 && !STOP.has(w));
 
-const OPEN_LINES = [
-  "Oink oink! I've been rooting around the news trough and found a juicy one.",
-  "Snort! Wake up, it's story time. Fresh from the news trough:",
-  "Good news, human: I found a story tastier than truffles.",
-];
-const PERSONAL = [
-  "Has anything like this happened where you live? Tell me about it.",
-  "How would this news change your own daily life?",
-  "Would you like to be part of this story? Why or why not?",
-  "Who in your family would find this story interesting, and why?",
-  "Describe a time you learned something new from the news.",
-];
-const OPINION = [
-  "Do you think this is good news for most people? Give two reasons.",
-  "What problems could this idea cause in the future?",
-  "Should Vietnam try something similar? Explain your view.",
-  "Who benefits most from this, and who might lose out?",
-  "In your opinion, what is the most surprising part of this story, and why?",
-];
-const EVERYDAY = [
-  "What did you eat for breakfast today, and do you usually eat the same thing?",
-  "What do you like doing at the weekend? Why?",
-  "Tell me about a place in your city that you really like.",
-  "How do you usually get to school or work? Do you enjoy it?",
-  "What is a skill you would like to learn this year, and why?",
-  "Do you prefer reading the news online or watching it? Why?",
-];
-const UPGRADES: Record<QuestionType, string[]> = {
-  comprehension: ["According to the story, …", "The article says that …, which means …", "What the story shows is that …"],
-  personal: ["To be honest, …", "Speaking from my own experience, …", "One thing that springs to mind is …"],
-  opinion: ["From my point of view, …", "On the one hand …, but on the other hand …", "I'd argue that … because …"],
-};
 const CONNECTORS = ["because", "so", "but", "however", "although", "therefore", "for example", "for instance", "while", "which", "if", "when", "also", "first", "second", "finally", "in addition", "on the other hand"];
 
 /** Common mistakes Vietnamese learners make: pattern, fix, and a funny reason. */
@@ -162,13 +131,6 @@ function checkGrammar(answer: string) {
   return { errors, worst };
 }
 
-/** A multiple-choice quiz item, asked out loud: the student answers in a full sentence. */
-function quizQuestion(q: QuizItem) {
-  const stem = q.question.replace(/_{2,}/g, "…").trim();
-  const opts = q.options.map((o, i) => `${"abcdef"[i]}) ${o.text.replace(/[.?!]+$/, "")}`);
-  return `${stem} Options: ${opts.join(" · ")}. Answer in a full sentence.`;
-}
-
 function questionsFor(story: Story | null): { q: string; t: QuestionType }[] {
   if (!story) return EVERYDAY.map((q) => ({ q, t: "personal" as const }));
   const comp = story.quiz.map((q) => ({ q: quizQuestion(q), t: "comprehension" as const }));
@@ -178,8 +140,14 @@ function questionsFor(story: Story | null): { q: string; t: QuestionType }[] {
     if (comp[i]) out.push(comp[i]);
     out.push(i % 2 === 0 ? { q: pick(OPINION, seed + i), t: "opinion" } : { q: pick(PERSONAL, seed + i), t: "personal" });
   }
-  if (story.vocab[0]) out.splice(3, 0, { q: `Can you use the word "${story.vocab[0].word}" in a sentence about your own life?`, t: "personal" });
+  if (story.vocab[0]) out.splice(3, 0, { q: vocabQuestion(story.vocab[0].word), t: "personal" });
   return out;
+}
+
+/** The questions the pig may ask for this story: all recorded, so they are always spoken in the natural voice. */
+function allowedQuestions(story: Story | null) {
+  const list = [...questionsFor(story), ...(story ? PERSONAL.map((q) => ({ q, t: "personal" as const })) : [])];
+  return [...new Map(list.map((x) => [x.q, x])).values()];
 }
 
 function newWord(story: Story | null, used: string, seed: number) {
@@ -190,13 +158,13 @@ function newWord(story: Story | null, used: string, seed: number) {
 }
 
 function offline(input: CoachInput): PigReply {
-  const { story, turn, pigName } = input;
+  const { story, turn } = input;
   const qs = questionsFor(story);
   const next = qs[turn % qs.length] ?? { q: pick(EVERYDAY, turn), t: "personal" as const };
   const seed = turn + (input.answer?.length ?? 0);
 
   if (input.kind === "open") {
-    const retell = story ? ` "${story.title}". ${story.excerpt}` : " No story today, so let's just chat about life.";
+    const retell = ` ${story ? storyRetell(story) : NO_STORY}`;
     return {
       reaction: `${pick(OPEN_LINES, seed)}${retell}`,
       next_question: next.q,
@@ -208,7 +176,7 @@ function offline(input: CoachInput): PigReply {
   if (input.kind === "skip") {
     const easy = story ? pick(PERSONAL, seed + 1) : pick(EVERYDAY, seed + 1);
     return {
-      reaction: `${pigName} sulks in the straw for a second… fine, here's an easier one.`,
+      reaction: SKIP_LINE,
       next_question: easy,
       question_type: "personal",
       new_word: null,
@@ -261,21 +229,14 @@ function offline(input: CoachInput): PigReply {
   const scores = { answer: Math.round(answerScore), grammar: Math.round(grammar), vocabulary, fluency };
   const avg = (scores.answer + scores.grammar + scores.vocabulary + scores.fluency) / 4;
 
-  let reaction =
-    avg >= 8
-      ? pick(["OINK! That was delicious. I can feel myself growing!", "Wow, that answer was pure truffle. Top marks from this pig!", "Squeal of joy! You talk like a news reader."], seed)
-      : avg >= 6.5
-        ? pick(["Nice and tasty! A little more detail and I'd be stuffed.", "Good answer! My tail is wagging.", "Yum. Solid answer, keep it coming!"], seed)
-        : avg >= 5
-          ? pick(["Hmm, a small snack. Give me more: reasons, examples, details!", "Not bad, but I'm still peckish. Try two or three sentences."], seed)
-          : pick(["That's barely a crumb! I'm shrinking here. Tell me more, in full sentences.", "Oink? I need more than that to grow. Try 'I think… because…'."], seed);
-  if (correct === true) reaction += " And your facts are right!";
-  if (correct === false) reaction += " But that's not quite what the story says. Have another look!";
-  if (input.spoken && input.conf != null && input.conf < 0.6) reaction += " Your microphone wasn't sure of some words, so speak a little slower and clearer.";
+  let reaction = pick(avg >= 8 ? REACTIONS.top : avg >= 6.5 ? REACTIONS.good : avg >= 5 ? REACTIONS.ok : REACTIONS.low, seed);
+  if (correct === true) reaction += ` ${FACTS_RIGHT}`;
+  if (correct === false) reaction += ` ${FACTS_WRONG}`;
+  if (input.spoken && input.conf != null && input.conf < 0.6) reaction += ` ${MIC_UNSURE}`;
 
   const correction = g.worst
     ? { needed: true, ...g.worst }
-    : { needed: false, original: "", better: pick(UPGRADES[qType], seed), why: "Try starting your next answer like this to sound more natural." };
+    : { needed: false, original: "", better: pick(UPGRADES[qType], seed), why: UPGRADE_WHY };
 
   return {
     reaction,
@@ -368,7 +329,10 @@ Scores are integers 0-10 relative to the target level: answer = relevance, compl
 answer_correct: true/false for comprehension questions, null otherwise.
 correction: if anything is wrong or unnatural, give the learner's worst sentence as original and a better version a high scorer would say as better (keep their idea), needed=true. If it is already great, needed=false, original="" and still give one upgrade phrase in better.`;
   }
-  return `${story}\n\nRECENT CHAT:\n${recent}\n\n${task}`;
+  const asked = new Set(input.history.filter((h) => h.role === "pig").map((h) => h.text));
+  const qs = allowedQuestions(s).filter((x) => ![...asked].some((t) => t.includes(x.q)));
+  const list = (qs.length ? qs : allowedQuestions(s)).map((x, i) => `${i + 1}. [${x.t}] ${x.q}`).join("\n");
+  return `${story}\n\nRECENT CHAT:\n${recent}\n\n${task}\n\nQUESTIONS YOU MAY ASK: copy next_question EXACTLY, word for word, from this list (pick the best fit for the chat, do not repeat one already asked) and set question_type to the type shown:\n${list}`;
 }
 
 const SHAPE_OPEN = `{"reaction": string, "next_question": string, "question_type": "comprehension"|"personal"|"opinion", "new_word": {"word": string, "meaning": string} or null, "mood": "happy"|"okay"}`;
@@ -416,7 +380,17 @@ async function withFreeAI(input: CoachInput): Promise<PigReply> {
 export async function coach(input: CoachInput): Promise<PigReply & { engine: "ai" | "builtin" }> {
   if (aiEnabled() && takeBudget()) {
     try {
-      return { ...(await withFreeAI(input)), engine: "ai" };
+      const r = await withFreeAI(input);
+      // Keep the pig's questions to the recorded set, so it always asks them in the natural voice.
+      const allowed = allowedQuestions(input.story);
+      const hit = allowed.find((x) => x.q.trim() === r.next_question.trim());
+      if (hit) r.question_type = hit.t;
+      else {
+        const b = offline(input);
+        r.next_question = b.next_question;
+        r.question_type = b.question_type;
+      }
+      return { ...r, engine: "ai" };
     } catch (e) {
       console.error("Pig Talk AI failed, using the built-in coach:", (e as Error).message);
     }

@@ -17,6 +17,8 @@ import { COURSE_UNITS, COURSE_CHECKS } from "../course/units";
 import { coursePost, unitSlug } from "../course/online";
 import { LANG_BOOKS } from "../academic-books";
 import { voiceKey, voiceText } from "./key";
+import { toStory } from "../pig/coach";
+import { pigFixedLines, pigSentences, pigStoryLines } from "../pig/lines";
 
 export type Accent = "en-GB" | "en-US";
 export type VoiceLine = { key: string; text: string; accent: Accent; kind: string };
@@ -81,6 +83,14 @@ export function voiceLines(): VoiceLine[] {
 
   // Academic IELTS books (web edition): word tables.
   for (const w of bookWords()) add(w, "word", BOTH);
+
+  // Pig Talk: every sentence the pig can say (fixed lines + each news story's summary and questions),
+  // cut the same way the game cuts them (pigSentences), British voice only.
+  for (const l of pigFixedLines()) for (const p of pigSentences(l)) add(p, "pig");
+  for (const p of NEWS_2026) {
+    const st = toStory({ slug: p.slug, title: p.title, excerpt: p.excerpt ?? "", body: p.body, level: p.level ?? null, published_at: null });
+    for (const l of pigStoryLines(st)) for (const x of pigSentences(l)) add(x, "pig");
+  }
 
   return [...out.values()];
 }

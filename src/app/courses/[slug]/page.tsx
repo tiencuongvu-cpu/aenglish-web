@@ -71,7 +71,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
                   <Link href={`/courses/register?course=${c.slug}`} className="btn btn-accent btn-lg">Register</Link>
                   <Link href={c.series === "ielts" ? "/level-test/ielts" : "/level-test/english"} className="btn-ghost btn-lg">Check my level</Link>
                 </div>
-                <p className="mt-4 text-xs text-mute">No payment online. We email you within a day to confirm your place, the class times and the fee.</p>
+                <p className="mt-4 text-xs text-mute">No payment online. We email you within one working day to confirm your place, the class times and the fee.</p>
                 <p className="mt-2 text-xs text-mute">Courses are paid programmes with a teacher. Want to practise first? <Link href="/ielts" className="font-bold text-ink underline">Free IELTS practice</Link> is open to everyone.</p>
               </div>
             </div>
@@ -203,7 +203,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
           <section className="card-pop flex flex-col items-start gap-4 bg-paper-2 md:flex-row md:items-center md:justify-between">
             <div>
               <p className="font-display text-2xl font-bold">Ready to start {c.short}?</p>
-              <p className="mt-1 text-ink-2">Register in one minute. We confirm your place, class times and fee by email within a day.</p>
+              <p className="mt-1 text-ink-2">Register in one minute. We confirm your place, class times and fee by email within one working day.</p>
               {next && <p className="mt-2 text-sm text-mute">After this course: <Link href={introHref(next)} className="font-bold underline">{next.name}</Link></p>}
             </div>
             <div className="flex flex-wrap gap-2">

@@ -18,7 +18,8 @@ import {
   type Scores,
   type Target,
 } from "@/lib/pig/engine";
-import { speak } from "@/components/Speak";
+import { recordedCheck, speakParts } from "@/components/Speak";
+import { pigSentences, pigSpeech } from "@/lib/pig/lines";
 import PigSvg from "./PigSvg";
 import { useVoice, type VoiceResult } from "./useVoice";
 
@@ -36,6 +37,8 @@ type Msg = {
   audioUrl?: string | null;
   spoken?: boolean;
   note?: string | null;
+  mood?: PigReply["mood"];
+  kind?: ReplyKind;
 };
 
 const GUEST_KEY = "an-pig-guest";
@@ -49,14 +52,19 @@ async function api<T>(body: Record<string, unknown>): Promise<T> {
   return data as T;
 }
 
-function sayAloud(text: string, on: boolean) {
-  if (!on) return;
+/** The pig talks in the site's one natural voice (British, like the Aenglish TV intro), at normal speed.
+ *  Only recorded sentences are spoken (see pigSpeech); nothing is read by the robotic browser voice. */
+function sayParts(parts: string[], on: boolean) {
+  if (!on || !parts.length) return;
   try {
-    // Natural, clear voice at a slightly slower pace so learners can follow.
-    speak(text, { pitch: 1.05, rate: 0.9, accent: "en-US" });
-  } catch {
-    /* no voice available */
-  }
+    speakParts(parts, { accent: "en-GB" });
+  } catch {}
+}
+type ReplyKind = "open" | "answer" | "skip";
+async function sayReply(r: Pick<PigReply, "reaction" | "next_question" | "mood">, on: boolean, seed: number, kind: ReplyKind) {
+  if (!on) return;
+  const has = await recordedCheck("en-GB");
+  sayParts(pigSpeech(r, has, seed, kind), on);
 }
 
 function MicIcon({ className = "h-7 w-7" }: { className?: string }) {
@@ -68,9 +76,23 @@ function MicIcon({ className = "h-7 w-7" }: { className?: string }) {
   );
 }
 
+/** A small play button for recorded text only: hidden when the text has no natural recording. */
 function SpeakerBtn({ text, on, label = "Listen" }: { text: string; on: boolean; label?: string }) {
+  const [ok, setOk] = useState(false);
+  useEffect(() => {
+    let live = true;
+    void recordedCheck("en-GB").then((has) => live && setOk(pigSentences(text).every(has)));
+    return () => {
+      live = false;
+    };
+  }, [text]);
+  if (!ok) return null;
+  return <PlayBtn onClick={() => sayParts(pigSentences(text), true)} label={label} on={on} />;
+}
+
+function PlayBtn({ onClick, label, on }: { onClick: () => void; label: string; on: boolean }) {
   return (
-    <button type="button" onClick={() => sayAloud(text, true)} className="inline-flex items-center gap-1 rounded-full border border-ink/20 bg-white px-2 py-0.5 text-xs font-bold hover:bg-lime-300" title={on ? label : `${label} (pig voice is off, but you can still play this)`}>
+    <button type="button" onClick={onClick} className="inline-flex items-center gap-1 rounded-full border border-ink/20 bg-white px-2 py-0.5 text-xs font-bold hover:bg-lime-300" title={on ? label : `${label} (pig voice is off, but you can still play this)`}>
       <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <path d="M11 5 6 9H3v6h3l5 4V5ZM15.5 8.5a5 5 0 0 1 0 7" />
       </svg>
@@ -166,13 +188,14 @@ export default function PigGame({ variant = "window" }: { variant?: "window" | "
 
   // ---------- talking to the pig ----------
   const showReply = useCallback(
-    (r: PigReply, extra: Partial<Msg> = {}) => {
-      setMsgs((m) => [...m, { id: msgId++, who: "pig", text: r.reaction, question: r.next_question, word: r.new_word, ...extra }]);
+    (r: PigReply, extra: Partial<Msg> = {}, kind: ReplyKind = "answer") => {
+      const id = msgId++;
+      setMsgs((m) => [...m, { id, who: "pig", text: r.reaction, question: r.next_question, word: r.new_word, mood: r.mood, kind, ...extra }]);
       setMood(r.mood ?? "happy");
       setQuestion(r.next_question ? { q: r.next_question, t: r.question_type ?? "personal" } : null);
       setTurn((t) => t + 1);
       history.current = [...history.current, { role: "pig" as const, text: `${r.reaction} ${r.next_question}` }].slice(-8);
-      sayAloud([r.reaction, r.next_question].filter(Boolean).join(" "), voiceOn);
+      void sayReply(r, voiceOn, id, kind);
     },
     [voiceOn],
   );
@@ -188,7 +211,7 @@ export default function PigGame({ variant = "window" }: { variant?: "window" | "
         const d = await api<{ reply: PigReply }>({ action: "open", slug: s, target, turn: 0, history: [], guestName: pen.pig_name });
         setTurn(0);
         setBusy(null);
-        showReply(d.reply);
+        showReply(d.reply, {}, "open");
         setTurn(1);
       } catch (e) {
         setBusy(null);
@@ -303,7 +326,7 @@ export default function PigGame({ variant = "window" }: { variant?: "window" | "
     try {
       const d = await api<{ reply: PigReply }>({ action: "skip", slug, question: question.q, turn, target, history: history.current, guestName: pen.pig_name });
       setBusy(null);
-      showReply(d.reply);
+      showReply(d.reply, {}, "skip");
     } catch (e) {
       setBusy(null);
       setBanner((e as Error).message);
@@ -556,7 +579,7 @@ export default function PigGame({ variant = "window" }: { variant?: "window" | "
               <div key={m.id} className="max-w-[92%] rounded-2xl rounded-bl-md bg-rose-100 px-4 py-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <p className="font-display text-sm font-bold text-rose-500">{pen.pig_name}</p>
-                  <SpeakerBtn text={`${m.text} ${m.question ?? ""}`} on={voiceOn} label="Replay" />
+                  <PlayBtn onClick={() => void sayReply({ reaction: m.text, next_question: m.question ?? "", mood: m.mood ?? "happy" }, true, m.id, m.kind ?? "answer")} on={voiceOn} label="Replay" />
                 </div>
                 <p className="mt-0.5 whitespace-pre-wrap">{m.text}</p>
                 {m.fix?.better && (

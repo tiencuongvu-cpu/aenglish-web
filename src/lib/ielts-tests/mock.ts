@@ -15,14 +15,24 @@ export const MOCK_TESTS: MockTest[] = [
   { id: "mock-8", title: "Mock Test 8", listening: "listening-08", reading: "reading-08", writing1: "t1-line-02", writing2: "t2-advantages-02", speaking: "mock-p1-work-study--p2-teamwork" },
   { id: "mock-9", title: "Mock Test 9", listening: "listening-09", reading: "reading-09", writing1: "t1-bar-02", writing2: "t2-problem-02", speaking: "mock-p1-transport--p2-technology" },
   { id: "mock-10", title: "Mock Test 10", listening: "listening-10", reading: "reading-10", writing1: "t1-pie-02", writing2: "t2-opinion-03", speaking: "mock-p1-food--p2-tradition" },
+  { id: "mock-11", title: "Mock Test 11", listening: "listening-11", reading: "reading-11", writing1: "t1-line-03", writing2: "t2-opinion-04", speaking: "mock-p1-weather--p2-extreme-weather" },
+  { id: "mock-12", title: "Mock Test 12", listening: "listening-12", reading: "reading-12", writing1: "t1-bar-03", writing2: "t2-discussion-03", speaking: "mock-p1-friends--p2-helpful-person" },
+  { id: "mock-13", title: "Mock Test 13", listening: "listening-13", reading: "reading-13", writing1: "t1-pie-03", writing2: "t2-advantages-03", speaking: "mock-p1-shopping--p2-small-business" },
+  { id: "mock-14", title: "Mock Test 14", listening: "listening-14", reading: "reading-14", writing1: "t1-process-02", writing2: "t2-problem-03", speaking: "mock-p1-phones--p2-app" },
+  { id: "mock-15", title: "Mock Test 15", listening: "listening-15", reading: "reading-15", writing1: "t1-map-02", writing2: "t2-twopart-02", speaking: "mock-p1-travel--p2-return-place" },
+  { id: "mock-16", title: "Mock Test 16", listening: "listening-16", reading: "reading-16", writing1: "t1-table-02", writing2: "t2-opinion-05", speaking: "mock-p1-parks--p2-nature-place" },
+  { id: "mock-17", title: "Mock Test 17", listening: "listening-17", reading: "reading-17", writing1: "t1-mixed-02", writing2: "t2-discussion-04", speaking: "mock-p1-photos--p2-special-photo" },
+  { id: "mock-18", title: "Mock Test 18", listening: "listening-18", reading: "reading-18", writing1: "t1-line-04", writing2: "t2-advantages-04", speaking: "mock-p1-school-days--p2-learned-outside-school" },
+  { id: "mock-19", title: "Mock Test 19", listening: "listening-19", reading: "reading-19", writing1: "t1-bar-04", writing2: "t2-problem-04", speaking: "mock-p1-films-tv--p2-film" },
+  { id: "mock-20", title: "Mock Test 20", listening: "listening-20", reading: "reading-20", writing1: "t1-pie-04", writing2: "t2-opinion-06", speaking: "mock-p1-neighbours--p2-neighbourhood-change" },
 ];
 
 export const getMock = (id: string) => MOCK_TESTS.find((m) => m.id === id);
 export const isMockId = (id: unknown): id is string => typeof id === "string" && MOCK_TESTS.some((m) => m.id === id);
 
 export const STEP_INFO: Record<MockStep, { label: string; time: string; what: string }> = {
-  listening: { label: "Listening", time: "about 30 minutes", what: "Four recordings, 40 questions. You hear each recording once." },
-  reading: { label: "Reading", time: "60 minutes", what: "Three Academic passages, 40 questions. The test ends when the time runs out." },
+  listening: { label: "Listening", time: "about 32 minutes", what: "One recording with all four parts, 40 questions, then 2 minutes to check. You hear it once and the clock runs like the real test." },
+  reading: { label: "Reading", time: "60 minutes", what: "Three Academic passages on one page, 40 questions. The test ends when the 60 minutes run out." },
   writing1: { label: "Writing Task 1", time: "20 minutes", what: "Describe the chart or diagram in at least 150 words." },
   writing2: { label: "Writing Task 2", time: "40 minutes", what: "An essay of at least 250 words. Task 2 counts twice as much as Task 1." },
   speaking: { label: "Speaking", time: "about 12 minutes", what: "Parts 1, 2 and 3 with an examiner voice. Use headphones in a quiet room." },

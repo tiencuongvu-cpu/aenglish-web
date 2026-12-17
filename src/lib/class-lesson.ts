@@ -17,6 +17,7 @@ export type LessonRow = {
 export type LessonAccess = {
   lesson: LessonRow;
   className: string;
+  course: string | null; // the class's course level code ("B1", "I7"), if it has one
   classRole: ClassRole | null; // a teacher of this class (or the admin)
   student: boolean; // a student in this class
 };
@@ -37,7 +38,7 @@ export async function lessonFor(
   const [{ data: cls }, role, { data: member }] = await Promise.all([
     supabase
       .from("classes")
-      .select("name")
+      .select("name, course")
       .eq("id", lesson.class_id)
       .maybeSingle(),
     classRole(supabase, lesson.class_id),
@@ -52,6 +53,7 @@ export async function lessonFor(
   return {
     lesson,
     className: (cls?.name as string | undefined) ?? "Your class",
+    course: (cls?.course as string | null | undefined) ?? null,
     classRole: role,
     student: !!member,
   };

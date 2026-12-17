@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
+import CourseSessionCard from "@/components/classes/CourseSessionCard";
+import { courseSessions } from "@/lib/course/assessment";
 import LessonFiles, { type LessonFile } from "@/components/notes/LessonFiles";
 import NoteText from "@/components/notes/NoteText";
 import NotesEditor from "@/components/notes/NotesEditor";
@@ -101,6 +103,9 @@ export default async function LessonPage({
     topic: string | null;
   }[];
   const at = list.findIndex((s) => s.id === id);
+  // The course plan for this lesson, matched by order (Vu, 17 Dec 2026).
+  const plan = access.course ? courseSessions(access.course) : [];
+  const planned = plan.length && at >= 0 ? (plan[at] ?? null) : null;
   const prev = at > 0 ? list[at - 1] : null;
   const next = at >= 0 && at < list.length - 1 ? list[at + 1] : null;
   const until = next
@@ -256,6 +261,10 @@ export default async function LessonPage({
             )}
           </div>
         </section>
+
+        {access.course && plan.length > 0 && at >= 0 && (
+          <CourseSessionCard level={access.course} session={planned} total={plan.length} lessonNo={at + 1} teacher={teacher} />
+        )}
 
         <div className="grid gap-6 lg:grid-cols-[3fr_2fr]">
           <div className="space-y-6">

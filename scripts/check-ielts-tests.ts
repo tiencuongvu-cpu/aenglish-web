@@ -1,7 +1,7 @@
 /**
  * Checks every Reading and Listening test: questions 1–40 with no gaps, valid answer letters,
  * every quote really in the passage or script, gap answers within the word limit, and a full
- * marking run (all answers right = 40, band 9). Run: npx jiti scripts/check-ielts-tests.ts
+ * marking run (all answers right = 40, band 9), and Reading passages at real exam length. Run: npx jiti scripts/check-ielts-tests.ts
  */
 import { LISTENING_TESTS, READING_TESTS } from "../src/lib/ielts-tests/index";
 import { keyOf, markTest, norm, sectionsOf } from "../src/lib/ielts-tests/marking";
@@ -66,6 +66,13 @@ for (const t of [...READING_TESTS, ...LISTENING_TESTS]) {
   for (const k of key.filter((k) => k.type === "multi")) {
     const set = key.filter((x) => x.set === k.set);
     all[k.n] = k.setAnswers![set.indexOf(k)] ?? "";
+  }
+  // Real Academic IELTS length: three passages of about 650–950 words, roughly 2,150–2,750 in all.
+  if (t.skill === "reading") {
+    const lens = t.passages.map((ps) => ps.paragraphs.map((x) => x.text).join(" ").trim().split(/\s+/).length);
+    lens.forEach((n, i) => n < 640 && p(`passage ${i + 1} has only ${n} words (real tests: about 650–950)`));
+    const total = lens.reduce((x, y) => x + y, 0);
+    if (total < 2050) p(`only ${total} words in all (real tests: about 2,150–2,750)`);
   }
   const r = markTest(t, all);
   if (r.score !== 40 || r.band !== 9) p(`full marks gives ${r.score}/40, band ${r.band}`);

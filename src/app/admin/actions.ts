@@ -195,7 +195,9 @@ export async function setClassCourse(classId: string, formData: FormData) {
   const supabase = await adminClient();
   const v = String(formData.get("course") ?? "").toUpperCase();
   const course = COURSE_LEVELS.includes(v) ? v : null;
-  const { error } = await supabase.from("classes").update({ course }).eq("id", classId);
+  // Saving the course also answers a teacher's pick (update 029); no course = "Other class" (course_request NONE).
+  let { error } = await supabase.from("classes").update({ course, course_request: course ? null : "NONE" }).eq("id", classId);
+  if (error && /course_request/.test(error.message)) ({ error } = await supabase.from("classes").update({ course }).eq("id", classId));
   if (error) throw new Error(/course/.test(error.message) ? "The site needs database update 021 before a class can have a course." : error.message);
   revalidatePath("/admin/classes");
   revalidatePath(`/teacher/classes/${classId}`);

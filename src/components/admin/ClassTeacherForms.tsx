@@ -1,4 +1,5 @@
 "use client";
+import ClassCourseFields from "@/components/course/ClassCourseFields";
 import { stateLabel, useFormAction } from "@/lib/use-action";
 
 
@@ -21,14 +22,7 @@ export function CreateClassForTeacher({ action, teachers }: { action: Action; te
         <label className="label" htmlFor="nc-name">Class name</label>
         <input className="input" id="nc-name" name="name" required placeholder="e.g. W502 IELTS Writing" />
       </div>
-      <div>
-        <label className="label" htmlFor="nc-level">Level</label>
-        <select className="input" id="nc-level" name="level" defaultValue="B1">
-          {LEVELS.map((l) => (
-            <option key={l}>{l}</option>
-          ))}
-        </select>
-      </div>
+      <ClassCourseFields levels={LEVELS} idPrefix="nc" />
       <div>
         <label className="label" htmlFor="nc-teacher">Main teacher</label>
         <select className="input" id="nc-teacher" name="teacher_id" required defaultValue="">

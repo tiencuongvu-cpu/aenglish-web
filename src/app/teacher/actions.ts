@@ -6,6 +6,7 @@ import { redirect } from "next/navigation";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { loginToEmail } from "@/lib/auth";
 import { cleanEmail, MIGRATION_HINT, missingColumn } from "@/lib/contact-email";
+import { OTHER_CLASS, readCourseChoice } from "@/lib/class-course";
 import { canManage, classRole } from "@/lib/class-access";
 
 /** Every teacher action starts here: signed in, teacher or admin, approved. */
@@ -38,6 +39,7 @@ async function ownsStudent(supabase: Awaited<ReturnType<typeof createClient>>, c
   return !!data && role === "student";
 }
 
+const LEVELS_ALL = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
@@ -52,13 +54,17 @@ export async function createClass(formData: FormData) {
     const { data: me } = await supabase.from("profiles").select("can_create_classes").eq("id", userId).maybeSingle();
     if (me && me.can_create_classes === false) return;
   }
-  await supabase.from("classes").insert({
-    teacher_id: userId,
-    name,
-    level: str(formData, "level") || "B1",
-    description: str(formData, "description"),
-  });
+  // Every class picks its course (Vu, 17 Dec 2026). The admin sets it at once; a teacher's pick waits for the
+  // admin to confirm it (update 029), because the course decides what students open and pay.
+  const pick = readCourseChoice(formData, LEVELS_ALL);
+  const base = { teacher_id: userId, name, level: pick.level, description: str(formData, "description") };
+  // "Other class" opens no paid course, so it needs no confirming (course_request NONE).
+  const row: Record<string, string> = isAdmin && pick.course ? { ...base, course: pick.course } : { ...base, course_request: pick.course ?? OTHER_CLASS };
+  const { error } = await supabase.from("classes").insert(row);
+  // Before update 029 the request column is missing: create the class without it.
+  if (error && /course_request/.test(error.message)) await supabase.from("classes").insert(base);
   revalidatePath("/teacher");
+  revalidatePath("/admin/classes");
 }
 
 export async function deleteClass(classId: string) {

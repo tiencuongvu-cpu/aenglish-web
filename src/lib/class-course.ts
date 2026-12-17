@@ -1,0 +1,25 @@
+/**
+ * Every class teaches one of the nine courses (Vu, 17 Dec 2026), or is marked "Other class" (extra practice,
+ * no paid course). The course decides what the class's students may open, so only the admin sets it
+ * (update 021); a teacher's pick waits in classes.course_request until the admin confirms it (update 029).
+ */
+export const COURSE_CODES = ["A1", "A2", "B1", "B2", "C1", "C2", "I5", "I7", "I8"] as const;
+export type CourseCode = (typeof COURSE_CODES)[number];
+export const OTHER_CLASS = "NONE";
+
+export const isCourseCode = (v: unknown): v is CourseCode => typeof v === "string" && (COURSE_CODES as readonly string[]).includes(v);
+
+/** The CEFR level a course's class shows (IELTS Band 5–7 = B2, Band 7–8 = C1, Band 8+ = C2). */
+const IELTS_LEVEL: Record<string, string> = { I5: "B2", I7: "C1", I8: "C2" };
+export const classLevelFor = (course: CourseCode) => IELTS_LEVEL[course] ?? course;
+
+/** Reads the create-class form: the course (or "Other class") and the class's CEFR level. */
+export function readCourseChoice(formData: FormData, fallbackLevels: readonly string[]) {
+  const pick = String(formData.get("course") ?? "").toUpperCase();
+  if (isCourseCode(pick)) return { course: pick as CourseCode, other: false, level: classLevelFor(pick) };
+  const lv = String(formData.get("level") ?? "").toUpperCase();
+  return { course: null, other: pick === OTHER_CLASS, level: fallbackLevels.includes(lv) ? lv : "B1" };
+}
+
+/** Orders course codes the way the catalogue does (A1 … C2, then IELTS). */
+export const byCourseOrder = (a: string, b: string) => COURSE_CODES.indexOf(a as CourseCode) - COURSE_CODES.indexOf(b as CourseCode);

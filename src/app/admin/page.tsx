@@ -41,10 +41,14 @@ export default async function AdminHome() {
   const [report, fees, { data: courseRows }, { data: activeIds }] = await Promise.all([
     schoolReport(supabase),
     loadFees(supabase),
-    supabase.from("classes").select("id, course"),
+    supabase.from("classes").select("id, course, course_request").then((r) => (r.error ? supabase.from("classes").select("id, course") : r)),
     supabase.from("profiles").select("id").eq("role", "student").eq("status", "active").eq("is_test", false),
   ]);
-  const courseOf = new Map(((courseRows ?? []) as { id: string; course?: string | null }[]).map((c) => [c.id, c.course ?? null]));
+  const courseList = (courseRows ?? []) as { id: string; course?: string | null; course_request?: string | null }[];
+  const courseOf = new Map(courseList.map((c) => [c.id, c.course ?? null]));
+  // Update 029: "Other class" is settled (no course on purpose); a teacher's course pick waits for the admin.
+  const settledOther = new Set(courseList.filter((c) => !c.course && c.course_request === "NONE").map((c) => c.id));
+  const coursePicks = courseList.filter((c) => !c.course && c.course_request && c.course_request !== "NONE").length;
   const ids = ((activeIds ?? []) as { id: string }[]).map((r) => r.id);
   const study = await loadStudyStats(supabase, ids);
   const studiedWeek = ids.filter((id) => study.get(id)?.weekDays.some(Boolean)).length;
@@ -60,7 +64,7 @@ export default async function AdminHome() {
   const handed = report.classes.reduce((t, c) => t + c.handedDue, 0);
   const expected = report.classes.reduce((t, c) => t + c.expected, 0);
   const toMark = report.classes.reduce((t, c) => t + c.toMark, 0);
-  const noCourse = report.classes.filter((c) => !courseOf.get(c.id)).length;
+  const noCourse = report.classes.filter((c) => !courseOf.get(c.id) && !settledOther.has(c.id)).length - coursePicks;
 
   // One list of everything that waits on the admin, most urgent first; empty lines are left out.
   const todo: [number, string, string, string][] = [
@@ -72,7 +76,8 @@ export default async function AdminHome() {
     [toMark, "hand-in waiting for marking", "See classes", "/admin/report"],
     [drafts?.length ?? 0, "draft to review", "Open drafts", "/admin/posts?status=draft"],
     [msgs?.length ?? 0, "new message", "Open inbox", "/admin/messages"],
-    [noCourse, "class with no course set", "Set course", "/admin/classes"],
+    [coursePicks, "teacher's course choice to confirm", "Confirm", "/admin/classes"],
+    [Math.max(0, noCourse), "class with no course set", "Set course", "/admin/classes"],
   ];
   const todoNow = todo.filter(([n]) => n > 0);
 

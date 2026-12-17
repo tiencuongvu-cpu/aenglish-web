@@ -14,6 +14,7 @@ const GUIDES: Record<GuideRole, { title: string; intro: string; steps: Step[] }>
     intro: "Your dashboard has four parts: Today (tasks, homework and fees), Practice, Progress and My work.",
     steps: [
       { title: "Do your teacher's tasks first", text: "Tasks from your teacher are at the top of this page, with their deadlines. Open one, do it and hand it in before the deadline.", href: "#tasks", link: "See my tasks" },
+      { title: "Open your course", text: "My courses shows each course you study through your classes, with units done and today's homework. In more than one course? Everything is shown together; tap a course name to see only that course.", href: "#my-courses", link: "My courses" },
       { title: "Read your feedback", text: "Every piece of work you hand in, with its score and your teacher's or the AI examiner's comments, is saved in My work. Open it any time to learn from your mistakes.", href: "/student/work", link: "My work" },
       { title: "Practise IELTS Writing and Speaking", text: "Learn each task in free IELTS practice, then write or speak your answer and get a band score with clear steps to Band 9 in about a minute.", href: "/ielts", link: "IELTS practice" },
       { title: "Take Reading and Listening tests", text: "Full Academic tests with instant scores and an explanation for every answer. When you are ready, try a full mock test of all four skills.", href: "/tests", link: "IELTS tests" },
@@ -27,6 +28,7 @@ const GUIDES: Record<GuideRole, { title: string; intro: string; steps: Step[] }>
     intro: "You manage the classes you are given. Here is the usual week.",
     steps: [
       { title: "Open a class", text: "Each class card below opens the class page: students, the join code, tasks, timetable and results.", href: "#classes", link: "My classes" },
+      { title: "Create a class for a course", text: "When you create a class, pick its course: one of the six Core English courses (A1 to C2), one of the three Academic IELTS courses, or Other class for extra practice. The school confirms the course, then every student you add opens exactly that course." },
       { title: "Add students", text: "Give students the class join code, or create accounts with a username for them on the class page." },
       { title: "Set tasks with a deadline", text: "On the class page, set a lesson, an upload task or an IELTS Writing or Speaking question. Students see it at the top of their dashboard and get an email." },
       { title: "Mark and give feedback", text: "IELTS tasks are marked by the AI examiner straight away. Open a student's work to add your own comments, highlight their essay and honour great work in the Hall of Fame." },
@@ -41,7 +43,7 @@ const GUIDES: Record<GuideRole, { title: string; intro: string; steps: Step[] }>
     intro: "The menu on the left has everything. These are the jobs that matter most each week.",
     steps: [
       { title: "Approve new people", text: "New students and teachers wait in People until you approve them, put students in a class and set teachers' classes.", href: "/admin/people", link: "People" },
-      { title: "Run the classes", text: "Create classes, give them teachers, and see every class at a glance in the class report.", href: "/admin/classes", link: "Classes" },
+      { title: "Run the classes", text: "Create classes for one of the nine courses (or Other class), give them teachers, and confirm the course a teacher chose for a new class. Students open exactly their class's course.", href: "/admin/classes", link: "Classes" },
       { title: "Publish lessons", text: "Check teachers' drafts and publish them, or make a new lesson with AI. Nothing is published without you.", href: "/admin/posts", link: "Posts & lessons" },
       { title: "Watch progress", text: "Student progress shows who is studying and who is falling behind.", href: "/admin/progress", link: "Student progress" },
       { title: "Follow fees, revenue and teacher pay", text: "Fees shows money received by month and quarter, what is still owed and overdue by class, teacher and student, early-bird and points discounts, and teacher pay (set each class's teacher share, then record what you paid). AI reminder drafts and a CSV download for Excel too.", href: "/admin/fees", link: "Fees" },
@@ -54,6 +56,7 @@ const GUIDES: Record<GuideRole, { title: string; intro: string; steps: Step[] }>
     intro: "This private page shows how your child is studying at Aenglish. It updates by itself.",
     steps: [
       { title: "Study this week", text: "How many days your child studied and how close they are to the weekly goal." },
+      { title: "Courses", text: "The top of the page names each class and the course your child studies in it." },
       { title: "Tasks and scores", text: "The teacher's tasks, whether they were handed in on time, and the scores." },
       { title: "Teacher's notes", text: "Praise and advice from the teacher. Talk about them with your child; small praise at home helps a lot." },
       { title: "Fees", text: "If a fee is due, this page shows how much, by when, and how to pay." },

@@ -7,7 +7,7 @@ export default function ClassCoursePicker({ action, course, compact = false }: {
     <ActionForm action={action} className="flex flex-wrap items-center gap-2" id={compact ? undefined : "class-course"}>
       <label className={compact ? "sr-only" : "text-sm font-bold"} htmlFor={`course-${compact ? "c" : "p"}`}>Course this class studies</label>
       <select id={`course-${compact ? "c" : "p"}`} name="course" defaultValue={course ?? ""} className="input min-h-9 w-auto py-1 text-sm">
-        <option value="">No course yet</option>
+        <option value="">Other class (no course)</option>
         {COURSES.map((c) => (
           <option key={c.level} value={c.level}>{c.name}</option>
         ))}

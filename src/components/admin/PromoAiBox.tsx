@@ -10,8 +10,20 @@ import { useBusy } from "@/lib/use-action";
  * yellow words, text, three points, button). "Use this" puts it in the form below; nothing is
  * saved or shown on the website until the admin presses Save.
  */
-export default function PromoAiBox({ current, onUse }: { current: string; onUse: (d: PromoDraft) => void }) {
-  const [brief, setBrief] = useState("");
+export default function PromoAiBox({
+  current,
+  onUse,
+  initialBrief = "",
+  useLabel = "Use this",
+  useNote,
+}: {
+  current: string;
+  onUse: (d: PromoDraft) => void | Promise<void>;
+  initialBrief?: string;
+  useLabel?: string;
+  useNote?: string;
+}) {
+  const [brief, setBrief] = useState(initialBrief);
   const [draft, setDraft] = useState<PromoDraft | null>(null);
   const [msg, setMsg] = useState("");
   const [pending, start] = useBusy();
@@ -53,10 +65,22 @@ export default function PromoAiBox({ current, onUse }: { current: string; onUse:
           <ul className="mt-2 list-disc pl-5">{draft.points.map((p) => <li key={p}>{p}</li>)}</ul>
           <p className="mt-2"><span className="rounded-lg bg-tang-400 px-2 py-1 font-bold">{draft.ctaLabel} →</span></p>
           <div className="mt-3 flex gap-2">
-            <button type="button" className="btn" onClick={() => { onUse(draft); setDraft(null); setMsg(""); }}>Use this</button>
+            <button
+              type="button"
+              className="btn"
+              disabled={pending}
+              onClick={() =>
+                start(async () => {
+                  await onUse(draft);
+                  setDraft(null);
+                })
+              }
+            >
+              {useLabel}
+            </button>
             <button type="button" className="btn-soft" onClick={() => setDraft(null)}>No thanks</button>
           </div>
-          <p className="mt-2 text-xs text-mute">“Use this” fills the boxes below and the preview. Press <b>Save this section</b> to put it on the website.</p>
+          <p className="mt-2 text-xs text-mute">{useNote ?? <>“Use this” fills the boxes below and the preview. Press <b>Save this section</b> to put it on the website.</>}</p>
         </div>
       )}
     </div>

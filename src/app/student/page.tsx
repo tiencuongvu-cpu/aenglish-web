@@ -36,6 +36,7 @@ import PointsBoard from "@/components/points/PointsBoard";
 import { loadFees } from "@/lib/fees-data";
 import { loadBoard, loadPoints } from "@/lib/points-data";
 import { getSettings } from "@/lib/content/settings";
+import { getPricing } from "@/lib/course/pricing-server";
 import { courseOfLevel } from "@/lib/course/catalogue";
 import { CourseNudge, NewForYou, newLessons } from "@/components/student/NewForYou";
 import PickedForYou from "@/components/student/PickedForYou";
@@ -183,6 +184,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   const courseLevel = coursesStarted(lessons)[0] ?? (myLevel && ["A1", "A2", "B1", "B2", "C1", "C2"].includes(myLevel) ? myLevel : null);
   const suggested = (myLevel && fresh.find((p) => levelsCovered(p.level).includes(myLevel))) || fresh[0] || lesson || null;
   // Free lessons not finished yet ("New for you"); each counts for points once, because lesson_results has one row per lesson.
+  const pricing = await getPricing();
   const forYou = newLessons(news, lessons, myLevel);
   const lessonsFinished = lessons.filter((l) => l.all_parts > 0 && l.done_parts >= l.all_parts).length;
   const todayBadge = todo.length + (classes.length ? 0 : forYou.newCount);
@@ -431,7 +433,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 </div>
               </div>
             </section>
-            {!classes.length && <CourseNudge level={myLevel} lessonsDone={lessonsFinished} checked={!!levelCheck} />}
+            {!classes.length && <CourseNudge level={myLevel} lessonsDone={lessonsFinished} checked={!!levelCheck} pricing={pricing} />}
           </div>
         )}
 

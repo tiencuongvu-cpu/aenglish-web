@@ -80,7 +80,7 @@ export const FAQ = [
   },
   {
     q: "What is free, and what costs money?",
-    a: "Free for everyone: the weekly lessons, the IELTS lessons, the level check and the word game. A free account saves your progress and earns Aenglish points, and once we approve it you also get our books, the practice and mock tests, and AI marking for Writing and Speaking. Courses with a teacher cost 3,000,000đ (Core English A1–C2) or 6,000,000đ (Academic IELTS) per course. Register by 31 December 2026 for 30% off, and use your Aenglish points for up to 20% more.",
+    a: "Free for everyone: the weekly lessons, the IELTS lessons, the level check and the word game. A free account saves your progress and earns Aenglish points, and once we approve it you also get our books, the practice and mock tests, and AI marking for Writing and Speaking. Courses with a teacher cost {core} (Core English A1–C2) or {ielts} (Academic IELTS) per course.{offer}{points}",
   },
   {
     q: "Can I study online?",

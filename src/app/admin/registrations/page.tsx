@@ -2,7 +2,8 @@ import Link from "next/link";
 import ActionForm from "@/components/ActionForm";
 import PlaceRegistration from "@/components/admin/PlaceRegistration";
 import { requireRole } from "@/lib/auth";
-import { OFFER, vnd } from "@/lib/course/catalogue";
+import { vnd } from "@/lib/course/catalogue";
+import { getPricing } from "@/lib/course/pricing-server";
 import { relTime } from "@/lib/format";
 import { isRegistration, REG_STATUS_LABEL, registrationPrice, type RegStatus } from "@/lib/registrations";
 import { setRegistrationStatus } from "../registration-actions";
@@ -23,6 +24,7 @@ const dueDefault = () => new Date(Date.now() + 7 * 3600_000 + 7 * 24 * 3600_000)
 
 export default async function Registrations() {
   const { supabase } = await requireRole("admin");
+  const pricing = await getPricing();
   const full = await supabase.from("messages").select("id, name, email, phone, topic, body, created_at, handled, details, status, placed_class, placed_student, fee_id, placed_at").eq("topic", "course").order("created_at", { ascending: false }).limit(300);
   const ready = !full.error;
   const rows = ready ? full.data : (await supabase.from("messages").select("id, name, email, phone, topic, body, created_at, handled, details").eq("topic", "course").order("created_at", { ascending: false }).limit(300)).data;
@@ -57,7 +59,7 @@ export default async function Registrations() {
       <ul className="space-y-4">
         {regs.map((r) => {
           const d = (r.details ?? {}) as Record<string, string | number | undefined>;
-          const price = registrationPrice(r.details, r.created_at);
+          const price = registrationPrice(r.details, r.created_at, pricing);
           const level = price.course?.level;
           const fitClasses = classes.filter((c) => !c.course || c.course === level).map((c) => ({ id: c.id, name: c.name, join_code: c.join_code, fits: !!level && c.course === level }));
           const placedIn = classes.find((c) => c.id === r.placed_class);
@@ -78,7 +80,7 @@ export default async function Registrations() {
               </div>
               <dl className="grid gap-x-4 gap-y-1 text-sm sm:grid-cols-2">
                 <div><dt className="inline font-bold">Course: </dt><dd className="inline">{price.course?.name ?? String(d.courseName ?? d.course ?? "—")}</dd></div>
-                <div><dt className="inline font-bold">Price: </dt><dd className="inline">{price.early ? <><s className="text-mute">{vnd(price.list)}</s> {vnd(price.amount)} ({OFFER.pct}% early-bird)</> : vnd(price.list)}</dd></div>
+                <div><dt className="inline font-bold">Price: </dt><dd className="inline">{price.early ? <><s className="text-mute">{vnd(price.list)}</s> {vnd(price.amount)} ({price.pct}% early-bird)</> : vnd(price.list)}</dd></div>
                 {d.age && <div><dt className="inline font-bold">Age: </dt><dd className="inline">{String(d.age)}</dd></div>}
                 {d.level && <div><dt className="inline font-bold">Level now: </dt><dd className="inline">{String(d.level)}</dd></div>}
                 {d.times && <div className="sm:col-span-2"><dt className="inline font-bold">Best times: </dt><dd className="inline">{String(d.times)}</dd></div>}
@@ -96,7 +98,7 @@ export default async function Registrations() {
                   classes={fitClasses}
                   matches={matches.get(r.id) ?? []}
                   due={due}
-                  priceLine={`Bill: ${vnd(price.amount)}${price.early ? ` (${vnd(price.list)} less ${OFFER.pct}%)` : ""}.`}
+                  priceLine={`Bill: ${vnd(price.amount)}${price.early ? ` (${vnd(price.list)} less ${price.pct}%)` : ""}.`}
                 />
               ) : null}
 

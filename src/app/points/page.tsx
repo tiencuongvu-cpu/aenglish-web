@@ -5,7 +5,9 @@ import PointsBoard from "@/components/points/PointsBoard";
 import PointsCard from "@/components/points/PointsCard";
 import BoardToggle from "@/components/points/BoardToggle";
 import { getSessionProfile, isMember } from "@/lib/auth";
-import { EARLY_BIRD, EXAMPLE_PRICES, MAX_AWARD, MAX_PERCENT, POINTS_PER_PERCENT, RULES, priceExample } from "@/lib/points";
+import { examplePrices, MAX_AWARD, POINTS_PER_PERCENT, RULES, priceExample } from "@/lib/points";
+import { offerLabel, offerOpen } from "@/lib/course/pricing";
+import { getPricing } from "@/lib/course/pricing-server";
 import { loadBoard, loadPoints } from "@/lib/points-data";
 import { vnd } from "@/lib/fees";
 
@@ -24,6 +26,9 @@ export default async function PointsPage({ searchParams }: { searchParams: Promi
   const { supabase, profile } = await getSessionProfile();
   const member = !!profile && isMember(profile);
   const student = member && profile!.role === "student";
+  const pricing = await getPricing();
+  const MAX_PERCENT = pricing.pointsMax;
+  const early = offerOpen(pricing) ? pricing.offer.pct : 0;
   const [mine, board, shown] = await Promise.all([
     student ? loadPoints(supabase) : Promise.resolve(null),
     member ? loadBoard(supabase, range, 20) : Promise.resolve(null),
@@ -40,7 +45,7 @@ export default async function PointsPage({ searchParams }: { searchParams: Promi
             <h1 className="section-title mt-3">Study well, pay less</h1>
             <p className="mt-4 text-lg text-ink-2">
               Every study day, finished lesson, practice essay, test and homework task earns points. Turn them into money off your next course:
-              <strong> {POINTS_PER_PERCENT} points = 1% off, up to {MAX_PERCENT}%</strong>, on top of the early-bird offer.
+              <strong> {POINTS_PER_PERCENT} points = 1% off, up to {MAX_PERCENT}%</strong>{early ? ", on top of the early-bird offer" : ""}.
             </p>
           </header>
 
@@ -76,8 +81,8 @@ export default async function PointsPage({ searchParams }: { searchParams: Promi
           <section className="space-y-4">
             <h2 className="h2">How points turn into money off</h2>
             <ol className="card list-decimal space-y-2 pl-8 text-ink-2">
-              <li>Every {POINTS_PER_PERCENT} points gives 1% off the course price. 2,000 points or more gives the top {MAX_PERCENT}%.</li>
-              <li>The early-bird offer comes first: register by {EARLY_BIRD.label} for {EARLY_BIRD.percent}% off. Points come on top, worked out on the full price.</li>
+              <li>Every {POINTS_PER_PERCENT} points gives 1% off the course price. {(MAX_PERCENT * POINTS_PER_PERCENT).toLocaleString("en-US")} points or more gives the top {MAX_PERCENT}%.</li>
+              {early > 0 && <li>The early-bird offer comes first: register by {offerLabel(pricing)} for {early}% off. Points come on top, worked out on the full price.</li>}
               <li>Use your points on a course bill before you pay it. The points you use are taken off your balance, and you keep earning new ones.</li>
             </ol>
             <div className="card overflow-x-auto">
@@ -86,19 +91,19 @@ export default async function PointsPage({ searchParams }: { searchParams: Promi
                   <tr className="text-left text-mute">
                     <th className="py-2 pr-3">Course</th>
                     <th className="pr-3">Full price</th>
-                    <th className="pr-3">Early-bird −{EARLY_BIRD.percent}%</th>
+                    {early > 0 && <th className="pr-3">Early-bird −{early}%</th>}
                     <th className="pr-3">Points −{MAX_PERCENT}%</th>
                     <th className="pr-3">You pay (best case)</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-line">
-                  {EXAMPLE_PRICES.map((p) => {
-                    const e = priceExample(p.list, EARLY_BIRD.percent);
+                  {examplePrices(pricing).map((p) => {
+                    const e = priceExample(p.list, early, MAX_PERCENT);
                     return (
                       <tr key={p.name}>
                         <td className="py-2 pr-3 font-semibold">{p.name}</td>
                         <td className="pr-3 whitespace-nowrap">{vnd(e.list)}</td>
-                        <td className="pr-3 whitespace-nowrap">−{vnd(e.early)}</td>
+                        {early > 0 && <td className="pr-3 whitespace-nowrap">−{vnd(e.early)}</td>}
                         <td className="pr-3 whitespace-nowrap">−{vnd(e.points)}</td>
                         <td className="pr-3 whitespace-nowrap font-bold text-lime-700">{vnd(e.best)}</td>
                       </tr>

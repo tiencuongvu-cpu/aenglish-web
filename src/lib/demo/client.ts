@@ -629,6 +629,7 @@ export function createDemoClient(uid: string | null) {
         if (me) me.points_board = !!args?.show;
         return { data: null, error: null };
       }
+      if (name === "points_cap") return { data: demoPointsCap(data), error: null };
       if (name === "redeem_points") {
         const bill = (data.fee_records ?? []).find((f) => f.id === args?.fid);
         const fail = (message: string) => ({ data: null, error: { message } });
@@ -638,7 +639,9 @@ export function createDemoClient(uid: string | null) {
         const ledger = (data.points_ledger ??= []);
         if (ledger.some((l) => l.fee_id === bill.id && l.kind === "redeem")) return fail("Points have already been used on this bill.");
         const bal = computePoints(String(uid), data).filter((r) => r.rule !== "award").reduce((a, r) => a + r.points, 0) + ledger.filter((l) => l.student_id === uid).reduce((a, l) => a + Number(l.points), 0);
-        const pct = percentFor(bal);
+        const cap = demoPointsCap(data);
+        if (cap < 1) return fail("Points discounts are paused at the moment.");
+        const pct = percentFor(bal, cap);
         if (pct < 1) return fail("You need at least 100 points to get 1% off.");
         const base = Number(bill.list_price ?? Number(bill.amount) + Number(bill.discount ?? 0));
         const off = Math.min(Number(bill.amount), Math.round((base * pct) / 100));
@@ -704,4 +707,11 @@ export function createDemoClient(uid: string | null) {
       }),
     },
   };
+}
+
+/** Like public.points_cap(): the admin's points limit from Admin > Prices (0–50), else 20. */
+function demoPointsCap(data: Record<string, Row[]>): number {
+  const row = (data.site_settings ?? []).find((r) => r.key === "pricing");
+  const v = String((row?.value as { pointsMax?: unknown } | undefined)?.pointsMax ?? "");
+  return /^[0-9]{1,2}$/.test(v) ? Math.min(50, Number(v)) : 20;
 }

@@ -7,9 +7,11 @@ import { LEARN, LEARN_SKILLS, SKILL_NAME } from "@/lib/ielts-learn";
 import type { LearnSkill } from "@/lib/ielts-learn/types";
 import { readyMocks, testCounts } from "@/lib/ielts-tests/ready";
 import { TASK1, TASK2 } from "@/lib/writing";
-import { PRICE, offerPrice, offerOpen, OFFER, vnd } from "@/lib/course/catalogue";
+import { vnd } from "@/lib/course/catalogue";
+import { offerLabel, offerOpen, offerPrice } from "@/lib/course/pricing";
+import { getPricing } from "@/lib/course/pricing-server";
 
-// Re-render every 10 minutes so the early-bird price disappears on time after 31 December.
+// Re-render every 10 minutes so the offer price disappears on time when the offer ends.
 export const revalidate = 600;
 
 export const metadata = {
@@ -19,7 +21,8 @@ export const metadata = {
 
 const ICON: Record<LearnSkill, string> = { listening: "🎧", reading: "📖", writing: "✍️", speaking: "🎤" };
 
-export default function IeltsCentre() {
+export default async function IeltsCentre() {
+  const pricing = await getPricing();
   const c = testCounts();
   const mocks = readyMocks().length;
   const TEST: Record<LearnSkill, { href: string; label: string; note: string }> = {
@@ -67,8 +70,8 @@ export default function IeltsCentre() {
               <Tag kind="enrol" />
               <p className="mt-2 font-extrabold">Academic IELTS courses</p>
               <p className="mt-1 text-sm text-ink-2">
-                A teacher, a class, a timetable, homework, progress reports and a certificate. {vnd(PRICE.ielts)} a course
-                {offerOpen() ? ` (${vnd(offerPrice(PRICE.ielts))} if you register by ${OFFER.label})` : ""}.{" "}
+                A teacher, a class, a timetable, homework, progress reports and a certificate. {vnd(pricing.ielts)} a course
+                {offerOpen(pricing) ? ` (${vnd(offerPrice(pricing.ielts, pricing))} if you register by ${offerLabel(pricing)})` : ""}.{" "}
                 <Link href="/courses#ielts" className="font-bold text-brand-600 underline">See the IELTS courses</Link>
               </p>
             </div>

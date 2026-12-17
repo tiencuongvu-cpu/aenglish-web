@@ -9,7 +9,9 @@ import { DEMO } from "@/lib/demo/mode";
 import { approvalEmail, mailReady, sendMail } from "@/lib/mail";
 import { createAdminClient } from "@/lib/supabase/server";
 import { allowForm, HOUR } from "@/lib/ops/rate-limit";
-import { courseBySlug, OFFER, offerOpen, offerPrice, vnd } from "@/lib/course/catalogue";
+import { courseBySlug, vnd } from "@/lib/course/catalogue";
+import { listPrice, offerLabel, offerOpen, offerPrice } from "@/lib/course/pricing";
+import { getPricing } from "@/lib/course/pricing-server";
 
 export type RegisterState = { error?: string; ok?: string } | undefined;
 
@@ -36,11 +38,13 @@ export async function registerCourse(_prev: RegisterState, formData: FormData): 
   if (!times) return { error: "Tell us which days and times suit you for classes." };
   if (forChild && !learner) return { error: "Please write your child's name." };
 
-  const offer = offerOpen();
+  const pricing = await getPricing();
+  const list = listPrice(course, pricing);
+  const offer = offerOpen(pricing);
   const lines = [
     `Course registration: ${course.name}`,
     `Student: ${forChild ? `${learner}${age ? ` (age ${age})` : ""}, child of ${name}` : name}`,
-    `Price: ${vnd(course.price)}${offer ? `; spring offer (registered by ${OFFER.label}): ${vnd(offerPrice(course.price))}` : ""}`,
+    `Price: ${vnd(list)}${offer ? `; ${pricing.offer.name.toLowerCase()} (registered by ${offerLabel(pricing)}): ${vnd(offerPrice(list, pricing))}` : ""}`,
     ...(level ? [`Level now: ${level}`] : []),
     `Free times for classes: ${times}`,
     ...(phone ? [`Phone: ${phone}`] : []),
@@ -58,7 +62,7 @@ export async function registerCourse(_prev: RegisterState, formData: FormData): 
     topic: "course",
     body,
     phone: phone || null,
-    details: { kind: "course-registration", course: course.slug, courseName: course.name, price: course.price, offer: offer ? OFFER.pct : 0, learner: learner || null, age: age || null, level: level || null, times, registeredAt: new Date().toISOString() },
+    details: { kind: "course-registration", course: course.slug, courseName: course.name, price: list, offer: offer ? pricing.offer.pct : 0, learner: learner || null, age: age || null, level: level || null, times, registeredAt: new Date().toISOString() },
   });
   if (error) {
     const again = await supabase.from("messages").insert({ name, email, topic: "course", body: `[Course registration]\n${body}` });

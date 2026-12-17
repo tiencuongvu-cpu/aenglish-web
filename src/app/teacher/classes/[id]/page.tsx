@@ -39,6 +39,8 @@ import ActionForm from "@/components/ActionForm";
 import CoursePlanForm from "@/components/course/CoursePlanForm";
 import { courseHomework } from "../../course-plan-actions";
 import { COURSES, courseOfLevel, learnHref } from "@/lib/course/catalogue";
+import { getPricing } from "@/lib/course/pricing-server";
+import { offerOpen } from "@/lib/course/pricing";
 import ClassCoursePicker from "@/components/admin/ClassCoursePicker";
 import { setClassCourse } from "@/app/admin/actions";
 
@@ -80,6 +82,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   // Then everything that needs the student list, together.
   // Emails are read with the service role, only after the class check above (notFound for other classes).
   const feesP = manage ? loadFees(supabase, { classIds: [id] }) : Promise.resolve(null);
+  const pricing = await getPricing();
   const [{ data: writingRows }, { data: speakingRows }, pulse, picker, workOptions, emailInfo] = await Promise.all([
     ids.length
       ? supabase.from("writing_attempts").select("id, user_id, task, prompt_id, overall, engine, created_at").in("user_id", ids).order("created_at", { ascending: false }).limit(200)
@@ -387,6 +390,10 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                 discounts={fees.discounts}
                 manage={manage}
                 isAdmin={profile.role === "admin"}
+                presets={[
+                  { label: `Core English course: ${pricing.core.toLocaleString("en-US")} đ`, amount: pricing.core, earlyPercent: offerOpen(pricing) ? pricing.offer.pct : 0, earlyUntil: pricing.offer.ends },
+                  { label: `Academic IELTS course: ${pricing.ielts.toLocaleString("en-US")} đ`, amount: pricing.ielts, earlyPercent: offerOpen(pricing) ? pricing.offer.pct : 0, earlyUntil: pricing.offer.ends },
+                ]}
               />
             ) : (
               <p className="rounded-2xl bg-butter-100 p-4 text-sm font-semibold">Fee tracking is ready but not switched on yet: it needs database update 017.</p>

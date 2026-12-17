@@ -5,7 +5,7 @@ import BookPromo from "@/components/BookPromo";
 import PromoBanner from "@/components/PromoBanner";
 import HomeTV from "@/components/tv/HomeTV";
 import { parseVideos } from "@/lib/tv/videos";
-import { OFFER } from "@/lib/course/catalogue";
+import { fillPrices, offerEndsAt, offerOpen } from "@/lib/course/pricing";
 import { testCounts } from "@/lib/ielts-tests/ready";
 import { TASK1, TASK2 } from "@/lib/writing";
 import { PART1, PART2 } from "@/lib/speaking";
@@ -80,7 +80,7 @@ export default async function Home() {
   return (
     <>
       <SiteHeader />
-      {settings.tv.enabled && <HomeTV videos={parseVideos(settings.tv.videos)} offerEnds={OFFER.ends} autoplay={settings.tv.autoplay} />}
+      {settings.tv.enabled && <HomeTV videos={parseVideos(settings.tv.videos)} offerEnds={offerOpen(settings.pricing) ? offerEndsAt(settings.pricing) : "2000-01-01T00:00:00Z"} autoplay={settings.tv.autoplay} />}
       {promoLive(settings.promo) && (
         <PromoBanner promo={settings.promo} stats={testCounts()} />
       )}
@@ -582,7 +582,7 @@ export default async function Home() {
                     {f.q}
                     <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-line bg-white text-lg transition group-open:rotate-45" aria-hidden="true">+</span>
                   </summary>
-                  <p className="mt-3 leading-7 text-ink-2">{f.a}</p>
+                  <p className="mt-3 leading-7 text-ink-2">{fillPrices(f.a, settings.pricing)}</p>
                 </details>
               ))}
             </div>

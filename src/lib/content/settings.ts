@@ -4,6 +4,7 @@
  */
 import { cache } from "react";
 import { getSettingRows } from "./cache";
+import { DEFAULT_PRICING, normalizePricing, type Pricing } from "@/lib/course/pricing";
 import { CONTACT, FAQ, LEVEL_INFO, LEVEL_TEST, WEEKLY_LOOP, WORD_OF_THE_WEEK } from "./site";
 
 export type HomeText = {
@@ -59,6 +60,8 @@ export type Settings = {
   game: GameSettings;
   fees: FeeText;
   tv: TvSettings;
+  /** Course prices, the early-registration offer and the points cap (Admin > Prices and offers). */
+  pricing: Pricing;
 };
 
 const clone = <T,>(v: T): T => JSON.parse(JSON.stringify(v));
@@ -98,6 +101,7 @@ export const DEFAULT_SETTINGS: Settings = {
   game: { enabled: true, launcher: true, dailyLimit: 40, pigName: "Bun" },
   fees: { howToPay: "Pay your teacher in class, or ask cô An for the school's bank details. Please write your full name and class in the transfer note." },
   tv: { enabled: true, autoplay: true, videos: [] },
+  pricing: clone(DEFAULT_PRICING),
 };
 
 /** Is the top banner showing now? Ticked, and today (Vietnam time) is not after its last day. */
@@ -125,7 +129,7 @@ export const getSettings = cache(async (): Promise<Settings> => {
   try {
     for (const row of await getSettingRows()) {
       if (SETTING_KEYS.includes(row.key as keyof Settings)) {
-        (out as Record<string, unknown>)[row.key] = merge(row.key as keyof Settings, row.value);
+        (out as Record<string, unknown>)[row.key] = row.key === "pricing" ? normalizePricing(row.value) : merge(row.key as keyof Settings, row.value);
       }
     }
   } catch {

@@ -7,7 +7,7 @@
  * that bill themselves. Everything runs on the admin's own database client, so Row Level Security still applies.
  */
 import { revalidatePath } from "next/cache";
-import { OFFER } from "@/lib/course/catalogue";
+import { getPricing } from "@/lib/course/pricing-server";
 import { registrationPrice } from "@/lib/registrations";
 import { contactEmailFor } from "@/lib/contact-email";
 import { notifyStudentDecision } from "@/lib/mail";
@@ -64,7 +64,7 @@ export async function placeRegistration(messageId: string, _prev: Result | undef
     if (mErr) return { error: needs021(mErr.message) };
     if (!m) return { error: "That registration doesn't exist any more." };
     if (m.status === "placed") return { error: "This registration is already placed." };
-    const price = registrationPrice(m.details as Record<string, unknown> | null, m.created_at as string);
+    const price = registrationPrice(m.details as Record<string, unknown> | null, m.created_at as string, await getPricing());
     if (!price.list) return { error: "This registration names no course price." };
 
     const [{ data: cls }, { data: p }] = await Promise.all([
@@ -98,7 +98,7 @@ export async function placeRegistration(messageId: string, _prev: Result | undef
         early_discount: price.early,
         due_date: due,
         status: price.amount === 0 ? "waived" : "due",
-        note: `Registered ${vnDay(String((m.details as Record<string, unknown> | null)?.registeredAt ?? m.created_at))}${price.early ? ` · early-bird ${OFFER.pct}% off` : ""}`,
+        note: `Registered ${vnDay(String((m.details as Record<string, unknown> | null)?.registeredAt ?? m.created_at))}${price.early ? ` · early-bird ${price.pct}% off` : ""}`,
         created_by: userId,
       })
       .select("id")

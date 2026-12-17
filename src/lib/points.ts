@@ -1,4 +1,5 @@
-import { OFFER, PRICE, SERIES_NAME } from "./course/catalogue";
+import { SERIES_NAME } from "./course/catalogue";
+import type { Pricing } from "./course/pricing";
 /**
  * Aenglish points (migration 020). Students earn points for study and good results, and can turn them into
  * extra money off a course fee: 100 points = 1% off the course price, at most 20%, once per bill.
@@ -28,17 +29,18 @@ export const RULES: { key: RuleKey; label: string; how: string; icon: string }[]
 ];
 
 /** Percent off the course price that a balance gives now. */
-export const percentFor = (balance: number) => Math.max(0, Math.min(MAX_PERCENT, Math.floor(balance / POINTS_PER_PERCENT)));
-/** Points still needed for the next 1% (0 when the 20% cap is reached). */
-export const toNextPercent = (balance: number) => (percentFor(balance) >= MAX_PERCENT ? 0 : POINTS_PER_PERCENT - (Math.max(0, balance) % POINTS_PER_PERCENT));
+/** max = the cap set in Admin > Prices and offers (MAX_PERCENT until something is saved). */
+export const percentFor = (balance: number, max = MAX_PERCENT) => Math.max(0, Math.min(max, Math.floor(balance / POINTS_PER_PERCENT)));
+/** Points still needed for the next 1% (0 when the cap is reached). */
+export const toNextPercent = (balance: number, max = MAX_PERCENT) => (percentFor(balance, max) >= max ? 0 : POINTS_PER_PERCENT - (Math.max(0, balance) % POINTS_PER_PERCENT));
 
-export type PointsSummary = { rows: PointsRow[]; earned: number; spent: number; balance: number; percent: number; next: number };
+export type PointsSummary = { rows: PointsRow[]; earned: number; spent: number; balance: number; percent: number; next: number; max: number };
 
-export function summarise(rows: PointsRow[]): PointsSummary {
+export function summarise(rows: PointsRow[], max = MAX_PERCENT): PointsSummary {
   const earned = rows.filter((r) => r.rule !== "spent").reduce((a, r) => a + r.points, 0);
   const spent = -rows.filter((r) => r.rule === "spent").reduce((a, r) => a + r.points, 0);
   const balance = Math.max(0, earned - spent);
-  return { rows, earned, spent, balance, percent: percentFor(balance), next: toNextPercent(balance) };
+  return { rows, earned, spent, balance, percent: percentFor(balance, max), next: toNextPercent(balance, max), max };
 }
 
 /** Course price examples for /points: list price, early-bird price and the best price with 20% from points. */
@@ -134,9 +136,8 @@ export function boardSince(range: "month" | "week" | "all", today = new Date(Dat
   return weekOf(today);
 }
 
-/** Prices and the spring offer come from the course catalogue, so /points always matches the course pages. */
-export const EXAMPLE_PRICES = [
-  { name: `${SERIES_NAME.core} (A1–C2), one level`, list: PRICE.core },
-  { name: `${SERIES_NAME.ielts} course`, list: PRICE.ielts },
+/** Prices and the offer come from Admin > Prices and offers, so /points always matches the course pages. */
+export const examplePrices = (p: Pricing) => [
+  { name: `${SERIES_NAME.core} (A1–C2), one level`, list: p.core },
+  { name: `${SERIES_NAME.ielts} course`, list: p.ielts },
 ];
-export const EARLY_BIRD = { percent: OFFER.pct, until: OFFER.ends.slice(0, 10), label: OFFER.label };

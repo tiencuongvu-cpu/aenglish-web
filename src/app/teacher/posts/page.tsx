@@ -10,7 +10,8 @@ import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "My posts" };
 
-export default async function TeacherPosts() {
+export default async function TeacherPosts({ searchParams }: { searchParams: Promise<{ kind?: string }> }) {
+  const { kind } = await searchParams;
   const { supabase, user, profile } = await requireRole("teacher");
   const { data: posts } = await supabase
     .from("posts")
@@ -30,7 +31,7 @@ export default async function TeacherPosts() {
             {profile.role === "admin" ? "As the admin, you can publish straight away." : "The admin reviews posts before they appear on the website."}
           </p>
         </div>
-        <section className="card-pop"><PostEditor isAdmin={profile.role === "admin"} /></section>
+        <section className="card-pop"><PostEditor isAdmin={profile.role === "admin"} startKind={kind} /></section>
         <section className="card">
           <h2 className="h2 mb-3">Written so far</h2>
           <ul className="divide-y divide-line">

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { isCourse, isSkill, isType, makeTags } from "@/lib/tips/taxonomy";
 import { notFound } from "next/navigation";
 import AdminPostEditor, { type EditablePost } from "@/components/admin/AdminPostEditor";
 import ConfirmButton from "@/components/ConfirmButton";
@@ -37,21 +38,28 @@ word :: meaning :: example sentence from the story
 
 > A tip about a grammar point from the story.`,
   },
-  blog: { title: "", level: null, excerpt: "", body: "## Why this matters\n\nWrite your tip here.\n\n- first idea\n- second idea\n\n> Try this today!" },
+  blog: {
+    title: "",
+    level: null,
+    excerpt: "",
+    body: "## Why it matters\n\nWhat the task is and why students lose marks.\n\n## How to do it\n\n- Step 1: ...\n- Step 2: ...\n\n## Worked example\n\nAn original exam-style example, then the answer and why.\n\n## Common mistakes\n\n- Mistake, and the fix\n\n> The one habit to keep.\n\n## Useful language\n\nword :: meaning :: example sentence\n\n## Quick check\n\n? Your question?\n( ) a wrong answer\n(x) the right answer",
+  },
   shoutout: { title: "", level: null, excerpt: "", body: "Write a few warm sentences about what this student achieved and how they did it." },
 };
 
-export default async function EditPost({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ kind?: string; saved?: string; ai?: string; date?: string }> }) {
+export default async function EditPost({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ kind?: string; saved?: string; ai?: string; date?: string; skill?: string; type?: string; course?: string }> }) {
   const { supabase } = await requireRole("admin");
   const { id } = await params;
-  const { kind = "news", saved, ai, date } = await searchParams;
+  const { kind = "news", saved, ai, date, skill, type, course } = await searchParams;
   let post: EditablePost;
   if (id === "new") {
     const k = TEMPLATES[kind] ? kind : "news";
     // From the content calendar: "+ add lesson" on a day opens a draft planned for that day (7:00).
     post = { id: "new", kind: k, slug: "", published: false, published_at: date ? fromVn(date, "07:00") : null, ...TEMPLATES[k] };
+    // From Study tips: "New tip" can arrive with a skill, question type or course already chosen.
+    if (k === "blog") post.tags = makeTags({ skills: isSkill(skill) ? [skill] : [], types: isType(type) ? [type] : [], courses: isCourse(course) ? [course] : [] });
   } else {
-    const { data } = await supabase.from("posts").select("id, kind, title, slug, excerpt, body, level, published, published_at").eq("id", id).maybeSingle();
+    const { data } = await supabase.from("posts").select("id, kind, title, slug, excerpt, body, level, published, published_at, tags").eq("id", id).maybeSingle();
     if (!data) notFound();
     post = data as EditablePost;
   }

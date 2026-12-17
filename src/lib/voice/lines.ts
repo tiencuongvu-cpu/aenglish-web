@@ -8,6 +8,7 @@
  * When you add a new thing that reads text aloud, add its texts here, then run `npm run voice`.
  */
 import { NEWS_2026 } from "../content/news-2026";
+import { STUDY_TIPS } from "../content/tips";
 import { SAMPLE_POSTS } from "../content/sample-posts";
 import LIVE_POSTS from "./live-posts.json";
 import { parseLesson, readingText } from "../lesson";
@@ -89,7 +90,8 @@ export function voiceLines(): VoiceLine[] {
     const story = readingText(parseLesson(body));
     for (const s of splitSentences(story)) add(s, "story-sentence", BOTH);
   }
-  for (const body of [...lessonBodies.map((l) => l.body), ...courseBodies])
+  // Study tips: key words only (tips have no story to read aloud).
+  for (const body of [...lessonBodies.map((l) => l.body), ...courseBodies, ...STUDY_TIPS.map((t) => t.body)])
     for (const b of parseLesson(body)) if (b.type === "vocab") for (const v of b.items) add(v.word, "word", BOTH);
 
   // Academic IELTS books (web edition): word tables.

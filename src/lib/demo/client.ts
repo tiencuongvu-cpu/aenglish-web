@@ -5,6 +5,7 @@
  * server restarts, so the admin pages and the game can be tried out; nothing reaches a database.
  */
 import { NEWS_2026 } from "@/lib/content/news-2026";
+import { STUDY_TIPS } from "@/lib/content/tips";
 import { NEWS_LESSON_BODY, SAMPLE_POSTS } from "@/lib/content/sample-posts";
 import { demoWritingAttempts } from "./writing";
 import { demoPlanTasks, demoLessonResults, demoLessonWritings, demoLevelChecks, demoPigAnswers, demoPostViews, demoStudyLog, demoWordBank } from "./study";
@@ -82,6 +83,23 @@ function db(): Record<string, Row[]> {
         created_at: `${l.date}T00:00:00.000Z`,
       })) as Row[],
       demoPlannedPosts(),
+      // Study tips (supabase/tips.sql on the real site)
+      STUDY_TIPS.map((t, i) => ({
+        id: `dt000000-0000-4000-8000-${String(i + 1).padStart(12, "0")}`,
+        kind: "blog" as const,
+        title: t.title,
+        slug: t.slug,
+        excerpt: t.excerpt,
+        body: t.body,
+        level: t.level,
+        tags: t.tags,
+        author: "an" as const,
+        published: true,
+        hoursAgo: 0,
+        author_id: FX_PROFILES[0].id,
+        published_at: new Date(Date.UTC(2026, 11, 17, 13, 0) - i * 60000).toISOString(),
+        created_at: new Date(Date.UTC(2026, 11, 17, 13, 0) - i * 60000).toISOString(),
+      })) as Row[],
     ),
     pig_pens: demoPens(),
     writing_attempts: demoWritingAttempts().map((r) => ({ teacher_scores: null, ...r })),

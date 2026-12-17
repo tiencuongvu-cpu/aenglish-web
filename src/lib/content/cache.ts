@@ -28,13 +28,13 @@ export const getPublishedPosts = cached(
   async (): Promise<Post[]> => {
     const { data, error } = await createPublicClient()
       .from("posts")
-      .select("id, kind, title, slug, excerpt, body, level, published, published_at, created_at")
+      .select("id, kind, title, slug, excerpt, body, level, published, published_at, created_at, tags")
       .eq("published", true)
       .order("published_at", { ascending: false });
     if (error) throw new Error(error.message);
     return (data as Post[]) ?? [];
   },
-  "published-posts-v1",
+  "published-posts-v2",
   [POSTS_TAG],
   600,
 );

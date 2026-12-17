@@ -65,6 +65,8 @@ const nextConfig: NextConfig = {
       { source: "/hoc-vien", destination: "/join", permanent: true },
       { source: "/giao-vien", destination: "/teach", permanent: true },
       { source: "/news-lessons", destination: "/library?type=news", permanent: true },
+      // Study tips have their own page with skill, question-type and course filters.
+      { source: "/library", has: [{ type: "query", key: "type", value: "blog" }], destination: "/tips", permanent: true },
       { source: "/tin-tuc", destination: "/library", permanent: true },
       { source: "/tin-tuc/:slug", destination: "/library/:slug", permanent: true },
       { source: "/quan-tri", destination: "/admin", permanent: true },

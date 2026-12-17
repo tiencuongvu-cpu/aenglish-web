@@ -7,6 +7,7 @@ import { savePostAdmin } from "@/app/admin/actions";
 import { parseLesson } from "@/lib/lesson";
 import PublishChoice from "./PublishChoice";
 import { stateLabel, useFormAction } from "@/lib/use-action";
+import TipTagPicker, { pickFromTags, type TipPick } from "@/components/tips/TipTagPicker";
 
 // The preview loads the first time the Preview tab is opened, so the editor itself opens faster.
 const LessonBody = dynamic(() => import("@/components/LessonBody"), { loading: () => <p className="text-mute">Loading the preview…</p> });
@@ -21,6 +22,7 @@ export type EditablePost = {
   level: string | null;
   published: boolean;
   published_at: string | null;
+  tags?: string[] | null;
 };
 
 const SNIPPETS: [string, string, string][] = [
@@ -50,6 +52,7 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
   const [level, setLevel] = useState(post.level ?? "");
   const [kind, setKind] = useState(post.kind);
   const [tab, setTab] = useState<"write" | "preview">("write");
+  const [tip, setTip] = useState<TipPick>(() => pickFromTags(post.tags));
   const area = useRef<HTMLTextAreaElement>(null);
   const touched = useRef(false);
 
@@ -100,6 +103,11 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
             ))}
           </datalist>
         </div>
+        {kind === "blog" && (
+          <div className="sm:col-span-6">
+            <TipTagPicker value={tip} onChange={setTip} />
+          </div>
+        )}
         <div className="sm:col-span-6">
           <label className="label" htmlFor="slug">Web address</label>
           <div className="flex items-center gap-1 text-sm text-mute">
@@ -113,6 +121,7 @@ export default function AdminPostEditor({ post }: { post: EditablePost }) {
         kind={kind === "blog" || kind === "shoutout" ? kind : "news"}
         level={level}
         generatorHref="/admin/posts/generate"
+        tip={kind === "blog" ? { skill: tip.skill, type: tip.type, course: tip.courses[0] } : undefined}
         get={() => {
           const el = area.current;
           const sel: [number, number] | undefined = el && tab === "write" && touched.current && el.selectionEnd > el.selectionStart ? [el.selectionStart, el.selectionEnd] : undefined;

@@ -10,6 +10,8 @@
  * ready-made text comes back instead, so the button always gives something to edit.
  * Nothing here saves, publishes or sends anything: the person reads the result and decides.
  */
+import { tipBrief, TIP_STYLE, type TipChoice } from "./tips/guides";
+import { SKILL_LABEL, TYPE_LABEL } from "./tips/taxonomy";
 import { z } from "zod";
 import { aiProviders, askJson, takeBudget, type Provider } from "./ai/chat";
 import { parseLesson } from "./lesson";
@@ -196,10 +198,10 @@ async function ask<T>(feature: string, user: string, schema: z.ZodType<T>, groqT
 const PostSchema = z.object({
   title: z.string().min(3).max(160),
   excerpt: z.string().min(10).max(400),
-  body: z.string().min(40).max(9000),
+  body: z.string().min(40).max(14000),
 });
 
-export type WriteRequest = { kind: "blog" | "shoutout"; brief: string; level?: string; length?: Length; tone?: Tone };
+export type WriteRequest = { kind: "blog" | "shoutout"; brief: string; level?: string; length?: Length; tone?: Tone; tip?: TipChoice };
 
 export function writePrompt(r: WriteRequest) {
   const length = r.length ?? "medium";
@@ -210,6 +212,15 @@ Facts from the teacher (use ONLY these; first name only; do not add scores or de
 Tone: warm, proud and ${tone}. Speak about the student (third person), and end with one short line of encouragement to them.
 Body: 2–4 short paragraphs (about ${length === "short" ? "60–100" : length === "long" ? "180–250" : "100–160"} words), no headings, no lists.
 Title: under 80 characters, e.g. "Well done, Lan: ...". Excerpt: one sentence under 160 characters for the card.
+Return {"title":"","excerpt":"","body":""}.`;
+  if (r.tip && (r.tip.type || r.tip.skill))
+    return `You are an experienced IELTS examiner trainer and English teacher writing a study tip for Aenglish, an English school in Viet Nam.
+${tipBrief(r.tip)}
+${r.brief.trim() ? `Extra focus from the teacher: """${r.brief.slice(0, 800)}"""` : ""}
+Write in English${r.tip.course ? "" : ` at level ${r.level || "B2"}`}. Length: ${LENGTH_WORDS[length]} words. Tone: ${tone}. Explain clearly and in depth, as a good teacher would to a student who is preparing for the real exam.
+${TIP_STYLE}
+${FORMAT}
+Title: under 80 characters, specific (e.g. "Map labelling: follow the speaker's route"). Excerpt: one sentence under 160 characters for the card.
 Return {"title":"","excerpt":"","body":""}.`;
   return `Write a study tip article for students of an English school's website.
 What the teacher wants: """${r.brief.slice(0, 800)}"""
@@ -231,7 +242,8 @@ export function checkPost(kind: WriteRequest["kind"], d: z.infer<typeof PostSche
 }
 
 export function fallbackPost(r: WriteRequest): AiDraft {
-  const brief = r.brief.replace(/\s+/g, " ").trim().replace(/[.!?]*$/, "");
+  const tipName = r.tip?.type ? TYPE_LABEL[r.tip.type] : r.tip?.skill ? SKILL_LABEL[r.tip.skill] : "";
+  const brief = (r.brief.trim() || tipName).replace(/\s+/g, " ").trim().replace(/[.!?]*$/, "");
   if (r.kind === "shoutout")
     return {
       ai: false,
@@ -251,21 +263,36 @@ export function fallbackPost(r: WriteRequest): AiDraft {
     ai: false,
     title: `Study tip: ${cap(topic)}`,
     excerpt: clip(`A short, practical tip for ${r.level || "B1"} learners: ${topic}.`, 160),
-    body: `## Why this matters
+    body: `## Why it matters
 
-Write one or two sentences about why ${topic.toLowerCase()} helps ${r.level || "B1"} learners.
+Write two or three sentences on what ${topic.toLowerCase()} is and why students lose marks on it.
 
-## How to practise
+## How to do it
 
-- Step one: write what students do first.
-- Step two: write what they do next.
-- Step three: say how they can check their progress.
+- Step 1: write what students do first, and why.
+- Step 2: write what they do next.
+- Step 3: say how they check their answer.
 
-## An example
+## Worked example
 
-Write a short example sentence or a mini-dialogue here.
+Write a short, new exam-style item here, then the answer and why it is right.
 
-> Try this today: one small action students can take in five minutes.`,
+## Common mistakes
+
+- Mistake: write a common mistake. Fix: write how to avoid it.
+- Mistake: write another one. Fix: write the fix.
+
+> Write the single most useful habit here.
+
+## Useful language
+
+word or phrase :: what it means :: an example sentence
+
+## Quick check
+
+? Write a question here.
+( ) A wrong option
+(x) The right option`,
     notes: [FALLBACK_NOTE, "Replace each line with your own words before you save."],
   };
 }

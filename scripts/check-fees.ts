@@ -1,5 +1,5 @@
 /** Checks the fee rules in src/lib/fees.ts. Run: npx jiti scripts/check-fees.ts */
-import { addToTotals, applyDiscount, billsCsv, billState, emptyTotals, lastMonths, nextPeriod, owed, received, receivedInMonth, templateReminder, type Bill, type Payment } from "../src/lib/fees";
+import { billBreakdown, earlyBirdOff, lastPeriods, periodKey, revenueRows, teacherPay, addToTotals, applyDiscount, billsCsv, billState, emptyTotals, lastMonths, nextPeriod, owed, received, receivedInMonth, templateReminder, type Bill, type Payment } from "../src/lib/fees";
 
 let fails = 0;
 const eq = (name: string, got: unknown, want: unknown) => {
@@ -47,7 +47,28 @@ eq("csv has BOM and quoting", csv.startsWith("﻿Student,") && csv.includes('"L�
 const vi = templateReminder({ lang: "vi", student: "Linh", school: "Aenglish", items: [{ period: "December 2026", owed: 1_000_000, due: "2026-12-05" }], overdue: true });
 eq("vi template has amount and date", vi.includes("1.000.000 đ") && vi.includes("05/12/2026") && vi.includes("quá hạn"), true);
 const en = templateReminder({ lang: "en", student: "Linh", school: "Aenglish", items: [{ period: "December 2026", owed: 1_000_000, due: null }], overdue: false });
-eq("en template", en.startsWith("Dear Linh") && en.includes("1.000.000 đ"), true);
+eq("en template", en.startsWith("Dear Linh") && en.includes("1,000,000đ"), true);
+
+// Update 020: early-bird, breakdown, revenue by month/quarter, teacher pay.
+eq("early-bird joined in time", earlyBirdOff(3_000_000, 30, "2026-12-31", "2026-12-31T16:00:00Z"), 900_000);
+eq("early-bird joined late (VN 1 Jan)", earlyBirdOff(3_000_000, 30, "2026-12-31", "2026-12-31T17:30:00Z"), 0);
+eq("no early-bird", earlyBirdOff(3_000_000, null, "2026-12-31", "2026-12-01T00:00:00Z"), 0);
+eq("breakdown", billBreakdown(bill({ amount: 4_080_000, discount: 1_920_000, list_price: 6_000_000, early_discount: 1_800_000, points_discount: 120_000 })), { list: 6_000_000, early: 1_800_000, points: 120_000, other: 0, amount: 4_080_000 });
+eq("breakdown old bill", billBreakdown(bill({ amount: 1_350_000, discount: 150_000 })), { list: 1_500_000, early: 0, points: 0, other: 150_000, amount: 1_350_000 });
+eq("quarter key", periodKey("2026-11-20", "quarter"), "2026-Q4");
+eq("last 2 quarters", lastPeriods("quarter", 2, "2026-12-15"), ["2026-Q3", "2026-Q4"]);
+{
+  const bills = [bill({ id: "a", amount: 2_100_000, discount: 900_000, list_price: 3_000_000, early_discount: 900_000, created_at: "2026-12-01T00:00:00Z" }), bill({ id: "b", class_id: "c2", amount: 1_000_000, status: "paid", paid_on: "2026-11-10", created_at: "2026-11-01T00:00:00Z" })];
+  const payments = [pay("a", 1_000_000, "2026-12-03"), pay("a", 1_100_000, "2026-12-09")];
+  const classes = new Map([["c1", { teacherId: "t1", share: 40 }], ["c2", { teacherId: "t2", share: null }]]);
+  const months = revenueRows(bills, payments, classes, "month", ["2026-11", "2026-12"]);
+  eq("Nov revenue", { r: months[0].received, t: months[0].teacherPay, s: months[0].school }, { r: 1_000_000, t: 0, s: 1_000_000 });
+  eq("Dec revenue", { r: months[1].received, t: months[1].teacherPay, s: months[1].school, e: months[1].early }, { r: 2_100_000, t: 840_000, s: 1_260_000, e: 900_000 });
+  const q = revenueRows(bills, payments, classes, "quarter", ["2026-Q4"]);
+  eq("Q4 revenue", q[0].received, 3_100_000);
+  const tp = teacherPay(bills, payments, classes, [{ id: "p", teacher_id: "t1", month: "2026-12", amount: 500_000, paid_on: "2026-12-10", method: "bank", note: null }]);
+  eq("teacher pay", tp.map((r) => [r.teacherId, r.month, r.earned, r.paid, r.owed]), [["t1", "2026-12", 840_000, 500_000, 340_000]]);
+}
 
 if (fails) {
   console.error(`${fails} fee check(s) failed.`);

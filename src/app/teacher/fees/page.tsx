@@ -5,6 +5,7 @@ import FeeReport from "@/components/fees/FeeReport";
 import { requireRole } from "@/lib/auth";
 import { contactEmails } from "@/lib/contact-email";
 import { loadFees } from "@/lib/fees-data";
+import type { Payout } from "@/lib/fees";
 
 export const metadata = { title: "Fees", robots: { index: false } };
 export const dynamic = "force-dynamic";
@@ -14,15 +15,19 @@ export default async function TeacherFeesPage() {
   const { supabase, user, profile } = await requireRole("teacher");
   if (profile.role === "admin") redirect("/admin/fees");
   const [{ data: own }, { data: co }] = await Promise.all([
-    supabase.from("classes").select("id, name, teacher_id").eq("teacher_id", user.id),
-    supabase.from("class_teachers").select("class_id, classes(id, name, teacher_id)").eq("teacher_id", user.id).eq("role", "full"),
+    supabase.from("classes").select("*").eq("teacher_id", user.id),
+    supabase.from("class_teachers").select("class_id, classes(*)").eq("teacher_id", user.id).eq("role", "full"),
   ]);
   const classes = [
     ...(own ?? []),
     ...((co ?? []).map((r) => r.classes as unknown as { id: string; name: string; teacher_id: string } | null).filter((c): c is { id: string; name: string; teacher_id: string } => !!c)),
   ];
   const ids = [...new Set(classes.map((c) => c.id))];
-  const fees = await loadFees(supabase, { classIds: ids });
+  const [fees, payoutsRes] = await Promise.all([
+    loadFees(supabase, { classIds: ids }),
+    supabase.from("teacher_payouts").select("id, teacher_id, month, amount, paid_on, method, note").eq("teacher_id", user.id).order("paid_on", { ascending: false }),
+  ]);
+  const payouts = payoutsRes.error ? undefined : ((payoutsRes.data ?? []) as Payout[]);
   const studentIds = [...new Set(fees.bills.map((b) => b.student_id))];
   const [{ data: people }, emails] = await Promise.all([
     studentIds.length ? supabase.from("profiles").select("id, full_name").in("id", studentIds) : Promise.resolve({ data: [] as { id: string; full_name: string }[] }),
@@ -55,8 +60,9 @@ export default async function TeacherFeesPage() {
               bills={fees.bills}
               payments={fees.payments}
               students={Object.fromEntries((people ?? []).map((p) => [p.id, { name: p.full_name, email: emails.get(p.id) ?? null }]))}
-              classes={classes.map((c) => ({ id: c.id, name: c.name, teacherId: c.teacher_id }))}
-              teachers={{}}
+              classes={classes.map((c) => ({ id: c.id, name: c.name, teacherId: c.teacher_id, share: (c as { teacher_share?: number | null }).teacher_share ?? null }))}
+              teachers={{ [user.id]: profile.full_name }}
+              payouts={payouts}
               isAdmin={false}
             />
           </>

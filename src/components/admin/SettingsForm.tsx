@@ -14,7 +14,7 @@ import { stateLabel, useFormAction } from "@/lib/use-action";
  */
 
 type Field =
-  | { k: string; label: string; type: "text" | "textarea" | "lines" | "checkbox" | "number" | "index1"; help?: string; ai?: boolean }
+  | { k: string; label: string; type: "text" | "textarea" | "lines" | "checkbox" | "number" | "index1" | "date"; help?: string; ai?: boolean }
   | { k: string; label: string; type: "select"; options: [string, string][]; help?: string; ai?: boolean };
 
 /** Text boxes get "✨ Improve with AI": every paragraph box, and the one-line boxes marked ai: true. */
@@ -29,6 +29,7 @@ const SECTION_NAME: Record<string, string> = {
   levelTest: "Level check questions",
   contact: "Contact details",
   game: "Pig Talk game settings",
+  fees: "Fee notices: how to pay",
 };
 
 type Section = { list?: { item: Field[]; addLabel: string; title: (v: Record<string, unknown>, i: number) => string; blank: Record<string, unknown> }; fields?: Field[] };
@@ -126,6 +127,7 @@ const SECTIONS: Record<string, Section> = {
   promo: {
     fields: [
       { k: "enabled", label: "Show the banner on the home page", type: "checkbox", help: "Untick and save to hide it. The words stay here for next time." },
+      { k: "until", label: "Last day to show it (optional)", type: "date", help: "The banner hides by itself after this day (Vietnam time), e.g. when an offer ends. Leave empty to keep it up." },
       { k: "badge", label: "Small label above the headline", type: "text", ai: true },
       { k: "title", label: "Headline", type: "text", ai: true, help: "Short and exciting, under 60 characters." },
       { k: "highlight", label: "Words to highlight in the headline", type: "text", ai: false, help: "Copy 1–4 words from the headline exactly. Leave empty for none." },
@@ -138,6 +140,11 @@ const SECTIONS: Record<string, Section> = {
       { k: "theme", label: "Colours", type: "select", options: [["blue", "Blue (Aenglish blue)"], ["dark", "Dark"], ["yellow", "Yellow"]] },
       { k: "showCard", label: "Show the example score card on the right (computers and tablets)", type: "checkbox" },
       { k: "showStats", label: "Show how many tests there are", type: "checkbox", help: "Counted from the site, so it updates by itself when new tests are added." },
+    ],
+  },
+  fees: {
+    fields: [
+      { k: "howToPay", label: "How to pay (shown under every fee notice students and parents see)", type: "textarea", help: "e.g. pay in class, or the school's bank name and account holder. Students see it on their dashboard." },
     ],
   },
   game: {
@@ -195,6 +202,11 @@ function FieldInput({ f, value, onChange, id, ai }: { f: Field; value: unknown; 
         </select>
       ) : f.type === "number" ? (
         <input id={id} type="number" min={1} max={500} className="input w-32" value={Number(value ?? 0)} onChange={(e) => onChange(Number(e.target.value))} />
+      ) : f.type === "date" ? (
+        <span className="flex flex-wrap items-center gap-2">
+          <input id={id} type="date" className="input w-48" value={String(value ?? "")} onChange={(e) => onChange(e.target.value)} />
+          {value ? <button type="button" className="btn-ghost text-sm" onClick={() => onChange("")}>No end date</button> : null}
+        </span>
       ) : f.type === "index1" ? (
         <input id={id} type="number" min={1} max={8} className="input w-32" value={Number(value ?? 0) + 1} onChange={(e) => onChange(Math.max(0, Number(e.target.value) - 1))} />
       ) : (

@@ -3,6 +3,9 @@ import { monthFacts, monthName, vnMonth, type MonthFacts } from "@/lib/parent-re
 import { createAdminClient } from "@/lib/supabase/server";
 import { firstName } from "@/lib/format";
 import HowToUse from "@/components/HowToUse";
+import StudentFees from "@/components/fees/StudentFees";
+import { getSettings } from "@/lib/content/settings";
+import type { Bill, Payment } from "@/lib/fees";
 
 /**
  * A student's progress for their parents, opened from the private link a teacher made (migration 013).
@@ -59,12 +62,17 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
   if (!st || (st as { role: string }).role !== "student") notFound();
   const name = String((st as { full_name: string }).full_name ?? "");
   const [now, prev] = [vnMonth(0), vnMonth(-1)];
-  const [a, b, { data: letters }, { data: cls }] = await Promise.all([
+  const [a, b, { data: letters }, { data: cls }, feeRes, settings] = await Promise.all([
     monthFacts(sid, name, now),
     monthFacts(sid, name, prev),
     db.from("parent_reports").select("period, body, sent_at").eq("student_id", sid).order("period", { ascending: false }).limit(6),
     db.from("class_members").select("classes(name, level)").eq("student_id", sid),
+    db.from("fee_records").select("*").eq("student_id", sid).order("created_at", { ascending: false }).limit(50),
+    getSettings(),
   ]);
+  // Fee notices (update 017): the same bills the student sees on their dashboard. Empty if fees are not switched on.
+  const bills = feeRes.error ? [] : ((feeRes.data ?? []) as Bill[]);
+  const { data: payRows } = bills.length ? await db.from("fee_payments").select("id, fee_id, amount, paid_on, method, note").in("fee_id", bills.map((x) => x.id)) : { data: [] };
   const letter = ((letters ?? []) as { period: string; body: string; sent_at: string | null }[]).find((l) => l.sent_at);
   const classes = ((cls ?? []) as unknown as { classes: { name: string; level: string } | null }[]).map((c) => c.classes).filter(Boolean) as { name: string; level: string }[];
   const strengths = a.strengths.length ? a.strengths : b.strengths;
@@ -99,6 +107,7 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
             )}
           </section>
         )}
+        {bills.length > 0 && <StudentFees bills={bills} payments={(payRows ?? []) as Payment[]} classNames={{}} points={null} howToPay={settings.fees.howToPay} who={firstName(name)} />}
         {letter && (
           <section className="card">
             <h2 className="h2">Teacher&apos;s letter for {monthName(letter.period)}</h2>

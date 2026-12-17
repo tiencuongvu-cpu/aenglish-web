@@ -19,6 +19,10 @@ export type Bill = {
   paid_on: string | null;
   due_date?: string | null;
   discount?: number | null;
+  /** Migration 020: the full price before any discount, the early-bird part and the points part of `discount`. */
+  list_price?: number | null;
+  early_discount?: number | null;
+  points_discount?: number | null;
   reminded_at?: string | null;
   note: string | null;
   created_at: string;
@@ -38,7 +42,9 @@ export const STATE_TONE: Record<BillState, string> = {
 
 /** Today in Vietnam time, as YYYY-MM-DD. */
 export const vnToday = () => new Date(Date.now() + 7 * 3600_000).toISOString().slice(0, 10);
-export const vnd = (n: number) => `${Math.round(n).toLocaleString("vi-VN")} đ`;
+/** Money on the site: "3,000,000đ", the same as the course pages. Vietnamese reminder texts use vndVi ("3.000.000 đ"). */
+export const vnd = (n: number) => `${Math.round(n).toLocaleString("en-US")}đ`;
+export const vndVi = (n: number) => `${Math.round(n).toLocaleString("vi-VN")} đ`;
 export const dmy = (d: string | null | undefined) => (d ? d.slice(0, 10).split("-").reverse().join("/") : "");
 
 export function paidSoFar(bill: Bill, payments: Payment[]) {
@@ -151,9 +157,101 @@ export function billsCsv(rows: { student: string; cls: string; teacher: string; 
 export function templateReminder(opts: { lang: "en" | "vi"; student: string; school: string; items: { period: string; owed: number; due: string | null }[]; overdue: boolean }) {
   const total = opts.items.reduce((a, i) => a + i.owed, 0);
   if (opts.lang === "vi") {
-    const list = opts.items.map((i) => `- ${i.period}: ${vnd(i.owed)}${i.due ? ` (hạn ${dmy(i.due)})` : ""}`).join("\n");
+    const list = opts.items.map((i) => `- ${i.period}: ${vndVi(i.owed)}${i.due ? ` (hạn ${dmy(i.due)})` : ""}`).join("\n");
     return `Kính gửi phụ huynh và em ${opts.student},\n\n${opts.school} xin gửi lời nhắc nhẹ về học phí${opts.overdue ? " đã quá hạn" : " sắp đến hạn"}:\n${list}\nTổng còn lại: ${vnd(total)}.\n\nNếu gia đình đã nộp, xin vui lòng bỏ qua tin này và báo lại để trung tâm cập nhật. Nếu cần thêm thời gian, gia đình cứ nhắn cho cô nhé.\n\nTrân trọng cảm ơn.`;
   }
   const list = opts.items.map((i) => `- ${i.period}: ${vnd(i.owed)}${i.due ? ` (due ${dmy(i.due)})` : ""}`).join("\n");
   return `Dear ${opts.student} and family,\n\nThis is a friendly reminder from ${opts.school} about ${opts.overdue ? "a fee that is now past its due date" : "an upcoming fee"}:\n${list}\nTotal still to pay: ${vnd(total)}.\n\nIf you have already paid, please ignore this message and let us know so we can update our records. If you need a little more time, just reply and we will work something out.\n\nThank you.`;
+}
+
+/** The parts of a bill's price: full price, early-bird, points and any other discount, then what it costs. */
+export function billBreakdown(b: Bill) {
+  const discount = b.discount ?? 0;
+  const list = b.list_price ?? b.amount + discount;
+  const early = b.early_discount ?? 0;
+  const points = b.points_discount ?? 0;
+  const other = Math.max(0, discount - early - points);
+  return { list, early, points, other, amount: b.amount };
+}
+
+/**
+ * Early-bird money off (update 020): the class's percent, for a student who joined the class on or before
+ * the last day of the offer (Vietnam time). 0 when there is no offer or the student joined later.
+ */
+export function earlyBirdOff(base: number, percent: number | null | undefined, until: string | null | undefined, joinedAt: string | null | undefined) {
+  if (!percent || !until || !joinedAt) return 0;
+  const joinedDay = new Date(new Date(joinedAt).getTime() + 7 * 3600_000).toISOString().slice(0, 10);
+  return joinedDay <= until ? Math.round((base * Math.min(100, percent)) / 100) : 0;
+}
+
+/** Money received, one row per payment (old "paid" bills with no payments count once, on paid_on). */
+export function receipts(bills: Bill[], payments: Payment[]) {
+  const byId = new Map(bills.map((b) => [b.id, b]));
+  const withPayments = new Set(payments.map((p) => p.fee_id));
+  const out: { bill: Bill; amount: number; day: string }[] = [];
+  for (const p of payments) {
+    const b = byId.get(p.fee_id);
+    if (b) out.push({ bill: b, amount: p.amount, day: p.paid_on });
+  }
+  for (const b of bills) if (b.status === "paid" && !withPayments.has(b.id) && b.paid_on) out.push({ bill: b, amount: b.amount, day: b.paid_on });
+  return out;
+}
+
+export type Unit = "month" | "quarter";
+/** "2026-12" for a month, "2026-Q4" for a quarter. */
+export const periodKey = (day: string, unit: Unit) => (unit === "month" ? day.slice(0, 7) : `${day.slice(0, 4)}-Q${Math.floor((Number(day.slice(5, 7)) - 1) / 3) + 1}`);
+export const periodLabel = (key: string) => {
+  if (key.includes("Q")) return `${key.slice(5)} ${key.slice(0, 4)}`;
+  return new Date(`${key}-01T00:00:00Z`).toLocaleString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" });
+};
+/** The last n months or quarters as keys, oldest first. */
+export function lastPeriods(unit: Unit, n: number, today = vnToday()) {
+  if (unit === "month") return lastMonths(n, today);
+  const keys = lastMonths(n * 3, today).map((m) => periodKey(`${m}-01`, "quarter"));
+  return [...new Set(keys)].slice(-n);
+}
+
+export type Payout = { id: string; teacher_id: string; month: string; amount: number; paid_on: string; method: "cash" | "bank" | "other"; note: string | null };
+export type ClassPay = { teacherId: string | null; share: number | null };
+
+/**
+ * Revenue for each month or quarter: money received, the teachers' share of it (class share × money received
+ * in that class), what the school keeps, and the early-bird and points discounts on bills made in that period.
+ */
+export function revenueRows(bills: Bill[], payments: Payment[], classes: Map<string, ClassPay>, unit: Unit, keys: string[]) {
+  const rows = new Map(keys.map((k) => [k, { key: k, received: 0, teacherPay: 0, early: 0, points: 0, other: 0 }]));
+  for (const r of receipts(bills, payments)) {
+    const row = rows.get(periodKey(r.day, unit));
+    if (!row) continue;
+    row.received += r.amount;
+    const share = r.bill.class_id ? classes.get(r.bill.class_id)?.share ?? 0 : 0;
+    row.teacherPay += Math.round((r.amount * (share ?? 0)) / 100);
+  }
+  for (const b of bills) {
+    const row = rows.get(periodKey(vnDayOf(b.created_at), unit));
+    if (!row || b.status === "waived") continue;
+    const p = billBreakdown(b);
+    row.early += p.early;
+    row.points += p.points;
+    row.other += p.other;
+  }
+  return [...rows.values()].map((r) => ({ ...r, school: r.received - r.teacherPay }));
+}
+
+const vnDayOf = (iso: string) => new Date(new Date(iso).getTime() + 7 * 3600_000).toISOString().slice(0, 10);
+
+/** Teacher pay by teacher and month: earned (share of money received in their classes), paid, still to pay. */
+export function teacherPay(bills: Bill[], payments: Payment[], classes: Map<string, ClassPay>, payouts: Payout[]) {
+  const key = (t: string, m: string) => `${t}|${m}`;
+  const rows = new Map<string, { teacherId: string; month: string; received: number; earned: number; paid: number }>();
+  const get = (t: string, m: string) => rows.get(key(t, m)) ?? rows.set(key(t, m), { teacherId: t, month: m, received: 0, earned: 0, paid: 0 }).get(key(t, m))!;
+  for (const r of receipts(bills, payments)) {
+    const c = r.bill.class_id ? classes.get(r.bill.class_id) : undefined;
+    if (!c?.teacherId || c.share == null) continue;
+    const row = get(c.teacherId, r.day.slice(0, 7));
+    row.received += r.amount;
+    row.earned += Math.round((r.amount * c.share) / 100);
+  }
+  for (const p of payouts) get(p.teacher_id, p.month).paid += p.amount;
+  return [...rows.values()].map((r) => ({ ...r, owed: Math.max(0, r.earned - r.paid) })).sort((a, b) => b.month.localeCompare(a.month));
 }

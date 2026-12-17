@@ -5,6 +5,7 @@ import { requireRole } from "@/lib/auth";
 import { firstName, levelColor, LEVELS, relTime, SKILL_COLOR, SKILL_LABEL } from "@/lib/format";
 import { createClass } from "./actions";
 import HowToUse from "@/components/HowToUse";
+import PointsBoardCard from "@/components/points/PointsBoardCard";
 import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "My classes" };
@@ -170,6 +171,7 @@ export default async function TeacherHome() {
             <input className="input" id="description" name="description" placeholder="Schedule, goals of the course…" />
           </div>
         </ActionForm>}
+      <PointsBoardCard />
       </main>
     </>
   );

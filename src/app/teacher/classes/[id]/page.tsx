@@ -362,7 +362,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             {fees.enabled ? (
               <ClassFees
                 classId={id}
-                plan={{ amount: (cls as { fee_amount?: number | null }).fee_amount ?? null, cycle: (cls as { fee_cycle?: "month" | "term" | "course" | null }).fee_cycle ?? null, dueDay: (cls as { fee_due_day?: number | null }).fee_due_day ?? null }}
+                plan={{ amount: (cls as { fee_amount?: number | null }).fee_amount ?? null, cycle: (cls as { fee_cycle?: "month" | "term" | "course" | null }).fee_cycle ?? null, dueDay: (cls as { fee_due_day?: number | null }).fee_due_day ?? null, earlyPercent: (cls as { fee_early_percent?: number | null }).fee_early_percent ?? null, earlyUntil: (cls as { fee_early_until?: string | null }).fee_early_until ?? null, teacherShare: (cls as { teacher_share?: number | null }).teacher_share ?? null }}
                 students={students.map((s) => ({ id: s.id, name: s.full_name, email: emailInfo.get(s.id)?.email ?? null }))}
                 bills={fees.bills}
                 payments={fees.payments}

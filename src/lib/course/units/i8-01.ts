@@ -47,7 +47,7 @@ export const I8_01: CourseUnit = {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
         instruction:
-          "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN. Band 9 traps: a statement can repeat the passage's words and still be FALSE because one qualifier (every, most, only, never) has changed; and a NOT GIVEN statement often sounds like a sensible conclusion that the passage itself never draws. Check the whole statement, word by word, against the sentence it paraphrases.",
+          "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. Band 9 traps: a statement can repeat the passage's words and still be FALSE because one qualifier (every, most, only, never) has changed; and a NOT GIVEN statement often sounds like a sensible conclusion that the passage itself never draws. Check the whole statement, word by word, against the sentence it paraphrases.",
         items: [
           { q: "Aalto's estimates of practice time were based partly on what the students' parents remembered.", answer: "TRUE" },
           { q: "In Aalto's study, every student in the top group had practised more than every student in the middle group.", answer: "FALSE" },
@@ -60,7 +60,7 @@ export const I8_01: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c. The right option usually paraphrases the writer's point; the wrong ones are often true in part, or go further than the text.",
+        instruction: "Choose the correct letter, A, B or C. The right option usually paraphrases the writer's point; the wrong ones are often true in part, or go further than the text.",
         items: [
           {
             q: "What is the writer's main point in paragraph C?",
@@ -247,7 +247,7 @@ export const I8_01: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 4: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "In the essay-marking experiment, the strongest trigger of the halo effect was", options: ["a few rare words in the first lines", "a confident tone throughout", "a clear, well-organised introduction"], answer: 2 },
           { q: "What does the lecturer say about the method used in diving competitions?", options: ["It removes the order effect completely.", "It reduces the influence of any one judge.", "It allows each judge to score more quickly."], answer: 1 },

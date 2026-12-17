@@ -59,7 +59,7 @@ export const I8_07: CourseUnit = {
       {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
-        instruction: "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN. A statement that adds a detail the passage does not mention (who, when, why) is NOT GIVEN, even if the rest of it matches.",
+        instruction: "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. A statement that adds a detail the passage does not mention (who, when, why) is NOT GIVEN, even if the rest of it matches.",
         items: [
           { q: "6. A town's visitor numbers tend to increase after it is placed on an international heritage list.", answer: "TRUE" },
           { q: "7. The pottery village first became known for its small decorative pieces.", answer: "FALSE" },
@@ -229,7 +229,7 @@ export const I8_07: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 2: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "6. What happened in 1962?", options: ["The warehouse was built.", "The building opened as a museum.", "The museum was renovated."], answer: 1 },
           { q: "7. What does money from the shop pay for?", options: ["research into the collection", "the renovation of the building", "the training of apprentices"], answer: 2 },

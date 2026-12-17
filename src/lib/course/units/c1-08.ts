@@ -327,7 +327,7 @@ export const C1_08: CourseUnit = {
         label: "Writing 1 · IELTS Task 1 (two pie charts)",
         task: 1,
         prompt:
-          "The pie charts show the sources of income of a city arts centre in 2005 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "The pie charts show the sources of income of a city arts centre in 2005 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
         table: {
           caption: "Sources of income of a city arts centre, 2005 and 2025 (% of total income, practice data)",
           head: ["Source of income", "2005", "2025"],
@@ -354,7 +354,7 @@ export const C1_08: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (discuss both views)",
         task: 2,
         prompt:
-          "Some people believe that governments should pay for the arts, such as theatres, museums and orchestras. Others think that the arts should be paid for by the people who enjoy them. Discuss both views and give your own opinion.",
+          "Some people believe that governments should pay for the arts, such as theatres, museums and orchestras. Others think that the arts should be paid for by the people who enjoy them. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "270–320 words (the test asks for at least 250)",
         plan: [
           { role: "Introduction", idea: "Paraphrase; state a qualified opinion", develop: ["governments should fund the arts, albeit selectively"] },

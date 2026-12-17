@@ -37,7 +37,7 @@ export const C2_R1: CourseCheck = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Supporters of the communal house believed that the hamlet's residents were content because", options: ["they were less wealthy than others.", "they still made regular use of a shared space.", "their road had recently been improved."], answer: 1 },
           { q: "What did the second survey suggest?", options: ["Communal spaces mattered more to older residents than to younger ones.", "The poorest hamlet was much happier than the market centre.", "Income was the only factor that affected satisfaction."], answer: 0 },

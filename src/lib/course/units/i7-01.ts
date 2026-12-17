@@ -46,7 +46,7 @@ export const I7_01: CourseUnit = {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
         instruction:
-          "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN. At Band 7–8 the trap is usually one small word: check every qualifier (almost, more than, mainly, every, by) against the passage. FALSE means the passage contradicts the statement; NOT GIVEN means it says nothing either way.",
+          "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. At Band 7–8 the trap is usually one small word: check every qualifier (almost, more than, mainly, every, by) against the passage. FALSE means the passage contradicts the statement; NOT GIVEN means it says nothing either way.",
         items: [
           { q: "Dr Châu believes that most public misunderstanding of ageing is caused by incorrect statistics.", answer: "FALSE" },
           { q: "An old-age dependency ratio of 40 means there are two and a half people of working age for every person aged 65 and over.", answer: "TRUE" },
@@ -60,7 +60,7 @@ export const I7_01: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c. Two options in each question are partly true; choose the one that answers the question exactly.",
+        instruction: "Choose the correct letter, A, B or C. Two options in each question are partly true; choose the one that answers the question exactly.",
         items: [
           {
             q: "According to the writer, why does the speed of population ageing matter?",
@@ -256,7 +256,7 @@ export const I7_01: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 4: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
             q: "What does the lecturer say about assumptions on mortality?",

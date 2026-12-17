@@ -71,7 +71,7 @@ export const I8_08: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
             q: "11. What does Lindqvist suggest about the team that struggled during the trial?",
@@ -263,7 +263,7 @@ export const I8_08: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 3: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c. Speakers often correct themselves or each other: wait for the final version.",
+        instruction: "Choose the correct letter, A, B or C. Speakers often correct themselves or each other: wait for the final version.",
         items: [
           { q: "1. Why does Minh want the presentation to take a clear position?", options: ["Their tutor said the best groups reach a conclusion.", "A list of pros and cons would take too long.", "Chloe has already made up her mind."], answer: 0 },
           { q: "2. What does Minh say about claims that people are more productive at home?", options: ["They come mainly from employers.", "They are based largely on workers' own reports.", "They apply only to the banking sector."], answer: 1 },

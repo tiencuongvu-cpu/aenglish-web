@@ -47,7 +47,7 @@ export const I5_R1: CourseCheck = {
         kind: "tfng",
         title: "Questions 5–8: True / False / Not Given",
         instruction:
-          "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN. NOT GIVEN means the passage does not say; do not use your own knowledge.",
+          "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. NOT GIVEN means the passage does not say; do not use your own knowledge.",
         items: [
           { q: "In 2024, the survey area had more than four times as many rooftop gardens as in 2015.", answer: "TRUE" },
           { q: "Most of the rooftop gardens in the survey area are run by businesses.", answer: "FALSE" },
@@ -74,7 +74,7 @@ export const I5_R1: CourseCheck = {
     {
       kind: "choice",
       title: "A. Grammar: choose the correct answer",
-      instruction: "Choose the correct answer, a, b or c.",
+      instruction: "Choose the correct answer, A, B or C.",
       items: [
         { q: "I ___ IELTS for the first time last March.", options: ["have taken", "have took", "took"], answer: 2 },
         { q: "The number of candidates at our centre ___ steadily since 2020.", options: ["rises", "has risen", "rose"], answer: 1 },

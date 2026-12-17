@@ -71,7 +71,7 @@ export const I7_12: CourseUnit = {
         kind: "choice",
         title: "Full practice · Reading Passage 3: Multiple choice (questions 10–13)",
         instruction:
-          "Choose the correct letter, a, b or c. Eliminate options that are true in the world but not stated, and options that use the passage's words with a different meaning. If time is short, guess: there is no penalty for a wrong answer.",
+          "Choose the correct letter, A, B or C. Eliminate options that are true in the world but not stated, and options that use the passage's words with a different meaning. If time is short, guess: there is no penalty for a wrong answer.",
         items: [
           { q: "10. What does the example of the bus services proposal illustrate?", options: ["Younger residents' preferences can lose out when they do not vote.", "Most residents prefer car parks to public transport.", "Surveys are a poor guide to what residents want."], answer: 0 },
           { q: "11. What does the writer mean by 'nobody votes for a pipe'?", options: ["Residents do not understand engineering.", "Essential but invisible work rarely attracts votes.", "Water supply should be left to engineers."], answer: 1 },
@@ -165,7 +165,7 @@ export const I7_12: CourseUnit = {
       {
         kind: "choice",
         title: "B. Which sentence is punctuated correctly?",
-        instruction: "Choose the correctly punctuated sentence, a, b or c.",
+        instruction: "Choose the correctly punctuated sentence, A, B or C.",
         items: [
           { q: "Sentence 1", options: ["Kestrel Bay, which adopted the model in 2016, received 900 proposals.", "Kestrel Bay which adopted the model in 2016, received 900 proposals.", "Kestrel Bay, which adopted the model in 2016 received 900 proposals."], answer: 0 },
           { q: "Sentence 2", options: ["The projects, that residents choose, are usually small.", "The projects that residents choose are usually small.", "The projects that residents choose, are usually small."], answer: 1 },

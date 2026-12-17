@@ -61,7 +61,7 @@ export const I8_02: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
             q: "The writer mentions the unharvested cabbages in paragraph C in order to show that",
@@ -247,7 +247,7 @@ export const I8_02: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 4: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "What was the median farm income in the survey?", options: ["$4,800", "$2,900", "$2,700"], answer: 2 },
           { q: "How does the lecturer describe reports that combine several of these problems?", options: ["as compression rather than dishonesty", "as deliberately misleading", "as careless arithmetic"], answer: 0 },

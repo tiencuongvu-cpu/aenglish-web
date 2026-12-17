@@ -67,7 +67,7 @@ export const I5_02: CourseUnit = {
       {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
-        instruction: "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+        instruction: "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
           { q: "Almost half of the residents of the old ward do not need a motorbike for errands on weekdays.", answer: "TRUE" },
           { q: "Homes in the mid-rise district are larger than homes in Sunrise City.", answer: "FALSE" },

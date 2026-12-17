@@ -58,7 +58,7 @@ export const C2_12: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
             q: "Why did the teachers in Hải Phòng eventually begin to contribute?",
@@ -225,7 +225,7 @@ export const C2_12: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice (Section 3)",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "What surprised the students most in their interviews?", options: ["how many managers mentioned the difficulty of getting staff to admit mistakes", "how many managers refused to be interviewed", "how little the managers knew about leadership research"], answer: 0 },
           { q: "What does Dr Wells advise about the link between experience and delegation?", options: ["They should remove it from the project.", "They should present it as a pattern rather than a finding.", "They should interview more teachers to prove it."], answer: 1 },

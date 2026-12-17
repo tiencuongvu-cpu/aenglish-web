@@ -59,7 +59,7 @@ export const I8_05: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c. The right option usually paraphrases the passage; an option that repeats its words may still be wrong.",
+        instruction: "Choose the correct letter, A, B or C. The right option usually paraphrases the passage; an option that repeats its words may still be wrong.",
         items: [
           {
             q: "6. Why were some campaigners once suspicious of adaptation?",

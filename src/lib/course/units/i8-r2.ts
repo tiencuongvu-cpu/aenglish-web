@@ -39,7 +39,7 @@ export const I8_R2: CourseCheck = {
         kind: "tfng",
         title: "Questions 5–7: True / False / Not Given",
         instruction:
-          "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN. FALSE means the passage says the opposite; NOT GIVEN means it says nothing either way. Watch for statements that join two true details in a way the passage does not.",
+          "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. FALSE means the passage says the opposite; NOT GIVEN means it says nothing either way. Watch for statements that join two true details in a way the passage does not.",
         items: [
           { q: "5. Comparisons between old and new buildings used to leave out the emissions involved in producing materials.", answer: "TRUE" },
           { q: "6. Conservationists were the first group to argue that keeping old buildings benefits the environment.", answer: "NOT GIVEN" },
@@ -73,7 +73,7 @@ export const I8_R2: CourseCheck = {
     {
       kind: "choice",
       title: "A. Grammar for Band 9: choose the best answer",
-      instruction: "Choose the best answer, a, b or c.",
+      instruction: "Choose the best answer, A, B or C.",
       items: [
         { q: "The crafts ___ retrofit work depends have declined steeply.", options: ["which", "on which", "on that"], answer: 1 },
         { q: "There are forty carpenters at the centre, ___ have never repaired a sash window.", options: ["most of whom", "most of them", "most of who"], answer: 0 },

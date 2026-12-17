@@ -207,7 +207,7 @@ export const B2_06: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Listen once. Choose the correct answer, a, b or c.",
+        instruction: "Listen once. Choose the correct answer, A, B or C.",
         items: [
           { q: "According to the lecturer, what is the main advantage of cassava bioplastic?", options: ["It is cheaper than ordinary plastic.", "It stays strong when wet.", "It breaks down much faster."], answer: 2 },
           { q: "Why are the roots taken to the plant within forty-eight hours?", options: ["Cassava goes bad very quickly.", "The plant is close to the farms.", "Farmers are paid more for fresh roots."], answer: 0 },

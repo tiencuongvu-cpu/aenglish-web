@@ -2,7 +2,7 @@
 import { Fragment } from "react";
 import type { Exercise } from "@/lib/course/types";
 
-const LETTER = "abcdefgh";
+const LETTER = "ABCDEFGH";
 const ROMAN = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"];
 
 /** "She has lived here [[since]] 2010." -> text with a numbered blank. */

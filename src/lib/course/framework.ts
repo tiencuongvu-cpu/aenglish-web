@@ -24,6 +24,8 @@ export type LevelPlan = {
   hours: string; // guided learning hours (class + online)
   newWords: string; // productive vocabulary target for the level
   readingWords: string; // length of the main reading text
+  listening: string; // how fast the recordings speak (see scripts/audio/render_course.py)
+  exam?: string; // the Cambridge English exam at the same CEFR level (Core English only)
   writing: string; // writing length target
   speaking: string;
   aim: string;
@@ -38,6 +40,8 @@ export const COURSE_FRAMEWORK: LevelPlan[] = [
     hours: "about 80 class hours + 50 hours online",
     newWords: "about 600 words and phrases",
     readingWords: "80–150 words",
+    listening: "slow and very clear, about 105 words a minute with long pauses",
+    exam: "CEFR A1, the level below Cambridge English A2 Key",
     writing: "20–40 words: sentences, a profile, a short message",
     speaking: "short questions and answers about yourself",
     aim: "Understand and use everyday words and very simple sentences about yourself, your family and your day.",
@@ -62,7 +66,9 @@ export const COURSE_FRAMEWORK: LevelPlan[] = [
     ielts: "about 3.0–3.5",
     hours: "about 80 class hours + 60 hours online",
     newWords: "about 900 more (1,500 in total)",
-    readingWords: "150–250 words",
+    readingWords: "230–260 words",
+    listening: "slow but natural, about 120 words a minute, as in Cambridge A2 Key",
+    exam: "CEFR A2, the same level as Cambridge English A2 Key",
     writing: "50–80 words: emails, short stories, descriptions",
     speaking: "short conversations; IELTS Part 1 style answers",
     aim: "Talk and write about familiar topics, past events and plans in simple connected sentences.",
@@ -88,6 +94,8 @@ export const COURSE_FRAMEWORK: LevelPlan[] = [
     hours: "about 80 class hours + 80 hours online",
     newWords: "about 1,000 more (2,500 in total), with collocations",
     readingWords: "350–500 words",
+    listening: "natural and clear, about 140 words a minute, as in Cambridge B1 Preliminary",
+    exam: "CEFR B1, the same level as Cambridge English B1 Preliminary",
     writing: "100–150 words: emails, stories, short essays; IELTS Task 1 and Task 2 (short versions)",
     speaking: "IELTS Parts 1, 2 and 3 (shorter answers)",
     aim: "Deal with most everyday situations, describe experiences and give reasons for opinions; start IELTS task types.",
@@ -113,6 +121,8 @@ export const COURSE_FRAMEWORK: LevelPlan[] = [
     hours: "about 90 class hours + 100 hours online",
     newWords: "about 1,500 more (4,000 in total), with academic collocations",
     readingWords: "600–800 words",
+    listening: "natural pace, about 150 words a minute, as in Cambridge B2 First and IELTS",
+    exam: "CEFR B2, the same level as Cambridge English B2 First",
     writing: "IELTS Task 1 (150+ words) and Task 2 (250+ words); formal emails",
     speaking: "full IELTS Speaking test",
     aim: "Understand the main ideas of complex texts, argue a point clearly and write organised essays and reports.",
@@ -138,6 +148,8 @@ export const COURSE_FRAMEWORK: LevelPlan[] = [
     hours: "about 90 class hours + 120 hours online",
     newWords: "about 2,000 more, with academic and less common vocabulary",
     readingWords: "800–1,000 words",
+    listening: "natural pace, about 155 words a minute, as in Cambridge C1 Advanced",
+    exam: "CEFR C1, the same level as Cambridge English C1 Advanced",
     writing: "Band 7+ Task 1 and Task 2 under time, with detailed feedback",
     speaking: "extended, abstract discussion; full mock tests",
     aim: "Understand long, demanding texts and implied meaning; use language flexibly and precisely for study and work.",
@@ -162,7 +174,9 @@ export const COURSE_FRAMEWORK: LevelPlan[] = [
     ielts: "about 8.0–9.0",
     hours: "about 100 class hours + 150 hours online",
     newWords: "precise, idiomatic and specialised vocabulary",
-    readingWords: "1,000+ words, dense academic texts",
+    readingWords: "900–1,050 words, dense academic texts",
+    listening: "natural, fluent pace, about 160 words a minute, as in Cambridge C2 Proficiency",
+    exam: "CEFR C2, the same level as Cambridge English C2 Proficiency",
     writing: "Band 8–9 Task 1 and Task 2; editing your own writing",
     speaking: "precise, natural, nuanced discussion at examiner level",
     aim: "Understand virtually everything; express fine shades of meaning precisely, naturally and persuasively.",

@@ -49,7 +49,7 @@ export const I8_R1: CourseCheck = {
         kind: "choice",
         title: "Questions 8–9: Multiple choice (inference)",
         instruction:
-          "Choose the correct letter, a, b or c. The answer is implied, not stated in one sentence: decide what the lines mean together, and reject options that go further than the text or that are true but do not answer the question.",
+          "Choose the correct letter, A, B or C. The answer is implied, not stated in one sentence: decide what the lines mean together, and reject options that go further than the text or that are true but do not answer the question.",
         items: [
           {
             q: "8. What does the writer imply in paragraph A about heat compared with other hazards?",
@@ -89,7 +89,7 @@ export const I8_R1: CourseCheck = {
     {
       kind: "choice",
       title: "A. Grammar for Band 9: choose the best answer",
-      instruction: "Choose the best answer, a, b or c.",
+      instruction: "Choose the best answer, A, B or C.",
       items: [
         { q: "What the Linmouth study revealed ___ that most residents had stopped acting on the alerts by August.", options: ["were", "was", "it was"], answer: 1 },
         { q: "By the end of the first summer, residents ___ alerts on thirty-one days.", options: ["received", "have received", "had received"], answer: 2 },

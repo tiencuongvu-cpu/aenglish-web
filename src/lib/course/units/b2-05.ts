@@ -220,7 +220,7 @@ export const B2_05: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Listen once. Choose the correct answer, a, b or c.",
+        instruction: "Listen once. Choose the correct answer, A, B or C.",
         items: [
           { q: "What was on the site thirty years ago?", options: ["a paper factory and a car park", "a shopping centre", "farmland and a river"], answer: 0 },
           { q: "Why did the council decide not to allow building on the site?", options: ["Local people protested.", "The land was too expensive.", "The river flooded more than once."], answer: 2 },

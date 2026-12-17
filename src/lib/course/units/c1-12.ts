@@ -47,7 +47,7 @@ export const C1_12: CourseUnit = {
         kind: "tfng",
         title: "Reading mock: Questions 1–4",
         instruction:
-          "Suggested time for the whole passage: 20 minutes. Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN. Exam tip: the questions follow the order of the text. If the text says the opposite, the answer is FALSE; if you cannot find the idea at all, it is NOT GIVEN.",
+          "Suggested time for the whole passage: 20 minutes. Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. Exam tip: the questions follow the order of the text. If the text says the opposite, the answer is FALSE; if you cannot find the idea at all, it is NOT GIVEN.",
         items: [
           { q: "MekongSense's first sensors stopped working because of the salty water.", answer: "TRUE" },
           { q: "The founders blamed their supplier for the problem.", answer: "FALSE" },

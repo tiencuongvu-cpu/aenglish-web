@@ -78,7 +78,7 @@ export const I8_TEST: CourseCheck = {
     {
       kind: "choice",
       title: "A. Grammar for Band 9: choose the best answer",
-      instruction: "Choose the best answer, a, b or c. The items cover the grammar of all twelve units.",
+      instruction: "Choose the best answer, A, B or C. The items cover the grammar of all twelve units.",
       items: [
         { q: "The number of skilled technicians who retire each year ___ rising steadily.", options: ["are", "is", "have been"], answer: 1 },
         { q: "By the time the last engineer retired, the maps ___ for over a decade.", options: ["had not been updated", "were not updated", "have not been updated"], answer: 0 },

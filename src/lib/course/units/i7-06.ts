@@ -46,7 +46,7 @@ export const I7_06: CourseUnit = {
         kind: "choice",
         title: "IELTS Reading: Multiple choice (inference)",
         instruction:
-          "Choose the correct letter, a, b or c. Some questions ask what the writer suggests or what can be inferred: the answer is not stated in the same words, but it must be clearly supported by the passage. Reject any option that goes further than the text, even if it sounds sensible.",
+          "Choose the correct letter, A, B or C. Some questions ask what the writer suggests or what can be inferred: the answer is not stated in the same words, but it must be clearly supported by the passage. Reject any option that goes further than the text, even if it sounds sensible.",
         items: [
           { q: "What does the writer suggest about the girl in paragraph A?", options: ["She does not realise how limited her Vietnamese is.", "Her relationship with Vietnamese cannot be described by a simple label.", "Her relatives disapprove of the way she speaks."], answer: 1 },
           { q: "What does the writer say about the old advice to abandon the family language?", options: ["It was based on research carried out in schools.", "It has been shown to help children's progress.", "It is still followed in some families."], answer: 2 },
@@ -242,7 +242,7 @@ export const I7_06: CourseUnit = {
         kind: "choice",
         title: "IELTS Listening Part 3: Multiple choice",
         instruction:
-          "Choose the correct letter, a, b or c. In Part 3 the speakers often mention all three options; listen for who agrees, what they decide and what they had expected but did not find.",
+          "Choose the correct letter, A, B or C. In Part 3 the speakers often mention all three options; listen for who agrees, what they decide and what they had expected but did not find.",
         items: [
           { q: "How did the students first become interested in the topic?", options: ["The tutor suggested studying advertising.", "A relative criticised the way Mai spoke.", "Tom was taking a course on Vietnamese slang."], answer: 1 },
           { q: "What surprised the students about the survey?", options: ["Most students who disapproved of mixing still did it.", "Older students mixed languages more than younger ones.", "Most students were proud of mixing languages."], answer: 0 },

@@ -46,7 +46,7 @@ export const I7_09: CourseUnit = {
         kind: "choice",
         title: "IELTS Reading: Paraphrase precisely",
         instruction:
-          "Choose the sentence, a, b or c, that is closest in meaning to the sentence from the passage. The real test almost never repeats the passage's words, so you must judge meaning. Reject any option that changes the strength of a claim (all / most, always / often), who does what, or the cause and the result.",
+          "Choose the sentence, A, B or C, that is closest in meaning to the sentence from the passage. The real test almost never repeats the passage's words, so you must judge meaning. Reject any option that changes the strength of a claim (all / most, always / often), who does what, or the cause and the result.",
         items: [
           { q: "'The problem was not effort but direction.' (paragraph C)", options: ["The students worked hard but focused their attention in the wrong place.", "The students did not spend enough time on each website.", "The students tried hard but could not find the information they needed."], answer: 0 },
           { q: "'A site's description of itself is the one account that is guaranteed to be favourable.' (paragraph D)", options: ["An organisation's own website should never be believed.", "Only a site's account of itself is certain to present it in a positive light.", "A site's 'About us' page is the best place to check its reputation."], answer: 1 },
@@ -57,7 +57,7 @@ export const I7_09: CourseUnit = {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
         instruction:
-          "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN. Find the sentence that the statement paraphrases and compare it word by word: FALSE needs a clear contradiction; if the passage is silent on the exact point, the answer is NOT GIVEN.",
+          "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. Find the sentence that the statement paraphrases and compare it word by word: FALSE needs a clear contradiction; if the passage is silent on the exact point, the answer is NOT GIVEN.",
         items: [
           { q: "The fact-checkers generally needed more time than the students to reach a decision about a site.", answer: "FALSE" },
           { q: "Some of the websites used in the study had been built by the research team.", answer: "NOT GIVEN" },
@@ -243,7 +243,7 @@ export const I7_09: CourseUnit = {
         kind: "choice",
         title: "IELTS Listening Part 3: Multiple choice (questions 1–5)",
         instruction:
-          "Choose the correct letter, a, b or c. In Part 3 the speakers often mention every option, so listen for the one they finally agree on: a plan that changes, an idea one speaker rejects, or a word like 'actually' that corrects what came before.",
+          "Choose the correct letter, A, B or C. In Part 3 the speakers often mention every option, so listen for the one they finally agree on: a plan that changes, an idea one speaker rejects, or a word like 'actually' that corrects what came before.",
         items: [
           { q: "1. Why did the students change their main argument?", options: ["Their tutor thought it would be too difficult to prove.", "Most of the sharing happened where no algorithm selects content.", "The platforms had already removed the story."], answer: 1 },
           { q: "2. What is the students' argument now?", options: ["People judge a message mainly by the person who sends it.", "Messages that cause fear are shared more than other messages.", "Private groups spread rumours faster than public pages."], answer: 0 },

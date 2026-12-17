@@ -209,7 +209,7 @@ export const B2_08: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Listen once. Choose the correct answer, a, b or c.",
+        instruction: "Listen once. Choose the correct answer, A, B or C.",
         items: [
           { q: "Why does Khánh mention his grandmother?", options: ["to describe her job at the market", "to show how traditional knowledge is being lost", "to explain why he moved to Hà Nội"], answer: 1 },
           { q: "What surprised Sophie when she first came to Vietnam?", options: ["how traditional everything was", "how Western the cities were", "how old and new were mixed together"], answer: 2 },

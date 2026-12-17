@@ -58,7 +58,7 @@ export const I5_09: CourseUnit = {
       {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
-        instruction: "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+        instruction: "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
           { q: "Some solar panels are switched off even when they are working normally.", answer: "TRUE" },
           { q: "Most of the large batteries beside Vietnamese solar farms are imported.", answer: "NOT GIVEN" },
@@ -70,7 +70,7 @@ export const I5_09: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "According to paragraph B, why can solar power lose much of its value?", options: ["It costs more to produce than coal or gas.", "It is sometimes produced when it is not needed.", "It can only be produced in a few provinces."], answer: 1 },
           { q: "What is Dr Bảo's view of batteries?", options: ["They react too slowly to sudden changes in demand.", "They will soon be cheap enough to replace pumped storage.", "They work well for short gaps but not for long periods."], answer: 2 },
@@ -231,7 +231,7 @@ export const I5_09: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 4: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "What was the average fall in temperature in top-floor flats with white roofs?", options: ["about two degrees", "about one and a half degrees", "three to four degrees"], answer: 1 },
           { q: "What does the lecturer say about modern inverter air conditioners?", options: ["Governments should ban older models immediately.", "They are too expensive for most households.", "They use around thirty percent less electricity than older models."], answer: 2 },

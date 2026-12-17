@@ -46,7 +46,7 @@ export const C2_05: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct answer, a, b or c.",
+        instruction: "Choose the correct answer, A, B or C.",
         items: [
           {
             q: "What point does the writer make about the national output figure in paragraph A?",
@@ -243,7 +243,7 @@ export const C2_05: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct answer, a, b or c.",
+        instruction: "Choose the correct answer, A, B or C.",
         items: [
           { q: "What did Dr Lâm expect when the survey began?", options: ["that loneliness would be the main finding", "that income would explain most of the results", "that the response rate would be low"], answer: 1 },
           { q: "Why is Dr Lâm cautious about the results on parks?", options: ["Too few residents live near a park.", "The effect on anxiety was very small.", "People who live near parks may differ in other ways."], answer: 2 },
@@ -372,7 +372,7 @@ export const C2_05: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (opinion)",
         task: 2,
         prompt:
-          "Some people argue that governments should judge a country's progress by the wellbeing of its citizens rather than by economic growth. To what extent do you agree or disagree? Write at least 250 words.",
+          "Some people argue that governments should judge a country's progress by the wellbeing of its citizens rather than by economic growth. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "280–330 words",
         plan: [
           { role: "Introduction", idea: "Paraphrase; state a qualified position", develop: ["wellbeing should be the goal", "growth remains an indispensable means, so 'rather than' goes too far"] },

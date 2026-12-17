@@ -213,7 +213,7 @@ export const B2_04: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "What does Mai say about the graduates her university surveyed?", options: ["Most of them had lost their jobs to automation.", "Many were anxious, but most were doing well.", "Very few of them were worried about the future."], answer: 1 },
           { q: "Which skill does Mai say surprises people?", options: ["the ability to learn quickly", "working with data", "speaking English"], answer: 0 },

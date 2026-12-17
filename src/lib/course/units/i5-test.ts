@@ -26,7 +26,7 @@ export const I5_TEST: CourseCheck = {
         kind: "tfng",
         title: "Questions 1–5: True / False / Not Given",
         instruction:
-          "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN. FALSE means the passage says the opposite; NOT GIVEN means the passage does not say. Do not use your own knowledge.",
+          "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. FALSE means the passage says the opposite; NOT GIVEN means the passage does not say. Do not use your own knowledge.",
         items: [
           { q: "The urban heat island effect is mainly caused by the large number of vehicles in cities.", answer: "FALSE" },
           { q: "Between 2005 and 2025, the area of water and green space in Hà Nội fell by roughly one third.", answer: "TRUE" },
@@ -66,7 +66,7 @@ export const I5_TEST: CourseCheck = {
     {
       kind: "choice",
       title: "A. Grammar: choose the correct answer",
-      instruction: "Choose the correct answer, a, b or c.",
+      instruction: "Choose the correct answer, A, B or C.",
       items: [
         { q: "Since 2020, the number of students taking the test ___ by almost 40%.", options: ["rose", "has risen", "is rising"], answer: 1 },
         { q: "Rents in the city centre are ___ those in the suburbs.", options: ["nearly twice as high as", "nearly twice higher than", "nearly as twice high as"], answer: 0 },

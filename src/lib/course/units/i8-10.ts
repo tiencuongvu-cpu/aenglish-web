@@ -71,7 +71,7 @@ export const I8_10: CourseUnit = {
       {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
-        instruction: "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+        instruction: "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
           { q: "No other type of grid storage in the world comes close to pumped hydro in size.", answer: "TRUE" },
           { q: "Lithium-ion batteries keep their original performance throughout their working life.", answer: "FALSE" },
@@ -232,7 +232,7 @@ export const I8_10: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 4: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why do many coal plants now have low capacity factors?", options: ["Cheaper sources are used first, so coal plants run less often.", "They have become less reliable as they have aged.", "Many have been converted to burn other fuels."], answer: 0 },
           { q: "In the practice data for 2022, solar power", options: ["generated more electricity than coal for the first time.", "had more capacity than coal but generated far less electricity.", "had a higher capacity factor than coal."], answer: 1 },

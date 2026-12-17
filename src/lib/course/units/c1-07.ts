@@ -320,7 +320,7 @@ export const C1_07: CourseUnit = {
         label: "Writing 1 · IELTS Task 1 (line graph)",
         task: 1,
         prompt:
-          "The graph shows the number of birds in three groups counted each winter at a coastal wetland in Vietnam between 1995 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "The graph shows the number of birds in three groups counted each winter at a coastal wetland in Vietnam between 1995 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
         table: {
           caption: "Birds counted each winter at a coastal wetland, 1995–2025 (practice data)",
           head: ["Bird group", "1995", "2005", "2015", "2025"],
@@ -345,7 +345,7 @@ export const C1_07: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (causes and solutions)",
         task: 2,
         prompt:
-          "Many species of animals and plants are now in danger of disappearing. What are the main causes of this problem, and what measures could be taken to solve it?",
+          "Many species of animals and plants are now in danger of disappearing. What are the main causes of this problem, and what measures could be taken to solve it? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "270–320 words (the test asks for at least 250)",
         plan: [
           { role: "Introduction", idea: "Paraphrase; say what the essay will do", develop: ["examine the causes and suggest measures"] },

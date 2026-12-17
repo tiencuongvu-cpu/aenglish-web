@@ -59,7 +59,7 @@ export const I7_07: CourseUnit = {
       {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
-        instruction: "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+        instruction: "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
           { q: "In Dr Hương's experiment, volunteers with cards spent more mainly on the items they had planned to buy.", answer: "FALSE" },
           { q: "Most users of 'buy now, pay later' schemes fail to repay on time.", answer: "FALSE" },
@@ -231,7 +231,7 @@ export const I7_07: CourseUnit = {
         kind: "choice",
         title: "IELTS Listening Part 2: Multiple choice",
         instruction:
-          "Choose the correct letter, a, b or c. Part 2 speakers often mention a wrong option first and then correct it, or say what people assume before giving the real reason.",
+          "Choose the correct letter, A, B or C. Part 2 speakers often mention a wrong option first and then correct it, or say what people assume before giving the real reason.",
         items: [
           { q: "Compared with the old market, the new market has", options: ["more stalls, but they are smaller.", "fewer stalls, but they are larger.", "the same number of stalls, with better drainage."], answer: 1 },
           { q: "According to the speaker, fresh produce at the market is", options: ["cheaper than in the supermarkets nearby.", "more expensive than before the renovation in every case.", "sold at the same price as in the city centre."], answer: 0 },

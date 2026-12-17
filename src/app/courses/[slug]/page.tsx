@@ -36,9 +36,11 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
     ["IELTS", c.series === "ielts" ? c.plan.ielts : `${c.plan.ielts} by the end of the level`],
     ["Vocabulary", c.plan.newWords],
     ["Reading", c.plan.readingWords],
+    ["Listening", c.plan.listening],
     ["Writing", c.plan.writing],
     ["Speaking", c.plan.speaking],
     ["Study time", c.plan.hours],
+    ...(c.plan.exam ? ([["Level", c.plan.exam]] as [string, string][]) : []),
   ];
 
   return (

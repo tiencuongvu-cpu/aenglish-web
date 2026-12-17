@@ -45,7 +45,7 @@ export const I5_11: CourseUnit = {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
         instruction:
-          "Choose the correct letter, a, b or c. Find the part of the passage that the question is about, then check every option against it. A wrong option often uses words from the passage but changes the meaning, mixes up two details or says something the passage does not say.",
+          "Choose the correct letter, A, B or C. Find the part of the passage that the question is about, then check every option against it. A wrong option often uses words from the passage but changes the meaning, mixes up two details or says something the passage does not say.",
         items: [
           { q: "According to paragraph B, why did young people lose interest in the troupe?", options: ["They preferred modern forms of entertainment.", "The troupe's leader refused to teach them.", "They could earn a regular wage in factories."], answer: 2 },
           { q: "Why had the last carver in the village stopped working?", options: ["He had found a job in a factory.", "He could no longer see well enough.", "There was no fig wood left in the area."], answer: 1 },
@@ -70,7 +70,7 @@ export const I5_11: CourseUnit = {
       {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
-        instruction: "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+        instruction: "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
           { q: "Performances for tourists are shorter than the traditional performance.", answer: "TRUE" },
           { q: "The new play about the turtle was written by one of the young members.", answer: "NOT GIVEN" },
@@ -223,7 +223,7 @@ export const I5_11: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 4: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Which stage of papermaking needs the most skill?", options: ["pounding the bark", "lifting the fibres on the screen", "drying the sheets"], answer: 1 },
           { q: "According to the lecturer, what gives most hope for the future of the craft?", options: ["detailed written records of the process", "new museums of traditional paper", "workshops training young people"], answer: 2 },

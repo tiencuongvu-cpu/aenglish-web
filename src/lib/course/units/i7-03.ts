@@ -70,7 +70,7 @@ export const I7_03: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           {
             q: "What point does the writer make in paragraph A?",
@@ -252,7 +252,7 @@ export const I7_03: CourseUnit = {
         kind: "choice",
         title: "IELTS Listening Part 3: Multiple choice",
         instruction:
-          "Choose the correct letter, a, b or c. In Part 3, the first idea a speaker mentions is often rejected or changed by another speaker: wait until the speakers agree before you choose.",
+          "Choose the correct letter, A, B or C. In Part 3, the first idea a speaker mentions is often rejected or changed by another speaker: wait until the speakers agree before you choose.",
         items: [
           {
             q: "Why did the students change the focus of their project?",

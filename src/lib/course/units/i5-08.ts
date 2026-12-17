@@ -58,7 +58,7 @@ export const I5_08: CourseUnit = {
       {
         kind: "tfng",
         title: "IELTS Reading: True / False / Not Given",
-        instruction: "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+        instruction: "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
           { q: "The island's population has doubled over the last ten years.", answer: "NOT GIVEN" },
           { q: "Most visitors arrive during the summer months or at weekends.", answer: "TRUE" },
@@ -219,7 +219,7 @@ export const I5_08: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening Part 2: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why does the group leave at seven o'clock?", options: ["to avoid walking in the greatest heat", "to catch a bus to the village", "because the path closes later in the day"], answer: 0 },
           { q: "Why is the first day's walk longer than planned?", options: ["The group will visit the waterfall first.", "The lower path is closed.", "The homestay has moved."], answer: 1 },

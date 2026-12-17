@@ -223,7 +223,7 @@ export const B2_03: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, a, b or c.",
+        instruction: "Choose the correct letter, A, B or C.",
         items: [
           { q: "Why will the event not be held at the health station?", options: ["The station is closed on Sundays.", "There is not enough space there.", "The school has offered its hall for free."], answer: 1 },
           { q: "Who will have a blood test for sugar levels?", options: ["everyone who books in advance", "children under twelve", "adults over forty"], answer: 2 },

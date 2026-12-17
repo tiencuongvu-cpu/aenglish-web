@@ -319,7 +319,7 @@ export const C1_06: CourseUnit = {
         label: "Writing 1 · IELTS Task 1 (bar chart)",
         task: 1,
         prompt:
-          "The bar chart shows the percentage of students in three age groups at a language centre in Hà Nội who used AI tools for four study purposes in 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "The bar chart shows the percentage of students in three age groups at a language centre in Hà Nội who used AI tools for four study purposes in 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
         table: {
           caption: "Students using AI tools for each purpose, by age group, 2025 (%, practice data)",
           head: ["Purpose", "Aged 13–15", "Aged 16–18", "Aged 19–25"],
@@ -345,7 +345,7 @@ export const C1_06: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (advantages and disadvantages)",
         task: 2,
         prompt:
-          "Many schools now use artificial intelligence programs to mark students' homework and give them feedback. Do the advantages of this development outweigh the disadvantages?",
+          "Many schools now use artificial intelligence programs to mark students' homework and give them feedback. Do the advantages of this development outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "270–320 words (the test asks for at least 250)",
         plan: [
           { role: "Introduction", idea: "Paraphrase; clear answer with a condition", develop: ["advantages outweigh, provided AI supports teachers rather than replaces them"] },

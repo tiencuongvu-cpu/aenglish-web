@@ -57,8 +57,10 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
             <ul className="mt-5 grid max-w-3xl gap-1 text-[15px] text-ink-2 sm:grid-cols-2">
               <li><b>Vocabulary:</b> {plan.newWords}</li>
               <li><b>Reading texts:</b> {plan.readingWords}</li>
+              <li><b>Listening:</b> {plan.listening}</li>
               <li><b>Writing:</b> {plan.writing}</li>
               <li><b>Speaking:</b> {plan.speaking}</li>
+              {plan.exam && <li><b>Level:</b> {plan.exam}</li>}
             </ul>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href={introHref(course)} className="btn">Programme, schedule and price</Link>

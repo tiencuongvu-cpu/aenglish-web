@@ -317,7 +317,7 @@ export const C1_05: CourseUnit = {
         label: "Writing 1 · IELTS Task 1 (map)",
         task: 1,
         prompt:
-          "The maps show the site of Đông Hòa District Hospital in 2006 and today (practice data). The main road runs along the south side of the site. In 2006 there was a two-storey main building in the centre, an open field with trees to the west, a car park to the north, staff housing to the east and a single entrance from the main road. Today the main building has a third floor, the field has become an emergency department, the car park has been replaced by an outpatient building with parking underneath, the staff housing has been replaced by a pharmacy and a patients' garden, there are two entrances, and a covered walkway links the buildings. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "The maps show the site of Đông Hòa District Hospital in 2006 and today (practice data). The main road runs along the south side of the site. In 2006 there was a two-storey main building in the centre, an open field with trees to the west, a car park to the north, staff housing to the east and a single entrance from the main road. Today the main building has a third floor, the field has become an emergency department, the car park has been replaced by an outpatient building with parking underneath, the staff housing has been replaced by a pharmacy and a patients' garden, there are two entrances, and a covered walkway links the buildings. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
         table: {
           caption: "Đông Hòa District Hospital site, 2006 and today (practice data)",
           head: ["Part of the site", "2006", "Today"],
@@ -345,7 +345,7 @@ export const C1_05: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (opinion)",
         task: 2,
         prompt:
-          "In many countries, people go straight to large hospitals even for minor illnesses, and these hospitals are becoming overcrowded. Some people believe that patients should be required to visit a local clinic before they can see a hospital specialist. To what extent do you agree or disagree?",
+          "In many countries, people go straight to large hospitals even for minor illnesses, and these hospitals are becoming overcrowded. Some people believe that patients should be required to visit a local clinic before they can see a hospital specialist. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "270–320 words (the test asks for at least 250)",
         plan: [
           { role: "Introduction", idea: "Paraphrase; give a qualified position", develop: ["agree in principle, but only with investment and exceptions"] },

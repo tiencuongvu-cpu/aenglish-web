@@ -352,7 +352,7 @@ export const C2_02: CourseUnit = {
         label: "Writing 1 · IELTS Task 1 (table)",
         task: 1,
         prompt:
-          "The table below shows how land in Sông Mai, a provincial city, was used in 2005, 2015 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "The table below shows how land in Sông Mai, a provincial city, was used in 2005, 2015 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
         table: {
           caption: "Land use in Sông Mai (% of the city's total area)",
           head: ["Type of land use", "2005", "2015", "2025"],
@@ -381,7 +381,7 @@ export const C2_02: CourseUnit = {
         label: "Writing 2 · IELTS Task 2 (opinion)",
         task: 2,
         prompt:
-          "In many countries, large cities are spreading rapidly into the countryside. Some people believe that governments should limit the growth of large cities and invest in smaller towns instead. To what extent do you agree or disagree?",
+          "In many countries, large cities are spreading rapidly into the countryside. Some people believe that governments should limit the growth of large cities and invest in smaller towns instead. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
         target: "280–330 words",
         plan: [
           { role: "Introduction", idea: "Paraphrase; a qualified position", develop: ["support smaller towns, but limiting cities would be ineffective"] },

@@ -11,11 +11,12 @@ import { z } from "zod";
 import { createClient } from "@/lib/supabase/server";
 import { canManage, classRole } from "@/lib/class-access";
 import { aiProviders, askJson, takeBudget } from "@/lib/ai/chat";
-import { applyDiscount, billState, dmy, owed, templateReminder, vnd, vnToday, type Bill, type Discount, type FeeCycle, type Payment } from "@/lib/fees";
+import { applyDiscount, billState, earlyBirdOff, dmy, owed, templateReminder, vnd, vnToday, type Bill, type Discount, type FeeCycle, type Payment } from "@/lib/fees";
 
 type Result = { ok?: string; error?: string };
 
 const NOT_ON = "Fee tracking needs the database update first (update 017). Ask the admin to run it.";
+const NOT_ON_020 = "Early-bird prices, points and teacher pay need the database update first (update 020). Ask the admin to run it.";
 const friendly = (m: string) => (/fee_payments|fee_discounts|due_date|fee_amount|fee_cycle|reminded_at|discount/.test(m) ? NOT_ON : /row-level security|permission/i.test(m) ? "You can only change fees for students in classes you manage." : m);
 
 async function ctx() {
@@ -48,18 +49,42 @@ const money = (v: unknown) => {
 };
 const isDate = (s: unknown): s is string => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s);
 
-/** Set a class's fee plan: amount per cycle and the day of the month bills are due. */
-export async function setClassPlan(classId: string, form: { amount: string; cycle: string; dueDay: string }): Promise<Result> {
+/** Set a class's fee plan: amount per cycle, the day bills are due, and an early-bird offer (update 020). */
+export async function setClassPlan(classId: string, form: { amount: string; cycle: string; dueDay: string; earlyPercent?: string; earlyUntil?: string }): Promise<Result> {
   try {
     const { supabase } = await managerOf(classId);
     const amount = form.amount.trim() ? money(form.amount) : null;
     if (form.amount.trim() && amount == null) return { error: "Write the fee in đồng, e.g. 1200000." };
     const cycle = (["month", "term", "course"] as const).includes(form.cycle as FeeCycle) ? form.cycle : "month";
     const day = Math.min(28, Math.max(1, Number(form.dueDay) || 5));
-    const { error } = await supabase.from("classes").update({ fee_amount: amount, fee_cycle: amount == null ? null : cycle, fee_due_day: amount == null ? null : day }).eq("id", classId);
-    if (error) return { error: friendly(error.message) };
+    const pct = Math.round(Number(form.earlyPercent || 0));
+    if (!Number.isFinite(pct) || pct < 0 || pct > 100) return { error: "The early-bird discount is a percentage from 0 to 100." };
+    const until = pct && amount != null ? form.earlyUntil ?? "" : "";
+    if (pct && amount != null && !isDate(until)) return { error: "Pick the last day to register for the early-bird price." };
+    const row: Record<string, unknown> = { fee_amount: amount, fee_cycle: amount == null ? null : cycle, fee_due_day: amount == null ? null : day };
+    if (form.earlyPercent !== undefined) Object.assign(row, { fee_early_percent: pct && amount != null ? pct : null, fee_early_until: pct && amount != null ? until : null });
+    const { error } = await supabase.from("classes").update(row).eq("id", classId);
+    if (error) return { error: /fee_early/.test(error.message) ? NOT_ON_020 : friendly(error.message) };
     refresh(classId);
-    return { ok: amount == null ? "Fee plan cleared." : `Fee plan saved: ${vnd(amount)} ${cycle === "month" ? "per month" : cycle === "term" ? "per term" : "per course"}, due on day ${day}.` };
+    const per = cycle === "month" ? "per month" : cycle === "term" ? "per term" : "per course";
+    return { ok: amount == null ? "Fee plan cleared." : `Fee plan saved: ${vnd(amount)} ${per}, due on day ${day}.${pct ? ` Early-bird: ${pct}% off for students who join by ${dmy(until)}.` : ""}` };
+  } catch (e) {
+    return { error: (e as Error).message };
+  }
+}
+
+/** The admin sets the teacher's share of the fees received for a class (teacher pay, update 020). */
+export async function setTeacherShare(classId: string, share: string): Promise<Result> {
+  try {
+    const { supabase, isAdmin } = await ctx();
+    if (!isAdmin) return { error: "Only the admin sets teacher pay." };
+    const n = share.trim() === "" ? null : Math.round(Number(share));
+    if (n != null && (!Number.isFinite(n) || n < 0 || n > 100)) return { error: "The teacher's share is a percentage from 0 to 100." };
+    const { error } = await supabase.from("classes").update({ teacher_share: n }).eq("id", classId);
+    if (error) return { error: /teacher_share/.test(error.message) ? NOT_ON_020 : friendly(error.message) };
+    refresh(classId);
+    revalidatePath("/admin/fees");
+    return { ok: n == null ? "Teacher share cleared." : `The teacher gets ${n}% of the fees received for this class.` };
   } catch (e) {
     return { error: (e as Error).message };
   }
@@ -100,29 +125,47 @@ export async function createBills(classId: string, form: { period: string; due: 
     if (!period) return { error: "Write what the bill is for, e.g. “January 2027”." };
     if (!isDate(form.due)) return { error: "Pick a due date." };
     const [{ data: cls }, { data: members }, { data: discounts, error: dErr }, { data: existing, error: eErr }] = await Promise.all([
-      supabase.from("classes").select("fee_amount").eq("id", classId).single(),
-      supabase.from("class_members").select("student_id").eq("class_id", classId),
+      supabase.from("classes").select("*").eq("id", classId).single(),
+      supabase.from("class_members").select("student_id, joined_at").eq("class_id", classId),
       supabase.from("fee_discounts").select("class_id, student_id, kind, value, reason").eq("class_id", classId),
       supabase.from("fee_records").select("student_id").eq("class_id", classId).eq("period", period),
     ]);
     if (dErr || eErr) return { error: friendly((dErr ?? eErr)!.message) };
-    const base = form.amount.trim() ? money(form.amount) : ((cls as { fee_amount?: number | null } | null)?.fee_amount ?? null);
+    const plan = (cls ?? {}) as { fee_amount?: number | null; fee_early_percent?: number | null; fee_early_until?: string | null };
+    const base = form.amount.trim() ? money(form.amount) : (plan.fee_amount ?? null);
     if (base == null) return { error: "Set the class fee plan first, or write an amount for this bill." };
-    const inClass = new Set((members ?? []).map((m) => m.student_id));
+    // Update 020 adds the early-bird columns; before it, bills are made the old way.
+    const has020 = "fee_early_percent" in plan;
+    const joined = new Map((members ?? []).map((m) => [m.student_id as string, String((m as { joined_at?: string }).joined_at ?? "")]));
+    const inClass = new Set(joined.keys());
     const already = new Set((existing ?? []).map((r) => r.student_id));
     const wanted = (form.studentIds.length ? form.studentIds : [...inClass]).filter((id) => inClass.has(id));
     const ids = [...new Set(wanted)].filter((id) => !already.has(id)).slice(0, 300);
     if (!ids.length) return { error: wanted.length ? `Everyone picked already has a bill for “${period}”.` : "There are no students in this class yet." };
     const disc = new Map(((discounts ?? []) as Discount[]).map((d) => [d.student_id, d]));
+    let earlyCount = 0;
     const rows = ids.map((student_id) => {
-      const { amount, discount } = applyDiscount(base, disc.get(student_id));
-      return { student_id, class_id: classId, period, amount, discount, due_date: form.due, status: amount === 0 ? "waived" : "due", note: form.note.trim().slice(0, 300) || null, created_by: userId };
+      const early = earlyBirdOff(base, plan.fee_early_percent, plan.fee_early_until, joined.get(student_id));
+      if (early) earlyCount++;
+      const { amount, discount } = applyDiscount(base - early, disc.get(student_id));
+      return {
+        student_id,
+        class_id: classId,
+        period,
+        amount,
+        discount: discount + early,
+        ...(has020 ? { list_price: base, early_discount: early } : {}),
+        due_date: form.due,
+        status: amount === 0 ? "waived" : "due",
+        note: form.note.trim().slice(0, 300) || null,
+        created_by: userId,
+      };
     });
     const { error } = await supabase.from("fee_records").insert(rows);
     if (error) return { error: friendly(error.message) };
     refresh(classId);
     const skipped = wanted.length - ids.length;
-    return { ok: `${ids.length} bill${ids.length === 1 ? "" : "s"} created for “${period}”, due ${dmy(form.due)}.${skipped ? ` ${skipped} student${skipped === 1 ? " already had" : "s already had"} one.` : ""}` };
+    return { ok: `${ids.length} bill${ids.length === 1 ? "" : "s"} created for “${period}”, due ${dmy(form.due)}.${earlyCount ? ` ${earlyCount} with the early-bird price.` : ""}${skipped ? ` ${skipped} student${skipped === 1 ? " already had" : "s already had"} one.` : ""}` };
   } catch (e) {
     return { error: (e as Error).message };
   }
@@ -290,6 +333,41 @@ export async function markReminded(feeIds: string[]): Promise<Result> {
     if (error) return { error: friendly(error.message) };
     refresh(data?.[0]?.class_id);
     return { ok: "Noted: reminder sent today." };
+  } catch (e) {
+    return { error: (e as Error).message };
+  }
+}
+
+/** The admin writes down money paid to a teacher for a month (teacher pay, update 020). No money moves on the site. */
+export async function recordPayout(form: { teacherId: string; month: string; amount: string; paidOn: string; method: string; note: string }): Promise<Result> {
+  try {
+    const { supabase, isAdmin, userId } = await ctx();
+    if (!isAdmin) return { error: "Only the admin records teacher pay." };
+    const amount = money(form.amount);
+    if (!amount) return { error: "Write the amount paid in đồng, e.g. 3000000." };
+    if (!/^\d{4}-\d{2}$/.test(form.month)) return { error: "Pick the month this pay is for." };
+    if (!isDate(form.paidOn)) return { error: "Pick the day it was paid." };
+    const method = ["cash", "bank", "other"].includes(form.method) ? form.method : "bank";
+    const { error } = await supabase.from("teacher_payouts").insert({ teacher_id: form.teacherId, month: form.month, amount, paid_on: form.paidOn, method, note: form.note.trim().slice(0, 300) || null, created_by: userId });
+    if (error) return { error: /teacher_payouts/.test(error.message) ? NOT_ON_020 : friendly(error.message) };
+    revalidatePath("/admin/fees");
+    revalidatePath("/teacher/fees");
+    return { ok: `Teacher pay of ${vnd(amount)} recorded for ${form.month}.` };
+  } catch (e) {
+    return { error: (e as Error).message };
+  }
+}
+
+/** The admin removes a teacher pay record written by mistake. */
+export async function deletePayout(id: string): Promise<Result> {
+  try {
+    const { supabase, isAdmin } = await ctx();
+    if (!isAdmin) return { error: "Only the admin changes teacher pay." };
+    const { error } = await supabase.from("teacher_payouts").delete().eq("id", id);
+    if (error) return { error: friendly(error.message) };
+    revalidatePath("/admin/fees");
+    revalidatePath("/teacher/fees");
+    return { ok: "Removed." };
   } catch (e) {
     return { error: (e as Error).message };
   }

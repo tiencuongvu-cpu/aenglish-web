@@ -17,6 +17,7 @@ const SECTIONS: [keyof Settings, string, string, string][] = [
   ["levels", "Courses", "The four levels on the home page and the Courses page.", "/courses"],
   ["loop", "How a week works", "The five steps on the dark band of the home page.", "/"],
   ["levelTest", "Level check questions", "The free level check. The result depends on the share of right answers.", "/level-test"],
+  ["fees", "Fee notices", "How students and parents pay. It shows under every fee notice on the student dashboard.", "/student#fees"],
   ["contact", "Contact details", "Email and opening hours on the Contact page.", "/contact"],
   ["game", "Pig Talk settings", "Turn the game on or off and set the daily limit.", "/play"],
 ];

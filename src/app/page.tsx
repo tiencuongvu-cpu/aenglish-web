@@ -14,7 +14,7 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { SayButton } from "@/components/Speak";
 import PigBoard from "@/components/pig/PigBoard";
-import { getSettings } from "@/lib/content/settings";
+import { getSettings, promoLive } from "@/lib/content/settings";
 import { levelColor } from "@/lib/format";
 import { parseLesson } from "@/lib/lesson";
 import { HELLO_SLUG, postDate, readingMinutes, type Post } from "@/lib/posts";
@@ -77,7 +77,7 @@ export default async function Home() {
   return (
     <>
       <SiteHeader />
-      {settings.promo.enabled && (
+      {promoLive(settings.promo) && (
         <PromoBanner promo={settings.promo} stats={testCounts()} />
       )}
       <Ticker

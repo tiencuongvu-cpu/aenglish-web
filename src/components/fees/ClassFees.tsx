@@ -2,15 +2,21 @@
 
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
-import { createBills, setClassPlan, setDiscount } from "@/app/fees/actions";
+import { createBills, setClassPlan, setDiscount, setTeacherShare } from "@/app/fees/actions";
 import BillList from "@/components/fees/BillList";
 import ReminderBox from "@/components/fees/ReminderBox";
-import { addToTotals, billState, CYCLE_LABEL, discountText, emptyTotals, nextPeriod, owed, STATE_LABEL, STATE_TONE, vnd, vnToday, type Bill, type BillState, type Discount, type FeeCycle, type Payment } from "@/lib/fees";
+import { addToTotals, billState, CYCLE_LABEL, dmy, discountText, emptyTotals, nextPeriod, owed, STATE_LABEL, STATE_TONE, vnd, vnToday, type Bill, type BillState, type Discount, type FeeCycle, type Payment } from "@/lib/fees";
 import { stateLabel, useBusy } from "@/lib/use-action";
 
 type Student = { id: string; name: string; email: string | null };
-type Plan = { amount: number | null; cycle: FeeCycle | null; dueDay: number | null };
+type Plan = { amount: number | null; cycle: FeeCycle | null; dueDay: number | null; earlyPercent?: number | null; earlyUntil?: string | null; teacherShare?: number | null };
 type Res = { ok?: string; error?: string };
+
+/** Course prices (Vu, 17 Dec 2026) with the spring early-bird: 30% off for joining by 31 December 2026. */
+const PRESETS = [
+  { label: "Core English course: 3,000,000 đ", amount: 3_000_000 },
+  { label: "Academic IELTS course: 6,000,000 đ", amount: 6_000_000 },
+];
 
 const WORST: BillState[] = ["overdue", "partial", "due", "paid", "waived"];
 
@@ -64,6 +70,8 @@ export default function ClassFees({ classId, plan, students, bills, payments, di
           <div className="flex flex-wrap items-center gap-3">
             <p className="mr-auto">
               <b>Fee plan:</b> {plan.amount != null ? `${vnd(plan.amount)} ${CYCLE_LABEL[plan.cycle ?? "month"]}, due on day ${plan.dueDay ?? 5} of the month` : "not set"}
+              {plan.amount != null && plan.earlyPercent ? <><br /><b>Early-bird:</b> {plan.earlyPercent}% off ({vnd(Math.round((plan.amount * plan.earlyPercent) / 100))}) for students who join by {dmy(plan.earlyUntil)}</> : null}
+              {plan.teacherShare != null && (isAdmin || manage) ? <><br /><b>Teacher pay:</b> {plan.teacherShare}% of the fees received</> : null}
             </p>
             {manage && <button type="button" className="btn-soft text-sm" onClick={() => setEditPlan(true)}>Change plan</button>}
           </div>
@@ -73,10 +81,28 @@ export default function ClassFees({ classId, plan, students, bills, payments, di
             onSubmit={(e) => {
               e.preventDefault();
               const f = new FormData(e.currentTarget);
-              act("plan", () => setClassPlan(classId, { amount: String(f.get("amount") ?? ""), cycle: String(f.get("cycle") ?? "month"), dueDay: String(f.get("dueDay") ?? "5") }), () => setEditPlan(false));
+              act("plan", () => setClassPlan(classId, { amount: String(f.get("amount") ?? ""), cycle: String(f.get("cycle") ?? "month"), dueDay: String(f.get("dueDay") ?? "5"), earlyPercent: String(f.get("earlyPercent") ?? ""), earlyUntil: String(f.get("earlyUntil") ?? "") }), () => setEditPlan(false));
             }}
           >
             <p className="font-bold sm:col-span-4">Fee plan for this class</p>
+            <div className="flex flex-wrap gap-2 sm:col-span-4">
+              {PRESETS.map((p) => (
+                <button
+                  key={p.label}
+                  type="button"
+                  className="btn-soft text-sm"
+                  onClick={(e) => {
+                    const form = e.currentTarget.form!;
+                    (form.elements.namedItem("amount") as HTMLInputElement).value = String(p.amount);
+                    (form.elements.namedItem("cycle") as HTMLSelectElement).value = "course";
+                    (form.elements.namedItem("earlyPercent") as HTMLInputElement).value = "30";
+                    (form.elements.namedItem("earlyUntil") as HTMLInputElement).value = "2026-12-31";
+                  }}
+                >
+                  {p.label}
+                </button>
+              ))}
+            </div>
             <label><span className="label">Fee (đồng)</span><input name="amount" className="input" inputMode="numeric" defaultValue={plan.amount ?? ""} placeholder="e.g. 1200000" /></label>
             <label><span className="label">How often</span>
               <select name="cycle" className="input" defaultValue={plan.cycle ?? "month"}><option value="month">Every month</option><option value="term">Every term</option><option value="course">Once per course</option></select>
@@ -86,12 +112,30 @@ export default function ClassFees({ classId, plan, students, bills, payments, di
               <button className="btn btn-accent" disabled={pending}>Save plan</button>
               {plan.amount != null && <button type="button" className="btn-ghost text-sm" onClick={() => setEditPlan(false)}>Cancel</button>}
             </div>
+            <label><span className="label">Early-bird % off</span><input name="earlyPercent" type="number" min={0} max={100} className="input" defaultValue={plan.earlyPercent ?? ""} placeholder="e.g. 30" /></label>
+            <label><span className="label">For students who join by</span><input name="earlyUntil" type="date" className="input" defaultValue={plan.earlyUntil ?? ""} /></label>
+            <p className="text-xs text-mute sm:col-span-4">The early-bird discount is taken off new bills for students who joined the class on or before that day. Aenglish points can take up to 20% more off, worked out on the full price.</p>
             <p className="text-xs text-mute sm:col-span-4">The plan fills in new bills. Changing it does not change bills that already exist. Leave the fee empty to clear the plan.</p>
           </form>
         ) : (
           <p><b>Fee plan:</b> not set yet. The class&apos;s main teacher or the admin sets it.</p>
         )}
         <Note where="plan" />
+        {isAdmin && (
+          <form
+            className="mt-3 flex flex-wrap items-end gap-2 border-t border-line pt-3"
+            onSubmit={(e) => {
+              e.preventDefault();
+              const f = new FormData(e.currentTarget);
+              act("share", () => setTeacherShare(classId, String(f.get("share") ?? "")));
+            }}
+          >
+            <label><span className="label">Teacher pay: % of fees received</span><input name="share" type="number" min={0} max={100} className="input w-28" defaultValue={plan.teacherShare ?? ""} placeholder="e.g. 40" /></label>
+            <button className="btn-soft text-sm" disabled={pending}>Save teacher pay</button>
+            <p className="basis-full text-xs text-mute">Only you (the admin) can change this. The class&apos;s main teacher sees what they have earned on their Fees page.</p>
+            <Note where="share" />
+          </form>
+        )}
       </div>
 
       {/* Create bills */}

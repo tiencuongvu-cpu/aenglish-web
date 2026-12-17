@@ -19,6 +19,7 @@ import {
 } from "./fixtures";
 import { C1, C2 } from "./fixtures";
 import { demoFees } from "./fees";
+import { boardName, computePoints, percentFor } from "@/lib/points";
 
 const T = (n: number) => `d0000000-0000-4000-8000-00000000000${n}`;
 
@@ -33,8 +34,14 @@ function db(): Record<string, Row[]> {
     // contact_email = "Email for tasks and messages": two username students already added one, so the
     // task emails and the weekly story email can be tried; the other username students have none yet.
     profiles: FX_PROFILES.map((p) => ({ ...p, contact_email: DEMO_STUDENT_EMAILS[p.username ?? ""] ?? null, can_create_classes: true, is_test: false, created_at: iso(-24 * 20) })),
-    classes: FX_CLASSES.map((c) => ({ ...c, created_at: iso(-24 * 20), ...(c.id === C1 ? { fee_amount: 1_500_000, fee_cycle: "month", fee_due_day: 5 } : {}) })),
+    classes: FX_CLASSES.map((c) => ({ ...c, created_at: iso(-24 * 20), ...(c.id === C1 ? { fee_amount: 1_500_000, fee_cycle: "month", fee_due_day: 5, fee_early_until: "2026-12-31", fee_early_percent: 30, teacher_share: 40 } : {}) })),
     ...demoFees(),
+    // Aenglish points (migration 020): two teacher awards; and last month's teacher pay for An.
+    points_ledger: [
+      { id: "dp000000-0000-4000-8000-000000000001", student_id: FX_MEMBERS[0].student_id, points: 50, kind: "award", reason: "Best Task 2 essay this week", fee_id: null, created_by: FX_CLASSES[0].teacher_id, created_at: iso(-24 * 2) },
+      { id: "dp000000-0000-4000-8000-000000000002", student_id: FX_MEMBERS[1].student_id, points: 30, kind: "award", reason: "Helped classmates with Part 2 notes", fee_id: null, created_by: FX_CLASSES[0].teacher_id, created_at: iso(-24 * 4) },
+    ],
+    teacher_payouts: [{ id: "dq000000-0000-4000-8000-000000000001", teacher_id: FX_CLASSES[0].teacher_id, month: new Date(Date.now() - 24 * 3600_000 * 30).toISOString().slice(0, 7), amount: 3_000_000, paid_on: iso(-24 * 12).slice(0, 10), method: "bank", note: null, created_by: null, created_at: iso(-24 * 12) }],
     class_members: FX_MEMBERS.map((m) => ({ ...m, joined_at: iso(-24 * 19) })),
     // Trần Thu Hà helps An mark the Speaking Club (a "marking only" teacher, migration 012).
     class_teachers: [{ class_id: C2, teacher_id: T(2), role: "marking", added_by: T(1), added_at: iso(-24 * 5) }],
@@ -229,6 +236,14 @@ function get(row: Row, path: string): unknown {
 /** What the signed-in user may see (a rough copy of the real Row Level Security). */
 export const SERVICE_UID = "__service__";
 
+/** Like public.teaches_student: the admin, or a teacher of a class the student is in. */
+function demoTeaches(data: Record<string, Row[]>, uid: string, sid: string) {
+  const me = data.profiles.find((p) => p.id === uid);
+  if (me?.role === "admin") return true;
+  if (me?.role !== "teacher") return false;
+  return data.class_members.some((m) => m.student_id === sid && data.classes.some((c) => c.id === m.class_id && (c.teacher_id === uid || (data.class_teachers ?? []).some((t) => t.class_id === c.id && t.teacher_id === uid))));
+}
+
 function visible(data: Record<string, Row[]>, table: string, row: Row, uid: string | null) {
   if (uid === SERVICE_UID) return true;
   const me = data.profiles.find((p) => p.id === uid);
@@ -283,6 +298,10 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
     case "fee_records":
     case "fee_discounts":
       return row.student_id === uid || (me?.role === "teacher" && myClasses.includes(row.class_id));
+    case "points_ledger":
+      return row.student_id === uid || demoTeaches(data, String(uid), String(row.student_id));
+    case "teacher_payouts":
+      return row.teacher_id === uid;
     case "fee_payments": {
       const bill = (data.fee_records ?? []).find((f) => f.id === row.fee_id);
       return !!bill && (bill.student_id === uid || (me?.role === "teacher" && myClasses.includes(bill.class_id)));
@@ -570,6 +589,47 @@ export function createDemoClient(uid: string | null) {
         const e = String(args.e ?? "").toLowerCase();
         const p = data.profiles.find((x) => String(x.email ?? (x.username ? `${x.username}@students.aenglish.online` : "")).toLowerCase() === e);
         return { data: p ? p.id : null, error: null };
+      }
+      if (name === "student_points") {
+        // Like the real function: own points, or a student of one of the signed-in teacher's classes.
+        const sid = String(args?.sid ?? uid ?? "");
+        if (!uid || !sid || !(sid === uid || demoTeaches(data, uid, sid))) return { data: [], error: null };
+        const spent = (data.points_ledger ?? []).filter((l) => l.student_id === sid && l.kind === "redeem");
+        return { data: [...computePoints(sid, data), { rule: "spent", times: spent.length, points: spent.reduce((a, l) => a + Number(l.points), 0) }], error: null };
+      }
+      if (name === "points_board") {
+        if (!uid) return { data: [], error: null };
+        const since = (args?.since as string | null) ?? null;
+        const rows = data.profiles
+          .filter((p) => p.role === "student" && p.status === "active" && p.points_board !== false && !p.is_test && String(p.full_name ?? "").trim())
+          .map((p) => ({ student_id: p.id, display_name: boardName(String(p.full_name)), points: computePoints(String(p.id), data, since).reduce((a, r) => a + r.points, 0) }))
+          .filter((r) => r.points > 0)
+          .sort((a, b) => b.points - a.points)
+          .slice(0, Math.max(1, Math.min(Number(args?.lim ?? 20), 100)));
+        return { data: rows, error: null };
+      }
+      if (name === "set_points_board") {
+        if (me) me.points_board = !!args?.show;
+        return { data: null, error: null };
+      }
+      if (name === "redeem_points") {
+        const bill = (data.fee_records ?? []).find((f) => f.id === args?.fid);
+        const fail = (message: string) => ({ data: null, error: { message } });
+        if (!bill || bill.student_id !== uid) return fail("This bill was not found.");
+        if (bill.status !== "due") return fail("This bill is already settled.");
+        if ((data.fee_payments ?? []).some((p) => p.fee_id === bill.id)) return fail("Points can only be used before any payment is made.");
+        const ledger = (data.points_ledger ??= []);
+        if (ledger.some((l) => l.fee_id === bill.id && l.kind === "redeem")) return fail("Points have already been used on this bill.");
+        const bal = computePoints(String(uid), data).filter((r) => r.rule !== "award").reduce((a, r) => a + r.points, 0) + ledger.filter((l) => l.student_id === uid).reduce((a, l) => a + Number(l.points), 0);
+        const pct = percentFor(bal);
+        if (pct < 1) return fail("You need at least 100 points to get 1% off.");
+        const base = Number(bill.list_price ?? Number(bill.amount) + Number(bill.discount ?? 0));
+        const off = Math.min(Number(bill.amount), Math.round((base * pct) / 100));
+        bill.amount = Number(bill.amount) - off;
+        bill.discount = Number(bill.discount ?? 0) + off;
+        bill.points_discount = Number(bill.points_discount ?? 0) + off;
+        ledger.push({ id: crypto.randomUUID(), student_id: uid, points: -pct * 100, kind: "redeem", reason: `${pct}% off ${bill.period}`, fee_id: bill.id, created_by: uid, created_at: new Date().toISOString() });
+        return { data: [{ percent: pct, points_used: pct * 100, off_amount: off, new_amount: bill.amount }], error: null };
       }
       if (name === "class_leaderboard") return { data: demoLeaderboard(data, String(args.cid)), error: null };
       if (name === "pig_leaderboard") return { data: demoPigBoard(data, Number(args?.lim ?? 10)), error: null };

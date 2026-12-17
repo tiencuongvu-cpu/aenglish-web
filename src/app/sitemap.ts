@@ -10,7 +10,7 @@ export const revalidate = 600;
 
 /** Tells Google which public pages exist (served at /sitemap.xml). */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const pages = ["", "/library", "/courses", "/course", "/level-test", "/play", "/word-game", "/ielts", "/books", "/writing", "/writing/guide", "/speaking", "/speaking/guide", "/tests", "/downloads", "/hall-of-fame", "/about", "/contact", "/trial", "/join", "/teach", "/privacy", "/terms"];
+  const pages = ["", "/library", "/courses", "/course", "/level-test", "/play", "/word-game", "/ielts", "/books", "/points", "/writing", "/writing/guide", "/speaking", "/speaking/guide", "/tests", "/downloads", "/hall-of-fame", "/about", "/contact", "/trial", "/join", "/teach", "/privacy", "/terms"];
   const posts = await publishedPosts();
   return [
     ...pages.map((p) => ({ url: `${BASE}${p}`, changeFrequency: "weekly" as const, priority: p === "" ? 1 : 0.7 })),

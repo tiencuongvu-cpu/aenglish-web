@@ -25,6 +25,12 @@ import WeeklyEmailCard from "@/components/student/WeeklyEmailCard";
 import { loadAchievements } from "@/lib/progress/badges";
 import HowToUse from "@/components/HowToUse";
 import ActionForm from "@/components/ActionForm";
+import StudentFees from "@/components/fees/StudentFees";
+import PointsCard from "@/components/points/PointsCard";
+import PointsBoard from "@/components/points/PointsBoard";
+import { loadFees } from "@/lib/fees-data";
+import { loadBoard, loadPoints } from "@/lib/points-data";
+import { getSettings } from "@/lib/content/settings";
 
 export const metadata = { title: "My dashboard" };
 
@@ -67,6 +73,8 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
     supabase.from("student_notes").select("id, kind, body, author_name, created_at").eq("student_id", user.id).order("created_at", { ascending: false }).limit(6),
   ]);
   const bandSeries = loadBandSeries(supabase, user.id);
+  // Fee notices and Aenglish points (migrations 017 and 020); each comes back empty until its update has run.
+  const feesAndPoints = Promise.all([loadFees(supabase, { studentId: user.id }), loadPoints(supabase), loadBoard(supabase, "month", 5), getSettings()]);
   const study = loadAchievements(supabase, user.id);
 
   const { data: memberships } = await supabase.from("class_members").select("classes(id, name, level, description)").eq("student_id", user.id);
@@ -86,7 +94,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
       ]),
       mine,
     ]);
-  const [{ stats, badges, words, latestLevel: levelCheck, lessons }] = await Promise.all([study, customIelts]);
+  const [[{ stats, badges, words, latestLevel: levelCheck, lessons }], [fees, myPoints, pointsBoard, settings]] = await Promise.all([Promise.all([study, customIelts]), feesAndPoints]);
   const pig = pigRow as { pig_name: string; kg: number; streak: number; talks: number } | null;
   const writing = (writingRows ?? []) as { id: string; task: number; prompt_id: string; overall: number; created_at: string }[];
   const speaking = (speakingRows ?? []) as { id: string; mode: string; set_id: string; overall: number; created_at: string }[];
@@ -177,6 +185,10 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
         </header>
 
         <HowToUse role="student" />
+
+        {fees.enabled && (
+          <StudentFees bills={fees.bills} payments={fees.payments} classNames={Object.fromEntries(classes.map((c) => [c.id, c.name]))} points={myPoints} howToPay={settings.fees.howToPay} />
+        )}
 
         {classes.length > 0 && (
           <section className="card-pop scroll-mt-24 p-6 sm:p-8" id="tasks" data-teacher-tasks>
@@ -318,6 +330,13 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
               </div>
               <BadgesCard {...badges} />
             </section>
+
+            {myPoints && (
+              <section className="grid gap-6 lg:grid-cols-[1.3fr_1fr] [&>*]:min-w-0" id="points">
+                <PointsCard s={myPoints} />
+                <PointsBoard rows={pointsBoard ?? []} me={user.id} title="Points board this month" note="Only given names are shown. You can leave the board on the points page." />
+              </section>
+            )}
 
             <section className="grid gap-6 lg:grid-cols-[1.5fr_1fr] [&>*]:min-w-0">
               <div className="rounded-3xl border border-line bg-butter-100 p-6">

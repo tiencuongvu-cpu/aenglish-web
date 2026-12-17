@@ -22,6 +22,10 @@ import { LessonResultsList, StudyWeekCard, type LevelCheck } from "@/components/
 import { EMPTY_STATS, loadStudyStats, type LessonResult } from "@/lib/progress/study";
 import ActionForm from "@/components/ActionForm";
 
+import PointsCard from "@/components/points/PointsCard";
+import AwardForm from "@/components/points/AwardForm";
+import { loadPoints } from "@/lib/points-data";
+
 export const metadata = { title: "Student progress", robots: { index: false } };
 const NOTE_STYLE: Record<string, [string, string]> = { praise: ["🎉 Praise", "bg-lime-100"], advice: ["💡 Advice", "bg-sky-100"], reminder: ["⏰ Reminder", "bg-butter-100"] };
 
@@ -45,9 +49,11 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
   const stats = statsMap.get(id) ?? EMPTY_STATS;
   // Monthly report for parents: this month and the two before (Vietnam time).
   const reportMonths = [0, -1, -2].map((o) => vnMonth(o)).map((v) => ({ value: v, label: monthName(v) }));
-  const [{ data: reportRows }, { data: linkRow }] = await Promise.all([
+  const [{ data: reportRows }, { data: linkRow }, points, { data: awardRows }] = await Promise.all([
     supabase.from("parent_reports").select("period, body, sent_at, sent_to").eq("student_id", id).in("period", reportMonths.map((m) => m.value)),
     supabase.from("parent_links").select("token").eq("student_id", id).maybeSingle(),
+    loadPoints(supabase, id),
+    supabase.from("points_ledger").select("id, points, kind, reason, created_at").eq("student_id", id).order("created_at", { ascending: false }).limit(10),
   ]);
   const site = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
   const lessons = (lessonRows ?? []) as LessonResult[];
@@ -136,6 +142,27 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
             </ul>
           </section>
         </div>
+
+        {points && (
+          <section className="grid gap-6 lg:grid-cols-[1.2fr_1fr] [&>*]:min-w-0" id="points">
+            <PointsCard s={points} title={`${fname}'s Aenglish points`} link={false} />
+            <div className="card space-y-4">
+              <h2 className="h2 text-2xl">Give points</h2>
+              <p className="-mt-2 text-sm text-mute">For great work, effort or helping others. {fname} sees the points and your reason. Every 100 points is 1% off a course, up to 20%.</p>
+              <AwardForm studentId={id} />
+              {(awardRows ?? []).length > 0 && (
+                <ul className="divide-y divide-line text-sm">
+                  {((awardRows ?? []) as { id: string; points: number; kind: string; reason: string; created_at: string }[]).map((r) => (
+                    <li key={r.id} className="flex justify-between gap-3 py-1.5">
+                      <span>{r.kind === "award" ? "⭐" : "💵"} {r.reason} <span className="text-mute">· {fmtDate(r.created_at)}</span></span>
+                      <span className="font-bold">{r.points > 0 ? `+${r.points}` : r.points}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          </section>
+        )}
 
         <section className="card space-y-4" id="parent-report">
           <div>

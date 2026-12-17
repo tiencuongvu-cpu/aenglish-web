@@ -4,10 +4,12 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import BillList from "@/components/fees/BillList";
 import ReminderBox from "@/components/fees/ReminderBox";
-import { addToTotals, billsCsv, billState, emptyTotals, lastMonths, receivedInMonth, totalsBy, vnd, vnToday, type Bill, type Payment, type Totals } from "@/lib/fees";
+import RevenueTable from "@/components/fees/RevenueTable";
+import TeacherPayPanel from "@/components/fees/TeacherPayPanel";
+import { addToTotals, billsCsv, billState, emptyTotals, lastMonths, receivedInMonth, totalsBy, vnd, vnToday, type Bill, type ClassPay, type Payment, type Payout, type Totals } from "@/lib/fees";
 
-type Cls = { id: string; name: string; teacherId: string | null };
-type Tab = "overview" | "class" | "teacher" | "student" | "bills";
+type Cls = { id: string; name: string; teacherId: string | null; share?: number | null };
+type Tab = "overview" | "revenue" | "pay" | "class" | "teacher" | "student" | "bills";
 
 /** Fee and revenue report: totals by month, class, teacher and student, every bill, and a CSV export. */
 export default function FeeReport({
@@ -18,6 +20,7 @@ export default function FeeReport({
   teachers,
   isAdmin,
   canRemind = true,
+  payouts,
 }: {
   bills: Bill[];
   payments: Payment[];
@@ -26,6 +29,8 @@ export default function FeeReport({
   teachers: Record<string, string>;
   isAdmin: boolean;
   canRemind?: boolean;
+  /** Teacher pay records (update 020). Undefined = not switched on yet, so the pay tab is hidden. */
+  payouts?: Payout[];
 }) {
   const today = vnToday();
   const [tab, setTab] = useState<Tab>("overview");
@@ -35,6 +40,7 @@ export default function FeeReport({
   const cls = useMemo(() => new Map(classes.map((c) => [c.id, c])), [classes]);
   const names = useMemo(() => Object.fromEntries(Object.entries(students).map(([k, v]) => [k, v.name])), [students]);
   const classNames = useMemo(() => Object.fromEntries(classes.map((c) => [c.id, c.name])), [classes]);
+  const pay = useMemo(() => new Map<string, ClassPay>(classes.map((c) => [c.id, { teacherId: c.teacherId, share: c.share ?? null }])), [classes]);
 
   const all = useMemo(() => bills.reduce((t, b) => addToTotals(t, b, payments, today), emptyTotals()), [bills, payments, today]);
   const byClass = useMemo(() => totalsBy(bills, payments, (b) => b.class_id ?? "none", today), [bills, payments, today]);
@@ -66,7 +72,7 @@ export default function FeeReport({
     URL.revokeObjectURL(a.href);
   };
 
-  const TABS: [Tab, string][] = [["overview", "Overview"], ["class", "By class"], ...(isAdmin ? ([["teacher", "By teacher"]] as [Tab, string][]) : []), ["student", "By student"], ["bills", "All bills"]];
+  const TABS: [Tab, string][] = [["overview", "Overview"], ["revenue", "Revenue"], ...(payouts ? ([["pay", "Teacher pay"]] as [Tab, string][]) : []), ["class", "By class"], ...(isAdmin ? ([["teacher", "By teacher"]] as [Tab, string][]) : []), ["student", "By student"], ["bills", "All bills"]];
 
   const Row = ({ label, t, href, extra }: { label: React.ReactNode; t: Totals; href?: string; extra?: React.ReactNode }) => (
     <tr>
@@ -127,6 +133,10 @@ export default function FeeReport({
           <p className="text-xs text-mute">Amounts in millions of đồng (m), by the date each payment was received.</p>
         </section>
       )}
+
+      {tab === "revenue" && <RevenueTable bills={bills} payments={payments} classes={pay} classNames={classNames} showPay={isAdmin && !!payouts} />}
+
+      {tab === "pay" && payouts && <TeacherPayPanel bills={bills} payments={payments} classes={pay} payouts={payouts} teachers={teachers} isAdmin={isAdmin} />}
 
       {tab === "class" && (
         <section className="card overflow-x-auto">

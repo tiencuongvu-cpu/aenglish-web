@@ -36,7 +36,11 @@ export type Promo = {
   theme: "blue" | "dark" | "yellow";
   showCard: boolean;
   showStats: boolean;
+  /** Last day the banner shows (YYYY-MM-DD, Vietnam time); empty = no end date. */
+  until: string;
 };
+/** How students pay their fees: shown under every fee notice (Admin > Site text > Fees). */
+export type FeeText = { howToPay: string };
 
 export type Settings = {
   promo: Promo;
@@ -48,6 +52,7 @@ export type Settings = {
   levelTest: TestQ[];
   contact: Contact;
   game: GameSettings;
+  fees: FeeText;
 };
 
 const clone = <T,>(v: T): T => JSON.parse(JSON.stringify(v));
@@ -67,6 +72,7 @@ export const DEFAULT_SETTINGS: Settings = {
     theme: "blue",
     showCard: true,
     showStats: true,
+    until: "",
   },
   home: {
     announcement: "",
@@ -84,7 +90,16 @@ export const DEFAULT_SETTINGS: Settings = {
   levelTest: clone(LEVEL_TEST) as unknown as TestQ[],
   contact: clone(CONTACT),
   game: { enabled: true, launcher: true, dailyLimit: 40, pigName: "Bun" },
+  fees: { howToPay: "Pay your teacher in class, or ask cô An for the school's bank details. Please write your full name and class in the transfer note." },
 };
+
+/** Is the top banner showing now? Ticked, and today (Vietnam time) is not after its last day. */
+export function promoLive(p: Promo, now = Date.now()) {
+  if (!p.enabled) return false;
+  const until = (p.until ?? "").trim();
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(until)) return true;
+  return new Date(now + 7 * 3600_000).toISOString().slice(0, 10) <= until;
+}
 
 export const SETTING_KEYS = Object.keys(DEFAULT_SETTINGS) as (keyof Settings)[];
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { voiceKey, voiceText } from "@/lib/voice/key";
+import { isVietnamese, voiceKey, voiceText } from "@/lib/voice/key";
 import { splitSentences } from "@/lib/story-practice";
 
 /** Read English text aloud: a natural recorded voice when the text has one, otherwise the browser's built-in voice. */
@@ -45,11 +45,18 @@ export function chunkText(text: string, max = 220) {
 
 type SpeakOpts = { rate?: number; pitch?: number; accent?: "en-GB" | "en-US"; onEnd?: () => void };
 
+/** The browser's own voice reads these the way the recordings do (scripts/audio/pronounce.py). */
+const BROWSER_SAY: [RegExp, string][] = [
+  [/\bIELTS\b/g, "eye-elts"],
+  [/\bAenglish\b/g, "A English"],
+  [/\bCEFR\b/g, "C E F R"],
+];
+
 /** The browser's own voice: the fallback for any text without a natural recording. */
 function browserSpeak(text: string, opts: SpeakOpts) {
   if (typeof speechSynthesis === "undefined" || typeof SpeechSynthesisUtterance === "undefined") return false;
   speechSynthesis.cancel();
-  const parts = chunkText(text);
+  const parts = chunkText(BROWSER_SAY.reduce((t, [rx, say]) => t.replace(rx, say), text));
   if (!parts.length) return false;
   const lang = opts.accent ?? "en-GB";
   const voice = pickVoice(lang);
@@ -98,6 +105,10 @@ let ticket = 0;
 
 function speakNow(text: string, opts: SpeakOpts, mine: number) {
   if (mine !== ticket) return; // stopped or replaced while the list was loading
+  if (isVietnamese(text)) {
+    opts.onEnd?.();
+    return;
+  }
   const key = voiceKey(text, opts.accent ?? "en-GB");
   if (!recorded?.has(key) || typeof Audio === "undefined") {
     browserSpeak(text, opts);
@@ -138,7 +149,7 @@ export function speak(text: string, opts: SpeakOpts = {}) {
  */
 export function speakParts(parts: string[], opts: SpeakOpts = {}) {
   stopSpeaking();
-  const list = parts.map(voiceText).filter(Boolean);
+  const list = parts.map(voiceText).filter((t) => t && !isVietnamese(t));
   if (!list.length) return false;
   const mine = ++ticket;
   const run = (i: number) => {

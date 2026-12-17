@@ -9,6 +9,7 @@
  */
 import { NEWS_2026 } from "../content/news-2026";
 import { SAMPLE_POSTS } from "../content/sample-posts";
+import LIVE_POSTS from "./live-posts.json";
 import { parseLesson, readingText } from "../lesson";
 import { splitSentences } from "../story-practice";
 import { PART1, PART2 } from "../speaking/index";
@@ -16,7 +17,7 @@ import { EXAMINER_LINES, part2Intro, topicLead } from "../speaking/examiner";
 import { COURSE_UNITS, COURSE_CHECKS } from "../course/units";
 import { coursePost, unitSlug } from "../course/online";
 import { LANG_BOOKS } from "../academic-books";
-import { voiceKey, voiceText } from "./key";
+import { isVietnamese, voiceKey, voiceText } from "./key";
 import { toStory } from "../pig/coach";
 import { pigFixedLines, pigSentences, pigStoryLines } from "../pig/lines";
 
@@ -43,7 +44,7 @@ export function voiceLines(): VoiceLine[] {
   const out = new Map<string, VoiceLine>();
   const add = (text: string | undefined, kind: string, accents: Accent[] = ["en-GB"]) => {
     const t = voiceText(text ?? "");
-    if (!t) return;
+    if (!t || isVietnamese(t)) return;
     for (const accent of accents) {
       const key = voiceKey(t, accent);
       if (!out.has(key)) out.set(key, { key, text: t, accent, kind });
@@ -77,7 +78,13 @@ export function voiceLines(): VoiceLine[] {
   // Lessons: every story sentence in both accents. "Listen to the story" plays them one after another
   // (British or American); "Listen & repeat" and dictation use the British ones. Key words: both accents.
   const courseBodies = [...COURSE_UNITS, ...COURSE_CHECKS].map((u) => coursePost(unitSlug(u.code))?.body ?? "");
-  const lessonBodies = [...NEWS_2026.map((p) => ({ body: p.body })), ...SAMPLE_POSTS.filter((p) => p.kind !== "shoutout").map((p) => ({ body: p.body }))];
+  // Live posts written on the site (not in the code), e.g. An's welcome letter: src/lib/voice/live-posts.json
+  // keeps the part that is read aloud, copied from the database (check the md5 matches before recording).
+  const lessonBodies = [
+    ...NEWS_2026.map((p) => ({ body: p.body })),
+    ...SAMPLE_POSTS.filter((p) => p.kind !== "shoutout").map((p) => ({ body: p.body })),
+    ...LIVE_POSTS.map((p) => ({ body: p.body })),
+  ];
   for (const { body } of lessonBodies) {
     const story = readingText(parseLesson(body));
     for (const s of splitSentences(story)) add(s, "story-sentence", BOTH);

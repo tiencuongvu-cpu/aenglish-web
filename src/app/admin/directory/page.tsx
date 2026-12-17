@@ -209,6 +209,12 @@ export default async function Directory({ searchParams }: { searchParams: Promis
                         <div className="text-mute">{s.lastMark.title}</div>
                       </>
                     ) : <span className="text-mute">–</span>}
+                    {s.lastAssessment && (
+                      <div className="mt-1 border-t border-line pt-1">
+                        <div className="font-semibold">{s.lastAssessment.summary || "Comment only"}</div>
+                        <div className="text-mute">{s.lastAssessment.title}</div>
+                      </div>
+                    )}
                   </td>
                   <td className="p-3 text-xs">
                     {s.fees.owed ? (

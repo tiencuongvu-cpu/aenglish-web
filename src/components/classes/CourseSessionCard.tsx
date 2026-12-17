@@ -13,12 +13,16 @@ export default function CourseSessionCard({
   total,
   lessonNo,
   teacher,
+  classId,
+  lessonId,
 }: {
   level: string;
   session: Session | null;
   total: number;
   lessonNo: number;
   teacher: boolean;
+  classId?: string;
+  lessonId?: string;
 }) {
   const course = courseOfLevel(level);
   const lv = level.toLowerCase();
@@ -142,12 +146,21 @@ export default function CourseSessionCard({
           {s.form
             ? `${s.form.criteria.length} quick ratings and a 2-minute exit check for this lesson.`
             : "This lesson feeds the stage form."}{" "}
-          <Link
-            href={s.form ? `${unitHref}/teacher#unit-form` : `/course/${lv}/assessment#${(s.stageForm ?? "").toLowerCase()}`}
-            className="font-semibold text-brand-600 hover:underline"
-          >
-            See the form
-          </Link>
+          {classId ? (
+            <Link
+              href={`/teacher/classes/${classId}/assess?form=${encodeURIComponent(s.form?.id ?? s.stageForm ?? "")}${lessonId ? `&session=${lessonId}` : ""}`}
+              className="font-semibold text-brand-600 hover:underline"
+            >
+              Fill it in for the class
+            </Link>
+          ) : (
+            <Link
+              href={s.form ? `${unitHref}/teacher#unit-form` : `/course/${lv}/assessment#${(s.stageForm ?? "").toLowerCase()}`}
+              className="font-semibold text-brand-600 hover:underline"
+            >
+              See the form
+            </Link>
+          )}
         </p>
       )}
     </section>

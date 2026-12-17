@@ -58,7 +58,7 @@ const IELTS_BOOKS: [string, string][] = [
   ["/books/academic-grammar", "Grammar"],
 ];
 
-export default function ClassCourseMaterials({ course, teacher, className = "" }: { course: string; teacher: boolean; className?: string }) {
+export default function ClassCourseMaterials({ course, teacher, className = "", classId }: { course: string; teacher: boolean; className?: string; classId?: string }) {
   const c = courseOfLevel(course);
   if (!c) return null;
   const lv = c.level.toLowerCase();
@@ -85,6 +85,7 @@ export default function ClassCourseMaterials({ course, teacher, className = "" }
         <Link href={learnHref(c)} className="btn">🗺️ Course map and programme</Link>
         <Link href={`/course/${lv}/book?view=1`} className="btn-ghost" target="_blank">📗 Student&apos;s book</Link>
         <Link href={`/course/${lv}/book?part=homework&view=1`} className="btn-ghost" target="_blank">📝 Homework book</Link>
+        {teacher && classId && <Link href={`/teacher/classes/${classId}/assess`} className="btn-ghost">✅ Fill in assessment forms</Link>}
         {teacher && <Link href={`/course/${lv}/assessment`} className="btn-ghost">📋 Course plan and assessment forms</Link>}
         {teacher && (fileReady(teacherBook)
           ? <Link href={`/course/${lv}/book?part=teacher&view=1`} className="btn-ghost" target="_blank">📘 Teacher&apos;s book</Link>

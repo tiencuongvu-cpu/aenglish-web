@@ -2,11 +2,12 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import Link from "next/link";
 import { addSessions, deleteSession, saveAttendance } from "@/app/teacher/schedule-actions";
 import { stateLabel, useBusy } from "@/lib/use-action";
 
 export type Session = { id: string; starts_at: string; minutes: number; topic: string | null; place: string | null };
-export type Mark = { session_id: string; student_id: string; status: string; note: string | null };
+export type Mark = { session_id: string; student_id: string; status: string; note: string | null; source?: string | null; joined_at?: string | null };
 type Student = { id: string; full_name: string };
 
 const STATUS = [
@@ -15,6 +16,8 @@ const STATUS = [
   ["absent", "Absent", "bg-rose-100"],
   ["excused", "Excused", "bg-sky-100"],
 ] as const;
+
+const clock = (iso: string) => new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Ho_Chi_Minh", hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
 
 const fmt = (iso: string) =>
   new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Ho_Chi_Minh", weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
@@ -25,15 +28,26 @@ function Register({ classId, s, students, marks, canEdit }: { classId: string; s
   const [msg, setMsg] = useState<{ ok?: string; error?: string }>({});
   const saved = new Map(marks.filter((m) => m.session_id === s.id).map((m) => [m.student_id, m]));
   const [state, setState] = useState<Record<string, { status: string; note: string }>>(() =>
-    Object.fromEntries(students.map((st) => [st.id, { status: saved.get(st.id)?.status ?? "present", note: saved.get(st.id)?.note ?? "" }])),
+    Object.fromEntries(
+      students.map((st) => [st.id, { status: saved.get(st.id)?.status ?? (saved.size && [...saved.values()].every((m) => m.source === "join") ? "absent" : "present"), note: saved.get(st.id)?.note ?? "" }]),
+    ),
   );
   return (
     <div className="mt-3 space-y-2">
-      {!saved.size && <p className="text-sm text-mute">Not taken yet. Everyone starts as present: change who was late or away, then save.</p>}
+      {![...saved.values()].some((m) => m.source !== "join") && (
+        <p className="text-sm text-mute">
+          {saved.size ? "Students who joined online are already marked. " : ""}Not taken yet. Everyone starts as present: change who was late or away, then save.
+        </p>
+      )}
       <ul className="divide-y divide-line">
         {students.map((st) => (
           <li key={st.id} className="flex flex-wrap items-center gap-2 py-2">
-            <span className="min-w-36 flex-1 font-semibold">{st.full_name}</span>
+            <span className="min-w-36 flex-1 font-semibold">
+              {st.full_name}
+              {saved.get(st.id)?.source === "join" && saved.get(st.id)?.joined_at && (
+                <span className="ml-2 rounded-full bg-sky-100 px-2 py-0.5 text-xs font-bold text-ink-2">joined online {clock(saved.get(st.id)!.joined_at!)}</span>
+              )}
+            </span>
             <div className="flex flex-wrap gap-1" role="radiogroup" aria-label={`Attendance for ${st.full_name}`}>
               {STATUS.map(([v, label, bg]) => (
                 <button
@@ -92,7 +106,7 @@ export default function ClassSchedule({ classId, sessions, marks, students, canE
   const [form, setForm] = useState({ date: today, time: "18:00", minutes: 90, topic: "", place: "", weeks: 1 });
   const upcoming = sessions.filter((s) => new Date(s.starts_at).getTime() > now).sort((a, b) => a.starts_at.localeCompare(b.starts_at));
   const past = sessions.filter((s) => new Date(s.starts_at).getTime() <= now).sort((a, b) => b.starts_at.localeCompare(a.starts_at));
-  const taken = new Set(marks.map((m) => m.session_id));
+  const taken = new Set(marks.filter((m) => m.source !== "join").map((m) => m.session_id));
 
   // Attendance rate per student over the lessons with a register.
   const rows = students.map((st) => {
@@ -148,6 +162,7 @@ export default function ClassSchedule({ classId, sessions, marks, students, canE
               <span className="text-sm text-mute">{s.minutes} min</span>
               {s.topic && <span className="text-sm">{s.topic}</span>}
               {s.place && <span className="text-sm text-mute">· {s.place}</span>}
+              <Link href={`/lesson/${s.id}`} className="text-sm font-bold text-brand-700 underline">Lesson page</Link>
               {canEdit && (
                 <button
                   type="button"
@@ -180,6 +195,7 @@ export default function ClassSchedule({ classId, sessions, marks, students, canE
                   <span className="font-bold">{fmt(s.starts_at)}</span>
                   {s.topic && <span className="text-sm">{s.topic}</span>}
                   <span className={`badge ${taken.has(s.id) ? "bg-lime-300" : "bg-tang-400"}`}>{taken.has(s.id) ? "taken" : "to take"}</span>
+                  <Link href={`/lesson/${s.id}`} className="text-sm font-bold text-brand-700 underline">Notes and files</Link>
                 </summary>
                 <Register classId={classId} s={s} students={students} marks={marks} canEdit={canEdit} />
               </details>

@@ -102,6 +102,9 @@ function db(): Record<string, Row[]> {
     email_prefs: ["minhanh", "ducthang", "quocbao"].map((u) => ({ student_id: FX_PROFILES.find((p) => p.username === u)!.id, weekly: true, updated_at: iso(-24 * 3) })),
     story_emails: [],
     notify_log: [],
+    // Online classes (migration 026): a few lessons for IELTS B1–B2 · Cohort 1 so the lesson page,
+    // "Join class" (one opens in a few minutes) and the class notebook can be tried.
+    ...demoLessons(),
     messages: [
       { id: "dm000000-0000-4000-8000-000000000001", name: "Hoàng Thị Lan", email: "lan.parent@example.com", topic: "course", body: "Hello, my son is in grade 8 and got 6/12 on your level check. Is there an A2 or B1 class at the weekend? Thank you.", handled: false, created_at: iso(-5) },
       { id: "dm000000-0000-4000-8000-000000000004", name: "Nguyễn Minh Anh", email: "minhanh.nguyen@example.com", phone: "0900 000 111", topic: "course", status: "new", body: "Course registration: Core English B2 Upper-Intermediate. Evenings suit me best.", details: { kind: "course-registration", course: "b2", courseName: "Core English B2 Upper-Intermediate", price: 3_000_000, offer: 30, registeredAt: iso(-3) }, handled: false, created_at: iso(-3) },
@@ -159,6 +162,40 @@ function vnDay(offsetDays = 0) {
   return new Date(Date.now() + 7 * HOUR + offsetDays * 24 * HOUR).toISOString().slice(0, 10);
 }
 
+/** Lessons, a class meeting link, shared notes and a register for the first class. */
+function demoLessons(): Record<string, Row[]> {
+  const L = (n: number) => `df000000-0000-4000-8000-00000000000${n}`;
+  const teacher = FX_CLASSES[0].teacher_id;
+  const sessions = [
+    { id: L(1), class_id: C1, starts_at: iso(-24 * 5), minutes: 90, topic: "Unit 4: describing trends", place: null },
+    { id: L(2), class_id: C1, starts_at: iso(-24 * 2), minutes: 90, topic: "Unit 5: comparing data", place: null },
+    { id: L(3), class_id: C1, starts_at: iso(0.08), minutes: 90, topic: "Unit 6: Task 2 opinion essays", place: null },
+    { id: L(4), class_id: C1, starts_at: iso(24 * 3), minutes: 90, topic: "Unit 7: Speaking Part 2", place: "Room 2, 12 Lang Ha" },
+  ].map((x) => ({ ...x, created_at: iso(-24 * 10) }));
+  const kids = FX_MEMBERS.filter((m) => m.class_id === C1).map((m) => m.student_id);
+  const attendance = [
+    ...kids.map((sid, i) => ({ session_id: L(1), student_id: sid, status: i === 2 ? "late" : i === 5 ? "absent" : "present", note: null, marked_by: teacher, marked_at: iso(-24 * 5 + 2), joined_at: null, source: "teacher" })),
+    ...kids.slice(0, 4).map((sid, i) => ({ session_id: L(2), student_id: sid, status: i === 3 ? "late" : "present", note: null, marked_by: null, marked_at: iso(-24 * 2), joined_at: iso(-24 * 2 + (i === 3 ? 0.25 : -0.1)), source: "join" })),
+  ];
+  return {
+    class_sessions: sessions,
+    attendance,
+    class_rooms: [{ class_id: C1, meet_url: "https://meet.google.com/abc-defg-hij", updated_by: teacher, updated_at: iso(-24 * 9) }],
+    lesson_notes: [
+      {
+        session_id: L(2),
+        author_id: teacher,
+        class_id: C1,
+        shared: true,
+        updated_at: iso(-24 * 2 + 2),
+        body: "## Comparing data\n\nToday we compared two sets of figures in one sentence.\n\n- **while** / **whereas** join two contrasting figures\n- **twice as many as**, **three times higher than**\n\n> Always say which figure is bigger before you give the numbers.\n\n| Phrase | Example |\n| --- | --- |\n| while | Sales rose in May, while costs fell. |\n| twice as many | There were twice as many cars as bikes. |\n\nHomework: Task 1 practice on the bar chart (see Homework below).",
+      },
+      { session_id: L(2), author_id: FX_MEMBERS[0].student_id, class_id: C1, shared: false, updated_at: iso(-24 * 2 + 3), body: "My notes: use **whereas** for contrast. Check the units (%, millions)." },
+    ],
+    session_files: [],
+  };
+}
+
 /** A few students already playing Pig Talk, so the Hall of Fame board has something on it. */
 function demoPens(): Row[] {
   const seed: [number, string, number, number, number, number][] = [
@@ -190,10 +227,11 @@ function demoPens(): Row[] {
 }
 
 /** Primary keys, for upserts and new rows. */
-const PK: Record<string, string> = { lesson_results: "student_id,slug", study_log: "student_id,day,kind,ref", pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id", class_teachers: "class_id,teacher_id", email_prefs: "student_id", notify_log: "kind,ref,student_id,recipient", word_bank: "student_id,word" };
+const PK: Record<string, string> = { lesson_results: "student_id,slug", study_log: "student_id,day,kind,ref", pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id", class_teachers: "class_id,teacher_id", email_prefs: "student_id", notify_log: "kind,ref,student_id,recipient", word_bank: "student_id,word", attendance: "session_id,student_id", lesson_notes: "session_id,author_id", class_rooms: "class_id" };
 
 // relation name -> [table, local key, foreign key, one|many]
 const REL: Record<string, Record<string, [string, string, string, "one" | "many"]>> = {
+  lesson_notes: { profiles: ["profiles", "author_id", "id", "one"] },
   class_members: { classes: ["classes", "class_id", "id", "one"], profiles: ["profiles", "student_id", "id", "one"] },
   classes: {
     class_members: ["class_members", "id", "class_id", "many"],
@@ -296,7 +334,11 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
     case "submissions":
       return me?.role === "teacher" ? myClasses.includes(classOfAssignment(row.assignment_id)) : row.student_id === uid;
     case "class_sessions":
+    case "class_rooms":
+    case "session_files":
       return myClasses.includes(row.class_id);
+    case "lesson_notes":
+      return row.author_id === uid || (myClasses.includes(row.class_id) && (me?.role !== "student" || (row.shared === true && FX_PROFILES.find((p) => p.id === row.author_id)?.role !== "student")));
     case "attendance":
       return row.student_id === uid || (me?.role === "teacher" && myClasses.includes((data.class_sessions ?? []).find((x) => x.id === row.session_id)?.class_id));
     case "fee_records":

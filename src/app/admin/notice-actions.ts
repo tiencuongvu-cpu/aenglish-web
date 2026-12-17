@@ -29,6 +29,7 @@ export async function saveNotices(_prev: Result, formData: FormData): Promise<Re
     homework: on("homework"),
     fees: on("fees"),
     reports: on("reports"),
+    classes: on("classes"),
     parents: on("parents"),
     feeDaysBefore: Number(formData.get("feeDaysBefore")),
   });

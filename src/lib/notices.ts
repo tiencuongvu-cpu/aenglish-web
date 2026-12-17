@@ -5,7 +5,8 @@
  *   homework_late: a class task is past its due date and not handed in (student, and parent copy);
  *   fee_soon:      a fee is due in the next few days and not fully paid (student and parent);
  *   fee_late:      a fee's due date has passed and it is not fully paid (student and parent);
- *   report_new:    the teacher wrote a monthly report that has not been emailed yet (parent).
+ *   report_new:    the teacher wrote a monthly report that has not been emailed yet (parent);
+ *   class_soon:    a class lesson starts in the next few hours (student only; migration 026).
  *
  * Off until the admin turns them on in Admin > Email notices (site_settings key "notices").
  * Students turn them off on their dashboard, parents on their private page (email_prefs).
@@ -17,16 +18,17 @@ import { loadContactEmails } from "@/lib/contact-email";
 import { approvalEmail, esc, layout, mailReady, sendMail, SITE } from "@/lib/mail";
 import { createAdminClient } from "@/lib/supabase/server";
 
-export type NoticeKind = "homework_late" | "fee_soon" | "fee_late" | "report_new";
+export type NoticeKind = "homework_late" | "fee_soon" | "fee_late" | "report_new" | "class_soon";
 export const KIND_LABEL: Record<NoticeKind, string> = {
   homework_late: "Late homework",
   fee_soon: "Fee due soon",
   fee_late: "Fee overdue",
   report_new: "New monthly report",
+  class_soon: "Lesson starts soon",
 };
 
-export type NoticeConfig = { enabled: boolean; homework: boolean; fees: boolean; reports: boolean; parents: boolean; feeDaysBefore: number };
-export const DEFAULT_NOTICES: NoticeConfig = { enabled: false, homework: true, fees: true, reports: true, parents: true, feeDaysBefore: 3 };
+export type NoticeConfig = { enabled: boolean; homework: boolean; fees: boolean; reports: boolean; classes: boolean; parents: boolean; feeDaysBefore: number };
+export const DEFAULT_NOTICES: NoticeConfig = { enabled: false, homework: true, fees: true, reports: true, classes: true, parents: true, feeDaysBefore: 3 };
 
 export function normalizeNotices(v: unknown): NoticeConfig {
   const o = (v && typeof v === "object" ? v : {}) as Partial<Record<keyof NoticeConfig, unknown>>;
@@ -37,6 +39,7 @@ export function normalizeNotices(v: unknown): NoticeConfig {
     homework: b("homework"),
     fees: b("fees"),
     reports: b("reports"),
+    classes: b("classes"),
     parents: b("parents"),
     feeDaysBefore: Number.isFinite(days) && days >= 1 && days <= 14 ? days : DEFAULT_NOTICES.feeDaysBefore,
   };
@@ -171,6 +174,36 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
     }
   }
 
+  // 4) Lessons starting soon: from now to 3 hours ahead; the evening run also covers the next morning up to 10 AM.
+  if (cfg.classes) {
+    const vnHour = new Date(now + 7 * 3600_000).getUTCHours();
+    const tomorrow10 = Date.parse(`${vnDay(now + DAY)}T10:00:00+07:00`);
+    const until = vnHour >= 18 ? Math.max(now + 3 * 3600_000, tomorrow10) : now + 3 * 3600_000;
+    const { data: lessons } = await db
+      .from("class_sessions")
+      .select("id, class_id, starts_at, topic")
+      .gt("starts_at", new Date(now + 10 * 60_000).toISOString())
+      .lte("starts_at", new Date(until).toISOString())
+      .limit(200);
+    const ls = (lessons ?? []) as { id: string; class_id: string; starts_at: string; topic: string | null }[];
+    if (ls.length) {
+      const classIds = [...new Set(ls.map((l) => l.class_id))];
+      const [{ data: members }, { data: classes }] = await Promise.all([
+        db.from("class_members").select("class_id, student_id").in("class_id", classIds),
+        db.from("classes").select("id, name").in("id", classIds),
+      ]);
+      const className = new Map(((classes ?? []) as { id: string; name: string }[]).map((c) => [c.id, c.name]));
+      for (const l of ls) {
+        const t = Date.parse(l.starts_at);
+        const clock = new Date(t + 7 * 3600_000).toISOString().slice(11, 16);
+        const when = vnDay(t) === today ? `today at ${clock}` : `tomorrow at ${clock}`;
+        for (const m of ((members ?? []) as { class_id: string; student_id: string }[]).filter((x) => x.class_id === l.class_id)) {
+          raw.push({ kind: "class_soon", ref: l.id, sid: m.student_id, about: `${className.get(l.class_id) ?? "Class"} ${when}`, detail: { cls: className.get(l.class_id) ?? "your class", when, topic: l.topic ?? "", link: `${SITE}/lesson/${l.id}` } });
+        }
+      }
+    }
+  }
+
   if (!raw.length) return { items: [] };
 
   const ids = [...new Set(raw.map((r) => r.sid))];
@@ -192,7 +225,7 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
     const name = p.full_name || "the student";
     const pr = pref.get(r.sid);
     const tok = token.get(r.sid);
-    const recipients: ("student" | "parent")[] = r.kind === "report_new" ? ["parent"] : ["student", "parent"];
+    const recipients: ("student" | "parent")[] = r.kind === "report_new" ? ["parent"] : r.kind === "class_soon" ? ["student"] : ["student", "parent"];
     for (const rc of recipients) {
       if (done.has(`${r.kind}|${r.ref}|${r.sid}|${rc}`)) continue;
       const base = { kind: r.kind, ref: r.ref, studentId: r.sid, student: name, recipient: rc, about: r.about };
@@ -282,6 +315,17 @@ export function noticeMessage(kind: NoticeKind, rc: "student" | "parent", name: 
     const b = build({ title, lead, lines: [], button: rc === "student" ? ["See my fees", `${SITE}/student#fees`] : ["See the fees", `${parentPage}#fees`], footer });
     return { subject: title, ...b };
   }
+  if (kind === "class_soon") {
+    const title = `Your ${d.cls} lesson starts ${d.when}`;
+    const b = build({
+      title,
+      lead: `Hi ${f}, your ${d.cls} lesson starts ${d.when} (Vietnam time). Open the lesson page a few minutes before: the "Join class" button opens 15 minutes before the start and marks you present.`,
+      lines: d.topic ? [`Topic: ${d.topic}`] : [],
+      button: ["Open the lesson page", d.link],
+      footer,
+    });
+    return { subject: title, ...b };
+  }
   const title = `New monthly report for ${name}`;
   const b = build({ title, lead: `Hello, ${name}'s teacher has written the monthly report for ${d.period}. You can read it, with the month's scores and homework, on your private page.`, lines: [], button: ["Read the report", parentPage], footer });
   return { subject: title, ...b };
@@ -356,5 +400,6 @@ export function sampleNotices(): { subject: string; text: string; html: string }
     noticeMessage("fee_soon", "student", name, { period: "January 2027", left: "2,100,000đ", due: "05/01/2027" }, sf),
     noticeMessage("fee_late", "parent", name, { period: "December 2026", left: "1,000,000đ", due: "10/12/2026" }, pf, "sample-link"),
     noticeMessage("report_new", "parent", name, { period: "2026-12" }, pf, "sample-link"),
+    noticeMessage("class_soon", "student", name, { cls: "Class B1", when: "today at 18:30", topic: "Unit 5: describing trends", link: `${SITE}/student` }, sf),
   ];
 }

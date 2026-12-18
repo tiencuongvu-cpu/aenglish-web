@@ -184,7 +184,6 @@ export async function addConsentedSamples(): Promise<Result> {
     .in("user_id", ids)
     .eq("task", 2)
     .eq("engine", "ai")
-    .not("overall", "is", null)
     .order("created_at")
     .limit(1000);
   if (e2) return { error: "Could not read Writing attempts." };
@@ -192,7 +191,7 @@ export async function addConsentedSamples(): Promise<Result> {
   const known = new Set((have ?? []).map((h) => h.source_id as string));
   let next = (have ?? []).reduce((m, h) => Math.max(m, Number(String(h.code).replace(/^\D+/, "")) || 0), 0);
   const rows = (atts ?? [])
-    .filter((a) => !known.has(a.id as string))
+    .filter((a) => a.overall != null && !known.has(a.id as string))
     .map((a) => ({ code: `S1-${String(++next).padStart(3, "0")}`, study: "study1", student_id: a.user_id, source_id: a.id, skill: "writing", ai_band: a.overall }));
   if (!rows.length) return { ok: "No new scripts: every consented Task 2 is already in the study." };
   const { error: e3 } = await ctx.supabase.from("research_samples").insert(rows);

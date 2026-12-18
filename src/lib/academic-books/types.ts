@@ -66,7 +66,33 @@ export type Block =
   | { k: "passage"; id: string; title: string; sub?: string; paras: { label?: string; text: string }[] }
   /** A listening script written for the book. audio: path of a compressed MP3 under /public (loaded only on play). */
   | { k: "script"; id: string; title: string; sub?: string; audio?: string; lines: { who?: string; text: string }[] }
+  /**
+   * A question set laid out like the real test: "Questions 1–6" groups with the exam's own instructions.
+   * Write the instruction with the helpers in exam.ts so the wording matches the real test everywhere.
+   * Each answer may quote {{evidence}}; answers go to the chapter's answer key.
+   * For Listening, audio is the recording and script names the "script" block (printed after the questions).
+   */
+  | { k: "exam"; id: string; title: string; source: string; time?: string; audio?: string; groups: QGroup[] }
   | { k: "newpage" };
+
+/** One group of questions inside an exam block. */
+export type QGroup = {
+  /** First and last question numbers in the group. */
+  from: number;
+  to: number;
+  /** The exam's instruction, one paragraph per string. */
+  instr: string[];
+  /** A simple drawing for diagram, map or plan labelling: SVG markup written for the book (no external files). */
+  figure?: { svg: string; caption?: string };
+  /** A boxed list: headings, people, sentence endings or a word list. */
+  box?: { title?: string; items: string[] };
+  /** Notes, a summary, a table or a flow-chart with numbered gaps (shown instead of the item list). */
+  notes?: { title?: string; lines: string[] };
+  /** One item per question: the statement, question or gap line, with options for multiple choice. */
+  items: { q: string; opts?: string[]; /** Question numbers this item covers (2 for "Choose TWO letters"). */ span?: number }[];
+  /** One answer per question number, from `from` to `to`. */
+  answers: string[];
+};
 
 export type LangUnit = {
   code: string;

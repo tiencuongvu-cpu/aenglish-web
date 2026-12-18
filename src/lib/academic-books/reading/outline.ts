@@ -1,5 +1,16 @@
 /** Academic IELTS Reading: the full plan of the book. */
-import type { BookOutline, LangChapterBody, OutlineChapter } from "../types";
+import type { Block, BookOutline, LangChapterBody, OutlineChapter } from "../types";
+import { EXAM_7 } from "./exam/ch07";
+import { TEST_1 } from "./test1";
+import { TEST_2 } from "./test2";
+import { EXAM_8 } from "./exam/ch08";
+import { EXAM_9 } from "./exam/ch09";
+import { EXAM_10 } from "./exam/ch10";
+import { EXAM_11 } from "./exam/ch11";
+import { EXAM_12 } from "./exam/ch12";
+import { EXAM_13 } from "./exam/ch13";
+import { EXAM_14 } from "./exam/ch14";
+import { EXAM_15 } from "./exam/ch15";
 import { ROUTE } from "./ch17-route";
 import { ERRORS } from "./ch16-errors";
 import { PASSAGE3 } from "./ch15-passage3";
@@ -18,6 +29,12 @@ import { SCANNING } from "./ch03-scanning";
 import { SKIMMING } from "./ch02-skimming";
 import { MARKING } from "./ch01-marking";
 
+/** Adds a chapter's exam practice to the end of its last unit. */
+const withExam = (body: LangChapterBody, exam: Block[]): LangChapterBody => ({
+  ...body,
+  units: body.units.map((u, i) => (i === body.units.length - 1 ? { ...u, blocks: [...u.blocks, ...exam] } : u)),
+});
+
 const ch = (no: number, title: string, blurb: string, units: [string, string][], body?: LangChapterBody): OutlineChapter => ({
   no,
   anchor: `ch-${no}`,
@@ -32,12 +49,13 @@ export const READING: BookOutline = {
   title: "Academic IELTS Reading",
   short: "Reading",
   back: "Read like an examiner: locate every answer, prove it, and finish with time to check.",
-  coverFact: ["30", "original passages", "with every answer proved"],
-  subtitle: "Every skill and every question type, with original academic passages, located answers and a plan from 6.5 to 9",
+  coverFact: ["32", "original passages", "and two full tests"],
+  subtitle: "Every skill and every question type, full-length exam practice, two complete tests, located answers and a plan from 6.5 to 9",
   kicker: "Academic IELTS Reading · Bands 6 to 9",
   intro: [
     "Academic Reading gives you 60 minutes for three long passages and 40 questions. A score of 39 or 40 gives Band 9, 35 or 36 gives Band 8. As in Listening, nothing is judged on style: each answer is right or wrong, and the right answer can always be proved from the text. A Band 9 reader is not someone who reads faster than everyone else. It is someone who knows exactly what each question type tests, goes straight to the right part of the passage, and reads that part precisely.",
-    "Part A explains the test, the score and the time plan. Part B trains the core skills: skimming for structure, scanning, paraphrase, reading sentences precisely and following an argument. Part C takes each question type in turn, with a method and a worked example. Part D deals with the hardest passages, the errors that cost the last marks, and your route from 6.5 to 9.",
+    "Part A explains the test, the score and the time plan. Part B trains the core skills: skimming for structure, scanning, paraphrase, reading sentences precisely and following an argument. Part C takes each question type in turn, with a method and a worked example. Part D deals with the hardest passages, the errors that cost the last marks, and your route from 6.5 to 9. Part E gives two complete Academic Reading tests.",
+    "Every question-type chapter ends with Exam practice: a passage of the real length (750 to 950 words) with 13 or 14 questions laid out exactly as in the test, with the test's own instructions and word limits, to be done in 20 minutes.",
     "Every passage in this book was written for it, in the style and at the level of Academic IELTS texts. In every answer key the evidence is quoted word for word from the passage, so you can see exactly where the answer is and why the other options are wrong. The Vocabulary and Grammar books in this series explain the words and structures that make the hardest sentences hard.",
   ],
   howTo: [
@@ -48,6 +66,7 @@ export const READING: BookOutline = {
     ["Why this is Band 9", "The habit that separates a Band 9 reader from a Band 7 reader."],
     ["Traps", "The wrong answers that look right, and why Vietnamese learners choose them."],
     ["Practice", "New questions on the passage. Answers and evidence are in the chapter's key."],
+    ["Exam practice", "A full-length passage with 13 or 14 questions in the real test layout, timed at 20 minutes."],
   ],
   parts: [
     {
@@ -79,14 +98,14 @@ export const READING: BookOutline = {
       title: "Question types",
       blurb: "Each question type: what it tests, the method, a worked example and practice.",
       chapters: [
-        ch(7, "True, False, Not Given", "Facts in the passage: agree, contradict or not there at all.", [["R-08", "True, False, Not Given"], ["R-09", "False or Not Given?"]], TFNG),
-        ch(8, "Yes, No, Not Given", "The writer's claims and opinions, not the facts.", [["R-10", "Yes, No, Not Given"]], YNNG),
-        ch(9, "Matching headings", "The main idea of each paragraph, not its details.", [["R-11", "Matching headings"]], HEADINGS),
-        ch(10, "Matching information", "Which paragraph contains a detail, in any order.", [["R-12", "Matching information to paragraphs"]], MATCHING_INFO),
-        ch(11, "Matching features and sentence endings", "People to ideas, and the grammar and meaning of a sentence's end.", [["R-13", "Matching features"], ["R-14", "Matching sentence endings"]], FEATURES_ENDINGS),
-        ch(12, "Multiple choice", "One answer from four, and questions about the whole passage.", [["R-15", "Multiple choice on details"], ["R-16", "The writer's purpose and the best title"]], MULTIPLE_CHOICE),
-        ch(13, "Completion questions", "Sentences, summaries, notes, tables and flow-charts.", [["R-17", "Sentence and summary completion"], ["R-18", "Summaries with a word list"], ["R-19", "Notes, tables and flow-charts"]], COMPLETION),
-        ch(14, "Diagrams and short answers", "Labelling a diagram, and answering in a few words.", [["R-20", "Diagram labelling"], ["R-21", "Short-answer questions"]], DIAGRAMS_SHORT),
+        ch(7, "True, False, Not Given", "Facts in the passage: agree, contradict or not there at all.", [["R-08", "True, False, Not Given"], ["R-09", "False or Not Given?"]], withExam(TFNG, EXAM_7)),
+        ch(8, "Yes, No, Not Given", "The writer's claims and opinions, not the facts.", [["R-10", "Yes, No, Not Given"]], withExam(YNNG, EXAM_8)),
+        ch(9, "Matching headings", "The main idea of each paragraph, not its details.", [["R-11", "Matching headings"]], withExam(HEADINGS, EXAM_9)),
+        ch(10, "Matching information", "Which paragraph contains a detail, in any order.", [["R-12", "Matching information to paragraphs"]], withExam(MATCHING_INFO, EXAM_10)),
+        ch(11, "Matching features and sentence endings", "People to ideas, and the grammar and meaning of a sentence's end.", [["R-13", "Matching features"], ["R-14", "Matching sentence endings"]], withExam(FEATURES_ENDINGS, EXAM_11)),
+        ch(12, "Multiple choice", "One answer from four, and questions about the whole passage.", [["R-15", "Multiple choice on details"], ["R-16", "The writer's purpose and the best title"]], withExam(MULTIPLE_CHOICE, EXAM_12)),
+        ch(13, "Completion questions", "Sentences, summaries, notes, tables and flow-charts.", [["R-17", "Sentence and summary completion"], ["R-18", "Summaries with a word list"], ["R-19", "Notes, tables and flow-charts"]], withExam(COMPLETION, EXAM_13)),
+        ch(14, "Diagrams and short answers", "Labelling a diagram, and answering in a few words.", [["R-20", "Diagram labelling"], ["R-21", "Short-answer questions"]], withExam(DIAGRAMS_SHORT, EXAM_14)),
       ],
     },
     {
@@ -96,9 +115,19 @@ export const READING: BookOutline = {
       blurb: "The hardest passage, the last marks and your plan from 6.5 to 9.",
       tint: true,
       chapters: [
-        ch(15, "Passage 3", "Longer, more abstract and full of argument: how to keep control.", [["R-22", "Reading a difficult argument"]], PASSAGE3),
+        ch(15, "Passage 3", "Longer, more abstract and full of argument: how to keep control.", [["R-22", "Reading a difficult argument"]], withExam(PASSAGE3, EXAM_15)),
         ch(16, "Twelve errors that cost Band 9", "A checklist of the mistakes that stop strong readers at 8 or 8.5.", [["R-23", "Twelve errors that cost Band 9"]], ERRORS),
         ch(17, "Your route to Band 9", "A six-week plan, and how to use the site's tests and the other five books.", [["R-24", "A six-week plan from 6.5 to 9"], ["R-25", "Using the tests and the rest of the series"]], ROUTE),
+      ],
+    },
+    {
+      letter: "E",
+      anchor: "part-e",
+      title: "Practice tests",
+      blurb: "Two complete Academic Reading tests: three passages, 40 questions, 60 minutes each, with every answer proved in the key.",
+      chapters: [
+        ch(18, "Practice Test 1", "Passages on a giant wheel, cooling cities and bringing back the mammoth.", [["R-26", "Practice Test 1"]], TEST_1),
+        ch(19, "Practice Test 2", "Passages on ice roads, pollination for hire and whether language shapes thought.", [["R-27", "Practice Test 2"]], TEST_2),
       ],
     },
   ],

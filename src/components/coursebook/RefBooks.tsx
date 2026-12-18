@@ -10,6 +10,7 @@ import type { Level } from "@/lib/course/types";
 import { checkItems, grammarNext, levelName, REF_INFO, REF_LEVELS, unitsOf, vocabNext, wordIndex, type RefBook } from "@/lib/book/reference";
 import { COURSE_BOOK } from "./CourseBook";
 import { GrammarRef, VocabList } from "./Unit";
+import { unitLabel } from "@/lib/course/types";
 
 /** "Go further" line: links on the web, plain chapter names in print. */
 function Further({ links, web }: { links: { book: string; label: string; href: string }[]; web: boolean }) {
@@ -55,7 +56,7 @@ export function GrammarLevel({ level, web = false }: { level: Level; web?: boole
             <span className="bk-code">{u.code}</span> {u.grammar.title}
           </h3>
           <p className="cb-ref-from">
-            From Unit {u.no} · {u.title}
+            From {unitLabel(u.no)} · {u.title}
             {web && (
               <>
                 {" · "}
@@ -114,7 +115,7 @@ export function VocabLevel({ level, web = false }: { level: Level; web?: boolean
             <span className="bk-code">{u.code}</span> {u.theme}
           </h3>
           <p className="cb-ref-from">
-            Unit {u.no} · {u.title}
+            {unitLabel(u.no)} · {u.title}
             {web && (
               <>
                 {" · "}

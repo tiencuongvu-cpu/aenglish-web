@@ -14,6 +14,7 @@ import { courseGate } from "@/components/MembersOnly";
 import { band9Links } from "@/lib/course/band9";
 import { courseNameOf, coursePath, coursePost, findCheck, findUnit, isLevel, levelItems, levelLabel, sheetOf, unitSlug } from "@/lib/course/online";
 import { SHEET_NAME } from "@/lib/course/practice";
+import { unitLabel } from "@/lib/course/types";
 
 // Course units are for students on a course (courseGate), so the page is rendered per request.
 export const dynamic = "force-dynamic";
@@ -62,7 +63,7 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
             <div className="mt-6 flex flex-wrap items-center gap-2">
               <LevelChip level={lv} />
               <span className="chip bg-ink font-mono text-paper">{(unit?.code ?? check?.code)!}</span>
-              <span className="chip bg-paper-2">{unit ? `Unit ${unit.no} · ${unit.theme}` : check!.covers}</span>
+              <span className="chip bg-paper-2">{unit ? `${unitLabel(unit.no)} · ${unit.theme}` : check!.covers}</span>
             </div>
             <h1 className="mt-5 font-display text-[38px] leading-[1.06] font-bold tracking-tight text-balance sm:text-[54px]">{unit?.title ?? check!.title}</h1>
             {unit && <p className="mt-3 text-lg font-semibold text-brand-700">IELTS focus: {unit.ielts}</p>}
@@ -156,8 +157,8 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
                 </div>
               </div>
               <div className="flex gap-2">
-                {prev && <Link href={coursePath(prev.code)} className="btn-soft flex-1 text-center">← {prev.kind === "unit" ? `Unit ${prev.no}` : prev.kind === "test" ? "Test" : "Review"}</Link>}
-                {next && <Link href={coursePath(next.code)} className="btn flex-1 text-center">{next.kind === "unit" ? `Unit ${next.no}` : next.kind === "test" ? "Test" : "Review"} →</Link>}
+                {prev && <Link href={coursePath(prev.code)} className="btn-soft flex-1 text-center">← {prev.kind === "unit" ? unitLabel(prev.no) : prev.kind === "test" ? "Test" : "Review"}</Link>}
+                {next && <Link href={coursePath(next.code)} className="btn flex-1 text-center">{next.kind === "unit" ? unitLabel(next.no) : next.kind === "test" ? "Test" : "Review"} →</Link>}
               </div>
             </aside>
           </div>
@@ -186,14 +187,14 @@ function SheetPage({ lv, code, sheet, slug, body }: { lv: string; code: string; 
               <span aria-hidden="true">/</span>
               <Link href={`/course/${lv.toLowerCase()}`} className="text-brand-600 hover:underline">{levelLabel(lv)}</Link>
               <span aria-hidden="true">/</span>
-              <Link href={coursePath(code)} className="text-brand-600 hover:underline">Unit {unit.no}</Link>
+              <Link href={coursePath(code)} className="text-brand-600 hover:underline">{unitLabel(unit.no)}</Link>
             </nav>
             <div className="mt-5 flex flex-wrap items-center gap-2">
               <LevelChip level={lv} />
               <span className={`chip ${sheet === "prep" ? "bg-sky-100" : "bg-lime-100"}`}>{SHEET_NAME[sheet]}</span>
             </div>
             <h1 className="mt-4 font-display text-[34px] leading-[1.08] font-bold tracking-tight text-balance sm:text-[46px]">
-              Unit {unit.no}: {unit.title}
+              {unitLabel(unit.no)}: {unit.title}
             </h1>
             <p className="mt-3 max-w-3xl text-lg text-ink-2">
               {sheet === "prep"
@@ -220,7 +221,7 @@ function SheetPage({ lv, code, sheet, slug, body }: { lv: string; code: string; 
                 </ol>
               </nav>
               <div className="grid gap-2">
-                <Link href={coursePath(code)} className="btn text-center">Open Unit {unit.no}</Link>
+                <Link href={coursePath(code)} className="btn text-center">Open {unitLabel(unit.no)}</Link>
                 <Link href={coursePath(`${code}-${other}`)} className="btn-soft text-center">{SHEET_NAME[other]}</Link>
               </div>
             </aside>

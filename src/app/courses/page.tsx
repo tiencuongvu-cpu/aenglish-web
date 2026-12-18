@@ -102,7 +102,7 @@ export default async function CoursesPage() {
           <div className="container-x py-14">
             <p className="eyebrow">{SERIES_NAME.ielts}</p>
             <h2 className="h1 mt-2">Three steps to Band 9</h2>
-            <p className="mt-2 max-w-2xl text-ink-2">15 weeks a course: one unit a week covering all four skills, two review weeks and a test week with a full mock exam. 30 classes of 2 hours, about {homeworkPerWeek(ielts[0])} minutes of homework a week, linked to the six Academic IELTS books and the practice tests.</p>
+            <p className="mt-2 max-w-2xl text-ink-2">16 weeks a course: a Starter week that teaches the whole grammar map and how to use the Grammar and Vocabulary books, then one unit a week covering all four skills, two review weeks and a test week with a full mock exam. 32 classes of 2 hours, about {homeworkPerWeek(ielts[0])} minutes of homework a week, linked to the six Academic IELTS books and the practice tests.</p>
             <div className="mt-8 grid gap-5 md:grid-cols-3">
               {ielts.map((c) => (
                 <CourseCard key={c.slug} pricing={pricing} c={c} tagline={c.plan.aim} who={c.entry[0]} />

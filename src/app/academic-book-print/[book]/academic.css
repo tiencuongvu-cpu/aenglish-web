@@ -129,3 +129,29 @@
 .lb-evidence::before { content: "“"; }
 .lb-evidence::after { content: "”"; }
 @media print { .lb-audio { display: none; } }
+
+/* Exam practice: question sets laid out like the real Academic IELTS paper. */
+.lb-exam { margin: 3mm 0; }
+.lb-exam-h { display: flex; flex-wrap: wrap; align-items: center; gap: 2mm; font-weight: 800; color: var(--ink); font-size: 9.5pt; margin-bottom: 1mm; break-after: avoid; }
+.lb-exam-title { font-size: 10.5pt; }
+.lb-exam-time { font-size: 7.5pt; font-weight: 700; color: var(--mute); border: 1px solid #c9c9d3; border-radius: 1.2mm; padding: 0.3mm 1.5mm; }
+.lb-exam-src { font-size: 8.4pt; color: var(--ink2); margin: 0 0 2mm !important; }
+.lb-exam-g { margin: 3.5mm 0 0; padding-top: 2.5mm; border-top: 1.5px solid var(--ink); }
+.lb-exam-q { font-weight: 800; font-size: 9.6pt; color: var(--ink); margin: 0 0 1mm !important; break-after: avoid; }
+.lb-exam-instr { font-size: 8.6pt; margin: 0 0 1mm !important; break-after: avoid; }
+.lb-exam-box { margin: 2mm 0; padding: 2mm 3mm; border: 1.2px solid #8d8b9d; border-radius: 1.5mm; background: #fff; break-inside: avoid; }
+.lb-exam-box-t { font-weight: 800; font-size: 8.6pt; text-align: center; margin: 0 0 1mm !important; }
+.lb-exam-box ul { list-style: none; padding: 0 !important; margin: 0; font-size: 8.6pt; line-height: 1.6; }
+.lb-exam-notes { margin: 2mm 0; padding: 3mm 4mm; border: 1.2px solid #8d8b9d; border-radius: 1.5mm; background: #fff; font-size: 8.8pt; line-height: 1.75; }
+.lb-exam-notes p { margin: 0 0 0.6mm !important; }
+.lb-exam-notes-t { font-weight: 800; text-align: center; margin-bottom: 1.5mm !important; }
+.lb-exam-items { list-style: none; padding: 0 !important; margin: 1.5mm 0 0; font-size: 8.8pt; line-height: 1.6; }
+.lb-exam-items li { display: flex; gap: 2.5mm; margin-bottom: 1.6mm; break-inside: avoid; }
+.lb-exam-n { flex: none; min-width: 7mm; font-weight: 800; color: var(--ink); }
+.lb-exam-text { flex: 1; }
+.lb-exam-opts { display: block; margin-top: 0.6mm; }
+.lb-exam-opt { display: block; padding-left: 1mm; }
+.lb-exam-opt b { display: inline-block; min-width: 5mm; }
+.lb-exam-fig { margin: 2mm 0; padding: 2mm; border: 1.2px solid #8d8b9d; border-radius: 1.5mm; background: #fff; text-align: center; break-inside: avoid; }
+.lb-exam-fig svg { width: 100%; max-width: 150mm; height: auto; }
+.lb-exam-fig figcaption { font-size: 8pt; font-weight: 800; margin-top: 1mm; }

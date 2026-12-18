@@ -36,12 +36,12 @@ export const ROUTE: LangChapterBody = {
           k: "table",
           head: ["Week", "Focus", "Chapters", "Daily practice (45–60 minutes)"],
           rows: [
-            ["1", "Diagnosis and time plan", "1, 2, 3", "One full test with timing per passage; start the error log."],
+            ["1", "Diagnosis and time plan", "1, 2, 3", "Practice Test 1 (Chapter 18) with timing per passage; start the error log."],
             ["2", "Paraphrase and precision", "4, 5, 6", "One passage a day; underline the evidence for every answer."],
             ["3", "Judgement questions", "7, 8", "Two sets of T/F/NG or Y/N/NG a day; write why each NG is NG."],
             ["4", "Matching questions", "9, 10, 11", "Headings and matching sets; time each set."],
             ["5", "Choice and completion", "12, 13, 14", "Mixed sets; check every completion as grammar."],
-            ["6", "Passage 3 and the last marks", "15, 16, 17", "Two full tests under exam conditions; review with the error log."],
+            ["6", "Passage 3 and the last marks", "15, 16, 17", "Practice Test 2 (Chapter 19) and one site test under exam conditions; review with the error log."],
           ],
         },
         {
@@ -69,9 +69,9 @@ export const ROUTE: LangChapterBody = {
             {
               k: "bullets",
               items: [
-                "Week 1: take one full test to find your starting band and your time per passage.",
-                "Weeks 2 to 5: use single passages from the tests after the matching chapters of this book.",
-                "Week 6: full tests in one sitting, with the timer, and no dictionary.",
+                "Week 1: take Practice Test 1 in this book (Chapter 18) to find your starting band and your time per passage.",
+                "Weeks 2 to 5: after each question-type chapter, do its Exam practice passage in 20 minutes, then single passages from the site tests.",
+                "Week 6: Practice Test 2 (Chapter 19) and full site tests in one sitting, with the timer, and no dictionary.",
                 "After every test: prove each answer from the passage, and log every error.",
               ],
             },

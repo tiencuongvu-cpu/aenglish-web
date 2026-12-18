@@ -15,6 +15,7 @@ import {
   words,
 } from "@/components/book/parts";
 import { band9Links } from "@/lib/course/band9";
+import { languageOf, refList } from "@/lib/course/ielts-language";
 import { isCambridge, type CourseUnit, type Exercise, type IeltsSpeaking as IeltsSpeakingT } from "@/lib/course/types";
 import { CambridgeSpeakingSection } from "./CambridgeSpeaking";
 import { highlight } from "@/lib/study-highlight";
@@ -22,6 +23,7 @@ import { TOPIC_LABEL } from "@/lib/topics";
 import { ExerciseBlock, numberedThrough, startsOf } from "./Exercise";
 import TaskBody from "./TaskBody";
 import { DevelopFocus } from "./DevelopFocus";
+import { unitLabel } from "@/lib/course/types";
 
 const unitNo = (code: string) => Number(code.split("-")[1]) || 0;
 
@@ -157,6 +159,7 @@ export default function Unit({
   vn?: boolean;
 }) {
   const band9 = band9Links(u.code);
+  const lang = languageOf(u.level, u.no);
   const anchor = u.code.toLowerCase();
   const vocabStudy = {
     grammar: [],
@@ -170,7 +173,7 @@ export default function Unit({
         <div className="bk-unit-kicker">
           <span className="bk-code">{u.code}</span>
           <span>
-            Unit {u.no} · {u.theme}
+            {unitLabel(u.no)} · {u.theme}
           </span>
           <span className="bk-topic">{TOPIC_LABEL[u.topic]}</span>
         </div>
@@ -321,6 +324,11 @@ export default function Unit({
                 </tbody>
               </table>
             </Panel>
+            {lang && ti === 0 && (
+              <Panel tone="try" title="Language target this week" className="bk-avoid">
+                <p>{lang.writing}. Your teacher and the AI check it when they mark your writing.</p>
+              </Panel>
+            )}
             {u.level.startsWith("I") && /^Writing Task [12]/.test(t.label) && <DevelopFocus which={t.task === 1 ? "task1" : "task2"} n={unitNo(u.code) + ti} />}
             <Panel tone="try" title="Try it first">
               <p>
@@ -371,6 +379,20 @@ export default function Unit({
           ))}
         </ul>
       </div>
+      {lang && (
+        <div className="bk-box bk-box-mint bk-avoid">
+          <p className="bk-box-title">Grammar and Vocabulary books this week: read these units and do their practice</p>
+          <ul className="cb-ticks">
+            {refList(lang.grammar, "grammar").map((x) => (
+              <li key={x}><b>Grammar</b> {x}</li>
+            ))}
+            {refList(lang.vocab, "vocab").map((x) => (
+              <li key={x}><b>Vocabulary</b> {x}</li>
+            ))}
+          </ul>
+          <p>Speaking target: {lang.speaking}.</p>
+        </div>
+      )}
       {band9.length > 0 && (
         <div className="bk-box bk-box-brand bk-avoid">
           <p className="bk-box-title">

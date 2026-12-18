@@ -4,7 +4,9 @@
  * but every part is built on the Academic IELTS test: each unit trains one Reading question type, one Listening
  * part, one Writing task type and one Speaking part, and links to the matching chapters of the Academic IELTS
  * books and to a passage or part of the practice tests (src/lib/course/band9.ts).
- * One unit = one week: two 2-hour classes + about 4 hours online.
+ * 16 weeks: week 1 is the Starter unit (the grammar map and how to use the Grammar and Vocabulary books), then one unit a week
+ * (two 2-hour classes + about 4 hours online), with a review after units 6 and 12 and an end-of-course test.
+ * From unit 1 on, every unit names one Grammar book chapter and one Vocabulary book chapter for self-study (see ielts-language.ts).
  */
 import type { LevelPlan } from "./framework";
 
@@ -13,13 +15,14 @@ export const IELTS_FRAMEWORK: LevelPlan[] = [
     code: "I5",
     name: "Band 5–7",
     ielts: "from about 5.0–5.5 to 6.5–7.0",
-    hours: "60 class hours (30 classes of 2 hours) + about 50 hours online",
+    hours: "64 class hours (32 classes of 2 hours) + about 55 hours online",
     newWords: "about 1,200 topic words and collocations for the 12 IELTS topics",
     readingWords: "650–850 words, one IELTS passage per unit",
     listening: "the real test's pace, played once: conversations about 150 and talks or lectures about 140 words a minute",
     writing: "Task 1 at 170–190 words and Task 2 at 260–290 words, Band 6.5–7 models",
     speaking: "all three parts with reasons, examples and a clear 2-minute long turn",
     aim: "Learn how every part of the Academic test works and build the accuracy and range to move from Band 5 to Band 7.",
+    starter: { no: 0, title: "The language toolkit", theme: "Learning grammar and vocabulary", grammar: "the grammar map: word classes, phrases, clauses, the four sentence types and punctuation (Grammar book, Parts A to F)", vocab: "how to use the Vocabulary book: word families, collocation, register, a word notebook", skills: "how the course and the two language books work together; a starter check", pron: "word stress and word class", ielts: "Grammar and Vocabulary books · Reading TFNG · Listening Part 3 · Task 2 discuss both views · Speaking Part 2" },
     units: [
       { no: 1, title: "How IELTS works", theme: "Education and learning", grammar: "present simple and present perfect for facts and change", vocab: "schools, study and learning", skills: "the four papers, the band descriptors, a study plan", pron: "word stress in academic words", ielts: "Reading TFNG · Listening Part 1 · Task 2 opinion · Speaking Part 1" },
       { no: 2, title: "Cities and the way we live", theme: "Urban life", grammar: "comparatives, superlatives and as … as", vocab: "city life, housing and transport", skills: "compare data; describe a place", pron: "weak forms of than, as and a", ielts: "Reading headings · Listening Part 2 map · Task 1 bar chart · Speaking Part 2" },
@@ -39,13 +42,14 @@ export const IELTS_FRAMEWORK: LevelPlan[] = [
     code: "I7",
     name: "Band 7–8",
     ielts: "from about 6.5–7.0 to 7.5–8.0",
-    hours: "60 class hours (30 classes of 2 hours) + about 60 hours online",
+    hours: "64 class hours (32 classes of 2 hours) + about 65 hours online",
     newWords: "about 1,000 less common words, collocations and precise synonyms",
     readingWords: "800–1,000 words, Passage 2 and 3 level",
     listening: "the real test's pace, played once: conversations about 150 and talks or lectures about 140 words a minute",
     writing: "Task 1 at 170–200 words and Task 2 at 270–320 words, Band 7.5–8 models",
     speaking: "extended, precise answers with less common vocabulary and few errors",
     aim: "Move from a good Band 7 to Band 8: precision in reading and listening, range and control in writing and speaking.",
+    starter: { no: 0, title: "The language toolkit", theme: "How words and sentences work", grammar: "the grammar map: word classes, phrases, clauses, the four sentence types and punctuation (Grammar book, Parts A to F)", vocab: "how to use the Vocabulary book: word families, collocation, register, paraphrase", skills: "reading sentence structure; a starter check", pron: "stress in word families and long noun phrases", ielts: "Grammar and Vocabulary books · Reading headings and YNNG · Listening Part 4 · Task 2 discuss both views · Speaking Part 2" },
     units: [
       { no: 1, title: "Precision with numbers", theme: "Population and ageing", grammar: "prepositions and approximation for data", vocab: "verbs and nouns of change; ageing societies", skills: "describe trends exactly; a demography lecture", pron: "stress on numbers and contrasts", ielts: "Reading TFNG precision · Listening Part 4 · Task 1 line graph · Speaking Part 1" },
       { no: 2, title: "Planning better cities", theme: "Urban planning", grammar: "participle phrases (-ing and -ed)", vocab: "planning, housing and infrastructure", skills: "compare plans; describe a building", pron: "chunking long sentences", ielts: "Reading headings · Listening Part 2 plan · Task 1 two maps · Speaking Part 2" },
@@ -65,13 +69,14 @@ export const IELTS_FRAMEWORK: LevelPlan[] = [
     code: "I8",
     name: "Band 8+",
     ielts: "from about 7.5 to 8.5–9.0",
-    hours: "60 class hours (30 classes of 2 hours) + about 60 hours online",
+    hours: "64 class hours (32 classes of 2 hours) + about 65 hours online",
     newWords: "precise, natural and less common vocabulary; collocation at Band 9",
     readingWords: "950–1,150 words, the hardest Passage 3 level",
     listening: "the real test's pace, played once: conversations about 150 and talks or lectures about 140 words a minute",
     writing: "Task 1 at 180–200 words and Task 2 at 280–330 words, Band 9 models and self-editing",
     speaking: "natural, precise and nuanced answers at examiner level",
     aim: "Close the last gaps to Band 8.5–9: remove the errors that cost Band 9 and show full range, precision and control in all four skills.",
+    starter: { no: 0, title: "The language toolkit", theme: "Precision, accuracy and editing", grammar: "the grammar map: word classes, phrases, clauses, the four sentence types and punctuation (Grammar book, Parts A to F), used for editing", vocab: "how to use the Vocabulary book: precise collocation, register, checking usage", skills: "an error profile and targeted editing; a starter check", pron: "focus and contrast in long sentences", ielts: "Grammar and Vocabulary books · Reading inference and YNNG · Listening Part 3 · Task 2 discuss both views · Speaking Part 2" },
     units: [
       { no: 1, title: "What Band 9 really means", theme: "Talent and expertise", grammar: "range and accuracy from Band 7 to Band 9", vocab: "what examiners reward; register", skills: "read the band descriptors; analyse a Band 9 answer", pron: "features of natural connected speech", ielts: "Reading TFNG traps · Listening Part 4 · Task 2 opinion · Speaking Part 1" },
       { no: 2, title: "The data behind the headlines", theme: "Food systems", grammar: "the grammar of a Band 9 report", vocab: "food production, supply and change", skills: "select key features; a statistics lecture", pron: "numbers and fractions in fluent speech", ielts: "Reading Passage 3 YNNG · Listening Part 4 · Task 1 mixed data · Speaking Part 2" },

@@ -8,6 +8,7 @@ import type { CourseCheck, CourseUnit, Level } from "@/lib/course/types";
 import { bookParts, type Chapter, type Part, type Unit } from "./build";
 import { courseOfLevel } from "@/lib/course/catalogue";
 import { planOf } from "@/lib/course/framework";
+import { unitLabel } from "@/lib/course/types";
 
 export type VolBook = "writing" | "speaking";
 export const VOL_BOOKS: VolBook[] = ["writing", "speaking"];
@@ -73,6 +74,6 @@ export function coreItems(level: Level): CoreItem[] {
   return out;
 }
 export const coreItemCode = (it: CoreItem) => (it.kind === "unit" ? it.u.code : it.c.code);
-export const coreItemTitle = (it: CoreItem) => (it.kind === "unit" ? `Unit ${it.u.no} · ${it.u.title}` : it.c.title);
+export const coreItemTitle = (it: CoreItem) => (it.kind === "unit" ? `${unitLabel(it.u.no)} · ${it.u.title}` : it.c.title);
 export const coreItemHref = (code: string) => `/books/${coreSlug(code.split("-")[0])}/${code.toLowerCase()}`;
 export const coreBookHref = (level: string) => `/books/${coreSlug(level)}`;

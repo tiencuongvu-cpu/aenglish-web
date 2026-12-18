@@ -1,5 +1,6 @@
 /** Aenglish Academic IELTS Band 8+ · End-of-course test (Units 1–12). Original material. */
 import type { CourseCheck } from "../types";
+import { BOOK_REVIEW } from "./ielts-book-review";
 
 export const I8_TEST: CourseCheck = {
   level: "I8",
@@ -139,6 +140,7 @@ export const I8_TEST: CourseCheck = {
         { q: "The rise of retirements is causing the loss of the knowledge in many utilities.", answer: "The rise in retirements is causing a loss of knowledge in many utilities. (a rise IN; no article before a general uncountable noun)" },
       ],
     },
+    ...BOOK_REVIEW["I8-T"],
   ],
 
   speaking: [

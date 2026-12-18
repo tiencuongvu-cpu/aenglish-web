@@ -40,9 +40,11 @@ export async function runGrowthReminders(today = vnToday()) {
   const db = createAdminClient();
   const items: Item[] = [];
 
-  const tasks = await db.from("admin_tasks").select("id, module, title, due_on, status, reminded, ref_key").in("status", ["todo", "doing"]).not("due_on", "is", null);
+  const tasks = await db.from("admin_tasks").select("*").in("status", ["todo", "doing"]).not("due_on", "is", null);
   if (!tasks.error) {
-    for (const t of (tasks.data ?? []) as { id: string; module: string; title: string; due_on: string; reminded: number[] | null; ref_key: string | null }[]) {
+    for (const t of (tasks.data ?? []) as { id: string; module: string; title: string; due_on: string; reminded: number[] | null; repeat?: string | null; ref_key: string | null }[]) {
+      // Repeating tasks (Marketing, update 035) restart every period, so a date reminder would fire every day.
+      if ((t.repeat ?? "none") !== "none") continue;
       const step = reminderStep(t.due_on, today);
       const reminded = t.reminded ?? [];
       if (step === null || !shouldSend(step, reminded)) continue;

@@ -69,7 +69,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
               <Link href={introHref(course)} className="btn">Programme, schedule and price</Link>
               {hasBook && (
                 <>
-                  <a href={`/course/${lv.toLowerCase()}/book`} className="btn btn-white" download>Download the {ielts ? "course" : lv} book (PDF, members)</a>
+                  <a href={`/course/${lv.toLowerCase()}/book`} className="btn btn-white">Download the {ielts ? "course" : lv} book (PDF, for the class)</a>
                   <a href={coreBookHref(lv)} className="btn-ghost">Read the book online</a>
                 </>
               )}

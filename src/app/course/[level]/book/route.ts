@@ -7,6 +7,8 @@ import path from "node:path";
 import { Readable } from "node:stream";
 import { NextResponse, type NextRequest } from "next/server";
 import { getSessionProfile, isMember } from "@/lib/auth";
+import { canOpenCourse, courseAccess } from "@/lib/course-access";
+import { coreBookHref } from "@/lib/book/web";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -33,6 +35,9 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ leve
   if ((homework || teacher) && !/^([abc][12]|i[578])$/.test(level)) return new NextResponse("Not found", { status: 404 });
   // The teacher's book has every answer key, so it is for teachers and the admin only.
   if (teacher && !(profile && (profile.role === "teacher" || profile.role === "admin"))) return new NextResponse("The teacher's book is for teachers.", { status: 403 });
+  // Course books open only for the classes on that course; Core Grammar and Vocabulary are free (src/lib/course-access.ts).
+  // A friendly page (the course's book reader) says why and what to do, instead of a bare error.
+  if (!canOpenCourse(await courseAccess(), level)) return NextResponse.redirect(new URL(coreBookHref(level.toUpperCase()), req.url), 303);
   const name = teacher ? teacherOf(level) : homework ? homeworkOf(level) : fileOf(level);
   const file = path.join(process.cwd(), "private", "downloads", name);
   let size: number;

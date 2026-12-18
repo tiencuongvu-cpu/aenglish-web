@@ -17,6 +17,7 @@ import { wordKey } from "@/lib/progress/words";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { findLessonPost } from "@/lib/course/lesson-source";
 import { isCourseSlug } from "@/lib/course/online";
+import { canOpenCourse, courseAccess } from "@/lib/course-access";
 
 export const dynamic = "force-dynamic";
 
@@ -107,9 +108,7 @@ export async function POST(req: Request) {
   // A course unit counts only for students whose class studies that course (the same rule as the unit page).
   if (isCourseSlug(slug)) {
     if (me.status !== "active") return bad("Course units open once your teacher approves your account.", 403);
-    const mine = await supabase.rpc("my_courses");
-    const open = mine.error ? null : ((mine.data ?? []) as unknown[]).map((r) => String(typeof r === "string" ? r : Object.values(r as object)[0]).toUpperCase());
-    if (open && !open.includes(String(post.level ?? "").toUpperCase())) return bad("This unit is part of a course your class doesn't study.", 403);
+    if (!canOpenCourse(await courseAccess(), String(post.level ?? ""))) return bad("This unit is part of a course your class doesn't study.", 403);
   }
   const exercises = exercisesOfBody(post.body);
   const ex = Number(body.ex);

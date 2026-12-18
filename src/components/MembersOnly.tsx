@@ -3,6 +3,7 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { getSessionProfile, isMember } from "@/lib/auth";
 import { courseOfLevel, introHref, learnHref } from "@/lib/course/catalogue";
+import { canOpenCourse, courseAccess } from "@/lib/course-access";
 
 const WHAT = {
   Writing: { eyebrow: "IELTS Writing", opens: "IELTS Writing opens", title: "Sign in to practise IELTS Writing" },
@@ -85,27 +86,19 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
 }
 
 /**
- * Course units, reviews and tests open only to students on that course: an approved member (cô An accepts
- * the sign-up) in a class whose course is this one (classes.course, set by the admin, update 021). Teachers
- * and the admin always see them. The intro pages (/courses, /courses/[slug]) and each course's programme
- * (/course/[level]) stay open to everyone. Before update 021 any class opened every course.
+ * Course units, reviews and tests open only for the classes on that course (src/lib/course-access.ts):
+ * students in such a class, its teachers (lead or assistant) and the admin. The intro pages (/courses,
+ * /courses/[slug]) and each course's programme (/course/[level]) stay open to everyone.
  */
 export async function courseGate(level?: string): Promise<React.ReactElement | null> {
   const gate = await membersGate("Course");
   if (gate) return gate;
-  const { supabase, user, profile } = await getSessionProfile();
-  if (!user || profile?.role !== "student") return null;
+  const access = await courseAccess();
   const lv = (level ?? "").toUpperCase();
-  const mine = await supabase.rpc("my_courses");
-  let open: string[] = [];
-  if (mine.error) {
-    // Update 021 not run yet: the old rule (any class opens the courses).
-    const { count } = await supabase.from("class_members").select("class_id", { count: "exact", head: true }).eq("student_id", user.id);
-    if ((count ?? 0) > 0) return null;
-  } else {
-    open = ((mine.data ?? []) as unknown[]).map((r) => String(typeof r === "string" ? r : Object.values(r as object)[0])).filter(Boolean);
-    if (open.length && (!lv || open.includes(lv))) return null;
-  }
+  if (access.all) return null;
+  if (lv ? canOpenCourse(access, lv) : access.levels.size > 0) return null;
+  const open = [...access.levels];
+  if (access.role === "teacher") return teacherCourseBlock(lv);
   const mineCourses = open.map((l) => courseOfLevel(l)).filter((c): c is NonNullable<typeof c> => !!c);
   const thisCourse = lv ? courseOfLevel(lv) : undefined;
   const other = mineCourses.length > 0;
@@ -130,6 +123,30 @@ export async function courseGate(level?: string): Promise<React.ReactElement | n
               <Link href="/student#join" className="btn btn-accent btn-lg">Enter a class code</Link>
             )}
             <Link href={thisCourse ? introHref(thisCourse) : "/courses"} className="btn-ghost btn-lg">{thisCourse ? `About ${thisCourse.short}` : "See the courses"}</Link>
+          </div>
+        </section>
+      </main>
+      <SiteFooter />
+    </>
+  );
+}
+
+/** A teacher opening a course none of their classes studies (Vu, 18 Dec 2026: each course opens by class). */
+export function teacherCourseBlock(level: string): React.ReactElement {
+  const c = level ? courseOfLevel(level) : undefined;
+  return (
+    <>
+      <SiteHeader />
+      <main className="container-x py-12 sm:py-16">
+        <section className="card-pop mx-auto max-w-2xl p-8 text-center" data-course-locked={level || "any"}>
+          <p className="eyebrow justify-center">Aenglish courses · teachers</p>
+          <h1 className="h1 mt-3">{c ? `${c.name} opens for its class teachers` : "This course opens for its class teachers"}</h1>
+          <p className="mx-auto mt-3 max-w-lg text-ink-2">
+            Course units, books, lesson plans and assessment forms open for the teachers of a class on that course. When the school adds you to a class on {c ? c.short : "this course"} (as lead teacher or teaching assistant), or you create a class for it, the whole course opens here.
+          </p>
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
+            <Link href="/teacher/resources" className="btn btn-accent btn-lg">My teaching resources</Link>
+            <Link href={c ? introHref(c) : "/courses"} className="btn-ghost btn-lg">{c ? `About ${c.short}` : "See the courses"}</Link>
           </div>
         </section>
       </main>

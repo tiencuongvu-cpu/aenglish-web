@@ -70,7 +70,7 @@ export default async function AdminHome() {
   const todo: [number, string, string, string][] = [
     [newRegs, "new course registration", "Place in a class", "/admin/registrations"],
     [waitingStudents ?? 0, "student waiting for approval", "Review", "/admin/people#waiting-students"],
-    [pending.length, "teacher application", "Review", "#teacher-applications"],
+    [pending.length, "teacher application", "Review", "/admin/people#waiting-teachers"],
     [money.overdueBills, "overdue bill", "See fees", "/admin/fees"],
     [toCheck, "AI mark to check", "Check", "/teacher/review"],
     [toMark, "hand-in waiting for marking", "See classes", "/admin/report"],
@@ -88,8 +88,8 @@ export default async function AdminHome() {
     ["Owed (overdue)", fees.enabled ? `${vnd(money.owed)} (${vnd(money.overdue)})` : "Not on yet", money.overdue ? "bg-rose-100" : "bg-white", "/admin/fees"],
   ];
   const counts: [string, number, string][] = [
-    ["Students", studentCount ?? 0, "/admin/people?role=student"],
-    ["Teachers", teacherCount ?? 0, "/admin/people?role=teacher"],
+    ["Students", studentCount ?? 0, "/admin/directory?tab=students"],
+    ["Teachers", teacherCount ?? 0, "/admin/teachers"],
     ["Classes", classCount ?? 0, "/admin/classes"],
     ["Posts on the website", liveCount ?? 0, "/admin/posts?status=live"],
   ];
@@ -131,6 +131,33 @@ export default async function AdminHome() {
         ) : (
           <p className="text-mute">No registrations, approvals, overdue bills or drafts are waiting.</p>
         )}
+      </section>
+
+      <section className="grid gap-3 sm:grid-cols-2" data-people-panel>
+        <div className="card space-y-3">
+          <div className="flex items-baseline justify-between gap-2">
+            <h2 className="h2 text-2xl">🧑‍🏫 Teachers</h2>
+            <span className="font-display text-3xl font-bold">{teacherCount ?? 0}</span>
+          </div>
+          <p className="text-sm text-mute">{pending.length ? `${pending.length} waiting for your approval.` : "Nobody waiting."} New teachers apply at aenglish.online/teach, or you add them yourself.</p>
+          <div className="flex flex-wrap gap-2">
+            <Link href="/admin/teachers" className="btn-soft">Teachers list →</Link>
+            <Link href="/admin/teachers#add-teacher" className="btn-soft">+ Add a teacher</Link>
+            {pending.length > 0 && <Link href="/admin/people#waiting-teachers" className="btn btn-accent">Approve ({pending.length})</Link>}
+          </div>
+        </div>
+        <div className="card space-y-3">
+          <div className="flex items-baseline justify-between gap-2">
+            <h2 className="h2 text-2xl">🎒 Students</h2>
+            <span className="font-display text-3xl font-bold">{studentCount ?? 0}</span>
+          </div>
+          <p className="text-sm text-mute">{waitingStudents ? `${waitingStudents} waiting for your approval.` : "Nobody waiting."} {studiedWeek} of {ids.length} studied this week.</p>
+          <div className="flex flex-wrap gap-2">
+            <Link href="/admin/directory?tab=students" className="btn-soft">Students list →</Link>
+            <Link href="/admin/progress" className="btn-soft">Who studied</Link>
+            {(waitingStudents ?? 0) > 0 && <Link href="/admin/people#waiting-students" className="btn btn-accent">Approve ({waitingStudents})</Link>}
+          </div>
+        </div>
       </section>
 
       <div className="grid grid-cols-2 gap-3 xl:grid-cols-4" data-school-today>

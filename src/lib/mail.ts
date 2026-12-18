@@ -87,3 +87,32 @@ export async function notifyStudentDecision(s: { full_name: string; email: strin
     : layout("About your sign-up", `<p>Hi ${esc(s.full_name)}, thank you for signing up. Your teacher couldn't accept your request this time. If you think this is a mistake, please <a href="${SITE}/contact">write to us</a>.</p>`);
   return sendMail(s.email, subject, text, html);
 }
+
+/** Tell a teacher applicant the admin's decision. */
+export async function notifyTeacherDecision(t: { full_name: string; email: string }, approved: boolean) {
+  if (!t.email) return { sent: false as const };
+  const name = t.full_name.trim().split(/\s+/).pop() || "there";
+  const subject = approved ? "You can now teach on Aenglish" : "About your Aenglish teacher application";
+  const text = approved
+    ? `Hi ${name},\n\nThe admin has approved your teacher account. Sign in to open your teacher area: ${SITE}/login\nThe admin will give you your classes; they appear under My classes.`
+    : `Hi ${name},\n\nThank you for applying to teach on Aenglish. The admin couldn't accept your application this time. If you have questions, please write to us: ${SITE}/contact`;
+  const html = approved
+    ? layout("Welcome to the Aenglish teachers!", `<p>Hi ${esc(name)}, the admin has approved your teacher account. Sign in to open your teacher area. The admin will give you your classes; they appear under <b>My classes</b>.</p>`, ["Sign in", `${SITE}/login`])
+    : layout("About your application", `<p>Hi ${esc(name)}, thank you for applying to teach on Aenglish. The admin couldn't accept your application this time. If you have questions, please <a href="${SITE}/contact">write to us</a>.</p>`);
+  return sendMail(t.email, subject, text, html);
+}
+
+/** Invite a teacher the admin added: a one-hour link to choose a password (then the normal sign-in). */
+export async function inviteTeacherEmail(t: { full_name: string; email: string; link: string }) {
+  const name = t.full_name.trim().split(/\s+/).pop() || "there";
+  const subject = "Your Aenglish teacher account is ready";
+  const text = `Hi ${name},\n\nThe Aenglish admin has made a teacher account for you (${t.email}). Open this link within one hour to choose your password:\n${t.link}\n\nIf the link has expired, open ${SITE}/forgot, type this email and you'll get a new one.\nAfter that, sign in at ${SITE}/login. Your classes appear under My classes.`;
+  const html = layout(
+    "Your teacher account is ready",
+    `<p>Hi ${esc(name)}, the Aenglish admin has made a teacher account for you (<b>${esc(t.email)}</b>).</p>
+<p>Press the button within one hour to choose your password. If the link has expired, open <a href="${SITE}/forgot">${SITE.replace(/^https?:\/\//, "")}/forgot</a>, type this email and you'll get a new one.</p>
+<p>After that, sign in at <a href="${SITE}/login">${SITE.replace(/^https?:\/\//, "")}/login</a>. Your classes appear under <b>My classes</b>.</p>`,
+    ["Choose my password", t.link],
+  );
+  return sendMail(t.email, subject, text, html);
+}

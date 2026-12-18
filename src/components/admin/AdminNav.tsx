@@ -1,28 +1,34 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
 
 type Badges = { posts: number; messages: number; people: number; registrations: number };
 type Item = [href: string, label: string, icon: string, badge: keyof Badges | null];
 
-/** The admin menu in four groups, so the 21 pages are easy to find: today's work, classes and money, website content, system. */
+/** The admin menu in five groups, so the 21 pages are easy to find: today's work, classes and money, website content, system. */
 const GROUPS: [string, Item[]][] = [
   [
     "Today",
     [
       ["/admin", "Overview", "🏠", null],
       ["/admin/registrations", "Registrations", "📝", "registrations"],
-      ["/admin/people", "People", "👥", "people"],
-      ["/admin/directory", "School directory", "📇", null],
       ["/admin/messages", "Messages", "✉️", "messages"],
+    ],
+  ],
+  [
+    "People",
+    [
+      ["/admin/people", "Waiting for approval", "⏳", "people"],
+      ["/admin/teachers", "Teachers", "🧑‍🏫", null],
+      ["/admin/directory?tab=students", "Students list", "🎒", null],
+      ["/admin/directory?tab=parents", "Parents", "👪", null],
     ],
   ],
   [
     "Classes and money",
     [
       ["/admin/classes", "Classes", "🏫", null],
-      ["/admin/teachers", "Teachers", "🧑‍🏫", null],
       ["/admin/report", "Class report", "📋", null],
       ["/admin/progress", "Student progress", "📈", null],
       ["/admin/fees", "Fees and revenue", "💵", null],
@@ -55,6 +61,7 @@ const GROUPS: [string, Item[]][] = [
 /** Admin menu: grouped columns on big screens, one scrolling row on phones. */
 export default function AdminNav({ badges }: { badges: Badges }) {
   const path = usePathname();
+  const params = useSearchParams();
   return (
     <nav aria-label="Admin" className="lg:sticky lg:top-24 lg:self-start">
       <ul className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 lg:mx-0 lg:block lg:space-y-5 lg:overflow-visible lg:px-0">
@@ -64,7 +71,8 @@ export default function AdminNav({ badges }: { badges: Badges }) {
             <p className="eyebrow mb-2 hidden lg:block">{group}</p>
             <ul className="flex gap-2 lg:flex-col lg:gap-1" aria-label={group}>
               {items.map(([href, label, icon, badge]) => {
-                const active = href === "/admin" ? path === "/admin" : path.startsWith(href);
+                const [base, query] = href.split("?");
+                const active = href === "/admin" ? path === "/admin" : query ? path === base && (params.get("tab") ?? "students") === new URLSearchParams(query).get("tab") : path.startsWith(base);
                 const n = badge ? badges[badge] : 0;
                 return (
                   <li key={href} className="shrink-0">

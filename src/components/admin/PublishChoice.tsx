@@ -25,7 +25,7 @@ export default function PublishChoice({ published, publishedAt }: { published: b
   let note = "";
   if (mode === "schedule") note = at ? (Date.parse(at) > Date.now() ? `Goes live ${fmtVnShort(at)} (Vietnam time). Nobody sees it before then.` : "That time has passed: pick a later time.") : "Pick a day and a time.";
   if (mode === "now") note = date && date > today ? "A future date can't be shown now: choose Schedule for that." : date ? "Live now, dated as above." : "Live now, dated today.";
-  if (mode === "draft") note = date ? "Stays hidden. It shows on its day in the content calendar." : "Stays hidden until you publish it.";
+  if (mode === "draft") note = date ? "Stays hidden. It shows on its day in the school calendar." : "Stays hidden until you publish it.";
 
   return (
     <fieldset className="flex flex-1 flex-wrap items-center gap-x-4 gap-y-2">

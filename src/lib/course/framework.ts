@@ -29,6 +29,8 @@ export type LevelPlan = {
   writing: string; // writing length target
   speaking: string;
   aim: string;
+  /** Academic IELTS only: week 1, the Starter unit (no 0), which teaches the whole grammar map and how to use the Grammar and Vocabulary books. */
+  starter?: UnitPlan;
   units: UnitPlan[];
 };
 
@@ -201,6 +203,11 @@ export const COURSE_FRAMEWORK: LevelPlan[] = [
 export const ALL_PLANS = (): LevelPlan[] => [...COURSE_FRAMEWORK, ...IELTS_FRAMEWORK];
 export const planOf = (level: string): LevelPlan | undefined => ALL_PLANS().find((l) => l.code === level.toUpperCase());
 export { IELTS_FRAMEWORK };
+/** The plan for one unit; unit 0 is the IELTS Starter unit (week 1). */
+export const unitPlanOf = (level: string, no: number): UnitPlan | undefined => {
+  const l = planOf(level);
+  return no === 0 ? l?.starter : l?.units.find((u) => u.no === no);
+};
 
 /** The same nine parts in every unit, so students always know where they are (A1 to C2). */
 export const UNIT_PARTS = [

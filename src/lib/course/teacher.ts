@@ -7,7 +7,7 @@
  */
 import { task1Drawing } from "./task1-visuals";
 import { courseOfLevel, schedule, type Day } from "./catalogue";
-import { planOf } from "./framework";
+import { planOf, unitPlanOf } from "./framework";
 import { SHEET_NAME } from "./practice";
 import { numberedThrough, startsOf } from "./numbering";
 import { isCambridge, type CourseCheck, type CourseUnit, type Exercise } from "./types";
@@ -73,7 +73,7 @@ const titles = (list: Exercise[]) => list.map((e) => one(e.title)).join("; ");
 
 export function unitGuide(u: CourseUnit): UnitGuide | null {
   const course = courseOfLevel(u.level);
-  const plan = planOf(u.level)?.units.find((p) => p.no === u.no);
+  const plan = unitPlanOf(u.level, u.no);
   if (!course || !plan) return null;
   const weeks = schedule(course).filter((w) => w.code === u.code);
   const days = weeks.flatMap((w) => w.days.map((d) => ({ d, week: w.no })));

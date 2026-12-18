@@ -7,6 +7,7 @@
  */
 import { COURSE_FRAMEWORK, type LevelPlan } from "./framework";
 import { IELTS_FRAMEWORK } from "./framework-ielts";
+import { languageOf, shortRefs } from "./ielts-language";
 
 /** Core English B2–C2 use the Cambridge English exam formats for Writing and Speaking. */
 const CAMBRIDGE_EXAM: Record<string, string> = { B2: "B2 First", C1: "C1 Advanced", C2: "C2 Proficiency" };
@@ -92,8 +93,8 @@ function ielts(plan: LevelPlan): Course {
     name: `Academic IELTS ${plan.name}`,
     short: plan.name,
     price: PRICE.ielts,
-    weeks: 15,
-    classes: 30,
+    weeks: 16,
+    classes: 32,
     classMinutes: 120,
     onlineHours: "about 4 hours a week",
     entry: e.entry,
@@ -124,7 +125,11 @@ export function included(c: Course): string[] {
     `The ${c.series === "ielts" ? "course book" : "level book"} to read online and as a PDF to download`,
     "A homework plan for every day, two reviews and an end-of-course test with a written report",
   ];
-  if (c.series === "ielts") common.push("Linked practice: the six Academic IELTS books and the full Reading, Listening, Writing and Speaking practice tests");
+  if (c.series === "ielts") {
+    common.push("Week 1, the Starter unit: the whole grammar map (word classes, phrases, clauses, sentence types and punctuation) and how to use the Academic IELTS Grammar and Vocabulary books");
+    common.push("Every week after that, a few units of the Grammar and Vocabulary books to study at home, with a language target in your Writing that your teacher and the AI check");
+    common.push("Linked practice: the six Academic IELTS books and the full Reading, Listening, Writing and Speaking practice tests");
+  }
   else {
     common.push("From B1 up, each unit links to the Academic IELTS Grammar and Vocabulary books to go further toward Band 9");
     common.push("The Core English Grammar and Vocabulary books A1–C2, for every grammar point and key word in the course");
@@ -222,29 +227,55 @@ function coreCheckWeek(level: Level, kind: "R1" | "R2" | "T", week: number): Wee
   };
 }
 
-function ieltsUnitWeek(level: Level, no: number, week: number): Week {
-  const p = IELTS_FRAMEWORK.find((l) => l.code === level)!.units.find((u) => u.no === no)!;
-  const code = `${level}-${String(no).padStart(2, "0")}`;
-  const parts = Object.fromEntries(
-    (p.ielts ?? "").split("·").map((s) => {
-      const t = s.trim().replace(/^Full practice:\s*/i, "");
-      const k = /^Reading/i.test(t) ? "r" : /^Listening/i.test(t) ? "l" : /^(Task|Writing)/i.test(t) ? "w" : /^Speaking/i.test(t) ? "s" : "x";
+function ieltsStarterWeek(level: Level, week: number): Week {
+  const p = IELTS_FRAMEWORK.find((l) => l.code === level)!.starter!;
+  const L = languageOf(level, 0)!;
+  const parts = ieltsParts(p.ielts);
+  return {
+    no: week,
+    title: `Starter unit: ${p.title}`,
+    code: `${level}-00`,
+    kind: "unit",
+    days: days([
+      cls("Class 1: the grammar map", ["Warm-up: how you learn grammar and words, and how this course works", "The grammar map from the Grammar book: word classes, phrases, clauses, the four sentence types and punctuation (Parts A to F)", "Grammar map practice A and B together", `${parts.r ?? "Reading"}: the strategy, then the passage against the clock`], 120),
+      hw("Words and grammar", ["Grammar map practice C and D online (marks itself)", "Grammar book: read chapter 1 and the contents; find the chapter for each part of the map", "The unit's words, practice online"], 45),
+      hw("Reading practice", ["Read the unit's passage again and mark every main verb and every clause", "Starter check A and B online (marks itself): your teacher sees which chapters you need most"], 40),
+      cls("Class 2: accuracy, cohesion and the Vocabulary book", ["Sentence errors, punctuation and cohesion (Grammar book chapters 19 to 21)", "How to use the Vocabulary book: word families, collocation, register and a word notebook", `${parts.l ?? "Listening"}: predict, listen, check with the script`, `Pronunciation: ${p.pron}`, `${parts.s ?? "Speaking"} in pairs`], 120),
+      hw("Writing", [`${parts.w ?? "Writing"}: write it in the exam time`, `Language target: ${L.writing}`, "Hand in online: the AI marks it to the band descriptors, then your teacher checks it"], 60),
+      hw("Listening and speaking practice", ["Listen again with the script", "Record your Part 2 long turn and compare it with the model", `Speaking target: ${L.speaking}`], 40),
+      hw("Grammar, vocabulary and unit review", [`${shortRefs(L.grammar, "grammar")}: read and do the practice (key at the end of each chapter)`, `${shortRefs(L.vocab, "vocab")}: read, then start your word notebook with 15 items`, "Unit review quiz online (15 minutes)"], 50),
+    ]),
+  };
+}
+
+function ieltsParts(line?: string): Record<string, string> {
+  return Object.fromEntries(
+    (line ?? "").split("·").map((s) => {
+      const t = s.trim().replace(/^Full practice( at Band 9)?:\s*/i, "");
+      const k = /^Reading/i.test(t) ? "r" : /^Listening/i.test(t) ? "l" : /^(Task|Writing)/i.test(t) ? "w" : /^Speaking/i.test(t) ? "s" : /Grammar and Vocabulary books/.test(t) ? "b" : "x";
       return [k, t];
     }),
   ) as Record<string, string>;
+}
+
+function ieltsUnitWeek(level: Level, no: number, week: number): Week {
+  const p = IELTS_FRAMEWORK.find((l) => l.code === level)!.units.find((u) => u.no === no)!;
+  const L = languageOf(level, no)!;
+  const code = `${level}-${String(no).padStart(2, "0")}`;
+  const parts = ieltsParts(p.ielts);
   return {
     no: week,
     title: `Unit ${no}: ${p.title}`,
     code,
     kind: "unit",
     days: days([
-      cls("Class 1: reading and vocabulary", [`Warm-up: ${p.theme}`, `${parts.r ?? "Reading"}: the strategy, then the passage against the clock`, `Vocabulary: ${p.vocab}`], 120),
+      cls("Class 1: reading and vocabulary", [`Warm-up: ${p.theme}`, `${parts.r ?? "Reading"}: the strategy, then the passage against the clock`, `Vocabulary: ${p.vocab}`, `Grammar for Writing (15 minutes): ${L.writing}`], 120),
       hw("Words and grammar", ["Vocabulary practice online", `Grammar: ${p.grammar}, practice online`], 40),
       hw("Reading practice", ["The linked passage from the practice tests, timed (20 minutes)", "Read the linked chapter of the Academic IELTS Reading book"], 45),
-      cls("Class 2: listening and speaking", [`${parts.l ?? "Listening"}: predict, listen, check with the script`, `Pronunciation: ${p.pron}`, `${parts.s ?? "Speaking"} in pairs, then a short run through Parts 1 to 3`], 120),
-      hw("Writing", [`${parts.w ?? "Writing"}: write it in the exam time`, "Hand in online: the AI marks it to the band descriptors, then your teacher checks it"], 60),
-      hw("Listening and speaking practice", ["The linked Listening part from the practice tests", "Record your Part 2 long turn and compare it with the model"], 40),
-      { kind: "homework", title: "Unit review", tasks: ["Unit review quiz online (15 minutes)", "Learn the 'Language to remember' sentences"], minutes: 20 },
+      cls("Class 2: listening and speaking", [`${parts.l ?? "Listening"}: predict, listen, check with the script`, `Pronunciation: ${p.pron}`, `${parts.s ?? "Speaking"} in pairs, then a short run through Parts 1 to 3`, `Speaking language: ${L.speaking}`], 120),
+      hw("Writing", [`${parts.w ?? "Writing"}: write it in the exam time`, `Language target: ${L.writing}`, "Hand in online: the AI marks it to the band descriptors and the language target, then your teacher checks it"], 60),
+      hw("Listening and speaking practice", ["The linked Listening part from the practice tests", "Record your Part 2 long turn and compare it with the model", `Speaking target: ${L.speaking}`], 40),
+      hw("Grammar, vocabulary and unit review", [`${shortRefs(L.grammar, "grammar")}: read and do the practice (key at the end of each chapter)`, `${shortRefs(L.vocab, "vocab")}: read and add 10 items to your word notebook`, "Unit review quiz online (15 minutes)"], 50),
     ]),
   };
 }
@@ -258,7 +289,7 @@ function ieltsCheckWeek(level: Level, kind: "R1" | "R2" | "T", week: number): We
       code,
       kind: "test",
       days: days([
-        { kind: "test", title: "Course test", tasks: ["Reading passage and questions", "Grammar and vocabulary", "Writing Task 2, timed"], minutes: 120 },
+        { kind: "test", title: "Course test", tasks: ["Reading passage and questions", "Grammar and vocabulary from the Starter unit and the Grammar and Vocabulary book units of the course", "Writing Task 2, timed"], minutes: 120 },
         hw("Full mock: Listening and Reading", ["A full Listening test (30 minutes) and a full Reading test (60 minutes) online, timed"], 90),
         hw("Full mock: Writing", ["Task 1 (20 minutes) and Task 2 (40 minutes), handed in for marking"], 60),
         { kind: "test", title: "Speaking test", tasks: ["A full Speaking test with the teacher, Parts 1 to 3"], minutes: 120 },
@@ -268,17 +299,18 @@ function ieltsCheckWeek(level: Level, kind: "R1" | "R2" | "T", week: number): We
       ]),
     };
   const covers = kind === "R1" ? "Units 1–6" : "Units 7–12";
+  const R = languageOf(level, kind)!;
   return {
     no: week,
     title: `Review ${kind === "R1" ? 1 : 2}: ${covers}`,
     code,
     kind: "review",
     days: days([
-      cls("Review class 1", [`Reading passage, timed, with the question types of ${covers}`, "Grammar and vocabulary review"], 120),
-      hw("Review online", ["Review exercises online (marks itself)"], 40),
+      cls("Review class 1", [`Reading passage, timed, with the question types of ${covers}`, `Grammar and vocabulary review: the language targets of ${covers}`, `Grammar for Writing (15 minutes): ${R.writing}`], 120),
+      hw("Review online", ["Review exercises online, with the grammar and vocabulary section (marks itself)", `${shortRefs(R.grammar, "grammar")} and ${shortRefs(R.vocab, "vocab")}: read and do the practice`], 50),
       hw("Mini mock: Listening", ["Two Listening parts from the practice tests, timed"], 40),
       cls("Review class 2", ["Speaking: a full test in pairs, with feedback", "Writing Task 2, timed"], 120),
-      hw("Rewrite", ["Rewrite your Task 2 using the teacher's feedback"], 45),
+      hw("Rewrite", ["Rewrite your Task 2 using the teacher's feedback", `Language target: ${R.writing}`], 45),
       hw("Self-check", ["Fill in the self-check: your band in each skill and your next targets"], 20),
       rest(),
     ]),
@@ -300,6 +332,7 @@ export function schedule(c: Course): Week[] {
     out.push(coreCheckWeek(c.level, "T", w++));
   } else {
     let w = 1;
+    out.push(ieltsStarterWeek(c.level, w++));
     for (let n = 1; n <= 6; n++) out.push(ieltsUnitWeek(c.level, n, w++));
     out.push(ieltsCheckWeek(c.level, "R1", w++));
     for (let n = 7; n <= 12; n++) out.push(ieltsUnitWeek(c.level, n, w++));

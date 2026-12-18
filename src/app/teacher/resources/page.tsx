@@ -50,6 +50,19 @@ function Pdf({ title, about, href, ready }: { title: string; about: string; href
   );
 }
 
+/** A course this teacher doesn't teach yet: its resources open when they teach a class on it (Vu, 18 Dec 2026). */
+function LockedCourse({ c }: { c: Course }) {
+  const col = courseColor(c);
+  return (
+    <div className="card flex flex-wrap items-center gap-2" data-course-resources-locked={c.level}>
+      <span className={`badge text-white ${col.solid}`}>{c.short}</span>
+      <span className="font-display text-xl font-bold">{c.name}</span>
+      <span className="ml-auto text-sm text-mute">🔒 Opens when you teach a class on this course</span>
+      <Link href={introHref(c)} className="text-sm font-bold text-brand-600 hover:underline">Programme →</Link>
+    </div>
+  );
+}
+
 function CourseResources({ c, open, classes }: { c: Course; open: boolean; classes: string[] }) {
   const lv = c.level.toLowerCase();
   const items = levelItems(c.level);
@@ -121,6 +134,8 @@ export default async function TeacherResources() {
   const myCourses = COURSES.filter((c) => classesOf(c.level).length);
   const others = COURSES.filter((c) => !classesOf(c.level).length);
   const general = TEACHER_FILES.filter((f) => !f.course);
+  // Only the school opens every course; a teacher opens the courses of the classes they teach.
+  const admin = profile.role === "admin";
 
   return (
     <>
@@ -131,7 +146,7 @@ export default async function TeacherResources() {
           <p className="eyebrow mt-3">For teachers</p>
           <h1 className="h1 mt-2">Teaching resources</h1>
           <p className="mt-2 max-w-2xl text-mute">
-            Everything you need to teach each course: the course plan, a lesson plan for every unit, assessment forms and the books to read online or download. Only teachers and the school can open this page, because it has the answer keys.
+            Everything you need to teach each course: the course plan, a lesson plan for every unit, assessment forms and the books to read online or download. Only teachers and the school can open this page, because it has the answer keys. Each course opens for the teachers of its classes.
           </p>
         </div>
 
@@ -141,12 +156,12 @@ export default async function TeacherResources() {
             {myCourses.map((c) => <CourseResources key={c.level} c={c} open classes={classesOf(c.level)} />)}
           </section>
         ) : (
-          <p className="card text-mute">When you teach a class with a course, its resources appear here first. You can open every course below.</p>
+          <p className="card text-mute">{admin ? "When you teach a class with a course, its resources appear here first. As the school, you can open every course below." : "Each course opens here when you teach a class on it (lead teacher or teaching assistant). Ask the school to add you to a class, or create a class for the course."}</p>
         )}
 
         <section className="space-y-3">
           <h2 className="h2 text-2xl">{myCourses.length ? "Other courses" : "All courses"}</h2>
-          {others.map((c) => <CourseResources key={c.level} c={c} open={false} classes={[]} />)}
+          {others.map((c) => (admin ? <CourseResources key={c.level} c={c} open={false} classes={[]} /> : <LockedCourse key={c.level} c={c} />))}
         </section>
 
         <section className="card space-y-3">

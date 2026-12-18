@@ -1,7 +1,7 @@
 import Link from "next/link";
 import IeltsTabs from "@/components/ielts/IeltsTabs";
 import { notFound } from "next/navigation";
-import { membersGate } from "@/components/MembersOnly";
+import { courseGate, membersGate } from "@/components/MembersOnly";
 import { WritingShell } from "@/components/writing/parts";
 import { Chapter } from "@/components/academic-book/AcademicBook";
 import { bookOf, chapterHref, chapterNav, chaptersOf } from "@/lib/academic-books/web";
@@ -67,6 +67,9 @@ export default async function BookChapter({ params }: P) {
   }
   const lv = coreLevelOf(book);
   if (lv) {
+    // A course's book opens for the classes on that course only (Vu, 18 Dec 2026).
+    const cg = await courseGate(lv);
+    if (cg) return cg;
     if (chapter === "answers")
       return (
         <WritingShell>

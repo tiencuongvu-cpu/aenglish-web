@@ -5,6 +5,8 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { ScaleKey, StageFormView } from "@/components/course/AssessmentForm";
 import { requireRole } from "@/lib/auth";
+import { teacherCourseBlock } from "@/components/MembersOnly";
+import { canOpenCourse, courseAccess } from "@/lib/course-access";
 import { assessmentPlan } from "@/lib/course/assessment";
 import { courseNameOf, coursePath, isLevel, levelLabel } from "@/lib/course/online";
 
@@ -17,6 +19,8 @@ export default async function AssessmentPage({ params }: { params: Promise<{ lev
   const lv = level.toUpperCase();
   if (!isLevel(lv)) notFound();
   await requireRole("teacher");
+  // Only the teachers of a class on this course, and the admin (Vu, 18 Dec 2026).
+  if (!canOpenCourse(await courseAccess(), lv)) return teacherCourseBlock(lv);
   const p = assessmentPlan(lv);
   const ielts = lv.startsWith("I");
   const big = p.stages.filter((f) => f.stage !== "unit");

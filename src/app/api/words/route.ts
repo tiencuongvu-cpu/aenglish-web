@@ -11,6 +11,8 @@ import { logStudy } from "@/lib/progress/study";
 import { GRADES, schedule, wordKey, type Grade } from "@/lib/progress/words";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { findLessonPost } from "@/lib/course/lesson-source";
+import { isCourseSlug } from "@/lib/course/online";
+import { canOpenCourse, courseAccess } from "@/lib/course-access";
 
 export const dynamic = "force-dynamic";
 const bad = (msg: string, status = 400) => NextResponse.json({ error: msg }, { status });
@@ -48,8 +50,11 @@ export async function POST(req: Request) {
   if (!word.trim()) return bad("Which word?");
 
   if (body.action === "add") {
-    const post = await findLessonPost(String(body.slug ?? ""));
+    const slug = String(body.slug ?? "");
+    const post = await findLessonPost(slug);
     if (!post) return bad("Lesson not found.", 404);
+    // Words from a course unit save only for students whose class studies that course.
+    if (isCourseSlug(slug) && !canOpenCourse(await courseAccess(), String(post.level ?? ""))) return bad("This unit is part of a course your class doesn't study.", 403);
     const card = parseLesson(post.body)
       .flatMap((b) => (b.type === "vocab" ? b.items : []))
       .find((v) => wordKey(v.word) === wordKey(word));

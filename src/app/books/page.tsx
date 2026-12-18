@@ -11,6 +11,7 @@ import { IELTS_FRAMEWORK } from "@/lib/course/framework-ielts";
 import { coreBookHref } from "@/lib/book/web";
 import { grammarCount, REF_BOOKS, REF_INFO, refHref, refPdf, wordCount } from "@/lib/book/reference";
 import { courseOfLevel, introHref } from "@/lib/course/catalogue";
+import { canOpenCourse, courseAccess } from "@/lib/course-access";
 import { BOOK_ORDER, bookOf, bookStats } from "@/lib/academic-books/web";
 import type { LangBook } from "@/lib/academic-books/types";
 import { LANG_BOOK_FILES } from "@/lib/academic-books/files";
@@ -32,6 +33,22 @@ function Status({ written, total }: { written: number; total: number }) {
     <span className="chip bg-butter-100">
       {written} of {total} chapters ready
     </span>
+  );
+}
+
+/** A course book this account can't open: it opens for the students and teachers of a class on that course. */
+function CourseLocked({ intro, teacher }: { intro: string; teacher: boolean }) {
+  return (
+    <div className="mt-auto pt-6" data-course-book-locked>
+      <p className="rounded-2xl border-2 border-dashed border-line bg-paper p-3 text-sm text-ink-2">
+        🔒 {teacher ? "Opens when you teach a class on this course." : "Opens when you join a class on this course."} The book, homework book and online units come with the class.
+      </p>
+      <p className="mt-3 text-sm">
+        <Link href={intro} className="font-semibold text-brand-600 underline">
+          Programme and price →
+        </Link>
+      </p>
+    </div>
   );
 }
 
@@ -143,6 +160,14 @@ function IeltsCard({ b }: { b: IeltsBook }) {
 export default async function BooksPage() {
   const gate = await membersGate("Books");
   if (gate) return gate;
+  // Course books open only for the classes on that course; the IELTS books, Grammar and Vocabulary are free (Vu, 18 Dec 2026).
+  const access = await courseAccess();
+  const can = (code: string) => canOpenCourse(access, code);
+  const teacher = access.role === "teacher";
+  const introOf = (code: string) => {
+    const c = courseOfLevel(code);
+    return c ? introHref(c) : "/courses";
+  };
   return (
     <WritingShell>
       <main>
@@ -209,7 +234,11 @@ export default async function BooksPage() {
                       {l.code} {l.name}
                     </h3>
                     <p className="mt-1 text-[15px] text-ink-2">{l.aim}</p>
-                    <BookActions read={`/books/core-${lv}`} pdf={`/course/${lv}/book`} homework={`/course/${lv}/book?part=homework`} practice={`/course/${lv}`} practiceLabel={`Learn ${l.code} online`} />
+                    {can(l.code) ? (
+                      <BookActions read={`/books/core-${lv}`} pdf={`/course/${lv}/book`} homework={`/course/${lv}/book?part=homework`} practice={`/course/${lv}`} practiceLabel={`Learn ${l.code} online`} />
+                    ) : (
+                      <CourseLocked intro={introOf(l.code)} teacher={teacher} />
+                    )}
                   </article>
                 );
               })}
@@ -257,8 +286,12 @@ export default async function BooksPage() {
                   </div>
                   <h3 className="mt-3 font-display text-xl font-extrabold">Academic IELTS {l.name}</h3>
                   <p className="mt-1 text-[15px] text-ink-2">{l.aim}</p>
-                  <BookActions read={coreBookHref(l.code)} pdf={`/course/${lv}/book`} homework={`/course/${lv}/book?part=homework`} practice={`/course/${lv}`} practiceLabel="Learn the course online" />
-                  {c && (
+                  {can(l.code) ? (
+                    <BookActions read={coreBookHref(l.code)} pdf={`/course/${lv}/book`} homework={`/course/${lv}/book?part=homework`} practice={`/course/${lv}`} practiceLabel="Learn the course online" />
+                  ) : (
+                    <CourseLocked intro={introOf(l.code)} teacher={teacher} />
+                  )}
+                  {c && can(l.code) && (
                     <Link href={introHref(c)} className="mt-2 text-sm font-semibold text-brand-600 underline">
                       Programme and price
                     </Link>

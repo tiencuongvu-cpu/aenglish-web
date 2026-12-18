@@ -5,6 +5,8 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import TeacherGuide from "@/components/course/TeacherGuide";
 import { requireRole } from "@/lib/auth";
+import { teacherCourseBlock } from "@/components/MembersOnly";
+import { canOpenCourse, courseAccess } from "@/lib/course-access";
 import { coreItemHref } from "@/lib/book/web";
 import { courseNameOf, coursePath, findUnit, isLevel, levelItems, levelLabel } from "@/lib/course/online";
 import { SHEET_NAME } from "@/lib/course/practice";
@@ -21,6 +23,8 @@ export default async function TeacherGuidePage({ params }: { params: Promise<{ l
   const unit = findUnit(code);
   if (!isLevel(lv) || !unit || unit.level !== lv) notFound();
   await requireRole("teacher");
+  // Only the teachers of a class on this course, and the admin (Vu, 18 Dec 2026).
+  if (!canOpenCourse(await courseAccess(), lv)) return teacherCourseBlock(lv);
   const g = unitGuide(unit);
   if (!g) notFound();
   const sessions = courseSessions(lv).filter((s) => s.code === unit.code);

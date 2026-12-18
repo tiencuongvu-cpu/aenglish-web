@@ -1,7 +1,7 @@
 import Link from "next/link";
 import IeltsTabs from "@/components/ielts/IeltsTabs";
 import { notFound } from "next/navigation";
-import { membersGate } from "@/components/MembersOnly";
+import { courseGate, membersGate } from "@/components/MembersOnly";
 import { WritingShell } from "@/components/writing/parts";
 import { Intro } from "@/components/academic-book/AcademicBook";
 import { bookOf, chapterHref } from "@/lib/academic-books/web";
@@ -40,6 +40,11 @@ export default async function BookContents({ params }: { params: Promise<{ book:
       </WritingShell>
     );
   const lv = coreLevelOf(slug);
+  if (lv) {
+    // A course's book opens for the classes on that course only (Vu, 18 Dec 2026).
+    const cg = await courseGate(lv);
+    if (cg) return cg;
+  }
   if (lv)
     return (
       <WritingShell>

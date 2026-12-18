@@ -261,6 +261,7 @@ const REL: Record<string, Record<string, [string, string, string, "one" | "many"
   assignments: { submissions: ["submissions", "id", "assignment_id", "many"], classes: ["classes", "class_id", "id", "one"] },
   submissions: { assignments: ["assignments", "assignment_id", "id", "one"], profiles: ["profiles", "student_id", "id", "one"] },
   posts: { profiles: ["profiles", "author_id", "id", "one"] },
+  research_consents: { profiles: ["profiles", "student_id", "id", "one"] },
 };
 
 function splitTop(s: string) {

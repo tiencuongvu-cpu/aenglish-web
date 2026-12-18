@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 
-type Badges = { posts: number; messages: number; people: number; registrations: number };
+type Badges = { posts: number; messages: number; people: number; registrations: number; research: number };
 type Item = [href: string, label: string, icon: string, badge: keyof Badges | null];
 
 /** The admin menu in five groups, so the 21 pages are easy to find: today's work, classes and money, website content, system. */
@@ -47,6 +47,10 @@ const GROUPS: [string, Item[]][] = [
       ["/admin/notices", "Email notices", "🔔", null],
       ["/admin/game", "Pig Talk", "🐷", null],
     ],
+  ],
+  [
+    "Growth",
+    [["/admin/research", "Research & Scholarship", "🎓", "research"]],
   ],
   [
     "System",

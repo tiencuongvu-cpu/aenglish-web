@@ -12,6 +12,9 @@ export async function register() {
     // Automatic email notices (late homework, fees, new reports), only when the admin switched them on.
     const { startNoticeSchedule } = await import("./lib/notices");
     startNoticeSchedule();
+    // Daily reminder digest for the Admin Growth plan (Research & Scholarship, Marketing).
+    const { startGrowthReminders } = await import("./lib/growth/reminders");
+    startGrowthReminders();
   }
 }
 

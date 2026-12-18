@@ -12,6 +12,7 @@ const GROUPS: [string, Item[]][] = [
     "Today",
     [
       ["/admin", "Overview", "🏠", null],
+      ["/admin/calendar", "School calendar", "🗓️", null],
       ["/admin/registrations", "Registrations", "📝", "registrations"],
       ["/admin/messages", "Messages", "✉️", "messages"],
     ],
@@ -39,7 +40,6 @@ const GROUPS: [string, Item[]][] = [
     "Website",
     [
       ["/admin/posts", "Posts & lessons", "📰", "posts"],
-      ["/admin/calendar", "Calendar", "🗓️", null],
       ["/admin/ielts", "IELTS questions", "🎓", null],
       ["/admin/site", "Site text", "✏️", null],
       ["/admin/stats", "Lesson views", "📊", null],

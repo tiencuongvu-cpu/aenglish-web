@@ -11,6 +11,7 @@ import { logStudy } from "@/lib/progress/study";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { findLessonPost } from "@/lib/course/lesson-source";
 import { isCourseSlug } from "@/lib/course/online";
+import { canOpenCourse, courseAccess } from "@/lib/course-access";
 
 export const dynamic = "force-dynamic";
 
@@ -38,6 +39,8 @@ export async function POST(req: Request) {
   if (isCourseSlug(slug) && me.status !== "active") return bad("Course units open once your teacher approves your account.", 403);
   const post = await findLessonPost(slug);
   if (!post) return bad("Lesson not found.", 404);
+  // A course unit saves only for students whose class studies that course (src/lib/course-access.ts).
+  if (isCourseSlug(slug) && !canOpenCourse(await courseAccess(), String(post.level ?? ""))) return bad("This unit is part of a course your class doesn't study.", 403);
   const part = writingPartsOf(parseLesson(post.body)).find((p) => p.part === String(input.part ?? ""));
   if (!part) return bad("This writing task is not in the lesson any more.", 404);
 

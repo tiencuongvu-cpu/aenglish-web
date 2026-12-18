@@ -87,7 +87,7 @@ export default async function TeachPage() {
         <div className="max-w-md">
           <h2 className="font-display text-4xl font-bold tracking-tight">Apply to teach</h2>
           <p className="mt-3 text-mute">
-            Create your teacher account. Cô An reviews each application, and once you are approved your teacher dashboard opens with your classes, the teaching bank and all our books.
+            Create your teacher account. Cô An reviews each application, and once you are approved your teacher dashboard opens with your classes, the teaching bank and the books for the courses you teach.
           </p>
           <p className="mt-4 text-sm text-mute">
             Questions first? <Link href="/contact" className="font-bold underline">Send us a message</Link>. Want to see the materials?{" "}

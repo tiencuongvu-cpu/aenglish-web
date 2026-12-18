@@ -17,6 +17,8 @@ import { canManage, classRole } from "@/lib/class-access";
 import { getPrompt } from "@/lib/writing";
 import { coursePost } from "@/lib/course/online";
 import { findLessonPost } from "@/lib/course/lesson-source";
+import { getTest } from "@/lib/ielts-tests";
+import { readyListening } from "@/lib/ielts-tests/ready";
 
 type Supa = Awaited<ReturnType<typeof createClient>>;
 
@@ -53,6 +55,11 @@ async function checkItem(kind: string, item: string) {
     const post = coursePost(item);
     return post ? { title: `Core English ${post.title}`, skill: "reading", max: 10 } : null;
   }
+  if (kind === "reading" || kind === "listening") {
+    const t = getTest(kind, item);
+    if (!t || (kind === "listening" && !readyListening().some((x) => x.id === item))) return null;
+    return { title: `IELTS ${kind === "reading" ? "Reading" : "Listening"}: ${t.title}`, skill: kind, max: 9 };
+  }
   await loadCustomIelts();
   if (kind === "writing") {
     const p = getPrompt(item);
@@ -88,6 +95,7 @@ export async function assignWork(classId: string, _prev: unknown, formData: Form
     .single();
   if (error || !a) {
     if (kind === "lesson" && /check constraint|ielts_kind/i.test(error?.message ?? "")) return { error: "Lessons can be set as tasks after migration 009 is run in Supabase." };
+    if ((kind === "reading" || kind === "listening") && /check constraint|ielts_kind/i.test(error?.message ?? "")) return { error: "Reading and Listening tests can be set as tasks once the database update (migration 033) is run." };
     return { error: `Could not set the task: ${error?.message ?? "unknown error"}` };
   }
   revalidatePath(`/teacher/classes/${classId}`);

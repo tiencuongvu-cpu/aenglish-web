@@ -10,6 +10,7 @@ import { markTest, sliceTest } from "@/lib/ielts-tests/marking";
 import type { TestResult } from "@/lib/ielts-tests/result";
 import type { Answers, Skill } from "@/lib/ielts-tests/types";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
+import { findIeltsTask, handIn } from "@/lib/ielts-tasks";
 
 export const dynamic = "force-dynamic";
 
@@ -37,7 +38,7 @@ function cleanAnswers(raw: unknown): Answers {
 }
 
 export async function POST(req: Request) {
-  let body: { skill?: string; id?: string; answers?: unknown; seconds?: number; save?: boolean; practice?: unknown };
+  let body: { skill?: string; id?: string; answers?: unknown; seconds?: number; save?: boolean; practice?: unknown; task?: unknown };
   try {
     body = await req.json();
   } catch {
@@ -59,15 +60,27 @@ export async function POST(req: Request) {
   const seconds = Number.isFinite(body.seconds) ? Math.max(0, Math.min(14400, Math.round(Number(body.seconds)))) : null;
 
   let attemptId: string | null = null;
+  let handedIn = false;
   if (body.save !== false) {
     try {
-      const { data, error: e } = await createAdminClient()
+      const admin = createAdminClient();
+      const { data, error: e } = await admin
         .from("test_attempts")
         .insert({ user_id: user!.id, skill, test_id: test.id, answers, score: r.score, total: r.total, band: r.band, by_type: r.byType, seconds })
         .select("id")
         .single();
       if (e) console.error("Test attempt:", e.message);
       else attemptId = data.id as string;
+      // A full test opened from a class task: hand in the band (out of 9) with a link to the marked attempt.
+      if (attemptId && typeof body.task === "string") {
+        const taskId = await findIeltsTask(admin, user!.id, body.task, skill, test.id);
+        if (taskId) {
+          const pct = r.total ? Math.round((r.score / r.total) * 100) : 0;
+          const text = `${test.title} (${skill === "reading" ? "Reading" : "Listening"})\nScore: ${r.score}/${r.total} (${pct}%), band ${r.band}${seconds != null ? `\nTime: ${Math.round(seconds / 60)} minutes` : ""}`;
+          await handIn(admin, { assignmentId: taskId, userId: user!.id, path: `/tests/${skill}/${test.id}?review=${attemptId}`, overall: r.band, text });
+          handedIn = true;
+        }
+      }
     } catch (e) {
       console.error("Test attempt:", (e as Error).message);
     }
@@ -84,6 +97,7 @@ export async function POST(req: Request) {
     transcript: test.skill === "listening" ? test.parts.map((p) => p.script.map((l) => ({ who: l.who, text: l.text, accent: p.speakers.find((s) => s.name === l.who)?.accent }))) : undefined,
     attemptId,
     saved: !!attemptId,
+    handedIn,
   };
   return NextResponse.json(result);
 }

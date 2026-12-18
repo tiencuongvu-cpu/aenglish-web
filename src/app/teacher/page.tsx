@@ -163,7 +163,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
                   <Link key={c.id} href={`/teacher/classes/${c.id}`} className="group overflow-hidden rounded-3xl border border-line bg-white transition hover:-translate-y-0.5 ">
                     <div className={`flex items-center justify-between border-b border-line px-5 py-3 text-white ${col.solid}`}>
                       <span className="font-display text-2xl font-bold">{c.level}</span>
-                      <span className="rounded-lg bg-white/90 px-2 py-0.5 font-mono text-sm font-bold tracking-widest text-ink">{c.join_code}</span>
+                      <span className="rounded-lg bg-white/90 px-2 py-0.5 text-sm font-bold text-ink" title="Class join code: students type it in Join a class">Code <span className="font-mono tracking-widest">{c.join_code}</span></span>
                     </div>
                     <div className="p-5">
                       <p className="font-display text-xl font-bold group-hover:text-brand-700">{c.name}</p>

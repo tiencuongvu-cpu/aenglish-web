@@ -1,13 +1,13 @@
 "use client";
 
-import { useActionState } from "react";
+import { useFormAction } from "@/lib/use-action";
 import { uploadMyCv } from "@/app/auth/actions";
 
 /** Teacher applicants send or replace their CV while they wait (private: only cô An sees it). */
 export default function CvUpload({ has }: { has: boolean }) {
-  const [state, action, pending] = useActionState(uploadMyCv, undefined);
+  const [state, submit, pending] = useFormAction(uploadMyCv, undefined);
   return (
-    <form action={action} className="space-y-2 rounded-2xl border-2 border-line bg-paper p-4 text-left">
+    <form onSubmit={submit} className="space-y-2 rounded-2xl border-2 border-line bg-paper p-4 text-left">
       <label className="label" htmlFor="cv-later">{has || state?.ok ? "Send a newer CV" : "Send your CV (optional)"}</label>
       <input
         className="input py-2 file:mr-3 file:rounded-full file:border-0 file:bg-lilac-300 file:px-3 file:py-1 file:font-bold"

@@ -10,7 +10,7 @@ import { lessonHref } from "@/lib/course/online";
 type Admin = ReturnType<typeof createAdminClient>;
 
 /** The class task this attempt answers, if the student really belongs to that class and the item matches. */
-export async function findIeltsTask(admin: Admin, userId: string, assignmentId: string | null | undefined, kind: "writing" | "speaking", itemId: string) {
+export async function findIeltsTask(admin: Admin, userId: string, assignmentId: string | null | undefined, kind: "writing" | "speaking" | "reading" | "listening", itemId: string) {
   if (!assignmentId || !/^[0-9a-f-]{36}$/i.test(assignmentId)) return null;
   const { data: a } = await admin.from("assignments").select("id, class_id, ielts_kind, ielts_item").eq("id", assignmentId).maybeSingle();
   if (!a || a.ielts_kind !== kind || a.ielts_item !== itemId) return null;

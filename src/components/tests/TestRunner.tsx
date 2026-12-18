@@ -16,7 +16,7 @@ export type { PartAudio };
 /** practice: the test is one passage or part (number `part`, from 1), marked without saving; `back` is the practice page. */
 /** exam: the timed exam view. All parts on one page, one clock with Start and Pause, real IELTS timing
  *  (Reading 60 minutes; Listening the whole recording, played straight through once, plus 2 minutes to check). */
-type Props = { test: Test; audio?: PartAudio[]; minutes: number; reviewId?: string; mock?: string; practice?: { part: number; back: string }; exam?: boolean };
+type Props = { test: Test; audio?: PartAudio[]; minutes: number; reviewId?: string; mock?: string; practice?: { part: number; back: string }; exam?: boolean; taskId?: string };
 
 /** Minutes to check answers after the Listening recording, as in the computer-delivered test. */
 const CHECK_SECONDS = 120;
@@ -46,7 +46,7 @@ function readLocal(): AttemptRow[] {
   }
 }
 
-export default function TestRunner({ test, audio, minutes, reviewId, mock, practice, exam = false }: Props) {
+export default function TestRunner({ test, audio, minutes, reviewId, mock, practice, exam = false, taskId }: Props) {
   const reading = test.skill === "reading";
   const blocks = reading ? test.passages : test.parts;
   const draftKey = `aenglish.tests.draft.${test.id}${practice ? `.p${practice.part}` : ""}`;
@@ -91,7 +91,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
       setBusy(true);
       setError("");
       try {
-        const res = await fetch("/api/tests", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ skill: test.skill, id: test.id, answers: ans, seconds, save: practice ? false : save, practice: practice ? practice.part - 1 : undefined }) });
+        const res = await fetch("/api/tests", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ skill: test.skill, id: test.id, answers: ans, seconds, save: practice ? false : save, practice: practice ? practice.part - 1 : undefined, task: taskId }) });
         const data = await res.json();
         if (!res.ok) throw new Error(data.error ?? "Marking failed. Please try again.");
         const r = data as TestResult;
@@ -112,7 +112,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
         setBusy(false);
       }
     },
-    [test.skill, test.id, draftKey, mock, practice],
+    [test.skill, test.id, draftKey, mock, practice, taskId],
   );
 
   // Load a saved draft, or the attempt being reviewed.
@@ -596,6 +596,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
                 Time: {fmt(elapsed)}. {practice ? (result.score / Math.max(result.total, 1) >= 0.75 ? "Well done." : "Read the explanations, then try another set of this type.") : result.band >= 7 ? "Strong work." : result.band >= 6 ? "A solid base to build on." : "Every test makes the next one easier."} Tap <b>Show me where</b> under any answer to see the words that give it.
               </p>
               {!reviewId && !result.saved && <p className="mt-1 text-sm text-mute">Saved on this device.</p>}
+              {!reviewId && result.handedIn && <p className="mt-1 text-sm font-bold text-brand-700" data-handed-in>✓ Handed in to your class task. Your teacher sees this result.</p>}
               <div className="mt-3 flex flex-wrap gap-2">
                 {practice ? (
                   <>

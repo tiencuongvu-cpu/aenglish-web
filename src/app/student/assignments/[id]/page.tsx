@@ -25,6 +25,7 @@ export default async function StudentAssignment({ params }: { params: Promise<{ 
   if (!a) notFound();
   if (await parentGate(supabase, user.id, (a as { class_id: string }).class_id)) redirect(PARENT_GATE_URL);
   const { data: sub } = await supabase.from("submissions").select("*").eq("assignment_id", id).eq("student_id", user.id).maybeSingle();
+  const isTest = a?.ielts_kind === "reading" || a?.ielts_kind === "listening";
 
   const steps = [
     ["Set", true],
@@ -116,14 +117,20 @@ export default async function StudentAssignment({ params }: { params: Promise<{ 
           </section>
         ) : a.ielts_kind && a.ielts_item ? (
           <section className="card-pop space-y-3">
-            <h2 className="h2">{sub ? "Your answer has been handed in" : "Do this IELTS task"}</h2>
+            <h2 className="h2">{sub ? (isTest ? "Your test result has been handed in" : "Your answer has been handed in") : isTest ? `Do this IELTS ${a.ielts_kind === "reading" ? "Reading" : "Listening"} test` : "Do this IELTS task"}</h2>
             <p className="text-ink-2">
               {sub
-                ? `The AI examiner gave it Band ${sub.score ?? "–"}. ${sub.graded_at ? "Your teacher has marked it." : "Your teacher will check it and may add feedback. You can try again to improve it until your teacher marks it."}`
-                : "Open the question, study the Band 9 answers if you like, then answer. Your marked answer is handed in automatically."}
+                ? isTest
+                  ? `You got Band ${sub.score ?? "–"}. ${sub.graded_at ? "Your teacher has marked it." : "Your teacher will check it and may add feedback. You can take the test again to improve it until your teacher marks it."}`
+                  : `The AI examiner gave it Band ${sub.score ?? "–"}. ${sub.graded_at ? "Your teacher has marked it." : "Your teacher will check it and may add feedback. You can try again to improve it until your teacher marks it."}`
+                : isTest
+                  ? a.ielts_kind === "reading"
+                    ? "Do the whole test in one go, like the real exam: 60 minutes, 40 questions. When you finish, the site marks it and your result is handed in automatically."
+                    : "Use headphones and play the recording once, like the real exam: 4 parts, 40 questions. When you finish, the site marks it and your result is handed in automatically."
+                  : "Open the question, study the Band 9 answers if you like, then answer. Your marked answer is handed in automatically."}
             </p>
             <div className="flex flex-wrap gap-2">
-              {sub?.attempt_path && <Link href={sub.attempt_path} className="btn-ghost">See my answer and the examiner&apos;s marking</Link>}
+              {sub?.attempt_path && <Link href={sub.attempt_path} className="btn-ghost">{isTest ? "See my answers and explanations" : "See my answer and the examiner\u2019s marking"}</Link>}
               {!sub?.graded_at && <Link href={`${ieltsHref(a.ielts_kind, a.ielts_item)}${ieltsHref(a.ielts_kind, a.ielts_item).includes("?") ? "&" : "?"}task=${a.id}`} className="btn btn-accent">{sub ? "Try again" : "Start the task"}</Link>}
             </div>
           </section>

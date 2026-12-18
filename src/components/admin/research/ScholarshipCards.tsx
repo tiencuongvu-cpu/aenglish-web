@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { deleteScholarship, saveScholarship, setScholarshipStatus, toggleScholarshipDoc } from "@/app/admin/research/actions";
 import { daysUntil, niceDate } from "@/lib/growth/dates";
-import { SCH_STATUS_LABEL, SCH_STATUS_STYLE, type Scholarship } from "@/lib/growth/research-data";
+import { SCH_STATUS_LABEL, SCH_STATUS_STYLE, type Scholarship } from "@/lib/growth/scholarship-status";
 import { stateLabel, useBusy, useFormAction } from "@/lib/use-action";
 
 type Result = { ok?: string; error?: string } | undefined;

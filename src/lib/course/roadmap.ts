@@ -58,10 +58,10 @@ export function courseRoadmap(level: string): Roadmap | null {
   const weeksOf = (code: string) => weeks.filter((w) => w.code?.toUpperCase() === code).map((w) => w.no);
   const daysOf = (code: string) => weeks.filter((w) => w.code?.toUpperCase() === code).map((w) => w.days);
 
-  for (let n = 1; n <= 12; n++) {
+  for (let n = plan.starter ? 0 : 1; n <= 12; n++) {
     const code = `${lv}-${String(n).padStart(2, "0")}`;
     const u = findUnit(code);
-    const p = plan.units[n - 1];
+    const p = n === 0 ? plan.starter : plan.units[n - 1];
     if (!u || !p) continue;
     const cam = isCambridge(u.speaking);
     const count: Partial<Record<Skill, number>> = {

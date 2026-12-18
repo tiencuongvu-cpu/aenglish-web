@@ -1,5 +1,6 @@
 /** Academic IELTS Band 5–7 (I5) Review 2 (after Unit 12). Original material. */
 import type { CourseCheck } from "../types";
+import { BOOK_REVIEW } from "./ielts-book-review";
 
 export const I5_R2: CourseCheck = {
   level: "I5",
@@ -120,6 +121,7 @@ export const I5_R2: CourseCheck = {
         { q: "Public money is limited, governments must decide what matters most.", answer: "Public money is limited, so governments must decide what matters most. (or: Public money is limited. Governments must …)" },
       ],
     },
+    ...BOOK_REVIEW["I5-R2"],
   ],
 
   speaking: [

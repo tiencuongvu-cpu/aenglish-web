@@ -14,6 +14,7 @@ import { TARGET } from "@/lib/course/descriptors";
 import { SessionExtras, SessionFormView, StageFormView } from "@/components/course/AssessmentForm";
 import type { CourseCheck, CourseUnit } from "@/lib/course/types";
 import { Cover } from "./CourseBook";
+import { unitLabel } from "@/lib/course/types";
 
 export default function TeacherBook({ level, units, checks }: { level: string; units: CourseUnit[]; checks: CourseCheck[] }) {
   const course = courseOfLevel(level)!;
@@ -29,7 +30,7 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
       <section className="bk-chapter bk-newpage" style={{ page: pageName("intro") }}>
         <h2 className="bk-ch-title bk-ch-title-plain" id="intro">How to use this teacher&apos;s book</h2>
         <p>
-          {course.name}: {plan.aim} The course has 12 units, two reviews and a final test, {ielts ? "one unit a week with two classes of 120 minutes" : `one unit every two weeks with two classes a week of ${course.classMinutes} minutes`}. Every unit has the same parts, so students always know where they are.
+          {course.name}: {plan.aim} The course has {ielts ? "a Starter unit in week 1, then 12 units" : "12 units"}, two reviews and a final test, {ielts ? "one unit a week with two classes of 120 minutes" : `one unit every two weeks with two classes a week of ${course.classMinutes} minutes`}. Every unit has the same parts, so students always know where they are.
         </p>
         <Panel tone="plan" title="For each unit">
           <ul className="bk-bullets">
@@ -65,7 +66,7 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
                   <span>{g.weeks.length > 1 ? `Weeks ${g.weeks[0]}–${g.weeks[g.weeks.length - 1]}` : `Week ${g.weeks[0]}`}</span>
                   <span className="bk-topic">{u.theme}</span>
                 </div>
-                <h4 className="bk-unit-title">Unit {u.no}: {u.title}</h4>
+                <h4 className="bk-unit-title">{unitLabel(u.no)}: {u.title}</h4>
               </header>
               <table className="tg-table">
                 <tbody>

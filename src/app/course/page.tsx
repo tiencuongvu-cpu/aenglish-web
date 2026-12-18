@@ -33,7 +33,7 @@ export default function CoursePage() {
           <div className="container-x py-12">
             <p className="eyebrow">Learn online · Academic IELTS</p>
             <h2 className="h1 mt-3">{IELTS_COURSE_NAME}</h2>
-            <p className="mt-3 max-w-3xl text-lg text-ink-2">Three courses for the Academic test, each with 12 units covering all four skills, two reviews and a test with a full mock exam.</p>
+            <p className="mt-3 max-w-3xl text-lg text-ink-2">Three courses for the Academic test, each with a Starter unit (the grammar map and the Grammar and Vocabulary books), 12 units covering all four skills, two reviews and a test with a full mock exam.</p>
             <div className="mt-8 grid gap-6 md:grid-cols-3">
               {IELTS_FRAMEWORK.map((l) => <LevelCard key={l.code} l={l} />)}
             </div>
@@ -48,7 +48,7 @@ export default function CoursePage() {
 
 function LevelCard({ l }: { l: LevelPlan }) {
   const items = levelItems(l.code);
-  const ready = items.filter((i) => i.kind === "unit" && i.ready).length;
+  const ready = items.filter((i) => i.kind === "unit" && i.no !== 0 && i.ready).length;
   const ielts = l.code.startsWith("I");
   return (
     <Link href={`/course/${l.code.toLowerCase()}`} className="card card-pop block" data-level={l.code}>

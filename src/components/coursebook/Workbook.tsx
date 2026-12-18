@@ -17,6 +17,7 @@ import { Back, Cover, COURSE_BOOK } from "./CourseBook";
 import { ExerciseBlock, numberedThrough, startsOf } from "./Exercise";
 import TaskBody from "./TaskBody";
 import { VnNote, VocabList } from "./Unit";
+import { unitLabel } from "@/lib/course/types";
 
 const PARA = "ABCDEFGHIJ";
 const DAY_NAME = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
@@ -253,7 +254,7 @@ function UnitHomework({ weeks, u, vn }: { weeks: Week[]; u: CourseUnit; vn: bool
           <span className="bk-topic">{u.theme}</span>
         </div>
         <h4 className="bk-unit-title">
-          Unit {u.no}: {u.title}
+          {unitLabel(u.no)}: {u.title}
         </h4>
       </header>
       {weeks.map((w) =>

@@ -136,7 +136,7 @@ export const I8_00: CourseUnit = {
   grammar: {
     title: "The grammar map: words, phrases, clauses, sentences and punctuation",
     notice:
-      "Read paragraph D as an editor. Find the two clauses joined by whereas, the relative clause that begins which broke, and the reduced phrase the researchers estimate placed in the middle of a sentence. Then check one sentence of your own last essay in the same way: main clause, agreement, articles, reference and punctuation.",
+      "Read paragraph D as an editor. Find the two clauses joined by whereas, the relative clause that begins which broke, and the comment clause the researchers estimate placed in the middle of a sentence. Then check one sentence of your own last essay in the same way: main clause, agreement, articles, reference and punctuation.",
     rules: GRAMMAR_MAP_RULES,
     signals: GRAMMAR_MAP_SIGNALS,
     trap: GRAMMAR_MAP_TRAPS,

@@ -272,7 +272,7 @@ export default async function BooksPage() {
             <Link href="/courses#ielts" className="font-semibold text-brand-600 underline">
               Academic IELTS course
             </Link>
-            : 12 units with all four papers in every unit, two reviews and an end-of-course test, with answers, and a homework book for each. They point to the chapters of the Academic IELTS books above.
+            : a Starter unit on the grammar map, 12 units with all four papers in every unit, two reviews and an end-of-course test, with answers, and a homework book for each. They point to the chapters of the Academic IELTS books above.
           </p>
           <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {IELTS_FRAMEWORK.map((l) => {

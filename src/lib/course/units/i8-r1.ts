@@ -1,5 +1,6 @@
 /** Aenglish Academic IELTS Band 8+ · Review 1 (after Unit 6). Original material. */
 import type { CourseCheck } from "../types";
+import { BOOK_REVIEW } from "./ielts-book-review";
 
 export const I8_R1: CourseCheck = {
   level: "I8",
@@ -146,6 +147,7 @@ export const I8_R1: CourseCheck = {
         { q: "The rise of temperatures will definitely certainly cause more deaths in the future.", answer: "The rise in temperatures is likely to cause more deaths. (a rise IN; one hedge that matches the evidence, not two boosters)" },
       ],
     },
+    ...BOOK_REVIEW["I8-R1"],
   ],
 
   speaking: [

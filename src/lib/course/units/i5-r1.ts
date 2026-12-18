@@ -1,5 +1,6 @@
 /** Academic IELTS Band 5–7 (I5) Review 1 (after Unit 6). Original material. */
 import type { CourseCheck } from "../types";
+import { BOOK_REVIEW } from "./ielts-book-review";
 
 export const I5_R1: CourseCheck = {
   level: "I5",
@@ -130,6 +131,7 @@ export const I5_R1: CourseCheck = {
         { q: "Hà Nội which is the capital of Vietnam has many good universities.", answer: "Hà Nội, which is the capital of Vietnam, has many good universities." },
       ],
     },
+    ...BOOK_REVIEW["I5-R1"],
   ],
 
   speaking: [

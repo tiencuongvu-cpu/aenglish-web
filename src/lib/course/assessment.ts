@@ -14,6 +14,7 @@ import { coreItemHref } from "@/lib/book/web";
 import { courseOfLevel, schedule, type Day } from "./catalogue";
 import { CAMBRIDGE, CEFR, IELTS_BANDS, IELTS_CRITERION_NAME, TARGET, aboveBand, belowBand, metBand, type Band, type Cefr, type CefrSkill, type IeltsCriterion } from "./descriptors";
 import { coursePath } from "./online";
+import { unitLabel } from "./types";
 import { SHEET_NAME } from "./practice";
 import { unitGuide, type ClassPlan } from "./teacher";
 import { COURSE_CHECKS, COURSE_UNITS } from "./units";
@@ -496,7 +497,7 @@ function unitForm(u: CourseUnit): StageForm {
     id: `${u.code}-unit`,
     stage: "unit",
     code: u.code,
-    title: `Unit ${u.no}: ${u.title}`,
+    title: `${unitLabel(u.no)}: ${u.title}`,
     week: weeks,
     target: I ? `Academic IELTS Band ${metBand(lv, u.no)} in each skill at this point of the course (${TARGET[lv].bandLabel} by the end).` : `CEFR ${TARGET[lv].cefr}${TARGET[lv].exam ? `, ${TARGET[lv].exam} standard` : ""}: the unit goals below.`,
     sections: [

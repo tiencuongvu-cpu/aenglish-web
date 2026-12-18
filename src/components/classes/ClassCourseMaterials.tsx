@@ -4,6 +4,7 @@ import Link from "next/link";
 import { courseColor, courseOfLevel, learnHref } from "@/lib/course/catalogue";
 import { audioSrc, coursePath, findUnit, isIeltsLevel, levelItems, unitToLessonBody } from "@/lib/course/online";
 import type { Level } from "@/lib/course/types";
+import { unitLabel } from "@/lib/course/types";
 
 /**
  * Everything for a class's course in one place (Vu, 17 Dec 2026: "bấm lớp nào thì phải có bài vở tất cả
@@ -75,7 +76,7 @@ export default function ClassCourseMaterials({ course, teacher, className = "", 
           <p className="eyebrow">Everything for this class</p>
           <h2 className="h2 text-2xl">{c.name}</h2>
           <p className="mt-1 text-sm text-mute">
-            {c.weeks} weeks · 12 units · 2 reviews · final test · {withAudio} unit recordings. Tap a skill to go straight to it.
+            {c.weeks} weeks · {c.series === "ielts" ? "Starter unit · " : ""}12 units · 2 reviews · final test · {withAudio} unit recordings. Tap a skill to go straight to it.
           </p>
         </div>
         <span className={`badge text-white ${color.solid}`}>{c.short}</span>
@@ -102,7 +103,7 @@ export default function ClassCourseMaterials({ course, teacher, className = "", 
             <li key={it.code} className="flex flex-col gap-2 p-3 sm:flex-row sm:items-center sm:justify-between" data-unit={it.code}>
               <div className="min-w-0">
                 <Link href={href} className="font-bold hover:underline">
-                  {it.kind === "unit" ? `Unit ${it.no} · ${it.title}` : it.title}
+                  {it.kind === "unit" ? `${unitLabel(it.no)} · ${it.title}` : it.title}
                 </Link>
                 {it.kind !== "unit" && <span className="ml-2 text-xs text-mute">{it.kind === "test" ? "final test" : "review"}</span>}
                 {!it.ready && <span className="badge ml-2 bg-butter-100">Coming soon</span>}

@@ -26,7 +26,10 @@ export async function describeTask(a: { title: string; instructions?: string | n
   if (a.ielts_kind === "lesson" && a.ielts_item) {
     const post = await findLessonPost(a.ielts_item);
     const sections = post ? [...post.body.matchAll(/^## (.+)$/gm)].map((m) => m[1]).join(", ") : "";
-    return { kind: "lesson", title: post?.title ?? a.title, what: `${a.ielts_item.startsWith("course-") ? "Core English course item" : "News Lesson"} "${post?.title ?? a.title}" (level ${post?.level ?? "?"}). ${post?.excerpt ?? ""} Sections: ${sections}.`, href: lessonHref(a.ielts_item), level: post?.level ?? null };
+    // An IELTS course unit names the week's Writing language target (Grammar and Vocabulary books): the feedback checks it.
+    const target = post ? /\*\*Language target this week:\*\* ([^\n]+?)\. Your teacher/.exec(post.body)?.[1] : undefined;
+    const course = a.ielts_item.startsWith("course-i") ? "Academic IELTS course item" : a.ielts_item.startsWith("course-") ? "Core English course item" : "News Lesson";
+    return { kind: "lesson", title: post?.title ?? a.title, what: `${course} "${post?.title ?? a.title}" (level ${post?.level ?? "?"}). ${post?.excerpt ?? ""} Sections: ${sections}.${target ? ` Language target for the writing this week: ${target}.` : ""}`, href: lessonHref(a.ielts_item), level: post?.level ?? null };
   }
   if (a.ielts_kind === "writing" && a.ielts_item) {
     const p = getPrompt(a.ielts_item);
@@ -193,7 +196,7 @@ Deadline: ${c.timing || "no deadline was set"}
 ${c.examiner ? `The AI examiner's marking: ${c.examiner.slice(0, 1500)}` : ""}
 The student's work: """${c.answer.slice(0, 2500) || "(not shown)"}"""
 ${c.current.trim() ? `The teacher has already written: """${c.current.slice(0, 600)}""" Keep its ideas and improve it.` : ""}
-Write 50–100 words: specific praise (quote one good thing if you can), the one or two most important things to improve (with a short example of a better version where useful), and one clear next step. If there was a deadline, add one short sentence on how they met it (thank them for being on time, or kindly say it was late and how late, and how to plan better). Be honest and kind; do not repeat the score. Return {"text":""}.`,
+Write 50–100 words: specific praise (quote one good thing if you can), the one or two most important things to improve (with a short example of a better version where useful), and one clear next step. If the task names a language target, say in one short sentence whether the writing used it correctly. If there was a deadline, add one short sentence on how they met it (thank them for being on time, or kindly say it was late and how late, and how to plan better). Be honest and kind; do not repeat the score. Return {"text":""}.`,
     schema: NoteSchema,
     providers,
     timeoutMs: 30_000,

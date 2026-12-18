@@ -10,7 +10,8 @@ import { courseOfLevel, schedule, type Day } from "./catalogue";
 import { planOf, unitPlanOf } from "./framework";
 import { SHEET_NAME } from "./practice";
 import { numberedThrough, startsOf } from "./numbering";
-import { isCambridge, type CourseCheck, type CourseUnit, type Exercise } from "./types";
+import { isCambridge, unitLabel, type CourseCheck, type CourseUnit, type Exercise } from "./types";
+import { languageOf, refList } from "./ielts-language";
 
 export type Key = { title: string; answers: string[] };
 export type Stage = { name: string; minutes: number; steps: string[]; keys?: Key[] };
@@ -83,12 +84,62 @@ export function unitGuide(u: CourseUnit): UnitGuide | null {
   const cam = isCambridge(s);
   const w = u.writing.tasks;
   const firstWords = u.vocab.items.slice(0, 6).map((v) => v[0]).join(", ");
+  const lang = ielts ? languageOf(u.level, u.no) : undefined;
+  const g4w: Stage | null = lang
+    ? {
+        name: "Grammar for Writing",
+        minutes: 15,
+        steps: [
+          `This week's language target for the Writing task: ${lang.writing}.`,
+          `Teach it from the Grammar and Vocabulary books: ${[...refList(lang.grammar, "grammar"), ...refList(lang.vocab, "vocab")].join("; ")}.`,
+          "Show two sentences from the unit's model answer that do this; students write two of their own on the unit topic and read them to a partner.",
+          "Tell students the target is checked when their Writing is marked, by the AI and by you, and that the book units are their self-study for day 7.",
+        ],
+      }
+    : null;
 
   const classes: ClassPlan[] = classDays.map(({ d }) => {
     const t = d.title.toLowerCase();
     const m = d.minutes;
+    if (u.no === 0 && /grammar map/.test(t)) {
+      const [a, b, c, dd, e, f] = split(m, [8, 40, 17, 30, 15, 10]);
+      return {
+        title: d.title,
+        minutes: m,
+        aims: ["See the whole grammar of the course as one map: word classes, phrases, clauses, the four sentence types and punctuation", "Find each part of the map in the Grammar book, so students can study it on their own", `Read “${one(u.reading.title)}” as in the exam`],
+        stages: [
+          { name: "Lead-in", minutes: a, steps: ["Show the course: 16 weeks, this Starter week, then 12 units, two reviews and the final test.", `Pairs discuss: ${u.warmup.questions.map(one).join(" ")}`, "Explain the plan: one Grammar book unit and one Vocabulary book unit every week, tied to the Writing task."] },
+          { name: "The grammar map", minutes: b, steps: [one(u.grammar.notice), ...u.grammar.rules.map(([form, ex, use]) => `${one(form)}: “${one(ex)}” (${one(use)})`), ...(u.grammar.signals ? [`Where each part is in the Grammar book: ${u.grammar.signals.rows.map((r) => r.map(one).join(" – ")).join("; ")}`] : []), "Students open the Grammar book contents and find the chapter for each line of the map."] },
+          { name: "Practice A and B", minutes: c, steps: [`Students do ${titles(u.grammar.practice.slice(0, 2))} alone, then compare in pairs.`, "Check together: for each answer, ask which line of the map it belongs to."], keys: keys(u.grammar.practice.slice(0, 2)) },
+          { name: "The passage, timed", minutes: dd, steps: [`Students read “${one(u.reading.title)}” and answer the questions against the clock, alone, as in the exam.`, "Stop on time, then pairs find the line that proves each answer."], keys: keys(u.reading.tasks, numberedThrough(u.level)) },
+          { name: "Check and map one sentence", minutes: e, steps: ["Go through the answers and show the paraphrase behind each one.", "Choose one long sentence from the passage: the class marks its subject, main verb, clauses and punctuation on the board."] },
+          { name: "Wrap-up and homework", minutes: f, steps: ["Students say which part of the map they find hardest.", "Set Practice C and D, the Starter check and the Grammar book reading below."] },
+        ],
+        support: "Give weaker students the map as a printed page to keep open, and let them do Practice A in pairs.",
+        stretch: "Stronger students write one sentence of each type (simple, compound, complex, compound-complex) on the unit topic.",
+      };
+    }
+    if (u.no === 0 && /vocabulary book/.test(t)) {
+      const [a, b, c, dd, e, f] = split(m, [20, 25, 25, 10, 30, 10]);
+      const speakingSteps = cam ? [] : [`Part 2: ${one(s.card.cue)} One minute to make notes, then up to two minutes each.`, "Partners listen, time and note one strength and one sentence to fix.", `Read the model (${s.model.band}) and pick out three phrases to reuse.`];
+      return {
+        title: d.title,
+        minutes: m,
+        aims: ["Find and fix the sentence errors that cost the most marks, and punctuate long sentences correctly", "Learn how to use the Vocabulary book: word families, collocation, register and a word notebook", `Listen to ${one(u.listening.title)} as in the test`],
+        stages: [
+          { name: "Accuracy and cohesion", minutes: a, steps: ["Grammar book chapters 19 to 21: punctuation, sentence errors and cohesion.", ...u.grammar.trap.map((x) => `✗ ${one(x.wrong)} → ✓ ${one(x.right)} (${one(x.why)})`), "Pairs correct three sentences from their own earlier writing, if they have some."] },
+          { name: "The Vocabulary book", minutes: b, steps: ["Show the four ways to know a word: its family, its collocations, its register and its grammar (V-01 to V-07).", "Show a word notebook page: the word, its family, two collocations, an example sentence from the book.", ...u.vocab.practice.map((e) => `Exercise: ${one(e.title)}.`)], keys: keys(u.vocab.practice) },
+          { name: ielts ? "Listen, as in the test" : "Listen", minutes: c, steps: [one(u.listening.context), "Play the recording once only, as in the real test.", "Students check in the script and underline the words that gave each answer."], keys: keys(u.listening.tasks, numberedThrough(u.level)) },
+          { name: "Pronunciation", minutes: dd, steps: [...u.pron.explain.map(one), `Drill: ${u.pron.drill.map(one).join(" / ")}`], keys: keys(u.pron.practice) },
+          { name: "Speaking Part 2", minutes: e, steps: speakingSteps },
+          { name: "Wrap-up and homework", minutes: f, steps: ["Students write the three errors they will look for in every piece of writing.", "Set the Writing task with its language target and the book reading below."] },
+        ],
+        support: "Let weaker students listen a second time with the script, and give them a notebook page to copy.",
+        stretch: "Stronger students find three collocations in the reading passage and check them in the Vocabulary book.",
+      };
+    }
     if (/reading/.test(t)) {
-      const [a, b, c, dd, e, f] = split(m, ielts ? [8, 12, 35, 15, 20, 10] : [10, 10, 10, 35, 25, 10]);
+      const [a, b, c, dd, e, f] = split(g4w ? m - g4w.minutes : m, ielts ? [8, 12, 35, 15, 20, 10] : [10, 10, 10, 35, 25, 10]);
       return {
         title: d.title,
         minutes: m,
@@ -99,6 +150,7 @@ export function unitGuide(u: CourseUnit): UnitGuide | null {
           { name: ielts ? "The passage, timed" : "Read for the main idea", minutes: c, steps: ielts ? [`Students read “${one(u.reading.title)}” and answer the questions against the clock, alone, as in the exam.`, "Stop on time, even if some have not finished: they need to feel the real time limit."] : [`Students read “${one(u.reading.title)}” quickly (about 3 minutes) to answer: ${one(u.reading.lead)}`, "Pairs compare, then check as a class. Do not explain new words yet."], keys: ielts ? keys(u.reading.tasks, numberedThrough(u.level)) : undefined },
           { name: ielts ? "Check and explain" : "Read for detail", minutes: dd, steps: ielts ? ["Pairs compare answers and find the line in the text that proves each one.", "Go through the answers: for each wrong answer, show the paraphrase or the trap that caused it.", "Students note one strategy they will use next time."] : [`Students do the reading questions (${titles(u.reading.tasks)}) alone, then compare in pairs.`, "Check answers. For each one, ask: which paragraph, which words tell you?"], keys: ielts ? undefined : keys(u.reading.tasks, numberedThrough(u.level)) },
           { name: "Words from the text", minutes: e, steps: ["Students find the unit words in the text and guess their meaning from the context.", "Go through meaning, form and pronunciation; drill the stressed syllable.", `Do the first vocabulary exercise together (${one(u.vocab.practice[0]?.title ?? "Vocabulary")}).`], keys: u.vocab.practice.length ? [keyOf(u.vocab.practice[0])] : undefined },
+          ...(g4w ? [g4w] : []),
           { name: "Wrap-up and homework", minutes: f, steps: ["Ask three students to say one new thing they learnt, using a new word.", "Set the homework below and show where it is on the site."] },
         ],
         support: "Pair weaker readers with stronger ones for the first reading; let them answer the first two questions together before working alone.",
@@ -175,6 +227,7 @@ export function unitGuide(u: CourseUnit): UnitGuide | null {
   const vn = [u.vocab.vn, u.grammar.vn, u.pron.vn, u.vnTip].filter((x): x is string => !!x).map(one);
   const marking = [
     ...w.map((x) => `${one(x.label)}: ${one(x.target)}. Mark it on the site; the model answer is in the book.`),
+    ...(lang ? [`Language target in the Writing: ${lang.writing}. Note in your feedback whether it is there and correct (Grammatical Range and Accuracy, Lexical Resource).`, `Speaking target: ${lang.speaking}.`] : []),
     cam ? `Speaking: use the ${s.exam} assessment areas (grammar and vocabulary, discourse management, pronunciation, interactive communication). The model long turn is in the unit.` : `Speaking: listen for fluency, range of words, grammar and pronunciation (the IELTS criteria). The model answer is ${s.model.band}.`,
   ];
 
@@ -190,11 +243,12 @@ export function unitGuide(u: CourseUnit): UnitGuide | null {
       ["Vocabulary", one(plan.vocab ?? `${u.vocab.items.length} words`)],
       ["Pronunciation", one(u.pron.title)],
       [cam ? "Exam focus" : "IELTS focus", one(plan.ielts ?? u.ielts)],
+      ...(lang ? ([["Grammar book", refList(lang.grammar, "grammar").join("; ")], ["Vocabulary book", refList(lang.vocab, "vocab").join("; ")]] as [string, string][]) : []),
     ],
     goals: u.goals.map(one),
     before: [
-      `Send ${SHEET_NAME.prep} (Unit ${u.no}) to the class two or three days before the first class: the goals, the key words, the grammar rules and the reading text, with a short self-marking word check.`,
-      "On your class page, choose Set work → Course → “Unit " + u.no + " · " + SHEET_NAME.prep + "”. You will see who has done it before the class.",
+      `Send ${SHEET_NAME.prep} (${unitLabel(u.no)}) to the class two or three days before the first class: the goals, the key words, the grammar rules and the reading text, with a short self-marking word check.`,
+      "On your class page, choose Set work → Course → “" + unitLabel(u.no) + " · " + SHEET_NAME.prep + "”. You will see who has done it before the class.",
     ],
     classes,
     homework,

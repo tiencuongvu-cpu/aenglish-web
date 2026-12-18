@@ -1,5 +1,6 @@
 /** Academic IELTS Band 7–8, End-of-course test (Units 1–12). Original material. The study, the programme, the people and all data are invented (practice data). */
 import type { CourseCheck } from "../types";
+import { BOOK_REVIEW } from "./ielts-book-review";
 
 const WORDS = ["evening", "confidence", "considerably", "salary", "workplace", "productivity", "marginally", "supervision", "volunteers"];
 
@@ -139,6 +140,7 @@ export const I7_TEST: CourseCheck = {
         { q: "The money that is lost to cost overruns, could be spent on schools.", answer: "The money that is lost to cost overruns could be spent on schools. (No comma between a subject and its verb.)" },
       ],
     },
+    ...BOOK_REVIEW["I7-T"],
   ],
 
   speaking: [

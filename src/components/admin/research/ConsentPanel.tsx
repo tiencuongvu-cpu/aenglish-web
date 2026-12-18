@@ -2,7 +2,7 @@
 
 import { saveConsent, withdrawConsent } from "@/app/admin/research/actions";
 import { niceDate } from "@/lib/growth/dates";
-import type { Consent } from "@/lib/growth/research-data";
+import type { Consent } from "@/lib/growth/research-types";
 import { stateLabel, useBusy, useFormAction } from "@/lib/use-action";
 
 type Result = { ok?: string; error?: string } | undefined;

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { saveRating } from "@/app/admin/research/actions";
-import type { Sample } from "@/lib/growth/research-data";
+import type { Sample } from "@/lib/growth/research-types";
 import { stateLabel, useFormAction } from "@/lib/use-action";
 
 type Result = { ok?: string; error?: string } | undefined;

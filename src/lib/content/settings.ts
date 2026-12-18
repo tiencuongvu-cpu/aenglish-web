@@ -16,7 +16,13 @@ export type HomeText = {
   ticker: string[];
 };
 export type Faq = { q: string; a: string }[];
-export type Word = { word: string; ipa: string; type: string; level: string; meaning: string; example: string; slug: string };
+export type Word = {
+  word: string; ipa: string; type: string; level: string; meaning: string; example: string; slug: string;
+  /** Show the admin's own word below instead of the automatic word of the week (word-list.ts). */
+  custom?: boolean;
+  /** Last day the admin's word shows (YYYY-MM-DD, Vietnam time); empty = until "custom" is unticked. */
+  until?: string;
+};
 export type Level = { code: string; name: string; tagline: string; who: string; exams: string; can: string[]; week: string[] };
 export type LoopStep = { n: string; t: string; d: string; c: string };
 export type TestQ = { q: string; o: string[]; a: number };
@@ -93,7 +99,7 @@ export const DEFAULT_SETTINGS: Settings = {
     ticker: ["Free level check, with your result straight away", "Nine courses: Core English A1–C2 and Academic IELTS", "New: six Academic IELTS books, free for members", "New: free IELTS practice with lessons, practice and full mock tests", "Feed the pig in Pig Talk and get into the Hall of Fame"],
   },
   faq: clone(FAQ) as unknown as Faq,
-  word: clone(WORD_OF_THE_WEEK),
+  word: { ...clone(WORD_OF_THE_WEEK), custom: false, until: "" },
   levels: clone(LEVEL_INFO) as unknown as Level[],
   loop: clone(WEEKLY_LOOP) as unknown as LoopStep[],
   levelTest: clone(LEVEL_TEST) as unknown as TestQ[],

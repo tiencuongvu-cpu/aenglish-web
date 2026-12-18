@@ -27,6 +27,8 @@ import { getSettings, promoLive } from "@/lib/content/settings";
 import { levelColor } from "@/lib/format";
 import { parseLesson } from "@/lib/lesson";
 import { HELLO_SLUG, postDate, readingMinutes, type Post } from "@/lib/posts";
+import { currentWord } from "@/lib/content/word-list";
+import { pickWord } from "@/lib/word-game";
 import { publishedPosts } from "@/lib/content/cache";
 
 async function loadPosts(): Promise<{ posts: Post[]; helloHref: string }> {
@@ -79,7 +81,9 @@ export default async function Home() {
   const leadBlocks = lead ? parseLesson(lead.body) : [];
   const leadVocab = leadBlocks.flatMap((b) => (b.type === "vocab" ? b.items : [])).slice(0, 5);
   const leadQuiz = leadBlocks.flatMap((b) => (b.type === "quiz" ? b.items : [])).length;
-  const w = WORD_OF_THE_WEEK;
+  // Changes by itself every Monday unless cô An shows her own word (Admin > Site text > Word of the week).
+  // The game's answer is skipped so the card never gives it away.
+  const w = currentWord(WORD_OF_THE_WEEK, pickWord(await publishedPosts())?.word);
   const wd = lookup(w.word, w.meaning).uk ? lookup(w.word, w.meaning) : lookup(w.word);
 
   return (

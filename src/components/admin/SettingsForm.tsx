@@ -59,6 +59,8 @@ const SECTIONS: Record<string, Section> = {
   },
   word: {
     fields: [
+      { k: "custom", label: "Show my own word below instead of the automatic one", type: "checkbox", help: "Leave this unticked and the word changes by itself every Monday, from a list of 64 useful IELTS and B1–C1 words. Tick it to show the word you type below." },
+      { k: "until", label: "Last day to show my word (optional)", type: "date", help: "After this day (Vietnam time) the automatic word comes back by itself. Leave empty to keep your word until you untick the box." },
       { k: "word", label: "Word", type: "text" },
       { k: "ipa", label: "Pronunciation (IPA)", type: "text", help: "e.g. /ˌɡær.ənˈtiː/" },
       { k: "type", label: "Word type", type: "text", help: "noun, verb, adjective…" },

@@ -87,6 +87,19 @@ export function chapterIssues(body: LangChapterBody, chapter: string): string[] 
         out.push(...citeIssues({ code, where: w, quote: it.text }, `${where} learn: `));
       }
       if (b.k === "exercise" && b.items.length !== b.answers.length) out.push(`${where} exercise ${b.id}: ${b.items.length} items but ${b.answers.length} answers`);
+      if (b.k === "exam") {
+        let next = b.groups[0]?.from ?? 1;
+        for (const g of b.groups) {
+          const n = g.to - g.from + 1;
+          if (g.from !== next) out.push(`${where} ${b.id}: Questions ${g.from}–${g.to} should start at ${next}`);
+          next = g.to + 1;
+          if (g.answers.length !== n) out.push(`${where} ${b.id}: Questions ${g.from}–${g.to} have ${g.answers.length} answers`);
+          const covered = g.items.reduce((s, it) => s + (it.span ?? 1), 0);
+          if (covered !== n) out.push(`${where} ${b.id}: Questions ${g.from}–${g.to} have items for ${covered} questions`);
+          if (g.notes) for (let q = g.from; q <= g.to; q++) if (!g.notes.lines.some((l) => l.includes(`**${q}** __`))) out.push(`${where} ${b.id}: no gap for question ${q} in the notes`);
+          for (const it of g.items) if (it.opts && it.opts.length < 3) out.push(`${where} ${b.id}: a multiple-choice item has fewer than 3 options`);
+        }
+      }
     }
   };
   for (const u of body.units) walk(u.blocks, `${chapter} ${u.code}`);

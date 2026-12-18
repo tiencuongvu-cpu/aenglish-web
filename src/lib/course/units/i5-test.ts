@@ -1,5 +1,6 @@
 /** Academic IELTS Band 5–7 (I5) End-of-course test (Units 1–12). Original material. */
 import type { CourseCheck } from "../types";
+import { BOOK_REVIEW } from "./ielts-book-review";
 
 export const I5_TEST: CourseCheck = {
   level: "I5",
@@ -126,6 +127,7 @@ export const I5_TEST: CourseCheck = {
         { q: "Because many roads are in poor condition. The council must spend more on maintenance.", answer: "Because many roads are in poor condition, the council must spend more on maintenance." },
       ],
     },
+    ...BOOK_REVIEW["I5-T"],
   ],
 
   speaking: [

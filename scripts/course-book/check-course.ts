@@ -3,7 +3,11 @@
  * Run: npx jiti scripts/course-book/check-course.ts [CODE-PREFIX]   (e.g. B2 or B2-04)
  * Errors = must fix. Warnings = look at it.
  */
-import { ALL_PLANS } from "../../src/lib/course/framework";
+import { ALL_PLANS, unitPlanOf } from "../../src/lib/course/framework";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import { bookUnitTitles } from "./make-book-unit-titles";
+import { IELTS_LANGUAGE, grammarRef, vocabRef } from "../../src/lib/course/ielts-language";
 import { COURSE_UNITS, COURSE_CHECKS } from "../../src/lib/course/units";
 import type { Exercise, CourseUnit, CourseCheck } from "../../src/lib/course/types";
 
@@ -63,7 +67,7 @@ function checkEx(where: string, ex: Exercise, sourceText?: string) {
 
 function checkUnit(u: CourseUnit) {
   const w = u.code;
-  const plan = ALL_PLANS().find((l) => l.code === u.level)?.units.find((p) => p.no === u.no);
+  const plan = unitPlanOf(u.level, u.no);
   if (!plan) errors.push(`${w}: not in the framework`);
   else if (plan.title !== u.title) errors.push(`${w}: title "${u.title}" ≠ framework "${plan.title}"`);
   if (u.code !== `${u.level}-${String(u.no).padStart(2, "0")}`) errors.push(`${w}: code should be ${u.level}-${String(u.no).padStart(2, "0")}`);
@@ -113,9 +117,18 @@ const codes = [...COURSE_UNITS.map((u) => u.code), ...COURSE_CHECKS.map((c) => c
 const dup = codes.filter((c, i) => codes.indexOf(c) !== i);
 if (dup.length) errors.push(`duplicate codes: ${dup.join(", ")}`);
 for (const L of ALL_PLANS()) {
-  const have = COURSE_UNITS.filter((u) => u.level === L.code).length;
+  const have = COURSE_UNITS.filter((u) => u.level === L.code && u.no > 0).length;
+  if (L.starter && !COURSE_UNITS.some((u) => u.level === L.code && u.no === 0)) errors.push(`${L.code}: no Starter unit`);
   if (!only && have !== 12) warns.push(`${L.code}: ${have} of 12 units`);
 }
+// The IELTS courses' Grammar and Vocabulary book units must exist, and the title list must match the books.
+if (readFileSync(join(__dirname, "../../src/lib/course/book-unit-titles.ts"), "utf8") !== bookUnitTitles())
+  errors.push("src/lib/course/book-unit-titles.ts is out of date: run ./node_modules/.bin/jiti scripts/course-book/make-book-unit-titles.ts");
+for (const [lv, plan] of Object.entries(IELTS_LANGUAGE))
+  for (const [k, w] of Object.entries(plan)) {
+    for (const g of w.grammar) if (!grammarRef(g)) errors.push(`${lv} ${k}: no Grammar book unit ${g}`);
+    for (const v of w.vocab) if (!vocabRef(v)) errors.push(`${lv} ${k}: no Vocabulary book unit ${v}`);
+  }
 console.log(`Checked ${units.length} units and ${checks.length} reviews/tests.`);
 warns.forEach((m) => console.log("WARN  " + m));
 errors.forEach((m) => console.log("ERROR " + m));

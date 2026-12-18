@@ -11,6 +11,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { hasLoginCookie } from "@/components/progress/LessonProgress";
 import type { RoadStop, Roadmap, Skill } from "@/lib/course/roadmap";
+import { unitLabel } from "@/lib/course/types";
 
 type Row = { slug: string; score: number; total: number; done_parts: number; all_parts: number };
 type State = "done" | "started" | "next" | "todo";
@@ -76,17 +77,21 @@ export default function CourseRoadmap({ map, accent, pass, title = "Your course 
     return m;
   }, [map.stops, rows]);
 
-  const units = map.stops.filter((s) => s.kind === "unit");
+  const ielts = map.ielts;
+  // The certificate counts units 1–12; the IELTS Starter unit (no 0) is shown but not counted.
+  const units = map.stops.filter((s) => s.kind === "unit" && s.no !== 0);
   const unitsDone = units.filter((s) => states.get(s.code) === "done").length;
   const test = map.stops.find((s) => s.kind === "test");
   const testPct = test ? pct(rows?.get(test.slug)) : null;
   const earned = unitsDone === units.length && testPct !== null && testPct >= pass;
   const next = map.stops.find((s) => states.get(s.code) === "next" || states.get(s.code) === "started");
 
+  const r1 = map.stops.findIndex((s) => s.code.endsWith("-R1"));
+  const r2 = map.stops.findIndex((s) => s.code.endsWith("-R2"));
   const stages = [
-    { name: "Stage 1", note: "Units 1–6 and Review 1", stops: map.stops.slice(0, 7) },
-    { name: "Stage 2", note: "Units 7–12 and Review 2", stops: map.stops.slice(7, 14) },
-    { name: "Stage 3", note: "Final test and certificate", stops: map.stops.slice(14) },
+    { name: "Stage 1", note: `${map.stops[0]?.no === 0 ? "Starter unit, " : ""}Units 1–6 and Review 1`, stops: map.stops.slice(0, r1 + 1) },
+    { name: "Stage 2", note: "Units 7–12 and Review 2", stops: map.stops.slice(r1 + 1, r2 + 1) },
+    { name: "Stage 3", note: "Final test and certificate", stops: map.stops.slice(r2 + 1) },
   ];
 
   const choose = (code: string) => {
@@ -105,7 +110,7 @@ export default function CourseRoadmap({ map, accent, pass, title = "Your course 
           <p className="eyebrow">Course map</p>
           <h2 className="section-title mt-1">{title}</h2>
           <p className="mt-1 text-sm text-mute">
-            {weeks} weeks · 12 units · 2 reviews · final test · certificate. Tap a stop to see what it teaches, its plan and its links.
+            {weeks} weeks · {ielts ? "Starter unit · " : ""}12 units · 2 reviews · final test · certificate. Tap a stop to see what it teaches, its plan and its links.
           </p>
         </div>
         <div className="flex rounded-full border-2 border-ink p-1 text-sm font-bold" role="tablist" aria-label="Map view">
@@ -135,7 +140,7 @@ export default function CourseRoadmap({ map, accent, pass, title = "Your course 
               <p className="mt-1 text-sm text-ink-2">
                 Next up:{" "}
                 <button type="button" className="font-bold text-brand-600 underline" onClick={() => choose(next.code)}>
-                  {next.kind === "unit" ? `Unit ${next.no}` : next.title}: {next.kind === "unit" ? next.title : ""}
+                  {next.kind === "unit" ? unitLabel(next.no) : next.title}: {next.kind === "unit" ? next.title : ""}
                 </button>
               </p>
             )}
@@ -220,7 +225,7 @@ function Stop({ s, state, row, active, accent, onPick }: { s: RoadStop; state: S
     state === "started" ? { background: `conic-gradient(var(--color-lime-500) ${Math.round(part * 360)}deg, var(--color-line) 0deg)` } : undefined;
   const face =
     state === "done" ? "bg-lime-500 text-white" : s.kind === "unit" ? (active ? `${accent} text-white` : "bg-white") : active ? `${accent} text-white` : "bg-butter-300";
-  const label = `${s.kind === "unit" ? `Unit ${s.no}` : s.title}: ${s.kind === "unit" ? s.title : s.theme}. ${weeksText(s.weeks)}.${state === "done" ? " Done." : state === "started" ? " Started." : state === "next" ? " Next." : ""}`;
+  const label = `${s.kind === "unit" ? unitLabel(s.no) : s.title}: ${s.kind === "unit" ? s.title : s.theme}. ${weeksText(s.weeks)}.${state === "done" ? " Done." : state === "started" ? " Started." : state === "next" ? " Next." : ""}`;
   return (
     <li className="relative flex items-center gap-3 sm:flex-col sm:gap-1 sm:text-center" data-stop={s.code} data-state={state}>
       <button
@@ -255,7 +260,7 @@ function Detail({ s, row, map, onClose }: { s: RoadStop; row?: Row; map: Roadmap
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0">
           <p className="text-xs font-bold uppercase tracking-wide text-mute">
-            {s.kind === "unit" ? `Unit ${s.no}` : s.kind === "review" ? "Review" : "Final test"} · {weeksText(s.weeks)}
+            {s.kind === "unit" ? unitLabel(s.no) : s.kind === "review" ? "Review" : "Final test"} · {weeksText(s.weeks)}
             {score !== null ? ` · your score ${score}%` : ""}
           </p>
           <h3 className="mt-1 font-display text-2xl font-bold">{s.title}</h3>

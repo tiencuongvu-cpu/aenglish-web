@@ -1,5 +1,6 @@
 /** Academic IELTS Band 7–8, Review 1 (after Unit 6). Original material. The city, the survey, the pilot scheme, the people and all data are invented (practice data). */
 import type { CourseCheck } from "../types";
+import { BOOK_REVIEW } from "./ielts-book-review";
 
 export const I7_R1: CourseCheck = {
   level: "I7",
@@ -128,6 +129,7 @@ export const I7_R1: CourseCheck = {
         { q: "In my opinion, I think that the data definitely proves the policy failed.", answer: "In my view, the data suggests that the policy largely failed. (also: I would argue that the data indicates the policy failed.)" },
       ],
     },
+    ...BOOK_REVIEW["I7-R1"],
   ],
 
   speaking: [

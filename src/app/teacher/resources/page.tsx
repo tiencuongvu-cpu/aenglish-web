@@ -12,6 +12,7 @@ import { requireRole } from "@/lib/auth";
 import { COURSES, courseColor, introHref, learnHref, type Course } from "@/lib/course/catalogue";
 import { coursePath, levelItems } from "@/lib/course/online";
 import { TEACHER_FILES } from "@/lib/course/teacher-files";
+import { unitLabel } from "@/lib/course/types";
 
 export const metadata = { title: "Teaching resources", robots: { index: false } };
 export const dynamic = "force-dynamic";
@@ -78,7 +79,7 @@ function CourseResources({ c, open, classes }: { c: Course; open: boolean; class
         <section className="space-y-2">
           <h3 className="font-bold">1. The course</h3>
           <p className="text-sm text-mute">
-            {c.weeks} weeks, {c.classes} classes of {c.classMinutes} minutes, 12 units, 2 reviews and a final test. The course plan shows every session, what to teach, the homework and the assessment form for each session and stage.
+            {c.weeks} weeks, {c.classes} classes of {c.classMinutes} minutes, {c.series === "ielts" ? "a Starter unit, " : ""}12 units, 2 reviews and a final test. The course plan shows every session, what to teach, the homework and the assessment form for each session and stage.
           </p>
           <div className="flex flex-wrap gap-2">
             <Link href={`/course/${lv}/assessment`} className="btn min-h-9 py-1">Course plan and assessment forms</Link>
@@ -101,10 +102,10 @@ function CourseResources({ c, open, classes }: { c: Course; open: boolean; class
                 <li key={i.code}>
                   {i.ready ? (
                     <Link href={`${coursePath(i.code)}/teacher`} className="block rounded-xl px-2 py-1 hover:bg-paper-2">
-                      <b>Unit {i.no}</b> · {i.title}
+                      <b>{unitLabel(i.no)}</b> · {i.title}
                     </Link>
                   ) : (
-                    <span className="block px-2 py-1 text-mute">Unit {i.no} · {i.title} (coming)</span>
+                    <span className="block px-2 py-1 text-mute">{unitLabel(i.no)} · {i.title} (coming)</span>
                   )}
                 </li>
               ) : (

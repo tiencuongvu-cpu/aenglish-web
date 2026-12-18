@@ -136,3 +136,6 @@ export type CourseCheck = {
   writing: { prompt: string; target: string; model: string };
   vnTip?: VnNote;
 };
+
+/** "Unit 3", or "Starter unit" for unit 0 (week 1 of the Academic IELTS courses). */
+export const unitLabel = (no?: number) => (no === 0 ? "Starter unit" : `Unit ${no}`);

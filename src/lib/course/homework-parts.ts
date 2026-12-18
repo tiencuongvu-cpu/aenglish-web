@@ -17,12 +17,12 @@ export const UNIT_DAY_PARTS: Record<string, Part[]> = {
   Speaking: ["card"],
   "Write and hand in": ["writing"],
   "Language to remember": ["study", "review"],
-  // Academic IELTS (one week a unit)
+  // Academic IELTS (one week a unit; week 1 is the Starter unit)
   "Words and grammar": ["words", "vocab", "grammar"],
   "Reading practice": ["reading"],
   Writing: ["writing"],
   "Listening and speaking practice": ["listening", "pron", "card"],
-  "Unit review": ["study", "review"],
+  "Grammar, vocabulary and unit review": ["study", "review"],
 };
 
 /** Every part of a unit must be on exactly one homework day (checked by scripts/course-book/check-workbook.ts). */

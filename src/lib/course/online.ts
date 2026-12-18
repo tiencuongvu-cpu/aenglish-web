@@ -10,9 +10,10 @@ import fs from "node:fs";
 import path from "node:path";
 import type { Post } from "@/lib/posts";
 import { planOf } from "./framework";
+import { languageOf, refList } from "./ielts-language";
 import { numberedThrough, questionsLabel, startsOf } from "./numbering";
 import { CAMBRIDGE_TIMES } from "./cambridge";
-import { isCambridge, type CambridgeSpeaking, type CourseCheck, type CourseUnit, type Exercise, type Level } from "./types";
+import { isCambridge, unitLabel, type CambridgeSpeaking, type CourseCheck, type CourseUnit, type Exercise, type Level } from "./types";
 import { COURSE_CHECKS, COURSE_UNITS } from "./units";
 
 /** Core English levels. The Academic IELTS courses (I5 = Band 5–7, I7 = Band 7–8, I8 = Band 8+) share the same pipeline. */
@@ -29,6 +30,7 @@ export const levelLabel = (lv: string) => {
   return isIeltsLevel(lv) ? (p?.name ?? lv) : `${lv.toUpperCase()} ${p?.name ?? ""}`.trim();
 };
 
+export { unitLabel };
 export const unitSlug = (code: string) => `course-${code.toLowerCase()}`;
 export const isCourseSlug = (slug: string) => /^course-([abc][12]|i[578])-(\d\d(-(prep|extra))?|r[12]|t)$/.test(slug);
 /** "course-b1-03-prep" -> the unit code and the sheet ("Before class" or "Extra practice"), or null for a unit, review or test. */
@@ -40,14 +42,14 @@ export const levelOfCode = (code: string) => code.slice(0, 2).toUpperCase() as L
 export const coursePath = (code: string) => `/course/${code.slice(0, 2).toLowerCase()}/${code.toLowerCase()}`;
 export const isLevel = (s: string): s is Level => (ALL_LEVELS as string[]).includes(s);
 
-/** Everything in one level's book, in book order: units 1–6, Review 1, units 7–12, Review 2, the test. */
+/** Everything in one level's book, in book order: (IELTS: the Starter unit,) units 1–6, Review 1, units 7–12, Review 2, the test. */
 export type BookItem = { code: string; kind: "unit" | "review" | "test"; no?: number; title: string; theme: string; grammar?: string; ielts?: string; ready: boolean };
 
 export function levelItems(level: Level): BookItem[] {
   const plan = planOf(level);
   if (!plan) return [];
   const unit = (no: number): BookItem => {
-    const p = plan.units.find((u) => u.no === no)!;
+    const p = no === 0 ? plan.starter! : plan.units.find((u) => u.no === no)!;
     const code = `${level}-${String(no).padStart(2, "0")}`;
     return { code, kind: "unit", no, title: p.title, theme: p.theme, grammar: p.grammar, ielts: p.ielts, ready: COURSE_UNITS.some((u) => u.code === code) };
   };
@@ -56,6 +58,7 @@ export function levelItems(level: Level): BookItem[] {
     return { code, kind, title: c?.title ?? title, theme: c?.covers ?? theme, ready: !!c };
   };
   return [
+    ...(plan.starter ? [unit(0)] : []),
     ...[1, 2, 3, 4, 5, 6].map(unit),
     check(`${level}-R1`, "review", "Review 1: Units 1–6", "Units 1–6"),
     ...[7, 8, 9, 10, 11, 12].map(unit),
@@ -163,6 +166,8 @@ export function unitToLessonBody(u: CourseUnit): string {
       `**Useful phrases**`,
       bullets(s.phrases),
     );
+  const lang = languageOf(u.level, u.no);
+  if (lang) b.push(`> **Speaking target this week:** ${lang.speaking}.`);
 
   u.writing.tasks.forEach((t, ti) => {
     const label = t.label.replace(/^Writing\s*\d*\s*·\s*/i, "");
@@ -174,7 +179,7 @@ export function unitToLessonBody(u: CourseUnit): string {
     if (t.instruction) b.push(...t.instruction.split(/\n\s*\n/).map(one));
     if (drawn) b.push(...drawn.visuals.map((v) => `@visual ${JSON.stringify(v)}`));
     else if (t.table) b.push(`**${one(t.table.caption)}**`, table(t.table.head, t.table.rows));
-    b.push(`Write ${t.target}.`, `**Plan**`, bullets(t.plan.map((r) => `**${r.role}:** ${r.idea}${r.develop.length ? ` (${r.develop.join("; ")})` : ""}`)));
+    b.push(`Write ${t.target}.`, ...(lang && ti === 0 ? [`> **Language target this week:** ${lang.writing}. Your teacher and the AI check it when they mark your writing.`] : []), `**Plan**`, bullets(t.plan.map((r) => `**${r.role}:** ${r.idea}${r.develop.length ? ` (${r.develop.join("; ")})` : ""}`)));
     if (t.trap) b.push(`> ${one(t.trap)}`);
     b.push(`## Model answer: ${label}`, [`+ Show the model answer`, ...t.model.split(/\n+/).map(one).filter(Boolean)].join("\n"));
   });
@@ -185,6 +190,15 @@ export function unitToLessonBody(u: CourseUnit): string {
   if (st.phrases.length) b.push(`**Useful phrases**`, bullets(st.phrases));
   if (st.sentences?.length) b.push(`**Learn these sentences by heart**`, bullets(st.sentences));
 
+  if (lang)
+    b.push(
+      `## Grammar and Vocabulary books this week`,
+      `Read these units of the Academic IELTS Grammar and Vocabulary books and do their practice. The answers are in the key at the end of each chapter. Use them in your Writing this week.`,
+      `**Grammar book**`,
+      bullets(refList(lang.grammar, "grammar")),
+      `**Vocabulary book**`,
+      bullets(refList(lang.vocab, "vocab")),
+    );
   b.push(`## Unit review`, ...exercises(u.review));
   return b.join("\n\n");
 }
@@ -278,13 +292,13 @@ export function courseWorkOptions(classLevel: string) {
       .filter((i) => i.ready)
       .flatMap((i) => {
         const group = `${courseNameOf(lv)} ${levelLabel(lv)}${classLevel.includes(lv) ? " (this class)" : ""}`;
-        const main = { value: `course:${unitSlug(i.code)}`, label: i.kind === "unit" ? `Unit ${i.no}: ${i.title}` : i.title, group };
+        const main = { value: `course:${unitSlug(i.code)}`, label: i.kind === "unit" ? `${unitLabel(i.no)}: ${i.title}` : i.title, group };
         if (i.kind !== "unit") return [main];
         // Before class (to read before the first class of the unit), the unit, then its extra practice.
         return [
-          { value: `course:${sheetSlug(i.code, "prep")}`, label: `Unit ${i.no} · ${SHEET_NAME.prep}: ${i.title}`, group },
+          { value: `course:${sheetSlug(i.code, "prep")}`, label: `${unitLabel(i.no)} · ${SHEET_NAME.prep}: ${i.title}`, group },
           main,
-          { value: `course:${sheetSlug(i.code, "extra")}`, label: `Unit ${i.no} · ${SHEET_NAME.extra}: ${i.title}`, group },
+          { value: `course:${sheetSlug(i.code, "extra")}`, label: `${unitLabel(i.no)} · ${SHEET_NAME.extra}: ${i.title}`, group },
         ];
       }),
   );

@@ -14,6 +14,7 @@ import { COURSE_CHECKS, COURSE_UNITS } from "@/lib/course/units";
 import "../../book-print/[vol]/book-fonts.css";
 import "../../book-print/[vol]/book.css";
 import "./course.css";
+import { unitLabel } from "@/lib/course/types";
 
 export const dynamic = "force-dynamic";
 export const metadata = {
@@ -62,7 +63,7 @@ export default async function CoursePrint({
     { name: pageName("plan"), left: "Your homework plan", right: title },
     ...units.map((u) => ({
       name: pageName((homework ? "hw" : teacher ? "tg" : "") + u.code.toLowerCase()),
-      left: `Unit ${u.no} · ${u.theme}`,
+      left: `${unitLabel(u.no)} · ${u.theme}`,
       right: `${u.code} · ${u.title}`,
     })),
     ...checks.map((c) => ({

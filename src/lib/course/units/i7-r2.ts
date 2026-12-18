@@ -1,5 +1,6 @@
 /** Academic IELTS Band 7–8, Review 2 (after Unit 12). Original material. The town, the ticket scheme, the people and all data are invented (practice data). */
 import type { CourseCheck } from "../types";
+import { BOOK_REVIEW } from "./ielts-book-review";
 
 const PEOPLE = ["Dr Nguyễn Hải Yến", "Professor Martin Ellery", "Ms Trịnh Mai Anh"];
 
@@ -121,6 +122,7 @@ export const I7_R2: CourseCheck = {
         { q: "Many students choose vocational courses. Because they want to start work quickly.", answer: "Many students choose vocational courses because they want to start work quickly. (A because-clause cannot stand alone as a sentence.)" },
       ],
     },
+    ...BOOK_REVIEW["I7-R2"],
   ],
 
   speaking: [

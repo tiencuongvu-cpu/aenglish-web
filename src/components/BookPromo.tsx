@@ -63,7 +63,7 @@ export default function BookPromo({ from = "home" }: { from?: "home" | "about" }
         <div className="mt-6 space-y-5">
           <Shelf title="Academic IELTS series" note="Six books, one for each paper plus Vocabulary and Grammar, with Band 9 answers explained." books={IELTS_BOOKS} />
           <Shelf title="Core English A1–C2" note="A book for each level of the Core English course, and a Grammar and a Vocabulary book for all six levels." books={CORE_BOOKS} />
-          <Shelf title="Academic IELTS course books" note="One for each IELTS course: 12 units, reviews and a final test." books={COURSE_BOOKS} />
+          <Shelf title="Academic IELTS course books" note="One for each IELTS course: a Starter unit, 12 units, reviews and a final test." books={COURSE_BOOKS} />
         </div>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <Link href="/books" className="btn btn-accent btn-lg">See all books</Link>

@@ -175,7 +175,7 @@ export default async function BooksPage() {
           <div className="container-x py-10 sm:py-14">
             <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Members · Books</p>
             <h1 className="mt-3 max-w-3xl font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">All our books in one place.</h1>
-            <p className="mt-4 max-w-2xl text-lg text-white/85">The six-book Academic IELTS series aimed at Band 9, and the Core English course books from A1 to C2. Every book can be read online, and you can download it as a PDF. Free IELTS lessons, practice and tests are in IELTS practice; the full programmes are in the Courses.</p>
+            <p className="mt-4 max-w-2xl text-lg text-white/85">The six-book Academic IELTS series aimed at Band 9, and the Core English course books from A1 to C2. Every book can be read online and downloaded as a PDF. The IELTS series, Core Grammar and Core Vocabulary are free with an account; each course book opens for the students and teachers of a class on that course. Free IELTS lessons, practice and tests are in IELTS practice; the full programmes are in the Courses.</p>
             <nav className="mt-6 flex flex-wrap gap-2" aria-label="Book sections">
               <a href="#ielts" className="btn btn-white">
                 Academic IELTS (6 books)
@@ -272,7 +272,7 @@ export default async function BooksPage() {
             <Link href="/courses#ielts" className="font-semibold text-brand-600 underline">
               Academic IELTS course
             </Link>
-            : 12 units with all four papers in every unit, two reviews and an end-of-course test, with answers, and a homework book for each. They point to the chapters of the Academic IELTS books above.
+            : a Starter unit on the grammar map, 12 units with all four papers in every unit, two reviews and an end-of-course test, with answers, and a homework book for each. They point to the chapters of the Academic IELTS books above.
           </p>
           <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {IELTS_FRAMEWORK.map((l) => {

@@ -56,5 +56,8 @@ export async function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)"],
+  // Static files (pictures, audio, fonts, data files, PDFs in public/) never need the login check.
+  matcher: [
+    "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|avif|ico|mp3|m4a|wav|ogg|mp4|webm|vtt|json|pdf|woff|woff2|ttf|otf|css|js|map|txt|xml|webmanifest)$).*)",
+  ],
 };

@@ -9,6 +9,7 @@ import { teacherCourseBlock } from "@/components/MembersOnly";
 import { canOpenCourse, courseAccess } from "@/lib/course-access";
 import { assessmentPlan } from "@/lib/course/assessment";
 import { courseNameOf, coursePath, isLevel, levelLabel } from "@/lib/course/online";
+import { unitLabel } from "@/lib/course/types";
 
 // Teachers and the admin only: the whole course session by session, with the standards and every form.
 export const dynamic = "force-dynamic";
@@ -65,7 +66,7 @@ export default async function AssessmentPage({ params }: { params: Promise<{ lev
                 const list = p.sessions.filter((s) => s.week === w);
                 return (
                   <div key={w} className="rounded-2xl border border-line bg-white p-4">
-                    <p className="font-bold">Week {w} <span className="font-medium text-mute">· {list[0]?.unit ? `Unit ${list[0].unit.no}: ${list[0].unit.title}` : list[0]?.code}</span></p>
+                    <p className="font-bold">Week {w} <span className="font-medium text-mute">· {list[0]?.unit ? `${unitLabel(list[0].unit.no)}: ${list[0].unit.title}` : list[0]?.code}</span></p>
                     <ul className="mt-2 grid gap-2">
                       {list.map((s) => {
                         const guide = s.unit ? `${coursePath(s.code)}/teacher#${s.id.toLowerCase()}` : `#${s.stageForm?.toLowerCase()}`;

@@ -1,5 +1,6 @@
 /** Aenglish Academic IELTS Band 8+ · Review 2 (after Unit 12). Original material. */
 import type { CourseCheck } from "../types";
+import { BOOK_REVIEW } from "./ielts-book-review";
 
 export const I8_R2: CourseCheck = {
   level: "I8",
@@ -130,6 +131,7 @@ export const I8_R2: CourseCheck = {
         { q: "Solar power has become more cheaper than coal in most countries.", answer: "Solar power has become much cheaper than coal in most countries. (also: considerably / far cheaper)" },
       ],
     },
+    ...BOOK_REVIEW["I8-R2"],
   ],
 
   speaking: [

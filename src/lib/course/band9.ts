@@ -10,6 +10,7 @@ import { chapterHref, chaptersOf } from "@/lib/academic-books/web";
 import type { LangBook } from "@/lib/academic-books/types";
 import { getTest } from "@/lib/ielts-tests";
 import { MOCK_TESTS } from "@/lib/ielts-tests/mock";
+import { grammarRef, languageOf, vocabRef } from "./ielts-language";
 
 type Practice = { writing?: { task: 1 | 2; type: string }; speaking?: 1 | 2 | 3; skill?: "reading" | "listening" | "mock" | "lexis" };
 /** A passage or part of a practice test: [test id, passage or part number, what to practise]. */
@@ -140,8 +141,13 @@ const TYPE_LABEL: Record<string, string> = {
 
 /** The next steps for a unit, in the order a student should take them. */
 export function band9Links(code: string): Band9Link[] {
-  const r = BAND9_LINKS[code.toUpperCase()];
-  if (!r) return [];
+  const C = code.toUpperCase();
+  // Academic IELTS course units: the Grammar and Vocabulary chapters are the ones the course sets for self-study that week (ielts-language.ts).
+  const lang = /^I[578]-\d\d$/.test(C) ? languageOf(C.slice(0, 2), Number(C.slice(3))) : undefined;
+  const base = BAND9_LINKS[C] ?? (lang ? { g: [], v: [] } : undefined);
+  if (!base) return [];
+  const chs = (codes: string[], f: (c: string) => { chapter: number } | undefined) => [...new Set(codes.map((c) => f(c)?.chapter).filter((n): n is number => !!n))];
+  const r: Row = lang ? { ...base, g: chs(lang.grammar, grammarRef), v: chs(lang.vocab, vocabRef) } : base;
   const out: Band9Link[] = [];
   for (const n of r.r ?? []) { const c = chapter("reading", n); if (c) out.push(c); }
   if (r.rt) out.push(testPart("reading", r.rt));

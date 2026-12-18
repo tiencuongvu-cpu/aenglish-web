@@ -66,7 +66,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
                   <span className="chip border border-ink bg-tang-400 text-[11px] font-extrabold tracking-wide uppercase">Enrol</span>
                   <span className="chip bg-paper-2">{c.weeks} weeks</span>
                   <span className="chip bg-paper-2">{c.classes} classes · {hours} hours</span>
-                  <span className="chip bg-paper-2">12 units · 2 reviews · 1 test</span>
+                  <span className="chip bg-paper-2">{c.series === "ielts" ? "Starter unit · " : ""}12 units · 2 reviews · 1 test</span>
                 </div>
                 <h1 className="section-title mt-4">{c.name}</h1>
                 <p className="mt-4 max-w-2xl text-lg text-ink-2">{c.plan.aim}</p>
@@ -128,16 +128,16 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
 
           <section>
             <p className="eyebrow">The programme</p>
-            <h2 className="h1 mt-2">12 units, two reviews and a final test</h2>
+            <h2 className="h1 mt-2">{c.series === "ielts" ? "A Starter unit, 12 units, two reviews and a final test" : "12 units, two reviews and a final test"}</h2>
             <div className="mt-6 overflow-x-auto rounded-2xl border border-line bg-white">
               <table className="w-full min-w-[720px] text-left text-sm">
                 <thead className="bg-paper-2 text-xs font-extrabold tracking-[0.08em] text-mute uppercase">
                   <tr><th className="px-4 py-3">Unit</th><th className="px-4 py-3">Topic</th><th className="px-4 py-3">Grammar</th><th className="px-4 py-3">Skills and {examWord === "Exam" ? "exam" : "IELTS"} tasks</th></tr>
                 </thead>
                 <tbody>
-                  {c.plan.units.map((u) => (
+                  {[...(c.plan.starter ? [c.plan.starter] : []), ...c.plan.units].map((u) => (
                     <tr key={u.no} className="border-t border-line align-top">
-                      <td className="px-4 py-3 font-display font-bold">{u.no}</td>
+                      <td className="px-4 py-3 font-display font-bold">{u.no === 0 ? "Starter" : u.no}</td>
                       <td className="px-4 py-3"><b>{u.title}</b><br /><span className="text-ink-2">{u.theme}</span></td>
                       <td className="px-4 py-3 text-ink-2">{u.grammar}</td>
                       <td className="px-4 py-3 text-ink-2">{c.series === "ielts" ? u.ielts : u.skills}{c.series === "core" && u.ielts ? <><br /><span className="text-mute">{examWord}: {u.ielts}</span></> : null}</td>

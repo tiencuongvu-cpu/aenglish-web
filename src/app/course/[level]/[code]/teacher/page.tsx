@@ -12,6 +12,7 @@ import { courseNameOf, coursePath, findUnit, isLevel, levelItems, levelLabel } f
 import { SHEET_NAME } from "@/lib/course/practice";
 import { unitGuide } from "@/lib/course/teacher";
 import { courseSessions, stageForms } from "@/lib/course/assessment";
+import { unitLabel } from "@/lib/course/types";
 
 // Teachers and the admin only: the answer keys are on this page.
 export const dynamic = "force-dynamic";
@@ -47,7 +48,7 @@ export default async function TeacherGuidePage({ params }: { params: Promise<{ l
             <div className="mt-5 flex flex-wrap items-center gap-2">
               <LevelChip level={lv} />
               <span className="chip bg-ink text-paper">Teacher&apos;s guide</span>
-              <span className="chip bg-paper-2">Unit {unit.no}</span>
+              <span className="chip bg-paper-2">{unitLabel(unit.no)}</span>
             </div>
             <h1 className="h1 mt-4">{unit.title}</h1>
             <p className="mt-2 max-w-3xl text-lg text-ink-2">Everything to teach this unit: each class step by step with timing, the standard behind each aim, materials, answer keys, homework, and a ready-made form to assess each class and the unit.</p>
@@ -64,8 +65,8 @@ export default async function TeacherGuidePage({ params }: { params: Promise<{ l
         <div className="container-x py-10">
           <TeacherGuide g={g} sessions={sessions} unitForm={unitForm} />
           <div className="mt-10 flex flex-wrap justify-between gap-2">
-            {prev ? <Link href={`${coursePath(prev.code)}/teacher`} className="btn-soft">← Unit {prev.no}</Link> : <span />}
-            {next && <Link href={`${coursePath(next.code)}/teacher`} className="btn">Unit {next.no} →</Link>}
+            {prev ? <Link href={`${coursePath(prev.code)}/teacher`} className="btn-soft">← {unitLabel(prev.no)}</Link> : <span />}
+            {next && <Link href={`${coursePath(next.code)}/teacher`} className="btn">{unitLabel(next.no)} →</Link>}
           </div>
         </div>
       </main>

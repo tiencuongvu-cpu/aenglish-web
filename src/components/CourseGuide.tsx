@@ -20,9 +20,9 @@ export default function CourseGuide({ code }: { code: string }) {
   const steps: Step[] = [
     {
       title: "What is in the course",
-      text: `12 units, two reviews and an end-of-course test: ${c.classes} live classes of ${c.classMinutes} minutes (${hours} hours) over ${c.weeks} weeks, plus ${c.onlineHours} online.`,
+      text: `${ielts ? "A Starter unit in week 1 (the grammar map and how to use the Grammar and Vocabulary books), then 12 units" : "12 units"}, two reviews and an end-of-course test: ${c.classes} live classes of ${c.classMinutes} minutes (${hours} hours) over ${c.weeks} weeks, plus ${c.onlineHours} online.`,
       viTitle: "Khóa học gồm những gì",
-      vi: `12 bài (unit), hai bài ôn tập và một bài kiểm tra cuối khóa: ${c.classes} buổi học trực tiếp, mỗi buổi ${c.classMinutes} phút (${hours} giờ), trong ${c.weeks} tuần, cùng ${c.onlineHours.replace("about", "khoảng").replace("hours a week", "giờ mỗi tuần")} học trực tuyến.`,
+      vi: `${ielts ? "Bài khởi động (Starter unit) ở tuần 1 (bản đồ ngữ pháp và cách dùng sách Grammar, Vocabulary), sau đó 12 bài (unit)" : "12 bài (unit)"}, hai bài ôn tập và một bài kiểm tra cuối khóa: ${c.classes} buổi học trực tiếp, mỗi buổi ${c.classMinutes} phút (${hours} giờ), trong ${c.weeks} tuần, cùng ${c.onlineHours.replace("about", "khoảng").replace("hours a week", "giờ mỗi tuần")} học trực tuyến.`,
       href: `/course/${lv}`,
       link: "Open the units",
     },

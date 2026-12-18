@@ -83,6 +83,95 @@ function ExerciseBlock({ b, no }: { b: Extract<Block, { k: "exercise" }>; no: st
   );
 }
 
+const LETTERS = "ABCDEFGHIJ";
+
+function ExamBox({ box }: { box: { title?: string; items: string[] } }) {
+  return (
+    <div className="lb-exam-box">
+      {box.title && <p className="lb-exam-box-t">{box.title}</p>}
+      <ul>
+        {box.items.map((x, i) => (
+          <li key={i}>{rich(x)}</li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+/** A question set in the real test's layout: "Questions 1–6", the instruction, a box, then the questions. */
+function ExamBlock({ b, no }: { b: Extract<Block, { k: "exam" }>; no: string }) {
+  return (
+    <section className="lb-exam" id={b.id.replace(/\s+/g, "-").toLowerCase()}>
+      <header className="lb-exam-h">
+        <span className="lb-ex-id">{b.id}</span>
+        <span className="lb-exam-title">{b.title}</span>
+        {b.time && <span className="lb-exam-time">{b.time}</span>}
+        <a className="lb-ex-key" href={`#key-${no}`}>Answers in the key</a>
+      </header>
+      <p className="lb-exam-src">{rich(b.source)}</p>
+      {b.audio && (
+        <audio className="lb-audio" controls preload="none" src={b.audio}>
+          Your browser cannot play this recording.
+        </audio>
+      )}
+      {b.groups.map((g, gi) => {
+        let n = g.from;
+        return (
+          <div key={gi} className="lb-exam-g">
+            <p className="lb-exam-q">{g.from === g.to ? `Question ${g.from}` : `Questions ${g.from}–${g.to}`}</p>
+            {g.instr.map((t, i) => (
+              <p key={i} className="lb-exam-instr">
+                {rich(t)}
+              </p>
+            ))}
+            {g.figure && (
+              <figure className="lb-exam-fig">
+                <div dangerouslySetInnerHTML={{ __html: g.figure.svg }} />
+                {g.figure.caption && <figcaption>{g.figure.caption}</figcaption>}
+              </figure>
+            )}
+            {g.box && !g.notes && <ExamBox box={g.box} />}
+            {g.notes ? (
+              <div className="lb-exam-notes">
+                {g.notes.title && <p className="lb-exam-notes-t">{g.notes.title}</p>}
+                {g.notes.lines.map((x, i) => (
+                  <p key={i}>{rich(x)}</p>
+                ))}
+              </div>
+            ) : null}
+            {g.box && g.notes && <ExamBox box={g.box} />}
+            {g.notes ? null : (
+              <ol className="lb-exam-items">
+                {g.items.map((it, i) => {
+                  const first = n;
+                  n += it.span ?? 1;
+                  return (
+                    <li key={i} value={first}>
+                      <span className="lb-exam-n">{(it.span ?? 1) > 1 ? `${first}–${first + (it.span ?? 1) - 1}` : first}</span>
+                      <span className="lb-exam-text">
+                        {rich(it.q)}
+                        {it.opts && (
+                          <span className="lb-exam-opts">
+                            {it.opts.map((o, j) => (
+                              <span key={j} className="lb-exam-opt">
+                                <b>{LETTERS[j]}</b> {rich(o)}
+                              </span>
+                            ))}
+                          </span>
+                        )}
+                      </span>
+                    </li>
+                  );
+                })}
+              </ol>
+            )}
+          </div>
+        );
+      })}
+    </section>
+  );
+}
+
 export function Blocks({ blocks, chapter }: { blocks: Block[]; chapter: string }) {
   return (
     <>
@@ -310,6 +399,8 @@ function BlockView({ b, chapter }: { b: Block; chapter: string }): ReactNode {
     }
     case "exercise":
       return <ExerciseBlock b={b} no={chapter} />;
+    case "exam":
+      return <ExamBlock b={b} no={chapter} />;
     case "learn":
       return (
         <ul className="bk-learn">
@@ -390,5 +481,22 @@ function BlockView({ b, chapter }: { b: Block; chapter: string }): ReactNode {
 
 /** Every exercise in a list of blocks, in order (for the answer key). */
 export function exercisesIn(blocks: Block[]): Extract<Block, { k: "exercise" }>[] {
-  return blocks.flatMap((b) => (b.k === "exercise" ? [b] : b.k === "panel" ? exercisesIn(b.body) : []));
+  return blocks.flatMap((b) =>
+    b.k === "exercise"
+      ? [b]
+      : b.k === "exam"
+        ? [
+            {
+              k: "exercise" as const,
+              id: b.id,
+              title: b.title,
+              instr: "",
+              items: b.groups.flatMap((g) => g.answers.map((_, i) => `${g.from + i}`)),
+              answers: b.groups.flatMap((g) => g.answers.map((a, i) => `**${g.from + i}.** ${a}`)),
+            },
+          ]
+        : b.k === "panel"
+          ? exercisesIn(b.body)
+          : [],
+  );
 }

@@ -1,6 +1,7 @@
 "use client";
 
-import { useActionState, useState } from "react";
+import { useEffect, useState } from "react";
+import { useFormAction } from "@/lib/use-action";
 import { saveParentDetails } from "@/app/student/parent-actions";
 
 type Result = { ok?: string; error?: string } | undefined;
@@ -14,16 +15,58 @@ function ageFrom(birth: string): number | null {
   return ty - y - (tm < m || (tm === m && td < d) ? 1 : 0);
 }
 
+/**
+ * Saves, then leaves a note for ParentSavedNote: once the form is complete the page reloads without
+ * this form (the one-step box disappears), so the "Saved" message has to be shown by the page.
+ */
+async function saveAndTell(prev: Result, fd: FormData): Promise<Result> {
+  const r = await saveParentDetails(prev, fd);
+  if (r?.ok) {
+    try {
+      sessionStorage.setItem(SAVED_KEY, String(Date.now()));
+    } catch {}
+    window.dispatchEvent(new Event(SAVED_KEY));
+  }
+  return r;
+}
+
+const SAVED_KEY = "parent-details-saved";
+
+/** "Saved" message that stays after the form has gone (shown for a few seconds after a save). */
+export function ParentSavedNote() {
+  const [show, setShow] = useState(false);
+  useEffect(() => {
+    const check = () => {
+      let at = 0;
+      try {
+        at = Number(sessionStorage.getItem(SAVED_KEY) ?? 0);
+        if (at) sessionStorage.removeItem(SAVED_KEY);
+      } catch {}
+      if (at && Date.now() - at < 60_000) setShow(true);
+    };
+    check();
+    window.addEventListener(SAVED_KEY, check);
+    return () => window.removeEventListener(SAVED_KEY, check);
+  }, []);
+  if (!show) return null;
+  return (
+    <p className="rounded-2xl border-2 border-ink bg-lime-100 p-3 text-sm font-bold" role="status" data-parent-saved>
+      ✓ Saved. Thank you! Your details are kept and your class pages are open.
+      <span className="block font-semibold">Đã lưu. Cảm ơn bạn! Thông tin đã được lưu và trang lớp học đã mở.</span>
+    </p>
+  );
+}
+
 /** Date of birth and parent details; English on top, Vietnamese underneath (Vu's rule for student pages). */
 export default function ParentDetailsForm({ initial }: { initial: Initial }) {
-  const [state, action, pending] = useActionState<Result, FormData>(saveParentDetails, undefined);
+  const [state, submit, pending] = useFormAction<Result>(saveAndTell, undefined);
   const [birth, setBirth] = useState(initial.birth_date ?? "");
   const age = ageFrom(birth);
   const needed = age === null || age < 18;
   const today = new Date(Date.now() + 7 * 3600_000).toISOString().slice(0, 10);
   const req = needed ? <span className="text-tang-600"> *</span> : <span className="font-normal text-mute"> (optional / không bắt buộc)</span>;
   return (
-    <form action={action} className="space-y-4" data-parent-form>
+    <form onSubmit={submit} className="space-y-4" data-parent-form>
       <div>
         <label className="label" htmlFor="pd-birth">
           Your date of birth<span className="text-tang-600"> *</span>

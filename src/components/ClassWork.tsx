@@ -44,8 +44,8 @@ const OWN_SKILLS = [
 ] as const;
 
 /**
- * Class page: set work in one place. Three tabs pick from the bank (a Library lesson, an IELTS
- * Writing question, an IELTS Speaking set); the fourth is the teacher's own task, typed or drafted with AI.
+ * Class page: set work in one place. Tabs pick from the bank (a Core English unit, a Library lesson, an IELTS
+ * Writing question, a Speaking set, a Reading or Listening test); the last is the teacher's own task, typed or drafted with AI.
  */
 export function AssignWorkForm({
   action,
@@ -64,7 +64,7 @@ export function AssignWorkForm({
   emailNote?: string;
 }) {
   const [state, formAction, pending, done] = useFormAction(action, undefined);
-  const [kind, setKind] = useState<"course" | "lesson" | "writing" | "speaking" | "own">("course");
+  const [kind, setKind] = useState<"course" | "lesson" | "writing" | "speaking" | "reading" | "listening" | "own">("course");
   const [q, setQ] = useState("");
   const [picked, setPicked] = useState("");
   const [due, setDue] = useState("");
@@ -101,7 +101,7 @@ export function AssignWorkForm({
       <div>
         <p className="font-display text-lg font-bold">Set work</p>
         <p className="text-sm text-mute">
-          Pick a Core English unit, a lesson, an IELTS Writing question or a Speaking set from the website&apos;s bank (results come back to you by themselves: lesson scores when students press Check, IELTS answers with the AI examiner&apos;s band), or make your own task.
+          Pick a Core English unit, a lesson, an IELTS Writing question, a Speaking set or a full Reading or Listening test from the website&apos;s bank (results come back to you by themselves: lesson scores when students press Check, Writing and Speaking with the AI examiner&apos;s band, Reading and Listening tests with the band and every answer), or make your own task.
         </p>
       </div>
       <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="Kind of work">
@@ -111,6 +111,8 @@ export function AssignWorkForm({
             ["lesson", "📰 Lesson"],
             ["writing", "✍️ IELTS Writing"],
             ["speaking", "🎤 IELTS Speaking"],
+            ["reading", "📖 IELTS Reading test"],
+            ["listening", "🎧 IELTS Listening test"],
             ["own", "✏️ My own task"],
           ] as const
         ).map(([k, l]) => (
@@ -197,10 +199,10 @@ export function AssignWorkForm({
           <div className="grid gap-3 sm:grid-cols-[1fr_2fr]">
             <div>
               <label className="label" htmlFor="aw-search">Search</label>
-              <input id="aw-search" className="input" value={q} onChange={(e) => setQ(e.target.value)} placeholder={kind === "course" ? "e.g. B1, unit 3, review" : kind === "lesson" ? "e.g. B1, climate, food" : "e.g. education, bar chart, hometown"} />
+              <input id="aw-search" className="input" value={q} onChange={(e) => setQ(e.target.value)} placeholder={kind === "course" ? "e.g. B1, unit 3, review" : kind === "lesson" ? "e.g. B1, climate, food" : kind === "reading" || kind === "listening" ? "e.g. Band 6, test 12, museum" : "e.g. education, bar chart, hometown"} />
             </div>
             <div>
-              <label className="label" htmlFor="aw-item">{kind === "course" ? "Unit" : kind === "lesson" ? "Lesson" : kind === "writing" ? "Question" : "Speaking set"} ({list.length})</label>
+              <label className="label" htmlFor="aw-item">{kind === "course" ? "Unit" : kind === "lesson" ? "Lesson" : kind === "writing" ? "Question" : kind === "reading" || kind === "listening" ? "Test" : "Speaking set"} ({list.length})</label>
               <select id="aw-item" className="input" name="item" required value={picked} onChange={(e) => setPicked(e.target.value)}>
                 <option value="" disabled>Choose…</option>
                 {groups.map((g) => (
@@ -225,7 +227,7 @@ export function AssignWorkForm({
                 <input id="aw-max" className="input" name="max_score" type="number" min={1} max={100} defaultValue={10} />
               </div>
             ) : (
-              <p className="self-end text-sm text-mute">Marked out of 9 (the IELTS band).</p>
+              <p className="self-end text-sm text-mute">{kind === "reading" || kind === "listening" ? "Marked out of 9: the band from the student's score out of 40, worked out by the site." : "Marked out of 9 (the IELTS band)."}</p>
             )}
           </div>
           <div>

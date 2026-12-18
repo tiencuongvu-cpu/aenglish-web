@@ -4,6 +4,8 @@
  * busy or not set up, a clear ready-made text is written instead, so the buttons always work.
  */
 import { z } from "zod";
+import { getTest, READING_TESTS } from "@/lib/ielts-tests";
+import { readyListening } from "@/lib/ielts-tests/ready";
 import { aiProviders, askJson, takeBudget } from "@/lib/ai/chat";
 import { publishedPosts } from "@/lib/content/cache";
 import { ieltsHref } from "@/lib/ielts-links";
@@ -17,7 +19,7 @@ import { courseWorkOptions, lessonHref } from "@/lib/course/online";
 const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
 export const emailDailyLimit = () => Number(process.env.CLASS_EMAIL_DAILY_LIMIT ?? 200) || 0;
 
-export type TaskInfo = { kind: "lesson" | "writing" | "speaking" | "other"; title: string; what: string; href: string | null; level: string | null };
+export type TaskInfo = { kind: "lesson" | "writing" | "speaking" | "reading" | "listening" | "other"; title: string; what: string; href: string | null; level: string | null };
 
 /** What a class task is (title, a short description for the AI, and where students open it). */
 export async function describeTask(a: { title: string; instructions?: string | null; skill: string; ielts_kind?: string | null; ielts_item?: string | null }): Promise<TaskInfo> {
@@ -35,6 +37,13 @@ export async function describeTask(a: { title: string; instructions?: string | n
       href: ieltsHref("writing", a.ielts_item),
       level: null,
     };
+  }
+  if ((a.ielts_kind === "reading" || a.ielts_kind === "listening") && a.ielts_item) {
+    const t = getTest(a.ielts_kind, a.ielts_item);
+    const what = t
+      ? `A full Academic IELTS ${a.ielts_kind === "reading" ? "Reading test (3 passages, 40 questions, 60 minutes)" : "Listening test (4 parts, 40 questions, played once)"} at ${t.level}: ${t.topics.join(", ")}. The site marks it at once and shows the band, every answer with an explanation${a.ielts_kind === "listening" ? " and the script" : ""}.`
+      : a.title;
+    return { kind: a.ielts_kind, title: t?.title ?? a.title, what, href: ieltsHref(a.ielts_kind, a.ielts_item), level: null };
   }
   if (a.ielts_kind === "speaking" && a.ielts_item) {
     const s = a.ielts_item.startsWith("mock-") ? null : getSet(a.ielts_item);
@@ -62,6 +71,10 @@ export async function draftTaskNote(t: TaskInfo, ctx: { className: string; class
       return `Please study the lesson "${t.title}"${due}. Read the story carefully, learn the key words, then do every exercise: the quiz, the gap fills and the IELTS Reading questions. Press "Check" after each one; your best score is sent to me automatically. Finish with the speaking and writing practice at the end. Good luck!`;
     if (t.kind === "writing")
       return `Please do this IELTS Writing task${due}. First read the question and the plan, then study ONE of the Band 9 answers and its "Language to remember". Close the samples and write your own answer in the box (keep to the word count and the time). The AI examiner marks it and your answer is handed in automatically. Read the feedback and try one more time if you have time.`;
+    if (t.kind === "reading" || t.kind === "listening")
+      return t.kind === "reading"
+        ? `Please do this IELTS Reading test${due}. Find a quiet hour and do it in one go, like the real exam: 60 minutes, three passages, 40 questions. Copy spelling exactly from the passage. When you finish, the site marks it, gives your band and explains every answer; your result comes to me automatically. Then read the explanations for the questions you missed.`
+        : `Please do this IELTS Listening test${due}. Use headphones in a quiet room and play it once only, like the real exam: four parts, 40 questions. Check your spelling at the end. The site marks it, gives your band and shows the script with every answer explained; your result comes to me automatically. Then listen again with the script for the questions you missed.`;
     if (t.kind === "speaking")
       return `Please do this IELTS Speaking practice${due}. Listen to each question, think for a few seconds, then answer aloud: give a direct answer, a reason and an example. Use a quiet room and speak clearly. The AI examiner marks your answers and they are handed in automatically. Afterwards, listen to the Band 9 answers and note two phrases you can use next time.`;
     return `Please complete "${t.title}"${due}. Read the instructions carefully and hand in your work on the task page.`;
@@ -74,7 +87,7 @@ export async function draftTaskNote(t: TaskInfo, ctx: { className: string; class
     user: `Write the instructions a teacher gives with this homework, addressed to the class ("you").
 Class: ${ctx.className} (level ${ctx.classLevel}). Teacher: ${ctx.teacher || "your teacher"}. Deadline: ${ctx.due ?? "none"}.
 The task: ${t.what.slice(0, 1500)}
-How the website works: ${t.kind === "lesson" ? "students press Check on each exercise; their best score goes to the teacher automatically." : t.kind === "other" ? "students hand in their work on the task page." : "the AI examiner marks the answer and it is handed in automatically; students may try again until the teacher marks it."}
+How the website works: ${t.kind === "lesson" ? "students press Check on each exercise; their best score goes to the teacher automatically." : t.kind === "reading" || t.kind === "listening" ? "the site marks the whole test at once, shows the band and explains every answer; the result goes to the teacher automatically. Students may try again until the teacher marks it." : t.kind === "other" ? "students hand in their work on the task page." : "the AI examiner marks the answer and it is handed in automatically; students may try again until the teacher marks it."}
 Write 60–110 words: one friendly opening line, 3–4 clear steps (as short sentences, each on a new line starting with "1.", "2."…), what a good answer includes, and a short encouraging close. Return {"text":""}.`,
     schema: NoteSchema,
     providers,
@@ -160,7 +173,9 @@ export async function draftFeedback(c: FeedbackContext): Promise<{ text: string;
         ? "Next step: read the examiner's corrections, rewrite one paragraph using them, and compare it with the Band 9 sample."
         : c.task.kind === "speaking"
           ? "Next step: listen to the Band 9 answers, note two useful phrases, and record your answer again using them."
-          : c.task.kind === "lesson"
+          : c.task.kind === "reading" || c.task.kind === "listening"
+            ? `Next step: read the explanation for every question you missed${c.task.kind === "listening" ? ", then listen to those parts again with the script" : ""}, and note the question types that cost you marks.`
+            : c.task.kind === "lesson"
             ? "Next step: redo the exercises you got wrong and learn the key words with their example sentences."
             : "Next step: read my comments carefully and try the task again.";
     const timing = !c.timing ? "" : c.timing.includes("(late)") ? "This came in after the deadline, so please plan your time so the next task arrives on time." : c.timing.startsWith("Handed in on time") ? "Thank you for handing it in on time." : "";
@@ -252,5 +267,8 @@ export async function libraryOptions(classLevel: string): Promise<{ value: strin
     { value: `speaking:${mock.id}`, label: `Full mock test (${mock.p1.title} + ${mock.p2.title})`, group: "Mock test" },
     ...PART1.map((s) => ({ value: `speaking:${s.id}`, label: `${s.title}${isNew(s.id)}`, group: "Part 1" })),
     ...PART2.map((s) => ({ value: `speaking:${s.id}`, label: `${s.title}${isNew(s.id)}`, group: "Parts 2 & 3" })),
+    // Reading and Listening test banks (Vu, 18 Dec 2026). Listening only once its recordings exist.
+    ...READING_TESTS.map((t) => ({ value: `reading:${t.id}`, label: `${t.title}: ${t.topics.join(", ")}`, group: `Reading · ${t.level}` })),
+    ...readyListening().map((t) => ({ value: `listening:${t.id}`, label: `${t.title}: ${t.topics.join(", ")}`, group: `Listening · ${t.level}` })),
   ];
 }

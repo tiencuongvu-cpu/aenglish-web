@@ -15,6 +15,8 @@ export type TestResult = {
   transcript?: TranscriptLine[][];
   attemptId?: string | null;
   saved: boolean;
+  /** True when this attempt was handed in to a class task (?task=). */
+  handedIn?: boolean;
 };
 
 /** A finished test as listed in history (from the database or this device). */

@@ -1,4 +1,6 @@
 import { createClient } from "@/lib/supabase/server";
+import ClassCodeCard from "@/components/teacher/ClassCodeCard";
+import { SITE_URL } from "@/lib/story-email-format";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
@@ -191,10 +193,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                 <Link href={`/teacher/classes/${id}/schedule`} className="btn">📅 Timetable &amp; attendance</Link>
               </div>
             </div>
-            <div className="rounded-3xl border border-line bg-ink px-5 py-3 text-paper">
-              <p className="text-xs font-bold text-paper/70">Class code</p>
-              <p className="font-mono text-3xl font-bold tracking-[0.25em] text-lime-300">{cls.join_code}</p>
-            </div>
+            <ClassCodeCard code={cls.join_code} className={cls.name} site={SITE_URL} />
           </div>
           <nav className="mt-6 flex gap-2 overflow-x-auto pb-1" aria-label="Class sections">
             {NAV.map(([href, label]) => (

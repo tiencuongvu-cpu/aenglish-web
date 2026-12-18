@@ -29,7 +29,7 @@ import NextLesson from "@/components/schedule/NextLesson";
 import BadgesCard from "@/components/progress/Badges";
 import WeeklyEmailCard from "@/components/student/WeeklyEmailCard";
 import NoticesCard from "@/components/student/NoticesCard";
-import ParentDetailsForm from "@/components/student/ParentDetailsForm";
+import ParentDetailsForm, { ParentSavedNote } from "@/components/student/ParentDetailsForm";
 import { loadParentState, showPhone } from "@/lib/parent-details";
 import { loadAchievements } from "@/lib/progress/badges";
 import HowToUse from "@/components/HowToUse";
@@ -323,6 +323,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
           </section>
         )}
 
+        <ParentSavedNote />
         {parent.state.required && (
           <section id="parent-details" className="card-pop scroll-mt-24 space-y-4 border-tang-500 bg-tang-100 p-5 sm:p-6" data-parent-required>
             <div>

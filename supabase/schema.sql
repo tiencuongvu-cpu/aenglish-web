@@ -861,7 +861,7 @@ grant select, insert, update, delete on public.ielts_items to authenticated;
 -- 2) A class task can now also be a Library lesson (ielts_kind = 'lesson', ielts_item = the lesson slug).
 alter table public.assignments drop constraint if exists assignments_ielts_kind_check;
 alter table public.assignments add constraint assignments_ielts_kind_check
-  check (ielts_kind is null or ielts_kind in ('writing', 'speaking', 'lesson'));
+  check (ielts_kind is null or ielts_kind in ('writing', 'speaking', 'lesson', 'reading', 'listening'));
 alter table public.assignments drop constraint if exists assignments_ielts_item_check;
 alter table public.assignments add constraint assignments_ielts_item_check
   check (ielts_item is null or char_length(ielts_item) between 1 and 200);

@@ -96,8 +96,10 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
           )}
           {a.ielts_kind && a.ielts_kind !== "lesson" && a.ielts_item && (
             <p className="mt-4 text-sm">
-              IELTS {a.ielts_kind} task: students&apos; answers are marked by the AI examiner and handed in automatically.{" "}
-              <Link className="font-bold underline" href={ieltsHref(a.ielts_kind, a.ielts_item)}>Open the question</Link>
+              {a.ielts_kind === "reading" || a.ielts_kind === "listening"
+                ? `IELTS ${a.ielts_kind === "reading" ? "Reading" : "Listening"} test: the site marks each student's test and hands in the band with every answer.`
+                : `IELTS ${a.ielts_kind} task: students' answers are marked by the AI examiner and handed in automatically.`}{" "}
+              <Link className="font-bold underline" href={ieltsHref(a.ielts_kind, a.ielts_item)}>{a.ielts_kind === "reading" || a.ielts_kind === "listening" ? "Open the test" : "Open the question"}</Link>
             </p>
           )}
         </header>
@@ -136,7 +138,7 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
               )}
               {s.attempt_path && a.ielts_kind !== "lesson" && (
                 <div className="flex flex-wrap items-center gap-2 rounded-2xl bg-lime-100 p-3 text-sm">
-                  <span className="font-semibold">AI band: {s.score ?? "–"}/9 (provisional).</span>
+                  <span className="font-semibold">{a.ielts_kind === "reading" || a.ielts_kind === "listening" ? `Test band: ${s.score ?? "–"}/9 (marked by the site).` : `AI band: ${s.score ?? "–"}/9 (provisional).`}</span>
                   <Link href={s.attempt_path} className="btn-soft">Open the full feedback</Link>
                   {who && <Link href={`/teacher/students/${s.student_id}`} className="btn-soft">Progress &amp; notes</Link>}
                 </div>

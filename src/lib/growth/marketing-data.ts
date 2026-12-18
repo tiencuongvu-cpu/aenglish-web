@@ -1,6 +1,6 @@
 /**
  * Live numbers for Admin > Marketing, read from the tables the website already fills:
- * level_checks (level checks), messages (trial requests, course registrations, teacher enquiries),
+ * level_checks (level checks), messages (trial requests, course registrations),
  * fee_records + fee_payments (new paying students and their fees), profiles (teacher sign-ups and approvals),
  * plus marketing_numbers (what cô An types in each Friday) and the shared admin_tasks (updates 034 + 035).
  * Test accounts are left out everywhere. All months are Vietnam months ("YYYY-MM").
@@ -100,7 +100,7 @@ export async function loadMarketing(
       supabase
         .from("messages")
         .select("topic, created_at")
-        .in("topic", ["trial", "course", "teach"])
+        .in("topic", ["trial", "course"])
         .gte("created_at", startIso)
         .limit(20000),
       supabase
@@ -159,9 +159,9 @@ export async function loadMarketing(
     created_at: string;
   }[]) {
     const mm = monthOf(m.created_at);
+    // Teacher enquiries ("teach") are not counted here: a teacher counts once, when the account is made (below).
     if (m.topic === "trial") bump(mm, "trials");
     else if (m.topic === "course") bump(mm, "registrations");
-    else bump(mm, "teacherSignups");
   }
   for (const t of (teachers.data ?? []) as {
     id: string;

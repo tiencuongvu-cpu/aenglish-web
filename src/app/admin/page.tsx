@@ -13,6 +13,8 @@ import { loadStudyStats } from "@/lib/progress/study";
 import { loadFees } from "@/lib/fees-data";
 import { addToTotals, emptyTotals, receivedInMonth, vnd, vnToday } from "@/lib/fees";
 import { courseOfLevel } from "@/lib/course/catalogue";
+import { EVENT_ICON, plural, loadSchoolEvents } from "@/lib/school-calendar";
+import { addDays } from "@/lib/schedule";
 
 export const metadata = { title: "Overview" };
 
@@ -50,9 +52,11 @@ export default async function AdminHome() {
   const settledOther = new Set(courseList.filter((c) => !c.course && c.course_request === "NONE").map((c) => c.id));
   const coursePicks = courseList.filter((c) => !c.course && c.course_request && c.course_request !== "NONE").length;
   const ids = ((activeIds ?? []) as { id: string }[]).map((r) => r.id);
-  const study = await loadStudyStats(supabase, ids);
+  const [study, weekEvents] = await Promise.all([loadStudyStats(supabase, ids), loadSchoolEvents(supabase, vnToday(), addDays(vnToday(), 6), vnToday())]);
   const studiedWeek = ids.filter((id) => study.get(id)?.weekDays.some(Boolean)).length;
   const today = vnToday();
+  const todayEvents = weekEvents.filter((e) => e.day === today);
+  const weekCount = (l: (typeof weekEvents)[number]["layer"]) => weekEvents.filter((e) => e.layer === l).length;
   const money = emptyTotals();
   for (const b of fees.bills) addToTotals(money, b, fees.payments, today);
   const owedByClass = new Map<string, number>();
@@ -131,6 +135,32 @@ export default async function AdminHome() {
         ) : (
           <p className="text-mute">No registrations, approvals, overdue bills or drafts are waiting.</p>
         )}
+      </section>
+
+      <section className="card space-y-3" data-week-panel>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="h2 text-2xl">🗓️ Today at school</h2>
+          <Link href="/admin/calendar" className="btn-soft">School calendar →</Link>
+        </div>
+        {todayEvents.length ? (
+          <ul className="divide-y divide-line">
+            {todayEvents.slice(0, 8).map((e) => (
+              <li key={e.id} className="flex flex-wrap items-baseline justify-between gap-2 py-2">
+                <Link href={e.href} className={`font-bold hover:underline ${e.warn ? "text-rose-500" : ""}`}>
+                  <span aria-hidden className="mr-1">{EVENT_ICON[e.layer]}</span>
+                  {e.title}
+                </Link>
+                <span className="text-sm text-mute">{e.sub}</span>
+              </li>
+            ))}
+            {todayEvents.length > 8 && <li className="py-2 text-sm text-mute">and {todayEvents.length - 8} more on the calendar.</li>}
+          </ul>
+        ) : (
+          <p className="text-mute">No classes, homework, fees or requests today.</p>
+        )}
+        <p className="text-sm font-semibold text-mute">
+          Next 7 days: {plural(weekCount("classes"), "class session")} · {plural(weekCount("homework"), "homework day")} · {plural(weekCount("fees"), "fee day")} · {plural(weekCount("people"), "request or level check", "requests and level checks")}
+        </p>
       </section>
 
       <section className="grid gap-3 sm:grid-cols-2" data-people-panel>

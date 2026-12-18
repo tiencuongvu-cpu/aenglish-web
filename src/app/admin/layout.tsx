@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import AppHeader from "@/components/AppHeader";
 import AdminNav from "@/components/admin/AdminNav";
 import { requireRole } from "@/lib/auth";
@@ -18,7 +19,9 @@ export default async function AdminLayout({ children }: { children: React.ReactN
     <>
       <AppHeader name={profile.full_name} role="admin" />
       <div className="container-x grid grid-cols-1 gap-6 py-6 sm:py-8 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10">
-        <AdminNav badges={{ posts: drafts ?? 0, messages: msgs ?? 0, people: waiting ?? 0, registrations: regs.error ? 0 : (regs.count ?? 0) }} />
+        <Suspense fallback={null}>
+          <AdminNav badges={{ posts: drafts ?? 0, messages: msgs ?? 0, people: waiting ?? 0, registrations: regs.error ? 0 : (regs.count ?? 0) }} />
+        </Suspense>
         <main className="min-w-0 space-y-8">{children}</main>
       </div>
     </>

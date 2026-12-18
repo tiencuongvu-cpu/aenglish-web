@@ -13,7 +13,7 @@ import {
   type DirFilter,
 } from "@/lib/directory";
 
-export const metadata = { title: "School directory" };
+export const metadata = { title: "Students and teachers" };
 export const dynamic = "force-dynamic";
 
 type Tab = "students" | "teachers" | "parents";
@@ -24,6 +24,11 @@ const TABS: [Tab, string][] = [
 ];
 
 const vnd = (n: number) => `${n.toLocaleString("en-US")}đ`;
+const seen = (iso: string | null) => {
+  if (!iso) return "never signed in";
+  const days = Math.floor((Date.now() - new Date(iso).getTime()) / 86400000);
+  return days <= 0 ? "signed in today" : days === 1 ? "signed in yesterday" : `signed in ${days} days ago`;
+};
 const day = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Ho_Chi_Minh" });
 
 /** cô An's directory of every teacher, student and parent, with a live report and exports (admin only). */
@@ -68,7 +73,7 @@ export default async function Directory({ searchParams }: { searchParams: Promis
       <style>{`@media print { header, nav[aria-label="Admin"], .no-print, [data-print-button] { display: none !important; } body { background: #fff; } .dir-table { font-size: 10px; } .card { box-shadow: none !important; } }`}</style>
       <div>
         <p className="eyebrow">People</p>
-        <h1 className="h1">School directory</h1>
+        <h1 className="h1">Students and teachers list</h1>
         <p className="mt-2 max-w-2xl text-mute">
           Every teacher, student and parent, with contact details, classes, attendance, homework, marks and fees. It is read from the live records each time you open it, so it is always up to date, and it is part of the daily backup. Only you can see it.
         </p>
@@ -78,8 +83,8 @@ export default async function Directory({ searchParams }: { searchParams: Promis
       <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         <Stat n={counts.inClass} label="students in classes" />
         <Stat n={counts.free} label="free learners" />
-        <Stat n={counts.waitingStudents} label="students waiting" href="/admin/people?role=student" />
-        <Stat n={counts.teachers} label="teachers" sub={counts.waitingTeachers ? `${counts.waitingTeachers} waiting` : undefined} />
+        <Stat n={counts.waitingStudents} label="students waiting" href="/admin/people#waiting-students" />
+        <Stat n={counts.teachers} label="teachers" sub={counts.waitingTeachers ? `${counts.waitingTeachers} waiting` : undefined} href="/admin/teachers" />
         <Stat n={counts.parents} label="parents on file" />
         <Stat n={under18NoParent} label="under 18, parent details missing" warn={under18NoParent > 0} />
         <Stat n={noBirth} label="in a class, no date of birth" warn={noBirth > 0} />
@@ -176,6 +181,7 @@ export default async function Directory({ searchParams }: { searchParams: Promis
                     <div className="text-xs text-mute">
                       {STATUS_LABEL[s.status] ?? s.status}{s.age != null ? ` · age ${s.age}` : ""} · joined {day(s.joined)}
                     </div>
+                    <div className="text-xs text-mute">{seen(s.lastActive)}</div>
                   </td>
                   <td className="p-3">
                     {s.classes.length ? s.classes.map((c) => (
@@ -233,6 +239,7 @@ export default async function Directory({ searchParams }: { searchParams: Promis
                 <th className="p-3">Classes, role and pay %</th>
                 <th className="p-3">Students</th>
                 <th className="p-3">Sessions taught</th>
+                <th className="p-3">Pay still to give</th>
               </tr>
             </thead>
             <tbody>
@@ -243,6 +250,7 @@ export default async function Directory({ searchParams }: { searchParams: Promis
                     {t.role === "admin" && <span className="badge ml-1 bg-butter-300">School owner</span>}
                     <div className="text-xs text-mute">{t.email || "No email"}</div>
                     <div className="text-xs text-mute">{STATUS_LABEL[t.status] ?? t.status} · joined {day(t.joined)}</div>
+                    <div className="text-xs text-mute">{seen(t.lastActive)}</div>
                   </td>
                   <td className="p-3">
                     {t.classes.length ? t.classes.map((c) => (
@@ -253,6 +261,7 @@ export default async function Directory({ searchParams }: { searchParams: Promis
                   </td>
                   <td className="p-3 font-semibold">{t.students}</td>
                   <td className="p-3 font-semibold">{t.sessionsTaught}</td>
+                  <td className="p-3 font-semibold">{t.payDue ? <Link href="/admin/fees" className="hover:underline">{vnd(t.payDue)}</Link> : "–"}</td>
                 </tr>
               ))}
             </tbody>

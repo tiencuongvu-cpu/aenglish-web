@@ -8,9 +8,12 @@
 import { revalidatePath } from "next/cache";
 import { readCourseChoice } from "@/lib/class-course";
 import { courseOfLevel } from "@/lib/course/catalogue";
-import { createClient } from "@/lib/supabase/server";
+import { randomBytes } from "node:crypto";
+import { DEMO } from "@/lib/demo/mode";
+import { inviteTeacherEmail, mailReady, SITE } from "@/lib/mail";
+import { createAdminClient, createClient } from "@/lib/supabase/server";
 
-type Result = { ok?: string; error?: string } | undefined;
+type Result = { ok?: string; error?: string; id?: string } | undefined;
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
@@ -103,4 +106,52 @@ export async function setCanCreateClasses(teacherId: string, on: boolean) {
   if (!UUID.test(teacherId)) return;
   await supabase.from("profiles").update({ can_create_classes: on }).eq("id", teacherId).eq("role", "teacher");
   refresh();
+}
+
+/**
+ * The admin adds a teacher directly (Vu, 18 Dec 2026): the account is made already approved and the
+ * teacher gets an email with a one-hour link to choose a password. An email that already has an
+ * account is not touched: the admin changes that person's role on their People page instead.
+ */
+export async function addTeacher(_prev: Result, formData: FormData): Promise<Result> {
+  await adminCtx();
+  const full_name = str(formData, "full_name").slice(0, 120);
+  const email = str(formData, "email").toLowerCase().slice(0, 254);
+  if (!full_name) return { error: "Type the teacher's full name." };
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return { error: "Type a real email address for the teacher." };
+  if (DEMO) return { ok: `Demo mode: ${full_name} would get a teacher account and an email to choose a password.` };
+
+  const admin = createAdminClient();
+  const { data: existing } = await admin.rpc("auth_user_id_by_email", { e: email });
+  if (existing) {
+    return { error: "This email already has an Aenglish account. Open that person in People and change the role to Teacher.", id: String(existing) };
+  }
+  // A long random password nobody knows; the teacher chooses their own from the email link.
+  const { data: made, error } = await admin.auth.admin.createUser({
+    email,
+    password: randomBytes(24).toString("base64url"),
+    email_confirm: true,
+    user_metadata: { full_name, role: "teacher", added_by_admin: true },
+  });
+  if (error || !made?.user) return { error: `The account could not be made: ${error?.message ?? "unknown error"}` };
+  const id = made.user.id;
+  // The sign-up trigger makes the profile as a waiting teacher; the admin added them, so they start approved.
+  await admin.from("profiles").update({ role: "teacher", status: "active", full_name }).eq("id", id);
+
+  let sent = false;
+  if (mailReady()) {
+    const { data: link } = await admin.auth.admin.generateLink({ type: "recovery", email });
+    const token = link?.properties?.hashed_token;
+    if (token) {
+      const url = `${SITE}/auth/confirm?token_hash=${encodeURIComponent(token)}&type=recovery`;
+      sent = (await inviteTeacherEmail({ full_name, email, link: url })).sent;
+    }
+  }
+  refresh();
+  return {
+    ok: sent
+      ? `${full_name} is now a teacher. We emailed ${email} a link to choose a password. Next, give them a class on the Classes page.`
+      : `${full_name} is now a teacher, but the email could not be sent. Tell them to open aenglish.online/forgot, type ${email} and choose a password. Next, give them a class on the Classes page.`,
+    id,
+  };
 }

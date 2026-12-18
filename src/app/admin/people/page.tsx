@@ -32,23 +32,29 @@ export default async function People({ searchParams }: { searchParams: Promise<{
   let query = supabase.from("profiles").select("id, full_name, username, role, status, created_at, is_test").order("created_at", { ascending: false }).limit(500);
   if (role) query = query.eq("role", role);
   if (q.trim()) query = query.ilike("full_name", `%${q.trim().replace(/[%,()]/g, " ")}%`);
-  const [{ data }, { data: members }] = await Promise.all([query, supabase.from("class_members").select("student_id, classes(name)")]);
+  const [{ data }, { data: members }, { data: waitingRows }] = await Promise.all([
+    query,
+    supabase.from("class_members").select("student_id, classes(name)"),
+    // Waiting people are read on their own, so a filter or search below never hides them.
+    supabase.from("profiles").select("id, full_name, username, role, status, created_at, is_test, bio").eq("status", "pending").in("role", ["student", "teacher"]).order("created_at", { ascending: false }),
+  ]);
   const people = (data ?? []) as Person[];
   const classesOf = new Map<string, string[]>();
   for (const m of (members ?? []) as unknown as { student_id: string; classes: { name: string } | null }[]) {
     if (m.classes) classesOf.set(m.student_id, [...(classesOf.get(m.student_id) ?? []), m.classes.name]);
   }
-  const pending = people.filter((p) => p.role === "teacher" && p.status === "pending");
+  const waitingAll = (waitingRows ?? []) as (Person & { bio?: string | null })[];
+  const pending = waitingAll.filter((p) => p.role === "teacher");
   const withCv = pending.length ? await cvOwners(pending.map((t) => t.id)) : new Set<string>();
-  const waitingStudents = people.filter((p) => p.role === "student" && p.status === "pending");
+  const waitingStudents = waitingAll.filter((p) => p.role === "student");
   // For waiting students, together: class choices, level checks taken while waiting (they help to pick the right class) and emails.
-  const [classOptions, levelOf, emailPairs] = waitingStudents.length
+  const [classOptions, levelOf, emailPairs] = waitingAll.length
     ? await Promise.all([
         loadClassOptions(supabase),
         latestPlacements(supabase, waitingStudents.map((p) => p.id)),
         (async () => {
           const admin = createAdminClient();
-          return Promise.all(waitingStudents.map(async (p) => [p.id, (await admin.auth.admin.getUserById(p.id)).data?.user?.email ?? ""] as [string, string]));
+          return Promise.all([...waitingStudents, ...pending].map(async (p) => [p.id, (await admin.auth.admin.getUserById(p.id)).data?.user?.email ?? ""] as [string, string]));
         })(),
       ])
     : [[], new Map<string, PlacementRow>(), []];
@@ -58,11 +64,18 @@ export default async function People({ searchParams }: { searchParams: Promise<{
     <>
       <div>
         <p className="eyebrow">People</p>
-        <h1 className="h1 mt-2">Students, teachers and admins</h1>
+        <h1 className="h1 mt-2">Waiting for approval, and every account</h1>
         <p className="mt-2 max-w-2xl text-mute">Click a name to change it, change someone&apos;s role, set a new password or delete the account. Teachers add students to their classes from <Link href="/teacher" className="font-bold text-brand-700 underline">My classes</Link>.</p>
       </div>
 
       <TestAccountsCard exists={people.some((p) => p.is_test)} />
+
+      {waitingAll.length === 0 && (
+        <section id="waiting-students" className="card space-y-1" data-nobody-waiting>
+          <h2 className="h2 text-2xl">Nobody is waiting for approval</h2>
+          <p className="text-sm text-mute">New students sign up at aenglish.online/join and new teachers apply at aenglish.online/teach. They appear here, and you get an email. You can also <Link href="/admin/teachers#add-teacher" className="font-bold text-brand-700 underline">add a teacher yourself</Link>.</p>
+        </section>
+      )}
 
       {waitingStudents.length > 0 && (
         <section id="waiting-students" className="card-pop space-y-3">
@@ -86,18 +99,25 @@ export default async function People({ searchParams }: { searchParams: Promise<{
       )}
 
       {pending.length > 0 && (
-        <section className="card-pop space-y-3">
-          <h2 className="h2 text-2xl">Teachers waiting for approval</h2>
+        <section id="waiting-teachers" className="card-pop space-y-3">
+          <div>
+            <h2 className="h2 text-2xl">Teachers waiting for approval</h2>
+            <p className="mt-1 text-sm text-mute">They applied at aenglish.online/teach. Read what they wrote and their CV, then approve or decline: they get an email either way. After you approve, give them a class on the Classes page.</p>
+          </div>
           {pending.map((t) => (
             <div key={t.id} className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-paper p-3">
-              <span className="flex flex-wrap items-center gap-2">
-                <Link href={`/admin/people/${t.id}`} className="font-bold hover:underline">{t.full_name}</Link>
-                {withCv.has(t.id) ? (
-                  <a href={`/admin/people/${t.id}/cv`} className="chip bg-lilac-300">CV</a>
-                ) : (
-                  <span className="text-xs text-mute">no CV</span>
-                )}
-              </span>
+              <div className="min-w-0 flex-1">
+                <span className="flex flex-wrap items-center gap-2">
+                  <Link href={`/admin/people/${t.id}`} className="font-bold hover:underline">{t.full_name || "(no name)"}</Link>
+                  {withCv.has(t.id) ? (
+                    <a href={`/admin/people/${t.id}/cv`} className="chip bg-lilac-300">CV</a>
+                  ) : (
+                    <span className="text-xs text-mute">no CV</span>
+                  )}
+                </span>
+                <p className="text-xs text-mute">{emails.get(t.id) || "no email"} · applied {relTime(t.created_at)}</p>
+                {t.bio && <p className="mt-1 line-clamp-3 text-sm">{t.bio}</p>}
+              </div>
               <div className="flex gap-2">
                 <ActionForm action={setTeacherStatus.bind(null, t.id, "active")}><button className="btn btn-lime min-h-9 px-4">Approve</button></ActionForm>
                 <ActionForm action={setTeacherStatus.bind(null, t.id, "rejected")}><button className="btn-soft">Decline</button></ActionForm>

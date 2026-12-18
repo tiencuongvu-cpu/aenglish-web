@@ -6,6 +6,9 @@ import { schoolReport } from "@/lib/school-report";
 import { setTeacherStatus } from "../actions";
 import { setCanCreateClasses } from "../teacher-actions";
 import ActionForm from "@/components/ActionForm";
+import AddTeacherForm from "@/components/admin/AddTeacherForm";
+import { loadDirectory } from "@/lib/directory";
+import { vnd } from "@/lib/fees";
 
 export const metadata = { title: "Teachers" };
 
@@ -18,7 +21,14 @@ const STATUS: Record<string, [string, string]> = {
 /** The admin's teacher management: who teaches what, how much they set and mark, and what they may do. */
 export default async function TeachersPage() {
   const { supabase, profile } = await requireRole("admin");
-  const { teachers } = await schoolReport(supabase);
+  const [{ teachers }, dir] = await Promise.all([schoolReport(supabase), loadDirectory(supabase)]);
+  const extra = new Map(dir.teachers.map((t) => [t.id, t]));
+  const waiting = teachers.filter((t) => t.status === "pending").length;
+  const seen = (iso: string | null | undefined) => {
+    if (!iso) return "Never signed in";
+    const days = Math.floor((Date.now() - new Date(iso).getTime()) / 86400000);
+    return days <= 0 ? "Signed in today" : days === 1 ? "Signed in yesterday" : `Signed in ${days} days ago`;
+  };
 
   return (
     <>
@@ -30,9 +40,17 @@ export default async function TeachersPage() {
         </div>
         <div className="flex flex-wrap gap-2">
           <Link href="/admin/classes#new-class" className="btn">+ Open a class for a teacher</Link>
+          <a href="#add-teacher" className="btn-ghost">+ Add a teacher</a>
+          <Link href="/admin/directory?tab=teachers" className="btn-ghost">⬇ List and Excel</Link>
           <Link href="/admin/report" className="btn-ghost">📋 Report on all classes</Link>
         </div>
       </div>
+
+      {waiting > 0 && (
+        <Link href="/admin/people#waiting-teachers" className="card-pop block bg-butter-100 font-bold hover:opacity-90">
+          ⏳ {waiting} teacher {waiting === 1 ? "application is" : "applications are"} waiting for your approval: open them →
+        </Link>
+      )}
 
       <div className="space-y-4">
         {teachers.map((t) => {
@@ -52,12 +70,15 @@ export default async function TeachersPage() {
                 </div>
                 <Link href={`/admin/people/${t.id}`} className="btn-soft">Profile</Link>
               </div>
-              <dl className="grid grid-cols-2 gap-2 text-sm sm:grid-cols-4">
+              <p className="text-xs text-mute">{extra.get(t.id)?.email || "no email"} · {seen(extra.get(t.id)?.lastActive)}</p>
+              <dl className="grid grid-cols-2 gap-2 text-sm sm:grid-cols-3 lg:grid-cols-6">
                 {[
                   ["Students", t.students],
+                  ["Sessions taught", extra.get(t.id)?.sessionsTaught ?? 0],
                   ["Tasks set (30 days)", t.tasks30],
                   ["Marked (30 days)", t.marked30],
                   ["Waiting for marking", t.toMark],
+                  ["Pay still to give", extra.get(t.id)?.payDue ? vnd(extra.get(t.id)!.payDue) : "–"],
                 ].map(([k, v]) => (
                   <div key={k as string} className="rounded-2xl bg-paper p-2.5">
                     <dt className="text-xs font-bold text-mute">{k}</dt>
@@ -103,8 +124,10 @@ export default async function TeachersPage() {
             </section>
           );
         })}
-        {!teachers.length && <p className="card text-center text-mute">No teachers yet.</p>}
+        {!teachers.length && <p className="card text-center text-mute">No teachers yet. Add one below, or share aenglish.online/teach so teachers can apply.</p>}
       </div>
+
+      <AddTeacherForm />
     </>
   );
 }

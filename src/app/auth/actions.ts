@@ -79,12 +79,22 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
     if (error.message.toLowerCase().includes("registered")) return { error: "This email already has an account. Please sign in." };
     return { error: `We couldn't create your account: ${error.message}` };
   }
-  // New students wait for the teacher: email her a request (skipped if the email already had an account).
-  if (role === "student" && data.user && (data.user.identities?.length ?? 0) > 0) {
+  // Supabase answers a sign-up with an email that already has an account with a user that has no identities
+  // and no error (so nobody can test which emails exist). Say so plainly instead of "check your email".
+  if (data.user && (data.user.identities?.length ?? 0) === 0) {
+    return {
+      error:
+        role === "teacher"
+          ? "This email already has an Aenglish account, so no new application was made. To apply as a teacher, use a different email, or sign in and ask the admin to make your account a teacher."
+          : "This email already has an Aenglish account. Please sign in, or use Forgot password if you can't remember it.",
+    };
+  }
+  // New students wait for the teacher: email her a request.
+  if (role === "student" && data.user) {
     await notifyNewStudent({ id: data.user.id, full_name, email });
   }
   // New teachers: save the CV (private, admin only) and tell the admin.
-  if (role === "teacher" && data.user && (data.user.identities?.length ?? 0) > 0) {
+  if (role === "teacher" && data.user) {
     const saved = cv ? await saveCv(data.user.id, cv) : false;
     await notifyNewTeacher({ id: data.user.id, full_name, email, cv: saved });
   }

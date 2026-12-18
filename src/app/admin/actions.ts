@@ -7,7 +7,7 @@ import { PIG_TAG, POSTS_TAG, SETTINGS_TAG } from "@/lib/content/cache";
 import { redirect } from "next/navigation";
 import { contactEmailFor } from "@/lib/contact-email";
 import { DEFAULT_SETTINGS, SETTING_KEYS, type Settings } from "@/lib/content/settings";
-import { notifyStudentDecision } from "@/lib/mail";
+import { notifyStudentDecision, notifyTeacherDecision } from "@/lib/mail";
 import { NEW_PEN } from "@/lib/pig/engine";
 import { slugify } from "@/lib/posts";
 import { fmtVnShort, publishFields } from "@/lib/schedule";
@@ -42,7 +42,12 @@ function refreshSite() {
 
 export async function setTeacherStatus(teacherId: string, status: "active" | "rejected" | "pending") {
   const supabase = await adminClient();
+  const { data: before } = await supabase.from("profiles").select("full_name, status").eq("id", teacherId).eq("role", "teacher").maybeSingle();
   await supabase.from("profiles").update({ status }).eq("id", teacherId).eq("role", "teacher");
+  // Tell an applicant the decision (only when it changes from waiting, so re-pressing sends nothing).
+  if (before && before.status === "pending" && status !== "pending") {
+    await notifyTeacherDecision({ full_name: String(before.full_name ?? ""), email: await emailOf(teacherId) }, status === "active");
+  }
   revalidatePath("/admin", "layout");
 }
 

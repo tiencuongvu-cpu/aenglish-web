@@ -7,8 +7,8 @@
 import { formView, ratingSummary } from "@/lib/assessment-entries";
 import { createAdminClient, type createClient } from "@/lib/supabase/server";
 import { courseOfLevel } from "@/lib/course/catalogue";
-import { billState, owed, vnToday, type Bill, type Payment } from "@/lib/fees";
-import { loadFees } from "@/lib/fees-data";
+import { billState, owed, teacherPay, vnToday, type Bill, type ClassPay, type Payment, type Payout } from "@/lib/fees";
+import { loadFees, loadPaySplits } from "@/lib/fees-data";
 
 type Supa = Awaited<ReturnType<typeof createClient>>;
 
@@ -31,6 +31,7 @@ export type DirStudent = {
   lastMark: { title: string; score: number | null; max: number | null; at: string } | null;
   lastAssessment: { title: string; summary: string; at: string } | null; // the teacher's latest form (migration 032)
   fees: { owed: number; overdue: number; paid: number };
+  lastActive: string | null; // last sign-in
   isTest: boolean;
 };
 
@@ -44,6 +45,8 @@ export type DirTeacher = {
   classes: DirClass[];
   sessionsTaught: number;
   students: number;
+  payDue: number; // earned from fees received, minus pay already given (needs update 020)
+  lastActive: string | null;
   isTest: boolean;
 };
 
@@ -65,15 +68,15 @@ const ageOf = (birth: string | null, today = vnToday()) => {
 
 export const courseName = (code: string | null | undefined) => (code ? courseOfLevel(code)?.name ?? code : "No course");
 
-/** Every sign-in email, by user id (the admin client; server only). */
-async function signInEmails(): Promise<Map<string, string>> {
-  const out = new Map<string, string>();
+/** Every sign-in email and last sign-in, by user id (the admin client; server only). */
+async function signInEmails(): Promise<Map<string, { email: string; last: string | null }>> {
+  const out = new Map<string, { email: string; last: string | null }>();
   try {
     const admin = createAdminClient();
     for (let page = 1; page <= 20; page++) {
       const { data, error } = await admin.auth.admin.listUsers({ page, perPage: 1000 });
       if (error || !data?.users?.length) break;
-      for (const u of data.users) if (u.email) out.set(u.id, u.email);
+      for (const u of data.users) out.set(u.id, { email: u.email ?? "", last: u.last_sign_in_at ?? null });
       if (data.users.length < 1000) break;
     }
   } catch {
@@ -91,9 +94,9 @@ type Prof = {
 export async function loadDirectory(supabase: Supa): Promise<Directory> {
   const today = vnToday();
   const nowIso = new Date().toISOString();
-  const [profs, cls, members, team, sessions, attendance, assignments, subs, fees, emails, assessed] = await Promise.all([
+  const [profs, cls, members, team, sessions, attendance, assignments, subs, fees, emails, assessed, splits, payoutRes] = await Promise.all([
     supabase.from("profiles").select("id, full_name, username, role, status, created_at, contact_email, parent_email, parent_name, parent_phone, birth_date, is_test").order("full_name").limit(5000),
-    supabase.from("classes").select("id, name, course, teacher_id").order("name"),
+    supabase.from("classes").select("*").order("name"),
     supabase.from("class_members").select("class_id, student_id, joined_at").limit(20000),
     supabase.from("class_teachers").select("*"),
     supabase.from("class_sessions").select("id, class_id, starts_at").lte("starts_at", nowIso).limit(20000),
@@ -103,6 +106,8 @@ export async function loadDirectory(supabase: Supa): Promise<Directory> {
     loadFees(supabase),
     signInEmails(),
     supabase.from("assessment_entries").select("student_id, form_id, ratings, updated_at").order("updated_at", { ascending: false }).limit(20000),
+    loadPaySplits(supabase),
+    supabase.from("teacher_payouts").select("id, teacher_id, month, amount, paid_on, method, note"),
   ]);
   // Newest assessment form per student; empty until migration 032 has run.
   const lastForm = new Map<string, { title: string; summary: string; at: string }>();
@@ -113,7 +118,7 @@ export async function loadDirectory(supabase: Supa): Promise<Directory> {
   }
 
   const people = (profs.data ?? []) as Prof[];
-  const classes = (cls.data ?? []) as { id: string; name: string; course: string | null; teacher_id: string | null }[];
+  const classes = (cls.data ?? []) as { id: string; name: string; course: string | null; teacher_id: string | null; teacher_share?: number | null }[];
   const classById = new Map(classes.map((c) => [c.id, c]));
 
   // Students per class and classes per student.
@@ -177,7 +182,16 @@ export async function loadDirectory(supabase: Supa): Promise<Directory> {
     feeOf.set(b.student_id, f);
   }
 
-  const email = (p: Prof) => p.contact_email || emails.get(p.id) || "";
+  const email = (p: Prof) => p.contact_email || emails.get(p.id)?.email || "";
+  const lastActive = (p: Prof) => emails.get(p.id)?.last ?? null;
+  // Teacher pay still to give: the same sums as Fees > Teacher pay, added up over all months.
+  const payDue = new Map<string, number>();
+  if (!payoutRes.error) {
+    const payMap = new Map<string, ClassPay>(classes.map((c) => [c.id, { teacherId: c.teacher_id, share: c.teacher_share ?? null, split: splits.get(c.id) }]));
+    for (const r of teacherPay(fees.bills as Bill[], fees.payments as Payment[], payMap, (payoutRes.data ?? []) as Payout[])) {
+      payDue.set(r.teacherId, (payDue.get(r.teacherId) ?? 0) + r.owed);
+    }
+  }
   const students: DirStudent[] = [];
   const teachers: DirTeacher[] = [];
   for (const p of people) {
@@ -213,6 +227,7 @@ export async function loadDirectory(supabase: Supa): Promise<Directory> {
         lastMark: last && la ? { title: la.title, score: last.score, max: la.max_score, at: String(last.graded_at) } : null,
         lastAssessment: lastForm.get(p.id) ?? null,
         fees: feeOf.get(p.id) ?? { owed: 0, overdue: 0, paid: 0 },
+        lastActive: lastActive(p),
         isTest: !!p.is_test,
       });
     } else {
@@ -227,6 +242,8 @@ export async function loadDirectory(supabase: Supa): Promise<Directory> {
         classes: tc,
         sessionsTaught: tc.reduce((s, c) => s + (pastSessions.get(c.id) ?? 0), 0),
         students: new Set(tc.flatMap((c) => membersOf.get(c.id) ?? [])).size,
+        payDue: payDue.get(p.id) ?? 0,
+        lastActive: lastActive(p),
         isTest: !!p.is_test,
       });
     }
@@ -308,7 +325,7 @@ const day = (iso: string) => iso.slice(0, 10);
 
 export function studentsCsv(list: DirStudent[]) {
   return csv([
-    ["Name", "Username", "Email", "Status", "Joined", "Age", "Classes", "Courses", "Parent name", "Parent email", "Parent mobile", "Attendance %", "Sessions marked", "Absent", "Homework set", "Homework done", "Average mark %", "Latest mark", "Latest assessment", "Fees owed (VND)", "Overdue (VND)", "Paid (VND)"],
+    ["Name", "Username", "Email", "Status", "Joined", "Age", "Classes", "Courses", "Parent name", "Parent email", "Parent mobile", "Attendance %", "Sessions marked", "Absent", "Homework set", "Homework done", "Average mark %", "Latest mark", "Latest assessment", "Fees owed (VND)", "Overdue (VND)", "Paid (VND)", "Last signed in"],
     ...list.map((s) => [
       s.name, s.username ?? "", s.email, STATUS_LABEL[s.status] ?? s.status, day(s.joined), s.age ?? "",
       s.classes.map((c) => c.name).join("; "), [...new Set(s.classes.map((c) => courseName(c.course)))].join("; "),
@@ -317,19 +334,19 @@ export function studentsCsv(list: DirStudent[]) {
       s.homework.set, s.homework.done, s.homework.avg ?? "",
       s.lastMark ? `${s.lastMark.title}: ${s.lastMark.score ?? ""}/${s.lastMark.max ?? ""}` : "",
       s.lastAssessment ? `${s.lastAssessment.title} (${day(s.lastAssessment.at)}): ${s.lastAssessment.summary}` : "",
-      s.fees.owed, s.fees.overdue, s.fees.paid,
+      s.fees.owed, s.fees.overdue, s.fees.paid, s.lastActive ? day(s.lastActive) : "never",
     ]),
   ]);
 }
 
 export function teachersCsv(list: DirTeacher[]) {
   return csv([
-    ["Name", "Email", "Account", "Status", "Joined", "Classes (role, pay %)", "Courses", "Students", "Sessions taught"],
+    ["Name", "Email", "Account", "Status", "Joined", "Classes (role, pay %)", "Courses", "Students", "Sessions taught", "Pay still to give (VND)", "Last signed in"],
     ...list.map((t) => [
       t.name, t.email, t.role === "admin" ? "Admin and teacher" : "Teacher", STATUS_LABEL[t.status] ?? t.status, day(t.joined),
       t.classes.map((c) => `${c.name} (${c.role}${c.share != null ? `, ${c.share}%` : ""})`).join("; "),
       [...new Set(t.classes.map((c) => courseName(c.course)))].join("; "),
-      t.students, t.sessionsTaught,
+      t.students, t.sessionsTaught, t.payDue, t.lastActive ? day(t.lastActive) : "never",
     ]),
   ]);
 }

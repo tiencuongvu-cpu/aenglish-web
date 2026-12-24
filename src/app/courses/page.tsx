@@ -53,7 +53,7 @@ export default async function CoursesPage() {
                 <p className="eyebrow">{pricing.offer.name} · until {offerLabel(pricing)}</p>
                 <h2 className="h1 mt-2">{pricing.offer.pct}% off every course when you register by {offerLabel(pricing)}</h2>
                 <p className="mt-3 text-ink-2">
-                  Core English and Grade 10 Entrance English: <b>{vnd(offerPrice(pricing.core, pricing))}</b> instead of {vnd(pricing.core)}. Academic IELTS: <b>{vnd(offerPrice(pricing.ielts, pricing))}</b> instead of {vnd(pricing.ielts)}. Active learners can take up to {pricing.pointsMax}% more off with Aenglish points, earned by finishing lessons and tests and by doing well in them.
+                  Core English: <b>{vnd(offerPrice(pricing.core, pricing))}</b> instead of {vnd(pricing.core)}. Academic IELTS: <b>{vnd(offerPrice(pricing.ielts, pricing))}</b> instead of {vnd(pricing.ielts)}. Grade 10 Entrance English: <b>{vnd(offerPrice(pricing.exam10, pricing))}</b> instead of {vnd(pricing.exam10)}. Active learners can take up to {pricing.pointsMax}% more off with Aenglish points, earned by finishing lessons and tests and by doing well in them.
                 </p>
               </div>
               <div className="flex flex-wrap gap-3 md:justify-end">

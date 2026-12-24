@@ -18,7 +18,7 @@ import { ALL_SPEAKING_SAMPLES } from "./speaking-set";
 import { WRITING_SAMPLES } from "./writing-set";
 
 /** Change this whenever the examiner instructions change: the next deploy then re-checks itself. */
-export const CALIBRATION_VERSION = "2026-12-24-v10-standard";
+export const CALIBRATION_VERSION = "2026-12-24-v11-examiner-review";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, process.env.CALIBRATION_FAST === "1" ? Math.min(ms, 50) : ms));
 const round = (n: number) => Math.round(n * 2) / 2;

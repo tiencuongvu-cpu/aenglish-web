@@ -20,8 +20,11 @@ const { SPEAK_CRITERIA, speakBand } = (await jiti.import("../src/lib/speaking/ty
 
 type Row = { run: string; kind: "writing" | "speaking"; sample: string; marks: { model: string; bands: Record<string, number>; errors?: { gra: number; lex: number } }[] };
 const rows = JSON.parse(fs.readFileSync(path.join(__dirname, "fixtures/ai-marking-replay.json"), "utf8")) as Row[];
-const writing = new Map(resolvedWriting().map((w) => [w.id, w]));
-const speaking = new Map(resolvedSpeaking().map((s) => [s.id, s]));
+// Calibration answers rewritten after these marks were stored (24 Dec 2026, examiner review): their old
+// marks belong to the old texts, so they are left out of the replay; the live calibration measures them.
+const REVISED = new Set(["w2-band8", "w1-band8", "w1-band7", "s-band6", "s-band8"]);
+const writing = new Map(resolvedWriting().filter((w) => !REVISED.has(w.id)).map((w) => [w.id, w]));
+const speaking = new Map(resolvedSpeaking().filter((s) => !REVISED.has(s.id)).map((s) => [s.id, s]));
 
 type Stat = { n: number; exact: number; half: number; abs: number; bias: number; crit: number; critN: number; zero: number };
 const blank = (): Stat => ({ n: 0, exact: 0, half: 0, abs: 0, bias: 0, crit: 0, critN: 0, zero: 0 });
@@ -82,7 +85,7 @@ if (now.misses.length) console.log(`A band or more out (${now.misses.length}):\n
 
 const problems: string[] = [];
 const ok = (cond: boolean, msg: string) => cond || problems.push(msg);
-ok(now.writing.n >= 40 && now.speaking.n >= 20, "too few stored marks were replayed (missing calibration answers?)");
+ok(now.writing.n >= 40 && now.speaking.n >= 15, "too few stored marks were replayed (missing calibration answers?)");
 ok(now.writing.zero === 0 && now.speaking.zero === 0, "a real attempt was given Band 0");
 ok(now.writing.half / now.writing.n >= 0.8, "Writing: under 80% of answers within half a band");
 ok(now.speaking.half / now.speaking.n >= 0.8, "Speaking: under 80% of answers within half a band");

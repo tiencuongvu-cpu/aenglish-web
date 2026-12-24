@@ -1,6 +1,6 @@
 import Link from "next/link";
 import CalibrationButton from "@/components/admin/CalibrationButton";
-import { SPEAKING_SAMPLES } from "@/lib/calibration/speaking-set";
+import { ALL_SPEAKING_SAMPLES as SPEAKING_SAMPLES } from "@/lib/calibration/speaking-set";
 import { WRITING_SAMPLES } from "@/lib/calibration/writing-set";
 import type { Summary } from "@/lib/calibration/run";
 import { requireRole } from "@/lib/auth";

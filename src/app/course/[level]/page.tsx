@@ -12,6 +12,7 @@ import { coreBookHref } from "@/lib/book/web";
 import { PASS_PCT } from "@/lib/course/certificate";
 import CourseRoadmap from "@/components/course/CourseRoadmap";
 import { courseRoadmap } from "@/lib/course/roadmap";
+import WhatsNewCard from "@/components/WhatsNewCard";
 
 // No dynamicParams = false: with it, saving site text (revalidatePath of the layout) made these pages 404 until the next deploy. Unknown slugs still get notFound() below.
 export const generateStaticParams = () => ALL_LEVELS.map((l) => ({ level: l.toLowerCase() }));
@@ -82,6 +83,9 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
             </div>
           </div>
         </header>
+        <div className="container-x pt-12">
+          <WhatsNewCard level={lv} />
+        </div>
         {map && (
           <div className="container-x pt-12">
             <CourseRoadmap map={map} accent={courseColor(course).solid} pass={PASS_PCT} />

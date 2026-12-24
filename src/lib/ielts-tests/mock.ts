@@ -25,9 +25,9 @@ export const MOCK_TESTS: MockTest[] = [
   { id: "mock-18", title: "Mock Test 18", listening: "listening-18", reading: "reading-18", writing1: "t1-line-04", writing2: "t2-advantages-04", speaking: "mock-p1-school-days--p2-learned-outside-school" },
   { id: "mock-19", title: "Mock Test 19", listening: "listening-19", reading: "reading-19", writing1: "t1-bar-04", writing2: "t2-problem-04", speaking: "mock-p1-films-tv--p2-film" },
   { id: "mock-20", title: "Mock Test 20", listening: "listening-20", reading: "reading-20", writing1: "t1-pie-04", writing2: "t2-opinion-06", speaking: "mock-p1-neighbours--p2-neighbourhood-change" },
-  // Mock Tests 21–35 use the remaining tests (Listening 22 and Reading 26 stay out: they are the IELTS level check).
+  // Mock Tests 21–35 use the remaining tests. Listening 22 and Reading 26 stay out (the IELTS level check uses them), and so does Reading 22 (same topic as Reading 5, in Mock Test 5).
   { id: "mock-21", title: "Mock Test 21", listening: "listening-21", reading: "reading-21", writing1: "t1-line-05", writing2: "t2-opinion-07", speaking: "mock-p1-art--p2-building" },
-  { id: "mock-22", title: "Mock Test 22", listening: "listening-23", reading: "reading-22", writing1: "t1-bar-05", writing2: "t2-discussion-05", speaking: "mock-p1-birthdays--p2-celebration" },
+  { id: "mock-22", title: "Mock Test 22", listening: "listening-23", reading: "reading-37", writing1: "t1-bar-05", writing2: "t2-discussion-05", speaking: "mock-p1-birthdays--p2-celebration" },
   { id: "mock-23", title: "Mock Test 23", listening: "listening-24", reading: "reading-23", writing1: "t1-pie-05", writing2: "t2-advantages-05", speaking: "mock-p1-bicycles--p2-outdoor-first" },
   { id: "mock-24", title: "Mock Test 24", listening: "listening-25", reading: "reading-24", writing1: "t1-process-03", writing2: "t2-problem-05", speaking: "mock-p1-childhood--p2-childhood-toy" },
   { id: "mock-25", title: "Mock Test 25", listening: "listening-26", reading: "reading-25", writing1: "t1-map-03", writing2: "t2-twopart-03", speaking: "mock-p1-clothes--p2-important-object" },

@@ -8,7 +8,7 @@ export const C2_11: CourseUnit = {
   title: "Fair shares",
   theme: "Environment and justice",
   topic: "environment",
-  ielts: "C2 Proficiency Writing: essay and letter; C2 Proficiency Speaking: long turn and collaborative task; IELTS Reading: writer's views (Yes / No / Not Given), multiple choice and summary completion",
+  ielts: "C2 Proficiency Writing: essay and letter; C2 Proficiency Speaking: long turn and collaborative task; C2 Proficiency Reading Parts 5 and 7: writer's views; C2 Proficiency Listening Parts 2 and 3",
   goals: [
     "follow the argument of an extended essay on climate justice and identify the writer's evaluations",
     "hedge and evaluate claims at expert level, matching the strength of your language to the strength of the evidence",
@@ -45,32 +45,63 @@ export const C2_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice (writer's purpose and opinion)",
-        instruction: "Choose the correct answer, A, B or C.",
+        title: "C2 Proficiency Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
-          { q: "What is the writer's main purpose in the essay?", options: ["to show that the polluter-pays principle is the fairest", "to argue that no single principle for sharing the costs is sufficient on its own", "to explain how carbon taxes are calculated"], answer: 1 },
-          { q: "What does the writer suggest about the ability-to-pay principle?", options: ["It cannot be applied in practice.", "It is the same as the polluter-pays principle.", "It may treat countries that have already acted well unfairly."], answer: 2 },
-          { q: "Why does the writer mention a smartphone in paragraph D?", options: ["to show why the benefits of emissions are hard to trace", "to criticise countries that import electronic goods", "to suggest that consumers ignore climate change"], answer: 0 },
-          { q: "What is the writer's view of carbon taxes?", options: ["They are unavoidably unfair to poorer households.", "Whether they are fair depends mainly on how they are designed.", "They are less efficient than most other tools."], answer: 1 },
+          { q: "What is the writer's main purpose in the essay?", options: ["to show that the polluter-pays principle is the fairest", "to argue that no single principle for sharing the costs is sufficient on its own", "to explain how carbon taxes are calculated", "to defend the record of wealthy countries"], answer: 1 },
+          { q: "What does the writer suggest about the ability-to-pay principle?", options: ["It cannot be applied in practice.", "It is the same as the polluter-pays principle.", "It may treat countries that have already acted well unfairly.", "It ignores the needs of future generations."], answer: 2 },
+          { q: "Why does the writer mention a smartphone in paragraph D?", options: ["to show why the benefits of emissions are hard to trace", "to criticise countries that import electronic goods", "to suggest that consumers ignore climate change", "to compare the emissions of different products"], answer: 0 },
+          { q: "What is the writer's view of carbon taxes?", options: ["They are unavoidably unfair to poorer households.", "Whether they are fair depends mainly on how they are designed.", "They are less efficient than most other tools.", "They should be introduced only in wealthy countries."], answer: 1 },
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For questions 1–9, choose from the paragraphs (A–I). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H", "Paragraph I"],
         items: [
-          { q: "People who produced emissions long ago could have foreseen the harm they were causing.", answer: "NO" },
-          { q: "Present wealth is easier to measure than past emissions.", answer: "YES" },
-          { q: "Wealthy countries have deliberately moved factories abroad in order to lower their recorded emissions.", answer: "NOT GIVEN" },
-          { q: "Production-based and consumption-based accounting generally give the same picture of which countries are doing well.", answer: "NO" },
-          { q: "Returning carbon tax revenue as an equal payment per person would leave most low-income households better off.", answer: "YES" },
-          { q: "International negotiations on sharing climate costs have become more successful in recent years.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer identify two kinds of cost?",
+            answer: 0,
+          },
+          {
+            q: "describe the principle that those who caused the most damage should pay the most?",
+            answer: 1,
+          },
+          {
+            q: "compare one principle with a tax that takes more from those who earn more?",
+            answer: 2,
+          },
+          {
+            q: "argue that people today may benefit from emissions they did not produce?",
+            answer: 3,
+          },
+          {
+            q: "point out a problem with where emissions are counted?",
+            answer: 4,
+          },
+          {
+            q: "give an example of people who suffer most but contributed least?",
+            answer: 5,
+          },
+          {
+            q: "explain why an efficient tool may be unfair to poorer households?",
+            answer: 6,
+          },
+          {
+            q: "recommend combining several principles?",
+            answer: 7,
+          },
+          {
+            q: "argue that principles matter even if they do not settle disputes?",
+            answer: 8,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary of paragraphs F to H. Choose ONE WORD ONLY from the text for each answer.",
         items: [
           "In the Mekong Delta, rising [[salinity]] is already damaging rice harvests.",
@@ -202,26 +233,26 @@ export const C2_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening Part 4: Multiple choice",
-        instruction: "Choose the correct answer, A, B or C.",
+        title: "C2 Proficiency Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "Which question does the lecturer describe as more neglected?", options: ["whether to put a price on carbon at all", "how to spend the money a carbon price raises", "how to measure household energy use"], answer: 1 },
-          { q: "Why did the income tax option perform badly?", options: ["Many low-income households pay little or no income tax.", "It reduced people's incentive to work.", "It was too expensive to run."], answer: 0 },
-          { q: "How does the lecturer regard the figure of seventy per cent?", options: ["as precise and fully reliable", "as an exaggeration by other researchers", "as uncertain, although the general direction is reliable"], answer: 2 },
-          { q: "What does the lecturer say about the third option?", options: ["It was fairer than the dividend in the short term.", "It may be the better choice over a longer period.", "It is the option most people would vote for."], answer: 1 },
+          { q: "Which question does the lecturer describe as more neglected?", options: ["whether to put a price on carbon at all", "how to spend the money a carbon price raises", "how to measure household energy use", "which industries should pay the most"], answer: 1 },
+          { q: "Why did the income tax option perform badly?", options: ["Many low-income households pay little or no income tax.", "It reduced people's incentive to work.", "It was too expensive to run.", "It was unpopular with voters."], answer: 0 },
+          { q: "How does the lecturer regard the figure of seventy per cent?", options: ["as precise and fully reliable", "as an exaggeration by other researchers", "as uncertain, although the general direction is reliable", "as out of date"], answer: 2 },
+          { q: "What does the lecturer say about the third option?", options: ["It was fairer than the dividend in the short term.", "It may be the better choice over a longer period.", "It is the option most people would vote for.", "It should be combined with the income tax option."], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening Part 4: Note completion",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "C2 Proficiency Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Lowest income group: spent about [[eleven|11]] per cent of income on energy",
-          "Option 1: revenue used to cut [[income]] tax",
-          "Option 2 (carbon dividend): every resident gets the same [[cash]] payment",
-          "Option 2: about [[seventy|70]] per cent of households better off",
-          "Option 3: half to targeted support, half to public [[investment]]",
-          "Next week: read the chapter on public [[acceptance]]",
+          "The lowest income group spent about [[eleven|11]] per cent of its income on energy.",
+          "In the first option, the revenue is used to cut [[income]] tax.",
+          "Under the carbon dividend, every resident gets the same [[cash]] payment.",
+          "With the dividend, about [[seventy|70]] per cent of households would be better off.",
+          "The third option divides the money between targeted support and public [[investment]].",
+          "For next week, students should read the chapter on public [[acceptance]].",
         ],
       },
     ],

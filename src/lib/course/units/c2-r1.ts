@@ -23,7 +23,7 @@ export const C2_R1: CourseCheck = {
     tasks: [
       {
         kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
+        title: "Reading skills: Yes / No / Not Given",
         instruction:
           "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
         items: [
@@ -36,17 +36,17 @@ export const C2_R1: CourseCheck = {
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C2 Proficiency Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
-          { q: "Supporters of the communal house believed that the hamlet's residents were content because", options: ["they were less wealthy than others.", "they still made regular use of a shared space.", "their road had recently been improved."], answer: 1 },
-          { q: "What did the second survey suggest?", options: ["Communal spaces mattered more to older residents than to younger ones.", "The poorest hamlet was much happier than the market centre.", "Income was the only factor that affected satisfaction."], answer: 0 },
-          { q: "What is the writer's attitude to the final decision?", options: ["It was a waste of the commune's budget.", "It was forced on the committee by the road's supporters.", "It was a sensible result of waiting for better evidence."], answer: 2 },
+          { q: "Supporters of the communal house believed that the hamlet's residents were content because", options: ["they were less wealthy than others.", "they still made regular use of a shared space.", "their road had recently been improved.", "they had more young families than other hamlets."], answer: 1 },
+          { q: "What did the second survey suggest?", options: ["Communal spaces mattered more to older residents than to younger ones.", "The poorest hamlet was much happier than the market centre.", "Income was the only factor that affected satisfaction.", "Most residents wanted the road more than the house."], answer: 0 },
+          { q: "What is the writer's attitude to the final decision?", options: ["It was a waste of the commune's budget.", "It was forced on the committee by the road's supporters.", "It was a sensible result of waiting for better evidence.", "It ignored the views of older residents."], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "The first survey was completed by fewer than two hundred [[households]].",

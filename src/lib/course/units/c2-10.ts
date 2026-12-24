@@ -8,7 +8,7 @@ export const C2_10: CourseUnit = {
   title: "The creative mind",
   theme: "Creativity",
   topic: "language",
-  ielts: "C2 Proficiency Writing: essay and article; C2 Proficiency Speaking: long turn and collaborative task; IELTS Reading: matching headings, True / False / Not Given and sentence completion",
+  ielts: "C2 Proficiency Writing: essay and article; C2 Proficiency Speaking: long turn and collaborative task; C2 Proficiency Reading Part 7: multiple matching; C2 Proficiency Listening Parts 2 and 3",
   goals: [
     "read a long article on the psychology of creativity and separate evidence from popular myth",
     "use spoken discourse markers (actually, mind you, if anything, or rather, come to think of it) precisely and naturally",
@@ -45,7 +45,7 @@ export const C2_10: CourseUnit = {
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The text has nine paragraphs (A to I). Choose the correct heading for paragraphs B, D, E, F and G from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Limits that liberate",
@@ -66,21 +66,53 @@ export const C2_10: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For questions 1–9, choose from the paragraphs (A–I). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H", "Paragraph I"],
         items: [
-          { q: "In Dr Trang's experiment, the students who switched to a demanding memory task produced the most workable solutions.", answer: "FALSE" },
-          { q: "Every student in Dr Trang's experiment worked on the design problem before any break began.", answer: "TRUE" },
-          { q: "The designers in Đà Nẵng and Singapore said they preferred working without restrictions.", answer: "NOT GIVEN" },
-          { q: "The open problems used in some Hà Nội schools have raised students' exam results.", answer: "NOT GIVEN" },
-          { q: "A reward promised in advance tends to widen the range of ideas people consider.", answer: "FALSE" },
+          {
+            q: "In which paragraph does the writer describe a popular image of how ideas arrive?",
+            answer: 0,
+          },
+          {
+            q: "define what makes a product creative?",
+            answer: 1,
+          },
+          {
+            q: "describe an experiment with university students?",
+            answer: 2,
+          },
+          {
+            q: "suggest that letting the mind wander may help produce insights?",
+            answer: 3,
+          },
+          {
+            q: "argue that limits can encourage invention?",
+            answer: 4,
+          },
+          {
+            q: "describe breakthroughs as the result of many people working together?",
+            answer: 5,
+          },
+          {
+            q: "compare people motivated by interest with those motivated by reward?",
+            answer: 6,
+          },
+          {
+            q: "consider what the research means for schools?",
+            answer: 7,
+          },
+          {
+            q: "admit that people are not all equally capable?",
+            answer: 8,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Psychologists say that a creative product must be both original and [[useful]].",
@@ -233,26 +265,26 @@ export const C2_10: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening Part 3: Multiple choice",
-        instruction: "Choose the correct answer, A, B or C.",
+        title: "C2 Proficiency Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "What was Linh's first reaction to the seminar question?", options: ["Creativity cannot be taught in the same way as an academic subject.", "Creativity depends mainly on natural talent.", "Creativity is best developed through science lessons."], answer: 0 },
-          { q: "What does Marcus say about the way his school treated art?", options: ["It gave art too little time in the timetable.", "Its marking discouraged students from taking risks.", "It taught creative habits well but assessed them badly."], answer: 1 },
-          { q: "What struck Linh most about the open problems at her sister's school?", options: ["how small the budget was", "how quickly her sister came to enjoy them", "that the most successful students were not the usual high achievers"], answer: 2 },
-          { q: "What weakness of using independent judges do the students identify?", options: ["Judges may not recognise work that is very original.", "Judges are too expensive for most schools.", "Judges usually know the students personally."], answer: 0 },
+          { q: "What was Linh's first reaction to the seminar question?", options: ["Creativity cannot be taught in the same way as an academic subject.", "Creativity depends mainly on natural talent.", "Creativity is best developed through science lessons.", "Creativity is impossible to define."], answer: 0 },
+          { q: "What does Marcus say about the way his school treated art?", options: ["It gave art too little time in the timetable.", "Its marking discouraged students from taking risks.", "It taught creative habits well but assessed them badly.", "It gave students too much freedom."], answer: 1 },
+          { q: "What struck Linh most about the open problems at her sister's school?", options: ["how small the budget was", "how quickly her sister came to enjoy them", "that the most successful students were not the usual high achievers", "that teachers had designed the problems themselves"], answer: 2 },
+          { q: "What weakness of using independent judges do the students identify?", options: ["Judges may not recognise work that is very original.", "Judges are too expensive for most schools.", "Judges usually know the students personally.", "Judges take too long to reach a decision."], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening Part 3: Note completion",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "C2 Proficiency Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Marcus's school: art marks given mostly for [[neatness]]",
-          "Open problems at Linh's sister's school: set every [[Friday]]",
-          "Last month's problem: reduce noise in the school [[canteen]]",
-          "Budget: [[200,000|two hundred thousand]] đồng",
-          "Next week's task: design a creativity task for [[fifteen-year-olds|15-year-olds]]",
-          "Length of the task: one [[page]]",
+          "At Marcus's school, art marks were given mostly for [[neatness]].",
+          "At Linh's sister's school, open problems are set every [[Friday]].",
+          "Last month's problem was to reduce noise in the school [[canteen]].",
+          "Each team had a budget of [[200,000|two hundred thousand]] đồng.",
+          "Next week, the students must design a creativity task for [[fifteen-year-olds|15-year-olds]].",
+          "The task should be no longer than one [[page]].",
         ],
       },
     ],

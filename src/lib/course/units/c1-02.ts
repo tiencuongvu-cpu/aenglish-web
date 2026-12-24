@@ -43,22 +43,49 @@ export const C1_02: CourseUnit = {
     words: 0,
     tasks: [
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For questions 1–8, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "Most of the newest megacities are outside Europe and North America.", answer: "TRUE" },
-          { q: "The growth of megacities is mainly the result of high birth rates in the cities themselves.", answer: "FALSE" },
-          { q: "Hà Nội's first metro line took more than ten years to complete.", answer: "NOT GIVEN" },
-          { q: "Supplying services to informal settlements after they are built costs more than planning for them in advance.", answer: "TRUE" },
-          { q: "People in apartment blocks usually pay less rent than people in detached houses.", answer: "NOT GIVEN" },
-          { q: "Satellite towns have always reduced traffic in the old city centre.", answer: "FALSE" },
+          {
+            q: "In which paragraph does the writer note where most of the newest very large cities are located?",
+            answer: 0,
+          },
+          {
+            q: "identify the main cause of rapid urban growth?",
+            answer: 1,
+          },
+          {
+            q: "explain why new transport may be inadequate by the time it is finished?",
+            answer: 2,
+          },
+          {
+            q: "mention people living in homes built without official approval?",
+            answer: 3,
+          },
+          {
+            q: "describe a threat that affects cities on low-lying land?",
+            answer: 4,
+          },
+          {
+            q: "argue that large cities also bring economic benefits?",
+            answer: 5,
+          },
+          {
+            q: "explain why some attempts to reduce the growth of a city have failed?",
+            answer: 6,
+          },
+          {
+            q: "say what planners believe they need most?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The text has eight paragraphs, A–H. Choose the correct heading for paragraphs B, C, E and G from the list of headings. There are more headings than paragraphs.",
         headings: [
           "A city that grew too slowly",
@@ -78,7 +105,7 @@ export const C1_02: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "The arrival of millions of young migrants changes the [[age structure]] of a city.",
@@ -208,26 +235,26 @@ export const C1_02: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "What is the main topic of the lecture?", options: ["housing in delta cities", "drainage in a fast-growing city", "the history of concrete channels"], answer: 1 },
-          { q: "What is the main problem with bigger concrete channels, according to the lecturer?", options: ["They move the flood problem to other areas.", "They are too expensive to maintain.", "They take too long to build."], answer: 0 },
-          { q: "What does the lecturer see as the biggest obstacle to sponge parks?", options: ["the cost of maintenance", "opposition from local residents", "finding enough land"], answer: 2 },
-          { q: "How are the volunteers' reports checked?", options: ["by visiting each street in person", "by asking for a photo and comparing several reports", "by comparing them with the official flood map"], answer: 1 },
+          { q: "What is the main topic of the lecture?", options: ["housing in delta cities", "drainage in a fast-growing city", "the history of concrete channels", "the cost of flood insurance"], answer: 1 },
+          { q: "What is the main problem with bigger concrete channels, according to the lecturer?", options: ["They move the flood problem to other areas.", "They are too expensive to maintain.", "They take too long to build.", "They damage the river's wildlife."], answer: 0 },
+          { q: "What does the lecturer see as the biggest obstacle to sponge parks?", options: ["the cost of maintenance", "opposition from local residents", "finding enough land", "a lack of trained engineers"], answer: 2 },
+          { q: "How are the volunteers' reports checked?", options: ["by visiting each street in person", "by asking for a photo and comparing several reports", "by comparing them with the official flood map", "by checking rainfall records for the same day"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "C1 Advanced Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Drainage network planned in the 1980s for about [[two million|2 million]] people",
-          "Main cause of subsidence: groundwater [[extraction]]",
-          "Land sinking by up to [[three centimetres|3 centimetres|3 cm]] a year in some districts",
-          "First pilot park: about [[twelve hectares|12 hectares]]",
-          "Cost: roughly a [[third]] of an equivalent concrete channel",
-          "Volunteers: about 200, many of them [[secondary school]] students",
+          "The drainage network was planned in the 1980s for about [[two million|2 million]] people.",
+          "The main cause of subsidence is groundwater [[extraction]].",
+          "In some districts, the land is sinking by up to [[three centimetres|3 centimetres|3 cm]] a year.",
+          "The first pilot park covers about [[twelve hectares|12 hectares]].",
+          "A sponge park costs roughly a [[third]] of an equivalent concrete channel.",
+          "Many of the 200 volunteers are [[secondary school]] students.",
         ],
       },
     ],

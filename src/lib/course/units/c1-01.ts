@@ -8,7 +8,7 @@ export const C1_01: CourseUnit = {
   title: "Language and thought",
   theme: "Language and the mind",
   topic: "language",
-  ielts: "C1 Advanced Writing: essay and review; C1 Advanced Speaking: long turn and collaborative task; IELTS Reading: Yes / No / Not Given (writer's views)",
+  ielts: "C1 Advanced Writing: essay and review; C1 Advanced Speaking: long turn and collaborative task; C1 Advanced Reading Part 8: multiple matching (writer's views); C1 Advanced Listening Parts 2 and 3",
   goals: [
     "follow the argument of a long academic article and identify the writer's views",
     "use tense and aspect to show stance and distance (it had been assumed, we were wondering)",
@@ -43,22 +43,49 @@ export const C1_01: CourseUnit = {
     words: 0,
     tasks: [
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For questions 1–8, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "The early, confident version of the theory deserved to be rejected.", answer: "YES" },
-          { q: "The questions researchers ask today are less useful than the questions they asked in the past.", answer: "NO" },
-          { q: "People who grow up with two languages find it easier to learn a third.", answer: "NOT GIVEN" },
-          { q: "Language probably has its greatest effect on thinking when people have to act quickly.", answer: "YES" },
-          { q: "It is a pity that the bold claims of the early theory are no longer accepted.", answer: "NO" },
-          { q: "Vietnamese is more difficult for adult learners to master than English.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer use an example of a choice speakers must make before addressing someone?",
+            answer: 0,
+          },
+          {
+            q: "explain why an earlier version of a theory was abandoned?",
+            answer: 1,
+          },
+          {
+            q: "express approval of the way research questions have changed?",
+            answer: 2,
+          },
+          {
+            q: "describe an experiment comparing three groups of people?",
+            answer: 3,
+          },
+          {
+            q: "stress that a research finding should not be exaggerated?",
+            answer: 4,
+          },
+          {
+            q: "use an image to explain how language influences thinking?",
+            answer: 5,
+          },
+          {
+            q: "suggest that a common experience of language learners may have a real basis?",
+            answer: 6,
+          },
+          {
+            q: "draw a conclusion that is positive for teachers and learners?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The text has eight paragraphs, A–H. Choose the correct heading for paragraphs B, D, F and G from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Why some languages have more words than others",
@@ -78,7 +105,7 @@ export const C1_01: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Critics of the early theory said that nobody is a [[prisoner]] of their grammar.",
@@ -227,26 +254,26 @@ export const C1_01: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "What is the main question of the students' project?", options: ["whether adults can learn to count in a second language", "whether people use their first language for speed or for accuracy", "whether bilingual people are better at mental arithmetic"], answer: 1 },
-          { q: "Why does the tutor suggest recording the participants' level of English?", options: ["to separate the effect of language from the effect of proficiency", "to choose which students can take part", "to give each participant a score at the end"], answer: 0 },
-          { q: "Which numbers do the students expect to cause the most difficulty in English?", options: ["numbers above one hundred", "numbers that end in zero", "numbers between eleven and nineteen"], answer: 2 },
-          { q: "What does the tutor say about response time?", options: ["It is the best single measure for this study.", "It should be looked at together with accuracy.", "It should only be measured for wrong answers."], answer: 1 },
+          { q: "What is the main question of the students' project?", options: ["whether adults can learn to count in a second language", "whether people use their first language for speed or for accuracy", "whether bilingual people are better at mental arithmetic", "whether children count faster than adults"], answer: 1 },
+          { q: "Why does the tutor suggest recording the participants' level of English?", options: ["to separate the effect of language from the effect of proficiency", "to choose which students can take part", "to give each participant a score at the end", "to make the groups the same size"], answer: 0 },
+          { q: "Which numbers do the students expect to cause the most difficulty in English?", options: ["numbers above one hundred", "numbers that end in zero", "numbers between eleven and nineteen", "numbers with more than one decimal place"], answer: 2 },
+          { q: "What does the tutor say about response time?", options: ["It is the best single measure for this study.", "It should be looked at together with accuracy.", "It should only be measured for wrong answers.", "It is too difficult to measure accurately."], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "C1 Advanced Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Module: [[cognitive science]]",
-          "Realistic number of participants: about [[forty|40]]",
-          "Participants: mostly second-year students from the [[language centre]]",
-          "Level of English: use the centre's [[placement test]]",
-          "Ethics form: hoping to submit by [[Friday]]",
-          "Literature review due: the [[twelfth of March|12th of March|12 March]]",
+          "The project is for a module in [[cognitive science]].",
+          "A realistic number of participants is about [[forty|40]].",
+          "Most participants will be second-year students from the [[language centre]].",
+          "Their level of English will be measured with the centre's [[placement test]].",
+          "The students hope to submit the ethics form by [[Friday]].",
+          "The literature review is due on the [[twelfth of March|12th of March|12 March]].",
         ],
       },
     ],

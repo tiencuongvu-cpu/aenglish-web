@@ -8,7 +8,7 @@ export const B2_06: CourseUnit = {
   title: "Bright ideas",
   theme: "Science and innovation",
   topic: "science",
-  ielts: "B2 First Writing: essay and review; B2 First Speaking: long turn and collaborative task; IELTS Listening Part 4: note completion in an academic lecture",
+  ielts: "B2 First Writing: essay and review; B2 First Speaking: long turn and collaborative task; B2 First Reading Part 7: multiple matching; B2 First Listening Part 2: sentence completion in a talk",
   goals: [
     "read an article about how inventions happen and find which paragraph contains specific information",
     "add extra information with non-defining relative clauses and shorten clauses with -ing and past participles",
@@ -43,7 +43,7 @@ export const B2_06: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Matching information",
+        title: "Reading skills: Matching information",
         instruction: "The reading has seven paragraphs, A–G. Which paragraph contains the following information? Choose the correct letter.",
         items: [
           { q: "an example of a design change made after feedback from users", options: ["A", "B", "C", "D", "E", "F", "G"], answer: 4 },
@@ -53,22 +53,41 @@ export const B2_06: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the reading? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "Khoa's parents used to dry their rice on the road.", answer: "TRUE" },
-          { q: "Khoa's dryer dries rice more slowly than an electric dryer.", answer: "NOT GIVEN" },
-          { q: "All of Khoa's early prototypes were too heavy to move.", answer: "FALSE" },
-          { q: "Professor Adeyemi's team looked at more than four hundred inventions.", answer: "TRUE" },
-          { q: "Khoa borrowed money from a bank to build his first fifty dryers.", answer: "FALSE" },
-          { q: "The cooperative in Quảng Ngãi sells the dryers to other countries.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer challenge a common idea of what an inventor is like?",
+            answer: 0,
+          },
+          {
+            q: "explain why an expensive product was not a practical option for most farmers?",
+            answer: 1,
+          },
+          {
+            q: "describe several failed attempts before a design worked?",
+            answer: 2,
+          },
+          {
+            q: "suggest that people from outside a field may see problems more clearly?",
+            answer: 3,
+          },
+          {
+            q: "describe a change made after users found part of a design difficult?",
+            answer: 4,
+          },
+          {
+            q: "explain how an inventor paid to produce his first products?",
+            answer: 5,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary of paragraph C. Choose NO MORE THAN TWO WORDS from the reading for each answer.",
         items: [
           "Khoa's dryer is made from a steel frame, sheets of [[clear plastic]] and a small fan.",
@@ -190,7 +209,7 @@ export const B2_06: CourseUnit = {
 
   listening: {
     title: "Lecture: plastic from cassava",
-    context: "IELTS Listening Part 4. You will hear part of a lecture in an environmental science course. The lecturer is talking about a type of bioplastic made from cassava.",
+    context: "You will hear part of a lecture in an environmental science course. The lecturer is talking about a type of bioplastic made from cassava.",
     speakers: {
       Lecturer: "female, British, university lecturer, clear and measured",
     },
@@ -206,8 +225,8 @@ export const B2_06: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Listen once. Choose the correct answer, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "According to the lecturer, what is the main advantage of cassava bioplastic?", options: ["It is cheaper than ordinary plastic.", "It stays strong when wet.", "It breaks down much faster."], answer: 2 },
           { q: "Why are the roots taken to the plant within forty-eight hours?", options: ["Cassava goes bad very quickly.", "The plant is close to the farms.", "Farmers are paid more for fresh roots."], answer: 0 },
@@ -216,16 +235,16 @@ export const B2_06: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the lecture notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Breaks down in soil within about six [[months]]",
-          "At the plant: roots washed, peeled and crushed into a wet [[pulp]]",
-          "A fine screen separates the starch from the [[fibre]]",
-          "Glycerol makes the material flexible, not [[brittle]]",
-          "Products: shopping bags, food packaging and disposable [[cutlery]]",
-          "Factory in Tây Ninh: about [[eight|8]] tonnes of bags a day",
-          "To make it stronger: add fibres from [[banana]] plants",
+          "The material breaks down in soil within about six [[months]].",
+          "At the plant, the roots are washed, peeled and crushed into a wet [[pulp]].",
+          "A fine screen separates the starch from the [[fibre]].",
+          "Glycerol makes the material flexible rather than [[brittle]].",
+          "Products include shopping bags, food packaging and disposable [[cutlery]].",
+          "The factory in Tây Ninh produces about [[eight|8]] tonnes of bags a day.",
+          "To make the material stronger, fibres from [[banana]] plants can be added.",
         ],
       },
     ],

@@ -23,8 +23,8 @@ export const C2_R2: CourseCheck = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Matching information",
-        instruction: "Which paragraph (A–F) contains the following information?",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For each question, choose from the paragraphs (A–F). The paragraphs may be chosen more than once.",
         items: [
           { q: "a distinction between two ideas that are often confused", options: ["A", "B", "C", "D", "E", "F"], answer: 2 },
           { q: "an explanation of how separate details together revealed people's identities", options: ["A", "B", "C", "D", "E", "F"], answer: 1 },
@@ -34,7 +34,7 @@ export const C2_R2: CourseCheck = {
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
+        title: "Reading skills: Yes / No / Not Given",
         instruction:
           "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
         items: [
@@ -46,7 +46,7 @@ export const C2_R2: CourseCheck = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Critics argued that ticking a box was closer to [[acquiescence]] than to real consent.",

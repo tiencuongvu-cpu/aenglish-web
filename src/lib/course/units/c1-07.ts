@@ -44,30 +44,58 @@ export const C1_07: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
-          { q: "According to paragraph B, why do some animals receive more money than others?", options: ["They are closer to extinction.", "The public finds them more appealing.", "Scientists consider them more important."], answer: 1 },
-          { q: "The term \"conservation triage\" was originally used in", options: ["economics.", "forestry.", "emergency medicine."], answer: 2 },
-          { q: "What did the rangers in the limestone forest reserve find?", options: ["Their patrols also protected many other species.", "The rare monkey had left the reserve.", "Local people were collecting the monkey for medicine."], answer: 0 },
+          { q: "According to paragraph B, why do some animals receive more money than others?", options: ["They are closer to extinction.", "The public finds them more appealing.", "Scientists consider them more important.", "They are easier to protect in the wild."], answer: 1 },
+          { q: "The term \"conservation triage\" was originally used in", options: ["economics.", "forestry.", "emergency medicine.", "education."], answer: 2 },
+          { q: "What did the rangers in the limestone forest reserve find?", options: ["Their patrols also protected many other species.", "The rare monkey had left the reserve.", "Local people were collecting the monkey for medicine.", "The reserve was too small to protect the monkey."], answer: 0 },
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For questions 1–8, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "Most experts believe that human activity is the main reason species are disappearing.", answer: "TRUE" },
-          { q: "Conservation triage ranks species according to a single factor: the cost of protecting them.", answer: "FALSE" },
-          { q: "Some species that were thought to be beyond saving have later recovered.", answer: "TRUE" },
-          { q: "Early protected areas were usually created with the agreement of local communities.", answer: "FALSE" },
-          { q: "The mangrove payment scheme in the Mekong Delta has been copied in other provinces.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer list the main causes of species loss?",
+            answer: 0,
+          },
+          {
+            q: "point out that money for conservation is not shared equally between species?",
+            answer: 1,
+          },
+          {
+            q: "explain where a term for deciding priorities originally comes from?",
+            answer: 2,
+          },
+          {
+            q: "report doubts about how reliable predictions of success can be?",
+            answer: 3,
+          },
+          {
+            q: "suggest protecting whole areas rather than single species?",
+            answer: 4,
+          },
+          {
+            q: "describe how local people were once treated when protected areas were created?",
+            answer: 5,
+          },
+          {
+            q: "give examples of payments that were too small to change people's behaviour?",
+            answer: 6,
+          },
+          {
+            q: "recommend combining several different approaches?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary. Choose ONE WORD ONLY from the text for each answer.",
         items: [
           "Instead of protecting individual species, some conservationists focus on the [[ecosystems]] those species depend on.",
@@ -217,26 +245,26 @@ export const C1_07: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "What does Hùng say about most of the people who set nets?", options: ["They are part of a criminal gang.", "They want extra income in a season with little fishing.", "They sell the birds to buyers abroad."], answer: 1 },
-          { q: "Why does Claire believe small sites are important?", options: ["Birds must feed well at each site to have enough energy for the journey.", "They are easier to protect than the Arctic breeding grounds.", "They attract more visitors than large reserves."], answer: 0 },
-          { q: "What happened at the reserve last winter?", options: ["The number of birds rose sharply.", "Several shrimp farmers left the scheme.", "Bird numbers did not fall for the first time in ten years."], answer: 2 },
+          { q: "What does Hùng say about most of the people who set nets?", options: ["They are part of a criminal gang.", "They want extra income in a season with little fishing.", "They sell the birds to buyers abroad.", "They do not know that trapping is illegal."], answer: 1 },
+          { q: "Why does Claire believe small sites are important?", options: ["Birds must feed well at each site to have enough energy for the journey.", "They are easier to protect than the Arctic breeding grounds.", "They attract more visitors than large reserves.", "They are where most birds spend the winter."], answer: 0 },
+          { q: "What happened at the reserve last winter?", options: ["The number of birds rose sharply.", "Several shrimp farmers left the scheme.", "Bird numbers did not fall for the first time in ten years.", "The rangers stopped counting the birds."], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "C1 Advanced Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Length of the birds' journey: more than [[8,000|eight thousand]] km",
-          "Hùng has been a ranger at the reserve since [[2010]]",
-          "Threat 1: mudflats enclosed and turned into [[shrimp]] ponds",
-          "Threat 3: a warming climate on the breeding grounds in the [[Arctic]]",
-          "New approach: former trappers paid to work as bird [[counters]]",
-          "Farmers who leave a strip of mudflat receive a payment and a special [[label]]",
-          "Since the nets were removed: more than [[40|forty]] other kinds of bird recorded",
+          "The birds' journey is more than [[8,000|eight thousand]] km long.",
+          "Hùng has been a ranger at the reserve since [[2010]].",
+          "One threat is that mudflats are enclosed and turned into [[shrimp]] ponds.",
+          "Another threat is a warming climate on the breeding grounds in the [[Arctic]].",
+          "Former trappers are now paid to work as bird [[counters]].",
+          "Farmers who leave a strip of mudflat receive a payment and a special [[label]].",
+          "Since the nets were removed, more than [[40|forty]] other kinds of bird have been recorded.",
         ],
       },
     ],

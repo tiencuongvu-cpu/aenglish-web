@@ -50,6 +50,10 @@ function checkEx(where: string, ex: Exercise, sourceText?: string) {
       ex.items.forEach((it, i) => { if (!(it.answer >= 0 && it.answer < ex.headings.length)) errors.push(`${w} #${i + 1}: heading index out of range`); });
       if (ex.headings.length <= ex.items.length) errors.push(`${w}: need more headings than paragraphs`);
       break;
+    case "match":
+      ex.items.forEach((it, i) => { if (!(it.answer >= 0 && it.answer < ex.options.length)) errors.push(`${w} #${i + 1}: option index out of range`); });
+      if (ex.options.length < 3) errors.push(`${w}: a matching list needs at least three options`);
+      break;
     case "gaps":
       ex.items.forEach((s, i) => {
         const gaps = [...s.matchAll(/\[\[([^\]]+)\]\]/g)];

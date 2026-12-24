@@ -45,7 +45,7 @@ export const C2_02: CourseUnit = {
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs B, C, D, E and G from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Making room for rainwater",
@@ -66,22 +66,53 @@ export const C2_02: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For questions 1–9, choose from the paragraphs (A–I). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H", "Paragraph I"],
         items: [
-          { q: "If present trends continue, Sông Mai will have about one million inhabitants by 2050.", answer: "TRUE" },
-          { q: "Most new housing in Sông Mai over the past fifteen years has been built in tall apartment blocks.", answer: "FALSE" },
-          { q: "The city's revenue has fallen over the past fifteen years.", answer: "NOT GIVEN" },
-          { q: "Painting roofs in light colours is the cheapest way to reduce urban heat.", answer: "NOT GIVEN" },
-          { q: "Several districts of Sông Mai now flood regularly after summer storms.", answer: "TRUE" },
-          { q: "The brief recommends that motorbikes be banned from the busiest routes.", answer: "FALSE" },
+          {
+            q: "In which paragraph does the writer stress how long the effects of decisions about a city can last?",
+            answer: 0,
+          },
+          {
+            q: "describe the city spreading outwards onto farmland?",
+            answer: 1,
+          },
+          {
+            q: "argue that fears about density come from poor design rather than density itself?",
+            answer: 2,
+          },
+          {
+            q: "explain why the centre of a city can be warmer than the area around it?",
+            answer: 3,
+          },
+          {
+            q: "link increased flooding to the loss of fields?",
+            answer: 4,
+          },
+          {
+            q: "say that a common form of transport should not be banned?",
+            answer: 5,
+          },
+          {
+            q: "warn that improvements may push long-standing tenants out?",
+            answer: 6,
+          },
+          {
+            q: "suggest that involving residents makes plans more likely to succeed?",
+            answer: 7,
+          },
+          {
+            q: "argue that the decisions ahead are about priorities rather than technology?",
+            answer: 8,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "A bus line becomes attractive only when services run at least every [[ten minutes|10 minutes]].",
@@ -234,42 +265,42 @@ export const C2_02: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct answer.",
+        title: "C2 Proficiency Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
           {
             q: "What kind of neighbourhood does Dr Vân recommend?",
-            options: ["towers of around forty storeys with large parks", "mid-rise buildings where daily life can happen on foot", "low-rise estates at the edge of the city"],
+            options: ["towers of around forty storeys with large parks", "mid-rise buildings where daily life can happen on foot", "low-rise estates at the edge of the city", "districts without any private cars"],
             answer: 1,
           },
           {
             q: "Professor Hale's main concern about dense development is that",
-            options: ["the infrastructure it needs often arrives late.", "residents dislike living in tall buildings.", "it makes cities hotter in summer."],
+            options: ["the infrastructure it needs often arrives late.", "residents dislike living in tall buildings.", "it makes cities hotter in summer.", "it reduces the value of nearby land."],
             answer: 0,
           },
           {
             q: "Which point does Professor Hale concede?",
-            options: ["Building outwards is cheaper in the long term.", "Land value capture rarely works in practice.", "Over several decades, sprawl costs more."],
+            options: ["Building outwards is cheaper in the long term.", "Land value capture rarely works in practice.", "Over several decades, sprawl costs more.", "Tall buildings use less energy."],
             answer: 2,
           },
           {
             q: "At the end of the discussion, both speakers agree that",
-            options: ["the timing of infrastructure is crucial.", "cities should stop building at their edges.", "height is the main factor in how liveable a district is."],
+            options: ["the timing of infrastructure is crucial.", "cities should stop building at their edges.", "height is the main factor in how liveable a district is.", "parks matter more than public transport."],
             answer: 0,
           },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "C2 Proficiency Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Liveable districts: roughly six to [[eight|8]] storeys",
-          "Servicing a scattered district: about [[one and a half|1.5]] times the cost per household",
-          "Financing idea: land value [[capture]]",
-          "Hale's condition for this idea: it must be [[transparent]]",
-          "Trees along one main road: pavement about [[seven degrees|7 degrees]] cooler in the afternoon",
-          "Hale: the real choice is planned versus [[unplanned]]",
+          "The most liveable districts have buildings of roughly six to [[eight|8]] storeys.",
+          "Servicing a scattered district costs about [[one and a half|1.5]] times as much per household.",
+          "One way of paying for infrastructure is land value [[capture]].",
+          "Professor Hale says this idea works only if it is [[transparent]].",
+          "Trees along one main road made the pavement about [[seven degrees|7 degrees]] cooler in the afternoon.",
+          "According to Hale, the real choice is between planned and [[unplanned]] growth.",
         ],
       },
     ],

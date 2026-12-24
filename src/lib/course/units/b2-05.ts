@@ -43,7 +43,7 @@ export const B2_05: CourseUnit = {
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The reading has seven paragraphs, A–G. Choose the correct heading for paragraphs B, C, D, E and F from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Hidden costs of a new industry",
@@ -64,21 +64,41 @@ export const B2_05: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the reading? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "When Mr Phúc was a child, it took nearly an hour to walk from his home to the sea.", answer: "TRUE" },
-          { q: "The mangroves around Tân Hải were cleared to make room for rice fields.", answer: "FALSE" },
-          { q: "The storm in 2012 damaged farms outside Tân Hải.", answer: "TRUE" },
-          { q: "The provincial programme paid local families for each tree they planted.", answer: "NOT GIVEN" },
-          { q: "Farmers who use the mixed system now earn more from shrimp than before.", answer: "FALSE" },
+          {
+            q: "In which paragraph does the writer describe how a new source of income improved people's lives?",
+            answer: 1,
+          },
+          {
+            q: "explain how the loss of trees allowed the land to wash away?",
+            answer: 2,
+          },
+          {
+            q: "report that an expert refuses to blame local people for a decision?",
+            answer: 3,
+          },
+          {
+            q: "describe a method used to protect young trees from the waves?",
+            answer: 4,
+          },
+          {
+            q: "compare the cost of a built structure with a natural one?",
+            answer: 5,
+          },
+          {
+            q: "describe someone visiting trees planted by his family?",
+            answer: 6,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the reading for each answer.",
         items: [
           "By 2005, more than [[two thirds]] of the forest around Tân Hải had disappeared.",
@@ -219,8 +239,8 @@ export const B2_05: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Listen once. Choose the correct answer, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "What was on the site thirty years ago?", options: ["a paper factory and a car park", "a shopping centre", "farmland and a river"], answer: 0 },
           { q: "Why did the council decide not to allow building on the site?", options: ["Local people protested.", "The land was too expensive.", "The river flooded more than once."], answer: 2 },
@@ -229,16 +249,16 @@ export const B2_05: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Paper factory closed in: [[1996]]",
-          "Council bought the land in: [[2004]]",
-          "Visitor centre: in the south-west [[corner]]",
-          "Lake: about [[four|4]] metres deep at its deepest point",
-          "Volunteers: about [[three hundred|300]]",
-          "Family planting morning: first [[Saturday]] of every month",
-          "Families should bring: [[boots]]",
+          "The paper factory closed in [[1996]].",
+          "The council bought the land in [[2004]].",
+          "The visitor centre is in the south-west [[corner]] of the park.",
+          "At its deepest point, the lake is about [[four|4]] metres deep.",
+          "About [[three hundred|300]] volunteers have helped in the park.",
+          "The family planting morning is on the first [[Saturday]] of every month.",
+          "Families are asked to bring [[boots]].",
         ],
       },
     ],

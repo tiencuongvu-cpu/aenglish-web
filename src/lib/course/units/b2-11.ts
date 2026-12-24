@@ -8,7 +8,7 @@ export const B2_11: CourseUnit = {
   title: "Generations",
   theme: "Family and ageing",
   topic: "society",
-  ielts: "B2 First Writing: essay and article; B2 First Speaking: long turn and collaborative task; IELTS Reading: matching information",
+  ielts: "B2 First Writing: essay and article; B2 First Speaking: long turn and collaborative task; B2 First Reading Part 7: multiple matching; B2 First Listening Parts 2 and 4",
   goals: [
     "read a feature article about three generations of a family and find which paragraph contains specific information",
     "use verbs such as remember, forget, stop, try, mean and regret with -ing or a to-infinitive, and explain the change in meaning",
@@ -43,7 +43,7 @@ export const B2_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Matching information",
+        title: "Reading skills: Matching information",
         instruction: "Which paragraph, A–G, contains the following information? Choose the correct letter.",
         items: [
           { q: "1. a description of an attempt that failed to attract people", options: ["A", "B", "C", "D", "E", "F", "G"], answer: 5 },
@@ -54,21 +54,41 @@ export const B2_11: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "When Mrs Lan was young, her grandmother's house had running water.", answer: "FALSE" },
-          { q: "According to Dr Trang, many older people are happy to live apart from their children if they live close by.", answer: "TRUE" },
-          { q: "Hằng and her mother-in-law still argue most days.", answer: "FALSE" },
-          { q: "Mai's parents asked her to set up the reminders on her phone.", answer: "NOT GIVEN" },
-          { q: "Dr Trang says that older people who keep learning stay mentally sharp for longer.", answer: "TRUE" },
+          {
+            q: "In which paragraph does the writer describe the daily routine of an older woman?",
+            answer: 0,
+          },
+          {
+            q: "explain why fewer older people now live with their children?",
+            answer: 1,
+          },
+          {
+            q: "report that regular contact matters more than sharing a home?",
+            answer: 2,
+          },
+          {
+            q: "describe disagreements about how to bring up children?",
+            answer: 3,
+          },
+          {
+            q: "describe a young person helping an older relative with her health?",
+            answer: 4,
+          },
+          {
+            q: "describe a scheme in which two age groups teach each other?",
+            answer: 5,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary of paragraph F. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "A library in Hà Nội holds a [[weekly]] session for two generations.",
@@ -184,7 +204,7 @@ export const B2_11: CourseUnit = {
   listening: {
     title: "Speaking class: keeping going in Part 2",
     context:
-      "You will hear an IELTS teacher, Ms Harper, with two students, Huy and Thảo. Huy practises a Part 2 long turn, and Ms Harper gives advice on fluency. (IELTS Listening Part 3 style)",
+      "You will hear an IELTS teacher, Ms Harper, with two students, Huy and Thảo. Huy practises a Part 2 long turn, and Ms Harper gives advice on fluency.",
     speakers: {
       "Ms Harper": "female, British, experienced IELTS teacher, warm and direct",
       Huy: "male, Vietnamese, student, nervous at first",
@@ -211,8 +231,8 @@ export const B2_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Questions 1–4. Choose the correct letter, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "1. Why did Huy stop during his first attempt?", options: ["He did not understand the topic.", "He could not remember a word.", "He had run out of time."], answer: 1 },
           { q: "2. What does Ms Harper say about fillers?", options: ["Candidates should avoid them completely.", "They always sound like hesitation.", "A few natural ones are better than silence."], answer: 2 },
@@ -222,15 +242,15 @@ export const B2_11: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Questions 5–10. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Forgotten word: don't stop; [[describe]] it instead",
-          "Fillers: pause at the end of an [[idea]], not in the middle of a phrase",
-          "Notes: write five or six [[keywords]], one for each part of the card",
-          "Keep talking until the examiner stops you, at [[2|two]] minutes",
-          "Huy's grandfather taught geography for nearly [[40|forty]] years",
-          "What Huy admires most about his grandfather: his [[patience]]",
+          "If you forget a word, don't stop; [[describe]] it instead.",
+          "Pause at the end of an [[idea]], not in the middle of a phrase.",
+          "In your notes, write five or six [[keywords]], one for each part of the card.",
+          "Keep talking until the examiner stops you at [[2|two]] minutes.",
+          "Huy's grandfather taught geography for nearly [[40|forty]] years.",
+          "What Huy admires most about his grandfather is his [[patience]].",
         ],
       },
     ],

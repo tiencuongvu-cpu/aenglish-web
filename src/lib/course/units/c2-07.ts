@@ -45,8 +45,8 @@ export const C2_07: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct answer, A, B or C.",
+        title: "C2 Proficiency Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
           {
             q: "In paragraph A, the writer mentions letters and aircraft in order to",
@@ -54,6 +54,7 @@ export const C2_07: CourseUnit = {
               "show that technology has made governments unnecessary.",
               "illustrate how much international cooperation goes unnoticed.",
               "criticise the absence of a global police force.",
+              "explain why international travel has become safer.",
             ],
             answer: 1,
           },
@@ -63,6 +64,7 @@ export const C2_07: CourseUnit = {
               "ignores the many arrangements that lie between anarchy and world government.",
               "overestimates the power of the largest states.",
               "relies on outdated examples from the past century.",
+              "confuses cooperation with obedience.",
             ],
             answer: 0,
           },
@@ -72,6 +74,7 @@ export const C2_07: CourseUnit = {
               "a higher authority with the power to punish",
               "new dams built jointly by the four countries",
               "public, frequently updated information about each country's actions",
+              "financial help from wealthier neighbours",
             ],
             answer: 2,
           },
@@ -81,27 +84,60 @@ export const C2_07: CourseUnit = {
               "to argue that a world government is now unavoidable",
               "to admit that the sceptics were right after all",
               "to separate ruling from governing and call for improvement rather than replacement",
+              "to summarise the history of international agreements",
             ],
             answer: 2,
           },
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For questions 1–9, choose from the paragraphs (A–I). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H", "Paragraph I"],
         items: [
-          { q: "International agreements work only when the most powerful countries choose to respect them.", answer: "NO" },
-          { q: "Situations in which countries gain from cheating are harder to manage than simple coordination problems.", answer: "YES" },
-          { q: "The river commission should have been given the power to fine countries.", answer: "NOT GIVEN" },
-          { q: "Decisions made by national governments are always more legitimate than international ones.", answer: "NO" },
-          { q: "Countries with fewer resources are at a disadvantage in international negotiations.", answer: "YES" },
+          {
+            q: "In which paragraph does the writer give everyday examples of international systems that work smoothly?",
+            answer: 0,
+          },
+          {
+            q: "report the view that international agreements fail when national interests clash?",
+            answer: 1,
+          },
+          {
+            q: "argue that there are many possibilities between anarchy and world government?",
+            answer: 2,
+          },
+          {
+            q: "distinguish easy cases of cooperation from harder ones?",
+            answer: 3,
+          },
+          {
+            q: "describe a hypothetical case of countries sharing a river?",
+            answer: 4,
+          },
+          {
+            q: "raise the concern that international officials are not elected?",
+            answer: 5,
+          },
+          {
+            q: "admit that current arrangements favour countries with more resources?",
+            answer: 6,
+          },
+          {
+            q: "list reforms that are often suggested?",
+            answer: 7,
+          },
+          {
+            q: "distinguish between ruling and governing?",
+            answer: 8,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary of paragraph H. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Three reforms are often suggested. The first, [[transparency]], involves publishing data so that anyone can check commitments.",
@@ -254,16 +290,16 @@ export const C2_07: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "C2 Proficiency Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Fall in fish stocks in fifteen years: almost [[forty|40]] per cent",
-          "Linh's proposed way of checking limits: [[satellite]] tracking of large boats",
-          "Fines paid into a common [[fund]] to support fishing communities",
-          "Daniel's alternative: [[co-management]] by local cooperatives",
-          "In one village, catches recovered within [[four|4]] years",
-          "Linh's rebuttal: a cooperative cannot stop a foreign [[trawler]]",
-          "Final vote: [[forty-seven|47]] per cent in favour of the motion",
+          "Fish stocks have fallen by almost [[forty|40]] per cent in fifteen years.",
+          "Linh proposes checking limits through [[satellite]] tracking of large boats.",
+          "Fines would be paid into a common [[fund]] to support fishing communities.",
+          "Daniel's alternative is [[co-management]] by local cooperatives.",
+          "In one village, catches recovered within [[four|4]] years.",
+          "Linh replies that a cooperative cannot stop a foreign [[trawler]].",
+          "In the final vote, [[forty-seven|47]] per cent were in favour of the motion.",
         ],
       },
     ],

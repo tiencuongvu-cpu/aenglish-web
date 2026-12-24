@@ -23,7 +23,7 @@ export const C1_R2: CourseCheck = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Matching features",
+        title: "Reading skills: Matching features",
         instruction: "Which person expresses each of the following views? Choose Dr Lâm, Ms Okafor or Mr Hưng. You may choose any person more than once.",
         items: [
           { q: "Local people should control how money from visitors is used.", options: ["Dr Lâm", "Ms Okafor", "Mr Hưng"], answer: 1 },
@@ -34,8 +34,8 @@ export const C1_R2: CourseCheck = {
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Matching information",
-        instruction: "Which paragraph (A–F) contains the following information?",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For each question, choose from the paragraphs (A–F). The paragraphs may be chosen more than once.",
         items: [
           { q: "a description of how one person was received when he returned home", options: ["A", "B", "C", "D", "E", "F"], answer: 3 },
           { q: "a reference to a misleading image", options: ["A", "B", "C", "D", "E", "F"], answer: 0 },
@@ -44,7 +44,7 @@ export const C1_R2: CourseCheck = {
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Writer's purpose and opinion",
+        title: "Reading skills: Writer's purpose and opinion",
         instruction: "Choose the correct answer.",
         items: [
           { q: "What is the writer's main purpose in the text?", options: ["to argue that the tourism project should be stopped", "to show how incomplete reporting distorted a local environmental issue", "to describe the birds that visit the lagoon"], answer: 1 },

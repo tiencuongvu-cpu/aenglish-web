@@ -8,7 +8,7 @@ export const C2_01: CourseUnit = {
   title: "What do we know?",
   theme: "Knowledge",
   topic: "science",
-  ielts: "C2 Proficiency Writing: essay and article; C2 Proficiency Speaking: long turn and collaborative task; IELTS Reading at Band 8–9: recognising distractors in multiple choice and Yes / No / Not Given",
+  ielts: "C2 Proficiency Writing: essay and article; C2 Proficiency Speaking: long turn and collaborative task; C2 Proficiency Reading Parts 5 and 7: recognising distractors and the writer's views; C2 Proficiency Listening Parts 2 and 3",
   goals: [
     "read a dense academic text on knowledge and evidence and see through Band 8–9 distractors",
     "use modal verbs, reporting verbs and stance adverbials to make a claim exactly as strong as the evidence",
@@ -45,18 +45,17 @@ export const C2_01: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice (Band 8–9 distractors)",
-        instruction:
-          "Choose the correct answer. Each wrong option uses words from the text: before you choose, find the exact sentence and check that the option says the same thing, no more and no less.",
+        title: "C2 Proficiency Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text. Each wrong option uses words from the text: find the exact sentence and check that the option says the same thing, no more and no less.",
         items: [
           {
             q: "According to paragraph A, most people's belief that the Earth orbits the Sun is based on",
-            options: ["evidence they have observed for themselves.", "reasoning they could reconstruct if asked.", "trust in people they have good reason to rely on."],
+            options: ["evidence they have observed for themselves.", "reasoning they could reconstruct if asked.", "trust in people they have good reason to rely on.", "lessons they remember clearly from school."],
             answer: 2,
           },
           {
             q: "What does the writer say about justification in paragraph B?",
-            options: ["It can be stronger or weaker.", "It matters less than truth in practical decisions.", "It requires decades of careful measurement."],
+            options: ["It can be stronger or weaker.", "It matters less than truth in practical decisions.", "It requires decades of careful measurement.", "It is the easiest of the three conditions to meet."],
             answer: 0,
           },
           {
@@ -65,6 +64,7 @@ export const C2_01: CourseUnit = {
               "Participants who felt completely certain were right about nine times in ten.",
               "A short persuasive article raised confidence more than it raised accuracy.",
               "Reading about a subject made participants less accurate than before.",
+              "Experts were no more accurate than volunteers.",
             ],
             answer: 1,
           },
@@ -74,28 +74,60 @@ export const C2_01: CourseUnit = {
               "Their opinions should generally be treated with suspicion.",
               "Their confidence often extends beyond the area in which they are skilled.",
               "Outside their own field they are less reliable than amateurs.",
+              "They rarely admit that they are uncertain.",
             ],
             answer: 1,
           },
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For questions 1–9, choose from the paragraphs (A–I). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H", "Paragraph I"],
         items: [
-          { q: "It is a serious problem that most people's beliefs rest on trust rather than direct evidence.", answer: "NO" },
-          { q: "The three-condition account of knowledge is accepted by most philosophers today.", answer: "NOT GIVEN" },
-          { q: "On questions within their own field, experts are more reliable than other people.", answer: "YES" },
-          { q: "Failures to reproduce published findings show that science cannot be relied on.", answer: "NO" },
-          { q: "News headlines tend to make research findings sound stronger than they are.", answer: "YES" },
-          { q: "Online platforms should find ways to reward people who admit their mistakes.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer point out that few people could explain the evidence for something they claim to know?",
+            answer: 0,
+          },
+          {
+            q: "outline a traditional definition of knowledge?",
+            answer: 1,
+          },
+          {
+            q: "describe an experiment on how confident people feel about their answers?",
+            answer: 2,
+          },
+          {
+            q: "suggest that specialists may be overconfident outside their own field?",
+            answer: 3,
+          },
+          {
+            q: "argue that the real strength of science lies in repeated checking?",
+            answer: 4,
+          },
+          {
+            q: "advise readers to compare a claim with the evidence that supports it?",
+            answer: 5,
+          },
+          {
+            q: "list features that make a source more trustworthy?",
+            answer: 6,
+          },
+          {
+            q: "reject the idea that all opinions are equally valid?",
+            answer: 7,
+          },
+          {
+            q: "praise the honesty to admit ignorance or error?",
+            answer: 8,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary of paragraphs F to H. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "A careful reader separates the strength of a claim from the strength of the [[evidence]] behind it.",
@@ -254,42 +286,42 @@ export const C2_01: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct answer.",
+        title: "C2 Proficiency Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
           {
             q: "What is Dr Marsh's main point about depending on other people for knowledge?",
-            options: ["It is a weakness that we should try to reduce.", "It is what makes most human knowledge possible.", "It is acceptable only for trained experts."],
+            options: ["It is a weakness that we should try to reduce.", "It is what makes most human knowledge possible.", "It is acceptable only for trained experts.", "It is becoming less common in the age of the internet."],
             answer: 1,
           },
           {
             q: "What does the example of the heart surgeon show?",
-            options: ["A good track record counts only on similar questions.", "Experts are often wrong about their own field.", "Doctors should not comment on the economy."],
+            options: ["A good track record counts only on similar questions.", "Experts are often wrong about their own field.", "Doctors should not comment on the economy.", "Surgeons are more careful than other experts."],
             answer: 0,
           },
           {
             q: "According to Dr Marsh, if a source has an incentive, we should",
-            options: ["ignore what it says.", "assume it is not telling the truth.", "look for confirmation from someone without that interest."],
+            options: ["ignore what it says.", "assume it is not telling the truth.", "look for confirmation from someone without that interest.", "ask the source to explain its interest."],
             answer: 2,
           },
           {
             q: "In her answer to Khôi, Dr Marsh says that ignoring every source with an interest would",
-            options: ["often leave us with no sources at all.", "be the safest strategy in practice.", "be the usual approach in public health."],
+            options: ["often leave us with no sources at all.", "be the safest strategy in practice.", "be the usual approach in public health.", "make most decisions much simpler."],
             answer: 0,
           },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "C2 Proficiency Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Question 1: the source's [[track record]] on similar questions",
-          "Question 3, the most neglected: [[checkability]]",
-          "Example of a checkable claim: a bridge can carry [[forty tonnes|40 tonnes]]",
-          "Survey: about [[two hundred|200]] students",
-          "Forgetting where a belief came from is called [[source amnesia]]",
-          "Practical advice: make a [[note]] of where important information came from",
+          "The first question to ask is about the source's [[track record]] on similar questions.",
+          "The most neglected of the three questions concerns [[checkability]].",
+          "One example of a checkable claim is that a bridge can carry [[forty tonnes|40 tonnes]].",
+          "The survey involved about [[two hundred|200]] students.",
+          "Forgetting where a belief came from is called [[source amnesia]].",
+          "The speaker advises making a [[note]] of where important information came from.",
         ],
       },
     ],

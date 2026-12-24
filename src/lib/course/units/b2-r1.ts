@@ -23,7 +23,7 @@ export const B2_R1: CourseCheck = {
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs B–F from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Obstacles that remain",
@@ -44,7 +44,7 @@ export const B2_R1: CourseCheck = {
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -55,7 +55,7 @@ export const B2_R1: CourseCheck = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Test results are checked by a doctor at the [[provincial hospital]].",

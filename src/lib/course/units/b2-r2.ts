@@ -22,7 +22,7 @@ export const B2_R2: CourseCheck = {
     tasks: [
       {
         kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
+        title: "Reading skills: Yes / No / Not Given",
         instruction:
           "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
         items: [
@@ -34,17 +34,17 @@ export const B2_R2: CourseCheck = {
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct answer.",
+        title: "B2 First Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
-          { q: "The writer mentions a running shoe to show that modern adverts", options: ["give accurate technical information", "sell a picture of a better self", "are aimed mainly at athletes"], answer: 1 },
-          { q: "According to the writer, one benefit of advertising is that it", options: ["helps small firms find customers far away", "makes products cheaper", "teaches consumers to compare prices"], answer: 0 },
-          { q: "What is the writer's main advice to consumers?", options: ["Avoid adverts completely.", "Compare several brands before buying.", "Wait before deciding to buy."], answer: 2 },
+          { q: "The writer mentions a running shoe to show that modern adverts", options: ["give accurate technical information", "sell a picture of a better self", "are aimed mainly at athletes", "are usually funny and memorable"], answer: 1 },
+          { q: "According to the writer, one benefit of advertising is that it", options: ["helps small firms find customers far away", "makes products cheaper", "teaches consumers to compare prices", "encourages companies to improve quality"], answer: 0 },
+          { q: "What is the writer's main advice to consumers?", options: ["Avoid adverts completely.", "Compare several brands before buying.", "Wait before deciding to buy.", "Only buy products from well-known companies."], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Older adverts explained, for example, how a washing powder removed [[stains]].",

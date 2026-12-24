@@ -8,7 +8,7 @@ export const C1_04: CourseUnit = {
   title: "The global economy",
   theme: "Economics",
   topic: "work",
-  ielts: "C1 Advanced Writing: essay and letter; C1 Advanced Speaking: long turn and collaborative task; IELTS Reading: summary completion",
+  ielts: "C1 Advanced Writing: essay and letter; C1 Advanced Speaking: long turn and collaborative task; C1 Advanced Reading Parts 5 and 8; C1 Advanced Listening Parts 2 and 3",
   goals: [
     "read a long article about global value chains and complete a summary of it",
     "hedge and boost claims precisely (tend to, may well, arguably, undoubtedly)",
@@ -44,7 +44,7 @@ export const C1_04: CourseUnit = {
     tasks: [
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "A global value chain is a [[sequence]] of stages, each of which may take place in a different country.",
@@ -56,25 +56,54 @@ export const C1_04: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For questions 1–8, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "Factory jobs in Vietnam generally pay more than work on farms.", answer: "TRUE" },
-          { q: "Assembly is usually the most profitable stage in a global value chain.", answer: "FALSE" },
-          { q: "Vietnamese coffee brands now control a large share of the world market.", answer: "FALSE" },
-          { q: "Vietnam has set a target for the number of engineers it trains each year.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer suggest that it is difficult to say where a product comes from?",
+            answer: 0,
+          },
+          {
+            q: "define a term used by economists?",
+            answer: 1,
+          },
+          {
+            q: "describe the advantages a country has gained from taking part in international production?",
+            answer: 2,
+          },
+          {
+            q: "explain which stages of production earn the most money?",
+            answer: 3,
+          },
+          {
+            q: "use the example of an agricultural product to make a point?",
+            answer: 4,
+          },
+          {
+            q: "say that upgrading takes a long time?",
+            answer: 5,
+          },
+          {
+            q: "describe how companies have reacted to problems with international shipping?",
+            answer: 6,
+          },
+          {
+            q: "conclude that simply taking part in global production is not sufficient?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
-          { q: "Why does the writer call the label \"Made in Vietnam\" arguably misleading?", options: ["The phone was designed in Vietnam.", "The parts of the product come from many countries.", "The label is not required by law."], answer: 1 },
-          { q: "What does the writer say about countries that have upgraded successfully?", options: ["They appear to have mastered production before developing their own products.", "They moved straight into design and branding.", "They avoided assembly work altogether."], answer: 0 },
-          { q: "What is the writer's main conclusion?", options: ["Countries should leave global value chains.", "Joining a global chain guarantees economic success.", "The position a country holds in the chain matters most."], answer: 2 },
+          { q: "Why does the writer call the label \"Made in Vietnam\" arguably misleading?", options: ["The phone was designed in Vietnam.", "The parts of the product come from many countries.", "The label is not required by law.", "The phone is sold mainly in Vietnam."], answer: 1 },
+          { q: "What does the writer say about countries that have upgraded successfully?", options: ["They appear to have mastered production before developing their own products.", "They moved straight into design and branding.", "They avoided assembly work altogether.", "They depended mainly on foreign investment."], answer: 0 },
+          { q: "What is the writer's main conclusion?", options: ["Countries should leave global value chains.", "Joining a global chain guarantees economic success.", "The position a country holds in the chain matters most.", "Shorter supply chains are always safer."], answer: 2 },
         ],
       },
     ],
@@ -213,26 +242,26 @@ export const C1_04: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "How were the firms in the survey chosen?", options: ["at random from an official list", "because they agreed to be interviewed", "because they were the largest in the park"], answer: 1 },
-          { q: "Why does the tutor object to the word proves?", options: ["The sample is too small for such a strong claim.", "The managers gave inaccurate answers.", "The article disagrees with the finding."], answer: 0 },
-          { q: "What other explanation for the difference does the tutor suggest?", options: ["the age of the firms", "the location of the firms", "the size of the firms"], answer: 2 },
-          { q: "What does the tutor say a summary should contain?", options: ["a shorter version of every section", "the main argument and the key evidence", "the best quotes from the interviews"], answer: 1 },
+          { q: "How were the firms in the survey chosen?", options: ["at random from an official list", "because they agreed to be interviewed", "because they were the largest in the park", "because they had worked with the university before"], answer: 1 },
+          { q: "Why does the tutor object to the word proves?", options: ["The sample is too small for such a strong claim.", "The managers gave inaccurate answers.", "The article disagrees with the finding.", "The survey asked the wrong questions."], answer: 0 },
+          { q: "What other explanation for the difference does the tutor suggest?", options: ["the age of the firms", "the location of the firms", "the size of the firms", "the experience of the managers"], answer: 2 },
+          { q: "What does the tutor say a summary should contain?", options: ["a shorter version of every section", "the main argument and the key evidence", "the best quotes from the interviews", "the student's own opinion of the article"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "C1 Advanced Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Firms interviewed: [[thirty-two|32]]",
-          "Companies contacted: about [[ninety|90]]",
-          "Main skills problem: finding [[engineers]] with design experience",
-          "Most common obstacle to doing more design work: [[cost]]",
-          "Summary length: no more than [[two hundred|200]] words",
-          "Revised version due: [[Thursday]]",
+          "The researchers interviewed [[thirty-two|32]] firms.",
+          "They contacted about [[ninety|90]] companies in total.",
+          "The main skills problem is finding [[engineers]] with design experience.",
+          "The most common obstacle to doing more design work is [[cost]].",
+          "The summary should be no more than [[two hundred|200]] words.",
+          "The revised version is due on [[Thursday]].",
         ],
       },
     ],

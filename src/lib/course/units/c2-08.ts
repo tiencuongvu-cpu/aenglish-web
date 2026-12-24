@@ -8,7 +8,7 @@ export const C2_08: CourseUnit = {
   title: "Explaining science",
   theme: "Science communication",
   topic: "science",
-  ielts: "C2 Proficiency Writing: essay and review; C2 Proficiency Speaking: long turn and collaborative task; IELTS Listening Part 4 at Band 8–9: following and summarising an academic lecture",
+  ielts: "C2 Proficiency Writing: essay and review; C2 Proficiency Speaking: long turn and collaborative task; C2 Proficiency Reading Part 7: multiple matching; C2 Proficiency Listening Part 2: following and summarising an academic lecture",
   goals: [
     "read a long article on science communication and follow the writer's line of argument",
     "paraphrase and summarise with precision, keeping the exact strength and scope of a claim",
@@ -43,43 +43,71 @@ export const C2_08: CourseUnit = {
     words: 0,
     tasks: [
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For questions 1–8, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "Scientists have usually been rewarded more for specialist publications than for public communication.", answer: "YES" },
-          { q: "A statistically significant result is always important for individual patients.", answer: "NO" },
-          { q: "Journalists are mainly responsible for exaggerated science stories.", answer: "NO" },
-          { q: "Science reporting on television is generally more accurate than reporting in newspapers.", answer: "NOT GIVEN" },
-          { q: "Metaphors should be used in science communication, but with care.", answer: "YES" },
+          {
+            q: "In which paragraph does the writer describe a classroom experiment involving a familiar song?",
+            answer: 0,
+          },
+          {
+            q: "explain why public understanding of science matters in a democracy?",
+            answer: 1,
+          },
+          {
+            q: "point out that some everyday words have a special meaning for scientists?",
+            answer: 2,
+          },
+          {
+            q: "explain how careful statements of uncertainty can be misunderstood?",
+            answer: 3,
+          },
+          {
+            q: "suggest that exaggeration often starts before journalists are involved?",
+            answer: 4,
+          },
+          {
+            q: "warn that comparisons used to explain ideas can also mislead?",
+            answer: 5,
+          },
+          {
+            q: "describe an older explanation of why people distrust science?",
+            answer: 6,
+          },
+          {
+            q: "compare good explanation to translation?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C2 Proficiency Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
           {
             q: "What does the tapping exercise in paragraph A illustrate?",
-            options: ["Students overestimate how much others can understand from what they share.", "Most people cannot recognise music from rhythm alone.", "Physics students learn best through practical exercises."],
+            options: ["Students overestimate how much others can understand from what they share.", "Most people cannot recognise music from rhythm alone.", "Physics students learn best through practical exercises.", "Listeners usually guess the song correctly."],
             answer: 0,
           },
           {
             q: "What surprising finding is reported in paragraph E?",
-            options: ["Newspapers rarely read university press releases.", "Cautious press releases did not seem to receive much less attention.", "Scientists usually refuse to approve press releases."],
+            options: ["Newspapers rarely read university press releases.", "Cautious press releases did not seem to receive much less attention.", "Scientists usually refuse to approve press releases.", "Most press releases are written by journalists."],
             answer: 1,
           },
           {
             q: "What is the purpose of the Mekong Delta example in paragraph G?",
-            options: ["to show that farmers distrust scientific data", "to show that the deficit model works well in rural areas", "to show the benefits of treating the public as partners"],
+            options: ["to show that farmers distrust scientific data", "to show that the deficit model works well in rural areas", "to show the benefits of treating the public as partners", "to show that metaphors confuse non-specialists"],
             answer: 2,
           },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Once we understand something, we suffer from the [[curse of knowledge|curse]] and cannot imagine not understanding it.",
@@ -207,26 +235,26 @@ export const C2_08: CourseUnit = {
     tasks: [
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion (Part 4)",
-        instruction: "Complete the notes. Write ONE WORD ONLY for each answer.",
+        title: "C2 Proficiency Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
           "The temperature difference is usually greatest at [[night]].",
-          "Cause 1: materials such as concrete and asphalt store heat; [[dark]] surfaces are especially effective.",
-          "Cause 2: little vegetation, so less natural [[cooling]]",
-          "Cause 3: waste heat; more air conditioning creates a feedback [[loop]].",
-          "Cause 4: urban canyons trap heat and block the [[wind]].",
-          "Measurement: thermal imaging from [[satellites]]",
-          "Solutions: cool roofs, street trees and bringing [[water]] back into cities",
+          "Materials such as concrete and asphalt store heat, and [[dark]] surfaces are especially effective at this.",
+          "With little vegetation, there is less natural [[cooling]].",
+          "Waste heat from air conditioning creates a feedback [[loop]].",
+          "Urban canyons trap heat and block the [[wind]].",
+          "Heat is measured using thermal imaging from [[satellites]].",
+          "Solutions include cool roofs, street trees and bringing [[water]] back into cities.",
         ],
       },
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C2 Proficiency Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "The lecturer compares evapotranspiration to", options: ["the way a fridge works.", "sweating in the human body.", "rain falling on a roof."], answer: 1 },
-          { q: "What does the lecturer find ingenious?", options: ["fixing sensors to delivery motorbikes", "using fixed weather stations", "painting roofs white"], answer: 0 },
-          { q: "What does the lecturer say about the solutions?", options: ["Cool roofs alone are enough in most cities.", "Trees are more effective than water.", "They work best in combination."], answer: 2 },
+          { q: "The lecturer compares evapotranspiration to", options: ["the way a fridge works.", "sweating in the human body.", "rain falling on a roof.", "the wind in a forest."], answer: 1 },
+          { q: "What does the lecturer find ingenious?", options: ["fixing sensors to delivery motorbikes", "using fixed weather stations", "painting roofs white", "planting trees along rivers"], answer: 0 },
+          { q: "What does the lecturer say about the solutions?", options: ["Cool roofs alone are enough in most cities.", "Trees are more effective than water.", "They work best in combination.", "They are too expensive for most cities."], answer: 2 },
         ],
       },
     ],
@@ -412,5 +440,5 @@ export const C2_08: CourseUnit = {
     },
   ],
 
-  vnTip: "Khi tóm tắt hoặc paraphrase, đừng chỉ thay từ đồng nghĩa: hãy kiểm tra ba thứ của câu gốc là độ chắc chắn (may, suggest, show), phạm vi (some, most, all) và điều kiện (in this study, under these conditions). Ở IELTS Listening Part 4, đọc trước các chỗ trống và đoán loại từ cần điền, vì bài giảng chỉ nói một lần.",
+  vnTip: "Khi tóm tắt hoặc paraphrase, đừng chỉ thay từ đồng nghĩa: hãy kiểm tra ba thứ của câu gốc là độ chắc chắn (may, suggest, show), phạm vi (some, most, all) và điều kiện (in this study, under these conditions). Ở C2 Proficiency Listening Part 2, đọc trước các chỗ trống và đoán loại từ cần điền, vì bài giảng chỉ nói một lần.",
 };

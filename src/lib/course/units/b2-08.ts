@@ -42,21 +42,41 @@ export const B2_08: CourseUnit = {
     words: 0,
     tasks: [
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the reading? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "The Nguyễn family's phở shop opened before the foreign restaurants on the same block.", answer: "NOT GIVEN" },
-          { q: "Minh studied in Australia before returning to Vietnam.", answer: "TRUE" },
-          { q: "Factory-made lanterns cost more than Mrs Thu's lanterns.", answer: "FALSE" },
-          { q: "Both of Mrs Thu's children work for international companies.", answer: "TRUE" },
-          { q: "Dr Tâm thinks Vietnamese is in danger of disappearing.", answer: "FALSE" },
+          {
+            q: "In which paragraph does the writer describe someone changing a family business for foreign customers?",
+            answer: 1,
+          },
+          {
+            q: "mention cheaper copies of a handmade product?",
+            answer: 2,
+          },
+          {
+            q: "report an expert's view that cultures have always borrowed from each other?",
+            answer: 3,
+          },
+          {
+            q: "say which languages an expert is most concerned about?",
+            answer: 4,
+          },
+          {
+            q: "describe local traditions becoming popular in other countries?",
+            answer: 5,
+          },
+          {
+            q: "describe a craftswoman finding a new way to pass on her skills?",
+            answer: 6,
+          },
         ],
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Matching opinions to people",
+        title: "Reading skills: Matching opinions to people",
         instruction: "Who expresses each opinion? Choose the correct person. You may choose a person more than once.",
         items: [
           { q: "Meeting other cultures can make people value their own culture more.", options: ["Nguyễn Đức Minh", "Trương Thị Thu", "Dr Phan Minh Tâm"], answer: 0 },
@@ -67,7 +87,7 @@ export const B2_08: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary of paragraphs F and G. Choose NO MORE THAN TWO WORDS from the reading for each answer.",
         items: [
           "Some young musicians have combined folk singing with [[electronic beats]].",
@@ -208,8 +228,8 @@ export const B2_08: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Listen once. Choose the correct answer, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "Why does Khánh mention his grandmother?", options: ["to describe her job at the market", "to show how traditional knowledge is being lost", "to explain why he moved to Hà Nội"], answer: 1 },
           { q: "What surprised Sophie when she first came to Vietnam?", options: ["how traditional everything was", "how Western the cities were", "how old and new were mixed together"], answer: 2 },
@@ -218,8 +238,8 @@ export const B2_08: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Sentence completion",
-        instruction: "Listen again. Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
           "Sophie is an exchange student from [[Australia]].",
           "Each speaker has [[three minutes|3 minutes]] for the opening speech.",

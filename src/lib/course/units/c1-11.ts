@@ -8,11 +8,11 @@ export const C1_11: CourseUnit = {
   title: "Truth and trust",
   theme: "Media",
   topic: "society",
-  ielts: "C1 Advanced Writing: essay and report; C1 Advanced Speaking: long turn and collaborative task; IELTS Reading: the writer's purpose and opinion (Yes / No / Not Given and multiple choice)",
+  ielts: "C1 Advanced Writing: essay and report; C1 Advanced Speaking: long turn and collaborative task; C1 Advanced Reading Parts 5 and 8: the writer's purpose and opinion; C1 Advanced Listening Parts 2 and 3",
   goals: [
     "read an opinion article critically and identify the writer's purpose, attitude and views",
     "report and evaluate sources precisely with verbs such as claim, contend, maintain and concede, and adverbs such as allegedly",
-    "follow a tutorial in which students evaluate three sources, and complete IELTS-style tasks",
+    "follow a tutorial in which students evaluate three sources, and complete C1 Advanced Listening Part 3 tasks",
     "use intonation (fall, fall-rise, rise-fall) to show certainty, doubt and surprise",
     "compare pictures of people dealing with news, and discuss with a partner how far different sources can be trusted (C1 Advanced Speaking)",
     "write a C1 Advanced essay on who should stop false information online and a report on how students get their news",
@@ -44,33 +44,59 @@ export const C1_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: The writer's purpose and opinion",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
-          { q: "Why does the writer describe the strawberry video in paragraph A?", options: ["to criticise the farmer's growing methods", "to show how easily a weak claim can become news", "to argue that videos should be removed from social media"], answer: 1 },
-          { q: "What is the main purpose of paragraph C?", options: ["to explain how reporting verbs signal different levels of confidence", "to complain that journalists use too many difficult words", "to teach readers how to write a news report"], answer: 0 },
-          { q: "In paragraph E, the writer suggests that extreme scepticism is", options: ["a sensible response to misinformation", "as unhelpful as believing everything", "the best way to become well informed"], answer: 1 },
-          { q: "Which best summarises the writer's overall argument?", options: ["Journalists are mainly responsible for false stories.", "Readers should trust nothing they read online.", "Trust depends on careful choices about how evidence is described and read."], answer: 2 },
+          { q: "Why does the writer describe the strawberry video in paragraph A?", options: ["to criticise the farmer's growing methods", "to show how easily a weak claim can become news", "to argue that videos should be removed from social media", "to suggest that music can improve harvests"], answer: 1 },
+          { q: "What is the main purpose of paragraph C?", options: ["to explain how reporting verbs signal different levels of confidence", "to complain that journalists use too many difficult words", "to teach readers how to write a news report", "to show that scientists rarely speak clearly"], answer: 0 },
+          { q: "In paragraph E, the writer suggests that extreme scepticism is", options: ["a sensible response to misinformation", "as unhelpful as believing everything", "the best way to become well informed", "more common among young readers"], answer: 1 },
+          { q: "Which best summarises the writer's overall argument?", options: ["Journalists are mainly responsible for false stories.", "Readers should trust nothing they read online.", "Trust depends on careful choices about how evidence is described and read.", "Schools should replace news with lessons on research methods."], answer: 2 },
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For questions 1–8, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "The original story about the farmer reached more people than the correction did.", answer: "YES" },
-          { q: "The farmer deliberately tried to mislead the public.", answer: "NO" },
-          { q: "Journalists should stop using the word \"allegedly\".", answer: "NOT GIVEN" },
-          { q: "Stories that name their experts are more useful than stories that do not.", answer: "YES" },
-          { q: "There is clear evidence that school lessons on tracing stories have long-lasting effects.", answer: "NO" },
-          { q: "Telling people to doubt everything can make them rely more on their existing beliefs.", answer: "YES" },
-          { q: "Fact-checking websites are the most effective way to fight misinformation.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer describe a claim that spread quickly online?",
+            answer: 0,
+          },
+          {
+            q: "argue that the story is typical of how evidence is usually reported?",
+            answer: 1,
+          },
+          {
+            q: "explain how the choice of reporting verb can suggest doubt?",
+            answer: 2,
+          },
+          {
+            q: "criticise a phrase that does not say who the source is?",
+            answer: 3,
+          },
+          {
+            q: "argue that doubting everything is not the answer?",
+            answer: 4,
+          },
+          {
+            q: "suggest some habits readers could develop?",
+            answer: 5,
+          },
+          {
+            q: "describe lessons in which students find out where a story began?",
+            answer: 6,
+          },
+          {
+            q: "return to the person mentioned at the start of the article?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary of the writer's three habits. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "First, find out where a claim originally came from, not who repeated it [[most recently]].",
@@ -182,7 +208,7 @@ export const C1_11: CourseUnit = {
   listening: {
     title: "Tutorial: following a claim back to its source",
     context:
-      "You will hear a tutorial. Two students, Linh and Raj, are writing an essay about whether music helps students remember. They discuss three sources with their tutor, Dr Wells. This is like IELTS Listening Part 3.",
+      "You will hear a tutorial. Two students, Linh and Raj, are writing an essay about whether music helps students remember. They discuss three sources with their tutor, Dr Wells.",
     speakers: {
       "Dr Wells": "male, British, university tutor, dry sense of humour",
       Linh: "female, Vietnamese, media studies student, fluent and careful",
@@ -223,26 +249,26 @@ export const C1_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening Part 3: Questions 1–4",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "What does Dr Wells say about the website's commercial interest?", options: ["It shows that the claim is false.", "It is not important for the essay.", "It does not by itself prove the claim is wrong."], answer: 2 },
-          { q: "Where do the students think the figure of forty per cent came from?", options: ["a mistake in the newspaper article", "a misreading of a chart", "a different study"], answer: 1 },
-          { q: "What does Dr Wells suggest they do with the blog post?", options: ["use it to show how a claim changes as it spreads", "leave it out of the essay", "contact the owner of the website"], answer: 0 },
-          { q: "What is the students' next step?", options: ["find out who funded the newspaper", "look for studies that repeated the experiment", "interview the lead researcher"], answer: 1 },
+          { q: "What does Dr Wells say about the website's commercial interest?", options: ["It shows that the claim is false.", "It is not important for the essay.", "It does not by itself prove the claim is wrong.", "It should be mentioned in the introduction."], answer: 2 },
+          { q: "Where do the students think the figure of forty per cent came from?", options: ["a mistake in the newspaper article", "a misreading of a chart", "a different study", "a figure invented by the blogger"], answer: 1 },
+          { q: "What does Dr Wells suggest they do with the blog post?", options: ["use it to show how a claim changes as it spreads", "leave it out of the essay", "contact the owner of the website", "quote it as their main source"], answer: 0 },
+          { q: "What is the students' next step?", options: ["find out who funded the newspaper", "look for studies that repeated the experiment", "interview the lead researcher", "rewrite their introduction"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening Part 3: Questions 5–10",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "C1 Advanced Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Blog post: claims memory improves by [[40|forty]] per cent",
-          "Blog post: no author; the website sells study [[playlists]]",
-          "Newspaper article: the researcher concedes the [[sample]] was small",
-          "Original report: [[64|sixty-four]] participants, all university students",
-          "Music with [[lyrics]]: worse results than studying in silence",
-          "Next tutorial: in two weeks, on the [[fourteenth|14th]]",
+          "The blog post claims that memory improves by [[40|forty]] per cent.",
+          "The blog post has no author, and the website sells study [[playlists]].",
+          "In the newspaper article, the researcher concedes that the [[sample]] was small.",
+          "The original report had [[64|sixty-four]] participants, all university students.",
+          "Music with [[lyrics]] gave worse results than studying in silence.",
+          "The next tutorial is in two weeks, on the [[fourteenth|14th]].",
         ],
       },
     ],

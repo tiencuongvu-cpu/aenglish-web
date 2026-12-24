@@ -44,7 +44,7 @@ export const C1_05: CourseUnit = {
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The text has eight paragraphs, A–H. Choose the correct heading for paragraphs B, C, E, G and H from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Why patients avoid the first point of contact",
@@ -65,21 +65,49 @@ export const C1_05: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For questions 1–8, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "Some of the patients queuing at the central hospital have conditions that need advanced treatment.", answer: "TRUE" },
-          { q: "In the pilot province, patients who arrived at the district hospital without a referral were refused treatment.", answer: "FALSE" },
-          { q: "Most of the nurses who left the commune stations went to work in private hospitals.", answer: "NOT GIVEN" },
-          { q: "The video links between the stations and the district hospital were less reliable in the rainy season.", answer: "TRUE" },
-          { q: "The evaluators were confident that the improvements would continue after the extra funding ended.", answer: "FALSE" },
+          {
+            q: "In which paragraph does the writer describe patients travelling long distances to see a specialist?",
+            answer: 0,
+          },
+          {
+            q: "use a shape to describe how a health system should be organised?",
+            answer: 1,
+          },
+          {
+            q: "argue that patients have good reasons for avoiding local clinics?",
+            answer: 2,
+          },
+          {
+            q: "describe a system in which every resident is linked to one clinic or doctor?",
+            answer: 3,
+          },
+          {
+            q: "describe local clinics being connected to a hospital by video?",
+            answer: 4,
+          },
+          {
+            q: "report a fall in unnecessary hospital visits?",
+            answer: 5,
+          },
+          {
+            q: "question whether improvements will last when extra money stops?",
+            answer: 6,
+          },
+          {
+            q: "conclude that people's confidence matters more than technical changes?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "In a well-balanced system, most everyday problems are dealt with by [[primary care]].",
@@ -213,25 +241,25 @@ export const C1_05: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "Why is the hotline free to use?", options: ["The provincial government pays for every call.", "It is cheaper than a visit to the clinic.", "A fee would put off the people who most need advice."], answer: 2 },
-          { q: "Why did some specialists object to the pathway at first?", options: ["The video consultations took time they preferred to spend on surgery.", "Patients arrived at the hospital without their test results.", "They had to write too many discharge summaries."], answer: 0 },
-          { q: "According to the lecturer, what makes the pathway successful?", options: ["advanced technology at every stage", "clear responsibility at each stage and information moving both ways", "extra funding for the district hospital"], answer: 1 },
+          { q: "Why is the hotline free to use?", options: ["The provincial government pays for every call.", "It is cheaper than a visit to the clinic.", "A fee would put off the people who most need advice.", "Most callers only need simple information."], answer: 2 },
+          { q: "Why did some specialists object to the pathway at first?", options: ["The video consultations took time they preferred to spend on surgery.", "Patients arrived at the hospital without their test results.", "They had to write too many discharge summaries.", "They did not trust the nurses' colour codes."], answer: 0 },
+          { q: "According to the lecturer, what makes the pathway successful?", options: ["advanced technology at every stage", "clear responsibility at each stage and information moving both ways", "extra funding for the district hospital", "a reduction in the number of patients"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Flow-chart completion",
-        instruction: "Complete the flow chart. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "C1 Advanced Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Stage 1: The patient calls a [[hotline]] staffed by nurses and is given a colour code.",
-          "Yellow code: see a doctor within [[24|twenty-four]] hours.",
-          "Stage 2: Green and yellow cases go to the commune [[station]].",
-          "Stage 3: A [[video]] consultation with a district specialist.",
-          "Stage 4: Electronic referral; the date and time are sent by [[text]] message.",
-          "Stage 5: The hospital sends a discharge [[summary]] back to the commune.",
+          "First, the patient calls a [[hotline]] staffed by nurses and is given a colour code.",
+          "A patient with a yellow code should see a doctor within [[24|twenty-four]] hours.",
+          "Green and yellow cases go to the commune [[station]].",
+          "The next stage is a [[video]] consultation with a district specialist.",
+          "After an electronic referral, the date and time are sent by [[text]] message.",
+          "The hospital sends a discharge [[summary]] back to the commune.",
           "A nurse phones the patient within a [[week]] of treatment.",
         ],
       },

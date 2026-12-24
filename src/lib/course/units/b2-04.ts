@@ -43,7 +43,7 @@ export const B2_04: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Matching information",
+        title: "Reading skills: Matching information",
         instruction: "The text has seven paragraphs, A to G. Which paragraph contains the following information? Choose the correct letter.",
         items: [
           { q: "an example of an earlier technology that led to new kinds of jobs", options: ["A", "B", "C", "D", "E", "F", "G"], answer: 1 },
@@ -53,21 +53,41 @@ export const B2_04: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "The warehouse now employs fewer than one hundred people.", answer: "TRUE" },
-          { q: "When computers arrived in offices, no jobs were lost.", answer: "FALSE" },
-          { q: "The robots in the warehouse were made in Vietnam.", answer: "NOT GIVEN" },
-          { q: "All of the warehouse's original workers chose to retrain.", answer: "FALSE" },
-          { q: "Some countries are testing a shorter working week.", answer: "TRUE" },
+          {
+            q: "In which paragraph does the writer give figures showing how many workers a building once needed?",
+            answer: 0,
+          },
+          {
+            q: "describe two opposing views about the future?",
+            answer: 1,
+          },
+          {
+            q: "explain which kinds of work are hardest for machines to take over?",
+            answer: 2,
+          },
+          {
+            q: "say that a company offered training to its staff?",
+            answer: 3,
+          },
+          {
+            q: "point out that new jobs may appear far from where old jobs were lost?",
+            answer: 4,
+          },
+          {
+            q: "mention a change to how many hours people work?",
+            answer: 5,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Researchers say it is more useful to think about [[tasks]] than about whole jobs.",
@@ -212,8 +232,8 @@ export const B2_04: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "What does Mai say about the graduates her university surveyed?", options: ["Most of them had lost their jobs to automation.", "Many were anxious, but most were doing well.", "Very few of them were worried about the future."], answer: 1 },
           { q: "Which skill does Mai say surprises people?", options: ["the ability to learn quickly", "working with data", "speaking English"], answer: 0 },
@@ -223,15 +243,15 @@ export const B2_04: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Graduates surveyed each year: about [[2,000|2000|two thousand]]",
-          "Graduates worried about automation: around [[60%|60 per cent|sixty per cent|60 percent]]",
-          "Area with a big skills shortage: [[green jobs]]",
-          "Example: installing [[solar panels]]",
-          "By age 40, a graduate will have worked for at least [[five|5]] employers",
-          "Advice: keep a simple [[record]] of what you learn from each job",
+          "The survey covers about [[2,000|2000|two thousand]] graduates each year.",
+          "Around [[60%|60 per cent|sixty per cent|60 percent]] of graduates are worried about automation.",
+          "There is a big skills shortage in what the speaker calls [[green jobs]].",
+          "One example of this work is installing [[solar panels]].",
+          "By the age of 40, a graduate will have worked for at least [[five|5]] employers.",
+          "The speaker advises keeping a simple [[record]] of what you learn from each job.",
         ],
       },
     ],

@@ -12,7 +12,7 @@ export const C2_05: CourseUnit = {
   goals: [
     "follow a dense academic article on how wellbeing is measured and identify the writer's views",
     "use approximation and precise quantifiers (just under, a fraction of, a handful of) accurately",
-    "understand a public lecture that reports survey findings and answer IELTS-style questions on it",
+    "understand a public lecture that reports survey findings and answer C2 Proficiency Listening questions on it",
     "say decimals, fractions, percentages and large numbers fluently and with natural stress",
     "discuss what contributes to wellbeing with a partner, then speak with nuance for two minutes on a question card (C2 Proficiency Speaking)",
     "write a C2 Proficiency essay that evaluates two texts on measuring progress and an article about what really matters in life",
@@ -45,8 +45,8 @@ export const C2_05: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct answer, A, B or C.",
+        title: "C2 Proficiency Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
           {
             q: "What point does the writer make about the national output figure in paragraph A?",
@@ -54,6 +54,7 @@ export const C2_05: CourseUnit = {
               "It was designed to measure welfare but failed to do so.",
               "It ignored economic activity caused by natural disasters.",
               "Its popularity owed more to practicality than to what it revealed.",
+              "It was replaced too quickly by newer measures.",
             ],
             answer: 2,
           },
@@ -63,6 +64,7 @@ export const C2_05: CourseUnit = {
               "a person's judgement of their life and their daily feelings can differ.",
               "parents are generally less satisfied than retired people.",
               "questions about feelings are more reliable than questions about judgements.",
+              "young parents are rarely asked about their lives.",
             ],
             answer: 0,
           },
@@ -72,27 +74,60 @@ export const C2_05: CourseUnit = {
               "money has little real effect on how people feel.",
               "the same sum matters far more to a poorer household.",
               "people judge their income against their neighbours' income.",
+              "extra income is usually spent rather than saved.",
             ],
             answer: 1,
           },
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For questions 1–9, choose from the paragraphs (A–I). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H", "Paragraph I"],
         items: [
-          { q: "The national output figure gives an unreliable picture of how well people's lives are going.", answer: "YES" },
-          { q: "Concerns that the weather distorts life-satisfaction answers have been completely disproved.", answer: "NO" },
-          { q: "Doubts about comparing scores across cultures are more justified than doubts about the stability of answers.", answer: "YES" },
-          { q: "The vignette method is likely to be adopted by most countries within the next few years.", answer: "NOT GIVEN" },
-          { q: "Wellbeing data should eventually replace economic statistics.", answer: "NO" },
+          {
+            q: "In which paragraph does the writer explain why one figure was used for so long to judge a nation?",
+            answer: 0,
+          },
+          {
+            q: "describe a simple question used to measure life satisfaction?",
+            answer: 1,
+          },
+          {
+            q: "report that answers may be affected by things like the weather?",
+            answer: 2,
+          },
+          {
+            q: "question whether people in different cultures use a scale in the same way?",
+            answer: 3,
+          },
+          {
+            q: "point out how quickly people get used to changes in their lives?",
+            answer: 4,
+          },
+          {
+            q: "consider the link between income and satisfaction?",
+            answer: 5,
+          },
+          {
+            q: "give an example of a government choosing between two projects?",
+            answer: 6,
+          },
+          {
+            q: "warn that a measure may become unreliable once it is a target?",
+            answer: 7,
+          },
+          {
+            q: "conclude that measurement must be done with humility?",
+            answer: 8,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN THREE WORDS from the text for each answer.",
         items: [
           "Questions about feelings ask how much of the previous day a person spent anxious, cheerful or [[bored]].",
@@ -242,26 +277,26 @@ export const C2_05: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct answer, A, B or C.",
+        title: "C2 Proficiency Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "What did Dr Lâm expect when the survey began?", options: ["that loneliness would be the main finding", "that income would explain most of the results", "that the response rate would be low"], answer: 1 },
-          { q: "Why is Dr Lâm cautious about the results on parks?", options: ["Too few residents live near a park.", "The effect on anxiety was very small.", "People who live near parks may differ in other ways."], answer: 2 },
-          { q: "What happened when the survey moved to tablets?", options: ["The average score fell slightly.", "The response rate went up.", "Answers became less consistent."], answer: 0 },
+          { q: "What did Dr Lâm expect when the survey began?", options: ["that loneliness would be the main finding", "that income would explain most of the results", "that the response rate would be low", "that older residents would be the least satisfied"], answer: 1 },
+          { q: "Why is Dr Lâm cautious about the results on parks?", options: ["Too few residents live near a park.", "The effect on anxiety was very small.", "People who live near parks may differ in other ways.", "The parks were opened too recently."], answer: 2 },
+          { q: "What happened when the survey moved to tablets?", options: ["The average score fell slightly.", "The response rate went up.", "Answers became less consistent.", "Fewer older residents took part."], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "C2 Proficiency Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Sample: roughly [[12,000|12000]] residents every two years",
-          "Response rate in the latest round: [[61]] per cent",
-          "Strongest predictor: having someone to rely on in a [[crisis]]",
-          "Satisfaction falls by about 0.1 for every extra [[ten|10]] minutes of a one-way journey",
-          "Loneliness highest among people aged 18 to [[twenty-four|24]]",
-          "Council action 1: part of transport budget moved to bus [[lanes]]",
-          "Council action 2: evening [[clubs]] for young newcomers",
+          "The survey questions roughly [[12,000|12000]] residents every two years.",
+          "The response rate in the latest round was [[61]] per cent.",
+          "The strongest predictor is having someone to rely on in a [[crisis]].",
+          "Satisfaction falls by about 0.1 for every extra [[ten|10]] minutes of a one-way journey.",
+          "Loneliness is highest among people aged 18 to [[twenty-four|24]].",
+          "The council moved part of its transport budget to bus [[lanes]].",
+          "The council also set up evening [[clubs]] for young newcomers.",
         ],
       },
     ],

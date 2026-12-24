@@ -44,7 +44,7 @@ export const C1_06: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Matching information",
+        title: "Reading skills: Matching information",
         instruction: "The text has eight paragraphs, A–H. Which paragraph contains the following information? Choose the correct letter, A–H.",
         items: [
           { q: "a description of how one tutor was designed to reply to requests for help", options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 4 },
@@ -54,21 +54,49 @@ export const C1_06: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For questions 1–8, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "AI tutors are clearly very effective at certain tasks.", answer: "YES" },
-          { q: "Learners should be protected from difficulty wherever possible.", answer: "NO" },
-          { q: "Teachers will need less professional training in the future.", answer: "NOT GIVEN" },
-          { q: "Under the right conditions, AI tools could reduce inequality between learners.", answer: "YES" },
-          { q: "The second version of the tutor in the trial should be used in all secondary schools.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer point out that individual help was once available only to wealthy families?",
+            answer: 0,
+          },
+          {
+            q: "list the strengths of computer tutoring systems?",
+            answer: 1,
+          },
+          {
+            q: "report that an advantage disappeared when students faced unfamiliar problems?",
+            answer: 2,
+          },
+          {
+            q: "explain why some difficulty can be good for learning?",
+            answer: 3,
+          },
+          {
+            q: "describe a version of the software that answered requests for help with a question?",
+            answer: 4,
+          },
+          {
+            q: "say how teachers used the time they saved?",
+            answer: 5,
+          },
+          {
+            q: "raise a concern about students who lack the right equipment at home?",
+            answer: 6,
+          },
+          {
+            q: "suggest what we should really want students to be able to do?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary. Choose ONE WORD ONLY from the text for each answer.",
         items: [
           "In the Đà Nẵng trial, students with AI tutors did better than the others on [[routine]] questions.",
@@ -217,26 +245,26 @@ export const C1_06: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "According to Linh, what was the main benefit of the AI marking trial?", options: ["Grades became more accurate.", "Students received feedback much sooner.", "Lecturers had fewer essays to read."], answer: 1 },
-          { q: "What is Marco's main concern about AI marking?", options: ["It rewards how an essay looks more than the quality of its argument.", "It is too expensive for most universities.", "Students will stop reading their feedback."], answer: 0 },
-          { q: "What point does the tutor make about human markers?", options: ["They give more useful comments than machines.", "They are often too generous.", "Their grades can vary depending on when they mark."], answer: 2 },
-          { q: "What did the faculty decide to do?", options: ["stop using AI marking completely", "use AI feedback only for practice essays", "let AI mark all first-year essays"], answer: 1 },
+          { q: "According to Linh, what was the main benefit of the AI marking trial?", options: ["Grades became more accurate.", "Students received feedback much sooner.", "Lecturers had fewer essays to read.", "Students wrote longer essays."], answer: 1 },
+          { q: "What is Marco's main concern about AI marking?", options: ["It rewards how an essay looks more than the quality of its argument.", "It is too expensive for most universities.", "Students will stop reading their feedback.", "It cannot recognise copied work."], answer: 0 },
+          { q: "What point does the tutor make about human markers?", options: ["They give more useful comments than machines.", "They are often too generous.", "Their grades can vary depending on when they mark.", "They find marking first-year essays difficult."], answer: 2 },
+          { q: "What did the faculty decide to do?", options: ["stop using AI marking completely", "use AI feedback only for practice essays", "let AI mark all first-year essays", "run the trial again next year before deciding"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "C1 Advanced Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Time to receive feedback: two days instead of three [[weeks]]",
-          "Students who opened their feedback: from about 40% to over [[80|eighty]]%",
-          "Lecturers checked one essay in every [[5|five]]",
-          "Lecturer's grade replaced the AI grade in about [[12|twelve]]% of cases",
-          "Slightly higher AI scores: students from [[international]] schools",
-          "Next week: a reflection on the purpose of [[feedback]]",
+          "Students received feedback in two days instead of three [[weeks]].",
+          "The share of students who opened their feedback rose from about 40% to over [[80|eighty]]%.",
+          "Lecturers checked one essay in every [[5|five]].",
+          "The lecturer's grade replaced the AI grade in about [[12|twelve]]% of cases.",
+          "Students from [[international]] schools received slightly higher AI scores.",
+          "Next week, students will write a reflection on the purpose of [[feedback]].",
         ],
       },
     ],

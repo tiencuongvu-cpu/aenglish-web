@@ -43,7 +43,7 @@ export const B2_12: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Matching features",
+        title: "Reading skills: Matching features",
         instruction: "Look at the following statements and the list of people. Match each statement with the correct person, A, B or C.",
         items: [
           { q: "1. warns that research results should not be applied too widely", options: ["Professor Anna Berg", "Dr Lê Hoàng Nam", "Trần Mai Phương"], answer: 1 },
@@ -53,22 +53,41 @@ export const B2_12: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "Most customers in Vietnam would like to return to paying with cash.", answer: "FALSE" },
-          { q: "In Dr Nam's experiment, students who used the app spent more than students who used cash.", answer: "TRUE" },
-          { q: "The students in Dr Nam's experiment were paid for taking part.", answer: "NOT GIVEN" },
-          { q: "All studies agree that digital payment makes people spend more.", answer: "FALSE" },
-          { q: "Banking apps can help people see what kinds of things they spend money on.", answer: "TRUE" },
-          { q: "Trần Mai Phương's courses are free for school leavers.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer explain why paying with cash may limit spending?",
+            answer: 1,
+          },
+          {
+            q: "describe an experiment in which people spent money in two different ways?",
+            answer: 2,
+          },
+          {
+            q: "suggest that people may change their spending habits after a few months?",
+            answer: 3,
+          },
+          {
+            q: "consider the effect of spending on the economy as a whole?",
+            answer: 4,
+          },
+          {
+            q: "describe a teacher's practical advice to young people?",
+            answer: 5,
+          },
+          {
+            q: "conclude that how people use technology matters more than the technology itself?",
+            answer: 6,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Handing over cash seems to act as a natural [[brake]] on spending.",
@@ -146,7 +165,7 @@ export const B2_12: CourseUnit = {
       {
         kind: "choice",
         title: "A. Choose the more academic version",
-        instruction: "Choose the sentence that is more suitable for an IELTS essay.",
+        instruction: "Choose the sentence that is more suitable for an academic essay.",
         items: [
           { q: "Choose the better sentence.", options: ["Prices went up a lot, and that made people buy less.", "The sharp rise in prices led to a fall in consumer spending."], answer: 1 },
           { q: "Choose the better sentence.", options: ["Online shopping is likely to increase the amount young people spend.", "Online shopping always makes all young people spend too much."], answer: 0 },
@@ -193,7 +212,7 @@ export const B2_12: CourseUnit = {
   listening: {
     title: "Lecture: measuring inflation",
     context:
-      "You will hear part of an introductory economics lecture about how inflation is measured. (IELTS Listening Part 4 style)",
+      "You will hear part of an introductory economics lecture about how inflation is measured.",
     speakers: {
       "Dr Whitfield": "female, British, university economics lecturer, clear and lively",
     },
@@ -210,8 +229,8 @@ export const B2_12: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Questions 1–3. Choose the correct letter, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "1. Why does food have a large weight in the basket?", options: ["Its price changes very often.", "Families spend a large part of their income on it.", "It is easy to measure."], answer: 1 },
           { q: "2. What do central banks usually do when inflation is high?", options: ["raise interest rates", "lower interest rates", "increase pensions"], answer: 0 },
@@ -220,16 +239,16 @@ export const B2_12: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Questions 4–10. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Inflation = a general rise in [[prices]] over time",
-          "The basket usually contains several [[hundred]] items",
-          "Prices are recorded every [[month]]",
-          "Most statistics offices review the basket every [[year]]",
-          "Example: 2,000,000 → 2,100,000 đồng = a rise of [[5|five]] per cent",
-          "Governments use the figure to adjust [[pensions]]",
-          "Reading for next week: chapter [[6|six]]",
+          "Inflation is a general rise in [[prices]] over time.",
+          "The basket usually contains several [[hundred]] items.",
+          "Prices are recorded every [[month]].",
+          "Most statistics offices review the basket every [[year]].",
+          "A rise from 2,000,000 to 2,100,000 đồng is a rise of [[5|five]] per cent.",
+          "Governments use the figure to adjust [[pensions]].",
+          "The reading for next week is chapter [[6|six]].",
         ],
       },
     ],

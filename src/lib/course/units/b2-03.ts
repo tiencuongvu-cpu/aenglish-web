@@ -8,7 +8,7 @@ export const B2_03: CourseUnit = {
   title: "Global health",
   theme: "Health",
   topic: "health",
-  ielts: "B2 First Writing: essay and report; B2 First Speaking: long turn and collaborative task; IELTS Reading: matching headings",
+  ielts: "B2 First Writing: essay and report; B2 First Speaking: long turn and collaborative task; B2 First Reading Part 7: multiple matching; B2 First Listening Parts 2 and 4",
   goals: [
     "read an academic-style article and match headings to paragraphs",
     "use the passive in all tenses and structures such as It is said that and is believed to have",
@@ -43,7 +43,7 @@ export const B2_03: CourseUnit = {
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The text has seven paragraphs, A to G. Choose the correct heading for each paragraph from the list of headings. There are more headings than paragraphs.",
         headings: [
           "A discovery that was ignored at first",
@@ -67,20 +67,41 @@ export const B2_03: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "In the nineteenth century, many cities took their drinking water straight from rivers.", answer: "TRUE" },
-          { q: "Oral rehydration solution can only be given safely in a hospital.", answer: "FALSE" },
-          { q: "Community health workers are usually paid more than visiting doctors.", answer: "NOT GIVEN" },
-          { q: "Some medicines have become less effective because they have been used too much.", answer: "TRUE" },
+          {
+            q: "In which paragraph does the writer give an example of an idea that was rejected at first?",
+            answer: 1,
+          },
+          {
+            q: "mention a problem that still affects many people today?",
+            answer: 2,
+          },
+          {
+            q: "explain how protecting one person can also protect others?",
+            answer: 3,
+          },
+          {
+            q: "describe a cheap treatment that parents can give at home?",
+            answer: 4,
+          },
+          {
+            q: "explain why local people may be trusted more than visitors?",
+            answer: 5,
+          },
+          {
+            q: "warn about difficulties that may lie ahead?",
+            answer: 6,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Cholera almost disappeared from many cities once sewage systems were built and water was [[filtered]].",
@@ -222,8 +243,8 @@ export const B2_03: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "Why will the event not be held at the health station?", options: ["The station is closed on Sundays.", "There is not enough space there.", "The school has offered its hall for free."], answer: 1 },
           { q: "Who will have a blood test for sugar levels?", options: ["everyone who books in advance", "children under twelve", "adults over forty"], answer: 2 },
@@ -233,15 +254,15 @@ export const B2_03: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Date: Sunday [[12|12th|twelfth]] October",
-          "Place: the hall of the [[primary school]] across the road",
-          "Before the blood test: do not eat [[breakfast]]",
-          "Children: bring the child's [[vaccination book]]",
-          "Dentist's talks: repeated every [[hour]], starting at 8 a.m.",
-          "Maximum number of people: about [[300|three hundred]]",
+          "The health day takes place on Sunday [[12|12th|twelfth]] October.",
+          "It will be held in the hall of the [[primary school]] across the road.",
+          "People having a blood test should not eat [[breakfast]].",
+          "Parents should bring their child's [[vaccination book]].",
+          "The dentist's talk is repeated every [[hour]], starting at 8 a.m.",
+          "The organisers can see about [[300|three hundred]] people on the day.",
         ],
       },
     ],

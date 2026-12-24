@@ -8,7 +8,7 @@ export const C2_09: CourseUnit = {
   title: "Privacy",
   theme: "Technology and rights",
   topic: "society",
-  ielts: "C2 Proficiency Writing: essay and report; C2 Proficiency Speaking: long turn and collaborative task; IELTS Reading: Yes / No / Not Given, headings and summary completion",
+  ielts: "C2 Proficiency Writing: essay and report; C2 Proficiency Speaking: long turn and collaborative task; C2 Proficiency Reading Part 7: multiple matching; C2 Proficiency Listening Parts 2 and 3",
   goals: [
     "follow the line of argument in a dense position paper on privacy and identify the writers' views",
     "choose between near-synonyms such as monitoring, surveillance and scrutiny, or consent and acquiescence, with precision",
@@ -44,22 +44,53 @@ export const C2_09: CourseUnit = {
     words: 0,
     tasks: [
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writers? Write YES if the statement agrees with the views of the writers, NO if the statement contradicts the views of the writers, or NOT GIVEN if it is impossible to say what the writers think about this.",
+        kind: "match",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For questions 1–9, choose from the paragraphs (A–I). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H", "Paragraph I"],
         items: [
-          { q: "Privacy should be regarded as more than a matter of individual taste.", answer: "YES" },
-          { q: "A company that says it is \"monitoring user experience\" is always describing its practices dishonestly.", answer: "NO" },
-          { q: "Privacy policies should be limited to a single page by law.", answer: "NOT GIVEN" },
-          { q: "Most people who keep information private do so because they have done something wrong.", answer: "NO" },
-          { q: "Large technology companies handle personal data more carefully than small businesses do.", answer: "NOT GIVEN" },
-          { q: "Fixed fines are an inadequate deterrent for large firms.", answer: "YES" },
+          {
+            q: "In which paragraph does the writer note that a key word is used in many different ways?",
+            answer: 0,
+          },
+          {
+            q: "distinguish between words with similar meanings?",
+            answer: 1,
+          },
+          {
+            q: "give the results of a survey about reading terms and conditions?",
+            answer: 2,
+          },
+          {
+            q: "challenge the claim that people with nothing to hide have nothing to fear?",
+            answer: 3,
+          },
+          {
+            q: "explain how small pieces of information can reveal a lot when combined?",
+            answer: 4,
+          },
+          {
+            q: "describe how people change their behaviour when they feel watched?",
+            answer: 5,
+          },
+          {
+            q: "accept that some collection of data is necessary?",
+            answer: 6,
+          },
+          {
+            q: "express doubts about companies regulating themselves?",
+            answer: 7,
+          },
+          {
+            q: "respond to the concern that protection will slow innovation?",
+            answer: 8,
+          },
         ],
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The text has nine paragraphs (A to I). Choose the correct heading for paragraphs C, E, F and H from the list of headings. There are more headings than paragraphs.",
         headings: [
           "The hidden cost of feeling observed",
@@ -79,7 +110,7 @@ export const C2_09: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary of paragraph G. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "The writers accept that some data collection is necessary: hospitals, for example, need [[records]].",
@@ -230,8 +261,8 @@ export const C2_09: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Sentence completion",
-        instruction: "Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "C2 Proficiency Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
           "Châu's informal survey at her old school involved around [[forty|40]] students.",
           "Parents are asked to sign a form at [[enrolment]].",

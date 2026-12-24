@@ -8,11 +8,11 @@ export const C1_09: CourseUnit = {
   title: "Work and wellbeing",
   theme: "Work",
   topic: "work",
-  ielts: "C1 Advanced Writing: essay and proposal; C1 Advanced Speaking: long turn and collaborative task; IELTS Listening Part 3: an academic discussion between a tutor and two students",
+  ielts: "C1 Advanced Writing: essay and proposal; C1 Advanced Speaking: long turn and collaborative task; C1 Advanced Reading Part 8: multiple matching; C1 Advanced Listening Part 3: a discussion between a tutor and two students",
   goals: [
     "read a business case study and follow its argument, causes and results",
     "use past modals precisely to criticise, regret and say something was unnecessary (should have, needn't have, didn't need to)",
-    "follow a tutorial discussion about a research project and complete IELTS Listening Part 3 tasks",
+    "follow a tutorial discussion about a research project and complete C1 Advanced Listening Part 3 tasks",
     "use weak forms in past modals (should have /ˈʃʊdəv/) so that you sound fluent and natural",
     "compare pictures of people at work, saying what they should or shouldn't have done, and discuss wellbeing at work with a partner (C1 Advanced Speaking)",
     "write a C1 Advanced essay on what matters most for employees' wellbeing and a proposal to reduce stress at work",
@@ -43,21 +43,49 @@ export const C1_09: CourseUnit = {
     words: 0,
     tasks: [
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the case study? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For questions 1–8, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "Most of the developers who resigned had worked at Bamboo Grid for less than two years.", answer: "TRUE" },
-          { q: "The main reason departing staff gave for leaving was better pay at other companies.", answer: "FALSE" },
-          { q: "Every employee in the company completed the 2021 staff survey.", answer: "NOT GIVEN" },
-          { q: "Most clients reacted positively to the longer deadlines.", answer: "TRUE" },
-          { q: "All of the changes introduced in 2023 were popular with staff.", answer: "FALSE" },
+          {
+            q: "In which paragraph does the writer describe a company that seemed very successful?",
+            answer: 0,
+          },
+          {
+            q: "explain how working late gradually became normal?",
+            answer: 1,
+          },
+          {
+            q: "mention the results of a staff survey?",
+            answer: 2,
+          },
+          {
+            q: "calculate what it cost the company each time someone left?",
+            answer: 3,
+          },
+          {
+            q: "describe a rule about when work messages could be sent?",
+            answer: 4,
+          },
+          {
+            q: "mention a change that not all staff welcomed?",
+            answer: 5,
+          },
+          {
+            q: "report criticism that the main cause of the problem was not solved?",
+            answer: 6,
+          },
+          {
+            q: "say that benefits such as a games room did not keep staff?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction:
           "The case study has eight paragraphs, A–H. Choose the correct heading for paragraphs B, C, D and F from the list of headings. There are more headings than paragraphs.",
         headings: [
@@ -78,7 +106,7 @@ export const C1_09: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from the case study for each answer.",
         items: [
           "Before the changes, team leaders tended to judge commitment by [[visible hours]].",
@@ -192,7 +220,7 @@ export const C1_09: CourseUnit = {
   listening: {
     title: "Tutorial: a case study that went wrong",
     context:
-      "You will hear a tutorial at a university. Two business students, Minh and Sophie, discuss the draft of their case study on a delivery company with their tutor, Dr Carter. This is like IELTS Listening Part 3.",
+      "You will hear a tutorial at a university. Two business students, Minh and Sophie, discuss the draft of their case study on a delivery company with their tutor, Dr Carter.",
     speakers: {
       "Dr Carter": "female, British, university tutor, calm and precise",
       Minh: "male, Vietnamese, business student, fluent and friendly",
@@ -234,26 +262,26 @@ export const C1_09: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening Part 3: Questions 1–4",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "Why did the students choose Riverside Logistics for their case study?", options: ["It is the largest delivery firm in the region.", "One student has a relative who works there.", "Their tutor recommended it to them."], answer: 1 },
-          { q: "What does Dr Carter criticise about the questionnaire?", options: ["The sample was too small.", "It contained too many questions.", "It was not in the drivers' first language."], answer: 2 },
-          { q: "What does Dr Carter say about the literature review?", options: ["It is longer than it needs to be.", "It should come at the end of the presentation.", "It needs more recent sources."], answer: 0 },
-          { q: "What will Minh do before the next meeting?", options: ["redesign the slides", "rewrite the conclusion", "carry out a second survey"], answer: 1 },
+          { q: "Why did the students choose Riverside Logistics for their case study?", options: ["It is the largest delivery firm in the region.", "One student has a relative who works there.", "Their tutor recommended it to them.", "It had recently changed its working hours."], answer: 1 },
+          { q: "What does Dr Carter criticise about the questionnaire?", options: ["The sample was too small.", "It contained too many questions.", "It was not in the drivers' first language.", "It was sent out too late."], answer: 2 },
+          { q: "What does Dr Carter say about the literature review?", options: ["It is longer than it needs to be.", "It should come at the end of the presentation.", "It needs more recent sources.", "It is missing a summary."], answer: 0 },
+          { q: "What will Minh do before the next meeting?", options: ["redesign the slides", "rewrite the conclusion", "carry out a second survey", "contact the company's managers"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening Part 3: Questions 5–10",
-        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "C1 Advanced Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Number of employees surveyed: [[120|a hundred and twenty]]",
-          "Staff who opened the app more than twice: [[11|eleven]] per cent",
-          "Main reason for not using the app: lack of [[time]]",
-          "What drivers really wanted: a proper [[break room]] at the depot",
-          "Cost of the app licence: about [[400|four hundred]] million đồng a year",
-          "Limitation to mention: no [[follow-up survey]]",
+          "The students surveyed [[120|a hundred and twenty]] employees.",
+          "Only [[11|eleven]] per cent of staff opened the app more than twice.",
+          "The main reason for not using the app was lack of [[time]].",
+          "What drivers really wanted was a proper [[break room]] at the depot.",
+          "The app licence costs about [[400|four hundred]] million đồng a year.",
+          "One limitation to mention is that there was no [[follow-up survey]].",
         ],
       },
     ],

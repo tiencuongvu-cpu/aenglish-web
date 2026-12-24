@@ -43,43 +43,62 @@ export const B2_02: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "B2 First Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
           {
             q: "What does the writer say about parents in paragraph A?",
-            options: ["They find it hard to say which feature of a school is most important.", "They usually prefer schools with modern buildings.", "They rarely ask about exam results."],
+            options: ["They find it hard to say which feature of a school is most important.", "They usually prefer schools with modern buildings.", "They rarely ask about exam results.", "They trust teachers to choose the right school."],
             answer: 0,
           },
           {
             q: "According to Dr Trang, why were Lakeside students more confident?",
-            options: ["They had more experienced teachers.", "They had more opportunities to speak.", "They did more private tutoring."],
+            options: ["They had more experienced teachers.", "They had more opportunities to speak.", "They did more private tutoring.", "They had better science facilities."],
             answer: 1,
           },
           {
             q: "What is Dr Trang's advice to parents in paragraph G?",
-            options: ["Choose the school with the best exam results.", "Avoid large schools if possible.", "Ask about how teachers and students work together."],
+            options: ["Choose the school with the best exam results.", "Avoid large schools if possible.", "Ask about how teachers and students work together.", "Visit both schools before deciding."],
             answer: 2,
           },
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "Hillside has about three times as many students as Lakeside.", answer: "TRUE" },
-          { q: "Lakeside students did better than Hillside students in every exam subject.", answer: "FALSE" },
-          { q: "Dr Trang thinks that class size has no effect on results.", answer: "FALSE" },
-          { q: "Teachers at Hillside earn more than teachers at Lakeside.", answer: "NOT GIVEN" },
-          { q: "Some Lakeside students found long periods of independent study difficult.", answer: "TRUE" },
-          { q: "Dr Trang plans to repeat her study in other cities.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer mention a finding that goes against what many parents believe?",
+            answer: 2,
+          },
+          {
+            q: "describe how differently the two schools organise their teaching?",
+            answer: 1,
+          },
+          {
+            q: "report that many students in some lessons never spoke?",
+            answer: 3,
+          },
+          {
+            q: "describe study habits that helped some students after they left school?",
+            answer: 4,
+          },
+          {
+            q: "identify the factor most closely linked to students' progress?",
+            answer: 5,
+          },
+          {
+            q: "suggest questions that parents could ask when choosing a school?",
+            answer: 6,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "At Hillside, the timetable is organised around regular [[tests]].",
@@ -231,8 +250,8 @@ export const B2_02: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "What mistake does Oliver make at the start?", options: ["He mixes up the starting ages in the two countries.", "He gives the wrong length for the school day.", "He forgets which country is which on the charts."], answer: 0 },
           { q: "What does Dr Brooks say about the survey on tiredness?", options: ["It is not reliable enough to use.", "It shows feelings, and the report should say so.", "It needs more students to answer it."], answer: 1 },
@@ -242,15 +261,15 @@ export const B2_02: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Length of the school day in Country B: about [[8|eight]] hours",
-          "Country A: students choose [[4|four]] of their subjects from a list of about twenty",
-          "Country B: most subjects are [[compulsory]] until the age of 16",
-          "State schools in Country A: about [[90|ninety]]%",
-          "Report deadline: [[24|24th|twenty-fourth]] May",
-          "Maximum number of charts: [[6|six]]",
+          "In Country B, the school day lasts about [[8|eight]] hours.",
+          "In Country A, students choose [[4|four]] of their subjects from a list of about twenty.",
+          "In Country B, most subjects are [[compulsory]] until the age of 16.",
+          "About [[90|ninety]] per cent of schools in Country A are state schools.",
+          "The report must be handed in by [[24|24th|twenty-fourth]] May.",
+          "The report can include no more than [[6|six]] charts.",
         ],
       },
     ],

@@ -8,12 +8,12 @@ export const C1_10: CourseUnit = {
   title: "People on the move",
   theme: "Migration",
   topic: "society",
-  ielts: "C1 Advanced Writing: essay and email; C1 Advanced Speaking: long turn and collaborative task; IELTS Reading: matching features and matching information",
+  ielts: "C1 Advanced Writing: essay and email; C1 Advanced Speaking: long turn and collaborative task; C1 Advanced Reading Part 8: multiple matching; C1 Advanced Listening Part 2: sentence completion",
   goals: [
     "read a long research summary and locate specific information quickly",
     "build and understand complex noun phrases with pre-modifiers, prepositional phrases and reduced clauses",
     "use the right preposition after common nouns (a rise in, the reason for, access to)",
-    "follow a research talk about language and identity and complete IELTS-style notes",
+    "follow a research talk about language and identity and complete C1 Advanced Listening Part 2 sentences",
     "stress the last content word in long noun phrases and keep a natural rhythm",
     "write a C1 Advanced essay on helping rural areas keep young people and an email advising a friend about working abroad",
   ],
@@ -44,8 +44,8 @@ export const C1_10: CourseUnit = {
     tasks: [
       {
         kind: "gaps",
-        title: "IELTS Reading: Matching information",
-        instruction: "The text has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H.",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For each question, choose from the paragraphs (A–H). Write the letter. The paragraphs may be chosen more than once.",
         items: [
           "a description of how the researchers collected their data: Paragraph [[B]]",
           "an example of a business started by returnees that helps future migrants: Paragraph [[F]]",
@@ -56,7 +56,7 @@ export const C1_10: CourseUnit = {
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Matching features",
+        title: "Reading skills: Matching features",
         instruction: "Look at the following statements and the list of researchers. Match each statement with the correct researcher. You may choose any researcher more than once.",
         items: [
           { q: "Families often support migrants financially at the start.", options: ["Dr Lê Thu Trang", "Professor Tomás Varga", "Dr Hanna Lindqvist"], answer: 1 },
@@ -68,7 +68,7 @@ export const C1_10: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Few migrants regretted their decision; most valued the [[skills]] and confidence they had gained more than the money.",
@@ -205,26 +205,26 @@ export const C1_10: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Questions 1–4",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "Why does Dr Yến begin with the question about dinner?", options: ["It revealed a lot about everyday language use.", "It helped her choose which families to study.", "Dinner was the only time she could visit families."], answer: 0 },
-          { q: "According to Dr Yến, what was the main problem for the children?", options: ["They understood very little Vietnamese.", "They did not want to visit Vietnam.", "They were not confident when speaking."], answer: 2 },
-          { q: "Why does Dr Yến think grandparents help children's speaking?", options: ["They correct children's mistakes carefully.", "They are patient and interested listeners.", "They teach children to read and write."], answer: 1 },
-          { q: "What made the biggest difference to children's spoken Vietnamese?", options: ["attending weekend classes for several years", "spending long holidays in Vietnam", "having a real reason to use the language"], answer: 2 },
+          { q: "Why does Dr Yến begin with the question about dinner?", options: ["It revealed a lot about everyday language use.", "It helped her choose which families to study.", "Dinner was the only time she could visit families.", "It was a question the families had asked her."], answer: 0 },
+          { q: "According to Dr Yến, what was the main problem for the children?", options: ["They understood very little Vietnamese.", "They did not want to visit Vietnam.", "They were not confident when speaking.", "They had no time to practise."], answer: 2 },
+          { q: "Why does Dr Yến think grandparents help children's speaking?", options: ["They correct children's mistakes carefully.", "They are patient and interested listeners.", "They teach children to read and write.", "They speak more slowly than parents."], answer: 1 },
+          { q: "What made the biggest difference to children's spoken Vietnamese?", options: ["attending weekend classes for several years", "spending long holidays in Vietnam", "having a real reason to use the language", "watching Vietnamese television at home"], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Questions 5–10",
-        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "C1 Advanced Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Number of families in the study: [[42|forty-two]]",
-          "Age of children: between eight and [[16|sixteen]]",
-          "Split conversation: normal in about two [[thirds]] of families",
-          "Children were afraid of mistakes, especially with [[tones]]",
-          "Weekend classes helped mainly with reading and [[writing]]",
-          "Older children spoke more Vietnamese: the key factor was [[birth order]]",
+          "The study included [[42|forty-two]] families.",
+          "The children were between eight and [[16|sixteen]] years old.",
+          "Split conversation was normal in about two [[thirds]] of families.",
+          "Children were afraid of making mistakes, especially with [[tones]].",
+          "Weekend classes helped mainly with reading and [[writing]].",
+          "Older children spoke more Vietnamese, and the key factor was [[birth order]].",
         ],
       },
     ],

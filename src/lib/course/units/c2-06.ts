@@ -45,7 +45,7 @@ export const C2_06: CourseUnit = {
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs B, D, E, F, G and H from the list of headings. There are more headings than paragraphs.",
         headings: [
           "An unconventional use for an old building",
@@ -67,20 +67,53 @@ export const C2_06: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For questions 1–9, choose from the paragraphs (A–I). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H", "Paragraph I"],
         items: [
-          { q: "The owners sold the house to the volunteers in 2019.", answer: "FALSE" },
-          { q: "Some of the recorded memories disagree with each other.", answer: "TRUE" },
-          { q: "Kiên's team removed every trace of the old staircase.", answer: "FALSE" },
-          { q: "Visitors pay an entrance fee to see the museum.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer describe the difficulty of climbing to the top of the house?",
+            answer: 0,
+          },
+          {
+            q: "give the measurements of the building?",
+            answer: 1,
+          },
+          {
+            q: "quote someone explaining what the museum wants to communicate?",
+            answer: 2,
+          },
+          {
+            q: "explain why historians once distrusted spoken accounts of the past?",
+            answer: 3,
+          },
+          {
+            q: "outline three different ways of treating an old building?",
+            answer: 4,
+          },
+          {
+            q: "describe a decision to keep a part of the house that many would consider ugly?",
+            answer: 5,
+          },
+          {
+            q: "report that people are leaving the area as rents rise?",
+            answer: 6,
+          },
+          {
+            q: "describe recordings being copied for families who have moved away?",
+            answer: 7,
+          },
+          {
+            q: "return to an object mentioned at the start of the article?",
+            answer: 8,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "The house is four metres wide and nearly [[sixty metres]] deep.",
@@ -222,26 +255,26 @@ export const C2_06: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct answer, A, B or C.",
+        title: "C2 Proficiency Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "What went wrong in Dr Mai Anh's first interview?", options: ["The man refused to sign the consent form.", "Her formal questions produced very little useful material.", "She forgot to bring her notebook."], answer: 1 },
-          { q: "Why does she let people withdraw their recordings?", options: ["Some may later feel a story belongs to their family.", "The law requires it.", "Many recordings contain mistakes about dates."], answer: 0 },
-          { q: "What does she conclude about Mr Bình's story of the ferry?", options: ["He invented it to impress her.", "The district records were wrong.", "It shows how important the event was to the community."], answer: 2 },
+          { q: "What went wrong in Dr Mai Anh's first interview?", options: ["The man refused to sign the consent form.", "Her formal questions produced very little useful material.", "She forgot to bring her notebook.", "The recording equipment stopped working."], answer: 1 },
+          { q: "Why does she let people withdraw their recordings?", options: ["Some may later feel a story belongs to their family.", "The law requires it.", "Many recordings contain mistakes about dates.", "It encourages more people to take part."], answer: 0 },
+          { q: "What does she conclude about Mr Bình's story of the ferry?", options: ["He invented it to impress her.", "The district records were wrong.", "It shows how important the event was to the community.", "It should not be included in the archive."], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "C2 Proficiency Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Project so far: [[340]] interviews, just over 600 hours",
-          "Lesson 1: start with an object or a [[photograph]], not with dates",
-          "Lesson 2: after an answer, count to [[ten|10]] before the next question",
-          "Lesson 3: at the end of each session, record the [[room]] for a minute",
-          "Ethics: people can withdraw a recording for up to one [[year]]",
-          "Mr Bình's story: the day the old [[ferry]] sank",
-          "Strongest memories: from about 15 to [[thirty|30]] years old",
+          "So far the project has recorded [[340]] interviews, just over 600 hours.",
+          "Dr Mai Anh learned to start with an object or a [[photograph]], not with dates.",
+          "After an answer, she counts to [[ten|10]] before asking the next question.",
+          "At the end of each session, she records the [[room]] for a minute.",
+          "People can withdraw a recording for up to one [[year]].",
+          "Mr Bình's story was about the day the old [[ferry]] sank.",
+          "People's strongest memories come from about 15 to [[thirty|30]] years old.",
         ],
       },
     ],

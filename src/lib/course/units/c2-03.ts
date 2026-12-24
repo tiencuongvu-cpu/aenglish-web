@@ -44,44 +44,75 @@ export const C2_03: CourseUnit = {
     words: 0,
     tasks: [
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For questions 1–9, choose from the paragraphs (A–I). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H", "Paragraph I"],
         items: [
-          { q: "Complaints about the decline of a language are a fairly recent phenomenon.", answer: "NO" },
-          { q: "Vietnamese speakers should replace French loanwords with native Vietnamese words.", answer: "NOT GIVEN" },
-          { q: "Style guides are justified in requiring consistency.", answer: "YES" },
-          { q: "Writing informal messages online damages people's ability to write formally.", answer: "NO" },
-          { q: "The disappearance of smaller languages is a real loss.", answer: "YES" },
-          { q: "Most new words that appear online are created by teenagers.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer mention complaints that every generation makes about its language?",
+            answer: 0,
+          },
+          {
+            q: "compare a living language to a river?",
+            answer: 1,
+          },
+          {
+            q: "give examples of words borrowed from another language?",
+            answer: 2,
+          },
+          {
+            q: "contrast two attitudes to how people should use language?",
+            answer: 3,
+          },
+          {
+            q: "suggest that worries about language are often really about register?",
+            answer: 4,
+          },
+          {
+            q: "describe how vivid images become fixed phrases over time?",
+            answer: 5,
+          },
+          {
+            q: "say that new words now spread and disappear more quickly?",
+            answer: 6,
+          },
+          {
+            q: "acknowledge that some real losses do occur?",
+            answer: 7,
+          },
+          {
+            q: "offer reassurance to people learning a language?",
+            answer: 8,
+          },
         ],
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct answer.",
+        title: "C2 Proficiency Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
           {
             q: "In paragraph B, the writer compares a living language to a river in order to show that it",
-            options: ["is impossible to control or study.", "is always gaining and losing elements.", "flows from older generations to younger ones."],
+            options: ["is impossible to control or study.", "is always gaining and losing elements.", "flows from older generations to younger ones.", "becomes clearer the longer it is used."],
             answer: 1,
           },
           {
             q: "According to paragraph D, prescription goes wrong when it",
-            options: ["treats a convention as if it were a law of nature.", "insists on consistency in newspapers.", "records how people actually speak."],
+            options: ["treats a convention as if it were a law of nature.", "insists on consistency in newspapers.", "records how people actually speak.", "is taught to children too early."],
             answer: 0,
           },
           {
             q: "What does the writer mean by calling most new words 'mayflies' in paragraph G?",
-            options: ["They are created mainly by young people.", "They spread fastest in spring and summer.", "They are popular for only a short time."],
+            options: ["They are created mainly by young people.", "They spread fastest in spring and summer.", "They are popular for only a short time.", "They are borrowed from other languages."],
             answer: 2,
           },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary of paragraphs F, G and I. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Idioms start life as fresh, vivid [[images]].",
@@ -224,42 +255,42 @@ export const C2_03: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct answer.",
+        title: "C2 Proficiency Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
           {
             q: "What is Dr Bramwell's view of texting?",
-            options: ["It has created a new register between speech and formal writing.", "It is slowly damaging formal English.", "It has made writing more formal than before."],
+            options: ["It has created a new register between speech and formal writing.", "It is slowly damaging formal English.", "It has made writing more formal than before.", "It is used mainly by people who write badly."],
             answer: 0,
           },
           {
             q: "Why has Mr Huy's dictionary become 'much more patient'?",
-            options: ["Editors have less time to research each word.", "Many new words disappear quickly.", "Readers complained about informal entries."],
+            options: ["Editors have less time to research each word.", "Many new words disappear quickly.", "Readers complained about informal entries.", "The dictionary is now published only online."],
             answer: 1,
           },
           {
             q: "According to Dr Bramwell, the real problem with informal language in exam essays is that",
-            options: ["students use too many abbreviations.", "teachers ban informal English completely.", "students have not been taught when to switch registers."],
+            options: ["students use too many abbreviations.", "teachers ban informal English completely.", "students have not been taught when to switch registers.", "examiners disagree about what is informal."],
             answer: 2,
           },
           {
             q: "What do both speakers say about idioms?",
-            options: ["Learners should avoid them entirely.", "They should be used naturally and accurately.", "They are the fastest way to a higher score."],
+            options: ["Learners should avoid them entirely.", "They should be used naturally and accurately.", "They are the fastest way to a higher score.", "They are too difficult for most learners."],
             answer: 1,
           },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "C2 Proficiency Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Predictions of the death of English: for at least [[three hundred years|300 years]]",
-          "New entries in the last edition: well over a [[thousand|1,000|1000]]",
-          "Rule of thumb: a word must be in steady use for at least [[three years|3 years]]",
-          "Huy's classroom task: the same message in [[three versions|3 versions]]",
-          "Bramwell: idioms are a [[double-edged sword]]",
-          "A misquoted idiom shows you have learned English rather than [[lived]] it",
+          "People have predicted the death of English for at least [[three hundred years|300 years]].",
+          "The last edition of the dictionary had well over a [[thousand|1,000|1000]] new entries.",
+          "As a rule of thumb, a word must be in steady use for at least [[three years|3 years]].",
+          "In Huy's classroom task, students write the same message in [[three versions|3 versions]].",
+          "Dr Bramwell describes idioms as a [[double-edged sword]].",
+          "A misquoted idiom shows that you have learned English rather than [[lived]] it.",
         ],
       },
     ],

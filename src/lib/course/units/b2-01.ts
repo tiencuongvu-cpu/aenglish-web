@@ -43,43 +43,62 @@ export const B2_01: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "B2 First Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
           {
             q: "In paragraph A, the writer says that as a child she",
-            options: ["often argued with her family about her future.", "accepted the way her family described her.", "wanted to become an accountant like her parents."],
+            options: ["often argued with her family about her future.", "accepted the way her family described her.", "wanted to become an accountant like her parents.", "felt that her parents did not understand her."],
             answer: 1,
           },
           {
             q: "Why had the grandmother stopped playing the violin?",
-            options: ["She had lost the violin on a train.", "Her friend from the orchestra had moved away.", "Her husband's family needed her in the shop."],
+            options: ["She had lost the violin on a train.", "Her friend from the orchestra had moved away.", "Her husband's family needed her in the shop.", "She had injured her hand in an accident."],
             answer: 2,
           },
           {
             q: "What is the writer's main point in paragraph G?",
-            options: ["People should follow the career their family chooses.", "Parts of a person's identity can stay hidden for a long time.", "Music is the best way to remember someone who has died."],
+            options: ["People should follow the career their family chooses.", "Parts of a person's identity can stay hidden for a long time.", "Music is the best way to remember someone who has died.", "It is too late to change once you reach adulthood."],
             answer: 1,
           },
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "The writer's family were surprised when she decided to study economics.", answer: "FALSE" },
-          { q: "The writer had seen the violin case on an earlier visit to the house.", answer: "FALSE" },
-          { q: "The writer's mother already knew that the grandmother had played in an orchestra.", answer: "TRUE" },
-          { q: "The grandmother's friend from the orchestra later became a famous musician.", answer: "NOT GIVEN" },
-          { q: "The writer's violin teacher was surprised by her age.", answer: "NOT GIVEN" },
-          { q: "The writer could play a complete song less than a year after her first lesson.", answer: "TRUE" },
+          {
+            q: "In which paragraph does the writer describe accepting a description that other people gave her?",
+            answer: 0,
+          },
+          {
+            q: "mention finding something she had never seen before in a familiar place?",
+            answer: 1,
+          },
+          {
+            q: "compare two very different sides of the same person?",
+            answer: 3,
+          },
+          {
+            q: "suggest that a family may decide what kind of person a child becomes?",
+            answer: 4,
+          },
+          {
+            q: "admit that her first attempts at a new skill were not successful?",
+            answer: 5,
+          },
+          {
+            q: "use an image to explain what she now believes identity is like?",
+            answer: 6,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "The violin case was wrapped in a faded [[silk scarf]].",
@@ -221,8 +240,8 @@ export const B2_01: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "Why did Daniel not want to make friends at his new school?", options: ["He had already changed schools several times.", "He preferred to spend his time on drama.", "The other students were older than him."], answer: 0 },
           { q: "What happened on the first night of the play?", options: ["Daniel's beard fell off.", "Daniel forgot some of his lines.", "Mrs Patel had to go on stage."], answer: 1 },
@@ -232,15 +251,15 @@ export const B2_01: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Daniel's age when he met Mrs Patel: about [[14|fourteen]]",
-          "His part in the school play: an old [[fisherman]]",
-          "Number of lines: about [[40|forty]]",
-          "Hiếu's grandfather's job: [[carpenter]]",
-          "Time needed to repair the broken chair: [[3|three]] days",
-          "Habit Hiếu shares with his grandfather: measuring everything [[twice]]",
+          "Daniel was about [[14|fourteen]] when he met Mrs Patel.",
+          "In the school play, Daniel played an old [[fisherman]].",
+          "Daniel had about [[40|forty]] lines to learn.",
+          "Hiếu's grandfather worked as a [[carpenter]].",
+          "Repairing the broken chair took [[3|three]] days.",
+          "Like his grandfather, Hiếu always measures everything [[twice]].",
         ],
       },
     ],

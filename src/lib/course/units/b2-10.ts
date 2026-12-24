@@ -43,7 +43,7 @@ export const B2_10: CourseUnit = {
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The reading has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below. There are more headings than paragraphs.",
         headings: [
           "Why bigger roads made traffic worse",
@@ -64,21 +64,41 @@ export const B2_10: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "In the twentieth century, building wider roads usually reduced traffic in the long term.", answer: "FALSE" },
-          { q: "Most private cars in city traffic carry only one person.", answer: "TRUE" },
-          { q: "Ferrington built a second ring road ten years ago.", answer: "FALSE" },
-          { q: "More people in Ferrington now travel by bicycle than by bus.", answer: "NOT GIVEN" },
-          { q: "Property near a new station usually becomes more valuable after the line opens.", answer: "TRUE" },
+          {
+            q: "In which paragraph does the writer explain why building new roads did not solve traffic problems?",
+            answer: 0,
+          },
+          {
+            q: "compare how many people different kinds of transport can carry?",
+            answer: 1,
+          },
+          {
+            q: "describe opposition to changes that later proved successful?",
+            answer: 2,
+          },
+          {
+            q: "explain why a new transport system must compete with a popular vehicle?",
+            answer: 3,
+          },
+          {
+            q: "suggest ways of helping people reach a station from their homes?",
+            answer: 4,
+          },
+          {
+            q: "raise the concern that new services may be too expensive for some people?",
+            answer: 5,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Experts use the term [[induced demand]] for the extra traffic that new roads create.",
@@ -203,7 +223,7 @@ export const B2_10: CourseUnit = {
   listening: {
     title: "Community meeting: the new Green Line",
     context:
-      "You will hear an official from the city transport department talking to residents of Vân Sơn, a new town, about a bus line that opens next month. (IELTS Listening Part 2 style)",
+      "You will hear an official from the city transport department talking to residents of Vân Sơn, a new town, about a bus line that opens next month.",
     speakers: {
       Host: "male, Vietnamese, community centre manager, friendly",
       "Ms Quỳnh": "female, Vietnamese, transport department official, clear and professional",
@@ -225,8 +245,8 @@ export const B2_10: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Questions 1–4. Choose the correct letter, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "1. Why will the Green Line be faster than the present journey?", options: ["It has fewer stops.", "The buses mostly have their own lane.", "The buses run more often."], answer: 1 },
           { q: "2. How often will buses run outside the rush hour?", options: ["every twelve minutes", "every five minutes", "every twenty minutes"], answer: 0 },
@@ -236,15 +256,15 @@ export const B2_10: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Questions 5–10. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Length of the route: [[18|eighteen]] kilometres",
-          "Journey to the centre at peak times: around [[40|forty]] minutes",
-          "Last bus from Central Station: [[11|eleven]] p.m.",
-          "Monthly pass: half price for students and people over [[60|sixty]]",
-          "Every stop: a roof, seating and a [[screen]]",
-          "All journeys free for the first [[week]] of next month",
+          "The new route is [[18|eighteen]] kilometres long.",
+          "At peak times, the journey to the centre takes around [[40|forty]] minutes.",
+          "The last bus leaves Central Station at [[11|eleven]] p.m.",
+          "The monthly pass is half price for students and people over [[60|sixty]].",
+          "Every stop will have a roof, seating and a [[screen]].",
+          "All journeys will be free for the first [[week]] of next month.",
         ],
       },
     ],

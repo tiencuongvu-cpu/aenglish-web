@@ -43,7 +43,7 @@ export const B2_07: CourseUnit = {
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The reading has seven paragraphs, A–G. Choose the correct heading for paragraphs B, C, E and F from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Public guesses and a cautious owner",
@@ -62,22 +62,41 @@ export const B2_07: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the reading? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "Ms Ngọc's family has run the museum for three generations.", answer: "TRUE" },
-          { q: "Several objects were taken from the museum.", answer: "FALSE" },
-          { q: "The camera in the main room was not recording on Sunday night.", answer: "TRUE" },
-          { q: "The young man showed the bowl to a dealer before he returned it.", answer: "NOT GIVEN" },
-          { q: "The judge sent the young man to prison for a short time.", answer: "FALSE" },
-          { q: "Ms Ngọc has offered the young man a paid job at the museum.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer describe how the theft was first noticed?",
+            answer: 0,
+          },
+          {
+            q: "explain why the police believed the thief did not force their way in?",
+            answer: 1,
+          },
+          {
+            q: "say that the museum owner would not suggest who might be responsible?",
+            answer: 2,
+          },
+          {
+            q: "explain why the stolen object could not easily be sold?",
+            answer: 3,
+          },
+          {
+            q: "describe what happens when an offender meets the person they harmed?",
+            answer: 4,
+          },
+          {
+            q: "give the results of research comparing two ways of dealing with offenders?",
+            answer: 5,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the reading for each answer.",
         items: [
           "The missing bowl was made around [[1720]].",
@@ -226,8 +245,8 @@ export const B2_07: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Listen once. Choose the correct answer, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "Why does Mr Bình think a stranger is not responsible?", options: ["Strangers cannot enter the building.", "A stranger would not know the guard's routine.", "The guard knows every visitor."], answer: 1 },
           { q: "What does the type of missing item suggest to Mr Bình?", options: ["The thief is probably not a professional.", "The thief sells the items online.", "The thief works for a delivery company."], answer: 0 },
@@ -236,16 +255,16 @@ export const B2_07: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Building: [[twenty|20]] storeys, in Cầu Giấy",
-          "Parcels missing in six weeks: [[eleven|11]]",
-          "Time: while the security guard takes his lunch [[break]]",
-          "The thief probably used the [[stairs]], not the lift",
-          "Missing items: phone cases, books and [[headphones]]",
-          "Advice 1: put a camera in the [[stairwell]]",
-          "Advice 2: deliveries should go to the parcel [[lockers]] in the car park",
+          "The building in Cầu Giấy has [[twenty|20]] storeys.",
+          "In six weeks, [[eleven|11]] parcels have gone missing.",
+          "The parcels disappear while the security guard takes his lunch [[break]].",
+          "The thief probably used the [[stairs]], not the lift.",
+          "The missing items include phone cases, books and [[headphones]].",
+          "The first suggestion is to put a camera in the [[stairwell]].",
+          "The second suggestion is that deliveries go to the parcel [[lockers]] in the car park.",
         ],
       },
     ],

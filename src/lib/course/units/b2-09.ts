@@ -8,7 +8,7 @@ export const B2_09: CourseUnit = {
   title: "Selling dreams",
   theme: "Media and advertising",
   topic: "work",
-  ielts: "B2 First Writing: essay and review; B2 First Speaking: long turn and collaborative task; IELTS Reading: Yes / No / Not Given with an opinion article",
+  ielts: "B2 First Writing: essay and review; B2 First Speaking: long turn and collaborative task; B2 First Reading Part 7: multiple matching with an opinion article; B2 First Listening Parts 2 and 4",
   goals: [
     "read an opinion article about advertising and identify the writer's views (Yes / No / Not Given)",
     "report what people said with verbs such as claim, deny, suggest, persuade and refuse, using the right pattern",
@@ -76,23 +76,41 @@ export const B2_09: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "Most adults are not seriously fooled by the dreams that adverts show.", answer: "YES" },
-          { q: "Advertising on television used to be easier to recognise than much of the advertising we see today.", answer: "YES" },
-          { q: "Most influencers are dishonest about the products they recommend.", answer: "NO" },
-          { q: "Bans on television advertising for children have been successful in the countries that introduced them.", answer: "NOT GIVEN" },
-          { q: "Schools should treat media literacy as an important subject.", answer: "YES" },
-          { q: "Funny adverts sell more products than serious ones.", answer: "NOT GIVEN" },
-          { q: "Consumers are generally easier to fool than advertisers believe.", answer: "NO" },
+          {
+            q: "In which paragraph does the writer describe a child's reason for wanting an expensive product?",
+            answer: 0,
+          },
+          {
+            q: "argue that showing an ideal picture in an advert is not always dishonest?",
+            answer: 1,
+          },
+          {
+            q: "explain how advertising has become harder to recognise?",
+            answer: 2,
+          },
+          {
+            q: "give the results of a survey of young people?",
+            answer: 3,
+          },
+          {
+            q: "suggest an alternative to a ban?",
+            answer: 4,
+          },
+          {
+            q: "describe an advertising method that makes people feel bad about themselves?",
+            answer: 5,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "The university survey asked [[1,200|1200]] secondary-school students about online videos.",
@@ -215,7 +233,7 @@ export const B2_09: CourseUnit = {
   listening: {
     title: "Tutorial: analysing two adverts",
     context:
-      "You will hear two university students, Linh and Marco, talking to their tutor, Dr Evans, about a presentation in which they analyse two adverts. (IELTS Listening Part 3 style)",
+      "You will hear two university students, Linh and Marco, talking to their tutor, Dr Evans, about a presentation in which they analyse two adverts.",
     speakers: {
       "Dr Evans": "male, British, university tutor, calm and encouraging",
       Linh: "female, Vietnamese, university student, clear and confident",
@@ -252,8 +270,8 @@ export const B2_09: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Questions 1–4. Choose the correct letter, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "1. The FreshStart advert is mainly aimed at", options: ["teenagers.", "parents with young children.", "people in their twenties."], answer: 1 },
           { q: "2. When the students contacted the company, it", options: ["agreed to send some evidence.", "refused to answer the email.", "denied exaggerating anything."], answer: 2 },
@@ -263,15 +281,15 @@ export const B2_09: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Questions 5–10. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "FreshStart: the label shows it contains quite a lot of [[sugar]]",
-          "Orbit 5 advert: a young woman runs along the beach at [[sunrise]]",
-          "The watch appears only in the last [[3|three]] seconds",
-          "Presentation: about [[15|fifteen]] minutes, plus five minutes for questions",
-          "Survey: [[26|twenty-six]] out of forty students chose the smartwatch",
-          "Send slides to Dr Evans by Tuesday at [[noon]]",
+          "The FreshStart label shows that it contains quite a lot of [[sugar]].",
+          "In the Orbit 5 advert, a young woman runs along the beach at [[sunrise]].",
+          "The watch appears only in the last [[3|three]] seconds of the advert.",
+          "The presentation should last about [[15|fifteen]] minutes, plus five minutes for questions.",
+          "In the survey, [[26|twenty-six]] out of forty students chose the smartwatch.",
+          "The slides must be sent to Dr Evans by Tuesday at [[noon]].",
         ],
       },
     ],

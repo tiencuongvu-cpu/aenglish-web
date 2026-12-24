@@ -8,11 +8,11 @@ export const C2_12: CourseUnit = {
   title: "Leading well",
   theme: "Leadership",
   topic: "work",
-  ielts: "Mock test: C2 Proficiency Writing (essay and article, timed) and Speaking (all parts), with IELTS-style Reading and Listening",
+  ielts: "Mock test: C2 Proficiency Writing (essay and article, timed) and Speaking (all parts), with C2 Proficiency Reading (Parts 5 and 7) and Listening (Parts 2 and 3)",
   goals: [
     "read a long argumentative text under test conditions and answer Band 8–9 questions",
     "edit your own writing for accuracy, concision, parallel structure and register",
-    "follow an academic discussion between three speakers (IELTS Listening Part 3)",
+    "follow an academic discussion between three speakers (C2 Proficiency Listening Part 3)",
     "speak fluently for two minutes, correcting yourself smoothly when you need to",
     "discuss leadership and power in depth in a full C2 Proficiency Speaking test",
     "write a full C2 Proficiency Writing paper, an essay and an article, in 1 hour 30 minutes and check it in the last five minutes",
@@ -43,43 +43,71 @@ export const C2_12: CourseUnit = {
     words: 0,
     tasks: [
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For questions 1–8, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "Most people's idea of a great leader is shaped by famous public figures.", answer: "YES" },
-          { q: "How confident a person seems is a reliable guide to how competent they are.", answer: "NO" },
-          { q: "Teams with high psychological safety actually make more mistakes than other teams.", answer: "NO" },
-          { q: "The principal in Hải Phòng had previously trained as a manager in business.", answer: "NOT GIVEN" },
-          { q: "Being able to change one's style matters more than having one fixed style.", answer: "YES" },
+          {
+            q: "In which paragraph does the writer describe the kind of people most often named as great leaders?",
+            answer: 0,
+          },
+          {
+            q: "report that confident speakers are often chosen to lead groups?",
+            answer: 1,
+          },
+          {
+            q: "define a shared belief that team members can safely admit mistakes?",
+            answer: 2,
+          },
+          {
+            q: "describe a school leader inviting teachers to discuss lessons that went badly?",
+            answer: 3,
+          },
+          {
+            q: "report that having power can make people pay less attention to others?",
+            answer: 4,
+          },
+          {
+            q: "accept that clear orders are sometimes what a team needs?",
+            answer: 5,
+          },
+          {
+            q: "describe a view that judges leaders by what their teams achieve?",
+            answer: 6,
+          },
+          {
+            q: "admit that the approach described produces results slowly?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C2 Proficiency Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
           {
             q: "Why did the teachers in Hải Phòng eventually begin to contribute?",
-            options: ["The principal made attendance at the meeting compulsory.", "The principal described one of her own unsuccessful lessons.", "The meetings were moved to a more convenient time."],
+            options: ["The principal made attendance at the meeting compulsory.", "The principal described one of her own unsuccessful lessons.", "The meetings were moved to a more convenient time.", "Teachers were offered extra pay for taking part."],
             answer: 1,
           },
           {
             q: "What does the writer say about the effect of power in paragraph E?",
-            options: ["Its cause is fully understood by researchers.", "It only appears in artificial experiments.", "It tends to make people less aware of others' points of view."],
+            options: ["Its cause is fully understood by researchers.", "It only appears in artificial experiments.", "It tends to make people less aware of others' points of view.", "It disappears once a person leaves the role."],
             answer: 2,
           },
           {
             q: "According to paragraph G, servant leadership judges a leader mainly by",
-            options: ["the development of the people they lead.", "how much the leader achieves personally.", "how long the leader stays in the organisation."],
+            options: ["the development of the people they lead.", "how much the leader achieves personally.", "how long the leader stays in the organisation.", "how popular the leader is with senior managers."],
             answer: 0,
           },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "In experiments, people who speak first and most [[assertively]] are often chosen as leaders.",
@@ -194,7 +222,7 @@ export const C2_12: CourseUnit = {
 
   listening: {
     title: "A project on leadership: tutorial discussion",
-    context: "You will hear two students, Huy and Clara, discussing their research project on leadership with their tutor, Dr Wells. This is similar to IELTS Listening Part 3.",
+    context: "You will hear two students, Huy and Clara, discussing their research project on leadership with their tutor, Dr Wells.",
     speakers: {
       "Dr Wells": "female, British, university tutor, warm but probing",
       Huy: "male, Vietnamese, postgraduate student, thoughtful",
@@ -224,26 +252,26 @@ export const C2_12: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice (Part 3)",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C2 Proficiency Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "What surprised the students most in their interviews?", options: ["how many managers mentioned the difficulty of getting staff to admit mistakes", "how many managers refused to be interviewed", "how little the managers knew about leadership research"], answer: 0 },
-          { q: "What does Dr Wells advise about the link between experience and delegation?", options: ["They should remove it from the project.", "They should present it as a pattern rather than a finding.", "They should interview more teachers to prove it."], answer: 1 },
-          { q: "Why does Dr Wells warn the students about the wording of their discussion?", options: ["It is too informal for an academic project.", "It repeats ideas from the literature review.", "It could suggest that some managers were not honest."], answer: 2 },
-          { q: "What does Dr Wells say about the methodology chapter?", options: ["It should be kept short.", "It needs more detail on each decision.", "It should come after the discussion."], answer: 0 },
+          { q: "What surprised the students most in their interviews?", options: ["how many managers mentioned the difficulty of getting staff to admit mistakes", "how many managers refused to be interviewed", "how little the managers knew about leadership research", "how young most of the managers were"], answer: 0 },
+          { q: "What does Dr Wells advise about the link between experience and delegation?", options: ["They should remove it from the project.", "They should present it as a pattern rather than a finding.", "They should interview more teachers to prove it.", "They should move it to the introduction."], answer: 1 },
+          { q: "Why does Dr Wells warn the students about the wording of their discussion?", options: ["It is too informal for an academic project.", "It repeats ideas from the literature review.", "It could suggest that some managers were not honest.", "It is longer than the word limit allows."], answer: 2 },
+          { q: "What does Dr Wells say about the methodology chapter?", options: ["It should be kept short.", "It needs more detail on each decision.", "It should come after the discussion.", "It can be combined with the literature review."], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "C2 Proficiency Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Managers interviewed: [[24|twenty-four]]",
-          "Sectors: manufacturing and [[education]]",
-          "Factory manager's early mistake: criticising people in front of the whole [[team]]",
-          "Biggest difference: how [[long]] people had been in the job",
-          "Managers who could describe explaining a wrong decision: [[5|five]]",
-          "Draft due: [[14 March|14th March|fourteenth of March|the fourteenth of March]]",
+          "The students interviewed [[24|twenty-four]] managers.",
+          "The managers worked in manufacturing and [[education]].",
+          "One factory manager's early mistake was criticising people in front of the whole [[team]].",
+          "The biggest difference was how [[long]] people had been in the job.",
+          "Only [[5|five]] managers could describe explaining a decision that turned out to be wrong.",
+          "The draft is due on [[14 March|14th March|fourteenth of March|the fourteenth of March]].",
         ],
       },
     ],

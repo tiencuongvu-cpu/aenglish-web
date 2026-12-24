@@ -44,7 +44,7 @@ export const C1_08: CourseUnit = {
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The text has eight paragraphs, A–H. Choose the correct heading for paragraphs B, D, E and G from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Mixing state and private support",
@@ -63,22 +63,49 @@ export const C1_08: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For questions 1–8, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "The economic benefits of the arts are sometimes overstated.", answer: "YES" },
-          { q: "Private funding has never produced work of real value.", answer: "NO" },
-          { q: "Most large arts institutions would continue to exist without public money.", answer: "YES" },
-          { q: "Matching schemes have been more successful than any other form of funding.", answer: "NOT GIVEN" },
-          { q: "Public funding should be judged mainly by the total amount spent.", answer: "NO" },
-          { q: "Traditional art forms have more artistic value than contemporary art.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer describe performers who earn very little despite long experience?",
+            answer: 0,
+          },
+          {
+            q: "compare the arts with other things that benefit society as a whole?",
+            answer: 1,
+          },
+          {
+            q: "warn that an economic argument can be overstated?",
+            answer: 2,
+          },
+          {
+            q: "object that people who pay for the arts are not those who enjoy them most?",
+            answer: 3,
+          },
+          {
+            q: "suggest that public funding may make artists less willing to take risks?",
+            answer: 4,
+          },
+          {
+            q: "say that private funding has weaknesses similar to those of public funding?",
+            answer: 5,
+          },
+          {
+            q: "describe a scheme in which the state adds money to what organisations raise themselves?",
+            answer: 6,
+          },
+          {
+            q: "give the writer's own view of what is at stake?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Supporters of public funding compare the arts to parks or [[libraries]].",
@@ -224,7 +251,7 @@ export const C1_08: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Matching opinions",
+        title: "Listening skills: Matching opinions",
         instruction: "Which speaker expresses each opinion? Choose A (David), B (Quyên) or C (both speakers).",
         items: [
           { q: "Music classes for children deserve public money.", options: ["David", "Quyên", "both speakers"], answer: 2 },
@@ -235,8 +262,8 @@ export const C1_08: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Sentence completion",
-        instruction: "Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "C1 Advanced Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
           "Last year, the city spent over [[400,000|four hundred thousand]] dollars supporting the concert hall.",
           "The average ticket buyer earned nearly [[twice]] the local average income.",

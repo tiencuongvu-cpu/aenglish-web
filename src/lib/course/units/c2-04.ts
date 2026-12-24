@@ -43,43 +43,71 @@ export const C2_04: CourseUnit = {
     words: 0,
     tasks: [
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For questions 1–8, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "Bioethics has become important far beyond the world of academic philosophy.", answer: "YES" },
-          { q: "A signed consent form shows that a patient has understood the risks of a treatment.", answer: "NO" },
-          { q: "Editing an adult's genes to treat a blood disorder raises more serious ethical problems than other new treatments.", answer: "NO" },
-          { q: "Most doctors would prefer an opt-out system of organ donation.", answer: "NOT GIVEN" },
-          { q: "Rules for sharing out scarce treatment should be agreed before a crisis happens.", answer: "YES" },
+          {
+            q: "In which paragraph does the writer say that medicine's central question has changed?",
+            answer: 0,
+          },
+          {
+            q: "define the principle on which most medical ethics is based?",
+            answer: 1,
+          },
+          {
+            q: "suggest that patients often sign forms without reading them?",
+            answer: 2,
+          },
+          {
+            q: "describe a technique that can change DNA precisely?",
+            answer: 3,
+          },
+          {
+            q: "contrast preventing disease with improving normal human abilities?",
+            answer: 4,
+          },
+          {
+            q: "describe a proposal to increase the supply of organs?",
+            answer: 5,
+          },
+          {
+            q: "discuss how to decide who receives scarce treatment?",
+            answer: 6,
+          },
+          {
+            q: "argue that ethics cannot provide final rules for every dilemma?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C2 Proficiency Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
           {
             q: "What is the writer's main point in paragraph C?",
-            options: ["Hospitals should stop asking patients to sign forms.", "Consent should be seen as an ongoing process rather than a single act.", "Patients are generally unwilling to read about risks."],
+            options: ["Hospitals should stop asking patients to sign forms.", "Consent should be seen as an ongoing process rather than a single act.", "Patients are generally unwilling to read about risks.", "Doctors deliberately hide information from patients."],
             answer: 1,
           },
           {
             q: "According to paragraph D, why did other scientists react so strongly to the researcher's claim?",
-            options: ["The children who were born became seriously ill.", "The technique used was not precise enough.", "The work had been done secretly, before society had agreed to it."],
+            options: ["The children who were born became seriously ill.", "The technique used was not precise enough.", "The work had been done secretly, before society had agreed to it.", "The researcher had copied the work of others."],
             answer: 2,
           },
           {
             q: "What does the writer say is uncertain about opt-out systems?",
-            options: ["whether the change in the law or better hospital organisation raised donation rates", "whether opt-out systems are legal in most countries", "whether people are aware that they can register an objection"],
+            options: ["whether the change in the law or better hospital organisation raised donation rates", "whether opt-out systems are legal in most countries", "whether people are aware that they can register an objection", "whether families support the decisions of the dead"],
             answer: 0,
           },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Almost all modern medical ethics is based on the principle of [[informed consent]].",
@@ -223,24 +251,24 @@ export const C2_04: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C2 Proficiency Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "Why does Professor Hartley mention a mountaineer?", options: ["to show that society accepts risky personal choices", "to argue that sport is more dangerous than surgery", "to explain why doctors dislike risky patients"], answer: 0 },
-          { q: "What does Professor Hartley say is the right response to the risk of a bad decision?", options: ["giving doctors more power", "ensuring the patient is properly informed", "asking the family to decide"], answer: 1 },
-          { q: "Which part of the motion does Dr Linh object to?", options: ["the word final", "the idea of autonomy", "the word always"], answer: 2 },
-          { q: "How does Professor Hartley change his position at the end?", options: ["He withdraws his support for the motion completely.", "He separates refusing treatment from demanding it.", "He agrees that doctors should decide in emergencies only."], answer: 1 },
+          { q: "Why does Professor Hartley mention a mountaineer?", options: ["to show that society accepts risky personal choices", "to argue that sport is more dangerous than surgery", "to explain why doctors dislike risky patients", "to describe a patient he once treated"], answer: 0 },
+          { q: "What does Professor Hartley say is the right response to the risk of a bad decision?", options: ["giving doctors more power", "ensuring the patient is properly informed", "asking the family to decide", "delaying the treatment"], answer: 1 },
+          { q: "Which part of the motion does Dr Linh object to?", options: ["the word final", "the idea of autonomy", "the word always", "the idea of informed consent"], answer: 2 },
+          { q: "How does Professor Hartley change his position at the end?", options: ["He withdraws his support for the motion completely.", "He separates refusing treatment from demanding it.", "He agrees that doctors should decide in emergencies only.", "He asks the audience to vote again."], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write ONE WORD ONLY for each answer.",
+        title: "C2 Proficiency Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
           "Professor Hartley teaches medical [[law]].",
           "Dr Linh works in intensive [[care]].",
           "Hartley: being properly informed is a [[safeguard]]; overruling patients is not.",
-          "Linh's example: a young man injured in a road [[accident]]",
+          "Dr Linh's example is a young man injured in a road [[accident]].",
           "Linh's second point is about [[scarcity]] of treatment.",
           "Linh's condition: patients must be [[able]] to make the decision.",
         ],

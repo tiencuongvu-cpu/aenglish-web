@@ -1,7 +1,8 @@
 "use client";
 
 /**
- * Highlight and notes for reading passages, like the computer-delivered IELTS test:
+ * Highlight and notes for reading passages and for the question paper in Reading and Listening,
+ * like the computer-delivered IELTS test:
  * select words, then press Highlight or Note. Click a highlight to read, change or remove its note.
  * Marks are kept on this device with the test draft, so a reload keeps them.
  */
@@ -25,19 +26,19 @@ type Ctx = {
 };
 const MarksCtx = createContext<Ctx | null>(null);
 
-/** One line under a passage title that tells students the tools exist (they are hidden until text is selected). */
-export function MarkTip() {
+/** One line that tells students the tools exist (they are hidden until text is selected). */
+export function MarkTip({ where = "the passage or the questions" }: { where?: string }) {
   const ctx = useContext(MarksCtx);
   if (!ctx?.enabled) return null;
   return (
     <p className="mt-2 rounded-lg bg-butter-100 px-3 py-1.5 text-xs font-semibold text-ink-2">
-      Tip: select words in the passage (on a phone, press and hold a word), then tap <b>Highlight</b> or{" "}
+      Tip: select words in {where} (on a phone, press and hold a word), then tap <b>Highlight</b> or{" "}
       <b>✎ Note</b>. Tap a question number to flag it for review.
     </p>
   );
 }
 
-/** Text that can carry highlights. `id` names the paragraph, e.g. "p0-3". */
+/** Text that can carry highlights. `id` names the paragraph ("p0-3") or a piece of the question paper ("qt14"). */
 export function MarkableText({ id, text }: { id: string; text: string }) {
   const ctx = useContext(MarksCtx);
   const list = ctx?.marks[id] ?? [];
@@ -56,7 +57,11 @@ export function MarkableText({ id, text }: { id: string; text: string }) {
             ? `Note: ${m.note}`
             : "Highlighted: click to add a note or remove it"
         }
-        onClick={(e) => ctx.open(id, i, e.currentTarget)}
+        onClick={(e) => {
+          // Inside an answer option, opening the note must not choose the option.
+          e.preventDefault();
+          ctx.open(id, i, e.currentTarget);
+        }}
         onKeyDown={(e) => e.key === "Enter" && ctx.open(id, i, e.currentTarget)}
         className={`cursor-pointer rounded-sm px-0 text-inherit ${m.note ? "bg-sky-200 underline decoration-brand-600 decoration-2 underline-offset-2 after:ml-0.5 after:align-super after:text-[10px] after:font-bold after:text-brand-600 after:content-['✎']" : "bg-tang-400/70"}`}
       >
@@ -152,7 +157,8 @@ export function MarksProvider({
     } catch {}
   }, [marks, key]);
 
-  // Watch the selection (mouse and touch). Only a selection inside one passage paragraph counts.
+  // Watch the selection (mouse and touch). Only a selection inside one markable piece of text counts
+  // (a passage paragraph or a piece of question text, never an answer box).
   useEffect(() => {
     if (!enabled) return;
     let t: ReturnType<typeof setTimeout>;

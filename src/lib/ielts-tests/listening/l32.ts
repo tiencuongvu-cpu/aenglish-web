@@ -166,7 +166,7 @@ export const L32: ListeningTest = {
         },
         {
           "who": "Narrator",
-          "text": "That is the end of Part 1."
+          "text": "That is the end of Part 1. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -354,7 +354,7 @@ export const L32: ListeningTest = {
         },
         {
           "who": "Narrator",
-          "text": "Now look at questions 15 to 20."
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
         },
         {
           "who": "Guide",
@@ -382,7 +382,7 @@ export const L32: ListeningTest = {
         },
         {
           "who": "Narrator",
-          "text": "That is the end of Part 2."
+          "text": "That is the end of Part 2. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -769,7 +769,7 @@ export const L32: ListeningTest = {
         },
         {
           "who": "Narrator",
-          "text": "That is the end of Part 3."
+          "text": "That is the end of Part 3. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -937,7 +937,7 @@ export const L32: ListeningTest = {
         },
         {
           "who": "Lecturer",
-          "text": "Good morning. Today I'm going to talk about one of the great puzzles of animal behaviour: how sea turtles find their way across thousands of kilometres of open ocean, and then, many years later, return to the very same stretch of coast where they began their lives. I'll focus mainly on the loggerhead turtle, which has been studied more than any other species."
+          "text": "Good morning. Today I'm going to talk about one of the great puzzles of animal behaviour: how sea turtles find their way across thousands of kilometres of open ocean, and then, many years later, return to the very same stretch of coast where they began their lives. I'll focus mainly on the loggerhead turtle, which has been studied more than any other species. Along the way, I'd like you to think about a simple question: what information does a small animal need in order to travel so far without ever getting lost?"
         },
         {
           "who": "Lecturer",
@@ -960,8 +960,12 @@ export const L32: ListeningTest = {
           "text": "This research has practical importance. If turtles rely on magnetic information, then large metal structures, power cables and other sources of magnetic disturbance near nesting beaches could confuse them. There is also concern about rising temperatures. The temperature of the sand decides whether eggs develop as males or females, and warmer sand produces more females. On some beaches, almost all the hatchlings are now female. To protect turtle populations, then, we need to understand not only how they navigate, but how human activity affects every stage of their journey."
         },
         {
+          "who": "Lecturer",
+          "text": "So, to sum up, sea turtles seem to use a sequence of different cues, each one suited to a particular stage of the journey, rather than a single sense. That is a pattern we will see again when we turn to other long-distance travellers, such as birds and whales, in our next session. Before then, please read the two articles on the course page, and come prepared to discuss how convincing you find the evidence."
+        },
+        {
           "who": "Narrator",
-          "text": "That is the end of Part 4."
+          "text": "That is the end of Part 4. You now have half a minute to check your answers."
         }
       ],
       "sections": [

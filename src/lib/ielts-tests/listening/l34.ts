@@ -38,7 +38,7 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Daniel",
-          "text": "Hi. I'd like to register for the careers fair, please. I tried to do it online, but the website kept freezing."
+          "text": "Hi. I'd like to register for the careers fair, please. I tried to do it online, but the website kept freezing. I tried a few times last night and again this morning."
         },
         {
           "who": "Adviser",
@@ -66,7 +66,7 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Adviser",
-          "text": "That's exactly what the fair is for. Can I take a mobile number in case anything changes?"
+          "text": "Well, you're doing the right thing by planning ahead. A lot of students leave it until their last few months and then feel rushed. That's exactly what the fair is for. Can I take a mobile number in case anything changes?"
         },
         {
           "who": "Daniel",
@@ -78,15 +78,19 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Daniel",
-          "text": "That's right."
+          "text": "That's right. Sorry about the mix-up. I only changed it recently, and I keep forgetting."
         },
         {
           "who": "Adviser",
-          "text": "Now, I should tell you that the date has changed. The website still says the eleventh of April, but the fair has moved to Thursday the eighteenth."
+          "text": "Great, that's all saved. Now, I should tell you that the date has changed. The website still says the eleventh of April, but the fair has moved to Thursday the eighteenth."
         },
         {
           "who": "Daniel",
           "text": "The eighteenth. OK, that's actually better for me, because I have an exam on the eleventh."
+        },
+        {
+          "who": "Adviser",
+          "text": "Good timing, then. Quite a few people have been caught out by the change, so it's worth putting it in your calendar straight away."
         },
         {
           "who": "Narrator",
@@ -102,7 +106,7 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Adviser",
-          "text": "Yes. The most important thing is copies of your CV. Bring at least ten, because many of the employers like to keep one. You don't need to bring certificates or anything like that."
+          "text": "Yes. The most important thing is copies of your CV. Bring at least ten, because many of the employers like to keep one. You don't need to bring certificates or anything like that. It's also a good idea to dress smartly, because the employers do notice these things."
         },
         {
           "who": "Daniel",
@@ -114,7 +118,7 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Daniel",
-          "text": "I'll definitely go to the interview one. I've never had a proper interview."
+          "text": "I'll definitely go to the interview one. I've never had a proper interview. I'm quite nervous about that side of things, to be honest."
         },
         {
           "who": "Adviser",
@@ -134,7 +138,7 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Adviser",
-          "text": "Yes, for other visitors there's a charge of eight pounds. It used to be six, but the price went up this year. She can pay at the door."
+          "text": "Yes, for other visitors there's a charge of eight pounds. It used to be six, but the price went up this year. She can pay at the door. And she might like to bring a CV as well, if she's hoping to talk to employers."
         },
         {
           "who": "Daniel",
@@ -143,6 +147,14 @@ export const L34: ListeningTest = {
         {
           "who": "Adviser",
           "text": "You're welcome, Daniel. You'll get a confirmation email later today. Good luck!"
+        },
+        {
+          "who": "Daniel",
+          "text": "Thanks. I'm really looking forward to it now. Bye."
+        },
+        {
+          "who": "Narrator",
+          "text": "That is the end of Part 1. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -292,7 +304,7 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Guide",
-          "text": "Good morning, everyone, and welcome to the Halbury Flood Barrier. My name's Mark, and I'll be your guide for the next hour. Before we walk out onto the barrier, I'd like to tell you a little about it."
+          "text": "Good morning, everyone, and welcome to the Halbury Flood Barrier. My name's Mark, and I'll be your guide for the next hour. Before we walk out onto the barrier, I'd like to tell you a little about it. Please do stop me if you have any questions as we go along, and do stay together when we're out on the barrier."
         },
         {
           "who": "Guide",
@@ -304,7 +316,7 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Guide",
-          "text": "So how does it work? The barrier has six steel gates, which normally lie flat on the river bed so that ships can pass over them. When a very high tide is expected, the gates are raised to stop the water coming up the river. A computer system predicts the height of the tide, but it doesn't close the gates by itself. That's done by a team of operators in the control room, who make the final decision and raise the gates by hand."
+          "text": "So how does it work? The barrier has six steel gates, which normally lie flat on the river bed so that ships can pass over them. When a very high tide is expected, the gates are raised to stop the water coming up the river. A computer system predicts the height of the tide, but it doesn't close the gates by itself. That's done by a team of operators in the control room, who make the final decision and raise the gates by hand. It's an impressive sight, and if you happen to be here when it happens, you'll hear a warning siren first."
         },
         {
           "who": "Guide",
@@ -328,7 +340,11 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Guide",
-          "text": "Finally, many people ask me about the future of the barrier. When it opened, the gates closed about twice a year. Now it's around eight times a year, and the engineers expect it to close more often as sea levels rise. Because of that, there are plans to make the barrier higher, by about half a metre, some time in the twenty-forties. People sometimes suggest building a second barrier further down the river, but that idea was rejected because of the cost. We also tested using the river to produce electricity here, but it turned out to be far too expensive. Right, if you'd like to follow me, we'll start the walk."
+          "text": "Finally, many people ask me about the future of the barrier. When it opened, the gates closed about twice a year. Now it's around eight times a year, and the engineers expect it to close more often as sea levels rise. Because of that, there are plans to make the barrier higher, by about half a metre, some time in the twenty-forties. People sometimes suggest building a second barrier further down the river, but that idea was rejected because of the cost. We also tested using the river to produce electricity here, but it turned out to be far too expensive. Right, if you'd like to follow me, we'll start the walk. And do mind the steps on the way up, because they can be slippery when it's been raining."
+        },
+        {
+          "who": "Narrator",
+          "text": "That is the end of Part 2. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -507,11 +523,11 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Maya",
-          "text": "So, Josh, we need to explain in the introduction why we chose nicknames as our topic. Dr Lewis suggested we look at place names, didn't she?"
+          "text": "Thanks for coming over. I've printed out the draft so we can go through it section by section. So, Josh, we need to explain in the introduction why we chose nicknames as our topic. Dr Lewis suggested we look at place names, didn't she?"
         },
         {
           "who": "Josh",
-          "text": "She did, but we decided that would mean too much time in the library. I think the honest reason is personal. I had about five different nicknames at school, and I always wondered where they came from."
+          "text": "She did, but we decided that would mean too much time in the library. I think the honest reason is personal. I had about five different nicknames at school, and I always wondered where they came from. One of them was so strange that I still don't know what it meant."
         },
         {
           "who": "Maya",
@@ -523,7 +539,7 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Maya",
-          "text": "Yes, but after three interviews we realised it was going to take months. So we switched to an online questionnaire, and that's what we used for all the results."
+          "text": "Yes, but after three interviews we realised it was going to take months. So we switched to an online questionnaire, and that's what we used for all the results. It was much easier to share, too, because we could just post the link on the student forum."
         },
         {
           "who": "Josh",
@@ -535,7 +551,7 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Josh",
-          "text": "So what about the results? What was the most common type of nickname?"
+          "text": "That's true. And we should mention that the questionnaire was anonymous, because I think that made people more honest. So what about the results? What was the most common type of nickname?"
         },
         {
           "who": "Maya",
@@ -543,11 +559,15 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Josh",
-          "text": "And the thing that really surprised me was that men had more nicknames than women. I expected it to be the other way round."
+          "text": "And the thing that really surprised me was that men had more nicknames than women. I expected it to be the other way round. My sisters all had nicknames at home, so I just assumed women would have more."
         },
         {
           "who": "Maya",
           "text": "Me too. We'll need to think about why that might be in the discussion. We thought older people would have fewer nicknames, but there was no real difference with age. And most people liked their nickname, which was what we expected."
+        },
+        {
+          "who": "Josh",
+          "text": "Maybe we could ask Dr Lewis if she knows of any studies that might explain it. I'll email her this evening."
         },
         {
           "who": "Narrator",
@@ -571,7 +591,7 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Josh",
-          "text": "Another thing I noticed was that some people stopped using their nickname as they got older. Several said they dropped it when they started work, because it didn't sound professional."
+          "text": "Interesting. I suppose friends spend more time joking around together. Another thing I noticed was that some people stopped using their nickname as they got older. Several said they dropped it when they started work, because it didn't sound professional."
         },
         {
           "who": "Maya",
@@ -588,6 +608,18 @@ export const L34: ListeningTest = {
         {
           "who": "Josh",
           "text": "Yes, it's now the end of May. That gives us a bit more breathing space, but let's not leave it all until the last week."
+        },
+        {
+          "who": "Maya",
+          "text": "Definitely not. Why don't we meet again next week and swap drafts? Then we'll both know exactly where we are."
+        },
+        {
+          "who": "Josh",
+          "text": "Sounds good. I'll book a study room in the library."
+        },
+        {
+          "who": "Narrator",
+          "text": "That is the end of Part 3. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -675,16 +707,16 @@ export const L34: ListeningTest = {
           }
         },
         {
-          "instruction": "Complete the sentences below. Write ONE WORD ONLY for each answer.",
+          "instruction": "Answer the questions below. Write ONE WORD ONLY for each answer.",
           "group": {
             "kind": "gap",
             "limit": "ONE WORD ONLY",
             "lines": [
-              "_ Many people said a nickname made them feel part of a {26}.",
-              "_ Most nicknames were first given by {27}.",
-              "_ Some people dropped their nickname when they started {28}.",
-              "_ The students will add a section on nicknames used in {29}.",
-              "_ The project must be handed in by the end of {30}."
+              "What did many people say their nickname made them feel part of? {26}",
+              "Who first gave most of the nicknames? {27}",
+              "What had some people just started when they dropped their nickname? {28}",
+              "In which area of life will the extra section look at nicknames? {29}",
+              "In which month is the project now due? {30}"
             ],
             "answers": {
               "26": {
@@ -693,7 +725,7 @@ export const L34: ListeningTest = {
                 ],
                 "why": "Maya says a nickname made people feel part of a group.",
                 "quote": "how a nickname made people feel part of a group",
-                "para": "\"feel part of a\" is the same in the recording",
+                "para": "\"made them feel part of\" is the same in the recording",
                 "trap": "\"Team\" and \"class\" are examples, but the main word is group.",
                 "tip": "Examples often follow the answer; choose the general word."
               },
@@ -703,7 +735,7 @@ export const L34: ListeningTest = {
                 ],
                 "why": "Most nicknames were first given by friends, not family.",
                 "quote": "most nicknames were first given by friends",
-                "para": "\"first given by\" is the same in the recording",
+                "para": "\"Who first gave\" = \"first given by\"",
                 "trap": "Josh assumed family members, but they came \"a long way behind\".",
                 "tip": "\"In fact\" corrects an assumption and gives the answer."
               },
@@ -714,8 +746,8 @@ export const L34: ListeningTest = {
                 "why": "Several people dropped their nickname when they started work.",
                 "quote": "they dropped it when they started work",
                 "para": "\"dropped their nickname\" = \"dropped it\"",
-                "trap": "\"Got older\" is the general idea; the gap needs what they started.",
-                "tip": "The words after the gap position (\"started\") tell you what kind of word you need."
+                "trap": "\"Got older\" is the general idea; the question asks what they started.",
+                "tip": "The verb in the question (\"started\") tells you which words in the talk to listen for."
               },
               "29": {
                 "a": [
@@ -723,7 +755,7 @@ export const L34: ListeningTest = {
                 ],
                 "why": "Dr Lewis wants a section on nicknames used in sport.",
                 "quote": "add something on nicknames used in sport",
-                "para": "\"add a section\" = \"add something\"",
+                "para": "\"extra section\" = \"add something\"",
                 "trap": "\"Footballers\" is an example of sport, not the general word.",
                 "tip": "When a speaker gives an example, the answer is usually the category."
               },
@@ -733,7 +765,7 @@ export const L34: ListeningTest = {
                 ],
                 "why": "The deadline moved from the end of April to the end of May.",
                 "quote": "it's now the end of May",
-                "para": "\"must be handed in by\" = \"The deadline\"",
+                "para": "\"now due\" = \"The deadline ... it's now the end of May\"",
                 "trap": "April was the old deadline.",
                 "tip": "\"Has been moved\" tells you to wait for a new date."
               }
@@ -758,19 +790,19 @@ export const L34: ListeningTest = {
         },
         {
           "who": "Lecturer",
-          "text": "Good afternoon. Today I'm going to talk about how ballet developed, from its beginnings more than five hundred years ago to the forms we see on stage today. I'll go through the main periods in order, and I'll point out the changes in costume and technique along the way, because these tell us a lot about what audiences wanted at each time."
+          "text": "Good afternoon. Today I'm going to talk about how ballet developed, from its beginnings more than five hundred years ago to the forms we see on stage today. I'll go through the main periods in order, and I'll point out the changes in costume and technique along the way, because these tell us a lot about what audiences wanted at each time. As we go, try to notice how each change made ballet a little less like a social activity and a little more like an art form for professional performers."
         },
         {
           "who": "Lecturer",
-          "text": "Ballet began in Italy in the fifteenth century. At that time it wasn't a performance in a theatre. It was a form of entertainment at the courts of rich families, and it was especially popular at weddings, where guests would join in with the dancing. The steps were quite simple, because the dancers wore the heavy clothes of the time."
+          "text": "Ballet began in Italy in the fifteenth century. At that time it wasn't a performance in a theatre. It was a form of entertainment at the courts of rich families, and it was especially popular at weddings, where guests would join in with the dancing. The steps were quite simple, because the dancers wore the heavy clothes of the time. So it was much closer to a social dance than to the athletic art form we know now."
         },
         {
           "who": "Lecturer",
-          "text": "In the sixteenth century, ballet moved to France, partly because an Italian noblewoman, Catherine de' Medici, married the French king and brought her love of dance with her. But the most important figure was King Louis the Fourteenth, who loved dancing and often performed himself. In sixteen sixty-one he set up the first academy of dance, to train dancers and set standards. It was at about this time that the five basic positions of the feet were defined, and every ballet student still learns them today."
+          "text": "In the sixteenth century, ballet moved to France, partly because an Italian noblewoman, Catherine de' Medici, married the French king and brought her love of dance with her. But the most important figure was King Louis the Fourteenth, who loved dancing and often performed himself. In sixteen sixty-one he set up the first academy of dance, to train dancers and set standards. It was at about this time that the five basic positions of the feet were defined, and every ballet student still learns them today. In fact, many of the French terms that dancers use, even in other countries, date from this period, which is why ballet has its own international vocabulary."
         },
         {
           "who": "Lecturer",
-          "text": "In the eighteenth century, ballet became a profession, and dancers began to change their costumes. Women had danced in long, heavy dresses, but one famous dancer had her skirts made shorter, so that audiences could see the steps she was doing with her feet. Masks had also been common, but a French choreographer argued that dancers should stop wearing them, so that the audience could see their faces and understand the emotions in the story."
+          "text": "In the eighteenth century, ballet became a profession, and dancers began to change their costumes. Women had danced in long, heavy dresses, but one famous dancer had her skirts made shorter, so that audiences could see the steps she was doing with her feet. Masks had also been common, but a French choreographer argued that dancers should stop wearing them, so that the audience could see their faces and understand the emotions in the story. These changes may seem small to us, but at the time they caused a great deal of debate, and some critics found them quite shocking."
         },
         {
           "who": "Lecturer",
@@ -783,6 +815,14 @@ export const L34: ListeningTest = {
         {
           "who": "Lecturer",
           "text": "Finally, in the twentieth century, choreographers began to experiment. Some created ballets without a story at all. Others replaced traditional costumes with everyday clothes, so that the dancers looked like ordinary people. This showed that ballet could be about modern life as well as fairy tales. Next week we'll look at some of these modern choreographers in more detail."
+        },
+        {
+          "who": "Lecturer",
+          "text": "So, to sum up, ballet has changed enormously over the centuries, from a social dance at court to a demanding professional art. Yet in many ways the training has stayed remarkably similar, and a dancer from the time of Louis the Fourteenth would probably still recognise much of what happens in a ballet class today. Before next week, please read the chapter on the twentieth century in the set book."
+        },
+        {
+          "who": "Narrator",
+          "text": "That is the end of Part 4. You now have half a minute to check your answers."
         }
       ],
       "sections": [

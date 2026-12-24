@@ -9,7 +9,21 @@ export const LEARN_SKILLS: LearnSkill[] = ["listening", "reading", "writing", "s
 export const SKILL_NAME: Record<LearnSkill, string> = { listening: "Listening", reading: "Reading", writing: "Writing", speaking: "Speaking" };
 
 /** Other names that point to a lesson (question types that share one method). */
-const ALIAS: Record<string, string> = { "reading/multi": "mcq", "listening/multi": "mcq" };
+const ALIAS: Record<string, string> = {
+  "reading/multi": "mcq",
+  "reading/short": "diagram-short",
+  "reading/diagram": "diagram-short",
+  "reading/table": "gap",
+  "reading/flow": "gap",
+  "listening/multi": "mcq",
+  "listening/map": "maps",
+  "listening/diagram": "maps",
+  "listening/table": "gap",
+  "listening/flow": "gap",
+};
+
+/** The lesson that teaches a question type from the test reports and practice page (e.g. "short" in Reading → "diagram-short"). */
+export const lessonSlugFor = (skill: LearnSkill, type: string) => ALIAS[`${skill}/${type}`] ?? type;
 
 export const isSkill = (s: string): s is LearnSkill => (LEARN_SKILLS as string[]).includes(s);
 

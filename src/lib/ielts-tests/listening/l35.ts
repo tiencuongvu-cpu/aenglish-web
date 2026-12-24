@@ -38,7 +38,7 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Ruth",
-          "text": "Hi. I'm going trekking in Nepal in the autumn, and I need some travel insurance. I've looked at your website, but I'm a bit confused by the different policies."
+          "text": "Hi. I'm going trekking in Nepal in the autumn, and I need some travel insurance. I've looked at your website, but I'm a bit confused by the different policies. It's my first time trekking at that kind of height, so I want to make sure I'm properly covered."
         },
         {
           "who": "Agent",
@@ -62,11 +62,11 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Ruth",
-          "text": "What about the next one?"
+          "text": "I see. Well, there might be a few rocky parts, so I'd better avoid that one. What about the next one?"
         },
         {
           "who": "Agent",
-          "text": "That's the Explorer policy, at sixty-four pounds. It covers you up to six thousand metres, and one important thing it includes is helicopter rescue. In the mountains, that can cost thousands of pounds, so it's really worth having."
+          "text": "That's the Explorer policy, at sixty-four pounds. It covers you up to six thousand metres, and one important thing it includes is helicopter rescue. In the mountains, that can cost thousands of pounds, so it's really worth having. We've had customers who were very glad they'd chosen it."
         },
         {
           "who": "Ruth",
@@ -74,7 +74,7 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Agent",
-          "text": "It does. Lost or stolen luggage is covered up to five hundred pounds. Cameras and phones are included in that, but you'd need the receipts if you made a claim."
+          "text": "It does. Lost or stolen luggage is covered up to five hundred pounds. Cameras and phones are included in that, but you'd need the receipts if you made a claim. So it's a good idea to keep them somewhere safe, or take photos of them before you go."
         },
         {
           "who": "Ruth",
@@ -94,7 +94,7 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Ruth",
-          "text": "That seems fair. Explorer, then."
+          "text": "That seems fair. Explorer, then. It sounds like the right balance for me."
         },
         {
           "who": "Narrator",
@@ -114,7 +114,7 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Ruth",
-          "text": "Right. Well, I have asthma, but it's very mild. I hardly ever need my inhaler."
+          "text": "Right. Well, I have asthma, but it's very mild. I hardly ever need my inhaler. I've had it since I was a child, and it's never caused me any trouble on holiday."
         },
         {
           "who": "Agent",
@@ -139,6 +139,18 @@ export const L35: ListeningTest = {
         {
           "who": "Ruth",
           "text": "No, that's everything. Thanks very much."
+        },
+        {
+          "who": "Agent",
+          "text": "You're welcome, Ruth. Have a fantastic trip, and enjoy the mountains."
+        },
+        {
+          "who": "Ruth",
+          "text": "Thank you, I will. Bye now."
+        },
+        {
+          "who": "Narrator",
+          "text": "That is the end of Part 1. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -297,7 +309,7 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Leader",
-          "text": "Morning, everyone, and welcome. I'm Alan, and I'll be leading the walk for the next two days. Before we set off, there are a few things you need to know."
+          "text": "Morning, everyone, and welcome. I'm Alan, and I'll be leading the walk for the next two days. Before we set off, there are a few things you need to know. It's lovely to see so many of you here so early. Some of you have walked with us before and some of you are new, so I'll keep this fairly short, but please listen carefully."
         },
         {
           "who": "Leader",
@@ -305,15 +317,15 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Leader",
-          "text": "Now, what to carry. We'll give each of you a paper map in a waterproof case, so you don't need to bring your own. Walking poles are useful, especially on the way down, but they're up to you. The one thing I really must insist on is water. Please make sure you're carrying at least two litres each, because there are no shops or taps anywhere on today's route."
+          "text": "Now, what to carry. We'll give each of you a paper map in a waterproof case, so you don't need to bring your own. Walking poles are useful, especially on the way down, but they're up to you. The one thing I really must insist on is water. Please make sure you're carrying at least two litres each, because there are no shops or taps anywhere on today's route. Some snacks are a good idea too, and a warm layer, because it can get chilly higher up, even on a sunny day."
         },
         {
           "who": "Leader",
-          "text": "Tonight we'll be staying at Corrie Hut. A lot of people expect to be camping on a trip like this, but you don't need tents. The hut has bunk beds and a wood stove. There used to be a youth hostel nearby too, but it closed a few years ago."
+          "text": "Tonight we'll be staying at Corrie Hut. A lot of people expect to be camping on a trip like this, but you don't need tents. The hut has bunk beds and a wood stove. There used to be a youth hostel nearby too, but it closed a few years ago. The hut is basic, but it's warm and dry, and after a long day's walking, that's all most people want."
         },
         {
           "who": "Leader",
-          "text": "And one last thing before we look at the map. Please don't rely on your phones. There's no signal on most of the route, so if you get separated from the group, stay where you are and we'll come back for you. You're welcome to keep your phones switched on for taking photos, though."
+          "text": "And one last thing before we look at the map. Please don't rely on your phones. There's no signal on most of the route, so if you get separated from the group, stay where you are and we'll come back for you. You're welcome to keep your phones switched on for taking photos, though. Just remember to keep an eye on where everyone else is while you're doing it."
         },
         {
           "who": "Narrator",
@@ -325,11 +337,11 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Leader",
-          "text": "We'll then follow the river east until we reach the ford, which is in the middle of the map. The water there is only knee-deep in summer, but take your time, because the stones can be slippery."
+          "text": "We'll then follow the river east until we reach the ford, which is in the middle of the map. The water there is only knee-deep in summer, but take your time, because the stones can be slippery. I'll go first and show you the best place to step, so just follow me."
         },
         {
           "who": "Leader",
-          "text": "Once we're across, we'll head north-west towards the forest. Just outside the forest, on its eastern edge, there's a viewpoint where you get a great view back down over the river. We'll stop there for lunch."
+          "text": "Once we're across, we'll head north-west towards the forest. Just outside the forest, on its eastern edge, there's a viewpoint where you get a great view back down over the river. We'll stop there for lunch. On a clear day you can see for miles, so have your cameras ready."
         },
         {
           "who": "Leader",
@@ -337,7 +349,11 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Leader",
-          "text": "Finally, a word about safety. There's an emergency shelter deep inside the pine forest, towards the north-west corner. We won't be going there today, but it's marked on your map in case you ever need it. Right, any questions before we start?"
+          "text": "Finally, a word about safety. There's an emergency shelter deep inside the pine forest, towards the north-west corner. We won't be going there today, but it's marked on your map in case you ever need it. Right, any questions before we start? No? Good. If you think of anything later, just come and find me as we walk. Let's go."
+        },
+        {
+          "who": "Narrator",
+          "text": "That is the end of Part 2. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -646,7 +662,7 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Ella",
-          "text": "OK, Sanjay, let's go through the five schools for the results section. Hilltop first. What stood out there?"
+          "text": "I've put all our observation notes into one document, so this should be quicker than last time. OK, Sanjay, let's go through the five schools for the results section. Hilltop first. What stood out there?"
         },
         {
           "who": "Sanjay",
@@ -678,7 +694,7 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Ella",
-          "text": "It does. The head teacher told me they can only manage it about three days a week, because the staff are needed elsewhere at lunchtime."
+          "text": "It does. The head teacher told me they can only manage it about three days a week, because the staff are needed elsewhere at lunchtime. Still, it's a good example of what a school can do without spending any extra money."
         },
         {
           "who": "Narrator",
@@ -686,7 +702,7 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Ella",
-          "text": "Now, in the introduction, we need to state our aim clearly. Our tutor said it was a bit vague in the draft."
+          "text": "Now, in the introduction, we need to state our aim clearly. Our tutor said it was a bit vague in the draft. She also said it should be short and to the point."
         },
         {
           "who": "Sanjay",
@@ -702,7 +718,7 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Ella",
-          "text": "For me, it was that the older children washed their hands less carefully than the younger ones. I'd expected the opposite, because they'd been told about germs for longer."
+          "text": "For me, it was that the older children washed their hands less carefully than the younger ones. I'd expected the opposite, because they'd been told about germs for longer. Maybe they just get bored of being reminded."
         },
         {
           "who": "Sanjay",
@@ -710,7 +726,7 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Ella",
-          "text": "Exactly. Some of them probably washed more carefully than usual because two strangers with clipboards were standing by the sinks. We only had five schools, but our tutor said that was fine for a project of this size."
+          "text": "Exactly. Some of them probably washed more carefully than usual because two strangers with clipboards were standing by the sinks. We only had five schools, but our tutor said that was fine for a project of this size. We could suggest that a future study finds a less obvious way to observe, although that would raise some ethical questions."
         },
         {
           "who": "Sanjay",
@@ -719,6 +735,18 @@ export const L35: ListeningTest = {
         {
           "who": "Ella",
           "text": "Agreed. Let's make the daily soap check our main recommendation and mention the sinks only briefly."
+        },
+        {
+          "who": "Sanjay",
+          "text": "Sounds good. I'll write up the recommendations tonight, and you could do the limitations. Then we can swap and read each other's sections."
+        },
+        {
+          "who": "Ella",
+          "text": "Perfect. If we both get it done this week, we can send the whole draft to our tutor before the weekend."
+        },
+        {
+          "who": "Narrator",
+          "text": "That is the end of Part 3. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -912,11 +940,11 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Lecturer",
-          "text": "Today I want to look at the history of the metric system, which is now used for almost all measurement in science and in nearly every country in the world. It's easy to forget that it was once a revolutionary idea, in every sense of the word."
+          "text": "Today I want to look at the history of the metric system, which is now used for almost all measurement in science and in nearly every country in the world. It's easy to forget that it was once a revolutionary idea, in every sense of the word. So let's go back to where it all began, in France, at a time of great political upheaval."
         },
         {
           "who": "Lecturer",
-          "text": "Before the French Revolution, France had hundreds of different units of length and weight. A unit might have the same name in two towns but a different size, and many units were based on parts of the human body, such as the foot or the length of a man's arm. In the seventeen-nineties, the revolutionary government decided that the new units should be based on nature, so that they would belong to everyone and not to any king."
+          "text": "Before the French Revolution, France had hundreds of different units of length and weight. A unit might have the same name in two towns but a different size, and many units were based on parts of the human body, such as the foot or the length of a man's arm. In the seventeen-nineties, the revolutionary government decided that the new units should be based on nature, so that they would belong to everyone and not to any king. It was a bold idea, very much in keeping with the mood of the time."
         },
         {
           "who": "Lecturer",
@@ -924,11 +952,11 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Lecturer",
-          "text": "From their results, a bar of platinum was made in seventeen ninety-nine to represent the official length of the metre. However, later research showed that the astronomers' measurement was slightly short, by about a fifth of a millimetre, because the Earth is not a perfect sphere. By then, though, the platinum bar was already the standard, so the metre was never changed."
+          "text": "From their results, a bar of platinum was made in seventeen ninety-nine to represent the official length of the metre. However, later research showed that the astronomers' measurement was slightly short, by about a fifth of a millimetre, because the Earth is not a perfect sphere. By then, though, the platinum bar was already the standard, so the metre was never changed. It's a nice reminder that even the most careful science contains small errors, and that standards are, in the end, a matter of agreement."
         },
         {
           "who": "Lecturer",
-          "text": "Getting people to use the new system was another challenge. Many ordinary people in France simply ignored it and carried on using the units they knew. In eighteen twelve, Napoleon gave in and allowed traditional measures to be used again in shops. It was not until eighteen forty that the metric system was made compulsory in France, and from then on it spread quickly."
+          "text": "Getting people to use the new system was another challenge. Many ordinary people in France simply ignored it and carried on using the units they knew. In eighteen twelve, Napoleon gave in and allowed traditional measures to be used again in shops. It was not until eighteen forty that the metric system was made compulsory in France, and from then on it spread quickly. Other countries in Europe, and later in South America, adopted it during the following decades, often as part of wider programs of modernization."
         },
         {
           "who": "Lecturer",
@@ -936,7 +964,11 @@ export const L35: ListeningTest = {
         },
         {
           "who": "Lecturer",
-          "text": "Today only a handful of countries have not fully adopted the system. The best-known example is the United States, where most people still use miles, pounds and gallons. Even in Britain, which officially went metric decades ago, road signs still show distances in miles, and beer is sold in pints. In all of these countries, however, scientists work almost entirely in metric units, because that is the only way to share results with the rest of the world."
+          "text": "Today only a handful of countries have not fully adopted the system. The best-known example is the United States, where most people still use miles, pounds and gallons. Even in Britain, which officially went metric decades ago, road signs still show distances in miles, and beer is sold in pints. In all of these countries, however, scientists work almost entirely in metric units, because that is the only way to share results with the rest of the world. So, to conclude, a system that began as part of a political revolution has become a shared language for science and trade across the globe. Next time, we'll look at how the other basic units, such as the kilogram and the second, have been redefined in recent years."
+        },
+        {
+          "who": "Narrator",
+          "text": "That is the end of Part 4. You now have half a minute to check your answers."
         }
       ],
       "sections": [

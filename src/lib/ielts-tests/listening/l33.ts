@@ -42,6 +42,10 @@ export const L33: ListeningTest = {
         },
         {
           "who": "Assistant",
+          "text": "Yes, absolutely. A lot of families prefer to book by phone, because they can ask questions at the same time."
+        },
+        {
+          "who": "Assistant",
           "text": "Of course. I'll just fill in the booking form as we go. Can I start with your name?"
         },
         {
@@ -63,6 +67,10 @@ export const L33: ListeningTest = {
         {
           "who": "Hannah",
           "text": "The twenty-third is fine. Let's go for that."
+        },
+        {
+          "who": "Assistant",
+          "text": "Great, I've made a note of that. It's a lovely time to come, actually, because the forest is at its best in late summer."
         },
         {
           "who": "Assistant",
@@ -90,11 +98,19 @@ export const L33: ListeningTest = {
         },
         {
           "who": "Assistant",
+          "text": "Older children usually love it. Younger ones can find the highest bridges a bit scary at first, but our instructors are very good at encouraging them, and nobody is ever rushed."
+        },
+        {
+          "who": "Assistant",
           "text": "Then there's the zip line, which goes right across the lake. That one has a height limit. For the climbing wall, children need to be at least a hundred and twenty centimetres tall, but the zip line is stricter, and they have to be over a hundred and forty."
         },
         {
           "who": "Hannah",
           "text": "Ah. My youngest is only about a hundred and thirty, so she might have to watch that one."
+        },
+        {
+          "who": "Assistant",
+          "text": "Don't worry, there's a viewing platform at the end where she can wave to the others as they come across. And she'll still be able to try the climbing wall."
         },
         {
           "who": "Narrator",
@@ -145,8 +161,16 @@ export const L33: ListeningTest = {
           "text": "Trainers, fine. Thank you so much."
         },
         {
+          "who": "Assistant",
+          "text": "You're welcome. I'll send you a confirmation email with all the booking details and a map of the park. Just show it on your phone when you arrive. I hope you all have a wonderful day."
+        },
+        {
+          "who": "Hannah",
+          "text": "I'm sure we will. Thanks again. Goodbye."
+        },
+        {
           "who": "Narrator",
-          "text": "That is the end of Part 1."
+          "text": "That is the end of Part 1. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -298,7 +322,7 @@ export const L33: ListeningTest = {
         },
         {
           "who": "Speaker",
-          "text": "For the first year we cooked in members' own homes, which wasn't ideal. Then the council offered us the old fire station on Mill Lane, which had been empty since the new one opened. We'd been looking at a church hall, but it had no proper kitchen, whereas the fire station already had a large one for the crews, so it was ideal."
+          "text": "For the first year we cooked in members' own homes, which wasn't ideal. Then the council offered us the old fire station on Mill Lane, which had been empty since the new one opened. We'd been looking at a church hall, but it had no proper kitchen, whereas the fire station already had a large one for the crews, so it was ideal. It took a few months of cleaning and painting, with plenty of help from local businesses, but once we moved in, we never looked back."
         },
         {
           "who": "Speaker",
@@ -306,7 +330,7 @@ export const L33: ListeningTest = {
         },
         {
           "who": "Speaker",
-          "text": "We rely entirely on volunteers, and we have about sixty at the moment. You don't need to be a trained chef, and you certainly don't need years of experience. What we do insist on is that everyone has a basic food hygiene certificate before they start cooking. That's for everyone's safety, and the good news is that we pay for an online course, which only takes an afternoon."
+          "text": "We rely entirely on volunteers, and we have about sixty at the moment. You don't need to be a trained chef, and you certainly don't need years of experience. What we do insist on is that everyone has a basic food hygiene certificate before they start cooking. That's for everyone's safety, and the good news is that we pay for an online course, which only takes an afternoon. Most people start with simple jobs like washing vegetables or serving, and then move on to cooking when they feel ready."
         },
         {
           "who": "Speaker",
@@ -314,11 +338,11 @@ export const L33: ListeningTest = {
         },
         {
           "who": "Speaker",
-          "text": "Alongside the meals, we run cookery classes. Anyone can join, but they're designed mainly for young people who are leaving the care system and starting to live on their own. Many of them have never cooked a meal from scratch, and learning to do that cheaply makes a real difference."
+          "text": "Alongside the meals, we run cookery classes. Anyone can join, but they're designed mainly for young people who are leaving the care system and starting to live on their own. Many of them have never cooked a meal from scratch, and learning to do that cheaply makes a real difference. Some of our first students now come back to help teach the newer ones, which is lovely to see."
         },
         {
           "who": "Narrator",
-          "text": "Now look at questions 17 to 20."
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 17 to 20."
         },
         {
           "who": "Speaker",
@@ -326,11 +350,11 @@ export const L33: ListeningTest = {
         },
         {
           "who": "Speaker",
-          "text": "If listeners would like to help, there are a couple of things that would make a big difference. Please don't send us money: our running costs are covered by a grant from the council, and handling cash creates a lot of extra paperwork. What we really need is kitchen equipment. Large saucepans, baking trays, even good knives, if you're replacing your own. And if you use social media, please share our posts. That's how most of our volunteers have found us. We already have enough people collecting food from the shops, so we're not looking for more help with that."
+          "text": "If listeners would like to help, there are a couple of things that would make a big difference. Please don't send us money: our running costs are covered by a grant from the council, and handling cash creates a lot of extra paperwork. What we really need is kitchen equipment. Large saucepans, baking trays, even good knives, if you're replacing your own. And if you use social media, please share our posts. That's how most of our volunteers have found us. We already have enough people collecting food from the shops, so we're not looking for more help with that. So, if you'd like to see what we do, do come along one evening and say hello. You'll find us at the old fire station, and the kettle is always on. Thanks very much for listening."
         },
         {
           "who": "Narrator",
-          "text": "That is the end of Part 2."
+          "text": "That is the end of Part 2. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -509,7 +533,7 @@ export const L33: ListeningTest = {
         },
         {
           "who": "Priya",
-          "text": "So, Sam, our tutor wants us to explain in the report why we chose the River Avon for the project. What shall we say?"
+          "text": "Right, I've got the draft open on my laptop. So, Sam, our tutor wants us to explain in the report why we chose the River Avon for the project. What shall we say?"
         },
         {
           "who": "Sam",
@@ -529,7 +553,7 @@ export const L33: ListeningTest = {
         },
         {
           "who": "Sam",
-          "text": "And the oxygen meter? That was the most expensive bit of equipment we borrowed."
+          "text": "Agreed. We could add a short table comparing the kit readings with the lab readings, too, so the reader can see the difference for themselves. And the oxygen meter? That was the most expensive bit of equipment we borrowed."
         },
         {
           "who": "Priya",
@@ -541,11 +565,15 @@ export const L33: ListeningTest = {
         },
         {
           "who": "Priya",
-          "text": "Me too. A chemical test only tells you what the water's like at the moment you take the sample. If there was a pollution incident last week, you'd probably miss it. But the animals have been living there for weeks or months, so the mix of species reflects conditions over a much longer period."
+          "text": "Me too. A chemical test only tells you what the water's like at the moment you take the sample. If there was a pollution incident last week, you'd probably miss it. But the animals have been living there for weeks or months, so the mix of species reflects conditions over a much longer period. It's a bit like the difference between a single photograph and a diary."
         },
         {
           "who": "Sam",
           "text": "Exactly. Although we did have a problem on our second visit, didn't we? After all that rain, the water was too high and fast to stand in safely, so we had to come back three days later."
+        },
+        {
+          "who": "Priya",
+          "text": "Yes, that set us back a bit. Still, it's worth mentioning, because it shows how much the weather can affect fieldwork. I'll add a sentence suggesting that people check the river before they set off."
         },
         {
           "who": "Narrator",
@@ -557,7 +585,7 @@ export const L33: ListeningTest = {
         },
         {
           "who": "Sam",
-          "text": "OK. First, you choose a section of river where the bottom is stony, not muddy, because that's where most of the creatures live, and the water should be shallow enough to stand in."
+          "text": "Good idea, a diagram will be much clearer than a long paragraph. OK. First, you choose a section of river where the bottom is stony, not muddy, because that's where most of the creatures live, and the water should be shallow enough to stand in."
         },
         {
           "who": "Priya",
@@ -584,8 +612,12 @@ export const L33: ListeningTest = {
           "text": "And then the scores let us compare the sites. Great, I'll draw it up tonight."
         },
         {
+          "who": "Priya",
+          "text": "Thanks. Send it to me when it's done and I'll check it against our field notes. Then we can make a start on the results section at the weekend."
+        },
+        {
           "who": "Narrator",
-          "text": "That is the end of Part 3."
+          "text": "That is the end of Part 3. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -758,7 +790,7 @@ export const L33: ListeningTest = {
         },
         {
           "who": "Lecturer",
-          "text": "In today's lecture, I want to look at one of the world's great river deltas, the Mekong delta in southern Vietnam, and consider both how it was built and why many scientists now fear for its future."
+          "text": "In today's lecture, I want to look at one of the world's great river deltas, the Mekong delta in southern Vietnam, and consider both how it was built and why many scientists now fear for its future. I'll begin with a little geological history, then turn to the present day, and finish by outlining the main pressures on the delta, one by one."
         },
         {
           "who": "Lecturer",
@@ -774,6 +806,10 @@ export const L33: ListeningTest = {
         },
         {
           "who": "Lecturer",
+          "text": "It's worth pausing here to note how low-lying this landscape is. Most of the delta lies very close to sea level, so even small changes in the height of the land, or of the water around it, matter a great deal. Keep that in mind as we look at what is happening today."
+        },
+        {
+          "who": "Lecturer",
           "text": "Unfortunately, the processes that built the delta are now being disturbed, and I'd like to go through the main causes. The first is dams. Dozens of hydroelectric dams have been built on the Mekong and its tributaries upstream, in China, Laos and other countries. These dams trap much of the sediment behind them, so far less of it now reaches the delta."
         },
         {
@@ -786,15 +822,19 @@ export const L33: ListeningTest = {
         },
         {
           "who": "Lecturer",
-          "text": "That rising sea, of course, is the fourth factor. Combined with lower river flows in the dry season, it allows salt water to move further and further inland, damaging rice crops and making well water undrinkable."
+          "text": "That rising sea, of course, is the fourth factor. Combined with lower river flows in the dry season, it allows salt water to move further and further inland, damaging rice crops and making well water undrinkable. Some farmers have changed what they grow as a result, but this is costly and not always possible."
         },
         {
           "who": "Lecturer",
           "text": "Finally, there's the loss of mangrove forests along the coast. Mangroves trap sediment and absorb the energy of waves. Where they have been cleared, often to make way for shrimp farms, the coastline is being eroded, in places by tens of metres a year. Some of the solutions involve replanting these forests, which is what we'll look at next week."
         },
         {
+          "who": "Lecturer",
+          "text": "So, to draw these points together, the delta is a landscape that was made by the river and is now being reshaped by people. None of these threats acts alone. They reinforce one another, and that is what makes the problem so difficult to manage. Before next week, please read the chapter on coastal management in the course book, and think about which of these pressures could realistically be reduced."
+        },
+        {
           "who": "Narrator",
-          "text": "That is the end of Part 4."
+          "text": "That is the end of Part 4. You now have half a minute to check your answers."
         }
       ],
       "sections": [

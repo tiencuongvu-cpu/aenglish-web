@@ -162,7 +162,7 @@ export const L31: ListeningTest = {
         },
         {
           "who": "Narrator",
-          "text": "That is the end of Part 1."
+          "text": "That is the end of Part 1. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -361,7 +361,7 @@ export const L31: ListeningTest = {
         },
         {
           "who": "Narrator",
-          "text": "Now look at questions 17 to 20."
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 17 to 20."
         },
         {
           "who": "Officer",
@@ -381,7 +381,7 @@ export const L31: ListeningTest = {
         },
         {
           "who": "Narrator",
-          "text": "That is the end of Part 2."
+          "text": "That is the end of Part 2. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -773,7 +773,7 @@ export const L31: ListeningTest = {
         },
         {
           "who": "Narrator",
-          "text": "Now look at questions 25 to 30."
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 25 to 30."
         },
         {
           "who": "Tutor",
@@ -829,7 +829,7 @@ export const L31: ListeningTest = {
         },
         {
           "who": "Narrator",
-          "text": "That is the end of Part 3."
+          "text": "That is the end of Part 3. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -1035,7 +1035,7 @@ export const L31: ListeningTest = {
         },
         {
           "who": "Narrator",
-          "text": "That is the end of Part 4."
+          "text": "That is the end of Part 4. You now have half a minute to check your answers."
         }
       ],
       "sections": [

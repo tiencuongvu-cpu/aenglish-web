@@ -36,14 +36,19 @@ export type QGroup =
   | { kind: "headings"; options: { key: string; text: string }[]; items: MatchItem[] }
   /**
    * Completion: form, notes, table, flow chart, summary or sentences. Lines use {n} for a gap;
-   * "## " starts a heading, "- " a bullet and "| a | b |" a table row (the first row is the header).
+   * "## " starts a heading, "- " a bullet, "> " a flow-chart box and "| a | b |" a table row (the first row is
+   * the header). A line that asks a question ending in "?" before its gap is a short-answer question.
+   * With `diagram`, it is diagram labelling: the drawing is shown above the lines, and `diagram.labels`
+   * point to the numbered blanks (each answer number exactly once).
    */
-  | { kind: "gap"; limit: string; title?: string; lines: string[]; answers: Record<number, GapAnswer> };
+  | { kind: "gap"; limit: string; title?: string; lines: string[]; answers: Record<number, GapAnswer>; diagram?: PlanSpec };
 
 /**
  * A simple map or plan for labelling questions, drawn like the exam: plain outlines, a few named
  * places, letters A, B, C… on the places to find, paths and roads, an entrance and a north arrow.
- * Coordinates are in a w × h box (top left is 0, 0).
+ * The same shape draws a labelled diagram (a machine, a building section, a process, an animal):
+ * black outlines on white, thin `paths`, `captions` for parts already named and `labels` for the
+ * numbered blanks. Coordinates are in a w × h box (top left is 0, 0).
  */
 export type PlanShape = {
   x: number;
@@ -54,7 +59,10 @@ export type PlanShape = {
   name?: string;
   /** A letter to find (A, B, C…). */
   key?: string;
-  look?: "building" | "green" | "water" | "parking" | "room" | "field";
+  /** Map looks, plus "part" (a plain outlined part of a drawing) and "solid" (a shaded part, e.g. metal or a wall). */
+  look?: "building" | "green" | "water" | "parking" | "room" | "field" | "part" | "solid";
+  /** Default "rect". An ellipse fills the same w × h box. */
+  shape?: "rect" | "ellipse";
 };
 export type PlanSpec = {
   title: string;
@@ -65,7 +73,14 @@ export type PlanSpec = {
   roads?: { d: string; name?: string; x?: number; y?: number; wide?: boolean; angle?: number }[];
   /** Entrances or "You are here" markers. */
   marks?: { x: number; y: number; text: string }[];
+  /** Maps: shown unless false. Diagrams: shown only if true. */
   north?: boolean;
+  /** Diagrams: thin black lines as SVG path data (pipes, cables, outlines); `dashed` for hidden or moving parts. */
+  paths?: { d: string; dashed?: boolean }[];
+  /** Diagrams: parts already named, as a thin leader line from the point (x, y) to the text at (tx, ty). */
+  captions?: { text: string; x: number; y: number; tx: number; ty: number }[];
+  /** Diagrams: a thin leader line from the point (x, y) on the drawing to a small box at (tx, ty) holding question number n. */
+  labels?: { n: number; x: number; y: number; tx: number; ty: number }[];
 };
 
 export type Section = {

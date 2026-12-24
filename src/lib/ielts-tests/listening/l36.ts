@@ -38,7 +38,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Leah",
-          "text": "Hello. I'm calling about T-shirts for our sports club. We'd like to order some shirts with our club logo on them."
+          "text": "Hello. I'm calling about T-shirts for our sports club. We'd like to order some shirts with our club logo on them. We've never ordered from you before, but a friend recommended you."
         },
         {
           "who": "Assistant",
@@ -46,7 +46,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Leah",
-          "text": "It's the Riverside Hockey Club. We're a women's team, mostly playing at weekends."
+          "text": "It's the Riverside Hockey Club. We're a women's team, mostly playing at weekends. We've been going for quite a while now, and we're finally getting a bit more organised."
         },
         {
           "who": "Assistant",
@@ -90,7 +90,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Assistant",
-          "text": "Thursday should be fine, as long as you confirm the order this week."
+          "text": "Thursday should be fine, as long as you confirm the order this week. Once you confirm, we'll put it straight into our printing schedule."
         },
         {
           "who": "Narrator",
@@ -102,7 +102,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Leah",
-          "text": "What's the difference, really?"
+          "text": "I'm not sure, to be honest. What's the difference, really?"
         },
         {
           "who": "Assistant",
@@ -110,7 +110,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Leah",
-          "text": "I think the mix sounds best. Most of the team won't like pure polyester, but cotton isn't great for training."
+          "text": "I think the mix sounds best. Most of the team won't like pure polyester, but cotton isn't great for training. Some of the girls play really hard, so they'll appreciate something lighter."
         },
         {
           "who": "Assistant",
@@ -118,7 +118,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Leah",
-          "text": "Hmm. Actually, I don't think so. It isn't the money, but we get quite a few new players every season, and people leave too. We'd end up with shirts with the wrong names on."
+          "text": "Hmm. Actually, I don't think so. It isn't the money, but we get quite a few new players every season, and people leave too. We'd end up with shirts with the wrong names on. Maybe we'll think about names later on, if the squad settles down."
         },
         {
           "who": "Assistant",
@@ -142,11 +142,23 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Leah",
-          "text": "That's easier for us, actually, because our treasurer handles all the payments. I'll forward it to her."
+          "text": "That's easier for us, actually, because our treasurer handles all the payments. I'll forward it to her. She's very efficient, so it should all be sorted quickly."
         },
         {
           "who": "Assistant",
-          "text": "Perfect. You'll get the invoice within the hour."
+          "text": "Perfect. You'll get the invoice within the hour. And I'll send you a picture of the design to check before we print anything."
+        },
+        {
+          "who": "Leah",
+          "text": "Lovely. Thank you so much for your help."
+        },
+        {
+          "who": "Assistant",
+          "text": "You're welcome, Leah. Good luck with the new season!"
+        },
+        {
+          "who": "Narrator",
+          "text": "That is the end of Part 1. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -315,11 +327,11 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Ranger",
-          "text": "Good morning, everyone, and welcome to the opening walk on the new section of the Westcliff coastal path. My name's Sarah, and I'm one of the rangers who look after this stretch of coast. Before we set off, I'd like to tell you a little about the path and give you some practical information."
+          "text": "Good morning, everyone, and welcome to the opening walk on the new section of the Westcliff coastal path. My name's Sarah, and I'm one of the rangers who look after this stretch of coast. Before we set off, I'd like to tell you a little about the path and give you some practical information. We'll go at a gentle pace, and there'll be plenty of chances to stop along the way."
         },
         {
           "who": "Ranger",
-          "text": "Many of you will know that the old path used to run much closer to the edge of the cliffs. Over the last twenty years, the sea has been eating away at the bottom of the cliffs, and two winters ago a large part of the old path fell into the sea after a storm. Fortunately, nobody was hurt, but it was clear that we couldn't simply repair it. So we've built a completely new route further inland."
+          "text": "Many of you will know that the old path used to run much closer to the edge of the cliffs. Over the last twenty years, the sea has been eating away at the bottom of the cliffs, and two winters ago a large part of the old path fell into the sea after a storm. Fortunately, nobody was hurt, but it was clear that we couldn't simply repair it. So we've built a completely new route further inland. It means you lose a little of the drama of walking right along the edge, but the views are still wonderful, and it's much safer."
         },
         {
           "who": "Ranger",
@@ -331,7 +343,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Ranger",
-          "text": "And I must mention the people who built it. We did get some money from the council, and a private company lent us a digger for the heaviest work, but most of the path was built by volunteers. Over two hundred local people gave up their weekends to help, and we couldn't have done it without them."
+          "text": "And I must mention the people who built it. We did get some money from the council, and a private company lent us a digger for the heaviest work, but most of the path was built by volunteers. Over two hundred local people gave up their weekends to help, and we couldn't have done it without them. Some of them are with us today, so do say thank you if you get the chance."
         },
         {
           "who": "Narrator",
@@ -339,7 +351,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Ranger",
-          "text": "Now for some practical points. The walk starts from the car park next to the lighthouse, which is where we are now. There's another car park in Hallow, but it's very small and it fills up quickly in summer."
+          "text": "Now for some practical points. The walk starts from the car park next to the lighthouse, which is where we are now. There's another car park in Hallow, but it's very small and it fills up quickly in summer. So if you come back another day, it's best to park here."
         },
         {
           "who": "Ranger",
@@ -347,7 +359,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Ranger",
-          "text": "For the same reason, dogs are welcome, but between April and July they must be kept on a lead. Outside those months, they can run free, as long as they're under control."
+          "text": "For the same reason, dogs are welcome, but between April and July they must be kept on a lead. Outside those months, they can run free, as long as they're under control. And please take any litter home with you, as there are no bins along the path."
         },
         {
           "who": "Ranger",
@@ -359,7 +371,11 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Ranger",
-          "text": "Finally, maps. You can download one from our website, or you can pick up a free paper map from the library in Hallow village. The café in Hallow also sells a more detailed map with information about the wildlife, but you'll need to pay for that one. Right, if everyone's ready, let's go."
+          "text": "Finally, maps. You can download one from our website, or you can pick up a free paper map from the library in Hallow village. The café in Hallow also sells a more detailed map with information about the wildlife, but you'll need to pay for that one. Right, if everyone's ready, let's go. Stay behind me on the narrow parts, please, and enjoy the walk."
+        },
+        {
+          "who": "Narrator",
+          "text": "That is the end of Part 2. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -533,11 +549,11 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Priya",
-          "text": "So, Tom, we need to decide on the details of our project. We said we'd look at how children aged three to five share things, didn't we?"
+          "text": "Thanks for meeting up. I know you've got a seminar straight after this, so let's try to get through everything. So, Tom, we need to decide on the details of our project. We said we'd look at how children aged three to five share things, didn't we?"
         },
         {
           "who": "Tom",
-          "text": "Yes. I've been reading about an earlier study, and it had some interesting findings. The researchers found that children shared much more with friends than with children they didn't know. And they found that four-year-olds shared more than three-year-olds, which they put down to language. Older children can talk about taking turns."
+          "text": "Yes. I've been reading about an earlier study, and it had some interesting findings. The researchers found that children shared much more with friends than with children they didn't know. And they found that four-year-olds shared more than three-year-olds, which they put down to language. Older children can talk about taking turns. It was quite a small study, though, so we shouldn't rely on it too much."
         },
         {
           "who": "Priya",
@@ -545,7 +561,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Tom",
-          "text": "So would I, but they didn't find one. And they didn't look at brothers and sisters at all, which surprised me."
+          "text": "So would I, but they didn't find one. And they didn't look at brothers and sisters at all, which surprised me. It seems like such an obvious thing to look at."
         },
         {
           "who": "Priya",
@@ -558,6 +574,14 @@ export const L36: ListeningTest = {
         {
           "who": "Priya",
           "text": "I'm less worried about the nursery staff. They seemed really keen to help when I spoke to them. And the money isn't a problem, because we don't need any special equipment."
+        },
+        {
+          "who": "Tom",
+          "text": "That's good to hear. I'll print the forms this week, so we can hand them out as soon as possible."
+        },
+        {
+          "who": "Priya",
+          "text": "Great. The sooner we start, the better."
         },
         {
           "who": "Narrator",
@@ -581,7 +605,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Priya",
-          "text": "Fair enough. What about sending a questionnaire to parents?"
+          "text": "I suppose that's the risk with any questionnaire. Fair enough. What about sending a questionnaire to parents?"
         },
         {
           "who": "Tom",
@@ -593,7 +617,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Tom",
-          "text": "It would, but think how many hours of video we'd have. We'd never get through it all, let alone write it up."
+          "text": "It would, but think how many hours of video we'd have. We'd never get through it all, let alone write it up. I'd rather spend that time actually being in the nursery."
         },
         {
           "who": "Priya",
@@ -614,6 +638,18 @@ export const L36: ListeningTest = {
         {
           "who": "Priya",
           "text": "Right. So watching them and interviewing the teachers. Shall we write that up for our tutor?"
+        },
+        {
+          "who": "Tom",
+          "text": "Yes, let's. I'll draft the plan tonight and send it to you, and you can add the section on the earlier study. Then we'll see what she thinks."
+        },
+        {
+          "who": "Priya",
+          "text": "Sounds good. Hopefully she'll be happy with it, and we can get started."
+        },
+        {
+          "who": "Narrator",
+          "text": "That is the end of Part 3. You now have half a minute to check your answers."
         }
       ],
       "sections": [
@@ -788,7 +824,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Lecturer",
-          "text": "Today I'm going to talk about the history of the telescope, an instrument that has changed our understanding of the universe more than almost any other."
+          "text": "Today I'm going to talk about the history of the telescope, an instrument that has changed our understanding of the universe more than almost any other. I'll take you through the key steps in roughly the order they happened, from simple lenses to instruments in space, and I'll finish with a type of telescope that doesn't use visible light at all."
         },
         {
           "who": "Lecturer",
@@ -796,7 +832,7 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Lecturer",
-          "text": "It was the Italian scientist Galileo who first pointed a telescope at the night sky in a serious way. In 1609 he built his own instrument and turned it towards the Moon. Most people at the time believed the Moon was perfectly smooth, but Galileo saw that its surface was covered in mountains, and he even estimated their height from the length of their shadows. A few months later he discovered four moons going round Jupiter. This was extremely important, because it showed that not everything in the sky goes round the Earth, as most people then believed."
+          "text": "It was the Italian scientist Galileo who first pointed a telescope at the night sky in a serious way. In 1609 he built his own instrument and turned it towards the Moon. Most people at the time believed the Moon was perfectly smooth, but Galileo saw that its surface was covered in mountains, and he even estimated their height from the length of their shadows. A few months later he discovered four moons going round Jupiter. This was extremely important, because it showed that not everything in the sky goes round the Earth, as most people then believed. His observations brought him into serious conflict with the Church, but that's a story for another lecture."
         },
         {
           "who": "Lecturer",
@@ -804,11 +840,11 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Lecturer",
-          "text": "The real solution came from Isaac Newton. In 1668 he built a telescope that used a mirror instead of a lens to collect the light. Because a mirror reflects all colours in the same way, the coloured edges disappeared. Almost all large telescopes today use the same idea, though their mirrors are now many metres across."
+          "text": "The real solution came from Isaac Newton. In 1668 he built a telescope that used a mirror instead of a lens to collect the light. Because a mirror reflects all colours in the same way, the coloured edges disappeared. Almost all large telescopes today use the same idea, though their mirrors are now many metres across. So, in a sense, Newton's small instrument is the ancestor of the giant telescopes we use today."
         },
         {
           "who": "Lecturer",
-          "text": "In the twentieth century, astronomers began to think carefully about where to put their telescopes. Cities produce a lot of light, which makes faint stars hard to see, so observatories moved to remote places. They are usually built on high mountains, where the air is thinner and drier, and there is less of it between the telescope and the stars."
+          "text": "In the twentieth century, astronomers began to think carefully about where to put their telescopes. Cities produce a lot of light, which makes faint stars hard to see, so observatories moved to remote places. They are usually built on high mountains, where the air is thinner and drier, and there is less of it between the telescope and the stars. Some of the best sites in the world are in deserts, where the skies are clear on most nights of the year."
         },
         {
           "who": "Lecturer",
@@ -816,7 +852,11 @@ export const L36: ListeningTest = {
         },
         {
           "who": "Lecturer",
-          "text": "Finally, I want to mention radio telescopes, which collect radio waves rather than light. Because radio waves pass through clouds, these telescopes can work in almost any weather, and unlike ordinary telescopes, they can also be used during the day. Some of them are enormous: the largest single dish, in China, is five hundred metres across."
+          "text": "Finally, I want to mention radio telescopes, which collect radio waves rather than light. Because radio waves pass through clouds, these telescopes can work in almost any weather, and unlike ordinary telescopes, they can also be used during the day. Some of them are enormous: the largest single dish, in China, is five hundred metres across. So, to sum up, each new kind of telescope has opened a new window on the universe, and each one has overcome a limitation of the one before. In our next session, we'll look at what these instruments have taught us about how stars are born."
+        },
+        {
+          "who": "Narrator",
+          "text": "That is the end of Part 4. You now have half a minute to check your answers."
         }
       ],
       "sections": [

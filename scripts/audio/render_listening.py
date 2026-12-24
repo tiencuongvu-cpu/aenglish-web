@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pronounce import fix_voice  # native reading of IELTS, years, short forms, symbols
 fix_voice(k)
 SR = 24000
+READ_TIME, READ_PART4, CHECK_TIME = 30, 45, 30  # seconds, as in the real test
 
 def line_audio(text, voice, accent, speed):
     h = hashlib.sha1(f"{voice}|{speed}|{text}|native-1".encode()).hexdigest()[:16]  # native-1: pronounce.py fix
@@ -56,9 +57,16 @@ for test in data:
             a = line_audio(line["text"], sp["voice"], sp["accent"], SPEED.get(sp["voice"], 0.88))
             starts.append(round(t, 2))
             chunks.append(a); t += len(a) / SR
-            # Reading time before questions, as in the exam (shortened for practice).
-            if line["who"] == "Narrator" and "time to look at questions" in line["text"]:
-                chunks.append(silence(20)); t += 20
+            # Silences as in the real test: about 30 seconds to read the questions (45 seconds before
+            # Part 4, which has ten questions in one go) and half a minute to check at the end of each part.
+            if line["who"] == "Narrator":
+                pause = 0
+                if "time to look at questions" in line["text"]:
+                    pause = READ_PART4 if (pi == 4 and not starts[:-1]) else READ_TIME
+                elif "half a minute to check" in line["text"]:
+                    pause = CHECK_TIME
+                if pause:
+                    chunks.append(silence(pause)); t += pause
             prev = line["who"]
         chunks.append(silence(1.0))
         audio = np.concatenate(chunks)

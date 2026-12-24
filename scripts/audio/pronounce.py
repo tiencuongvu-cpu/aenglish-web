@@ -7,7 +7,8 @@
 On its own the voice gets these wrong: IELTS ("eelts"; natives say EYE-elts), Aenglish ("EENG-lish"; it is
 "A English"), years ("nineteen hundred and seventy-seven"; natives say "nineteen seventy-seven"), decades
 ("1990s"), money ("dollar one million"), times ("6:30"), "e.g.", "vs", "/", "=", "→", "3x", "25m", ranges
-with no "to" (A1–C2, Band 5–7, 2025–26) and some short forms (WHO, ICCT, CSIRO, ULIS, CEFR, VND).
+with no "to" (A1–C2, Band 5–7, 2025–26), some short forms (WHO, ICCT, CSIRO, ULIS, CEFR, VND) and names
+(Kyoto, Huế, Ho Chi Minh, São Paulo; see NAMES).
 To add a word: put it in SPELL (said letter by letter), SAY (written the way it sounds) or PHONES (exact
 sounds), run `python3 scripts/audio/pronounce.py` to check, then re-record only the clips that contain it.
 """
@@ -96,6 +97,55 @@ SAY = {
     r"\b11\.11\b": "eleven eleven",
     r"\bPM2\.5\b": "P M two point five",
 }
+
+# Names the voice reads wrongly (24 Dec 2026, Vu's round 4): spelled the way a native speaker says them.
+# Only the spoken text changes; the page still shows the real spelling. Checked by espeak sounds, see NAME_SOUNDS.
+NAMES = {
+    # Vietnamese places and names (Vietnamese "ph" = f, "nh" = ny, "th" = t, "gi" = z, "u" = oo)
+    r"\bHo Chi Minh\b": "Ho Chee Minh",
+    r"\bHue\b": "Whey",
+    r"\bNha(?= Trang\b)": "Nee-ah",
+    r"(?<=\bPhong )Nha\b": "Nee-ah",
+    r"\bHoan(?= Kiem\b)": "Hoo-an",
+    r"\bNhat\b": "Nee-at",
+    r"\bPhuc\b": "Fook",
+    r"\bDuc\b": "Dook",
+    r"\bTruc\b": "Trook",
+    r"\bBien\b": "Bee-en",
+    r"\bHuong\b": "Hoo-ong",
+    r"\bHoang\b": "Whang",
+    r"\bHoa\b": "Hoo-wah",
+    r"\bQuang\b": "Kwang",
+    r"\bThao\b": "Tao",
+    r"\bTuan\b": "Twan",
+    r"\bGiang\b": "Zahng",
+    r"\bNguyen\b": "Win",
+    # Places and people elsewhere
+    r"\bKyoto\b": "Keyohto",
+    r"\bJaneiro\b": "Jineeroh",
+    r"(?<=S[ãa]o )Paulo\b": "Powlow",
+    r"\bPicchu\b": "Peekchoo",
+    r"\bAlentejo\b": "Ahlentayzhoo",
+    r"\bL'Aquila\b": "Lah-kwila",
+    r"\bSongkran\b": "Song-krahn",
+    r"\bMochi\b": "Mowchee",
+    r"\bFloreana\b": "Floreeahna",
+    r"\bOkj[öo]kull\b": "Ock-yer-kootl",
+    r"\bAguarico\b": "Ahgwa-reeko",
+    r"\bDyfi\b": "Duvvy",
+    r"\bFalun\b": "Fah-lun",
+    r"\bQian\b": "Chee-en",
+    r"\bZhang\b": "Jahng",
+    r"\bJiankui\b": "Jee-en-kway",
+    r"\bWhorf\b": "Wharf",
+    r"\bSimard\b": "See-mard",
+    r"\bPariser\b": "Parisser",
+    r"\bSatheesh\b": "Sa-teesh",
+    r"\bNjoroge\b": "Njoraw-gay",
+    r"\bKariuki\b": "Kahree-ookee",
+    r"\bJacquie\b": "Jacky",
+}
+SAY.update(NAMES)
 
 TEXT = [
     # Ranges first, so their parts are read as the right kind of number.
@@ -201,7 +251,7 @@ EXAMPLES = {
     "It starts at 6:30 pm or 9:00.": "It starts at 6 30 p m or 9 o'clock.",
     "the World Health Organization (WHO)": "the World Health Organization (W H O)",
     "then vs now, yes / no / maybe": "then versus now, yes or no or maybe",
-    "Ms Lan meets Mrs Hoa at 9 a.m. and leaves at 5 p.m.": "Miz Lan meets Mrs Hoa at 9 a m and leaves at 5 p m.",
+    "Ms Lan meets Mrs Hoa at 9 a.m. and leaves at 5 p.m.": "Miz Lan meets Mrs Hoo-wah at 9 a m and leaves at 5 p m.",
     "My name is M-A-R-T-I-N, postcode BH7 2QN, phone 0161 496 0000.": "My name is M, A, R, T, I, N, postcode B H 7, 2 Q N, phone oh one six one, four nine six, oh oh oh oh.",
     "Band 5.0 to 7.0, either/or, 41°C, Fansipan is 3,143m": "Band 5 point oh to 7 point oh, either-or, 41 degrees Celsius, Fansipan is 3,143 metres",
     "name + location, quality = value, 25m → 400m, 3x week": "name and location, quality means value, 25 metres to 400 metres, 3 times week",
@@ -209,7 +259,8 @@ EXAMPLES = {
     "e.g. apples, etc.": "for example, apples, etc.",
     "1,500 people and 28.8% in PM2.5": "1,500 people and 28.8% in P M two point five",
     "pages 3-4, the 11.11 sales": "pages 3 to 4, the eleven eleven sales",
-    "the Hà Nội exam and Hồ Chí Minh City": "the Hanoi exam and Ho Chi Minh City",
+    "the Hà Nội exam and Hồ Chí Minh City": "the Hanoi exam and Ho Chee Minh City",
+    "From Kyoto to Hue, Nha Trang and São Paulo, Mr Phuc met Ms Nguyen Thi Hoa.": "From Keyohto to Whey, Nee-ah Trang and São Powlow, Mr Fook met Miz Win Thi Hoo-wah.",
 }
 
 if __name__ == "__main__":

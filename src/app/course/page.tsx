@@ -8,7 +8,7 @@ import { COURSE_NAME, EXAM10_COURSE_NAME, IELTS_COURSE_NAME, levelItems } from "
 
 export const metadata = {
   title: "Learn online: Core English A1–C2, Academic IELTS and Grade 10 Entrance English",
-  description: "Aenglish courses online: Core English from beginner to proficiency, written to the CEFR and set in the UK, with Cambridge exam formats from B2, three Academic IELTS courses (Band 5–7, 7–8, 8+) and Grade 10 Entrance English for the Hà Nội entrance exam. Twelve units per course, reviews and a final test.",
+  description: "Aenglish courses online: Core English from beginner to proficiency, written to the CEFR and set in the UK, with Cambridge English exam formats at every level, three Academic IELTS courses (Band 5–7, 7–8, 8+) and Grade 10 Entrance English for the Hà Nội entrance exam. Twelve units per course, reviews and a final test.",
 };
 
 export default function CoursePage() {
@@ -22,7 +22,7 @@ export default function CoursePage() {
             <p className="eyebrow mt-6">Learn online · A1 to C2</p>
             <h1 className="h1 mt-3">{COURSE_NAME}</h1>
             <p className="mt-5 max-w-3xl text-xl leading-8 text-ink-2">
-              Six levels, A1 to C2. Every unit has the same nine parts: warm-up, reading, vocabulary, grammar, listening, pronunciation, speaking, writing and a review. Every unit is set in the UK, with English names, places and prices in pounds. IELTS skills start at A2, and from B2 the Reading, Listening, Writing and Speaking tasks follow the Cambridge exam formats: B2 First, C1 Advanced and C2 Proficiency.
+              Six levels, A1 to C2. Every unit has the same nine parts: warm-up, reading, vocabulary, grammar, listening, pronunciation, speaking, writing and a review. Every unit is set in the UK, with English names, places and prices in pounds. At every level the Reading, Listening, Writing and Speaking tasks follow a Cambridge English exam: A1 practises the A2 Key formats at A1 level, then A2 Key, B1 Preliminary, B2 First, C1 Advanced and C2 Proficiency.
             </p>
           </div>
         </header>

@@ -39,7 +39,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
   const hours = (c.classes * c.classMinutes) / 60;
   const map = courseRoadmap(c.level);
   const exam10 = c.series === "exam10";
-  const examWord = ["B2", "C1", "C2"].includes(c.level) || exam10 ? "Exam" : "IELTS";
+  const examWord = c.series === "ielts" ? "IELTS" : "Exam";
   const mocks = weeks.flatMap((w) => w.days.filter((d) => d.code).map(() => w.no));
   const targets: [string, string][] = [
     exam10 ? ["Level", c.plan.ielts] : ["IELTS", c.series === "ielts" ? c.plan.ielts : `${c.plan.ielts} by the end of the level`],

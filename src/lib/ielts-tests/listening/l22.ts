@@ -536,7 +536,7 @@ export const L22: ListeningTest = {
       "script": [
         {
           "who": "Narrator",
-          "text": "Part 3. You will hear two students, Sam and Nadia, planning a field trip to a wind farm. First you have some time to look at questions 21 to 30."
+          "text": "Part 3. You will hear two students, Sam and Nadia, planning a field trip to a wind farm. First you have some time to look at questions 21 to 25."
         },
         {
           "who": "Sam",
@@ -564,15 +564,15 @@ export const L22: ListeningTest = {
         },
         {
           "who": "Sam",
-          "text": "Agreed. Our tutor said the best projects include original data. We could interview people in the nearest village. I've already looked at a map, and there's one only a short walk from the site."
+          "text": "Agreed. And from what I've read, the local story is really interesting."
         },
         {
           "who": "Nadia",
-          "text": "Good. I read that when it was first proposed, most residents opposed it, mainly because of the noise and the effect on the view. I'd like to know whether those views have changed now it's been running for ten years."
+          "text": "It is. I read that when it was first proposed, most residents opposed it, mainly because of the noise and the effect on the view. I'd like to know whether those views have changed now it's been there for so long."
         },
         {
           "who": "Sam",
-          "text": "That's quite a long time. People might have just got used to it, or even started to like it."
+          "text": "People might have just got used to it, or even started to like it."
         },
         {
           "who": "Nadia",
@@ -584,15 +584,7 @@ export const L22: ListeningTest = {
         },
         {
           "who": "Nadia",
-          "text": "That's a good point. It's harder to complain about something that's paying for things your children use. Right. Who should we interview?"
-        },
-        {
-          "who": "Sam",
-          "text": "We need a mix. People who live close to the turbines, people further away, and ideally someone from the local council."
-        },
-        {
-          "who": "Nadia",
-          "text": "And business owners. The village café says it gets more customers since the visitor centre opened."
+          "text": "That's a good point. It's harder to complain about something that's paying for things your children use. And it isn't only residents who are affected. The village café says it gets more customers since the visitor centre opened."
         },
         {
           "who": "Sam",
@@ -601,6 +593,26 @@ export const L22: ListeningTest = {
         {
           "who": "Nadia",
           "text": "In a way, yes. Apparently quite a lot of walkers stop there on their way up the hill."
+        },
+        {
+          "who": "Narrator",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 26 to 30."
+        },
+        {
+          "who": "Sam",
+          "text": "Right, let's think about how we'll actually do it. Our tutor said the best projects include original data, so I think interviews are the way to go. I've already looked at a map, and there's a village only a short walk from the site."
+        },
+        {
+          "who": "Nadia",
+          "text": "Good. We'll need some background in the report too. The wind farm was built just after the old coal power station closed, so now it's been running for ten years. That's long enough for people's opinions to settle."
+        },
+        {
+          "who": "Sam",
+          "text": "True. So, who should we interview? We need a mix. People who live close to the turbines, people further away, and ideally someone from the local council."
+        },
+        {
+          "who": "Nadia",
+          "text": "And business owners, like the people who run the café."
         },
         {
           "who": "Sam",
@@ -696,7 +708,7 @@ export const L22: ListeningTest = {
                 "why": "Nadia says the technical side is easy to find online, but local opinion is not.",
                 "quote": "The technical side is easy to find online, but local opinion isn't.",
                 "para": "\"It is not easily available online\" = \"easy to find online, but local opinion isn't\"",
-                "trap": "The tutor (option C) is mentioned next, but by Sam, and about original data, not as Nadia's reason. Nadia never says local opinion is the most important issue.",
+                "trap": "The tutor (option C) is mentioned later, by Sam, and about original data, not as Nadia's reason. Nadia never says local opinion is the most important issue.",
                 "tip": "Check who gives the reason: a question about Nadia needs Nadia's words, not the partner's reply."
               },
               {
@@ -738,7 +750,7 @@ export const L22: ListeningTest = {
                   "Its owner opposes the wind farm."
                 ],
                 "answer": "B",
-                "why": "Nadia mentions the café because it has more customers since the visitor centre opened, so business owners are worth interviewing.",
+                "why": "Nadia mentions the café to show that residents are not the only people affected: it gets more customers since the visitor centre opened.",
                 "quote": "The village café says it gets more customers since the visitor centre opened.",
                 "para": "\"It has more customers\" = \"it gets more customers\"",
                 "trap": "Option A sounds sensible because they are planning interviews, but Nadia does not suggest the café as a place to hold them. Nothing says the owner opposes the wind farm.",
@@ -766,9 +778,9 @@ export const L22: ListeningTest = {
                   "original"
                 ],
                 "why": "Sam says their tutor told them the best projects include original data.",
-                "quote": "Our tutor said the best projects include original data.",
+                "quote": "Our tutor said the best projects include original data",
                 "para": "\"the best projects include ... data\" = \"the best projects include original data\"",
-                "trap": "\"Technical\" and \"local\" are heard just before, but the tutor's word is \"original\". Do not write \"local\" from \"local opinion\".",
+                "trap": "\"Technical\" and \"local\" are heard earlier, but the tutor's word is \"original\". Do not write \"local\" from \"local opinion\".",
                 "tip": "For an adjective gap before a printed noun (\"... data\"), listen for the noun and take the word just before it."
               },
               "27": {
@@ -776,7 +788,7 @@ export const L22: ListeningTest = {
                   "10",
                   "ten"
                 ],
-                "why": "Nadia wants to know whether views have changed now the wind farm has been running for ten years.",
+                "why": "Nadia says the wind farm has now been running for ten years, long enough for people's opinions to settle.",
                 "quote": "now it's been running for ten years",
                 "para": "\"the wind farm has been running for ... years\" = \"now it's been running for ten years\"",
                 "trap": "The visit date is \"the twelfth\", and interviews last \"about ten minutes\". Only the ten with \"years\" fits this line.",

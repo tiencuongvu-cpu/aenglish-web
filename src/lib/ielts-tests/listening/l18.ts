@@ -536,7 +536,7 @@ export const L18: ListeningTest = {
       "script": [
         {
           "who": "Narrator",
-          "text": "Part 3. You will hear two psychology students, Priya and Tom, planning a research project about sleep and exam performance. First you have some time to look at questions 21 to 30."
+          "text": "Part 3. You will hear two psychology students, Priya and Tom, planning a research project about sleep and exam performance. First you have some time to look at questions 21 to 25."
         },
         {
           "who": "Priya",
@@ -552,7 +552,7 @@ export const L18: ListeningTest = {
         },
         {
           "who": "Tom",
-          "text": "Right. How about this: do students who sleep less than six hours the night before an exam get lower marks than those who sleep more?"
+          "text": "Right. So let's keep it simple: just how much students sleep before an exam, and the marks they get. We can work out the exact wording when we write the plan."
         },
         {
           "who": "Priya",
@@ -560,7 +560,7 @@ export const L18: ListeningTest = {
         },
         {
           "who": "Tom",
-          "text": "True. We could ask them to keep a sleep diary for the week before the exam. It's not perfect, but it's better than asking them once afterwards. We could give them a simple template, so everyone records the same information."
+          "text": "True. And if we only asked them once, after the exam, it would be even harder for them."
         },
         {
           "who": "Priya",
@@ -568,7 +568,7 @@ export const L18: ListeningTest = {
         },
         {
           "who": "Tom",
-          "text": "I asked about that. They only have five, and we'd need at least forty participants. So I think the diary is more realistic, and we can mention the watches as a limitation. And anyway, with the diary, everyone is measured in exactly the same way."
+          "text": "I asked about that. They only have five, and we'd need at least forty participants. So we'll need something simpler that everyone can fill in for themselves, and we can mention the watches as a limitation."
         },
         {
           "who": "Priya",
@@ -576,11 +576,11 @@ export const L18: ListeningTest = {
         },
         {
           "who": "Tom",
-          "text": "No, so we'd have to ask participants to tell us their results themselves, and we'd need to get approval from the ethics committee first. That usually takes about three weeks. So we really can't leave it until the last minute. I've already found the form on the department website."
+          "text": "No, so we'd have to ask participants to tell us their results themselves, and we'd need to get approval from the ethics committee first. I've already found the form on the department website."
         },
         {
           "who": "Priya",
-          "text": "Then we should apply as soon as possible. The other thing I'm worried about is that students who sleep less might be different in other ways. Maybe they're more stressed, or they work part-time. Those things could affect their marks as well as their sleep."
+          "text": "Good. The other thing I'm worried about is that students who sleep less might be different in other ways. Maybe they're more stressed, or they work part-time. Those things could affect their marks as well as their sleep."
         },
         {
           "who": "Tom",
@@ -595,12 +595,40 @@ export const L18: ListeningTest = {
           "text": "Maybe, but let's not make it too complicated. We can always mention it in the discussion."
         },
         {
+          "who": "Narrator",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 26 to 30."
+        },
+        {
           "who": "Priya",
-          "text": "OK, so let's divide the work. I'm happy to write the literature review, because I've already read quite a lot of the research. I've got a long list of articles already, and I really enjoy that kind of reading."
+          "text": "Right, let's write the plan down properly. Dr Collins wants the exact research question first."
         },
         {
           "who": "Tom",
-          "text": "Great. Then I'll design the sleep diary and the questionnaire. And we can both do the ethics application together, since it needs both our signatures anyway. I'll try to keep the diary and the questionnaire as short as possible, so that people actually fill them in. I'll try to keep the diary and the questionnaire as short as possible, so that people actually fill them in."
+          "text": "How about this: do students who sleep less than six hours the night before an exam get lower marks than those who sleep more?"
+        },
+        {
+          "who": "Priya",
+          "text": "That's precise. And what shall we put for the method?"
+        },
+        {
+          "who": "Tom",
+          "text": "We could ask them to keep a sleep diary for the week before the exam. With only five watches, the diary is more realistic. It's not perfect, but it's better than asking them once afterwards, and we could give them a simple template, so everyone records the same information."
+        },
+        {
+          "who": "Priya",
+          "text": "Fine. Then there's the ethics application. Do you know how long that takes?"
+        },
+        {
+          "who": "Tom",
+          "text": "That usually takes about three weeks. So we really can't leave it until the last minute."
+        },
+        {
+          "who": "Priya",
+          "text": "Then we should apply as soon as possible. OK, so let's divide the work. I'm happy to write the literature review, because I've already read quite a lot of the research. I've got a long list of articles already, and I really enjoy that kind of reading."
+        },
+        {
+          "who": "Tom",
+          "text": "Great. Then I'll design the sleep diary and the questionnaire. And we can both do the ethics application together, since it needs both our signatures anyway. I'll try to keep the diary and the questionnaire as short as possible, so that people actually fill them in."
         },
         {
           "who": "Priya",
@@ -675,7 +703,7 @@ export const L18: ListeningTest = {
                 "why": "The department has only five fitness watches, but the study needs at least forty participants.",
                 "quote": "They only have five",
                 "para": "\"There are not enough watches\" = \"They only have five, and we'd need at least forty participants.\"",
-                "trap": "A is tempting because the diary is called \"not perfect\", but nobody says the watches are inaccurate. Comfort (C) is never mentioned.",
+                "trap": "A is tempting because the watches are rejected, but nobody says they are inaccurate; the only reason given is the number. Comfort (C) is never mentioned.",
                 "tip": "Compare two numbers the speaker gives (five and forty) to understand the reason behind a decision."
               },
               {
@@ -753,7 +781,7 @@ export const L18: ListeningTest = {
                 ],
                 "why": "Tom says that approval from the ethics committee usually takes about three weeks, so they should apply soon.",
                 "quote": "That usually takes about three weeks.",
-                "para": "\"ethics approval takes about ___ weeks\" = \"approval from the ethics committee ... usually takes about three weeks\"",
+                "para": "\"ethics approval takes about ___ weeks\" = \"the ethics application ... usually takes about three weeks\"",
                 "trap": "\"The week before the exam\" (one week) was said for the diary, so \"1\" might be tempting. The ethics process takes three weeks.",
                 "tip": "\"About\" or \"usually\" before a number is a sign that the number answers a \"how long\" gap."
               },
@@ -774,8 +802,8 @@ export const L18: ListeningTest = {
                 "why": "Priya suggests Wednesday morning, but Tom has a lab session then and asks for the afternoon instead.",
                 "quote": "can we make it the afternoon instead",
                 "para": "\"next meeting: Wednesday ___\" = \"Wednesday's fine, but can we make it the afternoon instead?\"",
-                "trap": "\"Wednesday morning\" is said first by Priya. Tom changes it in the very last line, so students who stop listening write \"morning\".",
-                "tip": "Keep listening to the final line, because a time or day can be changed right at the end of a conversation."
+                "trap": "\"Wednesday morning\" is said first by Priya. Tom changes it in his next line, so anyone who writes down the first time mentioned will wrongly put \"morning\".",
+                "tip": "When a time is suggested, keep listening: the other speaker may change it, often near the end of a conversation."
               }
             }
           }

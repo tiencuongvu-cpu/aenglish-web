@@ -61,6 +61,11 @@ import { L58 } from "./listening/l58";
 import { L59 } from "./listening/l59";
 import { L60 } from "./listening/l60";
 import { L61 } from "./listening/l61";
+import { L62 } from "./listening/l62";
+import { L63 } from "./listening/l63";
+import { L64 } from "./listening/l64";
+import { L65 } from "./listening/l65";
+import { L66 } from "./listening/l66";
 import { R01 } from "./reading/r01";
 import { R02 } from "./reading/r02";
 import { R03 } from "./reading/r03";
@@ -123,9 +128,14 @@ import { R59 } from "./reading/r59";
 import { R60 } from "./reading/r60";
 import { R61 } from "./reading/r61";
 import { R62 } from "./reading/r62";
+import { R63 } from "./reading/r63";
+import { R64 } from "./reading/r64";
+import { R65 } from "./reading/r65";
+import { R66 } from "./reading/r66";
+import { R67 } from "./reading/r67";
 
-export const READING_TESTS: ReadingTest[] = [R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40, R41, R42, R43, R44, R45, R46, R47, R48, R49, R50, R51, R52, R53, R54, R55, R56, R57, R58, R59, R60, R61, R62];
-export const LISTENING_TESTS: ListeningTest[] = [L01, L02, L03, L04, L05, L06, L07, L08, L09, L10, L11, L12, L13, L14, L15, L16, L17, L18, L19, L20, L21, L22, L23, L24, L25, L26, L27, L28, L29, L30, L31, L32, L33, L34, L35, L36, L37, L38, L39, L40, L41, L42, L43, L44, L45, L46, L47, L48, L49, L50, L51, L52, L53, L54, L55, L56, L57, L58, L59, L60, L61];
+export const READING_TESTS: ReadingTest[] = [R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40, R41, R42, R43, R44, R45, R46, R47, R48, R49, R50, R51, R52, R53, R54, R55, R56, R57, R58, R59, R60, R61, R62, R63, R64, R65, R66, R67];
+export const LISTENING_TESTS: ListeningTest[] = [L01, L02, L03, L04, L05, L06, L07, L08, L09, L10, L11, L12, L13, L14, L15, L16, L17, L18, L19, L20, L21, L22, L23, L24, L25, L26, L27, L28, L29, L30, L31, L32, L33, L34, L35, L36, L37, L38, L39, L40, L41, L42, L43, L44, L45, L46, L47, L48, L49, L50, L51, L52, L53, L54, L55, L56, L57, L58, L59, L60, L61, L62, L63, L64, L65, L66];
 
 export function testsFor(skill: Skill): Test[] {
   return skill === "reading" ? READING_TESTS : LISTENING_TESTS;

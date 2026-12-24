@@ -9,6 +9,7 @@ import { EXAM_12 } from "./exam/ch12";
 import { EXAM_13 } from "./exam/ch13";
 import { EXAM_14 } from "./exam/ch14";
 import { EXAM_15 } from "./exam/ch15";
+import { TEST_1 } from "./test1";
 
 import { ROUTE } from "./ch17-route";
 import { ERRORS } from "./ch16-errors";
@@ -48,12 +49,12 @@ export const LISTENING: BookOutline = {
   title: "Academic IELTS Listening",
   short: "Listening",
   back: "Hear every answer, write it perfectly, and lose none of the last marks.",
-  coverFact: ["40", "original recordings", "with scripts and keys"],
+  coverFact: ["45", "original recordings", "and a full test"],
   subtitle: "Every skill, every question type and every part of the test, with original recordings, scripts and answer keys",
-  kicker: "IELTS Listening · Academic and General · Bands 6 to 9",
+  kicker: "Academic IELTS Listening · Bands 6 to 9",
   intro: [
     "Listening is the skill where Band 9 is most within reach. The test has 40 questions, each worth one mark, and a score of 39 or 40 gives Band 9. There is no examiner's judgement and no style to learn: every mark is either right or wrong. That means the road from 6.5 to 9 is a list of specific, fixable problems, and this book takes them one at a time.",
-    "Part A explains how the test is scored and where Band 7 and Band 8 candidates lose their marks: most are lost not because the answer was not heard but because it was written down wrongly. Part B trains the core skills: predicting, following signposts, resisting distractors, hearing paraphrase and coping with real speech. Part C covers each question type, Part D each of the four parts of the test, and Part E the last marks and your plan from 6.5 to 9.",
+    "Part A explains how the test is scored and where Band 7 and Band 8 candidates lose their marks: most are lost not because the answer was not heard but because it was written down wrongly. Part B trains the core skills: predicting, following signposts, resisting distractors, hearing paraphrase and coping with real speech. Part C covers each question type and Part D each of the four parts of the test; from Chapter 7 on, every chapter ends with a complete part of the test, played as in the exam. Part E covers the last marks and your plan from 6.5 to 9, and Part F is a complete practice test.",
     "Every recording in this book was written for it. Each script is printed in full, so you can listen first and then read to see exactly where each answer was and why the distractors were wrong. Evidence in the answer key is quoted word for word from the script. Recordings play on the website; the printed book has the scripts and keys.",
   ],
   howTo: [
@@ -123,6 +124,16 @@ export const LISTENING: BookOutline = {
       chapters: [
         ch(16, "Twelve errors that cost Band 9", "A checklist of the mistakes that stop strong listeners at 8 or 8.5.", [["L-24", "Twelve errors that cost Band 9"]], ERRORS),
         ch(17, "Your route to Band 9", "A six-week plan, and how to use the site's tests and the other five books.", [["L-25", "A six-week plan from 6.5 to 9"], ["L-26", "Using the tests and the rest of the series"]], ROUTE),
+      ],
+    },
+    {
+      letter: "F",
+      anchor: "part-f",
+      title: "Practice test",
+      blurb: "A complete Academic Listening test: four parts, 40 questions, each recording played once, with every answer proved in the key.",
+      tint: true,
+      chapters: [
+        ch(18, "Practice Test 1", "A lost property call, a community farm, a student project and a lecture on light in the deep sea.", [["L-27", "Practice Test 1"]], TEST_1),
       ],
     },
   ],

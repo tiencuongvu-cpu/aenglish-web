@@ -35,6 +35,8 @@ jobs:
         run: node --experimental-strip-types scripts/check-speaking-bank.ts
       - name: Reading and Listening tests
         run: npx jiti scripts/check-ielts-tests.ts
+      - name: Reading and Listening marking (answer rules, every key, band tables)
+        run: npx jiti scripts/check-ielts-marking.ts
       - name: Academic IELTS books (every quotation matches its model)
         run: npx jiti scripts/check-academic-books.ts
       - name: Build

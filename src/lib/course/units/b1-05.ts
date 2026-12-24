@@ -32,9 +32,9 @@ export const B1_05: CourseUnit = {
     lead: "Choosing a career is one of the biggest decisions in life. We spoke to three young people in Vietnam about their plans, and asked a careers adviser what work will look like in the future.",
     paras: [
       "Twenty years ago, many young Vietnamese people chose a job for life. They studied one subject, found a job in a big company or a government office, and stayed there until they retired. Today, the picture is very different. Young people change jobs more often, many of them work for themselves, and some jobs that are popular now did not exist when their parents were at school.",
-      "Nguyễn Minh Anh, 21, is in her final year of a computer science degree in Đà Nẵng. She has already decided what she is going to do next. \"I'm going to apply for jobs in software testing,\" she says. \"It's a good career path, and companies always need people who can find problems before customers do.\" She has a job interview with a technology company next Tuesday. \"I'm meeting the manager at ten o'clock. I'm nervous, but I've prepared a lot.\"",
-      "Trần Quang, 19, chose a different path. He didn't go to university. He left school at eighteen and is now training to be a chef in a hotel kitchen in Hội An. The hours are long and the pay is low, but he is gaining experience every day. \"In five years, I'm going to open my own small restaurant,\" he says. \"I've already got a name for it. I won't tell you what it is, though. It's a secret!\"",
-      "For Phạm Thu Lan, 23, the next step is abroad. Lan is a nurse, and she is moving to Japan next month to work in a hospital in Osaka. She has studied Japanese for two years, and her flight is already booked. \"My salary will be much higher there, and I'll learn a lot about new equipment,\" she explains. \"But I'm definitely coming back one day. I want to use my skills here, at home.\"",
+      "Annie Smith, 21, is in her final year of a computer science degree in Đà Nẵng. She has already decided what she is going to do next. \"I'm going to apply for jobs in software testing,\" she says. \"It's a good career path, and companies always need people who can find problems before customers do.\" She has a job interview with a technology company next Tuesday. \"I'm meeting the manager at ten o'clock. I'm nervous, but I've prepared a lot.\"",
+      "Greg Taylor, 19, chose a different path. He didn't go to university. He left school at eighteen and is now training to be a chef in a hotel kitchen in Hội An. The hours are long and the pay is low, but he is gaining experience every day. \"In five years, I'm going to open my own small restaurant,\" he says. \"I've already got a name for it. I won't tell you what it is, though. It's a secret!\"",
+      "For Laura Johnson, 23, the next step is abroad. Laura is a nurse, and she is moving to Japan next month to work in a hospital in Osaka. She has studied Japanese for two years, and her flight is already booked. \"My salary will be much higher there, and I'll learn a lot about new equipment,\" she explains. \"But I'm definitely coming back one day. I want to use my skills here, at home.\"",
       "So what will work look like in the future? Careers adviser Mr Robert Lee, who has worked with students in Hà Nội for ten years, believes that some things will change quickly. \"Computers and robots will do more of the repetitive jobs,\" he says. \"But they won't replace people who can solve problems, work in a team and communicate well. Those skills will be more important than ever.\"",
       "His advice to students is simple: keep learning. \"Most people will probably have several different jobs in their working lives,\" he says. \"So don't worry if you don't know your perfect job yet. Choose something you enjoy, learn as much as you can, and be ready to change.\"",
     ],
@@ -46,7 +46,7 @@ export const B1_05: CourseUnit = {
         instruction: "Choose the best answer.",
         items: [
           { q: "What is the main idea of paragraph A?", options: ["Young people now do the same jobs as their parents.", "Careers today are less fixed than in the past.", "Most young people want to work in a government office."], answer: 1 },
-          { q: "What is happening next Tuesday?", options: ["Minh Anh has a job interview.", "Quang is opening his restaurant.", "Lan is flying to Japan."], answer: 0 },
+          { q: "What is happening next Tuesday?", options: ["Annie has a job interview.", "Greg is opening his restaurant.", "Laura is flying to Japan."], answer: 0 },
           { q: "According to Mr Lee, which people will computers NOT replace?", options: ["people who do the same task again and again", "people who work in hotel kitchens", "people who can solve problems and communicate well"], answer: 2 },
         ],
       },
@@ -56,11 +56,11 @@ export const B1_05: CourseUnit = {
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
-          { q: "Minh Anh is studying in Đà Nẵng.", answer: "TRUE" },
-          { q: "Quang went to university before he started training as a chef.", answer: "FALSE" },
-          { q: "Quang has already chosen a name for his restaurant.", answer: "TRUE" },
-          { q: "Lan's hospital is the largest hospital in Osaka.", answer: "NOT GIVEN" },
-          { q: "Lan plans to stay in Japan for the rest of her life.", answer: "FALSE" },
+          { q: "Annie is studying in Đà Nẵng.", answer: "TRUE" },
+          { q: "Greg went to university before he started training as a chef.", answer: "FALSE" },
+          { q: "Greg has already chosen a name for his restaurant.", answer: "TRUE" },
+          { q: "Laura's hospital is the largest hospital in Osaka.", answer: "NOT GIVEN" },
+          { q: "Laura plans to stay in Japan for the rest of her life.", answer: "FALSE" },
         ],
       },
       {
@@ -86,9 +86,9 @@ export const B1_05: CourseUnit = {
         title: "IELTS Reading: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
-          "Minh Anh is going to apply for jobs in [[software testing]].",
-          "Quang is training to be a chef in a [[hotel kitchen]] in Hội An.",
-          "Lan has studied Japanese for [[two years|2 years]].",
+          "Annie is going to apply for jobs in [[software testing]].",
+          "Greg is training to be a chef in a [[hotel kitchen]] in Hội An.",
+          "Laura has studied Japanese for [[two years|2 years]].",
           "Mr Lee has worked with students in Hà Nội for [[ten years|10 years]].",
           "Mr Lee thinks computers and robots will do more of the [[repetitive]] jobs.",
         ],
@@ -320,7 +320,7 @@ export const B1_05: CourseUnit = {
           { role: "Close", idea: "Invite Jack; sign off", develop: ["Why don't you come and visit?", "Best,"] },
         ],
         model:
-          "Hi Jack,\n\nI've got some exciting news. I've had two offers of summer jobs, and I have to decide by Friday!\n\nThe first one is at a beach hotel in Đà Nẵng. I'd work at the front desk, so I'd practise my English every day, and the salary is quite good. However, the hours are long, and I'd have to live away from home.\n\nThe second job is at an English centre in my home town. I'd help the teachers with children's classes. The pay is lower, but I could live with my family.\n\nIn the end, I'm going to choose the hotel. I want to work in tourism after university, so it'll be great experience. I'm starting on 1st July, and I'm flying to Đà Nẵng the day before.\n\nWhy don't you come and visit?\n\nBest,\nVy",
+          "Hi Jack,\n\nI've got some exciting news. I've had two offers of summer jobs, and I have to decide by Friday!\n\nThe first one is at a beach hotel in Đà Nẵng. I'd work at the front desk, so I'd practise my English every day, and the salary is quite good. However, the hours are long, and I'd have to live away from home.\n\nThe second job is at an English centre in my home town. I'd help the teachers with children's classes. The pay is lower, but I could live with my family.\n\nIn the end, I'm going to choose the hotel. I want to work in tourism after university, so it'll be great experience. I'm starting on 1st July, and I'm flying to Đà Nẵng the day before.\n\nWhy don't you come and visit?\n\nBest,\nZoe",
         trap: "Use going to for a decision you have already made (I'm going to choose the hotel) and the present continuous for something booked (I'm flying on 30th June). Do not write \"I will start on 1st July\" for a fixed arrangement.",
       },
       {

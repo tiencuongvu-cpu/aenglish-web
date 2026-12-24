@@ -24,9 +24,10 @@ const LIMITS: Record<string, { reading: [number, number]; listening: [number, nu
   B2: { reading: [550, 800], listening: [380, 600], longturn: [220, 300] },
   C1: { reading: [750, 1000], listening: [480, 700], longturn: [250, 340] },
   C2: { reading: [900, 1250], listening: [550, 800], longturn: [280, 380] },
-  I5: { reading: [650, 880], listening: [420, 620], longturn: [210, 290] },
-  I7: { reading: [800, 1050], listening: [500, 700], longturn: [250, 340] },
-  I8: { reading: [950, 1200], listening: [580, 800], longturn: [290, 380] },
+  // IELTS listening = one full part of the real test: 620–780 words (Cambridge IELTS / IDP / British Council samples)
+  I5: { reading: [650, 880], listening: [620, 780], longturn: [210, 290] },
+  I7: { reading: [800, 1050], listening: [620, 780], longturn: [250, 340] },
+  I8: { reading: [950, 1200], listening: [620, 800], longturn: [290, 380] },
 };
 
 function checkEx(where: string, ex: Exercise, sourceText?: string) {
@@ -48,6 +49,10 @@ function checkEx(where: string, ex: Exercise, sourceText?: string) {
     case "headings":
       ex.items.forEach((it, i) => { if (!(it.answer >= 0 && it.answer < ex.headings.length)) errors.push(`${w} #${i + 1}: heading index out of range`); });
       if (ex.headings.length <= ex.items.length) errors.push(`${w}: need more headings than paragraphs`);
+      break;
+    case "match":
+      ex.items.forEach((it, i) => { if (!(it.answer >= 0 && it.answer < ex.options.length)) errors.push(`${w} #${i + 1}: option index out of range`); });
+      if (ex.options.length < 3) errors.push(`${w}: a matching list needs at least three options`);
       break;
     case "gaps":
       ex.items.forEach((s, i) => {

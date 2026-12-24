@@ -51,6 +51,9 @@ export function keyOf(ex: Exercise, start = 1): Key {
     case "headings":
       answers = ex.items.map((it, i) => `${n(i)} ${it.para.replace(/^paragraph /i, "")}: ${["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"][it.answer] ?? it.answer + 1}`);
       break;
+    case "match":
+      answers = ex.items.map((it, i) => `${n(i)} ${L[it.answer]} (${one(ex.options[it.answer])})`);
+      break;
     case "gaps":
       answers = ex.items.map((s, i) => `${n(i)} ${[...s.matchAll(/\[\[(.+?)\]\]/g)].map((m) => m[1].split("|").join(" / ")).join("; ")}`);
       break;

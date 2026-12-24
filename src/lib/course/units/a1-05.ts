@@ -29,9 +29,9 @@ export const A1_05: CourseUnit = {
 
   reading: {
     title: "A day in my life",
-    lead: "Minh is a student in Hà Nội. Read about his school day.",
+    lead: "Max is a student in Hà Nội. Read about his school day.",
     paras: [
-      "Hi, I'm Minh. I'm sixteen, and I'm a student in Hà Nội. My school days are busy! I get up at half past five every day. I have a shower, and then I get dressed.",
+      "Hi, I'm Max. I'm sixteen, and I'm a student in Hà Nội. My school days are busy! I get up at half past five every day. I have a shower, and then I get dressed.",
       "My family and I have breakfast together at six o'clock. My parents drink tea, and I drink milk. I go to school by bike. My classes start at seven o'clock and finish at half past eleven.",
       "I don't have school in the afternoon. I have lunch at home, and then I do my homework. On Tuesday and Thursday, I go to an English class at a quarter to three.",
       "My parents work in a bank. They come home at half past five. We have dinner at seven, and then we watch TV. I go to bed at ten o'clock. I'm tired, but I'm happy!",
@@ -43,10 +43,10 @@ export const A1_05: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "What time does Minh get up?", options: ["at half past five", "at six o'clock", "at seven o'clock"], answer: 0 },
-          { q: "How does Minh go to school?", options: ["by bus", "on foot", "by bike"], answer: 2 },
-          { q: "When do Minh's classes finish?", options: ["at twelve o'clock", "at half past eleven", "at a quarter to three"], answer: 1 },
-          { q: "Who comes home at half past five?", options: ["Minh", "Minh's parents", "Minh's English teacher"], answer: 1 },
+          { q: "What time does Max get up?", options: ["at half past five", "at six o'clock", "at seven o'clock"], answer: 0 },
+          { q: "How does Max go to school?", options: ["by bus", "on foot", "by bike"], answer: 2 },
+          { q: "When do Max's classes finish?", options: ["at twelve o'clock", "at half past eleven", "at a quarter to three"], answer: 1 },
+          { q: "Who comes home at half past five?", options: ["Max", "Max's parents", "Max's English teacher"], answer: 1 },
         ],
       },
       {
@@ -54,11 +54,11 @@ export const A1_05: CourseUnit = {
         title: "True or false?",
         instruction: "Read the text again. Write TRUE or FALSE.",
         items: [
-          { q: "Minh is sixteen.", answer: "TRUE" },
-          { q: "Minh has breakfast alone.", answer: "FALSE" },
-          { q: "Minh's parents drink milk at breakfast.", answer: "FALSE" },
-          { q: "Minh has school in the afternoon.", answer: "FALSE" },
-          { q: "Minh has an English class on Tuesday and Thursday.", answer: "TRUE" },
+          { q: "Max is sixteen.", answer: "TRUE" },
+          { q: "Max has breakfast alone.", answer: "FALSE" },
+          { q: "Max's parents drink milk at breakfast.", answer: "FALSE" },
+          { q: "Max has school in the afternoon.", answer: "FALSE" },
+          { q: "Max has an English class on Tuesday and Thursday.", answer: "TRUE" },
         ],
       },
       {
@@ -66,10 +66,10 @@ export const A1_05: CourseUnit = {
         title: "Find the word",
         instruction: "Complete the sentences. Write ONE WORD from the text for each answer.",
         items: [
-          "Minh has a [[shower]] in the morning.",
+          "Max has a [[shower]] in the morning.",
           "His classes start at [[seven]] o'clock.",
-          "After lunch, Minh does his [[homework]].",
-          "Minh's parents work in a [[bank]].",
+          "After lunch, Max does his [[homework]].",
+          "Max's parents work in a [[bank]].",
         ],
       },
     ],
@@ -108,7 +108,7 @@ export const A1_05: CourseUnit = {
 
   grammar: {
     title: "Present simple: I, you, we, they",
-    notice: "Find these sentences in the text. Do they tell us about now, or about things Minh does every day? I get up at half past five every day. / I don't have school in the afternoon. / They come home at half past five.",
+    notice: "Find these sentences in the text. Do they tell us about now, or about things Max does every day? I get up at half past five every day. / I don't have school in the afternoon. / They come home at half past five.",
     rules: [
       ["I / you / we / they + verb", "I get up at half past five every day.", "Things we do every day or again and again: habits and routines."],
       ["don't (do not) + verb", "I don't have school in the afternoon.", "The negative. The verb does not change."],
@@ -182,30 +182,30 @@ export const A1_05: CourseUnit = {
 
   listening: {
     title: "The school magazine: a teacher's day",
-    context: "You will hear Mai, a student, asking her English teacher, Mr Ben, about his day for the school magazine.",
+    context: "You will hear Mia, a student, asking her English teacher, Mr Ben, about his day for the school magazine.",
     speakers: {
-      Mai: "female, Vietnamese, teenage student, clear and friendly",
+      Mia: "female, Vietnamese, teenage student, clear and friendly",
       "Mr Ben": "male, British, English teacher, slow and clear",
     },
     script: [
-      ["Mai", "Hello, Mr Ben. I write for the school magazine. Do you have five minutes?"],
-      ["Mr Ben", "Hi, Mai. Yes, of course."],
-      ["Mai", "Great! It's about your day. What time do you get up?"],
+      ["Mia", "Hello, Mr Ben. I write for the school magazine. Do you have five minutes?"],
+      ["Mr Ben", "Hi, Mia. Yes, of course."],
+      ["Mia", "Great! It's about your day. What time do you get up?"],
       ["Mr Ben", "I get up at a quarter past six. It's early for me!"],
-      ["Mai", "Do you have breakfast at home?"],
+      ["Mia", "Do you have breakfast at home?"],
       ["Mr Ben", "No, I don't. I have breakfast at a café near my flat. I love phở!"],
-      ["Mai", "How do you go to school?"],
+      ["Mia", "How do you go to school?"],
       ["Mr Ben", "I go by bus. I take bus number thirteen. Not thirty, thirteen!"],
-      ["Mai", "What time do your classes start?"],
+      ["Mia", "What time do your classes start?"],
       ["Mr Ben", "At half past seven. I teach five classes every day."],
-      ["Mai", "Do you have lunch at school?"],
+      ["Mia", "Do you have lunch at school?"],
       ["Mr Ben", "Yes, I do. I have lunch with the other teachers at a quarter to twelve."],
-      ["Mai", "And what do you do in the evening?"],
+      ["Mia", "And what do you do in the evening?"],
       ["Mr Ben", "I finish work at five o'clock. In the evening, I cook dinner and I study Vietnamese."],
-      ["Mai", "Wow! What time do you go to bed?"],
+      ["Mia", "Wow! What time do you go to bed?"],
       ["Mr Ben", "At eleven o'clock. I'm very tired at night!"],
-      ["Mai", "Thank you, Mr Ben."],
-      ["Mr Ben", "You're welcome, Mai."],
+      ["Mia", "Thank you, Mr Ben."],
+      ["Mr Ben", "You're welcome, Mia."],
     ],
     tasks: [
       {
@@ -213,7 +213,7 @@ export const A1_05: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why does Mai talk to Mr Ben?", options: ["She is late for class.", "She works at a café.", "She writes for the school magazine."], answer: 2 },
+          { q: "Why does Mia talk to Mr Ben?", options: ["She is late for class.", "She works at a café.", "She writes for the school magazine."], answer: 2 },
           { q: "Where does Mr Ben have breakfast?", options: ["at home", "at a café", "at school"], answer: 1 },
           { q: "What does Mr Ben do in the evening?", options: ["He cooks dinner and studies Vietnamese.", "He teaches five classes.", "He watches TV with friends."], answer: 0 },
         ],
@@ -221,7 +221,7 @@ export const A1_05: CourseUnit = {
       {
         kind: "gaps",
         title: "Note completion",
-        instruction: "Listen again. Complete Mai's notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        instruction: "Listen again. Complete Mia's notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
           "Gets up: at a quarter past [[six|6]]",
           "Bus number: [[thirteen|13]]",
@@ -313,9 +313,9 @@ export const A1_05: CourseUnit = {
         label: "Writing 1 · My timetable",
         task: 2,
         prompt:
-          "Look at Ngọc's timetable for a school day and read her text. Then make your own timetable and write about your day.",
+          "Look at Jade's timetable for a school day and read her text. Then make your own timetable and write about your day.",
         table: {
-          caption: "Ngọc's school-day timetable (example)",
+          caption: "Jade's school-day timetable (example)",
           head: ["Time", "Activity"],
           rows: [
             ["6:00", "get up, have a shower"],
@@ -349,7 +349,7 @@ export const A1_05: CourseUnit = {
           { role: "Close", idea: "Ask a question; write your name", develop: ["What about you?"] },
         ],
         model:
-          "Hi Jack,\n\nI get up at a quarter past six on school days. I go to school by bus, and my classes start at seven. In the evening, I do my homework and I watch TV. What about you?\n\nLinh",
+          "Hi Jack,\n\nI get up at a quarter past six on school days. I go to school by bus, and my classes start at seven. In the evening, I do my homework and I watch TV. What about you?\n\nLily",
       },
     ],
   },

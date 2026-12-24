@@ -17,7 +17,7 @@ export const IELTS_FRAMEWORK: LevelPlan[] = [
     ielts: "from about 5.0–5.5 to 6.5–7.0",
     hours: "64 class hours (32 classes of 2 hours) + about 55 hours online",
     newWords: "about 1,200 topic words and collocations for the 12 IELTS topics",
-    readingWords: "650–850 words, one IELTS passage per unit",
+    readingWords: "About 700–800 words, the length of an IELTS Passage 1, one passage per unit",
     listening: "the real test's pace, played once: conversations about 150 and talks or lectures about 140 words a minute",
     writing: "Task 1 at 170–190 words and Task 2 at 260–290 words, Band 6.5–7 models",
     speaking: "all three parts with reasons, examples and a clear 2-minute long turn",

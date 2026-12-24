@@ -29,7 +29,7 @@ export const A1_12: CourseUnit = {
 
   reading: {
     title: "Our Tết plans",
-    lead: "Phương is fifteen and lives in Hà Nội. Tết is two weeks away, and her family is very busy.",
+    lead: "Fiona is fifteen and lives in Hà Nội. Tết is two weeks away, and her family is very busy.",
     paras: [
       "Tết, the Lunar New Year, is the biggest festival in Vietnam. It's in January or February. This year, we're going to celebrate it at my grandparents' house in Thái Bình.",
       "Before Tết, we're going to clean the house. My dad is going to buy a small peach tree, and my mum and I are going to make bánh chưng. I'd like to learn how to wrap them well!",
@@ -43,9 +43,9 @@ export const A1_12: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Where is Phương's family going to celebrate Tết?", options: ["at home in Hà Nội", "at her grandparents' house", "in Đà Nẵng"], answer: 1 },
-          { q: "Who is going to buy a peach tree?", options: ["Phương's dad", "Phương's mum", "Phương"], answer: 0 },
-          { q: "Who is Phương going to visit on the third day of Tết?", options: ["her dad's family", "her mum's family", "her teachers"], answer: 2 },
+          { q: "Where is Fiona's family going to celebrate Tết?", options: ["at home in Hà Nội", "at her grandparents' house", "in Đà Nẵng"], answer: 1 },
+          { q: "Who is going to buy a peach tree?", options: ["Fiona's dad", "Fiona's mum", "Fiona"], answer: 0 },
+          { q: "Who is Fiona going to visit on the third day of Tết?", options: ["her dad's family", "her mum's family", "her teachers"], answer: 2 },
         ],
       },
       {
@@ -54,10 +54,10 @@ export const A1_12: CourseUnit = {
         instruction: "Read the text again. Write TRUE or FALSE.",
         items: [
           { q: "Tết is in January or February.", answer: "TRUE" },
-          { q: "Phương's family is going to celebrate Tết in Hà Nội.", answer: "FALSE" },
-          { q: "Phương and her mum are going to make bánh chưng.", answer: "TRUE" },
-          { q: "On the first day of Tết, the family is going to visit Phương's mum's family.", answer: "FALSE" },
-          { q: "Phương would like to travel to Đà Nẵng in the summer.", answer: "TRUE" },
+          { q: "Fiona's family is going to celebrate Tết in Hà Nội.", answer: "FALSE" },
+          { q: "Fiona and her mum are going to make bánh chưng.", answer: "TRUE" },
+          { q: "On the first day of Tết, the family is going to visit Fiona's mum's family.", answer: "FALSE" },
+          { q: "Fiona would like to travel to Đà Nẵng in the summer.", answer: "TRUE" },
         ],
       },
       {
@@ -66,7 +66,7 @@ export const A1_12: CourseUnit = {
         instruction: "Complete the sentences. Write ONE OR TWO WORDS from the text.",
         items: [
           "Tết is the biggest [[festival]] in Vietnam.",
-          "Phương's grandparents live in [[Thái Bình|Thai Binh]].",
+          "Fiona's grandparents live in [[Thái Bình|Thai Binh]].",
           "Before Tết, the family is going to [[clean]] the house.",
           "Children get lucky money in red [[envelopes]].",
         ],
@@ -180,27 +180,27 @@ export const A1_12: CourseUnit = {
 
   listening: {
     title: "A birthday party",
-    context: "You will hear two classmates, Lan and Ben. Lan is planning a party.",
+    context: "You will hear two classmates, Laura and Ben. Laura is planning a party.",
     speakers: {
-      Lan: "student, teenage girl, Vietnamese accent, excited",
+      Laura: "student, teenage girl, Vietnamese accent, excited",
       Ben: "student, teenage boy, Australian accent, friendly",
     },
     script: [
-      ["Lan", "Hi, Ben. It's my birthday next month, and I'm going to have a party. Would you like to come?"],
+      ["Laura", "Hi, Ben. It's my birthday next month, and I'm going to have a party. Would you like to come?"],
       ["Ben", "Yes, I'd love to! When is it?"],
-      ["Lan", "My birthday is on the twelfth of March, but the party is on Saturday, the fourteenth."],
+      ["Laura", "My birthday is on the twelfth of March, but the party is on Saturday, the fourteenth."],
       ["Ben", "The fourteenth of March. OK. Where is it going to be?"],
-      ["Lan", "At my house. It's on Trần Phú Street, number thirty."],
+      ["Laura", "At my house. It's on Trần Phú Street, number thirty."],
       ["Ben", "Great. What are you going to do?"],
-      ["Lan", "We're going to eat pizza and play games. And my brother is going to play the guitar."],
+      ["Laura", "We're going to eat pizza and play games. And my brother is going to play the guitar."],
       ["Ben", "Cool! What time does it start?"],
-      ["Lan", "At six o'clock in the evening."],
+      ["Laura", "At six o'clock in the evening."],
       ["Ben", "Would you like me to bring something?"],
-      ["Lan", "Yes, please. Can you bring some drinks? Maybe orange juice."],
+      ["Laura", "Yes, please. Can you bring some drinks? Maybe orange juice."],
       ["Ben", "Sure. Are you going to invite all our class?"],
-      ["Lan", "No, just ten friends. My house is small!"],
+      ["Laura", "No, just ten friends. My house is small!"],
       ["Ben", "OK. I'd like to make you a birthday card, too."],
-      ["Lan", "Aw, thank you!"],
+      ["Laura", "Aw, thank you!"],
     ],
     tasks: [
       {
@@ -208,8 +208,8 @@ export const A1_12: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why is Lan going to have a party?", options: ["It's Tết.", "It's her birthday.", "It's the end of the school year."], answer: 1 },
-          { q: "Who is going to play the guitar?", options: ["Lan's brother", "Ben", "Lan"], answer: 0 },
+          { q: "Why is Laura going to have a party?", options: ["It's Tết.", "It's her birthday.", "It's the end of the school year."], answer: 1 },
+          { q: "Who is going to play the guitar?", options: ["Laura's brother", "Ben", "Laura"], answer: 0 },
           { q: "What is Ben going to bring?", options: ["pizza", "a guitar", "orange juice"], answer: 2 },
         ],
       },
@@ -218,9 +218,9 @@ export const A1_12: CourseUnit = {
         title: "Complete the party notes",
         instruction: "Listen again. Complete the notes. Write ONE WORD OR A NUMBER for each answer.",
         items: [
-          "Lan's birthday: the [[twelfth|12th]] of March",
+          "Laura's birthday: the [[twelfth|12th]] of March",
           "Party: Saturday, the [[fourteenth|14th]] of March",
-          "Place: Lan's house, number [[thirty|30]], Trần Phú Street",
+          "Place: Laura's house, number [[thirty|30]], Trần Phú Street",
           "Time: [[six|6]] o'clock in the evening",
           "Food: [[pizza]]",
           "Number of friends: [[ten|10]]",
@@ -310,7 +310,7 @@ export const A1_12: CourseUnit = {
           { role: "Plans and end", idea: "What you are going to do; ask and sign off", develop: ["We're going to …", "Would you like to come?", "See you there!"] },
         ],
         model:
-          "Hi Khánh,\n\nI'm going to have a New Year party, and I'd like to invite you! It's on the thirty-first of December, at eight o'clock in the evening, at my house. We're going to eat pizza and watch the fireworks. Would you like to come?\n\nSee you there!\nThảo",
+          "Hi Kevin,\n\nI'm going to have a New Year party, and I'd like to invite you! It's on the thirty-first of December, at eight o'clock in the evening, at my house. We're going to eat pizza and watch the fireworks. Would you like to come?\n\nSee you there!\nSarah",
         trap: "Write dates with st, nd, rd or th: the 31st of December, the 2nd of May. Say \"the thirty-first of December\", not \"thirty-one December\".",
       },
     ],

@@ -15,6 +15,12 @@ import { PART2_G } from "./bank/part2-g";
 import { PART2_F } from "./bank/part2-f";
 import { PART2_E } from "./bank/part2-e";
 import { PART1_G } from "./bank/part1-g";
+import { PART1_H } from "./bank/part1-h";
+import { PART1_I } from "./bank/part1-i";
+import { PART2_N } from "./bank/part2-n";
+import { PART2_O } from "./bank/part2-o";
+import { PART2_P } from "./bank/part2-p";
+import { PART2_Q } from "./bank/part2-q";
 import { PART1_F } from "./bank/part1-f";
 import { PART1_E } from "./bank/part1-e";
 import { PART1_D } from "./bank/part1-d";
@@ -29,8 +35,8 @@ import type { Part1Topic, Part2Card, SpeakQuestion, SpeakSet, SpeakTopic } from 
 const withExtra = (qs: SpeakQuestion[], key: string): SpeakQuestion[] => qs.map((q, i) => (q.sample2 ? q : { ...q, ...SPEAKING_EXTRA[key]?.[i] }));
 
 /** Attach the "Language to remember" notes kept in ./study to sets that do not carry their own. */
-export const PART1: Part1Topic[] = [...PART1_RAW, ...PART1_B, ...PART1_C, ...PART1_D, ...PART1_E, ...PART1_F, ...PART1_G].map((t) => ({ ...t, questions: withExtra(t.questions, t.id), study: t.study ?? SPEAKING_STUDY[t.id] }));
-export const PART2: Part2Card[] = [...PART2_A, ...PART2_B, ...PART2_C, ...PART2_D, ...PART2_E, ...PART2_F, ...PART2_G, ...PART2_H, ...PART2_I, ...PART2_J, ...PART2_K, ...PART2_L, ...PART2_M].map((c) => ({
+export const PART1: Part1Topic[] = [...PART1_RAW, ...PART1_B, ...PART1_C, ...PART1_D, ...PART1_E, ...PART1_F, ...PART1_G, ...PART1_H, ...PART1_I].map((t) => ({ ...t, questions: withExtra(t.questions, t.id), study: t.study ?? SPEAKING_STUDY[t.id] }));
+export const PART2: Part2Card[] = [...PART2_A, ...PART2_B, ...PART2_C, ...PART2_D, ...PART2_E, ...PART2_F, ...PART2_G, ...PART2_H, ...PART2_I, ...PART2_J, ...PART2_K, ...PART2_L, ...PART2_M, ...PART2_N, ...PART2_O, ...PART2_P, ...PART2_Q].map((c) => ({
   ...c,
   samples: c.samples.map((s, i) => (s.study ? s : { ...s, study: SPEAKING_STUDY[`${c.id}#${i + 1}`] })) as Part2Card["samples"],
   part3: withExtra(c.part3, `${c.id}#p3`),

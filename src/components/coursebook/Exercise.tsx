@@ -41,6 +41,18 @@ export function ExerciseBlock({ ex, id, start }: { ex: Exercise; id: string; sta
           </ol>
         </div>
       )}
+      {ex.kind === "match" && (
+        <div className="cb-headings">
+          <p className="bk-mini-h">{ex.list}</p>
+          <ol>
+            {ex.options.map((o, i) => (
+              <li key={i}>
+                <span className="cb-roman">{LETTER[i]}</span> {o}
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
       <ol className="cb-items">
         {ex.kind === "choice" &&
           ex.items.map((it, i) => (
@@ -71,6 +83,14 @@ export function ExerciseBlock({ ex, id, start }: { ex: Exercise; id: string; sta
             <li key={i}>
               <span className="cb-n">{s + i}</span>
               <span className="cb-grow">{it.para}</span>
+              <span className="cb-line">{"\u00a0"}</span>
+            </li>
+          ))}
+        {ex.kind === "match" &&
+          ex.items.map((it, i) => (
+            <li key={i}>
+              <span className="cb-n">{s + i}</span>
+              <span className="cb-grow">{it.q}</span>
               <span className="cb-line">{"\u00a0"}</span>
             </li>
           ))}
@@ -111,6 +131,8 @@ export function answersOf(ex: Exercise): string[] {
       return ex.items.map(
         (it) => `${ROMAN[it.answer]} (${ex.headings[it.answer]})`,
       );
+    case "match":
+      return ex.items.map((it) => `${LETTER[it.answer]} (${ex.options[it.answer]})`);
     case "gaps":
       return ex.items.map((it) =>
         [...it.matchAll(/\[\[(.+?)\]\]/g)]

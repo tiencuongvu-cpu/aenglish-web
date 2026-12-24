@@ -8,11 +8,11 @@ export const C1_12: CourseUnit = {
   title: "Taking risks",
   theme: "Innovation",
   topic: "science",
-  ielts: "Mock test: C1 Advanced Writing (essay and letter, timed) and Speaking (all parts), with IELTS-style Reading and Listening",
+  ielts: "Mock test: C1 Advanced Writing (essay and letter, timed) and Speaking (all parts), with C1 Advanced Reading (Parts 5 and 8) and Listening (Parts 2 and 3)",
   goals: [
     "complete a 13-question Reading passage in 20 minutes, using exam strategies for each task type",
     "link ideas across paragraphs with This / Such + summary nouns, the former / the latter, and ellipsis (most did not, I hope so)",
-    "follow a one-way lecture, heard once only, and complete IELTS Listening Part 4 tasks",
+    "follow a lecture, heard twice, and complete C1 Advanced Listening Part 2 and Part 3 tasks",
     "speak fluently in all four parts of the C1 Advanced Speaking test, using chunking, linking, weak forms and stress",
     "write a C1 Advanced essay and letter under exam timing, about 45 minutes each",
     "check your own work against the exam tips and decide what to practise next",
@@ -20,11 +20,11 @@ export const C1_12: CourseUnit = {
 
   warmup: {
     intro:
-      "This unit is a full mock test. Each part is timed like the real exam: about 20 minutes for the reading passage, one listening section heard once only, 11 to 14 minutes for the speaking test, and 60 minutes for both writing tasks. Before you start, discuss these questions with a partner.",
+      "This unit is a full mock test. Each part is timed like the real exam: about 20 minutes for the reading passage, one listening section heard twice, as in C1 Advanced, 11 to 14 minutes for the speaking test, and 60 minutes for both writing tasks. Before you start, discuss these questions with a partner.",
     questions: [
       "What is the biggest risk you have ever taken? Would you take it again?",
       "Why are some companies and people afraid to try new ideas?",
-      "Which part of the IELTS test do you find most stressful, and what do you do to stay calm?",
+      "Which part of an English exam do you find most stressful, and what do you do to stay calm?",
     ],
   },
 
@@ -44,57 +44,35 @@ export const C1_12: CourseUnit = {
     words: 0,
     tasks: [
       {
-        kind: "tfng",
-        title: "Reading mock: Questions 1–4",
-        instruction:
-          "Suggested time for the whole passage: 20 minutes. Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. Exam tip: the questions follow the order of the text. If the text says the opposite, the answer is FALSE; if you cannot find the idea at all, it is NOT GIVEN.",
-        items: [
-          { q: "MekongSense's first sensors stopped working because of the salty water.", answer: "TRUE" },
-          { q: "The founders blamed their supplier for the problem.", answer: "FALSE" },
-          { q: "The energy-saving rice cooker sold well when it finally reached the shops.", answer: "FALSE" },
-          { q: "MekongSense's sensors are now also used in other countries.", answer: "NOT GIVEN" },
-        ],
-      },
-      {
-        kind: "headings",
-        title: "Reading mock: Questions 5–8",
-        instruction:
-          "The passage has eight paragraphs, A–H. Choose the correct heading for paragraphs C, D, E and G from the list of headings. There are more headings than paragraphs. Exam tip: read the first and last sentences of each paragraph, decide the main idea in your own words, then look at the list. Do not choose a heading just because it repeats a word from the paragraph.",
-        headings: [
-          "How investors reacted to the first failure",
-          "Why fear of loss and blame holds people back",
-          "The hidden price of playing safe",
-          "Risk is not always a virtue",
-          "Two kinds of failure",
-          "A product recalled for safety reasons",
-          "A popular slogan and its limits",
-        ],
-        items: [
-          { para: "Paragraph C", answer: 4 },
-          { para: "Paragraph D", answer: 2 },
-          { para: "Paragraph E", answer: 6 },
-          { para: "Paragraph G", answer: 1 },
-        ],
-      },
-      {
-        kind: "gaps",
-        title: "Reading mock: Questions 9–11",
-        instruction:
-          "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer. Exam tip: copy the words exactly; a spelling mistake or too many words makes the answer wrong.",
-        items: [
-          "Within six weeks, most of the first sensors had [[corroded]] in the salty water.",
-          "The company tested its second design on just [[twenty|20]] farms.",
-          "The new sensors were sealed in a [[ceramic casing]].",
-        ],
-      },
-      {
         kind: "choice",
-        title: "Reading mock: Questions 12–13",
+        title: "Reading mock: C1 Advanced Reading Part 5, Questions 1–6",
         instruction:
-          "Choose the correct letter, A, B or C. Exam tip: for a question about the whole passage, think about why the writer wrote all of it, not about one detail.",
+          "Suggested time: 18 minutes. For questions 1–6, choose the answer (A, B, C or D) which you think fits best according to the text. Exam tip: the questions follow the order of the text; find the part each question refers to and read it closely before you look at the options.",
         items: [
-          { q: "According to the writer, what is wrong with the idea of failing fast?", options: ["It wastes too much money on bad ideas.", "It ignores the need to learn and the unequal cost of failure.", "It is suitable only for agricultural companies."], answer: 1 },
-          { q: "What is the writer's main purpose in the passage?", options: ["to argue that risk can be managed so that it is useful and fair", "to praise companies that take large risks", "to warn farmers against trying new technology"], answer: 0 },
+          { q: "In paragraph A, what does the writer suggest about many companies?", options: ["They take too many risks with new products.", "Their behaviour does not match what they say about failure.", "They rarely talk about innovation.", "They reward managers who experiment."], answer: 1 },
+          { q: "What did the founders of MekongSense do after their first sensors failed?", options: ["They kept the failure quiet until a new model was ready.", "They blamed the company that supplied the parts.", "They explained the problem to every farmer involved.", "They stopped working with rice farmers."], answer: 2 },
+          { q: "Why does the writer describe the rice cooker in paragraph D?", options: ["to show that being too careful also has costs", "to give an example of a careless failure", "to praise a company for testing a product thoroughly", "to explain why competitors copy successful products"], answer: 0 },
+          { q: "According to paragraph E, what is one weakness of the idea of failing fast?", options: ["It takes too long to abandon bad ideas.", "It only works for agricultural companies.", "It makes products more expensive.", "The cost of failure is not the same for everyone."], answer: 3 },
+          { q: "What do the three rules adopted by MekongSense have in common?", options: ["They make experiments smaller, clearer and more open.", "They protect the company from legal claims.", "They reduce the number of farms that use the system.", "They were suggested by the farmers themselves."], answer: 0 },
+          { q: "What is the writer's main purpose in the passage?", options: ["to praise companies that take large risks", "to warn farmers against trying new technology", "to argue that risk can be managed so that it is useful and fair", "to compare start-ups with large manufacturers"], answer: 2 },
+        ],
+      },
+      {
+        kind: "match",
+        title: "Reading mock: C1 Advanced Reading Part 8, Questions 7–14",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
+        instruction:
+          "For questions 7–14, choose from the paragraphs (A–H). The paragraphs may be chosen more than once. Exam tip: read the questions first, then scan for the idea in different words; do not choose a paragraph just because it repeats a word.",
+        items: [
+          { q: "In which paragraph does the writer distinguish between two kinds of failure?", answer: 2 },
+          { q: "mention a product that reached the market too late?", answer: 3 },
+          { q: "describe a first product that stopped working within weeks?", answer: 1 },
+          { q: "explain why people feel losses more strongly than gains?", answer: 6 },
+          { q: "say that a company offered to pay farmers for any losses?", answer: 5 },
+          { q: "point out a difference between what organisations say and what they do?", answer: 0 },
+          { q: "report a link between how managers react to bad news and how early problems are reported?", answer: 6 },
+          { q: "argue that some risks deserve criticism rather than praise?", answer: 7 },
         ],
       },
     ],
@@ -190,9 +168,9 @@ export const C1_12: CourseUnit = {
   },
 
   listening: {
-    title: "Listening mock, Part 4: why new technology feels dangerous",
+    title: "Listening mock: why new technology feels dangerous",
     context:
-      "You will hear part of a university lecture on how people judge risk. In the real test you hear the recording ONCE only, so read Questions 31–40 before it starts. Exam tip: the answers come in the same order as the questions, and the speaker often signals a new point with words like The first is … or Now, ….",
+      "You will hear part of a university lecture on how people judge risk. In C1 Advanced you hear each recording twice: use the first listening to answer and the second to check. Read Questions 1–10 before it starts. Exam tip: the answers come in the same order as the questions, and the speaker often signals a new point with words like The first is … or Now, ….",
     speakers: {
       Lecturer: "female, Irish, university lecturer, clear and engaging",
     },
@@ -211,27 +189,27 @@ export const C1_12: CourseUnit = {
     ],
     tasks: [
       {
-        kind: "choice",
-        title: "Listening mock: Questions 31–33",
-        instruction: "Choose the correct letter, A, B or C.",
+        kind: "gaps",
+        title: "Listening mock: C1 Advanced Listening Part 2, Questions 1–7",
+        instruction: "For questions 1–7, complete the sentences with a word or short phrase. Write the words as you hear them. Exam tip: check that your answer fits the grammar of the sentence and is spelled correctly.",
         items: [
-          { q: "Most of the complaints about the electric buses in Port Mara were about", options: ["noise", "the risk of fire", "ticket prices"], answer: 1 },
-          { q: "According to the lecturer, why do many people feel safer driving than flying?", options: ["Flying is less familiar to most people.", "Driving is safer per kilometre.", "They feel in control when they drive."], answer: 2 },
-          { q: "What does the lecturer say about showing worried people statistics?", options: ["It can make the situation worse.", "It is the most effective solution.", "It works best in the second year."], answer: 0 },
+          "In its first month, the council in Port Mara received over [[200|two hundred]] complaints about the electric buses.",
+          "In the same year, there were [[4|four]] engine fires on diesel buses.",
+          "The first factor the lecturer discusses is [[control]].",
+          "Risks we have lived with for a long time fade into the [[background]].",
+          "Invisible dangers such as [[radiation]] produce a strong emotional response.",
+          "In the second year, around [[3,000|3000|three thousand]] people visited the bus depot.",
+          "Within a year, complaints fell by more than [[80|eighty]] per cent.",
         ],
       },
       {
-        kind: "gaps",
-        title: "Listening mock: Questions 34–40",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer. Exam tip: check that your answer fits the grammar of the note and is spelled correctly.",
+        kind: "choice",
+        title: "Listening mock: multiple choice, Questions 8–10",
+        instruction: "For questions 8–10, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          "Port Mara, 2019: over [[200|two hundred]] complaints in the first month",
-          "Diesel buses in the same year: [[4|four]] engine fires",
-          "Factor 1: [[control]]: we underestimate risks we feel we manage ourselves",
-          "Factor 2: familiarity: old risks fade into the [[background]]",
-          "Factor 3: dread: e.g. fire, or invisible dangers such as [[radiation]]",
-          "Second year: around [[3,000|3000|three thousand]] people visited the bus depot",
-          "Result: complaints fell by more than [[80|eighty]] per cent within a year",
+          { q: "Most of the complaints about the electric buses in Port Mara were about", options: ["noise", "the risk of fire", "ticket prices", "late services"], answer: 1 },
+          { q: "According to the lecturer, why do many people feel safer driving than flying?", options: ["Flying is less familiar to most people.", "Driving is safer per kilometre.", "They feel in control when they drive.", "They trust car makers more than airlines."], answer: 2 },
+          { q: "What does the lecturer say about showing worried people statistics?", options: ["It can make the situation worse.", "It is the most effective solution.", "It works best in the second year.", "It should be done by engineers."], answer: 0 },
         ],
       },
     ],
@@ -357,7 +335,7 @@ export const C1_12: CourseUnit = {
           { role: "Close", idea: "Yours faithfully", develop: [] },
         ],
         model:
-          "Dear Sir or Madam,\n\nI am writing to apply for one of your community grants in order to set up a repair café in my neighbourhood in Đà Nẵng.\n\nThe idea is simple. Once a month, residents would be able to bring broken household items, such as fans, rice cookers, clothes and bicycles, to a community hall, where volunteers would repair them free of charge. Visitors would be encouraged to watch and learn, so that they could carry out simple repairs themselves in future.\n\nI believe the project is genuinely needed. At present, many families throw away items that could easily be fixed, partly because repair shops have become scarce and partly because a new appliance often seems cheaper than a repair. This creates a considerable amount of waste. At the same time, our neighbourhood has a number of retired residents with excellent practical skills, several of whom have already offered to volunteer. The café would therefore bring different generations together as well as reducing waste.\n\nThe grant would be used in three ways. Approximately half would buy a basic set of tools and spare parts. A further third would cover the rent of the community hall for the first year, and the remainder would pay for posters and a simple website to publicise the events.\n\nI would be happy to provide further details or a full budget if required. Thank you for considering my application.\n\nYours faithfully,\nLê Thu Hà",
+          "Dear Sir or Madam,\n\nI am writing to apply for one of your community grants in order to set up a repair café in my neighbourhood in Đà Nẵng.\n\nThe idea is simple. Once a month, residents would be able to bring broken household items, such as fans, rice cookers, clothes and bicycles, to a community hall, where volunteers would repair them free of charge. Visitors would be encouraged to watch and learn, so that they could carry out simple repairs themselves in future.\n\nI believe the project is genuinely needed. At present, many families throw away items that could easily be fixed, partly because repair shops have become scarce and partly because a new appliance often seems cheaper than a repair. This creates a considerable amount of waste. At the same time, our neighbourhood has a number of retired residents with excellent practical skills, several of whom have already offered to volunteer. The café would therefore bring different generations together as well as reducing waste.\n\nThe grant would be used in three ways. Approximately half would buy a basic set of tools and spare parts. A further third would cover the rent of the community hall for the first year, and the remainder would pay for posters and a simple website to publicise the events.\n\nI would be happy to provide further details or a full budget if required. Thank you for considering my application.\n\nYours faithfully,\nHannah Wilson",
       },
     ],
   },

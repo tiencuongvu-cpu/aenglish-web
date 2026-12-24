@@ -84,7 +84,7 @@ export const LISTENING: BookOutline = {
       blurb: "Predicting, following the speaker, resisting distractors and hearing paraphrase.",
       tint: true,
       chapters: [
-        ch(3, "Predicting before you listen", "Use the 30 seconds before each section to know what you are listening for.", [["L-05", "Predicting the type of answer"], ["L-06", "Predicting the paraphrase"]], PREDICTING),
+        ch(3, "Predicting before you listen", "Use the reading time before each part (30 seconds, 45 before Part 4) to know what you are listening for.", [["L-05", "Predicting the type of answer"], ["L-06", "Predicting the paraphrase"]], PREDICTING),
         ch(4, "Following the speaker", "Signposts that tell you where you are, and the distractors placed before the answer.", [["L-07", "Signposts and the order of answers"], ["L-08", "Distractors and corrections"]], FOLLOWING),
         ch(5, "Paraphrase in listening", "When the question and the recording use different words for the same idea.", [["L-09", "Hearing the same idea in different words"]], PARAPHRASE),
         ch(6, "Real speech", "Accents, linking, weak forms and fast speech.", [["L-10", "Accents, connected speech and weak forms"]], REAL_SPEECH),

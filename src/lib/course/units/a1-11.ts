@@ -28,12 +28,12 @@ export const A1_11: CourseUnit = {
   },
 
   reading: {
-    title: "Hoàng's diary",
-    lead: "Hoàng is fourteen and lives in Hải Phòng. Every Sunday evening, he writes in his diary in English.",
+    title: "Oscar's diary",
+    lead: "Oscar is fourteen and lives in Hải Phòng. Every Sunday evening, he writes in his diary in English.",
     paras: [
       "Sunday, 9 p.m. What a busy weekend! On Saturday morning, I was tired, so I stayed in bed until ten o'clock. Then I helped my mum in the kitchen. We cooked fish and rice for lunch.",
       "In the afternoon, it rained, so my sister and I were at home. We watched a film about animals, and then we played chess. I wasn't very good!",
-      "On Sunday, the weather was sunny. In the morning, my friend Khoa and I cycled to the park and played football. After that, we were really hungry, so we walked to a bánh mì shop.",
+      "On Sunday, the weather was sunny. In the morning, my friend Adam and I cycled to the park and played football. After that, we were really hungry, so we walked to a bánh mì shop.",
       "In the evening, my grandparents visited us. We talked and laughed for a long time. Now I'm in bed. I'm tired, but it was a great weekend!",
     ],
     words: 0,
@@ -43,10 +43,10 @@ export const A1_11: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Why was Hoàng in bed until ten o'clock on Saturday?", options: ["He was ill.", "He was tired.", "It was cold."], answer: 1 },
-          { q: "On Saturday afternoon, Hoàng and his sister ___.", options: ["watched a film", "cycled to the park", "cooked lunch"], answer: 0 },
+          { q: "Why was Oscar in bed until ten o'clock on Saturday?", options: ["He was ill.", "He was tired.", "It was cold."], answer: 1 },
+          { q: "On Saturday afternoon, Oscar and his sister ___.", options: ["watched a film", "cycled to the park", "cooked lunch"], answer: 0 },
           { q: "On Sunday, the weather was ___.", options: ["rainy", "cold", "sunny"], answer: 2 },
-          { q: "Who visited Hoàng's family on Sunday evening?", options: ["his grandparents", "his friend Khoa", "his teacher"], answer: 0 },
+          { q: "Who visited Oscar's family on Sunday evening?", options: ["his grandparents", "his friend Adam", "his teacher"], answer: 0 },
         ],
       },
       {
@@ -54,11 +54,11 @@ export const A1_11: CourseUnit = {
         title: "True or false?",
         instruction: "Read the diary again. Write TRUE or FALSE.",
         items: [
-          { q: "Hoàng stayed in bed until ten o'clock on Saturday.", answer: "TRUE" },
-          { q: "Hoàng and his mum cooked chicken for lunch.", answer: "FALSE" },
-          { q: "Hoàng was very good at chess.", answer: "FALSE" },
-          { q: "Hoàng and Khoa played football in the park.", answer: "TRUE" },
-          { q: "Hoàng was tired on Sunday evening.", answer: "TRUE" },
+          { q: "Oscar stayed in bed until ten o'clock on Saturday.", answer: "TRUE" },
+          { q: "Oscar and his mum cooked chicken for lunch.", answer: "FALSE" },
+          { q: "Oscar was very good at chess.", answer: "FALSE" },
+          { q: "Oscar and Adam played football in the park.", answer: "TRUE" },
+          { q: "Oscar was tired on Sunday evening.", answer: "TRUE" },
         ],
       },
       {
@@ -66,9 +66,9 @@ export const A1_11: CourseUnit = {
         title: "Complete the sentences",
         instruction: "Complete the sentences. Write ONE WORD from the text.",
         items: [
-          "On Saturday morning, Hoàng helped his mum in the [[kitchen]].",
+          "On Saturday morning, Oscar helped his mum in the [[kitchen]].",
           "On Saturday afternoon, it [[rained]].",
-          "Hoàng and Khoa [[cycled]] to the park.",
+          "Oscar and Adam [[cycled]] to the park.",
           "After football, they were really [[hungry]].",
         ],
       },
@@ -108,7 +108,7 @@ export const A1_11: CourseUnit = {
 
   grammar: {
     title: "The past simple: was / were and regular verbs",
-    notice: "Find these sentences in Hoàng's diary. Which words tell us the time is past? \"On Saturday morning, I was tired.\" / \"My sister and I were at home.\" / \"We watched a film about animals.\" / \"My grandparents visited us.\"",
+    notice: "Find these sentences in Oscar's diary. Which words tell us the time is past? \"On Saturday morning, I was tired.\" / \"My sister and I were at home.\" / \"We watched a film about animals.\" / \"My grandparents visited us.\"",
     rules: [
       ["I / he / she / it + was", "I was tired", "The past of am and is."],
       ["you / we / they + were", "we were really hungry", "The past of are."],
@@ -181,25 +181,25 @@ export const A1_11: CourseUnit = {
 
   listening: {
     title: "How was your weekend?",
-    context: "You will hear two classmates, Mai and Tom, talking on Monday morning at school in Hà Nội.",
+    context: "You will hear two classmates, Mia and Tom, talking on Monday morning at school in Hà Nội.",
     speakers: {
       Tom: "student, teenage boy, British accent, friendly",
-      Mai: "student, teenage girl, Vietnamese accent, cheerful",
+      Mia: "student, teenage girl, Vietnamese accent, cheerful",
     },
     script: [
-      ["Tom", "Hi, Mai! How was your weekend?"],
-      ["Mai", "Hi, Tom! It was great, thanks. On Saturday, I visited my aunt in Bắc Ninh. She moved there two years ago."],
+      ["Tom", "Hi, Mia! How was your weekend?"],
+      ["Mia", "Hi, Tom! It was great, thanks. On Saturday, I visited my aunt in Bắc Ninh. She moved there two years ago."],
       ["Tom", "Oh, nice. Was it far?"],
-      ["Mai", "No, it wasn't. It was about one hour by bus. My aunt cooked a big lunch, and we talked all afternoon. How about you?"],
+      ["Mia", "No, it wasn't. It was about one hour by bus. My aunt cooked a big lunch, and we talked all afternoon. How about you?"],
       ["Tom", "Well, on Saturday I stayed at home. I was ill."],
-      ["Mai", "Oh no! Are you OK now?"],
+      ["Mia", "Oh no! Are you OK now?"],
       ["Tom", "Yes, I'm fine now. On Sunday, I played basketball with my cousins. We played for three hours!"],
-      ["Mai", "Wow! Were you tired?"],
+      ["Mia", "Wow! Were you tired?"],
       ["Tom", "Yes, very! And yesterday evening, I watched a cooking show, and I tried to make phở."],
-      ["Mai", "Really? Was it good?"],
+      ["Mia", "Really? Was it good?"],
       ["Tom", "No, it wasn't! It was terrible. My mum laughed a lot."],
-      ["Mai", "Ha! My grandma's phở is the best. Come to my house next Sunday, and she can help you."],
-      ["Tom", "Thanks, Mai! I'd love that."],
+      ["Mia", "Ha! My grandma's phở is the best. Come to my house next Sunday, and she can help you."],
+      ["Tom", "Thanks, Mia! I'd love that."],
     ],
     tasks: [
       {
@@ -207,7 +207,7 @@ export const A1_11: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Where does Mai's aunt live?", options: ["in Hà Nội", "in Bắc Ninh", "in Hải Phòng"], answer: 1 },
+          { q: "Where does Mia's aunt live?", options: ["in Hà Nội", "in Bắc Ninh", "in Hải Phòng"], answer: 1 },
           { q: "Why was Tom at home on Saturday?", options: ["He was ill.", "It rained.", "He was busy."], answer: 0 },
           { q: "Tom's phở was ___.", options: ["very good", "OK", "terrible"], answer: 2 },
         ],
@@ -217,9 +217,9 @@ export const A1_11: CourseUnit = {
         title: "Complete the sentences",
         instruction: "Listen again. Complete the sentences. Write ONE WORD OR A NUMBER for each answer.",
         items: [
-          "Mai's aunt moved to Bắc Ninh [[two|2]] years ago.",
-          "Mai's aunt lives about one hour away by [[bus]].",
-          "Mai and her aunt talked all [[afternoon]].",
+          "Mia's aunt moved to Bắc Ninh [[two|2]] years ago.",
+          "Mia's aunt lives about one hour away by [[bus]].",
+          "Mia and her aunt talked all [[afternoon]].",
           "On Sunday, Tom played [[basketball]] with his cousins.",
           "They played for [[three|3]] hours.",
           "Yesterday evening, Tom watched a [[cooking]] show.",

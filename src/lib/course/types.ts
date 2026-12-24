@@ -22,6 +22,8 @@ export type Exercise =
   | { kind: "tfng"; title: string; instruction: string; items: { q: string; answer: "TRUE" | "FALSE" | "NOT GIVEN" | "YES" | "NO" }[] }
   | { kind: "headings"; title: string; instruction: string; headings: string[]; items: { para: string; answer: number }[] }
   | { kind: "gaps"; title: string; instruction: string; items: string[] }
+  /** Cambridge multiple matching (B2 First Reading Part 7, Listening Part 3 …): one lettered list (A, B, C …) shared by every question; an option can be used more than once if the instruction says so. */
+  | { kind: "match"; title: string; instruction: string; list: string; options: string[]; items: { q: string; answer: number }[] }
   | { kind: "open"; title: string; instruction: string; items: { q: string; answer: string }[] };
 
 /** A short note in Vietnamese for Vietnamese learners (A1–B1; shown only if the school keeps VN notes). */

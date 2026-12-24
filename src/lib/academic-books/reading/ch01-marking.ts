@@ -27,7 +27,7 @@ export const MARKING: LangChapterBody = {
           title: "Try it first",
           body: [
             { k: "p", text: "Guess before you read on. **(1)** How long is each passage, roughly? **(2)** Is there extra time to transfer answers? **(3)** How many correct answers do you need for Band 9?" },
-            { k: "p", text: "**(1)** Between about 700 and 950 words, so around 2,500 words in all. **(2)** No: in Reading, the sixty minutes include writing your answers. **(3)** 39 or 40. Band 7 allows about ten wrong answers, Band 9 only one." },
+            { k: "p", text: "**(1)** Between about 700 and 950 words, so around 2,400 words in all. **(2)** No: in Reading, the sixty minutes include writing your answers. **(3)** 39 or 40. Band 7 allows about ten wrong answers, Band 9 only one." },
           ],
         },
         {

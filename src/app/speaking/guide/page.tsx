@@ -4,7 +4,7 @@ import { SCRIT_STYLE, SpeakingTabs } from "@/components/speaking/parts";
 import { WritingShell } from "@/components/writing/parts";
 import { getSessionProfile, isMember } from "@/lib/auth";
 import { PART_RUBRIC } from "@/lib/speaking";
-import { ANSWER_METHODS, BAND9_HABITS, MEASURE_NOTES, SPEAK_DESCRIPTORS, SPEAK_FOCUS, SPEAK_RULES, VN_TIPS } from "@/lib/speaking/rubric";
+import { ANSWER_METHODS, BAND9_HABITS, HOW_COMBINED, MEASURE_NOTES, SPEAK_DESCRIPTORS, SPEAK_FOCUS, SPEAK_RULES, VN_TIPS } from "@/lib/speaking/rubric";
 import { SPEAK_CRITERIA, SPEAK_LABEL, SPEAK_SHORT } from "@/lib/speaking/types";
 
 export const metadata = {
@@ -81,7 +81,7 @@ export default async function SpeakingGuide() {
             </div>
             <div className="card">
               <h2 className="h2">What our practice marker can judge</h2>
-              <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6">{MEASURE_NOTES.map((r) => <li key={r}>{r}</li>)}</ul>
+              <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6">{[...MEASURE_NOTES, ...HOW_COMBINED].map((r) => <li key={r}>{r}</li>)}</ul>
               <p className="mt-3 rounded-xl bg-butter-100 p-3 text-sm leading-6">For the most honest picture, ask a teacher to listen to one of your recordings, too. Our bands are practice estimates, not official IELTS scores.</p>
             </div>
           </section>

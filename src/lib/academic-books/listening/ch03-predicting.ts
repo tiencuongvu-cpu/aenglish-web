@@ -4,7 +4,7 @@ import type { LangChapterBody } from "../types";
 export const PREDICTING: LangChapterBody = {
   kicker: "Part B · Core skills",
   intro: [
-    "Before each part of the test you have about 30 seconds to read the questions. Most students use this time to read. Band 9 listeners use it to predict: for each gap, what kind of word is missing, and what words the speaker is likely to use instead of the words on the page.",
+    "Before each part of the test you have about 30 seconds to read the questions (45 seconds before Part 4). Most students use this time to read. Band 9 listeners use it to predict: for each gap, what kind of word is missing, and what words the speaker is likely to use instead of the words on the page.",
     "L-05 trains the first kind of prediction: the type of answer (a number, a name, a plural noun, an adjective). L-06 trains the second: the paraphrase you expect to hear. Together they turn a recording you are trying to follow into one you are waiting for.",
   ],
   covers: [

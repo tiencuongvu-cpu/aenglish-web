@@ -28,14 +28,14 @@ export const A2_01: CourseUnit = {
   },
 
   reading: {
-    title: "Meet the team: Hà",
-    lead: "Every month, the Sunflower English Club in Cầu Giấy introduces one of its members. This month, Minh writes about his friend Hà.",
+    title: "Meet the team: Hannah",
+    lead: "Every month, the Sunflower English Club in Cầu Giấy introduces one of its members. This month, Max writes about his friend Hannah.",
     paras: [
-      "Hà is nineteen, and she studies medicine at a university in Hà Nội. She comes from Hải Phòng, but she lives with her aunt in Cầu Giấy now. Hà is tall and slim, with long straight hair, and she usually wears big round glasses. People sometimes think she is serious, but she is actually very funny.",
-      "I met Hà at this club two years ago, and we became friends quickly. She is kind and patient. When I make a mistake in English, she never laughs at me. She just says the right word with a smile. She is also very hard-working. She gets up at half past five every morning and reads her notes on the bus.",
-      "This month, Hà is doing something new. She is teaching English to children at a small library near her home. She goes there every Saturday morning, and the children love her lessons. \"Some of them are shy at first,\" she says, \"but they're getting more confident every week.\"",
-      "At the moment, Hà is very busy. Her exams are in June, so she is studying late most evenings, and she isn't coming to the club on Fridays. We miss her loud laugh and her friendly face!",
-      "When her exams finish, Hà wants to join our summer trip to Ba Vì. If you see a tall girl with round glasses and a big smile at the club in July, say hello. That's Hà, and she always has time for a chat.",
+      "Hannah is nineteen, and she studies medicine at a university in Hà Nội. She comes from Hải Phòng, but she lives with her aunt in Cầu Giấy now. Hannah is tall and slim, with long straight hair, and she usually wears big round glasses. People sometimes think she is serious, but she is actually very funny.",
+      "I met Hannah at this club two years ago, and we became friends quickly. She is kind and patient. When I make a mistake in English, she never laughs at me. She just says the right word with a smile. She is also very hard-working. She gets up at half past five every morning and reads her notes on the bus.",
+      "This month, Hannah is doing something new. She is teaching English to children at a small library near her home. She goes there every Saturday morning, and the children love her lessons. \"Some of them are shy at first,\" she says, \"but they're getting more confident every week.\"",
+      "At the moment, Hannah is very busy. Her exams are in June, so she is studying late most evenings, and she isn't coming to the club on Fridays. We miss her loud laugh and her friendly face!",
+      "When her exams finish, Hannah wants to join our summer trip to Ba Vì. If you see a tall girl with round glasses and a big smile at the club in July, say hello. That's Hannah, and she always has time for a chat.",
     ],
     words: 0,
     tasks: [
@@ -44,9 +44,9 @@ export const A2_01: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "What does Hà study?", options: ["medicine", "English", "teaching"], answer: 0 },
-          { q: "What do people sometimes think about Hà?", options: ["She is shy.", "She is funny.", "She is serious."], answer: 2 },
-          { q: "Why isn't Hà coming to the club on Fridays?", options: ["She is teaching at a library.", "She is studying for her exams.", "She is on a trip to Ba Vì."], answer: 1 },
+          { q: "What does Hannah study?", options: ["medicine", "English", "teaching"], answer: 0 },
+          { q: "What do people sometimes think about Hannah?", options: ["She is shy.", "She is funny.", "She is serious."], answer: 2 },
+          { q: "Why isn't Hannah coming to the club on Fridays?", options: ["She is teaching at a library.", "She is studying for her exams.", "She is on a trip to Ba Vì."], answer: 1 },
         ],
       },
       {
@@ -54,11 +54,11 @@ export const A2_01: CourseUnit = {
         title: "True or false?",
         instruction: "Read the text again. Write TRUE if the sentence agrees with the text, or FALSE if it does not.",
         items: [
-          { q: "Hà comes from Hà Nội.", answer: "FALSE" },
-          { q: "Hà and Minh met at the English club.", answer: "TRUE" },
-          { q: "Hà laughs when Minh makes a mistake in English.", answer: "FALSE" },
-          { q: "Hà teaches children every Saturday morning.", answer: "TRUE" },
-          { q: "At the moment, Hà comes to the club every Friday.", answer: "FALSE" },
+          { q: "Hannah comes from Hà Nội.", answer: "FALSE" },
+          { q: "Hannah and Max met at the English club.", answer: "TRUE" },
+          { q: "Hannah laughs when Max makes a mistake in English.", answer: "FALSE" },
+          { q: "Hannah teaches children every Saturday morning.", answer: "TRUE" },
+          { q: "At the moment, Hannah comes to the club every Friday.", answer: "FALSE" },
         ],
       },
       {
@@ -66,10 +66,10 @@ export const A2_01: CourseUnit = {
         title: "Complete the sentences",
         instruction: "Write ONE WORD from the text in each gap.",
         items: [
-          "Hà lives with her [[aunt]] in Cầu Giấy.",
-          "Hà has long [[straight]] hair and wears round glasses.",
-          "Every morning, Hà reads her notes on the [[bus]].",
-          "Hà teaches English at a small [[library]] near her home.",
+          "Hannah lives with her [[aunt]] in Cầu Giấy.",
+          "Hannah has long [[straight]] hair and wears round glasses.",
+          "Every morning, Hannah reads her notes on the [[bus]].",
+          "Hannah teaches English at a small [[library]] near her home.",
         ],
       },
     ],
@@ -78,7 +78,7 @@ export const A2_01: CourseUnit = {
   vocab: {
     items: [
       ["slim", "adj", "thin in a nice way", "My brother is tall and slim."],
-      ["straight", "adj (hair)", "with no curls", "Lan has short straight hair."],
+      ["straight", "adj (hair)", "with no curls", "Laura has short straight hair."],
       ["curly", "adj (hair)", "with a lot of curls", "The baby has curly brown hair."],
       ["serious", "adj", "quiet and thoughtful; not laughing much", "Our maths teacher looks serious, but she is very kind."],
       ["funny", "adj", "making people laugh", "My uncle tells funny stories at dinner."],
@@ -86,7 +86,7 @@ export const A2_01: CourseUnit = {
       ["hard-working", "adj", "working hard and doing a lot", "The hard-working farmers start work at sunrise."],
       ["shy", "adj", "nervous and quiet with new people", "I was shy on my first day at school."],
       ["confident", "adj", "sure that you can do something well", "She feels confident when she speaks English now."],
-      ["outgoing", "adj", "friendly and happy to meet new people", "Nam is outgoing, so he has a lot of friends."],
+      ["outgoing", "adj", "friendly and happy to meet new people", "Nick is outgoing, so he has a lot of friends."],
     ],
     vn: "\"funny\" là \"hài hước, buồn cười\", không phải \"vui\" (vui là happy hoặc fun). Khi tả tóc, nói độ dài trước, rồi kiểu tóc, rồi màu: \"long straight black hair\", không nói \"black long hair\".",
     practice: [
@@ -95,10 +95,10 @@ export const A2_01: CourseUnit = {
         title: "Use the new words",
         instruction: "Complete each sentence with a word from the list above.",
         items: [
-          "Phong is very [[shy]]. He goes red when people talk to him.",
+          "Finn is very [[shy]]. He goes red when people talk to him.",
           "Our teacher is very [[patient]]. She explains things again and again.",
-          "Ly tells great jokes. She is really [[funny]].",
-          "After three months of practice, Duy feels more [[confident]] when he speaks English.",
+          "Beth tells great jokes. She is really [[funny]].",
+          "After three months of practice, Danny feels more [[confident]] when he speaks English.",
           "My cousin is [[outgoing]]. She loves parties and meeting new people.",
           "His hair isn't curly. It's short and [[straight]].",
         ],
@@ -108,12 +108,12 @@ export const A2_01: CourseUnit = {
 
   grammar: {
     title: "Present simple or present continuous?",
-    notice: "Find these sentences in the text. Which ones are about habits or things that are true for a long time? Which ones are about now or this month? She usually wears big round glasses. / This month, Hà is doing something new. / She goes there every Saturday morning. / She is studying late most evenings.",
+    notice: "Find these sentences in the text. Which ones are about habits or things that are true for a long time? Which ones are about now or this month? She usually wears big round glasses. / This month, Hannah is doing something new. / She goes there every Saturday morning. / She is studying late most evenings.",
     rules: [
       ["Present simple: habits and routines", "She gets up at half past five every morning", "Things we do again and again. Often with always, usually, never, every day, on Saturdays."],
       ["Present simple: facts and states", "She comes from Hải Phòng", "Things that are true for a long time. State verbs (like, love, know, want) usually stay in the present simple."],
       ["Present continuous: now", "What are you looking at?", "Something happening at the moment of speaking. Form: am / is / are + verb-ing."],
-      ["Present continuous: around now", "This month, Hà is doing something new.", "Something temporary, for a short time: this week, this month, at the moment."],
+      ["Present continuous: around now", "This month, Hannah is doing something new.", "Something temporary, for a short time: this week, this month, at the moment."],
       ["Present continuous: change", "they're getting more confident every week", "Something that is changing little by little."],
     ],
     signals: {
@@ -127,7 +127,7 @@ export const A2_01: CourseUnit = {
     vn: "Tiếng Việt có \"đang\" nên thì tiếp diễn khá dễ hiểu, nhưng người học hay quên \"be\": viết \"She teaching\" thay vì \"She is teaching\". Ngược lại, đừng thêm \"is\" vào thì hiện tại đơn: \"She is lives\" là sai. Động từ chỉ trạng thái như like, love, know, want thường không thêm -ing.",
     trap: [
       { wrong: "She is usually wear glasses.", right: "She usually wears glasses.", why: "A habit takes the present simple: no is, and add -s after he / she / it." },
-      { wrong: "Look! Ngọc plays the piano.", right: "Look! Ngọc is playing the piano.", why: "Look! tells us it is happening now, so use the present continuous." },
+      { wrong: "Look! Jade plays the piano.", right: "Look! Jade is playing the piano.", why: "Look! tells us it is happening now, so use the present continuous." },
       { wrong: "I am knowing her very well.", right: "I know her very well.", why: "know is a state verb, so it does not usually take -ing." },
     ],
     practice: [
@@ -138,7 +138,7 @@ export const A2_01: CourseUnit = {
         items: [
           { q: "My father ___ in a bank. He goes there every weekday.", options: ["works", "is working"], answer: 0 },
           { q: "Please be quiet! The baby ___.", options: ["sleeps", "is sleeping"], answer: 1 },
-          { q: "Linh ___ her grandparents every Sunday.", options: ["visits", "is visiting"], answer: 0 },
+          { q: "Lily ___ her grandparents every Sunday.", options: ["visits", "is visiting"], answer: 0 },
           { q: "This week, I ___ at my aunt's house because my parents are away.", options: ["stay", "am staying"], answer: 1 },
           { q: "I ___ spicy food. I eat it every day.", options: ["love", "am loving"], answer: 0 },
         ],
@@ -148,7 +148,7 @@ export const A2_01: CourseUnit = {
         title: "B. Write the verb in the correct form",
         instruction: "Use the present simple or the present continuous of the verb in brackets.",
         items: [
-          "Tuấn usually (wear) [[wears]] a uniform, but today he (wear) [[is wearing|'s wearing]] jeans.",
+          "Tony usually (wear) [[wears]] a uniform, but today he (wear) [[is wearing|'s wearing]] jeans.",
           "Listen! Somebody (sing) [[is singing|'s singing]] in the next room.",
           "My mum (not drink) [[doesn't drink|does not drink]] coffee. She prefers tea.",
           "We (learn) [[are learning|'re learning]] about the planets in science this month.",
@@ -171,28 +171,28 @@ export const A2_01: CourseUnit = {
 
   listening: {
     title: "Family photos",
-    context: "You will hear Mai, a student in Hà Nội, showing her classmate Tom some photos on her phone.",
+    context: "You will hear Mia, a student in Hà Nội, showing her classmate Tom some photos on her phone.",
     speakers: {
-      Mai: "female, Vietnamese, university student, cheerful",
+      Mia: "female, Vietnamese, university student, cheerful",
       Tom: "male, British, exchange student, friendly",
     },
     script: [
-      ["Tom", "Hi, Mai. What are you looking at?"],
-      ["Mai", "Photos from my grandmother's birthday party last weekend. Do you want to see?"],
+      ["Tom", "Hi, Mia. What are you looking at?"],
+      ["Mia", "Photos from my grandmother's birthday party last weekend. Do you want to see?"],
       ["Tom", "Sure. Who's this man with the curly hair?"],
-      ["Mai", "That's my uncle Dũng. He lives in Đà Nẵng, and he works as a chef. He's really outgoing. He talks to everyone!"],
+      ["Mia", "That's my uncle Frank. He lives in Đà Nẵng, and he works as a chef. He's really outgoing. He talks to everyone!"],
       ["Tom", "And the girl next to him? She's wearing a yellow dress."],
-      ["Mai", "That's my cousin Ngọc. She's fifteen. She's quite shy, but she's very clever. She plays the piano every evening."],
+      ["Mia", "That's my cousin Jade. She's fifteen. She's quite shy, but she's very clever. She plays the piano every evening."],
       ["Tom", "Is she playing the piano in this photo?"],
-      ["Mai", "Yes! She's playing a song for my grandmother. Grandma loves music."],
+      ["Mia", "Yes! She's playing a song for my grandmother. Grandma loves music."],
       ["Tom", "Your grandmother looks very happy."],
-      ["Mai", "She is. She's eighty this year, but she still walks to the market every morning."],
+      ["Mia", "She is. She's eighty this year, but she still walks to the market every morning."],
       ["Tom", "Wow. And who's this? He's holding a camera."],
-      ["Mai", "That's my brother Khoa. He usually works in an office, but this month he's taking photos for a travel magazine. He's in Sa Pa at the moment."],
+      ["Mia", "That's my brother Adam. He usually works in an office, but this month he's taking photos for a travel magazine. He's in Sa Pa at the moment."],
       ["Tom", "Lucky him! Is he like you?"],
-      ["Mai", "Not really. I'm very talkative, but he's calm and quiet. He's a great listener, though."],
+      ["Mia", "Not really. I'm very talkative, but he's calm and quiet. He's a great listener, though."],
       ["Tom", "Your family sounds lovely."],
-      ["Mai", "Thanks. Next year, you can come to the party with us!"],
+      ["Mia", "Thanks. Next year, you can come to the party with us!"],
     ],
     tasks: [
       {
@@ -201,8 +201,8 @@ export const A2_01: CourseUnit = {
         instruction: "Listen once. Choose the best answer.",
         items: [
           { q: "What are the photos from?", options: ["a school trip", "a birthday party", "a wedding"], answer: 1 },
-          { q: "Who is wearing a yellow dress?", options: ["Ngọc", "Mai's grandmother", "Mai"], answer: 0 },
-          { q: "How is Khoa different from Mai?", options: ["He talks more than her.", "He is shy and clever.", "He is calm and quiet."], answer: 2 },
+          { q: "Who is wearing a yellow dress?", options: ["Jade", "Mia's grandmother", "Mia"], answer: 0 },
+          { q: "How is Adam different from Mia?", options: ["He talks more than her.", "He is shy and clever.", "He is calm and quiet."], answer: 2 },
         ],
       },
       {
@@ -210,12 +210,12 @@ export const A2_01: CourseUnit = {
         title: "Note completion",
         instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
-          "Uncle Dũng's job: [[chef]]",
-          "Ngọc's age: [[15|fifteen]]",
-          "Ngọc plays the [[piano]] every evening.",
+          "Uncle Frank's job: [[chef]]",
+          "Jade's age: [[15|fifteen]]",
+          "Jade plays the [[piano]] every evening.",
           "Grandmother's age this year: [[80|eighty]]",
-          "Khoa this month: taking photos for a travel [[magazine]]",
-          "Khoa's personality: calm and [[quiet]]",
+          "Adam this month: taking photos for a travel [[magazine]]",
+          "Adam's personality: calm and [[quiet]]",
         ],
       },
     ],
@@ -233,7 +233,7 @@ export const A2_01: CourseUnit = {
       "patient, confident, talkative",
       "polite, outgoing, hard-working",
       "My sister is funny and clever.",
-      "Hà is patient and hard-working.",
+      "Hannah is patient and hard-working.",
       "My uncle is outgoing and talkative.",
       "Our new teacher is polite and confident.",
     ],
@@ -267,11 +267,11 @@ export const A2_01: CourseUnit = {
       points: ["who this person is", "what this person looks like", "what you usually do together"],
       explain: "and explain why you like this person.",
     },
-    notes: ["Trang, same class, sit together", "short, curly hair, white jacket", "funny, always smiling", "Sundays: bubble tea; now: English contest", "why I like her: kind, patient, listens"],
+    notes: ["Tara, same class, sit together", "short, curly hair, white jacket", "funny, always smiling", "Sundays: bubble tea; now: English contest", "why I like her: kind, patient, listens"],
     model: {
       band: "around Band 4",
       text:
-        "I want to talk about my friend Trang. We are in the same class at high school, and we sit together. Trang is short and she has curly hair. She usually wears a white jacket. She is very funny, and she is always smiling.\n\nEvery Sunday, we go to a bubble tea shop near my house and we talk about school and music. At the moment, we are practising for an English contest together, so we meet after school too.\n\nI like Trang because she is kind and patient. When I am sad, she listens to me. I think she is a really good friend.",
+        "I want to talk about my friend Tara. We are in the same class at high school, and we sit together. Tara is short and she has curly hair. She usually wears a white jacket. She is very funny, and she is always smiling.\n\nEvery Sunday, we go to a bubble tea shop near my house and we talk about school and music. At the moment, we are practising for an English contest together, so we meet after school too.\n\nI like Tara because she is kind and patient. When I am sad, she listens to me. I think she is a really good friend.",
     },
     part3: [
       "Is it easy to make new friends at school? Why?",
@@ -303,7 +303,7 @@ export const A2_01: CourseUnit = {
           { role: "Close", idea: "Tell readers to say hello", develop: ["If you see …, say hello to …!"] },
         ],
         model:
-          "Meet Quân!\n\nQuân is twenty, and he studies business at a college in Hà Đông. He is tall, and he has short black hair. He is outgoing and very funny, so everyone at the club likes him.\n\nQuân loves football. Every weekend, he plays with his friends in the park near his house. This month, he is learning to cook, and he is making dinner for his family every Friday.\n\nIf you see a tall boy with a big laugh, say hello to Quân!",
+          "Meet Joe!\n\nJoe is twenty, and he studies business at a college in Hà Đông. He is tall, and he has short black hair. He is outgoing and very funny, so everyone at the club likes him.\n\nJoe loves football. Every weekend, he plays with his friends in the park near his house. This month, he is learning to cook, and he is making dinner for his family every Friday.\n\nIf you see a tall boy with a big laugh, say hello to Joe!",
       },
       {
         label: "Writing 2 · Email",
@@ -318,7 +318,7 @@ export const A2_01: CourseUnit = {
           { role: "Close", idea: "Ask Sam to write back", develop: ["Write back soon and tell me about you."] },
         ],
         model:
-          "Hi Sam,\n\nMy name is Nhung, and I live in Hà Nội. I'm sixteen. I'm quite short, and I have long straight hair. My friends say I'm friendly, but a bit shy at first.\n\nAfter school, I usually help my mum in her small shop, and then I do my homework. These days, I'm learning the guitar, and I'm practising every evening. It's hard, but I love it!\n\nWrite back soon and tell me about you.\n\nNhung",
+          "Hi Sam,\n\nMy name is Nora, and I live in Hà Nội. I'm sixteen. I'm quite short, and I have long straight hair. My friends say I'm friendly, but a bit shy at first.\n\nAfter school, I usually help my mum in her small shop, and then I do my homework. These days, I'm learning the guitar, and I'm practising every evening. It's hard, but I love it!\n\nWrite back soon and tell me about you.\n\nNora",
         trap: "For a habit, do not add am / is / are. Write \"I usually help my mum\", not \"I am usually help my mum\".",
       },
     ],
@@ -328,7 +328,7 @@ export const A2_01: CourseUnit = {
     grammar: [
       ["present simple + every …", "She gets up at half past five every morning", "a habit or routine"],
       ["present simple: a state", "She comes from Hải Phòng", "a fact that is true for a long time"],
-      ["present continuous: around now", "This month, Hà is doing something new.", "something temporary, for a short time"],
+      ["present continuous: around now", "This month, Hannah is doing something new.", "something temporary, for a short time"],
       ["present continuous: negative", "she isn't coming to the club on Fridays", "isn't / aren't + verb-ing"],
     ],
     vocab: [
@@ -340,7 +340,7 @@ export const A2_01: CourseUnit = {
       ["outgoing", "friendly and happy to meet new people"],
     ],
     phrases: ["long straight hair", "curly hair", "make a mistake", "with a smile", "at first", "at the moment", "has time for a chat"],
-    sentences: ["She is kind and patient.", "This month, Hà is doing something new.", "People sometimes think she is serious, but she is actually very funny."],
+    sentences: ["She is kind and patient.", "This month, Hannah is doing something new.", "People sometimes think she is serious, but she is actually very funny."],
   },
 
   review: [
@@ -349,10 +349,10 @@ export const A2_01: CourseUnit = {
       title: "Unit review",
       instruction: "Complete the sentences. Use one or two words in each gap.",
       items: [
-        "Ly is very [[shy]]. She doesn't like speaking in front of the class.",
+        "Beth is very [[shy]]. She doesn't like speaking in front of the class.",
         "My grandfather [[gets]] up at five o'clock every morning.",
         "Take an umbrella. It [[is raining|'s raining]] again.",
-        "Minh's hair isn't curly. It's short and [[straight]].",
+        "Max's hair isn't curly. It's short and [[straight]].",
         "At the [[moment]], I'm reading a great book about space.",
         "[[Does]] your brother play football at the weekend?",
       ],

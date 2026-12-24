@@ -29,14 +29,14 @@ export const B1_03: CourseUnit = {
 
   reading: {
     title: "Same street, new life",
-    lead: "Mrs Hoa has watched her street in Hà Nội change for half a century. We asked her what has been lost, and what has been gained.",
+    lead: "Mrs Riley has watched her street in Hà Nội change for half a century. We asked her what has been lost, and what has been gained.",
     paras: [
-      "Mrs Hoa is seventy-two, and she has lived on the same street in Hà Nội for more than fifty years. She moved there in 1974, when she got married. \"Back then, the street was quiet,\" she remembers. \"There were only bicycles, a few cyclos and one small market at the corner. Children played football in the road until it got dark.\"",
-      "A lot has changed since then. Most of the small houses have become tall, narrow buildings with shops on the ground floor and families on the floors above. The bicycles have almost disappeared, and motorbikes have taken their place. \"In the morning, I can hardly hear the birds,\" Mrs Hoa laughs. \"I hear engines and horns instead.\"",
+      "Mrs Riley is seventy-two, and she has lived on the same street in Hà Nội for more than fifty years. She moved there in 1974, when she got married. \"Back then, the street was quiet,\" she remembers. \"There were only bicycles, a few cyclos and one small market at the corner. Children played football in the road until it got dark.\"",
+      "A lot has changed since then. Most of the small houses have become tall, narrow buildings with shops on the ground floor and families on the floors above. The bicycles have almost disappeared, and motorbikes have taken their place. \"In the morning, I can hardly hear the birds,\" Mrs Riley laughs. \"I hear engines and horns instead.\"",
       "Not all the changes are bad, she says. Every home on the street has had running water for many years now, and her grandchildren have grown up with the internet. They have never waited in a queue to make a phone call, as she did when she was young. \"Life is easier,\" she admits. \"When I was ill last winter, my granddaughter ordered my medicine on her phone, and it arrived in thirty minutes.\"",
       "However, there are some things she misses deeply. The old market closed in 2015, and a supermarket opened in the same building a year later. \"The supermarket is clean and it never runs out of anything,\" she says, \"but nobody there knows my name.\" Many of her old neighbours have moved to new apartments on the edge of the city, where the air is cleaner and the flats are bigger. Young people from the countryside have moved in to work in the shops and cafés.",
-      "City planners say that old streets like hers face a difficult choice. Old neighbourhoods attract tourists and give a city its character, but the people who live there also want modern homes and less traffic. In recent years, some streets in the city centre have become walking streets at the weekend. \"That has been a good idea,\" says Mrs Hoa. \"Last Saturday, I walked to the lake with my grandson, and for once we didn't breathe in any smoke.\"",
-      "So has her street become a better place to live? Mrs Hoa thinks for a moment. \"It has become a different place,\" she says. \"I have watched it grow, like one of my children. You don't love your children less when they change.\"",
+      "City planners say that old streets like hers face a difficult choice. Old neighbourhoods attract tourists and give a city its character, but the people who live there also want modern homes and less traffic. In recent years, some streets in the city centre have become walking streets at the weekend. \"That has been a good idea,\" says Mrs Riley. \"Last Saturday, I walked to the lake with my grandson, and for once we didn't breathe in any smoke.\"",
+      "So has her street become a better place to live? Mrs Riley thinks for a moment. \"It has become a different place,\" she says. \"I have watched it grow, like one of my children. You don't love your children less when they change.\"",
     ],
     words: 0,
     tasks: [
@@ -46,8 +46,8 @@ export const B1_03: CourseUnit = {
         instruction: "Choose the best answer.",
         items: [
           { q: "What was the street like in the 1970s?", options: ["busy and noisy", "quiet, with few vehicles", "full of tourists"], answer: 1 },
-          { q: "What does Mrs Hoa hear in the morning now?", options: ["birds", "children playing football", "engines and horns"], answer: 2 },
-          { q: "How does Mrs Hoa feel about her street today?", options: ["She thinks it is worse in every way.", "She accepts that it is different and still loves it.", "She wants to move to a new apartment."], answer: 1 },
+          { q: "What does Mrs Riley hear in the morning now?", options: ["birds", "children playing football", "engines and horns"], answer: 2 },
+          { q: "How does Mrs Riley feel about her street today?", options: ["She thinks it is worse in every way.", "She accepts that it is different and still loves it.", "She wants to move to a new apartment."], answer: 1 },
         ],
       },
       {
@@ -56,11 +56,11 @@ export const B1_03: CourseUnit = {
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
-          { q: "Mrs Hoa moved to the street when she got married.", answer: "TRUE" },
+          { q: "Mrs Riley moved to the street when she got married.", answer: "TRUE" },
           { q: "In the 1970s, there was heavy traffic on the street.", answer: "FALSE" },
-          { q: "Mrs Hoa's grandchildren use the internet every day.", answer: "NOT GIVEN" },
+          { q: "Mrs Riley's grandchildren use the internet every day.", answer: "NOT GIVEN" },
           { q: "The supermarket opened before the old market closed.", answer: "FALSE" },
-          { q: "Mrs Hoa thinks the walking streets are a good idea.", answer: "TRUE" },
+          { q: "Mrs Riley thinks the walking streets are a good idea.", answer: "TRUE" },
         ],
       },
       {
@@ -86,7 +86,7 @@ export const B1_03: CourseUnit = {
         title: "IELTS Reading: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
-          "Mrs Hoa has lived on her street for more than [[fifty years|50 years]].",
+          "Mrs Riley has lived on her street for more than [[fifty years|50 years]].",
           "Most homes on the street now have shops on the [[ground floor]].",
           "The old market closed in [[2015]].",
           "Many old neighbours now live in new apartments on the [[edge]] of the city.",
@@ -206,30 +206,30 @@ export const B1_03: CourseUnit = {
 
   listening: {
     title: "City Voices: moving to the city",
-    context: "You will hear a radio interview. The presenter talks to Tuấn, a student who moved from a village to Hà Nội.",
+    context: "You will hear a radio interview. The presenter talks to Tony, a student who moved from a village to Hà Nội.",
     speakers: {
       Presenter: "radio presenter, woman, warm and clear",
-      "Tuấn": "university student, young man, friendly",
+      "Tony": "university student, young man, friendly",
     },
     script: [
-      ["Presenter", "Good morning, and welcome to City Voices. Every week we talk to someone who has moved to the city. Today my guest is Tuấn. Tuấn, welcome."],
-      ["Tuấn", "Thanks for having me."],
+      ["Presenter", "Good morning, and welcome to City Voices. Every week we talk to someone who has moved to the city. Today my guest is Tony. Tony, welcome."],
+      ["Tony", "Thanks for having me."],
       ["Presenter", "So, where are you from originally?"],
-      ["Tuấn", "I grew up in a small village in Nghệ An, in the centre of Vietnam. I moved to Hà Nội three years ago to study engineering."],
+      ["Tony", "I grew up in a small village in Nghệ An, in the centre of Vietnam. I moved to Hà Nội three years ago to study engineering."],
       ["Presenter", "And how did you feel when you first arrived?"],
-      ["Tuấn", "To be honest, I was a bit scared. On my first day, I tried to cross a road near the train station, and I waited for about ten minutes! There were motorbikes everywhere."],
+      ["Tony", "To be honest, I was a bit scared. On my first day, I tried to cross a road near the train station, and I waited for about ten minutes! There were motorbikes everywhere."],
       ["Presenter", "I think everybody has had that experience. Where do you live now?"],
-      ["Tuấn", "I share a small flat with two friends. It's on the fifth floor, and there's no lift, so I've become very fit!"],
+      ["Tony", "I share a small flat with two friends. It's on the fifth floor, and there's no lift, so I've become very fit!"],
       ["Presenter", "What has been the hardest thing about city life?"],
-      ["Tuấn", "The noise, definitely. In my village, I woke up to the sound of chickens. Here, it's the sound of building work. They've built three new apartment blocks on my street since I moved in."],
+      ["Tony", "The noise, definitely. In my village, I woke up to the sound of chickens. Here, it's the sound of building work. They've built three new apartment blocks on my street since I moved in."],
       ["Presenter", "And the best thing?"],
-      ["Tuấn", "The opportunities. I've met people from all over the country, and I've found a part-time job in a café. Last summer, I also did an internship at an engineering company. I couldn't do that at home."],
+      ["Tony", "The opportunities. I've met people from all over the country, and I've found a part-time job in a café. Last summer, I also did an internship at an engineering company. I couldn't do that at home."],
       ["Presenter", "Do you miss anything about the village?"],
-      ["Tuấn", "Of course. I miss my mum's cooking, and I miss the space. At home, our house has a big garden. Here, my whole flat is smaller than our kitchen!"],
+      ["Tony", "Of course. I miss my mum's cooking, and I miss the space. At home, our house has a big garden. Here, my whole flat is smaller than our kitchen!"],
       ["Presenter", "Have you ever thought about going back?"],
-      ["Tuấn", "I have, yes. After I graduate, I'd like to work here for a few years and save some money. But in the end, I want to go back and help my province build better roads and bridges."],
-      ["Presenter", "That's a wonderful plan. Tuấn, thank you."],
-      ["Tuấn", "Thank you."],
+      ["Tony", "I have, yes. After I graduate, I'd like to work here for a few years and save some money. But in the end, I want to go back and help my province build better roads and bridges."],
+      ["Presenter", "That's a wonderful plan. Tony, thank you."],
+      ["Tony", "Thank you."],
     ],
     tasks: [
       {
@@ -237,9 +237,9 @@ export const B1_03: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why did Tuấn move to Hà Nội?", options: ["to find a job", "to study", "to live with his family"], answer: 1 },
-          { q: "How did Tuấn feel when he first arrived?", options: ["excited", "scared", "bored"], answer: 1 },
-          { q: "What does Tuấn plan to do in the future?", options: ["stay in Hà Nội for the rest of his life", "work abroad", "return to his province after a few years"], answer: 2 },
+          { q: "Why did Tony move to Hà Nội?", options: ["to find a job", "to study", "to live with his family"], answer: 1 },
+          { q: "How did Tony feel when he first arrived?", options: ["excited", "scared", "bored"], answer: 1 },
+          { q: "What does Tony plan to do in the future?", options: ["stay in Hà Nội for the rest of his life", "work abroad", "return to his province after a few years"], answer: 2 },
         ],
       },
       {
@@ -328,7 +328,7 @@ export const B1_03: CourseUnit = {
         label: "Writing 1 · Email",
         task: 2,
         prompt:
-          "Your friend Mai is coming back to your hometown next month. She hasn't been there for five years. Write an email to Mai. In your email, tell her what has changed, say what has stayed the same, and suggest a place to visit together.",
+          "Your friend Mia is coming back to your hometown next month. She hasn't been there for five years. Write an email to Mia. In your email, tell her what has changed, say what has stayed the same, and suggest a place to visit together.",
         target: "100–120 words",
         plan: [
           { role: "Opening", idea: "Say you are happy she is coming", develop: ["Mention how long she has been away"] },
@@ -337,7 +337,7 @@ export const B1_03: CourseUnit = {
           { role: "Close", idea: "Suggest a place; sign off", develop: ["let's go there together", "See you soon,"] },
         ],
         model:
-          "Hi Mai,\n\nI'm so happy you're coming back to Đà Lạt next month! You haven't been here for five years, so you'll see a lot of changes.\n\nFirst, the town has become much busier. Lots of new hotels have opened near the lake, and there is more traffic, especially at the weekend. Do you remember the little bookshop where we used to meet? Sadly, it closed last year, and now it's a bubble tea shop!\n\nBut not everything has changed. The flower market is still there, and the weather is as cool as ever. I've found a great new café with a view of the hills, so let's go there together.\n\nSee you soon,\nLan",
+          "Hi Mia,\n\nI'm so happy you're coming back to Đà Lạt next month! You haven't been here for five years, so you'll see a lot of changes.\n\nFirst, the town has become much busier. Lots of new hotels have opened near the lake, and there is more traffic, especially at the weekend. Do you remember the little bookshop where we used to meet? Sadly, it closed last year, and now it's a bubble tea shop!\n\nBut not everything has changed. The flower market is still there, and the weather is as cool as ever. I've found a great new café with a view of the hills, so let's go there together.\n\nSee you soon,\nLaura",
       },
       {
         label: "Writing 2 · IELTS Task 1 (short version)",

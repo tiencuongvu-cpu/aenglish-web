@@ -176,6 +176,9 @@ export const I8_00: CourseUnit = {
       ["Ellis", "It does help, especially for missing words, because your ear notices gaps that your eye skips. It's worth doing at home, but obviously you can't do it in the exam hall, so don't rely on it."],
       ["Hannah", "So, at home: read aloud, check collocations and use the software last. In the exam: three targeted searches in the last five minutes."],
       ["Ellis", "Exactly. And your error profile tells you what those three searches should be."],
+      ["Minh", "Then I'll start on my error profile tonight."],
+      ["Hannah", "Me too. And I'll stop trusting the software quite so much."],
+      ["Ellis", "Good. Bring your profiles next week, and we'll compare them. I suspect you'll find you share at least one category."],
     ],
     tasks: [
       {

@@ -166,6 +166,9 @@ export default async function WritingGuide({ searchParams }: { searchParams: Pro
               <li>It receives the question, the chart data (for Task 1), a Band 9 plan for reference, and the full descriptors on this page.</li>
               <li>It marks each criterion separately, starting from Band 9 and moving down until your answer fits every feature of a band, exactly as examiners are trained to do.</li>
               <li>It quotes your own words as evidence, corrects your most important errors, and rewrites your weakest paragraph at Band 9 so you can see the difference.</li>
+              <li>Two AI examiners mark your answer separately. If they disagree by a band or more, a third one marks it too and the middle mark is used. If they still disagree a lot, your teacher is asked to check.</li>
+              <li>We test the examiners on answers written at every band. Some AI models usually mark a little high, so their usual lean is taken off before the marks are combined, the way human examiners are standardised.</li>
+              <li>The website counts the language errors the examiners list. Many errors per 100 words can keep Lexical Resource or Grammar down, even if an examiner was generous.</li>
               <li>The overall band is calculated by the website, not by the AI: the average of the four criteria, rounded down to the nearest half band.</li>
               <li>It is a learning tool, not an official score. Use it to see patterns, then check the Band 9 samples and ask your teacher.</li>
             </ul>

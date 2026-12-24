@@ -23,7 +23,7 @@ export const C1_R1: CourseCheck = {
     tasks: [
       {
         kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
+        title: "Reading skills: Yes / No / Not Given",
         instruction:
           "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
         items: [
@@ -36,7 +36,7 @@ export const C1_R1: CourseCheck = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary of paragraphs D and E. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "The writer believes that mental effort is not a cost but an [[ingredient]] of memory.",

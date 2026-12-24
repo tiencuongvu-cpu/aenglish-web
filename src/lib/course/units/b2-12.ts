@@ -33,48 +33,67 @@ export const B2_12: CourseUnit = {
     paras: [
       "Ten years ago, buying a bowl of phở in Hà Nội meant counting out notes and waiting for change. Today, at many street stalls, it means pointing a phone at a QR code. The rapid growth of digital payment has been one of the most visible changes in Vietnam's economy, and few customers would choose to go back. Yet a number of economists believe that this convenience may come at a price, and that the price is paid not at the counter but at the end of the month.",
       "The idea behind their concern is sometimes called \"the pain of paying\". When people hand over cash, they see and feel their money leaving them, and this experience appears to act as a natural brake on spending. A card or a phone removes most of that feeling. The payment becomes a quick tap or scan, and the loss is recorded only as a number on a screen. According to Professor Anna Berg, a behavioural economist, \"The less a payment feels like a loss, the more likely we are to make it.\"",
-      "Several studies seem to support this view, although the evidence is not entirely consistent. In one experiment carried out by Dr Lê Hoàng Nam and his team at a university in Hồ Chí Minh City, 400 students were each given the same amount of money to spend in a campus shop, either as cash or on a payment app. On average, those using the app spent around 18% more, and they were noticeably less accurate when asked afterwards how much they had spent. Dr Nam is careful not to exaggerate the findings. \"Students are not typical consumers,\" he points out, \"so we should be cautious about applying these results to the whole population.\"",
+      "Several studies seem to support this view, although the evidence is not entirely consistent. In one experiment carried out by Dr Nick Wilson and his team at a university in Hồ Chí Minh City, 400 students were each given the same amount of money to spend in a campus shop, either as cash or on a payment app. On average, those using the app spent around 18% more, and they were noticeably less accurate when asked afterwards how much they had spent. Dr Wilson is careful not to exaggerate the findings. \"Students are not typical consumers,\" he points out, \"so we should be cautious about applying these results to the whole population.\"",
       "Other researchers argue that the effect tends to weaken over time. When people first switch to digital payment, their spending may rise, but after a few months many of them seem to adjust. Some even end up spending less, because banking apps make it easier to check their balance and track spending by category. In this view, the problem is not the technology itself but the lack of attention we pay to it.",
       "The consequences go beyond individual budgets. Higher consumer spending can, to some extent, support economic growth, since one person's purchase is another person's income. However, a steady increase in household debt is likely to reduce families' ability to cope with unexpected costs such as illness or the loss of a job. For this reason, some economists suggest that the spread of digital payment should be accompanied by better financial education, particularly for young people who have never had to manage a wallet full of cash.",
-      "That is the approach taken by Trần Mai Phương, who teaches personal finance courses for school leavers in Đà Nẵng. She does not encourage her students to give up their phones. Instead, she asks them to set a weekly spending limit in their app and to review every payment on Sunday evening. \"The aim is not to bring back the pain of paying,\" she explains, \"but to bring back awareness. Once students can see where their money goes, most of them make better decisions without being told.\"",
+      "That is the approach taken by Megan Taylor, who teaches personal finance courses for school leavers in Đà Nẵng. She does not encourage her students to give up their phones. Instead, she asks them to set a weekly spending limit in their app and to review every payment on Sunday evening. \"The aim is not to bring back the pain of paying,\" she explains, \"but to bring back awareness. Once students can see where their money goes, most of them make better decisions without being told.\"",
       "It would probably be a mistake, then, to blame digital payment for every financial problem. The evidence suggests that it makes spending easier, and perhaps slightly more likely, but it also offers tools that cash never could. Whether people use those tools may matter more than the method of payment itself. As Professor Berg puts it, \"Technology changes how money moves. It is still up to us to decide where it goes.\"",
     ],
     words: 0,
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Matching features",
+        title: "Reading skills: Matching features",
         instruction: "Look at the following statements and the list of people. Match each statement with the correct person, A, B or C.",
         items: [
-          { q: "1. warns that research results should not be applied too widely", options: ["Professor Anna Berg", "Dr Lê Hoàng Nam", "Trần Mai Phương"], answer: 1 },
-          { q: "2. believes that people pay more easily when paying does not feel like losing something", options: ["Professor Anna Berg", "Dr Lê Hoàng Nam", "Trần Mai Phương"], answer: 0 },
-          { q: "3. asks young people to look at their spending regularly", options: ["Professor Anna Berg", "Dr Lê Hoàng Nam", "Trần Mai Phương"], answer: 2 },
-          { q: "4. says that people, not technology, decide how their money is used", options: ["Professor Anna Berg", "Dr Lê Hoàng Nam", "Trần Mai Phương"], answer: 0 },
+          { q: "1. warns that research results should not be applied too widely", options: ["Professor Anna Berg", "Dr Nick Wilson", "Megan Taylor"], answer: 1 },
+          { q: "2. believes that people pay more easily when paying does not feel like losing something", options: ["Professor Anna Berg", "Dr Nick Wilson", "Megan Taylor"], answer: 0 },
+          { q: "3. asks young people to look at their spending regularly", options: ["Professor Anna Berg", "Dr Nick Wilson", "Megan Taylor"], answer: 2 },
+          { q: "4. says that people, not technology, decide how their money is used", options: ["Professor Anna Berg", "Dr Nick Wilson", "Megan Taylor"], answer: 0 },
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "Most customers in Vietnam would like to return to paying with cash.", answer: "FALSE" },
-          { q: "In Dr Nam's experiment, students who used the app spent more than students who used cash.", answer: "TRUE" },
-          { q: "The students in Dr Nam's experiment were paid for taking part.", answer: "NOT GIVEN" },
-          { q: "All studies agree that digital payment makes people spend more.", answer: "FALSE" },
-          { q: "Banking apps can help people see what kinds of things they spend money on.", answer: "TRUE" },
-          { q: "Trần Mai Phương's courses are free for school leavers.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer explain why paying with cash may limit spending?",
+            answer: 1,
+          },
+          {
+            q: "describe an experiment in which people spent money in two different ways?",
+            answer: 2,
+          },
+          {
+            q: "suggest that people may change their spending habits after a few months?",
+            answer: 3,
+          },
+          {
+            q: "consider the effect of spending on the economy as a whole?",
+            answer: 4,
+          },
+          {
+            q: "describe a teacher's practical advice to young people?",
+            answer: 5,
+          },
+          {
+            q: "conclude that how people use technology matters more than the technology itself?",
+            answer: 6,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Handing over cash seems to act as a natural [[brake]] on spending.",
-          "In Dr Nam's study, students who paid by app spent about [[18%|18 per cent]] more.",
+          "In Dr Nick's study, students who paid by app spent about [[18%|18 per cent]] more.",
           "A steady rise in household [[debt]] may make it harder for families to deal with unexpected costs.",
-          "Ms Phương asks her students to set a weekly [[spending limit]] in their payment app.",
+          "Ms Gibson asks her students to set a weekly [[spending limit]] in their payment app.",
         ],
       },
     ],
@@ -146,7 +165,7 @@ export const B2_12: CourseUnit = {
       {
         kind: "choice",
         title: "A. Choose the more academic version",
-        instruction: "Choose the sentence that is more suitable for an IELTS essay.",
+        instruction: "Choose the sentence that is more suitable for an academic essay.",
         items: [
           { q: "Choose the better sentence.", options: ["Prices went up a lot, and that made people buy less.", "The sharp rise in prices led to a fall in consumer spending."], answer: 1 },
           { q: "Choose the better sentence.", options: ["Online shopping is likely to increase the amount young people spend.", "Online shopping always makes all young people spend too much."], answer: 0 },
@@ -193,7 +212,7 @@ export const B2_12: CourseUnit = {
   listening: {
     title: "Lecture: measuring inflation",
     context:
-      "You will hear part of an introductory economics lecture about how inflation is measured. (IELTS Listening Part 4 style)",
+      "You will hear part of an introductory economics lecture about how inflation is measured.",
     speakers: {
       "Dr Whitfield": "female, British, university economics lecturer, clear and lively",
     },
@@ -210,8 +229,8 @@ export const B2_12: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Questions 1–3. Choose the correct letter, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "1. Why does food have a large weight in the basket?", options: ["Its price changes very often.", "Families spend a large part of their income on it.", "It is easy to measure."], answer: 1 },
           { q: "2. What do central banks usually do when inflation is high?", options: ["raise interest rates", "lower interest rates", "increase pensions"], answer: 0 },
@@ -220,16 +239,16 @@ export const B2_12: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Questions 4–10. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Inflation = a general rise in [[prices]] over time",
-          "The basket usually contains several [[hundred]] items",
-          "Prices are recorded every [[month]]",
-          "Most statistics offices review the basket every [[year]]",
-          "Example: 2,000,000 → 2,100,000 đồng = a rise of [[5|five]] per cent",
-          "Governments use the figure to adjust [[pensions]]",
-          "Reading for next week: chapter [[6|six]]",
+          "Inflation is a general rise in [[prices]] over time.",
+          "The basket usually contains several [[hundred]] items.",
+          "Prices are recorded every [[month]].",
+          "Most statistics offices review the basket every [[year]].",
+          "A rise from 2,000,000 to 2,100,000 đồng is a rise of [[5|five]] per cent.",
+          "Governments use the figure to adjust [[pensions]].",
+          "The reading for next week is chapter [[6|six]].",
         ],
       },
     ],
@@ -345,7 +364,7 @@ export const B2_12: CourseUnit = {
           { role: "Close", idea: "Encourage", develop: ["send me photos"] },
         ],
         model:
-          "Hi Chris,\n\nA camera for your trip is a great idea! And yes, I saved up for a bike last year, so I know exactly how you feel.\n\nIt took me about eight months. The first thing I did was open a separate savings account, so the money wasn't in my wallet tempting me. Every time I got my pocket money, I put half of it into that account straight away, before I could spend it.\n\nHere are a few tips. First, save first and spend later, not the other way round. Second, track your spending for a couple of weeks. I used a free app and was shocked at how much I spent on snacks and bubble tea! Cutting back on those alone saved me quite a lot. Finally, think about selling things you no longer use. I sold my old games online and made enough for the bike's lights and lock.\n\nGood luck, and send me some of your photos from the trip!\n\nBest wishes,\nAn",
+          "Hi Chris,\n\nA camera for your trip is a great idea! And yes, I saved up for a bike last year, so I know exactly how you feel.\n\nIt took me about eight months. The first thing I did was open a separate savings account, so the money wasn't in my wallet tempting me. Every time I got my pocket money, I put half of it into that account straight away, before I could spend it.\n\nHere are a few tips. First, save first and spend later, not the other way round. Second, track your spending for a couple of weeks. I used a free app and was shocked at how much I spent on snacks and bubble tea! Cutting back on those alone saved me quite a lot. Finally, think about selling things you no longer use. I sold my old games online and made enough for the bike's lights and lock.\n\nGood luck, and send me some of your photos from the trip!\n\nBest wishes,\nAva",
       },
     ],
   },

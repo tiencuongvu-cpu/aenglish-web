@@ -29,14 +29,14 @@ export const B1_04: CourseUnit = {
 
   reading: {
     title: "Small steps to a healthier life",
-    lead: "Office worker Đặng Minh Đức felt tired all the time. He didn't join an expensive programme or start a strict diet. Instead, he changed one small habit at a time.",
+    lead: "Office worker Dylan Turner felt tired all the time. He didn't join an expensive programme or start a strict diet. Instead, he changed one small habit at a time.",
     paras: [
-      "Two years ago, Đức was thirty-two and always tired. He worked at a computer for ten hours a day, ate lunch at his desk and drank four or five cups of iced coffee to stay awake. In the evening, he usually lay on the sofa and looked at his phone until one or two in the morning. \"I wasn't ill,\" he says, \"but I didn't feel well either. I knew I had to do something.\"",
-      "At first, he tried to change everything at once. He bought expensive running shoes, joined a gym and stopped eating rice. After ten days, he gave up. \"That's a very common mistake,\" says Dr Nguyễn Thu Hà, a family doctor in Hà Nội. \"People think they need to change their whole life in a week. They don't. You should start with one small habit and keep it for a month before you add another one.\"",
-      "Đức decided to start with sleep. His doctor told him that adults ought to get seven to nine hours a night, and that screens before bed can make it harder to fall asleep. So he made one simple rule: no phone in the bedroom. He bought an old-fashioned alarm clock and left his phone in the kitchen to charge. \"The first week was strange,\" he admits. \"But soon I was falling asleep before eleven, and I woke up with much more energy.\"",
-      "Next, he looked at how much he moved. His job is not going to change: he has to sit at a desk for most of the day. However, Dr Hà explains that you don't have to go to a gym to be active. Now Đức gets off the bus two stops early and walks the last kilometre to his office. Every hour, he stands up, stretches and fills his water bottle. \"Small movements add up,\" says Dr Hà.",
-      "Food came third. Đức did not stop eating rice, and he still enjoys a bowl of phở with his colleagues. But he has cut down on sugary drinks, and he brings fruit to work instead of buying snacks. \"You don't need to avoid your favourite food,\" says Dr Hà. \"You just need to eat a little less of the unhealthy things and a little more of the healthy ones.\"",
-      "Two years later, Đức feels like a different person. He sleeps well, he hasn't had a cold for over a year, and last month he climbed Fansipan with his friends. His advice to others is simple. \"Don't try to be perfect. Choose one habit, and do it every day. When it feels easy, choose the next one.\"",
+      "Two years ago, Dylan was thirty-two and always tired. He worked at a computer for ten hours a day, ate lunch at his desk and drank four or five cups of iced coffee to stay awake. In the evening, he usually lay on the sofa and looked at his phone until one or two in the morning. \"I wasn't ill,\" he says, \"but I didn't feel well either. I knew I had to do something.\"",
+      "At first, he tried to change everything at once. He bought expensive running shoes, joined a gym and stopped eating rice. After ten days, he gave up. \"That's a very common mistake,\" says Dr Hannah Smith, a family doctor in Hà Nội. \"People think they need to change their whole life in a week. They don't. You should start with one small habit and keep it for a month before you add another one.\"",
+      "Dylan decided to start with sleep. His doctor told him that adults ought to get seven to nine hours a night, and that screens before bed can make it harder to fall asleep. So he made one simple rule: no phone in the bedroom. He bought an old-fashioned alarm clock and left his phone in the kitchen to charge. \"The first week was strange,\" he admits. \"But soon I was falling asleep before eleven, and I woke up with much more energy.\"",
+      "Next, he looked at how much he moved. His job is not going to change: he has to sit at a desk for most of the day. However, Dr Smith explains that you don't have to go to a gym to be active. Now Dylan gets off the bus two stops early and walks the last kilometre to his office. Every hour, he stands up, stretches and fills his water bottle. \"Small movements add up,\" says Dr Smith.",
+      "Food came third. Dylan did not stop eating rice, and he still enjoys a bowl of phở with his colleagues. But he has cut down on sugary drinks, and he brings fruit to work instead of buying snacks. \"You don't need to avoid your favourite food,\" says Dr Smith. \"You just need to eat a little less of the unhealthy things and a little more of the healthy ones.\"",
+      "Two years later, Dylan feels like a different person. He sleeps well, he hasn't had a cold for over a year, and last month he climbed Fansipan with his friends. His advice to others is simple. \"Don't try to be perfect. Choose one habit, and do it every day. When it feels easy, choose the next one.\"",
     ],
     words: 0,
     tasks: [
@@ -45,9 +45,9 @@ export const B1_04: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "What was Đức's problem two years ago?", options: ["He was seriously ill.", "He lost his job.", "He felt tired all the time."], answer: 2 },
-          { q: "Why did Đức's first plan fail?", options: ["He tried to change too many things at once.", "The gym was too far from his home.", "His doctor told him to stop."], answer: 0 },
-          { q: "What is Dr Hà's main advice?", options: ["Join a gym as soon as possible.", "Change one small habit at a time.", "Stop eating rice and sugar."], answer: 1 },
+          { q: "What was Dylan's problem two years ago?", options: ["He was seriously ill.", "He lost his job.", "He felt tired all the time."], answer: 2 },
+          { q: "Why did Dylan's first plan fail?", options: ["He tried to change too many things at once.", "The gym was too far from his home.", "His doctor told him to stop."], answer: 0 },
+          { q: "What is Dr Smith's main advice?", options: ["Join a gym as soon as possible.", "Change one small habit at a time.", "Stop eating rice and sugar."], answer: 1 },
         ],
       },
       {
@@ -56,11 +56,11 @@ export const B1_04: CourseUnit = {
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
-          { q: "Đức used to drink several cups of coffee a day.", answer: "TRUE" },
-          { q: "Đức's gym was close to his office.", answer: "NOT GIVEN" },
-          { q: "Đức now keeps his phone in the bedroom at night.", answer: "FALSE" },
-          { q: "Dr Hà says that people must go to a gym to be active.", answer: "FALSE" },
-          { q: "Đức now takes fruit to work.", answer: "TRUE" },
+          { q: "Dylan used to drink several cups of coffee a day.", answer: "TRUE" },
+          { q: "Dylan's gym was close to his office.", answer: "NOT GIVEN" },
+          { q: "Dylan now keeps his phone in the bedroom at night.", answer: "FALSE" },
+          { q: "Dr Smith says that people must go to a gym to be active.", answer: "FALSE" },
+          { q: "Dylan now takes fruit to work.", answer: "TRUE" },
         ],
       },
       {
@@ -86,9 +86,9 @@ export const B1_04: CourseUnit = {
         title: "IELTS Reading: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
-          "Two years ago, Đức worked at a computer for [[ten hours|10 hours]] a day.",
-          "Dr Hà says you should keep a new habit for a [[month]] before you add another one.",
-          "Đức bought an old-fashioned [[alarm clock]], so he didn't need his phone in the bedroom.",
+          "Two years ago, Dylan worked at a computer for [[ten hours|10 hours]] a day.",
+          "Dr Smith says you should keep a new habit for a [[month]] before you add another one.",
+          "Dylan bought an old-fashioned [[alarm clock]], so he didn't need his phone in the bedroom.",
           "He now walks the last [[kilometre]] to his office.",
           "He has cut down on [[sugary drinks]].",
         ],
@@ -207,27 +207,27 @@ export const B1_04: CourseUnit = {
 
   listening: {
     title: "Feel Good Friday: staying healthy in exam season",
-    context: "You will hear part of a health podcast for students. The presenter, Josh, reads out listeners' questions, and a doctor, Dr Mai, answers them.",
+    context: "You will hear part of a health podcast for students. The presenter, Josh, reads out listeners' questions, and a doctor, Dr Johnson, answers them.",
     speakers: {
       Josh: "male, Australian, podcast presenter, young and cheerful",
-      "Dr Mai": "female, Vietnamese, school doctor, calm and clear",
+      "Dr Johnson": "female, Vietnamese, school doctor, calm and clear",
     },
     script: [
-      ["Josh", "Hi everyone, and welcome to Feel Good Friday, the health podcast for students. It's exam season, and lots of you have sent us questions about staying healthy while you study. So today I'm joined by Dr Phạm Thu Mai, a doctor who works with secondary schools in Hà Nội. Welcome, Dr Mai."],
-      ["Dr Mai", "Thanks, Josh. It's great to be here."],
-      ["Josh", "Let's start with our first question. It's from Khánh, who's sixteen. He says, \"I never have time for breakfast. Is that a problem?\""],
-      ["Dr Mai", "Well, yes, it can be. Your brain needs energy to concentrate, and that energy comes from food. You don't have to cook a big meal. A banana and a glass of milk, or some bread with an egg, is fine. But you really should eat something before school."],
-      ["Josh", "OK. Next, Linh asks, \"How much water do I need to drink?\""],
-      ["Dr Mai", "Most teenagers ought to drink about six to eight glasses a day, and more when it's hot or after sport. Here's a simple tip: keep a bottle on your desk. If it's in front of you, you'll drink it."],
+      ["Josh", "Hi everyone, and welcome to Feel Good Friday, the health podcast for students. It's exam season, and lots of you have sent us questions about staying healthy while you study. So today I'm joined by Dr Mia Johnson, a doctor who works with secondary schools in Hà Nội. Welcome, Dr Johnson."],
+      ["Dr Johnson", "Thanks, Josh. It's great to be here."],
+      ["Josh", "Let's start with our first question. It's from Kevin, who's sixteen. He says, \"I never have time for breakfast. Is that a problem?\""],
+      ["Dr Johnson", "Well, yes, it can be. Your brain needs energy to concentrate, and that energy comes from food. You don't have to cook a big meal. A banana and a glass of milk, or some bread with an egg, is fine. But you really should eat something before school."],
+      ["Josh", "OK. Next, Lily asks, \"How much water do I need to drink?\""],
+      ["Dr Johnson", "Most teenagers ought to drink about six to eight glasses a day, and more when it's hot or after sport. Here's a simple tip: keep a bottle on your desk. If it's in front of you, you'll drink it."],
       ["Josh", "Good idea. Now, a lot of you asked about sleep. Students often stay up late to study. Is that a good plan?"],
-      ["Dr Mai", "Honestly, no. Teenagers need eight to ten hours of sleep. When you sleep, your brain stores what you've learnt that day. So if you give up sleep to study, you actually remember less."],
+      ["Dr Johnson", "Honestly, no. Teenagers need eight to ten hours of sleep. When you sleep, your brain stores what you've learnt that day. So if you give up sleep to study, you actually remember less."],
       ["Josh", "Wow. So sleep is part of studying!"],
-      ["Dr Mai", "Exactly."],
-      ["Josh", "Last question, from Bảo. \"I have to sit at my desk all day. Do I need to stop playing basketball until my exams finish?\""],
-      ["Dr Mai", "Please don't! Exercise is one of the best ways to reduce stress. You don't need to train for hours. Even thirty minutes a day makes a real difference, and a short walk after dinner helps too."],
-      ["Josh", "Brilliant. Dr Mai, if our listeners remember just one thing, what should it be?"],
-      ["Dr Mai", "Take breaks. Every hour, stand up, move around and rest your eyes for five minutes. Your body isn't a machine."],
-      ["Josh", "Great advice. Thanks so much, Dr Mai, and good luck to everyone with your exams!"],
+      ["Dr Johnson", "Exactly."],
+      ["Josh", "Last question, from Leo. \"I have to sit at my desk all day. Do I need to stop playing basketball until my exams finish?\""],
+      ["Dr Johnson", "Please don't! Exercise is one of the best ways to reduce stress. You don't need to train for hours. Even thirty minutes a day makes a real difference, and a short walk after dinner helps too."],
+      ["Josh", "Brilliant. Dr Johnson, if our listeners remember just one thing, what should it be?"],
+      ["Dr Johnson", "Take breaks. Every hour, stand up, move around and rest your eyes for five minutes. Your body isn't a machine."],
+      ["Josh", "Great advice. Thanks so much, Dr Johnson, and good luck to everyone with your exams!"],
     ],
     tasks: [
       {
@@ -236,8 +236,8 @@ export const B1_04: CourseUnit = {
         instruction: "Listen once. Choose the best answer.",
         items: [
           { q: "Who is the podcast for?", options: ["doctors", "students", "parents"], answer: 1 },
-          { q: "What does Dr Mai say about breakfast?", options: ["You need to cook a big meal.", "It is better to eat after school.", "A small, simple breakfast is fine."], answer: 2 },
-          { q: "Why does Dr Mai say students should not give up sleep?", options: ["The brain stores what you learn while you sleep.", "Teachers check how much students sleep.", "Sleep helps you grow taller."], answer: 0 },
+          { q: "What does Dr Johnson say about breakfast?", options: ["You need to cook a big meal.", "It is better to eat after school.", "A small, simple breakfast is fine."], answer: 2 },
+          { q: "Why does Dr Johnson say students should not give up sleep?", options: ["The brain stores what you learn while you sleep.", "Teachers check how much students sleep.", "Sleep helps you grow taller."], answer: 0 },
         ],
       },
       {
@@ -245,7 +245,7 @@ export const B1_04: CourseUnit = {
         title: "IELTS Listening: Note completion",
         instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
-          "Dr Mai works with [[secondary]] schools in Hà Nội.",
+          "Dr Johnson works with [[secondary]] schools in Hà Nội.",
           "Breakfast idea: a banana and a glass of [[milk]]",
           "Water tip: keep a [[bottle]] on your desk",
           "Sleep: teenagers need [[8|eight]] to ten hours",
@@ -328,7 +328,7 @@ export const B1_04: CourseUnit = {
         label: "Writing 1 · Email giving advice",
         task: 2,
         prompt:
-          "You have received this message from your cousin Nam: \"I'm starting university next month and I'm a bit worried. I want to stay healthy, but I'll be very busy. What should I do?\" Write an email to Nam. In your email, respond to his news, give him two or three pieces of advice, and offer to help.",
+          "You have received this message from your cousin Nick: \"I'm starting university next month and I'm a bit worried. I want to stay healthy, but I'll be very busy. What should I do?\" Write an email to Nick. In your email, respond to his news, give him two or three pieces of advice, and offer to help.",
         target: "100–150 words",
         plan: [
           { role: "Opening", idea: "Respond to his news", develop: ["Congratulations on …", "Lots of new students feel the same."] },
@@ -337,7 +337,7 @@ export const B1_04: CourseUnit = {
           { role: "Offer and close", idea: "Offer help; sign off", develop: ["If you like, I can …", "Take care,"] },
         ],
         model:
-          "Hi Nam,\n\nCongratulations on your place at university! I know you're worried, but don't be. Lots of new students feel the same.\n\nHere's my advice. First, you should try to sleep at least seven hours a night. You'll have a lot of work, but you remember much more when you're not tired. Second, you don't have to join an expensive gym to keep fit. Most universities have free sports clubs, so you ought to sign up for one in your first week. You'll make new friends there too. Finally, you need to eat properly. Instant noodles are cheap, but you shouldn't eat them every day!\n\nIf you like, I can come to your flat on your first weekend and show you some easy, healthy recipes.\n\nTake care,\nHương",
+          "Hi Nick,\n\nCongratulations on your place at university! I know you're worried, but don't be. Lots of new students feel the same.\n\nHere's my advice. First, you should try to sleep at least seven hours a night. You'll have a lot of work, but you remember much more when you're not tired. Second, you don't have to join an expensive gym to keep fit. Most universities have free sports clubs, so you ought to sign up for one in your first week. You'll make new friends there too. Finally, you need to eat properly. Instant noodles are cheap, but you shouldn't eat them every day!\n\nIf you like, I can come to your flat on your first weekend and show you some easy, healthy recipes.\n\nTake care,\nHolly",
         trap: "advice is uncountable: write \"some advice\" or \"two pieces of advice\", not \"two advices\".",
       },
       {

@@ -29,10 +29,10 @@ export const B1_08: CourseUnit = {
 
   reading: {
     title: "Three slow days in Quy Nhơn",
-    lead: "Travel blogger Ngọc Anh was tired of crowded holiday towns. This summer, she took the night train south to a city that many travellers still miss.",
+    lead: "Travel blogger Natalie was tired of crowded holiday towns. This summer, she took the night train south to a city that many travellers still miss.",
     paras: [
       "Everyone I know has been to Đà Nẵng or Nha Trang, so this summer I wanted a beach town that wasn't full of tour groups. A friend who grew up nearby told me about Quy Nhơn, a quiet coastal city in central Vietnam. I took the night train from Hà Nội, and the next afternoon I was sitting by the sea with a glass of fresh coconut juice.",
-      "I stayed at Sóng Nhỏ, a family guesthouse which is just two streets from the beach. My room cost 350,000 đồng a night, and breakfast was included. The owner, Mrs Lan, is a woman who seems to know everybody in town. On my first evening, she drew me a map of the places that only local people know about.",
+      "I stayed at Sóng Nhỏ, a family guesthouse which is just two streets from the beach. My room cost 350,000 đồng a night, and breakfast was included. The owner, Mrs Thornton, is a woman who seems to know everybody in town. On my first evening, she drew me a map of the places that only local people know about.",
       "On day two, I hired a motorbike and rode north along the coast road. The views were amazing: green hills on one side and bright blue water on the other. My favourite stop was a windy bay where you can walk along the cliffs above the sea. Go early in the morning, because by eleven o'clock the sun is very strong and there is almost no shade.",
       "That afternoon, I took a small boat to a beach which has the clearest water I have ever seen. The trip cost 150,000 đồng, and a boatman whose family has fished here for generations showed us where to swim with the fish. If you go, take your own water and snacks. The few stalls on the beach are expensive.",
       "Quy Nhơn is also a great place for people who love seafood. Every evening, I ate at a street restaurant where you choose your fish, crab or shellfish from a bucket and the cook prepares it in front of you. Dinner for two people was about 300,000 đồng. The grilled scallops with spring onion were the best thing I ate all week.",
@@ -45,8 +45,8 @@ export const B1_08: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Why did Ngọc Anh choose Quy Nhơn?", options: ["She wanted somewhere less crowded.", "It was the cheapest place to fly to.", "Her family lives there."], answer: 0 },
-          { q: "What did Mrs Lan do on the first evening?", options: ["She cooked dinner for the writer.", "She drew a map of local places.", "She took the writer to the beach."], answer: 1 },
+          { q: "Why did Natalie choose Quy Nhơn?", options: ["She wanted somewhere less crowded.", "It was the cheapest place to fly to.", "Her family lives there."], answer: 0 },
+          { q: "What did Mrs Thornton do on the first evening?", options: ["She cooked dinner for the writer.", "She drew a map of local places.", "She took the writer to the beach."], answer: 1 },
           { q: "What is the writer's advice at the end?", options: ["Stay in the new hotels by the beach.", "Visit in winter, when it is quiet.", "Use businesses that local families run."], answer: 2 },
         ],
       },
@@ -206,31 +206,31 @@ export const B1_08: CourseUnit = {
 
   listening: {
     title: "Planning a weekend away",
-    context: "You will hear two friends, Hương and Ben, planning a weekend trip from Hà Nội to Ninh Bình.",
+    context: "You will hear two friends, Holly and Ben, planning a weekend trip from Hà Nội to Ninh Bình.",
     speakers: {
-      "Hương": "female, Vietnamese, office worker in her twenties, organised and cheerful",
+      "Holly": "female, Vietnamese, office worker in her twenties, organised and cheerful",
       Ben: "male, Australian, English teacher in Hà Nội, relaxed",
     },
     script: [
-      ["Hương", "So, Ben, are we still going away next weekend?"],
+      ["Holly", "So, Ben, are we still going away next weekend?"],
       ["Ben", "Definitely. I really need to get out of the city. Where were you thinking?"],
-      ["Hương", "What about Ninh Bình? It's only about two hours by bus, and there's lots to do."],
+      ["Holly", "What about Ninh Bình? It's only about two hours by bus, and there's lots to do."],
       ["Ben", "Sounds good. But isn't it really crowded at weekends?"],
-      ["Hương", "Some parts are. The boat trips get busy, especially in the afternoon. So I think we should take the first boat on Saturday, at seven o'clock."],
+      ["Holly", "Some parts are. The boat trips get busy, especially in the afternoon. So I think we should take the first boat on Saturday, at seven o'clock."],
       ["Ben", "Seven? That's early!"],
-      ["Hương", "I know, but the river's beautiful in the morning, and it's cooler. Trust me."],
+      ["Holly", "I know, but the river's beautiful in the morning, and it's cooler. Trust me."],
       ["Ben", "OK, OK. And where are we going to stay?"],
-      ["Hương", "I found a homestay that has free bikes for guests. It's run by a family who also grows rice, so the rooms look out over the fields. It's four hundred thousand a night for a room with two beds."],
+      ["Holly", "I found a homestay that has free bikes for guests. It's run by a family who also grows rice, so the rooms look out over the fields. It's four hundred thousand a night for a room with two beds."],
       ["Ben", "That's not bad at all. Should we book it now?"],
-      ["Hương", "Yeah, I'll do it tonight. They've only got three rooms."],
+      ["Holly", "Yeah, I'll do it tonight. They've only got three rooms."],
       ["Ben", "And what about sightseeing? I don't want to spend the whole weekend in a boat."],
-      ["Hương", "Ha! No. On Saturday afternoon, we could cycle to a cave which my cousin told me about. It isn't in the guidebooks, so it's really quiet."],
+      ["Holly", "Ha! No. On Saturday afternoon, we could cycle to a cave which my cousin told me about. It isn't in the guidebooks, so it's really quiet."],
       ["Ben", "Perfect. Is there a viewpoint somewhere? I'd love to take some photos."],
-      ["Hương", "There's a hill with about five hundred steps. From the top, you can see the whole valley."],
+      ["Holly", "There's a hill with about five hundred steps. From the top, you can see the whole valley."],
       ["Ben", "Five hundred steps! I'd better start training."],
-      ["Hương", "You'll be fine. Oh, and we have to try the goat. It's the dish that Ninh Bình is famous for."],
+      ["Holly", "You'll be fine. Oh, and we have to try the goat. It's the dish that Ninh Bình is famous for."],
       ["Ben", "Goat? Hmm, I'll try anything once. So, how are we getting there?"],
-      ["Hương", "There's a bus at half past five on Friday evening. We can go straight after work and sleep at the homestay."],
+      ["Holly", "There's a bus at half past five on Friday evening. We can go straight after work and sleep at the homestay."],
       ["Ben", "Great. Then we'll be ready for that seven o'clock boat."],
     ],
     tasks: [
@@ -239,7 +239,7 @@ export const B1_08: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why does Hương want to take the first boat?", options: ["It is cheaper.", "It is quieter and cooler.", "The later boats are full."], answer: 1 },
+          { q: "Why does Holly want to take the first boat?", options: ["It is cheaper.", "It is quieter and cooler.", "The later boats are full."], answer: 1 },
           { q: "Why is the cave a good place to visit?", options: ["It isn't in the guidebooks, so it's quiet.", "Ben has seen photos of it.", "It is next to the homestay."], answer: 0 },
           { q: "When will they travel to Ninh Bình?", options: ["early on Saturday morning", "on Sunday", "on Friday after work"], answer: 2 },
         ],
@@ -338,7 +338,7 @@ export const B1_08: CourseUnit = {
         label: "Writing 1 · Email",
         task: 2,
         prompt:
-          "You and your friend Khánh want to take a two-day trip together in the next school holiday. Write an email to Khánh. In your email, suggest a place to go, say how you will get there and where you will stay, and describe two things you can do there.",
+          "You and your friend Kevin want to take a two-day trip together in the next school holiday. Write an email to Kevin. In your email, suggest a place to go, say how you will get there and where you will stay, and describe two things you can do there.",
         target: "100–130 words",
         plan: [
           { role: "Opening", idea: "Suggest the place", develop: ["How about…? It's a … which is…"] },
@@ -347,7 +347,7 @@ export const B1_08: CourseUnit = {
           { role: "Close", idea: "Ask for an answer; sign off", develop: ["What do you think? Let me know by…", "See you,"] },
         ],
         model:
-          "Hi Khánh,\n\nI've got an idea for our trip in June. How about Mai Châu? It's a green valley which is only about three and a half hours from Hà Nội by bus.\n\nWe could take the early bus on Saturday morning. My aunt knows a family who has a homestay in a traditional stilt house, so we could stay there. It's cheap, and dinner is included.\n\nThere are two things I really want to do. First, we can hire bikes and ride through the rice fields to the villages where people make colourful scarves. Second, there's a small market that opens on Sunday morning, so we could buy presents for our families.\n\nWhat do you think? Let me know by Friday.\n\nSee you,\nPhong",
+          "Hi Kevin,\n\nI've got an idea for our trip in June. How about Mai Châu? It's a green valley which is only about three and a half hours from Hà Nội by bus.\n\nWe could take the early bus on Saturday morning. My aunt knows a family who has a homestay in a traditional stilt house, so we could stay there. It's cheap, and dinner is included.\n\nThere are two things I really want to do. First, we can hire bikes and ride through the rice fields to the villages where people make colourful scarves. Second, there's a small market that opens on Sunday morning, so we could buy presents for our families.\n\nWhat do you think? Let me know by Friday.\n\nSee you,\nFinn",
       },
       {
         label: "Writing 2 · IELTS Task 2 (short version)",

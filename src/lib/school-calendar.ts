@@ -6,13 +6,15 @@ import { addDays, fromVn, vnParts } from "@/lib/schedule";
  * cô An's school calendar (Vu, 18 Dec 2026): everything the school has on each day, from the site's own data.
  * Read with the admin's own client (RLS lets the admin read every row); nothing is written here.
  */
-export type Layer = "classes" | "homework" | "fees" | "people" | "content";
+export type Layer = "classes" | "homework" | "fees" | "people" | "marketing" | "research" | "content";
 
 export const LAYERS: { key: Layer; label: string; icon: string; chip: string }[] = [
   { key: "classes", label: "Class sessions", icon: "🧑‍🏫", chip: "border-lime-700 bg-lime-100" },
   { key: "homework", label: "Homework and tests due", icon: "📝", chip: "border-ink-2 bg-lilac-100" },
   { key: "fees", label: "Fees due", icon: "💵", chip: "border-rose-500 bg-rose-100" },
   { key: "people", label: "Trial requests and level checks", icon: "👋", chip: "border-sky-700 bg-sky-100" },
+  { key: "marketing", label: "Marketing tasks", icon: "📣", chip: "border-tang-600 bg-tang-100" },
+  { key: "research", label: "Research and scholarships", icon: "🎓", chip: "border-ink bg-butter-300" },
   { key: "content", label: "News Lessons and posts", icon: "📰", chip: "border-brand-600 bg-brand-100" },
 ];
 
@@ -198,5 +200,7 @@ export const EVENT_STYLE: Record<SchoolEvent["layer"], string> = {
   homework: "border-ink-2 bg-lilac-100",
   fees: "border-rose-500 bg-rose-100",
   people: "border-sky-700 bg-sky-100",
+  marketing: "border-tang-600 bg-tang-100",
+  research: "border-ink bg-butter-300",
 };
-export const EVENT_ICON: Record<SchoolEvent["layer"], string> = { classes: "🧑‍🏫", homework: "📝", fees: "💵", people: "👋" };
+export const EVENT_ICON: Record<SchoolEvent["layer"], string> = { classes: "🧑‍🏫", homework: "📝", fees: "💵", people: "👋", marketing: "📣", research: "🎓" };

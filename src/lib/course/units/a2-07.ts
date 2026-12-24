@@ -33,7 +33,7 @@ export const A2_07: CourseUnit = {
     paras: [
       "Last month, we did a survey about technology in our class. We asked thirty students ten questions about their phones, computers and apps. Here are the most interesting results.",
       "Everybody in our class has got a smartphone, and most students use it for more than three hours a day. Twenty-six students have used a smartwatch, but only four have got one at home. Eight students have never had their own laptop. They use the computers in the school library or a family computer.",
-      "Our next question was \"Have you ever learnt something new from a video app?\" Twenty-eight students said yes. Minh has learnt to play the guitar from online videos, and Thảo has taught herself to bake bread. Ngọc Anh has never paid for an app, but she has downloaded more than fifty free ones!",
+      "Our next question was \"Have you ever learnt something new from a video app?\" Twenty-eight students said yes. Max has learnt to play the guitar from online videos, and Sarah has taught herself to bake bread. Natalie has never paid for an app, but she has downloaded more than fifty free ones!",
       "Some answers surprised us. Five students have never sent an email, because they always use chat apps. Our teacher was very surprised. \"I've sent thousands of emails!\" she laughed. Almost half of the class have lost a phone at least once, and two students have dropped their phones in a lake! Only three students have ever turned off their phone for a whole day.",
       "So what have we learnt? Gadgets are a big part of our lives, and they help us learn new things. But maybe we should all try one day without our phones. Has anyone in your class ever done that?",
     ],
@@ -46,7 +46,7 @@ export const A2_07: CourseUnit = {
         items: [
           { q: "How many students answered the survey?", options: ["ten", "thirty", "twenty-six"], answer: 1 },
           { q: "How do the eight students without a laptop use a computer?", options: ["the computers in the school library or a family computer", "at their friends' houses", "at an internet café"], answer: 0 },
-          { q: "What has Thảo learnt from online videos?", options: ["to play the guitar", "to make an app", "to bake bread"], answer: 2 },
+          { q: "What has Sarah learnt from online videos?", options: ["to play the guitar", "to make an app", "to bake bread"], answer: 2 },
           { q: "Why have five students never sent an email?", options: ["They haven't got a computer.", "They always use chat apps.", "Their teacher doesn't let them."], answer: 1 },
         ],
       },
@@ -57,7 +57,7 @@ export const A2_07: CourseUnit = {
         items: [
           { q: "Every student in the class has got a smartphone.", answer: "TRUE" },
           { q: "Twenty-six students have got a smartwatch at home.", answer: "FALSE" },
-          { q: "Ngọc Anh has paid for a lot of apps.", answer: "FALSE" },
+          { q: "Natalie has paid for a lot of apps.", answer: "FALSE" },
           { q: "The class teacher has sent a lot of emails.", answer: "TRUE" },
           { q: "Most students have turned off their phone for a whole day.", answer: "FALSE" },
         ],
@@ -68,8 +68,8 @@ export const A2_07: CourseUnit = {
         instruction: "Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the report for each answer.",
         items: [
           "Most students use their phone for more than [[three hours|3 hours]] a day.",
-          "Minh has learnt to play the [[guitar]] from online videos.",
-          "Ngọc Anh has downloaded more than [[fifty|50]] free apps.",
+          "Max has learnt to play the [[guitar]] from online videos.",
+          "Natalie has downloaded more than [[fifty|50]] free apps.",
           "Two students have dropped their phones in a [[lake]].",
         ],
       },
@@ -109,7 +109,7 @@ export const A2_07: CourseUnit = {
 
   grammar: {
     title: "Present perfect with ever and never",
-    notice: "Find these sentences in the report. Which word comes after have or has? Do we know WHEN these things happened? Twenty-six students have used a smartwatch. / Ngọc Anh has never paid for an app. / Have you ever learnt something new from a video app?",
+    notice: "Find these sentences in the report. Which word comes after have or has? Do we know WHEN these things happened? Twenty-six students have used a smartwatch. / Natalie has never paid for an app. / Have you ever learnt something new from a video app?",
     rules: [
       ["have / has + past participle", "Twenty-six students have used a smartwatch.", "An experience at some time in your life up to now. We don't say when."],
       ["Have you ever + past participle?", "Have you ever learnt something new from a video app?", "ever = at any time in your life. We use it in questions."],
@@ -186,29 +186,29 @@ export const A2_07: CourseUnit = {
 
   listening: {
     title: "A survey about gadgets",
-    context: "You will hear Bảo, a student, asking his neighbour Mr Ward questions for a school survey. Mr Ward is from Australia and lives in Hà Nội.",
+    context: "You will hear Leo, a student, asking his neighbour Mr Ward questions for a school survey. Mr Ward is from Australia and lives in Hà Nội.",
     speakers: {
-      "Bảo": "male, Vietnamese, teenager, polite",
+      "Leo": "male, Vietnamese, teenager, polite",
       "Mr Ward": "male, Australian, in his sixties, cheerful",
     },
     script: [
-      ["Bảo", "Excuse me, Mr Ward. Have you got five minutes? I'm doing a survey about gadgets for my school project."],
-      ["Mr Ward", "Of course, Bảo. Go ahead."],
-      ["Bảo", "First question. How many gadgets have you got?"],
+      ["Leo", "Excuse me, Mr Ward. Have you got five minutes? I'm doing a survey about gadgets for my school project."],
+      ["Mr Ward", "Of course, Leo. Go ahead."],
+      ["Leo", "First question. How many gadgets have you got?"],
       ["Mr Ward", "Let me think. A phone, a laptop, an e-reader and a camera. So, four."],
-      ["Bảo", "Have you ever used a smartwatch?"],
+      ["Leo", "Have you ever used a smartwatch?"],
       ["Mr Ward", "No, I haven't. I've never wanted one. I've got a normal watch. It was my father's."],
-      ["Bảo", "OK. Have you ever bought anything online?"],
+      ["Leo", "OK. Have you ever bought anything online?"],
       ["Mr Ward", "Yes, I have. I've bought lots of books. Last week, I ordered a new phone charger, and it came the next day."],
-      ["Bảo", "Have you ever made a video call?"],
+      ["Leo", "Have you ever made a video call?"],
       ["Mr Ward", "Oh, yes. My daughter lives in Melbourne, so we have a video call every Sunday. My grandson's only two, but he's learnt to wave at the screen!"],
-      ["Bảo", "That's lovely. Next question: have you ever lost a phone?"],
+      ["Leo", "That's lovely. Next question: have you ever lost a phone?"],
       ["Mr Ward", "Yes, twice! The first time, I left it in a taxi. The second time, I found it in the fridge!"],
-      ["Bảo", "In the fridge?"],
+      ["Leo", "In the fridge?"],
       ["Mr Ward", "I know! I was making breakfast, and I put it down next to the milk."],
-      ["Bảo", "Last question. Which gadget can't you live without?"],
+      ["Leo", "Last question. Which gadget can't you live without?"],
       ["Mr Ward", "My camera. I've taken photos in almost every province in Vietnam. I've never been to Cao Bằng, but I'm going there in March."],
-      ["Bảo", "Thank you, Mr Ward!"],
+      ["Leo", "Thank you, Mr Ward!"],
     ],
     tasks: [
       {
@@ -216,7 +216,7 @@ export const A2_07: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why is Bảo asking Mr Ward questions?", options: ["for a school project", "for a newspaper", "for a phone shop"], answer: 0 },
+          { q: "Why is Leo asking Mr Ward questions?", options: ["for a school project", "for a newspaper", "for a phone shop"], answer: 0 },
           { q: "Why hasn't Mr Ward got a smartwatch?", options: ["It is too expensive.", "He has never wanted one.", "His old one broke."], answer: 1 },
           { q: "Which gadget is the most important to Mr Ward?", options: ["his phone", "his laptop", "his camera"], answer: 2 },
         ],
@@ -265,7 +265,7 @@ export const A2_07: CourseUnit = {
           { q: "It's my brother's tablet.", options: ["is", "has"], answer: 0 },
           { q: "She's downloaded a new game.", options: ["is", "has"], answer: 1 },
           { q: "He's learning to code.", options: ["is", "has"], answer: 0 },
-          { q: "Thảo's taught herself to bake bread.", options: ["is", "has"], answer: 1 },
+          { q: "Sarah's taught herself to bake bread.", options: ["is", "has"], answer: 1 },
         ],
       },
     ],
@@ -319,7 +319,7 @@ export const A2_07: CourseUnit = {
           { role: "Advice", idea: "Tell Sam what to do; sign off", develop: ["My advice is: …", "Write soon,"] },
         ],
         model:
-          "Hi Sam,\n\nThanks for your email. Yes, I've used a smartwatch, and I love it. My parents gave me one last year. I've used it to count my steps, and I've never missed a message from my mum! But the battery is not very good. I have to charge it every night.\n\nMy advice is: don't buy the most expensive one. A cheap smartwatch is fine for a student.\n\nWrite soon,\nHoàng",
+          "Hi Sam,\n\nThanks for your email. Yes, I've used a smartwatch, and I love it. My parents gave me one last year. I've used it to count my steps, and I've never missed a message from my mum! But the battery is not very good. I have to charge it every night.\n\nMy advice is: don't buy the most expensive one. A cheap smartwatch is fine for a student.\n\nWrite soon,\nOscar",
         trap: "When you say when something happened (last year, in 2023), use the past simple: \"My parents gave me one last year\", not \"My parents have given me one last year\".",
       },
       {
@@ -344,7 +344,7 @@ export const A2_07: CourseUnit = {
     grammar: [
       ["have / has + past participle", "Twenty-six students have used a smartwatch", "an experience; we don't say when"],
       ["Have you ever …?", "Have you ever learnt something new from a video app?", "ask about experiences in someone's life"],
-      ["never + past participle", "Ngọc Anh has never paid for an app", "not at any time in your life"],
+      ["never + past participle", "Natalie has never paid for an app", "not at any time in your life"],
       ["past simple for the details", "Last week, I ordered a new phone charger", "say WHEN with the past simple"],
     ],
     vocab: [

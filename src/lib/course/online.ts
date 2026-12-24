@@ -82,6 +82,7 @@ export function audioSrc(code: string): string | null {
 
 // ---------- unit -> lesson body ----------
 
+const L = "ABCDEFGHIJ";
 const ROMAN = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii"];
 const one = (s: string) => s.replace(/\s*\n+\s*/g, " ").trim();
 const cell = (s: string) => one(s).replace(/\|/g, "/");
@@ -104,6 +105,12 @@ function exercise(ex: Exercise, n: number, start?: number): string[] {
         head,
         bullets(ex.headings.map((h, i) => `**${ROMAN[i] ?? i + 1}** ${h}`)),
         ...ex.items.map((it) => [`? ${/^paragraph /i.test(it.para) ? it.para : `Paragraph ${it.para}`}`, ...ex.headings.map((h, i) => `(${i === it.answer ? "x" : " "}) ${ROMAN[i] ?? i + 1}. ${one(h)}`)].join("\n")),
+      ];
+    case "match":
+      return [
+        head,
+        bullets(ex.options.map((o, i) => `**${L[i]}** ${o}`)),
+        ...ex.items.map((it) => [`? ${one(it.q)}`, ...ex.options.map((o, i) => `(${i === it.answer ? "x" : " "}) ${L[i]}. ${one(o)}`)].join("\n")),
       ];
     case "gaps":
       return [head, ex.items.map((s) => `_ ${one(s)}`).join("\n")];

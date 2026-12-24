@@ -33,8 +33,8 @@ export const I5_00: CourseUnit = {
     lead: "Can adults pick up grammar simply by using a language, or do they need to study it? A long debate, and one recent study, suggest an answer.",
     paras: [
       "Ask any fluent speaker of English to explain why we say a university but an hour, and most will struggle. They know the rule perfectly well, because they never break it, yet they cannot put it into words. Linguists call this implicit knowledge: the kind of understanding that guides what we say and write without our noticing it. Explicit knowledge, by contrast, is knowledge we can state, such as the rule that an comes before a vowel sound. For more than half a century, language teachers have argued about which of the two matters more, and the debate is far from over.",
-      "Children acquire the grammar of their first language without lessons. By the age of five, most can form questions, use past tenses and join ideas with words like because and when. This remarkable achievement led some researchers in the 1970s and 1980s to claim that adults could learn a second language in the same way, simply by meeting large amounts of language they could understand. In classrooms influenced by this idea, grammar explanations almost disappeared. Teachers concentrated on meaning, and errors were rarely corrected.",
-      "The results were mixed. Learners in these classrooms often became confident and fluent speakers, but many of them continued to make the same basic errors for years. Studies of immersion programmes in Canada, where English-speaking children were taught almost entirely in French, found that after six or seven years the students understood French very well but still made frequent mistakes with verb endings and grammatical gender. Meaning alone, it seemed, was not enough to make learners notice every form.",
+      "Children acquire the grammar of their first language without lessons. By the age of five, most can form questions, use past tenses and join ideas with words like because and when. This remarkable achievement led some researchers in the 1970s and 1980s to claim that adults could learn a second language in the same way, simply by meeting large amounts of language they could understand. In classrooms influenced by this idea, grammar explanations almost disappeared. Teachers concentrated on meaning, and errors were rarely corrected. After all, parents seldom explain grammar to their children, and young children ignore most of the corrections they do receive.",
+      "The results were mixed. Learners in these classrooms often became confident and fluent speakers, but many of them continued to make the same basic errors for years. Studies of immersion programmes in Canada, where English-speaking children were taught almost entirely in French, found that after six or seven years the students understood French very well but still made frequent mistakes with verb endings and grammatical gender. They could follow lessons in history and science with ease and spoke without hesitation, yet their written French often looked like the work of much younger learners. Meaning alone, it seemed, was not enough to make learners notice every form.",
       "Since then, a more balanced view has become common. Most researchers now agree that adults benefit when their attention is drawn to grammar, as long as the explanation is connected to real communication. A short explanation of a form, followed by practice in which learners must use it to express their own ideas, appears to help explicit knowledge gradually become automatic. Grammar, in other words, is not an alternative to meaning but a tool for expressing it precisely.",
       "A recent study at a university in Đà Nẵng offers support for this view. Researchers followed 240 students preparing for the Academic IELTS test over one semester. Half of the students attended an extra weekly workshop in which they analysed the structure of sentences from their reading: they identified the noun phrases, marked the main clause and the dependent clauses, and discussed how punctuation separated the ideas. The other half spent the same amount of time reading additional texts. At the end of the semester, both groups had improved, but the workshop group's Writing scores had risen by an average of 0.8 of a band, compared with 0.4 for the reading group. The greatest difference was in Grammatical Range and Accuracy.",
       "Interestingly, the workshop group also improved more in Reading, although the other group had read almost twice as many texts. The researchers believe that analysing long sentences helped students to process difficult passages more quickly, because they could see which part of a sentence carried the main idea. Students in the workshop group reported that they felt less anxious when they met a sentence of forty or fifty words, since they now knew how to break it into parts. Vocabulary scores, on the other hand, were similar in both groups.",
@@ -150,6 +150,7 @@ export const I5_00: CourseUnit = {
     script: [
       ["Carter", "Come in, both of you. So, you wanted to talk about your vocabulary plan for the course?"],
       ["Linh", "Yes. We've both got the Vocabulary book, but honestly, we're not sure where to start. It's quite big."],
+      ["Carter", "Don't worry, almost everyone feels like that at first. Sit down, both of you, and we'll make a plan that you can actually keep to."],
       ["Carter", "It is. The first thing to say is that it isn't meant to be read from cover to cover. Tom, what have you been doing with it so far?"],
       ["Tom", "Well, I started at chapter one and tried to learn every word in order. I got to about page thirty and gave up."],
       ["Carter", "That's very common. A better approach is to read Part A properly, the first four chapters, because they explain how words work: families, collocation, register and paraphrase. After that, you use the topic chapters alongside the course, one chapter a week."],
@@ -173,6 +174,8 @@ export const I5_00: CourseUnit = {
       ["Carter", "Exactly. Grammar and vocabulary work together. Finally, I'd like each of you to keep a list of your own frequent errors, the ones your teacher marks on your essays, and check it before you hand in every piece of writing."],
       ["Linh", "OK. So, Part A first, twenty words a week and ten minutes a day."],
       ["Tom", "And a list of errors. Got it."],
+      ["Carter", "Good. Try it for a month, and then come and tell me how it's going. If something isn't working for you, we can change it. And bring your notebooks next time, so I can see how you're recording the words."],
+      ["Linh", "We will. Thanks, Dr Carter."],
     ],
     tasks: [
       {
@@ -200,7 +203,7 @@ export const I5_00: CourseUnit = {
         ],
       },
     ],
-    pause: 14,
+    pause: 15,
   },
 
   pron: {

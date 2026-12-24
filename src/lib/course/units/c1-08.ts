@@ -44,7 +44,7 @@ export const C1_08: CourseUnit = {
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The text has eight paragraphs, A–H. Choose the correct heading for paragraphs B, D, E and G from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Mixing state and private support",
@@ -63,22 +63,49 @@ export const C1_08: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For questions 1–8, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "The economic benefits of the arts are sometimes overstated.", answer: "YES" },
-          { q: "Private funding has never produced work of real value.", answer: "NO" },
-          { q: "Most large arts institutions would continue to exist without public money.", answer: "YES" },
-          { q: "Matching schemes have been more successful than any other form of funding.", answer: "NOT GIVEN" },
-          { q: "Public funding should be judged mainly by the total amount spent.", answer: "NO" },
-          { q: "Traditional art forms have more artistic value than contemporary art.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer describe performers who earn very little despite long experience?",
+            answer: 0,
+          },
+          {
+            q: "compare the arts with other things that benefit society as a whole?",
+            answer: 1,
+          },
+          {
+            q: "warn that an economic argument can be overstated?",
+            answer: 2,
+          },
+          {
+            q: "object that people who pay for the arts are not those who enjoy them most?",
+            answer: 3,
+          },
+          {
+            q: "suggest that public funding may make artists less willing to take risks?",
+            answer: 4,
+          },
+          {
+            q: "say that private funding has weaknesses similar to those of public funding?",
+            answer: 5,
+          },
+          {
+            q: "describe a scheme in which the state adds money to what organisations raise themselves?",
+            answer: 6,
+          },
+          {
+            q: "give the writer's own view of what is at stake?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Supporters of public funding compare the arts to parks or [[libraries]].",
@@ -198,49 +225,49 @@ export const C1_08: CourseUnit = {
 
   listening: {
     title: "Debate: should the arts pay for themselves?",
-    context: "You will hear part of a public debate. The chair introduces two speakers: David Hart, an economist, and Lê Thu Quyên, who manages a community arts centre in Huế.",
+    context: "You will hear part of a public debate. The chair introduces two speakers: David Hart, an economist, and Rebecca Wilson, who manages a community arts centre in Huế.",
     speakers: {
       Chair: "male, Vietnamese accent, debate chair, neutral and brisk",
       David: "male, British, economist, confident and direct",
-      "Quyên": "female, Vietnamese accent, arts centre manager, warm but firm",
+      "Rebecca": "female, Vietnamese accent, arts centre manager, warm but firm",
     },
     script: [
-      ["Chair", "Good evening, and welcome to tonight's debate. The motion is: this house believes that the arts should pay for themselves. Speaking for the motion is David Hart, an economist who writes about public spending. Speaking against it is Lê Thu Quyên, who manages a community arts centre in Huế. David, the floor is yours."],
+      ["Chair", "Good evening, and welcome to tonight's debate. The motion is: this house believes that the arts should pay for themselves. Speaking for the motion is David Hart, an economist who writes about public spending. Speaking against it is Rebecca Wilson, who manages a community arts centre in Huế. David, the floor is yours."],
       ["David", "Thank you. Let me start by saying what I'm not arguing. I'm not against the arts. I go to concerts, I take my children to museums. What I object to is the idea that everyone should pay for my evening out. Last year, our city spent over four hundred thousand dollars supporting the concert hall, and the average ticket buyer earned nearly twice the local average income. Now, I'd call that a subsidy for the people who need it least."],
-      ["Chair", "Quyên, your response?"],
-      ["Quyên", "Well, David's figures are about the concert hall. But that's not where most arts funding goes, at least not in my experience. Our centre gets a grant that's smaller than his concert hall's lighting budget, and with it we run free music classes for about three hundred children a year. Those children aren't wealthy. Their parents are market traders, motorbike-taxi drivers…"],
+      ["Chair", "Rebecca, your response?"],
+      ["Rebecca", "Well, David's figures are about the concert hall. But that's not where most arts funding goes, at least not in my experience. Our centre gets a grant that's smaller than his concert hall's lighting budget, and with it we run free music classes for about three hundred children a year. Those children aren't wealthy. Their parents are market traders, motorbike-taxi drivers…"],
       ["David", "And I'd happily support that, but through the education budget, where it can be judged like any other school programme. The trouble with arts funding is that it mixes the useful things up with the vanity projects."],
-      ["Quyên", "Vanity projects?"],
+      ["Rebecca", "Vanity projects?"],
       ["David", "Expensive new buildings that look wonderful on opening night and are half empty two years later. The box office tells you very quickly whether people actually want something."],
-      ["Quyên", "The box office tells you whether people want something now. It doesn't tell you what they'll value in fifty years. Almost every traditional art form we're proud of today, water puppetry, ca trù, tuồng, went through periods when hardly anyone would have paid to see it. If the box office had decided, they'd be gone."],
+      ["Rebecca", "The box office tells you whether people want something now. It doesn't tell you what they'll value in fifty years. Almost every traditional art form we're proud of today, water puppetry, ca trù, tuồng, went through periods when hardly anyone would have paid to see it. If the box office had decided, they'd be gone."],
       ["Chair", "David, is that a fair point?"],
       ["David", "It's a fair point about heritage, I'll grant you that. Preserving traditional forms is a bit like preserving old buildings, and I can see a case for public money there. But that's a narrow exception, not a reason to fund everything."],
-      ["Quyên", "I'd say it's not narrow at all. Anything new can become heritage. And private patrons don't fill the gap. In Huế, sponsors queue up to support the big festival, because it's on television. Nobody queues up to support a Tuesday night class for teenagers."],
+      ["Rebecca", "I'd say it's not narrow at all. Anything new can become heritage. And private patrons don't fill the gap. In Huế, sponsors queue up to support the big festival, because it's on television. Nobody queues up to support a Tuesday night class for teenagers."],
       ["Chair", "We're nearly out of time, so a final word from each of you. David?"],
       ["David", "Fund children's music through schools. Protect heritage, by all means. But beyond that, let artists find their audience. If a work is good, people will pay for it. Maybe not at first, but eventually."],
-      ["Quyên", "And I'd say that by the time they're ready to pay, the artist has often given up. Public money doesn't replace the audience. It buys time for an audience to be found."],
+      ["Rebecca", "And I'd say that by the time they're ready to pay, the artist has often given up. Public money doesn't replace the audience. It buys time for an audience to be found."],
       ["Chair", "Thank you both. We'll now move to the vote."],
     ],
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Matching opinions",
-        instruction: "Which speaker expresses each opinion? Choose A (David), B (Quyên) or C (both speakers).",
+        title: "Listening skills: Matching opinions",
+        instruction: "Which speaker expresses each opinion? Choose A (David), B (Rebecca) or C (both speakers).",
         items: [
-          { q: "Music classes for children deserve public money.", options: ["David", "Quyên", "both speakers"], answer: 2 },
-          { q: "Ticket sales show clearly what the public wants.", options: ["David", "Quyên", "both speakers"], answer: 0 },
-          { q: "Sponsors prefer events that bring publicity.", options: ["David", "Quyên", "both speakers"], answer: 1 },
-          { q: "Public money gives artists time to build an audience.", options: ["David", "Quyên", "both speakers"], answer: 1 },
+          { q: "Music classes for children deserve public money.", options: ["David", "Rebecca", "both speakers"], answer: 2 },
+          { q: "Ticket sales show clearly what the public wants.", options: ["David", "Rebecca", "both speakers"], answer: 0 },
+          { q: "Sponsors prefer events that bring publicity.", options: ["David", "Rebecca", "both speakers"], answer: 1 },
+          { q: "Public money gives artists time to build an audience.", options: ["David", "Rebecca", "both speakers"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Sentence completion",
-        instruction: "Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "C1 Advanced Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
           "Last year, the city spent over [[400,000|four hundred thousand]] dollars supporting the concert hall.",
           "The average ticket buyer earned nearly [[twice]] the local average income.",
-          "Quyên's centre runs free music classes for about [[300|three hundred]] children a year.",
+          "Rebecca's centre runs free music classes for about [[300|three hundred]] children a year.",
           "David thinks children's music should be paid for from the [[education budget]].",
           "David calls expensive new buildings that are soon half empty [[vanity projects]].",
           "In Huế, sponsors support the big festival because it is on [[television]].",

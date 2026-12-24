@@ -37,6 +37,8 @@ jobs:
         run: npx jiti scripts/check-ielts-tests.ts
       - name: Reading and Listening marking (answer rules, every key, band tables)
         run: npx jiti scripts/check-ielts-marking.ts
+      - name: Full mock tests (every part exists, none used twice)
+        run: npx jiti scripts/check-ielts-mocks.ts
       - name: Academic IELTS books (every quotation matches its model)
         run: npx jiti scripts/check-academic-books.ts
       - name: Build

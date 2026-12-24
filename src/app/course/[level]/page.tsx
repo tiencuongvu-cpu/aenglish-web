@@ -34,7 +34,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
   // A level's book (web reader + PDF) is listed once all its units are written.
   const hasBook = (!ielts && !exam) || items.every((i) => i.ready);
   const map = courseRoadmap(lv);
-  const examWord = ["B2", "C1", "C2"].includes(lv) || exam ? "Exam" : "IELTS";
+  const examWord = ielts ? "IELTS" : "Exam";
   return (
     <>
       <SiteHeader />

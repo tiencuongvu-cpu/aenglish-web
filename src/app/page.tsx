@@ -505,7 +505,7 @@ export default async function Home() {
                 <p className="eyebrow">Courses</p>
                 <h2 className="section-title mt-3">Ten courses, three clear paths</h2>
                 <p className="mt-4 text-lg text-mute">
-                  <b className="text-ink">Core English</b> takes you through the six CEFR levels from A1 to C2, with lessons set in the UK and Cambridge exam formats from B2. <b className="text-ink">Academic IELTS</b> trains you for the exam in three steps, from Band 5 to Band 9. <b className="text-ink">Grade 10 Entrance English</b> prepares Grade 9 students for the Hà Nội entrance exam. Every course has small online classes with a teacher, a unit online each week and homework for every day.
+                  <b className="text-ink">Core English</b> takes you through the six CEFR levels from A1 to C2, with lessons set in the UK and practice in the Cambridge English exam formats at every level, from A2 Key to C2 Proficiency. <b className="text-ink">Academic IELTS</b> trains you for the exam in three steps, from Band 5 to Band 9. <b className="text-ink">Grade 10 Entrance English</b> prepares Grade 9 students for the Hà Nội entrance exam. Every course has small online classes with a teacher, a unit online each week and homework for every day.
                 </p>
               </div>
               <Link href="/courses" className="btn-soft">Compare all courses →</Link>

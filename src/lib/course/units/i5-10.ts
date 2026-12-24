@@ -31,11 +31,11 @@ export const I5_10: CourseUnit = {
     title: "Who do young readers trust?",
     lead: "Young adults read more news than ever, almost all of it on a small screen. A new survey asks where they find it, whether they believe it and what they do with it.",
     paras: [
-      "For most young people in Vietnam, the day's news no longer arrives on the doorstep or at a fixed hour in the evening. It arrives in their pockets, as a notification, a short video or a friend's post, often before they have got out of bed. To find out how this has changed the way young adults understand the world, a team from the media department of a university in Hà Nội surveyed 1,800 people aged between 18 and 30 last year. The researchers say that the results are both encouraging and worrying.",
+      "For most young people in Ireland, the day's news no longer arrives on the doorstep or at a fixed hour in the evening. It arrives in their pockets, as a notification, a short video or a friend's post, often before they have got out of bed. To find out how this has changed the way young adults understand the world, a team from the media department of a university in Dublin surveyed 1,800 people aged between 18 and 30 last year. The researchers say that the results are both encouraging and worrying.",
       "The first finding will surprise few readers. Eighty-four percent of those surveyed said that their phone was their main source of news, and most of them reported that they found stories through social media or video platforms rather than by visiting news websites directly. Many added that they rarely chose what to read; instead, an app chose for them, based on what they had clicked on before. Only 6% named television as their main source, although many respondents explained that they still watched the evening news with their parents or grandparents. Printed newspapers were chosen by fewer than 2%, almost all of whom worked in jobs where reading the paper was part of the daily routine.",
-      "What surprised the team was the gap between where young people get their news and where they place their trust. When respondents were asked which sources they trusted most, social media came near the bottom of the list. Established news organisations and public broadcasters came top, even among people who rarely used them. \"Young people are not naive,\" says Dr Phạm Minh Châu, who led the study. \"Most of them know that a post in their feed may not be accurate. The problem is that they read it anyway, because it is there.\"",
+      "What surprised the team was the gap between where young people get their news and where they place their trust. When respondents were asked which sources they trusted most, social media came near the bottom of the list. Established news organisations and public broadcasters came top, even among people who rarely used them. \"Young people are not naive,\" says Dr Claire Walsh, who led the study. \"Most of them know that a post in their feed may not be accurate. The problem is that they read it anyway, because it is there.\"",
       "Knowing that a story may be false, however, is not the same as checking it. Only one respondent in four claimed to check a story regularly before sharing it, usually by searching for the same news on another site. More than half admitted that they had shared something which later turned out to be untrue. Asked why, most explained that they had only read the headline, or that they had wanted to warn friends and family as quickly as possible. The researchers point out that speed, not carelessness, is often the main reason: people share because they want to be helpful.",
-      "A third finding concerns people who choose not to follow the news at all. Around a third of respondents said that they sometimes avoided the news deliberately, and the most common reason they gave was that it made them feel anxious or powerless. Dr Châu warns that this should not be dismissed as laziness. \"When every story arrives with an alarm sound and a dramatic headline, it is understandable that some people switch off,\" she argues. She adds that news organisations could keep these readers if they explained solutions as well as problems.",
+      "A third finding concerns people who choose not to follow the news at all. Around a third of respondents said that they sometimes avoided the news deliberately, and the most common reason they gave was that it made them feel anxious or powerless. Dr Walsh warns that this should not be dismissed as laziness. \"When every story arrives with an alarm sound and a dramatic headline, it is understandable that some people switch off,\" she argues. She adds that news organisations could keep these readers if they explained solutions as well as problems.",
       "The study also suggests that the skills needed to judge information can be taught. A small group of respondents had taken part in a pilot course on media literacy at their secondary schools, where they had practised comparing sources, checking the date and author of a story, and spotting edited photos. In a short test that formed part of the survey, this group identified 78% of false headlines correctly, compared with 52% for those who had never received any such teaching. The course lasted only ten weeks, but its effects seemed to have lasted for years. Several of these respondents said that they still asked themselves who had written a story, and why, before they believed it.",
       "The researchers admit that their survey has limits. It relied on what people said about their own habits, and people tend to describe themselves as more careful than they really are. Nevertheless, the team believes that the findings send a clear message. Responsibility for the quality of news, they argue, is shared: platforms should make it easier to see where a story comes from, news organisations should earn trust by correcting their mistakes openly, and readers should pause for a few seconds before they press \"share\". The team plans to repeat the survey every two years to see whether these habits change.",
     ],
@@ -47,13 +47,13 @@ export const I5_10: CourseUnit = {
         instruction:
           "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this. In a passage about a survey, watch the small words that change the meaning: most, some, only, all, never. A statement with all or most is FALSE if the passage says some or only a quarter, and NOT GIVEN if the passage does not mention that group at all.",
         items: [
-          { q: "The survey included young people from several different cities in Vietnam.", answer: "NOT GIVEN" },
+          { q: "The survey included young people from several different cities in Ireland.", answer: "NOT GIVEN" },
           { q: "Most respondents said that they usually went directly to news websites.", answer: "FALSE" },
           { q: "Very few respondents named printed newspapers as their main source of news.", answer: "TRUE" },
           { q: "Respondents trusted established news organisations more than social media.", answer: "TRUE" },
-          { q: "Dr Châu thinks that most young people believe everything they read on social media.", answer: "FALSE" },
+          { q: "Dr Walsh thinks that most young people believe everything they read on social media.", answer: "FALSE" },
           { q: "Most people who had shared a false story said that they had done it to deceive others.", answer: "FALSE" },
-          { q: "The media literacy course is now taught in every secondary school in Hà Nội.", answer: "NOT GIVEN" },
+          { q: "The media literacy course is now taught in every secondary school in Dublin.", answer: "NOT GIVEN" },
         ],
       },
       {
@@ -135,7 +135,7 @@ export const I5_10: CourseUnit = {
   grammar: {
     title: "That-clauses and reporting verbs",
     notice:
-      "Find these sentences in the passage. Underline the reporting verb in each one. Which verbs are followed by that, which by to + verb, and which tell us the writer's attitude? The researchers point out that speed, not carelessness, is often the main reason. / Only one respondent in four claimed to check a story regularly before sharing it. / More than half admitted that they had shared something which later turned out to be untrue. / Dr Châu warns that this should not be dismissed as laziness.",
+      "Find these sentences in the passage. Underline the reporting verb in each one. Which verbs are followed by that, which by to + verb, and which tell us the writer's attitude? The researchers point out that speed, not carelessness, is often the main reason. / Only one respondent in four claimed to check a story regularly before sharing it. / More than half admitted that they had shared something which later turned out to be untrue. / Dr Walsh warns that this should not be dismissed as laziness.",
     rules: [
       ["reporting verb + that-clause: say, claim, argue, admit, warn, point out, find, suggest", "The researchers point out that speed, not carelessness, is often the main reason.", "Report what someone says or thinks. The verb shows attitude: claim (it may not be true), admit (something negative), argue (an opinion with reasons), point out (a fact the reader may not know). In Task 2, this lets you present other people's views fairly."],
       ["verb + person + that: tell, warn, remind, assure", "Nearly everyone told us that they get their news from social media.", "tell, warn and remind need a person after them: She told us that … But say and explain do not: She said that … / She explained to us that …"],
@@ -146,7 +146,7 @@ export const I5_10: CourseUnit = {
     vn: "Tiếng Việt nói \"nói với tôi rằng\" và \"gợi ý ai làm gì\", nên người học hay viết \"She said me that …\" và \"The teacher suggested us to read …\". Đúng là: \"She told me that …\" hoặc \"She said that …\"; \"The teacher suggested that we (should) read …\" hoặc \"The teacher suggested reading …\". Với explain, phải có to: \"explain to me that …\".",
     trap: [
       { wrong: "The study suggests young people to check their sources.", right: "The study suggests that young people (should) check their sources.", why: "suggest is never followed by person + to-infinitive. Use suggest that + clause, or suggest + -ing." },
-      { wrong: "Dr Châu said us that the results were worrying.", right: "Dr Châu told us that the results were worrying. (or: Dr Châu said that the results were worrying.)", why: "tell needs a person after it; say does not take a person directly." },
+      { wrong: "Dr Walsh said us that the results were worrying.", right: "Dr Walsh told us that the results were worrying. (or: Dr Walsh said that the results were worrying.)", why: "tell needs a person after it; say does not take a person directly." },
       { wrong: "The researchers explained us the results.", right: "The researchers explained the results to us.", why: "explain + thing + to + person, or explain to + person + that-clause." },
     ],
     practice: [
@@ -156,7 +156,7 @@ export const I5_10: CourseUnit = {
         instruction: "Choose the best answer.",
         items: [
           { q: "The researchers ___ that most respondents used their phones for news.", options: ["told", "said", "explained us"], answer: 1 },
-          { q: "Dr Châu ___ the journalists that the survey had some limits.", options: ["said", "told", "explained"], answer: 1 },
+          { q: "Dr Walsh ___ the journalists that the survey had some limits.", options: ["said", "told", "explained"], answer: 1 },
           { q: "More than half of the respondents admitted ___ a false story.", options: ["to share", "share", "sharing"], answer: 2 },
           { q: "The team suggested ___ media literacy lessons in every school.", options: ["introducing", "to introduce", "introduce"], answer: 0 },
           { q: "___ is often claimed that young people ignore the news.", options: ["There", "It", "This"], answer: 1 },
@@ -168,7 +168,7 @@ export const I5_10: CourseUnit = {
         title: "B. Reporting verbs in sentences",
         instruction: "Complete each sentence with the correct form of the verb in brackets. Add to if it is needed.",
         items: [
-          "Dr Châu [[told]] the journalists that the survey had some limits. (tell)",
+          "Dr Walsh [[told]] the journalists that the survey had some limits. (tell)",
           "More than half of the respondents admitted [[sharing|having shared]] a story that was untrue. (share)",
           "Only a quarter claimed [[to check]] stories before sharing them. (check)",
           "The researchers suggested [[introducing]] media literacy lessons in every school. (introduce)",

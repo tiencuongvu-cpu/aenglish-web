@@ -34,8 +34,8 @@ export const I8_06: CourseUnit = {
       "Rarely has a single idea in psychology travelled as far beyond the laboratory as the notion that self-control is the key to a successful life. Parenting books, school curricula and corporate training programmes have all, at one time or another, been built around it. The appeal is easy to understand. If outcomes in education, health and work depend largely on a stable trait of character, then improving lives becomes a matter of cultivating that trait, ideally early. It is an optimistic message, and an individualistic one. What it tends to leave out, a growing number of researchers argue, is everything about the circumstances in which people are asked to exercise self-control in the first place.",
       "Much of the idea's authority comes from a study begun in 1981 by Professor Elsa Varga, who gave several hundred eleven-year-olds a geometric puzzle that, unknown to them, could not be solved. What she measured was not whether they succeeded but how long they persisted before asking to stop. Some gave up within two minutes; others were still working when the session ended after twenty. When Varga's team traced the same participants fifteen years later, those who had persisted longest had, on average, completed more years of education and reported fewer periods of unemployment. So neat was the pattern that it was soon presented, in popular accounts if not in Varga's own papers, as proof that perseverance is a trait that shapes an entire life.",
       "Varga herself was considerably more cautious. In a later interview she pointed out that the correlation, though reliable, was modest, and that persistence on the puzzle explained only a small share of the variation in adult outcomes. More importantly, it was never clear what the puzzle had actually measured. A child who stopped early might lack perseverance; equally, the child might have concluded, quite sensibly, that the task was not worth the effort. It is this second possibility that has since attracted the most attention. Only when researchers began to ask why children stopped, rather than merely when, did the limitations of the original interpretation become clear.",
-      "In 2019, a team led by Dr Phạm Minh Châu repeated the task with 1,200 children in four countries, with one alteration. Shortly before the puzzle, each child was promised a set of coloured pens by an adult. For half the children, the adult returned with the pens as promised; for the other half, the adult came back empty-handed and apologised. Children who had just experienced an unreliable adult gave up on the puzzle, on average, eight minutes earlier than the others. How long a child persisted, in other words, depended in large part on whether effort had recently seemed likely to pay off. Châu is careful not to dismiss character altogether. Her point is that a single measurement cannot separate a stable disposition from a reasonable response to circumstances.",
-      "The implications become sharper when family background is taken into account. When Châu's team controlled for household income and parents' education, the link between persistence and later outcomes weakened considerably, though it did not disappear. Children growing up in unpredictable conditions, where promises are often broken and resources may vanish overnight, have good reason to take what is available now rather than wait for a reward that may never come. Seen in this light, what looks like a propensity to give up may be a perfectly rational adaptation. It is not the children who are deficient, Châu argues, but the assumption that the laboratory is a neutral setting.",
+      "In 2019, a team led by Dr Hannah Brooks repeated the task with 1,200 children in four countries, with one alteration. Shortly before the puzzle, each child was promised a set of coloured pens by an adult. For half the children, the adult returned with the pens as promised; for the other half, the adult came back empty-handed and apologised. Children who had just experienced an unreliable adult gave up on the puzzle, on average, eight minutes earlier than the others. How long a child persisted, in other words, depended in large part on whether effort had recently seemed likely to pay off. Brooks is careful not to dismiss character altogether. Her point is that a single measurement cannot separate a stable disposition from a reasonable response to circumstances.",
+      "The implications become sharper when family background is taken into account. When Brooks's team controlled for household income and parents' education, the link between persistence and later outcomes weakened considerably, though it did not disappear. Children growing up in unpredictable conditions, where promises are often broken and resources may vanish overnight, have good reason to take what is available now rather than wait for a reward that may never come. Seen in this light, what looks like a propensity to give up may be a perfectly rational adaptation. It is not the children who are deficient, Brooks argues, but the assumption that the laboratory is a neutral setting.",
       "A related debate concerns the nature of willpower itself. For some years it was widely believed that self-control drew on a limited reserve that could be used up, like the strength of a muscle after heavy exercise. Professor Daniel Okafor, who has spent a decade attempting to reproduce the experiments on which this view was based, is unconvinced. In his laboratory, people who had first resisted a tempting snack performed no worse on a subsequent test of concentration than those who had not. Okafor does not deny that people tire, but he suspects that what declines is motivation rather than capacity. Tell participants that their continued effort will be rewarded, he notes, and the supposed exhaustion largely disappears.",
       "If self-control is less a fixed quantity than a response to context, the practical conclusions change. People who appear to have exceptional self-discipline, several studies now suggest, are not necessarily better at resisting temptation; they are better at arranging their lives so that temptation rarely arises. They keep their phones in another room while working, avoid shopping when they are hungry and have their savings transferred automatically. Seldom do they rely on willpower in the moment. Okafor calls this situational self-control, and argues that it can be taught far more easily than a change of character.",
       "The organisational psychologist Dr Ruth Adler draws a further lesson for schools and workplaces. Programmes that simply urge individuals to try harder, she argues, tend to place responsibility on those with the least control over their environment, and may leave them convinced that every failure is their own fault. Far more effective, in her experience, are changes to the setting itself: predictable timetables, reliable feedback and rewards that are delivered when they were promised. Not only do such changes improve average performance, but they also narrow the gap between the most and the least advantaged, because they remove obstacles that fall hardest on those who already have the fewest resources.",
@@ -77,7 +77,7 @@ export const I8_06: CourseUnit = {
             answer: 2,
           },
           {
-            q: "What does Châu's experiment suggest?",
+            q: "What does Brooks's experiment suggest?",
             options: [
               "Children in different countries persist for very different lengths of time.",
               "A child's persistence can be affected by a recent experience of an adult.",
@@ -99,12 +99,12 @@ export const I8_06: CourseUnit = {
       {
         kind: "choice",
         title: "IELTS Reading: Matching features",
-        instruction: "Match each statement with the correct person: A Elsa Varga, B Phạm Minh Châu, C Daniel Okafor, D Ruth Adler. NB You may use any letter more than once.",
+        instruction: "Match each statement with the correct person: A Elsa Varga, B Hannah Brooks, C Daniel Okafor, D Ruth Adler. NB You may use any letter more than once.",
         items: [
-          { q: "warned that the link she had found was weaker than others suggested", options: ["Elsa Varga", "Phạm Minh Châu", "Daniel Okafor", "Ruth Adler"], answer: 0 },
-          { q: "argues that telling people to try harder can make them blame themselves", options: ["Elsa Varga", "Phạm Minh Châu", "Daniel Okafor", "Ruth Adler"], answer: 3 },
-          { q: "believes that the skill of organising one's surroundings is easier to develop than character", options: ["Elsa Varga", "Phạm Minh Châu", "Daniel Okafor", "Ruth Adler"], answer: 2 },
-          { q: "claims that researchers wrongly assumed the test setting had no effect on behaviour", options: ["Elsa Varga", "Phạm Minh Châu", "Daniel Okafor", "Ruth Adler"], answer: 1 },
+          { q: "warned that the link she had found was weaker than others suggested", options: ["Elsa Varga", "Hannah Brooks", "Daniel Okafor", "Ruth Adler"], answer: 0 },
+          { q: "argues that telling people to try harder can make them blame themselves", options: ["Elsa Varga", "Hannah Brooks", "Daniel Okafor", "Ruth Adler"], answer: 3 },
+          { q: "believes that the skill of organising one's surroundings is easier to develop than character", options: ["Elsa Varga", "Hannah Brooks", "Daniel Okafor", "Ruth Adler"], answer: 2 },
+          { q: "claims that researchers wrongly assumed the test setting had no effect on behaviour", options: ["Elsa Varga", "Hannah Brooks", "Daniel Okafor", "Ruth Adler"], answer: 1 },
         ],
       },
       {
@@ -114,7 +114,7 @@ export const I8_06: CourseUnit = {
         items: [
           "10. Varga recorded how long the children [[persisted]] before asking to stop.",
           "11. Fifteen years later, the most persistent participants had experienced fewer periods of [[unemployment]].",
-          "12. The link weakened once Châu's team controlled for household income and [[parents' education]].",
+          "12. The link weakened once Brooks's team controlled for household income and [[parents' education]].",
           "13. People who seem highly disciplined often keep their [[phones]] in another room while they work.",
         ],
       },
@@ -461,7 +461,7 @@ export const I8_06: CourseUnit = {
       "place the burden on the individual",
     ],
     sentences: [
-      "It is not the children who are deficient, Châu argues, but the assumption that the laboratory is a neutral setting.",
+      "It is not the children who are deficient, Brooks argues, but the assumption that the laboratory is a neutral setting.",
       "Seldom do they rely on willpower in the moment.",
       "What makes the difference is less the message than the environment: consistent routines, prompt feedback and promises that are kept.",
     ],

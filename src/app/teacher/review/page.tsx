@@ -23,7 +23,7 @@ export default async function ReviewQueue() {
           <Link href={profile.role === "admin" ? "/admin" : "/teacher"} className="text-sm font-bold text-brand-600 hover:underline">← {profile.role === "admin" ? "Admin" : "My classes"}</Link>
           <p className="eyebrow mt-3">Marking</p>
           <h1 className="h1 mt-2">AI marks to check</h1>
-          <p className="mt-2 max-w-2xl text-mute">Two AI examiners mark every Writing and Speaking answer. When they disagree by a band or more, the answer comes here. Open it and write your own feedback, or keep the mark if it looks right. Either way it leaves this list, and the student sees your note.</p>
+          <p className="mt-2 max-w-2xl text-mute">Two AI examiners mark every Writing and Speaking answer, and a third when the first two disagree by a band or more. When they still disagree a lot, the answer comes here. Open it and write your own feedback, or keep the mark if it looks right. Either way it leaves this list, and the student sees your note.</p>
         </div>
         <ul className="space-y-3">
           {items.map((x) => (

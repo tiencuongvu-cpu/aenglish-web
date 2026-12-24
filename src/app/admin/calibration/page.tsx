@@ -65,7 +65,7 @@ export default async function CalibrationPage({ searchParams }: { searchParams: 
         <p className="eyebrow">AI marking</p>
         <h1 className="h1 mt-2">How accurate is the AI examiner?</h1>
         <p className="mt-2 max-w-3xl text-sm text-mute">
-          We wrote {WRITING_SAMPLES.length} Writing answers and {SPEAKING_SAMPLES.length} Speaking performances at every band from 1 to 9, using the public IELTS band descriptors. The site marks them with the same AI examiner that marks your students and compares its bands with the intended ones. A check runs by itself after every change to the examiner, and you can run one by hand.
+          We wrote {WRITING_SAMPLES.length} Writing answers and {SPEAKING_SAMPLES.length} Speaking performances at every band from 1 to 9, using the public IELTS band descriptors. The site marks them with the same AI examiner that marks your students and compares its bands with the intended ones. A check runs by itself after every change to the examiner, and you can run one by hand. The intended bands were written by Aenglish, not by official IELTS examiners, so read the numbers as a guide: the best test is a teacher comparing their own bands with the AI (the table further down).
         </p>
       </div>
 

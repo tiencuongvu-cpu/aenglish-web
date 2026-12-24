@@ -75,12 +75,12 @@ export const R38: ReadingTest = {
               },
               {
                 "n": 4,
-                "text": "The first products to use Sundback's hookless fastener were items of clothing.",
+                "text": "The first products to use Sundback's hookless fastener were the flying suits worn by military pilots.",
                 "answer": "FALSE",
-                "why": "It was first used on money belts and tobacco pouches, not on clothes.",
+                "why": "It was first used on money belts and tobacco pouches; flying suits came later, during the First World War.",
                 "quote": "was first used on money belts and tobacco pouches",
-                "para": "\"items of clothing\" contradicts \"money belts and tobacco pouches\"",
-                "trap": "Flying suits are clothing, but they came later, during the First World War.",
+                "para": "\"The first products ... were the flying suits\" contradicts \"was first used on money belts and tobacco pouches\"",
+                "trap": "Flying suits did use the fastener, so the statement looks familiar, but they came later, during the First World War.",
                 "tip": "With words like \"first\", check the order of events carefully."
               },
               {
@@ -605,11 +605,11 @@ export const R38: ReadingTest = {
               },
               {
                 "key": "B",
-                "text": "the student can see what went wrong and try again at little cost."
+                "text": "lets the student see what went wrong and try again without too high a cost."
               },
               {
                 "key": "C",
-                "text": "meets every condition for useful failure."
+                "text": "meets none of the conditions for useful failure."
               },
               {
                 "key": "D",
@@ -621,33 +621,33 @@ export const R38: ReadingTest = {
               },
               {
                 "key": "F",
-                "text": "is mostly available to students from wealthy families."
+                "text": "is best answered by telling the student that failure is valuable."
               },
               {
                 "key": "G",
-                "text": "encourages students to avoid difficult tasks."
+                "text": "gives early attempts more weight than later ones."
               }
             ],
             "items": [
               {
                 "n": 37,
-                "text": "According to the writer, failure is educational only when",
+                "text": "According to the writer, a failure can teach a student something only if it",
                 "answer": "B",
                 "why": "Failure is useful only when students see what went wrong, can try again and the cost is not too high.",
                 "quote": "Failure becomes useful only when three conditions are met",
-                "para": "\"see what went wrong\", \"try again\" and \"at little cost\" match the three conditions",
-                "trap": "F is linked to failure in the next paragraph, but it describes who can afford to fail, not when failure teaches.",
+                "para": "\"see what went wrong\", \"try again\" and \"without too high a cost\" match the three conditions",
+                "trap": "F may tempt you because the writer talks about telling students that failure is valuable, but the writer calls this \"closer to an insult\", not a condition for learning.",
                 "tip": "When the passage lists conditions, the correct ending must include all of them."
               },
               {
                 "n": 38,
-                "text": "A practice exercise followed by feedback and a second attempt",
+                "text": "A failed final examination whose result cannot be improved",
                 "answer": "C",
-                "why": "The writer says this kind of exercise meets all three conditions.",
-                "quote": "followed by feedback and a second attempt, meets all three",
-                "para": "\"meets every condition\" = \"meets all three\"",
-                "trap": "B describes the conditions themselves, but the sentence needs a verb that fits \"an exercise\".",
-                "tip": "Check grammar: an ending must join the first half to make one correct sentence."
+                "why": "The writer says a failed final examination, whose result arrives late and cannot be improved, meets none of the three conditions.",
+                "quote": "A failed final examination, whose result arrives weeks later and cannot be improved, meets none.",
+                "para": "\"meets none of the conditions\" = \"meets none\" (of the three conditions)",
+                "trap": "F is the trap: the writer mentions telling such a student that failure is valuable, but calls this \"closer to an insult\". B is the opposite: it describes the practice exercise.",
+                "tip": "When several endings fit the grammar, decide by meaning: find the exact sentence about the stem's subject."
               },
               {
                 "n": 39,
@@ -656,14 +656,14 @@ export const R38: ReadingTest = {
                 "why": "The writer says this arrangement rewards improvement rather than punishing first efforts.",
                 "quote": "rewarding improvement rather than punishing first efforts",
                 "para": "\"rewards progress instead of penalising early efforts\" = \"rewarding improvement rather than punishing first efforts\"",
-                "trap": "G describes what current school systems do, the opposite of this proposal.",
+                "trap": "G is the opposite of the proposal: early attempts should count for little and later ones for more.",
                 "tip": "\"Rather than\" and \"instead of\" are common paraphrases in sentence endings."
               },
               {
                 "n": 40,
-                "text": "Students who learn to see their mistakes as information",
+                "text": "A student who learns to treat mistakes as information",
                 "answer": "E",
-                "why": "The writer says they will not stop failing but will waste far fewer of their failures.",
+                "why": "The writer says students who treat errors as information will not stop failing but will waste far fewer of their failures.",
                 "quote": "will not stop failing, but they will waste far fewer of their failures",
                 "para": "\"make better use of the failures\" = \"waste far fewer of their failures\"",
                 "trap": "A is the trap: the writer says these students will NOT stop failing.",

@@ -38,7 +38,7 @@ export const L40: ListeningTest = {
         },
         {
           "who": "Marcus",
-          "text": "Hi. I've just moved into a new apartment, and there's no internet connection there at all, so I'd like to get something set up as soon as possible. I work from home a couple of days a week, so it's kind of urgent."
+          "text": "Hi. I've just moved into an apartment I'm renting, and there's no internet connection there at all, so I'd like to get something set up as soon as possible. I work from home a couple of days a week, so it's kind of urgent."
         },
         {
           "who": "Agent",
@@ -925,8 +925,7 @@ export const L40: ListeningTest = {
               },
               "32": {
                 "a": [
-                  "candles",
-                  "candle"
+                  "candles"
                 ],
                 "why": "Each Paris lantern of 1667 was lit with candles.",
                 "quote": "each one was lit with candles",

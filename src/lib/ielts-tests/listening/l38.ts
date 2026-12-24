@@ -307,9 +307,7 @@ export const L38: ListeningTest = {
               "9": {
                 "a": [
                   "7.30",
-                  "7:30",
-                  "half past seven",
-                  "seven thirty"
+                  "7:30"
                 ],
                 "why": "The officer corrects herself: vehicles must now leave by seven thirty.",
                 "quote": "It's seven thirty now",
@@ -928,7 +926,7 @@ export const L38: ListeningTest = {
         },
         {
           "who": "Lecturer",
-          "text": "Which brings us to today, and the biggest challenge facing the industry: its effect on the climate. Making cement means heating limestone to around fourteen hundred degrees, and the chemical reaction itself releases carbon dioxide, on top of the fuel that's burned. Altogether, cement production is responsible for around eight per cent of the world's carbon dioxide emissions, more than the whole aviation industry. Engineers are tackling this in several ways. One is to replace part of the cement with waste materials from other industries. Another, for some medium-sized buildings, is to use a different material altogether. Steel isn't really the answer, as producing it also creates a lot of emissions, but timber is now being used for office blocks and apartment buildings of up to around eighteen storeys. Even so, concrete is unlikely to disappear. The task for your generation of engineers will be to make it in a way the planet can afford."
+          "text": "Which brings us to today, and the biggest challenge facing the industry: its effect on the climate. Making cement means heating limestone to around fourteen hundred degrees, and the chemical reaction itself releases carbon dioxide, on top of the fuel that's burned. Altogether, cement production is responsible for around eight per cent of the world's carbon dioxide emissions, more than the whole aviation industry. Engineers are tackling this in several ways. One is to replace part of the cement with waste materials from other industries. Another, for some medium-sized buildings, is to use a different material altogether. Steel isn't really the answer, as producing it also creates a lot of emissions, but timber is now being used for office blocks and apartment buildings, some of them well over ten storeys high. Even so, concrete is unlikely to disappear. The task for your generation of engineers will be to make it in a way the planet can afford."
         },
         {
           "who": "Narrator",
@@ -965,8 +963,8 @@ export const L38: ListeningTest = {
                 "why": "The Romans mixed lime with a volcanic ash found near the Bay of Naples.",
                 "quote": "if you mixed lime with a particular volcanic ash",
                 "para": "\"from near Naples\" = \"found near the Bay of Naples\"",
-                "trap": "\"Lime\" is already printed in the notes, so it cannot fill this gap.",
-                "tip": "Don't write a word that is already in the notes; find the new information."
+                "trap": "\"Lime\" is printed before the gap as the first ingredient; the gap needs what it was mixed with.",
+                "tip": "Read the words around the gap: \"mixed lime with\" tells you to listen for the second ingredient."
               },
               "32": {
                 "a": [

@@ -980,7 +980,7 @@ export const L37: ListeningTest = {
                 "why": "The study only looked at private schools, so it says little about the state schools they are studying.",
                 "quote": "they only looked at private schools",
                 "para": "\"covers only one type of school\" = \"only looked at private schools\".",
-                "trap": "It is big, recent and impressive, so A and the other negative options do not fit.",
+                "trap": "It is big and recent, so A (too old) is wrong; its only weakness is that it studied private schools.",
                 "tip": "Good points are often listed before \"but\"; the comment usually follows the \"but\"."
               },
               {

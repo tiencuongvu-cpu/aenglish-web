@@ -649,11 +649,11 @@ export const R42: ReadingTest = {
             "options": [
               {
                 "key": "A",
-                "text": "attract more students from overseas."
+                "text": "charge their students higher fees."
               },
               {
                 "key": "B",
-                "text": "some of its departments are only average."
+                "text": "conceal the fact that some of its subjects are only average."
               },
               {
                 "key": "C",
@@ -675,13 +675,13 @@ export const R42: ReadingTest = {
             "items": [
               {
                 "n": 36,
-                "text": "A university's high overall position may hide the fact that",
+                "text": "A university's high overall position may",
                 "answer": "B",
                 "why": "A university may rank highly for medical research but offer only an average education in other subjects.",
                 "quote": "while offering only an average education in history or engineering",
-                "para": "\"some of its departments are only average\" = \"only an average education in history or engineering\"",
+                "para": "\"conceal the fact that some of its subjects are only average\" = rank highly \"while offering only an average education in history or engineering\"",
                 "trap": "F mentions subjects, but the passage does not discuss which subjects are growing.",
-                "tip": "Read the sentence beginning carefully: \"hide the fact\" needs an ending that reveals a weakness."
+                "tip": "All the endings fit the grammar after \"may\", so decide by meaning and find the sentence about one overall position."
               },
               {
                 "n": 37,
@@ -701,7 +701,7 @@ export const R42: ReadingTest = {
                 "quote": "have directed money towards activities that count in the tables rather than towards teaching and student support",
                 "para": "\"move money away from teaching\" = \"directed money ... rather than towards teaching and student support\"",
                 "trap": "C is the opposite: universities hire well-known researchers; they are not said to lose them.",
-                "tip": "The ending must also be grammatical: after \"may\" you need a base verb such as \"move\"."
+                "tip": "When every ending fits the grammar, look for the one the passage states; A and C may sound realistic but are not said."
               }
             ]
           }

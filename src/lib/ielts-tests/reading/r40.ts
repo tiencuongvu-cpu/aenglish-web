@@ -183,12 +183,12 @@ export const R40: ReadingTest = {
               },
               {
                 "n": 10,
-                "text": "The London spectacle makers' company was the first organisation of its kind in Europe.",
+                "text": "The London spectacle makers' company had the right to fix the prices of spectacles sold in the city.",
                 "answer": "NOT GIVEN",
-                "why": "The passage gives the date of the London charter and its powers, but never compares it with other European organisations.",
-                "para": "The date (1629) and powers are given; being \"the first\" in Europe is not mentioned.",
-                "trap": "The Venetian guild in paragraph C is older, but it was a crystal workers' guild, so no comparison is made.",
-                "tip": "Superlatives such as \"the first\" need direct support; do not work them out from dates yourself."
+                "why": "The passage says the company could inspect spectacles sold in the city and destroy badly made ones, but says nothing about prices.",
+                "para": "The rights to \"inspect\" and \"destroy\" are given; a right to fix prices is not mentioned.",
+                "trap": "The company clearly had strong powers over spectacles sold in London, which may tempt you to choose TRUE, but price-setting is never mentioned.",
+                "tip": "When a passage lists someone's rights or powers, a power that is not on the list is NOT GIVEN, not FALSE."
               }
             ]
           }
@@ -628,7 +628,7 @@ export const R40: ReadingTest = {
           }
         },
         {
-          "instruction": "Complete each sentence with the correct ending, A–H, below.",
+          "instruction": "Complete each sentence with the correct ending, A–I, below.",
           "group": {
             "kind": "match",
             "prompt": "Endings",
@@ -655,7 +655,7 @@ export const R40: ReadingTest = {
               },
               {
                 "key": "F",
-                "text": "glass cases had become too expensive to buy."
+                "text": "can be fully understood through detailed labels instead."
               },
               {
                 "key": "G",
@@ -663,7 +663,11 @@ export const R40: ReadingTest = {
               },
               {
                 "key": "H",
-                "text": "they leave oils and salts on the surface."
+                "text": "they collect dirt that is then rubbed onto objects."
+              },
+              {
+                "key": "I",
+                "text": "becomes fully accessible once replicas are provided."
               }
             ],
             "items": [
@@ -674,7 +678,7 @@ export const R40: ReadingTest = {
                 "why": "Museums admitted larger, less carefully selected audiences, and curators did not trust them to handle objects carefully.",
                 "quote": "whom curators did not trust to handle valuable objects with care",
                 "para": "\"unwilling to let visitors handle objects\" = \"did not trust to handle valuable objects with care\"",
-                "trap": "F mentions glass cases, which were a symbol of the new attitude, not a cost problem.",
+                "trap": "B also gives a reason for protecting objects, but it is what conservators point out today, not the nineteenth-century reason in the second paragraph.",
                 "tip": "Find the person named in the stem (curators) and read what the passage says about their attitude."
               },
               {
@@ -684,7 +688,7 @@ export const R40: ReadingTest = {
                 "why": "Conservators point out that objects are held in trust for future generations, who have the same right to see them.",
                 "quote": "who have as much right to see them as we do",
                 "para": "\"equally entitled to see them\" = \"have as much right to see them as we do\"",
-                "trap": "H describes how skin damages objects, but that is the writer's explanation, not what conservators \"point out\".",
+                "trap": "A is also a reason for keeping hands off, but it belongs to nineteenth-century curators, not to what conservators \"point out\".",
                 "tip": "\"As much ... as\" expresses equality; look for endings with \"equally\" or \"the same\"."
               },
               {
@@ -694,8 +698,8 @@ export const R40: ReadingTest = {
                 "why": "The writer says that for these visitors, a museum where nothing can be touched is largely closed.",
                 "quote": "a museum where nothing can be touched is largely closed",
                 "para": "\"mostly inaccessible\" = \"largely closed\"",
-                "trap": "Replicas are said to be useful for visitors with impaired sight, but that is a different point.",
-                "tip": "Use grammar: this stem needs a verb phrase (\"is ...\"), which rules out endings that start with a subject."
+                "trap": "I is tempting because replicas are \"valuable, particularly for visitors with impaired sight\", but the writer is \"not convinced that they solve the problem\". F is wrong because touch tells us things \"in a way that no label can\".",
+                "tip": "Three endings fit the grammar of this stem, so decide by meaning: match the sentence that is about these visitors and touch-free museums."
               },
               {
                 "n": 39,
@@ -714,7 +718,7 @@ export const R40: ReadingTest = {
                 "why": "Cotton gloves reduce sensitivity in the fingers, so a fragile object is more likely to be dropped.",
                 "quote": "cotton gloves reduce sensitivity in the fingers",
                 "para": "\"harder to feel what the hands are holding\" = \"reduce sensitivity in the fingers\"",
-                "trap": "H describes bare skin, which gloves are meant to stop; the passage says gloves cause a different problem.",
+                "trap": "H sounds realistic, but the passage gives reduced sensitivity and loose fibres as the problems with gloves, not dirt.",
                 "tip": "Check that the ending describes the right thing: here the gloves, not the skin they cover."
               }
             ]

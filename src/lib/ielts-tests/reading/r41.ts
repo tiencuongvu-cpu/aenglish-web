@@ -565,7 +565,7 @@ export const R41: ReadingTest = {
               },
               {
                 "key": "B",
-                "text": "DNA does not survive intact for very long."
+                "text": "only broken fragments of its DNA survive today."
               },
               {
                 "key": "C",
@@ -600,7 +600,7 @@ export const R41: ReadingTest = {
                 "why": "Cloning is possible only when living cells have been preserved, which rules it out for animals that disappeared long ago.",
                 "quote": "is possible only when living cells have been preserved, which rules it out for animals that disappeared long ago",
                 "para": "\"no living cells from them have been kept\" = only possible \"when living cells have been preserved\"",
-                "trap": "B is about DNA breaking down, which the passage links to genetic engineering, not to cloning.",
+                "trap": "B is about the mammoth's DNA surviving only in fragments, which the passage links to genetic engineering, not to cloning.",
                 "tip": "When two endings look similar, go back to the exact sentence and check which method each one describes."
               },
               {
@@ -609,7 +609,7 @@ export const R41: ReadingTest = {
                 "answer": "B",
                 "why": "DNA breaks down over time, so no complete, working genome survives for long-extinct species such as the mammoth.",
                 "quote": "Because DNA breaks down over time, no complete, working genome survives",
-                "para": "\"does not survive intact for very long\" = \"breaks down over time\", \"no complete ... genome survives\"",
+                "para": "\"only broken fragments of its DNA survive\" = \"DNA breaks down over time\", \"no complete ... genome survives\", \"whatever fragments can be recovered\"",
                 "trap": "A may seem to fit, but the passage connects missing living cells with cloning, not with reading a genome.",
                 "tip": "'Because' in the passage is a strong signal for a sentence-ending question about reasons."
               },

@@ -234,8 +234,7 @@ export const L39: ListeningTest = {
               "4": {
                 "a": [
                   "1.30",
-                  "1:30",
-                  "half past one"
+                  "1:30"
                 ],
                 "why": "The start time was changed last month to half past one.",
                 "quote": "it's now half past one until half past four",

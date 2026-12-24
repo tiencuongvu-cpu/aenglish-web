@@ -457,7 +457,7 @@ export const L41: ListeningTest = {
                 "why": "There is room for six bikes per sailing, and cyclists must reserve a space online.",
                 "quote": "you do need to reserve a space online",
                 "para": "\"book a space in advance\" = \"reserve a space online\"",
-                "trap": "Bikes are not allowed on the first morning sailing, so A and C are both wrong.",
+                "trap": "Bikes cannot go on the first sailing, so A is wrong; they can go on every later one, so C is wrong.",
                 "tip": "An option with \"any\" or \"only\" is often ruled out by one exception in the talk."
               }
             ]

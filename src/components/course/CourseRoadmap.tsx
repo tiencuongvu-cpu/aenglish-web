@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * Interactive course roadmap: the whole course as a route of stops (12 units, 2 reviews, the final test,
+ * Interactive course roadmap: the whole course as a route of stops (the units, 2 reviews, the final test,
  * the certificate) in three stages. Each stop opens a panel with what it teaches, how much practice it
  * holds in each skill, its day-by-day plan and links to the lesson, the book page, the audio and the
  * homework book. Signed-in students see their own progress on the route (done, started, next).
@@ -177,7 +177,7 @@ export default function CourseRoadmap({ map, accent, pass, title = "Your course 
                       <span aria-hidden="true">★</span>
                     </Link>
                     <span className="text-sm font-bold">Certificate</span>
-                    <span className="text-xs text-mute">12 units + {pass}% on the test</span>
+                    <span className="text-xs text-mute">{unitCountOf(map.level)} units + {pass}% on the test</span>
                   </li>
                 )}
               </ol>

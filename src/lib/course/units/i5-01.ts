@@ -210,6 +210,9 @@ export const I5_01: CourseUnit = {
       ["Huy", "Yes, that's right. Dinh."],
       ["Sarah", "Thank you. And are you a student at the moment, or are you working?"],
       ["Huy", "I'm working. I finished university last year, and now I'm a trainee accountant at a company in Cầu Giấy."],
+      ["Sarah", "And what's the best number to contact you on?"],
+      ["Huy", "My mobile, please. It's 0912 384 715."],
+      ["Sarah", "Thank you. We'll text you if a class is ever cancelled, so please keep your phone on during the day."],
       ["Sarah", "Great. And why are you taking the test? Is it for university?"],
       ["Huy", "Sort of. I'm applying for a scholarship to do a master's degree in Australia. The deadline is in May, so I haven't got much time."],
       ["Sarah", "I see. Have you taken the test before?"],
@@ -232,6 +235,9 @@ export const I5_01: CourseUnit = {
       ["Huy", "My passport? Not my ID card?"],
       ["Sarah", "No, we need the same document you'll use on the test day, so it has to be your passport."],
       ["Huy", "OK, no problem."],
+      ["Sarah", "Now, the course fee includes the course book and four full practice tests, which you take in the centre under exam conditions."],
+      ["Huy", "That's good. Can I pay in two parts? I'd rather not pay it all at once."],
+      ["Sarah", "Yes, plenty of students do that. You pay half before the course starts and the other half in the sixth week. You can pay at reception or by bank transfer."],
       ["Sarah", "And one last question for our records. How did you hear about us?"],
       ["Huy", "Well, I've seen your adverts on social media, but actually it was my cousin who told me about you first. She studied here two years ago and got a 7."],
       ["Sarah", "Oh, that's lovely to hear. Right, Huy, that's everything. You'll get an email with all the details later today."],
@@ -264,7 +270,7 @@ export const I5_01: CourseUnit = {
         ],
       },
     ],
-    pause: 21,
+    pause: 24,
   },
 
   pron: {

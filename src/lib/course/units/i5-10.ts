@@ -203,6 +203,8 @@ export const I5_10: CourseUnit = {
       ["Dr Evans", "Come in, both of you. So, you've finished collecting the data for your media survey. How did it go?"],
       ["Linh", "Better than we expected, actually. We were hoping for about a hundred responses, but in the end we got a hundred and forty-two."],
       ["Daniel", "Although we had to remove eight of them, because people hadn't answered most of the questions. So it's a hundred and thirty-four that we can actually use."],
+      ["Dr Evans", "Removing them was the right decision. Have you explained that in the method section?"],
+      ["Linh", "Yes, in one sentence, with the number we removed and the reason. We also kept the incomplete ones in a separate file, in case you wanted to see them."],
       ["Dr Evans", "That's still a good number for a project of this size. How did you get people to take part?"],
       ["Daniel", "We started by putting posters up around the campus, but almost nobody responded to those. What really worked was asking lecturers to share the link at the end of their classes."],
       ["Linh", "Yes, most of our responses came in on the two days after that."],
@@ -223,9 +225,12 @@ export const I5_10: CourseUnit = {
       ["Dr Evans", "I think that's right. One more thing. Your conclusion claims that young people don't care about accuracy. Does your data really show that?"],
       ["Daniel", "Hmm, not exactly. They said they care, but most of them admitted that they don't check."],
       ["Dr Evans", "Then say that. Don't claim more than your evidence supports. I've told every group that this is the most common weakness in survey reports. And remember to verify your percentages. I noticed two that don't add up."],
+      ["Daniel", "Do you remember which ones?"],
+      ["Dr Evans", "One is in the table on how often people read the news. The figures add up to a hundred and four per cent. The other is in the summary at the start."],
       ["Linh", "Oh, we'll check them tonight. When do you need the final version?"],
       ["Dr Evans", "The deadline was Friday, but since the library's closed on Friday for repairs, you can hand it in on Monday morning."],
       ["Daniel", "Great. Thanks very much."],
+      ["Dr Evans", "You're welcome. It's a good project. With those changes, I think it could be one of the strongest in the group."],
     ],
     tasks: [
       {
@@ -255,7 +260,7 @@ export const I5_10: CourseUnit = {
         ],
       },
     ],
-    pause: 9,
+    pause: 11,
   },
 
   pron: {

@@ -206,12 +206,15 @@ export const I5_07: CourseUnit = {
       ["Mai", "Well, he trained as a teacher, but he only taught for a couple of years. For most of his life he was a tailor. He had a little shop near the old market, and people used to come from all over the city to have clothes made for Tết. He retired about twenty years ago."],
       ["Daniel", "A tailor. Lovely. We're especially interested in everyday life, so that's perfect. Is there anything in particular he'd like to talk about?"],
       ["Mai", "He talks about the tram a lot. He used to ride it to his shop every morning, and he still remembers the sound of the bell. That's his favourite topic, really."],
+      ["Daniel", "That's a popular one. Quite a few people have talked about the tram, and it's fascinating how differently each of them remembers it."],
       ["Daniel", "Great, I'll put down the tram. Now, the interviews usually take about an hour and a half. Which day of the week would suit him best?"],
       ["Mai", "Mornings are best, because he gets tired in the afternoon. Monday would be ideal. Oh, actually, no, he goes to the clinic on Monday mornings. Could it be Wednesday?"],
       ["Daniel", "Wednesday morning's fine. We can do the interview here at the museum, in our recording room, or one of our team can come to you."],
       ["Mai", "Your recording room is on the second floor, isn't it? He finds stairs quite difficult these days, so could someone come to his home?"],
       ["Daniel", "Of course. The interviewer will ring you to arrange that. One more thing: could he look out some old photographs before the interview? They often help people remember details, and with his permission we can copy them for our exhibition."],
       ["Mai", "He's got boxes of them. I'll help him choose a few."],
+      ["Daniel", "If you can, write on the back of each one roughly when and where it was taken. Even just the year is a great help to us."],
+      ["Mai", "I'll ask him. He usually remembers exactly, even the names of everyone in the picture."],
       ["Daniel", "Perfect. And can I ask how you heard about the project? Was it one of our posters?"],
       ["Mai", "No, my lecturer mentioned it in class. I'm studying history at university, and she said you were looking for student volunteers, too."],
       ["Daniel", "We are, so you're very welcome to join us. Will someone from the family be with him during the interview?"],
@@ -219,6 +222,8 @@ export const I5_07: CourseUnit = {
       ["Daniel", "Absolutely. In fact, we encourage it. Older people often relax more when a grandchild is in the room. And afterwards, every family receives a copy of the recording on a USB stick and a printed booklet with the main stories from the interview."],
       ["Mai", "Oh, he'll love that. He always says that nobody wants to hear old people's stories any more."],
       ["Daniel", "Well, we certainly do. Right, I think that's everything for now. You'll get a call from the interviewer later this week."],
+      ["Mai", "Thank you so much. I'll tell him tonight. He'll be really pleased."],
+      ["Daniel", "And do think about volunteering yourself. We're training new interviewers on the first Saturday of next month, and we'd love to have a history student on the team."],
     ],
     tasks: [
       {
@@ -247,7 +252,7 @@ export const I5_07: CourseUnit = {
         ],
       },
     ],
-    pause: 18,
+    pause: 21,
   },
 
   pron: {

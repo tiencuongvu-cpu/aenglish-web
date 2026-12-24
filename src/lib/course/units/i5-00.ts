@@ -150,6 +150,7 @@ export const I5_00: CourseUnit = {
     script: [
       ["Carter", "Come in, both of you. So, you wanted to talk about your vocabulary plan for the course?"],
       ["Linh", "Yes. We've both got the Vocabulary book, but honestly, we're not sure where to start. It's quite big."],
+      ["Carter", "Don't worry, almost everyone feels like that at first. Sit down, both of you, and we'll make a plan that you can actually keep to."],
       ["Carter", "It is. The first thing to say is that it isn't meant to be read from cover to cover. Tom, what have you been doing with it so far?"],
       ["Tom", "Well, I started at chapter one and tried to learn every word in order. I got to about page thirty and gave up."],
       ["Carter", "That's very common. A better approach is to read Part A properly, the first four chapters, because they explain how words work: families, collocation, register and paraphrase. After that, you use the topic chapters alongside the course, one chapter a week."],
@@ -173,6 +174,8 @@ export const I5_00: CourseUnit = {
       ["Carter", "Exactly. Grammar and vocabulary work together. Finally, I'd like each of you to keep a list of your own frequent errors, the ones your teacher marks on your essays, and check it before you hand in every piece of writing."],
       ["Linh", "OK. So, Part A first, twenty words a week and ten minutes a day."],
       ["Tom", "And a list of errors. Got it."],
+      ["Carter", "Good. Try it for a month, and then come and tell me how it's going. If something isn't working for you, we can change it. And bring your notebooks next time, so I can see how you're recording the words."],
+      ["Linh", "We will. Thanks, Dr Carter."],
     ],
     tasks: [
       {
@@ -200,7 +203,7 @@ export const I5_00: CourseUnit = {
         ],
       },
     ],
-    pause: 14,
+    pause: 15,
   },
 
   pron: {

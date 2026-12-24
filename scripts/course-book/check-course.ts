@@ -24,9 +24,10 @@ const LIMITS: Record<string, { reading: [number, number]; listening: [number, nu
   B2: { reading: [550, 800], listening: [380, 600], longturn: [220, 300] },
   C1: { reading: [750, 1000], listening: [480, 700], longturn: [250, 340] },
   C2: { reading: [900, 1250], listening: [550, 800], longturn: [280, 380] },
-  I5: { reading: [650, 880], listening: [420, 620], longturn: [210, 290] },
-  I7: { reading: [800, 1050], listening: [500, 700], longturn: [250, 340] },
-  I8: { reading: [950, 1200], listening: [580, 800], longturn: [290, 380] },
+  // IELTS listening = one full part of the real test: 620–780 words (Cambridge IELTS / IDP / British Council samples)
+  I5: { reading: [650, 880], listening: [620, 780], longturn: [210, 290] },
+  I7: { reading: [800, 1050], listening: [620, 780], longturn: [250, 340] },
+  I8: { reading: [950, 1200], listening: [620, 800], longturn: [290, 380] },
 };
 
 function checkEx(where: string, ex: Exercise, sourceText?: string) {

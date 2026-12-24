@@ -219,6 +219,8 @@ export const I7_04: CourseUnit = {
       ["Tom", "I was keen on this one at first, but the more I read, the less sure I became. Where it's been tried, the people who actually turn up tend to be the ones who are already fairly healthy and well off. The people who need it most don't come."],
       ["Dr Ramirez", "So the risk is what, exactly?"],
       ["Tom", "That it widens the gap between rich and poor rather than closing it."],
+      ["Lan", "We'll answer that by suggesting the invitations go to the poorest districts first, with checks at weekends so that people don't lose a day's pay."],
+      ["Dr Ramirez", "That helps. A weakness that comes with a solution is far more convincing than a weakness on its own."],
       ["Dr Ramirez", "Good. That's an important point. Third?"],
       ["Lan", "Text messages reminding patients with chronic conditions to take their medicine. It costs almost nothing per patient."],
       ["Tom", "But proving that it works is tricky. People might take their tablets because of the message, or because they'd have done it anyway. We couldn't find a single study that measured adherence properly."],
@@ -239,6 +241,8 @@ export const I7_04: CourseUnit = {
       ["Dr Ramirez", "Ha, so it is. Use it. Now, timing. Each speaker has four minutes, not five. The organisers changed it this week."],
       ["Lan", "Four. OK. And who decides who wins?"],
       ["Dr Ramirez", "A panel of three: two lecturers and a doctor from the city hospital. And remember, they're judging the quality of the argument, not whether they agree with you."],
+      ["Tom", "So it's no good just repeating our points more loudly."],
+      ["Dr Ramirez", "Definitely not. Answer the other team's strongest argument directly, and do it calmly. Judges always notice when a team avoids the hardest question, and they mark it down."],
     ],
     tasks: [
       {
@@ -299,7 +303,7 @@ export const I7_04: CourseUnit = {
         ],
       },
     ],
-    pause: 22,
+    pause: 24,
   },
 
   pron: {

@@ -397,6 +397,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                 presets={[
                   { label: `Core English course: ${pricing.core.toLocaleString("en-US")} đ`, amount: pricing.core, earlyPercent: offerOpen(pricing) ? pricing.offer.pct : 0, earlyUntil: pricing.offer.ends },
                   { label: `Academic IELTS course: ${pricing.ielts.toLocaleString("en-US")} đ`, amount: pricing.ielts, earlyPercent: offerOpen(pricing) ? pricing.offer.pct : 0, earlyUntil: pricing.offer.ends },
+                  { label: `Grade 10 Entrance English course: ${pricing.exam10.toLocaleString("en-US")} đ`, amount: pricing.exam10, earlyPercent: offerOpen(pricing) ? pricing.offer.pct : 0, earlyUntil: pricing.offer.ends },
                 ]}
               />
             ) : (

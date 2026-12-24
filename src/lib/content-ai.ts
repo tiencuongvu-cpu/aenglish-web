@@ -74,7 +74,7 @@ export function tidyLessonText(raw: string) {
   // The parser needs an empty line between different parts (a heading, a list, a question…):
   // models often leave it out, so add it wherever the kind of line changes.
   const kind = (l: string) =>
-    l.startsWith("## ") ? "h" : l.startsWith("? ") ? "q" : /^\((x|X| )?\)/.test(l) ? "o" : l.startsWith("- ") ? "ul" : l.includes(" :: ") ? "v" : l.startsWith("> ") ? "tip" : l.startsWith("_ ") ? "gap" : l.startsWith("|") ? "table" : "p";
+    l.startsWith("## ") ? "h" : l.startsWith("? ") ? "q" : /^\((x|X| )?\)/.test(l) ? "o" : l.startsWith("- ") ? "ul" : l.includes(" :: ") ? "v" : l.startsWith("> ") ? "tip" : l.startsWith("_ ") || l.startsWith("_~ ") ? "gap" : l.startsWith("|") ? "table" : "p";
   const out: string[] = [];
   for (const line of s.split("\n")) {
     const prev = out[out.length - 1];

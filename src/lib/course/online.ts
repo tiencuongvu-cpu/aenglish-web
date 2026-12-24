@@ -112,8 +112,11 @@ function exercise(ex: Exercise, n: number, start?: number): string[] {
         bullets(ex.options.map((o, i) => `**${L[i]}** ${o}`)),
         ...ex.items.map((it) => [`? ${one(it.q)}`, ...ex.options.map((o, i) => `(${i === it.answer ? "x" : " "}) ${L[i]}. ${one(o)}`)].join("\n")),
       ];
-    case "gaps":
-      return [head, ex.items.map((s) => `_ ${one(s)}`).join("\n")];
+    case "gaps": {
+      // The task's word limit, as the exam writes it, so the online marking follows it as the real test does.
+      const limit = gapLimitOf(ex.instruction);
+      return [head, [...(limit ? [`_~ ${limit}`] : []), ...ex.items.map((s) => `_ ${one(s)}`)].join("\n")];
+    }
     case "open":
       return [
         head,
@@ -121,6 +124,13 @@ function exercise(ex: Exercise, n: number, start?: number): string[] {
         [`+ Show the answers`, ...ex.items.map((it, i) => `${i + 1}. ${one(it.answer)}`)].join("\n"),
       ];
   }
+}
+
+/** "Write NO MORE THAN TWO WORDS AND/OR A NUMBER." -> that limit; exam-style limits in capitals only
+ * ("Use one or two words" in a grammar exercise is guidance, not a marking rule). */
+export function gapLimitOf(instruction: string): string | undefined {
+  const m = instruction.match(/\b(ONE WORD ONLY|ONE WORD AND\/OR A NUMBER|NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: AND\/OR A NUMBER)?|ONE [Ww]ORD)\b/);
+  return m ? m[1].toUpperCase() : undefined;
 }
 
 /** through: number the questions straight through the section, as the IELTS test does (Questions 1–6, 7–10). */

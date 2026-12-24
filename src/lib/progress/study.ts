@@ -3,7 +3,7 @@
  * Only the website server writes these tables (service role). Students, their teachers and
  * the admin read them through Row Level Security.
  */
-import { parseLesson, sameAnswer, type Block, type GapItem, type QuizItem } from "@/lib/lesson";
+import { gapRight, parseLesson, type Block, type GapItem, type QuizItem } from "@/lib/lesson";
 import { dayDiff, vnDay, vnWeek } from "@/lib/pig/engine";
 
 export type StudyKind = "lesson" | "writing" | "speaking" | "pig" | "level" | "review" | "game";
@@ -167,8 +167,8 @@ export function gradeExercise(ex: Exercise, answers: unknown): { score: number; 
     }).length;
     return { score, total };
   }
-  const gaps = ex.items.flat().filter((p): p is { answers: string[] } => "answers" in p);
-  const score = gaps.filter((g, i) => typeof answers[i] === "string" && g.answers.some((a) => sameAnswer(String(answers[i]).slice(0, 200), a))).length;
+  const gaps = ex.items.flat().filter((p): p is { answers: string[]; limit?: string } => "answers" in p);
+  const score = gaps.filter((g, i) => typeof answers[i] === "string" && gapRight(String(answers[i]).slice(0, 200), g)).length;
   return { score, total };
 }
 

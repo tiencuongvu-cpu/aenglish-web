@@ -10,6 +10,8 @@
  *   ( ) wrong option / (x) right option
  *   _ Sentence with a [[gap]]    gap-fill line (IELTS sentence / summary completion);
  *                            [[answer|other answer]] accepts several answers
+ *   _~ NO MORE THAN TWO WORDS    (first line of a gap block, optional) the word limit of the task:
+ *                            an answer over the limit is wrong, as in the real test
  *   | a | b | c |            table row (first row = headings), e.g. for IELTS Writing Task 1
  *   **bold** and *italic*    inside any text
  *   @audio /path.mp3         an audio player (course units; the file is loaded only when played)
@@ -17,13 +19,13 @@
  *   + Summary                a closed box that opens on a click; the lines below it are inside
  *                            (course units: listening scripts and model answers)
  */
-import { canon } from "@/lib/ielts-tests/answer-rules";
+import { canon, withinLimit } from "@/lib/ielts-tests/answer-rules";
 
 /** `entry` (part of speech, UK/US IPA, Vietnamese) is added on the server by enrichVocab() in lib/dictionary/enrich. */
 export type VocabItem = { word: string; meaning: string; example: string; entry?: import("./dictionary/pos").DictEntry };
 export type QuizItem = { question: string; options: { text: string; correct: boolean }[] };
 /** A gap-fill line: plain text parts and gaps (each gap lists the accepted answers). */
-export type GapPart = { t: string } | { answers: string[] };
+export type GapPart = { t: string } | { answers: string[]; limit?: string };
 export type GapItem = GapPart[];
 
 export type Block =
@@ -39,14 +41,15 @@ export type Block =
   | { type: "visual"; visual: import("./writing/types").Visual }
   | { type: "details"; summary: string; lines: string[] };
 
-function parseGapLine(line: string): GapItem {
+function parseGapLine(line: string, limit?: string): GapItem {
   const parts: GapPart[] = [];
   const re = /\[\[(.+?)\]\]/g;
   let last = 0;
   let m: RegExpExecArray | null;
   while ((m = re.exec(line))) {
     if (m.index > last) parts.push({ t: line.slice(last, m.index) });
-    parts.push({ answers: m[1].split("|").map((a) => a.trim()).filter(Boolean) });
+    const answers = m[1].split("|").map((a) => a.trim()).filter(Boolean);
+    parts.push(limit ? { answers, limit } : { answers });
     last = m.index + m[0].length;
   }
   if (last < line.length) parts.push({ t: line.slice(last) });
@@ -56,6 +59,12 @@ function parseGapLine(line: string): GapItem {
 const cells = (l: string) => l.replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
 
 /** Compare a typed answer with an accepted one: case, spaces, final dots and a leading "the/a" do not matter. */
+/** Is a typed gap answer right? Within the task's word limit (if it has one) and the same as one accepted answer. */
+export function gapRight(typed: string, gap: { answers: string[]; limit?: string }) {
+  if (gap.limit && typed.trim() && !withinLimit(typed.trim(), gap.limit)) return false;
+  return gap.answers.some((a) => sameAnswer(typed, a));
+}
+
 export function sameAnswer(typed: string, answer: string) {
   const norm = (x: string) =>
     x
@@ -116,8 +125,9 @@ export function parseLesson(body: string): Block[] {
       else blocks.push({ type: "quiz", items: [q] });
       continue;
     }
-    if (lines.every((l) => l.startsWith("_ "))) {
-      const items = lines.map((l) => parseGapLine(l.slice(2).trim()));
+    if (lines.every((l) => l.startsWith("_ ") || l.startsWith("_~ "))) {
+      const limit = lines.find((l) => l.startsWith("_~ "))?.slice(3).trim() || undefined;
+      const items = lines.filter((l) => l.startsWith("_ ")).map((l) => parseGapLine(l.slice(2).trim(), limit));
       const prev = blocks[blocks.length - 1];
       if (prev?.type === "gaps") prev.items.push(...items);
       else blocks.push({ type: "gaps", items });

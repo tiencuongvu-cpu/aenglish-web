@@ -244,7 +244,7 @@ export const B2_04: CourseUnit = {
       {
         kind: "gaps",
         title: "B2 First Listening Part 2: Sentence completion",
-        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
+        instruction: "For each question, complete the sentence. Write a word or short phrase as you hear it.",
         items: [
           "The survey covers about [[2,000|2000|two thousand]] graduates each year.",
           "Around [[60%|60 per cent|sixty per cent|60 percent]] of graduates are worried about automation.",

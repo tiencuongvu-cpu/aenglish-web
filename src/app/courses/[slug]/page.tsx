@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { lastUnitOf, unitCountOf } from "@/lib/course/framework";
 import { notFound } from "next/navigation";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -69,7 +70,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
                   <span className="chip border border-ink bg-tang-400 text-[11px] font-extrabold tracking-wide uppercase">Enrol</span>
                   <span className="chip bg-paper-2">{c.weeks} weeks</span>
                   <span className="chip bg-paper-2">{c.classes} classes · {hours} hours</span>
-                  <span className="chip bg-paper-2">{c.series !== "core" ? "Starter unit · " : ""}12 units · 2 reviews · 1 test{exam10 ? " · 6 mock exams" : ""}</span>
+                  <span className="chip bg-paper-2">{c.series !== "core" ? "Starter unit · " : ""}{unitCountOf(c.level)} units · 2 reviews · 1 test{exam10 ? " · 6 mock exams" : ""}</span>
                 </div>
                 <h1 className="section-title mt-4">{c.name}</h1>
                 <p className="mt-4 max-w-2xl text-lg text-ink-2">{c.plan.aim}</p>
@@ -131,7 +132,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
 
           <section>
             <p className="eyebrow">The programme</p>
-            <h2 className="h1 mt-2">{exam10 ? "A Starter unit, 12 units, two reviews, a final test and six mock exams" : c.series === "ielts" ? "A Starter unit, 12 units, two reviews and a final test" : "12 units, two reviews and a final test"}</h2>
+            <h2 className="h1 mt-2">{exam10 ? "A Starter unit, 12 units, two reviews, a final test and six mock exams" : c.series === "ielts" ? "A Starter unit, 12 units, two reviews and a final test" : `${unitCountOf(c.level)} units, two reviews and a final test`}</h2>
             <div className="mt-6 overflow-x-auto rounded-2xl border border-line bg-white">
               <table className="w-full min-w-[720px] text-left text-sm">
                 <thead className="bg-paper-2 text-xs font-extrabold tracking-[0.08em] text-mute uppercase">
@@ -150,7 +151,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
               </table>
             </div>
             <p className="mt-3 text-sm text-ink-2">
-              Review 1 comes after Unit 6 and Review 2 after Unit 12.{" "}
+              Review 1 comes after Unit 6 and Review 2 after Unit {lastUnitOf(c.level)}.{" "}
               {exam10
                 ? `The six mock exams come in weeks ${mocks.join(", ")}, and the course ends with a test in the same 40-question format and a written report.`
                 : `The course ends with a test${c.series === "ielts" ? " and a full mock exam in all four skills" : " of all four skills"} and a written report.`}{" "}

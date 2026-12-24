@@ -6,7 +6,7 @@
  * 6,000,000đ, 30% off for registrations before 31 Dec 2026, up to 20% more off with Aenglish points.
  * Grade 10 Entrance English (24 Dec 2026) is priced as a Core English course; the admin can give it its own price.
  */
-import { COURSE_FRAMEWORK, type LevelPlan } from "./framework";
+import { COURSE_FRAMEWORK, lastUnitOf, secondHalfOf, unitCountOf, type LevelPlan } from "./framework";
 import { IELTS_FRAMEWORK } from "./framework-ielts";
 import { EXAM10_FRAMEWORK, MOCK_WEEKS } from "./framework-exam10";
 import { languageOf, shortRefs } from "./ielts-language";
@@ -74,8 +74,9 @@ function core(plan: LevelPlan, i: number): Course {
     name: `Core English ${plan.code} ${plan.name}`,
     short: plan.code,
     price: PRICE.core,
-    weeks: 27,
-    classes: 54,
+    // Two weeks (four classes) a unit, then two review weeks and a test week of two classes each: 27 weeks for 12 units, 31 for C2's 14.
+    weeks: unitCountOf(plan.code) * 2 + 3,
+    classes: unitCountOf(plan.code) * 4 + 6,
     classMinutes: CORE_MINUTES[plan.code],
     onlineHours: "about 2 hours a week",
     entry: e.entry,
@@ -173,7 +174,7 @@ export function included(c: Course): string[] {
     common.push("From B1 up, each unit links to the Academic IELTS Grammar and Vocabulary books to go further toward Band 9");
     common.push("The Core English Grammar and Vocabulary books A1–C2, for every grammar point and key word in the course");
   }
-  common.push("An Aenglish certificate of completion, issued online as soon as you finish the 12 units and score 60% or more in the end-of-course test");
+  common.push(`An Aenglish certificate of completion, issued online as soon as you finish all ${unitCountOf(c.level)} units and score 60% or more in the end-of-course test`);
   return common;
 }
 
@@ -251,7 +252,7 @@ function coreCheckWeek(level: Level, kind: "R1" | "R2" | "T", week: number): Wee
         rest(["Rest. Well done on finishing the level."]),
       ]),
     };
-  const covers = kind === "R1" ? "Units 1–6" : "Units 7–12";
+  const covers = kind === "R1" ? "Units 1–6" : `Units 7–${lastUnitOf(level)}`;
   return {
     no: week,
     title: `Review ${kind === "R1" ? 1 : 2}: ${covers}`,
@@ -434,7 +435,7 @@ export function schedule(c: Course): Week[] {
     let w = 1;
     for (let n = 1; n <= 6; n++) { out.push(...coreUnitWeeks(c.level, n, w)); w += 2; }
     out.push(coreCheckWeek(c.level, "R1", w++));
-    for (let n = 7; n <= 12; n++) { out.push(...coreUnitWeeks(c.level, n, w)); w += 2; }
+    for (const n of secondHalfOf(c.level)) { out.push(...coreUnitWeeks(c.level, n, w)); w += 2; }
     out.push(coreCheckWeek(c.level, "R2", w++));
     out.push(coreCheckWeek(c.level, "T", w++));
   } else if (c.series === "exam10") {

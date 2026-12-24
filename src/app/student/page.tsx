@@ -279,10 +279,10 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                     <p className="text-xs font-extrabold tracking-[0.12em] text-mute uppercase">{c.classNames.join(" · ")}</p>
                     <p className="mt-1 font-display text-xl font-bold">{courseOfLevel(c.code)?.name ?? c.code}</p>
                     <div className="mt-3 h-2 overflow-hidden rounded-full bg-paper-2" aria-hidden="true">
-                      <div className="h-full bg-lime-300" style={{ width: `${Math.round((c.status.doneUnits / 12) * 100)}%` }} />
+                      <div className="h-full bg-lime-300" style={{ width: `${Math.round((c.status.doneUnits / c.status.units.length) * 100)}%` }} />
                     </div>
                     <p className="mt-1 text-sm text-ink-2">
-                      {c.status.doneUnits} of 12 units done{c.status.test ? ` · final test ${c.status.test.pct}%` : ""}
+                      {c.status.doneUnits} of {c.status.units.length} units done{c.status.test ? ` · final test ${c.status.test.pct}%` : ""}
                     </p>
                     <p className="mt-1 text-sm text-ink-2">
                       {c.today ? `${c.today} homework for today` : "No homework for today"} · {c.todo ? `${c.todo} task${c.todo > 1 ? "s" : ""} to do` : "all tasks done"}

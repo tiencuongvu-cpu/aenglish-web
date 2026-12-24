@@ -9,7 +9,7 @@ import { extraExercises, prepBody, SHEET_NAME, sheetSlug, type Sheet } from "./p
 import fs from "node:fs";
 import path from "node:path";
 import type { Post } from "@/lib/posts";
-import { planOf } from "./framework";
+import { lastUnitOf, planOf, secondHalfOf } from "./framework";
 import { languageOf, refList } from "./ielts-language";
 import { isExamLevel, numberedThrough, numberedTitle, startsOf } from "./numbering";
 import { CAMBRIDGE_TIMES, collabFoot } from "./cambridge";
@@ -46,7 +46,7 @@ export const levelOfCode = (code: string) => code.slice(0, 2).toUpperCase() as L
 export const coursePath = (code: string) => `/course/${code.slice(0, 2).toLowerCase()}/${code.toLowerCase()}`;
 export const isLevel = (s: string): s is Level => (ALL_LEVELS as string[]).includes(s);
 
-/** Everything in one level's book, in book order: (IELTS and Grade 10: the Starter unit,) units 1–6, Review 1, units 7–12, Review 2, the test
+/** Everything in one level's book, in book order: (IELTS and Grade 10: the Starter unit,) units 1–6, Review 1, units 7–12 (C2: 7–14), Review 2, the test
  *  (Grade 10 Entrance: then the six mock exams). */
 export type BookItem = { code: string; kind: "unit" | "review" | "test" | "mock"; no?: number; title: string; theme: string; grammar?: string; ielts?: string; ready: boolean };
 
@@ -66,9 +66,9 @@ export function levelItems(level: Level): BookItem[] {
     ...(plan.starter ? [unit(0)] : []),
     ...[1, 2, 3, 4, 5, 6].map(unit),
     check(`${level}-R1`, "review", "Review 1: Units 1–6", "Units 1–6"),
-    ...[7, 8, 9, 10, 11, 12].map(unit),
-    check(`${level}-R2`, "review", "Review 2: Units 7–12", "Units 7–12"),
-    check(`${level}-T`, "test", isIeltsLevel(level) || isExamLevel(level) ? "End-of-course test" : "End-of-level test", "Units 1–12"),
+    ...secondHalfOf(level).map(unit),
+    check(`${level}-R2`, "review", `Review 2: Units 7–${lastUnitOf(level)}`, `Units 7–${lastUnitOf(level)}`),
+    check(`${level}-T`, "test", isIeltsLevel(level) || isExamLevel(level) ? "End-of-course test" : "End-of-level test", `Units 1–${lastUnitOf(level)}`),
     ...(isExamLevel(level) ? [1, 2, 3, 4, 5, 6].map((n) => check(`${level}-M${n}`, "mock", `Mock exam ${n}`, "The whole paper")) : []),
   ];
 }

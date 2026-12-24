@@ -6,7 +6,7 @@
 import { Fragment } from "react";
 import { Panel, pageName } from "@/components/book/parts";
 import { courseOfLevel } from "@/lib/course/catalogue";
-import { planOf } from "@/lib/course/framework";
+import { lastUnitOf, planOf, unitCountOf } from "@/lib/course/framework";
 import { SHEET_NAME } from "@/lib/course/practice";
 import { checkGuide, unitGuide } from "@/lib/course/teacher";
 import { courseSessions, stageForms, SCALE } from "@/lib/course/assessment";
@@ -25,14 +25,14 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
   const sessions = courseSessions(level);
   const stages = stageForms(level);
   const t = TARGET[level as keyof typeof TARGET];
-  const byNo = (n: number) => checks.filter((c) => (n === 6 ? c.code.endsWith("R1") : n === 12 ? c.code.endsWith("R2") : false));
+  const byNo = (n: number) => checks.filter((c) => (n === 6 ? c.code.endsWith("R1") : n === lastUnitOf(level) ? c.code.endsWith("R2") : false));
   return (
     <div className="bk">
       <Cover level={level} teacher />
       <section className="bk-chapter bk-newpage" style={{ page: pageName("intro") }}>
         <h2 className="bk-ch-title bk-ch-title-plain" id="intro">How to use this teacher&apos;s book</h2>
         <p>
-          {course.name}: {plan.aim} The course has {ielts || exam ? "a Starter unit in week 1, then 12 units" : "12 units"}, two reviews and a final test{exam ? ", plus six full mock exams in weeks 8, 10, 12, 14, 15 and 16" : ""}, {exam ? `one unit a week with two classes of ${course.classMinutes} minutes` : ielts ? "one unit a week with two classes of 120 minutes" : `one unit every two weeks with two classes a week of ${course.classMinutes} minutes`}. Every unit has the same parts, so students always know where they are.
+          {course.name}: {plan.aim} The course has {ielts || exam ? "a Starter unit in week 1, then 12 units" : `${unitCountOf(level)} units`}, two reviews and a final test{exam ? ", plus six full mock exams in weeks 8, 10, 12, 14, 15 and 16" : ""}, {exam ? `one unit a week with two classes of ${course.classMinutes} minutes` : ielts ? "one unit a week with two classes of 120 minutes" : `one unit every two weeks with two classes a week of ${course.classMinutes} minutes`}. Every unit has the same parts, so students always know where they are.
         </p>
         <Panel tone="plan" title="For each unit">
           <ul className="bk-bullets">

@@ -3,6 +3,7 @@
  * homework, reviews and the final test, the certificate. English with Vietnamese underneath.
  * Facts come from the course catalogue, so they stay right when a course changes.
  */
+import { lastUnitOf, unitCountOf } from "@/lib/course/framework";
 import Link from "next/link";
 import { courseOfLevel } from "@/lib/course/catalogue";
 
@@ -25,9 +26,9 @@ export default function CourseGuide({ code }: { code: string }) {
   const steps: Step[] = [
     {
       title: "What is in the course",
-      text: `${ielts || exam ? `A Starter unit in week 1 ${exam ? "(the exam paper and how to study for it)" : "(the grammar map and how to use the Grammar and Vocabulary books)"}, then 12 units` : "12 units"}, two reviews${exam ? ", six full mock exams" : ""} and an end-of-course test: ${c.classes} live classes of ${c.classMinutes} minutes (${hours} hours) over ${c.weeks} weeks, plus ${c.onlineHours} online.`,
+      text: `${ielts || exam ? `A Starter unit in week 1 ${exam ? "(the exam paper and how to study for it)" : "(the grammar map and how to use the Grammar and Vocabulary books)"}, then 12 units` : `${unitCountOf(c.level)} units`}, two reviews${exam ? ", six full mock exams" : ""} and an end-of-course test: ${c.classes} live classes of ${c.classMinutes} minutes (${hours} hours) over ${c.weeks} weeks, plus ${c.onlineHours} online.`,
       viTitle: "Khóa học gồm những gì",
-      vi: `${exam ? "Bài khởi động (Starter unit) ở tuần 1 (cấu trúc đề thi và cách ôn), sau đó 12 bài (unit)" : ielts ? "Bài khởi động (Starter unit) ở tuần 1 (bản đồ ngữ pháp và cách dùng sách Grammar, Vocabulary), sau đó 12 bài (unit)" : "12 bài (unit)"}, hai bài ôn tập${exam ? ", sáu đề thi thử trọn bộ" : ""} và một bài kiểm tra cuối khóa: ${c.classes} buổi học trực tiếp, mỗi buổi ${c.classMinutes} phút (${hours} giờ), trong ${c.weeks} tuần, cùng ${c.onlineHours.replace("about", "khoảng").replace("hours a week", "giờ mỗi tuần")} học trực tuyến.`,
+      vi: `${exam ? "Bài khởi động (Starter unit) ở tuần 1 (cấu trúc đề thi và cách ôn), sau đó 12 bài (unit)" : ielts ? "Bài khởi động (Starter unit) ở tuần 1 (bản đồ ngữ pháp và cách dùng sách Grammar, Vocabulary), sau đó 12 bài (unit)" : `${unitCountOf(c.level)} bài (unit)`}, hai bài ôn tập${exam ? ", sáu đề thi thử trọn bộ" : ""} và một bài kiểm tra cuối khóa: ${c.classes} buổi học trực tiếp, mỗi buổi ${c.classMinutes} phút (${hours} giờ), trong ${c.weeks} tuần, cùng ${c.onlineHours.replace("about", "khoảng").replace("hours a week", "giờ mỗi tuần")} học trực tuyến.`,
       href: `/course/${lv}`,
       link: "Open the units",
     },
@@ -47,11 +48,11 @@ export default function CourseGuide({ code }: { code: string }) {
       title: "Reviews and the final test",
       text: exam
         ? "Review 1 comes after Unit 6 and Review 2 after Unit 12. Six full mock exams (40 questions, 60 minutes, timed like the real paper) come in weeks 8, 10, 12, 14, 15 and 16, each with answers and explanations. The end-of-course test is a full paper too."
-        : "Review 1 comes after Unit 6 and Review 2 after Unit 12. The end-of-course test comes last, with a written report on each skill.",
+        : `Review 1 comes after Unit 6 and Review 2 after Unit ${lastUnitOf(c.level)}. The end-of-course test comes last, with a written report on each skill.`,
       viTitle: exam ? "Ôn tập, đề thi thử và bài kiểm tra cuối khóa" : "Ôn tập và bài kiểm tra cuối khóa",
       vi: exam
         ? "Bài ôn tập 1 sau Unit 6 và bài ôn tập 2 sau Unit 12. Sáu đề thi thử trọn bộ (40 câu, 60 phút, bấm giờ như đề thật) ở các tuần 8, 10, 12, 14, 15 và 16, có đáp án và giải thích. Bài kiểm tra cuối khóa cũng là một đề trọn bộ."
-        : "Bài ôn tập 1 sau Unit 6 và bài ôn tập 2 sau Unit 12. Bài kiểm tra cuối khóa ở cuối cùng, kèm báo cáo chi tiết cho từng kỹ năng.",
+        : `Bài ôn tập 1 sau Unit 6 và bài ôn tập 2 sau Unit ${lastUnitOf(c.level)}. Bài kiểm tra cuối khóa ở cuối cùng, kèm báo cáo chi tiết cho từng kỹ năng.`,
     },
     {
       title: "Your teacher's assessments",
@@ -69,9 +70,9 @@ export default function CourseGuide({ code }: { code: string }) {
     },
     {
       title: "Your certificate",
-      text: `Finish the 12 units online and score 60% or more in the end-of-course test${exam ? " (6 points out of 10)" : ""}, and your Aenglish certificate is issued online at once.${exam ? " It is not an official exam result." : ""}`,
+      text: `Finish all ${unitCountOf(c.level)} units online and score 60% or more in the end-of-course test${exam ? " (6 points out of 10)" : ""}, and your Aenglish certificate is issued online at once.${exam ? " It is not an official exam result." : ""}`,
       viTitle: "Chứng chỉ của bạn",
-      vi: `Hoàn thành 12 bài trực tuyến và đạt từ 60% trở lên ở bài kiểm tra cuối khóa${exam ? " (6 điểm trên 10)" : ""}, chứng chỉ Aenglish của bạn được cấp trực tuyến ngay.${exam ? " Đây không phải kết quả thi chính thức." : ""}`,
+      vi: `Hoàn thành ${unitCountOf(c.level)} bài trực tuyến và đạt từ 60% trở lên ở bài kiểm tra cuối khóa${exam ? " (6 điểm trên 10)" : ""}, chứng chỉ Aenglish của bạn được cấp trực tuyến ngay.${exam ? " Đây không phải kết quả thi chính thức." : ""}`,
     },
   ];
 

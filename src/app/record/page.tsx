@@ -126,7 +126,7 @@ export default async function RecordPage({ searchParams }: { searchParams: Promi
                   <li key={lv}>
                     <p className="font-bold">{courseTitle(lv)}</p>
                     <p>
-                      Units done: {c.doneUnits} of 12 · End-of-course test: {c.test ? `${c.test.pct}%` : "not taken yet"}
+                      Units done: {c.doneUnits} of {c.units.length} · End-of-course test: {c.test ? `${c.test.pct}%` : "not taken yet"}
                       {c.eligible && c.completedOn ? ` · Certificate earned ${day(c.completedOn)}` : ""}
                     </p>
                   </li>

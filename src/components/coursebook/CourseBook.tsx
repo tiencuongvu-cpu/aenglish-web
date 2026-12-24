@@ -8,7 +8,7 @@ import {
   TONE_ICON,
   type Tone,
 } from "@/components/book/parts";
-import { planOf, UNIT_PARTS, UNIT_PARTS_IELTS } from "@/lib/course/framework";
+import { lastUnitOf, planOf, UNIT_PARTS, UNIT_PARTS_IELTS } from "@/lib/course/framework";
 import type { CourseCheck, CourseUnit, Exercise } from "@/lib/course/types";
 import { answersOf, numberedThrough, numberedTitle, startsOf } from "./Exercise";
 import Check from "./Check";
@@ -224,7 +224,7 @@ function BookMap({ level, have }: { level: string; have: Set<number> }) {
       </table>
       <p className="bk-toc-note">
         Review 1 comes after Unit 6; Review 2 and the{" "}
-        {isIeltsBook(level) || isExamBook(level) ? "end-of-course" : "end-of-level"} test come after Unit 12
+        {isIeltsBook(level) || isExamBook(level) ? "end-of-course" : "end-of-level"} test come after Unit {lastUnitOf(level)}
         {isExamBook(level) ? ", followed by Mock exams 1 to 6 in the exact format of the paper" : ""}. The audio scripts and the answer key are at the back of
         the book.
       </p>
@@ -475,7 +475,7 @@ export default function CourseBook({
             .filter(
               (c) =>
                 (u.no === 6 && c.code.endsWith("-R1")) ||
-                (u.no === 12 && !c.code.endsWith("-R1")),
+                (u.no === lastUnitOf(level) && !c.code.endsWith("-R1")),
             )
             .map((c) => (
               <Check key={c.code} c={c} vn={vn} />

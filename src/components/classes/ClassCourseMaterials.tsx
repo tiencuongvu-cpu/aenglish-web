@@ -1,4 +1,5 @@
 import { statSync } from "node:fs";
+import { unitCountOf } from "@/lib/course/framework";
 import { bookFile } from "@/lib/course/book-files";
 import path from "node:path";
 import Link from "next/link";
@@ -77,7 +78,7 @@ export default function ClassCourseMaterials({ course, teacher, className = "", 
           <p className="eyebrow">Everything for this class</p>
           <h2 className="h2 text-2xl">{c.name}</h2>
           <p className="mt-1 text-sm text-mute">
-            {c.weeks} weeks · {c.series !== "core" ? "Starter unit · " : ""}12 units · 2 reviews · final test{c.series === "exam10" ? " · 6 mock exams" : ""} · {withAudio} unit recordings. Tap a skill to go straight to it.
+            {c.weeks} weeks · {c.series !== "core" ? "Starter unit · " : ""}{unitCountOf(c.level)} units · 2 reviews · final test{c.series === "exam10" ? " · 6 mock exams" : ""} · {withAudio} unit recordings. Tap a skill to go straight to it.
           </p>
         </div>
         <span className={`badge text-white ${color.solid}`}>{c.short}</span>

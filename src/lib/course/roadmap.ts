@@ -5,7 +5,7 @@
  * Built on the server from the unit data, so the roadmap always matches the books and the lessons.
  */
 import { courseOfLevel, schedule, type Day } from "./catalogue";
-import { planOf } from "./framework";
+import { lastUnitOf, planOf, unitNosOf } from "./framework";
 import { isCambridge, type Exercise } from "./types";
 import { audioSrc, coursePath, findCheck, findUnit, isExamLevel, isIeltsLevel, unitSlug } from "./online";
 import { coreItemHref } from "@/lib/book/web";
@@ -60,10 +60,10 @@ export function courseRoadmap(level: string): Roadmap | null {
   const daysOf = (code: string) => weeks.filter((w) => w.code?.toUpperCase() === code).map((w) => w.days.filter((d) => !d.code)).concat(weeks.flatMap((w) => w.days.filter((d) => d.code === code).map((d) => [d])));
   const exam = isExamLevel(lv);
 
-  for (let n = plan.starter ? 0 : 1; n <= 12; n++) {
+  for (const n of [...(plan.starter ? [0] : []), ...unitNosOf(lv)]) {
     const code = `${lv}-${String(n).padStart(2, "0")}`;
     const u = findUnit(code);
-    const p = n === 0 ? plan.starter : plan.units[n - 1];
+    const p = n === 0 ? plan.starter : plan.units.find((x) => x.no === n);
     if (!u || !p) continue;
     const cam = isCambridge(u.speaking);
     const count: Partial<Record<Skill, number>> = {
@@ -103,7 +103,7 @@ export function courseRoadmap(level: string): Roadmap | null {
       book: coreItemHref(code),
       audio: audioSrc(code),
     });
-    if (n === 6 || n === 12) pushCheck(n === 6 ? "R1" : "R2");
+    if (n === 6 || n === lastUnitOf(lv)) pushCheck(n === 6 ? "R1" : "R2");
   }
   pushCheck("T");
   // Mock exams go right after the stop of the week they are set in.

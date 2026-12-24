@@ -14,6 +14,7 @@ import { coreItemHref } from "@/lib/book/web";
 import { courseOfLevel, schedule, type Day } from "./catalogue";
 import { CAMBRIDGE, CEFR, IELTS_BANDS, IELTS_CRITERION_NAME, TARGET, aboveBand, belowBand, metBand, type Band, type Cefr, type CefrSkill, type IeltsCriterion } from "./descriptors";
 import { coursePath } from "./online";
+import { lastUnitOf, unitCountOf } from "./framework";
 import { unitLabel } from "./types";
 import { SHEET_NAME } from "./practice";
 import { unitGuide, type ClassPlan } from "./teacher";
@@ -539,7 +540,7 @@ function checkForm(c: CourseCheck): StageForm {
         {
           id: "units-done",
           skill: "Study",
-          label: kind === "final" ? "All 12 units done online" : `Units of ${c.covers} done online`,
+          label: kind === "final" ? `All ${unitCountOf(lv)} units done online` : `Units of ${c.covers} done online`,
           ref: "Course record",
           developing: "One or two units not finished.",
           met: "Every unit finished online.",
@@ -566,7 +567,7 @@ function checkForm(c: CourseCheck): StageForm {
           ? ["Ready to book the exam", "Book the exam after 4–6 more weeks of practice on the weak skill", "Take the next course"]
           : ["Ready for the next level", "Next level, with extra practice on the weak skill", "Repeat key units before moving on"]
         : ["On track: carry on", "On track, with extra practice on one skill", "Not yet on track: agree a catch-up plan with the student and parents"],
-    rules: kind === "final" ? ["Certificate: all 12 units done online and 60% or more in the final test.", I ? "The report gives a band for each skill and the overall band, with the evidence." : "The report gives the CEFR level reached, with the evidence."] : undefined,
+    rules: kind === "final" ? [`Certificate: all ${unitCountOf(lv)} units done online and 60% or more in the final test.`, I ? "The report gives a band for each skill and the overall band, with the evidence." : "The report gives the CEFR level reached, with the evidence."] : undefined,
     comment: kind === "final" ? "Three lines for the report: progress since the start, strengths, and the plan for next steps." : "Two lines for the student and parents: progress so far and the plan for the next six units.",
   };
 }
@@ -624,7 +625,7 @@ function examCheckForm(c: CourseCheck, kind: StageKind, week: number[], pct: num
   };
 }
 
-/** The end-of-unit forms (12), Review 1 (mid-course), Review 2 and the final test, in course order. */
+/** The end-of-unit forms (12, or 14 for C2), Review 1 (mid-course), Review 2 and the final test, in course order. */
 export function stageForms(level: string): StageForm[] {
   const lv = level.toUpperCase() as Level;
   const units = COURSE_UNITS.filter((u) => u.level === lv).sort((a, b) => a.no - b.no);
@@ -633,7 +634,7 @@ export function stageForms(level: string): StageForm[] {
   for (const u of units) {
     out.push(unitForm(u));
     if (u.no === 6) checks.filter((c) => c.code.endsWith("R1")).forEach((c) => out.push(checkForm(c)));
-    if (u.no === 12) checks.filter((c) => c.code.endsWith("R2")).forEach((c) => out.push(checkForm(c)));
+    if (u.no === lastUnitOf(u.level)) checks.filter((c) => c.code.endsWith("R2")).forEach((c) => out.push(checkForm(c)));
   }
   checks.filter((c) => c.kind === "test").forEach((c) => out.push(checkForm(c)));
   return out;

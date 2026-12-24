@@ -1,4 +1,4 @@
-/** C2 End-of-level test (Units 1–12). Original material, written to the CEFR. */
+/** C2 End-of-level test (Units 1–14). Original material, written to the CEFR. */
 import type { CourseCheck } from "../types";
 
 export const C2_TEST: CourseCheck = {
@@ -6,9 +6,9 @@ export const C2_TEST: CourseCheck = {
   kind: "test",
   code: "C2-T",
   title: "End-of-level test",
-  covers: "Units 1–12",
+  covers: "Units 1–14",
   intro:
-    "This is the final test of Aenglish Core English. It covers all twelve units of Level C2 and takes about 2 hours: Reading (30 minutes), Language in use (40 minutes) and Writing (45 minutes), followed by a speaking test of about 16 minutes with a partner and your teacher. Work without a dictionary or your notes. The pass mark is 70%. The speaking and writing follow the Cambridge C2 Proficiency format, and the writing is marked for content, communicative achievement, organisation and language. The reading follows C2 Proficiency Reading Parts 5 and 7. A learner who passes comfortably is ready to work through the Academic IELTS series towards Band 8 and 9.",
+    "This is the final test of Aenglish Core English. It covers all fourteen units of Level C2 and takes about 2 hours: Reading (30 minutes), Language in use (40 minutes) and Writing (45 minutes), followed by a speaking test of about 16 minutes with a partner and your teacher. Work without a dictionary or your notes. The pass mark is 70%. The speaking and writing follow the Cambridge C2 Proficiency format, and the writing is marked for content, communicative achievement, organisation and language. The reading follows C2 Proficiency Reading Parts 5 and 7. A learner who passes comfortably is ready to work through the Academic IELTS series towards Band 8 and 9.",
 
   reading: {
     title: "The expert's dilemma",
@@ -86,9 +86,9 @@ export const C2_TEST: CourseCheck = {
     },
     {
       kind: "gaps",
-      title: "C. Vocabulary from Units 1–12",
+      title: "C. Vocabulary from Units 1–14",
       instruction:
-        "Complete each sentence with a word from the box. There are two extra words. Box: calibrate, testimony, enhancement, comparability, curate, consensus, statistically, acquiescence, eccentric, levy, charisma, dissenting, compound, appraisal.",
+        "Complete each sentence with a word from the box. There are two extra words. Box: calibrate, testimony, enhancement, comparability, curate, consensus, statistically, acquiescence, eccentric, levy, charisma, dissenting, compound, appraisal, retract, intensify.",
       items: [
         "Small errors can [[compound]] over time until they become serious.",
         "Eyewitness [[testimony]] is less reliable than many juries assume.",
@@ -102,6 +102,8 @@ export const C2_TEST: CourseCheck = {
         "Her [[charisma]] won people over, but it was her competence that kept them.",
         "The committee recorded two [[dissenting]] opinions.",
         "Experts must [[calibrate]] their confidence to the evidence.",
+        "The journal agreed to [[retract]] the paper once the error had been confirmed.",
+        "Competition for land is likely to [[intensify]] as more farms are rewilded.",
       ],
     },
     {

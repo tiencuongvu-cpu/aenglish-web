@@ -4,6 +4,7 @@
  * the teacher's book (PDF, view or download), and the teacher's notes. Teachers and the admin only: the teacher's
  * book and lesson plans hold the answer keys. The teacher's own courses come first.
  */
+import { unitCountOf } from "@/lib/course/framework";
 import { statSync } from "node:fs";
 import path from "node:path";
 import Link from "next/link";
@@ -74,7 +75,7 @@ function CourseResources({ c, open, classes }: { c: Course; open: boolean; class
         <section className="space-y-2">
           <h3 className="font-bold">1. The course</h3>
           <p className="text-sm text-mute">
-            {c.weeks} weeks, {c.classes} classes of {c.classMinutes} minutes, {c.series !== "core" ? "a Starter unit, " : ""}12 units, 2 reviews and a final test{c.series === "exam10" ? ", plus 6 mock exams" : ""}. The course plan shows every session, what to teach, the homework and the assessment form for each session and stage.
+            {c.weeks} weeks, {c.classes} classes of {c.classMinutes} minutes, {c.series !== "core" ? "a Starter unit, " : ""}{unitCountOf(c.level)} units, 2 reviews and a final test{c.series === "exam10" ? ", plus 6 mock exams" : ""}. The course plan shows every session, what to teach, the homework and the assessment form for each session and stage.
           </p>
           <div className="flex flex-wrap gap-2">
             <Link href={`/course/${lv}/assessment`} className="btn min-h-9 py-1">Course plan and assessment forms</Link>

@@ -7,7 +7,7 @@ import { COURSE_CHECKS, COURSE_UNITS } from "@/lib/course/units";
 import type { CourseCheck, CourseUnit, Level } from "@/lib/course/types";
 import { bookParts, type Chapter, type Part, type Unit } from "./build";
 import { courseOfLevel } from "@/lib/course/catalogue";
-import { planOf } from "@/lib/course/framework";
+import { lastUnitOf, planOf } from "@/lib/course/framework";
 import { unitLabel } from "@/lib/course/types";
 
 export type VolBook = "writing" | "speaking";
@@ -70,7 +70,7 @@ export function coreItems(level: Level): CoreItem[] {
   const out: CoreItem[] = [];
   for (const u of units) {
     out.push({ kind: "unit", u });
-    for (const c of checks) if ((u.no === 6 && c.code.endsWith("-R1")) || (u.no === 12 && !c.code.endsWith("-R1"))) out.push({ kind: "check", c });
+    for (const c of checks) if ((u.no === 6 && c.code.endsWith("-R1")) || (u.no === lastUnitOf(level) && !c.code.endsWith("-R1"))) out.push({ kind: "check", c });
   }
   return out;
 }

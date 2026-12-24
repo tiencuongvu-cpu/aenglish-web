@@ -1,14 +1,14 @@
-/** C2 Review 2 (after Unit 12). Original material, written to the CEFR. */
+/** C2 Review 2 (after Unit 14). Original material, written to the CEFR. */
 import type { CourseCheck } from "../types";
 
 export const C2_R2: CourseCheck = {
   level: "C2",
   kind: "review",
   code: "C2-R2",
-  title: "Review 2: Units 7–12",
-  covers: "Units 7–12",
+  title: "Review 2: Units 7–14",
+  covers: "Units 7–14",
   intro:
-    "This review covers Units 7–12: refutation and counter-argument, paraphrase and summary at precision, lexical precision with near-synonyms, discourse markers in speech, evaluation and hedging at expert level, and editing for accuracy and style, with the vocabulary of governance, science communication, privacy, creativity, climate justice and leadership. Work without the units, then check your answers and revisit any unit where you lost marks. Allow about 90 minutes: reading 20 minutes, language exercises 30 minutes and writing 40 minutes. Practise the speaking questions with a partner in class. The speaking and writing in this review use the IELTS format, as a bridge to the Academic IELTS courses.",
+    "This review covers Units 7–14: refutation and counter-argument, paraphrase and summary at precision, lexical precision with near-synonyms, discourse markers in speech, evaluation and hedging at expert level, perfect infinitives for deduction and distance, the future for prediction and probability, and editing for accuracy and style, with the vocabulary of governance, science communication, privacy, creativity, climate justice, scientific error, rewilding and leadership. Work without the units, then check your answers and revisit any unit where you lost marks. Allow about 90 minutes: reading 20 minutes, language exercises 30 minutes and writing 40 minutes. Practise the speaking questions with a partner in class. The speaking and writing in this review use the IELTS format, as a bridge to the Academic IELTS courses.",
 
   reading: {
     title: "The app that knew too much",
@@ -71,6 +71,8 @@ export const C2_R2: CourseCheck = {
         { q: "Which version is best edited?", options: ["Creative people are curious, they tolerate failure, and having patience.", "Creative people are curious, tolerate failure and are patient.", "Creative people, they are curious, tolerant of failure and patience."], answer: 1 },
         { q: "To refute an argument politely in an essay, which is most appropriate?", options: ["This argument is stupid.", "This argument, however, overlooks a crucial point.", "Nobody could believe this argument."], answer: 1 },
         { q: "The levy is ___: it takes a larger share of income from poorer households.", options: ["regressive", "progressive", "proportionate"], answer: 0 },
+        { q: "Three larger studies found no effect, so the original result is now thought ___ a fluke.", options: ["to be", "to have been", "having been"], answer: 1 },
+        { q: "The money is in place and the council has voted, so the new nature reserve ___ open next spring.", options: ["is set to", "is on the point of", "might possibly"], answer: 0 },
       ],
     },
     {
@@ -86,13 +88,15 @@ export const C2_R2: CourseCheck = {
         "[[Hardly|Scarcely|Barely]] had the report been published when the criticism began.",
         "Few, if [[any]], of the countries have met their targets.",
         "The study is, to put it [[mildly]], open to question.",
+        "Some landowners are on the point [[of]] following the estate's example.",
+        "The samples were sealed, so they [[can't|cannot]] have been contaminated.",
       ],
     },
     {
       kind: "gaps",
-      title: "C. Vocabulary from Units 7–12",
+      title: "C. Vocabulary from Units 7–14",
       instruction:
-        "Complete each sentence with a word from the box. There are two extra words. Box: legitimacy, compliance, hypothesis, distortion, intrusive, discretion, serendipity, incubation, mitigation, vulnerable, delegate, accountability, dichotomy, graspable.",
+        "Complete each sentence with a word from the box. There are two extra words. Box: legitimacy, compliance, hypothesis, distortion, intrusive, discretion, serendipity, incubation, mitigation, vulnerable, delegate, accountability, dichotomy, graspable, spurious, habitat.",
       items: [
         "An international body loses [[legitimacy]] when powerful members ignore its rulings.",
         "[[Compliance]] with the new rules has been patchy.",
@@ -106,6 +110,8 @@ export const C2_R2: CourseCheck = {
         "Public officials must accept [[accountability]] for how they spend taxpayers' money.",
         "The choice is often presented as a false [[dichotomy]] between growth and the environment.",
         "The scientist's job is to make complex findings [[graspable]] without oversimplifying them.",
+        "The apparent link between the two trends turned out to be [[spurious]].",
+        "Draining the marsh destroyed the [[habitat]] of several rare birds.",
       ],
     },
     {

@@ -6,7 +6,7 @@ import { hasLoginCookie } from "@/components/progress/LessonProgress";
 
 type Row = { slug: string; score: number; total: number; done_parts: number; all_parts: number };
 
-/** "7 of 12 units done · test 82%" on a course page, with the certificate link once it is earned. */
+/** "7 of 12 units done (14 in C2) · test 82%" on a course page, with the certificate link once it is earned. */
 export default function CourseProgress({ level, unitSlugs, testSlug, pass }: { level: string; unitSlugs: string[]; testSlug: string; pass: number }) {
   const [rows, setRows] = useState<Map<string, Row> | null>(null);
   useEffect(() => {

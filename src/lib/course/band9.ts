@@ -72,7 +72,9 @@ export const BAND9_LINKS: Record<string, Row> = {
   "C2-09": { g: [20], v: [1, 3], skill: "lexis" },
   "C2-10": { g: [24], v: [22, 24], speaking: 3 },
   "C2-11": { g: [23, 21], v: [11, 9], ...T2("opinion") },
-  "C2-12": { g: [20, 19], v: [1], skill: "mock", speaking: 2 },
+  "C2-12": { g: [4, 23], v: [17, 3], skill: "reading" },
+  "C2-13": { g: [4, 22], v: [11, 22], speaking: 3 },
+  "C2-14": { g: [20, 19], v: [1], skill: "mock", speaking: 2 },
   /* Academic IELTS Band 5–7: tests at Band 5–6 and 6–7, none used twice in the course. */
   "I5-01": { r: [7], rt: ["reading-14", 1, "True, False, Not Given"], l: [12, 7], lt: ["listening-12", 1, "form completion"], g: [4, 23], v: [10], ...T2("opinion"), speaking: 1 },
   "I5-02": { r: [9], rt: ["reading-18", 2, "matching headings"], l: [10, 13], lt: ["listening-04", 2, "map labelling"], g: [17, 22], v: [21, 6], ...T1("bar"), speaking: 2 },

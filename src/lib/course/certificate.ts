@@ -1,11 +1,12 @@
 /**
  * Course completion and the certificate (automatic, no teacher step): a student who has finished all
- * 12 units of a course online and scored at least PASS_PCT in its end-of-course test gets a certificate
+ * units of a course online (12, or 14 for C2) and scored at least PASS_PCT in its end-of-course test gets a certificate
  * at /course/<level>/certificate, ready to print or save as PDF. Reads lesson_results only.
  */
 import { createHash } from "node:crypto";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { courseNameOf, isExamLevel, isIeltsLevel, levelLabel, unitSlug } from "./online";
+import { unitNosOf } from "./framework";
 
 export const PASS_PCT = 60;
 
@@ -32,12 +33,12 @@ export function statusFromRows(rows: Row[], level: string): CourseStatus {
   const t = by.get(unitSlug(`${lv}-T`));
   const test = t && t.total > 0 ? { pct: Math.round((t.score / t.total) * 100), date: t.updated_at } : null;
   const doneUnits = units.filter((u) => u.done).length;
-  const eligible = doneUnits === 12 && !!test && test.pct >= PASS_PCT;
+  const eligible = doneUnits === codes.length && !!test && test.pct >= PASS_PCT;
   const completedOn = eligible ? [test!.date, ...codes.map((c) => by.get(unitSlug(c))!.updated_at)].sort().at(-1)! : null;
   return { units, doneUnits, test, eligible, completedOn };
 }
 
-const courseCodes = (lv: string) => Array.from({ length: 12 }, (_, i) => `${lv}-${pad(i + 1)}`);
+const courseCodes = (lv: string) => unitNosOf(lv).map((n) => `${lv}-${pad(n)}`);
 
 export async function courseStatus(supabase: SupabaseClient, studentId: string, level: string): Promise<CourseStatus> {
   const lv = level.toUpperCase();

@@ -3,7 +3,7 @@ import CourseTabs from "@/components/course/CourseTabs";
 import LevelChip from "@/components/LevelChip";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
-import { COURSE_FRAMEWORK, EXAM10_FRAMEWORK, IELTS_FRAMEWORK, type LevelPlan } from "@/lib/course/framework";
+import { COURSE_FRAMEWORK, EXAM10_FRAMEWORK, IELTS_FRAMEWORK, type LevelPlan, unitCountOf } from "@/lib/course/framework";
 import { COURSE_NAME, EXAM10_COURSE_NAME, IELTS_COURSE_NAME, levelItems } from "@/lib/course/online";
 
 export const metadata = {
@@ -70,7 +70,7 @@ function LevelCard({ l }: { l: LevelPlan }) {
       <h2 className="mt-4 font-display text-2xl font-bold">{exam ? "Grade 10 Entrance English" : ielts ? `Academic IELTS ${l.name}` : `${l.code} ${l.name}`}</h2>
       <p className="mt-2 text-ink-2">{l.aim}</p>
       <p className="mt-4 text-sm font-semibold text-mute">
-        {ready} of 12 units online · {l.hours}
+        {ready} of {unitCountOf(l.code)} units online · {l.hours}
       </p>
     </Link>
   );

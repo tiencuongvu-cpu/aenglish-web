@@ -147,7 +147,7 @@ if (dup.length) errors.push(`duplicate codes: ${dup.join(", ")}`);
 for (const L of ALL_PLANS()) {
   const have = COURSE_UNITS.filter((u) => u.level === L.code && u.no > 0).length;
   if (L.starter && !COURSE_UNITS.some((u) => u.level === L.code && u.no === 0)) errors.push(`${L.code}: no Starter unit`);
-  if (!only && have !== 12) warns.push(`${L.code}: ${have} of 12 units`);
+  if (!only && have !== L.units.filter((x) => x.no > 0).length) warns.push(`${L.code}: ${have} of ${L.units.filter((x) => x.no > 0).length} units`);
 }
 // The IELTS courses' Grammar and Vocabulary book units must exist, and the title list must match the books.
 if (readFileSync(join(__dirname, "../../src/lib/course/book-unit-titles.ts"), "utf8") !== bookUnitTitles())

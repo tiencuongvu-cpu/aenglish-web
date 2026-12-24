@@ -75,7 +75,7 @@ export const getMock = (id: string) => MOCK_TESTS.find((m) => m.id === id);
 export const isMockId = (id: unknown): id is string => typeof id === "string" && MOCK_TESTS.some((m) => m.id === id);
 
 export const STEP_INFO: Record<MockStep, { label: string; time: string; what: string }> = {
-  listening: { label: "Listening", time: "about 32 minutes", what: "One recording with all four parts, 40 questions, then 2 minutes to check. You hear it once and the clock runs like the real test." },
+  listening: { label: "Listening", time: "about 25 minutes", what: "One recording with all four parts and 40 questions, with time to read the questions before each part, then 2 minutes to check. You hear it once and the clock runs like the real test." },
   reading: { label: "Reading", time: "60 minutes", what: "Three Academic passages on one page, 40 questions. The test ends when the 60 minutes run out." },
   writing1: { label: "Writing Task 1", time: "20 minutes", what: "Describe the chart or diagram in at least 150 words." },
   writing2: { label: "Writing Task 2", time: "40 minutes", what: "An essay of at least 250 words. Task 2 counts twice as much as Task 1." },

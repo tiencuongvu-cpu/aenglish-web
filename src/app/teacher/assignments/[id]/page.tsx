@@ -98,7 +98,7 @@ export default async function AssignmentMarking({ params }: { params: Promise<{ 
             <p className="mt-4 text-sm">
               {a.ielts_kind === "reading" || a.ielts_kind === "listening"
                 ? `IELTS ${a.ielts_kind === "reading" ? "Reading" : "Listening"} test: the site marks each student's test and hands in the band with every answer.`
-                : `IELTS ${a.ielts_kind} task: students' answers are marked by the AI examiner and handed in automatically.`}{" "}
+                : `IELTS ${a.ielts_kind} task: students' answers are marked by the AI examiners and handed in automatically.`}{" "}
               <Link className="font-bold underline" href={ieltsHref(a.ielts_kind, a.ielts_item)}>{a.ielts_kind === "reading" || a.ielts_kind === "listening" ? "Open the test" : "Open the question"}</Link>
             </p>
           )}

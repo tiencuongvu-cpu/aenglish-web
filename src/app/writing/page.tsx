@@ -58,7 +58,7 @@ export default async function WritingHub({ searchParams }: { searchParams: Promi
               <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Academic IELTS · Writing</p>
               <h1 className="mt-3 font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">Write it. Get marked. Reach Band 9.</h1>
               <p className="mt-4 max-w-xl text-lg text-white/85">
-                {TASK1.length} Task 1 reports and {TASK2.length} Task 2 essays, written in the style of the real test. Every question has a plan, two Band 9 answers explained criterion by criterion, and an AI examiner for members.
+                {TASK1.length} Task 1 reports and {TASK2.length} Task 2 essays, written in the style of the real test. Every question has a plan, two Band 9 answers explained criterion by criterion, and marking by a panel of AI examiners for members.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link prefetch={false} href="/writing?task=1" className="btn btn-accent btn-lg">Task 1 questions</Link>

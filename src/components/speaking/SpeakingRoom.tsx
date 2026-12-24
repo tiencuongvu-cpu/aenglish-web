@@ -287,7 +287,7 @@ export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentI
           <h3 className="h2">All done! {answers.filter(Boolean).length} answers recorded.</h3>
           {signedIn ? (
             <>
-              <p className="text-sm text-ink-2">The AI examiner gives a band for Fluency, Vocabulary, Grammar and Pronunciation, comments on every answer and shows a better version of each.</p>
+              <p className="text-sm text-ink-2">A panel of AI examiners gives a band for Fluency, Vocabulary, Grammar and Pronunciation, comments on every answer and shows a better version of each.</p>
               <button type="button" className="btn btn-accent btn-lg" onClick={submit} disabled={busy}>{busy ? STAGES[stage] : "Get my band and feedback"}</button>
             </>
           ) : (

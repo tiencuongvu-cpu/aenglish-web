@@ -325,7 +325,7 @@ export default async function Home() {
         {(() => {
           const c = testCounts();
           const skills: [string, string, string, string][] = [
-            ["Writing", `${TASK1.length + TASK2.length} Task 1 and Task 2 questions. The AI examiner gives a band for each criterion and shows, line by line, what a Band 9 answer does differently.`, "/ielts/learn/writing", "/writing"],
+            ["Writing", `${TASK1.length + TASK2.length} Task 1 and Task 2 questions. A panel of AI examiners gives a band for each criterion and shows, line by line, what a Band 9 answer does differently.`, "/ielts/learn/writing", "/writing"],
             ["Speaking", `${PART1.length + PART2.length} Part 1 topics and Part 2 cards. Speak into your phone, get a band for each criterion and a better version of every answer.`, "/ielts/learn/speaking", "/speaking"],
             ["Reading", `${c.reading} full Academic tests, plus practice by question type: True/False/Not Given, headings, matching and more.`, "/ielts/learn/reading", "/tests"],
             ["Listening", `${c.listening} full tests with natural voices, plus practice by part and question type, with the script for every answer.`, "/ielts/learn/listening", "/tests"],
@@ -499,7 +499,7 @@ export default async function Home() {
                 <p className="eyebrow">Courses</p>
                 <h2 className="section-title mt-3">Nine courses, two clear paths</h2>
                 <p className="mt-4 text-lg text-mute">
-                  <b className="text-ink">Core English</b> takes you through the six CEFR levels from A1 to C2. <b className="text-ink">Academic IELTS</b> trains you for the exam in three steps, from Band 5 to Band 9. Every course has small online classes with a teacher, a unit online each week and homework for every day.
+                  <b className="text-ink">Core English</b> takes you through the six CEFR levels from A1 to C2, with lessons set in the UK and Cambridge exam formats from B2. <b className="text-ink">Academic IELTS</b> trains you for the exam in three steps, from Band 5 to Band 9. Every course has small online classes with a teacher, a unit online each week and homework for every day.
                 </p>
               </div>
               <Link href="/courses" className="btn-soft">Compare all courses →</Link>

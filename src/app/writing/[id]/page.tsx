@@ -156,7 +156,7 @@ export default async function WritingPromptPage({ params, searchParams }: { para
                 <p className="eyebrow">{mock ? `${mock.title} · ${p.task === 1 ? "20" : "40"} minutes` : "Step 3"}</p>
                 <h2 className="font-display text-3xl font-extrabold">Write your answer</h2>
               </div>
-              <p className="text-sm text-mute">An AI examiner gives a band for each criterion, corrections and a Band 9 rewrite.</p>
+              <p className="text-sm text-mute">A panel of AI examiners gives a band for each criterion, corrections and a Band 9 rewrite.</p>
             </div>
             {classTask && <ClassTaskBanner task={classTask} />}
             <WritingDesk promptId={p.id} task={p.task} signedIn={!!user} assignmentId={mock ? null : (classTask?.id ?? null)} mock={mock?.id} />

@@ -95,7 +95,7 @@ export default async function SpeakingAttemptPage({ params }: { params: Promise<
               <div className="rounded-2xl bg-butter-100 p-4 lg:col-span-2">
                 {speakingAiEnabled() ? (
                   <>
-                    <p className="mb-2 text-sm font-semibold">This is a quick automatic estimate. The AI examiner was busy, so you have not yet had feedback on each answer.</p>
+                    <p className="mb-2 text-sm font-semibold">This is a quick automatic estimate. The AI examiners were busy, so you have not yet had feedback on each answer.</p>
                     <RemarkButton attemptId={a.id} api="/api/speaking" />
                   </>
                 ) : (

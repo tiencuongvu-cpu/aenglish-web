@@ -76,7 +76,7 @@ export const FAQ = [
   },
   {
     q: "How does feedback work?",
-    a: "You hand in your writing or a voice recording on the website. The AI marks it at once against the IELTS band descriptors and explains each mark, and on our courses your teacher checks the mark and adds personal comments. Your dashboard then updates your scores, streak and points.",
+    a: "You hand in your writing or a voice recording on the website. Two AI examiners mark it at once against the IELTS band descriptors, a third joins when they disagree, and every mark is explained. On our courses your teacher checks the mark and adds personal comments. Your dashboard then updates your scores, streak and points.",
   },
   {
     q: "What is free, and what costs money?",

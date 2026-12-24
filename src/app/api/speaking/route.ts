@@ -60,7 +60,7 @@ export async function POST(req: Request) {
     if (att.engine === "ai") return bad("This attempt already has full AI feedback.");
     if (!speakingAiEnabled()) return bad("AI marking is not switched on yet. Your quick estimate is saved.", 503);
     const r = await markSpeaking(att.mode as SpeakMode, att.set_id, att.answers as SpokenAnswer[]);
-    if (r.engine !== "ai") return bad("The AI examiner is still busy. Please try again in a few minutes.", 503);
+    if (r.engine !== "ai") return bad("The AI examiners are still busy. Please try again in a few minutes.", 503);
     await admin.from("speaking_attempts").update({ ...r.bands, overall: r.overall, feedback: r.feedback, engine: r.engine, model: r.model ?? null }).eq("id", att.id);
     after(() => refreshSummary(user.id).catch((e) => console.error("Summary:", (e as Error).message)));
     return NextResponse.json({ id: att.id, engine: r.engine, overall: r.overall });

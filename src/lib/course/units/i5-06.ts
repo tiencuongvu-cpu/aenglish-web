@@ -29,12 +29,12 @@ export const I5_06: CourseUnit = {
 
   reading: {
     title: "A quiet revolution",
-    lead: "In little more than a decade, smartphones and the internet have changed how people in Vietnam buy, sell, work and learn. Who has gained, and what has the change cost?",
+    lead: "In little more than a decade, smartphones and the internet have changed how people in India buy, sell, work and learn. Who has gained, and what has the change cost?",
     paras: [
-      "At a busy covered market in Đống Đa district, Mrs Lê Thị Hoa has sold fruit from the same stall for almost twenty years. Until quite recently, every sale ended in the same way: a customer handed over a note, and she searched in a plastic box for the change. Today, a small card with a printed QR code hangs above her mangoes, and most customers simply scan it with their phones. Mrs Hoa, who had never used a bank account before 2019, now receives about 70% of her income this way. \"At first I was afraid I would lose money,\" she says. \"Now I'm afraid of having too much cash.\"",
-      "Stories like hers show how quietly technology has entered everyday life in Vietnam. Devices that were once expensive luxuries have become ordinary tools, and the change has happened in little more than a decade. In a survey of 2,000 adults carried out by a university research team in Hà Nội, nine out of ten respondents owned a smartphone, and most said they could not imagine a day without one. When the researchers asked participants to record their habits for a week, they found that the average person checked their phone 96 times a day, or roughly once every ten minutes while awake.",
-      "For people who live far from big cities, the benefits can be considerable. Mr Phan Văn Lực grows oranges in a hilly part of Nghệ An, where the nearest wholesale market is three hours away by road. A few years ago, he had to accept whatever price the traders who visited his village offered him. Now he uses an app which sends him weather warnings and market prices, and he sells part of his harvest directly to customers in Hà Nội through an online group. Since a reliable internet connection reached his village in 2020, he says, his income has risen by almost a third.",
-      "Technology is not only something that Vietnam imports; it is increasingly something that it invents. A team of engineering students in Đà Nẵng, supported by a small grant from their university, has developed a sensor which floats in fish ponds and measures the amount of oxygen in the water. When the level falls too low, it sends a message to the farmer's phone, so that pumps can be switched on before the fish die. The whole device costs less than a tenth of the price of imported equipment. Experts call this kind of thinking frugal innovation: designing simple, affordable products for people whose needs large companies often ignore.",
+      "At a busy covered market in Pune, Mrs Lakshmi Rao has sold fruit from the same stall for almost twenty years. Until quite recently, every sale ended in the same way: a customer handed over a note, and she searched in a plastic box for the change. Today, a small card with a printed QR code hangs above her mangoes, and most customers simply scan it with their phones. Mrs Rao, who had never used a bank account before 2019, now receives about 70% of her income this way. \"At first I was afraid I would lose money,\" she says. \"Now I'm afraid of having too much cash.\"",
+      "Stories like hers show how quietly technology has entered everyday life in India. Devices that were once expensive luxuries have become ordinary tools, and the change has happened in little more than a decade. In a survey of 2,000 adults carried out by a university research team in Delhi, nine out of ten respondents owned a smartphone, and most said they could not imagine a day without one. When the researchers asked participants to record their habits for a week, they found that the average person checked their phone 96 times a day, or roughly once every ten minutes while awake.",
+      "For people who live far from big cities, the benefits can be considerable. Mr Ravi Patil grows oranges in a hilly part of Maharashtra, where the nearest wholesale market is three hours away by road. A few years ago, he had to accept whatever price the traders who visited his village offered him. Now he uses an app which sends him weather warnings and market prices, and he sells part of his harvest directly to customers in Mumbai through an online group. Since a reliable internet connection reached his village in 2020, he says, his income has risen by almost a third.",
+      "Technology is not only something that India imports; it is increasingly something that it invents. A team of engineering students in Kochi, supported by a small grant from their university, has developed a sensor which floats in fish ponds and measures the amount of oxygen in the water. When the level falls too low, it sends a message to the farmer's phone, so that pumps can be switched on before the fish die. The whole device costs less than a tenth of the price of imported equipment. Experts call this kind of thinking frugal innovation: designing simple, affordable products for people whose needs large companies often ignore.",
       "Yet the same devices that make life easier also bring new problems. Distraction is perhaps the most obvious. In a study of 600 secondary school students, those who kept their phones in their bedrooms at night slept, on average, 40 minutes less than those who left them in another room. Teachers who took part in the study said that students found it harder to read a long text without checking a screen, and several schools have since asked students to hand in their phones at the start of the day.",
       "Older people face a different risk. Many of them came to the internet late, and some remain unfamiliar with the warning signs of fraud. Scam messages, which often pretend to come from a bank or a delivery company, ask users to click a link or share a code, and older users are more likely to follow these instructions. This is one side of what researchers call the digital divide: the gap between those who can use technology confidently and those who cannot. To narrow it, some public libraries now run free classes where older residents learn to download apps, make video calls and recognise scams.",
       "None of this means that technology is good or bad in itself. The same phone can connect a farmer to a market or keep a teenager awake until two in the morning. Perhaps the real question is how products are designed and how people choose to use them. Companies have a responsibility to make their apps safe and user-friendly, but users, families and schools also need to decide where technology belongs in their lives, and where it does not.",
@@ -60,7 +60,7 @@ export const I5_06: CourseUnit = {
         title: "IELTS Reading: True / False / Not Given",
         instruction: "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
-          { q: "Most of Mrs Hoa's income now comes from payments made by phone.", answer: "TRUE" },
+          { q: "Most of Mrs Rao's income now comes from payments made by phone.", answer: "TRUE" },
           { q: "In the survey, older adults were less likely to own a smartphone than younger adults.", answer: "NOT GIVEN" },
           { q: "The students' sensor costs about the same as imported equipment.", answer: "FALSE" },
           { q: "Students who kept their phones in their bedrooms at night got less sleep than those who did not.", answer: "TRUE" },
@@ -71,7 +71,7 @@ export const I5_06: CourseUnit = {
         title: "IELTS Reading: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
         items: [
-          "Mr Lực's app sends him weather warnings and [[market prices]].",
+          "Mr Patil's app sends him weather warnings and [[market prices]].",
           "The students' sensor measures how much [[oxygen]] there is in the water.",
           "Some public [[libraries]] offer free classes to help older people use technology safely.",
         ],
@@ -130,11 +130,11 @@ export const I5_06: CourseUnit = {
   grammar: {
     title: "Defining and non-defining relative clauses",
     notice:
-      "Find these sentences in the passage. In which ones could you remove the relative clause and still know exactly who or what the writer means? Which ones have commas? Mrs Hoa, who had never used a bank account before 2019, now receives about 70% of her income this way. / He uses an app which sends him weather warnings and market prices. / Scam messages, which often pretend to come from a bank or a delivery company, ask users to click a link. / Those who kept their phones in their bedrooms at night slept, on average, 40 minutes less.",
+      "Find these sentences in the passage. In which ones could you remove the relative clause and still know exactly who or what the writer means? Which ones have commas? Mrs Rao, who had never used a bank account before 2019, now receives about 70% of her income this way. / He uses an app which sends him weather warnings and market prices. / Scam messages, which often pretend to come from a bank or a delivery company, ask users to click a link. / Those who kept their phones in their bedrooms at night slept, on average, 40 minutes less.",
     rules: [
       ["defining: noun + who / that (people), no commas", "those who kept their phones in their bedrooms at night slept, on average, 40 minutes less", "Tells us WHICH people. Without it the sentence does not make sense. Useful in Task 2: People who work from home …"],
       ["defining: noun + which / that (things), no commas", "he uses an app which sends him weather warnings and market prices", "Tells us WHICH thing. If the relative pronoun is the object, you can leave it out: the app (that) I use most."],
-      ["non-defining: , who / which … , (commas)", "Mrs Hoa, who had never used a bank account before 2019, now receives about 70% of her income this way.", "Extra information about someone or something already clear. Use commas, and never use that."],
+      ["non-defining: , who / which … , (commas)", "Mrs Rao, who had never used a bank account before 2019, now receives about 70% of her income this way.", "Extra information about someone or something already clear. Use commas, and never use that."],
       ["whose (possession) and where (place)", "for people whose needs large companies often ignore", "whose = his / her / their; where = in which. A village where the internet is slow; a farmer whose income has risen."],
       ["sentence + , which … (comment on the whole idea)", "which saves a lot of time when they're revising", "which refers to the whole previous idea. Very useful in Speaking to add a comment: I read on the bus, which helps me relax."],
     ],
@@ -163,7 +163,7 @@ export const I5_06: CourseUnit = {
         title: "B. Join the sentences",
         instruction: "Complete the second sentence so that it means the same as the first two. Use who, which, whose or where, and add commas only where they are needed.",
         items: [
-          "Mrs Hoa sells fruit at a market. She now accepts QR payments. → Mrs Hoa, [[who]] sells fruit at a market, now accepts QR payments.",
+          "Mrs Rao sells fruit at a market. She now accepts QR payments. → Mrs Rao, [[who]] sells fruit at a market, now accepts QR payments.",
           "I use an app. It teaches me ten new words a day. → I use an app [[which|that]] teaches me ten new words a day.",
           "My cousin is an engineer. His sensor won a national prize. → My cousin is an engineer [[whose]] sensor won a national prize.",
           "We visited a village. The internet arrived there only in 2020. → We visited a village [[where]] the internet arrived only in 2020.",
@@ -390,7 +390,7 @@ export const I5_06: CourseUnit = {
   study: {
     grammar: [
       ["defining clause with who (no commas)", "those who kept their phones in their bedrooms at night slept, on average, 40 minutes less", "tells us which people; no commas"],
-      ["non-defining clause with who (commas)", "Mrs Hoa, who had never used a bank account before 2019, now receives about 70% of her income this way.", "extra information; never use that"],
+      ["non-defining clause with who (commas)", "Mrs Rao, who had never used a bank account before 2019, now receives about 70% of her income this way.", "extra information; never use that"],
       ["whose for possession", "people whose needs large companies often ignore", "whose = their"],
       [", which … to comment on a whole idea", "I read on the bus on my way to work, which takes about forty minutes", "adds a comment in speech and writing"],
     ],
@@ -426,7 +426,7 @@ export const I5_06: CourseUnit = {
       title: "Unit review",
       instruction: "Complete the sentences. Use one word in each gap.",
       items: [
-        "Mrs Hoa, [[who]] sells fruit, now accepts QR payments.",
+        "Mrs Rao, [[who]] sells fruit, now accepts QR payments.",
         "Farmers [[whose]] ponds have a sensor lose fewer fish.",
         "This is the library [[where]] older people learn to use video calls.",
         "I switch off my phone at night, [[which]] helps me sleep.",

@@ -208,6 +208,8 @@ export const I7_10: CourseUnit = {
       ["Daniel", "Ah, right. Yeah, she's fine on the flat, but not for that long. What would you suggest?"],
       ["Linh", "Our Craft Villages tour's probably a better fit. It's mostly by minibus, and you visit a silk-weaving village in the morning and a pottery village after lunch. Kids usually love it, because they get to have a go on the potter's wheel."],
       ["Daniel", "Oh, he'd love that. OK, let's go with the Craft Villages one."],
+      ["Linh", "I should say it's quite a long day. There's about an hour in the minibus each way, and you'll be back at your hotel at about half past five."],
+      ["Daniel", "That's fine. He's got a tablet for the journey, and my mum likes to sleep in the car anyway."],
       ["Linh", "Great. Can I take your name?"],
       ["Daniel", "Daniel Pellow. That's P-E-double L-O-W."],
       ["Linh", "P-E-L-L-O-W. Thanks. And which day were you thinking of?"],
@@ -226,6 +228,9 @@ export const I7_10: CourseUnit = {
       ["Daniel", "Right. Oh, one more thing. My son's allergic to peanuts. Is that a problem with lunch?"],
       ["Linh", "Not at all. I'll put it on the booking, and the restaurant'll prepare his food separately. Peanuts, you said? Not all nuts?"],
       ["Daniel", "Just peanuts."],
+      ["Linh", "And does he carry medicine with him, just in case?"],
+      ["Daniel", "He does, yes. It's always in the front pocket of his bag, but it'd be good if the guide knew that too."],
+      ["Linh", "I'll add it to the notes. All our guides are trained in first aid as well, so he'll be in safe hands."],
       ["Linh", "Got it. Is there anything else you'd like on the itinerary? Some families add a stop at a temple on the way back."],
       ["Daniel", "I think we'll be pretty tired by then. Let's keep it as it is."],
       ["Linh", "Sure. To confirm the booking, I'll need a deposit of twenty per cent. I can email you a payment link, or you can pay in cash at our office."],
@@ -259,7 +264,7 @@ export const I7_10: CourseUnit = {
         ],
       },
     ],
-    pause: 23,
+    pause: 25,
   },
 
   pron: {

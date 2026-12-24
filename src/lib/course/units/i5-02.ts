@@ -214,6 +214,7 @@ export const I5_02: CourseUnit = {
     script: [
       ["Hannah", "Good morning, everyone, and welcome to Lake View. My name's Hannah Reid, and I'm the community officer for the new town. Most of you have moved in over the last few months, so I thought it would be useful to walk you through the town centre map and tell you what's open now and what's still to come."],
       ["Hannah", "So, we're standing at the Visitor Centre, at the west end of Main Street. Main Street is the long road that runs east from here, right through the middle of the town, and the lake, as you can see, is to the north."],
+      ["Hannah", "Lake View was planned for about thirty thousand people, and at the moment around eight thousand of you live here, so the town is still very much growing. That means some of the buildings I'll point out are finished, some are being built, and one or two have changed since the first plans were published, so please don't rely on the old leaflets. The new ones are free at the desk behind me, and they were printed only last week."],
       ["Hannah", "Let's start with the building that matters most to many of you: the health centre. It's right next door to us, on this side of the street, so it's the first building you come to. It opened last month, and it's already much busier than we expected, so please book your appointments online if you can."],
       ["Hannah", "Directly opposite us, on the south side of Main Street, you can see the cranes. When the plans were first published, that site was going to be the primary school. However, the school has been moved to a quieter spot, down on the lake shore in the north-east corner, where the children will have more space to play. So the building opposite us will now be the community hall, which should be finished by the summer."],
       ["Hannah", "If you walk along Main Street to the middle of the town, you'll come to the square, which is on the north side. Directly across the street from the square, on the south side, is where the weekend market is held every Saturday and Sunday morning. It's not as big as the markets in the old city yet, but it's growing quickly, and the vegetables are some of the freshest you'll find anywhere."],
@@ -248,7 +249,7 @@ export const I5_02: CourseUnit = {
         ],
       },
     ],
-    pause: 5,
+    pause: 6,
   },
 
   pron: {

@@ -9,7 +9,7 @@ export const EXAM_12 = listenExam({
   intro: "You will hear a woman phoning a travel company to ask about cycling holidays.",
   lead: "This is a complete Part 1 of the kind you met in L-20: personal details first, then a table. Use the time before the recording to read across each row of the table, so that you know which facts are already given and which are missing, and remember that a table is read row by row, in the order you hear it.",
   speakers: { Agent: "male, American, travel agent", Customer: "female, British, customer" },
-  pause: 13,
+  pause: 18,
   lines: [
     { who: "Agent", text: "Good morning, Open Road Cycling Holidays, this is Mark speaking." },
     { who: "Customer", text: "Hi. I'm interested in one of your cycling holidays in France, for myself and my husband, sometime in September." },
@@ -24,6 +24,11 @@ export const EXAM_12 = listenExam({
     { who: "Agent", text: "Then a moderate tour would suit you. Do you have your own bikes, or would you like to hire them?" },
     { who: "Customer", text: "We'll hire. Taking bikes on the plane is too much trouble. Oh, and my husband is vegetarian, if meals are included." },
     { who: "Agent", text: "That's no problem at all. I'll make a note." },
+    { who: "Agent", text: "And do you have particular dates in mind?" },
+    { who: "Customer", text: "Not exactly. My husband has to be back at work on the twenty-ninth, so it would need to be the first three weeks of the month. We're quite flexible apart from that." },
+    { who: "Agent", text: "That's fine, all our September tours start on a Saturday, so you'd have a choice of three start dates. Will you be flying?" },
+    { who: "Customer", text: "Yes, probably into Paris, and then taking the train. Is that what most people do?" },
+    { who: "Agent", text: "It is. We don't book flights ourselves, but we send everyone a sheet with the best train connections, and someone meets you at the station on the first day." },
     { who: "Agent", text: "OK, so we have three moderate tours in September. The first is the Loire Valley tour. That's seven nights, and you cycle between castles along the river. The hotels are small family-run places, and the price is nine hundred and fifty euros per person." },
     { who: "Customer", text: "And is the route very hilly?" },
     { who: "Agent", text: "Hardly at all. The special feature of that tour is the wine tasting: you visit a different vineyard almost every day." },
@@ -35,6 +40,12 @@ export const EXAM_12 = listenExam({
     { who: "Agent", text: "The third is Brittany, along the coast. That one's ten nights, so it's the longest, and you stay in guesthouses. It's one thousand one hundred and forty euros. The highlight is a boat trip to one of the islands." },
     { who: "Customer", text: "Ten nights is too long for us, I'm afraid. I think the Provence one is our favourite. Could you send me the details?" },
     { who: "Agent", text: "Of course, I'll email them today." },
+    { who: "Customer", text: "Thank you. And how much do we pay now, to hold the booking?" },
+    { who: "Agent", text: "We take a deposit of two hundred euros per person when you book, and the rest is due six weeks before you travel. We do also ask everyone to have travel insurance, but you can arrange that yourselves, it doesn't have to be through us." },
+    { who: "Customer", text: "We already have an annual policy, so that's fine. One more question. Do we have to carry all our luggage on the bikes?" },
+    { who: "Agent", text: "No, not at all. On the Provence tour you stay in one place, of course, but on all our tours we move your bags by van, so you only need a small bag for the day: water, a map and a waterproof jacket." },
+    { who: "Customer", text: "That's a relief. Well, I'll look at the details with my husband tonight and call you back." },
+    { who: "Agent", text: "Lovely. The details will be with you within the hour, then. Enjoy the rest of your day." },
   ],
   groups: [
     {

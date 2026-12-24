@@ -199,6 +199,8 @@ export const I5_06: CourseUnit = {
       ["Linh", "Quite well, thanks. We sent the questionnaire to all the first-year students in our faculty, and we've had 214 replies so far. We were hoping for about 150, so we're really pleased."],
       ["Dr Carter", "That's a good response. How did you send it out?"],
       ["Tom", "We thought about putting posters up around the campus, but in the end we just posted the link in the faculty's group chat. Most people saw it within a day."],
+      ["Dr Carter", "Did you offer anything to encourage people to reply?"],
+      ["Linh", "Only to share the results with everyone. I think people were curious to see how their own habits compared with their friends'. A few even wrote to ask when the results would be ready."],
       ["Dr Carter", "Sensible. So what have you found?"],
       ["Linh", "Well, the first thing is that almost everyone uses their phone for study more than their laptop. We didn't expect that. We thought the laptop would be the main device, especially for assignments."],
       ["Tom", "Although, to be fair, people still write long assignments on a laptop. It's for reading and checking things that they use their phones."],
@@ -222,6 +224,8 @@ export const I5_06: CourseUnit = {
       ["Dr Carter", "Good. When's the deadline again?"],
       ["Tom", "The written report is due on the 20th, and the presentation is the week after."],
       ["Dr Carter", "Then aim to send me a draft of the report by the 13th, and I'll give you feedback before you write the final version."],
+      ["Linh", "The 13th is fine. We'll have a full draft by then."],
+      ["Tom", "And we'll try the presentation on a few friends first, to check the timing."],
     ],
     tasks: [
       {
@@ -257,7 +261,7 @@ export const I5_06: CourseUnit = {
         ],
       },
     ],
-    pause: 16,
+    pause: 18,
   },
 
   pron: {

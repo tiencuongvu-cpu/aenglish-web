@@ -194,11 +194,14 @@ export const I5_08: CourseUnit = {
     },
     script: [
       ["Claire", "Good evening, everyone, and welcome to the start of our three-day walk. I'm Claire, and I'll be your group leader, together with Sùng, who grew up in the village we're walking to and will be our local guide. Before we set off tomorrow, I'd like to go through the itinerary and a few practical things."],
+      ["Claire", "Please stop me if anything isn't clear as I go along. And while we're walking, do ask Sùng about life in the village. He knows every family there, and he's much better at answering those questions than I am."],
       ["Claire", "First, the timetable. Breakfast is at half past six, and we'll leave the hotel at seven sharp. I know that sounds early, but if we leave any later, we'll be walking in the hottest part of the day. The first day is the longest: about fourteen kilometres. Oh, sorry, I've just been told that the lower path is closed because of a landslide, so we'll take the upper route, which makes it sixteen kilometres. Don't worry, most of it's downhill."],
-      ["Claire", "We'll be staying in two homestays, both run by families in the village. The rooms are simple, with mattresses on the floor and mosquito nets, but they're clean, and the food is wonderful. One thing to remember: the families don't serve the evening meal before half past seven, so if you tend to get hungry, bring some snacks with you."],
+      ["Claire", "We'll be staying in two homestays, both run by families in the village. The rooms are simple, with mattresses on the floor and mosquito nets, but they're clean, and the food is wonderful. One thing to remember: the families don't serve the evening meal before half past seven, so if you tend to get hungry, bring some snacks with you. There's a small shop in the village, but it doesn't always open."],
+      ["Claire", "There's hot water in both homestays, but only for a couple of hours in the evening, so it's worth having your shower soon after we arrive. And the mobile signal is weak in the village, so tell your families tonight that you may not be in touch for a day or two."],
       ["Claire", "Now, money. The price of your trip covers all meals, the homestays and Sùng's fee. What it doesn't include is the village contribution of 100,000 dong per person. That goes into a fund that the village council manages, and last year it paid for solar lights along the main path and a new roof for the school. We'll collect it in cash on the first evening."],
       ["Claire", "A few rules. Please don't give sweets or money to children. I know it feels kind, but if children learn that tourists give them things, they'll start missing school to wait by the path. If you'd like to help, the best thing you can do is buy handicrafts directly from the women's cooperative, which has a small shop next to the school. And please ask before you photograph anyone. Most people will say yes, but some older people prefer not to be photographed, and we respect that."],
       ["Claire", "The weather. It's the rainy season, so if it rains heavily on the second day, we won't climb to the waterfall. We'll visit the rice terraces instead, which are much closer. Either way, you'll need waterproof shoes. Trainers are fine on the first day, but they'd be dangerous on the wet rocks near the waterfall."],
+      ["Claire", "You won't have to carry your main bag. Horses will take the big bags from one homestay to the next, so you'll only need a small day bag with water, a hat and sun cream."],
       ["Claire", "Finally, rubbish. There's no collection service in the village, so everything we carry in, we carry out. Each of you will get a small cloth bag tomorrow morning for your own rubbish. If everyone does that, we'll leave the village exactly as we found it."],
       ["Claire", "Right, any questions? No? Then I'll see you at breakfast. And if you can't sleep tonight because you're excited, it'd be a good idea to pack your bag now rather than at six in the morning."],
     ],
@@ -236,7 +239,7 @@ export const I5_08: CourseUnit = {
         ],
       },
     ],
-    pause: 4,
+    pause: 6,
   },
 
   pron: {

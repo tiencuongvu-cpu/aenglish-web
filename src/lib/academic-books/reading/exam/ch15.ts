@@ -9,7 +9,7 @@ export const EXAM_15: Block[] = [
     title: "Exam practice",
     sub: "A full Passage 3: 14 questions, 20 minutes",
     body: [
-      { k: "p", text: "A real Passage 3: about 950 words, abstract, and built on an argument with views the writer reports and views the writer holds. Use the R-22 method: map the argument first (claim, counter-claim, writer's position), then answer. Twenty minutes is tight, so leave the hardest question and come back." },
+      { k: "p", text: "A real Passage 3: about 900 words, abstract, and built on an argument with views the writer reports and views the writer holds. Use the R-22 method: map the argument first (claim, counter-claim, writer's position), then answer. Twenty minutes is tight, so leave the hardest question and come back." },
       {
         k: "passage",
         id: "Passage 15.4",

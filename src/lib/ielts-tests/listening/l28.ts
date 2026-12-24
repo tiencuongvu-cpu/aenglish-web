@@ -527,10 +527,10 @@ export const L28: ListeningTest = {
       ]
     },
     {
-      "context": "You will hear two geography students, Mai and Sam, discussing their project on mangrove forests.",
+      "context": "You will hear two geography students, Ellie and Sam, discussing their project on mangrove forests.",
       "speakers": [
         {
-          "name": "Mai",
+          "name": "Ellie",
           "voice": "bf_isabella",
           "accent": "UK"
         },
@@ -543,14 +543,14 @@ export const L28: ListeningTest = {
       "script": [
         {
           "who": "Narrator",
-          "text": "Part 3. You will hear two geography students, Mai and Sam, discussing their project on mangrove forests. First you have some time to look at questions 21 to 25."
+          "text": "Part 3. You will hear two geography students, Ellie and Sam, discussing their project on mangrove forests. First you have some time to look at questions 21 to 25."
         },
         {
           "who": "Sam",
-          "text": "OK, Mai, before we start writing, let's decide which sources we're actually going to use for the mangrove project. We've collected far too much material, and we can't possibly use all of it."
+          "text": "OK, Ellie, before we start writing, let's decide which sources we're actually going to use for the mangrove project. We've collected far too much material, and we can't possibly use all of it."
         },
         {
-          "who": "Mai",
+          "who": "Ellie",
           "text": "Good idea. Let's start with the government report on coastal forests. I've got a copy here."
         },
         {
@@ -558,7 +558,7 @@ export const L28: ListeningTest = {
           "text": "It's very thorough, but it was written twelve years ago. A lot of the forest it describes has gone since then, so the figures are no use to us now."
         },
         {
-          "who": "Mai",
+          "who": "Ellie",
           "text": "True. What about the documentary we watched?"
         },
         {
@@ -566,7 +566,7 @@ export const L28: ListeningTest = {
           "text": "The facts in it were quite basic, but the filming was amazing. Some of the shots of the roots at low tide would be perfect for our slides, if we can get permission. We'd have to email the production company first."
         },
         {
-          "who": "Mai",
+          "who": "Ellie",
           "text": "Good idea. I'll write to them this week. And the journal article on carbon storage?"
         },
         {
@@ -574,7 +574,7 @@ export const L28: ListeningTest = {
           "text": "I tried, honestly, but it's full of formulas and statistics. I couldn't follow half of it. We'd need our tutor to explain it."
         },
         {
-          "who": "Mai",
+          "who": "Ellie",
           "text": "That's a shame, because the topic is exactly what we need. OK, so that's one to ask about. The charity website has lots of figures."
         },
         {
@@ -582,7 +582,7 @@ export const L28: ListeningTest = {
           "text": "Yes, but remember the charity is raising money to protect mangroves. It only reports the good news about its own projects, so it isn't exactly neutral. We'd have to be really careful about using their numbers."
         },
         {
-          "who": "Mai",
+          "who": "Ellie",
           "text": "Fair point. And finally, my interview with the fisherman from my uncle's village. He's seen the coast change over forty years, and he gave me exact numbers for his catch, year by year. I think that's our best data. He even showed me where the old forest used to be."
         },
         {
@@ -590,7 +590,7 @@ export const L28: ListeningTest = {
           "text": "I agree. Nobody else has information like that. And it's original, which our tutor will definitely like."
         },
         {
-          "who": "Mai",
+          "who": "Ellie",
           "text": "Shall we still mention the other sources in our bibliography?"
         },
         {
@@ -598,7 +598,7 @@ export const L28: ListeningTest = {
           "text": "Yes, we should list everything we read, but we'll only quote from the useful ones. That way, nobody can say we ignored anything."
         },
         {
-          "who": "Mai",
+          "who": "Ellie",
           "text": "Right. Let's move on, then. We've spent long enough on the sources."
         },
         {
@@ -606,7 +606,7 @@ export const L28: ListeningTest = {
           "text": "Before you hear the rest of the conversation, you have some time to look at questions 26 to 30."
         },
         {
-          "who": "Mai",
+          "who": "Ellie",
           "text": "Now, the main findings. What surprised you most?"
         },
         {
@@ -614,7 +614,7 @@ export const L28: ListeningTest = {
           "text": "I knew mangroves stored carbon, but I didn't realise how much. Per hectare, they can store several times more than a rainforest, mostly in the mud under the trees, not in the trees themselves. It completely changed the way I think about them."
         },
         {
-          "who": "Mai",
+          "who": "Ellie",
           "text": "That surprised me too. And the protection they give to the coast is important. People think the trees stop waves completely, but they don't. What the roots do is slow the water down, so the waves are much smaller by the time they reach the villages."
         },
         {
@@ -622,7 +622,7 @@ export const L28: ListeningTest = {
           "text": "Right. And in our case study, what was the main reason the forest was lost? I thought it was cutting trees for wood."
         },
         {
-          "who": "Mai",
+          "who": "Ellie",
           "text": "That happened, but on a small scale. The main cause was clearing land for shrimp farms. Most of the forest along that coast disappeared for that reason in about twenty years."
         },
         {
@@ -630,7 +630,7 @@ export const L28: ListeningTest = {
           "text": "That's a huge loss in such a short time. We need a map to show that. Should we draw our own?"
         },
         {
-          "who": "Mai",
+          "who": "Ellie",
           "text": "It would take ages, and it wouldn't be accurate. I'd rather use the satellite images from the university library and add our own labels. The library has images from several different years, so we can show the change over time."
         },
         {
@@ -638,7 +638,7 @@ export const L28: ListeningTest = {
           "text": "Good. So how shall we divide the work? You know the village, so you should write the case study, and I'll do the section on carbon."
         },
         {
-          "who": "Mai",
+          "who": "Ellie",
           "text": "That makes sense. But let's write the introduction and conclusion together, so they match. And we can check each other's sections as we go along."
         },
         {
@@ -646,7 +646,7 @@ export const L28: ListeningTest = {
           "text": "Great. And let's meet again on Thursday to read each other's drafts before we hand it in."
         },
         {
-          "who": "Mai",
+          "who": "Ellie",
           "text": "Thursday's fine. I'll book one of the study rooms so we can talk without disturbing anyone."
         },
         {
@@ -727,7 +727,7 @@ export const L28: ListeningTest = {
                 "n": 25,
                 "text": "interview with a fisherman",
                 "answer": "E",
-                "why": "The fisherman gave exact catch numbers over forty years; Mai calls it their best data and Sam agrees.",
+                "why": "The fisherman gave exact catch numbers over forty years; Ellie calls it their best data and Sam agrees.",
                 "quote": "I think that's our best data.",
                 "para": "\"the most useful data\" = \"our best data\"",
                 "trap": "Forty years might suggest \"too old\" (A), but it is a long record, which makes it valuable.",
@@ -768,7 +768,7 @@ export const L28: ListeningTest = {
                 "why": "The roots slow the water down, so waves are much smaller when they reach villages.",
                 "quote": "so the waves are much smaller by the time they reach the villages",
                 "para": "\"reduce the size of waves\" = \"the waves are much smaller\"",
-                "trap": "Mai says people think the trees stop waves completely, \"but they don't\".",
+                "trap": "Ellie says people think the trees stop waves completely, \"but they don't\".",
                 "tip": "When a speaker corrects a common belief, the belief is the distractor."
               },
               {
@@ -795,7 +795,7 @@ export const L28: ListeningTest = {
                   "by using the government report's map"
                 ],
                 "answer": "B",
-                "why": "Mai suggests using satellite images from the library and adding their own labels.",
+                "why": "Ellie suggests using satellite images from the library and adding their own labels.",
                 "quote": "I'd rather use the satellite images from the university library and add our own labels.",
                 "para": "\"labelling satellite images\" = \"use the satellite images ... and add our own labels\"",
                 "trap": "Drawing their own map would take too long and not be accurate.",
@@ -810,7 +810,7 @@ export const L28: ListeningTest = {
                   "the introduction and conclusion"
                 ],
                 "answer": "C",
-                "why": "Mai writes the case study and Sam the carbon section, but they will write the introduction and conclusion together.",
+                "why": "Ellie writes the case study and Sam the carbon section, but they will write the introduction and conclusion together.",
                 "quote": "let's write the introduction and conclusion together, so they match",
                 "para": "\"write together\" = \"write ... together\"",
                 "trap": "The case study and the carbon section are each written by one student.",

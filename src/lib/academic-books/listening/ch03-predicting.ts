@@ -188,11 +188,11 @@ export const PREDICTING: LangChapterBody = {
               sub: "Part 3 style · two students",
               lines: [
                 { who: "Anna", text: "So why did you pick the marine biology course in the end? I thought you were set on the one in Edinburgh." },
-                { who: "Khoa", text: "I was, at first. The Edinburgh one has a great reputation. But what really won me over was the fieldwork. On the marine course you spend two full weeks on a research boat, and that's something you can't get from a textbook." },
+                { who: "Marcus", text: "I was, at first. The Edinburgh one has a great reputation. But what really won me over was the fieldwork. On the marine course you spend two full weeks on a research boat, and that's something you can't get from a textbook." },
                 { who: "Anna", text: "Wasn't it more expensive, though?" },
-                { who: "Khoa", text: "A bit, but the department offered me a grant that covers most of the difference, so cost wasn't really a problem." },
+                { who: "Marcus", text: "A bit, but the department offered me a grant that covers most of the difference, so cost wasn't really a problem." },
                 { who: "Anna", text: "And what do you think will be the hardest part?" },
-                { who: "Khoa", text: "Honestly, the statistics. I've never been comfortable with numbers, and the final project is all about analysing data." },
+                { who: "Marcus", text: "Honestly, the statistics. I've never been comfortable with numbers, and the final project is all about analysing data." },
               ],
             },
             {
@@ -232,7 +232,7 @@ export const PREDICTING: LangChapterBody = {
           tone: "think",
           title: "Why this is Band 9",
           body: [
-            { k: "p", text: "Part 3 and Part 4 answers are almost never introduced by the question's own words. A Band 7 listener hears statistics, but too late, because they were waiting for difficult. A Band 9 listener has already thought: difficult could be hard, struggle, challenge, not comfortable with. When Khoa says the hardest part, the answer is on its way." },
+            { k: "p", text: "Part 3 and Part 4 answers are almost never introduced by the question's own words. A Band 7 listener hears statistics, but too late, because they were waiting for difficult. A Band 9 listener has already thought: difficult could be hard, struggle, challenge, not comfortable with. When Marcus says the hardest part, the answer is on its way." },
           ],
         },
         {
@@ -243,7 +243,7 @@ export const PREDICTING: LangChapterBody = {
             {
               k: "mistakes",
               rows: [
-                ["Choosing the first noun after the key word you expected.", "Checking that the noun answers the question's meaning.", "reputation came first but was not Khoa's reason."],
+                ["Choosing the first noun after the key word you expected.", "Checking that the noun answers the question's meaning.", "reputation came first but was not Marcus's reason."],
                 ["Underlining every word in the question.", "Underlining one or two meaning words.", "Too many key words and none stands out."],
                 ["Writing the recording's long phrase.", "Writing the word that fits the gap.", "the department offered me a grant → department."],
               ],
@@ -261,9 +261,9 @@ export const PREDICTING: LangChapterBody = {
               title: "Paraphrase and answer",
               instr: "Use Recording 3.3. Write the words in the recording that match the underlined idea, then the answer (ONE WORD).",
               items: [
-                "Khoa first **intended** to study in __.",
+                "Marcus first **intended** to study in __.",
                 "On the course, students spend two weeks on a __.",
-                "Khoa says he has never **felt confident** with __.",
+                "Marcus says he has never **felt confident** with __.",
                 "The final project involves **examining** __.",
               ],
               answers: [

@@ -9,7 +9,7 @@ import { LogoMark } from "@/components/Logo";
 import PrintButton from "@/components/PrintButton";
 import { getSessionProfile } from "@/lib/auth";
 import { certificateNo, courseStandard, courseStatus, courseTitle, PASS_PCT } from "@/lib/course/certificate";
-import { coursePath, isLevel } from "@/lib/course/online";
+import { coursePath, isExamLevel, isLevel } from "@/lib/course/online";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Course certificate", robots: { index: false } };
@@ -51,7 +51,7 @@ export default async function CertificatePage({ params }: { params: Promise<{ le
               <div className="mx-auto mt-8 grid max-w-md grid-cols-2 gap-4 text-left">
                 <div className="rounded-2xl bg-paper-2 p-4">
                   <p className="text-xs font-bold uppercase tracking-wider text-mute">End-of-course test</p>
-                  <p className="font-display text-2xl font-bold">{st.test!.pct}%</p>
+                  <p className="font-display text-2xl font-bold">{st.test!.pct}%{isExamLevel(lv) ? ` · ${(Math.round(st.test!.pct / 2.5) / 4).toFixed(2)}/10` : ""}</p>
                 </div>
                 <div className="rounded-2xl bg-paper-2 p-4">
                   <p className="text-xs font-bold uppercase tracking-wider text-mute">Completed on</p>
@@ -59,8 +59,8 @@ export default async function CertificatePage({ params }: { params: Promise<{ le
                 </div>
               </div>
               <p className="mt-8 text-xs text-mute">
-                Certificate no. {certificateNo(profile.id, lv)} · aenglish.online. Issued by Aenglish from the student&apos;s online course record. This is
-                not an IELTS test result.
+                Certificate no. {certificateNo(profile.id, lv)} · aenglish.online. Issued by Aenglish from the student&apos;s online course record.{" "}
+                {isExamLevel(lv) ? "This is not an official exam result." : "This is not an IELTS test result."}
               </p>
             </section>
           </>

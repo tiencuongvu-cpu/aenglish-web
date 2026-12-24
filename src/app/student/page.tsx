@@ -265,7 +265,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   <Link href={`/student?tab=${tab}`} className={`chip ${!courseFilter ? "bg-ink text-white" : "bg-white"}`} aria-current={!courseFilter ? "page" : undefined}>All my courses</Link>
                   {myCourses.map((code) => (
                     <Link key={code} href={`/student?tab=${tab}&course=${code}`} className={`chip ${courseFilter === code ? "bg-ink text-white" : "bg-white"}`} aria-current={courseFilter === code ? "page" : undefined}>
-                      {code.startsWith("I") ? `IELTS ${courseOfLevel(code)?.short ?? code}` : `Core English ${code}`}
+                      {code.startsWith("I") ? `IELTS ${courseOfLevel(code)?.short ?? code}` : code === "G9" ? "Grade 10 Entrance" : `Core English ${code}`}
                     </Link>
                   ))}
                 </nav>

@@ -11,7 +11,7 @@ import path from "node:path";
 import type { Post } from "@/lib/posts";
 import { planOf } from "./framework";
 import { languageOf, refList } from "./ielts-language";
-import { isExamLevel, numberedThrough, questionsLabel, startsOf } from "./numbering";
+import { isExamLevel, numberedThrough, numberedTitle, startsOf } from "./numbering";
 import { CAMBRIDGE_TIMES } from "./cambridge";
 import { isCambridge, unitLabel, type CambridgeSpeaking, type CourseCheck, type CourseUnit, type Exercise, type Level } from "./types";
 import { COURSE_CHECKS, COURSE_UNITS } from "./units";
@@ -97,7 +97,7 @@ const bullets = (items: string[]) => items.map((i) => `- ${one(i)}`).join("\n");
 
 /** paper: an exam paper (Grade 10 Entrance), where each question keeps its number on the page (Question 9, not 1). */
 function exercise(ex: Exercise, n: number, start?: number, paper = false): string[] {
-  const head = paper && start ? `**${/^Questions? \d/.test(ex.title) ? "" : `${questionsLabel(start, ex)} · `}${one(ex.title).replace(/^\d+\.\s+/, "")}** ${one(ex.instruction)}` : `**${n}. ${start ? `${questionsLabel(start, ex)} · ` : ""}${one(ex.title)}** ${one(ex.instruction)}`;
+  const head = paper && start ? `**${one(numberedTitle(start, ex)).replace(/^\d+\.\s+/, "")}** ${one(ex.instruction)}` : `**${n}. ${one(numberedTitle(start, ex))}** ${one(ex.instruction)}`;
   switch (ex.kind) {
     case "choice": {
       const passage = ex.passage ? [...(ex.passage.title ? [`**${one(ex.passage.title)}**`] : []), ...ex.passage.paras.map(one)] : [];

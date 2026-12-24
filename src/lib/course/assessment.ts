@@ -94,6 +94,7 @@ const DAY = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 const one = (s: string) => s.replace(/\s+/g, " ").trim();
 const CEFR_ORDER: Cefr[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const ielts = (lv: Level) => lv.startsWith("I");
+const examLv = (lv: Level) => lv === "G9";
 const prevCefr = (c: Cefr) => CEFR_ORDER[Math.max(0, CEFR_ORDER.indexOf(c) - 1)];
 const nextCefr = (c: Cefr) => CEFR_ORDER[Math.min(5, CEFR_ORDER.indexOf(c) + 1)];
 /** Score that counts as met: Core 70%; IELTS by the band aimed at (about 60% for Band 6, 75% for 7, 88% for 8 in the real test). */
@@ -524,6 +525,7 @@ function checkForm(c: CourseCheck): StageForm {
   const week = schedule(course).filter((w) => w.code === c.code).map((w) => w.no);
   const pct = pctFor(lv, stageNo);
   const t = TARGET[lv];
+  if (examLv(lv)) return examCheckForm(c, kind, week, pct);
   const options = I ? (t.bandOptions ?? []).map((b) => `Band ${b}`) : [`Below ${t.cefr}`, `${t.cefr}, working towards it`, `${t.cefr} reached`, `Above ${t.cefr}`];
   const sections: StageSection[] = [
     { skill: "Reading", criteria: [I ? ieltsScoreCrit(lv, stageNo, "Reading", c.reading ? `“${one(c.reading.title)}”` : "The reading section.") : cefrCrit(lv, "reading", "Reading", "Reading", "Reading", c.reading ? `“${one(c.reading.title)}”` : "The reading section.")], score: { source: "Reading section (online)", target: `${pct}%` } },
@@ -566,6 +568,59 @@ function checkForm(c: CourseCheck): StageForm {
         : ["On track: carry on", "On track, with extra practice on one skill", "Not yet on track: agree a catch-up plan with the student and parents"],
     rules: kind === "final" ? ["Certificate: all 12 units done online and 60% or more in the final test.", I ? "The report gives a band for each skill and the overall band, with the evidence." : "The report gives the CEFR level reached, with the evidence."] : undefined,
     comment: kind === "final" ? "Three lines for the report: progress since the start, strengths, and the plan for next steps." : "Two lines for the student and parents: progress so far and the plan for the next six units.",
+  };
+}
+
+/** Grade 10 Entrance English: a review or the end-of-course test, scored like the Hà Nội paper (40 questions, 0.25 points each). */
+function examCheckForm(c: CourseCheck, kind: StageKind, week: number[], pct: number): StageForm {
+  const lv = c.level;
+  const t = TARGET[lv];
+  const final = kind === "final";
+  const options = ["Below 6 points", "6 to 7.75 points", "8 to 8.75 points", "9 points or more"];
+  const sections: StageSection[] = [
+    {
+      skill: final ? "The paper (40 questions, 60 minutes)" : "Language and exam section",
+      criteria: [
+        cefrCrit(lv, "reading", "Reading", "Reading in the paper: paragraph completion, sentence order, the passage, signs, notices and the advertisement", "Reading", "The reading questions of the paper."),
+        cefrCrit(lv, "language", "Language", `Grammar, vocabulary and pronunciation of ${c.covers}`, "Language", "The language questions of the paper (cloze, word forms, sentence transformation, pronunciation and stress)."),
+      ],
+      score: { source: final ? "End-of-course test (online, timed)" : "Review section (online)", target: final ? "8 points or more (32/40), aiming at 9+" : `${pct}%` },
+    },
+    ...(c.writing.prompt.trim()
+      ? [{ skill: "Writing", criteria: writingCriteria(lv, kind === "mid" ? 6.5 : 12.5, ["the review writing task"], `The writing task: ${one(c.writing.target)}.`), score: { source: "Writing mark", target: "Met in every criterion" } }]
+      : []),
+    {
+      skill: "Study habits",
+      criteria: [
+        {
+          id: "units-done",
+          skill: "Study",
+          label: final ? "All 12 units and the six mock exams done online" : `Units of ${c.covers} done online`,
+          ref: "Course record",
+          developing: final ? "One or two units or mock exams not finished." : "One or two units not finished.",
+          met: final ? "Every unit and every mock exam finished, each mock in one 60-minute sitting." : "Every unit finished online.",
+          above: `Every unit finished, plus ${SHEET_NAME.extra} for most units.`,
+          evidence: "Course progress and mock exam scores on the class page.",
+        },
+        studyCrits(c.code)[1],
+      ],
+    },
+  ];
+  return {
+    id: c.code,
+    stage: kind,
+    code: c.code,
+    title: c.title,
+    week,
+    target: final ? `Exit level: ${t.exit}.` : `CEFR ${t.cefr} on ${c.covers}, and every question type of the paper so far answered with ${pct}% or more.`,
+    sections,
+    canDo: [`Entry level: ${t.entry}`, `Now: choose what the evidence shows (${options.join(" · ")})`],
+    overall: { label: "Exam score now (out of 10)", options },
+    next: final
+      ? ["Ready for the exam: one mock exam a week until exam day", "Practise the two weakest question types for four more weeks", "Go over the units of the weakest question types with the teacher"]
+      : ["On track: carry on", "On track, with extra practice on one question type", "Not yet on track: agree a catch-up plan with the student and parents"],
+    rules: final ? ["Certificate: all 12 units done online and 60% or more in the final test.", "The report gives the exam score out of 10 and the score in each question type, with the mock exam scores."] : undefined,
+    comment: final ? "Three lines for the report: progress since the starter check, strengths, and the question types to practise before exam day." : "Two lines for the student and parents: progress so far and the plan for the next six units.",
   };
 }
 

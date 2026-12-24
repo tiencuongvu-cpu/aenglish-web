@@ -136,3 +136,15 @@ Grade 9 students really make and exam strategy. 2–3 `vn` notes per unit + `vnT
    (your file prefix). Fix every ERROR and the WARNs you can.
 3. `node --experimental-strip-types -e "import('./src/lib/course/units/g9-05.ts').then(m=>console.log(Object.keys(m)))"`
    must load without a syntax error.
+
+## Where the course lives on the site (24 Dec 2026)
+- Exam format, sources and the 12 parts: `src/lib/course/framework-exam10.ts` (header comment and `EXAM_PARTS`).
+- Catalogue, schedule (16 weeks, mocks in weeks 8, 10, 12, 14, 15, 16), price: `src/lib/course/catalogue.ts`
+  (series `exam10`, slug `grade-10-entrance`). Course page `/courses/grade-10-entrance`; units `/course/g9`.
+- Book PDFs (`?book=homework`, `?book=teacher` on `/course-print/g9`, server with BOOK_PRINT=1, then
+  `scripts/course-book/render.py`); file names in `src/lib/course/book-files.ts`.
+- Unit audio: `scripts/audio/render_course.py` (G9 pace 142 words a minute, voices by `pronounce.py`).
+- Checks: `check-g9.mjs`, `check-course.ts` (G9 limits; the test and mocks must have 40 questions and no
+  writing), `check-workbook.ts`.
+- Certificate: 12 units online and 60% (6 points) in the end-of-course test; the page says it is not an
+  official exam result. Level check: the English level check suggests this course at A2 and B1.

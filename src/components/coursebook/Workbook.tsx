@@ -15,6 +15,7 @@ import { isCambridge, type CourseCheck, type CourseUnit, type Exercise } from "@
 import { LongTurnCard } from "./CambridgeSpeaking";
 import { Back, Cover, COURSE_BOOK } from "./CourseBook";
 import { ExerciseBlock, numberedThrough, startsOf } from "./Exercise";
+import { isExamLevel } from "@/lib/course/numbering";
 import TaskBody from "./TaskBody";
 import { VnNote, VocabList } from "./Unit";
 import { unitLabel } from "@/lib/course/types";
@@ -69,6 +70,10 @@ function DayHead({ week, d, online }: { week: number; d: Day; online?: string })
     </div>
   );
 }
+
+/** The line under a mock exam day (Grade 10 Entrance English). */
+const mockLine = (code: string) =>
+  `Online: ${code} on aenglish.online has the 60-minute clock and marks the paper, with an explanation for every answer. On paper: Mock exam ${code.slice(-1)} is in the course book, with the answers and explanations after it.`;
 
 /** The line under a day: what the online unit does for it, if anything. */
 function onlineLine(code: string, parts: Part[]) {
@@ -184,7 +189,7 @@ function UnitPart({ part, u, vn }: { part: Part; u: CourseUnit; vn: boolean }) {
             <LongTurnCard s={u.speaking} />
           ) : (
           <div className="bk-cue">
-            <p className="bk-cue-head">PART 2 · Candidate task card</p>
+            <p className="bk-cue-head">{isExamLevel(u.level) ? "One-minute talk" : "PART 2 · Candidate task card"}</p>
             <p className="bk-cue-main">{u.speaking.card.cue}</p>
             <p className="bk-cue-say">You should say:</p>
             <ul>
@@ -193,7 +198,7 @@ function UnitPart({ part, u, vn }: { part: Part; u: CourseUnit; vn: boolean }) {
               ))}
             </ul>
             <p className="bk-cue-main bk-cue-explain">{u.speaking.card.explain}</p>
-            <p className="bk-cue-foot">Talk for one to two minutes. You have one minute to think and make notes.</p>
+            <p className="bk-cue-foot">{isExamLevel(u.level) ? "Talk for about one minute." : "Talk for one to two minutes."} You have one minute to think and make notes.</p>
           </div>
           )}
           <div className="cb-ex bk-avoid">
@@ -227,7 +232,7 @@ function UnitPart({ part, u, vn }: { part: Part; u: CourseUnit; vn: boolean }) {
     case "review":
       return (
         <>
-          <Exercises list={u.review} prefix={`hw-${a}-x`} />
+          <Exercises list={u.review} prefix={`hw-${a}-x`} through={isExamLevel(u.level)} />
           <div className="bk-box bk-box-mint bk-avoid">
             <p className="bk-box-title">Can you do it? Tick what you can do now.</p>
             <ul className="cb-ticks">
@@ -262,7 +267,7 @@ function UnitHomework({ weeks, u, vn }: { weeks: Week[]; u: CourseUnit; vn: bool
           .filter((d) => d.kind === "homework")
           .map((d) => (
             <Fragment key={`${w.no}-${d.day}`}>
-              <DayHead week={w.no} d={d} online={onlineLine(u.code, UNIT_DAY_PARTS[d.title] ?? [])} />
+              <DayHead week={w.no} d={d} online={d.code ? mockLine(d.code) : onlineLine(u.code, UNIT_DAY_PARTS[d.title] ?? [])} />
               {(UNIT_DAY_PARTS[d.title] ?? []).map((p) => (
                 <UnitPart key={p} part={p} u={u} vn={vn} />
               ))}
@@ -286,7 +291,7 @@ function CheckHomework({ w, c }: { w: Week; c?: CourseCheck }) {
       </header>
       {w.kind === "test" && (
         <Panel tone="info" title="Test week">
-          <p>The test itself is done in class and online, so it is not in this book. Your homework this week is below.</p>
+          <p>The test itself is done in class and online{isExamLevel(w.code ?? "") ? " (it is also in the course book, after Review 2)" : ""}, so it is not in this book. Your homework this week is below.</p>
         </Panel>
       )}
       {w.days
@@ -297,7 +302,9 @@ function CheckHomework({ w, c }: { w: Week; c?: CourseCheck }) {
               week={w.no}
               d={d}
               online={
-                c && d.title === "Review online"
+                d.code
+                  ? mockLine(d.code)
+                  : c && d.title === "Review online"
                   ? `Online: ${w.code} on aenglish.online marks these exercises and hands your score in. On paper: do them here, then check with the key at the back.`
                   : undefined
               }
@@ -318,7 +325,7 @@ function CheckHomework({ w, c }: { w: Week; c?: CourseCheck }) {
                   </article>
                 )}
                 <Exercises list={c.reading?.tasks ?? []} prefix={`${a}-r`} />
-                <Exercises list={c.exercises} prefix={`${a}-x`} />
+                <Exercises list={c.exercises} prefix={`${a}-x`} through={isExamLevel(c.level)} />
               </>
             )}
             {/^(Fix your writing|Rewrite)$/.test(d.title) && (
@@ -407,14 +414,14 @@ function PlanTable({ weeks }: { weeks: Week[] }) {
   );
 }
 
-function HowToUseHomework({ ielts }: { ielts: boolean }) {
+function HowToUseHomework({ ielts, exam = false }: { ielts: boolean; exam?: boolean }) {
   return (
     <section className="bk-chapter bk-newpage" style={{ page: pageName("intro") }}>
       <h2 className="bk-ch-title bk-ch-title-plain" id="intro">
         How to use this homework book
       </h2>
       <p>
-        This book has all the homework of the course, day by day, in the same order as the course schedule. {ielts ? "One unit takes one week" : "One unit takes two weeks"}:
+        This book has all the homework of the course, day by day, in the same order as the course schedule. {ielts || exam ? "One unit takes one week" : "One unit takes two weeks"}:
         classes are on Day 1 and Day 4, and the other days are homework. Each day says what to do, how long it takes and which exercises to do.
       </p>
       <Panel tone="info" title="Online first, paper when you need it">
@@ -440,6 +447,7 @@ export default function Workbook({ level, units, checks, vn = true }: { level: s
   const course = courseOfLevel(level)!;
   const weeks = schedule(course);
   const ielts = level.startsWith("I");
+  const exam = isExamLevel(level);
   const byCode = new Map<string, Week[]>();
   for (const w of weeks) if (w.code) byCode.set(w.code, [...(byCode.get(w.code) ?? []), w]);
   const reviews = checks.filter((c) => c.kind === "review");
@@ -448,8 +456,8 @@ export default function Workbook({ level, units, checks, vn = true }: { level: s
       <Cover level={level} homework />
       <section className="bk-front bk-titlepage">
         <div>
-          <p className="bk-eyebrow">{ielts ? "Aenglish Academic IELTS" : "Aenglish Core English"}</p>
-          <p className="bk-tp-title">{ielts ? `Academic IELTS ${planOf(level)!.name}` : `Core English ${level}`}</p>
+          <p className="bk-eyebrow">{exam ? "Aenglish Exam English" : ielts ? "Aenglish Academic IELTS" : "Aenglish Core English"}</p>
+          <p className="bk-tp-title">{exam ? "Grade 10 Entrance English" : ielts ? `Academic IELTS ${planOf(level)!.name}` : `Core English ${level}`}</p>
           <p className="bk-tp-sub">Homework book · goes with the course book and the online course</p>
           <p className="bk-tp-author">{COURSE_BOOK.author}</p>
         </div>
@@ -461,7 +469,7 @@ export default function Workbook({ level, units, checks, vn = true }: { level: s
           <p>IELTS is a registered trademark of the University of Cambridge, the British Council and IDP Education Australia. This book is independent and not endorsed by them.</p>
         </div>
       </section>
-      <HowToUseHomework ielts={ielts} />
+      <HowToUseHomework ielts={ielts} exam={exam} />
       <PlanTable weeks={weeks} />
       {[...byCode.entries()].map(([code, ws]) => {
         const u = units.find((x) => x.code === code);

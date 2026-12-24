@@ -15,6 +15,10 @@ export function startsOf(list: Exercise[]): number[] {
 export const questionsLabel = (start: number, ex: Exercise) =>
   ex.items.length > 1 ? `Questions ${start}–${start + ex.items.length - 1}` : `Question ${start}`;
 
+/** A task's heading with its question numbers, unless its title already names them ("Exam practice · Question 5: Cloze passage"). */
+export const numberedTitle = (start: number | undefined, ex: Exercise) =>
+  start && !/\bQuestions? \d/.test(ex.title) ? `${questionsLabel(start, ex)} · ${ex.title}` : ex.title;
+
 /** IELTS courses (I5, I7, I8) number Reading and Listening straight through; Core English numbers each task from 1.
  *  Grade 10 Entrance (G9) numbers straight through too, as the exam paper does (Questions 1–40). */
 export const numberedThrough = (level: string) => level.startsWith("I") || isExamLevel(level);

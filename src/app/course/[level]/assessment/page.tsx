@@ -49,7 +49,7 @@ export default async function AssessmentPage({ params }: { params: Promise<{ lev
               <dt className="font-bold">Entry</dt><dd>{p.target.entry}</dd>
               <dt className="font-bold">Exit</dt><dd>{p.target.exit}</dd>
               <dt className="font-bold">Standard</dt>
-              <dd>{ielts ? "Academic IELTS band descriptors (Writing, Speaking) and band scores (Reading, Listening); the band counted as met rises through the course." : p.target.exam ? `CEFR ${p.target.cefr} can-do statements and the Cambridge ${p.target.exam} assessment scales.` : `CEFR ${p.target.cefr} can-do statements.`}</dd>
+              <dd>{lv === "G9" ? "CEFR B1 can-do statements and the Hà Nội Grade 10 entrance exam in English (40 questions, 10 points); the end-of-course target is 8 points or more." : ielts ? "Academic IELTS band descriptors (Writing, Speaking) and band scores (Reading, Listening); the band counted as met rises through the course." : p.target.exam ? `CEFR ${p.target.cefr} can-do statements and the Cambridge ${p.target.exam} assessment scales.` : `CEFR ${p.target.cefr} can-do statements.`}</dd>
               <dt className="font-bold">Scale</dt><dd><ScaleKey /></dd>
             </dl>
             <div className="mt-5 flex flex-wrap gap-2">

@@ -75,6 +75,16 @@ export const EXAM10_FRAMEWORK: LevelPlan[] = [
   },
 ];
 
+/** What a student can do at the end of the course (the course page's "By the end of the course"). */
+export const EXAM10_CAN = [
+  "Answer every one of the 13 question types of the Hà Nội paper with a clear strategy, and finish 40 questions in 60 minutes.",
+  "Use the grammar of Grades 6–9 accurately: tenses, the passive, conditionals and wish, reported speech, relative clauses, verb patterns, comparison and linking words.",
+  "Know about 900 words, phrasal verbs and collocations from the Grade 6–9 topics, and choose the right word form in context.",
+  "Read a 250–300 word text and find the main idea, details, what a word refers to and what a word means in context.",
+  "Hear and mark word stress and the sounds the paper tests (-ed and -s endings, vowels, silent letters).",
+  "Score 8.5–9 or more out of 10 in the mock exams, with a list of the few points still to revise before the exam.",
+];
+
 /** The six full mock exams (G9-M1 … G9-M6) and when the course sets them. */
 export const MOCK_WEEKS: { code: string; week: number }[] = [
   { code: "G9-M1", week: 8 },

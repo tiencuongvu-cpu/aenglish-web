@@ -35,7 +35,8 @@ for (const code of codes) {
     if (!r || r.score !== r.total) { console.log(code, `ex ${i}: right answers do not score full marks`, r); errors++; }
   });
   const writes = writingPartsOf(blocks).length;
-  if (!writes && !sheet(code)) { console.log(code, "no writing box"); errors++; }
+  // The Grade 10 entrance paper (test and mocks) is all multiple choice, with no writing part.
+  if (!writes && !sheet(code) && !/^G9-(T|M\d)$/.test(code)) { console.log(code, "no writing box"); errors++; }
   if (sheet(code) && /-extra$/i.test(code) && exs.length < 3) { console.log(code, `only ${exs.length} exercises`); errors++; }
   if (/\]\]|\[\[/.test(blocks.filter((b) => b.type === "p").map((b) => JSON.stringify(b)).join(""))) { console.log(code, "stray [[ ]] in text"); errors++; }
 }

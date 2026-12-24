@@ -36,7 +36,7 @@ const DAY_NAME = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
 const pct = (r?: Row) => (r && r.total ? Math.round((r.score / r.total) * 100) : null);
 const weeksText = (w: number[]) => (!w.length ? "" : w.length === 1 ? `Week ${w[0]}` : `Weeks ${w[0]}–${w[w.length - 1]}`);
-const shortName = (s: RoadStop) => (s.kind === "unit" ? String(s.no).padStart(2, "0") : s.kind === "test" ? "Test" : s.code.endsWith("R1") ? "R1" : "R2");
+const shortName = (s: RoadStop) => (s.kind === "unit" ? String(s.no).padStart(2, "0") : s.kind === "test" ? "Test" : s.kind === "mock" ? s.code.slice(-2) : s.code.endsWith("R1") ? "R1" : "R2");
 
 function stateOf(s: RoadStop, rows: Map<string, Row> | null): State {
   const r = rows?.get(s.slug);
@@ -88,11 +88,12 @@ export default function CourseRoadmap({ map, accent, pass, title = "Your course 
 
   const r1 = map.stops.findIndex((s) => s.code.endsWith("-R1"));
   const r2 = map.stops.findIndex((s) => s.code.endsWith("-R2"));
+  const withMocks = (note: string, list: RoadStop[]) => (list.some((s) => s.kind === "mock") ? `${note}, with mock exams` : note);
   const stages = [
     { name: "Stage 1", note: `${map.stops[0]?.no === 0 ? "Starter unit, " : ""}Units 1–6 and Review 1`, stops: map.stops.slice(0, r1 + 1) },
     { name: "Stage 2", note: "Units 7–12 and Review 2", stops: map.stops.slice(r1 + 1, r2 + 1) },
     { name: "Stage 3", note: "Final test and certificate", stops: map.stops.slice(r2 + 1) },
-  ];
+  ].map((st) => ({ ...st, note: withMocks(st.note, st.stops) }));
 
   const choose = (code: string) => {
     setOpen((o) => (o === code ? null : code));
@@ -110,7 +111,7 @@ export default function CourseRoadmap({ map, accent, pass, title = "Your course 
           <p className="eyebrow">Course map</p>
           <h2 className="section-title mt-1">{title}</h2>
           <p className="mt-1 text-sm text-mute">
-            {weeks} weeks · {ielts ? "Starter unit · " : ""}12 units · 2 reviews · final test · certificate. Tap a stop to see what it teaches, its plan and its links.
+            {weeks} weeks · {ielts || map.exam ? "Starter unit · " : ""}12 units · 2 reviews · {map.exam ? "6 mock exams · " : ""}final test · certificate. Tap a stop to see what it teaches, its plan and its links.
           </p>
         </div>
         <div className="flex rounded-full border-2 border-ink p-1 text-sm font-bold" role="tablist" aria-label="Map view">
@@ -260,7 +261,7 @@ function Detail({ s, row, map, onClose }: { s: RoadStop; row?: Row; map: Roadmap
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0">
           <p className="text-xs font-bold uppercase tracking-wide text-mute">
-            {s.kind === "unit" ? unitLabel(s.no) : s.kind === "review" ? "Review" : "Final test"} · {weeksText(s.weeks)}
+            {s.kind === "unit" ? unitLabel(s.no) : s.kind === "review" ? "Review" : s.kind === "mock" ? "Mock exam" : "Final test"} · {weeksText(s.weeks)}
             {score !== null ? ` · your score ${score}%` : ""}
           </p>
           <h3 className="mt-1 font-display text-2xl font-bold">{s.title}</h3>
@@ -352,7 +353,7 @@ function Detail({ s, row, map, onClose }: { s: RoadStop; row?: Row; map: Roadmap
       )}
 
       <div className="mt-5 flex flex-wrap items-center gap-2">
-        <Link href={s.lesson} className="btn">{s.kind === "unit" ? "Open the lesson" : s.kind === "review" ? "Do the review" : "Take the test"}</Link>
+        <Link href={s.lesson} className="btn">{s.kind === "unit" ? "Open the lesson" : s.kind === "review" ? "Do the review" : s.kind === "mock" ? "Take the mock exam" : "Take the test"}</Link>
         <Link href={s.book} className="btn btn-white">Book page</Link>
         <Link href={map.homework} className="btn-ghost">Homework book</Link>
       </div>

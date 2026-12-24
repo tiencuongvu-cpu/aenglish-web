@@ -25,6 +25,7 @@ export const TIP_COURSES = [
   { id: "I5", label: "IELTS Band 5–7" },
   { id: "I7", label: "IELTS Band 7–8" },
   { id: "I8", label: "IELTS Band 8+" },
+  { id: "G9", label: "Grade 10 Entrance" },
 ] as const;
 export type CourseId = (typeof TIP_COURSES)[number]["id"];
 

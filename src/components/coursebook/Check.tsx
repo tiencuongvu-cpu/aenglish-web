@@ -7,6 +7,7 @@ import {
   words,
 } from "@/components/book/parts";
 import type { CourseCheck } from "@/lib/course/types";
+import { isExamLevel } from "@/lib/course/numbering";
 import { ExerciseBlock, numberedThrough, startsOf } from "./Exercise";
 import { VnNote } from "./Unit";
 
@@ -24,13 +25,17 @@ export default function Check({
     ? c.reading.paras.reduce((n, p) => n + words(p), 0)
     : 0;
   let n = 0;
+  const exam = isExamLevel(c.level);
+  const paper = exam && (c.kind === "mock" || c.kind === "test");
+  const kindName = c.kind === "mock" ? "Mock exam" : c.kind === "test" ? (exam ? "End-of-course test" : "End-of-level test") : "Review";
+  const xStarts = startsOf(c.exercises);
   return (
     <section className="bk-unit" style={{ page: pageName(anchor) }}>
       <header className="bk-unit-head" id={anchor}>
         <div className="bk-unit-kicker">
           <span className="bk-code">{c.code}</span>
           <span>
-            {c.kind === "test" ? "End-of-level test" : "Review"} · {c.covers}
+            {kindName} · {c.covers}
           </span>
         </div>
         <h4 className="bk-unit-title">{c.title}</h4>
@@ -39,10 +44,11 @@ export default function Check({
       <Panel
         tone="info"
         title={
-          c.kind === "test" ? "Before you start" : "How to use this review"
+          c.kind === "review" ? "How to use this review" : "Before you start"
         }
       >
         <p>{c.intro}</p>
+        {paper && <p><b>{c.minutes ?? 60} minutes · 40 questions · 0.25 points each.</b> Choose A, B, C or D and answer every question: a wrong answer loses nothing.</p>}
       </Panel>
 
       {c.reading && (
@@ -67,32 +73,40 @@ export default function Check({
         </>
       )}
 
-      <SecTitle icon={String(++n)}>Language in use</SecTitle>
+      <SecTitle icon={String(++n)}>{paper ? "The paper" : exam ? "Language and exam section" : "Language in use"}</SecTitle>
       {c.exercises.map((ex, i) => (
-        <ExerciseBlock key={i} ex={ex} id={`${anchor}-x-${i}`} />
+        <ExerciseBlock key={i} ex={ex} id={`${anchor}-x-${i}`} start={exam ? xStarts[i] : undefined} />
       ))}
 
-      <SecTitle icon={String(++n)}>Speaking</SecTitle>
-      <Panel
-        tone="try"
-        title="Answer the questions with a partner or your teacher"
-      >
-        <ol className="bk-bullets">
-          {c.speaking.map((q) => (
-            <li key={q}>{q}</li>
-          ))}
-        </ol>
-      </Panel>
+      {c.speaking.length > 0 && (
+        <>
+          <SecTitle icon={String(++n)}>Speaking</SecTitle>
+          <Panel
+            tone="try"
+            title="Answer the questions with a partner or your teacher"
+          >
+            <ol className="bk-bullets">
+              {c.speaking.map((q) => (
+                <li key={q}>{q}</li>
+              ))}
+            </ol>
+          </Panel>
+        </>
+      )}
 
-      <SecTitle icon={String(++n)}>Writing</SecTitle>
-      <div className="bk-task bk-avoid">
-        {c.writing.prompt.split(/\n\s*\n/).map((x, i) => (
-          <p key={i}>{x}</p>
-        ))}
-        <p className="cb-target">{c.writing.target}</p>
-      </div>
-      <SecTitle sub={`${words(c.writing.model)} words`}>Model answer</SecTitle>
-      <ModelText text={c.writing.model} task={2} />
+      {c.writing.prompt.trim() && (
+        <>
+          <SecTitle icon={String(++n)}>Writing</SecTitle>
+          <div className="bk-task bk-avoid">
+            {c.writing.prompt.split(/\n\s*\n/).map((x, i) => (
+              <p key={i}>{x}</p>
+            ))}
+            <p className="cb-target">{c.writing.target}</p>
+          </div>
+          <SecTitle sub={`${words(c.writing.model)} words`}>Model answer</SecTitle>
+          <ModelText text={c.writing.model} task={2} />
+        </>
+      )}
 
       {vn && <VnNote text={c.vnTip} />}
     </section>

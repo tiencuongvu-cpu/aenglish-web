@@ -19,10 +19,10 @@ export default async function LevelChecks() {
   const cards = [
     {
       href: "/level-test/english",
-      tag: "Core English A1 to C2",
+      tag: "Core English A1 to C2 · Grade 10 Entrance",
       title: "English level check",
       time: "20 to 30 minutes",
-      who: "For anyone choosing a Core English course, from beginner to advanced.",
+      who: "For anyone choosing a Core English course, from beginner to advanced, and for Grade 9 students choosing Grade 10 Entrance English.",
       parts: ["Grammar and vocabulary, level by level, stopping when it gets too hard", "One reading text and one recording at your level"],
       bg: "bg-lime-100",
     },

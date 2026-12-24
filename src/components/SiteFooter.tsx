@@ -14,7 +14,7 @@ export default function SiteFooter() {
         <div className="space-y-5">
           <Logo light />
           <p className="max-w-xs text-sm leading-6 text-paper/70">
-            Real stories, real progress. Core English from A1 to C2 and Academic IELTS up to Band 8+, written by our own teachers.
+            Real stories, real progress. Core English from A1 to C2, Academic IELTS up to Band 8+ and Grade 10 Entrance English, written by our own teachers.
           </p>
           <p className="font-hand text-xl text-tang-400">A little every week, a long way every year.</p>
         </div>

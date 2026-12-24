@@ -113,7 +113,7 @@ function exam10(plan: LevelPlan): Course {
     level: plan.code,
     series: "exam10",
     name: "Grade 10 Entrance English",
-    short: "Grade 10 Entrance",
+    short: "Grade 10",
     price: PRICE.exam10,
     weeks: 16,
     classes: 32,
@@ -373,11 +373,12 @@ function exam10UnitWeek(level: Level, no: number, week: number): Week {
     days: days([
       cls("Class 1: reading, vocabulary and grammar", [`Warm-up: ${p.theme}`, "Read the text and answer the exam-style questions", `Vocabulary: ${p.vocab}`, `Grammar: ${p.grammar}`], G9_MIN),
       hw("Words and grammar", ["Vocabulary and grammar practice online (marks itself)", "Write 5 true sentences with the new grammar"], 40),
-      hw("Read and listen", ["Read the text again and check every wrong answer in it", "Listening online, then listen again with the script"], 35),
+      hw("Read and listen", ["Read the text again and check every wrong answer in it", "Listening online, then listen again with the script", "Pronunciation practice (marks itself)"], 40),
       cls("Class 2: pronunciation, speaking, writing and exam practice", [`Pronunciation: ${p.pron}`, "Speaking: answer the questions and give a one-minute talk", `Exam practice: ${p.ielts}`, "Writing: build and rewrite sentences in the exam's formats"], G9_MIN),
-      hw("Writing", ["Write the unit's writing task and hand it in online: your teacher marks it, with AI help"], 35),
-      mock ? mockDay(mock) : hw("Exam practice", ["Unit exam practice online: read why each answer is right", "Learn the 'Language to remember' sentences"], 30),
-      rest(),
+      hw("Speaking and writing", ["Make notes and practise the one-minute talk out loud", "Write the unit's writing task and hand it in online: your teacher marks it, with AI help"], 40),
+      hw("Exam practice", ["Unit exam practice online: read why each answer is right", "Learn the 'Language to remember' sentences"], 30),
+      // A mock week has the full paper on the weekend, like the real exam's Saturday morning practice.
+      mock ? mockDay(mock) : rest(),
     ]),
   };
 }

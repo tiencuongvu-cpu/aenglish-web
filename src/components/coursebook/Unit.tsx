@@ -21,6 +21,7 @@ import { CambridgeSpeakingSection } from "./CambridgeSpeaking";
 import { highlight } from "@/lib/study-highlight";
 import { TOPIC_LABEL } from "@/lib/topics";
 import { ExerciseBlock, numberedThrough, startsOf } from "./Exercise";
+import { isExamLevel } from "@/lib/course/numbering";
 import TaskBody from "./TaskBody";
 import { DevelopFocus } from "./DevelopFocus";
 import { unitLabel } from "@/lib/course/types";
@@ -190,7 +191,7 @@ export default function Unit({
           </ul>
         </div>
         <div className="bk-box bk-box-star">
-          <p className="bk-box-title">{isCambridge(u.speaking) ? "Exam focus" : "IELTS focus"}</p>
+          <p className="bk-box-title">{isCambridge(u.speaking) || isExamLevel(u.level) ? "Exam focus" : "IELTS focus"}</p>
           <p>{u.ielts}</p>
         </div>
       </div>
@@ -289,7 +290,7 @@ export default function Unit({
           <CambridgeSpeakingSection s={u.speaking} />
         </>
       ) : (
-        <IeltsSpeaking s={u.speaking} n={u.level.startsWith("I") ? unitNo(u.code) : undefined} />
+        <IeltsSpeaking s={u.speaking} n={u.level.startsWith("I") ? unitNo(u.code) : undefined} exam={isExamLevel(u.level)} />
       )}
 
       {/* 7 Writing */}
@@ -369,8 +370,8 @@ export default function Unit({
 
       {/* 8 Language to remember + review */}
       <StudyPanel study={u.study} title="Language to remember from this unit" />
-      <SecTitle icon="8">Review and self-check</SecTitle>
-      <Exercises list={u.review} prefix={`${anchor}-x`} />
+      <SecTitle icon="8">{isExamLevel(u.level) ? "Exam practice and self-check" : "Review and self-check"}</SecTitle>
+      <Exercises list={u.review} prefix={`${anchor}-x`} through={isExamLevel(u.level)} />
       <div className="bk-box bk-box-mint bk-avoid">
         <p className="bk-box-title">Can you do it? Tick what you can do now.</p>
         <ul className="cb-ticks">
@@ -413,16 +414,16 @@ export default function Unit({
 }
 
 /** Speaking for A1–B1 and the Academic IELTS courses: IELTS Parts 1, 2 and 3. */
-function IeltsSpeaking({ s, n }: { s: IeltsSpeakingT; n?: number }) {
+function IeltsSpeaking({ s, n, exam = false }: { s: IeltsSpeakingT; n?: number; exam?: boolean }) {
   return (
     <>
 
-      <SecTitle icon="6" sub="IELTS Speaking style">
+      <SecTitle icon="6" sub={exam ? "Short answers and a one-minute talk" : "IELTS Speaking style"}>
         Speaking
       </SecTitle>
       <Panel
         tone="try"
-        title="Part 1 · Answer with a reason and an example"
+        title={exam ? "Questions · Answer with a reason and an example" : "Part 1 · Answer with a reason and an example"}
         className="bk-avoid"
       >
         <ol className="cb-qs">
@@ -434,7 +435,7 @@ function IeltsSpeaking({ s, n }: { s: IeltsSpeakingT; n?: number }) {
         </ol>
       </Panel>
       <div className="bk-cue">
-        <p className="bk-cue-head">PART 2 · Candidate task card</p>
+        <p className="bk-cue-head">{exam ? "One-minute talk" : "PART 2 · Candidate task card"}</p>
         <p className="bk-cue-main">{s.card.cue}</p>
         <p className="bk-cue-say">You should say:</p>
         <ul>
@@ -444,13 +445,12 @@ function IeltsSpeaking({ s, n }: { s: IeltsSpeakingT; n?: number }) {
         </ul>
         <p className="bk-cue-main bk-cue-explain">{s.card.explain}</p>
         <p className="bk-cue-foot">
-          Talk for one to two minutes. You have one minute to think and make
-          notes.
+          {exam ? "Talk for about one minute. You have one minute to think and make notes." : "Talk for one to two minutes. You have one minute to think and make notes."}
         </p>
       </div>
       <div className="bk-sample">
         <div className="bk-sample-head">
-          <span className="bk-sample-tag">Model long turn</span>
+          <span className="bk-sample-tag">{exam ? "Model talk" : "Model long turn"}</span>
           <span className="bk-sample-approach">One story, in time order</span>
           <span className="bk-sample-meta">
             {words(s.model.text)} words · {s.model.band}
@@ -471,7 +471,7 @@ function IeltsSpeaking({ s, n }: { s: IeltsSpeakingT; n?: number }) {
       <Panel tone="colloc" title="Useful phrases for this topic">
         <Chips items={s.phrases} tone="colloc" />
       </Panel>
-      <Panel tone="try" title="Part 3 · Discussion" className="bk-avoid">
+      <Panel tone="try" title={exam ? "Discussion" : "Part 3 · Discussion"} className="bk-avoid">
         <ol className="cb-qs">
           {s.part3.map((q, i) => (
             <li key={q}>

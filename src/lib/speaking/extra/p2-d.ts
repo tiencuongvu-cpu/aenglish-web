@@ -5,7 +5,7 @@ export const EXTRA_P2_D: Record<string, QuestionExtra[]> = {
   "p2-film#p3": [
     {
       ideas: ["escape", "social activity", "understand other lives"],
-      sample2: "Films are also one of the easiest ways to feel strong emotions safely. You can be terrified by a horror film or heartbroken by a love story, and then walk out of the cinema completely fine. That emotional release can be very refreshing.",
+      sample2: "Films are one of the easiest ways to feel strong emotions safely. You can be terrified by a horror film or heartbroken by a love story, and then walk out of the cinema completely fine. That emotional release can be very refreshing.",
       why: "Both answers give clear reasons and develop them with explanation. 'Escape', 'something to share', 'feel strong emotions safely' and 'emotional release' show precise, natural language.",
     },
     {
@@ -20,14 +20,14 @@ export const EXTRA_P2_D: Record<string, QuestionExtra[]> = {
     },
     {
       ideas: ["make history feel alive", "care about events", "facts changed, starting point"],
-      sample2: "Films can also show history from ordinary people's point of view, which textbooks often ignore. Seeing how a family survived a war or a famine helps viewers understand the human cost of events in a way statistics can't.",
+      sample2: "Yes, especially because films can show history from ordinary people's point of view, which textbooks often ignore. Seeing how a family survived a war or a famine helps viewers understand the human cost of events in a way statistics can't.",
       why: "The answers agree with clear reasons and an important limitation. 'Feel alive', 'a starting point rather than an accurate record', 'point of view' and 'the human cost' show precise, natural vocabulary.",
     },
   ],
   "p2-job#p3": [
     {
       ideas: ["salary, security", "meaning, work-life balance", "more willing to change"],
-      sample2: "Many young people also think about whether a job will let them keep learning. They know technology is changing fast, so they look for companies that offer training and a clear path to promotion, not just a good starting salary.",
+      sample2: "These days, many young people think about whether a job will let them keep learning. They know technology is changing fast, so they look for companies that offer training and a clear path to promotion, not just a good starting salary.",
       why: "Both answers identify several factors and compare generations. 'Job security', 'work freelance', 'a clear path to promotion' and 'starting salary' show precise collocations.",
     },
     {
@@ -49,12 +49,12 @@ export const EXTRA_P2_D: Record<string, QuestionExtra[]> = {
   "p2-goal#p3": [
     {
       ideas: ["yes, direction", "avoid drifting", "realistic, flexible"],
-      sample2: "Goals also help young people say no to distractions. If you know you want to pass a certain exam or save for something, it's easier to decide how to use your evenings and weekends, and you feel more in control of your life.",
+      sample2: "Yes, because goals help young people say no to distractions. If you know you want to pass a certain exam or save for something, it's easier to decide how to use your evenings and weekends, and you feel more in control of your life.",
       why: "Both answers support goal-setting with reasons and an important condition. 'Give direction', 'drift', 'realistic and flexible' and 'in control of your life' show precise, natural language.",
     },
     {
       ideas: ["too vague", "expect quick results", "life gets in the way"],
-      sample2: "Another reason is that people rely on motivation instead of routine. Motivation is strong at the start but fades quickly. People who succeed usually build the goal into their daily habits, so they keep going even on days they don't feel like it.",
+      sample2: "I think the main reason is that people rely on motivation instead of routine. Motivation is strong at the start but fades quickly. People who succeed usually build the goal into their daily habits, so they keep going even on days they don't feel like it.",
       why: "The answers identify several causes and suggest solutions. 'Vague', 'measurable steps', 'gets in the way' and 'fades quickly' show sophisticated, accurate vocabulary.",
     },
     {

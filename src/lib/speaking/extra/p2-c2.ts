@@ -15,12 +15,12 @@ export const EXTRA_P2_C2: Record<string, QuestionExtra[]> = {
     },
     {
       ideas: ["generate huge money", "TV rights, sponsors", "fairness is another question"],
-      sample2: "Their careers are also very short and risky. Most athletes retire in their early thirties, and a single injury can end a career overnight, so high salaries partly reflect the fact that they have only a few years to earn.",
+      sample2: "Partly because their careers are very short and risky. Most athletes retire in their early thirties, and a single injury can end a career overnight, so high salaries partly reflect the fact that they have only a few years to earn.",
       why: "Both answers explain the economics clearly and acknowledge the fairness debate. 'Generate', 'TV rights', 'reflects the market' and 'end a career overnight' are precise, sophisticated expressions.",
     },
     {
       ideas: ["they can", "cheer for the same athletes", "rivalry, nationalism"],
-      sample2: "They also bring people together inside a country. When a national team does well, people of every age and background celebrate in the streets together, and for a few hours differences of class, region or politics seem less important.",
+      sample2: "Perhaps more importantly, they bring people together inside a country. When a national team does well, people of every age and background celebrate in the streets together, and for a few hours differences of class, region or politics seem less important.",
       why: "The answers give a balanced view with examples and limits. 'Cheer for', 'rivalry', 'nationalism' and 'differences seem less important' show natural, precise vocabulary.",
     },
   ],
@@ -64,7 +64,7 @@ export const EXTRA_P2_C2: Record<string, QuestionExtra[]> = {
     },
     {
       ideas: ["personalised learning", "AI tutors for all", "teachers still essential"],
-      sample2: "Apps may also make learning more active. Instead of reading about a volcano, students could explore one in virtual reality or run science experiments in a simulation that would be too dangerous or expensive in real life.",
+      sample2: "I think apps will make learning more active. Instead of reading about a volcano, students could explore one in virtual reality or run science experiments in a simulation that would be too dangerous or expensive in real life.",
       why: "The answers make reasoned predictions with clear examples. 'Personalised', 'one-to-one help', 'virtual reality' and 'simulation' show precise vocabulary and good development.",
     },
   ],

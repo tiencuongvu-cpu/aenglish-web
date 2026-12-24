@@ -42,7 +42,7 @@ export const EXTRA_P2_B2: Record<string, QuestionExtra[]> = {
     },
     {
       ideas: ["crowdfunding", "floods: fast social media help", "scams, check first"],
-      sample2: "It has also made skills easier to share. A retired teacher can tutor a child in another province online, and translators volunteer to help refugees with documents from home. Help is no longer limited to the people who live near you.",
+      sample2: "It has made skills much easier to share. A retired teacher can tutor a child in another province online, and translators volunteer to help refugees with documents from home. Help is no longer limited to the people who live near you.",
       why: "The answers give specific, relevant examples and a warning or wider point. 'Crowdfunding', 'appeals turn out to be scams', 'tutor' and 'no longer limited to' show precise vocabulary and clear development.",
     },
   ],
@@ -59,7 +59,7 @@ export const EXTRA_P2_B2: Record<string, QuestionExtra[]> = {
     },
     {
       ideas: ["almost free, any time", "short video tutorials", "quality risk, check sources"],
-      sample2: "It has also made learning more social. People join online groups to practise languages or share their drawings, and get encouragement from strangers around the world. That support helps many beginners keep going when they'd otherwise give up.",
+      sample2: "It has made learning much more social. People join online groups to practise languages or share their drawings, and get encouragement from strangers around the world. That support helps many beginners keep going when they'd otherwise give up.",
       why: "Both answers describe the change clearly with benefits and limits. 'Available at any time', 'check sources', 'encouragement' and 'keep going' are natural, and the reasoning is well developed.",
     },
     {

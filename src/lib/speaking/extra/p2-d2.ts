@@ -5,7 +5,7 @@ export const EXTRA_P2_D2: Record<string, QuestionExtra[]> = {
   "p2-tradition#p3": [
     {
       ideas: ["connect generations, identity", "carry values", "not just days off"],
-      sample2: "Traditions also give life a rhythm. Knowing that every year the family will gather for Tet or visit the graves of ancestors gives people something stable to hold on to, especially in a world that changes so fast.",
+      sample2: "For me, traditions give life a rhythm. Knowing that every year the family will gather for Tet or visit the graves of ancestors gives people something stable to hold on to, especially in a world that changes so fast.",
       why: "Both answers give clear reasons and explain why they matter. 'A sense of who we are', 'respect for elders', 'a rhythm' and 'something stable to hold on to' show precise, natural language.",
     },
     {
@@ -20,7 +20,7 @@ export const EXTRA_P2_D2: Record<string, QuestionExtra[]> = {
     },
     {
       ideas: ["money to preserve crafts", "risk of performance", "local people in control"],
-      sample2: "It can also revive traditions that were dying out. In some villages, young people have returned to weaving or making pottery because tourists value these crafts, which gives old skills a future they might not otherwise have had.",
+      sample2: "It isn't all negative, because tourism can revive traditions that were dying out. In some villages, young people have returned to weaving or making pottery because tourists value these crafts, which gives old skills a future they might not otherwise have had.",
       why: "The answers balance benefits and risks with clear examples. 'Preserve their crafts', 'simplified', 'stay in control' and 'dying out' show natural, sophisticated range.",
     },
   ],
@@ -42,14 +42,14 @@ export const EXTRA_P2_D2: Record<string, QuestionExtra[]> = {
     },
     {
       ideas: ["completely", "letters → instant phone alerts", "convenient but bad timing"],
-      sample2: "It has also made news more personal and less private. Results and offers now arrive on your own screen, but they're often shared online within minutes, so people have less time to think about how they feel before everyone else knows.",
+      sample2: "Yes, it has made news more personal and less private. Results and offers now arrive on your own screen, but they're often shared online within minutes, so people have less time to think about how they feel before everyone else knows.",
       why: "The answers describe the change clearly with benefits and drawbacks. 'Breaking world news', 'instantly', 'convenient' and 'within minutes' show natural, accurate vocabulary.",
     },
   ],
   "p2-nature-place#p3": [
     {
       ideas: ["break from noise", "lowers stress", "puts things in perspective"],
-      sample2: "I think it's also because nature moves at a slower pace. Trees, rivers and seasons change gradually, so being outside reminds us that not everything has to be fast. Many people come back from a walk feeling calmer and more creative.",
+      sample2: "I think it's because nature moves at a slower pace. Trees, rivers and seasons change gradually, so being outside reminds us that not everything has to be fast. Many people come back from a walk feeling calmer and more creative.",
       why: "Both answers give clear reasons with explanation and evidence. 'Lowers stress', 'puts things in perspective', 'at a slower pace' and 'calmer and more creative' are precise, natural expressions.",
     },
     {

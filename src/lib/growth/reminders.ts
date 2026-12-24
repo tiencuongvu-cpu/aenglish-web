@@ -12,6 +12,8 @@ import { approvalEmail, esc, layout, mailReady, sendMail, SITE } from "@/lib/mai
 import { vnToday } from "@/lib/schedule";
 import { createAdminClient } from "@/lib/supabase/server";
 import { daysUntil, niceDate } from "./dates";
+import { MARKETING_TASKS } from "./marketing-plan";
+import { refKey, starterRecord, type TaskDef } from "./repeat-tasks";
 
 const STEPS = [30, 14, 3] as const;
 
@@ -30,7 +32,7 @@ export function shouldSend(step: number, reminded: number[]) {
   return !reminded.some((r) => r === 0 || r < step);
 }
 
-type Item = { table: "admin_tasks" | "scholarships"; id: string; reminded: number[]; step: number; line: string; href: string; due: string };
+type Item = { table: "admin_tasks" | "scholarships"; id: string; reminded: number[]; step: number; line: string; href: string; due: string; starter?: TaskDef };
 
 export async function runGrowthReminders(today = vnToday()) {
   const to = approvalEmail();
@@ -40,14 +42,26 @@ export async function runGrowthReminders(today = vnToday()) {
 
   const tasks = await db.from("admin_tasks").select("*").in("status", ["todo", "doing"]).not("due_on", "is", null);
   if (!tasks.error) {
-    for (const t of (tasks.data ?? []) as { id: string; module: string; title: string; due_on: string; reminded: number[] | null; repeat?: string | null }[]) {
+    for (const t of (tasks.data ?? []) as { id: string; module: string; title: string; due_on: string; reminded: number[] | null; repeat?: string | null; ref_key: string | null }[]) {
       // Repeating tasks (Marketing, update 035) restart every period, so a date reminder would fire every day.
       if ((t.repeat ?? "none") !== "none") continue;
       const step = reminderStep(t.due_on, today);
       const reminded = t.reminded ?? [];
       if (step === null || !shouldSend(step, reminded)) continue;
       const area = t.module === "marketing" ? "Marketing" : "Research & Scholarship";
-      items.push({ table: "admin_tasks", id: t.id, reminded, step, due: t.due_on, line: `${area}: ${t.title}`, href: `${SITE}/admin/${t.module}/tasks#t-${t.id}` });
+      items.push({ table: "admin_tasks", id: t.id, reminded, step, due: t.due_on, line: `${area}: ${t.title}`, href: `${SITE}/admin/${t.module}/tasks#t-${t.module === "marketing" && t.ref_key?.startsWith("marketing:") ? t.ref_key.slice(10) : t.id}` });
+    }
+  }
+  // Marketing milestones live in code (marketing-plan.ts) and get a row only once ticked, put away or
+  // reminded about; the ones with no row yet are checked here, and the reminder makes their row.
+  const saved = await db.from("admin_tasks").select("ref_key").eq("module", "marketing").not("ref_key", "is", null);
+  if (!saved.error) {
+    const has = new Set(((saved.data ?? []) as { ref_key: string }[]).map((r) => r.ref_key));
+    for (const def of MARKETING_TASKS) {
+      if (def.kind !== "once" || !def.due || has.has(refKey("marketing", def.key))) continue;
+      const step = reminderStep(def.due, today);
+      if (step === null || !shouldSend(step, [])) continue;
+      items.push({ table: "admin_tasks", id: "", reminded: [], step, due: def.due, line: `Marketing: ${def.title}`, href: `${SITE}/admin/marketing/tasks#t-${def.key}`, starter: def });
     }
   }
   const sch = await db.from("scholarships").select("id, name, closes_on, status, reminded").in("status", ["watching", "preparing"]).not("closes_on", "is", null);
@@ -65,16 +79,18 @@ export async function runGrowthReminders(today = vnToday()) {
   const when = (i: Item) => (i.step === 0 ? `was due ${niceDate(i.due)}` : `due ${niceDate(i.due)} (${daysUntil(i.due, today)} days)`);
   const late = items.filter((i) => i.step === 0).length;
   const subject = late ? `${late} late, ${items.length - late} coming up: Aenglish plan` : `${items.length} coming up in the Aenglish plan`;
-  const text = items.map((i) => `- ${i.line}, ${when(i)}\n  ${i.href}`).join("\n") + `\n\nOpen the dashboard: ${SITE}/admin/research`;
+  const home = `${SITE}/admin/${items.every((i) => i.href.includes("/admin/marketing")) ? "marketing" : "research"}`;
+  const text = items.map((i) => `- ${i.line}, ${when(i)}\n  ${i.href}`).join("\n") + `\n\nOpen the dashboard: ${home}`;
   const html = layout(
     "Coming up in your plan",
     `<ul style="padding-left:18px">${items.map((i) => `<li style="margin:6px 0"><a href="${i.href}" style="color:#1b1a2e;font-weight:bold">${esc(i.line)}</a><br><span style="color:${i.step === 0 ? "#be123c" : "#6b6880"}">${esc(when(i))}</span></li>`).join("")}</ul>`,
-    ["Open the dashboard", `${SITE}/admin/research`],
+    ["Open the dashboard", home],
   );
   const r = await sendMail(to, subject, text, html);
   if (!r.sent) return { sent: 0, items: items.length, reason: r.reason };
   for (const i of items) {
-    await db.from(i.table).update({ reminded: [...i.reminded, i.step] }).eq("id", i.id);
+    if (i.starter) await db.from("admin_tasks").insert({ ...starterRecord("marketing", i.starter), reminded: [i.step] });
+    else await db.from(i.table).update({ reminded: [...i.reminded, i.step] }).eq("id", i.id);
   }
   return { sent: 1, items: items.length };
 }

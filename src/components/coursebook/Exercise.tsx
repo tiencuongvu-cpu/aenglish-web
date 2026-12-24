@@ -30,12 +30,6 @@ export function U({ text }: { text: string }) {
 }
 const plainU = (s: string) => s.replace(/\^\^(.+?)\^\^/g, "$1");
 
-/** How many columns a set of options fits in, like a printed exam paper: 4 short ones in a row, 2 by 2, or one a line. */
-const optCols = (options: string[]) => {
-  const n = Math.max(...options.map((o) => plainU(o).length));
-  return options.length === 4 && n <= 16 ? 4 : n <= 40 ? 2 : 1;
-};
-
 export function ExerciseBlock({ ex, id, start }: { ex: Exercise; id: string; start?: number }) {
   const s = start ?? 1;
   // An exam part's title can already name its questions ("Question 1: Paragraph completion").
@@ -83,7 +77,7 @@ export function ExerciseBlock({ ex, id, start }: { ex: Exercise; id: string; sta
               <span className="cb-n">{s + i}</span>
               <span>
                 <U text={it.q} />
-                <span className="cb-opts" data-cols={optCols(it.options)}>
+                <span className="cb-opts">
                   {it.options.map((o, j) => (
                     <span key={j} className="cb-opt">
                       <b>{LETTER[j]}</b> <U text={o} />

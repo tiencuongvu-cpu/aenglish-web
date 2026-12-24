@@ -79,7 +79,7 @@ export default async function CoursePrint({
     .join("\n");
   const css = `@page { @top-right { content: ${J(title)}; } @bottom-left { content: ${J(`Aenglish · ${title}`)}; } }\n${heads}`;
   return (
-    <div className={`bk-root${L === "G9" ? " bk-exam" : ""}`}>
+    <div className="bk-root">
       <style dangerouslySetInnerHTML={{ __html: css }} />
       {teacher ? (
         <TeacherBook level={L} units={units} checks={checks} />

@@ -121,9 +121,11 @@
 .lb-passage-sub { flex-basis: 100%; font-size: 8.5pt; color: var(--mute); }
 .lb-passage-p { margin: 0 0 2mm; line-height: 1.55; text-align: left; }
 .lb-passage-label { display: inline-block; min-width: 6mm; margin-right: 1.5mm; font-weight: 800; }
-.lb-script-lines { display: grid; grid-template-columns: max-content 1fr; gap: 1.2mm 3mm; margin: 0; }
-.lb-script-lines dt { font-weight: 800; font-size: 8.5pt; color: var(--mute); padding-top: 0.4mm; }
-.lb-script-lines dd { margin: 0; line-height: 1.5; }
+/* Print: each speaker's name starts the first line of what they say, so a page break never parts the name from the words. */
+.lb-script-lines { margin: 0; }
+.lb-script-row { padding-left: 22mm; text-indent: -22mm; margin-bottom: 1.2mm; line-height: 1.5; orphans: 2; widows: 2; }
+.lb-script-lines dt { display: inline-block; width: 22mm; text-indent: 0; font-weight: 800; font-size: 8.5pt; color: var(--mute); vertical-align: baseline; }
+.lb-script-lines dd { display: inline; margin: 0; }
 .lb-audio { display: block; width: 100%; margin: 0 0 3mm; }
 .lb-evidence { font-style: italic; }
 .lb-evidence::before { content: "“"; }

@@ -136,8 +136,10 @@ TEXT[0:0] = [
     # UK postcodes: BH7 2QN -> B H 7, 2 Q N.
     (re.compile(r"\b([A-Z]{1,2})(\d{1,2}) (\d)([A-Z]{2})\b"), lambda m: f"{' '.join(m.group(1))} {m.group(2)}, {m.group(3)} {' '.join(m.group(4))}"),
     # Phone numbers: 0161 496 0000 -> oh one six one, four nine six, oh oh oh oh.
-    (re.compile(r"(?<![\d,.])0\d{2,4}(?: \d{3,4}){1,3}(?![\d,.]\d)"),
-     lambda m: ", ".join(" ".join(_DIGIT[int(d)] for d in g) for g in m.group(0).split())),
+    # UK mobiles: 07931 448260 -> oh seven nine three one, four four eight, two six oh (six digits read as two threes).
+    (re.compile(r"(?<![\d,.])0\d{2,4}(?: \d{3,6}){1,3}(?![\d,.]\d)"),
+     lambda m: ", ".join(" ".join(_DIGIT[int(d)] for d in g)
+                         for part in m.group(0).split() for g in ([part[:3], part[3:]] if len(part) == 6 else [part]))),
 ]
 TEXT += [(re.compile(rf"\b{w}\b"), " ".join(w)) for w in SPELL]
 
@@ -192,6 +194,7 @@ EXAMPLES = {
     "in 2007 and 1900": "in 2007 and 19 hundred",
     "a $1 million prize; a bag costs $2.": "a 1 million dollars prize; a bag costs 2 dollars.",
     "It costs £165, and $1,250 a year.": "It costs 165 pounds, and 1,250 dollars a year.",
+    "My mobile is 07931 448260.": "My mobile is oh seven nine three one, four four eight, two six oh.",
     "Only 3.000.000 đ or 2,100,000đ": "Only 3,000,000 dong or 2,100,000 dong",
     "It starts at 6:30 pm or 9:00.": "It starts at 6 30 p m or 9 o'clock.",
     "the World Health Organization (WHO)": "the World Health Organization (W H O)",

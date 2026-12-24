@@ -469,10 +469,10 @@ function BlockView({ b, chapter }: { b: Block; chapter: string }): ReactNode {
           )}
           <dl className="lb-script-lines">
             {b.lines.map((x, i) => (
-              <Fragment key={i}>
+              <div key={i} className="lb-script-row">
                 <dt>{x.who ?? ""}</dt>
                 <dd>{rich(x.text)}</dd>
-              </Fragment>
+              </div>
             ))}
           </dl>
         </article>

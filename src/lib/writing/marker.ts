@@ -272,7 +272,9 @@ export async function aiScoreEssay(p: WritingPrompt, essay: string, minutes: num
   const overallOf = (x: Record<Criterion, number>) => taskBand(x)!;
   // Take each examiner's usual lean off its bands first (see writingLean), then combine.
   const leans = counted.map((g) => writingLean(g.model));
-  const adjusted = counted.map((g, i) => Object.fromEntries(CRITERIA.map((k) => [k, Math.max(0, g.bands[k] - leans[i])])) as Record<Criterion, number>);
+  // Band 0 is only for an answer that was not attempted, so a written answer keeps at least Band 1 per criterion.
+  const minBand = countWords(essay) >= 20 ? 1 : 0;
+  const adjusted = counted.map((g, i) => Object.fromEntries(CRITERIA.map((k) => [k, Math.max(minBand, g.bands[k] - leans[i])])) as Record<Criterion, number>);
   const plain = combineMarks(CRITERIA, counted.map((g) => g.bands), overallOf);
   const c0 = combineMarks(CRITERIA, adjusted, overallOf);
   // One examiner: combine() returns its (now fractional) bands as they are, so whole bands come from the floor here.

@@ -244,9 +244,11 @@ export async function aiScoreSpeaking(mode: SpeakMode, setId: string, answers: S
   // Measured timing can lower Fluency; the overall comes from the averaged bands with FC limited.
   const lim = fluencyLimits(answers);
   const limited = lim && c.mean.fc > lim.fc ? lim : null;
-  const mean = limited ? { ...c.mean, fc: limited.fc } : c.mean;
-  const bands = limited ? { ...c.bands, fc: Math.min(c.bands.fc, limited.fc) } : c.bands;
-  const final = limited ? overall(mean) : c.overall;
+  // Band 0 is only for no attempt, so a performance with words keeps at least Band 1 per criterion.
+  const minBand = answers.reduce((t, a) => t + wordCount(a.transcript), 0) >= 10 ? 1 : 0;
+  const mean = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, Math.max(minBand, limited && k === "fc" ? limited.fc : c.mean[k])])) as Record<SpeakCriterion, number>;
+  const bands = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, Math.max(minBand, limited && k === "fc" ? Math.min(c.bands.fc, limited.fc) : c.bands[k])])) as Record<SpeakCriterion, number>;
+  const final = overall(mean);
   const detail = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, (counted.find((g) => g.bands[k] === bands[k]) ?? counted[0]).detail[k]])) as ScoreDetail;
   const capped = limited ? { raw: { bands: c.bands, overall: c.overall }, caps: { fc: limited.fc }, capWhy: limited.why } : {};
   return { bands, overall: final, check: { marks, agreed: c.agreed, review: c.review, ...(useThird ? { third: true } : {}), ...capped, ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) }, detail };

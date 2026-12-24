@@ -9,8 +9,9 @@
  */
 import { z } from "zod";
 import { takeBudget } from "@/lib/ai/chat";
-import { callJson, combineMarks, examinerProviders, firstAnswer, needThird, THIRD_TIME_LIMIT, secondOpinion, isResting, toBand, type ExProvider, type MarkCheck } from "@/lib/ai/examiner";
-import { CRIT_SHAPE, CritDetail, TOP_BAND_RULES, cleanDetail, detailRules } from "@/lib/ai/criterion-detail";
+import { callJson, combineMarks, examinerProviders, firstAnswer, needThird, THIRD_TIME_LIMIT, secondOpinion, isResting, speakingLean, toBand, type ExProvider, type MarkCheck } from "@/lib/ai/examiner";
+import { SPEAKING_STANDARD, standardPrompt } from "@/lib/marking/standard";
+import { CRIT_SHAPE, CritDetail, cleanDetail, detailRules } from "@/lib/ai/criterion-detail";
 import { getSet, mockSet } from "./index";
 import { MEASURE_NOTES, SPEAK_DESCRIPTORS, SPEAK_FOCUS, SPEAK_RULES } from "./rubric";
 import { SPEAK_CRITERIA, SPEAK_LABEL, speakBand, wordCount, type SpeakCriterion, type SpeakFeedback, type SpeakMode, type SpokenAnswer } from "./types";
@@ -63,10 +64,9 @@ export function speakingSystemPrompt(): string {
 
 # HOW TO MARK (in this order)
 1. Read every question and answer. Note how long each answer is, whether it answers the question directly, and how ideas are developed (reasons, examples, contrasts).
-2. Mark each criterion SEPARATELY with a whole band from 0 to 9. Find the band description that fits the performance best overall, then check the bands just above and just below before you decide.
+2. Mark each criterion SEPARATELY with a whole band from 0 to 9. Find the band description that fits the performance best overall, then check the bands just above and just below before you decide, using the Aenglish marking standard at the end.
 3. Fluency & Coherence: use the transcript (development, linking, repetition, restarts, fillers like "um") AND the timing data (words per minute, long pauses). Natural speech is about 110–170 words per minute; under 80 suggests effortful speech; many long pauses suggest searching for language.
-4. Pronunciation: you cannot hear the audio. Estimate it carefully from the indirect evidence: the recogniser's confidence (0.9+ = clear; 0.75–0.9 = mostly clear; under 0.7 = often unclear), words that look like mis-recognitions (real words that make no sense in context usually mean the speaker was misheard), and rhythm suggested by speed and pauses. Never give Pronunciation more than 1 band above Fluency unless the evidence is strong. Say clearly in your comment that this band is an estimate.
-5. Typed answers (marked TYPED) show language only: judge LR and GRA from them, but do not reward FC or Pronunciation for them; if most answers are typed, FC is at most 6 and Pronunciation at most 5.
+4. Pronunciation and typed answers: follow the Speaking rules of the marking standard at the end.
 
 # BAND DESCRIPTORS
 ${rubricText()}
@@ -76,17 +76,6 @@ ${SPEAK_RULES.map((r) => `- ${r}`).join("\n")}
 
 # ABOUT THE TRANSCRIPT
 ${MEASURE_NOTES.map((r) => `- ${r}`).join("\n")}
-- Speech-to-text has no punctuation errors and may drop or change small words (a, the, -s, -ed). Only count a grammar error when you are confident the speaker made it (for example, the wrong tense throughout a story, or a clearly wrong structure). When unsure, do not penalise.
-- Mark like an experienced, well-standardised examiner: accurate, neither harsh nor generous. Every band must be justified by evidence quoted from the transcript.
-- Use the WHOLE scale from 0 to 9 and do not pull marks towards the middle. Isolated words or a few memorised phrases are Band 1–3; short, simple answers with frequent errors are Band 4; fluent, natural, well-developed answers with rare slips are Band 8–9. A performance that meets the Band 8 or 9 description gets 8 or 9.
-- Our accuracy checks found that speakers in the Band 3–6 range are easily marked one band too high. For each criterion, read the description of the band BELOW your first choice: if its key features (frequent pauses to find words, simple or repeated vocabulary, errors in most sentences, short undeveloped answers) describe the speaker, give the lower band. Do not raise a band only because the speaker keeps talking or makes no serious mistakes.
-- Band 9 is possible: if the only weakness you can find is one tiny, debatable slip, that criterion is Band 9. Natural spoken features (contractions, "you know", starting with "Well", singular "they", informal but appropriate phrasing) are not errors.
-- Relevance and development: an answer that does not directly answer THIS question, or that lists ideas without explaining them (reason, example, consequence), limits FC. A memorised-sounding or generic answer that could fit many questions caps FC and LR at 6.
-- Very short answers (under 15 words in Part 1, under 120 words in Part 2, under 35 words in Part 3) cap FC at 5; several of them cap LR at 6 as well.
-- Very little language: when the learner produces only fragments or isolated words (for example a Part 2 talk of under 20 words, or almost no complete sentences), every criterion is Band 2–3. Lexical Resource and Grammar cannot be Band 4 or higher without a reasonable number of complete sentences to judge.
-- Error anchors for Grammar (apply the same idea to word choice for Lexical Resource): errors in most sentences, some making meaning hard to follow = 4; frequent errors but meaning usually clear = 5; a mix of correct complex sentences and frequent errors = 6; frequent error-free sentences with a few repeated slips = 7; most sentences error-free = 8. Fillers and self-corrections in most answers ("um", "er", restarts) keep Fluency at 5 or below; some, but answers still flow = 6.
-
-${TOP_BAND_RULES.map((r) => `- ${r}`).join("\n")}
 
 # FEEDBACK RULES
 - Write in clear, simple English that a B1–B2 learner can follow. Be warm, honest and specific.
@@ -149,17 +138,12 @@ Mark this performance now, following every step and rule. Reply with the JSON ob
 // ---------------------------------------------------------------------------
 // Stage 1: scoring only; stage 2: feedback for fixed bands (marking model v4, see src/lib/ai/examiner.ts)
 // ---------------------------------------------------------------------------
-export const SPEAK_SCORING_RULES = [
-  "Fluency and Coherence is easily marked too high when the speaker keeps talking. Band 6 needs answers that are developed and mostly coherent despite some hesitation; if the speaker often stops to search for words, repeats themselves, or links ideas only with 'and', 'so', 'because', Fluency is 5 (4 if answers are short and broken).",
-  "The lowest bands: Band 3 = simple, memorised or very short responses with long pauses and little real communication; Band 2 = isolated words or fragments only. Do not lift a very weak performance to 4 because a few phrases are correct.",
-  "Band 9 is given to performances that fully satisfy the Band 9 description. When the answers are fluent, fully developed, precise and natural, with at most one or two tiny slips, and you cannot QUOTE a real weakness for a criterion, that criterion is 9. Do not invent a weakness to justify 8.",
-  "Decide each criterion on its own evidence. Do not let one strong or weak criterion pull the others.",
-];
+/** Speaking rules from the Aenglish marking standard (src/lib/marking/standard.ts). */
+export const SPEAK_SCORING_RULES = SPEAKING_STANDARD;
 
 export function speakingScoringPrompt(): string {
   const full = speakingSystemPrompt();
-  return `${full.slice(0, full.indexOf("# FEEDBACK RULES"))}# MORE CALIBRATION
-${SPEAK_SCORING_RULES.map((r) => `- ${r}`).join("\n")}
+  return `${full.slice(0, full.indexOf("# FEEDBACK RULES"))}${standardPrompt("speaking")}
 
 # WHAT TO RETURN
 You only mark here: no coaching. For each criterion, FIRST quote the evidence, THEN give the reason, THEN the band.
@@ -204,6 +188,29 @@ async function scoreWith(prov: ExProvider, system: string, user: string, wait: b
 }
 
 /**
+ * How the examiners' marks become the final bands (Aenglish marking standard, "How the final band is built").
+ * Pure, so scripts/check-ai-marking.ts can replay stored marks through exactly the same rules.
+ * 1. Each examiner's usual lean (speakingLean) is taken off Fluency, Vocabulary and Grammar.
+ * 2. Two examiners: their mean; three (only when the first two disagree a lot): the middle mark.
+ * 3. Measured timing can lower Fluency (fluencyLimits). 4. A performance with words keeps at least Band 1.
+ */
+export function combineSpeakingMarks(counted: { model: string; bands: Record<SpeakCriterion, number> }[], answers: SpokenAnswer[]) {
+  const overall = (x: Record<SpeakCriterion, number>) => speakBand(x)!;
+  // Band 0 is only for no attempt, so a performance with words keeps at least Band 1 per criterion.
+  const minBand = answers.some((a) => wordCount(a.transcript) > 0) ? 1 : 0;
+  const leans = counted.map((g) => Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, speakingLean(g.model, k)])) as Record<SpeakCriterion, number>);
+  const adjusted = counted.map((g, i) => Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, Math.max(minBand, g.bands[k] - leans[i][k])])) as Record<SpeakCriterion, number>);
+  const plain = combineMarks(SPEAK_CRITERIA, counted.map((g) => g.bands), overall);
+  const c = combineMarks(SPEAK_CRITERIA, adjusted, overall);
+  // Measured timing can lower Fluency; the overall comes from the averaged bands with FC limited.
+  const lim = fluencyLimits(answers);
+  const limited = lim && c.mean.fc > lim.fc ? lim : null;
+  const mean = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, Math.max(minBand, limited && k === "fc" ? limited.fc : c.mean[k])])) as Record<SpeakCriterion, number>;
+  const bands = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, Math.max(minBand, Math.floor((limited && k === "fc" ? Math.min(c.mean.fc, limited.fc) : c.mean[k]) + 1e-9))])) as Record<SpeakCriterion, number>;
+  return { bands, overall: Math.max(minBand, overall(mean)), mean, adjusted, plain, c, limited, leans };
+}
+
+/**
  * Stage 1: two independent examiners score the performance; when they disagree a lot (needThird), a third
  * examiner decides and the middle band of the three is used. Flags marks that a teacher should check.
  * `collectAll` (calibration only) always asks the third examiner, but the band follows the same rule.
@@ -239,19 +246,16 @@ export async function aiScoreSpeaking(mode: SpeakMode, setId: string, answers: S
   }
   const useThird = got.length === 3 && needThird(SPEAK_CRITERIA, got[0].bands, got[1].bands, overall);
   const counted = useThird ? got : got.slice(0, 2);
-  const c = combineMarks(SPEAK_CRITERIA, counted.map((g) => g.bands), overall);
+  const { bands, overall: final, c, limited, plain, leans, adjusted } = combineSpeakingMarks(counted, answers);
   const marks = got.map((g) => ({ model: g.model, bands: g.bands, overall: overall(g.bands) }));
-  // Measured timing can lower Fluency; the overall comes from the averaged bands with FC limited.
-  const lim = fluencyLimits(answers);
-  const limited = lim && c.mean.fc > lim.fc ? lim : null;
-  // Band 0 is only for no attempt, so a performance with words keeps at least Band 1 per criterion.
-  const minBand = answers.reduce((t, a) => t + wordCount(a.transcript), 0) >= 10 ? 1 : 0;
-  const mean = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, Math.max(minBand, limited && k === "fc" ? limited.fc : c.mean[k])])) as Record<SpeakCriterion, number>;
-  const bands = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, Math.max(minBand, limited && k === "fc" ? Math.min(c.bands.fc, limited.fc) : c.bands[k])])) as Record<SpeakCriterion, number>;
-  const final = overall(mean);
-  const detail = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, (counted.find((g) => g.bands[k] === bands[k]) ?? counted[0]).detail[k]])) as ScoreDetail;
-  const capped = limited ? { raw: { bands: c.bands, overall: c.overall }, caps: { fc: limited.fc }, capWhy: limited.why } : {};
-  return { bands, overall: final, check: { marks, agreed: c.agreed, review: c.review, ...(useThird ? { third: true } : {}), ...capped, ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) }, detail };
+  // The explanation comes from the examiner whose (standardised) band is closest to the final band on that criterion.
+  const closest = (k: SpeakCriterion) => counted.reduce((best, g, i) => (Math.abs(adjusted[i][k] - bands[k]) < Math.abs(adjusted[counted.indexOf(best)][k] - bands[k]) ? g : best), counted[0]);
+  const detail = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, closest(k).detail[k]])) as ScoreDetail;
+  const leaned = leans.some((l) => Object.values(l).some((x) => x > 0));
+  const capped = limited ? { caps: { fc: limited.fc }, capWhy: limited.why } : {};
+  const raw = limited || leaned ? { raw: { bands: plain.bands, overall: plain.overall } } : {};
+  const lean = leaned ? { lean: Object.fromEntries(counted.map((g, i) => [g.model, leans[i].fc])) } : {};
+  return { bands, overall: final, check: { marks, agreed: c.agreed, review: c.review, ...(useThird ? { third: true } : {}), ...raw, ...lean, ...capped, ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) }, detail };
 }
 
 /**

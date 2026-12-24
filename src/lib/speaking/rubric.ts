@@ -88,6 +88,7 @@ export const MEASURE_NOTES = [
 /** How the website combines the AI examiners' marks (shown on the Speaking guide, not sent to the AI). */
 export const HOW_COMBINED = [
   "Two AI examiners mark your performance separately. If they disagree by a band or more, a third marks it too and the middle mark is used.",
+  "Both follow one written marking standard. We test them on performances recorded at every band; some AI models usually mark a little high, so their usual lean is taken off Fluency, Vocabulary and Grammar before the marks are combined, the way human examiners are standardised.",
   "If the examiners still disagree a lot, your teacher is asked to listen and check.",
 ];
 

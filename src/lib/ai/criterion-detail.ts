@@ -7,6 +7,7 @@
  * against over-marking at the top of the scale.
  */
 import { z } from "zod";
+import { BAND_BOUNDARIES } from "@/lib/marking/standard";
 
 const Txt = z.preprocess((v) => (v == null ? "" : String(v)), z.string()).catch("");
 const Strs = z.array(z.coerce.string()).catch([]);
@@ -51,11 +52,8 @@ export const detailRules = (who: "response" | "transcript") => `- criteria: writ
 - The band in "bands" must agree with why_band and why_not_higher for that criterion.`;
 
 /** Over-marking guard rules for the prompt (both skills). */
-export const TOP_BAND_RULES = [
-  "Band 9 needs a criterion with no real weakness at all: at most ONE tiny, debatable slip. If you can name any real weakness for a criterion (a collocation that is not quite natural, a linker that is a little mechanical, support that is sometimes general, a few grammar slips, an idea not fully extended), that criterion is Band 8, not 9.",
-  "Band 8 versus 7: Band 8 needs EVERY main idea fully extended with specific support, wide and precise vocabulary used naturally, and most sentences error-free. If some support is general or over-generalised, some word choices are imprecise, or linking is sometimes over-used, the criterion is Band 7.",
-  "Band 5 versus 4: Band 5 needs a relevant position or answer with main ideas that are at least partly developed, and meaning that is usually clear despite errors. If ideas are mostly listed without support, some are irrelevant, basic linkers are repeated, and errors make some sentences hard to understand, the criterion is Band 4.",
-];
+/** The band-boundary tests from the Aenglish marking standard (src/lib/marking/standard.ts). */
+export const TOP_BAND_RULES = BAND_BOUNDARIES;
 
 const NOT_REAL = /^\s*(none|n\/a|no (real|major|significant|notable|clear)?\s*weakness|nothing (significant|missing)|-)\b/i;
 

@@ -164,7 +164,7 @@ export default async function WritingGuide({ searchParams }: { searchParams: Pro
             <h2 className="h2 text-2xl">How our AI examiner marks your answer</h2>
             <ul className="mt-3 space-y-2 text-[15px] leading-7">
               <li>It receives the question, the chart data (for Task 1), a Band 9 plan for reference, and the full descriptors on this page.</li>
-              <li>It marks each criterion separately, starting from Band 9 and moving down until your answer fits every feature of a band, exactly as examiners are trained to do.</li>
+              <li>It marks each criterion separately and follows one written marking standard: it finds the band that fits best, then tests it against the band above and the band below, as examiners are trained to do.</li>
               <li>It quotes your own words as evidence, corrects your most important errors, and rewrites your weakest paragraph at Band 9 so you can see the difference.</li>
               <li>Two AI examiners mark your answer separately. If they disagree by a band or more, a third one marks it too and the middle mark is used. If they still disagree a lot, your teacher is asked to check.</li>
               <li>We test the examiners on answers written at every band. Some AI models usually mark a little high, so their usual lean is taken off before the marks are combined, the way human examiners are standardised.</li>

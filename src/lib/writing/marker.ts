@@ -11,7 +11,8 @@
  */
 import { z } from "zod";
 import { callJson, combineMarks, examinerProviders, firstAnswer, needThird, THIRD_TIME_LIMIT, secondOpinion, isResting, label, toBand, writingLean, type ExProvider, type MarkCheck } from "@/lib/ai/examiner";
-import { CRIT_SHAPE, CritDetail, TOP_BAND_RULES, checkTopBands, cleanDetail, detailRules } from "@/lib/ai/criterion-detail";
+import { WRITING_STANDARD, standardPrompt } from "@/lib/marking/standard";
+import { CRIT_SHAPE, CritDetail, checkTopBands, cleanDetail, detailRules } from "@/lib/ai/criterion-detail";
 import { CALIBRATION, CRITERION_FOCUS, DESCRIPTORS, EXAMINER_RULES, PARAGRAPH_METHOD } from "./rubric";
 import { visualAsText } from "./text";
 import { CRITERIA, CRITERION_LABEL, countWords, taskBand, type Criterion, type Feedback, type WritingPrompt } from "./types";
@@ -50,8 +51,8 @@ export function systemPrompt(task: 1 | 2, given?: Record<Criterion, number>): st
 # HOW TO MARK (follow these steps in order)
 1. Read the task and, for Task 1, the data. Identify what a complete answer must contain (${task === 1 ? "an overview of the main trends/differences/stages, and the key features supported by accurate data" : "every part of the question, a clear position from start to end, and relevant, extended, supported ideas"}).
 2. Read the whole response once without judging. Note its paragraphs and the main idea of each.
-3. Mark each of the four criteria SEPARATELY with a whole band from 0 to 9. For each criterion, find the band description that fits the response best overall, then check the bands just above and just below before you decide. Use the calibration notes below.
-4. Check the hard rules below (overview, position, word count, relevance, accuracy). A limiting feature caps that criterion.
+3. Mark each of the four criteria SEPARATELY with a whole band from 0 to 9. For each criterion, find the band description that fits the response best overall, then check the bands just above and just below before you decide. Use the typical answers and the marking standard below.
+4. Check the hard rules below and the Aenglish marking standard at the end (overview, position, word count, relevance, accuracy, band boundaries). A limiting feature caps that criterion.
 5. Only then write the feedback.
 
 # BAND DESCRIPTORS FOR TASK ${task}
@@ -61,14 +62,8 @@ ${bandTable(task)}
 # HARD RULES
 ${EXAMINER_RULES[task].map((r) => `- ${r}`).join("\n")}
 
-# CALIBRATION
-${CALIBRATION.map((r) => `- ${r}`).join("\n")}
-- Mark like an experienced, well-standardised examiner: accurate, neither harsh nor generous. Your bands must match the bands real examiners would give. Every band must be justified by evidence quoted from the response.
-- Use the WHOLE scale from 0 to 9. A response that meets the Band 8 or 9 description gets 8 or 9: do not hold it down because "almost nobody gets 9".
-- Check relevance line by line: an idea that does not directly answer THIS question (or a Task 1 detail not in the data) is a weakness in TA/TR even if it is well written. A memorised or generic paragraph that could fit many questions caps TR at 6.
-- Check logic: every claim must be explained and supported; a jump in reasoning, an over-generalisation ("everyone", "always") or an example that does not prove the point is a weakness in TR/CC.
-- A good essay may use a different approach from the reference plan: judge it on the descriptors, not on whether it matches the plan.
-${TOP_BAND_RULES.map((r) => `- ${r}`).join("\n")}
+# TYPICAL ANSWERS AT EACH BAND
+${CALIBRATION.slice(7).map((r) => `- ${r}`).join("\n")}
 
 # HOW WE TEACH (use this to write next steps and the rewrite)
 ${task === 2 ? `Each body paragraph should contain ONE central idea, developed in depth: ${PARAGRAPH_METHOD.map((s) => `${s.step} (${s.text})`).join(" → ")}. Clear, rigorous reasoning: every sentence follows logically from the one before; cohesion comes mostly from reference (this, such, these), substitution and logical sequencing rather than from stacking linkers.` : "A Band 9 report has a short paraphrased introduction, a clear overview (2–3 key features, no detailed figures), and two body paragraphs that group the data logically (by trend, category or stage) with accurate, selective figures and comparisons. No opinions or causes."}
@@ -100,19 +95,13 @@ Reply with ONE JSON object and nothing else, in exactly this shape:
 // ---------------------------------------------------------------------------
 // Stage 1: scoring only (small answer, fits every free model); stage 2: feedback with fixed bands
 // ---------------------------------------------------------------------------
-/** Extra examiner rules from our accuracy checks (calibration v4, 2026-12-17). */
-export const SCORING_RULES = [
-  "Coherence and Cohesion is the criterion most often marked too high. Clear paragraphs alone do not make it Band 6: Band 6 also needs ideas that progress logically inside each paragraph and linking that is mostly accurate. If linking words are basic, repeated or sometimes wrong, or the reader has to work to follow the argument, Coherence and Cohesion is 5 (4 if the progression is often unclear). In the Band 3–6 range it is rarely more than one band above Task Achievement/Response.",
-  "The lowest bands: Band 3 = the task is not adequately addressed, ideas are very few or unclear, and errors often distort meaning. Band 2 = hardly any connected, relevant sentences; the writer has very little control of language. Band 1 = 20 words or fewer, or nothing relevant. Do not lift a very weak script to 4 because some words are correct.",
-  "Band 9 is given to scripts that fully satisfy the Band 9 description. When the response is a model answer (fully developed, precise, natural, with at most one or two tiny slips that a reader would hardly notice) and you cannot QUOTE a real weakness for a criterion, that criterion is 9. Do not invent a weakness to justify 8.",
-  "Decide each criterion on its own evidence. Do not let one strong or weak criterion pull the others.",
-];
+/** Writing rules from the Aenglish marking standard (src/lib/marking/standard.ts). */
+export const SCORING_RULES = WRITING_STANDARD;
 
 export function scoringPrompt(task: 1 | 2) {
   const full = systemPrompt(task);
   const head = full.slice(0, full.indexOf("# HOW WE TEACH"));
-  return `${head}# MORE CALIBRATION
-${SCORING_RULES.map((r) => `- ${r}`).join("\n")}
+  return `${head}${standardPrompt("writing")}
 
 # STEP 1: LIST THE LANGUAGE ERRORS FIRST
 Before you give any band, go through the response sentence by sentence and list every real language error, so your Lexical Resource and Grammar bands rest on a count, not an impression.
@@ -232,6 +221,37 @@ async function scoreWith(prov: ExProvider, system: string, user: string, wait: b
 }
 
 /**
+ * How the examiners' marks become the final bands (Aenglish marking standard, "How the final band is built").
+ * Pure, so scripts/check-ai-marking.ts can replay stored marks through exactly the same rules.
+ * 1. Each examiner's usual lean (writingLean) is taken off its bands.
+ * 2. Two examiners: their mean; three (only when the first two disagree a lot): the middle mark.
+ * 3. The checked error rates can lower Lexical Resource and Grammar (applyErrorLimits).
+ * 4. Any real attempt keeps at least Band 1; 1–20 words is Band 1 on every criterion.
+ */
+export function combineWritingMarks(counted: { model: string; bands: Record<Criterion, number>; errors: { gra: number; lex: number } }[], essay: string) {
+  const overallOf = (x: Record<Criterion, number>) => taskBand(x)!;
+  const words = countWords(essay);
+  const leans = counted.map((g) => writingLean(g.model));
+  // Band 0 is only for an answer that was not attempted, so a written answer keeps at least Band 1 per criterion.
+  const minBand = words > 0 ? 1 : 0;
+  const adjusted = counted.map((g, i) => Object.fromEntries(CRITERIA.map((k) => [k, Math.max(minBand, g.bands[k] - leans[i])])) as Record<Criterion, number>);
+  const plain = combineMarks(CRITERIA, counted.map((g) => g.bands), overallOf);
+  const c0 = combineMarks(CRITERIA, adjusted, overallOf);
+  // One examiner: combine() returns its (now fractional) bands as they are, so whole bands come from the floor here.
+  const c = { ...c0, bands: Object.fromEntries(CRITERIA.map((k) => [k, Math.max(minBand, Math.floor(c0.mean[k] + 1e-9))])) as Record<Criterion, number> };
+  const limited = applyErrorLimits(essay, c.mean, counted.map((g) => g.errors));
+  let bands = limited ? (Object.fromEntries(CRITERIA.map((k) => [k, Math.max(minBand, Math.min(c.bands[k], Math.floor(limited.mean[k] + 1e-9)))])) as Record<Criterion, number>) : c.bands;
+  let mean = limited ? limited.mean : c.mean;
+  // Band descriptors: a response of 20 words or fewer is Band 1.
+  if (words > 0 && words <= 20) {
+    bands = Object.fromEntries(CRITERIA.map((k) => [k, 1])) as Record<Criterion, number>;
+    mean = bands;
+  }
+  const overall = Math.max(minBand, taskBand(mean)!);
+  return { bands, overall, mean, adjusted, plain, c, limited, leans };
+}
+
+/**
  * Stage 1: score the essay with one examiner, then an independent second examiner (another model). When
  * the two disagree a lot (needThird), a third examiner decides: the middle band of the three is used.
  * Then the error-based limits (applyErrorLimits) can lower Lexical Resource or Grammar. Throws if no
@@ -269,19 +289,7 @@ export async function aiScoreEssay(p: WritingPrompt, essay: string, minutes: num
   }
   const useThird = got.length === 3 && needThird(CRITERIA, got[0].bands, got[1].bands, (x) => taskBand(x)!);
   const counted = useThird ? got : got.slice(0, 2);
-  const overallOf = (x: Record<Criterion, number>) => taskBand(x)!;
-  // Take each examiner's usual lean off its bands first (see writingLean), then combine.
-  const leans = counted.map((g) => writingLean(g.model));
-  // Band 0 is only for an answer that was not attempted, so a written answer keeps at least Band 1 per criterion.
-  const minBand = countWords(essay) >= 20 ? 1 : 0;
-  const adjusted = counted.map((g, i) => Object.fromEntries(CRITERIA.map((k) => [k, Math.max(minBand, g.bands[k] - leans[i])])) as Record<Criterion, number>);
-  const plain = combineMarks(CRITERIA, counted.map((g) => g.bands), overallOf);
-  const c0 = combineMarks(CRITERIA, adjusted, overallOf);
-  // One examiner: combine() returns its (now fractional) bands as they are, so whole bands come from the floor here.
-  const c = { ...c0, bands: Object.fromEntries(CRITERIA.map((k) => [k, Math.floor(c0.mean[k] + 1e-9)])) as Record<Criterion, number> };
-  const limited = applyErrorLimits(essay, c.mean, counted.map((g) => g.errors));
-  const bands = limited ? (Object.fromEntries(CRITERIA.map((k) => [k, Math.min(c.bands[k], Math.floor(limited.mean[k] + 1e-9))])) as Record<Criterion, number>) : c.bands;
-  const overall = limited ? taskBand(limited.mean)! : c.overall;
+  const { bands, overall, adjusted, plain, c, limited, leans } = combineWritingMarks(counted, essay);
   const leaned = leans.some((x) => x > 0);
   const marks = got.map((g) => ({ model: g.model, bands: g.bands, overall: taskBand(g.bands)!, errors: g.errors }));
   // The explanation comes from an examiner whose band matches the final band on that criterion.

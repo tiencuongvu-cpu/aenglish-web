@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CalibrationButton from "@/components/admin/CalibrationButton";
+import MarkingStandard from "@/components/admin/MarkingStandard";
 import { ALL_SPEAKING_SAMPLES as SPEAKING_SAMPLES } from "@/lib/calibration/speaking-set";
 import { WRITING_SAMPLES } from "@/lib/calibration/writing-set";
 import type { Summary } from "@/lib/calibration/run";
@@ -199,6 +200,7 @@ export default async function CalibrationPage({ searchParams }: { searchParams: 
           )}
         </>
       )}
+      <MarkingStandard />
     </>
   );
 }

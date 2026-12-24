@@ -185,12 +185,12 @@ export const FOLLOWING: LangChapterBody = {
               sub: "Part 3 style · two students and a tutor",
               lines: [
                 { who: "Tutor", text: "So, where are you thinking of taking the group for the field trip?" },
-                { who: "Lan", text: "We considered the coastal wetlands first, but the bird survey there finished last month." },
+                { who: "Amy", text: "We considered the coastal wetlands first, but the bird survey there finished last month." },
                 { who: "Tom", text: "So we're leaning towards the old quarry instead. It's got interesting rock layers, and it's only forty minutes by coach." },
                 { who: "Tutor", text: "Good. How many students?" },
-                { who: "Lan", text: "Twenty-five signed up, but three have dropped out, so twenty-two." },
+                { who: "Amy", text: "Twenty-five signed up, but three have dropped out, so twenty-two." },
                 { who: "Tutor", text: "And who's leading the safety briefing?" },
-                { who: "Tom", text: "I was going to do it, but Lan has done the first aid course, so it makes more sense for her to lead it." },
+                { who: "Tom", text: "I was going to do it, but Amy has done the first aid course, so it makes more sense for her to lead it." },
               ],
             },
             {
@@ -199,7 +199,7 @@ export const FOLLOWING: LangChapterBody = {
               rows: [
                 ["Destination", "coastal wetlands", "old quarry", "first … but; instead"],
                 ["Number of students", "25", "22", "but three have dropped out"],
-                ["Leads the safety briefing", "Tom", "Lan", "I was going to … but"],
+                ["Leads the safety briefing", "Tom", "Amy", "I was going to … but"],
               ],
             },
           ],

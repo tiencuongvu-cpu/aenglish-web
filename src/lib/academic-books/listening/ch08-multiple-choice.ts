@@ -40,16 +40,16 @@ export const MULTIPLE_CHOICE: LangChapterBody = {
               id: "Recording 8.1",
               audio: "/academic-listening/rec-8-1.mp3",
               title: "A presentation on urban trees",
-              sub: "Part 3 · two students, Mai and Josh",
+              sub: "Part 3 · two students, Chloe and Josh",
               lines: [
                 { who: "Josh", text: "So, for the presentation, should we start with the cooling effect of trees? That's the most dramatic data." },
-                { who: "Mai", text: "It is, but our tutor said the audience will be mostly first-year planning students. I think they need the basic definitions first, otherwise the data won't mean much." },
+                { who: "Chloe", text: "It is, but our tutor said the audience will be mostly first-year planning students. I think they need the basic definitions first, otherwise the data won't mean much." },
                 { who: "Josh", text: "Fair enough. Definitions first, then cooling." },
-                { who: "Mai", text: "What surprised you most in the reading?" },
+                { who: "Chloe", text: "What surprised you most in the reading?" },
                 { who: "Josh", text: "I expected the air quality benefits to be huge, but the effect on pollution is actually quite small. What really surprised me was the effect on mental health. People living near green streets reported far less stress." },
-                { who: "Mai", text: "Same. And the cost of maintenance was lower than I'd assumed." },
+                { who: "Chloe", text: "Same. And the cost of maintenance was lower than I'd assumed." },
                 { who: "Josh", text: "Which part are you least confident about?" },
-                { who: "Mai", text: "The map. I've got the data, but I'm not sure how to make it clear on one slide. The script I can manage, and the timing will be fine if we practise." },
+                { who: "Chloe", text: "The map. I've got the data, but I'm not sure how to make it clear on one slide. The script I can manage, and the timing will be fine if we practise." },
               ],
             },
             {
@@ -58,10 +58,10 @@ export const MULTIPLE_CHOICE: LangChapterBody = {
               rows: [
                 ["Why do they begin with definitions?", "Their tutor insisted.", "The audience is new to the subject.", "The data is unreliable.", "B"],
                 ["What surprised Josh most?", "the small effect on pollution", "the effect on mental health", "the low cost of maintenance", "B"],
-                ["What is Mai least confident about?", "presenting the map", "writing the script", "keeping to time", "A"],
+                ["What is Chloe least confident about?", "presenting the map", "writing the script", "keeping to time", "A"],
               ],
             },
-            { k: "p", text: "Question 1: the tutor is mentioned (A) but only as the source of information about the audience; the reason is that the audience needs basic definitions (B). Question 2: A is said by Josh but as something he expected to be different, not his biggest surprise; C is Mai's surprise, not his. Question 3: all three are mentioned; only the map is something she is not sure about." },
+            { k: "p", text: "Question 1: the tutor is mentioned (A) but only as the source of information about the audience; the reason is that the audience needs basic definitions (B). Question 2: A is said by Josh but as something he expected to be different, not his biggest surprise; C is Chloe's surprise, not his. Question 3: all three are mentioned; only the map is something she is not sure about." },
           ],
         },
         {
@@ -69,7 +69,7 @@ export const MULTIPLE_CHOICE: LangChapterBody = {
           tone: "think",
           title: "Why this is Band 9",
           body: [
-            { k: "p", text: "Notice who says what. In Part 3 conversations, an option is often true of the other speaker. A Band 9 listener tracks speakers as well as options: when the question asks about Josh, Mai's opinion is a distractor even when it is correct." },
+            { k: "p", text: "Notice who says what. In Part 3 conversations, an option is often true of the other speaker. A Band 9 listener tracks speakers as well as options: when the question asks about Josh, Chloe's opinion is a distractor even when it is correct." },
           ],
         },
         {
@@ -81,7 +81,7 @@ export const MULTIPLE_CHOICE: LangChapterBody = {
               k: "mistakes",
               rows: [
                 ["Choosing the option whose words you heard.", "Choosing the option that answers the stem.", "All options are usually heard."],
-                ["Choosing the other speaker's view.", "Checking who holds the view.", "Mai's surprise is not Josh's."],
+                ["Choosing the other speaker's view.", "Checking who holds the view.", "Chloe's surprise is not Josh's."],
                 ["Choosing what someone expected.", "Choosing what actually happened.", "I expected … but is a classic distractor."],
               ],
             },
@@ -99,11 +99,11 @@ export const MULTIPLE_CHOICE: LangChapterBody = {
               title: "A part-time job",
               sub: "Part 1 · two friends",
               lines: [
-                { who: "Huong", text: "How's the new job at the bookshop?" },
+                { who: "Hannah", text: "How's the new job at the bookshop?" },
                 { who: "Ben", text: "Good, mostly. The pay isn't great, but I knew that before I started. The hours are fine too. The thing I find hard is standing up all day. My feet are killing me by six o'clock." },
-                { who: "Huong", text: "Why did you choose it, then?" },
+                { who: "Hannah", text: "Why did you choose it, then?" },
                 { who: "Ben", text: "Well, it's close to the university, which helps, but mainly I wanted to practise talking to customers. I'm hoping to work in marketing, and that experience will look good." },
-                { who: "Huong", text: "Will you stay there next year?" },
+                { who: "Hannah", text: "Will you stay there next year?" },
                 { who: "Ben", text: "I'd like to, but only on Saturdays. My final year will be too busy for weekday shifts." },
               ],
             },

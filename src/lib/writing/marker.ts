@@ -234,7 +234,11 @@ export function combineWritingMarks(counted: { model: string; bands: Record<Crit
   const leans = counted.map((g) => writingLean(g.model));
   // Band 0 is only for an answer that was not attempted, so a written answer keeps at least Band 1 per criterion.
   const minBand = words > 0 ? 1 : 0;
-  const adjusted = counted.map((g, i) => Object.fromEntries(CRITERIA.map((k) => [k, Math.max(minBand, g.bands[k] - leans[i])])) as Record<Criterion, number>);
+  // The lean corrects over-marking, so it is not taken off a criterion that every examiner marked 9 when
+  // no examiner found a single language error: that is the Band 9 test of the standard (no real weakness).
+  const clean = counted.every((g) => g.errors.gra === 0 && g.errors.lex === 0);
+  const keepNine = (k: Criterion) => clean && counted.every((g) => g.bands[k] === 9);
+  const adjusted = counted.map((g, i) => Object.fromEntries(CRITERIA.map((k) => [k, Math.max(minBand, g.bands[k] - (keepNine(k) ? 0 : leans[i]))])) as Record<Criterion, number>);
   const plain = combineMarks(CRITERIA, counted.map((g) => g.bands), overallOf);
   const c0 = combineMarks(CRITERIA, adjusted, overallOf);
   // One examiner: combine() returns its (now fractional) bands as they are, so whole bands come from the floor here.

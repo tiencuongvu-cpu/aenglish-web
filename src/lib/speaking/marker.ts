@@ -199,7 +199,9 @@ export function combineSpeakingMarks(counted: { model: string; bands: Record<Spe
   // Band 0 is only for no attempt, so a performance with words keeps at least Band 1 per criterion.
   const minBand = answers.some((a) => wordCount(a.transcript) > 0) ? 1 : 0;
   const leans = counted.map((g) => Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, speakingLean(g.model, k)])) as Record<SpeakCriterion, number>);
-  const adjusted = counted.map((g, i) => Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, Math.max(minBand, g.bands[k] - leans[i][k])])) as Record<SpeakCriterion, number>);
+  // As in Writing, the lean is not taken off a criterion that every examiner marked 9 (the Band 9 test).
+  const keepNine = (k: SpeakCriterion) => counted.every((g) => g.bands[k] === 9);
+  const adjusted = counted.map((g, i) => Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, Math.max(minBand, g.bands[k] - (keepNine(k) ? 0 : leans[i][k]))])) as Record<SpeakCriterion, number>);
   const plain = combineMarks(SPEAK_CRITERIA, counted.map((g) => g.bands), overall);
   const c = combineMarks(SPEAK_CRITERIA, adjusted, overall);
   // Measured timing can lower Fluency; the overall comes from the averaged bands with FC limited.

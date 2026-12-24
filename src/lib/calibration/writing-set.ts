@@ -5,6 +5,10 @@
  * bank's own Band 9 samples. The site marks this set with the live AI examiner and compares the
  * result with the intended bands (see run.ts and /admin/calibration).
  *
+ * 24 Dec 2026 (Vu: "Bạn tự dùng khả năng mình đi"): every answer was marked again by our senior examiner,
+ * criterion by criterion against the band descriptors; the intended bands are those marks, and answers that
+ * did not sit at their band were rewritten (their "why" gives the marks with a reason for each criterion).
+ *
  * Intended bands are per criterion: ta (Task Achievement / Task Response), cc, lr, gra.
  */
 import type { Criterion } from "@/lib/writing/types";
@@ -98,16 +102,16 @@ In conclusion, while typing is an important skill for the future, I believe it s
     id: "w2-band8",
     promptId: "t2-opinion-01",
     intended: { ta: 8, cc: 8, lr: 8, gra: 8 },
-    why: "About 310 words. Fully relevant, well-developed position with specific support and only a minor lapse; logical, well-managed cohesion; a wide, precise vocabulary with one or two slips; the majority of sentences error-free with only occasional slips.",
+    why: "About 300 words. My marks as examiner: TR 8 (a clear, well-developed position with relevant, extended support, but the fourth paragraph is only listed, not developed); CC 8 (logical progression and well-managed paragraphing, linking slightly mechanical in places: 'Yet', 'therefore'); LR 8 (wide and mostly precise vocabulary, with occasional wrong collocation or preposition: 'pay attention on', 'risk to be judged'); GRA 8 (a wide range, the majority of sentences error-free, with occasional errors: 'Almost all professional writing are', 'risk to be judged'). Revised 24 Dec 2026 so it no longer reads as Band 9.",
     text: `As screens replace paper in almost every area of life, it has been suggested that schools should stop teaching children to write by hand and train them to type instead. In my view, this would be a mistake: typing deserves a firm place in the curriculum, but as an addition to handwriting, not a substitute for it.
 
-The most compelling reason to keep handwriting lessons lies in the way young children learn. Forming a letter by hand forces a child to attend to its shape, to the sequence of letters in a word and to the movement needed to produce them, and this deliberate, physical effort appears to strengthen memory. A seven-year-old practising new spelling words with a pencil is, in effect, rehearsing each word several times over, whereas the same child tapping keys can produce a correct word without having processed it at all. Abandoning handwriting at this stage would therefore weaken the very foundations of literacy on which later learning is built.
+The most compelling reason to keep handwriting lessons lies in the way young children learn. Forming a letter by hand forces a child to pay attention on its shape and on the order of letters in a word, and this slow, physical effort seems to make the word stay longer in memory. A seven-year-old practising new spelling words with a pencil is, in effect, repeating each word several times, whereas the same child tapping keys can produce a correct word without really thinking about it. Abandoning handwriting at this stage would therefore weaken the basis of literacy on which later learning is built.
 
-This is not to deny that typing has become essential. Almost all professional writing is now produced on a keyboard, and as more examinations move online, pupils who type hesitantly risk being judged on their speed rather than their ideas. Yet the logical response is to teach both skills in sequence. Once children can write fluently by hand, usually by the age of eight or nine, touch-typing could be introduced as a regular part of their computing lessons, so that they leave primary school able to use either method confidently.
+This is not to deny that typing has become essential. Almost all professional writing are now produced on a keyboard, and as more examinations move online, pupils who type slowly risk to be judged on their speed rather than their ideas. Yet the logical response is to teach both skills one after the other. Once children can write fluently by hand, usually by the age of eight or nine, touch-typing could be introduced as a regular part of computing lessons, so that they leave primary school able to use either method with confidence.
 
-Handwriting also retains a practical value that is easy to overlook. Whether jotting down a phone number, annotating a textbook or signing a document, people still rely on a pen, and they rely on it most when technology is unavailable.
+Handwriting also keeps a practical value. People still need a pen to write down a phone number or sign a document, especially when technology is not available.
 
-In conclusion, the choice between handwriting and typing is a false one. Schools should equip children with both, but they should continue to begin with the pen, since it is handwriting that lays the groundwork for everything else.`,
+In conclusion, the choice between handwriting and typing is a false one. Schools should equip children with both, but they should continue to begin with the pen, since it is handwriting that lays the foundation for everything else.`,
   },
   {
     id: "w2-band9",
@@ -183,27 +187,27 @@ Mexico and India had a much lower percentage than the other two countries. Mexic
     id: "w1-band7",
     promptId: "t1-line-01",
     intended: { ta: 7, cc: 7, lr: 7, gra: 7 },
-    why: "About 180 words. A clear overview of the main trend and the highest/lowest countries, though it misses how differently the countries grew; key features are well selected and supported with accurate data; logical grouping with clear linking; good but not wide data vocabulary (a more steady increase); a comma splice (however) and mostly error-free complex sentences.",
+    why: "About 175 words. My marks as examiner: TA 7 (a clear overview of the main trend and the top and bottom countries, but it misses how differently the countries grew, and the final comparison is less sharp than it could be); CC 7 (logical grouping and a clear progression, though linking within paragraphs is fairly predictable: 'and after that', 'then'); LR 7 (sufficient data vocabulary with some flexibility, but some less precise choices: 'a more steady increase', 'the number' for a percentage); GRA 7 (a variety of complex structures, frequently error-free, with a few errors: two comma splices). Revised 24 Dec 2026 to sit clearly at Band 7.",
     text: `The line graph illustrates the proportion of households with internet access in four countries, namely Sweden, Italy, Mexico and India, between 2000 and 2020.
 
 Overall, internet access increased significantly in all four countries over the period. Sweden had the highest level of access throughout, while India remained the lowest.
 
-In 2000, almost half of the households in Sweden had internet access, compared with just 18% in Italy. Sweden's figure rose sharply to 84% by 2008, and after that the growth slowed down, reaching 97% in 2020. Italy experienced a more steady increase, with the percentage climbing to 47% in 2008 and 88% at the end of the period.
+In 2000, almost half of the households in Sweden had internet access, compared with just 18% in Italy. Sweden's figure rose sharply to 84% by 2008, and after that the growth slowed down, reaching 97% in 2020. Italy experienced a more steady increase, the number climbed to 47% in 2008 and then 88% at the end of the period.
 
-Mexico and India started from a much lower base, at 5% and 1% respectively. The figure for Mexico grew gradually to 30% in 2012 before rising more rapidly to 62% in 2020. In India, access was almost unchanged until 2008, when it was only 4%, however it increased quickly in the last twelve years and finished at 38%, which was still less than half of Italy's figure.`,
+Mexico and India started from a much lower base, at 5% and 1% respectively. The figure for Mexico grew gradually to 30% in 2012 before rising more rapidly to 62% in 2020. In India, access was almost unchanged until 2008, when it was only 4%, however it increased quickly in the last twelve years and finished at 38%, which was still lower than Mexico and Italy.`,
   },
   {
     id: "w1-band8",
     promptId: "t1-line-01",
     intended: { ta: 8, cc: 8, lr: 8, gra: 8 },
-    why: "About 190 words. Fully covers the key features with a clear overview and well-selected, accurate figures; very well organised; wide, precise data vocabulary with one slip; nearly all sentences error-free.",
+    why: "About 175 words. My marks as examiner: TA 8 (a clear overview and well-selected, accurate key features, but Mexico's growth is described without the comparison that would make it fully extended); CC 8 (logical grouping and clear referencing, with one unclear reference: 'it was only 4%' after 'India's figures'); LR 8 (a wide range of data vocabulary used flexibly, with occasional less precise or less natural choices: 'the most steady growth', 'very small'); GRA 8 (a wide range of structures, the majority error-free, with an occasional slip in agreement: 'India's figures ... it was', 'it roughly doubled'). Revised 24 Dec 2026 so it no longer reads as Band 9.",
     text: `The line graph charts the percentage of homes with internet access in Sweden, Italy, Mexico and India at four-year intervals between 2000 and 2020.
 
-Overall, connectivity grew in all four nations over the two decades, yet the order between them never changed. Sweden led from start to finish and approached universal access, whereas India, although its growth accelerated sharply after 2012, still lagged well behind the others in 2020.
+Overall, connectivity grew in all four countries over the two decades, and the ranking between them never changed. Sweden led from start to finish and came close to universal access, whereas India remained well behind the others despite faster growth at the end of the period.
 
-In 2000, almost half of Swedish households (48%) were already connected, a figure far above those of Italy (18%), Mexico (5%) and India (1%). Swedish access then rose steeply to 84% in 2008 before levelling off as it neared saturation, ending the period at 97%.
+In 2000, almost half of Swedish households (48%) were already connected, a figure far above those of Italy (18%), Mexico (5%) and India (1%). Swedish access then rose steeply to 84% in 2008 before levelling off, finishing the period at 97%.
 
-The other three countries followed rather different paths. Italy recorded the most consistent growth, gaining around 15 percentage points in each interval to reach 88%. Mexico's rate climbed more than twelvefold, from 5% to 62%, with the fastest gains coming in the final eight years. India's figures, meanwhile, remained negligable until 2008 but then roughly doubled every four years, finishing at 38%, still less than half the Italian level.`,
+The other three countries followed rather different paths. Italy recorded the most steady growth, gaining around 15 percentage points in each interval to reach 88%. Mexico's rate climbed from 5% to 62%, with the biggest gains in the final eight years. India's figures, meanwhile, remained very small until 2008, when it was only 4%, but then it roughly doubled every four years, finishing at 38%, which was still less than half of the Italian level.`,
   },
   {
     id: "w1-band9",

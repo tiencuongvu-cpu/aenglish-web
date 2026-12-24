@@ -11,10 +11,11 @@
  * `npx jiti scripts/check-ai-marking.ts` before publishing.
  */
 
-export const STANDARD_VERSION = "v10 (24 Dec 2026)";
+export const STANDARD_VERSION = "v11 (24 Dec 2026)";
 
 /** What changed, newest first (shown in Admin > Marking check). */
 export const STANDARD_CHANGES = [
+  "v11 (24 Dec 2026): reference answers marked again by our senior examiner, criterion by criterion; the Band 8 answers were rewritten as true Band 8 (they had no real weakness), and the Band 7 Task 1 and Band 6 Speaking answers were adjusted; a criterion that every examiner marks 9 with no language error found keeps Band 9 (the lean is not taken off); Part 3 Band 8–9 needs fully developed answers.",
   "v10 (24 Dec 2026): all marking rules gathered into one standard used by Writing and Speaking; one clear test for each band boundary (9/8, 8/7, 7/6, 6/5, 5/4, 4/3, 3/2); any real attempt gets at least Band 1 and 1–20 written words get Band 1; Speaking examiners standardised like Writing (their usual lean taken off Fluency, Vocabulary and Grammar).",
   "v9 (24 Dec 2026): Band 0 only for no attempt; Writing examiners' usual lean taken off before combining; measured limits on Fluency from speaking speed and pauses.",
   "v5–v8 (17–24 Dec 2026): errors listed and counted before any band; error-rate limits on Grammar and Vocabulary; a third examiner when the first two disagree.",
@@ -53,7 +54,7 @@ export const WRITING_STANDARD = [
 /** Speaking only. */
 export const SPEAKING_STANDARD = [
   "Fluency and Coherence is easily marked too high when the speaker keeps talking. Band 6 needs answers that are developed and mostly coherent despite some hesitation; if the speaker often stops to search for words, repeats themselves, or links ideas only with 'and', 'so', 'because', Fluency is 5 (4 if answers are short and broken). Fillers and self-corrections in most answers keep Fluency at 5 or below.",
-  "Development: an answer that does not answer THIS question, or lists ideas without a reason, example or consequence, limits Fluency and Coherence. Very short answers (under 15 words in Part 1, under 120 words in Part 2, under 35 words in Part 3) cap Fluency at 5; several of them cap Lexical Resource at 6 as well. A memorised-sounding answer that could fit many questions caps Fluency and Lexical Resource at 6.",
+  "Development: an answer that does not answer THIS question, or lists ideas without a reason, example or consequence, limits Fluency and Coherence. Band 8–9 in Part 3 needs answers developed fully and appropriately: a clear answer, then a reason, an example, a comparison or a look at the other side, usually 30–60 seconds; a correct answer that stops after one short idea is not Band 9 Fluency and Coherence. Very short answers (under 15 words in Part 1, under 120 words in Part 2, under 35 words in Part 3) cap Fluency at 5; several of them cap Lexical Resource at 6 as well. A memorised-sounding answer that could fit many questions caps Fluency and Lexical Resource at 6.",
   "Very little language: when the speaker produces only fragments or isolated words (for example a Part 2 talk under 20 words, or almost no complete sentences), every criterion is Band 2–3. Lexical Resource and Grammar cannot be 4 or higher without a reasonable number of complete sentences to judge.",
   "The transcript comes from speech-to-text: it has no punctuation and may drop or change small words (a, the, -s, -ed). Count a grammar error only when you are sure the speaker made it. Natural spoken features (contractions, 'you know', starting with 'Well') are not errors.",
   "Pronunciation: you cannot hear the audio, so estimate it from the recogniser's confidence (0.9 or more = clear; 0.75–0.9 = mostly clear; under 0.7 = often unclear), real words that make no sense in context (the speaker was probably misheard) and the rhythm suggested by speed and pauses. Judge it on that evidence alone, not from the other criteria: clear, confidently recognised speech can be one band above Grammar and Vocabulary. Never give it more than one band above Fluency unless the evidence is strong, and say that it is an estimate.",
@@ -64,7 +65,7 @@ export const SPEAKING_STANDARD = [
 /** How the final band is built from the examiners' marks (done in code; shown to the admin and in guides). */
 export const COMBINING_RULES = [
   "Two AI examiners mark each answer separately with the standard above. When they are a whole band or more apart overall, or two bands apart on any criterion, a third examiner marks it too and the middle mark on each criterion is used.",
-  "Each AI model's usual lean, measured on our reference answers, is taken off its bands before the marks are combined (as human examiners are standardised). Speaking Pronunciation has no lean taken off, because the examiners do not mark it high.",
+  "Each AI model's usual lean, measured on our reference answers, is taken off its bands before the marks are combined (as human examiners are standardised). Speaking Pronunciation has no lean taken off, because the examiners do not mark it high. The lean is not taken off a criterion that every examiner marked 9 when no language error was found (in Speaking: when every examiner marked 9), because that answer passes the Band 9 test.",
   "Writing: the number of checked language errors per 100 words can lower Lexical Resource and Grammar (never raise them). Speaking: measured speed and long pauses can lower Fluency (never raise it).",
   "Any real attempt keeps at least Band 1 on every criterion; 1–20 written words get Band 1.",
   "The band for a Writing task or a Speaking practice = the four criteria averaged and rounded down to the half band. When the examiners still disagree a lot, the teacher is asked to check the mark.",

@@ -15,8 +15,8 @@
       "say": "Your teacher sets tasks and follows your progress. Study well, earn Aenglish points, and pay less for your next course." }
   ],
   "endings": {
-    "offer": { "id": "offer", "title": "30% off every course", "icon": "🎉", "chips": ["Register by 31 December 2026", "Up to 20% more with points"], "color": "rose",
-      "say": "Until the thirty-first of December, every course is thirty percent off. Join Aenglish today, and let's learn English together!" },
+    "offer": { "id": "offer", "title": "30% off every course", "icon": "🎉", "chips": ["Register by 31 March 2027", "Up to 20% more with points"], "color": "rose",
+      "say": "Until the thirty-first of March, every course is thirty percent off. Join Aenglish today, and let's learn English together!" },
     "plain": { "id": "join", "title": "Join Aenglish today", "icon": "🎉", "chips": ["Free to join", "Start with the level check"], "color": "rose",
       "say": "Joining is free, so start with the level check today. Let's learn English together with Aenglish!" }
   }

@@ -10,7 +10,7 @@ import { COURSES, courseColor, introHref, vnd } from "@/lib/course/catalogue";
 
 const IELTS_COURSES = COURSES.filter((c) => c.series === "ielts");
 const EXAM10_COURSE = COURSES.find((c) => c.series === "exam10");
-/** "3,000,000đ a course · 2,100,000đ if you register by 31 December 2026" (follows Admin > Prices and offers). */
+/** "3,000,000đ a course · 2,100,000đ if you register by 31 March 2027" (follows Admin > Prices and offers). */
 const seriesPriceLine = (price: number, p: Pricing) =>
   offerOpen(p) ? `${vnd(price)} a course · ${vnd(offerPrice(price, p))} if you register by ${offerLabel(p)}` : `${vnd(price)} a course`;
 import { testCounts } from "@/lib/ielts-tests/ready";

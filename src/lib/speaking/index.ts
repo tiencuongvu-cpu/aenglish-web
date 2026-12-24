@@ -28,7 +28,9 @@ import { PART2_S } from "./bank/part2-s";
 import { PART2_T } from "./bank/part2-t";
 import { PART2_U } from "./bank/part2-u";
 import { PART2_V } from "./bank/part2-v";
+import { PART2_W } from "./bank/part2-w";
 import { PART1_L } from "./bank/part1-l";
+import { PART1_M } from "./bank/part1-m";
 import { PART1_F } from "./bank/part1-f";
 import { PART1_E } from "./bank/part1-e";
 import { PART1_D } from "./bank/part1-d";
@@ -43,8 +45,8 @@ import type { Part1Topic, Part2Card, SpeakQuestion, SpeakSet, SpeakTopic } from 
 const withExtra = (qs: SpeakQuestion[], key: string): SpeakQuestion[] => qs.map((q, i) => (q.sample2 ? q : { ...q, ...SPEAKING_EXTRA[key]?.[i] }));
 
 /** Attach the "Language to remember" notes kept in ./study to sets that do not carry their own. */
-export const PART1: Part1Topic[] = [...PART1_RAW, ...PART1_B, ...PART1_C, ...PART1_D, ...PART1_E, ...PART1_F, ...PART1_G, ...PART1_H, ...PART1_I, ...PART1_J, ...PART1_K, ...PART1_L].map((t) => ({ ...t, questions: withExtra(t.questions, t.id), study: t.study ?? SPEAKING_STUDY[t.id] }));
-export const PART2: Part2Card[] = [...PART2_A, ...PART2_B, ...PART2_C, ...PART2_D, ...PART2_E, ...PART2_F, ...PART2_G, ...PART2_H, ...PART2_I, ...PART2_J, ...PART2_K, ...PART2_L, ...PART2_M, ...PART2_N, ...PART2_O, ...PART2_P, ...PART2_Q, ...PART2_R, ...PART2_S, ...PART2_T, ...PART2_U, ...PART2_V].map((c) => ({
+export const PART1: Part1Topic[] = [...PART1_RAW, ...PART1_B, ...PART1_C, ...PART1_D, ...PART1_E, ...PART1_F, ...PART1_G, ...PART1_H, ...PART1_I, ...PART1_J, ...PART1_K, ...PART1_L, ...PART1_M].map((t) => ({ ...t, questions: withExtra(t.questions, t.id), study: t.study ?? SPEAKING_STUDY[t.id] }));
+export const PART2: Part2Card[] = [...PART2_A, ...PART2_B, ...PART2_C, ...PART2_D, ...PART2_E, ...PART2_F, ...PART2_G, ...PART2_H, ...PART2_I, ...PART2_J, ...PART2_K, ...PART2_L, ...PART2_M, ...PART2_N, ...PART2_O, ...PART2_P, ...PART2_Q, ...PART2_R, ...PART2_S, ...PART2_T, ...PART2_U, ...PART2_V, ...PART2_W].map((c) => ({
   ...c,
   samples: c.samples.map((s, i) => (s.study ? s : { ...s, study: SPEAKING_STUDY[`${c.id}#${i + 1}`] })) as Part2Card["samples"],
   part3: withExtra(c.part3, `${c.id}#p3`),

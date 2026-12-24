@@ -622,10 +622,11 @@
 .lb-passage-sub { flex-basis: 100%; font-size: 8.5pt; color: var(--mute); }
 .lb-passage-p { margin: 0 0 2mm; line-height: 1.55; text-align: left; }
 .lb-passage-label { display: inline-block; min-width: 6mm; margin-right: 1.5mm; font-weight: 800; }
-.lb-script-lines { display: grid; grid-template-columns: max-content 1fr; gap: 1.2mm 3mm; margin: 0; }
-.lb-script-lines dt { font-weight: 800; font-size: 8.5pt; color: var(--mute); padding-top: 0.4mm; }
-.lb-script-lines dd { margin: 0; line-height: 1.5; }
-.lb-script-row { display: contents; }
+/* Print: each speaker's name starts the first line of what they say, so a page break never parts the name from the words. */
+.lb-script-lines { margin: 0; }
+.lb-script-row { padding-left: 22mm; text-indent: -22mm; margin-bottom: 1.2mm; line-height: 1.5; orphans: 2; widows: 2; }
+.lb-script-lines dt { display: inline-block; width: 22mm; text-indent: 0; font-weight: 800; font-size: 8.5pt; color: var(--mute); vertical-align: baseline; }
+.lb-script-lines dd { display: inline; margin: 0; }
 .lb-audio { display: block; width: 100%; margin: 0 0 3mm; }
 .lb-evidence { font-style: italic; }
 .lb-evidence::before { content: "“"; }
@@ -639,6 +640,7 @@
 .lb-exam-time { font-size: 7.5pt; font-weight: 700; color: var(--mute); border: 1px solid #c9c9d3; border-radius: 1.2mm; padding: 0.3mm 1.5mm; }
 .lb-exam-src { font-size: 8.4pt; color: var(--ink2); margin: 0 0 2mm !important; }
 .lb-exam-g { margin: 3.5mm 0 0; padding-top: 2.5mm; border-top: 1.5px solid var(--ink); }
+.lb-exam-g-keep { break-inside: avoid; }
 .lb-exam-q { font-weight: 800; font-size: 9.6pt; color: var(--ink); margin: 0 0 1mm !important; break-after: avoid; }
 .lb-exam-instr { font-size: 8.6pt; margin: 0 0 1mm !important; break-after: avoid; }
 .lb-exam-box { margin: 2mm 0; padding: 2mm 3mm; border: 1.2px solid #8d8b9d; border-radius: 1.5mm; background: #fff; break-inside: avoid; }
@@ -892,6 +894,15 @@
 .af-list { margin: 0 0 1mm; padding-left: 2mm; list-style: none; font-size: 8.2pt; }
 .af-list li { margin: 0.3mm 0; }
 
+/* Exam texts printed with their questions (Grade 10 Entrance English): the same frame and serif text as the unit reading texts. */
+.cb-passage { border: 1.5px solid var(--ink); border-radius: 2.5mm; padding: 3mm 5mm 2.5mm; margin: 1mm 0 3mm; background: #fff; }
+.cb-passage-title { font-size: 11pt; font-weight: 800; color: var(--ink); letter-spacing: -0.01em; margin: 0 0 1.5mm !important; break-after: avoid; }
+.cb-passage p { orphans: 3; widows: 3; }
+.cb-passage p:not(.cb-passage-title) { font-family: var(--font-serif), serif; font-size: 10pt; line-height: 1.55; color: var(--ink); margin: 0 0 1.6mm !important; }
+.cb-passage p:last-child { margin-bottom: 0 !important; }
+.cb-u { text-decoration: underline; text-decoration-thickness: 0.35mm; text-underline-offset: 0.6mm; }
+.cb-key-ex ol.cb-why li { display: block; margin: 0 0 1.2mm; }
+
 /* ---------- Screen rules (book-web.screen.css) ---------- */
 /* Screen rules for the web pages of the Vocabulary and Grammar books (/books). Hand-written;
    scripts/make-book-web-css.mjs appends this file to the generated book-web.css. */
@@ -933,11 +944,3 @@
   .bkw .bk-ch-no { width: 14mm; height: 14mm; font-size: 17pt; }
   .bkw table { display: block; overflow-x: auto; }
 }
-
-/* Grade 10 Entrance English: passages printed with their questions, and underlined letters in pronunciation questions. */
-.cb-passage { margin: 2mm 0 3mm; padding: 3mm 4mm; border: 0.3mm solid var(--line, #d9d4c7); border-radius: 2mm; background: #fffdf6; }
-.cb-passage p { margin: 0 0 1.6mm; text-indent: 0; }
-.cb-passage p:last-child { margin-bottom: 0; }
-.cb-passage-title { font-weight: 800; text-align: center; }
-.cb-u { text-decoration: underline; text-decoration-thickness: 0.35mm; text-underline-offset: 0.6mm; }
-.cb-key-ex ol.cb-why li { display: block; margin: 0 0 1.2mm; }

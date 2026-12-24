@@ -2,6 +2,7 @@
  * Site text the admin can edit in Admin > Site text.
  * Defaults come from site.ts; anything saved in the `site_settings` table replaces them.
  */
+import { fillLines, fillTokens, usesOffer, type PriceTokens } from "@/lib/course/price-tokens";
 import { cache } from "react";
 import { getSettingRows } from "./cache";
 import { DEFAULT_PRICING, normalizePricing, type Pricing } from "@/lib/course/pricing";
@@ -75,11 +76,11 @@ const clone = <T,>(v: T): T => JSON.parse(JSON.stringify(v));
 export const DEFAULT_SETTINGS: Settings = {
   promo: {
     enabled: true,
-    badge: "Spring offer · until 31 December 2026",
-    title: "30% off every Aenglish course",
-    highlight: "30% off",
-    text: "Core English A1–C2 now 2,100,000đ (was 3,000,000đ). Academic IELTS Band 5–7, 7–8 and 8+ now 4,200,000đ (was 6,000,000đ). Grade 10 Entrance English now 2,100,000đ (was 3,000,000đ). Active learners take up to 20% more off with Aenglish points.",
-    points: ["Register by 31 December 2026", "Clear entry level, timetable and end-of-course goals for every course", "Up to 20% more off with Aenglish points"],
+    badge: "{name} · until {ends}",
+    title: "{pct}% off every Aenglish course",
+    highlight: "{pct}% off",
+    text: "Core English A1–C2 now {coreNow} (was {core}). Grade 10 Entrance English now {grade10Now} (was {grade10}). Academic IELTS Band 5–7, 7–8 and 8+ now {ieltsNow} (was {ielts}). Active learners take up to {pointsMax}% more off with Aenglish points.",
+    points: ["Register by {ends}", "Clear entry level, timetable and end-of-course goals for every course", "Up to {pointsMax}% more off with Aenglish points"],
     ctaLabel: "See the courses",
     ctaHref: "/courses",
     cta2Label: "Register",
@@ -87,7 +88,7 @@ export const DEFAULT_SETTINGS: Settings = {
     theme: "blue",
     showCard: false,
     showStats: true,
-    until: "2026-12-31",
+    until: "",
   },
   home: {
     announcement: "",
@@ -109,6 +110,20 @@ export const DEFAULT_SETTINGS: Settings = {
   tv: { enabled: true, autoplay: true, videos: [] },
   pricing: clone(DEFAULT_PRICING),
 };
+
+/**
+ * The banner as visitors see it: price codes ({coreNow}, {pct}, {ends}…) filled from Admin > Prices and offers,
+ * and whether it shows. A banner that uses an offer code hides by itself when the offer ends or is switched off,
+ * so it never shows "% off" without an offer.
+ */
+export function promoView(p: Promo, t: PriceTokens, now = Date.now()): { promo: Promo; live: boolean } {
+  const all = [p.badge, p.title, p.highlight, p.text, ...(p.points ?? [])].join(" ");
+  const live = promoLive(p, now) && (!usesOffer(all) || t.offerOpen);
+  return {
+    live,
+    promo: { ...p, badge: fillTokens(p.badge, t), title: fillTokens(p.title, t), highlight: fillTokens(p.highlight, t), text: fillTokens(p.text, t), points: fillLines(p.points, t) },
+  };
+}
 
 /** Is the top banner showing now? Ticked, and today (Vietnam time) is not after its last day. */
 export function promoLive(p: Promo, now = Date.now()) {

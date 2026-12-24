@@ -1,5 +1,6 @@
 "use server";
 
+import { usesOffer } from "@/lib/course/price-tokens";
 import { revalidatePath, revalidateTag } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { SETTINGS_TAG } from "@/lib/content/cache";
@@ -62,9 +63,12 @@ export async function applyPromoDraft(draft: { badge: string; title: string; hig
     text: t(draft.text, 320),
     points: (Array.isArray(draft.points) ? draft.points : []).map((p) => t(p, 60)).filter(Boolean).slice(0, 4),
     ctaLabel: t(draft.ctaLabel, 30) || promo.ctaLabel,
-    // The banner about an offer stops showing when the offer ends.
-    until: open ? pricing.offer.ends : promo.until,
+    until: promo.until,
   };
+  // A banner written with offer codes hides by itself when the offer ends, so it needs no end date; one written
+  // with plain words about the offer stops on the offer's last day.
+  const words = [value.badge, value.title, value.highlight, value.text, ...value.points].join(" ");
+  value.until = usesOffer(words) ? "" : open ? pricing.offer.ends : promo.until;
   if (!value.title) return { error: "This draft has no headline. Try again." };
   const { error } = await supabase.from("site_settings").upsert({ key: "promo", value, updated_at: new Date().toISOString() }, { onConflict: "key" });
   if (error) return { error: error.message };

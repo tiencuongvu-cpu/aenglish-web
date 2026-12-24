@@ -10,7 +10,7 @@ export const EXTRA_P2_B: Record<string, QuestionExtra[]> = {
     },
     {
       ideas: ["never been easier", "two taps, targeted ads", "quick pleasure, unused"],
-      sample2: "Some people do, but there's also a growing reaction against it. More young people are buying second-hand clothes, renting things they rarely need and trying to live with less, partly to save money and partly because they're worried about waste.",
+      sample2: "Some people do, but there's a growing reaction against it. More young people are buying second-hand clothes, renting things they rarely need and trying to live with less, partly to save money and partly because they're worried about waste.",
       why: "The answers take a clear position with causes and effects, and the second adds a balancing trend. 'Follows you around', 'a quick moment of pleasure', 'a growing reaction against it' and 'live with less' are natural and precise.",
     },
     {
@@ -20,14 +20,14 @@ export const EXTRA_P2_B: Record<string, QuestionExtra[]> = {
     },
     {
       ideas: ["physical → streaming", "own less, access more", "return to vinyl, paper books"],
-      sample2: "Technology has also made people value devices themselves as status symbols. For some teenagers, the latest phone or headphones matter more than clothes, because they’re seen and compared every day at school, and owning them feels like proof that you belong.",
+      sample2: "Interestingly, technology has made people value devices themselves as status symbols. For some teenagers, the latest phone or headphones matter more than clothes, because they’re seen and compared every day at school, and owning them feels like proof that you belong.",
       why: "The answers describe a clear shift and explain it with examples and exceptions. 'We own less but access more', 'subscriptions', 'precisely because' and 'status symbols' show Band 9 range and control.",
     },
   ],
   "p2-gift#p3": [
     {
       ideas: ["celebrate, thank, apologise", "expected on occasions", "showing you've thought of someone"],
-      sample2: "Gifts also help to build and maintain relationships. In business, for example, a small gift at Tet can show respect and keep a good connection with a partner, and in families gifts are a way of saying things people find hard to put into words.",
+      sample2: "I think gifts are mainly a way to build and maintain relationships. In business, for example, a small gift at Tet can show respect and keep a good connection with a partner, and in families gifts are a way of saying things people find hard to put into words.",
       why: "Both answers list purposes and then go deeper with a key insight. 'At heart', 'the most valued gifts are often cheap but personal', 'maintain relationships' and 'hard to put into words' show natural, precise language.",
     },
     {
@@ -37,7 +37,7 @@ export const EXTRA_P2_B: Record<string, QuestionExtra[]> = {
     },
     {
       ideas: ["Western occasions", "online delivery", "pressure from social media"],
-      sample2: "Another change is that experiences are becoming popular gifts. Instead of objects, young people now give concert tickets, spa vouchers or cooking classes, which feels more personal and doesn’t fill up small city apartments with things nobody really needs.",
+      sample2: "Yes, and one clear change is that experiences are becoming popular gifts. Instead of objects, young people now give concert tickets, spa vouchers or cooking classes, which feels more personal and doesn’t fill up small city apartments with things nobody really needs.",
       why: "Both answers describe specific changes with causes. 'Keep up', 'experiences are becoming popular gifts', 'vouchers' and 'fill up small city apartments' are accurate and natural, and each answer is well developed.",
     },
     {
@@ -49,7 +49,7 @@ export const EXTRA_P2_B: Record<string, QuestionExtra[]> = {
   "p2-technology#p3": [
     {
       ideas: ["information accessible", "free lectures, AI help", "distraction, self-discipline"],
-      sample2: "It has also changed how students work together. Instead of meeting in the library, groups now share documents online and edit them at the same time, so they can collaborate from different cities, although some students rely on others to do the work.",
+      sample2: "One of the biggest changes is in how students work together. Instead of meeting in the library, groups now share documents online and edit them at the same time, so they can collaborate from different cities, although some students rely on others to do the work.",
       why: "Both answers describe a clear change with benefits and a downside. 'Far more accessible', 'self-discipline', 'collaborate' and 'rely on others' show natural range and balanced development.",
     },
     {

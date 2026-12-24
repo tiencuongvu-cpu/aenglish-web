@@ -5,7 +5,7 @@ export const EXTRA_P2_A2: Record<string, QuestionExtra[]> = {
   "p2-relax-place#p3": [
     {
       ideas: ["phones: always on duty", "free time full of stimulation", "pressure to be productive"],
-      sample2: "There's also a strong pressure to be productive all the time. Social media is full of people showing off side projects and early-morning routines, so doing nothing can make you feel guilty, as if you're wasting your life. Many people have almost forgotten how to just rest.",
+      sample2: "I think a big part of it is the pressure to be productive all the time. Social media is full of people showing off side projects and early-morning routines, so doing nothing can make you feel guilty, as if you're wasting your life. Many people have almost forgotten how to just rest.",
       why: "Both answers give clear causes and explain how each one stops people resting. 'Genuinely off duty', 'stimulation', 'showing off' and 'feel guilty' are precise, and the contrast between past and present is developed logically.",
     },
     {
@@ -37,7 +37,7 @@ export const EXTRA_P2_A2: Record<string, QuestionExtra[]> = {
     },
     {
       ideas: ["overcrowding", "rising prices", "local families pushed out"],
-      sample2: "Tourism can also change local culture in a superficial way. Traditional festivals are sometimes turned into shows for visitors, and old shops are replaced by souvenir stalls, so the place starts to lose the very character that attracted tourists in the first place.",
+      sample2: "One problem that's easy to miss is that tourism can change local culture in a superficial way. Traditional festivals are sometimes turned into shows for visitors, and old shops are replaced by souvenir stalls, so the place starts to lose the very character that attracted tourists in the first place.",
       why: "Both answers identify specific problems and explain their effects step by step. 'Overcrowding', 'push local families out', 'superficial' and 'the very character that attracted tourists' show sophisticated vocabulary.",
     },
     {
@@ -54,7 +54,7 @@ export const EXTRA_P2_A2: Record<string, QuestionExtra[]> = {
     },
     {
       ideas: ["fits surroundings + climate", "form and function", "glass tower overheating"],
-      sample2: "Good proportions and natural materials matter too. Buildings made of wood, brick or stone often age gracefully, while cheap modern materials can look tired after just a few years. A building that looks better with time is, for me, truly beautiful.",
+      sample2: "For me, good proportions and natural materials matter most. Buildings made of wood, brick or stone often age gracefully, while cheap modern materials can look tired after just a few years. A building that looks better with time is, for me, truly beautiful.",
       why: "The answers define beauty with clear criteria and examples. 'Harmony between form and function', 'proportions', 'age gracefully' and 'look tired' are sophisticated, natural collocations.",
     },
     {

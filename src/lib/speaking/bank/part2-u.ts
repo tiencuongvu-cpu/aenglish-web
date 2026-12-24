@@ -122,7 +122,7 @@ She was absolutely delighted, not about the book, but because I'd kept reading i
         q: "Do you think sharing things will become more common in the future?",
         tip: "Make a prediction with reasons.",
         ideas: ["sharing apps", "saving money and space", "the environment"],
-        sample: "I think so, especially in cities. There are already apps for sharing cars, bikes and even tools between neighbours. As homes get smaller and people care more about the environment, it makes sense to share things you rarely use instead of owning them. The challenge is trust. Sharing works well when people take care of what they borrow, so these systems need simple ways to check users and deal with damage, otherwise people stop wanting to lend things.",
+        sample: "I think so, especially in cities. There are already apps for sharing cars, bikes and even tools between neighbours. As homes get smaller and people care more about the environment, it makes sense to share things you rarely use instead of owning them. Younger people seem especially open to it, because many of them already pay for access rather than ownership, like streaming music instead of buying albums, so the same habit could easily spread to physical things.",
         sample2: "Probably, but only up to a point. People are happy to share things like cars or tools, but most still want to own personal items such as clothes or phones. Trust is the main issue, because people worry that shared items won't be looked after properly.",
         why: "The answers make clear predictions with reasons and limits. 'It makes sense to', 'rarely use instead of owning', 'only up to a point', 'Trust is the main issue' and 'looked after properly' show a high level of control.",
       },

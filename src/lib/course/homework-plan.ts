@@ -2,7 +2,7 @@
  * The course homework plan for a class: the course's day-by-day schedule turned into dated class tasks.
  *
  * One task per unit (a Core unit runs over two weeks, an IELTS unit over one), plus the two reviews and the
- * end-of-course test. Each task is the online unit itself, so it marks itself and is handed in automatically
+ * end-of-course test (Grade 10 Entrance English: also the six mock exams, each its own task). Each task is the online unit itself, so it marks itself and is handed in automatically
  * when the student checks the exercises (see handInLesson). Its instructions list every day with its date,
  * so students see what to do each day and the dashboard can show "today's homework".
  */
@@ -42,18 +42,26 @@ const dayLine = (date: string, d: Day) => {
 /** Every task of the plan, in course order, for a course that starts on `start` (YYYY-MM-DD, day 1 of week 1). */
 export function buildHomeworkPlan(c: Course, start: string): PlanTask[] {
   const weeks = schedule(c);
-  const byCode = new Map<string, typeof weeks>();
-  for (const w of weeks) if (w.code) byCode.set(w.code, [...(byCode.get(w.code) ?? []), w]);
+  // A day with its own code (a mock exam) is its own task; every other day belongs to its week's item.
+  const byCode = new Map<string, { w: (typeof weeks)[number]; d: Day }[]>();
+  for (const w of weeks)
+    for (const d of w.days) {
+      const code = d.code ?? w.code;
+      if (code && d.kind !== "rest") byCode.set(code, [...(byCode.get(code) ?? []), { w, d }]);
+    }
   const out: PlanTask[] = [];
-  for (const [code, ws] of byCode) {
-    const days = ws.flatMap((w) => w.days.filter((d) => d.kind !== "rest").map((d) => ({ d, date: addDays(start, (w.no - 1) * 7 + d.day - 1) })));
+  for (const [code, entries] of byCode) {
+    const ws = [...new Set(entries.map((e) => e.w))];
+    const days = entries.map(({ w, d }) => ({ d, date: addDays(start, (w.no - 1) * 7 + d.day - 1) }));
     if (!days.length) continue;
     const last = [...days].reverse().find((x) => x.d.kind === "homework") ?? days[days.length - 1];
     const weekText = ws.length > 1 ? `Weeks ${ws[0].no}–${ws[ws.length - 1].no}` : `Week ${ws[0].no}`;
-    const name = ws[0].title.replace(/ \(part \d\)$/, "");
+    const mock = !!entries[0].d.code;
+    const name = mock ? entries[0].d.title : ws[0].title.replace(/ \(part \d\)$/, "");
     const kind = ws[0].kind;
-    const how =
-      kind === "test"
+    const how = mock
+      ? "Do the mock exam online in one sitting: start the 60-minute clock, answer all 40 questions, then press Check on each part. It marks itself, and your score is sent to your teacher."
+      : kind === "test"
         ? "Do the end-of-course test online in your test class. It marks itself, and your score is sent to your teacher."
         : "Open the unit and do its exercises on the days below. Press Check after each one: it marks itself, and your best score is handed in to your teacher automatically.";
     out.push({

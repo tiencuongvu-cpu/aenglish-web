@@ -1,7 +1,7 @@
 /** Grade 10 Entrance English: end-of-course test (Units 1–12), a full paper in the Hà Nội exam format. Original material. */
 import type { CourseCheck } from "../types";
 
-export const G9_T: CourseCheck = {
+export const G9_TEST: CourseCheck = {
   level: "G9",
   kind: "test",
   code: "G9-T",

@@ -15,5 +15,8 @@ export function startsOf(list: Exercise[]): number[] {
 export const questionsLabel = (start: number, ex: Exercise) =>
   ex.items.length > 1 ? `Questions ${start}–${start + ex.items.length - 1}` : `Question ${start}`;
 
-/** IELTS courses (I5, I7, I8) number Reading and Listening straight through; Core English numbers each task from 1. */
-export const numberedThrough = (level: string) => level.startsWith("I");
+/** IELTS courses (I5, I7, I8) number Reading and Listening straight through; Core English numbers each task from 1.
+ *  Grade 10 Entrance (G9) numbers straight through too, as the exam paper does (Questions 1–40). */
+export const numberedThrough = (level: string) => level.startsWith("I") || isExamLevel(level);
+/** Grade 10 Entrance English: its exam practice, reviews, test and mock exams are numbered like the paper. */
+export const isExamLevel = (level: string) => /^G9/i.test(level);

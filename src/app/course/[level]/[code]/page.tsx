@@ -12,7 +12,7 @@ import { exercisesOf } from "@/lib/progress/study";
 import { UNIT_PARTS } from "@/lib/course/framework";
 import { courseGate } from "@/components/MembersOnly";
 import { band9Links } from "@/lib/course/band9";
-import { courseNameOf, coursePath, coursePost, findCheck, findUnit, isLevel, levelItems, levelLabel, sheetOf, unitSlug } from "@/lib/course/online";
+import { courseNameOf, coursePath, isExamLevel, coursePost, findCheck, findUnit, isLevel, levelItems, levelLabel, sheetOf, unitSlug } from "@/lib/course/online";
 import { SHEET_NAME } from "@/lib/course/practice";
 import { isCambridge, unitLabel } from "@/lib/course/types";
 
@@ -48,6 +48,8 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
   const readingTitle = unit?.reading.title ?? check?.reading?.title;
   const lead = unit?.reading.lead;
   const links = unit ? band9Links(unit.code) : [];
+  const what = unit ? "unit" : check?.kind === "test" ? "test" : check?.kind === "mock" ? "mock exam" : "review";
+  const stepLabel = (i: { kind: string; no?: number }) => (i.kind === "unit" ? unitLabel(i.no!) : i.kind === "test" ? "Test" : i.kind === "mock" ? "Mock exam" : "Review");
 
   return (
     <>
@@ -66,7 +68,7 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
               <span className="chip bg-paper-2">{unit ? `${unitLabel(unit.no)} · ${unit.theme}` : check!.covers}</span>
             </div>
             <h1 className="mt-5 font-display text-[38px] leading-[1.06] font-bold tracking-tight text-balance sm:text-[54px]">{unit?.title ?? check!.title}</h1>
-            {unit && <p className="mt-3 text-lg font-semibold text-brand-700">{isCambridge(unit.speaking) ? "Exam focus" : "IELTS focus"}: {unit.ielts}</p>}
+            {unit && <p className="mt-3 text-lg font-semibold text-brand-700">{isCambridge(unit.speaking) || isExamLevel(lv) ? "Exam focus" : "IELTS focus"}: {unit.ielts}</p>}
             {check && <p className="mt-4 max-w-3xl text-xl leading-8 text-ink-2">{check.intro}</p>}
             {unit && (
               <div className="mt-6 grid max-w-4xl gap-5 md:grid-cols-2">
@@ -128,7 +130,7 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
             <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
               <LessonScoreCard exercises={exercises} />
               <nav className="rounded-3xl border border-line bg-white p-6" aria-label="In this unit">
-                <p className="font-display text-lg font-bold">In this {unit ? "unit" : check?.kind === "test" ? "test" : "review"}</p>
+                <p className="font-display text-lg font-bold">In this {what}</p>
                 <ol className="mt-3 space-y-1">
                   {readingTitle && <li><a href="#top" className="block rounded-lg px-2 py-1.5 text-sm font-semibold hover:bg-paper-2">The text</a></li>}
                   {sections.map((s) => (
@@ -150,15 +152,15 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
               )}
               <div className="rounded-3xl border-2 border-ink bg-white p-5">
                 <p className="eyebrow">In the {code.slice(0, 2).toUpperCase()} book</p>
-                <p className="mt-1 text-sm text-ink-2">The same {unit ? "unit" : check?.kind === "test" ? "test" : "review"} as a book page, with the answer key at the back.</p>
+                <p className="mt-1 text-sm text-ink-2">The same {what} as a book page, with the answer key at the back.</p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   <Link href={coreItemHref(code)} className="btn">Read in the book</Link>
                   <a href={`/course/${code.slice(0, 2).toLowerCase()}/book`} className="btn-ghost" download>PDF</a>
                 </div>
               </div>
               <div className="flex gap-2">
-                {prev && <Link href={coursePath(prev.code)} className="btn-soft flex-1 text-center">← {prev.kind === "unit" ? unitLabel(prev.no) : prev.kind === "test" ? "Test" : "Review"}</Link>}
-                {next && <Link href={coursePath(next.code)} className="btn flex-1 text-center">{next.kind === "unit" ? unitLabel(next.no) : next.kind === "test" ? "Test" : "Review"} →</Link>}
+                {prev && <Link href={coursePath(prev.code)} className="btn-soft flex-1 text-center">← {stepLabel(prev)}</Link>}
+                {next && <Link href={coursePath(next.code)} className="btn flex-1 text-center">{stepLabel(next)} →</Link>}
               </div>
             </aside>
           </div>

@@ -18,7 +18,7 @@ questions (A–D) in 60 minutes, 0.25 points each, in 12 parts and 13 question t
 - File and export: `src/lib/course/units/g9-05.ts` → `export const G9_05: CourseUnit = { ... };` with
   `import type { CourseUnit } from "../types";`. Starter = `g9-00.ts` / `G9_00`, `no: 0`, code "G9-00".
   Reviews `g9-r1.ts` (`G9_R1`, code "G9-R1"), `g9-r2.ts` (`G9_R2`, "G9-R2"); end-of-course test `g9-test.ts`
-  (`G9_T`, code "G9-T"); mock exams `g9-m1.ts` … `g9-m6.ts` (`G9_M1`, code "G9-M1"). Those use
+  (`G9_TEST`, code "G9-T"); mock exams `g9-m1.ts` … `g9-m6.ts` (`G9_M1`, code "G9-M1"). Those use
   `import type { CourseCheck } from "../types";`. `level: "G9"`. `reading.words: 0`.
 - `topic` (units only), one of: environment, nature, health, science, education, work, society, culture,
   food, places, language.

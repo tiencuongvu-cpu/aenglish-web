@@ -11,7 +11,7 @@ import path from "node:path";
 import type { Post } from "@/lib/posts";
 import { planOf } from "./framework";
 import { languageOf, refList } from "./ielts-language";
-import { numberedThrough, questionsLabel, startsOf } from "./numbering";
+import { isExamLevel, numberedThrough, questionsLabel, startsOf } from "./numbering";
 import { CAMBRIDGE_TIMES } from "./cambridge";
 import { isCambridge, unitLabel, type CambridgeSpeaking, type CourseCheck, type CourseUnit, type Exercise, type Level } from "./types";
 import { COURSE_CHECKS, COURSE_UNITS } from "./units";
@@ -19,31 +19,36 @@ import { COURSE_CHECKS, COURSE_UNITS } from "./units";
 /** Core English levels. The Academic IELTS courses (I5 = Band 5–7, I7 = Band 7–8, I8 = Band 8+) share the same pipeline. */
 export const LEVELS: Level[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
 export const IELTS_LEVELS: Level[] = ["I5", "I7", "I8"];
-export const ALL_LEVELS: Level[] = [...LEVELS, ...IELTS_LEVELS];
+/** Exam courses: G9 = Grade 10 Entrance English (the Hà Nội Grade 10 entrance exam, framework-exam10.ts). */
+export const EXAM_LEVELS: Level[] = ["G9"];
+export const ALL_LEVELS: Level[] = [...LEVELS, ...IELTS_LEVELS, ...EXAM_LEVELS];
 export const COURSE_NAME = "Aenglish Core English";
 export const IELTS_COURSE_NAME = "Aenglish Academic IELTS";
+export const EXAM10_COURSE_NAME = "Aenglish Exam English";
 export const isIeltsLevel = (lv: string) => /^I[578]$/i.test(lv);
-export const courseNameOf = (lv: string) => (isIeltsLevel(lv) ? IELTS_COURSE_NAME : COURSE_NAME);
-/** "B1 Intermediate", "Band 7–8". */
+export { isExamLevel };
+export const courseNameOf = (lv: string) => (isIeltsLevel(lv) ? IELTS_COURSE_NAME : isExamLevel(lv) ? EXAM10_COURSE_NAME : COURSE_NAME);
+/** "B1 Intermediate", "Band 7–8", "Grade 10 Entrance". */
 export const levelLabel = (lv: string) => {
   const p = planOf(lv);
-  return isIeltsLevel(lv) ? (p?.name ?? lv) : `${lv.toUpperCase()} ${p?.name ?? ""}`.trim();
+  return isIeltsLevel(lv) || isExamLevel(lv) ? (p?.name ?? lv) : `${lv.toUpperCase()} ${p?.name ?? ""}`.trim();
 };
 
 export { unitLabel };
 export const unitSlug = (code: string) => `course-${code.toLowerCase()}`;
-export const isCourseSlug = (slug: string) => /^course-([abc][12]|i[578])-(\d\d(-(prep|extra))?|r[12]|t)$/.test(slug);
+export const isCourseSlug = (slug: string) => /^course-([abc][12]|i[578])-(\d\d(-(prep|extra))?|r[12]|t)$/.test(slug) || /^course-g9-(\d\d(-(prep|extra))?|r[12]|t|m[1-6])$/.test(slug);
 /** "course-b1-03-prep" -> the unit code and the sheet ("Before class" or "Extra practice"), or null for a unit, review or test. */
 export const sheetOf = (slugOrCode: string): { code: string; sheet: Sheet } | null => {
-  const m = /([abci][12578]-\d\d)-(prep|extra)$/i.exec(slugOrCode);
+  const m = /((?:[abc][12]|i[578]|g9)-\d\d)-(prep|extra)$/i.exec(slugOrCode);
   return m ? { code: m[1].toUpperCase(), sheet: m[2].toLowerCase() as Sheet } : null;
 };
 export const levelOfCode = (code: string) => code.slice(0, 2).toUpperCase() as Level;
 export const coursePath = (code: string) => `/course/${code.slice(0, 2).toLowerCase()}/${code.toLowerCase()}`;
 export const isLevel = (s: string): s is Level => (ALL_LEVELS as string[]).includes(s);
 
-/** Everything in one level's book, in book order: (IELTS: the Starter unit,) units 1–6, Review 1, units 7–12, Review 2, the test. */
-export type BookItem = { code: string; kind: "unit" | "review" | "test"; no?: number; title: string; theme: string; grammar?: string; ielts?: string; ready: boolean };
+/** Everything in one level's book, in book order: (IELTS and Grade 10: the Starter unit,) units 1–6, Review 1, units 7–12, Review 2, the test
+ *  (Grade 10 Entrance: then the six mock exams). */
+export type BookItem = { code: string; kind: "unit" | "review" | "test" | "mock"; no?: number; title: string; theme: string; grammar?: string; ielts?: string; ready: boolean };
 
 export function levelItems(level: Level): BookItem[] {
   const plan = planOf(level);
@@ -53,7 +58,7 @@ export function levelItems(level: Level): BookItem[] {
     const code = `${level}-${String(no).padStart(2, "0")}`;
     return { code, kind: "unit", no, title: p.title, theme: p.theme, grammar: p.grammar, ielts: p.ielts, ready: COURSE_UNITS.some((u) => u.code === code) };
   };
-  const check = (code: string, kind: "review" | "test", title: string, theme: string): BookItem => {
+  const check = (code: string, kind: "review" | "test" | "mock", title: string, theme: string): BookItem => {
     const c = COURSE_CHECKS.find((x) => x.code === code);
     return { code, kind, title: c?.title ?? title, theme: c?.covers ?? theme, ready: !!c };
   };
@@ -63,7 +68,8 @@ export function levelItems(level: Level): BookItem[] {
     check(`${level}-R1`, "review", "Review 1: Units 1–6", "Units 1–6"),
     ...[7, 8, 9, 10, 11, 12].map(unit),
     check(`${level}-R2`, "review", "Review 2: Units 7–12", "Units 7–12"),
-    check(`${level}-T`, "test", isIeltsLevel(level) ? "End-of-course test" : "End-of-level test", "Units 1–12"),
+    check(`${level}-T`, "test", isIeltsLevel(level) || isExamLevel(level) ? "End-of-course test" : "End-of-level test", "Units 1–12"),
+    ...(isExamLevel(level) ? [1, 2, 3, 4, 5, 6].map((n) => check(`${level}-M${n}`, "mock", `Mock exam ${n}`, "The whole paper")) : []),
   ];
 }
 
@@ -89,11 +95,15 @@ const cell = (s: string) => one(s).replace(/\|/g, "/");
 const table = (head: string[], rows: string[][]) => [`| ${head.map(cell).join(" | ")} |`, ...rows.map((r) => `| ${r.map(cell).join(" | ")} |`)].join("\n");
 const bullets = (items: string[]) => items.map((i) => `- ${one(i)}`).join("\n");
 
-function exercise(ex: Exercise, n: number, start?: number): string[] {
-  const head = `**${n}. ${start ? `${questionsLabel(start, ex)} · ` : ""}${one(ex.title)}** ${one(ex.instruction)}`;
+/** paper: an exam paper (Grade 10 Entrance), where each question keeps its number on the page (Question 9, not 1). */
+function exercise(ex: Exercise, n: number, start?: number, paper = false): string[] {
+  const head = paper && start ? `**${/^Questions? \d/.test(ex.title) ? "" : `${questionsLabel(start, ex)} · `}${one(ex.title).replace(/^\d+\.\s+/, "")}** ${one(ex.instruction)}` : `**${n}. ${start ? `${questionsLabel(start, ex)} · ` : ""}${one(ex.title)}** ${one(ex.instruction)}`;
   switch (ex.kind) {
-    case "choice":
-      return [head, ...ex.items.map((it) => [`? ${one(it.q)}`, ...it.options.map((o, i) => `(${i === it.answer ? "x" : " "}) ${one(o)}`)].join("\n"))];
+    case "choice": {
+      const passage = ex.passage ? [...(ex.passage.title ? [`**${one(ex.passage.title)}**`] : []), ...ex.passage.paras.map(one)] : [];
+      const q = (it: { q: string }, i: number) => (paper && start ? `? #${start + i} ${one(it.q)}`.trimEnd() : `? ${one(it.q) || `Question ${i + 1}`}`);
+      return [head, ...passage, ...ex.items.map((it, i) => [q(it, i), ...it.options.map((o, k) => `(${k === it.answer ? "x" : " "}) ${one(o)}`)].join("\n"))];
+    }
     case "tfng": {
       const yes = ex.items.some((i) => i.answer === "YES" || i.answer === "NO");
       const ng = ex.items.some((i) => i.answer === "NOT GIVEN") || /not given/i.test(`${ex.title} ${ex.instruction}`);
@@ -124,9 +134,9 @@ function exercise(ex: Exercise, n: number, start?: number): string[] {
 }
 
 /** through: number the questions straight through the section, as the IELTS test does (Questions 1–6, 7–10). */
-function exercises(list: Exercise[], through = false): string[] {
+function exercises(list: Exercise[], through = false, paper = false): string[] {
   const starts = startsOf(list);
-  return list.flatMap((ex, i) => exercise(ex, i + 1, through ? starts[i] : undefined));
+  return list.flatMap((ex, i) => exercise(ex, i + 1, through || paper ? starts[i] : undefined, paper));
 }
 
 const lettered = (paras: string[]) => paras.map((p) => one(p));
@@ -158,6 +168,22 @@ export function unitToLessonBody(u: CourseUnit): string {
 
   const s = u.speaking;
   if (isCambridge(s)) b.push(...cambridgeSpeaking(s));
+  else if (isExamLevel(u.level))
+    b.push(
+      `## Speaking practice`,
+      `> The exam has no speaking paper, but saying the words and grammar aloud is the fastest way to remember them.`,
+      `**Answer the questions.** Give a reason or an example each time.`,
+      bullets(s.part1),
+      `**One-minute talk.** ${one(s.card.cue)} You should say:`,
+      bullets(s.card.points),
+      one(s.card.explain),
+      `> Make notes for one minute, then talk for one minute. Record yourself on your phone and listen back.`,
+      [`+ Show the model answer (${s.model.band})`, ...s.model.text.split(/\n+/).map(one).filter(Boolean)].join("\n"),
+      `**Discuss these questions.**`,
+      bullets(s.part3),
+      `**Useful phrases**`,
+      bullets(s.phrases),
+    );
   else
     b.push(
       `## Speaking`,
@@ -206,7 +232,8 @@ export function unitToLessonBody(u: CourseUnit): string {
       `**Vocabulary book**`,
       bullets(refList(lang.vocab, "vocab")),
     );
-  b.push(`## Unit review`, ...exercises(u.review));
+  if (isExamLevel(u.level)) b.push(`## Exam practice`, `> These questions are in the format of the Grade 10 entrance exam, numbered as on the paper. Press Check after each part, then read why each answer is right.`, ...exercises(u.review, true, true), ...examKey(u.review));
+  else b.push(`## Unit review`, ...exercises(u.review));
   return b.join("\n\n");
 }
 
@@ -241,14 +268,36 @@ function cambridgeSpeaking(s: CambridgeSpeaking): string[] {
   ];
 }
 
+/** The answers with their explanations, after an exam-format set (Grade 10 Entrance): "Show why". */
+function examKey(list: Exercise[]): string[] {
+  const starts = startsOf(list);
+  const lines = list.flatMap((ex, i) => (ex.kind === "choice" ? ex.items.map((it, k) => `**${starts[i] + k}. ${L[it.answer]}** (${one(it.options[it.answer]).replace(/\^\^/g, "")}) ${it.why ? one(it.why) : ""}`.trim()) : []));
+  return lines.length ? [[`+ Show the answers and why`, ...lines].join("\n")] : [];
+}
+
 export function checkToLessonBody(c: CourseCheck): string {
+  if (isExamLevel(c.level) && (c.kind === "mock" || c.kind === "test")) {
+    const minutes = c.minutes ?? 60;
+    return [
+      `## The paper`,
+      `> ${minutes} minutes, 40 questions, 0.25 points each (10 points in all). Choose A, B, C or D. Do the questions in any order, and answer every one: a wrong answer loses nothing.`,
+      `@timer ${minutes}`,
+      ...exercises(c.exercises, true, true),
+      `## Answers and explanations`,
+      `> Check each part first, then open the answers. Your score out of 10 = the number right × 0.25.`,
+      ...examKey(c.exercises),
+    ].join("\n\n");
+  }
   const b: string[] = [];
   if (c.reading) b.push(...lettered(c.reading.paras));
   if (c.reading) b.push(`## Reading questions`, ...exercises(c.reading.tasks, numberedThrough(c.level)));
-  b.push(`## Grammar and vocabulary`, ...exercises(c.exercises));
-  b.push(`## Speaking`, bullets(c.speaking));
-  b.push(`## Write: your answer`, ...c.writing.prompt.split(/\n\s*\n/).map(one), `Write ${c.writing.target}.`);
-  b.push(`## Model answer`, [`+ Show the model answer`, ...c.writing.model.split(/\n+/).map(one).filter(Boolean)].join("\n"));
+  if (isExamLevel(c.level)) b.push(`## Language and exam section`, ...exercises(c.exercises, true, true), ...examKey(c.exercises));
+  else b.push(`## Grammar and vocabulary`, ...exercises(c.exercises));
+  if (c.speaking.length) b.push(`## Speaking`, bullets(c.speaking));
+  if (c.writing.prompt.trim()) {
+    b.push(`## Write: your answer`, ...c.writing.prompt.split(/\n\s*\n/).map(one), `Write ${c.writing.target}.`);
+    b.push(`## Model answer`, [`+ Show the model answer`, ...c.writing.model.split(/\n+/).map(one).filter(Boolean)].join("\n"));
+  }
   return b.join("\n\n");
 }
 

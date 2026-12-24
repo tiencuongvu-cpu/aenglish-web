@@ -5,6 +5,7 @@ export const RESEARCH_BASE = "/admin/research";
 export function researchTabs(counts: { tasks?: number } = {}): Tab[] {
   return [
     { key: "overview", href: RESEARCH_BASE, label: "Overview", icon: "🧭" },
+    { key: "project", href: `${RESEARCH_BASE}/project`, label: "The project", icon: "📖" },
     { key: "tasks", href: `${RESEARCH_BASE}/tasks`, label: "Tasks", icon: "✅", count: counts.tasks },
     { key: "calendar", href: `${RESEARCH_BASE}/calendar`, label: "Calendar", icon: "🗓️" },
     { key: "data", href: `${RESEARCH_BASE}/data`, label: "Research data", icon: "🔬" },

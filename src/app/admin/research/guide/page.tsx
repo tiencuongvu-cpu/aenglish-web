@@ -10,6 +10,7 @@ const B = "/admin/research";
 /** Each tab, click by click. */
 const TABS: { name: string; href: string; what: string; steps: string[] }[] = [
   { name: "Overview", href: B, what: "Where you stand today, in one screen.", steps: ["Read the countdown to the next milestone and the next scholarship round.", "Look at “Needs you in the next 2 weeks” and tick what you finished.", "Check the measures table: green is on track, orange needs a push."] },
+  { name: "The project", href: `${B}/project`, what: "The full explanation: why the plan works, the research in plain words, the time it takes, what can go wrong, and a sample paper.", steps: ["Read it once from the top before you start Stage 1.", "Open the sample paper to see what the finished Study 1 will look like (its numbers are made up).", "Come back to “If things go wrong” whenever something slips."] },
   { name: "Tasks", href: `${B}/tasks`, what: "Every step of the plan, grouped by stage.", steps: ["Use the chips to show open, late or done tasks, one stage or one person.", "Tick the box to finish a task, or open it to tick its small steps one by one.", "Change the status to “Doing” when you start, so the dashboard shows it.", "Press “Add a task” for anything new; give it a date so it gets a reminder."] },
   { name: "Calendar", href: `${B}/calendar`, what: "The same tasks and every scholarship round, month by month.", steps: ["Coloured markers: ◆ milestone, ⏰ deadline, ☐ task, 🎓 scholarship round.", "Press any item to jump to it."] },
   { name: "Research data", href: `${B}/data`, what: "Consent, Study 1 scripts and rater bands.", steps: ["When a signed form comes back, record it under “Record consent” (for under-18s, choose “student and parent”).", "Press “Add consented scripts” to bring in new AI-marked Task 2 essays as anonymous codes.", "Download the scripts CSV and send it to the raters. It has codes, not names or AI bands.", "Enter each rater’s band in the table. Keep “Blind” on so you don’t see the AI band while entering."] },
@@ -40,6 +41,7 @@ export default async function ResearchGuide() {
           {PROGRAMME.oneJobThreeResults.map((r) => <span key={r} className="badge bg-lime-300">{r}</span>)}
         </div>
         <p className="text-ink-2"><b>The research question:</b> {PROGRAMME.question}</p>
+        <p><Link href={`${B}/project`} className="font-bold underline">The full explanation of the project, with a sample paper →</Link></p>
         <ul className="grid gap-2 sm:grid-cols-2">
           {PROGRAMME.team.map(([who, does]) => <li key={who} className="rounded-2xl border-2 border-ink bg-white p-3 text-sm"><b>{who}</b>: {does}</li>)}
         </ul>

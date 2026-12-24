@@ -3,7 +3,7 @@
  * day-by-day schedule built from the course framework. Public intro pages (/courses, /courses/[slug]) read
  * this; the course content itself (/course/[level]/[code]) is for approved members only.
  * Prices and the spring offer are the owner's (Vu, 15 Dec 2026): Core English 3,000,000đ, Academic IELTS
- * 6,000,000đ, 30% off for registrations before 31 Dec 2026, up to 20% more off with Aenglish points.
+ * 6,000,000đ, 30% off for registrations before 31 Mar 2027, up to 20% more off with Aenglish points.
  * Grade 10 Entrance English (24 Dec 2026) is priced as a Core English course; the admin can give it its own price.
  */
 import { COURSE_FRAMEWORK, lastUnitOf, secondHalfOf, unitCountOf, type LevelPlan } from "./framework";
@@ -40,8 +40,8 @@ export const SERIES_NAME: Record<Series, string> = { core: "Aenglish Core Englis
 
 export const PRICE: Record<Series, number> = { core: 3_000_000, ielts: 6_000_000, exam10: 3_000_000 };
 
-/** Spring offer: 30% off for registrations before the end of 31 Dec 2026 (Hà Nội time). */
-export const OFFER = { pct: 30, ends: "2026-12-31T23:59:59+07:00", label: "31 December 2026", pointsMax: 20 } as const;
+/** Spring offer: 30% off for registrations before the end of 31 Mar 2027 (Hà Nội time). */
+export const OFFER = { pct: 30, ends: "2027-03-31T23:59:59+07:00", label: "31 March 2027", pointsMax: 20 } as const;
 export const offerOpen = (now = new Date()) => now.getTime() <= new Date(OFFER.ends).getTime();
 export const offerPrice = (price: number) => Math.round((price * (100 - OFFER.pct)) / 100 / 1000) * 1000;
 export const vnd = (n: number) => `${n.toLocaleString("en-US")}đ`;

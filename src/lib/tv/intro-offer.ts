@@ -6,7 +6,7 @@
  */
 import type { Pricing } from "@/lib/course/pricing";
 
-export const INTRO_OFFER_RECORDED = { pct: 30, ends: "2026-12-31", pointsMax: 20 } as const;
+export const INTRO_OFFER_RECORDED = { pct: 30, ends: "2027-03-31", pointsMax: 20 } as const;
 
 export const introOfferMatches = (p: Pricing) =>
   p.offer.pct === INTRO_OFFER_RECORDED.pct && p.offer.ends === INTRO_OFFER_RECORDED.ends && p.pointsMax === INTRO_OFFER_RECORDED.pointsMax;

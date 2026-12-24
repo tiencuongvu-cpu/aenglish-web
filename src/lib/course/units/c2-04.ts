@@ -234,7 +234,7 @@ export const C2_04: CourseUnit = {
     speakers: {
       Chair: "female, British, debate chair, calm and precise",
       "Professor Hartley": "male, British, professor of law, measured and persuasive",
-      "Dr Smith": "female, Vietnamese, hospital doctor, thoughtful and firm",
+      "Dr Smith": "female, hospital doctor, thoughtful and firm",
     },
     script: [
       ["Chair", "Good evening, and welcome to the Ethics Forum. Tonight's motion is that patients should always have the final say over their own treatment, even when doctors disagree. Speaking for the motion is Professor Richard Hartley, who teaches medical law. Speaking against is Dr Lily Smith, who works in intensive care. Professor Hartley, you have five minutes."],

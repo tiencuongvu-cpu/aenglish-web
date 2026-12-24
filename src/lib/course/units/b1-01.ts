@@ -29,9 +29,9 @@ export const B1_01: CourseUnit = {
 
   reading: {
     title: "Never too old to learn",
-    lead: "At sixty-five, Mr Jenkins is studying English for the first time, and he is not the only one. We visited a learning centre in Hà Nội to find out why more adults are going back to the classroom.",
+    lead: "At sixty-five, Mr Jenkins is studying English for the first time, and he is not the only one. We visited a learning centre in London to find out why more adults are going back to the classroom.",
     paras: [
-      "It is seven o'clock on a Tuesday evening, and the classrooms at the Bright Path Learning Centre in Cầu Giấy are full. In one room, a group of teenagers is preparing for a maths exam. In the room next door, twelve adults are practising English conversation. The oldest student in the class is Mr Jenkins, who is sixty-five. \"I retired last year,\" he explains. \"Now I want to understand the world a little better.\"",
+      "It is seven o'clock on a Tuesday evening, and the classrooms at the Bright Path Learning Centre in Camden are full. In one room, a group of teenagers is preparing for a maths exam. In the room next door, twelve adults are practising English conversation. The oldest student in the class is Mr Jenkins, who is sixty-five. \"I retired last year,\" he explains. \"Now I want to understand the world a little better.\"",
       "Mr Jenkins is not unusual. The centre opened in 2012 with classes for schoolchildren only, but today almost half of its students are adults. Some of them want to get a qualification for a better job. Others simply enjoy learning something new. \"Our oldest student is eighty-one,\" says the director, Ms Kennedy. \"She is taking a computer course because she wants to video-call her grandchildren in Canada.\"",
       "Adults often learn in a different way from children. They usually know exactly why they are studying, so they pay attention in class and ask a lot of questions. However, they also have busy lives. Many of them work all day, and some look after young children or elderly parents. \"My students rarely have time to do homework,\" says Mr Mason, who teaches English at the centre. \"So we do most of the practice in class, and I keep every lesson short and practical.\"",
       "Mr Jenkins has his own way of studying. Every morning, he takes his dog for a walk and listens to English podcasts on his phone. He writes new words in a small notebook and tries to learn five of them by heart every day. \"At my age, I forget things quickly,\" he laughs, \"so I repeat everything many times.\" His teacher says he is making good progress. \"Six months ago, he could only say 'hello' and 'thank you'. This month, he's reading a simple story book for young learners.\"",
@@ -105,7 +105,7 @@ export const B1_01: CourseUnit = {
       ["make progress", "phrase", "get better at something", "Lily is making fast progress in maths this term."],
       ["retire", "verb", "stop working, usually because you are older", "My grandfather retired when he was sixty."],
       ["practical", "adj", "useful in real life", "The course teaches practical skills, like how to write a CV."],
-      ["unusual", "adj", "not common; different from most", "It's unusual to see snow in Hà Nội."],
+      ["unusual", "adj", "not common; different from most", "It's unusual to see snow in London."],
       ["repeat", "verb", "say or do something again", "Could you repeat the question, please?"],
       ["prepare for", "phrasal verb", "get ready for something", "Max is preparing for his university entrance exam."],
       ["sign up for", "phrasal verb", "put your name on a list to join a class, club or activity", "I've signed up for a cooking class on Saturdays."],
@@ -199,7 +199,7 @@ export const B1_01: CourseUnit = {
     context: "You will hear a conversation at a secondary school. An English teacher, Mr Hughes, talks to a student, Fiona, about her study habits before an important exam.",
     speakers: {
       "Mr Hughes": "male, British, English teacher, calm and friendly",
-      "Fiona": "female, Vietnamese, secondary school student aged 17, a little nervous",
+      "Fiona": "female, secondary school student aged 17, a little nervous",
     },
     script: [
       ["Mr Hughes", "Hi, Fiona. Come in and sit down. So, how's everything going this term?"],
@@ -300,7 +300,7 @@ export const B1_01: CourseUnit = {
     model: {
       band: "around Band 6",
       text:
-        "I'd like to talk about something I'm learning at the moment, which is the guitar. I started in the spring, so I'm still a beginner.\n\nI'm learning in two ways. First, I watch free videos online, because they're easy to follow and I can stop and repeat them. Second, my cousin is quite a good player, so every Saturday he comes to my house and gives me a lesson. He doesn't ask for money, but I usually buy him a bubble tea!\n\nI practise for about twenty minutes every evening, after I finish my homework. To be honest, it's harder than I expected. At first, my fingers hurt a lot, and I still change chords very slowly. But I'm making progress, and right now I'm learning my first complete song.\n\nI decided to learn because I want to play at family parties, especially at Tết. Also, playing music helps me relax after a long day of studying, so I think it's a really useful skill.",
+        "I'd like to talk about something I'm learning at the moment, which is the guitar. I started in the spring, so I'm still a beginner.\n\nI'm learning in two ways. First, I watch free videos online, because they're easy to follow and I can stop and repeat them. Second, my cousin is quite a good player, so every Saturday he comes to my house and gives me a lesson. He doesn't ask for money, but I usually buy him a bubble tea!\n\nI practise for about twenty minutes every evening, after I finish my homework. To be honest, it's harder than I expected. At first, my fingers hurt a lot, and I still change chords very slowly. But I'm making progress, and right now I'm learning my first complete song.\n\nI decided to learn because I want to play at family parties, especially at Christmas. Also, playing music helps me relax after a long day of studying, so I think it's a really useful skill.",
     },
     part3: [
       "Why do some adults decide to go back to studying?",
@@ -348,7 +348,7 @@ export const B1_01: CourseUnit = {
           { role: "Close", idea: "One sentence that repeats your view in new words", develop: ["In my view, …"] },
         ],
         model:
-          "I strongly agree that adults should keep learning throughout their lives. The main reason is that the world is changing quickly, so the skills people learn at school are not enough for a whole career. For example, my aunt works in a bank in Hải Phòng. Ten years ago, most of her work was on paper, but now almost everything is online. She is taking an evening course in computer skills, and she says it is helping her to do her job faster. In my view, people who stop learning soon fall behind.",
+          "I strongly agree that adults should keep learning throughout their lives. The main reason is that the world is changing quickly, so the skills people learn at school are not enough for a whole career. For example, my aunt works in a bank in Liverpool. Ten years ago, most of her work was on paper, but now almost everything is online. She is taking an evening course in computer skills, and she says it is helping her to do her job faster. In my view, people who stop learning soon fall behind.",
         trap: "Give your opinion in the first sentence. Do not start with a general sentence like \"Nowadays, education is very important\" and wait until the end to say what you think.",
       },
     ],

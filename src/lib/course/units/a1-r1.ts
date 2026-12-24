@@ -13,8 +13,8 @@ export const A1_R1: CourseCheck = {
   reading: {
     title: "Hi, I'm Lily!",
     paras: [
-      "Hi! I'm Lily. I'm fourteen and I'm from Việt Nam. This is my family. My dad's name is Max. He is forty-five. My mum is a teacher. Her name is Kate. I have one brother, Nick. He is ten.",
-      "We live in a small flat in Hà Nội. There are two bedrooms and a kitchen. My desk is next to the window.",
+      "Hi! I'm Lily. I'm fourteen and I'm from England. This is my family. My dad's name is Max. He is forty-five. My mum is a teacher. Her name is Kate. I have one brother, Nick. He is ten.",
+      "We live in a small flat in London. There are two bedrooms and a kitchen. My desk is next to the window.",
       "I get up at six o'clock and I go to school at seven. Nick likes rice and fish. I like noodles, and I love making cakes with my mum.",
     ],
     tasks: [
@@ -42,7 +42,7 @@ export const A1_R1: CourseCheck = {
         kind: "gaps",
         title: "C. Complete the sentences",
         instruction: "Write ONE WORD from the text in each gap.",
-        items: ["Lily's family lives in a small [[flat]] in Hà Nội.", "Lily likes [[noodles]], and Nick likes rice and fish."],
+        items: ["Lily's family lives in a small [[flat]] in London.", "Lily likes [[noodles]], and Nick likes rice and fish."],
       },
     ],
   },
@@ -53,12 +53,12 @@ export const A1_R1: CourseCheck = {
       title: "1. Grammar: be, pronouns, possessives, a / an, this / these",
       instruction: "Choose the correct answer.",
       items: [
-        { q: "I ___ from Việt Nam.", options: ["is", "am", "are"], answer: 1 },
+        { q: "I ___ from England.", options: ["is", "am", "are"], answer: 1 },
         { q: "This is Mr Reynolds. ___ is my teacher.", options: ["She", "He", "They"], answer: 1 },
         { q: "Laura and Mia ___ sisters.", options: ["are", "is", "am"], answer: 0 },
         { q: "Hi! What's ___ name?", options: ["you", "your", "you're"], answer: 1 },
         { q: "This is my sister. ___ name is Rosie.", options: ["His", "Their", "Her"], answer: 2 },
-        { q: "My grandparents live in Huế. ___ house is very old.", options: ["Their", "They", "His"], answer: 0 },
+        { q: "My grandparents live in York. ___ house is very old.", options: ["Their", "They", "His"], answer: 0 },
         { q: "This bag is Nick's. It's ___ bag.", options: ["my", "Nick", "Nick's"], answer: 2 },
         { q: "I have ___ orange in my bag.", options: ["a", "an", "two"], answer: 1 },
         { q: "Look at ___ birds over there!", options: ["this", "those", "that"], answer: 1 },
@@ -138,7 +138,7 @@ export const A1_R1: CourseCheck = {
       "Write a short profile for your class website. Write your name, your age and where you live, who is in your family, and what you do and eat on a normal day.",
     target: "30–50 words",
     model:
-      "Hi! My name is Abby. I'm twelve and I live in Hà Nội. There are four people in my family: my mum, my dad, my sister and me. I get up at half past six. I like rice and chicken, and my sister likes cooking.",
+      "Hi! My name is Abby. I'm twelve and I live in London. There are four people in my family: my mum, my dad, my sister and me. I get up at half past six. I like rice and chicken, and my sister likes cooking.",
   },
 
   vnTip:

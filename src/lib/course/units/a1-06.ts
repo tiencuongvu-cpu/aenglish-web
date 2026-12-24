@@ -23,7 +23,7 @@ export const A1_06: CourseUnit = {
     questions: [
       "What do you eat for breakfast?",
       "What is your favourite drink?",
-      "Name three Vietnamese dishes you like.",
+      "Name three British dishes you like.",
     ],
   },
 
@@ -31,7 +31,7 @@ export const A1_06: CourseUnit = {
     title: "Food in our family",
     lead: "Kate is fourteen. Read about her family and the food they like.",
     paras: [
-      "Hi! I'm Kate. I live in Hải Phòng with my parents and my brother. We all love food, but we like different things!",
+      "Hi! I'm Kate. I live in Liverpool with my parents and my brother. We all love food, but we like different things!",
       "My dad is a taxi driver. He gets up very early, so he has breakfast at a small café near our house. He likes noodle soup, and he drinks black coffee with no sugar.",
       "My mum doesn't eat meat. She likes vegetables, tofu and fruit. Her favourite drink is green tea. She works at a hospital, and she has lunch there with her friends.",
       "My brother, Nick, is nineteen. He likes cooking, and on Saturday he makes dinner for the family. He cooks fish with rice and vegetables. It's delicious! But he doesn't like washing the dishes.",
@@ -78,12 +78,12 @@ export const A1_06: CourseUnit = {
 
   vocab: {
     items: [
-      ["meal", "noun", "breakfast, lunch or dinner", "Lunch is a big meal in Vietnam."],
+      ["meal", "noun", "breakfast, lunch or dinner", "Sunday lunch is a big meal in Britain."],
       ["meat", "noun (uncountable)", "food from an animal, like beef or chicken", "My uncle eats a lot of meat."],
       ["vegetables", "noun", "plants we eat, like carrots or cabbage", "We buy vegetables at the market."],
       ["fruit", "noun (uncountable)", "food like apples, bananas and mangoes", "I eat fruit after dinner."],
       ["rice", "noun (uncountable)", "small white grains; we eat it with many meals", "We have rice with fish and soup."],
-      ["noodle soup", "noun", "a hot soup with long, thin noodles in it", "Phở is a famous Vietnamese noodle soup."],
+      ["noodle soup", "noun", "a hot soup with long, thin noodles in it", "Ramen is a famous Japanese noodle soup."],
       ["sugar", "noun (uncountable)", "a sweet white food; we put it in drinks and cakes", "Do you have sugar in your tea?"],
       ["favourite", "adj", "the one you like best", "My favourite drink is orange juice."],
       ["delicious", "adj", "very, very good to eat or drink", "This mango is delicious!"],
@@ -99,7 +99,7 @@ export const A1_06: CourseUnit = {
           { q: "Breakfast, lunch and dinner are ___.", options: ["meals", "menus", "vegetables"], answer: 0 },
           { q: "I don't eat ___. I don't eat beef or chicken.", options: ["fruit", "meat", "rice"], answer: 1 },
           { q: "This cake is ___! Can I have more?", options: ["favourite", "sugar", "delicious"], answer: 2 },
-          { q: "Phở is a Vietnamese ___ with beef or chicken.", options: ["fruit", "noodle soup", "sugar"], answer: 1 },
+          { q: "Ramen is a Japanese ___ with pork or chicken.", options: ["fruit", "noodle soup", "sugar"], answer: 1 },
           { q: "Mangoes and bananas are ___.", options: ["fruit", "meat", "vegetables"], answer: 0 },
           { q: "Look at the ___ and choose a drink.", options: ["meal", "menu", "sugar"], answer: 1 },
         ],
@@ -114,7 +114,7 @@ export const A1_06: CourseUnit = {
       ["he / she / it + verb + -s", "He likes noodle soup.", "Add -s to the verb after he, she, it or one person: My dad drinks coffee."],
       ["-es and has", "She has lunch there with her friends.", "Add -es after -o, -sh, -ch, -s and -x: goes, washes, watches. have → has."],
       ["doesn't (does not) + verb", "My mum doesn't eat meat.", "The negative. No -s on the verb after doesn't."],
-      ["Does + he / she + verb?", "Does she like egg coffee too?", "Questions. Short answers: Yes, she does. / No, she doesn't."],
+      ["Does + he / she + verb?", "Does she like iced coffee too?", "Questions. Short answers: Yes, she does. / No, she doesn't."],
       ["like / love / don't like + noun or verb + -ing", "He likes cooking.", "I like fruit. I like eating ice cream. She doesn't like washing the dishes."],
     ],
     signals: {
@@ -184,30 +184,30 @@ export const A1_06: CourseUnit = {
   },
 
   listening: {
-    title: "At a café in Hà Nội",
+    title: "At a café in London",
     context: "You will hear Lily and her friend Jack, from Australia, ordering from the menu at a café.",
     speakers: {
-      Waiter: "male, Vietnamese, young café waiter, polite",
-      Lily: "female, Vietnamese, student, friendly",
+      Waiter: "male, young café waiter, polite",
+      Lily: "female, student, friendly",
       Jack: "male, Australian, young visitor, relaxed",
     },
     script: [
       ["Waiter", "Good morning! Here's the menu."],
-      ["Lily", "Thank you. Jack, do you like coffee? The egg coffee here is very good."],
+      ["Lily", "Thank you. Jack, do you like coffee? The iced coffee here is very good."],
       ["Jack", "No, I don't drink coffee. Can I have a lemon tea, please?"],
       ["Waiter", "Hot or cold?"],
       ["Jack", "Cold, please. It's very hot today!"],
       ["Waiter", "And for you?"],
-      ["Lily", "An egg coffee, please. And we're hungry. What food do you have?"],
-      ["Waiter", "We have sandwiches, banana cake and bánh mì."],
-      ["Jack", "A bánh mì for me, please. But no meat. I don't eat meat."],
-      ["Waiter", "No problem. We have bánh mì with egg or with tofu."],
+      ["Lily", "An iced coffee, please. And we're hungry. What food do you have?"],
+      ["Waiter", "We have sandwiches, banana cake and toasties."],
+      ["Jack", "A toastie for me, please. But no meat. I don't eat meat."],
+      ["Waiter", "No problem. We have toasties with egg or with tofu."],
       ["Jack", "Tofu, please."],
       ["Lily", "And can I have a piece of banana cake?"],
-      ["Waiter", "Of course. So, one cold lemon tea, one egg coffee, a tofu bánh mì and a banana cake."],
+      ["Waiter", "Of course. So, one cold lemon tea, one iced coffee, a tofu toastie and a banana cake."],
       ["Lily", "That's right. Thank you."],
-      ["Jack", "This café is great. My sister loves Vietnamese food. She makes bánh mì at home in Sydney!"],
-      ["Lily", "Really? Does she like egg coffee too?"],
+      ["Jack", "This café is great. My sister loves toasties. She makes them at home in Sydney!"],
+      ["Lily", "Really? Does she like iced coffee too?"],
       ["Jack", "Yes, she does. She loves sweet drinks!"],
     ],
     tasks: [
@@ -217,8 +217,8 @@ export const A1_06: CourseUnit = {
         instruction: "Listen once. Choose the best answer.",
         items: [
           { q: "Why doesn't Jack order coffee?", options: ["It's very hot today.", "He doesn't drink coffee.", "The café has no coffee."], answer: 1 },
-          { q: "What food does the café have?", options: ["sandwiches, banana cake and bánh mì", "noodle soup and rice", "ice cream and fruit"], answer: 0 },
-          { q: "What does Jack's sister make at home?", options: ["egg coffee", "banana cake", "bánh mì"], answer: 2 },
+          { q: "What food does the café have?", options: ["sandwiches, banana cake and toasties", "noodle soup and rice", "ice cream and fruit"], answer: 0 },
+          { q: "What does Jack's sister make at home?", options: ["iced coffee", "banana cake", "toasties"], answer: 2 },
         ],
       },
       {
@@ -229,7 +229,7 @@ export const A1_06: CourseUnit = {
           "Jack's drink: a cold [[lemon]] tea",
           "Lily's drink: an [[egg]] coffee",
           "Jack doesn't eat: [[meat]]",
-          "Jack's bánh mì: with [[tofu]]",
+          "Jack's toastie: with [[tofu]]",
           "Lily's food: a piece of [[banana]] cake",
           "Jack's sister lives in: [[Sydney]]",
         ],
@@ -292,7 +292,7 @@ export const A1_06: CourseUnit = {
     model: {
       band: "A1 model",
       text:
-        "I want to talk about my grandma. She's seventy, and she lives with us in Nam Định. She likes fish, rice and vegetables, and she cooks very well. Every morning, she drinks green tea in the garden. She doesn't like sweet food, and she doesn't eat cake. I like fish too, but I'm different from my grandma, because I love cake!",
+        "I want to talk about my grandma. She's seventy, and she lives with us in Leicester. She likes fish, rice and vegetables, and she cooks very well. Every morning, she drinks green tea in the garden. She doesn't like sweet food, and she doesn't eat cake. I like fish too, but I'm different from my grandma, because I love cake!",
     },
     part3: [
       "What food do people in your town like?",
@@ -350,7 +350,7 @@ export const A1_06: CourseUnit = {
       ["he / she + verb + -s", "He likes noodle soup", "after he, she or one person, add -s"],
       ["doesn't + verb", "My mum doesn't eat meat.", "the negative: no -s after doesn't"],
       ["like + verb + -ing", "He likes cooking", "like, love, don't like + verb-ing"],
-      ["Does she …?", "Does she like egg coffee too?", "a question about one person"],
+      ["Does she …?", "Does she like iced coffee too?", "a question about one person"],
     ],
     vocab: [
       ["meal", "breakfast, lunch or dinner"],

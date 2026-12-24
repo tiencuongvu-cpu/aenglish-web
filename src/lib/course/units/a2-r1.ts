@@ -13,9 +13,9 @@ export const A2_R1: CourseCheck = {
   reading: {
     title: "My cousin Dylan",
     paras: [
-      "My cousin Dylan is twenty-six. He is tall and thin, with short black hair, and he is very friendly and hard-working. At the moment, he is living in Đà Nẵng, but he was born in a small village in Quảng Nam.",
-      "Dylan moved to Đà Nẵng in 2018 and graduated from university four years later. Now he works as a nurse in a big hospital. He has to work at night twice a week, but he doesn't have to wear a suit!",
-      "Last month, he came to visit us in Hà Nội. While he was travelling on the train, it broke down, and he arrived three hours late. He says city life is busier than village life, but he eats more healthily now: he has a lot of vegetables and not much sugar.",
+      "My cousin Dylan is twenty-six. He is tall and thin, with short black hair, and he is very friendly and hard-working. At the moment, he is living in Brighton, but he was born in a small village in Lincolnshire.",
+      "Dylan moved to Brighton in 2018 and graduated from university four years later. Now he works as a nurse in a big hospital. He has to work at night twice a week, but he doesn't have to wear a suit!",
+      "Last month, he came to visit us in London. While he was travelling on the train, it broke down, and he arrived three hours late. He says city life is busier than village life, but he eats more healthily now: he has a lot of vegetables and not much sugar.",
     ],
     tasks: [
       {
@@ -25,7 +25,7 @@ export const A2_R1: CourseCheck = {
         items: [
           { q: "What is Dylan like?", options: ["shy and lazy", "friendly and hard-working", "funny and noisy"], answer: 1 },
           { q: "What is Dylan's job?", options: ["He is a nurse.", "He is a doctor.", "He is a teacher."], answer: 0 },
-          { q: "Why did Dylan arrive late in Hà Nội?", options: ["He missed the train.", "There was a lot of traffic.", "The train broke down."], answer: 2 },
+          { q: "Why did Dylan arrive late in London?", options: ["He missed the train.", "There was a lot of traffic.", "The train broke down."], answer: 2 },
         ],
       },
       {
@@ -33,7 +33,7 @@ export const A2_R1: CourseCheck = {
         title: "B. True or false?",
         instruction: "Write TRUE if the sentence agrees with the text or FALSE if it does not.",
         items: [
-          { q: "Dylan was born in Đà Nẵng.", answer: "FALSE" },
+          { q: "Dylan was born in Brighton.", answer: "FALSE" },
           { q: "Dylan works at night two times a week.", answer: "TRUE" },
           { q: "Dylan eats a lot of sugar these days.", answer: "FALSE" },
         ],
@@ -42,7 +42,7 @@ export const A2_R1: CourseCheck = {
         kind: "gaps",
         title: "C. Complete the sentences",
         instruction: "Write ONE WORD AND/OR A NUMBER from the text in each gap.",
-        items: ["Dylan moved to Đà Nẵng in [[2018]].", "Dylan thinks city life is [[busier]] than village life."],
+        items: ["Dylan moved to Brighton in [[2018]].", "Dylan thinks city life is [[busier]] than village life."],
       },
     ],
   },
@@ -58,7 +58,7 @@ export const A2_R1: CourseCheck = {
         { q: "When ___ your parents get married?", options: ["were", "do", "did"], answer: 2 },
         { q: "I ___ my keys yesterday, so I couldn't get into the house.", options: ["lose", "lost", "losed"], answer: 1 },
         { q: "There isn't ___ milk in the fridge. Can you buy some?", options: ["any", "many", "a"], answer: 0 },
-        { q: "Hà Nội is ___ than my village.", options: ["biger", "more big", "bigger"], answer: 2 },
+        { q: "London is ___ than my village.", options: ["biger", "more big", "bigger"], answer: 2 },
         { q: "Travelling by plane is ___ than travelling by train.", options: ["more expensive", "expensiver", "most expensive"], answer: 0 },
         { q: "I ___ dinner when suddenly all the lights went out.", options: ["cook", "was cooking", "am cooking"], answer: 1 },
         { q: "You ___ use your phone in the exam room. It's against the rules.", options: ["don't have to", "must", "mustn't"], answer: 2 },
@@ -127,7 +127,7 @@ export const A2_R1: CourseCheck = {
       "Write a short story that begins: \"Last summer, I was travelling to the beach with my family when…\" Say what happened, how you felt and how the story ended.",
     target: "60–80 words",
     model:
-      "Last summer, I was travelling to Sầm Sơn beach with my family when our bus broke down. It was very hot, and we were all tired and hungry. While we were waiting by the road, a farmer came out of his house. He was very kind and gave us some water and mangoes. Two hours later, another bus arrived. We got to the beach late, but it was a great day!",
+      "Last summer, I was travelling to Margate beach with my family when our bus broke down. It was very hot, and we were all tired and hungry. While we were waiting by the road, a farmer came out of his house. He was very kind and gave us some water and mangoes. Two hours later, another bus arrived. We got to the beach late, but it was a great day!",
   },
 
   vnTip:

@@ -28,14 +28,14 @@ export const A1_08: CourseUnit = {
   },
 
   reading: {
-    title: "Welcome to Rosie Sen Guest House",
-    lead: "Mrs Quinn has a small guest house in Hội An. She gives this note to all her guests.",
+    title: "Welcome to Rose Garden Guest House",
+    lead: "Mrs Quinn has a small guest house in Bath. She gives this note to all her guests.",
     paras: [
-      "Welcome to Rosie Sen Guest House! Our guest house is on Lotus Street, between a bakery and a small bank. Here is some information about places near us.",
+      "Welcome to Rose Garden Guest House! Our guest house is on Park Street, between a bakery and a small bank. Here is some information about places near us.",
       "The market: Go out of the guest house and turn left. Go straight on to the traffic lights. The market is on your right, opposite the post office. It opens at six in the morning.",
       "The beach: Take the yellow bus at the bus stop in front of the bank. Get off at the last stop. The bus takes about twenty minutes.",
-      "Restaurants: There are a lot of good restaurants on River Street. Turn right and take the first street on the left. Try the chicken rice at Bà Năm's Kitchen!",
-      "Please don't park your motorbike on the pavement. Park it behind the guest house. And don't forget your key! Enjoy your stay.",
+      "Restaurants: There are a lot of good restaurants on River Street. Turn right and take the first street on the left. Try the fish and chips at Nan's Kitchen!",
+      "Please don't park your bike on the pavement. Park it behind the guest house. And don't forget your key! Enjoy your stay.",
     ],
     words: 0,
     tasks: [
@@ -47,7 +47,7 @@ export const A1_08: CourseUnit = {
           { q: "Where is the guest house?", options: ["next to the market", "between a bakery and a bank", "opposite the post office"], answer: 1 },
           { q: "How do you get to the market?", options: ["Turn left, then go straight on to the traffic lights.", "Take the yellow bus.", "Turn right and take the first street on the left."], answer: 0 },
           { q: "Where is the bus stop?", options: ["behind the guest house", "next to the market", "in front of the bank"], answer: 2 },
-          { q: "Where can guests park their motorbikes?", options: ["on the pavement", "behind the guest house", "in front of the bakery"], answer: 1 },
+          { q: "Where can guests park their bikes?", options: ["on the pavement", "behind the guest house", "in front of the bakery"], answer: 1 },
         ],
       },
       {
@@ -58,7 +58,7 @@ export const A1_08: CourseUnit = {
           { q: "The market is opposite the post office.", answer: "TRUE" },
           { q: "The market opens at eight in the morning.", answer: "FALSE" },
           { q: "The bus to the beach takes about twenty minutes.", answer: "TRUE" },
-          { q: "The restaurants are on Lotus Street.", answer: "FALSE" },
+          { q: "The restaurants are on Park Street.", answer: "FALSE" },
           { q: "Guests can park on the pavement.", answer: "FALSE" },
         ],
       },
@@ -69,7 +69,7 @@ export const A1_08: CourseUnit = {
         items: [
           "To go to the market, turn left and go straight on to the [[traffic lights]].",
           "Get off the yellow bus at the [[last]] stop.",
-          "Mrs Quinn says: try the [[chicken rice]] at Bà Năm's Kitchen.",
+          "Mrs Quinn says: try the [[fish and chips]] at Nan's Kitchen.",
           "Don't forget your [[key]]!",
         ],
       },
@@ -109,11 +109,11 @@ export const A1_08: CourseUnit = {
 
   grammar: {
     title: "Imperatives; prepositions of place",
-    notice: "Find these sentences in the text. Which ones tell people what to do? Which ones say where a place is? Go straight on to the traffic lights. / Please don't park your motorbike on the pavement. / The market is on your right, opposite the post office. / Park it behind the guest house.",
+    notice: "Find these sentences in the text. Which ones tell people what to do? Which ones say where a place is? Go straight on to the traffic lights. / Please don't park your bike on the pavement. / The market is on your right, opposite the post office. / Park it behind the guest house.",
     rules: [
       ["Imperative: verb, with no subject", "Go straight on to the traffic lights.", "Give directions, instructions and advice. Don't put you before the verb."],
       ["Don't + verb", "Don't forget your key!", "Tell people not to do something."],
-      ["Please + imperative", "Please don't park your motorbike on the pavement.", "Please makes it polite."],
+      ["Please + imperative", "Please don't park your bike on the pavement.", "Please makes it polite."],
       ["next to / between … and … / opposite", "between a bakery and a small bank", "Say where a place is in a street."],
       ["in front of / behind / on your left / on your right", "Park it behind the guest house.", "More ways to say where something is."],
     ],
@@ -130,7 +130,7 @@ export const A1_08: CourseUnit = {
     },
     vn: "Người Việt hay nói \"No park here\" hoặc \"You no turn left\". Câu mệnh lệnh phủ định luôn là \"Don't + động từ\": Don't park here. Câu mệnh lệnh không cần chủ ngữ \"you\".",
     trap: [
-      { wrong: "No park your motorbike here.", right: "Don't park your motorbike here.", why: "Make a negative imperative with Don't + verb." },
+      { wrong: "No park your bike here.", right: "Don't park your bike here.", why: "Make a negative imperative with Don't + verb." },
       { wrong: "The bank is opposite of the market.", right: "The bank is opposite the market.", why: "Don't use of after opposite." },
       { wrong: "The café is between the bank with the school.", right: "The café is between the bank and the school.", why: "We say between … and …" },
     ],
@@ -189,7 +189,7 @@ export const A1_08: CourseUnit = {
     context: "You will hear Emma, a visitor, asking Adam, a young man in the street, for directions.",
     speakers: {
       Emma: "female, British, visitor, polite",
-      Adam: "male, Vietnamese, young local man, friendly and clear",
+      Adam: "male, young local man, friendly and clear",
     },
     script: [
       ["Emma", "Excuse me. Is there a post office near here?"],
@@ -291,7 +291,7 @@ export const A1_08: CourseUnit = {
     model: {
       band: "A1 model",
       text:
-        "I want to talk about the way to my favourite café, Green Leaf Café. It's near my home in Cầu Giấy. Go out of my house and turn left. Go straight on to the traffic lights, and then turn right. The café is on your left. It's next to a bookshop and opposite a big school. I like it because it's quiet, and the mango juice is very good.",
+        "I want to talk about the way to my favourite café, Green Leaf Café. It's near my home in Camden. Go out of my house and turn left. Go straight on to the traffic lights, and then turn right. The café is on your left. It's next to a bookshop and opposite a big school. I like it because it's quiet, and the mango juice is very good.",
     },
     part3: [
       "Is your town a good place for visitors? Why?",
@@ -347,7 +347,7 @@ export const A1_08: CourseUnit = {
   study: {
     grammar: [
       ["imperative", "Go straight on to the traffic lights.", "directions and instructions: start with the verb"],
-      ["Don't + verb", "don't park your motorbike on the pavement", "tell people not to do something"],
+      ["Don't + verb", "don't park your bike on the pavement", "tell people not to do something"],
       ["between … and …", "between a bakery and a small bank", "in the middle of two places"],
       ["opposite", "opposite the post office", "on the other side of the road; no of"],
     ],
@@ -370,7 +370,7 @@ export const A1_08: CourseUnit = {
       instruction: "Complete the sentences. Use one or two words in each gap.",
       items: [
         "[[Turn]] left at the traffic lights.",
-        "[[Don't|Do not]] park your motorbike here.",
+        "[[Don't|Do not]] park your bike here.",
         "The café is [[between]] the bank and the bakery.",
         "The school is [[opposite]] the park, on the other side of the road.",
         "I send letters at the [[post office]].",

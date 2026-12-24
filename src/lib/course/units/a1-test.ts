@@ -13,10 +13,10 @@ export const A1_TEST: CourseCheck = {
   reading: {
     title: "Holly's life",
     paras: [
-      "My name is Holly, and I'm fifteen. I live with my parents and my little brother, Toby, in a flat in Hải Phòng. Our flat is on the fourth floor. There are three bedrooms, and there is a big window in the living room.",
+      "My name is Holly, and I'm fifteen. I live with my parents and my little brother, Toby, in a flat in Liverpool. Our flat is on the fourth floor. There are three bedrooms, and there is a big window in the living room.",
       "On weekdays, I get up at a quarter past six. I have breakfast with my family, and then I go to school by bike. My brother goes by bus. After school, I usually play volleyball. I can play well, but I can't swim.",
       "Last Sunday was my mum's birthday. It was sunny and warm, so we had a picnic in the park. My dad cooked chicken and rice, and I made a cake.",
-      "Next month, we're going to visit my aunt in Đà Nẵng. I'd like to see the beach and the bridges there.",
+      "Next month, we're going to visit my aunt in Brighton. I'd like to see the beach and the bridges there.",
     ],
     tasks: [
       {
@@ -24,9 +24,9 @@ export const A1_TEST: CourseCheck = {
         title: "A. Read and choose",
         instruction: "Choose the correct answer.",
         items: [
-          { q: "Where does Holly live?", options: ["in a house in Hải Phòng", "in a flat in Hải Phòng", "in a flat in Đà Nẵng"], answer: 1 },
+          { q: "Where does Holly live?", options: ["in a house in Liverpool", "in a flat in Liverpool", "in a flat in Brighton"], answer: 1 },
           { q: "How does Holly go to school?", options: ["by bus", "on foot", "by bike"], answer: 2 },
-          { q: "Why did the family have a picnic last Sunday?", options: ["It was her mum's birthday.", "It was Tết.", "It was Toby's birthday."], answer: 0 },
+          { q: "Why did the family have a picnic last Sunday?", options: ["It was her mum's birthday.", "It was Christmas.", "It was Toby's birthday."], answer: 0 },
         ],
       },
       {
@@ -47,7 +47,7 @@ export const A1_TEST: CourseCheck = {
         items: [
           "On weekdays, Holly gets up at a quarter past [[six]].",
           "After school, Holly usually plays [[volleyball]].",
-          "Next month, the family is going to visit Holly's [[aunt]] in Đà Nẵng.",
+          "Next month, the family is going to visit Holly's [[aunt]] in Brighton.",
         ],
       },
     ],
@@ -67,8 +67,8 @@ export const A1_TEST: CourseCheck = {
         { q: "You can borrow books at the ___.", options: ["bank", "chemist's", "library"], answer: 2 },
         { q: "It's very cold today. Wear your ___.", options: ["coat", "shorts", "sandals"], answer: 0 },
         { q: "You need a ball to play ___.", options: ["chess", "football", "the guitar"], answer: 1 },
-        { q: "December, January and February are ___ months in Hà Nội.", options: ["summer", "spring", "winter"], answer: 2 },
-        { q: "Việt Nam's National Day is on 2 September. That's the ___ of September.", options: ["two", "second", "twelfth"], answer: 1 },
+        { q: "December, January and February are ___ months in London.", options: ["summer", "spring", "winter"], answer: 2 },
+        { q: "The first day of the school year is on 2 September. That's the ___ of September.", options: ["two", "second", "twelfth"], answer: 1 },
       ],
     },
     {
@@ -127,8 +127,8 @@ export const A1_TEST: CourseCheck = {
         "She (study) [[studied]] English for two hours yesterday.",
         "They (stop) [[stopped]] at a café on the way home.",
         "The weather (not / be) [[wasn't|was not]] good last weekend, so we stayed at home.",
-        "I visited Huế two years [[ago]].",
-        "[[Last]] summer, my family travelled to Phú Quốc. This summer, we're going to Đà Lạt.",
+        "I visited York two years [[ago]].",
+        "[[Last]] summer, my family travelled to the Isle of Wight. This summer, we're going to Harrogate.",
       ],
     },
     {
@@ -140,7 +140,7 @@ export const A1_TEST: CourseCheck = {
         { q: "There are a lamp next to my bed.", answer: "There is a lamp next to my bed." },
         { q: "He cans play the piano.", answer: "He can play the piano." },
         { q: "Every day I am getting up at six o'clock.", answer: "Every day I get up at six o'clock." },
-        { q: "We are going to visiting our grandparents at Tết.", answer: "We are going to visit our grandparents at Tết." },
+        { q: "We are going to visiting our grandparents at Christmas.", answer: "We are going to visit our grandparents at Christmas." },
         { q: "Yesterday I play football with my friends.", answer: "Yesterday I played football with my friends." },
       ],
     },
@@ -160,7 +160,7 @@ export const A1_TEST: CourseCheck = {
       "You are on holiday. Write a postcard to a friend. Say where you are, what the weather is like, what you did yesterday and what you are going to do tomorrow.",
     target: "35–50 words",
     model:
-      "Dear Finn,\nI'm in Sa Pa with my family. It's cold and windy, but it's beautiful. Yesterday we walked to a village and visited a market. I bought a warm hat! Tomorrow we're going to climb a mountain. See you next week!\nBest wishes,\nJade",
+      "Dear Finn,\nI'm in Snowdonia with my family. It's cold and windy, but it's beautiful. Yesterday we walked to a village and visited a market. I bought a warm hat! Tomorrow we're going to climb a mountain. See you next week!\nBest wishes,\nJade",
   },
 
   vnTip:

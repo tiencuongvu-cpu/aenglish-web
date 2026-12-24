@@ -13,8 +13,8 @@ export const B1_R2: CourseCheck = {
   reading: {
     title: "The turtle made of bottles",
     paras: [
-      "Carl Taylor has been making art from rubbish for six years. The bottles and bags that he uses are collected from beaches near Hội An by a team of volunteers. They are washed, sorted by colour and then cut into small pieces.",
-      "Carl's best-known work is a turtle that is three metres long. It was made from more than 4,000 bottles and was shown at an art festival in Đà Nẵng last year. Many visitors who saw it said that it was both beautiful and sad. At the festival, visitors were invited to write a message about the sea on a card and hang it on the turtle's shell.",
+      "Carl Taylor has been making art from rubbish for six years. The bottles and bags that he uses are collected from beaches near Bath by a team of volunteers. They are washed, sorted by colour and then cut into small pieces.",
+      "Carl's best-known work is a turtle that is three metres long. It was made from more than 4,000 bottles and was shown at an art festival in Brighton last year. Many visitors who saw it said that it was both beautiful and sad. At the festival, visitors were invited to write a message about the sea on a card and hang it on the turtle's shell.",
       "When a journalist asked Carl why he chose plastic, he said that he wanted people to see their own waste. \"Most people avoid thinking about rubbish,\" he explained. \"My work makes them stop and look.\"",
       "His message seems to be working. The number of volunteers who help him has risen sharply, from 12 in 2019 to almost 300 this year. However, the amount of plastic on the beaches has fallen only slightly.",
       "Carl admits that art cannot solve the problem on its own. \"Although my sculptures are popular, we need to stop buying so much plastic in the first place,\" he says. He is now planning to open a small museum where schoolchildren can learn about recycling.",
@@ -25,7 +25,7 @@ export const B1_R2: CourseCheck = {
         title: "A. Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Who collects the plastic for Carl's work?", options: ["Carl himself", "a team of volunteers", "schoolchildren from Hội An"], answer: 1 },
+          { q: "Who collects the plastic for Carl's work?", options: ["Carl himself", "a team of volunteers", "schoolchildren from Bath"], answer: 1 },
           { q: "What does Carl think about his art?", options: ["It can solve the plastic problem.", "It is more important than recycling.", "It is not enough on its own."], answer: 2 },
         ],
       },
@@ -36,7 +36,7 @@ export const B1_R2: CourseCheck = {
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
           { q: "The turtle was shown at a festival.", answer: "TRUE" },
-          { q: "Carl sells his sculptures to hotels in Hội An.", answer: "NOT GIVEN" },
+          { q: "Carl sells his sculptures to hotels in Bath.", answer: "NOT GIVEN" },
           { q: "The amount of plastic on the beaches has fallen sharply.", answer: "FALSE" },
         ],
       },
@@ -60,8 +60,8 @@ export const B1_R2: CourseCheck = {
       instruction: "Choose the best answer.",
       items: [
         { q: "Paper ___ from wood.", options: ["makes", "is made", "is making"], answer: 1 },
-        { q: "The Long Biên Bridge ___ more than a hundred years ago.", options: ["was built", "built", "is built"], answer: 0 },
-        { q: "Hội An is a town ___ attracts millions of visitors every year.", options: ["who", "where", "that"], answer: 2 },
+        { q: "Tower Bridge ___ more than a hundred years ago.", options: ["was built", "built", "is built"], answer: 0 },
+        { q: "Bath is a town ___ attracts millions of visitors every year.", options: ["who", "where", "that"], answer: 2 },
         { q: "That's the hotel ___ we stayed last summer.", options: ["which", "where", "who"], answer: 1 },
         { q: "She said that she ___ too tired to go out.", options: ["was", "is being", "has"], answer: 0 },
         { q: "He asked me where I ___.", options: ["did I live", "do I live", "lived"], answer: 2 },
@@ -93,7 +93,7 @@ export const B1_R2: CourseCheck = {
       title: "3. Describing change and contrast",
       instruction: "Choose the best answer.",
       items: [
-        { q: "The price of a bowl of phở went up from 50,000 to 51,000 đồng. It rose ___.", options: ["sharply", "slightly", "dramatically"], answer: 1 },
+        { q: "The price of a cup of coffee went up from £3.00 to £3.05. It rose ___.", options: ["sharply", "slightly", "dramatically"], answer: 1 },
         { q: "Ticket sales jumped from 1,000 to 9,000 in one year. There was a ___ increase.", options: ["sharp", "slight", "small"], answer: 0 },
         { q: "The number of visitors ___ from 50,000 to 30,000.", options: ["rose", "increased", "fell"], answer: 2 },
         { q: "Prices stayed at the same level all year. They remained ___.", options: ["stable", "sharp", "rising"], answer: 0 },
@@ -144,7 +144,7 @@ export const B1_R2: CourseCheck = {
       "Some people think that tourism helps local communities, while others believe it causes more problems than it solves. Discuss both views and give your own opinion. (A short version of IELTS Writing Task 2.)",
     target: "130–150 words at B1 (the real test asks for at least 250 words)",
     model:
-      "Tourism has grown quickly in many parts of Vietnam in recent years. Some people think this is good for local communities, while others think it brings more problems.\n\nOn the one hand, tourism creates jobs. People who live in places like Hội An can work in hotels, restaurants and shops, and the money that visitors spend stays in the local economy. Old buildings are also repaired because visitors want to see them.\n\nOn the other hand, tourism can damage the places that people come to see. Beaches are often polluted with plastic, and prices rise, so local families find it harder to live there.\n\nIn my opinion, tourism is mostly positive, although it needs to be managed carefully. If local people are involved in the planning, they will get the benefits and the problems will be smaller.",
+      "Tourism has grown quickly in many parts of Britain in recent years. Some people think this is good for local communities, while others think it brings more problems.\n\nOn the one hand, tourism creates jobs. People who live in places like Bath can work in hotels, restaurants and shops, and the money that visitors spend stays in the local economy. Old buildings are also repaired because visitors want to see them.\n\nOn the other hand, tourism can damage the places that people come to see. Beaches are often polluted with plastic, and prices rise, so local families find it harder to live there.\n\nIn my opinion, tourism is mostly positive, although it needs to be managed carefully. If local people are involved in the planning, they will get the benefits and the problems will be smaller.",
   },
 
   vnTip:

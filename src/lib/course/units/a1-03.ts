@@ -29,12 +29,12 @@ export const A1_03: CourseUnit = {
 
   reading: {
     title: "My desk, my things",
-    lead: "Leo Baker is a student in Hà Nội. Here are the things on his desk.",
+    lead: "Leo Baker is a student in London. Here are the things on his desk.",
     paras: [
       "This is my desk. It's small, but it's my favourite place in the house. That's my laptop. It's old and grey, but it's very good.",
       "These are my books. The red book is an English dictionary, and the blue books are for maths. Those are my pens and pencils. The pens are black, and the pencils are green.",
       "This is an orange mug. It's a present from my sister. And that's my phone. It's white. These two boxes are for my photos and my old watches.",
-      "Oh, and what's that next to the door? It's an umbrella. It's yellow, and it's very big. Hà Nội is very rainy in summer!",
+      "Oh, and what's that next to the door? It's an umbrella. It's yellow, and it's very big. London is very rainy in summer!",
     ],
     words: 0,
     tasks: [
@@ -69,7 +69,7 @@ export const A1_03: CourseUnit = {
           "The blue books are for [[maths]].",
           "Leo's pencils are [[green]].",
           "The two boxes are for Leo's photos and his old [[watches]].",
-          "Hà Nội is very [[rainy]] in summer.",
+          "London is very [[rainy]] in summer.",
         ],
       },
     ],
@@ -182,7 +182,7 @@ export const A1_03: CourseUnit = {
     title: "Is this your bag?",
     context: "You will hear a conversation at an English club. Adam is a student. His bag isn't in his classroom. Jenny works at the front desk.",
     speakers: {
-      Adam: "male, Vietnamese, young adult student, a bit worried",
+      Adam: "male, young adult student, a bit worried",
       Jenny: "female, British, works at the front desk, kind and calm",
     },
     script: [

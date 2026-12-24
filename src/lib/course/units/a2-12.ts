@@ -32,7 +32,7 @@ export const A2_12: CourseUnit = {
     lead: "Every week, readers send their problems to our advice page. This week, a fifteen-year-old reader writes about a friendship.",
     paras: [
       "Dear Kate, I need your help. My best friend Nina and I have been friends since primary school. We always enjoyed doing everything together: we walked to school, did our homework and watched films at the weekend. But this year, Nina joined the school drama club, and now she spends all her free time with her new friends there.",
-      "I feel really lonely. At lunch, they talk about the club, and I feel bored and a bit embarrassed because I don't understand their jokes. Last week, Nina forgot to invite me to her birthday party at the club. I was so disappointed. I want to tell her, but I'm worried about losing her as a friend. What should I do? (Hannah, Hải Phòng)",
+      "I feel really lonely. At lunch, they talk about the club, and I feel bored and a bit embarrassed because I don't understand their jokes. Last week, Nina forgot to invite me to her birthday party at the club. I was so disappointed. I want to tell her, but I'm worried about losing her as a friend. What should I do? (Hannah, Liverpool)",
       "Dear Hannah, thank you for your letter. First, your feelings are normal. It is very disappointing when a close friend suddenly seems far away. But remember: Nina didn't stop being your friend. She is just excited about something new.",
       "I think you should talk to her at a quiet moment. Try to tell her how you feel without getting angry. For example, you could say: \"I miss spending time with you. Can we do something together this weekend?\" Most people are surprised to hear this, and they want to help.",
       "Also, why not try something new yourself? Many students enjoy joining a club, and it is a great way to make friends. You don't need to stop being friends with Nina, but it is good to have more than one close friend. Good luck, Hannah!",
@@ -85,7 +85,7 @@ export const A2_12: CourseUnit = {
       ["worried", "adj", "thinking a lot about a problem; not calm", "Mum is worried because my brother is late."],
       ["close friend", "noun", "a very good friend who you know well", "Laura is my close friend. I tell her everything."],
       ["invite", "verb", "ask someone to come to a party or an event", "Did you invite Tony to the picnic?"],
-      ["joke", "noun", "a short, funny story or something you say to make people laugh", "My uncle always tells the same jokes at Tết."],
+      ["joke", "noun", "a short, funny story or something you say to make people laugh", "My uncle always tells the same jokes at Christmas."],
       ["make friends", "phrase", "start to be friends with new people", "It's easy to make friends at a sports club."],
       ["get on well (with)", "phrasal verb", "have a friendly relationship with someone", "I get on well with my cousins."],
       ["fall out (with)", "phrasal verb", "stop being friendly with someone after an argument", "The two brothers fell out over a computer game."],
@@ -164,7 +164,7 @@ export const A2_12: CourseUnit = {
         items: [
           "That was the most (bore) [[boring]] lesson of the week.",
           "Are you (interest) [[interested]] in joining our club?",
-          "The trip to Sa Pa was really (excite) [[exciting]].",
+          "The trip to Snowdonia was really (excite) [[exciting]].",
           "He felt (embarrass) [[embarrassed]] because he forgot her name.",
         ],
       },
@@ -186,7 +186,7 @@ export const A2_12: CourseUnit = {
     context: "You will hear two friends after school. Lily tells Jack, a student from Australia, about a problem with her best friend, Sarah.",
     speakers: {
       Jack: "male, Australian, teenage exchange student, kind",
-      Lily: "female, Vietnamese teenager, upset at first, then happier",
+      Lily: "female teenager, upset at first, then happier",
     },
     script: [
       ["Jack", "Hi, Lily! You look a bit sad. Are you OK?"],
@@ -279,11 +279,11 @@ export const A2_12: CourseUnit = {
       points: ["who this person is", "how you met", "what you enjoy doing together"],
       explain: "and explain why this person is a good friend.",
     },
-    notes: ["Joe: classmate, friends 5 years", "met: first day, secondary school", "I felt lonely + nervous; he lent me a pen", "enjoy: playing chess, cycling round West Lake", "why: funny, patient, listens when I'm worried"],
+    notes: ["Joe: classmate, friends 5 years", "met: first day, secondary school", "I felt lonely + nervous; he lent me a pen", "enjoy: playing chess, cycling round Richmond Park", "why: funny, patient, listens when I'm worried"],
     model: {
       band: "around Band 4",
       text:
-        "I want to talk about my friend Joe. He is my classmate, and we have been friends for five years. We met on my first day at secondary school. I didn't know anyone, and I felt very lonely and nervous. Joe sat next to me and he lent me a pen. Then we started talking, and he was really friendly.\n\nNow we enjoy playing chess together, and at the weekend we like cycling around West Lake.\n\nJoe is a good friend because he is funny and patient. When I am worried about something, he always listens to me. I think everybody needs a friend like Joe.",
+        "I want to talk about my friend Joe. He is my classmate, and we have been friends for five years. We met on my first day at secondary school. I didn't know anyone, and I felt very lonely and nervous. Joe sat next to me and he lent me a pen. Then we started talking, and he was really friendly.\n\nNow we enjoy playing chess together, and at the weekend we like cycling around Richmond Park.\n\nJoe is a good friend because he is funny and patient. When I am worried about something, he always listens to me. I think everybody needs a friend like Joe.",
     },
     part3: [
       "Is it easy to make new friends at a new school? Why or why not?",
@@ -306,7 +306,7 @@ export const A2_12: CourseUnit = {
         label: "Writing 1 · Reply to a problem",
         task: 2,
         prompt:
-          "Read this letter to a problem page: \"I moved to a new school last month. I don't know anyone, and at break time I feel lonely and bored. I want to make friends, but I'm shy. What should I do? Nick, Huế.\" Write a reply to Nick. Say that the feelings are normal, give two pieces of advice, and end in a friendly way.",
+          "Read this letter to a problem page: \"I moved to a new school last month. I don't know anyone, and at break time I feel lonely and bored. I want to make friends, but I'm shy. What should I do? Nick, York.\" Write a reply to Nick. Say that the feelings are normal, give two pieces of advice, and end in a friendly way.",
         target: "60–90 words",
         plan: [
           { role: "Opening", idea: "Thank the writer; the feelings are normal", develop: ["Thank you for your letter.", "it's normal to feel …"] },
@@ -370,7 +370,7 @@ export const A2_12: CourseUnit = {
         "I'm [[bored]]. There's nothing to do at home.",
         "Do you enjoy [[playing|watching]] football?",
         "We decided [[to]] go to the cinema on Sunday.",
-        "She felt [[lonely]] when her best friend moved to Đà Nẵng.",
+        "She felt [[lonely]] when her best friend moved to Brighton.",
         "Toby and Brian [[fell]] out last week, but now they are friends again.",
       ],
     },

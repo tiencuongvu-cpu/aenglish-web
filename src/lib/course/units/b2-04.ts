@@ -31,11 +31,11 @@ export const B2_04: CourseUnit = {
     title: "When the robots clock in",
     lead: "Machines are taking over more and more tasks at work. What will be left for people to do, and how can they prepare?",
     paras: [
-      "At six o'clock every morning, the lights come on in a large warehouse outside Bắc Ninh, but very few people walk through the doors. Most of the work of moving boxes from the trucks to the shelves is now done by small orange robots that follow lines on the floor. Ten years ago, the same building employed nearly four hundred workers. Today it employs ninety. The manager, Mr Mitchell, is proud of the change, but he admits that it raises a question many companies around the world are now asking: what will people be doing at work in twenty years' time?",
+      "At six o'clock every morning, the lights come on in a large warehouse outside Coventry, but very few people walk through the doors. Most of the work of moving boxes from the trucks to the shelves is now done by small orange robots that follow lines on the floor. Ten years ago, the same building employed nearly four hundred workers. Today it employs ninety. The manager, Mr Mitchell, is proud of the change, but he admits that it raises a question many companies around the world are now asking: what will people be doing at work in twenty years' time?",
       "Predictions about the future of work tend to fall into two groups. Pessimists argue that machines and artificial intelligence will have replaced a large share of jobs by the 2040s, leaving millions of people without work. Optimists point out that similar fears have been expressed many times before. When computers first arrived in offices, many people expected secretaries and bank clerks to disappear. Some of those jobs did disappear, but new ones, such as web designer and data analyst, were created, and overall employment kept growing.",
       "Most researchers now agree that it is more useful to think about tasks than about whole jobs. A job is usually a bundle of different tasks, and only some of them can be automated easily. Routine tasks that follow clear rules, such as checking forms, sorting goods or answering simple questions, are the easiest for machines to take over. Tasks that involve judgement, creativity or caring for people are far harder. A nurse, for example, may soon be using software to record patients' information, but no machine will be comforting a frightened child any time soon.",
       "In Mr Dylan's warehouse, this is exactly what has happened. Of the ninety people who still work there, about a third are new kinds of employees: technicians who repair the robots, staff who plan delivery routes and a small team who manage the software. Several of them used to carry boxes themselves. \"We paid for training for anyone who wanted it,\" he explains. \"By the end of next year, forty of our original workers will have completed a two-year course in maintenance.\" Those who did not want to retrain, however, had to look for work elsewhere.",
-      "This points to the real challenge. Automation may create as many jobs as it destroys, but the new jobs are not always in the same places or open to the same people. A forty-five-year-old factory worker cannot easily become a software engineer, and a new technology centre in Hà Nội does not help a family in a rural province where the local factory has closed. Without support, economists warn, the gap between those who benefit from technology and those who lose out is likely to grow.",
+      "This points to the real challenge. Automation may create as many jobs as it destroys, but the new jobs are not always in the same places or open to the same people. A forty-five-year-old factory worker cannot easily become a software engineer, and a new technology centre in London does not help a family in a rural province where the local factory has closed. Without support, economists warn, the gap between those who benefit from technology and those who lose out is likely to grow.",
       "Several solutions have been suggested. The most common is lifelong learning: instead of finishing their education at twenty-two, workers would return to study several times during their careers, with the costs shared by governments and employers. Others argue that schools should spend less time on memorising facts and more on skills that machines find hard, such as communication, teamwork and problem-solving. Some countries are also experimenting with shorter working weeks, so that the time saved by machines is shared more fairly.",
       "None of these ideas is simple, and none will work on its own. Yet the young people who are starting secondary school today will still be working in the 2070s, possibly in jobs that do not exist yet. By the time they retire, most of them will probably have changed careers several times. Preparing them for that world, rather than for the world their parents knew, may be the most important task of all.",
     ],
@@ -155,7 +155,7 @@ export const B2_04: CourseUnit = {
     vn: "Tiếng Việt chỉ cần thêm \"sẽ\" hoặc \"đã\", nên người học hay viết \"By 2030 I will finish my degree\". Khi có \"by + thời điểm\" và hành động xong trước lúc đó, tiếng Anh cần \"will have finished\". Sau \"by the time\" dùng hiện tại đơn, không dùng \"will\".",
     trap: [
       { wrong: "By 2030, I will finish my degree.", right: "By 2030, I will have finished my degree.", why: "With by + a future time, use the future perfect for an action completed before that time." },
-      { wrong: "This time tomorrow I will fly to Đà Nẵng.", right: "This time tomorrow I will be flying to Đà Nẵng.", why: "An action in progress at a future moment needs will be + -ing." },
+      { wrong: "This time tomorrow I will fly to Brighton.", right: "This time tomorrow I will be flying to Brighton.", why: "An action in progress at a future moment needs will be + -ing." },
       { wrong: "By the time I will retire, robots will do most jobs.", right: "By the time I retire, robots will be doing most jobs.", why: "After by the time, when, before and after, use the present simple for the future." },
     ],
     practice: [
@@ -179,7 +179,7 @@ export const B2_04: CourseUnit = {
         items: [
           "At ten o'clock tomorrow, Laura [[will be giving]] her presentation to the managers. (give)",
           "By Friday, the technicians [[will have repaired]] all the machines. (repair)",
-          "Next year, my brother [[will be studying]] engineering in Đà Nẵng. (study)",
+          "Next year, my brother [[will be studying]] engineering in Brighton. (study)",
           "By the time the new factory opens, it [[will have cost]] over ten million dollars. (cost)",
           "Don't worry about the report. I [[will have finished]] it before you arrive. (finish)",
         ],
@@ -212,10 +212,10 @@ export const B2_04: CourseUnit = {
     context: "You will hear part of a podcast in which a presenter talks to a careers adviser about how young people can prepare for the future job market.",
     speakers: {
       Presenter: "male, British, podcast presenter, relaxed and curious",
-      Mia: "female, Vietnamese, careers adviser, confident and warm",
+      Mia: "female, careers adviser, confident and warm",
     },
     script: [
-      ["Presenter", "Welcome back to Working Futures. Today I'm talking to Megan, who's a careers adviser at a university in Hà Nội. Mia, thanks for joining us."],
+      ["Presenter", "Welcome back to Working Futures. Today I'm talking to Megan, who's a careers adviser at a university in London. Mia, thanks for joining us."],
       ["Mia", "Thanks for having me."],
       ["Presenter", "So, let's start with the big question. Students hear a lot about robots and artificial intelligence. Are they right to be worried?"],
       ["Mia", "I'd say they're right to be prepared, rather than worried. Every year we survey about two thousand of our graduates, and last year around sixty per cent of them said they were anxious about automation. But when we looked at what had actually happened to them, most were doing fine. The jobs that are disappearing are mainly the routine ones."],
@@ -268,7 +268,7 @@ export const B2_04: CourseUnit = {
       "By Friday, I'll have FINished the REport.",
       "She'll have LEFT by the time you ARrive.",
       "We'll be WORKing from HOME next week.",
-      "They'll have MOVED to Đà Nẵng by JUNE.",
+      "They'll have MOVED to Brighton by JUNE.",
       "This time next year, I'll be STUDying in SEOUL.",
       "It'll have STOPPED RAINing by the evening.",
       "By 2040, robots will have rePLACED many routine jobs.",
@@ -369,7 +369,7 @@ export const B2_04: CourseUnit = {
           { role: "Close", idea: "Formal ending", develop: ["I look forward to hearing from you. Yours faithfully"] },
         ],
         model:
-          "Dear Sir or Madam,\n\nI am writing to apply for a position as a summer helper at your camp in July, which I saw advertised on your website.\n\nI am nineteen and I study English at university in Hà Nội. I am patient and energetic, and I really enjoy working with children. For the last two years, I have helped at a weekend English club for primary school pupils, where I plan games and help the teacher with lessons. This has taught me how to keep a group of excited children busy and happy.\n\nI could help with several activities. I have played football since I was a child, and I would be happy to organise matches. I am also a member of my university drama club, so I could help the children put on a short play at the end of the camp.\n\nBy July, I will have finished my exams, so I will be available for the whole month.\n\nI look forward to hearing from you.\n\nYours faithfully,\nAnnie Smith",
+          "Dear Sir or Madam,\n\nI am writing to apply for a position as a summer helper at your camp in July, which I saw advertised on your website.\n\nI am nineteen and I study English at university in London. I am patient and energetic, and I really enjoy working with children. For the last two years, I have helped at a weekend English club for primary school pupils, where I plan games and help the teacher with lessons. This has taught me how to keep a group of excited children busy and happy.\n\nI could help with several activities. I have played football since I was a child, and I would be happy to organise matches. I am also a member of my university drama club, so I could help the children put on a short play at the end of the camp.\n\nBy July, I will have finished my exams, so I will be available for the whole month.\n\nI look forward to hearing from you.\n\nYours faithfully,\nAnnie Smith",
       },
     ],
   },

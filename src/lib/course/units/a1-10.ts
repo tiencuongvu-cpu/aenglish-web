@@ -29,11 +29,11 @@ export const A1_10: CourseUnit = {
 
   reading: {
     title: "Postcards from two seasons",
-    lead: "In January, Mia is on holiday in the mountains in the north. In June, her friend Laura is on holiday at the beach in the centre of Vietnam. Read their postcards.",
+    lead: "In January, Mia is on holiday in the mountains in Wales. In June, her friend Laura is on holiday at the beach on the south coast of England. Read their postcards.",
     paras: [
-      "Hi Laura! I'm in Sa Pa with my family. It's winter here, and it's very cold. Today it's only five degrees, and it's foggy. I'm wearing two jumpers and a big coat!",
+      "Hi Laura! I'm in Snowdonia with my family. It's winter here, and it's very cold. Today it's only five degrees, and it's foggy. I'm wearing two jumpers and a big coat!",
       "Right now, I'm sitting in a small café. My dad is drinking hot tea, and my little brother is eating grilled corn. It isn't raining, but the mountains are grey. See you soon! Mia",
-      "Hi Mia! I'm on holiday in Đà Nẵng with my family. It's June, and it's summer, so it's very hot and sunny. It's thirty-four degrees today!",
+      "Hi Mia! I'm on holiday in Brighton with my family. It's June, and it's summer, so it's very hot and sunny. It's twenty-eight degrees today!",
       "I'm sitting on the beach under a big umbrella. My sister is swimming in the sea, and my parents are walking on the sand. In the evening, it's a little cooler. Love, Laura",
     ],
     words: 0,
@@ -43,9 +43,9 @@ export const A1_10: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Where is Mia?", options: ["at the beach", "in the mountains", "in Hồ Chí Minh City"], answer: 1 },
+          { q: "Where is Mia?", options: ["at the beach", "in the mountains", "in Glasgow"], answer: 1 },
           { q: "What is Mia's little brother doing?", options: ["eating corn", "drinking tea", "swimming"], answer: 0 },
-          { q: "What is the weather like in Đà Nẵng?", options: ["cold and foggy", "rainy and windy", "hot and sunny"], answer: 2 },
+          { q: "What is the weather like in Brighton?", options: ["cold and foggy", "rainy and windy", "hot and sunny"], answer: 2 },
         ],
       },
       {
@@ -54,10 +54,10 @@ export const A1_10: CourseUnit = {
         instruction: "Read the postcards again. Write TRUE or FALSE.",
         items: [
           { q: "Mia is on holiday in winter.", answer: "TRUE" },
-          { q: "It's raining in Sa Pa.", answer: "FALSE" },
+          { q: "It's raining in Snowdonia.", answer: "FALSE" },
           { q: "Mia is wearing a T-shirt.", answer: "FALSE" },
           { q: "Laura's sister is swimming in the sea.", answer: "TRUE" },
-          { q: "In Đà Nẵng, it's hotter in the evening.", answer: "FALSE" },
+          { q: "In Brighton, it's hotter in the evening.", answer: "FALSE" },
         ],
       },
       {
@@ -65,9 +65,9 @@ export const A1_10: CourseUnit = {
         title: "Complete the sentences",
         instruction: "Complete the sentences. Write ONE WORD OR A NUMBER from the text.",
         items: [
-          "In Sa Pa, it's only [[five|5]] degrees today.",
+          "In Snowdonia, it's only [[five|5]] degrees today.",
           "Mia is sitting in a small [[café|cafe]].",
-          "In Đà Nẵng, it's [[thirty-four|34]] degrees today.",
+          "In Brighton, it's [[twenty-eight|28]] degrees today.",
           "Laura is sitting under a big [[umbrella]].",
         ],
       },
@@ -76,7 +76,7 @@ export const A1_10: CourseUnit = {
 
   vocab: {
     items: [
-      ["season", "noun", "one of the four parts of the year: spring, summer, autumn and winter", "Spring is a beautiful season in Hà Nội."],
+      ["season", "noun", "one of the four parts of the year: spring, summer, autumn and winter", "Spring is a beautiful season in London."],
       ["winter", "noun", "the coldest season of the year", "We wear coats in winter."],
       ["summer", "noun", "the hottest season of the year", "In summer, we often go to the beach."],
       ["degree", "noun", "we measure how hot or cold it is in degrees (°C)", "It's twenty degrees today."],
@@ -94,7 +94,7 @@ export const A1_10: CourseUnit = {
         title: "Use the new words",
         instruction: "Complete each sentence with a word from the list above. Change the form if you need to.",
         items: [
-          "In [[winter]], it's cold in Hà Nội, so I wear a coat.",
+          "In [[winter]], it's cold in London, so I wear a coat.",
           "It's thirty-five [[degrees]] today. It's very hot!",
           "Take your [[umbrella]]. It's raining.",
           "I can't see the road. It's very [[foggy]].",
@@ -136,7 +136,7 @@ export const A1_10: CourseUnit = {
         instruction: "Write am, is or are.",
         items: [
           "I [[am]] wearing a coat.",
-          "It [[is]] raining in Hà Nội.",
+          "It [[is]] raining in London.",
           "My friends [[are]] playing football in the park.",
           "We [[are]] sitting in a café.",
           "Mum [[is]] cooking dinner.",
@@ -149,7 +149,7 @@ export const A1_10: CourseUnit = {
         items: [
           "Look! The children (swim) [[are swimming|'re swimming]] in the river.",
           "My dad (drive) [[is driving|'s driving]] to work.",
-          "I (read) [[am reading|'m reading]] a book about Đà Lạt.",
+          "I (read) [[am reading|'m reading]] a book about Harrogate.",
           "It (not / rain) [[isn't raining|is not raining|'s not raining]] now.",
           "They (sit) [[are sitting|'re sitting]] under a tree.",
         ],
@@ -160,7 +160,7 @@ export const A1_10: CourseUnit = {
         instruction: "Choose the correct answer.",
         items: [
           { q: "Look! It ___ outside.", options: ["is raining", "rains"], answer: 0 },
-          { q: "In Hà Nội, it ___ a lot in summer.", options: ["rains", "is raining"], answer: 0 },
+          { q: "In London, it ___ a lot in summer.", options: ["rains", "is raining"], answer: 0 },
           { q: "Be quiet! The baby ___.", options: ["sleeps", "is sleeping"], answer: 1 },
           { q: "My mum ___ tea every morning.", options: ["is drinking", "drinks"], answer: 1 },
         ],
@@ -183,19 +183,19 @@ export const A1_10: CourseUnit = {
     context: "You will hear a weather report on a morning radio show in November. The presenter talks to Jade, the weather reporter.",
     speakers: {
       Presenter: "radio presenter, man, British accent, clear and slow",
-      "Jade": "weather reporter, young woman, Vietnamese accent, cheerful",
+      "Jade": "weather reporter, young woman, cheerful",
     },
     script: [
       ["Presenter", "Good morning! It's eight o'clock on Monday morning, and here's Jade with the weather. Hi, Jade."],
-      ["Jade", "Hi, David. Well, it's November, and autumn is my favourite season! In Hà Nội, it's cool and dry this morning. It's twenty-two degrees."],
+      ["Jade", "Hi, David. Well, it's November, and autumn is my favourite season! In London, it's cool and dry this morning. It's twelve degrees."],
       ["Presenter", "Is it sunny?"],
-      ["Jade", "Yes, it is. The sun is shining, and lots of people are walking around Hoàn Kiếm Lake."],
-      ["Presenter", "Lovely. What about the mountains in the north?"],
-      ["Jade", "It's cold in Sa Pa. It's only twelve degrees, and it's foggy. So wear a jumper!"],
+      ["Jade", "Yes, it is. The sun is shining, and lots of people are walking around the Serpentine."],
+      ["Presenter", "Lovely. What about the mountains in Wales?"],
+      ["Jade", "It's cold in Snowdonia. It's only four degrees, and it's foggy. So wear a jumper!"],
       ["Presenter", "And in the south?"],
-      ["Jade", "In Hồ Chí Minh City, it's hot. It's thirty-one degrees. Right now, it isn't raining, but take an umbrella. It often rains in the afternoon."],
-      ["Presenter", "And what about the centre?"],
-      ["Jade", "It's windy in Huế today, and it's raining a lot. Be careful on the roads!"],
+      ["Jade", "In Cornwall, it's warm. It's sixteen degrees. Right now, it isn't raining, but take an umbrella. It often rains in the afternoon."],
+      ["Presenter", "And what about the north?"],
+      ["Jade", "It's windy in York today, and it's raining a lot. Be careful on the roads!"],
       ["Presenter", "Thanks, Jade."],
       ["Jade", "You're welcome. Have a good day, everyone!"],
     ],
@@ -206,8 +206,8 @@ export const A1_10: CourseUnit = {
         instruction: "Listen once. Choose the best answer.",
         items: [
           { q: "What is Jade's favourite season?", options: ["summer", "winter", "autumn"], answer: 2 },
-          { q: "What are people doing at Hoàn Kiếm Lake?", options: ["walking", "swimming", "running"], answer: 0 },
-          { q: "Where is it raining now?", options: ["in Hà Nội", "in Huế", "in Hồ Chí Minh City"], answer: 1 },
+          { q: "What are people doing at the Serpentine?", options: ["walking", "swimming", "running"], answer: 0 },
+          { q: "Where is it raining now?", options: ["in London", "in York", "in Cornwall"], answer: 1 },
         ],
       },
       {
@@ -216,11 +216,11 @@ export const A1_10: CourseUnit = {
         instruction: "Listen again. Complete the notes. Write ONE WORD OR A NUMBER for each answer.",
         items: [
           "Month: [[November]]",
-          "Hà Nội: cool and dry, [[22|twenty-two]] degrees",
-          "Sa Pa: cold and [[foggy]], 12 degrees",
-          "Hồ Chí Minh City: hot, [[31|thirty-one]] degrees",
-          "Hồ Chí Minh City: take an [[umbrella]]",
-          "Huế: [[windy]] and raining",
+          "London: cool and dry, [[12|twelve]] degrees",
+          "Snowdonia: cold and [[foggy]], 4 degrees",
+          "Cornwall: warm, [[16|sixteen]] degrees",
+          "Cornwall: take an [[umbrella]]",
+          "York: [[windy]] and raining",
         ],
       },
     ],
@@ -236,7 +236,7 @@ export const A1_10: CourseUnit = {
     drill: [
       "raining, shining, swimming",
       "I'm wearing a jumper.",
-      "It's raining in Huế.",
+      "It's raining in York.",
       "The sun is shining.",
       "She's swimming in the sea.",
       "They're walking on the sand.",
@@ -272,14 +272,14 @@ export const A1_10: CourseUnit = {
       points: ["when it is", "what the weather is like", "what you do in this season"],
       explain: "and say why you like it.",
     },
-    notes: ["favourite: autumn in Hà Nội", "September to November", "cool, dry, often sunny, about 25 degrees", "walk around the lake, eat cốm", "now: autumn, wearing a light jacket"],
+    notes: ["favourite: autumn in London", "September to November", "cool, dry, often sunny, about 15 degrees", "walk in the park, eat roasted chestnuts", "now: autumn, wearing a light jacket"],
     model: {
       band: "A1 model",
       text:
-        "My favourite season is autumn in Hà Nội. It's from September to November. In autumn, the weather is cool and dry, and it's often sunny. It's about twenty-five degrees. I like walking around the lake with my friends, and we eat cốm. It's a green rice snack. It's autumn now, and I'm wearing a light jacket today. I love autumn because it isn't too hot and it isn't too cold.",
+        "My favourite season is autumn in London. It's from September to November. In autumn, the weather is cool and dry, and it's often sunny. It's about fifteen degrees. I like walking in the park with my friends, and we eat roasted chestnuts. They're a hot autumn snack. It's autumn now, and I'm wearing a light jacket today. I love autumn because it isn't too hot and it isn't too cold.",
     },
     part3: [
-      "What is the weather like in Vietnam in summer?",
+      "What is the weather like in your country in summer?",
       "Do you like hot weather or cold weather? Why?",
       "What do people in your town do on rainy days?",
     ],
@@ -299,7 +299,7 @@ export const A1_10: CourseUnit = {
         label: "Writing · A holiday postcard",
         task: 2,
         prompt:
-          "You are on holiday in a place in Vietnam. Write a postcard to a friend. Say where you are, what the weather is like, and what you and your family are doing now.",
+          "You are on holiday in a place in Britain. Write a postcard to a friend. Say where you are, what the weather is like, and what you and your family are doing now.",
         target: "30–50 words",
         plan: [
           { role: "Hello", idea: "Start the postcard and say where you are", develop: ["Hi …!", "I'm in … with …"] },
@@ -308,7 +308,7 @@ export const A1_10: CourseUnit = {
           { role: "End", idea: "Sign off", develop: ["See you soon!", "your name"] },
         ],
         model:
-          "Hi Tony!\n\nI'm in Hội An with my family. It's July, and it's hot and sunny. It's thirty-three degrees! Right now, I'm sitting in a café near the river. My mum is buying lanterns, and my dad is taking photos.\n\nSee you soon!\nHannah",
+          "Hi Tony!\n\nI'm in Bath with my family. It's July, and it's hot and sunny. It's twenty-seven degrees! Right now, I'm sitting in a café near the river. My mum is buying postcards, and my dad is taking photos.\n\nSee you soon!\nHannah",
         trap: "Don't forget am / is / are: \"My dad is taking photos\", not \"My dad taking photos\". Months start with a capital letter: July, not july.",
       },
     ],
@@ -341,7 +341,7 @@ export const A1_10: CourseUnit = {
       items: [
         "Look! It's [[raining]]. Take an umbrella.",
         "My brother [[is]] playing football in the park now.",
-        "In [[winter]], it's very cold in Sa Pa.",
+        "In [[winter]], it's very cold in Snowdonia.",
         "We are [[sitting]] on the beach under a big umbrella.",
         "Spring, summer, autumn and winter are the four [[seasons]].",
         "I can't see the mountains. It's [[foggy]].",

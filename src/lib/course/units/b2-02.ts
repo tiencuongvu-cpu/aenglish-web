@@ -29,9 +29,9 @@ export const B2_02: CourseUnit = {
 
   reading: {
     title: "Two schools, one question",
-    lead: "An education researcher spent a year in two very different secondary schools in Hà Nội. What she found surprised her, and some parents too.",
+    lead: "An education researcher spent a year in two very different secondary schools in London. What she found surprised her, and some parents too.",
     paras: [
-      "Ask a group of parents what makes a good school and you will hear a long list: small classes, experienced teachers, modern buildings, high exam results. Ask them which of these matters most, however, and the conversation becomes far more difficult. Education researcher Dr Rachel Johnson decided to look for an answer in the most practical way possible. For one school year, she divided her time between two state secondary schools in the same district of Hà Nội, which she calls Hillside and Lakeside. The real names have been changed.",
+      "Ask a group of parents what makes a good school and you will hear a long list: small classes, experienced teachers, modern buildings, high exam results. Ask them which of these matters most, however, and the conversation becomes far more difficult. Education researcher Dr Rachel Johnson decided to look for an answer in the most practical way possible. For one school year, she divided her time between two state secondary schools in the same district of London, which she calls Hillside and Lakeside. The real names have been changed.",
       "On paper, the two schools could hardly be more different. Hillside is a large school with around 1,800 students and classes of up to 45. Its teaching is traditional: teachers explain, students take notes, and the timetable is organised around regular tests. Lakeside is much smaller, with about 600 students and an average of 28 in each class. Students there spend a third of their week on group projects, and teachers are expected to act more like coaches than lecturers. Hillside's buildings are old but well kept, while Lakeside moved into a new building with a science lab and a small theatre five years ago.",
       "Many parents assume that the smaller the class, the better the results. Dr Bennett's data suggest that the picture is more complicated. In the exams at the end of Year 9, Lakeside students scored only slightly higher than those at Hillside, by about two percent on average. In mathematics, Hillside students actually did a little better. 'Class size matters,' she says, 'but much less than people think. A skilled teacher with forty students can achieve more than an average teacher with twenty.'",
       "Where the two schools differed far more clearly was in how students felt about learning. In a questionnaire, 71% of Lakeside students said they enjoyed school, compared with 46% at Hillside. Lakeside students were also much more likely to say that they asked questions in class. Dr Bennett believes the reason is simple: the more chances students have to talk, the more confident they become. At Hillside, she observed lessons in which only three or four students spoke at all. 'It wasn't that the others had nothing to say,' she adds. 'They simply never had the chance.'",
@@ -113,7 +113,7 @@ export const B2_02: CourseUnit = {
 
   vocab: {
     items: [
-      ["state school", "noun", "a school that is paid for by the government", "Both my parents went to the same state school in Hải Phòng."],
+      ["state school", "noun", "a school that is paid for by the government", "Both my parents went to the same state school in Liverpool."],
       ["timetable", "noun", "a plan that shows the times of lessons or events", "We have three English lessons on our timetable this term."],
       ["lecturer", "noun", "a person who teaches at a university, often by talking to large groups", "The lecturer spoke for an hour without stopping."],
       ["coach", "noun", "a person who trains and guides others", "A good coach helps you find the answer yourself."],
@@ -135,7 +135,7 @@ export const B2_02: CourseUnit = {
         instruction: "Complete each sentence with a word or phrase from the list above. Change the form if you need to.",
         items: [
           "Maths and literature are [[compulsory]] for all students, but art is optional.",
-          "Many families in Hà Nội pay for [[private tutoring]] in the evenings.",
+          "Many families in London pay for [[private tutoring]] in the evenings.",
           "She's very [[motivated]]; she gets up at five every morning to study.",
           "The new [[curriculum]] has more science and less learning by heart.",
           "Students who can work [[independently]] usually find university easier.",
@@ -216,7 +216,7 @@ export const B2_02: CourseUnit = {
       "You will hear two university students, Hannah and Oliver, talking to their tutor, Dr Brooks, about a project that compares secondary education in two countries. They call them Country A and Country B (practice data).",
     speakers: {
       "Dr Brooks": "female, British, university tutor, friendly but precise",
-      "Hannah": "female, Vietnamese, university student, confident",
+      "Hannah": "female, university student, confident",
       Oliver: "male, Canadian, university student, relaxed",
     },
     script: [
@@ -243,7 +243,7 @@ export const B2_02: CourseUnit = {
       ["Dr Brooks", "Interesting. That might explain part of the difference in results, but you'd need more evidence to say so. Right. Now, the report. The deadline's the fourteenth of May, isn't it?"],
       ["Oliver", "No, it's the twenty-fourth, I think."],
       ["Dr Brooks", "Ah, yes, the twenty-fourth. And I'd like about three thousand words, with no more than six charts. Make sure every chart has a clear title."],
-      ["Hannah", "Should we include our own experience? I went to school in Vietnam, and Oliver went to school in Canada."],
+      ["Hannah", "Should we include our own experience? I went to school in England, and Oliver went to school in Canada."],
       ["Dr Brooks", "A short paragraph in the conclusion would be fine. But keep the main report on the data, and remember to say where every figure comes from."],
       ["Oliver", "Great. Thanks, Dr Brooks."],
     ],
@@ -288,7 +288,7 @@ export const B2_02: CourseUnit = {
       "Lakeside is SMALLER, but Hillside is BIGGER.",
       "I didn't say MATHS was harder. I said PHYSICS was.",
       "The results were SLIGHTLY better, not MUCH better.",
-      "HE went to school in Canada; SHE went to school in Vietnam.",
+      "HE went to school in Canada; SHE went to school in England.",
       "The STUDENTS chose the subjects, not the TEACHERS.",
     ],
     practice: [

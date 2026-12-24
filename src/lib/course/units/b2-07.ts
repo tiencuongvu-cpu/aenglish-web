@@ -29,9 +29,9 @@ export const B2_07: CourseUnit = {
 
   reading: {
     title: "The bowl that came home",
-    lead: "When a 300-year-old bowl disappeared from a small museum in Huế, police had very little to go on. The way the case ended surprised almost everyone.",
+    lead: "When a 300-year-old bowl disappeared from a small museum in York, police had very little to go on. The way the case ended surprised almost everyone.",
     paras: [
-      "On a wet Monday morning in March, Jade Taylor unlocked the doors of the small ceramics museum that her family has run in Huế for three generations, and noticed immediately that something was wrong. A glass case in the main room was empty. The most valuable object in the collection, a blue-and-white bowl made around 1720, had disappeared. Her first thought was that she must have forgotten to lock the case, but the key was still in her desk drawer, where she always kept it. There was no broken glass, there was no damage to the doors, and nothing else was missing.",
+      "On a wet Monday morning in March, Jade Taylor unlocked the doors of the small ceramics museum that her family has run in York for three generations, and noticed immediately that something was wrong. A glass case in the main room was empty. The most valuable object in the collection, a blue-and-white bowl made around 1720, had disappeared. Her first thought was that she must have forgotten to lock the case, but the key was still in her desk drawer, where she always kept it. There was no broken glass, there was no damage to the doors, and nothing else was missing.",
       "Police officers who examined the scene quickly ruled out several possibilities. \"The thief can't have broken in,\" Inspector Dylan Wilson told reporters that afternoon. \"All the locks were working and the alarm didn't go off. Whoever took the bowl must have had a key, or must have been inside the building when it closed.\" The museum's cameras offered only one clue. The camera in the main room had stopped recording at 6.15 on Sunday evening, which, the inspector said, \"can't have been a coincidence\".",
       "Over the following days, local newspapers and social media filled with theories. Some people suggested that a professional gang might have stolen the bowl to order for a foreign collector. Others thought it could have been an inside job. Ms Taylor herself refused to guess. \"Twelve people have keys to this building, and I trust every one of them,\" she said. \"Someone may have copied a key without our knowledge. I simply don't know.\"",
       "The answer came eleven days later, when a young man walked into the city's main police station carrying a cardboard box. Inside, wrapped carefully in a towel, was the bowl. The man, a 22-year-old student who had volunteered at the museum the previous summer, confessed that he had kept a key when his placement ended. He had planned to sell the bowl to pay off debts from a failed online business, but he had not been able to sleep since taking it. \"He must have realised that the bowl would be impossible to sell,\" Inspector Wilson said later. \"Every dealer in the country had seen its photo.\"",
@@ -173,7 +173,7 @@ export const B2_07: CourseUnit = {
         instruction: "Choose the modal that fits the evidence.",
         items: [
           { q: "The lights are off and nobody answers the door. They ___ out.", options: ["must be", "can't be", "must have"], answer: 0 },
-          { q: "He was in Đà Nẵng all weekend, so he ___ the money on Saturday in Hà Nội.", options: ["must have taken", "can't have taken", "might take"], answer: 1 },
+          { q: "He was in Brighton all weekend, so he ___ the money on Saturday in London.", options: ["must have taken", "can't have taken", "might take"], answer: 1 },
           { q: "I'm not sure where my phone is. I ___ it on the bus.", options: ["can't have left", "might have left", "must leave"], answer: 1 },
           { q: "Her eyes are red. She ___ been crying.", options: ["can't have", "must have", "mustn't have"], answer: 1 },
           { q: "The window isn't broken, so the thief ___ in that way.", options: ["can't have got", "must have got", "might get"], answer: 0 },
@@ -188,7 +188,7 @@ export const B2_07: CourseUnit = {
           "Max got 98% in the test. He (find) [[can't have found|couldn't have found]] it very difficult.",
           "Laura isn't answering her phone. She (be) [[might be|may be|could be]] in a meeting, but I'm not sure.",
           "The parcel arrived without a name. Your aunt (send) [[might have sent|may have sent|could have sent]] it; she sometimes forgets to write her name.",
-          "That can't be Mr Johnson. He (be) [[must be]] in Huế today; he told me he was going there.",
+          "That can't be Mr Johnson. He (be) [[must be]] in York today; he told me he was going there.",
         ],
       },
       {
@@ -218,11 +218,11 @@ export const B2_07: CourseUnit = {
     title: "Everyday Mysteries: the missing parcels",
     context: "You will hear part of a radio programme. The presenter, Kate, discusses a listener's problem with Mr Johnson, a retired police detective.",
     speakers: {
-      Kate: "female, Vietnamese, radio presenter, fluent English, lively",
-      "Mr Johnson": "male, Vietnamese, older man, retired police detective, calm and thoughtful",
+      Kate: "female, radio presenter, fluent English, lively",
+      "Mr Johnson": "male, older man, retired police detective, calm and thoughtful",
     },
     script: [
-      ["Kate", "Welcome back to Everyday Mysteries. With me again is retired detective Brian Johnson. Mr Johnson, today's puzzle comes from Lily, who lives in a twenty-storey apartment block in Cầu Giấy. Over the last six weeks, eleven parcels have disappeared from the lobby of her building."],
+      ["Kate", "Welcome back to Everyday Mysteries. With me again is retired detective Brian Johnson. Mr Johnson, today's puzzle comes from Lily, who lives in a twenty-storey apartment block in Camden. Over the last six weeks, eleven parcels have disappeared from the lobby of her building."],
       ["Mr Johnson", "Eleven. That's a lot. When exactly did they go missing?"],
       ["Kate", "Always on weekdays, and always between two and half past two in the afternoon. That's when the security guard takes his lunch break."],
       ["Mr Johnson", "Then whoever's taking them must know the guard's routine. It can't be a stranger walking in off the street. A stranger wouldn't know when the desk is empty."],
@@ -258,7 +258,7 @@ export const B2_07: CourseUnit = {
         title: "B2 First Listening Part 2: Sentence completion",
         instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "The building in Cầu Giấy has [[twenty|20]] storeys.",
+          "The building in Camden has [[twenty|20]] storeys.",
           "In six weeks, [[eleven|11]] parcels have gone missing.",
           "The parcels disappear while the security guard takes his lunch [[break]].",
           "The thief probably used the [[stairs]], not the lift.",

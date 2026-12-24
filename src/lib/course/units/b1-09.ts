@@ -29,11 +29,11 @@ export const B1_09: CourseUnit = {
 
   reading: {
     title: "The photo that fooled a city",
-    lead: "A strange photo spread across Vietnamese social media in a few hours. A group of school reporters in Hà Nội decided to find out the truth.",
+    lead: "A strange photo spread across British social media in a few hours. A group of school reporters in London decided to find out the truth.",
     paras: [
-      "On a Tuesday evening in March, a photo appeared on a popular social media page. It showed a huge fish, almost three metres long, next to a small boat on a lake. The headline said, \"Giant fish found in Hà Nội lake!\" The photo spread quickly. By the next morning, the post had more than 200,000 shares, and two online news sites had repeated the story without checking it.",
-      "At a secondary school in Cầu Giấy, the students of the school's media club were not so sure. The club publishes a news website every two weeks, and its members, who are aged between thirteen and fifteen, have learned to check facts before they publish anything. \"The fish looked too perfect,\" said Annie, fourteen, the club's editor. \"I told my team that we needed to find the original photo first.\"",
-      "The students used a reverse image search, a free tool that shows where else a picture has appeared online. Within twenty minutes, they found the same photo on a fishing website. It was seven years old, and it had been taken on a lake in another country. Someone had changed the background and added the name of the Hà Nội lake. The photo was a fake. \"We were surprised that it was so easy,\" Annie said. \"But we were more surprised that adults had believed it.\"",
+      "On a Tuesday evening in March, a photo appeared on a popular social media page. It showed a huge fish, almost three metres long, next to a small boat on a lake. The headline said, \"Giant fish found in London lake!\" The photo spread quickly. By the next morning, the post had more than 200,000 shares, and two online news sites had repeated the story without checking it.",
+      "At a secondary school in Camden, the students of the school's media club were not so sure. The club publishes a news website every two weeks, and its members, who are aged between thirteen and fifteen, have learned to check facts before they publish anything. \"The fish looked too perfect,\" said Annie, fourteen, the club's editor. \"I told my team that we needed to find the original photo first.\"",
+      "The students used a reverse image search, a free tool that shows where else a picture has appeared online. Within twenty minutes, they found the same photo on a fishing website. It was seven years old, and it had been taken on a lake in another country. Someone had changed the background and added the name of the London lake. The photo was a fake. \"We were surprised that it was so easy,\" Annie said. \"But we were more surprised that adults had believed it.\"",
       "Next, the team wrote to the two news sites. They asked one editor whether anyone had checked the photo before the story went online, and where the picture had come from. The editor replied that the site had been in a hurry. She said that she didn't know who had taken the photo, and she promised that they would correct the article the same day. The second site did not answer, but it removed the story the following week.",
       "The club's own report, under the headline \"No giant fish in our lake\", became the most-read article in its history. Ms Sutton said that she was proud of the students. She has been the club's teacher since it started. \"Some people think young people believe everything they see on their phones,\" she told us. \"These students have shown that the opposite can be true.\"",
       "So what advice do the young reporters have for readers? Annie said that the most important question was a simple one: where does this come from? \"If a story makes you very angry or very excited, stop for a moment,\" she said. \"Check who wrote it, look for the same news on other sites, and only share it when you're sure.\"",
@@ -208,20 +208,20 @@ export const B1_09: CourseUnit = {
 
   listening: {
     title: "City Radio: the morning news",
-    context: "You will hear a local radio news programme. The newsreader, Lily, talks to the reporter Dylan about a new bus service in Hà Nội.",
+    context: "You will hear a local radio news programme. The newsreader, Lily, talks to the reporter Dylan about a new bus service in London.",
     speakers: {
-      Lily: "female, Vietnamese accent, radio newsreader, clear and calm",
-      "Dylan": "male, Vietnamese accent, young reporter, lively",
+      Lily: "female, radio newsreader, clear and calm",
+      "Dylan": "male, young reporter, lively",
     },
     script: [
-      ["Lily", "Good morning. This is City Radio, and it's eight o'clock. Our top story this morning: from next month, buses will run through the night on three routes in Hà Nội. Our reporter Dylan was at the announcement yesterday. Dylan, what did they say?"],
+      ["Lily", "Good morning. This is City Radio, and it's eight o'clock. Our top story this morning: from next month, buses will run through the night on three routes in London. Our reporter Dylan was at the announcement yesterday. Dylan, what did they say?"],
       ["Dylan", "Morning, Lily. Well, the manager of the bus company, Mr Wallace, said that the night buses would start on the first of May. He told reporters that they'd run every thirty minutes, from eleven at night until five in the morning."],
       ["Lily", "And which areas will they cover?"],
       ["Dylan", "Three routes at first. One goes to the airport, one goes along the river, and the third one connects the two main hospitals. Mr Wallace said that hospital workers had asked for a night service for years."],
       ["Lily", "That makes sense. What about the price?"],
-      ["Dylan", "Erm, that was the first question from the audience. A student asked whether the tickets would cost more at night. Mr Wallace said no, it'd be the same price as a day ticket, eight thousand dong."],
+      ["Dylan", "Erm, that was the first question from the audience. A student asked whether the tickets would cost more at night. Mr Wallace said no, it'd be the same price as a day ticket, two pounds."],
       ["Lily", "Good news for students, then. Were people happy about the plan?"],
-      ["Dylan", "Mostly, yes. I spoke to a few people outside. One nurse, Mrs Tucker, told me she usually finished work at midnight, and she said a taxi home cost her nearly a hundred thousand dong. So she was really pleased. But a café owner asked me if the buses would be safe late at night."],
+      ["Dylan", "Mostly, yes. I spoke to a few people outside. One nurse, Mrs Tucker, told me she usually finished work at midnight, and she said a taxi home cost her nearly thirty pounds. So she was really pleased. But a café owner asked me if the buses would be safe late at night."],
       ["Lily", "And what did the company say about that?"],
       ["Dylan", "Mr Wallace said every bus would have cameras and a second member of staff on board. He also said they'd check the service after six months. If not enough people use it, they might stop it."],
       ["Lily", "So, use it or lose it! How can people find the timetable?"],
@@ -247,7 +247,7 @@ export const B1_09: CourseUnit = {
           "Night buses start: 1st [[May]]",
           "Buses run every [[30|thirty]] minutes",
           "One route connects the two main [[hospitals]]",
-          "Ticket price: [[8,000|eight thousand|8000]] dong",
+          "Ticket price: £[[2|two]]",
           "On every bus: cameras and a second member of [[staff]]",
           "Timetable: on the company's [[app]]",
         ],
@@ -300,11 +300,11 @@ export const B1_09: CourseUnit = {
       points: ["what the story was about", "where you heard or read it", "what people said about it"],
       explain: "and explain why you remember this story.",
     },
-    notes: ["news website, then TV news", "students in Thanh Hóa: robot", "robot picks up rubbish from rivers", "teacher said: six months, old phone parts", "remember: good news, useful idea"],
+    notes: ["news website, then TV news", "students in Nottingham: robot", "robot picks up rubbish from rivers", "teacher said: six months, old phone parts", "remember: good news, useful idea"],
     model: {
       band: "around Band 6",
       text:
-        "I'd like to talk about a story I read about two weeks ago on a news website. Later, I also saw it on the evening news with my parents.\n\nThe story was about a group of students from a secondary school in Thanh Hóa. They built a small robot that can collect rubbish from rivers. It moves on the water and picks up plastic bottles and bags, so people don't need to go into the dirty water.\n\nIn the TV report, the students' teacher said that the project had taken six months. She said that they had used old phone parts, so the robot was very cheap. A reporter asked one boy if he was nervous, and he said he was a bit scared but very proud.\n\nI remember this story because it was good news for a change. Usually the news is about accidents or bad weather. It showed me that young people can have really useful ideas, and I hope more schools try something like this.",
+        "I'd like to talk about a story I read about two weeks ago on a news website. Later, I also saw it on the evening news with my parents.\n\nThe story was about a group of students from a secondary school in Nottingham. They built a small robot that can collect rubbish from rivers. It moves on the water and picks up plastic bottles and bags, so people don't need to go into the dirty water.\n\nIn the TV report, the students' teacher said that the project had taken six months. She said that they had used old phone parts, so the robot was very cheap. A reporter asked one boy if he was nervous, and he said he was a bit scared but very proud.\n\nI remember this story because it was good news for a change. Usually the news is about accidents or bad weather. It showed me that young people can have really useful ideas, and I hope more schools try something like this.",
     },
     part3: [
       "Why do many young people prefer to get their news from social media?",

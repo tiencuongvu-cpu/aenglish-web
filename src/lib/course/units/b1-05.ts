@@ -29,13 +29,13 @@ export const B1_05: CourseUnit = {
 
   reading: {
     title: "What's next? Three young people and their plans",
-    lead: "Choosing a career is one of the biggest decisions in life. We spoke to three young people in Vietnam about their plans, and asked a careers adviser what work will look like in the future.",
+    lead: "Choosing a career is one of the biggest decisions in life. We spoke to three young people in Britain about their plans, and asked a careers adviser what work will look like in the future.",
     paras: [
-      "Twenty years ago, many young Vietnamese people chose a job for life. They studied one subject, found a job in a big company or a government office, and stayed there until they retired. Today, the picture is very different. Young people change jobs more often, many of them work for themselves, and some jobs that are popular now did not exist when their parents were at school.",
-      "Annie Smith, 21, is in her final year of a computer science degree in Đà Nẵng. She has already decided what she is going to do next. \"I'm going to apply for jobs in software testing,\" she says. \"It's a good career path, and companies always need people who can find problems before customers do.\" She has a job interview with a technology company next Tuesday. \"I'm meeting the manager at ten o'clock. I'm nervous, but I've prepared a lot.\"",
-      "Greg Taylor, 19, chose a different path. He didn't go to university. He left school at eighteen and is now training to be a chef in a hotel kitchen in Hội An. The hours are long and the pay is low, but he is gaining experience every day. \"In five years, I'm going to open my own small restaurant,\" he says. \"I've already got a name for it. I won't tell you what it is, though. It's a secret!\"",
+      "Twenty years ago, many young British people chose a job for life. They studied one subject, found a job in a big company or a government office, and stayed there until they retired. Today, the picture is very different. Young people change jobs more often, many of them work for themselves, and some jobs that are popular now did not exist when their parents were at school.",
+      "Annie Smith, 21, is in her final year of a computer science degree in Brighton. She has already decided what she is going to do next. \"I'm going to apply for jobs in software testing,\" she says. \"It's a good career path, and companies always need people who can find problems before customers do.\" She has a job interview with a technology company next Tuesday. \"I'm meeting the manager at ten o'clock. I'm nervous, but I've prepared a lot.\"",
+      "Greg Taylor, 19, chose a different path. He didn't go to university. He left school at eighteen and is now training to be a chef in a hotel kitchen in Bath. The hours are long and the pay is low, but he is gaining experience every day. \"In five years, I'm going to open my own small restaurant,\" he says. \"I've already got a name for it. I won't tell you what it is, though. It's a secret!\"",
       "For Laura Johnson, 23, the next step is abroad. Laura is a nurse, and she is moving to Japan next month to work in a hospital in Osaka. She has studied Japanese for two years, and her flight is already booked. \"My salary will be much higher there, and I'll learn a lot about new equipment,\" she explains. \"But I'm definitely coming back one day. I want to use my skills here, at home.\"",
-      "So what will work look like in the future? Careers adviser Mr Robert Lee, who has worked with students in Hà Nội for ten years, believes that some things will change quickly. \"Computers and robots will do more of the repetitive jobs,\" he says. \"But they won't replace people who can solve problems, work in a team and communicate well. Those skills will be more important than ever.\"",
+      "So what will work look like in the future? Careers adviser Mr Robert Lee, who has worked with students in London for ten years, believes that some things will change quickly. \"Computers and robots will do more of the repetitive jobs,\" he says. \"But they won't replace people who can solve problems, work in a team and communicate well. Those skills will be more important than ever.\"",
       "His advice to students is simple: keep learning. \"Most people will probably have several different jobs in their working lives,\" he says. \"So don't worry if you don't know your perfect job yet. Choose something you enjoy, learn as much as you can, and be ready to change.\"",
     ],
     words: 0,
@@ -56,7 +56,7 @@ export const B1_05: CourseUnit = {
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
-          { q: "Annie is studying in Đà Nẵng.", answer: "TRUE" },
+          { q: "Annie is studying in Brighton.", answer: "TRUE" },
           { q: "Greg went to university before he started training as a chef.", answer: "FALSE" },
           { q: "Greg has already chosen a name for his restaurant.", answer: "TRUE" },
           { q: "Laura's hospital is the largest hospital in Osaka.", answer: "NOT GIVEN" },
@@ -87,9 +87,9 @@ export const B1_05: CourseUnit = {
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Annie is going to apply for jobs in [[software testing]].",
-          "Greg is training to be a chef in a [[hotel kitchen]] in Hội An.",
+          "Greg is training to be a chef in a [[hotel kitchen]] in Bath.",
           "Laura has studied Japanese for [[two years|2 years]].",
-          "Mr Lee has worked with students in Hà Nội for [[ten years|10 years]].",
+          "Mr Lee has worked with students in London for [[ten years|10 years]].",
           "Mr Lee thinks computers and robots will do more of the [[repetitive]] jobs.",
         ],
       },
@@ -104,7 +104,7 @@ export const B1_05: CourseUnit = {
       ["gain experience", "phrase", "learn skills by doing something in real life", "She worked in a café to gain experience before she opened her own."],
       ["salary", "noun", "the money you get every month for your job", "Her salary went up after her first year."],
       ["work for yourself", "phrase", "have your own business; not have a boss", "My uncle works for himself as a photographer."],
-      ["abroad", "adv", "in or to another country", "Many Vietnamese students study abroad every year."],
+      ["abroad", "adv", "in or to another country", "Many British students study abroad every year."],
       ["repetitive", "adj", "doing the same thing again and again", "Packing boxes all day is very repetitive."],
       ["replace", "verb", "take the place of someone or something", "Online shopping is replacing many small shops."],
       ["communicate", "verb", "share information or ideas with other people", "A good manager communicates clearly with the team."],
@@ -160,7 +160,7 @@ export const B1_05: CourseUnit = {
         instruction: "Choose the best answer.",
         items: [
           { q: "A: The phone's ringing. B: Don't worry, I ___ get it.", options: ["'ll", "'m going to"], answer: 0 },
-          { q: "I've booked the tickets. We ___ to Đà Lạt on Friday morning.", options: ["will fly", "are flying"], answer: 1 },
+          { q: "I've booked the tickets. We ___ to Harrogate on Friday morning.", options: ["will fly", "are flying"], answer: 1 },
           { q: "My sister has decided. She ___ study medicine.", options: ["is going to", "will to"], answer: 0 },
           { q: "In the future, I think more people ___ from home.", options: ["are working", "will work"], answer: 1 },
           { q: "Look at that dark sky! It ___ rain.", options: ["is going to", "rains"], answer: 0 },
@@ -197,10 +197,10 @@ export const B1_05: CourseUnit = {
     context: "You will hear a talk at a careers fair. Helen Clarke, a training manager for a hotel group, talks about jobs for young people. A student asks some questions.",
     speakers: {
       "Ms Clarke": "female, British, hotel training manager, clear and friendly",
-      Student: "male, Vietnamese, university student, polite",
+      Student: "male, university student, polite",
     },
     script: [
-      ["Ms Clarke", "Good afternoon, everyone, and thanks for coming to our stand. My name's Helen Clarke, and I'm the training manager at Lotus Bay Hotels. We've got four hotels in Vietnam at the moment, and we're opening a fifth one in Quy Nhơn next year. So we're going to need a lot of new staff!"],
+      ["Ms Clarke", "Good afternoon, everyone, and thanks for coming to our stand. My name's Helen Clarke, and I'm the training manager at Seaview Hotels. We've got four hotels in England at the moment, and we're opening a fifth one in Whitby next year. So we're going to need a lot of new staff!"],
       ["Ms Clarke", "Today I'd like to tell you about our trainee programme. It lasts eighteen months, and you'll work in three different departments: the front desk, the kitchen and events. That way, you'll find out what you really enjoy."],
       ["Ms Clarke", "Now, what are we looking for? You don't need a degree in hotel management. Honestly, we care more about people. We want trainees who are friendly, who can work in a team and who stay calm under pressure. And of course, you'll need good English, because most of our guests are international."],
       ["Student", "Excuse me, sorry. Is the programme paid?"],
@@ -227,7 +227,7 @@ export const B1_05: CourseUnit = {
         title: "IELTS Listening: Note completion",
         instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
-          "New hotel next year: in [[Quy Nhơn|Quy Nhon]]",
+          "New hotel next year: in [[Whitby]]",
           "Trainee programme: lasts [[18|eighteen]] months",
           "Three departments: front desk, kitchen and [[events]]",
           "Trainees get a monthly salary and free [[meals]]",
@@ -288,7 +288,7 @@ export const B1_05: CourseUnit = {
     model: {
       band: "around Band 6",
       text:
-        "I'd like to talk about the job I want to do in the future, which is being an architect. An architect designs buildings, like houses, offices and schools.\n\nAt the moment I'm in my second year at university, and I'm studying architecture. I've already made a plan. Next summer, I'm going to do an internship at a small design company in Hà Nội. Actually, I'm meeting the manager next week to talk about it. I'm also going to learn some 3D design software, because almost every company uses it now.\n\nI think I'll need a lot of different skills. Of course, I need to be good at drawing and maths. But I'll also have to work in a team and listen carefully to clients, because they always have their own ideas.\n\nThe main reason I want this job is that I've loved buildings since I was a child. My grandparents live in a village in Thanh Hoá, and the school there is very old. One day, I'd like to design better schools for children in the countryside.",
+        "I'd like to talk about the job I want to do in the future, which is being an architect. An architect designs buildings, like houses, offices and schools.\n\nAt the moment I'm in my second year at university, and I'm studying architecture. I've already made a plan. Next summer, I'm going to do an internship at a small design company in London. Actually, I'm meeting the manager next week to talk about it. I'm also going to learn some 3D design software, because almost every company uses it now.\n\nI think I'll need a lot of different skills. Of course, I need to be good at drawing and maths. But I'll also have to work in a team and listen carefully to clients, because they always have their own ideas.\n\nThe main reason I want this job is that I've loved buildings since I was a child. My grandparents live in a village in Nottingham, and the school there is very old. One day, I'd like to design better schools for children in the countryside.",
     },
     part3: [
       "What do young people think about when they choose a career?",
@@ -311,7 +311,7 @@ export const B1_05: CourseUnit = {
         label: "Writing 1 · Email comparing two jobs",
         task: 2,
         prompt:
-          "You have been offered two summer jobs: one at a beach hotel in Đà Nẵng and one at an English centre in your home town. Write an email to your friend Jack. In your email, describe the two jobs, say which one you are going to choose and why, and tell him your plans for the summer.",
+          "You have been offered two summer jobs: one at a beach hotel in Brighton and one at an English centre in your home town. Write an email to your friend Jack. In your email, describe the two jobs, say which one you are going to choose and why, and tell him your plans for the summer.",
         target: "100–150 words",
         plan: [
           { role: "Opening", idea: "Your news", develop: ["I've got some exciting news."] },
@@ -320,14 +320,14 @@ export const B1_05: CourseUnit = {
           { role: "Close", idea: "Invite Jack; sign off", develop: ["Why don't you come and visit?", "Best,"] },
         ],
         model:
-          "Hi Jack,\n\nI've got some exciting news. I've had two offers of summer jobs, and I have to decide by Friday!\n\nThe first one is at a beach hotel in Đà Nẵng. I'd work at the front desk, so I'd practise my English every day, and the salary is quite good. However, the hours are long, and I'd have to live away from home.\n\nThe second job is at an English centre in my home town. I'd help the teachers with children's classes. The pay is lower, but I could live with my family.\n\nIn the end, I'm going to choose the hotel. I want to work in tourism after university, so it'll be great experience. I'm starting on 1st July, and I'm flying to Đà Nẵng the day before.\n\nWhy don't you come and visit?\n\nBest,\nZoe",
+          "Hi Jack,\n\nI've got some exciting news. I've had two offers of summer jobs, and I have to decide by Friday!\n\nThe first one is at a beach hotel in Brighton. I'd work at the front desk, so I'd practise my English every day, and the salary is quite good. However, the hours are long, and I'd have to live away from home.\n\nThe second job is at an English centre in my home town. I'd help the teachers with children's classes. The pay is lower, but I could live with my family.\n\nIn the end, I'm going to choose the hotel. I want to work in tourism after university, so it'll be great experience. I'm starting on 1st July, and I'm flying to Brighton the day before.\n\nWhy don't you come and visit?\n\nBest,\nZoe",
         trap: "Use going to for a decision you have already made (I'm going to choose the hotel) and the present continuous for something booked (I'm flying on 30th June). Do not write \"I will start on 1st July\" for a fixed arrangement.",
       },
       {
         label: "Writing 2 · IELTS Task 1 (short version): bar chart",
         task: 1,
         prompt:
-          "The bar chart shows what final-year students at a university in Hà Nội planned to do after graduation, in 2015 and 2025 (practice data; the table gives the figures shown in the chart). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "The bar chart shows what final-year students at a university in London planned to do after graduation, in 2015 and 2025 (practice data; the table gives the figures shown in the chart). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
         table: {
           caption: "Plans after graduation, final-year students (% of students)",
           head: ["Plan", "2015", "2025"],
@@ -348,7 +348,7 @@ export const B1_05: CourseUnit = {
           { role: "Body 2", idea: "What rose", develop: ["work for themselves 5 → 20", "small company 20 → 25, abroad 10 → 12"] },
         ],
         model:
-          "The bar chart shows what final-year students at a university in Hà Nội planned to do after graduation in 2015 and 2025.\n\nOverall, working for a large company was the most popular plan in both years, but it became much less popular. The biggest increase was in the number of students who wanted to work for themselves.\n\nIn 2015, 45% of students planned to join a large company, but this figure fell to 30% in 2025. Further study also became less popular, dropping from 15% to 10%, and the share of students who had not decided fell slightly, from 5% to 3%.\n\nBy contrast, the percentage of students who wanted to work for themselves rose sharply, from only 5% to 20%. Small companies became a little more popular, rising from 20% to 25%, and working abroad went up slightly, from 10% to 12%.",
+          "The bar chart shows what final-year students at a university in London planned to do after graduation in 2015 and 2025.\n\nOverall, working for a large company was the most popular plan in both years, but it became much less popular. The biggest increase was in the number of students who wanted to work for themselves.\n\nIn 2015, 45% of students planned to join a large company, but this figure fell to 30% in 2025. Further study also became less popular, dropping from 15% to 10%, and the share of students who had not decided fell slightly, from 5% to 3%.\n\nBy contrast, the percentage of students who wanted to work for themselves rose sharply, from only 5% to 20%. Small companies became a little more popular, rising from 20% to 25%, and working abroad went up slightly, from 10% to 12%.",
         trap: "The chart is about 2015 and 2025, which are finished times, so use the past simple (fell, rose, planned). Do not use will or going to to describe the data: \"students will work for themselves\" changes the meaning.",
       },
     ],

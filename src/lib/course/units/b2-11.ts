@@ -29,14 +29,14 @@ export const B2_11: CourseUnit = {
 
   reading: {
     title: "Three generations, one roof",
-    lead: "In a narrow house in Hải Phòng, a grandmother, her son's family and two teenagers share their lives. What happens when the generations live together, and when they don't?",
+    lead: "In a narrow house in Liverpool, a grandmother, her son's family and two teenagers share their lives. What happens when the generations live together, and when they don't?",
     paras: [
-      "Every morning at half past five, 78-year-old Mrs Laura Parker climbs the stairs to the roof of her family's narrow house in Hải Phòng to water her vegetables. By the time she comes down, her son has left for work and her two grandchildren are eating the breakfast she made the night before. \"I remember carrying water from the well for my own grandmother, because there were no taps in our village then,\" she says. \"Now the water comes out of a tap, but the job is the same: you look after the people you live with.\"",
-      "For centuries, households like hers were normal in Vietnam. Three generations shared one roof, grandparents helped to raise the youngest children while the parents worked, and the old were cared for by the young in return. Researchers say that this pattern is slowly changing. As more young adults move to big cities for work, and as new homes get smaller, fewer older people live with their children, and a growing number live alone or only with a husband or wife.",
+      "Every morning at half past five, 78-year-old Mrs Laura Parker climbs the stairs to the roof of her family's narrow house in Liverpool to water her vegetables. By the time she comes down, her son has left for work and her two grandchildren are eating the breakfast she made the night before. \"I remember carrying water from the well for my own grandmother, because there were no taps in our village then,\" she says. \"Now the water comes out of a tap, but the job is the same: you look after the people you live with.\"",
+      "For centuries, households like hers were common in many parts of the world, including the north of England. Three generations shared one roof, grandparents helped to raise the youngest children while the parents worked, and the old were cared for by the young in return. Researchers say that this pattern is slowly changing. As more young adults move to big cities for work, and as new homes get smaller, fewer older people live with their children, and a growing number live alone or only with a husband or wife.",
       "Dr Rachel Edwards, a sociologist who studies family life, warns against seeing this simply as a loss. \"Many older people tell me they prefer living independently, as long as their children are nearby,\" she explains. \"What they regret losing is not the shared house but the shared time.\" In her interviews, she found that grandparents who saw their grandchildren at least once a week felt less lonely, whether or not they lived under the same roof. Those who saw them less often were far more likely to describe their days as long and empty.",
       "Living together brings its own pressures. Mrs Parker's daughter-in-law, Jane, admits that the first year was hard. \"We disagreed about everything: how much to feed the children, when to stop giving them sweets, whether they should sleep with the light on. At first I tried to change her habits, and that only made things worse.\" Slowly, they found a way of living together. \"She remembers to ask me now before she buys the children anything, and I've stopped worrying about small things. These days we hardly argue at all.\"",
       "Ageing also changes what grandparents can do. Mrs Parker's knees are not what they were, and last year she forgot to take her blood-pressure tablets for several days in a row, which led to a short stay in hospital. Since then, her granddaughter Mia, who is fifteen, has set up reminders on her phone. \"At first I meant to do it just for a week,\" Mia says, \"but now it's part of my routine. It means checking her tablets every evening, but I honestly don't mind.\"",
-      "Outside the home, some communities are trying to bring the generations back together. In one district of Hà Nội, a public library runs a weekly session in which retired teachers help primary-school children with their reading, and in return the children show them how to make video calls and send voice messages. The librarian who started the scheme says that she tried putting up posters first, but hardly anyone came. \"Then I tried asking the children to invite their own grandparents, and within a month we had a waiting list.\"",
+      "Outside the home, some communities are trying to bring the generations back together. In one district of London, a public library runs a weekly session in which retired teachers help primary-school children with their reading, and in return the children show them how to make video calls and send voice messages. The librarian who started the scheme says that she tried putting up posters first, but hardly anyone came. \"Then I tried asking the children to invite their own grandparents, and within a month we had a waiting list.\"",
       "Dr Bennett believes that projects like this matter more than they seem. \"Children who spend time with older people tend to be more patient and less afraid of getting old,\" she says. \"And older people who go on learning new things stay sharper for longer.\" For Mrs Laura, the lesson is simpler. \"I'll never forget holding my first grandchild,\" she says, smiling. \"I didn't know then that one day she would teach me to use a smartphone.\"",
     ],
     words: 0,
@@ -91,7 +91,7 @@ export const B2_11: CourseUnit = {
         title: "Reading skills: Summary completion",
         instruction: "Complete the summary of paragraph F. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
-          "A library in Hà Nội holds a [[weekly]] session for two generations.",
+          "A library in London holds a [[weekly]] session for two generations.",
           "In the session, [[retired teachers]] help young children with their reading.",
           "The children teach the older people to make video calls and send [[voice messages]].",
           "Posters did not work, but when children invited their grandparents, the scheme soon had a [[waiting list]].",
@@ -102,9 +102,9 @@ export const B2_11: CourseUnit = {
 
   vocab: {
     items: [
-      ["household", "noun", "all the people who live together in one home", "In our household, everyone helps with the cooking at Tết."],
+      ["household", "noun", "all the people who live together in one home", "In our household, everyone helps with the cooking at Christmas."],
       ["generation", "noun", "all the people in a family or society born at about the same time", "My grandparents' generation grew up without television."],
-      ["raise", "verb", "to look after a child until they are an adult", "She was raised by her aunt in a small village near Huế."],
+      ["raise", "verb", "to look after a child until they are an adult", "She was raised by her aunt in a small village near York."],
       ["look after", "phrasal verb", "to take care of someone or something", "Could you look after my cat while I'm away?"],
       ["independently", "adv", "without needing help or control from other people", "At eighty-five, my grandfather still lives independently."],
       ["regret", "verb", "to feel sorry about something you did or did not do", "I regret not asking my grandmother more about her childhood."],
@@ -172,7 +172,7 @@ export const B2_11: CourseUnit = {
           { q: "I'll never forget ___ the sea for the first time.", options: ["seeing", "to see"], answer: 0 },
           { q: "We stopped ___ some fruit on the way to the hospital.", options: ["buying", "to buy"], answer: 1 },
           { q: "If the baby won't sleep, try ___ her a song.", options: ["singing", "to sing"], answer: 0 },
-          { q: "Moving to Đà Nẵng would mean ___ our friends behind.", options: ["to leave", "leaving"], answer: 1 },
+          { q: "Moving to Brighton would mean ___ our friends behind.", options: ["to leave", "leaving"], answer: 1 },
           { q: "My uncle went on ___ for the same company until he retired.", options: ["working", "to work"], answer: 0 },
         ],
       },
@@ -207,8 +207,8 @@ export const B2_11: CourseUnit = {
       "You will hear an IELTS teacher, Ms Harper, with two students, Harry and Sarah. Harry practises a Part 2 long turn, and Ms Harper gives advice on fluency.",
     speakers: {
       "Ms Harper": "female, British, experienced IELTS teacher, warm and direct",
-      Harry: "male, Vietnamese, student, nervous at first",
-      "Sarah": "female, Vietnamese, student, curious",
+      Harry: "male, student, nervous at first",
+      "Sarah": "female, student, curious",
     },
     script: [
       ["Ms Harper", "Right, Harry, you've had your minute to prepare. The topic is \"Describe an older person you admire.\" Off you go."],
@@ -224,7 +224,7 @@ export const B2_11: CourseUnit = {
       ["Ms Harper", "Keep going until the examiner stops you, and that'll be at two minutes. If you run out of ideas, add an example or a short story. Stories are great for fluency, because you already know the order of events."],
       ["Harry", "OK. Can I try again?"],
       ["Ms Harper", "Go ahead."],
-      ["Harry", "Well, I'd like to talk about my grandfather, who's eighty-one now. He taught geography for nearly forty years in a village school in Thái Bình. What I admire most is his patience. When I was little, he'd spend hours answering my questions, and he never once got annoyed. He's quite elderly now and he can't walk very far, but he still reads the newspaper every morning, and he loves passing on stories about the old days. Actually, I remember sitting with him in the yard one summer while he told me about his own childhood, and I think that's when I started to love history."],
+      ["Harry", "Well, I'd like to talk about my grandfather, who's eighty-one now. He taught geography for nearly forty years in a village school in Norfolk. What I admire most is his patience. When I was little, he'd spend hours answering my questions, and he never once got annoyed. He's quite elderly now and he can't walk very far, but he still reads the newspaper every morning, and he loves passing on stories about the old days. Actually, I remember sitting with him in the yard one summer while he told me about his own childhood, and I think that's when I started to love history."],
       ["Ms Harper", "Much better! You didn't stop once, and that story at the end was lovely. One thing for next time: try to slow down a little at the start. Nerves make people rush."],
       ["Harry", "Thanks. That felt much easier."],
     ],
@@ -412,7 +412,7 @@ export const B2_11: CourseUnit = {
       items: [
         "I'll never forget [[meeting|seeing|holding]] my baby cousin for the first time.",
         "Please remember [[to buy]] some medicine for Grandma on your way home.",
-        "My grandparents [[raised]] me while my parents worked in Hà Nội.",
+        "My grandparents [[raised]] me while my parents worked in London.",
         "Since he [[retired]], my grandfather has gone on learning English online.",
         "If you can't sleep, try [[drinking]] a glass of warm milk.",
         "Many older people prefer to live [[independently]], as long as their family is nearby.",

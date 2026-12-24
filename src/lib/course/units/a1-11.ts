@@ -29,11 +29,11 @@ export const A1_11: CourseUnit = {
 
   reading: {
     title: "Oscar's diary",
-    lead: "Oscar is fourteen and lives in Hải Phòng. Every Sunday evening, he writes in his diary in English.",
+    lead: "Oscar is fourteen and lives in Liverpool. Every Sunday evening, he writes in his diary in English.",
     paras: [
       "Sunday, 9 p.m. What a busy weekend! On Saturday morning, I was tired, so I stayed in bed until ten o'clock. Then I helped my mum in the kitchen. We cooked fish and rice for lunch.",
       "In the afternoon, it rained, so my sister and I were at home. We watched a film about animals, and then we played chess. I wasn't very good!",
-      "On Sunday, the weather was sunny. In the morning, my friend Adam and I cycled to the park and played football. After that, we were really hungry, so we walked to a bánh mì shop.",
+      "On Sunday, the weather was sunny. In the morning, my friend Adam and I cycled to the park and played football. After that, we were really hungry, so we walked to a sandwich shop.",
       "In the evening, my grandparents visited us. We talked and laughed for a long time. Now I'm in bed. I'm tired, but it was a great weekend!",
     ],
     words: 0,
@@ -83,7 +83,7 @@ export const A1_11: CourseUnit = {
       ["chess", "noun", "a game for two people on a board with black and white squares", "My grandpa teaches me chess."],
       ["cycle", "verb", "ride a bicycle", "I cycle to school every day."],
       ["hungry", "adj", "wanting food", "I'm hungry. What's for dinner?"],
-      ["visit", "verb", "go to see a person or a place", "We visit our aunt in Huế every summer."],
+      ["visit", "verb", "go to see a person or a place", "We visit our aunt in York every summer."],
       ["laugh", "verb", "make a happy sound when something is funny", "My little sister always laughs at my jokes."],
       ["yesterday", "adv", "the day before today", "It was cold yesterday."],
       ["ago", "adv", "before now", "I started this school two years ago."],
@@ -100,7 +100,7 @@ export const A1_11: CourseUnit = {
           "We [[watched]] a film at the cinema last weekend.",
           "It was sunny, so I [[cycled]] to school.",
           "The film was very funny, and everyone [[laughed]].",
-          "Last summer, we [[visited]] our grandparents in Nam Định.",
+          "Last summer, we [[visited]] our grandparents in Leicester.",
         ],
       },
     ],
@@ -120,7 +120,7 @@ export const A1_11: CourseUnit = {
       head: ["Past time phrases", "Examples"],
       rows: [
         ["yesterday", "Yesterday I cooked dinner."],
-        ["last + weekend / night / Saturday / year", "Last weekend we visited Huế."],
+        ["last + weekend / night / Saturday / year", "Last weekend we visited York."],
         ["two days ago, a week ago", "I played football three days ago."],
         ["on Saturday, in 2024", "On Sunday, the weather was sunny."],
       ],
@@ -137,7 +137,7 @@ export const A1_11: CourseUnit = {
         title: "A. was or were?",
         instruction: "Choose the correct answer.",
         items: [
-          { q: "My parents ___ in Đà Lạt last week.", options: ["was", "were"], answer: 1 },
+          { q: "My parents ___ in Harrogate last week.", options: ["was", "were"], answer: 1 },
           { q: "It ___ very hot yesterday.", options: ["was", "were"], answer: 0 },
           { q: "___ you at school on Monday?", options: ["Were", "Was"], answer: 0 },
           { q: "The shops ___ busy last Saturday.", options: ["was", "were"], answer: 1 },
@@ -181,24 +181,24 @@ export const A1_11: CourseUnit = {
 
   listening: {
     title: "How was your weekend?",
-    context: "You will hear two classmates, Mia and Tom, talking on Monday morning at school in Hà Nội.",
+    context: "You will hear two classmates, Mia and Tom, talking on Monday morning at school in London.",
     speakers: {
       Tom: "student, teenage boy, British accent, friendly",
-      Mia: "student, teenage girl, Vietnamese accent, cheerful",
+      Mia: "student, teenage girl, cheerful",
     },
     script: [
       ["Tom", "Hi, Mia! How was your weekend?"],
-      ["Mia", "Hi, Tom! It was great, thanks. On Saturday, I visited my aunt in Bắc Ninh. She moved there two years ago."],
+      ["Mia", "Hi, Tom! It was great, thanks. On Saturday, I visited my aunt in Coventry. She moved there two years ago."],
       ["Tom", "Oh, nice. Was it far?"],
       ["Mia", "No, it wasn't. It was about one hour by bus. My aunt cooked a big lunch, and we talked all afternoon. How about you?"],
       ["Tom", "Well, on Saturday I stayed at home. I was ill."],
       ["Mia", "Oh no! Are you OK now?"],
       ["Tom", "Yes, I'm fine now. On Sunday, I played basketball with my cousins. We played for three hours!"],
       ["Mia", "Wow! Were you tired?"],
-      ["Tom", "Yes, very! And yesterday evening, I watched a cooking show, and I tried to make phở."],
+      ["Tom", "Yes, very! And yesterday evening, I watched a cooking show, and I tried to make lasagne."],
       ["Mia", "Really? Was it good?"],
       ["Tom", "No, it wasn't! It was terrible. My mum laughed a lot."],
-      ["Mia", "Ha! My grandma's phở is the best. Come to my house next Sunday, and she can help you."],
+      ["Mia", "Ha! My grandma's lasagne is the best. Come to my house next Sunday, and she can help you."],
       ["Tom", "Thanks, Mia! I'd love that."],
     ],
     tasks: [
@@ -207,9 +207,9 @@ export const A1_11: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Where does Mia's aunt live?", options: ["in Hà Nội", "in Bắc Ninh", "in Hải Phòng"], answer: 1 },
+          { q: "Where does Mia's aunt live?", options: ["in London", "in Coventry", "in Liverpool"], answer: 1 },
           { q: "Why was Tom at home on Saturday?", options: ["He was ill.", "It rained.", "He was busy."], answer: 0 },
-          { q: "Tom's phở was ___.", options: ["very good", "OK", "terrible"], answer: 2 },
+          { q: "Tom's lasagne was ___.", options: ["very good", "OK", "terrible"], answer: 2 },
         ],
       },
       {
@@ -217,7 +217,7 @@ export const A1_11: CourseUnit = {
         title: "Complete the sentences",
         instruction: "Listen again. Complete the sentences. Write ONE WORD OR A NUMBER for each answer.",
         items: [
-          "Mia's aunt moved to Bắc Ninh [[two|2]] years ago.",
+          "Mia's aunt moved to Coventry [[two|2]] years ago.",
           "Mia's aunt lives about one hour away by [[bus]].",
           "Mia and her aunt talked all [[afternoon]].",
           "On Sunday, Tom played [[basketball]] with his cousins.",
@@ -274,14 +274,14 @@ export const A1_11: CourseUnit = {
       points: ["where you were", "who you were with", "two or three activities"],
       explain: "and say if it was a good weekend.",
     },
-    notes: ["Saturday: at home, rained all day", "cleaned room, cooked noodles with brother", "Sunday: visited grandparents, Hà Đông", "played chess with grandpa, talked a lot", "good weekend, a little tired"],
+    notes: ["Saturday: at home, rained all day", "cleaned room, cooked noodles with brother", "Sunday: visited grandparents, Croydon", "played chess with grandpa, talked a lot", "good weekend, a little tired"],
     model: {
       band: "A1 model",
       text:
-        "I'd like to talk about my last weekend. On Saturday, I was at home because it rained all day. In the morning, I cleaned my room. Then I cooked noodles with my brother. They were not very good! On Sunday, I visited my grandparents in Hà Đông. I played chess with my grandpa, and we talked a lot. It was a good weekend, but I was a little tired on Sunday evening.",
+        "I'd like to talk about my last weekend. On Saturday, I was at home because it rained all day. In the morning, I cleaned my room. Then I cooked noodles with my brother. They were not very good! On Sunday, I visited my grandparents in Croydon. I played chess with my grandpa, and we talked a lot. It was a good weekend, but I was a little tired on Sunday evening.",
     },
     part3: [
-      "What do families in Vietnam often do at the weekend?",
+      "What do families in your country often do at the weekend?",
       "Do you like to stay at home or go out at the weekend?",
       "Is the weekend important for students? Why?",
     ],
@@ -310,7 +310,7 @@ export const A1_11: CourseUnit = {
           { role: "Feeling", idea: "Say how the weekend was", develop: ["It was a great / quiet / busy weekend."] },
         ],
         model:
-          "Sunday, 8 p.m.\n\nOn Saturday, I was at home. I tidied my room and studied English for an hour. In the evening, I watched a football match with my dad. On Sunday, we visited my uncle in Gia Lâm and played badminton. It was a quiet but happy weekend.",
+          "Sunday, 8 p.m.\n\nOn Saturday, I was at home. I tidied my room and studied English for an hour. In the evening, I watched a football match with my dad. On Sunday, we visited my uncle in Greenwich and played badminton. It was a quiet but happy weekend.",
         trap: "Verbs that end in a consonant + y change y to i: study → studied, tidy → tidied. But play → played, because there is a vowel before the y.",
       },
     ],

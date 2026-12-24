@@ -58,7 +58,7 @@ export const B1_06: CourseUnit = {
         items: [
           { q: "Most students in Chloe's class agreed to try the challenge.", answer: "FALSE" },
           { q: "During the challenge, Chloe was allowed to use her phone for homework.", answer: "TRUE" },
-          { q: "Chloe's uncle visits Vietnam every year.", answer: "NOT GIVEN" },
+          { q: "Chloe's uncle visits Scotland every year.", answer: "NOT GIVEN" },
           { q: "Chloe learned to edit videos in a class at school.", answer: "FALSE" },
           { q: "Chloe felt calmer during her week offline.", answer: "TRUE" },
         ],
@@ -98,11 +98,11 @@ export const B1_06: CourseUnit = {
 
   vocab: {
     items: [
-      ["challenge", "noun", "something new and difficult that tests you", "Learning to ride a motorbike in Hà Nội traffic is a real challenge."],
+      ["challenge", "noun", "something new and difficult that tests you", "Learning to drive in London traffic is a real challenge."],
       ["scroll", "verb", "move up or down a screen to see more", "He scrolled through his cousin's wedding photos for an hour."],
       ["feel left out", "phrase", "feel sad because other people are doing something without you", "I felt left out when my friends went to the cinema without me."],
       ["keep in touch (with)", "phrase", "stay in contact with someone", "My best friend moved to Canada, but we keep in touch by video call."],
-      ["relative", "noun", "a member of your family", "We visit our relatives in Nam Định every Tết."],
+      ["relative", "noun", "a member of your family", "We visit our relatives in Leicester every Christmas."],
       ["edit", "verb", "change a video, photo or text to make it better", "She edits all her photos before she shares them."],
       ["automatically", "adv", "by itself, without a person doing anything", "The lights turn off automatically at midnight."],
       ["compare", "verb", "look at two people or things to see how they are different", "Don't compare your English with your friend's. Compare it with your English last year."],
@@ -207,8 +207,8 @@ export const B1_06: CourseUnit = {
     title: "Club Talk: a social media break?",
     context: "You will hear three members of a university English club, Lily, Dylan and Sophie, discussing a plan for a social media break.",
     speakers: {
-      Lily: "female, Vietnamese, university student, lively and quick",
-      "Dylan": "male, Vietnamese, university student, calm and a little doubtful",
+      Lily: "female, university student, lively and quick",
+      "Dylan": "male, university student, calm and a little doubtful",
       Sophie: "female, British, exchange student, friendly",
     },
     script: [
@@ -306,7 +306,7 @@ export const B1_06: CourseUnit = {
       explain: "and explain why it is useful to you.",
     },
     notes: [
-      "dictionary app, English to Vietnamese, free",
+      "dictionary app, English to Spanish, free",
       "found it in Grade 10: teacher showed our class",
       "use: new words, examples, pronunciation, my own lists",
       "review 15 minutes on the bus every morning",
@@ -315,7 +315,7 @@ export const B1_06: CourseUnit = {
     model: {
       band: "around Band 6",
       text:
-        "I'd like to talk about a dictionary app that I use almost every day. It's an English to Vietnamese dictionary, and it's completely free.\n\nI found it when I was in Grade 10. My English teacher showed it to our class, because many of us used to translate whole sentences online, and our writing was full of strange mistakes.\n\nI mainly use it for new words. When I look up a word, the app shows me the meaning, some example sentences and the pronunciation, so I can listen and repeat. I also save words in my own lists, and I review them for about fifteen minutes on the bus every morning.\n\nI think it's really useful for two reasons. First, it works offline, so I can use it anywhere. Second, it has helped my vocabulary a lot. Honestly, if I lost this app tomorrow, I would feel quite lost, because it's like a teacher in my pocket.",
+        "I'd like to talk about a dictionary app that I use almost every day. It's an English to Spanish dictionary, and it's completely free.\n\nI found it when I was in Grade 10. My English teacher showed it to our class, because many of us used to translate whole sentences online, and our writing was full of strange mistakes.\n\nI mainly use it for new words. When I look up a word, the app shows me the meaning, some example sentences and the pronunciation, so I can listen and repeat. I also save words in my own lists, and I review them for about fifteen minutes on the bus every morning.\n\nI think it's really useful for two reasons. First, it works offline, so I can use it anywhere. Second, it has helped my vocabulary a lot. Honestly, if I lost this app tomorrow, I would feel quite lost, because it's like a teacher in my pocket.",
     },
     part3: [
       "What are the advantages and disadvantages of children using smartphones?",
@@ -347,7 +347,7 @@ export const B1_06: CourseUnit = {
           { role: "Close", idea: "Ask him to write back; sign off", develop: ["Tell me how it goes!", "Take care,"] },
         ],
         model:
-          "Hi Leo,\n\nThanks for your email. Don't worry, you're not the only one! Lots of my friends have the same problem.\n\nHere are a few ideas. First, if you leave your phone in another room while you study, you won't check it every five minutes. Second, turn off notifications in the evening. If I were you, I'd also delete one or two video apps for a while, because they are the hardest to stop.\n\nYou could also find a hobby that keeps you away from screens. Why don't we go cycling around West Lake on Sunday mornings? If you come, I'll bring my camera and teach you to take good photos.\n\nTell me how it goes!\n\nTake care,\nSarah",
+          "Hi Leo,\n\nThanks for your email. Don't worry, you're not the only one! Lots of my friends have the same problem.\n\nHere are a few ideas. First, if you leave your phone in another room while you study, you won't check it every five minutes. Second, turn off notifications in the evening. If I were you, I'd also delete one or two video apps for a while, because they are the hardest to stop.\n\nYou could also find a hobby that keeps you away from screens. Why don't we go cycling around Richmond Park on Sunday mornings? If you come, I'll bring my camera and teach you to take good photos.\n\nTell me how it goes!\n\nTake care,\nSarah",
       },
       {
         label: "Writing 2 · IELTS Task 2 (short version)",
@@ -408,7 +408,7 @@ export const B1_06: CourseUnit = {
       items: [
         "If you [[leave]] now, you'll catch the last bus.",
         "If I [[had|owned|bought]] a drone, I would film my village from the sky.",
-        "My grandparents live in Cần Thơ, but we keep in [[touch]] by video call.",
+        "My grandparents live in Peterborough, but we keep in [[touch]] by video call.",
         "The video started [[automatically]] when I opened the app.",
         "I [[would|could]] travel around the world if I didn't have to work.",
         "You can turn off [[notifications]] so your phone doesn't make a sound every time someone posts.",

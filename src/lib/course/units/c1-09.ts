@@ -29,9 +29,9 @@ export const C1_09: CourseUnit = {
 
   reading: {
     title: "Long hours, short stays: a case study in workplace wellbeing",
-    lead: "When a Hà Nội software company lost a third of its developers in a single year, its managers had to face an uncomfortable question: had they caused the problem themselves?",
+    lead: "When a London software company lost a third of its developers in a single year, its managers had to face an uncomfortable question: had they caused the problem themselves?",
     paras: [
-      "In 2022, Bamboo Grid, a mid-sized software company in Cầu Giấy district, appeared to be thriving. Contracts with clients in Japan and Australia had doubled its revenue in three years, and its bright office, complete with a rooftop garden and free coffee, was regularly listed among the city's most desirable places to work. Behind the success, however, something was going wrong. Over twelve months, 46 of its 140 developers resigned, most of them within two years of joining. Their exit interviews told a remarkably consistent story. Very few were leaving for higher salaries elsewhere; the majority said, in one form or another, that they were simply exhausted.",
+      "In 2022, Bamboo Grid, a mid-sized software company in Camden district, appeared to be thriving. Contracts with clients in Japan and Australia had doubled its revenue in three years, and its bright office, complete with a rooftop garden and free coffee, was regularly listed among the city's most desirable places to work. Behind the success, however, something was going wrong. Over twelve months, 46 of its 140 developers resigned, most of them within two years of joining. Their exit interviews told a remarkably consistent story. Very few were leaving for higher salaries elsewhere; the majority said, in one form or another, that they were simply exhausted.",
       "None of the causes was dramatic on its own. To win overseas contracts, sales staff had routinely agreed to tight deadlines, so late evenings gradually became normal rather than exceptional. The company's messaging app meant that a task could arrive at eleven at night, and many developers felt obliged to reply at once. \"Nobody ever told us to answer at midnight,\" one former employee recalled, \"but nobody told us not to, either.\" Team leaders, most of whom had been promoted from programming roles without any training in managing people, tended to judge commitment by visible hours: whoever was still at their desk at nine o'clock was assumed to be the most dedicated.",
       "In hindsight, the warning signs were hard to miss. An internal staff survey in 2021 found that 58 per cent of employees felt \"constantly tired\", and sick leave had risen by a third compared with the previous year. The company's HR director, Diana Johnson, is frank about what happened next. \"We should have acted on those figures immediately,\" she says. \"Instead, we discussed the survey at one meeting and then went back to work. We ought not to have treated it as a box-ticking exercise.\" In her view, managers could have prevented much of the damage simply by asking their teams what was going wrong, and listening to the answers.",
       "The cost of inaction turned out to be considerable. Bamboo Grid estimates that each resignation cost it roughly four months' salary once recruitment fees, training and lost productivity were taken into account. Two major projects were delivered late, and one Australian client chose not to renew its contract. There is a certain irony here: the long hours that were supposed to protect deadlines ended up putting them at greater risk, because tired, newly hired teams made more mistakes that had to be corrected later. Morale among the remaining staff also suffered, since every departure added to the workload of those who stayed.",
@@ -223,7 +223,7 @@ export const C1_09: CourseUnit = {
       "You will hear a tutorial at a university. Two business students, Max and Sophie, discuss the draft of their case study on a delivery company with their tutor, Dr Carter.",
     speakers: {
       "Dr Carter": "female, British, university tutor, calm and precise",
-      Max: "male, Vietnamese, business student, fluent and friendly",
+      Max: "male, business student, fluent and friendly",
       Sophie: "female, Australian, business student, lively",
     },
     script: [
@@ -234,7 +234,7 @@ export const C1_09: CourseUnit = {
       ["Dr Carter", "Right. And how many employees did you survey?"],
       ["Sophie", "A hundred and twenty. Mostly drivers, plus a few warehouse staff."],
       ["Dr Carter", "That's a decent sample. But I noticed your questionnaire was entirely in English."],
-      ["Max", "Yeah, I think we should have translated it into Vietnamese. A lot of the drivers just skipped the open questions."],
+      ["Max", "Yeah, I think we should have translated it into Polish. A lot of the drivers just skipped the open questions."],
       ["Dr Carter", "I'd agree. You could have got much richer answers. Still, the numbers you have are useful. What did they show?"],
       ["Sophie", "Only eleven per cent had opened the app more than twice. And when we asked why, the most common answer wasn't about the app itself. It was time. Drivers said their shifts were so long that they had no energy left for meditation videos."],
       ["Dr Carter", "So the real problem was the workload, not the technology."],
@@ -248,7 +248,7 @@ export const C1_09: CourseUnit = {
       ["Dr Carter", "And did the company build one?"],
       ["Max", "It did, last March. It's got a small kitchen and somewhere to lie down. Far more people use that than ever used the app."],
       ["Dr Carter", "Then that's your contrast: an expensive solution chosen without consulting staff, and a cheap one they actually asked for. Do you have the costs?"],
-      ["Sophie", "The app licence was about four hundred million đồng a year. The break room cost roughly a quarter of that, and only once."],
+      ["Sophie", "The app licence was about fifteen thousand pounds a year. The break room cost roughly a quarter of that, and only once."],
       ["Dr Carter", "Good. Put those figures side by side on one slide. Now, one weakness. You only collected data at one point in time."],
       ["Max", "We know. We could have done a follow-up survey in May, but we ran out of time."],
       ["Dr Carter", "Then mention it as a limitation. Markers respect honesty about method. What will your conclusion be?"],
@@ -280,7 +280,7 @@ export const C1_09: CourseUnit = {
           "Only [[11|eleven]] per cent of staff opened the app more than twice.",
           "The main reason for not using the app was lack of [[time]].",
           "What drivers really wanted was a proper [[break room]] at the depot.",
-          "The app licence costs about [[400|four hundred]] million đồng a year.",
+          "The app licence costs about £[[15,000|fifteen thousand]] a year.",
           "One limitation to mention is that there was no [[follow-up survey]].",
         ],
       },
@@ -407,7 +407,7 @@ export const C1_09: CourseUnit = {
           { role: "Conclusion", idea: "Trial for three months", develop: [] },
         ],
         model:
-          "Proposal: reducing stress in the Hà Nội office\n\nIntroduction\nFollowing your request, this proposal identifies the main causes of stress among staff in our office and recommends some practical changes.\n\nMain causes of stress\nConversations with colleagues in several departments point to three recurring problems. Firstly, many people feel obliged to answer emails late in the evening, often because managers send them at that time. Secondly, the open-plan layout makes it very difficult to concentrate, particularly for those whose work involves detailed analysis. Finally, few people take a proper lunch break; most eat at their desks while continuing to work.\n\nRecommended changes\nI would like to suggest three changes. The first is a clear policy that emails sent after seven in the evening need not be answered until the next morning, with managers setting the example. The second is to convert the small storage room on the third floor into a quiet room that anyone can book for focused work. The third is to protect a lunch hour, during which no meetings may be scheduled.\n\nWhy these changes are worth it\nNone of these measures would be expensive. The quiet room would require only some furniture, and the other two cost nothing at all. On the other hand, the cost of stress is considerable: last year, sick days rose noticeably, and three experienced colleagues left the company, each of whom had to be replaced and trained.\n\nConclusion\nI recommend introducing these changes for a three-month trial, after which staff could be asked whether they have made a difference.",
+          "Proposal: reducing stress in the London office\n\nIntroduction\nFollowing your request, this proposal identifies the main causes of stress among staff in our office and recommends some practical changes.\n\nMain causes of stress\nConversations with colleagues in several departments point to three recurring problems. Firstly, many people feel obliged to answer emails late in the evening, often because managers send them at that time. Secondly, the open-plan layout makes it very difficult to concentrate, particularly for those whose work involves detailed analysis. Finally, few people take a proper lunch break; most eat at their desks while continuing to work.\n\nRecommended changes\nI would like to suggest three changes. The first is a clear policy that emails sent after seven in the evening need not be answered until the next morning, with managers setting the example. The second is to convert the small storage room on the third floor into a quiet room that anyone can book for focused work. The third is to protect a lunch hour, during which no meetings may be scheduled.\n\nWhy these changes are worth it\nNone of these measures would be expensive. The quiet room would require only some furniture, and the other two cost nothing at all. On the other hand, the cost of stress is considerable: last year, sick days rose noticeably, and three experienced colleagues left the company, each of whom had to be replaced and trained.\n\nConclusion\nI recommend introducing these changes for a three-month trial, after which staff could be asked whether they have made a difference.",
       },
     ],
   },

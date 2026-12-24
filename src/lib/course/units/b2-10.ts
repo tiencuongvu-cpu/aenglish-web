@@ -34,7 +34,7 @@ export const B2_10: CourseUnit = {
       "For most of the twentieth century, city planners asked a simple question: how can we move more cars? The answer was nearly always the same: wider roads, bigger junctions and more car parks. This approach seemed logical at the time, but it rested on a mistake. Whenever a new road opened, more people decided to drive, and within a few years the traffic was as heavy as it had been before. Transport experts call this effect \"induced demand\". It helps to explain why so many cities tried to build their way out of congestion and only built their way further into it.",
       "Today, a growing number of cities are asking a different question: how can we move more people? The change sounds small, but it affects almost every decision a planner makes. A lane full of private cars, most of them carrying only one person, moves surprisingly few people in an hour. The same lane, given to buses, can carry several times as many, and a metro line many more again. Seen in this way, a crowded bus is not a sign of failure but of success, and a quiet one is a waste of valuable road space.",
       "The port city of Ferrington offers a useful example. Ten years ago, its centre was jammed every evening, and the council had plans for a second ring road. Instead of building it, the council created four bus corridors with their own lanes, raised parking charges in the centre and used the extra income to build safe, shaded cycle paths. These measures were unpopular at first. Shop owners in particular feared that customers would stay away. Their fears proved unfounded: footfall in the main shopping street rose by 12% over five years, and the average bus journey into the centre fell from 41 minutes to 28.",
-      "Vietnam's large cities face similar choices, though on a far bigger scale. In Hà Nội and Hồ Chí Minh City, the motorbike remains the most convenient way to get around, because it can go almost anywhere and park almost anywhere. Any new system has to compete with that. The first metro lines have shown that commuters will switch when a service is fast, clean and reliable. However, they have also shown that a station is only as useful as the journey to and from it. If passengers must walk for twenty minutes in the heat along a broken pavement, many will decide that the metro is not for them and go back to their motorbikes.",
+      "Britain's large cities face similar choices, though on a far bigger scale. In Leeds and Bristol, the car remains the most convenient way to get around, because it can go door to door and parking is easy to find. Any new system has to compete with that. The first tram lines have shown that commuters will switch when a service is fast, clean and reliable. However, they have also shown that a station is only as useful as the journey to and from it. If passengers must walk for twenty minutes in the rain along a broken pavement, many will decide that the tram is not for them and go back to their cars.",
       "Planners call this the problem of the \"last kilometre\", and there are several ways to solve it. Feeder buses can link quiet neighbourhoods to the nearest station, and bike-sharing docks can be placed outside every exit. Safe, shaded walkways matter more than many engineers expect, since almost every journey begins and ends on foot. A bolder idea is to build homes, offices and schools around the stations themselves. Where population density is high, a short walk replaces a long ride, and fewer people need a vehicle at all.",
       "None of this is cheap, and critics are right to ask who pays. Rail projects often take longer and cost more than planned, and families who lose land to new stations deserve fair compensation. Fares are another concern. If tickets are too expensive, only better-off residents will use the new lines, while poorer ones stay on crowded roads. Ferrington tried to avoid this by using parking income to keep bus fares low, and other cities have done so with taxes on property near new stations, which usually rises in value once a line opens.",
       "Perhaps the clearest lesson is that transport and planning cannot be separated. A metro line built through empty fields will carry few passengers, and a dense new district without good public transport will soon fill its streets with cars. The cities that succeed treat the two as one problem. In the words of one Ferrington planner, \"Every road we decided not to build gave us room for something better.\"",
@@ -121,7 +121,7 @@ export const B2_10: CourseUnit = {
       ["commuter", "noun", "a person who travels regularly between home and work or school", "Thousands of commuters cross the river every morning."],
       ["switch (to)", "verb", "to change from one thing to another", "My father switched to the bus when petrol prices went up."],
       ["reliable", "adj", "that you can trust to work well or arrive on time", "We need a reliable internet connection for online classes."],
-      ["pavement", "noun", "the path at the side of a road for people to walk on", "Please don't park your motorbike on the pavement."],
+      ["pavement", "noun", "the path at the side of a road for people to walk on", "Please don't park your car on the pavement."],
       ["density", "noun", "how many people or things there are in an area", "The old quarter has one of the highest population densities in the country."],
       ["compensation", "noun", "money paid to someone for a loss or damage", "The airline offered us compensation for the six-hour delay."],
       ["fare", "noun", "the money you pay for a journey", "Bus fares are half price for students."],
@@ -167,7 +167,7 @@ export const B2_10: CourseUnit = {
     },
     vn: "Người Việt hay lặp lại nguyên danh từ (\"The bus ... The bus ... The bus\") hoặc dùng \"it\" mà không rõ chỉ cái gì. Khi viết IELTS, hãy dùng \"this + danh từ tóm tắt\" (this increase, this problem) và \"one / ones\" để tránh lặp, nhưng luôn kiểm tra \"it\" chỉ đúng một danh từ.",
     trap: [
-      { wrong: "Bus fares in Hà Nội are lower than Hồ Chí Minh City.", right: "Bus fares in Hà Nội are lower than those in Hồ Chí Minh City.", why: "Compare like with like: fares with fares. Use that (singular) or those (plural) to replace the noun." },
+      { wrong: "Bus fares in London are lower than Glasgow.", right: "Bus fares in London are lower than those in Glasgow.", why: "Compare like with like: fares with fares. Use that (singular) or those (plural) to replace the noun." },
       { wrong: "The city built a metro line and three new bridges. It has reduced traffic.", right: "The city built a metro line and three new bridges. These projects have reduced traffic.", why: "it can only mean one thing; use this / these + a summary noun for several things or a whole idea." },
       { wrong: "Some cities keep fares low, and Ferrington did it so.", right: "Some cities keep fares low, and Ferrington has done so too.", why: "The substitute is do so (or do the same), not do it so." },
     ],
@@ -178,7 +178,7 @@ export const B2_10: CourseUnit = {
         instruction: "Look at the reading again. Choose what the word in capitals refers to.",
         items: [
           { q: "Paragraph C: \"Instead of building IT, the council created four bus corridors.\"", options: ["the city centre", "a second ring road", "a bus corridor"], answer: 1 },
-          { q: "Paragraph D: \"Any new system has to compete with THAT.\"", options: ["the convenience of the motorbike", "the first metro lines", "the heat"], answer: 0 },
+          { q: "Paragraph D: \"Any new system has to compete with THAT.\"", options: ["the convenience of the car", "the first tram lines", "the rain"], answer: 0 },
           { q: "Paragraph F: \"Ferrington tried to avoid THIS.\"", options: ["rail projects costing more than planned", "families losing land", "only better-off residents using the new lines"], answer: 2 },
           { q: "Paragraph F: \"… property near new stations, WHICH usually rises in value …\"", options: ["the tax", "the property", "the new line"], answer: 1 },
           { q: "Paragraph G: \"The cities that succeed treat THE TWO as one problem.\"", options: ["metro lines and empty fields", "cars and streets", "transport and planning"], answer: 2 },
@@ -223,20 +223,20 @@ export const B2_10: CourseUnit = {
   listening: {
     title: "Community meeting: the new Green Line",
     context:
-      "You will hear an official from the city transport department talking to residents of Vân Sơn, a new town, about a bus line that opens next month.",
+      "You will hear an official from the city transport department talking to residents of Fernhill, a new town, about a bus line that opens next month.",
     speakers: {
-      Host: "male, Vietnamese, community centre manager, friendly",
-      "Ms Foster": "female, Vietnamese, transport department official, clear and professional",
-      Resident: "female, Vietnamese, older resident, polite",
+      Host: "male, community centre manager, friendly",
+      "Ms Foster": "female, transport department official, clear and professional",
+      Resident: "female, older resident, polite",
     },
     script: [
-      ["Host", "Good evening, everyone, and thanks for coming out on such a wet night. As you know, the new bus line through Vân Sơn opens next month, and here to tell us about it is Ms Foster from the city transport department."],
+      ["Host", "Good evening, everyone, and thanks for coming out on such a wet night. As you know, the new bus line through Fernhill opens next month, and here to tell us about it is Ms Foster from the city transport department."],
       ["Ms Foster", "Thank you, and good evening. I know a lot of you have been asking about the new line, so I'll go through the main points and then take your questions."],
-      ["Ms Foster", "So, the Green Line will run from Vân Sơn bus station all the way to Central Station. It's eighteen kilometres long, with twenty-two stops, and for most of the route the buses will have their own lane, separated from the other traffic by a low kerb. That's the main reason the journey will be much quicker. At the moment, the trip into the centre takes about seventy minutes at peak times. On the Green Line, it should take around forty."],
+      ["Ms Foster", "So, the Green Line will run from Fernhill bus station all the way to Central Station. It's eighteen kilometres long, with twenty-two stops, and for most of the route the buses will have their own lane, separated from the other traffic by a low kerb. That's the main reason the journey will be much quicker. At the moment, the trip into the centre takes about seventy minutes at peak times. On the Green Line, it should take around forty."],
       ["Ms Foster", "Now, a lot of you have asked about frequency. In the rush hour, that's six to nine in the morning and four to seven in the evening, there'll be a bus every five minutes. At other times, it'll be one every twelve minutes, and the last bus leaves Central Station at eleven p.m."],
       ["Ms Foster", "Fares. A single journey costs the same whatever the distance, and there's a monthly pass as well, which is half price for students and for anyone over sixty."],
-      ["Ms Foster", "We've also improved the infrastructure around the stops. Every stop will have a roof, seating and a screen showing when the next bus is due. And, um, at the four biggest stops there'll be secure parking for motorbikes and bicycles, so you can park and ride."],
-      ["Ms Foster", "I should be honest about one thing, though. The section near the market, between Hòa Bình Street and the river, won't be finished until March. So for the first few weeks, buses there will share the road with other traffic, and we do expect some delays on that part."],
+      ["Ms Foster", "We've also improved the infrastructure around the stops. Every stop will have a roof, seating and a screen showing when the next bus is due. And, um, at the four biggest stops there'll be secure parking for bicycles and e-scooters, so you can park and ride."],
+      ["Ms Foster", "I should be honest about one thing, though. The section near the market, between Station Road and the river, won't be finished until March. So for the first few weeks, buses there will share the road with other traffic, and we do expect some delays on that part."],
       ["Ms Foster", "Last thing. We want the line to be affordable and easy for everyone, so there's a free trial week. From the first to the seventh of next month, all journeys are free. Just get on and give it a try. OK, are there any questions?"],
       ["Resident", "Yes, hi. Will the buses be suitable for wheelchairs? My husband uses one, and the old buses are really difficult for him."],
       ["Ms Foster", "Yes, every bus has a low floor and a ramp, and the stops are at the same height as the bus floor, so there's no step at all."],
@@ -250,7 +250,7 @@ export const B2_10: CourseUnit = {
         items: [
           { q: "1. Why will the Green Line be faster than the present journey?", options: ["It has fewer stops.", "The buses mostly have their own lane.", "The buses run more often."], answer: 1 },
           { q: "2. How often will buses run outside the rush hour?", options: ["every twelve minutes", "every five minutes", "every twenty minutes"], answer: 0 },
-          { q: "3. What does Ms Foster say about the section near the market?", options: ["It will be closed to motorbikes.", "It will have two extra stops.", "Buses there may be delayed at first."], answer: 2 },
+          { q: "3. What does Ms Foster say about the section near the market?", options: ["It will be closed to cars.", "It will have two extra stops.", "Buses there may be delayed at first."], answer: 2 },
           { q: "4. What does the resident want to know?", options: ["whether the buses have free wifi", "whether the buses are suitable for wheelchairs", "whether the buses stop at the hospital"], answer: 1 },
         ],
       },
@@ -307,12 +307,12 @@ export const B2_10: CourseUnit = {
     exam: "B2 First",
     part1: [
       "How do you usually travel to school or work?",
-      "Do you prefer travelling by motorbike or by public transport? Why?",
+      "Do you prefer travelling by car or by public transport? Why?",
       "Has transport in your area improved in recent years?",
       "Do you ever walk long distances in your city?",
     ],
     pictures: [
-      "Hundreds of motorbikes and cars are stuck in a traffic jam on a wide city road in the rain at rush hour.",
+      "Hundreds of cars and vans are stuck in a traffic jam on a wide city road in the rain at rush hour.",
       "Commuters are getting off a clean, modern metro train at an underground station. Some are holding coffee cups.",
     ],
     longTurn: {
@@ -329,10 +329,10 @@ export const B2_10: CourseUnit = {
     model: {
       band: "B2 First: a strong answer (Grade A)",
       text:
-        "Both photographs show people travelling to work, but their journeys look very different. The first shows a huge traffic jam on a city road in the rain, whereas the second shows commuters getting off a modern metro train.\n\nThe people in the traffic jam are probably feeling frustrated and stressed. They can't move, they're getting wet, and they might be late for work. Many of them must do this every day, which makes it even worse.\n\nThe metro passengers, on the other hand, seem quite relaxed. Some of them are holding coffee, so they've probably had time to read or rest during the journey. The metro is also far more reliable, because it doesn't get stuck in traffic.\n\nIf I had to choose, I'd definitely take the metro. The only advantage of the motorbike is that you can go door to door, but that doesn't make up for an hour in the rain.",
+        "Both photographs show people travelling to work, but their journeys look very different. The first shows a huge traffic jam on a city road in the rain, whereas the second shows commuters getting off a modern metro train.\n\nThe people in the traffic jam are probably feeling frustrated and stressed. They can't move, they're wasting time, and they might be late for work. Many of them must do this every day, which makes it even worse.\n\nThe metro passengers, on the other hand, seem quite relaxed. Some of them are holding coffee, so they've probably had time to read or rest during the journey. The metro is also far more reliable, because it doesn't get stuck in traffic.\n\nIf I had to choose, I'd definitely take the metro. The only advantage of the car is that you can go door to door, but that doesn't make up for an hour in a traffic jam.",
     },
     part4: [
-      "Why do many people in Vietnamese cities still prefer motorbikes to public transport?",
+      "Why do many people in British cities still prefer cars to public transport?",
       "Should governments spend more money on roads or on public transport?",
       "How do you think people will travel around cities fifty years from now?",
     ],
@@ -376,12 +376,12 @@ export const B2_10: CourseUnit = {
         target: "Write your answer in 140–190 words in an appropriate style.",
         plan: [
           { role: "Introduction", idea: "Aim; survey of 50 students", develop: [] },
-          { role: "How students travel", idea: "Numbers in words", develop: ["over half by motorbike, a quarter by bus, the rest walk or cycle"] },
-          { role: "Problems", idea: "What students said", develop: ["motorbike park full; buses unreliable at 6 pm"] },
+          { role: "How students travel", idea: "Numbers in words", develop: ["over half by car, a quarter by bus, the rest walk or cycle"] },
+          { role: "Problems", idea: "What students said", develop: ["car park full; buses unreliable at 6 pm"] },
           { role: "Recommendations", idea: "Two ideas", develop: ["rent the car park next door", "move evening classes 15 minutes later"] },
         ],
         model:
-          "Travelling to school: a report\n\nIntroduction\nThis report describes how students get to the school and suggests some improvements. It is based on a questionnaire completed by fifty students.\n\nHow students travel\nMore than half of the students come by motorbike, and about a quarter take the bus. The rest either walk or cycle, as they live nearby.\n\nProblems\nThe motorbike park is the biggest problem. It is full by half past five, so students who come to evening classes often have to park in the street and pay a fee. Those who come by bus said that it is unreliable in the rush hour, which means they often arrive late.\n\nRecommendations\nThe school could rent part of the car park next door, which is almost empty in the evenings. This would solve the parking problem at a low cost. In addition, starting evening classes fifteen minutes later would help bus users, who would then miss the worst traffic. I believe both changes would make students' journeys much easier.",
+          "Travelling to school: a report\n\nIntroduction\nThis report describes how students get to the school and suggests some improvements. It is based on a questionnaire completed by fifty students.\n\nHow students travel\nMore than half of the students come by car, and about a quarter take the bus. The rest either walk or cycle, as they live nearby.\n\nProblems\nThe car park is the biggest problem. It is full by half past five, so students who come to evening classes often have to park in the street and pay a fee. Those who come by bus said that it is unreliable in the rush hour, which means they often arrive late.\n\nRecommendations\nThe school could rent part of the supermarket car park next door, which is almost empty in the evenings. This would solve the parking problem at a low cost. In addition, starting evening classes fifteen minutes later would help bus users, who would then miss the worst traffic. I believe both changes would make students' journeys much easier.",
       },
     ],
   },

@@ -10,7 +10,7 @@ export const A1_12: CourseUnit = {
   topic: "culture",
   ielts: "Speaking Part 1 starter: talk about festivals and your plans",
   goals: [
-    "read about a family's plans for Tết and find the main facts",
+    "read about a family's plans for Christmas and find the main facts",
     "use be going to for plans and would like to for wishes",
     "say dates with ordinal numbers: the first, the twelfth, the thirty-first",
     "understand a short conversation about a birthday party",
@@ -28,13 +28,13 @@ export const A1_12: CourseUnit = {
   },
 
   reading: {
-    title: "Our Tết plans",
-    lead: "Fiona is fifteen and lives in Hà Nội. Tết is two weeks away, and her family is very busy.",
+    title: "Our Christmas plans",
+    lead: "Fiona is fifteen and lives in London. Christmas is two weeks away, and her family is very busy.",
     paras: [
-      "Tết, the Lunar New Year, is the biggest festival in Vietnam. It's in January or February. This year, we're going to celebrate it at my grandparents' house in Thái Bình.",
-      "Before Tết, we're going to clean the house. My dad is going to buy a small peach tree, and my mum and I are going to make bánh chưng. I'd like to learn how to wrap them well!",
-      "On the first day of Tết, we're going to visit my dad's family. On the second day, we're going to visit my mum's family. On the third day, I'm going to visit my teachers. Children get lucky money in red envelopes.",
-      "Tết is also a time for wishes. This year, I would like to be a better student, and I'd like to travel to Đà Nẵng in the summer. What are your plans?",
+      "Christmas is the biggest festival in Britain. It's on the twenty-fifth of December. This year, we're going to celebrate it at my grandparents' house in Norfolk.",
+      "Before Christmas, we're going to clean the house. My dad is going to buy a small Christmas tree, and my mum and I are going to make mince pies. I'm going to wrap the presents too!",
+      "On the first day, Christmas Day, we're going to visit my dad's family. On the second day, Boxing Day, we're going to visit my mum's family. On the third day, I'm going to visit my best friend. Children get small presents in red stockings.",
+      "Christmas is also a time for wishes. This year, I would like to be a better student, and I'd like to travel to Brighton in the summer. What are your plans?",
     ],
     words: 0,
     tasks: [
@@ -43,9 +43,9 @@ export const A1_12: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Where is Fiona's family going to celebrate Tết?", options: ["at home in Hà Nội", "at her grandparents' house", "in Đà Nẵng"], answer: 1 },
-          { q: "Who is going to buy a peach tree?", options: ["Fiona's dad", "Fiona's mum", "Fiona"], answer: 0 },
-          { q: "Who is Fiona going to visit on the third day of Tết?", options: ["her dad's family", "her mum's family", "her teachers"], answer: 2 },
+          { q: "Where is Fiona's family going to celebrate Christmas?", options: ["at home in London", "at her grandparents' house", "in Brighton"], answer: 1 },
+          { q: "Who is going to buy a Christmas tree?", options: ["Fiona's dad", "Fiona's mum", "Fiona"], answer: 0 },
+          { q: "Who is Fiona going to visit on the third day?", options: ["her dad's family", "her mum's family", "her best friend"], answer: 2 },
         ],
       },
       {
@@ -53,11 +53,11 @@ export const A1_12: CourseUnit = {
         title: "True or false?",
         instruction: "Read the text again. Write TRUE or FALSE.",
         items: [
-          { q: "Tết is in January or February.", answer: "TRUE" },
-          { q: "Fiona's family is going to celebrate Tết in Hà Nội.", answer: "FALSE" },
-          { q: "Fiona and her mum are going to make bánh chưng.", answer: "TRUE" },
-          { q: "On the first day of Tết, the family is going to visit Fiona's mum's family.", answer: "FALSE" },
-          { q: "Fiona would like to travel to Đà Nẵng in the summer.", answer: "TRUE" },
+          { q: "Christmas is on the twenty-fifth of December.", answer: "TRUE" },
+          { q: "Fiona's family is going to celebrate Christmas in London.", answer: "FALSE" },
+          { q: "Fiona and her mum are going to make mince pies.", answer: "TRUE" },
+          { q: "On Christmas Day, the family is going to visit Fiona's mum's family.", answer: "FALSE" },
+          { q: "Fiona would like to travel to Brighton in the summer.", answer: "TRUE" },
         ],
       },
       {
@@ -65,10 +65,10 @@ export const A1_12: CourseUnit = {
         title: "Complete the sentences",
         instruction: "Complete the sentences. Write ONE OR TWO WORDS from the text.",
         items: [
-          "Tết is the biggest [[festival]] in Vietnam.",
-          "Fiona's grandparents live in [[Thái Bình|Thai Binh]].",
-          "Before Tết, the family is going to [[clean]] the house.",
-          "Children get lucky money in red [[envelopes]].",
+          "Christmas is the biggest [[festival]] in Britain.",
+          "Fiona's grandparents live in [[Norfolk]].",
+          "Before Christmas, the family is going to [[clean]] the house.",
+          "Children get small presents in red [[stockings]].",
         ],
       },
     ],
@@ -76,18 +76,18 @@ export const A1_12: CourseUnit = {
 
   vocab: {
     items: [
-      ["festival", "noun", "a special day or time when a lot of people celebrate", "Mid-Autumn is a festival for children."],
+      ["festival", "noun", "a special day or time when a lot of people celebrate", "Halloween is a festival for children."],
       ["celebrate", "verb", "do something special and happy for an important day", "We celebrate my grandma's birthday with a big dinner."],
-      ["Lunar New Year", "noun", "the new year in the moon calendar; in Vietnam it is Tết", "Many countries in Asia celebrate the Lunar New Year."],
-      ["peach tree", "noun", "a small tree with pink flowers; in the north of Vietnam, people buy one for Tết", "There is a peach tree in our living room."],
+      ["Boxing Day", "noun", "the day after Christmas Day, the 26th of December", "We always visit my aunt on Boxing Day."],
+      ["Christmas tree", "noun", "a small green tree with lights; many families put one in the living room for Christmas", "There is a Christmas tree in our living room."],
       ["wrap", "verb", "put leaves or paper around something", "Can you help me wrap this present?"],
-      ["lucky money", "noun", "money in a small red envelope for children at Tết", "My little brother puts his lucky money in a box."],
+      ["stocking", "noun", "a big red sock for small presents at Christmas", "My little brother finds sweets in his stocking."],
       ["wish", "noun", "something you hope for", "My wish for this year is to pass my English test."],
       ["first / second / third", "ordinal numbers", "numbers for order or dates: 1st, 2nd, 3rd", "My birthday is on the third of May."],
       ["party", "noun", "a time when friends meet to eat, play and have fun together", "We're going to have a party at the end of the school year."],
       ["invite", "verb", "ask someone to come to a party or an event", "I'd like to invite you to my house for dinner."],
     ],
-    vn: "Số thứ tự: first (1st), second (2nd), third (3rd), sau đó thêm -th: fourth (4th), fifth (5th). Viết ngày \"15th March\" nhưng đọc \"the fifteenth of March\". \"lucky money\" là \"tiền lì xì\".",
+    vn: "Số thứ tự: first (1st), second (2nd), third (3rd), sau đó thêm -th: fourth (4th), fifth (5th). Viết ngày \"15th March\" nhưng đọc \"the fifteenth of March\". \"stocking\" là \"chiếc tất đựng quà Giáng sinh\".",
     practice: [
       {
         kind: "gaps",
@@ -95,8 +95,8 @@ export const A1_12: CourseUnit = {
         instruction: "Complete each sentence with a word or phrase from the list above.",
         items: [
           "January is the [[first|1st]] month of the year.",
-          "Children love Tết because they get [[lucky money]].",
-          "We [[celebrate]] Mid-Autumn with mooncakes and lanterns.",
+          "Children love Christmas because they get [[presents]].",
+          "We [[celebrate]] Bonfire Night with fireworks and sparklers.",
           "Can you help me [[wrap]] this present for Mum?",
           "I'd like to [[invite]] all my classmates to my party.",
           "My [[wish]] for the new year is to be healthy and happy.",
@@ -107,28 +107,28 @@ export const A1_12: CourseUnit = {
 
   grammar: {
     title: "be going to and would like to",
-    notice: "Find these sentences in the text. Which ones are plans? Which one is a wish? \"We're going to clean the house.\" / \"My dad is going to buy a small peach tree.\" / \"I'd like to learn how to wrap them well!\"",
+    notice: "Find these sentences in the text. Which ones are plans? Which one is a wish? \"We're going to clean the house.\" / \"My dad is going to buy a small Christmas tree.\" / \"I'm going to wrap the presents too!\"",
     rules: [
-      ["I am ('m) going to + verb", "I'm going to visit my teachers", "A plan: you decided it before now."],
-      ["he / she / it is ('s) going to + verb", "My dad is going to buy a small peach tree", "One other person's plan."],
+      ["I am ('m) going to + verb", "I'm going to visit my best friend", "A plan: you decided it before now."],
+      ["he / she / it is ('s) going to + verb", "My dad is going to buy a small Christmas tree", "One other person's plan."],
       ["we / you / they are ('re) going to + verb", "we're going to clean the house", "Two or more people."],
       ["Negative and question", "Are you going to visit your grandparents?", "I'm not going to … / Is she going to …? Yes, she is. / No, she isn't."],
-      ["would like to + verb ('d like to)", "I'd like to travel to Đà Nẵng in the summer", "A wish, or something you want to do. It is more polite than want to."],
+      ["would like to + verb ('d like to)", "I'd like to travel to Brighton in the summer", "A wish, or something you want to do. It is more polite than want to."],
     ],
     signals: {
       head: ["Future time phrases", "Examples"],
       rows: [
         ["tomorrow", "I'm going to clean my room tomorrow."],
-        ["next week / next year", "We're going to visit Huế next year."],
+        ["next week / next year", "We're going to visit York next year."],
         ["this weekend / this summer", "She's going to learn to swim this summer."],
-        ["on the first day of Tết", "We're going to visit my grandparents on the first day of Tết."],
+        ["on Christmas Day", "We're going to visit my grandparents on Christmas Day."],
       ],
     },
     vn: "Người Việt hay nói \"I going to\" (thiếu am) hoặc \"I'm going to visited\" (thêm -ed). Công thức: am / is / are + going to + động từ nguyên mẫu. \"I'd like to\" cũng là \"Tôi muốn…\" nhưng lịch sự hơn \"I want to\".",
     trap: [
       { wrong: "I going to visit my grandma.", right: "I'm going to visit my grandma.", why: "You need am / is / are before going to." },
       { wrong: "She is going to buys flowers.", right: "She is going to buy flowers.", why: "After going to, use the base verb: buy, not buys." },
-      { wrong: "I would like travel to Đà Lạt.", right: "I would like to travel to Đà Lạt.", why: "would like + to + verb." },
+      { wrong: "I would like travel to Harrogate.", right: "I would like to travel to Harrogate.", why: "would like + to + verb." },
     ],
     practice: [
       {
@@ -137,10 +137,10 @@ export const A1_12: CourseUnit = {
         instruction: "Choose the best answer.",
         items: [
           { q: "My parents ___ going to clean the house.", options: ["is", "are"], answer: 1 },
-          { q: "I'm going to ___ my cousins at Tết.", options: ["visit", "visiting", "visited"], answer: 0 },
+          { q: "I'm going to ___ my cousins at Christmas.", options: ["visit", "visiting", "visited"], answer: 0 },
           { q: "Would you like ___ to my party?", options: ["come", "to come", "coming"], answer: 1 },
-          { q: "___ your brother going to make bánh chưng?", options: ["Are", "Is", "Am"], answer: 1 },
-          { q: "We ___ going to stay at home this Tết. We're going to travel.", options: ["aren't", "isn't"], answer: 0 },
+          { q: "___ your brother going to make mince pies?", options: ["Are", "Is", "Am"], answer: 1 },
+          { q: "We ___ going to stay at home this Christmas. We're going to travel.", options: ["aren't", "isn't"], answer: 0 },
         ],
       },
       {
@@ -148,9 +148,9 @@ export const A1_12: CourseUnit = {
         title: "B. Write be going to + verb",
         instruction: "Use be going to and the verb in brackets.",
         items: [
-          "Next week, my sister (buy) [[is going to buy|'s going to buy]] a new áo dài.",
+          "Next week, my sister (buy) [[is going to buy|'s going to buy]] a new dress.",
           "We (watch) [[are going to watch|'re going to watch]] the fireworks at the lake.",
-          "I (not / eat) [[am not going to eat|'m not going to eat]] too many sweets this Tết.",
+          "I (not / eat) [[am not going to eat|'m not going to eat]] too many sweets this Christmas.",
           "My friends (have) [[are going to have|'re going to have]] a party on Saturday.",
           "Dad (decorate) [[is going to decorate|'s going to decorate]] the house with flowers.",
         ],
@@ -160,7 +160,7 @@ export const A1_12: CourseUnit = {
         title: "C. would like to",
         instruction: "Write would like to and the verb in brackets.",
         items: [
-          "My mum (go) [[would like to go|'d like to go]] to Huế next spring.",
+          "My mum (go) [[would like to go|'d like to go]] to York next spring.",
           "We (invite) [[would like to invite|'d like to invite]] you to our party.",
           "(you / come) [[Would you like to come]] to my birthday party?",
         ],
@@ -170,7 +170,7 @@ export const A1_12: CourseUnit = {
         title: "D. Find and correct the mistake",
         instruction: "Each sentence has one mistake. Write the correct sentence.",
         items: [
-          { q: "We are going to visiting Hội An.", answer: "We are going to visit Hội An." },
+          { q: "We are going to visiting Bath.", answer: "We are going to visit Bath." },
           { q: "He going to make a cake.", answer: "He is going to make a cake." },
           { q: "I would like go to the fireworks.", answer: "I would like to go to the fireworks." },
         ],
@@ -182,7 +182,7 @@ export const A1_12: CourseUnit = {
     title: "A birthday party",
     context: "You will hear two classmates, Laura and Ben. Laura is planning a party.",
     speakers: {
-      Laura: "student, teenage girl, Vietnamese accent, excited",
+      Laura: "student, teenage girl, excited",
       Ben: "student, teenage boy, Australian accent, friendly",
     },
     script: [
@@ -190,7 +190,7 @@ export const A1_12: CourseUnit = {
       ["Ben", "Yes, I'd love to! When is it?"],
       ["Laura", "My birthday is on the twelfth of March, but the party is on Saturday, the fourteenth."],
       ["Ben", "The fourteenth of March. OK. Where is it going to be?"],
-      ["Laura", "At my house. It's on Trần Phú Street, number thirty."],
+      ["Laura", "At my house. It's on High Street, number thirty."],
       ["Ben", "Great. What are you going to do?"],
       ["Laura", "We're going to eat pizza and play games. And my brother is going to play the guitar."],
       ["Ben", "Cool! What time does it start?"],
@@ -208,7 +208,7 @@ export const A1_12: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why is Laura going to have a party?", options: ["It's Tết.", "It's her birthday.", "It's the end of the school year."], answer: 1 },
+          { q: "Why is Laura going to have a party?", options: ["It's Christmas.", "It's her birthday.", "It's the end of the school year."], answer: 1 },
           { q: "Who is going to play the guitar?", options: ["Laura's brother", "Ben", "Laura"], answer: 0 },
           { q: "What is Ben going to bring?", options: ["pizza", "a guitar", "orange juice"], answer: 2 },
         ],
@@ -220,7 +220,7 @@ export const A1_12: CourseUnit = {
         items: [
           "Laura's birthday: the [[twelfth|12th]] of March",
           "Party: Saturday, the [[fourteenth|14th]] of March",
-          "Place: Laura's house, number [[thirty|30]], Trần Phú Street",
+          "Place: Laura's house, number [[thirty|30]], High Street",
           "Time: [[six|6]] o'clock in the evening",
           "Food: [[pizza]]",
           "Number of friends: [[ten|10]]",
@@ -265,7 +265,7 @@ export const A1_12: CourseUnit = {
   speaking: {
     part1: [
       "What is your favourite festival?",
-      "What do you usually do at Tết?",
+      "What do you usually do at Christmas?",
       "Do you like parties? Why / why not?",
       "What are you going to do next weekend?",
     ],
@@ -274,14 +274,14 @@ export const A1_12: CourseUnit = {
       points: ["what it is and when it is", "who is going to be there", "what you are going to do"],
       explain: "and say why you are happy about it.",
     },
-    notes: ["Mid-Autumn Festival: 15th day, 8th lunar month", "grandma's house in Hưng Yên, all my cousins", "going to make paper lanterns, eat mooncakes", "evening: watch the lion dance in the street", "happy: see my cousins again"],
+    notes: ["Bonfire Night: the fifth of November", "grandma's house in Ely, all my cousins", "going to make a bonfire, eat toffee apples", "evening: watch the fireworks in the park", "happy: see my cousins again"],
     model: {
       band: "A1 model",
       text:
-        "I'd like to talk about the Mid-Autumn Festival. It's on the fifteenth day of the eighth lunar month. This year, I'm going to celebrate it at my grandma's house in Hưng Yên. All my cousins are going to be there. We're going to make paper lanterns and eat mooncakes. In the evening, we're going to watch the lion dance in the street. I'm very happy because I'd like to see all my cousins again.",
+        "I'd like to talk about Bonfire Night. It's on the fifth of November. This year, I'm going to celebrate it at my grandma's house in Ely. All my cousins are going to be there. We're going to make a bonfire and eat toffee apples. In the evening, we're going to watch the fireworks in the park. I'm very happy because I'd like to see all my cousins again.",
     },
     part3: [
-      "Why do children love Tết?",
+      "Why do children love Christmas?",
       "How do people in your family celebrate birthdays?",
       "Which festival in another country would you like to see?",
     ],
@@ -319,20 +319,20 @@ export const A1_12: CourseUnit = {
   study: {
     grammar: [
       ["we're going to + verb", "we're going to clean the house", "a plan for the future"],
-      ["he / she is going to + verb", "My dad is going to buy a small peach tree", "another person's plan"],
-      ["I'm going to + verb", "I'm going to visit my teachers", "my plan"],
+      ["he / she is going to + verb", "My dad is going to buy a small Christmas tree", "another person's plan"],
+      ["I'm going to + verb", "I'm going to visit my best friend", "my plan"],
       ["would like to + verb", "I would like to be a better student", "a wish; polite"],
     ],
     vocab: [
       ["festival", "a special time when people celebrate"],
       ["celebrate", "do something special for an important day"],
-      ["lucky money", "money in a red envelope at Tết"],
+      ["stocking", "a big red sock for presents at Christmas"],
       ["wrap", "put leaves or paper around something"],
       ["wish", "something you hope for"],
       ["invite", "ask someone to come to a party"],
     ],
-    phrases: ["the Lunar New Year", "the biggest festival", "make bánh chưng", "on the first day of Tết", "a time for wishes", "Would you like to come?", "I'd love to!", "on the twelfth of March"],
-    sentences: ["Tết is also a time for wishes.", "Would you like to come?", "I'd like to learn how to wrap them well!"],
+    phrases: ["Boxing Day", "the biggest festival", "make mince pies", "on Christmas Day", "a time for wishes", "Would you like to come?", "I'd love to!", "on the twelfth of March"],
+    sentences: ["Christmas is also a time for wishes.", "Would you like to come?", "I'm going to wrap the presents too!"],
   },
 
   review: [
@@ -341,12 +341,12 @@ export const A1_12: CourseUnit = {
       title: "Unit review",
       instruction: "Complete the sentences. Write one word or number in each gap.",
       items: [
-        "We're [[going]] to visit our grandparents at Tết.",
+        "We're [[going]] to visit our grandparents at Christmas.",
         "My sister [[is]] going to make a cake for the party.",
         "Would you like [[to]] come to my party?",
-        "Children get [[lucky]] money in red envelopes.",
+        "Children get small presents in red [[stockings]].",
         "December is the [[twelfth|12th]] month of the year.",
-        "Tết is the biggest [[festival]] in Vietnam.",
+        "Christmas is the biggest [[festival]] in Britain.",
       ],
     },
   ],

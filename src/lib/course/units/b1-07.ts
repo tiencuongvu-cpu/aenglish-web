@@ -29,13 +29,13 @@ export const B1_07: CourseUnit = {
 
   reading: {
     title: "A second life for a plastic bottle",
-    lead: "Millions of plastic bottles are used in Vietnam every day. We followed some of them to find out where they go next.",
+    lead: "Millions of plastic bottles are used in Britain every day. We followed some of them to find out where they go next.",
     paras: [
-      "A plastic water bottle is used for a few minutes, but it can stay in the environment for hundreds of years. In Vietnam, as in many countries, only a small part of all plastic waste is recycled. The rest is buried in landfill sites, burned, or carried by rivers to the sea. So what happens to the bottles that are saved? We visited Green Loop, a small recycling company near Hà Nội, to find out.",
-      "The process starts on the street. Empty bottles are collected by families, schools and street collectors, who sell them by the kilo. At Green Loop, the bottles are weighed when they arrive. Last year, more than 3,000 tonnes of plastic were brought to the company, mostly from Hà Nội and Bắc Ninh.",
+      "A plastic water bottle is used for a few minutes, but it can stay in the environment for hundreds of years. In Britain, as in many countries, only a small part of all plastic waste is recycled. The rest is buried in landfill sites, burned, or carried by rivers to the sea. So what happens to the bottles that are saved? We visited Green Loop, a small recycling company near London, to find out.",
+      "The process starts on the street. Empty bottles are collected from homes, schools and recycling bins by small collection companies, who sell them by the kilo. At Green Loop, the bottles are weighed when they arrive. Last year, more than 3,000 tonnes of plastic were brought to the company, mostly from London and Coventry.",
       "Next, the bottles are sorted. Workers separate them by colour, because clear plastic can be made into more products and is sold at a higher price. Caps and labels are removed, as they are made of a different kind of plastic. \"Sorting is the most important stage,\" says Mr Luke Turner, the manager. \"If one wrong item gets into a machine, a whole batch can be ruined.\"",
       "After sorting, the bottles are washed in hot water to remove dirt, glue and old drinks. Then they are cut by a machine into small pieces called flakes. The flakes are dried and packed into large bags. Finally, they are melted and pressed into thin threads. These threads are used to make clothes, bags and even carpets. Around twenty-five bottles are needed for one warm jacket.",
-      "The company was started in 2016 by Mr Turner and two friends. At first, everything was done by hand in a small yard behind his house. In 2021, the first large machine was bought with help from a bank loan, and since then the company has grown quickly. Today, sixty people are employed there, and many of them were street collectors before.",
+      "The company was started in 2016 by Mr Turner and two friends. At first, everything was done by hand in a small yard behind his house. In 2021, the first large machine was bought with help from a bank loan, and since then the company has grown quickly. Today, sixty people are employed there, and many of them were collectors before.",
       "Recycling is not a perfect answer, Mr Turner admits. Plastic cannot be recycled forever, and the process uses a lot of water and electricity. His advice is simple: \"The best bottle is the one that is never made. So bring your own bottle when you can. But if you do buy one, please don't throw it in the river. Put it in a recycling bag, and it will be given a second life.\"",
     ],
     words: 0,
@@ -45,7 +45,7 @@ export const B1_07: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "What is the main purpose of the report?", options: ["to explain how plastic bottles are recycled at one company", "to compare recycling in Vietnam and other countries", "to ask readers to work for a recycling company"], answer: 0 },
+          { q: "What is the main purpose of the report?", options: ["to explain how plastic bottles are recycled at one company", "to compare recycling in Britain and other countries", "to ask readers to work for a recycling company"], answer: 0 },
           { q: "Why are the bottles separated by colour?", options: ["Coloured plastic is easier to wash.", "Clear plastic can be sold for more money.", "Machines cannot cut coloured plastic."], answer: 1 },
           { q: "What does Mr Turner think is the best way to reduce plastic waste?", options: ["recycling every bottle", "buying more machines", "not buying plastic bottles in the first place"], answer: 2 },
         ],
@@ -56,7 +56,7 @@ export const B1_07: CourseUnit = {
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
-          { q: "Most plastic waste in Vietnam is recycled.", answer: "FALSE" },
+          { q: "Most plastic waste in Britain is recycled.", answer: "FALSE" },
           { q: "The bottles are weighed when they arrive at Green Loop.", answer: "TRUE" },
           { q: "Green Loop sells its plastic thread to companies in other countries.", answer: "NOT GIVEN" },
           { q: "Green Loop used large machines from the start.", answer: "FALSE" },
@@ -86,7 +86,7 @@ export const B1_07: CourseUnit = {
         title: "IELTS Reading: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
-          "Street collectors sell the bottles by the [[kilo]].",
+          "Collection companies sell the bottles by the [[kilo]].",
           "Last year, more than [[3,000 tonnes|3000 tonnes]] of plastic were brought to Green Loop.",
           "The small pieces of cut plastic are called [[flakes]].",
           "Around [[twenty-five|25]] bottles are needed to make one warm jacket.",
@@ -205,11 +205,11 @@ export const B1_07: CourseUnit = {
 
   listening: {
     title: "A visit to a recycling centre",
-    context: "You will hear a guide at a recycling centre in Hải Phòng. She is showing two secondary school students, Max and Zoe, around the centre on a school visit.",
+    context: "You will hear a guide at a recycling centre in Liverpool. She is showing two secondary school students, Max and Zoe, around the centre on a school visit.",
     speakers: {
-      Guide: "female, Vietnamese, centre guide in her thirties, clear and friendly",
-      Max: "male, Vietnamese, teenage school student, curious",
-      Zoe: "female, Vietnamese, teenage school student, lively",
+      Guide: "female, centre guide in her thirties, clear and friendly",
+      Max: "male, teenage school student, curious",
+      Zoe: "female, teenage school student, lively",
     },
     script: [
       ["Guide", "Good morning, everyone, and welcome to Sea Breeze Recycling Centre. My name's Jane, and I'm your guide today. Can you all hear me at the back?"],
@@ -304,7 +304,7 @@ export const B1_07: CourseUnit = {
     },
     notes: [
       "bring my own water bottle and shopping bag",
-      "started 2023, after a school clean-up at Đồ Sơn beach",
+      "started 2023, after a school clean-up at Blackpool beach",
       "bottle filled at home every morning; cloth bag in my backpack",
       "market with mum: vegetables put straight into my bag",
       "important: plastic stays hundreds of years; small actions add up",
@@ -312,7 +312,7 @@ export const B1_07: CourseUnit = {
     model: {
       band: "around Band 6",
       text:
-        "I'm going to talk about something very simple that I do every day: I bring my own water bottle and my own shopping bag.\n\nI started doing this in 2023, after a clean-up day at Đồ Sơn beach with my school. In just two hours, more than a hundred plastic bottles were collected by my class alone, and I was really shocked.\n\nSo now, my metal bottle is filled with water at home every morning, and I keep a cloth bag in my backpack. When I go to the market with my mum, the vegetables are put straight into my bag, so we don't need any plastic ones. At first, some sellers thought it was a bit strange, but now they know me.\n\nI think it's important because plastic stays in the environment for hundreds of years. Of course, one person can't solve the problem, but if everybody does something small, it will make a big difference.",
+        "I'm going to talk about something very simple that I do every day: I bring my own water bottle and my own shopping bag.\n\nI started doing this in 2023, after a clean-up day at Blackpool beach with my school. In just two hours, more than a hundred plastic bottles were collected by my class alone, and I was really shocked.\n\nSo now, my metal bottle is filled with water at home every morning, and I keep a cloth bag in my backpack. When I go to the market with my mum, the vegetables are put straight into my bag, so we don't need any plastic ones. At first, some sellers thought it was a bit strange, but now they know me.\n\nI think it's important because plastic stays in the environment for hundreds of years. Of course, one person can't solve the problem, but if everybody does something small, it will make a big difference.",
     },
     part3: [
       "Why do some people not recycle their rubbish?",
@@ -350,7 +350,7 @@ export const B1_07: CourseUnit = {
         label: "Writing 2 · IELTS Task 1 (short version)",
         task: 1,
         prompt:
-          "The diagram below shows how food waste from markets is turned into compost at a centre in Hưng Yên (practice data). The table lists the stages shown in the diagram. Summarise the information by selecting and reporting the main features. (compost = a natural material that helps plants grow; rice husks = the dry outside parts of rice grains)",
+          "The diagram below shows how food waste from markets is turned into compost at a centre in Ely (practice data). The table lists the stages shown in the diagram. Summarise the information by selecting and reporting the main features. (compost = a natural material that helps plants grow; rice husks = the dry outside parts of rice grains)",
         table: {
           caption: "From market waste to compost: the stages in the diagram",
           head: ["Stage", "What the diagram shows"],
@@ -373,7 +373,7 @@ export const B1_07: CourseUnit = {
           { role: "Body 2", idea: "Stages 5 to 8", develop: ["Next, … is mixed with …", "After that, … Finally, …"] },
         ],
         model:
-          "The diagram shows how food waste from markets is turned into compost at a centre in Hưng Yên.\n\nOverall, there are eight stages in the process. It begins with the collection of waste from markets and ends when bags of compost are sold to farmers.\n\nFirst, food waste is collected from markets every evening and taken to the centre by truck. There, any plastic and metal is removed by hand, and the waste is cut into small pieces by a machine.\n\nNext, the waste is mixed with rice husks and left in long piles for eight weeks, and the piles are turned every three days. After that, the compost is passed through a screen to remove large pieces. Finally, it is packed into 20 kg bags and sold to farmers.",
+          "The diagram shows how food waste from markets is turned into compost at a centre in Ely.\n\nOverall, there are eight stages in the process. It begins with the collection of waste from markets and ends when bags of compost are sold to farmers.\n\nFirst, food waste is collected from markets every evening and taken to the centre by truck. There, any plastic and metal is removed by hand, and the waste is cut into small pieces by a machine.\n\nNext, the waste is mixed with rice husks and left in long piles for eight weeks, and the piles are turned every three days. After that, the compost is passed through a screen to remove large pieces. Finally, it is packed into 20 kg bags and sold to farmers.",
         trap: "A process is not one event in the past, so use the present simple passive: \"is collected\", \"are turned\", not \"was collected\". Do not copy the stages as a list of notes; write full sentences with sequence words (First, Next, After that, Finally).",
       },
     ],

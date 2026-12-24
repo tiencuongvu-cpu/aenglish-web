@@ -21,21 +21,21 @@ export const A2_10: CourseUnit = {
   warmup: {
     intro: "Work with a partner. Think about animals and the countryside.",
     questions: [
-      "What wild animals live in Vietnam?",
+      "What wild animals live in your country?",
       "When did you last go to the countryside or a park? What did you see?",
       "What should people NOT do in a forest?",
     ],
   },
 
   reading: {
-    title: "Welcome to Mây Trắng Nature Park",
-    lead: "A leaflet for visitors to a forest park in the hills of Ninh Bình.",
+    title: "Welcome to Whitecloud Nature Park",
+    lead: "A leaflet for visitors to a forest park in the hills of Yorkshire.",
     paras: [
-      "Mây Trắng Nature Park is a large forest in the hills, two hours from Hà Nội. More than 300 kinds of birds live here, and you can also see monkeys, deer, butterflies and many rare plants. The oldest tree in the park is about 800 years old.",
+      "Whitecloud Nature Park is a large forest in the hills, two hours from Leeds. More than 300 kinds of birds live here, and you can also see squirrels, deer, butterflies and many rare plants. The oldest tree in the park is about 800 years old.",
       "There are four walking paths. The Lake Path is short and flat, so it is good for families with young children. The Cave Path is 12 kilometres long and very steep. It is too difficult for small children, and it is not safe enough after rain. You should start it before nine o'clock in the morning.",
-      "Please help us to protect the animals. You shouldn't feed the monkeys, because our food can make them ill. You should walk quietly and stay on the paths. Don't pick the flowers, and take all your rubbish home with you. There aren't enough bins in the forest, and plastic is dangerous for wild animals.",
+      "Please help us to protect the animals. You shouldn't feed the squirrels, because our food can make them ill. You should walk quietly and stay on the paths. Don't pick the flowers, and take all your rubbish home with you. There aren't enough bins in the forest, and plastic is dangerous for wild animals.",
       "When should you visit? The best months are March, April, October and November. In summer, it is often too hot for long walks. In January, it is sometimes not warm enough for butterflies, so you won't see many. But every April, thousands of them fly through the valley.",
-      "Tickets cost 60,000 dong for adults and 30,000 dong for children. You can stay the night in a small wooden house near the lake, but you should book early. For more information, visit our office at the main gate.",
+      "Tickets cost £8 for adults and £4 for children. You can stay the night in a small wooden house near the lake, but you should book early. For more information, visit our office at the main gate.",
     ],
     words: 0,
     tasks: [
@@ -45,7 +45,7 @@ export const A2_10: CourseUnit = {
         instruction: "Choose the best answer.",
         items: [
           { q: "Who is the leaflet for?", options: ["people who work in the park", "visitors to the park", "children at school"], answer: 1 },
-          { q: "Why shouldn't visitors feed the monkeys?", options: ["The food can make the monkeys ill.", "The monkeys are dangerous.", "The food is too expensive."], answer: 0 },
+          { q: "Why shouldn't visitors feed the squirrels?", options: ["The food can make the squirrels ill.", "The squirrels are dangerous.", "The food is too expensive."], answer: 0 },
           { q: "When is the best time to visit?", options: ["in summer", "in January", "in spring or autumn"], answer: 2 },
         ],
       },
@@ -55,9 +55,9 @@ export const A2_10: CourseUnit = {
         instruction:
           "Do these sentences agree with the leaflet? Write TRUE if the sentence agrees with the text, FALSE if the text says the opposite, or NOT GIVEN if the text does not say.",
         items: [
-          { q: "The park is two hours from Hà Nội.", answer: "TRUE" },
+          { q: "The park is two hours from London.", answer: "TRUE" },
           { q: "The Cave Path is a good walk for young children.", answer: "FALSE" },
-          { q: "The monkeys in the park sometimes take food from visitors' bags.", answer: "NOT GIVEN" },
+          { q: "The squirrels in the park sometimes take food from visitors' bags.", answer: "NOT GIVEN" },
           { q: "There are a lot of bins along the paths.", answer: "FALSE" },
           { q: "The wooden houses near the lake are expensive.", answer: "NOT GIVEN" },
           { q: "In April, you can see thousands of butterflies.", answer: "TRUE" },
@@ -70,7 +70,7 @@ export const A2_10: CourseUnit = {
         items: [
           "More than [[300]] kinds of birds live in the park.",
           "The Cave Path is [[12|twelve]] kilometres long.",
-          "A child's ticket costs [[30,000|30000]] dong.",
+          "A child's ticket costs £[[4|four]].",
           "Visitors can stay the night in a small [[wooden house]] near the lake.",
         ],
       },
@@ -86,7 +86,7 @@ export const A2_10: CourseUnit = {
       ["rare", "adj", "not common; there are not many of them", "This bird is very rare. There are only a few left."],
       ["protect", "verb", "keep someone or something safe", "Sun cream protects your skin."],
       ["feed", "verb (fed, fed)", "give food to a person or an animal", "My grandmother feeds the chickens every morning."],
-      ["wild", "adj", "living in nature, not with people", "Wild elephants still live in some parts of Đắk Lắk."],
+      ["wild", "adj", "living in nature, not with people", "Wild deer still live in many parts of Dorset."],
       ["rubbish", "noun (uncountable)", "things you throw away because you don't need them", "Please put your rubbish in the bin."],
       ["valley", "noun", "low land between hills or mountains", "There are rice fields all along the valley."],
     ],
@@ -97,7 +97,7 @@ export const A2_10: CourseUnit = {
         title: "Use the new words",
         instruction: "Complete each sentence with a word from the list above. Change the form if you need to.",
         items: [
-          "Monkeys, deer and other [[wild]] animals live in this forest.",
+          "Squirrels, deer and other [[wild]] animals live in this forest.",
           "Please don't [[feed]] the fish in the lake.",
           "There was a lot of [[rubbish]] on the beach after the festival.",
           "Some [[rare]] plants grow only in this forest.",
@@ -110,10 +110,10 @@ export const A2_10: CourseUnit = {
 
   grammar: {
     title: "should / shouldn't; too and enough",
-    notice: "Find these in the leaflet: You should start it before nine o'clock. / You shouldn't feed the monkeys. / It is too difficult for small children. / It is not safe enough after rain. / There aren't enough bins in the forest. Which sentences give advice? Which sentences talk about a problem?",
+    notice: "Find these in the leaflet: You should start it before nine o'clock. / You shouldn't feed the squirrels. / It is too difficult for small children. / It is not safe enough after rain. / There aren't enough bins in the forest. Which sentences give advice? Which sentences talk about a problem?",
     rules: [
       ["should + verb (no to)", "You should walk quietly and stay on the paths", "Advice: it is a good idea."],
-      ["shouldn't + verb", "You shouldn't feed the monkeys", "Advice: it is a bad idea."],
+      ["shouldn't + verb", "You shouldn't feed the squirrels", "Advice: it is a bad idea."],
       ["too + adjective (+ for someone)", "It is too difficult for small children", "More than is OK. This is a problem."],
       ["(not) + adjective + enough", "it is not safe enough after rain", "enough comes AFTER an adjective."],
       ["enough + noun", "There aren't enough bins in the forest", "enough comes BEFORE a noun."],
@@ -175,11 +175,11 @@ export const A2_10: CourseUnit = {
 
   listening: {
     title: "Before the walk",
-    context: "You will hear a park ranger at Mây Trắng Nature Park. He talks to two students, Lily and Leo, before a school walk.",
+    context: "You will hear a park ranger at Whitecloud Nature Park. He talks to two students, Lily and Leo, before a school walk.",
     speakers: {
-      Ranger: "male, Vietnamese accent, park ranger, friendly and clear",
-      Lily: "female, Vietnamese teenager, curious",
-      "Leo": "male, Vietnamese teenager, a bit nervous",
+      Ranger: "male, park ranger, friendly and clear",
+      Lily: "female teenager, curious",
+      "Leo": "male teenager, a bit nervous",
     },
     script: [
       ["Ranger", "Good morning, everyone! My name's Kevin, and I'm a ranger here. Welcome to the park."],
@@ -187,8 +187,8 @@ export const A2_10: CourseUnit = {
       ["Ranger", "Well, I look after the forest and the animals, and I help visitors. Today we're going to walk the Lake Path. It's about three kilometres, so it isn't too long."],
       ["Leo", "Will we see any animals?"],
       ["Ranger", "I hope so! Early in the morning, you can often see deer near the lake. They come down from the hill to drink. But they're very shy, so you should be quiet."],
-      ["Lily", "What about monkeys?"],
-      ["Ranger", "The monkeys usually stay high in the trees, so look up, not down! And if you see a snake, don't touch it. Just walk away slowly."],
+      ["Lily", "What about squirrels?"],
+      ["Ranger", "The squirrels usually stay high in the trees, so look up, not down! And if you see a snake, don't touch it. Just walk away slowly."],
       ["Leo", "A snake? Are they dangerous?"],
       ["Ranger", "Most of them aren't, but you shouldn't go near them. Now, has everyone got enough water?"],
       ["Lily", "I've only got a small bottle."],
@@ -205,7 +205,7 @@ export const A2_10: CourseUnit = {
         instruction: "Listen once. Choose the best answer.",
         items: [
           { q: "What is Kevin's job?", options: ["teacher", "park ranger", "bus driver"], answer: 1 },
-          { q: "Why should the students be quiet?", options: ["The monkeys are sleeping.", "Other visitors are reading.", "The deer are shy."], answer: 2 },
+          { q: "Why should the students be quiet?", options: ["The squirrels are sleeping.", "Other visitors are reading.", "The deer are shy."], answer: 2 },
           { q: "What should you do if you see a snake?", options: ["walk away slowly", "take a photo", "touch it gently"], answer: 0 },
         ],
       },
@@ -217,7 +217,7 @@ export const A2_10: CourseUnit = {
           "Today's walk: the [[Lake]] Path",
           "Length: about [[three|3]] kilometres",
           "Best time to see deer: early in the [[morning]]",
-          "Monkeys: usually high in the [[trees]]",
+          "Squirrels: usually high in the [[trees]]",
           "Water tap: at the visitor centre, next to the main [[gate]]",
           "Lunch at the lake: [[half past eleven|11.30|11:30]]",
         ],
@@ -271,11 +271,11 @@ export const A2_10: CourseUnit = {
       points: ["where it is", "when you went there and who you went with", "what you saw and did there"],
       explain: "and explain how you felt there.",
     },
-    notes: ["Ba Bể Lake, Bắc Kạn", "last summer, my class, 2 days", "boat trip, big cave, birds, small fish", "noon: too hot to walk, sat under trees", "felt calm + happy; want to go back"],
+    notes: ["Lake Windermere, Cumbria", "last summer, my class, 2 days", "boat trip, big cave, birds, small fish", "noon: too hot to walk, sat under trees", "felt calm + happy; want to go back"],
     model: {
       band: "around Band 4",
       text:
-        "I want to talk about Ba Bể Lake. It is in Bắc Kạn province, in the north of Vietnam. I went there last summer with my class, and we stayed for two days.\n\nOn the first day, we took a boat on the lake and we went into a big cave. It was dark and a little bit scary, but very interesting. We saw many birds and some small fish in the water. At lunchtime it was too hot to walk, so we sat under the trees and talked.\n\nI felt very calm and happy there, because it was quiet and the air was clean. I think everyone should visit this place. I want to go back with my family.",
+        "I want to talk about Lake Windermere. It is in Cumbria, in the north of England. I went there last summer with my class, and we stayed for two days.\n\nOn the first day, we took a boat on the lake and we went into a big cave. It was dark and a little bit scary, but very interesting. We saw many birds and some small fish in the water. At lunchtime it was too hot to walk, so we sat under the trees and talked.\n\nI felt very calm and happy there, because it was quiet and the air was clean. I think everyone should visit this place. I want to go back with my family.",
     },
     part3: [
       "Should children learn about animals at school? Why?",
@@ -284,7 +284,7 @@ export const A2_10: CourseUnit = {
     ],
     phrases: [
       "I want to talk about …",
-      "It is in … province, in the … of Vietnam.",
+      "It is in …, in the … of England.",
       "I went there … with …",
       "It was too … to …, so we …",
       "I felt … because …",
@@ -307,7 +307,7 @@ export const A2_10: CourseUnit = {
           { role: "Close", idea: "Friendly ending", develop: ["See you soon,"] },
         ],
         model:
-          "Hi Rosie,\n\nLast weekend I went to Mây Trắng Nature Park with my family. It was amazing! We walked the Lake Path and saw two deer and lots of colourful butterflies.\n\nYou should go there in spring, because in summer it's too hot for long walks. You should also take enough water, because there aren't any shops in the forest. And don't forget good shoes!\n\nSee you soon,\nTara",
+          "Hi Rosie,\n\nLast weekend I went to Whitecloud Nature Park with my family. It was amazing! We walked the Lake Path and saw two deer and lots of colourful butterflies.\n\nYou should go there in spring, because in summer it's too hot for long walks. You should also take enough water, because there aren't any shops in the forest. And don't forget good shoes!\n\nSee you soon,\nTara",
         trap: "Don't write \"should to\". Write \"You should go\", \"You shouldn't forget\".",
       },
       {
@@ -323,8 +323,8 @@ export const A2_10: CourseUnit = {
           { role: "Advice", idea: "One piece of advice", develop: ["you shouldn't …"] },
         ],
         model:
-          "My favourite animal is the water buffalo. It is big and strong, with grey skin and long, curved horns. Buffaloes live in the countryside, near rice fields and rivers. They eat grass and other plants. When the weather is too hot, they lie in the water for hours. Farmers in Vietnam work with buffaloes, and children often ride on their backs. Buffaloes are usually calm, but you shouldn't stand too close behind them!",
-        trap: "Use too only for a problem. \"The buffalo is too beautiful\" is wrong. Write \"very beautiful\".",
+          "My favourite animal is the Highland cow. It is big and strong, with long red hair and long, curved horns. Highland cows live in the countryside in Scotland, on hills and near rivers. They eat grass and other plants. When the weather is too hot, they stand in the river for hours. Farmers in Scotland keep them on their farms, and tourists love taking photos of them. Highland cows are usually calm, but you shouldn't stand too close behind them!",
+        trap: "Use too only for a problem. \"The Highland cow is too beautiful\" is wrong. Write \"very beautiful\".",
       },
     ],
   },
@@ -332,7 +332,7 @@ export const A2_10: CourseUnit = {
   study: {
     grammar: [
       ["should + verb", "You should start it before nine o'clock in the morning", "advice: a good idea"],
-      ["shouldn't + verb", "You shouldn't feed the monkeys", "advice: a bad idea"],
+      ["shouldn't + verb", "You shouldn't feed the squirrels", "advice: a bad idea"],
       ["too + adjective", "It is too difficult for small children", "more than is OK: a problem"],
       ["not enough + noun", "There aren't enough bins in the forest", "enough comes before a noun"],
     ],

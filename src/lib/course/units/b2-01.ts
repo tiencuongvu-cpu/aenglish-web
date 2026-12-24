@@ -29,10 +29,10 @@ export const B2_01: CourseUnit = {
 
   reading: {
     title: "The violin in the cupboard",
-    lead: "Sarah had always been 'the sensible one' in her family. Then, one wet afternoon in Nam Định, she found something that made her ask who she really was.",
+    lead: "Sarah had always been 'the sensible one' in her family. Then, one wet afternoon in Leicester, she found something that made her ask who she really was.",
     paras: [
-      "I grew up believing that I knew exactly who I was. My parents were both accountants, my older brother was already studying finance by the time I started secondary school, and the conversation at our dinner table was mostly about numbers. I was quiet and careful, I always finished my homework early, and relatives liked to call me 'the sensible one'. I never questioned the label. In fact, I was rather proud of it. When I chose to study economics at university in Hà Nội, nobody was surprised, least of all me.",
-      "The afternoon that changed things came in the summer of my second year. My grandmother had died the previous spring, and my mother had asked me to help her clear the old family house in Nam Định before it was sold. It was raining heavily, and we were sorting through a cupboard full of blankets when my hand touched something hard. Underneath the blankets, wrapped in a faded silk scarf, there was a violin case. I had visited that house almost every Tết for nineteen years, but I had never seen it before.",
+      "I grew up believing that I knew exactly who I was. My parents were both accountants, my older brother was already studying finance by the time I started secondary school, and the conversation at our dinner table was mostly about numbers. I was quiet and careful, I always finished my homework early, and relatives liked to call me 'the sensible one'. I never questioned the label. In fact, I was rather proud of it. When I chose to study economics at university in London, nobody was surprised, least of all me.",
+      "The afternoon that changed things came in the summer of my second year. My grandmother had died the previous spring, and my mother had asked me to help her clear the old family house in Leicester before it was sold. It was raining heavily, and we were sorting through a cupboard full of blankets when my hand touched something hard. Underneath the blankets, wrapped in a faded silk scarf, there was a violin case. I had visited that house almost every Christmas for nineteen years, but I had never seen it before.",
       "Inside the case, along with the violin, there was a bundle of letters and a black-and-white photograph. In the photo, a young woman was standing on a stage, holding the same violin and smiling at someone outside the picture. It took me a moment to realise that the young woman was my grandmother. My mother sat down on the floor beside me. 'She played in a small orchestra before she got married,' she said quietly. 'She stopped when your grandfather's family needed her in the shop. She never liked talking about it.'",
       "I spent the next few weeks reading the letters. Most of them had been written by a friend from the orchestra, and they described rehearsals, concerts in small towns and long journeys on crowded trains. The grandmother I remembered had been a patient, practical woman who ran a shop and kept careful accounts. The woman in the letters was someone else: adventurous, funny and a little rebellious. Both, I slowly understood, had been real. She had simply put one part of herself away, like the violin in the cupboard.",
       "That discovery made me look at my own upbringing differently. I had always assumed that my personality was fixed, that I was careful by nature and that creative people were a different kind of person. Now I wondered how much of 'the sensible one' was really me, and how much was a role I had been given as a child and had accepted without thinking. Psychologists often say that families hand out roles in this way: the clever one, the funny one, the rebel. The roles are rarely chosen, but they can last a lifetime.",
@@ -125,7 +125,7 @@ export const B2_01: CourseUnit = {
       ["by nature", "phrase", "as part of a person's basic character", "My brother is generous by nature."],
       ["drop out of", "phrasal verb", "leave a school or course before it is finished", "He dropped out of the course after a month."],
       ["sign up for", "phrasal verb", "agree to join a course or activity", "I've signed up for a weekend cooking class."],
-      ["anniversary", "noun", "the same date as an important event in an earlier year", "My parents celebrated their twentieth wedding anniversary in Đà Lạt."],
+      ["anniversary", "noun", "the same date as an important event in an earlier year", "My parents celebrated their twentieth wedding anniversary in Harrogate."],
       ["identity", "noun", "who a person is; the qualities that make them different from others", "Language is an important part of our identity."],
     ],
     practice: [
@@ -134,10 +134,10 @@ export const B2_01: CourseUnit = {
         title: "Use the new words",
         instruction: "Complete each sentence with a word or phrase from the list above. Change the form if you need to.",
         items: [
-          "My cousin is very [[adventurous]]: last year she went rock climbing in Hà Giang.",
+          "My cousin is very [[adventurous]]: last year she went rock climbing in the Highlands.",
           "I've [[signed up for]] an online photography course that starts next week.",
           "Don't [[assume]] that he's unfriendly; he's just shy with new people.",
-          "She had a happy [[upbringing]] on a farm outside Thái Bình.",
+          "She had a happy [[upbringing]] on a farm outside Norfolk.",
           "It took me years to [[realise]] how much my parents had done for me.",
           "The old poster on the wall had [[faded]] in the sun.",
         ],
@@ -181,7 +181,7 @@ export const B2_01: CourseUnit = {
           { q: "She was nervous because she ___ in front of an audience before.", options: ["never spoke", "was never speaking", "had never spoken"], answer: 2 },
           { q: "My parents ___ dinner when I got home, so the kitchen smelled wonderful.", options: ["were cooking", "cooked", "have cooked"], answer: 0 },
           { q: "He didn't recognise his old school. It ___ completely.", options: ["changed", "had changed", "was changing"], answer: 1 },
-          { q: "We ___ along the beach in Quy Nhơn when we saw a group of dolphins.", options: ["were walking", "had walked", "walk"], answer: 0 },
+          { q: "We ___ along the beach in Whitby when we saw a group of dolphins.", options: ["were walking", "had walked", "walk"], answer: 0 },
         ],
       },
       {
@@ -190,7 +190,7 @@ export const B2_01: CourseUnit = {
         instruction: "Use the past simple, past continuous or past perfect of the verbs in brackets.",
         items: [
           "When I (open) [[opened]] the door, I saw that someone (leave) [[had left|'d left]] a present on my desk.",
-          "It (rain) [[was raining]] heavily in Sa Pa when we (arrive) [[arrived]], so we couldn't see the mountains.",
+          "It (rain) [[was raining]] heavily in Snowdonia when we (arrive) [[arrived]], so we couldn't see the mountains.",
           "My grandfather (work) [[had worked|had been working|'d worked]] as a teacher for forty years before he retired.",
           "I (not / recognise) [[didn't recognise|did not recognise]] Max at first because he (grow) [[had grown|'d grown]] a beard.",
           "While the teacher (explain) [[was explaining]] the exercise, my phone (ring) [[rang]].",
@@ -203,7 +203,7 @@ export const B2_01: CourseUnit = {
         items: [
           { q: "When I came home, my sister already went to bed.", answer: "When I came home, my sister had already gone to bed." },
           { q: "I was walking to school when I was seeing an old friend.", answer: "I was walking to school when I saw an old friend." },
-          { q: "She had been born in Huế in 2001.", answer: "She was born in Huế in 2001." },
+          { q: "She had been born in York in 2001.", answer: "She was born in York in 2001." },
           { q: "Before that day, I never thought about my grandmother's life.", answer: "Before that day, I had never thought about my grandmother's life." },
         ],
       },
@@ -214,9 +214,9 @@ export const B2_01: CourseUnit = {
     title: "The People Who Made Us: a podcast",
     context: "You will hear part of a podcast. The host, Natalie, talks to two guests, Daniel and Ian, about a person who shaped who they are.",
     speakers: {
-      "Natalie": "female, Vietnamese, podcast host, lively and warm",
-      Daniel: "male, British, English teacher living in Hà Nội, relaxed",
-      "Ian": "male, Vietnamese, software engineer, calm and thoughtful",
+      "Natalie": "female, podcast host, lively and warm",
+      Daniel: "male, British, English teacher living in London, relaxed",
+      "Ian": "male, software engineer, calm and thoughtful",
     },
     script: [
       ["Natalie", "Hello and welcome back to The People Who Made Us, the podcast about the people behind who we are. I'm Natalie, and today I've got two guests in the studio. Daniel, you first. Who did you choose?"],
@@ -228,7 +228,7 @@ export const B2_01: CourseUnit = {
       ["Natalie", "That's brilliant. What did you learn from her?"],
       ["Daniel", "Mainly that being shy and being quiet aren't the same thing. I'm still quiet, but I'm not scared any more. That's partly why I became a teacher, actually."],
       ["Natalie", "Lovely. Ian, what about you?"],
-      ["Ian", "I chose my grandfather. He was a carpenter in Bắc Ninh, and I spent every summer with him until I was about twelve. My parents were working long hours in Hà Nội, so they sent me to the countryside."],
+      ["Ian", "I chose my grandfather. He was a carpenter in Coventry, and I spent every summer with him until I was about twelve. My parents were working long hours in London, so they sent me to the countryside."],
       ["Natalie", "What was he like?"],
       ["Ian", "Very calm. Very patient. He hardly ever raised his voice. I remember one summer I'd broken a chair that he'd spent a week making. I'd been jumping on it, of course. I expected him to shout, but he just handed me a tool and said, \"Now you'll learn how to fix it.\" It took us three days."],
       ["Natalie", "Three days! And did it work?"],
@@ -245,7 +245,7 @@ export const B2_01: CourseUnit = {
         items: [
           { q: "Why did Daniel not want to make friends at his new school?", options: ["He had already changed schools several times.", "He preferred to spend his time on drama.", "The other students were older than him."], answer: 0 },
           { q: "What happened on the first night of the play?", options: ["Daniel's beard fell off.", "Daniel forgot some of his lines.", "Mrs Patel had to go on stage."], answer: 1 },
-          { q: "Why did Ian spend his summers in Bắc Ninh?", options: ["His grandfather was ill.", "He wanted to learn carpentry.", "His parents were busy working in the city."], answer: 2 },
+          { q: "Why did Ian spend his summers in Coventry?", options: ["His grandfather was ill.", "He wanted to learn carpentry.", "His parents were busy working in the city."], answer: 2 },
           { q: "What does Ian say he learned from his grandfather?", options: ["how to deal calmly with mistakes", "how to write software", "how to build furniture quickly"], answer: 0 },
         ],
       },
@@ -289,7 +289,7 @@ export const B2_01: CourseUnit = {
         items: [
           { q: "She'd finished her homework before dinner.", options: ["had", "would"], answer: 0 },
           { q: "I'd love to learn the violin.", options: ["had", "would"], answer: 1 },
-          { q: "They'd never been to Hội An before that trip.", options: ["had", "would"], answer: 0 },
+          { q: "They'd never been to Bath before that trip.", options: ["had", "would"], answer: 0 },
           { q: "He'd help you if you asked him.", options: ["had", "would"], answer: 1 },
           { q: "We'd already eaten when the guests arrived.", options: ["had", "would"], answer: 0 },
           { q: "If I were you, I'd call her tonight.", options: ["had", "would"], answer: 1 },
@@ -411,7 +411,7 @@ export const B2_01: CourseUnit = {
         "I [[was]] cooking dinner when my brother called.",
         "He had a strict [[upbringing]], so he still goes to bed at ten every night.",
         "My sister is very [[adventurous]]; she has tried paragliding twice.",
-        "I had never [[met|seen]] my cousin from Canada before last Tết.",
+        "I had never [[met|seen]] my cousin from Canada before last Christmas.",
         "Don't [[assume]] that everyone in a family has the same personality.",
       ],
     },

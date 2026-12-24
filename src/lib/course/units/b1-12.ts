@@ -29,12 +29,12 @@ export const B1_12: CourseUnit = {
 
   reading: {
     title: "Ten years in numbers",
-    lead: "Every year, the small coastal town of Lotus Bay asks its families about their daily lives. This year, it has put ten years of answers together.",
+    lead: "Every year, the small coastal town of Seabrook asks its families about their daily lives. This year, it has put ten years of answers together.",
     paras: [
-      "Every year, the town council of Lotus Bay, a fast-growing town on the central coast, asks 2,000 families about their daily lives. This year, for the first time, it has published ten years of results together. The numbers tell a clear story: life in the town has changed more quickly than most people expected.",
+      "Every year, the town council of Seabrook, a fast-growing town on the south coast, asks 2,000 families about their daily lives. This year, for the first time, it has published ten years of results together. The numbers tell a clear story: life in the town has changed more quickly than most people expected.",
       "The biggest change is in how people pay. In 2015, almost 90% of shopping in the town was paid for in cash. This figure fell steadily for five years and then dropped sharply after 2020, when many people started paying by phone. By 2025, only 25% of payments were made in cash, while phone payments rose from almost zero to 60%. Even street sellers now have a QR code next to their prices.",
       "Food habits have also changed. The number of families who ordered food online at least once a week increased dramatically, from 5% in 2015 to 55% in 2025. However, home cooking has not disappeared. The percentage of families who cook dinner at home most evenings fell only slightly, from 85% to 78%. \"We order food when we're busy,\" says Mrs Robinson, a mother of two, \"but dinner together at home is still the most important part of our day.\"",
-      "Transport shows a mixed picture. Car ownership rose gradually, from 6% of families to 18%, whereas the number of bicycles fell by half. Bus use went up and down: it grew after the town opened new routes in 2017, fell during 2020 and 2021, and then recovered. Although motorbikes are still the most popular way to travel, sales of new motorbikes have levelled off since 2019.",
+      "Transport shows a mixed picture. Car ownership rose gradually, from 64% of families to 76%, whereas the number of bicycles fell by half. Bus use went up and down: it grew after the town opened new routes in 2017, fell during 2020 and 2021, and then recovered. Although cars are still the most popular way to travel, sales of new cars have levelled off since 2019.",
       "Free time has changed too. People spend much more time on screens: the average time spent online outside work or school went up from 1.5 hours a day to 4 hours. In contrast, visits to the town library fell sharply until 2021. Then something surprising happened. After the library opened a café and a games room for teenagers, the number of visitors started to rise again, and in 2025 it reached its highest level in ten years.",
       "What will the next ten years bring? The town council expects online shopping to keep growing, but it is less sure about other trends. \"Numbers can show us what is changing,\" says one of the council's researchers, \"but not always why. For that, you need to talk to people.\"",
     ],
@@ -89,7 +89,7 @@ export const B1_12: CourseUnit = {
         items: [
           "Even street sellers now have a [[QR code]] next to their prices.",
           "In 2025, [[55%]] of families ordered food online at least once a week.",
-          "Car ownership rose from 6% of families to [[18%]].",
+          "Car ownership rose from 64% of families to [[76%]].",
           "Bus use grew after the town opened [[new routes]] in 2017.",
           "Library visits rose again after the library opened a café and a [[games room]].",
         ],
@@ -119,12 +119,12 @@ export const B1_12: CourseUnit = {
         title: "Use the new words",
         instruction: "Complete each sentence with a word or phrase from the list above. Change the form if you need to.",
         items: [
-          "The price of rice rose [[slightly]], from 20,000 to 21,000 dong a kilo.",
+          "The price of bread rose [[slightly]], from £1.20 to £1.25 a loaf.",
           "After a fall in 2020, the number of tourists [[recovered]] in 2022.",
           "Sales went up quickly for two years and then [[levelled off]] at about 500 a month.",
           "The number of visitors [[reached]] 10,000 for the first time in July.",
           "The [[figures]] for last year show that more people are cycling to work.",
-          "Prices rose [[sharply|dramatically]] from 10,000 to 50,000 dong in one month.",
+          "Prices rose [[sharply|dramatically]] from £1 to £5 in one month.",
         ],
       },
     ],
@@ -137,8 +137,8 @@ export const B1_12: CourseUnit = {
       ["verb + adverb", "This figure fell steadily for five years", "rise / fall / increase / decrease / drop + an adverb. Big change: sharply, dramatically. Small change: slightly. Slow and regular: steadily, gradually."],
       ["a / an + adjective + noun", "There was a sharp rise in car ownership.", "The noun form needs an adjective, not an adverb: a sharp rise, a slight fall, a steady increase."],
       ["from … to … / by …", "increased dramatically, from 5% in 2015 to 55% in 2025", "from = the starting number, to = the final number, by = the size of the change (fell by half, rose by 10%)."],
-      ["while / whereas + clause", "Car ownership rose gradually, from 6% of families to 18%, whereas the number of bicycles fell by half.", "Compare two different trends in ONE sentence. Use a comma before whereas or while."],
-      ["However, / In contrast, / Although", "Although motorbikes are still the most popular way to travel, sales of new motorbikes have levelled off since 2019.", "However, and In contrast, start a NEW sentence and need a comma. Although joins two ideas in one sentence."],
+      ["while / whereas + clause", "Car ownership rose gradually, from 64% of families to 76%, whereas the number of bicycles fell by half.", "Compare two different trends in ONE sentence. Use a comma before whereas or while."],
+      ["However, / In contrast, / Although", "Although cars are still the most popular way to travel, sales of new cars have levelled off since 2019.", "However, and In contrast, start a NEW sentence and need a comma. Although joins two ideas in one sentence."],
     ],
     signals: {
       head: ["Verb", "Noun", "Adverb → adjective"],
@@ -162,7 +162,7 @@ export const B1_12: CourseUnit = {
         instruction: "Choose the best answer.",
         items: [
           { q: "Sales rose ___ from 100 to 900 in one year.", options: ["slightly", "dramatically"], answer: 1 },
-          { q: "There was a ___ fall in prices, from 50,000 to 49,000 dong.", options: ["slight", "slightly"], answer: 0 },
+          { q: "There was a ___ fall in prices, from £50 to £49.", options: ["slight", "slightly"], answer: 0 },
           { q: "The number of visitors ___ in 2020.", options: ["fell", "falled"], answer: 0 },
           { q: "___ cash payments fell, phone payments rose.", options: ["However", "While"], answer: 1 },
           { q: "Bus use rose in 2018. ___, it fell in 2020.", options: ["Whereas", "However"], answer: 1 },
@@ -209,7 +209,7 @@ export const B1_12: CourseUnit = {
     context: "You will hear an IELTS writing teacher, Ms Clarke, talking to her student Henry about a line graph. The graph shows the number of visitors to three places in Northbridge, a city, from 2016 to 2024 (practice data).",
     speakers: {
       "Ms Clarke": "female, British, IELTS writing teacher, encouraging",
-      "Henry": "male, Vietnamese accent, seventeen-year-old student, a little unsure",
+      "Henry": "male, seventeen-year-old student, a little unsure",
     },
     script: [
       ["Ms Clarke", "OK, Henry, let's look at your graph together. Can you tell me what it shows?"],
@@ -267,7 +267,7 @@ export const B1_12: CourseUnit = {
       "There was an INcrease in sales. Sales inCREASED.",
       "We saw a DEcrease in visitors. Visitors deCREASED.",
       "It was a REcord year. They reCORDED the show.",
-      "Rice is a big EXport. Vietnam exPORTS rice.",
+      "Whisky is a big EXport. Scotland exPORTS whisky.",
       "I'm making PROgress. I'm proGRESSing slowly.",
       "That's a great PREsent. Let me preSENT the results.",
     ],
@@ -305,7 +305,7 @@ export const B1_12: CourseUnit = {
     model: {
       band: "around Band 6",
       text:
-        "I'm going to talk about how people in my neighbourhood in Thanh Xuân buy food. When I was a child, almost everyone went to the local market every morning. My grandmother went there every day, even when it was raining.\n\nThe change started about five years ago, when food delivery apps became popular. The number of people using them rose sharply in 2020, because people didn't want to go out. Since then, it hasn't really gone down. For example, my mum now orders vegetables and meat on her phone, and she only goes to the market at the weekend.\n\nPeople have different opinions about this. Young people and busy parents love the apps because they save time. In contrast, older people like my grandmother still prefer the market, because they can choose the food themselves and chat with the sellers.\n\nOverall, I think it's mostly a good change, although I feel a bit sad about it. If fewer people go to the market, some small sellers might lose their jobs.",
+        "I'm going to talk about how people in my neighbourhood in Lewisham buy food. When I was a child, almost everyone went to the local market every morning. My grandmother went there every day, even when it was raining.\n\nThe change started about five years ago, when food delivery apps became popular. The number of people using them rose sharply in 2020, because people didn't want to go out. Since then, it hasn't really gone down. For example, my mum now orders vegetables and meat on her phone, and she only goes to the market at the weekend.\n\nPeople have different opinions about this. Young people and busy parents love the apps because they save time. In contrast, older people like my grandmother still prefer the market, because they can choose the food themselves and chat with the sellers.\n\nOverall, I think it's mostly a good change, although I feel a bit sad about it. If fewer people go to the market, some small sellers might lose their jobs.",
     },
     part3: [
       "Why do you think some people find it hard to accept change?",
@@ -375,7 +375,7 @@ export const B1_12: CourseUnit = {
     grammar: [
       ["verb + adverb", "This figure fell steadily for five years", "rise / fall / increase + sharply, steadily, slightly, gradually"],
       ["from … to …", "increased dramatically, from 5% in 2015 to 55% in 2025", "from = the start, to = the end"],
-      ["whereas + clause", "Car ownership rose gradually, from 6% of families to 18%, whereas the number of bicycles fell by half", "compare two trends in one sentence"],
+      ["whereas + clause", "Car ownership rose gradually, from 64% of families to 76%, whereas the number of bicycles fell by half", "compare two trends in one sentence"],
       ["In contrast, + new sentence", "In contrast, e-book borrowing rose dramatically", "start a new sentence that shows the opposite trend"],
     ],
     vocab: [
@@ -397,11 +397,11 @@ export const B1_12: CourseUnit = {
       instruction: "Complete the sentences. Use one or two words in each gap.",
       items: [
         "The number of visitors rose [[sharply|dramatically]] from 2,000 to 9,000.",
-        "There was a [[slight]] fall in prices, from 30,000 to 29,500 dong.",
+        "There was a [[slight]] fall in prices, from £30 to £29.50.",
         "Car use went up, [[whereas|while]] bicycle use went down.",
         "Sales went up and down for a year and then [[levelled]] off.",
         "[[Although|Though]] the town is small, it has three cinemas.",
-        "Prices [[rose|increased|went up]] from 10,000 to 12,000 dong last year.",
+        "Prices [[rose|increased|went up]] from £10 to £12 last year.",
       ],
     },
   ],

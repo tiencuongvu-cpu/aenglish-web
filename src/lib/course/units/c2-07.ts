@@ -21,7 +21,7 @@ export const C2_07: CourseUnit = {
   warmup: {
     intro: "Work in small groups. Think about rules that people in different countries all follow.",
     questions: [
-      "A letter posted in Hà Nội can reach a small village on another continent. Who makes that possible?",
+      "A letter posted in London can reach a small village on another continent. Who makes that possible?",
       "When a river flows through several countries, who should decide how its water is used?",
       "Is it easier for a group to agree on rules when everyone benefits, or when someone has to give something up?",
     ],
@@ -31,7 +31,7 @@ export const C2_07: CourseUnit = {
     title: "Order without a ruler",
     lead: "Nobody governs the world, yet letters arrive, aircraft land and ships find their way. How is that possible, and is it enough?",
     paras: [
-      "A letter posted in Hà Nội to a mountain village on another continent will, in all likelihood, arrive. An aircraft leaving Nội Bài will cross a dozen national airspaces, talking to controllers in several languages, without incident. A parcel of medicine can be tracked across four borders, and a phone bought in one country works in the next. None of this is enforced by a world government, for the simple reason that there is no such thing. There is no global parliament, no global police force and no global treasury. And yet a remarkable share of the planet's business runs smoothly, governed by a dense web of agreements, standards and institutions that most people never notice until something goes wrong.",
+      "A letter posted in London to a mountain village on another continent will, in all likelihood, arrive. An aircraft leaving Heathrow will cross a dozen national airspaces, talking to controllers in several languages, without incident. A parcel of medicine can be tracked across four borders, and a phone bought in one country works in the next. None of this is enforced by a world government, for the simple reason that there is no such thing. There is no global parliament, no global police force and no global treasury. And yet a remarkable share of the planet's business runs smoothly, governed by a dense web of agreements, standards and institutions that most people never notice until something goes wrong.",
       "It is often claimed that this web is a fair-weather arrangement: effective when little is at stake, but useless when national interests collide. International agreements, sceptics contend, are only as strong as the willingness of the most powerful states to honour them. Since there is no authority above states to punish those who break their promises, cooperation will always collapse at precisely the moment it is most needed. On this view, the only alternatives are anarchy or a world government, and since the latter is neither likely nor desirable, we are left with the former.",
       "This argument has a certain bleak elegance, but it rests on a false dichotomy. Between anarchy and a single world government lies an enormous range of arrangements, and the history of the past century and a half is, in large part, a history of their invention. Far from collapsing whenever interests diverge, many of them have endured for generations precisely because they give every participant more than it gives up. A country that ignored the agreed rules of air navigation would not be punished by anyone; it would simply find that its own aircraft could no longer fly anywhere else. Compliance, in such cases, is not imposed from above but sustained by self-interest.",
       "Admittedly, coordination problems of this kind are the easy cases. Everyone wants aircraft to land safely, and no state gains by adopting a radio frequency that nobody else uses. The harder cases are those in which each country benefits from cheating while the others cooperate: overfishing a shared sea, for instance, or polluting a river that flows into a neighbour's territory. Here the sceptics' argument is considerably stronger, and it would be naive to pretend otherwise. In such situations, every government can see the collective benefit of restraint and yet calculate, quite rationally, that it will do better if it alone holds back a little less than it promised.",
@@ -158,7 +158,7 @@ export const C2_07: CourseUnit = {
       ["endure", "verb", "continue to exist for a long time", "Friendships formed at university often endure for a lifetime."],
       ["compliance", "noun", "the act of obeying a rule or agreement", "Regular inspections have improved compliance with food safety rules."],
       ["naive", "adj", "too ready to believe that things are simple or that people are good", "It would be naive to expect a new law to change habits overnight."],
-      ["incentive", "noun", "something that encourages a person to do something", "Lower fares are an incentive for commuters to leave their motorbikes at home."],
+      ["incentive", "noun", "something that encourages a person to do something", "Lower fares are an incentive for commuters to leave their cars at home."],
       ["diminish", "verb", "become or make smaller or less important", "The pain diminished gradually over the next few days."],
       ["legitimacy", "noun", "the quality of being fair, lawful and accepted by people", "The club's new rules lacked legitimacy because members were never consulted."],
       ["deficit", "noun", "a lack of something that is needed", "The school has a serious deficit of qualified science teachers."],
@@ -261,7 +261,7 @@ export const C2_07: CourseUnit = {
     context: "You will hear a university debate on a shared sea where fish stocks are falling. The motion is: 'This house would give a regional fisheries body the power to set binding catch limits.' (The sea and the figures are invented.)",
     speakers: {
       Chair: "female, British, debate society chair, crisp and neutral",
-      Lily: "female, Vietnamese, student proposing the motion, confident and fast, fluent English",
+      Lily: "female, student proposing the motion, confident and fast, fluent English",
       Daniel: "male, Australian, student opposing the motion, relaxed and persuasive",
     },
     script: [

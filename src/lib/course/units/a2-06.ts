@@ -28,14 +28,14 @@ export const A2_06: CourseUnit = {
   },
 
   reading: {
-    title: "Summer jobs at the Green Lotus Hotel",
-    lead: "A family hotel in Hội An is looking for young people to work in July and August. Read the advert.",
+    title: "Summer jobs at the Green Park Hotel",
+    lead: "A family hotel in Bath is looking for young people to work in July and August. Read the advert.",
     paras: [
-      "The Green Lotus Hotel is a busy family hotel near the old town of Hội An. Every summer, we need extra staff, and we love working with students. You don't have to have any experience, because all new staff get three days of training. But you must be at least eighteen years old.",
+      "The Green Park Hotel is a busy family hotel near the old town of Bath. Every summer, we need extra staff, and we love working with students. You don't have to have any experience, because all new staff get three days of training. But you must be at least eighteen years old.",
       "Receptionist (two jobs). Our receptionists welcome guests, answer the phone and help visitors plan their trips. You must speak good English, and a second foreign language, like Korean or French, is a big plus. You have to work some evenings and weekends, but you get two days off every week.",
       "Kitchen assistant (three jobs). Kitchen assistants help our chefs prepare breakfast and lunch. Work starts at half past five in the morning, so you have to get up early! You don't have to speak English for this job, but you must be careful and clean. For safety, you mustn't wear rings or watches in the kitchen.",
       "Bike tour helper (one job). Every morning, our guide takes guests on a bike tour of the rice fields and villages. The helper rides at the back of the group and checks that nobody gets lost. You have to be fit, and you mustn't use your phone while you are riding.",
-      "Pay and how to apply. All jobs pay 25,000 đồng an hour, and staff get a free lunch every day. You don't have to send a CV. Just fill in the form on our website before 31 May, and we'll call you for a short interview.",
+      "Pay and how to apply. All jobs pay £11 an hour, and staff get a free lunch every day. You don't have to send a CV. Just fill in the form on our website before 31 May, and we'll call you for a short interview.",
     ],
     words: 0,
     tasks: [
@@ -85,7 +85,7 @@ export const A2_06: CourseUnit = {
       ["receptionist", "noun", "a person who welcomes visitors and answers the phone in a hotel or office", "The receptionist gave us the key to our room."],
       ["guest", "noun", "a person who stays in a hotel", "The hotel has a swimming pool for its guests."],
       ["day off", "noun", "a day when you don't go to work", "My mum's day off is Tuesday, so we go shopping then."],
-      ["chef", "noun", "a cook in a restaurant or a hotel", "The chef in this restaurant makes amazing phở."],
+      ["chef", "noun", "a cook in a restaurant or a hotel", "The chef in this restaurant makes amazing pizza."],
       ["fit", "adjective", "healthy and strong because you do exercise", "My grandfather walks every day, so he is still very fit."],
       ["apply", "verb", "write or ask to get a job or a place at a school", "My sister applied for a job at a bank."],
       ["interview", "noun", "a meeting where someone asks you questions to see if you are right for a job", "I'm nervous about my job interview tomorrow."],
@@ -184,8 +184,8 @@ export const A2_06: CourseUnit = {
     title: "Asking about a job",
     context: "You will hear a phone call. Laura, a university student, calls the Bamboo Café about a part-time job.",
     speakers: {
-      "Mr Vaughan": "male, Vietnamese, café manager in his forties, polite and busy",
-      Laura: "female, Vietnamese, university student, friendly",
+      "Mr Vaughan": "male, café manager in his forties, polite and busy",
+      Laura: "female, university student, friendly",
     },
     script: [
       ["Mr Vaughan", "Good morning, Bamboo Café. Danny speaking."],
@@ -200,7 +200,7 @@ export const A2_06: CourseUnit = {
       ["Laura", "OK. And do I have to wear a uniform?"],
       ["Mr Vaughan", "Yes, you do. We give you a black T-shirt with our name on it. But you have to wear your own black trousers."],
       ["Laura", "That's fine. What about the pay?"],
-      ["Mr Vaughan", "It's thirty thousand đồng an hour, and you can have free drinks."],
+      ["Mr Vaughan", "It's twelve pounds an hour, and you can have free drinks."],
       ["Laura", "Lovely! Is there anything else I need to know?"],
       ["Mr Vaughan", "Well, you mustn't be late. The evening is our busiest time. Oh, and you must smile at the customers!"],
       ["Laura", "That's easy. When can I come for an interview?"],
@@ -227,7 +227,7 @@ export const A2_06: CourseUnit = {
           "Year of study: [[second|2nd]] year",
           "Working hours: 6 p.m. to [[ten|10]] p.m.",
           "Clothes: a black T-shirt from the café and her own black [[trousers]]",
-          "Pay: [[30,000|thirty thousand]] đồng an hour",
+          "Pay: £[[12|twelve]] an hour",
           "Interview: [[Thursday]] at 3 o'clock",
         ],
       },
@@ -279,14 +279,14 @@ export const A2_06: CourseUnit = {
       points: ["what the job is", "where people do this job", "what they have to do"],
       explain: "and say why you would like to do it.",
     },
-    notes: ["tour guide: Hội An and Đà Nẵng", "work outside: old towns, beaches, mountains", "have to: good English, walk a lot; must be friendly, never late", "don't have to: sit in an office all day", "why: love history, meet people from many countries"],
+    notes: ["tour guide: Bath and Brighton", "work outside: old towns, beaches, mountains", "have to: good English, walk a lot; must be friendly, never late", "don't have to: sit in an office all day", "why: love history, meet people from many countries"],
     model: {
       band: "around Band 4",
       text:
-        "I'd like to talk about the job of a tour guide. In the future, I want to be a tour guide in Hội An and Đà Nẵng. Tour guides work outside, in old towns, on beaches and in the mountains. They have to speak English very well, and they have to walk a lot every day. They must be friendly with tourists, and they mustn't be late. But they don't have to sit in an office all day, and I like that. Why do I want this job? Because I love history, and I want to meet people from many countries. I think it is a very interesting job.",
+        "I'd like to talk about the job of a tour guide. In the future, I want to be a tour guide in Bath and Brighton. Tour guides work outside, in old towns, on beaches and in the mountains. They have to speak English very well, and they have to walk a lot every day. They must be friendly with tourists, and they mustn't be late. But they don't have to sit in an office all day, and I like that. Why do I want this job? Because I love history, and I want to meet people from many countries. I think it is a very interesting job.",
     },
     part3: [
-      "What jobs are popular with young people in Vietnam?",
+      "What jobs are popular with young people in your country?",
       "Is it a good idea for students to have a part-time job? Why?",
       "Which is more important in a job: good pay or interesting work?",
     ],
@@ -306,7 +306,7 @@ export const A2_06: CourseUnit = {
         label: "Writing 1 · Email asking about a job",
         task: 2,
         prompt:
-          "Read the Green Lotus Hotel advert again. You want to apply for the receptionist job. Write an email to the hotel. Say who you are and why you want the job, and ask two questions about the job.",
+          "Read the Green Park Hotel advert again. You want to apply for the receptionist job. Write an email to the hotel. Say who you are and why you want the job, and ask two questions about the job.",
         target: "60–80 words",
         plan: [
           { role: "Opening", idea: "Say which job you want", develop: ["Dear Sir or Madam,", "I would like to apply for …"] },
@@ -315,7 +315,7 @@ export const A2_06: CourseUnit = {
           { role: "Close", idea: "A polite ending", develop: ["I look forward to hearing from you.", "Best regards,"] },
         ],
         model:
-          "Dear Sir or Madam,\n\nI saw your advert for summer jobs, and I would like to apply for the receptionist job. I am nineteen years old, and I study tourism at a university in Đà Nẵng. I speak English and a little Korean.\n\nI have two questions. Do I have to wear a uniform? And do I have to work every weekend, or only some weekends?\n\nI look forward to hearing from you.\n\nBest regards,\nAnnie Taylor",
+          "Dear Sir or Madam,\n\nI saw your advert for summer jobs, and I would like to apply for the receptionist job. I am nineteen years old, and I study tourism at a university in Brighton. I speak English and a little Korean.\n\nI have two questions. Do I have to wear a uniform? And do I have to work every weekend, or only some weekends?\n\nI look forward to hearing from you.\n\nBest regards,\nAnnie Taylor",
         trap: "Make questions with do: \"Do I have to wear a uniform?\" Never write \"Do I must…?\" or \"Have I to…?\"",
       },
       {
@@ -331,7 +331,7 @@ export const A2_06: CourseUnit = {
           { role: "Close", idea: "Your opinion", develop: ["It is a hard job, but …"] },
         ],
         model:
-          "My aunt Kate is a nurse at a big hospital in Hà Nội. She works with children. She has to start work at seven o'clock, and sometimes she has to work at night. She must be very careful with medicine, and she mustn't forget anything. She doesn't have to buy work clothes, because the hospital gives her a uniform. It is a hard job, but she loves it because she helps people every day.",
+          "My aunt Kate is a nurse at a big hospital in London. She works with children. She has to start work at seven o'clock, and sometimes she has to work at night. She must be very careful with medicine, and she mustn't forget anything. She doesn't have to buy work clothes, because the hospital gives her a uniform. It is a hard job, but she loves it because she helps people every day.",
       },
     ],
   },

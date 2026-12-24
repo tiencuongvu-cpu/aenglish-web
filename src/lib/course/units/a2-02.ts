@@ -31,11 +31,11 @@ export const A2_02: CourseUnit = {
     title: "Never too late",
     lead: "Mary Walker left school at fourteen. More than thirty years later, she graduated from college. This is her story.",
     paras: [
-      "Mary Walker was born in 1962 in a small village in Thái Bình. Her parents were rice farmers, and she was the oldest of five children. She loved school, and she was always the first to arrive in the morning.",
+      "Mary Walker was born in 1962 in a small village in Norfolk. Her parents were rice farmers, and she was the oldest of five children. She loved school, and she was always the first to arrive in the morning.",
       "When Mary was fourteen, her father became ill. She left school and went to work in the rice fields with her mother. \"I cried for a week,\" she remembers. \"I wanted to be a teacher, but my family needed me.\" In the evenings, she taught her younger brothers and sisters to read.",
-      "In 1984, Mary got married and moved to Nam Định. She and her husband opened a small noodle shop near the market, and they had two children. The shop did well, but Mary never forgot her dream. Every night, after the shop closed, she read her children's school books.",
+      "In 1984, Mary got married and moved to Leicester. She and her husband opened a small noodle shop near the market, and they had two children. The shop did well, but Mary never forgot her dream. Every night, after the shop closed, she read her children's school books.",
       "In 2001, Mary made a big decision. She went back to school at the age of thirty-nine. She studied at night for three years, and then she took the entrance exam for a teacher training college. She passed it on her second try. In 2009, at the age of forty-seven, she graduated.",
-      "Mrs Walker taught at a primary school in Nam Định for thirteen years, and she retired in 2022. Now she runs free reading classes for adults in her neighbourhood. \"Some of my students are over sixty,\" she says. \"I tell them what I learned: it is never too late.\"",
+      "Mrs Walker taught at a primary school in Leicester for thirteen years, and she retired in 2022. Now she runs free reading classes for adults in her neighbourhood. \"Some of my students are over sixty,\" she says. \"I tell them what I learned: it is never too late.\"",
     ],
     words: 0,
     tasks: [
@@ -56,7 +56,7 @@ export const A2_02: CourseUnit = {
         items: [
           { q: "Mary was the youngest child in her family.", answer: "FALSE" },
           { q: "When she was young, Mary wanted to be a teacher.", answer: "TRUE" },
-          { q: "Mary and her husband opened a shop in Thái Bình.", answer: "FALSE" },
+          { q: "Mary and her husband opened a shop in Norfolk.", answer: "FALSE" },
           { q: "Mary passed the entrance exam the first time she took it.", answer: "FALSE" },
           { q: "Mrs Walker stopped working at the primary school in 2022.", answer: "TRUE" },
         ],
@@ -78,17 +78,17 @@ export const A2_02: CourseUnit = {
   vocab: {
     items: [
       ["be born", "phrase", "come into the world as a baby", "My little sister was born in March 2015."],
-      ["grow up", "phrasal verb", "change from a child into an adult", "I grew up in a small town near Huế."],
+      ["grow up", "phrasal verb", "change from a child into an adult", "I grew up in a small town near York."],
       ["leave school", "phrase", "stop going to school", "My uncle left school at sixteen and became a cook."],
       ["get married", "phrase", "become husband and wife", "My parents got married in 1998."],
       ["move", "verb", "go to live in a new place", "We moved to a bigger flat last year."],
       ["pass an exam", "phrase", "get a good enough result in an exam", "Did you pass your driving test?"],
       ["graduate", "verb", "finish university or college with a degree", "My cousin graduated from university in June."],
       ["retire", "verb", "stop working because you are older", "Our headteacher retired at the age of sixty."],
-      ["decision", "noun", "a choice you make after thinking", "Moving to Đà Nẵng was a good decision."],
+      ["decision", "noun", "a choice you make after thinking", "Moving to Brighton was a good decision."],
       ["dream", "noun", "something you really want to do in the future", "Her dream is to open a bakery."],
     ],
-    vn: "\"graduate\" là động từ: \"I graduated from university\" (nhớ có \"from\"). Người Việt hay nói \"I born\", nhưng phải là \"I was born\". \"move\" ở đây là \"chuyển nhà, chuyển đến sống\": \"We moved to Hà Nội in 2015.\"",
+    vn: "\"graduate\" là động từ: \"I graduated from university\" (nhớ có \"from\"). Người Việt hay nói \"I born\", nhưng phải là \"I was born\". \"move\" ở đây là \"chuyển nhà, chuyển đến sống\": \"We moved to London in 2015.\"",
     practice: [
       {
         kind: "gaps",
@@ -99,8 +99,8 @@ export const A2_02: CourseUnit = {
           "Where did you [[grow]] up?",
           "My aunt [[graduated]] from medical school in 2019.",
           "Choosing a university is a big [[decision]].",
-          "We [[moved]] to Hải Phòng when I was ten.",
-          "His [[dream]] is to play football for Vietnam.",
+          "We [[moved]] to Liverpool when I was ten.",
+          "His [[dream]] is to play football for England.",
         ],
       },
     ],
@@ -112,9 +112,9 @@ export const A2_02: CourseUnit = {
     rules: [
       ["Regular verbs: verb + -ed", "She passed it on her second try.", "Most verbs add -ed: move → moved, pass → passed, open → opened."],
       ["Irregular verbs: a special past form", "She left school and went to work in the rice fields", "Learn these one by one: leave → left, go → went, take → took."],
-      ["Negative: didn't + verb", "I didn't speak any Vietnamese", "Use the base verb after didn't: didn't speak, not didn't spoke."],
+      ["Negative: didn't + verb", "I didn't know anyone", "Use the base verb after didn't: didn't speak, not didn't spoke."],
       ["Yes / no questions: Did + subject + verb?", "Did you like Singapore?", "Short answers: Yes, I did. / No, I didn't."],
-      ["Wh- questions: question word + did + subject + verb?", "When did you come to Hà Nội?", "With be, we do not use did: Where were you born? Was it hard?"],
+      ["Wh- questions: question word + did + subject + verb?", "When did you come to London?", "With be, we do not use did: Where were you born? Was it hard?"],
     ],
     signals: {
       head: ["verb", "past simple", "verb", "past simple"],
@@ -138,9 +138,9 @@ export const A2_02: CourseUnit = {
         title: "A. Choose the correct form",
         instruction: "Choose the best answer.",
         items: [
-          { q: "My grandparents ___ in a small village near Huế.", options: ["grew up", "growed up"], answer: 0 },
+          { q: "My grandparents ___ in a small village near York.", options: ["grew up", "growed up"], answer: 0 },
           { q: "___ you see the football match last night?", options: ["Were", "Did"], answer: 1 },
-          { q: "We ___ to Đà Lạt last summer.", options: ["goed", "went"], answer: 1 },
+          { q: "We ___ to Harrogate last summer.", options: ["goed", "went"], answer: 1 },
           { q: "She ___ her keys, so she couldn't open the door.", options: ["lost", "losed"], answer: 0 },
           { q: "Where ___ your parents born?", options: ["did", "were"], answer: 1 },
         ],
@@ -151,7 +151,7 @@ export const A2_02: CourseUnit = {
         instruction: "Write the past simple of the verb in brackets.",
         items: [
           "My cousin (leave) [[left]] home when she was eighteen.",
-          "We (take) [[took]] a lot of photos on our trip to Hội An.",
+          "We (take) [[took]] a lot of photos on our trip to Bath.",
           "Mr Saunders (teach) [[taught]] maths at my school for thirty years.",
           "I (not have) [[didn't have|did not have]] breakfast this morning.",
           "My brother (find) [[found]] a good job after he graduated.",
@@ -185,7 +185,7 @@ export const A2_02: CourseUnit = {
     title: "Tell me about your life",
     context: "You will hear Nick interviewing his new classmate Emma for a class project about life stories.",
     speakers: {
-      Nick: "male, Vietnamese, teenage student, polite",
+      Nick: "male, teenage student, polite",
       Emma: "female, Australian, teenage student, friendly",
     },
     script: [
@@ -197,16 +197,16 @@ export const A2_02: CourseUnit = {
       ["Emma", "Not really. We moved to Singapore when I was six, because my dad got a job there."],
       ["Nick", "Did you like Singapore?"],
       ["Emma", "Yes, I did. I went to an international school, and I learned to swim there."],
-      ["Nick", "When did you come to Hà Nội?"],
+      ["Nick", "When did you come to London?"],
       ["Emma", "Three years ago. My mum's a nurse, and she found a job at a hospital here."],
       ["Nick", "Was it hard at first?"],
-      ["Emma", "Yes, it was! I didn't speak any Vietnamese, and the traffic was really scary."],
+      ["Emma", "Yes, it was! I didn't know anyone, and the traffic was really scary."],
       ["Nick", "Who was your first friend here?"],
-      ["Emma", "A girl called Rosie. She lived in my building, and she taught me my first Vietnamese words."],
+      ["Emma", "A girl called Rosie. She lived in my building, and she showed me how to use the Tube."],
       ["Nick", "That's nice. What was the best day of your life so far?"],
       ["Emma", "Hmm. Last year, I won a swimming race for our school. My parents were there, and they were so proud."],
-      ["Nick", "Great! And do you want to leave Hà Nội one day?"],
-      ["Emma", "Maybe for university, but I really love it here. You can get a bowl of phở on every street!"],
+      ["Nick", "Great! And do you want to leave London one day?"],
+      ["Emma", "Maybe for university, but I really love it here. You can get food from every country on one street!"],
       ["Nick", "Thanks, Emma. That was really interesting."],
     ],
     tasks: [
@@ -216,8 +216,8 @@ export const A2_02: CourseUnit = {
         instruction: "Listen once. Choose the best answer.",
         items: [
           { q: "Why did Emma's family move to Singapore?", options: ["Her dad got a job there.", "Her mum found a job at a hospital.", "Emma wanted to go to an international school."], answer: 0 },
-          { q: "How did Emma feel when she first came to Hà Nội?", options: ["It was easy for her.", "It was hard for her.", "She was bored."], answer: 1 },
-          { q: "What was the best day of Emma's life so far?", options: ["her first day in Hà Nội", "the day she met Rosie", "the day she won a swimming race"], answer: 2 },
+          { q: "How did Emma feel when she first came to London?", options: ["It was easy for her.", "It was hard for her.", "She was bored."], answer: 1 },
+          { q: "What was the best day of Emma's life so far?", options: ["her first day in London", "the day she met Rosie", "the day she won a swimming race"], answer: 2 },
         ],
       },
       {
@@ -229,7 +229,7 @@ export const A2_02: CourseUnit = {
           "Year of birth: [[2009]]",
           "Age when the family moved to Singapore: [[6|six]]",
           "Mum's job: [[nurse]]",
-          "First friend in Hà Nội: [[Rosie]]",
+          "First friend in London: [[Rosie]]",
           "Last year: won a [[swimming]] race",
         ],
       },
@@ -244,7 +244,7 @@ export const A2_02: CourseUnit = {
       "The negatives are always strong: wasn't /ˈwɒznt/, weren't /wɜːnt/.",
     ],
     drill: [
-      "I was born in Hà Nội.",
+      "I was born in London.",
       "Where were you born?",
       "We were at home all day.",
       "It was cold, and the roads were wet.",
@@ -290,7 +290,7 @@ export const A2_02: CourseUnit = {
     },
     part3: [
       "What are the most important days in a person's life?",
-      "Do families in Vietnam often move to a new city? Why?",
+      "Do families in your country often move to a new city? Why?",
       "Is it a good idea to go back to school when you are older? Why?",
     ],
     phrases: [
@@ -318,7 +318,7 @@ export const A2_02: CourseUnit = {
           { role: "Now", idea: "Life today", develop: ["He retired in …", "Now he lives … / Every morning, he …"] },
         ],
         model:
-          "My grandfather, Brian Smith, was born in 1950 in a village near Hải Dương. He grew up on a farm with his three brothers.\n\nIn 1972, he moved to Hà Nội and found a job in a bicycle factory. He got married in 1976, and he had two children. Later, he became the manager of the factory.\n\nHe retired in 2010, and now he lives with my family. Every morning, he walks around the lake, and in the afternoon he teaches me to play chess.",
+          "My grandfather, Brian Smith, was born in 1950 in a village near Derby. He grew up on a farm with his three brothers.\n\nIn 1972, he moved to London and found a job in a bicycle factory. He got married in 1976, and he had two children. Later, he became the manager of the factory.\n\nHe retired in 2010, and now he lives with my family. Every morning, he walks around the lake, and in the afternoon he teaches me to play chess.",
       },
       {
         label: "Writing 2 · Short story",
@@ -332,7 +332,7 @@ export const A2_02: CourseUnit = {
           { role: "Ending", idea: "A happy or surprising end", develop: ["That day, I found …"] },
         ],
         model:
-          "It was my first day in a new city. My family moved from Vinh to Hồ Chí Minh City, and I didn't know anyone.\n\nIn the morning, I went to my new school. I was nervous, so I sat at the back of the class. At lunch, a girl came to my table. Her name was Ruby. She smiled and gave me half of her bánh mì.\n\nAfter school, we walked home together. That day, I found my best friend.",
+          "It was my first day in a new city. My family moved from Vinh to Glasgow, and I didn't know anyone.\n\nIn the morning, I went to my new school. I was nervous, so I sat at the back of the class. At lunch, a girl came to my table. Her name was Ruby. She smiled and gave me half of her sandwich.\n\nAfter school, we walked home together. That day, I found my best friend.",
         trap: "In a story about the past, check every verb: \"I went\", \"she gave\", \"we walked\", not \"I go\", \"she give\", \"we walk\".",
       },
     ],
@@ -343,7 +343,7 @@ export const A2_02: CourseUnit = {
       ["irregular past simple", "She left school and went to work in the rice fields", "leave → left, go → went"],
       ["was born", "Mary Walker was born in 1962", "be born: always with was / were"],
       ["Did …?", "Did you like Singapore?", "Did + subject + base verb"],
-      ["Wh- question", "When did you come to Hà Nội?", "question word + did + subject + base verb"],
+      ["Wh- question", "When did you come to London?", "question word + did + subject + base verb"],
     ],
     vocab: [
       ["grow up", "change from a child into an adult"],
@@ -364,7 +364,7 @@ export const A2_02: CourseUnit = {
       instruction: "Complete the sentences. Use one or two words in each gap.",
       items: [
         "My sister [[was]] born in 2012.",
-        "We [[went]] to Phú Quốc last summer and swam every day.",
+        "We [[went]] to the Isle of Wight last summer and swam every day.",
         "After he [[graduated]] from university, he got a job in a bank.",
         "[[Did]] you see Max at the party on Saturday?",
         "My grandmother [[retired]] when she was sixty, and now she grows vegetables.",

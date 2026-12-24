@@ -29,14 +29,14 @@ export const B1_11: CourseUnit = {
 
   reading: {
     title: "Review: Lanterns on the Water",
-    lead: "A young theatre group is mixing water puppets with modern dance, and the whole city wants a ticket. Our reviewer went to see why.",
+    lead: "A young theatre group is mixing wooden puppets with modern dance, and the whole city wants a ticket. Our reviewer went to see why.",
     paras: [
-      "For the last three weeks, people in Hà Nội have been talking about one show: Lanterns on the Water, a new performance by the young theatre group Bamboo Moon. Tickets for every evening have sold out, and the group has been adding extra afternoon shows because so many people want to see it. Last Saturday, I finally got a seat to find out what all the excitement was about.",
+      "For the last three weeks, people in London have been talking about one show: Lanterns on the Water, a new performance by the young theatre group Silver Moon. Tickets for every evening have sold out, and the group has been adding extra afternoon shows because so many people want to see it. Last Saturday, I finally got a seat to find out what all the excitement was about.",
       "The story is simple but moving. Mia, a girl from a fishing village, wants to be a painter, but her father needs her to help with his lantern business. When a storm destroys the family's workshop, Mia uses her paintings to bring the village together. The show lasts ninety minutes without a break, and it never feels too long.",
-      "What makes Lanterns on the Water special is the way it mixes old and new. The first half uses traditional water puppets on a real pool of water at the front of the stage. Then, slowly, the puppets are replaced by dancers, and the music changes from traditional instruments to electronic sounds. It sounds strange, but it works beautifully. The storm scene, with lights, rain and drums, is absolutely stunning.",
+      "What makes Lanterns on the Water special is the way it mixes old and new. The first half uses traditional wooden puppets on a real pool of water at the front of the stage. Then, slowly, the puppets are replaced by dancers, and the music changes from traditional instruments to electronic sounds. It sounds strange, but it works beautifully. The storm scene, with lights, rain and drums, is absolutely stunning.",
       "The performers are excellent. Poppy, who plays Mia, is only nineteen, and she has been dancing since she was six. Her performance is powerful and natural, and in the final scene, several people around me were in tears. The puppet players, who stand in the water for the whole first half, also deserve a lot of praise.",
       "However, the show is not perfect. The middle part is a little slow, and the dialogue is sometimes hard to hear over the music. Also, the seats at the back of the theatre are uncomfortable, and from there you cannot see the water very well, so try to book a seat near the front.",
-      "Overall, this is one of the most original shows I have seen in years. I have been reviewing theatre for over a decade, and I rarely see a young audience so excited. If you have been looking for a way to introduce teenagers to traditional arts, this is it. Lanterns on the Water is on until the end of June at the Lotus Arts Centre, where you can also visit a small exhibition of the puppets. Rating: four stars out of five.",
+      "Overall, this is one of the most original shows I have seen in years. I have been reviewing theatre for over a decade, and I rarely see a young audience so excited. If you have been looking for a way to introduce teenagers to traditional arts, this is it. Lanterns on the Water is on until the end of June at the Riverside Arts Centre, where you can also visit a small exhibition of the puppets. Rating: four stars out of five.",
     ],
     words: 0,
     tasks: [
@@ -58,10 +58,10 @@ export const B1_11: CourseUnit = {
         items: [
           { q: "The writer saw the show on a Saturday.", answer: "TRUE" },
           { q: "There is a break in the middle of the show.", answer: "FALSE" },
-          { q: "The water puppets are used in the second half of the show.", answer: "FALSE" },
+          { q: "The wooden puppets are used in the second half of the show.", answer: "FALSE" },
           { q: "The actor who plays Mia has won a prize.", answer: "NOT GIVEN" },
           { q: "The writer thinks the middle of the show is a little slow.", answer: "TRUE" },
-          { q: "The show will move to Hồ Chí Minh City after June.", answer: "NOT GIVEN" },
+          { q: "The show will move to Glasgow after June.", answer: "NOT GIVEN" },
         ],
       },
       {
@@ -69,7 +69,7 @@ export const B1_11: CourseUnit = {
         title: "IELTS Reading: Matching headings",
         instruction: "Choose the correct heading for paragraphs B, C and E from the list of headings. There are more headings than paragraphs.",
         headings: [
-          "A short history of water puppets",
+          "A short history of wooden puppets",
           "A story of art and family",
           "Problems with buying tickets",
           "Some weak points",
@@ -132,11 +132,11 @@ export const B1_11: CourseUnit = {
 
   grammar: {
     title: "Present perfect continuous",
-    notice: "Find these sentences in the text. When did each activity start? Is it still happening now? People in Hà Nội have been talking about one show. / She has been dancing since she was six. / I have been reviewing theatre for over a decade.",
+    notice: "Find these sentences in the text. When did each activity start? Is it still happening now? People in London have been talking about one show. / She has been dancing since she was six. / I have been reviewing theatre for over a decade.",
     rules: [
-      ["have / has + been + -ing", "people in Hà Nội have been talking about one show", "An activity that started in the past and is still happening now (or has only just stopped)."],
+      ["have / has + been + -ing", "people in London have been talking about one show", "An activity that started in the past and is still happening now (or has only just stopped)."],
       ["+ for / since", "she has been dancing since she was six", "for + a length of time (for three weeks); since + a starting point (since 2022, since she was six)."],
-      ["How long…? + present perfect continuous", "How long have you been playing the đàn bầu?", "Use it to ask about the length of an activity up to now."],
+      ["How long…? + present perfect continuous", "How long have you been playing the bagpipes?", "Use it to ask about the length of an activity up to now."],
       ["Continuous (how long) or simple (how many / finished)?", "I have been reviewing theatre for over a decade.", "Continuous: the activity and how long. Simple: the result, the number, or an experience: I have seen three shows this month."],
       ["State verbs: no continuous form", "I've known her for years. (NOT I've been knowing)", "know, like, love, want, believe and own usually take the present perfect simple."],
     ],
@@ -205,15 +205,15 @@ export const B1_11: CourseUnit = {
 
   listening: {
     title: "Culture Corner: old music, new sound",
-    context: "You will hear part of a podcast about the arts. The presenter interviews Kai, a young musician who plays the đàn bầu, a traditional Vietnamese instrument, in a pop band.",
+    context: "You will hear part of a podcast about the arts. The presenter interviews Kai, a young musician who plays the bagpipes, a traditional Scottish instrument, in a pop band.",
     speakers: {
       Presenter: "female, British, podcast host, friendly and curious",
-      "Kai": "male, Vietnamese accent, musician in his twenties, relaxed",
+      "Kai": "male, musician in his twenties, relaxed",
     },
     script: [
-      ["Presenter", "Hello and welcome to Culture Corner. My guest today plays the đàn bầu, a Vietnamese instrument with only one string, in a band called Blue Rice. Kai, welcome."],
+      ["Presenter", "Hello and welcome to Culture Corner. My guest today plays the bagpipes, a Scottish instrument that's hundreds of years old, in a band called Blue Thistle. Kai, welcome."],
       ["Kai", "Thanks. It's great to be here."],
-      ["Presenter", "So, how long have you been playing the đàn bầu?"],
+      ["Presenter", "So, how long have you been playing the bagpipes?"],
       ["Kai", "For about twelve years now. My grandfather taught me when I was nine. At first, I hated practising, to be honest. All my friends were learning the guitar, and I wanted to be like them."],
       ["Presenter", "What changed?"],
       ["Kai", "When I was fifteen, I heard a recording of my grandfather playing a pop song on it, just for fun. It sounded amazing, really modern. That's when I realised the instrument could do much more than traditional music."],
@@ -222,10 +222,10 @@ export const B1_11: CourseUnit = {
       ["Presenter", "Your videos have been getting a lot of attention online."],
       ["Kai", "Yeah, it's been crazy. One video has had over two million views. We didn't expect that at all."],
       ["Presenter", "What are you working on at the moment?"],
-      ["Kai", "We've been recording our first album for the last six months. It's taking a long time because we're doing everything ourselves, in a small studio in Long Biên."],
+      ["Kai", "We've been recording our first album for the last six months. It's taking a long time because we're doing everything ourselves, in a small studio in Hackney."],
       ["Presenter", "When will it come out?"],
       ["Kai", "Hopefully in September. And we're planning a concert in October."],
-      ["Presenter", "Some people say young Vietnamese people aren't interested in traditional music. Do you agree?"],
+      ["Presenter", "Some people say young Scottish people aren't interested in traditional music. Do you agree?"],
       ["Kai", "Not really. I think they just haven't heard it in the right way. When we play in schools, the students are always surprised. They film us on their phones, they ask lots of questions, and some of them want to try the instrument afterwards."],
       ["Presenter", "What advice would you give to a young musician?"],
       ["Kai", "Practise every day, even for ten minutes. And listen to everything: rock, jazz, folk, classical. You never know where your next idea will come from."],
@@ -237,7 +237,7 @@ export const B1_11: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why didn't Kai like the đàn bầu at first?", options: ["It was too difficult to play.", "He wanted to play the guitar like his friends.", "His grandfather was a strict teacher."], answer: 1 },
+          { q: "Why didn't Kai like the bagpipes at first?", options: ["It was too difficult to play.", "He wanted to play the guitar like his friends.", "His grandfather was a strict teacher."], answer: 1 },
           { q: "What made Kai change his mind?", options: ["hearing his grandfather play a pop song", "a concert at his school", "a video he saw online"], answer: 0 },
           { q: "What does Kai say about young people and traditional music?", options: ["They are not interested in it.", "They prefer to listen to it at home.", "They often enjoy it when they hear it in a new way."], answer: 2 },
         ],
@@ -247,11 +247,11 @@ export const B1_11: CourseUnit = {
         title: "IELTS Listening: Note completion",
         instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
-          "Started learning the đàn bầu at the age of [[9|nine]]",
+          "Started learning the bagpipes at the age of [[9|nine]]",
           "Number of people in the band: [[4|four]]",
           "Band has been playing together since [[2022]]",
           "Most popular video: over two [[million]] views",
-          "Album recorded in a small [[studio]] in Long Biên",
+          "Album recorded in a small [[studio]] in Hackney",
           "Album should come out in [[September]]",
         ],
       },
@@ -279,7 +279,7 @@ export const B1_11: CourseUnit = {
         title: "Up or down?",
         instruction: "Say each list aloud. Choose the correct intonation for the items in the list (↗ = voice goes up, ↘ = voice goes down).",
         items: [
-          { q: "We visited Huế, Hội An and Đà Nẵng.", options: ["↗ ↗ ↘", "↘ ↘ ↗", "↗ ↗ ↗"], answer: 0 },
+          { q: "We visited York, Bath and Brighton.", options: ["↗ ↗ ↘", "↘ ↘ ↗", "↗ ↗ ↗"], answer: 0 },
           { q: "She plays the piano, the guitar and the violin.", options: ["↘ ↘ ↘", "↗ ↘ ↗", "↗ ↗ ↘"], answer: 2 },
           { q: "The film was funny, clever and very moving.", options: ["↗ ↘ ↘", "↗ ↗ ↘", "↘ ↗ ↗"], answer: 1 },
           { q: "I need a ticket, a map and a pen.", options: ["↗ ↗ ↘", "↗ ↗ ↗", "↘ ↗ ↘"], answer: 0 },
@@ -338,7 +338,7 @@ export const B1_11: CourseUnit = {
           { role: "Recommendation", idea: "Who should go; rating", develop: ["I'd recommend it to anyone who…", "Rating: … stars out of five"] },
         ],
         model:
-          "Faces of the Red River: a photo exhibition\n\nLast weekend, I went to Faces of the Red River, a photo exhibition at the Lotus Arts Centre. The photographer, Hannah Wilson, has been travelling along the river for five years, and the exhibition shows sixty of her best photos.\n\nThe photos are stunning. My favourite shows an old fisherman, his boat and the sunrise behind him. Many of the photos come with short stories from the people in them, which I found really moving.\n\nHowever, the exhibition is not perfect. The rooms are quite small, so it gets crowded at the weekend, and some of the stories are only in Vietnamese.\n\nOverall, I'd recommend it to anyone who loves photography, travel or history. Go on a weekday morning if you can. Rating: four stars out of five.",
+          "Faces of the Thames: a photo exhibition\n\nLast weekend, I went to Faces of the Thames, a photo exhibition at the Riverside Arts Centre. The photographer, Hannah Wilson, has been travelling along the river for five years, and the exhibition shows sixty of her best photos.\n\nThe photos are stunning. My favourite shows an old fisherman, his boat and the sunrise behind him. Many of the photos come with short stories from the people in them, which I found really moving.\n\nHowever, the exhibition is not perfect. The rooms are quite small, so it gets crowded at the weekend, and some of the stories are too long to read in one visit.\n\nOverall, I'd recommend it to anyone who loves photography, travel or history. Go on a weekday morning if you can. Rating: four stars out of five.",
         trap: "A review is not just a story. Do not spend all your words telling the plot or describing the place. Give your opinion with reasons, and finish with a clear recommendation.",
       },
       {
@@ -362,9 +362,9 @@ export const B1_11: CourseUnit = {
 
   study: {
     grammar: [
-      ["have / has been + -ing", "people in Hà Nội have been talking about one show", "an activity that started in the past and continues now"],
+      ["have / has been + -ing", "people in London have been talking about one show", "an activity that started in the past and continues now"],
       ["+ since + a starting point", "she has been dancing since she was six", "since + the time the activity started"],
-      ["How long…? + present perfect continuous", "how long have you been playing the đàn bầu?", "ask about the length of an activity up to now"],
+      ["How long…? + present perfect continuous", "how long have you been playing the bagpipes?", "ask about the length of an activity up to now"],
       ["present perfect simple for experience", "one of the most original shows I have seen in years", "the result or experience, not the activity"],
     ],
     vocab: [

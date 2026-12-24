@@ -28,10 +28,10 @@ export const A1_04: CourseUnit = {
   },
 
   reading: {
-    title: "Flat for rent in Cầu Giấy",
-    lead: "Read this advert for a small flat in Hà Nội.",
+    title: "Flat for rent in Camden",
+    lead: "Read this advert for a small flat in London.",
     paras: [
-      "Are you a student or a young worker? This bright, clean flat is on the fifth floor of a building in Cầu Giấy. There's a lift, and there's a small supermarket next to the building.",
+      "Are you a student or a young worker? This bright, clean flat is on the fifth floor of a building in Camden. There's a lift, and there's a small supermarket next to the building.",
       "There are two bedrooms. In the big bedroom, there's a double bed and a big cupboard. In the small bedroom, there's a bed and a desk. The desk is under the window.",
       "The living room is next to the kitchen. There's a sofa, a TV and a small table. In the kitchen, there's a fridge and a cooker, but there isn't a microwave.",
       "There's one bathroom with a shower. There isn't a bath. There's a washing machine on the balcony, and there are some plants on the balcony, too.",
@@ -154,7 +154,7 @@ export const A1_04: CourseUnit = {
           "Mia's desk is [[under]] the window.",
           "The lamp is [[on]] Mia's desk.",
           "Mia's clothes are [[in]] the cupboard.",
-          "In the flat in Cầu Giấy, the washing machine is [[on]] the balcony.",
+          "In the flat in Camden, the washing machine is [[on]] the balcony.",
         ],
       },
       {
@@ -183,10 +183,10 @@ export const A1_04: CourseUnit = {
 
   listening: {
     title: "My new room",
-    context: "You will hear a phone call. Mia is a university student. She is in her new room in a shared house in Hà Nội. She talks to her mum.",
+    context: "You will hear a phone call. Mia is a university student. She is in her new room in a shared house in London. She talks to her mum.",
     speakers: {
-      Mum: "female, Vietnamese, mother in her fifties, warm, a little lower voice",
-      Mia: "female, Vietnamese, university student, young and happy",
+      Mum: "female, mother in her fifties, warm, a little lower voice",
+      Mia: "female, university student, young and happy",
     },
     script: [
       ["Mum", "Hi, Mia! How's your new room?"],
@@ -280,14 +280,14 @@ export const A1_04: CourseUnit = {
       points: ["where it is in your home", "the furniture in it", "where your things are"],
       explain: "and say why it is a good room for you.",
     },
-    notes: ["second floor, house in Thanh Xuân", "small but nice", "bed, desk, small cupboard", "bed next to window; lamp on desk", "box under bed; quiet room"],
+    notes: ["second floor, house in Lewisham", "small but nice", "bed, desk, small cupboard", "bed next to window; lamp on desk", "box under bed; quiet room"],
     model: {
       band: "A1 model",
       text:
-        "I want to talk about my bedroom. It's on the second floor of our house in Thanh Xuân. It's small, but it's very nice. There's a bed, a desk and a small cupboard. The bed is next to the window. My desk is next to the bed, and there's a lamp on it. Under my bed, there's a big box for my shoes. It's a good room for me because it's quiet.",
+        "I want to talk about my bedroom. It's on the second floor of our house in Lewisham. It's small, but it's very nice. There's a bed, a desk and a small cupboard. The bed is next to the window. My desk is next to the bed, and there's a lamp on it. Under my bed, there's a big box for my shoes. It's a good room for me because it's quiet.",
     },
     part3: [
-      "Are homes in Hà Nội big or small?",
+      "Are homes in London big or small?",
       "Is a flat or a house better for a family?",
       "What is a good room for studying?",
     ],
@@ -310,13 +310,13 @@ export const A1_04: CourseUnit = {
           "Your family has a small room for a student. Write an advert for a student website. Say where the room is, what furniture there is and what is near the house.",
         target: "30–50 words",
         plan: [
-          { role: "Title", idea: "What and where", develop: ["Room for a student in Đống Đa"] },
+          { role: "Title", idea: "What and where", develop: ["Room for a student in Islington"] },
           { role: "The room", idea: "Size, floor and furniture", develop: ["This is a small, quiet room on the …", "There's a bed, … and …"] },
           { role: "Near the room", idea: "Bathroom, shops, cafés", develop: ["There's a bathroom next to the room.", "There are two cafés near the house."] },
           { role: "Contact", idea: "Who to call", develop: ["Call Mrs … after 6 p.m."] },
         ],
         model:
-          "Room for a student in Đống Đa\n\nThis is a small, quiet room on the third floor. There's a bed, a desk and a big cupboard. There's a bathroom next to the room, and there are two cafés near the house. Call Mrs Hazel after 6 p.m.",
+          "Room for a student in Islington\n\nThis is a small, quiet room on the third floor. There's a bed, a desk and a big cupboard. There's a bathroom next to the room, and there are two cafés near the house. Call Mrs Hazel after 6 p.m.",
         trap: "Use there are with two or more things: there are two cafés, not there is two cafés.",
       },
       {

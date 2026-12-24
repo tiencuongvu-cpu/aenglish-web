@@ -29,13 +29,13 @@ export const A2_11: CourseUnit = {
 
   reading: {
     title: "Green Week: less plastic, please!",
-    lead: "A notice from the student council of Sao Mia Secondary School, Hà Nội.",
+    lead: "A notice from the student council of Morningside Secondary School, London.",
     paras: [
       "Every day, our school throws away about 600 plastic bottles and 400 plastic bags. Most of them go to a rubbish tip outside the city, and some end up in rivers. From Monday 10th to Friday 14th March, we are having our first Green Week. We need everyone's help!",
       "Bring your own bottle. If you bring a bottle from home, you can refill it for free at the new water station next to the canteen. If every student does this, we will save more than 3,000 bottles in one week!",
-      "Say no to plastic bags and boxes. This week, the canteen will sell lunch in metal containers. You will get 2,000 dong back if you return your container. If you forget, someone will have to find it and wash it for you, so please be kind!",
+      "Say no to plastic bags and boxes. This week, the canteen will sell lunch in metal containers. You will get 20p back if you return your container. If you forget, someone will have to find it and wash it for you, so please be kind!",
       "Separate your waste. There will be three new bins in every corridor: blue for paper, yellow for plastic and metal, and green for food waste. A local company will recycle the paper and plastic. If we don't separate our waste, the company won't take it. The food waste will go to the school garden.",
-      "Reuse and swap. On Friday, there will be a swap market in the school hall. Bring old books, clothes or toys that you don't need any more. If you bring one thing, you can take one thing home. The class that reduces its waste the most will win a trip to Ba Vì National Park.",
+      "Reuse and swap. On Friday, there will be a swap market in the school hall. Bring old books, clothes or toys that you don't need any more. If you bring one thing, you can take one thing home. The class that reduces its waste the most will win a trip to the Peak District National Park.",
     ],
     words: 0,
     tasks: [
@@ -58,7 +58,7 @@ export const A2_11: CourseUnit = {
           { q: "The school throws away about 600 plastic bottles every day.", answer: "TRUE" },
           { q: "Green Week lasts for two weeks.", answer: "FALSE" },
           { q: "Students have to pay to refill their bottles.", answer: "FALSE" },
-          { q: "The metal containers were made in Vietnam.", answer: "NOT GIVEN" },
+          { q: "The metal containers were made in Britain.", answer: "NOT GIVEN" },
           { q: "The school garden will get the food waste.", answer: "TRUE" },
           { q: "Teachers will also bring things to the swap market.", answer: "NOT GIVEN" },
         ],
@@ -82,7 +82,7 @@ export const A2_11: CourseUnit = {
       ["reduce", "verb", "make something smaller or less", "We want to reduce the number of plastic bags we use."],
       ["reuse", "verb", "use something again", "My mum reuses old jam jars for spices."],
       ["recycle", "verb", "make old things (paper, glass, plastic) into new things", "These notebooks are made from recycled paper."],
-      ["waste", "noun", "things people throw away because they don't need them", "Our family makes a lot of waste at Tết."],
+      ["waste", "noun", "things people throw away because they don't need them", "Our family makes a lot of waste at Christmas."],
       ["throw away", "phrasal verb", "put something in the bin because you don't want it", "Don't throw away that box. I can use it."],
       ["refill", "verb", "fill something again", "You can refill your pen with new ink."],
       ["container", "noun", "a box, bottle or jar that you keep things in", "Keep the rice in a container with a lid."],
@@ -113,7 +113,7 @@ export const A2_11: CourseUnit = {
     notice: "Find the sentences with if in the notice. What tense comes after if? What verb form comes in the other part of the sentence? Look at the comma: when do we need it?",
     rules: [
       ["If + present simple, will + verb", "If every student does this, we will save more than 3,000 bottles in one week", "A real possible situation in the future, and its result. Use a comma when if comes first."],
-      ["will + verb + if + present simple", "You will get 2,000 dong back if you return your container", "The result can come first. Then there is no comma."],
+      ["will + verb + if + present simple", "You will get 20p back if you return your container", "The result can come first. Then there is no comma."],
       ["If + don't / doesn't …, won't + verb", "If we don't separate our waste, the company won't take it", "The negative: don't / doesn't after if, won't in the result."],
       ["If + present simple, can + verb", "If you bring one thing, you can take one thing home", "Use can (instead of will) for something that is possible or allowed."],
     ],
@@ -173,18 +173,18 @@ export const A2_11: CourseUnit = {
 
   listening: {
     title: "School radio: the refill shop",
-    context: "You will hear a school radio programme. Zoe, a student reporter, visits a refill shop in Hà Nội and talks to the owner, Mr Hudson.",
+    context: "You will hear a school radio programme. Zoe, a student reporter, visits a refill shop in London and talks to the owner, Mr Hudson.",
     speakers: {
-      Zoe: "female, Vietnamese teenager, school radio reporter, lively",
-      "Mr Hudson": "male, Vietnamese, shop owner, about forty, calm and friendly",
+      Zoe: "female teenager, school radio reporter, lively",
+      "Mr Hudson": "male, shop owner, about forty, calm and friendly",
     },
     script: [
-      ["Zoe", "Hello, everyone, and welcome to Sao Mia School Radio. Today I'm at Green Jar, a new refill shop in the Old Quarter. The owner, Mr Hudson, is here with me. Hello, Mr Hudson!"],
+      ["Zoe", "Hello, everyone, and welcome to Morningside School Radio. Today I'm at Green Jar, a new refill shop in Camden Market. The owner, Mr Hudson, is here with me. Hello, Mr Hudson!"],
       ["Mr Hudson", "Hello, Zoe. Welcome to my shop."],
       ["Zoe", "So, what's a refill shop?"],
       ["Mr Hudson", "It's a shop with no packaging. We sell rice, beans, cooking oil, soap and shampoo, but we don't put them in plastic bags or bottles. Customers bring their own containers and fill them up."],
       ["Zoe", "What happens if a customer forgets their container?"],
-      ["Mr Hudson", "No problem. If you forget it, you can borrow a glass jar from us. You'll pay 10,000 dong for the jar, and you'll get the money back when you return it."],
+      ["Mr Hudson", "No problem. If you forget it, you can borrow a glass jar from us. You'll pay one pound for the jar, and you'll get the money back when you return it."],
       ["Zoe", "That's a good idea. Is shopping here more expensive?"],
       ["Mr Hudson", "Not really. Some things are cheaper, because you don't pay for the packaging. And if you buy only what you need, you'll waste less food, too."],
       ["Zoe", "When did you open the shop?"],
@@ -214,7 +214,7 @@ export const A2_11: CourseUnit = {
         items: [
           "Things they sell: rice, beans, cooking oil, soap and [[shampoo]]",
           "No container? Borrow a glass [[jar]]",
-          "Price of a jar: [[10,000|10000]] dong (money back when you return it)",
+          "Price of a jar: £[[1|one]] (money back when you return it)",
           "The shop opened: two years ago, in [[May]]",
           "Customers now: more than [[eighty|80]] a day",
           "Most popular product: washing-up [[liquid]]",
@@ -328,7 +328,7 @@ export const A2_11: CourseUnit = {
   study: {
     grammar: [
       ["If + present simple, will + verb", "If every student does this, we will save more than 3,000 bottles in one week", "a real possible situation in the future and its result"],
-      ["will + verb + if (no comma)", "You will get 2,000 dong back if you return your container", "the result can come first"],
+      ["will + verb + if (no comma)", "You will get 20p back if you return your container", "the result can come first"],
       ["negative first conditional", "If we don't separate our waste, the company won't take it", "don't / doesn't after if; won't in the result"],
       ["If + present simple, can + verb", "If you bring one thing, you can take one thing home", "can for something that is possible or allowed"],
     ],

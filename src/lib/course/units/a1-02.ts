@@ -31,11 +31,11 @@ export const A1_02: CourseUnit = {
     title: "Our family photo",
     lead: "This is Annie Wilson's text about a photo of her family. She is fourteen.",
     paras: [
-      "This is a photo of my family. We're in my grandparents' garden in Bắc Ninh. Seven people are in the photo, and one dog! I'm the girl in the middle.",
+      "This is a photo of my family. We're in my grandparents' garden in Coventry. Seven people are in the photo, and one dog! I'm the girl in the middle.",
       "My father's name is Nick Wilson. He's forty-five, and he's a doctor. My mother is Holly Taylor. She's forty-two. She's a maths teacher, and her students are very nice.",
       "The tall boy is my brother, Dylan. He's seventeen, and his phone is always in his hand! The small girl is my sister, Mia. She's six. Her favourite toy is a pink rabbit.",
       "The old man and woman are my grandparents. My grandfather is eighty-one, and my grandmother is seventy-eight. They're very kind. Their house is small, but their garden is beautiful.",
-      "And the dog? That's Bông. It's my grandmother's dog, and it's nine years old.",
+      "And the dog? That's Biscuit. It's my grandmother's dog, and it's nine years old.",
     ],
     words: 0,
     tasks: [
@@ -44,10 +44,10 @@ export const A1_02: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Where is the family in the photo?", options: ["at home in Hà Nội", "in a garden in Bắc Ninh", "at a school"], answer: 1 },
+          { q: "Where is the family in the photo?", options: ["at home in London", "in a garden in Coventry", "at a school"], answer: 1 },
           { q: "Annie's father is a ___.", options: ["teacher", "student", "doctor"], answer: 2 },
           { q: "Mia is ___.", options: ["Annie's sister", "Annie's mother", "Annie's grandmother"], answer: 0 },
-          { q: "Bông is ___.", options: ["a girl", "a dog", "a boy"], answer: 1 },
+          { q: "Biscuit is ___.", options: ["a girl", "a dog", "a boy"], answer: 1 },
         ],
       },
       {
@@ -59,7 +59,7 @@ export const A1_02: CourseUnit = {
           { q: "Annie's mother is forty-five.", answer: "FALSE" },
           { q: "Dylan is Annie's brother.", answer: "TRUE" },
           { q: "The grandparents' house is big.", answer: "FALSE" },
-          { q: "Bông is nine years old.", answer: "TRUE" },
+          { q: "Biscuit is nine years old.", answer: "TRUE" },
         ],
       },
       {
@@ -81,9 +81,9 @@ export const A1_02: CourseUnit = {
       ["father / dad", "noun", "your male parent (dad is informal)", "My dad is a taxi driver."],
       ["mother / mum", "noun", "your female parent (mum is informal)", "My mum is at work today."],
       ["parents", "noun (plural)", "your mother and father", "My parents are both fifty."],
-      ["brother", "noun", "a boy or man with the same parents as you", "My brother is a student in Huế."],
+      ["brother", "noun", "a boy or man with the same parents as you", "My brother is a student in York."],
       ["sister", "noun", "a girl or woman with the same parents as you", "Her sister is twenty-three."],
-      ["grandparents", "noun (plural)", "the parents of your mother or father", "My grandparents are in Nam Định."],
+      ["grandparents", "noun (plural)", "the parents of your mother or father", "My grandparents are in Leicester."],
       ["uncle", "noun", "the brother of your mother or father", "My uncle is a farmer."],
       ["aunt", "noun", "the sister of your mother or father, or your uncle's wife", "Aunt Rosie is a cook."],
       ["cousin", "noun", "the child of your aunt or uncle", "My cousin Felix is ten."],
@@ -167,7 +167,7 @@ export const A1_02: CourseUnit = {
         items: [
           "This is my aunt. [[Her]] name is Lily.",
           "My cousins are nine. [[Their]] school is near my house.",
-          "My father is a doctor. [[His]] hospital is in Hà Nội.",
+          "My father is a doctor. [[His]] hospital is in London.",
           "That's Mr Fraser. [[His]] students are very nice.",
         ],
       },
@@ -189,11 +189,11 @@ export const A1_02: CourseUnit = {
     context: "You will hear two classmates, Emma and Nick. Nick shows Emma a photo of his family on his phone.",
     speakers: {
       Emma: "female, British, teenage student, friendly",
-      Nick: "male, Vietnamese, teenage student, cheerful",
+      Nick: "male, teenage student, cheerful",
     },
     script: [
       ["Emma", "Is that a photo of your family, Nick?"],
-      ["Nick", "Yes, it is. We're at my uncle's house in Đà Nẵng."],
+      ["Nick", "Yes, it is. We're at my uncle's house in Brighton."],
       ["Emma", "Who's this man? Is he your father?"],
       ["Nick", "No, he isn't. That's my uncle Tony. He's my mother's brother."],
       ["Emma", "How old is he?"],
@@ -220,7 +220,7 @@ export const A1_02: CourseUnit = {
         items: [
           { q: "Tony is Nick's ___.", options: ["father", "uncle", "cousin"], answer: 1 },
           { q: "Nick's mum is ___.", options: ["forty-nine", "fifty-two", "ninety"], answer: 0 },
-          { q: "Emma's family is ___.", options: ["in Đà Nẵng", "big", "small"], answer: 2 },
+          { q: "Emma's family is ___.", options: ["in Brighton", "big", "small"], answer: 2 },
         ],
       },
       {
@@ -286,14 +286,14 @@ export const A1_02: CourseUnit = {
       points: ["where you are in the photo", "the names and ages of the people", "their jobs"],
       explain: "and say one nice thing about your family.",
     },
-    notes: ["photo: at home in Hà Đông", "father: Peter, 50, engineer", "mother: Sarah, 47, nurse", "sister: Jade, 21, student", "me: 16; small but happy family"],
+    notes: ["photo: at home in Croydon", "father: Peter, 50, engineer", "mother: Sarah, 47, nurse", "sister: Jade, 21, student", "me: 16; small but happy family"],
     model: {
       band: "A1 model",
       text:
-        "This is a photo of my family. We are at home in Hà Đông. My father is Peter. He's fifty, and he's an engineer. My mother is Sarah. She's forty-seven, and she's a nurse. The girl in the photo is my sister, Jade. She's twenty-one. She's a student, and her university is in Hà Nội. And this is me! I'm sixteen. My family is small, but we are very happy.",
+        "This is a photo of my family. We are at home in Croydon. My father is Peter. He's fifty, and he's an engineer. My mother is Sarah. She's forty-seven, and she's a nurse. The girl in the photo is my sister, Jade. She's twenty-one. She's a student, and her university is in London. And this is me! I'm sixteen. My family is small, but we are very happy.",
     },
     part3: [
-      "Are families in Vietnam big or small?",
+      "Are families in your country big or small?",
       "Who is your favourite person in your family? Why?",
       "Are your friends' families big or small?",
     ],
@@ -321,7 +321,7 @@ export const A1_02: CourseUnit = {
           { role: "End", idea: "Find yourself in the photo", develop: ["And the girl / boy in … is me!"] },
         ],
         model:
-          "This is a photo of my family at home in Long Biên. My father is Tim. He's forty-eight, and he's a driver. My mother is Laura. She's forty-five, and she's a nurse. My brother's name is Kevin. He's twenty-two. And the girl in the white T-shirt is me!",
+          "This is a photo of my family at home in Hackney. My father is Tim. He's forty-eight, and he's a driver. My mother is Laura. She's forty-five, and she's a nurse. My brother's name is Kevin. He's twenty-two. And the girl in the white T-shirt is me!",
         trap: "Use he for a man or a boy and she for a woman or a girl. Check every he and she in your text before you finish.",
       },
       {

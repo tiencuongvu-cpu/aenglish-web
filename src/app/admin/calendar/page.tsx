@@ -3,6 +3,7 @@ import { requireRole } from "@/lib/auth";
 import { buildCalendar, gridRange, monthTitle, parseMonth, shiftMonth, type CalDay, type CalItem, type CalPost } from "@/lib/calendar";
 import { KIND_LABEL } from "@/lib/posts";
 import { addDays, fromVn, vnToday } from "@/lib/schedule";
+import { loadGrowthEvents } from "@/lib/school-calendar-growth";
 import { EVENT_ICON, plural, EVENT_STYLE, LAYERS, hideHref, loadSchoolEvents, parseHidden, type SchoolEvent } from "@/lib/school-calendar";
 
 export const metadata = { title: "School calendar" };
@@ -113,12 +114,14 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
   const from = fromVn(lo, "00:00")!;
   const to = fromVn(addDays(hi, 1), "00:00")!;
   const cols = "id, kind, title, level, published, published_at, created_at";
-  const [dated, undated, events] = await Promise.all([
+  const [dated, undated, schoolEvents, growth] = await Promise.all([
     showContent ? supabase.from("posts").select(cols).gte("published_at", from).lt("published_at", to).limit(1000) : Promise.resolve({ data: [] }),
     // Drafts never given a date sit on the day they were written.
     showContent ? supabase.from("posts").select(cols).is("published_at", null).gte("created_at", from).lt("created_at", to).limit(1000) : Promise.resolve({ data: [] }),
     loadSchoolEvents(supabase, lo, hi, today, hidden),
+    loadGrowthEvents(lo, hi, today, hidden),
   ]);
+  const events = [...schoolEvents, ...growth].sort((a, b) => a.day.localeCompare(b.day) || (a.time || "99").localeCompare(b.time || "99"));
   const posts = [...((dated.data ?? []) as CalPost[]), ...((undated.data ?? []) as CalPost[])];
   const days = buildCalendar(month, posts).map((d) => (showContent ? d : { ...d, items: [], slot: null }));
   const byDay = new Map<string, SchoolEvent[]>();
@@ -145,7 +148,7 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
           <p className="eyebrow">Admin</p>
           <h1 className="h1 mt-2">School calendar</h1>
           <p className="mt-2 max-w-2xl text-mute">
-            The whole school on one calendar (Vietnam time): class sessions and who teaches them, homework and tests due, fees due, trial lesson requests, level checks and News Lessons. Click anything to open it. Use the buttons to hide what you don&apos;t need.
+            The whole school on one calendar (Vietnam time): class sessions and who teaches them, homework and tests due, fees due, trial lesson requests, level checks, marketing tasks, research and scholarship dates, and News Lessons. Click anything to open it. Use the buttons to hide what you don&apos;t need.
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -208,7 +211,7 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
             {month !== thisMonth && <Link href={withHide("/admin/calendar")} className="chip bg-paper-2 hover:bg-line">This month</Link>}
           </nav>
           <p className="text-sm font-semibold text-mute" data-month-count>
-            {plural(n("classes"), "class session")} · {plural(n("homework"), "homework day")} · {plural(n("fees"), "fee day")} · {plural(n("people"), "request or level check", "requests and level checks")}
+            {plural(n("classes"), "class session")} · {plural(n("homework"), "homework day")} · {plural(n("fees"), "fee day")} · {plural(n("people"), "request or level check", "requests and level checks")} · {plural(n("marketing"), "marketing item")} · {plural(n("research"), "research item")}
             {showContent ? ` · ${plural(inMonth.reduce((t, d) => t + d.items.length, 0), "post")}` : ""}
           </p>
         </div>

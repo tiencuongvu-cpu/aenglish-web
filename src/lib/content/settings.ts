@@ -78,7 +78,7 @@ export const DEFAULT_SETTINGS: Settings = {
     badge: "Spring offer · until 31 December 2026",
     title: "30% off every Aenglish course",
     highlight: "30% off",
-    text: "Core English A1–C2 now 2,100,000đ (was 3,000,000đ). Academic IELTS Band 5–7, 7–8 and 8+ now 4,200,000đ (was 6,000,000đ). Active learners take up to 20% more off with Aenglish points.",
+    text: "Core English A1–C2 now 2,100,000đ (was 3,000,000đ). Academic IELTS Band 5–7, 7–8 and 8+ now 4,200,000đ (was 6,000,000đ). Grade 10 Entrance English now 2,100,000đ (was 3,000,000đ). Active learners take up to 20% more off with Aenglish points.",
     points: ["Register by 31 December 2026", "Clear entry level, timetable and end-of-course goals for every course", "Up to 20% more off with Aenglish points"],
     ctaLabel: "See the courses",
     ctaHref: "/courses",

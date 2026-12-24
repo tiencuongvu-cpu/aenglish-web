@@ -259,7 +259,7 @@ export function combine<K extends string>(keys: readonly K[], a: Bands<K>, b: Ba
  * 0.00 (46), Gemini Flash +0.9 (5), Flash-Lite +0.7 (14); the small samples are pulled toward 0. The lean is
  * taken off each examiner's bands before they are combined, like examiner standardisation. Tested with
  * each answer left out of the measurement: same band as intended 27% -> 32%, within half a band 68% -> 76%.
- * Speaking showed no gain, so it is not corrected. WRITING_LEAN=0 turns it off.
+ * Speaking uses it too (see speakingLean). WRITING_LEAN=0 turns it off.
  */
 const WRITING_LEAN: [RegExp, number][] = [
   [/gpt-oss-120b/, 0.45],
@@ -267,6 +267,17 @@ const WRITING_LEAN: [RegExp, number][] = [
 ];
 export function writingLean(model: string): number {
   if (process.env.WRITING_LEAN === "0") return 0;
+  return WRITING_LEAN.find(([rx]) => rx.test(model))?.[1] ?? 0;
+}
+
+/**
+ * Speaking uses the same examiner lean (calibration 24 Dec 2026, 23 stored performances: the overall was on
+ * average 0.43 band too high and within half a band only 52% of the time; with the lean taken off Fluency,
+ * Vocabulary and Grammar it was 0.11 too high and within half a band 87% of the time). Pronunciation gets no
+ * lean, because the examiners do not mark it high. SPEAKING_LEAN=0 turns it off.
+ */
+export function speakingLean(model: string, criterion: string): number {
+  if (process.env.SPEAKING_LEAN === "0" || criterion === "pr") return 0;
   return WRITING_LEAN.find(([rx]) => rx.test(model))?.[1] ?? 0;
 }
 

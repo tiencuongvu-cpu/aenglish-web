@@ -208,8 +208,14 @@ export function applyErrorLimits(essay: string, mean: Record<Criterion, number>,
   const capG = limitFor(rates.gra, GRA_LIMITS);
   const capL = limitFor(rates.lex, LEX_LIMITS);
   const out = { ...mean };
-  if (out.gra > capG) (out.gra = capG), (caps.gra = capG);
-  if (out.lr > capL) (out.lr = capL), (caps.lr = capL);
+  if (out.gra > capG) {
+    out.gra = capG;
+    caps.gra = capG;
+  }
+  if (out.lr > capL) {
+    out.lr = capL;
+    caps.lr = capL;
+  }
   return { mean: out, caps, rates };
 }
 type ScoreDetail = Record<Criterion, { evidence: string[]; why_band: string; why_not_higher: string }>;
@@ -246,12 +252,18 @@ export async function aiScoreEssay(p: WritingPrompt, essay: string, minutes: num
   const used: ExProvider[] = [first.provider];
   if (opts.second !== false) {
     const r = await secondOpinion(all, used, run);
-    if (r.value && r.provider) got.push(r.value), used.push(r.provider);
+    if (r.value && r.provider) {
+      got.push(r.value);
+      used.push(r.provider);
+    }
     notes.push(...r.errors);
     const overall = (x: Record<Criterion, number>) => taskBand(x)!;
     if (got.length === 2 && (opts.collectAll || (Date.now() - started < THIRD_TIME_LIMIT && needThird(CRITERIA, got[0].bands, got[1].bands, overall)))) {
       const t = await secondOpinion(all, used, run);
-      if (t.value && t.provider) got.push(t.value), used.push(t.provider);
+      if (t.value && t.provider) {
+        got.push(t.value);
+        used.push(t.provider);
+      }
       notes.push(...t.errors);
     }
   }

@@ -223,11 +223,17 @@ export async function aiScoreSpeaking(mode: SpeakMode, setId: string, answers: S
   const overall = (x: Record<SpeakCriterion, number>) => speakBand(x)!;
   if (opts.second !== false) {
     const r = await secondOpinion(all, used, run);
-    if (r.value && r.provider) got.push(r.value), used.push(r.provider);
+    if (r.value && r.provider) {
+      got.push(r.value);
+      used.push(r.provider);
+    }
     notes.push(...r.errors);
     if (got.length === 2 && (opts.collectAll || (Date.now() - started < THIRD_TIME_LIMIT && needThird(SPEAK_CRITERIA, got[0].bands, got[1].bands, overall)))) {
       const t = await secondOpinion(all, used, run);
-      if (t.value && t.provider) got.push(t.value), used.push(t.provider);
+      if (t.value && t.provider) {
+        got.push(t.value);
+        used.push(t.provider);
+      }
       notes.push(...t.errors);
     }
   }

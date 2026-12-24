@@ -12,9 +12,10 @@
  * 3. FEEDBACK: with the final bands fixed, a model writes the teaching feedback.
  * If no model answers, the caller falls back to its rule-based estimate.
  *
- * Free models: Google Gemini (GEMINI_API_KEY) first, then Groq (gpt-oss-120b), and a second Groq model
- * (EXAMINER_SECOND_MODEL, default Kimi K2) used only for the second opinion. Each Groq model has its own
- * per-minute limit, so the second opinion does not slow down the first.
+ * Free models: Google Gemini (GEMINI_API_KEY) first, then Groq (gpt-oss-120b). Second and third opinions
+ * come from the other of those two, another Gemini model (EXAMINER_GEMINI_SECOND, default Gemini 2.5 Flash,
+ * then Flash-Lite) and a Groq model picked from the key's live list (EXAMINER_SECOND_MODEL to fix one).
+ * Each model has its own free limits, so extra opinions do not slow down the first.
  */
 import { GEMINI_BASE, geminiModel, pickGeminiModel } from "./chat";
 
@@ -27,13 +28,23 @@ const groqBase = () => (process.env.WRITING_AI_BASE_URL || process.env.AI_BASE_U
 export function examinerProviders(geminiEnv?: string, groqEnv?: string): ExProvider[] {
   const out: ExProvider[] = [];
   const gemini = process.env.GEMINI_API_KEY || process.env.GOOGLE_AI_API_KEY || "";
-  if (gemini) out.push({ name: "gemini", base: GEMINI_BASE, key: gemini, model: geminiModel(geminiEnv) });
+  if (gemini) {
+    out.push({ name: "gemini", base: GEMINI_BASE, key: gemini, model: geminiModel(geminiEnv) });
+    // Another Gemini model as an independent examiner (its own free quota, and it is often free when
+    // "flash-latest" answers 503 at busy times). A comma list in EXAMINER_GEMINI_SECOND; "0" turns it off.
+    const gSecond = process.env.EXAMINER_GEMINI_SECOND ?? "gemini-2.5-flash,gemini-flash-lite-latest";
+    if (gSecond !== "0")
+      for (const m of gSecond.split(",").map((x) => x.trim()).filter(Boolean))
+        if (m !== geminiModel(geminiEnv)) out.push({ name: "gemini", base: GEMINI_BASE, key: gemini, model: m, second: true });
+  }
   const groq = groqKey();
   if (groq) {
     out.push({ name: "groq", base: groqBase(), key: groq, model: groqEnv || "openai/gpt-oss-120b" });
     // Second-opinion models, tried in order (a comma list in EXAMINER_SECOND_MODEL; "0" turns it off).
     // Each has its own free per-minute limit; both take the ~7K-token scoring request.
-    const second = process.env.EXAMINER_SECOND_MODEL ?? "moonshotai/kimi-k2-instruct-0905,llama-3.3-70b-versatile";
+    // Kimi K2 and Llama 3.3 70B were retired on the key (404, Dec 2026); without a setting the second
+    // examiner is picked from the key's live model list (see secondOpinion).
+    const second = process.env.EXAMINER_SECOND_MODEL ?? "";
     if (second !== "0")
       for (const m of second.split(",").map((x) => x.trim()).filter(Boolean)) out.push({ name: "groq", base: groqBase(), key: groq, model: m, second: true });
   }
@@ -76,7 +87,19 @@ export async function callJson(p: ExProvider, system: string, user: string, opts
         ...reasoningFor(p, opts.effort ?? "low"),
       }),
       signal: AbortSignal.timeout(opts.timeoutMs ?? 90_000),
+    }).catch((e: Error) => {
+      // Name the model, so the calibration page shows which one was too slow.
+      throw new Error(`${label(p)}: ${e.name === "TimeoutError" ? "no answer in time" : e.message}`);
     });
+    if (res.status === 503 || res.status === 529) {
+      // "High demand" at busy times: one short wait and a second try, then let the model rest a minute.
+      if (attempt === 0) {
+        await sleep(4000);
+        continue;
+      }
+      paused.set(label(p), Date.now() + 60_000);
+      throw new Error(`${label(p)} is busy right now (${res.status})`);
+    }
     if (res.status === 429) {
       const after = Number(res.headers.get("retry-after") ?? "");
       if (opts.wait && attempt === 0 && after > 0 && after <= 65) {
@@ -88,7 +111,7 @@ export async function callJson(p: ExProvider, system: string, user: string, opts
     }
     if (res.status === 404 || res.status === 400) {
       const body = (await res.text()).slice(0, 200);
-      if (p.name === "gemini" && res.status === 404) {
+      if (p.name === "gemini" && res.status === 404 && !p.second) {
         const m = await pickGeminiModel(p.key, p.model);
         if (m && m !== p.model) return callJson({ ...p, model: m }, system, user, opts);
       }

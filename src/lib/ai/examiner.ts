@@ -210,6 +210,8 @@ export type MarkCheck = {
   /** Writing: the bands before the error-based limits, and the limits that lowered a band. */
   raw?: { bands: Record<string, number>; overall: number };
   caps?: Record<string, number>;
+  /** Writing: the lean taken off each examiner's bands before combining (see writingLean), by model. */
+  lean?: Record<string, number>;
   /** Writing: language errors per 100 words (middle value of the examiners' verified lists). */
   rates?: { gra: number; lex: number; words: number };
   /** Why a model did not answer (busy, error), so the calibration page can show it. */
@@ -247,6 +249,23 @@ export function combine<K extends string>(keys: readonly K[], a: Bands<K>, b: Ba
   const ob = overallOf(b);
   const review = big || Math.abs(oa - ob) >= 1;
   return { bands: out, overall: overallOf(mean), review, agreed: !review && Math.abs(oa - ob) <= 0.5, mean };
+}
+
+/**
+ * Each AI examiner's usual lean on Writing, in bands (positive = marks too high), measured on the
+ * calibration answers (16-24 Dec 2026, about 135 marks): gpt-oss-120b about +0.5 (77 marks), gpt-oss-20b
+ * 0.00 (46), Gemini Flash +0.9 (5), Flash-Lite +0.7 (14); the small samples are pulled toward 0. The lean is
+ * taken off each examiner's bands before they are combined, like examiner standardisation. Tested with
+ * each answer left out of the measurement: same band as intended 27% -> 32%, within half a band 68% -> 76%.
+ * Speaking showed no gain, so it is not corrected. WRITING_LEAN=0 turns it off.
+ */
+const WRITING_LEAN: [RegExp, number][] = [
+  [/gpt-oss-120b/, 0.45],
+  [/gemini-flash-latest|gemini-flash-lite/, 0.6],
+];
+export function writingLean(model: string): number {
+  if (process.env.WRITING_LEAN === "0") return 0;
+  return WRITING_LEAN.find(([rx]) => rx.test(model))?.[1] ?? 0;
 }
 
 /** A student waits for the mark, so the third examiner is asked only if the first two answered within 45 seconds. */

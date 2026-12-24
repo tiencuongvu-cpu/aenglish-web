@@ -10,7 +10,7 @@
  * The server always computes the overall band itself from the four criteria.
  */
 import { z } from "zod";
-import { callJson, combineMarks, examinerProviders, firstAnswer, needThird, THIRD_TIME_LIMIT, secondOpinion, isResting, label, toBand, type ExProvider, type MarkCheck } from "@/lib/ai/examiner";
+import { callJson, combineMarks, examinerProviders, firstAnswer, needThird, THIRD_TIME_LIMIT, secondOpinion, isResting, label, toBand, writingLean, type ExProvider, type MarkCheck } from "@/lib/ai/examiner";
 import { CRIT_SHAPE, CritDetail, TOP_BAND_RULES, checkTopBands, cleanDetail, detailRules } from "@/lib/ai/criterion-detail";
 import { CALIBRATION, CRITERION_FOCUS, DESCRIPTORS, EXAMINER_RULES, PARAGRAPH_METHOD } from "./rubric";
 import { visualAsText } from "./text";
@@ -269,18 +269,29 @@ export async function aiScoreEssay(p: WritingPrompt, essay: string, minutes: num
   }
   const useThird = got.length === 3 && needThird(CRITERIA, got[0].bands, got[1].bands, (x) => taskBand(x)!);
   const counted = useThird ? got : got.slice(0, 2);
-  const c = combineMarks(CRITERIA, counted.map((g) => g.bands), (x) => taskBand(x)!);
+  const overallOf = (x: Record<Criterion, number>) => taskBand(x)!;
+  // Take each examiner's usual lean off its bands first (see writingLean), then combine.
+  const leans = counted.map((g) => writingLean(g.model));
+  const adjusted = counted.map((g, i) => Object.fromEntries(CRITERIA.map((k) => [k, Math.max(0, g.bands[k] - leans[i])])) as Record<Criterion, number>);
+  const plain = combineMarks(CRITERIA, counted.map((g) => g.bands), overallOf);
+  const c0 = combineMarks(CRITERIA, adjusted, overallOf);
+  // One examiner: combine() returns its (now fractional) bands as they are, so whole bands come from the floor here.
+  const c = { ...c0, bands: Object.fromEntries(CRITERIA.map((k) => [k, Math.floor(c0.mean[k] + 1e-9)])) as Record<Criterion, number> };
   const limited = applyErrorLimits(essay, c.mean, counted.map((g) => g.errors));
-  const bands = limited ? (Object.fromEntries(CRITERIA.map((k) => [k, Math.min(c.bands[k], Math.floor(limited.mean[k]))])) as Record<Criterion, number>) : c.bands;
+  const bands = limited ? (Object.fromEntries(CRITERIA.map((k) => [k, Math.min(c.bands[k], Math.floor(limited.mean[k] + 1e-9))])) as Record<Criterion, number>) : c.bands;
   const overall = limited ? taskBand(limited.mean)! : c.overall;
+  const leaned = leans.some((x) => x > 0);
   const marks = got.map((g) => ({ model: g.model, bands: g.bands, overall: taskBand(g.bands)!, errors: g.errors }));
   // The explanation comes from an examiner whose band matches the final band on that criterion.
-  const detail = Object.fromEntries(CRITERIA.map((k) => [k, (counted.find((g) => g.bands[k] === bands[k]) ?? counted[0]).detail[k]])) as ScoreDetail;
-  const capped = limited && Object.keys(limited.caps).length ? { raw: { bands: c.bands, overall: c.overall }, caps: limited.caps as Record<string, number> } : {};
+  const closest = (k: Criterion) => counted.reduce((best, g, i) => (Math.abs(adjusted[i][k] - bands[k]) < Math.abs(adjusted[counted.indexOf(best)][k] - bands[k]) ? g : best), counted[0]);
+  const detail = Object.fromEntries(CRITERIA.map((k) => [k, closest(k).detail[k]])) as ScoreDetail;
+  const capped = limited && Object.keys(limited.caps).length ? { caps: limited.caps as Record<string, number> } : {};
+  const raw = leaned || capped.caps ? { raw: { bands: plain.bands, overall: plain.overall } } : {};
+  const lean = leaned ? { lean: Object.fromEntries(counted.map((g, i) => [g.model, leans[i]])) } : {};
   return {
     bands,
     overall,
-    check: { marks, agreed: c.agreed, review: c.review, ...(useThird ? { third: true } : {}), ...capped, ...(limited ? { rates: limited.rates } : {}), ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) },
+    check: { marks, agreed: c.agreed, review: c.review, ...(useThird ? { third: true } : {}), ...raw, ...lean, ...capped, ...(limited ? { rates: limited.rates } : {}), ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) },
     detail,
   };
 }

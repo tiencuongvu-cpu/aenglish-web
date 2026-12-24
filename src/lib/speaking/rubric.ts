@@ -82,6 +82,13 @@ export const MEASURE_NOTES = [
   "Speech-to-text sometimes mishears words or drops small words like 'a' and 'the'. The marker is told to be careful before calling these grammar mistakes.",
   "Pronunciation is estimated from indirect signs: how confidently the browser understood you, words it could not recognise, and your speed and pausing. A real examiner hears your voice; treat the Pronunciation band as a rough guide only.",
   "If you typed an answer instead of speaking, Fluency and Pronunciation cannot be judged properly, so those bands are capped and clearly marked.",
+  "Speaking time is measured too. Very slow speech (under about 60 words a minute) or many long pauses keeps Fluency at Band 3; slow speech (under about 80 words a minute) keeps it at Band 4 at most.",
+];
+
+/** How the website combines the AI examiners' marks (shown on the Speaking guide, not sent to the AI). */
+export const HOW_COMBINED = [
+  "Two AI examiners mark your performance separately. If they disagree by a band or more, a third marks it too and the middle mark is used.",
+  "If the examiners still disagree a lot, your teacher is asked to listen and check.",
 ];
 
 /** How a Band 9 speaker builds answers in each part (used on the guide and in coaching). */

@@ -4,12 +4,12 @@ import SiteHeader from "@/components/SiteHeader";
 import Price from "@/components/course/Price";
 import { getSettings } from "@/lib/content/settings";
 import { COURSES, courseColor, homeworkPerWeek, introHref, SERIES_NAME, vnd, type Course } from "@/lib/course/catalogue";
-import { offerLabel, offerOpen, offerPrice, type Pricing } from "@/lib/course/pricing";
+import { listPrice, offerLabel, offerOpen, offerPrice, type Pricing } from "@/lib/course/pricing";
 import { getPricing } from "@/lib/course/pricing-server";
 
 export const metadata = {
-  title: "Courses: Core English A1–C2 and Academic IELTS",
-  description: "Aenglish courses: six Core English levels from A1 to C2 and three Academic IELTS courses (Band 5–7, Band 7–8, Band 8+). Programme, schedule, homework, tests and prices.",
+  title: "Courses: Core English A1–C2, Academic IELTS and Grade 10 Entrance English",
+  description: "Aenglish courses: six Core English levels from A1 to C2, three Academic IELTS courses (Band 5–7, Band 7–8, Band 8+) and Grade 10 Entrance English for the Hà Nội entrance exam. Programme, schedule, homework, tests and prices.",
 };
 // The offer ends on the day set in Admin > Prices and offers: re-render every 10 minutes so it disappears on time.
 export const revalidate = 600;
@@ -20,6 +20,7 @@ export default async function CoursesPage() {
   const open = offerOpen(pricing);
   const core = COURSES.filter((c) => c.series === "core");
   const ielts = COURSES.filter((c) => c.series === "ielts");
+  const exam10 = COURSES.filter((c) => c.series === "exam10");
   return (
     <>
       <SiteHeader />
@@ -30,7 +31,7 @@ export default async function CoursesPage() {
               <p className="eyebrow">Aenglish courses <span className="ml-1 inline-block rounded-full border border-ink bg-tang-400 px-1.5 py-px align-[2px] text-[10px] leading-tight font-extrabold tracking-wide text-ink uppercase">Enrol</span></p>
               <h1 className="section-title mt-3">A clear path from your first word to Band 9.</h1>
               <p className="mt-5 max-w-2xl text-lg text-ink-2">
-                Nine courses in two series. <b>Core English</b> takes you through the six CEFR levels, A1 to C2, with lessons set in the UK and the Cambridge exam formats from B2. <b>Academic IELTS</b> trains you for the exam in three steps: Band 5–7, Band 7–8 and Band 8+. Every course has small live classes, a unit online for every week, homework for every day, two reviews and a final test, so you always know where you are and what comes next.
+                {COURSES.length} courses in three series. <b>Core English</b> takes you through the six CEFR levels, A1 to C2, with lessons set in the UK and the Cambridge exam formats from B2. <b>Academic IELTS</b> trains you for the exam in three steps: Band 5–7, Band 7–8 and Band 8+. <b>Grade 10 Entrance English</b> gets Grade 9 students ready for the Hà Nội Grade 10 entrance exam. Every course has small live classes, a unit online for every week, homework for every day, two reviews and a final test, so you always know where you are and what comes next.
               </p>
               <p className="mt-3 max-w-2xl text-ink-2">Courses are paid programmes with a teacher. Want to practise first? <Link href="/ielts" className="font-bold text-ink underline">Free IELTS practice</Link> is open to everyone.</p>
             </div>
@@ -52,7 +53,7 @@ export default async function CoursesPage() {
                 <p className="eyebrow">{pricing.offer.name} · until {offerLabel(pricing)}</p>
                 <h2 className="h1 mt-2">{pricing.offer.pct}% off every course when you register by {offerLabel(pricing)}</h2>
                 <p className="mt-3 text-ink-2">
-                  Core English: <b>{vnd(offerPrice(pricing.core, pricing))}</b> instead of {vnd(pricing.core)}. Academic IELTS: <b>{vnd(offerPrice(pricing.ielts, pricing))}</b> instead of {vnd(pricing.ielts)}. Active learners can take up to {pricing.pointsMax}% more off with Aenglish points, earned by finishing lessons and tests and by doing well in them.
+                  Core English: <b>{vnd(offerPrice(pricing.core, pricing))}</b> instead of {vnd(pricing.core)}. Academic IELTS: <b>{vnd(offerPrice(pricing.ielts, pricing))}</b> instead of {vnd(pricing.ielts)}. Grade 10 Entrance English: <b>{vnd(offerPrice(pricing.exam10, pricing))}</b> instead of {vnd(pricing.exam10)}. Active learners can take up to {pricing.pointsMax}% more off with Aenglish points, earned by finishing lessons and tests and by doing well in them.
                 </p>
               </div>
               <div className="flex flex-wrap gap-3 md:justify-end">
@@ -111,6 +112,19 @@ export default async function CoursesPage() {
           </div>
         </section>
 
+        <section id="grade-10" className="scroll-mt-24 border-t border-line bg-paper-2/40">
+          <div className="container-x py-14">
+            <p className="eyebrow">{SERIES_NAME.exam10}</p>
+            <h2 className="h1 mt-2">Grade 10 Entrance English</h2>
+            <p className="mt-2 max-w-2xl text-ink-2">16 weeks for Grade 9 students: a Starter week on how the paper works, 12 units on the Grade 6–9 topics, each ending with exam practice in the exact question types of the Hà Nội paper, two review weeks and a test week. Six full mock exams of 40 questions in 60 minutes, with every answer explained. 32 classes of 90 minutes and about {homeworkPerWeek(exam10[0])} minutes of homework a week.</p>
+            <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {exam10.map((c) => (
+                <CourseCard key={c.slug} pricing={pricing} c={c} tagline={c.plan.aim} who={c.entry[0]} />
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section className="border-t border-line bg-white">
           <div className="container-x grid gap-8 py-14 md:grid-cols-2">
             <div>
@@ -133,6 +147,7 @@ export default async function CoursesPage() {
               <p className="font-display text-xl font-bold">Prices</p>
               <ul className="mt-3 space-y-2 text-ink-2">
                 <li><b>Core English</b>, each level: {vnd(pricing.core)}{open && <> · <b>{vnd(offerPrice(pricing.core, pricing))}</b> with the {pricing.offer.name.toLowerCase()}</>}</li>
+                <li><b>Grade 10 Entrance English</b>: {vnd(listPrice(exam10[0], pricing))}{open && <> · <b>{vnd(offerPrice(listPrice(exam10[0], pricing), pricing))}</b> with the {pricing.offer.name.toLowerCase()}</>}</li>
                 <li><b>Academic IELTS</b>, each course: {vnd(pricing.ielts)}{open && <> · <b>{vnd(offerPrice(pricing.ielts, pricing))}</b> with the {pricing.offer.name.toLowerCase()}</>}</li>
                 {open && <li>The {pricing.offer.name.toLowerCase()} is for registrations by {offerLabel(pricing)}.</li>}
                 <li><Link href="/points" className="font-semibold text-brand-600 underline">Aenglish points</Link>: 100 points take 1% off, up to {pricing.pointsMax}% more off for active learners with good results.</li>
@@ -141,7 +156,7 @@ export default async function CoursesPage() {
             </div>
           </div>
         </section>
-        <p className="container-x pb-10 text-center text-xs text-mute">Courses are written by Aenglish to the CEFR and the IELTS band descriptors. Aenglish is not an official Cambridge or IELTS exam centre.</p>
+        <p className="container-x pb-10 text-center text-xs text-mute">Courses are written by Aenglish to the CEFR, the IELTS band descriptors and the published format of the Hà Nội Grade 10 entrance exam. Aenglish is not an official Cambridge or IELTS exam centre.</p>
       </main>
       <SiteFooter />
     </>
@@ -153,9 +168,9 @@ function CourseCard({ c, tagline, who, pricing }: { c: Course; tagline?: string;
   return (
     <article className="flex flex-col overflow-hidden rounded-3xl border border-line bg-white shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
       <div className={`p-6 text-white ${col.solid}`}>
-        <p className="text-sm font-bold opacity-90">{c.series === "ielts" ? "Academic IELTS" : "Core English"} · {c.weeks} weeks</p>
+        <p className="text-sm font-bold opacity-90">{c.series === "ielts" ? "Academic IELTS" : c.series === "exam10" ? "Exam English" : "Core English"} · {c.weeks} weeks</p>
         <p className="font-display text-4xl font-bold">{c.short}</p>
-        <p className="font-display text-lg font-bold">{c.series === "ielts" ? `Aim: IELTS ${c.plan.ielts}` : c.plan.name}</p>
+        <p className="font-display text-lg font-bold">{c.series === "ielts" ? `Aim: IELTS ${c.plan.ielts}` : c.series === "exam10" ? "Hà Nội entrance exam: aim 9+" : c.plan.name}</p>
       </div>
       <div className="flex flex-1 flex-col gap-4 p-6">
         {tagline && <p className="font-semibold">{tagline}</p>}

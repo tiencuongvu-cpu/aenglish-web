@@ -10,8 +10,9 @@ import {
 } from "@/components/book/parts";
 import { planOf, UNIT_PARTS, UNIT_PARTS_IELTS } from "@/lib/course/framework";
 import type { CourseCheck, CourseUnit, Exercise } from "@/lib/course/types";
-import { answersOf, numberedThrough, questionsLabel, startsOf } from "./Exercise";
+import { answersOf, numberedThrough, numberedTitle, startsOf } from "./Exercise";
 import Check from "./Check";
+import { isExamLevel } from "@/lib/course/numbering";
 import Unit from "./Unit";
 
 export const COURSE_BOOK = {
@@ -47,12 +48,14 @@ const PageRef = ({ id }: { id: string }) => (
 );
 
 const isIeltsBook = (level: string) => level.startsWith("I");
+const isExamBook = (level: string) => isExamLevel(level);
 const IELTS_STEPS = ["I5", "I7", "I8"];
 
 export function Cover({ level, homework = false, teacher = false }: { level: string; homework?: boolean; teacher?: boolean }) {
   const L = planOf(level)!;
   const ielts = isIeltsBook(level);
-  const steps = ielts ? IELTS_STEPS : ["A1", "A2", "B1", "B2", "C1", "C2"];
+  const exam = isExamBook(level);
+  const steps = exam ? ["G9"] : ielts ? IELTS_STEPS : ["A1", "A2", "B1", "B2", "C1", "C2"];
   const stepLabel = (c: string) => (ielts ? (planOf(c)?.name.replace("Band ", "") ?? c) : c);
   return (
     <section className="bk-cover">
@@ -62,10 +65,16 @@ export function Cover({ level, homework = false, teacher = false }: { level: str
       </div>
       <div className="bk-cover-main">
         <p className="bk-cover-kicker">
-          {ielts ? `Academic IELTS · IELTS ${L.ielts}` : `Core English · CEFR ${L.code} · IELTS ${L.ielts}`}
+          {exam ? "Aenglish Exam English · Hà Nội Grade 10 entrance exam" : ielts ? `Academic IELTS · IELTS ${L.ielts}` : `Core English · CEFR ${L.code} · IELTS ${L.ielts}`}
           {homework ? " · Homework book" : teacher ? " · Teacher's book" : ""}
         </p>
-        {ielts ? (
+        {exam ? (
+          <p className="bk-cover-title">
+            Grade 10
+            <br />
+            <span>Entrance English</span>
+          </p>
+        ) : ielts ? (
           <p className="bk-cover-title">
             IELTS
             <br />
@@ -82,9 +91,14 @@ export function Cover({ level, homework = false, teacher = false }: { level: str
         <ul className="bk-cover-facts">
           {homework ? (
             <li>
-              <strong>{ielts ? 15 : 27}</strong> weeks
+              <strong>{exam ? 16 : ielts ? 15 : 27}</strong> weeks
               <br />
               day by day
+            </li>
+          ) : exam ? (
+            <li>
+              <strong>12</strong> units
+              <br />2 reviews, a test and 6 mock exams
             </li>
           ) : (
             <li>
@@ -97,6 +111,12 @@ export function Cover({ level, homework = false, teacher = false }: { level: str
               <strong>Answers</strong>
               <br />
               at the back
+            </li>
+          ) : exam ? (
+            <li>
+              <strong>40</strong> questions
+              <br />
+              in 60 minutes, every part
             </li>
           ) : ielts ? (
             <li>
@@ -116,6 +136,7 @@ export function Cover({ level, homework = false, teacher = false }: { level: str
       <div className="bk-cover-art" aria-hidden="true">
         <svg viewBox="0 0 400 260" width="100%">
           {steps.map((c, i) => {
+            if (exam) return <g key={c}><rect x="40" y="120" width="320" height="110" rx="10" fill="#ffc629" /><text x="200" y="190" textAnchor="middle" fontSize="40" fontWeight="800" fill="#ffffff">9+ / 10</text></g>;
             const w = ielts ? 110 : 54;
             const gap = ielts ? 130 : 64;
             const rise = ielts ? 60 : 34;
@@ -203,14 +224,28 @@ function BookMap({ level, have }: { level: string; have: Set<number> }) {
       </table>
       <p className="bk-toc-note">
         Review 1 comes after Unit 6; Review 2 and the{" "}
-        {isIeltsBook(level) ? "end-of-course" : "end-of-level"} test come after Unit 12. The audio scripts and the answer key are at the back of
+        {isIeltsBook(level) || isExamBook(level) ? "end-of-course" : "end-of-level"} test come after Unit 12
+        {isExamBook(level) ? ", followed by Mock exams 1 to 6 in the exact format of the paper" : ""}. The audio scripts and the answer key are at the back of
         the book.
       </p>
     </section>
   );
 }
 
-export function HowToUse({ ielts = false }: { ielts?: boolean }) {
+/** The parts of a Grade 10 Entrance unit (Vu, 24 Dec 2026). */
+const EXAM_UNIT_PARTS: [string, string][] = [
+  ["Warm-up and goals", "Start talking; see what you will be able to do"],
+  ["Reading", "An original text with exam-style questions: main idea, details, true or false"],
+  ["Vocabulary", "Key words with meanings, examples, word families and collocations"],
+  ["Grammar", "Notice the grammar in the text, the rules, the trap, practice"],
+  ["Listening", "An original recording with questions, to build listening and natural spoken English"],
+  ["Pronunciation", "The sounds and word stress that the exam tests, with a drill"],
+  ["Speaking", "Questions and a one-minute talk on the topic, with a model answer"],
+  ["Writing", "A short task with a plan and a model answer"],
+  ["Exam practice and self-check", "Questions in the exact types of the paper, numbered as in the real exam, with explanations in the key"],
+];
+
+export function HowToUse({ ielts = false, exam = false }: { ielts?: boolean; exam?: boolean }) {
   return (
     <section
       className="bk-chapter bk-newpage"
@@ -219,7 +254,17 @@ export function HowToUse({ ielts = false }: { ielts?: boolean }) {
       <h2 className="bk-ch-title bk-ch-title-plain" id="intro">
         How to use this book
       </h2>
-      {ielts ? (
+      {exam ? (
+        <p>
+          Every unit is built the same way as in the Core English books, so you
+          always know where to look, and ends with Exam practice in the exact
+          question types of the Hà Nội Grade 10 entrance paper, numbered as in the
+          real exam. The course takes 16 weeks: two classes of 90 minutes and about
+          three hours of online practice each week. The six mock exams are full
+          40-question papers: do each one in 60 minutes, then check every answer
+          with its explanation.
+        </p>
+      ) : ielts ? (
         <p>
           Every unit is built the same way as in the Core English books, so you
           always know where to look. One unit takes one week: two classes of two
@@ -235,7 +280,7 @@ export function HowToUse({ ielts = false }: { ielts?: boolean }) {
       )}
       <table className="bk-key">
         <tbody>
-          {(ielts ? UNIT_PARTS_IELTS : UNIT_PARTS).map(([k, v], i) => (
+          {(exam ? EXAM_UNIT_PARTS : ielts ? UNIT_PARTS_IELTS : UNIT_PARTS).map(([k, v], i) => (
             <tr key={k}>
               <th>
                 {i ? `${i}  ` : ""}
@@ -248,8 +293,7 @@ export function HowToUse({ ielts = false }: { ielts?: boolean }) {
       </table>
       <SecTitle>The colour key</SecTitle>
       <p>
-        Every kind of box has its own colour, everywhere in the book and in the
-        Academic IELTS book, so you can find what you need at a glance.
+        Every kind of box has its own colour, everywhere in the book{exam ? " and in the Core English books" : " and in the Academic IELTS book"}, so you can find what you need at a glance.
       </p>
       <div className="bk-key-grid">
         {COLOUR_KEY.map(([tone, name, text]) => (
@@ -293,7 +337,7 @@ function exercisesOf(u: CourseUnit): KeyEx[] {
     ...keyPart("Grammar", u.grammar.practice, false),
     ...keyPart("Listening", u.listening.tasks, through),
     ...keyPart("Pronunciation", u.pron.practice, false),
-    ...keyPart("Review", u.review, false),
+    ...keyPart(isExamLevel(u.level) ? "Exam practice" : "Review", u.review, isExamLevel(u.level)),
   ];
 }
 
@@ -336,10 +380,10 @@ export function Back({
               {exercisesOf(u).map(([part, ex, start], i) => (
                 <div key={i} className="cb-key-ex bk-avoid">
                   <p className="cb-key-title">
-                    {part} · {start ? `${questionsLabel(start, ex)} · ` : ""}{ex.title}
+                    {ex.title.startsWith(part) ? "" : `${part} · `}{numberedTitle(start, ex)}
                   </p>
-                  <ol style={start ? { counterReset: `k ${start - 1}` } : undefined}>
-                    {answersOf(ex).map((a, j) => (
+                  <ol className={isExamLevel(u.level) ? "cb-why" : undefined} style={start ? { counterReset: `k ${start - 1}` } : undefined}>
+                    {answersOf(ex, isExamLevel(u.level)).map((a, j) => (
                       <li key={j}>{a}</li>
                     ))}
                   </ol>
@@ -356,14 +400,14 @@ export function Back({
             <div className="cb-key-cols">
               {[
                 ...keyPart("Reading", c.reading?.tasks ?? [], numberedThrough(c.level)),
-                ...keyPart("Language in use", c.exercises, false),
+                ...keyPart(isExamLevel(c.level) ? (c.kind === "review" ? "Language and exam" : "The paper") : "Language in use", c.exercises, isExamLevel(c.level)),
               ].map(([part, ex, start], i) => (
                 <div key={i} className="cb-key-ex bk-avoid">
                   <p className="cb-key-title">
-                    {part} · {start ? `${questionsLabel(start, ex)} · ` : ""}{ex.title}
+                    {ex.title.startsWith(part) ? "" : `${part} · `}{numberedTitle(start, ex)}
                   </p>
-                  <ol style={start ? { counterReset: `k ${start - 1}` } : undefined}>
-                    {answersOf(ex).map((a, j) => (
+                  <ol className={isExamLevel(c.level) ? "cb-why" : undefined} style={start ? { counterReset: `k ${start - 1}` } : undefined}>
+                    {answersOf(ex, isExamLevel(c.level)).map((a, j) => (
                       <li key={j}>{a}</li>
                     ))}
                   </ol>
@@ -393,12 +437,14 @@ export default function CourseBook({
       <Cover level={level} />
       <section className="bk-front bk-titlepage">
         <div>
-          <p className="bk-eyebrow">{isIeltsBook(level) ? "Aenglish Academic IELTS" : "Aenglish"}</p>
+          <p className="bk-eyebrow">{isExamBook(level) ? "Aenglish Exam English" : isIeltsBook(level) ? "Aenglish Academic IELTS" : "Aenglish"}</p>
           <p className="bk-tp-title">
-            {isIeltsBook(level) ? `Academic IELTS ${planOf(level)!.name}` : `Core English ${level}`}
+            {isExamBook(level) ? "Grade 10 Entrance English" : isIeltsBook(level) ? `Academic IELTS ${planOf(level)!.name}` : `Core English ${level}`}
           </p>
           <p className="bk-tp-sub">
-            {isIeltsBook(level)
+            {isExamBook(level)
+              ? "for Grade 9 students who sit the Hà Nội Grade 10 entrance exam in English (40 questions, 60 minutes)"
+              : isIeltsBook(level)
               ? "one of three Aenglish Academic IELTS course books: Band 5–7, Band 7–8 and Band 8+"
               : `${planOf(level)!.name} · one of six books from A1 to C2`}
           </p>
@@ -421,7 +467,7 @@ export default function CourseBook({
         </div>
       </section>
       <BookMap level={level} have={new Set(units.map((u) => u.no))} />
-      <HowToUse ielts={isIeltsBook(level)} />
+      <HowToUse ielts={isIeltsBook(level)} exam={isExamBook(level)} />
       {units.map((u) => (
         <Fragment key={u.code}>
           <Unit u={u} vn={vn} />

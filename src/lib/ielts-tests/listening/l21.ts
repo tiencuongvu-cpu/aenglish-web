@@ -326,15 +326,15 @@ export const L21: ListeningTest = {
       "script": [
         {
           "who": "Narrator",
-          "text": "Part 2. You will hear a guide talking to visitors at the start of a tour of a botanical garden. First you have some time to look at questions 11 to 20."
+          "text": "Part 2. You will hear a guide talking to visitors at the start of a tour of a botanical garden. First you have some time to look at questions 11 to 14."
         },
         {
           "who": "Guide",
-          "text": "Good morning and welcome to Highfield Botanical Garden. I'm Robert, and I'll be showing you round this morning. The tour lasts about an hour and a half, and we'll finish back here at the visitor centre. Before we set off, can I just check that everyone has a map? There are spare ones here if you need one. And if you have any questions along the way, please just ask. I'm always happy to stop and chat."
+          "text": "Good morning and welcome to Highfield Botanical Garden. I'm Robert, and I'll be showing you round this morning. Before we set off, can I just check that everyone has a map? There are spare ones here if you need one. I'll start with a little history and tell you about two of our newer buildings, and then I'll explain the route and a few practical things."
         },
         {
           "who": "Guide",
-          "text": "The garden was founded in 1820 by a group of doctors, who grew plants here to study their use in medicine. That's why the oldest part of the garden, the physic garden, is still arranged by the illnesses the plants were once used to treat. Today we have about fourteen thousand different kinds of plant, from every continent except Antarctica."
+          "text": "The garden was founded in 1820 by a group of doctors, who grew plants here to study their use in medicine. That's why the oldest part of the garden, the physic garden, is still arranged by the illnesses the plants were once used to treat."
         },
         {
           "who": "Guide",
@@ -342,27 +342,27 @@ export const L21: ListeningTest = {
         },
         {
           "who": "Guide",
-          "text": "We'll start in the physic garden, just to your left. From there we'll walk down to the lake, where you'll see our giant water lilies. Their leaves can grow to more than two metres across and are strong enough to support a small child, although please don't try that today."
+          "text": "The first of the newer buildings is the tropical glasshouse. It was rebuilt five years ago, and the new design uses rainwater collected from the roof to water the plants. It's very warm and humid inside, around twenty-eight degrees, so you may want to take off your coats before we go in. You'll find banana plants, coffee bushes and even a cocoa tree, so you can see where some of your favourite foods come from. There are also some very rare orchids, which flower for only a few days each year, so if you're lucky, you might catch one."
         },
         {
           "who": "Guide",
-          "text": "The lilies are looking particularly good at the moment, so you've chosen a good time to come. Keep an eye out for the herons as well, because the lake attracts quite a lot of wildlife, especially early in the day. There's also a bench by the water, if anyone would like a short rest."
+          "text": "The second is the seed bank, which is not usually open to the public. It's one of the most important parts of our work, even though most visitors never get to see it. The storage room is kept extremely cold. You'll be able to look through a window into it, but please don't touch the glass, because it sets off the alarm."
+        },
+        {
+          "who": "Narrator",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
         },
         {
           "who": "Guide",
-          "text": "After the lake, we'll visit the tropical glasshouse. It's very warm and humid inside, around twenty-eight degrees, so you may want to take off your coats before we go in. The glasshouse was rebuilt five years ago, and the new design uses rainwater collected from the roof to water the plants."
+          "text": "Right, the route. The tour lasts about an hour and a half, and we'll finish back here at the visitor centre. We'll start in the physic garden, just to your left. As we walk on from there, you'll see how big the collection has become. Today we have about fourteen thousand different kinds of plant, from every continent except Antarctica."
         },
         {
           "who": "Guide",
-          "text": "Inside, you'll find banana plants, coffee bushes and even a cocoa tree, so you can see where some of your favourite foods come from. Do look up as you walk through, because some of the climbing plants have grown almost to the very top of the building. There are also some very rare orchids, which flower for only a few days each year, so if you're lucky, you might catch one."
+          "text": "From there we'll walk down to the lake, where you'll see our giant water lilies. Their leaves can grow to more than two metres across and are strong enough to support a small child, although please don't try that today. Keep an eye out for the herons as well, because the lake attracts quite a lot of wildlife, especially early in the day."
         },
         {
           "who": "Guide",
-          "text": "Our last stop is the seed bank, which is not usually open to the public. Here, scientists store seeds from rare and endangered plants at minus twenty degrees, so that the species can be grown again if they disappear in the wild. You'll be able to look through a window into the storage room, but please don't touch the glass, because it sets off the alarm."
-        },
-        {
-          "who": "Guide",
-          "text": "It's one of the most important parts of our work, even though most visitors never get to see it. We exchange seeds with similar organisations all over the world, so it really is an international effort. Some of the seeds stored here come from plants that no longer grow anywhere in the wild."
+          "text": "After the lake, we'll visit the glasshouse. Do look up as you walk through, because some of the climbing plants have grown almost to the very top of the building. Our last stop is the seed bank. Here, scientists store seeds from rare and endangered plants at minus twenty degrees, so that the species can be grown again if they disappear in the wild. We exchange seeds with similar organisations all over the world, so it really is an international effort."
         },
         {
           "who": "Guide",
@@ -406,7 +406,7 @@ export const L21: ListeningTest = {
                 "why": "The physic garden is still arranged by the illnesses its plants were once used to treat.",
                 "quote": "is still arranged by the illnesses the plants were once used to treat",
                 "para": "\"by the illnesses the plants treated\" = \"by the illnesses the plants were once used to treat\"",
-                "trap": "The next sentence mentions plants from \"every continent\", which may suggest \"country of origin\" (option A). That describes the whole garden, not the physic garden.",
+                "trap": "Later the guide mentions plants from \"every continent\", which may suggest \"country of origin\" (option A). That describes the whole garden, not the physic garden.",
                 "tip": "Keep each detail with its place: a fact about the whole site may not be true of one part of it."
               },
               {
@@ -436,7 +436,7 @@ export const L21: ListeningTest = {
                 "why": "Visitors can look through the window, but must not touch the glass because it sets off the alarm.",
                 "quote": "please don't touch the glass, because it sets off the alarm",
                 "para": "\"It will set off an alarm\" = \"it sets off the alarm\"",
-                "trap": "Seeds are stored at minus twenty degrees, so \"very cold\" (option A) sounds logical, but the guide gives a different reason after \"because\". Nothing says the glass could break.",
+                "trap": "The storage room is \"kept extremely cold\", so \"very cold\" (option A) sounds logical, but the guide gives a different reason after \"because\". Nothing says the glass could break.",
                 "tip": "When an option seems logical from general knowledge, check it against the reason the speaker actually gives."
               }
             ]
@@ -485,7 +485,7 @@ export const L21: ListeningTest = {
                 "why": "The giant water lily leaves can grow to more than two metres across.",
                 "quote": "Their leaves can grow to more than two metres across",
                 "para": "\"giant water lily leaves: more than ... metres across\" = \"Their leaves can grow to more than two metres across\"",
-                "trap": "\"A small child\" comes next as a distractor about strength, and \"twenty-eight degrees\" comes later. The leaf size is two.",
+                "trap": "\"A small child\" comes next as a distractor about strength, and \"twenty-eight degrees\" was said earlier about the glasshouse. The leaf size is two.",
                 "tip": "When the unit (metres) is printed after the gap, write only the number."
               },
               "18": {
@@ -542,7 +542,7 @@ export const L21: ListeningTest = {
       "script": [
         {
           "who": "Narrator",
-          "text": "Part 3. You will hear two students, Aisha and Ben, discussing a research study on podcasts and learning. First you have some time to look at questions 21 to 30."
+          "text": "Part 3. You will hear two students, Aisha and Ben, discussing a research study on podcasts and learning. First you have some time to look at questions 21 to 25."
         },
         {
           "who": "Aisha",
@@ -554,7 +554,7 @@ export const L21: ListeningTest = {
         },
         {
           "who": "Aisha",
-          "text": "Me too. But the podcast group scored higher on the test, didn't they? About ten per cent higher on average."
+          "text": "Me too. But the podcast group scored higher on the test, didn't they? Quite a lot higher, in fact."
         },
         {
           "who": "Ben",
@@ -574,7 +574,7 @@ export const L21: ListeningTest = {
         },
         {
           "who": "Ben",
-          "text": "That's my main criticism too. And they were all psychology students, so we don't know if the results would be the same in, say, engineering, where lectures often include diagrams. It's much harder to follow those if you can only hear the lecture."
+          "text": "That's my main criticism too. If all the students come from the same place and the same course, we can't really say the results would be true for everyone."
         },
         {
           "who": "Aisha",
@@ -582,7 +582,7 @@ export const L21: ListeningTest = {
         },
         {
           "who": "Ben",
-          "text": "True. The authors admit that in their limitations section, to be fair. They say they want to do a follow-up study with a test after a month."
+          "text": "True. The authors admit that in their limitations section, to be fair, and they suggest testing students again later on."
         },
         {
           "who": "Aisha",
@@ -606,15 +606,39 @@ export const L21: ListeningTest = {
         },
         {
           "who": "Ben",
-          "text": "Exactly. That could be our main point in the seminar. Shall we divide up the presentation?"
+          "text": "Exactly. That could be our main point in the seminar."
         },
         {
-          "who": "Aisha",
-          "text": "Sure. I'll summarise the method and results, if you take the criticisms and the implications for teaching. You're much better at the critical side than me."
+          "who": "Narrator",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 26 to 30."
         },
         {
           "who": "Ben",
-          "text": "Fine. I'll make a short handout too, so people can follow the figures. How long do we have?"
+          "text": "So, shall we divide up the presentation?"
+        },
+        {
+          "who": "Aisha",
+          "text": "Sure. I'll summarise the method and results, if you take the criticisms and the implications for teaching. You're much better at the critical side than me. I'll start with the main finding. The podcast group scored higher than the lecture group. About ten per cent higher on average."
+        },
+        {
+          "who": "Ben",
+          "text": "Fine. For the criticisms, I'll start with the sample. They were all psychology students, so we don't know if the results would be the same in, say, engineering, where lectures often include diagrams. It's much harder to follow those if you can only hear the lecture."
+        },
+        {
+          "who": "Aisha",
+          "text": "Good. And don't forget the problem with the timing of the test."
+        },
+        {
+          "who": "Ben",
+          "text": "No, that goes in too. They say they want to do a follow-up study with a test after a month."
+        },
+        {
+          "who": "Aisha",
+          "text": "Great. Is there anything else you need from me?"
+        },
+        {
+          "who": "Ben",
+          "text": "Not really. I'll make a short handout too, so people can follow the figures. How long do we have?"
         },
         {
           "who": "Aisha",
@@ -694,9 +718,9 @@ export const L21: ListeningTest = {
                   "The lecture was too short."
                 ],
                 "answer": "B",
-                "why": "Aisha says the sample was small and from one university; Ben agrees this is the main criticism and adds they were all psychology students.",
-                "quote": "That's my main criticism too. And they were all psychology students",
-                "para": "\"The sample was limited\" = \"quite small ... all from one university ... all psychology students\"",
+                "why": "Aisha says the sample was small and from one university; Ben agrees this is the main criticism, because results from one place and one course may not be true for everyone.",
+                "quote": "That's my main criticism too.",
+                "para": "\"The sample was limited\" = \"quite small ... all from one university\"; Ben: \"That's my main criticism too.\"",
                 "trap": "The test is criticised next, but for its timing, not for being easy, so option A is wrong. The length of the lecture is never discussed.",
                 "tip": "\"Too\" in \"my main criticism too\" points back to the other speaker, so you may need both turns to find the answer."
               },
@@ -755,7 +779,7 @@ export const L21: ListeningTest = {
                 "why": "Aisha says the podcast group scored about ten per cent higher on average.",
                 "quote": "About ten per cent higher on average.",
                 "para": "\"podcast group scored about ... per cent higher\" = \"the podcast group scored higher ... About ten per cent higher on average\"",
-                "trap": "\"A hundred and ninety\" students comes soon after; that is the sample size. \"Per cent\" is printed, so write 10, not 10%.",
+                "trap": "\"A hundred and ninety\" students was said earlier; that is the sample size. \"Per cent\" is printed, so write 10, not 10%.",
                 "tip": "If \"per cent\" or \"%\" is printed after the gap, write only the number."
               },
               "27": {
@@ -785,7 +809,7 @@ export const L21: ListeningTest = {
                 "why": "The authors say they want a follow-up study with a test after a month.",
                 "quote": "They say they want to do a follow-up study with a test after a month.",
                 "para": "\"follow-up test planned after a ...\" = \"a follow-up study with a test after a month\"",
-                "trap": "Aisha said \"weeks later\" just before, about memory, but the planned test is after a month. \"A\" before the gap needs the singular \"month\".",
+                "trap": "Aisha said \"weeks later\" earlier, about memory, but the planned test is after a month. \"A\" before the gap needs the singular \"month\".",
                 "tip": "When two time periods are close together, choose the one that goes with the question's key word (\"follow-up\")."
               },
               "30": {

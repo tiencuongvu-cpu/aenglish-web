@@ -223,6 +223,8 @@ export const TARGET: Record<Level, LevelTarget> = {
   I5: { cefr: "B2", entry: "IELTS 5.0 (CEFR B1)", exit: "IELTS 6.5–7.0 (CEFR B2–C1)", bandLabel: "Band 6.5–7", pct: 65, bandOptions: ["5.0", "5.5", "6.0", "6.5", "7.0", "7.5"] },
   I7: { cefr: "C1", entry: "IELTS 6.5–7.0 (CEFR B2–C1)", exit: "IELTS 7.5–8.0 (CEFR C1)", bandLabel: "Band 7.5–8", pct: 75, bandOptions: ["6.5", "7.0", "7.5", "8.0", "8.5"] },
   I8: { cefr: "C2", entry: "IELTS 7.5–8.0 (CEFR C1)", exit: "IELTS 8.0–9.0 (CEFR C1–C2)", bandLabel: "Band 8–9", pct: 85, bandOptions: ["7.0", "7.5", "8.0", "8.5", "9.0"] },
+  // Grade 10 Entrance English: "met" = 8 points out of 10 in the paper (32/40); the course aims at 9+.
+  G9: { cefr: "B1", entry: "Grade 9 student at about CEFR A2 (5–7 points in the starter check)", exit: "CEFR B1 and 8 or more points out of 10 in the Hà Nội Grade 10 entrance paper, aiming at 9+", pct: 80 },
 };
 
 /**

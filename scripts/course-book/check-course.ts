@@ -28,6 +28,8 @@ const LIMITS: Record<string, { reading: [number, number]; listening: [number, nu
   I5: { reading: [650, 880], listening: [620, 780], longturn: [210, 290] },
   I7: { reading: [800, 1050], listening: [620, 780], longturn: [250, 340] },
   I8: { reading: [950, 1200], listening: [620, 800], longturn: [290, 380] },
+  // Grade 10 Entrance (A2 to B1): exam passages are 180–300 words; unit texts a little longer for teaching.
+  G9: { reading: [200, 380], listening: [150, 340], longturn: [80, 180] },
 };
 
 function checkEx(where: string, ex: Exercise, sourceText?: string) {
@@ -129,7 +131,10 @@ function checkCheck(c: CourseCheck) {
   const w = c.code;
   if (c.reading) c.reading.tasks.forEach((ex) => checkEx(`${w} reading`, ex, ex.kind === "gaps" ? c.reading!.paras.join(" ") : undefined));
   c.exercises.forEach((ex) => checkEx(w, ex));
-  if (!c.writing.model.trim()) errors.push(`${w}: writing model missing`);
+  // The Grade 10 entrance paper is 40 multiple-choice questions with no writing part, so its test and mocks have none.
+  const paperOnly = /^G9-(T|M\d)$/.test(c.code) && !c.writing.prompt.trim();
+  if (!paperOnly && !c.writing.model.trim()) errors.push(`${w}: writing model missing`);
+  if (paperOnly && c.exercises.reduce((n, ex) => n + ex.items.length, 0) !== 40) errors.push(`${w}: the paper should have 40 questions`);
 }
 
 const units = COURSE_UNITS.filter((u) => !only || u.code.startsWith(only));

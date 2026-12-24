@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { priceTokens } from "@/lib/course/pricing";
 import SettingsForm from "@/components/admin/SettingsForm";
 import ConfirmButton from "@/components/ConfirmButton";
 import { requireRole } from "@/lib/auth";
@@ -61,7 +62,7 @@ export default async function SiteText({ searchParams }: { searchParams: Promise
               )}
             </div>
           </div>
-          <SettingsForm key={`${key}-${reset}`} sectionKey={key} initial={settings[key]} isDefault={!changed.has(key)} promoStats={key === "promo" ? testCounts() : undefined} />
+          <SettingsForm key={`${key}-${reset}`} sectionKey={key} initial={settings[key]} isDefault={!changed.has(key)} promoStats={key === "promo" ? testCounts() : undefined} promoPrices={key === "promo" ? priceTokens(settings.pricing) : undefined} />
         </section>
       ))}
     </>

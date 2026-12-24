@@ -57,7 +57,7 @@ export default function BookPromo({ from = "home" }: { from?: "home" | "about" }
         <p className="eyebrow">{from === "about" ? "Written by An and the Aenglish team" : "Free with an account"}</p>
         <h2 className="section-title mt-3">Our books, from A1 to Band 9</h2>
         <p className="mt-4 max-w-2xl text-lg text-ink-2">
-          Seventeen books we wrote ourselves, to read on the web or download as PDF, plus a homework book for each of our nine courses. They show not just the right answer but why it is right, so you can do the same.
+          Seventeen books we wrote ourselves, to read on the web or download as PDF, plus a homework book for each of our ten courses. They show not just the right answer but why it is right, so you can do the same.
           {pages ? ` The Academic IELTS Writing & Speaking book alone runs to ${pages.toLocaleString("en-US")} pages.` : ""}
         </p>
         <div className="mt-6 space-y-5">

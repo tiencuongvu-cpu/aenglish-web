@@ -66,7 +66,7 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
                   : skill === "Course"
                   ? "The course units, reviews and tests are for students who have joined a course. Read each course's programme, schedule and price on the Courses page, then register; your teacher opens the course once you're accepted."
                   : skill === "Books"
-                  ? "Free with an account: the six-book Academic IELTS series aimed at Band 9 (Writing, Speaking, Reading, Listening, Vocabulary, Grammar) plus Core Grammar and Core Vocabulary, to read online or download, with practice and answers. Each course book (Core English A1–C2 and the IELTS courses) opens for the students and teachers of a class on that course."
+                  ? "Free with an account: the six-book Academic IELTS series aimed at Band 9 (Writing, Speaking, Reading, Listening, Vocabulary, Grammar) plus Core Grammar and Core Vocabulary, to read online or download, with practice and answers. Each course book (Core English A1–C2, the IELTS courses and Grade 10 Entrance English) opens for the students and teachers of a class on that course."
                   : "Academic IELTS Writing & Speaking: a complete PDF book with every question, plan, Band 9 model and examiner's commentary from the practice bank."}{" "}
             {skill === "Course" ? "Already registered? Sign in with the details from your teacher." : "It's free: create an account or sign in with the details from your teacher."}
           </p>

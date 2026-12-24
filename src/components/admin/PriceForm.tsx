@@ -3,10 +3,10 @@
 import { useState } from "react";
 import { applyPromoDraft, savePricing } from "@/app/admin/price-actions";
 import PromoAiBox from "@/components/admin/PromoAiBox";
-import { offerOpen, offerPrice, type Pricing } from "@/lib/course/pricing";
+import { offerOpen, offerPrice, seriesPrice, type Pricing } from "@/lib/course/pricing";
 import { stateLabel, useFormAction } from "@/lib/use-action";
 
-type CourseRow = { slug: string; name: string; series: "core" | "ielts" };
+type CourseRow = { slug: string; name: string; series: "core" | "ielts" | "exam10" };
 
 const vnd = (n: number) => `${n.toLocaleString("en-US")}đ`;
 
@@ -31,28 +31,28 @@ function MoneyInput({ id, value, onChange, placeholder }: { id: string; value: n
 }
 
 /**
- * Admin > Prices and offers. One form for the two series prices, optional prices for single
+ * Admin > Prices and offers. One form for the series prices (Core English, Academic IELTS, Grade 10 Entrance English), optional prices for single
  * courses, the early-registration offer and the points limit. The table on the right shows
  * what every course will cost before anything is saved.
  */
-export default function PriceForm({ initial, courses, bannerText, capReady }: { initial: Pricing; courses: CourseRow[]; bannerText: string; capReady: boolean }) {
+export default function PriceForm({ initial, courses, bannerText, tvNote = "", capReady }: { initial: Pricing; courses: CourseRow[]; bannerText: string; tvNote?: string; capReady: boolean }) {
   const [p, setP] = useState<Pricing>(initial);
   const [state, action, pending, done] = useFormAction(savePricing, undefined);
   const [bannerMsg, setBannerMsg] = useState<{ ok?: string; error?: string }>({});
   const open = offerOpen(p);
   const setOffer = (patch: Partial<Pricing["offer"]>) => setP({ ...p, offer: { ...p.offer, ...patch } });
-  const list = (c: CourseRow) => p.overrides[c.slug] ?? (c.series === "core" ? p.core : p.ielts);
+  const list = (c: CourseRow) => p.overrides[c.slug] ?? seriesPrice(c.series, p);
 
   const brief = open
     ? `Announce the ${p.offer.name}: ${p.offer.pct}% off every Aenglish course for anyone who registers by the last day. Give the new prices. ${p.pointsMax > 0 ? `Mention up to ${p.pointsMax}% more off with Aenglish points.` : ""} Friendly and exciting, for students and parents.`
-    : `Promote the Aenglish courses with a teacher: Core English A1 to C2 and Academic IELTS. Give the prices. ${p.pointsMax > 0 ? `Mention up to ${p.pointsMax}% off with Aenglish points.` : ""} Friendly, for students and parents.`;
+    : `Promote the Aenglish courses with a teacher: Core English A1 to C2, Academic IELTS and Grade 10 Entrance English. Give the prices. ${p.pointsMax > 0 ? `Mention up to ${p.pointsMax}% off with Aenglish points.` : ""} Friendly, for students and parents.`;
 
   return (
     <div className="space-y-6">
       <form onSubmit={action} className="card space-y-6">
         <input type="hidden" name="value" value={JSON.stringify(p)} />
 
-        <fieldset className="grid gap-4 sm:grid-cols-2">
+        <fieldset className="grid gap-4 sm:grid-cols-3">
           <legend className="mb-2 font-display text-xl font-extrabold">Course prices</legend>
           <div>
             <label className="label" htmlFor="price-core">Core English (A1 to C2), per course</label>
@@ -61,6 +61,10 @@ export default function PriceForm({ initial, courses, bannerText, capReady }: { 
           <div>
             <label className="label" htmlFor="price-ielts">Academic IELTS (Band 5–7, 7–8, 8+), per course</label>
             <MoneyInput id="price-ielts" value={p.ielts} onChange={(n) => setP({ ...p, ielts: n === "" ? 0 : n })} />
+          </div>
+          <div>
+            <label className="label" htmlFor="price-exam10">Grade 10 Entrance English, per course</label>
+            <MoneyInput id="price-exam10" value={p.exam10} onChange={(n) => setP({ ...p, exam10: n === "" ? 0 : n })} />
           </div>
         </fieldset>
 
@@ -74,7 +78,7 @@ export default function PriceForm({ initial, courses, bannerText, capReady }: { 
                 <MoneyInput
                   id={`own-${c.slug}`}
                   value={p.overrides[c.slug] ?? ""}
-                  placeholder={vnd(c.series === "core" ? p.core : p.ielts)}
+                  placeholder={vnd(seriesPrice(c.series, p))}
                   onChange={(n) => {
                     const next = { ...p.overrides };
                     if (n === "" || n <= 0) delete next[c.slug];
@@ -167,9 +171,10 @@ export default function PriceForm({ initial, courses, bannerText, capReady }: { 
       <section className="card space-y-3" aria-labelledby="price-banner">
         <h2 id="price-banner" className="font-display text-xl font-extrabold">Tell everyone</h2>
         <p className="text-sm text-mute">
-          Course pages, the register form, the points page and the questions on the home page follow your prices by themselves. The big banner at the top of the home page is written text, so after you save new prices, let the AI write it again.
+          Course pages, the register form, the points page, the questions on the home page and the big banner at the top of the home page all follow your prices by themselves: the banner uses price codes such as {"{coreNow}"} (see Admin › Site text › Top page advertisement). When the offer ends or you switch it off, an offer banner hides by itself. Use the AI below only when you want new wording, for example for a different kind of offer.
         </p>
-        <p className="rounded-xl bg-paper p-3 text-sm"><b>The banner now says:</b> {bannerText || "(no banner)"}</p>
+        <p className="rounded-xl bg-paper p-3 text-sm"><b>The banner now says:</b> {bannerText || "(no banner showing now)"}</p>
+        {tvNote && <p className="rounded-xl bg-butter-100 p-3 text-sm">{tvNote}</p>}
         <PromoAiBox
           current={bannerText}
           initialBrief={brief}

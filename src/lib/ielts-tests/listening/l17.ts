@@ -290,7 +290,7 @@ export const L17: ListeningTest = {
       "script": [
         {
           "who": "Narrator",
-          "text": "Part 2. You will hear a council officer talking on local radio about changes to a city's recycling scheme. First you have some time to look at questions 11 to 20."
+          "text": "Part 2. You will hear a council officer talking on local radio about changes to a city's recycling scheme. First you have some time to look at questions 11 to 14."
         },
         {
           "who": "Officer",
@@ -298,7 +298,7 @@ export const L17: ListeningTest = {
         },
         {
           "who": "Officer",
-          "text": "First, I'll explain why we're making these changes. Then I'll go through how the new system will work, and finally I'll answer some of the most common questions."
+          "text": "First, I'll explain why we're making these changes. Then I'll answer some of the most common questions, and finally I'll go through the new bins and the help that's available."
         },
         {
           "who": "Officer",
@@ -310,19 +310,27 @@ export const L17: ListeningTest = {
         },
         {
           "who": "Officer",
-          "text": "Under the new system, every household will have three bins instead of two. The blue bin will be for paper and cardboard only. The green bin will be for glass, cans and plastic bottles. And there'll be a new small brown bin for food waste. The general waste bin, which is grey, will now be collected every two weeks instead of every week. We know some people are worried about that, but our research shows that once food waste is taken out, most households produce much less general waste, and it doesn't cause smells. Food waste is the main thing that makes bins smell, so separating it really does make a difference. The brown bin will also have a lid that locks, to keep animals out."
+          "text": "Now, the question we're asked most often is about collections. The general waste bin, which is grey, will now be collected every two weeks instead of every week. We know some people are worried about that. But from April, food waste will have its own collection, and our research shows that once food waste is taken out, most households produce much less general waste, and it doesn't cause smells. Food waste is the main thing that makes bins smell, so separating it really does make a difference."
         },
         {
           "who": "Officer",
-          "text": "The food waste will be taken to a plant outside the city, where it's turned into gas to generate electricity, and the material that's left is used as fertiliser by local farmers. So it's a really good use of something that used to simply go to waste."
+          "text": "People also ask what happens to the food waste. It will be taken to a plant outside the city, where it's turned into gas to generate electricity, and the material that's left is used as fertiliser by local farmers. So it's a really good use of something that used to simply go to waste. The plant already takes food waste from several nearby towns, and it's been running very successfully."
         },
         {
           "who": "Officer",
-          "text": "The plant already takes food waste from several nearby towns, and it's been running very successfully."
+          "text": "Another common question is about yoghurt pots. I'm afraid these still can't be recycled in the city, because there isn't a market for that type of plastic at present. We hope that will change in the next few years. And please never put batteries in any bin. They can cause fires in collection lorries. Instead, put them in a small clear bag on top of your recycling, and the crew will collect them separately."
+        },
+        {
+          "who": "Narrator",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
         },
         {
           "who": "Officer",
-          "text": "Now, a few common questions. People often ask about plastic food trays and yoghurt pots. I'm afraid these still can't be recycled in the city, because there isn't a market for that type of plastic at present. They should go in the grey bin. Another question is about batteries. Please never put batteries in any bin. They can cause fires in collection lorries. Instead, put them in a small clear bag on top of your green bin, and the crew will collect them separately. And if you're not sure about an item, it's better to put it in the grey bin than to risk spoiling a whole load of recycling."
+          "text": "So, let me go through the new bins. Under the new system, every household will have three recycling bins instead of two. The blue bin will be for paper and cardboard only. The green bin will be for glass, cans and plastic bottles. And there'll be a new small brown bin for food waste. It has a lid that locks, to keep animals out."
+        },
+        {
+          "who": "Officer",
+          "text": "Plastic food trays, from meat or fruit, for example, are a different story. Like yoghurt pots, I'm afraid these still can't be recycled. They should go in the grey bin. And if you're not sure about an item, it's better to put it in the grey bin than to risk spoiling a whole load of recycling."
         },
         {
           "who": "Officer",
@@ -369,7 +377,7 @@ export const L17: ListeningTest = {
                 "answer": "A",
                 "why": "He says that once food waste is taken out, most homes produce much less general waste, so a grey bin every two weeks is enough.",
                 "quote": "once food waste is taken out, most households produce much less general waste",
-                "para": "\"Food waste will be collected separately\" = \"once food waste is taken out\" (into the new brown bin)",
+                "para": "\"Food waste will be collected separately\" = \"food waste will have its own collection ... once food waste is taken out\"",
                 "trap": "B sounds sensible, but he never says people already recycle a lot; in fact the rate is below the national average. Bin size (C) is not mentioned.",
                 "tip": "For \"why\" questions, listen for the speaker's own reason after phrases like \"our research shows\" or \"because\"."
               },
@@ -467,8 +475,8 @@ export const L17: ListeningTest = {
                 "answer": "D",
                 "why": "Plastic food trays still cannot be recycled in the city, so the officer says they should go in the grey bin.",
                 "quote": "They should go in the grey bin.",
-                "para": "\"plastic food trays\" = \"plastic food trays and yoghurt pots ... They should go in the grey bin.\"",
-                "trap": "The green bin takes \"plastic bottles\", so plastic seems to belong there. But trays are a different plastic with no market, so they are general waste.",
+                "para": "\"plastic food trays\" = \"Plastic food trays ... They should go in the grey bin.\"",
+                "trap": "The green bin takes \"plastic bottles\", so plastic seems to belong there. But the officer says that, like yoghurt pots, trays still can't be recycled, so they are general waste.",
                 "tip": "Watch for exceptions: a phrase like \"I'm afraid these still can't\" moves an item away from the obvious answer."
               }
             ]

@@ -2,6 +2,7 @@ import { inline, type Block } from "@/lib/lesson";
 import { writingPartsOf } from "@/lib/lesson-writing";
 import GapFill from "./GapFill";
 import LessonWritingBox from "./progress/LessonWritingBox";
+import ExamTimer from "./ExamTimer";
 import QuizSet from "./QuizSet";
 import TaskVisual from "./writing/TaskVisual";
 import VocabCards from "./VocabCards";
@@ -10,7 +11,7 @@ function Rich({ text }: { text: string }) {
   return (
     <>
       {inline(text).map((p, i) =>
-        p.b ? <strong key={i}>{p.t}</strong> : p.i ? <em key={i}>{p.t}</em> : <span key={i}>{p.t}</span>,
+        p.b ? <strong key={i}>{p.t}</strong> : p.i ? <em key={i}>{p.t}</em> : p.u ? <u key={i} className="decoration-2 underline-offset-4">{p.t}</u> : <span key={i}>{p.t}</span>,
       )}
     </>
   );
@@ -65,6 +66,8 @@ export default function LessonBody({ blocks, dropCap = false, letters = false }:
                 Your browser cannot play this recording.
               </audio>
             );
+          case "timer":
+            return <ExamTimer key={i} minutes={b.minutes} />;
           case "visual":
             return (
               <div key={i} className="not-prose my-6">

@@ -5,6 +5,8 @@ import { marketingTabs } from "@/lib/growth/marketing-nav";
 import { CURRENT_BUDGET, MARKETING_TASKS, PLAN_START, STAGES } from "@/lib/growth/marketing-plan";
 import { daysBetween, mergeTasks, reminders } from "@/lib/growth/repeat-tasks";
 import { vnToday } from "@/lib/schedule";
+import { getSettings } from "@/lib/content/settings";
+import { offerOpen } from "@/lib/course/pricing";
 
 /** Title, where things stand, the tab row and the "run updates 034 and 035" note: the top of every Marketing page. */
 export default async function MarketingHeader({ active, title, lead }: { active: string; title: string; lead?: string }) {
@@ -13,7 +15,9 @@ export default async function MarketingHeader({ active, title, lead }: { active:
   const r = reminders(mergeTasks(MARKETING_TASKS, rows, today, false, PLAN_START), today);
   const due = r.overdue.length + r.today.length;
   const stage = STAGES.find((s) => today >= s.start && today <= s.end) ?? STAGES[today < STAGES[0].start ? 0 : STAGES.length - 1];
-  const offerLeft = daysBetween(today, "2026-12-31");
+  // The offer chip follows Admin > Prices and offers.
+  const { pricing } = await getSettings();
+  const offerLeft = offerOpen(pricing) ? daysBetween(today, pricing.offer.ends) : -1;
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap items-end justify-between gap-4">
@@ -26,7 +30,7 @@ export default async function MarketingHeader({ active, title, lead }: { active:
           <span className="chip border-2 border-ink bg-butter-100 font-bold">Budget {CURRENT_BUDGET.label} a month</span>
           <span className="chip border-2 border-ink bg-sky-100 font-bold">Stage: {stage.name}</span>
           {offerLeft >= 0 && (
-            <span className="chip border-2 border-ink bg-rose-100 font-bold">30% offer: {offerLeft === 0 ? "last day" : `${offerLeft} days left`}</span>
+            <span className="chip border-2 border-ink bg-rose-100 font-bold">{pricing.offer.pct}% offer: {offerLeft === 0 ? "last day" : `${offerLeft} days left`}</span>
           )}
         </div>
       </div>

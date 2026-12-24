@@ -2,7 +2,7 @@ import Link from "next/link";
 import Logo from "./Logo";
 
 const COLS: [string, [string, string][]][] = [
-  ["Learn", [["/library?type=news", "News Lessons"], ["/tips", "Study tips"], ["/courses", "Courses: Core A1–C2 and IELTS (enrol)"], ["/course", "Learn online: Core English and IELTS courses"], ["/level-test", "Free level check"], ["/ielts", "Free IELTS practice: learn, practise, test"], ["/writing", "IELTS Writing practice"], ["/speaking", "IELTS Speaking practice"], ["/tests", "IELTS Reading & Listening tests"], ["/books", "Books: IELTS series, Grammar and Vocabulary (free account)"], ["/points", "Aenglish points: study well, pay less"], ["/play", "Pig Talk speaking game"], ["/dictionary", "Dictionary: every word, UK and US"], ["/word-game", "Word of the Week game"]]],
+  ["Learn", [["/library?type=news", "News Lessons"], ["/tips", "Study tips"], ["/courses", "Courses: Core A1–C2, IELTS and Grade 10 Entrance (enrol)"], ["/course", "Learn online: Core English, IELTS and Grade 10 courses"], ["/level-test", "Free level check"], ["/ielts", "Free IELTS practice: learn, practise, test"], ["/writing", "IELTS Writing practice"], ["/speaking", "IELTS Speaking practice"], ["/tests", "IELTS Reading & Listening tests"], ["/books", "Books: IELTS series, Grammar and Vocabulary (free account)"], ["/points", "Aenglish points: study well, pay less"], ["/play", "Pig Talk speaking game"], ["/dictionary", "Dictionary: every word, UK and US"], ["/word-game", "Word of the Week game"]]],
   ["School", [["/about", "About us"], ["/hall-of-fame", "Hall of Fame"], ["/teach", "Teach with us"], ["/contact", "Contact"]]],
   ["Account", [["/login", "Sign in"], ["/join", "Create a student account"], ["/teach", "Apply as a teacher"]]],
 ];
@@ -14,7 +14,7 @@ export default function SiteFooter() {
         <div className="space-y-5">
           <Logo light />
           <p className="max-w-xs text-sm leading-6 text-paper/70">
-            Real stories, real progress. Core English from A1 to C2 and Academic IELTS up to Band 8+, written by our own teachers.
+            Real stories, real progress. Core English from A1 to C2, Academic IELTS up to Band 8+ and Grade 10 Entrance English, written by our own teachers.
           </p>
           <p className="font-hand text-xl text-tang-400">A little every week, a long way every year.</p>
         </div>

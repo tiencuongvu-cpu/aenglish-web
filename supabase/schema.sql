@@ -1983,7 +1983,7 @@ create trigger classes_guard_teacher_share before insert or update on public.cla
 alter table public.classes add column if not exists course text;
 alter table public.classes drop constraint if exists classes_course_check;
 alter table public.classes add constraint classes_course_check
-  check (course is null or course in ('A1','A2','B1','B2','C1','C2','I5','I7','I8'));
+  check (course is null or course in ('A1','A2','B1','B2','C1','C2','I5','I7','I8','G9'));
 
 -- Classes that already set course homework get that course (course-a1-01 -> A1).
 update public.classes c set course = x.lv
@@ -2330,7 +2330,7 @@ alter table public.profiles add column if not exists parent_details_at timestamp
 alter table public.classes add column if not exists course_request text;
 alter table public.classes drop constraint if exists classes_course_request_check;
 alter table public.classes add constraint classes_course_request_check
-  check (course_request is null or course_request in ('A1','A2','B1','B2','C1','C2','I5','I7','I8','NONE'));
+  check (course_request is null or course_request in ('A1','A2','B1','B2','C1','C2','I5','I7','I8','G9','NONE'));
 
 -- 28. Study tips: tags for skill, question type and course (migration 028).
 alter table public.posts add column if not exists tags text[] not null default '{}';

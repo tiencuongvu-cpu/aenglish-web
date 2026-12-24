@@ -36,7 +36,7 @@ const STUDENT_PRACTICE: Step[] = [
   },
   {
     title: "Learn with News Lessons and books",
-    text: "Two new News Lessons every week, plus the Core English books from A1 to C2 and the Academic IELTS books, online and as PDFs.",
+    text: "Two new News Lessons every week, plus the Core English books from A1 to C2, the Academic IELTS books and the Grade 10 Entrance English book, online and as PDFs.",
     vi: { title: "Học với News Lessons và sách", text: "Mỗi tuần có hai bài News Lessons mới, cùng bộ sách Core English từ A1 đến C2 và bộ sách Academic IELTS, đọc trên web hoặc tải PDF." },
     href: "/books",
     link: "Books",
@@ -96,7 +96,7 @@ const STUDENT_FREE: Step[] = [
   },
   {
     title: "Join a class or a course",
-    text: "Got a class code from a teacher? Enter it under Join a class. To study a full course with a teacher, choose one of the nine courses and register.",
+    text: "Got a class code from a teacher? Enter it under Join a class. To study a full course with a teacher, choose one of the ten courses and register.",
     vi: { title: "Vào lớp hoặc đăng ký khóa học", text: "Có mã lớp từ giáo viên? Nhập mã ở mục Join a class. Muốn học trọn một khóa với giáo viên, hãy chọn một trong chín khóa học và đăng ký." },
     href: "/courses",
     link: "Courses",
@@ -131,7 +131,7 @@ const GUIDES: Record<GuideRole, Guide> = {
     intro: "The menu on the left has everything. These are the jobs that matter most each week. Classes you teach yourself are under My classes, with the same tools as every teacher.",
     steps: [
       { title: "Approve new people", text: "New students and teachers wait in People until you approve them. Put students in a class or approve them as free learners; read a teacher's CV before you approve them.", href: "/admin/people", link: "People" },
-      { title: "Run the classes and their teams", text: "Create classes for one of the nine courses (or Other class). Add lead teachers and teaching assistants from the teacher pool, yourself included, and set each one's share of the class pay (together up to 100%).", href: "/admin/classes", link: "Classes" },
+      { title: "Run the classes and their teams", text: "Create classes for one of the ten courses (or Other class). Add lead teachers and teaching assistants from the teacher pool, yourself included, and set each one's share of the class pay (together up to 100%).", href: "/admin/classes", link: "Classes" },
       { title: "Teach your own classes", text: "Add yourself to a class as lead teacher. My classes then shows it with the lesson pages, attendance, notes, assessment forms and homework, exactly like the other teachers.", href: "/teacher", link: "My classes" },
       { title: "Keep the school directory", text: "Every teacher, student and parent in one list, always up to date: classes, attendance, homework, latest marks and assessments, fees. Filter it and download it for Excel.", href: "/admin/directory", link: "School directory" },
       { title: "Publish lessons and tips", text: "Check teachers' drafts and publish them, make a News Lesson with AI, or write a study tip with the AI writer. Nothing is published without you.", href: "/admin/posts", link: "Posts & lessons" },

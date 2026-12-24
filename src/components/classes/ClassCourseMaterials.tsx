@@ -1,4 +1,5 @@
 import { statSync } from "node:fs";
+import { bookFile } from "@/lib/course/book-files";
 import path from "node:path";
 import Link from "next/link";
 import { courseColor, courseOfLevel, learnHref } from "@/lib/course/catalogue";
@@ -66,7 +67,7 @@ export default function ClassCourseMaterials({ course, teacher, className = "", 
   const ielts = isIeltsLevel(c.level);
   const items = levelItems(c.level as Level);
   const color = courseColor(c);
-  const teacherBook = ielts ? `aenglish-academic-ielts-teachers-book-${lv}.pdf` : `aenglish-core-english-teachers-book-${lv}.pdf`;
+  const teacherBook = bookFile(lv, "teacher");
   const withAudio = items.filter((i) => i.kind === "unit" && audioSrc(i.code)).length;
 
   return (
@@ -76,7 +77,7 @@ export default function ClassCourseMaterials({ course, teacher, className = "", 
           <p className="eyebrow">Everything for this class</p>
           <h2 className="h2 text-2xl">{c.name}</h2>
           <p className="mt-1 text-sm text-mute">
-            {c.weeks} weeks · {c.series === "ielts" ? "Starter unit · " : ""}12 units · 2 reviews · final test · {withAudio} unit recordings. Tap a skill to go straight to it.
+            {c.weeks} weeks · {c.series !== "core" ? "Starter unit · " : ""}12 units · 2 reviews · final test{c.series === "exam10" ? " · 6 mock exams" : ""} · {withAudio} unit recordings. Tap a skill to go straight to it.
           </p>
         </div>
         <span className={`badge text-white ${color.solid}`}>{c.short}</span>
@@ -145,6 +146,17 @@ export default function ClassCourseMaterials({ course, teacher, className = "", 
           </div>
         </div>
       ) : (
+        <div className="space-y-3">
+        {c.series === "exam10" && (
+          <div className="rounded-2xl border border-line p-4" data-mock-exams>
+            <p className="font-bold">Mock exams (40 questions, 60 minutes)</p>
+            <div className="mt-2 flex flex-wrap gap-2 text-sm">
+              {items.filter((i) => i.kind === "mock").map((i) => (
+                <Link key={i.code} href={coursePath(i.code)} className="chip bg-butter-100">⏱️ {i.title}</Link>
+              ))}
+            </div>
+          </div>
+        )}
         <div className="rounded-2xl border border-line p-4">
           <p className="font-bold">More practice</p>
           <div className="mt-2 flex flex-wrap gap-2 text-sm">
@@ -153,6 +165,7 @@ export default function ClassCourseMaterials({ course, teacher, className = "", 
             <Link href="/library" className="chip bg-white">📰 News Lessons</Link>
             <Link href="/tips" className="chip bg-white">💡 Study tips</Link>
           </div>
+        </div>
         </div>
       )}
     </section>

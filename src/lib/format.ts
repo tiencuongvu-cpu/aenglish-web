@@ -63,6 +63,7 @@ export function levelsCovered(label: string | null | undefined): string[] {
 /** Colour classes for a CEFR level code like "B1" or "B1–B2" (uses the first level). */
 export function levelColor(level: string | null | undefined): { solid: string; soft: string; text: string } {
   const l = (level ?? "").toUpperCase();
+  if (l.startsWith("G9")) return { solid: "bg-tang-600", soft: "bg-butter-100", text: "text-tang-600" }; // Grade 10 Entrance English
   if (l.startsWith("C2")) return { solid: "bg-lv-c2", soft: "bg-lilac-100", text: "text-lv-c2" };
   if (l.startsWith("C")) return { solid: "bg-lv-c1", soft: "bg-rose-100", text: "text-rose-500" };
   if (l.startsWith("B2")) return { solid: "bg-lv-b2", soft: "bg-brand-50", text: "text-brand-700" };

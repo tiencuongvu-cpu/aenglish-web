@@ -255,7 +255,7 @@ export function CoreContents({ level }: { level: Level }) {
           <Link href={bookShelf(level)}>Books</Link> › {bookName(level)}
         </>
       }
-      actions={<Actions pdf={corePdf(level)} practice={`/course/${level.toLowerCase()}`} practiceLabel={level.startsWith("I") ? "Learn the course online" : `Learn ${level} online`} />}
+      actions={<Actions pdf={corePdf(level)} practice={`/course/${level.toLowerCase()}`} practiceLabel={level.startsWith("I") || level.startsWith("G") ? "Learn the course online" : `Learn ${level} online`} />}
       nav={
         <nav className="lb-web-nav">
           <Link href={bookShelf(level)}>← All books</Link>
@@ -350,7 +350,7 @@ export function CoreAnswers({ level }: { level: Level }) {
           <Link href={bookShelf(level)}>Books</Link> › <Link href={coreBookHref(level)}>{bookName(level)}</Link> › Audio scripts and answer key
         </>
       }
-      actions={<Actions pdf={corePdf(level)} practice={`/course/${level.toLowerCase()}`} practiceLabel={level.startsWith("I") ? "Learn the course online" : `Learn ${level} online`} />}
+      actions={<Actions pdf={corePdf(level)} practice={`/course/${level.toLowerCase()}`} practiceLabel={level.startsWith("I") || level.startsWith("G") ? "Learn the course online" : `Learn ${level} online`} />}
       nav={
         <nav className="lb-web-nav">
           <Link href={coreBookHref(level)}>← Contents</Link>

@@ -5,6 +5,7 @@
  */
 import type { Level } from "./types";
 import { IELTS_FRAMEWORK } from "./framework-ielts";
+import { EXAM10_FRAMEWORK } from "./framework-exam10";
 
 export type UnitPlan = {
   no: number;
@@ -200,9 +201,9 @@ export const COURSE_FRAMEWORK: LevelPlan[] = [
 ];
 
 /** Core English A1–C2 and the three Academic IELTS courses, for lookups by level code. */
-export const ALL_PLANS = (): LevelPlan[] => [...COURSE_FRAMEWORK, ...IELTS_FRAMEWORK];
+export const ALL_PLANS = (): LevelPlan[] => [...COURSE_FRAMEWORK, ...IELTS_FRAMEWORK, ...EXAM10_FRAMEWORK];
 export const planOf = (level: string): LevelPlan | undefined => ALL_PLANS().find((l) => l.code === level.toUpperCase());
-export { IELTS_FRAMEWORK };
+export { IELTS_FRAMEWORK, EXAM10_FRAMEWORK };
 /** The plan for one unit; unit 0 is the IELTS Starter unit (week 1). */
 export const unitPlanOf = (level: string, no: number): UnitPlan | undefined => {
   const l = planOf(level);

@@ -7,18 +7,25 @@
 import type { Study } from "@/lib/study";
 import type { TopicId } from "@/lib/topics";
 
-/** A1–C2 = Core English. I5, I7, I8 = the Academic IELTS courses Band 5–7, Band 7–8 and Band 8+. */
-export type Level = "A1" | "A2" | "B1" | "B2" | "C1" | "C2" | "I5" | "I7" | "I8";
+/**
+ * A1–C2 = Core English. I5, I7, I8 = the Academic IELTS courses Band 5–7, Band 7–8 and Band 8+.
+ * G9 = Grade 10 Entrance English: the course for Grade 9 students sitting the Hà Nội Grade 10 entrance exam (framework-exam10.ts).
+ */
+export type Level = "A1" | "A2" | "B1" | "B2" | "C1" | "C2" | "I5" | "I7" | "I8" | "G9";
 
-/** One multiple-choice item. `answer` is the index of the right option. */
-export type Choice = { q: string; options: string[]; answer: number };
+/** One multiple-choice item. `answer` is the index of the right option; `why` explains the answer in the key (exam practice). */
+export type Choice = { q: string; options: string[]; answer: number; why?: string };
 
 /**
  * One exercise. Gap lines use the lesson format: "She has lived here [[since]] 2010." and
  * [[answer|other answer]] accepts several answers. `open` exercises have model answers in the key.
  */
 export type Exercise =
-  | { kind: "choice"; title: string; instruction: string; items: Choice[] }
+  /**
+   * `passage`: a text printed before the questions (an exam-style cloze, notice or reading text). In any text, ^^ea^^ marks
+   * underlined letters (Grade 10 Entrance pronunciation questions) and (1) ______ marks a numbered gap.
+   */
+  | { kind: "choice"; title: string; instruction: string; items: Choice[]; passage?: { title?: string; paras: string[] } }
   | { kind: "tfng"; title: string; instruction: string; items: { q: string; answer: "TRUE" | "FALSE" | "NOT GIVEN" | "YES" | "NO" }[] }
   | { kind: "headings"; title: string; instruction: string; headings: string[]; items: { para: string; answer: number }[] }
   | { kind: "gaps"; title: string; instruction: string; items: string[] }
@@ -134,8 +141,9 @@ export const isCambridge = (s: IeltsSpeaking | CambridgeSpeaking): s is Cambridg
  */
 export type CourseCheck = {
   level: Level;
-  kind: "review" | "test";
-  code: string; // "B1-R1" (after unit 6), "B1-R2" (after unit 12), "B1-T" (end-of-level test)
+  /** "mock": a full practice paper in the exact format of an exam (Grade 10 Entrance: 40 questions in 60 minutes), with no speaking or writing (empty list and empty strings). */
+  kind: "review" | "test" | "mock";
+  code: string; // "B1-R1" (after unit 6), "B1-R2" (after unit 12), "B1-T" (end-of-level test), "G9-M1" (mock exam 1)
   title: string; // "Review 1: Units 1–6", "End-of-level test"
   covers: string; // "Units 1–6"
   intro: string;
@@ -144,6 +152,8 @@ export type CourseCheck = {
   speaking: string[]; // speaking questions or a Part 2 cue (one line each)
   writing: { prompt: string; target: string; model: string };
   vnTip?: VnNote;
+  /** Mock exams and exam-format tests: the minutes allowed (Grade 10 Entrance: 60). */
+  minutes?: number;
 };
 
 /** "Unit 3", or "Starter unit" for unit 0 (week 1 of the Academic IELTS courses). */

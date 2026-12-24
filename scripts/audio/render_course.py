@@ -57,7 +57,7 @@ POOL = {
     ("UK", "F"): ["bf_emma", "bf_isabella"],
     ("UK", "M"): ["bm_george", "bm_fable", "bm_lewis"],
 }
-UK_WORDS = ("british", "australian", "irish", "nigerian", "indian", "italian", "english teacher")
+UK_WORDS = ("british", "scottish", "welsh", "australian", "irish", "nigerian", "indian", "italian", "english teacher")
 # Speaking pace for each level, in words a minute while speaking (pauses between lines not counted).
 # Kokoro starts to drag its vowels below about 0.7, so the slowest levels stop a little above that and get longer pauses.
 FLOOR = {"A1": 0.66, "A2": 0.7}
@@ -69,7 +69,9 @@ FLOOR = {"A1": 0.66, "A2": 0.7}
 #   IELTS courses and the Academic Listening book: conversations ~150, talks and lectures (one speaker) ~140 overall.
 # Voice stays bf_emma (the Aenglish TV intro voice) wherever one voice reads; dialogues keep one voice per speaker.
 TARGET_WPM = {"A1": 120, "A2": 132, "B1": 150, "B2": 158, "C1": 162, "C2": 166,
-              "I5": 158, "I7": 158, "I8": 158, "IB": 158}
+              "I5": 158, "I7": 158, "I8": 158, "IB": 158,
+              # Grade 10 Entrance (Vu, 24 Dec 2026): Grade 9 students moving from A2 to B1, between the A2 and B1 pace.
+              "G9": 142}
 IELTS = ("I5", "I7", "I8", "IB")
 MONOLOGUE_WPM = 150  # IELTS talks and lectures: one speaker, a little slower, as in Parts 2 and 4 of the real test
 

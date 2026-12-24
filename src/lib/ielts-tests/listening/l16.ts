@@ -540,7 +540,7 @@ export const L16: ListeningTest = {
       "script": [
         {
           "who": "Narrator",
-          "text": "Part 3. You will hear a student called Ruby talking to her tutor, Dr Patel, about a project on community gardens. First you have some time to look at questions 21 to 30."
+          "text": "Part 3. You will hear a student called Ruby talking to her tutor, Dr Patel, about a project on community gardens. First you have some time to look at questions 21 to 25."
         },
         {
           "who": "Dr Patel",
@@ -552,19 +552,11 @@ export const L16: ListeningTest = {
         },
         {
           "who": "Dr Patel",
-          "text": "Of course. Remind me what you've done so far."
+          "text": "Of course. Let's start with your interviews. What came out most strongly?"
         },
         {
           "who": "Ruby",
-          "text": "I visited six community gardens in the city and interviewed people who volunteer there. I asked them why they joined and what they get out of it. Most people were really keen to talk, and some of the conversations went on much longer than I'd planned. I also took lots of photos, which I might use in my final presentation."
-        },
-        {
-          "who": "Dr Patel",
-          "text": "That sounds like a good start. And what came out most strongly?"
-        },
-        {
-          "who": "Ruby",
-          "text": "I expected people to talk mostly about growing their own food, to save money. But actually, very few mentioned that. The main thing people talked about was meeting others. Lots of them said they'd felt lonely before they joined. One woman told me the garden was the only place where she regularly had a proper conversation with anyone."
+          "text": "I expected people to talk mostly about growing their own food, to save money. But actually, very few mentioned that. The main thing people talked about was meeting others. One woman told me the garden was the only place where she regularly had a proper conversation with anyone. Most people were really keen to talk, and some of the conversations went on much longer than I'd planned."
         },
         {
           "who": "Dr Patel",
@@ -576,19 +568,11 @@ export const L16: ListeningTest = {
         },
         {
           "who": "Dr Patel",
-          "text": "That's a very good point. It's what we call selection bias. One way around it would be to talk to people who joined but then left. They might tell you a different story. It's a really common issue in this kind of research, so it's good that you've spotted it yourself."
+          "text": "That's a very good point. It's what we call selection bias, and it's a really common issue in this kind of research, so it's good that you've spotted it yourself. Let's come back to how you might deal with it when we talk about your methods."
         },
         {
           "who": "Ruby",
-          "text": "I could ask the garden organisers if they have contact details for former members. Some of them keep membership lists, so it might be possible."
-        },
-        {
-          "who": "Dr Patel",
-          "text": "Good. You'd need their permission to contact them, of course. And be aware that some people may not want to talk about why they stopped, so keep your questions gentle."
-        },
-        {
-          "who": "Ruby",
-          "text": "Of course. Another thing: one garden was very different from the others. Most were on unused land in residential areas, but this one is on the roof of a hospital, and it's used by patients and staff. The atmosphere there felt completely different."
+          "text": "OK. Another thing: one garden was very different from the others. Most were on unused land in residential areas, but this one is on the roof of a hospital, and it's used by patients and staff. The atmosphere there felt completely different."
         },
         {
           "who": "Dr Patel",
@@ -604,7 +588,43 @@ export const L16: ListeningTest = {
         },
         {
           "who": "Ruby",
-          "text": "That's really helpful. I hadn't thought of looking there. OK. And how long should the literature review be?"
+          "text": "That's really helpful. I hadn't thought of looking there."
+        },
+        {
+          "who": "Narrator",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 26 to 30."
+        },
+        {
+          "who": "Dr Patel",
+          "text": "Now, let's think about how you'll describe your methods. Remind me exactly what you've done so far."
+        },
+        {
+          "who": "Ruby",
+          "text": "I visited six community gardens in the city and interviewed people who volunteer there. I asked them why they joined and what they get out of it. I also took lots of photos, which I might use in my final presentation."
+        },
+        {
+          "who": "Dr Patel",
+          "text": "Good. And in your findings, what will you say about the volunteers' lives before they found the garden?"
+        },
+        {
+          "who": "Ruby",
+          "text": "That's the part that struck me most. Lots of them said they'd felt lonely before they joined. A couple of them had just moved to the city and didn't know anyone at all."
+        },
+        {
+          "who": "Dr Patel",
+          "text": "That would make a strong opening for your findings chapter. Now, back to the selection bias problem. One way around it would be to talk to people who joined but then left. They might tell you a different story."
+        },
+        {
+          "who": "Ruby",
+          "text": "I could ask the garden organisers if they have contact details for former members. Some of them keep membership lists, so it might be possible."
+        },
+        {
+          "who": "Dr Patel",
+          "text": "Good. You'd need their permission to contact them, of course. And be aware that some people may not want to talk about why they stopped, so keep your questions gentle."
+        },
+        {
+          "who": "Ruby",
+          "text": "Of course. And how long should the literature review be?"
         },
         {
           "who": "Dr Patel",
@@ -679,7 +699,7 @@ export const L16: ListeningTest = {
                 "why": "Ruby worries that she only interviewed happy volunteers, because they are the ones who stayed.",
                 "quote": "I only spoke to volunteers who are already happy, because they're the ones who stayed",
                 "para": "\"She only spoke to volunteers who had stayed\" = \"they're the ones who stayed\"",
-                "trap": "Six gardens might sound like too few, but Ruby never says that. Honesty is not mentioned.",
+                "trap": "Ruby never says she interviewed too few people, and she does not suggest anyone answered dishonestly.",
                 "tip": "\"I'm worried that\" introduces a problem the speaker sees in their own work."
               },
               {
@@ -745,7 +765,7 @@ export const L16: ListeningTest = {
                 "why": "Many volunteers said they had felt lonely before they joined the garden.",
                 "quote": "they'd felt lonely before they joined",
                 "para": "\"How had ... felt before they joined?\" = \"they'd felt lonely before they joined\"",
-                "trap": "\"Happy\" is heard later (\"already happy\"), but that describes volunteers now. \"Loneliness\" is a noun and does not answer \"How had they felt?\".",
+                "trap": "\"Happy\" is heard earlier (\"already happy\"), but that describes volunteers now. \"Loneliness\" is a noun and does not answer \"How had they felt?\".",
                 "tip": "After \"felt\", use an adjective; change the word form if needed and check it fits."
               },
               "28": {

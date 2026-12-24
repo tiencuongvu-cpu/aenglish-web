@@ -42,7 +42,7 @@ export default async function RegisterPage({ searchParams }: { searchParams: Pro
                 </li>
               ))}
             </ol>
-            {open && <p className="rounded-2xl bg-butter-100 p-4 text-sm"><b>{pricing.offer.name}:</b> {pricing.offer.pct}% off for registrations by {offerLabel(pricing)}, {pricing.pointsMax > 0 ? `, and up to ${pricing.pointsMax}% more off with Aenglish points` : ""}.</p>}
+            {open && <p className="rounded-2xl bg-butter-100 p-4 text-sm"><b>{pricing.offer.name}:</b> {pricing.offer.pct}% off for registrations by {offerLabel(pricing)}{pricing.pointsMax > 0 ? `, and up to ${pricing.pointsMax}% more off with Aenglish points` : ""}.</p>}
             <p className="text-sm text-mute">
               Not sure which course? <Link href="/level-test" className="font-bold text-ink underline decoration-2 underline-offset-4">Take the level check</Link> or <Link href="/courses" className="font-bold text-ink underline decoration-2 underline-offset-4">compare the courses</Link>.
             </p>

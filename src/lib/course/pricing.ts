@@ -5,11 +5,14 @@
  * Every page that shows a price reads getPricing() and the helpers here, so one save changes the whole site.
  */
 import { COURSES, OFFER, PRICE, type Course, type Series } from "./catalogue";
+import { fillTokens, type PriceTokens } from "./price-tokens";
 
 export type Pricing = {
   /** List price of one course in each series, in VND. */
   core: number;
   ielts: number;
+  /** Grade 10 Entrance English. */
+  exam10: number;
   /** Optional price for one course (by slug) that differs from its series price. */
   overrides: Record<string, number>;
   offer: {
@@ -28,6 +31,7 @@ export type Pricing = {
 export const DEFAULT_PRICING: Pricing = {
   core: PRICE.core,
   ielts: PRICE.ielts,
+  exam10: PRICE.exam10,
   overrides: {},
   offer: { enabled: true, name: "Spring offer", pct: OFFER.pct, starts: "", ends: OFFER.ends.slice(0, 10) },
   pointsMax: OFFER.pointsMax,
@@ -56,6 +60,7 @@ export function normalizePricing(saved: unknown): Pricing {
   return {
     core: money(s.core, d.core),
     ielts: money(s.ielts, d.ielts),
+    exam10: money(s.exam10, d.exam10),
     overrides,
     offer: {
       enabled: typeof o.enabled === "boolean" ? o.enabled : d.offer.enabled,
@@ -68,7 +73,8 @@ export function normalizePricing(saved: unknown): Pricing {
   };
 }
 
-export const seriesPrice = (series: Series, p: Pricing) => (series === "core" ? p.core : p.ielts);
+/** The list price of a course in each series: Core English, Academic IELTS, Grade 10 Entrance English (exam10). */
+export const seriesPrice = (series: Series, p: Pricing) => (series === "ielts" ? p.ielts : series === "exam10" ? p.exam10 : p.core);
 /** The list price of one course: its own price if the admin set one, else its series price. */
 export const listPrice = (c: Pick<Course, "slug" | "series">, p: Pricing) => p.overrides[c.slug] ?? seriesPrice(c.series, p);
 
@@ -91,9 +97,34 @@ export const offerPrice = (price: number, p: Pricing) => Math.round((price * (10
 export const offerLabel = (p: Pricing) =>
   new Date(`${p.offer.ends}T12:00:00+07:00`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Ho_Chi_Minh" });
 
+/** The values for the price codes in price-tokens.ts ({coreNow} and the rest), worked out from the saved prices. */
+export function priceTokens(p: Pricing, now = new Date()): PriceTokens {
+  const vnd = (n: number) => `${n.toLocaleString("en-US")}đ`;
+  const open = offerOpen(p, now);
+  const g10 = COURSES.find((c) => c.series === "exam10");
+  const g10Price = g10 ? listPrice(g10, p) : p.core;
+  const now$ = (n: number) => vnd(open ? offerPrice(n, p) : n);
+  return {
+    offerOpen: open,
+    pointsMax: p.pointsMax,
+    values: {
+      core: vnd(p.core),
+      coreNow: now$(p.core),
+      ielts: vnd(p.ielts),
+      ieltsNow: now$(p.ielts),
+      grade10: vnd(g10Price),
+      grade10Now: now$(g10Price),
+      pct: String(p.offer.pct),
+      ends: offerLabel(p),
+      name: p.offer.name,
+      pointsMax: String(p.pointsMax),
+    },
+  };
+}
+
 /**
  * Price words in editable site text (FAQ and the like), so the text follows Admin > Prices and offers:
- * {core} {ielts} = list prices; {offer} = " Register by … for …% off." while the offer runs, else "";
+ * {core} {ielts} {exam10} = list prices; {offer} = " Register by … for …% off." while the offer runs, else "";
  * {points} = " Active learners can take up to …% more off with Aenglish points." ("" when the cap is 0).
  */
 export function fillPrices(text: string, p: Pricing, now = new Date()) {
@@ -101,11 +132,15 @@ export function fillPrices(text: string, p: Pricing, now = new Date()) {
   const open = offerOpen(p, now);
   const offer = open ? ` Register by ${offerLabel(p)} for ${p.offer.pct}% off.` : "";
   const points = p.pointsMax > 0 ? ` Active learners can take up to ${p.pointsMax}% ${open ? "more " : ""}off with Aenglish points.` : "";
-  return text
-    .replaceAll("{core}", vnd(p.core))
-    .replaceAll("{ielts}", vnd(p.ielts))
-    .replaceAll("{offer}", offer)
-    .replaceAll("{points}", points);
+  return fillTokens(
+    text
+      .replaceAll("{core}", vnd(p.core))
+      .replaceAll("{ielts}", vnd(p.ielts))
+      .replaceAll("{exam10}", vnd(p.exam10))
+      .replaceAll("{offer}", offer)
+      .replaceAll("{points}", points),
+    priceTokens(p, now),
+  );
 }
 
 /** The prices as plain sentences, for the AI that writes the banner (it may use only these numbers). */
@@ -114,7 +149,7 @@ export function priceFacts(p: Pricing, now = new Date()) {
   const open = offerOpen(p, now);
   const line = (name: string, list: number) => (open ? `${name}: ${vnd(offerPrice(list, p))} (was ${vnd(list)})` : `${name}: ${vnd(list)}`);
   const parts = [
-    `Aenglish courses with a teacher (prices per course): ${line("Core English A1, A2, B1, B2, C1 or C2", p.core)}; ${line("Academic IELTS Band 5–7, 7–8 or 8+", p.ielts)}.`,
+    `Aenglish courses with a teacher (prices per course): ${line("Core English A1, A2, B1, B2, C1 or C2", p.core)}; ${line("Grade 10 Entrance English", p.exam10)}; ${line("Academic IELTS Band 5–7, 7–8 or 8+", p.ielts)}.`,
   ];
   const own = Object.entries(p.overrides);
   if (own.length) parts.push(`Courses with their own price: ${own.map(([slug, n]) => line(COURSES.find((c) => c.slug === slug)?.name ?? slug, n)).join("; ")}.`);

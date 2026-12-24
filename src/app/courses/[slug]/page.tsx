@@ -8,6 +8,7 @@ import CourseRoadmap from "@/components/course/CourseRoadmap";
 import { PASS_PCT } from "@/lib/course/certificate";
 import { courseRoadmap } from "@/lib/course/roadmap";
 import { COURSES, courseBySlug, courseColor, homeworkPerWeek, included, introHref, learnHref, schedule, SERIES_NAME, type DayKind } from "@/lib/course/catalogue";
+import { EXAM10, EXAM10_CAN, EXAM_PARTS } from "@/lib/course/framework-exam10";
 
 // No dynamicParams = false: with it, saving site text (revalidatePath of the layout) made these pages 404 until the next deploy. Unknown slugs still get notFound() below.
 // Re-render every 10 minutes so the offer price disappears on time when the offer ends.
@@ -36,16 +37,18 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
   const next = c.next ? courseBySlug(c.next) : undefined;
   const hours = (c.classes * c.classMinutes) / 60;
   const map = courseRoadmap(c.level);
-  const examWord = ["B2", "C1", "C2"].includes(c.level) ? "Exam" : "IELTS";
+  const exam10 = c.series === "exam10";
+  const examWord = ["B2", "C1", "C2"].includes(c.level) || exam10 ? "Exam" : "IELTS";
+  const mocks = weeks.flatMap((w) => w.days.filter((d) => d.code).map(() => w.no));
   const targets: [string, string][] = [
-    ["IELTS", c.series === "ielts" ? c.plan.ielts : `${c.plan.ielts} by the end of the level`],
+    exam10 ? ["Level", c.plan.ielts] : ["IELTS", c.series === "ielts" ? c.plan.ielts : `${c.plan.ielts} by the end of the level`],
     ["Vocabulary", c.plan.newWords],
     ["Reading", c.plan.readingWords],
     ["Listening", c.plan.listening],
     ["Writing", c.plan.writing],
     ["Speaking", c.plan.speaking],
     ["Study time", c.plan.hours],
-    ...(c.plan.exam ? ([["Level", c.plan.exam]] as [string, string][]) : []),
+    ...(c.plan.exam ? ([[exam10 ? "The exam" : "Level", c.plan.exam]] as [string, string][]) : []),
   ];
 
   return (
@@ -66,7 +69,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
                   <span className="chip border border-ink bg-tang-400 text-[11px] font-extrabold tracking-wide uppercase">Enrol</span>
                   <span className="chip bg-paper-2">{c.weeks} weeks</span>
                   <span className="chip bg-paper-2">{c.classes} classes · {hours} hours</span>
-                  <span className="chip bg-paper-2">{c.series === "ielts" ? "Starter unit · " : ""}12 units · 2 reviews · 1 test</span>
+                  <span className="chip bg-paper-2">{c.series !== "core" ? "Starter unit · " : ""}12 units · 2 reviews · 1 test{exam10 ? " · 6 mock exams" : ""}</span>
                 </div>
                 <h1 className="section-title mt-4">{c.name}</h1>
                 <p className="mt-4 max-w-2xl text-lg text-ink-2">{c.plan.aim}</p>
@@ -89,9 +92,9 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
           <section className="grid gap-8 md:grid-cols-2">
             <div>
               <p className="eyebrow">By the end of the course</p>
-              {info ? (
+              {info || exam10 ? (
                 <ul className="mt-4 space-y-2.5">
-                  {info.can.map((x) => (
+                  {(info?.can ?? EXAM10_CAN).map((x) => (
                     <li key={x} className="flex gap-2.5"><span className={`mt-0.5 font-bold ${col.text}`}>✓</span>{x}</li>
                   ))}
                 </ul>
@@ -128,7 +131,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
 
           <section>
             <p className="eyebrow">The programme</p>
-            <h2 className="h1 mt-2">{c.series === "ielts" ? "A Starter unit, 12 units, two reviews and a final test" : "12 units, two reviews and a final test"}</h2>
+            <h2 className="h1 mt-2">{exam10 ? "A Starter unit, 12 units, two reviews, a final test and six mock exams" : c.series === "ielts" ? "A Starter unit, 12 units, two reviews and a final test" : "12 units, two reviews and a final test"}</h2>
             <div className="mt-6 overflow-x-auto rounded-2xl border border-line bg-white">
               <table className="w-full min-w-[720px] text-left text-sm">
                 <thead className="bg-paper-2 text-xs font-extrabold tracking-[0.08em] text-mute uppercase">
@@ -140,17 +143,47 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
                       <td className="px-4 py-3 font-display font-bold">{u.no === 0 ? "Starter" : u.no}</td>
                       <td className="px-4 py-3"><b>{u.title}</b><br /><span className="text-ink-2">{u.theme}</span></td>
                       <td className="px-4 py-3 text-ink-2">{u.grammar}</td>
-                      <td className="px-4 py-3 text-ink-2">{c.series === "ielts" ? u.ielts : u.skills}{c.series === "core" && u.ielts ? <><br /><span className="text-mute">{examWord}: {u.ielts}</span></> : null}</td>
+                      <td className="px-4 py-3 text-ink-2">{c.series === "ielts" ? u.ielts : u.skills}{c.series !== "ielts" && u.ielts ? <><br /><span className="text-mute">{examWord}: {u.ielts}</span></> : null}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
             <p className="mt-3 text-sm text-ink-2">
-              Review 1 comes after Unit 6 and Review 2 after Unit 12. The course ends with a test{c.series === "ielts" ? " and a full mock exam in all four skills" : " of all four skills"} and a written report.{" "}
+              Review 1 comes after Unit 6 and Review 2 after Unit 12.{" "}
+              {exam10
+                ? `The six mock exams come in weeks ${mocks.join(", ")}, and the course ends with a test in the same 40-question format and a written report.`
+                : `The course ends with a test${c.series === "ielts" ? " and a full mock exam in all four skills" : " of all four skills"} and a written report.`}{" "}
               <Link href={learnHref(c)} className="font-bold text-brand-600 underline">See the units</Link> (students on the course open them from there).
             </p>
           </section>
+
+          {exam10 && (
+            <section>
+              <p className="eyebrow">The paper we train for</p>
+              <h2 className="h1 mt-2">{EXAM10.questions} questions in {EXAM10.minutes} minutes</h2>
+              <p className="mt-2 max-w-3xl text-ink-2">
+                The English paper of the Hà Nội Grade 10 entrance exam is all multiple choice (A, B, C or D), {EXAM10.pointsEach} points a question, 10 points in all, with no listening, speaking or writing paper. The course follows the order and question types of the 2026 paper. Every unit practises some of them, and every mock exam has all of them. The next exam is in {EXAM10.examDate}.
+              </p>
+              <div className="mt-6 overflow-x-auto rounded-2xl border border-line bg-white">
+                <table className="w-full min-w-[620px] text-left text-sm">
+                  <thead className="bg-paper-2 text-xs font-extrabold tracking-[0.08em] text-mute uppercase">
+                    <tr><th className="px-4 py-3">Questions</th><th className="px-4 py-3">Part</th><th className="px-4 py-3">What you do</th></tr>
+                  </thead>
+                  <tbody>
+                    {EXAM_PARTS.map((p) => (
+                      <tr key={p.from} className="border-t border-line align-top">
+                        <td className="px-4 py-3 font-display font-bold whitespace-nowrap">{p.from === p.to ? p.from : `${p.from}–${p.to}`}</td>
+                        <td className="px-4 py-3 font-semibold">{p.name}</td>
+                        <td className="px-4 py-3 text-ink-2">{p.what}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="mt-3 text-sm text-mute">Ho Chi Minh City and some other provinces use a different paper (longer, with written answers). This course trains the Hà Nội format. All texts and questions are written by Aenglish; none are copied from past papers.</p>
+            </section>
+          )}
 
           {map && <CourseRoadmap map={map} accent={col.solid} pass={PASS_PCT} title={`${c.name}: the route, stop by stop`} />}
 
@@ -173,6 +206,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
                     <span className={`flex h-10 w-14 shrink-0 items-center justify-center rounded-xl font-display font-bold ${w.kind === "unit" ? col.soft : w.kind === "test" ? KIND.test : "bg-lime-100"}`}>W{w.no}</span>
                     <span className="font-semibold">{w.title}</span>
                     {w.kind !== "unit" && <span className="chip bg-paper-2 text-xs">{w.kind === "test" ? "Test" : "Review"}</span>}
+                    {w.days.some((d) => d.code) && <span className="chip bg-butter-100 text-xs">Mock exam</span>}
                     <span className="ml-auto text-sm text-mute group-open:hidden">Show days</span>
                   </summary>
                   <ol className="grid gap-2 border-t border-line p-4 sm:grid-cols-2 lg:grid-cols-4">

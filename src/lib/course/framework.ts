@@ -1,6 +1,6 @@
 /**
  * The course map, A1 to C2: what every level and every unit teaches.
- * 12 units per level, a review unit after units 6 and 12, and an end-of-level test.
+ * 12 units per level (C2 has 14), a review unit after Unit 6 and after the last unit, and an end-of-level test.
  * One unit = two weeks = four 90-minute classes + about 2 hours of online practice a week.
  */
 import type { Level } from "./types";
@@ -175,7 +175,7 @@ export const COURSE_FRAMEWORK: LevelPlan[] = [
     code: "C2",
     name: "Proficiency",
     ielts: "about 8.0–9.0",
-    hours: "about 100 class hours + 150 hours online",
+    hours: "about 115 class hours + 170 hours online",
     newWords: "precise, idiomatic and specialised vocabulary",
     readingWords: "900–1,050 words, dense academic texts",
     listening: "natural, fluent pace, about 160 words a minute, as in Cambridge C2 Proficiency",
@@ -195,7 +195,9 @@ export const COURSE_FRAMEWORK: LevelPlan[] = [
       { no: 9, title: "Privacy", theme: "Technology and rights", grammar: "lexical precision; near-synonyms", vocab: "data, rights, surveillance", skills: "a position paper", pron: "word stress in near-synonyms", ielts: "C2 Proficiency Writing: essay and report; C2 Proficiency Speaking: long turn and collaborative task; IELTS Reading: Yes / No / Not Given, headings and summary completion" },
       { no: 10, title: "The creative mind", theme: "Creativity", grammar: "discourse markers in speech", vocab: "creativity, psychology", skills: "a seminar", pron: "natural fluency devices", ielts: "C2 Proficiency Writing: essay and article; C2 Proficiency Speaking: long turn and collaborative task; IELTS Reading: matching headings, True / False / Not Given and sentence completion" },
       { no: 11, title: "Fair shares", theme: "Environment and justice", grammar: "evaluation and hedging at expert level", vocab: "justice, climate policy", skills: "an extended essay", pron: "tone and attitude", ielts: "C2 Proficiency Writing: essay and letter; C2 Proficiency Speaking: long turn and collaborative task; IELTS Reading: writer's views (Yes / No / Not Given), multiple choice and summary completion" },
-      { no: 12, title: "Leading well", theme: "Leadership", grammar: "editing for accuracy and style", vocab: "leadership, power", skills: "full mock test and self-editing", pron: "final fluency check", ielts: "Mock test: C2 Proficiency Writing (essay and article, timed) and Speaking (all parts), with IELTS-style Reading and Listening" },
+      { no: 12, title: "Getting it wrong", theme: "Science and error", grammar: "deduction and distance: perfect infinitives (appears to have been, is thought to have)", vocab: "research, evidence, error", skills: "an essay on how science corrects itself; a radio interview", pron: "chunking long sentences into tone units", ielts: "C2 Proficiency Writing: essay and article; C2 Proficiency Speaking: long turn and collaborative task; C2 Proficiency Reading Parts 5 and 7: writer's views; C2 Proficiency Listening Parts 2 and 3" },
+      { no: 13, title: "Wild again", theme: "Environment and biodiversity", grammar: "the future for prediction and probability (be set to, be bound to, will have done)", vocab: "ecology, land, conservation", skills: "a feature article on rewilding; a guided walk", pron: "weak forms and linking in fast speech", ielts: "C2 Proficiency Writing: essay and report; C2 Proficiency Speaking: long turn and collaborative task; C2 Proficiency Reading Parts 5 and 7: writer's views; C2 Proficiency Listening Parts 2 and 3" },
+      { no: 14, title: "Leading well", theme: "Leadership", grammar: "editing for accuracy and style", vocab: "leadership, power", skills: "full mock test and self-editing", pron: "final fluency check", ielts: "Mock test: C2 Proficiency Writing (essay and article, timed) and Speaking (all parts), with IELTS-style Reading and Listening" },
     ],
   },
 ];
@@ -209,6 +211,17 @@ export const unitPlanOf = (level: string, no: number): UnitPlan | undefined => {
   const l = planOf(level);
   return no === 0 ? l?.starter : l?.units.find((u) => u.no === no);
 };
+/** The unit numbers of a course, in order, without the IELTS Starter unit: 1–12, or 1–14 for C2. */
+export const unitNosOf = (level: string): number[] => {
+  const nos = (planOf(level)?.units ?? []).map((u) => u.no).filter((n) => n > 0).sort((a, b) => a - b);
+  return nos.length ? nos : Array.from({ length: 12 }, (_, i) => i + 1);
+};
+/** How many units a course has (the certificate needs all of them). */
+export const unitCountOf = (level: string) => unitNosOf(level).length;
+/** The last unit: Review 2 and the final test come after it. */
+export const lastUnitOf = (level: string) => unitNosOf(level).at(-1)!;
+/** The units of the second half (after Review 1): 7 to the last unit. */
+export const secondHalfOf = (level: string) => unitNosOf(level).filter((n) => n > 6);
 
 /** The same nine parts in every unit, so students always know where they are (A1 to C2). */
 export const UNIT_PARTS = [

@@ -71,7 +71,7 @@ export function CourseNudge({ level, lessonsDone, checked, pricing }: { level?: 
         {c ? `Ready for more? ${c.name} takes you further.` : "Ready for more? A full course takes you further."}
       </p>
       <p className="mt-2 text-sm text-ink-2">
-        12 units in order, a teacher who marks your work, homework that keeps you going and a certificate at the end.
+        Every unit in order, a teacher who marks your work, homework that keeps you going and a certificate at the end.
         {c && (open ? ` ${vnd(offerPrice(list, pricing))} instead of ${vnd(list)} if you register by ${offerLabel(pricing)}${pts ? `, and your points can take up to ${pricing.pointsMax}% more off` : ""}.` : ` ${vnd(list)}${pts ? `, and your points can take up to ${pricing.pointsMax}% off` : ""}.`)}
       </p>
       <Link href={c ? `/courses/${c.slug}` : "/courses"} className="btn-soft mt-3 inline-flex">See the course</Link>

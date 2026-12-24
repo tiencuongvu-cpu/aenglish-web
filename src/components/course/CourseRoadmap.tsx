@@ -7,6 +7,7 @@
  * homework book. Signed-in students see their own progress on the route (done, started, next).
  * The data comes from lib/course/roadmap.ts, built from the same unit files as the books and lessons.
  */
+import { lastUnitOf, unitCountOf } from "@/lib/course/framework";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { hasLoginCookie } from "@/components/progress/LessonProgress";
@@ -78,7 +79,7 @@ export default function CourseRoadmap({ map, accent, pass, title = "Your course 
   }, [map.stops, rows]);
 
   const ielts = map.ielts;
-  // The certificate counts units 1–12; the IELTS Starter unit (no 0) is shown but not counted.
+  // The certificate counts every unit (1–12, or 1–14 for C2); the IELTS Starter unit (no 0) is shown but not counted.
   const units = map.stops.filter((s) => s.kind === "unit" && s.no !== 0);
   const unitsDone = units.filter((s) => states.get(s.code) === "done").length;
   const test = map.stops.find((s) => s.kind === "test");
@@ -91,7 +92,7 @@ export default function CourseRoadmap({ map, accent, pass, title = "Your course 
   const withMocks = (note: string, list: RoadStop[]) => (list.some((s) => s.kind === "mock") ? `${note}, with mock exams` : note);
   const stages = [
     { name: "Stage 1", note: `${map.stops[0]?.no === 0 ? "Starter unit, " : ""}Units 1–6 and Review 1`, stops: map.stops.slice(0, r1 + 1) },
-    { name: "Stage 2", note: "Units 7–12 and Review 2", stops: map.stops.slice(r1 + 1, r2 + 1) },
+    { name: "Stage 2", note: `Units 7–${lastUnitOf(map.level)} and Review 2`, stops: map.stops.slice(r1 + 1, r2 + 1) },
     { name: "Stage 3", note: "Final test and certificate", stops: map.stops.slice(r2 + 1) },
   ].map((st) => ({ ...st, note: withMocks(st.note, st.stops) }));
 
@@ -111,7 +112,7 @@ export default function CourseRoadmap({ map, accent, pass, title = "Your course 
           <p className="eyebrow">Course map</p>
           <h2 className="section-title mt-1">{title}</h2>
           <p className="mt-1 text-sm text-mute">
-            {weeks} weeks · {ielts || map.exam ? "Starter unit · " : ""}12 units · 2 reviews · {map.exam ? "6 mock exams · " : ""}final test · certificate. Tap a stop to see what it teaches, its plan and its links.
+            {weeks} weeks · {ielts || map.exam ? "Starter unit · " : ""}{unitCountOf(map.level)} units · 2 reviews · {map.exam ? "6 mock exams · " : ""}final test · certificate. Tap a stop to see what it teaches, its plan and its links.
           </p>
         </div>
         <div className="flex rounded-full border-2 border-ink p-1 text-sm font-bold" role="tablist" aria-label="Map view">

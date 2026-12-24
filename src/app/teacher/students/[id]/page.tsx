@@ -129,9 +129,9 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
                   <div key={lv} className="rounded-2xl bg-paper-2 p-4">
                     <p className="font-bold">{courseTitle(lv)}</p>
                     <p className="text-sm text-ink-2">
-                      Units done: {cs.doneUnits} of 12 · End-of-course test: {cs.test ? `${cs.test.pct}%` : "not taken yet"}
+                      Units done: {cs.doneUnits} of {cs.units.length} · End-of-course test: {cs.test ? `${cs.test.pct}%` : "not taken yet"}
                     </p>
-                    <p className="mt-1 text-sm font-semibold">{cs.eligible ? `✓ Certificate issued (${certificateNo(id, lv)})` : `Certificate when all 12 units are done and the test is ${PASS_PCT}% or more`}</p>
+                    <p className="mt-1 text-sm font-semibold">{cs.eligible ? `✓ Certificate issued (${certificateNo(id, lv)})` : `Certificate when all ${cs.units.length} units are done and the test is ${PASS_PCT}% or more`}</p>
                   </div>
                 );
               })}

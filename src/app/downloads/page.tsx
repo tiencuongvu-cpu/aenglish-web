@@ -142,7 +142,7 @@ export default async function DownloadsPage() {
           <section aria-labelledby="core-books" data-core-books>
             <p className="eyebrow">A1 to C2 · Aenglish Core English</p>
             <h2 id="core-books" className="section-title mt-1">Core English course books</h2>
-            <p className="mt-2 max-w-3xl text-ink-2">Six books, one for each level, with 12 units, two reviews and an end-of-level test each, the audio scripts and the answer key, and a homework book for each level with every homework day of the course. Every unit is also online, with automatic marking. Each course&apos;s books open for the students and teachers of a class on that course.</p>
+            <p className="mt-2 max-w-3xl text-ink-2">Six books, one for each level, with 12 units (14 in C2), two reviews and an end-of-level test each, the audio scripts and the answer key, and a homework book for each level with every homework day of the course. Every unit is also online, with automatic marking. Each course&apos;s books open for the students and teachers of a class on that course.</p>
             <div className="mt-5 grid gap-3 sm:grid-cols-3 lg:grid-cols-6">
               {["A1", "A2", "B1", "B2", "C1", "C2"].map((l) => (
                 <div key={l} className="card flex flex-col gap-2 p-4">

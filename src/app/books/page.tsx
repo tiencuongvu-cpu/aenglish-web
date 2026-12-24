@@ -220,7 +220,7 @@ export default async function BooksPage() {
               <Link href="/course" className="font-semibold text-brand-600 underline">
                 Core English course
               </Link>
-              : 12 units, reviews and tests, with answers, and a homework book with every homework day of the course.
+              : 12 units (14 in C2), reviews and tests, with answers, and a homework book with every homework day of the course.
             </p>
             <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {COURSE_FRAMEWORK.map((l) => {

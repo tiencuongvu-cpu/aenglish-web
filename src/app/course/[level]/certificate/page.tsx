@@ -1,7 +1,8 @@
 /**
- * The course certificate: issued automatically when a student has done all 12 units online and passed
+ * The course certificate: issued automatically when a student has done all the units online (12, or 14 for C2) and passed
  * the end-of-course test (see lib/course/certificate.ts). Before that, the page shows what is left.
  */
+import { unitCountOf } from "@/lib/course/framework";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
@@ -47,7 +48,7 @@ export default async function CertificatePage({ params }: { params: Promise<{ le
               <p className="mt-2 font-display text-4xl font-extrabold">{profile.full_name}</p>
               <p className="mt-4 text-ink-2">has completed the course</p>
               <p className="mt-2 font-display text-2xl font-bold">{title}</p>
-              <p className="mt-1 text-sm text-mute">{courseStandard(lv)} · 12 units online and the end-of-course test</p>
+              <p className="mt-1 text-sm text-mute">{courseStandard(lv)} · {unitCountOf(lv)} units online and the end-of-course test</p>
               <div className="mx-auto mt-8 grid max-w-md grid-cols-2 gap-4 text-left">
                 <div className="rounded-2xl bg-paper-2 p-4">
                   <p className="text-xs font-bold uppercase tracking-wider text-mute">End-of-course test</p>
@@ -69,11 +70,11 @@ export default async function CertificatePage({ params }: { params: Promise<{ le
             <p className="eyebrow">{title}</p>
             <h1 className="h2 mt-1">Your certificate</h1>
             <p className="mt-2 text-ink-2">
-              The certificate is issued automatically when you have finished all 12 units online and scored {PASS_PCT}% or more in the end-of-course test.
+              The certificate is issued automatically when you have finished all {unitCountOf(lv)} units online and scored {PASS_PCT}% or more in the end-of-course test.
             </p>
             <div className="card mt-6 p-5">
               <p className="font-bold">
-                Units done: {st.doneUnits} of 12 · End-of-course test: {st.test ? `${st.test.pct}%` : "not taken yet"}
+                Units done: {st.doneUnits} of {st.units.length} · End-of-course test: {st.test ? `${st.test.pct}%` : "not taken yet"}
               </p>
               <ul className="mt-3 grid grid-cols-3 gap-2 sm:grid-cols-4">
                 {st.units.map((u) => (

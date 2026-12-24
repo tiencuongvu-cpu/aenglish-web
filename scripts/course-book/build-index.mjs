@@ -1,4 +1,4 @@
-// Writes src/lib/course/units/index.ts from the unit files (a1-01.ts … c2-12.ts, a1-r1.ts, a1-r2.ts, a1-test.ts).
+// Writes src/lib/course/units/index.ts from the unit files (a1-01.ts … c2-14.ts, a1-r1.ts, a1-r2.ts, a1-test.ts).
 import fs from "node:fs";
 const dir = "src/lib/course/units";
 const files = fs.readdirSync(dir).filter((f) => /^([abc][12]|i[578]|g9)-(\d\d|r[12]|test|m\d)\.ts$/.test(f)).sort();

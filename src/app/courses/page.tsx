@@ -89,7 +89,7 @@ export default async function CoursesPage() {
           <div className="container-x py-14">
             <p className="eyebrow">{SERIES_NAME.core}</p>
             <h2 className="h1 mt-2">Six levels, A1 to C2</h2>
-            <p className="mt-2 max-w-2xl text-ink-2">27 weeks a level: 12 units of two weeks each, two review weeks and a test week. 54 classes of 90 to 110 minutes (longer at higher levels), and about {homeworkPerWeek(core[2])} minutes of homework a week.</p>
+            <p className="mt-2 max-w-2xl text-ink-2">27 weeks a level (31 for C2): 12 units of two weeks each (14 in C2), two review weeks and a test week. 54 classes (62 in C2) of 90 to 110 minutes (longer at higher levels), and about {homeworkPerWeek(core[2])} minutes of homework a week.</p>
             <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {core.map((c) => {
                 const info = levels.find((l) => l.code === c.level);

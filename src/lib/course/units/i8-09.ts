@@ -88,9 +88,9 @@ export const I8_09: CourseUnit = {
       {
         kind: "gaps",
         title: "IELTS Reading: Summary completion",
-        instruction: "Complete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+        instruction: "Complete the summary. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
         items: [
-          "In the poster study, the alarming version raised clinic visits by only about [[four per cent]].",
+          "In the poster study, the alarming version raised clinic visits by only about [[four per cent|4%|4 per cent|4 percent]].",
           "The writer warns that fear tends to [[narrow attention]], so frightened audiences prefer simple solutions.",
           "The most credible speakers concede points that are true but [[peripheral]].",
         ],

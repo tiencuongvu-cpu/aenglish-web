@@ -1,5 +1,5 @@
 /**
- * Sends a course book PDF, with ?part=homework its homework book PDF, or with ?part=teacher its teacher's book (teachers only) (Core English A1–C2, Academic IELTS Band 5–7, 7–8, 8+) to a signed-in, approved member.
+ * Sends a course book PDF, with ?part=homework its homework book PDF, or with ?part=teacher its teacher's book (teachers only) (Core English A1–C2, Academic IELTS Band 5–7, 7–8, 8+, Grade 10 Entrance English) to a signed-in, approved member.
  * The PDFs live outside /public (private/downloads) so nobody can fetch them without an account.
  */
 import { createReadStream, statSync } from "node:fs";
@@ -11,16 +11,16 @@ import { canOpenCourse, courseAccess } from "@/lib/course-access";
 import { coreBookHref } from "@/lib/book/web";
 
 export const runtime = "nodejs";
+import { bookFile } from "@/lib/course/book-files";
+
 export const dynamic = "force-dynamic";
 
-const LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2", "i5", "i7", "i8", "grammar", "vocabulary"];
-/** Core English A1–C2, the three Academic IELTS course books, and the Core English Grammar and Vocabulary books. */
-const fileOf = (level: string) => (/^i[578]$/.test(level) ? `aenglish-academic-ielts-course-${level}.pdf` : `aenglish-core-english-${level}.pdf`);
-/** The homework book of a course (?part=homework): every homework day with its exercises and the answer key. */
-const homeworkOf = (level: string) => (/^i[578]$/.test(level) ? `aenglish-academic-ielts-homework-${level}.pdf` : `aenglish-core-english-homework-${level}.pdf`);
-
-/** The teacher's book of a course (?part=teacher): the teacher's guide of every unit, with the answer keys. */
-const teacherOf = (level: string) => (/^i[578]$/.test(level) ? `aenglish-academic-ielts-teachers-book-${level}.pdf` : `aenglish-core-english-teachers-book-${level}.pdf`);
+const LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2", "i5", "i7", "i8", "g9", "grammar", "vocabulary"];
+/** Core English A1–C2, the three Academic IELTS course books, Grade 10 Entrance English, the Core English Grammar and
+ * Vocabulary books; ?part=homework the homework book, ?part=teacher the teacher's book (names in lib/course/book-files). */
+const fileOf = (level: string) => bookFile(level, "course");
+const homeworkOf = (level: string) => bookFile(level, "homework");
+const teacherOf = (level: string) => bookFile(level, "teacher");
 
 export async function GET(req: NextRequest, { params }: { params: Promise<{ level: string }> }) {
   const { level } = await params;
@@ -32,7 +32,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ leve
   const part = req.nextUrl.searchParams.get("part");
   const homework = part === "homework";
   const teacher = part === "teacher";
-  if ((homework || teacher) && !/^([abc][12]|i[578])$/.test(level)) return new NextResponse("Not found", { status: 404 });
+  if ((homework || teacher) && !/^([abc][12]|i[578]|g9)$/.test(level)) return new NextResponse("Not found", { status: 404 });
   // The teacher's book has every answer key, so it is for teachers and the admin only.
   if (teacher && !(profile && (profile.role === "teacher" || profile.role === "admin"))) return new NextResponse("The teacher's book is for teachers.", { status: 403 });
   // Course books open only for the classes on that course; Core Grammar and Vocabulary are free (src/lib/course-access.ts).

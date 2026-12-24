@@ -55,7 +55,7 @@ export async function POST(req: Request) {
     if (!p) return bad("Question not found.", 404);
     if (!writingAiEnabled()) return bad("AI marking is not switched on yet. Your quick estimate is saved.", 503);
     const r = await markEssay(p, att.essay, att.minutes);
-    if (r.engine !== "ai") return bad("The AI examiner is still busy. Please try again in a few minutes.", 503);
+    if (r.engine !== "ai") return bad("The AI examiners are still busy. Please try again in a few minutes.", 503);
     await admin
       .from("writing_attempts")
       .update({ ...r.bands, overall: r.overall, feedback: r.feedback, engine: r.engine, model: r.model ?? null })

@@ -243,7 +243,7 @@ export const B1_10: CourseUnit = {
           "Joe also uses it to pay for his [[bus]] card",
           "Money he tries to save: [[20|twenty]] per cent",
           "Saving for: a second-hand [[guitar]]",
-          "Saved so far: £[[130|a hundred and thirty|one hundred and thirty]]",
+          "Saved so far: £[[130|one hundred and thirty]]",
           "Extra money: £5 for cleaning the [[kitchen]]",
         ],
       },

@@ -84,7 +84,7 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
               <div className="rounded-2xl bg-butter-100 p-4 lg:col-span-2">
                 {writingAiEnabled() ? (
                   <>
-                    <p className="mb-2 text-sm font-semibold">This is a quick automatic estimate. The AI examiner was busy, so you have not yet had full feedback.</p>
+                    <p className="mb-2 text-sm font-semibold">This is a quick automatic estimate. The AI examiners were busy, so you have not yet had full feedback.</p>
                     <RemarkButton attemptId={a.id} />
                   </>
                 ) : (

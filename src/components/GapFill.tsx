@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { sameAnswer, type GapItem } from "@/lib/lesson";
+import { gapRight, type GapItem } from "@/lib/lesson";
 import { ExerciseSaveLine, SavedAnswersBar, useExerciseSave, useSavedAnswers } from "./progress/LessonProgress";
 
 /** IELTS-style sentence / summary completion: type the missing words, then check. */
@@ -21,8 +21,8 @@ export default function GapFill({ items, ex }: { items: GapItem[]; ex?: number }
   // Give every gap a running number across all lines.
   let g = 0;
   const numbered = items.map((it) => it.map((p) => ("answers" in p ? { ...p, n: g++ } : p)));
-  const gaps = numbered.flat().filter((p): p is { answers: string[]; n: number } => "answers" in p);
-  const isRight = (n: number) => gaps[n].answers.some((a) => sameAnswer(values[n] ?? "", a));
+  const gaps = numbered.flat().filter((p): p is { answers: string[]; limit?: string; n: number } => "answers" in p);
+  const isRight = (n: number) => gapRight(values[n] ?? "", gaps[n]);
   const score = gaps.filter((p) => isRight(p.n)).length;
   const answered = values.filter((v) => v.trim()).length;
 

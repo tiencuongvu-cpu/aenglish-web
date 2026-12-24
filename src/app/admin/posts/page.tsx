@@ -87,7 +87,7 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
       {tipsMissing > 0 && (
         <ActionForm action={importStudyTips} className="card flex flex-wrap items-center justify-between gap-4 border-sky-300 bg-sky-100">
           <p className="text-ink-2">
-            <strong>Study tips:</strong> {tipsMissing} of {STUDY_TIPS.length} ready-made tips are not on the website yet. They cover Listening, Reading, Writing and Speaking, every Academic IELTS question type and all 9 courses. Tips already on the site are not changed.
+            <strong>Study tips:</strong> {tipsMissing} of {STUDY_TIPS.length} ready-made tips are not on the website yet. They cover Listening, Reading, Writing and Speaking, every Academic IELTS question type and the courses. Tips already on the site are not changed.
           </p>
           <button className="btn btn-accent">Add the study tips</button>
         </ActionForm>

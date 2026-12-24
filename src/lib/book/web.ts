@@ -48,21 +48,22 @@ export function volUnit(v: VolBook, chapterNo: number, code: string): { u: Unit;
   return { u: units[i], c: ref.c, p: ref.p, prev: units[i - 1], next: units[i + 1] };
 }
 
-/* ---------- Course books: Core English A1–C2 and Academic IELTS Band 5–7, 7–8, 8+ ---------- */
+/* ---------- Course books: Core English A1–C2, Academic IELTS Band 5–7, 7–8, 8+ and Grade 10 Entrance English ---------- */
 
 export const CORE_LEVELS: Level[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
-export const BOOK_LEVELS: Level[] = [...CORE_LEVELS, "I5", "I7", "I8"];
+export const BOOK_LEVELS: Level[] = [...CORE_LEVELS, "I5", "I7", "I8", "G9"];
 const isIelts = (level: string) => /^I[578]$/i.test(level);
-/** /books/core-b1, /books/ielts-band-7-8: an IELTS course book shares its course's slug. */
-export const coreSlug = (level: string) => (isIelts(level) ? (courseOfLevel(level)?.slug ?? `core-${level.toLowerCase()}`) : `core-${level.toLowerCase()}`);
+const isExam = (level: string) => /^G9$/i.test(level);
+/** /books/core-b1, /books/ielts-band-7-8, /books/grade-10-entrance: an IELTS or exam course book shares its course's slug. */
+export const coreSlug = (level: string) => (isIelts(level) || isExam(level) ? (courseOfLevel(level)?.slug ?? `core-${level.toLowerCase()}`) : `core-${level.toLowerCase()}`);
 export const coreLevelOf = (slug: string): Level | undefined => BOOK_LEVELS.find((l) => coreSlug(l) === slug);
-/** "Core English B1", "Academic IELTS Band 7–8". */
-export const bookName = (level: string) => (isIelts(level) ? `Academic IELTS ${planOf(level)?.name ?? level}` : `Core English ${level.toUpperCase()}`);
+/** "Core English B1", "Academic IELTS Band 7–8", "Grade 10 Entrance English". */
+export const bookName = (level: string) => (isExam(level) ? "Grade 10 Entrance English" : isIelts(level) ? `Academic IELTS ${planOf(level)?.name ?? level}` : `Core English ${level.toUpperCase()}`);
 /** Where the series sits on the /books page. */
-export const bookShelf = (level: string) => (isIelts(level) ? "/books#ielts-courses" : "/books#core");
+export const bookShelf = (level: string) => (isExam(level) ? "/books#grade-10" : isIelts(level) ? "/books#ielts-courses" : "/books#core");
 
 export type CoreItem = { kind: "unit"; u: CourseUnit } | { kind: "check"; c: CourseCheck };
-/** Units and reviews in book order: units 1–6, Review 1, units 7–12, Review 2, the test. */
+/** Units and reviews in book order: units 1–6, Review 1, units 7–12, Review 2, the test (Grade 10 Entrance: then the mock exams). */
 export function coreItems(level: Level): CoreItem[] {
   const units = COURSE_UNITS.filter((u) => u.level === level);
   const checks = COURSE_CHECKS.filter((c) => c.level === level);

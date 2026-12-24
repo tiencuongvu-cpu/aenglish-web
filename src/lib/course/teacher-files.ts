@@ -24,6 +24,13 @@ export const TEACHER_FILES: TeacherFile[] = [
     file: `aenglish-academic-ielts-teachers-book-${lv}.pdf`,
   })),
   {
+    key: "teachers-book-g9",
+    course: "g9",
+    title: "Grade 10 Entrance English: Teacher's book",
+    about: "Course programme, a lesson plan for every unit with timings, the six mock exams with explanations, assessment forms and all answer keys.",
+    file: "aenglish-grade-10-entrance-teachers-book-g9.pdf",
+  },
+  {
     key: "writing-speaking-teachers-notes",
     title: "Academic IELTS Writing & Speaking: Teacher's notes",
     about: "A 90-minute lesson for every chapter of the Writing & Speaking book, three lessons on developing and linking ideas, and where each chapter fits in the IELTS courses.",

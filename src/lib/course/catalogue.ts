@@ -4,17 +4,19 @@
  * this; the course content itself (/course/[level]/[code]) is for approved members only.
  * Prices and the spring offer are the owner's (Vu, 15 Dec 2026): Core English 3,000,000đ, Academic IELTS
  * 6,000,000đ, 30% off for registrations before 31 Dec 2026, up to 20% more off with Aenglish points.
+ * Grade 10 Entrance English (24 Dec 2026) is priced as a Core English course; the admin can give it its own price.
  */
 import { COURSE_FRAMEWORK, type LevelPlan } from "./framework";
 import { IELTS_FRAMEWORK } from "./framework-ielts";
+import { EXAM10_FRAMEWORK, MOCK_WEEKS } from "./framework-exam10";
 import { languageOf, shortRefs } from "./ielts-language";
 
-/** Core English B2–C2 use the Cambridge English exam formats for Writing and Speaking. */
+/** Core English B2–C2 use the Cambridge English exam formats for all four skills. */
 const CAMBRIDGE_EXAM: Record<string, string> = { B2: "B2 First", C1: "C1 Advanced", C2: "C2 Proficiency" };
 import type { Level } from "./types";
 import { levelColor } from "@/lib/format";
 
-export type Series = "core" | "ielts";
+export type Series = "core" | "ielts" | "exam10";
 
 export type Course = {
   slug: string;
@@ -33,9 +35,9 @@ export type Course = {
   plan: LevelPlan;
 };
 
-export const SERIES_NAME: Record<Series, string> = { core: "Aenglish Core English", ielts: "Aenglish Academic IELTS" };
+export const SERIES_NAME: Record<Series, string> = { core: "Aenglish Core English", ielts: "Aenglish Academic IELTS", exam10: "Aenglish Exam English" };
 
-export const PRICE: Record<Series, number> = { core: 3_000_000, ielts: 6_000_000 };
+export const PRICE: Record<Series, number> = { core: 3_000_000, ielts: 6_000_000, exam10: 3_000_000 };
 
 /** Spring offer: 30% off for registrations before the end of 31 Dec 2026 (Hà Nội time). */
 export const OFFER = { pct: 30, ends: "2026-12-31T23:59:59+07:00", label: "31 December 2026", pointsMax: 20 } as const;
@@ -104,7 +106,30 @@ function ielts(plan: LevelPlan): Course {
   };
 }
 
-export const COURSES: Course[] = [...COURSE_FRAMEWORK.map(core), ...IELTS_FRAMEWORK.map(ielts)];
+/** Grade 10 Entrance English: Grade 9 students who sit the Hà Nội Grade 10 entrance exam (framework-exam10.ts). */
+function exam10(plan: LevelPlan): Course {
+  return {
+    slug: "grade-10-entrance",
+    level: plan.code,
+    series: "exam10",
+    name: "Grade 10 Entrance English",
+    short: "Grade 10",
+    price: PRICE.exam10,
+    weeks: 16,
+    classes: 32,
+    classMinutes: 90,
+    onlineHours: "about 3 hours a week",
+    entry: [
+      "Grade 9 students who sit the Hà Nội Grade 10 entrance exam in English (Grade 8 students who want to start early are welcome).",
+      "An A2 level or more: you can read a short school text and write simple sentences. English level check: secure at A2 or B1.",
+    ],
+    check: "Take the free English level check. If it recommends A1 or A2, start with Core English A2 or join with extra support from the teacher; from A2+ up, this course fits.",
+    next: "b2",
+    plan,
+  };
+}
+
+export const COURSES: Course[] = [...COURSE_FRAMEWORK.map(core), ...IELTS_FRAMEWORK.map(ielts), ...EXAM10_FRAMEWORK.map(exam10)];
 export const courseBySlug = (slug: string) => COURSES.find((c) => c.slug === slug);
 export const courseOfLevel = (level: string) => COURSES.find((c) => c.level === level.toUpperCase());
 export const learnHref = (c: Course) => `/course/${c.level.toLowerCase()}`;
@@ -113,13 +138,24 @@ export const introHref = (c: Course) => `/courses/${c.slug}`;
 /** What every course includes. */
 export function included(c: Course): string[] {
   const hours = (c.classes * c.classMinutes) / 60;
+  if (c.series === "exam10")
+    return [
+      `${c.classes} live classes of ${c.classMinutes} minutes (${hours} hours) in a small group, over ${c.weeks} weeks`,
+      "A Starter unit on how the paper works, then 12 units on the Grade 6–9 topics, each ending with exam practice in the exact question types of the paper",
+      "Every unit online: reading, vocabulary, grammar, listening, pronunciation, speaking and writing, marked at once, with your progress saved",
+      "Six full mock exams in the format of the Hà Nội Grade 10 entrance paper (40 questions, 60 minutes, with a clock), each with the answers and why",
+      "Two reviews and an end-of-course test in the same 40-question format, with a written report",
+      "Listening recordings in a natural voice, and short writing tasks marked by your teacher with AI help",
+      "The course book to read online and as a PDF to download, the homework book, and a homework plan for every day",
+      "An Aenglish certificate of completion, issued online as soon as you finish the 12 units and score 60% or more in the end-of-course test",
+    ];
   const common = [
     `${c.classes} live classes of ${c.classMinutes} minutes (${hours} hours) in a small group, over ${c.weeks} weeks`,
-    `Every unit online: ${c.series === "ielts" ? "Reading, Listening, Writing and Speaking with IELTS-style questions" : "the nine parts of each unit"}, marked at once, with your progress saved`,
+    `Every unit online: ${c.series === "ielts" ? "Reading, Listening, Writing and Speaking with IELTS-style questions" : "the nine parts of each unit, set in the UK"}, marked at once, with your progress saved`,
     c.series === "ielts"
       ? "Writing marked by your teacher with AI help, plus IELTS band scores from the Writing practice, marked by AI against the band descriptors"
       : CAMBRIDGE_EXAM[c.level]
-        ? `Writing and Speaking tasks in the Cambridge ${CAMBRIDGE_EXAM[c.level]} format, marked by your teacher with AI help`
+        ? `Reading, Listening, Writing and Speaking in the Cambridge ${CAMBRIDGE_EXAM[c.level]} exam formats, with Writing marked by your teacher with AI help`
         : "Writing marked by your teacher with AI help",
     "Listening recordings in natural voices, and Speaking practice with feedback",
     `The ${c.series === "ielts" ? "course book" : "level book"} to read online and as a PDF to download`,
@@ -141,7 +177,8 @@ export function included(c: Course): string[] {
 // ---------- the schedule ----------
 
 export type DayKind = "class" | "homework" | "test" | "rest";
-export type Day = { day: number; kind: DayKind; title: string; tasks: string[]; minutes: number };
+/** A day can carry its own course item (code), such as a mock exam set as homework in a unit week: it becomes its own homework task. */
+export type Day = { day: number; kind: DayKind; title: string; tasks: string[]; minutes: number; code?: string };
 export type Week = { no: number; title: string; code?: string; kind: "unit" | "review" | "test"; days: Day[] };
 
 const cls = (title: string, tasks: string[], minutes: number): Omit<Day, "day"> => ({ kind: "class", title, tasks, minutes });
@@ -317,6 +354,71 @@ function ieltsCheckWeek(level: Level, kind: "R1" | "R2" | "T", week: number): We
   };
 }
 
+// ---------- Grade 10 Entrance English: 16 weeks, two 90-minute classes a week ----------
+
+const G9_MIN = 90;
+const mockDay = (code: string): Omit<Day, "day"> => ({ kind: "homework", title: `Mock exam ${code.slice(-1)}`, tasks: ["A full 40-question paper online in one sitting: start the 60-minute clock, then press Check", "Read the explanation for every wrong answer and note the question type"], minutes: 70, code });
+const mockIn = (week: number) => MOCK_WEEKS.find((m) => m.week === week)?.code;
+
+function exam10UnitWeek(level: Level, no: number, week: number): Week {
+  const plan = EXAM10_FRAMEWORK.find((l) => l.code === level)!;
+  const p = no === 0 ? plan.starter! : plan.units.find((u) => u.no === no)!;
+  const code = `${level}-${String(no).padStart(2, "0")}`;
+  const mock = mockIn(week);
+  return {
+    no: week,
+    title: no === 0 ? `Starter unit: ${p.title}` : `Unit ${no}: ${p.title}`,
+    code,
+    kind: "unit",
+    days: days([
+      cls("Class 1: reading, vocabulary and grammar", [`Warm-up: ${p.theme}`, "Read the text and answer the exam-style questions", `Vocabulary: ${p.vocab}`, `Grammar: ${p.grammar}`], G9_MIN),
+      hw("Words and grammar", ["Vocabulary and grammar practice online (marks itself)", "Write 5 true sentences with the new grammar"], 40),
+      hw("Read and listen", ["Read the text again and check every wrong answer in it", "Listening online, then listen again with the script", "Pronunciation practice (marks itself)"], 40),
+      cls("Class 2: pronunciation, speaking, writing and exam practice", [`Pronunciation: ${p.pron}`, "Speaking: answer the questions and give a one-minute talk", `Exam practice: ${p.ielts}`, "Writing: build and rewrite sentences in the exam's formats"], G9_MIN),
+      hw("Speaking and writing", ["Make notes and practise the one-minute talk out loud", "Write the unit's writing task and hand it in online: your teacher marks it, with AI help"], 40),
+      hw("Exam practice", ["Unit exam practice online: read why each answer is right", "Learn the 'Language to remember' sentences"], 30),
+      // A mock week has the full paper on the weekend, like the real exam's Saturday morning practice.
+      mock ? mockDay(mock) : rest(),
+    ]),
+  };
+}
+
+function exam10CheckWeek(level: Level, kind: "R1" | "R2" | "T", week: number): Week {
+  const code = `${level}-${kind}`;
+  const mock = mockIn(week);
+  if (kind === "T")
+    return {
+      no: week,
+      title: "End-of-course test",
+      code,
+      kind: "test",
+      days: days([
+        cls("Exam class", ["Strategy for each of the 13 parts", "The questions you found hardest in the mock exams"], G9_MIN),
+        hw("Last review", ["Re-read the 'Language to remember' pages of Units 1–12", "Grammar checklist from Unit 12"], 40),
+        ...(mock ? [mockDay(mock)] : []),
+        { kind: "test", title: "End-of-course test", tasks: ["The full 40-question paper in 60 minutes, as in the real exam"], minutes: G9_MIN },
+        hw("Your report", ["Read your report: your score in each question type and what to practise before the exam"], 20),
+        rest(["Rest. Well done on finishing the course."]),
+      ]),
+    };
+  const covers = kind === "R1" ? "Units 1–6" : "Units 7–12";
+  return {
+    no: week,
+    title: `Review ${kind === "R1" ? 1 : 2}: ${covers}`,
+    code,
+    kind: "review",
+    days: days([
+      cls("Review class 1", [`Grammar and vocabulary review: ${covers}`, "The mistakes you made most often"], G9_MIN),
+      hw("Review online", ["Review exercises online (marks itself)", "Learn again any words you forgot"], 40),
+      hw("Fix your writing", ["Re-read your marked writing from these units and rewrite one paragraph"], 30),
+      cls("Review class 2", ["Speaking review in pairs", "Exam strategy: timing and the parts you find hard"], G9_MIN),
+      mock ? mockDay(mock) : hw("Self-check", ["Fill in the self-check: what you can do now and what to practise"], 20),
+      hw("Catch up", ["Finish any unit you did not complete online"], 30),
+      rest(),
+    ]),
+  };
+}
+
 const scheduleCache = new Map<string, Week[]>();
 
 /** The whole course, week by week and day by day. */
@@ -330,6 +432,14 @@ export function schedule(c: Course): Week[] {
     for (let n = 7; n <= 12; n++) { out.push(...coreUnitWeeks(c.level, n, w)); w += 2; }
     out.push(coreCheckWeek(c.level, "R2", w++));
     out.push(coreCheckWeek(c.level, "T", w++));
+  } else if (c.series === "exam10") {
+    let w = 1;
+    out.push(exam10UnitWeek(c.level, 0, w++));
+    for (let n = 1; n <= 6; n++) out.push(exam10UnitWeek(c.level, n, w++));
+    out.push(exam10CheckWeek(c.level, "R1", w++));
+    for (let n = 7; n <= 12; n++) out.push(exam10UnitWeek(c.level, n, w++));
+    out.push(exam10CheckWeek(c.level, "R2", w++));
+    out.push(exam10CheckWeek(c.level, "T", w++));
   } else {
     let w = 1;
     out.push(ieltsStarterWeek(c.level, w++));
@@ -352,6 +462,7 @@ export function homeworkPerWeek(c: Course): number {
 
 /** Card colours: Core English uses the level colours; the IELTS courses have their own. */
 export function courseColor(c: Course): { solid: string; soft: string; text: string } {
+  if (c.series === "exam10") return { solid: "bg-tang-600", soft: "bg-butter-100", text: "text-tang-600" };
   if (c.series === "ielts")
     return ({ I5: { solid: "bg-brand-600", soft: "bg-brand-50", text: "text-brand-700" }, I7: { solid: "bg-lv-c1", soft: "bg-rose-100", text: "text-rose-500" }, I8: { solid: "bg-ink", soft: "bg-paper-2", text: "text-ink" } } as Record<string, { solid: string; soft: string; text: string }>)[c.level];
   return levelColor(c.level);

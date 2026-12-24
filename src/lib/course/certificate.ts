@@ -5,7 +5,7 @@
  */
 import { createHash } from "node:crypto";
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { courseNameOf, isIeltsLevel, levelLabel, unitSlug } from "./online";
+import { courseNameOf, isExamLevel, isIeltsLevel, levelLabel, unitSlug } from "./online";
 
 export const PASS_PCT = 60;
 
@@ -52,7 +52,7 @@ export async function courseStatus(supabase: SupabaseClient, studentId: string, 
 
 /** The courses a student has started, from their lesson_results slugs (course-b1-03 -> B1). */
 export const coursesStarted = (rows: { slug: string }[]) =>
-  [...new Set(rows.flatMap((r) => /^course-([abc][12]|i[578])-/.exec(r.slug)?.[1]?.toUpperCase() ?? []))];
+  [...new Set(rows.flatMap((r) => /^course-([abc][12]|i[578]|g9)-/.exec(r.slug)?.[1]?.toUpperCase() ?? []))];
 
 /** A short code that identifies one student's certificate for one course (the same every time it is opened). */
 export const certificateNo = (studentId: string, level: string) =>
@@ -60,4 +60,5 @@ export const certificateNo = (studentId: string, level: string) =>
 
 /** "Aenglish Core English B1 Intermediate", "Aenglish Academic IELTS Band 7–8". */
 export const courseTitle = (level: string) => `${courseNameOf(level)} ${levelLabel(level)}`;
-export const courseStandard = (level: string) => (isIeltsLevel(level) ? "Academic IELTS" : `CEFR ${level.toUpperCase()}`);
+export const courseStandard = (level: string) =>
+  isIeltsLevel(level) ? "Academic IELTS" : isExamLevel(level) ? "the Hà Nội Grade 10 entrance exam in English (CEFR B1)" : `CEFR ${level.toUpperCase()}`;

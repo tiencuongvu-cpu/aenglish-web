@@ -14,11 +14,13 @@ import { TARGET } from "@/lib/course/descriptors";
 import { SessionExtras, SessionFormView, StageFormView } from "@/components/course/AssessmentForm";
 import type { CourseCheck, CourseUnit } from "@/lib/course/types";
 import { Cover } from "./CourseBook";
+import { isExamLevel } from "@/lib/course/numbering";
 import { unitLabel } from "@/lib/course/types";
 
 export default function TeacherBook({ level, units, checks }: { level: string; units: CourseUnit[]; checks: CourseCheck[] }) {
   const course = courseOfLevel(level)!;
   const ielts = level.startsWith("I");
+  const exam = isExamLevel(level);
   const plan = planOf(level)!;
   const sessions = courseSessions(level);
   const stages = stageForms(level);
@@ -30,7 +32,7 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
       <section className="bk-chapter bk-newpage" style={{ page: pageName("intro") }}>
         <h2 className="bk-ch-title bk-ch-title-plain" id="intro">How to use this teacher&apos;s book</h2>
         <p>
-          {course.name}: {plan.aim} The course has {ielts ? "a Starter unit in week 1, then 12 units" : "12 units"}, two reviews and a final test, {ielts ? "one unit a week with two classes of 120 minutes" : `one unit every two weeks with two classes a week of ${course.classMinutes} minutes`}. Every unit has the same parts, so students always know where they are.
+          {course.name}: {plan.aim} The course has {ielts || exam ? "a Starter unit in week 1, then 12 units" : "12 units"}, two reviews and a final test{exam ? ", plus six full mock exams in weeks 8, 10, 12, 14, 15 and 16" : ""}, {exam ? `one unit a week with two classes of ${course.classMinutes} minutes` : ielts ? "one unit a week with two classes of 120 minutes" : `one unit every two weeks with two classes a week of ${course.classMinutes} minutes`}. Every unit has the same parts, so students always know where they are.
         </p>
         <Panel tone="plan" title="For each unit">
           <ul className="bk-bullets">
@@ -43,9 +45,9 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
         </Panel>
         <Panel tone="exam" title="How students are assessed">
           <ul className="bk-bullets">
-            <li><b>The standard:</b> {ielts ? `the public Academic IELTS band descriptors (Writing Task 1 and 2, Speaking) and band scores for Reading and Listening; the band counted as "met" rises through the course to ${t.bandLabel}.` : t.exam ? `the CEFR ${t.cefr} can-do statements, and the Cambridge ${t.exam} assessment scales for writing and speaking.` : `the CEFR ${t.cefr} can-do statements for each skill.`} Entry: {t.entry}. Exit: {t.exit}.</li>
+            <li><b>The standard:</b> {exam ? `the Hà Nội Grade 10 entrance paper in English: 40 multiple-choice questions in 60 minutes, 0.25 points each; the lower secondary programme (CEFR ${t.cefr}) for writing and speaking in class.` : ielts ? `the public Academic IELTS band descriptors (Writing Task 1 and 2, Speaking) and band scores for Reading and Listening; the band counted as "met" rises through the course to ${t.bandLabel}.` : t.exam ? `the CEFR ${t.cefr} can-do statements, and the Cambridge ${t.exam} assessment scales for writing and speaking.` : `the CEFR ${t.cefr} can-do statements for each skill.`} Entry: {t.entry}. Exit: {t.exit}.</li>
             <li><b>Every class</b> has a session form: 3 to 6 criteria, each with what &quot;developing&quot;, &quot;met&quot; and &quot;above&quot; look like and the evidence to look at, and a 2-minute exit check.</li>
-            <li><b>Every unit</b> ends with a unit form (all skills, the unit goals, study habits, next step). <b>Review 1</b> is the mid-course assessment, <b>Review 2</b> the second, and the <b>final test</b> gives the {ielts ? "band for each skill" : "level reached"}.</li>
+            <li><b>Every unit</b> ends with a unit form (all skills, the unit goals, study habits, next step). <b>Review 1</b> is the mid-course assessment, <b>Review 2</b> the second, and the <b>final test</b> gives the {exam ? "exam score out of 10 and the score in each question type; the six mock exams track the score week by week" : ielts ? "band for each skill" : "level reached"}.</li>
             <li><b>The scale</b> is the same everywhere: {SCALE.map((x) => `${x.score} ${x.label}`).join(", ")}. Score what you saw today, not what the student usually does.</li>
           </ul>
         </Panel>
@@ -133,7 +135,7 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
           </Fragment>
         );
       })}
-      {checks.filter((c) => c.kind === "test").map((c) => <CheckGuide key={c.code} c={c} />)}
+      {checks.filter((c) => c.kind === "test" || c.kind === "mock").map((c) => <CheckGuide key={c.code} c={c} />)}
     </div>
   );
 }
@@ -153,9 +155,13 @@ function CheckGuide({ c }: { c: CourseCheck }) {
       <p>{g.intro}</p>
       <Panel tone="plan" title="How to run it">
         <ul className="bk-bullets">
-          <li>{c.kind === "test" ? "Reading, grammar and vocabulary in the first test class; writing (timed) and speaking in the second." : "Reading and language in the first review class; speaking in pairs and a timed writing task in the second."}</li>
+          {isExamLevel(c.level) && c.kind !== "review" ? (
+            <li>The full 40-question paper in 60 minutes, in one sitting, as in the real exam. Online, the clock starts with the paper and the score comes back to you; on paper, collect the answer sheets on time. Then go through the explanations below, question type by question type.</li>
+          ) : (
+            <li>{c.kind === "test" ? "Reading, grammar and vocabulary in the first test class; writing (timed) and speaking in the second." : "Reading and language in the first review class; speaking in pairs and a timed writing task in the second."}</li>
+          )}
           <li>Students do the marked parts online, so scores come back to you; use the keys below for paper copies.</li>
-          <li>Writing: {g.writing.target}. Speaking: {g.speaking.slice(0, 2).join(" ")}</li>
+          {(g.writing.target || g.speaking.length > 0) && <li>{g.writing.target ? `Writing: ${g.writing.target}. ` : ""}{g.speaking.length ? `Speaking: ${g.speaking.slice(0, 2).join(" ")}` : ""}</li>}
         </ul>
       </Panel>
       <Panel tone="exam" title="Answer key">

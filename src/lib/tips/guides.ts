@@ -75,6 +75,7 @@ export const LEVEL_GUIDE: Record<CourseId, string> = {
   I5: "Academic IELTS Band 5–7 course (students around Band 5–6.5): clear B2 English, focus on the basics of the task and common mistakes that keep students at Band 5–6.",
   I7: "Academic IELTS Band 7–8 course (students around Band 6.5–7.5): precise English, focus on what separates Band 7 from Band 8.",
   I8: "Academic IELTS Band 8+ course (students at Band 7.5+): advanced English, focus on precision, range and the small errors that stop Band 8.5–9.",
+  G9: "Grade 10 Entrance English course (Grade 9 students in Vietnam, CEFR A2 to B1, preparing for the Hà Nội Grade 10 entrance exam in English: 40 multiple-choice questions in 60 minutes): clear A2–B1 English, one exam question type at a time (pronunciation, stress, grammar, words, signs and notices, sentence order, reading cloze, reading comprehension), with a short exam-style example and the trap to avoid. No IELTS.",
 };
 
 export type TipChoice = { skill?: SkillId | ""; type?: string; course?: CourseId | "" };

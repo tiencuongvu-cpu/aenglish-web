@@ -12,19 +12,14 @@ import { requireRole } from "@/lib/auth";
 import { COURSES, courseColor, introHref, learnHref, type Course } from "@/lib/course/catalogue";
 import { coursePath, levelItems } from "@/lib/course/online";
 import { TEACHER_FILES } from "@/lib/course/teacher-files";
+import { bookFile, type BookPart } from "@/lib/course/book-files";
 import { unitLabel } from "@/lib/course/types";
 
 export const metadata = { title: "Teaching resources", robots: { index: false } };
 export const dynamic = "force-dynamic";
 
-const fileOf = (lv: string, part: "course" | "homework" | "teacher") => {
-  const ielts = /^i[578]$/.test(lv);
-  const name =
-    part === "teacher"
-      ? ielts ? `aenglish-academic-ielts-teachers-book-${lv}.pdf` : `aenglish-core-english-teachers-book-${lv}.pdf`
-      : part === "homework"
-        ? ielts ? `aenglish-academic-ielts-homework-${lv}.pdf` : `aenglish-core-english-homework-${lv}.pdf`
-        : ielts ? `aenglish-academic-ielts-course-${lv}.pdf` : `aenglish-core-english-${lv}.pdf`;
+const fileOf = (lv: string, part: BookPart) => {
+  const name = bookFile(lv, part);
   try {
     return statSync(path.join(process.cwd(), "private", "downloads", name)).size > 0;
   } catch {
@@ -79,7 +74,7 @@ function CourseResources({ c, open, classes }: { c: Course; open: boolean; class
         <section className="space-y-2">
           <h3 className="font-bold">1. The course</h3>
           <p className="text-sm text-mute">
-            {c.weeks} weeks, {c.classes} classes of {c.classMinutes} minutes, {c.series === "ielts" ? "a Starter unit, " : ""}12 units, 2 reviews and a final test. The course plan shows every session, what to teach, the homework and the assessment form for each session and stage.
+            {c.weeks} weeks, {c.classes} classes of {c.classMinutes} minutes, {c.series !== "core" ? "a Starter unit, " : ""}12 units, 2 reviews and a final test{c.series === "exam10" ? ", plus 6 mock exams" : ""}. The course plan shows every session, what to teach, the homework and the assessment form for each session and stage.
           </p>
           <div className="flex flex-wrap gap-2">
             <Link href={`/course/${lv}/assessment`} className="btn min-h-9 py-1">Course plan and assessment forms</Link>

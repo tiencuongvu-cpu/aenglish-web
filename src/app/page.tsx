@@ -5,10 +5,11 @@ import BookPromo from "@/components/BookPromo";
 import PromoBanner from "@/components/PromoBanner";
 import HomeTV from "@/components/tv/HomeTV";
 import { parseVideos } from "@/lib/tv/videos";
-import { fillPrices, offerEndsAt, offerLabel, offerOpen, offerPrice, type Pricing } from "@/lib/course/pricing";
+import { fillPrices, listPrice, offerEndsAt, offerLabel, offerOpen, offerPrice, type Pricing } from "@/lib/course/pricing";
 import { COURSES, courseColor, introHref, vnd } from "@/lib/course/catalogue";
 
 const IELTS_COURSES = COURSES.filter((c) => c.series === "ielts");
+const EXAM10_COURSE = COURSES.find((c) => c.series === "exam10");
 /** "3,000,000đ a course · 2,100,000đ if you register by 31 December 2026" (follows Admin > Prices and offers). */
 const seriesPriceLine = (price: number, p: Pricing) =>
   offerOpen(p) ? `${vnd(price)} a course · ${vnd(offerPrice(price, p))} if you register by ${offerLabel(p)}` : `${vnd(price)} a course`;
@@ -325,7 +326,7 @@ export default async function Home() {
         {(() => {
           const c = testCounts();
           const skills: [string, string, string, string][] = [
-            ["Writing", `${TASK1.length + TASK2.length} Task 1 and Task 2 questions. The AI examiner gives a band for each criterion and shows, line by line, what a Band 9 answer does differently.`, "/ielts/learn/writing", "/writing"],
+            ["Writing", `${TASK1.length + TASK2.length} Task 1 and Task 2 questions. A panel of AI examiners gives a band for each criterion and shows, line by line, what a Band 9 answer does differently.`, "/ielts/learn/writing", "/writing"],
             ["Speaking", `${PART1.length + PART2.length} Part 1 topics and Part 2 cards. Speak into your phone, get a band for each criterion and a better version of every answer.`, "/ielts/learn/speaking", "/speaking"],
             ["Reading", `${c.reading} full Academic tests, plus practice by question type: True/False/Not Given, headings, matching and more.`, "/ielts/learn/reading", "/tests"],
             ["Listening", `${c.listening} full tests with natural voices, plus practice by part and question type, with the script for every answer.`, "/ielts/learn/listening", "/tests"],
@@ -491,15 +492,15 @@ export default async function Home() {
           </div>
         </section>
 
-        {/* COURSES: both series, Core English A1–C2 and Academic IELTS (Vu, 17 Dec 2026) */}
+        {/* COURSES: Core English A1–C2, Academic IELTS (Vu, 17 Dec 2026) and Grade 10 Entrance English (Vu, 24 Dec 2026) */}
         <section id="courses" className="scroll-mt-24 border-t border-line bg-paper-2 py-20">
           <div className="container-x">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div className="max-w-2xl">
                 <p className="eyebrow">Courses</p>
-                <h2 className="section-title mt-3">Nine courses, two clear paths</h2>
+                <h2 className="section-title mt-3">Ten courses, three clear paths</h2>
                 <p className="mt-4 text-lg text-mute">
-                  <b className="text-ink">Core English</b> takes you through the six CEFR levels from A1 to C2. <b className="text-ink">Academic IELTS</b> trains you for the exam in three steps, from Band 5 to Band 9. Every course has small online classes with a teacher, a unit online each week and homework for every day.
+                  <b className="text-ink">Core English</b> takes you through the six CEFR levels from A1 to C2, with lessons set in the UK and Cambridge exam formats from B2. <b className="text-ink">Academic IELTS</b> trains you for the exam in three steps, from Band 5 to Band 9. <b className="text-ink">Grade 10 Entrance English</b> prepares Grade 9 students for the Hà Nội entrance exam. Every course has small online classes with a teacher, a unit online each week and homework for every day.
                 </p>
               </div>
               <Link href="/courses" className="btn-soft">Compare all courses →</Link>
@@ -573,6 +574,27 @@ export default async function Home() {
                 );
               })}
             </div>
+
+            {EXAM10_COURSE && (
+              <>
+                <div className="mt-14 flex flex-wrap items-baseline justify-between gap-2" id="grade-10">
+                  <h3 className="font-display text-2xl font-bold">Grade 10 Entrance English</h3>
+                  <p className="text-sm font-semibold text-ink-2" data-home-price="exam10">{seriesPriceLine(listPrice(EXAM10_COURSE, settings.pricing), settings.pricing)}</p>
+                </div>
+                <Link href={introHref(EXAM10_COURSE)} className="mt-5 grid overflow-hidden rounded-3xl border border-line bg-white transition hover:-translate-y-1 md:grid-cols-[220px_1fr]" data-home-exam10-course>
+                  <div className={`flex flex-col justify-end p-6 text-white ${courseColor(EXAM10_COURSE).solid}`}>
+                    <span className="font-display text-4xl font-bold">Grade 10</span>
+                    <span className="mt-1 text-sm font-bold text-white/90">Hà Nội entrance exam</span>
+                  </div>
+                  <div className="p-6">
+                    <p className="font-display text-xl font-bold">Aim: 9 points or more</p>
+                    <p className="text-sm font-semibold text-mute">{EXAM10_COURSE.weeks} weeks · {EXAM10_COURSE.classes} classes of {EXAM10_COURSE.classMinutes} minutes · 6 full mock exams</p>
+                    <p className="mt-3 text-sm text-ink-2">{EXAM10_COURSE.plan.aim}</p>
+                    <p className={`mt-4 inline-block rounded-xl px-3 py-2 text-xs font-bold ${courseColor(EXAM10_COURSE).soft}`}>For: {EXAM10_COURSE.entry[0]}</p>
+                  </div>
+                </Link>
+              </>
+            )}
             <p className="mt-8 text-center text-xs text-mute">
               Not sure which course? <Link href="/level-test" className="font-semibold underline">Take a free level check</Link> for English (A1 to C2) or IELTS. Courses are written by Aenglish to the CEFR and the IELTS band descriptors. Aenglish is not an official Cambridge or IELTS exam centre.
             </p>

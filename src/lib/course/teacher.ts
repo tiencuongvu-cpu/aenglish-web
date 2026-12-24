@@ -9,7 +9,7 @@ import { task1Drawing } from "./task1-visuals";
 import { courseOfLevel, schedule, type Day } from "./catalogue";
 import { planOf, unitPlanOf } from "./framework";
 import { SHEET_NAME } from "./practice";
-import { numberedThrough, startsOf } from "./numbering";
+import { isExamLevel, numberedThrough, startsOf } from "./numbering";
 import { isCambridge, unitLabel, type CourseCheck, type CourseUnit, type Exercise } from "./types";
 import { languageOf, refList } from "./ielts-language";
 
@@ -43,7 +43,7 @@ export function keyOf(ex: Exercise, start = 1): Key {
   let answers: string[] = [];
   switch (ex.kind) {
     case "choice":
-      answers = ex.items.map((it, i) => `${n(i)} ${L[it.answer]} (${one(it.options[it.answer])})`);
+      answers = ex.items.map((it, i) => `${n(i)} ${L[it.answer]} (${one(it.options[it.answer].replace(/\^\^/g, ""))})${it.why ? `: ${one(it.why)}` : ""}`);
       break;
     case "tfng":
       answers = ex.items.map((it, i) => `${n(i)} ${it.answer}`);
@@ -101,9 +101,46 @@ export function unitGuide(u: CourseUnit): UnitGuide | null {
       }
     : null;
 
+  const exam = isExamLevel(u.level);
   const classes: ClassPlan[] = classDays.map(({ d }) => {
     const t = d.title.toLowerCase();
     const m = d.minutes;
+    // Grade 10 Entrance English: two 90-minute classes a unit (catalogue exam10UnitWeek).
+    if (exam && !cam && /^class 1/.test(t)) {
+      const [a, b, c, dd, e, f] = split(m, [8, 10, 20, 15, 30, 7]);
+      return {
+        title: d.title,
+        minutes: m,
+        aims: [`Read “${one(u.reading.title)}” and answer exam-style questions`, "Learn the unit's key words in context", `Understand and use ${one(u.grammar.title)}`],
+        stages: [
+          { name: "Lead-in", minutes: a, steps: ["Show the unit goals and the question types of the paper this unit trains.", `Pairs discuss the warm-up questions: ${u.warmup.questions.map(one).join(" ")}`] },
+          { name: "Read for the main idea", minutes: b, steps: [`Students read “${one(u.reading.title)}” quickly to answer: ${one(u.reading.lead)}`, "Pairs compare. Do not explain new words yet: in the exam they must guess from context."] },
+          { name: "Exam-style questions", minutes: c, steps: [`Students answer the questions alone, against the clock (${titles(u.reading.tasks)}).`, "Check: for each answer, students show the line that proves it and say why the other options are wrong."], keys: keys(u.reading.tasks, true) },
+          { name: "Words from the text", minutes: dd, steps: ["Students find the unit words in the text and guess their meaning, word class and collocations.", "Drill the stressed syllable of any word students say wrongly.", `Do the first vocabulary exercise together (${one(u.vocab.practice[0]?.title ?? "Vocabulary")}).`], keys: u.vocab.practice.length ? [keyOf(u.vocab.practice[0])] : undefined },
+          { name: "Grammar", minutes: e, steps: [one(u.grammar.notice), ...u.grammar.rules.map(([form, ex, use]) => `${one(form)}: “${one(ex)}” (${one(use)})`), ...u.grammar.trap.map((x) => `✗ ${one(x.wrong)} → ✓ ${one(x.right)}`), `Students do ${titles(u.grammar.practice)} alone, then check in pairs.`], keys: keys(u.grammar.practice) },
+          { name: "Wrap-up and homework", minutes: f, steps: ["Students say which grammar point or word was hardest.", "Set the homework below and show where it is on the site."] },
+        ],
+        support: "Let weaker students read the text once with a partner, and keep the rule table open for the grammar practice.",
+        stretch: `Fast finishers write two exam-style questions about the text for a partner, or start ${SHEET_NAME.extra}.`,
+      };
+    }
+    if (exam && !cam && /^class 2/.test(t)) {
+      const [a, b, c, dd, e] = split(m, [15, 20, 30, 20, 5]);
+      return {
+        title: d.title,
+        minutes: m,
+        aims: [`Pronunciation: ${one(u.pron.title)}`, "Speaking: answer with reasons and give a one-minute talk", `Exam practice: ${one(plan.ielts ?? u.ielts)}`, ...w.map((x) => `Write: ${one(x.label)} (${one(x.target)})`)],
+        stages: [
+          { name: "Pronunciation", minutes: a, steps: [...u.pron.explain.map(one), `Drill: ${u.pron.drill.map(one).join(" / ")}`], keys: keys(u.pron.practice) },
+          { name: "Speaking", minutes: b, steps: [`Questions in pairs: ${s.part1.slice(0, 3).map(one).join(" ")}`, `One-minute talk: ${one(s.card.cue)} One minute to make notes, then about one minute each.`, `Read the model (${s.model.band}) and pick out three phrases to reuse.`] },
+          { name: "Exam practice", minutes: c, steps: ["Students do the unit's Exam practice alone, timed (about one minute a question), as in the paper.", "Go through the answers with the explanations below: for every wrong answer, name the question type and the clue students missed.", "Students write the question type they found hardest in their notebook."], keys: keys(u.review, true) },
+          { name: "Writing", minutes: dd, steps: [...w.map((x) => `${one(x.label)}: ${one(x.prompt).slice(0, 240)}`), "Show the model and plan together; students start in class and finish at home, handed in online."] },
+          { name: "Wrap-up", minutes: e, steps: ["Set the homework below; say which day the unit's exam practice is due."] },
+        ],
+        support: "Give weaker students the first word of each answer option to check against the text, and let them do half of the exam practice in pairs.",
+        stretch: "Stronger students explain to a partner why each wrong option is wrong, without looking at the key.",
+      };
+    }
     if (u.no === 0 && /grammar map/.test(t)) {
       const [a, b, c, dd, e, f] = split(m, [8, 40, 17, 30, 15, 10]);
       return {
@@ -231,7 +268,7 @@ export function unitGuide(u: CourseUnit): UnitGuide | null {
   const marking = [
     ...w.map((x) => `${one(x.label)}: ${one(x.target)}. Mark it on the site; the model answer is in the book.`),
     ...(lang ? [`Language target in the Writing: ${lang.writing}. Note in your feedback whether it is there and correct (Grammatical Range and Accuracy, Lexical Resource).`, `Speaking target: ${lang.speaking}.`] : []),
-    cam ? `Speaking: use the ${s.exam} assessment areas (grammar and vocabulary, discourse management, pronunciation, interactive communication). The model long turn is in the unit.` : `Speaking: listen for fluency, range of words, grammar and pronunciation (the IELTS criteria). The model answer is ${s.model.band}.`,
+    exam && !cam ? `Speaking is not in the entrance exam: use it to check that students use the unit's words and grammar correctly. The model talk is ${s.model.band}.` : cam ? `Speaking: use the ${s.exam} assessment areas (grammar and vocabulary, discourse management, pronunciation, interactive communication). The model long turn is in the unit.` : `Speaking: listen for fluency, range of words, grammar and pronunciation (the IELTS criteria). The model answer is ${s.model.band}.`,
   ];
 
   return {
@@ -245,7 +282,7 @@ export function unitGuide(u: CourseUnit): UnitGuide | null {
       ["Grammar", one(plan.grammar ?? u.grammar.title)],
       ["Vocabulary", one(plan.vocab ?? `${u.vocab.items.length} words`)],
       ["Pronunciation", one(u.pron.title)],
-      [cam ? "Exam focus" : "IELTS focus", one(plan.ielts ?? u.ielts)],
+      [cam || exam ? "Exam focus" : "IELTS focus", one(plan.ielts ?? u.ielts)],
       ...(lang ? ([["Grammar book", refList(lang.grammar, "grammar").join("; ")], ["Vocabulary book", refList(lang.vocab, "vocab").join("; ")]] as [string, string][]) : []),
     ],
     goals: u.goals.map(one),
@@ -269,7 +306,7 @@ export function checkGuide(c: CourseCheck) {
     title: c.title,
     covers: c.covers,
     intro: one(c.intro),
-    keys: [...(c.reading ? keys(c.reading.tasks) : []), ...keys(c.exercises)],
+    keys: [...(c.reading ? keys(c.reading.tasks) : []), ...keys(c.exercises, isExamLevel(c.level))],
     speaking: c.speaking.map(one),
     writing: { prompt: one(c.writing.prompt), target: one(c.writing.target) },
   };

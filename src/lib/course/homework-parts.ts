@@ -23,6 +23,10 @@ export const UNIT_DAY_PARTS: Record<string, Part[]> = {
   Writing: ["writing"],
   "Listening and speaking practice": ["listening", "pron", "card"],
   "Grammar, vocabulary and unit review": ["study", "review"],
+  // Grade 10 Entrance English (one week a unit; "Words and grammar" is shared with Academic IELTS)
+  "Read and listen": ["reading", "listening", "pron"],
+  "Speaking and writing": ["card", "writing"],
+  "Exam practice": ["study", "review"],
 };
 
 /** Every part of a unit must be on exactly one homework day (checked by scripts/course-book/check-workbook.ts). */

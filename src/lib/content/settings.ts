@@ -96,7 +96,7 @@ export const DEFAULT_SETTINGS: Settings = {
     highlight: "news",
     subline:
       "Two new News Lessons every week, from A1 to C2, on real stories and IELTS topics. Read, listen, learn the words, try Academic IELTS questions, then speak and write about it. Your teacher marks your work, and your dashboard shows exactly how you are improving.",
-    ticker: ["Free level check, with your result straight away", "Nine courses: Core English A1–C2 and Academic IELTS", "New: six Academic IELTS books, free for members", "New: free IELTS practice with lessons, practice and full mock tests", "Feed the pig in Pig Talk and get into the Hall of Fame"],
+    ticker: ["Free level check, with your result straight away", "New: Grade 10 Entrance English, with 6 full mock exams", "New: six Academic IELTS books, free for members", "New: free IELTS practice with lessons, practice and full mock tests", "Feed the pig in Pig Talk and get into the Hall of Fame"],
   },
   faq: clone(FAQ) as unknown as Faq,
   word: { ...clone(WORD_OF_THE_WEEK), custom: false, until: "" },

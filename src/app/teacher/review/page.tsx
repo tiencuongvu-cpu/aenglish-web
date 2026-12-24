@@ -42,7 +42,7 @@ export default async function ReviewQueue() {
               </div>
             </li>
           ))}
-          {!items.length && <li className="card text-center text-mute">Nothing to check. Every AI mark of your students has the two examiners in agreement, or you have already looked at it.</li>}
+          {!items.length && <li className="card text-center text-mute">Nothing to check. Every AI mark of your students has the AI examiners in agreement, or you have already looked at it.</li>}
         </ul>
       </main>
     </>

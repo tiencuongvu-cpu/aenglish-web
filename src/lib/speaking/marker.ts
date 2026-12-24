@@ -9,7 +9,7 @@
  */
 import { z } from "zod";
 import { takeBudget } from "@/lib/ai/chat";
-import { callJson, combine, examinerProviders, firstAnswer, secondOpinion, isResting, toBand, type ExProvider, type MarkCheck } from "@/lib/ai/examiner";
+import { callJson, combineMarks, examinerProviders, firstAnswer, needThird, THIRD_TIME_LIMIT, secondOpinion, isResting, toBand, type ExProvider, type MarkCheck } from "@/lib/ai/examiner";
 import { CRIT_SHAPE, CritDetail, TOP_BAND_RULES, cleanDetail, detailRules } from "@/lib/ai/criterion-detail";
 import { getSet, mockSet } from "./index";
 import { MEASURE_NOTES, SPEAK_DESCRIPTORS, SPEAK_FOCUS, SPEAK_RULES } from "./rubric";
@@ -178,7 +178,7 @@ function speakingFeedbackPrompt(given: Record<SpeakCriterion, number>): string {
   const table = SPEAK_CRITERIA.map(
     (c) => `### ${SPEAK_LABEL[c]} (${c.toUpperCase()}): Band ${given[c]}\nWhat it measures: ${SPEAK_FOCUS[c]}\n${SPEAK_DESCRIPTORS[c].filter((r) => r.band === given[c] || r.band === given[c] + 1).map((r) => `- Band ${r.band}: ${r.text}`).join("\n")}`,
   ).join("\n\n");
-  return `You are a senior IELTS Speaking examiner and an outstanding speaking coach. Two examiners have already marked this learner's IELTS Speaking practice from a transcript made by speech-to-text, with timing data; their bands are FINAL. Your job is to explain those bands and coach the learner towards Band 9. Every judgement is backed by a short quotation from the transcript.
+  return `You are a senior IELTS Speaking examiner and an outstanding speaking coach. The AI examiners have already marked this learner's IELTS Speaking practice from a transcript made by speech-to-text, with timing data; their bands are FINAL. Your job is to explain those bands and coach the learner towards Band 9. Every judgement is backed by a short quotation from the transcript.
 
 # THE FINAL BANDS AND THE DESCRIPTORS AROUND THEM
 ${table}
@@ -203,25 +203,40 @@ async function scoreWith(prov: ExProvider, system: string, user: string, wait: b
   return { bands: capTyped(raw, answers), detail, model: r.model };
 }
 
-/** Stage 1: two independent examiners score the performance; combined, with a flag when they differ a lot. */
-export async function aiScoreSpeaking(mode: SpeakMode, setId: string, answers: SpokenAnswer[], opts: { wait?: boolean; second?: boolean } = {}): Promise<SpeakScore> {
+/**
+ * Stage 1: two independent examiners score the performance; when they disagree a lot (needThird), a third
+ * examiner decides and the middle band of the three is used. Flags marks that a teacher should check.
+ * `collectAll` (calibration only) always asks the third examiner, but the band follows the same rule.
+ */
+export async function aiScoreSpeaking(mode: SpeakMode, setId: string, answers: SpokenAnswer[], opts: { wait?: boolean; second?: boolean; collectAll?: boolean } = {}): Promise<SpeakScore> {
   const all = examinerProviders(process.env.SPEAKING_GEMINI_MODEL || process.env.WRITING_GEMINI_MODEL, process.env.WRITING_AI_MODEL).filter((x) => !isResting(x));
   if (!all.length) throw new Error("No AI provider is available.");
   const system = speakingScoringPrompt();
   const user = speakingUserPrompt(mode, setId, answers);
-  const first = await firstAnswer(all.filter((x) => !x.second), (x) => scoreWith(x, system, user, !!opts.wait, answers));
+  const run = (x: ExProvider) => scoreWith(x, system, user, !!opts.wait, answers);
+  const started = Date.now();
+  const first = await firstAnswer(all.filter((x) => !x.second), run);
   const notes = [...first.errors];
-  let second: Awaited<ReturnType<typeof scoreWith>> | null = null;
+  type One = Awaited<ReturnType<typeof scoreWith>>;
+  const got: One[] = [first.value];
+  const used: ExProvider[] = [first.provider];
+  const overall = (x: Record<SpeakCriterion, number>) => speakBand(x)!;
   if (opts.second !== false) {
-    const r = await secondOpinion(all, first.provider, (x) => scoreWith(x, system, user, !!opts.wait, answers));
-    second = r.value;
+    const r = await secondOpinion(all, used, run);
+    if (r.value && r.provider) got.push(r.value), used.push(r.provider);
     notes.push(...r.errors);
+    if (got.length === 2 && (opts.collectAll || (Date.now() - started < THIRD_TIME_LIMIT && needThird(SPEAK_CRITERIA, got[0].bands, got[1].bands, overall)))) {
+      const t = await secondOpinion(all, used, run);
+      if (t.value && t.provider) got.push(t.value), used.push(t.provider);
+      notes.push(...t.errors);
+    }
   }
-  const a = first.value;
-  const c = combine(SPEAK_CRITERIA, a.bands, second?.bands ?? null, (x) => speakBand(x)!);
-  const marks = [{ model: a.model, bands: a.bands, overall: speakBand(a.bands)! }, ...(second ? [{ model: second.model, bands: second.bands, overall: speakBand(second.bands)! }] : [])];
-  const detail = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, second && c.bands[k] === second.bands[k] && c.bands[k] !== a.bands[k] ? second.detail[k] : a.detail[k]])) as ScoreDetail;
-  return { bands: c.bands, overall: c.overall, check: { marks, agreed: c.agreed, review: c.review, ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) }, detail };
+  const useThird = got.length === 3 && needThird(SPEAK_CRITERIA, got[0].bands, got[1].bands, overall);
+  const counted = useThird ? got : got.slice(0, 2);
+  const c = combineMarks(SPEAK_CRITERIA, counted.map((g) => g.bands), overall);
+  const marks = got.map((g) => ({ model: g.model, bands: g.bands, overall: overall(g.bands) }));
+  const detail = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, (counted.find((g) => g.bands[k] === c.bands[k]) ?? counted[0]).detail[k]])) as ScoreDetail;
+  return { bands: c.bands, overall: c.overall, check: { marks, agreed: c.agreed, review: c.review, ...(useThird ? { third: true } : {}), ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) }, detail };
 }
 
 // ---------------------------------------------------------------------------
@@ -251,7 +266,7 @@ function capTyped(bands: Record<SpeakCriterion, number>, answers: SpokenAnswer[]
 }
 
 /**
- * AI marking only (no budget, no estimate): two examiners score (stage 1), then one writes the coaching
+ * AI marking only (no budget, no estimate): two or three examiners score (stage 1), then one writes the coaching
  * for those fixed bands (stage 2). Null when no examiner can score it.
  */
 export async function aiMarkSpeaking(mode: SpeakMode, setId: string, answers: SpokenAnswer[]): Promise<SpeakMark | null> {
@@ -290,7 +305,7 @@ Write the feedback now, following every rule. Reply with the JSON object only.`;
   }
   if (!feedback) {
     feedback = {
-      summary: "Your bands come from two AI examiners. The detailed coaching notes could not be written just now; the reasons for each band are below.",
+      summary: "Your bands come from independent AI examiners. The detailed coaching notes could not be written just now; the reasons for each band are below.",
       criteria: Object.fromEntries(SPEAK_CRITERIA.map((c) => [c, { band: sc.bands[c], strengths: [], weaknesses: [], next_step: sc.detail[c].why_not_higher, evidence: sc.detail[c].evidence.slice(0, 3), why_band: sc.detail[c].why_band, why_not_higher: sc.bands[c] >= 9 ? "" : sc.detail[c].why_not_higher }])) as unknown as SpeakFeedback["criteria"],
       answers: [],
       corrections: [],

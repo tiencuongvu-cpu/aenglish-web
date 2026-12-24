@@ -18,7 +18,7 @@ import { SPEAKING_SAMPLES } from "./speaking-set";
 import { WRITING_SAMPLES } from "./writing-set";
 
 /** Change this whenever the examiner instructions change: the next deploy then re-checks itself. */
-export const CALIBRATION_VERSION = "2026-12-17-v4d-averaged";
+export const CALIBRATION_VERSION = "2026-12-24-v5-errors-third";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, process.env.CALIBRATION_FAST === "1" ? Math.min(ms, 50) : ms));
 const round = (n: number) => Math.round(n * 2) / 2;
@@ -60,6 +60,8 @@ export type Summary = {
   bias: number;
   within05: number;
   within1: number;
+  /** Share of answers given exactly the intended overall band (added in v5). */
+  exact?: number;
   byCriterion: Record<string, { mae: number; bias: number }>;
   byKind: Record<string, { mae: number; bias: number; n: number }>;
 };
@@ -87,6 +89,7 @@ export function summarise(rows: Row[]): Summary {
     bias: mean(diffs),
     within05: ok.length ? Math.round((diffs.filter((d) => Math.abs(d) <= 0.5).length / ok.length) * 100) : 0,
     within1: ok.length ? Math.round((diffs.filter((d) => Math.abs(d) <= 1).length / ok.length) * 100) : 0,
+    exact: ok.length ? Math.round((diffs.filter((d) => d === 0).length / ok.length) * 100) : 0,
     byCriterion,
     byKind,
   };
@@ -173,9 +176,9 @@ export async function startCalibration(version: string, opts: { resume?: boolean
       const writing: Job[] = resolvedWriting().flatMap((w) => {
         const p = getPrompt(w.promptId);
         if (!p || !w.text) return [];
-        return [{ id: w.id, run: () => withRetry(() => aiScoreEssay(p, w.text, null, { ignorePause: true, wait: true })), row: (v) => ({ kind: "writing", intended: w.intended, given: v?.bands ?? null, intended_overall: taskBand(w.intended as Record<Criterion, number>)!, given_overall: v?.overall ?? null }) }];
+        return [{ id: w.id, run: () => withRetry(() => aiScoreEssay(p, w.text, null, { ignorePause: true, wait: true, collectAll: true })), row: (v) => ({ kind: "writing", intended: w.intended, given: v?.bands ?? null, intended_overall: taskBand(w.intended as Record<Criterion, number>)!, given_overall: v?.overall ?? null }) }];
       });
-      const speaking: Job[] = resolvedSpeaking().map((s) => ({ id: s.id, run: () => withRetry(() => aiScoreSpeaking("part23", s.setId, s.answers, { wait: true })), row: (v) => ({ kind: "speaking", intended: s.intended, given: v?.bands ?? null, intended_overall: speakBand(s.intended as Record<SpeakCriterion, number>)!, given_overall: v?.overall ?? null }) }));
+      const speaking: Job[] = resolvedSpeaking().map((s) => ({ id: s.id, run: () => withRetry(() => aiScoreSpeaking("part23", s.setId, s.answers, { wait: true, collectAll: true })), row: (v) => ({ kind: "speaking", intended: s.intended, given: v?.bands ?? null, intended_overall: speakBand(s.intended as Record<SpeakCriterion, number>)!, given_overall: v?.overall ?? null }) }));
       const jobs: Job[] = [];
       for (let i = 0; i < Math.max(writing.length, speaking.length); i++) {
         if (writing[i]) jobs.push(writing[i]);

@@ -121,7 +121,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
         {(() => {
           const todo: [number, string, string, string][] = [
             [toMark ?? 0, "hand-in waiting for marking", "Mark", "#needs-marking"],
-            [toCheck, "AI mark to check (the two AI examiners disagreed)", "Check", "/teacher/review"],
+            [toCheck, "AI mark to check (the AI examiners disagreed)", "Check", "/teacher/review"],
             [money.overdueBills, "overdue fee bill in your classes", "See fees", "/teacher/fees"],
             [quietTotal, "student quiet for 7 days or more", "See classes", "#classes"],
           ];

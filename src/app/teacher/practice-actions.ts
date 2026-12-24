@@ -99,7 +99,7 @@ export async function savePracticeFeedback(kind: string, id: string, _prev: unkn
   return { ok: `Saved and emailed to ${to}.` };
 }
 
-/** From the review list: the teacher checked an AI mark the two examiners disagreed on and keeps it. */
+/** From the review list: the teacher checked an AI mark the AI examiners disagreed on and keeps it. */
 export async function confirmAiMark(kind: string, id: string) {
   const fd = new FormData();
   fd.set("feedback", "I checked this mark myself and it stands.");

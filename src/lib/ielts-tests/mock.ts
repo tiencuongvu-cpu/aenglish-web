@@ -41,6 +41,12 @@ export const MOCK_TESTS: MockTest[] = [
   { id: "mock-33", title: "Mock Test 33", listening: "listening-34", reading: "reading-34", writing1: "t1-table-04", writing2: "t2-advantages-07", speaking: "mock-p1-pets--p2-protect-environment" },
   { id: "mock-34", title: "Mock Test 34", listening: "listening-35", reading: "reading-35", writing1: "t1-mixed-04", writing2: "t2-problem-07", speaking: "mock-p1-sleep--p2-relax-place" },
   { id: "mock-35", title: "Mock Test 35", listening: "listening-36", reading: "reading-36", writing1: "t1-line-07", writing2: "t2-twopart-05", speaking: "mock-p1-time-management--p2-goal" },
+  // Mock Tests 36–40 use brand-new tests written to the real-exam standard (Listening 37–41, Reading 38–42).
+  { id: "mock-36", title: "Mock Test 36", listening: "listening-37", reading: "reading-38", writing1: "t1-bar-07", writing2: "t2-opinion-10", speaking: "mock-p1-colours--p2-helped-someone" },
+  { id: "mock-37", title: "Mock Test 37", listening: "listening-38", reading: "reading-39", writing1: "t1-pie-07", writing2: "t2-discussion-08", speaking: "mock-p1-plants--p2-skill-to-learn" },
+  { id: "mock-38", title: "Mock Test 38", listening: "listening-39", reading: "reading-40", writing1: "t1-table-05", writing2: "t2-advantages-08", speaking: "mock-p1-handwriting--p2-city-recommend" },
+  { id: "mock-39", title: "Mock Test 39", listening: "listening-40", reading: "reading-41", writing1: "t1-process-05", writing2: "t2-problem-08", speaking: "mock-p1-museums--p2-good-advice" },
+  { id: "mock-40", title: "Mock Test 40", listening: "listening-41", reading: "reading-42", writing1: "t1-map-05", writing2: "t2-twopart-06", speaking: "mock-p1-noise--p2-project-proud" },
 ];
 
 export const getMock = (id: string) => MOCK_TESTS.find((m) => m.id === id);

@@ -17,7 +17,7 @@ export const R27: ReadingTest = {
       "subtitle": "The everyday match has a surprisingly dangerous history.",
       "paragraphs": [
         {
-          "text": "For most of human history, making fire was slow and unreliable. People struck a piece of flint against steel to produce sparks, and caught them on a small pile of dry material known as tinder, which then had to be blown on gently until it burst into flame. A well-practised person might manage this in a minute or two, but in damp weather it could take far longer, and many households preferred to keep a fire burning day and night rather than risk having to start one from nothing. It is no surprise, then, that inventors in the early nineteenth century saw instant fire as a prize worth pursuing."
+          "text": "For most of human history, making fire was slow and unreliable. People struck a piece of flint against steel to produce sparks, and caught them on a small pile of dry material known as tinder, which then had to be blown on gently until it burst into flame. This material had to be kept perfectly dry, usually in a closed tin box, since even a little moisture from the air could make it useless. A well-practised person might manage this in a minute or two, but in damp weather it could take far longer, and many households preferred to keep a fire burning day and night rather than risk having to start one from nothing. It is no surprise, then, that inventors in the early nineteenth century saw instant fire as a prize worth pursuing."
         },
         {
           "text": "The first attempts relied on chemistry rather than friction. In 1805, a Parisian chemist named Jean Chancel produced sticks tipped with a mixture of potassium chlorate, sugar and gum, which burst into flame when dipped into a small bottle of sulphuric acid. They worked, but the acid was dangerous to carry, the bottles often leaked, and the device never became widely popular. A more practical idea came in 1826 from John Walker, a pharmacist in the north of England, who noticed by accident that a stick coated with chemicals caught fire when it was scraped across his hearth. He began selling 'friction lights', which were lit by pulling them through a folded piece of sandpaper. Walker chose not to patent his invention, and others soon copied it, most famously a London manufacturer who sold similar matches under the name 'Lucifers'."
@@ -29,10 +29,10 @@ export const R27: ReadingTest = {
           "text": "The solution had in fact been found decades earlier. In the 1840s, scientists had identified red phosphorus, a form of the element that is far less dangerous, and in 1844 a Swedish chemist, Gustaf Pasch, had the idea of separating the ingredients of the match. Instead of putting everything in the head, he put the phosphorus on a separate striking surface on the side of the box, so that a match would only light when the two came together. The idea was developed commercially by the Lundström brothers, who opened a factory in the Swedish town of Jönköping in the 1850s, and their safety matches soon won prizes at international exhibitions and became a major export."
         },
         {
-          "text": "Despite their advantages, safety matches did not immediately replace the poisonous kind, which were cheaper to make and could be struck anywhere. Governments were slow to act. It was not until 1906 that an international agreement signed in the Swiss city of Berne banned the use of white phosphorus in matches, and several countries took several more years to bring the ban into force. By then, French chemists had also developed a strike-anywhere match using a harmless compound of phosphorus, so consumers who preferred that type no longer had to accept a product that endangered the people who made it."
+          "text": "Despite their advantages, safety matches did not immediately replace the poisonous kind, which were cheaper to make and could be struck anywhere. Governments were slow to act. It was not until 1906 that an international agreement signed in the Swiss city of Berne banned the use of white phosphorus in matches, and several countries took several more years to bring the ban into force. By then, French chemists had also developed a strike-anywhere match using a harmless compound of phosphorus, so consumers who preferred that type no longer had to accept a product that endangered the people who made it. The campaign against white phosphorus is often described by historians as one of the earliest examples of countries working together on a question of workers' health."
         },
         {
-          "text": "Today the basic design of the safety match has hardly changed. The head contains potassium chlorate, which supplies oxygen, together with sulphur and glue, while the striking strip contains red phosphorus and powdered glass to create friction. When the match is struck, the heat converts a tiny amount of red phosphorus into white phosphorus, which ignites and lights the head. Although lighters have replaced matches in many homes, billions of matches are still produced every year, and the small cardboard box with its rough brown side remains one of the most familiar objects in the world."
+          "text": "Today the basic design of the safety match has hardly changed. The head contains potassium chlorate, which supplies oxygen, together with sulphur and glue, while the striking strip contains red phosphorus and powdered glass to create friction. When the match is struck, the heat converts a tiny amount of red phosphorus into white phosphorus, which ignites and lights the head. The wooden stick itself is usually soaked in a chemical solution during manufacture, so that it stops glowing quickly once the flame has been blown out. Although lighters have replaced matches in many homes, billions of matches are still produced every year, and the small cardboard box with its rough brown side remains one of the most familiar objects in the world."
         }
       ],
       "sections": [
@@ -113,18 +113,17 @@ export const R27: ReadingTest = {
           }
         },
         {
-          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "instruction": "Answer the questions below. Choose ONE WORD ONLY from the passage for each answer.",
           "group": {
             "kind": "gap",
             "limit": "ONE WORD ONLY",
-            "title": "From tinder to safety matches",
             "lines": [
-              "_ Before matches, sparks from flint and steel were caught on {8}.",
-              "_ Walker's friction lights were lit by pulling them through folded {9}.",
-              "_ The Lundström brothers' matches won prizes at international {10}.",
-              "_ White phosphorus in matches was banned by an agreement signed in {11} in 1906.",
-              "_ In a safety match head, potassium chlorate supplies {12}.",
-              "_ The striking strip contains red phosphorus and powdered {13}."
+              "In the past, what were sparks from flint and steel caught on? {8}",
+              "What were Walker's friction lights pulled through to light them? {9}",
+              "At what kind of international events did the Lundström brothers' matches win prizes? {10}",
+              "In which city was the 1906 agreement banning white phosphorus in matches signed? {11}",
+              "What does potassium chlorate supply in the head of a safety match? {12}",
+              "Apart from red phosphorus, what powdered substance does the striking strip contain? {13}"
             ],
             "answers": {
               "8": {
@@ -143,9 +142,9 @@ export const R27: ReadingTest = {
                 ],
                 "why": "Walker's friction lights were lit by pulling them through a folded piece of sandpaper.",
                 "quote": "pulling them through a folded piece of sandpaper",
-                "para": "\"folded piece of sandpaper\" = \"folded sandpaper\"",
+                "para": "\"pulled through\" = \"pulling them through a folded piece of\"",
                 "trap": "\"Hearth\" is where Walker first noticed the effect, not how customers lit the matches.",
-                "tip": "Make sure the word fits the grammar: \"through folded ...\" needs an uncountable or plural noun."
+                "tip": "Give only the thing itself: \"folded\" and \"piece of\" are not needed in a one-word answer."
               },
               "10": {
                 "a": [
@@ -153,8 +152,8 @@ export const R27: ReadingTest = {
                 ],
                 "why": "The Lundström brothers' safety matches soon won prizes at international exhibitions.",
                 "quote": "soon won prizes at international exhibitions",
-                "para": "\"won prizes at international\" is copied from the passage",
-                "trap": "\"Export\" follows in the same sentence but does not fit after \"prizes at\".",
+                "para": "\"win prizes\" and \"international\" are copied; \"events\" = \"exhibitions\"",
+                "trap": "\"Export\" follows in the same sentence, but it is not an event where prizes are won.",
                 "tip": "Copy the spelling exactly from the passage, including the plural -s."
               },
               "11": {
@@ -165,8 +164,8 @@ export const R27: ReadingTest = {
                 "why": "The 1906 international agreement banning white phosphorus was signed in the Swiss city of Berne.",
                 "quote": "signed in the Swiss city of Berne",
                 "para": "\"agreement signed in\" is the same in the passage",
-                "trap": "\"Swiss\" is an adjective; the gap needs the city's name.",
-                "tip": "Dates in the notes (1906) help you find the right sentence quickly."
+                "trap": "\"Swiss\" tells you the country; the question asks for the city's name.",
+                "tip": "Dates in the question (1906) help you find the right sentence quickly."
               },
               "12": {
                 "a": [
@@ -184,9 +183,9 @@ export const R27: ReadingTest = {
                 ],
                 "why": "The striking strip contains red phosphorus and powdered glass to create friction.",
                 "quote": "red phosphorus and powdered glass",
-                "para": "\"powdered\" is printed in the notes, so only the noun is needed",
+                "para": "\"Apart from red phosphorus\" = \"red phosphorus and\"; \"powdered substance\" = \"powdered glass\"",
                 "trap": "\"Friction\" is what the glass creates, not what the strip contains.",
-                "tip": "Don't repeat a word already printed before the gap."
+                "tip": "\"Powdered\" is already in the question, so write only the substance."
               }
             }
           }
@@ -199,11 +198,11 @@ export const R27: ReadingTest = {
       "paragraphs": [
         {
           "label": "A",
-          "text": "In many Asian cultures, the lotus flower has long been a symbol of purity. The reason is easy to see: the plant grows in shallow, muddy ponds, yet its broad leaves and pale flowers rise above the water looking perfectly clean, even after heavy rain has splashed mud across everything around them. Poets and religious teachers used the image for centuries to describe a mind that stays untouched by the troubles of the world. What none of them could explain, however, was how a living leaf could stay so spotless without any help."
+          "text": "In many Asian cultures, the lotus flower has long been a symbol of purity. The reason is easy to see: the plant grows in shallow, muddy ponds, yet its broad leaves and pale flowers rise above the water looking perfectly clean, even after heavy rain has splashed mud across everything around them. Poets and religious teachers used the image for centuries to describe a mind that stays untouched by the troubles of the world. What none of them could explain, however, was how a living leaf could stay so spotless without any help. Gardeners and naturalists in other parts of the world had also remarked on how rainwater seemed to run off certain leaves without leaving a trace."
         },
         {
           "label": "B",
-          "text": "The answer came from an unlikely source. In the 1970s, the German botanist Wilhelm Barthlott, working at the University of Bonn, began using a scanning electron microscope to study the surfaces of thousands of plant species. Like most scientists at the time, he assumed that the smoothest surfaces would be the cleanest, since dirt would have nothing to hold on to. To his surprise, he found the opposite. The leaves that were always free of dust and fungus were not smooth at all, but extremely rough when seen under high magnification. It was some years before he fully understood why, and he later gave the phenomenon the name by which it is known today: the lotus effect."
+          "text": "The answer came from an unlikely source. In the 1970s, the German botanist Wilhelm Barthlott, working at the University of Bonn, began using a scanning electron microscope to study the surfaces of thousands of plant species. Like most scientists at the time, he assumed that the smoothest surfaces would be the cleanest, since dirt would have nothing to hold on to. To his surprise, he found the opposite. The leaves that were always free of dust and fungus were not smooth at all, but extremely rough when seen under high magnification. It was some years before he fully understood why, and he later gave the phenomenon the name by which it is known today: the lotus effect. At first, other researchers paid little attention to his findings, which seemed to be of interest only to specialists in the classification of plants."
         },
         {
           "label": "C",
@@ -215,7 +214,7 @@ export const R27: ReadingTest = {
         },
         {
           "label": "E",
-          "text": "The lotus is far from alone in using this trick. Similar surfaces have been found on the leaves of nasturtiums, cabbages and taro, and on the wings of many insects, including butterflies and dragonflies. Biologists believe the feature has evolved independently many times because it brings real advantages. For plants, a clean surface means more light for photosynthesis and fewer spores of fungi and bacteria that might cause disease. It also keeps the leaf's pores clear, so that gases can pass in and out freely. For insects, clean, dry wings stay light enough for flight."
+          "text": "The lotus is far from alone in using this trick. Similar surfaces have been found on the leaves of nasturtiums, cabbages and taro, and on the wings of many insects, including butterflies and dragonflies. Biologists believe the feature has evolved independently many times because it brings real advantages. For plants, a clean surface means more light for photosynthesis and fewer spores of fungi and bacteria that might cause disease. It also keeps the leaf's pores clear, so that gases can pass in and out freely. For insects, clean, dry wings stay light enough for flight. Some desert beetles even combine water-repelling and water-attracting patches on their backs, a pattern that helps them to collect drinking water from morning fog."
         },
         {
           "label": "F",
@@ -431,7 +430,7 @@ export const R27: ReadingTest = {
           "text": "Visit a playground built forty years ago and you might find a steel climbing frame several metres high, standing on hard concrete. Visit one built today and you are more likely to find low, brightly coloured equipment surrounded by soft rubber surfacing. Modern playgrounds are undoubtedly safer, and nobody would wish to return to the days when a fall from the top of a slide could cause a serious head injury. Yet a growing number of researchers argue that in removing almost every element of danger, we may have taken away something children need."
         },
         {
-          "text": "Their concern is not simply about playgrounds. Over the same period, the freedom children have to play outdoors without adults has shrunk dramatically. Surveys in several countries suggest that the distance children are allowed to roam from home has fallen by as much as ninety per cent in three generations. Where grandparents remember climbing trees and building dens in woods far from home, many of today's children rarely play outside without an adult close by. Parents' concern for their children's safety is natural and understandable; the question is whether the balance has tipped too far."
+          "text": "Their concern is not simply about playgrounds. Over the same period, the freedom children have to play outdoors without adults has shrunk dramatically. Surveys in several countries suggest that the distance children are allowed to roam from home has fallen by as much as ninety per cent in three generations. Where grandparents remember climbing trees and building dens in woods far from home, many of today's children rarely play outside without an adult close by. Parents' concern for their children's safety is natural and understandable; the question is whether the balance has tipped too far. Busier roads, longer working hours and the growing attraction of screens indoors have all been suggested as reasons for the change."
         },
         {
           "text": "Much of the research in this area has focused on what is called risky play: thrilling and exciting play that involves a real possibility of physical injury. The Norwegian researcher Dr Ingrid Solberg, who spent several years observing children in kindergartens, identified six main categories: play at great heights, play at high speed, play with dangerous tools, play near dangerous elements such as water or fire, rough-and-tumble play, and play in which children can wander off and get lost. What struck her most was how carefully children managed these risks themselves. A child climbing a tree would test each branch before trusting it, and would stop when they felt they had gone high enough. In her view, children who regularly take part in risky play become noticeably better at judging danger."
@@ -443,7 +442,7 @@ export const R27: ReadingTest = {
           "text": "Why, then, have playgrounds become so cautious? Dr Helen Marsh, who studies the law relating to public spaces, points out that the main pressure has often come not from parents but from the fear of legal action. Local councils and schools, worried about being sued if a child was injured, removed tall equipment and introduced strict rules. Marsh has also examined accident records from a city park where the old equipment was replaced with more challenging structures, including high climbing nets and a rope swing over a stream. Contrary to the expectations of the council, the rate of injuries did not rise. If anything, children seemed to take more care when the risks were obvious."
         },
         {
-          "text": "Some schools have gone further still. In New Zealand and the United Kingdom, a number of primary schools have scrapped rules against climbing trees and playing rough games, and have filled their playgrounds with 'loose parts': old tyres, planks, crates and lengths of rope that children can use to build whatever they like. Teachers at these schools report that children are busier and more creative, and, perhaps surprisingly, that there are fewer problems with bullying, since children are too occupied to look for trouble. The cost of such equipment is also very low, which makes the approach attractive to schools with limited budgets."
+          "text": "Some schools have gone further still. In New Zealand and the United Kingdom, a number of primary schools have scrapped rules against climbing trees and playing rough games, and have filled their playgrounds with 'loose parts': old tyres, planks, crates and lengths of rope that children can use to build whatever they like. Teachers at these schools report that children are busier and more creative, and, perhaps surprisingly, that there are fewer problems with bullying, since children are too occupied to look for trouble. The cost of such equipment is also very low, which makes the approach attractive to schools with limited budgets. Some teachers admit that they found the change difficult at first, and that it took time to resist the urge to step in whenever a child climbed onto a pile of crates."
         },
         {
           "text": "None of this means that children should be left without any supervision at all, or that every risk is worth taking. A toddler near a busy road is in danger, not engaged in healthy play. The distinction researchers draw is between hazards that children cannot see or judge, which adults should remove, and risks that children can see and choose to take, which may be valuable. A broken rung on a ladder is a hazard; a tall tree is a challenge. What is needed, in my view, is not a return to concrete and steel, but a better balance between protecting children and allowing them the challenges through which they learn and grow."

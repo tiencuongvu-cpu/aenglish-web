@@ -5,6 +5,8 @@ import { notFound, redirect } from "next/navigation";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import QuickCheck from "@/components/ielts/QuickCheck";
+import { Diagram } from "@/components/tests/PlanMap";
+import { practiceAnchor } from "@/lib/ielts-tests/practice";
 import { LEARN, LEARN_SKILLS, SKILL_NAME, getLesson, isSkill } from "@/lib/ielts-learn";
 
 type P = { params: Promise<{ skill: string; slug: string }> };
@@ -27,6 +29,9 @@ export default async function LessonPage({ params }: P) {
   const list = LEARN[l.skill];
   const i = list.findIndex((x) => x.slug === l.slug);
   const next = list[i + 1];
+  // A practice link to one question type goes to the closest type the bank has questions of.
+  const pt = l.practice.href.match(/^\/ielts\/practice#(reading|listening)-([a-z]+)$/);
+  const practiceHref = pt && !/^part\d$/.test(pt[2]) ? practiceAnchor(pt[1] as "reading" | "listening", pt[2]) : l.practice.href;
 
   return (
     <>
@@ -52,6 +57,7 @@ export default async function LessonPage({ params }: P) {
 
           <section className="card p-5">
             <h2 className="font-display text-xl font-extrabold">Worked example</h2>
+            {l.diagram && <div className="mt-3"><Diagram plan={l.diagram} id={`learn-${l.slug}`} /></div>}
             <p className="mt-3 rounded-xl bg-paper-2 p-3 text-sm whitespace-pre-line">{l.example.task}</p>
             <p className="mt-3 text-sm font-bold text-mute uppercase">How to think</p>
             <ul className="mt-1 list-disc space-y-1 pl-5">
@@ -84,7 +90,7 @@ export default async function LessonPage({ params }: P) {
 
           <section className="card-pop flex flex-wrap items-center gap-3 p-5">
             <p className="flex-1 font-extrabold">Ready? Use the method on real questions.</p>
-            <Link href={l.practice.href} className="btn btn-accent">{l.practice.label}</Link>
+            <Link href={practiceHref} className="btn btn-accent">{l.practice.label}</Link>
           </section>
 
           {l.book && (

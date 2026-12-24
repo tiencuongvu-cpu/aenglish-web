@@ -16,9 +16,46 @@ export const TYPE_LABEL: Record<string, string> = {
   map: "Map and plan labelling",
   headings: "Matching headings",
   gap: "Completion",
+  short: "Short answer",
+  diagram: "Diagram labelling",
+  flow: "Flow-chart completion",
+  table: "Table completion",
 };
 
-type Key = { n: number; type: string; accept: string[]; shown: string; why: string; quote?: string; para?: string; trap?: string; tip?: string; where: number; set?: string; setAnswers?: string[]; limit?: string };
+/**
+ * The real IELTS name of one completion question, from how its line is written: a group with a
+ * diagram is diagram labelling, "> " lines are a flow chart, "| " rows a table, and a line that asks a
+ * question ending in "?" before the gap is a short-answer question. Anything else stays "gap"
+ * (note, form, summary or sentence completion), the key older saved results use too.
+ */
+export function gapTypeOf(g: Extract<QGroup, { kind: "gap" }>, n: number): string {
+  if (g.diagram) return "diagram";
+  const line = g.lines.find((l) => l.includes(`{${n}}`));
+  if (!line) return "gap";
+  if (line.startsWith("|")) return "table";
+  if (line.startsWith("> ")) return "flow";
+  // A currency sign printed before the box ("How much is a ticket? £{4}") still makes it a short-answer question.
+  const before = line.slice(0, line.indexOf(`{${n}}`)).trim().replace(/\s*[£$€]$/, "");
+  if (before.endsWith("?")) return "short";
+  return "gap";
+}
+
+/** The question type used in reports and practice for each question of a group. */
+export function questionTypesOf(g: QGroup): { n: number; type: string }[] {
+  switch (g.kind) {
+    case "gap":
+      return numbersOf(g).map((n) => ({ n, type: gapTypeOf(g, n) }));
+    case "match":
+      return g.items.map((i) => ({ n: i.n, type: g.plan ? "map" : "match" }));
+    case "multi":
+      return g.ns.map((n) => ({ n, type: "multi" }));
+    default:
+      return g.items.map((i) => ({ n: i.n, type: g.kind }));
+  }
+}
+
+/** `type` decides how an answer is marked; `qtype` is the question type shown in reports (it differs only for completion). */
+type Key = { n: number; type: string; qtype?: string; accept: string[]; shown: string; why: string; quote?: string; para?: string; trap?: string; tip?: string; where: number; set?: string; setAnswers?: string[]; limit?: string };
 
 export function numbersOf(g: QGroup): number[] {
   switch (g.kind) {
@@ -58,7 +95,7 @@ export function keyOf(t: Test): Key[] {
         g.ns.forEach((n) => out.push({ n, type: "multi", accept: g.answer, shown: g.answer.join(", "), why: g.why, quote: g.quote, para: g.para, trap: g.trap, tip: g.tip, where, set: g.ns.join("-"), setAnswers: g.answer }));
         break;
       case "gap":
-        for (const [n, a] of Object.entries(g.answers) as [string, GapAnswer][]) out.push({ n: Number(n), type: "gap", accept: a.a, shown: a.a[0], why: a.why, quote: a.quote, para: a.para, trap: a.trap, tip: a.tip, where, limit: g.limit });
+        for (const [n, a] of Object.entries(g.answers) as [string, GapAnswer][]) out.push({ n: Number(n), type: "gap", qtype: gapTypeOf(g, Number(n)), accept: a.a, shown: a.a[0], why: a.why, quote: a.quote, para: a.para, trap: a.trap, tip: a.tip, where, limit: g.limit });
         break;
     }
   }
@@ -88,7 +125,7 @@ export function publicTest<T extends Test>(t: T): T {
         group = { kind: "headings", options: g.options, items: g.items.map((i) => ({ n: i.n, text: i.text, answer: "", why: "" })) };
         break;
       case "gap":
-        group = { kind: "gap", limit: g.limit, title: g.title, lines: g.lines, answers: Object.fromEntries(Object.keys(g.answers).map((n) => [n, { a: [], why: "" }])) };
+        group = { kind: "gap", limit: g.limit, title: g.title, lines: g.lines, diagram: g.diagram, answers: Object.fromEntries(Object.keys(g.answers).map((n) => [n, { a: [], why: "" }])) };
         break;
     }
     return { ...s, group };
@@ -116,7 +153,7 @@ export function markTest(t: Test, answers: Answers): { score: number; total: num
       if (correct) seen.add(letter);
       used.set(k.set!, seen);
     } else correct = raw.toLowerCase() === k.accept[0].toLowerCase();
-    return { n: k.n, type: k.type, given: raw, correct, answer: k.shown, why: k.why, quote: k.quote, para: k.para, trap: k.trap, tip: k.tip, where: k.where };
+    return { n: k.n, type: k.qtype ?? k.type, given: raw, correct, answer: k.shown, why: k.why, quote: k.quote, para: k.para, trap: k.trap, tip: k.tip, where: k.where };
   });
   const score = questions.filter((q) => q.correct).length;
   const byType: Record<string, { right: number; total: number }> = {};

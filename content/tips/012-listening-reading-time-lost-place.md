@@ -9,14 +9,14 @@ courses: I5, I7, B1, B2
 ---
 ## Why it matters
 
-Before each part of the Listening test, the recording gives you time to look at the questions. It is short, often about 30 seconds. Strong listeners use this time to predict; weaker listeners read slowly and start the recording already behind.
+Before each part of the Listening test, the recording gives you time to look at the questions. It is short: about 30 seconds, and 45 seconds before Part 4. Strong listeners use this time to predict; weaker listeners read slowly and start the recording already behind.
 
 The second skill is recovery. Everyone misses an answer sometimes. The students who score well do not stop to worry. They let it go and catch the next one.
 
 ## How to do it
 
 - Step 1: When the voice says "You now have some time to look at questions…", read only those questions, not the whole page.
-- Step 2: For each gap, underline one or two key words and write a quick prediction: "number", "place", "noun -s".
+- Step 2: For each gap, underline one or two key words (on screen, highlight them) and write a quick prediction: "number", "place", "noun -s".
 - Step 3: For multiple choice, underline the difference between the options, not every word.
 - Step 4: While you listen, look one question ahead. Watch question 5 and keep an eye on question 6.
 - Step 5: If the speaker has clearly moved past a question, leave it blank for now and focus on the next one. You can make a guess at the end.

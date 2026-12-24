@@ -18,7 +18,7 @@ Everything here follows the official Academic IELTS format, and the Aenglish moc
 - Step 1: Know the shape. There are 4 parts and 40 questions, 10 in each part. The test takes about 30 minutes, and you hear each recording once only.
 - Step 2: Know the parts. Part 1 is a conversation between two people in an everyday situation (booking, enquiring). Part 2 is one person talking about an everyday topic (a tour, a local service). Part 3 is a conversation between up to four people in an education or training setting (students and a tutor). Part 4 is a talk or lecture on an academic subject by one speaker.
 - Step 3: Know the time to check. On paper you get 10 minutes at the end to copy your answers onto the answer sheet. On computer you type answers as you go and get 2 minutes at the end to check them. Spelling counts in both.
-- Step 4: Use the reading time before each section. You will hear "You now have some time to look at questions…". Use every second to predict answers.
+- Step 4: Use the reading time before each section. You will hear "You now have some time to look at questions…": about 30 seconds, or 45 seconds before Part 4, which has no break in the middle. Use every second to predict answers. After each part you also get half a minute to check your answers.
 - Step 5: Know the scoring. Each correct answer is one mark. As a guide, 30 out of 40 is about Band 7, 23 is about Band 6 and 35 is about Band 8. The exact table can change a little from test to test.
 - Step 6: Train each part separately, then do full tests. On Aenglish, use the practice tests by part first, then the full mock tests with the real timer.
 

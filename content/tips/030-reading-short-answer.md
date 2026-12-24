@@ -15,7 +15,7 @@ Short-answer questions ask "What…?", "Which…?", "When…?" or "How many…?"
 
 - Step 1: Read the word limit: "NO MORE THAN THREE WORDS AND/OR A NUMBER".
 - Step 2: Look at the question word. "When" needs a time, "Where" a place, "Who" a person or group, "How many" a number, "What" a thing.
-- Step 3: Underline the key words in the question and scan for them or their paraphrases.
+- Step 3: Underline the key words in the question (on screen, highlight them) and scan for them or their paraphrases.
 - Step 4: Copy the shortest answer that fully answers the question.
 - Step 5: Do not repeat words from the question in your answer. Do not add explanation.
 

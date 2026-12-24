@@ -39,7 +39,7 @@ You hear: "Now, the coastal path is quite rough in places, and the rocks can be 
 
 - Writing every word you heard: "strong walking boots" when the limit is two words.
 - Changing the word you heard into another form, for example "slip" instead of "slippery".
-- Forgetting plural -s: "boot" makes the sentence ungrammatical and is likely to be marked wrong.
+- Forgetting plural -s: "boot" makes the sentence ungrammatical and is marked wrong.
 - Writing a number in words and spelling it wrongly ("fourty"). Use figures.
 
 > Count your words before you move on. If it is over the limit, cut the adjective first and keep the noun.

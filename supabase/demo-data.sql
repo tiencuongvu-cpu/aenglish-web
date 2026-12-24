@@ -114,7 +114,7 @@ begin
   -- 4. Assignments
   insert into public.assignments (id, class_id, title, instructions, skill, max_score, due_at, created_at) values
     ('da000000-0000-4000-8000-000000000001', 'dc000000-0000-4000-8000-000000000001', 'Reading – Teaching the Teachers', 'Read the article and answer 10 True / False / Not Given questions.', 'reading', 10, now() - interval '216 hours', now() - interval '384 hours'),
-    ('da000000-0000-4000-8000-000000000002', 'dc000000-0000-4000-8000-000000000001', 'Listening – Section 2: A school tour', 'Listen and complete 10 gaps. Write no more than two words in each gap.', 'listening', 10, now() - interval '144 hours', now() - interval '288 hours'),
+    ('da000000-0000-4000-8000-000000000002', 'dc000000-0000-4000-8000-000000000001', 'Listening – Part 2: A school tour', 'Listen and complete 10 gaps. Write no more than two words in each gap.', 'listening', 10, now() - interval '144 hours', now() - interval '288 hours'),
     ('da000000-0000-4000-8000-000000000003', 'dc000000-0000-4000-8000-000000000001', 'Writing Task 2 – Online learning', 'Some people think online learning is as effective as classroom learning. To what extent do you agree or disagree?
 
 Write at least 250 words.', 'writing', 9, now() - interval '48 hours', now() - interval '192 hours'),

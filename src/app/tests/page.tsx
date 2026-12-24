@@ -49,7 +49,7 @@ export default async function TestsHub() {
         <section id="listening" className="container-x scroll-mt-24 py-10">
           <p className="eyebrow">Listening · 4 parts · 40 questions</p>
           <h2 className="h2 mt-1">Listening tests</h2>
-          <p className="mt-1 max-w-2xl text-ink-2">Voices from the UK and the US, a phone call, a talk, a discussion and a lecture, with reading time before each set of questions, as in the real test.</p>
+          <p className="mt-1 max-w-2xl text-ink-2">Voices from the UK and the US, a phone call, a talk, a discussion and a lecture. You hear each part once, with time to read the questions first and half a minute to check after each part, as in the real test.</p>
           <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {readyListening().map((t) => (
               <Link key={t.id} href={`/tests/listening/${t.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">
@@ -65,7 +65,7 @@ export default async function TestsHub() {
         <section id="reading" className="container-x scroll-mt-24 pb-12">
           <p className="eyebrow">Academic Reading · 3 passages · 60 minutes</p>
           <h2 className="h2 mt-1">Reading tests</h2>
-          <p className="mt-1 max-w-2xl text-ink-2">Three long passages from science, society and ideas, with True/False/Not Given, matching headings, summaries and more. The clock stops at 60 minutes.</p>
+          <p className="mt-1 max-w-2xl text-ink-2">Three long passages (about 2,400 words in all) from science, society and ideas, with True/False/Not Given, matching headings, summaries, diagram labels, short answers and more. The clock stops at 60 minutes, with no extra time to copy answers.</p>
           <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {READING_TESTS.map((t) => (
               <Link key={t.id} href={`/tests/reading/${t.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">

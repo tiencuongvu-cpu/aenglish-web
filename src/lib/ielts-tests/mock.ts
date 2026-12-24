@@ -25,13 +25,57 @@ export const MOCK_TESTS: MockTest[] = [
   { id: "mock-18", title: "Mock Test 18", listening: "listening-18", reading: "reading-18", writing1: "t1-line-04", writing2: "t2-advantages-04", speaking: "mock-p1-school-days--p2-learned-outside-school" },
   { id: "mock-19", title: "Mock Test 19", listening: "listening-19", reading: "reading-19", writing1: "t1-bar-04", writing2: "t2-problem-04", speaking: "mock-p1-films-tv--p2-film" },
   { id: "mock-20", title: "Mock Test 20", listening: "listening-20", reading: "reading-20", writing1: "t1-pie-04", writing2: "t2-opinion-06", speaking: "mock-p1-neighbours--p2-neighbourhood-change" },
+  // Mock Tests 21–35 use the remaining tests. Listening 22 and Reading 26 stay out (the IELTS level check uses them), and so does Reading 22 (same topic as Reading 5, in Mock Test 5).
+  { id: "mock-21", title: "Mock Test 21", listening: "listening-21", reading: "reading-21", writing1: "t1-line-05", writing2: "t2-opinion-07", speaking: "mock-p1-art--p2-building" },
+  { id: "mock-22", title: "Mock Test 22", listening: "listening-23", reading: "reading-37", writing1: "t1-bar-05", writing2: "t2-discussion-05", speaking: "mock-p1-birthdays--p2-celebration" },
+  { id: "mock-23", title: "Mock Test 23", listening: "listening-24", reading: "reading-23", writing1: "t1-pie-05", writing2: "t2-advantages-05", speaking: "mock-p1-bicycles--p2-outdoor-first" },
+  { id: "mock-24", title: "Mock Test 24", listening: "listening-25", reading: "reading-24", writing1: "t1-process-03", writing2: "t2-problem-05", speaking: "mock-p1-childhood--p2-childhood-toy" },
+  { id: "mock-25", title: "Mock Test 25", listening: "listening-26", reading: "reading-25", writing1: "t1-map-03", writing2: "t2-twopart-03", speaking: "mock-p1-clothes--p2-important-object" },
+  { id: "mock-26", title: "Mock Test 26", listening: "listening-27", reading: "reading-27", writing1: "t1-table-03", writing2: "t2-opinion-08", speaking: "mock-p1-coffee-tea--p2-favourite-cafe" },
+  { id: "mock-27", title: "Mock Test 27", listening: "listening-28", reading: "reading-28", writing1: "t1-mixed-03", writing2: "t2-discussion-06", speaking: "mock-p1-computers--p2-online-course" },
+  { id: "mock-28", title: "Mock Test 28", listening: "listening-29", reading: "reading-29", writing1: "t1-line-06", writing2: "t2-advantages-06", speaking: "mock-p1-festivals--p2-good-news" },
+  { id: "mock-29", title: "Mock Test 29", listening: "listening-30", reading: "reading-30", writing1: "t1-bar-06", writing2: "t2-problem-06", speaking: "mock-p1-games--p2-hobby" },
+  { id: "mock-30", title: "Mock Test 30", listening: "listening-31", reading: "reading-31", writing1: "t1-pie-06", writing2: "t2-twopart-04", speaking: "mock-p1-gifts--p2-gift" },
+  { id: "mock-31", title: "Mock Test 31", listening: "listening-32", reading: "reading-32", writing1: "t1-process-04", writing2: "t2-opinion-09", speaking: "mock-p1-history--p2-older-person" },
+  { id: "mock-32", title: "Mock Test 32", listening: "listening-33", reading: "reading-33", writing1: "t1-map-04", writing2: "t2-discussion-07", speaking: "mock-p1-internet--p2-news-story" },
+  { id: "mock-33", title: "Mock Test 33", listening: "listening-34", reading: "reading-34", writing1: "t1-table-04", writing2: "t2-advantages-07", speaking: "mock-p1-pets--p2-protect-environment" },
+  { id: "mock-34", title: "Mock Test 34", listening: "listening-35", reading: "reading-35", writing1: "t1-mixed-04", writing2: "t2-problem-07", speaking: "mock-p1-sleep--p2-relax-place" },
+  { id: "mock-35", title: "Mock Test 35", listening: "listening-36", reading: "reading-36", writing1: "t1-line-07", writing2: "t2-twopart-05", speaking: "mock-p1-time-management--p2-goal" },
+  // Mock Tests 36–40 use brand-new tests written to the real-exam standard (Listening 37–41, Reading 38–42).
+  { id: "mock-36", title: "Mock Test 36", listening: "listening-37", reading: "reading-38", writing1: "t1-bar-07", writing2: "t2-opinion-10", speaking: "mock-p1-colours--p2-helped-someone" },
+  { id: "mock-37", title: "Mock Test 37", listening: "listening-38", reading: "reading-39", writing1: "t1-pie-07", writing2: "t2-discussion-08", speaking: "mock-p1-plants--p2-skill-to-learn" },
+  { id: "mock-38", title: "Mock Test 38", listening: "listening-39", reading: "reading-40", writing1: "t1-table-05", writing2: "t2-advantages-08", speaking: "mock-p1-handwriting--p2-city-recommend" },
+  { id: "mock-39", title: "Mock Test 39", listening: "listening-40", reading: "reading-41", writing1: "t1-process-05", writing2: "t2-problem-08", speaking: "mock-p1-museums--p2-good-advice" },
+  { id: "mock-40", title: "Mock Test 40", listening: "listening-41", reading: "reading-42", writing1: "t1-map-05", writing2: "t2-twopart-06", speaking: "mock-p1-noise--p2-project-proud" },
+  // Mock Tests 41–45: brand-new tests (Listening 42–46, Reading 43–47).
+  { id: "mock-41", title: "Mock Test 41", listening: "listening-42", reading: "reading-43", writing1: "t1-line-08", writing2: "t2-opinion-11", speaking: "mock-p1-names--p2-sport" },
+  { id: "mock-42", title: "Mock Test 42", listening: "listening-43", reading: "reading-44", writing1: "t1-bar-08", writing2: "t2-discussion-09", speaking: "mock-p1-maps--p2-interesting-stranger" },
+  { id: "mock-43", title: "Mock Test 43", listening: "listening-44", reading: "reading-45", writing1: "t1-pie-08", writing2: "t2-advantages-09", speaking: "mock-p1-beach--p2-difficult-decision" },
+  { id: "mock-44", title: "Mock Test 44", listening: "listening-45", reading: "reading-46", writing1: "t1-table-06", writing2: "t2-problem-09", speaking: "mock-p1-sky--p2-meaningful-song" },
+  { id: "mock-45", title: "Mock Test 45", listening: "listening-46", reading: "reading-47", writing1: "t1-mixed-05", writing2: "t2-twopart-07", speaking: "mock-p1-advertising--p2-important-rule" },
+
+  { id: "mock-46", title: "Mock Test 46", listening: "listening-47", reading: "reading-48", writing1: "t1-line-09", writing2: "t2-opinion-12", speaking: "mock-p1-daily-routine--p2-job" },
+  { id: "mock-47", title: "Mock Test 47", listening: "listening-48", reading: "reading-49", writing1: "t1-bar-09", writing2: "t2-discussion-10", speaking: "mock-p1-weekends--p2-family-member" },
+  { id: "mock-48", title: "Mock Test 48", listening: "listening-49", reading: "reading-50", writing1: "t1-pie-09", writing2: "t2-advantages-10", speaking: "mock-p1-social-media--p2-late" },
+  { id: "mock-49", title: "Mock Test 49", listening: "listening-50", reading: "reading-51", writing1: "t1-table-07", writing2: "t2-problem-10", speaking: "mock-p1-celebrities--p2-lost-something" },
+  { id: "mock-50", title: "Mock Test 50", listening: "listening-51", reading: "reading-52", writing1: "t1-process-06", writing2: "t2-twopart-08", speaking: "mock-p1-home--p2-changed-mind" },
+  { id: "mock-51", title: "Mock Test 51", listening: "listening-52", reading: "reading-53", writing1: "t1-map-06", writing2: "t2-opinion-13", speaking: "mock-p1-rain--p2-long-wait" },
+  { id: "mock-52", title: "Mock Test 52", listening: "listening-53", reading: "reading-54", writing1: "t1-mixed-06", writing2: "t2-discussion-11", speaking: "mock-p1-libraries--p2-invention" },
+  { id: "mock-53", title: "Mock Test 53", listening: "listening-54", reading: "reading-55", writing1: "t1-line-10", writing2: "t2-advantages-11", speaking: "mock-p1-science--p2-language-speaker" },
+  { id: "mock-54", title: "Mock Test 54", listening: "listening-55", reading: "reading-56", writing1: "t1-bar-10", writing2: "t2-problem-11", speaking: "mock-p1-snacks--p2-street-market" },
+  { id: "mock-55", title: "Mock Test 55", listening: "listening-56", reading: "reading-57", writing1: "t1-process-07", writing2: "t2-twopart-09", speaking: "mock-p1-patience--p2-taught-someone" },
+  { id: "mock-56", title: "Mock Test 56", listening: "listening-57", reading: "reading-58", writing1: "t1-pie-10", writing2: "t2-opinion-14", speaking: "mock-p1-swimming--p2-artwork" },
+  { id: "mock-57", title: "Mock Test 57", listening: "listening-58", reading: "reading-59", writing1: "t1-table-08", writing2: "t2-discussion-12", speaking: "mock-p1-concentration--p2-advert" },
+  { id: "mock-58", title: "Mock Test 58", listening: "listening-59", reading: "reading-60", writing1: "t1-map-07", writing2: "t2-advantages-12", speaking: "mock-p1-hats--p2-saved-for" },
+  { id: "mock-59", title: "Mock Test 59", listening: "listening-60", reading: "reading-61", writing1: "t1-mixed-07", writing2: "t2-problem-12", speaking: "mock-p1-rivers-lakes--p2-public-facility" },
+  { id: "mock-60", title: "Mock Test 60", listening: "listening-61", reading: "reading-62", writing1: "t1-line-11", writing2: "t2-twopart-10", speaking: "mock-p1-robots--p2-creative-person" },
 ];
 
 export const getMock = (id: string) => MOCK_TESTS.find((m) => m.id === id);
 export const isMockId = (id: unknown): id is string => typeof id === "string" && MOCK_TESTS.some((m) => m.id === id);
 
 export const STEP_INFO: Record<MockStep, { label: string; time: string; what: string }> = {
-  listening: { label: "Listening", time: "about 32 minutes", what: "One recording with all four parts, 40 questions, then 2 minutes to check. You hear it once and the clock runs like the real test." },
+  listening: { label: "Listening", time: "about 25 minutes", what: "One recording with all four parts and 40 questions, with time to read the questions before each part, then 2 minutes to check. You hear it once and the clock runs like the real test." },
   reading: { label: "Reading", time: "60 minutes", what: "Three Academic passages on one page, 40 questions. The test ends when the 60 minutes run out." },
   writing1: { label: "Writing Task 1", time: "20 minutes", what: "Describe the chart or diagram in at least 150 words." },
   writing2: { label: "Writing Task 2", time: "40 minutes", what: "An essay of at least 250 words. Task 2 counts twice as much as Task 1." },

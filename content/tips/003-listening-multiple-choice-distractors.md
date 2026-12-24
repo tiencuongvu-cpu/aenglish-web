@@ -15,7 +15,7 @@ Students who tick the first option they hear often lose half the marks in a set.
 
 ## How to do it
 
-- Step 1: Read the question stem carefully and underline the key idea. "What is the main reason…" is different from "What surprised the speaker…".
+- Step 1: Read the question stem carefully and underline the key idea (on screen, highlight it). "What is the main reason…" is different from "What surprised the speaker…".
 - Step 2: Read the options and notice how they differ. Often they share a topic and differ in one detail: time, person or opinion.
 - Step 3: Expect paraphrase. The correct option will rarely use the same words as the recording.
 - Step 4: Listen for signals that an option is rejected: "but", "however", "that's not really the issue", "I thought so at first", "used to".

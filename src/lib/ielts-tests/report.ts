@@ -36,8 +36,8 @@ export const W_LABEL: Record<string, string> = { ta: "Task Response / Achievemen
 export const S_LABEL: Record<string, string> = { fc: "Fluency and Coherence", lr: "Lexical Resource", gra: "Grammatical Range and Accuracy", pr: "Pronunciation" };
 
 /** Book chapter for each question type. */
-const READING_CH: Record<string, number> = { tfng: 7, ynng: 8, headings: 9, match: 10, mcq: 12, multi: 12, gap: 13 };
-const LISTENING_CH: Record<string, number> = { gap: 7, mcq: 8, multi: 8, match: 9, map: 10 };
+const READING_CH: Record<string, number> = { tfng: 7, ynng: 8, headings: 9, match: 10, mcq: 12, multi: 12, gap: 13, table: 13, flow: 13, diagram: 14, short: 14 };
+const LISTENING_CH: Record<string, number> = { gap: 7, table: 7, mcq: 8, multi: 8, match: 9, map: 10, diagram: 10, flow: 11, short: 11 };
 
 export type Step = { text: string; href?: string; link?: string };
 

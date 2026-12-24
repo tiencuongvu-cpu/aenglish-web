@@ -14,7 +14,7 @@ export const LISTENING_LESSONS: Lesson[] = [
       "Use the time before the recording to read every gap and predict the answer type: a number, a date, a name, a plural noun.",
       "Check the word limit, and notice the words just before and after each gap. You will hear a paraphrase of them.",
       "Listen for the answer, not the first number or name you hear: speakers often correct themselves ('no, sorry, Thursday').",
-      "Write quickly in the gap, then check spelling, plurals and the word limit in the transfer time.",
+      "Write quickly in the gap, then check spelling, plurals and the word limit in the half minute at the end of each part (on paper, in the transfer time).",
     ],
     example: {
       task: "Form: Delivery day: ______\nRecording: \"We can deliver on Tuesday… oh, actually, Tuesday is fully booked, so it would have to be Wednesday morning.\"",
@@ -39,12 +39,47 @@ export const LISTENING_LESSONS: Lesson[] = [
   },
   {
     skill: "listening",
+    slug: "short",
+    title: "Short-answer questions",
+    blurb: "Answer direct questions with a few words you hear, within a word limit.",
+    what: "You read questions such as 'What does the guide recommend bringing?' or 'How long is the course?' and answer each one with a few words you hear in the recording. The instructions give a word limit, for example NO MORE THAN TWO WORDS AND/OR A NUMBER. The questions follow the order of the recording, and an answer only scores if it is spelled correctly and keeps to the limit.",
+    steps: [
+      "Read the word limit first. 'AND/OR A NUMBER' means a number is allowed as well as the words, and numbers are safest written as figures.",
+      "Mark the question word in each question (on screen, highlight it; on paper, underline it) and decide the kind of answer: What = a thing, Where = a place, When = a time, How many = a number.",
+      "Note the key words of each question and expect to hear them paraphrased: 'recommend bringing' may be heard as 'you'll really need'.",
+      "Listen for the final answer: speakers often mention two or three possible answers before they settle on one.",
+      "Write only the answer, not a sentence. Then check spelling, plurals and the word limit in the half minute at the end of each part (on paper, in the transfer time).",
+    ],
+    example: {
+      task: "Question: Where will the group meet on Saturday? (NO MORE THAN THREE WORDS)\nRecording: \"Last week we met outside the library, but it's being painted, so on Saturday we'll gather by the main gate instead, at nine sharp.\"",
+      think: [
+        "'Where' asks for a place, so I listen for places: the library and the main gate.",
+        "The library was last week's meeting point and is now being painted: it is the distractor.",
+        "'Instead' gives the new place. 'The main gate' answers the question within the limit; 'at nine' is a time, not a place, so it does not belong in the answer.",
+      ],
+      answer: "(the) main gate",
+    },
+    mistakes: [
+      { mistake: "Writing everything you heard, such as 'by the main gate at nine'.", fix: "Answer only what the question word asks for, and count your words before you move on." },
+      { mistake: "Writing the first place, name or number you hear.", fix: "Wait for the words that settle it: instead, actually, in the end, so we'll." },
+      { mistake: "Putting the answer into your own words.", fix: "Use the exact words from the recording, spelled correctly. A synonym of your own is marked wrong even if it means the same." },
+    ],
+    band9: "Band 7 listeners hear the answer. Band 9 listeners also reject the distractor said just before it and write exactly the words that answer the question, inside the limit, with perfect spelling.",
+    check: [
+      { q: "Question: How long does the course last? (NO MORE THAN TWO WORDS AND/OR A NUMBER) Recording: \"It used to run for ten weeks, but now it's twelve.\"", options: ["10 weeks", "12 weeks", "ten to twelve weeks"], answer: 1, why: "'Used to… but now' gives the length today: 12 weeks, which keeps to the limit." },
+      { q: "The limit is ONE WORD ONLY. Question: What did the speaker forget to bring? You hear: \"I left my reading glasses at home.\" What do you write?", options: ["reading glasses", "glasses", "my glasses"], answer: 1, why: "'Glasses' answers the question in one word. The other two answers are two words each, so they break the limit." },
+    ],
+    book: { href: "/books/listening/11", label: "Listening book, chapter 11" },
+    practice: PT("short"),
+  },
+  {
+    skill: "listening",
     slug: "mcq",
     title: "Multiple choice",
     blurb: "Choose A, B or C, or two or three answers from a list, while you listen.",
     what: "You choose one answer from three options, or two or three answers from a longer list. Speakers often mention every option, so you must listen for which one they finally choose, prefer or agree on.",
     steps: [
-      "Before the part starts, underline the key idea in each question and the difference between the options.",
+      "Before the part starts, mark the key idea in each question and the difference between the options (on screen, highlight them; on paper, underline them).",
       "Expect all the options to be mentioned. Listen for the reason one is right and the others are rejected.",
       "Watch for words that change the answer: but, although, the main reason, in the end, we decided.",
       "If you miss a question, guess and move on at once so you do not miss the next one.",
@@ -110,7 +145,7 @@ export const LISTENING_LESSONS: Lesson[] = [
     steps: [
       "Before you listen, find the starting point (often 'You are here' or the entrance) and the compass if there is one.",
       "Say the direction words to yourself: north, opposite, between, at the far end, just past.",
-      "Follow the speaker with your finger or pencil, moving from the start point.",
+      "Follow the speaker on the map from the start point, with your finger or the mouse pointer on screen, or a pencil on paper.",
       "Write only the letter or word asked for.",
     ],
     example: {
@@ -213,7 +248,7 @@ export const LISTENING_LESSONS: Lesson[] = [
     blurb: "One speaker gives a lecture with no break. Usually note completion.",
     what: "Part 4 is a lecture on an academic topic, with ten questions and no break in the middle. It is usually note or sentence completion, and the vocabulary is the most difficult in the test.",
     steps: [
-      "Use the reading time to see the structure of the notes: the headings tell you the order of the lecture.",
+      "Use the reading time (45 seconds for all ten questions, because there is no break) to see the structure of the notes: the headings tell you the order of the lecture.",
       "Predict each gap's word class and topic.",
       "Answers come in order and can be close together, so keep your eyes one question ahead.",
       "Learn academic word families (economy, economic, economical) and check spelling at the end.",

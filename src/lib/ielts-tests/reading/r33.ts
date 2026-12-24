@@ -18,11 +18,11 @@ export const R33: ReadingTest = {
       "paragraphs": [
         {
           "label": "A",
-          "text": "Few office products are as familiar as the small square of yellow paper that sticks to almost anything and peels off without leaving a mark. Billions are sold every year, and they appear on computer screens, fridges and textbooks all over the world. Yet the sticky note was never planned. It grew out of a failed experiment, a church choir and several years of patient argument inside a large American company."
+          "text": "Few office products are as familiar as the small square of yellow paper that sticks to almost anything and peels off without leaving a mark. Billions are sold every year, and they appear on computer screens, fridges and textbooks all over the world. Students use them to organise their revision, designers arrange them on walls to plan projects, and families leave them on doors as reminders. Yet the sticky note was never planned. It grew out of a failed experiment, a church choir and several years of patient argument inside a large American company."
         },
         {
           "label": "B",
-          "text": "The story begins in 1968 at 3M, a manufacturing company in Minnesota best known at the time for sandpaper and adhesive tape. A chemist called Spencer Silver was trying to develop a very strong glue for use in building aircraft. Instead, he produced something quite different: an adhesive made of tiny round particles that stuck to surfaces only lightly. Because only the tops of the particles touched a surface, the glue held things in place but allowed them to be pulled away easily, and it could be used again and again."
+          "text": "The story begins in 1968 at 3M, a manufacturing company in Minnesota best known at the time for sandpaper and adhesive tape. A chemist called Spencer Silver was trying to develop a very strong glue for use in building aircraft. Instead, he produced something quite different: an adhesive made of tiny round particles that stuck to surfaces only lightly. Because only the tops of the particles touched a surface, the glue held things in place but allowed them to be pulled away easily, and it could be used again and again. At the time, however, the company's researchers were expected to produce adhesives that were stronger than anything already on the market, so Silver's result seemed to be of little value."
         },
         {
           "label": "C",
@@ -30,11 +30,11 @@ export const R33: ReadingTest = {
         },
         {
           "label": "D",
-          "text": "The solution came from another 3M scientist, Art Fry, who sang in his church choir. Fry used small pieces of paper to mark the songs in his hymn book, but they kept falling out whenever he opened it. In 1974 he remembered one of Silver's talks and realised that the problem was the wrong way round: instead of putting the glue on a board, it should be put on the paper itself. He coated a few bookmarks with the adhesive and found that they stayed in place without damaging the pages. Soon he was using them to write notes to colleagues, attaching questions to reports and receiving answers on the same piece of paper."
+          "text": "The solution came from another 3M scientist, Art Fry, who sang in his church choir. Fry used small pieces of paper to mark the songs in his hymn book, but they kept falling out whenever he opened it. Ordinary bookmarks were no better, since they also slipped out as soon as the pages were turned quickly. In 1974 he remembered one of Silver's talks and realised that the problem was the wrong way round: instead of putting the glue on a board, it should be put on the paper itself. He coated a few bookmarks with the adhesive and found that they stayed in place without damaging the pages. Soon he was using them to write notes to colleagues, attaching questions to reports and receiving answers on the same piece of paper."
         },
         {
           "label": "E",
-          "text": "Turning this idea into a product took several more years. The glue had to be applied to just one strip along the back of each note, and Fry had to design and build machines in his own basement to test the process. When 3M first sold the notes in four American cities in 1977, under the name \"Press 'n Peel\", the results were disappointing. Office workers did not understand why they needed them, and few were willing to pay for a product they had never seen. The following year, the company tried a different approach in the city of Boise, Idaho, where it gave away free samples to offices. Once people had tried the notes, the great majority said they would buy them, and in 1980 the product was launched across the United States under a new name."
+          "text": "Turning this idea into a product took several more years. The glue had to be applied to just one strip along the back of each note, and Fry had to design and build machines in his own basement to test the process. When 3M first sold the notes in four American cities in 1977, under the name \"Press 'n Peel\", the results were disappointing. Office workers did not understand why they needed them, and few were willing to pay for a product they had never seen. The following year, the company tried a different approach in the city of Boise, Idaho, where it gave away free samples to offices. Once people had tried the notes, the great majority said they would buy them, and in 1980 the product was launched across the United States under a new name. Within a few years, the notes had become one of the company's most successful office products, and they were soon being sold in many other countries."
         },
         {
           "label": "F",
@@ -237,11 +237,11 @@ export const R33: ReadingTest = {
       "paragraphs": [
         {
           "label": "A",
-          "text": "For a long time, scientists believed that complex problem-solving was limited to humans and perhaps a few of our closest relatives, such as chimpanzees. Birds, with their small heads, were thought to act mainly by instinct. Over the past thirty years, however, research on crows and their relatives, a family of birds known as corvids, has forced scientists to change their view. In a number of tests, these birds have performed as well as great apes, and in some cases better."
+          "text": "For a long time, scientists believed that complex problem-solving was limited to humans and perhaps a few of our closest relatives, such as chimpanzees. Birds, with their small heads, were thought to act mainly by instinct. Over the past thirty years, however, research on crows and their relatives, a family of birds known as corvids, has forced scientists to change their view. In a number of tests, these birds have performed as well as great apes, and in some cases better. The discoveries have also encouraged researchers to look again at the abilities of other animals once dismissed as unintelligent."
         },
         {
           "label": "B",
-          "text": "Much of this research has focused on the New Caledonian crow, which lives on a group of islands in the South Pacific. In the wild, these crows make and use tools to reach insects hidden in holes in dead wood. Some strip leaves and small branches from twigs to leave a hook at one end; others cut strips from the tough, saw-edged leaves of the pandanus tree. Researchers have found that the shapes of these leaf tools differ from one area of the islands to another, and some scientists believe that young crows learn these local designs by watching older birds, a simple form of culture."
+          "text": "Much of this research has focused on the New Caledonian crow, which lives on a group of islands in the South Pacific. In the wild, these crows make and use tools to reach insects hidden in holes in dead wood. The larvae they find in this way are an important part of their diet, providing large amounts of fat and protein. Some strip leaves and small branches from twigs to leave a hook at one end; others cut strips from the tough, saw-edged leaves of the pandanus tree. Researchers have found that the shapes of these leaf tools differ from one area of the islands to another, and some scientists believe that young crows learn these local designs by watching older birds, a simple form of culture."
         },
         {
           "label": "C",
@@ -257,11 +257,11 @@ export const R33: ReadingTest = {
         },
         {
           "label": "F",
-          "text": "Corvids are also remarkable for their social intelligence. In a study in the American city of Seattle, researchers wearing a particular rubber mask caught and released a small number of wild crows. For years afterwards, crows in the area called out loudly and gathered to scold anyone wearing that mask, even birds that had never been caught themselves. This suggests that crows can recognise individual human faces, remember them for a long time and pass information about dangerous people to other members of their group."
+          "text": "Corvids are also remarkable for their social intelligence. In a study in the American city of Seattle, researchers wearing a particular rubber mask caught and released a small number of wild crows. For years afterwards, crows in the area called out loudly and gathered to scold anyone wearing that mask, even birds that had never been caught themselves. This suggests that crows can recognise individual human faces, remember them for a long time and pass information about dangerous people to other members of their group. The birds seemed to learn which faces to avoid partly from the reactions of other crows nearby."
         },
         {
           "label": "G",
-          "text": "How can a bird with a brain the size of a walnut achieve all this? Part of the answer is that size is not everything. Studies have shown that the brains of corvids and parrots contain a very large number of nerve cells packed closely together, especially in the areas linked to complex thinking. In relation to body size, a crow's brain is about as large as that of a chimpanzee. Scientists still debate how far the birds truly understand cause and effect, but few now doubt that the old view of birds as simple creatures was badly mistaken."
+          "text": "How can a bird with a brain the size of a walnut achieve all this? Part of the answer is that size is not everything. Studies have shown that the brains of corvids and parrots contain a very large number of nerve cells packed closely together, especially in the areas linked to complex thinking. Because these cells are so small and so densely arranged, a bird's brain can hold as many of them as the much larger brains of some mammals. In relation to body size, a crow's brain is about as large as that of a chimpanzee. Scientists still debate how far the birds truly understand cause and effect, but few now doubt that the old view of birds as simple creatures was badly mistaken."
         }
       ],
       "sections": [
@@ -382,13 +382,17 @@ export const R33: ReadingTest = {
           }
         },
         {
-          "instruction": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "instruction": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
           "group": {
             "kind": "gap",
             "limit": "NO MORE THAN TWO WORDS",
-            "title": "What crows can do",
             "lines": [
-              "New Caledonian crows use tools to catch insects that hide in holes in {21}. Some of their tools are made from the leaves of the {22} tree, and young birds may learn local designs by {23} older crows. In tests based on an old fable, birds chose objects that were {24}, because these sank and raised the water level. One crow used a short stick to obtain a longer one, an ability known as {25}. In Seattle, crows scolded people who wore a particular {26}."
+              "In what do New Caledonian crows find the holes where insects hide? {21}",
+              "From the leaves of which tree do some crows cut strips for tools? {22} tree",
+              "What may young crows learn the local tool designs by doing? {23}",
+              "In the tests based on Aesop's fable, what kind of objects did the birds learn to choose? {24} objects",
+              "What is using one tool to obtain another called? {25}",
+              "What did the researchers in Seattle wear when they caught crows? {26}"
             ],
             "answers": {
               "21": {
@@ -397,7 +401,7 @@ export const R33: ReadingTest = {
                 ],
                 "why": "Crows reach insects hidden in holes in dead wood.",
                 "quote": "to reach insects hidden in holes in dead wood",
-                "para": "\"hide in holes in\" = \"hidden in holes in\"",
+                "para": "\"the holes where insects hide\" = \"insects hidden in holes in\"",
                 "trap": "\"Twigs\" are what the tools are made from.",
                 "tip": "Two-word answers are allowed here; \"dead wood\" is two words."
               },
@@ -407,7 +411,7 @@ export const R33: ReadingTest = {
                 ],
                 "why": "Some crows cut strips from the leaves of the pandanus tree.",
                 "quote": "the tough, saw-edged leaves of the pandanus tree",
-                "para": "\"leaves of the ... tree\" is the same in the passage",
+                "para": "\"cut strips\" is copied; \"tree\" is printed after the answer box",
                 "trap": "\"Saw-edged\" describes the leaves, not the tree.",
                 "tip": "Unusual names in the passage are often answers; copy the spelling carefully."
               },
@@ -417,9 +421,9 @@ export const R33: ReadingTest = {
                 ],
                 "why": "Young crows may learn local designs by watching older birds.",
                 "quote": "young crows learn these local designs by watching older birds",
-                "para": "\"older crows\" = \"older birds\"",
+                "para": "\"learn the local tool designs by doing\" = \"learn these local designs by watching\"",
                 "trap": "\"Culture\" is the scientists' name for this, not the action.",
-                "tip": "After \"by\", the summary needs an -ing verb."
+                "tip": "\"By doing\" in the question asks for an -ing verb."
               },
               "24": {
                 "a": [
@@ -427,9 +431,9 @@ export const R33: ReadingTest = {
                 ],
                 "why": "Birds learned to choose heavy objects that sank rather than light ones.",
                 "quote": "they quickly learned to choose heavy objects that sank",
-                "para": "\"chose objects that were\" = \"choose heavy objects\"",
+                "para": "\"learn to choose\" = \"learned to choose\"; \"objects\" is printed after the answer box",
                 "trap": "\"Light\" objects floated, so they were not chosen.",
-                "tip": "Read the reason after the gap (sank) to choose between opposites."
+                "tip": "When the text gives opposites (heavy, light), check which one the question is about."
               },
               "25": {
                 "a": [
@@ -437,7 +441,7 @@ export const R33: ReadingTest = {
                 ],
                 "why": "Using one tool to obtain another is known as metatool use.",
                 "quote": "known as metatool use",
-                "para": "\"known as\" is the same in the passage",
+                "para": "\"called\" = \"known as\"; \"using one tool to obtain another\" is copied",
                 "trap": "\"Primates\" are mentioned in the same paragraph, but they are animals, not an ability.",
                 "tip": "\"Known as\" or \"called\" introduces a technical term that is often an answer."
               },
@@ -448,8 +452,8 @@ export const R33: ReadingTest = {
                 ],
                 "why": "Researchers wore a particular rubber mask, and crows later scolded anyone wearing it.",
                 "quote": "researchers wearing a particular rubber mask",
-                "para": "\"a particular\" is the same in the passage",
-                "trap": "\"Faces\" are what crows recognise generally, but the summary is about what people wore.",
+                "para": "\"wear when they caught crows\" = \"wearing a particular rubber mask caught ... wild crows\"",
+                "trap": "\"Faces\" are what crows recognise generally, but the question asks what the researchers wore.",
                 "tip": "If both one and two words make sense, either answer is accepted within the limit."
               }
             }
@@ -462,19 +466,19 @@ export const R33: ReadingTest = {
       "subtitle": "Many countries now teach programming in school. One writer asks whether this is the right choice.",
       "paragraphs": [
         {
-          "text": "In the last fifteen years, many countries have added computer programming to their school curriculum, in some cases for children as young as five. England made coding part of the national curriculum for all primary and secondary pupils in 2014, and governments in Asia, Europe and the Americas have announced similar plans. The arguments in favour sound convincing: computers shape almost every part of modern life, and the jobs of the future, we are told, will belong to those who can control them. Yet I am not persuaded that every child needs to learn to write code, and I believe the question deserves more careful thought than it usually receives."
+          "text": "In the last fifteen years, many countries have added computer programming to their school curriculum, in some cases for children as young as five. England made coding part of the national curriculum for all primary and secondary pupils in 2014, and governments in Asia, Europe and the Americas have announced similar plans. Coding clubs, online courses and competitions for young programmers have also multiplied. The arguments in favour sound convincing: computers shape almost every part of modern life, and the jobs of the future, we are told, will belong to those who can control them. Yet I am not persuaded that every child needs to learn to write code, and I believe the question deserves more careful thought than it usually receives."
         },
         {
-          "text": "The most common argument is economic. Employers in many countries report a shortage of software developers, and salaries in the technology industry are high. It seems sensible, therefore, to prepare as many young people as possible for these jobs. The difficulty is that the technology itself changes very quickly. A programming language taught to a ten-year-old today may be little used by the time that child enters work. Moreover, recent advances in artificial intelligence mean that computers can already write simple programs themselves, and it is far from clear how many routine coding jobs will exist in twenty years. Basing a curriculum on predictions about the job market is always risky, and in this case it may be especially so."
+          "text": "The most common argument is economic. Employers in many countries report a shortage of software developers, and salaries in the technology industry are high. Politicians are understandably keen to see their countries compete in an industry that has created some of the largest companies in the world. It seems sensible, therefore, to prepare as many young people as possible for these jobs. The difficulty is that the technology itself changes very quickly. A programming language taught to a ten-year-old today may be little used by the time that child enters work. Moreover, recent advances in artificial intelligence mean that computers can already write simple programs themselves, and it is far from clear how many routine coding jobs will exist in twenty years. Basing a curriculum on predictions about the job market is always risky, and in this case it may be especially so."
         },
         {
-          "text": "A second argument is that coding teaches a valuable way of thinking. Breaking a large problem into smaller steps, testing a solution and correcting mistakes are skills that are useful well beyond computing. Supporters often use the term \"computational thinking\" for this group of abilities. I have no doubt that these skills matter. But there is limited evidence that learning to code is the best way to develop them, or that skills learned in a programming lesson transfer easily to other subjects. Mathematics, science and even music already ask students to reason step by step, and they have been doing so for a very long time."
+          "text": "A second argument is that coding teaches a valuable way of thinking. Breaking a large problem into smaller steps, testing a solution and correcting mistakes are skills that are useful well beyond computing. Supporters often use the term \"computational thinking\" for this group of abilities. I have no doubt that these skills matter. But there is limited evidence that learning to code is the best way to develop them, or that skills learned in a programming lesson transfer easily to other subjects. Mathematics, science and even music already ask students to reason step by step, and they have been doing so for a very long time. Claims that one subject trains the mind in general have been made before, for example about Latin, and they have rarely stood up well to careful testing."
         },
         {
-          "text": "There is also the practical question of who will teach the subject. In many schools, coding is taught by teachers who have received only a few days of training. Surveys in several countries have found that a large proportion of these teachers lack confidence in the subject, and some admit that their students know more than they do. Good computing teachers are hard to recruit, because people with these skills can usually earn much more in industry. A subject taught badly may do more harm than good, leaving students with the impression that programming is confusing and dull."
+          "text": "There is also the practical question of who will teach the subject. In many schools, coding is taught by teachers who have received only a few days of training. Surveys in several countries have found that a large proportion of these teachers lack confidence in the subject, and some admit that their students know more than they do. Good computing teachers are hard to recruit, because people with these skills can usually earn much more in industry. A subject taught badly may do more harm than good, leaving students with the impression that programming is confusing and dull. Schools also need suitable computers and software, which many cannot afford to replace as often as the subject requires."
         },
         {
-          "text": "None of this means that computing should disappear from schools. On the contrary, I believe every young person should understand how digital technology works and how it affects their lives. They should know how search engines decide what to show them, how their personal data is collected and used, and how to judge whether information they find online can be trusted. These forms of digital understanding are arguably more important for most citizens than the ability to write a program, yet they often receive less time in the timetable."
+          "text": "None of this means that computing should disappear from schools. On the contrary, I believe every young person should understand how digital technology works and how it affects their lives. They should know how search engines decide what to show them, how their personal data is collected and used, and how to judge whether information they find online can be trusted. These forms of digital understanding are arguably more important for most citizens than the ability to write a program, yet they often receive less time in the timetable. Such knowledge is also needed by people who will never work in technology at all, which is to say most of the population."
         },
         {
           "text": "My suggestion, then, is a different balance. All students should learn the basic ideas of computing, including what an algorithm is, through short, practical projects in the early years of secondary school. After that, programming should be offered as a serious option for those who enjoy it and show ability, taught by well-trained specialists with proper equipment. This would allow the most interested students to go much further than they can at present, while freeing time for others to study subjects that suit their own talents."

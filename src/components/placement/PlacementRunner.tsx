@@ -160,7 +160,7 @@ export default function PlacementRunner(props: Props) {
         ) : (
           <ol className="mt-4 list-decimal space-y-2 pl-5">
             <li><b>Grammar and vocabulary</b>: 12 questions from B2 to C2.</li>
-            <li><b>Listening</b>: Parts 2, 3 and 4 of an IELTS test, 30 questions, about 8 minutes of audio. Use headphones.</li>
+            <li><b>Listening</b>: Parts 2, 3 and 4 of an IELTS test, 30 questions, about {props.kind === "ielts" ? Math.max(1, Math.round(props.data.listening.audio.reduce((s, a) => s + a.duration, 0) / 60)) : 15} minutes of audio. Use headphones.</li>
             <li><b>Reading</b>: one Academic passage, 13 questions, {"readingMinutes" in props ? props.readingMinutes : 20} minutes.</li>
           </ol>
         )}

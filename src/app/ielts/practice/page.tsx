@@ -4,6 +4,7 @@ import { membersGate } from "@/components/MembersOnly";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { TYPE_LABEL } from "@/lib/ielts-tests/marking";
+import { lessonSlugFor } from "@/lib/ielts-learn";
 import { listeningSets, practiceHref, readingSets, setsWithType, type PracticeSet } from "@/lib/ielts-tests/practice";
 import { TASK1_TYPES, TASK2_TYPES, TYPE_LABEL as W_TYPE } from "@/lib/writing/types";
 
@@ -12,8 +13,9 @@ export const metadata = {
   description: "Practise Academic IELTS Reading and Listening one question type or one part at a time, with instant marking and an explanation for every answer, plus Writing and Speaking practice by task.",
 };
 
-const R_TYPES = ["tfng", "ynng", "headings", "match", "mcq", "multi", "gap"];
-const L_TYPES = ["gap", "mcq", "multi", "match", "map"];
+// Completion is split into its real IELTS names; a type shows only when the bank has questions of it.
+const R_TYPES = ["tfng", "ynng", "headings", "match", "mcq", "multi", "gap", "table", "flow", "diagram", "short"];
+const L_TYPES = ["gap", "table", "flow", "short", "mcq", "multi", "match", "map", "diagram"];
 const L_PARTS = ["Part 1: a conversation about everyday needs", "Part 2: one speaker on a local or social topic", "Part 3: a discussion about study", "Part 4: an academic lecture"];
 
 function SetList({ sets, type }: { sets: PracticeSet[]; type?: string }) {
@@ -70,7 +72,7 @@ export default async function PracticeHub() {
                 <div key={t} id={`reading-${t}`} className="card scroll-mt-24 p-5">
                   <div className="flex items-baseline justify-between gap-2">
                     <p className="font-display text-xl font-extrabold">{TYPE_LABEL[t]}</p>
-                    <Link href={`/ielts/learn/reading/${t === "multi" ? "mcq" : t}`} className="text-sm font-bold text-brand-600">Learn the method →</Link>
+                    <Link href={`/ielts/learn/reading/${lessonSlugFor("reading", t)}`} className="text-sm font-bold text-brand-600">Learn the method →</Link>
                   </div>
                   <SetList sets={sets} type={t} />
                 </div>
@@ -103,7 +105,7 @@ export default async function PracticeHub() {
                   <div key={t} id={`listening-${t}`} className="card scroll-mt-24 p-5">
                     <div className="flex items-baseline justify-between gap-2">
                       <p className="font-display text-xl font-extrabold">{TYPE_LABEL[t]}</p>
-                      <Link href={`/ielts/learn/listening/${t === "multi" ? "mcq" : t === "map" ? "maps" : t}`} className="text-sm font-bold text-brand-600">Learn the method →</Link>
+                      <Link href={`/ielts/learn/listening/${lessonSlugFor("listening", t)}`} className="text-sm font-bold text-brand-600">Learn the method →</Link>
                     </div>
                     <SetList sets={sets} type={t} />
                   </div>

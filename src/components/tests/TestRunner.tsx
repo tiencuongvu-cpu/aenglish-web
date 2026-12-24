@@ -313,7 +313,8 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
     <div className="space-y-4">
       <div>
         <p className="text-xs font-extrabold tracking-[0.14em] text-brand-600 uppercase">Part {part + off + 1}</p>
-        <p className="mt-1 text-ink-2">{test.parts[part].context}</p>
+        <p className="mt-1 text-ink-2"><MarkableText id={`lc${part}`} text={test.parts[part].context} /></p>
+        <MarkTip where="the questions" />
       </div>
       {audio?.[part] && (
         <div className="rounded-2xl border-2 border-ink bg-paper-2 p-3">
@@ -365,7 +366,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
         </div>
       ) : (
         <p className="rounded-2xl bg-tang-100 p-3 text-sm text-ink-2">
-          Read the questions in the time the recording gives you, then answer while you listen. You hear each part once in the real test. The full script, with the answers highlighted, opens after you finish.
+          Read the questions in the time the recording gives you, then answer while you listen. You hear each part once in the real test, with half a minute to check your answers at the end of each part. The full script, with the answers highlighted, opens after you finish.
         </p>
       )}
     </div>
@@ -413,7 +414,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
     return (
       <div className="min-h-screen bg-paper-2" style={rootStyle}>
       <FlagCtx.Provider value={flagCtx}>
-      <MarksProvider storeKey={draftKey} enabled={reading && !result && !loading}>
+      <MarksProvider storeKey={draftKey} enabled={!result && !loading}>
         <header className="sticky top-0 z-30 border-b-2 border-ink bg-white">
           <div className="container-x flex flex-wrap items-center gap-x-4 gap-y-2 py-2.5">
             <Link href={backHref} className="text-sm font-bold text-mute hover:text-ink">{mock ? "← Mock test" : "← Tests"}</Link>
@@ -480,15 +481,17 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
                 <ul className="list-disc space-y-1 pl-5 text-ink-2">
                   <li>Three passages and 40 questions on one page. Scroll down to move from one passage to the next.</li>
                   <li>You have <b>60 minutes</b>. There is no extra time to copy answers, so type them as you go.</li>
+                  <li>Keep to the word limit in each instruction: an answer with too many words is marked wrong. Copy spelling exactly from the passage.</li>
                   <li>The test ends and is marked when the time runs out.</li>
-                  <li>Tools as in the computer test: select words in a passage to <b>highlight</b> them or add a <b>note</b>, tap a question number to <b>flag it for review</b>, and use <b>AA</b> for bigger text.</li>
+                  <li>Tools as in the computer test: select words in a passage or a question to <b>highlight</b> them or add a <b>note</b>, tap a question number to <b>flag it for review</b>, and use <b>AA</b> for bigger text.</li>
                 </ul>
               ) : (
                 <ul className="list-disc space-y-1 pl-5 text-ink-2">
                   <li>One recording with all four parts ({fmt(audioTotal)}) and 40 questions on one page. It plays straight through, once, and the page moves to each part as it starts.</li>
-                  <li>The recording gives you time to read the questions before each part. Answer while you listen.</li>
+                  <li>The recording gives you time to read the questions before each part (and before each section inside a part), and half a minute to check your answers after each part. Answer while you listen.</li>
+                  <li>Keep to the word limit in each instruction: an answer with too many words is marked wrong. Spelling counts; British and American spellings are both accepted.</li>
                   <li>When the recording ends you have <b>2 minutes</b> to check, then the test is marked. Use headphones in a quiet room.</li>
-                  <li>Tap a question number to <b>flag it for review</b>, and use <b>AA</b> for bigger text, as in the computer test.</li>
+                  <li>Tools as in the computer test: select words in the questions to <b>highlight</b> them or add a <b>note</b>, tap a question number to <b>flag it for review</b>, and use <b>AA</b> for bigger text.</li>
                 </ul>
               )}
               <p className="text-sm text-mute">Pause is there for a phone call or the doorbell. The real test has no pause, so try to do it in one go.</p>
@@ -521,7 +524,10 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
                   </div>
                 ) : (
                   <div className="space-y-6">
-                    <p className="text-ink-2">{test.parts[i].context}</p>
+                    <div>
+                      <p className="text-ink-2"><MarkableText id={`lc${i}`} text={test.parts[i].context} /></p>
+                      {i === 0 && <MarkTip where="the questions" />}
+                    </div>
                     {b.sections.map((sec, j) => (
                       <QuestionGroup key={`${i}-${j}`} section={sec} answers={answers} setAnswer={setAnswer} />
                     ))}
@@ -544,7 +550,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
   return (
     <div className="min-h-screen bg-paper-2" style={rootStyle}>
       <FlagCtx.Provider value={flagCtx}>
-      <MarksProvider storeKey={draftKey} enabled={reading && !result && !loading}>
+      <MarksProvider storeKey={draftKey} enabled={!result && !loading}>
       <header className="sticky top-0 z-30 border-b-2 border-ink bg-white">
         <div className="container-x flex flex-wrap items-center gap-x-4 gap-y-2 py-2.5">
           <Link href={practice ? practice.back : "/tests"} className="text-sm font-bold text-mute hover:text-ink">{practice ? "← Practice" : "← Tests"}</Link>

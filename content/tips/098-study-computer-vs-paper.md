@@ -14,7 +14,7 @@ Academic IELTS can be taken on computer or on paper at many test centres. The qu
 ## How to do it
 
 - Step 1: Listening. On paper, you get 10 minutes at the end to transfer answers to the answer sheet. On computer, you type answers while you listen and get 2 minutes to check at the end.
-- Step 2: Reading. Neither format gives extra transfer time. On computer you can highlight text and make notes on screen.
+- Step 2: Reading. Neither format gives extra transfer time. On computer you can highlight text and make notes on screen, in the Reading passages and in the Listening questions; on paper you underline and write notes on the question paper.
 - Step 3: Writing. On computer, you type and the word count is shown. On paper, you handwrite and must count roughly yourself, and handwriting must be clear.
 - Step 4: Speaking is face-to-face with an examiner in both formats.
 - Step 5: Practise in your format: our mock tests work like the computer version (typing, timer, highlighting). If you take the paper test, also practise handwriting essays in 60 minutes.

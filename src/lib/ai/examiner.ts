@@ -210,6 +210,8 @@ export type MarkCheck = {
   /** Writing: the bands before the error-based limits, and the limits that lowered a band. */
   raw?: { bands: Record<string, number>; overall: number };
   caps?: Record<string, number>;
+  /** Why a measured limit lowered a band, in plain words (Speaking: "slow speech", "many long pauses"). */
+  capWhy?: string;
   /** Writing: the lean taken off each examiner's bands before combining (see writingLean), by model. */
   lean?: Record<string, number>;
   /** Writing: language errors per 100 words (middle value of the examiners' verified lists). */

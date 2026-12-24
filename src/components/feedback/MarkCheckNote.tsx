@@ -6,7 +6,7 @@ export default function MarkCheckNote({ check, teacher, className = "" }: { chec
   const n = check.marks.length;
   const list = check.marks.map((m) => m.overall.toFixed(1));
   const bands = list.length > 2 ? `${list.slice(0, -1).join(", ")} and ${list[list.length - 1]}` : list.join(" and ");
-  const limited = check.caps && Object.keys(check.caps).length ? " The number of language errors kept one band down." : "";
+  const limited = check.caps && Object.keys(check.caps).length ? (check.capWhy ? ` The recording's timing (${check.capWhy}) kept Fluency down.` : " The number of language errors kept one band down.") : "";
   const leaned = teacher && check.lean && Object.values(check.lean).some((x) => x > 0) ? " One examiner usually marks a little high, so its marks were adjusted before combining." : "";
   if (check.review)
     return (

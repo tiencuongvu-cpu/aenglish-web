@@ -8,7 +8,7 @@ export const A1_03: CourseUnit = {
   title: "Things around me",
   theme: "Everyday objects",
   topic: "education",
-  ielts: "Foundation: name and describe everyday objects, and listen for colours, numbers and things in note completion",
+  ielts: "Foundation for A2 Key: Reading Part 3 and Listening Parts 2–3 at A1 level; Speaking: an interview and a short discussion; Writing: a short message",
   goals: [
     "name everyday objects and colours in English",
     "use a, an and plural nouns correctly",
@@ -40,13 +40,14 @@ export const A1_03: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key style: Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Leo's laptop is ___.", options: ["new and grey", "old and grey", "old and white"], answer: 1 },
           { q: "The red book is ___.", options: ["an English dictionary", "a maths book", "a present from his sister"], answer: 0 },
           { q: "The orange mug is a present from ___.", options: ["his mother", "his friend", "his sister"], answer: 2 },
           { q: "What colour is the umbrella?", options: ["white", "yellow", "green"], answer: 1 },
+          { q: "Where is the umbrella?", options: ["next to the door", "on the desk", "in a box"], answer: 0 },
         ],
       },
       {
@@ -207,20 +208,21 @@ export const A1_03: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key style: Listening Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "What is Adam's problem?", options: ["His phone isn't in his bag.", "His bag isn't in the classroom.", "His keys are at home."], answer: 1 },
           { q: "The black bag is ___.", options: ["Adam's bag", "Jenny's bag", "not Adam's bag"], answer: 2 },
           { q: "At the end, Adam is ___.", options: ["happy", "sad", "angry"], answer: 0 },
+          { q: "What colour is Adam's bag?", options: ["black", "blue", "green"], answer: 1 },
+          { q: "Who has Adam's keys?", options: ["Jenny", "his teacher", "another student"], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Complete the notes",
-        instruction: "Listen again. Complete the notes. Write ONE WORD OR A NUMBER for each answer.",
+        title: "A2 Key style: Listening Part 2 (gap fill)",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
-          "Bag: a small [[blue]] backpack",
           "In the bag: two [[notebooks]], a pencil case and an umbrella",
           "Keys: [[3|three]] keys",
           "Key ring: [[red]]",
@@ -266,35 +268,28 @@ export const A1_03: CourseUnit = {
   },
 
   speaking: {
-    part1: [
-      "What's in your bag today?",
-      "What colour is your bag?",
-      "Is your phone new or old?",
-      "What's your favourite colour?",
-    ],
-    card: {
-      cue: "Describe the things in your school bag.",
-      points: ["what the things are", "their colours", "which thing is your favourite"],
-      explain: "and say why it is special.",
+    exam: "A2 Key",
+    practice: "Practice in the format of the Cambridge A2 Key Speaking test, at A1 level",
+    part1: ["What's your name?", "What's in your bag today?", "What colour is your bag?", "What's your favourite colour?"],
+    pictures: ["A: a phone", "B: a laptop", "C: a dictionary", "D: an umbrella", "E: a water bottle"],
+    collab: {
+      task: "Here are some things students take to school.",
+      question: "Are these things important for students? Say why or why not.",
+      prompts: ["a phone", "a laptop", "a dictionary", "an umbrella", "a water bottle"],
+      decide: "Which thing do you need every day?",
     },
-    notes: ["school bag: black, quite big", "books: green English book", "pencil case: pink, pens and pencils", "favourite: small notebook", "present from my friend Sarah: special"],
     model: {
-      band: "A1 model",
-      text:
-        "This is my school bag. It's black, and it's quite big. These are my books. The green book is my English book. This is my pencil case. It's pink, and my pens and pencils are in it. And this is my favourite thing: a small notebook. It's a present from my best friend, Sarah. It's very special for me.",
+      band: "A1: a strong answer",
+      text: "A: Is a phone important for students?\nB: Yes, it is. I have my phone every day. What about you?\nA: Me too. A laptop is good, but it's big.\nB: Yes. I don't have a dictionary. It's on my phone!\nA: Ha! An umbrella is important in London. It's very rainy.\nB: That's true. And a water bottle?\nA: Yes, it's good. I think I need my phone every day.\nB: I agree.",
     },
-    part3: [
-      "What are the important things in a student's bag?",
-      "Is a phone important for students?",
-      "What colours are popular for school bags?",
-    ],
+    part4: ["What are the important things in a student's bag?", "What colours are popular for school bags?"],
     phrases: [
-      "This is my …",
-      "These are my …",
-      "It's black / pink / green …",
-      "My favourite thing is …",
-      "It's a present from …",
-      "It's very special for me.",
+      "Is … important for students?",
+      "Yes, it is. / No, it isn't.",
+      "I have my … every day.",
+      "…, but it's big.",
+      "That's true.",
+      "I agree.",
     ],
   },
 
@@ -316,11 +311,12 @@ export const A1_03: CourseUnit = {
         trap: "The colour comes before the noun: a blue notebook, not a notebook blue.",
       },
       {
-        label: "Writing 2 · A notice: lost bag",
+        label: "Writing 2 · A2 Key style Part 6 (note)",
         task: 2,
         prompt:
-          "Your bag isn't in your classroom. Write a short notice for the noticeboard at your English club. Say what your bag is like and what is in it. Give your name and your class.",
-        target: "30–50 words",
+          "Your bag isn't in your classroom. Write a note for the noticeboard at your English club.\n\nIn your note:\n• say what your bag is like\n• say what is in it\n• give your name and your class",
+        notes: ["what it is like", "what is in it", "name and class"],
+        target: "Write 25 words or more.",
         plan: [
           { role: "Title", idea: "A short, clear title", develop: ["LOST: MY BAG!"] },
           { role: "The bag", idea: "Size and colour", develop: ["It's a small red bag."] },

@@ -8,7 +8,7 @@ import {
   TONE_ICON,
   type Tone,
 } from "@/components/book/parts";
-import { planOf, UNIT_PARTS } from "@/lib/course/framework";
+import { planOf, UNIT_PARTS, UNIT_PARTS_IELTS } from "@/lib/course/framework";
 import type { CourseCheck, CourseUnit, Exercise } from "@/lib/course/types";
 import { answersOf, numberedThrough, numberedTitle, startsOf } from "./Exercise";
 import Check from "./Check";
@@ -126,9 +126,9 @@ export function Cover({ level, homework = false, teacher = false }: { level: str
             </li>
           ) : (
             <li>
-              <strong>IELTS</strong> task types
+              <strong>Cambridge</strong> exam parts
               <br />
-              from the first unit
+              in every unit
             </li>
           )}
         </ul>
@@ -187,7 +187,7 @@ function BookMap({ level, have }: { level: string; have: Set<number> }) {
             <th>Unit</th>
             <th>Grammar</th>
             <th>Vocabulary</th>
-            <th>{isExamBook(level) ? "Skills and exam" : "Skills and IELTS"}</th>
+            <th>{isIeltsBook(level) ? "Skills and IELTS" : "Skills and exam"}</th>
             <th>Pronunciation</th>
             <th>Page</th>
           </tr>
@@ -205,7 +205,7 @@ function BookMap({ level, have }: { level: string; have: Set<number> }) {
               <td>
                 {x.skills}
                 {x.ielts && (
-                  <span className="cb-map-ielts">{isExamBook(level) || /^(B2|C1|C2) /.test(x.ielts) || x.ielts.startsWith("Mock test: ") ? "Exam" : "IELTS"}: {x.ielts}</span>
+                  <span className="cb-map-ielts">{!isIeltsBook(level) || x.ielts.startsWith("Mock test: ") ? "Exam" : "IELTS"}: {x.ielts}</span>
                 )}
               </td>
               <td>{x.pron}</td>
@@ -280,7 +280,7 @@ export function HowToUse({ ielts = false, exam = false }: { ielts?: boolean; exa
       )}
       <table className="bk-key">
         <tbody>
-          {(exam ? EXAM_UNIT_PARTS : UNIT_PARTS).map(([k, v], i) => (
+          {(exam ? EXAM_UNIT_PARTS : ielts ? UNIT_PARTS_IELTS : UNIT_PARTS).map(([k, v], i) => (
             <tr key={k}>
               <th>
                 {i ? `${i}  ` : ""}

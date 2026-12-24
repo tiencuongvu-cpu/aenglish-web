@@ -8,7 +8,7 @@ export const A1_08: CourseUnit = {
   title: "In town",
   theme: "Places and directions",
   topic: "places",
-  ielts: "Foundation for IELTS Listening: follow directions and complete notes, the first step towards map tasks",
+  ielts: "Foundation for A2 Key: Reading Part 3 and Listening Parts 2–3 at A1 level; Speaking: an interview and a short discussion; Writing: a short message",
   goals: [
     "read a guest house note and follow the directions in it",
     "use imperatives and Don't to give directions and instructions",
@@ -41,13 +41,14 @@ export const A1_08: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key style: Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Where is the guest house?", options: ["next to the market", "between a bakery and a bank", "opposite the post office"], answer: 1 },
           { q: "How do you get to the market?", options: ["Turn left, then go straight on to the traffic lights.", "Take the yellow bus.", "Turn right and take the first street on the left."], answer: 0 },
           { q: "Where is the bus stop?", options: ["behind the guest house", "next to the market", "in front of the bank"], answer: 2 },
           { q: "Where can guests park their bikes?", options: ["on the pavement", "behind the guest house", "in front of the bakery"], answer: 1 },
+          { q: "How long does the bus to the beach take?", options: ["about ten minutes", "about twenty minutes", "about an hour"], answer: 1 },
         ],
       },
       {
@@ -212,23 +213,24 @@ export const A1_08: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key style: Listening Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "What does Emma want to find?", options: ["a bank", "a post office", "a school"], answer: 1 },
           { q: "What does Adam say about the bridge?", options: ["Don't cross it.", "Cross it and turn left.", "The post office is on it."], answer: 0 },
           { q: "Where is the café?", options: ["next to the school", "opposite the post office", "behind the park"], answer: 2 },
+          { q: "Is the post office far?", options: ["Yes, it's an hour by bus.", "No, it's about ten minutes on foot.", "No, it's on the bridge."], answer: 1 },
+          { q: "What time is it now?", options: ["half past four", "five o'clock", "half past five"], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Note completion",
-        instruction: "Listen again. Complete Emma's notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key style: Listening Part 2 (gap fill)",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Go straight on to the [[bridge]].",
           "Turn [[right]] and walk along the river.",
           "The post office is next to a [[school]].",
-          "It's about [[ten|10]] minutes on foot.",
           "It closes at [[five|5]] o'clock.",
           "At the café, try the [[coconut]] coffee.",
         ],
@@ -270,52 +272,40 @@ export const A1_08: CourseUnit = {
   },
 
   speaking: {
-    part1: [
-      "Where do you live?",
-      "Is there a market near your home?",
-      "What is your favourite place in your town?",
-      "How do you go to school or work?",
-    ],
-    card: {
-      cue: "Describe the way from your home to a place you like.",
-      points: ["what the place is", "how you get there", "what is near it"],
-      explain: "and say why you like going there.",
+    exam: "A2 Key",
+    practice: "Practice in the format of the Cambridge A2 Key Speaking test, at A1 level",
+    part1: ["What's your name?", "Where do you live?", "Is your home near the town centre?", "How do you go to school or work?"],
+    pictures: ["A: a market", "B: a park", "C: a beach", "D: a café", "E: a cinema"],
+    collab: {
+      task: "Here are some places in a town.",
+      question: "Do you like going to these places? Say why or why not.",
+      prompts: ["a market", "a park", "a beach", "a café", "a cinema"],
+      decide: "Which place is the best for a visitor?",
     },
-    notes: [
-      "Green Leaf Café, near my home",
-      "out of my house, turn left",
-      "straight on to traffic lights, turn right",
-      "on the left, next to bookshop, opposite school",
-      "like: quiet, good mango juice",
-    ],
     model: {
-      band: "A1 model",
-      text:
-        "I want to talk about the way to my favourite café, Green Leaf Café. It's near my home in Camden. Go out of my house and turn left. Go straight on to the traffic lights, and then turn right. The café is on your left. It's next to a bookshop and opposite a big school. I like it because it's quiet, and the mango juice is very good.",
+      band: "A1: a strong answer",
+      text: "A: Do you like going to the market?\nB: Yes, I do. The food is cheap and good. What about you?\nA: I don't like markets. They're very busy. I like the park.\nB: Me too. There's a nice park near my home.\nA: I love the beach in summer!\nB: Cafés are good when it's rainy. And the cinema?\nA: It's OK, but it's expensive.\nB: I think the beach is the best place for a visitor.\nA: Yes, I agree.",
     },
-    part3: [
-      "Is your town a good place for visitors? Why?",
-      "Do people in your town walk a lot?",
-      "What new place does your town need?",
-    ],
+    part4: ["What is your favourite place in your town? Why?", "What can visitors do in your town?"],
     phrases: [
-      "Go out of … and turn left.",
-      "Go straight on to …",
-      "Take the first street on the …",
-      "It's on your left / right.",
-      "It's next to … and opposite …",
-      "Is there a … near here?",
+      "Do you like going to …?",
+      "The food is cheap and good.",
+      "They're very busy.",
+      "There's a nice … near my home.",
+      "It's OK, but it's expensive.",
+      "I think … is the best place for a visitor.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Directions to your home",
+        label: "Writing 1 · A2 Key style Part 6 (message)",
         task: 2,
         prompt:
-          "Your classmate Finn wants to visit you. He comes by bus. Write a message to Finn with directions from the bus stop to your home.",
-        target: "30–50 words",
+          "Your classmate Finn wants to visit you. He comes by bus. Write a message to Finn.\n\nIn your message:\n• say where to get off the bus\n• give directions from the bus stop to your home\n• say what time to come",
+        notes: ["bus stop", "directions", "time"],
+        target: "Write 25 words or more.",
         plan: [
           { role: "Start", idea: "Where to get off the bus", develop: ["Get off the bus at …"] },
           { role: "Directions", idea: "Two or three steps", develop: ["Go straight on to …", "Turn left / right at …", "Take the first street on the …"] },

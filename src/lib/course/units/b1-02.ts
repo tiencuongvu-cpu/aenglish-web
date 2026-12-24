@@ -8,14 +8,14 @@ export const B1_02: CourseUnit = {
   title: "Food and memory",
   theme: "Food and culture",
   topic: "food",
-  ielts: "Reading: sentence completion (finding the exact words in the text)",
+  ielts: "B1 Preliminary Reading Part 3 and Listening Parts 3–4; Speaking: interview and a photograph; Writing: a Part 1 email and a Part 2 story",
   goals: [
     "read an article about food and childhood memories and complete sentences with words from the text",
     "use used to and would to talk about past habits and past states",
     "understand an interview with a street-food cook about how her work has changed",
     "say used to naturally as /ˈjuːstə/",
-    "describe a family food tradition for one to two minutes",
-    "write an email about a food tradition and a short paragraph giving reasons",
+    "describe a photograph about food for about one minute (B1 Preliminary Speaking Part 2)",
+    "write a B1 Preliminary email about a food tradition and a story",
   ],
 
   warmup: {
@@ -42,17 +42,19 @@ export const B1_02: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "B1 Preliminary Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "Why did Chloe spend her summers in the village?", options: ["Her parents worked long hours in the city.", "Her school in London was closed.", "Her grandmother was ill."], answer: 0 },
-          { q: "How did Chloe's grandmother cook?", options: ["from an old recipe book", "by smell and by taste", "with exact amounts of everything"], answer: 1 },
-          { q: "What is the main idea of the last paragraph?", options: ["The restaurant is too expensive for students.", "Only British people eat at the restaurant.", "Food helps people to share memories."], answer: 2 },
+          { q: "How did Chloe feel about the journey to the village?", options: ["She enjoyed every minute of it.", "She was sad at first, but then she slept.", "She was afraid of travelling alone.", "She was excited to see her parents."], answer: 1 },
+          { q: "How did Chloe's grandmother cook?", options: ["from an old recipe book", "by smell and by taste", "with exact amounts of everything", "with help from the market sellers"], answer: 1 },
+          { q: "What does the writer say about making the Christmas puddings?", options: ["Only the adults were allowed to help.", "The puddings were cooked in the kitchen oven.", "The family stayed up all night while they cooked.", "They made the puddings on Christmas Day."], answer: 2 },
+          { q: "What happened when Chloe walked past the bakery in Melbourne?", options: ["She decided to become a baker.", "A smell reminded her of her childhood.", "She met someone from her village.", "She bought bread for her grandmother."], answer: 1 },
+          { q: "What is the main idea of the last paragraph?", options: ["The restaurant is too expensive for students.", "Only British people eat at the restaurant.", "Food helps people to share memories.", "Chloe wants to open a second restaurant."], answer: 2 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -65,7 +67,7 @@ export const B1_02: CourseUnit = {
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs C, D and F from the list of headings. There are more headings than paragraphs.",
         headings: [
           "A night by the fire",
@@ -83,7 +85,7 @@ export const B1_02: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction:
           "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer. Tip: read the sentence first, find the part of the text it comes from, then copy the words exactly.",
         items: [
@@ -235,18 +237,21 @@ export const B1_02: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "B1 Preliminary Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "Where does the interview take place?", options: ["in a radio studio", "at a food stall in Borough Market", "in Mrs Nolan's home"], answer: 1 },
+          { q: "Where does the interview take place?", options: ["in a radio studio", "at a food stall in a market", "in Mrs Nolan's home"], answer: 1 },
+          { q: "How did Mrs Nolan feel about getting up early as a girl?", options: ["She hated it.", "She didn't mind it.", "She enjoyed it."], answer: 0 },
           { q: "What did Mrs Nolan's mother use to do?", options: ["carry her food in baskets from street to street", "run a large restaurant", "teach cooking at a school"], answer: 0 },
+          { q: "What has changed about the way Mrs Nolan makes the pastry?", options: ["She uses different ingredients.", "She uses a machine to mix it.", "She buys it from a shop."], answer: 1 },
+          { q: "What does Mrs Nolan say about her customers today?", options: ["She knows all their names.", "Many of them come from other countries.", "Most of them are her neighbours."], answer: 1 },
           { q: "What does Mrs Nolan say about her granddaughter?", options: ["She wants to open a café.", "She doesn't like traditional food.", "She is helping to keep the tradition alive."], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B1 Preliminary Listening Part 3: Gap fill",
+        instruction: "For each question, write the correct answer in the gap. Write one or two words or a number or a date or a time.",
         items: [
           "Mrs Nolan has made Cornish pasties for [[40|forty]] years.",
           "Filling: beef and [[potatoes|potato]]",
@@ -293,70 +298,112 @@ export const B1_02: CourseUnit = {
   },
 
   speaking: {
+    exam: "B1 Preliminary",
     part1: [
+      "What's your name? Where do you live?",
       "What kind of food do you like to eat?",
       "Did you use to eat different food when you were a child?",
       "Who usually cooks in your family?",
-      "Do you think it is important to learn how to cook?",
+      "Do you think it is important to learn how to cook? Why?",
     ],
-    card: {
-      cue: "Describe a family tradition that involves food.",
-      points: ["what the tradition is", "when and where it happens", "what you used to do as a child"],
-      explain: "and explain why this tradition is important to you.",
+    pictures: [
+      "A family of three generations are sitting round a big kitchen table at Christmas. A grandmother is carrying a large pudding to the table, and the children are clapping.",
+      "Two young people are cooking together in a small student kitchen. One is reading a recipe on a phone, and the other is stirring a pot. There are vegetables everywhere.",
+    ],
+    longTurn: {
+      task: "Now, I'd like each of you to talk on your own about something. I'm going to give each of you a photograph and I'd like you to talk about it.",
+      question: "Tell us what you can see in your photograph.",
+      partner: "",
     },
-    notes: ["Bonfire Night, grandparents' house, Coventry", "soup + toffee apples, round the bonfire", "as a child: grandad would buy sparklers; walk round the village", "now: still go; younger cousins carry sparklers", "important: whole family together; grandad's stories"],
+    collab: {
+      task: "A school wants students to learn more about food and cooking. Here are some ideas.",
+      question: "Talk together about how interesting each idea would be for the students.",
+      prompts: [
+        "a cooking class every week",
+        "a visit to a local farm",
+        "a food festival with dishes from different countries",
+        "a school vegetable garden",
+        "a talk by a famous chef",
+      ],
+      decide: "Which idea would students enjoy most?",
+    },
     model: {
-      band: "around Band 6",
-      text:
-        "I'm going to talk about a tradition in my family, which is how we celebrate Bonfire Night. Every year, on the fifth of November, we go to my grandparents' house in Coventry.\n\nMy grandmother always prepares a big pot of soup, and there are lots of toffee apples, some with nuts and some without. When it gets dark, we stand round the bonfire in the garden, eat the apples and drink hot chocolate together.\n\nWhen I was a child, it used to be the most exciting night of the year. My grandfather would buy a box of sparklers for me, and I would walk around the village with the other children to watch the fireworks. I used to keep the empty sparkler box under my bed for weeks!\n\nNow I'm older, so I don't carry sparklers any more, but I still go every year, and my younger cousins do it instead. I think this tradition is important because it brings the whole family together, and I love listening to my grandfather's stories about the old days.",
+      band: "B1 Preliminary: a strong answer (Grade A)",
+      text: "In my photograph, there's a big family at Christmas. I think there are three generations: the grandparents, the parents and some children. They're sitting round a large table in a kitchen, and there are lots of plates and glasses on it.\n\nOn the left, I can see an older woman. She's carrying a big pudding to the table. Maybe she made it herself. The children look really excited, and they're clapping.\n\nEveryone looks happy and relaxed. It reminds me of my family's celebrations, because we always eat together and the meal takes hours.",
     },
-    part3: [
+    part4: [
       "Why do some traditional dishes become less popular?",
       "Is fast food changing the way families eat together?",
       "How can young people learn about their food traditions?",
+      "Do you think people cook less at home than in the past? Why?",
     ],
     phrases: [
+      "In my photograph, there's …",
+      "On the left / right, I can see …",
+      "They look …",
+      "Maybe she …",
+      "It reminds me of …",
       "When I was a child, I used to …",
-      "Every year, we would …",
-      "It used to be …, but now …",
-      "I'm going to talk about …",
-      "It brings the whole family together.",
-      "What I remember most is …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email",
+        label: "Writing 1 · B1 Preliminary Part 1 (email)",
         task: 2,
-        prompt:
-          "Your English friend Olivia is doing a school project about food traditions around the world. She has asked you about a food tradition in your family. Write an email to Olivia. In your email, describe the tradition, say what you used to do when you were younger, and explain why it is special to you.",
-        target: "100–150 words",
+        prompt: "Read this email from your English-speaking friend Olivia and the notes you have made.\n\nFrom: Olivia\n\nHi! I'm doing a school project about food traditions around the world. (1)\n\nIs there a special food tradition in your family? (2)\n\nWhat did you use to do when you were younger? (3)\n\nAnd why is it important to you? (4)\n\nThanks!\nOlivia",
+        notes: ["Sounds interesting!", "Describe", "Explain", "Say why"],
+        instruction: "Write your email to Olivia using all the notes.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Opening", idea: "Reply to Olivia's email", develop: ["Your project sounds really interesting!"] },
-          { role: "The tradition", idea: "What, when, where, who", develop: ["Present simple for what still happens: Every Sunday, we …"] },
-          { role: "The past", idea: "Two or three memories", develop: ["used to for states and habits", "would for repeated actions"] },
-          { role: "Why special and close", idea: "One clear reason; sign off", develop: ["This tradition is special to me because …", "Good luck with your project!"] },
+          {
+            role: "Opening",
+            idea: "React to the project (note 1)",
+            develop: ["Your project sounds really interesting!"],
+          },
+          {
+            role: "Note 2",
+            idea: "What the tradition is, when and where",
+            develop: ["Every year, my family …"],
+          },
+          {
+            role: "Note 3",
+            idea: "What you used to do as a child",
+            develop: ["When I was younger, I used to …", "My grandmother would …"],
+          },
+          {
+            role: "Note 4 and close",
+            idea: "Why it matters; sign off",
+            develop: ["It's special because …", "Good luck with your project!"],
+          },
         ],
-        model:
-          "Hi Olivia,\n\nThanks for your email. Your project sounds really interesting! I'd love to tell you about a food tradition in my family.\n\nEvery Sunday morning, my grandfather takes the whole family out for a full English breakfast at a small café near our house. The owner has known us for twenty years, so he always keeps a big table for us.\n\nWhen I was younger, I used to sit next to my grandfather, and he would blow on my soup to make it cool. I didn't use to like the fresh herbs, so I would always give them to my brother!\n\nThis tradition is special to me because everyone is busy during the week, but on Sunday mornings we always eat together and talk.\n\nGood luck with your project!\n\nLove,\nSarah",
+        model: "Hi Olivia,\n\nYour project sounds really interesting!\n\nEvery December, my whole family meets at my grandparents' house to make Christmas puddings. We mix flour, dried fruit, nuts and spices in a huge bowl, and then the puddings cook for hours.\n\nWhen I was younger, I used to help my grandmother stir the mixture, and she would always let me make a wish. I didn't use to like the taste of the pudding, but I loved making it!\n\nThis tradition is important to me because everyone is busy during the year, but on that day we all cook, talk and laugh together.\n\nGood luck with your project!\n\nLove,\nSarah",
+        trap: "Use used to / would for repeated past actions: \"I used to help\", \"she would let me\". Not \"I was used to help\".",
       },
       {
-        label: "Writing 2 · IELTS Task 2 starter: one paragraph",
+        label: "Writing 2 · B1 Preliminary Part 2 (story)",
         task: 2,
-        prompt:
-          "Some people say that young people today do not learn to cook traditional food. Why do you think this is happening? Write ONE paragraph (not a full essay) that gives two reasons, with an example for at least one of them.",
-        target: "90–120 words (a full IELTS essay is at least 250 words)",
+        prompt: "Your English teacher has asked you to write a story.\n\nYour story must begin with this sentence:\n\nAs soon as I opened the door, I knew that something smelled wonderful.\n\nWrite your story.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Topic sentence", idea: "Say there are two main reasons", develop: ["There are two main reasons why …"] },
-          { role: "Reason 1", idea: "Young people are busier", develop: ["Firstly, …", "extra classes in the evening"] },
-          { role: "Reason 2 + example", idea: "Cooked food is easy to buy", develop: ["Secondly, …", "For example, in London …"] },
-          { role: "Close", idea: "Compare with the past", develop: ["In the past, families would …, but today …"] },
+          {
+            role: "Beginning",
+            idea: "Use the first sentence; say where you were",
+            develop: ["… I had just come home from school."],
+          },
+          {
+            role: "Middle",
+            idea: "What happened next",
+            develop: ["My grandfather was in the kitchen …", "He used to …"],
+          },
+          {
+            role: "End",
+            idea: "How it finished and how you felt",
+            develop: ["It was the best … I have ever eaten."],
+          },
         ],
-        model:
-          "There are two main reasons why many young people do not learn to cook traditional dishes. Firstly, they are busier than young people used to be. Students in big cities often have extra classes in the evening, so they do not have time to stand in the kitchen with their parents. Secondly, it is now very easy to buy cooked food. For example, in London you can order almost any traditional dish on your phone, and it arrives in twenty minutes. In the past, families would make dishes like Christmas pudding at home, but today many people simply buy them at the market.",
-        trap: "Do not use would for states in the past. Write \"people used to have more time\", not \"people would have more time\".",
+        model: "As soon as I opened the door, I knew that something smelled wonderful. I had just come home from school, tired and hungry, and I followed the smell into the kitchen.\n\nThere was my grandfather, wearing my mum's apron. He was making his famous apple pie, the one he used to bake every Sunday when I was little. \"Your mum is working late,\" he said, \"so I'm cooking tonight.\"\n\nWe ate the pie together while it was still warm, and he told me stories about his own childhood. It was the best evening I had had for months.",
       },
     ],
   },

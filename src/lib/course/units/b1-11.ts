@@ -8,14 +8,14 @@ export const B1_11: CourseUnit = {
   title: "Arts and entertainment",
   theme: "Culture",
   topic: "culture",
-  ielts: "Speaking Part 3: giving reasons and examples; reading and writing a review",
+  ielts: "B1 Preliminary Reading Part 3 and Listening Parts 3–4; Speaking: interview and a photograph; Writing: a Part 1 email and a Part 2 article",
   goals: [
     "read a review of a show and find the writer's opinions",
     "use the present perfect continuous for activities that started in the past and continue now",
     "understand a podcast interview with a young musician",
     "use the right intonation when you say a list",
-    "give reasons and examples in longer answers (Speaking Part 3)",
-    "write a review of a film, show or exhibition, and a short opinion essay",
+    "give reasons and examples in longer answers (B1 Preliminary Speaking Part 4)",
+    "write a B1 Preliminary email accepting an invitation and an article about a show you enjoyed",
   ],
 
   warmup: {
@@ -42,17 +42,19 @@ export const B1_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "B1 Preliminary Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "What does the writer say about the show's popularity?", options: ["Only a few people have heard of it.", "Tickets are cheap, so it is popular with students.", "It is so popular that the group has added more shows."], answer: 2 },
-          { q: "What is special about the show?", options: ["It mixes traditional and modern arts.", "It has no music.", "It is performed outside."], answer: 0 },
-          { q: "What advice does the writer give?", options: ["Go to an afternoon show.", "Book a seat near the front.", "Read the story before you go."], answer: 1 },
+          { q: "What does the writer say about the show's popularity?", options: ["Only a few people have heard of it.", "Tickets are cheap, so it is popular with students.", "It is so popular that the group has added more shows.", "It is only popular with older people."], answer: 2 },
+          { q: "What is the story of the show about?", options: ["a girl who uses her paintings to help her village", "a father who wants to become a painter", "a group of fishermen lost in a storm", "a dancer who moves to London"], answer: 0 },
+          { q: "What is special about the show?", options: ["It mixes traditional and modern arts.", "It has no music.", "It is performed outside.", "It lasts for three hours."], answer: 0 },
+          { q: "What does the writer think could be better?", options: ["the actress who plays Mia", "the storm scene", "the middle part and the dialogue", "the puppets"], answer: 2 },
+          { q: "What advice does the writer give?", options: ["Go to an afternoon show.", "Book a seat near the front.", "Read the story before you go.", "Take young children."], answer: 1 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -66,7 +68,7 @@ export const B1_11: CourseUnit = {
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs B, C and E from the list of headings. There are more headings than paragraphs.",
         headings: [
           "A short history of wooden puppets",
@@ -84,7 +86,7 @@ export const B1_11: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Tickets for every evening of the show have [[sold out]].",
@@ -234,18 +236,21 @@ export const B1_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "B1 Preliminary Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why didn't Kai like the bagpipes at first?", options: ["It was too difficult to play.", "He wanted to play the guitar like his friends.", "His grandfather was a strict teacher."], answer: 1 },
           { q: "What made Kai change his mind?", options: ["hearing his grandfather play a pop song", "a concert at his school", "a video he saw online"], answer: 0 },
+          { q: "How does the band make its music?", options: ["It plays only traditional songs.", "It mixes folk songs with electronic beats.", "It plays rock music without bagpipes."], answer: 1 },
+          { q: "Why is the album taking a long time?", options: ["The band is doing everything itself.", "The studio is too small.", "The band is touring at the same time."], answer: 0 },
           { q: "What does Kai say about young people and traditional music?", options: ["They are not interested in it.", "They prefer to listen to it at home.", "They often enjoy it when they hear it in a new way."], answer: 2 },
+          { q: "What is Kai's advice for young musicians?", options: ["Only listen to one kind of music.", "Practise a little every day.", "Join a band as soon as possible."], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B1 Preliminary Listening Part 3: Gap fill",
+        instruction: "For each question, write the correct answer in the gap. Write one or two words or a number or a date or a time.",
         items: [
           "Started learning the bagpipes at the age of [[9|nine]]",
           "Number of people in the band: [[4|four]]",
@@ -291,71 +296,104 @@ export const B1_11: CourseUnit = {
   },
 
   speaking: {
+    exam: "B1 Preliminary",
     part1: [
+      "What's your name? Where do you live?",
       "What kind of music do you like?",
       "How often do you go to the cinema?",
       "Did you learn to play an instrument when you were a child?",
       "Do you prefer watching films at home or at the cinema? Why?",
     ],
-    card: {
-      cue: "Describe a film, show or concert that you enjoyed.",
-      points: ["what it was and when you saw it", "who you went with", "what happened in it"],
-      explain: "and explain why you enjoyed it.",
+    pictures: [
+      "A young woman is playing the violin in the street. A small crowd is watching her, and a little boy is putting a coin into her open violin case.",
+      "Some teenagers are painting a large picture on a wall at their school. They are wearing old clothes covered in paint, and they look very happy.",
+    ],
+    longTurn: {
+      task: "Now, I'd like each of you to talk on your own about something. I'm going to give each of you a photograph and I'd like you to talk about it.",
+      question: "Tell us what you can see in your photograph.",
+      partner: "",
     },
-    notes: ["film: Grandma's Island, last summer", "with two cousins, at the cinema", "city girl, summer on island, old letters", "3 reasons: drawings, music, story", "after: call my grandma every Sunday"],
+    collab: {
+      task: "A town wants more young people to enjoy the arts. Here are some ideas.",
+      question: "Talk together about how popular each idea would be with young people.",
+      prompts: ["free concerts in the park", "cheap theatre tickets for students", "a street art festival", "dance classes", "a film club"],
+      decide: "Which idea would be the most popular?",
+    },
     model: {
-      band: "around Band 6",
-      text:
-        "I'd like to talk about an animated film called Grandma's Island, which I saw at the cinema last summer. I went with my two cousins, because they kept asking me to take them to the cinema.\n\nThe story is about a girl from the city who spends the summer with her grandmother on a small island. At first, she's bored, because there's no internet. But then she finds a box of old letters, and she learns a lot about her family's history.\n\nI enjoyed it for three reasons. First, the drawings were stunning: the sea, the boats and the little houses looked like paintings. Second, the music was beautiful. And finally, the story was funny, clever and very moving. My cousins laughed a lot, and I cried a little at the end.\n\nAfter the film, we talked about our own grandmother all the way home. Since then, I've been calling her every Sunday, and she really loves it.",
+      band: "B1 Preliminary: a strong answer (Grade A)",
+      text: "In my photograph, there's a young woman who's playing the violin in the street. She's standing in front of some shops, and she looks very relaxed, as if she's done this many times.\n\nA small crowd is watching her. On the left, a little boy is putting a coin into her violin case, and his mum is smiling. I think the people are enjoying the music, because nobody is looking at their phones.\n\nI really like street musicians. In my town, there's a man who plays the guitar outside the station every Saturday.",
     },
-    part3: [
+    part4: [
       "Why do you think many young people prefer watching films at home to going to the cinema?",
       "Should schools spend more time teaching music and art? Why or why not?",
-      "How can traditional arts stay popular with young people? Give an example.",
+      "How can traditional arts stay popular with young people?",
+      "Is it important for a town to have a theatre or a concert hall? Why?",
     ],
-    phrases: [
-      "The main reason is that…",
-      "Another reason is…",
-      "This is because…",
-      "For example, … / For instance, …",
-      "Take … as an example.",
-      "In my experience, …",
-    ],
+    phrases: ["There's a … who's …", "She looks …, as if …", "On the left, …", "I think … because …", "I really like …", "In my town, there's …"],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Review",
+        label: "Writing 1 · B1 Preliminary Part 1 (email)",
         task: 2,
-        prompt:
-          "Your school's English website is looking for reviews of films, shows, concerts or exhibitions that students have seen recently. Write a review. In your review, say what it was and where you saw it, describe the best and worst parts, and say who you would recommend it to.",
-        target: "120–150 words",
+        prompt: "Read this email from your English-speaking friend Tom and the notes you have made.\n\nFrom: Tom\n\nHi! I've got some exciting news. (1)\n\nI've got two tickets for a concert next Saturday. Would you like to come? (2)\n\nIt's a band that mixes traditional music with pop. (3)\n\nHow should we get there? (4)\n\nTom",
+        notes: ["Ask what", "Yes!", "Say what you think", "Suggest …"],
+        instruction: "Write your email to Tom using all the notes.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Title and intro", idea: "What it was, where and when you saw it", develop: ["Last weekend, I went to…", "has been + -ing for… (background)"] },
-          { role: "Best parts", idea: "Two good points with reasons", develop: ["opinion adjectives: stunning, moving, original", "My favourite… is…"] },
-          { role: "Weak point", idea: "One problem", develop: ["However, it is not perfect.", "a little…, quite…"] },
-          { role: "Recommendation", idea: "Who should go; rating", develop: ["I'd recommend it to anyone who…", "Rating: … stars out of five"] },
+          {
+            role: "Opening",
+            idea: "Reply to note 1",
+            develop: ["Thanks for your email. I've been waiting to hear your news!"],
+          },
+          {
+            role: "Note 2",
+            idea: "Accept with enthusiasm",
+            develop: ["I'd love to come!"],
+          },
+          {
+            role: "Note 3",
+            idea: "Your view of the music, with present perfect continuous",
+            develop: ["I've been listening to …"],
+          },
+          {
+            role: "Note 4 and close",
+            idea: "Suggest how to travel; sign off",
+            develop: ["Why don't we …?", "See you on Saturday!"],
+          },
         ],
-        model:
-          "Faces of the Thames: a photo exhibition\n\nLast weekend, I went to Faces of the Thames, a photo exhibition at the Riverside Arts Centre. The photographer, Hannah Wilson, has been travelling along the river for five years, and the exhibition shows sixty of her best photos.\n\nThe photos are stunning. My favourite shows an old fisherman, his boat and the sunrise behind him. Many of the photos come with short stories from the people in them, which I found really moving.\n\nHowever, the exhibition is not perfect. The rooms are quite small, so it gets crowded at the weekend, and some of the stories are too long to read in one visit.\n\nOverall, I'd recommend it to anyone who loves photography, travel or history. Go on a weekday morning if you can. Rating: four stars out of five.",
-        trap: "A review is not just a story. Do not spend all your words telling the plot or describing the place. Give your opinion with reasons, and finish with a clear recommendation.",
+        model: "Hi Tom,\n\nThanks for your email. I've been waiting to hear your news!\n\nI'd love to come to the concert. Thank you so much for thinking of me.\n\nThat sounds like my kind of music. I've been listening to a lot of folk bands recently, and I love it when they mix old songs with new sounds.\n\nWhy don't we take the bus? It stops right outside the concert hall, and we won't have to look for a parking space. We could have pizza before the show.\n\nSee you on Saturday!\n\nJess",
+        trap: "Use the present perfect continuous for something that started in the past and is still going on: I've been listening to folk bands recently.",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (short version)",
+        label: "Writing 2 · B1 Preliminary Part 2 (article)",
         task: 2,
-        prompt:
-          "Some people think that music and art lessons are a waste of time for secondary school students, who should spend more time on subjects like maths and science. To what extent do you agree or disagree?",
-        target: "120–150 words at B1 (the real test asks for at least 250 words)",
+        prompt: "You see this announcement in an English-language magazine for teenagers.\n\nArticles wanted!\n\nWhat's the best show, film or concert you've ever seen? Why did you enjoy it so much?\n\nWrite an article answering these questions. The best articles will be published next month.\n\nWrite your article.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Intro", idea: "Say the topic in your own words; give your opinion", develop: ["I completely disagree with this view."] },
-          { role: "Body 1", idea: "Reason 1 + example", develop: ["art and music help students relax", "For example, at my school…"] },
-          { role: "Body 2", idea: "Reason 2 + example", develop: ["creativity is important in many jobs", "For instance, engineers and app designers…"] },
-          { role: "Conclusion", idea: "Repeat your opinion", develop: ["In conclusion, …", "while still…"] },
+          {
+            role: "Title",
+            idea: "A short title",
+            develop: ["The night I'll never forget"],
+          },
+          {
+            role: "What and where",
+            idea: "The show, when and who with",
+            develop: ["Last summer, I went to …"],
+          },
+          {
+            role: "Why you enjoyed it",
+            idea: "Two reasons with examples",
+            develop: ["The main reason is that …", "Another reason is …"],
+          },
+          {
+            role: "End",
+            idea: "Recommend it",
+            develop: ["If you ever get the chance, …"],
+          },
         ],
-        model:
-          "Some people believe that secondary students should not study music and art, because maths and science are more useful. I completely disagree with this view.\n\nThe main reason is that art and music help students to relax. Secondary students study for long hours every day, and many of them feel stressed. For example, at my school, students say that the weekly music lesson is the best part of their week.\n\nAnother reason is that these subjects teach creativity, which is important in many jobs. For instance, engineers and app designers need to think of new ideas, not only use numbers. In addition, some students are very talented in art, and these lessons may lead them to a career.\n\nIn conclusion, music and art lessons are not a waste of time. Schools should keep them, while still giving students a strong base in maths and science.",
-        trap: "Every reason needs an example. After a reason, write \"For example,\" or \"For instance,\" and give a real or typical case, not just another general sentence.",
+        model: "The night I'll never forget\n\nThe best show I've ever seen was a puppet show on water called Lanterns on the Water. I saw it last summer with my best friend at an arts centre in London.\n\nThe main reason I loved it is that it was completely different from anything I'd seen before. Wooden puppets moved on a real pool of water, and then dancers took their place. Another reason is the music. It started with traditional instruments and slowly changed to electronic sounds, and the storm scene gave me goosebumps.\n\nIf you ever get the chance to see it, don't miss it. You'll be talking about it for weeks!",
       },
     ],
   },

@@ -12,7 +12,7 @@ import { courseOfLevel, schedule, type Day, type Week } from "@/lib/course/catal
 import { planOf } from "@/lib/course/framework";
 import { type Part, UNIT_DAY_PARTS } from "@/lib/course/homework-parts";
 import { isCambridge, type CourseCheck, type CourseUnit, type Exercise } from "@/lib/course/types";
-import { LongTurnCard } from "./CambridgeSpeaking";
+import { CollabTask, LongTurnCard } from "./CambridgeSpeaking";
 import { Back, Cover, COURSE_BOOK } from "./CourseBook";
 import { ExerciseBlock, numberedThrough, startsOf } from "./Exercise";
 import { isExamLevel } from "@/lib/course/numbering";
@@ -186,7 +186,7 @@ function UnitPart({ part, u, vn }: { part: Part; u: CourseUnit; vn: boolean }) {
       return (
         <>
           {isCambridge(u.speaking) ? (
-            <LongTurnCard s={u.speaking} />
+            u.speaking.longTurn ? <LongTurnCard s={u.speaking} /> : <CollabTask s={u.speaking} />
           ) : (
           <div className="bk-cue">
             <p className="bk-cue-head">{isExamLevel(u.level) ? "One-minute talk" : "PART 2 · Candidate task card"}</p>
@@ -202,7 +202,7 @@ function UnitPart({ part, u, vn }: { part: Part; u: CourseUnit; vn: boolean }) {
           </div>
           )}
           <div className="cb-ex bk-avoid">
-            <p className="cb-ex-title">{isCambridge(u.speaking) ? "Your notes for the long turn" : "Your 1-minute notes"}</p>
+            <p className="cb-ex-title">{isCambridge(u.speaking) ? (u.speaking.longTurn ? "Your notes for the long turn" : "Your notes: what you like and why") : "Your 1-minute notes"}</p>
             <Lines n={4} />
             <p className="cb-ex-title">3 phrases from the model answer to use next time</p>
             <Lines n={3} />

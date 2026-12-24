@@ -8,14 +8,14 @@ export const B1_09: CourseUnit = {
   title: "News and media",
   theme: "Media",
   topic: "society",
-  ielts: "Reading: True / False / Not Given; reporting what people said",
+  ielts: "B1 Preliminary Reading Part 3 and Listening Parts 3–4; Speaking: interview and a photograph; Writing: a Part 1 email and a Part 2 article",
   goals: [
     "read a news report and decide if statements are TRUE, FALSE or NOT GIVEN",
     "report what people said and asked, using reported speech",
     "understand a radio news programme and complete notes",
     "say the /ɜː/ sound in word, world and heard clearly",
-    "talk about a news story for one to two minutes",
-    "write an email that reports what people said, and a short opinion essay",
+    "describe a photograph and discuss ways to check the news (B1 Preliminary Speaking Parts 2–3)",
+    "write a B1 Preliminary email that reports what people said, and an article about the news",
   ],
 
   warmup: {
@@ -42,17 +42,19 @@ export const B1_09: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "B1 Preliminary Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "Why did the media club think the photo might be false?", options: ["It came from a news site they did not trust.", "The fish looked too perfect.", "The boat in the photo was too small."], answer: 1 },
-          { q: "How did the students find the original photo?", options: ["They asked the person who posted it.", "They phoned a fishing website.", "They used a reverse image search."], answer: 2 },
-          { q: "What is the main message of the last paragraph?", options: ["Check a story before you share it.", "Never read the news on social media.", "Young people are better reporters than adults."], answer: 0 },
+          { q: "What happened after the photo appeared online?", options: ["It was shared very widely and repeated by two news sites.", "A newspaper printed it the next morning.", "The police closed the lake.", "The media club posted it on its website."], answer: 0 },
+          { q: "Why did the media club think the photo might be false?", options: ["It came from a news site they did not trust.", "The fish looked too perfect.", "The boat in the photo was too small.", "Their teacher told them it was false."], answer: 1 },
+          { q: "How did the students find the original photo?", options: ["They asked the person who posted it.", "They phoned a fishing website.", "They used a reverse image search.", "They visited the lake."], answer: 2 },
+          { q: "What did the editor of the first news site say?", options: ["Her team had checked the photo carefully.", "The site had been in a hurry and would correct the article.", "She knew who had taken the photo.", "She would not change the article."], answer: 1 },
+          { q: "What is the main message of the last paragraph?", options: ["Check a story before you share it.", "Never read the news on social media.", "Young people are better reporters than adults.", "Exciting stories are usually true."], answer: 0 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -67,7 +69,7 @@ export const B1_09: CourseUnit = {
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs B, C and E from the list of headings. There are more headings than paragraphs.",
         headings: [
           "A fish that broke a record",
@@ -85,7 +87,7 @@ export const B1_09: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "In the photo, the fish was next to a small [[boat]].",
@@ -231,18 +233,21 @@ export const B1_09: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "B1 Preliminary Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "What is the main news story?", options: ["a new bus service at night", "a new bus to the airport only", "a change in bus prices"], answer: 0 },
+          { q: "Why did the company choose a route between the hospitals?", options: ["Hospital workers had asked for a night service.", "It is the busiest route in the day.", "The hospitals paid for the buses."], answer: 0 },
+          { q: "What did Mr Wallace say about the price of night tickets?", options: ["They would cost more than day tickets.", "They would be the same as day tickets.", "They would be free for students."], answer: 1 },
           { q: "Why is the nurse pleased?", options: ["She lives near the airport.", "She wants to work at night.", "Her taxi home is expensive."], answer: 2 },
+          { q: "What was the café owner worried about?", options: ["the noise of the buses", "safety late at night", "the price of tickets"], answer: 1 },
           { q: "What will happen after six months?", options: ["The tickets will cost more.", "The company will check the service.", "Two more routes will open."], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B1 Preliminary Listening Part 3: Gap fill",
+        instruction: "For each question, write the correct answer in the gap. Write one or two words or a number or a date or a time.",
         items: [
           "Night buses start: 1st [[May]]",
           "Buses run every [[30|thirty]] minutes",
@@ -289,70 +294,117 @@ export const B1_09: CourseUnit = {
   },
 
   speaking: {
+    exam: "B1 Preliminary",
     part1: [
+      "What's your name? Where do you live?",
       "How do you usually get the news?",
       "Do you prefer reading the news or watching it? Why?",
       "What kind of news are you most interested in?",
       "Did your family watch the news a lot when you were a child?",
     ],
-    card: {
-      cue: "Describe a news story that you heard or read recently.",
-      points: ["what the story was about", "where you heard or read it", "what people said about it"],
-      explain: "and explain why you remember this story.",
+    pictures: [
+      "A young man is sitting on a train and reading the news on his phone. The woman next to him is reading a newspaper, and she is looking at his phone.",
+      "Some school students are making a video in a classroom. One girl is speaking to a camera, and a boy is holding a microphone. Their teacher is watching and smiling.",
+    ],
+    longTurn: {
+      task: "Now, I'd like each of you to talk on your own about something. I'm going to give each of you a photograph and I'd like you to talk about it.",
+      question: "Tell us what you can see in your photograph.",
+      partner: "",
     },
-    notes: ["news website, then TV news", "students in Nottingham: robot", "robot picks up rubbish from rivers", "teacher said: six months, old phone parts", "remember: good news, useful idea"],
+    collab: {
+      task: "A school wants to help students check whether news stories are true. Here are some ideas.",
+      question: "Talk together about how useful each idea would be.",
+      prompts: [
+        "a talk from a journalist",
+        "a school news website",
+        "a lesson on checking photos",
+        "a poster in every classroom",
+        "a news quiz every week",
+      ],
+      decide: "Which idea would be the most useful?",
+    },
     model: {
-      band: "around Band 6",
-      text:
-        "I'd like to talk about a story I read about two weeks ago on a news website. Later, I also saw it on the evening news with my parents.\n\nThe story was about a group of students from a secondary school in Nottingham. They built a small robot that can collect rubbish from rivers. It moves on the water and picks up plastic bottles and bags, so people don't need to go into the dirty water.\n\nIn the TV report, the students' teacher said that the project had taken six months. She said that they had used old phone parts, so the robot was very cheap. A reporter asked one boy if he was nervous, and he said he was a bit scared but very proud.\n\nI remember this story because it was good news for a change. Usually the news is about accidents or bad weather. It showed me that young people can have really useful ideas, and I hope more schools try something like this.",
+      band: "B1 Preliminary: a strong answer (Grade A)",
+      text: "In my photograph, I can see a young man on a train. He's sitting by the window and reading something on his phone. I think it's the news, because he looks quite serious.\n\nNext to him, there's an older woman with a newspaper. She isn't reading it, though. She's looking at his phone! Perhaps she's interested in the same story, or perhaps she wants to see a photo.\n\nThe picture shows two different ways of getting the news. I think most young people use their phones, but my grandparents still buy a newspaper every morning.",
     },
-    part3: [
+    part4: [
       "Why do many young people prefer to get their news from social media?",
       "Should schools teach students how to check if a news story is true?",
       "Do you think newspapers will still exist in twenty years? Why or why not?",
+      "Is it important to know what is happening in other countries? Why?",
     ],
     phrases: [
-      "I'd like to talk about…",
-      "I first heard about it on…",
-      "The story was about…",
-      "According to the report, …",
-      "He / She said that…",
-      "I remember it because…",
+      "I can see …",
+      "I think it's …, because he looks …",
+      "She isn't …, though.",
+      "Perhaps …, or perhaps …",
+      "The picture shows two different ways of …",
+      "My grandparents still …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email",
+        label: "Writing 1 · B1 Preliminary Part 1 (email)",
         task: 2,
-        prompt:
-          "Last week, a writer visited your school and gave a talk. Your friend Hannah was ill and missed it. Write an email to Hannah. In your email, tell Hannah what the writer said, report one or two questions that students asked, and say what you thought of the talk.",
-        target: "100–140 words",
+        prompt: "Read this email from your English-speaking friend Hannah and the notes you have made.\n\nFrom: Hannah\n\nHi! I'm sorry I missed the writer's talk. (1)\n\nWhat did the writer say? (2)\n\nDid anyone ask any good questions? (3)\n\nDid you enjoy it? (4)\n\nHannah",
+        notes: ["Hope you're better", "Tell her", "Report a question", "Yes, because …"],
+        instruction: "Write your email to Hannah using all the notes.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Opening", idea: "Hope your friend is better; say why you are writing", develop: ["You missed a great talk"] },
-          { role: "What the writer said", idea: "Two or three things", develop: ["He / She told us that…", "He / She said that… (one tense back)"] },
-          { role: "Questions", idea: "One or two questions from students", develop: ["X asked him / her where…", "Y asked whether…"] },
-          { role: "Close", idea: "Your opinion; sign off", develop: ["I really enjoyed it", "Take care,"] },
+          {
+            role: "Opening",
+            idea: "Reply to note 1",
+            develop: ["I hope you're feeling better!"],
+          },
+          {
+            role: "Note 2",
+            idea: "Report what the writer said",
+            develop: ["He told us that he had …", "He said that he still …"],
+          },
+          {
+            role: "Note 3",
+            idea: "Report a question and the answer",
+            develop: ["Nick asked him where he got …", "He said that most of them came from …"],
+          },
+          {
+            role: "Note 4 and close",
+            idea: "Your opinion; an offer",
+            develop: ["I really enjoyed it because …", "I'll lend you …"],
+          },
         ],
-        model:
-          "Hi Hannah,\n\nI hope you're feeling better! You missed a great talk yesterday, so here's what happened.\n\nThe writer, Mr Warren, told us that he had written his first story when he was only twelve. He said that he still wrote for two hours every morning, before breakfast. He also said that reading was more important than talent.\n\nAt the end, Nick asked him where he got his ideas. Mr Warren said that most of them came from listening to people on the bus! Then a girl in Year 9 asked whether he would visit our school again, and he promised that he would come back next year.\n\nI really enjoyed it. I'll lend you the book he signed for our class.\n\nTake care,\nZoe",
+        model: "Hi Hannah,\n\nI hope you're feeling better! You missed a great talk.\n\nThe writer, Mr Warren, told us that he had written his first story when he was only twelve. He said that he still wrote for two hours every morning, before breakfast.\n\nAt the end, Nick asked him where he got his ideas. Mr Warren said that most of them came from listening to people on the bus!\n\nI really enjoyed it because he was so funny. I'll lend you the book he signed for our class.\n\nTake care,\nZoe",
+        trap: "Reported speech moves the tense back: \"I write\" becomes he said that he wrote. Reported questions use normal word order: Nick asked him where he got his ideas.",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (short version)",
+        label: "Writing 2 · B1 Preliminary Part 2 (article)",
         task: 2,
-        prompt:
-          "These days, many young people read the news on social media rather than in newspapers or on television. Is this a positive or a negative development? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
-        target: "120–150 words at B1 (the real test asks for at least 250 words)",
+        prompt: "You see this announcement in an English-language magazine for teenagers.\n\nArticles wanted!\n\nHow do you get the news? Do you always believe what you read online?\n\nWrite an article answering these questions. The best articles will be published next month.\n\nWrite your article.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Intro", idea: "Say the topic in your own words; give your opinion", develop: ["rather than → instead of", "In my opinion, this is mostly…"] },
-          { role: "Body 1", idea: "Main reason, with an example", develop: ["false stories spread quickly", "For example, …"] },
-          { role: "Body 2", idea: "A second reason, and one point on the other side", develop: ["people only see news they like", "To be fair, social media is fast and free"] },
-          { role: "Conclusion", idea: "Repeat your view and give advice", develop: ["In conclusion, …", "check important stories on a trusted site"] },
+          {
+            role: "Title",
+            idea: "A short, interesting title",
+            develop: ["Is it true?"],
+          },
+          {
+            role: "How you get the news",
+            idea: "Your phone, TV, family",
+            develop: ["Like most of my friends, I …"],
+          },
+          {
+            role: "Believe it?",
+            idea: "A time a story was false; what you do now",
+            develop: ["Last year, a friend told me that …", "Now I always …"],
+          },
+          {
+            role: "End",
+            idea: "Advice for the reader",
+            develop: ["So next time you …"],
+          },
         ],
-        model:
-          "Nowadays, a lot of young people get their news from social media instead of newspapers or the TV news. In my opinion, this is mostly a negative development.\n\nThe main reason is that false stories spread very quickly online. Anyone can post a photo or a headline, and many users share it without checking. For example, last year a fake story about a school closing in my city was shared thousands of times in one day.\n\nAnother problem is that social media usually shows people the kind of news they already like, so they may miss important stories. To be fair, social media is fast and free, and it can tell people about an emergency quickly.\n\nIn conclusion, young people do not need to stop using social media, but they should always check important stories on a trusted news website.",
-        trap: "Do not copy the question into your introduction. Use your own words (rather than → instead of; on television → the TV news), and give your opinion clearly in the first paragraph.",
+        model: "Is it true?\n\nLike most of my friends, I get almost all my news from my phone. I follow a few news pages, and I watch short videos on the way to school. My parents still watch the news on TV, but I find it too slow.\n\nBut do I believe everything? Not any more. Last year, a friend told me that our school was closing for a week because of snow. Everyone shared the message, but it wasn't true, and we all had to go to school!\n\nNow I always check who wrote a story before I share it. So next time you see something exciting online, stop and ask: where does this come from?",
       },
     ],
   },

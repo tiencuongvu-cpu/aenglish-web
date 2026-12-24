@@ -8,7 +8,7 @@ export const A1_02: CourseUnit = {
   title: "My family",
   theme: "Family",
   topic: "society",
-  ielts: "Foundation: short answers about your family (a common Speaking Part 1 topic) and listening for names, ages and numbers in note completion",
+  ielts: "Foundation for A2 Key: Reading Part 3 and Listening Parts 2–3 at A1 level; Speaking: an interview and a short discussion; Writing: a short message",
   goals: [
     "talk about the people in your family and their ages",
     "use he is, she is and they are correctly",
@@ -41,13 +41,14 @@ export const A1_02: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key style: Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Where is the family in the photo?", options: ["at home in London", "in a garden in Coventry", "at a school"], answer: 1 },
           { q: "Annie's father is a ___.", options: ["teacher", "student", "doctor"], answer: 2 },
           { q: "Mia is ___.", options: ["Annie's sister", "Annie's mother", "Annie's grandmother"], answer: 0 },
           { q: "Biscuit is ___.", options: ["a girl", "a dog", "a boy"], answer: 1 },
+          { q: "How old is Annie's grandmother?", options: ["eighty-one", "forty-two", "seventy-eight"], answer: 2 },
         ],
       },
       {
@@ -215,23 +216,24 @@ export const A1_02: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key style: Listening Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Tony is Nick's ___.", options: ["father", "uncle", "cousin"], answer: 1 },
           { q: "Nick's mum is ___.", options: ["forty-nine", "fifty-two", "ninety"], answer: 0 },
           { q: "Emma's family is ___.", options: ["in Brighton", "big", "small"], answer: 2 },
+          { q: "Where is Nick's family in the photo?", options: ["at his uncle's house", "at his grandmother's house", "at school"], answer: 0 },
+          { q: "How old is Nick's grandmother?", options: ["forty-nine", "ninety", "nineteen"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "Complete the notes",
-        instruction: "Listen again. Complete the notes. Write ONE WORD OR A NUMBER for each answer.",
+        title: "A2 Key style: Listening Part 2 (gap fill)",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Uncle Tony: [[38|thirty-eight]] years old",
           "Aunt Lily: a [[nurse]]",
           "Cousins Leo and Zoe: twins, [[9|nine]] years old",
-          "Nick's dad: [[52|fifty-two]] years old",
           "Nick's grandmother: her name is [[Rosie]]",
           "Emma's brother: a student in [[London]]",
         ],
@@ -275,36 +277,28 @@ export const A1_02: CourseUnit = {
   },
 
   speaking: {
-    part1: [
-      "Is your family big or small?",
-      "Who is in your family?",
-      "How old are your parents?",
-      "What's your mother's name?",
+    exam: "A2 Key",
+    practice: "Practice in the format of the Cambridge A2 Key Speaking test, at A1 level",
+    part1: ["What's your name?", "Is your family big or small?", "Who is in your family?", "What's your mother's name?"],
+    pictures: [
+      "A: eating dinner together",
+      "B: watching TV",
+      "C: walking in the park",
+      "D: cooking in the kitchen",
+      "E: visiting grandparents",
     ],
-    card: {
-      cue: "Talk about a photo of your family.",
-      points: ["where you are in the photo", "the names and ages of the people", "their jobs"],
-      explain: "and say one nice thing about your family.",
+    collab: {
+      task: "Here are some things families do together.",
+      question: "Do you like doing these things with your family? Say why or why not.",
+      prompts: ["eating dinner", "watching TV", "walking in the park", "cooking", "visiting grandparents"],
+      decide: "Which is the best thing to do with your family?",
     },
-    notes: ["photo: at home in Croydon", "father: Peter, 50, engineer", "mother: Sarah, 47, nurse", "sister: Jade, 21, student", "me: 16; small but happy family"],
     model: {
-      band: "A1 model",
-      text:
-        "This is a photo of my family. We are at home in Croydon. My father is Peter. He's fifty, and he's an engineer. My mother is Sarah. She's forty-seven, and she's a nurse. The girl in the photo is my sister, Jade. She's twenty-one. She's a student, and her university is in London. And this is me! I'm sixteen. My family is small, but we are very happy.",
+      band: "A1: a strong answer",
+      text: "A: Do you like eating dinner with your family?\nB: Yes, I do. We eat dinner together every evening. What about you?\nA: Me too. I don't like watching TV with my family. My brother likes football, and I don't!\nB: Ha! I like cooking with my mum. It's fun.\nA: I like visiting my grandparents. Their garden is beautiful.\nB: I think dinner is the best. We talk a lot.\nA: Yes, I agree.",
     },
-    part3: [
-      "Are families in your country big or small?",
-      "Who is your favourite person in your family? Why?",
-      "Are your friends' families big or small?",
-    ],
-    phrases: [
-      "This is a photo of my family.",
-      "My father is … He's …",
-      "My mother's name is …",
-      "She's … years old.",
-      "And this is me!",
-      "My family is small, but …",
-    ],
+    part4: ["Are families in your country big or small?", "Who is your favourite person in your family? Why?"],
+    phrases: ["Do you like … with your family?", "We … every evening.", "What about you?", "It's fun.", "I think … is the best.", "Yes, I agree."],
   },
 
   writing: {
@@ -325,11 +319,12 @@ export const A1_02: CourseUnit = {
         trap: "Use he for a man or a boy and she for a woman or a girl. Check every he and she in your text before you finish.",
       },
       {
-        label: "Writing 2 · A message to a new friend",
+        label: "Writing 2 · A2 Key style Part 6 (message)",
         task: 2,
         prompt:
-          "Your new online friend, Sophie, from England, writes: \"Tell me about your family!\" Write a short message to Sophie.",
-        target: "25–40 words",
+          "Your new online friend, Sophie, from England, writes: \"Tell me about your family!\" Write a message to Sophie.\n\nIn your message:\n• say who is in your family\n• give their names and their ages or jobs\n• ask Sophie a question",
+        notes: ["who", "names, ages, jobs", "a question"],
+        target: "Write 25 words or more.",
         plan: [
           { role: "Hello", idea: "Start the message", develop: ["Hi Sophie,"] },
           { role: "Family", idea: "Who is in your family; names, ages or jobs", develop: ["My parents are … They're …", "My sister is … Her name is …"] },

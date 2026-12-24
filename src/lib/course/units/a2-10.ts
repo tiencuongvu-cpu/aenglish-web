@@ -8,14 +8,14 @@ export const A2_10: CourseUnit = {
   title: "Wild world",
   theme: "Animals and nature",
   topic: "nature",
-  ielts: "Reading starter: True / False / Not Given",
+  ielts: "A2 Key Reading Part 3 and Listening Parts 2–3; Speaking: interview and a discussion; Writing: a Part 6 message and a Part 7 story",
   goals: [
     "read a leaflet for a nature park and find key information",
     "answer True / False / Not Given questions for the first time",
     "give advice with should and shouldn't",
     "use too and enough to talk about problems",
     "understand a park ranger's talk before a walk, and say /l/ and /n/ clearly at the end of words",
-    "talk about a place in nature, and write an email with advice and a short description of an animal",
+    "talk with a partner about things to do in nature (A2 Key Speaking), and write a message with advice and a picture story",
   ],
 
   warmup: {
@@ -41,17 +41,19 @@ export const A2_10: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Who is the leaflet for?", options: ["people who work in the park", "visitors to the park", "children at school"], answer: 1 },
+          { q: "Which path is good for families with young children?", options: ["the Lake Path", "the Cave Path", "all the paths"], answer: 0 },
           { q: "Why shouldn't visitors feed the squirrels?", options: ["The food can make the squirrels ill.", "The squirrels are dangerous.", "The food is too expensive."], answer: 0 },
           { q: "When is the best time to visit?", options: ["in summer", "in January", "in spring or autumn"], answer: 2 },
+          { q: "What should you do if you want to stay the night?", options: ["bring a tent", "book early", "ask at the lake"], answer: 1 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading starter: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do these sentences agree with the leaflet? Write TRUE if the sentence agrees with the text, FALSE if the text says the opposite, or NOT GIVEN if the text does not say.",
         items: [
@@ -88,7 +90,7 @@ export const A2_10: CourseUnit = {
       ["feed", "verb (fed, fed)", "give food to a person or an animal", "My grandmother feeds the chickens every morning."],
       ["wild", "adj", "living in nature, not with people", "Wild deer still live in many parts of Dorset."],
       ["rubbish", "noun (uncountable)", "things you throw away because you don't need them", "Please put your rubbish in the bin."],
-      ["valley", "noun", "low land between hills or mountains", "There are rice fields all along the valley."],
+      ["valley", "noun", "low land between hills or mountains", "There are green fields all along the valley."],
     ],
     vn: "\"feed\" (cho ăn) khác \"food\" (thức ăn); quá khứ của \"feed\" là \"fed\". \"rubbish\" là danh từ không đếm được: nói \"a lot of rubbish\", không nói \"rubbishes\".",
     practice: [
@@ -201,20 +203,21 @@ export const A2_10: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "What is Kevin's job?", options: ["teacher", "park ranger", "bus driver"], answer: 1 },
           { q: "Why should the students be quiet?", options: ["The squirrels are sleeping.", "Other visitors are reading.", "The deer are shy."], answer: 2 },
           { q: "What should you do if you see a snake?", options: ["walk away slowly", "take a photo", "touch it gently"], answer: 0 },
+          { q: "How long is the walk?", options: ["about one hour", "about two hours", "about three hours"], answer: 1 },
+          { q: "Why shouldn't the students leave food in the forest?", options: ["Wild animals shouldn't eat it.", "It makes the paths dirty.", "The ranger has to pick it up."], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key Listening Part 2: Gap fill",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
-          "Today's walk: the [[Lake]] Path",
           "Length: about [[three|3]] kilometres",
           "Best time to see deer: early in the [[morning]]",
           "Squirrels: usually high in the [[trees]]",
@@ -260,71 +263,87 @@ export const A2_10: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
     part1: [
+      "What's your name? Where do you live?",
       "Do you like animals? Why or why not?",
       "Do you have a pet?",
-      "Do you like spending time in the countryside?",
-      "What is the most beautiful place in nature that you know?",
+      "Do you like spending time in the countryside? Why?",
+      "Tell me about a beautiful place in nature that you know.",
     ],
-    card: {
-      cue: "Describe a place in nature that you visited.",
-      points: ["where it is", "when you went there and who you went with", "what you saw and did there"],
-      explain: "and explain how you felt there.",
+    pictures: ["A: walking in a forest", "B: camping", "C: watching birds", "D: swimming in a lake", "E: climbing a mountain"],
+    collab: {
+      task: "Here are some things people do in nature.",
+      question: "Do you like doing these things? Say why or why not.",
+      prompts: ["walking in a forest", "camping", "watching birds", "swimming in a lake", "climbing a mountain"],
+      decide: "Which of these things is the best for a school trip? Why?",
     },
-    notes: ["Lake Windermere, Cumbria", "last summer, my class, 2 days", "boat trip, big cave, birds, small fish", "noon: too hot to walk, sat under trees", "felt calm + happy; want to go back"],
     model: {
-      band: "around Band 4",
-      text:
-        "I want to talk about Lake Windermere. It is in Cumbria, in the north of England. I went there last summer with my class, and we stayed for two days.\n\nOn the first day, we took a boat on the lake and we went into a big cave. It was dark and a little bit scary, but very interesting. We saw many birds and some small fish in the water. At lunchtime it was too hot to walk, so we sat under the trees and talked.\n\nI felt very calm and happy there, because it was quiet and the air was clean. I think everyone should visit this place. I want to go back with my family.",
+      band: "A2 Key: a strong answer (Grade A)",
+      text: "A: Do you like walking in a forest?\nB: Yes, I do. It's quiet, and the air is fresh. What about you?\nA: Me too. But I don't like camping. It's too cold at night!\nB: Really? I love it. Watching birds is boring for me, though.\nA: I agree. Swimming in a lake is fun, but the water isn't warm enough.\nB: That's true. Climbing a mountain is exciting, but it's too difficult for me.\nA: You should try it! It's not as hard as you think.",
     },
-    part3: [
-      "Should children learn about animals at school? Why?",
-      "What can people do to protect nature?",
-      "Do you think it is a good idea to keep wild animals in a zoo?",
-    ],
+    part4: ["What can people do to protect nature?", "Do you think it is a good idea to keep wild animals in a zoo? Why?"],
     phrases: [
-      "I want to talk about …",
-      "It is in …, in the … of England.",
-      "I went there … with …",
-      "It was too … to …, so we …",
-      "I felt … because …",
-      "I think everyone should …",
+      "Do you like …?",
+      "It's too cold / difficult.",
+      "… isn't warm enough.",
+      "I agree. / That's true.",
+      "You should try it!",
+      "It's not as … as you think.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email",
+        label: "Writing 1 · A2 Key Part 6 (message)",
         task: 2,
-        prompt:
-          "Last weekend you visited a nature park. Write an email to your friend Rosie. Tell Rosie where you went and what you saw, and give one or two pieces of advice for a visit.",
-        target: "60–80 words",
+        prompt: "Your friend Max wants to visit Whitecloud Nature Park. Write a message to Max.\n\nIn your message:\n• say when you went there\n• say what you saw\n• give Max some advice",
+        notes: ["when", "what you saw", "advice"],
+        target: "Write 25 words or more.",
         plan: [
-          { role: "Opening", idea: "Where you went and who with", develop: ["Last weekend I went to …", "It was amazing!"] },
-          { role: "What you saw", idea: "Two things", develop: ["We walked … and saw …"] },
-          { role: "Advice", idea: "Two pieces of advice with reasons", develop: ["You should … because …", "too hot / not enough …"] },
-          { role: "Close", idea: "Friendly ending", develop: ["See you soon,"] },
+          {
+            role: "Point 1",
+            idea: "When",
+            develop: ["Last weekend, I went …"],
+          },
+          {
+            role: "Point 2",
+            idea: "What you saw",
+            develop: ["We saw …"],
+          },
+          {
+            role: "Point 3",
+            idea: "should / too / enough",
+            develop: ["You should …, because …"],
+          },
         ],
-        model:
-          "Hi Rosie,\n\nLast weekend I went to Whitecloud Nature Park with my family. It was amazing! We walked the Lake Path and saw two deer and lots of colourful butterflies.\n\nYou should go there in spring, because in summer it's too hot for long walks. You should also take enough water, because there aren't any shops in the forest. And don't forget good shoes!\n\nSee you soon,\nTara",
-        trap: "Don't write \"should to\". Write \"You should go\", \"You shouldn't forget\".",
+        model: "Hi Max,\n\nI went to Whitecloud Nature Park last weekend. We saw two deer and lots of butterflies! You should go in spring, because summer is too hot for long walks. Take enough water too.\n\nTara",
+        trap: "too + adjective: too hot. adjective + enough: warm enough. enough + noun: enough water.",
       },
       {
-        label: "Writing 2 · Description",
+        label: "Writing 2 · A2 Key Part 7 (picture story)",
         task: 2,
-        prompt:
-          "Your class is making a nature book. Write a description of an animal that you like. Say what it looks like, where it lives and what it eats, and give one piece of advice to people.",
-        target: "60–80 words",
+        prompt: "Look at the three pictures. Write the story shown in the pictures.\n\nPicture 1: A family is walking on a path in a forest. The little boy sees a bird on the ground.\n\nPicture 2: The boy and his mum are looking at the bird carefully. It has a hurt wing.\n\nPicture 3: A park ranger is taking the bird in a box, and the boy is waving goodbye.",
+        target: "Write 35 words or more.",
         plan: [
-          { role: "Opening", idea: "Name the animal", develop: ["My favourite animal is …"] },
-          { role: "Looks", idea: "Size, colour, special parts", develop: ["big and strong, grey skin, long horns"] },
-          { role: "Life", idea: "Where it lives and what it eats", develop: ["in the countryside, near rice fields", "grass and other plants"] },
-          { role: "Advice", idea: "One piece of advice", develop: ["you shouldn't …"] },
+          {
+            role: "Picture 1",
+            idea: "Who, where, what they found",
+            develop: ["Last Sunday, … was walking … when …"],
+          },
+          {
+            role: "Picture 2",
+            idea: "What was wrong",
+            develop: ["It couldn't fly, because …"],
+          },
+          {
+            role: "Picture 3",
+            idea: "How it ended",
+            develop: ["They took it to …"],
+          },
         ],
-        model:
-          "My favourite animal is the Highland cow. It is big and strong, with long red hair and long, curved horns. Highland cows live in the countryside in Scotland, on hills and near rivers. They eat grass and other plants. When the weather is too hot, they stand in the river for hours. Farmers in Scotland keep them on their farms, and tourists love taking photos of them. Highland cows are usually calm, but you shouldn't stand too close behind them!",
-        trap: "Use too only for a problem. \"The Highland cow is too beautiful\" is wrong. Write \"very beautiful\".",
+        model: "Last Sunday, Leo and his family were walking in the forest when Leo saw a small bird on the ground. He and his mum looked at it carefully. It couldn't fly, because its wing was hurt. They took it to the park ranger, who put it in a box. Leo waved goodbye and felt happy.",
       },
     ],
   },

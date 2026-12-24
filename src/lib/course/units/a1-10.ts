@@ -8,13 +8,13 @@ export const A1_10: CourseUnit = {
   title: "Weather and seasons",
   theme: "Weather",
   topic: "nature",
-  ielts: "Speaking Part 1 starter: talk about the weather and your favourite season",
+  ielts: "Foundation for A2 Key: Reading Part 3 and Listening Parts 2–3 at A1 level; Speaking: an interview and a short discussion; Writing: a short message",
   goals: [
     "read two holiday postcards and find facts about the weather",
     "use the present continuous to say what is happening now",
     "understand a simple radio weather report",
     "say the -ing ending /ɪŋ/ clearly",
-    "talk about your favourite season for about one minute",
+    "talk with a partner about things to do on holiday (A2 Key Speaking style)",
     "write a holiday postcard",
   ],
 
@@ -40,12 +40,14 @@ export const A1_10: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key style: Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Where is Mia?", options: ["at the beach", "in the mountains", "in Glasgow"], answer: 1 },
           { q: "What is Mia's little brother doing?", options: ["eating corn", "drinking tea", "swimming"], answer: 0 },
           { q: "What is the weather like in Brighton?", options: ["cold and foggy", "rainy and windy", "hot and sunny"], answer: 2 },
+          { q: "What is the weather like in Snowdonia?", options: ["hot and sunny", "cold and foggy", "warm and windy"], answer: 1 },
+          { q: "What is Laura's sister doing?", options: ["swimming in the sea", "walking on the sand", "sitting under an umbrella"], answer: 0 },
         ],
       },
       {
@@ -202,20 +204,21 @@ export const A1_10: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key style: Listening Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "What is Jade's favourite season?", options: ["summer", "winter", "autumn"], answer: 2 },
           { q: "What are people doing at the Serpentine?", options: ["walking", "swimming", "running"], answer: 0 },
           { q: "Where is it raining now?", options: ["in London", "in York", "in Cornwall"], answer: 1 },
+          { q: "What day is it?", options: ["Monday", "Saturday", "Sunday"], answer: 0 },
+          { q: "What does Jade say about Cornwall?", options: ["It often rains in the afternoon.", "It's very cold.", "It's foggy."], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Complete the weather notes",
-        instruction: "Listen again. Complete the notes. Write ONE WORD OR A NUMBER for each answer.",
+        title: "A2 Key style: Listening Part 2 (gap fill)",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
-          "Month: [[November]]",
           "London: cool and dry, [[12|twelve]] degrees",
           "Snowdonia: cold and [[foggy]], 4 degrees",
           "Cornwall: warm, [[16|sixteen]] degrees",
@@ -261,46 +264,40 @@ export const A1_10: CourseUnit = {
   },
 
   speaking: {
-    part1: [
-      "What's the weather like today?",
-      "What's your favourite season? Why?",
-      "What do you wear when it's cold?",
-      "Do you like rainy days?",
-    ],
-    card: {
-      cue: "Describe your favourite season.",
-      points: ["when it is", "what the weather is like", "what you do in this season"],
-      explain: "and say why you like it.",
+    exam: "A2 Key",
+    practice: "Practice in the format of the Cambridge A2 Key Speaking test, at A1 level",
+    part1: ["What's your name?", "What's the weather like today?", "What's your favourite season? Why?", "Do you like rainy days?"],
+    pictures: ["A: swimming in the sea", "B: walking in the mountains", "C: a museum", "D: shopping", "E: a café"],
+    collab: {
+      task: "Here are some things to do on holiday.",
+      question: "Do you like doing these things on holiday? Say why or why not.",
+      prompts: ["swimming in the sea", "walking in the mountains", "visiting a museum", "shopping", "eating in a café"],
+      decide: "Which is the best thing to do on a rainy day?",
     },
-    notes: ["favourite: autumn in London", "September to November", "cool, dry, often sunny, about 15 degrees", "walk in the park, eat roasted chestnuts", "now: autumn, wearing a light jacket"],
     model: {
-      band: "A1 model",
-      text:
-        "My favourite season is autumn in London. It's from September to November. In autumn, the weather is cool and dry, and it's often sunny. It's about fifteen degrees. I like walking in the park with my friends, and we eat roasted chestnuts. They're a hot autumn snack. It's autumn now, and I'm wearing a light jacket today. I love autumn because it isn't too hot and it isn't too cold.",
+      band: "A1: a strong answer",
+      text: "A: Do you like swimming in the sea?\nB: Yes, I love it! But only when it's hot and sunny. What about you?\nA: Me too. I like walking in the mountains in autumn.\nB: It's cold in the mountains! I like shopping.\nA: Museums are interesting, and they're good when it's raining.\nB: Yes, that's true. A café is good on a rainy day, too.\nA: I think a museum is the best thing on a rainy day.\nB: OK, I agree.",
     },
-    part3: [
-      "What is the weather like in your country in summer?",
-      "Do you like hot weather or cold weather? Why?",
-      "What do people in your town do on rainy days?",
-    ],
+    part4: ["What's the weather like in your country in summer?", "Where do people in your country go on holiday?"],
     phrases: [
-      "My favourite season is …",
-      "In winter / summer, it's …",
-      "It's about … degrees.",
-      "Right now, it's …",
-      "I'm wearing …",
-      "I love … because …",
+      "Do you like … on holiday?",
+      "I love it!",
+      "But only when it's …",
+      "It's cold in the …",
+      "… are good when it's raining.",
+      "I think … is the best thing on a rainy day.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing · A holiday postcard",
+        label: "Writing · A2 Key style Part 6 (postcard)",
         task: 2,
         prompt:
-          "You are on holiday in a place in Britain. Write a postcard to a friend. Say where you are, what the weather is like, and what you and your family are doing now.",
-        target: "30–50 words",
+          "You are on holiday in a place in Britain. Write a postcard to a friend.\n\nIn your postcard:\n• say where you are\n• say what the weather is like\n• say what you and your family are doing now",
+        notes: ["where", "weather", "doing now"],
+        target: "Write 25 words or more.",
         plan: [
           { role: "Hello", idea: "Start the postcard and say where you are", develop: ["Hi …!", "I'm in … with …"] },
           { role: "Weather", idea: "Say what the weather is like", develop: ["It's hot / cold / sunny / rainy.", "It's … degrees."] },

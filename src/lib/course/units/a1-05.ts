@@ -8,7 +8,7 @@ export const A1_05: CourseUnit = {
   title: "My day",
   theme: "Daily routines",
   topic: "education",
-  ielts: "Foundation for IELTS Speaking Part 1: short, clear answers about your daily routine",
+  ielts: "Foundation for A2 Key: Reading Part 3 and Listening Parts 2–3 at A1 level; Speaking: an interview and a short discussion; Writing: a short message",
   goals: [
     "read about a student's day and find times and information",
     "use the present simple with I, you, we and they, and don't",
@@ -40,13 +40,14 @@ export const A1_05: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key style: Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "What time does Max get up?", options: ["at half past five", "at six o'clock", "at seven o'clock"], answer: 0 },
           { q: "How does Max go to school?", options: ["by bus", "on foot", "by bike"], answer: 2 },
           { q: "When do Max's classes finish?", options: ["at twelve o'clock", "at half past eleven", "at a quarter to three"], answer: 1 },
           { q: "Who comes home at half past five?", options: ["Max", "Max's parents", "Max's English teacher"], answer: 1 },
+          { q: "When does Max go to an English class?", options: ["every day", "on Tuesday and Thursday", "on Saturday"], answer: 1 },
         ],
       },
       {
@@ -210,20 +211,21 @@ export const A1_05: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key style: Listening Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why does Mia talk to Mr Ben?", options: ["She is late for class.", "She works at a café.", "She writes for the school magazine."], answer: 2 },
           { q: "Where does Mr Ben have breakfast?", options: ["at home", "at a café", "at school"], answer: 1 },
           { q: "What does Mr Ben do in the evening?", options: ["He cooks dinner and studies Spanish.", "He teaches five classes.", "He watches TV with friends."], answer: 0 },
+          { q: "What time does Mr Ben get up?", options: ["at a quarter past six", "at half past seven", "at a quarter to twelve"], answer: 0 },
+          { q: "How does Mr Ben go to school?", options: ["by bike", "by bus", "on foot"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "Note completion",
-        instruction: "Listen again. Complete Mia's notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key style: Listening Part 2 (gap fill)",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
-          "Gets up: at a quarter past [[six|6]]",
           "Bus number: [[thirteen|13]]",
           "Classes start: at half past [[seven|7]]",
           "Classes every day: [[five|5]]",
@@ -269,41 +271,28 @@ export const A1_05: CourseUnit = {
   },
 
   speaking: {
-    part1: [
-      "What time do you get up?",
-      "Do you have breakfast at home?",
-      "How do you go to school or work?",
-      "What do you do in the evening?",
-    ],
-    card: {
-      cue: "Describe your day.",
-      points: ["what time you get up", "what you do in the morning and afternoon", "what you do in the evening"],
-      explain: "and say which part of the day you like.",
+    exam: "A2 Key",
+    practice: "Practice in the format of the Cambridge A2 Key Speaking test, at A1 level",
+    part1: ["What's your name?", "What time do you get up?", "Do you have breakfast at home?", "What do you do in the evening?"],
+    pictures: ["A: by bus", "B: by bike", "C: by car", "D: on foot", "E: by train"],
+    collab: {
+      task: "Here are some ways to go to school or work.",
+      question: "Do you like these ways to travel? Say why or why not.",
+      prompts: ["by bus", "by bike", "by car", "on foot", "by train"],
+      decide: "Which is the best way to go to school?",
     },
-    notes: [
-      "get up 6:00, shower, breakfast with family",
-      "school by bus with Dad, classes 7:00",
-      "afternoon: no classes, homework, badminton",
-      "evening: dinner 7:00, bed 10:30",
-      "like evening: family together",
-    ],
     model: {
-      band: "A1 model",
-      text:
-        "I'm a student, and my days are busy. I get up at six o'clock. I have a shower, and I have breakfast with my family. I go to school by car with my dad. My classes start at seven.\n\nIn the afternoon, I don't have classes, so I do my homework and I play badminton. In the evening, we have dinner at seven, and I go to bed at half past ten. I like the evening because my family is together.",
+      band: "A1: a strong answer",
+      text: "A: Do you like going to school by bus?\nB: No, I don't. The bus is slow in the morning. What about you?\nA: I go to school by bike. It's fast, and I like it.\nB: I like walking. My school is near my house.\nA: A car is good when it's rainy.\nB: Yes, that's true. And the train?\nA: The train is good, but it isn't near my home.\nB: I think a bike is the best way.\nA: Me too!",
     },
-    part3: [
-      "Do people in your family get up early?",
-      "What time do shops open in your town?",
-      "Do you like weekends? Why?",
-    ],
+    part4: ["What time do students in your country start school?", "How do you go to school or work?"],
     phrases: [
-      "I get up at …",
-      "In the morning, I …",
-      "Then I …",
-      "I don't … in the afternoon.",
-      "At … o'clock, we …",
-      "I like … because …",
+      "I go to school by …",
+      "It's fast. / It's slow.",
+      "My school is near my house.",
+      "… is good when it's rainy.",
+      "I think … is the best way.",
+      "Me too!",
     ],
   },
 
@@ -337,11 +326,12 @@ export const A1_05: CourseUnit = {
         trap: "Write at before clock times: at six o'clock, at half past six. Don't write \"in six o'clock\".",
       },
       {
-        label: "Writing 2 · A message to a new friend",
+        label: "Writing 2 · A2 Key style Part 6 (message)",
         task: 2,
         prompt:
-          "Jack is your new friend from Australia. He asks: \"What do you do on a school day?\" Write a message to Jack. Say when you get up, how you go to school and what you do in the evening.",
-        target: "25–40 words",
+          "Jack is your new friend from Australia. He asks: \"What do you do on a school day?\" Write a message to Jack.\n\nIn your message:\n• say when you get up\n• say how you go to school\n• say what you do in the evening",
+        notes: ["get up", "go to school", "evening"],
+        target: "Write 25 words or more.",
         plan: [
           { role: "Greeting", idea: "Say hello", develop: ["Hi Jack,"] },
           { role: "Morning", idea: "When you get up; how you go to school", develop: ["I get up at …", "I go to school by …"] },

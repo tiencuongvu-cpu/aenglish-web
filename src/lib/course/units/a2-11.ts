@@ -8,14 +8,14 @@ export const A2_11: CourseUnit = {
   title: "Reduce, reuse",
   theme: "The environment",
   topic: "environment",
-  ielts: "Starter: give advice with a reason and a result (Speaking Part 1 and short writing)",
+  ielts: "A2 Key Reading Part 3 and Listening Parts 2–3; Speaking: interview and a discussion; Writing: a Part 6 message and a Part 7 story",
   goals: [
     "read a school notice about less plastic and find key details",
     "use the first conditional (If + present simple, will + verb) for real future situations",
     "understand a radio interview about a refill shop",
     "link a final consonant to a vowel so your speech is smooth",
-    "talk about something you do to reduce waste",
-    "write an email with advice and a short class notice",
+    "talk with a partner about ways to help the environment (A2 Key Speaking)",
+    "write a message with advice and a picture story",
   ],
 
   warmup: {
@@ -41,12 +41,14 @@ export const A2_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Who wrote the notice?", options: ["the head teacher", "the student council", "a local company"], answer: 1 },
+          { q: "Where is the new water station?", options: ["next to the canteen", "in the school hall", "in every corridor"], answer: 0 },
           { q: "What happens if you return your lunch container?", options: ["You get some money back.", "You get a free lunch.", "You win a trip."], answer: 0 },
           { q: "Which bin is for food waste?", options: ["blue", "yellow", "green"], answer: 2 },
+          { q: "What can you do at the swap market?", options: ["buy new clothes", "take one thing home for each thing you bring", "sell old books"], answer: 1 },
         ],
       },
       {
@@ -199,22 +201,23 @@ export const A2_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "What is special about Green Jar?", options: ["It sells things with no packaging.", "It only sells food.", "It is the oldest shop in the street."], answer: 0 },
+          { q: "What can you do if you forget your container?", options: ["buy a plastic bag", "borrow a glass jar", "go home and get it"], answer: 1 },
           { q: "Is shopping at Green Jar expensive?", options: ["Yes, everything costs more.", "No, some things are cheaper.", "Mr Hudson doesn't say."], answer: 1 },
+          { q: "How many customers did the shop have at first?", options: ["about ten a day", "about eighty a day", "about a hundred a day"], answer: 0 },
           { q: "What is Mr Hudson's advice?", options: ["Open a refill shop.", "Buy a new glass jar.", "Start small."], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key Listening Part 2: Gap fill",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Things they sell: rice, beans, cooking oil, soap and [[shampoo]]",
           "No container? Borrow a glass [[jar]]",
-          "Price of a jar: £[[1|one]] (money back when you return it)",
           "The shop opened: two years ago, in [[May]]",
           "Customers now: more than [[eighty|80]] a day",
           "Most popular product: washing-up [[liquid]]",
@@ -257,70 +260,93 @@ export const A2_11: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
     part1: [
+      "What's your name? Where do you live?",
       "Do you recycle at home? What do you recycle?",
       "Do you often use plastic bags? Why or why not?",
       "What do you do with your old clothes?",
-      "Is your town clean? Why or why not?",
+      "Tell me about a clean and beautiful place in your town.",
     ],
-    card: {
-      cue: "Describe something you do to reduce waste.",
-      points: ["what you do", "when you started doing it", "how easy or difficult it is"],
-      explain: "and explain why you do it.",
+    pictures: [
+      "A: taking a cloth bag to the shops",
+      "B: cycling instead of driving",
+      "C: recycling bottles",
+      "D: picking up rubbish in the park",
+      "E: giving old clothes to a charity shop",
+    ],
+    collab: {
+      task: "Here are some things people can do to help the environment.",
+      question: "Do you think these things are easy to do? Say why or why not.",
+      prompts: ["using a cloth bag", "cycling", "recycling", "picking up rubbish", "giving away old clothes"],
+      decide: "Which of these things is the most important? Why?",
     },
-    notes: ["metal water bottle, blue", "started last year: school Green Week", "fill it at home + at school", "quite easy, but sometimes forget → buy plastic", "why: save money, less plastic in rivers"],
     model: {
-      band: "around Band 4",
-      text:
-        "I want to talk about my water bottle. It is a metal bottle, and it is blue. I started using it last year. Our school had a Green Week, and the teachers asked every student to bring a bottle from home.\n\nNow I fill it with water every morning at home, and I fill it again at school. It is quite easy, but sometimes I forget it. If I forget it, I have to buy water in a plastic bottle, and I feel bad.\n\nI do this because it saves money and it is good for the environment. If everyone uses a bottle like this, we will have less plastic in our rivers. I think it is a small thing, but it is important.",
+      band: "A2 Key: a strong answer (Grade A)",
+      text: "A: Do you think using a cloth bag is easy?\nB: Yes, it is. If you keep one in your school bag, you won't forget it. What do you think?\nA: I agree. Cycling is harder. If it rains, you'll get wet!\nB: That's true. Recycling is easy, because there are bins everywhere.\nA: Yes. Picking up rubbish isn't difficult, but it isn't nice!\nB: Ha! And giving old clothes to a charity shop is easy too. I do it every year.\nA: Me too.",
     },
-    part3: [
-      "What can schools do to reduce waste?",
-      "Should shops stop giving free plastic bags? Why or why not?",
-      "What will happen if people don't recycle?",
-    ],
+    part4: ["What can schools do to reduce waste?", "What will happen if people don't recycle?"],
     phrases: [
-      "I want to talk about …",
-      "I started … last year.",
-      "It is quite easy, but sometimes …",
-      "If I forget …, I have to …",
-      "I do this because …",
-      "If everyone …, we will …",
+      "Do you think … is easy?",
+      "If you …, you won't …",
+      "If it rains, you'll …",
+      "I agree. / That's true.",
+      "… isn't difficult, but …",
+      "I do it every …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email with advice",
+        label: "Writing 1 · A2 Key Part 6 (message)",
         task: 2,
-        prompt:
-          "Your cousin Max wants to make less rubbish at home. Write an email to Max. Give three pieces of advice, and say what will happen if Max follows each one. Use if and will.",
-        target: "60–90 words",
+        prompt: "Your friend Leo wants to make less rubbish at home. Write a message to Leo.\n\nIn your message:\n• say what you do\n• give Leo one idea\n• say what will happen if he does it",
+        notes: ["what you do", "idea", "result"],
+        target: "Write 25 words or more.",
         plan: [
-          { role: "Opening", idea: "Say it's a good idea", develop: ["It's great that you want to …"] },
-          { role: "Advice 1", idea: "Take a cloth bag", develop: ["If you …, you won't need …"] },
-          { role: "Advice 2", idea: "Separate your waste", develop: ["If you put paper and bottles in a different bin, …"] },
-          { role: "Advice 3 and close", idea: "Buy only what you need; sign off", develop: ["You'll save money, too!", "Good luck,"] },
+          {
+            role: "Point 1",
+            idea: "Your habit",
+            develop: ["I always take …"],
+          },
+          {
+            role: "Point 2",
+            idea: "An idea",
+            develop: ["You could …"],
+          },
+          {
+            role: "Point 3",
+            idea: "First conditional",
+            develop: ["If you …, you'll …"],
+          },
         ],
-        model:
-          "Hi Max,\n\nIt's great that you want to make less rubbish! Here are my ideas. First, take a cloth bag when you go shopping. If you take your own bag, you won't need plastic ones. Second, separate your waste at home. If you put paper and bottles in a different bin, someone can recycle them. Finally, buy only what you need. If you do this, you'll waste less food and save money, too!\n\nGood luck,\nJade",
-        trap: "After if, use the present simple: \"If you take your own bag\", not \"If you will take your own bag\".",
+        model: "Hi Leo,\n\nI always take a cloth bag when I go shopping. You could separate your paper and bottles at home. If you do this, someone can recycle them, and you'll make much less rubbish!\n\nJade",
+        trap: "First conditional: If + present simple, will + verb. Not If you will do this.",
       },
       {
-        label: "Writing 2 · Class notice",
+        label: "Writing 2 · A2 Key Part 7 (picture story)",
         task: 2,
-        prompt:
-          "Write a short notice for your class noticeboard about a No Plastic Day. Say when it is and what students should do, and say what will happen if everyone joins in.",
-        target: "50–80 words",
+        prompt: "Look at the three pictures. Write the story shown in the pictures.\n\nPicture 1: A group of children is looking at a beach full of plastic bottles and bags.\n\nPicture 2: The children are picking up the rubbish and putting it in big bags.\n\nPicture 3: The beach is clean, and the children are swimming and playing.",
+        target: "Write 35 words or more.",
         plan: [
-          { role: "Title", idea: "Name and date of the day", develop: ["NO PLASTIC DAY: Friday …"] },
-          { role: "What to do", idea: "Two or three instructions", develop: ["Please don't bring …", "Bring your own …"] },
-          { role: "Result", idea: "A first conditional sentence", develop: ["If everyone joins in, we will …"] },
-          { role: "Close", idea: "A friendly last line", develop: ["Let's do it together!"] },
+          {
+            role: "Picture 1",
+            idea: "Who, where, the problem",
+            develop: ["One Saturday, some friends went to …"],
+          },
+          {
+            role: "Picture 2",
+            idea: "What they did",
+            develop: ["They decided to …"],
+          },
+          {
+            role: "Picture 3",
+            idea: "How it ended",
+            develop: ["In the afternoon, …"],
+          },
         ],
-        model:
-          "NO PLASTIC DAY: Friday 21st March\n\nOn Friday, class 7A is having a No Plastic Day. Please don't bring any plastic bags, bottles or boxes to school. Bring your lunch in a box from home, and bring your own water bottle. If you need a bag, use a cloth one. If everyone joins in, our class will save about 100 pieces of plastic in one day. Let's do it together!",
+        model: "One Saturday, Amy and her friends went to the beach, but it was full of plastic bottles and bags. They were very sad. They decided to clean it, so they picked up all the rubbish and put it in big bags. In the afternoon, the beach was clean, and they swam and played happily.",
       },
     ],
   },

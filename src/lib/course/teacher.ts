@@ -219,7 +219,7 @@ export function unitGuide(u: CourseUnit): UnitGuide | null {
       const speakingSteps = cam
         ? [
             `Part 1 in pairs: ${s.part1.slice(0, 3).map(one).join(" ")}`,
-            `${s.exam === "C2 Proficiency" ? "Collaborative task" : "Long turn"}: ${one(s.exam === "C2 Proficiency" ? s.collab.task : s.longTurn.task)}`,
+            s.exam === "C2 Proficiency" || !s.longTurn ? `${s.exam === "A2 Key" ? "Part 2 discussion" : "Collaborative task"}: ${one(s.collab.task)} ${one(s.collab.question)}` : `Long turn: ${one(s.longTurn.task)}`,
             "One student speaks while the partner listens and times it; then they swap and give one piece of feedback.",
             "Play or read the model and pick out three phrases to reuse.",
           ]
@@ -268,7 +268,7 @@ export function unitGuide(u: CourseUnit): UnitGuide | null {
   const marking = [
     ...w.map((x) => `${one(x.label)}: ${one(x.target)}. Mark it on the site; the model answer is in the book.`),
     ...(lang ? [`Language target in the Writing: ${lang.writing}. Note in your feedback whether it is there and correct (Grammatical Range and Accuracy, Lexical Resource).`, `Speaking target: ${lang.speaking}.`] : []),
-    exam && !cam ? `Speaking is not in the entrance exam: use it to check that students use the unit's words and grammar correctly. The model talk is ${s.model.band}.` : cam ? `Speaking: use the ${s.exam} assessment areas (grammar and vocabulary, discourse management, pronunciation, interactive communication). The model long turn is in the unit.` : `Speaking: listen for fluency, range of words, grammar and pronunciation (the IELTS criteria). The model answer is ${s.model.band}.`,
+    exam && !cam ? `Speaking is not in the entrance exam: use it to check that students use the unit's words and grammar correctly. The model talk is ${s.model.band}.` : cam ? `Speaking: use the ${s.exam} assessment areas (${s.exam === "A2 Key" ? "grammar and vocabulary, pronunciation, interactive communication" : "grammar and vocabulary, discourse management, pronunciation, interactive communication"}). The ${s.exam === "A2 Key" ? "model discussion" : "model long turn"} is in the unit.` : `Speaking: listen for fluency, range of words, grammar and pronunciation (the IELTS criteria). The model answer is ${s.model.band}.`,
   ];
 
   return {

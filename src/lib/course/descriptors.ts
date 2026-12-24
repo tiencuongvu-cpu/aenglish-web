@@ -136,9 +136,35 @@ export const IELTS_BANDS: Record<IeltsCriterion, Record<Band, string>> = {
   },
 };
 
-export type CamExam = "B2 First" | "C1 Advanced" | "C2 Proficiency";
+export type CamExam = "A2 Key" | "B1 Preliminary" | "B2 First" | "C1 Advanced" | "C2 Proficiency";
 /** Cambridge English assessment scales at the pass level of each exam, short paraphrase. */
 export const CAMBRIDGE: Record<CamExam, { writing: [string, string][]; speaking: [string, string][] }> = {
+  "A2 Key": {
+    writing: [
+      ["Content", "All content is relevant; the reader is on the whole informed (all three points in the Part 6 message; a story that follows the pictures in Part 7)."],
+      ["Organisation", "The text is connected, using basic, high-frequency linking words (and, but, because, then)."],
+      ["Language", "Everyday vocabulary used appropriately; simple grammatical forms with a good degree of control; errors do not stop the reader understanding."],
+    ],
+    speaking: [
+      ["Grammar and Vocabulary", "Good control of simple grammatical forms; suitable vocabulary to talk about everyday situations."],
+      ["Pronunciation", "Mostly intelligible, with some control of word stress and sounds."],
+      ["Interactive Communication", "Keeps simple exchanges going, asks and answers questions, and needs only a little prompting and support."],
+    ],
+  },
+  "B1 Preliminary": {
+    writing: [
+      ["Content", "All content is relevant; the reader is fully informed (all four notes in the Part 1 email)."],
+      ["Communicative Achievement", "Uses the conventions of the task (email, article, story) to hold the reader's attention and communicate straightforward ideas."],
+      ["Organisation", "Connected and coherent, using basic linking words and a limited number of cohesive devices."],
+      ["Language", "Everyday vocabulary used generally appropriately, with some less common words; simple forms with good control and some complex forms; errors do not get in the way."],
+    ],
+    speaking: [
+      ["Grammar and Vocabulary", "Good control of simple forms and attempts some complex forms; a range of suitable vocabulary on everyday topics."],
+      ["Discourse Management", "Produces extended stretches of language despite some hesitation; relevant ideas with little repetition; a range of linking words."],
+      ["Pronunciation", "Intelligible; intonation generally suitable; sentence and word stress generally accurate; sounds generally clear."],
+      ["Interactive Communication", "Starts and responds suitably, keeps the talk going and needs very little prompting and support."],
+    ],
+  },
   "B2 First": {
     writing: [
       ["Content", "All content is relevant; the target reader is fully informed."],
@@ -185,12 +211,12 @@ export const CAMBRIDGE: Record<CamExam, { writing: [string, string][]; speaking:
   },
 };
 
-/** What each course aims at: the CEFR level, the IELTS band (IELTS courses) and the Cambridge exam (Core B2–C2). */
+/** What each course aims at: the CEFR level, the IELTS band (IELTS courses) and the Cambridge exam (Core A2–C2; A1 practises A2 Key formats). */
 export type LevelTarget = { cefr: Cefr; entry: string; exit: string; bandLabel?: string; exam?: CamExam; pct: number; bandOptions?: string[] };
 export const TARGET: Record<Level, LevelTarget> = {
   A1: { cefr: "A1", entry: "Beginner (no level needed)", exit: "CEFR A1", pct: 70 },
-  A2: { cefr: "A2", entry: "CEFR A1", exit: "CEFR A2", pct: 70 },
-  B1: { cefr: "B1", entry: "CEFR A2", exit: "CEFR B1", pct: 70 },
+  A2: { cefr: "A2", entry: "CEFR A1", exit: "CEFR A2", exam: "A2 Key", pct: 70 },
+  B1: { cefr: "B1", entry: "CEFR A2", exit: "CEFR B1", exam: "B1 Preliminary", pct: 70 },
   B2: { cefr: "B2", entry: "CEFR B1", exit: "CEFR B2", exam: "B2 First", pct: 70 },
   C1: { cefr: "C1", entry: "CEFR B2", exit: "CEFR C1", exam: "C1 Advanced", pct: 70 },
   C2: { cefr: "C2", entry: "CEFR C1", exit: "CEFR C2", exam: "C2 Proficiency", pct: 70 },

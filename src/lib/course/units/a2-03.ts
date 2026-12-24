@@ -8,14 +8,14 @@ export const A2_03: CourseUnit = {
   title: "Eating well",
   theme: "Food and health",
   topic: "health",
-  ielts: "Reading starter: True / False",
+  ielts: "A2 Key Reading Part 3 and Listening Parts 2–3; Speaking: interview and a discussion; Writing: a Part 6 message and a Part 7 story",
   goals: [
     "read a health tips article and decide if sentences are true or false",
     "use countable and uncountable nouns with some, any, much, many and a lot of",
     "talk about food and healthy habits with quantity words: a bowl of, a slice of, a bottle of",
     "understand a conversation about a food diary",
     "say the sounds /s/ and /ʃ/ clearly: sea, she, fish",
-    "describe a healthy meal, and write an email with tips and a short description of a dish",
+    "talk with a partner about food you like (A2 Key Speaking), and write a message and a picture story",
   ],
 
   warmup: {
@@ -34,30 +34,32 @@ export const A2_03: CourseUnit = {
       "1. Don't skip breakfast. Many students go to school without any breakfast, and they feel tired by ten o'clock. You don't need a big meal. A bowl of porridge, some yoghurt or a slice of bread with an egg gives you enough energy for the morning.",
       "2. Drink a lot of water. Our bodies need water all day, but a lot of young people drink sweet drinks instead. A large cup of bubble tea often has a lot of sugar in it. Try to drink six to eight glasses of water a day, and keep a bottle of water in your school bag.",
       "3. Eat more fruit and vegetables. British meals usually have some vegetables, but many teenagers leave them on the plate. Try to eat vegetables with every meal, and have a piece of fruit, like a banana or an orange, as a snack. Fruit is sweet, but it is much better for you than sweets.",
-      "4. Don't eat too much salt or fried food. Fish sauce, instant noodles and crisps have a lot of salt. How much fried food do you eat in a week? If the answer is \"a lot\", choose boiled or steamed dishes more often.",
+      "4. Don't eat too much salt or fried food. Ketchup, instant noodles and crisps have a lot of salt. How much fried food do you eat in a week? If the answer is \"a lot\", choose boiled or steamed dishes more often.",
       "5. Eat slowly, and eat with other people. How many times a week do you eat in front of a screen? When we watch videos, we don't notice how much we eat. Put your phone away and enjoy your meal with your family or friends. Eating well isn't only about food. It's about good habits, too.",
     ],
     words: 0,
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Who is the article for?", options: ["parents", "students", "doctors"], answer: 1 },
           { q: "What happens when students don't have breakfast?", options: ["They feel tired by ten o'clock.", "They eat a lot of sweets.", "They drink more water."], answer: 0 },
-          { q: "What does Ms Thornton suggest instead of fried food?", options: ["instant noodles", "crisps", "boiled or steamed dishes"], answer: 2 },
+          { q: "What does the writer say about bubble tea?", options: ["It is good for you.", "It often has a lot of sugar.", "It is better than water."], answer: 1 },
+          { q: "What should you have as a snack?", options: ["a piece of fruit", "some crisps", "a sweet drink"], answer: 0 },
+          { q: "What is the writer's advice in tip 5?", options: ["Eat quickly before school.", "Watch videos while you eat.", "Eat with your family or friends."], answer: 2 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading starter: True / False",
+        title: "Reading skills: True / False",
         instruction: "Read the text again. Write TRUE if the sentence agrees with the text, or FALSE if the sentence says the opposite of the text.",
         items: [
           { q: "Ms Thornton says that students need a big breakfast.", answer: "FALSE" },
           { q: "Some sweet drinks have a lot of sugar in them.", answer: "TRUE" },
           { q: "Ms Thornton says that fruit is better for you than sweets.", answer: "TRUE" },
-          { q: "Fish sauce has very little salt in it.", answer: "FALSE" },
+          { q: "Ketchup has very little salt in it.", answer: "FALSE" },
           { q: "Ms Thornton thinks it is a good idea to watch videos while you eat.", answer: "FALSE" },
         ],
       },
@@ -114,7 +116,7 @@ export const A2_03: CourseUnit = {
       ["some: positive sentences", "British meals usually have some vegetables", "some + plural nouns or uncountable nouns: some eggs, some rice."],
       ["any: negatives and questions", "Many students go to school without any breakfast", "Use any after not and without, and in questions: Do you have any fruit?"],
       ["many / much: questions and negatives", "How many times a week do you eat in front of a screen?", "many + plural nouns; much + uncountable nouns: How much fried food do you eat?"],
-      ["a lot of: positive sentences", "Fish sauce, instant noodles and crisps have a lot of salt", "a lot of goes with both kinds: a lot of salt, a lot of young people."],
+      ["a lot of: positive sentences", "Ketchup, instant noodles and crisps have a lot of salt", "a lot of goes with both kinds: a lot of salt, a lot of young people."],
     ],
     signals: {
       head: ["", "Countable (eggs)", "Uncountable (rice)"],
@@ -209,20 +211,21 @@ export const A2_03: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why didn't Liam have breakfast?", options: ["He wasn't hungry.", "He got up late.", "He doesn't like breakfast."], answer: 1 },
+          { q: "How did Liam feel at training?", options: ["tired", "hungry", "happy"], answer: 0 },
+          { q: "What does the coach say about Liam's lunch?", options: ["It had too much oil and sugar.", "It was too small.", "It was perfect."], answer: 0 },
           { q: "What does the coach think of Liam's dinner?", options: ["It was perfect.", "It had too much oil.", "It was too small."], answer: 0 },
           { q: "What does the coach say about cola?", options: ["Never drink it.", "Drink it after training.", "Don't drink it every day."], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "Note completion",
-        instruction: "Listen again. Complete Liam's food diary. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key Listening Part 2: Gap fill",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
-          "Breakfast: [[nothing]]",
           "10 a.m. snack: a packet of [[crisps]]",
           "Lunch: fried rice and a can of [[cola]]",
           "Water: about [[2|two]] glasses",
@@ -269,70 +272,87 @@ export const A2_03: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
     part1: [
+      "What's your name? Where do you live?",
       "What do you usually eat for breakfast?",
       "How much water do you drink every day?",
       "Do you like cooking? Why or why not?",
-      "Is there any food that you don't like? Why?",
+      "Tell me about a food that you don't like.",
     ],
-    card: {
-      cue: "Describe a healthy meal that you often eat.",
-      points: ["what the meal is", "what is in it", "when and where you eat it"],
-      explain: "and explain why you like it.",
+    pictures: ["A: fruit and vegetables", "B: pizza", "C: chocolate cake", "D: fish and chips", "E: salad"],
+    collab: {
+      task: "Here are some different kinds of food.",
+      question: "Do you like eating these foods? Say why or why not.",
+      prompts: ["fruit and vegetables", "pizza", "chocolate cake", "fish and chips", "salad"],
+      decide: "Which of these foods is the healthiest? Why?",
     },
-    notes: ["fish pie: fish in a white sauce with potato on top", "fish, prawns, milk, peas, herbs, mashed potato", "Sunday lunch at Grandma's house, with some green beans", "healthy: not much oil, a lot of vegetables", "like it: warm, soft, a little salty; family time"],
     model: {
-      band: "around Band 4",
-      text:
-        "I want to talk about fish pie. It's a traditional British dish, and my family often makes it in London.\n\nThere is a lot of fish in it, and there are some prawns, some milk and some peas. My grandmother also puts in some fresh herbs and puts mashed potato on top.\n\nWe usually eat it for lunch on Sundays at my grandmother's house. We have it with some green beans.\n\nI think it is a healthy meal because there isn't much oil and there are a lot of vegetables. I like it because it is warm, soft and a little salty. Also, I eat it with my family, so it makes me happy.",
+      band: "A2 Key: a strong answer (Grade A)",
+      text: "A: Do you like eating fruit and vegetables?\nB: Yes, I do. I eat an apple every day. What about you?\nA: I like fruit, but I don't like vegetables very much. I love pizza!\nB: Me too, but there's a lot of cheese in it. Do you like chocolate cake?\nA: Yes, it's delicious, but it has a lot of sugar. I like fish and chips too.\nB: I don't. There's too much oil. I think salad is the healthiest food.\nA: Maybe, but it's boring!",
     },
-    part3: [
-      "Do young people in your country eat more fast food now? Why?",
-      "Should schools sell sweet drinks? Why or why not?",
-      "Is it easy to eat healthy food in a big city?",
-    ],
+    part4: ["Do young people eat more fast food now? Why?", "Should schools sell sweet drinks? Why or why not?"],
     phrases: [
-      "I usually have … for breakfast.",
-      "There is a lot of … in it.",
-      "There isn't much … and there aren't many …",
-      "I think it is healthy because …",
-      "I try to eat …",
-      "I don't eat much …, because …",
+      "Do you like eating …?",
+      "I eat … every day.",
+      "There's a lot of … in it.",
+      "There's too much …",
+      "I think … is the healthiest.",
+      "Maybe, but …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email",
+        label: "Writing 1 · A2 Key Part 6 (message)",
         task: 2,
-        prompt:
-          "Your friend Danny writes: \"I always feel tired at school, and I eat a lot of instant noodles. What do you eat on a normal day? Have you got any tips for me?\" Write an email to Danny. Tell him what you eat on a normal day and give him two tips.",
-        target: "60–90 words",
+        prompt: "Your friend Danny says he always feels tired at school. Write a message to Danny.\n\nIn your message:\n• say what you eat for breakfast\n• say what you drink every day\n• give Danny one tip",
+        notes: ["breakfast", "drink", "tip"],
+        target: "Write 25 words or more.",
         plan: [
-          { role: "Opening", idea: "Thank Danny; say you are sorry he is tired", develop: ["Thanks for your email."] },
-          { role: "My day", idea: "Breakfast, lunch, drinks", develop: ["I have a bowl of … / some …", "I don't drink much …, but I drink a lot of …"] },
-          { role: "Tips", idea: "Two tips with a reason", develop: ["First, don't …, because …", "Second, always …"] },
-          { role: "Close", idea: "A friendly ending", develop: ["Take care,"] },
+          {
+            role: "Point 1",
+            idea: "Breakfast, with a bowl of / some",
+            develop: ["I usually have a bowl of … for breakfast."],
+          },
+          {
+            role: "Point 2",
+            idea: "a lot of / not much",
+            develop: ["I drink a lot of water, and I don't drink much cola."],
+          },
+          {
+            role: "Point 3",
+            idea: "A tip",
+            develop: ["Don't …, because …"],
+          },
         ],
-        model:
-          "Hi Danny,\n\nThanks for your email. Sorry you're tired!\n\nOn a normal day, I have a bowl of porridge or some yoghurt for breakfast. For lunch, I eat rice, some fish or meat and a lot of vegetables. I don't drink much cola, but I drink a lot of water.\n\nHere are two tips. First, don't eat instant noodles every day, because they have a lot of salt. Second, always have breakfast. It gives you energy.\n\nTake care,\nLily",
+        model: "Hi Danny,\n\nI usually have a bowl of porridge and some fruit for breakfast. I drink a lot of water, but I don't drink much cola. My tip: don't eat instant noodles every day, because they have a lot of salt!\n\nLily",
+        trap: "Check the nouns: a lot of water, some fruit, not much cola (no -s on uncountable nouns).",
       },
       {
-        label: "Writing 2 · Description",
+        label: "Writing 2 · A2 Key Part 7 (picture story)",
         task: 2,
-        prompt:
-          "Your class is making a recipe book of healthy dishes. Describe your favourite healthy dish. Say what it is, what is in it and why it is good for you.",
-        target: "60–90 words",
+        prompt: "Look at the three pictures. Write the story shown in the pictures.\n\nPicture 1: A boy is running to school. He is eating a packet of crisps.\n\nPicture 2: In class, the boy is yawning, and his teacher looks worried.\n\nPicture 3: The next morning, the boy is eating porridge and fruit at the table with his mum.",
+        target: "Write 35 words or more.",
         plan: [
-          { role: "Introduce", idea: "Name of the dish and where it is from", develop: ["My favourite healthy dish is …"] },
-          { role: "What is in it", idea: "The food you need", develop: ["some …, a few …, a lot of …"] },
-          { role: "How", idea: "One or two simple steps", develop: ["You roll / boil / steam …"] },
-          { role: "Why it is healthy", idea: "One or two reasons", develop: ["… because there are a lot of … and not much …"] },
+          {
+            role: "Picture 1",
+            idea: "Who, what he did",
+            develop: ["Ben got up late, so he …"],
+          },
+          {
+            role: "Picture 2",
+            idea: "What happened at school",
+            develop: ["In class, he felt …"],
+          },
+          {
+            role: "Picture 3",
+            idea: "The change",
+            develop: ["The next morning, …"],
+          },
         ],
-        model:
-          "My favourite healthy dish is fresh spring rolls. They are easy to make at home.\n\nTo make them, you need some rice paper, some rice noodles, a few prawns and a lot of fresh vegetables, like lettuce and herbs. You roll everything in the rice paper. You don't cook them in oil.\n\nFresh spring rolls are good for you because there are a lot of vegetables in them and not much fat. I eat them with a little peanut sauce. They're delicious!",
-        trap: "Check the nouns: \"a lot of vegetables\" and \"some rice\", not \"a lot of vegetable\" or \"some rices\".",
+        model: "Ben got up late, so he didn't have any breakfast. He ate a packet of crisps on the way to school. In class, he felt very tired, and he couldn't listen to his teacher. The next morning, he got up early and had porridge and some fruit with his mum.",
       },
     ],
   },

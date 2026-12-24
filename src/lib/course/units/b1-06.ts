@@ -8,14 +8,14 @@ export const B1_06: CourseUnit = {
   title: "Life online",
   theme: "Technology",
   topic: "science",
-  ielts: "Writing Task 2: advantages and disadvantages (short version); giving opinions in a discussion",
+  ielts: "B1 Preliminary Reading Part 3 and Listening Parts 3–4; Speaking: interview and a photograph; Writing: a Part 1 email and a Part 2 story",
   goals: [
     "read an opinion article about social media and follow the writer's argument",
     "use the first and second conditional to talk about real and imagined situations",
     "understand a discussion between students about a social media break",
     "break long sentences into chunks when you speak",
-    "talk about a website or app you find useful for one to two minutes",
-    "write an email of advice and a short advantages and disadvantages essay",
+    "describe a photograph and discuss ideas for less screen time with a partner (B1 Preliminary Speaking Parts 2–3)",
+    "write a B1 Preliminary email of advice and a story",
   ],
 
   warmup: {
@@ -42,17 +42,19 @@ export const B1_06: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "B1 Preliminary Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "What was the teacher's challenge?", options: ["to stop using phones completely for a week", "to stop using social media for a week", "to post something new every day"], answer: 1 },
-          { q: "What happened on the third day?", options: ["Chloe started reading a novel on the bus.", "Chloe went back to social media.", "Chloe went to a birthday party."], answer: 0 },
-          { q: "What is the writer's opinion at the end?", options: ["Teenagers should not use social media at all.", "Social media is only useful for school work.", "Social media is useful, but people need some rules."], answer: 2 },
+          { q: "What was the teacher's challenge?", options: ["to stop using phones completely for a week", "to stop using social media for a week", "to post something new every day", "to use phones only for homework"], answer: 1 },
+          { q: "How did the writer feel during the first two days?", options: ["calm and relaxed", "bored and left out", "happy to have more free time", "angry with the teacher"], answer: 1 },
+          { q: "Why does the writer mention her uncle in Japan?", options: ["to show that social media helps families stay in touch", "to explain why she wants to work abroad", "to give an example of someone who never uses social media", "to show that apps are different in other countries"], answer: 0 },
+          { q: "What does the writer say about people's posts online?", options: ["They show what life is really like.", "They usually show only the best moments.", "They are mostly about school.", "They help people feel calmer."], answer: 1 },
+          { q: "What is the writer's opinion at the end?", options: ["Teenagers should not use social media at all.", "Social media is only useful for school work.", "Social media is useful, but people need some rules.", "Everyone should try a month offline."], answer: 2 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -65,7 +67,7 @@ export const B1_06: CourseUnit = {
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs B, D and E from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Apps that never let us stop",
@@ -83,7 +85,7 @@ export const B1_06: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "At first, Chloe picked up her phone more than [[fifty times|50 times]] a day.",
@@ -236,18 +238,21 @@ export const B1_06: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "B1 Preliminary Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "Why is Dylan worried about the break at first?", options: ["He thinks the club page will lose followers.", "He needs social media for his studies.", "He doesn't like board games."], answer: 0 },
+          { q: "How does Dylan feel about the break at first?", options: ["excited", "unsure", "angry"], answer: 1 },
+          { q: "Why is Dylan worried about the break?", options: ["He thinks the club page will lose followers.", "He needs social media for his studies.", "He doesn't like board games."], answer: 0 },
           { q: "What happened when Sophie stopped using social media for a month?", options: ["She felt lonely.", "She slept much better.", "She read more books."], answer: 1 },
+          { q: "How did Lily feel about her screen time?", options: ["She was surprised that it was so high.", "She thought it was normal.", "She was pleased that it was lower than before."], answer: 0 },
+          { q: "According to Sophie, what can the students still use during the break?", options: ["video apps", "photo apps", "messages"], answer: 2 },
           { q: "What advice does Dylan give Lily at the end?", options: ["to turn off her phone at night", "to tell her mum about the break", "to delete the video app, not just log out"], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B1 Preliminary Listening Part 3: Gap fill",
+        instruction: "For each question, write the correct answer in the gap. Write one or two words or a number or a date or a time.",
         items: [
           "Length of the break: [[10|ten]] days",
           "Lily's screen time last week: [[6|six]] hours a day",
@@ -294,76 +299,112 @@ export const B1_06: CourseUnit = {
   },
 
   speaking: {
+    exam: "B1 Preliminary",
     part1: [
+      "What's your name? Where do you live?",
       "How much time do you spend online every day?",
       "What do you usually use the internet for?",
       "Do you prefer to read the news on your phone or on paper? Why?",
       "If you had no internet for a day, what would you do?",
     ],
-    card: {
-      cue: "Describe a website or app that you find useful.",
-      points: ["what it is", "how you found it", "what you use it for"],
-      explain: "and explain why it is useful to you.",
-    },
-    notes: [
-      "dictionary app, English to Spanish, free",
-      "found it in Grade 10: teacher showed our class",
-      "use: new words, examples, pronunciation, my own lists",
-      "review 15 minutes on the bus every morning",
-      "useful: works offline, better vocab; if I lost it, feel lost",
+    pictures: [
+      "A group of teenagers are sitting together on a bench in a park, but they are all looking at their phones. Nobody is talking, and one boy is wearing headphones.",
+      "A family is playing a board game at the kitchen table in the evening. Everybody is laughing, and their phones are in a box on the shelf behind them.",
     ],
-    model: {
-      band: "around Band 6",
-      text:
-        "I'd like to talk about a dictionary app that I use almost every day. It's an English to Spanish dictionary, and it's completely free.\n\nI found it when I was in Grade 10. My English teacher showed it to our class, because many of us used to translate whole sentences online, and our writing was full of strange mistakes.\n\nI mainly use it for new words. When I look up a word, the app shows me the meaning, some example sentences and the pronunciation, so I can listen and repeat. I also save words in my own lists, and I review them for about fifteen minutes on the bus every morning.\n\nI think it's really useful for two reasons. First, it works offline, so I can use it anywhere. Second, it has helped my vocabulary a lot. Honestly, if I lost this app tomorrow, I would feel quite lost, because it's like a teacher in my pocket.",
+    longTurn: {
+      task: "Now, I'd like each of you to talk on your own about something. I'm going to give each of you a photograph and I'd like you to talk about it.",
+      question: "Tell us what you can see in your photograph.",
+      partner: "",
     },
-    part3: [
+    collab: {
+      task: "Some students want to spend less time on their phones. Here are some ideas that could help them.",
+      question: "Talk together about how easy or difficult each idea would be.",
+      prompts: [
+        "no phones at dinner",
+        "turning off notifications",
+        "a new hobby",
+        "leaving the phone in another room at night",
+        "using an app that limits screen time",
+      ],
+      decide: "Which idea would be the easiest to keep?",
+    },
+    model: {
+      band: "B1 Preliminary: a strong answer (Grade A)",
+      text: "In my photograph, there are four or five teenagers in a park. They're sitting together on a long bench, but they aren't talking to each other. Everyone is looking at their phone.\n\nOn the right, there's a boy with headphones. Maybe he's watching a video or listening to music. The weather looks nice and sunny, and there are trees behind them, so it's a shame that nobody is looking around.\n\nI think this picture shows a common problem. If they put their phones away, they'd probably have more fun together.",
+    },
+    part4: [
       "What are the advantages and disadvantages of children using smartphones?",
       "Do you think people will spend more or less time online in the future? Why?",
       "Should schools teach students how to use social media safely?",
+      "How did people keep in touch before the internet?",
     ],
     phrases: [
-      "I'd like to talk about …",
-      "I mainly use it for …",
-      "I think it's really useful for two reasons.",
-      "First, … Second, …",
-      "If I lost …, I would …",
-      "Honestly, …",
+      "In my photograph, there are …",
+      "On the right / left, there's …",
+      "Maybe he's …",
+      "It's a shame that …",
+      "I think this picture shows …",
+      "If they …, they'd …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email",
+        label: "Writing 1 · B1 Preliminary Part 1 (email)",
         task: 2,
-        prompt:
-          "Your cousin Leo, who is 14, has written to you. He says he spends too much time on his phone and his school results are getting worse. Write an email to Leo. In your email, show that you understand, give him two or three pieces of advice, and say how you can help.",
-        target: "100–130 words",
+        prompt: "Read this email from your English-speaking friend Leo and the notes you have made.\n\nFrom: Leo\n\nHi! Can I ask you something? I spend way too much time on my phone. (1)\n\nMy school results are getting worse, and my parents are angry. (2)\n\nWhat should I do? (3)\n\nCan you help me? (4)\n\nLeo",
+        notes: ["Don't worry!", "Show I understand", "Give two ideas", "Suggest doing something together"],
+        instruction: "Write your email to Leo using all the notes.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Opening", idea: "Thank him and show you understand", develop: ["you're not the only one"] },
-          { role: "Advice", idea: "Two or three clear ideas", develop: ["First conditional: if you leave your phone…, you won't…", "If I were you, I'd…"] },
-          { role: "Help", idea: "Offer to do something together", develop: ["Why don't we…?", "If you come, I'll…"] },
-          { role: "Close", idea: "Ask him to write back; sign off", develop: ["Tell me how it goes!", "Take care,"] },
+          {
+            role: "Opening",
+            idea: "Reassure Leo (note 1)",
+            develop: ["Don't worry, you're not the only one!"],
+          },
+          {
+            role: "Note 2",
+            idea: "Show you understand",
+            develop: ["I know how you feel. Last year, I …"],
+          },
+          {
+            role: "Note 3",
+            idea: "Two ideas with if",
+            develop: ["If you leave your phone …, you won't …", "If I were you, I'd …"],
+          },
+          {
+            role: "Note 4 and close",
+            idea: "Suggest an activity together; sign off",
+            develop: ["Why don't we …?", "Take care,"],
+          },
         ],
-        model:
-          "Hi Leo,\n\nThanks for your email. Don't worry, you're not the only one! Lots of my friends have the same problem.\n\nHere are a few ideas. First, if you leave your phone in another room while you study, you won't check it every five minutes. Second, turn off notifications in the evening. If I were you, I'd also delete one or two video apps for a while, because they are the hardest to stop.\n\nYou could also find a hobby that keeps you away from screens. Why don't we go cycling around Richmond Park on Sunday mornings? If you come, I'll bring my camera and teach you to take good photos.\n\nTell me how it goes!\n\nTake care,\nSarah",
+        model: "Hi Leo,\n\nDon't worry, you're not the only one!\n\nI know how you feel. Last year, my marks went down too, and my parents weren't happy at all.\n\nHere are two ideas. First, if you leave your phone in another room while you study, you won't check it every five minutes. Second, if I were you, I'd turn off notifications in the evening.\n\nWhy don't we go cycling in Richmond Park on Sunday mornings? If you come, I'll teach you to take good photos with my camera.\n\nTell me how it goes!\n\nTake care,\nSarah",
+        trap: "First conditional for real situations: if + present, will. Second conditional for advice and imagined situations: If I were you, I'd …",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (short version)",
+        label: "Writing 2 · B1 Preliminary Part 2 (story)",
         task: 2,
-        prompt:
-          "Write about the following topic: More and more teenagers now use social media every day. What are the advantages and disadvantages of this? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
-        target: "130–160 words at B1 (the real test asks for at least 250 words)",
+        prompt: "Your English teacher has asked you to write a story.\n\nYour story must begin with this sentence:\n\nThe moment my phone died, I realised I didn't know where I was.\n\nWrite your story.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Introduction", idea: "Say the topic in your own words; say there are both sides", develop: ["Nowadays, many teenagers…", "This has some clear advantages, but…"] },
-          { role: "Body 1", idea: "Advantages, with one example", develop: ["keep in touch with family abroad", "learn new skills from free videos"] },
-          { role: "Body 2", idea: "Disadvantages, with one example", develop: ["sleep and studies: apps keep users online", "comparing themselves with others"] },
-          { role: "Conclusion", idea: "Sum up; a short opinion", develop: ["if teenagers use it for a limited time, the advantages will be greater"] },
+          {
+            role: "Beginning",
+            idea: "Use the first sentence; where you were and why",
+            develop: ["I was in a new city …"],
+          },
+          {
+            role: "Middle",
+            idea: "What you did without your phone",
+            develop: ["I asked …", "I followed …"],
+          },
+          {
+            role: "End",
+            idea: "How it ended and what you learnt",
+            develop: ["Since then, I …", "Now I always …"],
+          },
         ],
-        model:
-          "Nowadays, many teenagers spend time on social media every day. This has some clear advantages, but it also has several disadvantages.\n\nOn the one hand, social media helps young people keep in touch with friends and relatives. For example, a student whose parents work abroad can talk to them every evening. It is also a useful way to learn new skills, such as drawing or cooking, from free videos.\n\nOn the other hand, social media can harm teenagers' sleep and studies. Many apps are designed to keep users online for hours, so students often go to bed late. In addition, some young people compare themselves with others online and feel unhappy about their own lives.\n\nIn conclusion, social media has both benefits and drawbacks. In my opinion, if teenagers use it for a limited time each day, the advantages will be greater than the disadvantages.",
-        trap: "The question asks about advantages AND disadvantages, so write one body paragraph for each side and give an example in each. In the conclusion, remember the first conditional: \"if teenagers use it\", not \"if teenagers will use it\".",
+        model: "The moment my phone died, I realised I didn't know where I was. I had come to Edinburgh for a concert, and I was using a map app to find my hotel.\n\nAt first, I panicked. Then I saw an old man selling newspapers. I asked him for directions, and he drew a little map on the back of a newspaper. \"Turn left at the castle,\" he said. \"You can't miss it.\"\n\nTwenty minutes later, I was at the hotel. I still have his map, and now I always look around me, not just at my phone.",
       },
     ],
   },

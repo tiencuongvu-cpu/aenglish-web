@@ -8,7 +8,7 @@ export const A1_11: CourseUnit = {
   title: "Last weekend",
   theme: "The past",
   topic: "society",
-  ielts: "Speaking Part 1 starter: talk about your last weekend in the past simple",
+  ielts: "Foundation for A2 Key: Reading Part 3 and Listening Parts 2–3 at A1 level; Speaking: an interview and a short discussion; Writing: a short message",
   goals: [
     "read a diary page and find what someone did and when",
     "use was / were and regular past simple verbs (-ed)",
@@ -40,13 +40,14 @@ export const A1_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key style: Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why was Oscar in bed until ten o'clock on Saturday?", options: ["He was ill.", "He was tired.", "It was cold."], answer: 1 },
           { q: "On Saturday afternoon, Oscar and his sister ___.", options: ["watched a film", "cycled to the park", "cooked lunch"], answer: 0 },
           { q: "On Sunday, the weather was ___.", options: ["rainy", "cold", "sunny"], answer: 2 },
           { q: "Who visited Oscar's family on Sunday evening?", options: ["his grandparents", "his friend Adam", "his teacher"], answer: 0 },
+          { q: "What did Oscar and Adam do on Sunday morning?", options: ["They played football in the park.", "They watched a film.", "They visited their grandparents."], answer: 0 },
         ],
       },
       {
@@ -204,22 +205,23 @@ export const A1_11: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key style: Listening Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Where does Mia's aunt live?", options: ["in London", "in Coventry", "in Liverpool"], answer: 1 },
           { q: "Why was Tom at home on Saturday?", options: ["He was ill.", "It rained.", "He was busy."], answer: 0 },
           { q: "Tom's lasagne was ___.", options: ["very good", "OK", "terrible"], answer: 2 },
+          { q: "How was Mia's weekend?", options: ["great", "boring", "terrible"], answer: 0 },
+          { q: "What does Mia say at the end?", options: ["Tom can come to her house next Sunday.", "Tom can cook lunch for her aunt.", "Tom can play basketball with her."], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Complete the sentences",
-        instruction: "Listen again. Complete the sentences. Write ONE WORD OR A NUMBER for each answer.",
+        title: "A2 Key style: Listening Part 2 (gap fill)",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Mia's aunt moved to Coventry [[two|2]] years ago.",
           "Mia's aunt lives about one hour away by [[bus]].",
-          "Mia and her aunt talked all [[afternoon]].",
           "On Sunday, Tom played [[basketball]] with his cousins.",
           "They played for [[three|3]] hours.",
           "Yesterday evening, Tom watched a [[cooking]] show.",
@@ -263,35 +265,33 @@ export const A1_11: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
+    practice: "Practice in the format of the Cambridge A2 Key Speaking test, at A1 level",
     part1: [
+      "What's your name?",
       "What do you usually do at the weekend?",
       "Where were you last Saturday?",
-      "Who do you like to spend your weekend with?",
       "What was the weather like last weekend?",
     ],
-    card: {
-      cue: "Describe your last weekend.",
-      points: ["where you were", "who you were with", "two or three activities"],
-      explain: "and say if it was a good weekend.",
+    pictures: ["A: staying in bed", "B: playing football", "C: watching a film", "D: visiting grandparents", "E: cooking with family"],
+    collab: {
+      task: "Here are some things to do at the weekend.",
+      question: "Do you like doing these things at the weekend? Say why or why not.",
+      prompts: ["staying in bed", "playing sport", "watching films", "visiting family", "cooking"],
+      decide: "Which is the best thing to do on a Sunday?",
     },
-    notes: ["Saturday: at home, rained all day", "cleaned room, cooked noodles with brother", "Sunday: visited grandparents, Croydon", "played chess with grandpa, talked a lot", "good weekend, a little tired"],
     model: {
-      band: "A1 model",
-      text:
-        "I'd like to talk about my last weekend. On Saturday, I was at home because it rained all day. In the morning, I cleaned my room. Then I cooked noodles with my brother. They were not very good! On Sunday, I visited my grandparents in Croydon. I played chess with my grandpa, and we talked a lot. It was a good weekend, but I was a little tired on Sunday evening.",
+      band: "A1: a strong answer",
+      text: "A: Do you like staying in bed at the weekend?\nB: Yes, I do! Last Saturday, I stayed in bed until ten. What about you?\nA: I played football with my friends. I like sport.\nB: I watched a film with my sister. It was great.\nA: Visiting family is nice too. My grandparents visited us last Sunday.\nB: I like cooking, but I'm not very good!\nA: I think playing sport is the best thing on a Sunday.\nB: For me, it's a film!",
     },
-    part3: [
-      "What do families in your country often do at the weekend?",
-      "Do you like to stay at home or go out at the weekend?",
-      "Is the weekend important for students? Why?",
-    ],
+    part4: ["What do young people in your country do at the weekend?", "Who do you like to spend your weekend with?"],
     phrases: [
-      "How was your weekend?",
-      "On Saturday morning, I …",
-      "Then I …",
-      "After that, we …",
-      "In the evening, …",
-      "It was great / OK / terrible.",
+      "Do you like … at the weekend?",
+      "Last Saturday, I …",
+      "It was great.",
+      "… visited us last Sunday.",
+      "I like …, but I'm not very good!",
+      "For me, it's …",
     ],
   },
 

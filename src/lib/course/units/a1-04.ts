@@ -8,7 +8,7 @@ export const A1_04: CourseUnit = {
   title: "My home",
   theme: "Home",
   topic: "places",
-  ielts: "Foundation: describe a place and say where things are, a first step towards Speaking Part 2 descriptions and Listening maps and plans",
+  ielts: "Foundation for A2 Key: Reading Part 3 and Listening Parts 2–3 at A1 level; Speaking: an interview and a short discussion; Writing: a short message",
   goals: [
     "name the rooms and furniture in a home",
     "use there is and there are in sentences, negatives and questions",
@@ -41,13 +41,14 @@ export const A1_04: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key style: Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "The flat is on the ___ floor.", options: ["third", "fifth", "tenth"], answer: 1 },
           { q: "What is next to the building?", options: ["a supermarket", "a school", "a park"], answer: 0 },
           { q: "Where is the washing machine?", options: ["in the kitchen", "in the bathroom", "on the balcony"], answer: 2 },
           { q: "How many bedrooms are there?", options: ["one", "three", "two"], answer: 2 },
+          { q: "What is there in the small bedroom?", options: ["a double bed", "a bed and a desk", "a sofa and a TV"], answer: 1 },
         ],
       },
       {
@@ -211,22 +212,23 @@ export const A1_04: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key style: Listening Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Mia's new room is ___.", options: ["big and nice", "small but nice", "small and dirty"], answer: 1 },
           { q: "Where is the bathroom?", options: ["next to Mia's room", "in the kitchen", "under the window"], answer: 0 },
           { q: "Is there a TV in Mia's room?", options: ["Yes, there is.", "Yes, it's on the desk.", "No, there isn't."], answer: 2 },
+          { q: "Who is Mia talking to?", options: ["her mum", "her friend", "a student"], answer: 0 },
+          { q: "What does Mia say about the other students?", options: ["They're very friendly.", "They're noisy.", "They aren't at home."], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Complete the notes",
-        instruction: "Listen again. Complete the notes. Write ONE WORD OR A NUMBER for each answer.",
+        title: "A2 Key style: Listening Part 2 (gap fill)",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Bed: next to the [[door]]",
           "Desk: under the [[window]]",
-          "On the desk: a [[lamp]]",
           "Cupboard: one, [[white]]",
           "Kitchen: for [[6|six]] students",
           "In the kitchen: two [[fridges]] and one big table",
@@ -269,35 +271,28 @@ export const A1_04: CourseUnit = {
   },
 
   speaking: {
-    part1: [
-      "Is your home a house or a flat?",
-      "How many rooms are there in your home?",
-      "What's in your bedroom?",
-      "Is there a balcony in your home?",
-    ],
-    card: {
-      cue: "Describe your bedroom.",
-      points: ["where it is in your home", "the furniture in it", "where your things are"],
-      explain: "and say why it is a good room for you.",
+    exam: "A2 Key",
+    practice: "Practice in the format of the Cambridge A2 Key Speaking test, at A1 level",
+    part1: ["What's your name?", "Is your home a house or a flat?", "How many rooms are there in your home?", "What's in your bedroom?"],
+    pictures: ["A: a bedroom", "B: a kitchen", "C: a living room", "D: a balcony", "E: a garden"],
+    collab: {
+      task: "Here are some places in a home.",
+      question: "Do you like these places? Say why or why not.",
+      prompts: ["a bedroom", "a kitchen", "a living room", "a balcony", "a garden"],
+      decide: "Which is the best place for studying?",
     },
-    notes: ["second floor, house in Lewisham", "small but nice", "bed, desk, small cupboard", "bed next to window; lamp on desk", "box under bed; quiet room"],
     model: {
-      band: "A1 model",
-      text:
-        "I want to talk about my bedroom. It's on the second floor of our house in Lewisham. It's small, but it's very nice. There's a bed, a desk and a small cupboard. The bed is next to the window. My desk is next to the bed, and there's a lamp on it. Under my bed, there's a big box for my shoes. It's a good room for me because it's quiet.",
+      band: "A1: a strong answer",
+      text: "A: Do you like your bedroom?\nB: Yes, I do. It's small, but it's quiet. What about you?\nA: I like my bedroom too. There's a big window. Do you like the kitchen?\nB: No, I don't. I can't cook! I like the living room. There's a big sofa.\nA: A garden is nice, but there isn't a garden in my flat.\nB: There's a balcony in my home. There are some plants on it.\nA: I think the bedroom is the best place for studying. It's quiet.\nB: Yes, I agree.",
     },
-    part3: [
-      "Are homes in London big or small?",
-      "Is a flat or a house better for a family?",
-      "What is a good room for studying?",
-    ],
+    part4: ["Is a flat or a house better for a family?", "Are homes in your town big or small?"],
     phrases: [
-      "There's a … in my room.",
-      "There are two …",
-      "It's next to …",
-      "… is on / under the …",
+      "Do you like your …?",
       "It's small, but it's …",
-      "It's a good room for me because …",
+      "There's a … in my home.",
+      "There isn't a …",
+      "I think … is the best place for …",
+      "Yes, I agree.",
     ],
   },
 
@@ -320,11 +315,12 @@ export const A1_04: CourseUnit = {
         trap: "Use there are with two or more things: there are two cafés, not there is two cafés.",
       },
       {
-        label: "Writing 2 · A message about your room",
+        label: "Writing 2 · A2 Key style Part 6 (message)",
         task: 2,
         prompt:
-          "Your friend Ben, from Canada, writes: \"What's your bedroom like?\" Write a short message to Ben. Say what is in your room and where things are.",
-        target: "25–40 words",
+          "Your friend Ben, from Canada, writes: \"What's your bedroom like?\" Write a message to Ben.\n\nIn your message:\n• say what is in your room\n• say where things are\n• ask Ben a question",
+        notes: ["what is in it", "where things are", "a question"],
+        target: "Write 25 words or more.",
         plan: [
           { role: "Hello", idea: "Start the message", develop: ["Hi Ben,"] },
           { role: "My room", idea: "Two or three things and where they are", develop: ["There's a bed next to …", "My books are on …"] },

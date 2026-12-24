@@ -8,7 +8,7 @@ export const A1_09: CourseUnit = {
   title: "Shopping",
   theme: "Clothes and money",
   topic: "society",
-  ielts: "Speaking Part 1 starter: short answers about shopping and clothes",
+  ielts: "Foundation for A2 Key: Reading Part 3 and Listening Parts 2–3 at A1 level; Speaking: an interview and a short discussion; Writing: a short message",
   goals: [
     "read a short text about a market and find prices and facts",
     "ask about prices with How much and about numbers with How many",
@@ -40,13 +40,14 @@ export const A1_09: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key style: Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Where do Lily and her mum go every month?", options: ["to a shopping centre", "to a market", "to Lily's school"], answer: 1 },
           { q: "What does Lily need today?", options: ["a jacket for school", "a new bag", "some shoes"], answer: 0 },
           { q: "How much does Lily pay for the jacket?", options: ["£25", "£4.50", "£20"], answer: 2 },
           { q: "Who asks for three pairs of socks?", options: ["Lily", "Lily's mum", "the man in the sock shop"], answer: 1 },
+          { q: "How much are three pairs of socks?", options: ["£4.50", "£20", "£25"], answer: 0 },
         ],
       },
       {
@@ -208,24 +209,25 @@ export const A1_09: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key style: Listening Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Who is the T-shirt for?", options: ["Max's father", "Max's brother", "Max's friend"], answer: 1 },
           { q: "Why does Max buy the white T-shirt?", options: ["It's the right size.", "It's his brother's favourite colour.", "It's cheaper."], answer: 2 },
           { q: "How does Max pay?", options: ["by card", "in cash", "with his phone"], answer: 0 },
+          { q: "What colours are the T-shirts?", options: ["white, green and red", "black, blue and grey", "white, black and yellow"], answer: 0 },
+          { q: "What does Max ask for at the end?", options: ["a bag", "a cap", "a T-shirt"], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Complete the notes",
-        instruction: "Listen again. Complete the notes. Write ONE WORD OR A NUMBER for each answer.",
+        title: "A2 Key style: Listening Part 2 (gap fill)",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Brother's birthday: on [[Sunday]]",
           "T-shirt size: [[medium]]",
           "Green T-shirt: £[[18|eighteen]]",
           "Caps: £[[9|nine]] each",
-          "Colour of Max's cap: [[black]]",
           "Total: £[[21|twenty-one]]",
         ],
       },
@@ -267,46 +269,45 @@ export const A1_09: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
+    practice: "Practice in the format of the Cambridge A2 Key Speaking test, at A1 level",
     part1: [
+      "What's your name?",
       "Do you like shopping?",
       "Where do you usually buy clothes?",
       "What do you usually wear at the weekend?",
-      "Do you like markets? Why / why not?",
     ],
-    card: {
-      cue: "Describe something you like to wear.",
-      points: ["what it is", "what colour it is", "when you wear it"],
-      explain: "and say why you like it.",
+    pictures: ["A: a T-shirt", "B: a book", "C: a cap", "D: a birthday cake", "E: a phone case"],
+    collab: {
+      task: "Here are some presents for a friend.",
+      question: "Are these good presents? Say why or why not.",
+      prompts: ["a T-shirt", "a book", "a cap", "a cake", "a phone case"],
+      decide: "Which is the best present for a friend?",
     },
-    notes: ["white trainers, favourite shoes", "size 41, very comfortable", "wear: school, weekend, park", "shop near my house, not expensive", "like: light, good with all my clothes"],
     model: {
-      band: "A1 model",
-      text:
-        "I'd like to talk about my white trainers. They are my favourite shoes. They are size 41, and they are very comfortable. I wear them every day. I wear them to school, at the weekend and in the park. The shop is near my house, and the trainers are not expensive. I like them because they are light. I have a lot of T-shirts and jeans, and white is good with every colour.",
+      band: "A1: a strong answer",
+      text: "A: Is a T-shirt a good present?\nB: Yes, it is, but you need the right size. What about a book?\nA: I like books, but my friends don't read a lot.\nB: Ha! A cap is cheap, and it's nice in summer.\nA: Yes. A birthday cake is great. Everyone likes cake!\nB: That's true. And a phone case?\nA: It's OK. Everyone has a phone.\nB: I think a cake is the best present.\nA: Me too!",
     },
-    part3: [
-      "Do young people in your country like shopping online?",
-      "Is it better to shop at a market or in a shopping centre?",
-      "Do you like cheap clothes or expensive clothes? Why?",
-    ],
+    part4: ["Where do people in your town buy clothes?", "Do you like giving presents? Why?"],
     phrases: [
-      "Can I help you?",
-      "I'd like …, please.",
-      "How much is it? / How much are they?",
-      "Do you have a cheaper one?",
-      "Cash or card?",
-      "Here you are.",
+      "Is a … a good present?",
+      "…, but you need the right size.",
+      "… is cheap.",
+      "Everyone likes …!",
+      "That's true.",
+      "I think … is the best present.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing · A message",
+        label: "Writing · A2 Key style Part 6 (message)",
         task: 2,
         prompt:
-          "You are at a shopping centre. You want to buy a present for your friend Hannah, but you need help. Write a message to your sister. Say what you would like to buy and how much it is, and ask her one or two questions.",
-        target: "25–40 words",
+          "You are at a shopping centre. You want to buy a present for your friend Hannah, but you need help. Write a message to your sister.\n\nIn your message:\n• say what you would like to buy\n• say how much it is\n• ask your sister one or two questions",
+        notes: ["what to buy", "how much", "questions"],
+        target: "Write 25 words or more.",
         plan: [
           { role: "Hello", idea: "Start the message", develop: ["Hi Mia,"] },
           { role: "What and how much", idea: "Say what you'd like to buy and the price", develop: ["I'd like to buy … for …", "It's £…."] },

@@ -8,14 +8,14 @@ export const B1_08: CourseUnit = {
   title: "Places to visit",
   theme: "Travel and tourism",
   topic: "places",
-  ielts: "Speaking Part 2: describe a place you have visited",
+  ielts: "B1 Preliminary Reading Part 3 and Listening Parts 3–4; Speaking: interview and a photograph; Writing: a Part 1 email and a Part 2 story",
   goals: [
     "read a travel blog and find details about places, prices and times",
     "use defining relative clauses with who, which, that, where and whose",
     "understand two friends planning a weekend trip",
     "link words together in fast speech",
-    "describe a place you have visited for one to two minutes in IELTS Speaking Part 2",
-    "write an email to plan a trip and a short opinion essay about tourism",
+    "describe a travel photograph for about one minute in B1 Preliminary Speaking Part 2",
+    "write a B1 Preliminary email to plan a trip and a story",
   ],
 
   warmup: {
@@ -42,17 +42,19 @@ export const B1_08: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "B1 Preliminary Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "Why did Natalie choose Whitby?", options: ["She wanted somewhere less crowded.", "It was the cheapest place to fly to.", "Her family lives there."], answer: 0 },
-          { q: "What did Mrs Thornton do on the first evening?", options: ["She cooked dinner for the writer.", "She drew a map of local places.", "She took the writer to the beach."], answer: 1 },
-          { q: "What is the writer's advice at the end?", options: ["Stay in the new hotels by the beach.", "Visit in winter, when it is quiet.", "Use businesses that local families run."], answer: 2 },
+          { q: "Why did Natalie choose Whitby?", options: ["She wanted somewhere less crowded.", "It was the cheapest place to fly to.", "Her family lives there.", "She had been there as a child."], answer: 0 },
+          { q: "What did Mrs Thornton do on the first evening?", options: ["She cooked dinner for the writer.", "She drew a map of local places.", "She took the writer to the beach.", "She lent the writer a bike."], answer: 1 },
+          { q: "Why does the writer advise going to the bay early?", options: ["The bay gets crowded with tour groups.", "The sun is very strong later and there is little shade.", "The coast road closes at eleven.", "The seals leave in the afternoon."], answer: 1 },
+          { q: "What does the writer say about the boat trip?", options: ["It was too expensive.", "You should take your own food and drink.", "The boatman was new to the job.", "There were no seals that day."], answer: 1 },
+          { q: "What is the writer's advice at the end?", options: ["Stay in the new hotels by the beach.", "Visit in winter, when it is quiet.", "Use businesses that local families run.", "Travel by car to see more places."], answer: 2 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -65,7 +67,7 @@ export const B1_08: CourseUnit = {
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs C, D and E from the list of headings. There are more headings than paragraphs.",
         headings: [
           "A boat trip to clear water",
@@ -83,7 +85,7 @@ export const B1_08: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "The writer travelled from London on the [[early train]].",
@@ -120,7 +122,7 @@ export const B1_08: CourseUnit = {
         items: [
           "We [[hired]] bicycles and rode around the old town.",
           "It was so hot that we sat in the [[shade]] and drank lemonade.",
-          "From the top of the hill, there is a wonderful [[view]] of the rice fields.",
+          "From the top of the hill, there is a wonderful [[view]] of the valley.",
           "The train station was so [[crowded]] before Christmas that we could hardly move.",
           "Remember to [[book]] the hotel early, because it's a holiday weekend.",
           "We didn't go to a restaurant. We ate at a small [[stall]] in the night market.",
@@ -206,7 +208,7 @@ export const B1_08: CourseUnit = {
 
   listening: {
     title: "Planning a weekend away",
-    context: "You will hear two friends, Holly and Ben, planning a weekend trip from London to Malham.",
+    context: "You will hear two friends, Holly and Ben, planning a weekend trip from London to the Wye Valley.",
     speakers: {
       "Holly": "female, office worker in her twenties, organised and cheerful",
       Ben: "male, Australian, English teacher in London, relaxed",
@@ -236,18 +238,21 @@ export const B1_08: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "B1 Preliminary Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
+          { q: "Why does Ben want to go away?", options: ["He wants to leave the city for a while.", "He has never seen the Wye Valley.", "His cousin lives there."], answer: 0 },
+          { q: "How does Ben feel about the seven o'clock boat at first?", options: ["He thinks it is too early.", "He thinks it is too expensive.", "He thinks it will be crowded."], answer: 0 },
           { q: "Why does Holly want to take the first boat?", options: ["It is cheaper.", "It is quieter and cooler.", "The later boats are full."], answer: 1 },
+          { q: "Why will Holly book the homestay tonight?", options: ["The price will go up tomorrow.", "It has only a few rooms.", "Ben asked her to do it."], answer: 1 },
           { q: "Why is the cave a good place to visit?", options: ["It isn't in the guidebooks, so it's quiet.", "Ben has seen photos of it.", "It is next to the homestay."], answer: 0 },
           { q: "When will they travel to the Wye Valley?", options: ["early on Saturday morning", "on Sunday", "on Friday after work"], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B1 Preliminary Listening Part 3: Gap fill",
+        instruction: "For each question, write the correct answer in the gap. Write one or two words or a number or a date or a time.",
         items: [
           "Journey by bus: about [[3|three]] hours",
           "Homestay: run by a family who also keeps [[sheep]]",
@@ -294,76 +299,106 @@ export const B1_08: CourseUnit = {
   },
 
   speaking: {
+    exam: "B1 Preliminary",
     part1: [
+      "What's your name? Where do you live?",
       "Do you like travelling? Why or why not?",
       "How often do you go on holiday?",
-      "Do you prefer to travel alone or with other people?",
-      "What is a popular place for tourists in your city?",
+      "Do you prefer to travel alone or with other people? Why?",
+      "What is a popular place for tourists in your town?",
     ],
-    card: {
-      cue: "Describe a place you visited that you would like to visit again.",
-      points: ["where it is", "when you went there and who you went with", "what you did there"],
-      explain: "and explain why you would like to go back.",
+    pictures: [
+      "Two young people with big rucksacks are standing at a busy railway station, looking up at a timetable board. One of them is holding a paper map.",
+      "A family is having a picnic on a hill with a view of the sea. The children are eating sandwiches, and a dog is lying on the blanket next to them.",
+    ],
+    longTurn: {
+      task: "Now, I'd like each of you to talk on your own about something. I'm going to give each of you a photograph and I'd like you to talk about it.",
+      question: "Tell us what you can see in your photograph.",
+      partner: "",
     },
-    notes: [
-      "Keswick, Herefordshire: 4 or 5 hours by car",
-      "last December, with my family, 3 days",
-      "homestay run by a Thái family; owner's cooking amazing",
-      "green hills, fields of sheep, fresh milk",
-      "go back: peaceful, relaxed; next time in spring",
-    ],
+    collab: {
+      task: "Some friends are planning a weekend away together. Here are some places they could go.",
+      question: "Talk together about what they could do in each place.",
+      prompts: ["a big city", "a beach town", "a campsite in the mountains", "a farm stay in the countryside", "a theme park"],
+      decide: "Which place would be the best for a group of friends?",
+    },
     model: {
-      band: "around Band 6",
-      text:
-        "I'd like to talk about Keswick, a small town in the Lake District. It's about four or five hours by car from London, so it's a popular place for a weekend trip.\n\nI went there last December with my parents and my younger sister, and we stayed for three days. We stayed in a homestay that was run by a farming family. The owner was a man whose cooking was amazing, and every evening we ate dinner together around a fire.\n\nDuring the day, we walked through the hills, which were really green, even in winter. We also walked round a lake, and I took hundreds of photos. My sister's favourite thing was the fresh milk that you can buy everywhere.\n\nI'd really like to go back because it was so peaceful. In London, I'm always busy, but in Keswick, I felt really relaxed. Next time, I'd like to go in spring, when the lambs are born.",
+      band: "B1 Preliminary: a strong answer (Grade A)",
+      text: "In my photograph, I can see two young people at a railway station. They're both carrying big rucksacks, so I think they're going on a long trip, maybe a walking holiday.\n\nThey're looking up at the timetable board. The girl is holding a paper map, and the boy looks a bit worried. Perhaps their train is late, or perhaps they can't find the right platform. Behind them, there are lots of other people, so it must be a busy time of day.\n\nI'd like to travel like this one day. It looks exciting.",
     },
-    part3: [
+    part4: [
       "Why do people enjoy visiting new places?",
       "What are the good and bad effects of tourism on a small town?",
       "Do you think people will travel more or less in the future? Why?",
+      "Is it better to plan a holiday carefully or just go? Why?",
     ],
     phrases: [
-      "I'd like to talk about …, a … in …",
-      "It's about … hours by car from …",
-      "We stayed in a … that was run by …",
-      "My favourite thing was …",
-      "I'd really like to go back because …",
-      "Next time, I'd like to …",
+      "I can see two … who …",
+      "so I think they're …",
+      "Perhaps …, or perhaps …",
+      "It must be …",
+      "Behind them, there are …",
+      "I'd like to … one day.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email",
+        label: "Writing 1 · B1 Preliminary Part 1 (email)",
         task: 2,
-        prompt:
-          "You and your friend Kevin want to take a two-day trip together in the next school holiday. Write an email to Kevin. In your email, suggest a place to go, say how you will get there and where you will stay, and describe two things you can do there.",
-        target: "100–130 words",
+        prompt: "Read this email from your English-speaking friend Kevin and the notes you have made.\n\nFrom: Kevin\n\nHi! Have you thought about our trip in the summer holiday? (1)\n\nWhere should we go? (2)\n\nHow will we get there, and where can we stay? (3)\n\nWhat can we do there? (4)\n\nKevin",
+        notes: ["Yes!", "Suggest …", "Explain", "Give two ideas"],
+        instruction: "Write your email to Kevin using all the notes.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Opening", idea: "Suggest the place", develop: ["How about…? It's a … which is…"] },
-          { role: "Travel and stay", idea: "Transport and a place to stay", develop: ["We could take…", "a family who has a homestay"] },
-          { role: "Activities", idea: "Two things to do", develop: ["villages where people make…", "a market that opens on…"] },
-          { role: "Close", idea: "Ask for an answer; sign off", develop: ["What do you think? Let me know by…", "See you,"] },
+          {
+            role: "Opening",
+            idea: "Answer note 1",
+            develop: ["Yes, I've been thinking about it!"],
+          },
+          {
+            role: "Note 2",
+            idea: "Suggest a place, with a relative clause",
+            develop: ["How about …? It's a … which …"],
+          },
+          {
+            role: "Note 3",
+            idea: "Travel and a place to stay",
+            develop: ["We could take …", "My aunt knows a family who …"],
+          },
+          {
+            role: "Note 4 and close",
+            idea: "Two things to do; ask for an answer",
+            develop: ["First, … Second, …", "Let me know by Friday."],
+          },
         ],
-        model:
-          "Hi Kevin,\n\nI've got an idea for our trip in June. How about Grasmere? It's a green valley which is only about three and a half hours from London by bus.\n\nWe could take the early bus on Saturday morning. My aunt knows a family who has a homestay in a traditional stilt house, so we could stay there. It's cheap, and dinner is included.\n\nThere are two things I really want to do. First, we can hire bikes and ride through the rice fields to the villages where people make colourful scarves. Second, there's a small market that opens on Sunday morning, so we could buy presents for our families.\n\nWhat do you think? Let me know by Friday.\n\nSee you,\nFinn",
+        model: "Hi Kevin,\n\nYes, I've been thinking about it!\n\nHow about Grasmere? It's a village in the Lake District which is about four hours from London by train.\n\nWe could take the early train on Saturday morning. My aunt knows a family who runs a small guesthouse there, so we could stay with them. It's cheap, and breakfast is included.\n\nThere are two things I really want to do. First, we can hire bikes and ride round the lake. Second, there's a hill with an amazing view, so we could walk up and take some photos.\n\nWhat do you think? Let me know by Friday.\n\nSee you,\nFinn",
+        trap: "Use relative clauses (which, who, where) to add information about places and people.",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (short version)",
+        label: "Writing 2 · B1 Preliminary Part 2 (story)",
         task: 2,
-        prompt:
-          "Write about the following topic: Many small towns and villages are now popular with tourists. Do you think tourism is a good thing for these places? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
-        target: "130–160 words at B1 (the real test asks for at least 250 words)",
+        prompt: "Your English teacher has asked you to write a story.\n\nYour story must begin with this sentence:\n\nWhen we got off the bus, we realised that we were in the wrong town.\n\nWrite your story.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Introduction", idea: "Say the topic in your own words; give your opinion", develop: ["In my opinion, tourism is mostly good…, but only if…"] },
-          { role: "Body 1", idea: "The main benefit, with an example", develop: ["jobs: guides and cooks in villages where homestays are popular", "money stays with families who live there"] },
-          { role: "Body 2", idea: "The problems", develop: ["places that were quiet become crowded", "more rubbish; prices rise"] },
-          { role: "Conclusion", idea: "Repeat your opinion in new words", develop: ["more benefits than problems", "if local people are involved…"] },
+          {
+            role: "Beginning",
+            idea: "Use the first sentence; where you wanted to go",
+            develop: ["We were going to …, a town which …"],
+          },
+          {
+            role: "Middle",
+            idea: "What happened next; a person who helped",
+            develop: ["A woman who … told us …"],
+          },
+          {
+            role: "End",
+            idea: "How it ended",
+            develop: ["In the end, …", "It was the best mistake …"],
+          },
         ],
-        model:
-          "These days, tourists are visiting more and more small towns and villages. In my opinion, tourism is mostly good for these places, but only if it is managed carefully.\n\nThe main advantage is that tourism creates jobs. For example, in villages where homestays are popular, young people can work as guides or cooks instead of moving to big cities. Visitors also buy local products, so the money stays with the families who live there.\n\nHowever, tourism can also cause problems. Some places that were quiet before become crowded and noisy, and there is more rubbish in the streets. Prices can rise too, and this makes life harder for local people.\n\nIn conclusion, I believe tourism brings more benefits than problems. If local people are involved in the plans, a small town can welcome tourists and still keep its character.",
-        trap: "This question asks for your opinion, so give it clearly in the introduction AND in the conclusion, and make sure the two match. Do not repeat the pronoun in a relative clause: write \"the families who live there\", not \"the families who they live there\".",
+        model: "When we got off the bus, we realised that we were in the wrong town. My sister and I wanted to go to Keswick, a town which is famous for its lake, but we had taken the wrong bus.\n\nIt was getting dark, and the next bus wasn't until the morning. Then an old woman who was walking her dog stopped and asked if we were lost. She took us to a little café where her son worked, and he cooked us the best fish and chips I've ever had.\n\nIn the end, we stayed the night at a guesthouse nearby. It was the best mistake we ever made.",
       },
     ],
   },
@@ -391,12 +426,12 @@ export const B1_08: CourseUnit = {
       "the most beautiful cliffs I have ever seen",
       "run by local families",
       "in front of you",
-      "the dish that Malham is famous for",
+      "the dish that the valley is famous for",
     ],
     sentences: [
       "Visit soon, travel slowly, and choose places that are run by local families.",
       "My room cost £70 a night, and breakfast was included.",
-      "The main advantage is that tourism creates jobs.",
+      "My aunt knows a family who runs a small guesthouse there, so we could stay with them.",
     ],
   },
 

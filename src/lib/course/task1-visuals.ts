@@ -54,29 +54,6 @@ function fromTable(t: NonNullable<Task["table"]>, spec: Spec): Visual[] {
 const b = (type: MapFeature["type"], x: number, y: number, w: number, h: number, label?: string): MapFeature => ({ type, x, y, w, h, label });
 
 const SPECS: Record<string, Spec> = {
-  "A2-04#0": { k: "table" },
-  "B1-03#1": { k: "table" },
-  "B1-05#1": { k: "bar", unit: "% of students", horizontal: true },
-  "B1-07#1": {
-    k: "fixed",
-    visuals: [
-      {
-        kind: "process",
-        title: "Turning market food waste into compost",
-        steps: [
-          { label: "Collection", note: "from markets every evening", icon: "bin" },
-          { label: "Transport", note: "by truck to the compost centre", icon: "truck" },
-          { label: "Sorting", note: "plastic and metal removed by hand", icon: "hand" },
-          { label: "Shredding", note: "cut into small pieces by a machine", icon: "shredder" },
-          { label: "Mixing", note: "mixed with rice husks", icon: "mixer" },
-          { label: "Composting", note: "long piles, 8 weeks; turned every 3 days", icon: "heap" },
-          { label: "Screening", note: "large pieces removed", icon: "sieve" },
-          { label: "Bagging and sale", note: "20 kg bags sold to farmers", icon: "bag" },
-        ],
-      },
-    ],
-  },
-  "B1-12#1": { k: "line", unit: "thousands" },
   "I5-01#1": { k: "table" },
   "I5-02#0": { k: "bar", unit: "minutes" },
   "I5-03#1": { k: "pie", cols: [1, 2] },

@@ -8,7 +8,7 @@ export const B1_R2: CourseCheck = {
   title: "Review 2: Units 7–12",
   covers: "Units 7–12",
   intro:
-    "This review brings together the grammar, vocabulary and IELTS skills from Units 7–12: the environment, travel, the news, money, the arts and describing trends. Try it under time (about 60 minutes), then check your answers and note the points you need to revise.",
+    "This review brings together the grammar, vocabulary and exam skills from Units 7–12: the environment, travel, the news, money, the arts and describing trends. Try it under time (about 60 minutes), then check your answers and note the points you need to revise.",
 
   reading: {
     title: "The turtle made of bottles",
@@ -31,7 +31,7 @@ export const B1_R2: CourseCheck = {
       },
       {
         kind: "tfng",
-        title: "B. IELTS Reading: True / False / Not Given",
+        title: "B. Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -42,7 +42,7 @@ export const B1_R2: CourseCheck = {
       },
       {
         kind: "gaps",
-        title: "C. IELTS Reading: Sentence completion",
+        title: "C. Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Before it is cut, the plastic is washed and sorted by [[colour]].",
@@ -132,19 +132,21 @@ export const B1_R2: CourseCheck = {
   ],
 
   speaking: [
-    "What do people in your town do to protect the environment?",
-    "How do you usually find out about the news?",
-    "Do you prefer to save money or spend it? Why?",
-    "Describe a place for tourists that you have visited. You should say where it is, when you went there, what you did there, and explain why you would or would not recommend it to others.",
-    "Why do people enjoy watching films together at the cinema instead of at home?",
+    "Part 1 (interview): What do people in your town do to protect the environment?",
+    "Part 1 (interview): How do you usually find out about the news?",
+    "Part 1 (interview): Do you prefer to save money or spend it? Why?",
+    "Part 2 (photograph, described in words): Candidate A: your photograph shows a family looking at a map in a busy old town. Candidate B: your photograph shows some friends watching a film at an outdoor cinema. Talk about your photograph for about one minute.",
+    "Part 3 (collaborative task): A town wants more tourists to visit. Here are some ideas: a music festival, cheaper hotels, a new museum, bike tours and a food market. Talk together for 2–3 minutes about how well each idea would work, and then decide which idea would bring the most visitors.",
+    "Part 4 (discussion): Why do people enjoy watching films together at the cinema instead of at home?",
+    "Part 4 (discussion): What are the good and bad effects of tourism on a town?",
   ],
 
   writing: {
     prompt:
-      "Some people think that tourism helps local communities, while others believe it causes more problems than it solves. Discuss both views and give your own opinion. (A short version of IELTS Writing Task 2.)",
-    target: "130–150 words at B1 (the real test asks for at least 250 words)",
+      "B1 Preliminary Part 2 (article). You see this announcement in an English-language magazine for teenagers.\n\nArticles wanted!\n\nIs tourism good for the place where you live? What could your town do to welcome visitors better?\n\nWrite an article answering these questions. The best articles will be published next month.\n\nWrite your article in about 100 words.",
+    target: "about 100 words (B1 Preliminary Part 2: the model has about 115 words)",
     model:
-      "Tourism has grown quickly in many parts of Britain in recent years. Some people think this is good for local communities, while others think it brings more problems.\n\nOn the one hand, tourism creates jobs. People who live in places like Bath can work in hotels, restaurants and shops, and the money that visitors spend stays in the local economy. Old buildings are also repaired because visitors want to see them.\n\nOn the other hand, tourism can damage the places that people come to see. Beaches are often polluted with plastic, and prices rise, so local families find it harder to live there.\n\nIn my opinion, tourism is mostly positive, although it needs to be managed carefully. If local people are involved in the planning, they will get the benefits and the problems will be smaller.",
+      "Welcome to our town!\n\nEvery summer, thousands of tourists come to my town to see the old castle and the beach. I think tourism is mostly good for us. It creates jobs in hotels, cafés and shops, and old buildings are repaired because visitors want to see them.\n\nHowever, it isn't perfect. The beach gets crowded, and there is more plastic in the sea.\n\nSo what could we do better? First, the town could put more recycling bins near the beach. Second, local people could offer walking tours, so that visitors learn about our history and the money stays in the town.\n\nIf we're careful, tourists and local people can both be happy.",
   },
 
   vnTip:

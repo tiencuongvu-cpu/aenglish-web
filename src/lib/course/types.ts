@@ -105,7 +105,11 @@ export type IeltsSpeaking = {
 };
 
 /**
- * Cambridge English Speaking (Core English B2 to C2), in the order of the real test.
+ * Cambridge English Speaking (Core English A1 to C2), in the order of the real test.
+ * A2 Key (also used for A1, at an easier level): Part 1 interview; Part 2 discussion with a partner about
+ * five pictures, then the examiner's follow-up questions. No long turn.
+ * B1 Preliminary: Part 1 interview; Part 2 long turn, each candidate describing one photograph for about a
+ * minute; Part 3 collaborative task (prompts, then decide); Part 4 discussion.
  * B2 First and C1 Advanced: Part 1 interview; Part 2 long turn on two photographs (B2 has two, C1 three
  * and the candidate talks about two); Part 3 collaborative task (two minutes on five prompts, then a
  * minute to decide); Part 4 discussion.
@@ -113,16 +117,19 @@ export type IeltsSpeaking = {
  * three minutes on all of them); Part 3 long turn on a card with a question and three ideas, then discussion.
  * The pictures are described in words, because the book prints no photographs.
  */
+export type CamExamName = "A2 Key" | "B1 Preliminary" | "B2 First" | "C1 Advanced" | "C2 Proficiency";
 export type CambridgeSpeaking = {
-  exam: "B2 First" | "C1 Advanced" | "C2 Proficiency";
+  exam: CamExamName;
+  /** A1: "Practice in the format of the Cambridge A2 Key Speaking test, at A1 level" (shown in place of "The Speaking test of …"). */
+  practice?: string;
   part1: string[];
   pictures: string[]; // "A", "B", "C" in order
-  /** B2/C1: what the two pictures show and the printed question; C2: the card's question and ideas. */
-  longTurn: { task: string; question: string; ideas?: string[]; partner: string };
+  /** B1: picture A for you, B for your partner; B2/C1: the pictures and the printed question; C2: the card's question and ideas. A2 Key has none. */
+  longTurn?: { task: string; question: string; ideas?: string[]; partner: string };
   /** B2/C1 Part 3 (prompts around the question); C2 Part 2 (first = the one-minute question on pictures A and B). */
   collab: { first?: string; task: string; question: string; prompts?: string[]; decide: string };
-  model: { text: string; band: string }; // the long turn
-  part4: string[]; // the discussion (C2: after the long turn)
+  model: { text: string; band: string }; // the long turn (A2 Key: a model discussion)
+  part4: string[]; // the discussion (C2: after the long turn; A2 Key: the examiner's follow-up questions)
   phrases: string[];
 };
 

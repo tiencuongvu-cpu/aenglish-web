@@ -8,14 +8,14 @@ export const A2_08: CourseUnit = {
   title: "Plans and dreams",
   theme: "The future",
   topic: "society",
-  ielts: "Speaking Part 1 starter: talk about your plans and arrangements",
+  ielts: "A2 Key Reading Part 3 and Listening Parts 2–3; Speaking: interview and a discussion; Writing: a Part 6 message and a Part 7 story",
   goals: [
     "read about young people's plans and dreams and find details",
     "use be going to, the present continuous and will to talk about the future",
     "invite people and make arrangements",
     "understand a phone call about a birthday picnic",
     "say the 'll contraction and won't clearly",
-    "write a message to invite a friend and a reply to an invitation",
+    "talk with a partner about ways to celebrate (A2 Key Speaking), and write an invitation message and a picture story",
   ],
 
   warmup: {
@@ -40,13 +40,14 @@ export const A2_08: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "What does Peter want to open?", options: ["a noodle shop", "a bakery", "a café"], answer: 1 },
+          { q: "What is Peter doing next month?", options: ["starting a baking course", "moving to France", "opening a shop"], answer: 0 },
           { q: "Who is Mia meeting on Sunday?", options: ["a doctor from a hospital", "her English teacher", "a medical student from her old school"], answer: 2 },
           { q: "How is Lucas going to travel to Glasgow?", options: ["by bicycle", "by motorbike", "by train"], answer: 0 },
-          { q: "Why does Peter leave quickly at the end?", options: ["He is late for his baking course.", "The noodle shop is busy.", "He has to meet Mia."], answer: 1 },
+          { q: "Why does Peter leave quickly at the end?", options: ["He is late for his baking course.", "The shop is busy, and he wants to help.", "His mum is calling him."], answer: 1 },
         ],
       },
       {
@@ -196,20 +197,21 @@ export const A2_08: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why is Nina calling Tom?", options: ["to invite him to a birthday picnic", "to ask him to play football", "to plan a trip to York"], answer: 0 },
+          { q: "What is Tom doing on Saturday morning?", options: ["working", "playing football", "shopping"], answer: 1 },
           { q: "What is Tom going to bring?", options: ["a cake", "some mangoes", "a map"], answer: 1 },
+          { q: "How is Tom going to get to the picnic?", options: ["Nina is going to pick him up.", "He is going to walk.", "He is going to take a bus."], answer: 0 },
           { q: "What is Nina's sister going to do in September?", options: ["start a job", "visit her grandparents", "study music in York"], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key Listening Part 2: Gap fill",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
-          "Tom on Saturday morning: playing [[football]] with his brother",
           "The party is for the sister's [[eighteenth|18th]] birthday",
           "Start time: [[four|4]] p.m.",
           "Meeting place: near the big flower [[garden]], Hyde Park",
@@ -255,70 +257,89 @@ export const A2_08: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
     part1: [
+      "What's your name? Where do you live?",
       "What are you going to do this weekend?",
-      "Are you doing anything special this month?",
       "How do you usually celebrate your birthday?",
-      "Do you like to plan things, or do you decide at the last minute?",
+      "Are you doing anything special this month?",
+      "Tell me about your plans for next summer.",
     ],
-    card: {
-      cue: "Describe a plan you have for the future.",
-      points: ["what the plan is", "when you are going to do it", "what you are going to do first"],
-      explain: "and say why this plan is important to you.",
+    pictures: [
+      "A: a picnic in the park",
+      "B: a party at home",
+      "C: a meal in a restaurant",
+      "D: a trip to the cinema",
+      "E: a day at the beach",
+    ],
+    collab: {
+      task: "Here are some ways to celebrate a birthday.",
+      question: "Do you like these ways to celebrate a birthday? Say why or why not.",
+      prompts: ["a picnic", "a party at home", "a restaurant meal", "the cinema", "the beach"],
+      decide: "Which is the best way to celebrate a birthday? Why?",
     },
-    notes: ["learn to swim: I'm twenty and I can't swim!", "this summer: sports centre near my house", "lessons start 3 July: Monday and Wednesday evenings", "first: buy goggles; August: Skegness beach with my family", "why: a bit scared of water; want to be safe and enjoy the beach"],
     model: {
-      band: "around Band 4",
-      text:
-        "I'm going to talk about my plan for this summer. I'm going to learn to swim. It sounds funny, but I am twenty years old and I can't swim! I'm going to take lessons at a sports centre near my house. I'm starting on 3 July, and the lessons are every Monday and Wednesday evening. First, I'm going to buy some goggles. Then, in August, my family is going to Skegness beach, and I want to swim in the sea with my little brother. This plan is important to me because I am a bit scared of water. I want to be safe, and I want to enjoy the beach.",
+      band: "A2 Key: a strong answer (Grade A)",
+      text: "A: Do you like having a picnic for your birthday?\nB: Yes, I do, but only in summer! My birthday is in January. What about you?\nA: My birthday's in June, so I'm going to have a picnic this year. I don't like parties at home, because they're noisy.\nB: Really? I love them. A restaurant meal is nice, but it's expensive.\nA: That's true. The cinema is boring for a birthday, I think. You can't talk!\nB: I agree. A day at the beach is the best, because everyone can swim and play.",
     },
-    part3: [
-      "What plans do young people in your country often have after school?",
-      "Is it important to have a dream? Why?",
-      "Is it better to plan everything or to decide at the last minute?",
+    part4: [
+      "What plans do young people often have after school?",
+      "Is it better to plan everything or to decide at the last minute? Why?",
     ],
-    phrases: [
-      "I'm going to talk about …",
-      "I'm going to …",
-      "I'm starting on …",
-      "First, I'm going to …",
-      "Then, in (month), …",
-      "This plan is important to me because …",
-    ],
+    phrases: ["Do you like …?", "I'm going to …", "My birthday's in …", "Really? I love …", "… is the best, because …", "I agree."],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Message: an invitation",
+        label: "Writing 1 · A2 Key Part 6 (message)",
         task: 2,
-        prompt:
-          "You and your cousin are going to an event in your town next weekend. Write a message to your friend Lily. Invite Lily, say what the event is, when and where it is, and suggest a time and place to meet.",
-        target: "50–70 words",
+        prompt: "You are going to a festival next weekend. Write a message to your friend Lily.\n\nIn your message:\n• invite Lily to the festival\n• say what you are going to do there\n• say where and when to meet",
+        notes: ["invite", "what", "where and when"],
+        target: "Write 25 words or more.",
         plan: [
-          { role: "Opening", idea: "Ask if Lily is free", develop: ["Are you free on …?"] },
-          { role: "The event", idea: "What, when, where", develop: ["We're going to … (present continuous or going to)", "It starts at …"] },
-          { role: "Arrangement", idea: "Invite and suggest where to meet", develop: ["Would you like to come with us?", "We're meeting at … / I'll pick you up"] },
-          { role: "Close", idea: "Ask for a reply", develop: ["Let me know,"] },
+          {
+            role: "Point 1",
+            idea: "An invitation",
+            develop: ["Would you like to come …?"],
+          },
+          {
+            role: "Point 2",
+            idea: "going to for plans",
+            develop: ["We're going to …"],
+          },
+          {
+            role: "Point 3",
+            idea: "Present continuous for arrangements",
+            develop: ["We're meeting at …"],
+          },
         ],
-        model:
-          "Hi Lily,\n\nAre you free next Sunday? My cousin and I are going to the flower festival in Hyde Park. It starts at nine in the morning, and there's going to be music and a food market. Would you like to come with us? We're meeting at the main gate at half past eight. Or my dad can pick you up in his car!\n\nLet me know,\nSarah",
-        trap: "For an arrangement with a time and a place, use the present continuous: \"We're meeting at the main gate at half past eight\", not \"We meet\" or \"We will meet\".",
+        model: "Hi Lily,\n\nWould you like to come to the flower festival in Hyde Park on Sunday? We're going to listen to music and eat at the food market. We're meeting at the main gate at half past eight.\n\nSarah",
+        trap: "Use going to for plans and the present continuous for arrangements with a time and place: We're meeting at 8.30.",
       },
       {
-        label: "Writing 2 · Message: reply to an invitation",
+        label: "Writing 2 · A2 Key Part 7 (picture story)",
         task: 2,
-        prompt:
-          "Your friend Ben has invited you to a football match on Saturday afternoon, but you already have an arrangement. Write a reply to Ben. Say thank you, say why you can't go, and suggest another plan.",
-        target: "50–70 words",
+        prompt: "Look at the three pictures. Write the story shown in the pictures.\n\nPicture 1: A boy is making a birthday cake in the kitchen. There is flour everywhere.\n\nPicture 2: His sister comes home early and opens the door. The boy looks surprised.\n\nPicture 3: The whole family is eating the cake at the table and laughing.",
+        target: "Write 35 words or more.",
         plan: [
-          { role: "Thanks", idea: "Thank Ben for the invitation", develop: ["Thanks for the invitation!"] },
-          { role: "Why not", idea: "Say no politely and give your arrangement", develop: ["I'd love to come, but I'm afraid I can't.", "On Saturday afternoon, I'm … (present continuous)"] },
-          { role: "New plan", idea: "Suggest another day", develop: ["Are you free on …?", "I'll bring …"] },
-          { role: "Close", idea: "Sign off", develop: ["See you soon,"] },
+          {
+            role: "Picture 1",
+            idea: "Who, what, why",
+            develop: ["Dan was making a cake for …"],
+          },
+          {
+            role: "Picture 2",
+            idea: "What happened",
+            develop: ["Suddenly, …"],
+          },
+          {
+            role: "Picture 3",
+            idea: "How it ended",
+            develop: ["In the end, …"],
+          },
         ],
-        model:
-          "Hi Ben,\n\nThanks for the invitation! I'd love to come, but I'm afraid I can't. On Saturday afternoon, I'm visiting my grandparents in Coventry. My grandmother is cooking a special lunch for my birthday.\n\nAre you free on Sunday morning? We could play badminton in the park. I'll bring the rackets.\n\nSee you soon,\nKevin",
+        model: "Dan was making a surprise cake for his sister's birthday. There was flour everywhere in the kitchen! Suddenly, his sister came home early and opened the door. Dan was very surprised, and his sister laughed. In the end, the whole family ate the cake together, and it was delicious.",
       },
     ],
   },

@@ -117,17 +117,17 @@ export const A2_R2: CourseCheck = {
   ],
 
   speaking: [
-    "Have you ever lost your phone? What happened?",
-    "What are you doing this weekend?",
-    "What is the most popular sport in your country? Why do people like it?",
-    "What do you do to help the environment?",
-    "Talk for one minute about a good friend: who they are, how you met, and why you get on well.",
+    "Part 1 (interview): Have you ever lost your phone? What happened?",
+    "Part 1 (interview): What are you doing this weekend?",
+    "Part 1 (interview): What is the most popular sport where you live? Why do people like it?",
+    "Part 2 (discussion, the five pictures are described in words): Here are some things people can do to help the environment: using a cloth bag, cycling, recycling, picking up rubbish and giving away old clothes. Do you think these things are easy? Say why or why not. Which is the most important?",
+    "Part 2 (the examiner's questions): What do you do to help the environment?",
   ],
 
   writing: {
     prompt:
-      "Your friend Nick wrote to you: \"I spend too much time on my phone and I feel tired every day. What should I do?\" Write a reply. Give Nick some advice and say what will happen if Nick follows it.",
-    target: "60–90 words",
+      "Your friend Nick wrote to you: \"I spend too much time on my phone and I feel tired every day. What should I do?\" Write a reply. Give Nick some advice and say what will happen if Nick follows it. Write 25 words or more. (A2 Key Part 6 style, message)",
+    target: "25 words or more (A2 Key Part 6: the model is longer, to show more language)",
     model:
       "Hi Nick,\nI'm sorry you feel tired. I think you should put your phone in another room at night. If you do that, you'll sleep better. You shouldn't play games after ten o'clock, either. Why don't you try going running with me on Saturday mornings? It's really relaxing, and you'll feel more energetic. Also, turn off your notifications. I did that last month, and it helped me a lot.\nGood luck!\nLily",
   },

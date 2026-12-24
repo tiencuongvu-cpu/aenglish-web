@@ -8,7 +8,7 @@ export const A1_12: CourseUnit = {
   title: "Celebrations",
   theme: "Festivals and plans",
   topic: "culture",
-  ielts: "Speaking Part 1 starter: talk about festivals and your plans",
+  ielts: "Foundation for A2 Key: Reading Part 3 and Listening Parts 2–3 at A1 level; Speaking: an interview and a short discussion; Writing: a short message",
   goals: [
     "read about a family's plans for Christmas and find the main facts",
     "use be going to for plans and would like to for wishes",
@@ -40,12 +40,14 @@ export const A1_12: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key style: Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Where is Fiona's family going to celebrate Christmas?", options: ["at home in London", "at her grandparents' house", "in Brighton"], answer: 1 },
           { q: "Who is going to buy a Christmas tree?", options: ["Fiona's dad", "Fiona's mum", "Fiona"], answer: 0 },
           { q: "Who is Fiona going to visit on the third day?", options: ["her dad's family", "her mum's family", "her best friend"], answer: 2 },
+          { q: "What date is Christmas Day?", options: ["the twenty-fifth of December", "the twelfth of December", "the first of January"], answer: 0 },
+          { q: "Where would Fiona like to travel in the summer?", options: ["to Brighton", "to Norfolk", "to London"], answer: 0 },
         ],
       },
       {
@@ -205,25 +207,26 @@ export const A1_12: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key style: Listening Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why is Laura going to have a party?", options: ["It's Christmas.", "It's her birthday.", "It's the end of the school year."], answer: 1 },
           { q: "Who is going to play the guitar?", options: ["Laura's brother", "Ben", "Laura"], answer: 0 },
           { q: "What is Ben going to bring?", options: ["pizza", "a guitar", "orange juice"], answer: 2 },
+          { q: "When is Laura's party?", options: ["on her birthday", "two days after her birthday", "next week"], answer: 1 },
+          { q: "What is Ben going to make for Laura?", options: ["a birthday card", "a cake", "a pizza"], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Complete the party notes",
-        instruction: "Listen again. Complete the notes. Write ONE WORD OR A NUMBER for each answer.",
+        title: "A2 Key style: Listening Part 2 (gap fill)",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Laura's birthday: the [[twelfth|12th]] of March",
           "Party: Saturday, the [[fourteenth|14th]] of March",
           "Place: Laura's house, number [[thirty|30]], High Street",
           "Time: [[six|6]] o'clock in the evening",
           "Food: [[pizza]]",
-          "Number of friends: [[ten|10]]",
         ],
       },
     ],
@@ -263,46 +266,45 @@ export const A1_12: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
+    practice: "Practice in the format of the Cambridge A2 Key Speaking test, at A1 level",
     part1: [
+      "What's your name?",
       "What is your favourite festival?",
-      "What do you usually do at Christmas?",
-      "Do you like parties? Why / why not?",
+      "Do you like parties? Why or why not?",
       "What are you going to do next weekend?",
     ],
-    card: {
-      cue: "Describe a celebration you are going to have soon.",
-      points: ["what it is and when it is", "who is going to be there", "what you are going to do"],
-      explain: "and say why you are happy about it.",
+    pictures: ["A: dancing", "B: playing games", "C: eating pizza", "D: listening to music", "E: taking photos"],
+    collab: {
+      task: "Here are some things to do at a party.",
+      question: "Do you like doing these things at a party? Say why or why not.",
+      prompts: ["dancing", "playing games", "eating pizza", "listening to music", "taking photos"],
+      decide: "Which is the best thing to do at a birthday party?",
     },
-    notes: ["Bonfire Night: the fifth of November", "grandma's house in Ely, all my cousins", "going to make a bonfire, eat toffee apples", "evening: watch the fireworks in the park", "happy: see my cousins again"],
     model: {
-      band: "A1 model",
-      text:
-        "I'd like to talk about Bonfire Night. It's on the fifth of November. This year, I'm going to celebrate it at my grandma's house in Ely. All my cousins are going to be there. We're going to make a bonfire and eat toffee apples. In the evening, we're going to watch the fireworks in the park. I'm very happy because I'd like to see all my cousins again.",
+      band: "A1: a strong answer",
+      text: "A: Do you like dancing at parties?\nB: No, I don't. I can't dance! What about you?\nA: I love it. At my birthday party, we're going to dance a lot.\nB: I like playing games. They're fun.\nA: Me too. And everyone likes pizza!\nB: That's true. Music is important at a party.\nA: Taking photos is nice too.\nB: I think playing games is the best thing at a birthday party.\nA: Yes, I agree.",
     },
-    part3: [
-      "Why do children love Christmas?",
-      "How do people in your family celebrate birthdays?",
-      "Which festival in another country would you like to see?",
-    ],
+    part4: ["What do people in your country eat at festivals?", "Do you like big parties or small parties? Why?"],
     phrases: [
-      "I'm going to …",
+      "Do you like … at parties?",
+      "I can't …!",
       "We're going to …",
-      "Would you like to come?",
-      "I'd love to!",
-      "It's on the … of …",
-      "I'd like to …",
+      "They're fun.",
+      "Everyone likes …!",
+      "I think … is the best thing at a party.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing · An invitation",
+        label: "Writing · A2 Key style Part 6 (invitation)",
         task: 2,
         prompt:
-          "You are going to have a party. Write an invitation to a friend. Say what the party is for, give the date, the time and the place, and say what you are going to do.",
-        target: "30–50 words",
+          "You are going to have a party. Write an invitation to a friend.\n\nIn your invitation:\n• say what the party is for\n• give the date, the time and the place\n• say what you are going to do",
+        notes: ["what for", "date, time, place", "what you will do"],
+        target: "Write 25 words or more.",
         plan: [
           { role: "Hello", idea: "Greet your friend", develop: ["Hi …,"] },
           { role: "Invitation", idea: "Say what the party is for and invite your friend", develop: ["I'm going to have a … party.", "I'd like to invite you!"] },

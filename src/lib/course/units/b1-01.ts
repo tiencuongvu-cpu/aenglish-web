@@ -8,14 +8,14 @@ export const B1_01: CourseUnit = {
   title: "Learning for life",
   theme: "Education",
   topic: "education",
-  ielts: "Speaking Part 1: extending your answers with a reason, an example or a detail",
+  ielts: "B1 Preliminary Reading Part 3 and Listening Parts 3–4; Speaking: interview and a photograph; Writing: a Part 1 email and a Part 2 article",
   goals: [
     "read an article about adults who go back to learning and find specific information",
     "use the present simple and the present continuous correctly, and know which verbs do not take -ing",
     "understand a conversation between a teacher and a student about study habits",
     "put the stress in the right place in -tion words (education, information)",
-    "give longer answers in IELTS Speaking Part 1 with a reason and an example",
-    "write an informal email about your studies and a short opinion paragraph",
+    "describe a photograph in B1 Preliminary Speaking Part 2, and give longer answers with a reason and an example",
+    "write a B1 Preliminary email about your studies and an article about learning something new",
   ],
 
   warmup: {
@@ -42,17 +42,19 @@ export const B1_01: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "B1 Preliminary Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "Who studies at the Bright Path Learning Centre today?", options: ["only schoolchildren", "only retired people", "both children and adults"], answer: 2 },
-          { q: "Why does Mr Mason do most of the practice in class?", options: ["His students rarely have time for homework.", "The centre does not allow homework.", "His students prefer to study alone."], answer: 0 },
-          { q: "Why is Mr Jenkins learning English?", options: ["to get a better job", "to talk to people himself when he visits his daughter", "to teach English to his grandchildren"], answer: 1 },
+          { q: "What does the writer say about the classrooms at the centre on a Tuesday evening?", options: ["They are used only by schoolchildren.", "People of different ages are studying in them.", "Most of the students are preparing for a maths exam.", "They are too small for the number of students."], answer: 1 },
+          { q: "Why does Mr Mason do most of the practice in class?", options: ["His students rarely have time for homework.", "The centre does not allow homework.", "His students prefer to study alone.", "The lessons are too short for homework."], answer: 0 },
+          { q: "What does Mr Jenkins do to help himself remember new words?", options: ["He watches films in English every evening.", "He asks his teacher to test him every week.", "He learns a few words each day and repeats them often.", "He writes the words on cards and puts them around his house."], answer: 2 },
+          { q: "According to Ms Kennedy, why do many older students come to the centre?", options: ["to find a better job", "to meet other people as well as to learn", "to help their grandchildren with homework", "because the classes are free for them"], answer: 1 },
+          { q: "What would be the best title for this article?", options: ["How to choose the right language course", "A centre that only teaches children", "Learning has no age limit", "Why retired people should travel more"], answer: 2 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -65,7 +67,7 @@ export const B1_01: CourseUnit = {
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs B, C and E from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Learning a little every day",
@@ -83,7 +85,7 @@ export const B1_01: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "The centre first opened in [[2012]].",
@@ -226,18 +228,21 @@ export const B1_01: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "B1 Preliminary Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why is Fiona worried?", options: ["She doesn't feel ready for her exam.", "Her teacher is unhappy with her.", "She can't find anyone to study with."], answer: 0 },
           { q: "What does Mr Hughes think about Fiona's evening study?", options: ["She studies too little.", "She should study in the library.", "She studies too late without breaks."], answer: 2 },
+          { q: "What does Mr Hughes say about copying new words into a notebook?", options: ["It is the best way to learn spelling.", "It is not enough on its own.", "Fiona should do it on the bus."], answer: 1 },
+          { q: "How does Fiona feel about using word cards?", options: ["She thinks it is a better idea.", "She thinks it will take too long.", "She already does it every day."], answer: 0 },
           { q: "Why is Fiona quiet in class?", options: ["She doesn't like the other students.", "She is afraid of making mistakes.", "She doesn't understand the lessons."], answer: 1 },
+          { q: "What will Fiona and Mr Hughes do with her practice tests?", options: ["send them to the exam board", "check them together", "do them in class on Thursdays"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B1 Preliminary Listening Part 3: Gap fill",
+        instruction: "For each question, write the correct answer in the gap. Write one or two words or a number or a date or a time.",
         items: [
           "Exam: in [[June]]",
           "New study plan: study for [[40|forty]] minutes, then take a short break",
@@ -285,71 +290,117 @@ export const B1_01: CourseUnit = {
   },
 
   speaking: {
+    exam: "B1 Preliminary",
     part1: [
+      "What's your name? Where do you live?",
       "Do you work, or are you a student?",
       "What subject do you enjoy most? Why?",
       "How do you usually prepare for an exam?",
-      "Would you like to learn something new in the future?",
+      "Would you like to learn something new in the future? Why?",
     ],
-    card: {
-      cue: "Describe something you are learning at the moment.",
-      points: ["what it is", "how you are learning it", "how it is going"],
-      explain: "and explain why you decided to learn it.",
+    pictures: [
+      "An older man with grey hair is sitting at a desk in a small classroom in the evening. He is wearing glasses and writing in a notebook, and a young teacher is pointing at the whiteboard behind him.",
+      "A teenage girl is sitting on a sofa at home with a laptop on her knees. She is wearing headphones and watching a video lesson, and there are some books and a cup of tea on the table next to her.",
+    ],
+    longTurn: {
+      task: "Now, I'd like each of you to talk on your own about something. I'm going to give each of you a photograph and I'd like you to talk about it.",
+      question: "Tell us what you can see in your photograph.",
+      partner: "",
     },
-    notes: ["the guitar, since this spring", "online videos + Saturday lessons with my cousin", "practise 20 mins every evening", "hard: fingers hurt, slow chord changes", "why: play at family parties; relax after study"],
+    collab: {
+      task: "A college wants to help its students study better. Here are some ideas they are thinking about.",
+      question: "Talk together about how useful each idea would be for the students.",
+      prompts: [
+        "a quiet study room",
+        "a weekly study skills class",
+        "free online practice tests",
+        "a homework club with older students",
+        "shorter lessons with more breaks",
+      ],
+      decide: "Which idea would be the most useful?",
+    },
     model: {
-      band: "around Band 6",
-      text:
-        "I'd like to talk about something I'm learning at the moment, which is the guitar. I started in the spring, so I'm still a beginner.\n\nI'm learning in two ways. First, I watch free videos online, because they're easy to follow and I can stop and repeat them. Second, my cousin is quite a good player, so every Saturday he comes to my house and gives me a lesson. He doesn't ask for money, but I usually buy him a bubble tea!\n\nI practise for about twenty minutes every evening, after I finish my homework. To be honest, it's harder than I expected. At first, my fingers hurt a lot, and I still change chords very slowly. But I'm making progress, and right now I'm learning my first complete song.\n\nI decided to learn because I want to play at family parties, especially at Christmas. Also, playing music helps me relax after a long day of studying, so I think it's a really useful skill.",
+      band: "B1 Preliminary: a strong answer (Grade A)",
+      text: "In my photograph, I can see an older man in a classroom. It looks like an evening class, because the lights are on and it seems dark outside. He has grey hair and he's wearing glasses. He's sitting at a desk and writing something in a notebook. Maybe he's copying new words.\n\nBehind him, there's a young woman. I think she's the teacher, because she's standing next to the whiteboard and pointing at it. On the whiteboard, there are some sentences in English.\n\nThe man looks quite serious, but also happy. I think he's enjoying the lesson. Perhaps he's retired and he's learning something new.",
     },
-    part3: [
+    part4: [
       "Why do some adults decide to go back to studying?",
-      "Is it better to learn a skill from a teacher or from the internet?",
+      "Is it better to learn a skill from a teacher or from the internet? Why?",
       "What skills do young people need to learn for the future?",
+      "Do you prefer to study alone or with other people?",
     ],
     phrases: [
-      "I'd say …, mainly because …",
-      "For example, …",
-      "It depends. If …, then …",
-      "At the moment, I'm …",
-      "I usually …, but these days I'm …",
-      "To be honest, …",
+      "In my photograph, I can see …",
+      "It looks like …",
+      "He's / She's wearing …",
+      "In the background, there's …",
+      "I think … because …",
+      "Maybe he's / she's …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email",
+        label: "Writing 1 · B1 Preliminary Part 1 (email)",
         task: 2,
-        prompt:
-          "Your English-speaking friend Sam has asked about your studies this year. Write an email to Sam. In your email, tell Sam what you are studying this year, describe a normal day, and say what you find difficult and what you are doing about it.",
-        target: "100–150 words",
+        prompt: "Read this email from your English-speaking friend Sam and the notes you have made.\n\nFrom: Sam\n\nHi! How's your new school year going? (1) What are you studying this year? (2)\n\nWhat do you usually do on a normal day? (3)\n\nAnd is anything difficult for you at the moment? (4)\n\nWrite soon!\nSam",
+        notes: ["Great!", "Tell Sam", "Describe", "Explain what and say what I'm doing about it"],
+        instruction: "Write your email to Sam using all the notes.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Opening", idea: "Thank Sam for the email", develop: ["It's great to hear from you."] },
-          { role: "This year", idea: "What you are studying now", develop: ["Present continuous for now: I'm studying, I'm taking extra classes"] },
-          { role: "A normal day", idea: "Your routine", develop: ["Present simple for habits: I get up at …, I usually revise …"] },
-          { role: "Difficulty and close", idea: "One problem and what you are doing about it; a question; sign off", develop: ["These days, I'm …", "What about you?", "Best wishes,"] },
+          {
+            role: "Opening",
+            idea: "Thank Sam and answer note 1",
+            develop: ["Thanks for your email! The year is going really well."],
+          },
+          {
+            role: "Notes 2 and 3",
+            idea: "What you study and a normal day",
+            develop: ["This year I'm studying …", "On a normal day, I …"],
+          },
+          {
+            role: "Note 4",
+            idea: "What is hard and what you are doing about it",
+            develop: ["The hardest thing is …", "These days, I'm …"],
+          },
+          {
+            role: "Close",
+            idea: "Ask a question and sign off",
+            develop: ["What about you?", "Best wishes,"],
+          },
         ],
-        model:
-          "Hi Sam,\n\nThanks for your email! It's great to hear from you.\n\nThis is my last year of secondary school, so I'm studying really hard for my university entrance exams. I'm also taking extra classes in maths and English.\n\nOn a normal day, I get up at six and have classes from seven until half past four. After dinner, I usually revise for two or three hours. At the moment, I'm also going to an English club on Saturday mornings.\n\nThe hardest subject for me is physics. I understand the ideas in class, but I often make mistakes in tests. These days, I'm working with a study group, and we're doing a practice test every week. It really helps!\n\nWhat about you? Are you enjoying your new course?\n\nBest wishes,\nHarry",
-        trap: "Do not use the continuous for habits: write \"I usually revise for two hours\", not \"I am usually revising\". And do not use it with stative verbs: \"I understand the ideas\", not \"I am understanding\".",
+        model: "Hi Sam,\n\nThanks for your email! My new school year is going really well.\n\nThis is my last year at secondary school, so I'm studying maths, physics and English for my exams. On a normal day, I have classes from seven until half past four, and after dinner I usually revise for two hours.\n\nThe hardest subject for me is physics. I understand the ideas in class, but I often make mistakes in tests. These days, I'm working with a study group, and we're doing a practice test every week. It really helps!\n\nWhat about you? Are you enjoying your course?\n\nBest wishes,\nHarry",
+        trap: "Answer all four notes. Each note needs at least one full sentence.",
       },
       {
-        label: "Writing 2 · IELTS Task 2 starter: one paragraph",
+        label: "Writing 2 · B1 Preliminary Part 2 (article)",
         task: 2,
-        prompt:
-          "Some people think that adults should keep learning new skills all through their lives. Do you agree? Write ONE paragraph (not a full essay) that gives your opinion, one main reason and an example.",
-        target: "80–110 words (a full IELTS essay is at least 250 words; you will build one in Unit 4)",
+        prompt: "You see this announcement in an English-language magazine for students.\n\nArticles wanted!\n\nIs it ever too late to learn something new?\nWhat would you like to learn, and why?\n\nWrite an article answering these questions. The best articles will be published next month.\n\nWrite your article.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Opinion", idea: "Say clearly what you think in the first sentence", develop: ["I strongly agree that …"] },
-          { role: "Reason", idea: "One main reason", develop: ["The main reason is that …"] },
-          { role: "Example", idea: "A real person or situation you know", develop: ["For example, my aunt …"] },
-          { role: "Close", idea: "One sentence that repeats your view in new words", develop: ["In my view, …"] },
+          {
+            role: "Title",
+            idea: "A short title that makes people want to read",
+            develop: ["Never too late!"],
+          },
+          {
+            role: "Question 1",
+            idea: "Your answer with a reason",
+            develop: ["I don't think it is ever too late, because …", "For example, my grandmother …"],
+          },
+          {
+            role: "Question 2",
+            idea: "What you would like to learn, and why",
+            develop: ["I'd love to learn …, because …"],
+          },
+          {
+            role: "End",
+            idea: "Talk to the reader",
+            develop: ["What would you like to learn?"],
+          },
         ],
-        model:
-          "I strongly agree that adults should keep learning throughout their lives. The main reason is that the world is changing quickly, so the skills people learn at school are not enough for a whole career. For example, my aunt works in a bank in Liverpool. Ten years ago, most of her work was on paper, but now almost everything is online. She is taking an evening course in computer skills, and she says it is helping her to do her job faster. In my view, people who stop learning soon fall behind.",
-        trap: "Give your opinion in the first sentence. Do not start with a general sentence like \"Nowadays, education is very important\" and wait until the end to say what you think.",
+        model: "Never too late!\n\nIs it ever too late to learn something new? I don't think so. My grandmother started learning to use a computer when she was seventy-five, and now she video-calls us every week. It took her a long time, but she never gave up.\n\nI would love to learn the guitar. My uncle plays it at family parties, and everybody sings along. I think it would be a great way to relax after studying, and I could play with my friends at the weekend.\n\nSo what about you? What would you like to learn? Remember: it's never too late to start!",
       },
     ],
   },
@@ -388,5 +439,5 @@ export const B1_01: CourseUnit = {
     },
   ],
 
-  vnTip: "Mỗi tối, viết 3 câu thật về bản thân: 1 câu về thói quen (every day…), 1 câu về việc bạn đang làm dạo này (this month I'm…), 1 câu với know / want / need. Khi trả lời IELTS Speaking Part 1, nhớ công thức: câu trả lời + lý do + ví dụ.",
+  vnTip: "Mỗi tối, viết 3 câu thật về bản thân: 1 câu về thói quen (every day…), 1 câu về việc bạn đang làm dạo này (this month I'm…), 1 câu với know / want / need. Khi trả lời Speaking Part 1 (B1 Preliminary), nhớ công thức: câu trả lời + lý do + ví dụ.",
 };

@@ -8,12 +8,12 @@ export const A2_TEST: CourseCheck = {
   title: "End-of-level test",
   covers: "Units 1–12",
   intro:
-    "This test checks the language and skills from Units 1–12. It takes about 90 minutes: reading, language exercises, writing, and a short three-part speaking test with your teacher. The pass mark is 60%. The language exercises start easy and get harder.",
+    "This test checks the language and skills from Units 1–12. It takes about 90 minutes: reading, language exercises and writing, followed by a speaking test of about 10 minutes with a partner and your teacher. The reading, speaking and writing follow the Cambridge A2 Key format. Work without a dictionary or your notes. The pass mark is 60%. The language exercises start easy and get harder.",
 
   reading: {
-    title: "From the rice fields to the bakery",
+    title: "From the farm to the bakery",
     paras: [
-      "Fiona was born in 1995 in a small village near Norfolk. Her parents were rice farmers, and life was quiet. \"I didn't have much money as a child,\" she says, \"but I had a lot of time to help my grandmother in the kitchen. She taught me how to make cakes.\"",
+      "Fiona was born in 1995 in a small village near Norfolk. Her parents were farmers, and life was quiet. \"I didn't have much money as a child,\" she says, \"but I had a lot of time to help my grandmother in the kitchen. She taught me how to make cakes.\"",
       "In 2013, Fiona moved to London to study accounting. The city was noisier and more expensive than her village, and at first she felt lonely. One evening, while she was walking home from class, she saw a small bakery with a sign in the window: \"Weekend help wanted\". She went in and asked for the job.",
       "Fiona worked there every weekend for four years. She had to start at five in the morning, but she loved it. After she graduated, she worked in an office for two years, but she was bored. \"I wasn't interested in numbers,\" she laughs. \"I wanted to bake.\"",
       "In 2021, she opened her own bakery, Country Kitchen. It is one of the most popular bakeries in her street, and it uses no plastic bags. Customers have to bring their own bags or buy a paper one.",
@@ -22,21 +22,23 @@ export const A2_TEST: CourseCheck = {
     tasks: [
       {
         kind: "choice",
-        title: "A. Read and choose",
-        instruction: "Choose the correct answer.",
+        title: "Questions 1–5: A2 Key Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Who taught Fiona how to make cakes?", options: ["her mother", "her grandmother", "a baker in London"], answer: 1 },
           { q: "How did Fiona feel when she first moved to London?", options: ["lonely", "excited", "bored"], answer: 0 },
+          { q: "How did Fiona find the job at the bakery?", options: ["She saw a sign in the window.", "A friend told her about it.", "She read about it online."], answer: 0 },
           { q: "Why did Fiona leave her office job?", options: ["The pay was too low.", "She moved back to her village.", "She wasn't interested in the work."], answer: 2 },
+          { q: "What is special about Country Kitchen?", options: ["It is open all night.", "It doesn't use plastic bags.", "It sells cakes from many countries."], answer: 1 },
         ],
       },
       {
         kind: "tfng",
-        title: "B. True, False or Not Given?",
+        title: "Reading skills: True, False or Not Given?",
         instruction:
           "Write TRUE if the sentence agrees with the text, FALSE if it does not, or NOT GIVEN if the text does not say.",
         items: [
-          { q: "Fiona's parents grew rice.", answer: "TRUE" },
+          { q: "Fiona's parents were farmers.", answer: "TRUE" },
           { q: "Fiona found the job at the bakery on the internet.", answer: "FALSE" },
           { q: "Country Kitchen sells cakes to hotels.", answer: "NOT GIVEN" },
           { q: "Customers at Country Kitchen can buy a paper bag.", answer: "TRUE" },
@@ -141,22 +143,22 @@ export const A2_TEST: CourseCheck = {
   ],
 
   speaking: [
-    "Part 1: Do you live in a house or a flat? Do you like it? Why?",
-    "Part 1: What do you usually do at the weekend?",
-    "Part 1: Have you ever tried a new sport or hobby? What was it?",
-    "Part 2: Describe a person you know well. Say who they are, what they look like, what they are like, and why you like them. Talk for one to two minutes.",
-    "Part 3: Is it better to live in a city or in the countryside? Why?",
-    "Part 3: What should young people do to stay healthy?",
+    "Part 1 (interview): Do you live in a house or a flat? Do you like it? Why?",
+    "Part 1 (interview): What do you usually do at the weekend?",
+    "Part 1 (interview): Have you ever tried a new sport or hobby? Tell me about it.",
+    "Part 2 (discussion, the five pictures are described in words): Here are some places to live: a big city, a small village, a house by the sea, a farm and a flat in a tall building. Do you like these places? Say why or why not. Which place is the best for a family?",
+    "Part 2 (the examiner's questions): Is it better to live in a city or in the countryside? Why?",
+    "Part 2 (the examiner's questions): What should young people do to stay healthy?",
   ],
 
   writing: {
     prompt:
-      "You moved to a new town last month. Write an email to a friend. Describe the town, compare it with your old home, and tell your friend about your plans for next weekend.",
-    target: "70–90 words",
+      "A2 Key Part 6 (message). You moved to a new town last month. Write a message to your English friend Brian.\n\nIn your message:\n• describe the town\n• compare it with your old home\n• say what you are going to do next weekend\n\nWrite 25 words or more.",
+    target: "25 words or more (A2 Key Part 6: the model has about 45 words)",
     model:
-      "Hi Brian,\nHow are you? I moved to Vinh with my parents last month. It's smaller and quieter than London, but the people are very friendly. There isn't much traffic, so I can cycle to school. The food here is great, too! I miss our football team, though.\nNext weekend, my cousins are visiting us. We're going to swim in the sea at Skegness. If you have time in the summer, you should come and stay with us!\nBest wishes,\nAva",
+      "Hi Brian,\n\nI moved to Whitby last month. It's smaller and quieter than London, but the people are very friendly, and I can cycle to school. Next weekend, my cousins are visiting, and we're going to swim in the sea.\n\nTom",
   },
 
   vnTip:
-    "Khi làm bài True / False / Not Given: chọn FALSE khi bài đọc nói điều ngược lại; chọn NOT GIVEN khi bài đọc không nhắc đến. Đừng dùng hiểu biết của bản thân để đoán. Ở phần viết, hãy kiểm tra lại thì của động từ và -s ở cuối danh từ số nhiều trước khi nộp bài.",
+    "Ở phần đọc A2 Key, đọc kỹ từng câu hỏi rồi tìm đúng đoạn trong bài trước khi chọn. Khi làm bài True / False / Not Given: chọn FALSE khi bài đọc nói điều ngược lại; chọn NOT GIVEN khi bài đọc không nhắc đến. Đừng dùng hiểu biết của bản thân để đoán. Ở phần viết, hãy kiểm tra lại thì của động từ và -s ở cuối danh từ số nhiều trước khi nộp bài.",
 };

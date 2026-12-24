@@ -8,14 +8,14 @@ export const A2_07: CourseUnit = {
   title: "My gadgets",
   theme: "Technology",
   topic: "science",
-  ielts: "Speaking Part 1 starter: answer \"Have you ever…?\" questions with an example",
+  ielts: "A2 Key Reading Part 3 and Listening Parts 2–3; Speaking: interview and a discussion; Writing: a Part 6 message and a Part 7 story",
   goals: [
     "read a class survey report and find numbers and details",
     "use the present perfect with ever and never to talk about experiences",
     "talk about gadgets, apps and things you do online",
     "understand an interview for a school survey",
     "say contractions like I've and she's clearly",
-    "write about your own experiences with technology",
+    "write a message about your experiences with technology and a picture story",
   ],
 
   warmup: {
@@ -41,13 +41,14 @@ export const A2_07: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "How many students answered the survey?", options: ["ten", "thirty", "twenty-six"], answer: 1 },
-          { q: "How do the eight students without a laptop use a computer?", options: ["the computers in the school library or a family computer", "at their friends' houses", "at an internet café"], answer: 0 },
+          { q: "How do the eight students without a laptop use a computer?", options: ["at school or on a family computer", "at their friends' houses", "at an internet café"], answer: 0 },
           { q: "What has Sarah learnt from online videos?", options: ["to play the guitar", "to make an app", "to bake bread"], answer: 2 },
-          { q: "Why have five students never sent an email?", options: ["They haven't got a computer.", "They always use chat apps.", "Their teacher doesn't let them."], answer: 1 },
+          { q: "Why have five students never sent an email?", options: ["They haven't got a computer.", "They always use chat apps.", "Their teacher doesn't use email."], answer: 1 },
+          { q: "What does the writer suggest at the end?", options: ["buying a new phone", "trying one day without phones", "using more apps"], answer: 1 },
         ],
       },
       {
@@ -213,21 +214,22 @@ export const A2_07: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why is Leo asking Mr Ward questions?", options: ["for a school project", "for a newspaper", "for a phone shop"], answer: 0 },
           { q: "Why hasn't Mr Ward got a smartwatch?", options: ["It is too expensive.", "He has never wanted one.", "His old one broke."], answer: 1 },
+          { q: "Why does Mr Ward make video calls?", options: ["to talk to his daughter", "to talk to his friends", "for his work"], answer: 0 },
+          { q: "Where did Mr Ward find his phone the second time?", options: ["in a taxi", "in the fridge", "in his car"], answer: 1 },
           { q: "Which gadget is the most important to Mr Ward?", options: ["his phone", "his laptop", "his camera"], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key Listening Part 2: Gap fill",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Number of gadgets: [[four|4]]",
-          "His watch was his [[father's]]",
           "Last week he ordered a new phone [[charger]]",
           "Video call with his daughter: every [[Sunday]]",
           "Lost his phone twice: once in a taxi, once in the [[fridge]]",
@@ -272,70 +274,83 @@ export const A2_07: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
     part1: [
+      "What's your name? Where do you live?",
       "What gadgets do you use every day?",
       "What apps do you use most? Why?",
       "Have you ever lost your phone? What happened?",
-      "Do you think you use your phone too much?",
+      "Tell me about your favourite gadget.",
     ],
-    card: {
-      cue: "Describe a gadget that is important to you.",
-      points: ["what it is", "how you got it", "what you have done with it"],
-      explain: "and say why it is important to you.",
+    pictures: ["A: a smartphone", "B: a laptop", "C: a games console", "D: a smartwatch", "E: headphones"],
+    collab: {
+      task: "Here are some gadgets that people often use.",
+      question: "Do you think these gadgets are useful? Say why or why not.",
+      prompts: ["a smartphone", "a laptop", "a games console", "a smartwatch", "headphones"],
+      decide: "Which of these gadgets is the most useful for a student? Why?",
     },
-    notes: ["my old laptop: grey, a bit heavy", "from my brother, three years ago (he went to university)", "have done: English lessons online, class videos, video calls with my cousin in Japan", "never broken, but slow now", "important: study and fun every day"],
     model: {
-      band: "around Band 4",
-      text:
-        "I want to talk about my laptop. It is not new. My brother gave it to me three years ago, when he went to university. It is grey and a little heavy. I have done many things with this laptop. I have studied English online, and I have made some short videos for my class. I have also had video calls with my cousin in Japan. It has never broken, but now it is quite slow. Why is it important to me? Because I use it for study and for fun every day. I think I can't live without it.",
+      band: "A2 Key: a strong answer (Grade A)",
+      text: "A: Do you think a smartphone is useful?\nB: Yes, very! I've used mine for everything: maps, music and messages. What about you?\nA: Me too. A laptop is useful for homework. I've never done my homework on my phone.\nB: Really? I have! I don't think a games console is useful, but it's fun.\nA: That's true. Have you ever used a smartwatch?\nB: No, I haven't. I think headphones are more useful. I use them on the bus every day.\nA: Good point.",
     },
-    part3: [
-      "Which gadgets are popular with young people in your country?",
+    part4: [
       "Is it a good idea for young children to have a phone? Why or why not?",
       "Do you think people will use more gadgets in the future?",
     ],
-    phrases: [
-      "I want to talk about …",
-      "I have … many times.",
-      "I have never …",
-      "Have you ever …?",
-      "… gave it to me … ago.",
-      "I can't live without …",
-    ],
+    phrases: ["Do you think … is useful?", "I've used it for …", "I've never …", "Have you ever …?", "No, I haven't.", "Good point."],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email to a friend",
+        label: "Writing 1 · A2 Key Part 6 (message)",
         task: 2,
-        prompt:
-          "Your friend Sam wants to buy a smartwatch and asks you for advice. You have used one. Write an email to Sam. Say what you have done with your smartwatch, give one good point and one bad point, and give Sam some advice.",
-        target: "60–80 words",
+        prompt: "Your friend Sam wants to buy a smartwatch. You have got one. Write a message to Sam.\n\nIn your message:\n• say what you have done with your smartwatch\n• give one bad point\n• give Sam some advice",
+        notes: ["done with it", "bad point", "advice"],
+        target: "Write 25 words or more.",
         plan: [
-          { role: "Opening", idea: "Thank Sam; say you have used one", develop: ["Thanks for your email.", "Yes, I've used a smartwatch."] },
-          { role: "Experience", idea: "What you have done with it", develop: ["I've used it to …", "I've never …"] },
-          { role: "Good and bad", idea: "One good point, one bad point", develop: ["But …"] },
-          { role: "Advice", idea: "Tell Sam what to do; sign off", develop: ["My advice is: …", "Write soon,"] },
+          {
+            role: "Point 1",
+            idea: "Present perfect: experience",
+            develop: ["I've used it to …"],
+          },
+          {
+            role: "Point 2",
+            idea: "A problem",
+            develop: ["But the battery …"],
+          },
+          {
+            role: "Point 3",
+            idea: "Advice",
+            develop: ["Don't buy …"],
+          },
         ],
-        model:
-          "Hi Sam,\n\nThanks for your email. Yes, I've used a smartwatch, and I love it. My parents gave me one last year. I've used it to count my steps, and I've never missed a message from my mum! But the battery is not very good. I have to charge it every night.\n\nMy advice is: don't buy the most expensive one. A cheap smartwatch is fine for a student.\n\nWrite soon,\nOscar",
-        trap: "When you say when something happened (last year, in 2023), use the past simple: \"My parents gave me one last year\", not \"My parents have given me one last year\".",
+        model: "Hi Sam,\n\nI've used my smartwatch to count my steps, and I've never missed a message! But the battery isn't very good. My advice: don't buy the most expensive one. A cheap one is fine.\n\nOscar",
+        trap: "Present perfect for experience: I've used it, I've never missed (not I've never miss).",
       },
       {
-        label: "Writing 2 · Description: me and technology",
+        label: "Writing 2 · A2 Key Part 7 (picture story)",
         task: 2,
-        prompt:
-          "Write a short paragraph for your class website called \"Me and technology\". Write about two things you have done with technology and one thing you have never done.",
-        target: "60–80 words",
+        prompt: "Look at the three pictures. Write the story shown in the pictures.\n\nPicture 1: A girl is walking in the park and looking at her phone. She doesn't see a lake in front of her.\n\nPicture 2: Her phone falls into the lake. She looks very worried.\n\nPicture 3: An old man is helping her get the phone out of the water with a long stick.",
+        target: "Write 35 words or more.",
         plan: [
-          { role: "Opening", idea: "How often you use technology", develop: ["I use technology every day."] },
-          { role: "Experiences", idea: "Two things you have done", develop: ["I have learnt … / I have made …", "Add one detail in the past simple: Last year, …"] },
-          { role: "Never", idea: "One thing you have never done, and why", develop: ["But I have never …, because …"] },
-          { role: "Close", idea: "Your opinion", develop: ["I think technology is …, but …"] },
+          {
+            role: "Picture 1",
+            idea: "Past continuous: what she was doing",
+            develop: ["Ruby was walking … and looking at …"],
+          },
+          {
+            role: "Picture 2",
+            idea: "What happened",
+            develop: ["Suddenly, her phone …"],
+          },
+          {
+            role: "Picture 3",
+            idea: "How it ended",
+            develop: ["Luckily, an old man …"],
+          },
         ],
-        model:
-          "I use technology every day. I have learnt a lot of English from online videos, and I have made two short films with my phone for school projects. Last year, one of my films won a prize in my class! But I have never played an online game, because I don't really like games. I prefer reading and making videos. I think technology is great, but sometimes I turn off my phone and go outside with my friends.",
+        model: "Ruby was walking in the park and looking at her phone. She didn't see the lake, and suddenly her phone fell into the water! She was very worried. Luckily, an old man helped her. He got the phone out with a long stick. Now Ruby never looks at her phone when she walks.",
       },
     ],
   },

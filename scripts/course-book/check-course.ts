@@ -84,10 +84,28 @@ function checkUnit(u: CourseUnit) {
   const lw = u.listening.script.reduce((n, [, l]) => n + words(l), 0);
   if (lw < lim.listening[0] || lw > lim.listening[1]) warns.push(`${w}: listening ${lw} words (aim ${lim.listening.join("–")})`);
   const sw = words(u.speaking.model.text);
-  // Cambridge long turns are shorter at B2 and C1 (about a minute) and about two minutes at C2.
-  const lt: [number, number] = "exam" in u.speaking ? (u.level === "C2" ? [230, 300] : [120, 180]) : lim.longturn;
+  // Cambridge long turns: B1 Preliminary describes one photo for about a minute at B1 speed; B2 and C1 about a minute;
+  // C2 about two minutes. A2 Key has no long turn: the model is a short discussion (A1 practises it at A1 level).
+  const camLt: Record<string, [number, number]> = { A1: [40, 110], A2: [60, 140], B1: [90, 140], C2: [230, 300] };
+  const lt: [number, number] = "exam" in u.speaking ? (camLt[u.level] ?? [120, 180]) : lim.longturn;
   if (sw < lt[0] || sw > lt[1]) warns.push(`${w}: long turn ${sw} words (aim ${lt.join("–")})`);
   for (const [sp] of u.listening.script) if (!u.listening.speakers[sp]) errors.push(`${w}: listening speaker "${sp}" not in speakers`);
+  // Cambridge exam parts: the number of questions and options each handbook sets.
+  const SHAPE: [RegExp, number, number][] = [
+    [/^(A2 Key( style)?:? )?(A2 Key )?Reading Part 3/, 5, 3],
+    [/A2 Key.*Listening Part 3/, 5, 3],
+    [/A2 Key.*Listening Part 2/, 5, 0],
+    [/B1 Preliminary Reading Part 3/, 5, 4],
+    [/B1 Preliminary Listening Part 4/, 6, 3],
+    [/B1 Preliminary Listening Part 3/, 6, 0],
+  ];
+  for (const t of [...u.reading.tasks, ...u.listening.tasks])
+    for (const [re, n, opts] of SHAPE)
+      if (re.test(t.title)) {
+        const items = (t as { items?: unknown[] }).items ?? [];
+        if (items.length !== n) errors.push(`${w}: ${t.title}: ${items.length} questions (the exam has ${n})`);
+        if (opts) for (const it of items as { options?: string[] }[]) if (it.options?.length !== opts) errors.push(`${w}: ${t.title}: a question with ${it.options?.length} options (the exam has ${opts})`);
+      }
   const readingText = u.reading.paras.join(" ");
   const listenText = u.listening.script.map(([, l]) => l).join(" ");
   u.reading.tasks.forEach((ex) => checkEx(`${w} reading`, ex, ex.kind === "gaps" ? readingText : undefined));

@@ -126,11 +126,11 @@ export const A1_R1: CourseCheck = {
   ],
 
   speaking: [
-    "What's your name? How do you spell it?",
-    "Where are you from, and how old are you?",
-    "Who is in your family?",
-    "What is in your bedroom?",
-    "What time do you get up, and what do you like for breakfast?",
+    "Part 1 (interview): What's your name? How do you spell it?",
+    "Part 1 (interview): Where are you from, and how old are you?",
+    "Part 1 (interview): Who is in your family?",
+    "Part 2 (discussion, the five pictures are described in words): Here are some things in a home: a big kitchen, a garden, a balcony, a big TV and a quiet bedroom. Do you like these things? Say why or why not. Which is the best for a family?",
+    "Part 2 (the examiner's questions): What time do you get up, and what do you like for breakfast?",
   ],
 
   writing: {

@@ -8,7 +8,7 @@ export const A1_06: CourseUnit = {
   title: "Food I like",
   theme: "Food and drink",
   topic: "food",
-  ielts: "Foundation for IELTS Speaking Part 1: talk about likes and dislikes with a simple reason",
+  ielts: "Foundation for A2 Key: Reading Part 3 and Listening Parts 2–3 at A1 level; Speaking: an interview and a short discussion; Writing: a short message",
   goals: [
     "read about a family and the food each person likes",
     "use the present simple with he, she and it, and doesn't",
@@ -41,13 +41,14 @@ export const A1_06: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key style: Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "What is Kate's dad's job?", options: ["He's a cook.", "He's a taxi driver.", "He works at a hospital."], answer: 1 },
           { q: "What does Kate's mum drink?", options: ["green tea", "black coffee", "orange juice"], answer: 0 },
           { q: "Who makes dinner on Saturday?", options: ["Kate", "Kate's mum", "Nick"], answer: 2 },
           { q: "What does Kate like eating?", options: ["noodle soup", "ice cream", "fish"], answer: 1 },
+          { q: "What doesn't Kate's mum eat?", options: ["meat", "vegetables", "fruit"], answer: 0 },
         ],
       },
       {
@@ -213,21 +214,22 @@ export const A1_06: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key style: Listening Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why doesn't Jack order coffee?", options: ["It's very hot today.", "He doesn't drink coffee.", "The café has no coffee."], answer: 1 },
           { q: "What food does the café have?", options: ["sandwiches, banana cake and toasties", "noodle soup and rice", "ice cream and fruit"], answer: 0 },
           { q: "What does Jack's sister make at home?", options: ["iced coffee", "banana cake", "toasties"], answer: 2 },
+          { q: "What does Lily drink?", options: ["a cold lemon tea", "an iced coffee", "an orange juice"], answer: 1 },
+          { q: "Does Jack's sister like iced coffee?", options: ["Yes, she does.", "No, she doesn't.", "She doesn't drink coffee."], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Complete the order",
-        instruction: "Listen again. Complete the waiter's notes. Write ONE WORD for each answer.",
+        title: "A2 Key style: Listening Part 2 (gap fill)",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Jack's drink: a cold [[lemon]] tea",
-          "Lily's drink: an [[egg]] coffee",
           "Jack doesn't eat: [[meat]]",
           "Jack's toastie: with [[tofu]]",
           "Lily's food: a piece of [[banana]] cake",
@@ -271,41 +273,28 @@ export const A1_06: CourseUnit = {
   },
 
   speaking: {
-    part1: [
-      "What do you have for breakfast?",
-      "What's your favourite food?",
-      "Do you like cooking?",
-      "What do you drink every day?",
-    ],
-    card: {
-      cue: "Describe a person in your family and the food this person likes.",
-      points: ["who the person is", "what food and drinks this person likes", "what this person doesn't like"],
-      explain: "and say if you like the same food.",
+    exam: "A2 Key",
+    practice: "Practice in the format of the Cambridge A2 Key Speaking test, at A1 level",
+    part1: ["What's your name?", "What do you have for breakfast?", "Do you like cooking?", "What do you drink every day?"],
+    pictures: ["A: dinner at home", "B: a café", "C: a restaurant", "D: a school canteen", "E: a picnic in the park"],
+    collab: {
+      task: "Here are some places to eat.",
+      question: "Do you like eating in these places? Say why or why not.",
+      prompts: ["at home", "at a café", "at a restaurant", "at school", "in the park"],
+      decide: "Which is the best place for lunch with friends?",
     },
-    notes: [
-      "my grandma, 70, lives with us",
-      "likes fish, rice, vegetables; cooks well",
-      "green tea every morning, in the garden",
-      "doesn't like sweet food, no cake",
-      "me: like fish too, but love cake!",
-    ],
     model: {
-      band: "A1 model",
-      text:
-        "I want to talk about my grandma. She's seventy, and she lives with us in Leicester. She likes fish, rice and vegetables, and she cooks very well. Every morning, she drinks green tea in the garden. She doesn't like sweet food, and she doesn't eat cake. I like fish too, but I'm different from my grandma, because I love cake!",
+      band: "A1: a strong answer",
+      text: "A: Do you like eating at home?\nB: Yes, I do. My dad is a good cook! What about you?\nA: Me too. I like cafés. The cakes are delicious.\nB: Restaurants are nice, but they're expensive.\nA: Yes. I don't like lunch at school. It's very noisy.\nB: Really? I like it. My friends are there.\nA: A picnic in the park is fun when it's sunny.\nB: I think a café is the best place for lunch with friends.\nA: Yes, I agree.",
     },
-    part3: [
-      "What food do people in your town like?",
-      "Do young people like cooking?",
-      "What is a good breakfast? Why?",
-    ],
+    part4: ["What do people in your country have for breakfast?", "What's your favourite food? Why?"],
     phrases: [
-      "My favourite food is …",
-      "She likes … and …",
-      "He doesn't like …",
-      "I love …-ing …",
-      "Every morning, she …",
-      "I like … too, but …",
+      "Do you like eating …?",
+      "… is a good cook!",
+      "The … are delicious.",
+      "…, but they're expensive.",
+      "Really? I like it.",
+      "Yes, I agree.",
     ],
   },
 
@@ -327,11 +316,12 @@ export const A1_06: CourseUnit = {
           "My name is Hannah. My favourite meal is dinner, because I eat with my family. I love fish and vegetables, and I like eating mangoes. I don't like meat. My favourite drink is orange juice.",
       },
       {
-        label: "Writing 2 · A message about a friend",
+        label: "Writing 2 · A2 Key style Part 6 (message)",
         task: 2,
         prompt:
-          "Your friend Peter is coming to your house for dinner on Saturday. Write a message to your mum. Tell her what food and drinks Peter likes and doesn't like.",
-        target: "25–40 words",
+          "Your friend Peter is coming to your house for dinner on Saturday. Write a message to your mum.\n\nIn your message:\n• say what food Peter likes\n• say what food he doesn't eat\n• say what he drinks",
+        notes: ["likes", "doesn't eat", "drinks"],
+        target: "Write 25 words or more.",
         plan: [
           { role: "Greeting", idea: "Say hello to your mum", develop: ["Hi Mum,"] },
           { role: "Likes", idea: "Two or three things he likes", develop: ["He likes …", "he loves …"] },

@@ -35,7 +35,7 @@ export const A1_04: CourseUnit = {
       "There are two bedrooms. In the big bedroom, there's a double bed and a big cupboard. In the small bedroom, there's a bed and a desk. The desk is under the window.",
       "The living room is next to the kitchen. There's a sofa, a TV and a small table. In the kitchen, there's a fridge and a cooker, but there isn't a microwave.",
       "There's one bathroom with a shower. There isn't a bath. There's a washing machine on the balcony, and there are some plants on the balcony, too.",
-      "Please call Ms Thanh. Visits on Saturday and Sunday only.",
+      "Please call Ms Marshall. Visits on Saturday and Sunday only.",
     ],
     words: 0,
     tasks: [
@@ -150,10 +150,10 @@ export const A1_04: CourseUnit = {
         title: "B. in, on, under or next to?",
         instruction: "Look at the advert and the listening. Write in, on, under or next to.",
         items: [
-          "In Mai's room, the bed is [[next to]] the door.",
-          "Mai's desk is [[under]] the window.",
-          "The lamp is [[on]] Mai's desk.",
-          "Mai's clothes are [[in]] the cupboard.",
+          "In Mia's room, the bed is [[next to]] the door.",
+          "Mia's desk is [[under]] the window.",
+          "The lamp is [[on]] Mia's desk.",
+          "Mia's clothes are [[in]] the cupboard.",
           "In the flat in Cầu Giấy, the washing machine is [[on]] the balcony.",
         ],
       },
@@ -183,30 +183,30 @@ export const A1_04: CourseUnit = {
 
   listening: {
     title: "My new room",
-    context: "You will hear a phone call. Mai is a university student. She is in her new room in a shared house in Hà Nội. She talks to her mum.",
+    context: "You will hear a phone call. Mia is a university student. She is in her new room in a shared house in Hà Nội. She talks to her mum.",
     speakers: {
       Mum: "female, Vietnamese, mother in her fifties, warm, a little lower voice",
-      Mai: "female, Vietnamese, university student, young and happy",
+      Mia: "female, Vietnamese, university student, young and happy",
     },
     script: [
-      ["Mum", "Hi, Mai! How's your new room?"],
-      ["Mai", "Hi, Mum! It's great. It's small, but it's really nice."],
+      ["Mum", "Hi, Mia! How's your new room?"],
+      ["Mia", "Hi, Mum! It's great. It's small, but it's really nice."],
       ["Mum", "Is there a bed?"],
-      ["Mai", "Yes, of course! The bed is next to the door, and there's a big window."],
+      ["Mia", "Yes, of course! The bed is next to the door, and there's a big window."],
       ["Mum", "Is there a desk for your books?"],
-      ["Mai", "Yes, there is. The desk is under the window, and there's a lamp on the desk."],
+      ["Mia", "Yes, there is. The desk is under the window, and there's a lamp on the desk."],
       ["Mum", "Good. Are there any cupboards?"],
-      ["Mai", "There's one cupboard. It's white. My clothes are in the cupboard now."],
+      ["Mia", "There's one cupboard. It's white. My clothes are in the cupboard now."],
       ["Mum", "And where's the bathroom?"],
-      ["Mai", "It's next to my room. It's small, but it's clean."],
+      ["Mia", "It's next to my room. It's small, but it's clean."],
       ["Mum", "Is there a kitchen?"],
-      ["Mai", "Yes, there is, but it's for six students! There are two fridges and one big table."],
+      ["Mia", "Yes, there is, but it's for six students! There are two fridges and one big table."],
       ["Mum", "Six students! Are they nice?"],
-      ["Mai", "Yes, they are. They're very friendly."],
+      ["Mia", "Yes, they are. They're very friendly."],
       ["Mum", "Is there a TV in your room?"],
-      ["Mai", "No, there isn't. But there's wifi, so it's OK. Oh, and Mum, your photo is on my desk!"],
+      ["Mia", "No, there isn't. But there's wifi, so it's OK. Oh, and Mum, your photo is on my desk!"],
       ["Mum", "That's lovely. Call me tomorrow, OK?"],
-      ["Mai", "OK. Bye, Mum!"],
+      ["Mia", "OK. Bye, Mum!"],
     ],
     tasks: [
       {
@@ -214,9 +214,9 @@ export const A1_04: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Mai's new room is ___.", options: ["big and nice", "small but nice", "small and dirty"], answer: 1 },
-          { q: "Where is the bathroom?", options: ["next to Mai's room", "in the kitchen", "under the window"], answer: 0 },
-          { q: "Is there a TV in Mai's room?", options: ["Yes, there is.", "Yes, it's on the desk.", "No, there isn't."], answer: 2 },
+          { q: "Mia's new room is ___.", options: ["big and nice", "small but nice", "small and dirty"], answer: 1 },
+          { q: "Where is the bathroom?", options: ["next to Mia's room", "in the kitchen", "under the window"], answer: 0 },
+          { q: "Is there a TV in Mia's room?", options: ["Yes, there is.", "Yes, it's on the desk.", "No, there isn't."], answer: 2 },
         ],
       },
       {
@@ -316,7 +316,7 @@ export const A1_04: CourseUnit = {
           { role: "Contact", idea: "Who to call", develop: ["Call Mrs … after 6 p.m."] },
         ],
         model:
-          "Room for a student in Đống Đa\n\nThis is a small, quiet room on the third floor. There's a bed, a desk and a big cupboard. There's a bathroom next to the room, and there are two cafés near the house. Call Mrs Hạnh after 6 p.m.",
+          "Room for a student in Đống Đa\n\nThis is a small, quiet room on the third floor. There's a bed, a desk and a big cupboard. There's a bathroom next to the room, and there are two cafés near the house. Call Mrs Hazel after 6 p.m.",
         trap: "Use there are with two or more things: there are two cafés, not there is two cafés.",
       },
       {
@@ -331,7 +331,7 @@ export const A1_04: CourseUnit = {
           { role: "End", idea: "Ask a question and sign off", develop: ["What's your room like?", "your name"] },
         ],
         model:
-          "Hi Ben,\n\nMy bedroom is small, but it's nice. There's a bed next to the door and a desk under the window. My books are on the desk, and my clothes are in a white cupboard. What's your room like?\n\nMinh",
+          "Hi Ben,\n\nMy bedroom is small, but it's nice. There's a bed next to the door and a desk under the window. My books are on the desk, and my clothes are in a white cupboard. What's your room like?\n\nMax",
         trap: "Things on a table or a desk are on it, not in it: on the desk, in the cupboard.",
       },
     ],

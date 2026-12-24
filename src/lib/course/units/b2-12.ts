@@ -33,10 +33,10 @@ export const B2_12: CourseUnit = {
     paras: [
       "Ten years ago, buying a bowl of phở in Hà Nội meant counting out notes and waiting for change. Today, at many street stalls, it means pointing a phone at a QR code. The rapid growth of digital payment has been one of the most visible changes in Vietnam's economy, and few customers would choose to go back. Yet a number of economists believe that this convenience may come at a price, and that the price is paid not at the counter but at the end of the month.",
       "The idea behind their concern is sometimes called \"the pain of paying\". When people hand over cash, they see and feel their money leaving them, and this experience appears to act as a natural brake on spending. A card or a phone removes most of that feeling. The payment becomes a quick tap or scan, and the loss is recorded only as a number on a screen. According to Professor Anna Berg, a behavioural economist, \"The less a payment feels like a loss, the more likely we are to make it.\"",
-      "Several studies seem to support this view, although the evidence is not entirely consistent. In one experiment carried out by Dr Lê Hoàng Nam and his team at a university in Hồ Chí Minh City, 400 students were each given the same amount of money to spend in a campus shop, either as cash or on a payment app. On average, those using the app spent around 18% more, and they were noticeably less accurate when asked afterwards how much they had spent. Dr Nam is careful not to exaggerate the findings. \"Students are not typical consumers,\" he points out, \"so we should be cautious about applying these results to the whole population.\"",
+      "Several studies seem to support this view, although the evidence is not entirely consistent. In one experiment carried out by Dr Nick Wilson and his team at a university in Hồ Chí Minh City, 400 students were each given the same amount of money to spend in a campus shop, either as cash or on a payment app. On average, those using the app spent around 18% more, and they were noticeably less accurate when asked afterwards how much they had spent. Dr Wilson is careful not to exaggerate the findings. \"Students are not typical consumers,\" he points out, \"so we should be cautious about applying these results to the whole population.\"",
       "Other researchers argue that the effect tends to weaken over time. When people first switch to digital payment, their spending may rise, but after a few months many of them seem to adjust. Some even end up spending less, because banking apps make it easier to check their balance and track spending by category. In this view, the problem is not the technology itself but the lack of attention we pay to it.",
       "The consequences go beyond individual budgets. Higher consumer spending can, to some extent, support economic growth, since one person's purchase is another person's income. However, a steady increase in household debt is likely to reduce families' ability to cope with unexpected costs such as illness or the loss of a job. For this reason, some economists suggest that the spread of digital payment should be accompanied by better financial education, particularly for young people who have never had to manage a wallet full of cash.",
-      "That is the approach taken by Trần Mai Phương, who teaches personal finance courses for school leavers in Đà Nẵng. She does not encourage her students to give up their phones. Instead, she asks them to set a weekly spending limit in their app and to review every payment on Sunday evening. \"The aim is not to bring back the pain of paying,\" she explains, \"but to bring back awareness. Once students can see where their money goes, most of them make better decisions without being told.\"",
+      "That is the approach taken by Megan Taylor, who teaches personal finance courses for school leavers in Đà Nẵng. She does not encourage her students to give up their phones. Instead, she asks them to set a weekly spending limit in their app and to review every payment on Sunday evening. \"The aim is not to bring back the pain of paying,\" she explains, \"but to bring back awareness. Once students can see where their money goes, most of them make better decisions without being told.\"",
       "It would probably be a mistake, then, to blame digital payment for every financial problem. The evidence suggests that it makes spending easier, and perhaps slightly more likely, but it also offers tools that cash never could. Whether people use those tools may matter more than the method of payment itself. As Professor Berg puts it, \"Technology changes how money moves. It is still up to us to decide where it goes.\"",
     ],
     words: 0,
@@ -46,10 +46,10 @@ export const B2_12: CourseUnit = {
         title: "Reading skills: Matching features",
         instruction: "Look at the following statements and the list of people. Match each statement with the correct person, A, B or C.",
         items: [
-          { q: "1. warns that research results should not be applied too widely", options: ["Professor Anna Berg", "Dr Lê Hoàng Nam", "Trần Mai Phương"], answer: 1 },
-          { q: "2. believes that people pay more easily when paying does not feel like losing something", options: ["Professor Anna Berg", "Dr Lê Hoàng Nam", "Trần Mai Phương"], answer: 0 },
-          { q: "3. asks young people to look at their spending regularly", options: ["Professor Anna Berg", "Dr Lê Hoàng Nam", "Trần Mai Phương"], answer: 2 },
-          { q: "4. says that people, not technology, decide how their money is used", options: ["Professor Anna Berg", "Dr Lê Hoàng Nam", "Trần Mai Phương"], answer: 0 },
+          { q: "1. warns that research results should not be applied too widely", options: ["Professor Anna Berg", "Dr Nick Wilson", "Megan Taylor"], answer: 1 },
+          { q: "2. believes that people pay more easily when paying does not feel like losing something", options: ["Professor Anna Berg", "Dr Nick Wilson", "Megan Taylor"], answer: 0 },
+          { q: "3. asks young people to look at their spending regularly", options: ["Professor Anna Berg", "Dr Nick Wilson", "Megan Taylor"], answer: 2 },
+          { q: "4. says that people, not technology, decide how their money is used", options: ["Professor Anna Berg", "Dr Nick Wilson", "Megan Taylor"], answer: 0 },
         ],
       },
       {
@@ -91,9 +91,9 @@ export const B2_12: CourseUnit = {
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Handing over cash seems to act as a natural [[brake]] on spending.",
-          "In Dr Nam's study, students who paid by app spent about [[18%|18 per cent]] more.",
+          "In Dr Nick's study, students who paid by app spent about [[18%|18 per cent]] more.",
           "A steady rise in household [[debt]] may make it harder for families to deal with unexpected costs.",
-          "Ms Phương asks her students to set a weekly [[spending limit]] in their payment app.",
+          "Ms Gibson asks her students to set a weekly [[spending limit]] in their payment app.",
         ],
       },
     ],
@@ -364,7 +364,7 @@ export const B2_12: CourseUnit = {
           { role: "Close", idea: "Encourage", develop: ["send me photos"] },
         ],
         model:
-          "Hi Chris,\n\nA camera for your trip is a great idea! And yes, I saved up for a bike last year, so I know exactly how you feel.\n\nIt took me about eight months. The first thing I did was open a separate savings account, so the money wasn't in my wallet tempting me. Every time I got my pocket money, I put half of it into that account straight away, before I could spend it.\n\nHere are a few tips. First, save first and spend later, not the other way round. Second, track your spending for a couple of weeks. I used a free app and was shocked at how much I spent on snacks and bubble tea! Cutting back on those alone saved me quite a lot. Finally, think about selling things you no longer use. I sold my old games online and made enough for the bike's lights and lock.\n\nGood luck, and send me some of your photos from the trip!\n\nBest wishes,\nAn",
+          "Hi Chris,\n\nA camera for your trip is a great idea! And yes, I saved up for a bike last year, so I know exactly how you feel.\n\nIt took me about eight months. The first thing I did was open a separate savings account, so the money wasn't in my wallet tempting me. Every time I got my pocket money, I put half of it into that account straight away, before I could spend it.\n\nHere are a few tips. First, save first and spend later, not the other way round. Second, track your spending for a couple of weeks. I used a free app and was shocked at how much I spent on snacks and bubble tea! Cutting back on those alone saved me quite a lot. Finally, think about selling things you no longer use. I sold my old games online and made enough for the bike's lights and lock.\n\nGood luck, and send me some of your photos from the trip!\n\nBest wishes,\nAva",
       },
     ],
   },

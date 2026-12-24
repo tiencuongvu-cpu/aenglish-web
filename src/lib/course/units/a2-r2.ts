@@ -14,9 +14,9 @@ export const A2_R2: CourseCheck = {
     title: "A green weekend at Ba Vì",
     paras: [
       "Have you ever visited Ba Vì National Park? Last month, the Green Club at Hà Đông High School spent a weekend there. The students went hiking, and they saw monkeys, colourful birds and some of the tallest trees in the area.",
-      "The trip wasn't only for fun. The students collected plastic bottles and bags along the paths to keep the park clean. \"We found too many bottles,\" says club leader Thảo. \"People shouldn't leave rubbish in such a beautiful place.\"",
-      "Thảo was surprised by how quickly the younger students worked. \"They were amazing. They didn't stop until lunchtime!\"",
-      "The club is meeting again next Saturday to make a poster. \"If more people see our photos, they will think before they throw rubbish away,\" Thảo says.",
+      "The trip wasn't only for fun. The students collected plastic bottles and bags along the paths to keep the park clean. \"We found too many bottles,\" says club leader Sarah. \"People shouldn't leave rubbish in such a beautiful place.\"",
+      "Sarah was surprised by how quickly the younger students worked. \"They were amazing. They didn't stop until lunchtime!\"",
+      "The club is meeting again next Saturday to make a poster. \"If more people see our photos, they will think before they throw rubbish away,\" Sarah says.",
     ],
     tasks: [
       {
@@ -37,14 +37,14 @@ export const A2_R2: CourseCheck = {
         items: [
           { q: "The students spent a weekend at Ba Vì.", answer: "TRUE" },
           { q: "The younger students worked slowly.", answer: "FALSE" },
-          { q: "Thảo has visited Ba Vì many times before.", answer: "NOT GIVEN" },
+          { q: "Sarah has visited Ba Vì many times before.", answer: "NOT GIVEN" },
         ],
       },
       {
         kind: "gaps",
         title: "C. Complete the sentences",
         instruction: "Write ONE WORD from the text in each gap.",
-        items: ["Along the paths, the students found too many [[bottles]].", "Thảo thinks people shouldn't leave [[rubbish]] in the park."],
+        items: ["Along the paths, the students found too many [[bottles]].", "Sarah thinks people shouldn't leave [[rubbish]] in the park."],
       },
     ],
   },
@@ -58,7 +58,7 @@ export const A2_R2: CourseCheck = {
         { q: "\"The phone's ringing.\" \"OK, I ___ it.\"", options: ["answer", "'ll answer", "am answer"], answer: 1 },
         { q: "What ___ you doing on Saturday evening? Do you want to come to the cinema?", options: ["are", "do", "will"], answer: 0 },
         { q: "We've decided where to go on holiday. We ___ visit Phú Quốc in July.", options: ["going to", "are go to", "are going to"], answer: 2 },
-        { q: "Minh is the ___ runner in our school.", options: ["fastest", "faster", "most fast"], answer: 0 },
+        { q: "Max is the ___ runner in our school.", options: ["fastest", "faster", "most fast"], answer: 0 },
         { q: "She speaks English very ___.", options: ["good", "well", "best"], answer: 1 },
         { q: "You look tired. You ___ go to bed early tonight.", options: ["shouldn't", "mustn't", "should"], answer: 2 },
         { q: "He's only fifteen. He isn't ___ to drive a car.", options: ["old enough", "enough old", "too old"], answer: 0 },
@@ -98,7 +98,7 @@ export const A2_R2: CourseCheck = {
         { q: "Take a cloth bag to the market so you don't need a plastic one. It's good to ___ things.", options: ["waste", "reuse", "throw"], answer: 1 },
         { q: "I felt ___ before my exam. My hands were shaking.", options: ["relaxed", "proud", "nervous"], answer: 2 },
         { q: "My best friend and I ___ very well. We never argue.", options: ["get on", "fall out", "break up"], answer: 0 },
-        { q: "After her best friend moved to Sài Gòn, Lan felt ___.", options: ["excited", "lonely", "amazing"], answer: 1 },
+        { q: "After her best friend moved to Sài Gòn, Laura felt ___.", options: ["excited", "lonely", "amazing"], answer: 1 },
       ],
     },
     {
@@ -126,10 +126,10 @@ export const A2_R2: CourseCheck = {
 
   writing: {
     prompt:
-      "Your friend Nam wrote to you: \"I spend too much time on my phone and I feel tired every day. What should I do?\" Write a reply. Give Nam some advice and say what will happen if Nam follows it.",
+      "Your friend Nick wrote to you: \"I spend too much time on my phone and I feel tired every day. What should I do?\" Write a reply. Give Nick some advice and say what will happen if Nick follows it.",
     target: "60–90 words",
     model:
-      "Hi Nam,\nI'm sorry you feel tired. I think you should put your phone in another room at night. If you do that, you'll sleep better. You shouldn't play games after ten o'clock, either. Why don't you try going running with me on Saturday mornings? It's really relaxing, and you'll feel more energetic. Also, turn off your notifications. I did that last month, and it helped me a lot.\nGood luck!\nLinh",
+      "Hi Nick,\nI'm sorry you feel tired. I think you should put your phone in another room at night. If you do that, you'll sleep better. You shouldn't play games after ten o'clock, either. Why don't you try going running with me on Saturday mornings? It's really relaxing, and you'll feel more energetic. Also, turn off your notifications. I did that last month, and it helped me a lot.\nGood luck!\nLily",
   },
 
   vnTip:

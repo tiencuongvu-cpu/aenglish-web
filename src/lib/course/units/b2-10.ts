@@ -29,7 +29,7 @@ export const B2_10: CourseUnit = {
 
   reading: {
     title: "Moving cities",
-    lead: "Cities around the world are trying to move people rather than cars. Transport writer Phạm Quốc Bảo looks at what works, and why.",
+    lead: "Cities around the world are trying to move people rather than cars. Transport writer Leo Johnson looks at what works, and why.",
     paras: [
       "For most of the twentieth century, city planners asked a simple question: how can we move more cars? The answer was nearly always the same: wider roads, bigger junctions and more car parks. This approach seemed logical at the time, but it rested on a mistake. Whenever a new road opened, more people decided to drive, and within a few years the traffic was as heavy as it had been before. Transport experts call this effect \"induced demand\". It helps to explain why so many cities tried to build their way out of congestion and only built their way further into it.",
       "Today, a growing number of cities are asking a different question: how can we move more people? The change sounds small, but it affects almost every decision a planner makes. A lane full of private cars, most of them carrying only one person, moves surprisingly few people in an hour. The same lane, given to buses, can carry several times as many, and a metro line many more again. Seen in this way, a crowded bus is not a sign of failure but of success, and a quiet one is a waste of valuable road space.",
@@ -226,20 +226,20 @@ export const B2_10: CourseUnit = {
       "You will hear an official from the city transport department talking to residents of Vân Sơn, a new town, about a bus line that opens next month.",
     speakers: {
       Host: "male, Vietnamese, community centre manager, friendly",
-      "Ms Quỳnh": "female, Vietnamese, transport department official, clear and professional",
+      "Ms Foster": "female, Vietnamese, transport department official, clear and professional",
       Resident: "female, Vietnamese, older resident, polite",
     },
     script: [
-      ["Host", "Good evening, everyone, and thanks for coming out on such a wet night. As you know, the new bus line through Vân Sơn opens next month, and here to tell us about it is Ms Quỳnh from the city transport department."],
-      ["Ms Quỳnh", "Thank you, and good evening. I know a lot of you have been asking about the new line, so I'll go through the main points and then take your questions."],
-      ["Ms Quỳnh", "So, the Green Line will run from Vân Sơn bus station all the way to Central Station. It's eighteen kilometres long, with twenty-two stops, and for most of the route the buses will have their own lane, separated from the other traffic by a low kerb. That's the main reason the journey will be much quicker. At the moment, the trip into the centre takes about seventy minutes at peak times. On the Green Line, it should take around forty."],
-      ["Ms Quỳnh", "Now, a lot of you have asked about frequency. In the rush hour, that's six to nine in the morning and four to seven in the evening, there'll be a bus every five minutes. At other times, it'll be one every twelve minutes, and the last bus leaves Central Station at eleven p.m."],
-      ["Ms Quỳnh", "Fares. A single journey costs the same whatever the distance, and there's a monthly pass as well, which is half price for students and for anyone over sixty."],
-      ["Ms Quỳnh", "We've also improved the infrastructure around the stops. Every stop will have a roof, seating and a screen showing when the next bus is due. And, um, at the four biggest stops there'll be secure parking for motorbikes and bicycles, so you can park and ride."],
-      ["Ms Quỳnh", "I should be honest about one thing, though. The section near the market, between Hòa Bình Street and the river, won't be finished until March. So for the first few weeks, buses there will share the road with other traffic, and we do expect some delays on that part."],
-      ["Ms Quỳnh", "Last thing. We want the line to be affordable and easy for everyone, so there's a free trial week. From the first to the seventh of next month, all journeys are free. Just get on and give it a try. OK, are there any questions?"],
+      ["Host", "Good evening, everyone, and thanks for coming out on such a wet night. As you know, the new bus line through Vân Sơn opens next month, and here to tell us about it is Ms Foster from the city transport department."],
+      ["Ms Foster", "Thank you, and good evening. I know a lot of you have been asking about the new line, so I'll go through the main points and then take your questions."],
+      ["Ms Foster", "So, the Green Line will run from Vân Sơn bus station all the way to Central Station. It's eighteen kilometres long, with twenty-two stops, and for most of the route the buses will have their own lane, separated from the other traffic by a low kerb. That's the main reason the journey will be much quicker. At the moment, the trip into the centre takes about seventy minutes at peak times. On the Green Line, it should take around forty."],
+      ["Ms Foster", "Now, a lot of you have asked about frequency. In the rush hour, that's six to nine in the morning and four to seven in the evening, there'll be a bus every five minutes. At other times, it'll be one every twelve minutes, and the last bus leaves Central Station at eleven p.m."],
+      ["Ms Foster", "Fares. A single journey costs the same whatever the distance, and there's a monthly pass as well, which is half price for students and for anyone over sixty."],
+      ["Ms Foster", "We've also improved the infrastructure around the stops. Every stop will have a roof, seating and a screen showing when the next bus is due. And, um, at the four biggest stops there'll be secure parking for motorbikes and bicycles, so you can park and ride."],
+      ["Ms Foster", "I should be honest about one thing, though. The section near the market, between Hòa Bình Street and the river, won't be finished until March. So for the first few weeks, buses there will share the road with other traffic, and we do expect some delays on that part."],
+      ["Ms Foster", "Last thing. We want the line to be affordable and easy for everyone, so there's a free trial week. From the first to the seventh of next month, all journeys are free. Just get on and give it a try. OK, are there any questions?"],
       ["Resident", "Yes, hi. Will the buses be suitable for wheelchairs? My husband uses one, and the old buses are really difficult for him."],
-      ["Ms Quỳnh", "Yes, every bus has a low floor and a ramp, and the stops are at the same height as the bus floor, so there's no step at all."],
+      ["Ms Foster", "Yes, every bus has a low floor and a ramp, and the stops are at the same height as the bus floor, so there's no step at all."],
       ["Resident", "Oh, that's great. Thank you."],
     ],
     tasks: [
@@ -250,7 +250,7 @@ export const B2_10: CourseUnit = {
         items: [
           { q: "1. Why will the Green Line be faster than the present journey?", options: ["It has fewer stops.", "The buses mostly have their own lane.", "The buses run more often."], answer: 1 },
           { q: "2. How often will buses run outside the rush hour?", options: ["every twelve minutes", "every five minutes", "every twenty minutes"], answer: 0 },
-          { q: "3. What does Ms Quỳnh say about the section near the market?", options: ["It will be closed to motorbikes.", "It will have two extra stops.", "Buses there may be delayed at first."], answer: 2 },
+          { q: "3. What does Ms Foster say about the section near the market?", options: ["It will be closed to motorbikes.", "It will have two extra stops.", "Buses there may be delayed at first."], answer: 2 },
           { q: "4. What does the resident want to know?", options: ["whether the buses have free wifi", "whether the buses are suitable for wheelchairs", "whether the buses stop at the hospital"], answer: 1 },
         ],
       },

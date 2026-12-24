@@ -29,12 +29,12 @@ export const A1_10: CourseUnit = {
 
   reading: {
     title: "Postcards from two seasons",
-    lead: "In January, Mai is on holiday in the mountains in the north. In June, her friend Lan is on holiday at the beach in the centre of Vietnam. Read their postcards.",
+    lead: "In January, Mia is on holiday in the mountains in the north. In June, her friend Laura is on holiday at the beach in the centre of Vietnam. Read their postcards.",
     paras: [
-      "Hi Lan! I'm in Sa Pa with my family. It's winter here, and it's very cold. Today it's only five degrees, and it's foggy. I'm wearing two jumpers and a big coat!",
-      "Right now, I'm sitting in a small café. My dad is drinking hot tea, and my little brother is eating grilled corn. It isn't raining, but the mountains are grey. See you soon! Mai",
-      "Hi Mai! I'm on holiday in Đà Nẵng with my family. It's June, and it's summer, so it's very hot and sunny. It's thirty-four degrees today!",
-      "I'm sitting on the beach under a big umbrella. My sister is swimming in the sea, and my parents are walking on the sand. In the evening, it's a little cooler. Love, Lan",
+      "Hi Laura! I'm in Sa Pa with my family. It's winter here, and it's very cold. Today it's only five degrees, and it's foggy. I'm wearing two jumpers and a big coat!",
+      "Right now, I'm sitting in a small café. My dad is drinking hot tea, and my little brother is eating grilled corn. It isn't raining, but the mountains are grey. See you soon! Mia",
+      "Hi Mia! I'm on holiday in Đà Nẵng with my family. It's June, and it's summer, so it's very hot and sunny. It's thirty-four degrees today!",
+      "I'm sitting on the beach under a big umbrella. My sister is swimming in the sea, and my parents are walking on the sand. In the evening, it's a little cooler. Love, Laura",
     ],
     words: 0,
     tasks: [
@@ -43,8 +43,8 @@ export const A1_10: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Where is Mai?", options: ["at the beach", "in the mountains", "in Hồ Chí Minh City"], answer: 1 },
-          { q: "What is Mai's little brother doing?", options: ["eating corn", "drinking tea", "swimming"], answer: 0 },
+          { q: "Where is Mia?", options: ["at the beach", "in the mountains", "in Hồ Chí Minh City"], answer: 1 },
+          { q: "What is Mia's little brother doing?", options: ["eating corn", "drinking tea", "swimming"], answer: 0 },
           { q: "What is the weather like in Đà Nẵng?", options: ["cold and foggy", "rainy and windy", "hot and sunny"], answer: 2 },
         ],
       },
@@ -53,10 +53,10 @@ export const A1_10: CourseUnit = {
         title: "True or false?",
         instruction: "Read the postcards again. Write TRUE or FALSE.",
         items: [
-          { q: "Mai is on holiday in winter.", answer: "TRUE" },
+          { q: "Mia is on holiday in winter.", answer: "TRUE" },
           { q: "It's raining in Sa Pa.", answer: "FALSE" },
-          { q: "Mai is wearing a T-shirt.", answer: "FALSE" },
-          { q: "Lan's sister is swimming in the sea.", answer: "TRUE" },
+          { q: "Mia is wearing a T-shirt.", answer: "FALSE" },
+          { q: "Laura's sister is swimming in the sea.", answer: "TRUE" },
           { q: "In Đà Nẵng, it's hotter in the evening.", answer: "FALSE" },
         ],
       },
@@ -66,9 +66,9 @@ export const A1_10: CourseUnit = {
         instruction: "Complete the sentences. Write ONE WORD OR A NUMBER from the text.",
         items: [
           "In Sa Pa, it's only [[five|5]] degrees today.",
-          "Mai is sitting in a small [[café|cafe]].",
+          "Mia is sitting in a small [[café|cafe]].",
           "In Đà Nẵng, it's [[thirty-four|34]] degrees today.",
-          "Lan is sitting under a big [[umbrella]].",
+          "Laura is sitting under a big [[umbrella]].",
         ],
       },
     ],
@@ -180,24 +180,24 @@ export const A1_10: CourseUnit = {
 
   listening: {
     title: "The weather today",
-    context: "You will hear a weather report on a morning radio show in November. The presenter talks to Ngọc, the weather reporter.",
+    context: "You will hear a weather report on a morning radio show in November. The presenter talks to Jade, the weather reporter.",
     speakers: {
       Presenter: "radio presenter, man, British accent, clear and slow",
-      "Ngọc": "weather reporter, young woman, Vietnamese accent, cheerful",
+      "Jade": "weather reporter, young woman, Vietnamese accent, cheerful",
     },
     script: [
-      ["Presenter", "Good morning! It's eight o'clock on Monday morning, and here's Ngọc with the weather. Hi, Ngọc."],
-      ["Ngọc", "Hi, David. Well, it's November, and autumn is my favourite season! In Hà Nội, it's cool and dry this morning. It's twenty-two degrees."],
+      ["Presenter", "Good morning! It's eight o'clock on Monday morning, and here's Jade with the weather. Hi, Jade."],
+      ["Jade", "Hi, David. Well, it's November, and autumn is my favourite season! In Hà Nội, it's cool and dry this morning. It's twenty-two degrees."],
       ["Presenter", "Is it sunny?"],
-      ["Ngọc", "Yes, it is. The sun is shining, and lots of people are walking around Hoàn Kiếm Lake."],
+      ["Jade", "Yes, it is. The sun is shining, and lots of people are walking around Hoàn Kiếm Lake."],
       ["Presenter", "Lovely. What about the mountains in the north?"],
-      ["Ngọc", "It's cold in Sa Pa. It's only twelve degrees, and it's foggy. So wear a jumper!"],
+      ["Jade", "It's cold in Sa Pa. It's only twelve degrees, and it's foggy. So wear a jumper!"],
       ["Presenter", "And in the south?"],
-      ["Ngọc", "In Hồ Chí Minh City, it's hot. It's thirty-one degrees. Right now, it isn't raining, but take an umbrella. It often rains in the afternoon."],
+      ["Jade", "In Hồ Chí Minh City, it's hot. It's thirty-one degrees. Right now, it isn't raining, but take an umbrella. It often rains in the afternoon."],
       ["Presenter", "And what about the centre?"],
-      ["Ngọc", "It's windy in Huế today, and it's raining a lot. Be careful on the roads!"],
-      ["Presenter", "Thanks, Ngọc."],
-      ["Ngọc", "You're welcome. Have a good day, everyone!"],
+      ["Jade", "It's windy in Huế today, and it's raining a lot. Be careful on the roads!"],
+      ["Presenter", "Thanks, Jade."],
+      ["Jade", "You're welcome. Have a good day, everyone!"],
     ],
     tasks: [
       {
@@ -205,7 +205,7 @@ export const A1_10: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "What is Ngọc's favourite season?", options: ["summer", "winter", "autumn"], answer: 2 },
+          { q: "What is Jade's favourite season?", options: ["summer", "winter", "autumn"], answer: 2 },
           { q: "What are people doing at Hoàn Kiếm Lake?", options: ["walking", "swimming", "running"], answer: 0 },
           { q: "Where is it raining now?", options: ["in Hà Nội", "in Huế", "in Hồ Chí Minh City"], answer: 1 },
         ],
@@ -308,7 +308,7 @@ export const A1_10: CourseUnit = {
           { role: "End", idea: "Sign off", develop: ["See you soon!", "your name"] },
         ],
         model:
-          "Hi Tuấn!\n\nI'm in Hội An with my family. It's July, and it's hot and sunny. It's thirty-three degrees! Right now, I'm sitting in a café near the river. My mum is buying lanterns, and my dad is taking photos.\n\nSee you soon!\nHà",
+          "Hi Tony!\n\nI'm in Hội An with my family. It's July, and it's hot and sunny. It's thirty-three degrees! Right now, I'm sitting in a café near the river. My mum is buying lanterns, and my dad is taking photos.\n\nSee you soon!\nHannah",
         trap: "Don't forget am / is / are: \"My dad is taking photos\", not \"My dad taking photos\". Months start with a capital letter: July, not july.",
       },
     ],

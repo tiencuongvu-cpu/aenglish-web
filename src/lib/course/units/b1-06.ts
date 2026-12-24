@@ -29,9 +29,9 @@ export const B1_06: CourseUnit = {
 
   reading: {
     title: "One week offline",
-    lead: "Phạm Minh Châu, 17, spent seven days without social media. Here is what she learned, and what she now thinks about life online.",
+    lead: "Chloe Johnson, 17, spent seven days without social media. Here is what she learned, and what she now thinks about life online.",
     paras: [
-      "Last month, my English teacher gave our class an unusual challenge: one week without social media. We could use our phones for calls, for messages to our families and for homework, but no videos, no posts and no likes. Most of my classmates laughed. \"If I stop scrolling, I'll miss everything,\" my friend Khoa said. In the end, only six of us agreed to try, and I was one of them.",
+      "Last month, my English teacher gave our class an unusual challenge: one week without social media. We could use our phones for calls, for messages to our families and for homework, but no videos, no posts and no likes. Most of my classmates laughed. \"If I stop scrolling, I'll miss everything,\" my friend Adam said. In the end, only six of us agreed to try, and I was one of them.",
       "The first two days were hard. I picked up my phone more than fifty times a day without thinking, and every time I put it down again with nothing to do. I felt left out, too. My friends were sharing photos from a birthday party, and I couldn't see them. But on the third day, something changed. I started reading a novel on the bus instead of watching short videos, and I finished it by Friday.",
       "To be fair, social media has real advantages. It keeps us in touch with relatives who live far away. My uncle works in Japan, and we would hardly know his children if we didn't share photos online. It is also a fast way to learn. Last year, I taught myself to edit videos by watching free lessons, and now I make short films for my school club.",
       "However, the disadvantages are serious too. Many apps are designed to keep us online for as long as possible. One video ends and the next one starts automatically. Lots of teenagers I know sleep with their phones next to their pillows, and they check them as soon as they wake up. If you sleep badly, you won't learn well the next day. It is that simple.",
@@ -46,7 +46,7 @@ export const B1_06: CourseUnit = {
         instruction: "Choose the best answer.",
         items: [
           { q: "What was the teacher's challenge?", options: ["to stop using phones completely for a week", "to stop using social media for a week", "to post something new every day"], answer: 1 },
-          { q: "What happened on the third day?", options: ["Châu started reading a novel on the bus.", "Châu went back to social media.", "Châu went to a birthday party."], answer: 0 },
+          { q: "What happened on the third day?", options: ["Chloe started reading a novel on the bus.", "Chloe went back to social media.", "Chloe went to a birthday party."], answer: 0 },
           { q: "What is the writer's opinion at the end?", options: ["Teenagers should not use social media at all.", "Social media is only useful for school work.", "Social media is useful, but people need some rules."], answer: 2 },
         ],
       },
@@ -56,11 +56,11 @@ export const B1_06: CourseUnit = {
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
-          { q: "Most students in Châu's class agreed to try the challenge.", answer: "FALSE" },
-          { q: "During the challenge, Châu was allowed to use her phone for homework.", answer: "TRUE" },
-          { q: "Châu's uncle visits Vietnam every year.", answer: "NOT GIVEN" },
-          { q: "Châu learned to edit videos in a class at school.", answer: "FALSE" },
-          { q: "Châu felt calmer during her week offline.", answer: "TRUE" },
+          { q: "Most students in Chloe's class agreed to try the challenge.", answer: "FALSE" },
+          { q: "During the challenge, Chloe was allowed to use her phone for homework.", answer: "TRUE" },
+          { q: "Chloe's uncle visits Vietnam every year.", answer: "NOT GIVEN" },
+          { q: "Chloe learned to edit videos in a class at school.", answer: "FALSE" },
+          { q: "Chloe felt calmer during her week offline.", answer: "TRUE" },
         ],
       },
       {
@@ -86,11 +86,11 @@ export const B1_06: CourseUnit = {
         title: "IELTS Reading: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
-          "At first, Châu picked up her phone more than [[fifty times|50 times]] a day.",
+          "At first, Chloe picked up her phone more than [[fifty times|50 times]] a day.",
           "On the bus, she read a [[novel]] instead of watching short videos.",
-          "Châu's uncle works in [[Japan]].",
+          "Chloe's uncle works in [[Japan]].",
           "Many teenagers sleep with their phones next to their [[pillows]].",
-          "While she studies, Châu turns off [[notifications]].",
+          "While she studies, Chloe turns off [[notifications]].",
         ],
       },
     ],
@@ -137,14 +137,14 @@ export const B1_06: CourseUnit = {
       ["First conditional: negative", "If you sleep badly, you won't learn well the next day.", "won't = will not. The if-part uses the present simple, never will."],
       ["Second conditional: if + past simple, would + verb", "If I deleted every app, I would lose contact with some friends.", "An imagined or unlikely situation, now or in the future. The past form does NOT mean past time."],
       ["The if-part can come second", "we would hardly know his children if we didn't share photos online", "No comma when if is in the middle. Use a comma when the if-part comes first."],
-      ["Advice: If I were you, I'd …", "if I were you, Linh, I'd delete the video app first", "A second conditional for advice. We usually say were, not was, in this phrase."],
+      ["Advice: If I were you, I'd …", "if I were you, Lily, I'd delete the video app first", "A second conditional for advice. We usually say were, not was, in this phrase."],
     ],
     signals: {
       head: ["First conditional (real, possible)", "Second conditional (imagined, unlikely)"],
       rows: [
         ["if + present simple", "if + past simple"],
         ["will / won't / can + verb", "would / wouldn't / could + verb"],
-        ["If I see Mai, I'll tell her.", "If I saw a ghost, I'd run!"],
+        ["If I see Mia, I'll tell her.", "If I saw a ghost, I'd run!"],
         ["I think it can happen.", "It is not true now, or I don't think it will happen."],
       ],
     },
@@ -195,7 +195,7 @@ export const B1_06: CourseUnit = {
         title: "D. Find and correct the mistake",
         instruction: "Each sentence has one mistake. Write the correct sentence.",
         items: [
-          { q: "If I will see Lan tomorrow, I'll give her your message.", answer: "If I see Lan tomorrow, I'll give her your message." },
+          { q: "If I will see Laura tomorrow, I'll give her your message.", answer: "If I see Laura tomorrow, I'll give her your message." },
           { q: "If I had more free time, I will learn the guitar.", answer: "If I had more free time, I would learn the guitar." },
           { q: "If you don't charge your phone, it would stop working.", answer: "If you don't charge your phone, it will stop working." },
         ],
@@ -205,33 +205,33 @@ export const B1_06: CourseUnit = {
 
   listening: {
     title: "Club Talk: a social media break?",
-    context: "You will hear three members of a university English club, Linh, Đức and Sophie, discussing a plan for a social media break.",
+    context: "You will hear three members of a university English club, Lily, Dylan and Sophie, discussing a plan for a social media break.",
     speakers: {
-      Linh: "female, Vietnamese, university student, lively and quick",
-      "Đức": "male, Vietnamese, university student, calm and a little doubtful",
+      Lily: "female, Vietnamese, university student, lively and quick",
+      "Dylan": "male, Vietnamese, university student, calm and a little doubtful",
       Sophie: "female, British, exchange student, friendly",
     },
     script: [
-      ["Linh", "OK, so the club leader wants us all to try a social media break next month. What do you two think?"],
-      ["Đức", "Hmm, I'm not sure. How long is it?"],
-      ["Linh", "Ten days. It starts on the third of March."],
+      ["Lily", "OK, so the club leader wants us all to try a social media break next month. What do you two think?"],
+      ["Dylan", "Hmm, I'm not sure. How long is it?"],
+      ["Lily", "Ten days. It starts on the third of March."],
       ["Sophie", "Ten days isn't that long. Back home in Manchester, I did a whole month once."],
-      ["Đức", "Really? Wasn't it boring?"],
+      ["Dylan", "Really? Wasn't it boring?"],
       ["Sophie", "The first week was, yeah. But then I started running in the mornings, and I slept much better. Before that, I used to check my phone at two in the morning!"],
-      ["Linh", "That's me too. My screen time last week was six hours a day. Six! I was quite shocked, actually."],
-      ["Đức", "Well, I use social media for the club, remember? I run our page. If we stop posting for ten days, we'll lose followers."],
+      ["Lily", "That's me too. My screen time last week was six hours a day. Six! I was quite shocked, actually."],
+      ["Dylan", "Well, I use social media for the club, remember? I run our page. If we stop posting for ten days, we'll lose followers."],
       ["Sophie", "Not necessarily. If you write the posts now, you can schedule them. The app posts them automatically."],
-      ["Đức", "Oh, I didn't know that. OK, that helps."],
-      ["Linh", "And what about messages? My mum sends me messages all day."],
+      ["Dylan", "Oh, I didn't know that. OK, that helps."],
+      ["Lily", "And what about messages? My mum sends me messages all day."],
       ["Sophie", "Messages are fine, I think. The break is only for apps you scroll, you know, videos and photos."],
-      ["Đức", "Honestly, if I didn't have my phone at all, I'd be lost. I use it for maps, for the bus, for paying for things."],
-      ["Linh", "Nobody's asking you to throw your phone in the lake, Đức!"],
-      ["Đức", "Ha, OK, OK."],
+      ["Dylan", "Honestly, if I didn't have my phone at all, I'd be lost. I use it for maps, for the bus, for paying for things."],
+      ["Lily", "Nobody's asking you to throw your phone in the lake, Dylan!"],
+      ["Dylan", "Ha, OK, OK."],
       ["Sophie", "So what will we do instead? If we have nothing to do, people will just go back to their phones."],
-      ["Linh", "Good point. How about a board game evening every Thursday? We could meet in the library café."],
+      ["Lily", "Good point. How about a board game evening every Thursday? We could meet in the library café."],
       ["Sophie", "Great idea. And we could keep a diary, just a notebook, and write how we feel each day."],
-      ["Đức", "Fine, I'm in. But if I were you, Linh, I'd delete the video app first. Don't just log out."],
-      ["Linh", "Ha! You're right. If it's on my phone, I'll open it."],
+      ["Dylan", "Fine, I'm in. But if I were you, Lily, I'd delete the video app first. Don't just log out."],
+      ["Lily", "Ha! You're right. If it's on my phone, I'll open it."],
     ],
     tasks: [
       {
@@ -239,9 +239,9 @@ export const B1_06: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why is Đức worried about the break at first?", options: ["He thinks the club page will lose followers.", "He needs social media for his studies.", "He doesn't like board games."], answer: 0 },
+          { q: "Why is Dylan worried about the break at first?", options: ["He thinks the club page will lose followers.", "He needs social media for his studies.", "He doesn't like board games."], answer: 0 },
           { q: "What happened when Sophie stopped using social media for a month?", options: ["She felt lonely.", "She slept much better.", "She read more books."], answer: 1 },
-          { q: "What advice does Đức give Linh at the end?", options: ["to turn off her phone at night", "to tell her mum about the break", "to delete the video app, not just log out"], answer: 2 },
+          { q: "What advice does Dylan give Lily at the end?", options: ["to turn off her phone at night", "to tell her mum about the break", "to delete the video app, not just log out"], answer: 2 },
         ],
       },
       {
@@ -250,8 +250,8 @@ export const B1_06: CourseUnit = {
         instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
           "Length of the break: [[10|ten]] days",
-          "Linh's screen time last week: [[6|six]] hours a day",
-          "Đức's job in the club: he runs the club [[page]]",
+          "Lily's screen time last week: [[6|six]] hours a day",
+          "Dylan's job in the club: he runs the club [[page]]",
           "Sophie's idea for the posts: write them now and [[schedule]] them",
           "Activity instead: a board game evening every [[Thursday]]",
           "Another idea: keep a [[diary|notebook]] about how we feel",
@@ -338,7 +338,7 @@ export const B1_06: CourseUnit = {
         label: "Writing 1 · Email",
         task: 2,
         prompt:
-          "Your cousin Bảo, who is 14, has written to you. He says he spends too much time on his phone and his school results are getting worse. Write an email to Bảo. In your email, show that you understand, give him two or three pieces of advice, and say how you can help.",
+          "Your cousin Leo, who is 14, has written to you. He says he spends too much time on his phone and his school results are getting worse. Write an email to Leo. In your email, show that you understand, give him two or three pieces of advice, and say how you can help.",
         target: "100–130 words",
         plan: [
           { role: "Opening", idea: "Thank him and show you understand", develop: ["you're not the only one"] },
@@ -347,7 +347,7 @@ export const B1_06: CourseUnit = {
           { role: "Close", idea: "Ask him to write back; sign off", develop: ["Tell me how it goes!", "Take care,"] },
         ],
         model:
-          "Hi Bảo,\n\nThanks for your email. Don't worry, you're not the only one! Lots of my friends have the same problem.\n\nHere are a few ideas. First, if you leave your phone in another room while you study, you won't check it every five minutes. Second, turn off notifications in the evening. If I were you, I'd also delete one or two video apps for a while, because they are the hardest to stop.\n\nYou could also find a hobby that keeps you away from screens. Why don't we go cycling around West Lake on Sunday mornings? If you come, I'll bring my camera and teach you to take good photos.\n\nTell me how it goes!\n\nTake care,\nThảo",
+          "Hi Leo,\n\nThanks for your email. Don't worry, you're not the only one! Lots of my friends have the same problem.\n\nHere are a few ideas. First, if you leave your phone in another room while you study, you won't check it every five minutes. Second, turn off notifications in the evening. If I were you, I'd also delete one or two video apps for a while, because they are the hardest to stop.\n\nYou could also find a hobby that keeps you away from screens. Why don't we go cycling around West Lake on Sunday mornings? If you come, I'll bring my camera and teach you to take good photos.\n\nTell me how it goes!\n\nTake care,\nSarah",
       },
       {
         label: "Writing 2 · IELTS Task 2 (short version)",
@@ -373,7 +373,7 @@ export const B1_06: CourseUnit = {
       ["first conditional", "If I stop scrolling, I'll miss everything", "a real possibility: if + present simple, will + verb"],
       ["first conditional, negative", "If you sleep badly, you won't learn well the next day.", "won't in the result, present simple after if"],
       ["second conditional", "If I deleted every app, I would lose contact with some friends", "an imagined situation: if + past simple, would + verb"],
-      ["advice with If I were you", "if I were you, Linh, I'd delete the video app first", "a polite, friendly way to give advice"],
+      ["advice with If I were you", "if I were you, Lily, I'd delete the video app first", "a polite, friendly way to give advice"],
     ],
     vocab: [
       ["scroll", "move up or down a screen"],

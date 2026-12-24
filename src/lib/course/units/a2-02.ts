@@ -29,13 +29,13 @@ export const A2_02: CourseUnit = {
 
   reading: {
     title: "Never too late",
-    lead: "Bùi Thị Mơ left school at fourteen. More than thirty years later, she graduated from college. This is her story.",
+    lead: "Mary Walker left school at fourteen. More than thirty years later, she graduated from college. This is her story.",
     paras: [
-      "Bùi Thị Mơ was born in 1962 in a small village in Thái Bình. Her parents were rice farmers, and she was the oldest of five children. She loved school, and she was always the first to arrive in the morning.",
-      "When Mơ was fourteen, her father became ill. She left school and went to work in the rice fields with her mother. \"I cried for a week,\" she remembers. \"I wanted to be a teacher, but my family needed me.\" In the evenings, she taught her younger brothers and sisters to read.",
-      "In 1984, Mơ got married and moved to Nam Định. She and her husband opened a small noodle shop near the market, and they had two children. The shop did well, but Mơ never forgot her dream. Every night, after the shop closed, she read her children's school books.",
-      "In 2001, Mơ made a big decision. She went back to school at the age of thirty-nine. She studied at night for three years, and then she took the entrance exam for a teacher training college. She passed it on her second try. In 2009, at the age of forty-seven, she graduated.",
-      "Mrs Mơ taught at a primary school in Nam Định for thirteen years, and she retired in 2022. Now she runs free reading classes for adults in her neighbourhood. \"Some of my students are over sixty,\" she says. \"I tell them what I learned: it is never too late.\"",
+      "Mary Walker was born in 1962 in a small village in Thái Bình. Her parents were rice farmers, and she was the oldest of five children. She loved school, and she was always the first to arrive in the morning.",
+      "When Mary was fourteen, her father became ill. She left school and went to work in the rice fields with her mother. \"I cried for a week,\" she remembers. \"I wanted to be a teacher, but my family needed me.\" In the evenings, she taught her younger brothers and sisters to read.",
+      "In 1984, Mary got married and moved to Nam Định. She and her husband opened a small noodle shop near the market, and they had two children. The shop did well, but Mary never forgot her dream. Every night, after the shop closed, she read her children's school books.",
+      "In 2001, Mary made a big decision. She went back to school at the age of thirty-nine. She studied at night for three years, and then she took the entrance exam for a teacher training college. She passed it on her second try. In 2009, at the age of forty-seven, she graduated.",
+      "Mrs Walker taught at a primary school in Nam Định for thirteen years, and she retired in 2022. Now she runs free reading classes for adults in her neighbourhood. \"Some of my students are over sixty,\" she says. \"I tell them what I learned: it is never too late.\"",
     ],
     words: 0,
     tasks: [
@@ -44,9 +44,9 @@ export const A2_02: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Why did Mơ leave school?", options: ["Her father was ill, and her family needed her.", "She didn't like school.", "She wanted to open a shop."], answer: 0 },
-          { q: "What did Mơ do every night after the shop closed?", options: ["She taught adults to read.", "She cooked noodles for the next day.", "She read her children's school books."], answer: 2 },
-          { q: "What does Mrs Mơ do now?", options: ["She teaches at a primary school.", "She runs free reading classes for adults.", "She works in her noodle shop."], answer: 1 },
+          { q: "Why did Mary leave school?", options: ["Her father was ill, and her family needed her.", "She didn't like school.", "She wanted to open a shop."], answer: 0 },
+          { q: "What did Mary do every night after the shop closed?", options: ["She taught adults to read.", "She cooked noodles for the next day.", "She read her children's school books."], answer: 2 },
+          { q: "What does Mrs Walker do now?", options: ["She teaches at a primary school.", "She runs free reading classes for adults.", "She works in her noodle shop."], answer: 1 },
         ],
       },
       {
@@ -54,11 +54,11 @@ export const A2_02: CourseUnit = {
         title: "True or false?",
         instruction: "Read the text again. Write TRUE if the sentence agrees with the text, or FALSE if it does not.",
         items: [
-          { q: "Mơ was the youngest child in her family.", answer: "FALSE" },
-          { q: "When she was young, Mơ wanted to be a teacher.", answer: "TRUE" },
-          { q: "Mơ and her husband opened a shop in Thái Bình.", answer: "FALSE" },
-          { q: "Mơ passed the entrance exam the first time she took it.", answer: "FALSE" },
-          { q: "Mrs Mơ stopped working at the primary school in 2022.", answer: "TRUE" },
+          { q: "Mary was the youngest child in her family.", answer: "FALSE" },
+          { q: "When she was young, Mary wanted to be a teacher.", answer: "TRUE" },
+          { q: "Mary and her husband opened a shop in Thái Bình.", answer: "FALSE" },
+          { q: "Mary passed the entrance exam the first time she took it.", answer: "FALSE" },
+          { q: "Mrs Walker stopped working at the primary school in 2022.", answer: "TRUE" },
         ],
       },
       {
@@ -66,10 +66,10 @@ export const A2_02: CourseUnit = {
         title: "Complete the sentences",
         instruction: "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the text in each gap.",
         items: [
-          "Mơ's parents were [[rice farmers]].",
-          "Mơ went back to school at the age of [[thirty-nine|39]].",
+          "Mary's parents were [[rice farmers]].",
+          "Mary went back to school at the age of [[thirty-nine|39]].",
           "For three years, she studied at [[night]].",
-          "Mơ graduated in [[2009]].",
+          "Mary graduated in [[2009]].",
         ],
       },
     ],
@@ -152,7 +152,7 @@ export const A2_02: CourseUnit = {
         items: [
           "My cousin (leave) [[left]] home when she was eighteen.",
           "We (take) [[took]] a lot of photos on our trip to Hội An.",
-          "Mr Long (teach) [[taught]] maths at my school for thirty years.",
+          "Mr Saunders (teach) [[taught]] maths at my school for thirty years.",
           "I (not have) [[didn't have|did not have]] breakfast this morning.",
           "My brother (find) [[found]] a good job after he graduated.",
         ],
@@ -183,31 +183,31 @@ export const A2_02: CourseUnit = {
 
   listening: {
     title: "Tell me about your life",
-    context: "You will hear Nam interviewing his new classmate Emma for a class project about life stories.",
+    context: "You will hear Nick interviewing his new classmate Emma for a class project about life stories.",
     speakers: {
-      Nam: "male, Vietnamese, teenage student, polite",
+      Nick: "male, Vietnamese, teenage student, polite",
       Emma: "female, Australian, teenage student, friendly",
     },
     script: [
-      ["Nam", "Hi, Emma. Can I ask you some questions for our class project?"],
+      ["Nick", "Hi, Emma. Can I ask you some questions for our class project?"],
       ["Emma", "Sure, go ahead."],
-      ["Nam", "OK. Where were you born?"],
+      ["Nick", "OK. Where were you born?"],
       ["Emma", "I was born in Perth, in Australia, in 2009."],
-      ["Nam", "And did you grow up there?"],
+      ["Nick", "And did you grow up there?"],
       ["Emma", "Not really. We moved to Singapore when I was six, because my dad got a job there."],
-      ["Nam", "Did you like Singapore?"],
+      ["Nick", "Did you like Singapore?"],
       ["Emma", "Yes, I did. I went to an international school, and I learned to swim there."],
-      ["Nam", "When did you come to Hà Nội?"],
+      ["Nick", "When did you come to Hà Nội?"],
       ["Emma", "Three years ago. My mum's a nurse, and she found a job at a hospital here."],
-      ["Nam", "Was it hard at first?"],
+      ["Nick", "Was it hard at first?"],
       ["Emma", "Yes, it was! I didn't speak any Vietnamese, and the traffic was really scary."],
-      ["Nam", "Who was your first friend here?"],
-      ["Emma", "A girl called Hoa. She lived in my building, and she taught me my first Vietnamese words."],
-      ["Nam", "That's nice. What was the best day of your life so far?"],
+      ["Nick", "Who was your first friend here?"],
+      ["Emma", "A girl called Rosie. She lived in my building, and she taught me my first Vietnamese words."],
+      ["Nick", "That's nice. What was the best day of your life so far?"],
       ["Emma", "Hmm. Last year, I won a swimming race for our school. My parents were there, and they were so proud."],
-      ["Nam", "Great! And do you want to leave Hà Nội one day?"],
+      ["Nick", "Great! And do you want to leave Hà Nội one day?"],
       ["Emma", "Maybe for university, but I really love it here. You can get a bowl of phở on every street!"],
-      ["Nam", "Thanks, Emma. That was really interesting."],
+      ["Nick", "Thanks, Emma. That was really interesting."],
     ],
     tasks: [
       {
@@ -217,7 +217,7 @@ export const A2_02: CourseUnit = {
         items: [
           { q: "Why did Emma's family move to Singapore?", options: ["Her dad got a job there.", "Her mum found a job at a hospital.", "Emma wanted to go to an international school."], answer: 0 },
           { q: "How did Emma feel when she first came to Hà Nội?", options: ["It was easy for her.", "It was hard for her.", "She was bored."], answer: 1 },
-          { q: "What was the best day of Emma's life so far?", options: ["her first day in Hà Nội", "the day she met Hoa", "the day she won a swimming race"], answer: 2 },
+          { q: "What was the best day of Emma's life so far?", options: ["her first day in Hà Nội", "the day she met Rosie", "the day she won a swimming race"], answer: 2 },
         ],
       },
       {
@@ -229,7 +229,7 @@ export const A2_02: CourseUnit = {
           "Year of birth: [[2009]]",
           "Age when the family moved to Singapore: [[6|six]]",
           "Mum's job: [[nurse]]",
-          "First friend in Hà Nội: [[Hoa]]",
+          "First friend in Hà Nội: [[Rosie]]",
           "Last year: won a [[swimming]] race",
         ],
       },
@@ -318,7 +318,7 @@ export const A2_02: CourseUnit = {
           { role: "Now", idea: "Life today", develop: ["He retired in …", "Now he lives … / Every morning, he …"] },
         ],
         model:
-          "My grandfather, Nguyễn Văn Bình, was born in 1950 in a village near Hải Dương. He grew up on a farm with his three brothers.\n\nIn 1972, he moved to Hà Nội and found a job in a bicycle factory. He got married in 1976, and he had two children. Later, he became the manager of the factory.\n\nHe retired in 2010, and now he lives with my family. Every morning, he walks around the lake, and in the afternoon he teaches me to play chess.",
+          "My grandfather, Brian Smith, was born in 1950 in a village near Hải Dương. He grew up on a farm with his three brothers.\n\nIn 1972, he moved to Hà Nội and found a job in a bicycle factory. He got married in 1976, and he had two children. Later, he became the manager of the factory.\n\nHe retired in 2010, and now he lives with my family. Every morning, he walks around the lake, and in the afternoon he teaches me to play chess.",
       },
       {
         label: "Writing 2 · Short story",
@@ -332,7 +332,7 @@ export const A2_02: CourseUnit = {
           { role: "Ending", idea: "A happy or surprising end", develop: ["That day, I found …"] },
         ],
         model:
-          "It was my first day in a new city. My family moved from Vinh to Hồ Chí Minh City, and I didn't know anyone.\n\nIn the morning, I went to my new school. I was nervous, so I sat at the back of the class. At lunch, a girl came to my table. Her name was Thư. She smiled and gave me half of her bánh mì.\n\nAfter school, we walked home together. That day, I found my best friend.",
+          "It was my first day in a new city. My family moved from Vinh to Hồ Chí Minh City, and I didn't know anyone.\n\nIn the morning, I went to my new school. I was nervous, so I sat at the back of the class. At lunch, a girl came to my table. Her name was Ruby. She smiled and gave me half of her bánh mì.\n\nAfter school, we walked home together. That day, I found my best friend.",
         trap: "In a story about the past, check every verb: \"I went\", \"she gave\", \"we walked\", not \"I go\", \"she give\", \"we walk\".",
       },
     ],
@@ -341,7 +341,7 @@ export const A2_02: CourseUnit = {
   study: {
     grammar: [
       ["irregular past simple", "She left school and went to work in the rice fields", "leave → left, go → went"],
-      ["was born", "Bùi Thị Mơ was born in 1962", "be born: always with was / were"],
+      ["was born", "Mary Walker was born in 1962", "be born: always with was / were"],
       ["Did …?", "Did you like Singapore?", "Did + subject + base verb"],
       ["Wh- question", "When did you come to Hà Nội?", "question word + did + subject + base verb"],
     ],
@@ -354,7 +354,7 @@ export const A2_02: CourseUnit = {
       ["entrance exam", "an exam to get into a school or college"],
     ],
     phrases: ["the oldest of five children", "left school", "made a big decision", "at the age of", "on her second try", "found a job", "it is never too late"],
-    sentences: ["She passed it on her second try.", "The shop did well, but Mơ never forgot her dream.", "She went back to school at the age of thirty-nine."],
+    sentences: ["She passed it on her second try.", "The shop did well, but Mary never forgot her dream.", "She went back to school at the age of thirty-nine."],
   },
 
   review: [
@@ -366,7 +366,7 @@ export const A2_02: CourseUnit = {
         "My sister [[was]] born in 2012.",
         "We [[went]] to Phú Quốc last summer and swam every day.",
         "After he [[graduated]] from university, he got a job in a bank.",
-        "[[Did]] you see Minh at the party on Saturday?",
+        "[[Did]] you see Max at the party on Saturday?",
         "My grandmother [[retired]] when she was sixty, and now she grows vegetables.",
         "I [[didn't|did not]] have time for breakfast this morning.",
       ],

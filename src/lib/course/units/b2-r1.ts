@@ -13,12 +13,12 @@ export const B2_R1: CourseCheck = {
   reading: {
     title: "The clinic that comes to you",
     paras: [
-      "Every Tuesday morning, a white van climbs the steep road from the district town to a small village in the hills of Hà Giang. By the time it arrives, a queue of patients has already formed outside the village hall. Inside the van there is an examination room, a fridge full of vaccines and a nurse called Mỷ, who grew up in the next valley. \"People here had been travelling three hours to see a doctor,\" she says. \"Now the doctor travels to them.\"",
+      "Every Tuesday morning, a white van climbs the steep road from the district town to a small village in the hills of Hà Giang. By the time it arrives, a queue of patients has already formed outside the village hall. Inside the van there is an examination room, a fridge full of vaccines and a nurse called Molly, who grew up in the next valley. \"People here had been travelling three hours to see a doctor,\" she says. \"Now the doctor travels to them.\"",
       "The idea came from a group of young engineers and health workers in Hà Nội. In 2019, while they were visiting the area on a volunteer trip, they noticed that many older villagers had never had their blood pressure checked. Most of them had simply stopped going to the hospital because the journey was too long and too expensive. The team spent two years designing a vehicle that could carry basic equipment and still cope with mountain roads.",
       "The van, which runs on a mix of solar power and diesel, now visits eleven villages a month. Children are vaccinated, pregnant women are given check-ups, and patients with long-term conditions such as diabetes are seen regularly. Test results are uploaded to the provincial hospital, where they are checked by a doctor the same day. It is said that the number of missed vaccinations in the area has fallen by half since the service began.",
       "The project has not been without difficulties. In the rainy season, landslides sometimes block the roads, and last year the van was stuck for two days in a village it had only planned to visit for an afternoon. Funding is another worry. The service is paid for partly by the province and partly by donations, and nobody can be sure that the donations will continue.",
       "Health officials are watching closely. The more villages the van visits, the cheaper each visit becomes, because the fuel and staff costs are shared. A second van is being built at the moment, and by the end of next year the team hopes it will have reached another fifteen villages. If the trial had failed, officials admit, the idea would probably have been forgotten.",
-      "For Mỷ, the work is personal. When she was a child, her grandmother, who had never learned to read, used plants from the forest to treat the family's illnesses. \"She was wise and patient, and she taught me to listen,\" Mỷ says. \"I use modern medicine, but I still listen first. That is what she gave me.\"",
+      "For Molly, the work is personal. When she was a child, her grandmother, who had never learned to read, used plants from the forest to treat the family's illnesses. \"She was wise and patient, and she taught me to listen,\" Molly says. \"I use modern medicine, but I still listen first. That is what she gave me.\"",
     ],
     tasks: [
       {
@@ -48,7 +48,7 @@ export const B2_R1: CourseCheck = {
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
-          { q: "Mỷ grew up in the village that the van visits on Tuesdays.", answer: "FALSE" },
+          { q: "Molly grew up in the village that the van visits on Tuesdays.", answer: "FALSE" },
           { q: "The van uses solar power as well as diesel.", answer: "TRUE" },
           { q: "The engineers who designed the van had worked on medical vehicles before.", answer: "NOT GIVEN" },
         ],

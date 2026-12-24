@@ -29,7 +29,7 @@ export const B2_09: CourseUnit = {
 
   reading: {
     title: "Selling dreams",
-    lead: "Media columnist Đỗ Thu Hà asks why so many adverts sell us a feeling instead of a product, and whether we should be worried.",
+    lead: "Media columnist Hannah Baker asks why so many adverts sell us a feeling instead of a product, and whether we should be worried.",
     paras: [
       "Last month, my nine-year-old nephew asked for a pair of trainers that cost more than his parents spend on food in a week. When I asked him why he wanted that particular pair, he did not mention comfort or quality. He told me that the footballer in the advert \"never gives up\", and that wearing the same shoes would help him play like a champion. The company, of course, had never claimed this in so many words. It did not need to. The advert had sold him a dream, and the shoes simply came with it.",
       "This is hardly a new trick. Advertisers worked out long ago that people rarely buy things for purely practical reasons. A shampoo advert seldom explains what is in the bottle; instead, it shows a confident young woman walking into a job interview. A car advert shows an empty mountain road rather than a traffic jam in Cầu Giấy at six in the evening. In my view, this is not always dishonest. Most adults understand that a new car will not give them an empty road, just as they know that a fizzy drink will not bring their family closer together.",
@@ -211,10 +211,10 @@ export const B2_09: CourseUnit = {
         title: "C. Report what they said",
         instruction: "Rewrite each sentence in reported speech using the verb in brackets. Start with the name given.",
         items: [
-          { q: "\"I didn't break the screen,\" said Nam. (deny)", answer: "Nam denied breaking the screen. / Nam denied that he had broken the screen." },
-          { q: "\"Why don't we ask forty students?\" said Linh. (suggest)", answer: "Linh suggested asking forty students. / Linh suggested that they (should) ask forty students." },
+          { q: "\"I didn't break the screen,\" said Nick. (deny)", answer: "Nick denied breaking the screen. / Nick denied that he had broken the screen." },
+          { q: "\"Why don't we ask forty students?\" said Lily. (suggest)", answer: "Lily suggested asking forty students. / Lily suggested that they (should) ask forty students." },
           { q: "\"I'll send the slides by Tuesday,\" said Marco. (promise)", answer: "Marco promised to send the slides by Tuesday." },
-          { q: "\"You really should try this cream, Mai,\" said the shop assistant. (encourage)", answer: "The shop assistant encouraged Mai to try the cream." },
+          { q: "\"You really should try this cream, Mia,\" said the shop assistant. (encourage)", answer: "The shop assistant encouraged Mia to try the cream." },
         ],
       },
       {
@@ -233,39 +233,39 @@ export const B2_09: CourseUnit = {
   listening: {
     title: "Tutorial: analysing two adverts",
     context:
-      "You will hear two university students, Linh and Marco, talking to their tutor, Dr Evans, about a presentation in which they analyse two adverts.",
+      "You will hear two university students, Lily and Marco, talking to their tutor, Dr Evans, about a presentation in which they analyse two adverts.",
     speakers: {
       "Dr Evans": "male, British, university tutor, calm and encouraging",
-      Linh: "female, Vietnamese, university student, clear and confident",
+      Lily: "female, Vietnamese, university student, clear and confident",
       Marco: "male, Italian accent, university student, relaxed and friendly",
     },
     script: [
       ["Dr Evans", "Come in, both of you. So, you're presenting your advert analysis next Thursday, aren't you? How's it going?"],
-      ["Linh", "Pretty well, I think. We've chosen two adverts that are aimed at very different audiences."],
+      ["Lily", "Pretty well, I think. We've chosen two adverts that are aimed at very different audiences."],
       ["Dr Evans", "Good. Remind me which ones."],
       ["Marco", "The first is for a yoghurt drink called FreshStart. It's a thirty-second video, and the slogan is \"Start strong, stay strong.\""],
       ["Dr Evans", "And who's the target audience?"],
       ["Marco", "Mainly parents with young children. It shows a family having breakfast, and then the kids win a running race at school."],
-      ["Linh", "Which is a bit misleading, if you ask me. The voice-over claims the drink gives children energy for the whole day, but when we checked the label, it contains quite a lot of sugar."],
+      ["Lily", "Which is a bit misleading, if you ask me. The voice-over claims the drink gives children energy for the whole day, but when we checked the label, it contains quite a lot of sugar."],
       ["Dr Evans", "Interesting. Did you contact the company?"],
-      ["Linh", "We did. We emailed them and asked how they could support that claim. They denied exaggerating anything and said the energy was \"natural\", but they didn't send any evidence."],
+      ["Lily", "We did. We emailed them and asked how they could support that claim. They denied exaggerating anything and said the energy was \"natural\", but they didn't send any evidence."],
       ["Dr Evans", "That's worth a slide on its own. What's the second advert?"],
       ["Marco", "It's for a smartwatch, the Orbit 5. It's aimed at people in their twenties, and it hardly mentions the product's features at all."],
-      ["Linh", "It's all about lifestyle. There's a young woman running along the beach in Nha Trang at sunrise, then working in a stylish café, then, um, laughing with friends on a rooftop. The watch only appears in the last three seconds."],
+      ["Lily", "It's all about lifestyle. There's a young woman running along the beach in Nha Trang at sunrise, then working in a stylish café, then, um, laughing with friends on a rooftop. The watch only appears in the last three seconds."],
       ["Dr Evans", "So what's it appealing to?"],
       ["Marco", "The dream of a busy, successful, healthy life, I'd say. Honestly, I almost fell for it myself. I looked up the price straight afterwards."],
       ["Dr Evans", "Well, that's very honest research! How are you going to organise the presentation?"],
-      ["Linh", "We thought we'd start with the techniques both adverts use, like music and colour, and then compare the language."],
+      ["Lily", "We thought we'd start with the techniques both adverts use, like music and colour, and then compare the language."],
       ["Dr Evans", "Hmm. Can I suggest a different order? Start with the audiences, because everything else depends on who the advert is targeting. Then the techniques make much more sense."],
       ["Marco", "OK, yeah, that's a good point."],
       ["Dr Evans", "And how long will it be?"],
-      ["Linh", "About fifteen minutes, plus five minutes for questions."],
+      ["Lily", "About fifteen minutes, plus five minutes for questions."],
       ["Dr Evans", "Fine. One more thing: I'd encourage you to include some data. Have you thought about a quick survey?"],
-      ["Linh", "Actually, we've already asked forty students which advert they found more persuasive. Twenty-six chose the smartwatch."],
+      ["Lily", "Actually, we've already asked forty students which advert they found more persuasive. Twenty-six chose the smartwatch."],
       ["Dr Evans", "Excellent. Put that on a chart rather than reading out the numbers. And make sure you finish with your own judgement, not just a description. Was either advert dishonest, or just clever?"],
       ["Marco", "Right. We'll work on the conclusion this weekend."],
       ["Dr Evans", "Great. Send me your slides by Tuesday at noon, and I'll give you some feedback."],
-      ["Linh", "Thanks, Dr Evans."],
+      ["Lily", "Thanks, Dr Evans."],
     ],
     tasks: [
       {

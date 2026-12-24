@@ -219,27 +219,27 @@ export const C1_07: CourseUnit = {
 
   listening: {
     title: "Documentary: the last stopover",
-    context: "You will hear part of a nature documentary about a coastal wetland in northern Vietnam. The narrator speaks with Hùng, a ranger, and Claire, a field biologist.",
+    context: "You will hear part of a nature documentary about a coastal wetland in northern Vietnam. The narrator speaks with Peter, a ranger, and Claire, a field biologist.",
     speakers: {
       Narrator: "female, British, documentary narrator, calm and formal",
-      "Hùng": "male, Vietnamese accent, reserve ranger in his forties, relaxed and informal",
+      "Peter": "male, Vietnamese accent, reserve ranger in his forties, relaxed and informal",
       Claire: "female, Irish accent, field biologist, energetic",
     },
     script: [
       ["Narrator", "At first light, the mudflats at the mouth of the river look empty. But look more closely, and the shoreline is moving. Thousands of small wading birds are feeding at the water's edge, refuelling on a journey of more than eight thousand kilometres. This wetland is one of the most important stopping points on their route, and for one species in particular, it may be the difference between survival and extinction."],
-      ["Hùng", "When I started here, we'd count maybe four hundred of them every winter. Last year, we counted fewer than ninety. So yeah, they're in real trouble."],
-      ["Narrator", "Hùng has worked as a ranger at the reserve since 2010. He believes the birds face three main threats. The first is habitat loss. Over the past two decades, large areas of mudflat have been enclosed by sea walls and turned into shrimp ponds."],
-      ["Hùng", "The birds need soft mud to feed. Once you build a wall and fill it up with water, that's it. For them, it's gone."],
+      ["Peter", "When I started here, we'd count maybe four hundred of them every winter. Last year, we counted fewer than ninety. So yeah, they're in real trouble."],
+      ["Narrator", "Peter has worked as a ranger at the reserve since 2010. He believes the birds face three main threats. The first is habitat loss. Over the past two decades, large areas of mudflat have been enclosed by sea walls and turned into shrimp ponds."],
+      ["Peter", "The birds need soft mud to feed. Once you build a wall and fill it up with water, that's it. For them, it's gone."],
       ["Narrator", "The second threat is trapping. Fine nets, almost invisible, are stretched across the mudflats to catch birds for local restaurants. Poaching of this kind is illegal, but it is difficult to stop."],
-      ["Hùng", "Most of the guys putting up nets aren't criminals, you know. They're just trying to make a bit of extra money in the winter, when there isn't much fishing."],
+      ["Peter", "Most of the guys putting up nets aren't criminals, you know. They're just trying to make a bit of extra money in the winter, when there isn't much fishing."],
       ["Narrator", "The third threat lies thousands of kilometres away, on the birds' breeding grounds in the Arctic, where a warming climate is changing the timing of the insects the chicks depend on. No ranger here can control that. But Claire, a field biologist who has studied the birds for six years, says local action still matters."],
       ["Claire", "People sometimes write off small sites like this one. They think, well, the real problem's climate change, so what's the point? But if the birds can't feed properly here, they won't have enough fat to reach the Arctic. So every site along the route counts. Lose one, and you've lost the whole chain."],
       ["Narrator", "Over the past three years, the reserve has tried a different approach. Instead of simply removing nets and fining the people who set them, rangers now pay former trappers to work as bird counters during the migration season."],
-      ["Hùng", "It was Claire's idea, actually. We've got twelve of them now. They know the mudflats better than anyone. They know exactly where the birds feed at every tide."],
+      ["Peter", "It was Claire's idea, actually. We've got twelve of them now. They know the mudflats better than anyone. They know exactly where the birds feed at every tide."],
       ["Narrator", "The reserve has also persuaded several shrimp farmers to leave a strip of mudflat outside their ponds unenclosed, in return for a small payment and a \"wetland-friendly\" label that allows them to sell their shrimp at a higher price."],
       ["Claire", "It's not a perfect solution. Some farmers dropped out after the first year. But for a species like this, every metre of mud makes a difference."],
       ["Narrator", "And the benefits for biodiversity go well beyond one species. Since the nets were removed, rangers have recorded more than forty other kinds of bird returning to the mudflats. Local schools now bring children to the reserve every spring to help with the counts."],
-      ["Hùng", "That's what gives me hope, honestly. When those kids grow up, they'll see these birds as something worth protecting, not something for dinner."],
+      ["Peter", "That's what gives me hope, honestly. When those kids grow up, they'll see these birds as something worth protecting, not something for dinner."],
       ["Narrator", "Whether it will be enough, nobody yet knows. But on these mudflats, at least, the numbers stopped falling last winter, for the first time in a decade."],
     ],
     tasks: [
@@ -248,7 +248,7 @@ export const C1_07: CourseUnit = {
         title: "C1 Advanced Listening Part 3: Multiple choice",
         instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "What does Hùng say about most of the people who set nets?", options: ["They are part of a criminal gang.", "They want extra income in a season with little fishing.", "They sell the birds to buyers abroad.", "They do not know that trapping is illegal."], answer: 1 },
+          { q: "What does Peter say about most of the people who set nets?", options: ["They are part of a criminal gang.", "They want extra income in a season with little fishing.", "They sell the birds to buyers abroad.", "They do not know that trapping is illegal."], answer: 1 },
           { q: "Why does Claire believe small sites are important?", options: ["Birds must feed well at each site to have enough energy for the journey.", "They are easier to protect than the Arctic breeding grounds.", "They attract more visitors than large reserves.", "They are where most birds spend the winter."], answer: 0 },
           { q: "What happened at the reserve last winter?", options: ["The number of birds rose sharply.", "Several shrimp farmers left the scheme.", "Bird numbers did not fall for the first time in ten years.", "The rangers stopped counting the birds."], answer: 2 },
         ],
@@ -259,7 +259,7 @@ export const C1_07: CourseUnit = {
         instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
           "The birds' journey is more than [[8,000|eight thousand]] km long.",
-          "Hùng has been a ranger at the reserve since [[2010]].",
+          "Peter has been a ranger at the reserve since [[2010]].",
           "One threat is that mudflats are enclosed and turned into [[shrimp]] ponds.",
           "Another threat is a warming climate on the breeding grounds in the [[Arctic]].",
           "Former trappers are now paid to work as bird [[counters]].",

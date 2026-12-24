@@ -31,7 +31,7 @@ export const A1_01: CourseUnit = {
     title: "Hello from Class A1!",
     lead: "Three people write on the class web page of the Green Leaf English Club in Hà Nội.",
     paras: [
-      "Hello! My name is Nguyễn Thu Hà. My first name is Hà: H-A. I'm eighteen, and I'm from Vietnam. My home is in Hải Phòng, but I'm a student at a university in Hà Nội now. Nice to meet you!",
+      "Hello! My name is Hannah Smith. My first name is Hannah: H-A-N-N-A-H. I'm eighteen, and I'm from Vietnam. My home is in Hải Phòng, but I'm a student at a university in Hà Nội now. Nice to meet you!",
       "Hi, everyone. I'm Kenji Sato, and I'm from Japan. My surname is Sato: S-A-T-O. I'm twenty. I'm in Hà Nội with my family, and I'm a student in this class. My English is not very good, but I'm very happy to be here.",
       "Good morning! I'm Amelia Brown, and I'm your English teacher. I'm from Australia. My first name is long, so please call me Amy. Your classroom is Room 12. Are you ready? Welcome to Class A1!",
     ],
@@ -42,7 +42,7 @@ export const A1_01: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Hà is a student in ___.", options: ["Hải Phòng", "Hà Nội", "Japan"], answer: 1 },
+          { q: "Hannah is a student in ___.", options: ["Hải Phòng", "Hà Nội", "Japan"], answer: 1 },
           { q: "Kenji is ___.", options: ["a teacher", "from Australia", "a student"], answer: 2 },
           { q: "Amelia Brown is ___.", options: ["a teacher", "a student", "from Japan"], answer: 0 },
           { q: "Please call the teacher ___.", options: ["Amelia", "Amy", "Ms Sato"], answer: 1 },
@@ -53,7 +53,7 @@ export const A1_01: CourseUnit = {
         title: "True or false?",
         instruction: "Read the text again. Write TRUE or FALSE.",
         items: [
-          { q: "Hà is eighteen.", answer: "TRUE" },
+          { q: "Hannah is eighteen.", answer: "TRUE" },
           { q: "Kenji is from Australia.", answer: "FALSE" },
           { q: "Kenji is happy to be in the class.", answer: "TRUE" },
           { q: "Amelia Brown is a student.", answer: "FALSE" },
@@ -65,8 +65,8 @@ export const A1_01: CourseUnit = {
         title: "Complete the sentences",
         instruction: "Complete the sentences. Write ONE WORD OR A NUMBER from the text for each answer.",
         items: [
-          "Hà is from [[Vietnam]].",
-          "Hà is a student at a [[university]] in Hà Nội.",
+          "Hannah is from [[Vietnam]].",
+          "Hannah is a student at a [[university]] in Hà Nội.",
           "Kenji is [[twenty|20]] years old.",
           "Amelia Brown is from [[Australia]].",
         ],
@@ -77,10 +77,10 @@ export const A1_01: CourseUnit = {
   vocab: {
     items: [
       ["hello", "exclamation", "a word you say when you meet someone", "Hello, I'm Tom."],
-      ["good morning", "phrase", "hello (before 12 o'clock in the day)", "Good morning, Mrs Hằng!"],
+      ["good morning", "phrase", "hello (before 12 o'clock in the day)", "Good morning, Mrs Davis!"],
       ["goodbye", "exclamation", "a word you say when you go", "Goodbye! See you tomorrow."],
-      ["first name", "noun", "your own name, for example Hà or Lucas", "Her first name is Linh."],
-      ["surname", "noun", "your family name, for example Nguyễn or Brown", "My surname is Trần."],
+      ["first name", "noun", "your own name, for example Hannah or Lucas", "Her first name is Lily."],
+      ["surname", "noun", "your family name, for example Smith or Brown", "My surname is Taylor."],
       ["spell", "verb", "say or write the letters of a word in the right order", "Please spell your surname for me."],
       ["country", "noun", "a nation, for example Vietnam, Japan or France", "Thailand is a country in Asia."],
       ["number", "noun", "1, 2, 3 … or one, two, three …", "My lucky number is seven."],
@@ -95,8 +95,8 @@ export const A1_01: CourseUnit = {
         instruction: "Complete the sentences. Use a word from the list above or a number.",
         items: [
           "It's 8 a.m. at school. The teacher says, \"[[Good morning|Hello|Hi]], class!\"",
-          "My first name is Minh, and my [[surname]] is Trần.",
-          "How do you [[spell]] Nguyễn? – N-G-U-Y-E-N.",
+          "My first name is Max, and my [[surname]] is Taylor.",
+          "How do you [[spell]] Smith? – S-M-I-T-H.",
           "Australia is a very big [[country]].",
           "Hi, I'm Sam. – Hello, Sam. Nice to [[meet]] you.",
           "Ten plus ten is [[twenty|20]].",
@@ -107,7 +107,7 @@ export const A1_01: CourseUnit = {
 
   grammar: {
     title: "be: I am, you are; my and your",
-    notice: "Find these in the text: I'm eighteen. / My first name is Hà. / I'm your English teacher. / Are you ready? What is the long form of I'm? Which word comes first in the question?",
+    notice: "Find these in the text: I'm eighteen. / My first name is Hannah. / I'm your English teacher. / Are you ready? What is the long form of I'm? Which word comes first in the question?",
     rules: [
       ["I am / I'm", "I'm eighteen, and I'm from Vietnam.", "Talk about yourself: your name, age, country and job. I'm = I am."],
       ["you are / you're", "You're in Class A1.", "Talk to one person or to a group. You're = you are."],
@@ -150,7 +150,7 @@ export const A1_01: CourseUnit = {
         title: "B. my or your?",
         instruction: "Write my or your.",
         items: [
-          "I'm Hoa. [[My]] surname is Lê.",
+          "I'm Rosie. [[My]] surname is Wilson.",
           "Excuse me, what's [[your]] surname?",
           "Hello, Lucas. [[Your]] room is Room 12.",
           "I'm from Huế, but [[my]] home is in Hà Nội now.",
@@ -161,7 +161,7 @@ export const A1_01: CourseUnit = {
         title: "C. Questions and short answers",
         instruction: "Complete the questions and answers with one word.",
         items: [
-          "[[What's]] your name? – My name's Hùng.",
+          "[[What's]] your name? – My name's Peter.",
           "Where [[are]] you from? – I'm from Thailand.",
           "Are you twenty? – No, I'm [[not]]. I'm nineteen.",
           "Are you a student? – Yes, I [[am]].",
@@ -182,33 +182,33 @@ export const A1_01: CourseUnit = {
 
   listening: {
     title: "At the English club",
-    context: "You will hear a conversation at the front desk of the Green Leaf English Club. Lan works at the desk. Lucas is a new student.",
+    context: "You will hear a conversation at the front desk of the Green Leaf English Club. Laura works at the desk. Lucas is a new student.",
     speakers: {
-      Lan: "female, Vietnamese, receptionist, friendly and clear",
+      Laura: "female, Vietnamese, receptionist, friendly and clear",
       Lucas: "male, French accent, teenage student, polite",
     },
     script: [
-      ["Lan", "Good morning! Welcome to the Green Leaf English Club."],
+      ["Laura", "Good morning! Welcome to the Green Leaf English Club."],
       ["Lucas", "Good morning. I'm a new student."],
-      ["Lan", "Great! I'm Lan. What's your name, please?"],
+      ["Laura", "Great! I'm Laura. What's your name, please?"],
       ["Lucas", "My name's Lucas Martin."],
-      ["Lan", "Nice to meet you, Lucas. How do you spell your surname?"],
+      ["Laura", "Nice to meet you, Lucas. How do you spell your surname?"],
       ["Lucas", "Martin. M-A-R-T-I-N."],
-      ["Lan", "M-A-R-T-I-N. Thank you. And your first name is Lucas. Is that L-U-C-A-S?"],
+      ["Laura", "M-A-R-T-I-N. Thank you. And your first name is Lucas. Is that L-U-C-A-S?"],
       ["Lucas", "Yes, that's right."],
-      ["Lan", "And what country are you from?"],
+      ["Laura", "And what country are you from?"],
       ["Lucas", "I'm from France."],
-      ["Lan", "Are you from Paris?"],
+      ["Laura", "Are you from Paris?"],
       ["Lucas", "No, I'm not. I'm from Lyon. That's L-Y-O-N."],
-      ["Lan", "Lovely. And how old are you, Lucas?"],
+      ["Laura", "Lovely. And how old are you, Lucas?"],
       ["Lucas", "I'm seventeen."],
-      ["Lan", "Seventeen. Thank you. OK, you're in Class A1. Your teacher is Amy Brown, from Australia."],
+      ["Laura", "Seventeen. Thank you. OK, you're in Class A1. Your teacher is Amy Brown, from Australia."],
       ["Lucas", "Amy Brown. OK. And what's the room number?"],
-      ["Lan", "It's Room twelve."],
+      ["Laura", "It's Room twelve."],
       ["Lucas", "Sorry, is that twelve or twenty?"],
-      ["Lan", "Twelve. One, two."],
+      ["Laura", "Twelve. One, two."],
       ["Lucas", "Thank you very much."],
-      ["Lan", "You're welcome. Goodbye, Lucas!"],
+      ["Laura", "You're welcome. Goodbye, Lucas!"],
       ["Lucas", "Goodbye!"],
     ],
     tasks: [
@@ -285,11 +285,11 @@ export const A1_01: CourseUnit = {
       points: ["your name and how to spell it", "where you are from", "how old you are and what you do"],
       explain: "and say how you feel in this class.",
     },
-    notes: ["name: Phạm Quang Huy", "spell: H-U-Y", "from Nam Định, Vietnam", "student in Hà Nội, 19, Class A1", "happy in this class"],
+    notes: ["name: Harry Johnson", "spell: H-A-R-R-Y", "from Nam Định, Vietnam", "student in Hà Nội, 19, Class A1", "happy in this class"],
     model: {
       band: "A1 model",
       text:
-        "Hello, everyone. My name is Phạm Quang Huy. My first name is Huy: H-U-Y. I'm from Vietnam. My home is in Nam Định, but I'm a student in Hà Nội now. I'm nineteen, and I'm in Class A1. My English is not very good, but I'm happy in this class. Nice to meet you all!",
+        "Hello, everyone. My name is Harry Johnson. My first name is Harry: H-A-R-R-Y. I'm from Vietnam. My home is in Nam Định, but I'm a student in Hà Nội now. I'm nineteen, and I'm in Class A1. My English is not very good, but I'm happy in this class. Nice to meet you all!",
     },
     part3: [
       "Are you happy in your English class?",
@@ -315,13 +315,13 @@ export const A1_01: CourseUnit = {
           "You are a new student at an English club. Complete the form with your information. Then write one or two sentences about you.",
         target: "25–40 words",
         plan: [
-          { role: "Name", idea: "First name and surname", develop: ["Surname = family name: Nguyễn, Trần, Đỗ", "Capital letters: Mai, not mai"] },
+          { role: "Name", idea: "First name and surname", develop: ["Surname = family name: Smith, Taylor, Baker", "Capital letters: Mia, not mia"] },
           { role: "Details", idea: "Age, country, city, class", develop: ["Age: a number only", "Country: Vietnam; City: Hà Nội"] },
           { role: "About me", idea: "One or two sentences", develop: ["I'm a student at …", "I'm happy to be in this class."] },
         ],
         model:
-          "First name: Thanh Mai\nSurname: Đỗ\nAge: 16\nCountry: Vietnam\nCity: Hà Nội\nClass: A1\nTeacher: Amy Brown\nAbout me: I'm a student at a high school in Cầu Giấy. I'm very happy to be in this class.",
-        trap: "On an English form, Surname is your family name. Write Đỗ in Surname and Thanh Mai in First name.",
+          "First name: Mia\nSurname: Baker\nAge: 16\nCountry: Vietnam\nCity: Hà Nội\nClass: A1\nTeacher: Amy Brown\nAbout me: I'm a student at a high school in Cầu Giấy. I'm very happy to be in this class.",
+        trap: "On an English form, Surname is your family name. Write Baker in Surname and Mia in First name.",
       },
       {
         label: "Writing 2 · A message to your class",
@@ -331,11 +331,11 @@ export const A1_01: CourseUnit = {
         target: "25–40 words",
         plan: [
           { role: "Hello", idea: "Start the message", develop: ["Hi, everyone!", "Hello, Class A1!"] },
-          { role: "About me", idea: "Name, spelling, age, city and country", develop: ["My name is … My first name is …: M-A-I.", "I'm sixteen, and I'm from …"] },
+          { role: "About me", idea: "Name, spelling, age, city and country", develop: ["My name is … My first name is …: M-I-A.", "I'm sixteen, and I'm from …"] },
           { role: "Goodbye", idea: "End the message", develop: ["Nice to meet you!", "Your name at the end"] },
         ],
         model:
-          "Hi, everyone!\n\nMy name is Đỗ Thanh Mai. My first name is Mai: M-A-I. I'm sixteen, and I'm from Hà Nội, in Vietnam. I'm a student at a high school in Cầu Giấy. Nice to meet you!\n\nMai",
+          "Hi, everyone!\n\nMy name is Mia Baker. My first name is Mia: M-I-A. I'm sixteen, and I'm from Hà Nội, in Vietnam. I'm a student at a high school in Cầu Giấy. Nice to meet you!\n\nMia",
         trap: "Use capital letters for names, cities, countries and I: I'm from Vietnam, not i'm from vietnam.",
       },
     ],
@@ -373,7 +373,7 @@ export const A1_01: CourseUnit = {
       title: "Unit review",
       instruction: "Complete the sentences. Use one word or a number in each gap.",
       items: [
-        "Hello! My name [[is]] Linh.",
+        "Hello! My name [[is]] Lily.",
         "[[Are]] you a student? – Yes, I am.",
         "What's [[your]] name? – My name is Tom.",
         "How do you [[spell]] your surname?",

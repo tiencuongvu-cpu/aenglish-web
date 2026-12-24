@@ -11,10 +11,10 @@ export const A2_R1: CourseCheck = {
     "This review checks the grammar and vocabulary from Units 1–6: people, life stories, food and health, places to live, journeys and jobs. Work alone first, then compare your answers with a partner and explain any differences.",
 
   reading: {
-    title: "My cousin Đức",
+    title: "My cousin Dylan",
     paras: [
-      "My cousin Đức is twenty-six. He is tall and thin, with short black hair, and he is very friendly and hard-working. At the moment, he is living in Đà Nẵng, but he was born in a small village in Quảng Nam.",
-      "Đức moved to Đà Nẵng in 2018 and graduated from university four years later. Now he works as a nurse in a big hospital. He has to work at night twice a week, but he doesn't have to wear a suit!",
+      "My cousin Dylan is twenty-six. He is tall and thin, with short black hair, and he is very friendly and hard-working. At the moment, he is living in Đà Nẵng, but he was born in a small village in Quảng Nam.",
+      "Dylan moved to Đà Nẵng in 2018 and graduated from university four years later. Now he works as a nurse in a big hospital. He has to work at night twice a week, but he doesn't have to wear a suit!",
       "Last month, he came to visit us in Hà Nội. While he was travelling on the train, it broke down, and he arrived three hours late. He says city life is busier than village life, but he eats more healthily now: he has a lot of vegetables and not much sugar.",
     ],
     tasks: [
@@ -23,9 +23,9 @@ export const A2_R1: CourseCheck = {
         title: "A. Read and choose",
         instruction: "Choose the correct answer.",
         items: [
-          { q: "What is Đức like?", options: ["shy and lazy", "friendly and hard-working", "funny and noisy"], answer: 1 },
-          { q: "What is Đức's job?", options: ["He is a nurse.", "He is a doctor.", "He is a teacher."], answer: 0 },
-          { q: "Why did Đức arrive late in Hà Nội?", options: ["He missed the train.", "There was a lot of traffic.", "The train broke down."], answer: 2 },
+          { q: "What is Dylan like?", options: ["shy and lazy", "friendly and hard-working", "funny and noisy"], answer: 1 },
+          { q: "What is Dylan's job?", options: ["He is a nurse.", "He is a doctor.", "He is a teacher."], answer: 0 },
+          { q: "Why did Dylan arrive late in Hà Nội?", options: ["He missed the train.", "There was a lot of traffic.", "The train broke down."], answer: 2 },
         ],
       },
       {
@@ -33,16 +33,16 @@ export const A2_R1: CourseCheck = {
         title: "B. True or false?",
         instruction: "Write TRUE if the sentence agrees with the text or FALSE if it does not.",
         items: [
-          { q: "Đức was born in Đà Nẵng.", answer: "FALSE" },
-          { q: "Đức works at night two times a week.", answer: "TRUE" },
-          { q: "Đức eats a lot of sugar these days.", answer: "FALSE" },
+          { q: "Dylan was born in Đà Nẵng.", answer: "FALSE" },
+          { q: "Dylan works at night two times a week.", answer: "TRUE" },
+          { q: "Dylan eats a lot of sugar these days.", answer: "FALSE" },
         ],
       },
       {
         kind: "gaps",
         title: "C. Complete the sentences",
         instruction: "Write ONE WORD AND/OR A NUMBER from the text in each gap.",
-        items: ["Đức moved to Đà Nẵng in [[2018]].", "Đức thinks city life is [[busier]] than village life."],
+        items: ["Dylan moved to Đà Nẵng in [[2018]].", "Dylan thinks city life is [[busier]] than village life."],
       },
     ],
   },
@@ -53,7 +53,7 @@ export const A2_R1: CourseCheck = {
       title: "1. Grammar: tenses, quantities, comparatives and rules",
       instruction: "Choose the correct answer.",
       items: [
-        { q: "Look! Minh ___ a red jacket today.", options: ["wears", "is wearing", "wear"], answer: 1 },
+        { q: "Look! Max ___ a red jacket today.", options: ["wears", "is wearing", "wear"], answer: 1 },
         { q: "My sister usually ___ to school by bus.", options: ["goes", "is going", "go"], answer: 0 },
         { q: "When ___ your parents get married?", options: ["were", "do", "did"], answer: 2 },
         { q: "I ___ my keys yesterday, so I couldn't get into the house.", options: ["lose", "lost", "losed"], answer: 1 },
@@ -87,7 +87,7 @@ export const A2_R1: CourseCheck = {
       title: "3. Vocabulary",
       instruction: "Choose the correct answer.",
       items: [
-        { q: "Lan doesn't talk much when she meets new people. She's a bit ___.", options: ["generous", "shy", "noisy"], answer: 1 },
+        { q: "Laura doesn't talk much when she meets new people. She's a bit ___.", options: ["generous", "shy", "noisy"], answer: 1 },
         { q: "His hair isn't straight. It's ___.", options: ["curly", "tall", "thin"], answer: 0 },
         { q: "My brother ___ from university last year, and now he has a job.", options: ["was born", "retired", "graduated"], answer: 2 },
         { q: "My uncle doesn't work now. He ___ last year at the age of sixty.", options: ["retired", "graduated", "moved"], answer: 0 },

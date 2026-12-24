@@ -29,7 +29,7 @@ export const A1_03: CourseUnit = {
 
   reading: {
     title: "My desk, my things",
-    lead: "Đỗ Gia Bảo is a student in Hà Nội. Here are the things on his desk.",
+    lead: "Leo Baker is a student in Hà Nội. Here are the things on his desk.",
     paras: [
       "This is my desk. It's small, but it's my favourite place in the house. That's my laptop. It's old and grey, but it's very good.",
       "These are my books. The red book is an English dictionary, and the blue books are for maths. Those are my pens and pencils. The pens are black, and the pencils are green.",
@@ -43,7 +43,7 @@ export const A1_03: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Bảo's laptop is ___.", options: ["new and grey", "old and grey", "old and white"], answer: 1 },
+          { q: "Leo's laptop is ___.", options: ["new and grey", "old and grey", "old and white"], answer: 1 },
           { q: "The red book is ___.", options: ["an English dictionary", "a maths book", "a present from his sister"], answer: 0 },
           { q: "The orange mug is a present from ___.", options: ["his mother", "his friend", "his sister"], answer: 2 },
           { q: "What colour is the umbrella?", options: ["white", "yellow", "green"], answer: 1 },
@@ -54,7 +54,7 @@ export const A1_03: CourseUnit = {
         title: "True or false?",
         instruction: "Read the text again. Write TRUE or FALSE.",
         items: [
-          { q: "Bảo's desk is very big.", answer: "FALSE" },
+          { q: "Leo's desk is very big.", answer: "FALSE" },
           { q: "His pens are black.", answer: "TRUE" },
           { q: "His phone is white.", answer: "TRUE" },
           { q: "The two boxes are for his books.", answer: "FALSE" },
@@ -67,8 +67,8 @@ export const A1_03: CourseUnit = {
         instruction: "Complete the sentences. Write ONE WORD from the text for each answer.",
         items: [
           "The blue books are for [[maths]].",
-          "Bảo's pencils are [[green]].",
-          "The two boxes are for Bảo's photos and his old [[watches]].",
+          "Leo's pencils are [[green]].",
+          "The two boxes are for Leo's photos and his old [[watches]].",
           "Hà Nội is very [[rainy]] in summer.",
         ],
       },
@@ -180,29 +180,29 @@ export const A1_03: CourseUnit = {
 
   listening: {
     title: "Is this your bag?",
-    context: "You will hear a conversation at an English club. Khoa is a student. His bag isn't in his classroom. Jenny works at the front desk.",
+    context: "You will hear a conversation at an English club. Adam is a student. His bag isn't in his classroom. Jenny works at the front desk.",
     speakers: {
-      Khoa: "male, Vietnamese, young adult student, a bit worried",
+      Adam: "male, Vietnamese, young adult student, a bit worried",
       Jenny: "female, British, works at the front desk, kind and calm",
     },
     script: [
-      ["Khoa", "Excuse me. My bag isn't in the classroom. Is it here?"],
+      ["Adam", "Excuse me. My bag isn't in the classroom. Is it here?"],
       ["Jenny", "Oh no! What colour is it?"],
-      ["Khoa", "It's blue. It's a small blue backpack."],
+      ["Adam", "It's blue. It's a small blue backpack."],
       ["Jenny", "Is this your bag?"],
-      ["Khoa", "No, it isn't. That's a black bag. My bag is blue."],
+      ["Adam", "No, it isn't. That's a black bag. My bag is blue."],
       ["Jenny", "OK. And what's in your bag?"],
-      ["Khoa", "Two notebooks, a pencil case and an umbrella. Oh, and my keys!"],
+      ["Adam", "Two notebooks, a pencil case and an umbrella. Oh, and my keys!"],
       ["Jenny", "Your keys? Are these your keys?"],
-      ["Khoa", "Let me see. Three keys on a red key ring. Yes, they are! Thank you!"],
+      ["Adam", "Let me see. Three keys on a red key ring. Yes, they are! Thank you!"],
       ["Jenny", "And look! What's that under the table? Is that your bag?"],
-      ["Khoa", "Yes, it is! My notebooks, my pencil case … but where's my umbrella?"],
+      ["Adam", "Yes, it is! My notebooks, my pencil case … but where's my umbrella?"],
       ["Jenny", "Is it a green umbrella?"],
-      ["Khoa", "Yes. It's green and white."],
+      ["Adam", "Yes. It's green and white."],
       ["Jenny", "Those umbrellas over there are from the classrooms. Is this your umbrella?"],
-      ["Khoa", "Yes! That's my umbrella. Thank you very much!"],
+      ["Adam", "Yes! That's my umbrella. Thank you very much!"],
       ["Jenny", "You're welcome. Have a nice day!"],
-      ["Khoa", "You too. Bye!"],
+      ["Adam", "You too. Bye!"],
     ],
     tasks: [
       {
@@ -210,9 +210,9 @@ export const A1_03: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "What is Khoa's problem?", options: ["His phone isn't in his bag.", "His bag isn't in the classroom.", "His keys are at home."], answer: 1 },
-          { q: "The black bag is ___.", options: ["Khoa's bag", "Jenny's bag", "not Khoa's bag"], answer: 2 },
-          { q: "At the end, Khoa is ___.", options: ["happy", "sad", "angry"], answer: 0 },
+          { q: "What is Adam's problem?", options: ["His phone isn't in his bag.", "His bag isn't in the classroom.", "His keys are at home."], answer: 1 },
+          { q: "The black bag is ___.", options: ["Adam's bag", "Jenny's bag", "not Adam's bag"], answer: 2 },
+          { q: "At the end, Adam is ___.", options: ["happy", "sad", "angry"], answer: 0 },
         ],
       },
       {
@@ -277,11 +277,11 @@ export const A1_03: CourseUnit = {
       points: ["what the things are", "their colours", "which thing is your favourite"],
       explain: "and say why it is special.",
     },
-    notes: ["school bag: black, quite big", "books: green English book", "pencil case: pink, pens and pencils", "favourite: small notebook", "present from my friend Thảo: special"],
+    notes: ["school bag: black, quite big", "books: green English book", "pencil case: pink, pens and pencils", "favourite: small notebook", "present from my friend Sarah: special"],
     model: {
       band: "A1 model",
       text:
-        "This is my school bag. It's black, and it's quite big. These are my books. The green book is my English book. This is my pencil case. It's pink, and my pens and pencils are in it. And this is my favourite thing: a small notebook. It's a present from my best friend, Thảo. It's very special for me.",
+        "This is my school bag. It's black, and it's quite big. These are my books. The green book is my English book. This is my pencil case. It's pink, and my pens and pencils are in it. And this is my favourite thing: a small notebook. It's a present from my best friend, Sarah. It's very special for me.",
     },
     part3: [
       "What are the important things in a student's bag?",
@@ -328,7 +328,7 @@ export const A1_03: CourseUnit = {
           { role: "Me", idea: "Name, class and thanks", develop: ["My name is … and I'm in Class …", "Thank you!"] },
         ],
         model:
-          "LOST: MY BAG!\n\nIt's a small red bag. In the bag: two English books, a black pencil case and an umbrella. The umbrella is yellow. My name is Hoàng Minh Thư, and I'm in Class A1, Room 12. Thank you!",
+          "LOST: MY BAG!\n\nIt's a small red bag. In the bag: two English books, a black pencil case and an umbrella. The umbrella is yellow. My name is Ruby Moore, and I'm in Class A1, Room 12. Thank you!",
         trap: "Use an before a vowel sound: an umbrella, an English book.",
       },
     ],

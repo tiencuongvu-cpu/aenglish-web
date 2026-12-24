@@ -33,7 +33,7 @@ export const B1_12: CourseUnit = {
     paras: [
       "Every year, the town council of Lotus Bay, a fast-growing town on the central coast, asks 2,000 families about their daily lives. This year, for the first time, it has published ten years of results together. The numbers tell a clear story: life in the town has changed more quickly than most people expected.",
       "The biggest change is in how people pay. In 2015, almost 90% of shopping in the town was paid for in cash. This figure fell steadily for five years and then dropped sharply after 2020, when many people started paying by phone. By 2025, only 25% of payments were made in cash, while phone payments rose from almost zero to 60%. Even street sellers now have a QR code next to their prices.",
-      "Food habits have also changed. The number of families who ordered food online at least once a week increased dramatically, from 5% in 2015 to 55% in 2025. However, home cooking has not disappeared. The percentage of families who cook dinner at home most evenings fell only slightly, from 85% to 78%. \"We order food when we're busy,\" says Mrs Ngân, a mother of two, \"but dinner together at home is still the most important part of our day.\"",
+      "Food habits have also changed. The number of families who ordered food online at least once a week increased dramatically, from 5% in 2015 to 55% in 2025. However, home cooking has not disappeared. The percentage of families who cook dinner at home most evenings fell only slightly, from 85% to 78%. \"We order food when we're busy,\" says Mrs Robinson, a mother of two, \"but dinner together at home is still the most important part of our day.\"",
       "Transport shows a mixed picture. Car ownership rose gradually, from 6% of families to 18%, whereas the number of bicycles fell by half. Bus use went up and down: it grew after the town opened new routes in 2017, fell during 2020 and 2021, and then recovered. Although motorbikes are still the most popular way to travel, sales of new motorbikes have levelled off since 2019.",
       "Free time has changed too. People spend much more time on screens: the average time spent online outside work or school went up from 1.5 hours a day to 4 hours. In contrast, visits to the town library fell sharply until 2021. Then something surprising happened. After the library opened a café and a games room for teenagers, the number of visitors started to rise again, and in 2025 it reached its highest level in ten years.",
       "What will the next ten years bring? The town council expects online shopping to keep growing, but it is less sure about other trends. \"Numbers can show us what is changing,\" says one of the council's researchers, \"but not always why. For that, you need to talk to people.\"",
@@ -206,28 +206,28 @@ export const B1_12: CourseUnit = {
 
   listening: {
     title: "Writing class: talking about a line graph",
-    context: "You will hear an IELTS writing teacher, Ms Clarke, talking to her student Hưng about a line graph. The graph shows the number of visitors to three places in Northbridge, a city, from 2016 to 2024 (practice data).",
+    context: "You will hear an IELTS writing teacher, Ms Clarke, talking to her student Henry about a line graph. The graph shows the number of visitors to three places in Northbridge, a city, from 2016 to 2024 (practice data).",
     speakers: {
       "Ms Clarke": "female, British, IELTS writing teacher, encouraging",
-      "Hưng": "male, Vietnamese accent, seventeen-year-old student, a little unsure",
+      "Henry": "male, Vietnamese accent, seventeen-year-old student, a little unsure",
     },
     script: [
-      ["Ms Clarke", "OK, Hưng, let's look at your graph together. Can you tell me what it shows?"],
-      ["Hưng", "Sure. It shows how many people visited three places in Northbridge, the science museum, the zoo and the water park, between 2016 and 2024. The numbers are in thousands."],
+      ["Ms Clarke", "OK, Henry, let's look at your graph together. Can you tell me what it shows?"],
+      ["Henry", "Sure. It shows how many people visited three places in Northbridge, the science museum, the zoo and the water park, between 2016 and 2024. The numbers are in thousands."],
       ["Ms Clarke", "Good. And what's the most important trend? Look at the big picture first."],
-      ["Hưng", "Erm, I think it's the water park. It grew the most. In 2016, it had only forty thousand visitors, but by 2024 it had a hundred and sixty thousand."],
+      ["Henry", "Erm, I think it's the water park. It grew the most. In 2016, it had only forty thousand visitors, but by 2024 it had a hundred and sixty thousand."],
       ["Ms Clarke", "So by 2024, the number was four times higher. Excellent. Did it rise every year?"],
-      ["Hưng", "Not exactly. It rose steadily and reached a peak in 2019. Then it fell sharply in 2020, to about twenty thousand. After that, it recovered very quickly."],
+      ["Henry", "Not exactly. It rose steadily and reached a peak in 2019. Then it fell sharply in 2020, to about twenty thousand. After that, it recovered very quickly."],
       ["Ms Clarke", "Right. That's an important detail. What about the zoo? Did it fluctuate?"],
-      ["Hưng", "No, not really. The zoo was the most popular place in 2016, with a hundred and twenty thousand visitors. But it went down gradually, and in 2024 it had ninety thousand."],
+      ["Henry", "No, not really. The zoo was the most popular place in 2016, with a hundred and twenty thousand visitors. But it went down gradually, and in 2024 it had ninety thousand."],
       ["Ms Clarke", "OK. So we can say that, while the water park became much more popular, the zoo lost visitors. And the science museum?"],
-      ["Hưng", "That one's a bit boring. It stayed at around sixty thousand for most of the period. Then, in 2023, it opened a new space gallery, and the number went up slightly, to seventy thousand."],
+      ["Henry", "That one's a bit boring. It stayed at around sixty thousand for most of the period. Then, in 2023, it opened a new space gallery, and the number went up slightly, to seventy thousand."],
       ["Ms Clarke", "It's not boring, it's stable! You can say it levelled off or remained stable. Now, one piece of advice. In your first draft, you described every single year."],
-      ["Hưng", "Yes, I wanted to include all the numbers."],
+      ["Henry", "Yes, I wanted to include all the numbers."],
       ["Ms Clarke", "I understand, but a good report chooses the main features. Give the start, the end and any big changes, like the fall in 2020. And don't forget the overview."],
-      ["Hưng", "The overview? That's the paragraph with the general trends, right?"],
+      ["Henry", "The overview? That's the paragraph with the general trends, right?"],
       ["Ms Clarke", "Exactly. Two or three sentences, with no numbers. For example: overall, the water park became the most popular place, whereas the zoo became less popular."],
-      ["Hưng", "OK. And where should I put it?"],
+      ["Henry", "OK. And where should I put it?"],
       ["Ms Clarke", "Straight after the introduction, so the examiner can find it easily."],
     ],
     tasks: [
@@ -237,7 +237,7 @@ export const B1_12: CourseUnit = {
         instruction: "Listen once. Choose the best answer.",
         items: [
           { q: "Which place had the biggest increase in visitors?", options: ["the zoo", "the water park", "the science museum"], answer: 1 },
-          { q: "What does Ms Clarke say about Hưng's first draft?", options: ["It described every year.", "It had no numbers.", "It was too short."], answer: 0 },
+          { q: "What does Ms Clarke say about Henry's first draft?", options: ["It described every year.", "It had no numbers.", "It was too short."], answer: 0 },
           { q: "Where should the overview go?", options: ["at the end of the report", "in the conclusion", "straight after the introduction"], answer: 2 },
         ],
       },
@@ -328,7 +328,7 @@ export const B1_12: CourseUnit = {
         label: "Writing 1 · Email",
         task: 2,
         prompt:
-          "You are the leader of your school's English club. Your teacher, Mr Long, has asked you to write an email about how the number of members has changed this school year. Club members: September 20, December 35, March 28, May 30. In your email, describe the changes, give reasons, and suggest one idea for next year.",
+          "You are the leader of your school's English club. Your teacher, Mr Saunders, has asked you to write an email about how the number of members has changed this school year. Club members: September 20, December 35, March 28, May 30. In your email, describe the changes, give reasons, and suggest one idea for next year.",
         target: "100–140 words",
         plan: [
           { role: "Opening", idea: "Say why you are writing", develop: ["I'm writing to tell you how…"] },
@@ -337,7 +337,7 @@ export const B1_12: CourseUnit = {
           { role: "Suggestion and close", idea: "One idea for next year; sign off", develop: ["I would like to suggest…", "Best wishes,"] },
         ],
         model:
-          "Dear Mr Long,\n\nI'm writing to tell you how our English club has changed this school year.\n\nIn September, we had only 20 members. The number rose sharply to 35 in December, mainly because we started a film night every Friday. However, it fell to 28 in March, when many students were busy with exams. Since then, it has gone up slightly, and we now have 30 members.\n\nAlthough we have fewer members than in December, the students who come are very active. For example, they have been writing a short club newspaper every month.\n\nFor next year, I would like to suggest a speaking competition with another school. I think it would attract new members.\n\nBest wishes,\nQuỳnh Anh",
+          "Dear Mr Saunders,\n\nI'm writing to tell you how our English club has changed this school year.\n\nIn September, we had only 20 members. The number rose sharply to 35 in December, mainly because we started a film night every Friday. However, it fell to 28 in March, when many students were busy with exams. Since then, it has gone up slightly, and we now have 30 members.\n\nAlthough we have fewer members than in December, the students who come are very active. For example, they have been writing a short club newspaper every month.\n\nFor next year, I would like to suggest a speaking competition with another school. I think it would attract new members.\n\nBest wishes,\nGemma",
         trap: "\"fell to 28\" gives the final number; \"fell by 7\" gives the size of the change. Do not mix up to and by.",
       },
       {

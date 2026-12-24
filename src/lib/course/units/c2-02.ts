@@ -237,29 +237,29 @@ export const C2_02: CourseUnit = {
   listening: {
     title: "City Forum: up or out?",
     context:
-      "You will hear a panel discussion on a radio programme. An urban planner, Dr Ngô Thanh Vân, and a transport economist, Professor Martin Hale, discuss whether growing cities should build upwards or outwards.",
+      "You will hear a panel discussion on a radio programme. An urban planner, Dr Wendy Wright, and a transport economist, Professor Martin Hale, discuss whether growing cities should build upwards or outwards.",
     speakers: {
       Moderator: "male, Vietnamese accent, radio presenter, brisk and friendly",
-      "Dr Vân": "female, Vietnamese accent, urban planner, warm and persuasive",
+      "Dr Wright": "female, Vietnamese accent, urban planner, warm and persuasive",
       "Professor Hale": "male, Australian, transport economist, dry and careful",
     },
     script: [
-      ["Moderator", "Good evening and welcome to City Forum. Tonight's question is one that every growing city in Vietnam has to face: should we build up, or build out? With me are Dr Ngô Thanh Vân, an urban planner, and Professor Martin Hale, who works on the economics of transport. Dr Vân, let's start with you."],
-      ["Dr Vân", "Thank you. My answer, perhaps unsurprisingly, is that we should build up, but not too far up. When people hear the word density, they picture forty-storey towers. That's not what I'm arguing for. The most liveable neighbourhoods I know are mid-rise, roughly six to eight storeys, with shops at street level and a school within walking distance. What makes them work isn't height; it's the fact that daily life can happen on foot."],
+      ["Moderator", "Good evening and welcome to City Forum. Tonight's question is one that every growing city in Vietnam has to face: should we build up, or build out? With me are Dr Wendy Wright, an urban planner, and Professor Martin Hale, who works on the economics of transport. Dr Wright, let's start with you."],
+      ["Dr Wright", "Thank you. My answer, perhaps unsurprisingly, is that we should build up, but not too far up. When people hear the word density, they picture forty-storey towers. That's not what I'm arguing for. The most liveable neighbourhoods I know are mid-rise, roughly six to eight storeys, with shops at street level and a school within walking distance. What makes them work isn't height; it's the fact that daily life can happen on foot."],
       ["Moderator", "Professor Hale, you're more sceptical."],
       ["Professor Hale", "I am, a little. I don't disagree with the vision; it's an attractive one. My concern is cost. Land in city centres is expensive, and building at density needs excellent infrastructure from day one: drains, transport, schools. If those arrive late, and in my experience they usually do, you end up with all the crowding of a dense district and none of the benefits. Building outwards is cheaper up front, which is precisely why governments keep doing it."],
       ["Moderator", "Up front. Is that the key phrase?"],
-      ["Professor Hale", "It is, and I'll concede the point Dr Vân is about to make. Over thirty or forty years, sprawl costs more. Every extra kilometre of road, pipe and cable has to be maintained forever. One estimate I worked on for a provincial city suggested that servicing a scattered district cost roughly one and a half times as much per household as servicing a compact one."],
-      ["Dr Vân", "Thank you for making my argument for me!"],
+      ["Professor Hale", "It is, and I'll concede the point Dr Wright is about to make. Over thirty or forty years, sprawl costs more. Every extra kilometre of road, pipe and cable has to be maintained forever. One estimate I worked on for a provincial city suggested that servicing a scattered district cost roughly one and a half times as much per household as servicing a compact one."],
+      ["Dr Wright", "Thank you for making my argument for me!"],
       ["Professor Hale", "You're welcome. But the problem is that the savings arrive decades later, and the bills arrive now. Unless you can solve that financing problem, the vision stays on paper."],
       ["Moderator", "So how do you solve it?"],
-      ["Dr Vân", "One approach is what's sometimes called land value capture. When the city builds, say, a new bus line, the land near the stops becomes more valuable. The city can recover part of that increase, through a charge on new developments, and use it to pay for the infrastructure. It's not a magic solution, but it does connect the people who benefit with the people who pay."],
+      ["Dr Wright", "One approach is what's sometimes called land value capture. When the city builds, say, a new bus line, the land near the stops becomes more valuable. The city can recover part of that increase, through a charge on new developments, and use it to pay for the infrastructure. It's not a magic solution, but it does connect the people who benefit with the people who pay."],
       ["Professor Hale", "I'd support that, with one condition: it must be transparent. Publish what's collected and what it's spent on, street by street. If residents think the money is disappearing, they'll oppose every project, however good it is."],
       ["Moderator", "Let's talk about heat, because it's an issue our listeners raise constantly, especially in June and July. Does density make cities hotter?"],
-      ["Dr Vân", "It can, if it's badly designed. Packed concrete with no trees is an oven. But density also means you can afford to protect large green spaces elsewhere, rather than paving over everything. In one district we studied, simply planting trees along the main road made the pavement about seven degrees cooler in the afternoon. Shade is the cheapest air conditioning there is, and unlike air conditioning, it doesn't make the street outside any hotter."],
+      ["Dr Wright", "It can, if it's badly designed. Packed concrete with no trees is an oven. But density also means you can afford to protect large green spaces elsewhere, rather than paving over everything. In one district we studied, simply planting trees along the main road made the pavement about seven degrees cooler in the afternoon. Shade is the cheapest air conditioning there is, and unlike air conditioning, it doesn't make the street outside any hotter."],
       ["Moderator", "Professor Hale, a final word."],
       ["Professor Hale", "I'd say this: the real choice isn't up versus out. It's planned versus unplanned. A well-planned edge can work; a badly planned centre can fail. What matters is that the infrastructure arrives before the residents do, not ten years after them."],
-      ["Dr Vân", "I'd agree with that, though I'd put it slightly differently: people first in the design, infrastructure first in the timetable."],
+      ["Dr Wright", "I'd agree with that, though I'd put it slightly differently: people first in the design, infrastructure first in the timetable."],
       ["Moderator", "A neat place to stop. Thank you both."],
     ],
     tasks: [
@@ -269,7 +269,7 @@ export const C2_02: CourseUnit = {
         instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
           {
-            q: "What kind of neighbourhood does Dr Vân recommend?",
+            q: "What kind of neighbourhood does Dr Wright recommend?",
             options: ["towers of around forty storeys with large parks", "mid-rise buildings where daily life can happen on foot", "low-rise estates at the edge of the city", "districts without any private cars"],
             answer: 1,
           },

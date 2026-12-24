@@ -29,7 +29,7 @@ export const A2_03: CourseUnit = {
 
   reading: {
     title: "Eat well, feel better: five easy tips",
-    lead: "Ms Lan, our school nurse, gives five simple tips for students who want to eat well.",
+    lead: "Ms Thornton, our school nurse, gives five simple tips for students who want to eat well.",
     paras: [
       "1. Don't skip breakfast. Many students go to school without any breakfast, and they feel tired by ten o'clock. You don't need a big meal. A bowl of phở, some sticky rice or a slice of bread with an egg gives you enough energy for the morning.",
       "2. Drink a lot of water. Our bodies need water all day, but a lot of young people drink sweet drinks instead. A large cup of bubble tea often has a lot of sugar in it. Try to drink six to eight glasses of water a day, and keep a bottle of water in your school bag.",
@@ -46,7 +46,7 @@ export const A2_03: CourseUnit = {
         items: [
           { q: "Who is the article for?", options: ["parents", "students", "doctors"], answer: 1 },
           { q: "What happens when students don't have breakfast?", options: ["They feel tired by ten o'clock.", "They eat a lot of sweets.", "They drink more water."], answer: 0 },
-          { q: "What does Ms Lan suggest instead of fried food?", options: ["instant noodles", "crisps", "boiled or steamed dishes"], answer: 2 },
+          { q: "What does Ms Thornton suggest instead of fried food?", options: ["instant noodles", "crisps", "boiled or steamed dishes"], answer: 2 },
         ],
       },
       {
@@ -54,11 +54,11 @@ export const A2_03: CourseUnit = {
         title: "IELTS Reading starter: True / False",
         instruction: "Read the text again. Write TRUE if the sentence agrees with the text, or FALSE if the sentence says the opposite of the text.",
         items: [
-          { q: "Ms Lan says that students need a big breakfast.", answer: "FALSE" },
+          { q: "Ms Thornton says that students need a big breakfast.", answer: "FALSE" },
           { q: "Some sweet drinks have a lot of sugar in them.", answer: "TRUE" },
-          { q: "Ms Lan says that fruit is better for you than sweets.", answer: "TRUE" },
+          { q: "Ms Thornton says that fruit is better for you than sweets.", answer: "TRUE" },
           { q: "Fish sauce has very little salt in it.", answer: "FALSE" },
-          { q: "Ms Lan thinks it is a good idea to watch videos while you eat.", answer: "FALSE" },
+          { q: "Ms Thornton thinks it is a good idea to watch videos while you eat.", answer: "FALSE" },
         ],
       },
       {
@@ -182,28 +182,28 @@ export const A2_03: CourseUnit = {
 
   listening: {
     title: "My food diary",
-    context: "You will hear Long, a student, talking to his badminton coach about his food diary for one day.",
+    context: "You will hear Liam, a student, talking to his badminton coach about his food diary for one day.",
     speakers: {
       Coach: "female, Vietnamese, badminton coach, calm and kind",
-      Long: "male, Vietnamese, teenage student, a little shy",
+      Liam: "male, Vietnamese, teenage student, a little shy",
     },
     script: [
-      ["Coach", "Hi, Long. Did you bring your food diary?"],
-      ["Long", "Yes, here it is. I wrote down everything I ate and drank yesterday."],
+      ["Coach", "Hi, Liam. Did you bring your food diary?"],
+      ["Liam", "Yes, here it is. I wrote down everything I ate and drank yesterday."],
       ["Coach", "Great. Let's start with breakfast. What did you have?"],
-      ["Long", "Um, nothing. I got up late, so I didn't have any breakfast."],
+      ["Liam", "Um, nothing. I got up late, so I didn't have any breakfast."],
       ["Coach", "Oh dear. And how did you feel at training?"],
-      ["Long", "Tired, to be honest. At ten o'clock, I bought a packet of crisps from the shop near school."],
+      ["Liam", "Tired, to be honest. At ten o'clock, I bought a packet of crisps from the shop near school."],
       ["Coach", "OK. What about lunch?"],
-      ["Long", "I had a big plate of fried rice and a can of cola."],
+      ["Liam", "I had a big plate of fried rice and a can of cola."],
       ["Coach", "Hmm. That's a lot of oil and a lot of sugar. Did you eat any vegetables?"],
-      ["Long", "Not many. There were some green beans in the rice."],
+      ["Liam", "Not many. There were some green beans in the rice."],
       ["Coach", "And how much water did you drink?"],
-      ["Long", "Not much. Maybe two glasses."],
+      ["Liam", "Not much. Maybe two glasses."],
       ["Coach", "That isn't enough for a sportsman. You need at least six. What did you have for dinner?"],
-      ["Long", "Dinner was good! My mum made steamed fish, rice and a big bowl of vegetable soup."],
+      ["Liam", "Dinner was good! My mum made steamed fish, rice and a big bowl of vegetable soup."],
       ["Coach", "That sounds perfect. So, here's my advice. First, eat something in the morning, even just a banana. Second, carry a bottle of water to school. And third, have fruit or yoghurt as a snack, not crisps."],
-      ["Long", "OK. Can I still drink cola sometimes?"],
+      ["Liam", "OK. Can I still drink cola sometimes?"],
       ["Coach", "Sometimes, yes. Just not every day!"],
     ],
     tasks: [
@@ -212,15 +212,15 @@ export const A2_03: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why didn't Long have breakfast?", options: ["He wasn't hungry.", "He got up late.", "He doesn't like breakfast."], answer: 1 },
-          { q: "What does the coach think of Long's dinner?", options: ["It was perfect.", "It had too much oil.", "It was too small."], answer: 0 },
+          { q: "Why didn't Liam have breakfast?", options: ["He wasn't hungry.", "He got up late.", "He doesn't like breakfast."], answer: 1 },
+          { q: "What does the coach think of Liam's dinner?", options: ["It was perfect.", "It had too much oil.", "It was too small."], answer: 0 },
           { q: "What does the coach say about cola?", options: ["Never drink it.", "Drink it after training.", "Don't drink it every day."], answer: 2 },
         ],
       },
       {
         kind: "gaps",
         title: "Note completion",
-        instruction: "Listen again. Complete Long's food diary. Write ONE WORD AND/OR A NUMBER for each answer.",
+        instruction: "Listen again. Complete Liam's food diary. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
           "Breakfast: [[nothing]]",
           "10 a.m. snack: a packet of [[crisps]]",
@@ -307,16 +307,16 @@ export const A2_03: CourseUnit = {
         label: "Writing 1 · Email",
         task: 2,
         prompt:
-          "Your friend Duy writes: \"I always feel tired at school, and I eat a lot of instant noodles. What do you eat on a normal day? Have you got any tips for me?\" Write an email to Duy. Tell him what you eat on a normal day and give him two tips.",
+          "Your friend Danny writes: \"I always feel tired at school, and I eat a lot of instant noodles. What do you eat on a normal day? Have you got any tips for me?\" Write an email to Danny. Tell him what you eat on a normal day and give him two tips.",
         target: "60–90 words",
         plan: [
-          { role: "Opening", idea: "Thank Duy; say you are sorry he is tired", develop: ["Thanks for your email."] },
+          { role: "Opening", idea: "Thank Danny; say you are sorry he is tired", develop: ["Thanks for your email."] },
           { role: "My day", idea: "Breakfast, lunch, drinks", develop: ["I have a bowl of … / some …", "I don't drink much …, but I drink a lot of …"] },
           { role: "Tips", idea: "Two tips with a reason", develop: ["First, don't …, because …", "Second, always …"] },
           { role: "Close", idea: "A friendly ending", develop: ["Take care,"] },
         ],
         model:
-          "Hi Duy,\n\nThanks for your email. Sorry you're tired!\n\nOn a normal day, I have a bowl of phở or some sticky rice for breakfast. For lunch, I eat rice, some fish or meat and a lot of vegetables. I don't drink much cola, but I drink a lot of water.\n\nHere are two tips. First, don't eat instant noodles every day, because they have a lot of salt. Second, always have breakfast. It gives you energy.\n\nTake care,\nLinh",
+          "Hi Danny,\n\nThanks for your email. Sorry you're tired!\n\nOn a normal day, I have a bowl of phở or some sticky rice for breakfast. For lunch, I eat rice, some fish or meat and a lot of vegetables. I don't drink much cola, but I drink a lot of water.\n\nHere are two tips. First, don't eat instant noodles every day, because they have a lot of salt. Second, always have breakfast. It gives you energy.\n\nTake care,\nLily",
       },
       {
         label: "Writing 2 · Description",

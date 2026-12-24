@@ -28,10 +28,10 @@ export const A1_08: CourseUnit = {
   },
 
   reading: {
-    title: "Welcome to Hoa Sen Guest House",
-    lead: "Mrs Thảo has a small guest house in Hội An. She gives this note to all her guests.",
+    title: "Welcome to Rosie Sen Guest House",
+    lead: "Mrs Quinn has a small guest house in Hội An. She gives this note to all her guests.",
     paras: [
-      "Welcome to Hoa Sen Guest House! Our guest house is on Lotus Street, between a bakery and a small bank. Here is some information about places near us.",
+      "Welcome to Rosie Sen Guest House! Our guest house is on Lotus Street, between a bakery and a small bank. Here is some information about places near us.",
       "The market: Go out of the guest house and turn left. Go straight on to the traffic lights. The market is on your right, opposite the post office. It opens at six in the morning.",
       "The beach: Take the yellow bus at the bus stop in front of the bank. Get off at the last stop. The bus takes about twenty minutes.",
       "Restaurants: There are a lot of good restaurants on River Street. Turn right and take the first street on the left. Try the chicken rice at Bà Năm's Kitchen!",
@@ -69,7 +69,7 @@ export const A1_08: CourseUnit = {
         items: [
           "To go to the market, turn left and go straight on to the [[traffic lights]].",
           "Get off the yellow bus at the [[last]] stop.",
-          "Mrs Thảo says: try the [[chicken rice]] at Bà Năm's Kitchen.",
+          "Mrs Quinn says: try the [[chicken rice]] at Bà Năm's Kitchen.",
           "Don't forget your [[key]]!",
         ],
       },
@@ -186,28 +186,28 @@ export const A1_08: CourseUnit = {
 
   listening: {
     title: "Excuse me, where's the post office?",
-    context: "You will hear Emma, a visitor, asking Khoa, a young man in the street, for directions.",
+    context: "You will hear Emma, a visitor, asking Adam, a young man in the street, for directions.",
     speakers: {
       Emma: "female, British, visitor, polite",
-      Khoa: "male, Vietnamese, young local man, friendly and clear",
+      Adam: "male, Vietnamese, young local man, friendly and clear",
     },
     script: [
       ["Emma", "Excuse me. Is there a post office near here?"],
-      ["Khoa", "Yes, there is. It's near the river."],
+      ["Adam", "Yes, there is. It's near the river."],
       ["Emma", "How do I get there?"],
-      ["Khoa", "Go straight on to the bridge. Don't cross the bridge. Turn right and walk along the river."],
+      ["Adam", "Go straight on to the bridge. Don't cross the bridge. Turn right and walk along the river."],
       ["Emma", "OK. Turn right at the bridge."],
-      ["Khoa", "That's right. The post office is the second building on your left. It's next to a school."],
+      ["Adam", "That's right. The post office is the second building on your left. It's next to a school."],
       ["Emma", "Sorry, next to what?"],
-      ["Khoa", "A school. And it's opposite a small park."],
+      ["Adam", "A school. And it's opposite a small park."],
       ["Emma", "Great. Is it far?"],
-      ["Khoa", "No, it isn't. It's about ten minutes on foot."],
+      ["Adam", "No, it isn't. It's about ten minutes on foot."],
       ["Emma", "And what time does it close?"],
-      ["Khoa", "At five o'clock, I think. It's half past four now, so walk quickly!"],
+      ["Adam", "At five o'clock, I think. It's half past four now, so walk quickly!"],
       ["Emma", "Oh no! Thank you. One more question. Is there a good café near the post office?"],
-      ["Khoa", "Yes. There's a lovely café behind the park. Try the coconut coffee there. It's delicious."],
+      ["Adam", "Yes. There's a lovely café behind the park. Try the coconut coffee there. It's delicious."],
       ["Emma", "Coconut coffee? I love coconut! Thanks a lot."],
-      ["Khoa", "You're welcome. Enjoy your day!"],
+      ["Adam", "You're welcome. Enjoy your day!"],
     ],
     tasks: [
       {
@@ -216,7 +216,7 @@ export const A1_08: CourseUnit = {
         instruction: "Listen once. Choose the best answer.",
         items: [
           { q: "What does Emma want to find?", options: ["a bank", "a post office", "a school"], answer: 1 },
-          { q: "What does Khoa say about the bridge?", options: ["Don't cross it.", "Cross it and turn left.", "The post office is on it."], answer: 0 },
+          { q: "What does Adam say about the bridge?", options: ["Don't cross it.", "Cross it and turn left.", "The post office is on it."], answer: 0 },
           { q: "Where is the café?", options: ["next to the school", "opposite the post office", "behind the park"], answer: 2 },
         ],
       },
@@ -314,7 +314,7 @@ export const A1_08: CourseUnit = {
         label: "Writing 1 · Directions to your home",
         task: 2,
         prompt:
-          "Your classmate Phong wants to visit you. He comes by bus. Write a message to Phong with directions from the bus stop to your home.",
+          "Your classmate Finn wants to visit you. He comes by bus. Write a message to Finn with directions from the bus stop to your home.",
         target: "30–50 words",
         plan: [
           { role: "Start", idea: "Where to get off the bus", develop: ["Get off the bus at …"] },
@@ -323,7 +323,7 @@ export const A1_08: CourseUnit = {
           { role: "Close", idea: "A time; your name", develop: ["See you at …!"] },
         ],
         model:
-          "Hi Phong,\n\nGet off the bus at the bus stop opposite the bank. Go straight on to the traffic lights and turn left. Take the first street on the right. My house is number 12, between a bakery and a pharmacy. See you at three!\n\nVy",
+          "Hi Finn,\n\nGet off the bus at the bus stop opposite the bank. Go straight on to the traffic lights and turn left. Take the first street on the right. My house is number 12, between a bakery and a pharmacy. See you at three!\n\nZoe",
         trap: "Directions use the imperative: Turn left. Go straight on. For a negative, write Don't turn left, not \"No turn left\".",
       },
       {

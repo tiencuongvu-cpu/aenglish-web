@@ -11,9 +11,9 @@ export const A1_TEST: CourseCheck = {
     "This test checks what you learnt in Units 1–12. It takes about 90 minutes: reading, language exercises, writing, and a short speaking test with your teacher. The pass mark is 60%. The language exercises start easy and get harder.",
 
   reading: {
-    title: "Hương's life",
+    title: "Holly's life",
     paras: [
-      "My name is Hương, and I'm fifteen. I live with my parents and my little brother, Tú, in a flat in Hải Phòng. Our flat is on the fourth floor. There are three bedrooms, and there is a big window in the living room.",
+      "My name is Holly, and I'm fifteen. I live with my parents and my little brother, Toby, in a flat in Hải Phòng. Our flat is on the fourth floor. There are three bedrooms, and there is a big window in the living room.",
       "On weekdays, I get up at a quarter past six. I have breakfast with my family, and then I go to school by bike. My brother goes by bus. After school, I usually play volleyball. I can play well, but I can't swim.",
       "Last Sunday was my mum's birthday. It was sunny and warm, so we had a picnic in the park. My dad cooked chicken and rice, and I made a cake.",
       "Next month, we're going to visit my aunt in Đà Nẵng. I'd like to see the beach and the bridges there.",
@@ -24,9 +24,9 @@ export const A1_TEST: CourseCheck = {
         title: "A. Read and choose",
         instruction: "Choose the correct answer.",
         items: [
-          { q: "Where does Hương live?", options: ["in a house in Hải Phòng", "in a flat in Hải Phòng", "in a flat in Đà Nẵng"], answer: 1 },
-          { q: "How does Hương go to school?", options: ["by bus", "on foot", "by bike"], answer: 2 },
-          { q: "Why did the family have a picnic last Sunday?", options: ["It was her mum's birthday.", "It was Tết.", "It was Tú's birthday."], answer: 0 },
+          { q: "Where does Holly live?", options: ["in a house in Hải Phòng", "in a flat in Hải Phòng", "in a flat in Đà Nẵng"], answer: 1 },
+          { q: "How does Holly go to school?", options: ["by bus", "on foot", "by bike"], answer: 2 },
+          { q: "Why did the family have a picnic last Sunday?", options: ["It was her mum's birthday.", "It was Tết.", "It was Toby's birthday."], answer: 0 },
         ],
       },
       {
@@ -34,10 +34,10 @@ export const A1_TEST: CourseCheck = {
         title: "B. True or false?",
         instruction: "Write TRUE or FALSE.",
         items: [
-          { q: "Hương has a little brother.", answer: "TRUE" },
+          { q: "Holly has a little brother.", answer: "TRUE" },
           { q: "The flat is on the third floor.", answer: "FALSE" },
-          { q: "Hương can swim.", answer: "FALSE" },
-          { q: "Hương's dad cooked chicken and rice.", answer: "TRUE" },
+          { q: "Holly can swim.", answer: "FALSE" },
+          { q: "Holly's dad cooked chicken and rice.", answer: "TRUE" },
         ],
       },
       {
@@ -45,9 +45,9 @@ export const A1_TEST: CourseCheck = {
         title: "C. Complete the sentences",
         instruction: "Write ONE WORD from the text in each gap.",
         items: [
-          "On weekdays, Hương gets up at a quarter past [[six]].",
-          "After school, Hương usually plays [[volleyball]].",
-          "Next month, the family is going to visit Hương's [[aunt]] in Đà Nẵng.",
+          "On weekdays, Holly gets up at a quarter past [[six]].",
+          "After school, Holly usually plays [[volleyball]].",
+          "Next month, the family is going to visit Holly's [[aunt]] in Đà Nẵng.",
         ],
       },
     ],
@@ -77,7 +77,7 @@ export const A1_TEST: CourseCheck = {
       instruction: "Choose the correct answer.",
       items: [
         { q: "They ___ my friends.", options: ["is", "am", "are"], answer: 2 },
-        { q: "This is my brother. ___ name is Long.", options: ["His", "Her", "He"], answer: 0 },
+        { q: "This is my brother. ___ name is Liam.", options: ["His", "Her", "He"], answer: 0 },
         { q: "That is ___ car. It belongs to my father.", options: ["my father", "my father's", "my fathers"], answer: 1 },
         { q: "I'd like ___ egg, please.", options: ["a", "an", "two"], answer: 1 },
         { q: "___ shoes over there are very nice.", options: ["This", "That", "Those"], answer: 2 },
@@ -98,7 +98,7 @@ export const A1_TEST: CourseCheck = {
         "My grandfather likes (read) [[reading|to read]] the newspaper.",
         "My little sister (can / not) [[can't|cannot]] read. She is only three.",
         "Be quiet! The baby (sleep) [[is sleeping|'s sleeping]].",
-        "Look! Tom and Lan (dance) [[are dancing|'re dancing]] in the rain.",
+        "Look! Tom and Laura (dance) [[are dancing|'re dancing]] in the rain.",
       ],
     },
     {
@@ -160,7 +160,7 @@ export const A1_TEST: CourseCheck = {
       "You are on holiday. Write a postcard to a friend. Say where you are, what the weather is like, what you did yesterday and what you are going to do tomorrow.",
     target: "35–50 words",
     model:
-      "Dear Phong,\nI'm in Sa Pa with my family. It's cold and windy, but it's beautiful. Yesterday we walked to a village and visited a market. I bought a warm hat! Tomorrow we're going to climb a mountain. See you next week!\nBest wishes,\nNgọc",
+      "Dear Finn,\nI'm in Sa Pa with my family. It's cold and windy, but it's beautiful. Yesterday we walked to a village and visited a market. I bought a warm hat! Tomorrow we're going to climb a mountain. See you next week!\nBest wishes,\nJade",
   },
 
   vnTip:

@@ -267,7 +267,7 @@ export const C2_01: CourseUnit = {
     speakers: {
       Chair: "female, Vietnamese accent, chair of the evening, brief and formal",
       "Dr Marsh": "female, British, philosopher, calm, precise and slightly dry",
-      "Khôi": "male, Vietnamese accent, postgraduate student, confident",
+      "Kai": "male, Vietnamese accent, postgraduate student, confident",
     },
     script: [
       ["Chair", "Good evening, everyone, and thank you for coming. Tonight's speaker is Dr Eleanor Marsh, who works on the philosophy of knowledge. Her lecture is called 'Second-hand knowledge'. Dr Marsh."],
@@ -278,9 +278,9 @@ export const C2_01: CourseUnit = {
       ["Dr Marsh", "And the third, which I think is the most neglected, is about checkability. Is the claim made in a form that someone, somewhere, could test? 'This bridge can carry forty tonnes' is checkable. 'This bridge has a wonderful spirit' isn't. Sources that expose their claims to testing deserve more trust, precisely because they're taking a risk."],
       ["Dr Marsh", "Let me finish with a warning. In a small survey my team ran last year, we asked about two hundred students where they'd learned a set of facts. Nearly half couldn't remember the source of a claim they were sure was true. We call this source amnesia, and it matters, because once we forget where a belief came from, we can no longer judge how far to trust it. So my practical advice is rather unglamorous: when you learn something that matters, make a note of where it came from. Thank you."],
       ["Chair", "Thank you, Dr Marsh. We have time for one question. Yes, at the front."],
-      ["Khôi", "Thanks. I'm Khôi, I'm doing a master's in public health. You said a source with an incentive might still be telling the truth. But in practice, isn't it safer just to ignore those sources altogether?"],
+      ["Kai", "Thanks. I'm Kai, I'm doing a master's in public health. You said a source with an incentive might still be telling the truth. But in practice, isn't it safer just to ignore those sources altogether?"],
       ["Dr Marsh", "That's a fair challenge. It might feel safer, but I don't think it is. If you ignore everyone with an interest, you'll often be left with nobody at all, because nearly everyone has some stake in what they say. The better strategy, I'd argue, is to treat the incentive as a reason to look for independent confirmation, not as a verdict. Suspicion should send you looking for more evidence. It shouldn't replace the search."],
-      ["Khôi", "So, trust, but check where you can."],
+      ["Kai", "So, trust, but check where you can."],
       ["Dr Marsh", "Exactly. Though I'd add: and remember where you checked."],
     ],
     tasks: [
@@ -305,7 +305,7 @@ export const C2_01: CourseUnit = {
             answer: 2,
           },
           {
-            q: "In her answer to Khôi, Dr Marsh says that ignoring every source with an interest would",
+            q: "In her answer to Kai, Dr Marsh says that ignoring every source with an interest would",
             options: ["often leave us with no sources at all.", "be the safest strategy in practice.", "be the usual approach in public health.", "make most decisions much simpler."],
             answer: 0,
           },

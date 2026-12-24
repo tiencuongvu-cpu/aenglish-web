@@ -140,4 +140,5 @@ export function boardSince(range: "month" | "week" | "all", today = new Date(Dat
 export const examplePrices = (p: Pricing) => [
   { name: `${SERIES_NAME.core} (A1–C2), one level`, list: p.core },
   { name: `${SERIES_NAME.ielts} course`, list: p.ielts },
+  { name: "Grade 10 Entrance English course", list: p.exam10 },
 ];

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { applyPromoDraft, savePricing } from "@/app/admin/price-actions";
 import PromoAiBox from "@/components/admin/PromoAiBox";
-import { offerOpen, offerPrice, type Pricing } from "@/lib/course/pricing";
+import { offerOpen, offerPrice, seriesPrice, type Pricing } from "@/lib/course/pricing";
 import { stateLabel, useFormAction } from "@/lib/use-action";
 
 type CourseRow = { slug: string; name: string; series: "core" | "ielts" | "exam10" };
@@ -31,7 +31,7 @@ function MoneyInput({ id, value, onChange, placeholder }: { id: string; value: n
 }
 
 /**
- * Admin > Prices and offers. One form for the series prices (Core English and Grade 10 Entrance share one), optional prices for single
+ * Admin > Prices and offers. One form for the series prices (Core English, Academic IELTS, Grade 10 Entrance English), optional prices for single
  * courses, the early-registration offer and the points limit. The table on the right shows
  * what every course will cost before anything is saved.
  */
@@ -41,7 +41,7 @@ export default function PriceForm({ initial, courses, bannerText, capReady }: { 
   const [bannerMsg, setBannerMsg] = useState<{ ok?: string; error?: string }>({});
   const open = offerOpen(p);
   const setOffer = (patch: Partial<Pricing["offer"]>) => setP({ ...p, offer: { ...p.offer, ...patch } });
-  const list = (c: CourseRow) => p.overrides[c.slug] ?? (c.series === "ielts" ? p.ielts : p.core);
+  const list = (c: CourseRow) => p.overrides[c.slug] ?? seriesPrice(c.series, p);
 
   const brief = open
     ? `Announce the ${p.offer.name}: ${p.offer.pct}% off every Aenglish course for anyone who registers by the last day. Give the new prices. ${p.pointsMax > 0 ? `Mention up to ${p.pointsMax}% more off with Aenglish points.` : ""} Friendly and exciting, for students and parents.`
@@ -52,15 +52,19 @@ export default function PriceForm({ initial, courses, bannerText, capReady }: { 
       <form onSubmit={action} className="card space-y-6">
         <input type="hidden" name="value" value={JSON.stringify(p)} />
 
-        <fieldset className="grid gap-4 sm:grid-cols-2">
+        <fieldset className="grid gap-4 sm:grid-cols-3">
           <legend className="mb-2 font-display text-xl font-extrabold">Course prices</legend>
           <div>
-            <label className="label" htmlFor="price-core">Core English (A1 to C2) and Grade 10 Entrance English, per course</label>
+            <label className="label" htmlFor="price-core">Core English (A1 to C2), per course</label>
             <MoneyInput id="price-core" value={p.core} onChange={(n) => setP({ ...p, core: n === "" ? 0 : n })} />
           </div>
           <div>
             <label className="label" htmlFor="price-ielts">Academic IELTS (Band 5–7, 7–8, 8+), per course</label>
             <MoneyInput id="price-ielts" value={p.ielts} onChange={(n) => setP({ ...p, ielts: n === "" ? 0 : n })} />
+          </div>
+          <div>
+            <label className="label" htmlFor="price-exam10">Grade 10 Entrance English, per course</label>
+            <MoneyInput id="price-exam10" value={p.exam10} onChange={(n) => setP({ ...p, exam10: n === "" ? 0 : n })} />
           </div>
         </fieldset>
 
@@ -74,7 +78,7 @@ export default function PriceForm({ initial, courses, bannerText, capReady }: { 
                 <MoneyInput
                   id={`own-${c.slug}`}
                   value={p.overrides[c.slug] ?? ""}
-                  placeholder={vnd(c.series === "ielts" ? p.ielts : p.core)}
+                  placeholder={vnd(seriesPrice(c.series, p))}
                   onChange={(n) => {
                     const next = { ...p.overrides };
                     if (n === "" || n <= 0) delete next[c.slug];

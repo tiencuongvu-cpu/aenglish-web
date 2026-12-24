@@ -80,7 +80,7 @@ export const FAQ = [
   },
   {
     q: "What is free, and what costs money?",
-    a: "Free for everyone: the weekly News Lessons, the IELTS lessons, the level check and the word game. A free account saves your progress and earns Aenglish points, and once we approve it you also get the Academic IELTS, Grammar and Vocabulary books, the practice and mock tests, and AI marking for Writing and Speaking. Courses with a teacher cost {core} (Core English A1–C2) or {ielts} (Academic IELTS) per course.{offer}{points}",
+    a: "Free for everyone: the weekly News Lessons, the IELTS lessons, the level check and the word game. A free account saves your progress and earns Aenglish points, and once we approve it you also get the Academic IELTS, Grammar and Vocabulary books, the practice and mock tests, and AI marking for Writing and Speaking. Courses with a teacher cost {core} (Core English A1–C2), {ielts} (Academic IELTS) or {exam10} (Grade 10 Entrance English) per course.{offer}{points}",
   },
   {
     q: "Can I study online?",

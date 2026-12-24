@@ -74,7 +74,7 @@ const SECTIONS: Record<string, Section> = {
     list: {
       item: [
         { k: "q", label: "Question", type: "text", ai: true },
-        { k: "a", label: "Answer", type: "textarea", help: "Price words fill in from Admin > Prices: {core} and {ielts} (course prices), {offer} (the offer sentence while it runs), {points} (the points sentence)." },
+        { k: "a", label: "Answer", type: "textarea", help: "Price words fill in from Admin > Prices: {core}, {ielts} and {exam10} (course prices), {offer} (the offer sentence while it runs), {points} (the points sentence)." },
       ],
       addLabel: "Add a question",
       title: (v, i) => `${i + 1}. ${String(v.q || "New question")}`,

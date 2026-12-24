@@ -55,8 +55,22 @@ function writingUnits(list: (Task1Prompt | Task2Prompt)[], types: readonly QType
 }
 
 const speakOrder = new Map<string, number>(SPEAK_TOPICS.map((t, i) => [t, i]));
-function sortSpeak<T extends { topic: SpeakTopic }>(list: T[]) {
-  return [...list].sort((a, b) => speakOrder.get(a.topic)! - speakOrder.get(b.topic)!);
+function sortSpeak<T>(list: T[], topic: (x: T) => SpeakTopic) {
+  return [...list].sort((a, b) => speakOrder.get(topic(a))! - speakOrder.get(topic(b))!);
+}
+
+/**
+ * Speaking codes (P1-12, P2-05) must never move, because the Academic IELTS
+ * books and printed PDFs cite them. The first 50 of each part were numbered in
+ * topic order; anything added to the bank later keeps that numbering and takes
+ * the next free number (51, 52 ...) in bank order. The book still lists every
+ * unit grouped by topic.
+ */
+const SPEAK_FIRST_SET = 50;
+function stableCodes<T extends { topic: SpeakTopic }>(list: T[], prefix: string) {
+  const first = sortSpeak(list.slice(0, SPEAK_FIRST_SET), (x) => x.topic);
+  const later = list.slice(SPEAK_FIRST_SET);
+  return [...first, ...later].map((item, i) => ({ item, code: `${prefix}-${pad(i + 1)}` }));
 }
 
 export function bookParts(vol: BookVolume): Part[] {
@@ -79,16 +93,8 @@ export function bookParts(vol: BookVolume): Part[] {
     parts.push({ key: "writing", letter: "A", anchor: "part-writing", title: "Academic Writing", blurb: `${TASK1.length} Task 1 reports and ${TASK2.length} Task 2 essays, organised by question type and topic.`, chapters });
   }
   if (vol !== "writing") {
-    let n1 = 0;
-    let n2 = 0;
-    const p1: P1Unit[] = sortSpeak(PART1).map((t) => {
-      const code = `P1-${pad(++n1)}`;
-      return { kind: "p1", code, anchor: code.toLowerCase(), t };
-    });
-    const p2: P2Unit[] = sortSpeak(PART2).map((c) => {
-      const code = `P2-${pad(++n2)}`;
-      return { kind: "p2", code, anchor: code.toLowerCase(), c };
-    });
+    const p1: P1Unit[] = sortSpeak(stableCodes(PART1, "P1").map(({ item: t, code }) => ({ kind: "p1" as const, code, anchor: code.toLowerCase(), t })), (u) => u.t.topic);
+    const p2: P2Unit[] = sortSpeak(stableCodes(PART2, "P2").map(({ item: c, code }) => ({ kind: "p2" as const, code, anchor: code.toLowerCase(), c })), (u) => u.c.topic);
     const chapters: Chapter[] = [
       { no: ++ch, anchor: "s-marked", title: "How Speaking is marked", kind: "s-marked" },
       { no: ++ch, anchor: "ch-p1", title: "Speaking Part 1: Interview", kind: "p1", groups: byTopic(p1, (u) => STOPIC_LABEL[u.t.topic], (u) => u.t.topic, "g-p1") },

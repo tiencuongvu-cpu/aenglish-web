@@ -55,7 +55,7 @@ export default async function SpeakingHub({ searchParams }: { searchParams: Prom
               <p className="text-xs font-extrabold tracking-[0.14em] text-lime-300 uppercase">IELTS · Speaking</p>
               <h1 className="mt-3 font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">Listen. Speak. Get feedback on every answer.</h1>
               <p className="mt-4 max-w-xl text-lg text-white/85">
-                {PART1.length} Part 1 topics and {PART2.length} Part 2 cards with Part 3 discussions, written in the style of the real test. Every question has a Band 9 answer you can listen to with the text hidden, and an AI examiner marks you on all four criteria.
+                {PART1.length} Part 1 topics and {PART2.length} Part 2 cards with Part 3 discussions, written in the style of the real test. Every question has a Band 9 answer you can listen to with the text hidden, and a panel of AI examiners marks you on all four criteria.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link prefetch={false} href="/speaking/mock" className="btn btn-accent btn-lg">Take a full mock test</Link>

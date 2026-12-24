@@ -81,7 +81,7 @@ export default async function TestsHub() {
         <section id="mock" className="container-x scroll-mt-24 pb-12">
           <p className="eyebrow">Listening + Reading + Writing + Speaking</p>
           <h2 className="h2 mt-1">Full mock tests</h2>
-          <p className="mt-1 max-w-2xl text-ink-2">The whole Academic IELTS test in the real order, with the real timing. Writing and Speaking are marked by the AI examiner, and you get an overall band at the end.</p>
+          <p className="mt-1 max-w-2xl text-ink-2">The whole Academic IELTS test in the real order, with the real timing. Writing and Speaking are marked by a panel of AI examiners, and you get an overall band at the end.</p>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
             {readyMocks().map((m) => (
               <Link key={m.id} href={`/tests/mock/${m.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">

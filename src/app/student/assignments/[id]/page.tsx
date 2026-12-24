@@ -122,7 +122,7 @@ export default async function StudentAssignment({ params }: { params: Promise<{ 
               {sub
                 ? isTest
                   ? `You got Band ${sub.score ?? "–"}. ${sub.graded_at ? "Your teacher has marked it." : "Your teacher will check it and may add feedback. You can take the test again to improve it until your teacher marks it."}`
-                  : `The AI examiner gave it Band ${sub.score ?? "–"}. ${sub.graded_at ? "Your teacher has marked it." : "Your teacher will check it and may add feedback. You can try again to improve it until your teacher marks it."}`
+                  : `The AI examiners gave it Band ${sub.score ?? "–"}. ${sub.graded_at ? "Your teacher has marked it." : "Your teacher will check it and may add feedback. You can try again to improve it until your teacher marks it."}`
                 : isTest
                   ? a.ielts_kind === "reading"
                     ? "Do the whole test in one go, like the real exam: 60 minutes, 40 questions. When you finish, the site marks it and your result is handed in automatically."

@@ -28,9 +28,9 @@ const BELIEFS: [string, string, string][] = [
 const PROMISES = [
   "Lessons are written by our own teachers and checked against the CEFR.",
   "Small online classes, so the teacher knows every student by name.",
-  "Exam practice in the style of Cambridge English and IELTS, never copied material.",
+  "Exam practice in the style of Cambridge English (B2 First, C1 Advanced, C2 Proficiency) and Academic IELTS, with full mock tests at real exam timing, never copied material.",
   "Our own books: the six-book Academic IELTS series and a Core English book for every level from A1 to C2. Read them online or download the PDF, free for every member and updated whenever we add new material.",
-  "Writing and Speaking marked at once against the IELTS band descriptors, with the reason for every mark. On our courses, your teacher checks it too.",
+  "Writing and Speaking marked at once by a panel of AI examiners against the IELTS band descriptors, with the reason for every mark. When they disagree, a third examiner marks it, and on our courses your teacher checks it too.",
   "We only celebrate students in the Hall of Fame when they (or their parents) agree.",
   "Honest advice: if a course is not right for you, we will tell you.",
 ];

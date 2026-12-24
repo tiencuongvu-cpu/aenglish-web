@@ -30,7 +30,7 @@ export default async function CoursesPage() {
               <p className="eyebrow">Aenglish courses <span className="ml-1 inline-block rounded-full border border-ink bg-tang-400 px-1.5 py-px align-[2px] text-[10px] leading-tight font-extrabold tracking-wide text-ink uppercase">Enrol</span></p>
               <h1 className="section-title mt-3">A clear path from your first word to Band 9.</h1>
               <p className="mt-5 max-w-2xl text-lg text-ink-2">
-                Nine courses in two series. <b>Core English</b> takes you through the six CEFR levels, A1 to C2. <b>Academic IELTS</b> trains you for the exam in three steps: Band 5–7, Band 7–8 and Band 8+. Every course has small live classes, a unit online for every week, homework for every day, two reviews and a final test, so you always know where you are and what comes next.
+                Nine courses in two series. <b>Core English</b> takes you through the six CEFR levels, A1 to C2, with lessons set in the UK and the Cambridge exam formats from B2. <b>Academic IELTS</b> trains you for the exam in three steps: Band 5–7, Band 7–8 and Band 8+. Every course has small live classes, a unit online for every week, homework for every day, two reviews and a final test, so you always know where you are and what comes next.
               </p>
               <p className="mt-3 max-w-2xl text-ink-2">Courses are paid programmes with a teacher. Want to practise first? <Link href="/ielts" className="font-bold text-ink underline">Free IELTS practice</Link> is open to everyone.</p>
             </div>
@@ -69,7 +69,7 @@ export default async function CoursesPage() {
             {[
               ["Live classes", "Small groups with your teacher: two classes a week, on reading, vocabulary, grammar, listening, speaking and writing."],
               ["Every unit online too", "Each unit is also on the site: exercises mark themselves, recordings use natural voices, and your progress is saved."],
-              ["Homework for every day", "A day-by-day plan tells you what to do between classes. Writing is marked by AI to the IELTS descriptors, then checked by your teacher."],
+              ["Homework for every day", "A day-by-day plan tells you what to do between classes. Writing is marked by AI examiners to the band descriptors, then checked by your teacher."],
               ["Reviews, tests, reports", "Two reviews and a final test in every course, with a written report on what you can do and what to work on next."],
             ].map(([t, d], i) => (
               <div key={t} className="rounded-2xl border border-line bg-white p-5">

@@ -9,7 +9,7 @@ import { COURSE_FRAMEWORK, type LevelPlan } from "./framework";
 import { IELTS_FRAMEWORK } from "./framework-ielts";
 import { languageOf, shortRefs } from "./ielts-language";
 
-/** Core English B2–C2 use the Cambridge English exam formats for Writing and Speaking. */
+/** Core English B2–C2 use the Cambridge English exam formats for all four skills. */
 const CAMBRIDGE_EXAM: Record<string, string> = { B2: "B2 First", C1: "C1 Advanced", C2: "C2 Proficiency" };
 import type { Level } from "./types";
 import { levelColor } from "@/lib/format";
@@ -115,11 +115,11 @@ export function included(c: Course): string[] {
   const hours = (c.classes * c.classMinutes) / 60;
   const common = [
     `${c.classes} live classes of ${c.classMinutes} minutes (${hours} hours) in a small group, over ${c.weeks} weeks`,
-    `Every unit online: ${c.series === "ielts" ? "Reading, Listening, Writing and Speaking with IELTS-style questions" : "the nine parts of each unit"}, marked at once, with your progress saved`,
+    `Every unit online: ${c.series === "ielts" ? "Reading, Listening, Writing and Speaking with IELTS-style questions" : "the nine parts of each unit, set in the UK"}, marked at once, with your progress saved`,
     c.series === "ielts"
       ? "Writing marked by your teacher with AI help, plus IELTS band scores from the Writing practice, marked by AI against the band descriptors"
       : CAMBRIDGE_EXAM[c.level]
-        ? `Writing and Speaking tasks in the Cambridge ${CAMBRIDGE_EXAM[c.level]} format, marked by your teacher with AI help`
+        ? `Reading, Listening, Writing and Speaking in the Cambridge ${CAMBRIDGE_EXAM[c.level]} exam formats, with Writing marked by your teacher with AI help`
         : "Writing marked by your teacher with AI help",
     "Listening recordings in natural voices, and Speaking practice with feedback",
     `The ${c.series === "ielts" ? "course book" : "level book"} to read online and as a PDF to download`,

@@ -55,7 +55,9 @@ export function Cover({ level, homework = false, teacher = false }: { level: str
   const L = planOf(level)!;
   const ielts = isIeltsBook(level);
   const exam = isExamBook(level);
-  const steps = exam ? ["G9"] : ielts ? IELTS_STEPS : ["A1", "A2", "B1", "B2", "C1", "C2"];
+  // The exam book climbs the score scale of the paper (out of 10), with the course target in yellow.
+  const steps = exam ? ["5", "7", "9+"] : ielts ? IELTS_STEPS : ["A1", "A2", "B1", "B2", "C1", "C2"];
+  const current = exam ? "9+" : level;
   const stepLabel = (c: string) => (ielts ? (planOf(c)?.name.replace("Band ", "") ?? c) : c);
   return (
     <section className="bk-cover">
@@ -136,10 +138,10 @@ export function Cover({ level, homework = false, teacher = false }: { level: str
       <div className="bk-cover-art" aria-hidden="true">
         <svg viewBox="0 0 400 260" width="100%">
           {steps.map((c, i) => {
-            if (exam) return <g key={c}><rect x="40" y="120" width="320" height="110" rx="10" fill="#ffc629" /><text x="200" y="190" textAnchor="middle" fontSize="40" fontWeight="800" fill="#ffffff">9+ / 10</text></g>;
-            const w = ielts ? 110 : 54;
-            const gap = ielts ? 130 : 64;
-            const rise = ielts ? 60 : 34;
+            const wide = ielts || exam;
+            const w = wide ? 110 : 54;
+            const gap = wide ? 130 : 64;
+            const rise = wide ? 60 : 34;
             return (
               <g key={c}>
                 <rect
@@ -148,8 +150,8 @@ export function Cover({ level, homework = false, teacher = false }: { level: str
                   width={w}
                   height={30 + i * rise}
                   rx="6"
-                  fill={c === level ? "#ffc629" : "#ffffff"}
-                  opacity={c === level ? 1 : 0.85}
+                  fill={c === current ? "#ffc629" : "#ffffff"}
+                  opacity={c === current ? 1 : 0.85}
                 />
                 <text
                   x={10 + w / 2 + i * gap}
@@ -157,7 +159,7 @@ export function Cover({ level, homework = false, teacher = false }: { level: str
                   textAnchor="middle"
                   fontSize="18"
                   fontWeight="800"
-                  fill={c === level ? "#ffc629" : "#ffffff"}
+                  fill={c === current ? "#ffc629" : "#ffffff"}
                 >
                   {stepLabel(c)}
                 </text>

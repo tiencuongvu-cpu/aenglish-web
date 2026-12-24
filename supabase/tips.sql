@@ -139,7 +139,7 @@ Students who tick the first option they hear often lose half the marks in a set.
 
 ## How to do it
 
-- Step 1: Read the question stem carefully and underline the key idea. "What is the main reason…" is different from "What surprised the speaker…".
+- Step 1: Read the question stem carefully and underline the key idea (on screen, highlight it). "What is the main reason…" is different from "What surprised the speaker…".
 - Step 2: Read the options and notice how they differ. Often they share a topic and differ in one detail: time, person or opinion.
 - Step 3: Expect paraphrase. The correct option will rarely use the same words as the recording.
 - Step 4: Listen for signals that an option is rejected: "but", "however", "that's not really the issue", "I thought so at first", "used to".
@@ -513,7 +513,7 @@ You hear: "Now, the coastal path is quite rough in places, and the rocks can be 
 
 - Writing every word you heard: "strong walking boots" when the limit is two words.
 - Changing the word you heard into another form, for example "slip" instead of "slippery".
-- Forgetting plural -s: "boot" makes the sentence ungrammatical and is likely to be marked wrong.
+- Forgetting plural -s: "boot" makes the sentence ungrammatical and is marked wrong.
 - Writing a number in words and spelling it wrongly ("fourty"). Use figures.
 
 > Count your words before you move on. If it is over the limit, cut the adjective first and keep the noun.
@@ -550,7 +550,7 @@ Everything here follows the official Academic IELTS format, and the Aenglish moc
 - Step 1: Know the shape. There are 4 parts and 40 questions, 10 in each part. The test takes about 30 minutes, and you hear each recording once only.
 - Step 2: Know the parts. Part 1 is a conversation between two people in an everyday situation (booking, enquiring). Part 2 is one person talking about an everyday topic (a tour, a local service). Part 3 is a conversation between up to four people in an education or training setting (students and a tutor). Part 4 is a talk or lecture on an academic subject by one speaker.
 - Step 3: Know the time to check. On paper you get 10 minutes at the end to copy your answers onto the answer sheet. On computer you type answers as you go and get 2 minutes at the end to check them. Spelling counts in both.
-- Step 4: Use the reading time before each section. You will hear "You now have some time to look at questions…". Use every second to predict answers.
+- Step 4: Use the reading time before each section. You will hear "You now have some time to look at questions…": about 30 seconds, or 45 seconds before Part 4, which has no break in the middle. Use every second to predict answers. After each part you also get half a minute to check your answers.
 - Step 5: Know the scoring. Each correct answer is one mark. As a guide, 30 out of 40 is about Band 7, 23 is about Band 6 and 35 is about Band 8. The exact table can change a little from test to test.
 - Step 6: Train each part separately, then do full tests. On Aenglish, use the practice tests by part first, then the full mock tests with the real timer.
 
@@ -659,14 +659,14 @@ _ "On the other [[hand]]" introduces a contrast.$tip$, 'B2–C2', array['skill:l
    (select id from public.profiles where role = 'admin' order by created_at limit 1), true, '2026-12-17T12:50:00.000Z'),
   ('blog', 'Use the reading time well, and recover when you miss an answer', 'tip-listening-reading-time-lost-place', 'The seconds before each recording are worth marks. Learn a 30-second routine for reading questions and a simple rule for getting back on track after a missed answer.', $tip$## Why it matters
 
-Before each part of the Listening test, the recording gives you time to look at the questions. It is short, often about 30 seconds. Strong listeners use this time to predict; weaker listeners read slowly and start the recording already behind.
+Before each part of the Listening test, the recording gives you time to look at the questions. It is short: about 30 seconds, and 45 seconds before Part 4. Strong listeners use this time to predict; weaker listeners read slowly and start the recording already behind.
 
 The second skill is recovery. Everyone misses an answer sometimes. The students who score well do not stop to worry. They let it go and catch the next one.
 
 ## How to do it
 
 - Step 1: When the voice says "You now have some time to look at questions…", read only those questions, not the whole page.
-- Step 2: For each gap, underline one or two key words and write a quick prediction: "number", "place", "noun -s".
+- Step 2: For each gap, underline one or two key words (on screen, highlight them) and write a quick prediction: "number", "place", "noun -s".
 - Step 3: For multiple choice, underline the difference between the options, not every word.
 - Step 4: While you listen, look one question ahead. Watch question 5 and keep an eye on question 6.
 - Step 5: If the speaker has clearly moved past a question, leave it blank for now and focus on the next one. You can make a guess at the end.
@@ -773,7 +773,7 @@ _ In British English, an apartment is usually called a [[flat]].$tip$, 'B1–C1'
    (select id from public.profiles where role = 'admin' order by created_at limit 1), true, '2026-12-17T12:48:00.000Z'),
   ('blog', 'The last minutes of IELTS Listening: checking answers on computer and on paper', 'tip-listening-check-answers', 'On computer you get 2 minutes to check, on paper 10 minutes to transfer. Use a fixed checklist so the time catches spelling, plurals and word-limit mistakes.', $tip$## Why it matters
 
-At the end of the Listening test you get time to check. On the computer test it is 2 minutes, because you typed your answers while listening. On the paper test it is 10 minutes, because you must copy your answers from the question paper onto the answer sheet.
+At the end of the Listening test you get time to check. On the computer test it is 2 minutes, because you typed your answers while listening. On the paper test it is 10 minutes, because you must copy your answers from the question paper onto the answer sheet. In both formats you also get half a minute after each part to check that part.
 
 Many students waste this time, or spend it changing correct answers to wrong ones. A fixed checklist turns those minutes into marks.
 
@@ -956,7 +956,7 @@ The difficulty is that your own knowledge feels like evidence. In this question 
 
 ## How to do it
 
-- Step 1: Read the statement and underline the key words: names, numbers, dates and strong words like "all", "only", "always", "first", "increase".
+- Step 1: Read the statement and underline the key words (on screen, highlight them): names, numbers, dates and strong words like "all", "only", "always", "first", "increase".
 - Step 2: Scan for the name, date or technical word, because these are rarely paraphrased. The answers come in passage order.
 - Step 3: Read the sentence before, the sentence itself and the sentence after.
 - Step 4: Ask question one: does the passage talk about this exact idea? If not, the answer is Not Given.
@@ -1576,7 +1576,7 @@ Reading multiple-choice questions ask about details, the writer's purpose or the
 
 ## How to do it
 
-- Step 1: Read the question stem first, without the options. Underline what it asks: a reason, an example, the writer's purpose.
+- Step 1: Read the question stem first, without the options. Underline what it asks (on screen, highlight it): a reason, an example, the writer's purpose.
 - Step 2: Find the place in the passage (questions follow passage order).
 - Step 3: Read that part and answer in your own words before reading the options.
 - Step 4: Read the options and find the one that matches your answer.
@@ -1691,7 +1691,7 @@ Short-answer questions ask "What…?", "Which…?", "When…?" or "How many…?"
 
 - Step 1: Read the word limit: "NO MORE THAN THREE WORDS AND/OR A NUMBER".
 - Step 2: Look at the question word. "When" needs a time, "Where" a place, "Who" a person or group, "How many" a number, "What" a thing.
-- Step 3: Underline the key words in the question and scan for them or their paraphrases.
+- Step 3: Underline the key words in the question (on screen, highlight them) and scan for them or their paraphrases.
 - Step 4: Copy the shortest answer that fully answers the question.
 - Step 5: Do not repeat words from the question in your answer. Do not add explanation.
 
@@ -1853,7 +1853,7 @@ Completion and short-answer questions in both Listening and Reading give a word 
 - Step 3: A hyphenated word, like "well-known" or "part-time", counts as one word.
 - Step 4: Articles count. "The market" is two words. Often you can drop "the".
 - Step 5: "AND/OR A NUMBER" means you can write a word, a number, or both (e.g. "3 weeks" for ONE WORD AND/OR A NUMBER).
-- Step 6: Write numbers in figures, not words. "15" is safer than "fifteen".
+- Step 6: Numbers are accepted in figures or in words, but figures are safer: "15" cannot be misspelt, "fifteen" can. Spelling counts in every answer: British and American spellings are both accepted, but a misspelt word or a missing plural -s is marked wrong.
 
 ## Worked example
 
@@ -1902,7 +1902,7 @@ _ Write numbers as [[figures]], for example 15, not fifteen.$tip$, 'B1–C1', ar
    (select id from public.profiles where role = 'admin' order by created_at limit 1), true, '2026-12-17T12:28:00.000Z'),
   ('blog', 'From B1 to Academic Reading: building up to long texts', 'tip-reading-core-academic-texts', 'Academic passages are long and full of new words. A step-by-step routine with News Lessons and the Core courses builds stamina without frustration.', $tip$## Why it matters
 
-An Academic IELTS passage is about 700 to 900 words, and the full test has about 2,150 to 2,750 words. For an A2 or B1 learner, that is too much at first. Jumping straight into IELTS tests often leads to low scores and lost motivation. It is better to build up reading stamina and vocabulary step by step.
+An Academic IELTS passage is about 750 to 900 words, and the full test has about 2,150 to 2,750 words. For an A2 or B1 learner, that is too much at first. Jumping straight into IELTS tests often leads to low scores and lost motivation. It is better to build up reading stamina and vocabulary step by step.
 
 ## How to do it
 
@@ -5134,7 +5134,7 @@ Academic IELTS can be taken on computer or on paper at many test centres. The qu
 ## How to do it
 
 - Step 1: Listening. On paper, you get 10 minutes at the end to transfer answers to the answer sheet. On computer, you type answers while you listen and get 2 minutes to check at the end.
-- Step 2: Reading. Neither format gives extra transfer time. On computer you can highlight text and make notes on screen.
+- Step 2: Reading. Neither format gives extra transfer time. On computer you can highlight text and make notes on screen, in the Reading passages and in the Listening questions; on paper you underline and write notes on the question paper.
 - Step 3: Writing. On computer, you type and the word count is shown. On paper, you handwrite and must count roughly yourself, and handwriting must be clear.
 - Step 4: Speaking is face-to-face with an examiner in both formats.
 - Step 5: Practise in your format: our mock tests work like the computer version (typing, timer, highlighting). If you take the paper test, also practise handwriting essays in 60 minutes.

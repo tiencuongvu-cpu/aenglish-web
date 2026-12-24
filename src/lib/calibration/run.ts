@@ -14,11 +14,11 @@ import { createAdminClient } from "@/lib/supabase/server";
 import { getPrompt } from "@/lib/writing/index";
 import { aiScoreEssay, writingAiEnabled } from "@/lib/writing/marker";
 import { taskBand, type Criterion } from "@/lib/writing/types";
-import { SPEAKING_SAMPLES } from "./speaking-set";
+import { ALL_SPEAKING_SAMPLES } from "./speaking-set";
 import { WRITING_SAMPLES } from "./writing-set";
 
 /** Change this whenever the examiner instructions change: the next deploy then re-checks itself. */
-export const CALIBRATION_VERSION = "2026-12-24-v5-errors-third";
+export const CALIBRATION_VERSION = "2026-12-24-v8-speaking-timing";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, process.env.CALIBRATION_FAST === "1" ? Math.min(ms, 50) : ms));
 const round = (n: number) => Math.round(n * 2) / 2;
@@ -41,7 +41,7 @@ export function resolvedWriting() {
 }
 
 export function resolvedSpeaking() {
-  return SPEAKING_SAMPLES.map((s) => ({
+  return ALL_SPEAKING_SAMPLES.map((s) => ({
     ...s,
     answers: s.answers.map((a): SpokenAnswer => {
       if (!a.transcript.startsWith("@bank")) return a;

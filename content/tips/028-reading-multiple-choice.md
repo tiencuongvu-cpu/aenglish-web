@@ -13,7 +13,7 @@ Reading multiple-choice questions ask about details, the writer's purpose or the
 
 ## How to do it
 
-- Step 1: Read the question stem first, without the options. Underline what it asks: a reason, an example, the writer's purpose.
+- Step 1: Read the question stem first, without the options. Underline what it asks (on screen, highlight it): a reason, an example, the writer's purpose.
 - Step 2: Find the place in the passage (questions follow passage order).
 - Step 3: Read that part and answer in your own words before reading the options.
 - Step 4: Read the options and find the one that matches your answer.

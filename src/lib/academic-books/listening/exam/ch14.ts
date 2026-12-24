@@ -1,0 +1,87 @@
+/** Listening book, Chapter 14 exam practice: a complete Part 3 with multiple choice and matching. */
+import { X } from "../../exam";
+import { listenExam } from "./make";
+
+export const EXAM_14 = listenExam({
+  chapter: 14,
+  part: 3,
+  title: "Planning a case study on city trees",
+  intro: "You will hear two geography students, Nadia and Ben, planning a case study on trees in cities.",
+  lead: "This is a complete Part 3 of the kind you met in L-22: two students who suggest, disagree and then decide. For each question, wait for the decision, which usually comes after an objection. In the matching task the sources come in the order of the questions, and each comment in the box is a paraphrase of what the students say.",
+  speakers: { Nadia: "female, British, student", Ben: "male, American, student" },
+  pause: 12,
+  lines: [
+    { who: "Nadia", text: "OK, Ben, we need to choose a city for the case study. I was thinking of Paris, because of the plan to plant trees in all the big squares." },
+    { who: "Ben", text: "It's a good example, but everyone in the seminar will choose a European city. What about Medellín, in Colombia? Its green corridors brought temperatures down by about two degrees, and there's a lot of research on it." },
+    { who: "Nadia", text: "Two degrees is impressive. And it's less obvious. Let's go with Medellín." },
+    { who: "Ben", text: "Now, what should the main focus be? There's so much: cooling, flooding, health, wildlife." },
+    { who: "Nadia", text: "We could look at flooding, but the course has already covered that in detail. I think the most interesting angle is who actually benefits. Some studies say the new trees were planted in the richer areas first." },
+    { who: "Ben", text: "I'm not sure that's true in Medellín, but it's a good question to test. Fairness, then. That fits the module better than wildlife, too." },
+    { who: "Nadia", text: "How long should the presentation be? The handbook says fifteen minutes, but Dr Okoro said in the lecture that ten was the limit this year, because there are so many groups." },
+    { who: "Ben", text: "She also said she'd stop anyone who goes over. So, ten minutes. We'd better plan for nine, to be safe." },
+    { who: "Nadia", text: "Agreed. And what about the data? Should we collect any ourselves?" },
+    { who: "Ben", text: "We obviously can't go to Colombia. But we could compare it with something local. We could measure the temperature under trees and in open streets here in town, on the same afternoon." },
+    { who: "Nadia", text: "I like that. It would make the presentation more personal. We'd need to borrow thermometers from the department, though." },
+    { who: "Ben", text: "I'll email the technician today." },
+    { who: "Nadia", text: "Right. Let's go through the sources we've found so far. The first one is the city council's own report." },
+    { who: "Ben", text: "It has the best maps, but remember who wrote it. The council paid for the project, so it's hardly going to criticise it. We need to treat it carefully." },
+    { who: "Nadia", text: "Then there's the article by Gómez and Ruiz, in the journal of urban climate." },
+    { who: "Ben", text: "I tried to read it last night. The statistics are way beyond me; I couldn't follow most of the method section." },
+    { who: "Nadia", text: "Me neither. We'll just quote their main finding. What about the United Nations report on green cities?" },
+    { who: "Ben", text: "It's useful background, but it only has one paragraph on Medellín. It's about cities in general." },
+    { who: "Nadia", text: "And the documentary we watched?" },
+    { who: "Ben", text: "Honestly, that's the one I'd use most. It interviews people who live in the poorer neighbourhoods, which is exactly what we need for the fairness question." },
+    { who: "Nadia", text: "Definitely. And the last one, the book by Harris. The library copy is from 1998." },
+    { who: "Ben", text: "So it was written before the corridors even existed. We can leave that one out." },
+    { who: "Nadia", text: "Good. That gives us a plan. I'll start on the introduction tonight." },
+  ],
+  groups: [
+    {
+      from: 21,
+      to: 25,
+      instr: X.mcq("A, B or C"),
+      items: [
+        { q: "Why do the students choose Medellín for their case study?", opts: ["It is the city their tutor recommended.", "It is a less predictable choice.", "It has the most trees of any city."] },
+        { q: "What will be the main focus of the case study?", opts: ["whether all residents benefit from the trees", "how the trees reduce flooding", "the effect of the trees on wildlife"] },
+        { q: "How long do the students plan to speak for?", opts: ["nine minutes", "ten minutes", "fifteen minutes"] },
+        { q: "What data will the students collect themselves?", opts: ["interviews with residents", "temperatures in their own town", "maps of green spaces"] },
+        { q: "What does Ben agree to do?", opts: ["contact a member of staff", "write the introduction", "buy some equipment"] },
+      ],
+      answers: [
+        "**B** {{everyone in the seminar will choose a European city}} and {{it's less obvious}}",
+        "**A** {{Fairness, then.}}: who actually benefits.",
+        "**A** {{We'd better plan for nine, to be safe.}} The limit is ten; nine is their plan.",
+        "**B** {{measure the temperature under trees and in open streets here in town}}",
+        "**A** {{I'll email the technician today.}} Nadia writes the introduction.",
+      ],
+    },
+    {
+      from: 26,
+      to: 30,
+      instr: [
+        "What comment do the students make about each source?",
+        "Choose **FIVE** answers from the box and write the correct letter, **A–G**, next to Questions 26–30.",
+      ],
+      box: {
+        title: "Comments",
+        items: [
+          "**A** It is out of date.",
+          "**B** It is too difficult to understand fully.",
+          "**C** It will be their main source.",
+          "**D** It may not be objective.",
+          "**E** It is too short to be useful.",
+          "**F** It does not focus on their city.",
+          "**G** It is not available in the library.",
+        ],
+      },
+      items: [{ q: "the city council's report" }, { q: "the article by Gómez and Ruiz" }, { q: "the United Nations report" }, { q: "the documentary" }, { q: "the book by Harris" }],
+      answers: [
+        "**D** {{The council paid for the project, so it's hardly going to criticise it.}}",
+        "**B** {{The statistics are way beyond me}}",
+        "**F** {{It's about cities in general.}}",
+        "**C** {{that's the one I'd use most}}",
+        "**A** {{it was written before the corridors even existed}}",
+      ],
+    },
+  ],
+});

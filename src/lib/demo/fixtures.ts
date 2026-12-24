@@ -87,7 +87,7 @@ const A = (n: number) => `da000000-0000-4000-8000-00000000000${n}`;
 /** dueDays: negative = already past; createdDays: days ago */
 export const FX_ASSIGNMENTS = [
   { id: A(1), class_id: C1, title: "Reading – Teaching the Teachers", instructions: "Read the article and answer 10 True / False / Not Given questions.", skill: "reading", max_score: 10, dueDays: -9, createdDays: 16 },
-  { id: A(2), class_id: C1, title: "Listening – Section 2: A school tour", instructions: "Listen and complete 10 gaps. Write no more than two words in each gap.", skill: "listening", max_score: 10, dueDays: -6, createdDays: 12 },
+  { id: A(2), class_id: C1, title: "Listening – Part 2: A school tour", instructions: "Listen and complete 10 gaps. Write no more than two words in each gap.", skill: "listening", max_score: 10, dueDays: -6, createdDays: 12 },
   { id: A(3), class_id: C1, title: "Writing Task 2 – Online learning", instructions: "Some people think online learning is as effective as classroom learning. To what extent do you agree or disagree?\n\nWrite at least 250 words.", skill: "writing", max_score: 9, dueDays: -2, createdDays: 8 },
   { id: A(4), class_id: C1, title: "Speaking Part 3 – Who should teach AI?", instructions: "Record a 2-minute answer: Who should teach young people about AI: schools, parents or technology companies?", skill: "speaking", max_score: 9, dueDays: 4, createdDays: 1 },
   { id: A(5), class_id: C2, title: "Speaking – Describe a useful app", instructions: "Record a 1–2 minute answer in the style of IELTS Speaking Part 2.", skill: "speaking", max_score: 9, dueDays: -3, createdDays: 10 },

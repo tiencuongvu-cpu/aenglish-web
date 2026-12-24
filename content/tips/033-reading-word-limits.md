@@ -18,7 +18,7 @@ Completion and short-answer questions in both Listening and Reading give a word 
 - Step 3: A hyphenated word, like "well-known" or "part-time", counts as one word.
 - Step 4: Articles count. "The market" is two words. Often you can drop "the".
 - Step 5: "AND/OR A NUMBER" means you can write a word, a number, or both (e.g. "3 weeks" for ONE WORD AND/OR A NUMBER).
-- Step 6: Write numbers in figures, not words. "15" is safer than "fifteen".
+- Step 6: Numbers are accepted in figures or in words, but figures are safer: "15" cannot be misspelt, "fifteen" can. Spelling counts in every answer: British and American spellings are both accepted, but a misspelt word or a missing plural -s is marked wrong.
 
 ## Worked example
 

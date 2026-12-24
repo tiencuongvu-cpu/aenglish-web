@@ -223,11 +223,17 @@ export async function aiScoreSpeaking(mode: SpeakMode, setId: string, answers: S
   const overall = (x: Record<SpeakCriterion, number>) => speakBand(x)!;
   if (opts.second !== false) {
     const r = await secondOpinion(all, used, run);
-    if (r.value && r.provider) got.push(r.value), used.push(r.provider);
+    if (r.value && r.provider) {
+      got.push(r.value);
+      used.push(r.provider);
+    }
     notes.push(...r.errors);
     if (got.length === 2 && (opts.collectAll || (Date.now() - started < THIRD_TIME_LIMIT && needThird(SPEAK_CRITERIA, got[0].bands, got[1].bands, overall)))) {
       const t = await secondOpinion(all, used, run);
-      if (t.value && t.provider) got.push(t.value), used.push(t.provider);
+      if (t.value && t.provider) {
+        got.push(t.value);
+        used.push(t.provider);
+      }
       notes.push(...t.errors);
     }
   }
@@ -235,8 +241,33 @@ export async function aiScoreSpeaking(mode: SpeakMode, setId: string, answers: S
   const counted = useThird ? got : got.slice(0, 2);
   const c = combineMarks(SPEAK_CRITERIA, counted.map((g) => g.bands), overall);
   const marks = got.map((g) => ({ model: g.model, bands: g.bands, overall: overall(g.bands) }));
-  const detail = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, (counted.find((g) => g.bands[k] === c.bands[k]) ?? counted[0]).detail[k]])) as ScoreDetail;
-  return { bands: c.bands, overall: c.overall, check: { marks, agreed: c.agreed, review: c.review, ...(useThird ? { third: true } : {}), ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) }, detail };
+  // Measured timing can lower Fluency; the overall comes from the averaged bands with FC limited.
+  const lim = fluencyLimits(answers);
+  const limited = lim && c.mean.fc > lim.fc ? lim : null;
+  const mean = limited ? { ...c.mean, fc: limited.fc } : c.mean;
+  const bands = limited ? { ...c.bands, fc: Math.min(c.bands.fc, limited.fc) } : c.bands;
+  const final = limited ? overall(mean) : c.overall;
+  const detail = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, (counted.find((g) => g.bands[k] === bands[k]) ?? counted[0]).detail[k]])) as ScoreDetail;
+  const capped = limited ? { raw: { bands: c.bands, overall: c.overall }, caps: { fc: limited.fc }, capWhy: limited.why } : {};
+  return { bands, overall: final, check: { marks, agreed: c.agreed, review: c.review, ...(useThird ? { third: true } : {}), ...capped, ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) }, detail };
+}
+
+/**
+ * Measured limits on Fluency (24 Dec 2026). The AI reads the timing but still gave slow, broken speech
+ * about one band too much on the calibration set. These follow the public descriptors (Band 4: cannot
+ * respond without noticeable pauses and may speak slowly; Band 3: long pauses) and only ever lower FC.
+ * Typed answers and very short recordings are left out, because their timing says nothing.
+ */
+export function fluencyLimits(answers: SpokenAnswer[]): { fc: number; why: string } | null {
+  const spoken = answers.filter((a) => !a.typed && a.seconds > 0);
+  const secs = spoken.reduce((t, a) => t + a.seconds, 0);
+  if (secs < 40) return null;
+  const words = spoken.reduce((t, a) => t + wordCount(a.transcript), 0);
+  const wpm = (words / secs) * 60;
+  const ppm = spoken.reduce((t, a) => t + a.long_pauses, 0) / (secs / 60);
+  if (wpm < 60 || ppm >= 3.5) return { fc: 3, why: wpm < 60 ? "very slow speech" : "very many long pauses" };
+  if (wpm < 80 || ppm >= 2.5) return { fc: 4, why: wpm < 80 ? "slow speech" : "many long pauses" };
+  return null;
 }
 
 // ---------------------------------------------------------------------------
@@ -352,6 +383,8 @@ function estimate(answers: SpokenAnswer[]): SpeakMark {
   if (short > answers.length / 2) fc = 4;
   else if (short > 0) fc = 5;
   if (all.wpm != null && all.wpm < 80) fc = Math.min(fc, 5);
+  const lim = fluencyLimits(answers);
+  if (lim) fc = Math.min(fc, lim.fc);
   if (all.pauses > answers.length) fc = Math.min(fc, 5);
   if (fc === 6 && markers >= 6 && (all.wpm ?? 0) >= 110 && all.pauses <= 1 && fillers <= 3) fc = 7;
 

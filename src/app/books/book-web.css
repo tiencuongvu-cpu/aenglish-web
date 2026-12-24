@@ -625,6 +625,7 @@
 .lb-script-lines { display: grid; grid-template-columns: max-content 1fr; gap: 1.2mm 3mm; margin: 0; }
 .lb-script-lines dt { font-weight: 800; font-size: 8.5pt; color: var(--mute); padding-top: 0.4mm; }
 .lb-script-lines dd { margin: 0; line-height: 1.5; }
+.lb-script-row { display: contents; }
 .lb-audio { display: block; width: 100%; margin: 0 0 3mm; }
 .lb-evidence { font-style: italic; }
 .lb-evidence::before { content: "“"; }

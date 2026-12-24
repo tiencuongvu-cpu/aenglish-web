@@ -248,7 +248,7 @@ export const LISTENING_LESSONS: Lesson[] = [
     blurb: "One speaker gives a lecture with no break. Usually note completion.",
     what: "Part 4 is a lecture on an academic topic, with ten questions and no break in the middle. It is usually note or sentence completion, and the vocabulary is the most difficult in the test.",
     steps: [
-      "Use the reading time to see the structure of the notes: the headings tell you the order of the lecture.",
+      "Use the reading time (45 seconds for all ten questions, because there is no break) to see the structure of the notes: the headings tell you the order of the lecture.",
       "Predict each gap's word class and topic.",
       "Answers come in order and can be close together, so keep your eyes one question ahead.",
       "Learn academic word families (economy, economic, economical) and check spelling at the end.",

@@ -3,7 +3,7 @@
  * Built from what the site already has:
  *   1. Grammar and vocabulary: 12 questions at B2, C1 and C2 from the Core English reviews (the questions the
  *      General English check does not use).
- *   2. Listening: Parts 2, 3 and 4 of Listening Test 22 (30 questions, about 8 minutes of audio).
+ *   2. Listening: Parts 2, 3 and 4 of Listening Test 22 (30 questions; the audio length shown is read from the recordings).
  *   3. Reading: Passage 2 of Reading Test 26 (one passage, 20 minutes).
  * Neither test is part of the full mock tests. Bands use the site's usual raw-score tables.
  */

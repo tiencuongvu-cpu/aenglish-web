@@ -106,3 +106,83 @@ export const SPEAKING_SAMPLES: SpeakingSample[] = [
     answers: [ans(2, P2, "@bank:part2:0", 125, 0, 0.95), ans(3, Q1, "@bank:part3:0", 30, 0, 0.95), ans(3, Q2, "@bank:part3:1", 32, 0, 0.95)],
   },
 ];
+
+/**
+ * Second set (24 Dec 2026): another card and other Part 3 questions, with uneven profiles so the
+ * criteria are tested separately and half-band overalls appear (5.5, 6.5, 7.5).
+ */
+const C2 = "Describe a café or restaurant you like to go to. You should say: where it is; what it looks like; what you usually eat or drink there; and explain why you like going there.";
+const C3a = "Why do people like eating out?";
+const C3b = "How have eating habits changed in your country?";
+
+export const SPEAKING_SAMPLES_B: SpeakingSample[] = [
+  {
+    id: "c-band3",
+    setId: "p2-favourite-cafe",
+    intended: { fc: 3, lr: 3, gra: 3, pr: 3 },
+    why: "Long pauses between short fragments; only very basic words; most sentences have no verb or a wrong form; often hard to understand.",
+    answers: [
+      ans(2, C2, "um I like um coffee shop um near my house um it small um I drink um coffee milk um sometime with friend um because um cheap and um I like", 50, 5, 0.58),
+      ans(3, C3a, "um because um food good um and no cook", 14, 2, 0.6),
+      ans(3, C3b, "um now um people eat um outside more", 13, 1, 0.59),
+    ],
+  },
+  {
+    id: "c-band4",
+    setId: "p2-favourite-cafe",
+    intended: { fc: 4, lr: 4, gra: 4, pr: 4 },
+    why: "Speaks with noticeable pauses and repeats simple linkers; basic vocabulary repeated; many errors in simple sentences; Part 2 stops well before two minutes.",
+    answers: [
+      ans(2, C2, "OK I will talk about a coffee shop um it name is Moc and it is near my school in Cau Giay. It is small and um it have many tree and the light is yellow so it is very beautiful. Um I usually drink coffee with milk and sometime I eat bread. Um I go there with my friend after school and we talk and we do homework. I like it because the coffee is cheap and um the staff is very friendly and um it is quiet so I can study there. Um that is all", 80, 3, 0.67),
+      ans(3, C3a, "I think people like eat out because um they are busy and they don't have time for cook and um the food in restaurant is delicious", 20, 1, 0.68),
+      ans(3, C3b, "In the past people um eat at home with family but now um young people eat outside more and they eat fast food more", 19, 1, 0.67),
+    ],
+  },
+  {
+    id: "c-band5-5",
+    setId: "p2-favourite-cafe",
+    intended: { fc: 6, lr: 5, gra: 5, pr: 6 },
+    why: "Keeps talking at length with only occasional hesitation (FC 6), but vocabulary is limited and general with some wrong word choices, and grammar is mostly simple with frequent errors (LR 5, GRA 5).",
+    answers: [
+      ans(2, C2, "I would like to talk about a small cafe called Cong which is on Nguyen Huu Huan street in the old quarter. It is decorated like the old time in Vietnam so the wall is green and there are many old things like radio and old pictures. When I go there I always order the coconut coffee because it is the special drink of this cafe and it is very sweet and cool. Sometimes I also order the yogurt coffee. I usually go there on the weekend with my best friend and we sit on the second floor near the window so we can see the street and the people walk around. I like going there because the atmosphere is very relax and the price is not too expensive for student. Also the staff are very kindness and they remember what we drink. I think it is a good place for chatting and for relaxing after a busy week at university", 100, 1, 0.8),
+      ans(3, C3a, "I think there are many reason. First people are busy with their work so they don't have time to cook at home. Second eating out is a good way to meet friends and to celebrate something like birthday. And also restaurant food is more variety than home food", 30, 0, 0.81),
+      ans(3, C3b, "I think the eating habit in Vietnam changed a lot. In the past most family eat together at home three time a day but nowadays people especially in the big city eat outside more often and they order food online by Grab food. Also young people eat more fast food like pizza and hamburger and it is not good for health", 32, 1, 0.8),
+    ],
+  },
+  {
+    id: "c-band6",
+    setId: "p2-favourite-cafe",
+    intended: { fc: 6, lr: 6, gra: 6, pr: 6 },
+    why: "Willing to speak at length with some repetition and hesitation; enough vocabulary to discuss the topic with some less common words and some slips; a mix of simple and complex sentences with errors that rarely affect meaning.",
+    answers: [
+      ans(2, C2, "The place I want to describe is a vegetarian restaurant called Loving Hut, which is located near West Lake in Hanoi. From the outside it doesn't look special, but inside it is quite spacious and there are a lot of plants, so it feels fresh and peaceful. The tables are made of wood and there is soft music playing all the time. I usually order the hotpot with mushrooms or the fried tofu with lemongrass, and I always drink a glass of fresh passion fruit juice. I started going there about two years ago when my mother decided to eat less meat for her health, and since then it has become our family's favourite place. The main reason I like it is that the food is healthy but still very tasty, so I don't feel guilty after eating. Um besides, the staff are polite and the prices are reasonable compared to other restaurants in that area, so we can go there quite often", 108, 1, 0.81),
+      ans(3, C3a, "Well I think the main reason is convenience. Most people work long hours so after work they are too tired to cook, and eating out saves a lot of time. Another reason is that it is a social activity, people go to restaurants to celebrate or to catch up with friends, and um they can also try dishes that are difficult to cook at home", 34, 0, 0.82),
+      ans(3, C3b, "They have changed quite a lot actually. My grandparents' generation almost always ate at home and the meals were very traditional, mostly rice, vegetables and fish. But now people in cities eat out much more and they order food through apps. I think the diet is also less healthy because people eat more processed food and sugary drinks than before", 33, 1, 0.81),
+    ],
+  },
+  {
+    id: "c-band6-5",
+    setId: "p2-favourite-cafe",
+    intended: { fc: 7, lr: 7, gra: 6, pr: 6 },
+    why: "Speaks at length without noticeable effort and links ideas well (FC 7); uses less common and idiomatic words with good collocation (LR 7); but grammar errors persist in articles, agreement and tense (GRA 6); pronunciation clear but uneven (PR 6).",
+    answers: [
+      ans(2, C2, "I'd like to talk about a tiny bakery cafe tucked away in an alley behind Hoan Kiem Lake. You could easily walk past it because the entrance is just a narrow wooden door, but once you step inside it opens up into a cosy little courtyard with fairy lights hanging over the tables. What I usually go for is a flat white and a slice of their banana bread, which is baked fresh every morning and honestly it melts in your mouth. I discovered this place by chance during the lockdown when I was desperate for somewhere quiet to work outside my flat, and it has become my go-to spot ever since. The reason I keep coming back is partly the coffee, which is far better than chain shops, but mostly it's the vibe. The owner is a retired teacher who chat with every customer and she always remember my order, so it feel less like a business and more like visiting a friend's house. It's also the kind of place where nobody rushes you, so I can spend a whole afternoon there reading without feeling guilty", 112, 0, 0.81),
+      ans(3, C3a, "I'd say it's a combination of convenience and the social side of it. For busy professionals cooking every night is simply not realistic, so grabbing a meal out is a way to save time and energy. But beyond that eating out has become a kind of entertainment in itself, people treat it as an experience, they want to try new cuisines and share photos on social media", 35, 0, 0.82),
+      ans(3, C3b, "There has been a dramatic shift I think. A generation ago family meal at home was almost sacred in Vietnam, everyone sat down together at the same time every evening. Nowadays with both parents working and kids having extra classes, those shared meals is becoming rare and food delivery apps has filled the gap. On the positive side people have access to much more variety, but the downside is that diets are getting less balanced", 37, 0, 0.82),
+    ],
+  },
+  {
+    id: "c-band7-5",
+    setId: "p2-favourite-cafe",
+    intended: { fc: 8, lr: 7, gra: 7, pr: 8 },
+    why: "Fluent and well developed with only content-related hesitation (FC 8); a wide range of vocabulary with some less precise choices (LR 7); a variety of complex structures, mostly error-free, with a few slips (GRA 7); clear and easy to follow (PR 8).",
+    answers: [
+      ans(2, C2, "The place that comes to mind is a family-run pho restaurant on a corner near my old high school. It's nothing fancy, just plastic stools spilling out onto the pavement, a huge steaming pot by the entrance and a row of fresh herbs on every table, but that's exactly its charm. I nearly always order the same thing, a bowl of rare beef pho with an extra portion of noodles, and if I'm with friends we'll share a plate of fried dough sticks to dip in the broth. I've been going there since I was about fifteen, so it's tied up with a lot of memories, eating there after exams, celebrating when I got into university, and now taking my younger cousins there whenever I'm back home. What really keeps me loyal, though, is the consistency. The broth tastes exactly the same as it did ten years ago, which is quite remarkable when you think how many places cut corners once they become popular. The owner still gets up at four every morning to simmer the bones, and you can genuinely taste that effort. So for me it's not only a meal, it's a reminder of home and of how much care can go into something as simple as a bowl of soup", 118, 0, 0.92),
+      ans(3, C3a, "I think people eat out for very different reasons depending on their lifestyle. For office workers it's mainly about convenience, they simply don't have the time or energy to cook after a long day. For others it's much more about the social dimension, a restaurant is a neutral space where you can catch up with friends or mark a special occasion without anyone having to host. And increasingly I'd say it's about novelty, people want to explore unfamiliar cuisines and eating out is the easiest way to do that", 38, 0, 0.92),
+      ans(3, C3b, "Quite significantly, especially in the cities. When I was a child, almost every meal was cooked at home and dinner was the moment the whole family gathered. These days, with longer working hours and food delivery apps on every phone, a lot of households only eat together at the weekend. There has also been a noticeable shift towards western fast food among teenagers, which worries health experts, although at the same time there is a growing interest in plant-based and organic food among more educated consumers, so the picture is quite mixed", 40, 0, 0.91),
+    ],
+  },
+];
+
+/** Both speaking sets, as the calibration check runs them. */
+export const ALL_SPEAKING_SAMPLES: SpeakingSample[] = [...SPEAKING_SAMPLES, ...SPEAKING_SAMPLES_B];

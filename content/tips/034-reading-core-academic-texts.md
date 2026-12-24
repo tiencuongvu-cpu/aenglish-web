@@ -9,7 +9,7 @@ courses: A2, B1, B2
 ---
 ## Why it matters
 
-An Academic IELTS passage is about 700 to 900 words, and the full test has about 2,150 to 2,750 words. For an A2 or B1 learner, that is too much at first. Jumping straight into IELTS tests often leads to low scores and lost motivation. It is better to build up reading stamina and vocabulary step by step.
+An Academic IELTS passage is about 750 to 900 words, and the full test has about 2,150 to 2,750 words. For an A2 or B1 learner, that is too much at first. Jumping straight into IELTS tests often leads to low scores and lost motivation. It is better to build up reading stamina and vocabulary step by step.
 
 ## How to do it
 

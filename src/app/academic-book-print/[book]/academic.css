@@ -121,9 +121,11 @@
 .lb-passage-sub { flex-basis: 100%; font-size: 8.5pt; color: var(--mute); }
 .lb-passage-p { margin: 0 0 2mm; line-height: 1.55; text-align: left; }
 .lb-passage-label { display: inline-block; min-width: 6mm; margin-right: 1.5mm; font-weight: 800; }
-.lb-script-lines { display: grid; grid-template-columns: max-content 1fr; gap: 1.2mm 3mm; margin: 0; }
-.lb-script-lines dt { font-weight: 800; font-size: 8.5pt; color: var(--mute); padding-top: 0.4mm; }
-.lb-script-lines dd { margin: 0; line-height: 1.5; }
+/* Print: each speaker's name starts the first line of what they say, so a page break never parts the name from the words. */
+.lb-script-lines { margin: 0; }
+.lb-script-row { padding-left: 22mm; text-indent: -22mm; margin-bottom: 1.2mm; line-height: 1.5; orphans: 2; widows: 2; }
+.lb-script-lines dt { display: inline-block; width: 22mm; text-indent: 0; font-weight: 800; font-size: 8.5pt; color: var(--mute); vertical-align: baseline; }
+.lb-script-lines dd { display: inline; margin: 0; }
 .lb-audio { display: block; width: 100%; margin: 0 0 3mm; }
 .lb-evidence { font-style: italic; }
 .lb-evidence::before { content: "“"; }
@@ -137,6 +139,7 @@
 .lb-exam-time { font-size: 7.5pt; font-weight: 700; color: var(--mute); border: 1px solid #c9c9d3; border-radius: 1.2mm; padding: 0.3mm 1.5mm; }
 .lb-exam-src { font-size: 8.4pt; color: var(--ink2); margin: 0 0 2mm !important; }
 .lb-exam-g { margin: 3.5mm 0 0; padding-top: 2.5mm; border-top: 1.5px solid var(--ink); }
+.lb-exam-g-keep { break-inside: avoid; }
 .lb-exam-q { font-weight: 800; font-size: 9.6pt; color: var(--ink); margin: 0 0 1mm !important; break-after: avoid; }
 .lb-exam-instr { font-size: 8.6pt; margin: 0 0 1mm !important; break-after: avoid; }
 .lb-exam-box { margin: 2mm 0; padding: 2mm 3mm; border: 1.2px solid #8d8b9d; border-radius: 1.5mm; background: #fff; break-inside: avoid; }

@@ -9,7 +9,7 @@ courses: I5, I7, I8, B2
 ---
 ## Why it matters
 
-At the end of the Listening test you get time to check. On the computer test it is 2 minutes, because you typed your answers while listening. On the paper test it is 10 minutes, because you must copy your answers from the question paper onto the answer sheet.
+At the end of the Listening test you get time to check. On the computer test it is 2 minutes, because you typed your answers while listening. On the paper test it is 10 minutes, because you must copy your answers from the question paper onto the answer sheet. In both formats you also get half a minute after each part to check that part.
 
 Many students waste this time, or spend it changing correct answers to wrong ones. A fixed checklist turns those minutes into marks.
 

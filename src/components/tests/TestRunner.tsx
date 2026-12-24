@@ -366,7 +366,7 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
         </div>
       ) : (
         <p className="rounded-2xl bg-tang-100 p-3 text-sm text-ink-2">
-          Read the questions in the time the recording gives you, then answer while you listen. You hear each part once in the real test. The full script, with the answers highlighted, opens after you finish.
+          Read the questions in the time the recording gives you, then answer while you listen. You hear each part once in the real test, with half a minute to check your answers at the end of each part. The full script, with the answers highlighted, opens after you finish.
         </p>
       )}
     </div>
@@ -481,13 +481,15 @@ export default function TestRunner({ test, audio, minutes, reviewId, mock, pract
                 <ul className="list-disc space-y-1 pl-5 text-ink-2">
                   <li>Three passages and 40 questions on one page. Scroll down to move from one passage to the next.</li>
                   <li>You have <b>60 minutes</b>. There is no extra time to copy answers, so type them as you go.</li>
+                  <li>Keep to the word limit in each instruction: an answer with too many words is marked wrong. Copy spelling exactly from the passage.</li>
                   <li>The test ends and is marked when the time runs out.</li>
                   <li>Tools as in the computer test: select words in a passage or a question to <b>highlight</b> them or add a <b>note</b>, tap a question number to <b>flag it for review</b>, and use <b>AA</b> for bigger text.</li>
                 </ul>
               ) : (
                 <ul className="list-disc space-y-1 pl-5 text-ink-2">
                   <li>One recording with all four parts ({fmt(audioTotal)}) and 40 questions on one page. It plays straight through, once, and the page moves to each part as it starts.</li>
-                  <li>The recording gives you time to read the questions before each part. Answer while you listen.</li>
+                  <li>The recording gives you time to read the questions before each part (and before each section inside a part), and half a minute to check your answers after each part. Answer while you listen.</li>
+                  <li>Keep to the word limit in each instruction: an answer with too many words is marked wrong. Spelling counts; British and American spellings are both accepted.</li>
                   <li>When the recording ends you have <b>2 minutes</b> to check, then the test is marked. Use headphones in a quiet room.</li>
                   <li>Tools as in the computer test: select words in the questions to <b>highlight</b> them or add a <b>note</b>, tap a question number to <b>flag it for review</b>, and use <b>AA</b> for bigger text.</li>
                 </ul>

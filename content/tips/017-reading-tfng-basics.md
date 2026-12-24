@@ -15,7 +15,7 @@ The difficulty is that your own knowledge feels like evidence. In this question 
 
 ## How to do it
 
-- Step 1: Read the statement and underline the key words: names, numbers, dates and strong words like "all", "only", "always", "first", "increase".
+- Step 1: Read the statement and underline the key words (on screen, highlight them): names, numbers, dates and strong words like "all", "only", "always", "first", "increase".
 - Step 2: Scan for the name, date or technical word, because these are rarely paraphrased. The answers come in passage order.
 - Step 3: Read the sentence before, the sentence itself and the sentence after.
 - Step 4: Ask question one: does the passage talk about this exact idea? If not, the answer is Not Given.

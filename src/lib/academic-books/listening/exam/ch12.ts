@@ -1,0 +1,86 @@
+/** Listening book, Chapter 12 exam practice: a complete Part 1 with note and table completion. */
+import { X } from "../../exam";
+import { listenExam } from "./make";
+
+export const EXAM_12 = listenExam({
+  chapter: 12,
+  part: 1,
+  title: "Booking a cycling holiday",
+  intro: "You will hear a woman phoning a travel company to ask about cycling holidays.",
+  lead: "This is a complete Part 1 of the kind you met in L-20: personal details first, then a table. Use the time before the recording to read across each row of the table, so that you know which facts are already given and which are missing, and remember that a table is read row by row, in the order you hear it.",
+  speakers: { Agent: "male, American, travel agent", Customer: "female, British, customer" },
+  pause: 13,
+  lines: [
+    { who: "Agent", text: "Good morning, Open Road Cycling Holidays, this is Mark speaking." },
+    { who: "Customer", text: "Hi. I'm interested in one of your cycling holidays in France, for myself and my husband, sometime in September." },
+    { who: "Agent", text: "Sure. Let me take a few details first, and then I can tell you about the tours. What's your name?" },
+    { who: "Customer", text: "Joanna Pritchard. That's P-R-I-T-C-H-A-R-D." },
+    { who: "Agent", text: "Thank you. And what's the best way to contact you?" },
+    { who: "Customer", text: "Email's best. It's jo dot pritchard at fastmail dot com." },
+    { who: "Agent", text: "Got it. How did you hear about us?" },
+    { who: "Customer", text: "A friend recommended you. Well, actually, I first saw an advert in a magazine, but it was my friend who persuaded me to call." },
+    { who: "Agent", text: "Great. And how would you describe your cycling? We grade our tours from easy to challenging." },
+    { who: "Customer", text: "We cycle most weekends, but we're not racers. I'd say we're comfortable with about fifty kilometres a day, maybe sixty." },
+    { who: "Agent", text: "Then a moderate tour would suit you. Do you have your own bikes, or would you like to hire them?" },
+    { who: "Customer", text: "We'll hire. Taking bikes on the plane is too much trouble. Oh, and my husband is vegetarian, if meals are included." },
+    { who: "Agent", text: "That's no problem at all. I'll make a note." },
+    { who: "Agent", text: "OK, so we have three moderate tours in September. The first is the Loire Valley tour. That's seven nights, and you cycle between castles along the river. The hotels are small family-run places, and the price is nine hundred and fifty euros per person." },
+    { who: "Customer", text: "And is the route very hilly?" },
+    { who: "Agent", text: "Hardly at all. The special feature of that tour is the wine tasting: you visit a different vineyard almost every day." },
+    { who: "Customer", text: "Mm. Neither of us drinks much wine. What's the second?" },
+    { who: "Agent", text: "The second is in Provence. It's also seven nights, but the accommodation is different: you stay in a farmhouse, the same one all week, and do circular rides each day. That's eight hundred and twenty euros." },
+    { who: "Customer", text: "That sounds relaxing. Is there anything special about it?" },
+    { who: "Agent", text: "Yes, there's a cookery class with the farmer's wife on the last evening, using vegetables from the farm." },
+    { who: "Customer", text: "Oh, my husband would love that. And the third?" },
+    { who: "Agent", text: "The third is Brittany, along the coast. That one's ten nights, so it's the longest, and you stay in guesthouses. It's one thousand one hundred and forty euros. The highlight is a boat trip to one of the islands." },
+    { who: "Customer", text: "Ten nights is too long for us, I'm afraid. I think the Provence one is our favourite. Could you send me the details?" },
+    { who: "Agent", text: "Of course, I'll email them today." },
+  ],
+  groups: [
+    {
+      from: 1,
+      to: 5,
+      instr: X.complete("notes", "1", "recording"),
+      notes: {
+        title: "Customer details",
+        lines: [
+          "**Name:** Joanna **1** __",
+          "**Email:** jo.pritchard@fastmail.com",
+          "**Heard about the company from:** a **2** __",
+          "**Distance:** comfortable with 50–60 km a **3** __",
+          "**Bikes:** will **4** __ them",
+          "**Special request:** husband is **5** __",
+        ],
+      },
+      items: [{ q: "1" }, { q: "2" }, { q: "3" }, { q: "4" }, { q: "5" }],
+      answers: [
+        "**Pritchard** {{That's P-R-I-T-C-H-A-R-D.}}",
+        "**friend** {{it was my friend who persuaded me to call}}: the magazine advert is the distractor.",
+        "**day** {{about fifty kilometres a day, maybe sixty}}",
+        "**hire** {{We'll hire.}}",
+        "**vegetarian** {{my husband is vegetarian}}",
+      ],
+    },
+    {
+      from: 6,
+      to: 10,
+      instr: X.complete("table", "1n", "recording"),
+      notes: {
+        title: "Moderate tours in September",
+        lines: [
+          "**Loire Valley:** 7 nights · small family-run **6** __ · €950 · special feature: wine tasting",
+          "**Provence:** 7 nights · one **7** __ all week · €**8** __ · special feature: a **9** __ class",
+          "**Brittany:** **10** __ nights · guesthouses · €1,140 · special feature: boat trip to an island",
+        ],
+      },
+      items: [{ q: "6" }, { q: "7" }, { q: "8" }, { q: "9" }, { q: "10" }],
+      answers: [
+        "**hotels** {{The hotels are small family-run places}}",
+        "**farmhouse** {{you stay in a farmhouse, the same one all week}}",
+        "**820** {{That's eight hundred and twenty euros.}}",
+        "**cookery/cooking** {{there's a cookery class with the farmer's wife}}",
+        "**10/ten** {{That one's ten nights}}",
+      ],
+    },
+  ],
+});

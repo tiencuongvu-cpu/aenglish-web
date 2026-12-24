@@ -9,7 +9,7 @@ import { PageNo, pageName, Panel, SecTitle, TONE_ICON, type Pages, type Tone } f
 import * as C from "@/lib/book/content";
 import { sourceHref, titleOf } from "@/lib/academic-books/cite";
 import type { BookOutline, LangUnit, OutlineChapter, OutlinePart } from "@/lib/academic-books/types";
-import { Blocks, exercisesIn, rich } from "./blocks";
+import { Blocks, examScriptsIn, exercisesIn, rich } from "./blocks";
 
 type Ctx = { o: BookOutline; pages: Pages; sample: boolean };
 
@@ -379,6 +379,7 @@ export function Chapter({ c, p, pages }: { c: OutlineChapter; p: OutlinePart; pa
   const body = c.body!;
   const keyId = `key-${c.no}`;
   const allEx = [...body.units.flatMap((u) => exercisesIn(u.blocks).map((e) => ({ e, u: u.code }))), ...exercisesIn(body.review ?? []).map((e) => ({ e, u: "Review" }))];
+  const scripts = [...body.units.flatMap((u) => examScriptsIn(u.blocks)), ...examScriptsIn(body.review ?? [])];
   return (
     <div>
       <section className="bk-chapter" style={{ page: pageName(c.anchor) }}>
@@ -499,6 +500,13 @@ export function Chapter({ c, p, pages }: { c: OutlineChapter; p: OutlinePart; pa
             </div>
           ))}
         </div>
+        {scripts.map((x) => (
+          <Blocks
+            key={x.id}
+            chapter={String(c.no)}
+            blocks={[{ k: "script", id: x.script!.id, title: x.title, sub: `Script for ${x.id} · ${x.script!.intro}`, lines: x.script!.lines }]}
+          />
+        ))}
       </section>
     </div>
   );

@@ -4,7 +4,7 @@ import { coreBookHref } from "@/lib/book/web";
 /** Core English has two places: the course to learn online, and the books to read online or download. */
 export default function CourseTabs({ active, level }: { active: "learn" | "books"; level?: string }) {
   const lv = level?.toLowerCase();
-  const ielts = !!lv && lv.startsWith("i");
+  const ielts = !!lv && (lv.startsWith("i") || lv.startsWith("g")); // IELTS and Grade 10: codes mean nothing to students
   const tabs: [typeof active, string, string][] = [
     ["learn", lv ? `/course/${lv}` : "/course", lv ? (ielts ? "Learn online" : `Learn ${level} online`) : "Learn online"],
     ["books", lv ? coreBookHref(lv) : "/books#core", lv ? (ielts ? "Course book" : `${level} book`) : "Books"],

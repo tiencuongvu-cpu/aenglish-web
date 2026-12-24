@@ -239,7 +239,7 @@ export const B2_08: CourseUnit = {
       {
         kind: "gaps",
         title: "B2 First Listening Part 2: Sentence completion",
-        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
+        instruction: "For each question, complete the sentence. Write a word or short phrase as you hear it.",
         items: [
           "Sophie is an exchange student from [[Australia]].",
           "Each speaker has [[three minutes|3 minutes]] for the opening speech.",

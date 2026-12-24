@@ -108,7 +108,7 @@ export const C2_08: CourseUnit = {
       {
         kind: "gaps",
         title: "Reading skills: Summary completion",
-        instruction: "Complete the summary. Choose NO MORE THAN TWO WORDS from the text for each answer.",
+        instruction: "Complete the summary. Choose NO MORE THAN THREE WORDS from the text for each answer.",
         items: [
           "Once we understand something, we suffer from the [[curse of knowledge|curse]] and cannot imagine not understanding it.",
           "To many members of the public, a theory is little more than a [[guess]].",

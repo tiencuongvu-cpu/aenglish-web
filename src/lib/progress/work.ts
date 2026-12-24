@@ -2,7 +2,7 @@
  * "My work": everything a student has done, for the student (/student/work) and for their teacher
  * and the admin (/teacher/students/[id]/work). Pure helpers here; the page is StudentWork.
  */
-import { sameAnswer } from "@/lib/lesson";
+import { gapRight } from "@/lib/lesson";
 import type { Exercise, PartResult, SavedAnswer } from "./study";
 
 export const WORK_TABS = [
@@ -45,7 +45,7 @@ export function reviewAnswers(ex: Exercise, answers: SavedAnswer[] | undefined |
     segs: line.map((p) => {
       if (!("answers" in p)) return { t: p.t };
       const typed = String(answers[g++] ?? "");
-      return { typed, answers: p.answers, ok: p.answers.some((x) => sameAnswer(typed, x)) };
+      return { typed, answers: p.answers, ok: gapRight(typed, p) };
     }),
   }));
 }

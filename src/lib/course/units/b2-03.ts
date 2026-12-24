@@ -255,7 +255,7 @@ export const B2_03: CourseUnit = {
       {
         kind: "gaps",
         title: "B2 First Listening Part 2: Sentence completion",
-        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
+        instruction: "For each question, complete the sentence. Write a word or short phrase as you hear it.",
         items: [
           "The health day takes place on Sunday [[12|12th|twelfth]] October.",
           "It will be held in the hall of the [[primary school]] across the road.",

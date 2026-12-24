@@ -29,12 +29,12 @@ export const A2_04: CourseUnit = {
 
   reading: {
     title: "City cousin, country cousin",
-    lead: "Zoe lives in Hà Nội. Her cousin Kevin lives in a village near Mộc Châu. Which place is better? We asked them both.",
+    lead: "Zoe lives in London. Her cousin Kevin lives in a village near Keswick. Which place is better? We asked them both.",
     paras: [
-      "Zoe and Kevin are both sixteen, but their lives are very different. Zoe lives in a flat on the ninth floor of a building in Hà Nội. Kevin lives with his parents and grandparents in a wooden house in a village near Mộc Châu, about 200 kilometres away. Every summer, Kevin comes to stay with Zoe for two weeks.",
+      "Zoe and Kevin are both sixteen, but their lives are very different. Zoe lives in a flat on the ninth floor of a building in London. Kevin lives with his parents and grandparents in a wooden house in a village near Keswick, about 450 kilometres away. Every summer, Kevin comes to stay with Zoe for two weeks.",
       "\"The city is more exciting than the countryside,\" says Zoe. \"There are cinemas, shopping centres and lots of cafés, and my school is only ten minutes from my home. But it's noisier, and the air is dirtier. In the rush hour, the streets are more crowded than a market!\"",
-      "Kevin thinks the countryside is better. \"Life in my village is quieter and slower,\" he says. \"The air is fresher, and the food is cheaper. We grow our own vegetables, and my grandmother keeps chickens.\" But some things are harder. His school is eight kilometres away, so he gets up earlier than Zoe and rides his bicycle up and down the hills. \"And the internet is slower than in Hà Nội,\" he laughs.",
-      "So which place is better? Zoe loves the green tea hills near Mộc Châu, and she always feels calmer after her visits. Kevin enjoys the city, but after two weeks, he is always happy to go home. \"Hà Nội is bigger and busier,\" he says, \"but my village is friendlier. Everyone knows everyone.\"",
+      "Kevin thinks the countryside is better. \"Life in my village is quieter and slower,\" he says. \"The air is fresher, and the food is cheaper. We grow our own vegetables, and my grandmother keeps chickens.\" But some things are harder. His school is eight kilometres away, so he gets up earlier than Zoe and rides his bicycle up and down the hills. \"And the internet is slower than in London,\" he laughs.",
+      "So which place is better? Zoe loves the green hills near Keswick, and she always feels calmer after her visits. Kevin enjoys the city, but after two weeks, he is always happy to go home. \"London is bigger and busier,\" he says, \"but my village is friendlier. Everyone knows everyone.\"",
       "In the end, the cousins agree on one thing. \"Home is home,\" says Zoe. \"It doesn't matter if it's big or small.\"",
     ],
     words: 0,
@@ -44,9 +44,9 @@ export const A2_04: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Where does Zoe live?", options: ["in a house near Mộc Châu", "in a flat in Hà Nội", "in a wooden house in Hà Nội"], answer: 1 },
+          { q: "Where does Zoe live?", options: ["in a house near Keswick", "in a flat in London", "in a wooden house in London"], answer: 1 },
           { q: "How does Kevin go to school?", options: ["by bicycle", "by bus", "on foot"], answer: 0 },
-          { q: "What does Kevin say about his village?", options: ["It is busier than Hà Nội.", "It has faster internet.", "It is friendlier than Hà Nội."], answer: 2 },
+          { q: "What does Kevin say about his village?", options: ["It is busier than London.", "It has faster internet.", "It is friendlier than London."], answer: 2 },
         ],
       },
       {
@@ -58,7 +58,7 @@ export const A2_04: CourseUnit = {
           { q: "Zoe's school is far from her home.", answer: "FALSE" },
           { q: "Zoe thinks the air in the city is dirtier than in the countryside.", answer: "TRUE" },
           { q: "Kevin gets up later than Zoe.", answer: "FALSE" },
-          { q: "After two weeks in Hà Nội, Kevin wants to stay there.", answer: "FALSE" },
+          { q: "After two weeks in London, Kevin wants to stay there.", answer: "FALSE" },
         ],
       },
       {
@@ -86,7 +86,7 @@ export const A2_04: CourseUnit = {
       ["hill", "noun", "a high area of land, lower than a mountain", "Our house is at the top of a hill."],
       ["wooden", "adj", "made of wood", "There is a wooden table in our kitchen."],
       ["rent", "noun", "the money you pay every month to live in a flat or house", "The rent for this flat is too high for me."],
-      ["traffic jam", "noun", "a long line of cars and motorbikes that cannot move", "We sat in a traffic jam for an hour."],
+      ["traffic jam", "noun", "a long line of cars and buses that cannot move", "We sat in a traffic jam for an hour."],
     ],
     vn: "\"countryside\" là vùng nông thôn nói chung; \"village\" là một làng cụ thể. \"rent\" là tiền thuê nhà (danh từ) hoặc \"thuê\" (động từ): \"I rent a flat\". Người Việt hay nói \"the traffic is very crowded\", nhưng nên nói \"the streets are very crowded\" hoặc \"the traffic is very heavy\".",
     practice: [
@@ -96,7 +96,7 @@ export const A2_04: CourseUnit = {
         instruction: "Complete each sentence with a word or phrase from the list above.",
         items: [
           "The bus was so [[crowded]] that I couldn't sit down.",
-          "My [[rent]] is four million đồng a month.",
+          "My [[rent]] is £800 a month.",
           "There was a big [[traffic jam]] on the bridge, so I was late.",
           "My uncle built a small [[wooden]] house in his garden.",
           "Let's go to the [[countryside]] this weekend. I need some fresh air.",
@@ -110,8 +110,8 @@ export const A2_04: CourseUnit = {
     title: "Comparative adjectives",
     notice: "Find these words in the text: noisier, quieter, slower, more exciting, bigger, better. Which word often comes after them when we compare two things? Which adjectives use more?",
     rules: [
-      ["Short adjectives: + -er + than", "the internet is slower than in Hà Nội", "One syllable: slow → slower, cheap → cheaper, fresh → fresher. Ending in e: nice → nicer."],
-      ["Spelling: double the consonant, or y → -ier", "Hà Nội is bigger and busier", "big → bigger, hot → hotter; busy → busier, noisy → noisier, friendly → friendlier."],
+      ["Short adjectives: + -er + than", "the internet is slower than in London", "One syllable: slow → slower, cheap → cheaper, fresh → fresher. Ending in e: nice → nicer."],
+      ["Spelling: double the consonant, or y → -ier", "London is bigger and busier", "big → bigger, hot → hotter; busy → busier, noisy → noisier, friendly → friendlier."],
       ["Long adjectives: more + adjective + than", "The city is more exciting than the countryside", "Most adjectives with two or more syllables: more crowded, more expensive."],
       ["Irregular adjectives", "Kevin thinks the countryside is better.", "good → better, bad → worse, far → further."],
     ],
@@ -128,7 +128,7 @@ export const A2_04: CourseUnit = {
     vn: "Tiếng Việt chỉ thêm \"hơn\" sau mọi tính từ, nên người học hay nói \"more cheaper\" hoặc \"expensiver\". Nhớ: tính từ ngắn thêm -er, tính từ dài dùng more, không dùng cả hai. Luôn có \"than\" trước vật được so sánh: \"bigger than Huế\".",
     trap: [
       { wrong: "The city is more noisier than my village.", right: "The city is noisier than my village.", why: "Use -er or more, not both." },
-      { wrong: "Đà Nẵng is more big than Huế.", right: "Đà Nẵng is bigger than Huế.", why: "big is a short adjective, so it takes -er (and the g doubles)." },
+      { wrong: "Brighton is more big than York.", right: "Brighton is bigger than York.", why: "big is a short adjective, so it takes -er (and the g doubles)." },
       { wrong: "My village is quieter that the city.", right: "My village is quieter than the city.", why: "After a comparative, use than, not that." },
     ],
     practice: [
@@ -151,7 +151,7 @@ export const A2_04: CourseUnit = {
         instruction: "Choose the best answer.",
         items: [
           { q: "The countryside is ___ than the city.", options: ["more quiet", "quieter", "quietter"], answer: 1 },
-          { q: "A flat in the city centre is ___ than a flat in Gia Lâm.", options: ["more expensive", "expensiver"], answer: 0 },
+          { q: "A flat in the city centre is ___ than a flat in Greenwich.", options: ["more expensive", "expensiver"], answer: 0 },
           { q: "My new school is ___ from my home than my old school.", options: ["farer", "more far", "further"], answer: 2 },
           { q: "The traffic today is ___ than yesterday.", options: ["worse", "badder"], answer: 0 },
         ],
@@ -161,8 +161,8 @@ export const A2_04: CourseUnit = {
         title: "C. Compare",
         instruction: "Complete each sentence with the comparative form of the adjective in brackets and than.",
         items: [
-          "Hà Nội is (big) [[bigger than]] Huế.",
-          "The air in Mộc Châu is (clean) [[cleaner than]] the air in the city.",
+          "London is (big) [[bigger than]] York.",
+          "The air in Keswick is (clean) [[cleaner than]] the air in the city.",
           "Buses are (slow) [[slower than]] the metro.",
           "For me, maths is (difficult) [[more difficult than]] English.",
         ],
@@ -173,7 +173,7 @@ export const A2_04: CourseUnit = {
         instruction: "Each sentence has one mistake. Write the correct sentence.",
         items: [
           { q: "Life in the city is more busier than in the country.", answer: "Life in the city is busier than in the country." },
-          { q: "Hồ Chí Minh City is hoter than Hà Nội in winter.", answer: "Hồ Chí Minh City is hotter than Hà Nội in winter." },
+          { q: "Glasgow is hoter than London in winter.", answer: "Glasgow is hotter than London in winter." },
           { q: "This street is more crowded that the next street.", answer: "This street is more crowded than the next street." },
         ],
       },
@@ -182,22 +182,22 @@ export const A2_04: CourseUnit = {
 
   listening: {
     title: "Which flat?",
-    context: "You will hear Holly, a university student, talking to her dad about two flats that she can rent in Hà Nội.",
+    context: "You will hear Holly, a university student, talking to her dad about two flats that she can rent in London.",
     speakers: {
-      Dad: "male, Vietnamese, father in his fifties, calm and practical",
-      "Holly": "female, Vietnamese, university student, thoughtful",
+      Dad: "male, father in his fifties, calm and practical",
+      "Holly": "female, university student, thoughtful",
     },
     script: [
       ["Dad", "So, Holly, which flat do you like more?"],
-      ["Holly", "I don't know, Dad. They're both nice. The first one is in Ba Đình, right in the city centre."],
+      ["Holly", "I don't know, Dad. They're both nice. The first one is in Westminster, right in the city centre."],
       ["Dad", "How much is the rent?"],
-      ["Holly", "Six million đồng a month. The second flat is in Gia Lâm, and it's cheaper: only four million."],
-      ["Dad", "That's a big difference. Is the Gia Lâm flat smaller?"],
-      ["Holly", "No, it's bigger. It has two bedrooms and a balcony. The one in Ba Đình has only one bedroom, and it's on a noisy street."],
+      ["Holly", "One thousand six hundred pounds a month. The second flat is in Greenwich, and it's cheaper: only twelve hundred."],
+      ["Dad", "That's a big difference. Is the Greenwich flat smaller?"],
+      ["Holly", "No, it's bigger. It has two bedrooms and a balcony. The one in Westminster has only one bedroom, and it's on a noisy street."],
       ["Dad", "Hmm. And how far is each one from your university?"],
-      ["Holly", "The Ba Đình flat is very close. I can walk there in ten minutes. From Gia Lâm, I need to take the bus, and it takes about forty-five minutes."],
+      ["Holly", "The Westminster flat is very close. I can walk there in ten minutes. From Greenwich, I need to take the bus, and it takes about forty-five minutes."],
       ["Dad", "Forty-five minutes! In the rush hour, it's probably longer than that. There are terrible traffic jams on the bridge."],
-      ["Holly", "I know. But Gia Lâm is greener and quieter. There's a big park near the flat, so I can go running in the mornings."],
+      ["Holly", "I know. But Greenwich is greener and quieter. There's a big park near the flat, so I can go running in the mornings."],
       ["Dad", "That's true. The air is cleaner there, too."],
       ["Holly", "And with the extra money, I can pay for my English classes."],
       ["Dad", "Good point. But some of your classes start at seven in the morning. Can you get up earlier than six?"],
@@ -211,9 +211,9 @@ export const A2_04: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Which flat is cheaper?", options: ["the Ba Đình flat", "the Gia Lâm flat", "They are the same."], answer: 1 },
-          { q: "What problem does Dad see with the Gia Lâm flat?", options: ["It is on a noisy street.", "It has only one bedroom.", "The bus journey is long."], answer: 2 },
-          { q: "What do they decide to do?", options: ["visit both flats again", "rent the Gia Lâm flat", "look for a third flat"], answer: 0 },
+          { q: "Which flat is cheaper?", options: ["the Westminster flat", "the Greenwich flat", "They are the same."], answer: 1 },
+          { q: "What problem does Dad see with the Greenwich flat?", options: ["It is on a noisy street.", "It has only one bedroom.", "The bus journey is long."], answer: 2 },
+          { q: "What do they decide to do?", options: ["visit both flats again", "rent the Greenwich flat", "look for a third flat"], answer: 0 },
         ],
       },
       {
@@ -221,12 +221,12 @@ export const A2_04: CourseUnit = {
         title: "Note completion",
         instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
-          "Ba Đình flat: rent [[6|six]] million đồng a month",
-          "Gia Lâm flat: rent [[4|four]] million đồng a month",
-          "Gia Lâm flat: two bedrooms and a [[balcony]]",
-          "Walk from the Ba Đình flat to the university: [[10|ten]] minutes",
-          "Bus from Gia Lâm to the university: about [[45|forty-five]] minutes",
-          "Near the Gia Lâm flat: a big [[park]]",
+          "Westminster flat: rent £[[1,600|1600|one thousand six hundred]] a month",
+          "Greenwich flat: rent £[[1,200|1200|twelve hundred]] a month",
+          "Greenwich flat: two bedrooms and a [[balcony]]",
+          "Walk from the Westminster flat to the university: [[10|ten]] minutes",
+          "Bus from Greenwich to the university: about [[45|forty-five]] minutes",
+          "Near the Greenwich flat: a big [[park]]",
         ],
       },
     ],
@@ -235,13 +235,13 @@ export const A2_04: CourseUnit = {
   pron: {
     title: "The weak sound /ə/ in than",
     explain: [
-      "In a comparative sentence, than is almost always weak: /ðən/. The stress is on the adjective, not on than: It's BIG-ger than Huế.",
+      "In a comparative sentence, than is almost always weak: /ðən/. The stress is on the adjective, not on than: It's BIG-ger than York.",
       "The -er ending is weak too: /ə/. bigger /ˈbɪɡə/, cheaper /ˈtʃiːpə/. In British English, we do not say the r at the end.",
       "Say the comparative and than together, as one group: cheaper than /ˈtʃiːpə ðən/.",
     ],
     drill: [
       "bigger than, cheaper than, quieter than",
-      "It's bigger than Huế.",
+      "It's bigger than York.",
       "The air is fresher than in the city.",
       "My flat is cheaper than yours.",
       "The bus is slower than the metro.",
@@ -255,7 +255,7 @@ export const A2_04: CourseUnit = {
         title: "Weak sounds and stress",
         instruction: "Say each example aloud. Choose the best answer.",
         items: [
-          { q: "\"It's bigger than Huế.\" How do we usually say than?", options: ["/ðæn/ (strong)", "/ðən/ (weak)"], answer: 1 },
+          { q: "\"It's bigger than York.\" How do we usually say than?", options: ["/ðæn/ (strong)", "/ðən/ (weak)"], answer: 1 },
           { q: "\"cheaper\": which part has the weak sound /ə/?", options: ["chea-", "-per"], answer: 1 },
           { q: "\"The bus is slower than the metro.\" Which word has the main stress?", options: ["slower", "than"], answer: 0 },
           { q: "\"quieter\": which part is stressed?", options: ["QUI-", "-e-", "-ter"], answer: 0 },
@@ -278,11 +278,11 @@ export const A2_04: CourseUnit = {
       points: ["where it is", "when you went there", "what you did there"],
       explain: "and explain how it is different from the city.",
     },
-    notes: ["uncle's farm, Ba Vì, about 60 km from Hà Nội", "last Tết, with my parents, three days", "fed the cows, picked vegetables, walked up a hill", "quieter, greener, fresher air, cheaper food", "but: slower internet, not many shops"],
+    notes: ["uncle's farm, Bakewell, about three hours from London", "last Christmas, with my parents, three days", "fed the cows, picked vegetables, walked up a hill", "quieter, greener, fresher air, cheaper food", "but: slower internet, not many shops"],
     model: {
       band: "around Band 4",
       text:
-        "I want to talk about my uncle's farm in Ba Vì. It is about sixty kilometres from Hà Nội.\n\nI went there last Tết with my parents, and we stayed for three days. Every morning, I helped my uncle to feed the cows, and we picked vegetables for lunch. One afternoon, we walked up a small hill. The view was beautiful.\n\nBa Vì is very different from the city. It is quieter and greener, and the air is fresher. The food is cheaper, too. But the internet is slower, and there aren't many shops.\n\nI think the city is more exciting, but the countryside is better for a holiday.",
+        "I want to talk about my uncle's farm in Bakewell. It is about three hours from London by car.\n\nI went there last Christmas with my parents, and we stayed for three days. Every morning, I helped my uncle to feed the cows, and we picked vegetables for lunch. One afternoon, we walked up a small hill. The view was beautiful.\n\nBakewell is very different from the city. It is quieter and greener, and the air is fresher. The food is cheaper, too. But the internet is slower, and there aren't many shops.\n\nI think the city is more exciting, but the countryside is better for a holiday.",
     },
     part3: [
       "Why do many young people move from the countryside to the city?",
@@ -341,14 +341,14 @@ export const A2_04: CourseUnit = {
           { role: "Close", idea: "How you feel", develop: ["I love my hometown, but …"] },
         ],
         model:
-          "I live in Bắc Ninh, a small city near Hà Nội.\n\nBắc Ninh is smaller and quieter than Hà Nội, and the traffic is better. My school is only five minutes from my house, so I can walk there. Food is cheaper here, too, and the streets are cleaner.\n\nBut there aren't many places for young people. Hà Nội has a lot of cinemas and bookshops, so it is more exciting at the weekend.\n\nI love my hometown, but I want to study in Hà Nội one day.",
+          "I live in Coventry, a small city near London.\n\nCoventry is smaller and quieter than London, and the traffic is better. My school is only five minutes from my house, so I can walk there. Food is cheaper here, too, and the streets are cleaner.\n\nBut there aren't many places for young people. London has a lot of cinemas and bookshops, so it is more exciting at the weekend.\n\nI love my hometown, but I want to study in London one day.",
       },
     ],
   },
 
   study: {
     grammar: [
-      ["short adjective + -er + than", "the internet is slower than in Hà Nội", "one-syllable adjectives"],
+      ["short adjective + -er + than", "the internet is slower than in London", "one-syllable adjectives"],
       ["y → -ier", "my village is friendlier", "busy → busier, noisy → noisier"],
       ["more + long adjective + than", "The city is more exciting than the countryside", "adjectives with two or more syllables"],
       ["irregular comparative", "Kevin thinks the countryside is better.", "good → better, bad → worse"],
@@ -374,7 +374,7 @@ export const A2_04: CourseUnit = {
         "The bus is always full in the [[rush]] hour.",
         "My village is (quiet) [[quieter]] than the city.",
         "There are too many people here. It's very [[crowded]].",
-        "A flat in the city centre is (expensive) [[more expensive]] than a flat in Gia Lâm.",
+        "A flat in the city centre is (expensive) [[more expensive]] than a flat in Greenwich.",
         "Is the air in the countryside fresher [[than]] in the city?",
         "My grandparents live in a small [[village]] near the mountains.",
       ],

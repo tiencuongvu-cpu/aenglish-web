@@ -13,11 +13,11 @@ export const B1_R1: CourseCheck = {
   reading: {
     title: "From the bank to the kitchen",
     paras: [
-      "When Laura Turner was a child in Nam Định, her grandmother used to get up at four o'clock every morning to make bánh cuốn for the family. Laura would sit on a small stool and watch every move. \"I didn't know it then,\" she says, \"but I was learning my future job.\"",
-      "Laura has lived in Hà Nội since 2010. For eight years she worked in a bank, but in 2018 she decided to change careers. She took a cooking course, and a year later she started posting short videos of traditional recipes on social media.",
+      "When Laura Turner was a child in Leicester, her grandmother used to get up at four o'clock every morning to make fresh bread for the family. Laura would sit on a small stool and watch every move. \"I didn't know it then,\" she says, \"but I was learning my future job.\"",
+      "Laura has lived in London since 2010. For eight years she worked in a bank, but in 2018 she decided to change careers. She took a cooking course, and a year later she started posting short videos of traditional recipes on social media.",
       "Today, more than 200,000 people follow her channel. \"I'm still surprised,\" she admits. \"Most of my followers are young people who live far from home. They miss their family's food, and they want to learn to cook it themselves.\"",
       "Laura believes that cooking is good for both body and mind. \"People ought to eat less fast food,\" she says. \"But you don't need to spend hours in the kitchen. Even a simple soup is healthier than instant noodles.\"",
-      "What are her plans? Next month, she is opening a small cooking school in her neighbourhood. \"If the school is successful, I'll open another one in Đà Nẵng,\" she says. \"And if I had more time, I would write a cookbook too.\"",
+      "What are her plans? Next month, she is opening a small cooking school in her neighbourhood. \"If the school is successful, I'll open another one in Brighton,\" she says. \"And if I had more time, I would write a cookbook too.\"",
     ],
     tasks: [
       {
@@ -26,7 +26,7 @@ export const B1_R1: CourseCheck = {
         instruction: "Choose the best answer.",
         items: [
           { q: "What did Laura do as a child?", options: ["She sold food at the market.", "She watched her grandmother cook.", "She took cooking lessons."], answer: 1 },
-          { q: "Who are most of Laura's followers?", options: ["young people who live away from home", "older people in Nam Định", "professional cooks"], answer: 0 },
+          { q: "Who are most of Laura's followers?", options: ["young people who live away from home", "older people in Leicester", "professional cooks"], answer: 0 },
         ],
       },
       {
@@ -36,7 +36,7 @@ export const B1_R1: CourseCheck = {
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
           { q: "Laura worked in a bank before she became a cook.", answer: "TRUE" },
-          { q: "Laura's grandmother sold bánh cuốn at the market.", answer: "NOT GIVEN" },
+          { q: "Laura's grandmother sold bread at the market.", answer: "NOT GIVEN" },
           { q: "Laura thinks healthy food always takes a long time to cook.", answer: "FALSE" },
         ],
       },
@@ -62,8 +62,8 @@ export const B1_R1: CourseCheck = {
         { q: "I ___ what you mean, but I don't agree with you.", options: ["understand", "am understanding", "understood"], answer: 0 },
         { q: "This soup ___ delicious. What's in it?", options: ["is tasting", "tastes", "taste"], answer: 1 },
         { q: "At the moment, my brother ___ for his final exams.", options: ["studies", "study", "is studying"], answer: 2 },
-        { q: "When I was little, we ___ live in a village near Huế.", options: ["used to", "would", "use to"], answer: 0 },
-        { q: "Every Tết when I was a child, my grandfather ___ wrap bánh chưng with us.", options: ["will", "would", "is used to"], answer: 1 },
+        { q: "When I was little, we ___ live in a village near York.", options: ["used to", "would", "use to"], answer: 0 },
+        { q: "Every Christmas when I was a child, my grandfather ___ make mince pies with us.", options: ["will", "would", "is used to"], answer: 1 },
         { q: "Did you ___ eat vegetables when you were a child?", options: ["used to", "using to", "use to"], answer: 2 },
         { q: "I ___ in this flat since 2019.", options: ["live", "have lived", "lived"], answer: 1 },
         { q: "She ___ her first job in 2015.", options: ["started", "has started", "has been start"], answer: 0 },
@@ -108,7 +108,7 @@ export const B1_R1: CourseCheck = {
       items: [
         { q: "I didn't do well in the test, but I hope I'll ___ progress next term.", options: ["do", "make", "take"], answer: 1 },
         { q: "All students must ___ an exam at the end of the year.", options: ["take", "make", "pass on"], answer: 0 },
-        { q: "Bánh chưng is a ___ dish that many families make for Tết.", options: ["fast", "modern", "traditional"], answer: 2 },
+        { q: "Christmas pudding is a ___ dish that many families make for Christmas.", options: ["fast", "modern", "traditional"], answer: 2 },
         { q: "First, ___ the onions into small pieces.", options: ["boil", "chop", "fry"], answer: 1 },
         { q: "The old cinema was ___ down to make space for a shopping centre.", options: ["knocked", "taken", "run"], answer: 0 },
         { q: "I'm trying to ___ fit, so I go swimming three times a week.", options: ["make", "do", "get"], answer: 2 },
@@ -123,7 +123,7 @@ export const B1_R1: CourseCheck = {
       items: [
         { q: "I am knowing her for three years.", answer: "I have known her for three years." },
         { q: "When I was young, I would have long hair.", answer: "When I was young, I used to have long hair." },
-        { q: "We have visited Đà Lạt last summer.", answer: "We visited Đà Lạt last summer." },
+        { q: "We have visited Harrogate last summer.", answer: "We visited Harrogate last summer." },
         { q: "You ought drink more water.", answer: "You ought to drink more water." },
         { q: "If I will see him, I'll tell him the news.", answer: "If I see him, I'll tell him the news." },
         { q: "If I would have more free time, I would learn the piano.", answer: "If I had more free time, I would learn the piano." },
@@ -144,7 +144,7 @@ export const B1_R1: CourseCheck = {
       "Your English friend Sam is coming to stay in your city for a few months. Write an email to Sam. In your email, tell Sam how the city has changed since their last visit, give some advice about staying healthy there, and say what you are going to do together on the first weekend.",
     target: "120–150 words",
     model:
-      "Hi Sam,\n\nGreat news that you're coming to Hà Nội in September! You haven't been here since 2019, so you'll notice a lot of changes. The city has opened two metro lines, and there are more parks by the river than before.\n\nYou asked for some advice. First, you should buy a good mask, because the air can be bad in winter. You also ought to try the street food, but you don't need to eat it every day!\n\nOn your first weekend, we're going to visit my grandparents in Bắc Ninh. They used to run a small restaurant, and my grandmother still makes the best phở I know. If you like it, she'll teach you the recipe.\n\nWrite back soon and tell me your flight time.\n\nBest wishes,\nMax",
+      "Hi Sam,\n\nGreat news that you're coming to London in September! You haven't been here since 2019, so you'll notice a lot of changes. The city has opened a new Tube line, and there are more parks by the river than before.\n\nYou asked for some advice. First, you should buy a good umbrella, because it rains a lot in autumn. You also ought to try the street food, but you don't need to eat it every day!\n\nOn your first weekend, we're going to visit my grandparents in Coventry. They used to run a small restaurant, and my grandmother still makes the best fish pie I know. If you like it, she'll teach you the recipe.\n\nWrite back soon and tell me your flight time.\n\nBest wishes,\nMax",
   },
 
   vnTip:

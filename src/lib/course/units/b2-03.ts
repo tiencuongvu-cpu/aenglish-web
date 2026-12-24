@@ -22,7 +22,7 @@ export const B2_03: CourseUnit = {
     intro: "Work with a partner. Think about health in your family and in your community.",
     questions: [
       "What simple things do people in your family do to stay healthy?",
-      "How has healthcare in Vietnam changed since your grandparents were young?",
+      "How has healthcare in your country changed since your grandparents were young?",
       "Which is more important for a country: more hospitals or healthier habits?",
     ],
   },
@@ -34,7 +34,7 @@ export const B2_03: CourseUnit = {
       "When people think about progress in medicine, they usually picture high-tech hospitals, complex surgery or newly discovered drugs. These are important, of course. However, it is widely agreed among public health experts that many of the largest improvements in human health have been achieved by far simpler means. Clean water, soap, vaccines and clear information are cheap compared with hospital care, yet together they are thought to have saved more lives than almost any other medical development.",
       "Take handwashing. Today it is taught to children in nursery school, but its importance was not understood until the nineteenth century. In the 1840s, a doctor working in a large European hospital noticed that far more mothers were dying after childbirth on wards where doctors also came straight from other work in the hospital, including the examination of patients who had died. When the doctors were made to wash their hands in a cleaning solution, the death rate fell dramatically. Surprisingly, his ideas were rejected by many colleagues at the time, and it was several decades before they were widely accepted.",
       "Clean water has had an even greater effect. Diseases such as cholera are spread through water that has been polluted by human waste. In many cities in the nineteenth century, drinking water was taken directly from rivers, and outbreaks were common. Once proper sewage systems had been built and water began to be filtered, these diseases almost disappeared from those cities. In many parts of the world, this work is still being done today: it is estimated that hundreds of millions of people still have no safe drinking water close to their homes.",
-      "Vaccination is perhaps the best-known example of prevention. Smallpox, a disease that had killed millions of people over many centuries, was declared eradicated in 1980 after a long global campaign. Since then, several other diseases have been greatly reduced in the same way. In Vietnam, for example, millions of children have been vaccinated through national programmes since the 1980s, and some illnesses that were once common in villages are now rarely seen. It is often said that a vaccine protects not only the person who receives it but also the people around them, because the disease has fewer chances to spread.",
+      "Vaccination is perhaps the best-known example of prevention. Smallpox, a disease that had killed millions of people over many centuries, was declared eradicated in 1980 after a long global campaign. Since then, several other diseases have been greatly reduced in the same way. In Britain, for example, millions of children have been vaccinated through the NHS since the 1940s, and some illnesses that were once common in schools are now rarely seen. It is often said that a vaccine protects not only the person who receives it but also the people around them, because the disease has fewer chances to spread.",
       "Simple treatments can also make a huge difference. For decades, diarrhoea was one of the main causes of death among young children around the world. Then, in the 1960s and 1970s, a treatment called oral rehydration solution was developed. It is made from clean water, salt and sugar in exact amounts, and it can be given at home by parents. The solution is believed to have saved tens of millions of lives, and it costs very little to produce.",
       "None of these measures works without public trust, however. A new clinic will not be used if people do not believe it can help them, and advice about handwashing will be ignored if it is not explained clearly. For this reason, community health workers are now seen as one of the most valuable parts of any health system. They are usually chosen from the local community, they speak the local language, and they are trusted in a way that a visiting doctor may not be. In many countries, it is these workers who are being asked to explain new health campaigns to families.",
       "Looking ahead, experts warn that new challenges will have to be faced. Diseases can now be carried around the world within hours by air travel, and some medicines are becoming less effective because they have been overused. Yet the lesson of the past two centuries is encouraging. Many of the greatest gains in health were made not in the laboratory but in kitchens, classrooms and village meetings, and the same may well be true in the future.",
@@ -214,7 +214,7 @@ export const B2_03: CourseUnit = {
         instruction: "Each sentence has one mistake. Write the correct sentence.",
         items: [
           { q: "This medicine must keep in a cool place.", answer: "This medicine must be kept in a cool place." },
-          { q: "Many new hospitals have built in Hà Nội since 2010.", answer: "Many new hospitals have been built in Hà Nội since 2010." },
+          { q: "Many new hospitals have built in London since 2010.", answer: "Many new hospitals have been built in London since 2010." },
           { q: "It is believed that regular exercise improving sleep.", answer: "It is believed that regular exercise improves sleep." },
         ],
       },
@@ -223,10 +223,10 @@ export const B2_03: CourseUnit = {
 
   listening: {
     title: "Healthy Family Day: a talk at the health station",
-    context: "You will hear a community health officer talking to local residents at a ward health station in Hà Nội about a free health event.",
+    context: "You will hear a community health officer talking to local residents at a ward health station in London about a free health event.",
     speakers: {
-      "Dr Thornton": "female, Vietnamese, community health officer, clear and friendly",
-      Resident: "male, Vietnamese, older resident, polite",
+      "Dr Thornton": "female, community health officer, clear and friendly",
+      Resident: "male, older resident, polite",
     },
     script: [
       ["Dr Thornton", "Good morning, everyone, and thank you for coming. My name's Dr Thornton, and I'm the community health officer here at the ward health station. I'd like to tell you about our Healthy Family Day, which will be held next month. It's completely free, and everyone in the ward is welcome."],

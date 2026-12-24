@@ -59,7 +59,7 @@ export const COURSE_FRAMEWORK: LevelPlan[] = [
       { no: 9, title: "Shopping", theme: "Clothes and money", grammar: "How much / How many; I'd like…", vocab: "clothes, prices, shop language", skills: "buy something in a shop", pron: "rising intonation in questions" },
       { no: 10, title: "Weather and seasons", theme: "Weather", grammar: "present continuous (now)", vocab: "weather, months, seasons", skills: "a weather report; a holiday postcard", pron: "-ing /ɪŋ/" },
       { no: 11, title: "Last weekend", theme: "The past", grammar: "past simple: was / were, regular verbs", vocab: "weekend activities, past time phrases", skills: "a diary page; tell your weekend", pron: "-ed endings /t/, /d/, /ɪd/" },
-      { no: 12, title: "Celebrations", theme: "Festivals and plans", grammar: "be going to (plans); would like to", vocab: "Tết and festivals, dates and ordinal numbers", skills: "an invitation; plan a party", pron: "ordinal numbers and /θ/" },
+      { no: 12, title: "Celebrations", theme: "Festivals and plans", grammar: "be going to (plans); would like to", vocab: "Christmas and festivals, dates and ordinal numbers", skills: "an invitation; plan a party", pron: "ordinal numbers and /θ/" },
     ],
   },
   {

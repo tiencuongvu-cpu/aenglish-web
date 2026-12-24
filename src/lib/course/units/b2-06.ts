@@ -32,11 +32,11 @@ export const B2_06: CourseUnit = {
     lead: "We tend to imagine great inventions coming from huge laboratories. A growing body of research suggests that many of the most useful ideas start somewhere much more ordinary.",
     paras: [
       "Ask people to picture an inventor, and most will describe a lone genius in a white coat, working late in a laboratory full of expensive equipment. The picture is not entirely wrong: many important breakthroughs, from new medicines to faster computer chips, do depend on large research budgets. But a great deal of everyday innovation looks very different. It happens in garages, workshops and farmyards, and it is often driven not by curiosity but by a practical problem that someone is tired of living with.",
-      "Adam Turner, who grew up on a rice farm in Quảng Nam, is a good example. Every autumn, his parents dried their harvest on the road outside their house, a common practice in central Vietnam. When it rained unexpectedly, which happened several times each season, part of the crop was spoiled. After studying mechanical engineering in Đà Nẵng, Adam returned home determined to find a cheaper alternative to the electric dryers sold in town, which most farmers could not afford.",
-      "His solution, which he finished in 2021, is a solar dryer built from a steel frame, sheets of clear plastic and a small fan powered by a solar panel. Rice spread on trays inside the dryer stays dry even in a sudden shower, and air heated by the sun removes the moisture in about two days. The dryer costs roughly a tenth of an electric model, and because it uses no fuel, it is almost free to run. Getting there was not easy. Adam built more than thirty prototypes, most of which failed in some way. \"One melted, one blew away in a storm, and one was so heavy that nobody could move it,\" he says, laughing.",
+      "Adam Turner, who grew up on a herb farm in Lincolnshire, is a good example. Every summer, his parents dried their harvest on wooden racks in the yard outside their house, a common practice among small growers in the county. When it rained unexpectedly, which happened several times each season, part of the crop was spoiled. After studying mechanical engineering in Brighton, Adam returned home determined to find a cheaper alternative to the electric dryers sold in town, which most small growers could not afford.",
+      "His solution, which he finished in 2021, is a solar dryer built from a steel frame, sheets of clear plastic and a small fan powered by a solar panel. Herbs spread on trays inside the dryer stays dry even in a sudden shower, and air heated by the sun removes the moisture in about two days. The dryer costs roughly a tenth of an electric model, and because it uses no fuel, it is almost free to run. Getting there was not easy. Adam built more than thirty prototypes, most of which failed in some way. \"One melted, one blew away in a storm, and one was so heavy that nobody could move it,\" he says, laughing.",
       "Stories like Adam's interest Professor Ruth Adeyemi, whose team at a university in the north of England has spent six years studying where useful inventions come from. After analysing more than four hundred patents and products, the researchers found that a surprising number came from people working outside their own field. A nurse designed a better hospital bed; a farmer improved a water pump; a teacher invented a cheap tool for testing children's eyesight. \"People trained in one area often accept that things are done in a certain way,\" Professor Adeyemi explains. \"Outsiders ask questions that experts stopped asking years ago.\"",
       "Her research also highlights the importance of listening to users. Inventions designed without input from the people who will actually use them often end up unused, however clever they are. In the team's sample, products that had been tested with real users before they went on sale were almost twice as likely to still be in use five years later. Adam learned this lesson early. His first design had a heavy glass lid that opened upwards, which seemed logical to him. Farmers, most of whom were working alone, found it too heavy to lift, so he replaced it with light sliding panels. \"The farmers taught me more than my lecturers did,\" he admits.",
-      "Even good ideas, however, can fail to spread. Small inventors rarely have the money to manufacture in large numbers, and banks are often unwilling to lend to someone with no business experience. Adam was lucky: a regional innovation competition, held every year in Đà Nẵng, gave him a prize of 200 million đồng, which paid for his first fifty dryers. Today, more than six hundred are in use across four provinces, and a farmers' cooperative in Quảng Ngãi has started building them under licence.",
+      "Even good ideas, however, can fail to spread. Small inventors rarely have the money to manufacture in large numbers, and banks are often unwilling to lend to someone with no business experience. Adam was lucky: a regional innovation competition, held every year in Brighton, gave him a prize of £20,000, which paid for his first fifty dryers. Today, more than six hundred are in use across four counties, and a farmers' cooperative in Devon has started building them under licence.",
       "Asked what advice he would give to young inventors, Adam does not mention technology at all. \"Find a problem that makes people angry,\" he says. \"Then spend more time with those people than with your machine.\" It is advice that Professor Adeyemi, who has never met him, would almost certainly agree with.",
     ],
     words: 0,
@@ -135,13 +135,13 @@ export const B2_06: CourseUnit = {
 
   grammar: {
     title: "Non-defining and reduced relative clauses",
-    notice: "Look at paragraphs B and C. Find a clause between commas that gives extra information about a person, and one that gives extra information about a thing. Then find two phrases where who or which + be has been left out: Rice spread on trays inside the dryer … / air heated by the sun …",
+    notice: "Look at paragraphs B and C. Find a clause between commas that gives extra information about a person, and one that gives extra information about a thing. Then find two phrases where who or which + be has been left out: Herbs spread on trays inside the dryer … / air heated by the sun …",
     rules: [
-      ["Non-defining clause: , who / which … ,", "Adam Turner, who grew up on a rice farm in Quảng Nam, is a good example.", "Adds extra information about a person or thing we already know. Put commas around it. Never use that."],
+      ["Non-defining clause: , who / which … ,", "Adam Turner, who grew up on a herb farm in Lincolnshire, is a good example.", "Adds extra information about a person or thing we already know. Put commas around it. Never use that."],
       ["whose / most of which / most of whom", "Farmers, most of whom were working alone, found it too heavy to lift", "whose = belonging to. A quantity + of which (things) / of whom (people) talks about part of a group."],
       [", which … about a whole idea", "His first design had a heavy glass lid that opened upwards, which seemed logical to him.", "which can refer to the whole idea before it, not just one noun."],
       ["Reduced clause with -ing (active)", "a surprising number came from people working outside their own field", "people working = people who work / were working. Leave out who + be and keep the -ing form."],
-      ["Reduced clause with a past participle (passive)", "a regional innovation competition, held every year in Đà Nẵng, gave him a prize", "held = which is held. Leave out which + be and keep the past participle."],
+      ["Reduced clause with a past participle (passive)", "a regional innovation competition, held every year in Brighton, gave him a prize", "held = which is held. Leave out which + be and keep the past participle."],
     ],
     signals: {
       head: ["Defining (no commas)", "Non-defining (commas)"],
@@ -178,7 +178,7 @@ export const B2_06: CourseUnit = {
         items: [
           { q: "Professor Adeyemi works in the north of England. She studies how inventions happen.", answer: "Professor Adeyemi, who works in the north of England, studies how inventions happen." },
           { q: "The solar dryer costs very little to run. It was finished in 2021.", answer: "The solar dryer, which was finished in 2021, costs very little to run." },
-          { q: "Adam's parents grew rice in Quảng Nam. Their crop was often spoiled by rain.", answer: "Adam's parents, whose crop was often spoiled by rain, grew rice in Quảng Nam." },
+          { q: "Adam's parents grew herbs in Lincolnshire. Their crop was often spoiled by rain.", answer: "Adam's parents, whose crop was often spoiled by rain, grew rice in Lincolnshire." },
           { q: "The team built thirty prototypes. Most of them failed.", answer: "The team built thirty prototypes, most of which failed." },
         ],
       },
@@ -199,7 +199,7 @@ export const B2_06: CourseUnit = {
         title: "D. Find and correct the mistake",
         instruction: "Each sentence has one mistake. Write the correct sentence.",
         items: [
-          { q: "Đà Nẵng, that hosts the competition, is in central Vietnam.", answer: "Đà Nẵng, which hosts the competition, is in central Vietnam." },
+          { q: "Brighton, that hosts the competition, is on the south coast.", answer: "Brighton, which hosts the competition, is on the south coast." },
           { q: "The farmers who most of them work alone wanted a lighter lid.", answer: "The farmers, most of whom work alone, wanted a lighter lid." },
           { q: "Products designing without user input often fail.", answer: "Products designed without user input often fail." },
         ],
@@ -218,7 +218,7 @@ export const B2_06: CourseUnit = {
       ["Lecturer", "So, first of all, why does it matter? Ordinary plastic, which is made from oil, can stay in the environment for hundreds of years. Cassava bioplastic, by contrast, can break down in soil within about six months, under the right conditions. That's the main attraction."],
       ["Lecturer", "Now, how is it made? The process begins at the farm, where the roots are harvested and taken to a processing plant within forty-eight hours, because cassava starts to go bad very quickly. At the plant, the roots are washed and peeled, and then they're crushed into a wet pulp. The pulp is mixed with water and passed through a fine screen, which separates the starch from the fibre. The starch, which looks a bit like milk at this stage, is left to settle, then dried and turned into a white powder."],
       ["Lecturer", "The next stage is where the chemistry happens. The powder is heated together with water and a substance called glycerol, which makes the final material flexible rather than brittle. Without glycerol, you'd get something that breaks like glass. The mixture is then pressed into thin sheets or shaped in moulds, depending on the final product."],
-      ["Lecturer", "So what's it actually used for? At the moment, the most common products are shopping bags and food packaging, especially the trays used in supermarkets. Some companies are also experimenting with disposable cutlery. One factory I visited in Tây Ninh produces around eight tonnes of bags a day, most of which are exported."],
+      ["Lecturer", "So what's it actually used for? At the moment, the most common products are shopping bags and food packaging, especially the trays used in supermarkets. Some companies are also experimenting with disposable cutlery. One factory I visited in Kent produces around eight tonnes of bags a day, most of which are exported."],
       ["Lecturer", "There are, of course, some problems. The first is cost: cassava bioplastic is still about three times more expensive than ordinary plastic. The second is strength. Bags made from cassava can tear more easily, particularly when they get wet. And the third issue, which is often ignored, is land. If demand grew very fast, farmers might start growing cassava for plastic instead of food, and that could push food prices up."],
       ["Lecturer", "Researchers working on these problems are trying several approaches. One team is adding fibres from banana plants, which are normally thrown away after the fruit is picked, to make the material stronger. Others are looking at using cassava peel, which is a waste product, rather than the root itself. So, to sum up, it isn't a perfect solution, but it's a promising one. For next week, I'd like you to read the article on the course website, which compares four different bioplastics."],
     ],
@@ -243,7 +243,7 @@ export const B2_06: CourseUnit = {
           "A fine screen separates the starch from the [[fibre]].",
           "Glycerol makes the material flexible rather than [[brittle]].",
           "Products include shopping bags, food packaging and disposable [[cutlery]].",
-          "The factory in Tây Ninh produces about [[eight|8]] tonnes of bags a day.",
+          "The factory in Kent produces about [[eight|8]] tonnes of bags a day.",
           "To make the material stronger, fibres from [[banana]] plants can be added.",
         ],
       },
@@ -255,7 +255,7 @@ export const B2_06: CourseUnit = {
     explain: [
       "When you read a non-defining clause aloud, make a short pause at each comma. Say the extra information a little lower and a little faster, then go back to your normal voice: Adam | who grew up on a farm | is a good example.",
       "A defining clause has no pause, because it is part of the main idea: The farmers who work alone wanted a lighter lid. (only those farmers)",
-      "The pause can change the meaning. My sister, who lives in Huế, is a doctor (I have one sister). My sister who lives in Huế is a doctor (I have more than one sister).",
+      "The pause can change the meaning. My sister, who lives in York, is a doctor (I have one sister). My sister who lives in York is a doctor (I have more than one sister).",
     ],
     drill: [
       "Cassava | which is grown across Asia | is rich in starch.",
@@ -273,8 +273,8 @@ export const B2_06: CourseUnit = {
         items: [
           { q: "The students, who had finished the test, went home.", options: ["All the students went home.", "Only some of the students went home."], answer: 0 },
           { q: "The students who had finished the test went home.", options: ["All the students went home.", "Only some of the students went home."], answer: 1 },
-          { q: "My brother who works in Đà Nẵng is an engineer.", options: ["I have one brother.", "I have more than one brother."], answer: 1 },
-          { q: "My brother, who works in Đà Nẵng, is an engineer.", options: ["I have one brother.", "I have more than one brother."], answer: 0 },
+          { q: "My brother who works in Brighton is an engineer.", options: ["I have one brother.", "I have more than one brother."], answer: 1 },
+          { q: "My brother, who works in Brighton, is an engineer.", options: ["I have one brother.", "I have more than one brother."], answer: 0 },
           { q: "The dryers, which use solar power, are cheap to run.", options: ["All the dryers use solar power.", "Only some of the dryers use solar power."], answer: 0 },
           { q: "The dryers which use solar power are cheap to run.", options: ["All the dryers use solar power.", "Only some of the dryers use solar power."], answer: 1 },
         ],
@@ -368,10 +368,10 @@ export const B2_06: CourseUnit = {
 
   study: {
     grammar: [
-      ["non-defining clause about a person (commas, who)", "Adam Turner, who grew up on a rice farm in Quảng Nam, is a good example.", "extra information about someone we already know; never that"],
+      ["non-defining clause about a person (commas, who)", "Adam Turner, who grew up on a herb farm in Lincolnshire, is a good example.", "extra information about someone we already know; never that"],
       ["quantity + of which / of whom", "Adam built more than thirty prototypes, most of which failed in some way.", "most / some / all / none + of which (things) or of whom (people)"],
       ["reduced clause with -ing", "a surprising number came from people working outside their own field", "people working = people who work"],
-      ["reduced clause with a past participle", "a regional innovation competition, held every year in Đà Nẵng, gave him a prize of 200 million đồng", "held = which is held"],
+      ["reduced clause with a past participle", "a regional innovation competition, held every year in Brighton, gave him a prize of £20,000", "held = which is held"],
     ],
     vocab: [
       ["breakthrough", "an important new discovery"],
@@ -397,7 +397,7 @@ export const B2_06: CourseUnit = {
       items: [
         "Professor Adeyemi, [[whose]] team studied four hundred patents, works in England.",
         "The team built thirty prototypes, most of [[which]] failed.",
-        "Air [[heated]] by the sun removes the moisture from the rice.",
+        "Air [[heated]] by the sun removes the moisture from the herbs.",
         "Small inventors often cannot [[afford]] to manufacture in large numbers.",
         "Electric dryers are expensive, so Adam looked for a cheaper [[alternative]].",
         "People [[working]] outside their own field often have fresh ideas.",

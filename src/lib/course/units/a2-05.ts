@@ -21,7 +21,7 @@ export const A2_05: CourseUnit = {
   warmup: {
     intro: "Work with a partner. Think about the last long journey you made.",
     questions: [
-      "How did you travel: by bus, train, plane or motorbike?",
+      "How did you travel: by bus, train, plane or car?",
       "What was the longest journey of your life?",
       "Did anything go wrong on a journey? What happened?",
     ],
@@ -29,13 +29,13 @@ export const A2_05: CourseUnit = {
 
   reading: {
     title: "A journey I will never forget",
-    lead: "Hannah Smith is a student in Hà Nội. She wrote this story about a journey home for her school's English blog.",
+    lead: "Hannah Smith is a student in London. She wrote this story about a journey home for her school's English blog.",
     paras: [
-      "Last January, I went to see my grandparents in Huế. I bought a ticket for the sleeper train, and I set off from Hà Nội Station on a cold Friday evening. It was raining, and the platform was very crowded because a lot of people were going home for Tết.",
-      "The train was delayed by two hours. While I was waiting, I met an old man from Quảng Bình. He was carrying a big bag of oranges for his grandchildren, so I helped him with his luggage. We talked about our families until the train finally arrived at nine o'clock.",
+      "Last December, I went to see my grandparents in Inverness. I bought a ticket for the sleeper train, and I set off from Euston Station on a cold Friday evening. It was raining, and the platform was very crowded because a lot of people were going home for Christmas.",
+      "The train was delayed by two hours. While I was waiting, I met an old man from Shropshire. He was carrying a big bag of oranges for his grandchildren, so I helped him with his luggage. We talked about our families until the train finally arrived at nine o'clock.",
       "Early the next morning, something strange happened. I was brushing my teeth when the train suddenly stopped. After a storm in the night, a big tree was lying across the railway line. The passengers waited for three hours while workers cut the tree. Some people were getting angry, but my new friend gave everyone oranges. Soon everybody was laughing and sharing food.",
-      "We arrived in Huế at four in the afternoon, seven hours late. My uncle was riding to the station to meet me when his motorbike got a flat tyre. So I took a taxi, but there was a terrible traffic jam near the river, and I almost missed dinner.",
-      "When I finally walked into the house, my grandmother was cooking my favourite noodle soup, and the whole family was waiting for me. It was a long, tiring journey, but I will never forget it. And every Tết, the old man and I still send each other messages.",
+      "We arrived in Inverness at four in the afternoon, seven hours late. My uncle was driving to the station to meet me when his car got a flat tyre. So I took a taxi, but there was a terrible traffic jam near the river, and I almost missed dinner.",
+      "When I finally walked into the house, my grandmother was cooking my favourite noodle soup, and the whole family was waiting for me. It was a long, tiring journey, but I will never forget it. And every Christmas, the old man and I still send each other messages.",
     ],
     words: 0,
     tasks: [
@@ -44,10 +44,10 @@ export const A2_05: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Why was the platform crowded?", options: ["There was only one train that day.", "A lot of people were going home for Tết.", "The train to Huế was cancelled."], answer: 1 },
+          { q: "Why was the platform crowded?", options: ["There was only one train that day.", "A lot of people were going home for Christmas.", "The train to Inverness was cancelled."], answer: 1 },
           { q: "How did Hannah help the old man?", options: ["She helped him with his luggage.", "She gave him some oranges.", "She bought him a ticket."], answer: 0 },
           { q: "Why did the train stop in the morning?", options: ["There was a problem with the engine.", "Some workers were getting on the train.", "A tree was lying across the railway line."], answer: 2 },
-          { q: "Who was waiting for Hannah at the house?", options: ["only her grandmother", "her whole family", "the old man from Quảng Bình"], answer: 1 },
+          { q: "Who was waiting for Hannah at the house?", options: ["only her grandmother", "her whole family", "the old man from Shropshire"], answer: 1 },
         ],
       },
       {
@@ -55,11 +55,11 @@ export const A2_05: CourseUnit = {
         title: "True or false?",
         instruction: "Read the story again. Are the sentences TRUE or FALSE?",
         items: [
-          { q: "Hannah travelled to Huế on a sleeper train.", answer: "TRUE" },
-          { q: "The train left Hà Nội on time.", answer: "FALSE" },
+          { q: "Hannah travelled to Inverness on a sleeper train.", answer: "TRUE" },
+          { q: "The train left London on time.", answer: "FALSE" },
           { q: "Hannah met the old man after she got on the train.", answer: "FALSE" },
           { q: "The passengers waited for three hours while workers cut the tree.", answer: "TRUE" },
-          { q: "Hannah's uncle met her at the station in Huế.", answer: "FALSE" },
+          { q: "Hannah's uncle met her at the station in Inverness.", answer: "FALSE" },
         ],
       },
       {
@@ -70,8 +70,8 @@ export const A2_05: CourseUnit = {
           "The train finally arrived at [[nine o'clock]].",
           "The old man was carrying a big bag of [[oranges]].",
           "The train stopped while Hannah was brushing her [[teeth]].",
-          "Hannah arrived in Huế [[seven hours]] late.",
-          "On the way to the station, the uncle's motorbike got a [[flat tyre]].",
+          "Hannah arrived in Inverness [[seven hours]] late.",
+          "On the way to the station, the uncle's car got a [[flat tyre]].",
         ],
       },
     ],
@@ -79,15 +79,15 @@ export const A2_05: CourseUnit = {
 
   vocab: {
     items: [
-      ["journey", "noun", "travelling from one place to another, often a long way", "The journey from Hà Nội to Sa Pa takes about six hours by bus."],
+      ["journey", "noun", "travelling from one place to another, often a long way", "The journey from London to Snowdonia takes about six hours by bus."],
       ["set off", "phrasal verb", "start a journey", "We set off early to miss the morning traffic."],
-      ["platform", "noun", "the place in a station where you get on and off a train", "The train to Hải Phòng leaves from platform 2."],
+      ["platform", "noun", "the place in a station where you get on and off a train", "The train to Liverpool leaves from platform 2."],
       ["delayed", "adjective", "later than planned", "Our flight was delayed because of the bad weather."],
       ["crowded", "adjective", "full of people", "The bus is always crowded at five o'clock."],
       ["luggage", "noun (uncountable)", "the bags and suitcases you take on a journey", "How much luggage can I take on the plane?"],
       ["passenger", "noun", "a person who travels in a bus, train, plane or boat but does not drive it", "The bus driver said hello to every passenger."],
       ["miss", "verb", "be too late for something, like a bus or a meal", "Hurry up, or we'll miss the bus!"],
-      ["traffic jam", "noun", "a long line of cars and motorbikes that cannot move", "I was late for school because of a traffic jam."],
+      ["traffic jam", "noun", "a long line of cars and buses that cannot move", "I was late for school because of a traffic jam."],
       ["flat tyre", "noun", "a tyre with no air in it", "I can't ride my bike today. It's got a flat tyre."],
     ],
     vn: "\"luggage\" là danh từ không đếm được: nói \"a lot of luggage\" hoặc \"two bags\", không nói \"two luggages\". \"miss the bus\" nghĩa là \"lỡ xe buýt\", không phải \"nhớ xe buýt\".",
@@ -97,8 +97,8 @@ export const A2_05: CourseUnit = {
         title: "Use the new words",
         instruction: "Complete each sentence with a word or phrase from the list above. Change the form if you need to.",
         items: [
-          "We [[set off]] at six o'clock and arrived in Ninh Bình at nine.",
-          "Please wait on [[platform]] 3 for the train to Lào Cai.",
+          "We [[set off]] at six o'clock and arrived in Malham at nine.",
+          "Please wait on [[platform]] 3 for the train to Inverness.",
           "The train was so [[crowded]] that I had to stand for two hours.",
           "I'm sorry I'm late. I [[missed]] the first bus.",
           "How many [[passengers]] can this boat carry?",
@@ -110,12 +110,12 @@ export const A2_05: CourseUnit = {
 
   grammar: {
     title: "Past continuous and past simple",
-    notice: "Find these sentences in the story. Which verbs are was / were + -ing? Which verbs are short, finished actions? It was raining. / While I was waiting, I met an old man from Quảng Bình. / I was brushing my teeth when the train suddenly stopped.",
+    notice: "Find these sentences in the story. Which verbs are was / were + -ing? Which verbs are short, finished actions? It was raining. / While I was waiting, I met an old man from Shropshire. / I was brushing my teeth when the train suddenly stopped.",
     rules: [
       ["Past continuous: was / were + -ing", "It was raining, and the platform was very crowded.", "An action in progress at a time in the past. It often sets the scene at the start of a story."],
       ["Past simple", "I bought a ticket for the sleeper train.", "A short, finished action. We use it for the main events of a story: first this happened, then that happened."],
       ["Past continuous + when + past simple", "I was brushing my teeth when the train suddenly stopped.", "A longer action (was brushing) is stopped by a short action (stopped)."],
-      ["While + past continuous, past simple", "While I was waiting, I met an old man from Quảng Bình.", "Put while before the longer action. The short action is in the past simple."],
+      ["While + past continuous, past simple", "While I was waiting, I met an old man from Shropshire.", "Put while before the longer action. The short action is in the past simple."],
       ["Negatives and questions", "It wasn't raining. / Were you sleeping? Yes, I was.", "Use wasn't / weren't. In questions, put was / were before the subject."],
     ],
     signals: {
@@ -152,7 +152,7 @@ export const A2_05: CourseUnit = {
         items: [
           "I (sleep) [[was sleeping]] when the plane landed.",
           "When we (arrive) [[arrived]] at the station, the train was waiting.",
-          "My parents (drive) [[were driving]] to Hạ Long when the car broke down.",
+          "My parents (drive) [[were driving]] to Cardigan when the car broke down.",
           "While Nick was cycling to school, he (see) [[saw]] his teacher at the bus stop.",
           "It (not / rain) [[wasn't raining|was not raining]] when we left the house.",
         ],
@@ -175,7 +175,7 @@ export const A2_05: CourseUnit = {
         items: [
           { q: "I was wait for a taxi when it started to rain.", answer: "I was waiting for a taxi when it started to rain." },
           { q: "While I was walking home, I was finding a wallet.", answer: "While I was walking home, I found a wallet." },
-          { q: "They was travelling to Đà Nẵng when the storm started.", answer: "They were travelling to Đà Nẵng when the storm started." },
+          { q: "They was travelling to Brighton when the storm started.", answer: "They were travelling to Brighton when the storm started." },
         ],
       },
     ],
@@ -183,16 +183,16 @@ export const A2_05: CourseUnit = {
 
   listening: {
     title: "A night on the bus",
-    context: "You will hear two friends talking. Joe tells Sophie about his bus journey from Hồ Chí Minh City to Đà Lạt.",
+    context: "You will hear two friends talking. Joe tells Sophie about his bus journey from Glasgow to Harrogate.",
     speakers: {
       Sophie: "female, British, young adult, friendly",
-      "Joe": "male, Vietnamese, young adult, lively",
+      "Joe": "male, young adult, lively",
     },
     script: [
-      ["Sophie", "Hi, Joe! How was your trip to Đà Lạt?"],
-      ["Joe", "Well, Đà Lạt was great, but the journey was terrible!"],
+      ["Sophie", "Hi, Joe! How was your trip to Harrogate?"],
+      ["Joe", "Well, Harrogate was great, but the journey was terrible!"],
       ["Sophie", "Oh no. What happened?"],
-      ["Joe", "We took the night bus from Hồ Chí Minh City. It left at ten o'clock. Everybody was sleeping when the bus suddenly stopped on the mountain road."],
+      ["Joe", "We took the night bus from Glasgow. It left at ten o'clock. Everybody was sleeping when the bus suddenly stopped on the mountain road."],
       ["Sophie", "Why? Was there a problem with the engine?"],
       ["Joe", "No, it had a flat tyre. The driver changed it, but it took about an hour, and it was raining really hard."],
       ["Sophie", "Poor driver! Did you get any sleep?"],
@@ -204,7 +204,7 @@ export const A2_05: CourseUnit = {
       ["Sophie", "So how long was the journey in the end?"],
       ["Joe", "Nine hours. Usually it only takes seven."],
       ["Sophie", "Would you take the night bus again?"],
-      ["Joe", "Maybe. The ticket was cheap, only three hundred thousand đồng. But next time, I think I'll fly!"],
+      ["Joe", "Maybe. The ticket was cheap, only twenty pounds. But next time, I think I'll fly!"],
     ],
     tasks: [
       {
@@ -227,7 +227,7 @@ export const A2_05: CourseUnit = {
           "Time to change the tyre: about one [[hour]]",
           "Colour of the backpack: dark [[green]]",
           "Length of the journey: [[nine|9]] hours",
-          "Price of the ticket: [[300,000|three hundred thousand]] đồng",
+          "Price of the ticket: £[[20|twenty]]",
         ],
       },
     ],
@@ -260,7 +260,7 @@ export const A2_05: CourseUnit = {
           { q: "I was reading a book.", options: ["I was READING a BOOK.", "I WAS reading A book.", "I was reading A BOOK."], answer: 0 },
           { q: "Where were you going?", options: ["Where WERE you going?", "where were YOU going?", "WHERE were you GOING?"], answer: 2 },
           { q: "We missed the train.", options: ["WE missed THE train.", "We MISSED the TRAIN.", "we missed THE TRAIN."], answer: 1 },
-          { q: "It was snowing in Sa Pa.", options: ["It WAS snowing IN Sa Pa.", "IT was snowing in SA PA.", "It was SNOWING in SA PA."], answer: 2 },
+          { q: "It was snowing in Snowdonia.", options: ["It WAS snowing IN Snowdonia.", "IT was snowing in SA PA.", "It was SNOWING in SA PA."], answer: 2 },
           { q: "They were waiting at the station.", options: ["They were WAITING at the STATION.", "THEY WERE waiting at the station.", "They were waiting AT THE station."], answer: 0 },
         ],
       },
@@ -279,15 +279,15 @@ export const A2_05: CourseUnit = {
       points: ["where you were going", "how you travelled", "what happened on the way"],
       explain: "and say why you remember it.",
     },
-    notes: ["cousin's wedding in Hải Phòng, two years ago", "by coach with my mum: cheap, quite fast", "heavy rain, big traffic jam on the motorway", "phone battery died: talked to the girl next to me", "arrived late, missed the start; now good friends"],
+    notes: ["cousin's wedding in Liverpool, two years ago", "by coach with my mum: cheap, quite fast", "heavy rain, big traffic jam on the motorway", "phone battery died: talked to the girl next to me", "arrived late, missed the start; now good friends"],
     model: {
       band: "around Band 4",
       text:
-        "I want to talk about a journey to Hải Phòng two years ago. I was going to my cousin's wedding with my mum. We went by coach, because it is cheap and quite fast. Usually it takes about two hours. But on that day, it was raining very hard, and there was a big traffic jam on the motorway. While we were sitting in the traffic, my phone battery died, so I talked to the girl next to me. She was very friendly. We arrived late, and we missed the start of the wedding. I remember this journey because it was funny, and now the girl is my good friend.",
+        "I want to talk about a journey to Liverpool two years ago. I was going to my cousin's wedding with my mum. We went by coach, because it is cheap and quite fast. Usually it takes about two hours. But on that day, it was raining very hard, and there was a big traffic jam on the motorway. While we were sitting in the traffic, my phone battery died, so I talked to the girl next to me. She was very friendly. We arrived late, and we missed the start of the wedding. I remember this journey because it was funny, and now the girl is my good friend.",
     },
     part3: [
-      "Is it better to travel by train or by bus in Vietnam? Why?",
-      "Why do so many people travel at Tết?",
+      "Is it better to travel by train or by bus in your country? Why?",
+      "Why do so many people travel at Christmas?",
       "What can people do to enjoy a long journey?",
     ],
     phrases: [
@@ -314,7 +314,7 @@ export const A2_05: CourseUnit = {
           { role: "Ending", idea: "How did it end?", develop: ["Then …, In the end, …", "Say how you felt"] },
         ],
         model:
-          "It was raining hard when I left the house. I was walking to the bus stop when a motorbike drove through a big puddle, and my clothes got wet. While I was standing at the bus stop, my bus went past! It was too crowded, so it didn't stop. I waited for twenty minutes. Then a kind old lady gave me her umbrella and a tissue. In the end, I arrived at school late and wet, but I was smiling.",
+          "It was raining hard when I left the house. I was walking to the bus stop when a car drove through a big puddle, and my clothes got wet. While I was standing at the bus stop, my bus went past! It was too crowded, so it didn't stop. I waited for twenty minutes. Then a kind old lady gave me her umbrella and a tissue. In the end, I arrived at school late and wet, but I was smiling.",
         trap: "Don't write every verb in the past continuous. Use it for the background (It was raining), and use the past simple for the main events (my bus went past, I waited).",
       },
       {
@@ -325,12 +325,12 @@ export const A2_05: CourseUnit = {
         target: "60–80 words",
         plan: [
           { role: "Opening", idea: "Say sorry", develop: ["I'm really sorry about yesterday."] },
-          { role: "What happened", idea: "Explain the problem", develop: ["I was riding … when …", "While I was waiting, …"] },
+          { role: "What happened", idea: "Explain the problem", develop: ["I was cycling … when …", "While I was waiting, …"] },
           { role: "Suggestion", idea: "Another day", develop: ["Are you free on …?", "Let's meet at …"] },
           { role: "Close", idea: "Sign off", develop: ["Best wishes,"] },
         ],
         model:
-          "Hi Jack,\n\nI'm really sorry about yesterday. I was riding to the café when my motorbike got a flat tyre. I pushed it to a repair shop, but there was a long queue. While I was waiting, my phone battery died, so I couldn't call you. When I finally arrived, you weren't there.\n\nAre you free on Saturday afternoon? Let's meet at the same café. The coffee is on me!\n\nBest wishes,\nNick",
+          "Hi Jack,\n\nI'm really sorry about yesterday. I was cycling to the café when my bike got a flat tyre. I pushed it to a repair shop, but there was a long queue. While I was waiting, my phone battery died, so I couldn't call you. When I finally arrived, you weren't there.\n\nAre you free on Saturday afternoon? Let's meet at the same café. The coffee is on me!\n\nBest wishes,\nNick",
       },
     ],
   },
@@ -339,8 +339,8 @@ export const A2_05: CourseUnit = {
     grammar: [
       ["was / were + -ing (the background)", "It was raining, and the platform was very crowded", "sets the scene at the start of a story"],
       ["past continuous + when + past simple", "I was brushing my teeth when the train suddenly stopped", "a longer action stopped by a short one"],
-      ["while + past continuous", "While I was waiting, I met an old man from Quảng Bình", "while + the longer action"],
-      ["past simple for the main events", "I set off from Hà Nội Station on a cold Friday evening", "short, finished actions, one after another"],
+      ["while + past continuous", "While I was waiting, I met an old man from Shropshire", "while + the longer action"],
+      ["past simple for the main events", "I set off from Euston Station on a cold Friday evening", "short, finished actions, one after another"],
     ],
     vocab: [
       ["set off", "start a journey"],

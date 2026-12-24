@@ -29,7 +29,7 @@ export const A1_07: CourseUnit = {
 
   reading: {
     title: "Join the Sunflower Youth Club!",
-    lead: "This notice is on the board at a community centre in Đống Đa, Hà Nội.",
+    lead: "This notice is on the board at a community centre in Islington, London.",
     paras: [
       "Do you have free time at the weekend? Come to the Sunflower Youth Club! We are open on Saturday and Sunday from eight o'clock to five o'clock, and the club is free for students.",
       "Sports: You can play badminton, table tennis and football here. Our football team often plays matches with other clubs. Can't swim? No problem! Mr Owen gives swimming lessons every Sunday morning.",
@@ -185,8 +185,8 @@ export const A1_07: CourseUnit = {
     title: "Joining the club",
     context: "You will hear Danny, a teenager, at the office of the Sunflower Youth Club. Ms Pearson works at the club.",
     speakers: {
-      "Ms Pearson": "female, Vietnamese, club office worker, warm and clear",
-      Danny: "male, Vietnamese, fourteen-year-old boy, a little shy",
+      "Ms Pearson": "female, club office worker, warm and clear",
+      Danny: "male, fourteen-year-old boy, a little shy",
     },
     script: [
       ["Ms Pearson", "Hello! Welcome to the Sunflower Youth Club. Do you want to join?"],

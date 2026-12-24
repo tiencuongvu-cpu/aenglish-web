@@ -23,7 +23,7 @@ export const C2_10: CourseUnit = {
     questions: [
       "What do they actually do that makes you call them creative?",
       "Were they born that way, or did they become creative? How could you tell?",
-      "Where and when do your own best ideas usually arrive: at a desk, in the shower, on a motorbike, or somewhere else?",
+      "Where and when do your own best ideas usually arrive: at a desk, in the shower, on a bike, or somewhere else?",
     ],
   },
 
@@ -33,12 +33,12 @@ export const C2_10: CourseUnit = {
     paras: [
       "Ask people to picture a creative breakthrough and many will describe a lightning bolt: a lone genius, often slightly eccentric, struck by an idea that arrives fully formed. The image is appealing, and it has shaped how we teach, how we hire and how we judge ourselves. Yet decades of research in psychology suggest that it is, at best, a partial truth. Creativity turns out to be less a rare gift than a set of ordinary mental processes, unevenly developed and highly sensitive to circumstance. That conclusion is good news for anyone who has ever said \"I'm just not a creative person\", and something of a challenge for schools and workplaces that have assumed otherwise.",
       "Psychologists generally define a creative product as one that is both original and useful. Originality alone is not enough: a random string of words is novel but pointless. Usefulness alone is not enough either, since a perfectly sensible solution that everyone has already thought of is hardly creative. This double requirement helps to explain why creative work tends to involve two distinct kinds of thinking. Divergent thinking generates many possible answers to an open question; convergent thinking evaluates those possibilities and narrows them down to the one that works. Most popular advice about creativity concerns the first, but the second is equally important, and people who excel at one are not necessarily strong at the other.",
-      "Consider the familiar story of the sudden insight. Dr Rachel Wilson, a cognitive psychologist in Huế, has spent a decade studying what she calls \"the quiet before the idea\". In one experiment, 180 university students worked on a difficult design problem for twenty minutes and were then divided into three groups: one kept working, one switched to a demanding memory task, and one switched to an undemanding task such as sorting coloured cards. When all three groups returned to the problem, those who had done the undemanding task produced 40% more workable solutions than those who had never stopped, and clearly outperformed the memory-task group as well. \"People assume the break is empty time,\" Dr Bennett told me. \"Actually, it isn't. The mind keeps working on the problem, but more loosely, and loose connections are exactly what you need.\"",
+      "Consider the familiar story of the sudden insight. Dr Rachel Wilson, a cognitive psychologist in York, has spent a decade studying what she calls \"the quiet before the idea\". In one experiment, 180 university students worked on a difficult design problem for twenty minutes and were then divided into three groups: one kept working, one switched to a demanding memory task, and one switched to an undemanding task such as sorting coloured cards. When all three groups returned to the problem, those who had done the undemanding task produced 40% more workable solutions than those who had never stopped, and clearly outperformed the memory-task group as well. \"People assume the break is empty time,\" Dr Bennett told me. \"Actually, it isn't. The mind keeps working on the problem, but more loosely, and loose connections are exactly what you need.\"",
       "This period of incubation seems to work best when attention is allowed to drift. Mind-wandering, long treated as a failure of concentration, may in fact be one of the conditions for insight, provided that the person has already invested serious effort in the problem. The qualification matters. A break taken before any real work has been done produces nothing; incubation acts on material that is already there. In other words, the lightning bolt is real, but it strikes only where the ground has been prepared. Dr Bennett's own advice is disarmingly simple: struggle with a problem for long enough to care about it, and then go for a walk.",
-      "A second myth concerns freedom. It is widely assumed that creative people need unlimited choice, and that rules, deadlines and scarce resources are the enemies of invention. The evidence points the other way. In a series of studies with product designers in Đà Nẵng and Singapore, teams given a strict budget and a short list of permitted materials produced designs that independent judges rated as more original than those of teams with no restrictions at all. Constraints, it seems, push people away from the first and most obvious answer. \"A blank page is terrifying,\" one designer explained. \"Mind you, a blank page with three rules on it is a puzzle, and puzzles are fun.\"",
+      "A second myth concerns freedom. It is widely assumed that creative people need unlimited choice, and that rules, deadlines and scarce resources are the enemies of invention. The evidence points the other way. In a series of studies with product designers in Brighton and Singapore, teams given a strict budget and a short list of permitted materials produced designs that independent judges rated as more original than those of teams with no restrictions at all. Constraints, it seems, push people away from the first and most obvious answer. \"A blank page is terrifying,\" one designer explained. \"Mind you, a blank page with three rules on it is a puzzle, and puzzles are fun.\"",
       "Nor is creativity as solitary as the myth suggests. Historians of science and art increasingly describe important breakthroughs as the product of networks rather than individuals: people who borrowed, argued, corrected one another and combined ideas from different fields. This cross-pollination is perhaps the most reliable source of originality. A musician who studies architecture, or an engineer who reads poetry, has access to analogies that a narrow specialist simply does not. Diversity of experience, and not merely diversity of personnel, appears to be what matters. In practice, the most valuable conversations often take place between people who would not normally work together at all.",
       "Motivation also plays a central role. People who work on a problem because they find it interesting, a state psychologists call intrinsic motivation, tend to produce more original work than those who are working mainly for a reward. That is not to say that rewards are always harmful. Recognition after the event can be encouraging; it is the promise of a prize, held out in advance, that tends to narrow attention to whatever seems most likely to win it. Pressure has a similar effect. Moderate deadlines can focus the mind, but a climate of fear tends to stifle risk-taking, and creativity without risk-taking is a contradiction in terms.",
-      "What does all this mean for education? If creativity were a fixed talent, the job of a school would be to identify the gifted few. If it is a set of skills and habits, the job is to nurture it in everyone. That involves teaching students to generate many ideas before judging any of them, giving them problems that have more than one correct answer and, crucially, treating failure as information rather than as evidence of inadequacy. Several secondary schools in Hà Nội have begun to set weekly \"open problems\" with no single right answer, and teachers report that the students who benefit most are often those who had previously thought of themselves as the least creative.",
+      "What does all this mean for education? If creativity were a fixed talent, the job of a school would be to identify the gifted few. If it is a set of skills and habits, the job is to nurture it in everyone. That involves teaching students to generate many ideas before judging any of them, giving them problems that have more than one correct answer and, crucially, treating failure as information rather than as evidence of inadequacy. Several secondary schools in London have begun to set weekly \"open problems\" with no single right answer, and teachers report that the students who benefit most are often those who had previously thought of themselves as the least creative.",
       "None of this means that everyone is equally capable of producing a symphony or a scientific revolution. Knowledge, persistence and a measure of serendipity still separate the extraordinary from the merely competent. But the research does suggest that the gap between \"creative people\" and everyone else is smaller, and far more open to change, than the lightning-bolt story implies. Creativity, it turns out, is less like being struck and more like learning to tinker: patiently, playfully and in the expectation that most attempts will not work.",
     ],
     words: 0,
@@ -130,7 +130,7 @@ export const C2_10: CourseUnit = {
       ["originality", "noun (uncountable)", "the quality of being new and different from what already exists", "The judges praised the originality of her poster design."],
       ["divergent thinking", "noun phrase", "thinking that produces many different possible answers to one question", "Listing fifty uses for a plastic bottle is a classic test of divergent thinking."],
       ["convergent thinking", "noun phrase", "thinking that compares options and narrows them down to the best one", "Choosing the final design from twenty sketches calls for convergent thinking."],
-      ["insight", "noun", "a sudden, clear understanding of a problem or situation", "The insight came to him while he was waiting for the ferry to Cát Bà."],
+      ["insight", "noun", "a sudden, clear understanding of a problem or situation", "The insight came to him while he was waiting for the ferry to Anglesey."],
       ["incubation", "noun (uncountable)", "a period when an idea develops in the mind without conscious effort", "After a week of incubation, the solution to the layout problem seemed obvious."],
       ["mind-wandering", "noun (uncountable)", "letting your thoughts drift away from the task in front of you", "A little mind-wandering on a long bus journey can be surprisingly productive."],
       ["constraint", "noun", "a limit or rule that restricts what you can do", "Working within tight constraints of time and money made the team more inventive."],
@@ -166,7 +166,7 @@ export const C2_10: CourseUnit = {
       ["Correcting or contradicting: actually, in fact, if anything", "Actually, it isn't.", "actually corrects an assumption (it does NOT mean \"at present\"); if anything introduces a point that goes further in the opposite direction from what was expected."],
       ["Conceding, then qualifying: mind you, that said, to be fair", "Mind you, a blank page with three rules on it is a puzzle", "Adds a point that limits or balances what you have just said. mind you is informal; that said and having said that are neutral."],
       ["Reformulating: I mean, or rather, in other words", "I mean, the article doesn't really describe creativity as a talent at all.", "Rephrases or sharpens your own point. or rather corrects yourself precisely; I mean expands or explains."],
-      ["Noticing something new: as it happens, come to think of it", "And, as it happens, my younger sister's school in Hà Nội is trying something different.", "as it happens introduces a relevant fact, often by coincidence; come to think of it shows an idea forming as you speak."],
+      ["Noticing something new: as it happens, come to think of it", "And, as it happens, my younger sister's school in London is trying something different.", "as it happens introduces a relevant fact, often by coincidence; come to think of it shows an idea forming as you speak."],
       ["Managing the turn: well, so, anyway, to sum up", "So, to sum up where we've got to", "well buys time or softens disagreement; so and to sum up draw threads together; anyway returns to the main point after a digression."],
     ],
     signals: {
@@ -181,7 +181,7 @@ export const C2_10: CourseUnit = {
     },
     trap: [
       { wrong: "Creativity helps us at work. On the other hand, it makes daily life more enjoyable.", right: "Creativity helps us at work, and, on top of that, it makes daily life more enjoyable.", why: "\"mặt khác\" in Vietnamese can add a point, but on the other hand in English always introduces a contrast. For addition, use on top of that, what's more or besides." },
-      { wrong: "Actually, many young people in Vietnam are learning to code.", right: "These days, many young people in Vietnam are learning to code.", why: "actually means \"in fact\" and usually corrects an expectation. For \"hiện nay\", use these days, currently or at the moment." },
+      { wrong: "Actually, many young people in Britain are learning to code.", right: "These days, many young people in Britain are learning to code.", why: "actually means \"in fact\" and usually corrects an expectation. For \"hiện nay\", use these days, currently or at the moment." },
       { wrong: "Firstly, art lessons are enjoyable. Secondly, moreover, they reduce stress.", right: "Well, for one thing, art lessons are enjoyable, and on top of that, they help to reduce stress.", why: "Written connectors (firstly, moreover, furthermore) sound memorised in the Speaking discussion. Examiners reward markers that sound like real conversation." },
     ],
     practice: [
@@ -204,7 +204,7 @@ export const C2_10: CourseUnit = {
         instruction: "Write ONE word to complete each discourse marker.",
         items: [
           "[[Come]] to think of it, I've never seen her lose her temper.",
-          "It wasn't cheap. That [[said]], it was worth every đồng.",
+          "It wasn't cheap. That [[said]], it was worth every penny.",
           "The class was quite small, or [[rather]], it felt small because half the students were missing.",
           "Nobody, as it [[happens]], had read the instructions before the exam.",
           "I'm not against exams. I [[mean]], they have their place, but they shouldn't be the only measure.",
@@ -216,7 +216,7 @@ export const C2_10: CourseUnit = {
         instruction: "Each sentence misuses a marker or sounds like written English. Rewrite it as a fluent speaker would say it.",
         items: [
           { q: "Creativity is useful at work. On the other hand, it helps us solve problems at home.", answer: "Creativity is useful at work, and, what's more, it helps us solve problems at home." },
-          { q: "Actually, more and more students in Hà Nội are taking design courses. (meaning: nowadays)", answer: "These days, more and more students in Hà Nội are taking design courses." },
+          { q: "Actually, more and more students in London are taking design courses. (meaning: nowadays)", answer: "These days, more and more students in London are taking design courses." },
           { q: "Mind you, I completely agree with you.", answer: "I completely agree with you. Mind you, it probably depends on the age of the students. (mind you introduces a qualification, not agreement)" },
           { q: "Firstly, I think teamwork is important. Secondly, furthermore, it saves time.", answer: "Well, I think teamwork matters for a couple of reasons. For one thing, it brings in more ideas, and on top of that, it often saves time." },
         ],
@@ -235,10 +235,10 @@ export const C2_10: CourseUnit = {
 
   listening: {
     title: "Seminar: can creativity be taught?",
-    context: "You will hear a university seminar in Hà Nội. A tutor, Dr Cole, discusses the week's reading on creativity with two students, Lily and Marcus.",
+    context: "You will hear a university seminar in London. A tutor, Dr Cole, discusses the week's reading on creativity with two students, Lily and Marcus.",
     speakers: {
       "Dr Cole": "female, British, university tutor, friendly but probing",
-      Lily: "female, Vietnamese, second-year education student, thoughtful and articulate",
+      Lily: "female, second-year education student, thoughtful and articulate",
       Marcus: "male, Irish, second-year psychology student, lively and direct",
     },
     script: [
@@ -249,7 +249,7 @@ export const C2_10: CourseUnit = {
       ["Dr Cole", "That's an interesting parallel. Marcus, does that change your view?"],
       ["Marcus", "Partly. Actually, if anything, it makes me think the real problem is assessment rather than teaching. When I was at school, we had one art lesson a week, and the marks were mostly for neatness. Any risk you took was a risk to your grade. So, in a sense, school didn't just fail to teach creativity; it actively discouraged it."],
       ["Dr Cole", "That links nicely to the point in the article about rewards being held out in advance. A good mark, after all, works in much the same way as a prize."],
-      ["Lily", "Exactly. And, as it happens, my younger sister's school in Hà Nội is trying something different. They set what they call open problems every Friday. Last month the problem was to design a way of reducing noise in the school canteen, with a budget of two hundred thousand đồng."],
+      ["Lily", "Exactly. And, as it happens, my younger sister's school in London is trying something different. They set what they call open problems every Friday. Last month the problem was to design a way of reducing noise in the school canteen, with a budget of fifty pounds."],
       ["Marcus", "Two hundred thousand? That's next to nothing."],
       ["Lily", "That's rather the point. Mind you, she was furious at first. But her group ended up hanging egg boxes from the ceiling, and apparently it worked quite well. What struck me was that the students who did best weren't the ones who usually get the top marks."],
       ["Dr Cole", "Which is exactly what the article would predict. Let me push you both a little, though. If creativity can be taught, how would we know? What would we measure?"],
@@ -282,7 +282,7 @@ export const C2_10: CourseUnit = {
           "At Marcus's school, art marks were given mostly for [[neatness]].",
           "At Lily's sister's school, open problems are set every [[Friday]].",
           "Last month's problem was to reduce noise in the school [[canteen]].",
-          "Each team had a budget of [[200,000|two hundred thousand]] đồng.",
+          "Each team had a budget of £[[50|fifty]].",
           "Next week, the students must design a creativity task for [[fifteen-year-olds|15-year-olds]].",
           "The task should be no longer than one [[page]].",
         ],

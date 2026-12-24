@@ -142,12 +142,12 @@ export const C2_05: CourseUnit = {
 
   vocab: {
     items: [
-      ["convenience", "noun", "the quality of being easy and practical to use", "For many commuters, the convenience of a motorbike outweighs its risks."],
+      ["convenience", "noun", "the quality of being easy and practical to use", "For many commuters, the convenience of a car outweighs its costs."],
       ["disarmingly", "adv", "in a way that is so simple or honest that it surprises you and makes you less critical", "The new manager was disarmingly frank about her own mistakes."],
       ["conclusive", "adj", "proving something so that there is no more doubt", "The tests were helpful but not conclusive, so the doctor ordered another scan."],
       ["comparability", "noun", "the degree to which two things can be fairly compared", "Changing the questions every year would damage the comparability of the results."],
       ["laborious", "adj", "needing a lot of slow, careful work", "Checking every invoice by hand is a laborious process."],
-      ["adaptation", "noun", "the process of getting used to a new situation", "Her adaptation to life in Hà Nội took longer than she expected."],
+      ["adaptation", "noun", "the process of getting used to a new situation", "Her adaptation to life in London took longer than she expected."],
       ["take something for granted", "phrase", "stop noticing or valuing something because you always have it", "We take clean tap water for granted until a pipe breaks."],
       ["register", "verb", "be noticed or have an effect on someone", "The price rise was so small that it barely registered with customers."],
       ["crude", "adj", "simple and not exact; giving only a rough idea", "Exam results are a crude measure of what a school really teaches."],
@@ -219,7 +219,7 @@ export const C2_05: CourseUnit = {
         items: [
           "The festival attracted [[some]] 15,000 visitors, roughly the same as last year.",
           "Only a [[handful]] of students, perhaps five or six, chose the night class.",
-          "The repair cost a [[fraction]] of what we had feared: only a few hundred thousand đồng.",
+          "The repair cost a [[fraction]] of what we had feared: only a few hundred pounds.",
           "There were [[fewer]] complaints this month than in any month last year.",
           "Prices rose by just [[under|below]] 10%, at 9.8%, which was lower than many analysts had predicted.",
         ],
@@ -253,8 +253,8 @@ export const C2_05: CourseUnit = {
     title: "Public lecture: what our city told us",
     context: "You will hear part of a public lecture in a university series on data and public life. A statistician reports the findings of a city wellbeing survey and then answers a question from the audience.",
     speakers: {
-      Chair: "female, Vietnamese, lecture-series host, clear and formal English",
-      "Dr Palmer": "male, Vietnamese, statistician in his fifties, measured and precise, fluent English",
+      Chair: "female, lecture-series host, clear and formal English",
+      "Dr Palmer": "male, statistician in his fifties, measured and precise, fluent English",
       Questioner: "female, British, postgraduate student, friendly",
     },
     script: [

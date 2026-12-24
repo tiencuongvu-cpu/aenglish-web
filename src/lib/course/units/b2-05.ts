@@ -28,16 +28,16 @@ export const B2_05: CourseUnit = {
   },
 
   reading: {
-    title: "Where the forest met the sea",
-    lead: "Thirty years ago, a coastal village in the Mekong Delta cut down its mangrove forest to make room for shrimp ponds. Now it is trying to bring the trees back.",
+    title: "Where the marsh met the sea",
+    lead: "Thirty years ago, a village on the Essex coast dug up its saltmarsh to make room for fish ponds. Now it is trying to bring the marsh back.",
     paras: [
-      "When Felix Lambert was a boy, the walk from his family's house to the sea took almost an hour. Between the village of Tân Hải and the open water lay a wide belt of mangrove forest, a dark green maze of roots and muddy channels where crabs, fish and birds lived in enormous numbers. Today, the same walk takes less than five minutes. \"The forest used to stand between us and the sea,\" says Mr Lambert, who is now sixty-three. \"Now the sea is almost at my door.\"",
-      "The change began in the early 1990s, when the price of shrimp rose sharply on world markets. Families in Tân Hải, like thousands of others along the coast of the delta, cleared the mangroves to dig shrimp ponds. By 2005, more than two thirds of the forest around the village had disappeared. For a few years, the decision seemed a wise one. Many households built brick houses, bought motorbikes and sent their children to secondary school in the town. \"Shrimp changed our lives,\" Mr Lambert remembers. \"For the first time, we had money to spare.\"",
-      "The good times did not last. Disease spread quickly through the crowded ponds, and many farmers lost whole harvests. A more serious problem was slower to appear. Mangrove roots hold mud in place and break the force of the waves; without them, the coastline began to wash away. In some places near Tân Hải, the shore moved inland by up to thirty metres a year. In 2012, a storm pushed sea water over the land and ruined the rice harvest in three neighbouring communes. \"If the forest had still been there, that storm would have done far less damage,\" says Dr Hannah Smith, a coastal scientist from Cần Thơ who has studied the area for fifteen years.",
-      "Many people in the village now look back with regret. \"If we had understood what the forest did for us, we would never have cut it down,\" Mr Lambert says. \"But we were poor, and nobody explained it to us.\" Dr Smith is careful not to blame the farmers. \"If I had been in their position, with hungry children and no other income, I would probably have made the same choice,\" she says. \"The real lesson is for planners. Land use decisions need to look thirty years ahead, not three.\"",
-      "Since 2016, the village has been trying to undo some of the damage. With help from a provincial programme, local families and volunteer students have replanted more than 120 hectares of mangroves. Young trees cannot survive strong waves on their own, so the planters first build low bamboo fences out in the shallow water, which slow the waves down and let mud collect behind them. About seventy per cent of the young trees have survived, a result that Dr Smith calls \"better than anyone expected\". At the same time, many farmers have switched to a mixed system, in which trees cover around a third of each pond. Their income from shrimp is a little lower, but it is far more stable, and they can also catch and sell crabs.",
-      "The village's problems are not over, however. Sea levels are rising slowly because of climate change, and in many parts of the delta the land itself is sinking, partly because so much water is pumped out from under the ground. Some officials would prefer to build concrete sea walls. Dr Smith is not convinced. \"If we built a wall along the whole coast, it would cost a fortune, and it would still need repairs every few years,\" she explains. \"A healthy mangrove forest repairs itself, and it grows taller as the mud builds up. If I had to choose one investment for this coast, I would choose trees.\"",
-      "Every Sunday morning, Mr Lambert takes his two grandchildren down to the new forest to check on the trees they planted last spring. Some are already taller than the children. \"If my generation had protected the forest, my grandchildren would be walking to the sea through trees today, not through mud,\" he says. \"We can't change that. But if these trees grow, their children will have the forest that I had.\"",
+      "When Felix Lambert was a boy, the walk from his family's house to the sea took almost an hour. Between the village of Seaford and the open water lay a wide belt of saltmarsh, a grey-green maze of grasses, roots and muddy channels where crabs, fish and birds lived in enormous numbers. Today, the same walk takes less than five minutes. \"The marsh used to stand between us and the sea,\" says Mr Lambert, who is now sixty-three. \"Now the sea is almost at my door.\"",
+      "The change began in the early 1990s, when the price of farmed fish rose sharply on world markets. Families in Seaford, like hundreds of others along the Essex coast, cleared and dug up the marsh to build fish ponds. By 2005, more than two thirds of the marsh around the village had disappeared. For a few years, the decision seemed a wise one. Many households added extensions to their houses, bought new cars and sent their children to university. \"Fish farming changed our lives,\" Mr Lambert remembers. \"For the first time, we had money to spare.\"",
+      "The good times did not last. Disease spread quickly through the crowded ponds, and many farmers lost a whole harvest of fish. A more serious problem was slower to appear. The roots of marsh plants hold mud in place and break the force of the waves; without them, the coastline began to wash away. In some places near Seaford, the shore moved inland by up to five metres a year. In 2013, a winter storm pushed sea water over the old sea wall and ruined the crops on three neighbouring farms. \"If the marsh had still been there, that storm would have done far less damage,\" says Dr Hannah Smith, a coastal scientist from the University of Essex who has studied the area for fifteen years.",
+      "Many people in the village now look back with regret. \"If we had understood what the marsh did for us, we would never have dug it up,\" Mr Lambert says. \"But money was short, and nobody explained it to us.\" Dr Smith is careful not to blame the farmers. \"If I had been in their position, with a family to feed and no other income, I would probably have made the same choice,\" she says. \"The real lesson is for planners. Land use decisions need to look thirty years ahead, not three.\"",
+      "Since 2016, the village has been trying to undo some of the damage. With help from a county programme, local families and volunteer students have replanted more than 120 hectares of saltmarsh. Young plants cannot survive strong waves on their own, so the planters first build low wooden fences out in the shallow water, which slow the waves down and let mud collect behind them. About seventy per cent of the young plants have survived, a result that Dr Smith calls \"better than anyone expected\". At the same time, many farmers have switched to a mixed system, in which marsh plants cover around a third of each pond. Their income from fish is a little lower, but it is far more stable, and they can also catch and sell crabs.",
+      "The village's problems are not over, however. Sea levels are rising slowly because of climate change, and along much of the east coast the land itself is slowly sinking, a natural process that began at the end of the last Ice Age. Some officials would prefer to build higher concrete sea walls. Dr Smith is not convinced. \"If we built a wall along the whole coast, it would cost a fortune, and it would still need repairs every few years,\" she explains. \"A healthy saltmarsh repairs itself, and it grows higher as the mud builds up. If I had to choose one investment for this coast, I would choose the marsh.\"",
+      "Every Sunday morning, Mr Lambert takes his two grandchildren down to the new marsh to check on the plants they put in last spring. Some are already as tall as the children's knees. \"If my generation had protected the marsh, my grandchildren would be walking to the sea through it today, not through mud,\" he says. \"We can't change that. But if these plants grow, their children will have the marsh that I had.\"",
     ],
     words: 0,
     tasks: [
@@ -50,10 +50,10 @@ export const B2_05: CourseUnit = {
           "A local business closes",
           "Rebuilding nature's defences",
           "Quick profits from a new kind of farming",
-          "Concrete or trees?",
+          "Concrete or marsh?",
           "Tourists come back to the coast",
           "Regret, but not blame",
-          "A government ban on shrimp ponds",
+          "A government ban on fish ponds",
         ],
         items: [
           { para: "Paragraph B", answer: 3 },
@@ -75,7 +75,7 @@ export const B2_05: CourseUnit = {
             answer: 1,
           },
           {
-            q: "explain how the loss of trees allowed the land to wash away?",
+            q: "explain how the loss of plants allowed the land to wash away?",
             answer: 2,
           },
           {
@@ -83,7 +83,7 @@ export const B2_05: CourseUnit = {
             answer: 3,
           },
           {
-            q: "describe a method used to protect young trees from the waves?",
+            q: "describe a method used to protect young plants from the waves?",
             answer: 4,
           },
           {
@@ -91,7 +91,7 @@ export const B2_05: CourseUnit = {
             answer: 5,
           },
           {
-            q: "describe someone visiting trees planted by his family?",
+            q: "describe someone visiting plants put in by his family?",
             answer: 6,
           },
         ],
@@ -101,9 +101,9 @@ export const B2_05: CourseUnit = {
         title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the reading for each answer.",
         items: [
-          "By 2005, more than [[two thirds]] of the forest around Tân Hải had disappeared.",
-          "Before the young trees are planted, volunteers build low [[bamboo fences]] to slow the waves down.",
-          "In the mixed system, trees cover around [[a third|one third]] of each pond.",
+          "By 2005, more than [[two thirds]] of the marsh around Seaford had disappeared.",
+          "Before the young plants are put in, volunteers build low [[wooden fences]] to slow the waves down.",
+          "In the mixed system, marsh plants cover around [[a third|one third]] of each pond.",
           "Dr Smith believes that land use decisions should look [[thirty years|30 years]] ahead.",
         ],
       },
@@ -112,11 +112,11 @@ export const B2_05: CourseUnit = {
 
   vocab: {
     items: [
-      ["coastline", "noun", "the land along the edge of the sea", "Vietnam has a coastline of more than 3,000 kilometres."],
+      ["coastline", "noun", "the land along the edge of the sea", "Britain has a coastline of more than 17,000 kilometres."],
       ["clear (land)", "verb", "remove trees or plants so the land can be used", "The company cleared the hillside to build holiday homes."],
       ["wash away", "phrasal verb", "carry something away with moving water", "The heavy rain washed away part of the road."],
       ["inland", "adverb", "away from the sea, towards the middle of a country", "After the storm, many families moved further inland."],
-      ["harvest", "noun", "the crop that farmers collect, or the time when they collect it", "This year's coffee harvest was smaller than usual."],
+      ["harvest", "noun", "the crop that farmers collect, or the time when they collect it", "This year's fish harvest was smaller than usual."],
       ["regret", "noun", "a feeling of sadness about something you did or did not do", "She has no regrets about leaving her job in the city."],
       ["land use", "noun", "how an area of land is used, e.g. for farming, housing or industry", "The new plan changes land use around the airport."],
       ["undo", "verb", "remove the effects of something that was done before", "It may take decades to undo the damage to the river."],
@@ -134,7 +134,7 @@ export const B2_05: CourseUnit = {
         instruction: "Complete each sentence with a word or phrase from the list above. Change the form if you need to.",
         items: [
           "The flood [[washed away]] three bridges and dozens of houses.",
-          "Some areas of the delta are only a few centimetres above [[sea level]].",
+          "Some areas of the east coast are only a few centimetres above [[sea level]].",
           "Our family [[switched to]] solar power two years ago, and our bills have fallen.",
           "Workers [[cleared]] the land for the new factory in just three weeks.",
           "Scientists say it will take many years to [[undo]] the damage to the reef.",
@@ -146,11 +146,11 @@ export const B2_05: CourseUnit = {
 
   grammar: {
     title: "Second, third and mixed conditionals",
-    notice: "Find these sentences in the reading. Which one is about an imaginary present or future? Which one is about an imaginary past? Which one links the past and the present? If we built a wall along the whole coast, it would cost a fortune. / If we had understood what the forest did for us, we would never have cut it down. / If my generation had protected the forest, my grandchildren would be walking to the sea through trees today.",
+    notice: "Find these sentences in the reading. Which one is about an imaginary present or future? Which one is about an imaginary past? Which one links the past and the present? If we built a wall along the whole coast, it would cost a fortune. / If we had understood what the marsh did for us, we would never have dug it up. / If my generation had protected the marsh, my grandchildren would be walking to the sea through it today.",
     rules: [
       ["Second conditional: if + past simple, would + infinitive", "If we built a wall along the whole coast, it would cost a fortune", "An imaginary or unlikely situation now or in the future. The past form does NOT mean past time."],
-      ["Third conditional: if + past perfect, would have + past participle", "If we had understood what the forest did for us, we would never have cut it down", "An imaginary past: things did not happen this way, so we imagine a different result in the past. Often used for regret or criticism."],
-      ["Mixed: past condition → present result (if + past perfect, would + infinitive)", "If my generation had protected the forest, my grandchildren would be walking to the sea through trees today", "A different past would make the present different. Look for now, today, still in the result."],
+      ["Third conditional: if + past perfect, would have + past participle", "If we had understood what the marsh did for us, we would never have dug it up", "An imaginary past: things did not happen this way, so we imagine a different result in the past. Often used for regret or criticism."],
+      ["Mixed: past condition → present result (if + past perfect, would + infinitive)", "If my generation had protected the marsh, my grandchildren would be walking to the sea through it today", "A different past would make the present different. Look for now, today, still in the result."],
       ["Mixed: present condition → past result (if + past simple, would have + past participle)", "If I didn't love that place so much, I wouldn't have gone back there so often", "Something that is generally true (or not true) about a person or place explains a past event."],
       ["could / might instead of would", "If it weren't for the reeds, the water in the lake would be far dirtier than it is", "could = would be able to; might = would perhaps. If it weren't for = without."],
     ],
@@ -187,11 +187,11 @@ export const B2_05: CourseUnit = {
         title: "B. Write the verbs in the correct form",
         instruction: "Use the verbs in brackets. Decide whether each sentence is second, third or mixed.",
         items: [
-          "If the farmers (know) [[had known]] about the risk, they would have kept the forest.",
-          "If sea levels (rise) [[rose]] by another metre, much of the delta would be under water.",
+          "If the farmers (know) [[had known]] about the risk, they would have kept the marsh.",
+          "If sea levels (rise) [[rose]] by another metre, much of the east coast would be under water.",
           "If the dam hadn't been built, the river (still / be) [[would still be]] full of fish today.",
           "We (not / get) [[wouldn't have got|would not have got|wouldn't have gotten|would not have gotten]] lost if we had brought a map.",
-          "If I (live) [[lived]] near the coast, I would join a mangrove planting group.",
+          "If I (live) [[lived]] near the coast, I would join a saltmarsh planting group.",
         ],
       },
       {
@@ -326,7 +326,7 @@ export const B2_05: CourseUnit = {
     },
     part4: [
       "Should governments protect natural areas even if it means fewer jobs for local people?",
-      "How do you think the coastline of Vietnam might look in fifty years' time?",
+      "How do you think the coastline of your country might look in fifty years' time?",
       "What could ordinary people do to reduce the effects of climate change where they live?",
     ],
     phrases: [
@@ -382,9 +382,9 @@ export const B2_05: CourseUnit = {
 
   study: {
     grammar: [
-      ["third conditional: regret about the past", "If we had understood what the forest did for us, we would never have cut it down", "if + had + past participle, would have + past participle"],
+      ["third conditional: regret about the past", "If we had understood what the marsh did for us, we would never have dug it up", "if + had + past participle, would have + past participle"],
       ["second conditional: an imaginary present or future", "If we built a wall along the whole coast, it would cost a fortune", "if + past simple, would + infinitive"],
-      ["mixed: past condition, present result", "If my generation had protected the forest, my grandchildren would be walking to the sea through trees today", "if + had + past participle, would + infinitive (now, today)"],
+      ["mixed: past condition, present result", "If my generation had protected the marsh, my grandchildren would be walking to the sea through it today", "if + had + past participle, would + infinitive (now, today)"],
       ["mixed: present condition, past result", "If I didn't love that place so much, I wouldn't have gone back there so often", "if + past simple, would have + past participle"],
     ],
     vocab: [
@@ -395,11 +395,11 @@ export const B2_05: CourseUnit = {
       ["stable", "not likely to change suddenly"],
       ["sea level", "the average height of the sea"],
     ],
-    phrases: ["a wide belt of mangrove forest", "rose sharply on world markets", "money to spare", "break the force of the waves", "undo some of the damage", "cost a fortune", "make way for", "build upwards rather than outwards"],
+    phrases: ["a wide belt of saltmarsh", "rose sharply on world markets", "money to spare", "break the force of the waves", "undo some of the damage", "cost a fortune", "make way for", "build upwards rather than outwards"],
     sentences: [
       "Now the sea is almost at my door.",
       "Land use decisions need to look thirty years ahead, not three.",
-      "A healthy mangrove forest repairs itself, and it grows taller as the mud builds up.",
+      "A healthy saltmarsh repairs itself, and it grows higher as the mud builds up.",
     ],
   },
 
@@ -411,10 +411,10 @@ export const B2_05: CourseUnit = {
       items: [
         "If the government [[built]] a sea wall, it would cost a fortune.",
         "If we had planted trees ten years ago, the beach [[would]] be wider today.",
-        "Without mangrove roots, the coastline began to [[wash]] away.",
+        "Without the roots of marsh plants, the coastline began to [[wash]] away.",
         "If I had known about the storm, I would [[have]] stayed at home.",
-        "Many farmers have [[switched]] to a mixed system with trees and shrimp.",
-        "Parts of the delta are only one metre above sea [[level]].",
+        "Many farmers have [[switched]] to a mixed system with plants and fish.",
+        "Parts of the coast are only one metre above sea [[level]].",
       ],
     },
   ],

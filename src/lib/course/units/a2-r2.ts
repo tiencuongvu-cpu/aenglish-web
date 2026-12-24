@@ -11,9 +11,9 @@ export const A2_R2: CourseCheck = {
     "This review checks the grammar and vocabulary from Units 7–12: gadgets, plans, sport, nature, the environment, and friends and feelings. Work alone first, then compare your answers with a partner and explain any differences.",
 
   reading: {
-    title: "A green weekend at Ba Vì",
+    title: "A green weekend at Bakewell",
     paras: [
-      "Have you ever visited Ba Vì National Park? Last month, the Green Club at Hà Đông High School spent a weekend there. The students went hiking, and they saw monkeys, colourful birds and some of the tallest trees in the area.",
+      "Have you ever visited the Peak District National Park? Last month, the Green Club at Croydon High School spent a weekend there. The students went hiking, and they saw squirrels, colourful birds and some of the tallest trees in the area.",
       "The trip wasn't only for fun. The students collected plastic bottles and bags along the paths to keep the park clean. \"We found too many bottles,\" says club leader Sarah. \"People shouldn't leave rubbish in such a beautiful place.\"",
       "Sarah was surprised by how quickly the younger students worked. \"They were amazing. They didn't stop until lunchtime!\"",
       "The club is meeting again next Saturday to make a poster. \"If more people see our photos, they will think before they throw rubbish away,\" Sarah says.",
@@ -24,7 +24,7 @@ export const A2_R2: CourseCheck = {
         title: "A. Read and choose",
         instruction: "Choose the correct answer.",
         items: [
-          { q: "What did the students see in the park?", options: ["monkeys and birds", "elephants and tigers", "a river full of fish"], answer: 0 },
+          { q: "What did the students see in the park?", options: ["squirrels and birds", "elephants and tigers", "a river full of fish"], answer: 0 },
           { q: "Why did the students collect bottles and bags?", options: ["to sell them", "to clean the paths in the park", "to make a poster with them"], answer: 1 },
           { q: "What is the club going to do next Saturday?", options: ["go hiking again", "visit another park", "make a poster"], answer: 2 },
         ],
@@ -35,9 +35,9 @@ export const A2_R2: CourseCheck = {
         instruction:
           "Write TRUE if the sentence agrees with the text, FALSE if it does not, or NOT GIVEN if the text does not say.",
         items: [
-          { q: "The students spent a weekend at Ba Vì.", answer: "TRUE" },
+          { q: "The students spent a weekend at Bakewell.", answer: "TRUE" },
           { q: "The younger students worked slowly.", answer: "FALSE" },
-          { q: "Sarah has visited Ba Vì many times before.", answer: "NOT GIVEN" },
+          { q: "Sarah has visited Bakewell many times before.", answer: "NOT GIVEN" },
         ],
       },
       {
@@ -57,7 +57,7 @@ export const A2_R2: CourseCheck = {
       items: [
         { q: "\"The phone's ringing.\" \"OK, I ___ it.\"", options: ["answer", "'ll answer", "am answer"], answer: 1 },
         { q: "What ___ you doing on Saturday evening? Do you want to come to the cinema?", options: ["are", "do", "will"], answer: 0 },
-        { q: "We've decided where to go on holiday. We ___ visit Phú Quốc in July.", options: ["going to", "are go to", "are going to"], answer: 2 },
+        { q: "We've decided where to go on holiday. We ___ visit the Isle of Wight in July.", options: ["going to", "are go to", "are going to"], answer: 2 },
         { q: "Max is the ___ runner in our school.", options: ["fastest", "faster", "most fast"], answer: 0 },
         { q: "She speaks English very ___.", options: ["good", "well", "best"], answer: 1 },
         { q: "You look tired. You ___ go to bed early tonight.", options: ["shouldn't", "mustn't", "should"], answer: 2 },
@@ -98,7 +98,7 @@ export const A2_R2: CourseCheck = {
         { q: "Take a cloth bag to the market so you don't need a plastic one. It's good to ___ things.", options: ["waste", "reuse", "throw"], answer: 1 },
         { q: "I felt ___ before my exam. My hands were shaking.", options: ["relaxed", "proud", "nervous"], answer: 2 },
         { q: "My best friend and I ___ very well. We never argue.", options: ["get on", "fall out", "break up"], answer: 0 },
-        { q: "After her best friend moved to Sài Gòn, Laura felt ___.", options: ["excited", "lonely", "amazing"], answer: 1 },
+        { q: "After her best friend moved to Glasgow, Laura felt ___.", options: ["excited", "lonely", "amazing"], answer: 1 },
       ],
     },
     {
@@ -106,7 +106,7 @@ export const A2_R2: CourseCheck = {
       title: "4. Find and correct the mistake",
       instruction: "Each sentence has one mistake. Write the correct sentence.",
       items: [
-        { q: "Have you ever went to Sa Pa?", answer: "Have you ever been to Sa Pa?" },
+        { q: "Have you ever went to Snowdonia?", answer: "Have you ever been to Snowdonia?" },
         { q: "She is the most tall girl in my class.", answer: "She is the tallest girl in my class." },
         { q: "He plays the piano very beautiful.", answer: "He plays the piano very beautifully." },
         { q: "If it will rain, we will stay inside.", answer: "If it rains, we will stay inside." },

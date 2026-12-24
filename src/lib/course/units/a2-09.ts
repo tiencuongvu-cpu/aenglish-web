@@ -29,13 +29,13 @@ export const A2_09: CourseUnit = {
 
   reading: {
     title: "The youngest record-breaker",
-    lead: "Last Sunday, a fifteen-year-old girl from Đà Nẵng broke a city swimming record. We met her at the pool.",
+    lead: "Last Sunday, a fifteen-year-old girl from Brighton broke a city swimming record. We met her at the pool.",
     paras: [
-      "Ruby Wilson is only fifteen, but she is already the fastest swimmer in Đà Nẵng. Last Sunday, at the city championships, she swam 100 metres in 58 seconds and broke a record from 2009. She is now the youngest person to hold this record.",
+      "Ruby Wilson is only fifteen, but she is already the fastest swimmer in Brighton. Last Sunday, at the city championships, she swam 100 metres in 58 seconds and broke a record from 2009. She is now the youngest person to hold this record.",
       "Ruby started swimming when she was six. \"My dad taught me in the sea near our house,\" she says. \"I was the worst swimmer in my class, so I practised every weekend.\" Now she trains hard at the city swimming pool six mornings a week. She gets up at half past four, and she is always the first person in the water.",
       "Her coach, Mr Wallace, has worked with young swimmers for twenty years. \"Ruby isn't the tallest or the strongest girl in the team,\" he says, \"but she works the hardest. She listens carefully, and she never gives up.\" He believes that the most important thing for a swimmer is to move smoothly and breathe calmly.",
       "Before the race, Ruby felt nervous. \"All the seats around the pool were full, and it was very noisy,\" she remembers. \"I closed my eyes and breathed slowly. Then I swam as fast as I could.\" When she saw her time on the big screen, she shouted happily, and her teammates jumped into the water.",
-      "What is next for Ruby? She wants to compete in the national championships next year and, one day, win a medal for Vietnam. \"It is the biggest dream in my life,\" she says quietly. \"But first, I need to finish my homework!\"",
+      "What is next for Ruby? She wants to compete in the national championships next year and, one day, win a medal for Britain. \"It is the biggest dream in my life,\" she says quietly. \"But first, I need to finish my homework!\"",
     ],
     words: 0,
     tasks: [
@@ -44,7 +44,7 @@ export const A2_09: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "What did Ruby do last Sunday?", options: ["She won a medal for Vietnam.", "She broke a city record.", "She started swimming."], answer: 1 },
+          { q: "What did Ruby do last Sunday?", options: ["She won a medal for Britain.", "She broke a city record.", "She started swimming."], answer: 1 },
           { q: "Why does Mr Wallace think Ruby is a good swimmer?", options: ["She is the tallest girl in the team.", "She trains with her dad in the sea.", "She works hard and listens carefully."], answer: 2 },
           { q: "How did Ruby feel before the race?", options: ["nervous", "bored", "angry"], answer: 0 },
         ],
@@ -110,7 +110,7 @@ export const A2_09: CourseUnit = {
     title: "Superlatives and adverbs of manner",
     notice: "Find these in the article: the fastest swimmer, the worst swimmer, the most important thing, she listens carefully, breathe calmly. Which words describe a person or a thing? Which words say HOW someone does something?",
     rules: [
-      ["the + short adjective + -est", "she is already the fastest swimmer in Đà Nẵng", "Compare one person or thing with all the others in a group. Always use the."],
+      ["the + short adjective + -est", "she is already the fastest swimmer in Brighton", "Compare one person or thing with all the others in a group. Always use the."],
       ["the most + long adjective", "the most important thing for a swimmer", "Use the most with adjectives of two or more syllables (not ending in -y): the most popular, the most difficult."],
       ["irregular: good → the best, bad → the worst", "I was the worst swimmer in my class", "Learn these by heart. Never say \"the goodest\" or \"the most good\"."],
       ["verb + adjective + -ly", "She listens carefully", "An adverb of manner says HOW someone does something. It usually comes after the verb, or after the object."],
@@ -149,7 +149,7 @@ export const A2_09: CourseUnit = {
         title: "B. Write the superlative",
         instruction: "Write the superlative form of the adjective in brackets. Include the.",
         items: [
-          "Fansipan is (high) [[the highest]] mountain in Vietnam.",
+          "Ben Nevis is (high) [[the highest]] mountain in the UK.",
           "That was (bad) [[the worst]] game of the season.",
           "Lily is (friendly) [[the friendliest]] person in our club.",
           "Which is (popular) [[the most popular]] sport in your country?",
@@ -185,21 +185,21 @@ export const A2_09: CourseUnit = {
     title: "A call to the sports centre",
     context: "You will hear a phone call. Max wants to do more sport with his friends, so he calls a sports centre for information.",
     speakers: {
-      Receptionist: "female, Vietnamese accent, friendly sports centre receptionist",
-      Max: "male, young Vietnamese student, polite",
+      Receptionist: "female, friendly sports centre receptionist",
+      Max: "male, young student, polite",
     },
     script: [
       ["Receptionist", "Good morning, Sunrise Sports Centre. How can I help you?"],
       ["Max", "Hi. I'd like some information, please. My friends and I want to get more active."],
       ["Receptionist", "Great! What sports do you like?"],
       ["Max", "We love badminton. Can we book a court?"],
-      ["Receptionist", "Yes, of course. We have eight badminton courts. A court costs 80,000 dong an hour."],
+      ["Receptionist", "Yes, of course. We have eight badminton courts. A court costs twelve pounds an hour."],
       ["Max", "OK. And when is the centre open?"],
       ["Receptionist", "From six in the morning to ten at night. The quietest time is the afternoon, between two and four."],
       ["Max", "That's good. Do you have a gym too?"],
       ["Receptionist", "Yes, it's on the second floor. It's the biggest gym in the area, and all the machines are new."],
       ["Max", "How much does it cost?"],
-      ["Receptionist", "A month in the gym costs 500,000 dong, but students pay 400,000."],
+      ["Receptionist", "A month in the gym costs thirty pounds, but students pay twenty-five."],
       ["Max", "Oh, I'm a student. Is there a running track?"],
       ["Receptionist", "Yes, there's a track outside, next to the football pitch. The track is free for everyone."],
       ["Max", "Free? Brilliant! And where exactly are you?"],
@@ -223,10 +223,10 @@ export const A2_09: CourseUnit = {
         title: "Note completion",
         instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
-          "Badminton court: [[80,000|80000]] dong an hour",
+          "Badminton court: £[[12|twelve]] an hour",
           "Quietest time: the [[afternoon]], between two and four",
           "Gym: on the [[second|2nd]] floor",
-          "Gym for students: [[400,000|400000]] dong a month",
+          "Gym for students: £[[25|twenty-five]] a month",
           "Running track: next to the football [[pitch]]",
           "Address: Rosie Sen Street, opposite the city [[stadium]]",
         ],
@@ -316,14 +316,14 @@ export const A2_09: CourseUnit = {
           { role: "Close", idea: "One more good point", develop: ["It is free! / Everyone can …"] },
         ],
         model:
-          "The best place to do sport in my town is Hoa Sữa Park. It is the biggest park in the area, and it has a running track, two basketball courts and a small outdoor gym. The best time to go is early in the morning, when the air is the coolest. Older people walk slowly around the lake, and young people run fast on the track. Everyone can exercise there happily, and it is free!",
+          "The best place to do sport in my town is Elm Park. It is the biggest park in the area, and it has a running track, two basketball courts and a small outdoor gym. The best time to go is early in the morning, when the air is the coolest. Older people walk slowly around the lake, and young people run fast on the track. Everyone can exercise there happily, and it is free!",
         trap: "Don't write \"the most big\" or \"the goodest\". Write \"the biggest\" and \"the best\". After a verb, use an adverb: \"walk slowly\", not \"walk slow\".",
       },
       {
         label: "Writing 2 · Email",
         task: 2,
         prompt:
-          "Your English friend Sam is coming to live in Hà Nội and wants to join a sports club. Write an email to Sam. Tell Sam about a club you know, say when and where it meets, and explain why it is good.",
+          "Your English friend Sam is coming to live in London and wants to join a sports club. Write an email to Sam. Tell Sam about a club you know, say when and where it meets, and explain why it is good.",
         target: "60–90 words",
         plan: [
           { role: "Opening", idea: "Answer Sam's question", develop: ["You asked about …", "I think the best one for you is …"] },
@@ -332,14 +332,14 @@ export const A2_09: CourseUnit = {
           { role: "Close", idea: "Invite Sam; sign off", develop: ["Come with me this Saturday!", "Best wishes,"] },
         ],
         model:
-          "Hi Sam,\n\nYou asked about sports clubs. I think the best one for you is the Hồ Tây Running Club. It meets every Saturday at six in the morning, next to the lake. The runs are about five kilometres, so they aren't the longest, and people run slowly at the start. The coach is really friendly and explains everything clearly. After the run, everyone has breakfast together. Come with me this Saturday!\n\nBest wishes,\nAva",
+          "Hi Sam,\n\nYou asked about sports clubs. I think the best one for you is the Richmond Running Club. It meets every Saturday at six in the morning, next to the lake. The runs are about five kilometres, so they aren't the longest, and people run slowly at the start. The coach is really friendly and explains everything clearly. After the run, everyone has breakfast together. Come with me this Saturday!\n\nBest wishes,\nAva",
       },
     ],
   },
 
   study: {
     grammar: [
-      ["the + -est", "she is already the fastest swimmer in Đà Nẵng", "one person compared with all the others in a group"],
+      ["the + -est", "she is already the fastest swimmer in Brighton", "one person compared with all the others in a group"],
       ["the most + long adjective", "the most important thing for a swimmer", "adjectives with two or more syllables"],
       ["irregular superlative", "I was the worst swimmer in my class", "good → the best, bad → the worst"],
       ["verb + adverb of manner", "She listens carefully", "says how someone does something"],

@@ -29,7 +29,7 @@ export const A2_07: CourseUnit = {
 
   reading: {
     title: "Our class tech survey",
-    lead: "Students in class 10A at a secondary school in Hà Nội asked their classmates about their gadgets. Here is their report.",
+    lead: "Students in class 10A at a secondary school in London asked their classmates about their gadgets. Here is their report.",
     paras: [
       "Last month, we did a survey about technology in our class. We asked thirty students ten questions about their phones, computers and apps. Here are the most interesting results.",
       "Everybody in our class has got a smartphone, and most students use it for more than three hours a day. Twenty-six students have used a smartwatch, but only four have got one at home. Eight students have never had their own laptop. They use the computers in the school library or a family computer.",
@@ -131,7 +131,7 @@ export const A2_07: CourseUnit = {
     },
     vn: "Tiếng Việt hỏi \"Bạn đã bao giờ… chưa?\", nên người học hay nói \"Did you ever…?\". Hỏi về trải nghiệm trong đời thì dùng \"Have you ever + V3?\". Nhớ dùng V3 (quá khứ phân từ), không dùng V2: \"I have ate\" sai, phải là \"I have eaten\".",
     trap: [
-      { wrong: "I have never went to Đà Lạt.", right: "I have never been to Đà Lạt.", why: "After have, use the past participle. For experiences of places, use been." },
+      { wrong: "I have never went to Harrogate.", right: "I have never been to Harrogate.", why: "After have, use the past participle. For experiences of places, use been." },
       { wrong: "Have you ever see a robot?", right: "Have you ever seen a robot?", why: "The present perfect needs the past participle (seen), not the base form." },
       { wrong: "I have lost my phone last year.", right: "I lost my phone last year.", why: "last year is a finished time, so use the past simple." },
     ],
@@ -176,7 +176,7 @@ export const A2_07: CourseUnit = {
         title: "D. Find and correct the mistake",
         instruction: "Each sentence has one mistake. Write the correct sentence.",
         items: [
-          { q: "I have never went to Phú Quốc.", answer: "I have never been to Phú Quốc." },
+          { q: "I have never went to the Isle of Wight.", answer: "I have never been to the Isle of Wight." },
           { q: "Has she ever download this app?", answer: "Has she ever downloaded this app?" },
           { q: "We have bought a new laptop two weeks ago.", answer: "We bought a new laptop two weeks ago." },
         ],
@@ -186,9 +186,9 @@ export const A2_07: CourseUnit = {
 
   listening: {
     title: "A survey about gadgets",
-    context: "You will hear Leo, a student, asking his neighbour Mr Ward questions for a school survey. Mr Ward is from Australia and lives in Hà Nội.",
+    context: "You will hear Leo, a student, asking his neighbour Mr Ward questions for a school survey. Mr Ward is from Australia and lives in London.",
     speakers: {
-      "Leo": "male, Vietnamese, teenager, polite",
+      "Leo": "male, teenager, polite",
       "Mr Ward": "male, Australian, in his sixties, cheerful",
     },
     script: [
@@ -207,7 +207,7 @@ export const A2_07: CourseUnit = {
       ["Leo", "In the fridge?"],
       ["Mr Ward", "I know! I was making breakfast, and I put it down next to the milk."],
       ["Leo", "Last question. Which gadget can't you live without?"],
-      ["Mr Ward", "My camera. I've taken photos in almost every province in Vietnam. I've never been to Cao Bằng, but I'm going there in March."],
+      ["Mr Ward", "My camera. I've taken photos in almost every county in England. I've never been to Northumberland, but I'm going there in March."],
       ["Leo", "Thank you, Mr Ward!"],
     ],
     tasks: [
@@ -231,7 +231,7 @@ export const A2_07: CourseUnit = {
           "Last week he ordered a new phone [[charger]]",
           "Video call with his daughter: every [[Sunday]]",
           "Lost his phone twice: once in a taxi, once in the [[fridge]]",
-          "Trip to Cao Bằng: in [[March]]",
+          "Trip to Northumberland: in [[March]]",
         ],
       },
     ],
@@ -290,7 +290,7 @@ export const A2_07: CourseUnit = {
         "I want to talk about my laptop. It is not new. My brother gave it to me three years ago, when he went to university. It is grey and a little heavy. I have done many things with this laptop. I have studied English online, and I have made some short videos for my class. I have also had video calls with my cousin in Japan. It has never broken, but now it is quite slow. Why is it important to me? Because I use it for study and for fun every day. I think I can't live without it.",
     },
     part3: [
-      "Which gadgets are popular with young people in Vietnam?",
+      "Which gadgets are popular with young people in your country?",
       "Is it a good idea for young children to have a phone? Why or why not?",
       "Do you think people will use more gadgets in the future?",
     ],
@@ -369,7 +369,7 @@ export const A2_07: CourseUnit = {
       title: "Unit review",
       instruction: "Complete the sentences. Use one word in each gap.",
       items: [
-        "Have you ever [[been]] to Đà Lạt?",
+        "Have you ever [[been]] to Harrogate?",
         "I have [[never]] used a smartwatch. I'd like to try one.",
         "Please [[turn]] off your phone in class.",
         "I [[bought]] a new laptop last week.",

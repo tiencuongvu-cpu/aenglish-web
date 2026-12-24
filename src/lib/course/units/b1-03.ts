@@ -29,10 +29,10 @@ export const B1_03: CourseUnit = {
 
   reading: {
     title: "Same street, new life",
-    lead: "Mrs Riley has watched her street in Hà Nội change for half a century. We asked her what has been lost, and what has been gained.",
+    lead: "Mrs Riley has watched her street in London change for half a century. We asked her what has been lost, and what has been gained.",
     paras: [
-      "Mrs Riley is seventy-two, and she has lived on the same street in Hà Nội for more than fifty years. She moved there in 1974, when she got married. \"Back then, the street was quiet,\" she remembers. \"There were only bicycles, a few cyclos and one small market at the corner. Children played football in the road until it got dark.\"",
-      "A lot has changed since then. Most of the small houses have become tall, narrow buildings with shops on the ground floor and families on the floors above. The bicycles have almost disappeared, and motorbikes have taken their place. \"In the morning, I can hardly hear the birds,\" Mrs Riley laughs. \"I hear engines and horns instead.\"",
+      "Mrs Riley is seventy-two, and she has lived on the same street in London for more than fifty years. She moved there in 1974, when she got married. \"Back then, the street was quiet,\" she remembers. \"There were only bicycles, a few cyclos and one small market at the corner. Children played football in the road until it got dark.\"",
+      "A lot has changed since then. Most of the small houses have become tall, narrow buildings with shops on the ground floor and families on the floors above. The bicycles have almost disappeared, and cars have taken their place. \"In the morning, I can hardly hear the birds,\" Mrs Riley laughs. \"I hear engines and horns instead.\"",
       "Not all the changes are bad, she says. Every home on the street has had running water for many years now, and her grandchildren have grown up with the internet. They have never waited in a queue to make a phone call, as she did when she was young. \"Life is easier,\" she admits. \"When I was ill last winter, my granddaughter ordered my medicine on her phone, and it arrived in thirty minutes.\"",
       "However, there are some things she misses deeply. The old market closed in 2015, and a supermarket opened in the same building a year later. \"The supermarket is clean and it never runs out of anything,\" she says, \"but nobody there knows my name.\" Many of her old neighbours have moved to new apartments on the edge of the city, where the air is cleaner and the flats are bigger. Young people from the countryside have moved in to work in the shops and cafés.",
       "City planners say that old streets like hers face a difficult choice. Old neighbourhoods attract tourists and give a city its character, but the people who live there also want modern homes and less traffic. In recent years, some streets in the city centre have become walking streets at the weekend. \"That has been a good idea,\" says Mrs Riley. \"Last Saturday, I walked to the lake with my grandson, and for once we didn't breathe in any smoke.\"",
@@ -109,7 +109,7 @@ export const B1_03: CourseUnit = {
       ["edge", "noun", "the outside part of an area", "new apartments on the edge of the city"],
       ["attract", "verb", "make people want to come", "Old neighbourhoods attract tourists."],
       ["character", "noun", "the special qualities that make a place different", "Old streets give a city its character."],
-      ["traffic", "noun (uncountable)", "the cars, motorbikes and buses on a road", "People want less traffic."],
+      ["traffic", "noun (uncountable)", "the cars, lorries and buses on a road", "People want less traffic."],
     ],
     vn: "\"hardly\" nghĩa là \"hầu như không\", không phải \"chăm chỉ\" (hard). \"traffic\" là danh từ không đếm được: nói \"a lot of traffic\", không nói \"a lot of traffics\".",
     practice: [
@@ -123,7 +123,7 @@ export const B1_03: CourseUnit = {
           "The street is so [[narrow]] that two cars cannot pass each other.",
           "Our old town [[attracts]] thousands of visitors every summer.",
           "I could [[hardly]] sleep because of the building work next door.",
-          "She moved to Đà Nẵng last year, and she really [[misses]] her friends in Huế.",
+          "She moved to Brighton last year, and she really [[misses]] her friends in York.",
         ],
       },
     ],
@@ -153,7 +153,7 @@ export const B1_03: CourseUnit = {
     trap: [
       { wrong: "I live here since 2018.", right: "I have lived here since 2018.", why: "With since or for, a situation that continues to now needs the present perfect." },
       { wrong: "She has moved here last year.", right: "She moved here last year.", why: "last year is a finished time, so use the past simple." },
-      { wrong: "How long are you living in Hà Nội?", right: "How long have you lived in Hà Nội?", why: "\"How long…?\" about a situation up to now takes the present perfect." },
+      { wrong: "How long are you living in London?", right: "How long have you lived in London?", why: "\"How long…?\" about a situation up to now takes the present perfect." },
     ],
     practice: [
       {
@@ -161,7 +161,7 @@ export const B1_03: CourseUnit = {
         title: "A. Choose the correct form",
         instruction: "Choose the best answer.",
         items: [
-          { q: "My family ___ to Đà Nẵng in 2019.", options: ["moved", "has moved"], answer: 0 },
+          { q: "My family ___ to Brighton in 2019.", options: ["moved", "has moved"], answer: 0 },
           { q: "I ___ in this flat for six years, and I still love it.", options: ["lived", "have lived"], answer: 1 },
           { q: "___ you ever ___ in a cyclo?", options: ["Did … ride", "Have … ridden"], answer: 1 },
           { q: "The new bridge ___ last month.", options: ["has opened", "opened"], answer: 1 },
@@ -197,7 +197,7 @@ export const B1_03: CourseUnit = {
         instruction: "Each sentence has one mistake. Write the correct sentence.",
         items: [
           { q: "I know my best friend since primary school.", answer: "I have known my best friend since primary school." },
-          { q: "We have visited Huế two years ago.", answer: "We visited Huế two years ago." },
+          { q: "We have visited York two years ago.", answer: "We visited York two years ago." },
           { q: "The city has changed a lot since I have been a child.", answer: "The city has changed a lot since I was a child." },
         ],
       },
@@ -206,7 +206,7 @@ export const B1_03: CourseUnit = {
 
   listening: {
     title: "City Voices: moving to the city",
-    context: "You will hear a radio interview. The presenter talks to Tony, a student who moved from a village to Hà Nội.",
+    context: "You will hear a radio interview. The presenter talks to Tony, a student who moved from a village to London.",
     speakers: {
       Presenter: "radio presenter, woman, warm and clear",
       "Tony": "university student, young man, friendly",
@@ -215,9 +215,9 @@ export const B1_03: CourseUnit = {
       ["Presenter", "Good morning, and welcome to City Voices. Every week we talk to someone who has moved to the city. Today my guest is Tony. Tony, welcome."],
       ["Tony", "Thanks for having me."],
       ["Presenter", "So, where are you from originally?"],
-      ["Tony", "I grew up in a small village in Nghệ An, in the centre of Vietnam. I moved to Hà Nội three years ago to study engineering."],
+      ["Tony", "I grew up in a small village in Yorkshire, in the north of England. I moved to London three years ago to study engineering."],
       ["Presenter", "And how did you feel when you first arrived?"],
-      ["Tony", "To be honest, I was a bit scared. On my first day, I tried to cross a road near the train station, and I waited for about ten minutes! There were motorbikes everywhere."],
+      ["Tony", "To be honest, I was a bit scared. On my first day, I tried to cross a road near the train station, and I waited for about ten minutes! There were buses and taxis everywhere."],
       ["Presenter", "I think everybody has had that experience. Where do you live now?"],
       ["Tony", "I share a small flat with two friends. It's on the fifth floor, and there's no lift, so I've become very fit!"],
       ["Presenter", "What has been the hardest thing about city life?"],
@@ -227,7 +227,7 @@ export const B1_03: CourseUnit = {
       ["Presenter", "Do you miss anything about the village?"],
       ["Tony", "Of course. I miss my mum's cooking, and I miss the space. At home, our house has a big garden. Here, my whole flat is smaller than our kitchen!"],
       ["Presenter", "Have you ever thought about going back?"],
-      ["Tony", "I have, yes. After I graduate, I'd like to work here for a few years and save some money. But in the end, I want to go back and help my province build better roads and bridges."],
+      ["Tony", "I have, yes. After I graduate, I'd like to work here for a few years and save some money. But in the end, I want to go back and help my home town build better roads and bridges."],
       ["Presenter", "That's a wonderful plan. Tony, thank you."],
       ["Tony", "Thank you."],
     ],
@@ -237,9 +237,9 @@ export const B1_03: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why did Tony move to Hà Nội?", options: ["to find a job", "to study", "to live with his family"], answer: 1 },
+          { q: "Why did Tony move to London?", options: ["to find a job", "to study", "to live with his family"], answer: 1 },
           { q: "How did Tony feel when he first arrived?", options: ["excited", "scared", "bored"], answer: 1 },
-          { q: "What does Tony plan to do in the future?", options: ["stay in Hà Nội for the rest of his life", "work abroad", "return to his province after a few years"], answer: 2 },
+          { q: "What does Tony plan to do in the future?", options: ["stay in London for the rest of his life", "work abroad", "return to his home town after a few years"], answer: 2 },
         ],
       },
       {
@@ -247,7 +247,7 @@ export const B1_03: CourseUnit = {
         title: "IELTS Listening: Note completion",
         instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
-          "Moved to Hà Nội: [[3|three]] years ago",
+          "Moved to London: [[3|three]] years ago",
           "First day: waited about [[10|ten]] minutes to cross a road",
           "Flat: on the fifth floor, with no [[lift]]",
           "Hardest thing about city life: the [[noise]]",
@@ -305,7 +305,7 @@ export const B1_03: CourseUnit = {
     model: {
       band: "around Band 6",
       text:
-        "I'd like to talk about a small park near my old secondary school in Hà Đông. I've known this place since I was about eleven, so I've seen it change a lot.\n\nWhen I was at school, it wasn't really a park at all. There was a dirty pond in the middle, and there were no lights, so nobody wanted to go there after dark. My friends and I only walked past it quickly on the way home.\n\nThen, in 2021, the city cleaned the pond and planted a lot of trees. They also built a path around the water and put in some benches and lights. Since then, it has become one of the busiest places in the area. Every evening, people go running there, and families bring their children to play.\n\nTo be honest, I feel quite proud of my neighbourhood, because the air is cleaner and people have somewhere to relax. The only thing I miss is the quiet. It's much noisier now, but I think the change has been good for everyone.",
+        "I'd like to talk about a small park near my old secondary school in Croydon. I've known this place since I was about eleven, so I've seen it change a lot.\n\nWhen I was at school, it wasn't really a park at all. There was a dirty pond in the middle, and there were no lights, so nobody wanted to go there after dark. My friends and I only walked past it quickly on the way home.\n\nThen, in 2021, the city cleaned the pond and planted a lot of trees. They also built a path around the water and put in some benches and lights. Since then, it has become one of the busiest places in the area. Every evening, people go running there, and families bring their children to play.\n\nTo be honest, I feel quite proud of my neighbourhood, because the air is cleaner and people have somewhere to relax. The only thing I miss is the quiet. It's much noisier now, but I think the change has been good for everyone.",
     },
     part3: [
       "Why do so many young people move from the countryside to big cities?",
@@ -337,7 +337,7 @@ export const B1_03: CourseUnit = {
           { role: "Close", idea: "Suggest a place; sign off", develop: ["let's go there together", "See you soon,"] },
         ],
         model:
-          "Hi Mia,\n\nI'm so happy you're coming back to Đà Lạt next month! You haven't been here for five years, so you'll see a lot of changes.\n\nFirst, the town has become much busier. Lots of new hotels have opened near the lake, and there is more traffic, especially at the weekend. Do you remember the little bookshop where we used to meet? Sadly, it closed last year, and now it's a bubble tea shop!\n\nBut not everything has changed. The flower market is still there, and the weather is as cool as ever. I've found a great new café with a view of the hills, so let's go there together.\n\nSee you soon,\nLaura",
+          "Hi Mia,\n\nI'm so happy you're coming back to Harrogate next month! You haven't been here for five years, so you'll see a lot of changes.\n\nFirst, the town has become much busier. Lots of new hotels have opened near the lake, and there is more traffic, especially at the weekend. Do you remember the little bookshop where we used to meet? Sadly, it closed last year, and now it's a bubble tea shop!\n\nBut not everything has changed. The flower market is still there, and the weather is as cool as ever. I've found a great new café with a view of the hills, so let's go there together.\n\nSee you soon,\nLaura",
       },
       {
         label: "Writing 2 · IELTS Task 1 (short version)",
@@ -372,7 +372,7 @@ export const B1_03: CourseUnit = {
 
   study: {
     grammar: [
-      ["present perfect + for", "she has lived on the same street in Hà Nội for more than fifty years", "a situation that started in the past and continues now"],
+      ["present perfect + for", "she has lived on the same street in London for more than fifty years", "a situation that started in the past and continues now"],
       ["present perfect + since", "A lot has changed since then.", "since + the starting point"],
       ["past simple + finished time", "The old market closed in 2015", "the time is over, so no present perfect"],
       ["never + present perfect", "They have never waited in a queue to make a phone call", "experience in someone's life up to now"],
@@ -399,7 +399,7 @@ export const B1_03: CourseUnit = {
         "The shop has run [[out]] of bread, so come back tomorrow.",
         "My parents [[got]] married in 1998.",
         "There is so much [[traffic]] that the bus is always late.",
-        "[[Have]] you ever been to Hội An?",
+        "[[Have]] you ever been to Bath?",
       ],
     },
   ],

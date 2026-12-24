@@ -32,11 +32,11 @@ export const B1_04: CourseUnit = {
     lead: "Office worker Dylan Turner felt tired all the time. He didn't join an expensive programme or start a strict diet. Instead, he changed one small habit at a time.",
     paras: [
       "Two years ago, Dylan was thirty-two and always tired. He worked at a computer for ten hours a day, ate lunch at his desk and drank four or five cups of iced coffee to stay awake. In the evening, he usually lay on the sofa and looked at his phone until one or two in the morning. \"I wasn't ill,\" he says, \"but I didn't feel well either. I knew I had to do something.\"",
-      "At first, he tried to change everything at once. He bought expensive running shoes, joined a gym and stopped eating rice. After ten days, he gave up. \"That's a very common mistake,\" says Dr Hannah Smith, a family doctor in Hà Nội. \"People think they need to change their whole life in a week. They don't. You should start with one small habit and keep it for a month before you add another one.\"",
+      "At first, he tried to change everything at once. He bought expensive running shoes, joined a gym and stopped eating rice. After ten days, he gave up. \"That's a very common mistake,\" says Dr Hannah Smith, a family doctor in London. \"People think they need to change their whole life in a week. They don't. You should start with one small habit and keep it for a month before you add another one.\"",
       "Dylan decided to start with sleep. His doctor told him that adults ought to get seven to nine hours a night, and that screens before bed can make it harder to fall asleep. So he made one simple rule: no phone in the bedroom. He bought an old-fashioned alarm clock and left his phone in the kitchen to charge. \"The first week was strange,\" he admits. \"But soon I was falling asleep before eleven, and I woke up with much more energy.\"",
       "Next, he looked at how much he moved. His job is not going to change: he has to sit at a desk for most of the day. However, Dr Smith explains that you don't have to go to a gym to be active. Now Dylan gets off the bus two stops early and walks the last kilometre to his office. Every hour, he stands up, stretches and fills his water bottle. \"Small movements add up,\" says Dr Smith.",
-      "Food came third. Dylan did not stop eating rice, and he still enjoys a bowl of phở with his colleagues. But he has cut down on sugary drinks, and he brings fruit to work instead of buying snacks. \"You don't need to avoid your favourite food,\" says Dr Smith. \"You just need to eat a little less of the unhealthy things and a little more of the healthy ones.\"",
-      "Two years later, Dylan feels like a different person. He sleeps well, he hasn't had a cold for over a year, and last month he climbed Fansipan with his friends. His advice to others is simple. \"Don't try to be perfect. Choose one habit, and do it every day. When it feels easy, choose the next one.\"",
+      "Food came third. Dylan did not stop eating rice, and he still enjoys a bowl of noodle soup with his colleagues. But he has cut down on sugary drinks, and he brings fruit to work instead of buying snacks. \"You don't need to avoid your favourite food,\" says Dr Smith. \"You just need to eat a little less of the unhealthy things and a little more of the healthy ones.\"",
+      "Two years later, Dylan feels like a different person. He sleeps well, he hasn't had a cold for over a year, and last month he climbed Ben Nevis with his friends. His advice to others is simple. \"Don't try to be perfect. Choose one habit, and do it every day. When it feels easy, choose the next one.\"",
     ],
     words: 0,
     tasks: [
@@ -210,10 +210,10 @@ export const B1_04: CourseUnit = {
     context: "You will hear part of a health podcast for students. The presenter, Josh, reads out listeners' questions, and a doctor, Dr Johnson, answers them.",
     speakers: {
       Josh: "male, Australian, podcast presenter, young and cheerful",
-      "Dr Johnson": "female, Vietnamese, school doctor, calm and clear",
+      "Dr Johnson": "female, school doctor, calm and clear",
     },
     script: [
-      ["Josh", "Hi everyone, and welcome to Feel Good Friday, the health podcast for students. It's exam season, and lots of you have sent us questions about staying healthy while you study. So today I'm joined by Dr Mia Johnson, a doctor who works with secondary schools in Hà Nội. Welcome, Dr Johnson."],
+      ["Josh", "Hi everyone, and welcome to Feel Good Friday, the health podcast for students. It's exam season, and lots of you have sent us questions about staying healthy while you study. So today I'm joined by Dr Mia Johnson, a doctor who works with secondary schools in London. Welcome, Dr Johnson."],
       ["Dr Johnson", "Thanks, Josh. It's great to be here."],
       ["Josh", "Let's start with our first question. It's from Kevin, who's sixteen. He says, \"I never have time for breakfast. Is that a problem?\""],
       ["Dr Johnson", "Well, yes, it can be. Your brain needs energy to concentrate, and that energy comes from food. You don't have to cook a big meal. A banana and a glass of milk, or some bread with an egg, is fine. But you really should eat something before school."],
@@ -245,7 +245,7 @@ export const B1_04: CourseUnit = {
         title: "IELTS Listening: Note completion",
         instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
-          "Dr Johnson works with [[secondary]] schools in Hà Nội.",
+          "Dr Johnson works with [[secondary]] schools in London.",
           "Breakfast idea: a banana and a glass of [[milk]]",
           "Water tip: keep a [[bottle]] on your desk",
           "Sleep: teenagers need [[8|eight]] to ten hours",
@@ -353,7 +353,7 @@ export const B1_04: CourseUnit = {
           { role: "Conclusion", idea: "Repeat your opinion in new words", develop: ["In conclusion, I strongly believe that …"] },
         ],
         model:
-          "Many students today spend most of the day sitting at a desk. Some people believe that schools should give every student an exercise lesson every day. I completely agree with this idea.\n\nFirstly, daily exercise is good for students' health. Many young people do not move enough, because they travel by motorbike or car and spend their free time on their phones. A short lesson of running, dancing or ball games every day would help them to stay fit and avoid health problems later in life.\n\nSecondly, exercise can help students to study better. After sitting for several hours, it is difficult to concentrate. A lesson outside gives the brain a break, so students often come back to class with more energy. For example, at my old school we had volleyball every afternoon, and most of my classmates said it helped them to focus.\n\nIn conclusion, I strongly believe that schools ought to have a daily exercise lesson, because it is good for both students' bodies and their studies.",
+          "Many students today spend most of the day sitting at a desk. Some people believe that schools should give every student an exercise lesson every day. I completely agree with this idea.\n\nFirstly, daily exercise is good for students' health. Many young people do not move enough, because they travel by bus or car and spend their free time on their phones. A short lesson of running, dancing or ball games every day would help them to stay fit and avoid health problems later in life.\n\nSecondly, exercise can help students to study better. After sitting for several hours, it is difficult to concentrate. A lesson outside gives the brain a break, so students often come back to class with more energy. For example, at my old school we had volleyball every afternoon, and most of my classmates said it helped them to focus.\n\nIn conclusion, I strongly believe that schools ought to have a daily exercise lesson, because it is good for both students' bodies and their studies.",
         trap: "Give the same opinion in the introduction and the conclusion. Do not write \"I completely agree\" at the start and \"there are good and bad points\" at the end.",
       },
     ],
@@ -384,7 +384,7 @@ export const B1_04: CourseUnit = {
       instruction: "Complete the sentences. Use one or two words in each gap.",
       items: [
         "You look really tired. You [[should|ought to]] go home and rest.",
-        "In Vietnam, motorbike riders [[have to|must]] wear a helmet.",
+        "In the UK, motorbike riders [[have to|must]] wear a helmet.",
         "The museum is free, so you don't [[have|need]] to pay.",
         "I'm trying to cut [[down]] on coffee.",
         "My grandfather [[gave]] up sugar in his tea ten years ago.",

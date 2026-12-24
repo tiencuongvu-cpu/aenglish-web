@@ -13,7 +13,7 @@ export const B1_TEST: CourseCheck = {
   reading: {
     title: "The bus that teaches",
     paras: [
-      "Five years ago, an old city bus was sitting in a car park in Hà Nội, waiting to be sold for scrap. Today, the same bus travels to villages in the mountains of Hà Giang, carrying more than 3,000 books, ten laptops and a small team of volunteer teachers. The project, called Xe Chữ, was started by Maya Smith, a former English teacher who wanted to give children in remote areas the chances that she had.",
+      "Five years ago, an old city bus was sitting in a car park in London, waiting to be sold for scrap. Today, the same bus travels to villages in the mountains of the Highlands, carrying more than 3,000 books, ten laptops and a small team of volunteer teachers. The project, called Book Bus, was started by Maya Smith, a former English teacher who wanted to give children in remote areas the chances that she had.",
       "\"When I was a child, I used to walk two kilometres to the nearest library,\" Maya explains. \"It was a long way, but at least there was a library. In some villages here, the nearest one is more than fifty kilometres away, and the roads are often closed after heavy rain.\"",
       "The bus was bought with money that was raised online. More than 1,500 people donated, and a local garage repaired the engine for free. The seats were taken out, and shelves and tables were put in. Solar panels were added to the roof, so the laptops can be charged even in villages with no electricity.",
       "Each visit lasts two days. In the mornings, children borrow books and join reading groups. In the afternoons, older students learn basic computer skills, while adults can take free classes in English or farming. \"Before the bus came, I had never used a computer,\" says Mia Thompson, a fourteen-year-old student. \"Now I've been learning to type, and I want to become a nurse.\"",
@@ -71,13 +71,13 @@ export const B1_TEST: CourseCheck = {
       instruction: "Choose the best answer.",
       items: [
         { q: "I need to ___ my notes before the test tomorrow.", options: ["remind", "revise", "remember"], answer: 1 },
-        { q: "My grandmother still ___ the same recipe for bánh chưng that her mother used.", options: ["follows", "makes up", "takes"], answer: 0 },
+        { q: "My grandmother still ___ the same recipe for Christmas pudding that her mother used.", options: ["follows", "makes up", "takes"], answer: 0 },
         { q: "The streets in the old quarter are very ___, so cars can't use them.", options: ["wide", "modern", "narrow"], answer: 2 },
         { q: "Doctors advise people to ___ down on sugar and salt.", options: ["take", "cut", "go"], answer: 1 },
         { q: "To work in a hotel, you need good ___ skills, because you talk to guests all day.", options: ["communication", "communicate", "communicative"], answer: 0 },
         { q: "I ___ photos of my trip on social media every evening.", options: ["deliver", "press", "post"], answer: 2 },
         { q: "Old clothes can be ___ instead of being thrown away.", options: ["reused", "wasted", "polluted"], answer: 0 },
-        { q: "Hạ Long Bay is a very popular tourist ___.", options: ["journey", "destination", "travel"], answer: 1 },
+        { q: "Cardigan Bay is a very popular tourist ___.", options: ["journey", "destination", "travel"], answer: 1 },
         { q: "The ___ on the front page said: \"Heavy rain closes mountain roads\".", options: ["advert", "channel", "headline"], answer: 2 },
         { q: "I'm ___ money for a new laptop, so I don't eat out much.", options: ["saving", "spending", "wasting"], answer: 0 },
         { q: "The ending of the film was so ___ that many people in the cinema cried.", options: ["predictable", "moving", "boring"], answer: 1 },
@@ -90,14 +90,14 @@ export const B1_TEST: CourseCheck = {
       instruction: "Choose the best answer.",
       items: [
         { q: "This cake ___ really good. Can I have a piece?", options: ["smells", "is smelling", "smell"], answer: 0 },
-        { q: "We ___ live in Hải Phòng, but we moved to Hà Nội in 2015.", options: ["would", "were used to", "used to"], answer: 2 },
+        { q: "We ___ live in Liverpool, but we moved to London in 2015.", options: ["would", "were used to", "used to"], answer: 2 },
         { q: "She hasn't seen her cousins ___ last summer.", options: ["for", "since", "ago"], answer: 1 },
         { q: "You ___ wear a helmet on a motorbike. It's the law.", options: ["have to", "don't have to", "ought"], answer: 0 },
         { q: "\"This bag is so heavy.\" \"Don't worry, I ___ carry it for you.\"", options: ["am", "'ll", "am going"], answer: 1 },
         { q: "If I ___ rich, I would travel around the world.", options: ["am", "will be", "were"], answer: 2 },
         { q: "The Eiffel Tower ___ in 1889.", options: ["was built", "built", "has built"], answer: 0 },
         { q: "This is the app ___ helps me learn new words.", options: ["who", "which", "where"], answer: 1 },
-        { q: "He told me that he ___ to Đà Lạt the week before.", options: ["has been", "goes", "had been"], answer: 2 },
+        { q: "He told me that he ___ to Harrogate the week before.", options: ["has been", "goes", "had been"], answer: 2 },
         { q: "He promised ___ me with my homework.", options: ["to help", "helping", "help"], answer: 0 },
       ],
     },
@@ -108,13 +108,13 @@ export const B1_TEST: CourseCheck = {
       items: [
         "Shh! I (talk) [[am talking|'m talking]] on the phone.",
         "My brother (work) [[has worked|'s worked|has been working|'s been working]] at the bank since 2020.",
-        "We (go) [[went]] to Phú Quốc last December.",
+        "We (go) [[went]] to the Isle of Wight last December.",
         "I'm tired because I (study) [[have been studying|'ve been studying]] all afternoon.",
         "If you (not / sleep) [[don't sleep|do not sleep]] enough tonight, you'll feel tired tomorrow.",
         "If I (have) [[had]] a car, I would drive to work.",
         "This bridge (build) [[was built]] by French engineers more than 100 years ago.",
         "Rice (grow) [[is grown]] in many parts of Asia.",
-        "I'd love (visit) [[to visit]] Huế one day.",
+        "I'd love (visit) [[to visit]] York one day.",
         "Would you mind (open) [[opening]] the window? It's hot in here.",
       ],
     },
@@ -165,7 +165,7 @@ export const B1_TEST: CourseCheck = {
       "Some people think that all young people should spend a year doing voluntary work before they go to university. Do you agree or disagree? Give reasons and examples from your own knowledge or experience. (A short version of IELTS Writing Task 2.)",
     target: "130–160 words at B1 (the real test asks for at least 250 words)",
     model:
-      "Many young people go straight from school to university. In my opinion, a year of voluntary work before university is a good idea, although it should not be compulsory.\n\nFirstly, volunteering teaches skills that are not learnt in the classroom. For example, a student who helps in a village school has to plan lessons, solve problems and work in a team. These skills will be useful in any job.\n\nSecondly, young people who volunteer often understand their own country better. If a student from Hà Nội spends a year in the mountains, they will see how other people live, and they may choose a more useful career.\n\nHowever, some families cannot afford to support their children for an extra year, so the government should not force everyone to do it.\n\nIn conclusion, I believe a voluntary year has many benefits, but it should be a choice, not a rule.",
+      "Many young people go straight from school to university. In my opinion, a year of voluntary work before university is a good idea, although it should not be compulsory.\n\nFirstly, volunteering teaches skills that are not learnt in the classroom. For example, a student who helps in a village school has to plan lessons, solve problems and work in a team. These skills will be useful in any job.\n\nSecondly, young people who volunteer often understand their own country better. If a student from London spends a year in the mountains, they will see how other people live, and they may choose a more useful career.\n\nHowever, some families cannot afford to support their children for an extra year, so the government should not force everyone to do it.\n\nIn conclusion, I believe a voluntary year has many benefits, but it should be a choice, not a rule.",
   },
 
   vnTip:

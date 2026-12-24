@@ -31,12 +31,12 @@ export const B1_10: CourseUnit = {
     title: "Where does the money go?",
     lead: "A student research group asked 1,200 young people how they spend and save. Some of the answers may surprise you.",
     paras: [
-      "How do young Vietnamese people manage their money? Last autumn, a student research group at a university in Hà Nội decided to find out. They asked 1,200 people aged between sixteen and twenty-four in Hà Nội and Hồ Chí Minh City to answer twenty questions about spending and saving. Here are some of the main results.",
-      "First, the good news: most young people want to save. 72% of the people in the survey said they tried to put some money aside every month, and almost half had a clear goal, such as a laptop, a motorbike or a course abroad. However, only 35% managed to save regularly. \"I always plan to save, but at the end of the month there's nothing left,\" one twenty-year-old student explained.",
+      "How do young British people manage their money? Last autumn, a student research group at a university in London decided to find out. They asked 1,200 people aged between sixteen and twenty-four in London and Glasgow to answer twenty questions about spending and saving. Here are some of the main results.",
+      "First, the good news: most young people want to save. 72% of the people in the survey said they tried to put some money aside every month, and almost half had a clear goal, such as a laptop, a car or a course abroad. However, only 35% managed to save regularly. \"I always plan to save, but at the end of the month there's nothing left,\" one twenty-year-old student explained.",
       "So where does the money go? Food and drink came first. On average, the people in the survey spent 38% of their money on eating out, coffee and milk tea. Clothes came second, at 21%, followed by phone bills and apps at 15%. Many people admitted that they enjoyed meeting friends in cafés more than buying things. \"A coffee is a small price for an afternoon with my friends,\" said Jane, nineteen.",
       "Online shopping is a big part of the story. Nearly two out of three people said they bought something online at least once a week, and 40% admitted buying things they did not really need during big online sales. Several people said they kept checking shopping apps late at night. \"The app sends me a message about a sale, and I can't stop looking,\" said Adam, twenty-two. \"Then I remember that I can't afford to buy anything!\"",
       "The survey also asked how people learned about money. Only 18% had studied money management at school, but most of them said they would like to know more. Many had learned from their parents. \"My mum taught me to write down everything I spend,\" said Lily, seventeen. \"It's boring, but it works. I've stopped buying snacks I don't need.\"",
-      "What can young people do to save more? The research group suggests making a simple plan at the start of each month and keeping savings in a separate account. They also recommend waiting twenty-four hours before buying anything that costs more than 500,000 dong. \"If you still want it the next day, buy it,\" says the group's leader. \"If you've forgotten about it, you didn't need it.\"",
+      "What can young people do to save more? The research group suggests making a simple plan at the start of each month and keeping savings in a separate account. They also recommend waiting twenty-four hours before buying anything that costs more than £20. \"If you still want it the next day, buy it,\" says the group's leader. \"If you've forgotten about it, you didn't need it.\"",
     ],
     words: 0,
     tasks: [
@@ -58,7 +58,7 @@ export const B1_10: CourseUnit = {
         items: [
           { q: "More than 70% of the people in the survey tried to save every month.", answer: "TRUE" },
           { q: "Most of the people in the survey saved money regularly.", answer: "FALSE" },
-          { q: "People in Hồ Chí Minh City spent more on clothes than people in Hà Nội.", answer: "NOT GIVEN" },
+          { q: "People in Glasgow spent more on clothes than people in London.", answer: "NOT GIVEN" },
           { q: "Most of the people in the survey had studied money management at school.", answer: "FALSE" },
           { q: "Lily's mother works in a bank.", answer: "NOT GIVEN" },
           { q: "Lily has changed her spending habits.", answer: "TRUE" },
@@ -88,7 +88,7 @@ export const B1_10: CourseUnit = {
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "The survey had [[twenty questions|20 questions]] about spending and saving.",
-          "Almost half of the people had a clear [[goal]], such as a laptop or a motorbike.",
+          "Almost half of the people had a clear [[goal]], such as a laptop or a car.",
           "Clothes took [[21%]] of young people's money.",
           "40% of the people admitted buying things they did not need during big [[online sales]].",
           "The research group suggests keeping savings in a [[separate account]].",
@@ -99,17 +99,17 @@ export const B1_10: CourseUnit = {
 
   vocab: {
     items: [
-      ["put (money) aside", "phrasal verb", "save money for later", "I put aside 200,000 dong every week for a new phone."],
+      ["put (money) aside", "phrasal verb", "save money for later", "I put aside £10 every week for a new phone."],
       ["goal", "noun", "something you want to do or get in the future", "My goal is to save enough for a guitar by June."],
       ["regularly", "adv", "often, and at the same time each week or month", "She goes to the bank regularly."],
-      ["on average", "phrase", "as a usual or typical amount", "On average, I spend about 50,000 dong a day on lunch."],
+      ["on average", "phrase", "as a usual or typical amount", "On average, I spend about £5 a day on lunch."],
       ["eat out", "phrasal verb", "eat in a restaurant or café, not at home", "We eat out once a week, usually on Sunday."],
       ["afford", "verb", "have enough money to pay for something", "We can't afford a new car this year."],
       ["sale", "noun", "a time when shops sell things at lower prices", "I bought these shoes in the New Year sale."],
       ["bill", "noun", "a piece of paper or a message that shows how much you must pay", "Our electricity bill was very high in July."],
       ["account", "noun", "an arrangement to keep your money in a bank", "She opened a bank account when she was eighteen."],
       ["pocket money", "noun", "money that parents give children every week or month", "I spent all my pocket money on comics."],
-      ["budget", "noun", "a plan for how much money you will spend", "Our budget for the trip is three million dong."],
+      ["budget", "noun", "a plan for how much money you will spend", "Our budget for the trip is five hundred pounds."],
       ["waste", "verb", "use money or time badly, or on things you don't need", "Don't waste your money on things you never use."],
     ],
     vn: "\"afford\" thường đi với can / can't và to-infinitive: \"I can't afford to buy it\" (không nói \"I can't afford buying it\"). \"a sale\" là đợt giảm giá; \"for sale\" là \"đang được rao bán\".",
@@ -121,7 +121,7 @@ export const B1_10: CourseUnit = {
         items: [
           "I can't [[afford]] a new laptop, so I'm going to buy a second-hand one.",
           "Try to [[put]] a little money aside every month.",
-          "My [[goal]] is to save enough money for a trip to Đà Lạt.",
+          "My [[goal]] is to save enough money for a trip to Harrogate.",
           "Many shops have a big [[sale]] at the end of the year.",
           "My mum checks the electricity [[bill]] carefully every month.",
           "He [[wasted]] all his pocket money on sweets and games.",
@@ -138,7 +138,7 @@ export const B1_10: CourseUnit = {
       ["verb + to-infinitive: want, decide, plan, hope, manage, afford, refuse", "However, only 35% managed to save regularly.", "These verbs are often about wishes, plans, decisions and results."],
       ["would like / would love + to-infinitive", "most of them said they would like to know more", "Compare: I like shopping (in general). I'd like to buy it (a wish now)."],
       ["stop and remember change their meaning", "I've stopped buying snacks I don't need.", "stop doing = not do it any more. remember to do = don't forget a job; remember doing = have a memory of it."],
-      ["preposition + -ing", "before buying anything that costs more than 500,000 dong", "After before, after, about, of, for and without, use the -ing form."],
+      ["preposition + -ing", "before buying anything that costs more than £20", "After before, after, about, of, for and without, use the -ing form."],
     ],
     signals: {
       head: ["+ -ing", "+ to-infinitive"],
@@ -175,7 +175,7 @@ export const B1_10: CourseUnit = {
         instruction: "Use the -ing form or the to-infinitive of the verb in brackets.",
         items: [
           "My brother keeps (buy) [[buying]] games he never plays.",
-          "I'm trying (save) [[to save]] for a trip to Phú Quốc.",
+          "I'm trying (save) [[to save]] for a trip to the Isle of Wight.",
           "Do you remember (meet) [[meeting]] her at the party last year?",
           "Please remember (lock) [[to lock]] the door when you go out.",
           "She's good at (find) [[finding]] cheap flights.",
@@ -200,12 +200,12 @@ export const B1_10: CourseUnit = {
     context: "You will hear part of a radio programme. The presenter talks to Mrs Miller and her son Joe, who is sixteen, about pocket money.",
     speakers: {
       Presenter: "female, British, radio presenter, warm and friendly",
-      "Mrs Miller": "female, Vietnamese accent, mother in her forties, calm",
-      "Joe": "male, Vietnamese accent, sixteen-year-old student, cheerful",
+      "Mrs Miller": "female, mother in her forties, calm",
+      "Joe": "male, sixteen-year-old student, cheerful",
     },
     script: [
       ["Presenter", "Welcome back to Money Talk. Today's question is a big one in many homes: should teenagers get pocket money? With me are Mrs Miller and her son Joe, who's sixteen. Mrs Miller, do you give Joe pocket money?"],
-      ["Mrs Miller", "Yes, I do. He gets five hundred thousand dong a month. At first, I didn't want to give him any money, but I changed my mind when he started high school."],
+      ["Mrs Miller", "Yes, I do. He gets fifty pounds a month. At first, I didn't want to give him any money, but I changed my mind when he started secondary school."],
       ["Presenter", "Why was that?"],
       ["Mrs Miller", "Well, I wanted him to learn to make choices. If I pay for everything, he never has to think about prices."],
       ["Presenter", "Joe, what do you spend it on?"],
@@ -215,11 +215,11 @@ export const B1_10: CourseUnit = {
       ["Presenter", "How does the budget work?"],
       ["Joe", "It's really simple. I write everything in a notebook. I spend about sixty per cent on food, twenty per cent on the bus and things for school, and I try to save the other twenty per cent."],
       ["Presenter", "And what are you saving for?"],
-      ["Joe", "A second-hand guitar. It costs one point two million dong, so I need about a year. I've saved six hundred and fifty thousand so far."],
+      ["Joe", "A second-hand guitar. It costs two hundred and forty pounds, so I need about a year. I've saved a hundred and thirty so far."],
       ["Presenter", "Impressive! Mrs Miller, some parents say pocket money teaches children to spend, not to save. What do you think?"],
       ["Mrs Miller", "I understand that, but I don't agree. Children are going to make mistakes with money one day. I'd prefer them to make small mistakes at sixteen, not big ones at twenty-five."],
       ["Presenter", "That's a good point. Do you ever give him extra money?"],
-      ["Mrs Miller", "No, never. If he wants more, he has to help at home, for example by cleaning the kitchen. He gets fifty thousand for that."],
+      ["Mrs Miller", "No, never. If he wants more, he has to help at home, for example by cleaning the kitchen. He gets five pounds for that."],
       ["Joe", "That's my least favourite job!"],
       ["Presenter", "Thank you both very much."],
     ],
@@ -239,12 +239,12 @@ export const B1_10: CourseUnit = {
         title: "IELTS Listening: Note completion",
         instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
-          "Pocket money: [[500,000|five hundred thousand|500000]] dong a month",
+          "Pocket money: £[[50|fifty]] a month",
           "Joe also uses it to pay for his [[bus]] card",
           "Money he tries to save: [[20|twenty]] per cent",
           "Saving for: a second-hand [[guitar]]",
-          "Saved so far: [[650,000|six hundred and fifty thousand|650000]] dong",
-          "Extra money: 50,000 dong for cleaning the [[kitchen]]",
+          "Saved so far: £[[130|a hundred and thirty|one hundred and thirty]]",
+          "Extra money: £5 for cleaning the [[kitchen]]",
         ],
       },
     ],
@@ -253,19 +253,19 @@ export const B1_10: CourseUnit = {
   pron: {
     title: "Saying large numbers and percentages",
     explain: [
-      "Say large numbers in groups: 500,000 = five hundred thousand; 650,000 = six hundred and fifty thousand; 1,200 = one thousand two hundred. In British English, say and before the tens: three hundred and twenty.",
+      "Say large numbers in groups: 500,000 = five hundred thousand; 650,000 = six hundred and fifty thousand; 1,200 = one thousand two hundred; £240 = two hundred and forty pounds. In British English, say and before the tens: three hundred and twenty.",
       "Hundred, thousand and million have no -s after a number: two hundred, five thousand, three million (NOT five thousands). Use -s only in phrases like hundreds of people or thousands of shops.",
       "Percentages: 35% = thirty-five per cent, with the stress on CENT. 1.2 million = one point two million. Be careful: -teen numbers are stressed at the end (thirTEEN), but -ty numbers at the start (THIRty).",
     ],
     drill: [
-      "Five hundred thousand dong a month.",
+      "Fifty pounds a month.",
       "Seventy-two per cent of the people tried to save.",
-      "It costs one point two million dong.",
-      "I've saved six hundred and fifty thousand so far.",
+      "It costs two hundred and forty pounds.",
+      "I've saved a hundred and thirty so far.",
       "One thousand two hundred people answered the survey.",
       "Thirteen per cent, not thirty per cent.",
     ],
-    vn: "Người Việt quen đếm theo \"nghìn\", \"triệu\" nên dễ nói nhầm 500,000 thành \"fifty thousand\". Mẹo: tách số theo dấu phẩy: 500 | 000 = five hundred | thousand. Không thêm -s: nói \"five hundred thousand dong\", không nói \"five hundred thousands\".",
+    vn: "Người Việt quen đếm theo \"nghìn\", \"triệu\" nên dễ nói nhầm 500,000 thành \"fifty thousand\". Mẹo: tách số theo dấu phẩy: 500 | 000 = five hundred | thousand. Không thêm -s: nói \"five hundred thousand people\", không nói \"five hundred thousands\".",
     practice: [
       {
         kind: "choice",
@@ -295,11 +295,11 @@ export const B1_10: CourseUnit = {
       points: ["what it was", "how long it took to save the money", "how you saved"],
       explain: "and explain how you felt when you finally bought it.",
     },
-    notes: ["blue mountain bike, Year 8", "cost 3 million, parents paid half", "about 10 months", "stopped buying snacks, helped at aunt's shop", "felt proud, still use it"],
+    notes: ["blue mountain bike, Year 8", "cost £300, parents paid half", "about 10 months", "stopped buying snacks, helped at aunt's shop", "felt proud, still use it"],
     model: {
       band: "around Band 6",
       text:
-        "I'm going to talk about a bicycle that I saved up for when I was in Year 8. It was a blue mountain bike, and I wanted it because my school was quite far from my house, and I was tired of waiting for my dad to take me.\n\nThe bike cost three million dong, which was a lot of money for me. My parents agreed to pay half if I managed to save the other half.\n\nIt took me about ten months. First, I stopped buying snacks after school, which was really hard because all my friends did it. I also helped at my aunt's shop on Sunday mornings, and she paid me a hundred thousand dong each time. I wrote everything in a notebook, so I could see the number going up.\n\nWhen I finally bought the bike, I felt really proud of myself. I still use it today, and every time I ride it, I remember how hard I worked for it.",
+        "I'm going to talk about a bicycle that I saved up for when I was in Year 8. It was a blue mountain bike, and I wanted it because my school was quite far from my house, and I was tired of waiting for my dad to take me.\n\nThe bike cost three hundred pounds, which was a lot of money for me. My parents agreed to pay half if I managed to save the other half.\n\nIt took me about ten months. First, I stopped buying snacks after school, which was really hard because all my friends did it. I also helped at my aunt's shop on Sunday mornings, and she paid me ten pounds each time. I wrote everything in a notebook, so I could see the number going up.\n\nWhen I finally bought the bike, I felt really proud of myself. I still use it today, and every time I ride it, I remember how hard I worked for it.",
     },
     part3: [
       "Why do some people find it difficult to save money?",
@@ -322,7 +322,7 @@ export const B1_10: CourseUnit = {
         label: "Writing 1 · Email",
         task: 2,
         prompt:
-          "Your cousin Felix has just started university in Hà Nội. In an email, Felix tells you that he has already spent most of his money for the month. Write a reply. In your email, say that you understand the problem, give two or three pieces of advice, and tell Felix about something that helped you.",
+          "Your cousin Felix has just started university in London. In an email, Felix tells you that he has already spent most of his money for the month. Write a reply. In your email, say that you understand the problem, give two or three pieces of advice, and tell Felix about something that helped you.",
         target: "100–140 words",
         plan: [
           { role: "Opening", idea: "Thank Felix; show you understand", develop: ["Don't worry, it happens to everyone"] },
@@ -331,7 +331,7 @@ export const B1_10: CourseUnit = {
           { role: "Close", idea: "Offer help; sign off", develop: ["let me know if you need help", "Best wishes,"] },
         ],
         model:
-          "Hi Felix,\n\nThanks for your email. Don't worry, it happens to everyone in their first month! Hà Nội is full of cafés and shops, so it's easy to spend too much.\n\nHere's my advice. First, try to make a simple budget at the start of every month and write down everything you buy. Second, avoid eating out every day. Cooking with your roommates is much cheaper, and it's fun. I'd also suggest turning off messages from shopping apps.\n\nWhen I was a student, I decided to keep my savings in a separate bank account. I couldn't spend that money easily, so I managed to save quite a lot by the end of the year.\n\nGood luck, and let me know if you need help!\n\nBest wishes,\nSarah",
+          "Hi Felix,\n\nThanks for your email. Don't worry, it happens to everyone in their first month! London is full of cafés and shops, so it's easy to spend too much.\n\nHere's my advice. First, try to make a simple budget at the start of every month and write down everything you buy. Second, avoid eating out every day. Cooking with your roommates is much cheaper, and it's fun. I'd also suggest turning off messages from shopping apps.\n\nWhen I was a student, I decided to keep my savings in a separate bank account. I couldn't spend that money easily, so I managed to save quite a lot by the end of the year.\n\nGood luck, and let me know if you need help!\n\nBest wishes,\nSarah",
       },
       {
         label: "Writing 2 · IELTS Task 2 (short version): discussion essay",
@@ -378,14 +378,14 @@ export const B1_10: CourseUnit = {
       instruction: "Complete the sentences. Use one or two words in each gap.",
       items: [
         "I can't [[afford]] to buy a new phone this year, so I'll keep my old one.",
-        "My brother has decided [[to]] save for a motorbike.",
+        "My brother has decided [[to]] save for a car.",
         "We usually eat [[out]] on Friday evenings.",
         "Do you mind (wait) [[waiting]] for five minutes?",
-        "On [[average]], students spend 40,000 dong a day on lunch.",
+        "On [[average]], students spend £4 a day on lunch.",
         "Thirty-five [[per cent|percent]] of the people managed to save regularly.",
       ],
     },
   ],
 
-  vnTip: "Ghi chi tiêu mỗi ngày bằng tiếng Anh vào một cuốn sổ nhỏ: \"I spent 35,000 dong on lunch.\" Cuối tuần, đọc to các con số và phần trăm. Học động từ theo cặp: enjoy doing, decide to do.",
+  vnTip: "Ghi chi tiêu mỗi ngày bằng tiếng Anh vào một cuốn sổ nhỏ: \"I spent £5 on lunch.\" Cuối tuần, đọc to các con số và phần trăm. Học động từ theo cặp: enjoy doing, decide to do.",
 };

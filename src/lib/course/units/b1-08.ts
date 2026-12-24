@@ -22,21 +22,21 @@ export const B1_08: CourseUnit = {
     intro: "Work with a partner. Think of the best trip you have ever taken.",
     questions: [
       "Where did you go, and who did you go with?",
-      "What is one place in Vietnam that every visitor should see? Why?",
+      "What is one place in your country that every visitor should see? Why?",
       "Do you prefer busy places with lots to do or quiet places where you can relax?",
     ],
   },
 
   reading: {
-    title: "Three slow days in Quy Nhơn",
-    lead: "Travel blogger Natalie was tired of crowded holiday towns. This summer, she took the night train south to a city that many travellers still miss.",
+    title: "Three slow days in Whitby",
+    lead: "Travel blogger Natalie was tired of crowded holiday towns. This summer, she took the early train north to a town that many travellers still miss.",
     paras: [
-      "Everyone I know has been to Đà Nẵng or Nha Trang, so this summer I wanted a beach town that wasn't full of tour groups. A friend who grew up nearby told me about Quy Nhơn, a quiet coastal city in central Vietnam. I took the night train from Hà Nội, and the next afternoon I was sitting by the sea with a glass of fresh coconut juice.",
-      "I stayed at Sóng Nhỏ, a family guesthouse which is just two streets from the beach. My room cost 350,000 đồng a night, and breakfast was included. The owner, Mrs Thornton, is a woman who seems to know everybody in town. On my first evening, she drew me a map of the places that only local people know about.",
-      "On day two, I hired a motorbike and rode north along the coast road. The views were amazing: green hills on one side and bright blue water on the other. My favourite stop was a windy bay where you can walk along the cliffs above the sea. Go early in the morning, because by eleven o'clock the sun is very strong and there is almost no shade.",
-      "That afternoon, I took a small boat to a beach which has the clearest water I have ever seen. The trip cost 150,000 đồng, and a boatman whose family has fished here for generations showed us where to swim with the fish. If you go, take your own water and snacks. The few stalls on the beach are expensive.",
-      "Quy Nhơn is also a great place for people who love seafood. Every evening, I ate at a street restaurant where you choose your fish, crab or shellfish from a bucket and the cook prepares it in front of you. Dinner for two people was about 300,000 đồng. The grilled scallops with spring onion were the best thing I ate all week.",
-      "Is there anything I didn't like? The city has started to change. New hotels are going up along the beach, and some of the old fishing areas have become building sites. My advice? Visit soon, travel slowly, and choose places that are run by local families. That way, your money stays in the town that you came to enjoy.",
+      "Everyone I know has been to Brighton or Newquay, so this summer I wanted a beach town that wasn't full of tour groups. A friend who grew up nearby told me about Whitby, a quiet fishing town on the Yorkshire coast. I took the early train from London, and by the afternoon I was sitting by the sea with a cup of hot tea.",
+      "I stayed at Little Wave, a family guesthouse which is just two streets from the beach. My room cost £70 a night, and breakfast was included. The owner, Mrs Thornton, is a woman who seems to know everybody in town. On my first evening, she drew me a map of the places that only local people know about.",
+      "On day two, I hired a bike and rode north along the coast road. The views were amazing: green hills on one side and bright blue water on the other. My favourite stop was a windy bay where you can walk along the cliffs above the sea. Go early in the morning, because by eleven o'clock the sun can be very strong and there is almost no shade.",
+      "That afternoon, I took a small boat to a beach which has the most beautiful cliffs I have ever seen. The trip cost £15, and a boatman whose family has fished here for generations showed us where to watch the seals. If you go, take your own water and snacks. The few stalls on the beach are expensive.",
+      "Whitby is also a great place for people who love seafood. Every evening, I ate at a harbour restaurant where you choose your fish, crab or shellfish from a bucket and the cook prepares it in front of you. Dinner for two people was about £50. The grilled scallops with spring onion were the best thing I ate all week.",
+      "Is there anything I didn't like? The town has started to change. New hotels are going up along the beach, and some of the old fishing areas have become building sites. My advice? Visit soon, travel slowly, and choose places that are run by local families. That way, your money stays in the town that you came to enjoy.",
     ],
     words: 0,
     tasks: [
@@ -45,7 +45,7 @@ export const B1_08: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Why did Natalie choose Quy Nhơn?", options: ["She wanted somewhere less crowded.", "It was the cheapest place to fly to.", "Her family lives there."], answer: 0 },
+          { q: "Why did Natalie choose Whitby?", options: ["She wanted somewhere less crowded.", "It was the cheapest place to fly to.", "Her family lives there."], answer: 0 },
           { q: "What did Mrs Thornton do on the first evening?", options: ["She cooked dinner for the writer.", "She drew a map of local places.", "She took the writer to the beach."], answer: 1 },
           { q: "What is the writer's advice at the end?", options: ["Stay in the new hotels by the beach.", "Visit in winter, when it is quiet.", "Use businesses that local families run."], answer: 2 },
         ],
@@ -56,9 +56,9 @@ export const B1_08: CourseUnit = {
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
-          { q: "The writer travelled to Quy Nhơn by plane.", answer: "FALSE" },
+          { q: "The writer travelled to Whitby by plane.", answer: "FALSE" },
           { q: "Breakfast was included in the price of the room.", answer: "TRUE" },
-          { q: "The writer had ridden a motorbike many times before this trip.", answer: "NOT GIVEN" },
+          { q: "The writer had ridden a bike along the coast many times before this trip.", answer: "NOT GIVEN" },
           { q: "The boatman's family has fished in the area for a long time.", answer: "TRUE" },
           { q: "The stalls on the beach sell cheap food and drinks.", answer: "FALSE" },
         ],
@@ -86,11 +86,11 @@ export const B1_08: CourseUnit = {
         title: "IELTS Reading: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
-          "The writer travelled from Hà Nội on the [[night train]].",
-          "Sóng Nhỏ guesthouse is two streets from the [[beach]].",
-          "A room at the guesthouse cost [[350,000 đồng|350,000]] a night.",
+          "The writer travelled from London on the [[early train]].",
+          "Little Wave guesthouse is two streets from the [[beach]].",
+          "A room at the guesthouse cost [[£70|70]] a night.",
           "The writer's favourite stop on the coast road was a [[windy bay]].",
-          "At the street restaurant, customers choose their seafood from a [[bucket]].",
+          "At the harbour restaurant, customers choose their seafood from a [[bucket]].",
         ],
       },
     ],
@@ -98,15 +98,15 @@ export const B1_08: CourseUnit = {
 
   vocab: {
     items: [
-      ["coastal", "adj", "near the sea", "Hải Phòng is a busy coastal city."],
+      ["coastal", "adj", "near the sea", "Liverpool is a busy coastal city."],
       ["tour group", "noun", "a group of tourists who travel together, often with a guide", "A big tour group arrived, and the museum suddenly got very noisy."],
       ["guesthouse", "noun", "a small, cheap hotel, often run by a family", "We stayed in a guesthouse near the old town."],
-      ["book", "verb", "arrange to have a room, ticket or table at a future time", "You should book your train ticket early before Tết."],
+      ["book", "verb", "arrange to have a room, ticket or table at a future time", "You should book your train ticket early before Christmas."],
       ["hire", "verb", "pay to use something for a short time", "We hired bicycles and rode around the lake."],
       ["view", "noun", "what you can see from a place", "Our room had a view of the mountains."],
       ["cliff", "noun", "a high, steep side of rock, often next to the sea", "Don't walk too close to the edge of the cliff."],
       ["shade", "noun", "an area that the sun does not reach", "Let's sit in the shade of that big tree."],
-      ["stall", "noun", "a small table or shop in a market or on the street", "She bought a bánh mì from a stall outside the station."],
+      ["stall", "noun", "a small table or shop in a market or on the street", "She bought a sandwich from a stall outside the station."],
       ["local", "adj", "from or in the area where you are", "Try the local food. It's cheaper and tastier."],
       ["crowded", "adj", "full of people", "The market is very crowded on Sunday mornings."],
       ["sightseeing", "noun", "visiting famous or interesting places as a tourist", "We did some sightseeing in the morning and rested in the afternoon."],
@@ -119,9 +119,9 @@ export const B1_08: CourseUnit = {
         instruction: "Complete each sentence with a word from the list above. Change the form if you need to.",
         items: [
           "We [[hired]] bicycles and rode around the old town.",
-          "It was so hot that we sat in the [[shade]] and drank sugarcane juice.",
+          "It was so hot that we sat in the [[shade]] and drank lemonade.",
           "From the top of the hill, there is a wonderful [[view]] of the rice fields.",
-          "The train station was so [[crowded]] before Tết that we could hardly move.",
+          "The train station was so [[crowded]] before Christmas that we could hardly move.",
           "Remember to [[book]] the hotel early, because it's a holiday weekend.",
           "We didn't go to a restaurant. We ate at a small [[stall]] in the night market.",
         ],
@@ -133,11 +133,11 @@ export const B1_08: CourseUnit = {
     title: "Defining relative clauses: who, which, that, where, whose",
     notice: "Find these phrases in the text. Does each one tell us about a person, a thing or a place? A friend who grew up nearby / a family guesthouse which is just two streets from the beach / a windy bay where you can walk along the cliffs / a boatman whose family has fished here for generations",
     rules: [
-      ["who / that for people", "A friend who grew up nearby told me about Quy Nhơn.", "The clause tells us which person we mean. who is more common than that for people."],
-      ["which / that for things", "a beach which has the clearest water I have ever seen", "The clause tells us which thing we mean. that is more common in speech."],
-      ["where for places", "a street restaurant where you choose your fish", "where = in / at that place. The clause has its own subject (you choose)."],
+      ["who / that for people", "A friend who grew up nearby told me about Whitby.", "The clause tells us which person we mean. who is more common than that for people."],
+      ["which / that for things", "a beach which has the most beautiful cliffs I have ever seen", "The clause tells us which thing we mean. that is more common in speech."],
+      ["where for places", "a harbour restaurant where you choose your fish", "where = in / at that place. The clause has its own subject (you choose)."],
       ["whose for possession", "a boatman whose family has fished here for generations", "whose = his / her / their. It connects a person to something that belongs to them."],
-      ["Leaving out the pronoun", "Everyone I know has been to Đà Nẵng or Nha Trang", "When who / which / that is the OBJECT of the clause, you can leave it out: everyone (that) I know."],
+      ["Leaving out the pronoun", "Everyone I know has been to Brighton or Newquay", "When who / which / that is the OBJECT of the clause, you can leave it out: everyone (that) I know."],
     ],
     signals: {
       head: ["Pronoun", "Use for", "Example"],
@@ -151,9 +151,9 @@ export const B1_08: CourseUnit = {
     },
     vn: "Tiếng Việt hay dùng \"mà\" hoặc không dùng từ nối (\"người bạn lớn lên ở đó\"), nên người học hay viết \"I have a friend lives in Huế\". Khi đại từ quan hệ làm chủ ngữ của mệnh đề, không được bỏ nó: a friend who lives in Huế.",
     trap: [
-      { wrong: "I have a friend lives in Đà Lạt.", right: "I have a friend who lives in Đà Lạt.", why: "When the relative pronoun is the subject of the clause, you cannot leave it out." },
+      { wrong: "I have a friend lives in Harrogate.", right: "I have a friend who lives in Harrogate.", why: "When the relative pronoun is the subject of the clause, you cannot leave it out." },
       { wrong: "She's the guide which showed us the caves.", right: "She's the guide who showed us the caves.", why: "Use who or that for people, not which." },
-      { wrong: "Hội An is a town which many tourists visit it every year.", right: "Hội An is a town which many tourists visit every year.", why: "which already means \"it\", so do not add it again." },
+      { wrong: "Bath is a town which many tourists visit it every year.", right: "Bath is a town which many tourists visit every year.", why: "which already means \"it\", so do not add it again." },
     ],
     practice: [
       {
@@ -161,11 +161,11 @@ export const B1_08: CourseUnit = {
         title: "A. Choose the correct word",
         instruction: "Choose the best answer.",
         items: [
-          { q: "The man ___ sells coconuts on the beach is very friendly.", options: ["who", "which", "where"], answer: 0 },
+          { q: "The man ___ sells ice cream on the beach is very friendly.", options: ["who", "which", "where"], answer: 0 },
           { q: "This is the café ___ we met for the first time.", options: ["which", "where", "who"], answer: 1 },
           { q: "I lost the camera ___ my father gave me.", options: ["who", "where", "that"], answer: 2 },
           { q: "She's the girl ___ brother works as a tour guide.", options: ["who", "whose", "which"], answer: 1 },
-          { q: "Đà Lạt is a city ___ is famous for its flowers.", options: ["where", "who", "which"], answer: 2 },
+          { q: "Harrogate is a city ___ is famous for its flowers.", options: ["where", "who", "which"], answer: 2 },
         ],
       },
       {
@@ -175,7 +175,7 @@ export const B1_08: CourseUnit = {
         items: [
           "A tour guide is a person [[who|that]] shows visitors around a place.",
           "Is this the hotel [[where]] you stayed last year?",
-          "The train [[which|that]] leaves at 8 p.m. arrives in Huế the next morning.",
+          "The train [[which|that]] leaves at 8 p.m. arrives in York the next morning.",
           "I met a woman [[whose]] daughter is in my class.",
           "We found a small restaurant [[where]] the owner cooks everything herself.",
         ],
@@ -206,21 +206,21 @@ export const B1_08: CourseUnit = {
 
   listening: {
     title: "Planning a weekend away",
-    context: "You will hear two friends, Holly and Ben, planning a weekend trip from Hà Nội to Ninh Bình.",
+    context: "You will hear two friends, Holly and Ben, planning a weekend trip from London to Malham.",
     speakers: {
-      "Holly": "female, Vietnamese, office worker in her twenties, organised and cheerful",
-      Ben: "male, Australian, English teacher in Hà Nội, relaxed",
+      "Holly": "female, office worker in her twenties, organised and cheerful",
+      Ben: "male, Australian, English teacher in London, relaxed",
     },
     script: [
       ["Holly", "So, Ben, are we still going away next weekend?"],
       ["Ben", "Definitely. I really need to get out of the city. Where were you thinking?"],
-      ["Holly", "What about Ninh Bình? It's only about two hours by bus, and there's lots to do."],
+      ["Holly", "What about the Wye Valley? It's only about three hours by bus, and there's lots to do."],
       ["Ben", "Sounds good. But isn't it really crowded at weekends?"],
       ["Holly", "Some parts are. The boat trips get busy, especially in the afternoon. So I think we should take the first boat on Saturday, at seven o'clock."],
       ["Ben", "Seven? That's early!"],
       ["Holly", "I know, but the river's beautiful in the morning, and it's cooler. Trust me."],
       ["Ben", "OK, OK. And where are we going to stay?"],
-      ["Holly", "I found a homestay that has free bikes for guests. It's run by a family who also grows rice, so the rooms look out over the fields. It's four hundred thousand a night for a room with two beds."],
+      ["Holly", "I found a homestay that has free bikes for guests. It's run by a family who also keeps sheep, so the rooms look out over the fields. It's eighty pounds a night for a room with two beds."],
       ["Ben", "That's not bad at all. Should we book it now?"],
       ["Holly", "Yeah, I'll do it tonight. They've only got three rooms."],
       ["Ben", "And what about sightseeing? I don't want to spend the whole weekend in a boat."],
@@ -228,8 +228,8 @@ export const B1_08: CourseUnit = {
       ["Ben", "Perfect. Is there a viewpoint somewhere? I'd love to take some photos."],
       ["Holly", "There's a hill with about five hundred steps. From the top, you can see the whole valley."],
       ["Ben", "Five hundred steps! I'd better start training."],
-      ["Holly", "You'll be fine. Oh, and we have to try the goat. It's the dish that Ninh Bình is famous for."],
-      ["Ben", "Goat? Hmm, I'll try anything once. So, how are we getting there?"],
+      ["Holly", "You'll be fine. Oh, and we have to try the local trout. It's the dish that the valley is famous for."],
+      ["Ben", "Trout? Hmm, I'll try anything once. So, how are we getting there?"],
       ["Holly", "There's a bus at half past five on Friday evening. We can go straight after work and sleep at the homestay."],
       ["Ben", "Great. Then we'll be ready for that seven o'clock boat."],
     ],
@@ -241,7 +241,7 @@ export const B1_08: CourseUnit = {
         items: [
           { q: "Why does Holly want to take the first boat?", options: ["It is cheaper.", "It is quieter and cooler.", "The later boats are full."], answer: 1 },
           { q: "Why is the cave a good place to visit?", options: ["It isn't in the guidebooks, so it's quiet.", "Ben has seen photos of it.", "It is next to the homestay."], answer: 0 },
-          { q: "When will they travel to Ninh Bình?", options: ["early on Saturday morning", "on Sunday", "on Friday after work"], answer: 2 },
+          { q: "When will they travel to the Wye Valley?", options: ["early on Saturday morning", "on Sunday", "on Friday after work"], answer: 2 },
         ],
       },
       {
@@ -249,9 +249,9 @@ export const B1_08: CourseUnit = {
         title: "IELTS Listening: Note completion",
         instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
-          "Journey by bus: about [[2|two]] hours",
-          "Homestay: run by a family who also grows [[rice]]",
-          "Price: [[400,000|four hundred thousand]] đồng a night for a room with two beds",
+          "Journey by bus: about [[3|three]] hours",
+          "Homestay: run by a family who also keeps [[sheep]]",
+          "Price: £[[80|eighty]] a night for a room with two beds",
           "Number of rooms at the homestay: [[3|three]]",
           "Saturday afternoon: cycle to a [[cave]]",
           "Hill with a view: about [[500|five hundred]] steps",
@@ -269,7 +269,7 @@ export const B1_08: CourseUnit = {
     ],
     drill: [
       "I stayed_in_a small guesthouse.",
-      "We hired_a motorbike_and rode_along the coast.",
+      "We hired_a bike_and rode_along the coast.",
       "Get_up early and book_a boat.",
       "It's_a place_I'd love to visit_again.",
       "We took the night_train.",
@@ -306,16 +306,16 @@ export const B1_08: CourseUnit = {
       explain: "and explain why you would like to go back.",
     },
     notes: [
-      "Mộc Châu, Sơn La: 4 or 5 hours by car",
+      "Keswick, Herefordshire: 4 or 5 hours by car",
       "last December, with my family, 3 days",
       "homestay run by a Thái family; owner's cooking amazing",
-      "tea hills, fields of white flowers, fresh milk",
+      "green hills, fields of sheep, fresh milk",
       "go back: peaceful, relaxed; next time in spring",
     ],
     model: {
       band: "around Band 6",
       text:
-        "I'd like to talk about Mộc Châu, a highland area in Sơn La province. It's about four or five hours by car from Hà Nội, so it's a popular place for a weekend trip.\n\nI went there last December with my parents and my younger sister, and we stayed for three days. We stayed in a homestay that was run by a Thái family. The owner was a man whose cooking was amazing, and every evening we ate dinner together around a fire.\n\nDuring the day, we walked through the tea hills, which were really green, even in winter. We also visited some fields where white flowers grow, and I took hundreds of photos. My sister's favourite thing was the fresh milk that you can buy everywhere.\n\nI'd really like to go back because it was so peaceful. In Hà Nội, I'm always busy, but in Mộc Châu, I felt really relaxed. Next time, I'd like to go in spring, when the plum trees are in flower.",
+        "I'd like to talk about Keswick, a small town in the Lake District. It's about four or five hours by car from London, so it's a popular place for a weekend trip.\n\nI went there last December with my parents and my younger sister, and we stayed for three days. We stayed in a homestay that was run by a farming family. The owner was a man whose cooking was amazing, and every evening we ate dinner together around a fire.\n\nDuring the day, we walked through the hills, which were really green, even in winter. We also walked round a lake, and I took hundreds of photos. My sister's favourite thing was the fresh milk that you can buy everywhere.\n\nI'd really like to go back because it was so peaceful. In London, I'm always busy, but in Keswick, I felt really relaxed. Next time, I'd like to go in spring, when the lambs are born.",
     },
     part3: [
       "Why do people enjoy visiting new places?",
@@ -347,7 +347,7 @@ export const B1_08: CourseUnit = {
           { role: "Close", idea: "Ask for an answer; sign off", develop: ["What do you think? Let me know by…", "See you,"] },
         ],
         model:
-          "Hi Kevin,\n\nI've got an idea for our trip in June. How about Mai Châu? It's a green valley which is only about three and a half hours from Hà Nội by bus.\n\nWe could take the early bus on Saturday morning. My aunt knows a family who has a homestay in a traditional stilt house, so we could stay there. It's cheap, and dinner is included.\n\nThere are two things I really want to do. First, we can hire bikes and ride through the rice fields to the villages where people make colourful scarves. Second, there's a small market that opens on Sunday morning, so we could buy presents for our families.\n\nWhat do you think? Let me know by Friday.\n\nSee you,\nFinn",
+          "Hi Kevin,\n\nI've got an idea for our trip in June. How about Grasmere? It's a green valley which is only about three and a half hours from London by bus.\n\nWe could take the early bus on Saturday morning. My aunt knows a family who has a homestay in a traditional stilt house, so we could stay there. It's cheap, and dinner is included.\n\nThere are two things I really want to do. First, we can hire bikes and ride through the rice fields to the villages where people make colourful scarves. Second, there's a small market that opens on Sunday morning, so we could buy presents for our families.\n\nWhat do you think? Let me know by Friday.\n\nSee you,\nFinn",
       },
       {
         label: "Writing 2 · IELTS Task 2 (short version)",
@@ -370,9 +370,9 @@ export const B1_08: CourseUnit = {
 
   study: {
     grammar: [
-      ["who for people", "A friend who grew up nearby told me about Quy Nhơn", "who + verb: tells us which person"],
-      ["which for things", "a beach which has the clearest water I have ever seen", "which / that + verb: tells us which thing"],
-      ["where for places", "a street restaurant where you choose your fish", "where + subject + verb: what happens in that place"],
+      ["who for people", "A friend who grew up nearby told me about Whitby", "who + verb: tells us which person"],
+      ["which for things", "a beach which has the most beautiful cliffs I have ever seen", "which / that + verb: tells us which thing"],
+      ["where for places", "a harbour restaurant where you choose your fish", "where + subject + verb: what happens in that place"],
       ["whose for possession", "a boatman whose family has fished here for generations", "whose + noun: something that belongs to the person"],
     ],
     vocab: [
@@ -386,16 +386,16 @@ export const B1_08: CourseUnit = {
     phrases: [
       "a quiet coastal city",
       "breakfast was included",
-      "hired a motorbike",
+      "hired a bike",
       "the views were amazing",
-      "the clearest water I have ever seen",
+      "the most beautiful cliffs I have ever seen",
       "run by local families",
       "in front of you",
-      "the dish that Ninh Bình is famous for",
+      "the dish that Malham is famous for",
     ],
     sentences: [
       "Visit soon, travel slowly, and choose places that are run by local families.",
-      "My room cost 350,000 đồng a night, and breakfast was included.",
+      "My room cost £70 a night, and breakfast was included.",
       "The main advantage is that tourism creates jobs.",
     ],
   },
@@ -407,10 +407,10 @@ export const B1_08: CourseUnit = {
       instruction: "Complete the sentences. Use one or two words in each gap.",
       items: [
         "The man [[who|that]] owns this café is my uncle.",
-        "Sa Pa is a town [[where]] you can see mountains from every street.",
+        "Snowdonia is a town [[where]] you can see mountains from every street.",
         "We [[hired|rented]] a boat for two hours and explored the bay.",
-        "Is this the bag [[which|that]] you bought in Hội An?",
-        "I have a friend [[whose]] parents run a guesthouse in Huế.",
+        "Is this the bag [[which|that]] you bought in Bath?",
+        "I have a friend [[whose]] parents run a guesthouse in York.",
         "The beach was so [[crowded]] that we couldn't find a place to sit.",
       ],
     },

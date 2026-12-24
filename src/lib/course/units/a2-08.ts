@@ -29,11 +29,11 @@ export const A2_08: CourseUnit = {
 
   reading: {
     title: "Big dreams, first steps",
-    lead: "We asked three young people in Hà Nội about their plans for this year and their dreams for the future.",
+    lead: "We asked three young people in London about their plans for this year and their dreams for the future.",
     paras: [
-      "Peter is nineteen, and he works in his family's noodle shop in Đống Đa. \"My dream is to open a small bakery,\" he says. \"I'm going to save money for two years. Next month, I'm starting a baking course on Saturday mornings. My teacher is a French chef, so I'm going to learn a lot!\"",
+      "Peter is nineteen, and he works in his family's noodle shop in Islington. \"My dream is to open a small bakery,\" he says. \"I'm going to save money for two years. Next month, I'm starting a baking course on Saturday mornings. My teacher is a French chef, so I'm going to learn a lot!\"",
       "Mia is seventeen, and she wants to become a doctor. \"I'm going to study very hard for my final exams this year,\" she says. \"I'm not going to watch so much TV! On Sunday, I'm meeting a medical student from my old school. She's going to tell me about life at medical university.\"",
-      "Lucas is from Canada, and he teaches English in Hà Nội. He has a big plan for the summer. \"I'm going to cycle from Hà Nội to Hồ Chí Minh City,\" he says. \"I'm leaving on 1 July, and two friends are coming with me. We're going to stay in small guest houses and eat a lot of street food. I'm going to write a blog about the journey, too.\"",
+      "Lucas is from Canada, and he teaches English in London. He has a big plan for the summer. \"I'm going to cycle from London to Glasgow,\" he says. \"I'm leaving on 1 July, and two friends are coming with me. We're going to stay in small guest houses and eat a lot of street food. I'm going to write a blog about the journey, too.\"",
       "Do they ever worry about their plans? \"Of course,\" says Peter. \"But a dream is just a dream until you start. So I'm going to start now.\" Then he looks at his phone. \"Oh no, it's six o'clock! The shop is always busy at this time. I'll run back and help my mum!\"",
     ],
     words: 0,
@@ -45,7 +45,7 @@ export const A2_08: CourseUnit = {
         items: [
           { q: "What does Peter want to open?", options: ["a noodle shop", "a bakery", "a café"], answer: 1 },
           { q: "Who is Mia meeting on Sunday?", options: ["a doctor from a hospital", "her English teacher", "a medical student from her old school"], answer: 2 },
-          { q: "How is Lucas going to travel to Hồ Chí Minh City?", options: ["by bicycle", "by motorbike", "by train"], answer: 0 },
+          { q: "How is Lucas going to travel to Glasgow?", options: ["by bicycle", "by motorbike", "by train"], answer: 0 },
           { q: "Why does Peter leave quickly at the end?", options: ["He is late for his baking course.", "The noodle shop is busy.", "He has to meet Mia."], answer: 1 },
         ],
       },
@@ -81,11 +81,11 @@ export const A2_08: CourseUnit = {
       ["save", "verb", "keep money so that you can use it later", "I'm saving money for a new bike."],
       ["course", "noun", "a set of lessons about one subject", "My mum is doing a cooking course at the weekend."],
       ["final exams", "noun", "the important tests at the end of a school year or a course", "Students in Grade 12 are very busy before their final exams."],
-      ["guest house", "noun", "a small, cheap hotel, often run by a family", "We stayed in a friendly guest house in Mai Châu."],
+      ["guest house", "noun", "a small, cheap hotel, often run by a family", "We stayed in a friendly guest house in Grasmere."],
       ["invite", "verb", "ask someone to come to a party or an event", "Thanks for inviting me to your birthday party!"],
-      ["celebrate", "verb", "do something special and fun on an important day", "How does your family celebrate the Mid-Autumn Festival?"],
+      ["celebrate", "verb", "do something special and fun on an important day", "How does your family celebrate Christmas?"],
       ["free", "adjective", "not busy; with no plans", "Are you free on Friday evening?"],
-      ["pick up", "phrasal verb", "go somewhere by car or motorbike to collect someone", "My dad picks me up from school at five."],
+      ["pick up", "phrasal verb", "go somewhere by car to collect someone", "My dad picks me up from school at five."],
       ["look forward to", "phrase", "feel happy and excited about something in the future", "I'm looking forward to the summer holidays."],
     ],
     vn: "\"look forward to\" + V-ing hoặc danh từ: nói \"I'm looking forward to seeing you\", không nói \"to see you\". \"free\" ở đây nghĩa là \"rảnh\", không phải \"miễn phí\".",
@@ -171,13 +171,13 @@ export const A2_08: CourseUnit = {
     title: "A birthday picnic",
     context: "You will hear a phone call. Nina invites her friend Tom to a picnic for her sister's birthday.",
     speakers: {
-      "Nina": "female, Vietnamese, young adult, cheerful",
+      "Nina": "female, young adult, cheerful",
       Tom: "male, British, young adult, friendly",
     },
     script: [
       ["Nina", "Hi, Tom! It's Nina. Are you free this Saturday?"],
       ["Tom", "Saturday? Let me check. In the morning, I'm playing football with my brother, but I'm free after that. Why?"],
-      ["Nina", "It's my sister's eighteenth birthday, and we're going to celebrate with a picnic by West Lake. I'd like to invite you."],
+      ["Nina", "It's my sister's eighteenth birthday, and we're going to celebrate with a picnic by the Serpentine. I'd like to invite you."],
       ["Tom", "Oh, thanks! I'd love to come. What time does it start?"],
       ["Nina", "At four in the afternoon. We're going to cook some food at home and bring it."],
       ["Tom", "Great. What can I bring?"],
@@ -185,9 +185,9 @@ export const A2_08: CourseUnit = {
       ["Tom", "OK, I'll bring some mangoes. Where exactly are you meeting?"],
       ["Nina", "Near the big flower garden on the north side of the lake."],
       ["Tom", "I don't know that place. Can you send me a map?"],
-      ["Nina", "Sure, I'll send one now. Oh, wait, I'm riding past your street at half past three. I'll pick you up on my motorbike!"],
+      ["Nina", "Sure, I'll send one now. Oh, wait, I'm driving past your street at half past three. I'll pick you up in my car!"],
       ["Tom", "Perfect. So, what's your sister going to do after school? Is she going to university?"],
-      ["Nina", "Yes, she's going to study music in Huế. She's leaving in September."],
+      ["Nina", "Yes, she's going to study music in York. She's leaving in September."],
       ["Tom", "Wow. So the picnic is a goodbye party, too!"],
       ["Nina", "Exactly. Oh, and one more thing. Please don't tell her about the cake. It's a surprise."],
       ["Tom", "Don't worry, I won't say a word. I'm really looking forward to it!"],
@@ -199,9 +199,9 @@ export const A2_08: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why is Nina calling Tom?", options: ["to invite him to a birthday picnic", "to ask him to play football", "to plan a trip to Huế"], answer: 0 },
+          { q: "Why is Nina calling Tom?", options: ["to invite him to a birthday picnic", "to ask him to play football", "to plan a trip to York"], answer: 0 },
           { q: "What is Tom going to bring?", options: ["a cake", "some mangoes", "a map"], answer: 1 },
-          { q: "What is Nina's sister going to do in September?", options: ["start a job", "visit her grandparents", "study music in Huế"], answer: 2 },
+          { q: "What is Nina's sister going to do in September?", options: ["start a job", "visit her grandparents", "study music in York"], answer: 2 },
         ],
       },
       {
@@ -212,7 +212,7 @@ export const A2_08: CourseUnit = {
           "Tom on Saturday morning: playing [[football]] with his brother",
           "The party is for the sister's [[eighteenth|18th]] birthday",
           "Start time: [[four|4]] p.m.",
-          "Meeting place: near the big flower [[garden]], West Lake",
+          "Meeting place: near the big flower [[garden]], Hyde Park",
           "Tom is going to bring: [[mangoes]]",
           "Don't tell the sister about the [[cake]]",
         ],
@@ -266,14 +266,14 @@ export const A2_08: CourseUnit = {
       points: ["what the plan is", "when you are going to do it", "what you are going to do first"],
       explain: "and say why this plan is important to you.",
     },
-    notes: ["learn to swim: I'm twenty and I can't swim!", "this summer: sports centre near my house", "lessons start 3 July: Monday and Wednesday evenings", "first: buy goggles; August: Cửa Lò beach with my family", "why: a bit scared of water; want to be safe and enjoy the beach"],
+    notes: ["learn to swim: I'm twenty and I can't swim!", "this summer: sports centre near my house", "lessons start 3 July: Monday and Wednesday evenings", "first: buy goggles; August: Skegness beach with my family", "why: a bit scared of water; want to be safe and enjoy the beach"],
     model: {
       band: "around Band 4",
       text:
-        "I'm going to talk about my plan for this summer. I'm going to learn to swim. It sounds funny, but I am twenty years old and I can't swim! I'm going to take lessons at a sports centre near my house. I'm starting on 3 July, and the lessons are every Monday and Wednesday evening. First, I'm going to buy some goggles. Then, in August, my family is going to Cửa Lò beach, and I want to swim in the sea with my little brother. This plan is important to me because I am a bit scared of water. I want to be safe, and I want to enjoy the beach.",
+        "I'm going to talk about my plan for this summer. I'm going to learn to swim. It sounds funny, but I am twenty years old and I can't swim! I'm going to take lessons at a sports centre near my house. I'm starting on 3 July, and the lessons are every Monday and Wednesday evening. First, I'm going to buy some goggles. Then, in August, my family is going to Skegness beach, and I want to swim in the sea with my little brother. This plan is important to me because I am a bit scared of water. I want to be safe, and I want to enjoy the beach.",
     },
     part3: [
-      "What plans do young people in Vietnam often have after school?",
+      "What plans do young people in your country often have after school?",
       "Is it important to have a dream? Why?",
       "Is it better to plan everything or to decide at the last minute?",
     ],
@@ -302,7 +302,7 @@ export const A2_08: CourseUnit = {
           { role: "Close", idea: "Ask for a reply", develop: ["Let me know,"] },
         ],
         model:
-          "Hi Lily,\n\nAre you free next Sunday? My cousin and I are going to the flower festival in Thống Nhất Park. It starts at nine in the morning, and there's going to be music and a food market. Would you like to come with us? We're meeting at the main gate at half past eight. Or I'll pick you up on my motorbike!\n\nLet me know,\nSarah",
+          "Hi Lily,\n\nAre you free next Sunday? My cousin and I are going to the flower festival in Hyde Park. It starts at nine in the morning, and there's going to be music and a food market. Would you like to come with us? We're meeting at the main gate at half past eight. Or my dad can pick you up in his car!\n\nLet me know,\nSarah",
         trap: "For an arrangement with a time and a place, use the present continuous: \"We're meeting at the main gate at half past eight\", not \"We meet\" or \"We will meet\".",
       },
       {
@@ -318,7 +318,7 @@ export const A2_08: CourseUnit = {
           { role: "Close", idea: "Sign off", develop: ["See you soon,"] },
         ],
         model:
-          "Hi Ben,\n\nThanks for the invitation! I'd love to come, but I'm afraid I can't. On Saturday afternoon, I'm visiting my grandparents in Bắc Ninh. My grandmother is cooking a special lunch for my birthday.\n\nAre you free on Sunday morning? We could play badminton in the park. I'll bring the rackets.\n\nSee you soon,\nKevin",
+          "Hi Ben,\n\nThanks for the invitation! I'd love to come, but I'm afraid I can't. On Saturday afternoon, I'm visiting my grandparents in Coventry. My grandmother is cooking a special lunch for my birthday.\n\nAre you free on Sunday morning? We could play badminton in the park. I'll bring the rackets.\n\nSee you soon,\nKevin",
       },
     ],
   },

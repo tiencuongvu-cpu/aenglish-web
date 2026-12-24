@@ -13,10 +13,10 @@ export const A2_TEST: CourseCheck = {
   reading: {
     title: "From the rice fields to the bakery",
     paras: [
-      "Fiona was born in 1995 in a small village near Thái Bình. Her parents were rice farmers, and life was quiet. \"I didn't have much money as a child,\" she says, \"but I had a lot of time to help my grandmother in the kitchen. She taught me how to make cakes.\"",
-      "In 2013, Fiona moved to Hà Nội to study accounting. The city was noisier and more expensive than her village, and at first she felt lonely. One evening, while she was walking home from class, she saw a small bakery with a sign in the window: \"Weekend help wanted\". She went in and asked for the job.",
+      "Fiona was born in 1995 in a small village near Norfolk. Her parents were rice farmers, and life was quiet. \"I didn't have much money as a child,\" she says, \"but I had a lot of time to help my grandmother in the kitchen. She taught me how to make cakes.\"",
+      "In 2013, Fiona moved to London to study accounting. The city was noisier and more expensive than her village, and at first she felt lonely. One evening, while she was walking home from class, she saw a small bakery with a sign in the window: \"Weekend help wanted\". She went in and asked for the job.",
       "Fiona worked there every weekend for four years. She had to start at five in the morning, but she loved it. After she graduated, she worked in an office for two years, but she was bored. \"I wasn't interested in numbers,\" she laughs. \"I wanted to bake.\"",
-      "In 2021, she opened her own bakery, Bánh Nhà Quê. It is one of the most popular bakeries in her street, and it uses no plastic bags. Customers have to bring their own bags or buy a paper one.",
+      "In 2021, she opened her own bakery, Country Kitchen. It is one of the most popular bakeries in her street, and it uses no plastic bags. Customers have to bring their own bags or buy a paper one.",
       "Have her plans changed? \"Next year, I'm going to open a second shop,\" she says. \"If it goes well, I'll teach baking classes for children too.\"",
     ],
     tasks: [
@@ -25,8 +25,8 @@ export const A2_TEST: CourseCheck = {
         title: "A. Read and choose",
         instruction: "Choose the correct answer.",
         items: [
-          { q: "Who taught Fiona how to make cakes?", options: ["her mother", "her grandmother", "a baker in Hà Nội"], answer: 1 },
-          { q: "How did Fiona feel when she first moved to Hà Nội?", options: ["lonely", "excited", "bored"], answer: 0 },
+          { q: "Who taught Fiona how to make cakes?", options: ["her mother", "her grandmother", "a baker in London"], answer: 1 },
+          { q: "How did Fiona feel when she first moved to London?", options: ["lonely", "excited", "bored"], answer: 0 },
           { q: "Why did Fiona leave her office job?", options: ["The pay was too low.", "She moved back to her village.", "She wasn't interested in the work."], answer: 2 },
         ],
       },
@@ -38,8 +38,8 @@ export const A2_TEST: CourseCheck = {
         items: [
           { q: "Fiona's parents grew rice.", answer: "TRUE" },
           { q: "Fiona found the job at the bakery on the internet.", answer: "FALSE" },
-          { q: "Bánh Nhà Quê sells cakes to hotels.", answer: "NOT GIVEN" },
-          { q: "Customers at Bánh Nhà Quê can buy a paper bag.", answer: "TRUE" },
+          { q: "Country Kitchen sells cakes to hotels.", answer: "NOT GIVEN" },
+          { q: "Customers at Country Kitchen can buy a paper bag.", answer: "TRUE" },
         ],
       },
       {
@@ -47,7 +47,7 @@ export const A2_TEST: CourseCheck = {
         title: "C. Complete the sentences",
         instruction: "Write ONE or TWO WORDS from the text in each gap.",
         items: [
-          "In 2013, Fiona moved to Hà Nội to study [[accounting]].",
+          "In 2013, Fiona moved to London to study [[accounting]].",
           "At the first bakery, Fiona had to start work at [[five]] in the morning.",
           "Next year, Fiona is going to open a [[second shop]].",
         ],
@@ -81,7 +81,7 @@ export const A2_TEST: CourseCheck = {
         { q: "Hurry up! Everyone ___ for you.", options: ["waits", "is waiting", "wait"], answer: 1 },
         { q: "I ___ my homework yesterday evening.", options: ["did", "have done", "do"], answer: 0 },
         { q: "How ___ sugar do you put in your coffee?", options: ["many", "a lot", "much"], answer: 2 },
-        { q: "My village is ___ than Hà Nội.", options: ["smaller", "more small", "smallest"], answer: 0 },
+        { q: "My village is ___ than London.", options: ["smaller", "more small", "smallest"], answer: 0 },
         { q: "I ___ TV when my friend called me, so I didn't hear the phone at first.", options: ["watched", "was watching", "am watching"], answer: 1 },
         { q: "You ___ smoke in the hospital. It isn't allowed.", options: ["mustn't", "don't have to", "should"], answer: 0 },
         { q: "Have you ___ eaten durian?", options: ["never", "yet", "ever"], answer: 2 },
@@ -95,9 +95,9 @@ export const A2_TEST: CourseCheck = {
       title: "Part 3. Verb forms",
       instruction: "Complete the sentences with the correct form of the verb in brackets. Write one to four words in each gap.",
       items: [
-        "My sister (live) [[lives]] in Đà Lạt. She's a teacher there.",
+        "My sister (live) [[lives]] in Harrogate. She's a teacher there.",
         "Listen! Somebody (sing) [[is singing|'s singing]] in the next room.",
-        "We (go) [[went]] to Hạ Long Bay two years ago.",
+        "We (go) [[went]] to Cardigan Bay two years ago.",
         "It (rain) [[was raining]] when we left the cinema, so we took a taxi.",
         "I (never / try) [[have never tried|'ve never tried]] Indian food.",
         "(you / ever / see) [[Have you ever seen]] a panda?",
@@ -114,7 +114,7 @@ export const A2_TEST: CourseCheck = {
       items: [
         "How [[many]] people came to your party?",
         "Bikes are (cheap) [[cheaper]] than cars.",
-        "This is the [[most]] beautiful beach in Việt Nam.",
+        "This is the [[most]] beautiful beach in Cornwall.",
         "In my country, children [[have|need]] to wear a uniform at school.",
         "You look ill. You [[should|ought to|must]] see a doctor.",
         "I can't reach the top shelf. I'm not tall [[enough]].",
@@ -131,7 +131,7 @@ export const A2_TEST: CourseCheck = {
       instruction: "Each sentence has one mistake. Write the correct sentence.",
       items: [
         { q: "I am agree with you.", answer: "I agree with you." },
-        { q: "When did you moved to Hà Nội?", answer: "When did you move to Hà Nội?" },
+        { q: "When did you moved to London?", answer: "When did you move to London?" },
         { q: "There are too much cars in the city centre.", answer: "There are too many cars in the city centre." },
         { q: "She has gone to Japan last year.", answer: "She went to Japan last year." },
         { q: "If you will come early, we can talk.", answer: "If you come early, we can talk." },
@@ -154,7 +154,7 @@ export const A2_TEST: CourseCheck = {
       "You moved to a new town last month. Write an email to a friend. Describe the town, compare it with your old home, and tell your friend about your plans for next weekend.",
     target: "70–90 words",
     model:
-      "Hi Brian,\nHow are you? I moved to Vinh with my parents last month. It's smaller and quieter than Hà Nội, but the people are very friendly. There isn't much traffic, so I can cycle to school. The food here is great, too! I miss our football team, though.\nNext weekend, my cousins are visiting us. We're going to swim in the sea at Cửa Lò. If you have time in the summer, you should come and stay with us!\nBest wishes,\nAva",
+      "Hi Brian,\nHow are you? I moved to Vinh with my parents last month. It's smaller and quieter than London, but the people are very friendly. There isn't much traffic, so I can cycle to school. The food here is great, too! I miss our football team, though.\nNext weekend, my cousins are visiting us. We're going to swim in the sea at Skegness. If you have time in the summer, you should come and stay with us!\nBest wishes,\nAva",
   },
 
   vnTip:

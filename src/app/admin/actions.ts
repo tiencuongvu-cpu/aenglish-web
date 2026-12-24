@@ -196,7 +196,7 @@ export async function updateClass(classId: string, _prev: Result, formData: Form
   return { ok: "Saved." };
 }
 
-const COURSE_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2", "I5", "I7", "I8"];
+const COURSE_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2", "I5", "I7", "I8", "G9"];
 
 /** Which course a class studies (update 021). Its students then open that course and no other paid course. */
 export async function setClassCourse(classId: string, formData: FormData) {

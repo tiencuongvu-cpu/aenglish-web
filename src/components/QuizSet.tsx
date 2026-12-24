@@ -1,10 +1,15 @@
 "use client";
 
 import { useState } from "react";
-import type { QuizItem } from "@/lib/lesson";
+import { inline, type QuizItem } from "@/lib/lesson";
 import { ExerciseSaveLine, SavedAnswersBar, useExerciseSave, useSavedAnswers } from "./progress/LessonProgress";
 
 const LETTERS = "ABCDEFGH";
+
+/** Question and option text: **bold**, *italic* and ^^underlined^^ letters (pronunciation questions). */
+function Text({ text }: { text: string }) {
+  return <>{inline(text).map((p, i) => (p.b ? <strong key={i}>{p.t}</strong> : p.i ? <em key={i}>{p.t}</em> : p.u ? <u key={i} className="decoration-2 underline-offset-4">{p.t}</u> : <span key={i}>{p.t}</span>))}</>;
+}
 
 /** Multiple-choice questions that mark themselves. */
 export default function QuizSet({ items, ex }: { items: QuizItem[]; ex?: number }) {
@@ -28,8 +33,8 @@ export default function QuizSet({ items, ex }: { items: QuizItem[]; ex?: number 
         {items.map((q, qi) => (
           <li key={qi}>
             <p className="flex gap-3 font-semibold text-ink">
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-ink text-xs text-paper">{qi + 1}</span>
-              <span className="pt-0.5">{q.question}</span>
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-ink text-xs text-paper">{q.no ?? qi + 1}</span>
+              <span className="pt-0.5"><Text text={q.question} /></span>
             </p>
             <div className="mt-3 grid gap-2 sm:grid-cols-2">
               {q.options.map((o, oi) => {
@@ -53,7 +58,7 @@ export default function QuizSet({ items, ex }: { items: QuizItem[]; ex?: number 
                     data-correct={o.correct ? "1" : undefined}
                   >
                     <span className="mt-px font-bold text-mute">{LETTERS[oi]}</span>
-                    <span className="flex-1">{o.text}</span>
+                    <span className="flex-1"><Text text={o.text} /></span>
                     {state === "right" && <span aria-label="correct">✓</span>}
                     {state === "wrong" && <span aria-label="incorrect">✗</span>}
                   </button>

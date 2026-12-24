@@ -68,7 +68,8 @@ export function normalizePricing(saved: unknown): Pricing {
   };
 }
 
-export const seriesPrice = (series: Series, p: Pricing) => (series === "core" ? p.core : p.ielts);
+/** Grade 10 Entrance English (exam10) costs the same as a Core English course unless the admin gives it its own price. */
+export const seriesPrice = (series: Series, p: Pricing) => (series === "ielts" ? p.ielts : p.core);
 /** The list price of one course: its own price if the admin set one, else its series price. */
 export const listPrice = (c: Pick<Course, "slug" | "series">, p: Pricing) => p.overrides[c.slug] ?? seriesPrice(c.series, p);
 
@@ -114,7 +115,7 @@ export function priceFacts(p: Pricing, now = new Date()) {
   const open = offerOpen(p, now);
   const line = (name: string, list: number) => (open ? `${name}: ${vnd(offerPrice(list, p))} (was ${vnd(list)})` : `${name}: ${vnd(list)}`);
   const parts = [
-    `Aenglish courses with a teacher (prices per course): ${line("Core English A1, A2, B1, B2, C1 or C2", p.core)}; ${line("Academic IELTS Band 5–7, 7–8 or 8+", p.ielts)}.`,
+    `Aenglish courses with a teacher (prices per course): ${line("Core English A1, A2, B1, B2, C1 or C2", p.core)}; ${line("Grade 10 Entrance English", p.core)}; ${line("Academic IELTS Band 5–7, 7–8 or 8+", p.ielts)}.`,
   ];
   const own = Object.entries(p.overrides);
   if (own.length) parts.push(`Courses with their own price: ${own.map(([slug, n]) => line(COURSES.find((c) => c.slug === slug)?.name ?? slug, n)).join("; ")}.`);

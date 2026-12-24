@@ -2,7 +2,7 @@
  * Study tips: how tips are sorted (Vu, 17 Dec 2026). A tip carries tags in posts.tags (migration 028):
  *   "skill:listening", "course:I7", "type:map-labelling".
  * Skills and question types follow the official IELTS format (Cambridge, IDP, British Council); courses are
- * the nine Aenglish courses. Add a question type here and it appears in the filters and the editor at once.
+ * the ten Aenglish courses. Add a question type here and it appears in the filters and the editor at once.
  */
 export const SKILLS = [
   { id: "listening", label: "Listening" },
@@ -25,6 +25,7 @@ export const TIP_COURSES = [
   { id: "I5", label: "IELTS Band 5–7" },
   { id: "I7", label: "IELTS Band 7–8" },
   { id: "I8", label: "IELTS Band 8+" },
+  { id: "G9", label: "Grade 10 Entrance" },
 ] as const;
 export type CourseId = (typeof TIP_COURSES)[number]["id"];
 

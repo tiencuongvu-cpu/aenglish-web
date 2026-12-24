@@ -22,7 +22,7 @@ export const metadata = {
   robots: { index: false, follow: false },
 };
 
-const LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2", "i5", "i7", "i8"];
+const LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2", "i5", "i7", "i8", "g9"];
 
 export default async function CoursePrint({
   params,
@@ -79,7 +79,7 @@ export default async function CoursePrint({
     .join("\n");
   const css = `@page { @top-right { content: ${J(title)}; } @bottom-left { content: ${J(`Aenglish · ${title}`)}; } }\n${heads}`;
   return (
-    <div className="bk-root">
+    <div className={`bk-root${L === "G9" ? " bk-exam" : ""}`}>
       <style dangerouslySetInnerHTML={{ __html: css }} />
       {teacher ? (
         <TeacherBook level={L} units={units} checks={checks} />

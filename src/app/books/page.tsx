@@ -8,6 +8,7 @@ import { CoverArt } from "@/components/academic-book/AcademicBook";
 import { BOOK_FILES, BOOK_INFO, pdfIsOutdated } from "@/lib/book/files";
 import { COURSE_FRAMEWORK } from "@/lib/course/framework";
 import { IELTS_FRAMEWORK } from "@/lib/course/framework-ielts";
+import { EXAM10_FRAMEWORK } from "@/lib/course/framework-exam10";
 import { coreBookHref } from "@/lib/book/web";
 import { grammarCount, REF_BOOKS, REF_INFO, refHref, refPdf, wordCount } from "@/lib/book/reference";
 import { courseOfLevel, introHref } from "@/lib/course/catalogue";
@@ -17,8 +18,8 @@ import type { LangBook } from "@/lib/academic-books/types";
 import { LANG_BOOK_FILES } from "@/lib/academic-books/files";
 
 export const metadata = {
-  title: "Books: Academic IELTS series and Core English A1–C2",
-  description: "All Aenglish books in one place: the six-book Academic IELTS series, the Core English books from A1 to C2 with Grammar and Vocabulary, the three Academic IELTS course books and a homework book for every course. For members.",
+  title: "Books: Academic IELTS series, Core English A1–C2 and Grade 10 Entrance English",
+  description: "All Aenglish books in one place: the six-book Academic IELTS series, the Core English books from A1 to C2 with Grammar and Vocabulary, the three Academic IELTS course books, the Grade 10 Entrance English book with six mock exams, and a homework book for every course. For members.",
   robots: { index: false },
 };
 
@@ -299,6 +300,40 @@ export default async function BooksPage() {
                 </article>
               );
             })}
+          </div>
+        </section>
+
+        <section id="grade-10" className="scroll-mt-24 border-t border-line bg-white">
+          <div className="container-x py-10 sm:py-12">
+            <p className="eyebrow">Series 4</p>
+            <h2 className="h2 mt-1">Grade 10 Entrance English</h2>
+            <p className="mt-2 max-w-2xl text-ink-2">
+              The book of the{" "}
+              <Link href="/courses/grade-10-entrance" className="font-semibold text-brand-600 underline">
+                Grade 10 Entrance English course
+              </Link>
+              : a Starter unit on the Hà Nội paper, 12 units with exam practice, two reviews, an end-of-course test and six full mock exams of 40 questions, with answers and explanations, and a homework book.
+            </p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {EXAM10_FRAMEWORK.map((l) => {
+                const lv = l.code.toLowerCase();
+                return (
+                  <article key={l.code} className="card flex flex-col p-5">
+                    <div className="flex items-center gap-2">
+                      <LevelChip level={l.code} />
+                      <span className="text-sm font-semibold text-mute">40 questions · 60 minutes</span>
+                    </div>
+                    <h3 className="mt-3 font-display text-xl font-extrabold">Grade 10 Entrance English</h3>
+                    <p className="mt-1 text-[15px] text-ink-2">{l.aim}</p>
+                    {can(l.code) ? (
+                      <BookActions read={coreBookHref(l.code)} pdf={`/course/${lv}/book`} homework={`/course/${lv}/book?part=homework`} practice={`/course/${lv}`} practiceLabel="Learn the course online" />
+                    ) : (
+                      <CourseLocked intro={introOf(l.code)} teacher={teacher} />
+                    )}
+                  </article>
+                );
+              })}
+            </div>
           </div>
         </section>
       </main>

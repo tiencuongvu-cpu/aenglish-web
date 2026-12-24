@@ -7,7 +7,7 @@ import SiteHeader from "@/components/SiteHeader";
 import DoneBadge from "@/components/progress/DoneBadge";
 import { planOf } from "@/lib/course/framework";
 import { courseColor, courseOfLevel, introHref } from "@/lib/course/catalogue";
-import { ALL_LEVELS, courseNameOf, coursePath, IELTS_LEVELS, isIeltsLevel, isLevel, LEVELS, levelItems, levelLabel, unitSlug } from "@/lib/course/online";
+import { ALL_LEVELS, courseNameOf, coursePath, IELTS_LEVELS, isExamLevel, isIeltsLevel, isLevel, LEVELS, levelItems, levelLabel, unitSlug } from "@/lib/course/online";
 import { coreBookHref } from "@/lib/book/web";
 import { PASS_PCT } from "@/lib/course/certificate";
 import CourseRoadmap from "@/components/course/CourseRoadmap";
@@ -28,12 +28,13 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
   const plan = planOf(lv)!;
   const items = levelItems(lv);
   const ielts = isIeltsLevel(lv);
+  const exam = isExamLevel(lv);
   const COURSE_NAME = courseNameOf(lv);
   const course = courseOfLevel(lv)!;
   // A level's book (web reader + PDF) is listed once all its units are written.
-  const hasBook = !ielts || items.every((i) => i.ready);
+  const hasBook = (!ielts && !exam) || items.every((i) => i.ready);
   const map = courseRoadmap(lv);
-  const examWord = ["B2", "C1", "C2"].includes(lv) ? "Exam" : "IELTS";
+  const examWord = ["B2", "C1", "C2"].includes(lv) || exam ? "Exam" : "IELTS";
   return (
     <>
       <SiteHeader />
@@ -48,14 +49,14 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
             <nav className="flex flex-wrap items-center gap-2 text-sm font-semibold text-mute" aria-label="Breadcrumb">
               <Link href="/course" className="text-brand-600 hover:underline">{COURSE_NAME}</Link>
               <span aria-hidden="true">/</span>
-              <span>{ielts ? plan.name : lv}</span>
+              <span>{ielts || exam ? plan.name : lv}</span>
             </nav>
             <div className="mt-5 flex flex-wrap items-center gap-2">
               <LevelChip level={lv} />
-              <span className="chip bg-paper-2">IELTS {plan.ielts}</span>
+              <span className="chip bg-paper-2">{exam ? plan.ielts : `IELTS ${plan.ielts}`}</span>
               <span className="chip bg-paper-2">{plan.hours}</span>
             </div>
-            <h1 className="h1 mt-4">{ielts ? `Academic IELTS ${plan.name}` : `${lv} ${plan.name}`}</h1>
+            <h1 className="h1 mt-4">{exam ? course.name : ielts ? `Academic IELTS ${plan.name}` : `${lv} ${plan.name}`}</h1>
             <p className="mt-4 max-w-3xl text-xl leading-8 text-ink-2">{plan.aim}</p>
             <ul className="mt-5 grid max-w-3xl gap-1 text-[15px] text-ink-2 sm:grid-cols-2">
               <li><b>Vocabulary:</b> {plan.newWords}</li>
@@ -63,18 +64,18 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
               <li><b>Listening:</b> {plan.listening}</li>
               <li><b>Writing:</b> {plan.writing}</li>
               <li><b>Speaking:</b> {plan.speaking}</li>
-              {plan.exam && <li><b>Level:</b> {plan.exam}</li>}
+              {plan.exam && <li><b>{exam ? "The exam" : "Level"}:</b> {plan.exam}</li>}
             </ul>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href={introHref(course)} className="btn">Programme, schedule and price</Link>
               {hasBook && (
                 <>
-                  <a href={`/course/${lv.toLowerCase()}/book`} className="btn btn-white">Download the {ielts ? "course" : lv} book (PDF, for the class)</a>
+                  <a href={`/course/${lv.toLowerCase()}/book`} className="btn btn-white">Download the {ielts || exam ? "course" : lv} book (PDF, for the class)</a>
                   <a href={coreBookHref(lv)} className="btn-ghost">Read the book online</a>
                 </>
               )}
               <div className="flex flex-wrap gap-2">
-                {(ielts ? IELTS_LEVELS : LEVELS).filter((l) => l !== lv).map((l) => (
+                {(exam ? [] : ielts ? IELTS_LEVELS : LEVELS).filter((l) => l !== lv).map((l) => (
                   <Link key={l} href={`/course/${l.toLowerCase()}`} className="chip bg-paper-2 hover:bg-line">{ielts ? planOf(l)?.name : l}</Link>
                 ))}
               </div>
@@ -93,7 +94,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
               const inner = (
                 <>
                   <span className={`flex h-12 w-14 shrink-0 items-center justify-center rounded-xl border-2 border-ink font-display text-sm font-bold ${i.kind === "unit" ? "bg-white" : "bg-butter-300"}`}>
-                    {i.kind === "unit" ? String(i.no).padStart(2, "0") : i.kind === "test" ? "Test" : "Rev"}
+                    {i.kind === "unit" ? String(i.no).padStart(2, "0") : i.kind === "test" ? "Test" : i.kind === "mock" ? i.code.slice(-2) : "Rev"}
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="flex flex-wrap items-center gap-2">

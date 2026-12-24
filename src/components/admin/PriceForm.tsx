@@ -6,7 +6,7 @@ import PromoAiBox from "@/components/admin/PromoAiBox";
 import { offerOpen, offerPrice, type Pricing } from "@/lib/course/pricing";
 import { stateLabel, useFormAction } from "@/lib/use-action";
 
-type CourseRow = { slug: string; name: string; series: "core" | "ielts" };
+type CourseRow = { slug: string; name: string; series: "core" | "ielts" | "exam10" };
 
 const vnd = (n: number) => `${n.toLocaleString("en-US")}đ`;
 
@@ -31,7 +31,7 @@ function MoneyInput({ id, value, onChange, placeholder }: { id: string; value: n
 }
 
 /**
- * Admin > Prices and offers. One form for the two series prices, optional prices for single
+ * Admin > Prices and offers. One form for the series prices (Core English and Grade 10 Entrance share one), optional prices for single
  * courses, the early-registration offer and the points limit. The table on the right shows
  * what every course will cost before anything is saved.
  */
@@ -41,11 +41,11 @@ export default function PriceForm({ initial, courses, bannerText, capReady }: { 
   const [bannerMsg, setBannerMsg] = useState<{ ok?: string; error?: string }>({});
   const open = offerOpen(p);
   const setOffer = (patch: Partial<Pricing["offer"]>) => setP({ ...p, offer: { ...p.offer, ...patch } });
-  const list = (c: CourseRow) => p.overrides[c.slug] ?? (c.series === "core" ? p.core : p.ielts);
+  const list = (c: CourseRow) => p.overrides[c.slug] ?? (c.series === "ielts" ? p.ielts : p.core);
 
   const brief = open
     ? `Announce the ${p.offer.name}: ${p.offer.pct}% off every Aenglish course for anyone who registers by the last day. Give the new prices. ${p.pointsMax > 0 ? `Mention up to ${p.pointsMax}% more off with Aenglish points.` : ""} Friendly and exciting, for students and parents.`
-    : `Promote the Aenglish courses with a teacher: Core English A1 to C2 and Academic IELTS. Give the prices. ${p.pointsMax > 0 ? `Mention up to ${p.pointsMax}% off with Aenglish points.` : ""} Friendly, for students and parents.`;
+    : `Promote the Aenglish courses with a teacher: Core English A1 to C2, Academic IELTS and Grade 10 Entrance English. Give the prices. ${p.pointsMax > 0 ? `Mention up to ${p.pointsMax}% off with Aenglish points.` : ""} Friendly, for students and parents.`;
 
   return (
     <div className="space-y-6">
@@ -55,7 +55,7 @@ export default function PriceForm({ initial, courses, bannerText, capReady }: { 
         <fieldset className="grid gap-4 sm:grid-cols-2">
           <legend className="mb-2 font-display text-xl font-extrabold">Course prices</legend>
           <div>
-            <label className="label" htmlFor="price-core">Core English (A1 to C2), per course</label>
+            <label className="label" htmlFor="price-core">Core English (A1 to C2) and Grade 10 Entrance English, per course</label>
             <MoneyInput id="price-core" value={p.core} onChange={(n) => setP({ ...p, core: n === "" ? 0 : n })} />
           </div>
           <div>
@@ -74,7 +74,7 @@ export default function PriceForm({ initial, courses, bannerText, capReady }: { 
                 <MoneyInput
                   id={`own-${c.slug}`}
                   value={p.overrides[c.slug] ?? ""}
-                  placeholder={vnd(c.series === "core" ? p.core : p.ielts)}
+                  placeholder={vnd(c.series === "ielts" ? p.ielts : p.core)}
                   onChange={(n) => {
                     const next = { ...p.overrides };
                     if (n === "" || n <= 0) delete next[c.slug];

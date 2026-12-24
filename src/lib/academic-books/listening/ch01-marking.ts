@@ -36,7 +36,7 @@ export const MARKING: LangChapterBody = {
           title: "The skill",
           body: [
             { k: "p", text: "The test has **four parts** with **ten questions each**, about 30 minutes of recordings in total. The parts get harder: Part 1 is an everyday conversation between two people (booking, enquiring, registering); Part 2 is one person talking about a place, a service or an event; Part 3 is a discussion between two to four people in an education or training setting; Part 4 is a lecture on an academic subject." },
-            { k: "p", text: "You hear each recording **once**. Before each part you have time to read the questions; on paper you have ten minutes at the end to transfer your answers to the answer sheet, while on computer you type as you go and have two minutes to check. Answers are marked right or wrong: spelling must be correct, the word limit must be kept, and singular and plural count." },
+            { k: "p", text: "You hear each recording **once**. Before each part you have about 30 seconds to read the questions (45 seconds before Part 4), and at the end of each part you have half a minute to check your answers. On paper you then have ten minutes at the end to transfer your answers to the answer sheet, while on computer you type as you go and have two minutes to check. Answers are marked right or wrong: spelling must be correct, the word limit must be kept, and singular and plural count. British and American spellings are both accepted, and numbers can be written in figures or words, though figures are safer." },
             { k: "p", text: "The score table changes slightly from test to test, but this is the usual guide, and it is the table the site's practice tests use:" },
             {
               k: "table",

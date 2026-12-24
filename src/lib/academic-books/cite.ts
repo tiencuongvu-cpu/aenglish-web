@@ -135,6 +135,12 @@ export function evidenceIssues(body: LangChapterBody, chapter: string): string[]
         ids.add(b.id);
         sources.push(plain(b.k === "passage" ? b.paras.map((x) => x.text).join(" ") : b.lines.map((x) => x.text).join(" ")));
       }
+      if (b.k === "exam" && b.script) {
+        if (ids.has(b.script.id)) out.push(`${chapter}: duplicate passage or script id ${b.script.id}`);
+        ids.add(b.script.id);
+        sources.push(plain(b.script.lines.map((x) => x.text).join(" ")));
+        for (const x of b.script.lines) if (x.who && !(x.who in b.script.speakers)) out.push(`${chapter} ${b.id}: speaker ${x.who} has no voice`);
+      }
     }
   };
   for (const u of body.units) collect(u.blocks);

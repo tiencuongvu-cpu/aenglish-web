@@ -37,6 +37,8 @@ SAY.update({"Dương": "Zoo-ung", "Hạnh": "Hun", "Mộc": "Mop", "Phát": "Fat
             "Tâm": "Tum", "Tết": "Tet", "dó": "zaw", "Hồng": "Hong"})
 # "Hway" is read as a letter H; spell Huế the way it sounds.
 SAY["Huế"] = "Hoo-ay"
+# Names in the Academic Listening book's exam practice.
+SAY.update({"Medellín": "Medeh-yeen", "Gómez": "Gomez"})
 SAY_KEYS = sorted(SAY, key=len, reverse=True)
 
 def speakable(text):

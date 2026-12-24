@@ -88,6 +88,8 @@ SAY = {
     r"\(WHO\)": "(W H O)",
     r"\b([Tt])he WHO\b": r"\1he W H O",
     r"\bSEA Games\b": "Sea Games",
+    r"H[àa] N[ộo]i": "Hanoi",  # the voice spells the Vietnamese letters out
+    r"H[ồo] Ch[íi] Minh": "Ho Chi Minh",
     r"\be\.g\.,?": "for example,",
     r"\bi\.e\.,?": "that is,",
     r"\bvs\.?(?=\s)": "versus",
@@ -207,6 +209,7 @@ EXAMPLES = {
     "e.g. apples, etc.": "for example, apples, etc.",
     "1,500 people and 28.8% in PM2.5": "1,500 people and 28.8% in P M two point five",
     "pages 3-4, the 11.11 sales": "pages 3 to 4, the eleven eleven sales",
+    "the Hà Nội exam and Hồ Chí Minh City": "the Hanoi exam and Ho Chi Minh City",
 }
 
 if __name__ == "__main__":

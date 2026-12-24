@@ -43,32 +43,55 @@ export const C1_03: CourseUnit = {
     words: 0,
     tasks: [
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For questions 1–7, choose from the paragraphs (A–H). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H"],
         items: [
-          { q: "In the twentieth century, ethical questions were usually considered before a study began.", answer: "FALSE" },
-          { q: "All the users of the step-counting app had formally accepted its terms and conditions.", answer: "TRUE" },
-          { q: "The salt-tolerant rice variety is already being sold to farmers in other countries.", answer: "NOT GIVEN" },
-          { q: "Some researchers feel that ethics committees pay too much attention to the language of consent forms.", answer: "TRUE" },
-          { q: "The citizens' panel voted against the wastewater testing project.", answer: "FALSE" },
-          { q: "Most members of the citizens' panel had a background in science.", answer: "NOT GIVEN" },
+          {
+            q: "In which paragraph does the writer say that ethical questions were once considered only after research was complete?",
+            answer: 1,
+          },
+          {
+            q: "explain why it is harder to obtain genuine agreement online than in a laboratory?",
+            answer: 2,
+          },
+          {
+            q: "argue that people who take risks for research should also benefit from it?",
+            answer: 3,
+          },
+          {
+            q: "report complaints about the groups that approve research?",
+            answer: 4,
+          },
+          {
+            q: "describe members of the public being asked for their views on a proposal?",
+            answer: 5,
+          },
+          {
+            q: "warn that being too careful also has a price?",
+            answer: 6,
+          },
+          {
+            q: "say when discussions about research ethics should begin?",
+            answer: 7,
+          },
         ],
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
-          { q: "What is the writer's main point about the step-counting app?", options: ["The company broke the law by sharing the data.", "Consent that is legal is not necessarily meaningful.", "Research using online data should not be allowed."], answer: 1 },
-          { q: "What did the citizens' panel change about the wastewater project?", options: ["the method used to test the water", "the number of neighbourhoods tested", "how the results would be made public"], answer: 2 },
-          { q: "According to the writer, the purpose of ethical review is to", options: ["make sure risks are understood, minimised and freely accepted", "remove all risk from research involving humans", "slow down research that is too ambitious"], answer: 0 },
+          { q: "What is the writer's main point about the step-counting app?", options: ["The company broke the law by sharing the data.", "Consent that is legal is not necessarily meaningful.", "Research using online data should not be allowed.", "Most users read the terms before agreeing to them."], answer: 1 },
+          { q: "What did the citizens' panel change about the wastewater project?", options: ["the method used to test the water", "the number of neighbourhoods tested", "how the results would be made public", "who would pay for the testing"], answer: 2 },
+          { q: "According to the writer, the purpose of ethical review is to", options: ["make sure risks are understood, minimised and freely accepted", "remove all risk from research involving humans", "slow down research that is too ambitious", "protect universities from legal problems"], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose ONE WORD AND/OR A NUMBER from the text for each answer.",
         items: [
           "People who take part in research must understand what they are agreeing to and be free to [[refuse]].",
@@ -198,19 +221,19 @@ export const C1_03: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "C1 Advanced Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which fits best according to what you hear.",
         items: [
-          { q: "Why does the lecturer stress the word genuinely?", options: ["A signature does not prove that someone understands.", "Consent forms are usually too long.", "Participants often change their minds."], answer: 0 },
-          { q: "What does the lecturer say about researchers' optimism?", options: ["It helps them to recruit participants.", "It is usually justified by the results.", "It is the reason their plans need checking by others."], answer: 2 },
-          { q: "What is the lecturer's concern about recruiting people who are easy to reach?", options: ["They may not give honest answers.", "The same groups may carry the risks again and again.", "They are often too busy to finish a study."], answer: 1 },
-          { q: "What was the overall effect of the ethics review on the sleep study?", options: ["It delayed the study but improved it.", "It led to the study being cancelled.", "It doubled the cost of the study."], answer: 0 },
+          { q: "Why does the lecturer stress the word genuinely?", options: ["A signature does not prove that someone understands.", "Consent forms are usually too long.", "Participants often change their minds.", "Researchers rarely explain the risks."], answer: 0 },
+          { q: "What does the lecturer say about researchers' optimism?", options: ["It helps them to recruit participants.", "It is usually justified by the results.", "It is the reason their plans need checking by others.", "It makes their results less reliable."], answer: 2 },
+          { q: "What is the lecturer's concern about recruiting people who are easy to reach?", options: ["They may not give honest answers.", "The same groups may carry the risks again and again.", "They are often too busy to finish a study.", "They usually expect to be paid more."], answer: 1 },
+          { q: "What was the overall effect of the ethics review on the sleep study?", options: ["It delayed the study but improved it.", "It led to the study being cancelled.", "It doubled the cost of the study.", "It made no real difference to the study."], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "C1 Advanced Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
           "Before signing, participants explain the study in their [[own words]].",
           "This check takes about [[five minutes|5 minutes]].",

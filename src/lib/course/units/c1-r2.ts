@@ -14,28 +14,28 @@ export const C1_R2: CourseCheck = {
     title: "Who speaks for the lagoon?",
     paras: [
       "When a regional newspaper announced last spring that a coastal lagoon in central Vietnam was \"dying\", the story spread quickly online. Within a week, the headline had been shared tens of thousands of times, usually accompanied by the same photograph of a dried-up channel. Few readers noticed that the photograph had been taken during an unusually dry month three years earlier, or that the article quoted only one source.",
-      "The lagoon is, admittedly, under pressure. Shrimp farms have expanded along its northern shore, and the number of migratory birds recorded there each winter has fallen. Dr Nguyễn Thanh Lâm, an ecologist who has surveyed the area for over a decade, is cautious about the cause. \"The decline is real, albeit smaller than the reports suggest,\" she says. \"What we lack is long-term data. Without it, anyone can tell whatever story suits them.\"",
+      "The lagoon is, admittedly, under pressure. Shrimp farms have expanded along its northern shore, and the number of migratory birds recorded there each winter has fallen. Dr Lauren Smith, an ecologist who has surveyed the area for over a decade, is cautious about the cause. \"The decline is real, albeit smaller than the reports suggest,\" she says. \"What we lack is long-term data. Without it, anyone can tell whatever story suits them.\"",
       "And the stories that have been told are strikingly different. A tourism company contends that a boardwalk and visitor centre would pay for the lagoon's protection. Campaigners counter that construction would disturb the very birds the visitors would come to see. Ruth Okafor, an economist who advises coastal communities, believes both sides have overstated their case. \"Eco-tourism can generate income for conservation,\" she argues, \"but only when the community has a genuine say in how that income is spent. Otherwise, it simply moves the profits elsewhere.\"",
-      "Largely missing from the coverage were the voices of the people who live there. Mr Lê Văn Hưng left the village at nineteen to work in a factory near Hồ Chí Minh City, and returned twelve years later to take over his father's boat. \"When I came back, I felt like a stranger,\" he recalls. \"The young people had gone, and the older ones didn't trust me.\" He now leads a group of fishing families who monitor water levels and record bird numbers, data they share freely with researchers. \"Journalists should have asked us first,\" he says. \"We needn't have argued with each other online if anyone had come to look.\"",
+      "Largely missing from the coverage were the voices of the people who live there. Mr Henry Wilson left the village at nineteen to work in a factory near Hồ Chí Minh City, and returned twelve years later to take over his father's boat. \"When I came back, I felt like a stranger,\" he recalls. \"The young people had gone, and the older ones didn't trust me.\" He now leads a group of fishing families who monitor water levels and record bird numbers, data they share freely with researchers. \"Journalists should have asked us first,\" he says. \"We needn't have argued with each other online if anyone had come to look.\"",
       "The episode illustrates a wider problem in environmental reporting. A dramatic claim travels faster than a careful one, and corrections, when they come, rarely reach the same audience. Readers are not blameless either: few of those who shared the original story checked its sources or the date of its photograph.",
       "None of this means the lagoon is safe. It means that protecting it will require patient, shared evidence rather than competing headlines. The fishing families' records, modest as they are, may yet prove more valuable than any campaign, precisely because they belong to no side.",
     ],
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Matching features",
-        instruction: "Which person expresses each of the following views? Choose Dr Lâm, Ms Okafor or Mr Hưng. You may choose any person more than once.",
+        title: "Reading skills: Matching features",
+        instruction: "Which person expresses each of the following views? Choose Dr Mike, Ms Okafor or Mr Wilson. You may choose any person more than once.",
         items: [
-          { q: "Local people should control how money from visitors is used.", options: ["Dr Lâm", "Ms Okafor", "Mr Hưng"], answer: 1 },
-          { q: "The fall in bird numbers has been exaggerated.", options: ["Dr Lâm", "Ms Okafor", "Mr Hưng"], answer: 0 },
-          { q: "Reporters failed to consult the local community.", options: ["Dr Lâm", "Ms Okafor", "Mr Hưng"], answer: 2 },
-          { q: "Without records collected over many years, the situation can easily be misrepresented.", options: ["Dr Lâm", "Ms Okafor", "Mr Hưng"], answer: 0 },
+          { q: "Local people should control how money from visitors is used.", options: ["Dr Palmer", "Ms Okafor", "Mr Wilson"], answer: 1 },
+          { q: "The fall in bird numbers has been exaggerated.", options: ["Dr Palmer", "Ms Okafor", "Mr Wilson"], answer: 0 },
+          { q: "Reporters failed to consult the local community.", options: ["Dr Palmer", "Ms Okafor", "Mr Wilson"], answer: 2 },
+          { q: "Without records collected over many years, the situation can easily be misrepresented.", options: ["Dr Palmer", "Ms Okafor", "Mr Wilson"], answer: 0 },
         ],
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Matching information",
-        instruction: "Which paragraph (A–F) contains the following information?",
+        title: "C1 Advanced Reading Part 8: Multiple matching",
+        instruction: "For each question, choose from the paragraphs (A–F). The paragraphs may be chosen more than once.",
         items: [
           { q: "a description of how one person was received when he returned home", options: ["A", "B", "C", "D", "E", "F"], answer: 3 },
           { q: "a reference to a misleading image", options: ["A", "B", "C", "D", "E", "F"], answer: 0 },
@@ -44,7 +44,7 @@ export const C1_R2: CourseCheck = {
       },
       {
         kind: "choice",
-        title: "IELTS Reading: Writer's purpose and opinion",
+        title: "Reading skills: Writer's purpose and opinion",
         instruction: "Choose the correct answer.",
         items: [
           { q: "What is the writer's main purpose in the text?", options: ["to argue that the tourism project should be stopped", "to show how incomplete reporting distorted a local environmental issue", "to describe the birds that visit the lagoon"], answer: 1 },

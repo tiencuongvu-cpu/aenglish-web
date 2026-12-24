@@ -175,27 +175,27 @@ export const A2_10: CourseUnit = {
 
   listening: {
     title: "Before the walk",
-    context: "You will hear a park ranger at Mây Trắng Nature Park. He talks to two students, Linh and Bảo, before a school walk.",
+    context: "You will hear a park ranger at Mây Trắng Nature Park. He talks to two students, Lily and Leo, before a school walk.",
     speakers: {
       Ranger: "male, Vietnamese accent, park ranger, friendly and clear",
-      Linh: "female, Vietnamese teenager, curious",
-      "Bảo": "male, Vietnamese teenager, a bit nervous",
+      Lily: "female, Vietnamese teenager, curious",
+      "Leo": "male, Vietnamese teenager, a bit nervous",
     },
     script: [
-      ["Ranger", "Good morning, everyone! My name's Khánh, and I'm a ranger here. Welcome to the park."],
-      ["Linh", "Good morning! What does a ranger do?"],
+      ["Ranger", "Good morning, everyone! My name's Kevin, and I'm a ranger here. Welcome to the park."],
+      ["Lily", "Good morning! What does a ranger do?"],
       ["Ranger", "Well, I look after the forest and the animals, and I help visitors. Today we're going to walk the Lake Path. It's about three kilometres, so it isn't too long."],
-      ["Bảo", "Will we see any animals?"],
+      ["Leo", "Will we see any animals?"],
       ["Ranger", "I hope so! Early in the morning, you can often see deer near the lake. They come down from the hill to drink. But they're very shy, so you should be quiet."],
-      ["Linh", "What about monkeys?"],
+      ["Lily", "What about monkeys?"],
       ["Ranger", "The monkeys usually stay high in the trees, so look up, not down! And if you see a snake, don't touch it. Just walk away slowly."],
-      ["Bảo", "A snake? Are they dangerous?"],
+      ["Leo", "A snake? Are they dangerous?"],
       ["Ranger", "Most of them aren't, but you shouldn't go near them. Now, has everyone got enough water?"],
-      ["Linh", "I've only got a small bottle."],
+      ["Lily", "I've only got a small bottle."],
       ["Ranger", "That's OK. There's a tap at the visitor centre, next to the main gate. You can fill your bottle there."],
-      ["Bảo", "How long is the walk?"],
+      ["Leo", "How long is the walk?"],
       ["Ranger", "About two hours. We'll stop at the lake for lunch at half past eleven. Oh, and one more thing. Please don't leave anything in the forest, not even a banana skin. Wild animals shouldn't eat our food."],
-      ["Linh", "OK!"],
+      ["Lily", "OK!"],
       ["Ranger", "Right. Let's go!"],
     ],
     tasks: [
@@ -204,7 +204,7 @@ export const A2_10: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "What is Khánh's job?", options: ["teacher", "park ranger", "bus driver"], answer: 1 },
+          { q: "What is Kevin's job?", options: ["teacher", "park ranger", "bus driver"], answer: 1 },
           { q: "Why should the students be quiet?", options: ["The monkeys are sleeping.", "Other visitors are reading.", "The deer are shy."], answer: 2 },
           { q: "What should you do if you see a snake?", options: ["walk away slowly", "take a photo", "touch it gently"], answer: 0 },
         ],
@@ -298,7 +298,7 @@ export const A2_10: CourseUnit = {
         label: "Writing 1 · Email",
         task: 2,
         prompt:
-          "Last weekend you visited a nature park. Write an email to your friend Hoa. Tell Hoa where you went and what you saw, and give one or two pieces of advice for a visit.",
+          "Last weekend you visited a nature park. Write an email to your friend Rosie. Tell Rosie where you went and what you saw, and give one or two pieces of advice for a visit.",
         target: "60–80 words",
         plan: [
           { role: "Opening", idea: "Where you went and who with", develop: ["Last weekend I went to …", "It was amazing!"] },
@@ -307,7 +307,7 @@ export const A2_10: CourseUnit = {
           { role: "Close", idea: "Friendly ending", develop: ["See you soon,"] },
         ],
         model:
-          "Hi Hoa,\n\nLast weekend I went to Mây Trắng Nature Park with my family. It was amazing! We walked the Lake Path and saw two deer and lots of colourful butterflies.\n\nYou should go there in spring, because in summer it's too hot for long walks. You should also take enough water, because there aren't any shops in the forest. And don't forget good shoes!\n\nSee you soon,\nTrang",
+          "Hi Rosie,\n\nLast weekend I went to Mây Trắng Nature Park with my family. It was amazing! We walked the Lake Path and saw two deer and lots of colourful butterflies.\n\nYou should go there in spring, because in summer it's too hot for long walks. You should also take enough water, because there aren't any shops in the forest. And don't forget good shoes!\n\nSee you soon,\nTara",
         trap: "Don't write \"should to\". Write \"You should go\", \"You shouldn't forget\".",
       },
       {

@@ -29,7 +29,7 @@ export const A2_05: CourseUnit = {
 
   reading: {
     title: "A journey I will never forget",
-    lead: "Nguyễn Thu Hà is a student in Hà Nội. She wrote this story about a journey home for her school's English blog.",
+    lead: "Hannah Smith is a student in Hà Nội. She wrote this story about a journey home for her school's English blog.",
     paras: [
       "Last January, I went to see my grandparents in Huế. I bought a ticket for the sleeper train, and I set off from Hà Nội Station on a cold Friday evening. It was raining, and the platform was very crowded because a lot of people were going home for Tết.",
       "The train was delayed by two hours. While I was waiting, I met an old man from Quảng Bình. He was carrying a big bag of oranges for his grandchildren, so I helped him with his luggage. We talked about our families until the train finally arrived at nine o'clock.",
@@ -45,9 +45,9 @@ export const A2_05: CourseUnit = {
         instruction: "Choose the best answer.",
         items: [
           { q: "Why was the platform crowded?", options: ["There was only one train that day.", "A lot of people were going home for Tết.", "The train to Huế was cancelled."], answer: 1 },
-          { q: "How did Hà help the old man?", options: ["She helped him with his luggage.", "She gave him some oranges.", "She bought him a ticket."], answer: 0 },
+          { q: "How did Hannah help the old man?", options: ["She helped him with his luggage.", "She gave him some oranges.", "She bought him a ticket."], answer: 0 },
           { q: "Why did the train stop in the morning?", options: ["There was a problem with the engine.", "Some workers were getting on the train.", "A tree was lying across the railway line."], answer: 2 },
-          { q: "Who was waiting for Hà at the house?", options: ["only her grandmother", "her whole family", "the old man from Quảng Bình"], answer: 1 },
+          { q: "Who was waiting for Hannah at the house?", options: ["only her grandmother", "her whole family", "the old man from Quảng Bình"], answer: 1 },
         ],
       },
       {
@@ -55,11 +55,11 @@ export const A2_05: CourseUnit = {
         title: "True or false?",
         instruction: "Read the story again. Are the sentences TRUE or FALSE?",
         items: [
-          { q: "Hà travelled to Huế on a sleeper train.", answer: "TRUE" },
+          { q: "Hannah travelled to Huế on a sleeper train.", answer: "TRUE" },
           { q: "The train left Hà Nội on time.", answer: "FALSE" },
-          { q: "Hà met the old man after she got on the train.", answer: "FALSE" },
+          { q: "Hannah met the old man after she got on the train.", answer: "FALSE" },
           { q: "The passengers waited for three hours while workers cut the tree.", answer: "TRUE" },
-          { q: "Hà's uncle met her at the station in Huế.", answer: "FALSE" },
+          { q: "Hannah's uncle met her at the station in Huế.", answer: "FALSE" },
         ],
       },
       {
@@ -69,8 +69,8 @@ export const A2_05: CourseUnit = {
         items: [
           "The train finally arrived at [[nine o'clock]].",
           "The old man was carrying a big bag of [[oranges]].",
-          "The train stopped while Hà was brushing her [[teeth]].",
-          "Hà arrived in Huế [[seven hours]] late.",
+          "The train stopped while Hannah was brushing her [[teeth]].",
+          "Hannah arrived in Huế [[seven hours]] late.",
           "On the way to the station, the uncle's motorbike got a [[flat tyre]].",
         ],
       },
@@ -153,7 +153,7 @@ export const A2_05: CourseUnit = {
           "I (sleep) [[was sleeping]] when the plane landed.",
           "When we (arrive) [[arrived]] at the station, the train was waiting.",
           "My parents (drive) [[were driving]] to Hạ Long when the car broke down.",
-          "While Nam was cycling to school, he (see) [[saw]] his teacher at the bus stop.",
+          "While Nick was cycling to school, he (see) [[saw]] his teacher at the bus stop.",
           "It (not / rain) [[wasn't raining|was not raining]] when we left the house.",
         ],
       },
@@ -183,28 +183,28 @@ export const A2_05: CourseUnit = {
 
   listening: {
     title: "A night on the bus",
-    context: "You will hear two friends talking. Quân tells Sophie about his bus journey from Hồ Chí Minh City to Đà Lạt.",
+    context: "You will hear two friends talking. Joe tells Sophie about his bus journey from Hồ Chí Minh City to Đà Lạt.",
     speakers: {
       Sophie: "female, British, young adult, friendly",
-      "Quân": "male, Vietnamese, young adult, lively",
+      "Joe": "male, Vietnamese, young adult, lively",
     },
     script: [
-      ["Sophie", "Hi, Quân! How was your trip to Đà Lạt?"],
-      ["Quân", "Well, Đà Lạt was great, but the journey was terrible!"],
+      ["Sophie", "Hi, Joe! How was your trip to Đà Lạt?"],
+      ["Joe", "Well, Đà Lạt was great, but the journey was terrible!"],
       ["Sophie", "Oh no. What happened?"],
-      ["Quân", "We took the night bus from Hồ Chí Minh City. It left at ten o'clock. Everybody was sleeping when the bus suddenly stopped on the mountain road."],
+      ["Joe", "We took the night bus from Hồ Chí Minh City. It left at ten o'clock. Everybody was sleeping when the bus suddenly stopped on the mountain road."],
       ["Sophie", "Why? Was there a problem with the engine?"],
-      ["Quân", "No, it had a flat tyre. The driver changed it, but it took about an hour, and it was raining really hard."],
+      ["Joe", "No, it had a flat tyre. The driver changed it, but it took about an hour, and it was raining really hard."],
       ["Sophie", "Poor driver! Did you get any sleep?"],
-      ["Quân", "Not really. And then, when we arrived, I couldn't find my backpack."],
+      ["Joe", "Not really. And then, when we arrived, I couldn't find my backpack."],
       ["Sophie", "Your backpack? Where was it?"],
-      ["Quân", "Another passenger took it by mistake. It looked exactly like his. Luckily, he was walking to a taxi when I saw him!"],
+      ["Joe", "Another passenger took it by mistake. It looked exactly like his. Luckily, he was walking to a taxi when I saw him!"],
       ["Sophie", "Phew! What does your backpack look like?"],
-      ["Quân", "It's dark green, with a small yellow star on it. My sister gave it to me."],
+      ["Joe", "It's dark green, with a small yellow star on it. My sister gave it to me."],
       ["Sophie", "So how long was the journey in the end?"],
-      ["Quân", "Nine hours. Usually it only takes seven."],
+      ["Joe", "Nine hours. Usually it only takes seven."],
       ["Sophie", "Would you take the night bus again?"],
-      ["Quân", "Maybe. The ticket was cheap, only three hundred thousand đồng. But next time, I think I'll fly!"],
+      ["Joe", "Maybe. The ticket was cheap, only three hundred thousand đồng. But next time, I think I'll fly!"],
     ],
     tasks: [
       {
@@ -212,9 +212,9 @@ export const A2_05: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "How does Quân feel about the journey?", options: ["He enjoyed it.", "He thinks it was terrible.", "He thinks it was boring."], answer: 1 },
+          { q: "How does Joe feel about the journey?", options: ["He enjoyed it.", "He thinks it was terrible.", "He thinks it was boring."], answer: 1 },
           { q: "What was the problem with the bus?", options: ["It had a flat tyre.", "The engine stopped working.", "The driver was ill."], answer: 0 },
-          { q: "What happened to Quân's backpack?", options: ["He left it on the bus.", "The driver put it in a taxi.", "Another passenger took it by mistake."], answer: 2 },
+          { q: "What happened to Joe's backpack?", options: ["He left it on the bus.", "The driver put it in a taxi.", "Another passenger took it by mistake."], answer: 2 },
         ],
       },
       {
@@ -330,7 +330,7 @@ export const A2_05: CourseUnit = {
           { role: "Close", idea: "Sign off", develop: ["Best wishes,"] },
         ],
         model:
-          "Hi Jack,\n\nI'm really sorry about yesterday. I was riding to the café when my motorbike got a flat tyre. I pushed it to a repair shop, but there was a long queue. While I was waiting, my phone battery died, so I couldn't call you. When I finally arrived, you weren't there.\n\nAre you free on Saturday afternoon? Let's meet at the same café. The coffee is on me!\n\nBest wishes,\nNam",
+          "Hi Jack,\n\nI'm really sorry about yesterday. I was riding to the café when my motorbike got a flat tyre. I pushed it to a repair shop, but there was a long queue. While I was waiting, my phone battery died, so I couldn't call you. When I finally arrived, you weren't there.\n\nAre you free on Saturday afternoon? Let's meet at the same café. The coffee is on me!\n\nBest wishes,\nNick",
       },
     ],
   },

@@ -31,10 +31,10 @@ export const A2_08: CourseUnit = {
     title: "Big dreams, first steps",
     lead: "We asked three young people in Hà Nội about their plans for this year and their dreams for the future.",
     paras: [
-      "Hùng is nineteen, and he works in his family's noodle shop in Đống Đa. \"My dream is to open a small bakery,\" he says. \"I'm going to save money for two years. Next month, I'm starting a baking course on Saturday mornings. My teacher is a French chef, so I'm going to learn a lot!\"",
-      "Mai is seventeen, and she wants to become a doctor. \"I'm going to study very hard for my final exams this year,\" she says. \"I'm not going to watch so much TV! On Sunday, I'm meeting a medical student from my old school. She's going to tell me about life at medical university.\"",
+      "Peter is nineteen, and he works in his family's noodle shop in Đống Đa. \"My dream is to open a small bakery,\" he says. \"I'm going to save money for two years. Next month, I'm starting a baking course on Saturday mornings. My teacher is a French chef, so I'm going to learn a lot!\"",
+      "Mia is seventeen, and she wants to become a doctor. \"I'm going to study very hard for my final exams this year,\" she says. \"I'm not going to watch so much TV! On Sunday, I'm meeting a medical student from my old school. She's going to tell me about life at medical university.\"",
       "Lucas is from Canada, and he teaches English in Hà Nội. He has a big plan for the summer. \"I'm going to cycle from Hà Nội to Hồ Chí Minh City,\" he says. \"I'm leaving on 1 July, and two friends are coming with me. We're going to stay in small guest houses and eat a lot of street food. I'm going to write a blog about the journey, too.\"",
-      "Do they ever worry about their plans? \"Of course,\" says Hùng. \"But a dream is just a dream until you start. So I'm going to start now.\" Then he looks at his phone. \"Oh no, it's six o'clock! The shop is always busy at this time. I'll run back and help my mum!\"",
+      "Do they ever worry about their plans? \"Of course,\" says Peter. \"But a dream is just a dream until you start. So I'm going to start now.\" Then he looks at his phone. \"Oh no, it's six o'clock! The shop is always busy at this time. I'll run back and help my mum!\"",
     ],
     words: 0,
     tasks: [
@@ -43,10 +43,10 @@ export const A2_08: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "What does Hùng want to open?", options: ["a noodle shop", "a bakery", "a café"], answer: 1 },
-          { q: "Who is Mai meeting on Sunday?", options: ["a doctor from a hospital", "her English teacher", "a medical student from her old school"], answer: 2 },
+          { q: "What does Peter want to open?", options: ["a noodle shop", "a bakery", "a café"], answer: 1 },
+          { q: "Who is Mia meeting on Sunday?", options: ["a doctor from a hospital", "her English teacher", "a medical student from her old school"], answer: 2 },
           { q: "How is Lucas going to travel to Hồ Chí Minh City?", options: ["by bicycle", "by motorbike", "by train"], answer: 0 },
-          { q: "Why does Hùng leave quickly at the end?", options: ["He is late for his baking course.", "The noodle shop is busy.", "He has to meet Mai."], answer: 1 },
+          { q: "Why does Peter leave quickly at the end?", options: ["He is late for his baking course.", "The noodle shop is busy.", "He has to meet Mia."], answer: 1 },
         ],
       },
       {
@@ -54,11 +54,11 @@ export const A2_08: CourseUnit = {
         title: "True or false?",
         instruction: "Read the text again. Are the sentences TRUE or FALSE?",
         items: [
-          { q: "Hùng's baking course is on Saturday mornings.", answer: "TRUE" },
-          { q: "Mai wants to watch more TV this year.", answer: "FALSE" },
+          { q: "Peter's baking course is on Saturday mornings.", answer: "TRUE" },
+          { q: "Mia wants to watch more TV this year.", answer: "FALSE" },
           { q: "Lucas is from France.", answer: "FALSE" },
           { q: "Lucas is going to travel alone.", answer: "FALSE" },
-          { q: "Hùng says that a dream is only a dream until you start.", answer: "TRUE" },
+          { q: "Peter says that a dream is only a dream until you start.", answer: "TRUE" },
         ],
       },
       {
@@ -66,8 +66,8 @@ export const A2_08: CourseUnit = {
         title: "Complete the sentences",
         instruction: "Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
-          "Hùng is going to save money for [[two years|2 years]].",
-          "Hùng's baking teacher is a French [[chef]].",
+          "Peter is going to save money for [[two years|2 years]].",
+          "Peter's baking teacher is a French [[chef]].",
           "Lucas is leaving on [[1 July]].",
           "Lucas and his friends are going to stay in small [[guest houses]].",
         ],
@@ -99,7 +99,7 @@ export const A2_08: CourseUnit = {
           "We're going to [[celebrate]] my grandfather's birthday at a restaurant.",
           "I'm [[saving]] money because I want to buy a laptop.",
           "Don't worry about the bus. I'll [[pick]] you up at seven.",
-          "Lan wants to [[invite]] all her classmates to her party.",
+          "Laura wants to [[invite]] all her classmates to her party.",
           "My brother is doing a photography [[course]] at the weekends.",
         ],
       },
@@ -108,7 +108,7 @@ export const A2_08: CourseUnit = {
 
   grammar: {
     title: "The future: going to, present continuous and will",
-    notice: "Find these sentences in the text. Which one is a plan? Which one is an arrangement with a date? Which one is a decision Hùng makes at that moment? I'm going to save money for two years. / I'm leaving on 1 July. / I'll run back and help my mum!",
+    notice: "Find these sentences in the text. Which one is a plan? Which one is an arrangement with a date? Which one is a decision Peter makes at that moment? I'm going to save money for two years. / I'm leaving on 1 July. / I'll run back and help my mum!",
     rules: [
       ["be going to + verb", "I'm going to save money for two years.", "A plan or intention. You decided before you speak."],
       ["be not going to + verb", "I'm not going to watch so much TV!", "A plan NOT to do something."],
@@ -119,12 +119,12 @@ export const A2_08: CourseUnit = {
       head: ["be going to", "present continuous", "will ('ll)"],
       rows: [
         ["a plan or intention", "an arrangement (a time, a place, other people)", "a decision now or an offer"],
-        ["I'm going to learn Korean.", "I'm meeting Lan at seven tonight.", "It's cold. I'll close the window."],
+        ["I'm going to learn Korean.", "I'm meeting Laura at seven tonight.", "It's cold. I'll close the window."],
       ],
     },
     vn: "Tiếng Việt dùng \"sẽ\" cho mọi việc trong tương lai, nên người học hay dùng will cho tất cả. Kế hoạch đã quyết định từ trước → be going to; lịch hẹn đã sắp xếp (có giờ, có người) → hiện tại tiếp diễn; quyết định ngay lúc nói → will.",
     trap: [
-      { wrong: "I will meet Lan at seven tonight. We booked a table.", right: "I'm meeting Lan at seven tonight. We booked a table.", why: "This is a fixed arrangement, so use the present continuous." },
+      { wrong: "I will meet Laura at seven tonight. We booked a table.", right: "I'm meeting Laura at seven tonight. We booked a table.", why: "This is a fixed arrangement, so use the present continuous." },
       { wrong: "I going to study medicine.", right: "I'm going to study medicine.", why: "Don't forget am / is / are before going to." },
       { wrong: "A: The phone's ringing. B: I'm going to answer it.", right: "A: The phone's ringing. B: I'll answer it.", why: "B decides at the moment of speaking, so use will." },
     ],
@@ -150,7 +150,7 @@ export const A2_08: CourseUnit = {
           "My parents (buy) [[are going to buy|'re going to buy]] a new car next year.",
           "I (not / eat) [[am not going to eat|'m not going to eat]] fast food this month.",
           "(you / learn) [[Are you going to learn]] to drive this summer?",
-          "Nam (visit) [[is going to visit|'s going to visit]] his grandparents in the holidays.",
+          "Nick (visit) [[is going to visit|'s going to visit]] his grandparents in the holidays.",
           "We (paint) [[are going to paint|'re going to paint]] our classroom on Friday.",
         ],
       },
@@ -169,29 +169,29 @@ export const A2_08: CourseUnit = {
 
   listening: {
     title: "A birthday picnic",
-    context: "You will hear a phone call. Ngân invites her friend Tom to a picnic for her sister's birthday.",
+    context: "You will hear a phone call. Nina invites her friend Tom to a picnic for her sister's birthday.",
     speakers: {
-      "Ngân": "female, Vietnamese, young adult, cheerful",
+      "Nina": "female, Vietnamese, young adult, cheerful",
       Tom: "male, British, young adult, friendly",
     },
     script: [
-      ["Ngân", "Hi, Tom! It's Ngân. Are you free this Saturday?"],
+      ["Nina", "Hi, Tom! It's Nina. Are you free this Saturday?"],
       ["Tom", "Saturday? Let me check. In the morning, I'm playing football with my brother, but I'm free after that. Why?"],
-      ["Ngân", "It's my sister's eighteenth birthday, and we're going to celebrate with a picnic by West Lake. I'd like to invite you."],
+      ["Nina", "It's my sister's eighteenth birthday, and we're going to celebrate with a picnic by West Lake. I'd like to invite you."],
       ["Tom", "Oh, thanks! I'd love to come. What time does it start?"],
-      ["Ngân", "At four in the afternoon. We're going to cook some food at home and bring it."],
+      ["Nina", "At four in the afternoon. We're going to cook some food at home and bring it."],
       ["Tom", "Great. What can I bring?"],
-      ["Ngân", "Hmm, maybe some fruit?"],
+      ["Nina", "Hmm, maybe some fruit?"],
       ["Tom", "OK, I'll bring some mangoes. Where exactly are you meeting?"],
-      ["Ngân", "Near the big flower garden on the north side of the lake."],
+      ["Nina", "Near the big flower garden on the north side of the lake."],
       ["Tom", "I don't know that place. Can you send me a map?"],
-      ["Ngân", "Sure, I'll send one now. Oh, wait, I'm riding past your street at half past three. I'll pick you up on my motorbike!"],
+      ["Nina", "Sure, I'll send one now. Oh, wait, I'm riding past your street at half past three. I'll pick you up on my motorbike!"],
       ["Tom", "Perfect. So, what's your sister going to do after school? Is she going to university?"],
-      ["Ngân", "Yes, she's going to study music in Huế. She's leaving in September."],
+      ["Nina", "Yes, she's going to study music in Huế. She's leaving in September."],
       ["Tom", "Wow. So the picnic is a goodbye party, too!"],
-      ["Ngân", "Exactly. Oh, and one more thing. Please don't tell her about the cake. It's a surprise."],
+      ["Nina", "Exactly. Oh, and one more thing. Please don't tell her about the cake. It's a surprise."],
       ["Tom", "Don't worry, I won't say a word. I'm really looking forward to it!"],
-      ["Ngân", "Me too. See you on Saturday!"],
+      ["Nina", "Me too. See you on Saturday!"],
     ],
     tasks: [
       {
@@ -199,9 +199,9 @@ export const A2_08: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why is Ngân calling Tom?", options: ["to invite him to a birthday picnic", "to ask him to play football", "to plan a trip to Huế"], answer: 0 },
+          { q: "Why is Nina calling Tom?", options: ["to invite him to a birthday picnic", "to ask him to play football", "to plan a trip to Huế"], answer: 0 },
           { q: "What is Tom going to bring?", options: ["a cake", "some mangoes", "a map"], answer: 1 },
-          { q: "What is Ngân's sister going to do in September?", options: ["start a job", "visit her grandparents", "study music in Huế"], answer: 2 },
+          { q: "What is Nina's sister going to do in September?", options: ["start a job", "visit her grandparents", "study music in Huế"], answer: 2 },
         ],
       },
       {
@@ -293,16 +293,16 @@ export const A2_08: CourseUnit = {
         label: "Writing 1 · Message: an invitation",
         task: 2,
         prompt:
-          "You and your cousin are going to an event in your town next weekend. Write a message to your friend Linh. Invite Linh, say what the event is, when and where it is, and suggest a time and place to meet.",
+          "You and your cousin are going to an event in your town next weekend. Write a message to your friend Lily. Invite Lily, say what the event is, when and where it is, and suggest a time and place to meet.",
         target: "50–70 words",
         plan: [
-          { role: "Opening", idea: "Ask if Linh is free", develop: ["Are you free on …?"] },
+          { role: "Opening", idea: "Ask if Lily is free", develop: ["Are you free on …?"] },
           { role: "The event", idea: "What, when, where", develop: ["We're going to … (present continuous or going to)", "It starts at …"] },
           { role: "Arrangement", idea: "Invite and suggest where to meet", develop: ["Would you like to come with us?", "We're meeting at … / I'll pick you up"] },
           { role: "Close", idea: "Ask for a reply", develop: ["Let me know,"] },
         ],
         model:
-          "Hi Linh,\n\nAre you free next Sunday? My cousin and I are going to the flower festival in Thống Nhất Park. It starts at nine in the morning, and there's going to be music and a food market. Would you like to come with us? We're meeting at the main gate at half past eight. Or I'll pick you up on my motorbike!\n\nLet me know,\nThảo",
+          "Hi Lily,\n\nAre you free next Sunday? My cousin and I are going to the flower festival in Thống Nhất Park. It starts at nine in the morning, and there's going to be music and a food market. Would you like to come with us? We're meeting at the main gate at half past eight. Or I'll pick you up on my motorbike!\n\nLet me know,\nSarah",
         trap: "For an arrangement with a time and a place, use the present continuous: \"We're meeting at the main gate at half past eight\", not \"We meet\" or \"We will meet\".",
       },
       {
@@ -318,7 +318,7 @@ export const A2_08: CourseUnit = {
           { role: "Close", idea: "Sign off", develop: ["See you soon,"] },
         ],
         model:
-          "Hi Ben,\n\nThanks for the invitation! I'd love to come, but I'm afraid I can't. On Saturday afternoon, I'm visiting my grandparents in Bắc Ninh. My grandmother is cooking a special lunch for my birthday.\n\nAre you free on Sunday morning? We could play badminton in the park. I'll bring the rackets.\n\nSee you soon,\nKhánh",
+          "Hi Ben,\n\nThanks for the invitation! I'd love to come, but I'm afraid I can't. On Saturday afternoon, I'm visiting my grandparents in Bắc Ninh. My grandmother is cooking a special lunch for my birthday.\n\nAre you free on Sunday morning? We could play badminton in the park. I'll bring the rackets.\n\nSee you soon,\nKevin",
       },
     ],
   },

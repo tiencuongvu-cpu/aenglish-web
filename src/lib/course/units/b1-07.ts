@@ -33,10 +33,10 @@ export const B1_07: CourseUnit = {
     paras: [
       "A plastic water bottle is used for a few minutes, but it can stay in the environment for hundreds of years. In Vietnam, as in many countries, only a small part of all plastic waste is recycled. The rest is buried in landfill sites, burned, or carried by rivers to the sea. So what happens to the bottles that are saved? We visited Green Loop, a small recycling company near Hà Nội, to find out.",
       "The process starts on the street. Empty bottles are collected by families, schools and street collectors, who sell them by the kilo. At Green Loop, the bottles are weighed when they arrive. Last year, more than 3,000 tonnes of plastic were brought to the company, mostly from Hà Nội and Bắc Ninh.",
-      "Next, the bottles are sorted. Workers separate them by colour, because clear plastic can be made into more products and is sold at a higher price. Caps and labels are removed, as they are made of a different kind of plastic. \"Sorting is the most important stage,\" says Mr Đặng Văn Lực, the manager. \"If one wrong item gets into a machine, a whole batch can be ruined.\"",
+      "Next, the bottles are sorted. Workers separate them by colour, because clear plastic can be made into more products and is sold at a higher price. Caps and labels are removed, as they are made of a different kind of plastic. \"Sorting is the most important stage,\" says Mr Luke Turner, the manager. \"If one wrong item gets into a machine, a whole batch can be ruined.\"",
       "After sorting, the bottles are washed in hot water to remove dirt, glue and old drinks. Then they are cut by a machine into small pieces called flakes. The flakes are dried and packed into large bags. Finally, they are melted and pressed into thin threads. These threads are used to make clothes, bags and even carpets. Around twenty-five bottles are needed for one warm jacket.",
-      "The company was started in 2016 by Mr Lực and two friends. At first, everything was done by hand in a small yard behind his house. In 2021, the first large machine was bought with help from a bank loan, and since then the company has grown quickly. Today, sixty people are employed there, and many of them were street collectors before.",
-      "Recycling is not a perfect answer, Mr Lực admits. Plastic cannot be recycled forever, and the process uses a lot of water and electricity. His advice is simple: \"The best bottle is the one that is never made. So bring your own bottle when you can. But if you do buy one, please don't throw it in the river. Put it in a recycling bag, and it will be given a second life.\"",
+      "The company was started in 2016 by Mr Turner and two friends. At first, everything was done by hand in a small yard behind his house. In 2021, the first large machine was bought with help from a bank loan, and since then the company has grown quickly. Today, sixty people are employed there, and many of them were street collectors before.",
+      "Recycling is not a perfect answer, Mr Turner admits. Plastic cannot be recycled forever, and the process uses a lot of water and electricity. His advice is simple: \"The best bottle is the one that is never made. So bring your own bottle when you can. But if you do buy one, please don't throw it in the river. Put it in a recycling bag, and it will be given a second life.\"",
     ],
     words: 0,
     tasks: [
@@ -47,7 +47,7 @@ export const B1_07: CourseUnit = {
         items: [
           { q: "What is the main purpose of the report?", options: ["to explain how plastic bottles are recycled at one company", "to compare recycling in Vietnam and other countries", "to ask readers to work for a recycling company"], answer: 0 },
           { q: "Why are the bottles separated by colour?", options: ["Coloured plastic is easier to wash.", "Clear plastic can be sold for more money.", "Machines cannot cut coloured plastic."], answer: 1 },
-          { q: "What does Mr Lực think is the best way to reduce plastic waste?", options: ["recycling every bottle", "buying more machines", "not buying plastic bottles in the first place"], answer: 2 },
+          { q: "What does Mr Turner think is the best way to reduce plastic waste?", options: ["recycling every bottle", "buying more machines", "not buying plastic bottles in the first place"], answer: 2 },
         ],
       },
       {
@@ -131,11 +131,11 @@ export const B1_07: CourseUnit = {
 
   grammar: {
     title: "The passive: present simple and past simple",
-    notice: "Find these sentences in the text. Who does the action? Is that important? At Green Loop, the bottles are weighed when they arrive. / Caps and labels are removed. / The company was started in 2016 by Mr Lực and two friends. / In 2021, the first large machine was bought with help from a bank loan.",
+    notice: "Find these sentences in the text. Who does the action? Is that important? At Green Loop, the bottles are weighed when they arrive. / Caps and labels are removed. / The company was started in 2016 by Mr Turner and two friends. / In 2021, the first large machine was bought with help from a bank loan.",
     rules: [
       ["Present simple passive: am / is / are + past participle", "Caps and labels are removed.", "Use it for processes, rules and facts, when the action is more important than the person who does it."],
       ["Past simple passive: was / were + past participle", "In 2021, the first large machine was bought with help from a bank loan.", "A finished action in the past. We often do not know, or do not care, who did it."],
-      ["by + the person who does it", "The company was started in 2016 by Mr Lực and two friends.", "Add by … only when the person is new or important information."],
+      ["by + the person who does it", "The company was started in 2016 by Mr Turner and two friends.", "Add by … only when the person is new or important information."],
       ["Active → passive", "Workers separate them by colour. → They are separated by colour.", "The object of the active sentence becomes the subject of the passive sentence."],
       ["Negatives and questions", "It isn't recycled. / Were they sold?", "Put not after am / is / are / was / were. For a question, put the be verb first."],
     ],
@@ -205,29 +205,29 @@ export const B1_07: CourseUnit = {
 
   listening: {
     title: "A visit to a recycling centre",
-    context: "You will hear a guide at a recycling centre in Hải Phòng. She is showing two secondary school students, Minh and Vy, around the centre on a school visit.",
+    context: "You will hear a guide at a recycling centre in Hải Phòng. She is showing two secondary school students, Max and Zoe, around the centre on a school visit.",
     speakers: {
       Guide: "female, Vietnamese, centre guide in her thirties, clear and friendly",
-      Minh: "male, Vietnamese, teenage school student, curious",
-      Vy: "female, Vietnamese, teenage school student, lively",
+      Max: "male, Vietnamese, teenage school student, curious",
+      Zoe: "female, Vietnamese, teenage school student, lively",
     },
     script: [
-      ["Guide", "Good morning, everyone, and welcome to Sea Breeze Recycling Centre. My name's Hằng, and I'm your guide today. Can you all hear me at the back?"],
-      ["Minh", "Yes, we can!"],
+      ["Guide", "Good morning, everyone, and welcome to Sea Breeze Recycling Centre. My name's Jane, and I'm your guide today. Can you all hear me at the back?"],
+      ["Max", "Yes, we can!"],
       ["Guide", "Great. So, this centre was opened in 2018, and today we recycle two materials: paper and metal cans. Around forty tonnes of waste are brought here every day."],
-      ["Vy", "Forty tonnes? Wow. Where does it all come from?"],
+      ["Zoe", "Forty tonnes? Wow. Where does it all come from?"],
       ["Guide", "Mostly from offices, schools and markets in the city. Right, follow me, please. This is the paper area. The paper is sorted first: newspapers here, cardboard boxes over there."],
-      ["Minh", "And what happens to it next?"],
+      ["Max", "And what happens to it next?"],
       ["Guide", "Well, it's mixed with water and some chemicals in that big tank, and it turns into a kind of soup. We call it pulp. Then the ink is removed, and the pulp is pressed and dried in long sheets."],
-      ["Vy", "What's it made into?"],
+      ["Zoe", "What's it made into?"],
       ["Guide", "Mainly egg boxes and toilet paper, actually. Nothing very exciting! OK, let's move on to the cans. Mind the step, please."],
-      ["Minh", "How are the cans separated? They all look the same to me."],
+      ["Max", "How are the cans separated? They all look the same to me."],
       ["Guide", "Good question. Steel cans are picked up by a big magnet. Aluminium cans aren't magnetic, so they stay on the belt. After that, they're crushed into blocks, like these ones here."],
-      ["Vy", "They look so heavy!"],
+      ["Zoe", "They look so heavy!"],
       ["Guide", "They are. Each block weighs about three hundred kilos. The blocks are sold to a factory in the south, where they're melted and made into new cans. And here's a nice fact: a recycled can is often back on a shop shelf in less than three months."],
-      ["Minh", "Do you recycle plastic here too?"],
+      ["Max", "Do you recycle plastic here too?"],
       ["Guide", "Not here, no. Plastic is taken to a different centre. But before you go, I want you to remember one thing. Recycling helps, but it's better to reduce waste in the first place. So use both sides of your paper at school, OK?"],
-      ["Vy", "We will!"],
+      ["Zoe", "We will!"],
     ],
     tasks: [
       {
@@ -335,7 +335,7 @@ export const B1_07: CourseUnit = {
         label: "Writing 1 · Email",
         task: 2,
         prompt:
-          "The residents' group in your apartment building wants ideas to reduce rubbish. Write an email to the group leader, Mr Quang. In your email, describe the problem, suggest two ideas, and offer to help.",
+          "The residents' group in your apartment building wants ideas to reduce rubbish. Write an email to the group leader, Mr Owen. In your email, describe the problem, suggest two ideas, and offer to help.",
         target: "100–130 words",
         plan: [
           { role: "Opening", idea: "Say why you are writing", develop: ["I'm writing to share some ideas about…"] },
@@ -344,7 +344,7 @@ export const B1_07: CourseUnit = {
           { role: "Close", idea: "Offer to help; formal sign-off", develop: ["I would be happy to help.", "Best regards,"] },
         ],
         model:
-          "Dear Mr Quang,\n\nI'm writing to share some ideas about rubbish in our building. At the moment, all our waste is put into the same large bins, so nothing is recycled. The bins are also emptied only twice a week, and the area smells bad in hot weather.\n\nI have two suggestions. First, we could put three different bins on each floor: one for paper, one for plastic and cans, and one for food waste. Second, a small notice could be put up next to the lift to explain what goes in each bin.\n\nI would be happy to help. I could design the notice, and my son could make some posters with his friends.\n\nBest regards,\nNguyễn Thu Hà\nFlat 805",
+          "Dear Mr Greg,\n\nI'm writing to share some ideas about rubbish in our building. At the moment, all our waste is put into the same large bins, so nothing is recycled. The bins are also emptied only twice a week, and the area smells bad in hot weather.\n\nI have two suggestions. First, we could put three different bins on each floor: one for paper, one for plastic and cans, and one for food waste. Second, a small notice could be put up next to the lift to explain what goes in each bin.\n\nI would be happy to help. I could design the notice, and my son could make some posters with his friends.\n\nBest regards,\nHannah Smith\nFlat 805",
       },
       {
         label: "Writing 2 · IELTS Task 1 (short version)",
@@ -383,7 +383,7 @@ export const B1_07: CourseUnit = {
     grammar: [
       ["present simple passive", "At Green Loop, the bottles are weighed when they arrive.", "a regular process: is / are + past participle"],
       ["past simple passive", "In 2021, the first large machine was bought with help from a bank loan", "a finished past action: was / were + past participle"],
-      ["passive + by", "The company was started in 2016 by Mr Lực and two friends.", "by tells us who did it, when that is important"],
+      ["passive + by", "The company was started in 2016 by Mr Turner and two friends.", "by tells us who did it, when that is important"],
       ["passive with a sequence word", "Next, the waste is mixed with rice husks", "describing the stages of a process"],
     ],
     vocab: [

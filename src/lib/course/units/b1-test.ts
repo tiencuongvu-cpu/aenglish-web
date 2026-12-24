@@ -13,12 +13,12 @@ export const B1_TEST: CourseCheck = {
   reading: {
     title: "The bus that teaches",
     paras: [
-      "Five years ago, an old city bus was sitting in a car park in Hà Nội, waiting to be sold for scrap. Today, the same bus travels to villages in the mountains of Hà Giang, carrying more than 3,000 books, ten laptops and a small team of volunteer teachers. The project, called Xe Chữ, was started by Nguyễn Hà My, a former English teacher who wanted to give children in remote areas the chances that she had.",
-      "\"When I was a child, I used to walk two kilometres to the nearest library,\" Hà My explains. \"It was a long way, but at least there was a library. In some villages here, the nearest one is more than fifty kilometres away, and the roads are often closed after heavy rain.\"",
+      "Five years ago, an old city bus was sitting in a car park in Hà Nội, waiting to be sold for scrap. Today, the same bus travels to villages in the mountains of Hà Giang, carrying more than 3,000 books, ten laptops and a small team of volunteer teachers. The project, called Xe Chữ, was started by Maya Smith, a former English teacher who wanted to give children in remote areas the chances that she had.",
+      "\"When I was a child, I used to walk two kilometres to the nearest library,\" Maya explains. \"It was a long way, but at least there was a library. In some villages here, the nearest one is more than fifty kilometres away, and the roads are often closed after heavy rain.\"",
       "The bus was bought with money that was raised online. More than 1,500 people donated, and a local garage repaired the engine for free. The seats were taken out, and shelves and tables were put in. Solar panels were added to the roof, so the laptops can be charged even in villages with no electricity.",
-      "Each visit lasts two days. In the mornings, children borrow books and join reading groups. In the afternoons, older students learn basic computer skills, while adults can take free classes in English or farming. \"Before the bus came, I had never used a computer,\" says Giàng Thị Mai, a fourteen-year-old student. \"Now I've been learning to type, and I want to become a nurse.\"",
-      "Not everything has been easy. Since the project began, the number of villages on the route has risen from three to eleven, but the number of volunteers has stayed almost the same. Fuel prices have also increased sharply, and the bus needs regular repairs. However, Hà My is not planning to give up. \"If we find more volunteers, we'll be able to visit every village twice a month,\" she says.",
-      "Next year, the team is going to start a second bus in Lai Châu. Hà My also hopes to train local young people as teachers, so that the project does not always depend on volunteers from the city. \"A bus can bring books,\" she says, \"but people are the real teachers.\"",
+      "Each visit lasts two days. In the mornings, children borrow books and join reading groups. In the afternoons, older students learn basic computer skills, while adults can take free classes in English or farming. \"Before the bus came, I had never used a computer,\" says Mia Thompson, a fourteen-year-old student. \"Now I've been learning to type, and I want to become a nurse.\"",
+      "Not everything has been easy. Since the project began, the number of villages on the route has risen from three to eleven, but the number of volunteers has stayed almost the same. Fuel prices have also increased sharply, and the bus needs regular repairs. However, Maya is not planning to give up. \"If we find more volunteers, we'll be able to visit every village twice a month,\" she says.",
+      "Next year, the team is going to start a second bus in Lai Chloe. Maya also hopes to train local young people as teachers, so that the project does not always depend on volunteers from the city. \"A bus can bring books,\" she says, \"but people are the real teachers.\"",
     ],
     tasks: [
       {
@@ -45,10 +45,10 @@ export const B1_TEST: CourseCheck = {
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
-          { q: "Hà My used to work as an English teacher.", answer: "TRUE" },
+          { q: "Maya used to work as an English teacher.", answer: "TRUE" },
           { q: "The laptops can be used in villages that have no electricity.", answer: "TRUE" },
           { q: "The number of volunteers has grown as fast as the number of villages.", answer: "FALSE" },
-          { q: "Giàng Thị Mai's parents also take classes on the bus.", answer: "NOT GIVEN" },
+          { q: "Mia Thompson's parents also take classes on the bus.", answer: "NOT GIVEN" },
         ],
       },
       {
@@ -58,7 +58,7 @@ export const B1_TEST: CourseCheck = {
         items: [
           "The bus carries more than [[3,000|3000]] books.",
           "In some villages, the roads are often closed after [[heavy rain]].",
-          "Next year, the team is going to start a second bus in [[Lai Châu]].",
+          "Next year, the team is going to start a second bus in [[Lai Chloe]].",
         ],
       },
     ],
@@ -123,7 +123,7 @@ export const B1_TEST: CourseCheck = {
       title: "Part 4. Say it another way",
       instruction: "Complete the second sentence so that it means the same as the first. Write one to three words in each gap.",
       items: [
-        "\"I am hungry,\" said Nam. → Nam said that he [[was]] hungry.",
+        "\"I am hungry,\" said Nick. → Nick said that he [[was]] hungry.",
         "\"Where do you work?\" she asked me. → She asked me where I [[worked]].",
         "People speak English all over the world. → English [[is spoken]] all over the world.",
         "Someone stole my bike last night. → My bike [[was stolen]] last night.",

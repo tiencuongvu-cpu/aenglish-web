@@ -31,19 +31,19 @@ export const B2_05: CourseUnit = {
     title: "Where the forest met the sea",
     lead: "Thirty years ago, a coastal village in the Mekong Delta cut down its mangrove forest to make room for shrimp ponds. Now it is trying to bring the trees back.",
     paras: [
-      "When Lâm Văn Phúc was a boy, the walk from his family's house to the sea took almost an hour. Between the village of Tân Hải and the open water lay a wide belt of mangrove forest, a dark green maze of roots and muddy channels where crabs, fish and birds lived in enormous numbers. Today, the same walk takes less than five minutes. \"The forest used to stand between us and the sea,\" says Mr Phúc, who is now sixty-three. \"Now the sea is almost at my door.\"",
-      "The change began in the early 1990s, when the price of shrimp rose sharply on world markets. Families in Tân Hải, like thousands of others along the coast of the delta, cleared the mangroves to dig shrimp ponds. By 2005, more than two thirds of the forest around the village had disappeared. For a few years, the decision seemed a wise one. Many households built brick houses, bought motorbikes and sent their children to secondary school in the town. \"Shrimp changed our lives,\" Mr Phúc remembers. \"For the first time, we had money to spare.\"",
-      "The good times did not last. Disease spread quickly through the crowded ponds, and many farmers lost whole harvests. A more serious problem was slower to appear. Mangrove roots hold mud in place and break the force of the waves; without them, the coastline began to wash away. In some places near Tân Hải, the shore moved inland by up to thirty metres a year. In 2012, a storm pushed sea water over the land and ruined the rice harvest in three neighbouring communes. \"If the forest had still been there, that storm would have done far less damage,\" says Dr Nguyễn Thu Hà, a coastal scientist from Cần Thơ who has studied the area for fifteen years.",
-      "Many people in the village now look back with regret. \"If we had understood what the forest did for us, we would never have cut it down,\" Mr Phúc says. \"But we were poor, and nobody explained it to us.\" Dr Hà is careful not to blame the farmers. \"If I had been in their position, with hungry children and no other income, I would probably have made the same choice,\" she says. \"The real lesson is for planners. Land use decisions need to look thirty years ahead, not three.\"",
-      "Since 2016, the village has been trying to undo some of the damage. With help from a provincial programme, local families and volunteer students have replanted more than 120 hectares of mangroves. Young trees cannot survive strong waves on their own, so the planters first build low bamboo fences out in the shallow water, which slow the waves down and let mud collect behind them. About seventy per cent of the young trees have survived, a result that Dr Hà calls \"better than anyone expected\". At the same time, many farmers have switched to a mixed system, in which trees cover around a third of each pond. Their income from shrimp is a little lower, but it is far more stable, and they can also catch and sell crabs.",
-      "The village's problems are not over, however. Sea levels are rising slowly because of climate change, and in many parts of the delta the land itself is sinking, partly because so much water is pumped out from under the ground. Some officials would prefer to build concrete sea walls. Dr Hà is not convinced. \"If we built a wall along the whole coast, it would cost a fortune, and it would still need repairs every few years,\" she explains. \"A healthy mangrove forest repairs itself, and it grows taller as the mud builds up. If I had to choose one investment for this coast, I would choose trees.\"",
-      "Every Sunday morning, Mr Phúc takes his two grandchildren down to the new forest to check on the trees they planted last spring. Some are already taller than the children. \"If my generation had protected the forest, my grandchildren would be walking to the sea through trees today, not through mud,\" he says. \"We can't change that. But if these trees grow, their children will have the forest that I had.\"",
+      "When Felix Lambert was a boy, the walk from his family's house to the sea took almost an hour. Between the village of Tân Hải and the open water lay a wide belt of mangrove forest, a dark green maze of roots and muddy channels where crabs, fish and birds lived in enormous numbers. Today, the same walk takes less than five minutes. \"The forest used to stand between us and the sea,\" says Mr Lambert, who is now sixty-three. \"Now the sea is almost at my door.\"",
+      "The change began in the early 1990s, when the price of shrimp rose sharply on world markets. Families in Tân Hải, like thousands of others along the coast of the delta, cleared the mangroves to dig shrimp ponds. By 2005, more than two thirds of the forest around the village had disappeared. For a few years, the decision seemed a wise one. Many households built brick houses, bought motorbikes and sent their children to secondary school in the town. \"Shrimp changed our lives,\" Mr Lambert remembers. \"For the first time, we had money to spare.\"",
+      "The good times did not last. Disease spread quickly through the crowded ponds, and many farmers lost whole harvests. A more serious problem was slower to appear. Mangrove roots hold mud in place and break the force of the waves; without them, the coastline began to wash away. In some places near Tân Hải, the shore moved inland by up to thirty metres a year. In 2012, a storm pushed sea water over the land and ruined the rice harvest in three neighbouring communes. \"If the forest had still been there, that storm would have done far less damage,\" says Dr Hannah Smith, a coastal scientist from Cần Thơ who has studied the area for fifteen years.",
+      "Many people in the village now look back with regret. \"If we had understood what the forest did for us, we would never have cut it down,\" Mr Lambert says. \"But we were poor, and nobody explained it to us.\" Dr Smith is careful not to blame the farmers. \"If I had been in their position, with hungry children and no other income, I would probably have made the same choice,\" she says. \"The real lesson is for planners. Land use decisions need to look thirty years ahead, not three.\"",
+      "Since 2016, the village has been trying to undo some of the damage. With help from a provincial programme, local families and volunteer students have replanted more than 120 hectares of mangroves. Young trees cannot survive strong waves on their own, so the planters first build low bamboo fences out in the shallow water, which slow the waves down and let mud collect behind them. About seventy per cent of the young trees have survived, a result that Dr Smith calls \"better than anyone expected\". At the same time, many farmers have switched to a mixed system, in which trees cover around a third of each pond. Their income from shrimp is a little lower, but it is far more stable, and they can also catch and sell crabs.",
+      "The village's problems are not over, however. Sea levels are rising slowly because of climate change, and in many parts of the delta the land itself is sinking, partly because so much water is pumped out from under the ground. Some officials would prefer to build concrete sea walls. Dr Smith is not convinced. \"If we built a wall along the whole coast, it would cost a fortune, and it would still need repairs every few years,\" she explains. \"A healthy mangrove forest repairs itself, and it grows taller as the mud builds up. If I had to choose one investment for this coast, I would choose trees.\"",
+      "Every Sunday morning, Mr Lambert takes his two grandchildren down to the new forest to check on the trees they planted last spring. Some are already taller than the children. \"If my generation had protected the forest, my grandchildren would be walking to the sea through trees today, not through mud,\" he says. \"We can't change that. But if these trees grow, their children will have the forest that I had.\"",
     ],
     words: 0,
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The reading has seven paragraphs, A–G. Choose the correct heading for paragraphs B, C, D, E and F from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Hidden costs of a new industry",
@@ -64,27 +64,47 @@ export const B2_05: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the reading? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "When Mr Phúc was a child, it took nearly an hour to walk from his home to the sea.", answer: "TRUE" },
-          { q: "The mangroves around Tân Hải were cleared to make room for rice fields.", answer: "FALSE" },
-          { q: "The storm in 2012 damaged farms outside Tân Hải.", answer: "TRUE" },
-          { q: "The provincial programme paid local families for each tree they planted.", answer: "NOT GIVEN" },
-          { q: "Farmers who use the mixed system now earn more from shrimp than before.", answer: "FALSE" },
+          {
+            q: "In which paragraph does the writer describe how a new source of income improved people's lives?",
+            answer: 1,
+          },
+          {
+            q: "explain how the loss of trees allowed the land to wash away?",
+            answer: 2,
+          },
+          {
+            q: "report that an expert refuses to blame local people for a decision?",
+            answer: 3,
+          },
+          {
+            q: "describe a method used to protect young trees from the waves?",
+            answer: 4,
+          },
+          {
+            q: "compare the cost of a built structure with a natural one?",
+            answer: 5,
+          },
+          {
+            q: "describe someone visiting trees planted by his family?",
+            answer: 6,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the reading for each answer.",
         items: [
           "By 2005, more than [[two thirds]] of the forest around Tân Hải had disappeared.",
           "Before the young trees are planted, volunteers build low [[bamboo fences]] to slow the waves down.",
           "In the mixed system, trees cover around [[a third|one third]] of each pond.",
-          "Dr Hà believes that land use decisions should look [[thirty years|30 years]] ahead.",
+          "Dr Smith believes that land use decisions should look [[thirty years|30 years]] ahead.",
         ],
       },
     ],
@@ -219,8 +239,8 @@ export const B2_05: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Listen once. Choose the correct answer, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "What was on the site thirty years ago?", options: ["a paper factory and a car park", "a shopping centre", "farmland and a river"], answer: 0 },
           { q: "Why did the council decide not to allow building on the site?", options: ["Local people protested.", "The land was too expensive.", "The river flooded more than once."], answer: 2 },
@@ -229,16 +249,16 @@ export const B2_05: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Paper factory closed in: [[1996]]",
-          "Council bought the land in: [[2004]]",
-          "Visitor centre: in the south-west [[corner]]",
-          "Lake: about [[four|4]] metres deep at its deepest point",
-          "Volunteers: about [[three hundred|300]]",
-          "Family planting morning: first [[Saturday]] of every month",
-          "Families should bring: [[boots]]",
+          "The paper factory closed in [[1996]].",
+          "The council bought the land in [[2004]].",
+          "The visitor centre is in the south-west [[corner]] of the park.",
+          "At its deepest point, the lake is about [[four|4]] metres deep.",
+          "About [[three hundred|300]] volunteers have helped in the park.",
+          "The family planting morning is on the first [[Saturday]] of every month.",
+          "Families are asked to bring [[boots]].",
         ],
       },
     ],

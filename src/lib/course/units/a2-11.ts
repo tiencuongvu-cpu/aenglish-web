@@ -29,7 +29,7 @@ export const A2_11: CourseUnit = {
 
   reading: {
     title: "Green Week: less plastic, please!",
-    lead: "A notice from the student council of Sao Mai Secondary School, Hà Nội.",
+    lead: "A notice from the student council of Sao Mia Secondary School, Hà Nội.",
     paras: [
       "Every day, our school throws away about 600 plastic bottles and 400 plastic bags. Most of them go to a rubbish tip outside the city, and some end up in rivers. From Monday 10th to Friday 14th March, we are having our first Green Week. We need everyone's help!",
       "Bring your own bottle. If you bring a bottle from home, you can refill it for free at the new water station next to the canteen. If every student does this, we will save more than 3,000 bottles in one week!",
@@ -143,7 +143,7 @@ export const A2_11: CourseUnit = {
         items: [
           "If you (put) [[put]] food waste in the green bin, it (go) [[will go|'ll go]] to the garden.",
           "We (save) [[will save|'ll save]] a lot of paper if we (use) [[use]] both sides.",
-          "If Nam (forget) [[forgets]] his container, he (pay) [[will pay|'ll pay]] for a new one.",
+          "If Nick (forget) [[forgets]] his container, he (pay) [[will pay|'ll pay]] for a new one.",
           "If you (not / turn off) [[don't turn off|do not turn off]] the lights, you (waste) [[will waste|'ll waste]] electricity.",
         ],
       },
@@ -173,28 +173,28 @@ export const A2_11: CourseUnit = {
 
   listening: {
     title: "School radio: the refill shop",
-    context: "You will hear a school radio programme. Vy, a student reporter, visits a refill shop in Hà Nội and talks to the owner, Mr Đạt.",
+    context: "You will hear a school radio programme. Zoe, a student reporter, visits a refill shop in Hà Nội and talks to the owner, Mr Hudson.",
     speakers: {
-      Vy: "female, Vietnamese teenager, school radio reporter, lively",
-      "Mr Đạt": "male, Vietnamese, shop owner, about forty, calm and friendly",
+      Zoe: "female, Vietnamese teenager, school radio reporter, lively",
+      "Mr Hudson": "male, Vietnamese, shop owner, about forty, calm and friendly",
     },
     script: [
-      ["Vy", "Hello, everyone, and welcome to Sao Mai School Radio. Today I'm at Green Jar, a new refill shop in the Old Quarter. The owner, Mr Đạt, is here with me. Hello, Mr Đạt!"],
-      ["Mr Đạt", "Hello, Vy. Welcome to my shop."],
-      ["Vy", "So, what's a refill shop?"],
-      ["Mr Đạt", "It's a shop with no packaging. We sell rice, beans, cooking oil, soap and shampoo, but we don't put them in plastic bags or bottles. Customers bring their own containers and fill them up."],
-      ["Vy", "What happens if a customer forgets their container?"],
-      ["Mr Đạt", "No problem. If you forget it, you can borrow a glass jar from us. You'll pay 10,000 dong for the jar, and you'll get the money back when you return it."],
-      ["Vy", "That's a good idea. Is shopping here more expensive?"],
-      ["Mr Đạt", "Not really. Some things are cheaper, because you don't pay for the packaging. And if you buy only what you need, you'll waste less food, too."],
-      ["Vy", "When did you open the shop?"],
-      ["Mr Đạt", "Two years ago, in May. At first, we only had about ten customers a day. Now we have more than eighty."],
-      ["Vy", "Wow! What's the most popular thing in the shop?"],
-      ["Mr Đạt", "Washing-up liquid, I think. People fill up the same bottle every month. One customer has used her bottle for two years!"],
-      ["Vy", "Amazing. Do you have any advice for our listeners?"],
-      ["Mr Đạt", "Start small. If every family reuses one bottle, the city will save thousands of bottles every year."],
-      ["Vy", "Thank you, Mr Đạt."],
-      ["Mr Đạt", "Thank you, Vy."],
+      ["Zoe", "Hello, everyone, and welcome to Sao Mia School Radio. Today I'm at Green Jar, a new refill shop in the Old Quarter. The owner, Mr Hudson, is here with me. Hello, Mr Hudson!"],
+      ["Mr Hudson", "Hello, Zoe. Welcome to my shop."],
+      ["Zoe", "So, what's a refill shop?"],
+      ["Mr Hudson", "It's a shop with no packaging. We sell rice, beans, cooking oil, soap and shampoo, but we don't put them in plastic bags or bottles. Customers bring their own containers and fill them up."],
+      ["Zoe", "What happens if a customer forgets their container?"],
+      ["Mr Hudson", "No problem. If you forget it, you can borrow a glass jar from us. You'll pay 10,000 dong for the jar, and you'll get the money back when you return it."],
+      ["Zoe", "That's a good idea. Is shopping here more expensive?"],
+      ["Mr Hudson", "Not really. Some things are cheaper, because you don't pay for the packaging. And if you buy only what you need, you'll waste less food, too."],
+      ["Zoe", "When did you open the shop?"],
+      ["Mr Hudson", "Two years ago, in May. At first, we only had about ten customers a day. Now we have more than eighty."],
+      ["Zoe", "Wow! What's the most popular thing in the shop?"],
+      ["Mr Hudson", "Washing-up liquid, I think. People fill up the same bottle every month. One customer has used her bottle for two years!"],
+      ["Zoe", "Amazing. Do you have any advice for our listeners?"],
+      ["Mr Hudson", "Start small. If every family reuses one bottle, the city will save thousands of bottles every year."],
+      ["Zoe", "Thank you, Mr Hudson."],
+      ["Mr Hudson", "Thank you, Zoe."],
     ],
     tasks: [
       {
@@ -203,8 +203,8 @@ export const A2_11: CourseUnit = {
         instruction: "Listen once. Choose the best answer.",
         items: [
           { q: "What is special about Green Jar?", options: ["It sells things with no packaging.", "It only sells food.", "It is the oldest shop in the street."], answer: 0 },
-          { q: "Is shopping at Green Jar expensive?", options: ["Yes, everything costs more.", "No, some things are cheaper.", "Mr Đạt doesn't say."], answer: 1 },
-          { q: "What is Mr Đạt's advice?", options: ["Open a refill shop.", "Buy a new glass jar.", "Start small."], answer: 2 },
+          { q: "Is shopping at Green Jar expensive?", options: ["Yes, everything costs more.", "No, some things are cheaper.", "Mr Hudson doesn't say."], answer: 1 },
+          { q: "What is Mr Hudson's advice?", options: ["Open a refill shop.", "Buy a new glass jar.", "Start small."], answer: 2 },
         ],
       },
       {
@@ -295,7 +295,7 @@ export const A2_11: CourseUnit = {
         label: "Writing 1 · Email with advice",
         task: 2,
         prompt:
-          "Your cousin Minh wants to make less rubbish at home. Write an email to Minh. Give three pieces of advice, and say what will happen if Minh follows each one. Use if and will.",
+          "Your cousin Max wants to make less rubbish at home. Write an email to Max. Give three pieces of advice, and say what will happen if Max follows each one. Use if and will.",
         target: "60–90 words",
         plan: [
           { role: "Opening", idea: "Say it's a good idea", develop: ["It's great that you want to …"] },
@@ -304,7 +304,7 @@ export const A2_11: CourseUnit = {
           { role: "Advice 3 and close", idea: "Buy only what you need; sign off", develop: ["You'll save money, too!", "Good luck,"] },
         ],
         model:
-          "Hi Minh,\n\nIt's great that you want to make less rubbish! Here are my ideas. First, take a cloth bag when you go shopping. If you take your own bag, you won't need plastic ones. Second, separate your waste at home. If you put paper and bottles in a different bin, someone can recycle them. Finally, buy only what you need. If you do this, you'll waste less food and save money, too!\n\nGood luck,\nNgọc",
+          "Hi Max,\n\nIt's great that you want to make less rubbish! Here are my ideas. First, take a cloth bag when you go shopping. If you take your own bag, you won't need plastic ones. Second, separate your waste at home. If you put paper and bottles in a different bin, someone can recycle them. Finally, buy only what you need. If you do this, you'll waste less food and save money, too!\n\nGood luck,\nJade",
         trap: "After if, use the present simple: \"If you take your own bag\", not \"If you will take your own bag\".",
       },
       {

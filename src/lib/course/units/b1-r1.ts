@@ -13,10 +13,10 @@ export const B1_R1: CourseCheck = {
   reading: {
     title: "From the bank to the kitchen",
     paras: [
-      "When Đặng Thu Lan was a child in Nam Định, her grandmother used to get up at four o'clock every morning to make bánh cuốn for the family. Lan would sit on a small stool and watch every move. \"I didn't know it then,\" she says, \"but I was learning my future job.\"",
-      "Lan has lived in Hà Nội since 2010. For eight years she worked in a bank, but in 2018 she decided to change careers. She took a cooking course, and a year later she started posting short videos of traditional recipes on social media.",
+      "When Laura Turner was a child in Nam Định, her grandmother used to get up at four o'clock every morning to make bánh cuốn for the family. Laura would sit on a small stool and watch every move. \"I didn't know it then,\" she says, \"but I was learning my future job.\"",
+      "Laura has lived in Hà Nội since 2010. For eight years she worked in a bank, but in 2018 she decided to change careers. She took a cooking course, and a year later she started posting short videos of traditional recipes on social media.",
       "Today, more than 200,000 people follow her channel. \"I'm still surprised,\" she admits. \"Most of my followers are young people who live far from home. They miss their family's food, and they want to learn to cook it themselves.\"",
-      "Lan believes that cooking is good for both body and mind. \"People ought to eat less fast food,\" she says. \"But you don't need to spend hours in the kitchen. Even a simple soup is healthier than instant noodles.\"",
+      "Laura believes that cooking is good for both body and mind. \"People ought to eat less fast food,\" she says. \"But you don't need to spend hours in the kitchen. Even a simple soup is healthier than instant noodles.\"",
       "What are her plans? Next month, she is opening a small cooking school in her neighbourhood. \"If the school is successful, I'll open another one in Đà Nẵng,\" she says. \"And if I had more time, I would write a cookbook too.\"",
     ],
     tasks: [
@@ -25,8 +25,8 @@ export const B1_R1: CourseCheck = {
         title: "A. Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "What did Lan do as a child?", options: ["She sold food at the market.", "She watched her grandmother cook.", "She took cooking lessons."], answer: 1 },
-          { q: "Who are most of Lan's followers?", options: ["young people who live away from home", "older people in Nam Định", "professional cooks"], answer: 0 },
+          { q: "What did Laura do as a child?", options: ["She sold food at the market.", "She watched her grandmother cook.", "She took cooking lessons."], answer: 1 },
+          { q: "Who are most of Laura's followers?", options: ["young people who live away from home", "older people in Nam Định", "professional cooks"], answer: 0 },
         ],
       },
       {
@@ -35,9 +35,9 @@ export const B1_R1: CourseCheck = {
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
-          { q: "Lan worked in a bank before she became a cook.", answer: "TRUE" },
-          { q: "Lan's grandmother sold bánh cuốn at the market.", answer: "NOT GIVEN" },
-          { q: "Lan thinks healthy food always takes a long time to cook.", answer: "FALSE" },
+          { q: "Laura worked in a bank before she became a cook.", answer: "TRUE" },
+          { q: "Laura's grandmother sold bánh cuốn at the market.", answer: "NOT GIVEN" },
+          { q: "Laura thinks healthy food always takes a long time to cook.", answer: "FALSE" },
         ],
       },
       {
@@ -45,9 +45,9 @@ export const B1_R1: CourseCheck = {
         title: "C. IELTS Reading: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
-          "When Lan was a child, her grandmother used to get up at [[four o'clock|4 o'clock]] every morning.",
-          "In 2018, Lan decided to change [[careers]].",
-          "Lan's cooking school will open [[next month]].",
+          "When Laura was a child, her grandmother used to get up at [[four o'clock|4 o'clock]] every morning.",
+          "In 2018, Laura decided to change [[careers]].",
+          "Laura's cooking school will open [[next month]].",
         ],
       },
     ],
@@ -144,7 +144,7 @@ export const B1_R1: CourseCheck = {
       "Your English friend Sam is coming to stay in your city for a few months. Write an email to Sam. In your email, tell Sam how the city has changed since their last visit, give some advice about staying healthy there, and say what you are going to do together on the first weekend.",
     target: "120–150 words",
     model:
-      "Hi Sam,\n\nGreat news that you're coming to Hà Nội in September! You haven't been here since 2019, so you'll notice a lot of changes. The city has opened two metro lines, and there are more parks by the river than before.\n\nYou asked for some advice. First, you should buy a good mask, because the air can be bad in winter. You also ought to try the street food, but you don't need to eat it every day!\n\nOn your first weekend, we're going to visit my grandparents in Bắc Ninh. They used to run a small restaurant, and my grandmother still makes the best phở I know. If you like it, she'll teach you the recipe.\n\nWrite back soon and tell me your flight time.\n\nBest wishes,\nMinh",
+      "Hi Sam,\n\nGreat news that you're coming to Hà Nội in September! You haven't been here since 2019, so you'll notice a lot of changes. The city has opened two metro lines, and there are more parks by the river than before.\n\nYou asked for some advice. First, you should buy a good mask, because the air can be bad in winter. You also ought to try the street food, but you don't need to eat it every day!\n\nOn your first weekend, we're going to visit my grandparents in Bắc Ninh. They used to run a small restaurant, and my grandmother still makes the best phở I know. If you like it, she'll teach you the recipe.\n\nWrite back soon and tell me your flight time.\n\nBest wishes,\nMax",
   },
 
   vnTip:

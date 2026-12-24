@@ -32,11 +32,11 @@ export const B1_09: CourseUnit = {
     lead: "A strange photo spread across Vietnamese social media in a few hours. A group of school reporters in Hà Nội decided to find out the truth.",
     paras: [
       "On a Tuesday evening in March, a photo appeared on a popular social media page. It showed a huge fish, almost three metres long, next to a small boat on a lake. The headline said, \"Giant fish found in Hà Nội lake!\" The photo spread quickly. By the next morning, the post had more than 200,000 shares, and two online news sites had repeated the story without checking it.",
-      "At a secondary school in Cầu Giấy, the students of the school's media club were not so sure. The club publishes a news website every two weeks, and its members, who are aged between thirteen and fifteen, have learned to check facts before they publish anything. \"The fish looked too perfect,\" said Minh Anh, fourteen, the club's editor. \"I told my team that we needed to find the original photo first.\"",
-      "The students used a reverse image search, a free tool that shows where else a picture has appeared online. Within twenty minutes, they found the same photo on a fishing website. It was seven years old, and it had been taken on a lake in another country. Someone had changed the background and added the name of the Hà Nội lake. The photo was a fake. \"We were surprised that it was so easy,\" Minh Anh said. \"But we were more surprised that adults had believed it.\"",
+      "At a secondary school in Cầu Giấy, the students of the school's media club were not so sure. The club publishes a news website every two weeks, and its members, who are aged between thirteen and fifteen, have learned to check facts before they publish anything. \"The fish looked too perfect,\" said Annie, fourteen, the club's editor. \"I told my team that we needed to find the original photo first.\"",
+      "The students used a reverse image search, a free tool that shows where else a picture has appeared online. Within twenty minutes, they found the same photo on a fishing website. It was seven years old, and it had been taken on a lake in another country. Someone had changed the background and added the name of the Hà Nội lake. The photo was a fake. \"We were surprised that it was so easy,\" Annie said. \"But we were more surprised that adults had believed it.\"",
       "Next, the team wrote to the two news sites. They asked one editor whether anyone had checked the photo before the story went online, and where the picture had come from. The editor replied that the site had been in a hurry. She said that she didn't know who had taken the photo, and she promised that they would correct the article the same day. The second site did not answer, but it removed the story the following week.",
-      "The club's own report, under the headline \"No giant fish in our lake\", became the most-read article in its history. Ms Thu said that she was proud of the students. She has been the club's teacher since it started. \"Some people think young people believe everything they see on their phones,\" she told us. \"These students have shown that the opposite can be true.\"",
-      "So what advice do the young reporters have for readers? Minh Anh said that the most important question was a simple one: where does this come from? \"If a story makes you very angry or very excited, stop for a moment,\" she said. \"Check who wrote it, look for the same news on other sites, and only share it when you're sure.\"",
+      "The club's own report, under the headline \"No giant fish in our lake\", became the most-read article in its history. Ms Sutton said that she was proud of the students. She has been the club's teacher since it started. \"Some people think young people believe everything they see on their phones,\" she told us. \"These students have shown that the opposite can be true.\"",
+      "So what advice do the young reporters have for readers? Annie said that the most important question was a simple one: where does this come from? \"If a story makes you very angry or very excited, stop for a moment,\" she said. \"Check who wrote it, look for the same news on other sites, and only share it when you're sure.\"",
     ],
     words: 0,
     tasks: [
@@ -59,10 +59,10 @@ export const B1_09: CourseUnit = {
           { q: "By the next morning, the photo had been shared more than 200,000 times.", answer: "TRUE" },
           { q: "All the students in the media club are fourteen years old.", answer: "FALSE" },
           { q: "The students found the original photo in less than half an hour.", answer: "TRUE" },
-          { q: "Minh Anh wants to become a journalist when she leaves school.", answer: "NOT GIVEN" },
+          { q: "Annie wants to become a journalist when she leaves school.", answer: "NOT GIVEN" },
           { q: "The first editor said that the site had checked the photo carefully.", answer: "FALSE" },
           { q: "The second news site removed the story.", answer: "TRUE" },
-          { q: "Ms Thu teaches English at the school.", answer: "NOT GIVEN" },
+          { q: "Ms Sutton teaches English at the school.", answer: "NOT GIVEN" },
         ],
       },
       {
@@ -92,7 +92,7 @@ export const B1_09: CourseUnit = {
           "The members of the club have learned to [[check facts]] before they publish anything.",
           "A reverse image search is a [[free tool]] that shows where else a picture has appeared online.",
           "The photo on the fishing website was [[seven years|7 years]] old.",
-          "Ms Thu said that she was [[proud]] of the students.",
+          "Ms Sutton said that she was [[proud]] of the students.",
         ],
       },
     ],
@@ -133,9 +133,9 @@ export const B1_09: CourseUnit = {
 
   grammar: {
     title: "Reported speech: statements and questions",
-    notice: "Find these sentences in the text. What were the people's actual words? Ms Thu said that she was proud of the students. / The editor replied that the site had been in a hurry. / She promised that they would correct the article. / They asked one editor whether anyone had checked the photo.",
+    notice: "Find these sentences in the text. What were the people's actual words? Ms Sutton said that she was proud of the students. / The editor replied that the site had been in a hurry. / She promised that they would correct the article. / They asked one editor whether anyone had checked the photo.",
     rules: [
-      ["say / tell + (that) + one tense back", "Ms Thu said that she was proud of the students.", "\"I am proud\" → she said (that) she was proud. Tell needs a person (she told us that…); say does not (NOT she said us)."],
+      ["say / tell + (that) + one tense back", "Ms Sutton said that she was proud of the students.", "\"I am proud\" → she said (that) she was proud. Tell needs a person (she told us that…); say does not (NOT she said us)."],
       ["past simple / present perfect → past perfect", "The editor replied that the site had been in a hurry.", "\"We were in a hurry\" → she replied that they had been in a hurry. Form: had + past participle."],
       ["will → would, can → could", "she promised that they would correct the article the same day", "\"We will correct it\" → she promised (that) they would correct it."],
       ["Yes/no questions: ask + if / whether", "They asked one editor whether anyone had checked the photo", "No do / does / did and no question mark. Use normal word order: subject + verb."],
@@ -163,11 +163,11 @@ export const B1_09: CourseUnit = {
         title: "A. Choose the correct form",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Lan ___ me that she had finished the report.", options: ["said", "told"], answer: 1 },
+          { q: "Laura ___ me that she had finished the report.", options: ["said", "told"], answer: 1 },
           { q: "He said that he ___ the film the week before.", options: ["had seen", "has seen"], answer: 0 },
           { q: "The reporter asked me ___ I lived near the lake.", options: ["that", "if"], answer: 1 },
           { q: "My teacher asked us what time ___.", options: ["the class started", "did the class start"], answer: 0 },
-          { q: "Mai said she ___ call me later, but she forgot.", options: ["will", "would"], answer: 1 },
+          { q: "Mia said she ___ call me later, but she forgot.", options: ["will", "would"], answer: 1 },
         ],
       },
       {
@@ -178,7 +178,7 @@ export const B1_09: CourseUnit = {
           "\"I'm a reporter.\" → He said that he [[was]] a reporter.",
           "\"We can help you.\" → They said that they [[could]] help us.",
           "\"I have lost my phone.\" → She said that she [[had lost]] her phone.",
-          "\"I'll be late.\" → Tuấn told me that he [[would]] be late.",
+          "\"I'll be late.\" → Tony told me that he [[would]] be late.",
           "\"The story isn't true.\" → The editor said that the story [[wasn't|was not]] true.",
         ],
       },
@@ -208,25 +208,25 @@ export const B1_09: CourseUnit = {
 
   listening: {
     title: "City Radio: the morning news",
-    context: "You will hear a local radio news programme. The newsreader, Linh, talks to the reporter Đức about a new bus service in Hà Nội.",
+    context: "You will hear a local radio news programme. The newsreader, Lily, talks to the reporter Dylan about a new bus service in Hà Nội.",
     speakers: {
-      Linh: "female, Vietnamese accent, radio newsreader, clear and calm",
-      "Đức": "male, Vietnamese accent, young reporter, lively",
+      Lily: "female, Vietnamese accent, radio newsreader, clear and calm",
+      "Dylan": "male, Vietnamese accent, young reporter, lively",
     },
     script: [
-      ["Linh", "Good morning. This is City Radio, and it's eight o'clock. Our top story this morning: from next month, buses will run through the night on three routes in Hà Nội. Our reporter Đức was at the announcement yesterday. Đức, what did they say?"],
-      ["Đức", "Morning, Linh. Well, the manager of the bus company, Mr Phong, said that the night buses would start on the first of May. He told reporters that they'd run every thirty minutes, from eleven at night until five in the morning."],
-      ["Linh", "And which areas will they cover?"],
-      ["Đức", "Three routes at first. One goes to the airport, one goes along the river, and the third one connects the two main hospitals. Mr Phong said that hospital workers had asked for a night service for years."],
-      ["Linh", "That makes sense. What about the price?"],
-      ["Đức", "Erm, that was the first question from the audience. A student asked whether the tickets would cost more at night. Mr Phong said no, it'd be the same price as a day ticket, eight thousand dong."],
-      ["Linh", "Good news for students, then. Were people happy about the plan?"],
-      ["Đức", "Mostly, yes. I spoke to a few people outside. One nurse, Mrs Vân, told me she usually finished work at midnight, and she said a taxi home cost her nearly a hundred thousand dong. So she was really pleased. But a café owner asked me if the buses would be safe late at night."],
-      ["Linh", "And what did the company say about that?"],
-      ["Đức", "Mr Phong said every bus would have cameras and a second member of staff on board. He also said they'd check the service after six months. If not enough people use it, they might stop it."],
-      ["Linh", "So, use it or lose it! How can people find the timetable?"],
-      ["Đức", "It's on the company's app now, and there'll be paper timetables at every stop from next week."],
-      ["Linh", "Thanks, Đức. And now, let's look at the weather."],
+      ["Lily", "Good morning. This is City Radio, and it's eight o'clock. Our top story this morning: from next month, buses will run through the night on three routes in Hà Nội. Our reporter Dylan was at the announcement yesterday. Dylan, what did they say?"],
+      ["Dylan", "Morning, Lily. Well, the manager of the bus company, Mr Wallace, said that the night buses would start on the first of May. He told reporters that they'd run every thirty minutes, from eleven at night until five in the morning."],
+      ["Lily", "And which areas will they cover?"],
+      ["Dylan", "Three routes at first. One goes to the airport, one goes along the river, and the third one connects the two main hospitals. Mr Wallace said that hospital workers had asked for a night service for years."],
+      ["Lily", "That makes sense. What about the price?"],
+      ["Dylan", "Erm, that was the first question from the audience. A student asked whether the tickets would cost more at night. Mr Wallace said no, it'd be the same price as a day ticket, eight thousand dong."],
+      ["Lily", "Good news for students, then. Were people happy about the plan?"],
+      ["Dylan", "Mostly, yes. I spoke to a few people outside. One nurse, Mrs Tucker, told me she usually finished work at midnight, and she said a taxi home cost her nearly a hundred thousand dong. So she was really pleased. But a café owner asked me if the buses would be safe late at night."],
+      ["Lily", "And what did the company say about that?"],
+      ["Dylan", "Mr Wallace said every bus would have cameras and a second member of staff on board. He also said they'd check the service after six months. If not enough people use it, they might stop it."],
+      ["Lily", "So, use it or lose it! How can people find the timetable?"],
+      ["Dylan", "It's on the company's app now, and there'll be paper timetables at every stop from next week."],
+      ["Lily", "Thanks, Dylan. And now, let's look at the weather."],
     ],
     tasks: [
       {
@@ -327,7 +327,7 @@ export const B1_09: CourseUnit = {
         label: "Writing 1 · Email",
         task: 2,
         prompt:
-          "Last week, a writer visited your school and gave a talk. Your friend Hà was ill and missed it. Write an email to Hà. In your email, tell Hà what the writer said, report one or two questions that students asked, and say what you thought of the talk.",
+          "Last week, a writer visited your school and gave a talk. Your friend Hannah was ill and missed it. Write an email to Hannah. In your email, tell Hannah what the writer said, report one or two questions that students asked, and say what you thought of the talk.",
         target: "100–140 words",
         plan: [
           { role: "Opening", idea: "Hope your friend is better; say why you are writing", develop: ["You missed a great talk"] },
@@ -336,7 +336,7 @@ export const B1_09: CourseUnit = {
           { role: "Close", idea: "Your opinion; sign off", develop: ["I really enjoyed it", "Take care,"] },
         ],
         model:
-          "Hi Hà,\n\nI hope you're feeling better! You missed a great talk yesterday, so here's what happened.\n\nThe writer, Mr Bảo, told us that he had written his first story when he was only twelve. He said that he still wrote for two hours every morning, before breakfast. He also said that reading was more important than talent.\n\nAt the end, Nam asked him where he got his ideas. Mr Bảo said that most of them came from listening to people on the bus! Then a girl in Year 9 asked whether he would visit our school again, and he promised that he would come back next year.\n\nI really enjoyed it. I'll lend you the book he signed for our class.\n\nTake care,\nVy",
+          "Hi Hannah,\n\nI hope you're feeling better! You missed a great talk yesterday, so here's what happened.\n\nThe writer, Mr Warren, told us that he had written his first story when he was only twelve. He said that he still wrote for two hours every morning, before breakfast. He also said that reading was more important than talent.\n\nAt the end, Nick asked him where he got his ideas. Mr Warren said that most of them came from listening to people on the bus! Then a girl in Year 9 asked whether he would visit our school again, and he promised that he would come back next year.\n\nI really enjoyed it. I'll lend you the book he signed for our class.\n\nTake care,\nZoe",
       },
       {
         label: "Writing 2 · IELTS Task 2 (short version)",
@@ -359,10 +359,10 @@ export const B1_09: CourseUnit = {
 
   study: {
     grammar: [
-      ["say + (that) + one tense back", "Ms Thu said that she was proud of the students", "\"I am proud\" → she said she was proud"],
+      ["say + (that) + one tense back", "Ms Sutton said that she was proud of the students", "\"I am proud\" → she said she was proud"],
       ["past → past perfect", "The editor replied that the site had been in a hurry", "\"We were in a hurry\" → had been in a hurry"],
       ["ask + whether / if", "whether anyone had checked the photo before the story went online", "a yes/no question: normal word order, no did, no question mark"],
-      ["ask + wh- word + subject + verb", "Nam asked him where he got his ideas", "\"Where do you get your ideas?\" → where he got his ideas"],
+      ["ask + wh- word + subject + verb", "Nick asked him where he got his ideas", "\"Where do you get your ideas?\" → where he got his ideas"],
     ],
     vocab: [
       ["headline", "the title of a news story"],

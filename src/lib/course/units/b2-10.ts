@@ -29,7 +29,7 @@ export const B2_10: CourseUnit = {
 
   reading: {
     title: "Moving cities",
-    lead: "Cities around the world are trying to move people rather than cars. Transport writer Phạm Quốc Bảo looks at what works, and why.",
+    lead: "Cities around the world are trying to move people rather than cars. Transport writer Leo Johnson looks at what works, and why.",
     paras: [
       "For most of the twentieth century, city planners asked a simple question: how can we move more cars? The answer was nearly always the same: wider roads, bigger junctions and more car parks. This approach seemed logical at the time, but it rested on a mistake. Whenever a new road opened, more people decided to drive, and within a few years the traffic was as heavy as it had been before. Transport experts call this effect \"induced demand\". It helps to explain why so many cities tried to build their way out of congestion and only built their way further into it.",
       "Today, a growing number of cities are asking a different question: how can we move more people? The change sounds small, but it affects almost every decision a planner makes. A lane full of private cars, most of them carrying only one person, moves surprisingly few people in an hour. The same lane, given to buses, can carry several times as many, and a metro line many more again. Seen in this way, a crowded bus is not a sign of failure but of success, and a quiet one is a waste of valuable road space.",
@@ -43,7 +43,7 @@ export const B2_10: CourseUnit = {
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The reading has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below. There are more headings than paragraphs.",
         headings: [
           "Why bigger roads made traffic worse",
@@ -64,21 +64,41 @@ export const B2_10: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "In the twentieth century, building wider roads usually reduced traffic in the long term.", answer: "FALSE" },
-          { q: "Most private cars in city traffic carry only one person.", answer: "TRUE" },
-          { q: "Ferrington built a second ring road ten years ago.", answer: "FALSE" },
-          { q: "More people in Ferrington now travel by bicycle than by bus.", answer: "NOT GIVEN" },
-          { q: "Property near a new station usually becomes more valuable after the line opens.", answer: "TRUE" },
+          {
+            q: "In which paragraph does the writer explain why building new roads did not solve traffic problems?",
+            answer: 0,
+          },
+          {
+            q: "compare how many people different kinds of transport can carry?",
+            answer: 1,
+          },
+          {
+            q: "describe opposition to changes that later proved successful?",
+            answer: 2,
+          },
+          {
+            q: "explain why a new transport system must compete with a popular vehicle?",
+            answer: 3,
+          },
+          {
+            q: "suggest ways of helping people reach a station from their homes?",
+            answer: 4,
+          },
+          {
+            q: "raise the concern that new services may be too expensive for some people?",
+            answer: 5,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Experts use the term [[induced demand]] for the extra traffic that new roads create.",
@@ -203,48 +223,48 @@ export const B2_10: CourseUnit = {
   listening: {
     title: "Community meeting: the new Green Line",
     context:
-      "You will hear an official from the city transport department talking to residents of Vân Sơn, a new town, about a bus line that opens next month. (IELTS Listening Part 2 style)",
+      "You will hear an official from the city transport department talking to residents of Vân Sơn, a new town, about a bus line that opens next month.",
     speakers: {
       Host: "male, Vietnamese, community centre manager, friendly",
-      "Ms Quỳnh": "female, Vietnamese, transport department official, clear and professional",
+      "Ms Foster": "female, Vietnamese, transport department official, clear and professional",
       Resident: "female, Vietnamese, older resident, polite",
     },
     script: [
-      ["Host", "Good evening, everyone, and thanks for coming out on such a wet night. As you know, the new bus line through Vân Sơn opens next month, and here to tell us about it is Ms Quỳnh from the city transport department."],
-      ["Ms Quỳnh", "Thank you, and good evening. I know a lot of you have been asking about the new line, so I'll go through the main points and then take your questions."],
-      ["Ms Quỳnh", "So, the Green Line will run from Vân Sơn bus station all the way to Central Station. It's eighteen kilometres long, with twenty-two stops, and for most of the route the buses will have their own lane, separated from the other traffic by a low kerb. That's the main reason the journey will be much quicker. At the moment, the trip into the centre takes about seventy minutes at peak times. On the Green Line, it should take around forty."],
-      ["Ms Quỳnh", "Now, a lot of you have asked about frequency. In the rush hour, that's six to nine in the morning and four to seven in the evening, there'll be a bus every five minutes. At other times, it'll be one every twelve minutes, and the last bus leaves Central Station at eleven p.m."],
-      ["Ms Quỳnh", "Fares. A single journey costs the same whatever the distance, and there's a monthly pass as well, which is half price for students and for anyone over sixty."],
-      ["Ms Quỳnh", "We've also improved the infrastructure around the stops. Every stop will have a roof, seating and a screen showing when the next bus is due. And, um, at the four biggest stops there'll be secure parking for motorbikes and bicycles, so you can park and ride."],
-      ["Ms Quỳnh", "I should be honest about one thing, though. The section near the market, between Hòa Bình Street and the river, won't be finished until March. So for the first few weeks, buses there will share the road with other traffic, and we do expect some delays on that part."],
-      ["Ms Quỳnh", "Last thing. We want the line to be affordable and easy for everyone, so there's a free trial week. From the first to the seventh of next month, all journeys are free. Just get on and give it a try. OK, are there any questions?"],
+      ["Host", "Good evening, everyone, and thanks for coming out on such a wet night. As you know, the new bus line through Vân Sơn opens next month, and here to tell us about it is Ms Foster from the city transport department."],
+      ["Ms Foster", "Thank you, and good evening. I know a lot of you have been asking about the new line, so I'll go through the main points and then take your questions."],
+      ["Ms Foster", "So, the Green Line will run from Vân Sơn bus station all the way to Central Station. It's eighteen kilometres long, with twenty-two stops, and for most of the route the buses will have their own lane, separated from the other traffic by a low kerb. That's the main reason the journey will be much quicker. At the moment, the trip into the centre takes about seventy minutes at peak times. On the Green Line, it should take around forty."],
+      ["Ms Foster", "Now, a lot of you have asked about frequency. In the rush hour, that's six to nine in the morning and four to seven in the evening, there'll be a bus every five minutes. At other times, it'll be one every twelve minutes, and the last bus leaves Central Station at eleven p.m."],
+      ["Ms Foster", "Fares. A single journey costs the same whatever the distance, and there's a monthly pass as well, which is half price for students and for anyone over sixty."],
+      ["Ms Foster", "We've also improved the infrastructure around the stops. Every stop will have a roof, seating and a screen showing when the next bus is due. And, um, at the four biggest stops there'll be secure parking for motorbikes and bicycles, so you can park and ride."],
+      ["Ms Foster", "I should be honest about one thing, though. The section near the market, between Hòa Bình Street and the river, won't be finished until March. So for the first few weeks, buses there will share the road with other traffic, and we do expect some delays on that part."],
+      ["Ms Foster", "Last thing. We want the line to be affordable and easy for everyone, so there's a free trial week. From the first to the seventh of next month, all journeys are free. Just get on and give it a try. OK, are there any questions?"],
       ["Resident", "Yes, hi. Will the buses be suitable for wheelchairs? My husband uses one, and the old buses are really difficult for him."],
-      ["Ms Quỳnh", "Yes, every bus has a low floor and a ramp, and the stops are at the same height as the bus floor, so there's no step at all."],
+      ["Ms Foster", "Yes, every bus has a low floor and a ramp, and the stops are at the same height as the bus floor, so there's no step at all."],
       ["Resident", "Oh, that's great. Thank you."],
     ],
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Questions 1–4. Choose the correct letter, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "1. Why will the Green Line be faster than the present journey?", options: ["It has fewer stops.", "The buses mostly have their own lane.", "The buses run more often."], answer: 1 },
           { q: "2. How often will buses run outside the rush hour?", options: ["every twelve minutes", "every five minutes", "every twenty minutes"], answer: 0 },
-          { q: "3. What does Ms Quỳnh say about the section near the market?", options: ["It will be closed to motorbikes.", "It will have two extra stops.", "Buses there may be delayed at first."], answer: 2 },
+          { q: "3. What does Ms Foster say about the section near the market?", options: ["It will be closed to motorbikes.", "It will have two extra stops.", "Buses there may be delayed at first."], answer: 2 },
           { q: "4. What does the resident want to know?", options: ["whether the buses have free wifi", "whether the buses are suitable for wheelchairs", "whether the buses stop at the hospital"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Questions 5–10. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Length of the route: [[18|eighteen]] kilometres",
-          "Journey to the centre at peak times: around [[40|forty]] minutes",
-          "Last bus from Central Station: [[11|eleven]] p.m.",
-          "Monthly pass: half price for students and people over [[60|sixty]]",
-          "Every stop: a roof, seating and a [[screen]]",
-          "All journeys free for the first [[week]] of next month",
+          "The new route is [[18|eighteen]] kilometres long.",
+          "At peak times, the journey to the centre takes around [[40|forty]] minutes.",
+          "The last bus leaves Central Station at [[11|eleven]] p.m.",
+          "The monthly pass is half price for students and people over [[60|sixty]].",
+          "Every stop will have a roof, seating and a [[screen]].",
+          "All journeys will be free for the first [[week]] of next month.",
         ],
       },
     ],

@@ -14,7 +14,7 @@ import { courseGate } from "@/components/MembersOnly";
 import { band9Links } from "@/lib/course/band9";
 import { courseNameOf, coursePath, coursePost, findCheck, findUnit, isLevel, levelItems, levelLabel, sheetOf, unitSlug } from "@/lib/course/online";
 import { SHEET_NAME } from "@/lib/course/practice";
-import { unitLabel } from "@/lib/course/types";
+import { isCambridge, unitLabel } from "@/lib/course/types";
 
 // Course units are for students on a course (courseGate), so the page is rendered per request.
 export const dynamic = "force-dynamic";
@@ -66,7 +66,7 @@ export default async function CourseUnitPage({ params }: { params: Promise<{ lev
               <span className="chip bg-paper-2">{unit ? `${unitLabel(unit.no)} · ${unit.theme}` : check!.covers}</span>
             </div>
             <h1 className="mt-5 font-display text-[38px] leading-[1.06] font-bold tracking-tight text-balance sm:text-[54px]">{unit?.title ?? check!.title}</h1>
-            {unit && <p className="mt-3 text-lg font-semibold text-brand-700">IELTS focus: {unit.ielts}</p>}
+            {unit && <p className="mt-3 text-lg font-semibold text-brand-700">{isCambridge(unit.speaking) ? "Exam focus" : "IELTS focus"}: {unit.ielts}</p>}
             {check && <p className="mt-4 max-w-3xl text-xl leading-8 text-ink-2">{check.intro}</p>}
             {unit && (
               <div className="mt-6 grid max-w-4xl gap-5 md:grid-cols-2">

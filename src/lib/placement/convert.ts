@@ -46,6 +46,15 @@ export function sectionOf(e: Exercise, num: Numberer, opts: { pick?: number[]; i
         items: pick(e.items).map((i) => ({ n: num.next(), text: i.para, answer: ROMAN[i.answer], why: "" })),
       };
       break;
+    case "match":
+      group = {
+        kind: "match",
+        prompt: e.list,
+        options: e.options.map((o, i) => ({ key: LETTERS[i], text: o })),
+        reuse: true,
+        items: pick(e.items).map((i) => ({ n: num.next(), text: i.q, answer: LETTERS[i.answer], why: "" })),
+      };
+      break;
     case "gaps": {
       const answers: Record<number, GapAnswer> = {};
       const lines = pick(e.items).map((l) => gapLine(l, num, answers));

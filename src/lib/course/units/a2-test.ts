@@ -13,9 +13,9 @@ export const A2_TEST: CourseCheck = {
   reading: {
     title: "From the rice fields to the bakery",
     paras: [
-      "Phương was born in 1995 in a small village near Thái Bình. Her parents were rice farmers, and life was quiet. \"I didn't have much money as a child,\" she says, \"but I had a lot of time to help my grandmother in the kitchen. She taught me how to make cakes.\"",
-      "In 2013, Phương moved to Hà Nội to study accounting. The city was noisier and more expensive than her village, and at first she felt lonely. One evening, while she was walking home from class, she saw a small bakery with a sign in the window: \"Weekend help wanted\". She went in and asked for the job.",
-      "Phương worked there every weekend for four years. She had to start at five in the morning, but she loved it. After she graduated, she worked in an office for two years, but she was bored. \"I wasn't interested in numbers,\" she laughs. \"I wanted to bake.\"",
+      "Fiona was born in 1995 in a small village near Thái Bình. Her parents were rice farmers, and life was quiet. \"I didn't have much money as a child,\" she says, \"but I had a lot of time to help my grandmother in the kitchen. She taught me how to make cakes.\"",
+      "In 2013, Fiona moved to Hà Nội to study accounting. The city was noisier and more expensive than her village, and at first she felt lonely. One evening, while she was walking home from class, she saw a small bakery with a sign in the window: \"Weekend help wanted\". She went in and asked for the job.",
+      "Fiona worked there every weekend for four years. She had to start at five in the morning, but she loved it. After she graduated, she worked in an office for two years, but she was bored. \"I wasn't interested in numbers,\" she laughs. \"I wanted to bake.\"",
       "In 2021, she opened her own bakery, Bánh Nhà Quê. It is one of the most popular bakeries in her street, and it uses no plastic bags. Customers have to bring their own bags or buy a paper one.",
       "Have her plans changed? \"Next year, I'm going to open a second shop,\" she says. \"If it goes well, I'll teach baking classes for children too.\"",
     ],
@@ -25,9 +25,9 @@ export const A2_TEST: CourseCheck = {
         title: "A. Read and choose",
         instruction: "Choose the correct answer.",
         items: [
-          { q: "Who taught Phương how to make cakes?", options: ["her mother", "her grandmother", "a baker in Hà Nội"], answer: 1 },
-          { q: "How did Phương feel when she first moved to Hà Nội?", options: ["lonely", "excited", "bored"], answer: 0 },
-          { q: "Why did Phương leave her office job?", options: ["The pay was too low.", "She moved back to her village.", "She wasn't interested in the work."], answer: 2 },
+          { q: "Who taught Fiona how to make cakes?", options: ["her mother", "her grandmother", "a baker in Hà Nội"], answer: 1 },
+          { q: "How did Fiona feel when she first moved to Hà Nội?", options: ["lonely", "excited", "bored"], answer: 0 },
+          { q: "Why did Fiona leave her office job?", options: ["The pay was too low.", "She moved back to her village.", "She wasn't interested in the work."], answer: 2 },
         ],
       },
       {
@@ -36,8 +36,8 @@ export const A2_TEST: CourseCheck = {
         instruction:
           "Write TRUE if the sentence agrees with the text, FALSE if it does not, or NOT GIVEN if the text does not say.",
         items: [
-          { q: "Phương's parents grew rice.", answer: "TRUE" },
-          { q: "Phương found the job at the bakery on the internet.", answer: "FALSE" },
+          { q: "Fiona's parents grew rice.", answer: "TRUE" },
+          { q: "Fiona found the job at the bakery on the internet.", answer: "FALSE" },
           { q: "Bánh Nhà Quê sells cakes to hotels.", answer: "NOT GIVEN" },
           { q: "Customers at Bánh Nhà Quê can buy a paper bag.", answer: "TRUE" },
         ],
@@ -47,9 +47,9 @@ export const A2_TEST: CourseCheck = {
         title: "C. Complete the sentences",
         instruction: "Write ONE or TWO WORDS from the text in each gap.",
         items: [
-          "In 2013, Phương moved to Hà Nội to study [[accounting]].",
-          "At the first bakery, Phương had to start work at [[five]] in the morning.",
-          "Next year, Phương is going to open a [[second shop]].",
+          "In 2013, Fiona moved to Hà Nội to study [[accounting]].",
+          "At the first bakery, Fiona had to start work at [[five]] in the morning.",
+          "Next year, Fiona is going to open a [[second shop]].",
         ],
       },
     ],
@@ -154,7 +154,7 @@ export const A2_TEST: CourseCheck = {
       "You moved to a new town last month. Write an email to a friend. Describe the town, compare it with your old home, and tell your friend about your plans for next weekend.",
     target: "70–90 words",
     model:
-      "Hi Bình,\nHow are you? I moved to Vinh with my parents last month. It's smaller and quieter than Hà Nội, but the people are very friendly. There isn't much traffic, so I can cycle to school. The food here is great, too! I miss our football team, though.\nNext weekend, my cousins are visiting us. We're going to swim in the sea at Cửa Lò. If you have time in the summer, you should come and stay with us!\nBest wishes,\nAn",
+      "Hi Brian,\nHow are you? I moved to Vinh with my parents last month. It's smaller and quieter than Hà Nội, but the people are very friendly. There isn't much traffic, so I can cycle to school. The food here is great, too! I miss our football team, though.\nNext weekend, my cousins are visiting us. We're going to swim in the sea at Cửa Lò. If you have time in the summer, you should come and stay with us!\nBest wishes,\nAva",
   },
 
   vnTip:

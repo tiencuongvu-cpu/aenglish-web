@@ -31,11 +31,11 @@ export const A2_09: CourseUnit = {
     title: "The youngest record-breaker",
     lead: "Last Sunday, a fifteen-year-old girl from Đà Nẵng broke a city swimming record. We met her at the pool.",
     paras: [
-      "Lê Minh Thư is only fifteen, but she is already the fastest swimmer in Đà Nẵng. Last Sunday, at the city championships, she swam 100 metres in 58 seconds and broke a record from 2009. She is now the youngest person to hold this record.",
-      "Thư started swimming when she was six. \"My dad taught me in the sea near our house,\" she says. \"I was the worst swimmer in my class, so I practised every weekend.\" Now she trains hard at the city swimming pool six mornings a week. She gets up at half past four, and she is always the first person in the water.",
-      "Her coach, Mr Phong, has worked with young swimmers for twenty years. \"Thư isn't the tallest or the strongest girl in the team,\" he says, \"but she works the hardest. She listens carefully, and she never gives up.\" He believes that the most important thing for a swimmer is to move smoothly and breathe calmly.",
-      "Before the race, Thư felt nervous. \"All the seats around the pool were full, and it was very noisy,\" she remembers. \"I closed my eyes and breathed slowly. Then I swam as fast as I could.\" When she saw her time on the big screen, she shouted happily, and her teammates jumped into the water.",
-      "What is next for Thư? She wants to compete in the national championships next year and, one day, win a medal for Vietnam. \"It is the biggest dream in my life,\" she says quietly. \"But first, I need to finish my homework!\"",
+      "Ruby Wilson is only fifteen, but she is already the fastest swimmer in Đà Nẵng. Last Sunday, at the city championships, she swam 100 metres in 58 seconds and broke a record from 2009. She is now the youngest person to hold this record.",
+      "Ruby started swimming when she was six. \"My dad taught me in the sea near our house,\" she says. \"I was the worst swimmer in my class, so I practised every weekend.\" Now she trains hard at the city swimming pool six mornings a week. She gets up at half past four, and she is always the first person in the water.",
+      "Her coach, Mr Wallace, has worked with young swimmers for twenty years. \"Ruby isn't the tallest or the strongest girl in the team,\" he says, \"but she works the hardest. She listens carefully, and she never gives up.\" He believes that the most important thing for a swimmer is to move smoothly and breathe calmly.",
+      "Before the race, Ruby felt nervous. \"All the seats around the pool were full, and it was very noisy,\" she remembers. \"I closed my eyes and breathed slowly. Then I swam as fast as I could.\" When she saw her time on the big screen, she shouted happily, and her teammates jumped into the water.",
+      "What is next for Ruby? She wants to compete in the national championships next year and, one day, win a medal for Vietnam. \"It is the biggest dream in my life,\" she says quietly. \"But first, I need to finish my homework!\"",
     ],
     words: 0,
     tasks: [
@@ -44,9 +44,9 @@ export const A2_09: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "What did Thư do last Sunday?", options: ["She won a medal for Vietnam.", "She broke a city record.", "She started swimming."], answer: 1 },
-          { q: "Why does Mr Phong think Thư is a good swimmer?", options: ["She is the tallest girl in the team.", "She trains with her dad in the sea.", "She works hard and listens carefully."], answer: 2 },
-          { q: "How did Thư feel before the race?", options: ["nervous", "bored", "angry"], answer: 0 },
+          { q: "What did Ruby do last Sunday?", options: ["She won a medal for Vietnam.", "She broke a city record.", "She started swimming."], answer: 1 },
+          { q: "Why does Mr Wallace think Ruby is a good swimmer?", options: ["She is the tallest girl in the team.", "She trains with her dad in the sea.", "She works hard and listens carefully."], answer: 2 },
+          { q: "How did Ruby feel before the race?", options: ["nervous", "bored", "angry"], answer: 0 },
         ],
       },
       {
@@ -54,11 +54,11 @@ export const A2_09: CourseUnit = {
         title: "True or false?",
         instruction: "Read the article again. Write TRUE if the sentence agrees with the text, or FALSE if it does not.",
         items: [
-          { q: "Thư broke a record from 2009.", answer: "TRUE" },
-          { q: "Thư's mother taught her to swim.", answer: "FALSE" },
-          { q: "Thư was a very good swimmer when she was small.", answer: "FALSE" },
-          { q: "Thư trains at the pool six mornings a week.", answer: "TRUE" },
-          { q: "Mr Phong says Thư is the strongest girl in the team.", answer: "FALSE" },
+          { q: "Ruby broke a record from 2009.", answer: "TRUE" },
+          { q: "Ruby's mother taught her to swim.", answer: "FALSE" },
+          { q: "Ruby was a very good swimmer when she was small.", answer: "FALSE" },
+          { q: "Ruby trains at the pool six mornings a week.", answer: "TRUE" },
+          { q: "Mr Wallace says Ruby is the strongest girl in the team.", answer: "FALSE" },
         ],
       },
       {
@@ -66,10 +66,10 @@ export const A2_09: CourseUnit = {
         title: "Find the facts",
         instruction: "Complete the sentences. Use NO MORE THAN THREE WORDS AND/OR A NUMBER from the text.",
         items: [
-          "Thư swam 100 metres in [[58|fifty-eight]] seconds.",
+          "Ruby swam 100 metres in [[58|fifty-eight]] seconds.",
           "She gets up at [[half past four]] to go to the pool.",
-          "Mr Phong has worked with young swimmers for [[twenty years|20 years]].",
-          "Next year, Thư wants to compete in the [[national championships]].",
+          "Mr Wallace has worked with young swimmers for [[twenty years|20 years]].",
+          "Next year, Ruby wants to compete in the [[national championships]].",
         ],
       },
     ],
@@ -129,7 +129,7 @@ export const A2_09: CourseUnit = {
     trap: [
       { wrong: "He is the most tall boy in my class.", right: "He is the tallest boy in my class.", why: "Short adjectives take -est, not most." },
       { wrong: "She speaks English very good.", right: "She speaks English very well.", why: "After a verb, use the adverb well, not the adjective good." },
-      { wrong: "Nam is best player in our team.", right: "Nam is the best player in our team.", why: "A superlative needs the in front of it." },
+      { wrong: "Nick is best player in our team.", right: "Nick is the best player in our team.", why: "A superlative needs the in front of it." },
     ],
     practice: [
       {
@@ -137,7 +137,7 @@ export const A2_09: CourseUnit = {
         title: "A. Choose the correct form",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Hùng is ___ runner in our class.", options: ["the fastest", "the most fast", "fastest"], answer: 0 },
+          { q: "Peter is ___ runner in our class.", options: ["the fastest", "the most fast", "fastest"], answer: 0 },
           { q: "Please drive ___. The road is wet.", options: ["careful", "carefully", "the most careful"], answer: 1 },
           { q: "This is ___ day of the year. It's 38 degrees!", options: ["the most hot", "the hotest", "the hottest"], answer: 2 },
           { q: "My sister plays badminton very ___.", options: ["good", "well", "best"], answer: 1 },
@@ -151,7 +151,7 @@ export const A2_09: CourseUnit = {
         items: [
           "Fansipan is (high) [[the highest]] mountain in Vietnam.",
           "That was (bad) [[the worst]] game of the season.",
-          "Linh is (friendly) [[the friendliest]] person in our club.",
+          "Lily is (friendly) [[the friendliest]] person in our club.",
           "Which is (popular) [[the most popular]] sport in your country?",
           "This is (big) [[the biggest]] swimming pool in the city.",
         ],
@@ -183,28 +183,28 @@ export const A2_09: CourseUnit = {
 
   listening: {
     title: "A call to the sports centre",
-    context: "You will hear a phone call. Minh wants to do more sport with his friends, so he calls a sports centre for information.",
+    context: "You will hear a phone call. Max wants to do more sport with his friends, so he calls a sports centre for information.",
     speakers: {
       Receptionist: "female, Vietnamese accent, friendly sports centre receptionist",
-      Minh: "male, young Vietnamese student, polite",
+      Max: "male, young Vietnamese student, polite",
     },
     script: [
       ["Receptionist", "Good morning, Sunrise Sports Centre. How can I help you?"],
-      ["Minh", "Hi. I'd like some information, please. My friends and I want to get more active."],
+      ["Max", "Hi. I'd like some information, please. My friends and I want to get more active."],
       ["Receptionist", "Great! What sports do you like?"],
-      ["Minh", "We love badminton. Can we book a court?"],
+      ["Max", "We love badminton. Can we book a court?"],
       ["Receptionist", "Yes, of course. We have eight badminton courts. A court costs 80,000 dong an hour."],
-      ["Minh", "OK. And when is the centre open?"],
+      ["Max", "OK. And when is the centre open?"],
       ["Receptionist", "From six in the morning to ten at night. The quietest time is the afternoon, between two and four."],
-      ["Minh", "That's good. Do you have a gym too?"],
+      ["Max", "That's good. Do you have a gym too?"],
       ["Receptionist", "Yes, it's on the second floor. It's the biggest gym in the area, and all the machines are new."],
-      ["Minh", "How much does it cost?"],
+      ["Max", "How much does it cost?"],
       ["Receptionist", "A month in the gym costs 500,000 dong, but students pay 400,000."],
-      ["Minh", "Oh, I'm a student. Is there a running track?"],
+      ["Max", "Oh, I'm a student. Is there a running track?"],
       ["Receptionist", "Yes, there's a track outside, next to the football pitch. The track is free for everyone."],
-      ["Minh", "Free? Brilliant! And where exactly are you?"],
-      ["Receptionist", "We're on Hoa Sen Street, opposite the city stadium. You can't miss us."],
-      ["Minh", "Perfect. Thanks very much."],
+      ["Max", "Free? Brilliant! And where exactly are you?"],
+      ["Receptionist", "We're on Rosie Sen Street, opposite the city stadium. You can't miss us."],
+      ["Max", "Perfect. Thanks very much."],
       ["Receptionist", "You're welcome. And don't forget to bring your student card!"],
     ],
     tasks: [
@@ -213,9 +213,9 @@ export const A2_09: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why is Minh calling?", options: ["to book a football match", "to ask for information about the centre", "to get a job at the gym"], answer: 1 },
+          { q: "Why is Max calling?", options: ["to book a football match", "to ask for information about the centre", "to get a job at the gym"], answer: 1 },
           { q: "Which thing is free?", options: ["the running track", "the gym", "the badminton courts"], answer: 0 },
-          { q: "What must Minh bring?", options: ["some money", "a photo", "his student card"], answer: 2 },
+          { q: "What must Max bring?", options: ["some money", "a photo", "his student card"], answer: 2 },
         ],
       },
       {
@@ -228,7 +228,7 @@ export const A2_09: CourseUnit = {
           "Gym: on the [[second|2nd]] floor",
           "Gym for students: [[400,000|400000]] dong a month",
           "Running track: next to the football [[pitch]]",
-          "Address: Hoa Sen Street, opposite the city [[stadium]]",
+          "Address: Rosie Sen Street, opposite the city [[stadium]]",
         ],
       },
     ],
@@ -280,11 +280,11 @@ export const A2_09: CourseUnit = {
       points: ["what it is", "where and when you do it", "who you do it with"],
       explain: "and explain why you enjoy it.",
     },
-    notes: ["badminton", "sports centre near home, Tue + Sat evening", "with cousin Hà, sometimes Dad", "Hà = best player, moves quickly; me: slowly", "why: fun, healthy, relax after work"],
+    notes: ["badminton", "sports centre near home, Tue + Sat evening", "with cousin Hannah, sometimes Dad", "Hannah = best player, moves quickly; me: slowly", "why: fun, healthy, relax after work"],
     model: {
       band: "around Band 4",
       text:
-        "I want to talk about badminton. It is the most popular sport in my family. I play it at a sports centre near my home, every Tuesday and Saturday evening.\n\nI usually play with my cousin Hà, and sometimes my dad plays with us. Hà is the best player. She moves very quickly and she hits the shuttlecock really hard. I play more slowly, but I am getting better.\n\nI enjoy badminton because it is fun and it is good for my health. After a long day at work, I feel tired, but when I play, I forget my problems and I can relax. So badminton is my favourite activity.",
+        "I want to talk about badminton. It is the most popular sport in my family. I play it at a sports centre near my home, every Tuesday and Saturday evening.\n\nI usually play with my cousin Hannah, and sometimes my dad plays with us. Hannah is the best player. She moves very quickly and she hits the shuttlecock really hard. I play more slowly, but I am getting better.\n\nI enjoy badminton because it is fun and it is good for my health. After a long day at work, I feel tired, but when I play, I forget my problems and I can relax. So badminton is my favourite activity.",
     },
     part3: [
       "Do you think children do enough sport today?",
@@ -332,7 +332,7 @@ export const A2_09: CourseUnit = {
           { role: "Close", idea: "Invite Sam; sign off", develop: ["Come with me this Saturday!", "Best wishes,"] },
         ],
         model:
-          "Hi Sam,\n\nYou asked about sports clubs. I think the best one for you is the Hồ Tây Running Club. It meets every Saturday at six in the morning, next to the lake. The runs are about five kilometres, so they aren't the longest, and people run slowly at the start. The coach is really friendly and explains everything clearly. After the run, everyone has breakfast together. Come with me this Saturday!\n\nBest wishes,\nAn",
+          "Hi Sam,\n\nYou asked about sports clubs. I think the best one for you is the Hồ Tây Running Club. It meets every Saturday at six in the morning, next to the lake. The runs are about five kilometres, so they aren't the longest, and people run slowly at the start. The coach is really friendly and explains everything clearly. After the run, everyone has breakfast together. Come with me this Saturday!\n\nBest wishes,\nAva",
       },
     ],
   },
@@ -371,7 +371,7 @@ export const A2_09: CourseUnit = {
         "Please speak more [[slowly|clearly]]. I can't understand you.",
         "Can we book a badminton [[court]] for Friday evening?",
         "Our [[coach]] tells us to warm up before every game.",
-        "Đông is the [[best]] player in our team. Nobody plays better.",
+        "Dan is the [[best]] player in our team. Nobody plays better.",
       ],
     },
   ],

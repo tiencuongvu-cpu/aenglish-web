@@ -29,14 +29,14 @@ export const B1_02: CourseUnit = {
 
   reading: {
     title: "The taste of home",
-    lead: "Chef Lê Minh Châu cooks her grandmother's village dishes for customers on the other side of the world. She told us how a smell can bring back a whole childhood.",
+    lead: "Chef Chloe Wilson cooks her grandmother's village dishes for customers on the other side of the world. She told us how a smell can bring back a whole childhood.",
     paras: [
-      "When Lê Minh Châu was a child, she used to spend every summer at her grandmother's house in a village near Nam Định. Her parents worked long hours in Hà Nội, so every June they would put her on a bus. \"I used to cry for the first hour of the journey,\" Châu remembers, \"and then I would fall asleep and wake up in the village.\"",
-      "Her grandmother's kitchen was small and dark, and it used to smell of wood smoke and fish sauce. There was no fridge, so her grandmother would go to the market every morning. Châu would sit on a low stool and watch her clean vegetables, cut meat and taste the soup again and again. \"She never used a recipe,\" says Châu. \"She cooked by smell and by taste. If I asked 'How much salt?', she would just say 'Enough.'\"",
-      "The most important time of the year was Tết. A few days before the New Year, the whole family would gather in the yard to make bánh chưng, the square cakes of sticky rice that Vietnamese families eat at New Year. The adults would wash the leaves and prepare the rice, green beans and pork, and the children would help to shape the cakes in a wooden mould. Then the cakes boiled in a huge pot for ten hours or more. \"We used to stay up all night to watch the fire,\" Châu says. \"It was cold, but it was the happiest night of the year.\"",
-      "At twenty-two, Châu moved to Melbourne to study cooking, and she missed home more than she expected. One evening, she walked past an Asian supermarket and smelled fresh coriander and lime. \"Suddenly I was nine years old again, sitting in my grandmother's kitchen,\" she says. Scientists say that this is not unusual. Our sense of smell is closely connected to the parts of the brain that deal with memory and emotion, so a smell can bring back a moment from many years ago.",
-      "Five years ago, Châu opened her own restaurant and called it Bếp Bà, which means \"Grandma's Kitchen\". The menu is short, and every dish is one that her grandmother used to cook: sour fish soup, pork cooked in a clay pot and, at New Year, bánh chưng. She still doesn't use exact recipes. \"I taste everything, just like she did,\" she says.",
-      "Many of her customers are Vietnamese students who are far from home for the first time. Others are Australians who have never visited Vietnam. \"Food is a way to share a memory,\" Châu says. \"When people eat here, they don't just taste my grandmother's cooking. They meet her a little bit too.\"",
+      "When Chloe Wilson was a child, she used to spend every summer at her grandmother's house in a village near Nam Định. Her parents worked long hours in Hà Nội, so every June they would put her on a bus. \"I used to cry for the first hour of the journey,\" Chloe remembers, \"and then I would fall asleep and wake up in the village.\"",
+      "Her grandmother's kitchen was small and dark, and it used to smell of wood smoke and fish sauce. There was no fridge, so her grandmother would go to the market every morning. Chloe would sit on a low stool and watch her clean vegetables, cut meat and taste the soup again and again. \"She never used a recipe,\" says Chloe. \"She cooked by smell and by taste. If I asked 'How much salt?', she would just say 'Enough.'\"",
+      "The most important time of the year was Tết. A few days before the New Year, the whole family would gather in the yard to make bánh chưng, the square cakes of sticky rice that Vietnamese families eat at New Year. The adults would wash the leaves and prepare the rice, green beans and pork, and the children would help to shape the cakes in a wooden mould. Then the cakes boiled in a huge pot for ten hours or more. \"We used to stay up all night to watch the fire,\" Chloe says. \"It was cold, but it was the happiest night of the year.\"",
+      "At twenty-two, Chloe moved to Melbourne to study cooking, and she missed home more than she expected. One evening, she walked past an Asian supermarket and smelled fresh coriander and lime. \"Suddenly I was nine years old again, sitting in my grandmother's kitchen,\" she says. Scientists say that this is not unusual. Our sense of smell is closely connected to the parts of the brain that deal with memory and emotion, so a smell can bring back a moment from many years ago.",
+      "Five years ago, Chloe opened her own restaurant and called it Bếp Bà, which means \"Grandma's Kitchen\". The menu is short, and every dish is one that her grandmother used to cook: sour fish soup, pork cooked in a clay pot and, at New Year, bánh chưng. She still doesn't use exact recipes. \"I taste everything, just like she did,\" she says.",
+      "Many of her customers are Vietnamese students who are far from home for the first time. Others are Australians who have never visited Vietnam. \"Food is a way to share a memory,\" Chloe says. \"When people eat here, they don't just taste my grandmother's cooking. They meet her a little bit too.\"",
     ],
     words: 0,
     tasks: [
@@ -45,8 +45,8 @@ export const B1_02: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Why did Châu spend her summers in the village?", options: ["Her parents worked long hours in the city.", "Her school in Hà Nội was closed.", "Her grandmother was ill."], answer: 0 },
-          { q: "How did Châu's grandmother cook?", options: ["from an old recipe book", "by smell and by taste", "with exact amounts of everything"], answer: 1 },
+          { q: "Why did Chloe spend her summers in the village?", options: ["Her parents worked long hours in the city.", "Her school in Hà Nội was closed.", "Her grandmother was ill."], answer: 0 },
+          { q: "How did Chloe's grandmother cook?", options: ["from an old recipe book", "by smell and by taste", "with exact amounts of everything"], answer: 1 },
           { q: "What is the main idea of the last paragraph?", options: ["The restaurant is too expensive for students.", "Only Vietnamese people eat at the restaurant.", "Food helps people to share memories."], answer: 2 },
         ],
       },
@@ -56,11 +56,11 @@ export const B1_02: CourseUnit = {
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
-          { q: "Châu enjoyed the whole bus journey to the village.", answer: "FALSE" },
-          { q: "Châu's grandmother went shopping for food every day.", answer: "TRUE" },
+          { q: "Chloe enjoyed the whole bus journey to the village.", answer: "FALSE" },
+          { q: "Chloe's grandmother went shopping for food every day.", answer: "TRUE" },
           { q: "The family made bánh chưng outside the house.", answer: "TRUE" },
-          { q: "Châu studied cooking in Melbourne for three years.", answer: "NOT GIVEN" },
-          { q: "Châu uses exact recipes in her restaurant.", answer: "FALSE" },
+          { q: "Chloe studied cooking in Melbourne for three years.", answer: "NOT GIVEN" },
+          { q: "Chloe uses exact recipes in her restaurant.", answer: "FALSE" },
         ],
       },
       {
@@ -87,11 +87,11 @@ export const B1_02: CourseUnit = {
         instruction:
           "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer. Tip: read the sentence first, find the part of the text it comes from, then copy the words exactly.",
         items: [
-          "Every summer, Châu travelled to her grandmother's village by [[bus]].",
+          "Every summer, Chloe travelled to her grandmother's village by [[bus]].",
           "The grandmother's kitchen smelled of fish sauce and [[wood smoke]].",
           "The children helped to shape the bánh chưng in a [[wooden mould]].",
           "The cakes boiled in a huge pot for [[ten hours|10 hours]] or more.",
-          "Châu moved to Melbourne when she was [[twenty-two|22]].",
+          "Chloe moved to Melbourne when she was [[twenty-two|22]].",
           "Our sense of smell is connected to the parts of the brain that deal with memory and [[emotion]].",
         ],
       },
@@ -134,13 +134,13 @@ export const B1_02: CourseUnit = {
   grammar: {
     title: "used to and would for past habits",
     notice:
-      "Find these sentences in the text. Which ones talk about something that happened many times in the past? Which one talks about a past state (a situation, not an action)? Châu would sit on a low stool and watch her clean vegetables. / We used to stay up all night to watch the fire. / Her grandmother's kitchen was small and dark, and it used to smell of wood smoke and fish sauce. / Five years ago, Châu opened her own restaurant.",
+      "Find these sentences in the text. Which ones talk about something that happened many times in the past? Which one talks about a past state (a situation, not an action)? Chloe would sit on a low stool and watch her clean vegetables. / We used to stay up all night to watch the fire. / Her grandmother's kitchen was small and dark, and it used to smell of wood smoke and fish sauce. / Five years ago, Chloe opened her own restaurant.",
     rules: [
       ["used to + infinitive: past habits", "she used to spend every summer at her grandmother's house", "Something that happened again and again in the past but does not happen now."],
       ["used to + infinitive: past states", "it used to smell of wood smoke and fish sauce", "A situation that was true for a long time in the past (be, have, live, like, know, smell). Would is NOT possible here."],
       ["would + infinitive: past habits (actions only)", "the whole family would gather in the yard to make bánh chưng", "Repeated actions in the past, common in stories and memories. We usually set the time first: When I was a child, … / Every summer, …"],
       ["Negatives and questions", "We didn't use to have a stall. / Did you use to cook?", "After did and didn't, write use to, without -d."],
-      ["Past simple: one finished event", "Five years ago, Châu opened her own restaurant", "One action at one time. Do not use used to or would for this."],
+      ["Past simple: one finished event", "Five years ago, Chloe opened her own restaurant", "One action at one time. Do not use used to or would for this."],
     ],
     signals: {
       head: ["", "used to", "would"],
@@ -207,30 +207,30 @@ export const B1_02: CourseUnit = {
 
   listening: {
     title: "Kitchen Stories: forty years of bánh cuốn",
-    context: "You will hear part of a food podcast. The presenter talks to Mrs Liên, who sells bánh cuốn (steamed rice rolls) at a food stall in Hà Nội.",
+    context: "You will hear part of a food podcast. The presenter talks to Mrs Nolan, who sells bánh cuốn (steamed rice rolls) at a food stall in Hà Nội.",
     speakers: {
       Presenter: "female, British, food podcast presenter, warm and curious",
-      "Mrs Liên": "female, Vietnamese, older street-food cook, speaks clearly and kindly",
+      "Mrs Nolan": "female, Vietnamese, older street-food cook, speaks clearly and kindly",
     },
     script: [
-      ["Presenter", "Hello, and welcome back to Kitchen Stories. Today I'm at a small food stall in the Old Quarter of Hà Nội, and I'm talking to Mrs Liên, who has made bánh cuốn here for forty years. Mrs Liên, thanks for talking to us."],
-      ["Mrs Liên", "You're welcome. Sit down, sit down."],
+      ["Presenter", "Hello, and welcome back to Kitchen Stories. Today I'm at a small food stall in the Old Quarter of Hà Nội, and I'm talking to Mrs Nolan, who has made bánh cuốn here for forty years. Mrs Nolan, thanks for talking to us."],
+      ["Mrs Nolan", "You're welcome. Sit down, sit down."],
       ["Presenter", "So, what exactly is bánh cuốn?"],
-      ["Mrs Liên", "It's a very thin rice pancake. We steam it over a pot of boiling water, then we fill it with pork and mushrooms and roll it up. You eat it with fish sauce and fried shallots."],
+      ["Mrs Nolan", "It's a very thin rice pancake. We steam it over a pot of boiling water, then we fill it with pork and mushrooms and roll it up. You eat it with fish sauce and fried shallots."],
       ["Presenter", "And how did you start?"],
-      ["Mrs Liên", "Well, my mother used to sell bánh cuốn. When I was a girl, she would get up at three o'clock every morning to make the rice batter. I would help her, and then I'd go to school. I used to hate getting up so early!"],
+      ["Mrs Nolan", "Well, my mother used to sell bánh cuốn. When I was a girl, she would get up at three o'clock every morning to make the rice batter. I would help her, and then I'd go to school. I used to hate getting up so early!"],
       ["Presenter", "Did you have a stall like this one?"],
-      ["Mrs Liên", "No, no. In those days, we didn't use to have a stall. My mother would carry everything in two baskets on a bamboo pole, and she'd walk from street to street."],
+      ["Mrs Nolan", "No, no. In those days, we didn't use to have a stall. My mother would carry everything in two baskets on a bamboo pole, and she'd walk from street to street."],
       ["Presenter", "That sounds like very hard work."],
-      ["Mrs Liên", "It was. Her shoulders used to hurt all the time. I opened this stall in 1985, so I've never had to carry the baskets myself."],
+      ["Mrs Nolan", "It was. Her shoulders used to hurt all the time. I opened this stall in 1985, so I've never had to carry the baskets myself."],
       ["Presenter", "Has the recipe changed since then?"],
-      ["Mrs Liên", "Not much. The most important ingredients are the same: rice, water and salt. But we used to grind the rice by hand, with a stone. Now I use an electric machine. It's much faster."],
+      ["Mrs Nolan", "Not much. The most important ingredients are the same: rice, water and salt. But we used to grind the rice by hand, with a stone. Now I use an electric machine. It's much faster."],
       ["Presenter", "And your customers? Have they changed?"],
-      ["Mrs Liên", "Oh yes. In the past, most of my customers were neighbours. I knew all their names. Now about half of them are tourists. Yesterday, a family from Brazil came back three times!"],
+      ["Mrs Nolan", "Oh yes. In the past, most of my customers were neighbours. I knew all their names. Now about half of them are tourists. Yesterday, a family from Brazil came back three times!"],
       ["Presenter", "Do you think young people still care about traditional food?"],
-      ["Mrs Liên", "Some do. My granddaughter is twenty, and she's learning to make the batter. She takes photos of every plate and puts them online. She says that's how you keep a tradition alive these days."],
-      ["Presenter", "Well, they look delicious. Mrs Liên, thank you."],
-      ["Mrs Liên", "Thank you. Now, eat while it's hot!"],
+      ["Mrs Nolan", "Some do. My granddaughter is twenty, and she's learning to make the batter. She takes photos of every plate and puts them online. She says that's how you keep a tradition alive these days."],
+      ["Presenter", "Well, they look delicious. Mrs Nolan, thank you."],
+      ["Mrs Nolan", "Thank you. Now, eat while it's hot!"],
     ],
     tasks: [
       {
@@ -238,9 +238,9 @@ export const B1_02: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Where does the interview take place?", options: ["in a radio studio", "at a food stall in the Old Quarter", "in Mrs Liên's home"], answer: 1 },
-          { q: "What did Mrs Liên's mother use to do?", options: ["carry her food in baskets from street to street", "run a large restaurant", "teach cooking at a school"], answer: 0 },
-          { q: "What does Mrs Liên say about her granddaughter?", options: ["She wants to open a café.", "She doesn't like traditional food.", "She is helping to keep the tradition alive."], answer: 2 },
+          { q: "Where does the interview take place?", options: ["in a radio studio", "at a food stall in the Old Quarter", "in Mrs Nolan's home"], answer: 1 },
+          { q: "What did Mrs Nolan's mother use to do?", options: ["carry her food in baskets from street to street", "run a large restaurant", "teach cooking at a school"], answer: 0 },
+          { q: "What does Mrs Nolan say about her granddaughter?", options: ["She wants to open a café.", "She doesn't like traditional food.", "She is helping to keep the tradition alive."], answer: 2 },
         ],
       },
       {
@@ -248,10 +248,10 @@ export const B1_02: CourseUnit = {
         title: "IELTS Listening: Note completion",
         instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
-          "Mrs Liên has made bánh cuốn for [[40|forty]] years.",
+          "Mrs Nolan has made bánh cuốn for [[40|forty]] years.",
           "Filling: pork and [[mushrooms]]",
           "Her mother used to get up at [[3|three]] o'clock every morning.",
-          "Mrs Liên opened her stall in [[1985]].",
+          "Mrs Nolan opened her stall in [[1985]].",
           "Main ingredients: rice, water and [[salt]]",
           "Today, about half of her customers are [[tourists]].",
         ],
@@ -340,7 +340,7 @@ export const B1_02: CourseUnit = {
           { role: "Why special and close", idea: "One clear reason; sign off", develop: ["This tradition is special to me because …", "Good luck with your project!"] },
         ],
         model:
-          "Hi Olivia,\n\nThanks for your email. Your project sounds really interesting! I'd love to tell you about a food tradition in my family.\n\nEvery Sunday morning, my grandfather takes the whole family out for phở at a small shop near our house. The owner has known us for twenty years, so he always keeps a big table for us.\n\nWhen I was younger, I used to sit next to my grandfather, and he would blow on my soup to make it cool. I didn't use to like the fresh herbs, so I would always give them to my brother!\n\nThis tradition is special to me because everyone is busy during the week, but on Sunday mornings we always eat together and talk.\n\nGood luck with your project!\n\nLove,\nThảo",
+          "Hi Olivia,\n\nThanks for your email. Your project sounds really interesting! I'd love to tell you about a food tradition in my family.\n\nEvery Sunday morning, my grandfather takes the whole family out for phở at a small shop near our house. The owner has known us for twenty years, so he always keeps a big table for us.\n\nWhen I was younger, I used to sit next to my grandfather, and he would blow on my soup to make it cool. I didn't use to like the fresh herbs, so I would always give them to my brother!\n\nThis tradition is special to me because everyone is busy during the week, but on Sunday mornings we always eat together and talk.\n\nGood luck with your project!\n\nLove,\nSarah",
       },
       {
         label: "Writing 2 · IELTS Task 2 starter: one paragraph",

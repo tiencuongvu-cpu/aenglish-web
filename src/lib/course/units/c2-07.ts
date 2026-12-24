@@ -45,8 +45,8 @@ export const C2_07: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Reading: Multiple choice",
-        instruction: "Choose the correct answer, A, B or C.",
+        title: "C2 Proficiency Reading Part 5: Multiple choice",
+        instruction: "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
         items: [
           {
             q: "In paragraph A, the writer mentions letters and aircraft in order to",
@@ -54,6 +54,7 @@ export const C2_07: CourseUnit = {
               "show that technology has made governments unnecessary.",
               "illustrate how much international cooperation goes unnoticed.",
               "criticise the absence of a global police force.",
+              "explain why international travel has become safer.",
             ],
             answer: 1,
           },
@@ -63,6 +64,7 @@ export const C2_07: CourseUnit = {
               "ignores the many arrangements that lie between anarchy and world government.",
               "overestimates the power of the largest states.",
               "relies on outdated examples from the past century.",
+              "confuses cooperation with obedience.",
             ],
             answer: 0,
           },
@@ -72,6 +74,7 @@ export const C2_07: CourseUnit = {
               "a higher authority with the power to punish",
               "new dams built jointly by the four countries",
               "public, frequently updated information about each country's actions",
+              "financial help from wealthier neighbours",
             ],
             answer: 2,
           },
@@ -81,27 +84,60 @@ export const C2_07: CourseUnit = {
               "to argue that a world government is now unavoidable",
               "to admit that the sceptics were right after all",
               "to separate ruling from governing and call for improvement rather than replacement",
+              "to summarise the history of international agreements",
             ],
             answer: 2,
           },
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: Yes / No / Not Given",
-        instruction:
-          "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+        kind: "match",
+        title: "C2 Proficiency Reading Part 7: Multiple matching",
+        instruction: "For questions 1–9, choose from the paragraphs (A–I). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G", "Paragraph H", "Paragraph I"],
         items: [
-          { q: "International agreements work only when the most powerful countries choose to respect them.", answer: "NO" },
-          { q: "Situations in which countries gain from cheating are harder to manage than simple coordination problems.", answer: "YES" },
-          { q: "The river commission should have been given the power to fine countries.", answer: "NOT GIVEN" },
-          { q: "Decisions made by national governments are always more legitimate than international ones.", answer: "NO" },
-          { q: "Countries with fewer resources are at a disadvantage in international negotiations.", answer: "YES" },
+          {
+            q: "In which paragraph does the writer give everyday examples of international systems that work smoothly?",
+            answer: 0,
+          },
+          {
+            q: "report the view that international agreements fail when national interests clash?",
+            answer: 1,
+          },
+          {
+            q: "argue that there are many possibilities between anarchy and world government?",
+            answer: 2,
+          },
+          {
+            q: "distinguish easy cases of cooperation from harder ones?",
+            answer: 3,
+          },
+          {
+            q: "describe a hypothetical case of countries sharing a river?",
+            answer: 4,
+          },
+          {
+            q: "raise the concern that international officials are not elected?",
+            answer: 5,
+          },
+          {
+            q: "admit that current arrangements favour countries with more resources?",
+            answer: 6,
+          },
+          {
+            q: "list reforms that are often suggested?",
+            answer: 7,
+          },
+          {
+            q: "distinguish between ruling and governing?",
+            answer: 8,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Summary completion",
+        title: "Reading skills: Summary completion",
         instruction: "Complete the summary of paragraph H. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Three reforms are often suggested. The first, [[transparency]], involves publishing data so that anyone can check commitments.",
@@ -225,21 +261,21 @@ export const C2_07: CourseUnit = {
     context: "You will hear a university debate on a shared sea where fish stocks are falling. The motion is: 'This house would give a regional fisheries body the power to set binding catch limits.' (The sea and the figures are invented.)",
     speakers: {
       Chair: "female, British, debate society chair, crisp and neutral",
-      Linh: "female, Vietnamese, student proposing the motion, confident and fast, fluent English",
+      Lily: "female, Vietnamese, student proposing the motion, confident and fast, fluent English",
       Daniel: "male, Australian, student opposing the motion, relaxed and persuasive",
     },
     script: [
-      ["Chair", "Good evening, and welcome to tonight's debate. The motion is: 'This house would give a regional fisheries body the power to set binding catch limits.' Before we began, fifty-five per cent of you supported the motion. Linh will propose, and Daniel will oppose. After the speeches, each of them will have one minute to respond, and then we'll vote again. Linh, three minutes, please."],
-      ["Linh", "Thank you. Let's start with the facts, because I don't think they're in dispute. In the last fifteen years, fish stocks in the Eastern Gulf have fallen by almost forty per cent. Every country around the Gulf knows this. Every country has signed voluntary agreements to catch less. And every year, almost every country has caught more. Why? Because if my fleet holds back and yours doesn't, I lose the income and you take the fish. That's not a failure of goodwill. It's a failure of design. And let me be clear: this isn't about punishing fishing crews. The fishing families of the Gulf are the first victims of empty nets."],
-      ["Linh", "So what do we propose? A regional body, with every country represented, that sets limits that are actually binding. And, crucially, limits that can be checked. Today, satellite tracking can show where every large boat is, hour by hour. A country whose fleet exceeds its share would pay a fine into a common fund, which would then be used to support fishing communities. Voluntary limits have had fifteen years. It's time to try something that works."],
-      ["Chair", "Thank you, Linh. Daniel."],
-      ["Daniel", "Thanks. Well, I agree with Linh on one thing, and I want to say it clearly: the problem is real, and it's serious. Where we disagree is on the cure. Binding limits set by a regional body sound tidy. But who sits on that body? Officials in capital cities, hundreds of kilometres from the coast, most of whom have never spent a night on a fishing boat. And when rules are imposed from outside, people don't feel they own them. They feel they're being watched."],
+      ["Chair", "Good evening, and welcome to tonight's debate. The motion is: 'This house would give a regional fisheries body the power to set binding catch limits.' Before we began, fifty-five per cent of you supported the motion. Lily will propose, and Daniel will oppose. After the speeches, each of them will have one minute to respond, and then we'll vote again. Lily, three minutes, please."],
+      ["Lily", "Thank you. Let's start with the facts, because I don't think they're in dispute. In the last fifteen years, fish stocks in the Eastern Gulf have fallen by almost forty per cent. Every country around the Gulf knows this. Every country has signed voluntary agreements to catch less. And every year, almost every country has caught more. Why? Because if my fleet holds back and yours doesn't, I lose the income and you take the fish. That's not a failure of goodwill. It's a failure of design. And let me be clear: this isn't about punishing fishing crews. The fishing families of the Gulf are the first victims of empty nets."],
+      ["Lily", "So what do we propose? A regional body, with every country represented, that sets limits that are actually binding. And, crucially, limits that can be checked. Today, satellite tracking can show where every large boat is, hour by hour. A country whose fleet exceeds its share would pay a fine into a common fund, which would then be used to support fishing communities. Voluntary limits have had fifteen years. It's time to try something that works."],
+      ["Chair", "Thank you, Lily. Daniel."],
+      ["Daniel", "Thanks. Well, I agree with Lily on one thing, and I want to say it clearly: the problem is real, and it's serious. Where we disagree is on the cure. Binding limits set by a regional body sound tidy. But who sits on that body? Officials in capital cities, hundreds of kilometres from the coast, most of whom have never spent a night on a fishing boat. And when rules are imposed from outside, people don't feel they own them. They feel they're being watched."],
       ["Daniel", "The people who actually know these waters are the fishing families themselves. And there's an alternative that's been shown to work: co-management. Let local cooperatives set closed seasons and protected areas, with scientists advising them. In one village I visited, the cooperative closed its own bay for three months a year, and catches recovered within four years. Nobody fined anyone. People obeyed the rules because they'd made them."],
-      ["Chair", "Thank you. Now, one minute each for rebuttal. Linh."],
-      ["Linh", "Daniel's village is a lovely story, and I mean that. But a village cooperative can close a bay. It can't stop a foreign trawler forty kilometres offshore. Far from ignoring local communities, our body would include them, and the fines would go back to them. Local knowledge, yes. Local power alone, no. It simply doesn't reach far enough. And the fish, I'd remind Daniel, don't stay in his village's bay either."],
+      ["Chair", "Thank you. Now, one minute each for rebuttal. Lily."],
+      ["Lily", "Daniel's village is a lovely story, and I mean that. But a village cooperative can close a bay. It can't stop a foreign trawler forty kilometres offshore. Far from ignoring local communities, our body would include them, and the fines would go back to them. Local knowledge, yes. Local power alone, no. It simply doesn't reach far enough. And the fish, I'd remind Daniel, don't stay in his village's bay either."],
       ["Chair", "Daniel."],
-      ["Daniel", "Linh says satellites solve the enforcement problem. They don't. Satellites see boats. They don't see nets. They can't tell you whether a boat is catching young fish that should have been left to grow. And even if we accept that a regional body could enforce its limits, it doesn't follow that people would see them as fair. Rules that people don't accept tend to be broken quietly, and that's the hardest kind of cheating to catch."],
-      ["Chair", "Thank you both. That was a genuinely close contest. So, the vote. Before the debate, fifty-five per cent of you supported the motion. After the debate, the figure is forty-seven per cent. The motion falls. Congratulations, Daniel, and thank you, Linh, for an excellent opening."],
+      ["Daniel", "Lily says satellites solve the enforcement problem. They don't. Satellites see boats. They don't see nets. They can't tell you whether a boat is catching young fish that should have been left to grow. And even if we accept that a regional body could enforce its limits, it doesn't follow that people would see them as fair. Rules that people don't accept tend to be broken quietly, and that's the hardest kind of cheating to catch."],
+      ["Chair", "Thank you both. That was a genuinely close contest. So, the vote. Before the debate, fifty-five per cent of you supported the motion. After the debate, the figure is forty-seven per cent. The motion falls. Congratulations, Daniel, and thank you, Lily, for an excellent opening."],
     ],
     tasks: [
       {
@@ -254,16 +290,16 @@ export const C2_07: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "C2 Proficiency Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence with a word or short phrase. Write the words as you hear them.",
         items: [
-          "Fall in fish stocks in fifteen years: almost [[forty|40]] per cent",
-          "Linh's proposed way of checking limits: [[satellite]] tracking of large boats",
-          "Fines paid into a common [[fund]] to support fishing communities",
-          "Daniel's alternative: [[co-management]] by local cooperatives",
-          "In one village, catches recovered within [[four|4]] years",
-          "Linh's rebuttal: a cooperative cannot stop a foreign [[trawler]]",
-          "Final vote: [[forty-seven|47]] per cent in favour of the motion",
+          "Fish stocks have fallen by almost [[forty|40]] per cent in fifteen years.",
+          "Lily proposes checking limits through [[satellite]] tracking of large boats.",
+          "Fines would be paid into a common [[fund]] to support fishing communities.",
+          "Daniel's alternative is [[co-management]] by local cooperatives.",
+          "In one village, catches recovered within [[four|4]] years.",
+          "Lily replies that a cooperative cannot stop a foreign [[trawler]].",
+          "In the final vote, [[forty-seven|47]] per cent were in favour of the motion.",
         ],
       },
     ],
@@ -282,7 +318,7 @@ export const C2_07: CourseUnit = {
       "The sceptics are right that no one RULES the world. They are wrong to conclude that no one GOVERNS it.",
       "It's not a failure of GOODWILL. It's a failure of DESIGN.",
       "Voluntary limits HAVE been tried. They DIDN'T work.",
-      "I agree with Linh on ONE thing.",
+      "I agree with Lily on ONE thing.",
     ],
     practice: [
       {
@@ -393,7 +429,7 @@ export const C2_07: CourseUnit = {
           { role: "Close", idea: "Request to reconsider; Yours faithfully", develop: [] },
         ],
         model:
-          "Dear Councillors,\n\nI am writing in response to your recent decision to withdraw funding from our town's twinning partnership with Lindenfeld, which your statement described as “an expensive luxury with no practical benefit”. I would urge you to reconsider.\n\nI do not dispute that the council is under financial pressure, nor that every item of spending must be justified. However, the claim that the partnership has produced no practical benefit is, I believe, simply mistaken.\n\nOver the past ten years, more than three hundred secondary-school students have taken part in exchange visits. For many, it was their first experience of another country, and several have gone on to study languages or engineering as a direct result. Teachers from both towns now share lesson materials and run joint online projects throughout the year.\n\nThe benefits have not been confined to education. A furniture workshop in our town now exports to two retailers in Lindenfeld, a connection that began at a twinning trade fair. Furthermore, after the floods of 2023, engineers from Lindenfeld visited at their own expense to advise on the early-warning system that their town has used successfully for many years. It would be difficult to describe such advice as a luxury.\n\nI recognise, nevertheless, that the partnership could be run more economically. Much of the current budget is spent on official visits by council delegations, which could largely be replaced by video meetings. Students could stay with host families rather than in hotels, and local businesses that have benefited from the link might reasonably be invited to sponsor the annual exchange.\n\nWith changes of this kind, the cost to the council could be reduced substantially while the most valuable activities are preserved. I would be grateful if you would review the decision in that light.\n\nYours faithfully,\nĐặng Quốc Bảo",
+          "Dear Councillors,\n\nI am writing in response to your recent decision to withdraw funding from our town's twinning partnership with Lindenfeld, which your statement described as “an expensive luxury with no practical benefit”. I would urge you to reconsider.\n\nI do not dispute that the council is under financial pressure, nor that every item of spending must be justified. However, the claim that the partnership has produced no practical benefit is, I believe, simply mistaken.\n\nOver the past ten years, more than three hundred secondary-school students have taken part in exchange visits. For many, it was their first experience of another country, and several have gone on to study languages or engineering as a direct result. Teachers from both towns now share lesson materials and run joint online projects throughout the year.\n\nThe benefits have not been confined to education. A furniture workshop in our town now exports to two retailers in Lindenfeld, a connection that began at a twinning trade fair. Furthermore, after the floods of 2023, engineers from Lindenfeld visited at their own expense to advise on the early-warning system that their town has used successfully for many years. It would be difficult to describe such advice as a luxury.\n\nI recognise, nevertheless, that the partnership could be run more economically. Much of the current budget is spent on official visits by council delegations, which could largely be replaced by video meetings. Students could stay with host families rather than in hotels, and local businesses that have benefited from the link might reasonably be invited to sponsor the annual exchange.\n\nWith changes of this kind, the cost to the council could be reduced substantially while the most valuable activities are preserved. I would be grateful if you would review the decision in that light.\n\nYours faithfully,\nLeo Turner",
       },
     ],
   },

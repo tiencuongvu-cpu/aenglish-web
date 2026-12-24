@@ -13,11 +13,11 @@ export const B1_R2: CourseCheck = {
   reading: {
     title: "The turtle made of bottles",
     paras: [
-      "Trần Minh Khang has been making art from rubbish for six years. The bottles and bags that he uses are collected from beaches near Hội An by a team of volunteers. They are washed, sorted by colour and then cut into small pieces.",
-      "Khang's best-known work is a turtle that is three metres long. It was made from more than 4,000 bottles and was shown at an art festival in Đà Nẵng last year. Many visitors who saw it said that it was both beautiful and sad. At the festival, visitors were invited to write a message about the sea on a card and hang it on the turtle's shell.",
-      "When a journalist asked Khang why he chose plastic, he said that he wanted people to see their own waste. \"Most people avoid thinking about rubbish,\" he explained. \"My work makes them stop and look.\"",
+      "Carl Taylor has been making art from rubbish for six years. The bottles and bags that he uses are collected from beaches near Hội An by a team of volunteers. They are washed, sorted by colour and then cut into small pieces.",
+      "Carl's best-known work is a turtle that is three metres long. It was made from more than 4,000 bottles and was shown at an art festival in Đà Nẵng last year. Many visitors who saw it said that it was both beautiful and sad. At the festival, visitors were invited to write a message about the sea on a card and hang it on the turtle's shell.",
+      "When a journalist asked Carl why he chose plastic, he said that he wanted people to see their own waste. \"Most people avoid thinking about rubbish,\" he explained. \"My work makes them stop and look.\"",
       "His message seems to be working. The number of volunteers who help him has risen sharply, from 12 in 2019 to almost 300 this year. However, the amount of plastic on the beaches has fallen only slightly.",
-      "Khang admits that art cannot solve the problem on its own. \"Although my sculptures are popular, we need to stop buying so much plastic in the first place,\" he says. He is now planning to open a small museum where schoolchildren can learn about recycling.",
+      "Carl admits that art cannot solve the problem on its own. \"Although my sculptures are popular, we need to stop buying so much plastic in the first place,\" he says. He is now planning to open a small museum where schoolchildren can learn about recycling.",
     ],
     tasks: [
       {
@@ -25,8 +25,8 @@ export const B1_R2: CourseCheck = {
         title: "A. Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Who collects the plastic for Khang's work?", options: ["Khang himself", "a team of volunteers", "schoolchildren from Hội An"], answer: 1 },
-          { q: "What does Khang think about his art?", options: ["It can solve the plastic problem.", "It is more important than recycling.", "It is not enough on its own."], answer: 2 },
+          { q: "Who collects the plastic for Carl's work?", options: ["Carl himself", "a team of volunteers", "schoolchildren from Hội An"], answer: 1 },
+          { q: "What does Carl think about his art?", options: ["It can solve the plastic problem.", "It is more important than recycling.", "It is not enough on its own."], answer: 2 },
         ],
       },
       {
@@ -36,7 +36,7 @@ export const B1_R2: CourseCheck = {
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
           { q: "The turtle was shown at a festival.", answer: "TRUE" },
-          { q: "Khang sells his sculptures to hotels in Hội An.", answer: "NOT GIVEN" },
+          { q: "Carl sells his sculptures to hotels in Hội An.", answer: "NOT GIVEN" },
           { q: "The amount of plastic on the beaches has fallen sharply.", answer: "FALSE" },
         ],
       },
@@ -47,7 +47,7 @@ export const B1_R2: CourseCheck = {
         items: [
           "Before it is cut, the plastic is washed and sorted by [[colour]].",
           "The turtle was made from more than [[4,000|4000]] bottles.",
-          "Khang is planning to open a small [[museum]] for schoolchildren.",
+          "Carl is planning to open a small [[museum]] for schoolchildren.",
         ],
       },
     ],
@@ -82,7 +82,7 @@ export const B1_R2: CourseCheck = {
         "The man [[who|that]] wrote this article works for a local newspaper.",
         "I'd like to visit a city [[where|in which]] I can see old buildings and eat street food.",
         "\"I'm working on a new story,\" the journalist said. → The journalist said that she [[was working]] on a new story.",
-        "\"Do you live near the lake?\" Lan asked me. → Lan asked me [[if|whether]] I lived near the lake.",
+        "\"Do you live near the lake?\" Laura asked me. → Laura asked me [[if|whether]] I lived near the lake.",
         "My parents have decided (save) [[to save]] money for a new car.",
         "She (learn) [[has been learning|'s been learning]] the piano since she was seven.",
         "I don't mind (pay) [[paying]] a little more for good quality.",

@@ -11,11 +11,11 @@ export const A1_R2: CourseCheck = {
     "This review checks the grammar and words from Units 7–12: free time, town, shopping, the weather, last weekend and celebrations. Do it on your own first, then check your answers with a partner.",
 
   reading: {
-    title: "A message from Khoa",
+    title: "A message from Adam",
     paras: [
       "Hi Emma! It's the second of February, and it's raining in Hà Nội today. I'm sitting in a café near the lake.",
       "Last weekend was great. On Saturday, I played badminton with my cousins. I can't play very well, but I always have fun. On Sunday, we walked to the market and I looked at the clothes. I wanted a new jacket, and I liked a blue one. It was cheap, and I loved it!",
-      "Tết is next week. We're going to visit my grandparents in Nam Định. Would you like to come to Hà Nội in the summer? Write soon! Khoa",
+      "Tết is next week. We're going to visit my grandparents in Nam Định. Would you like to come to Hà Nội in the summer? Write soon! Adam",
     ],
     tasks: [
       {
@@ -24,8 +24,8 @@ export const A1_R2: CourseCheck = {
         instruction: "Choose the correct answer.",
         items: [
           { q: "What is the weather like in Hà Nội today?", options: ["It's sunny.", "It's raining.", "It's snowing."], answer: 1 },
-          { q: "On Saturday, Khoa …", options: ["played badminton.", "walked to the market.", "visited his grandparents."], answer: 0 },
-          { q: "Where is Khoa going to go for Tết?", options: ["to Emma's home", "to a café", "to Nam Định"], answer: 2 },
+          { q: "On Saturday, Adam …", options: ["played badminton.", "walked to the market.", "visited his grandparents."], answer: 0 },
+          { q: "Where is Adam going to go for Tết?", options: ["to Emma's home", "to a café", "to Nam Định"], answer: 2 },
         ],
       },
       {
@@ -33,8 +33,8 @@ export const A1_R2: CourseCheck = {
         title: "B. True or false?",
         instruction: "Write TRUE or FALSE.",
         items: [
-          { q: "Khoa is sitting in a café now.", answer: "TRUE" },
-          { q: "Khoa can play badminton very well.", answer: "FALSE" },
+          { q: "Adam is sitting in a café now.", answer: "TRUE" },
+          { q: "Adam can play badminton very well.", answer: "FALSE" },
           { q: "The blue jacket was expensive.", answer: "FALSE" },
         ],
       },
@@ -42,7 +42,7 @@ export const A1_R2: CourseCheck = {
         kind: "gaps",
         title: "C. Complete the sentences",
         instruction: "Write ONE or TWO WORDS from the text in each gap.",
-        items: ["Khoa's grandparents live in [[Nam Định]].", "On Sunday, Khoa liked a blue [[jacket]] at the market."],
+        items: ["Adam's grandparents live in [[Nam Định]].", "On Sunday, Adam liked a blue [[jacket]] at the market."],
       },
     ],
   },
@@ -138,7 +138,7 @@ export const A1_R2: CourseCheck = {
       "Write a message to a friend. Invite your friend to a party. Say when and where it is, what you are going to do, and how to get to your house.",
     target: "30–50 words",
     model:
-      "Hi Mai,\nI'm going to have a birthday party on Saturday the 14th of May at 4 p.m. We're going to eat cake and play games. Take bus 32 and get off at the park. My house is next to the bank. Would you like to come?\nHà",
+      "Hi Mia,\nI'm going to have a birthday party on Saturday the 14th of May at 4 p.m. We're going to eat cake and play games. Take bus 32 and get off at the park. My house is next to the bank. Would you like to come?\nHannah",
   },
 
   vnTip:

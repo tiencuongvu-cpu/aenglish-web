@@ -32,9 +32,9 @@ export const A1_07: CourseUnit = {
     lead: "This notice is on the board at a community centre in Đống Đa, Hà Nội.",
     paras: [
       "Do you have free time at the weekend? Come to the Sunflower Youth Club! We are open on Saturday and Sunday from eight o'clock to five o'clock, and the club is free for students.",
-      "Sports: You can play badminton, table tennis and football here. Our football team often plays matches with other clubs. Can't swim? No problem! Mr Quang gives swimming lessons every Sunday morning.",
+      "Sports: You can play badminton, table tennis and football here. Our football team often plays matches with other clubs. Can't swim? No problem! Mr Owen gives swimming lessons every Sunday morning.",
       "Music and art: We have guitar and drawing classes for beginners. Our students usually start with easy songs and simple pictures.",
-      "Meet our members! \"I'm Hà, and I'm fifteen. I can play the piano, but I can't draw. I always come to the club on Saturday.\" \"I'm Bảo. I can swim very well, so I sometimes help Mr Quang with his lessons. I'm never late!\"",
+      "Meet our members! \"I'm Hannah, and I'm fifteen. I can play the piano, but I can't draw. I always come to the club on Saturday.\" \"I'm Leo. I can swim very well, so I sometimes help Mr Owen with his lessons. I'm never late!\"",
       "Do you want to join? Ask at the club office on the ground floor.",
     ],
     words: 0,
@@ -45,9 +45,9 @@ export const A1_07: CourseUnit = {
         instruction: "Choose the best answer.",
         items: [
           { q: "When is the club open?", options: ["every day", "on Saturday and Sunday", "only on Sunday"], answer: 1 },
-          { q: "Who gives swimming lessons?", options: ["Mr Quang", "Hà", "Bảo"], answer: 0 },
-          { q: "What can't Hà do?", options: ["play the piano", "swim", "draw"], answer: 2 },
-          { q: "How can you join the club?", options: ["Phone Mr Quang.", "Ask at the club office.", "Write an email."], answer: 1 },
+          { q: "Who gives swimming lessons?", options: ["Mr Owen", "Hannah", "Leo"], answer: 0 },
+          { q: "What can't Hannah do?", options: ["play the piano", "swim", "draw"], answer: 2 },
+          { q: "How can you join the club?", options: ["Phone Mr Greg.", "Ask at the club office.", "Write an email."], answer: 1 },
         ],
       },
       {
@@ -58,8 +58,8 @@ export const A1_07: CourseUnit = {
           { q: "The club is free for students.", answer: "TRUE" },
           { q: "The football team never plays matches.", answer: "FALSE" },
           { q: "The guitar classes are for very good players.", answer: "FALSE" },
-          { q: "Hà can play the piano.", answer: "TRUE" },
-          { q: "Bảo is often late.", answer: "FALSE" },
+          { q: "Hannah can play the piano.", answer: "TRUE" },
+          { q: "Leo is often late.", answer: "FALSE" },
         ],
       },
       {
@@ -68,7 +68,7 @@ export const A1_07: CourseUnit = {
         instruction: "Complete the sentences. Write ONE WORD from the notice for each answer.",
         items: [
           "The club is open from eight o'clock to [[five]] o'clock.",
-          "Mr Quang gives [[swimming]] lessons on Sunday morning.",
+          "Mr Owen gives [[swimming]] lessons on Sunday morning.",
           "Students in the guitar class usually start with easy [[songs]].",
           "The club office is on the [[ground]] floor.",
         ],
@@ -109,7 +109,7 @@ export const A1_07: CourseUnit = {
 
   grammar: {
     title: "can / can't; how often?",
-    notice: "Find these sentences in the text. Which words tell us what people are able to do? Which words tell us how often? I can play the piano, but I can't draw. / I always come to the club on Saturday. / I sometimes help Mr Quang with his lessons. / I'm never late!",
+    notice: "Find these sentences in the text. Which words tell us what people are able to do? Which words tell us how often? I can play the piano, but I can't draw. / I always come to the club on Saturday. / I sometimes help Mr Owen with his lessons. / I'm never late!",
     rules: [
       ["can + verb", "I can swim very well.", "Ability. Same form for all people: I can, she can, they can. No to and no -s."],
       ["can't (cannot) + verb", "I can't draw.", "No ability."],
@@ -183,30 +183,30 @@ export const A1_07: CourseUnit = {
 
   listening: {
     title: "Joining the club",
-    context: "You will hear Duy, a teenager, at the office of the Sunflower Youth Club. Ms Vy works at the club.",
+    context: "You will hear Danny, a teenager, at the office of the Sunflower Youth Club. Ms Pearson works at the club.",
     speakers: {
-      "Ms Vy": "female, Vietnamese, club office worker, warm and clear",
-      Duy: "male, Vietnamese, fourteen-year-old boy, a little shy",
+      "Ms Pearson": "female, Vietnamese, club office worker, warm and clear",
+      Danny: "male, Vietnamese, fourteen-year-old boy, a little shy",
     },
     script: [
-      ["Ms Vy", "Hello! Welcome to the Sunflower Youth Club. Do you want to join?"],
-      ["Duy", "Yes, please."],
-      ["Ms Vy", "Great. What's your name?"],
-      ["Duy", "Duy. Trần Văn Duy."],
-      ["Ms Vy", "And how old are you, Duy?"],
-      ["Duy", "I'm fourteen."],
-      ["Ms Vy", "OK. What do you do in your free time?"],
-      ["Duy", "I often play table tennis with my brother. I'm quite good!"],
-      ["Ms Vy", "Can you play football?"],
-      ["Duy", "Yes, I can, but I don't play very often. I sometimes play with my friends after school."],
-      ["Ms Vy", "And can you swim?"],
-      ["Duy", "No, I can't. I never go to the pool. But I want to learn."],
-      ["Ms Vy", "No problem. Mr Quang gives swimming lessons on Sunday morning."],
-      ["Duy", "Great! And can I learn the guitar here? My sister can play the guitar, and I always listen to her."],
-      ["Ms Vy", "Yes, you can. The guitar class is on Saturday afternoon, at two o'clock."],
-      ["Duy", "Perfect. I'm usually free on Saturday afternoon."],
-      ["Ms Vy", "Here's your club card. See you on Saturday!"],
-      ["Duy", "Thank you!"],
+      ["Ms Pearson", "Hello! Welcome to the Sunflower Youth Club. Do you want to join?"],
+      ["Danny", "Yes, please."],
+      ["Ms Pearson", "Great. What's your name?"],
+      ["Danny", "Danny. Danny Taylor."],
+      ["Ms Pearson", "And how old are you, Danny?"],
+      ["Danny", "I'm fourteen."],
+      ["Ms Pearson", "OK. What do you do in your free time?"],
+      ["Danny", "I often play table tennis with my brother. I'm quite good!"],
+      ["Ms Pearson", "Can you play football?"],
+      ["Danny", "Yes, I can, but I don't play very often. I sometimes play with my friends after school."],
+      ["Ms Pearson", "And can you swim?"],
+      ["Danny", "No, I can't. I never go to the pool. But I want to learn."],
+      ["Ms Pearson", "No problem. Mr Owen gives swimming lessons on Sunday morning."],
+      ["Danny", "Great! And can I learn the guitar here? My sister can play the guitar, and I always listen to her."],
+      ["Ms Pearson", "Yes, you can. The guitar class is on Saturday afternoon, at two o'clock."],
+      ["Danny", "Perfect. I'm usually free on Saturday afternoon."],
+      ["Ms Pearson", "Here's your club card. See you on Saturday!"],
+      ["Danny", "Thank you!"],
     ],
     tasks: [
       {
@@ -214,8 +214,8 @@ export const A1_07: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Who does Duy play table tennis with?", options: ["his sister", "his brother", "his friends"], answer: 1 },
-          { q: "Why does Duy want swimming lessons?", options: ["He swims very well.", "His brother can't swim.", "He can't swim, and he wants to learn."], answer: 2 },
+          { q: "Who does Danny play table tennis with?", options: ["his sister", "his brother", "his friends"], answer: 1 },
+          { q: "Why does Danny want swimming lessons?", options: ["He swims very well.", "His brother can't swim.", "He can't swim, and he wants to learn."], answer: 2 },
           { q: "When is the guitar class?", options: ["on Saturday afternoon", "on Sunday morning", "after school every day"], answer: 0 },
         ],
       },
@@ -284,14 +284,14 @@ export const A1_07: CourseUnit = {
     notes: [
       "badminton",
       "often: Tuesday, Thursday, Sunday",
-      "with cousin Lan, park near home",
-      "Lan very good; me: sometimes win",
+      "with cousin Laura, park near home",
+      "Laura very good; me: sometimes win",
       "like: fun, healthy, talk after the game",
     ],
     model: {
       band: "A1 model",
       text:
-        "My hobby is badminton. I often play it, on Tuesday, Thursday and Sunday. I play with my cousin, Lan, in a park near my home. Lan can play very well, but I can't! I sometimes win, but not often. I like badminton because it's fun and it's good for my health. And I always talk with Lan after the game.",
+        "My hobby is badminton. I often play it, on Tuesday, Thursday and Sunday. I play with my cousin, Laura, in a park near my home. Laura can play very well, but I can't! I sometimes win, but not often. I like badminton because it's fun and it's good for my health. And I always talk with Laura after the game.",
     },
     part3: [
       "What do young people in your town do in their free time?",
@@ -323,7 +323,7 @@ export const A1_07: CourseUnit = {
           { role: "Sentence 3", idea: "When you are free", develop: ["I'm usually free on …"] },
         ],
         model:
-          "Name: Lê Thu Trang\nAge: 13\nSports I can play: badminton, football\nI want to learn: drawing\n\nI can play badminton very well, and I sometimes play football with my friends. I can't draw, but I want to learn. I'm usually free on Sunday.",
+          "Name: Rachel Wilson\nAge: 13\nSports I can play: badminton, football\nI want to learn: drawing\n\nI can play badminton very well, and I sometimes play football with my friends. I can't draw, but I want to learn. I'm usually free on Sunday.",
         trap: "Write can + verb with no to: I can play. Don't write \"I can to play\" or \"I can playing\".",
       },
       {
@@ -339,7 +339,7 @@ export const A1_07: CourseUnit = {
           { role: "Invitation", idea: "Ask your friend to come", develop: ["Can you come with me …?"] },
         ],
         model:
-          "Hi Nam,\n\nI'm a member of the Sunflower Youth Club now! You can play table tennis and football there, and it's free. I often go on Saturday morning. Can you come with me this Saturday? Please say yes!\n\nKhoa",
+          "Hi Nick,\n\nI'm a member of the Sunflower Youth Club now! You can play table tennis and football there, and it's free. I often go on Saturday morning. Can you come with me this Saturday? Please say yes!\n\nAdam",
       },
     ],
   },

@@ -8,7 +8,7 @@ export const B2_03: CourseUnit = {
   title: "Global health",
   theme: "Health",
   topic: "health",
-  ielts: "B2 First Writing: essay and report; B2 First Speaking: long turn and collaborative task; IELTS Reading: matching headings",
+  ielts: "B2 First Writing: essay and report; B2 First Speaking: long turn and collaborative task; B2 First Reading Part 7: multiple matching; B2 First Listening Parts 2 and 4",
   goals: [
     "read an academic-style article and match headings to paragraphs",
     "use the passive in all tenses and structures such as It is said that and is believed to have",
@@ -43,7 +43,7 @@ export const B2_03: CourseUnit = {
     tasks: [
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "The text has seven paragraphs, A to G. Choose the correct heading for each paragraph from the list of headings. There are more headings than paragraphs.",
         headings: [
           "A discovery that was ignored at first",
@@ -67,20 +67,41 @@ export const B2_03: CourseUnit = {
         ],
       },
       {
-        kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
-        instruction:
-          "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+        kind: "match",
+        title: "B2 First Reading Part 7: Multiple matching",
+        instruction: "For questions 1–6, choose from the paragraphs (A–G). The paragraphs may be chosen more than once.",
+        list: "Paragraphs",
+        options: ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D", "Paragraph E", "Paragraph F", "Paragraph G"],
         items: [
-          { q: "In the nineteenth century, many cities took their drinking water straight from rivers.", answer: "TRUE" },
-          { q: "Oral rehydration solution can only be given safely in a hospital.", answer: "FALSE" },
-          { q: "Community health workers are usually paid more than visiting doctors.", answer: "NOT GIVEN" },
-          { q: "Some medicines have become less effective because they have been used too much.", answer: "TRUE" },
+          {
+            q: "In which paragraph does the writer give an example of an idea that was rejected at first?",
+            answer: 1,
+          },
+          {
+            q: "mention a problem that still affects many people today?",
+            answer: 2,
+          },
+          {
+            q: "explain how protecting one person can also protect others?",
+            answer: 3,
+          },
+          {
+            q: "describe a cheap treatment that parents can give at home?",
+            answer: 4,
+          },
+          {
+            q: "explain why local people may be trusted more than visitors?",
+            answer: 5,
+          },
+          {
+            q: "warn about difficulties that may lie ahead?",
+            answer: 6,
+          },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS from the text for each answer.",
         items: [
           "Cholera almost disappeared from many cities once sewage systems were built and water was [[filtered]].",
@@ -204,26 +225,26 @@ export const B2_03: CourseUnit = {
     title: "Healthy Family Day: a talk at the health station",
     context: "You will hear a community health officer talking to local residents at a ward health station in Hà Nội about a free health event.",
     speakers: {
-      "Dr Lan": "female, Vietnamese, community health officer, clear and friendly",
+      "Dr Thornton": "female, Vietnamese, community health officer, clear and friendly",
       Resident: "male, Vietnamese, older resident, polite",
     },
     script: [
-      ["Dr Lan", "Good morning, everyone, and thank you for coming. My name's Dr Lan, and I'm the community health officer here at the ward health station. I'd like to tell you about our Healthy Family Day, which will be held next month. It's completely free, and everyone in the ward is welcome."],
-      ["Dr Lan", "First, the date. The event will take place on Sunday the twelfth of October, from half past seven in the morning until eleven. Please note that it won't be held here at the health station, because we simply don't have enough space. Instead, it'll be in the hall of the primary school across the road."],
-      ["Dr Lan", "So, what will be offered on the day? Every adult will be given a basic check-up. Your blood pressure will be measured, and your weight and height will be recorded. If you're over forty, a simple blood test for sugar levels will also be carried out. You don't need to bring anything for that, but please don't eat breakfast before the test. A glass of water is fine."],
-      ["Dr Lan", "For children, there'll be eye tests, and our nurses will check that their vaccinations are up to date. So please remember to bring your child's vaccination book. We've also invited a dentist from the district hospital, who'll be giving short talks on looking after children's teeth. Those talks will be repeated every hour, starting at eight."],
-      ["Dr Lan", "Now, a lot of people have asked me why we're doing this. Well, it's been shown again and again that many serious illnesses can be prevented if they're found early. High blood pressure, for example, often has no symptoms at all. Last year, at a similar event in a neighbouring ward, nearly one in five of the adults who were tested were told that their blood pressure was too high, and most of them had no idea."],
+      ["Dr Thornton", "Good morning, everyone, and thank you for coming. My name's Dr Thornton, and I'm the community health officer here at the ward health station. I'd like to tell you about our Healthy Family Day, which will be held next month. It's completely free, and everyone in the ward is welcome."],
+      ["Dr Thornton", "First, the date. The event will take place on Sunday the twelfth of October, from half past seven in the morning until eleven. Please note that it won't be held here at the health station, because we simply don't have enough space. Instead, it'll be in the hall of the primary school across the road."],
+      ["Dr Thornton", "So, what will be offered on the day? Every adult will be given a basic check-up. Your blood pressure will be measured, and your weight and height will be recorded. If you're over forty, a simple blood test for sugar levels will also be carried out. You don't need to bring anything for that, but please don't eat breakfast before the test. A glass of water is fine."],
+      ["Dr Thornton", "For children, there'll be eye tests, and our nurses will check that their vaccinations are up to date. So please remember to bring your child's vaccination book. We've also invited a dentist from the district hospital, who'll be giving short talks on looking after children's teeth. Those talks will be repeated every hour, starting at eight."],
+      ["Dr Thornton", "Now, a lot of people have asked me why we're doing this. Well, it's been shown again and again that many serious illnesses can be prevented if they're found early. High blood pressure, for example, often has no symptoms at all. Last year, at a similar event in a neighbouring ward, nearly one in five of the adults who were tested were told that their blood pressure was too high, and most of them had no idea."],
       ["Resident", "Excuse me, doctor. Do we need to book in advance?"],
-      ["Dr Lan", "Good question. You don't have to, but it's strongly recommended, because we can only see about three hundred people. You can book by phone or in person at the reception desk here."],
+      ["Dr Thornton", "Good question. You don't have to, but it's strongly recommended, because we can only see about three hundred people. You can book by phone or in person at the reception desk here."],
       ["Resident", "And what if we can't come on that day?"],
-      ["Dr Lan", "Then don't worry. The station is open for check-ups every Wednesday afternoon, and the tests are exactly the same. The only difference is that there won't be a dentist."],
-      ["Dr Lan", "One last thing. We're looking for volunteers to help on the day, mainly to welcome people and to help older residents fill in their forms. If you're interested, please speak to my colleague Mr Tùng after this meeting. All volunteers will be given lunch and a T-shirt! Thank you."],
+      ["Dr Thornton", "Then don't worry. The station is open for check-ups every Wednesday afternoon, and the tests are exactly the same. The only difference is that there won't be a dentist."],
+      ["Dr Thornton", "One last thing. We're looking for volunteers to help on the day, mainly to welcome people and to help older residents fill in their forms. If you're interested, please speak to my colleague Mr Fraser after this meeting. All volunteers will be given lunch and a T-shirt! Thank you."],
     ],
     tasks: [
       {
         kind: "choice",
-        title: "IELTS Listening: Multiple choice",
-        instruction: "Choose the correct letter, A, B or C.",
+        title: "B2 First Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the best answer (A, B or C).",
         items: [
           { q: "Why will the event not be held at the health station?", options: ["The station is closed on Sundays.", "There is not enough space there.", "The school has offered its hall for free."], answer: 1 },
           { q: "Who will have a blood test for sugar levels?", options: ["everyone who books in advance", "children under twelve", "adults over forty"], answer: 2 },
@@ -233,15 +254,15 @@ export const B2_03: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "B2 First Listening Part 2: Sentence completion",
+        instruction: "For each question, complete the sentence. Write ONE WORD AND/OR A NUMBER, or a short phrase, as you hear it.",
         items: [
-          "Date: Sunday [[12|12th|twelfth]] October",
-          "Place: the hall of the [[primary school]] across the road",
-          "Before the blood test: do not eat [[breakfast]]",
-          "Children: bring the child's [[vaccination book]]",
-          "Dentist's talks: repeated every [[hour]], starting at 8 a.m.",
-          "Maximum number of people: about [[300|three hundred]]",
+          "The health day takes place on Sunday [[12|12th|twelfth]] October.",
+          "It will be held in the hall of the [[primary school]] across the road.",
+          "People having a blood test should not eat [[breakfast]].",
+          "Parents should bring their child's [[vaccination book]].",
+          "The dentist's talk is repeated every [[hour]], starting at 8 a.m.",
+          "The organisers can see about [[300|three hundred]] people on the day.",
         ],
       },
     ],

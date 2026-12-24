@@ -28,14 +28,14 @@ export const A2_12: CourseUnit = {
   },
 
   reading: {
-    title: "Ask Thu: my best friend has new friends",
+    title: "Ask Kate: my best friend has new friends",
     lead: "Every week, readers send their problems to our advice page. This week, a fifteen-year-old reader writes about a friendship.",
     paras: [
-      "Dear Thu, I need your help. My best friend Ngân and I have been friends since primary school. We always enjoyed doing everything together: we walked to school, did our homework and watched films at the weekend. But this year, Ngân joined the school drama club, and now she spends all her free time with her new friends there.",
-      "I feel really lonely. At lunch, they talk about the club, and I feel bored and a bit embarrassed because I don't understand their jokes. Last week, Ngân forgot to invite me to her birthday party at the club. I was so disappointed. I want to tell her, but I'm worried about losing her as a friend. What should I do? (Hà, Hải Phòng)",
-      "Dear Hà, thank you for your letter. First, your feelings are normal. It is very disappointing when a close friend suddenly seems far away. But remember: Ngân didn't stop being your friend. She is just excited about something new.",
+      "Dear Kate, I need your help. My best friend Nina and I have been friends since primary school. We always enjoyed doing everything together: we walked to school, did our homework and watched films at the weekend. But this year, Nina joined the school drama club, and now she spends all her free time with her new friends there.",
+      "I feel really lonely. At lunch, they talk about the club, and I feel bored and a bit embarrassed because I don't understand their jokes. Last week, Nina forgot to invite me to her birthday party at the club. I was so disappointed. I want to tell her, but I'm worried about losing her as a friend. What should I do? (Hannah, Hải Phòng)",
+      "Dear Hannah, thank you for your letter. First, your feelings are normal. It is very disappointing when a close friend suddenly seems far away. But remember: Nina didn't stop being your friend. She is just excited about something new.",
       "I think you should talk to her at a quiet moment. Try to tell her how you feel without getting angry. For example, you could say: \"I miss spending time with you. Can we do something together this weekend?\" Most people are surprised to hear this, and they want to help.",
-      "Also, why not try something new yourself? Many students enjoy joining a club, and it is a great way to make friends. You don't need to stop being friends with Ngân, but it is good to have more than one close friend. Good luck, Hà!",
+      "Also, why not try something new yourself? Many students enjoy joining a club, and it is a great way to make friends. You don't need to stop being friends with Nina, but it is good to have more than one close friend. Good luck, Hannah!",
     ],
     words: 0,
     tasks: [
@@ -44,9 +44,9 @@ export const A2_12: CourseUnit = {
         title: "Check your understanding",
         instruction: "Choose the best answer.",
         items: [
-          { q: "Why is Hà unhappy?", options: ["She has too much homework.", "Her best friend spends time with other people.", "She doesn't like the drama club."], answer: 1 },
-          { q: "What does Thu say about Hà's feelings?", options: ["They are normal.", "They are silly.", "They will never change."], answer: 0 },
-          { q: "What is Thu's advice?", options: ["Wait and say nothing.", "Find a new best friend.", "Talk to Ngân and try something new."], answer: 2 },
+          { q: "Why is Hannah unhappy?", options: ["She has too much homework.", "Her best friend spends time with other people.", "She doesn't like the drama club."], answer: 1 },
+          { q: "What does Kate say about Hannah's feelings?", options: ["They are normal.", "They are silly.", "They will never change."], answer: 0 },
+          { q: "What is Kate's advice?", options: ["Wait and say nothing.", "Find a new best friend.", "Talk to Nina and try something new."], answer: 2 },
         ],
       },
       {
@@ -55,12 +55,12 @@ export const A2_12: CourseUnit = {
         instruction:
           "Do these sentences agree with the problem page? Write TRUE if the sentence agrees with the text, FALSE if the text says the opposite, or NOT GIVEN if the text does not say.",
         items: [
-          { q: "Hà and Ngân have been friends for a long time.", answer: "TRUE" },
-          { q: "Ngân invited Hà to her birthday party.", answer: "FALSE" },
-          { q: "Hà feels bored when Ngân's new friends talk about the club.", answer: "TRUE" },
-          { q: "Ngân is the best actor in the drama club.", answer: "NOT GIVEN" },
-          { q: "Thu thinks Hà should stop being friends with Ngân.", answer: "FALSE" },
-          { q: "Hà's parents think she should talk to Ngân.", answer: "NOT GIVEN" },
+          { q: "Hannah and Nina have been friends for a long time.", answer: "TRUE" },
+          { q: "Nina invited Hannah to her birthday party.", answer: "FALSE" },
+          { q: "Hannah feels bored when Nina's new friends talk about the club.", answer: "TRUE" },
+          { q: "Nina is the best actor in the drama club.", answer: "NOT GIVEN" },
+          { q: "Kate thinks Hannah should stop being friends with Nina.", answer: "FALSE" },
+          { q: "Hannah's parents think she should talk to Nina.", answer: "NOT GIVEN" },
         ],
       },
       {
@@ -68,10 +68,10 @@ export const A2_12: CourseUnit = {
         title: "Find the words",
         instruction: "Complete the sentences. Use NO MORE THAN TWO WORDS from the text.",
         items: [
-          "At the weekend, Hà and Ngân watched [[films]] together.",
-          "This year, Ngân joined the school [[drama club]].",
-          "Thu says Hà should talk to Ngân at a [[quiet moment]].",
-          "Thu thinks it is good to have more than one [[close friend]].",
+          "At the weekend, Hannah and Nina watched [[films]] together.",
+          "This year, Nina joined the school [[drama club]].",
+          "Kate says Hannah should talk to Nina at a [[quiet moment]].",
+          "Kate thinks it is good to have more than one [[close friend]].",
         ],
       },
     ],
@@ -83,8 +83,8 @@ export const A2_12: CourseUnit = {
       ["embarrassed", "adj", "feeling silly because people are looking at you or laughing", "I was embarrassed when I called my teacher \"Mum\"."],
       ["disappointed", "adj", "sad because something was not as good as you hoped", "We were disappointed because the concert was cancelled."],
       ["worried", "adj", "thinking a lot about a problem; not calm", "Mum is worried because my brother is late."],
-      ["close friend", "noun", "a very good friend who you know well", "Lan is my close friend. I tell her everything."],
-      ["invite", "verb", "ask someone to come to a party or an event", "Did you invite Tuấn to the picnic?"],
+      ["close friend", "noun", "a very good friend who you know well", "Laura is my close friend. I tell her everything."],
+      ["invite", "verb", "ask someone to come to a party or an event", "Did you invite Tony to the picnic?"],
       ["joke", "noun", "a short, funny story or something you say to make people laugh", "My uncle always tells the same jokes at Tết."],
       ["make friends", "phrase", "start to be friends with new people", "It's easy to make friends at a sports club."],
       ["get on well (with)", "phrasal verb", "have a friendly relationship with someone", "I get on well with my cousins."],
@@ -98,7 +98,7 @@ export const A2_12: CourseUnit = {
         instruction: "Complete each sentence with a word from the list above. Change the form if you need to.",
         items: [
           "I felt very [[lonely]] in my first week at university, because I didn't know anyone.",
-          "Mai and her sister [[fell]] out yesterday, but today they are friends again.",
+          "Mia and her sister [[fell]] out yesterday, but today they are friends again.",
           "We want to [[invite]] all our classmates to the party.",
           "He told a funny [[joke]], and everybody laughed.",
           "I'm [[worried]] about my exam tomorrow.",
@@ -110,7 +110,7 @@ export const A2_12: CourseUnit = {
 
   grammar: {
     title: "-ed / -ing adjectives; verb + -ing or to + verb",
-    notice: "Find these in the text: I feel bored / It is very disappointing / I was so disappointed / We always enjoyed doing everything together / I want to tell her / Ngân forgot to invite me. Which adjectives describe how a person feels? Which describe the thing that makes the feeling? Which verbs are followed by -ing, and which by to?",
+    notice: "Find these in the text: I feel bored / It is very disappointing / I was so disappointed / We always enjoyed doing everything together / I want to tell her / Nina forgot to invite me. Which adjectives describe how a person feels? Which describe the thing that makes the feeling? Which verbs are followed by -ing, and which by to?",
     rules: [
       ["-ed adjective: how a person feels", "I was so disappointed", "bored, excited, worried, embarrassed, surprised, interested"],
       ["-ing adjective: the thing that makes the feeling", "It is very disappointing when a close friend suddenly seems far away", "a boring lesson, an exciting match, an interesting club"],
@@ -142,7 +142,7 @@ export const A2_12: CourseUnit = {
           { q: "We were ___ to see our old teacher at the party.", options: ["surprised", "surprising"], answer: 0 },
           { q: "I'm ___ about my English test tomorrow.", options: ["worrying", "worried"], answer: 1 },
           { q: "The end of the match was really ___!", options: ["excited", "exciting"], answer: 1 },
-          { q: "Lan felt ___ when she fell over in front of the class.", options: ["embarrassed", "embarrassing"], answer: 0 },
+          { q: "Laura felt ___ when she fell over in front of the class.", options: ["embarrassed", "embarrassing"], answer: 0 },
         ],
       },
       {
@@ -183,28 +183,28 @@ export const A2_12: CourseUnit = {
 
   listening: {
     title: "Friends again?",
-    context: "You will hear two friends after school. Linh tells Jack, a student from Australia, about a problem with her best friend, Thảo.",
+    context: "You will hear two friends after school. Lily tells Jack, a student from Australia, about a problem with her best friend, Sarah.",
     speakers: {
       Jack: "male, Australian, teenage exchange student, kind",
-      Linh: "female, Vietnamese teenager, upset at first, then happier",
+      Lily: "female, Vietnamese teenager, upset at first, then happier",
     },
     script: [
-      ["Jack", "Hi, Linh! You look a bit sad. Are you OK?"],
-      ["Linh", "Not really. I fell out with Thảo yesterday."],
+      ["Jack", "Hi, Lily! You look a bit sad. Are you OK?"],
+      ["Lily", "Not really. I fell out with Sarah yesterday."],
       ["Jack", "Oh no! But you two never fall out. You always get on so well! What happened?"],
-      ["Linh", "Well, she had a piano concert at the music school on Saturday, and I forgot to go. I was at my cousin's house, and I didn't check my phone."],
+      ["Lily", "Well, she had a piano concert at the music school on Saturday, and I forgot to go. I was at my cousin's house, and I didn't check my phone."],
       ["Jack", "Oh dear. Was she angry?"],
-      ["Linh", "Yes, very. She sent me a message that said, \"Thanks for nothing.\" I felt terrible."],
+      ["Lily", "Yes, very. She sent me a message that said, \"Thanks for nothing.\" I felt terrible."],
       ["Jack", "Did you say sorry?"],
-      ["Linh", "I tried to call her, but she didn't answer. And at school today, she didn't talk to me at all. It was so embarrassing, because everyone noticed."],
+      ["Lily", "I tried to call her, but she didn't answer. And at school today, she didn't talk to me at all. It was so embarrassing, because everyone noticed."],
       ["Jack", "Hmm. I think she's disappointed, not just angry. The concert was really important to her."],
-      ["Linh", "I know. I feel really bad about it."],
+      ["Lily", "I know. I feel really bad about it."],
       ["Jack", "Why don't you write her a card? In my family, we always write a card when we say sorry. It's better than a quick message."],
-      ["Linh", "That's a nice idea. I could also offer to listen to her play at home."],
+      ["Lily", "That's a nice idea. I could also offer to listen to her play at home."],
       ["Jack", "Great! And she has another concert soon, doesn't she?"],
-      ["Linh", "Yes, next month, on the fifteenth. I promise to be there. I'll write it in my diary tonight!"],
+      ["Lily", "Yes, next month, on the fifteenth. I promise to be there. I'll write it in my diary tonight!"],
       ["Jack", "There you go. I'm sure she'll forgive you. You've been friends for ten years!"],
-      ["Linh", "Twelve, actually. Thanks, Jack. I feel much better now."],
+      ["Lily", "Twelve, actually. Thanks, Jack. I feel much better now."],
     ],
     tasks: [
       {
@@ -212,9 +212,9 @@ export const A2_12: CourseUnit = {
         title: "Listen for the main ideas",
         instruction: "Listen once. Choose the best answer.",
         items: [
-          { q: "Why did Linh and Thảo fall out?", options: ["Linh broke Thảo's piano.", "Linh didn't go to Thảo's concert.", "Thảo forgot Linh's birthday."], answer: 1 },
-          { q: "How did Linh feel at school today?", options: ["excited", "bored", "embarrassed"], answer: 2 },
-          { q: "What is Jack's idea?", options: ["Write Thảo a card.", "Send Thảo a quick message.", "Wait for Thảo to call."], answer: 0 },
+          { q: "Why did Lily and Sarah fall out?", options: ["Lily broke Sarah's piano.", "Lily didn't go to Sarah's concert.", "Sarah forgot Lily's birthday."], answer: 1 },
+          { q: "How did Lily feel at school today?", options: ["excited", "bored", "embarrassed"], answer: 2 },
+          { q: "What is Jack's idea?", options: ["Write Sarah a card.", "Send Sarah a quick message.", "Wait for Sarah to call."], answer: 0 },
         ],
       },
       {
@@ -222,12 +222,12 @@ export const A2_12: CourseUnit = {
         title: "Sentence completion",
         instruction: "Listen again. Complete the sentences. Write ONE WORD AND/OR A NUMBER for each answer.",
         items: [
-          "Thảo's piano concert was on [[Saturday]].",
-          "Linh was at her [[cousin's]] house and didn't check her phone.",
-          "Thảo's message said: \"Thanks for [[nothing]].\"",
-          "Jack thinks Thảo is [[disappointed]], not just angry.",
-          "Thảo's next concert is next month, on the [[fifteenth|15th]].",
-          "Linh and Thảo have been friends for [[twelve|12]] years.",
+          "Sarah's piano concert was on [[Saturday]].",
+          "Lily was at her [[cousin's]] house and didn't check her phone.",
+          "Sarah's message said: \"Thanks for [[nothing]].\"",
+          "Jack thinks Sarah is [[disappointed]], not just angry.",
+          "Sarah's next concert is next month, on the [[fifteenth|15th]].",
+          "Lily and Sarah have been friends for [[twelve|12]] years.",
         ],
       },
     ],
@@ -279,11 +279,11 @@ export const A2_12: CourseUnit = {
       points: ["who this person is", "how you met", "what you enjoy doing together"],
       explain: "and explain why this person is a good friend.",
     },
-    notes: ["Quân: classmate, friends 5 years", "met: first day, secondary school", "I felt lonely + nervous; he lent me a pen", "enjoy: playing chess, cycling round West Lake", "why: funny, patient, listens when I'm worried"],
+    notes: ["Joe: classmate, friends 5 years", "met: first day, secondary school", "I felt lonely + nervous; he lent me a pen", "enjoy: playing chess, cycling round West Lake", "why: funny, patient, listens when I'm worried"],
     model: {
       band: "around Band 4",
       text:
-        "I want to talk about my friend Quân. He is my classmate, and we have been friends for five years. We met on my first day at secondary school. I didn't know anyone, and I felt very lonely and nervous. Quân sat next to me and he lent me a pen. Then we started talking, and he was really friendly.\n\nNow we enjoy playing chess together, and at the weekend we like cycling around West Lake.\n\nQuân is a good friend because he is funny and patient. When I am worried about something, he always listens to me. I think everybody needs a friend like Quân.",
+        "I want to talk about my friend Joe. He is my classmate, and we have been friends for five years. We met on my first day at secondary school. I didn't know anyone, and I felt very lonely and nervous. Joe sat next to me and he lent me a pen. Then we started talking, and he was really friendly.\n\nNow we enjoy playing chess together, and at the weekend we like cycling around West Lake.\n\nJoe is a good friend because he is funny and patient. When I am worried about something, he always listens to me. I think everybody needs a friend like Joe.",
     },
     part3: [
       "Is it easy to make new friends at a new school? Why or why not?",
@@ -306,7 +306,7 @@ export const A2_12: CourseUnit = {
         label: "Writing 1 · Reply to a problem",
         task: 2,
         prompt:
-          "Read this letter to a problem page: \"I moved to a new school last month. I don't know anyone, and at break time I feel lonely and bored. I want to make friends, but I'm shy. What should I do? Nam, Huế.\" Write a reply to Nam. Say that the feelings are normal, give two pieces of advice, and end in a friendly way.",
+          "Read this letter to a problem page: \"I moved to a new school last month. I don't know anyone, and at break time I feel lonely and bored. I want to make friends, but I'm shy. What should I do? Nick, Huế.\" Write a reply to Nick. Say that the feelings are normal, give two pieces of advice, and end in a friendly way.",
         target: "60–90 words",
         plan: [
           { role: "Opening", idea: "Thank the writer; the feelings are normal", develop: ["Thank you for your letter.", "it's normal to feel …"] },
@@ -315,7 +315,7 @@ export const A2_12: CourseUnit = {
           { role: "Close", idea: "Encourage; sign off", develop: ["Be patient, and good luck!", "Best wishes,"] },
         ],
         model:
-          "Dear Nam,\n\nThank you for your letter. Starting at a new school is not easy, and it's normal to feel lonely at first. Here is my advice. First, try to join a club. If you like sport, music or art, you will meet people who enjoy doing the same things. Second, don't wait for other students to talk to you. Ask a classmate a simple question, for example about homework. Most people are happy to help. Be patient, and good luck!\n\nBest wishes,\nThu",
+          "Dear Nick,\n\nThank you for your letter. Starting at a new school is not easy, and it's normal to feel lonely at first. Here is my advice. First, try to join a club. If you like sport, music or art, you will meet people who enjoy doing the same things. Second, don't wait for other students to talk to you. Ask a classmate a simple question, for example about homework. Most people are happy to help. Be patient, and good luck!\n\nBest wishes,\nKate",
         trap: "After try (when you mean make an effort) use to + verb: \"try to join a club\". After enjoy use -ing: \"enjoy doing\".",
       },
       {
@@ -331,7 +331,7 @@ export const A2_12: CourseUnit = {
           { role: "End", idea: "Use the last words", develop: ["… and that is how we became best friends."] },
         ],
         model:
-          "On my first day at my new school, I was very nervous. At lunch, I dropped my tray, and my rice went everywhere. Everyone laughed, and I felt so embarrassed. Then a girl called Mai came to help me. She picked up my bowl and said, \"Don't worry. I did the same thing last year!\" We started talking, and I was surprised because she loved drawing too. After lunch, she showed me her sketchbook, and that is how we became best friends.",
+          "On my first day at my new school, I was very nervous. At lunch, I dropped my tray, and my rice went everywhere. Everyone laughed, and I felt so embarrassed. Then a girl called Mia came to help me. She picked up my bowl and said, \"Don't worry. I did the same thing last year!\" We started talking, and I was surprised because she loved drawing too. After lunch, she showed me her sketchbook, and that is how we became best friends.",
         trap: "Use -ed adjectives for how people feel: \"I felt so embarrassed\", not \"I felt so embarrassing\".",
       },
     ],
@@ -371,7 +371,7 @@ export const A2_12: CourseUnit = {
         "Do you enjoy [[playing|watching]] football?",
         "We decided [[to]] go to the cinema on Sunday.",
         "She felt [[lonely]] when her best friend moved to Đà Nẵng.",
-        "Tú and Bình [[fell]] out last week, but now they are friends again.",
+        "Toby and Brian [[fell]] out last week, but now they are friends again.",
       ],
     },
   ],

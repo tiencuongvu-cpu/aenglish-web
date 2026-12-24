@@ -85,6 +85,25 @@ export default async function CalibrationPage({ searchParams }: { searchParams: 
             <CalibrationButton />
           </div>
 
+          {rows.some((r) => r.given_overall != null) && (
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              {(["writing", "speaking"] as const).map((kind) => {
+                const done = rows.filter((r) => r.kind === kind && r.given_overall != null);
+                if (!done.length) return null;
+                const gap = (r: Result) => Math.abs(Number(r.given_overall) - Number(r.intended_overall));
+                return (
+                  <div key={kind} className="card p-4">
+                    <p className="text-xs font-bold uppercase text-mute">{kind === "writing" ? "Writing" : "Speaking"}: same band as intended</p>
+                    <p className="font-display text-3xl">
+                      {done.filter((r) => gap(r) === 0).length} of {done.length}
+                    </p>
+                    <p className="text-xs text-mute">{done.filter((r) => gap(r) <= 0.5).length} of {done.length} within half a band</p>
+                  </div>
+                );
+              })}
+            </div>
+          )}
+
           {s && s.marked > 0 && (
             <div className="mt-6 grid gap-4 sm:grid-cols-4">
               <div className="card p-4"><p className="text-xs font-bold uppercase text-mute">Within half a band</p><p className="font-display text-3xl">{s.within05}%</p></div>

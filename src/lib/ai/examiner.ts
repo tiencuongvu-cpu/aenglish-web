@@ -145,28 +145,31 @@ const NOT_CHAT = /whisper|tts|guard|playai|orpheus|compound|distil|embed/i;
  * models and the first-choice models not used yet; if none answers, picks a model from the key's live
  * model list. Returns null with the reasons when nobody answered.
  */
-export async function secondOpinion<T>(all: ExProvider[], first: ExProvider, run: (p: ExProvider) => Promise<T>): Promise<{ value: T | null; errors: string[] }> {
-  const others = all.filter((x) => label(x) !== label(first) && !isResting(x));
+export async function secondOpinion<T>(all: ExProvider[], used: ExProvider | ExProvider[], run: (p: ExProvider) => Promise<T>): Promise<{ value: T | null; errors: string[]; provider?: ExProvider }> {
+  const usedList = Array.isArray(used) ? used : [used];
+  const usedLabels = new Set(usedList.map(label));
+  const first = usedList[0];
+  const others = all.filter((x) => !usedLabels.has(label(x)) && !isResting(x));
   // Prefer a model in another per-minute bucket; the same Groq model would have to wait a minute.
   others.sort((a, b) => Number(!b.second) - Number(!a.second));
   const errors: string[] = [];
   for (const p of others) {
     try {
-      return { value: await run(p), errors };
+      return { value: await run(p), errors, provider: p };
     } catch (e) {
       errors.push((e as Error).message);
     }
   }
   const groq = all.find((x) => x.name === "groq");
   if (groq) {
-    const tried = new Set([label(first), ...others.map(label)]);
+    const tried = new Set([label(first), ...usedLabels, ...others.map(label)]);
     const ids = (await groqModels()).filter((id) => !NOT_CHAT.test(id));
     const picks = SECOND_PREFERENCE.flatMap((rx) => ids.filter((id) => rx.test(id))).filter((id, i, a) => a.indexOf(id) === i);
     for (const id of picks.slice(0, 3)) {
       const p: ExProvider = { ...groq, model: id, second: true };
       if (tried.has(label(p)) || isResting(p)) continue;
       try {
-        return { value: await run(p), errors };
+        return { value: await run(p), errors, provider: p };
       } catch (e) {
         errors.push((e as Error).message);
       }
@@ -177,8 +180,15 @@ export async function secondOpinion<T>(all: ExProvider[], first: ExProvider, run
 }
 
 export type MarkCheck = {
-  /** Each examiner's bands, first one first. */
-  marks: { model: string; bands: Record<string, number>; overall: number }[];
+  /** Each examiner's bands, first one first. `errors`: language errors it listed that are really in the answer (Writing). */
+  marks: { model: string; bands: Record<string, number>; overall: number; errors?: { gra: number; lex: number } }[];
+  /** True when a third examiner decided between two who disagreed (the middle band of three is used). */
+  third?: boolean;
+  /** Writing: the bands before the error-based limits, and the limits that lowered a band. */
+  raw?: { bands: Record<string, number>; overall: number };
+  caps?: Record<string, number>;
+  /** Writing: language errors per 100 words (middle value of the examiners' verified lists). */
+  rates?: { gra: number; lex: number; words: number };
   /** Why a model did not answer (busy, error), so the calibration page can show it. */
   notes?: string[];
   /** Both examiners agreed within half a band overall and one band on every criterion. */
@@ -200,8 +210,8 @@ export type MarkCheck = {
  * against MAE 0.60 and 16/25 when the first examiner's band was kept.
  * `review` flags answers where the examiners are a whole band or more apart, for a teacher to look at.
  */
-export function combine<K extends string>(keys: readonly K[], a: Bands<K>, b: Bands<K> | null, overallOf: (x: Bands<K>) => number): { bands: Bands<K>; overall: number; review: boolean; agreed: boolean } {
-  if (!b) return { bands: a, overall: overallOf(a), review: false, agreed: false };
+export function combine<K extends string>(keys: readonly K[], a: Bands<K>, b: Bands<K> | null, overallOf: (x: Bands<K>) => number): { bands: Bands<K>; overall: number; review: boolean; agreed: boolean; mean: Bands<K> } {
+  if (!b) return { bands: a, overall: overallOf(a), review: false, agreed: false, mean: a };
   const out = {} as Bands<K>;
   const mean = {} as Bands<K>;
   let big = false;
@@ -213,7 +223,39 @@ export function combine<K extends string>(keys: readonly K[], a: Bands<K>, b: Ba
   const oa = overallOf(a);
   const ob = overallOf(b);
   const review = big || Math.abs(oa - ob) >= 1;
-  return { bands: out, overall: overallOf(mean), review, agreed: !review && Math.abs(oa - ob) <= 0.5 };
+  return { bands: out, overall: overallOf(mean), review, agreed: !review && Math.abs(oa - ob) <= 0.5, mean };
+}
+
+/** A student waits for the mark, so the third examiner is asked only if the first two answered within 45 seconds. */
+export const THIRD_TIME_LIMIT = 45_000;
+
+/**
+ * Should a third examiner decide? Yes when the first two are a whole band or more apart overall, or two
+ * bands apart on any criterion (calibration v4: these were the answers with the biggest errors).
+ */
+export function needThird<K extends string>(keys: readonly K[], a: Bands<K>, b: Bands<K> | null, overallOf: (x: Bands<K>) => number) {
+  if (!b) return false;
+  return Math.abs(overallOf(a) - overallOf(b)) >= 1 || keys.some((k) => Math.abs(a[k] - b[k]) >= 2);
+}
+
+/**
+ * Two or three examiners, one result. With two: combine(). With three: the middle band on each criterion,
+ * so one examiner who is far off cannot pull the mark. `review` still flags marks where the examiners were
+ * far apart (1.5 bands overall, or 3 on a criterion) for a teacher to look at.
+ */
+export function combineMarks<K extends string>(keys: readonly K[], marks: Bands<K>[], overallOf: (x: Bands<K>) => number) {
+  if (marks.length < 3) return combine(keys, marks[0], marks[1] ?? null, overallOf);
+  const mid = {} as Bands<K>;
+  let far = false;
+  for (const k of keys) {
+    const v = marks.map((m) => m[k]).sort((x, y) => x - y);
+    mid[k] = v[1];
+    if (v[2] - v[0] >= 3) far = true;
+  }
+  const overalls = marks.map(overallOf);
+  const spread = Math.max(...overalls) - Math.min(...overalls);
+  const review = far || spread >= 1.5;
+  return { bands: mid, overall: overallOf(mid), review, agreed: false, mean: mid };
 }
 
 /** Clamp a model's band to a whole number 0–9. */

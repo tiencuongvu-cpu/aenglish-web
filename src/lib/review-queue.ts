@@ -7,7 +7,7 @@ type Check = { review?: boolean; marks?: { overall: number }[] };
 type Row = { id: string; user_id: string; overall: number | null; created_at: string; mark_check?: Check | null; feedback?: { check?: Check } | null; teacher_feedback_at?: string | null; prompt_id?: string; set_id?: string };
 
 /**
- * AI marks the two examiners disagreed on (feedback.check.review) that no teacher has answered yet, for the
+ * AI marks the AI examiners disagreed on (feedback.check.review) that no teacher has answered yet, for the
  * students this teacher can see (Row Level Security: their classes' students; the admin sees everyone).
  */
 export async function loadReviewQueue(supabase: Db, me: string, limit = 300): Promise<ReviewItem[]> {

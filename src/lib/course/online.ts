@@ -76,11 +76,11 @@ export function levelItems(level: Level): BookItem[] {
 export const findUnit = (code: string) => COURSE_UNITS.find((u) => u.code.toLowerCase() === code.toLowerCase()) ?? null;
 export const findCheck = (code: string) => COURSE_CHECKS.find((c) => c.code.toLowerCase() === code.toLowerCase()) ?? null;
 
-/** The recording of a unit's listening, if it has been made (public/course-audio/b1-03.mp3). Checked at build time. */
+/** The recording of a unit's listening, if it has been made (private/course-audio/b1-03.mp3, played through the /course-audio route). Checked at build time. */
 export function audioSrc(code: string): string | null {
   const file = `${code.toLowerCase()}.mp3`;
   try {
-    return fs.existsSync(path.join(process.cwd(), "public", "course-audio", file)) ? `/course-audio/${file}` : null;
+    return fs.existsSync(path.join(process.cwd(), "private", "course-audio", file)) ? `/course-audio/${file}` : null;
   } catch {
     return null;
   }

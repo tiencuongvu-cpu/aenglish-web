@@ -1,6 +1,6 @@
 /** Lists the IELTS listening recordings that play like the real test (announcer, reading time, checking time),
  *  for scripts/audio/frame_ielts.py: npx jiti scripts/audio/export-ielts-frames.ts course.json book.json
- *  course.json: the 36 Academic IELTS course units (public/course-audio).
+ *  course.json: the 36 Academic IELTS course units (private/course-audio).
  *  book.json: the four complete parts in the Academic Listening book (public/academic-listening). */
 import { writeFileSync } from "node:fs";
 import { COURSE_UNITS } from "../../src/lib/course/units/index";

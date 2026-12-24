@@ -3,6 +3,9 @@
  * (no answers), checking answers and the raw-score-to-band tables.
  */
 import type { Answers, GapAnswer, MarkedQuestion, QGroup, Section, Test } from "./types";
+import { gapAnswerOk, norm } from "./answer-rules";
+
+export { norm };
 
 export const TYPE_LABEL: Record<string, string> = {
   tfng: "True / False / Not Given",
@@ -15,7 +18,7 @@ export const TYPE_LABEL: Record<string, string> = {
   gap: "Completion",
 };
 
-type Key = { n: number; type: string; accept: string[]; shown: string; why: string; quote?: string; para?: string; trap?: string; tip?: string; where: number; set?: string; setAnswers?: string[] };
+type Key = { n: number; type: string; accept: string[]; shown: string; why: string; quote?: string; para?: string; trap?: string; tip?: string; where: number; set?: string; setAnswers?: string[]; limit?: string };
 
 export function numbersOf(g: QGroup): number[] {
   switch (g.kind) {
@@ -55,7 +58,7 @@ export function keyOf(t: Test): Key[] {
         g.ns.forEach((n) => out.push({ n, type: "multi", accept: g.answer, shown: g.answer.join(", "), why: g.why, quote: g.quote, para: g.para, trap: g.trap, tip: g.tip, where, set: g.ns.join("-"), setAnswers: g.answer }));
         break;
       case "gap":
-        for (const [n, a] of Object.entries(g.answers) as [string, GapAnswer][]) out.push({ n: Number(n), type: "gap", accept: a.a, shown: a.a[0], why: a.why, quote: a.quote, para: a.para, trap: a.trap, tip: a.tip, where });
+        for (const [n, a] of Object.entries(g.answers) as [string, GapAnswer][]) out.push({ n: Number(n), type: "gap", accept: a.a, shown: a.a[0], why: a.why, quote: a.quote, para: a.para, trap: a.trap, tip: a.tip, where, limit: g.limit });
         break;
     }
   }
@@ -95,23 +98,6 @@ export function publicTest<T extends Test>(t: T): T {
   return { ...t, parts: t.parts.map((p) => ({ ...p, script: [], sections: p.sections.map(clean) })) } as T;
 }
 
-/** Lower case, no punctuation or extra spaces; "£15" = "15", "1,500" = "1500", "the river" = "river". */
-export function norm(s: string) {
-  return s
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[’‘`]/g, "'")
-    .replace(/(\d),(?=\d{3}\b)/g, "$1")
-    .replace(/[£$€%]/g, "")
-    .replace(/[^a-z0-9.'/ -]/g, " ")
-    .replace(/-/g, " ")
-    .replace(/\.(?!\d)/g, " ")
-    .replace(/\s+/g, " ")
-    .trim()
-    .replace(/^(the|a|an) /, "");
-}
-
 const tfMap: Record<string, string> = { t: "TRUE", true: "TRUE", f: "FALSE", false: "FALSE", ng: "NOT GIVEN", "not given": "NOT GIVEN", y: "YES", yes: "YES", n: "NO", no: "NO" };
 
 export function markTest(t: Test, answers: Answers): { score: number; total: number; band: number; questions: MarkedQuestion[]; byType: Record<string, { right: number; total: number }> } {
@@ -120,8 +106,8 @@ export function markTest(t: Test, answers: Answers): { score: number; total: num
   const questions: MarkedQuestion[] = key.map((k) => {
     const raw = String(answers[k.n] ?? "").trim();
     let correct = false;
-    if (k.type === "tfng" || k.type === "ynng") correct = (tfMap[raw.toLowerCase()] ?? raw.toUpperCase()) === k.accept[0];
-    else if (k.type === "gap") correct = !!raw && k.accept.some((a) => norm(a) === norm(raw));
+    if (k.type === "tfng" || k.type === "ynng") correct = (tfMap[raw.toLowerCase().replace(/\s+/g, " ")] ?? raw.toUpperCase()) === k.accept[0];
+    else if (k.type === "gap") correct = gapAnswerOk(raw, k.accept, k.limit);
     else if (k.type === "multi") {
       // Each correct letter scores once, whatever box it is in.
       const letter = raw.toUpperCase();

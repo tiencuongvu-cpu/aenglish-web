@@ -69,6 +69,11 @@ export const MOCK_TESTS: MockTest[] = [
   { id: "mock-58", title: "Mock Test 58", listening: "listening-59", reading: "reading-60", writing1: "t1-map-07", writing2: "t2-advantages-12", speaking: "mock-p1-hats--p2-saved-for" },
   { id: "mock-59", title: "Mock Test 59", listening: "listening-60", reading: "reading-61", writing1: "t1-mixed-07", writing2: "t2-problem-12", speaking: "mock-p1-rivers-lakes--p2-public-facility" },
   { id: "mock-60", title: "Mock Test 60", listening: "listening-61", reading: "reading-62", writing1: "t1-line-11", writing2: "t2-twopart-10", speaking: "mock-p1-robots--p2-creative-person" },
+  { id: "mock-61", title: "Mock Test 61", listening: "listening-62", reading: "reading-63", writing1: "t1-process-08", writing2: "t2-opinion-15", speaking: "mock-p1-flowers--p2-apology" },
+  { id: "mock-62", title: "Mock Test 62", listening: "listening-63", reading: "reading-64", writing1: "t1-map-08", writing2: "t2-discussion-13", speaking: "mock-p1-jewellery--p2-house-visited" },
+  { id: "mock-63", title: "Mock Test 63", listening: "listening-64", reading: "reading-65", writing1: "t1-pie-11", writing2: "t2-advantages-13", speaking: "mock-p1-dancing--p2-funny-event" },
+  { id: "mock-64", title: "Mock Test 64", listening: "listening-65", reading: "reading-66", writing1: "t1-table-09", writing2: "t2-problem-13", speaking: "mock-p1-maths--p2-good-at-job" },
+  { id: "mock-65", title: "Mock Test 65", listening: "listening-66", reading: "reading-67", writing1: "t1-mixed-08", writing2: "t2-twopart-11", speaking: "mock-p1-emails--p2-wild-animal" },
 ];
 
 export const getMock = (id: string) => MOCK_TESTS.find((m) => m.id === id);

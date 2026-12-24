@@ -6,6 +6,7 @@ import AiTextHelper from "@/components/ai/AiTextHelper";
 import PromoAiBox from "@/components/admin/PromoAiBox";
 import PromoBanner, { type PromoStats } from "@/components/PromoBanner";
 import type { Promo } from "@/lib/content/settings";
+import { PRICE_TOKEN_HELP, fillLines, fillTokens, usesOffer, type PriceTokens } from "@/lib/course/price-tokens";
 import { stateLabel, useFormAction } from "@/lib/use-action";
 import { TITLE_MAX, toItem, youtubeId } from "@/lib/tv/videos";
 import type { TvVideoItem } from "@/lib/content/settings";
@@ -132,11 +133,11 @@ const SECTIONS: Record<string, Section> = {
   promo: {
     fields: [
       { k: "enabled", label: "Show the banner on the home page", type: "checkbox", help: "Untick and save to hide it. The words stay here for next time." },
-      { k: "until", label: "Last day to show it (optional)", type: "date", help: "The banner hides by itself after this day (Vietnam time), e.g. when an offer ends. Leave empty to keep it up." },
+      { k: "until", label: "Last day to show it (optional)", type: "date", help: "The banner hides by itself after this day (Vietnam time). Usually leave it empty: a banner that uses the offer codes ({pct}, {ends}, {coreNow}…) already hides by itself when the offer in Prices and offers ends or is switched off." },
       { k: "badge", label: "Small label above the headline", type: "text", ai: true },
       { k: "title", label: "Headline", type: "text", ai: true, help: "Short and exciting, under 60 characters." },
       { k: "highlight", label: "Words to highlight in the headline", type: "text", ai: false, help: "Copy 1–4 words from the headline exactly. Leave empty for none." },
-      { k: "text", label: "Text under the headline", type: "textarea", help: "One or two sentences." },
+      { k: "text", label: "Text under the headline", type: "textarea", help: "One or two sentences. Write prices and offer words as codes, e.g. “now {coreNow} (was {core})”, so they change by themselves when you change Prices and offers. The codes are listed above the preview." },
       { k: "points", label: "Ticked points (one per line, up to 4)", type: "lines" },
       { k: "ctaLabel", label: "Main button text", type: "text", ai: true },
       { k: "ctaHref", label: "Main button goes to", type: "text", help: "A page of the site, e.g. /tests, /books, /level-test, /join." },
@@ -308,7 +309,7 @@ function tidy(v: unknown): unknown {
   return v;
 }
 
-export default function SettingsForm({ sectionKey, initial, isDefault, promoStats }: { sectionKey: string; initial: unknown; isDefault: boolean; promoStats?: PromoStats }) {
+export default function SettingsForm({ sectionKey, initial, isDefault, promoStats, promoPrices }: { sectionKey: string; initial: unknown; isDefault: boolean; promoStats?: PromoStats; promoPrices?: PriceTokens }) {
   const section = SECTIONS[sectionKey];
   const [value, setValue] = useState<unknown>(initial);
   const [open, setOpen] = useState<number | null>(null);
@@ -389,10 +390,33 @@ export default function SettingsForm({ sectionKey, initial, isDefault, promoStat
       )}
       {sectionKey === "promo" && (
         <div>
-          <p className="label">Preview {(value as V).enabled ? "" : "(hidden on the website now)"}</p>
-          <div className={(value as V).enabled ? "" : "opacity-60"}>
-            <PromoBanner promo={value as Promo} stats={promoStats} preview />
-          </div>
+          {promoPrices && (
+            <div className="mb-3 rounded-2xl border border-line bg-paper p-3 text-sm">
+              <p className="font-bold">Price codes: they fill themselves in from Admin › Prices and offers</p>
+              <ul className="mt-1 grid gap-x-4 gap-y-0.5 sm:grid-cols-2">
+                {PRICE_TOKEN_HELP.map(([code, what]) => (
+                  <li key={code}>
+                    <code className="font-bold">{code}</code> {what}: <b>{fillTokens(code, promoPrices)}</b>
+                  </li>
+                ))}
+              </ul>
+              {!promoPrices.offerOpen && <p className="mt-2 font-semibold text-rose-600">No offer is running now, so a banner that uses the offer codes is hidden on the website.</p>}
+            </div>
+          )}
+          {(() => {
+            const p = value as Promo;
+            const t = promoPrices;
+            const shown = t ? { ...p, badge: fillTokens(p.badge, t), title: fillTokens(p.title, t), highlight: fillTokens(p.highlight, t), text: fillTokens(p.text, t), points: fillLines(p.points, t) } : p;
+            const off = !p.enabled || (t && !t.offerOpen && usesOffer([p.badge, p.title, p.highlight, p.text, ...(p.points ?? [])].join(" ")));
+            return (
+              <>
+                <p className="label">Preview {off ? "(hidden on the website now)" : ""}</p>
+                <div className={off ? "opacity-60" : ""}>
+                  <PromoBanner promo={shown} stats={promoStats} preview />
+                </div>
+              </>
+            );
+          })()}
           <p className="mt-1 text-xs text-mute">The example score card shows on computers and tablets; phones show the words and buttons only.</p>
         </div>
       )}

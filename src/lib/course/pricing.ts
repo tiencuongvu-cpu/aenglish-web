@@ -5,6 +5,7 @@
  * Every page that shows a price reads getPricing() and the helpers here, so one save changes the whole site.
  */
 import { COURSES, OFFER, PRICE, type Course, type Series } from "./catalogue";
+import { fillTokens, type PriceTokens } from "./price-tokens";
 
 export type Pricing = {
   /** List price of one course in each series, in VND. */
@@ -92,6 +93,31 @@ export const offerPrice = (price: number, p: Pricing) => Math.round((price * (10
 export const offerLabel = (p: Pricing) =>
   new Date(`${p.offer.ends}T12:00:00+07:00`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Ho_Chi_Minh" });
 
+/** The values for the price codes in price-tokens.ts ({coreNow} and the rest), worked out from the saved prices. */
+export function priceTokens(p: Pricing, now = new Date()): PriceTokens {
+  const vnd = (n: number) => `${n.toLocaleString("en-US")}đ`;
+  const open = offerOpen(p, now);
+  const g10 = COURSES.find((c) => c.series === "exam10");
+  const g10Price = g10 ? listPrice(g10, p) : p.core;
+  const now$ = (n: number) => vnd(open ? offerPrice(n, p) : n);
+  return {
+    offerOpen: open,
+    pointsMax: p.pointsMax,
+    values: {
+      core: vnd(p.core),
+      coreNow: now$(p.core),
+      ielts: vnd(p.ielts),
+      ieltsNow: now$(p.ielts),
+      grade10: vnd(g10Price),
+      grade10Now: now$(g10Price),
+      pct: String(p.offer.pct),
+      ends: offerLabel(p),
+      name: p.offer.name,
+      pointsMax: String(p.pointsMax),
+    },
+  };
+}
+
 /**
  * Price words in editable site text (FAQ and the like), so the text follows Admin > Prices and offers:
  * {core} {ielts} = list prices; {offer} = " Register by … for …% off." while the offer runs, else "";
@@ -102,11 +128,14 @@ export function fillPrices(text: string, p: Pricing, now = new Date()) {
   const open = offerOpen(p, now);
   const offer = open ? ` Register by ${offerLabel(p)} for ${p.offer.pct}% off.` : "";
   const points = p.pointsMax > 0 ? ` Active learners can take up to ${p.pointsMax}% ${open ? "more " : ""}off with Aenglish points.` : "";
-  return text
-    .replaceAll("{core}", vnd(p.core))
-    .replaceAll("{ielts}", vnd(p.ielts))
-    .replaceAll("{offer}", offer)
-    .replaceAll("{points}", points);
+  return fillTokens(
+    text
+      .replaceAll("{core}", vnd(p.core))
+      .replaceAll("{ielts}", vnd(p.ielts))
+      .replaceAll("{offer}", offer)
+      .replaceAll("{points}", points),
+    priceTokens(p, now),
+  );
 }
 
 /** The prices as plain sentences, for the AI that writes the banner (it may use only these numbers). */

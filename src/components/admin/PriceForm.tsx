@@ -35,7 +35,7 @@ function MoneyInput({ id, value, onChange, placeholder }: { id: string; value: n
  * courses, the early-registration offer and the points limit. The table on the right shows
  * what every course will cost before anything is saved.
  */
-export default function PriceForm({ initial, courses, bannerText, capReady }: { initial: Pricing; courses: CourseRow[]; bannerText: string; capReady: boolean }) {
+export default function PriceForm({ initial, courses, bannerText, tvNote = "", capReady }: { initial: Pricing; courses: CourseRow[]; bannerText: string; tvNote?: string; capReady: boolean }) {
   const [p, setP] = useState<Pricing>(initial);
   const [state, action, pending, done] = useFormAction(savePricing, undefined);
   const [bannerMsg, setBannerMsg] = useState<{ ok?: string; error?: string }>({});
@@ -167,9 +167,10 @@ export default function PriceForm({ initial, courses, bannerText, capReady }: { 
       <section className="card space-y-3" aria-labelledby="price-banner">
         <h2 id="price-banner" className="font-display text-xl font-extrabold">Tell everyone</h2>
         <p className="text-sm text-mute">
-          Course pages, the register form, the points page and the questions on the home page follow your prices by themselves. The big banner at the top of the home page is written text, so after you save new prices, let the AI write it again.
+          Course pages, the register form, the points page, the questions on the home page and the big banner at the top of the home page all follow your prices by themselves: the banner uses price codes such as {"{coreNow}"} (see Admin › Site text › Top page advertisement). When the offer ends or you switch it off, an offer banner hides by itself. Use the AI below only when you want new wording, for example for a different kind of offer.
         </p>
-        <p className="rounded-xl bg-paper p-3 text-sm"><b>The banner now says:</b> {bannerText || "(no banner)"}</p>
+        <p className="rounded-xl bg-paper p-3 text-sm"><b>The banner now says:</b> {bannerText || "(no banner showing now)"}</p>
+        {tvNote && <p className="rounded-xl bg-butter-100 p-3 text-sm">{tvNote}</p>}
         <PromoAiBox
           current={bannerText}
           initialBrief={brief}

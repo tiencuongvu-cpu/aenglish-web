@@ -6,7 +6,7 @@ import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { COURSES, SERIES_NAME, introHref, vnd } from "@/lib/course/catalogue";
-import { offerLabel, offerOpen, offerPrice } from "@/lib/course/pricing";
+import { listPrice, offerLabel, offerOpen, offerPrice } from "@/lib/course/pricing";
 import { getPricing } from "@/lib/course/pricing-server";
 import { CONTACT } from "@/lib/content/site";
 
@@ -39,6 +39,8 @@ export default async function AboutPage() {
   // The hello letter is a normal blog post; show the button only while it is live, so it never leads to a missing page.
   const hasHello = (await publishedPosts()).some((p) => p.slug === HELLO_SLUG);
   const pricing = await getPricing();
+  const g10Course = COURSES.find((c) => c.series === "exam10");
+  const g10 = g10Course ? listPrice(g10Course, pricing) : pricing.core;
   return (
     <>
       <SiteHeader />
@@ -113,11 +115,11 @@ export default async function AboutPage() {
                 <p className="chip bg-butter-100">Courses</p>
                 <h3 className="mt-3 font-display text-2xl font-bold">A full programme with a teacher</h3>
                 <p className="mt-3 text-ink-2">
-                  {SERIES_NAME.core}: {vnd(pricing.core)} a course. {SERIES_NAME.ielts}: {vnd(pricing.ielts)} a course. Live classes, a day-by-day plan, homework on the site, tests and a certificate when you finish.
+                  {SERIES_NAME.core}: {vnd(pricing.core)} a course. Grade 10 Entrance English: {vnd(g10)}. {SERIES_NAME.ielts}: {vnd(pricing.ielts)} a course. Live classes, a day-by-day plan, homework on the site, tests and a certificate when you finish.
                 </p>
                 {offerOpen(pricing) && (
                   <p className="mt-3 rounded-2xl bg-tang-100 p-3 text-sm font-semibold" data-about-offer>
-                    {pricing.offer.name}: register by {offerLabel(pricing)} for {pricing.offer.pct}% off ({vnd(offerPrice(pricing.core, pricing))} and {vnd(offerPrice(pricing.ielts, pricing))}){pricing.pointsMax > 0 && <>, plus up to {pricing.pointsMax}% more with your Aenglish points</>}.
+                    {pricing.offer.name}: register by {offerLabel(pricing)} for {pricing.offer.pct}% off ({vnd(offerPrice(pricing.core, pricing))}, {vnd(offerPrice(g10, pricing))} and {vnd(offerPrice(pricing.ielts, pricing))}){pricing.pointsMax > 0 && <>, plus up to {pricing.pointsMax}% more with your Aenglish points</>}.
                   </p>
                 )}
                 <div className="mt-5 flex flex-wrap gap-2">

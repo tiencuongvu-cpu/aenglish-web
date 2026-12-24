@@ -1,6 +1,7 @@
 "use server";
 import { getPricing } from "@/lib/course/pricing-server";
-import { priceFacts } from "@/lib/course/pricing";
+import { priceFacts, priceTokens } from "@/lib/course/pricing";
+import { toTokens } from "@/lib/course/price-tokens";
 
 /**
  * The one server action behind every "✨ Write with AI" button (AiWriter, AiTextHelper).
@@ -173,14 +174,22 @@ export async function aiPromo(brief: string, current: string): Promise<PromoResp
   const b = s(brief, 600).trim();
   if (b.length < 8) return { ok: false, error: "Write one sentence about what the banner should promote first." };
   const c = testCounts();
+  const pricing = await getPricing();
   const facts = [
     `Members (joining is free) can take full Academic IELTS practice tests online: ${c.reading} Reading tests, ${c.listening} Listening tests and many full mock tests (more are added over time, so never give a number for the mock tests).`,
     "Each Reading and Listening test has 40 questions and real exam timing; the band score appears the moment you finish; every answer is explained with the exact words from the passage or recording; results are saved on a progress dashboard.",
     "Members also get the Academic IELTS books (Writing, Speaking, Vocabulary, Grammar, Listening, Reading) and two new News Lessons (English through today's news) every week, from A1 to C2.",
-    priceFacts(await getPricing()),
+    priceFacts(pricing),
   ].join(" ");
   try {
-    return { ok: true, ...(await draftPromo({ brief: b, current: s(current, 900), facts })) };
+    const r = await draftPromo({ brief: b, current: s(current, 900), facts });
+    // Prices and offer words go back in as codes, so the banner keeps following Prices and offers after it is saved.
+    const t = priceTokens(pricing);
+    if (r.draft) {
+      const d = r.draft;
+      r.draft = { ...d, badge: toTokens(d.badge, t), title: toTokens(d.title, t), highlight: toTokens(d.highlight, t), text: toTokens(d.text, t), points: d.points.map((x) => toTokens(x, t)) };
+    }
+    return { ok: true, ...r };
   } catch (e) {
     console.error("aiPromo:", (e as Error).message);
     return { ok: false, error: "Something went wrong. Please try again." };

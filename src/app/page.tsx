@@ -5,7 +5,7 @@ import BookPromo from "@/components/BookPromo";
 import PromoBanner from "@/components/PromoBanner";
 import HomeTV from "@/components/tv/HomeTV";
 import { parseVideos } from "@/lib/tv/videos";
-import { fillPrices, listPrice, offerEndsAt, offerLabel, offerOpen, offerPrice, type Pricing } from "@/lib/course/pricing";
+import { fillPrices, listPrice, offerEndsAt, offerLabel, offerOpen, offerPrice, priceTokens, type Pricing } from "@/lib/course/pricing";
 import { COURSES, courseColor, introHref, vnd } from "@/lib/course/catalogue";
 
 const IELTS_COURSES = COURSES.filter((c) => c.series === "ielts");
@@ -24,7 +24,8 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { SayButton } from "@/components/Speak";
 import PigBoard from "@/components/pig/PigBoard";
-import { getSettings, promoLive } from "@/lib/content/settings";
+import { introOfferMatches } from "@/lib/tv/intro-offer";
+import { getSettings, promoView } from "@/lib/content/settings";
 import { levelColor } from "@/lib/format";
 import { parseLesson } from "@/lib/lesson";
 import { HELLO_SLUG, postDate, readingMinutes, type Post } from "@/lib/posts";
@@ -74,6 +75,10 @@ function Highlight({ text, word }: { text: string; word: string }) {
 
 export default async function Home() {
   const [{ posts, helloHref }, settings] = await Promise.all([loadPosts(), getSettings()]);
+  // Banner words follow Admin > Prices and offers (price codes filled in; hides when its offer ends).
+  const banner = promoView(settings.promo, priceTokens(settings.pricing));
+  // The TV's spoken offer ending plays only while the prices still match the recording.
+  const tvOffer = offerOpen(settings.pricing) && introOfferMatches(settings.pricing);
   const { home, faq: FAQ, levels: LEVEL_INFO, loop: WEEKLY_LOOP, word: WORD_OF_THE_WEEK, game } = settings;
   const news = posts.filter((p) => p.kind === "news");
   const tips = posts.filter((p) => p.kind === "blog" && p.slug !== HELLO_SLUG).slice(0, 3);
@@ -90,9 +95,9 @@ export default async function Home() {
   return (
     <>
       <SiteHeader />
-      {settings.tv.enabled && <HomeTV videos={parseVideos(settings.tv.videos)} offerEnds={offerOpen(settings.pricing) ? offerEndsAt(settings.pricing) : "2000-01-01T00:00:00Z"} autoplay={settings.tv.autoplay} />}
-      {promoLive(settings.promo) && (
-        <PromoBanner promo={settings.promo} stats={testCounts()} />
+      {settings.tv.enabled && <HomeTV videos={parseVideos(settings.tv.videos)} offerEnds={tvOffer ? offerEndsAt(settings.pricing) : "2000-01-01T00:00:00Z"} autoplay={settings.tv.autoplay} />}
+      {banner.live && (
+        <PromoBanner promo={banner.promo} stats={testCounts()} />
       )}
       <Ticker
         items={[

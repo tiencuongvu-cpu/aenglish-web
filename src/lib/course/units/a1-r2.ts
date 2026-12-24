@@ -126,17 +126,17 @@ export const A1_R2: CourseCheck = {
   ],
 
   speaking: [
-    "What sports can you play? What can't you do?",
-    "What do you usually do at the weekend?",
-    "Is there a market near your home? How do you get there?",
-    "Tell me about last weekend. Where were you? Who was with you?",
-    "What are you going to do at Christmas this year?",
+    "Part 1 (interview): What sports can you play? What can't you do?",
+    "Part 1 (interview): What do you usually do at the weekend?",
+    "Part 1 (interview): Tell me about last weekend. Where were you? Who was with you?",
+    "Part 2 (discussion, the five pictures are described in words): Here are some places in a town: a market, a park, a cinema, a sports centre and a café. Do you like going to these places? Say why or why not. Which place is the best for a rainy day?",
+    "Part 2 (the examiner's questions): What are you going to do at Christmas this year?",
   ],
 
   writing: {
     prompt:
-      "Write a message to a friend. Invite your friend to a party. Say when and where it is, what you are going to do, and how to get to your house.",
-    target: "30–50 words",
+      "A2 Key style Part 6 (message). Write a message to a friend. Invite your friend to a party. Say when and where it is, what you are going to do, and how to get to your house. Write 25 words or more.",
+    target: "25 words or more (the model has about 50 words)",
     model:
       "Hi Mia,\nI'm going to have a birthday party on Saturday the 14th of May at 4 p.m. We're going to eat cake and play games. Take bus 32 and get off at the park. My house is next to the bank. Would you like to come?\nHannah",
   },

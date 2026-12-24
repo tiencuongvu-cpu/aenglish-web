@@ -92,7 +92,7 @@ export const A2_R1: CourseCheck = {
         { q: "My brother ___ from university last year, and now he has a job.", options: ["was born", "retired", "graduated"], answer: 2 },
         { q: "My uncle doesn't work now. He ___ last year at the age of sixty.", options: ["retired", "graduated", "moved"], answer: 0 },
         { q: "Can I have a ___ of bread with my soup?", options: ["bottle", "slice", "can"], answer: 1 },
-        { q: "There are lots of rice fields and farms in the ___.", options: ["city centre", "traffic", "countryside"], answer: 2 },
+        { q: "There are lots of fields and farms in the ___.", options: ["city centre", "traffic", "countryside"], answer: 2 },
         { q: "The air in the city is very ___ because there are too many cars.", options: ["polluted", "peaceful", "fresh"], answer: 0 },
         { q: "Our flight was ___ for two hours because of the storm.", options: ["missed", "delayed", "crowded"], answer: 1 },
         { q: "I ___ the bus, so I had to walk to school.", options: ["missed", "lost", "broke"], answer: 0 },
@@ -115,17 +115,17 @@ export const A2_R1: CourseCheck = {
   ],
 
   speaking: [
-    "How would you describe your best friend? Give one reason.",
-    "Where were you born, and where do you live now?",
-    "Do you prefer the city or the countryside? Why?",
-    "What jobs do people in your family do? Do they like them?",
-    "Talk for one minute about a journey you remember: where you went, how you travelled and what happened on the way.",
+    "Part 1 (interview): How would you describe your best friend? Give one reason.",
+    "Part 1 (interview): Where were you born, and where do you live now?",
+    "Part 1 (interview): What jobs do people in your family do? Do they like them?",
+    "Part 2 (discussion, the five pictures are described in words): Here are some ways to travel: by plane, by train, by bus, by bike and by boat. Do you like travelling in these ways? Say why or why not. Which way is the best for a long journey?",
+    "Part 2 (the examiner's questions): Do you prefer the city or the countryside? Why?",
   ],
 
   writing: {
     prompt:
-      "Write a short story that begins: \"Last summer, I was travelling to the beach with my family when…\" Say what happened, how you felt and how the story ended.",
-    target: "60–80 words",
+      "A2 Key Part 7 style (story). Write a short story that begins: \"Last summer, I was travelling to the beach with my family when…\" Say what happened, how you felt and how the story ended. Write 35 words or more.",
+    target: "35 words or more (A2 Key Part 7: the model has about 75 words)",
     model:
       "Last summer, I was travelling to Margate beach with my family when our bus broke down. It was very hot, and we were all tired and hungry. While we were waiting by the road, a farmer came out of his house. He was very kind and gave us some water and mangoes. Two hours later, another bus arrived. We got to the beach late, but it was a great day!",
   },

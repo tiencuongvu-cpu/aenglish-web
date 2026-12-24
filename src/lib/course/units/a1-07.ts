@@ -8,7 +8,7 @@ export const A1_07: CourseUnit = {
   title: "Free time",
   theme: "Hobbies",
   topic: "culture",
-  ielts: "Foundation for IELTS Speaking Part 1: hobbies and free time, saying how often and why",
+  ielts: "Foundation for A2 Key: Reading Part 3 and Listening Parts 2–3 at A1 level; Speaking: an interview and a short discussion; Writing: a short message",
   goals: [
     "read a club notice and find information",
     "use can and can't to talk about ability",
@@ -41,13 +41,14 @@ export const A1_07: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key style: Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "When is the club open?", options: ["every day", "on Saturday and Sunday", "only on Sunday"], answer: 1 },
           { q: "Who gives swimming lessons?", options: ["Mr Owen", "Hannah", "Leo"], answer: 0 },
           { q: "What can't Hannah do?", options: ["play the piano", "swim", "draw"], answer: 2 },
           { q: "How can you join the club?", options: ["Phone Mr Greg.", "Ask at the club office.", "Write an email."], answer: 1 },
+          { q: "What can Leo do very well?", options: ["play the piano", "swim", "draw"], answer: 1 },
         ],
       },
       {
@@ -211,21 +212,22 @@ export const A1_07: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key style: Listening Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Who does Danny play table tennis with?", options: ["his sister", "his brother", "his friends"], answer: 1 },
           { q: "Why does Danny want swimming lessons?", options: ["He swims very well.", "His brother can't swim.", "He can't swim, and he wants to learn."], answer: 2 },
           { q: "When is the guitar class?", options: ["on Saturday afternoon", "on Sunday morning", "after school every day"], answer: 0 },
+          { q: "Who plays the guitar in Danny's family?", options: ["his brother", "his sister", "his dad"], answer: 1 },
+          { q: "What does Ms Pearson give Danny at the end?", options: ["a club card", "a guitar", "a timetable"], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Complete the club form",
-        instruction: "Listen again. Complete the form. Write ONE OR TWO WORDS AND/OR A NUMBER for each answer.",
+        title: "A2 Key style: Listening Part 2 (gap fill)",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Age: [[fourteen|14]]",
-          "Good at: [[table tennis]]",
           "Plays football: [[sometimes]], after school",
           "Swimming lessons: on Sunday [[morning]]",
           "Wants to learn: the [[guitar]]",
@@ -270,41 +272,28 @@ export const A1_07: CourseUnit = {
   },
 
   speaking: {
-    part1: [
-      "What do you do in your free time?",
-      "Can you play a musical instrument?",
-      "What sports can you play?",
-      "How often do you see your friends at the weekend?",
-    ],
-    card: {
-      cue: "Describe a hobby you have.",
-      points: ["what it is", "how often you do it", "who you do it with"],
-      explain: "and say why you like it.",
+    exam: "A2 Key",
+    practice: "Practice in the format of the Cambridge A2 Key Speaking test, at A1 level",
+    part1: ["What's your name?", "What do you do in your free time?", "Can you play a musical instrument?", "What sports can you play?"],
+    pictures: ["A: playing football", "B: swimming", "C: a guitar lesson", "D: drawing", "E: playing table tennis"],
+    collab: {
+      task: "Here are some things to do at a youth club.",
+      question: "Do you like these activities? Say why or why not.",
+      prompts: ["football", "swimming", "guitar lessons", "drawing", "table tennis"],
+      decide: "Which activity is the best for you?",
     },
-    notes: [
-      "badminton",
-      "often: Tuesday, Thursday, Sunday",
-      "with cousin Laura, park near home",
-      "Laura very good; me: sometimes win",
-      "like: fun, healthy, talk after the game",
-    ],
     model: {
-      band: "A1 model",
-      text:
-        "My hobby is badminton. I often play it, on Tuesday, Thursday and Sunday. I play with my cousin, Laura, in a park near my home. Laura can play very well, but I can't! I sometimes win, but not often. I like badminton because it's fun and it's good for my health. And I always talk with Laura after the game.",
+      band: "A1: a strong answer",
+      text: "A: Do you like playing football?\nB: Yes, I do. I often play with my friends. What about you?\nA: I can play football, but I don't like it. I like swimming.\nB: I can't swim! I want to learn.\nA: Guitar lessons are fun. My sister can play the guitar.\nB: Really? I can't draw, so drawing isn't for me.\nA: Table tennis is good too. I think swimming is the best for me.\nB: For me, it's football!",
     },
-    part3: [
-      "What do young people in your town do in their free time?",
-      "Can your parents play a sport?",
-      "Is it good to have a hobby? Why?",
-    ],
+    part4: ["Is it good for students to join a club? Why?", "What sports are popular in your country?"],
     phrases: [
-      "My hobby is …",
-      "I often / sometimes …",
+      "Do you like playing …?",
+      "I often … with my friends.",
       "I can …, but I can't …",
-      "I play with …",
-      "I like it because …",
-      "I always … after …",
+      "I want to learn.",
+      "… isn't for me.",
+      "For me, it's …",
     ],
   },
 
@@ -327,11 +316,12 @@ export const A1_07: CourseUnit = {
         trap: "Write can + verb with no to: I can play. Don't write \"I can to play\" or \"I can playing\".",
       },
       {
-        label: "Writing 2 · A message to a friend",
+        label: "Writing 2 · A2 Key style Part 6 (message)",
         task: 2,
         prompt:
-          "Write a message to a friend about the Sunflower Youth Club. Say what you can do there and how often you go. Ask your friend to come with you.",
-        target: "30–45 words",
+          "Write a message to a friend about the Sunflower Youth Club.\n\nIn your message:\n• say what you can do there\n• say how often you go\n• ask your friend to come with you",
+        notes: ["what you can do", "how often", "ask"],
+        target: "Write 25 words or more.",
         plan: [
           { role: "Greeting", idea: "Say hello", develop: ["Hi …,"] },
           { role: "The club", idea: "What you can do there", develop: ["You can … there, and it's free."] },

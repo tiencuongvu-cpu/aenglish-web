@@ -8,14 +8,14 @@ export const B1_05: CourseUnit = {
   title: "Work and careers",
   theme: "Work",
   topic: "work",
-  ielts: "Writing Task 1: describing a bar chart",
+  ielts: "B1 Preliminary Reading Part 3 and Listening Parts 3–4; Speaking: interview and a photograph; Writing: a Part 1 email and a Part 2 article",
   goals: [
     "read an article about young people's career plans and find specific information",
     "talk about the future with will, going to and the present continuous",
     "understand a talk at a careers fair and complete notes",
     "say the short form of will ('ll) and won't clearly",
-    "talk about a job you would like to do for one to two minutes",
-    "write an email comparing two jobs and a short report on a bar chart",
+    "describe a photograph of people at work and discuss jobs with a partner (B1 Preliminary Speaking Parts 2–3)",
+    "write a B1 Preliminary email comparing two jobs and an article about your dream job",
   ],
 
   warmup: {
@@ -42,17 +42,19 @@ export const B1_05: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "B1 Preliminary Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "What is the main idea of paragraph A?", options: ["Young people now do the same jobs as their parents.", "Careers today are less fixed than in the past.", "Most young people want to work in a government office."], answer: 1 },
-          { q: "What is happening next Tuesday?", options: ["Annie has a job interview.", "Greg is opening his restaurant.", "Laura is flying to Japan."], answer: 0 },
-          { q: "According to Mr Lee, which people will computers NOT replace?", options: ["people who do the same task again and again", "people who work in hotel kitchens", "people who can solve problems and communicate well"], answer: 2 },
+          { q: "What is the main idea of paragraph A?", options: ["Young people now do the same jobs as their parents.", "Careers today are less fixed than in the past.", "Most young people want to work in a government office.", "Big companies are looking for older workers."], answer: 1 },
+          { q: "What is happening next Tuesday?", options: ["Annie has a job interview.", "Greg is opening his restaurant.", "Laura is flying to Japan.", "Mr Lee is visiting a school."], answer: 0 },
+          { q: "What does Greg say about his job in the hotel kitchen?", options: ["He earns a lot of money.", "He is learning a lot, although the work is hard.", "He wants to leave it as soon as possible.", "He found it after university."], answer: 1 },
+          { q: "Why is Laura moving to Japan?", options: ["She wants to study Japanese.", "Her family lives in Osaka.", "She will earn more and learn new skills.", "She could not find a job at home."], answer: 2 },
+          { q: "According to Mr Lee, which people will computers NOT replace?", options: ["people who do the same task again and again", "people who work in hotel kitchens", "people who can solve problems and communicate well", "people who have studied computer science"], answer: 2 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -65,7 +67,7 @@ export const B1_05: CourseUnit = {
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs C, D and E from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Learning in a busy kitchen",
@@ -83,7 +85,7 @@ export const B1_05: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Annie is going to apply for jobs in [[software testing]].",
@@ -214,18 +216,21 @@ export const B1_05: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "B1 Preliminary Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Who is Helen Clarke?", options: ["a university teacher", "a hotel training manager", "a hotel guest"], answer: 1 },
+          { q: "Why will Seaview Hotels need a lot of new staff?", options: ["Many workers are leaving.", "The company is opening a new hotel.", "The hotels are getting more guests in winter."], answer: 1 },
           { q: "What does the hotel group care about most?", options: ["a degree in hotel management", "experience in other hotels", "personal qualities, such as being friendly and calm"], answer: 2 },
+          { q: "Why do trainees need good English?", options: ["Most guests come from other countries.", "The training is in London.", "They have to write reports."], answer: 0 },
           { q: "What will happen in the interview?", options: ["Candidates will solve a problem.", "Candidates will take a written test.", "Candidates will cook a meal."], answer: 0 },
+          { q: "What will Helen Clarke talk about at four o'clock?", options: ["how to write a CV", "jobs in the hotel kitchens", "the new hotel"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B1 Preliminary Listening Part 3: Gap fill",
+        instruction: "For each question, write the correct answer in the gap. Write one or two words or a number or a date or a time.",
         items: [
           "New hotel next year: in [[Whitby]]",
           "Trainee programme: lasts [[18|eighteen]] months",
@@ -273,83 +278,110 @@ export const B1_05: CourseUnit = {
   },
 
   speaking: {
+    exam: "B1 Preliminary",
     part1: [
+      "What's your name? Where do you live?",
       "What job would you like to do in the future?",
       "What are you going to do after you finish your studies?",
-      "Is it better to work for a big company or a small one?",
+      "Is it better to work for a big company or a small one? Why?",
       "Have you ever had a part-time job?",
     ],
-    card: {
-      cue: "Describe a job you would like to do in the future.",
-      points: ["what the job is", "what you are going to do to get it", "what skills you will need"],
-      explain: "and explain why you would like to do this job.",
+    pictures: [
+      "A young chef in a white uniform is working in a busy restaurant kitchen. She is putting food on a plate carefully, and another cook is carrying a pan behind her.",
+      "A young man in a shirt and tie is sitting at a table in an office, talking to two people. He has a folder of papers in front of him and looks a little nervous.",
+    ],
+    longTurn: {
+      task: "Now, I'd like each of you to talk on your own about something. I'm going to give each of you a photograph and I'd like you to talk about it.",
+      question: "Tell us what you can see in your photograph.",
+      partner: "",
     },
-    notes: ["architect: designs houses, offices, schools", "now: 2nd year, architecture", "plan: internship next summer (meeting manager next week); learn 3D software", "skills: drawing, maths, teamwork, listening to clients", "why: loved buildings since a child; better village schools"],
+    collab: {
+      task: "A college is planning a careers day for its students. Here are some activities they could have.",
+      question: "Talk together about how useful each activity would be for the students.",
+      prompts: [
+        "talks by people from different jobs",
+        "practice job interviews",
+        "help with writing a CV",
+        "visits to local companies",
+        "a meeting with a careers adviser",
+      ],
+      decide: "Which activity would be the most useful?",
+    },
     model: {
-      band: "around Band 6",
-      text:
-        "I'd like to talk about the job I want to do in the future, which is being an architect. An architect designs buildings, like houses, offices and schools.\n\nAt the moment I'm in my second year at university, and I'm studying architecture. I've already made a plan. Next summer, I'm going to do an internship at a small design company in London. Actually, I'm meeting the manager next week to talk about it. I'm also going to learn some 3D design software, because almost every company uses it now.\n\nI think I'll need a lot of different skills. Of course, I need to be good at drawing and maths. But I'll also have to work in a team and listen carefully to clients, because they always have their own ideas.\n\nThe main reason I want this job is that I've loved buildings since I was a child. My grandparents live in a village in Nottingham, and the school there is very old. One day, I'd like to design better schools for children in the countryside.",
+      band: "B1 Preliminary: a strong answer (Grade A)",
+      text: "In my photograph, I can see a young chef who is working in a restaurant kitchen. She's wearing a white uniform and a hat, and she's putting some food on a plate very carefully. It looks like a fish dish with vegetables.\n\nBehind her, there's another cook. He's carrying a big pan, so I think it's a busy time, maybe lunchtime or dinner time. The kitchen is very clean and modern.\n\nThe chef looks quite serious, because she's concentrating. I think it must be a difficult job, with long hours, but it's probably very creative too.",
     },
-    part3: [
+    part4: [
       "What do young people think about when they choose a career?",
       "Will robots and computers do most jobs in the future?",
       "Is it a good idea to stay in the same job for your whole life?",
+      "Would you like to work in another country? Why?",
     ],
-    phrases: [
-      "I'm going to …",
-      "I'm … next week, so …",
-      "I think I'll probably …",
-      "In the future, I'd like to …",
-      "The main reason is that …",
-      "One skill I'll definitely need is …",
-    ],
+    phrases: ["She's wearing …", "It looks like …", "so I think …", "She looks …, because …", "It must be …", "It's probably …"],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email comparing two jobs",
+        label: "Writing 1 · B1 Preliminary Part 1 (email)",
         task: 2,
-        prompt:
-          "You have been offered two summer jobs: one at a beach hotel in Brighton and one at an English centre in your home town. Write an email to your friend Jack. In your email, describe the two jobs, say which one you are going to choose and why, and tell him your plans for the summer.",
-        target: "100–150 words",
+        prompt: "Read this email from your English-speaking friend Jack and the notes you have made.\n\nFrom: Jack\n\nHi! I heard you've been offered two summer jobs. That's amazing! (1)\n\nWhat are the jobs? (2)\n\nWhich one are you going to choose? (3)\n\nWhat else are you doing this summer? (4)\n\nJack",
+        notes: ["Yes, really happy!", "Describe both", "Say which and why", "Tell Jack"],
+        instruction: "Write your email to Jack using all the notes.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Opening", idea: "Your news", develop: ["I've got some exciting news."] },
-          { role: "The two jobs", idea: "One good point and one bad point for each", develop: ["The first one is …, However, …", "The second job is …, The pay is lower, but …"] },
-          { role: "Your decision", idea: "Which one and why; your plans", develop: ["going to for your decision: I'm going to choose …", "present continuous for arrangements: I'm starting on …"] },
-          { role: "Close", idea: "Invite Jack; sign off", develop: ["Why don't you come and visit?", "Best,"] },
+          {
+            role: "Opening",
+            idea: "Answer note 1",
+            develop: ["Yes, I'm really happy about it!"],
+          },
+          {
+            role: "Note 2",
+            idea: "The two jobs, one sentence each",
+            develop: ["The first one is at …", "The second one is …"],
+          },
+          {
+            role: "Note 3",
+            idea: "Your choice and reason",
+            develop: ["I'm going to choose …, because …"],
+          },
+          {
+            role: "Note 4 and close",
+            idea: "Plans with going to / present continuous; sign off",
+            develop: ["I'm starting on …", "Best,"],
+          },
         ],
-        model:
-          "Hi Jack,\n\nI've got some exciting news. I've had two offers of summer jobs, and I have to decide by Friday!\n\nThe first one is at a beach hotel in Brighton. I'd work at the front desk, so I'd practise my English every day, and the salary is quite good. However, the hours are long, and I'd have to live away from home.\n\nThe second job is at an English centre in my home town. I'd help the teachers with children's classes. The pay is lower, but I could live with my family.\n\nIn the end, I'm going to choose the hotel. I want to work in tourism after university, so it'll be great experience. I'm starting on 1st July, and I'm flying to Brighton the day before.\n\nWhy don't you come and visit?\n\nBest,\nZoe",
-        trap: "Use going to for a decision you have already made (I'm going to choose the hotel) and the present continuous for something booked (I'm flying on 30th June). Do not write \"I will start on 1st July\" for a fixed arrangement.",
+        model: "Hi Jack,\n\nYes, I'm really happy about it!\n\nThe first job is at a beach hotel in Brighton. I'd work at the front desk, and the salary is quite good, but the hours are long. The second one is at an English centre in my home town, helping the teachers with children's classes. The pay is lower, but I could live at home.\n\nIn the end, I'm going to choose the hotel, because I want to work in tourism after university.\n\nI'm starting on 1st July, and in August I'm going camping in Wales with my cousins.\n\nWhy don't you come and visit?\n\nBest,\nZoe",
+        trap: "Use going to for decisions you have already made (I'm going to choose the hotel) and the present continuous for fixed arrangements (I'm starting on 1st July).",
       },
       {
-        label: "Writing 2 · IELTS Task 1 (short version): bar chart",
-        task: 1,
-        prompt:
-          "The bar chart shows what final-year students at a university in London planned to do after graduation, in 2015 and 2025 (practice data; the table gives the figures shown in the chart). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
-        table: {
-          caption: "Plans after graduation, final-year students (% of students)",
-          head: ["Plan", "2015", "2025"],
-          rows: [
-            ["Work for a large company", "45", "30"],
-            ["Work for a small company", "20", "25"],
-            ["Work for themselves", "5", "20"],
-            ["Further study", "15", "10"],
-            ["Work abroad", "10", "12"],
-            ["Not decided", "5", "3"],
-          ],
-        },
-        target: "120–150 words at B1 (the real test asks for at least 150 words)",
+        label: "Writing 2 · B1 Preliminary Part 2 (article)",
+        task: 2,
+        prompt: "You see this announcement in your college's English-language magazine.\n\nArticles wanted!\n\nMy dream job\n\nWhat job would you like to do in the future? Why? What will you need to do to get it?\n\nThe best articles will be published in the magazine.\n\nWrite your article.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Intro", idea: "Say what the chart shows, in your own words", develop: ["shows → what final-year students … planned to do after graduation"] },
-          { role: "Overview", idea: "The two main features", develop: ["large company: most popular in both years, but fell", "work for themselves: the biggest rise"] },
-          { role: "Body 1", idea: "What fell", develop: ["large company 45 → 30, further study 15 → 10", "not decided 5 → 3"] },
-          { role: "Body 2", idea: "What rose", develop: ["work for themselves 5 → 20", "small company 20 → 25, abroad 10 → 12"] },
+          {
+            role: "Title",
+            idea: "A short title",
+            develop: ["Why I want to be a nurse"],
+          },
+          {
+            role: "The job",
+            idea: "What it is and why you want it",
+            develop: ["I'd love to be … because …"],
+          },
+          {
+            role: "How to get it",
+            idea: "Plans with going to and will",
+            develop: ["First, I'm going to …", "I'll need to …"],
+          },
+          {
+            role: "End",
+            idea: "A last thought for the reader",
+            develop: ["What's your dream job?"],
+          },
         ],
-        model:
-          "The bar chart shows what final-year students at a university in London planned to do after graduation in 2015 and 2025.\n\nOverall, working for a large company was the most popular plan in both years, but it became much less popular. The biggest increase was in the number of students who wanted to work for themselves.\n\nIn 2015, 45% of students planned to join a large company, but this figure fell to 30% in 2025. Further study also became less popular, dropping from 15% to 10%, and the share of students who had not decided fell slightly, from 5% to 3%.\n\nBy contrast, the percentage of students who wanted to work for themselves rose sharply, from only 5% to 20%. Small companies became a little more popular, rising from 20% to 25%, and working abroad went up slightly, from 10% to 12%.",
-        trap: "The chart is about 2015 and 2025, which are finished times, so use the past simple (fell, rose, planned). Do not use will or going to to describe the data: \"students will work for themselves\" changes the meaning.",
+        model: "Why I want to be a nurse\n\nWhen I was twelve, my grandfather spent a month in hospital. The nurses there were kind, calm and always busy, and I decided that one day I would do the same job.\n\nTo become a nurse, I'm going to study biology and chemistry next year, and then I'll apply for a nursing degree. I'll also need to get some experience, so this summer I'm volunteering at a care home near my house.\n\nIt won't be easy, and the hours will be long. But I think helping people is the best job in the world. What's your dream job?",
       },
     ],
   },

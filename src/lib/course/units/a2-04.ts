@@ -8,14 +8,14 @@ export const A2_04: CourseUnit = {
   title: "City or country?",
   theme: "Places to live",
   topic: "places",
-  ielts: "Writing starter: compare two things in a short table",
+  ielts: "A2 Key Reading Part 3 and Listening Parts 2–3; Speaking: interview and a discussion; Writing: a Part 6 message and a Part 7 story",
   goals: [
     "read an article about two cousins and compare their lives",
     "use comparative adjectives with than",
     "talk about life in the city and in the countryside",
     "understand a conversation about two flats",
     "say than with the weak sound /ə/",
-    "compare two places from a short table, and write a description of your hometown",
+    "talk with a partner about places to live (A2 Key Speaking), and write a message and a picture story",
   ],
 
   warmup: {
@@ -41,11 +41,13 @@ export const A2_04: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "Where does Zoe live?", options: ["in a house near Keswick", "in a flat in London", "in a wooden house in London"], answer: 1 },
-          { q: "How does Kevin go to school?", options: ["by bicycle", "by bus", "on foot"], answer: 0 },
+          { q: "How often does Kevin stay with Zoe?", options: ["every weekend", "every summer", "every Christmas"], answer: 1 },
+          { q: "What does Zoe NOT like about the city?", options: ["the noise and the dirty air", "the cinemas", "her school"], answer: 0 },
+          { q: "Why does Kevin get up earlier than Zoe?", options: ["He helps his grandmother with the chickens.", "His school is a long way from his home.", "He likes running in the morning."], answer: 1 },
+          { q: "How does Zoe feel after her visits to the village?", options: ["bored", "tired", "calmer"], answer: 2 },
           { q: "What does Kevin say about his village?", options: ["It is busier than London.", "It has faster internet.", "It is friendlier than London."], answer: 2 },
         ],
       },
@@ -208,21 +210,22 @@ export const A2_04: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
+          { q: "Where is the first flat?", options: ["in the city centre", "near a big park", "near the university"], answer: 0 },
           { q: "Which flat is cheaper?", options: ["the Westminster flat", "the Greenwich flat", "They are the same."], answer: 1 },
           { q: "What problem does Dad see with the Greenwich flat?", options: ["It is on a noisy street.", "It has only one bedroom.", "The bus journey is long."], answer: 2 },
+          { q: "What can Holly pay for with the extra money?", options: ["a new bike", "English classes", "running shoes"], answer: 1 },
           { q: "What do they decide to do?", options: ["visit both flats again", "rent the Greenwich flat", "look for a third flat"], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key Listening Part 2: Gap fill",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Westminster flat: rent £[[1,600|1600|one thousand six hundred]] a month",
-          "Greenwich flat: rent £[[1,200|1200|twelve hundred]] a month",
           "Greenwich flat: two bedrooms and a [[balcony]]",
           "Walk from the Westminster flat to the university: [[10|ten]] minutes",
           "Bus from Greenwich to the university: about [[45|forty-five]] minutes",
@@ -267,81 +270,90 @@ export const A2_04: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
     part1: [
+      "What's your name? Where do you live?",
       "Do you live in a city, a town or a village?",
       "What do you like about the place where you live?",
       "Is there anything you don't like about it? Why?",
-      "Would you like to live in the countryside one day? Why or why not?",
+      "Tell me about your favourite place in your town.",
     ],
-    card: {
-      cue: "Describe a place in the countryside that you visited.",
-      points: ["where it is", "when you went there", "what you did there"],
-      explain: "and explain how it is different from the city.",
+    pictures: ["A: a big city", "B: a small village", "C: a beach town", "D: a house on a farm", "E: a flat in a tall building"],
+    collab: {
+      task: "Here are some different places to live.",
+      question: "Would you like to live in these places? Say why or why not.",
+      prompts: ["a big city", "a small village", "a beach town", "a farm", "a flat in a tall building"],
+      decide: "Which of these places is the best for a family? Why?",
     },
-    notes: ["uncle's farm, Bakewell, about three hours from London", "last Christmas, with my parents, three days", "fed the cows, picked vegetables, walked up a hill", "quieter, greener, fresher air, cheaper food", "but: slower internet, not many shops"],
     model: {
-      band: "around Band 4",
-      text:
-        "I want to talk about my uncle's farm in Bakewell. It is about three hours from London by car.\n\nI went there last Christmas with my parents, and we stayed for three days. Every morning, I helped my uncle to feed the cows, and we picked vegetables for lunch. One afternoon, we walked up a small hill. The view was beautiful.\n\nBakewell is very different from the city. It is quieter and greener, and the air is fresher. The food is cheaper, too. But the internet is slower, and there aren't many shops.\n\nI think the city is more exciting, but the countryside is better for a holiday.",
+      band: "A2 Key: a strong answer (Grade A)",
+      text: "A: Would you like to live in a big city?\nB: Yes, I would. It's more exciting than a village. There are cinemas and shops. What about you?\nA: Not really. Cities are noisier and dirtier. I'd like to live in a small village, because it's quieter.\nB: Hmm, but villages are boring. A beach town is better. You can swim every day!\nA: That's true. A farm is nice too, but the work is harder.\nB: And a flat in a tall building? I think it's smaller than a house.\nA: Yes, and there's no garden.",
     },
-    part3: [
+    part4: [
       "Why do many young people move from the countryside to the city?",
-      "Is life in the city more expensive than life in the countryside?",
-      "What can families do in the countryside at the weekend?",
+      "Is life in the city more expensive than life in the countryside? Why?",
     ],
     phrases: [
-      "It is about … kilometres from …",
-      "It is quieter and greener than …",
-      "The air is fresher, and …",
-      "… is very different from …",
-      "… is more exciting, but …",
-      "I prefer … because …",
+      "Would you like to live in …?",
+      "Yes, I would. It's more … than …",
+      "Not really. … are noisier.",
+      "Hmm, but …",
+      "… is better, because …",
+      "That's true.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · IELTS starter: compare two places in a table",
-        task: 1,
-        prompt:
-          "The table below compares two invented places: Northbridge, a city, and Willow Valley, a village (practice data). Write a short paragraph that compares the two places. Start with one sentence about the main difference.",
-        table: {
-          caption: "Northbridge and Willow Valley (practice data)",
-          head: ["", "Northbridge (city)", "Willow Valley (village)"],
-          rows: [
-            ["Number of people", "2,000,000", "3,000"],
-            ["Rent for a two-bedroom home (a month)", "$600", "$200"],
-            ["Cinemas", "12", "0"],
-            ["Distance to the nearest hospital", "1 km", "30 km"],
-            ["Days with clean air (a year)", "110", "320"],
-          ],
-        },
-        target: "60–90 words",
+        label: "Writing 1 · A2 Key Part 6 (message)",
+        task: 2,
+        prompt: "Your English friend Chris wants to visit your town. Write a message to Chris.\n\nIn your message:\n• say where your town is\n• say one thing that is better than in a big city\n• say what you can do there together",
+        notes: ["where", "better", "do together"],
+        target: "Write 25 words or more.",
         plan: [
-          { role: "Intro", idea: "Say what the table compares, in your own words", develop: ["The table compares …, a city, and …, a village."] },
-          { role: "Overview", idea: "The main difference in one sentence", develop: ["Overall, … is bigger and …, but … is cheaper and …"] },
-          { role: "The city", idea: "Two or three numbers", develop: ["two million people, twelve cinemas, hospital 1 km away"] },
-          { role: "The village", idea: "Two or three numbers, with comparatives", develop: ["much cheaper: $200, not $600", "cleaner air: 320 days, not 110"] },
+          {
+            role: "Point 1",
+            idea: "Where",
+            develop: ["I live in …, a small city near …"],
+          },
+          {
+            role: "Point 2",
+            idea: "A comparative",
+            develop: ["It's quieter and cleaner than …"],
+          },
+          {
+            role: "Point 3",
+            idea: "An activity",
+            develop: ["We can …"],
+          },
         ],
-        model:
-          "The table compares Northbridge, a city, and Willow Valley, a village.\n\nOverall, Northbridge is bigger and more convenient, but Willow Valley is cheaper and cleaner.\n\nNorthbridge has two million people, but Willow Valley has only 3,000. Northbridge has twelve cinemas, and the nearest hospital is only 1 km away. Willow Valley has no cinemas, and its hospital is 30 km away.\n\nHowever, a home in Willow Valley is much cheaper: $200 a month, not $600. The air is cleaner, too, with 320 clean-air days a year, not 110.",
-        trap: "Check every number against the table before you finish. Write \"cheaper than\", not \"more cheap than\".",
+        model: "Hi Chris,\n\nI live in Coventry, a small city near Birmingham. It's quieter and cleaner than London, and the food is cheaper. When you come, we can go cycling in the park and eat at my favourite café.\n\nAmy",
+        trap: "Comparatives: quieter than, cleaner than, more exciting than (not more quieter).",
       },
       {
-        label: "Writing 2 · Description",
+        label: "Writing 2 · A2 Key Part 7 (picture story)",
         task: 2,
-        prompt:
-          "Your e-pal asks about your hometown. Write a short description of it. Compare it with another place you know (a big city or a village). Give two things that are better and one thing that is worse.",
-        target: "60–90 words",
+        prompt: "Look at the three pictures. Write the story shown in the pictures.\n\nPicture 1: A girl from the city arrives at her grandparents' farm. She looks unhappy and is looking at her phone.\n\nPicture 2: The next morning, she is helping her grandmother feed the chickens. She is smiling.\n\nPicture 3: At the end of the week, she is waving goodbye from the car and looks sad to leave.",
+        target: "Write 35 words or more.",
         plan: [
-          { role: "Introduce", idea: "Where you live", develop: ["I live in …, a … near …"] },
-          { role: "Better", idea: "Two good things, with comparatives", develop: ["It is smaller and quieter than …", "Food is cheaper here."] },
-          { role: "Worse", idea: "One thing that is not so good", develop: ["But there aren't many …", "… is more exciting at the weekend."] },
-          { role: "Close", idea: "How you feel", develop: ["I love my hometown, but …"] },
+          {
+            role: "Picture 1",
+            idea: "Who, where, feelings",
+            develop: ["Kate went to stay at … She was …, because …"],
+          },
+          {
+            role: "Picture 2",
+            idea: "What she did",
+            develop: ["The next morning, she …"],
+          },
+          {
+            role: "Picture 3",
+            idea: "How it ended",
+            develop: ["At the end of the week, …"],
+          },
         ],
-        model:
-          "I live in Coventry, a small city near London.\n\nCoventry is smaller and quieter than London, and the traffic is better. My school is only five minutes from my house, so I can walk there. Food is cheaper here, too, and the streets are cleaner.\n\nBut there aren't many places for young people. London has a lot of cinemas and bookshops, so it is more exciting at the weekend.\n\nI love my hometown, but I want to study in London one day.",
+        model: "Kate went to stay at her grandparents' farm. She was unhappy, because the village was quieter and more boring than London, and her phone didn't work. The next morning, she helped her grandmother feed the chickens, and she loved it. At the end of the week, she didn't want to go home!",
       },
     ],
   },

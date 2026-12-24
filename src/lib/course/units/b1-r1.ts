@@ -8,7 +8,7 @@ export const B1_R1: CourseCheck = {
   title: "Review 1: Units 1–6",
   covers: "Units 1–6",
   intro:
-    "This review brings together the grammar, vocabulary and IELTS skills from Units 1–6: learning, food and memory, changing cities, health, careers and life online. Try it under time (about 60 minutes), then check your answers and note the points you need to revise.",
+    "This review brings together the grammar, vocabulary and exam skills from Units 1–6: learning, food and memory, changing cities, health, careers and life online. Try it under time (about 60 minutes), then check your answers and note the points you need to revise.",
 
   reading: {
     title: "From the bank to the kitchen",
@@ -31,7 +31,7 @@ export const B1_R1: CourseCheck = {
       },
       {
         kind: "tfng",
-        title: "B. IELTS Reading: True / False / Not Given",
+        title: "B. Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -42,7 +42,7 @@ export const B1_R1: CourseCheck = {
       },
       {
         kind: "gaps",
-        title: "C. IELTS Reading: Sentence completion",
+        title: "C. Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "When Laura was a child, her grandmother used to get up at [[four o'clock|4 o'clock]] every morning.",
@@ -132,19 +132,20 @@ export const B1_R1: CourseCheck = {
   ],
 
   speaking: [
-    "Do you prefer studying alone or with other people? Why?",
-    "What food did you use to eat a lot when you were a child?",
-    "Describe a job you would like to do in the future. You should say what the job is, what skills you need for it, how you can prepare for it, and explain why you would like to do it.",
-    "Is it easy for young people to have a healthy lifestyle today? Why or why not?",
-    "Do you think social media helps or harms students? Give an example.",
+    "Part 1 (interview): Do you prefer studying alone or with other people? Why?",
+    "Part 1 (interview): What food did you use to eat a lot when you were a child?",
+    "Part 2 (photograph, described in words): Candidate A: your photograph shows a young chef cooking in a busy restaurant kitchen. Candidate B: your photograph shows two students studying together in a library. Talk about your photograph for about one minute.",
+    "Part 3 (collaborative task): A student wants to have a healthier lifestyle. Here are some ideas: cooking at home, walking to school, sleeping eight hours, less time online and joining a sports club. Talk together for 2–3 minutes about how easy each idea would be, and then decide which idea would help the most.",
+    "Part 4 (discussion): Is it easy for young people to have a healthy lifestyle today? Why or why not?",
+    "Part 4 (discussion): Do you think social media helps or harms students? Give an example.",
   ],
 
   writing: {
     prompt:
-      "Your English friend Sam is coming to stay in your city for a few months. Write an email to Sam. In your email, tell Sam how the city has changed since their last visit, give some advice about staying healthy there, and say what you are going to do together on the first weekend.",
-    target: "120–150 words",
+      "B1 Preliminary Part 1 style (email). Your English friend Sam is coming to stay in your city for a few months. Write an email to Sam. In your email, tell Sam how the city has changed since their last visit, give some advice about staying healthy there, and say what you are going to do together on the first weekend. Write about 100 words.",
+    target: "about 100 words (B1 Preliminary Part 1: the model has about 110 words)",
     model:
-      "Hi Sam,\n\nGreat news that you're coming to London in September! You haven't been here since 2019, so you'll notice a lot of changes. The city has opened a new Tube line, and there are more parks by the river than before.\n\nYou asked for some advice. First, you should buy a good umbrella, because it rains a lot in autumn. You also ought to try the street food, but you don't need to eat it every day!\n\nOn your first weekend, we're going to visit my grandparents in Coventry. They used to run a small restaurant, and my grandmother still makes the best fish pie I know. If you like it, she'll teach you the recipe.\n\nWrite back soon and tell me your flight time.\n\nBest wishes,\nMax",
+      "Hi Sam,\n\nGreat news that you're coming to London in September! You haven't been here since 2019, so you'll notice a lot of changes. There's a new Tube line, and there are more parks by the river.\n\nYou should buy a good umbrella, because it rains a lot in autumn. You also ought to try the street food, but you don't need to eat it every day!\n\nOn your first weekend, we're going to visit my grandparents in Coventry. They used to run a small restaurant, and my grandmother still makes the best fish pie I know. If you like it, she'll teach you the recipe.\n\nBest wishes,\nMax",
   },
 
   vnTip:

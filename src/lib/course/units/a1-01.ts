@@ -8,7 +8,7 @@ export const A1_01: CourseUnit = {
   title: "Hello!",
   theme: "Meeting people",
   topic: "society",
-  ielts: "Foundation: answer simple questions about yourself and spell names and numbers, the first steps towards Speaking Part 1 and Listening form completion",
+  ielts: "Foundation for A2 Key: Reading Part 3 and Listening Parts 2–3 at A1 level; Speaking: an interview and a short discussion; Writing: a short message",
   goals: [
     "say hello and goodbye and introduce yourself",
     "use I am, you are, my and your correctly",
@@ -39,13 +39,14 @@ export const A1_01: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key style: Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Hannah is a student in ___.", options: ["Liverpool", "London", "Japan"], answer: 1 },
           { q: "Kenji is ___.", options: ["a teacher", "from Australia", "a student"], answer: 2 },
           { q: "Amelia Brown is ___.", options: ["a teacher", "a student", "from Japan"], answer: 0 },
           { q: "Please call the teacher ___.", options: ["Amelia", "Amy", "Ms Sato"], answer: 1 },
+          { q: "How old is Kenji?", options: ["eighteen", "twenty", "twelve"], answer: 1 },
         ],
       },
       {
@@ -214,25 +215,26 @@ export const A1_01: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key style: Listening Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Lucas is ___.", options: ["a teacher", "a new student", "the receptionist"], answer: 1 },
           { q: "Lucas is from ___.", options: ["Lyon, in France", "Paris, in France", "Australia"], answer: 0 },
           { q: "The room number is ___.", options: ["20", "2", "12"], answer: 2 },
+          { q: "What is Laura's job?", options: ["She works at the front desk.", "She is a teacher.", "She is a student."], answer: 0 },
+          { q: "Lucas is in Class ___.", options: ["A1", "A2", "B1"], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Complete the form",
-        instruction: "Listen again. Complete the form. Write ONE WORD OR A NUMBER for each answer.",
+        title: "A2 Key style: Listening Part 2 (gap fill)",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Surname: [[Martin]]",
           "Country: [[France]]",
           "City: [[Lyon]]",
           "Age: [[17|seventeen]]",
           "Teacher: Amy [[Brown]]",
-          "Room: [[12|twelve]]",
         ],
       },
     ],
@@ -274,36 +276,22 @@ export const A1_01: CourseUnit = {
   },
 
   speaking: {
-    part1: [
-      "What's your name?",
-      "How do you spell your first name?",
-      "Where are you from?",
-      "Are you a student?",
-    ],
-    card: {
-      cue: "Introduce yourself to your new class.",
-      points: ["your name and how to spell it", "where you are from", "how old you are and what you do"],
-      explain: "and say how you feel in this class.",
+    exam: "A2 Key",
+    practice: "Practice in the format of the Cambridge A2 Key Speaking test, at A1 level",
+    part1: ["What's your name?", "How do you spell your first name?", "Where are you from?", "Are you a student?"],
+    pictures: ["A: at school", "B: at an English club", "C: online", "D: at a party", "E: at a sports club"],
+    collab: {
+      task: "Here are some places to meet new people.",
+      question: "Do you like meeting new people in these places? Say why or why not.",
+      prompts: ["at school", "at an English club", "online", "at a party", "at a sports club"],
+      decide: "Which place is the best for meeting new friends?",
     },
-    notes: ["name: Harry Johnson", "spell: H-A-R-R-Y", "from Leicester, England", "student in London, 19, Class A1", "happy in this class"],
     model: {
-      band: "A1 model",
-      text:
-        "Hello, everyone. My name is Harry Johnson. My first name is Harry: H-A-R-R-Y. I'm from England. My home is in Leicester, but I'm a student in London now. I'm nineteen, and I'm in Class A1. My English is not very good, but I'm happy in this class. Nice to meet you all!",
+      band: "A1: a strong answer",
+      text: "A: Do you like meeting new people at school?\nB: Yes, I do. My classmates are very nice. What about you?\nA: Yes. And I like the English club. It's fun.\nB: Are new friends online good?\nA: No, I don't think so. I like to see people.\nB: Me too. A party is good, but it's very noisy.\nA: Yes, it is. I think school is the best place. Our friends are there every day.\nB: Yes, I agree.",
     },
-    part3: [
-      "Are you happy in your English class?",
-      "Is your teacher from this country?",
-      "Are your classmates from London?",
-    ],
-    phrases: [
-      "Hello, everyone.",
-      "My name is …",
-      "My first name is … That's …",
-      "I'm from …",
-      "I'm … years old.",
-      "Nice to meet you all!",
-    ],
+    part4: ["Are you happy in your English class? Why?", "Is your teacher from this country?"],
+    phrases: ["Do you like …?", "Yes, I do. / No, I don't.", "What about you?", "Me too.", "I think … is the best place.", "Yes, I agree."],
   },
 
   writing: {
@@ -324,11 +312,12 @@ export const A1_01: CourseUnit = {
         trap: "On an English form, Surname is your family name. Write Baker in Surname and Mia in First name.",
       },
       {
-        label: "Writing 2 · A message to your class",
+        label: "Writing 2 · A2 Key style Part 6 (message)",
         task: 2,
         prompt:
-          "Write a message to your new class on the class web page. Say hello, give your name and spell it, say where you are from and how old you are, and say goodbye.",
-        target: "25–40 words",
+          "You are a new student in an English class. Write a message to your new class on the class web page.\n\nIn your message:\n• say hello and give your name and how to spell it\n• say where you are from and how old you are\n• say goodbye",
+        notes: ["hello and name", "from and age", "goodbye"],
+        target: "Write 25 words or more.",
         plan: [
           { role: "Hello", idea: "Start the message", develop: ["Hi, everyone!", "Hello, Class A1!"] },
           { role: "About me", idea: "Name, spelling, age, city and country", develop: ["My name is … My first name is …: M-I-A.", "I'm sixteen, and I'm from …"] },

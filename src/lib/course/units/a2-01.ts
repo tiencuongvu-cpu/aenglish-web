@@ -8,14 +8,14 @@ export const A2_01: CourseUnit = {
   title: "People I know",
   theme: "Personality",
   topic: "society",
-  ielts: "Speaking Part 1 starter: answer + one reason",
+  ielts: "A2 Key Reading Part 3 and Listening Parts 2–3; Speaking: interview and a discussion; Writing: a Part 6 message and a Part 7 story",
   goals: [
     "read a profile page about a person and find key information",
     "use the present simple and the present continuous correctly",
     "describe what people look like and what they are like",
     "understand a conversation about family photos",
     "say adjectives with the correct word stress",
-    "answer simple questions about a friend with one reason, and write a short profile and an email",
+    "talk with a partner about things friends do together (A2 Key Speaking), and write a message and a picture story",
   ],
 
   warmup: {
@@ -41,11 +41,13 @@ export const A2_01: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "What does Hannah study?", options: ["medicine", "English", "teaching"], answer: 0 },
           { q: "What do people sometimes think about Hannah?", options: ["She is shy.", "She is funny.", "She is serious."], answer: 2 },
+          { q: "What does Hannah do when the writer makes a mistake?", options: ["She laughs.", "She says the right word.", "She writes it down."], answer: 1 },
+          { q: "What is Hannah doing this month?", options: ["teaching children at a library", "working in a hospital", "going on a trip"], answer: 0 },
           { q: "Why isn't Hannah coming to the club on Fridays?", options: ["She is teaching at a library.", "She is studying for her exams.", "She is on a trip to Bakewell."], answer: 1 },
         ],
       },
@@ -197,25 +199,26 @@ export const A2_01: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "What are the photos from?", options: ["a school trip", "a birthday party", "a wedding"], answer: 1 },
+          { q: "What is Uncle Frank like?", options: ["shy", "outgoing", "quiet"], answer: 1 },
           { q: "Who is wearing a yellow dress?", options: ["Jade", "Mia's grandmother", "Mia"], answer: 0 },
+          { q: "Where is Adam at the moment?", options: ["in his office", "in Brighton", "in Snowdonia"], answer: 2 },
           { q: "How is Adam different from Mia?", options: ["He talks more than her.", "He is shy and clever.", "He is calm and quiet."], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key Listening Part 2: Gap fill",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Uncle Frank's job: [[chef]]",
           "Jade's age: [[15|fifteen]]",
           "Jade plays the [[piano]] every evening.",
           "Grandmother's age this year: [[80|eighty]]",
           "Adam this month: taking photos for a travel [[magazine]]",
-          "Adam's personality: calm and [[quiet]]",
         ],
       },
     ],
@@ -256,70 +259,93 @@ export const A2_01: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
     part1: [
+      "What's your name? How old are you?",
+      "Where do you live?",
       "Who is your best friend?",
       "What does your best friend look like?",
-      "What do you usually do together?",
-      "Are you more like your mother or your father? Why?",
+      "Tell me about something you do with your best friend.",
     ],
-    card: {
-      cue: "Describe a friend you know well.",
-      points: ["who this person is", "what this person looks like", "what you usually do together"],
-      explain: "and explain why you like this person.",
+    pictures: [
+      "A: two friends playing football in a park",
+      "B: two friends watching a film at home",
+      "C: two friends cooking together in a kitchen",
+      "D: two friends going shopping in town",
+      "E: two friends studying together in a library",
+    ],
+    collab: {
+      task: "Here are some things that friends often do together.",
+      question: "Do you like doing these things with your friends? Say why or why not.",
+      prompts: ["playing football", "watching films", "cooking", "shopping", "studying"],
+      decide: "Which of these things do you like doing best with your friends? Why?",
     },
-    notes: ["Tara, same class, sit together", "short, curly hair, white jacket", "funny, always smiling", "Sundays: bubble tea; now: English contest", "why I like her: kind, patient, listens"],
     model: {
-      band: "around Band 4",
-      text:
-        "I want to talk about my friend Tara. We are in the same class at high school, and we sit together. Tara is short and she has curly hair. She usually wears a white jacket. She is very funny, and she is always smiling.\n\nEvery Sunday, we go to a bubble tea shop near my house and we talk about school and music. At the moment, we are practising for an English contest together, so we meet after school too.\n\nI like Tara because she is kind and patient. When I am sad, she listens to me. I think she is a really good friend.",
+      band: "A2 Key: a strong answer (Grade A)",
+      text: "A: Do you like playing football with your friends?\nB: Yes, I do. It's fun, and it's good exercise. What about you?\nA: Not really. I'm not very good at sport. I prefer watching films at home, because we can talk and eat popcorn.\nB: Me too! And I love cooking with my friends. Do you?\nA: Yes, but my food isn't very good! I like shopping in town, though.\nB: I don't like shopping. It's boring. Studying together is useful, because we help each other.\nA: That's true.",
     },
-    part3: [
-      "Is it easy to make new friends at school? Why?",
-      "Do you prefer to have a lot of friends or a few close friends?",
-      "What makes a good friend?",
-    ],
+    part4: ["Do you prefer to have a lot of friends or a few close friends? Why?", "What makes a good friend?"],
     phrases: [
-      "I want to talk about …",
-      "She has … hair, and she usually wears …",
-      "Every Sunday, we …",
-      "At the moment, we're …",
-      "I like her because …",
-      "Yes, I do, because …",
+      "Do you like …?",
+      "Yes, I do. It's …",
+      "Not really. I prefer …, because …",
+      "Me too! / Me neither.",
+      "What about you?",
+      "That's true.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Profile page",
+        label: "Writing 1 · A2 Key Part 6 (message)",
         task: 2,
-        prompt:
-          "Your English club wants a short profile of one member for its website. Write about a friend. Say what your friend looks like and what he or she is like, what your friend usually does in free time, and what your friend is doing these days.",
-        target: "60–80 words",
+        prompt: "You have a new English-speaking friend at your club, Sam. Write a message to Sam.\n\nIn your message:\n• say what you look like\n• say what you usually do after school or work\n• say what you are doing these days",
+        notes: ["looks", "after school", "these days"],
+        target: "Write 25 words or more.",
         plan: [
-          { role: "Introduce", idea: "Name, age, where your friend studies or works", develop: ["… is twenty, and he studies …"] },
-          { role: "Looks and personality", idea: "Two words for looks, two for personality", develop: ["tall, short black hair", "outgoing, funny"] },
-          { role: "Usually and now", idea: "One habit and one thing happening these days", develop: ["Present simple: Every weekend, he plays …", "Present continuous: This month, he is learning …"] },
-          { role: "Close", idea: "Tell readers to say hello", develop: ["If you see …, say hello to …!"] },
+          {
+            role: "Point 1",
+            idea: "Your looks",
+            develop: ["I'm quite short, and I have …"],
+          },
+          {
+            role: "Point 2",
+            idea: "Present simple for habits",
+            develop: ["After school, I usually …"],
+          },
+          {
+            role: "Point 3",
+            idea: "Present continuous for now",
+            develop: ["These days, I'm learning …"],
+          },
         ],
-        model:
-          "Meet Joe!\n\nJoe is twenty, and he studies business at a college in Croydon. He is tall, and he has short black hair. He is outgoing and very funny, so everyone at the club likes him.\n\nJoe loves football. Every weekend, he plays with his friends in the park near his house. This month, he is learning to cook, and he is making dinner for his family every Friday.\n\nIf you see a tall boy with a big laugh, say hello to Joe!",
+        model: "Hi Sam,\n\nI'm quite short, and I have long straight hair. After school, I usually help my mum in her shop. These days, I'm learning the guitar, and I'm practising every evening.\n\nNora",
+        trap: "Write about all three points. Use the present simple for habits and the present continuous for now.",
       },
       {
-        label: "Writing 2 · Email",
+        label: "Writing 2 · A2 Key Part 7 (picture story)",
         task: 2,
-        prompt:
-          "You have a new e-pal, Sam, from New Zealand. Write an email to Sam. Describe yourself (your looks and your personality), say what you usually do after school or work, and say what you are doing these days.",
-        target: "60–80 words",
+        prompt: "Look at the three pictures. Write the story shown in the pictures.\n\nPicture 1: A girl is sitting alone in a new classroom. She looks shy.\n\nPicture 2: A boy with curly hair says hello and shows her his book.\n\nPicture 3: The two of them are laughing together in the playground.",
+        target: "Write 35 words or more.",
         plan: [
-          { role: "Opening", idea: "Say hello; name, age, city", develop: ["Hi Sam, My name is …"] },
-          { role: "About me", idea: "Looks and personality", develop: ["I'm quite short, and I have …", "My friends say I'm …"] },
-          { role: "My days", idea: "A habit and something new", develop: ["After school, I usually …", "These days, I'm learning …"] },
-          { role: "Close", idea: "Ask Sam to write back", develop: ["Write back soon and tell me about you."] },
+          {
+            role: "Picture 1",
+            idea: "Who, where, how she feels",
+            develop: ["It was Emma's first day at a new school. She was …"],
+          },
+          {
+            role: "Picture 2",
+            idea: "What happened",
+            develop: ["Then a boy with … said hello."],
+          },
+          {
+            role: "Picture 3",
+            idea: "How it ended",
+            develop: ["At lunchtime, they …"],
+          },
         ],
-        model:
-          "Hi Sam,\n\nMy name is Nora, and I live in London. I'm sixteen. I'm quite short, and I have long straight hair. My friends say I'm friendly, but a bit shy at first.\n\nAfter school, I usually help my mum in her small shop, and then I do my homework. These days, I'm learning the guitar, and I'm practising every evening. It's hard, but I love it!\n\nWrite back soon and tell me about you.\n\nNora",
-        trap: "For a habit, do not add am / is / are. Write \"I usually help my mum\", not \"I am usually help my mum\".",
+        model: "It was Emma's first day at a new school. She sat alone, and she felt shy. Then a boy with curly hair said hello and showed her his book. At lunchtime, they played together in the playground and laughed a lot. Now they are best friends.",
       },
     ],
   },
@@ -359,5 +385,5 @@ export const A2_01: CourseUnit = {
     },
   ],
 
-  vnTip: "Khi trả lời câu hỏi IELTS Speaking Part 1, đừng chỉ nói \"Yes\" hay \"No\". Hãy thêm một lý do với \"because\": \"Yes, I do, because …\". Mỗi ngày tập trả lời 3 câu hỏi như vậy về bạn bè và gia đình.",
+  vnTip: "Khi trả lời câu hỏi Speaking Part 1 (A2 Key), đừng chỉ nói \"Yes\" hay \"No\". Hãy thêm một lý do với \"because\": \"Yes, I do, because …\". Mỗi ngày tập trả lời 3 câu hỏi như vậy về bạn bè và gia đình.",
 };

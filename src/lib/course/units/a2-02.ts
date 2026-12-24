@@ -8,14 +8,14 @@ export const A2_02: CourseUnit = {
   title: "Life stories",
   theme: "Life events",
   topic: "education",
-  ielts: "Speaking Part 1 starter: answer questions about your past",
+  ielts: "A2 Key Reading Part 3 and Listening Parts 2–3; Speaking: interview and a discussion; Writing: a Part 6 message and a Part 7 story",
   goals: [
     "read a short biography and find key dates and events",
     "use the past simple of irregular verbs and make past simple questions",
     "talk about life events: be born, grow up, move, graduate, retire",
     "understand an interview with a classmate about her life",
     "say the weak forms of was and were",
-    "talk about an important day, and write a short biography and a short story",
+    "talk with a partner about important life events (A2 Key Speaking), and write a message and a picture story",
   ],
 
   warmup: {
@@ -31,9 +31,9 @@ export const A2_02: CourseUnit = {
     title: "Never too late",
     lead: "Mary Walker left school at fourteen. More than thirty years later, she graduated from college. This is her story.",
     paras: [
-      "Mary Walker was born in 1962 in a small village in Norfolk. Her parents were rice farmers, and she was the oldest of five children. She loved school, and she was always the first to arrive in the morning.",
-      "When Mary was fourteen, her father became ill. She left school and went to work in the rice fields with her mother. \"I cried for a week,\" she remembers. \"I wanted to be a teacher, but my family needed me.\" In the evenings, she taught her younger brothers and sisters to read.",
-      "In 1984, Mary got married and moved to Leicester. She and her husband opened a small noodle shop near the market, and they had two children. The shop did well, but Mary never forgot her dream. Every night, after the shop closed, she read her children's school books.",
+      "Mary Walker was born in 1962 in a small village in Norfolk. Her parents were farmers, and she was the oldest of five children. She loved school, and she was always the first to arrive in the morning.",
+      "When Mary was fourteen, her father became ill. She left school and went to work on the farm with her mother. \"I cried for a week,\" she remembers. \"I wanted to be a teacher, but my family needed me.\" In the evenings, she taught her younger brothers and sisters to read.",
+      "In 1984, Mary got married and moved to Leicester. She and her husband opened a small café near the market, and they had two children. The shop did well, but Mary never forgot her dream. Every night, after the shop closed, she read her children's school books.",
       "In 2001, Mary made a big decision. She went back to school at the age of thirty-nine. She studied at night for three years, and then she took the entrance exam for a teacher training college. She passed it on her second try. In 2009, at the age of forty-seven, she graduated.",
       "Mrs Walker taught at a primary school in Leicester for thirteen years, and she retired in 2022. Now she runs free reading classes for adults in her neighbourhood. \"Some of my students are over sixty,\" she says. \"I tell them what I learned: it is never too late.\"",
     ],
@@ -41,12 +41,14 @@ export const A2_02: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
+          { q: "What was Mary like at school?", options: ["She was often late.", "She loved it and arrived early.", "She didn't like her teachers."], answer: 1 },
           { q: "Why did Mary leave school?", options: ["Her father was ill, and her family needed her.", "She didn't like school.", "She wanted to open a shop."], answer: 0 },
-          { q: "What did Mary do every night after the shop closed?", options: ["She taught adults to read.", "She cooked noodles for the next day.", "She read her children's school books."], answer: 2 },
-          { q: "What does Mrs Walker do now?", options: ["She teaches at a primary school.", "She runs free reading classes for adults.", "She works in her noodle shop."], answer: 1 },
+          { q: "What did Mary do every night after the shop closed?", options: ["She taught adults to read.", "She made food for the next day.", "She read her children's school books."], answer: 2 },
+          { q: "How old was Mary when she finished college?", options: ["thirty-nine", "forty-two", "forty-seven"], answer: 2 },
+          { q: "What does Mrs Walker do now?", options: ["She teaches at a primary school.", "She runs free reading classes for adults.", "She works in her café."], answer: 1 },
         ],
       },
       {
@@ -66,7 +68,7 @@ export const A2_02: CourseUnit = {
         title: "Complete the sentences",
         instruction: "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the text in each gap.",
         items: [
-          "Mary's parents were [[rice farmers]].",
+          "Mary's parents were [[farmers]].",
           "Mary went back to school at the age of [[thirty-nine|39]].",
           "For three years, she studied at [[night]].",
           "Mary graduated in [[2009]].",
@@ -111,7 +113,7 @@ export const A2_02: CourseUnit = {
     notice: "Find the past form of these verbs in the text: be, become, leave, go, have, make, take. Do any of them end in -ed? Now find three questions with did in the listening.",
     rules: [
       ["Regular verbs: verb + -ed", "She passed it on her second try.", "Most verbs add -ed: move → moved, pass → passed, open → opened."],
-      ["Irregular verbs: a special past form", "She left school and went to work in the rice fields", "Learn these one by one: leave → left, go → went, take → took."],
+      ["Irregular verbs: a special past form", "She left school and went to work on the farm", "Learn these one by one: leave → left, go → went, take → took."],
       ["Negative: didn't + verb", "I didn't know anyone", "Use the base verb after didn't: didn't speak, not didn't spoke."],
       ["Yes / no questions: Did + subject + verb?", "Did you like Singapore?", "Short answers: Yes, I did. / No, I didn't."],
       ["Wh- questions: question word + did + subject + verb?", "When did you come to London?", "With be, we do not use did: Where were you born? Was it hard?"],
@@ -212,25 +214,26 @@ export const A2_02: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why did Emma's family move to Singapore?", options: ["Her dad got a job there.", "Her mum found a job at a hospital.", "Emma wanted to go to an international school."], answer: 0 },
+          { q: "What did Emma learn in Singapore?", options: ["to cook", "to swim", "to speak English"], answer: 1 },
           { q: "How did Emma feel when she first came to London?", options: ["It was easy for her.", "It was hard for her.", "She was bored."], answer: 1 },
+          { q: "How did Rosie help Emma?", options: ["She showed her how to use the Tube.", "She helped her with homework.", "She took her to a swimming club."], answer: 0 },
           { q: "What was the best day of Emma's life so far?", options: ["her first day in London", "the day she met Rosie", "the day she won a swimming race"], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key Listening Part 2: Gap fill",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Place of birth: [[Perth]], Australia",
           "Year of birth: [[2009]]",
           "Age when the family moved to Singapore: [[6|six]]",
           "Mum's job: [[nurse]]",
           "First friend in London: [[Rosie]]",
-          "Last year: won a [[swimming]] race",
         ],
       },
     ],
@@ -271,76 +274,103 @@ export const A2_02: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
     part1: [
+      "What's your name? How old are you?",
       "Where were you born?",
       "Where did you grow up?",
       "Did you enjoy primary school? Why or why not?",
-      "What did you do last summer?",
+      "Tell me about something you did last summer.",
     ],
-    card: {
-      cue: "Describe an important day in your life.",
-      points: ["when it was", "where you were", "what happened"],
-      explain: "and explain how you felt.",
+    pictures: [
+      "A: starting a new school",
+      "B: learning to drive",
+      "C: moving to a new house",
+      "D: going to university",
+      "E: getting a first job",
+    ],
+    collab: {
+      task: "Here are some important events in people's lives.",
+      question: "Do you think these events are exciting? Say why or why not.",
+      prompts: ["starting a new school", "learning to drive", "moving to a new house", "going to university", "getting a first job"],
+      decide: "Which of these events do you think is the most important? Why?",
     },
-    notes: ["July 2023, I was fifteen", "high school entrance exam, studied hard, nervous", "results day: my old school, my name on the list", "phoned Mum; big family dinner", "felt: happy, proud, tired"],
     model: {
-      band: "around Band 4",
-      text:
-        "I want to talk about the day I passed my high school entrance exam. It was in July 2023, and I was fifteen.\n\nI took the exam in June, and I studied very hard for it. I was very nervous. On the day of the results, I went to my old school with my best friend. There was a long list on the wall, and I saw my name on it. I passed!\n\nI phoned my mum, and she cried a little. In the evening, my family had a big dinner at my grandparents' house.\n\nI felt very happy and proud, but also tired, because I didn't sleep much the night before. It was the best day of the year for me.",
+      band: "A2 Key: a strong answer (Grade A)",
+      text: "A: Do you think starting a new school is exciting?\nB: Yes, I do, but it's scary too. You don't know anyone. What do you think?\nA: I agree. I was very nervous on my first day. Learning to drive is exciting, because you can go anywhere.\nB: Yes! And moving to a new house is exciting, but it's a lot of work.\nA: That's true. I think going to university is the most exciting. You meet a lot of new people.\nB: Maybe. I think getting a first job is exciting, because you get money!\nA: Ha! Good point.",
     },
-    part3: [
-      "What are the most important days in a person's life?",
-      "Do families in your country often move to a new city? Why?",
+    part4: [
+      "What was the most important day in your life so far? Why?",
       "Is it a good idea to go back to school when you are older? Why?",
     ],
     phrases: [
-      "I want to talk about the day …",
-      "It was in …, and I was …",
-      "On the day of …, I went to …",
-      "In the evening, …",
-      "I felt … because …",
-      "It was the best day of …",
+      "Do you think … is exciting?",
+      "Yes, I do, but …",
+      "I was very … on my first day.",
+      "I agree. / Maybe.",
+      "I think … is the most …",
+      "Good point.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Short biography",
+        label: "Writing 1 · A2 Key Part 6 (message)",
         task: 2,
-        prompt:
-          "Write a short biography of an older person in your family, for example a grandparent. Say when and where this person was born, describe two or three important events in this person's life, and say what this person does now.",
-        target: "60–90 words",
+        prompt: "Your English friend Alex wants to know about an older person in your family. Write a message to Alex.\n\nIn your message:\n• say who the person is\n• say where and when they were born\n• say one important thing they did",
+        notes: ["who", "born", "important thing"],
+        target: "Write 25 words or more.",
         plan: [
-          { role: "Birth", idea: "When and where", develop: ["… was born in … in a village near …"] },
-          { role: "Early life", idea: "Childhood", develop: ["He / She grew up …"] },
-          { role: "Big events", idea: "Two or three events with years", develop: ["In 1972, he moved to …", "got married, had children, became …"] },
-          { role: "Now", idea: "Life today", develop: ["He retired in …", "Now he lives … / Every morning, he …"] },
+          {
+            role: "Point 1",
+            idea: "Who",
+            develop: ["I want to tell you about my grandfather, …"],
+          },
+          {
+            role: "Point 2",
+            idea: "Past simple: was born",
+            develop: ["He was born in … in …"],
+          },
+          {
+            role: "Point 3",
+            idea: "Past simple, irregular verbs",
+            develop: ["In …, he moved to … and found …"],
+          },
         ],
-        model:
-          "My grandfather, Brian Smith, was born in 1950 in a village near Derby. He grew up on a farm with his three brothers.\n\nIn 1972, he moved to London and found a job in a bicycle factory. He got married in 1976, and he had two children. Later, he became the manager of the factory.\n\nHe retired in 2010, and now he lives with my family. Every morning, he walks around the lake, and in the afternoon he teaches me to play chess.",
+        model: "Hi Alex,\n\nI want to tell you about my grandfather, Brian. He was born in a village near Derby in 1950. In 1972, he moved to London and found a job in a bicycle factory. Later, he became the manager!\n\nTom",
+        trap: "Use the past simple for finished events: was born, moved, found, became.",
       },
       {
-        label: "Writing 2 · Short story",
+        label: "Writing 2 · A2 Key Part 7 (picture story)",
         task: 2,
-        prompt: "Write a short story that begins with this sentence: \"It was my first day in a new city.\"",
-        target: "60–90 words",
+        prompt: "Look at the three pictures. Write the story shown in the pictures.\n\nPicture 1: A family is carrying boxes into a new flat in a big city. A boy looks sad.\n\nPicture 2: The boy is standing alone in a park. A girl with a football says hello.\n\nPicture 3: The boy and the girl are playing football with other children.",
+        target: "Write 35 words or more.",
         plan: [
-          { role: "Beginning", idea: "Use the first sentence; say why you were there", develop: ["My family moved from … to …"] },
-          { role: "Problem", idea: "How you felt", develop: ["I didn't know anyone.", "I was nervous."] },
-          { role: "What happened", idea: "One or two events", develop: ["At lunch, a girl came to my table …"] },
-          { role: "Ending", idea: "A happy or surprising end", develop: ["That day, I found …"] },
+          {
+            role: "Picture 1",
+            idea: "Who, where, how he felt",
+            develop: ["Leo's family moved to … He felt …"],
+          },
+          {
+            role: "Picture 2",
+            idea: "What happened",
+            develop: ["The next day, he went to the park, and a girl …"],
+          },
+          {
+            role: "Picture 3",
+            idea: "How it ended",
+            develop: ["They played … and Leo …"],
+          },
         ],
-        model:
-          "It was my first day in a new city. My family moved from Vinh to Glasgow, and I didn't know anyone.\n\nIn the morning, I went to my new school. I was nervous, so I sat at the back of the class. At lunch, a girl came to my table. Her name was Ruby. She smiled and gave me half of her sandwich.\n\nAfter school, we walked home together. That day, I found my best friend.",
-        trap: "In a story about the past, check every verb: \"I went\", \"she gave\", \"we walked\", not \"I go\", \"she give\", \"we walk\".",
+        model: "Leo's family moved to a new flat in Glasgow. Leo didn't know anyone there, and he felt sad. The next day, he went to the park alone. A girl with a football said hello and asked him to play. They played with her friends all afternoon, and Leo was happy again.",
       },
     ],
   },
 
   study: {
     grammar: [
-      ["irregular past simple", "She left school and went to work in the rice fields", "leave → left, go → went"],
+      ["irregular past simple", "She left school and went to work on the farm", "leave → left, go → went"],
       ["was born", "Mary Walker was born in 1962", "be born: always with was / were"],
       ["Did …?", "Did you like Singapore?", "Did + subject + base verb"],
       ["Wh- question", "When did you come to London?", "question word + did + subject + base verb"],

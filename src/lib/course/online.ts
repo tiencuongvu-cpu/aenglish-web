@@ -12,7 +12,7 @@ import type { Post } from "@/lib/posts";
 import { planOf } from "./framework";
 import { languageOf, refList } from "./ielts-language";
 import { numberedThrough, questionsLabel, startsOf } from "./numbering";
-import { CAMBRIDGE_TIMES } from "./cambridge";
+import { CAMBRIDGE_TIMES, collabFoot } from "./cambridge";
 import { isCambridge, unitLabel, type CambridgeSpeaking, type CourseCheck, type CourseUnit, type Exercise, type Level } from "./types";
 import { COURSE_CHECKS, COURSE_UNITS } from "./units";
 
@@ -222,26 +222,34 @@ export function unitToLessonBody(u: CourseUnit): string {
 
 const PIC = "ABCDEFG";
 
-/** Cambridge English Speaking (B2 First, C1 Advanced, C2 Proficiency) in the order of the test. */
+/** Cambridge English Speaking (A2 Key, B1 Preliminary, B2 First, C1 Advanced, C2 Proficiency) in the order of the test. */
 function cambridgeSpeaking(s: CambridgeSpeaking): string[] {
   const t = CAMBRIDGE_TIMES[s.exam];
   const pics = bullets(s.pictures.map((p, i) => `**Picture ${PIC[i]}:** ${one(p)}`));
   const c2 = s.exam === "C2 Proficiency";
-  const model = [`+ Show the model long turn (${s.model.band})`, ...s.model.text.split(/\n+/).map(one).filter(Boolean)].join("\n");
-  const longTurn = c2
-    ? [`**Part 3 · Long turn.** ${one(s.longTurn.question)}`, bullets(s.longTurn.ideas ?? []), `> ${one(s.longTurn.task)} Talk for ${t.longTurn}. Then your partner answers: “${one(s.longTurn.partner)}”`, model]
-    : [`**Part 2 · Long turn.** ${one(s.longTurn.task)} **${one(s.longTurn.question)}**`, pics, `> ${s.exam === "C1 Advanced" ? "Choose two of the pictures. " : ""}Talk for ${t.longTurn}. Then your partner answers: “${one(s.longTurn.partner)}” (${t.partner}). Record yourself and listen back.`, model];
+  const key = s.exam === "A2 Key";
+  const model = [`+ Show the ${key ? "model discussion" : "model long turn"} (${s.model.band})`, ...s.model.text.split(/\n+/).map(one).filter(Boolean)].join("\n");
+  const lt = s.longTurn;
+  const longTurn = !lt
+    ? []
+    : c2
+      ? [`**Part 3 · Long turn.** ${one(lt.question)}`, bullets(lt.ideas ?? []), `> ${one(lt.task)} Talk for ${t.longTurn}. Then your partner answers: “${one(lt.partner)}”`, model]
+      : s.exam === "B1 Preliminary"
+        ? [`**Part 2 · Long turn.** ${one(lt.task)} **${one(lt.question)}**`, pics, `> Talk about picture A for ${t.longTurn}. Your partner talks about picture B. ${one(lt.partner)} Record yourself and listen back.`, model]
+        : [`**Part 2 · Long turn.** ${one(lt.task)} **${one(lt.question)}**`, pics, `> ${s.exam === "C1 Advanced" ? "Choose two of the pictures. " : ""}Talk for ${t.longTurn}. Then your partner answers: “${one(lt.partner)}” (${t.partner}). Record yourself and listen back.`, model];
   const collab = [
-    `**${c2 ? "Part 2" : "Part 3"} · Collaborative task, with a partner.**`,
+    `**${key ? "Part 2 · Discussion" : c2 ? "Part 2 · Collaborative task" : "Part 3 · Collaborative task"}, with a partner.**`,
     ...(c2 && s.collab.first ? [`First, look at pictures A and B and talk together for about a minute: **${one(s.collab.first)}**`, pics] : []),
     `${one(s.collab.task)} **${one(s.collab.question)}**`,
+    ...(key ? [pics] : []),
     ...(s.collab.prompts ? [bullets(s.collab.prompts)] : []),
-    `> ${c2 ? `Talk together for about ${t.decide}, then: ${one(s.collab.decide)}` : `Talk together for ${t.collab}. Then you have ${t.decide} to decide: ${one(s.collab.decide)}`}`,
+    `> ${one(collabFoot(s))}`,
+    ...(key ? [model] : []),
   ];
-  const discuss = [`**${c2 ? "Part 3 · Discussion" : "Part 4 · Discussion"}.** Discuss these questions.`, bullets(s.part4)];
+  const discuss = [`**${key ? "Part 2 · The examiner's questions" : c2 ? "Part 3 · Discussion" : "Part 4 · Discussion"}.** ${key ? "Answer the questions." : "Discuss these questions."}`, bullets(s.part4)];
   return [
     `## Speaking`,
-    `> The Speaking test of Cambridge ${s.exam}. In the test you see photographs; here each picture is described in words.`,
+    `> ${s.practice ?? `The Speaking test of Cambridge ${s.exam}`}. In the test you see photographs; here each picture is described in words.`,
     `**Part 1 · Interview.** Answer the questions. Give a reason or an example each time.`,
     bullets(s.part1),
     ...(c2 ? [...collab, ...longTurn] : [...longTurn, ...collab]),

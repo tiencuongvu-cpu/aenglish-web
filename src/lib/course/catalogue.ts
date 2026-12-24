@@ -10,7 +10,8 @@ import { IELTS_FRAMEWORK } from "./framework-ielts";
 import { languageOf, shortRefs } from "./ielts-language";
 
 /** Core English B2–C2 use the Cambridge English exam formats for all four skills. */
-const CAMBRIDGE_EXAM: Record<string, string> = { B2: "B2 First", C1: "C1 Advanced", C2: "C2 Proficiency" };
+/** The Cambridge English exam whose formats each Core course follows (A1 practises A2 Key formats at A1 level). */
+const CAMBRIDGE_EXAM: Record<string, string> = { A1: "A2 Key", A2: "A2 Key", B1: "B1 Preliminary", B2: "B2 First", C1: "C1 Advanced", C2: "C2 Proficiency" };
 import type { Level } from "./types";
 import { levelColor } from "@/lib/format";
 
@@ -119,7 +120,9 @@ export function included(c: Course): string[] {
     c.series === "ielts"
       ? "Writing marked by your teacher with AI help, plus IELTS band scores from the Writing practice, marked by AI against the band descriptors"
       : CAMBRIDGE_EXAM[c.level]
-        ? `Reading, Listening, Writing and Speaking in the Cambridge ${CAMBRIDGE_EXAM[c.level]} exam formats, with Writing marked by your teacher with AI help`
+        ? c.level === "A1"
+          ? "Reading, Listening, Writing and Speaking in the style of Cambridge A2 Key, at A1 level, with Writing marked by your teacher with AI help"
+          : `Reading, Listening, Writing and Speaking in the Cambridge ${CAMBRIDGE_EXAM[c.level]} exam formats, with Writing marked by your teacher with AI help`
         : "Writing marked by your teacher with AI help",
     "Listening recordings in natural voices, and Speaking practice with feedback",
     `The ${c.series === "ielts" ? "course book" : "level book"} to read online and as a PDF to download`,
@@ -156,6 +159,8 @@ function coreUnitWeeks(level: Level, no: number, startWeek: number): Week[] {
   const t = `Unit ${no}: ${p.title}`;
   const cam = CAMBRIDGE_EXAM[level];
   const c2 = level === "C2";
+  const key = cam === "A2 Key";
+  const pet = cam === "B1 Preliminary";
   return [
     {
       no: startWeek,
@@ -178,10 +183,10 @@ function coreUnitWeeks(level: Level, no: number, startWeek: number): Week[] {
       code,
       kind: "unit",
       days: days([
-        cls("Class 3: listening and speaking", ["Listening: answer the questions, then listen with the script", "Pronunciation check", cam ? (c2 ? "Speaking Part 1 and the collaborative task with pictures, in pairs" : "Speaking Part 1 and the long turn with pictures, in pairs") : "Speaking Part 1 and the Part 2 card in pairs"], m),
+        cls("Class 3: listening and speaking", ["Listening: answer the questions, then listen with the script", "Pronunciation check", key ? "Speaking Part 1 and the Part 2 discussion with pictures, in pairs" : pet ? "Speaking Part 1 and the Part 2 photo, in pairs" : c2 ? "Speaking Part 1 and the collaborative task with pictures, in pairs" : "Speaking Part 1 and the long turn with pictures, in pairs"], m),
         hw("Listen again", ["Listen to the recording twice more, once with the script", "Listening questions online"]),
-        hw("Speaking", [cam ? `Record your long turn (${c2 ? "about 2 minutes" : "about 1 minute"})` : "Record your Part 2 long turn (1 to 2 minutes)", "Compare it with the model answer and note 3 phrases to use"]),
-        cls("Class 4: writing", [cam ? `Writing: the ${cam} Part 1 essay and Part 2 task` : `Writing: ${p.skills}`, "Plan the task together and look at the model", cam ? (c2 ? "Speaking: the long turn and discussion (Part 3)" : "Speaking: the collaborative task and discussion (Parts 3 and 4)") : "Speaking Part 3 discussion"], m),
+        hw("Speaking", [key ? "Record your answers to the Part 1 questions and what you think of each picture in Part 2" : `Record your long turn (${c2 ? "about 2 minutes" : "about 1 minute"})`, "Compare it with the model answer and note 3 phrases to use"]),
+        cls("Class 4: writing", [level === "A1" ? `Writing: ${p.skills}` : key ? "Writing: the A2 Key Part 6 message and Part 7 story" : pet ? "Writing: the B1 Preliminary Part 1 email and Part 2 article or story" : `Writing: the ${cam} Part 1 essay and Part 2 task`, "Plan the task together and look at the model", key ? "Speaking: the examiner's questions (Part 2), then the whole test in pairs" : c2 ? "Speaking: the long turn and discussion (Part 3)" : "Speaking: the collaborative task and discussion (Parts 3 and 4)"], m),
         hw("Write and hand in", ["Write the unit's writing task", "Hand it in online: your teacher marks it, with AI help"], 45),
         hw("Language to remember", ["Learn the 'Language to remember' sentences by heart", "Unit review quiz online (marks itself)"], 25),
         rest(["Rest. Read your teacher's feedback before the next class."]),

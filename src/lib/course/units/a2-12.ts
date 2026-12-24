@@ -8,14 +8,14 @@ export const A2_12: CourseUnit = {
   title: "Friends and feelings",
   theme: "Relationships",
   topic: "society",
-  ielts: "Speaking Part 2 starter: talk for one minute",
+  ielts: "A2 Key Reading Part 3 and Listening Parts 2–3; Speaking: interview and a discussion; Writing: a Part 6 message and a Part 7 story",
   goals: [
     "read a letter and a reply on a problem page and understand the advice",
     "use -ed and -ing adjectives (bored, boring) correctly",
     "use verb + -ing (enjoy doing) and verb + to (want to do)",
     "understand a conversation between two friends about a problem",
     "use your voice to show feelings like surprise, sadness and excitement",
-    "talk about a good friend for one minute, and write a reply to a problem and a short story",
+    "talk with a partner about things friends do together (A2 Key Speaking), and write a message and a picture story",
   ],
 
   warmup: {
@@ -41,10 +41,12 @@ export const A2_12: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
+          { q: "How long have Hannah and Nina been friends?", options: ["since primary school", "since this year", "since the drama club started"], answer: 0 },
           { q: "Why is Hannah unhappy?", options: ["She has too much homework.", "Her best friend spends time with other people.", "She doesn't like the drama club."], answer: 1 },
+          { q: "What happened last week?", options: ["Nina forgot to invite Hannah to her party.", "Hannah and Nina had an argument.", "Hannah joined the drama club."], answer: 0 },
           { q: "What does Kate say about Hannah's feelings?", options: ["They are normal.", "They are silly.", "They will never change."], answer: 0 },
           { q: "What is Kate's advice?", options: ["Wait and say nothing.", "Find a new best friend.", "Talk to Nina and try something new."], answer: 2 },
         ],
@@ -209,21 +211,22 @@ export const A2_12: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why did Lily and Sarah fall out?", options: ["Lily broke Sarah's piano.", "Lily didn't go to Sarah's concert.", "Sarah forgot Lily's birthday."], answer: 1 },
+          { q: "Where was Lily on Saturday?", options: ["at the music school", "at her cousin's house", "at home"], answer: 1 },
           { q: "How did Lily feel at school today?", options: ["excited", "bored", "embarrassed"], answer: 2 },
           { q: "What is Jack's idea?", options: ["Write Sarah a card.", "Send Sarah a quick message.", "Wait for Sarah to call."], answer: 0 },
+          { q: "How does Lily feel at the end?", options: ["still very sad", "much better", "angry with Jack"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "Sentence completion",
-        instruction: "Listen again. Complete the sentences. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key Listening Part 2: Gap fill",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Sarah's piano concert was on [[Saturday]].",
-          "Lily was at her [[cousin's]] house and didn't check her phone.",
           "Sarah's message said: \"Thanks for [[nothing]].\"",
           "Jack thinks Sarah is [[disappointed]], not just angry.",
           "Sarah's next concert is next month, on the [[fifteenth|15th]].",
@@ -268,71 +271,93 @@ export const A2_12: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
     part1: [
+      "What's your name? Where do you live?",
       "Do you have a lot of friends?",
       "What do you usually do with your friends?",
-      "How do you feel when you meet new people?",
       "Do you prefer to chat online or to meet face to face? Why?",
+      "Tell me about your best friend.",
     ],
-    card: {
-      cue: "Describe a good friend. Talk for one minute.",
-      points: ["who this person is", "how you met", "what you enjoy doing together"],
-      explain: "and explain why this person is a good friend.",
+    pictures: [
+      "A: chatting online",
+      "B: meeting at a café",
+      "C: playing video games together",
+      "D: doing homework together",
+      "E: going to a concert",
+    ],
+    collab: {
+      task: "Here are some things friends do together.",
+      question: "Do you enjoy doing these things with friends? Say why or why not.",
+      prompts: ["chatting online", "meeting at a café", "playing video games", "doing homework", "going to a concert"],
+      decide: "Which of these things is the best way to spend time with a friend? Why?",
     },
-    notes: ["Joe: classmate, friends 5 years", "met: first day, secondary school", "I felt lonely + nervous; he lent me a pen", "enjoy: playing chess, cycling round Richmond Park", "why: funny, patient, listens when I'm worried"],
     model: {
-      band: "around Band 4",
-      text:
-        "I want to talk about my friend Joe. He is my classmate, and we have been friends for five years. We met on my first day at secondary school. I didn't know anyone, and I felt very lonely and nervous. Joe sat next to me and he lent me a pen. Then we started talking, and he was really friendly.\n\nNow we enjoy playing chess together, and at the weekend we like cycling around Richmond Park.\n\nJoe is a good friend because he is funny and patient. When I am worried about something, he always listens to me. I think everybody needs a friend like Joe.",
+      band: "A2 Key: a strong answer (Grade A)",
+      text: "A: Do you enjoy chatting online with your friends?\nB: Yes, I do. I've chatted with my best friend every evening for years! What about you?\nA: Sometimes, but I prefer meeting at a café. It's better face to face.\nB: That's true. Do you enjoy playing video games together?\nA: Not really. I'm not very good at them. I like doing homework with friends, because we help each other.\nB: Me too. And concerts are amazing! I went to one last month.\nA: Lucky you!",
     },
-    part3: [
-      "Is it easy to make new friends at a new school? Why or why not?",
-      "What makes a good friend?",
-      "Is it a good idea to make friends online?",
-    ],
+    part4: ["Is it easy to make new friends at a new school? Why or why not?", "Is it a good idea to make friends online? Why?"],
     phrases: [
-      "I want to talk about …",
-      "We have been friends for …",
-      "We met …",
-      "We enjoy … -ing together.",
-      "… is a good friend because …",
-      "When I am worried about something, …",
+      "Do you enjoy … -ing?",
+      "I've … for years!",
+      "I prefer …, because …",
+      "It's better face to face.",
+      "Not really. I'm not very good at …",
+      "Lucky you!",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Reply to a problem",
+        label: "Writing 1 · A2 Key Part 6 (message)",
         task: 2,
-        prompt:
-          "Read this letter to a problem page: \"I moved to a new school last month. I don't know anyone, and at break time I feel lonely and bored. I want to make friends, but I'm shy. What should I do? Nick, York.\" Write a reply to Nick. Say that the feelings are normal, give two pieces of advice, and end in a friendly way.",
-        target: "60–90 words",
+        prompt: "You forgot to go to your friend Sarah's concert. Write a message to Sarah.\n\nIn your message:\n• say sorry\n• explain what happened\n• suggest something you can do together",
+        notes: ["sorry", "what happened", "suggest"],
+        target: "Write 25 words or more.",
         plan: [
-          { role: "Opening", idea: "Thank the writer; the feelings are normal", develop: ["Thank you for your letter.", "it's normal to feel …"] },
-          { role: "Advice 1", idea: "Join a club", develop: ["try to + verb", "people who enjoy doing the same things"] },
-          { role: "Advice 2", idea: "Start a conversation", develop: ["don't wait for …", "ask a simple question"] },
-          { role: "Close", idea: "Encourage; sign off", develop: ["Be patient, and good luck!", "Best wishes,"] },
+          {
+            role: "Point 1",
+            idea: "Say sorry",
+            develop: ["I'm so sorry about …"],
+          },
+          {
+            role: "Point 2",
+            idea: "Explain",
+            develop: ["I was at … and I didn't …"],
+          },
+          {
+            role: "Point 3",
+            idea: "Suggest",
+            develop: ["Can I …? / Why don't we …?"],
+          },
         ],
-        model:
-          "Dear Nick,\n\nThank you for your letter. Starting at a new school is not easy, and it's normal to feel lonely at first. Here is my advice. First, try to join a club. If you like sport, music or art, you will meet people who enjoy doing the same things. Second, don't wait for other students to talk to you. Ask a classmate a simple question, for example about homework. Most people are happy to help. Be patient, and good luck!\n\nBest wishes,\nKate",
-        trap: "After try (when you mean make an effort) use to + verb: \"try to join a club\". After enjoy use -ing: \"enjoy doing\".",
+        model: "Hi Sarah,\n\nI'm so sorry about your concert. I was at my cousin's house, and I didn't check my phone. Can I come and listen to you play at home this weekend? I promise I'll be at your next concert!\n\nLily",
+        trap: "Verb patterns: forget to go, promise to be, enjoy playing.",
       },
       {
-        label: "Writing 2 · Short story",
+        label: "Writing 2 · A2 Key Part 7 (picture story)",
         task: 2,
-        prompt:
-          "Write a short story that ends with these words: \"… and that is how we became best friends.\" Say what happened and how you felt.",
-        target: "70–90 words",
+        prompt: "Look at the three pictures. Write the story shown in the pictures.\n\nPicture 1: A girl drops her lunch tray in the school canteen. Everyone is looking at her.\n\nPicture 2: Another girl comes to help her pick up the food.\n\nPicture 3: The two girls are sitting together and drawing in a sketchbook.",
+        target: "Write 35 words or more.",
         plan: [
-          { role: "Start", idea: "Where and when; how you felt", develop: ["On my first day …", "I was very nervous."] },
-          { role: "Problem", idea: "Something went wrong", develop: ["I dropped …", "I felt so embarrassed."] },
-          { role: "Help", idea: "Someone helped you", develop: ["Then a girl / boy called … came to help me."] },
-          { role: "End", idea: "Use the last words", develop: ["… and that is how we became best friends."] },
+          {
+            role: "Picture 1",
+            idea: "Who, where, what happened",
+            develop: ["On her first day at …, Zara …"],
+          },
+          {
+            role: "Picture 2",
+            idea: "Someone helped",
+            develop: ["Then a girl called …"],
+          },
+          {
+            role: "Picture 3",
+            idea: "How it ended",
+            develop: ["… and that is how they became best friends."],
+          },
         ],
-        model:
-          "On my first day at my new school, I was very nervous. At lunch, I dropped my tray, and my rice went everywhere. Everyone laughed, and I felt so embarrassed. Then a girl called Mia came to help me. She picked up my bowl and said, \"Don't worry. I did the same thing last year!\" We started talking, and I was surprised because she loved drawing too. After lunch, she showed me her sketchbook, and that is how we became best friends.",
-        trap: "Use -ed adjectives for how people feel: \"I felt so embarrassed\", not \"I felt so embarrassing\".",
+        model: "On her first day at a new school, Zara dropped her lunch tray in the canteen. Everyone looked at her, and she felt so embarrassed. Then a girl called Mia came and helped her. They started talking, and Mia loved drawing too. After lunch, they drew together, and that is how they became best friends.",
       },
     ],
   },
@@ -355,7 +380,7 @@ export const A2_12: CourseUnit = {
     phrases: ["spend all her free time", "make friends", "a quiet moment", "without getting angry", "try something new", "say sorry", "I feel really bad about it", "I feel much better now"],
     sentences: [
       "I miss spending time with you.",
-      "Most people are happy to help.",
+      "Then a girl called Mia came and helped her.",
       "I feel much better now.",
     ],
   },
@@ -376,5 +401,5 @@ export const A2_12: CourseUnit = {
     },
   ],
 
-  vnTip: "Luyện IELTS Speaking Part 2: nhìn thẻ đề, ghi 5 ý ngắn trong 1 phút, rồi bấm giờ và nói liên tục 1 phút. Ghi âm và nghe lại: bạn đã dùng đúng -ed / -ing chưa? Giọng có lên xuống tự nhiên không?",
+  vnTip: "Luyện Speaking Part 2 của A2 Key với bạn: lần lượt hỏi nhau về 5 hoạt động, mỗi câu trả lời thêm một lý do với because, rồi chọn hoạt động bạn thích nhất. Ghi âm và nghe lại: bạn đã dùng đúng -ed / -ing chưa? Giọng có lên xuống tự nhiên không?",
 };

@@ -8,14 +8,14 @@ export const A2_05: CourseUnit = {
   title: "Journeys",
   theme: "Travel",
   topic: "places",
-  ielts: "Speaking starter: tell a short story about a past journey (Part 1 answers and a first Part 2 card)",
+  ielts: "A2 Key Reading Part 3 and Listening Parts 2–3; Speaking: interview and a discussion; Writing: a Part 6 message and a Part 7 story",
   goals: [
     "read a travel story and follow the order of events",
     "use the past continuous and the past simple to tell a story",
     "talk about transport and travel problems",
     "understand a conversation about a difficult bus journey",
     "stress the important words in a sentence",
-    "tell and write a short story about a journey",
+    "talk with a partner about ways to travel (A2 Key Speaking), and write a message and a picture story",
   ],
 
   warmup: {
@@ -35,19 +35,20 @@ export const A2_05: CourseUnit = {
       "The train was delayed by two hours. While I was waiting, I met an old man from Shropshire. He was carrying a big bag of oranges for his grandchildren, so I helped him with his luggage. We talked about our families until the train finally arrived at nine o'clock.",
       "Early the next morning, something strange happened. I was brushing my teeth when the train suddenly stopped. After a storm in the night, a big tree was lying across the railway line. The passengers waited for three hours while workers cut the tree. Some people were getting angry, but my new friend gave everyone oranges. Soon everybody was laughing and sharing food.",
       "We arrived in Inverness at four in the afternoon, seven hours late. My uncle was driving to the station to meet me when his car got a flat tyre. So I took a taxi, but there was a terrible traffic jam near the river, and I almost missed dinner.",
-      "When I finally walked into the house, my grandmother was cooking my favourite noodle soup, and the whole family was waiting for me. It was a long, tiring journey, but I will never forget it. And every Christmas, the old man and I still send each other messages.",
+      "When I finally walked into the house, my grandmother was cooking my favourite shepherd's pie, and the whole family was waiting for me. It was a long, tiring journey, but I will never forget it. And every Christmas, the old man and I still send each other messages.",
     ],
     words: 0,
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why was the platform crowded?", options: ["There was only one train that day.", "A lot of people were going home for Christmas.", "The train to Inverness was cancelled."], answer: 1 },
           { q: "How did Hannah help the old man?", options: ["She helped him with his luggage.", "She gave him some oranges.", "She bought him a ticket."], answer: 0 },
           { q: "Why did the train stop in the morning?", options: ["There was a problem with the engine.", "Some workers were getting on the train.", "A tree was lying across the railway line."], answer: 2 },
-          { q: "Who was waiting for Hannah at the house?", options: ["only her grandmother", "her whole family", "the old man from Shropshire"], answer: 1 },
+          { q: "Why didn't Hannah's uncle meet her at the station?", options: ["His car had a flat tyre.", "He forgot the time.", "He was cooking dinner."], answer: 0 },
+          { q: "What happens every Christmas now?", options: ["Hannah takes the same train.", "Hannah and the old man send each other messages.", "The old man visits Hannah's family."], answer: 1 },
         ],
       },
       {
@@ -209,21 +210,22 @@ export const A2_05: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "How does Joe feel about the journey?", options: ["He enjoyed it.", "He thinks it was terrible.", "He thinks it was boring."], answer: 1 },
           { q: "What was the problem with the bus?", options: ["It had a flat tyre.", "The engine stopped working.", "The driver was ill."], answer: 0 },
           { q: "What happened to Joe's backpack?", options: ["He left it on the bus.", "The driver put it in a taxi.", "Another passenger took it by mistake."], answer: 2 },
+          { q: "Who gave Joe the backpack?", options: ["his sister", "his friend", "his mum"], answer: 0 },
+          { q: "How will Joe probably travel next time?", options: ["by night bus", "by plane", "by train"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key Listening Part 2: Gap fill",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "The bus left at: [[ten|10]] o'clock",
-          "Weather on the mountain road: it was [[raining]] hard",
           "Time to change the tyre: about one [[hour]]",
           "Colour of the backpack: dark [[green]]",
           "Length of the journey: [[nine|9]] hours",
@@ -268,69 +270,87 @@ export const A2_05: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
     part1: [
+      "What's your name? Where do you live?",
       "How do you usually travel to school or work?",
       "Do you like travelling by bus or by train? Why?",
       "Where did you go on your last holiday?",
-      "Do you prefer travelling alone or with friends?",
+      "Tell me about a long journey you went on.",
     ],
-    card: {
-      cue: "Describe a journey that you remember.",
-      points: ["where you were going", "how you travelled", "what happened on the way"],
-      explain: "and say why you remember it.",
+    pictures: ["A: travelling by plane", "B: travelling by train", "C: travelling by bus", "D: travelling by bike", "E: travelling by boat"],
+    collab: {
+      task: "Here are some different ways to travel.",
+      question: "Do you like travelling in these ways? Say why or why not.",
+      prompts: ["by plane", "by train", "by bus", "by bike", "by boat"],
+      decide: "Which way of travelling is the best for a long journey? Why?",
     },
-    notes: ["cousin's wedding in Liverpool, two years ago", "by coach with my mum: cheap, quite fast", "heavy rain, big traffic jam on the motorway", "phone battery died: talked to the girl next to me", "arrived late, missed the start; now good friends"],
     model: {
-      band: "around Band 4",
-      text:
-        "I want to talk about a journey to Liverpool two years ago. I was going to my cousin's wedding with my mum. We went by coach, because it is cheap and quite fast. Usually it takes about two hours. But on that day, it was raining very hard, and there was a big traffic jam on the motorway. While we were sitting in the traffic, my phone battery died, so I talked to the girl next to me. She was very friendly. We arrived late, and we missed the start of the wedding. I remember this journey because it was funny, and now the girl is my good friend.",
+      band: "A2 Key: a strong answer (Grade A)",
+      text: "A: Do you like travelling by plane?\nB: Yes, I do. It's fast, and you can watch films. Do you?\nA: Not really. I was flying to Spain last year when there was a storm. It was scary! I prefer trains.\nB: Trains are nice, because you can walk around. But buses are cheaper.\nA: That's true, but they're slow. I love cycling, but not for a long journey!\nB: Me neither. What about boats?\nA: I don't like boats. I feel sick on them.",
     },
-    part3: [
-      "Is it better to travel by train or by bus in your country? Why?",
-      "Why do so many people travel at Christmas?",
-      "What can people do to enjoy a long journey?",
-    ],
+    part4: ["Why do so many people travel at Christmas?", "What can people do to enjoy a long journey?"],
     phrases: [
-      "I want to talk about …",
-      "It was … when …",
-      "While we were …, …",
-      "Suddenly, …",
-      "In the end, …",
-      "I remember this journey because …",
+      "Do you like travelling by …?",
+      "It's fast / cheap / slow.",
+      "I was … when …",
+      "I prefer …, because …",
+      "Me neither.",
+      "I feel sick on …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · A short story",
+        label: "Writing 1 · A2 Key Part 6 (message)",
         task: 2,
-        prompt:
-          "Write a short story for your class magazine. Your story must begin with this sentence: \"It was raining hard when I left the house.\" Say what happened on your journey and how it ended.",
-        target: "70–90 words",
+        prompt: "Yesterday you were late for a meeting with your friend Jack. Write a message to Jack.\n\nIn your message:\n• say sorry\n• explain what happened\n• suggest another day to meet",
+        notes: ["sorry", "what happened", "another day"],
+        target: "Write 25 words or more.",
         plan: [
-          { role: "Opening", idea: "Set the scene", develop: ["Use the past continuous for the background: it was raining, people were waiting"] },
-          { role: "Problem", idea: "What went wrong?", develop: ["Use when / while: I was walking … when …", "Use the past simple for the main events"] },
-          { role: "Ending", idea: "How did it end?", develop: ["Then …, In the end, …", "Say how you felt"] },
+          {
+            role: "Point 1",
+            idea: "Say sorry",
+            develop: ["I'm really sorry about yesterday."],
+          },
+          {
+            role: "Point 2",
+            idea: "Past continuous + past simple",
+            develop: ["I was cycling to the café when …"],
+          },
+          {
+            role: "Point 3",
+            idea: "A suggestion",
+            develop: ["Are you free on …?"],
+          },
         ],
-        model:
-          "It was raining hard when I left the house. I was walking to the bus stop when a car drove through a big puddle, and my clothes got wet. While I was standing at the bus stop, my bus went past! It was too crowded, so it didn't stop. I waited for twenty minutes. Then a kind old lady gave me her umbrella and a tissue. In the end, I arrived at school late and wet, but I was smiling.",
-        trap: "Don't write every verb in the past continuous. Use it for the background (It was raining), and use the past simple for the main events (my bus went past, I waited).",
+        model: "Hi Jack,\n\nI'm really sorry about yesterday. I was cycling to the café when my bike got a flat tyre, and my phone battery died. Are you free on Saturday afternoon? Let's meet at the same café!\n\nNick",
+        trap: "Use the past continuous for the longer action and the past simple for what happened: I was cycling when my bike got a flat tyre.",
       },
       {
-        label: "Writing 2 · Email",
+        label: "Writing 2 · A2 Key Part 7 (picture story)",
         task: 2,
-        prompt:
-          "Yesterday you were late for a meeting with your friend Jack because of a travel problem. Write an email to Jack. Say sorry, explain what happened, and suggest another day to meet.",
-        target: "60–80 words",
+        prompt: "Look at the three pictures. Write the story shown in the pictures.\n\nPicture 1: A boy is waiting at a bus stop in the rain. His bus is driving past.\n\nPicture 2: An old woman at the bus stop is giving him her umbrella.\n\nPicture 3: The boy arrives at school late and wet, but he is smiling.",
+        target: "Write 35 words or more.",
         plan: [
-          { role: "Opening", idea: "Say sorry", develop: ["I'm really sorry about yesterday."] },
-          { role: "What happened", idea: "Explain the problem", develop: ["I was cycling … when …", "While I was waiting, …"] },
-          { role: "Suggestion", idea: "Another day", develop: ["Are you free on …?", "Let's meet at …"] },
-          { role: "Close", idea: "Sign off", develop: ["Best wishes,"] },
+          {
+            role: "Picture 1",
+            idea: "Past continuous: the background",
+            develop: ["Sam was waiting at the bus stop when …"],
+          },
+          {
+            role: "Picture 2",
+            idea: "What happened",
+            develop: ["While he was standing there, …"],
+          },
+          {
+            role: "Picture 3",
+            idea: "How it ended",
+            develop: ["In the end, …"],
+          },
         ],
-        model:
-          "Hi Jack,\n\nI'm really sorry about yesterday. I was cycling to the café when my bike got a flat tyre. I pushed it to a repair shop, but there was a long queue. While I was waiting, my phone battery died, so I couldn't call you. When I finally arrived, you weren't there.\n\nAre you free on Saturday afternoon? Let's meet at the same café. The coffee is on me!\n\nBest wishes,\nNick",
+        model: "It was raining hard. Sam was waiting at the bus stop when his bus drove past. It didn't stop, because it was too crowded. While he was standing in the rain, a kind old woman gave him her umbrella. In the end, he arrived at school late and wet, but he was smiling.",
       },
     ],
   },

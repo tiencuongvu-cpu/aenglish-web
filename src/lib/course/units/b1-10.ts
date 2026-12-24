@@ -8,14 +8,14 @@ export const B1_10: CourseUnit = {
   title: "Spend or save?",
   theme: "Money and shopping",
   topic: "society",
-  ielts: "Writing Task 2: an introduction to the discussion essay; reading a survey report",
+  ielts: "B1 Preliminary Reading Part 3 and Listening Parts 3–4; Speaking: interview and a photograph; Writing: a Part 1 email and a Part 2 story",
   goals: [
     "read a survey report about how young people spend and save money",
     "use verb + -ing and verb + to-infinitive correctly (enjoy shopping, decide to save)",
     "follow a radio discussion about pocket money and complete notes",
     "say large numbers and percentages clearly",
-    "talk about something you saved money to buy",
-    "write an email giving advice about money and a short discussion essay",
+    "describe a photograph and discuss ways to save money (B1 Preliminary Speaking Parts 2–3)",
+    "write a B1 Preliminary email giving advice about money and a story",
   ],
 
   warmup: {
@@ -33,7 +33,7 @@ export const B1_10: CourseUnit = {
     paras: [
       "How do young British people manage their money? Last autumn, a student research group at a university in London decided to find out. They asked 1,200 people aged between sixteen and twenty-four in London and Glasgow to answer twenty questions about spending and saving. Here are some of the main results.",
       "First, the good news: most young people want to save. 72% of the people in the survey said they tried to put some money aside every month, and almost half had a clear goal, such as a laptop, a car or a course abroad. However, only 35% managed to save regularly. \"I always plan to save, but at the end of the month there's nothing left,\" one twenty-year-old student explained.",
-      "So where does the money go? Food and drink came first. On average, the people in the survey spent 38% of their money on eating out, coffee and milk tea. Clothes came second, at 21%, followed by phone bills and apps at 15%. Many people admitted that they enjoyed meeting friends in cafés more than buying things. \"A coffee is a small price for an afternoon with my friends,\" said Jane, nineteen.",
+      "So where does the money go? Food and drink came first. On average, the people in the survey spent 38% of their money on eating out, coffee and bubble tea. Clothes came second, at 21%, followed by phone bills and apps at 15%. Many people admitted that they enjoyed meeting friends in cafés more than buying things. \"A coffee is a small price for an afternoon with my friends,\" said Jane, nineteen.",
       "Online shopping is a big part of the story. Nearly two out of three people said they bought something online at least once a week, and 40% admitted buying things they did not really need during big online sales. Several people said they kept checking shopping apps late at night. \"The app sends me a message about a sale, and I can't stop looking,\" said Adam, twenty-two. \"Then I remember that I can't afford to buy anything!\"",
       "The survey also asked how people learned about money. Only 18% had studied money management at school, but most of them said they would like to know more. Many had learned from their parents. \"My mum taught me to write down everything I spend,\" said Lily, seventeen. \"It's boring, but it works. I've stopped buying snacks I don't need.\"",
       "What can young people do to save more? The research group suggests making a simple plan at the start of each month and keeping savings in a separate account. They also recommend waiting twenty-four hours before buying anything that costs more than £20. \"If you still want it the next day, buy it,\" says the group's leader. \"If you've forgotten about it, you didn't need it.\"",
@@ -42,17 +42,19 @@ export const B1_10: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "B1 Preliminary Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "Who answered the survey questions?", options: ["students at one university", "young people in two cities", "parents and their children"], answer: 1 },
-          { q: "What did people spend most of their money on?", options: ["food and drink", "clothes", "phone bills and apps"], answer: 0 },
-          { q: "What does the research group suggest?", options: ["deleting all shopping apps", "never buying anything online", "waiting a day before buying something expensive"], answer: 2 },
+          { q: "Who answered the survey questions?", options: ["students at one university", "young people in two cities", "parents and their children", "teachers in London"], answer: 1 },
+          { q: "What does the survey show about saving?", options: ["Most young people do not want to save.", "Most want to save, but many do not manage to.", "Most save money every month.", "Only students save money."], answer: 1 },
+          { q: "What did people spend most of their money on?", options: ["food and drink", "clothes", "phone bills and apps", "online courses"], answer: 0 },
+          { q: "What does Adam say about shopping apps?", options: ["He has deleted them all.", "He only uses them during sales.", "Their messages make him keep looking.", "He uses them to save money."], answer: 2 },
+          { q: "What does the research group suggest?", options: ["deleting all shopping apps", "never buying anything online", "waiting a day before buying something expensive", "asking parents for advice"], answer: 2 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -66,7 +68,7 @@ export const B1_10: CourseUnit = {
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs C, D and F from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Where the money goes",
@@ -84,7 +86,7 @@ export const B1_10: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "The survey had [[twenty questions|20 questions]] about spending and saving.",
@@ -226,24 +228,27 @@ export const B1_10: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "B1 Preliminary Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why did Mrs Miller start giving Joe pocket money?", options: ["He asked for it every day.", "She wanted him to learn to make choices.", "All his friends had pocket money."], answer: 1 },
+          { q: "What did Joe do in the first few months?", options: ["He saved most of it.", "He spent almost all of it.", "He gave some to his friends."], answer: 1 },
           { q: "Who suggested making a budget?", options: ["Joe's teacher", "Joe's friends", "Joe's mum"], answer: 2 },
+          { q: "How long will it take Joe to save for the guitar?", options: ["about a month", "about six months", "about a year"], answer: 2 },
           { q: "What does Mrs Miller think about mistakes with money?", options: ["It is better to make small mistakes when you are young.", "Teenagers should never make mistakes with money.", "Parents should pay for their children's mistakes."], answer: 0 },
+          { q: "How can Joe get extra money?", options: ["by helping at home", "by asking his mum", "by working in a shop"], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B1 Preliminary Listening Part 3: Gap fill",
+        instruction: "For each question, write the correct answer in the gap. Write one or two words or a number or a date or a time.",
         items: [
           "Pocket money: £[[50|fifty]] a month",
           "Joe also uses it to pay for his [[bus]] card",
           "Money he tries to save: [[20|twenty]] per cent",
           "Saving for: a second-hand [[guitar]]",
-          "Saved so far: £[[130|one hundred and thirty]]",
+          "Saved so far: £[[130|a hundred and thirty|one hundred and thirty]]",
           "Extra money: £5 for cleaning the [[kitchen]]",
         ],
       },
@@ -284,70 +289,112 @@ export const B1_10: CourseUnit = {
   },
 
   speaking: {
+    exam: "B1 Preliminary",
     part1: [
+      "What's your name? Where do you live?",
       "Do you like going shopping? Why or why not?",
       "What did you spend your pocket money on when you were a child?",
-      "Do you prefer paying with cash or with your phone?",
-      "Is it easy for young people to save money in your country?",
+      "Do you prefer paying with cash or with your phone? Why?",
+      "Is it easy for young people to save money where you live?",
     ],
-    card: {
-      cue: "Describe something that you saved money to buy.",
-      points: ["what it was", "how long it took to save the money", "how you saved"],
-      explain: "and explain how you felt when you finally bought it.",
+    pictures: [
+      "A teenage girl is standing in a clothes shop and looking at the price on a jacket. She looks surprised, and her friend is laughing.",
+      "A young man is sitting at a desk at home with a notebook, a calculator and a pile of receipts. He is writing something down carefully.",
+    ],
+    longTurn: {
+      task: "Now, I'd like each of you to talk on your own about something. I'm going to give each of you a photograph and I'd like you to talk about it.",
+      question: "Tell us what you can see in your photograph.",
+      partner: "",
     },
-    notes: ["blue mountain bike, Year 8", "cost £300, parents paid half", "about 10 months", "stopped buying snacks, helped at aunt's shop", "felt proud, still use it"],
+    collab: {
+      task: "A young person wants to save money for a holiday. Here are some ideas that could help.",
+      question: "Talk together about how much each idea would help.",
+      prompts: [
+        "getting a part-time job",
+        "cooking at home",
+        "selling old things online",
+        "walking instead of taking the bus",
+        "keeping a spending diary",
+      ],
+      decide: "Which idea would help the most?",
+    },
     model: {
-      band: "around Band 6",
-      text:
-        "I'm going to talk about a bicycle that I saved up for when I was in Year 8. It was a blue mountain bike, and I wanted it because my school was quite far from my house, and I was tired of waiting for my dad to take me.\n\nThe bike cost three hundred pounds, which was a lot of money for me. My parents agreed to pay half if I managed to save the other half.\n\nIt took me about ten months. First, I stopped buying snacks after school, which was really hard because all my friends did it. I also helped at my aunt's shop on Sunday mornings, and she paid me ten pounds each time. I wrote everything in a notebook, so I could see the number going up.\n\nWhen I finally bought the bike, I felt really proud of myself. I still use it today, and every time I ride it, I remember how hard I worked for it.",
+      band: "B1 Preliminary: a strong answer (Grade A)",
+      text: "In my photograph, there's a teenage girl in a clothes shop. She's holding a jacket and looking at the price, and she looks really surprised. I think it's much more expensive than she expected.\n\nHer friend is standing next to her and laughing. Maybe she thinks the jacket is too expensive too, or maybe she's laughing at her friend's face. Behind them, I can see lots of clothes on the shelves, so it might be quite a big shop.\n\nThis happens to me a lot! I usually check prices online before I go shopping.",
     },
-    part3: [
+    part4: [
       "Why do some people find it difficult to save money?",
       "Should parents give children pocket money, or should children work for it?",
       "How has online shopping changed the way people spend money?",
+      "Is it better to buy cheap things or expensive things that last longer? Why?",
     ],
     phrases: [
-      "I'm going to talk about…",
-      "It cost…, which was…",
-      "It took me about… to…",
-      "First, I stopped… / I also started…",
-      "I decided to… / I managed to…",
-      "When I finally…, I felt…",
+      "She looks really …",
+      "I think it's much more … than she expected.",
+      "Maybe …, or maybe …",
+      "It might be …",
+      "This happens to me a lot!",
+      "I usually … before I …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email",
+        label: "Writing 1 · B1 Preliminary Part 1 (email)",
         task: 2,
-        prompt:
-          "Your cousin Felix has just started university in London. In an email, Felix tells you that he has already spent most of his money for the month. Write a reply. In your email, say that you understand the problem, give two or three pieces of advice, and tell Felix about something that helped you.",
-        target: "100–140 words",
+        prompt: "Read this email from your English-speaking friend Felix and the notes you have made.\n\nFrom: Felix\n\nHi! University is great, but I have a problem. (1)\n\nI've already spent most of my money for this month! (2)\n\nHow can I spend less? (3)\n\nDid anything help you when you were a student? (4)\n\nFelix",
+        notes: ["Ask what", "Don't worry", "Give advice", "Tell him"],
+        instruction: "Write your email to Felix using all the notes.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Opening", idea: "Thank Felix; show you understand", develop: ["Don't worry, it happens to everyone"] },
-          { role: "Advice", idea: "Two or three ideas", develop: ["try to + verb", "avoid + -ing", "I'd suggest + -ing"] },
-          { role: "Your experience", idea: "Something that helped you", develop: ["I decided to…", "I managed to…"] },
-          { role: "Close", idea: "Offer help; sign off", develop: ["let me know if you need help", "Best wishes,"] },
+          {
+            role: "Opening",
+            idea: "Reply to notes 1 and 2",
+            develop: ["Don't worry, it happens to everyone!"],
+          },
+          {
+            role: "Note 3",
+            idea: "Two pieces of advice",
+            develop: ["First, try to …", "I'd also suggest …"],
+          },
+          {
+            role: "Note 4",
+            idea: "Something that helped you",
+            develop: ["When I was a student, I decided to …", "I managed to …"],
+          },
+          {
+            role: "Close",
+            idea: "Offer help and sign off",
+            develop: ["Good luck!", "Best wishes,"],
+          },
         ],
-        model:
-          "Hi Felix,\n\nThanks for your email. Don't worry, it happens to everyone in their first month! London is full of cafés and shops, so it's easy to spend too much.\n\nHere's my advice. First, try to make a simple budget at the start of every month and write down everything you buy. Second, avoid eating out every day. Cooking with your roommates is much cheaper, and it's fun. I'd also suggest turning off messages from shopping apps.\n\nWhen I was a student, I decided to keep my savings in a separate bank account. I couldn't spend that money easily, so I managed to save quite a lot by the end of the year.\n\nGood luck, and let me know if you need help!\n\nBest wishes,\nSarah",
+        model: "Hi Felix,\n\nDon't worry, it happens to everyone in their first month! London is full of cafés and shops, so it's easy to spend too much.\n\nHere's my advice. First, try to make a simple budget at the start of every month. Second, avoid eating out every day. Cooking with your flatmates is much cheaper, and it's fun.\n\nWhen I was a student, I decided to keep my savings in a separate bank account. I couldn't spend that money easily, so I managed to save quite a lot.\n\nGood luck!\n\nBest wishes,\nSarah",
+        trap: "Verb patterns: try to make, avoid eating, suggest turning off, decide to keep, manage to save.",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (short version): discussion essay",
+        label: "Writing 2 · B1 Preliminary Part 2 (story)",
         task: 2,
-        prompt:
-          "Some people think that young people should save as much money as they can. Others believe that young people should spend their money on experiences, such as travel, while they are young. Discuss both views and give your own opinion.",
-        target: "120–150 words at B1 (the real test asks for at least 250 words)",
+        prompt: "Your English teacher has asked you to write a story.\n\nYour story must begin with this sentence:\n\nI had saved for a whole year, and at last I had enough money.\n\nWrite your story.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Intro", idea: "Give both views in your own words; say what the essay will do", develop: ["Some people believe…, while others think…", "This essay will discuss both views before giving my own opinion."] },
-          { role: "Body 1", idea: "View 1: saving", develop: ["ready for problems: losing a job, becoming ill", "plan to buy a home"] },
-          { role: "Body 2", idea: "View 2: experiences", develop: ["travel teaches you to solve problems", "memories last a lifetime"] },
-          { role: "Conclusion", idea: "Your opinion", develop: ["In my opinion, … both", "put aside part of their income, e.g. 20%"] },
+          {
+            role: "Beginning",
+            idea: "Use the first sentence; what you wanted to buy",
+            develop: ["I had always wanted …"],
+          },
+          {
+            role: "Middle",
+            idea: "What happened in the shop",
+            develop: ["When I got to the shop, …", "I couldn't afford …"],
+          },
+          {
+            role: "End",
+            idea: "How it ended and how you felt",
+            develop: ["In the end, I decided to …", "I felt …"],
+          },
         ],
-        model:
-          "Some people believe that young people should save most of their money, while others think they should spend it on experiences like travelling. This essay will discuss both views before giving my own opinion.\n\nOn the one hand, saving money has clear benefits. Young people who save regularly are ready for problems, such as losing a job or becoming ill. They can also plan to buy a home or start a business in the future.\n\nOn the other hand, experiences can be very valuable. Travelling to new places teaches young people to solve problems and understand other cultures, and these memories last a lifetime.\n\nIn my opinion, young people should do both. They should put aside part of their income every month, for example 20%, and use some of the rest to enjoy experiences while they are young.",
-        trap: "In a discussion essay, the introduction should give BOTH views and say what the essay will do. Do not write only about one side, and keep your own opinion for the end (or say it briefly in the introduction).",
+        model: "I had saved for a whole year, and at last I had enough money. I had always wanted a second-hand guitar, and I knew exactly which one I wanted to buy.\n\nWhen I got to the music shop, the guitar was still there. But then I saw a sign: the price had gone up by forty pounds! I couldn't afford it, and I nearly cried.\n\nThe owner saw my face and asked me what was wrong. I told him that I had saved for a year. He smiled and said he would keep the old price for me. I walked home with the guitar, feeling like the happiest person in the world.",
       },
     ],
   },

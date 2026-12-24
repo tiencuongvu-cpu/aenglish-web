@@ -8,7 +8,7 @@ export const B1_TEST: CourseCheck = {
   title: "End-of-level test",
   covers: "Units 1–12",
   intro:
-    "This test checks the language and IELTS skills from Units 1–12. It takes about 90 minutes: reading (20 minutes), language exercises (35 minutes), writing (25 minutes), and a short three-part speaking test with your teacher. The pass mark is 60%. The language exercises start easy and get harder.",
+    "This test checks the language and exam skills from Units 1–12. It takes about 90 minutes: reading (20 minutes), language exercises (35 minutes) and writing (35 minutes), followed by a speaking test of about 12 minutes with a partner and your teacher. The reading, speaking and writing follow the Cambridge B1 Preliminary format. Work without a dictionary or your notes. The pass mark is 60%. The language exercises start easy and get harder.",
 
   reading: {
     title: "The bus that teaches",
@@ -18,30 +18,24 @@ export const B1_TEST: CourseCheck = {
       "The bus was bought with money that was raised online. More than 1,500 people donated, and a local garage repaired the engine for free. The seats were taken out, and shelves and tables were put in. Solar panels were added to the roof, so the laptops can be charged even in villages with no electricity.",
       "Each visit lasts two days. In the mornings, children borrow books and join reading groups. In the afternoons, older students learn basic computer skills, while adults can take free classes in English or farming. \"Before the bus came, I had never used a computer,\" says Mia Thompson, a fourteen-year-old student. \"Now I've been learning to type, and I want to become a nurse.\"",
       "Not everything has been easy. Since the project began, the number of villages on the route has risen from three to eleven, but the number of volunteers has stayed almost the same. Fuel prices have also increased sharply, and the bus needs regular repairs. However, Maya is not planning to give up. \"If we find more volunteers, we'll be able to visit every village twice a month,\" she says.",
-      "Next year, the team is going to start a second bus in Lai Chloe. Maya also hopes to train local young people as teachers, so that the project does not always depend on volunteers from the city. \"A bus can bring books,\" she says, \"but people are the real teachers.\"",
+      "Next year, the team is going to start a second bus in Fort William. Maya also hopes to train local young people as teachers, so that the project does not always depend on volunteers from the city. \"A bus can bring books,\" she says, \"but people are the real teachers.\"",
     ],
     tasks: [
       {
-        kind: "headings",
-        title: "A. IELTS Reading: Matching headings",
-        instruction: "Choose the correct heading for paragraphs B, C and E from the list of headings. There are more headings than paragraphs.",
-        headings: [
-          "How the bus was changed",
-          "A long road to books",
-          "Problems, but no plans to stop",
-          "A new bus for the city",
-          "Two busy days in a village",
-          "Why children leave school early",
-        ],
+        kind: "choice",
+        title: "Questions 1–5: B1 Preliminary Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { para: "Paragraph B", answer: 1 },
-          { para: "Paragraph C", answer: 0 },
-          { para: "Paragraph E", answer: 2 },
+          { q: "Why did Maya Smith start Book Bus?", options: ["She wanted to sell her old bus.", "She wanted children in remote areas to have the chances she had.", "She wanted to find work as a teacher again.", "She wanted to travel round the Highlands."], answer: 1 },
+          { q: "What does Maya say about the library she went to as a child?", options: ["It was closed after heavy rain.", "It was more than fifty kilometres away.", "It was far, but at least it was there.", "It had no books for children."], answer: 2 },
+          { q: "How was the bus changed?", options: ["A local garage paid for new seats.", "The seats were replaced with shelves and tables.", "A new engine was bought online.", "Computers were built into the roof."], answer: 1 },
+          { q: "What has been the biggest problem for the project?", options: ["Children do not want to borrow books.", "The number of volunteers has not grown with the route.", "The villages do not want the bus to visit.", "The laptops often stop working."], answer: 1 },
+          { q: "What does Maya hope to do in the future?", options: ["sell the bus and buy a newer one", "train local young people as teachers", "visit every village every week", "stop using volunteers from the city"], answer: 1 },
         ],
       },
       {
         kind: "tfng",
-        title: "B. IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -53,12 +47,12 @@ export const B1_TEST: CourseCheck = {
       },
       {
         kind: "gaps",
-        title: "C. IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "The bus carries more than [[3,000|3000]] books.",
           "In some villages, the roads are often closed after [[heavy rain]].",
-          "Next year, the team is going to start a second bus in [[Lai Chloe]].",
+          "Next year, the team is going to start a second bus in [[Fort William]].",
         ],
       },
     ],
@@ -152,22 +146,24 @@ export const B1_TEST: CourseCheck = {
   ],
 
   speaking: [
-    "Part 1: Do you work or are you a student? What do you enjoy about it?",
-    "Part 1: How has your neighbourhood changed in recent years?",
-    "Part 1: How often do you use social media? What do you use it for?",
-    "Part 2: Describe a skill you have been learning recently. You should say what the skill is, how you have been learning it, how well you can do it now, and explain why you want to learn it.",
-    "Part 3: Should schools teach more practical skills, such as cooking or managing money? Why?",
-    "Part 3: How will technology change the way people learn in the future?",
+    "Part 1 (interview): Where do you live? What do you like about it?",
+    "Part 1 (interview): How has your neighbourhood changed in recent years?",
+    "Part 1 (interview): How often do you use social media? What do you use it for?",
+    "Part 2 (photograph, described in words): Candidate A: your photograph shows a young woman teaching an older man to use a laptop in a library. Candidate B: your photograph shows some teenagers cooking together in a school kitchen. Talk about your photograph for about one minute.",
+    "Part 3 (collaborative task): A school wants students to learn more practical skills. Here are some ideas: cooking, managing money, first aid, repairing a bike and growing vegetables. Talk together for 2–3 minutes about how useful each skill would be, and then decide which skill students should learn first.",
+    "Part 4 (discussion): Should schools teach more practical skills, such as cooking or managing money? Why?",
+    "Part 4 (discussion): Who taught you the most useful thing you know?",
+    "Part 4 (discussion): How will technology change the way people learn in the future?",
   ],
 
   writing: {
     prompt:
-      "Some people think that all young people should spend a year doing voluntary work before they go to university. Do you agree or disagree? Give reasons and examples from your own knowledge or experience. (A short version of IELTS Writing Task 2.)",
-    target: "130–160 words at B1 (the real test asks for at least 250 words)",
+      "B1 Preliminary Part 1 (email). Read this email from your English-speaking friend Alex and the notes you have made.\n\nFrom: Alex\n\nHi! Guess what? I've decided to do some volunteering in the summer holidays. (1: Great!)\n\nI'd like to help children or old people, but I'm not sure which. (2: Advise him)\n\nHave you ever done anything like this? (3: Tell him)\n\nWould you like to join me? (4: Yes, because …)\n\nAlex\n\nWrite your email to Alex using all the notes. Write about 100 words.",
+    target: "about 100 words in about 20 minutes (B1 Preliminary Part 1: the model has about 110 words)",
     model:
-      "Many young people go straight from school to university. In my opinion, a year of voluntary work before university is a good idea, although it should not be compulsory.\n\nFirstly, volunteering teaches skills that are not learnt in the classroom. For example, a student who helps in a village school has to plan lessons, solve problems and work in a team. These skills will be useful in any job.\n\nSecondly, young people who volunteer often understand their own country better. If a student from London spends a year in the mountains, they will see how other people live, and they may choose a more useful career.\n\nHowever, some families cannot afford to support their children for an extra year, so the government should not force everyone to do it.\n\nIn conclusion, I believe a voluntary year has many benefits, but it should be a choice, not a rule.",
+      "Hi Alex,\n\nThat's great news! I think volunteering is a brilliant way to spend the holidays.\n\nIf I were you, I'd help children. You're really good at sports, so you could help at a holiday football club. Old people's homes need help too, but you'd probably have more fun with kids.\n\nLast summer, I helped at a reading club in our local library. I read stories to young children twice a week, and I loved it.\n\nI'd love to join you, because I've been looking for something useful to do this summer. Let's talk about it on Saturday!\n\nSee you soon,\nSam",
   },
 
   vnTip:
-    "Phân bổ thời gian: đọc lướt cả bài trước khi làm Matching headings, vì mỗi đoạn chỉ có một ý chính. Với Sentence completion, chép đúng từ trong bài và kiểm tra giới hạn số từ. Ở phần viết, dành 3 phút cuối để soát lỗi: -s của động từ, thì quá khứ, và mạo từ a / an / the.",
+    "Phân bổ thời gian: đọc lướt cả bài trước, rồi đọc kỹ từng câu hỏi trắc nghiệm, vì ba phương án sai thường có từ giống trong bài nhưng sai ý. Với Sentence completion, chép đúng từ trong bài và kiểm tra giới hạn số từ. Ở phần viết, dành 3 phút cuối để soát lỗi: -s của động từ, thì quá khứ, và mạo từ a / an / the.",
 };

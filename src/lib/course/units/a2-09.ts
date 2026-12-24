@@ -8,14 +8,14 @@ export const A2_09: CourseUnit = {
   title: "Get active",
   theme: "Sport",
   topic: "health",
-  ielts: "Speaking Part 1 starter: talk about sport with one reason and one example",
+  ielts: "A2 Key Reading Part 3 and Listening Parts 2–3; Speaking: interview and a discussion; Writing: a Part 6 message and a Part 7 story",
   goals: [
     "read a short article about a young swimmer and find key facts",
     "use superlatives (the fastest, the most important) to compare people and things",
     "use adverbs of manner (carefully, fast, well) to say how people do things",
     "understand a phone call to a sports centre and write down prices and times",
     "say consonant clusters (str-, spl-, -sts) without adding a vowel",
-    "talk about a sport you enjoy, and write a short description and an email",
+    "talk with a partner about sports (A2 Key Speaking), and write a message and a picture story",
   ],
 
   warmup: {
@@ -41,12 +41,14 @@ export const A2_09: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "What did Ruby do last Sunday?", options: ["She won a medal for Britain.", "She broke a city record.", "She started swimming."], answer: 1 },
+          { q: "Who taught Ruby to swim?", options: ["her dad", "her coach", "her teacher"], answer: 0 },
           { q: "Why does Mr Wallace think Ruby is a good swimmer?", options: ["She is the tallest girl in the team.", "She trains with her dad in the sea.", "She works hard and listens carefully."], answer: 2 },
           { q: "How did Ruby feel before the race?", options: ["nervous", "bored", "angry"], answer: 0 },
+          { q: "What does Ruby want to do next year?", options: ["finish school", "swim in the national championships", "teach young swimmers"], answer: 1 },
         ],
       },
       {
@@ -203,32 +205,33 @@ export const A2_09: CourseUnit = {
       ["Max", "Oh, I'm a student. Is there a running track?"],
       ["Receptionist", "Yes, there's a track outside, next to the football pitch. The track is free for everyone."],
       ["Max", "Free? Brilliant! And where exactly are you?"],
-      ["Receptionist", "We're on Rosie Sen Street, opposite the city stadium. You can't miss us."],
+      ["Receptionist", "We're on Rose Street, opposite the city stadium. You can't miss us."],
       ["Max", "Perfect. Thanks very much."],
       ["Receptionist", "You're welcome. And don't forget to bring your student card!"],
     ],
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why is Max calling?", options: ["to book a football match", "to ask for information about the centre", "to get a job at the gym"], answer: 1 },
+          { q: "What sport do Max and his friends love?", options: ["football", "swimming", "badminton"], answer: 2 },
+          { q: "What does the receptionist say about the gym?", options: ["It is the biggest in the area.", "It is closed on Sundays.", "It is on the first floor."], answer: 0 },
           { q: "Which thing is free?", options: ["the running track", "the gym", "the badminton courts"], answer: 0 },
           { q: "What must Max bring?", options: ["some money", "a photo", "his student card"], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key Listening Part 2: Gap fill",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Badminton court: £[[12|twelve]] an hour",
           "Quietest time: the [[afternoon]], between two and four",
           "Gym: on the [[second|2nd]] floor",
           "Gym for students: £[[25|twenty-five]] a month",
           "Running track: next to the football [[pitch]]",
-          "Address: Rosie Sen Street, opposite the city [[stadium]]",
         ],
       },
     ],
@@ -269,70 +272,87 @@ export const A2_09: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
     part1: [
+      "What's your name? Where do you live?",
       "Do you like sport? Why or why not?",
-      "What sports are popular in your country?",
       "How often do you do exercise?",
       "Where do people do sport in your town?",
+      "Tell me about a sport you played at school.",
     ],
-    card: {
-      cue: "Describe a sport or activity you enjoy.",
-      points: ["what it is", "where and when you do it", "who you do it with"],
-      explain: "and explain why you enjoy it.",
+    pictures: ["A: swimming", "B: playing football", "C: running", "D: playing badminton", "E: going to the gym"],
+    collab: {
+      task: "Here are some different sports and activities.",
+      question: "Do you like doing these sports? Say why or why not.",
+      prompts: ["swimming", "football", "running", "badminton", "the gym"],
+      decide: "Which of these sports is the best for staying healthy? Why?",
     },
-    notes: ["badminton", "sports centre near home, Tue + Sat evening", "with cousin Hannah, sometimes Dad", "Hannah = best player, moves quickly; me: slowly", "why: fun, healthy, relax after work"],
     model: {
-      band: "around Band 4",
-      text:
-        "I want to talk about badminton. It is the most popular sport in my family. I play it at a sports centre near my home, every Tuesday and Saturday evening.\n\nI usually play with my cousin Hannah, and sometimes my dad plays with us. Hannah is the best player. She moves very quickly and she hits the shuttlecock really hard. I play more slowly, but I am getting better.\n\nI enjoy badminton because it is fun and it is good for my health. After a long day at work, I feel tired, but when I play, I forget my problems and I can relax. So badminton is my favourite activity.",
+      band: "A2 Key: a strong answer (Grade A)",
+      text: "A: Do you like swimming?\nB: Yes, I love it. It's the most relaxing sport, I think. What about you?\nA: I can't swim very well. I like football more, because I play with my friends.\nB: Football's fun, but it's the most dangerous! Do you like running?\nA: Not really. It's the most boring sport for me. Badminton is better.\nB: I agree. And the gym? I think it's too expensive.\nA: Yes, and running outside is free!",
     },
-    part3: [
-      "Do you think children do enough sport today?",
-      "Is it better to do sport in a team or alone? Why?",
-      "Why do some people not like sport?",
-    ],
+    part4: ["Do you think children do enough sport today? Why?", "Is it better to do sport in a team or alone? Why?"],
     phrases: [
-      "I want to talk about …",
-      "It is the most popular … in …",
-      "I usually play with …",
-      "… is the best player. She / He …",
-      "I enjoy it because …",
-      "After a long day, …",
+      "Do you like …?",
+      "It's the most … sport, I think.",
+      "I like … more, because …",
+      "It's the most boring …",
+      "… is better.",
+      "I agree.",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Description",
+        label: "Writing 1 · A2 Key Part 6 (message)",
         task: 2,
-        prompt:
-          "Your school website wants short texts about places to do sport. Write a description of the best place to do sport in your town. Say where it is, what people can do there and the best time to go.",
-        target: "60–80 words",
+        prompt: "Your English friend Sam wants to join a sports club in your town. Write a message to Sam.\n\nIn your message:\n• say which club is the best\n• say when it meets\n• say why it is good",
+        notes: ["which club", "when", "why"],
+        target: "Write 25 words or more.",
         plan: [
-          { role: "Opening", idea: "Name the place", develop: ["The best place to … is …", "It is the biggest …"] },
-          { role: "Facilities", idea: "What people can do there", develop: ["a running track, courts, an outdoor gym"] },
-          { role: "Time and people", idea: "The best time to go; what people do", develop: ["adverbs: walk slowly, run fast"] },
-          { role: "Close", idea: "One more good point", develop: ["It is free! / Everyone can …"] },
+          {
+            role: "Point 1",
+            idea: "A superlative",
+            develop: ["The best club is …"],
+          },
+          {
+            role: "Point 2",
+            idea: "Time and place",
+            develop: ["It meets every … at …"],
+          },
+          {
+            role: "Point 3",
+            idea: "Why, with an adverb",
+            develop: ["The coach explains everything clearly."],
+          },
         ],
-        model:
-          "The best place to do sport in my town is Elm Park. It is the biggest park in the area, and it has a running track, two basketball courts and a small outdoor gym. The best time to go is early in the morning, when the air is the coolest. Older people walk slowly around the lake, and young people run fast on the track. Everyone can exercise there happily, and it is free!",
-        trap: "Don't write \"the most big\" or \"the goodest\". Write \"the biggest\" and \"the best\". After a verb, use an adverb: \"walk slowly\", not \"walk slow\".",
+        model: "Hi Sam,\n\nThe best club is the Richmond Running Club. It meets every Saturday at six in the morning, next to the lake. The coach is very friendly and explains everything clearly. Come with me this Saturday!\n\nAva",
+        trap: "Adjective or adverb? The coach is clear (adjective). She explains clearly (adverb).",
       },
       {
-        label: "Writing 2 · Email",
+        label: "Writing 2 · A2 Key Part 7 (picture story)",
         task: 2,
-        prompt:
-          "Your English friend Sam is coming to live in London and wants to join a sports club. Write an email to Sam. Tell Sam about a club you know, say when and where it meets, and explain why it is good.",
-        target: "60–90 words",
+        prompt: "Look at the three pictures. Write the story shown in the pictures.\n\nPicture 1: A girl is standing nervously at the start of a race. There are lots of people watching.\n\nPicture 2: She is running fast, and she is behind the other runners.\n\nPicture 3: She is crossing the finish line first, and her friends are cheering.",
+        target: "Write 35 words or more.",
         plan: [
-          { role: "Opening", idea: "Answer Sam's question", develop: ["You asked about …", "I think the best one for you is …"] },
-          { role: "Details", idea: "When and where it meets", develop: ["every Saturday at six", "next to the lake"] },
-          { role: "Why it is good", idea: "Two reasons", develop: ["The coach is friendly and explains clearly.", "breakfast together after the run"] },
-          { role: "Close", idea: "Invite Sam; sign off", develop: ["Come with me this Saturday!", "Best wishes,"] },
+          {
+            role: "Picture 1",
+            idea: "Who, where, feelings",
+            develop: ["Jess was at the start of …. She felt …"],
+          },
+          {
+            role: "Picture 2",
+            idea: "Adverbs: how she ran",
+            develop: ["She started slowly, but …"],
+          },
+          {
+            role: "Picture 3",
+            idea: "How it ended",
+            develop: ["In the end, …"],
+          },
         ],
-        model:
-          "Hi Sam,\n\nYou asked about sports clubs. I think the best one for you is the Richmond Running Club. It meets every Saturday at six in the morning, next to the lake. The runs are about five kilometres, so they aren't the longest, and people run slowly at the start. The coach is really friendly and explains everything clearly. After the run, everyone has breakfast together. Come with me this Saturday!\n\nBest wishes,\nAva",
+        model: "Jess was at the start of the school race. There were lots of people, and she felt very nervous. She started slowly, and the other runners were in front of her. But then she ran faster and faster. In the end, she crossed the finish line first, and her friends cheered loudly.",
       },
     ],
   },

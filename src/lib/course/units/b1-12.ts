@@ -8,14 +8,14 @@ export const B1_12: CourseUnit = {
   title: "Trends and changes",
   theme: "Society",
   topic: "society",
-  ielts: "Writing Task 1: a line graph; the language of change and contrast",
+  ielts: "B1 Preliminary Reading Part 3 and Listening Parts 3–4; Speaking: interview and a photograph; Writing: a Part 1 email and a Part 2 story",
   goals: [
     "read an article about how daily life in a town has changed and understand the main trends",
     "describe changes with verbs and adverbs (rose sharply) and adjectives and nouns (a sharp rise)",
     "compare two trends with while, whereas, although, however and in contrast",
     "understand a teacher's advice about a line graph and complete notes",
     "stress words like increase and decrease correctly as nouns and as verbs",
-    "write an email about changes and a short line graph report",
+    "write a B1 Preliminary email about changes and a story",
   ],
 
   warmup: {
@@ -42,17 +42,19 @@ export const B1_12: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "B1 Preliminary Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "What did the town council publish this year?", options: ["a plan for new bus routes", "ten years of survey results together", "a report about the library café"], answer: 1 },
-          { q: "What happened to cash payments after 2020?", options: ["They rose slightly.", "They stayed the same.", "They dropped sharply."], answer: 2 },
-          { q: "What is the researcher's main point in the last paragraph?", options: ["Numbers do not always explain why things change.", "There will be no cash in the town in ten years.", "Online shopping will stop growing."], answer: 0 },
+          { q: "What did the town council publish this year?", options: ["a plan for new bus routes", "ten years of survey results together", "a report about the library café", "a guide to paying by phone"], answer: 1 },
+          { q: "What happened to cash payments after 2020?", options: ["They rose slightly.", "They stayed the same.", "They dropped sharply.", "They went up and down."], answer: 2 },
+          { q: "What does Mrs Robinson say about food?", options: ["Her family never orders food online.", "Eating dinner together at home is still very important.", "She cooks less than she did ten years ago.", "Ordering food is cheaper than cooking."], answer: 1 },
+          { q: "Why did visits to the library start to rise again?", options: ["It opened a café and a games room for teenagers.", "It stayed open later in the evening.", "It started lending e-books.", "The town built a new library."], answer: 0 },
+          { q: "What is the researcher's main point in the last paragraph?", options: ["Numbers do not always explain why things change.", "There will be no cash in the town in ten years.", "Online shopping will stop growing.", "Surveys are a waste of money."], answer: 0 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -66,7 +68,7 @@ export const B1_12: CourseUnit = {
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs B, D and E from the list of headings. There are more headings than paragraphs.",
         headings: [
           "A big change in how people pay",
@@ -84,7 +86,7 @@ export const B1_12: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Even street sellers now have a [[QR code]] next to their prices.",
@@ -206,9 +208,9 @@ export const B1_12: CourseUnit = {
 
   listening: {
     title: "Writing class: talking about a line graph",
-    context: "You will hear an IELTS writing teacher, Ms Clarke, talking to her student Henry about a line graph. The graph shows the number of visitors to three places in Northbridge, a city, from 2016 to 2024 (practice data).",
+    context: "You will hear a writing teacher, Ms Clarke, talking to her student Henry about a line graph. The graph shows the number of visitors to three places in Northbridge, a city, from 2016 to 2024 (practice data).",
     speakers: {
-      "Ms Clarke": "female, British, IELTS writing teacher, encouraging",
+      "Ms Clarke": "female, British, writing teacher, encouraging",
       "Henry": "male, seventeen-year-old student, a little unsure",
     },
     script: [
@@ -233,18 +235,21 @@ export const B1_12: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "B1 Preliminary Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
+          { q: "What does Ms Clarke ask Henry to look at first?", options: ["the biggest numbers", "the most important trend", "the first year on the graph"], answer: 1 },
           { q: "Which place had the biggest increase in visitors?", options: ["the zoo", "the water park", "the science museum"], answer: 1 },
+          { q: "What happened to the zoo?", options: ["It went up and down a lot.", "It lost visitors gradually.", "It stayed the same."], answer: 1 },
+          { q: "What does Ms Clarke think about the science museum?", options: ["It is boring.", "It is stable.", "It is the most important part of the graph."], answer: 1 },
           { q: "What does Ms Clarke say about Henry's first draft?", options: ["It described every year.", "It had no numbers.", "It was too short."], answer: 0 },
           { q: "Where should the overview go?", options: ["at the end of the report", "in the conclusion", "straight after the introduction"], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B1 Preliminary Listening Part 3: Gap fill",
+        instruction: "For each question, write the correct answer in the gap. Write one or two words or a number or a date or a time.",
         items: [
           "The numbers on the graph are in [[thousands]]",
           "Water park visitors in 2016: [[40,000|forty thousand|40000]]",
@@ -290,83 +295,106 @@ export const B1_12: CourseUnit = {
   },
 
   speaking: {
+    exam: "B1 Preliminary",
     part1: [
+      "What's your name? Where do you live?",
       "How has your town changed in the last few years?",
       "Do you use cash as often as you did five years ago?",
-      "Do you think you spend too much time on your phone?",
+      "Do you think you spend too much time on your phone? Why?",
       "What new habit have you started recently?",
     ],
-    card: {
-      cue: "Describe a change in the way people in your town or city do something.",
-      points: ["what the change is", "when it started", "how people feel about it"],
-      explain: "and explain whether you think it is a good change.",
+    pictures: [
+      "An old man is paying for vegetables at a market stall with his phone. The young stallholder is showing him where to hold it, and they are both laughing.",
+      "A busy library has a café on one side. Some teenagers are playing a board game at a table, and an older woman is reading a newspaper near the window.",
+    ],
+    longTurn: {
+      task: "Now, I'd like each of you to talk on your own about something. I'm going to give each of you a photograph and I'd like you to talk about it.",
+      question: "Tell us what you can see in your photograph.",
+      partner: "",
     },
-    notes: ["buying food: market → delivery apps", "about 5 years ago, rose sharply in 2020", "my mum: vegetables on phone, market at weekend", "young people love apps; older people prefer market", "mostly good, but small sellers may lose jobs"],
+    collab: {
+      task: "A town wants to make life better for the people who live there. Here are some ideas.",
+      question: "Talk together about how each idea would change people's lives.",
+      prompts: ["more bus routes", "a bigger library", "more cycle lanes", "a weekly market", "free Wi-Fi in the town centre"],
+      decide: "Which idea would make the biggest difference?",
+    },
     model: {
-      band: "around Band 6",
-      text:
-        "I'm going to talk about how people in my neighbourhood in Lewisham buy food. When I was a child, almost everyone went to the local market every morning. My grandmother went there every day, even when it was raining.\n\nThe change started about five years ago, when food delivery apps became popular. The number of people using them rose sharply in 2020, because people didn't want to go out. Since then, it hasn't really gone down. For example, my mum now orders vegetables and meat on her phone, and she only goes to the market at the weekend.\n\nPeople have different opinions about this. Young people and busy parents love the apps because they save time. In contrast, older people like my grandmother still prefer the market, because they can choose the food themselves and chat with the sellers.\n\nOverall, I think it's mostly a good change, although I feel a bit sad about it. If fewer people go to the market, some small sellers might lose their jobs.",
+      band: "B1 Preliminary: a strong answer (Grade A)",
+      text: "In my photograph, an old man is buying vegetables at a market stall. He's holding his phone near a little machine, so I think he's paying by phone.\n\nThe young woman behind the stall is showing him what to do. Maybe it's his first time, because he looks a bit unsure. But they're both laughing, so it seems like a friendly market.\n\nThis picture shows how much life has changed. A few years ago, everybody paid in cash at markets. Now even my grandmother pays with her phone, although she still keeps some coins in her bag.",
     },
-    part3: [
+    part4: [
       "Why do you think some people find it hard to accept change?",
       "What changes in daily life do you think we will see in the next twenty years?",
       "Is it important for older people to learn new technology? Why or why not?",
+      "Has the town where you live changed for the better or for the worse? Why?",
     ],
     phrases: [
-      "The change started about … ago, when …",
-      "The number of … rose sharply / fell slightly",
-      "Since then, …",
-      "In contrast, …",
-      "Although …, …",
-      "Overall, I think …",
+      "He's holding …, so I think …",
+      "Maybe it's his first time, because …",
+      "It seems like …",
+      "This picture shows how much … has changed.",
+      "A few years ago, …",
+      "Now even …, although …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email",
+        label: "Writing 1 · B1 Preliminary Part 1 (email)",
         task: 2,
-        prompt:
-          "You are the leader of your school's English club. Your teacher, Mr Saunders, has asked you to write an email about how the number of members has changed this school year. Club members: September 20, December 35, March 28, May 30. In your email, describe the changes, give reasons, and suggest one idea for next year.",
-        target: "100–140 words",
+        prompt: "Read this email from your English-speaking friend Mr Saunders and the notes you have made.\n\nFrom: Mr Saunders\n\nDear Gemma,\n\nCould you tell me how the English club has changed this year? (1)\n\nWhy do you think the numbers changed? (2)\n\nDo you have any ideas for next year? (3)\n\nCould you send me this before Friday? (4)\n\nBest wishes,\nMr Saunders\n\nClub members: September 20, December 35, March 28, May 30",
+        notes: ["Describe the changes", "Give reasons", "Suggest …", "Yes"],
+        instruction: "Write your email to Mr Saunders using all the notes.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Opening", idea: "Say why you are writing", develop: ["I'm writing to tell you how…"] },
-          { role: "Changes", idea: "Describe the numbers", develop: ["rose sharply to…, fell to…", "Since then, it has gone up slightly"] },
-          { role: "Reasons", idea: "Why the numbers changed", develop: ["mainly because…", "Although…, …"] },
-          { role: "Suggestion and close", idea: "One idea for next year; sign off", develop: ["I would like to suggest…", "Best wishes,"] },
+          {
+            role: "Opening",
+            idea: "Say why you are writing",
+            develop: ["I'm writing to tell you how …"],
+          },
+          {
+            role: "Notes 1 and 2",
+            idea: "The changes with numbers and reasons",
+            develop: ["The number rose sharply to …, mainly because …", "However, it fell to … when …"],
+          },
+          {
+            role: "Note 3",
+            idea: "One idea for next year",
+            develop: ["For next year, I would like to suggest …"],
+          },
+          {
+            role: "Note 4 and close",
+            idea: "Confirm, formal ending",
+            develop: ["I hope this is useful.", "Best wishes,"],
+          },
         ],
-        model:
-          "Dear Mr Saunders,\n\nI'm writing to tell you how our English club has changed this school year.\n\nIn September, we had only 20 members. The number rose sharply to 35 in December, mainly because we started a film night every Friday. However, it fell to 28 in March, when many students were busy with exams. Since then, it has gone up slightly, and we now have 30 members.\n\nAlthough we have fewer members than in December, the students who come are very active. For example, they have been writing a short club newspaper every month.\n\nFor next year, I would like to suggest a speaking competition with another school. I think it would attract new members.\n\nBest wishes,\nGemma",
-        trap: "\"fell to 28\" gives the final number; \"fell by 7\" gives the size of the change. Do not mix up to and by.",
+        model: "Dear Mr Saunders,\n\nI'm writing to tell you how our English club has changed this year.\n\nIn September, we had only 20 members. The number rose sharply to 35 in December, mainly because we started a film night every Friday. However, it fell to 28 in March, when many students were busy with exams. Since then, it has gone up slightly, and we now have 30 members.\n\nFor next year, I would like to suggest a speaking competition with another school. I think it would attract new members.\n\nI hope this is useful.\n\nBest wishes,\nGemma",
+        trap: "Choose the main changes: the start, the highest point, the fall and the end. Give a reason for each with because or when.",
       },
       {
-        label: "Writing 2 · IELTS Task 1 (short version): line graph",
-        task: 1,
-        prompt:
-          "The line graph below shows the number of paper books, e-books and audiobooks borrowed from Northfield City Library between 2014 and 2024 (practice data; the points on the graph are given in the table). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
-        table: {
-          caption: "Items borrowed from Northfield City Library (thousands per year)",
-          head: ["Year", "Paper books", "E-books", "Audiobooks"],
-          rows: [
-            ["2014", "200", "20", "5"],
-            ["2016", "190", "40", "8"],
-            ["2018", "170", "70", "10"],
-            ["2020", "120", "130", "15"],
-            ["2022", "130", "150", "30"],
-            ["2024", "125", "155", "50"],
-          ],
-        },
-        target: "120–150 words at B1 (the real test asks for at least 150 words)",
+        label: "Writing 2 · B1 Preliminary Part 2 (story)",
+        task: 2,
+        prompt: "Your English teacher has asked you to write a story.\n\nYour story must begin with this sentence:\n\nWhen I went back to my home town after five years, I hardly recognised it.\n\nWrite your story.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Intro", idea: "Say what the graph shows, in your own words", develop: ["shows → how many … were borrowed from … between 2014 and 2024"] },
-          { role: "Overview", idea: "The main trends, no numbers", develop: ["paper books: less popular", "e-books and audiobooks: much more popular; e-books top by the end"] },
-          { role: "Body 1", idea: "Paper books", develop: ["200 → 170 (steadily) → 120 in 2020 (sharply)", "130 in 2022, 125 in 2024"] },
-          { role: "Body 2", idea: "E-books and audiobooks", develop: ["e-books 20 → 155; overtook paper books in 2020", "audiobooks: always the lowest, 5 → 50, sharpest rise after 2020"] },
+          {
+            role: "Beginning",
+            idea: "Use the first sentence; what had changed",
+            develop: ["The old … had gone, and there was …"],
+          },
+          {
+            role: "Middle",
+            idea: "Something that had not changed; a person",
+            develop: ["Then I saw …", "Although …, …"],
+          },
+          {
+            role: "End",
+            idea: "How you felt",
+            develop: ["In the end, I realised …"],
+          },
         ],
-        model:
-          "The line graph shows how many paper books, e-books and audiobooks were borrowed from Northfield City Library between 2014 and 2024.\n\nOverall, paper books became less popular, whereas e-books and audiobooks became much more popular. By the end of the period, e-books were the most borrowed type of item.\n\nIn 2014, 200,000 paper books were borrowed. This number fell steadily to 170,000 in 2018 and then dropped sharply to 120,000 in 2020. After that, it rose slightly to 130,000 in 2022 and ended at 125,000 in 2024.\n\nIn contrast, e-book borrowing rose dramatically, from only 20,000 to 155,000, and it overtook paper books in 2020. Audiobooks were the least popular item throughout the period, although they grew from 5,000 to 50,000, with the sharpest rise after 2020.",
-        trap: "The years are finished, so use the past simple: fell, rose, overtook (NOT has fallen). Check every number against the table, and do not describe every point: choose the start, the end and the biggest changes.",
+        model: "When I went back to my home town after five years, I hardly recognised it. The old bus station had gone, and there was a shiny shopping centre in its place. Even the corner shop where I used to buy sweets had become a phone shop.\n\nI felt a bit sad as I walked down the high street. Then I saw the library. Although it had a new café, the building was exactly the same. Inside, Mrs Dale, the librarian, was still there, and she remembered my name.\n\nIn the end, I realised that a town can change a lot, but it's the people who make it home.",
       },
     ],
   },
@@ -376,7 +404,7 @@ export const B1_12: CourseUnit = {
       ["verb + adverb", "This figure fell steadily for five years", "rise / fall / increase + sharply, steadily, slightly, gradually"],
       ["from … to …", "increased dramatically, from 5% in 2015 to 55% in 2025", "from = the start, to = the end"],
       ["whereas + clause", "Car ownership rose gradually, from 64% of families to 76%, whereas the number of bicycles fell by half", "compare two trends in one sentence"],
-      ["In contrast, + new sentence", "In contrast, e-book borrowing rose dramatically", "start a new sentence that shows the opposite trend"],
+      ["In contrast, + new sentence", "In contrast, visits to the town library fell sharply until 2021", "start a new sentence that shows the opposite trend"],
     ],
     vocab: [
       ["figure", "a number in official information"],
@@ -387,7 +415,7 @@ export const B1_12: CourseUnit = {
       ["recover", "go back up after a fall"],
     ],
     phrases: ["fell steadily", "dropped sharply", "rose gradually", "increased dramatically", "fell by half", "went up and down", "reached its highest level", "by the end of the period"],
-    sentences: ["The numbers tell a clear story: life in the town has changed more quickly than most people expected.", "However, home cooking has not disappeared.", "Overall, paper books became less popular, whereas e-books and audiobooks became much more popular."],
+    sentences: ["The numbers tell a clear story: life in the town has changed more quickly than most people expected.", "However, home cooking has not disappeared.", "However, it fell to 28 in March, when many students were busy with exams."],
   },
 
   review: [

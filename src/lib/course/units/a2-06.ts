@@ -8,14 +8,14 @@ export const A2_06: CourseUnit = {
   title: "At work",
   theme: "Jobs",
   topic: "work",
-  ielts: "Listening starter: form completion (a phone call about a job)",
+  ielts: "A2 Key Reading Part 3 and Listening Parts 2–3; Speaking: interview and a discussion; Writing: a Part 6 message and a Part 7 story",
   goals: [
     "read a job advert and find important details",
     "use have to, don't have to, must and mustn't to talk about rules",
     "understand a phone call about a part-time job and complete a form",
     "say have to and has to naturally",
-    "talk about a job you would like to do",
-    "write an email to ask about a job and a short description of a job",
+    "talk with a partner about different jobs (A2 Key Speaking)",
+    "write a message asking about a job and a picture story",
   ],
 
   warmup: {
@@ -34,20 +34,21 @@ export const A2_06: CourseUnit = {
       "The Green Park Hotel is a busy family hotel near the old town of Bath. Every summer, we need extra staff, and we love working with students. You don't have to have any experience, because all new staff get three days of training. But you must be at least eighteen years old.",
       "Receptionist (two jobs). Our receptionists welcome guests, answer the phone and help visitors plan their trips. You must speak good English, and a second foreign language, like Korean or French, is a big plus. You have to work some evenings and weekends, but you get two days off every week.",
       "Kitchen assistant (three jobs). Kitchen assistants help our chefs prepare breakfast and lunch. Work starts at half past five in the morning, so you have to get up early! You don't have to speak English for this job, but you must be careful and clean. For safety, you mustn't wear rings or watches in the kitchen.",
-      "Bike tour helper (one job). Every morning, our guide takes guests on a bike tour of the rice fields and villages. The helper rides at the back of the group and checks that nobody gets lost. You have to be fit, and you mustn't use your phone while you are riding.",
+      "Bike tour helper (one job). Every morning, our guide takes guests on a bike tour of the countryside and villages. The helper rides at the back of the group and checks that nobody gets lost. You have to be fit, and you mustn't use your phone while you are riding.",
       "Pay and how to apply. All jobs pay £11 an hour, and staff get a free lunch every day. You don't have to send a CV. Just fill in the form on our website before 31 May, and we'll call you for a short interview.",
     ],
     words: 0,
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "A2 Key Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Who can apply for these jobs?", options: ["anyone over sixteen", "people who are eighteen or older", "only students with experience"], answer: 1 },
+          { q: "What is a big plus for the receptionist job?", options: ["a second foreign language", "experience in a hotel", "a driving licence"], answer: 0 },
           { q: "When does work in the kitchen start?", options: ["at 5.30 in the morning", "at 6.30 in the morning", "after breakfast"], answer: 0 },
           { q: "What does the bike tour helper do?", options: ["leads the group at the front", "repairs the guests' bikes", "rides at the back and checks that nobody gets lost"], answer: 2 },
-          { q: "How do you apply?", options: ["send a CV by email", "fill in a form on the website", "visit the hotel for an interview"], answer: 1 },
+          { q: "How do you apply?", options: ["send a CV by email", "fill in a form on the website", "visit the hotel"], answer: 1 },
         ],
       },
       {
@@ -210,21 +211,22 @@ export const A2_06: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "A2 Key Listening Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why is Laura phoning the café?", options: ["to book a table", "to ask about a job", "to order some drinks"], answer: 1 },
+          { q: "Where did Laura work last summer?", options: ["in a café", "in a hotel", "in a clothes shop"], answer: 2 },
           { q: "How many evenings a week is the job?", options: ["three", "five", "four"], answer: 2 },
+          { q: "What does the café give its staff?", options: ["black trousers", "a black T-shirt", "free meals"], answer: 1 },
           { q: "What does Mr Vaughan say Laura mustn't do?", options: ["be late", "drink coffee at work", "use her phone"], answer: 0 },
         ],
       },
       {
         kind: "gaps",
-        title: "Form completion",
-        instruction: "Listen again. Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "A2 Key Listening Part 2: Gap fill",
+        instruction: "You will hear the recording again. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
         items: [
           "Subject at university: [[tourism]]",
-          "Year of study: [[second|2nd]] year",
           "Working hours: 6 p.m. to [[ten|10]] p.m.",
           "Clothes: a black T-shirt from the café and her own black [[trousers]]",
           "Pay: £[[12|twelve]] an hour",
@@ -268,70 +270,90 @@ export const A2_06: CourseUnit = {
   },
 
   speaking: {
+    exam: "A2 Key",
     part1: [
+      "What's your name? Where do you live?",
       "Do you work, or are you a student?",
       "What do you have to do every day at school or at work?",
-      "Would you like to have a part-time job? Why or why not?",
       "What job did you want to do when you were a child?",
+      "Tell me about a job that someone in your family does.",
     ],
-    card: {
-      cue: "Describe a job you would like to do in the future.",
-      points: ["what the job is", "where people do this job", "what they have to do"],
-      explain: "and say why you would like to do it.",
+    pictures: ["A: a doctor", "B: a chef", "C: a teacher", "D: a pilot", "E: a shop assistant"],
+    collab: {
+      task: "Here are some different jobs.",
+      question: "Would you like to do these jobs? Say why or why not.",
+      prompts: ["doctor", "chef", "teacher", "pilot", "shop assistant"],
+      decide: "Which of these jobs is the most difficult? Why?",
     },
-    notes: ["tour guide: Bath and Brighton", "work outside: old towns, beaches, mountains", "have to: good English, walk a lot; must be friendly, never late", "don't have to: sit in an office all day", "why: love history, meet people from many countries"],
     model: {
-      band: "around Band 4",
-      text:
-        "I'd like to talk about the job of a tour guide. In the future, I want to be a tour guide in Bath and Brighton. Tour guides work outside, in old towns, on beaches and in the mountains. They have to speak English very well, and they have to walk a lot every day. They must be friendly with tourists, and they mustn't be late. But they don't have to sit in an office all day, and I like that. Why do I want this job? Because I love history, and I want to meet people from many countries. I think it is a very interesting job.",
+      band: "A2 Key: a strong answer (Grade A)",
+      text: "A: Would you like to be a doctor?\nB: No, I wouldn't. Doctors have to work at night, and they have to study for a long time. What about you?\nA: Yes, I would, because you help people. A chef is a good job too.\nB: Yes, I love cooking! But chefs have to start very early.\nA: That's true. I don't want to be a teacher. You have to be very patient.\nB: I'd like to be a pilot, because you can travel.\nA: Me too! Shop assistants don't have to study a lot, but it's boring.",
     },
-    part3: [
-      "What jobs are popular with young people in your country?",
+    part4: [
       "Is it a good idea for students to have a part-time job? Why?",
-      "Which is more important in a job: good pay or interesting work?",
+      "Which is more important in a job: good pay or interesting work? Why?",
     ],
     phrases: [
-      "I'd like to talk about …",
-      "In the future, I want to be …",
-      "They have to …",
+      "Would you like to be …?",
+      "No, I wouldn't. They have to …",
+      "Yes, I would, because …",
       "They don't have to …",
-      "They mustn't …",
-      "I think it is a very … job.",
+      "You have to be very …",
+      "Me too!",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email asking about a job",
+        label: "Writing 1 · A2 Key Part 6 (message)",
         task: 2,
-        prompt:
-          "Read the Green Park Hotel advert again. You want to apply for the receptionist job. Write an email to the hotel. Say who you are and why you want the job, and ask two questions about the job.",
-        target: "60–80 words",
+        prompt: "You want a summer job at the Green Park Hotel. Write a message to the manager, Mrs Clark.\n\nIn your message:\n• say which job you want\n• say why you are good for the job\n• ask one question about the job",
+        notes: ["which job", "why", "question"],
+        target: "Write 25 words or more.",
         plan: [
-          { role: "Opening", idea: "Say which job you want", develop: ["Dear Sir or Madam,", "I would like to apply for …"] },
-          { role: "About you", idea: "Age, studies, languages", develop: ["I am … years old.", "I study … / I speak …"] },
-          { role: "Questions", idea: "Two questions about the job", develop: ["Do I have to …?", "Does the job …?"] },
-          { role: "Close", idea: "A polite ending", develop: ["I look forward to hearing from you.", "Best regards,"] },
+          {
+            role: "Point 1",
+            idea: "Which job",
+            develop: ["I would like to apply for the … job."],
+          },
+          {
+            role: "Point 2",
+            idea: "About you",
+            develop: ["I study …, and I speak …"],
+          },
+          {
+            role: "Point 3",
+            idea: "A question with have to",
+            develop: ["Do I have to …?"],
+          },
         ],
-        model:
-          "Dear Sir or Madam,\n\nI saw your advert for summer jobs, and I would like to apply for the receptionist job. I am nineteen years old, and I study tourism at a university in Brighton. I speak English and a little Korean.\n\nI have two questions. Do I have to wear a uniform? And do I have to work every weekend, or only some weekends?\n\nI look forward to hearing from you.\n\nBest regards,\nAnnie Taylor",
-        trap: "Make questions with do: \"Do I have to wear a uniform?\" Never write \"Do I must…?\" or \"Have I to…?\"",
+        model: "Dear Mrs Clark,\n\nI would like to apply for the receptionist job. I study tourism at university, and I speak English and a little French. Do I have to work every weekend?\n\nBest regards,\nAnnie Taylor",
+        trap: "Questions with have to: Do I have to wear a uniform? (not Do I must …?)",
       },
       {
-        label: "Writing 2 · Description of a job",
+        label: "Writing 2 · A2 Key Part 7 (picture story)",
         task: 2,
-        prompt:
-          "Write a short description of the job of someone in your family or someone you know. Say what the job is, where they work, what they have to do and what they don't have to do.",
-        target: "60–80 words",
+        prompt: "Look at the three pictures. Write the story shown in the pictures.\n\nPicture 1: A young man is starting his first day as a waiter in a busy café. He is nervous.\n\nPicture 2: He is carrying a lot of plates, and he drops one. A customer looks surprised.\n\nPicture 3: At the end of the day, the manager is shaking his hand and smiling.",
+        target: "Write 35 words or more.",
         plan: [
-          { role: "Who and what", idea: "The person and the job", develop: ["My aunt is a …"] },
-          { role: "Where", idea: "The workplace", develop: ["She works at / in …"] },
-          { role: "Rules", idea: "What is necessary and what is not", develop: ["She has to … / She must …", "She doesn't have to …"] },
-          { role: "Close", idea: "Your opinion", develop: ["It is a hard job, but …"] },
+          {
+            role: "Picture 1",
+            idea: "Who, where, feelings",
+            develop: ["It was Tom's first day …"],
+          },
+          {
+            role: "Picture 2",
+            idea: "What went wrong",
+            develop: ["He was carrying … when …"],
+          },
+          {
+            role: "Picture 3",
+            idea: "How it ended",
+            develop: ["At the end of the day, the manager said …"],
+          },
         ],
-        model:
-          "My aunt Kate is a nurse at a big hospital in London. She works with children. She has to start work at seven o'clock, and sometimes she has to work at night. She must be very careful with medicine, and she mustn't forget anything. She doesn't have to buy work clothes, because the hospital gives her a uniform. It is a hard job, but she loves it because she helps people every day.",
+        model: "It was Tom's first day as a waiter at a busy café, and he was very nervous. At lunchtime, he was carrying four plates when he dropped one! A customer looked surprised, but Tom said sorry and smiled. At the end of the day, the manager said, \"Well done. See you tomorrow!\"",
       },
     ],
   },

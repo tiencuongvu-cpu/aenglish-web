@@ -8,14 +8,14 @@ export const B1_04: CourseUnit = {
   title: "Healthy habits",
   theme: "Health",
   topic: "health",
-  ielts: "Writing Task 2: an introduction to the opinion essay",
+  ielts: "B1 Preliminary Reading Part 3 and Listening Parts 3–4; Speaking: interview and a photograph; Writing: a Part 1 email and a Part 2 story",
   goals: [
     "read an article about changing your habits and find specific information",
     "give advice and talk about what is necessary with should, ought to, have to and need to",
     "understand a health podcast for students and complete notes",
     "stress the important words in a sentence and keep the small words weak",
-    "talk about a healthy habit for one to two minutes",
-    "write an email giving advice and a short IELTS opinion essay",
+    "describe a photograph and discuss healthy habits with a partner (B1 Preliminary Speaking Parts 2–3)",
+    "write a B1 Preliminary email giving advice and a story",
   ],
 
   warmup: {
@@ -31,28 +31,30 @@ export const B1_04: CourseUnit = {
     title: "Small steps to a healthier life",
     lead: "Office worker Dylan Turner felt tired all the time. He didn't join an expensive programme or start a strict diet. Instead, he changed one small habit at a time.",
     paras: [
-      "Two years ago, Dylan was thirty-two and always tired. He worked at a computer for ten hours a day, ate lunch at his desk and drank four or five cups of iced coffee to stay awake. In the evening, he usually lay on the sofa and looked at his phone until one or two in the morning. \"I wasn't ill,\" he says, \"but I didn't feel well either. I knew I had to do something.\"",
-      "At first, he tried to change everything at once. He bought expensive running shoes, joined a gym and stopped eating rice. After ten days, he gave up. \"That's a very common mistake,\" says Dr Hannah Smith, a family doctor in London. \"People think they need to change their whole life in a week. They don't. You should start with one small habit and keep it for a month before you add another one.\"",
+      "Two years ago, Dylan was thirty-two and always tired. He worked at a computer for ten hours a day, ate lunch at his desk and drank four or five cups of strong coffee to stay awake. In the evening, he usually lay on the sofa and looked at his phone until one or two in the morning. \"I wasn't ill,\" he says, \"but I didn't feel well either. I knew I had to do something.\"",
+      "At first, he tried to change everything at once. He bought expensive running shoes, joined a gym and stopped eating bread. After ten days, he gave up. \"That's a very common mistake,\" says Dr Hannah Smith, a family doctor in London. \"People think they need to change their whole life in a week. They don't. You should start with one small habit and keep it for a month before you add another one.\"",
       "Dylan decided to start with sleep. His doctor told him that adults ought to get seven to nine hours a night, and that screens before bed can make it harder to fall asleep. So he made one simple rule: no phone in the bedroom. He bought an old-fashioned alarm clock and left his phone in the kitchen to charge. \"The first week was strange,\" he admits. \"But soon I was falling asleep before eleven, and I woke up with much more energy.\"",
       "Next, he looked at how much he moved. His job is not going to change: he has to sit at a desk for most of the day. However, Dr Smith explains that you don't have to go to a gym to be active. Now Dylan gets off the bus two stops early and walks the last kilometre to his office. Every hour, he stands up, stretches and fills his water bottle. \"Small movements add up,\" says Dr Smith.",
-      "Food came third. Dylan did not stop eating rice, and he still enjoys a bowl of noodle soup with his colleagues. But he has cut down on sugary drinks, and he brings fruit to work instead of buying snacks. \"You don't need to avoid your favourite food,\" says Dr Smith. \"You just need to eat a little less of the unhealthy things and a little more of the healthy ones.\"",
+      "Food came third. Dylan did not stop eating bread, and he still enjoys fish and chips with his colleagues on Fridays. But he has cut down on sugary drinks, and he brings fruit to work instead of buying snacks. \"You don't need to avoid your favourite food,\" says Dr Smith. \"You just need to eat a little less of the unhealthy things and a little more of the healthy ones.\"",
       "Two years later, Dylan feels like a different person. He sleeps well, he hasn't had a cold for over a year, and last month he climbed Ben Nevis with his friends. His advice to others is simple. \"Don't try to be perfect. Choose one habit, and do it every day. When it feels easy, choose the next one.\"",
     ],
     words: 0,
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "B1 Preliminary Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "What was Dylan's problem two years ago?", options: ["He was seriously ill.", "He lost his job.", "He felt tired all the time."], answer: 2 },
-          { q: "Why did Dylan's first plan fail?", options: ["He tried to change too many things at once.", "The gym was too far from his home.", "His doctor told him to stop."], answer: 0 },
-          { q: "What is Dr Smith's main advice?", options: ["Join a gym as soon as possible.", "Change one small habit at a time.", "Stop eating rice and sugar."], answer: 1 },
+          { q: "What was Dylan's problem two years ago?", options: ["He was seriously ill.", "He lost his job.", "He felt tired all the time.", "He couldn't find time to see his friends."], answer: 2 },
+          { q: "Why did Dylan's first plan fail?", options: ["He tried to change too many things at once.", "The gym was too far from his home.", "His doctor told him to stop.", "The running shoes were uncomfortable."], answer: 0 },
+          { q: "What did Dylan change first?", options: ["what he ate for lunch", "how much he slept", "how he travelled to work", "how much coffee he drank"], answer: 1 },
+          { q: "What does Dr Smith say about being active?", options: ["Everyone should go to a gym twice a week.", "People with desk jobs cannot be active.", "Small movements during the day are useful.", "Walking is less useful than running."], answer: 2 },
+          { q: "What is Dylan's advice to other people?", options: ["Try to change your whole life in a week.", "Stop eating your favourite food.", "Choose one habit and add others slowly.", "Always follow your doctor's advice."], answer: 2 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -65,7 +67,7 @@ export const B1_04: CourseUnit = {
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs B, C and E from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Too much, too fast",
@@ -83,7 +85,7 @@ export const B1_04: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Two years ago, Dylan worked at a computer for [[ten hours|10 hours]] a day.",
@@ -232,18 +234,21 @@ export const B1_04: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "B1 Preliminary Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Who is the podcast for?", options: ["doctors", "students", "parents"], answer: 1 },
           { q: "What does Dr Johnson say about breakfast?", options: ["You need to cook a big meal.", "It is better to eat after school.", "A small, simple breakfast is fine."], answer: 2 },
+          { q: "What is Dr Johnson's tip about water?", options: ["Drink a glass with every meal.", "Keep a bottle where you can see it.", "Only drink water after sport."], answer: 1 },
           { q: "Why does Dr Johnson say students should not give up sleep?", options: ["The brain stores what you learn while you sleep.", "Teachers check how much students sleep.", "Sleep helps you grow taller."], answer: 0 },
+          { q: "What does Dr Johnson tell Leo?", options: ["He should stop playing basketball until his exams finish.", "He should keep doing some exercise.", "He should train for at least two hours a day."], answer: 1 },
+          { q: "What is the one thing Dr Johnson wants listeners to remember?", options: ["to eat more fruit", "to take regular breaks", "to go to bed early"], answer: 1 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B1 Preliminary Listening Part 3: Gap fill",
+        instruction: "For each question, write the correct answer in the gap. Write one or two words or a number or a date or a time.",
         items: [
           "Dr Johnson works with [[secondary]] schools in London.",
           "Breakfast idea: a banana and a glass of [[milk]]",
@@ -290,71 +295,106 @@ export const B1_04: CourseUnit = {
   },
 
   speaking: {
+    exam: "B1 Preliminary",
     part1: [
-      "Do you think you have a healthy lifestyle?",
+      "What's your name? Where do you live?",
+      "Do you think you have a healthy lifestyle? Why?",
       "How much sleep do you usually get?",
       "What do you do to relax after a busy day?",
       "Is there anything you would like to change about your daily habits?",
     ],
-    card: {
-      cue: "Describe a healthy habit you have.",
-      points: ["what the habit is", "when and how you started it", "how easy or difficult it is"],
-      explain: "and explain how it helps your health.",
+    pictures: [
+      "A young woman is jogging in a park early in the morning. She is wearing a sports jacket and headphones, and there is a river and some trees behind her.",
+      "A man in an office is standing at his desk and stretching his arms. There is a computer, a bottle of water and a bowl of fruit on the desk, and some colleagues are working behind him.",
+    ],
+    longTurn: {
+      task: "Now, I'd like each of you to talk on your own about something. I'm going to give each of you a photograph and I'd like you to talk about it.",
+      question: "Tell us what you can see in your photograph.",
+      partner: "",
     },
-    notes: ["cycling to university, 4 km", "started last year: bus too crowded", "have to leave 15 mins earlier", "hard: rain + summer heat, big water bottle", "fitter, sleep better, save money"],
+    collab: {
+      task: "A company wants to help its workers stay healthy. Here are some ideas.",
+      question: "Talk together about how each idea could help the workers.",
+      prompts: ["free fruit in the office", "a lunchtime walking group", "standing desks", "a free gym membership", "a quiet room for resting"],
+      decide: "Which idea would help the workers most?",
+    },
     model: {
-      band: "around Band 6",
-      text:
-        "I'd like to talk about a healthy habit I started last year, which is cycling to university instead of taking the bus.\n\nMy university is about four kilometres from my house. Before, I went by bus, but it was always crowded and I often had to stand for the whole journey. So one day I borrowed my sister's old bicycle and tried it, and I really enjoyed it.\n\nTo be honest, it isn't always easy. I have to leave home fifteen minutes earlier, and when it rains I need to wear a raincoat, which is not very comfortable. In the summer it's also very hot, so I always carry a big bottle of water.\n\nBut I think it's one of the best decisions I've made. I feel much fitter now, and I sleep better at night because my body is tired in a good way. It also saves me some money. I think everyone should try to move more in their daily life, even if they don't have time for a gym.",
+      band: "B1 Preliminary: a strong answer (Grade A)",
+      text: "In my photograph, I can see a young woman who is running in a park. It's probably early in the morning, because the light is soft and the park is almost empty.\n\nShe's wearing a sports jacket and some headphones, so maybe she's listening to music while she runs. Behind her, there's a river and some tall trees. It looks like a beautiful, peaceful place.\n\nShe looks fit and quite happy. I think she runs every day before work. Personally, I'd like to do that too, but I find it hard to get up early!",
     },
-    part3: [
+    part4: [
       "Why do many people find it difficult to change their habits?",
-      "Should schools teach students about healthy eating?",
+      "Should schools teach students about healthy eating? Why?",
       "Do you think people today are healthier than people in the past?",
+      "Is it better to exercise alone or with friends?",
     ],
     phrases: [
-      "I think people should …",
-      "You don't have to …, but …",
-      "One thing that really helps is …",
-      "The main reason is that …",
-      "In my opinion, …",
-      "It's one of the best decisions I've made.",
+      "It's probably …, because …",
+      "She's wearing …, so maybe …",
+      "Behind her, there's …",
+      "She looks …",
+      "I think she …",
+      "Personally, I'd like to …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email giving advice",
+        label: "Writing 1 · B1 Preliminary Part 1 (email)",
         task: 2,
-        prompt:
-          "You have received this message from your cousin Nick: \"I'm starting university next month and I'm a bit worried. I want to stay healthy, but I'll be very busy. What should I do?\" Write an email to Nick. In your email, respond to his news, give him two or three pieces of advice, and offer to help.",
-        target: "100–150 words",
+        prompt: "Read this email from your English-speaking friend Nick and the notes you have made.\n\nFrom: Nick\n\nHi! I've got some news: I'm starting university next month! (1)\n\nBut I'm a bit worried. I want to stay healthy, and I'll be really busy. (2)\n\nWhat should I do? (3)\n\nCould you help me before I go? (4)\n\nNick",
+        notes: ["Congratulations!", "Don't worry, because …", "Give two pieces of advice", "Offer to …"],
+        instruction: "Write your email to Nick using all the notes.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Opening", idea: "Respond to his news", develop: ["Congratulations on …", "Lots of new students feel the same."] },
-          { role: "Advice", idea: "Two or three clear pieces of advice", develop: ["First, you should …", "you don't have to …", "you ought to …"] },
-          { role: "More advice", idea: "One last point, with a reason", develop: ["Finally, you need to …", "… shouldn't … every day"] },
-          { role: "Offer and close", idea: "Offer help; sign off", develop: ["If you like, I can …", "Take care,"] },
+          {
+            role: "Opening",
+            idea: "Congratulate Nick (note 1)",
+            develop: ["Congratulations on your place at university!"],
+          },
+          {
+            role: "Note 2",
+            idea: "Tell him not to worry, with a reason",
+            develop: ["Don't worry. Lots of new students …"],
+          },
+          {
+            role: "Note 3",
+            idea: "Two pieces of advice with should / don't have to",
+            develop: ["You should …", "You don't have to …"],
+          },
+          {
+            role: "Note 4 and close",
+            idea: "Offer to help; sign off",
+            develop: ["If you like, I can …", "Take care,"],
+          },
         ],
-        model:
-          "Hi Nick,\n\nCongratulations on your place at university! I know you're worried, but don't be. Lots of new students feel the same.\n\nHere's my advice. First, you should try to sleep at least seven hours a night. You'll have a lot of work, but you remember much more when you're not tired. Second, you don't have to join an expensive gym to keep fit. Most universities have free sports clubs, so you ought to sign up for one in your first week. You'll make new friends there too. Finally, you need to eat properly. Instant noodles are cheap, but you shouldn't eat them every day!\n\nIf you like, I can come to your flat on your first weekend and show you some easy, healthy recipes.\n\nTake care,\nHolly",
-        trap: "advice is uncountable: write \"some advice\" or \"two pieces of advice\", not \"two advices\".",
+        model: "Hi Nick,\n\nCongratulations on your place at university!\n\nDon't worry. Lots of new students feel the same, and most of them find a routine very quickly.\n\nHere's my advice. First, you should sleep at least seven hours a night, because you remember more when you're not tired. Second, you don't have to join an expensive gym. Most universities have free sports clubs, so sign up for one in your first week.\n\nIf you like, I can come round before you go and show you some easy, healthy recipes.\n\nTake care,\nHolly",
+        trap: "Use should for advice and don't have to when something isn't necessary. \"You don't have to join a gym\" does not mean \"You mustn't join a gym\".",
       },
       {
-        label: "Writing 2 · IELTS Task 2 (short version): opinion essay",
+        label: "Writing 2 · B1 Preliminary Part 2 (story)",
         task: 2,
-        prompt:
-          "Some people think that schools should have an exercise lesson for all students every day. To what extent do you agree or disagree? (Practice question.) Write a short opinion essay with an introduction, two body paragraphs and a conclusion.",
-        target: "150–190 words at B1 (the real test asks for at least 250 words)",
+        prompt: "Your English teacher has asked you to write a story.\n\nYour story must begin with this sentence:\n\nWhen my alarm rang at six o'clock, I almost went back to sleep.\n\nWrite your story.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Introduction", idea: "Say the topic in your own words + your clear opinion", develop: ["Some people believe that …", "I completely agree with this idea."] },
-          { role: "Body 1", idea: "Reason 1: health", develop: ["Firstly, …", "young people do not move enough"] },
-          { role: "Body 2", idea: "Reason 2: better study + an example", develop: ["Secondly, …", "For example, at my old school …"] },
-          { role: "Conclusion", idea: "Repeat your opinion in new words", develop: ["In conclusion, I strongly believe that …"] },
+          {
+            role: "Beginning",
+            idea: "Use the first sentence; why you had to get up",
+            develop: ["But today was the day of …"],
+          },
+          {
+            role: "Middle",
+            idea: "What happened, step by step",
+            develop: ["First, …", "Then, …"],
+          },
+          {
+            role: "End",
+            idea: "How it finished and how you felt",
+            develop: ["I felt …", "Since then, I …"],
+          },
         ],
-        model:
-          "Many students today spend most of the day sitting at a desk. Some people believe that schools should give every student an exercise lesson every day. I completely agree with this idea.\n\nFirstly, daily exercise is good for students' health. Many young people do not move enough, because they travel by bus or car and spend their free time on their phones. A short lesson of running, dancing or ball games every day would help them to stay fit and avoid health problems later in life.\n\nSecondly, exercise can help students to study better. After sitting for several hours, it is difficult to concentrate. A lesson outside gives the brain a break, so students often come back to class with more energy. For example, at my old school we had volleyball every afternoon, and most of my classmates said it helped them to focus.\n\nIn conclusion, I strongly believe that schools ought to have a daily exercise lesson, because it is good for both students' bodies and their studies.",
-        trap: "Give the same opinion in the introduction and the conclusion. Do not write \"I completely agree\" at the start and \"there are good and bad points\" at the end.",
+        model: "When my alarm rang at six o'clock, I almost went back to sleep. But today was the day of the town's charity run, and I had promised my friend Ella that I would run with her.\n\nI put on my trainers and met her at the park. It was cold and grey, and after two kilometres my legs started to hurt. Ella smiled and said, \"Just one more kilometre.\" She said that four times!\n\nWhen we crossed the finish line, I was exhausted but very proud. Since then, we've gone running together every Sunday morning.",
       },
     ],
   },

@@ -190,7 +190,7 @@ export function writingCriteria(lv: Level, stageNo: number, labels: string[], ev
   ];
 }
 
-/** Speaking criteria for this course: IELTS, Cambridge B2–C2, or CEFR for A1–B1. */
+/** Speaking criteria for this course: IELTS, Cambridge A2–C2, or CEFR for A1. */
 export function speakingCriteria(lv: Level, stageNo: number, evidence: string, pron?: string): Criterion[] {
   if (ielts(lv)) return (["FC", "SLR", "SGRA", "P"] as IeltsCriterion[]).map((k) => ieltsCrit(lv, stageNo, k, "Speaking", evidence));
   const exam = TARGET[lv].exam;

@@ -8,14 +8,14 @@ export const B1_07: CourseUnit = {
   title: "Our planet",
   theme: "Environment",
   topic: "environment",
-  ielts: "Writing Task 1: describing a simple process (intro)",
+  ielts: "B1 Preliminary Reading Part 3 and Listening Parts 3–4; Speaking: interview and a photograph; Writing: a Part 1 email and a Part 2 article",
   goals: [
     "read a report on recycling and follow the stages of a process",
     "use the passive in the present simple and the past simple",
     "understand a guided tour of a recycling centre",
     "put the stress in the right place in long words like environmental",
-    "talk about something you do to help the environment for one to two minutes",
-    "write an email with suggestions and a short description of a process",
+    "describe a photograph and discuss ways to make less rubbish (B1 Preliminary Speaking Parts 2–3)",
+    "write a B1 Preliminary email with suggestions and an article about helping the environment",
   ],
 
   warmup: {
@@ -42,17 +42,19 @@ export const B1_07: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "B1 Preliminary Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "What is the main purpose of the report?", options: ["to explain how plastic bottles are recycled at one company", "to compare recycling in Britain and other countries", "to ask readers to work for a recycling company"], answer: 0 },
-          { q: "Why are the bottles separated by colour?", options: ["Coloured plastic is easier to wash.", "Clear plastic can be sold for more money.", "Machines cannot cut coloured plastic."], answer: 1 },
-          { q: "What does Mr Turner think is the best way to reduce plastic waste?", options: ["recycling every bottle", "buying more machines", "not buying plastic bottles in the first place"], answer: 2 },
+          { q: "What is the main purpose of the report?", options: ["to explain how plastic bottles are recycled at one company", "to compare recycling in Britain and other countries", "to ask readers to work for a recycling company", "to describe the history of plastic"], answer: 0 },
+          { q: "Why are the bottles separated by colour?", options: ["Coloured plastic is easier to wash.", "Clear plastic can be sold for more money.", "Machines cannot cut coloured plastic.", "Coloured bottles come from different cities."], answer: 1 },
+          { q: "Why does Mr Turner say sorting is so important?", options: ["It is the most expensive stage.", "One wrong item can spoil a whole batch.", "It is the only stage done by machines.", "It takes longer than the other stages."], answer: 1 },
+          { q: "What does the writer say about the company's history?", options: ["It started with large machines in 2016.", "It has always employed sixty people.", "It began in a small yard and grew after 2021.", "It was started by a bank."], answer: 2 },
+          { q: "What does Mr Turner think is the best way to reduce plastic waste?", options: ["recycling every bottle", "buying more machines", "not buying plastic bottles in the first place", "burning plastic to make electricity"], answer: 2 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -65,7 +67,7 @@ export const B1_07: CourseUnit = {
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs B, C and E from the list of headings. There are more headings than paragraphs.",
         headings: [
           "The most important step",
@@ -83,7 +85,7 @@ export const B1_07: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Collection companies sell the bottles by the [[kilo]].",
@@ -232,18 +234,21 @@ export const B1_07: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "B1 Preliminary Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "What does the centre recycle?", options: ["paper and plastic", "paper and metal cans", "plastic and glass"], answer: 1 },
+          { q: "Where does most of the waste come from?", options: ["homes in the countryside", "offices, schools and markets", "factories in the south"], answer: 1 },
+          { q: "What is made from the recycled paper?", options: ["newspapers and books", "egg boxes and toilet paper", "cardboard boxes"], answer: 1 },
+          { q: "How are steel cans separated from aluminium cans?", options: ["by hand", "with a magnet", "with water"], answer: 1 },
           { q: "What happens to the blocks of cans?", options: ["They are sold to a factory in the south.", "They are used to build roads.", "They are sent to another country."], answer: 0 },
           { q: "What does the guide say is better than recycling?", options: ["burning waste", "buying recycled paper", "producing less waste"], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B1 Preliminary Listening Part 3: Gap fill",
+        instruction: "For each question, write the correct answer in the gap. Write one or two words or a number or a date or a time.",
         items: [
           "Centre opened in: [[2018]]",
           "Waste brought each day: around [[40|forty]] tonnes",
@@ -291,90 +296,117 @@ export const B1_07: CourseUnit = {
   },
 
   speaking: {
+    exam: "B1 Preliminary",
     part1: [
+      "What's your name? Where do you live?",
       "Do you recycle anything at home?",
       "Is there a lot of rubbish in the streets where you live?",
       "What do you usually do with clothes you don't wear any more?",
-      "Do you think people in your city care about the environment?",
+      "Do you think people in your town care about the environment? Why?",
     ],
-    card: {
-      cue: "Describe something you do to help the environment.",
-      points: ["what you do", "when you started doing it", "how you do it"],
-      explain: "and explain why you think it is important.",
+    pictures: [
+      "A group of volunteers in bright yellow jackets are picking up rubbish on a beach. They are wearing gloves and putting plastic bottles into big bags.",
+      "A teenage boy is putting paper and cans into different coloured recycling bins outside a block of flats. There is a notice on the wall that explains which bin is for what.",
+    ],
+    longTurn: {
+      task: "Now, I'd like each of you to talk on your own about something. I'm going to give each of you a photograph and I'd like you to talk about it.",
+      question: "Tell us what you can see in your photograph.",
+      partner: "",
     },
-    notes: [
-      "bring my own water bottle and shopping bag",
-      "started 2023, after a school clean-up at Blackpool beach",
-      "bottle filled at home every morning; cloth bag in my backpack",
-      "market with mum: vegetables put straight into my bag",
-      "important: plastic stays hundreds of years; small actions add up",
-    ],
+    collab: {
+      task: "A school wants students to make less rubbish. Here are some ideas they could try.",
+      question: "Talk together about how well each idea would work.",
+      prompts: [
+        "recycling bins in every classroom",
+        "a ban on plastic bottles",
+        "a second-hand uniform shop",
+        "a prize for the cleanest class",
+        "a talk about the environment",
+      ],
+      decide: "Which idea would work best?",
+    },
     model: {
-      band: "around Band 6",
-      text:
-        "I'm going to talk about something very simple that I do every day: I bring my own water bottle and my own shopping bag.\n\nI started doing this in 2023, after a clean-up day at Blackpool beach with my school. In just two hours, more than a hundred plastic bottles were collected by my class alone, and I was really shocked.\n\nSo now, my metal bottle is filled with water at home every morning, and I keep a cloth bag in my backpack. When I go to the market with my mum, the vegetables are put straight into my bag, so we don't need any plastic ones. At first, some sellers thought it was a bit strange, but now they know me.\n\nI think it's important because plastic stays in the environment for hundreds of years. Of course, one person can't solve the problem, but if everybody does something small, it will make a big difference.",
+      band: "B1 Preliminary: a strong answer (Grade A)",
+      text: "In my photograph, I can see some volunteers on a beach. There are about six people, and they're all wearing bright yellow jackets and gloves, so I think they're part of an organised group.\n\nThey're picking up rubbish and putting it into big bags. Most of the rubbish seems to be plastic bottles. In the background, I can see the sea, and the weather looks quite cloudy and cold.\n\nThe people look busy but cheerful. I think it's a really good thing to do, because plastic is very dangerous for animals in the sea.",
     },
-    part3: [
+    part4: [
       "Why do some people not recycle their rubbish?",
       "Should shops charge money for plastic bags? Why or why not?",
       "Who should do more to protect the environment: governments, companies or ordinary people?",
+      "What will happen if people don't reduce their rubbish?",
     ],
     phrases: [
-      "I'm going to talk about …",
-      "I started doing this in …, after …",
-      "… were collected by …",
-      "At first, …, but now …",
-      "I think it's important because …",
-      "If everybody does something small, …",
+      "There are about …",
+      "so I think they're …",
+      "They're … -ing",
+      "Most of the … seems to be …",
+      "In the background, I can see …",
+      "I think it's a really good thing, because …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email",
+        label: "Writing 1 · B1 Preliminary Part 1 (email)",
         task: 2,
-        prompt:
-          "The residents' group in your apartment building wants ideas to reduce rubbish. Write an email to the group leader, Mr Owen. In your email, describe the problem, suggest two ideas, and offer to help.",
-        target: "100–130 words",
+        prompt: "Read this email from your English-speaking friend Mr Owen and the notes you have made.\n\nFrom: Mr Owen, residents' group\n\nDear residents,\n\nOur building produces too much rubbish. (1)\n\nWhat problems have you noticed? (2)\n\nDo you have any ideas to reduce it? (3)\n\nCould anyone help us with this? (4)\n\nBest wishes,\nMr Owen",
+        notes: ["Agree", "Describe", "Suggest two ideas", "Offer to …"],
+        instruction: "Write your email to Mr Owen using all the notes.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Opening", idea: "Say why you are writing", develop: ["I'm writing to share some ideas about…"] },
-          { role: "Problem", idea: "What happens to the rubbish now", develop: ["Present simple passive: is put, is recycled, are emptied"] },
-          { role: "Ideas", idea: "Two clear suggestions", develop: ["First, we could…", "Second, a notice could be put up…"] },
-          { role: "Close", idea: "Offer to help; formal sign-off", develop: ["I would be happy to help.", "Best regards,"] },
+          {
+            role: "Opening",
+            idea: "Agree with Mr Owen (note 1)",
+            develop: ["Dear Mr Owen, I agree that …"],
+          },
+          {
+            role: "Note 2",
+            idea: "The problem, with the passive",
+            develop: ["At the moment, all our waste is put …", "The bins are emptied only …"],
+          },
+          {
+            role: "Note 3",
+            idea: "Two ideas",
+            develop: ["First, we could …", "Second, a notice could be …"],
+          },
+          {
+            role: "Note 4 and close",
+            idea: "Offer to help; formal ending",
+            develop: ["I would be happy to …", "Best regards,"],
+          },
         ],
-        model:
-          "Dear Mr Greg,\n\nI'm writing to share some ideas about rubbish in our building. At the moment, all our waste is put into the same large bins, so nothing is recycled. The bins are also emptied only twice a week, and the area smells bad in hot weather.\n\nI have two suggestions. First, we could put three different bins on each floor: one for paper, one for plastic and cans, and one for food waste. Second, a small notice could be put up next to the lift to explain what goes in each bin.\n\nI would be happy to help. I could design the notice, and my son could make some posters with his friends.\n\nBest regards,\nHannah Smith\nFlat 805",
+        model: "Dear Mr Owen,\n\nI agree that our building produces too much rubbish.\n\nAt the moment, all our waste is put into the same large bins, so nothing is recycled. The bins are also emptied only twice a week, and the area smells bad in hot weather.\n\nI have two ideas. First, we could put three different bins on each floor: one for paper, one for plastic and cans, and one for food waste. Second, a notice could be put up next to the lift to explain what goes in each bin.\n\nI would be happy to help. I could design the notice.\n\nBest regards,\nHannah Smith\nFlat 8",
+        trap: "This email is to a neighbour you don't know well, so keep it polite: Dear Mr Owen, I would be happy to, Best regards.",
       },
       {
-        label: "Writing 2 · IELTS Task 1 (short version)",
-        task: 1,
-        prompt:
-          "The diagram below shows how food waste from markets is turned into compost at a centre in Ely (practice data). The table lists the stages shown in the diagram. Summarise the information by selecting and reporting the main features. (compost = a natural material that helps plants grow; rice husks = the dry outside parts of rice grains)",
-        table: {
-          caption: "From market waste to compost: the stages in the diagram",
-          head: ["Stage", "What the diagram shows"],
-          rows: [
-            ["1", "Food waste collected from markets every evening"],
-            ["2", "Taken by truck to the compost centre"],
-            ["3", "Plastic and metal removed by hand"],
-            ["4", "Waste cut into small pieces by a machine"],
-            ["5", "Waste mixed with rice husks"],
-            ["6", "Left in long piles for 8 weeks; piles turned every 3 days"],
-            ["7", "Passed through a screen to remove large pieces"],
-            ["8", "Packed into 20 kg bags and sold to farmers"],
-          ],
-        },
-        target: "100–130 words at B1 (the real test asks for at least 150 words)",
+        label: "Writing 2 · B1 Preliminary Part 2 (article)",
+        task: 2,
+        prompt: "You see this announcement in an English-language magazine for teenagers.\n\nArticles wanted!\n\nWhat do you and your family do to help the environment? Is there anything more you would like to do?\n\nWrite an article answering these questions. The best articles will be published next month.\n\nWrite your article.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Intro", idea: "Say what the diagram shows, in your own words", develop: ["shows → how food waste … is turned into compost"] },
-          { role: "Overview", idea: "Number of stages; the first and the last", develop: ["eight stages", "begins with … and ends when …"] },
-          { role: "Body 1", idea: "Stages 1 to 4", develop: ["First, … is collected", "There, … is removed by hand"] },
-          { role: "Body 2", idea: "Stages 5 to 8", develop: ["Next, … is mixed with …", "After that, … Finally, …"] },
+          {
+            role: "Title",
+            idea: "A short title",
+            develop: ["Small changes at home"],
+          },
+          {
+            role: "What you do",
+            idea: "Two things you and your family do",
+            develop: ["In our house, we …", "My mum …"],
+          },
+          {
+            role: "More to do",
+            idea: "Something you would like to do, and why",
+            develop: ["I'd also like to …, because …"],
+          },
+          {
+            role: "End",
+            idea: "Talk to the reader",
+            develop: ["What about you?"],
+          },
         ],
-        model:
-          "The diagram shows how food waste from markets is turned into compost at a centre in Ely.\n\nOverall, there are eight stages in the process. It begins with the collection of waste from markets and ends when bags of compost are sold to farmers.\n\nFirst, food waste is collected from markets every evening and taken to the centre by truck. There, any plastic and metal is removed by hand, and the waste is cut into small pieces by a machine.\n\nNext, the waste is mixed with rice husks and left in long piles for eight weeks, and the piles are turned every three days. After that, the compost is passed through a screen to remove large pieces. Finally, it is packed into 20 kg bags and sold to farmers.",
-        trap: "A process is not one event in the past, so use the present simple passive: \"is collected\", \"are turned\", not \"was collected\". Do not copy the stages as a list of notes; write full sentences with sequence words (First, Next, After that, Finally).",
+        model: "Small changes at home\n\nIn our house, we try to make small changes that help the environment. All our paper, cans and bottles are recycled, and my dad has made a compost bin in the garden for food waste. We also take our own bags when we go shopping.\n\nHowever, there is more we could do. We still drive everywhere, even to the shops at the end of our street! I'd like my family to walk or cycle more often, because it would save money and it's healthier too.\n\nWhat about you? If everyone makes a few small changes, it really can make a difference.",
       },
     ],
   },
@@ -384,7 +416,7 @@ export const B1_07: CourseUnit = {
       ["present simple passive", "At Green Loop, the bottles are weighed when they arrive.", "a regular process: is / are + past participle"],
       ["past simple passive", "In 2021, the first large machine was bought with help from a bank loan", "a finished past action: was / were + past participle"],
       ["passive + by", "The company was started in 2016 by Mr Turner and two friends.", "by tells us who did it, when that is important"],
-      ["passive with a sequence word", "Next, the waste is mixed with rice husks", "describing the stages of a process"],
+      ["present simple passive", "all our waste is put into the same large bins", "describing what happens now, when who does it is not important"],
     ],
     vocab: [
       ["landfill", "a place where rubbish is buried"],

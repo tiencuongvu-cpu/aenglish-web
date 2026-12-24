@@ -8,14 +8,14 @@ export const B1_03: CourseUnit = {
   title: "Same street, new life",
   theme: "Cities and change",
   topic: "places",
-  ielts: "Describing change: Speaking Part 2 and an introduction to Writing Task 1 tables",
+  ielts: "B1 Preliminary Reading Part 3 and Listening Parts 3–4; Speaking: interview and a photograph; Writing: a Part 1 email and a Part 2 article",
   goals: [
     "read an article about a changing neighbourhood and find specific information",
     "use the present perfect and the past simple correctly, with for and since",
     "understand a radio interview about moving to the city",
     "say contractions (I've, she's) and -ed endings clearly",
-    "talk about how your hometown has changed for one to two minutes",
-    "write an email about changes and a short report on a table of data",
+    "describe a photograph and discuss ideas with a partner (B1 Preliminary Speaking Parts 2–3)",
+    "write a B1 Preliminary email about changes in your town and an article",
   ],
 
   warmup: {
@@ -31,28 +31,30 @@ export const B1_03: CourseUnit = {
     title: "Same street, new life",
     lead: "Mrs Riley has watched her street in London change for half a century. We asked her what has been lost, and what has been gained.",
     paras: [
-      "Mrs Riley is seventy-two, and she has lived on the same street in London for more than fifty years. She moved there in 1974, when she got married. \"Back then, the street was quiet,\" she remembers. \"There were only bicycles, a few cyclos and one small market at the corner. Children played football in the road until it got dark.\"",
+      "Mrs Riley is seventy-two, and she has lived on the same street in London for more than fifty years. She moved there in 1974, when she got married. \"Back then, the street was quiet,\" she remembers. \"There were only bicycles, a few vans and one small market at the corner. Children played football in the road until it got dark.\"",
       "A lot has changed since then. Most of the small houses have become tall, narrow buildings with shops on the ground floor and families on the floors above. The bicycles have almost disappeared, and cars have taken their place. \"In the morning, I can hardly hear the birds,\" Mrs Riley laughs. \"I hear engines and horns instead.\"",
-      "Not all the changes are bad, she says. Every home on the street has had running water for many years now, and her grandchildren have grown up with the internet. They have never waited in a queue to make a phone call, as she did when she was young. \"Life is easier,\" she admits. \"When I was ill last winter, my granddaughter ordered my medicine on her phone, and it arrived in thirty minutes.\"",
+      "Not all the changes are bad, she says. Every home on the street has had central heating for many years now, and her grandchildren have grown up with the internet. They have never waited in a queue to make a phone call, as she did when she was young. \"Life is easier,\" she admits. \"When I was ill last winter, my granddaughter ordered my medicine on her phone, and it arrived in thirty minutes.\"",
       "However, there are some things she misses deeply. The old market closed in 2015, and a supermarket opened in the same building a year later. \"The supermarket is clean and it never runs out of anything,\" she says, \"but nobody there knows my name.\" Many of her old neighbours have moved to new apartments on the edge of the city, where the air is cleaner and the flats are bigger. Young people from the countryside have moved in to work in the shops and cafés.",
-      "City planners say that old streets like hers face a difficult choice. Old neighbourhoods attract tourists and give a city its character, but the people who live there also want modern homes and less traffic. In recent years, some streets in the city centre have become walking streets at the weekend. \"That has been a good idea,\" says Mrs Riley. \"Last Saturday, I walked to the lake with my grandson, and for once we didn't breathe in any smoke.\"",
+      "City planners say that old streets like hers face a difficult choice. Old neighbourhoods attract tourists and give a city its character, but the people who live there also want modern homes and less traffic. In recent years, some streets in the city centre have become walking streets at the weekend. \"That has been a good idea,\" says Mrs Riley. \"Last Saturday, I walked to the park with my grandson, and for once we didn't breathe in any traffic fumes.\"",
       "So has her street become a better place to live? Mrs Riley thinks for a moment. \"It has become a different place,\" she says. \"I have watched it grow, like one of my children. You don't love your children less when they change.\"",
     ],
     words: 0,
     tasks: [
       {
         kind: "choice",
-        title: "Check your understanding",
-        instruction: "Choose the best answer.",
+        title: "B1 Preliminary Reading Part 3: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
-          { q: "What was the street like in the 1970s?", options: ["busy and noisy", "quiet, with few vehicles", "full of tourists"], answer: 1 },
-          { q: "What does Mrs Riley hear in the morning now?", options: ["birds", "children playing football", "engines and horns"], answer: 2 },
-          { q: "How does Mrs Riley feel about her street today?", options: ["She thinks it is worse in every way.", "She accepts that it is different and still loves it.", "She wants to move to a new apartment."], answer: 1 },
+          { q: "What was the street like in the 1970s?", options: ["busy and noisy", "quiet, with few vehicles", "full of tourists", "dangerous for children"], answer: 1 },
+          { q: "What does Mrs Riley hear in the morning now?", options: ["birds", "children playing football", "engines and horns", "music from the shops"], answer: 2 },
+          { q: "Which change does Mrs Riley think has made life easier?", options: ["the new supermarket", "modern technology such as the internet", "the tall new buildings", "the cars on the street"], answer: 1 },
+          { q: "Why have many of Mrs Riley's old neighbours left the street?", options: ["They wanted bigger flats and cleaner air.", "The old market closed.", "They found jobs in the countryside.", "The tourists made too much noise."], answer: 0 },
+          { q: "How does Mrs Riley feel about her street today?", options: ["She thinks it is worse in every way.", "She accepts that it is different and still loves it.", "She wants to move to a new apartment.", "She thinks the planners have ruined it."], answer: 1 },
         ],
       },
       {
         kind: "tfng",
-        title: "IELTS Reading: True / False / Not Given",
+        title: "Reading skills: True / False / Not Given",
         instruction:
           "Do the following statements agree with the information in the text? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
         items: [
@@ -65,7 +67,7 @@ export const B1_03: CourseUnit = {
       },
       {
         kind: "headings",
-        title: "IELTS Reading: Matching headings",
+        title: "Reading skills: Matching headings",
         instruction: "Choose the correct heading for paragraphs B, D and E from the list of headings. There are more headings than paragraphs.",
         headings: [
           "Missing the old ways",
@@ -83,7 +85,7 @@ export const B1_03: CourseUnit = {
       },
       {
         kind: "gaps",
-        title: "IELTS Reading: Sentence completion",
+        title: "Reading skills: Sentence completion",
         instruction: "Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
         items: [
           "Mrs Riley has lived on her street for more than [[fifty years|50 years]].",
@@ -101,7 +103,7 @@ export const B1_03: CourseUnit = {
       ["narrow", "adj", "not wide", "tall, narrow buildings"],
       ["take the place of", "phrase", "be used instead of something", "Motorbikes have taken the place of bicycles."],
       ["hardly", "adv", "almost not", "I can hardly hear the birds."],
-      ["running water", "noun", "water that comes from a tap in the home", "Every home has had running water for years."],
+      ["central heating", "noun", "a system that heats every room of a building", "Every home has had central heating for years."],
       ["queue", "noun", "a line of people waiting for something", "They have never waited in a queue to make a call."],
       ["admit", "verb", "agree that something is true, often when you don't want to", "\"Life is easier,\" she admits."],
       ["miss", "verb", "feel sad because something is not there any more", "She misses the old market."],
@@ -163,7 +165,7 @@ export const B1_03: CourseUnit = {
         items: [
           { q: "My family ___ to Brighton in 2019.", options: ["moved", "has moved"], answer: 0 },
           { q: "I ___ in this flat for six years, and I still love it.", options: ["lived", "have lived"], answer: 1 },
-          { q: "___ you ever ___ in a cyclo?", options: ["Did … ride", "Have … ridden"], answer: 1 },
+          { q: "___ you ever ___ on a double-decker bus?", options: ["Did … ride", "Have … ridden"], answer: 1 },
           { q: "The new bridge ___ last month.", options: ["has opened", "opened"], answer: 1 },
           { q: "Look! They ___ the old cinema. It's a car park now.", options: ["have knocked down", "knocked down"], answer: 0 },
         ],
@@ -188,7 +190,7 @@ export const B1_03: CourseUnit = {
           "When I (be) [[was]] a child, there were no supermarkets near my house.",
           "Two years ago, the city (build) [[built]] a new metro line.",
           "Since the metro opened, traffic on this road (become) [[has become|'s become]] lighter.",
-          "I (never / see) [[have never seen|'ve never seen]] the lake so quiet!",
+          "I (never / see) [[have never seen|'ve never seen]] the park so quiet!",
         ],
       },
       {
@@ -234,18 +236,21 @@ export const B1_03: CourseUnit = {
     tasks: [
       {
         kind: "choice",
-        title: "Listen for the main ideas",
-        instruction: "Listen once. Choose the best answer.",
+        title: "B1 Preliminary Listening Part 4: Multiple choice",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Why did Tony move to London?", options: ["to find a job", "to study", "to live with his family"], answer: 1 },
           { q: "How did Tony feel when he first arrived?", options: ["excited", "scared", "bored"], answer: 1 },
+          { q: "What does Tony say about his flat?", options: ["It is bigger than his family's kitchen.", "Climbing the stairs has made him fit.", "He lives there alone."], answer: 1 },
+          { q: "What does Tony like most about living in London?", options: ["the opportunities", "the food", "the quiet streets"], answer: 0 },
+          { q: "What does Tony miss about his village?", options: ["his old school friends", "the space and his mum's cooking", "the sound of the building work"], answer: 1 },
           { q: "What does Tony plan to do in the future?", options: ["stay in London for the rest of his life", "work abroad", "return to his home town after a few years"], answer: 2 },
         ],
       },
       {
         kind: "gaps",
-        title: "IELTS Listening: Note completion",
-        instruction: "Listen again. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+        title: "B1 Preliminary Listening Part 3: Gap fill",
+        instruction: "For each question, write the correct answer in the gap. Write one or two words or a number or a date or a time.",
         items: [
           "Moved to London: [[3|three]] years ago",
           "First day: waited about [[10|ten]] minutes to cross a road",
@@ -269,7 +274,7 @@ export const B1_03: CourseUnit = {
       "She's moved to a new flat.",
       "It's changed a lot since then.",
       "They've built three new blocks.",
-      "We walked to the lake and visited the market.",
+      "We walked to the park and visited the market.",
     ],
     vn: "Người Việt hay bỏ âm cuối, nên \"I've lived\" dễ nghe thành \"I lie\". Hãy nói chậm, giữ rõ /v/ và /d/ ở cuối, rồi mới nói nhanh dần.",
     practice: [
@@ -290,82 +295,111 @@ export const B1_03: CourseUnit = {
   },
 
   speaking: {
+    exam: "B1 Preliminary",
     part1: [
+      "What's your name? Where do you live?",
       "Where is your hometown?",
       "How has your hometown changed in the last ten years?",
       "What do you like most about the place where you live now?",
       "Is there anything you would like to change about it?",
     ],
-    card: {
-      cue: "Describe a place in your town or city that has changed.",
-      points: ["where it is", "what it was like before", "how it has changed"],
-      explain: "and explain how you feel about the change.",
+    pictures: [
+      "A busy city street in the evening. There are tall buildings with bright shop signs, lots of cars and buses, and people walking quickly on the pavement with shopping bags.",
+      "A quiet village street on a sunny morning. There are small stone houses with flowers in front of them, an old man is walking his dog, and a woman is cycling past a little shop.",
+    ],
+    longTurn: {
+      task: "Now, I'd like each of you to talk on your own about something. I'm going to give each of you a photograph and I'd like you to talk about it.",
+      question: "Tell us what you can see in your photograph.",
+      partner: "",
     },
-    notes: ["park near my old school", "before: dirty pond, no lights", "2021: city cleaned it, trees, path", "now: runners, families, cleaner air", "feel: proud, but missed the quiet"],
+    collab: {
+      task: "A town wants to make its centre a better place for the people who live there. Here are some ideas.",
+      question: "Talk together about how each idea would help the people in the town.",
+      prompts: ["more trees and parks", "a car-free street at weekends", "new cycle paths", "a weekly outdoor market", "cheaper buses"],
+      decide: "Which idea would help the people most?",
+    },
     model: {
-      band: "around Band 6",
-      text:
-        "I'd like to talk about a small park near my old secondary school in Croydon. I've known this place since I was about eleven, so I've seen it change a lot.\n\nWhen I was at school, it wasn't really a park at all. There was a dirty pond in the middle, and there were no lights, so nobody wanted to go there after dark. My friends and I only walked past it quickly on the way home.\n\nThen, in 2021, the city cleaned the pond and planted a lot of trees. They also built a path around the water and put in some benches and lights. Since then, it has become one of the busiest places in the area. Every evening, people go running there, and families bring their children to play.\n\nTo be honest, I feel quite proud of my neighbourhood, because the air is cleaner and people have somewhere to relax. The only thing I miss is the quiet. It's much noisier now, but I think the change has been good for everyone.",
+      band: "B1 Preliminary: a strong answer (Grade A)",
+      text: "In my photograph, I can see a busy street in a city. It's evening, because the sky is dark and all the shop signs are on. There are lots of tall buildings on both sides of the street.\n\nThe road is full of cars and buses, so I think it's rush hour. On the pavement, many people are walking quickly. Some of them are carrying shopping bags, so maybe they've just finished work and they're going home.\n\nIt looks noisy and exciting, but also a bit stressful. Personally, I prefer quieter places.",
     },
-    part3: [
+    part4: [
       "Why do so many young people move from the countryside to big cities?",
       "Is it better for children to grow up in a city or in the countryside?",
       "How can a city keep its old buildings and still become modern?",
+      "What would make your town a better place to live?",
     ],
     phrases: [
-      "It used to be …, but now …",
-      "Since then, it has …",
-      "In the last few years, …",
-      "I've known this place since …",
-      "To be honest, …",
-      "The only thing I miss is …",
+      "In my photograph, I can see …",
+      "It's evening / morning, because …",
+      "There are lots of …",
+      "so I think …",
+      "It looks …",
+      "Personally, I prefer …",
     ],
   },
 
   writing: {
     tasks: [
       {
-        label: "Writing 1 · Email",
+        label: "Writing 1 · B1 Preliminary Part 1 (email)",
         task: 2,
-        prompt:
-          "Your friend Mia is coming back to your hometown next month. She hasn't been there for five years. Write an email to Mia. In your email, tell her what has changed, say what has stayed the same, and suggest a place to visit together.",
-        target: "100–120 words",
+        prompt: "Read this email from your English-speaking friend Mia and the notes you have made.\n\nFrom: Mia\n\nGuess what? I'm coming back to your town next month! (1)\n\nI haven't been there for five years. What has changed? (2)\n\nIs there anything that's still the same? (3)\n\nWhere should we go together? (4)\n\nMia",
+        notes: ["Brilliant!", "Tell Mia", "Yes, explain", "Suggest"],
+        instruction: "Write your email to Mia using all the notes.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Opening", idea: "Say you are happy she is coming", develop: ["Mention how long she has been away"] },
-          { role: "Changes", idea: "Two or three changes", develop: ["Use the present perfect: has become, have opened", "Use the past simple for a finished time: closed last year"] },
-          { role: "No change", idea: "One thing that is the same", develop: ["is still there / as … as ever"] },
-          { role: "Close", idea: "Suggest a place; sign off", develop: ["let's go there together", "See you soon,"] },
+          {
+            role: "Opening",
+            idea: "React to the news (note 1)",
+            develop: ["That's brilliant news!"],
+          },
+          {
+            role: "Note 2",
+            idea: "Two changes, with the present perfect",
+            develop: ["The town has become …", "… has closed / opened"],
+          },
+          {
+            role: "Note 3",
+            idea: "Something that is the same",
+            develop: ["But … is still there."],
+          },
+          {
+            role: "Note 4 and close",
+            idea: "Suggest a place; sign off",
+            develop: ["Let's go to …", "See you soon,"],
+          },
         ],
-        model:
-          "Hi Mia,\n\nI'm so happy you're coming back to Harrogate next month! You haven't been here for five years, so you'll see a lot of changes.\n\nFirst, the town has become much busier. Lots of new hotels have opened near the lake, and there is more traffic, especially at the weekend. Do you remember the little bookshop where we used to meet? Sadly, it closed last year, and now it's a bubble tea shop!\n\nBut not everything has changed. The flower market is still there, and the weather is as cool as ever. I've found a great new café with a view of the hills, so let's go there together.\n\nSee you soon,\nLaura",
+        model: "Hi Mia,\n\nThat's brilliant news! I can't wait to see you.\n\nThe town has changed a lot. Lots of new hotels have opened near the station, and there's much more traffic, especially at the weekend. Do you remember the little bookshop where we used to meet? Sadly, it closed last year, and now it's a coffee shop.\n\nBut some things are still the same. The flower market is still there every Saturday, and the old cinema hasn't changed at all.\n\nI've found a great new café with a view of the river, so let's go there together.\n\nSee you soon,\nLaura",
+        trap: "Use the present perfect for changes up to now: \"It has closed\", \"Lots of hotels have opened\". Use the past simple with a time: \"It closed last year\".",
       },
       {
-        label: "Writing 2 · IELTS Task 1 (short version)",
-        task: 1,
-        prompt:
-          "The table below shows how workers in Riverton, a medium-sized city, travelled to work in 2005 and 2025 (practice data). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
-        table: {
-          caption: "Main way of travelling to work, Riverton (% of workers)",
-          head: ["Way of travelling", "2005", "2025"],
-          rows: [
-            ["Motorbike", "60", "45"],
-            ["Bicycle", "20", "8"],
-            ["Bus", "10", "12"],
-            ["Car", "5", "20"],
-            ["Walking", "5", "5"],
-            ["Metro", "0", "10"],
-          ],
-        },
-        target: "100–130 words at B1 (the real test asks for at least 150 words)",
+        label: "Writing 2 · B1 Preliminary Part 2 (article)",
+        task: 2,
+        prompt: "You see this announcement on an English-language website for young people.\n\nArticles wanted!\n\nHow has your town changed?\n\nTell us about one change you like and one change you don't like. Would you like to live in your town in the future?\n\nThe best articles will appear on our website.\n\nWrite your article.",
+        target: "Write about 100 words.",
         plan: [
-          { role: "Intro", idea: "Say what the table shows, in your own words", develop: ["shows → how workers … travelled to work in 2005 and 2025"] },
-          { role: "Overview", idea: "The two biggest changes", develop: ["motorbike: still most popular, but fell", "car and the new metro: rose"] },
-          { role: "Body 1", idea: "What fell or stayed the same", develop: ["motorbike 60 → 45, bicycle 20 → 8", "walking: stayed at 5%"] },
-          { role: "Body 2", idea: "What rose", develop: ["car 5 → 20, bus 10 → 12", "metro: 0 → 10"] },
+          {
+            role: "Title",
+            idea: "A short title",
+            develop: ["My town, then and now"],
+          },
+          {
+            role: "A good change",
+            idea: "One change you like, and why",
+            develop: ["The best change is …, because …"],
+          },
+          {
+            role: "A bad change",
+            idea: "One change you don't like",
+            develop: ["However, I don't like …"],
+          },
+          {
+            role: "The future",
+            idea: "Answer the last question",
+            develop: ["In the future, I'd like to …"],
+          },
         ],
-        model:
-          "The table shows how workers in Riverton travelled to work in 2005 and 2025.\n\nOverall, the motorbike was the most popular way to get to work in both years, but it became less common. Cars and the new metro became much more popular.\n\nIn 2005, 60% of workers went to work by motorbike, but this figure fell to 45% in 2025. Cycling also dropped sharply, from 20% to only 8%. The share of people who walked stayed the same, at 5%.\n\nIn contrast, the percentage of people who drove a car rose from 5% to 20%. The bus became slightly more popular, rising from 10% to 12%. The metro did not exist in 2005, but by 2025 it carried 10% of workers.",
-        trap: "The years 2005 and 2025 are finished times, so a Task 1 report about them uses the past simple: \"fell\", \"rose\", \"stayed\". Do not write \"has fallen from 60% in 2005\".",
+        model: "My town, then and now\n\nMy town has changed a lot in the last ten years. The best change is the new park by the river. It used to be an old car park, but now it's full of trees, and families have picnics there every weekend.\n\nHowever, I don't like the traffic. More and more people have bought cars, so the roads are always busy and the air isn't as clean as before.\n\nWould I like to live here in the future? Yes, I think so. My family and friends are here, and if the town builds more cycle paths, it will be a great place to live.",
       },
     ],
   },
@@ -384,7 +418,7 @@ export const B1_03: CourseUnit = {
       ["run out of", "have no more of something"],
       ["character", "the special qualities of a place"],
     ],
-    phrases: ["on the ground floor", "running water", "wait in a queue", "on the edge of the city", "attract tourists", "heavy traffic", "grow up with the internet", "breathe in smoke"],
+    phrases: ["on the ground floor", "central heating", "wait in a queue", "on the edge of the city", "attract tourists", "heavy traffic", "grow up with the internet", "breathe in traffic fumes"],
     sentences: ["A lot has changed since then.", "It has become a different place.", "Not all the changes are bad."],
   },
 

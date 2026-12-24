@@ -8,7 +8,7 @@ export const A1_TEST: CourseCheck = {
   title: "End-of-level test",
   covers: "Units 1–12",
   intro:
-    "This test checks what you learnt in Units 1–12. It takes about 90 minutes: reading, language exercises, writing, and a short speaking test with your teacher. The pass mark is 60%. The language exercises start easy and get harder.",
+    "This test checks what you learnt in Units 1–12. It takes about 90 minutes: reading, language exercises and writing, followed by a short speaking test with a partner and your teacher. The reading, speaking and writing follow the Cambridge A2 Key format, at A1 level. The pass mark is 60%. The language exercises start easy and get harder.",
 
   reading: {
     title: "Holly's life",
@@ -21,12 +21,14 @@ export const A1_TEST: CourseCheck = {
     tasks: [
       {
         kind: "choice",
-        title: "A. Read and choose",
-        instruction: "Choose the correct answer.",
+        title: "Questions 1–5: A2 Key style Reading Part 3 (multiple choice)",
+        instruction: "For each question, choose the correct answer.",
         items: [
           { q: "Where does Holly live?", options: ["in a house in Liverpool", "in a flat in Liverpool", "in a flat in Brighton"], answer: 1 },
           { q: "How does Holly go to school?", options: ["by bus", "on foot", "by bike"], answer: 2 },
+          { q: "What can't Holly do?", options: ["play volleyball", "swim", "ride a bike"], answer: 1 },
           { q: "Why did the family have a picnic last Sunday?", options: ["It was her mum's birthday.", "It was Christmas.", "It was Toby's birthday."], answer: 0 },
+          { q: "What is the family going to do next month?", options: ["visit Holly's aunt", "have a picnic", "move to a new flat"], answer: 0 },
         ],
       },
       {
@@ -147,18 +149,18 @@ export const A1_TEST: CourseCheck = {
   ],
 
   speaking: [
-    "What's your name, and where are you from?",
-    "Tell me about your family.",
-    "What do you do every morning?",
-    "What can you do well? What can't you do?",
-    "What did you do last weekend?",
-    "What are you going to do in your next holiday?",
+    "Part 1 (interview): What's your name, and where are you from?",
+    "Part 1 (interview): Tell me about your family.",
+    "Part 1 (interview): What did you do last weekend?",
+    "Part 2 (discussion, the five pictures are described in words): Here are some things to do on a free day: going to the beach, playing volleyball, visiting family, going shopping and watching a film. Do you like these things? Say why or why not. Which is the best thing to do on a sunny day?",
+    "Part 2 (the examiner's questions): What can you do well? What can't you do?",
+    "Part 2 (the examiner's questions): What are you going to do in your next holiday?",
   ],
 
   writing: {
     prompt:
-      "You are on holiday. Write a postcard to a friend. Say where you are, what the weather is like, what you did yesterday and what you are going to do tomorrow.",
-    target: "35–50 words",
+      "A2 Key style Part 6 (postcard). You are on holiday. Write a postcard to a friend. Say where you are, what the weather is like, what you did yesterday and what you are going to do tomorrow. Write 25 words or more.",
+    target: "25 words or more (the model has about 45 words)",
     model:
       "Dear Finn,\nI'm in Snowdonia with my family. It's cold and windy, but it's beautiful. Yesterday we walked to a village and visited a market. I bought a warm hat! Tomorrow we're going to climb a mountain. See you next week!\nBest wishes,\nJade",
   },

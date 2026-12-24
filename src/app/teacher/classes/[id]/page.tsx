@@ -61,17 +61,19 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const { supabase, profile } = await requireRole("teacher");
 
   // Everything that only needs the class id starts at once (Row Level Security keeps other teachers' classes out).
-  const [{ data: cls }, { data: members }, { data: materials }, { data: assignments }, { data: subs }] = await Promise.all([
+  const [{ data: cls }, { data: members }, { data: materials }, { data: assignments }, { data: subs }, , role, { data: staffRows }, pricing] = await Promise.all([
     supabase.from("classes").select("*").eq("id", id).single(),
     supabase.from("class_members").select("student_id, profiles(id, full_name, username)").eq("class_id", id),
     supabase.from("materials").select("*").eq("class_id", id).order("created_at", { ascending: false }),
     supabase.from("assignments").select("id, title, skill, due_at, max_score, ielts_kind, ielts_item, submissions(count)").eq("class_id", id).order("created_at", { ascending: false }).order("due_at", { ascending: true }),
     supabase.from("submissions").select("student_id, assignment_id, score, graded_at, assignments!inner(class_id, max_score, skill)").eq("assignments.class_id", id),
     loadCustomIelts(),
+    // What this teacher may do here (the database enforces the same rules).
+    classRole(supabase, id),
+    supabase.rpc("class_staff", { cid: id }),
+    getPricing(),
   ]);
   if (!cls) notFound();
-  // What this teacher may do here (the database enforces the same rules).
-  const [role, { data: staffRows }] = await Promise.all([classRole(supabase, id), supabase.rpc("class_staff", { cid: id })]);
   if (!role) notFound();
   const manage = canManage(role);
   const staff = ((staffRows ?? []) as { teacher_id: string; full_name: string; role: "main" | "full" | "marking" }[]);
@@ -85,7 +87,6 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   // Then everything that needs the student list, together.
   // Emails are read with the service role, only after the class check above (notFound for other classes).
   const feesP = manage ? loadFees(supabase, { classIds: [id] }) : Promise.resolve(null);
-  const pricing = await getPricing();
   const [{ data: writingRows }, { data: speakingRows }, pulse, picker, workOptions, emailInfo] = await Promise.all([
     ids.length
       ? supabase.from("writing_attempts").select("id, user_id, task, prompt_id, overall, engine, created_at").in("user_id", ids).order("created_at", { ascending: false }).limit(200)

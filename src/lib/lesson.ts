@@ -17,6 +17,7 @@
  *   + Summary                a closed box that opens on a click; the lines below it are inside
  *                            (course units: listening scripts and model answers)
  */
+import { canon } from "@/lib/ielts-tests/answer-rules";
 
 /** `entry` (part of speech, UK/US IPA, Vietnamese) is added on the server by enrichVocab() in lib/dictionary/enrich. */
 export type VocabItem = { word: string; meaning: string; example: string; entry?: import("./dictionary/pos").DictEntry };
@@ -64,7 +65,9 @@ export function sameAnswer(typed: string, answer: string) {
       .replace(/\s+/g, " ")
       .trim()
       .replace(/^(the|a|an) /, "");
-  return norm(typed) !== "" && norm(typed) === norm(answer);
+  if (norm(typed) === "") return false;
+  // Also as the real test marks (src/lib/ielts-tests/answer-rules.ts): UK or US spelling, numbers in figures or words, times and dates in any usual form.
+  return norm(typed) === norm(answer) || canon(typed) === canon(answer);
 }
 
 const anchor = (s: string) =>

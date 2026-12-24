@@ -67,17 +67,20 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
   if (!st || (st as { role: string }).role !== "student") notFound();
   const name = String((st as { full_name: string }).full_name ?? "");
   const [now, prev] = [vnMonth(0), vnMonth(-1)];
-  const [a, b, { data: letters }, { data: cls }, feeRes, settings] = await Promise.all([
+  // One round trip for everything the page needs (each read is independent).
+  const [a, b, { data: letters }, { data: cls }, feeRes, settings, check, assessRes, prefs] = await Promise.all([
     monthFacts(sid, name, now),
     monthFacts(sid, name, prev),
     db.from("parent_reports").select("period, body, sent_at, updated_at").eq("student_id", sid).order("period", { ascending: false }).limit(6),
     db.from("class_members").select("classes(*)").eq("student_id", sid),
     db.from("fee_records").select("*").eq("student_id", sid).order("created_at", { ascending: false }).limit(50),
     getSettings(),
+    latestPlacement(db, sid),
+    // The teacher's shared assessment forms (migration 032); empty until that update has run.
+    db.from("assessment_entries").select("*").eq("student_id", sid).eq("shared", true).order("updated_at", { ascending: false }).limit(5),
+    // Email notices switch (update 024). Hidden until the database has it.
+    db.from("email_prefs").select("parent_notices").eq("student_id", sid).maybeSingle(),
   ]);
-  const check = await latestPlacement(db, sid);
-  // The teacher's shared assessment forms (migration 032); empty until that update has run.
-  const assessRes = await db.from("assessment_entries").select("*").eq("student_id", sid).eq("shared", true).order("updated_at", { ascending: false }).limit(5);
   const assessed = assessRes.error ? [] : ((assessRes.data ?? []) as EntryRow[]);
   // Fee notices (update 017): the same bills the student sees on their dashboard. Empty if fees are not switched on.
   const bills = feeRes.error ? [] : ((feeRes.data ?? []) as Bill[]);
@@ -89,8 +92,6 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
   );
   const classes = ((cls ?? []) as unknown as { classes: { name: string; level: string; course?: string | null } | null }[]).map((c) => c.classes).filter(Boolean) as { name: string; level: string; course?: string | null }[];
   const payments = (payRows ?? []) as Payment[];
-  // Email notices switch (update 024). Hidden until the database has it.
-  const prefs = await db.from("email_prefs").select("parent_notices").eq("student_id", sid).maybeSingle();
   const notices = prefs.error ? null : { on: (prefs.data as { parent_notices?: boolean } | null)?.parent_notices ?? true, email: (st as { parent_email?: string | null }).parent_email ?? null };
   const open = bills.filter((x) => ["due", "partial", "overdue"].includes(billState(x, payments)));
   const toPay = open.reduce((t, x) => t + owed(x, payments), 0);

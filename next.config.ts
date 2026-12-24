@@ -56,6 +56,10 @@ const nextConfig: NextConfig = {
       { source: "/voice/:path*", headers: keep(30) },
       { source: "/listening/:path*", headers: keep(7) },
       { source: "/book/:path*", headers: keep(7) },
+      { source: "/course-audio/:path*", headers: keep(7) },
+      { source: "/academic-listening/:path*", headers: keep(7) },
+      { source: "/icons/:path*", headers: keep(30) },
+      { source: "/tv/:path*", headers: keep(1) },
     ];
   },
   // Old Vietnamese addresses keep working and point to the new English pages.

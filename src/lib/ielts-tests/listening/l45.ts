@@ -535,7 +535,7 @@ export const L45: ListeningTest = {
                 },
                 {
                   "x": 95,
-                  "y": 268,
+                  "y": 300,
                   "w": 40,
                   "h": 34,
                   "key": "A"

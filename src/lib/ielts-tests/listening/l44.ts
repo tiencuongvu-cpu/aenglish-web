@@ -293,7 +293,8 @@ export const L44: ListeningTest = {
               "8": {
                 "a": [
                   "14",
-                  "fourteen"
+                  "fourteen",
+                  "E14"
                 ],
                 "why": "Joanna first reads the code wrongly, then corrects it to E14.",
                 "quote": "It's E, one, four. One, then four.",

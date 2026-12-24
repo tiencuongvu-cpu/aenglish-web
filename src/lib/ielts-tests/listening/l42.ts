@@ -191,7 +191,7 @@ export const L42: ListeningTest = {
         { "who": "Manager", "text": "If you walk straight ahead, through the seating area in the middle, you'll come to the north wall. The large unit right in the middle of that wall, next door to the café, is the bakery. It's the biggest space in the hall, because they bake everything on site, so you'll probably smell it before you see it." },
         { "who": "Manager", "text": "Now, if you stand facing the bakery, the fish counter is on your right, halfway along the east wall. We put it there because that's where the delivery doors are, so the fish comes straight in off the vans. Don't confuse it with the unit directly opposite, on the west wall. That's the butcher's." },
         { "who": "Manager", "text": "Back towards the entrance, the unit in the south-west corner is our cookery school. We run classes there every weekend, and some of the traders give free demonstrations on weekday afternoons." },
-        { "who": "Manager", "text": "We'd originally planned to put the children's corner right next to the cookery school, but some parents were worried about the hot ovens, so we moved it. It's now in the north-west corner, well away from the ovens, and there are plenty of seats nearby for parents." },
+        { "who": "Manager", "text": "We'd originally planned to put the children's corner right next to the cookery school, but some parents were worried about the hot ovens, so we moved it. It's now in the north-west corner, well away from the cookery school's ovens, and there are plenty of seats nearby for parents." },
         { "who": "Manager", "text": "And finally, if you go back to the information desk and keep walking past it into the south-east corner, you'll find the flower stall. It's run by a family who've grown flowers just outside the town for three generations. OK, I think that's everything. Let's go inside and have a look around." },
         { "who": "Narrator", "text": "That is the end of Part 2. You now have half a minute to check your answers." }
       ],
@@ -348,7 +348,7 @@ export const L42: ListeningTest = {
                 "text": "children's corner",
                 "answer": "A",
                 "why": "The children's corner was moved away from the ovens and is now in the north-west corner.",
-                "quote": "It's now in the north-west corner, well away from the ovens",
+                "quote": "It's now in the north-west corner, well away from the cookery school's ovens",
                 "para": "\"children's corner\" is the same in the recording",
                 "trap": "It was planned next to the cookery school (E's area), but it was moved.",
                 "tip": "\"Originally planned\" describes the old idea; \"now\" gives the real position."

@@ -158,7 +158,9 @@ export const R46: ReadingTest = {
               },
               "10": {
                 "a": [
-                  "125"
+                  "125",
+                  "one hundred and twenty-five",
+                  "one hundred twenty-five"
                 ],
                 "why": "The Sholes and Glidden Type-Writer cost 125 dollars, which was very expensive at the time.",
                 "quote": "at 125 dollars it was very expensive",
@@ -248,35 +250,35 @@ export const R46: ReadingTest = {
             "options": [
               {
                 "key": "A",
-                "text": ""
+                "text": "Paragraph A"
               },
               {
                 "key": "B",
-                "text": ""
+                "text": "Paragraph B"
               },
               {
                 "key": "C",
-                "text": ""
+                "text": "Paragraph C"
               },
               {
                 "key": "D",
-                "text": ""
+                "text": "Paragraph D"
               },
               {
                 "key": "E",
-                "text": ""
+                "text": "Paragraph E"
               },
               {
                 "key": "F",
-                "text": ""
+                "text": "Paragraph F"
               },
               {
                 "key": "G",
-                "text": ""
+                "text": "Paragraph G"
               },
               {
                 "key": "H",
-                "text": ""
+                "text": "Paragraph H"
               }
             ],
             "items": [

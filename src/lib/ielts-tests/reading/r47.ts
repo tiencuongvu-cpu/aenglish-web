@@ -663,7 +663,7 @@ export const R47: ReadingTest = {
               },
               {
                 "key": "D",
-                "text": "the majority of buildings needed in the future are already standing."
+                "text": "most of the buildings that will be in use in 2050 have already been built."
               },
               {
                 "key": "E",
@@ -701,7 +701,7 @@ export const R47: ReadingTest = {
                 "answer": "D",
                 "why": "Most of the buildings that will be standing in 2050 already exist, so improving them matters at least as much as new development.",
                 "quote": "most of the buildings that will be standing in 2050 already exist",
-                "para": "\"the majority of buildings needed in the future\" = \"most of the buildings that will be standing in 2050\"; \"already standing\" = \"already exist\"",
+                "para": "\"buildings that will be in use in 2050\" = \"buildings that will be standing in 2050\"; \"have already been built\" = \"already exist\"",
                 "trap": "E links buildings to heating, but the passage never says tall buildings are cheaper to heat.",
                 "tip": "\"So\" in the passage shows a result; the clause before it is the reason that completes a \"because\" stem."
               }

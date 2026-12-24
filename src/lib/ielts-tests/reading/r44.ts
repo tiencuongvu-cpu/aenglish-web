@@ -166,7 +166,7 @@ export const R44: ReadingTest = {
                 "why": "Eiffel argued that the curves of the legs had been determined by calculations of wind resistance.",
                 "quote": "argued that the curves of its four legs had been determined by calculations of wind resistance",
                 "para": "\"claimed\" = \"argued\"; \"the shape of the tower's legs\" = \"the curves of its four legs\"; \"based on\" = \"determined by\"",
-                "trap": "The pyramids comparison comes first in the same sentence, but that was about size and fame, not about the shape of the legs.",
+                "trap": "The comparison with the pyramids comes first in the same sentence, but it is not the reason Eiffel gave for the shape of the legs.",
                 "tip": "When a statement reports what someone claimed, find the verb of speaking (argued, said) and read what follows it."
               },
               {

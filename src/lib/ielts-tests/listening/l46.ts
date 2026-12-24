@@ -896,7 +896,7 @@ export const L46: ListeningTest = {
         },
         {
           "who": "Lecturer",
-          "text": "Now the dough goes into the oven. In the first few minutes, the loaf grows quickly, which bakers call oven spring. That happens because the gas in the bubbles expands as it heats up, and the alcohol evaporates, adding to the pressure. Incidentally, that's why bread doesn't contain alcohol, even though the yeast produces it. At around sixty degrees Celsius, the yeast dies. Then, as the temperature rises further, the starch sets, fixing the loaf in its final shape. That's the moment the soft dough becomes a solid crumb."
+          "text": "Now the dough goes into the oven. In the first few minutes, the loaf grows quickly, which bakers call oven spring. That happens because the gas in the bubbles expands as it heats up, and the alcohol evaporates, adding to the pressure. Incidentally, that's why baked bread contains almost no alcohol, even though the yeast produces it. At around sixty degrees Celsius, the yeast dies. Then, as the temperature rises further, the starch sets, fixing the loaf in its final shape. That's the moment the soft dough becomes a solid crumb."
         },
         {
           "who": "Lecturer",

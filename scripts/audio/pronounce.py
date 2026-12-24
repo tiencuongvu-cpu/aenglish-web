@@ -105,7 +105,7 @@ TEXT = [
     # Times and money before plain numbers.
     (re.compile(r"\b(\d{1,2})[:.](\d{2})\s*(am|pm|a\.m\.|p\.m\.)(?!\w)", re.I), _time),
     (re.compile(r"\b(\d{1,2}):(\d{2})()\b(?!\s*(?:am|pm|a\.m\.|p\.m\.))", re.I), _time),
-    (re.compile(r"([$£€])\s?(\d[\d,]*(?:\.\d+)?)(\s?(?:million|billion|trillion|thousand|bn|m|k)\b)?"), _money),
+    (re.compile(r"([$£€])\s?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)(\s?(?:million|billion|trillion|thousand|bn|m|k)\b)?"), _money),
     (re.compile(r"(\d[\d,.]*\d|\d)\s?(?:đ|VNĐ|VND|vnd)(?!\w)"), _dong),
     # Years: 1100–2099 on their own (not 1,500 or 15.00).
     (re.compile(r"(?<![\d,.$£€])(1[1-9]\d\d|20[1-9]\d)(?!\d|,\d|%|\.\d|\s?(?:m|km|kg|metres|meters|people|words|km2)\b)"), _year),
@@ -191,6 +191,7 @@ EXAMPLES = {
     "by 2050.": "by 20 50.",
     "in 2007 and 1900": "in 2007 and 19 hundred",
     "a $1 million prize; a bag costs $2.": "a 1 million dollars prize; a bag costs 2 dollars.",
+    "It costs £165, and $1,250 a year.": "It costs 165 pounds, and 1,250 dollars a year.",
     "Only 3.000.000 đ or 2,100,000đ": "Only 3,000,000 dong or 2,100,000 dong",
     "It starts at 6:30 pm or 9:00.": "It starts at 6 30 p m or 9 o'clock.",
     "the World Health Organization (WHO)": "the World Health Organization (W H O)",

@@ -72,7 +72,18 @@ export type Block =
    * Each answer may quote {{evidence}}; answers go to the chapter's answer key.
    * For Listening, audio is the recording and script names the "script" block (printed after the questions).
    */
-  | { k: "exam"; id: string; title: string; source: string; time?: string; audio?: string; groups: QGroup[] }
+  | {
+      k: "exam";
+      id: string;
+      title: string;
+      source: string;
+      time?: string;
+      audio?: string;
+      groups: QGroup[];
+      /** Listening: the recording's script, printed in the chapter's answer key (not beside the questions), and the
+       *  speakers for the voices (scripts/audio/export-book-listening.ts). */
+      script?: { id: string; part: 1 | 2 | 3 | 4; intro: string; speakers: Record<string, string>; pause?: number; lines: { who?: string; text: string }[] };
+    }
   | { k: "newpage" };
 
 /** One group of questions inside an exam block. */

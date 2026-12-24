@@ -1,5 +1,15 @@
 /** Academic IELTS Listening: the full plan of the book. */
-import type { BookOutline, LangChapterBody, OutlineChapter } from "../types";
+import type { Block, BookOutline, LangChapterBody, OutlineChapter } from "../types";
+import { EXAM_7 } from "./exam/ch07";
+import { EXAM_8 } from "./exam/ch08";
+import { EXAM_9 } from "./exam/ch09";
+import { EXAM_10 } from "./exam/ch10";
+import { EXAM_11 } from "./exam/ch11";
+import { EXAM_12 } from "./exam/ch12";
+import { EXAM_13 } from "./exam/ch13";
+import { EXAM_14 } from "./exam/ch14";
+import { EXAM_15 } from "./exam/ch15";
+
 import { ROUTE } from "./ch17-route";
 import { ERRORS } from "./ch16-errors";
 import { PART4 } from "./ch15-part4";
@@ -17,6 +27,12 @@ import { FOLLOWING } from "./ch04-following";
 import { PREDICTING } from "./ch03-predicting";
 import { ANSWERS } from "./ch02-answers";
 import { MARKING } from "./ch01-marking";
+
+/** Adds a chapter's exam practice to the end of its last unit. */
+const withExam = (body: LangChapterBody, exam: Block[]): LangChapterBody => ({
+  ...body,
+  units: body.units.map((u, i) => (i === body.units.length - 1 ? { ...u, blocks: [...u.blocks, ...exam] } : u)),
+});
 
 const ch = (no: number, title: string, blurb: string, units: [string, string][], body?: LangChapterBody): OutlineChapter => ({
   no,
@@ -79,11 +95,11 @@ export const LISTENING: BookOutline = {
       title: "Question types",
       blurb: "Each question type: what it tests, the method, a worked example and practice.",
       chapters: [
-        ch(7, "Form, note and table completion", "The most common question type, and the one where spelling matters most.", [["L-11", "Form completion"], ["L-12", "Note and table completion"]], COMPLETION),
-        ch(8, "Multiple choice", "Choosing one answer from three, and two or three from a list.", [["L-13", "One answer from three"], ["L-14", "Two or three answers from a list"]], MULTIPLE_CHOICE),
-        ch(9, "Matching", "Matching speakers, places or items to a list of options.", [["L-15", "Matching features and options"]], MATCHING),
-        ch(10, "Maps, plans and diagrams", "Following directions and describing how something works.", [["L-16", "Map and plan labelling"], ["L-17", "Diagram and process labelling"]], MAPS),
-        ch(11, "Sentence, summary and flow-chart completion", "Completing someone else's summary of what you hear, and short answers.", [["L-18", "Sentence, summary and flow-chart completion"], ["L-19", "Short-answer questions"]], SENTENCES),
+        ch(7, "Form, note and table completion", "The most common question type, and the one where spelling matters most.", [["L-11", "Form completion"], ["L-12", "Note and table completion"]], withExam(COMPLETION, EXAM_7)),
+        ch(8, "Multiple choice", "Choosing one answer from three, and two or three from a list.", [["L-13", "One answer from three"], ["L-14", "Two or three answers from a list"]], withExam(MULTIPLE_CHOICE, EXAM_8)),
+        ch(9, "Matching", "Matching speakers, places or items to a list of options.", [["L-15", "Matching features and options"]], withExam(MATCHING, EXAM_9)),
+        ch(10, "Maps, plans and diagrams", "Following directions and describing how something works.", [["L-16", "Map and plan labelling"], ["L-17", "Diagram and process labelling"]], withExam(MAPS, EXAM_10)),
+        ch(11, "Sentence, summary and flow-chart completion", "Completing someone else's summary of what you hear, and short answers.", [["L-18", "Sentence, summary and flow-chart completion"], ["L-19", "Short-answer questions"]], withExam(SENTENCES, EXAM_11)),
       ],
     },
     {
@@ -93,10 +109,10 @@ export const LISTENING: BookOutline = {
       blurb: "What each part sounds like, and how to manage it from start to finish.",
       tint: true,
       chapters: [
-        ch(12, "Part 1: an everyday conversation", "Two speakers, personal details and practical arrangements.", [["L-20", "Managing Part 1"]], PART1),
-        ch(13, "Part 2: a talk in a social context", "One speaker giving information about a place, a service or an event.", [["L-21", "Managing Part 2"]], PART2),
-        ch(14, "Part 3: an academic discussion", "Two to four speakers discussing a study task, with opinions and agreement.", [["L-22", "Managing Part 3"]], PART3),
-        ch(15, "Part 4: an academic lecture", "One speaker, an academic topic, ten answers and no pause.", [["L-23", "Managing Part 4"]], PART4),
+        ch(12, "Part 1: an everyday conversation", "Two speakers, personal details and practical arrangements.", [["L-20", "Managing Part 1"]], withExam(PART1, EXAM_12)),
+        ch(13, "Part 2: a talk in a social context", "One speaker giving information about a place, a service or an event.", [["L-21", "Managing Part 2"]], withExam(PART2, EXAM_13)),
+        ch(14, "Part 3: an academic discussion", "Two to four speakers discussing a study task, with opinions and agreement.", [["L-22", "Managing Part 3"]], withExam(PART3, EXAM_14)),
+        ch(15, "Part 4: an academic lecture", "One speaker, an academic topic, ten answers and no pause.", [["L-23", "Managing Part 4"]], withExam(PART4, EXAM_15)),
       ],
     },
     {

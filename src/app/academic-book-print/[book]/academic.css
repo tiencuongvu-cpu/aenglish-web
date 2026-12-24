@@ -137,6 +137,7 @@
 .lb-exam-time { font-size: 7.5pt; font-weight: 700; color: var(--mute); border: 1px solid #c9c9d3; border-radius: 1.2mm; padding: 0.3mm 1.5mm; }
 .lb-exam-src { font-size: 8.4pt; color: var(--ink2); margin: 0 0 2mm !important; }
 .lb-exam-g { margin: 3.5mm 0 0; padding-top: 2.5mm; border-top: 1.5px solid var(--ink); }
+.lb-exam-g-keep { break-inside: avoid; }
 .lb-exam-q { font-weight: 800; font-size: 9.6pt; color: var(--ink); margin: 0 0 1mm !important; break-after: avoid; }
 .lb-exam-instr { font-size: 8.6pt; margin: 0 0 1mm !important; break-after: avoid; }
 .lb-exam-box { margin: 2mm 0; padding: 2mm 3mm; border: 1.2px solid #8d8b9d; border-radius: 1.5mm; background: #fff; break-inside: avoid; }

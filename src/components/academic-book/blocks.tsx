@@ -117,7 +117,8 @@ function ExamBlock({ b, no }: { b: Extract<Block, { k: "exam" }>; no: string }) 
       {b.groups.map((g, gi) => {
         let n = g.from;
         return (
-          <div key={gi} className="lb-exam-g">
+          // A box of options with short items (matching) stays on one page with its items, as on a real question paper.
+          <div key={gi} className={g.box && !g.notes && g.items.every((it) => !it.opts) ? "lb-exam-g lb-exam-g-keep" : "lb-exam-g"}>
             <p className="lb-exam-q">{g.from === g.to ? `Question ${g.from}` : `Questions ${g.from}–${g.to}`}</p>
             {g.instr.map((t, i) => (
               <p key={i} className="lb-exam-instr">
@@ -477,6 +478,11 @@ function BlockView({ b, chapter }: { b: Block; chapter: string }): ReactNode {
         </article>
       );
   }
+}
+
+/** The Listening exam blocks of a list of blocks that carry their recording script (printed in the answer key). */
+export function examScriptsIn(blocks: Block[]): Extract<Block, { k: "exam" }>[] {
+  return blocks.flatMap((b) => (b.k === "exam" && b.script ? [b] : b.k === "panel" ? examScriptsIn(b.body) : []));
 }
 
 /** Every exercise in a list of blocks, in order (for the answer key). */

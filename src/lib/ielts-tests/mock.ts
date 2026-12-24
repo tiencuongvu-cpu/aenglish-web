@@ -74,6 +74,11 @@ export const MOCK_TESTS: MockTest[] = [
   { id: "mock-63", title: "Mock Test 63", listening: "listening-64", reading: "reading-65", writing1: "t1-pie-11", writing2: "t2-advantages-13", speaking: "mock-p1-dancing--p2-funny-event" },
   { id: "mock-64", title: "Mock Test 64", listening: "listening-65", reading: "reading-66", writing1: "t1-table-09", writing2: "t2-problem-13", speaking: "mock-p1-maths--p2-good-at-job" },
   { id: "mock-65", title: "Mock Test 65", listening: "listening-66", reading: "reading-67", writing1: "t1-mixed-08", writing2: "t2-twopart-11", speaking: "mock-p1-emails--p2-wild-animal" },
+  { id: "mock-66", title: "Mock Test 66", listening: "listening-67", reading: "reading-68", writing1: "t1-line-12", writing2: "t2-opinion-16", speaking: "mock-p1-cars--p2-podcast" },
+  { id: "mock-67", title: "Mock Test 67", listening: "listening-68", reading: "reading-69", writing1: "t1-bar-11", writing2: "t2-discussion-14", speaking: "mock-p1-singing--p2-pleasant-surprise" },
+  { id: "mock-68", title: "Mock Test 68", listening: "listening-69", reading: "reading-70", writing1: "t1-map-09", writing2: "t2-advantages-14", speaking: "mock-p1-trees--p2-history-period" },
+  { id: "mock-69", title: "Mock Test 69", listening: "listening-70", reading: "reading-71", writing1: "t1-process-09", writing2: "t2-problem-14", speaking: "mock-p1-puzzles--p2-borrowed-item" },
+  { id: "mock-70", title: "Mock Test 70", listening: "listening-71", reading: "reading-72", writing1: "t1-table-10", writing2: "t2-twopart-12", speaking: "mock-p1-picnics--p2-presentation" },
 ];
 
 export const getMock = (id: string) => MOCK_TESTS.find((m) => m.id === id);

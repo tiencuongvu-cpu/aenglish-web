@@ -84,7 +84,7 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
               <div className="rounded-2xl bg-butter-100 p-4 lg:col-span-2">
                 {writingAiEnabled() ? (
                   <>
-                    <p className="mb-2 text-sm font-semibold">This is a quick automatic estimate. The AI examiners were busy, so you have not yet had full feedback.</p>
+                    <p className="mb-2 text-sm font-semibold">This is a quick automatic estimate. The AI examiners were busy, so your essay is in the queue: it will be marked in full by itself within the next hour (every error corrected, what is right and wrong, and how to reach Band 9). Reload this page later, or try now:</p>
                     <RemarkButton attemptId={a.id} />
                   </>
                 ) : (
@@ -147,15 +147,17 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
                       <span className={`rounded-xl px-3 py-1 font-display text-xl font-extrabold ${CRIT_STYLE[c].strong}`}>{a[c]}</span>
                     </div>
                     {x.band === a[c] && <WhyBand x={x} />}
+                    {x.strengths.length > 0 && <p className="mt-3 text-xs font-extrabold tracking-wide text-lime-700 uppercase">What is right</p>}
                     {x.strengths.length > 0 && (
-                      <ul className="mt-3 space-y-1.5 text-sm leading-6">
+                      <ul className="mt-1 space-y-1.5 text-sm leading-6">
                         {x.strengths.map((s, i) => (
                           <li key={i} className="flex gap-2"><span className="text-lime-700" aria-hidden="true">✓</span><span>{s}</span></li>
                         ))}
                       </ul>
                     )}
+                    {x.weaknesses.length > 0 && <p className="mt-3 text-xs font-extrabold tracking-wide text-rose-500 uppercase">What to fix</p>}
                     {x.weaknesses.length > 0 && (
-                      <ul className="mt-2 space-y-1.5 text-sm leading-6">
+                      <ul className="mt-1 space-y-1.5 text-sm leading-6">
                         {x.weaknesses.map((s, i) => (
                           <li key={i} className="flex gap-2"><span className="text-rose-500" aria-hidden="true">✗</span><span>{s}</span></li>
                         ))}
@@ -167,6 +169,16 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
                       </p>
                     )}
                     {x.band === a[c] && <NextBandExample x={x} soft={CRIT_STYLE[c].soft} />}
+                    {x.band === a[c] && (x.to_band9?.length ?? 0) > 0 && (
+                      <div className="mt-3 rounded-xl border-2 border-ink bg-lime-100 p-3 text-sm leading-6">
+                        <p className="font-bold">How to reach Band 9 in {S[c]}</p>
+                        <ol className="mt-1 list-decimal space-y-1 pl-5">
+                          {x.to_band9!.map((t, i) => (
+                            <li key={i}>{t}</li>
+                          ))}
+                        </ol>
+                      </div>
+                    )}
                   </div>
                 );
               })}
@@ -204,6 +216,7 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
           {f && f.corrections.length > 0 && (
             <section className="card">
               <h2 className="h2 text-2xl">Corrections</h2>
+              <p className="text-sm text-mute">Every error the examiners found ({f.corrections.length}), most serious first: what you wrote, the correct version, and the rule to remember.</p>
               <ul className="mt-4 space-y-3">
                 {f.corrections.map((c, i) => (
                   <li key={i} className="rounded-2xl border border-line p-4">

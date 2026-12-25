@@ -21,6 +21,7 @@ export const CritDetail = z.object({
   weaknesses: Strs,
   next_step: Txt,
   next_band: z.object({ before: Txt, after: Txt }).catch({ before: "", after: "" }),
+  to_band9: Strs.default([]),
 });
 
 export type CriterionDetail = {
@@ -36,19 +37,22 @@ export type CriterionDetail = {
   why_not_higher?: string;
   /** The learner's words, and the same idea at the next band up. */
   next_band?: { before: string; after: string };
+  /** The concrete changes to THIS answer that would take this criterion to Band 9 (Vu, 25 Dec 2026). */
+  to_band9?: string[];
 };
 
 /** JSON shape of one criterion, for the answer format in a prompt. */
-export const CRIT_SHAPE = `{"evidence":[string],"why_band":string,"why_not_higher":string,"strengths":[string],"weaknesses":[string],"next_step":string,"next_band":{"before":string,"after":string}}`;
+export const CRIT_SHAPE = `{"evidence":[string],"why_band":string,"why_not_higher":string,"strengths":[string],"weaknesses":[string],"next_step":string,"next_band":{"before":string,"after":string},"to_band9":[string]}`;
 
 /** Prompt rules for the detailed criterion feedback. `who` = "response" or "speaker". */
 export const detailRules = (who: "response" | "transcript") => `- criteria: write each criterion's feedback BEFORE you decide its band, and let the band follow from it:
   - evidence: 2–3 short exact quotations from the ${who} (at most 12 words each) that show its level for this criterion.
   - why_band: 1–2 sentences naming the band-descriptor features the learner shows, e.g. "Band 6 because the position is clear but the second idea is general and not supported."
   - why_not_higher: 1 sentence naming the exact feature of the NEXT band up that is missing, with the place it is missing. For a criterion at Band 9 write "Nothing missing."
-  - strengths and weaknesses: 1–3 items each, each a full sentence with evidence. A weakness must be real: do not invent one for a Band 9 criterion, and do not write "None".
+  - strengths = what is RIGHT, weaknesses = what is WRONG: 2–4 items each, each a full sentence that quotes the learner's exact words in quotation marks and says why it works or why it loses marks. A weakness must be real: do not invent one for a Band 9 criterion, and do not write "None".
   - next_step: the single most useful change to reach the next band for that criterion, as a technique the learner can use next time.
   - next_band: "before" = the learner's exact words that show the main weakness (at most 25 words); "after" = the same idea rewritten at the next band up (not Band 9), so the learner sees a reachable step.
+  - to_band9: for a criterion below Band 9, 2–3 concrete changes that together would take THIS criterion to Band 9. Each names what to change in this ${who}, where, and how to do it (with a short example), never generic advice like "use more vocabulary". At Band 9 return an empty list.
 - The band in "bands" must agree with why_band and why_not_higher for that criterion.`;
 
 /** Over-marking guard rules for the prompt (both skills). */
@@ -74,12 +78,13 @@ export function checkTopBands<K extends string>(bands: Record<K, number>, criter
 export function cleanDetail(band: number, c: z.infer<typeof CritDetail>): CriterionDetail {
   return {
     band,
-    strengths: c.strengths.filter(Boolean).slice(0, 3),
-    weaknesses: realWeaknesses(c.weaknesses).slice(0, 3),
+    strengths: c.strengths.filter(Boolean).slice(0, 4),
+    weaknesses: realWeaknesses(c.weaknesses).slice(0, 4),
     next_step: c.next_step,
     evidence: c.evidence.filter(Boolean).slice(0, 3),
     why_band: c.why_band,
     why_not_higher: band >= 9 ? "" : c.why_not_higher,
     next_band: band >= 9 || !c.next_band.after ? undefined : c.next_band,
+    ...(band < 9 && c.to_band9.filter(Boolean).length ? { to_band9: c.to_band9.filter(Boolean).slice(0, 3) } : {}),
   };
 }

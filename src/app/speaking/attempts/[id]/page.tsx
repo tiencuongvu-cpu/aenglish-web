@@ -148,18 +148,30 @@ export default async function SpeakingAttemptPage({ params }: { params: Promise<
                       <span className={`rounded-xl px-3 py-1 font-display text-xl font-extrabold ${SCRIT_STYLE[c].strong}`}>{a[c]}</span>
                     </div>
                     {x.band === a[c] && <WhyBand x={x} />}
+                    {x.strengths.length > 0 && <p className="mt-3 text-xs font-extrabold tracking-wide text-lime-700 uppercase">What is right</p>}
                     {x.strengths.length > 0 && (
-                      <ul className="mt-3 space-y-1.5 text-sm leading-6">
+                      <ul className="mt-1 space-y-1.5 text-sm leading-6">
                         {x.strengths.map((s, i) => <li key={i} className="flex gap-2"><span className="text-lime-700" aria-hidden="true">✓</span><span>{s}</span></li>)}
                       </ul>
                     )}
+                    {x.weaknesses.length > 0 && <p className="mt-3 text-xs font-extrabold tracking-wide text-rose-500 uppercase">What to fix</p>}
                     {x.weaknesses.length > 0 && (
-                      <ul className="mt-2 space-y-1.5 text-sm leading-6">
+                      <ul className="mt-1 space-y-1.5 text-sm leading-6">
                         {x.weaknesses.map((s, i) => <li key={i} className="flex gap-2"><span className="text-rose-500" aria-hidden="true">✗</span><span>{s}</span></li>)}
                       </ul>
                     )}
                     {x.next_step && <p className={`mt-3 rounded-xl p-3 text-sm leading-6 ${SCRIT_STYLE[c].soft}`}><b>Next step to Band {Math.min(9, (a[c] ?? 0) + 1)}:</b> {x.next_step}</p>}
                     {x.band === a[c] && <NextBandExample x={x} soft={SCRIT_STYLE[c].soft} />}
+                    {x.band === a[c] && (x.to_band9?.length ?? 0) > 0 && (
+                      <div className="mt-3 rounded-xl border-2 border-ink bg-lime-100 p-3 text-sm leading-6">
+                        <p className="font-bold">How to reach Band 9 in {SPEAK_SHORT[c]}</p>
+                        <ol className="mt-1 list-decimal space-y-1 pl-5">
+                          {x.to_band9!.map((t, i) => (
+                            <li key={i}>{t}</li>
+                          ))}
+                        </ol>
+                      </div>
+                    )}
                   </div>
                 );
               })}

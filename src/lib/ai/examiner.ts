@@ -53,6 +53,13 @@ export function examinerProviders(geminiEnv?: string, groqEnv?: string): ExProvi
 
 export const label = (p: ExProvider) => `${p.name}:${p.model}`;
 
+// When a student was last marked: the calibration check waits so students keep the free quota (Vu, 25 Dec 2026).
+let studentMarkAt = 0;
+export const noteStudentMark = () => {
+  studentMarkAt = Date.now();
+};
+export const lastStudentMark = () => studentMarkAt;
+
 // Providers that answered "busy" (free quota) rest for a while; each model separately.
 const paused = new Map<string, number>();
 const unavailable = new Set<string>();

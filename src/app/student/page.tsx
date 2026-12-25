@@ -15,7 +15,7 @@ import { publishedPosts } from "@/lib/content/cache";
 import { requireRole } from "@/lib/auth";
 import { firstName, fmtDate, levelsCovered, relTime, SKILL_COLOR, SKILL_LABEL, SKILLS, youtubeEmbed } from "@/lib/format";
 import type { Post } from "@/lib/posts";
-import { getPrompt } from "@/lib/writing";
+import { getPrompt, TASK1, TASK2 } from "@/lib/writing";
 import { setTitle } from "@/lib/speaking";
 import ProgressSummaryCard from "@/components/ProgressSummaryCard";
 import type { ProgressSummary } from "@/lib/progress/summary";
@@ -612,7 +612,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                     ))}
                   </ul>
                 ) : (
-                  <p className="mt-2 text-sm text-ink-2">200 Task 1 and Task 2 questions with plans, Band 9 samples and instant marking.</p>
+                  <p className="mt-2 text-sm text-ink-2">{TASK1.length + TASK2.length} Task 1 and Task 2 questions with plans, Band 9 samples and instant marking.</p>
                 )}
                 <div className="mt-4 flex gap-2">
                   <Link href="/writing" className="btn btn-accent flex-1">{writing.length ? "Write again" : "Start writing"}</Link>

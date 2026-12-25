@@ -3,6 +3,7 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { getSessionProfile, isMember } from "@/lib/auth";
 import { courseOfLevel, introHref, learnHref } from "@/lib/course/catalogue";
+import { TASK1, TASK2 } from "@/lib/writing";
 import { canOpenCourse, courseAccess } from "@/lib/course-access";
 
 const WHAT = {
@@ -58,7 +59,7 @@ export async function membersGate(skill: keyof typeof WHAT): Promise<React.React
           <h1 className="h1 mt-3">{w.title}</h1>
           <p className="mx-auto mt-3 max-w-lg text-ink-2">
             {skill === "Writing"
-              ? "200 Task 1 and Task 2 questions with plans, two Band 9 answers each and strict examiner-style marking."
+              ? `${TASK1.length + TASK2.length} Task 1 and Task 2 questions with plans, two Band 9 answers each and strict examiner-style marking.`
               : skill === "Speaking"
                 ? "Part 1, 2 and 3 questions with Band 9 answers to listen to, full mock tests and strict examiner-style marking."
                 : skill === "Tests"

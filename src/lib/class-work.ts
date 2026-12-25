@@ -44,7 +44,7 @@ export async function describeTask(a: { title: string; instructions?: string | n
   if ((a.ielts_kind === "reading" || a.ielts_kind === "listening") && a.ielts_item) {
     const t = getTest(a.ielts_kind, a.ielts_item);
     const what = t
-      ? `A full Academic IELTS ${a.ielts_kind === "reading" ? "Reading test (3 passages, 40 questions, 60 minutes)" : "Listening test (4 parts, 40 questions, played once)"} at ${t.level}: ${t.topics.join(", ")}. The site marks it at once and shows the band, every answer with an explanation${a.ielts_kind === "listening" ? " and the script" : ""}.`
+      ? `A full Academic IELTS ${a.ielts_kind === "reading" ? "Reading test (3 passages, 40 questions, 60 minutes)" : "Listening test (4 parts, 40 questions, played once)"}. Topics: ${t.topics.join(", ")}. The site marks it at once and shows the band, every answer with an explanation${a.ielts_kind === "listening" ? " and the script" : ""}.`
       : a.title;
     return { kind: a.ielts_kind, title: t?.title ?? a.title, what, href: ieltsHref(a.ielts_kind, a.ielts_item), level: null };
   }
@@ -271,7 +271,7 @@ export async function libraryOptions(classLevel: string): Promise<{ value: strin
     ...PART1.map((s) => ({ value: `speaking:${s.id}`, label: `${s.title}${isNew(s.id)}`, group: "Part 1" })),
     ...PART2.map((s) => ({ value: `speaking:${s.id}`, label: `${s.title}${isNew(s.id)}`, group: "Parts 2 & 3" })),
     // Reading and Listening test banks (Vu, 18 Dec 2026). Listening only once its recordings exist.
-    ...READING_TESTS.map((t) => ({ value: `reading:${t.id}`, label: `${t.title}: ${t.topics.join(", ")}`, group: `Reading · ${t.level}` })),
-    ...readyListening().map((t) => ({ value: `listening:${t.id}`, label: `${t.title}: ${t.topics.join(", ")}`, group: `Listening · ${t.level}` })),
+    ...READING_TESTS.map((t) => ({ value: `reading:${t.id}`, label: `${t.title}: ${t.topics.join(", ")}`, group: "Reading tests" })),
+    ...readyListening().map((t) => ({ value: `listening:${t.id}`, label: `${t.title}: ${t.topics.join(", ")}`, group: "Listening tests" })),
   ];
 }

@@ -11,10 +11,11 @@
  * `npx jiti scripts/check-ai-marking.ts` before publishing.
  */
 
-export const STANDARD_VERSION = "v11 (24 Dec 2026)";
+export const STANDARD_VERSION = "v12 (25 Dec 2026)";
 
 /** What changed, newest first (shown in Admin > Marking check). */
 export const STANDARD_CHANGES = [
+  "v12 (25 Dec 2026): Writing Task 2 was marked about half a band low at Band 7–9, so on a criterion an examiner marked 8 or 9 only half the lean is taken off, and a criterion average of x.75 or more gives the band above (Task 1 and weaker essays unchanged); the correction standard is now a hard rule for every model, and teaching notes that miss any part of it are rejected and written again.",
   "v11 (24 Dec 2026): reference answers marked again by our senior examiner, criterion by criterion; the Band 8 answers were rewritten as true Band 8 (they had no real weakness), and the Band 7 Task 1 and Band 6 Speaking answers were adjusted; a criterion that every examiner marks 9 with no language error found keeps Band 9 (the lean is not taken off); Part 3 Band 8–9 needs fully developed answers.",
   "v10 (24 Dec 2026): all marking rules gathered into one standard used by Writing and Speaking; one clear test for each band boundary (9/8, 8/7, 7/6, 6/5, 5/4, 4/3, 3/2); any real attempt gets at least Band 1 and 1–20 written words get Band 1; Speaking examiners standardised like Writing (their usual lean taken off Fluency, Vocabulary and Grammar).",
   "v9 (24 Dec 2026): Band 0 only for no attempt; Writing examiners' usual lean taken off before combining; measured limits on Fluency from speaking speed and pauses.",
@@ -66,6 +67,7 @@ export const SPEAKING_STANDARD = [
 export const COMBINING_RULES = [
   "Two AI examiners mark each answer separately with the standard above. When they are a whole band or more apart overall, or two bands apart on any criterion, a third examiner marks it too and the middle mark on each criterion is used.",
   "Each AI model's usual lean, measured on our reference answers, is taken off its bands before the marks are combined (as human examiners are standardised). Speaking Pronunciation has no lean taken off, because the examiners do not mark it high. The lean is not taken off a criterion that every examiner marked 9 when no language error was found (in Speaking: when every examiner marked 9), because that answer passes the Band 9 test.",
+  "Writing Task 2: on a criterion an examiner marked 8 or 9, only half that model's lean is taken off, and a criterion average of x.75 or more gives the band above, because the free models do not over-mark strong essays the way they over-mark weak ones (measured on our reference essays, 25 Dec 2026).",
   "Writing: the number of checked language errors per 100 words can lower Lexical Resource and Grammar (never raise them). Speaking: measured speed and long pauses can lower Fluency (never raise it).",
   "Any real attempt keeps at least Band 1 on every criterion; 1–20 written words get Band 1.",
   "The band for a Writing task or a Speaking practice = the four criteria averaged and rounded down to the half band. When the examiners still disagree a lot, the teacher is asked to check the mark.",

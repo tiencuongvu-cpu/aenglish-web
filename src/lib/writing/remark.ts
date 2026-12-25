@@ -5,13 +5,16 @@
  * attempt page shows the full feedback as soon as it is ready. A sweep every 30 minutes picks up essays
  * that a server restart left waiting. Only essays sent from this release on (REMARK_SINCE), and only
  * within 3 days; the student can still press "Mark again with AI" at any time.
+ * The same queue writes the teaching notes for an AI-marked essay whose notes could not be written at
+ * marking time (feedback.notes_pending): the bands stay, the full notes replace the examiners' reasons.
  */
 import { handIn } from "@/lib/ielts-tasks";
 import { loadCustomIelts } from "@/lib/ielts-custom";
 import { refreshSummary } from "@/lib/progress/summary";
 import { createAdminClient } from "@/lib/supabase/server";
 import { getPrompt } from "@/lib/writing";
-import { aiMarkEssay, writingAiEnabled } from "@/lib/writing/marker";
+import { aiMarkEssay, writePendingNotes, writingAiEnabled } from "@/lib/writing/marker";
+import type { Feedback } from "@/lib/writing/types";
 
 export const REMARK_SINCE = "2026-12-25T00:00:00Z";
 const WAITS_MIN = [3, 7, 15, 30, 60, 120, 240];
@@ -24,11 +27,20 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
  */
 export async function remarkWithAi(id: string): Promise<boolean> {
   const admin = createAdminClient();
-  const { data: a } = await admin.from("writing_attempts").select("id, user_id, prompt_id, essay, minutes, engine, assignment_id").eq("id", id).maybeSingle();
-  if (!a || a.engine === "ai") return true;
+  const { data: a } = await admin.from("writing_attempts").select("id, user_id, prompt_id, essay, minutes, engine, assignment_id, feedback").eq("id", id).maybeSingle();
+  if (!a) return true;
+  const fb = a.feedback as Feedback | null;
+  if (a.engine === "ai" && !fb?.notes_pending) return true;
   await loadCustomIelts();
   const p = getPrompt(a.prompt_id);
   if (!p) return true;
+  if (a.engine === "ai" && fb) {
+    const notes = await writePendingNotes(p, a.essay, a.minutes, fb);
+    if (!notes) return false;
+    const { data: done } = await admin.from("writing_attempts").update({ feedback: notes }).eq("id", a.id).eq("feedback->>notes_pending", "true").select("id");
+    if (done?.length) await refreshSummary(a.user_id).catch((e) => console.error("Summary:", (e as Error).message));
+    return true;
+  }
   let r: Awaited<ReturnType<typeof aiMarkEssay>>;
   try {
     r = await aiMarkEssay(p, a.essay, a.minutes);
@@ -73,7 +85,7 @@ export function startRemarkSweep() {
     try {
       if (!writingAiEnabled()) return;
       const since = new Date(Math.max(Date.parse(REMARK_SINCE), Date.now() - 3 * 86_400_000)).toISOString();
-      const { data } = await createAdminClient().from("writing_attempts").select("id").eq("engine", "estimate").gte("created_at", since).order("created_at").limit(10);
+      const { data } = await createAdminClient().from("writing_attempts").select("id").or("engine.eq.estimate,feedback->>notes_pending.eq.true").gte("created_at", since).order("created_at").limit(10);
       for (const r of data ?? []) queueRemark(r.id as string);
     } catch (e) {
       console.error("Writing re-mark sweep:", (e as Error).message);

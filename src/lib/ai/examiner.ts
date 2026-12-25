@@ -13,8 +13,8 @@
  * If no model answers, the caller falls back to its rule-based estimate.
  *
  * Free models: Google Gemini (GEMINI_API_KEY) first, then Groq (gpt-oss-120b). Second and third opinions
- * come from the other of those two, another Gemini model (EXAMINER_GEMINI_SECOND, default Gemini 2.5 Flash,
- * then Flash-Lite) and a Groq model picked from the key's live list (EXAMINER_SECOND_MODEL to fix one).
+ * come from the other of those two, another Gemini model (EXAMINER_GEMINI_SECOND, default Flash-Lite;
+ * Gemini 2.5 Flash was retired for new keys in Dec 2026) and a Groq model picked from the key's live list (EXAMINER_SECOND_MODEL to fix one).
  * Each model has its own free limits, so extra opinions do not slow down the first.
  */
 import { GEMINI_BASE, geminiModel, pickGeminiModel } from "./chat";
@@ -32,7 +32,7 @@ export function examinerProviders(geminiEnv?: string, groqEnv?: string): ExProvi
     out.push({ name: "gemini", base: GEMINI_BASE, key: gemini, model: geminiModel(geminiEnv) });
     // Another Gemini model as an independent examiner (its own free quota, and it is often free when
     // "flash-latest" answers 503 at busy times). A comma list in EXAMINER_GEMINI_SECOND; "0" turns it off.
-    const gSecond = process.env.EXAMINER_GEMINI_SECOND ?? "gemini-2.5-flash,gemini-flash-lite-latest";
+    const gSecond = process.env.EXAMINER_GEMINI_SECOND ?? "gemini-flash-lite-latest";
     if (gSecond !== "0")
       for (const m of gSecond.split(",").map((x) => x.trim()).filter(Boolean))
         if (m !== geminiModel(geminiEnv)) out.push({ name: "gemini", base: GEMINI_BASE, key: gemini, model: m, second: true });

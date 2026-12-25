@@ -137,6 +137,8 @@ export type Feedback = {
   action_plan: string[];
   /** The AI examiners' marks (two, or three when the first two disagree), error-based limits, and whether a teacher should check (marking model v5, 2026-12-24). */
   check?: import("@/lib/ai/examiner").MarkCheck;
+  /** The bands are final but the teaching notes could not be written yet; they are written by themselves later (src/lib/writing/remark.ts). */
+  notes_pending?: boolean;
 };
 
 /** One step on the road to Band 9: what the answer does now, what Band 9 does, why it matters and how to do it. */

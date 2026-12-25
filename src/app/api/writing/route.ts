@@ -51,6 +51,10 @@ export async function POST(req: Request) {
   if (body.action === "remark") {
     const { data: att } = await admin.from("writing_attempts").select("*").eq("id", String(body.attemptId ?? "")).maybeSingle();
     if (!att || att.user_id !== user.id) return bad("Attempt not found.", 404);
+    if (att.engine === "ai" && att.feedback?.notes_pending) {
+      queueRemark(att.id);
+      return bad("Your bands are final. The full teaching notes are in the queue and will appear on this page by themselves within the hour.", 503);
+    }
     if (att.engine === "ai") return bad("This attempt already has full AI feedback.");
     const p = getPrompt(att.prompt_id);
     if (!p) return bad("Question not found.", 404);
@@ -65,6 +69,7 @@ export async function POST(req: Request) {
       .update({ ...r.bands, overall: r.overall, feedback: r.feedback, engine: r.engine, model: r.model ?? null })
       .eq("id", att.id);
     after(() => refreshSummary(user.id).catch((e) => console.error("Summary:", (e as Error).message)));
+    if (r.feedback.notes_pending) queueRemark(att.id);
     return NextResponse.json({ id: att.id, engine: r.engine, overall: r.overall });
   }
 
@@ -105,6 +110,6 @@ export async function POST(req: Request) {
   if (assignmentId) await handIn(admin, { assignmentId, userId: user.id, path: `/writing/attempts/${row.id}`, overall: r.overall, text: essay });
   after(() => refreshSummary(user.id).catch((e) => console.error("Summary:", (e as Error).message)));
   // Examiners busy: the full AI marking follows by itself (src/lib/writing/remark.ts).
-  if (r.engine === "estimate") queueRemark(row.id);
+  if (r.engine === "estimate" || r.feedback.notes_pending) queueRemark(row.id);
   return NextResponse.json({ id: row.id, engine: r.engine, overall: r.overall });
 }

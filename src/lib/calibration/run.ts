@@ -6,13 +6,20 @@
  * A run starts by itself once after each deploy whose CALIBRATION_VERSION is new (see
  * instrumentation.ts), and the admin can start one by hand. It never uses the students' daily
  * AI budget and never falls back to the rule-based estimate: a failed answer is recorded as failed.
+ *
+ * Students first (Vu, 25 Dec 2026): on 24 Dec the checks used up the free AI quota and two students got
+ * only the quick estimate. So a check now marks only at night, Vietnam time (00:00–06:00), at most
+ * CALIBRATION_PER_NIGHT answers a night (default 12), never while a student was marked in the last
+ * 10 minutes, and it waits for busy examiners instead of pushing past them. CALIBRATION_ANYTIME=1
+ * lifts the night rule (for a quiet test day).
  */
 import { getSet } from "@/lib/speaking/index";
 import { aiScoreSpeaking } from "@/lib/speaking/marker";
 import { speakBand, type SpeakCriterion, type SpokenAnswer } from "@/lib/speaking/types";
 import { createAdminClient } from "@/lib/supabase/server";
 import { getPrompt } from "@/lib/writing/index";
-import { aiScoreEssay, writingAiEnabled } from "@/lib/writing/marker";
+import { aiMarkEssay, aiScoreEssay, writingAiEnabled } from "@/lib/writing/marker";
+import { lastStudentMark } from "@/lib/ai/examiner";
 import { taskBand, type Criterion } from "@/lib/writing/types";
 import { ALL_SPEAKING_SAMPLES } from "./speaking-set";
 import { WRITING_SAMPLES } from "./writing-set";
@@ -22,6 +29,25 @@ export const CALIBRATION_VERSION = "2026-12-24-v11-examiner-review";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, process.env.CALIBRATION_FAST === "1" ? Math.min(ms, 50) : ms));
 const round = (n: number) => Math.round(n * 2) / 2;
+
+const night = { day: "", used: 0 };
+const vnNow = () => new Date(Date.now() + 7 * 3600_000);
+/** True when a calibration answer may be marked now without taking AI quota from students. */
+export function calibrationMayRun() {
+  const now = vnNow();
+  const day = now.toISOString().slice(0, 10);
+  if (night.day !== day) Object.assign(night, { day, used: 0 });
+  const perNight = Math.max(0, Number(process.env.CALIBRATION_PER_NIGHT ?? 12) || 0);
+  const hour = now.getUTCHours();
+  if (process.env.CALIBRATION_ANYTIME !== "1" && hour >= 6) return false;
+  if (night.used >= perNight) return false;
+  return Date.now() - lastStudentMark() > 10 * 60_000;
+}
+/** Wait (checking every 10 minutes) until a calibration answer may be marked, then count it. */
+async function studentsFirst() {
+  while (!calibrationMayRun()) await sleep(10 * 60_000);
+  night.used++;
+}
 
 function bankEssay(promptId: string, ref: string) {
   const p = getPrompt(promptId);
@@ -106,6 +132,7 @@ async function withRetry<T>(fn: () => Promise<T | null>): Promise<{ value: T | n
   let fails = 0;
   let waits = 0;
   while (fails < 3) {
+    await studentsFirst();
     try {
       const v = await fn();
       if (v) return { value: v, error: null };
@@ -113,9 +140,10 @@ async function withRetry<T>(fn: () => Promise<T | null>): Promise<{ value: T | n
     } catch (e) {
       error = (e as Error).message;
     }
-    if (/busy|429|quota/i.test(error) && waits < 48) {
+    if (/busy|429|quota|available/i.test(error) && waits < 48) {
+      // Give the quota back to students: try again later (studentsFirst also waits for the night).
       waits++;
-      await sleep(10 * 60_000);
+      await sleep(30 * 60_000);
       continue;
     }
     fails++;
@@ -176,7 +204,7 @@ export async function startCalibration(version: string, opts: { resume?: boolean
       const writing: Job[] = resolvedWriting().flatMap((w) => {
         const p = getPrompt(w.promptId);
         if (!p || !w.text) return [];
-        return [{ id: w.id, run: () => withRetry(() => aiScoreEssay(p, w.text, null, { ignorePause: true, wait: true, collectAll: true })), row: (v) => ({ kind: "writing", intended: w.intended, given: v?.bands ?? null, intended_overall: taskBand(w.intended as Record<Criterion, number>)!, given_overall: v?.overall ?? null }) }];
+        return [{ id: w.id, run: () => withRetry(() => aiScoreEssay(p, w.text, null, { wait: true, collectAll: true })), row: (v) => ({ kind: "writing", intended: w.intended, given: v?.bands ?? null, intended_overall: taskBand(w.intended as Record<Criterion, number>)!, given_overall: v?.overall ?? null }) }];
       });
       const speaking: Job[] = resolvedSpeaking().map((s) => ({ id: s.id, run: () => withRetry(() => aiScoreSpeaking("part23", s.setId, s.answers, { wait: true, collectAll: true })), row: (v) => ({ kind: "speaking", intended: s.intended, given: v?.bands ?? null, intended_overall: speakBand(s.intended as Record<SpeakCriterion, number>)!, given_overall: v?.overall ?? null }) }));
       const jobs: Job[] = [];
@@ -217,6 +245,49 @@ export async function calibrateOnBoot() {
   } catch (e) {
     console.error("Calibration:", (e as Error).message);
   }
+}
+
+/**
+ * Full-feedback test (Vu, 25 Dec 2026: "chấm thật chi tiết ... đâu đúng, đâu sai, improve như nào để đạt
+ * band 9"). Once per PROBE_VERSION, after a deploy, two calibration essays (one Task 1, one Task 2, around
+ * Band 6) get the whole student marking, feedback included, and the result is saved as its own small run,
+ * so the admin can read exactly what a student would see. Uses the calibration set, never a student's essay.
+ */
+export const PROBE_VERSION = "2026-12-25-feedback-probe";
+export async function probeFeedbackOnBoot() {
+  if (process.env.NEXT_PUBLIC_DEMO_MODE === "1" || !process.env.SUPABASE_SERVICE_ROLE_KEY || !writingAiEnabled()) return;
+  await sleep(120_000);
+  const db = createAdminClient();
+  const { data: old } = await db.from("calibration_runs").select("id, status").eq("version", PROBE_VERSION).maybeSingle();
+  if (old?.status === "done") return;
+  let id = old?.id as string | undefined;
+  if (!id) {
+    const { data: run, error } = await db.from("calibration_runs").insert({ version: PROBE_VERSION, status: "running", started_at: new Date().toISOString() }).select("id").single();
+    if (error || !run) return;
+    id = run.id as string;
+  }
+  const near6 = (t: 1 | 2) =>
+    resolvedWriting()
+      .filter((w) => getPrompt(w.promptId)?.task === t && w.text)
+      .sort((a, b) => Math.abs(taskBand(a.intended as Record<Criterion, number>)! - 6) - Math.abs(taskBand(b.intended as Record<Criterion, number>)! - 6))[0];
+  const rows: Row[] = [];
+  for (const w of [near6(1), near6(2)].filter(Boolean)) {
+    const p = getPrompt(w.promptId)!;
+    let err: string | null = null;
+    let r: Awaited<ReturnType<typeof aiMarkEssay>> | null = null;
+    for (let i = 0; i < 4 && !r; i++) {
+      try {
+        r = await aiMarkEssay(p, w.text, null);
+      } catch (e) {
+        err = (e as Error).message.slice(0, 480);
+        await sleep(15 * 60_000);
+      }
+    }
+    const row: Row = { kind: "writing", intended: w.intended, given: r?.bands ?? null, intended_overall: taskBand(w.intended as Record<Criterion, number>)!, given_overall: r?.overall ?? null };
+    rows.push(row);
+    await db.from("calibration_results").upsert({ run_id: id, sample_id: `probe:${w.id}`.slice(0, 60), ...row, model: r?.model ?? null, error: r ? null : err, feedback: r?.feedback ?? null }, { onConflict: "run_id,sample_id" });
+  }
+  await db.from("calibration_runs").update({ status: "done", summary: summarise(rows), finished_at: new Date().toISOString() }).eq("id", id);
 }
 
 export { round as roundBand };

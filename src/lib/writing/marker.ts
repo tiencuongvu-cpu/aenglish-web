@@ -10,7 +10,7 @@
  * The server always computes the overall band itself from the four criteria.
  */
 import { z } from "zod";
-import { callJson, combineMarks, examinerProviders, firstAnswer, needThird, THIRD_TIME_LIMIT, secondOpinion, isResting, label, toBand, writingLean, type ExProvider, type MarkCheck } from "@/lib/ai/examiner";
+import { callJson, combineMarks, noteStudentMark, examinerProviders, firstAnswer, needThird, THIRD_TIME_LIMIT, secondOpinion, isResting, label, toBand, writingLean, type ExProvider, type MarkCheck } from "@/lib/ai/examiner";
 import { WRITING_STANDARD, standardPrompt } from "@/lib/marking/standard";
 import { CRIT_SHAPE, CritDetail, checkTopBands, cleanDetail, detailRules } from "@/lib/ai/criterion-detail";
 import { CALIBRATION, CRITERION_FOCUS, DESCRIPTORS, EXAMINER_RULES, PARAGRAPH_METHOD } from "./rubric";
@@ -72,8 +72,8 @@ ${task === 2 ? `Each body paragraph should contain ONE central idea, developed i
 - Write in clear, simple English that a B1–B2 learner can follow. Be warm, direct and specific. No vague praise.
 - Quote the learner's exact words in "original" fields (copy them exactly, at most 25 words each).
 ${detailRules("response")}
-- paragraphs: one entry for every paragraph of the response, in order: its main idea in a few words, and a comment on whether it does its job${task === 2 ? " (one central idea, developed deeply with explanation, example and result)" : ""}.
-- corrections: up to 6 of the most important language or logic errors, most serious first. "better" is a corrected, natural version; "why" is a short rule the learner can remember; "criterion" is the criterion it affects (ta, cc, lr or gra). If there are no errors, return an empty list.
+- paragraphs: one entry for every paragraph of the response, in order: its main idea in a few words, and a comment of 2–3 sentences: what works in it, what is wrong or missing (quote the words), and how to fix it${task === 2 ? " (Band 9: one central idea, developed deeply with explanation, example and result)" : " (Band 9: accurate, selective figures grouped logically with clear comparisons)"}.
+- corrections: EVERY real error in the response (grammar, punctuation, word choice, spelling, and also ${task === 1 ? "wrong or misread figures" : "unclear or illogical sentences"}), up to 15, most serious first. "original" = the learner's exact words (the whole clause, so the error can be seen in context); "better" = the corrected, natural version; "why" = what was wrong and the rule to remember, in one sentence; "criterion" = the criterion it affects (ta, cc, lr or gra). Only an error-free response gets an empty list.
 - band9_rewrite: take the weakest ${task === 2 ? "body paragraph" : "paragraph (or the overview if it is missing or weak)"} and rewrite it at Band 9, keeping the learner's own idea${task === 1 ? " and the real data" : ""}. In what_changed, say in 1–2 sentences what makes the rewrite better.
 - band9_gap: the comparison with Band 9. Exactly 3 steps: the 3 changes that would raise THIS learner's band the most, biggest gain first, each about a different weakness (a learner already at Band 9 in a criterion gets no step for it). For each step: "criterion"; "now" = what this response does now, with a short quotation; "band9" = what a Band 9 response does instead, concretely; "why" = why examiners reward that, in the words of the band descriptor; "how" = a practical technique the learner can use next time, in 1–2 sentences; "before" = the learner's exact words that show the problem (max 25 words); "after" = the same idea rewritten at Band 9. Be specific to this response; never give generic advice like "use more vocabulary".
 - action_plan: exactly 3 short, concrete things to practise next, most important first.
@@ -157,6 +157,19 @@ const squeeze = (t: string) =>
  * The errors an examiner listed that are really in the essay (its quotation can be found there), counted
  * once each: grammar + punctuation for Grammar, word choice + spelling for Lexical Resource.
  */
+export function verifiedErrorList(essay: string, list: { quote: string; type: string }[]) {
+  const text = ` ${squeeze(essay)} `;
+  const seen = new Set<string>();
+  const out: { quote: string; type: string }[] = [];
+  for (const e of list) {
+    const q = squeeze(e.quote);
+    if (q.length < 3 || !text.includes(q) || [...seen].some((x) => x.includes(q) || q.includes(x))) continue;
+    seen.add(q);
+    out.push({ quote: e.quote.trim(), type: /word|spell|vocab|lex|colloc/i.test(e.type) ? (/spell/i.test(e.type) ? "spelling" : "word") : /punct/i.test(e.type) ? "punctuation" : "grammar" });
+  }
+  return out;
+}
+
 export function verifiedErrors(essay: string, list: { quote: string; type: string }[]) {
   const text = ` ${squeeze(essay)} `;
   const seen = new Set<string>();
@@ -208,8 +221,8 @@ export function applyErrorLimits(essay: string, mean: Record<Criterion, number>,
   return { mean: out, caps, rates };
 }
 type ScoreDetail = Record<Criterion, { evidence: string[]; why_band: string; why_not_higher: string }>;
-export type ScoreResult = { bands: Record<Criterion, number>; overall: number; check: MarkCheck; detail: ScoreDetail };
-type OneScore = { bands: Record<Criterion, number>; detail: ScoreDetail; model: string; errors: { gra: number; lex: number } };
+export type ScoreResult = { bands: Record<Criterion, number>; overall: number; check: MarkCheck; detail: ScoreDetail; errors: { quote: string; type: string }[] };
+type OneScore = { bands: Record<Criterion, number>; detail: ScoreDetail; model: string; errors: { gra: number; lex: number }; list: { quote: string; type: string }[] };
 
 async function scoreWith(prov: ExProvider, system: string, user: string, wait: boolean, essay: string): Promise<OneScore> {
   const r = await callJson(prov, system, user, { maxTokens: prov.name === "gemini" ? 7000 : 2300, effort: "medium", wait });
@@ -217,7 +230,7 @@ async function scoreWith(prov: ExProvider, system: string, user: string, wait: b
   const bands = Object.fromEntries(CRITERIA.map((c) => [c, parsed.criteria[c].band])) as Record<Criterion, number>;
   if (CRITERIA.some((c) => Number.isNaN(bands[c]))) throw new Error(`${r.model} gave no band`);
   const detail = Object.fromEntries(CRITERIA.map((c) => [c, { evidence: parsed.criteria[c].evidence, why_band: parsed.criteria[c].why_band, why_not_higher: parsed.criteria[c].why_not_higher }])) as ScoreDetail;
-  return { bands, detail, model: r.model, errors: verifiedErrors(essay, parsed.errors) };
+  return { bands, detail, model: r.model, errors: verifiedErrors(essay, parsed.errors), list: verifiedErrorList(essay, parsed.errors) };
 }
 
 /**
@@ -270,7 +283,9 @@ export async function aiScoreEssay(p: WritingPrompt, essay: string, minutes: num
   const user = userPrompt(p, essay, minutes);
   const run = (x: ExProvider) => scoreWith(x, system, user, !!opts.wait, essay);
   const started = Date.now();
-  const first = await firstAnswer(all.filter((x) => !x.second), run);
+  // Main models first; when they are busy or out of free quota, a backup model scores first (its own quota),
+  // so a student is not left with the estimate while another examiner is free (Vu, 25 Dec 2026).
+  const first = await firstAnswer([...all.filter((x) => !x.second), ...all.filter((x) => x.second)], run);
   const notes = [...first.errors];
   const got: OneScore[] = [first.value];
   const used: ExProvider[] = [first.provider];
@@ -307,6 +322,7 @@ export async function aiScoreEssay(p: WritingPrompt, essay: string, minutes: num
     overall,
     check: { marks, agreed: c.agreed, review: c.review, ...(useThird ? { third: true } : {}), ...raw, ...lean, ...capped, ...(limited ? { rates: limited.rates } : {}), ...(notes.length ? { notes: notes.map((n) => n.slice(0, 160)) } : {}) },
     detail,
+    errors: verifiedErrorList(essay, counted.flatMap((g) => g.list)),
   };
 }
 
@@ -354,7 +370,7 @@ function toResult(r: z.infer<typeof Reply>, engine: "ai" | "estimate", model?: s
     summary: r.summary,
     criteria: Object.fromEntries(CRITERIA.map((c) => [c, cleanDetail(bands[c], r.criteria[c])])) as Feedback["criteria"],
     paragraphs: r.paragraphs.slice(0, 8),
-    corrections: r.corrections.slice(0, 8),
+    corrections: r.corrections.filter((c) => c.original.trim()).slice(0, 15),
     band9_rewrite: r.band9_rewrite,
     band9_gap: r.band9_gap.filter((g) => g.now && g.how).slice(0, 4),
     action_plan: r.action_plan.slice(0, 3),
@@ -379,13 +395,17 @@ export async function aiMarkEssay(p: WritingPrompt, essay: string, minutes: numb
   const user = `${userPrompt(p, essay, minutes).replace(/Mark this response now[^]*$/, "")}THE EXAMINERS' FINAL BANDS AND NOTES (do not change the bands):
 ${notesFor(p.task, sc)}
 
+THE LANGUAGE ERRORS THE EXAMINERS FOUND (each quotation is checked to be in the response):
+${sc.errors.length ? sc.errors.map((e, i) => `${i + 1}. [${e.type}] "${e.quote}"`).join("\n") : "None found."}
+Put every one of these in "corrections" (one entry per sentence when several are in the same sentence), then add any other real error you find.
+
 Write the feedback now, following every rule. Reply with the JSON object only.`;
   const order = examinerProviders(process.env.WRITING_GEMINI_MODEL, process.env.WRITING_AI_MODEL).filter((x) => !isResting(x));
   let fb: Feedback | null = null;
   let model = sc.check.marks[0].model;
   try {
     const r = await firstAnswer(order, async (x) => {
-      const out = await callJson(x, system, user, { maxTokens: x.name === "gemini" ? 8000 : 3300, wait: true });
+      const out = await callJson(x, system, user, { maxTokens: x.name === "gemini" ? 12000 : 3800, wait: true });
       return { reply: Reply.parse({ ...(out.data as object), bands: sc.bands }), model: out.model };
     });
     fb = toResult(r.value.reply, "ai").feedback;
@@ -399,7 +419,7 @@ Write the feedback now, following every rule. Reply with the JSON object only.`;
       summary: "Your bands come from independent AI examiners. The detailed teaching notes could not be written just now; the reasons for each band are below.",
       criteria: Object.fromEntries(CRITERIA.map((c) => [c, { band: sc.bands[c], strengths: [], weaknesses: [], next_step: sc.detail[c].why_not_higher, evidence: sc.detail[c].evidence.slice(0, 3), why_band: sc.detail[c].why_band, why_not_higher: sc.bands[c] >= 9 ? "" : sc.detail[c].why_not_higher }])) as unknown as Feedback["criteria"],
       paragraphs: [],
-      corrections: [],
+      corrections: sc.errors.slice(0, 15).map((e) => ({ original: e.quote, better: "", why: `${e.type === "spelling" ? "Spelling" : e.type === "word" ? "Word choice" : e.type === "punctuation" ? "Punctuation" : "Grammar"} error found by the examiners.`, criterion: (e.type === "word" || e.type === "spelling" ? "lr" : "gra") as Criterion })),
       band9_rewrite: { original: "", rewrite: "", what_changed: "" },
       action_plan: [],
     };
@@ -416,6 +436,7 @@ Write the feedback now, following every rule. Reply with the JSON object only.`;
 
 /** Mark an essay: free AI first, then the rule-based estimate. */
 export async function markEssay(p: WritingPrompt, essay: string, minutes: number | null): Promise<MarkResult> {
+  noteStudentMark();
   if (providers().length && takeBudget()) {
     try {
       return await aiMarkEssay(p, essay, minutes);
@@ -496,7 +517,7 @@ function estimate(p: WritingPrompt, essay: string): MarkResult {
   const L = CRITERION_LABEL(p.task);
   const crit = (c: Criterion, s: string[], w: string[], n: string) => ({ band: bands[c], strengths: s, weaknesses: w, next_step: n });
   const feedback: Feedback = {
-    summary: `This is a quick automatic estimate, not a full marking: the AI examiner was not available just now. It checks length, paragraphs, ${p.task === 1 ? "the overview and data" : "your position"}, linking, vocabulary range and common errors, and it can never give more than Band 7. ${writingAiEnabled() ? 'Open this attempt later and choose "Mark again with AI" for detailed feedback.' : "Compare your answer with the two Band 9 samples to see what to improve."}`,
+    summary: `This is a quick automatic estimate, not a full marking: the AI examiner was not available just now. It checks length, paragraphs, ${p.task === 1 ? "the overview and data" : "your position"}, linking, vocabulary range and common errors, and it can never give more than Band 7. ${writingAiEnabled() ? 'The AI examiners will mark it in full by themselves within the next hour (corrections, what is right and wrong, and how to reach Band 9); open this attempt again then, or choose "Mark again with AI".' : "Compare your answer with the two Band 9 samples to see what to improve."}`,
     criteria: {
       ta: crit(
         "ta",

@@ -8,6 +8,7 @@ import { findIeltsTask, handIn } from "@/lib/ielts-tasks";
 import { refreshSummary } from "@/lib/progress/summary";
 import { getPrompt } from "@/lib/writing";
 import { markEssay, writingAiEnabled } from "@/lib/writing/marker";
+import { queueRemark } from "@/lib/writing/remark";
 import { countWords } from "@/lib/writing/types";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { loadCustomIelts } from "@/lib/ielts-custom";
@@ -55,7 +56,10 @@ export async function POST(req: Request) {
     if (!p) return bad("Question not found.", 404);
     if (!writingAiEnabled()) return bad("AI marking is not switched on yet. Your quick estimate is saved.", 503);
     const r = await markEssay(p, att.essay, att.minutes);
-    if (r.engine !== "ai") return bad("The AI examiners are still busy. Please try again in a few minutes.", 503);
+    if (r.engine !== "ai") {
+      queueRemark(att.id);
+      return bad("The AI examiners are busy right now. Your essay is in the queue and will be marked in full automatically within the next hour; this page will show it.", 503);
+    }
     await admin
       .from("writing_attempts")
       .update({ ...r.bands, overall: r.overall, feedback: r.feedback, engine: r.engine, model: r.model ?? null })
@@ -100,5 +104,7 @@ export async function POST(req: Request) {
   await logStudy(admin, user.id, "writing", row.id);
   if (assignmentId) await handIn(admin, { assignmentId, userId: user.id, path: `/writing/attempts/${row.id}`, overall: r.overall, text: essay });
   after(() => refreshSummary(user.id).catch((e) => console.error("Summary:", (e as Error).message)));
+  // Examiners busy: the full AI marking follows by itself (src/lib/writing/remark.ts).
+  if (r.engine === "estimate") queueRemark(row.id);
   return NextResponse.json({ id: row.id, engine: r.engine, overall: r.overall });
 }

@@ -4,8 +4,12 @@ export async function register() {
   // Once per server start: re-check the AI examiner against the calibration set when its version is
   // new (see src/lib/calibration/run.ts). Runs in the background; never during a build.
   if (process.env.NEXT_RUNTIME === "nodejs" && process.env.NEXT_PHASE !== "phase-production-build") {
-    const { calibrateOnBoot } = await import("./lib/calibration/run");
+    const { calibrateOnBoot, probeFeedbackOnBoot } = await import("./lib/calibration/run");
     void calibrateOnBoot();
+    void probeFeedbackOnBoot();
+    // Essays that got the quick estimate are marked again by the AI examiners by themselves.
+    const { startRemarkSweep } = await import("./lib/writing/remark");
+    startRemarkSweep();
     // Daily database backup to a private folder on the server (src/lib/ops/backup.ts).
     const { startBackupSchedule } = await import("./lib/ops/backup");
     startBackupSchedule();

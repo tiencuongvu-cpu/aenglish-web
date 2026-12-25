@@ -226,6 +226,23 @@ function Table({ v }: { v: TableVisual }) {
   );
 }
 
+/**
+ * Fits a map label inside its area: wraps it onto as many lines as the width allows,
+ * then shrinks the type until every line fits across and the block fits top to bottom.
+ */
+export function fitMapLabel(label: string, across: number, tall: number, start: number): { fontSize: number; lines: string[] } {
+  const room = across - 2;
+  let fontSize = start;
+  for (;;) {
+    const per = Math.max(4, Math.floor(room / (fontSize * 0.56)));
+    const lines = label.length > per ? wrap(label, per) : [label];
+    const widest = Math.max(...lines.map((l) => l.length)) * fontSize * 0.56;
+    const height = lines.length * fontSize * 1.1;
+    if ((widest <= room && height <= tall - 1) || fontSize <= 2.0 || tall < 6) return { fontSize: Math.round(fontSize * 100) / 100, lines };
+    fontSize -= 0.1;
+  }
+}
+
 /** Splits text into lines of at most `max` characters (whole words). */
 function wrap(text: string, max: number): string[] {
   const out: string[] = [];
@@ -539,18 +556,15 @@ function OneMap({ label, features }: { label: string; features: MapFeature[] }) 
         {features.map((f, i) => {
           if (!f.label) return null;
           const vert = f.h > f.w * 3;
+          const { fontSize, lines } = fitMapLabel(f.label, vert ? f.h : f.w, vert ? f.w : f.h, vert ? 2.4 : f.w < 14 || f.h < 5 ? 2.4 : 2.8);
           const p = {
             x: f.x + f.w / 2,
             y: f.y + f.h / 2 + 1,
             textAnchor: "middle" as const,
-            fontSize: vert ? 2.4 : f.w < 14 || f.h < 5 ? 2.4 : 2.8,
+            fontSize,
             fontWeight: 700,
             transform: vert ? `rotate(-90 ${f.x + f.w / 2} ${f.y + f.h / 2})` : undefined,
           };
-          // Long labels wrap onto two or three lines so they stay inside their own area.
-          const room = (vert ? f.h : f.w) - 2;
-          const per = Math.max(4, Math.floor(room / (p.fontSize * 0.56)));
-          const lines = f.label.length > per ? wrap(f.label, per) : [f.label];
           const lh = p.fontSize * 1.1;
           const tsp = lines.map((ln, k) => (
             <tspan key={k} x={p.x} dy={k === 0 ? -((lines.length - 1) * lh) / 2 : lh}>{ln}</tspan>

@@ -11,7 +11,7 @@ import path from "node:path";
 import fs from "node:fs";
 
 const jiti = createJiti(__filename, { alias: { "@": path.resolve(__dirname, "../src") } });
-const { combineWritingMarks } = (await jiti.import("../src/lib/writing/marker")) as typeof import("../src/lib/writing/marker");
+const { combineWritingMarks, notesProblems } = (await jiti.import("../src/lib/writing/marker")) as typeof import("../src/lib/writing/marker");
 const { combineSpeakingMarks } = (await jiti.import("../src/lib/speaking/marker")) as typeof import("../src/lib/speaking/marker");
 const { needThird } = (await jiti.import("../src/lib/ai/examiner")) as typeof import("../src/lib/ai/examiner");
 const { resolvedWriting, resolvedSpeaking } = (await jiti.import("../src/lib/calibration/run")) as typeof import("../src/lib/calibration/run");
@@ -23,8 +23,10 @@ const rows = JSON.parse(fs.readFileSync(path.join(__dirname, "fixtures/ai-markin
 // Calibration answers rewritten after these marks were stored (24 Dec 2026, examiner review): their old
 // marks belong to the old texts, so they are left out of the replay; the live calibration measures them.
 const REVISED = new Set(["w2-band8", "w1-band8", "w1-band7", "s-band6", "s-band8"]);
-const writing = new Map(resolvedWriting().filter((w) => !REVISED.has(w.id)).map((w) => [w.id, w]));
-const speaking = new Map(resolvedSpeaking().filter((s) => !REVISED.has(s.id)).map((s) => [s.id, s]));
+// Runs from v11 on marked the rewritten texts, so their marks are kept.
+const oldText = (r: Row) => REVISED.has(r.sample) && !/-v1\d-/.test(r.run);
+const writing = new Map(resolvedWriting().map((w) => [w.id, w]));
+const speaking = new Map(resolvedSpeaking().map((s) => [s.id, s]));
 
 type Stat = { n: number; exact: number; half: number; abs: number; bias: number; crit: number; critN: number; zero: number };
 const blank = (): Stat => ({ n: 0, exact: 0, half: 0, abs: 0, bias: 0, crit: 0, critN: 0, zero: 0 });
@@ -35,6 +37,7 @@ function replay(env: Record<string, string | undefined>) {
   for (const k of Object.keys(env)) if (env[k] === undefined) delete process.env[k];
   const out = { writing: blank(), speaking: blank(), misses: [] as string[] };
   for (const r of rows) {
+    if (oldText(r)) continue;
     const add = (s: Stat, given: number, want: number, bands: Record<string, number>, ref: Record<string, number>, keys: readonly string[]) => {
       const d = given - want;
       s.n++;
@@ -54,7 +57,7 @@ function replay(env: Record<string, string | undefined>) {
       if (!w) continue;
       const marks = r.marks.map((m) => ({ model: m.model, bands: m.bands as Record<(typeof CRITERIA)[number], number>, errors: m.errors ?? { gra: 0, lex: 0 } }));
       const third = marks.length === 3 && needThird(CRITERIA, marks[0].bands, marks[1].bands, (x) => taskBand(x)!);
-      const res = combineWritingMarks(third ? marks : marks.slice(0, 2), w.text);
+      const res = combineWritingMarks(third ? marks : marks.slice(0, 2), w.text, r.sample.startsWith("w1") ? 1 : 2);
       add(out.writing, res.overall, taskBand(w.intended)!, res.bands, w.intended, CRITERIA);
     } else {
       const s = speaking.get(r.sample);
@@ -99,6 +102,22 @@ const zero = combineWritingMarks([{ model: "x", bands: { ta: 0, cc: 0, lr: 0, gr
 ok(zero.overall >= 1 && CRITERIA.every((k) => zero.bands[k] >= 1), "a written attempt must keep at least Band 1");
 const empty = combineWritingMarks([{ model: "x", bands: { ta: 0, cc: 0, lr: 0, gra: 0 }, errors: { gra: 0, lex: 0 } }], "");
 ok(empty.overall === 0, "no attempt must stay Band 0");
+
+// The correction standard: thorough notes pass, thin notes are rejected (the next model or remark.ts writes them again).
+const b6 = { ta: 6, cc: 5, lr: 5, gra: 5 };
+const crit = { band: 6, strengths: ["Clear position: \"I agree\""], weaknesses: ["Ideas not extended: \"it is good\""], next_step: "Explain each idea with a reason and an example.", evidence: [] };
+const full = {
+  summary: "A Band 5.5 essay.",
+  criteria: { ta: crit, cc: crit, lr: crit, gra: crit },
+  paragraphs: [{ paragraph: 1, main_idea: "intro", comment: "Clear." }],
+  corrections: [1, 2, 3].map((i) => ({ original: `he go ${i}`, better: `he goes ${i}`, why: "Third person singular takes -s.", criterion: "gra" as const })),
+  band9_rewrite: { original: "x", rewrite: "y", what_changed: "z" },
+  band9_gap: [1, 2, 3].map(() => ({ criterion: "ta" as const, now: "a", band9: "b", why: "c", how: "d", before: "e", after: "f" })),
+  action_plan: ["a", "b", "c"],
+};
+ok(notesProblems(full as never, b6, 4).length === 0, "thorough notes must pass the correction standard");
+const thin = { ...full, criteria: { ta: { ...crit, strengths: [], weaknesses: [] }, cc: crit, lr: crit, gra: crit }, corrections: [], band9_gap: [], band9_rewrite: { original: "", rewrite: "", what_changed: "" } };
+ok(notesProblems(thin as never, b6, 4).length >= 3, "thin notes must be rejected by the correction standard");
 
 if (problems.length) {
   console.error(`\n${problems.length} problem(s):\n- ${problems.join("\n- ")}`);

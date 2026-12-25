@@ -122,6 +122,48 @@ Reply with ONE JSON object and nothing else, with "errors" first:
  "criteria":{"ta":{"evidence":[string],"why_band":string,"why_not_higher":string,"band":0-9},"cc":{...same},"lr":{...same},"gra":{...same}}}`;
 }
 
+/**
+ * The Aenglish correction standard (Vu, 25 Dec 2026: "chữa phải thật sự kỹ lưỡng ... viết luật cho AI free kia để nó luôn
+ * làm như vậy"). Sent to every model that writes the teaching notes, and checked in code by notesProblems(): notes that
+ * break it are rejected, the next model tries, and if none manages the essay keeps "notes pending" and remark.ts retries.
+ */
+export const CORRECTION_RULES = [
+  "Be thorough. A short or general reply is a failed reply. The learner must see clearly what is right, what is wrong, how to fix each mistake, and how to reach Band 9.",
+  "For EACH of the four criteria: strengths = what is right, each with a short quotation from the response; weaknesses = what is wrong or missing, each with a quotation (empty only at Band 9); next_step = the concrete change that reaches the next band and, beyond it, Band 9.",
+  "corrections: one entry for EVERY language error the examiners found, plus any other real error you see (up to 15). Each entry must have the learner's exact words in original, the corrected version in better, and in why both what was wrong and the rule to remember. Never leave better or why empty, and never write a correction that changes nothing.",
+  "paragraphs: a comment on every paragraph of the response: what works, what is wrong (quoted), and how to fix it.",
+  "band9_gap: exactly 3 steps, specific to this response, with the learner's words in before and a Band 9 version in after. Unless every band is 9, band9_rewrite must rewrite the weakest paragraph at Band 9.",
+  "action_plan: exactly 3 concrete practice tasks. No generic advice such as \"use more vocabulary\" or \"practise grammar\" anywhere.",
+];
+
+/**
+ * What is missing from a set of teaching notes, measured against CORRECTION_RULES. Empty = the notes are thorough enough to show.
+ * Pure, so scripts/check-ai-marking.ts can test it.
+ */
+export function notesProblems(fb: Pick<Feedback, "summary" | "criteria" | "paragraphs" | "corrections" | "band9_rewrite" | "action_plan"> & { band9_gap?: Feedback["band9_gap"] }, bands: Record<Criterion, number>, foundErrors: number): string[] {
+  const out: string[] = [];
+  if (!fb.summary?.trim()) out.push("no summary");
+  for (const c of CRITERIA) {
+    const d = fb.criteria?.[c];
+    if (!d) {
+      out.push(`${c}: no notes`);
+      continue;
+    }
+    if (!d.strengths?.length && bands[c] >= 5) out.push(`${c}: nothing said about what is right`);
+    if (bands[c] < 9 && !d.weaknesses?.length) out.push(`${c}: nothing said about what is wrong`);
+    if (bands[c] < 9 && !d.next_step?.trim()) out.push(`${c}: no next step`);
+  }
+  const done = (fb.corrections ?? []).filter((x) => x.original?.trim() && x.better?.trim() && x.why?.trim() && x.better.trim() !== x.original.trim()).length;
+  const need = Math.ceil(Math.min(foundErrors, 15) * 0.6);
+  if (done < need) out.push(`only ${done} complete corrections for ${foundErrors} errors found`);
+  if (!fb.paragraphs?.length) out.push("no paragraph comments");
+  const below9 = CRITERIA.some((c) => bands[c] < 9);
+  if (below9 && (fb.band9_gap?.length ?? 0) < 2) out.push("no Band 9 steps");
+  if (below9 && !fb.band9_rewrite?.rewrite?.trim()) out.push("no Band 9 rewrite");
+  if ((fb.action_plan?.length ?? 0) < 2) out.push("no action plan");
+  return out;
+}
+
 function feedbackSystemPrompt(task: 1 | 2, given: Record<Criterion, number>): string {
   const table = CRITERIA.map((c) => {
     const rows = DESCRIPTORS[task][c].filter((r) => r.band === given[c] || r.band === given[c] + 1);
@@ -135,6 +177,9 @@ function feedbackSystemPrompt(task: 1 | 2, given: Record<Criterion, number>): st
 ${table}
 
 - Use exactly these bands in "bands". Your criteria feedback must agree with them: why_band explains the band given, why_not_higher names the missing feature of the band above (at Band 9 write "Nothing missing.").
+
+# THE AENGLISH CORRECTION STANDARD (non-negotiable: a reply that breaks any of these is rejected)
+${CORRECTION_RULES.map((r) => `- ${r}`).join("\n")}
 
 ${teach}`;
 }
@@ -240,8 +285,14 @@ async function scoreWith(prov: ExProvider, system: string, user: string, wait: b
  * 2. Two examiners: their mean; three (only when the first two disagree a lot): the middle mark.
  * 3. The checked error rates can lower Lexical Resource and Grammar (applyErrorLimits).
  * 4. Any real attempt keeps at least Band 1; 1–20 words is Band 1 on every criterion.
+ * Task 2 (recalibrated 25 Dec 2026 against the benchmark essays, which were marked about half a band low at Band 7–9):
+ * the lean is halved on a criterion an examiner marked 8 or 9, because the free models do not over-mark strong essays the
+ * way they over-mark weak ones; and a criterion mean of x.75 or more gives the band above, not the floor. Weak essays and
+ * Task 1 are unchanged (scripts/check-ai-marking.ts replays both).
  */
-export function combineWritingMarks(counted: { model: string; bands: Record<Criterion, number>; errors: { gra: number; lex: number } }[], essay: string) {
+export function combineWritingMarks(counted: { model: string; bands: Record<Criterion, number>; errors: { gra: number; lex: number } }[], essay: string, task: 1 | 2 = 2) {
+  const t2 = task === 2;
+  const lift = t2 ? 0.25 : 0;
   const overallOf = (x: Record<Criterion, number>) => taskBand(x)!;
   const words = countWords(essay);
   const leans = counted.map((g) => writingLean(g.model));
@@ -251,13 +302,13 @@ export function combineWritingMarks(counted: { model: string; bands: Record<Crit
   // no examiner found a single language error: that is the Band 9 test of the standard (no real weakness).
   const clean = counted.every((g) => g.errors.gra === 0 && g.errors.lex === 0);
   const keepNine = (k: Criterion) => clean && counted.every((g) => g.bands[k] === 9);
-  const adjusted = counted.map((g, i) => Object.fromEntries(CRITERIA.map((k) => [k, Math.max(minBand, g.bands[k] - (keepNine(k) ? 0 : leans[i]))])) as Record<Criterion, number>);
+  const adjusted = counted.map((g, i) => Object.fromEntries(CRITERIA.map((k) => [k, Math.max(minBand, g.bands[k] - (keepNine(k) ? 0 : t2 && g.bands[k] >= 8 ? leans[i] / 2 : leans[i]))])) as Record<Criterion, number>);
   const plain = combineMarks(CRITERIA, counted.map((g) => g.bands), overallOf);
   const c0 = combineMarks(CRITERIA, adjusted, overallOf);
   // One examiner: combine() returns its (now fractional) bands as they are, so whole bands come from the floor here.
-  const c = { ...c0, bands: Object.fromEntries(CRITERIA.map((k) => [k, Math.max(minBand, Math.floor(c0.mean[k] + 1e-9))])) as Record<Criterion, number> };
+  const c = { ...c0, bands: Object.fromEntries(CRITERIA.map((k) => [k, Math.max(minBand, Math.floor(c0.mean[k] + lift + 1e-9))])) as Record<Criterion, number> };
   const limited = applyErrorLimits(essay, c.mean, counted.map((g) => g.errors));
-  let bands = limited ? (Object.fromEntries(CRITERIA.map((k) => [k, Math.max(minBand, Math.min(c.bands[k], Math.floor(limited.mean[k] + 1e-9)))])) as Record<Criterion, number>) : c.bands;
+  let bands = limited ? (Object.fromEntries(CRITERIA.map((k) => [k, Math.max(minBand, Math.min(c.bands[k], Math.floor(limited.mean[k] + lift + 1e-9)))])) as Record<Criterion, number>) : c.bands;
   let mean = limited ? limited.mean : c.mean;
   // Band descriptors: a response of 20 words or fewer is Band 1.
   if (words > 0 && words <= 20) {
@@ -308,7 +359,7 @@ export async function aiScoreEssay(p: WritingPrompt, essay: string, minutes: num
   }
   const useThird = got.length === 3 && needThird(CRITERIA, got[0].bands, got[1].bands, (x) => taskBand(x)!);
   const counted = useThird ? got : got.slice(0, 2);
-  const { bands, overall, adjusted, plain, c, limited, leans } = combineWritingMarks(counted, essay);
+  const { bands, overall, adjusted, plain, c, limited, leans } = combineWritingMarks(counted, essay, p.task === 1 ? 1 : 2);
   const leaned = leans.some((x) => x > 0);
   const marks = got.map((g) => ({ model: g.model, bands: g.bands, overall: taskBand(g.bands)!, errors: g.errors }));
   // The explanation comes from an examiner whose band matches the final band on that criterion.
@@ -394,7 +445,7 @@ ${notes}
 
 THE LANGUAGE ERRORS THE EXAMINERS FOUND (each quotation is checked to be in the response):
 ${sc.errors.length ? sc.errors.map((e, i) => `${i + 1}. [${e.type}] "${e.quote}"`).join("\n") : "None found."}
-Put every one of these in "corrections" (one entry per sentence when several are in the same sentence), then add any other real error you find.
+Put every one of these in "corrections" (one entry per sentence when several are in the same sentence), then add any other real error you find. For each: original = the learner's exact words, better = the corrected version, why = what was wrong and the rule to remember. Then fill every criterion with strengths, weaknesses and next_step, quoting the response, as the correction standard says.
 
 Write the feedback now, following every rule. Reply with the JSON object only.`;
   const order = examinerProviders(process.env.WRITING_GEMINI_MODEL, process.env.WRITING_AI_MODEL).filter((x) => !isResting(x));
@@ -402,9 +453,9 @@ Write the feedback now, following every rule. Reply with the JSON object only.`;
     const r = await firstAnswer(order, async (x) => {
       const out = await callJson(x, system, user, { maxTokens: x.name === "gemini" ? 12000 : 3800, wait: true });
       const reply = Reply.parse({ ...(out.data as object), bands: sc.bands });
-      // A reply with almost no notes is no better than none: let the next model try.
-      const filled = CRITERIA.filter((c) => reply.criteria[c].strengths.length || reply.criteria[c].weaknesses.length).length;
-      if (filled < 3 || !reply.summary.trim()) throw new Error(`${x.model}: the notes came back mostly empty`);
+      // Notes that break the correction standard are no better than none: let the next model try.
+      const missing = notesProblems(toResult(reply, "ai").feedback, sc.bands, sc.errors.length);
+      if (missing.length) throw new Error(`${x.model}: the notes are not thorough enough (${missing.slice(0, 4).join("; ")})`);
       return { reply, model: out.model };
     });
     const fb = toResult(r.value.reply, "ai").feedback;

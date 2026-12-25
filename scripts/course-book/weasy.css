@@ -1,6 +1,7 @@
 /* Fixes for printing the course books with WeasyPrint (no CSS grid centring, one font file per face). */
 .bk-root, .bk { --font-jakarta: "BookSansW"; --font-serif: "BookSerifW"; --font-hand: "BookHandW"; --font-patrick: "BookHandW"; font-family: "BookSansW", sans-serif; }
-.bk-sec-icon, .bk-panel-icon, .bk-sq-n, .cb-n, .cb-map-no, .cb-audio-icon, .bk-ch-no {
+.bk-sec-icon, .bk-panel-icon, .bk-sq-n, .cb-n, .cb-map-no, .cb-audio-icon, .bk-ch-no,
+.bk-crit-band, .bk-method-n, .bk-inline-icon, .lb-ex-id {
   display: inline-block !important; text-align: center; vertical-align: middle;
 }
 .bk-sec-icon { line-height: 5.2mm; }
@@ -9,6 +10,12 @@
 .cb-n { line-height: 4.6mm; }
 .cb-map-no { line-height: 5mm; }
 .cb-audio-icon { line-height: 5mm; }
+.bk-ch-no { line-height: 20mm; }
+/* Band badges and small number chips: one line, centred in the circle (WeasyPrint has no grid centring). */
+.bk-crit-band { line-height: 5.5mm; }
+.bk-method-n { line-height: 5.5mm; }
+.bk-inline-icon { line-height: 4.4mm; }
+.lb-ex-id { line-height: 5mm; }
 @page { @top-left { width: 60%; } @top-right { width: 40%; } }
 .bk-cover { box-sizing: border-box; }
 .bk-sec { display: block !important; }

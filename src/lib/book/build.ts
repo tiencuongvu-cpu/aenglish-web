@@ -36,20 +36,35 @@ function byTopic<T extends Unit>(units: T[], label: (u: T) => string, key: (u: T
   return [...groups.values()];
 }
 
-/** Writing units: each type's questions are sorted by topic, and numbered in book order. */
+/**
+ * Writing codes (T1-07, T2-31) must never move, because the Academic IELTS books quote samples by code.
+ * The first 100 prompts of each task (frozen 25 Dec 2026, counts per type below) keep their book-order
+ * codes; prompts added later get the next free code (T1-101, T2-101, ...) and sit at the end of their type.
+ */
+const WRITING_FROZEN: Record<string, number> = {
+  line: 19, bar: 19, pie: 13, table: 14, mixed: 13, process: 11, map: 11,
+  opinion: 28, discussion: 20, advantages: 18, problem: 18, "two-part": 16,
+};
+const idNumber = (id: string) => Number(id.match(/-(\d+)$/)?.[1] ?? 0);
+const isFrozen = (p: Task1Prompt | Task2Prompt) => idNumber(p.id) > 0 && idNumber(p.id) <= (WRITING_FROZEN[p.type] ?? 0);
+
+/** Writing units: each type's questions are sorted by topic and numbered in book order; later prompts follow. */
 function writingUnits(list: (Task1Prompt | Task2Prompt)[], types: readonly QType[], task: 1 | 2): Map<QType, WUnit[]> {
   const out = new Map<QType, WUnit[]>();
+  const unit = (p: Task1Prompt | Task2Prompt, n: number): WUnit => {
+    const code = `T${task}-${pad(n)}`;
+    return { kind: "w", code, anchor: code.toLowerCase(), p };
+  };
+  const byTopicThenId = (a: Task1Prompt | Task2Prompt, b: Task1Prompt | Task2Prompt) =>
+    topicOrder.get(a.topic)! - topicOrder.get(b.topic)! || idNumber(a.id) - idNumber(b.id);
   let n = 0;
   for (const type of types) {
-    const ps = list.filter((p) => p.type === type).sort((a, b) => topicOrder.get(a.topic)! - topicOrder.get(b.topic)!);
-    out.set(
-      type,
-      ps.map((p) => {
-        n += 1;
-        const code = `T${task}-${pad(n)}`;
-        return { kind: "w", code, anchor: code.toLowerCase(), p };
-      }),
-    );
+    const ps = list.filter((p) => p.type === type && isFrozen(p)).sort((a, b) => topicOrder.get(a.topic)! - topicOrder.get(b.topic)!);
+    out.set(type, ps.map((p) => unit(p, ++n)));
+  }
+  for (const type of types) {
+    const later = list.filter((p) => p.type === type && !isFrozen(p)).sort(byTopicThenId);
+    out.set(type, [...out.get(type)!, ...later.map((p) => unit(p, ++n))]);
   }
   return out;
 }

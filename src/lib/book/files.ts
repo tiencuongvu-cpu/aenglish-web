@@ -1,6 +1,8 @@
 /** The downloadable PDFs (built by scripts/build-ielts-book.mjs) and their details for the Downloads page. */
 import manifest from "./manifest.json";
 import type { BookVolume } from "./build";
+import { TASK1, TASK2 } from "@/lib/writing";
+import { PART1, PART2 } from "@/lib/speaking";
 
 export type BookFile = { file: string; pages: number; bytes: number; built: string };
 
@@ -10,17 +12,17 @@ export const BOOK_INFO: Record<BookVolume, { title: string; sub: string; blurb: 
   complete: {
     title: "Academic IELTS Writing & Speaking",
     sub: "The complete book",
-    blurb: "Everything in one file: the Writing and Speaking guides, all 200 Writing questions and all 120 Speaking sets, each with two Band 9 models, an examiner's commentary and language notes.",
+    blurb: `Everything in one file: the Writing and Speaking guides, all ${TASK1.length + TASK2.length} Writing questions and all ${PART1.length + PART2.length} Speaking sets, each with two Band 9 models, an examiner's commentary and language notes.`,
   },
   writing: {
     title: "Academic IELTS Writing",
     sub: "Volume 1",
-    blurb: "How Writing is marked, Task 1 and Task 2 essentials, then 100 Task 1 reports and 100 Task 2 essays by question type and topic.",
+    blurb: `How Writing is marked, Task 1 and Task 2 essentials, then ${TASK1.length} Task 1 reports and ${TASK2.length} Task 2 essays by question type and topic.`,
   },
   speaking: {
     title: "Academic IELTS Speaking",
     sub: "Volume 2",
-    blurb: "How Speaking is marked, the Part 1 and Part 2–3 methods, then 60 Part 1 topics and 60 cue cards with their Part 3 discussions, by theme.",
+    blurb: `How Speaking is marked, the Part 1 and Part 2–3 methods, then ${PART1.length} Part 1 topics and ${PART2.length} cue cards with their Part 3 discussions, by theme.`,
   },
 };
 

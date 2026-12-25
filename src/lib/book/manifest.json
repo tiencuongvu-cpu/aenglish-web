@@ -1,20 +1,20 @@
 {
   "complete": {
     "file": "aenglish-academic-ielts-writing-speaking.pdf",
-    "pages": 2143,
-    "bytes": 34375673,
+    "pages": 2138,
+    "bytes": 34380776,
     "built": "2026-12-25"
   },
   "writing": {
     "file": "aenglish-academic-ielts-writing.pdf",
     "pages": 1186,
-    "bytes": 21572665,
-    "built": "2026-12-17"
+    "bytes": 21577041,
+    "built": "2026-12-25"
   },
   "speaking": {
     "file": "aenglish-academic-ielts-speaking.pdf",
-    "pages": 971,
-    "bytes": 12950503,
+    "pages": 966,
+    "bytes": 12951526,
     "built": "2026-12-25"
   }
 }

@@ -324,7 +324,10 @@ ${notes}
 Write the feedback now, following every rule. Reply with the JSON object only.`;
   let feedback: SpeakFeedback | null = null;
   let model = sc.check.marks[0].model;
-  try {
+  // Two tries: a free model that just scored can answer "busy" for a few seconds (Vu, 25 Dec 2026: thin notes).
+  for (let attempt = 0; attempt < 2 && !feedback; attempt++) {
+    if (attempt) await new Promise((res) => setTimeout(res, 20_000));
+    try {
     const r = await firstAnswer(examinerProviders(process.env.SPEAKING_GEMINI_MODEL || process.env.WRITING_GEMINI_MODEL, process.env.WRITING_AI_MODEL).filter((x) => !isResting(x)), async (x) => {
       const out = await callJson(x, speakingFeedbackPrompt(sc.bands), user, { maxTokens: x.name === "gemini" ? 10000 : 3600, wait: true });
       return { reply: Reply.parse({ ...(out.data as object), bands: sc.bands }), model: out.model };
@@ -340,8 +343,9 @@ Write the feedback now, following every rule. Reply with the JSON object only.`;
       action_plan: d.action_plan.slice(0, 3),
     };
     model = `${model} + ${r.value.model}`;
-  } catch (e) {
-    console.error("Speaking feedback:", (e as Error).message);
+    } catch (e) {
+      console.error("Speaking feedback:", (e as Error).message);
+    }
   }
   if (!feedback) {
     feedback = {

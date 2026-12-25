@@ -379,21 +379,18 @@ function toResult(r: z.infer<typeof Reply>, engine: "ai" | "estimate", model?: s
 }
 
 
-/** The examiners' notes for the feedback writer: the final band and why, per criterion. */
-function notesFor(task: 1 | 2, sc: ScoreResult) {
-  return CRITERIA.map((c) => `${CRITERION_LABEL(task)[c]}: Band ${sc.bands[c]}. ${sc.detail[c].why_band} Missing for the next band: ${sc.detail[c].why_not_higher} Evidence: ${sc.detail[c].evidence.map((e) => `"${e}"`).join("; ")}`).join("\n");
-}
+type NotesInput = {
+  bands: Record<Criterion, number>;
+  detail: Record<Criterion, { why_band: string; why_not_higher: string; evidence: string[] }>;
+  errors: { quote: string; type: string }[];
+};
 
-/**
- * AI marking only, with no daily budget and no estimate: two or three examiners score the essay (stage 1), then
- * one writes the feedback for those fixed bands (stage 2). Throws if no examiner can score it.
- * Used by markEssay; the calibration check uses aiScoreEssay alone.
- */
-export async function aiMarkEssay(p: WritingPrompt, essay: string, minutes: number | null, opts: { ignorePause?: boolean } = {}): Promise<MarkResult> {
-  const sc = await aiScoreEssay(p, essay, minutes, { ignorePause: opts.ignorePause, wait: true });
+/** Stage 2: one model writes the teaching notes for the examiners' fixed bands. Null when no model could. */
+async function writeNotes(p: WritingPrompt, essay: string, minutes: number | null, sc: NotesInput): Promise<{ fb: Feedback; model: string } | null> {
   const system = systemPrompt(p.task, sc.bands);
+  const notes = CRITERIA.map((c) => `${CRITERION_LABEL(p.task)[c]}: Band ${sc.bands[c]}. ${sc.detail[c].why_band} Missing for the next band: ${sc.detail[c].why_not_higher} Evidence: ${sc.detail[c].evidence.map((e) => `"${e}"`).join("; ")}`).join("\n");
   const user = `${userPrompt(p, essay, minutes).replace(/Mark this response now[^]*$/, "")}THE EXAMINERS' FINAL BANDS AND NOTES (do not change the bands):
-${notesFor(p.task, sc)}
+${notes}
 
 THE LANGUAGE ERRORS THE EXAMINERS FOUND (each quotation is checked to be in the response):
 ${sc.errors.length ? sc.errors.map((e, i) => `${i + 1}. [${e.type}] "${e.quote}"`).join("\n") : "None found."}
@@ -401,37 +398,73 @@ Put every one of these in "corrections" (one entry per sentence when several are
 
 Write the feedback now, following every rule. Reply with the JSON object only.`;
   const order = examinerProviders(process.env.WRITING_GEMINI_MODEL, process.env.WRITING_AI_MODEL).filter((x) => !isResting(x));
-  let fb: Feedback | null = null;
-  let model = sc.check.marks[0].model;
   try {
     const r = await firstAnswer(order, async (x) => {
       const out = await callJson(x, system, user, { maxTokens: x.name === "gemini" ? 12000 : 3800, wait: true });
-      return { reply: Reply.parse({ ...(out.data as object), bands: sc.bands }), model: out.model };
+      const reply = Reply.parse({ ...(out.data as object), bands: sc.bands });
+      // A reply with almost no notes is no better than none: let the next model try.
+      const filled = CRITERIA.filter((c) => reply.criteria[c].strengths.length || reply.criteria[c].weaknesses.length).length;
+      if (filled < 3 || !reply.summary.trim()) throw new Error(`${x.model}: the notes came back mostly empty`);
+      return { reply, model: out.model };
     });
-    fb = toResult(r.value.reply, "ai").feedback;
-    model = `${model} + ${r.value.model}`;
+    const fb = toResult(r.value.reply, "ai").feedback;
+    for (const c of CRITERIA) {
+      const d = fb.criteria[c];
+      d.band = sc.bands[c];
+      if (!d.why_band) d.why_band = sc.detail[c].why_band;
+      if (!d.evidence?.length) d.evidence = sc.detail[c].evidence.slice(0, 3);
+    }
+    return { fb, model: r.value.model };
   } catch (e) {
     console.error("Writing feedback:", (e as Error).message);
+    return null;
   }
-  if (!fb) {
-    // The bands are sound even if no model could write the teaching notes: give the examiners' reasons.
-    fb = {
-      summary: "Your bands come from independent AI examiners. The detailed teaching notes could not be written just now; the reasons for each band are below.",
-      criteria: Object.fromEntries(CRITERIA.map((c) => [c, { band: sc.bands[c], strengths: [], weaknesses: [], next_step: sc.detail[c].why_not_higher, evidence: sc.detail[c].evidence.slice(0, 3), why_band: sc.detail[c].why_band, why_not_higher: sc.bands[c] >= 9 ? "" : sc.detail[c].why_not_higher }])) as unknown as Feedback["criteria"],
-      paragraphs: [],
-      corrections: sc.errors.slice(0, 15).map((e) => ({ original: e.quote, better: "", why: `${e.type === "spelling" ? "Spelling" : e.type === "word" ? "Word choice" : e.type === "punctuation" ? "Punctuation" : "Grammar"} error found by the examiners.`, criterion: (e.type === "word" || e.type === "spelling" ? "lr" : "gra") as Criterion })),
-      band9_rewrite: { original: "", rewrite: "", what_changed: "" },
-      action_plan: [],
-    };
-  }
-  for (const c of CRITERIA) {
-    const d = fb.criteria[c];
-    d.band = sc.bands[c];
-    if (!d.why_band) d.why_band = sc.detail[c].why_band;
-    if (!d.evidence?.length) d.evidence = sc.detail[c].evidence.slice(0, 3);
-  }
+}
+
+const ERROR_LABEL: Record<string, string> = { spelling: "Spelling", word: "Word choice", punctuation: "Punctuation", grammar: "Grammar" };
+
+/** The examiners' reasons while the teaching notes wait to be written (they follow by themselves). */
+function pendingNotes(sc: NotesInput): Feedback {
+  return {
+    summary: "Your bands are final: they come from independent AI examiners. The full teaching notes (every error corrected, what is right and what to fix, and how to reach Band 9) are being written and will appear on this page by themselves, usually within the hour. Meanwhile, the examiners' reasons for each band are below.",
+    criteria: Object.fromEntries(CRITERIA.map((c) => [c, { band: sc.bands[c], strengths: [], weaknesses: [], next_step: sc.detail[c].why_not_higher, evidence: sc.detail[c].evidence.slice(0, 3), why_band: sc.detail[c].why_band, why_not_higher: sc.bands[c] >= 9 ? "" : sc.detail[c].why_not_higher }])) as unknown as Feedback["criteria"],
+    paragraphs: [],
+    corrections: sc.errors.slice(0, 15).map((e) => ({ original: e.quote, better: "", why: `${ERROR_LABEL[e.type] ?? "Grammar"} error found by the examiners. The correction follows with the full notes.`, criterion: (e.type === "word" || e.type === "spelling" ? "lr" : "gra") as Criterion })),
+    band9_rewrite: { original: "", rewrite: "", what_changed: "" },
+    action_plan: [],
+    notes_pending: true,
+  };
+}
+
+/**
+ * AI marking only, with no daily budget and no estimate: two or three examiners score the essay (stage 1), then
+ * one writes the feedback for those fixed bands (stage 2). Throws if no examiner can score it. If no model can
+ * write the notes, the bands are saved with the examiners' reasons and notes_pending (written later by remark.ts).
+ * Used by markEssay; the calibration check uses aiScoreEssay alone.
+ */
+export async function aiMarkEssay(p: WritingPrompt, essay: string, minutes: number | null, opts: { ignorePause?: boolean } = {}): Promise<MarkResult> {
+  const sc = await aiScoreEssay(p, essay, minutes, { ignorePause: opts.ignorePause, wait: true });
+  const w = await writeNotes(p, essay, minutes, sc);
+  const fb = w ? w.fb : pendingNotes(sc);
   fb.check = sc.check;
-  return { bands: sc.bands, overall: sc.overall, feedback: fb, engine: "ai", model };
+  return { bands: sc.bands, overall: sc.overall, feedback: fb, engine: "ai", model: w ? `${sc.check.marks[0].model} + ${w.model}` : sc.check.marks[0].model };
+}
+
+/**
+ * Write the teaching notes for an attempt whose bands are final but whose notes are pending, from what was
+ * saved (bands, the examiners' reasons and the errors they found). Null when no model can write them yet.
+ */
+export async function writePendingNotes(p: WritingPrompt, essay: string, minutes: number | null, saved: Feedback): Promise<Feedback | null> {
+  const typeOf = (why: string) => Object.entries(ERROR_LABEL).find(([, l]) => why.startsWith(l))?.[0] ?? "grammar";
+  const sc: NotesInput = {
+    bands: Object.fromEntries(CRITERIA.map((c) => [c, saved.criteria[c].band])) as Record<Criterion, number>,
+    detail: Object.fromEntries(CRITERIA.map((c) => [c, { why_band: saved.criteria[c].why_band ?? "", why_not_higher: saved.criteria[c].why_not_higher ?? "", evidence: saved.criteria[c].evidence ?? [] }])) as NotesInput["detail"],
+    errors: saved.corrections.map((c) => ({ quote: c.original, type: typeOf(c.why) })),
+  };
+  const w = await writeNotes(p, essay, minutes, sc);
+  if (!w) return null;
+  w.fb.check = saved.check;
+  return w.fb;
 }
 
 /** Mark an essay: free AI first, then the rule-based estimate. */

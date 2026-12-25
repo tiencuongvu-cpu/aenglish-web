@@ -18,7 +18,7 @@ import { aiScoreSpeaking } from "@/lib/speaking/marker";
 import { speakBand, type SpeakCriterion, type SpokenAnswer } from "@/lib/speaking/types";
 import { createAdminClient } from "@/lib/supabase/server";
 import { getPrompt } from "@/lib/writing/index";
-import { aiMarkEssay, aiScoreEssay, writingAiEnabled } from "@/lib/writing/marker";
+import { aiMarkEssay, aiScoreEssay, writePendingNotes, writingAiEnabled } from "@/lib/writing/marker";
 import { lastStudentMark } from "@/lib/ai/examiner";
 import { taskBand, type Criterion } from "@/lib/writing/types";
 import { ALL_SPEAKING_SAMPLES } from "./speaking-set";
@@ -253,7 +253,7 @@ export async function calibrateOnBoot() {
  * Band 6) get the whole student marking, feedback included, and the result is saved as its own small run,
  * so the admin can read exactly what a student would see. Uses the calibration set, never a student's essay.
  */
-export const PROBE_VERSION = "2026-12-25-feedback-probe";
+export const PROBE_VERSION = "2026-12-25-feedback-probe-2";
 export async function probeFeedbackOnBoot() {
   if (process.env.NEXT_PUBLIC_DEMO_MODE === "1" || !process.env.SUPABASE_SERVICE_ROLE_KEY || !writingAiEnabled()) return;
   await sleep(120_000);
@@ -283,8 +283,16 @@ export async function probeFeedbackOnBoot() {
         await sleep(15 * 60_000);
       }
     }
+    // Notes not written at marking time: the same later tries as a student's essay (remark.ts).
+    for (const m of [3, 7, 15]) {
+      if (!r?.feedback.notes_pending) break;
+      await sleep(m * 60_000);
+      const notes = await writePendingNotes(p, w.text, null, r.feedback);
+      if (notes) r = { ...r, feedback: notes };
+    }
     const row: Row = { kind: "writing", intended: w.intended, given: r?.bands ?? null, intended_overall: taskBand(w.intended as Record<Criterion, number>)!, given_overall: r?.overall ?? null };
     rows.push(row);
+    await sleep(90_000); // a little room for the free per-minute limits before the next essay
     await db.from("calibration_results").upsert({ run_id: id, sample_id: `probe:${w.id}`.slice(0, 60), ...row, model: r?.model ?? null, error: r ? null : err, feedback: r?.feedback ?? null }, { onConflict: "run_id,sample_id" });
   }
   await db.from("calibration_runs").update({ status: "done", summary: summarise(rows), finished_at: new Date().toISOString() }).eq("id", id);

@@ -8,10 +8,10 @@ export const G9_00: CourseUnit = {
   title: "How the exam works",
   theme: "School life and study",
   topic: "education",
-  ielts: "The whole paper · Pronunciation · Sentence completion · Reading comprehension",
+  ielts: "The whole paper · Reading comprehension · Pronunciation · Sentence completion",
   goals: [
-    "explain how the English entrance paper works: 40 questions, 60 minutes, 12 parts and 13 question types",
-    "read a teacher's article about the paper and answer questions on the main idea, details and reference words",
+    "explain how the English entrance paper works: 40 questions, 60 minutes and 12 parts, from the reading text (Questions 1–6) to passage completion (Questions 37–40)",
+    "read a teacher's article about the paper and answer questions on the main idea, reference words and words in context",
     "name the word classes and the parts of a sentence, and choose a tense from its time words",
     "hear the difference between short and long vowel sounds and answer pronunciation questions",
     "talk for one minute about how you study English",
@@ -31,11 +31,11 @@ export const G9_00: CourseUnit = {
     title: "Forty questions, sixty minutes: a teacher's guide to the paper",
     lead: "Ms Harper has taught Grade 9 English for twelve years. This is the advice she gives her students at the start of every exam year.",
     paras: [
-      "Every year, my students ask me what the English paper looks like. The paper has 40 multiple-choice questions, and you have 60 minutes to answer them all. Each question is worth 0.25 points, so a perfect paper scores ten. There is no listening, speaking or writing test.",
-      "The 40 questions are divided into 12 parts. Two short parts at the start ask you to complete a paragraph and to put three sentences in order. Then come the reading parts: a long text with six questions, a cloze passage with six gaps, a notice and a passage with missing sentences. Other parts test grammar and vocabulary in single sentences, and two parts check pronunciation and word stress.",
-      "Time is the biggest challenge. Sixty minutes for 40 questions is about one and a half minutes for each question, but the parts are not equal. A pronunciation question takes ten seconds, while the reading text can take twelve minutes. My advice is to start with the parts you find easiest. That way, you collect sure points early and stay calm. If a question is taking too long, mark it, move on and come back later.",
+      "The paper has 40 multiple-choice questions, and you have 60 minutes to answer them. Each question is worth 0.25 points, so a perfect paper scores ten. There is no listening, speaking or writing test. This course follows the twelve topics you study in Grade 9.",
+      "The 40 questions are divided into 12 parts, always in the same order. The paper opens with a reading text and six questions. Next come two signs, two closest-meaning sentences, an announcement with four gaps, a short text to complete and three sentences to put in order. Then come a cloze passage and eight single questions. Near the end are two sentences from cues, two pronunciation and two word stress questions, and a passage with four gaps.",
+      "Time is the biggest challenge. Sixty minutes gives you about ninety seconds a question, but the parts are not equal. A pronunciation question takes ten seconds, while the reading text can take twelve minutes. Because the reading comes first, some students panic. My advice is to start with the parts you find easiest. That way, you collect sure points early and stay calm. If a question is taking too long, mark it, move on and come back later.",
       "Next, look after your answer sheet. Some students lose points because they shade the wrong box, not because they do not know the answer. Every five questions, check carefully that the number on the paper matches the number on the sheet. Never leave a box empty: you do not lose points for a wrong answer, so a careful guess is always better than nothing.",
-      "Finally, remember that the paper rewards habits, not luck. Students who read a little English every day, keep a word notebook and learn words in groups, such as 'make a decision' or 'pay attention to', do much better in the cloze and sentence parts. Start now, and by May the paper will feel like an old friend.",
+      "Finally, remember that the paper rewards habits, not luck. Students who read English every day, keep a word notebook and learn words in groups, such as 'make a decision' or 'pay attention to', do much better in the cloze and sentence parts. Start now, and by May the paper will feel like an old friend.",
     ],
     words: 0,
     tasks: [
@@ -53,30 +53,30 @@ export const G9_00: CourseUnit = {
               "Students should study only grammar before the exam.",
             ],
             answer: 1,
-            why: "Every paragraph is about the paper (its parts, timing and answer sheet) and how to prepare, so B covers the whole article.",
+            why: "Every paragraph is about the paper (its parts, timing and answer sheet) or how to prepare for it, so this option covers the whole article.",
           },
           {
-            q: "The word 'it' in paragraph C refers to ______.",
+            q: "The word 'it' in paragraph 3 refers to ______.",
             options: ["the long reading text", "the paper", "a question that is taking too long", "your advice"],
             answer: 2,
             why: "'If a question is taking too long, mark it': you mark the question and come back to it later.",
           },
           {
-            q: "The word 'rewards' in paragraph E is closest in meaning to ______.",
-            options: ["gives something good in return for", "takes points away from", "forgets about", "is difficult for"],
+            q: "The word 'calm' in paragraph 3 is OPPOSITE in meaning to ______.",
+            options: ["worried", "relaxed", "quiet", "careful"],
             answer: 0,
-            why: "The paper 'rewards habits': students with good habits get more points, so it gives them something good in return.",
+            why: "Staying calm means staying relaxed and not afraid. The opposite is worried, the feeling of students who 'panic' when they lose time.",
           },
           {
             q: "Which of the following is TRUE according to the article?",
             options: [
               "The paper includes a short writing task.",
               "Students lose points for wrong answers.",
-              "Every part of the paper takes the same amount of time.",
+              "The reading text comes at the end of the paper.",
               "Ms Harper suggests starting with the parts you find easiest.",
             ],
             answer: 3,
-            why: "Paragraph C says 'My advice is to start with the parts you find easiest'. There is no writing test, no points are lost for wrong answers and the parts are not equal.",
+            why: "Paragraph 3 says 'My advice is to start with the parts you find easiest'. There is no writing test, no points are lost for wrong answers and the paper opens with the reading text.",
           },
         ],
       },
@@ -88,7 +88,7 @@ export const G9_00: CourseUnit = {
           { q: "The English paper has a listening section.", answer: "FALSE" },
           { q: "Each question is worth the same number of points.", answer: "TRUE" },
           { q: "Ms Harper thinks students should always answer the questions in the order they appear.", answer: "FALSE" },
-          { q: "A wrong answer does not take points away.", answer: "TRUE" },
+          { q: "The reading text is the first part of the paper.", answer: "TRUE" },
         ],
       },
       {
@@ -280,7 +280,7 @@ export const G9_00: CourseUnit = {
     explain: [
       "English has short vowels such as /ɪ/ (ship), /e/ (bed), /æ/ (cat), /ʌ/ (cup), /ɒ/ (hot) and /ʊ/ (book), and long vowels such as /iː/ (sheep), /ɑː/ (car), /ɔː/ (door), /uː/ (food) and /ɜː/ (bird).",
       "The same letters can make different sounds: ea is /iː/ in teach and clean but /e/ in head and bread; oo is /uː/ in food but /ʊ/ in book.",
-      "In the paper, four words have the same letters underlined. Say each word quietly in your head and listen for the one that sounds different. Never choose by spelling alone.",
+      "In the paper, Questions 33–34 test sounds: four words have the same letters underlined. Say each word quietly in your head and listen for the one that sounds different. Never choose by spelling alone. Questions 35–36 then test word stress.",
     ],
     drill: [
       "ship /ɪ/ – sheep /iː/",
@@ -374,7 +374,7 @@ export const G9_00: CourseUnit = {
           { role: "Your question and close", idea: "Ask politely and sign off", develop: ["Could you give me some advice on …?", "Thank you for your help. / Best wishes,"] },
         ],
         model:
-          "Dear Ms Harper,\n\nI'm writing to tell you about my preparation for the entrance exam.\n\nI find the pronunciation and sentence completion questions quite easy, because I've practised them a lot this year. However, the long reading text is harder for me. I read slowly, and I sometimes choose an answer that is only partly true.\n\nAt the moment, I study English for about forty minutes every evening. I usually do one practice exercise and add five new words to my word notebook. At weekends, I read short articles about science and sport.\n\nCould you give me some advice on reading faster? Should I read the questions before the text, or the text first?\n\nThank you for your help.\n\nBest wishes,\nGrace",
+          "Dear Ms Harper,\n\nI'm writing to tell you about my preparation for the entrance exam.\n\nI find the pronunciation and sentence completion questions quite easy, because I've practised them a lot this year. However, the long reading text at the start of the paper is harder for me. I read slowly, and I sometimes choose an answer that is only partly true.\n\nAt the moment, I study English for about forty minutes every evening. I usually do one practice exercise and add five new words to my word notebook. At weekends, I read short articles about science and sport.\n\nCould you give me some advice on reading faster? Should I read the questions before the text, or the text first?\n\nThank you for your help.\n\nBest wishes,\nGrace",
         trap: "Write to a teacher politely: use Could you …? or I would be grateful if …, not Tell me …. Use the present simple for your habits (I study every evening), not I am studying every evening.",
       },
       {
@@ -418,8 +418,95 @@ export const G9_00: CourseUnit = {
   review: [
     {
       kind: "choice",
-      title: "Exam practice · Question 1: Paragraph completion",
-      instruction: "Read the paragraph and choose the sentence that best fills the gap.",
+      title: "Exam practice · Questions 1–2: Reading comprehension (in the paper: Questions 1–6)",
+      instruction: "Read the passage and choose the best answer to each question.",
+      passage: {
+        title: "The ten-minute rule",
+        paras: [
+          "Leo Martin, a Grade 9 student at Riverside High School, used to spend whole evenings on his homework. He started at seven, but he checked his phone every few minutes, and he rarely finished before eleven.",
+          "Last term, his science teacher suggested a simple plan. Before he starts, Leo writes down every task and how long it should take. Then he works for twenty-five minutes with his phone in another room, and he takes short breaks of no more than ten minutes. That is why he calls it the ten-minute rule.",
+          "Now Leo usually finishes by nine. \"It isn't magic,\" he says. \"I just stopped doing three things at once.\"",
+        ],
+      },
+      items: [
+        {
+          q: "The word 'it' in paragraph 2 refers to ______.",
+          options: ["the plan", "each task", "his phone", "the break"],
+          answer: 1,
+          why: "Leo writes down 'every task and how long it should take': 'it' is each task on his list.",
+        },
+        {
+          q: "What is the passage mainly about?",
+          options: [
+            "why Leo's teacher gives too much homework",
+            "how Leo uses his phone to study",
+            "why science is Leo's favourite subject",
+            "how a simple rule helped Leo finish his homework faster",
+          ],
+          answer: 3,
+          why: "The passage describes Leo's old problem, the rule his teacher suggested and the result (he now finishes by nine).",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Exam practice · Question 3: Signs and notices (in the paper: Questions 7–8)",
+      instruction: "Look at the sign or notice. Choose the answer that best explains what it says.",
+      items: [
+        {
+          q: "EXAM ROOM: \"Leave all bags at the front. Take only pens, pencils and an eraser to your desk.\"",
+          options: [
+            "You can keep your bag under your desk if it is small.",
+            "You must buy pens and pencils at the front of the room.",
+            "Put your bag at the front and bring only writing things to your seat.",
+            "Bags are not allowed in the school building.",
+          ],
+          answer: 2,
+          why: "The notice says all bags stay at the front of the room, and only pens, pencils and an eraser go to the desk.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Exam practice · Question 4: Closest meaning (in the paper: Questions 9–10)",
+      instruction: "Choose the sentence that is closest in meaning to the given one.",
+      items: [
+        {
+          q: "No part of the paper is as long as the reading text.",
+          options: [
+            "The reading text is shorter than the other parts.",
+            "Some parts of the paper are longer than the reading text.",
+            "The reading text is the longest part of the paper.",
+            "The reading text is as long as the other parts.",
+          ],
+          answer: 2,
+          why: "'No part is as long as X' means that X is longer than every other part, so X is the longest: a superlative.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Exam practice · Question 5: Notice completion (in the paper: Questions 11–14)",
+      instruction: "Read the announcement and choose the word or phrase that best fits each numbered gap.",
+      passage: {
+        title: "PRACTICE PAPER FOR GRADE 9",
+        paras: [
+          "All Grade 9 students will sit a practice English paper (5) ______ Saturday morning in the main hall. Please arrive by 7.30 a.m. and bring two pencils and an eraser.",
+        ],
+      },
+      items: [
+        {
+          q: "",
+          options: ["on", "in", "at", "by"],
+          answer: 0,
+          why: "Use on with days and parts of a named day: on Saturday, on Saturday morning. We say in the morning, but on Saturday morning.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Exam practice · Question 6: Paragraph completion (in the paper: Question 15)",
+      instruction: "Read the text and choose the sentence that best completes it.",
       passage: {
         paras: [
           "Many students think that a good memory is the secret of exam success. ______ For example, a student who reads English for fifteen minutes every day will meet hundreds of new words in a year without memorising a single list. Small daily habits, not last-minute effort, make the biggest difference.",
@@ -441,13 +528,13 @@ export const G9_00: CourseUnit = {
     },
     {
       kind: "choice",
-      title: "Exam practice · Question 2: Sentence order",
-      instruction: "Choose the best order of the sentences a–c to complete the paragraph.",
+      title: "Exam practice · Question 7: Sentence order (in the paper: Question 16)",
+      instruction: "Choose the best order of the sentences a–c to complete the text.",
       passage: {
         paras: [
           "Our school library has started a new reading club for Grade 9 students.",
-          "a. Every Tuesday, members choose a short English story and read it at home.",
-          "b. On Friday, they meet in the library to talk about what they have read.",
+          "a. On Fridays, they meet in the library to talk about the story.",
+          "b. Every Tuesday, members choose a short English story and read it at home.",
           "c. At the end of each meeting, they vote for the next week's story.",
         ],
       },
@@ -455,50 +542,18 @@ export const G9_00: CourseUnit = {
         {
           q: "Choose the best order of the sentences a–c.",
           options: ["a – b – c", "b – a – c", "c – a – b", "a – c – b"],
-          answer: 0,
-          why: "'They' in b needs 'members' from a, and 'each meeting' in c needs the meeting in b, so the order is a – b – c.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Exam practice · Questions 3–4: Reading comprehension",
-      instruction: "Read the passage and choose the best answer to each question.",
-      passage: {
-        title: "The ten-minute rule",
-        paras: [
-          "Leo Martin, a Grade 9 student at Riverside High School, used to spend whole evenings on his homework. He started at seven, but he checked his phone every few minutes, and he often finished after eleven.",
-          "Last term, his science teacher suggested a simple plan. Before he starts, Leo writes down every task and how long each one should take. Then he works for twenty-five minutes, puts his phone in another room and takes short breaks of no more than ten minutes. That is why he calls it the ten-minute rule.",
-          "Now Leo usually finishes by nine. \"It isn't magic,\" he says. \"I just stopped doing three things at once.\"",
-        ],
-      },
-      items: [
-        {
-          q: "What is the passage mainly about?",
-          options: [
-            "why Leo's teacher gives too much homework",
-            "how Leo uses his phone to study",
-            "why science is Leo's favourite subject",
-            "how a simple rule helped Leo finish his homework faster",
-          ],
-          answer: 3,
-          why: "The passage describes Leo's old problem, the rule and the result (he now finishes by nine).",
-        },
-        {
-          q: "How long does Leo work before each break?",
-          options: ["ten minutes", "twenty-five minutes", "two hours", "until nine o'clock"],
           answer: 1,
-          why: "Paragraph 2: 'he works for twenty-five minutes'. Ten minutes is the longest break, not the work time.",
+          why: "'They' and 'the story' in a need 'members' and 'a short English story' from b, and 'each meeting' in c needs the meeting in a, so the order is b – a – c.",
         },
       ],
     },
     {
       kind: "choice",
-      title: "Exam practice · Question 5: Cloze passage",
+      title: "Exam practice · Question 8: Cloze passage (in the paper: Questions 17–22)",
       instruction: "Read the passage and choose the word or phrase that best fits each numbered gap.",
       passage: {
         paras: [
-          "Keeping a word notebook is one of the most useful (5) ______ a student can form. Write each new word with its word class and an example sentence, and look back at the page after a few days.",
+          "Keeping a word notebook is one of the most useful (8) ______ a student can form. Write each new word with its word class and an example sentence, and look back at the page after a few days.",
         ],
       },
       items: [
@@ -512,44 +567,7 @@ export const G9_00: CourseUnit = {
     },
     {
       kind: "choice",
-      title: "Exam practice · Question 6: Signs and notices",
-      instruction: "Look at the sign or notice. Choose the answer that best explains what it says.",
-      items: [
-        {
-          q: "EXAM ROOM: \"Leave all bags at the front. Take only pens, pencils and an eraser to your desk.\"",
-          options: [
-            "You can keep your bag under your desk if it is small.",
-            "You must buy pens and pencils at the front of the room.",
-            "Put your bag at the front and bring only writing things to your seat.",
-            "Bags are not allowed in the school building.",
-          ],
-          answer: 2,
-          why: "The notice says all bags stay at the front of the room, and only pens, pencils and an eraser go to the desk.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Exam practice · Question 7: Notice completion",
-      instruction: "Read the notice and choose the word or phrase that best fits each numbered gap.",
-      passage: {
-        title: "PRACTICE PAPER FOR GRADE 9",
-        paras: [
-          "All Grade 9 students will sit a practice English paper (7) ______ Saturday morning in the main hall. Please arrive by 7.30 a.m. and bring two pencils and an eraser.",
-        ],
-      },
-      items: [
-        {
-          q: "",
-          options: ["on", "in", "at", "by"],
-          answer: 0,
-          why: "Use on with days and parts of a named day: on Saturday, on Saturday morning.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Exam practice · Questions 8–10: Sentence completion and responses",
+      title: "Exam practice · Questions 9–10: Sentence completion and responses (in the paper: Questions 23–30)",
       instruction: "Choose the word or phrase that best completes each sentence or exchange.",
       items: [
         {
@@ -557,12 +575,6 @@ export const G9_00: CourseUnit = {
           options: ["does", "did", "is doing", "has done"],
           answer: 3,
           why: "'Since September' shows a period from the past until now, so we use the present perfect.",
-        },
-        {
-          q: "Please read the instructions ______ before you start.",
-          options: ["careful", "care", "carefully", "careless"],
-          answer: 2,
-          why: "The gap describes the verb read, so we need an adverb: carefully.",
         },
         {
           q: "Jack: \"I got 9.5 on the practice paper!\" – Mia: \"______\"",
@@ -579,20 +591,7 @@ export const G9_00: CourseUnit = {
     },
     {
       kind: "choice",
-      title: "Exam practice · Question 11: Pronunciation",
-      instruction: "Choose the word whose underlined part is pronounced differently from the other three.",
-      items: [
-        {
-          q: "",
-          options: ["b^^ea^^ch", "br^^ea^^kfast", "m^^ea^^t", "cl^^ea^^n"],
-          answer: 1,
-          why: "In breakfast, ea is /e/; in beach, meat and clean it is /iː/.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Exam practice · Question 12: Sentences from cues",
+      title: "Exam practice · Question 11: Sentences from cues (in the paper: Questions 31–32)",
       instruction: "Choose the sentence that is correctly made from the cues given.",
       items: [
         {
@@ -610,25 +609,20 @@ export const G9_00: CourseUnit = {
     },
     {
       kind: "choice",
-      title: "Exam practice · Question 13: Closest meaning",
-      instruction: "Choose the sentence that is closest in meaning to the given one.",
+      title: "Exam practice · Question 12: Pronunciation (in the paper: Questions 33–34)",
+      instruction: "Choose the word whose underlined part is pronounced differently from the other three.",
       items: [
         {
-          q: "Ms Harper started teaching at this school twelve years ago.",
-          options: [
-            "Ms Harper taught at this school twelve years ago.",
-            "Ms Harper left this school twelve years ago.",
-            "Ms Harper has taught at this school for twelve years.",
-            "Ms Harper will teach at this school for twelve years.",
-          ],
-          answer: 2,
-          why: "She started twelve years ago and still teaches there: present perfect with for + a period of time.",
+          q: "",
+          options: ["b^^ea^^ch", "br^^ea^^kfast", "m^^ea^^t", "cl^^ea^^n"],
+          answer: 1,
+          why: "In breakfast, ea is /e/; in beach, meat and clean it is /iː/.",
         },
       ],
     },
     {
       kind: "choice",
-      title: "Exam practice · Question 14: Word stress",
+      title: "Exam practice · Question 13: Word stress (in the paper: Questions 35–36)",
       instruction: "Choose the word that has its main stress on a different syllable from the other three.",
       items: [
         {
@@ -641,28 +635,28 @@ export const G9_00: CourseUnit = {
     },
     {
       kind: "choice",
-      title: "Exam practice · Question 15: Sentence insertion",
-      instruction: "Read the passage and choose the sentence or phrase that best fits each numbered gap.",
+      title: "Exam practice · Question 14: Passage completion (in the paper: Questions 37–40)",
+      instruction: "Read the passage and choose the phrase or clause that best fits each numbered gap.",
       passage: {
         paras: [
-          "On the morning of the exam, try to arrive early and sit quietly for a few minutes. When the paper arrives, look through all twelve parts before you write anything. (15) ______ If you finish early, use the extra minutes to check your answer sheet, not to change answers you were sure about.",
+          "On the morning of the exam, try to arrive early and sit quietly for a few minutes. When the paper arrives, look through all twelve parts before you write anything. After that, (14) ______, so that you collect sure points first. If you finish early, use the extra minutes to check your answer sheet, not to change answers you were sure about.",
         ],
       },
       items: [
         {
           q: "",
           options: [
-            "After that, you can leave the room and go home.",
-            "Then begin with the parts you find easiest, so you collect sure points first.",
-            "This is why the exam has a listening section at the end.",
-            "Most students prefer to write their essays in pencil.",
+            "beginning with the parts you find easiest",
+            "begin with the questions you find hardest",
+            "begin with the parts you find easiest",
+            "the parts you find easiest",
           ],
-          answer: 1,
-          why: "The passage gives the steps in order: look through the paper, then start with the easiest parts, then check if you finish early. The paper has no listening section or essay.",
+          answer: 2,
+          why: "The gap needs an instruction (an imperative verb) like the other steps, and 'collect sure points first' means starting with the easiest parts. The -ing form and the noun phrase have no main verb, and the hardest questions do not give sure points.",
         },
       ],
     },
   ],
 
-  vnTip: "Khi làm đề mẫu, hãy bấm giờ cho từng phần: câu phát âm và trọng âm chỉ nên mất 10–15 giây mỗi câu, để dành 12–15 phút cho bài đọc dài. Cứ 5 câu lại so số câu trên đề với số câu trên phiếu trả lời một lần, và không bỏ trống câu nào.",
+  vnTip: "Đề có 12 phần, mở đầu bằng bài đọc dài (câu 1–6). Nếu thấy bài đọc khó, hãy làm trước các câu phát âm, trọng âm (câu 33–36) và câu đơn (câu 23–30), mỗi câu chỉ 10–30 giây, rồi quay lại bài đọc với 12–15 phút. Khi làm nhảy phần, cứ 5 câu lại so số câu trên đề với phiếu trả lời một lần, và không bỏ trống câu nào.",
 };

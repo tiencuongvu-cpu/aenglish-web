@@ -8,13 +8,178 @@ export const G9_M2: CourseCheck = {
   title: "Mock exam 2",
   covers: "The whole paper",
   minutes: 60,
-  intro:
-    "A full practice paper in the format of the Hà Nội Grade 10 entrance exam: 40 questions in 60 minutes. The texts are about jobs and automation, managing your time in the exam year, a school Green Week, a mountain village festival in Peru and staying safe online. This paper is at the level of the 2026 exam, with more questions on meaning in context and collocations.",
+  intro: "A full practice paper in the format of the Hà Nội Grade 10 entrance exam: 40 questions in 60 minutes. The texts are about jobs and automation, a school Green Week, managing your time in the exam year, creating a strong password and a mountain village festival in Peru. This paper is at the level of the 2026 exam, with more questions on meaning in context and collocations.",
   exercises: [
     {
       kind: "choice",
-      title: "Question 1: Paragraph completion",
-      instruction: "Read the paragraph and choose the sentence that best fills the gap.",
+      title: "Questions 1–6: Reading comprehension",
+      instruction: "Read the passage and choose the best answer to each question.",
+      passage: {
+        title: "Will a Robot Take My Job?",
+        paras: [
+          "In many factories today, machines do work that once needed dozens of people. Robots weld car parts, computer programs check bank documents, and self-service machines take payments in supermarkets. In some large warehouses, robots even pack customers' orders and load them onto lorries. This process, known as automation, is changing the world of work faster than ever before, and many young people are worried about their future careers.",
+          "Experts agree that some jobs will become obsolete. Tasks that are repetitive and follow clear rules, such as sorting parcels or entering data, are the easiest for machines to take over. A recent report from an international employment group estimated that nearly a quarter of today's routine office tasks could be automated within the next ten years.",
+          "However, automation also creates new opportunities. Someone has to design, repair and program the machines, and some jobs, such as drone pilot or data analyst, did not even exist a generation ago. In addition, there are skills that computers still find difficult: understanding people's feelings, solving unexpected problems and coming up with original ideas.",
+          "For this reason, careers advisers suggest that students should not only study hard for exams but also develop 'human' skills. Learning to collaborate in a team, to communicate clearly and to think creatively will be valuable in almost any job. Being willing to keep learning is equally important, because many workers will need to retrain several times during their working lives. In short, the jobs of the future may look very different from those of today, but people who are flexible and curious will still have plenty of careers to pursue.",
+        ],
+      },
+      items: [
+        {
+          q: "The word 'repetitive' in paragraph 2 is OPPOSITE in meaning to ______.",
+          options: ["boring", "regular", "varied", "simple"],
+          answer: 2,
+          why: "A repetitive task is done in the same way again and again; a 'varied' task keeps changing, so it is the opposite.",
+        },
+        {
+          q: "The word 'those' in paragraph 4 refers to ______.",
+          options: ["people", "jobs", "careers advisers", "skills"],
+          answer: 1,
+          why: "'The jobs of the future may look very different from those of today': 'those' = the jobs.",
+        },
+        {
+          q: "The word 'obsolete' in paragraph 2 is CLOSEST in meaning to ______.",
+          options: ["popular", "dangerous", "well-paid", "no longer needed"],
+          answer: 3,
+          why: "Something 'obsolete' is out of date and no longer used or needed, which fits jobs that machines take over.",
+        },
+        {
+          q: "Which of the following is TRUE according to the passage?",
+          options: [
+            "Some of today's jobs did not exist a generation ago.",
+            "All routine office tasks will be automated within ten years.",
+            "Careers advisers think exams are no longer important.",
+            "Most workers will only need to train once in their lives.",
+          ],
+          answer: 0,
+          why: "Paragraph 3 says drone pilot and data analyst 'did not even exist a generation ago'. The report says nearly a quarter, not all, and advisers say 'not only … but also'.",
+        },
+        {
+          q: "According to the passage, why is it important to be willing to keep learning?",
+          options: [
+            "because exams will become harder in the future",
+            "because machines will teach most school subjects",
+            "because many workers will need to retrain several times",
+            "because human skills will soon be useless",
+          ],
+          answer: 2,
+          why: "Paragraph 4: keep learning 'because many workers will need to retrain several times during their working lives'.",
+        },
+        {
+          q: "What is the passage mainly about?",
+          options: [
+            "how automation is taking away some jobs but creating new ones",
+            "why robots are better workers than people",
+            "how factories build and repair robots",
+            "why young people should avoid careers in technology",
+          ],
+          answer: 0,
+          why: "The text shows both sides: some jobs will disappear (paragraph 2), but new jobs and skills matter (paragraphs 3–4).",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Questions 7–8: Signs and notices",
+      instruction: "Look at the sign or notice. Choose the answer that best explains what it says.",
+      items: [
+        {
+          q: "NOTICE (computer room): \"Do not share your login details. Log out before you leave.\"",
+          options: [
+            "You may use a friend's login if you forget yours.",
+            "You should leave the computer on for the next student.",
+            "Keep your login private and sign out when you finish.",
+            "You need a password to open the door of the computer room.",
+          ],
+          answer: 2,
+          why: "'Do not share your login details' = keep them private; 'log out' = sign out.",
+        },
+        {
+          q: "SIGN: \"Quiet study zone. Phones on silent.\"",
+          options: [
+            "Phones are not allowed in this area at all.",
+            "You may bring a phone, but it must not make any sound.",
+            "You may make phone calls here if you speak quietly.",
+            "This area is only for students who have phones.",
+          ],
+          answer: 1,
+          why: "'Phones on silent' means phones are allowed but must be switched to silent mode.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Questions 9–10: Closest meaning",
+      instruction: "Choose the sentence that is closest in meaning to the given one.",
+      items: [
+        {
+          q: "\"I will finish the report tomorrow,\" said Olivia.",
+          options: [
+            "Olivia said that she would finish the report the day before.",
+            "Olivia said that I would finish the report tomorrow.",
+            "Olivia said that she finished the report the next day.",
+            "Olivia said that she would finish the report the next day.",
+          ],
+          answer: 3,
+          why: "In reported speech, 'I' → 'she', 'will' → 'would' and 'tomorrow' → 'the next day'.",
+        },
+        {
+          q: "It's three years since I last used a paper map.",
+          options: [
+            "I haven't used a paper map for three years.",
+            "I have used a paper map for three years.",
+            "I didn't use a paper map three years ago.",
+            "I last used a paper map since three years.",
+          ],
+          answer: 0,
+          why: "'It's + time + since I last did' = 'I haven't done it for + time'.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Questions 11–14: Notice completion",
+      instruction: "Read the announcement and choose the word or phrase that best fits each numbered gap.",
+      passage: {
+        title: "GREEN WEEK AT HILLCREST SCHOOL",
+        paras: [
+          "From Monday 20 April, our school will celebrate Green Week: five days of activities to help us live in a more sustainable way.",
+          "Monday: Bring a reusable bottle (11) ______ school. Plastic bottles will not be sold in the canteen this week.",
+          "Wednesday: The Eco Club will plant 50 trees in the school garden. Meet the team (12) ______ 2 p.m. by the main gate.",
+          "Friday: Swap Shop in the main hall. Bring old clothes and books that are still in good (13) ______ and exchange them for something new to you.",
+          "Every student who takes part will receive a Green Certificate. Let's work together to (14) ______ care of our planet!",
+        ],
+      },
+      items: [
+        {
+          q: "",
+          options: ["to", "at", "on", "with"],
+          answer: 0,
+          why: "'Bring something to a place': bring a bottle to school.",
+        },
+        {
+          q: "",
+          options: ["in", "on", "during", "at"],
+          answer: 3,
+          why: "We use 'at' with clock times: at 2 p.m.",
+        },
+        {
+          q: "",
+          options: ["form", "quality", "condition", "status"],
+          answer: 2,
+          why: "Things that are not damaged are 'in good condition'.",
+        },
+        {
+          q: "",
+          options: ["make", "take", "have", "do"],
+          answer: 1,
+          why: "The fixed phrase is 'take care of something'.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Question 15: Paragraph completion",
+      instruction: "Read the text and choose the sentence that best completes it.",
       passage: {
         paras: [
           "Many students find the exam year stressful because they have so much to do and so little time. One useful habit is to plan the week ahead every Sunday evening. ______ This way, the most demanding work is done while the mind is fresh, and less important jobs can wait until later in the day.",
@@ -36,8 +201,8 @@ export const G9_M2: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Question 2: Sentence order",
-      instruction: "Choose the best order of the sentences a–c to complete the paragraph.",
+      title: "Question 16: Sentence order",
+      instruction: "Choose the best order of the sentences a–c to complete the text.",
       passage: {
         paras: [
           "Creating a strong password is one of the easiest ways to protect your accounts online.",
@@ -57,83 +222,15 @@ export const G9_M2: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Questions 3–8: Reading comprehension",
-      instruction: "Read the passage and choose the best answer to each question.",
-      passage: {
-        title: "Will a Robot Take My Job?",
-        paras: [
-          "In many factories today, machines do work that once needed dozens of people. Robots weld car parts, computer programs check bank documents, and self-service machines take payments in supermarkets. In some large warehouses, robots even pack customers' orders and load them onto lorries. This process, known as automation, is changing the world of work faster than ever before, and many young people are worried about their future careers.",
-          "Experts agree that some jobs will become obsolete. Tasks that are repetitive and follow clear rules, such as sorting parcels or entering data, are the easiest for machines to take over. A recent report from an international employment group estimated that nearly a quarter of today's routine office tasks could be automated within the next ten years.",
-          "However, automation also creates new opportunities. Someone has to design, repair and program the machines, and some jobs, such as drone pilot or data analyst, did not even exist a generation ago. In addition, there are skills that computers still find difficult: understanding people's feelings, solving unexpected problems and coming up with original ideas.",
-          "For this reason, careers advisers suggest that students should not only study hard for exams but also develop 'human' skills. Learning to collaborate in a team, to communicate clearly and to think creatively will be valuable in almost any job. Being willing to keep learning is equally important, because many workers will need to retrain several times during their working lives.",
-          "In short, the jobs of the future may look very different from those of today, but people who are flexible and curious will still have plenty of careers to pursue.",
-        ],
-      },
-      items: [
-        {
-          q: "Which of the following could be the best title for the passage?",
-          options: [
-            "Robots Are Better Workers Than People",
-            "How to Build a Factory Robot",
-            "Automation: A Threat and an Opportunity",
-            "Why Young People Should Avoid Technology",
-          ],
-          answer: 2,
-          why: "The text shows both sides: some jobs will disappear (paragraph 2), but new opportunities appear (paragraphs 3–5).",
-        },
-        {
-          q: "According to paragraph 2, which jobs are the easiest for machines to take over?",
-          options: [
-            "jobs with repetitive tasks that follow clear rules",
-            "jobs that need original ideas",
-            "jobs that involve caring for people",
-            "jobs in science and research",
-          ],
-          answer: 0,
-          why: "Paragraph 2: 'Tasks that are repetitive and follow clear rules … are the easiest for machines to take over.'",
-        },
-        {
-          q: "The word 'obsolete' in paragraph 2 is closest in meaning to ______.",
-          options: ["popular", "dangerous", "well-paid", "no longer needed"],
-          answer: 3,
-          why: "Something 'obsolete' is out of date and no longer used or needed, which fits jobs that machines take over.",
-        },
-        {
-          q: "The word 'those' in paragraph 5 refers to ______.",
-          options: ["people", "jobs", "careers advisers", "skills"],
-          answer: 1,
-          why: "'The jobs of the future may look very different from those of today': 'those' = the jobs.",
-        },
-        {
-          q: "According to the passage, which of these do computers still find difficult?",
-          options: ["sorting parcels", "entering data", "understanding people's feelings", "taking payments"],
-          answer: 2,
-          why: "Paragraph 3 lists understanding people's feelings as a skill computers find difficult; the other three are tasks machines already do.",
-        },
-        {
-          q: "Which of the following is TRUE according to the passage?",
-          options: [
-            "Some of today's jobs did not exist a generation ago.",
-            "All routine office tasks will be automated within ten years.",
-            "Careers advisers think exams are no longer important.",
-            "Most workers will only need to train once in their lives.",
-          ],
-          answer: 0,
-          why: "Paragraph 3 says drone pilot and data analyst 'did not even exist a generation ago'. The report says nearly a quarter, not all, and advisers say 'not only … but also'.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Questions 9–14: Cloze passage",
+      title: "Questions 17–22: Cloze passage",
       instruction: "Read the passage and choose the word or phrase that best fits each numbered gap.",
       passage: {
         title: "Beating the Clock in Year 9",
         paras: [
-          "Year 9 can feel like a race against the clock. Between lessons, extra classes and homework, many students say they have no time (9) ______ for themselves. Ms Bennett, a teacher with twenty years of experience, believes the problem is often not a lack of time but poor planning.",
-          "'Students who (10) ______ a realistic timetable usually feel much calmer,' she says. 'The key is to break big tasks into smaller steps and to set a deadline for each one.' She also warns against putting things (11) ______: 'If you leave revision until the last week, you will be under enormous pressure.'",
-          "Another common problem is distraction. Phones, games and social media can easily take up hours of a student's day. Ms Bennett advises students to keep their phones in another room while they study, (12) ______ helps them concentrate for longer.",
-          "Finally, she reminds students that rest is not a waste of time. Getting enough sleep and taking short breaks make the brain more (13) ______. 'Working non-stop may look impressive, (14) ______ it is not the smartest way to succeed.'",
+          "Year 9 can feel like a race against the clock. Between lessons, extra classes and homework, many students say they have no time (17) ______ for themselves. Ms Bennett, a teacher with twenty years of experience, believes the problem is often not a lack of time but poor planning.",
+          "'Students who (18) ______ a realistic timetable usually feel much calmer,' she says. 'The key is to break big tasks into smaller steps and to set a deadline for each one.' She also warns against putting things (19) ______: 'If you leave revision until the last week, you will be under enormous pressure.'",
+          "Another common problem is distraction. Phones, games and social media can easily take up hours of a student's day. Ms Bennett advises students to keep their phones in another room while they study, (20) ______ helps them concentrate for longer.",
+          "Finally, she reminds students that rest is not a waste of time. Getting enough sleep and taking short breaks make the brain more (21) ______. 'Working non-stop may look impressive, (22) ______ it is not the smartest way to succeed.'",
         ],
       },
       items: [
@@ -177,77 +274,7 @@ export const G9_M2: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Questions 15–16: Signs and notices",
-      instruction: "Look at the sign or notice. Choose the answer that best explains what it says.",
-      items: [
-        {
-          q: `NOTICE (computer room): "Do not share your login details. Log out before you leave."`,
-          options: [
-            "You may use a friend's login if you forget yours.",
-            "You should leave the computer on for the next student.",
-            "Keep your login private and sign out when you finish.",
-            "You need a password to open the door of the computer room.",
-          ],
-          answer: 2,
-          why: "'Do not share your login details' = keep them private; 'log out' = sign out.",
-        },
-        {
-          q: `SIGN: "Quiet study zone. Phones on silent."`,
-          options: [
-            "Phones are not allowed in this area at all.",
-            "You may bring a phone, but it must not make any sound.",
-            "You may make phone calls here if you speak quietly.",
-            "This area is only for students who have phones.",
-          ],
-          answer: 1,
-          why: "'Phones on silent' means phones are allowed but must be switched to silent mode.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Questions 17–20: Notice completion",
-      instruction: "Read the notice and choose the word or phrase that best fits each numbered gap.",
-      passage: {
-        title: "GREEN WEEK AT HILLCREST SCHOOL",
-        paras: [
-          "From Monday 20 April, our school will celebrate Green Week: five days of activities to help us live in a more sustainable way.",
-          "Monday: Bring a reusable bottle (17) ______ school. Plastic bottles will not be sold in the canteen this week.",
-          "Wednesday: The Eco Club will plant 50 trees in the school garden. Meet the team (18) ______ 2 p.m. by the main gate.",
-          "Friday: Swap Shop in the main hall. Bring old clothes and books that are still in good (19) ______ and exchange them for something new to you.",
-          "Every student who takes part will receive a Green Certificate. Let's work together to (20) ______ care of our planet!",
-        ],
-      },
-      items: [
-        {
-          q: "",
-          options: ["to", "at", "on", "with"],
-          answer: 0,
-          why: "'Bring something to a place': bring a bottle to school.",
-        },
-        {
-          q: "",
-          options: ["in", "on", "during", "at"],
-          answer: 3,
-          why: "We use 'at' with clock times: at 2 p.m.",
-        },
-        {
-          q: "",
-          options: ["form", "quality", "condition", "status"],
-          answer: 2,
-          why: "Things that are not damaged are 'in good condition'.",
-        },
-        {
-          q: "",
-          options: ["make", "take", "have", "do"],
-          answer: 1,
-          why: "The fixed phrase is 'take care of something'.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Questions 21–28: Sentence completion and responses",
+      title: "Questions 23–30: Sentence completion and responses",
       instruction: "Choose the word or phrase that best completes each sentence or exchange.",
       items: [
         {
@@ -293,29 +320,10 @@ export const G9_M2: CourseCheck = {
           why: "The pattern is 'the + comparative …, the + comparative …': the more confident.",
         },
         {
-          q: `Jack: "Do you mind if I open the window? It's quite hot in here." – Grace: "______"`,
+          q: "Jack: \"Do you mind if I open the window? It's quite hot in here.\" – Grace: \"______\"",
           options: ["Yes, I'd like it.", "Not at all. Go ahead.", "No, thanks. I'm fine.", "Of course I do. Open it."],
           answer: 1,
           why: "'Do you mind if …?' asks for permission; 'Not at all' means 'I don't mind', so it gives permission.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Questions 29–30: Pronunciation",
-      instruction: "Choose the word whose underlined part is pronounced differently from the other three.",
-      items: [
-        {
-          q: "",
-          options: ["^^ch^^emist", "s^^ch^^ool", "te^^ch^^nology", "^^ch^^allenge"],
-          answer: 3,
-          why: "'Challenge' has /tʃ/; chemist, school and technology have /k/.",
-        },
-        {
-          q: "",
-          options: ["chang^^es^^", "robot^^s^^", "task^^s^^", "laptop^^s^^"],
-          answer: 0,
-          why: "'Changes' ends in /ɪz/ after the /dʒ/ sound; robots, tasks and laptops end in /s/.",
         },
       ],
     },
@@ -350,30 +358,20 @@ export const G9_M2: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Questions 33–34: Closest meaning",
-      instruction: "Choose the sentence that is closest in meaning to the given one.",
+      title: "Questions 33–34: Pronunciation",
+      instruction: "Choose the word whose underlined part is pronounced differently from the other three.",
       items: [
         {
-          q: "\"I will finish the report tomorrow,\" said Olivia.",
-          options: [
-            "Olivia said that she would finish the report the day before.",
-            "Olivia said that I would finish the report tomorrow.",
-            "Olivia said that she finished the report the next day.",
-            "Olivia said that she would finish the report the next day.",
-          ],
+          q: "",
+          options: ["^^ch^^emist", "s^^ch^^ool", "te^^ch^^nology", "^^ch^^allenge"],
           answer: 3,
-          why: "In reported speech, 'I' → 'she', 'will' → 'would' and 'tomorrow' → 'the next day'.",
+          why: "'Challenge' has /tʃ/; chemist, school and technology have /k/.",
         },
         {
-          q: "It's three years since I last used a paper map.",
-          options: [
-            "I haven't used a paper map for three years.",
-            "I have used a paper map for three years.",
-            "I didn't use a paper map three years ago.",
-            "I last used a paper map since three years.",
-          ],
+          q: "",
+          options: ["chang^^es^^", "robot^^s^^", "task^^s^^", "laptop^^s^^"],
           answer: 0,
-          why: "'It's + time + since I last did' = 'I haven't done it for + time'.",
+          why: "'Changes' ends in /ɪz/ after the /dʒ/ sound; robots, tasks and laptops end in /s/.",
         },
       ],
     },
@@ -398,67 +396,70 @@ export const G9_M2: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Questions 37–40: Sentence insertion",
-      instruction: "Read the passage and choose the sentence or phrase that best fits each numbered gap.",
+      title: "Questions 37–40: Passage completion",
+      instruction: "Read the passage and choose the phrase or clause that best fits each numbered gap.",
       passage: {
         title: "A Festival Above the Clouds",
         paras: [
-          "Every July, the small village of San Lorenzo, nearly 4,000 metres up in the Andes of Peru, holds a festival to give thanks for the harvest. (37) ______ For three days, the quiet streets are filled with music, dancing and the smell of roasted corn.",
-          "Preparations begin months in advance. Women weave colourful costumes by hand, using wool from their own alpacas, while older men teach teenagers the steps of traditional dances. (38) ______ In this way, skills and stories pass from one generation to the next.",
-          "In recent years, the festival has faced a challenge. Many young people have moved to big cities to study or find work, and fewer families remain in the village. (39) ______ To solve this, the village council now invites former residents to return each July and take part.",
-          "The plan seems to be working. Last year, more than two hundred people came back, some travelling for two days by bus. (40) ______ 'The festival reminds us who we are,' says Rosa, a seventeen-year-old dancer. 'Wherever we live, this is still home.'",
+          "Every July, the small village of San Lorenzo, nearly 4,000 metres up in the Andes of Peru, holds a festival (37) ______. For three days, the quiet streets are filled with music, dancing and the smell of roasted corn.",
+          "Preparations begin months in advance. Women weave colourful costumes by hand, using wool from their own alpacas, while older men teach teenagers the steps of traditional dances and (38) ______. In this way, skills and stories pass from one generation to the next.",
+          "In recent years, the festival has faced a challenge. Many young people have moved to big cities to study or find work, (39) ______. To solve this, the village council now invites former residents to return each July and take part.",
+          "The plan seems to be working. Last year, more than two hundred people came back, some travelling for two days by bus, because for many of them the festival was a chance (40) ______. 'The festival reminds us who we are,' says Rosa, a seventeen-year-old dancer. 'Wherever we live, this is still home.'",
         ],
       },
       items: [
         {
           q: "",
           options: [
-            "It is the most important event of the year for the local community.",
-            "The festival was cancelled last year because of bad weather.",
-            "Most of the villagers work in large factories.",
-            "Few tourists know that Peru has high mountains.",
-          ],
-          answer: 0,
-          why: "The gap introduces the festival before the description of the three days; the festival was not cancelled, as paragraph 4 shows.",
-        },
-        {
-          q: "",
-          options: [
-            "The costumes are bought cheaply from a shop in the city.",
-            "Teenagers are not allowed to join the dances.",
-            "Grandparents also tell the children the old stories behind each dance.",
-            "However, nobody in the village remembers the dances any more.",
+            "which was cancelled many years ago",
+            "for give thanks for the harvest",
+            "to give thanks for the harvest",
+            "although nobody lives in the village any more",
           ],
           answer: 2,
-          why: "'In this way, skills and stories pass …' needs both skills (dances) and stories before it; the other options contradict the paragraph.",
+          why: "A to-infinitive gives the purpose of the festival: to give thanks. 'For give' is wrong grammar, and the festival still takes place every July with villagers.",
         },
         {
           q: "",
           options: [
-            "This is why the festival has become bigger every year.",
-            "The cities are much colder than the village.",
-            "Because of this, the council decided to build a new airport.",
-            "As a result, there were sometimes not enough dancers and musicians to keep the festival going.",
+            "tell them the old stories behind each dance",
+            "telling them the old stories behind each dance",
+            "buy the costumes cheaply in the city",
+            "refuse to let them join in",
+          ],
+          answer: 0,
+          why: "'And' joins two present simple verbs (teach … and tell), and 'skills and stories pass' needs the stories. The costumes are woven by hand, not bought.",
+        },
+        {
+          q: "",
+          options: [
+            "because the festival has become bigger every year",
+            "which is why the council built a new airport",
+            "but the village now has more young dancers than ever",
+            "so there are sometimes not enough dancers and musicians to keep the festival going",
           ],
           answer: 3,
-          why: "The gap gives the result of young people leaving, and 'To solve this' after it needs a problem.",
+          why: "'So' gives the result of young people leaving, and 'To solve this' after the gap needs a problem.",
         },
         {
           q: "",
           options: [
-            "None of them wanted to dance or sing.",
-            "For many of them, it was a chance to reconnect with their roots and their heritage.",
-            "They all decided to stay in the city the next year.",
-            "The bus company stopped running buses to the village.",
+            "of reconnect with their roots",
+            "to reconnect with their roots and their heritage",
+            "to stay away from the village for ever",
+            "to find a job in a big city",
           ],
           answer: 1,
-          why: "'The plan seems to be working' and Rosa's words about home show that returning meant a lot to them.",
+          why: "We say 'a chance to do something', and Rosa's words about home show that coming back meant a lot to them. 'A chance of' needs an -ing form.",
         },
       ],
     },
   ],
   speaking: [],
-  writing: { prompt: "", target: "", model: "" },
-  vnTip:
-    "Với câu hỏi tìm từ gần nghĩa nhất trong bài đọc, hãy thay từng đáp án vào câu gốc và đọc lại cả câu trước và câu sau: đáp án đúng phải giữ nguyên ý của tác giả, không chỉ là nghĩa thường gặp nhất của từ đó.",
+  writing: {
+    prompt: "",
+    target: "",
+    model: "",
+  },
+  vnTip: "Với câu hỏi tìm từ gần nghĩa nhất trong bài đọc, hãy thay từng đáp án vào câu gốc và đọc lại cả câu trước và câu sau: đáp án đúng phải giữ nguyên ý của tác giả, không chỉ là nghĩa thường gặp nhất của từ đó.",
 };

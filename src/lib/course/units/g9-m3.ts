@@ -8,13 +8,182 @@ export const G9_M3: CourseCheck = {
   title: "Mock exam 3",
   covers: "The whole paper",
   minutes: 60,
-  intro:
-    "A full practice paper in the format of the Hà Nội Grade 10 entrance exam: 40 questions in 60 minutes. The texts are about a volunteer reading programme, healthy sleep for teenagers, a museum's new interactive gallery, bike-sharing in a European city and wildlife corridors. This paper is at the level of the 2026 exam, with more questions on meaning in context and collocations.",
+  intro: "A full practice paper in the format of the Hà Nội Grade 10 entrance exam: 40 questions in 60 minutes. The texts are about wildlife corridors, a museum's new interactive gallery, a volunteer reading programme, renting a shared bike, healthy sleep for teenagers and a city's bike-sharing scheme. This paper is at the level of the 2026 exam, with more questions on meaning in context and collocations.",
   exercises: [
     {
       kind: "choice",
-      title: "Question 1: Paragraph completion",
-      instruction: "Read the paragraph and choose the sentence that best fills the gap.",
+      title: "Questions 1–6: Reading comprehension",
+      instruction: "Read the passage and choose the best answer to each question.",
+      passage: {
+        title: "Safe Passages for Wildlife",
+        paras: [
+          "Roads, farms and new housing estates are spreading across the countryside in many parts of the world. As a result, natural habitats are being cut into small, separate pieces. For animals, this is a serious problem. A deer, a bear or even a tiny frog may need to cross a busy motorway to find food, water or a partner, and many are killed while trying.",
+          "One solution that conservationists have developed is the wildlife corridor. This is a strip of natural land that connects two habitats, allowing animals to move safely between them. Some corridors are simple lines of trees and hedges along the edge of farmland. Others are impressive bridges covered with grass and bushes that carry animals over major roads, or tunnels that let them pass underneath.",
+          "Corridors bring several benefits. They reduce the number of accidents between vehicles and animals, which protects drivers as well as wildlife. They also allow different groups of the same species to meet and breed, which keeps populations healthy. Without such connections, small isolated groups can slowly die out.",
+          "However, corridors are not always easy to create. They can be expensive to build, and landowners are sometimes reluctant to give up part of their land. Scientists also need to study animal movements carefully, because a corridor in the wrong place will simply be ignored by the animals it was built for. Despite these difficulties, the idea is gaining support. In several countries, road builders must now include crossings for wildlife in their plans. Supporters say that if humans and animals are to share the planet, we must leave space for both.",
+        ],
+      },
+      items: [
+        {
+          q: "The word 'isolated' in paragraph 3 is OPPOSITE in meaning to ______.",
+          options: ["lonely", "separate", "connected", "small"],
+          answer: 2,
+          why: "'Isolated' groups are cut off from others; 'connected' groups are joined to them, so it is the opposite. 'Separate' means almost the same.",
+        },
+        {
+          q: "The word 'This' in paragraph 2 refers to ______.",
+          options: [
+            "a busy motorway",
+            "a natural habitat",
+            "a conservationist",
+            "the wildlife corridor",
+          ],
+          answer: 3,
+          why: "'… is the wildlife corridor. This is a strip of natural land …': 'This' describes the wildlife corridor.",
+        },
+        {
+          q: "The word 'reluctant' in paragraph 4 is CLOSEST in meaning to ______.",
+          options: ["eager", "unwilling", "proud", "able"],
+          answer: 1,
+          why: "Being 'reluctant' to do something means not wanting to do it, so 'unwilling' is closest; 'eager' is the opposite.",
+        },
+        {
+          q: "Which of the following is TRUE according to the passage?",
+          options: [
+            "Wildlife corridors are always cheap to build.",
+            "Animals will use a corridor wherever it is built.",
+            "Some corridors carry animals over major roads.",
+            "Every country now requires wildlife crossings on new roads.",
+          ],
+          answer: 2,
+          why: "Paragraph 2 describes bridges 'that carry animals over major roads'. Corridors can be expensive, animals ignore one in the wrong place, and only several countries require crossings.",
+        },
+        {
+          q: "According to paragraph 1, why do animals cross busy roads?",
+          options: [
+            "to escape from farmers",
+            "to find warmer places in winter",
+            "because they are attracted by car lights",
+            "to look for food, water or a partner",
+          ],
+          answer: 3,
+          why: "Paragraph 1: animals 'may need to cross a busy motorway to find food, water or a partner'.",
+        },
+        {
+          q: "What is the passage mainly about?",
+          options: [
+            "why deer and bears are dangerous to drivers",
+            "how wildlife corridors help animals move between habitats",
+            "the history of road building in the countryside",
+            "how farmers protect their land from wild animals",
+          ],
+          answer: 1,
+          why: "The text explains the problem of cut-up habitats and then describes wildlife corridors, their benefits and difficulties.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Questions 7–8: Signs and notices",
+      instruction: "Look at the sign or notice. Choose the answer that best explains what it says.",
+      items: [
+        {
+          q: "SIGN (on a path): \"Cyclists dismount. Pedestrians only beyond this point.\"",
+          options: [
+            "Cyclists should ride slowly past this point.",
+            "Cyclists must get off and walk their bikes from here.",
+            "People on foot must not walk past this point.",
+            "Bikes can be rented beyond this point.",
+          ],
+          answer: 1,
+          why: "'Dismount' means get off the bike; after this point the path is only for people walking.",
+        },
+        {
+          q: "NOTICE: \"Library books may be renewed online up to two times, unless another reader has reserved them.\"",
+          options: [
+            "You can keep a book longer by renewing it online twice, but not if someone else has asked for it.",
+            "You must return every book online after two weeks.",
+            "You can reserve up to two books online at a time.",
+            "Books reserved by other readers can be renewed twice.",
+          ],
+          answer: 0,
+          why: "'Renew' means borrow for longer; 'unless another reader has reserved them' means not when someone else is waiting.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Questions 9–10: Closest meaning",
+      instruction: "Choose the sentence that is closest in meaning to the given one.",
+      items: [
+        {
+          q: "The room was so dark that we couldn't see anything.",
+          options: [
+            "The room was dark enough for us to see everything.",
+            "The room was too dark for us to see anything.",
+            "The room was not dark, so we could see everything.",
+            "It was such dark room that we couldn't see anything.",
+          ],
+          answer: 1,
+          why: "'So … that … couldn't' = 'too … to'. 'Such' needs 'a dark room'.",
+        },
+        {
+          q: "\"Don't stay up too late, Ben,\" said his mother.",
+          options: [
+            "Ben's mother told him to stay up late.",
+            "Ben's mother asked him why he stayed up late.",
+            "Ben's mother said that she didn't stay up late.",
+            "Ben's mother told him not to stay up too late.",
+          ],
+          answer: 3,
+          why: "A negative command is reported with 'tell someone not to do something'.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Questions 11–14: Notice completion",
+      instruction: "Read the announcement and choose the word or phrase that best fits each numbered gap.",
+      passage: {
+        title: "NEW AT HARBOURVIEW SCIENCE MUSEUM: THE DISCOVERY GALLERY",
+        paras: [
+          "Our new interactive gallery opens to the public (11) ______ 1 May. Visitors can build a bridge, control a robot arm and explore a 3D model of the human heart.",
+          "Entry to the gallery is free, but visitors must book a time slot (12) ______ advance on our website, as numbers are limited.",
+          "School groups are welcome. Teachers can (13) ______ a free guided tour by calling our education team.",
+          "Please note that the café next to the gallery is closed (14) ______ further notice, but visitors may eat their own food in the picnic area.",
+        ],
+      },
+      items: [
+        {
+          q: "",
+          options: ["in", "at", "since", "on"],
+          answer: 3,
+          why: "We use 'on' with dates: on 1 May.",
+        },
+        {
+          q: "",
+          options: ["at", "on", "in", "for"],
+          answer: 2,
+          why: "The fixed phrase is 'in advance', meaning before the visit.",
+        },
+        {
+          q: "",
+          options: ["do", "arrange", "spend", "make"],
+          answer: 1,
+          why: "'Arrange a tour' means plan and organise it, which teachers do by calling.",
+        },
+        {
+          q: "",
+          options: ["until", "by", "since", "for"],
+          answer: 0,
+          why: "The fixed phrase is 'until further notice', meaning until the museum announces a change.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Question 15: Paragraph completion",
+      instruction: "Read the text and choose the sentence that best completes it.",
       passage: {
         paras: [
           "Last autumn, students at Oakfield School started a volunteer programme called Reading Buddies. Twice a week, they visit a nearby primary school and spend half an hour reading with young children who find reading difficult. ______ Teachers say the children's confidence has grown, and several of them now choose to read for pleasure in their free time.",
@@ -36,8 +205,8 @@ export const G9_M3: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Question 2: Sentence order",
-      instruction: "Choose the best order of the sentences a–c to complete the paragraph.",
+      title: "Question 16: Sentence order",
+      instruction: "Choose the best order of the sentences a–c to complete the text.",
       passage: {
         paras: [
           "Renting a shared bike in Fernwick takes less than two minutes.",
@@ -57,88 +226,15 @@ export const G9_M3: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Questions 3–8: Reading comprehension",
-      instruction: "Read the passage and choose the best answer to each question.",
-      passage: {
-        title: "Safe Passages for Wildlife",
-        paras: [
-          "Roads, farms and new housing estates are spreading across the countryside in many parts of the world. As a result, natural habitats are being cut into small, separate pieces. For animals, this is a serious problem. A deer, a bear or even a tiny frog may need to cross a busy motorway to find food, water or a partner, and many are killed while trying.",
-          "One solution that conservationists have developed is the wildlife corridor. This is a strip of natural land that connects two habitats, allowing animals to move safely between them. Some corridors are simple lines of trees and hedges along the edge of farmland. Others are impressive bridges covered with grass and bushes that carry animals over major roads, or tunnels that let them pass underneath.",
-          "Corridors bring several benefits. They reduce the number of accidents between vehicles and animals, which protects drivers as well as wildlife. They also allow different groups of the same species to meet and breed, which keeps populations healthy. Without such connections, small isolated groups can slowly die out.",
-          "However, corridors are not always easy to create. They can be expensive to build, and landowners are sometimes reluctant to give up part of their land. Scientists also need to study animal movements carefully, because a corridor in the wrong place will simply be ignored by the animals it was built for.",
-          "Despite these difficulties, the idea is gaining support. In several countries, road builders must now include crossings for wildlife in their plans. Supporters say that if humans and animals are to share the planet, we must leave space for both.",
-        ],
-      },
-      items: [
-        {
-          q: "What is the passage mainly about?",
-          options: [
-            "why deer and bears are dangerous to drivers",
-            "how wildlife corridors help animals move between habitats",
-            "the history of road building in the countryside",
-            "how farmers protect their land from wild animals",
-          ],
-          answer: 1,
-          why: "The text explains the problem of cut-up habitats and then describes wildlife corridors, their benefits and difficulties.",
-        },
-        {
-          q: "According to paragraph 1, why do animals cross busy roads?",
-          options: [
-            "to escape from farmers",
-            "to find warmer places in winter",
-            "to look for food, water or a partner",
-            "because they are attracted by car lights",
-          ],
-          answer: 2,
-          why: "Paragraph 1: animals 'may need to cross a busy motorway to find food, water or a partner'.",
-        },
-        {
-          q: "The word 'This' in paragraph 2 refers to ______.",
-          options: ["the wildlife corridor", "a busy motorway", "a natural habitat", "a conservationist"],
-          answer: 0,
-          why: "'… is the wildlife corridor. This is a strip of natural land …': 'This' describes the wildlife corridor.",
-        },
-        {
-          q: "The word 'reluctant' in paragraph 4 is closest in meaning to ______.",
-          options: ["eager", "able", "proud", "unwilling"],
-          answer: 3,
-          why: "Being 'reluctant' to do something means not wanting to do it, so 'unwilling' is closest; 'eager' is the opposite.",
-        },
-        {
-          q: "According to paragraph 3, how do corridors keep animal populations healthy?",
-          options: [
-            "by giving animals more food",
-            "by allowing different groups of a species to meet and breed",
-            "by keeping animals away from humans completely",
-            "by reducing the number of animals in each group",
-          ],
-          answer: 1,
-          why: "Paragraph 3: corridors 'allow different groups of the same species to meet and breed, which keeps populations healthy'.",
-        },
-        {
-          q: "Which of the following is NOT mentioned as a difficulty in creating corridors?",
-          options: [
-            "the cost of building them",
-            "landowners not wanting to give up land",
-            "bad weather during building work",
-            "the need to study where animals move",
-          ],
-          answer: 2,
-          why: "Paragraph 4 mentions cost, landowners and studying animal movements, but not the weather.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Questions 9–14: Cloze passage",
+      title: "Questions 17–22: Cloze passage",
       instruction: "Read the passage and choose the word or phrase that best fits each numbered gap.",
       passage: {
         title: "Why Teenagers Need More Sleep",
         paras: [
-          "Most teenagers need between eight and ten hours of sleep a night, but surveys show that many get (9) ______ less. Part of the reason is biological. During the teenage years, the body clock shifts, so teenagers naturally feel sleepy later in the evening and find it hard to wake up early.",
-          "Modern habits make the problem worse. The blue light from phones and tablets tells the brain that it is still daytime, (10) ______ it even harder to fall asleep. Many students also stay up late to finish homework or chat with friends online.",
-          "A lack of sleep can have serious (11) ______. Tired students find it difficult to concentrate, remember new information and control their emotions. Over time, poor sleep (12) ______ also affect physical health.",
-          "Experts recommend a few simple changes. Try to go to bed and get up at the same time every day, even (13) ______ weekends. Switch off screens at least an hour before bed, and keep your bedroom cool, dark and quiet. Small changes like these can make a real (14) ______ to how you feel.",
+          "Most teenagers need between eight and ten hours of sleep a night, but surveys show that many get (17) ______ less. Part of the reason is biological. During the teenage years, the body clock shifts, so teenagers naturally feel sleepy later in the evening and find it hard to wake up early.",
+          "Modern habits make the problem worse. The blue light from phones and tablets tells the brain that it is still daytime, (18) ______ it even harder to fall asleep. Many students also stay up late to finish homework or chat with friends online.",
+          "A lack of sleep can have serious (19) ______. Tired students find it difficult to concentrate, remember new information and control their emotions. Over time, poor sleep (20) ______ also affect physical health.",
+          "Experts recommend a few simple changes. Try to go to bed and get up at the same time every day, even (21) ______ weekends. Switch off screens at least an hour before bed, and keep your bedroom cool, dark and quiet. Small changes like these can make a real (22) ______ to how you feel.",
         ],
       },
       items: [
@@ -182,83 +278,14 @@ export const G9_M3: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Questions 15–16: Signs and notices",
-      instruction: "Look at the sign or notice. Choose the answer that best explains what it says.",
-      items: [
-        {
-          q: `SIGN (on a path): "Cyclists dismount. Pedestrians only beyond this point."`,
-          options: [
-            "Cyclists should ride slowly past this point.",
-            "Cyclists must get off and walk their bikes from here.",
-            "People on foot must not walk past this point.",
-            "Bikes can be rented beyond this point.",
-          ],
-          answer: 1,
-          why: "'Dismount' means get off the bike; after this point the path is only for people walking.",
-        },
-        {
-          q: `NOTICE: "Library books may be renewed online up to two times, unless another reader has reserved them."`,
-          options: [
-            "You can keep a book longer by renewing it online twice, but not if someone else has asked for it.",
-            "You must return every book online after two weeks.",
-            "You can reserve up to two books online at a time.",
-            "Books reserved by other readers can be renewed twice.",
-          ],
-          answer: 0,
-          why: "'Renew' means borrow for longer; 'unless another reader has reserved them' means not when someone else is waiting.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Questions 17–20: Notice completion",
-      instruction: "Read the notice and choose the word or phrase that best fits each numbered gap.",
-      passage: {
-        title: "NEW AT HARBOURVIEW SCIENCE MUSEUM: THE DISCOVERY GALLERY",
-        paras: [
-          "Our new interactive gallery opens to the public (17) ______ 1 May. Visitors can build a bridge, control a robot arm and explore a 3D model of the human heart.",
-          "Entry to the gallery is free, but visitors must book a time slot (18) ______ advance on our website, as numbers are limited.",
-          "School groups are welcome. Teachers can (19) ______ a free guided tour by calling our education team.",
-          "Please note that the café next to the gallery is closed (20) ______ further notice, but visitors may eat their own food in the picnic area.",
-        ],
-      },
-      items: [
-        {
-          q: "",
-          options: ["in", "at", "since", "on"],
-          answer: 3,
-          why: "We use 'on' with dates: on 1 May.",
-        },
-        {
-          q: "",
-          options: ["at", "on", "in", "for"],
-          answer: 2,
-          why: "The fixed phrase is 'in advance', meaning before the visit.",
-        },
-        {
-          q: "",
-          options: ["do", "arrange", "spend", "make"],
-          answer: 1,
-          why: "'Arrange a tour' means plan and organise it, which teachers do by calling.",
-        },
-        {
-          q: "",
-          options: ["until", "by", "since", "for"],
-          answer: 0,
-          why: "The fixed phrase is 'until further notice', meaning until the museum announces a change.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Questions 21–28: Sentence completion and responses",
+      title: "Questions 23–30: Sentence completion and responses",
       instruction: "Choose the word or phrase that best completes each sentence or exchange.",
       items: [
         {
-          q: "The new bridge for wildlife ______ next year if the plan is approved.",
-          options: ["builds", "has built", "is building", "will be built"],
-          answer: 3,
-          why: "The bridge does not build itself, so we need the passive; 'next year' needs the future: will be built.",
+          q: "Before the walk, the guide reminded us ______ on the path and not to feed the animals.",
+          options: ["stay", "staying", "to stay", "stayed"],
+          answer: 2,
+          why: "Reported reminders use 'remind someone to do something': reminded us to stay (and not to feed).",
         },
         {
           q: "Tom suggested ______ to the museum by bike instead of by bus.",
@@ -297,29 +324,10 @@ export const G9_M3: CourseCheck = {
           why: "The pattern is 'so + adjective + that + result'.",
         },
         {
-          q: `Sophie: "I think every city should have a bike-sharing scheme." – Daniel: "______ The bikes are cheap and good for the environment."`,
+          q: "Sophie: \"I think every city should have a bike-sharing scheme.\" – Daniel: \"______ The bikes are cheap and good for the environment.\"",
           options: ["I couldn't agree more.", "I don't think so.", "That's a pity.", "Never mind."],
           answer: 0,
           why: "Daniel goes on to give reasons in favour, so he strongly agrees: 'I couldn't agree more.'",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Questions 29–30: Pronunciation",
-      instruction: "Choose the word whose underlined part is pronounced differently from the other three.",
-      items: [
-        {
-          q: "",
-          options: ["^^th^^ink", "^^th^^ese", "^^th^^eatre", "heal^^th^^"],
-          answer: 1,
-          why: "'These' has the voiced sound /ð/; think, theatre and health have /θ/.",
-        },
-        {
-          q: "",
-          options: ["h^^o^^tel", "s^^o^^cial", "m^^o^^bile", "m^^o^^ther"],
-          answer: 3,
-          why: "'Mother' has /ʌ/; hotel, social and mobile have /əʊ/.",
         },
       ],
     },
@@ -354,30 +362,20 @@ export const G9_M3: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Questions 33–34: Closest meaning",
-      instruction: "Choose the sentence that is closest in meaning to the given one.",
+      title: "Questions 33–34: Pronunciation",
+      instruction: "Choose the word whose underlined part is pronounced differently from the other three.",
       items: [
         {
-          q: "The room was so dark that we couldn't see anything.",
-          options: [
-            "The room was dark enough for us to see everything.",
-            "The room was too dark for us to see anything.",
-            "The room was not dark, so we could see everything.",
-            "It was such dark room that we couldn't see anything.",
-          ],
+          q: "",
+          options: ["^^th^^ink", "^^th^^ese", "^^th^^eatre", "heal^^th^^"],
           answer: 1,
-          why: "'So … that … couldn't' = 'too … to'. 'Such' needs 'a dark room'.",
+          why: "'These' has the voiced sound /ð/; think, theatre and health have /θ/.",
         },
         {
-          q: "\"Don't stay up too late, Ben,\" said his mother.",
-          options: [
-            "Ben's mother told him to stay up late.",
-            "Ben's mother asked him why he stayed up late.",
-            "Ben's mother said that she didn't stay up late.",
-            "Ben's mother told him not to stay up too late.",
-          ],
+          q: "",
+          options: ["^^k^^nee", "^^k^^nife", "^^k^^nock", "^^k^^ind"],
           answer: 3,
-          why: "A negative command is reported with 'tell someone not to do something'.",
+          why: "The k in 'kind' is pronounced /k/; before n at the start of knee, knife and knock, the k is silent.",
         },
       ],
     },
@@ -402,67 +400,70 @@ export const G9_M3: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Questions 37–40: Sentence insertion",
-      instruction: "Read the passage and choose the sentence or phrase that best fits each numbered gap.",
+      title: "Questions 37–40: Passage completion",
+      instruction: "Read the passage and choose the phrase or clause that best fits each numbered gap.",
       passage: {
         title: "Two Wheels for Everyone",
         paras: [
-          "Ten years ago, the streets of Eldenburg, a medium-sized city in central Europe, were full of traffic jams, and the air was often polluted. (37) ______ Today, more than 3,000 shared bikes stand at 250 stations across the city.",
-          "The system is simple. Users pay a small yearly fee and can take a bike from any station for up to forty-five minutes free of charge. (38) ______ This means that most short journeys cost nothing at all.",
-          "The scheme has changed the way people travel. Car traffic in the centre has fallen by about a fifth, and many residents now cycle to work, school and the shops. (39) ______ Doctors say regular cycling also improves people's fitness and mood.",
-          "Of course, there have been problems. In the first year, some bikes were damaged or thrown into the river, and stations in popular areas were often empty. (40) ______ The council now uses vans to move bikes from full stations to empty ones, and users who damage a bike must pay for the repair. Today, other cities send teams to Eldenburg to learn from its success.",
+          "Ten years ago, the streets of Eldenburg, a medium-sized city in central Europe, were full of traffic jams, and the air was often polluted. That was when the city council (37) ______. Today, more than 3,000 shared bikes stand at 250 stations across the city.",
+          "The system is simple. Users pay a small yearly fee and can take a bike from any station for up to forty-five minutes free of charge; (38) ______. This means that most short journeys cost nothing at all.",
+          "The scheme has changed the way people travel. Car traffic in the centre has fallen by about a fifth, and many residents now cycle to work, school and the shops. As a result, (39) ______. Doctors say regular cycling also improves people's fitness and mood.",
+          "Of course, there have been problems. In the first year, some bikes were damaged or thrown into the river, and stations in popular areas were often empty. Instead of (40) ______, the city found practical solutions. The council now uses vans to move bikes from full stations to empty ones, and users who damage a bike must pay for the repair. Today, other cities send teams to Eldenburg to learn from its success.",
         ],
       },
       items: [
         {
           q: "",
           options: [
-            "Most residents agreed that cars were the only way to travel.",
-            "As a result, the council built three new motorways.",
-            "Then the city council decided to try a bold idea: a public bike-sharing scheme.",
-            "The city has never had any problems with pollution.",
+            "deciding to try a bold idea: a public bike-sharing scheme",
+            "banned bicycles from the city centre",
+            "decided to try a bold idea: a public bike-sharing scheme",
+            "gave up trying to reduce the traffic",
           ],
           answer: 2,
-          why: "The gap links the old problems to 'Today, more than 3,000 shared bikes …', so it must introduce the bike scheme.",
+          why: "After 'the city council' we need a past simple verb, and the next sentence about 3,000 shared bikes shows the council started a bike scheme.",
         },
         {
           q: "",
           options: [
-            "Every ride, however short, costs two euros.",
-            "Only longer rides are charged by the minute.",
-            "Bikes must be booked a week before the ride.",
-            "Users must return the bike to the same station by midnight.",
+            "only longer rides are charged by the minute",
+            "every ride, however short, costs two euros",
+            "so bikes must be booked a week before each ride",
+            "although they must pay for every minute they ride",
           ],
-          answer: 1,
-          why: "'This means that most short journeys cost nothing' follows from free short rides and paid longer ones.",
+          answer: 0,
+          why: "'This means that most short journeys cost nothing' follows only if short rides are free and longer ones are paid. The other options contradict 'free of charge' or do not follow from it.",
         },
         {
           q: "",
           options: [
-            "However, nobody uses the bikes at weekends.",
-            "Because of this, the shops in the centre have all closed.",
-            "Unfortunately, the number of cars has doubled.",
-            "As a result, the air in the city centre is noticeably cleaner than before.",
+            "the number of cars in the centre has doubled",
+            "the shops in the centre have all closed",
+            "nobody uses the bikes at weekends",
+            "the air in the city centre is noticeably cleaner than before",
           ],
           answer: 3,
-          why: "Less traffic leads to cleaner air, and 'also' in the next sentence adds a second benefit (fitness and mood).",
+          why: "'As a result' needs a result of less car traffic: cleaner air. 'Also' in the next sentence then adds a second benefit.",
         },
         {
           q: "",
           options: [
-            "So the council closed the scheme after just one year.",
-            "Nobody has ever found out who damaged the bikes.",
-            "Instead of giving up, the city found practical solutions to these problems.",
-            "Most users said that the bikes were too expensive.",
+            "give up the scheme",
+            "giving up the scheme",
+            "solving these problems",
+            "to give up the scheme",
           ],
-          answer: 2,
-          why: "The next sentence describes the solutions (vans, repair payments), so the gap introduces them.",
+          answer: 1,
+          why: "'Instead of' is followed by an -ing form: instead of giving up. 'Solving these problems' makes no sense because the city did solve them.",
         },
       ],
     },
   ],
   speaking: [],
-  writing: { prompt: "", target: "", model: "" },
-  vnTip:
-    "Ở phần chèn câu (câu 37–40), hãy đọc kỹ câu ngay trước và ngay sau chỗ trống, chú ý các từ nối như However, As a result, Instead, This means: đáp án đúng phải nối được cả hai câu về ý lẫn về từ nối. Loại ngay các đáp án mâu thuẫn với thông tin trong bài.",
+  writing: {
+    prompt: "",
+    target: "",
+    model: "",
+  },
+  vnTip: "Ở phần hoàn thành đoạn văn (câu 37–40), hãy đọc kỹ phần ngay trước và ngay sau chỗ trống, chú ý các từ nối như As a result, Instead of, This means: đáp án đúng phải hợp cả về nghĩa, ngữ pháp lẫn từ nối. Loại ngay các đáp án sai ngữ pháp hoặc mâu thuẫn với thông tin trong bài.",
 };

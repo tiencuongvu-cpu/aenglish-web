@@ -130,8 +130,14 @@ for (const f of files.sort()) {
       spread(w, v.exercises.flatMap((e) => e.items));
       const total = v.exercises.reduce((a, e) => a + e.items.length, 0);
       if (total !== 40) errors.push(`${w}: ${total} questions, should be 40`);
-      const reading = v.exercises[2]?.passage ? v.exercises[2].passage.paras.reduce((a, b) => a + words(b), 0) : 0;
-      if (reading < 230 || reading > 340) warns.push(`${w}: reading passage ${reading} words (aim 250–320)`);
+      const reading = v.exercises[0]?.passage ? v.exercises[0].passage.paras.reduce((a, b) => a + words(b), 0) : 0;
+      if (reading < 220 || reading > 320) warns.push(`${w}: reading passage ${reading} words (aim 230–290)`);
+      const rq = (v.exercises[0]?.items ?? []).map((it) => it.q).join(" | ");
+      if (!/OPPOSITE/.test(rq)) warns.push(`${w}: reading needs a word OPPOSITE in meaning question (Q1–6 of the 2026 paper)`);
+      if (!/CLOSEST/.test(rq)) warns.push(`${w}: reading needs a word CLOSEST in meaning question`);
+      if (!/refers to/.test(rq)) warns.push(`${w}: reading needs a reference question ("refers to")`);
+      if (!/TRUE/.test(rq)) warns.push(`${w}: reading needs a "which is TRUE" question`);
+      if (!/mainly about|main idea|best title/i.test(rq)) warns.push(`${w}: reading needs a main idea question`);
       if (v.speaking.length || v.writing.prompt || v.writing.model) errors.push(`${w}: an exam paper has no speaking or writing (use [] and empty strings)`);
     } else {
       if (v.reading) { const rt = v.reading.paras.join(" "); v.reading.tasks.forEach((ex) => checkEx(`${w} reading`, ex, { source: ex.kind === "gaps" ? rt : undefined })); }

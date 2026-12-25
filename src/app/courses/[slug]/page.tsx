@@ -164,7 +164,7 @@ export default async function CourseIntroPage({ params }: { params: Promise<{ sl
               <p className="eyebrow">The paper we train for</p>
               <h2 className="h1 mt-2">{EXAM10.questions} questions in {EXAM10.minutes} minutes</h2>
               <p className="mt-2 max-w-3xl text-ink-2">
-                The English paper of the Hà Nội Grade 10 entrance exam is all multiple choice (A, B, C or D), {EXAM10.pointsEach} points a question, 10 points in all, with no listening, speaking or writing paper. The course follows the order and question types of the 2026 paper. Every unit practises some of them, and every mock exam has all of them. The next exam is in {EXAM10.examDate}.
+                The English paper of the Hà Nội Grade 10 entrance exam is all multiple choice (A, B, C or D), {EXAM10.pointsEach} points a question, 10 points in all, with no listening, speaking or writing paper. The course follows the order and question types of the 2026 paper (test code 021, sat on 30 May 2026). Every unit practises some of them, and every mock exam has all of them in that order. The 12 units follow the 12 topics and grammar points of the Grade 9 programme in the order of Tiếng Anh 9 Global Success, the book most Hà Nội schools use, so class and exam preparation go together. The next exam is in {EXAM10.examDate}.
               </p>
               <div className="mt-6 overflow-x-auto rounded-2xl border border-line bg-white">
                 <table className="w-full min-w-[620px] text-left text-sm">

@@ -143,7 +143,7 @@ export function included(c: Course): string[] {
   if (c.series === "exam10")
     return [
       `${c.classes} live classes of ${c.classMinutes} minutes (${hours} hours) in a small group, over ${c.weeks} weeks`,
-      "A Starter unit on how the paper works, then 12 units on the Grade 6–9 topics, each ending with exam practice in the exact question types of the paper",
+      "A Starter unit on how the paper works, then 12 units on the 12 Grade 9 topics and grammar points, in the order of Tiếng Anh 9 Global Success (the book most Hà Nội schools use), each ending with exam practice in the exact question types of the paper",
       "Every unit online: reading, vocabulary, grammar, listening, pronunciation, speaking and writing, marked at once, with your progress saved",
       "Six full mock exams in the format of the Hà Nội Grade 10 entrance paper (40 questions, 60 minutes, with a clock), each with the answers and why",
       "Two reviews and an end-of-course test in the same 40-question format, with a written report",
@@ -399,7 +399,7 @@ function exam10CheckWeek(level: Level, kind: "R1" | "R2" | "T", week: number): W
       code,
       kind: "test",
       days: days([
-        cls("Exam class", ["Strategy for each of the 13 parts", "The questions you found hardest in the mock exams"], G9_MIN),
+        cls("Exam class", ["Strategy for each of the 12 parts", "The questions you found hardest in the mock exams"], G9_MIN),
         hw("Last review", ["Re-read the 'Language to remember' pages of Units 1–12", "Grammar checklist from Unit 12"], 40),
         ...(mock ? [mockDay(mock)] : []),
         { kind: "test", title: "End-of-course test", tasks: ["The full 40-question paper in 60 minutes, as in the real exam"], minutes: G9_MIN },

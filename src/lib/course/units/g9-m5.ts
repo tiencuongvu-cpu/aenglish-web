@@ -6,14 +6,179 @@ export const G9_M5: CourseCheck = {
   code: "G9-M5",
   title: "Mock exam 5",
   covers: "The whole paper",
-  intro:
-    "A full practice paper in the format of the Hà Nội Grade 10 entrance exam: 40 questions in 60 minutes. This paper is a little harder than the real exam, for students aiming at 9.5 or 10: its texts are about teenagers learning a language through games, careers in clean energy, a plastic-free school canteen, a community Repair Café and the history of the bicycle.",
+  intro: "A full practice paper in the format of the Hà Nội Grade 10 entrance exam: 40 questions in 60 minutes, in the order of the 2026 paper. This paper is a little harder than the real exam, for students aiming at 9.5 or 10: its texts are about careers in clean energy, a call for young tour guides, teenagers learning a language through games, a plastic-free school canteen and the history of the bicycle.",
   minutes: 60,
   exercises: [
     {
       kind: "choice",
-      title: "Question 1: Paragraph completion",
-      instruction: "Read the paragraph and choose the sentence that best fills the gap.",
+      title: "Questions 1–6: Reading comprehension",
+      instruction: "Read the passage and choose the best answer to each question.",
+      passage: {
+        title: "Powering the Future: Jobs in Clean Energy",
+        paras: [
+          "When people imagine work in renewable energy, they often picture scientists in laboratories. In reality, the industry needs a far wider range of skills. As countries replace coal and gas with wind, solar and water power, millions of new jobs are being created, from engineers and electricians to data analysts and communication officers.",
+          "Take wind energy as an example. Each giant turbine must be designed, built, transported and looked after for twenty years or more. Technicians who climb the towers to repair the blades are in such high demand that some companies train them for free. The job is physically demanding and not for anyone who is afraid of heights, but it pays well and offers the satisfaction of seeing your work make a difference.",
+          "Not every role is so adventurous. Solar farms rely on software experts who use weather data to predict how much electricity the panels will produce each day. Others work in offices, helping communities understand the benefits of new projects. \"People think you need to love physics,\" says Leo Hart, a planning officer at a solar company in Greystone. \"Actually, the ability to listen and explain things clearly is just as important.\"",
+          "Experts warn that the industry may face a shortage of skilled workers in the next decade. Many of these jobs did not even exist when today's teachers were at school, so students rarely hear about them. To close this gap, some energy firms now visit secondary schools and sponsor apprenticeships, which allow young people to earn money while they train. For teenagers who want a career that is both secure and meaningful, clean energy is a field where almost any talent can be put to good use.",
+        ],
+      },
+      items: [
+        {
+          q: "The word 'demanding' in paragraph 2 is OPPOSITE in meaning to ______.",
+          options: ["exhausting", "rewarding", "effortless", "risky"],
+          answer: 2,
+          why: "A 'physically demanding' job needs a lot of effort; the opposite is 'effortless', needing no effort. 'Exhausting' is close in meaning, and 'rewarding' and 'risky' describe other things.",
+        },
+        {
+          q: "The word 'Others' in paragraph 3 refers to ______.",
+          options: ["other workers in the industry", "other solar panels", "other kinds of weather data", "other communities"],
+          answer: 0,
+          why: "'Others work in offices, helping communities …': only people can work in offices, so 'Others' means other workers in clean energy.",
+        },
+        {
+          q: "The word 'adventurous' in paragraph 3 is CLOSEST in meaning to ______.",
+          options: ["well-paid", "scientific", "tiring and boring", "exciting and risky"],
+          answer: 3,
+          why: "'Not every role is so adventurous' contrasts office and computer jobs with climbing tall towers, so 'adventurous' means exciting and a little dangerous.",
+        },
+        {
+          q: "Which of the following is TRUE according to the passage?",
+          options: [
+            "Wind turbines usually have to be replaced after a few years.",
+            "Some of today's clean energy jobs did not exist a generation ago.",
+            "Leo Hart believes a love of physics is the most important skill.",
+            "Energy firms have stopped sponsoring apprenticeships.",
+          ],
+          answer: 1,
+          why: "Paragraph 4: many jobs 'did not even exist when today's teachers were at school'. Turbines last twenty years or more, Leo Hart says listening matters just as much, and firms do sponsor apprenticeships.",
+        },
+        {
+          q: "According to paragraph 2, why do some companies train wind technicians for free?",
+          options: [
+            "Because the work is very safe and easy to learn",
+            "Because turbines only last for a few years",
+            "Because there are not enough technicians to meet the need",
+            "Because technicians do not want to be paid well",
+          ],
+          answer: 2,
+          why: "Technicians are 'in such high demand that' companies train them free: there are too few of them for the work.",
+        },
+        {
+          q: "What is the passage mainly about?",
+          options: [
+            "Why wind technicians earn more than scientists",
+            "How solar farms are replacing coal and gas",
+            "Why teachers should learn more about renewable energy",
+            "The wide range of jobs that clean energy offers",
+          ],
+          answer: 3,
+          why: "The passage opens by saying the industry 'needs a far wider range of skills' than science and ends with 'almost any talent can be put to good use'.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Questions 7–8: Signs and notices",
+      instruction: "Look at the sign or notice. Choose the answer that best explains what it says.",
+      items: [
+        {
+          q: "STAFF ONLY BEYOND THIS POINT",
+          options: [
+            "Only employees are allowed to go past here.",
+            "Staff must stop working at this point.",
+            "Visitors should ask staff for directions here.",
+            "This area is only for visitors.",
+          ],
+          answer: 0,
+          why: "'Beyond this point' means past here; 'staff only' means only people who work here may go on.",
+        },
+        {
+          q: "TICKET OFFICE: \"Tickets are non-refundable but may be transferred to another person.\"",
+          options: [
+            "You can get your money back if you cannot come.",
+            "Tickets can only be used by the person who bought them.",
+            "You cannot get your money back, but someone else can use your ticket.",
+            "You must give your ticket to another person.",
+          ],
+          answer: 2,
+          why: "'Non-refundable' means no money back; 'may be transferred' means you are allowed (not required) to give it to someone else.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Questions 9–10: Closest meaning",
+      instruction: "Choose the sentence that is closest in meaning to the given one.",
+      items: [
+        {
+          q: "Ben doesn't practise every day, so he can't play the piano well.",
+          options: [
+            "If Ben practises every day, he can play the piano well.",
+            "If Ben practised every day, he could play the piano well.",
+            "If Ben didn't practise every day, he couldn't play the piano well.",
+            "If Ben had practised every day, he can play the piano well.",
+          ],
+          answer: 1,
+          why: "The situation is unreal now (he doesn't practise, so he can't play well), so we use the second conditional: If + past simple, could + infinitive. A talks about a real possibility, C reverses the meaning, and D mixes the tenses.",
+        },
+        {
+          q: "It's a pity I can't come to your party on Saturday.",
+          options: [
+            "I wish I can come to your party on Saturday.",
+            "I wish I didn't come to your party on Saturday.",
+            "I wish I had come to your party on Saturday.",
+            "I wish I could come to your party on Saturday.",
+          ],
+          answer: 3,
+          why: "A wish about a present or future situation uses 'could': I wish I could come. 'Had come' is about the past.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Questions 11–14: Notice completion",
+      instruction: "Read the announcement and choose the word or phrase that best fits each numbered gap.",
+      passage: {
+        title: "YOUNG TOUR GUIDES WANTED – MILLBROOK HERITAGE TRAIL",
+        paras: [
+          "Do you know your town well? Are you good (11) ______ talking to people? The Millbrook Tourist Office is looking for students aged 14–17 to show visitors (12) ______ the old town on summer weekends.",
+          "• Training is free and will be given by experienced guides.",
+          "• You will learn the history of our main sights and how to (13) ______ a short tour in English.",
+          "• Every guide who completes six tours will receive a certificate from the Tourist Office.",
+          "Please (14) ______ your application at the Tourist Office, next to the station, by 30 April.",
+        ],
+      },
+      items: [
+        {
+          q: "",
+          options: ["in", "on", "with", "at"],
+          answer: 3,
+          why: "'Good at + -ing' is the fixed pattern for a skill: good at talking to people. 'Good with' is followed by a noun such as 'children' or 'numbers'.",
+        },
+        {
+          q: "",
+          options: ["around", "about", "over", "through"],
+          answer: 0,
+          why: "'Show someone around a place' means walk with them and point out the interesting things there.",
+        },
+        {
+          q: "",
+          options: ["make", "take", "lead", "have"],
+          answer: 2,
+          why: "A guide 'leads' a tour. 'Take a tour' means go on one as a visitor, which is the wrong meaning here.",
+        },
+        {
+          q: "",
+          options: ["hand out", "hand in", "give up", "take off"],
+          answer: 1,
+          why: "'Hand in' means give a form or a piece of work to the person who collects it. 'Hand out' means give things to many people.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Question 15: Paragraph completion",
+      instruction: "Read the text and choose the sentence that best completes it.",
       passage: {
         paras: [
           "For years, Mia found her Spanish lessons dull: long lists of words, grammar tables and a test every Friday. Then her teacher introduced a mobile game in which players solve mysteries by talking to characters in Spanish. ______ Within a term, her vocabulary had doubled, and she was no longer afraid to speak in class.",
@@ -35,8 +200,8 @@ export const G9_M5: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Question 2: Sentence order",
-      instruction: "Choose the best order of the sentences a–c to complete the paragraph.",
+      title: "Question 16: Sentence order",
+      instruction: "Choose the best order of the sentences a–c to complete the text.",
       passage: {
         paras: [
           "Some teachers worry that games make language learning too easy.",
@@ -56,86 +221,13 @@ export const G9_M5: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Questions 3–8: Reading comprehension",
-      instruction: "Read the passage and choose the best answer to each question.",
-      passage: {
-        title: "Powering the Future: Jobs in Clean Energy",
-        paras: [
-          "When people imagine work in renewable energy, they often picture scientists in laboratories. In reality, the industry needs a far wider range of skills. As countries replace coal and gas with wind, solar and water power, millions of new jobs are being created, from engineers and electricians to data analysts and communication officers.",
-          "Take wind energy as an example. Each giant turbine must be designed, built, transported and looked after for twenty years or more. Technicians who climb the towers to repair the blades are in such high demand that some companies train them for free. The job is physically demanding and not for anyone who is afraid of heights, but it pays well and offers the satisfaction of seeing your work make a difference.",
-          "Not every role is so adventurous. Solar farms rely on software experts who use weather data to predict how much electricity the panels will produce each day. Others work in offices, helping communities understand the benefits of new projects or making sure that land is used responsibly. \"People think you need to love physics,\" says Leo Hart, a planning officer at a solar company in Greystone. \"Actually, the ability to listen and explain things clearly is just as important.\"",
-          "Experts warn that the industry may face a shortage of skilled workers in the next decade. Many of these jobs did not even exist when today's teachers were at school, so students rarely hear about them. To close this gap, some energy firms now visit secondary schools, offer work experience and sponsor apprenticeships, which allow young people to earn money while they train.",
-          "For teenagers who want a career that is both secure and meaningful, clean energy is worth considering. It is a field where almost any talent can be put to good use.",
-        ],
-      },
-      items: [
-        {
-          q: "What is the main idea of the passage?",
-          options: [
-            "Renewable energy offers many different kinds of jobs, not only scientific ones.",
-            "Wind turbine technicians earn more money than scientists.",
-            "Solar farms are replacing coal and gas power stations.",
-            "Teachers should learn more about renewable energy.",
-          ],
-          answer: 0,
-          why: "The passage starts by saying the industry 'needs a far wider range of skills' than science and ends with 'almost any talent can be put to good use'.",
-        },
-        {
-          q: "According to paragraph 2, why do some companies train wind technicians for free?",
-          options: [
-            "Because the work is very safe and easy to learn",
-            "Because turbines only last for a few years",
-            "Because there are not enough technicians to meet the need",
-            "Because technicians do not want to be paid well",
-          ],
-          answer: 2,
-          why: "Technicians are 'in such high demand that' companies train them free: there are too few of them for the work.",
-        },
-        {
-          q: "The word 'adventurous' in paragraph 3 is closest in meaning to ______.",
-          options: ["well-paid", "scientific", "exciting and risky", "tiring and boring"],
-          answer: 2,
-          why: "'Not every role is so adventurous' contrasts office and computer jobs with climbing tall towers: 'adventurous' means exciting and a little dangerous.",
-        },
-        {
-          q: "The word 'Others' in paragraph 3 refers to ______.",
-          options: ["other solar panels", "other workers in the industry", "other kinds of weather data", "other communities"],
-          answer: 1,
-          why: "'Others work in offices, helping communities…': people who do other jobs in clean energy, not things.",
-        },
-        {
-          q: "What does Leo Hart suggest about working in clean energy?",
-          options: [
-            "Only people who love physics should apply.",
-            "Planning officers must work outdoors most of the time.",
-            "Listening skills matter less than technical knowledge.",
-            "Communication skills can be as valuable as scientific knowledge.",
-          ],
-          answer: 3,
-          why: "He says 'the ability to listen and explain things clearly is just as important' as loving physics.",
-        },
-        {
-          q: "Which of the following is NOT mentioned as a way energy firms are reaching young people?",
-          options: [
-            "giving students free university places",
-            "visiting secondary schools",
-            "offering work experience",
-            "sponsoring apprenticeships",
-          ],
-          answer: 0,
-          why: "Paragraph 4 mentions school visits, work experience and apprenticeships, but not university places.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Questions 9–14: Cloze passage",
+      title: "Questions 17–22: Cloze passage",
       instruction: "Read the passage and choose the word or phrase that best fits each numbered gap.",
       passage: {
         title: "A Canteen without Plastic",
         paras: [
-          "Two years ago, the canteen at Oakfield Secondary School threw away more than 30,000 plastic cups, straws and food boxes every term. Today, that number is almost zero. The change began when a group of Year 9 students (9) ______ a survey and discovered how much waste the school was producing. They presented their findings to the head teacher, (10) ______ agreed to support a plastic-free trial.",
-          "Plastic cups were replaced by metal ones, and students were encouraged to bring their own (11) ______ water bottles. At first, some people complained that the new system was slow and (12) ______. Lunch queues became longer, and a few students kept forgetting their bottles. (13) ______, after a month, most people had got used to it. The canteen also saved money, because it no longer had to buy thousands of disposable items. The students still check the bins every Friday to make sure that the plan is working. Now other schools in the area are (14) ______ Oakfield's example.",
+          "Two years ago, the canteen at Oakfield Secondary School threw away more than 30,000 plastic cups, straws and food boxes every term. Today, that number is almost zero. The change began when a group of Year 9 students (17) ______ a survey and discovered how much waste the school was producing. They presented their findings to the head teacher, (18) ______ agreed to support a plastic-free trial.",
+          "Plastic cups were replaced by metal ones, and students were encouraged to bring their own (19) ______ water bottles. At first, some people complained that the new system was slow and (20) ______. Lunch queues became longer, and a few students kept forgetting their bottles. (21) ______, after a month, most people had got used to it. The canteen also saved money, because it no longer had to buy thousands of disposable items. The students still check the bins every Friday to make sure that the plan is working. Now other schools in the area are (22) ______ Oakfield's example.",
         ],
       },
       items: [
@@ -179,83 +271,14 @@ export const G9_M5: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Questions 15–16: Signs and notices",
-      instruction: "Look at the sign or notice. Choose the answer that best explains what it says.",
-      items: [
-        {
-          q: "STAFF ONLY BEYOND THIS POINT",
-          options: [
-            "Only employees are allowed to go past here.",
-            "Staff must stop working at this point.",
-            "Visitors should ask staff for directions here.",
-            "This area is only for visitors.",
-          ],
-          answer: 0,
-          why: "'Beyond this point' means past here; 'staff only' means only people who work here may go on.",
-        },
-        {
-          q: "TICKET OFFICE: \"Tickets are non-refundable but may be transferred to another person.\"",
-          options: [
-            "You can get your money back if you cannot come.",
-            "Tickets can only be used by the person who bought them.",
-            "You cannot get your money back, but someone else can use your ticket.",
-            "You must give your ticket to another person.",
-          ],
-          answer: 2,
-          why: "'Non-refundable' means no money back; 'may be transferred' means you are allowed (not required) to give it to someone else.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Questions 17–20: Notice completion",
-      instruction: "Read the notice and choose the word or phrase that best fits each numbered gap.",
-      passage: {
-        title: "REPAIR CAFÉ – DON'T THROW IT AWAY, FIX IT!",
-        paras: [
-          "Is your toaster broken? Has your favourite jacket got a hole (17) ______ it? Before you throw anything away, bring it to the Westbrook Repair Café. Our volunteers – electricians, tailors and bike mechanics – will help you repair it at no (18) ______.",
-          "When: the first Saturday of every month, 10 a.m. – 1 p.m.",
-          "Where: Westbrook Community Hall, next to the library",
-          "Please note: we cannot (19) ______ responsibility for items that cannot be repaired. Tea and homemade cakes will be available, and all donations will go (20) ______ buying new tools.",
-        ],
-      },
-      items: [
-        {
-          q: "",
-          options: ["on", "in", "at", "by"],
-          answer: 1,
-          why: "We say 'a hole in something'.",
-        },
-        {
-          q: "",
-          options: ["price", "money", "pay", "cost"],
-          answer: 3,
-          why: "The fixed phrase is 'at no cost', meaning free.",
-        },
-        {
-          q: "",
-          options: ["accept", "make", "do", "get"],
-          answer: 0,
-          why: "The collocation is 'accept responsibility for something'.",
-        },
-        {
-          q: "",
-          options: ["up", "at", "towards", "over"],
-          answer: 2,
-          why: "Money 'goes towards' something when it helps to pay for it.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Questions 21–28: Sentence completion and responses",
+      title: "Questions 23–30: Sentence completion and responses",
       instruction: "Choose the word or phrase that best completes each sentence or exchange.",
       items: [
         {
-          q: "By the time we arrived at the station, the last train ______.",
-          options: ["leaves", "has left", "had left", "would leave"],
+          q: "It was ______ interesting talk that nobody wanted it to end.",
+          options: ["so", "such", "such an", "so an"],
           answer: 2,
-          why: "The train left before we arrived (two past actions), so the earlier one takes the past perfect: had left.",
+          why: "'Such + a/an + adjective + noun + that' shows a result: such an interesting talk. 'So' goes before an adjective alone (so interesting that), and 'an' is needed before the vowel sound in 'interesting'.",
         },
         {
           q: "Solar panels are ______ than they were ten years ago, so many more families can afford them.",
@@ -288,35 +311,21 @@ export const G9_M5: CourseCheck = {
           why: "After 'It is' we need an adjective, and the meaning is negative (a bad idea): irresponsible.",
         },
         {
-          q: "The concert had to be ______ until next month because the singer was ill.",
-          options: ["put up", "put off", "put on", "put out"],
+          q: "The careers adviser recommended ______ an apprenticeship instead of going straight to university.",
+          options: ["to do", "doing", "do", "that I doing"],
           answer: 1,
-          why: "'Put off' means delay to a later time.",
+          why: "'Recommend' is followed by an -ing form (recommended doing) or by 'that + subject + (should) + infinitive'. It is never followed by a to-infinitive without an object.",
         },
         {
           q: "Leo: \"How about joining our beach clean-up this Saturday?\" – Chloe: \"______\"",
-          options: ["You're welcome.", "Never mind.", "I'd love to, but I've already promised to help my grandparents.", "Yes, I did."],
+          options: [
+            "You're welcome.",
+            "Never mind.",
+            "I'd love to, but I've already promised to help my grandparents.",
+            "Yes, I did.",
+          ],
           answer: 2,
           why: "'How about…?' is an invitation. A polite refusal shows interest first and then gives a reason: 'I'd love to, but…'. 'You're welcome' answers thanks, 'Never mind' answers an apology, and 'Yes, I did' answers a question about the past.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Questions 29–30: Pronunciation",
-      instruction: "Choose the word whose underlined part is pronounced differently from the other three.",
-      items: [
-        {
-          q: "",
-          options: ["cou^^gh^^", "enou^^gh^^", "tou^^gh^^", "dau^^gh^^ter"],
-          answer: 3,
-          why: "In 'daughter' the 'gh' is silent; in cough, enough and tough it is pronounced /f/.",
-        },
-        {
-          q: "",
-          options: ["laugh^^s^^", "machine^^s^^", "week^^s^^", "graph^^s^^"],
-          answer: 1,
-          why: "'Machines' ends in /z/ after the voiced /n/; laughs and graphs (ending in /f/) and weeks (ending in /k/) end in /s/.",
         },
       ],
     },
@@ -351,30 +360,20 @@ export const G9_M5: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Questions 33–34: Closest meaning",
-      instruction: "Choose the sentence that is closest in meaning to the given one.",
+      title: "Questions 33–34: Pronunciation",
+      instruction: "Choose the word whose underlined part is pronounced differently from the other three.",
       items: [
         {
-          q: "Ben doesn't practise every day, so he can't play the piano well.",
-          options: [
-            "If Ben practises every day, he can play the piano well.",
-            "If Ben practised every day, he could play the piano well.",
-            "If Ben didn't practise every day, he couldn't play the piano well.",
-            "If Ben had practised every day, he can play the piano well.",
-          ],
-          answer: 1,
-          why: "The situation is unreal now (he doesn't practise, so he can't play well), so we use the second conditional: If + past simple, could + infinitive. A talks about a real possibility, C reverses the meaning, and D mixes the tenses.",
+          q: "",
+          options: ["cou^^gh^^", "enou^^gh^^", "tou^^gh^^", "dau^^gh^^ter"],
+          answer: 3,
+          why: "In 'daughter' the 'gh' is silent; in cough, enough and tough it is pronounced /f/.",
         },
         {
-          q: "It's a pity I can't come to your party on Saturday.",
-          options: [
-            "I wish I can come to your party on Saturday.",
-            "I wish I didn't come to your party on Saturday.",
-            "I wish I had come to your party on Saturday.",
-            "I wish I could come to your party on Saturday.",
-          ],
-          answer: 3,
-          why: "A wish about a present or future situation uses 'could': I wish I could come. 'Had come' is about the past.",
+          q: "",
+          options: ["laugh^^s^^", "machine^^s^^", "week^^s^^", "graph^^s^^"],
+          answer: 1,
+          why: "'Machines' ends in /z/ after the voiced /n/; laughs and graphs (ending in /f/) and weeks (ending in /k/) end in /s/.",
         },
       ],
     },
@@ -399,14 +398,14 @@ export const G9_M5: CourseCheck = {
     },
     {
       kind: "choice",
-      title: "Questions 37–40: Sentence insertion",
-      instruction: "Read the passage and choose the sentence or phrase that best fits each numbered gap.",
+      title: "Questions 37–40: Passage completion",
+      instruction: "Read the passage and choose the phrase or clause that best fits each numbered gap.",
       passage: {
         title: "From Running Machine to Safety Bicycle",
         paras: [
           "The bicycle is now so common that it is hard to imagine a world without it. Yet the first version, built in Germany in 1817 by an inventor called Karl Drais, (37) ______. Riders sat on a wooden frame and pushed themselves along with their feet, rather like young children on a balance bike today. It was known as the 'running machine'.",
-          "In the 1860s, inventors in France added pedals to the front wheel. (38) ______. Because each turn of the pedals moved the bike only as far as the wheel could travel, makers began to build front wheels that were enormous, sometimes almost as tall as an adult. These 'high-wheelers' were fast, (39) ______.",
-          "The real breakthrough came in the 1880s with the 'safety bicycle'. It had two wheels of the same size and a chain that connected the pedals to the back wheel. (40) ______. Within a few years, millions of people, including many women who had never enjoyed such freedom of movement before, were riding to work, to school and into the countryside. Cycling clubs, races and touring holidays soon followed.",
+          "In the 1860s, inventors in France added pedals to the front wheel, which (38) ______. Because each turn of the pedals moved the bike only as far as the wheel could travel, makers began to build front wheels that were enormous, sometimes almost as tall as an adult. These 'high-wheelers' were fast, (39) ______.",
+          "The real breakthrough came in the 1880s with the 'safety bicycle'. It had two wheels of the same size and a chain that connected the pedals to the back wheel, so (40) ______. Within a few years, millions of people, including many women who had never enjoyed such freedom of movement before, were riding to work, to school and into the countryside. Cycling clubs, races and touring holidays soon followed.",
         ],
       },
       items: [
@@ -424,13 +423,13 @@ export const G9_M5: CourseCheck = {
         {
           q: "",
           options: [
-            "Since then, the design has never changed.",
-            "As a result, the front wheel became much smaller.",
-            "This made bicycles cheap enough for every family.",
-            "This allowed riders to move without touching the ground, but it created a new problem.",
+            "made the front wheel much smaller as a result",
+            "has never changed since then",
+            "making bicycles cheap enough for every family",
+            "let riders keep their feet off the ground but created a new problem",
           ],
           answer: 3,
-          why: "The following 'Because…' sentence explains a problem with pedals on the front wheel, so the gap must introduce that problem.",
+          why: "The next sentence explains a problem with pedals on the front wheel, so the clause must introduce that problem. The wheels became bigger, not smaller, 'has never changed' breaks the past story, and 'which making' is not a clause.",
         },
         {
           q: "",
@@ -446,19 +445,22 @@ export const G9_M5: CourseCheck = {
         {
           q: "",
           options: [
-            "Unfortunately, it was much slower and more dangerous than the high-wheeler.",
-            "However, very few people could afford one for over a century.",
-            "Riders could now reach high speeds with their feet close to the ground, so cycling became both fast and safe.",
-            "It was invented by the same man who had built the first wooden machine.",
+            "it was much slower and more dangerous than the high-wheeler",
+            "very few people could afford one for over a century",
+            "riders could reach high speeds with their feet close to the ground",
+            "being invented by the same man who had built the first machine",
           ],
           answer: 2,
-          why: "The chain gave speed without a giant wheel, which explains why millions began cycling 'within a few years'. A and B contradict the next sentence.",
+          why: "'So' introduces a result of the new design: speed without a giant wheel, which explains why millions began cycling 'within a few years'. A and B contradict the next sentence, and 'so being' is not a clause.",
         },
       ],
     },
   ],
   speaking: [],
-  writing: { prompt: "", target: "", model: "" },
-  vnTip:
-    "Với câu giao tiếp, đọc kỹ câu nói đầu: lời mời 'How about…?' muốn từ chối lịch sự thì nói 'I'd love to, but…' rồi nêu lý do; hỏi 'Would you mind if I…?' mà muốn đồng ý thì trả lời 'Not at all' hoặc 'Of course not', không phải 'Yes'. Đề khó ở chỗ nghĩa trong ngữ cảnh, nên đọc cả câu trước và câu sau chỗ trống rồi mới chọn. Dành 5 phút cuối soát lại phiếu trả lời.",
+  writing: {
+    prompt: "",
+    target: "",
+    model: "",
+  },
+  vnTip: "Với câu giao tiếp, đọc kỹ câu nói đầu: lời mời 'How about…?' muốn từ chối lịch sự thì nói 'I'd love to, but…' rồi nêu lý do. Ở câu 37–40, phương án là mệnh đề hoặc cụm động từ: kiểm tra cả ngữ pháp (có đủ chủ ngữ, động từ không, hợp với từ nối trước chỗ trống không) lẫn nghĩa với câu sau. Dành 5 phút cuối soát lại phiếu trả lời.",
 };

@@ -8,16 +8,16 @@ export const G9_R1: CourseCheck = {
   title: "Review 1: Units 1–6",
   covers: "Units 1–6",
   intro:
-    "This review brings together the grammar, vocabulary and exam question types of Units 1–6: study habits, local communities, healthy living, saving energy, future jobs and technology. Read the passage, do the three language exercises, then try the exam section in about 25 minutes and check your answers with the explanations.",
+    "This review brings together the grammar, vocabulary and exam question types of Units 1–6: local community, city life, healthy living for teens, remembering the past, our experiences and lifestyles then and now. Read the passage and do the three language exercises. Then try the exam section in about 25 minutes: it has questions from all 12 parts of the paper, in the same order, so check your answers with the explanations.",
 
   reading: {
-    title: "The Saturday Repair Café",
+    title: "Keeping the Clay Turning",
     paras: [
-      "Every Saturday morning, a small hall behind Millbrook Library turns into a busy workshop. People arrive carrying broken lamps, radios, toasters and bikes, and they leave with things that work again. This is the Millbrook Repair Café, which was started two years ago by Mr Collins, a retired engineer, and a group of students from Riverside High School.",
-      "Before the café opened, most people in the area used to throw broken things away and buy new ones. \"Many of those items only needed a new switch or a few minutes with a screwdriver,\" says Mr Collins. \"It was a waste of money and a waste of energy, because making a new product uses far more energy than repairing an old one.\"",
-      "Visitors don't have to pay, but they must stay and watch while their item is repaired. The idea is that everyone learns something. So far, more than 900 items have been fixed, and about a third of them were electronic devices such as phones and speakers.",
-      "For the students, the café has been a chance to learn practical skills. Sixteen-year-old Grace Turner, who wants to become an electrician, has volunteered there since it opened. \"I used to think I was bad at technical things,\" she says. \"Now I can repair a lamp in ten minutes. I've also learnt to explain things clearly to older people, which is a skill I'll need in any job.\"",
-      "The café is so popular that there is often a queue outside the door before it opens. Next year, the organisers are planning to open on Wednesday evenings as well, and they hope that a local company will donate new tools. \"Repairing things isn't old-fashioned,\" Grace says. \"It's the future.\"",
+      "Fifty years ago, Potters' Lane was the busiest street in the old part of Millbrook. Almost every family there made bowls, cups and vases, and the skills were passed down from parents to children. Visitors would walk along the lane on Sunday mornings, watching the artisans at work and buying handicrafts for their homes.",
+      "As Millbrook grew into a bustling city, life on the lane changed. Rents became higher and higher, and young people preferred office jobs downtown, which paid better and were less tiring. One by one, the workshops closed down. By 2020, only one was left: a tiny studio run by Mr Reed, who has worked with clay for more than sixty years.",
+      "\"I used to have twelve people working here,\" he remembers. \"When I was a boy, I was making pots while my friends were playing football. I wish more young people knew how satisfying it is to make something with your own hands.\" Two years ago, he was planning to sell the studio, but then his granddaughter Grace offered to help.",
+      "Grace, who was sixteen at the time, decided to take over the studio's online pages. She started posting short videos of her grandfather at work, and she set up weekend classes for teenagers. \"A lot of students my age are stressed out because of exams,\" she explains. \"Working with clay is calmer than scrolling on your phone, and you don't have to be good at art to enjoy it.\" Since the classes began, more than 400 people have taken part, and the studio has never been busier.",
+      "Grace has learnt a lot from the experience. \"At first, I didn't know what to say to customers or how to price our work,\" she admits. \"Now I feel much more confident.\" Making a pot, she says, teaches patience: \"If you hurry, the clay breaks. Slow down, and it becomes something beautiful.\"",
     ],
     tasks: [
       {
@@ -26,38 +26,38 @@ export const G9_R1: CourseCheck = {
         instruction: "Read the passage and choose the best answer to each question.",
         items: [
           {
+            q: "The word \"tiny\" in paragraph 2 is OPPOSITE in meaning to ______.",
+            options: ["small", "modern", "huge", "quiet"],
+            answer: 2,
+            why: "'Tiny' means very small, so its opposite is 'huge'. 'Small' is close in meaning, not opposite.",
+          },
+          {
+            q: "The word \"which\" in paragraph 2 refers to ______.",
+            options: ["office jobs", "rents", "the workshops", "young people"],
+            answer: 0,
+            why: "'Office jobs downtown, which paid better': 'which' refers to the noun just before it, the office jobs.",
+          },
+          {
+            q: "Which of the following is TRUE according to the passage?",
+            options: [
+              "Mr Reed sold his studio two years ago.",
+              "Grace's classes are only for students who are good at art.",
+              "Mr Reed spent his free time playing football when he was a boy.",
+              "More than 400 people have joined the weekend classes.",
+            ],
+            answer: 3,
+            why: "Paragraph 4: 'more than 400 people have taken part'. Mr Reed only planned to sell, you don't have to be good at art, and he made pots while his friends played football.",
+          },
+          {
             q: "What is the passage mainly about?",
             options: [
-              "how to become an electrician",
-              "a free workshop where people learn to repair things",
-              "why new products are better than old ones",
-              "a library that lends tools to students",
+              "why office jobs pay better than craft jobs",
+              "how a teenager helped to save her grandfather's pottery studio",
+              "how to make a bowl from clay",
+              "the history of Millbrook's busiest streets",
             ],
             answer: 1,
-            why: "The whole passage describes the Repair Café: what happens there, why it started and what the students learn.",
-          },
-          {
-            q: "The word \"those\" in paragraph 2 refers to ______.",
-            options: ["new products", "people in the area", "broken things that people threw away", "screwdrivers"],
-            answer: 2,
-            why: "Mr Collins is talking about the broken things people used to throw away: many of them only needed a new switch.",
-          },
-          {
-            q: "According to paragraph 3, visitors to the café ______.",
-            options: [
-              "must stay while their item is repaired",
-              "pay a small amount for each repair",
-              "can only bring electronic devices",
-              "leave their items and collect them later",
-            ],
-            answer: 0,
-            why: "'They must stay and watch while their item is repaired.' Visitors don't have to pay, and only a third of the items were electronic.",
-          },
-          {
-            q: "The word \"practical\" in paragraph 4 is closest in meaning to ______.",
-            options: ["difficult to understand", "learnt from books", "very expensive", "useful in real situations"],
-            answer: 3,
-            why: "Practical skills are useful for doing real things, like repairing a lamp, not knowledge from books.",
+            why: "The passage tells how the last studio on Potters' Lane nearly closed and how Grace brought it back to life. The other options are only details or are not in the text.",
           },
         ],
       },
@@ -66,21 +66,21 @@ export const G9_R1: CourseCheck = {
         title: "B. True or false?",
         instruction: "Read the passage again. Are these sentences TRUE or FALSE?",
         items: [
-          { q: "The Repair Café was started by a retired engineer and some students.", answer: "TRUE" },
-          { q: "About a third of the repaired items were electronic devices.", answer: "TRUE" },
-          { q: "Grace Turner has always been good at technical things.", answer: "FALSE" },
-          { q: "The café already opens on Wednesday evenings.", answer: "FALSE" },
+          { q: "Fifty years ago, the pottery skills on Potters' Lane were passed from parents to children.", answer: "TRUE" },
+          { q: "The workshops closed because the rents went down.", answer: "FALSE" },
+          { q: "Grace posts videos of her grandfather working.", answer: "TRUE" },
+          { q: "Grace felt confident with customers from the very beginning.", answer: "FALSE" },
         ],
       },
       {
         kind: "gaps",
         title: "C. Complete the sentences",
-        instruction: "Complete the sentences with ONE word or a number from the passage.",
+        instruction: "Complete the sentences with ONE word from the passage.",
         items: [
-          "Making a new product uses far more [[energy]] than repairing an old one.",
-          "So far, more than [[900]] items have been fixed at the café.",
-          "Grace Turner wants to become an [[electrician]].",
-          "The organisers hope that a local company will donate new [[tools]].",
+          "Visitors used to buy [[handicrafts]] for their homes on Potters' Lane.",
+          "Mr Reed used to have [[twelve]] people working in his studio.",
+          "Grace set up weekend classes for [[teenagers]].",
+          "According to Grace, making a pot teaches [[patience]].",
         ],
       },
     ],
@@ -89,336 +89,398 @@ export const G9_R1: CourseCheck = {
   exercises: [
     {
       kind: "choice",
-      title: "1. Tenses, past habits and modal verbs (Units 1–3)",
+      title: "1. Question words, phrasal verbs, comparison and modals (Units 1–3)",
       instruction: "Choose the best answer.",
       items: [
         {
-          q: "I ______ this book three times so far, and I still love it.",
-          options: ["read", "have read", "am reading", "was reading"],
+          q: "I'm new in town and I don't know ______ to get to the craft market.",
+          options: ["what", "how", "whom", "which"],
           answer: 1,
-          why: "'So far' means up to now, so we use the present perfect: have read.",
+          why: "'How to get to' asks about the way: question word + to-infinitive. 'What', 'whom' and 'which' do not fit 'get to a place'.",
         },
         {
-          q: "Listen! Someone ______ the piano in the music room.",
-          options: ["plays", "played", "is playing", "has played"],
-          answer: 2,
-          why: "'Listen!' shows the action is happening now: present continuous.",
-        },
-        {
-          q: "When I was younger, I ______ walk to school, but now I take the bus.",
-          options: ["used to", "use to", "am used to", "was used to"],
+          q: "The bakery on our street ______ last month because the rent became too high.",
+          options: ["closed down", "set up", "took over", "passed down"],
           answer: 0,
-          why: "'Used to + verb' describes a past habit that is no longer true. 'Be used to' means be familiar with and is followed by a noun or -ing.",
+          why: "'Close down' means stop doing business for ever, which is what happens when the rent is too high.",
         },
         {
-          q: "I ______ my homework when the lights suddenly went out.",
-          options: ["did", "am doing", "have done", "was doing"],
+          q: "The traffic in our city is getting ______ every year.",
+          options: ["bad and bad", "more and more bad", "the worse", "worse and worse"],
           answer: 3,
-          why: "The past continuous (was doing) is the longer action; the past simple (went out) is the short action that interrupts it.",
+          why: "'Comparative and comparative' shows something changing all the time. The comparative of 'bad' is 'worse'.",
         },
         {
-          q: "You ______ bring food into the computer room. It's against the rules.",
+          q: "The more you practise, ______ you will feel.",
+          options: ["more confident", "the most confident", "the more confident", "most confident"],
+          answer: 2,
+          why: "Double comparative: 'the + comparative …, the + comparative …'. Both halves need 'the'.",
+        },
+        {
+          q: "There are ______ cars in the old town now that the new metro line is open.",
+          options: ["fewer", "less", "little", "much"],
+          answer: 0,
+          why: "'Cars' is a plural countable noun, so we use 'fewer'. 'Less', 'little' and 'much' go with uncountable nouns.",
+        },
+        {
+          q: "You ______ ride your bike on this path. It's for people on foot only.",
           options: ["don't have to", "mustn't", "should", "needn't"],
           answer: 1,
-          why: "'Mustn't' means it is not allowed. 'Don't have to' and 'needn't' mean it is not necessary.",
+          why: "'Mustn't' means it is not allowed. 'Don't have to' and 'needn't' only mean it is not necessary.",
         },
         {
-          q: "You ______ wear a uniform on Fridays. You can wear your own clothes if you like.",
+          q: "If you feel stressed before an exam, ______ a short walk and breathe slowly.",
+          options: ["taking", "you took", "will take", "take"],
+          answer: 3,
+          why: "A first conditional can have an imperative in the main clause to give advice: If you feel …, take ….",
+        },
+        {
+          q: "At our school, you ______ wear a uniform on Fridays. You can wear your own clothes if you like.",
           options: ["mustn't", "have to", "don't have to", "must"],
           answer: 2,
           why: "'You can wear your own clothes if you like' shows there is a choice, so the uniform is not necessary: don't have to.",
-        },
-        {
-          q: "There's ______ milk left. Can you buy some on your way home?",
-          options: ["very little", "very few", "a few", "many"],
-          answer: 0,
-          why: "'Milk' is uncountable, so we use 'little', not 'few' or 'many'. 'Very little' means almost none.",
-        },
-        {
-          q: "You look tired. You ______ go to bed earlier tonight.",
-          options: ["mustn't", "would", "don't have to", "should"],
-          answer: 3,
-          why: "We use 'should' to give advice.",
         },
       ],
     },
     {
       kind: "gaps",
-      title: "2. The passive and verb patterns (Units 4–5)",
-      instruction: "Complete the sentences with the correct form of the verb in brackets. Write one to four words in each gap.",
+      title: "2. Past forms, wish, experiences and verb patterns (Units 4–6)",
+      instruction: "Complete the sentences with the correct form of the verb in brackets. Write one to three words in each gap.",
       items: [
-        "Solar panels (install) [[were installed]] on the school roof last year.",
-        "Every evening, the classroom lights (switch) [[are switched]] off by the caretaker at 6 p.m.",
-        "A new wind farm (build) [[will be built|is going to be built]] near the coast next year.",
-        "Old phones should (recycle) [[be recycled]], not thrown away.",
-        "Mia enjoys (work) [[working]] in a team with other people.",
-        "Our teacher decided (give) [[to give]] us an extra week for the project.",
-        "Please remember (turn) [[to turn]] off the computer before you leave the room.",
-        "Robots allow factories (produce) [[to produce]] goods faster and more cheaply.",
+        "When I was small, my grandmother (tell) [[used to tell|would tell]] me a story every night.",
+        "I (walk) [[was walking]] past the museum when I saw my old teacher.",
+        "I wish I (live) [[lived]] closer to my school. It takes me an hour to get there.",
+        "Have you ever (try) [[tried]] snorkelling over a coral reef?",
+        "We (visit) [[visited]] the eco-tour centre last summer.",
+        "(Explore) [[Exploring]] a new city on foot is the best way to get to know it.",
+        "My parents don't allow me (stay) [[to stay]] out after nine o'clock.",
+        "Many families have stopped (eat) [[eating]] dinner together every evening.",
       ],
     },
     {
       kind: "open",
-      title: "3. Relative clauses and rewriting (Units 2–6)",
-      instruction: "Rewrite the sentence so it means the same. Use the word in brackets.",
+      title: "3. Say it another way (Units 1–6)",
+      instruction: "Rewrite the sentence so it means the same. Use the word or words in brackets.",
       items: [
-        { q: "This is the app. I use it to learn new words. (which)", answer: "This is the app which I use to learn new words." },
-        { q: "Mr Collins started the Repair Café. He is a retired engineer. (who)", answer: "Mr Collins, who started the Repair Café, is a retired engineer." },
-        { q: "That's the girl. Her laptop was stolen last week. (whose)", answer: "That's the girl whose laptop was stolen last week." },
-        { q: "Someone repaired my bike yesterday. (was)", answer: "My bike was repaired yesterday." },
-        { q: "I last used my old phone two years ago. (haven't)", answer: "I haven't used my old phone for two years." },
-        { q: "There were no traffic lights in my village in the past. (use)", answer: "There didn't use to be any traffic lights in my village." },
+        { q: "I don't know what I should say to the customers. (what to)", answer: "I don't know what to say to the customers." },
+        { q: "The city centre is noisier than my village. (as)", answer: "My village is not as noisy as the city centre." },
+        { q: "My grandfather often went fishing on Sundays when he was young, but he doesn't now. (used)", answer: "My grandfather used to go fishing on Sundays when he was young." },
+        { q: "I'm sorry I can't speak French. (wish)", answer: "I wish I could speak French." },
+        { q: "I started volunteering at the library two years ago. (for)", answer: "I have volunteered at the library for two years." },
+        { q: "It is relaxing to make things from clay. (Making)", answer: "Making things from clay is relaxing." },
       ],
     },
     {
       kind: "choice",
-      title: "Exam section A: Pronunciation",
+      title: "Exam section A: Reading comprehension",
+      instruction: "Read the passage and choose the best answer to each question.",
+      passage: {
+        title: "The Green Lunch Break",
+        paras: [
+          "Last year, teachers at Westfield High School noticed that many students spent their whole lunch break looking at their phones. They were worried, because students seemed more tired and less focused in afternoon lessons. So the school introduced a new rule: from 12.30 to 1.15, phones must stay in lockers, and everyone has to spend at least twenty minutes outdoors.",
+          "At first, many students complained. \"I didn't know what to do without my phone,\" admits Mia, a Year 9 student. But the school also opened its garden, set up table-tennis tables and started a walking club. Within a month, the playground was full of activity.",
+          "The results have been encouraging. According to a survey, eight out of ten students say they feel more energetic in the afternoon, and fewer students visit the school nurse with headaches. \"If you give teenagers a real choice,\" says Mr Collins, the head teacher, \"most of them will choose to move.\"",
+        ],
+      },
+      items: [
+        {
+          q: "The word \"encouraging\" in paragraph 3 is CLOSEST in meaning to ______.",
+          options: ["worrying", "surprising", "promising", "boring"],
+          answer: 2,
+          why: "Encouraging results make you feel hopeful because they are good, so 'promising' is closest. 'Worrying' is the opposite.",
+        },
+        {
+          q: "Why were the teachers worried?",
+          options: [
+            "Students seemed more tired and less focused in afternoon lessons.",
+            "Students were spending too much money on phones.",
+            "The playground was too crowded at lunchtime.",
+            "Students did not want to eat lunch at school.",
+          ],
+          answer: 0,
+          why: "Paragraph 1 gives the reason: 'students seemed more tired and less focused in afternoon lessons'.",
+        },
+        {
+          q: "Which of the following is TRUE according to the passage?",
+          options: [
+            "Students can use their phones for the first twenty minutes of lunch.",
+            "Mia liked the new rule from the very first day.",
+            "The school closed its garden to make space for table tennis.",
+            "Fewer students now visit the school nurse with headaches.",
+          ],
+          answer: 3,
+          why: "Paragraph 3 says 'fewer students visit the school nurse with headaches'. Phones stay in lockers, Mia complained at first and the garden was opened, not closed.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Exam section B: Signs and notices",
+      instruction: "Look at the sign or notice. Choose the answer that best explains what it says.",
+      items: [
+        {
+          q: "CITY CENTRE: CAR-FREE ZONE 8 A.M.–8 P.M. DELIVERY VANS BEFORE 8 A.M. ONLY",
+          options: [
+            "Cars can enter the city centre only in the morning.",
+            "During the day no cars may enter, but delivery vans can come in early in the morning.",
+            "Delivery vans can enter the city centre at any time of day.",
+            "People on foot cannot enter the city centre between 8 a.m. and 8 p.m.",
+          ],
+          answer: 1,
+          why: "No cars are allowed from 8 a.m. to 8 p.m., and delivery vans may come in only before 8 a.m. The sign says nothing against people on foot.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Exam section C: Closest meaning",
+      instruction: "Choose the sentence that is closest in meaning to the given one.",
+      items: [
+        {
+          q: "No building in Millbrook is taller than the clock tower.",
+          options: [
+            "The clock tower is taller than some buildings in Millbrook.",
+            "Millbrook has many buildings that are taller than the clock tower.",
+            "The clock tower is not as tall as other buildings in Millbrook.",
+            "The clock tower is the tallest building in Millbrook.",
+          ],
+          answer: 3,
+          why: "If no building is taller than the tower, the tower is the tallest. 'Taller than some buildings' is true but weaker, so it does not mean the same.",
+        },
+        {
+          q: "It's a pity I don't have time to visit the history museum.",
+          options: [
+            "I wish I had time to visit the history museum.",
+            "I wish I have time to visit the history museum.",
+            "I wish I didn't have time to visit the history museum.",
+            "I wish I had had time to visit the history museum.",
+          ],
+          answer: 0,
+          why: "A wish about the present uses wish + past simple: I wish I had. 'Had had' is about the past, and 'didn't have' changes the meaning.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Exam section D: Notice completion",
+      instruction: "Read the announcement and choose the word or phrase that best fits each numbered gap.",
+      passage: {
+        title: "MILLBROOK CRAFT FAIR",
+        paras: [
+          "The Millbrook Craft Fair will be held in the old market hall (29) ______ Saturday 12 April. Local artisans will show visitors how to make baskets, lanterns and pottery, and you are welcome to look (30) ______ the stalls and try a craft yourself. Entry is free for students.",
+        ],
+      },
+      items: [
+        {
+          q: "",
+          options: ["in", "at", "on", "by"],
+          answer: 2,
+          why: "We use 'on' with days and dates: on Saturday 12 April.",
+        },
+        {
+          q: "",
+          options: ["up", "around", "out", "down"],
+          answer: 1,
+          why: "'Look around' a place means walk round it and see what is there.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Exam section E: Paragraph completion",
+      instruction: "Read the text and choose the sentence that best completes it.",
+      passage: {
+        paras: [
+          "Last summer, I went on my first eco-tour with my cousin Sam. ______ We spent three days snorkelling over a coral reef, learning about the fish and helping scientists to count them. It was the most unforgettable trip I have ever had, and now I want to become a marine biologist.",
+        ],
+      },
+      items: [
+        {
+          q: "",
+          options: [
+            "I have never been interested in the sea or in animals.",
+            "We stayed at home and watched films about the ocean.",
+            "Unfortunately, the tour was cancelled because of bad weather.",
+            "I had never seen the sea before, so I was both nervous and excited.",
+          ],
+          answer: 3,
+          why: "The text goes on to describe the trip with excitement, so a sentence about feeling nervous and excited fits. The others contradict the rest of the text.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Exam section F: Sentence order",
+      instruction: "Choose the best order of the sentences a–c to complete the text.",
+      passage: {
+        paras: [
+          "Family life in Riverside has changed a lot over the last sixty years.",
+          "a. Today, by contrast, most homes are smaller, and many young couples prefer to live on their own.",
+          "b. In the past, three generations often lived together under one roof, sharing meals and housework.",
+          "c. As a result, grandparents and grandchildren now meet mainly at weekends or during the holidays.",
+        ],
+      },
+      items: [
+        {
+          q: "Choose the best order of the sentences a–c.",
+          options: ["a – b – c", "c – a – b", "b – a – c", "b – c – a"],
+          answer: 2,
+          why: "First the past (b), then 'Today, by contrast' (a), and 'As a result' gives the effect of that change (c).",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Exam section G: Cloze passage",
+      instruction: "Read the passage and choose the word or phrase that best fits each numbered gap.",
+      passage: {
+        title: "Sunday lunch",
+        paras: [
+          "When my mother was a child, her whole family (33) ______ have lunch together every Sunday. Nowadays, we are all so busy that we often forget (34) ______ in touch with each other, so last month my parents decided to bring back the old tradition.",
+        ],
+      },
+      items: [
+        {
+          q: "",
+          options: ["would", "was", "use to", "is"],
+          answer: 0,
+          why: "'Would + verb' describes a repeated action in the past. 'Use to' needs 'used to' here, and 'was' or 'is' cannot go before 'have'.",
+        },
+        {
+          q: "",
+          options: ["keeping", "to keep", "keep", "kept"],
+          answer: 1,
+          why: "'Forget to do' means not remember to do something you should do. 'Forget doing' is about a memory of the past.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Exam section H: Sentence completion and responses",
+      instruction: "Choose the word or phrase that best completes each sentence or exchange.",
+      items: [
+        {
+          q: "Have you ______ been to a craft village?",
+          options: ["yet", "ever", "since", "for"],
+          answer: 1,
+          why: "'Ever' goes before the past participle in present perfect questions about experiences. 'Yet' goes at the end, and 'since' and 'for' need a time.",
+        },
+        {
+          q: "______ in a big city can be exciting, but it is also tiring.",
+          options: ["Live", "Lived", "To living", "Living"],
+          answer: 3,
+          why: "An -ing form can be the subject of a sentence: Living in a big city can be exciting.",
+        },
+        {
+          q: "Jack: \"I've just won the school speaking contest!\" – Emma: \"______\"",
+          options: [
+            "Congratulations! You really deserve it.",
+            "Never mind. Better luck next time.",
+            "Thank you. It's very kind of you.",
+            "Don't worry. I'll help you.",
+          ],
+          answer: 0,
+          why: "Good news needs congratulations. 'Never mind' answers bad news, 'Thank you' answers a kind act and 'Don't worry' answers a problem.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Exam section I: Sentences from cues",
+      instruction: "Choose the sentence that is correctly made from the cues given.",
+      items: [
+        {
+          q: "My grandparents / used / live / small village / where / everyone / know / each other.",
+          options: [
+            "My grandparents used to living in a small village where everyone knew each other.",
+            "My grandparents use to live in a small village where everyone knows each other.",
+            "My grandparents used to live in a small village where everyone knew each other.",
+            "My grandparents used to live in small village where everyone knew each other.",
+          ],
+          answer: 2,
+          why: "'Used to + verb' for a past situation, 'a small village' needs an article, and 'knew' keeps the past time.",
+        },
+      ],
+    },
+    {
+      kind: "choice",
+      title: "Exam section J: Pronunciation",
       instruction: "Choose the word whose underlined part is pronounced differently from the other three.",
       items: [
         {
           q: "",
-          options: ["t^^ea^^cher", "cl^^ea^^n", "h^^ea^^d", "l^^ea^^ve"],
+          options: ["^^h^^onest", "^^h^^our", "^^h^^ealthy", "^^h^^onour"],
           answer: 2,
-          why: "'Ea' in 'head' is /e/. In 'teacher', 'clean' and 'leave' it is /iː/.",
-        },
-        {
-          q: "",
-          options: ["finish^^ed^^", "need^^ed^^", "start^^ed^^", "decid^^ed^^"],
-          answer: 0,
-          why: "'Finished' ends in /t/ after /ʃ/. 'Needed', 'started' and 'decided' end in /ɪd/ because the verb ends in /d/ or /t/.",
+          why: "The h in 'healthy' is pronounced /h/. In 'honest', 'hour' and 'honour' the h is silent.",
         },
       ],
     },
     {
       kind: "choice",
-      title: "Exam section B: Word stress",
+      title: "Exam section K: Word stress",
       instruction: "Choose the word that has its main stress on a different syllable from the other three.",
       items: [
         {
           q: "",
-          options: ["electric", "computer", "important", "energy"],
-          answer: 3,
-          why: "'Energy' is stressed on the first syllable (EN-er-gy). 'Electric', 'computer' and 'important' are stressed on the second.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Exam section C: Sentence completion and responses",
-      instruction: "Choose the word or phrase that best completes each sentence or exchange.",
-      items: [
-        {
-          q: "Those old computers ______ next week because they are too slow.",
-          options: ["will replace", "will be replaced", "replaced", "are replacing"],
+          options: ["village", "preserve", "market", "workshop"],
           answer: 1,
-          why: "The computers do not replace anything; someone replaces them, so we need the future passive: will be replaced.",
-        },
-        {
-          q: "Some jobs that people do today may become ______ because machines will do them instead.",
-          options: ["employed", "skilful", "obsolete", "obvious"],
-          answer: 2,
-          why: "'Obsolete' means no longer needed or used, which is what happens when machines take over a job.",
-        },
-        {
-          q: "Grace is the student ______ helped me fix my laptop.",
-          options: ["who", "which", "whose", "where"],
-          answer: 0,
-          why: "'Who' refers to a person and is the subject of 'helped'.",
-        },
-        {
-          q: "Leo: \"Should I drink coffee to stay awake while I revise?\" – Mia: \"______\"",
-          options: [
-            "Yes, I'd love some coffee, thanks.",
-            "No, I don't drink it at all.",
-            "You're welcome. Any time.",
-            "I don't think you should. Try getting more sleep instead.",
-          ],
-          answer: 3,
-          why: "Leo asks for advice, so Mia gives advice. The other replies answer an offer, a question about Mia herself, or thanks.",
+          why: "'Preserve' is stressed on the second syllable (pre-SERVE). 'Village', 'market' and 'workshop' are stressed on the first.",
         },
       ],
     },
     {
       kind: "choice",
-      title: "Exam section D: Signs and notices",
-      instruction: "Look at the sign or notice. Choose the answer that best explains what it says.",
-      items: [
-        {
-          q: "SCHOOL OFFICE: \"Closed for lunch 12.00–1.00. Urgent? Please ask at reception.\"",
-          options: [
-            "The office and reception both close for lunch.",
-            "If you need help quickly at lunchtime, you should go to reception.",
-            "The office is open only at lunchtime.",
-            "You must make an appointment to visit the office.",
-          ],
-          answer: 1,
-          why: "The office is closed from 12 to 1, but for something urgent you can go to reception, which stays open.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Exam section E: Sentences from cues",
-      instruction: "Choose the sentence that is correctly made from the cues given.",
-      items: [
-        {
-          q: "The boy / who / sit / next to me / speak / three languages.",
-          options: [
-            "The boy who sit next to me speaks three languages.",
-            "The boy which sits next to me speaks three languages.",
-            "The boy who sits next to me speaks three languages.",
-            "The boy who sits next to me is speaking three languages.",
-          ],
-          answer: 2,
-          why: "'Who' refers to a person, both verbs agree with 'the boy' (sits, speaks), and 'speak a language' is a state, so we use the present simple.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Exam section F: Closest meaning",
-      instruction: "Choose the sentence that is closest in meaning to the given one.",
-      items: [
-        {
-          q: "People in my region grow a lot of rice.",
-          options: [
-            "A lot of rice is grown in my region.",
-            "A lot of rice grows people in my region.",
-            "A lot of rice was grown in my region.",
-            "People in my region are grown a lot of rice.",
-          ],
-          answer: 0,
-          why: "The present simple active (grow) becomes the present simple passive (is grown). 'Was grown' changes the tense.",
-        },
-        {
-          q: "I started learning the piano three years ago.",
-          options: [
-            "I learnt the piano for three years.",
-            "I haven't learnt the piano for three years.",
-            "I have been learning the piano since three years.",
-            "I have been learning the piano for three years.",
-          ],
-          answer: 3,
-          why: "An action that started in the past and continues now uses the present perfect (continuous) with 'for' + a period of time. 'Since' needs a point in time.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Exam section G: Paragraph completion",
-      instruction: "Read the paragraph and choose the sentence that best fills the gap.",
+      title: "Exam section L: Passage completion",
+      instruction: "Read the passage and choose the phrase or clause that best fits each numbered gap.",
       passage: {
+        title: "A new life for the old station",
         paras: [
-          "Many teenagers go to bed after midnight because they are chatting online or playing games. ______ As a result, they often feel tired in class and find it hard to concentrate. Doctors say that students of this age need between eight and ten hours of sleep a night.",
+          "For years, the old railway station in Westfield stood empty, and many people wanted it to be pulled down. However, (41) ______, a group of residents set up a plan to turn it into a community centre. Today the building has a café, a small library and rooms for art classes. (42) ______, it has brought new life to the streets around it: three new shops have opened nearby since last spring.",
         ],
       },
       items: [
         {
           q: "",
           options: [
-            "Because of this, they sleep for more than ten hours every night.",
-            "However, they still have to get up early for school.",
-            "They usually go to bed at nine o'clock.",
-            "That is why they always feel full of energy in the morning.",
+            "because the building was too old to save",
+            "the station was closed to the public",
+            "and the council decided to knock it down",
+            "instead of letting it fall down",
           ],
-          answer: 1,
-          why: "Going to bed late and still getting up early explains 'As a result, they often feel tired'. The other sentences contradict the paragraph.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Exam section H: Notice completion",
-      instruction: "Read the notice and choose the word or phrase that best fits each numbered gap.",
-      passage: {
-        title: "WESTFIELD CRAFT MARKET: HELPERS WANTED",
-        paras: [
-          "The Westfield Craft Market takes place (35) ______ the first Sunday of every month in the town square. We are looking for young helpers to put (36) ______ the stalls, give out leaflets and help visitors find their way.",
-          "You don't need any experience, but you must be (37) ______ least 14 years old. If you are interested, please send (38) ______ email to Ms Harper before 15 May.",
-        ],
-      },
-      items: [
-        {
-          q: "",
-          options: ["on", "in", "at", "by"],
-          answer: 0,
-          why: "We use 'on' with days: on the first Sunday of every month.",
-        },
-        {
-          q: "",
-          options: ["on", "off", "with", "up"],
           answer: 3,
-          why: "'Put up' a stall, a tent or a poster means build it or fix it in place.",
+          why: "'However' shows a contrast with 'pulled down', and a phrase fits before the main clause: instead of letting it fall down. The others contradict the plan or are not grammatical after 'However,'.",
         },
         {
           q: "",
-          options: ["in", "for", "at", "on"],
-          answer: 2,
-          why: "The fixed phrase is 'at least' (not less than).",
-        },
-        {
-          q: "",
-          options: ["a", "an", "any", "much"],
-          answer: 1,
-          why: "'Email' is a countable noun that starts with a vowel sound, so we use 'an'.",
-        },
-      ],
-    },
-    {
-      kind: "choice",
-      title: "Exam section I: Cloze passage",
-      instruction: "Read the passage and choose the word or phrase that best fits each numbered gap.",
-      passage: {
-        title: "My grandfather's bakery",
-        paras: [
-          "My grandfather has run a small bakery in Millbrook (39) ______ more than forty years. When he was young, he used to get up at four o'clock every morning to bake bread (40) ______ hand. Today, some of the work (41) ______ by machines, but he still makes his famous apple cake himself. Many customers say it is the most (42) ______ cake in town.",
-        ],
-      },
-      items: [
-        {
-          q: "",
-          options: ["since", "in", "during", "for"],
-          answer: 3,
-          why: "'For' + a period of time (more than forty years) goes with the present perfect.",
-        },
-        {
-          q: "",
-          options: ["by", "with", "on", "from"],
+          options: [
+            "As well as serving local people",
+            "Although nobody uses the building",
+            "Because the shops have closed down",
+            "Instead of opening a café",
+          ],
           answer: 0,
-          why: "'By hand' means made by a person, not by a machine.",
-        },
-        {
-          q: "",
-          options: ["does", "is doing", "is done", "has done"],
-          answer: 2,
-          why: "The work is done by machines: the subject receives the action, so we need the passive.",
-        },
-        {
-          q: "",
-          options: ["popularity", "popular", "popularly", "popularise"],
-          answer: 1,
-          why: "An adjective is needed after 'the most' and before the noun 'cake': popular. 'Popular' has three syllables, so its superlative is 'the most popular'.",
+          why: "The centre serves local people and also helps the streets around it, so 'As well as serving local people' adds a second benefit. The other options contradict the text.",
         },
       ],
     },
   ],
 
   speaking: [
-    "How do you organise your time when you have a lot of homework?",
-    "How has your neighbourhood changed since you were a child?",
-    "What should teenagers do to stay healthy during the exam season?",
-    "Which electronic device could you not live without? Why?",
-    "Talk for one minute about a job you would like to do in the future: what it is, what skills it needs and why you would enjoy it.",
+    "What is your favourite place in your neighbourhood? What do people do there?",
+    "Is life better in a city or in the countryside? Why?",
+    "What should teenagers do when they feel stressed about exams?",
+    "How was your grandparents' life different from yours when they were your age?",
+    "Talk for one minute about an experience you will never forget: what happened, who you were with and why it was special.",
   ],
 
   writing: {
     prompt:
-      "Your English friend Jack has written to you: \"I never have enough time to study, because I spend hours on my phone every evening. What should I do?\" Write an email to Jack. Give him two or three pieces of advice and explain why they will help.",
+      "Your English friend Leo is going to visit your town next month. He has written: \"What should I see, and what's the best way to get around?\" Write an email to Leo. Suggest two or three places to visit and give him some advice about getting around.",
     target: "100–130 words",
     model:
-      "Hi Jack,\n\nThanks for your email. I used to have the same problem, so I know how you feel.\n\nFirst, you should make a weekly timetable and write down your deadlines. Then you can prioritise the most important tasks. Second, try putting your phone in another room while you are studying. That way, you won't be distracted by messages every few minutes. Finally, don't put off your homework until late at night. If you start straight after dinner, you will finish earlier and still have time to relax.\n\nSince I started doing these things, my marks have improved a lot, and I don't feel so stressed. I'm sure they will work for you too.\n\nGood luck!\nSam",
+      "Hi Leo,\n\nI'm so glad you're coming! Here's what to do while you're here.\n\nFirst, you must visit the old craft street near the river. The artisans there have made pottery for generations, and you can even try a class. Second, the night market is the liveliest place in town, and the food is cheaper than in restaurants.\n\nAs for getting around, the metro is faster and more comfortable than the bus, especially in the rush hour. If you want to see the old town, rent a bike, because the streets are too narrow for cars. You don't have to buy a ticket for each trip: a day pass is better value.\n\nI can't wait to show you around!\nSam",
   },
 
   vnTip:
-    "Khi ôn Unit 1–6, hãy dò dấu hiệu trước khi chọn: so far, since, for → hiện tại hoàn thành; when + quá khứ đơn chen ngang → quá khứ tiếp diễn; vật không tự làm hành động → bị động (be + V3). Phân biệt mustn't (cấm) với don't have to (không cần), và nhớ allow/decide/remember + to V, còn enjoy + V-ing.",
+    "Ôn Unit 1–6, nhớ các dấu hiệu: từ để hỏi + to V (how to get, what to say); the + so sánh hơn, the + so sánh hơn; fewer + danh từ đếm được, less + danh từ không đếm được; mustn't là cấm, don't have to là không cần. Ever, never, since, for → hiện tại hoàn thành; used to, would → thói quen trong quá khứ; wish + quá khứ đơn cho điều ước ở hiện tại. Remember, forget, stop + to V và + V-ing khác nghĩa nhau, nên đọc kỹ ngữ cảnh trước khi chọn.",
 };

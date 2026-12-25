@@ -19,10 +19,13 @@ import { TASK2_DISCUSSION_B } from "./bank/task2-discussion-b";
 import { TASK2_DISCUSSION_C } from "./bank/task2-discussion-c";
 import { TASK2_ADVANTAGES_B } from "./bank/task2-advantages-b";
 import { TASK2_ADVANTAGES_C } from "./bank/task2-advantages-c";
+import { TASK2_ADVANTAGES_D } from "./bank/task2-advantages-d";
 import { TASK2_PROBLEM_B } from "./bank/task2-problem-b";
 import { TASK2_PROBLEM_C } from "./bank/task2-problem-c";
+import { TASK2_PROBLEM_D } from "./bank/task2-problem-d";
 import { TASK2_TWOPART_B } from "./bank/task2-twopart-b";
 import { TASK2_TWOPART_C } from "./bank/task2-twopart-c";
+import { TASK2_TWOPART_D } from "./bank/task2-twopart-d";
 import { TASK1_LINE_B } from "./bank/task1-line-b";
 import { TASK1_LINE_C } from "./bank/task1-line-c";
 import { TASK1_LINE_D } from "./bank/task1-line-d";
@@ -39,8 +42,10 @@ import { TASK1_MIXED_C } from "./bank/task1-mixed-c";
 import { TASK1_MIXED_D } from "./bank/task1-mixed-d";
 import { TASK1_PROCESS_B } from "./bank/task1-process-b";
 import { TASK1_PROCESS_C } from "./bank/task1-process-c";
+import { TASK1_PROCESS_D } from "./bank/task1-process-d";
 import { TASK1_MAP_B } from "./bank/task1-map-b";
 import { TASK1_MAP_C } from "./bank/task1-map-c";
+import { TASK1_MAP_D } from "./bank/task1-map-d";
 import { WRITING_STUDY } from "./study";
 import type { QType, Task1Prompt, Task2Prompt, WritingPrompt, WritingTopic } from "./types";
 
@@ -55,15 +60,15 @@ export const TASK1: Task1Prompt[] = withStudy([
   ...TASK1_PIE, ...TASK1_PIE_B, ...TASK1_PIE_C,
   ...TASK1_TABLE, ...TASK1_TABLE_B, ...TASK1_TABLE_C, ...TASK1_TABLE_D,
   ...TASK1_MIXED, ...TASK1_MIXED_B, ...TASK1_MIXED_C, ...TASK1_MIXED_D,
-  ...TASK1_PROCESS, ...TASK1_PROCESS_B, ...TASK1_PROCESS_C,
-  ...TASK1_MAP, ...TASK1_MAP_B, ...TASK1_MAP_C,
+  ...TASK1_PROCESS, ...TASK1_PROCESS_B, ...TASK1_PROCESS_C, ...TASK1_PROCESS_D,
+  ...TASK1_MAP, ...TASK1_MAP_B, ...TASK1_MAP_C, ...TASK1_MAP_D,
 ]);
 export const TASK2: Task2Prompt[] = withStudy([
   ...TASK2_OPINION_A, ...TASK2_OPINION_B, ...TASK2_OPINION_C, ...TASK2_OPINION_D, ...TASK2_OPINION_E,
   ...TASK2_DISCUSSION, ...TASK2_DISCUSSION_B, ...TASK2_DISCUSSION_C,
-  ...TASK2_ADVANTAGES, ...TASK2_ADVANTAGES_B, ...TASK2_ADVANTAGES_C,
-  ...TASK2_PROBLEM, ...TASK2_PROBLEM_B, ...TASK2_PROBLEM_C,
-  ...TASK2_TWOPART, ...TASK2_TWOPART_B, ...TASK2_TWOPART_C,
+  ...TASK2_ADVANTAGES, ...TASK2_ADVANTAGES_B, ...TASK2_ADVANTAGES_C, ...TASK2_ADVANTAGES_D,
+  ...TASK2_PROBLEM, ...TASK2_PROBLEM_B, ...TASK2_PROBLEM_C, ...TASK2_PROBLEM_D,
+  ...TASK2_TWOPART, ...TASK2_TWOPART_B, ...TASK2_TWOPART_C, ...TASK2_TWOPART_D,
 ]);
 export const ALL_PROMPTS: WritingPrompt[] = [...TASK1, ...TASK2];
 

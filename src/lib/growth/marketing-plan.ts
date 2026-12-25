@@ -111,7 +111,7 @@ export const STAGES: Stage[] = [
     name: "Launch the offer",
     start: "2026-12-18",
     end: "2026-12-31",
-    goal: "15–30 level checks and the first 1–2 students before the 30% offer ends on 31 December.",
+    goal: "15–30 level checks and the first 1–2 students, using the Spring offer (30% off until 31 March 2027).",
     focus: [
       "One short video a day about the free level check and the offer",
       "Remind everyone who took a check or asked about a course",
@@ -422,13 +422,13 @@ export const MARKETING_TASKS: TaskDef[] = [
     minutes: 30,
   },
   {
-    key: "mkt.o.janoffer",
+    key: "mkt.o.nextoffer",
     kind: "once",
-    stage: "s1",
-    due: "2026-12-30",
-    title: "Decide January's offer with Vu",
+    stage: "s2",
+    due: "2027-03-20",
+    title: "Decide the offer after the Spring offer with Vu",
     detail:
-      "The 30% offer ends at 23:59 on 31 December. Agree what replaces it and update Prices and offers.",
+      "The Spring offer (30% off) ends at 23:59 on 31 March 2027. Agree what replaces it and update Prices and offers.",
     href: "/admin/prices",
     minutes: 15,
   },
@@ -492,9 +492,8 @@ export const FLAG_CAPACITY = "mkt.flag.capacity";
 /** Dates that matter, for the calendar. */
 export const KEY_DATES: { date: string; label: string }[] = [
   { date: "2026-12-28", label: "Last 4 days of the 30% offer" },
-  { date: "2026-12-31", label: "30% offer ends 23:59" },
-  { date: "2027-02-15", label: "Mid-February check" },
-  { date: "2027-03-31", label: "Stage 2 ends" },
+    { date: "2027-02-15", label: "Mid-February check" },
+  { date: "2027-03-31", label: "Spring offer (30%) ends 23:59; stage 2 ends" },
   { date: "2027-06-30", label: "Stage 3 ends" },
   { date: "2027-12-31", label: "Stage 4 ends" },
 ];

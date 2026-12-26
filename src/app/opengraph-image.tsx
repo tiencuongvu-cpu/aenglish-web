@@ -1,36 +1,59 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { ImageResponse } from "next/og";
 
-export const alt = "Aenglish – Learn English from the news, every week";
+export const alt = "Aenglish – English courses from A1 to C2, Academic IELTS and Grade 10 Entrance English";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-/** The picture shown when someone shares a link to the website on Facebook, Zalo, etc. */
-export default function OgImage() {
+const INK = "#121117";
+/** The "A" of the logo tile (same drawing as LogoMark in src/components/Logo.tsx). */
+const A_PATH = "M8.6 31 16.4 9.5h5.1L29.3 31h-5.2l-1.7-5H15.5l-1.7 5H8.6Zm8.3-9.1h4.1l-2-6.3-2.1 6.3Z";
+
+/** The site's heading font (Plus Jakarta Sans ExtraBold); the default font if it can't be read. */
+async function fonts() {
+  try {
+    const dir = path.join(process.cwd(), "node_modules/@fontsource/plus-jakarta-sans/files");
+    const data = await Promise.all(["latin", "latin-ext"].map((sub) => readFile(path.join(dir, `plus-jakarta-sans-${sub}-800-normal.woff`))));
+    return data.map((d) => ({ name: "Jakarta", data: d, weight: 800 as const, style: "normal" as const }));
+  } catch {
+    return undefined;
+  }
+}
+
+/**
+ * The picture shown when someone shares a link to the website on Facebook, Zalo, Messenger, etc.
+ * The logo matches the site header (the "A" tile + "English"), and the lines match the current courses.
+ */
+export default async function OgImage() {
+  const font = await fonts();
+  const courses: [string, string][] = [
+    ["Core English A1–C2", "#2643f5"],
+    ["Academic IELTS to Band 8+", "#e83d72"],
+    ["Grade 10 Entrance", "#22b573"],
+  ];
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: "#ffffff", padding: 72, fontFamily: "sans-serif", color: "#121117" }}>
-        <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-          <div style={{ width: 84, height: 84, borderRadius: 24, background: "#121117", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontSize: 56, fontWeight: 800, position: "relative" }}>
-            A<div style={{ position: "absolute", top: 4, right: 4, display: "flex" }}><svg width="26" height="26" viewBox="0 0 24 24"><path d="m12 1.8 3.1 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.6l-6.4 3.6 1.5-7.1L1.7 9.2l7.2-.8L12 1.8Z" fill="#ffc629" /></svg></div>
-          </div>
-          <div style={{ fontSize: 50, fontWeight: 800, display: "flex", letterSpacing: -1 }}>
-            A<div style={{ display: "flex", marginTop: -4 }}><svg width="28" height="28" viewBox="0 0 24 24"><path d="m12 1.8 3.1 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.6l-6.4 3.6 1.5-7.1L1.7 9.2l7.2-.8L12 1.8Z" fill="#ffc629" /></svg></div>&nbsp;English
-          </div>
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: "#fff6d9", padding: 64, fontFamily: font ? "Jakarta" : "sans-serif", color: INK }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
+          <svg width="88" height="88" viewBox="0 0 40 40">
+            <rect x="1" y="1" width="38" height="38" rx="11" fill={INK} />
+            <path d={A_PATH} fill="#ffffff" />
+          </svg>
+          <div style={{ display: "flex", fontSize: 56, fontWeight: 800, letterSpacing: -2 }}>English</div>
+          <div style={{ display: "flex", marginLeft: "auto", fontSize: 30, fontWeight: 800, color: "#646370" }}>aenglish.online</div>
         </div>
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 70, fontWeight: 800, lineHeight: 1.04, letterSpacing: -2 }}>Learn English from the news.</div>
-          <div style={{ fontSize: 70, fontWeight: 800, lineHeight: 1.04, letterSpacing: -2, display: "flex" }}>
-            <span style={{ background: "#ffd659", padding: "0 14px" }}>Aim for the star.</span>
-          </div>
+        <div style={{ display: "flex", flexDirection: "column", background: "#ffffff", border: `4px solid ${INK}`, borderRadius: 32, boxShadow: `14px 14px 0 ${INK}`, padding: "36px 44px" }}>
+          <div style={{ display: "flex", fontSize: 64, fontWeight: 800, lineHeight: 1.08, letterSpacing: -2 }}>Real English, real progress.</div>
+          <div style={{ display: "flex", fontSize: 34, fontWeight: 800, color: "#4a4957", marginTop: 14 }}>Online courses with your own teacher, from Vietnam.</div>
         </div>
-        <div style={{ display: "flex", gap: 12, fontSize: 30, fontWeight: 700 }}>
-          {[["A1", "#f08c00"], ["A2", "#22b573"], ["B1", "#1e9be8"], ["B2", "#5b4bff"], ["C1", "#e83d72"], ["C2", "#7a1fa2"]].map(([l, c]) => (
-            <div key={l} style={{ background: c, color: "#fff", borderRadius: 14, padding: "8px 20px" }}>{l}</div>
+        <div style={{ display: "flex", alignItems: "center", gap: 14, fontSize: 28, fontWeight: 800 }}>
+          {courses.map(([t, c]) => (
+            <div key={t} style={{ display: "flex", background: c, color: "#fff", borderRadius: 14, padding: "10px 20px", whiteSpace: "nowrap" }}>{t}</div>
           ))}
-          <div style={{ marginLeft: "auto", color: "#646370" }}>aenglish.online</div>
         </div>
       </div>
     ),
-    size,
+    { ...size, fonts: font },
   );
 }

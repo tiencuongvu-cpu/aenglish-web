@@ -28,9 +28,10 @@ export const viewport = { themeColor: "#ffffff" };
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://aenglish.online"),
   openGraph: { siteName: "Aenglish", type: "website", locale: "en_GB" },
-  title: { default: "Aenglish – Learn English from the news, every week", template: "%s · Aenglish" },
+  twitter: { card: "summary_large_image" },
+  title: { default: "Aenglish – English courses A1–C2, Academic IELTS and Grade 10 Entrance", template: "%s · Aenglish" },
   description:
-    "CEFR-aligned English classes from A1 to C2 built around real stories and IELTS themes. Two News Lessons a week with Academic IELTS practice, teacher feedback on your speaking and writing, and a dashboard that shows your progress.",
+    "Aenglish is an online English school from Vietnam: Core English courses from A1 to C2, Academic IELTS courses up to Band 8+ and Grade 10 Entrance English, with your own teacher. Free level check, free IELTS practice with detailed marking, and a dashboard that shows your progress.",
 };
 
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

@@ -18,7 +18,6 @@ export async function generateStaticParams() {
 const KIND: Record<Post["kind"], string> = { news: "News Lesson", blog: "Study tip", shoutout: "Hall of Fame" };
 const LEVEL_BG: Record<string, string> = { A1: "#f08c00", A2: "#22b573", B1: "#1e9be8", B2: "#5b4bff", C1: "#e83d72", C2: "#7a1fa2" };
 const INK = "#121117";
-const STAR = "m12 1.8 3.1 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.6l-6.4 3.6 1.5-7.1L1.7 9.2l7.2-.8L12 1.8Z";
 
 /** The site's heading font (Plus Jakarta Sans ExtraBold) from the @fontsource package; the default font if it can't be read. */
 async function fonts() {
@@ -37,7 +36,7 @@ const clip = (s: string, n: number) => (s.length > n ? `${s.slice(0, n - 1).repl
 export default async function LessonOgImage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const post = (await publishedPosts()).find((p) => p.slug === slug);
-  const title = clip(post?.title ?? "Learn English from the news, every week", 100);
+  const title = clip(post?.title ?? "Free English lessons from Aenglish", 100);
   const kind = post ? KIND[post.kind] : "Free English lessons";
   const levels = post?.kind === "shoutout" ? [] : levelsCovered(post?.level);
   const note = post?.kind === "shoutout";
@@ -52,11 +51,8 @@ export default async function LessonOgImage({ params }: { params: Promise<{ slug
           <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
             <div style={{ width: 68, height: 68, borderRadius: 20, background: INK, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontSize: 46, fontWeight: 800, position: "relative" }}>
               A
-              <div style={{ position: "absolute", top: 3, right: 3, display: "flex" }}>
-                <svg width="22" height="22" viewBox="0 0 24 24"><path d={STAR} fill="#ffc629" /></svg>
-              </div>
             </div>
-            <div style={{ fontSize: 40, fontWeight: 800, letterSpacing: -1, display: "flex" }}>Aenglish</div>
+            <div style={{ fontSize: 40, fontWeight: 800, letterSpacing: -1, display: "flex" }}>English</div>
           </div>
           <div style={{ display: "flex", background: note ? "#ffc629" : "#2643f5", color: note ? INK : "#fff", borderRadius: 999, padding: "10px 26px", fontSize: 28, fontWeight: 700, border: `3px solid ${INK}` }}>{kind}</div>
         </div>

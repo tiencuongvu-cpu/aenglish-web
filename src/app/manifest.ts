@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Aenglish",
     short_name: "Aenglish",
-    description: "News Lessons: learn English through today's news, two new lessons a week. CEFR A1–C2.",
+    description: "Aenglish: English courses from A1 to C2, Academic IELTS and Grade 10 Entrance English, with free IELTS practice.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

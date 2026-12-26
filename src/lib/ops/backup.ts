@@ -151,8 +151,16 @@ export async function listBackups() {
   } catch {
     return { dir, files: [] as { name: string; size: number; mtime: Date }[] };
   }
-  const files = await Promise.all(names.map(async (name) => ({ name, ...(await stat(path.join(dir, name))) })));
-  return { dir, files: files.map((f) => ({ name: f.name, size: f.size, mtime: f.mtime })).sort((a, b) => b.name.localeCompare(a.name)) };
+  // Read the fields one by one: on Node 22 a Stats object's dates are getters, so spreading it
+  // ({ ...stat }) leaves mtime undefined. That broke every daily backup from 21 Dec 2026 (the first day
+  // with more than 7 files, when prune() first looked at mtime).
+  const files = await Promise.all(
+    names.map(async (name) => {
+      const s = await stat(path.join(dir, name));
+      return { name, size: s.size, mtime: new Date(s.mtimeMs) };
+    }),
+  );
+  return { dir, files: files.sort((a, b) => b.name.localeCompare(a.name)) };
 }
 
 async function prune() {
@@ -275,6 +283,23 @@ export async function restoreCheck(fileName?: string): Promise<RestoreCheck> {
   return result;
 }
 
+/**
+ * True when today's backup is done: its file exists and its run was logged as done. A file whose run
+ * failed after it was written (as happened 21 to 25 Dec 2026) no longer counts, so the next hourly
+ * check makes a new one. After 3 failed runs in one day it stops trying until the next day.
+ */
+async function todaysBackupDone(day: string) {
+  const { files } = await listBackups();
+  const today = new Set(files.filter((f) => f.name.startsWith(`${BACKUP_PREFIX}${day}-`)).map((f) => f.name));
+  const since = new Date(`${day}T00:00:00+07:00`).toISOString();
+  const { data, error } = await createAdminClient().from("backup_runs").select("status, file_name").gte("started_at", since);
+  // If the log can't be read, go by the file alone rather than retry every hour.
+  if (error) return today.size > 0;
+  const runs = (data ?? []) as { status: string; file_name: string | null }[];
+  if (runs.some((r) => r.status === "done" && r.file_name && today.has(r.file_name))) return true;
+  return runs.filter((r) => r.status === "failed").length >= 3;
+}
+
 let started = false;
 /** Called once when the server starts: checks every hour whether today's backup exists. */
 export function startBackupSchedule() {
@@ -289,8 +314,7 @@ export function startBackupSchedule() {
         const n = await cleanupOldRecordings().catch(() => 0);
         if (n) console.log(`[recordings] deleted ${n} Speaking recordings older than six months`);
       }
-      const { files } = await listBackups();
-      if (files.some((f) => f.name.startsWith(`${BACKUP_PREFIX}${day}-`))) return;
+      if (await todaysBackupDone(day)) return;
       const r = await runBackup("daily");
       // Sunday: also prove the new file restores.
       if (r.ok && r.file && weekday === 0) await restoreCheck(r.file);

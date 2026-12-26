@@ -92,11 +92,11 @@ export const DEFAULT_SETTINGS: Settings = {
   },
   home: {
     announcement: "",
-    chip: "CEFR A1 to C2 · Two new News Lessons every week",
-    headline: "Learn English from the news. Grow every week.",
-    highlight: "news",
+    chip: "Core English A1–C2 · Academic IELTS · Grade 10 Entrance",
+    headline: "Real English, real progress. All the way to IELTS.",
+    highlight: "progress",
     subline:
-      "Two new News Lessons every week, from A1 to C2, on real stories and IELTS topics. Read, listen, learn the words, try Academic IELTS questions, then speak and write about it. Your teacher marks your work, and your dashboard shows exactly how you are improving.",
+      "Online courses with your own teacher: Core English from A1 to C2, Academic IELTS up to Band 8+ and Grade 10 Entrance English. Free for everyone: a level check, IELTS practice with detailed marking and two new News Lessons every week. Your dashboard shows exactly how you are improving.",
     ticker: ["Free level check, with your result straight away", "New: Grade 10 Entrance English, with 6 full mock exams", "New: six Academic IELTS books, free for members", "New: free IELTS practice with lessons, practice and full mock tests", "Feed the pig in Pig Talk and get into the Hall of Fame"],
   },
   faq: clone(FAQ) as unknown as Faq,

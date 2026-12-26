@@ -17,7 +17,7 @@ import { courseOfLevel } from "@/lib/course/catalogue";
  * No sign-in: the long random token is the key. Read with the service role, only for that one student.
  */
 export const dynamic = "force-dynamic";
-export const metadata = { title: "Progress report", robots: { index: false, follow: false } };
+export const metadata = { title: "Progress report", description: "A private progress report from Aenglish: lessons, homework, test scores and teacher notes for one student.", robots: { index: false, follow: false } };
 
 function MonthCard({ f, highlight }: { f: MonthFacts; highlight?: boolean }) {
   const t = f.tasks;

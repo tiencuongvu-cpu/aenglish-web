@@ -1,0 +1,96 @@
+#WIC X
+P Defenders of the old curriculum speak of it as timeless, but its history is one of continual, if ______, revision: titles were dropped without announcement and added without debate, so that each generation could believe it was reading what its grandparents had read.
++ surreptitious
+- drastic || Drastic = mạnh tay. Từng cuốn sách một, không ai nhận ra, thì không phải mạnh tay.
+- perfunctory || Perfunctory = làm chiếu lệ. Đoạn nói về việc giấu, không nói làm qua loa.
+- judicious || Judicious = khôn ngoan. Bẫy khen: không có manh mối về chọn sách hay hay dở.
+K "Continual, if ___": chữ if ở đây nghĩa là "dù là". Từ cần điền phải giải thích vì sao sửa liên tục mà ai cũng tưởng không sửa. Khoanh "without announcement", "without debate".
+E Sửa mà không báo, không bàn, nên không ai hay. Surreptitious = lén lút, kín đáo.
+#WIC X
+P The critic's reputation for severity is not wholly ______. She did once dismiss a trilogy in a single sentence. But of the four hundred reviews she published, fewer than thirty are unfavorable, and most of those end with advice.
++ unearned
+- enviable || Enviable = đáng ghen tị. Không bàn chuyện ai thèm muốn.
+- deserved || "Not wholly deserved" nghe hợp với cả đoạn, nhưng câu ngay sau ("She did once...") là bằng chứng CHO tiếng nghiêm khắc, không phải chống lại.
+- damaging || Damaging = gây hại. Không có manh mối.
+K Đoạn có hai bước: câu 2 (did once) và câu 3 (But). Câu 1 phải nối với câu 2, vì câu 3 mới là chỗ đảo chiều. Câu 2 cho thấy tiếng đó có căn cứ. "Not wholly ___" = có căn cứ, vậy từ trong chỗ trống phải là "không có căn cứ".
+E Not wholly unearned = không phải hoàn toàn oan. Sau đó "But" mới giảm nhẹ. Bẫy là chọn deserved theo ý chung cả đoạn.
+#WIC X
+P That the poem's two halves were written a decade apart is evident to anyone who knows its history and to almost no one who does not; so ______ did the poet join them that scholars long cited the poem as a model of unity.
++ deftly
+- belatedly || Belatedly = muộn màng. Đúng là ghép muộn, nhưng không giải thích vì sao ai cũng tưởng một khối.
+- visibly || Visibly = lộ rõ. Ngược: hầu như không ai thấy chỗ nối.
+- reluctantly || Reluctantly = miễn cưỡng. Không có manh mối.
+K Cấu trúc "so ___ did X that Y": Y là kết quả. Y = giới học giả lấy bài thơ làm mẫu mực về sự thống nhất. Cách ghép nào cho ra kết quả đó?
+E Ghép khéo tới mức không ai thấy. Deftly = khéo léo. Belatedly khớp "a decade apart" nên là bẫy.
+#WIC X
+P Economists who study informal markets warn against mistaking the absence of written rules for the absence of rules. In the fish market at dawn, a buyer who touches a crate has bought it, and everyone knows this; the custom is no less ______ for never having been set down.
++ binding
+- ancient || Ancient = cổ xưa. Có viết ra hay không chẳng liên quan tới tuổi.
+- arbitrary || Arbitrary = tùy tiện. Câu đang bảo vệ rằng nó là luật thật.
+- puzzling || Puzzling = khó hiểu. "Everyone knows this" nói ngược lại.
+K "No less A for never having been B": dù không B thì vẫn A y như thường. Người ta tưởng luật không viết ra thì thiếu mất tính chất gì? Tính bắt buộc.
+E Chạm vào là đã mua: có hiệu lực ràng buộc. Binding = ràng buộc.
+#WIC X
+P The biologist's early papers on animal play were ignored rather than refuted. This was perhaps the ______ fate, since a refutation would at least have obliged her opponents to read them.
++ crueler
+- likelier || Likelier = dễ xảy ra hơn. Mệnh đề since không bàn khả năng.
+- kinder || Kinder = nhẹ nhàng hơn. Bẫy: tưởng bị lờ đi dễ chịu hơn bị bác, nhưng since nói điều ngược lại.
+- briefer || Briefer = ngắn hơn. Không bàn thời gian.
+K So sánh hai số phận: bị lờ đi và bị bác bỏ. "Would at least have obliged..." cho thấy bị bác còn có chút lợi. Vậy bị lờ đi tệ hơn hay tốt hơn?
+E Bị bác bỏ ít ra còn được đọc. Bị lờ đi là số phận tàn nhẫn hơn: crueler.
+#WIC X
+P The minister never lied to the assembly, and he was proud of the fact. His answers were instead marvels of ______: asked whether the bridge was safe, he replied that it had been inspected, and asked what the inspection had found, he praised the diligence of the inspectors.
++ evasion
+- candor || Candor = thẳng thắn. Không nói dối không có nghĩa là nói thẳng.
+- brevity || Brevity = ngắn gọn. Vấn đề là lạc hướng câu hỏi, không phải độ dài.
+- deceit || Deceit = dối trá. "Never lied... instead" loại từ này: mỗi câu đều đúng sự thật.
+K "Instead" đứng sau "never lied", nên không phải nói dối, nhưng ví dụ cho thấy cũng không phải thẳng thắn. Tìm khoảng giữa: hỏi A trả lời B.
+E Hỏi an toàn không, trả lời đã kiểm tra. Evasion = sự lảng tránh.
+#WIC X
+P It is tempting to call the settlement's demise sudden, since the final layer of ash is so thin and so complete. But the fire found few houses occupied. Granaries had stood empty for a generation, and wells had silted up. The flames merely ______ what neglect had begun.
++ consummated
+- averted || Averted = ngăn chặn. Lửa không ngăn sự suy tàn.
+- exposed || Exposed = phơi bày. "What neglect had begun" cần động từ chỉ việc kết thúc quá trình đã khởi đầu.
+- hastened || Hastened = đẩy nhanh. Bẫy mạnh nhất, nhưng lớp tro là "final layer": lửa đặt dấu chấm hết, và "begun" gọi từ cặp đôi "hoàn tất".
+K Có begun thì tìm từ chỉ finished. Kiểm tra từng từ với "the final layer": sau lửa không còn gì nữa, nên không chỉ là "nhanh hơn".
+E Bỏ bê bắt đầu, lửa kết thúc. Consummated = hoàn tất.
+#WIC X
+P Admirers of the explorer cite his maps as proof of his rigor. The maps are indeed exquisite. Yet where his route crossed territory he had not seen, he drew mountains with the same assurance as elsewhere, and it is this ______ of the known and the supposed, rather than any single error, that makes his work so hard to use.
++ conflation
+- contrast || Contrast = tương phản. Nếu có tương phản thì người đọc đã phân biệt được.
+- mastery || Mastery = sự tinh thông. "Makes his work so hard to use" là lời chê.
+- omission || Omission = sự bỏ sót. Ông vẽ thêm chứ không bỏ bớt.
+K "With the same assurance as elsewhere": vẽ chỗ biết và chỗ đoán y như nhau. Danh từ nào diễn tả việc trộn hai thứ thành một?
+E Biết và đoán bị trộn lẫn, người dùng không phân biệt được. Conflation = sự gộp lẫn.
+#WIC X
+P The translator is scrupulous to a fault. Where the original is obscure she leaves it obscure, and where it stumbles she stumbles after it. One longs, by the third chapter, for a little ______.
++ license
+- fidelity || Fidelity = sự trung thành. Bà đã quá trung thành rồi.
+- obscurity || Obscurity = sự khó hiểu. Bản dịch có thừa.
+- diligence || Diligence = chăm chỉ. "Scrupulous" cho thấy bà không thiếu.
+K "To a fault" = tới mức thành tật. "Longs for" = thèm cái đang THIẾU. Bà thừa sự trung thành, vậy thiếu gì? Chú ý nghĩa thứ hai của license.
+E Người đọc thèm một chút tự do sáng tạo. License = sự phóng khoáng (như poetic license), không phải giấy phép.
+#WIC X
+P Though the committee described its proposal as a compromise, the opposition found little in it to ______. Every provision they had objected to remained, and the only concession, a delay of six weeks, had been requested by no one.
++ countenance
+- denounce || Denounce = lên án. Họ có rất nhiều để lên án, nên "little to denounce" sai chiều.
+- comprehend || Comprehend = hiểu. Vấn đề là không chấp nhận được, không phải khó hiểu.
+- revise || Revise = sửa. Còn quá nhiều chỗ họ muốn sửa, "little" sẽ sai.
+K Hai lớp phủ định: "found little to ___". Mọi điều họ phản đối vẫn còn, nên ít điều để... chấp nhận. Từ cần điền mang nghĩa dương. Countenance ở đây là động từ.
+E Countenance (động từ) = chấp thuận, chịu được.
+#WIC X
+P The following text is from a novel. Mrs. Vane received the news of her rival's success with perfect composure. She praised the book twice, once more than was necessary, and it was this second compliment that ______ her.
++ betrayed
+- comforted || Comforted = an ủi. "Once more than was necessary" gợi điều lộ ra, không gợi niềm vui.
+- exhausted || Exhausted = làm kiệt sức. Quá mạnh, không có manh mối.
+- honored || Honored = vinh danh. Lời khen dành cho đối thủ, không cho bà.
+K Vì sao tác giả nói "thừa một lần"? Khen thừa là dấu hiệu đang cố che điều gì. Dấu hiệu làm lộ một người thì dùng động từ nào?
+E Lời khen thừa làm lộ sự ghen tị. Betrayed = làm lộ (không phải phản bội).
+#WIC X
+P Historians of science once told the story of the discovery as a triumph of method. The notebooks tell a less ______ story. The crucial plate was left on a windowsill by mistake, the first reading of it was wrong, and the second was made to settle a bet.
++ edifying
+- entertaining || Entertaining = thú vị. Chuyện quên phim và cá cược thật ra còn vui hơn, nên "less entertaining" sai.
+- complicated || Complicated = phức tạp. Câu chuyện thật rối hơn, không đơn giản hơn.
+- credible || Credible = đáng tin. Sổ tay là nguồn gốc nên đáng tin hơn.
+K "Less ___" so với "triumph of method" (chiến thắng của phương pháp, bài học đẹp). Thử từng từ với "less": ba bẫy đều cho kết quả ngược với chi tiết.
+E Chuyện thật toàn sơ suất và cá cược, không làm gương được. Edifying = có tính giáo huấn, nâng cao tinh thần.

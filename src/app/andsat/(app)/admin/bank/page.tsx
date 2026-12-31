@@ -11,11 +11,12 @@ export default async function Bank() {
   for (const r of (data ?? []) as unknown as { err: Record<string, Mistake> | null }[]) for (const q of Object.keys(r.err ?? {})) miss.set(q, (miss.get(q) ?? 0) + 1);
   const top = [...miss].filter(([q]) => Eng.get(q)).sort((a, b) => b[1] - a[1]).slice(0, 20);
   const rw: Record<string, Record<string, number>> = {};
-  for (const q of Eng.RW) { const o = (rw[q.skill] ??= {}); o[q.d] = (o[q.d] ?? 0) + 1; }
+  const RW = Eng.RW.filter((q) => q.sec === "R");
+  for (const q of RW) { const o = (rw[q.skill] ??= {}); o[q.d] = (o[q.d] ?? 0) + 1; }
   const L = ["E", "M", "H", "X"];
   return (
     <>
-      <div><h1 className="h1">Ngân hàng câu hỏi</h1><p className="mt-2">{Eng.RW.length.toLocaleString("vi-VN")} câu Reading and Writing viết sẵn và {Eng.mocks().length} mock test. Câu Toán sinh từ mẫu nên mỗi lần luyện ra số khác nhau.</p></div>
+      <div><h1 className="h1">Ngân hàng câu hỏi</h1><p className="mt-2">{RW.length.toLocaleString("vi-VN")} câu Reading and Writing viết sẵn và {Eng.mocks().length} mock test. Câu Toán sinh từ mẫu nên mỗi lần luyện ra số khác nhau.</p></div>
       <section>
         <h2 className="h2 text-2xl">Reading and Writing theo kỹ năng</h2>
         <div className="card mt-4 overflow-x-auto"><table className="w-full text-left text-sm"><thead><tr className="text-mute"><th className="py-2 pr-4 font-semibold">Kỹ năng</th>{["Dễ", "Vừa", "Khó", "Cực khó", "Tổng"].map((x) => <th key={x} className="px-3 py-2 text-right font-semibold">{x}</th>)}</tr></thead>

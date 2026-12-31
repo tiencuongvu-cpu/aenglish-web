@@ -19,10 +19,11 @@ async function push() {
     const r = await call('', { method: 'PUT', body: JSON.stringify({ data: E.D }) });
     if (r.status === 401) { Sync.on = false; Sync.state = 'out'; } else if (!r.ok) throw new Error(r.status);
     else { const v = await r.json(); Sync.state = 'ok'; if (v.data && !examOpen() && !again) E.raw = E.merge(v.data, E.D); }
-  } catch (e) { Sync.state = 'err'; if (!timer) timer = setTimeout(push, 60000); }
+  } catch (e) { Sync.state = 'err'; later(60000); }
   busy = false; if (again) { again = false; later(2000); } paint();
 }
-const later = ms => { if (!Sync.on) return; if (timer) clearTimeout(timer); timer = setTimeout(push, ms); };
+/* the earliest wish wins: saving happens every few seconds during a set, so a later wish must not push the sending back */
+let dueAt = 0; const later = ms => { if (!Sync.on) return; const t = Date.now() + ms; if (timer && dueAt <= t) return; clearTimeout(timer); dueAt = t; timer = setTimeout(push, ms); };
 const paint = () => { const b = document.getElementById('acc'); if (b) b.outerHTML = Sync.button(); };
 
 Sync.button = () => {
@@ -44,7 +45,7 @@ Sync.init = async () => {
   let all = v.data ? E.merge(mine, v.data) : mine; const move = had && !v.data && v.user.role === 'student'; if (move) { all = E.merge(all, guest); }
   if (!all.name) all.name = v.user.name; E.raw = all; if (move) { if (E.ok) E.drop('andsat.v1'); later(100); } if (outbox().length) later(500); else if (!move && JSON.stringify(all) !== JSON.stringify(v.data) && Object.keys(all.days).length) later(3000); /* work this device saved but never sent */ Sync.state = 'ok'; hook();
 };
-function hook() { if (ready) return; ready = true; E.onsave = () => later(6000); document.addEventListener('visibilitychange', () => { if (document.hidden && timer) push(); }); addEventListener('online', () => later(500)); }
+function hook() { if (ready) return; ready = true; E.onsave = () => later(10000); document.addEventListener('visibilitychange', () => { if (document.hidden && timer) push(); }); addEventListener('online', () => later(500)); }
 /* one marked result, for the student, their teacher or the admin */
 Sync.get = async id => { const r = await call('/result?id=' + encodeURIComponent(id)); if (!r.ok) throw new Error(r.status); return r.json(); };
 root.Sync = Sync;

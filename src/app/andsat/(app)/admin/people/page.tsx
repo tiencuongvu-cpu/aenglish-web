@@ -13,15 +13,14 @@ export const metadata = { title: "Con người" };
 const th = "py-2 pr-4 font-semibold", td = "py-2.5 pr-4 align-top";
 const fold = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/gi, "d").toLowerCase();
 
-export default async function People({ searchParams }: { searchParams: Promise<{ q?: string; tim?: string }> }) {
+export default async function People({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   const { supabase } = await requireAdsat("admin");
-  const { q = "", tim } = await searchParams;
+  const { q = "" } = await searchParams;
   const [dir, classes, { map }, { data: can }] = await Promise.all([loadDirectory(supabase, classDsat), dsatClasses(supabase), progressOf(supabase), supabase.from("profiles").select("id, can_create_classes").eq("role", "teacher")]);
   const mine = new Set(classes.map((c) => c.id)), may = new Map((can ?? []).map((x) => [x.id as string, x.can_create_classes !== false]));
   const wait = [...dir.students, ...dir.teachers].filter((p) => p.status === "pending").sort((a, b) => b.joined.localeCompare(a.joined));
-  const inDsat = (p: { id: string; classes: { id: string }[] }) => map.has(p.id) || p.classes.some((c) => mine.has(c.id));
-  const all = tim === "tat-ca", key = fold(q.trim());
-  const students = dir.students.filter((s) => s.status === "active" && (all || inDsat(s)) && (!key || fold([s.name, s.username, s.email, s.parentName, s.parentEmail, s.parentPhone, ...s.classes.map((c) => c.name)].join(" ")).includes(key)));
+  const key = fold(q.trim());
+  const students = dir.students.filter((s) => s.status === "active" && (!key || fold([s.name, s.username, s.email, s.parentName, s.parentEmail, s.parentPhone, ...s.classes.map((c) => c.name)].join(" ")).includes(key)));
   const teachers = dir.teachers.filter((t) => t.status === "active");
   return (
     <>
@@ -46,12 +45,11 @@ export default async function People({ searchParams }: { searchParams: Promise<{
         <h2 className="h2 text-2xl">Học sinh và phụ huynh</h2>
         <Form action="/andsat/admin/people" className="mt-4 flex flex-wrap items-end gap-3">
           <label className="min-w-56 flex-1"><span className="label">Tìm theo tên, số điện thoại, email, lớp</span><input name="q" className="input" defaultValue={q} /></label>
-          <label className="flex min-h-11 items-center gap-2 text-sm font-semibold"><input type="checkbox" name="tim" value="tat-ca" defaultChecked={all} className="h-5 w-5" />Cả học sinh Aenglish</label>
           <button className="btn">Tìm</button>
         </Form>
         {students.length ? (
           <div className="card mt-4 overflow-x-auto"><table className="w-full text-left text-sm"><thead><tr className="text-mute"><th className={th}>Học sinh</th><th className={th}>Lớp</th><th className={th}>Phụ huynh</th><th className={th}>Đi học</th><th className={th}>Học phí</th><th className={th}>Học lần cuối</th></tr></thead>
-            <tbody className="divide-y divide-line">{students.slice(0, 200).map((s) => <tr key={s.id}><td className={td}><Link href={`/andsat/teacher/students/${s.id}`} className="font-bold whitespace-nowrap underline">{s.name}</Link><span className="block text-mute">{s.username ?? s.email}</span></td><td className={td}>{s.classes.filter((c) => all || mine.has(c.id)).map((c) => c.name).join(", ") || "Tự học"}</td><td className={td}>{s.parentName || s.parentPhone || s.parentEmail ? <>{s.parentName}<span className="block whitespace-nowrap text-mute">{showPhone(s.parentPhone) || s.parentEmail}</span></> : "Chưa có"}</td><td className={`${td} whitespace-nowrap`}>{s.attendance.marked ? `${s.attendance.present + s.attendance.late}/${s.attendance.marked}` : "Chưa có"}</td><td className={`${td} whitespace-nowrap`}>{s.fees.owed ? <span className={s.fees.overdue ? "font-bold text-rose-500" : ""}>Còn {vndVi(s.fees.owed)}</span> : s.fees.paid ? "Đủ" : "Chưa có"}</td><td className={`${td} whitespace-nowrap`}>{lastVi(week(map.get(s.id)?.stats).last)}</td></tr>)}</tbody></table>
+            <tbody className="divide-y divide-line">{students.slice(0, 200).map((s) => <tr key={s.id}><td className={td}><Link href={`/andsat/teacher/students/${s.id}`} className="font-bold whitespace-nowrap underline">{s.name}</Link><span className="block text-mute">{s.username ?? s.email}</span></td><td className={td}>{s.classes.map((c) => c.name).join(", ") || "Tự học"}</td><td className={td}>{s.parentName || s.parentPhone || s.parentEmail ? <>{s.parentName}<span className="block whitespace-nowrap text-mute">{showPhone(s.parentPhone) || s.parentEmail}</span></> : "Chưa có"}</td><td className={`${td} whitespace-nowrap`}>{s.attendance.marked ? `${s.attendance.present + s.attendance.late}/${s.attendance.marked}` : "Chưa có"}</td><td className={`${td} whitespace-nowrap`}>{s.fees.owed ? <span className={s.fees.overdue ? "font-bold text-rose-500" : ""}>Còn {vndVi(s.fees.owed)}</span> : s.fees.paid ? "Đủ" : "Chưa có"}</td><td className={`${td} whitespace-nowrap`}>{lastVi(week(map.get(s.id)?.stats).last)}</td></tr>)}</tbody></table>
             {students.length > 200 && <p className="pt-3 text-sm text-mute">Đang hiện 200 trong {students.length} em. Gõ tên để tìm.</p>}</div>
         ) : <p className="mt-3">{q ? "Không tìm thấy ai." : "Chưa có học sinh ADSAT nào."}</p>}
       </section>

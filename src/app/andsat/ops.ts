@@ -43,7 +43,8 @@ const VI: [RegExp, string][] = [
   [/đồng|amount|percentage/i, "Hãy kiểm tra lại số tiền hoặc phần trăm."],
   [/already closed/i, "Khoản này đã đóng xong hoặc đã miễn."],
   [/Google Meet, Zoom/i, "Hãy dán link Google Meet, Zoom, Microsoft Teams hoặc Jitsi, bắt đầu bằng https://"],
-  [/already has an Aenglish account/i, "Email này đã có tài khoản. Tìm người đó trong danh sách rồi đổi vai trò."],
+  [/already has an Aenglish account/i, "Email này đã có tài khoản. Tài khoản ADSAT và Aenglish tách riêng, nên hãy dùng một email khác."],
+  [/username .* is already taken/i, "Tên đăng nhập này đã có người dùng. Hãy chọn tên khác."],
   [/already the first lead/i, "Người này đang là giáo viên chính của lớp."],
   [/real email/i, "Email chưa đúng."],
 ];

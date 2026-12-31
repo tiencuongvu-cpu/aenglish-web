@@ -5,6 +5,7 @@
  * own client has shown that they manage this class (RLS hides other teachers' classes; the admin sees all).
  */
 import { createAdminClient, createClient } from "@/lib/supabase/server";
+import { belongs, classSchool, type School } from "@/lib/school";
 import { canManage, classRole } from "@/lib/class-access";
 
 type Supa = Awaited<ReturnType<typeof createClient>>;
@@ -24,14 +25,16 @@ export async function studentCandidates(supabase: Supa, classId: string): Promis
   if (!canManage(await classRole(supabase, classId))) return { list: [], more: false };
 
   const admin = createAdminClient();
-  const [{ data: rows }, { data: inClass }] = await Promise.all([
-    admin.from("profiles").select("id, full_name, username, created_at").eq("role", "student").eq("status", "active").order("created_at", { ascending: false }).limit(PICKER_LIMIT + 1),
+  const [{ data: rows }, { data: inClass }, { data: cls }] = await Promise.all([
+    admin.from("profiles").select("*").eq("role", "student").eq("status", "active").order("created_at", { ascending: false }).limit(PICKER_LIMIT + 1),
     admin.from("class_members").select("student_id").eq("class_id", classId),
+    admin.from("classes").select("*").eq("id", classId).maybeSingle(),
   ]);
+  const school = classSchool((cls ?? {}) as { course?: string | null; course_request?: string | null });
   const members = new Set((inClass ?? []).map((m) => m.student_id as string));
-  const all = (rows ?? []) as { id: string; full_name: string | null; username: string | null }[];
+  const all = (rows ?? []) as { id: string; full_name: string | null; username: string | null; role: string; school?: School }[];
   const more = all.length > PICKER_LIMIT;
-  const people = all.slice(0, PICKER_LIMIT).filter((p) => !members.has(p.id));
+  const people = all.slice(0, PICKER_LIMIT).filter((p) => !members.has(p.id) && belongs(p, school));
 
   // Their current classes, in small batches so the request address stays short.
   const classesOf = new Map<string, string[]>();

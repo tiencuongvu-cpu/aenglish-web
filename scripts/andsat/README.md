@@ -9,3 +9,10 @@ Site: `public/andsat` (static). Open `/andsat`.
 - Checks: `lint.js`, `check-math.js`, `check-engine.js`; with the site running on port 3000, `check-pages.js` and `check-exam-flow.js` (need Playwright).
 - Saved progress uses question ids (`r.<file>.<n>`): add new questions at the end of a file or in a new file, never in the middle.
 - All questions are original. No College Board questions, no leaked tests.
+
+## Math
+
+- `public/andsat/js/mathgen.js`: 281 templates over the 19 math skills. A question is template id + seed (`m.<tpl>.<seed>`, `.s` = typed answer), and the answer is computed, never typed in.
+- New template: `t(id, skill, 'E|M|H|X', k => ({ q, fig, a, w: [[wrong, why], ...], s: [steps], tip, d: desmos, think, spr, ok }))`. Every wrong choice says why it is wrong; `ok` checks the answer a second way; `k.need(...)` retries with other numbers. `MORE` adds a quick method, Desmos method or way of thinking to older templates.
+- Never rename or reuse a template id: saved mistakes and set codes point to it. Adding templates changes which math questions the mock tests and `SET-` codes pick, because they draw from the whole pool.
+- `node scripts/andsat/check-math.js` makes 600 questions per template; `check-math.js 0/4` ... `3/4` run a quarter each, side by side.

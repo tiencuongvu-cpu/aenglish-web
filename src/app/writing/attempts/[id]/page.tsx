@@ -21,7 +21,7 @@ import ActionForm from "@/components/ActionForm";
 
 export const metadata = { title: "Your IELTS Writing feedback", robots: { index: false } };
 
-export default async function AttemptPage({ params }: { params: Promise<{ id: string }> }) {
+export default async function AttemptPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ same?: string }> }) {
   const gate = await membersGate("Writing");
   if (gate) return gate;
   await loadCustomIelts();
@@ -56,6 +56,10 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
           <nav className="text-sm font-semibold text-mute" aria-label="Breadcrumb">
             <Link href="/writing" className="hover:text-ink">IELTS Writing</Link> › <Link href={`/writing/${p.id}`} className="hover:text-ink">{p.title}</Link> › Feedback
           </nav>
+
+          {(await searchParams).same === "1" && mine && (
+            <p className="rounded-2xl bg-butter-100 p-4 text-sm font-semibold" role="status">You have already sent exactly this answer, so here is its marking. Change your answer to get a new one.</p>
+          )}
 
           {/* Score */}
           <section className="card-pop grid gap-6 p-6 sm:p-8 lg:grid-cols-[auto_1fr] lg:items-center">

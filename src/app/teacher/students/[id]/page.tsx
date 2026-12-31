@@ -38,13 +38,10 @@ const NOTE_STYLE: Record<string, [string, string]> = { praise: ["🎉 Praise", "
 export default async function StudentProgressForTeacher({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const { supabase, profile, user } = await requireRole("teacher");
-  await loadCustomIelts();
-  const { data: st } = await supabase.from("profiles").select("id, full_name, username, role, parent_email").eq("id", id).maybeSingle();
-  const { data: pf } = await supabase.from("profiles").select("birth_date, parent_name, parent_email, parent_phone").eq("id", id).maybeSingle();
-  const parentFields = (pf as ParentFields | null) ?? null;
-  if (!st || st.role !== "student") notFound();
+  // Everything needs only the student's id, so it is all read at once; the database itself decides what this teacher may see.
+  const studentLoad = Promise.all([supabase.from("profiles").select("id, full_name, username, role, parent_email").eq("id", id).maybeSingle(), supabase.from("profiles").select("birth_date, parent_name, parent_email, parent_phone").eq("id", id).maybeSingle(), loadCustomIelts()]);
 
-  const [{ data: classes }, { data: sum }, { data: notes }, { data: w }, { data: s }, statsMap, { data: lessonRows }, placements] = await Promise.all([
+  const recordLoad = Promise.all([
     supabase.from("class_members").select("classes(id, name, level, course)").eq("student_id", id),
     supabase.from("progress_summaries").select("summary, engine, updated_at").eq("student_id", id).maybeSingle(),
     supabase.from("student_notes").select("id, kind, body, author_id, author_name, created_at").eq("student_id", id).order("created_at", { ascending: false }),
@@ -54,15 +51,19 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
     supabase.from("lesson_results").select("slug, title, level, score, total, done_parts, all_parts, updated_at").eq("student_id", id).order("updated_at", { ascending: false }).limit(200),
     placementsOf(supabase, id, 10),
   ]);
-  const stats = statsMap.get(id) ?? EMPTY_STATS;
   // Monthly report for parents: this month and the two before (Vietnam time).
   const reportMonths = [0, -1, -2].map((o) => vnMonth(o)).map((v) => ({ value: v, label: monthName(v) }));
-  const [{ data: reportRows }, { data: linkRow }, points, { data: awardRows }] = await Promise.all([
+  const reportLoad = Promise.all([
     supabase.from("parent_reports").select("period, body, sent_at, sent_to").eq("student_id", id).in("period", reportMonths.map((m) => m.value)),
     supabase.from("parent_links").select("token").eq("student_id", id).maybeSingle(),
     loadPoints(supabase, id),
     supabase.from("points_ledger").select("id, points, kind, reason, created_at").eq("student_id", id).order("created_at", { ascending: false }).limit(10),
   ]);
+  const [{ data: st }, { data: pf }] = await studentLoad;
+  if (!st || st.role !== "student") notFound();
+  const parentFields = (pf as ParentFields | null) ?? null;
+  const [[{ data: classes }, { data: sum }, { data: notes }, { data: w }, { data: s }, statsMap, { data: lessonRows }, placements], [{ data: reportRows }, { data: linkRow }, points, { data: awardRows }]] = await Promise.all([recordLoad, reportLoad]);
+  const stats = statsMap.get(id) ?? EMPTY_STATS;
   const site = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
   const lessons = (lessonRows ?? []) as LessonResult[];
   const levelChecks: LevelCheck[] = placements;

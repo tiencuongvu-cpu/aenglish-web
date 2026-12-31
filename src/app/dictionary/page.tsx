@@ -1,3 +1,4 @@
+import Form from "next/form";
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -35,10 +36,10 @@ export default async function DictionaryPage({ searchParams }: { searchParams: P
             <p className="mt-3 text-lg text-ink-2">
               Every word from our lessons, the Core English course and the Academic IELTS books: {all.length.toLocaleString("en")} entries with part of speech, UK and US pronunciation, meaning, an example and Vietnamese.
             </p>
-            <form action="/dictionary" className="mt-6 flex gap-2" role="search">
+            <Form action="/dictionary" className="mt-6 flex gap-2" role="search">
               <input name="q" defaultValue={q} placeholder="Type a word, a meaning or tiếng Việt" aria-label="Search the dictionary" className="input flex-1" />
               <button className="btn" type="submit">Search</button>
-            </form>
+            </Form>
             <nav className="mt-4 flex flex-wrap gap-1.5" aria-label="Words by first letter">
               {LETTERS.map((l) => (
                 <Link key={l} href={`/dictionary?letter=${l}`} prefetch={false} className={`flex h-8 w-8 items-center justify-center rounded-full border border-line text-sm font-bold uppercase ${l === letter ? "bg-ink text-paper" : "bg-white hover:bg-lime-300"}`}>

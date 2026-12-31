@@ -22,11 +22,12 @@ type Person = { id: string; full_name: string; bio: string | null; status: strin
 
 export default async function AdminHome() {
   const { supabase, profile, user } = await requireRole("admin");
-  const [toCheck, newRegs] = await Promise.all([
+  // Nothing below needs the answer of another group, so all groups are asked at the same time.
+  const firstLoad = Promise.all([
     loadReviewQueue(supabase, user.id, 100).then((x) => x.length),
     supabase.from("messages").select("id", { count: "exact", head: true }).eq("topic", "course").eq("status", "new").then((r) => (r.error ? 0 : (r.count ?? 0))),
   ]);
-  const [{ count: waitingStudents }, { data: pendingT }, { count: studentCount }, { count: teacherCount }, { count: classCount }, { count: liveCount }, { data: drafts }, { data: msgs }] = await Promise.all([
+  const countsLoad = Promise.all([
     supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "student").eq("status", "pending"),
     supabase.from("profiles").select("id, full_name, bio, status, created_at").eq("role", "teacher").eq("status", "pending").order("created_at", { ascending: false }),
     supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "student").eq("status", "active").eq("is_test", false),
@@ -36,25 +37,31 @@ export default async function AdminHome() {
     supabase.from("posts").select("id, kind, title, slug, created_at, published_at, profiles(full_name)").eq("published", false).order("created_at", { ascending: false }).limit(6),
     supabase.from("messages").select("id, name, topic, body, created_at").eq("handled", false).order("created_at", { ascending: false }).limit(4),
   ]);
-  const pending = (pendingT ?? []) as Person[];
-  const first = firstName(profile.full_name);
-
+  const activeLoad = Promise.resolve(supabase.from("profiles").select("id").eq("role", "student").eq("status", "active").eq("is_test", false)).then(async (r) => {
+    const ids = ((r.data ?? []) as { id: string }[]).map((x) => x.id);
+    return { ids, study: await loadStudyStats(supabase, ids) };
+  });
+  const pointsBoard = PointsBoardCard();
+  const today = vnToday();
   // The whole school today: classes, study this week and money, each read once.
-  const [report, fees, { data: courseRows }, { data: activeIds }] = await Promise.all([
+  const [[toCheck, newRegs], [{ count: waitingStudents }, { data: pendingT }, { count: studentCount }, { count: teacherCount }, { count: classCount }, { count: liveCount }, { data: drafts }, { data: msgs }], { ids, study }, report, fees, { data: courseRows }, weekEvents] = await Promise.all([
+    firstLoad,
+    countsLoad,
+    activeLoad,
     schoolReport(supabase),
     loadFees(supabase),
     supabase.from("classes").select("id, course, course_request").then((r) => (r.error ? supabase.from("classes").select("id, course") : r)),
-    supabase.from("profiles").select("id").eq("role", "student").eq("status", "active").eq("is_test", false),
+    loadSchoolEvents(supabase, today, addDays(today, 6), today),
   ]);
+  const pending = (pendingT ?? []) as Person[];
+  const first = firstName(profile.full_name);
+
   const courseList = (courseRows ?? []) as { id: string; course?: string | null; course_request?: string | null }[];
   const courseOf = new Map(courseList.map((c) => [c.id, c.course ?? null]));
   // Update 029: "Other class" is settled (no course on purpose); a teacher's course pick waits for the admin.
   const settledOther = new Set(courseList.filter((c) => !c.course && c.course_request === "NONE").map((c) => c.id));
   const coursePicks = courseList.filter((c) => !c.course && c.course_request && c.course_request !== "NONE").length;
-  const ids = ((activeIds ?? []) as { id: string }[]).map((r) => r.id);
-  const [study, weekEvents] = await Promise.all([loadStudyStats(supabase, ids), loadSchoolEvents(supabase, vnToday(), addDays(vnToday(), 6), vnToday())]);
   const studiedWeek = ids.filter((id) => study.get(id)?.weekDays.some(Boolean)).length;
-  const today = vnToday();
   const todayEvents = weekEvents.filter((e) => e.day === today);
   const weekCount = (l: (typeof weekEvents)[number]["layer"]) => weekEvents.filter((e) => e.layer === l).length;
   const money = emptyTotals();
@@ -329,7 +336,7 @@ export default async function AdminHome() {
           {!msgs?.length && <li className="py-3 text-mute">No new messages.</li>}
         </ul>
       </section>
-      <PointsBoardCard />
+      {pointsBoard}
       <HowToUse role="admin" />
     </>
   );

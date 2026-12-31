@@ -1,5 +1,6 @@
 import Link from "next/link";
 import IeltsTabs from "@/components/ielts/IeltsTabs";
+import MoreLink from "@/components/MoreLink";
 import { membersGate } from "@/components/MembersOnly";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -13,7 +14,10 @@ export const metadata = {
   description: "Full-length Academic IELTS Reading and Listening practice tests, written for Aenglish, with natural UK and US voices, instant band scores and an explanation for every answer.",
 };
 
-export default async function TestsHub() {
+/** Tests of each kind shown first; the rest open with "Show all". */
+const FIRST = 12;
+
+export default async function TestsHub({ searchParams }: { searchParams: Promise<{ all?: string }> }) {
   const gate = await membersGate("Tests");
   if (gate) return gate;
   const names = Object.fromEntries([...READING_TESTS, ...LISTENING_TESTS].map((t) => [t.id, t.title]));
@@ -24,6 +28,10 @@ export default async function TestsHub() {
     inMock.set(m.listening, m.title);
     inMock.set(m.reading, m.title);
   }
+  const all = (await searchParams).all;
+  const listening = readyListening();
+  const cut = <T,>(kind: string, xs: readonly T[]) => (all === kind ? xs : xs.slice(0, FIRST));
+  const more = (kind: string, total: number) => <div className="mt-6"><MoreLink href={`/tests?all=${kind}`} shown={all === kind ? total : Math.min(FIRST, total)} total={total} /></div>;
   const shortName = (id: string) => (names[id] ?? id).replace("Academic ", "");
   return (
     <>
@@ -74,8 +82,8 @@ export default async function TestsHub() {
           <h2 className="h2 mt-1">Full mock tests</h2>
           <p className="mt-1 max-w-2xl text-ink-2">The whole Academic IELTS test in the real order, with the real timing. Writing and Speaking are marked by a panel of AI examiners, and you get an overall band at the end.</p>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            {mocks.map((m) => (
-              <Link key={m.id} href={`/tests/mock/${m.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">
+            {cut("mock", mocks).map((m) => (
+              <Link prefetch={false} key={m.id} href={`/tests/mock/${m.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">
                 <p className="text-sm font-bold text-mute">4 skills · about 2 hours 45 minutes</p>
                 <p className="mt-1 font-display text-2xl font-extrabold">🏁 {m.title}</p>
                 <p className="mt-2 text-sm text-ink-2">{shortName(m.listening)} · {shortName(m.reading)} · Writing Tasks 1 and 2 · Speaking</p>
@@ -83,6 +91,7 @@ export default async function TestsHub() {
               </Link>
             ))}
           </div>
+          {more("mock", mocks.length)}
         </section>
 
         <section id="listening" className="container-x scroll-mt-24 pb-12">
@@ -90,8 +99,8 @@ export default async function TestsHub() {
           <h2 className="h2 mt-1">Listening tests, one skill</h2>
           <p className="mt-1 max-w-2xl text-ink-2">Voices from the UK and the US, a phone call, a talk, a discussion and a lecture. You hear each part once, with time to read the questions first and half a minute to check after each part, as in the real test.</p>
           <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {readyListening().map((t) => (
-              <Link key={t.id} href={`/tests/listening/${t.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">
+            {cut("listening", listening).map((t) => (
+              <Link prefetch={false} key={t.id} href={`/tests/listening/${t.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">
                 <p className="flex items-center justify-between text-sm font-bold text-mute"><span>about {listeningMinutes(t)} min</span>{inMock.has(t.id) && <span>In {inMock.get(t.id)}</span>}</p>
                 <p className="mt-1 font-display text-2xl font-extrabold">🎧 {t.title}</p>
                 <ol className="mt-2 list-decimal space-y-0.5 pl-5 text-sm text-ink-2">{t.topics.map((x) => <li key={x}>{x}</li>)}</ol>
@@ -99,6 +108,7 @@ export default async function TestsHub() {
               </Link>
             ))}
           </div>
+          {more("listening", listening.length)}
         </section>
 
         <section id="reading" className="container-x scroll-mt-24 pb-12">
@@ -106,8 +116,8 @@ export default async function TestsHub() {
           <h2 className="h2 mt-1">Reading tests, one skill</h2>
           <p className="mt-1 max-w-2xl text-ink-2">Three long passages (about 2,400 words in all) from science, society and ideas, with True/False/Not Given, matching headings, summaries, diagram labels, short answers and more. The clock stops at 60 minutes, with no extra time to copy answers.</p>
           <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {READING_TESTS.map((t) => (
-              <Link key={t.id} href={`/tests/reading/${t.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">
+            {cut("reading", READING_TESTS).map((t) => (
+              <Link prefetch={false} key={t.id} href={`/tests/reading/${t.id}`} className="card-pop block p-5 transition hover:-translate-y-0.5">
                 <p className="flex items-center justify-between text-sm font-bold text-mute"><span>60 min</span>{inMock.has(t.id) && <span>In {inMock.get(t.id)}</span>}</p>
                 <p className="mt-1 font-display text-2xl font-extrabold">📖 {t.title}</p>
                 <ol className="mt-2 list-decimal space-y-0.5 pl-5 text-sm text-ink-2">{t.topics.map((x) => <li key={x}>{x}</li>)}</ol>
@@ -115,6 +125,7 @@ export default async function TestsHub() {
               </Link>
             ))}
           </div>
+          {more("reading", READING_TESTS.length)}
         </section>
 
       </main>

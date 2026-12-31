@@ -9,6 +9,7 @@ import { getTest } from "@/lib/ielts-tests";
 import { markTest, sliceTest } from "@/lib/ielts-tests/marking";
 import type { TestResult } from "@/lib/ielts-tests/result";
 import type { Answers, Skill } from "@/lib/ielts-tests/types";
+import { jobKey } from "@/lib/ops/marking-jobs";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { findIeltsTask, handIn } from "@/lib/ielts-tasks";
 
@@ -37,6 +38,36 @@ function cleanAnswers(raw: unknown): Answers {
   return out;
 }
 
+const saves = new Map<string, Promise<{ attemptId: string | null; handedIn: boolean }>>();
+
+async function saveAttempt(userId: string, skill: Skill, test: NonNullable<ReturnType<typeof getTest>>, answers: Answers, r: ReturnType<typeof markTest>, seconds: number | null, task: string | null) {
+  let attemptId: string | null = null;
+  let handedIn = false;
+  try {
+    const admin = createAdminClient();
+    const { data, error: e } = await admin
+      .from("test_attempts")
+      .insert({ user_id: userId, skill, test_id: test.id, answers, score: r.score, total: r.total, band: r.band, by_type: r.byType, seconds })
+      .select("id")
+      .single();
+    if (e) console.error("Test attempt:", e.message);
+    else attemptId = data.id as string;
+    // A full test opened from a class task: hand in the band (out of 9) with a link to the marked attempt.
+    if (attemptId && task) {
+      const taskId = await findIeltsTask(admin, userId, task, skill, test.id);
+      if (taskId) {
+        const pct = r.total ? Math.round((r.score / r.total) * 100) : 0;
+        const text = `${test.title} (${skill === "reading" ? "Reading" : "Listening"})\nScore: ${r.score}/${r.total} (${pct}%), band ${r.band}${seconds != null ? `\nTime: ${Math.round(seconds / 60)} minutes` : ""}`;
+        await handIn(admin, { assignmentId: taskId, userId, path: `/tests/${skill}/${test.id}?review=${attemptId}`, overall: r.band, text });
+        handedIn = true;
+      }
+    }
+  } catch (e) {
+    console.error("Test attempt:", (e as Error).message);
+  }
+  return { attemptId, handedIn };
+}
+
 export async function POST(req: Request) {
   let body: { skill?: string; id?: string; answers?: unknown; seconds?: number; save?: boolean; practice?: unknown; task?: unknown };
   try {
@@ -62,28 +93,18 @@ export async function POST(req: Request) {
   let attemptId: string | null = null;
   let handedIn = false;
   if (body.save !== false) {
-    try {
-      const admin = createAdminClient();
-      const { data, error: e } = await admin
-        .from("test_attempts")
-        .insert({ user_id: user!.id, skill, test_id: test.id, answers, score: r.score, total: r.total, band: r.band, by_type: r.byType, seconds })
-        .select("id")
-        .single();
-      if (e) console.error("Test attempt:", e.message);
-      else attemptId = data.id as string;
-      // A full test opened from a class task: hand in the band (out of 9) with a link to the marked attempt.
-      if (attemptId && typeof body.task === "string") {
-        const taskId = await findIeltsTask(admin, user!.id, body.task, skill, test.id);
-        if (taskId) {
-          const pct = r.total ? Math.round((r.score / r.total) * 100) : 0;
-          const text = `${test.title} (${skill === "reading" ? "Reading" : "Listening"})\nScore: ${r.score}/${r.total} (${pct}%), band ${r.band}${seconds != null ? `\nTime: ${Math.round(seconds / 60)} minutes` : ""}`;
-          await handIn(admin, { assignmentId: taskId, userId: user!.id, path: `/tests/${skill}/${test.id}?review=${attemptId}`, overall: r.band, text });
-          handedIn = true;
-        }
-      }
-    } catch (e) {
-      console.error("Test attempt:", (e as Error).message);
+    // Pressed twice, or sent again after a lost connection: the same answers are saved once (10 minutes).
+    const task = typeof body.task === "string" ? body.task : null;
+    const key = jobKey(user!.id, skill, test.id, task ?? "", JSON.stringify(answers));
+    const save = saves.get(key) ?? saveAttempt(user!.id, skill, test, answers, r, seconds, task);
+    if (!saves.has(key)) {
+      saves.set(key, save);
+      setTimeout(() => saves.delete(key), 10 * 60_000).unref();
     }
+    const saved = await save;
+    if (!saved.attemptId) saves.delete(key);
+    attemptId = saved.attemptId;
+    handedIn = saved.handedIn;
   }
 
   const result: TestResult = {

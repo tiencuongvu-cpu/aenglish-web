@@ -336,17 +336,35 @@ export async function aiScoreEssay(p: WritingPrompt, essay: string, minutes: num
   const started = Date.now();
   // Main models first; when they are busy or out of free quota, a backup model scores first (its own quota),
   // so a student is not left with the estimate while another examiner is free (Vu, 25 Dec 2026).
-  const first = await firstAnswer([...all.filter((x) => !x.second), ...all.filter((x) => x.second)], run);
+  // The usual second examiner (a backup model with its own quota) reads the essay at the same time as the
+  // first, not after it: the same two marks, but the student waits for the slower one only.
+  const mains = all.filter((x) => !x.second);
+  const spare = opts.second !== false && mains.length ? all.find((x) => x.second) : undefined;
+  const early = spare ? run(spare).then((value) => ({ value, error: "" }), (e: Error) => ({ value: null, error: e.message })) : null;
+  const others = all.filter((x) => x.second && x !== spare);
+  const first = await firstAnswer(mains, run).catch(async (e: Error) => {
+    const s = await early;
+    if (s?.value && spare) return { value: s.value, provider: spare, errors: [e.message] };
+    if (s?.error) console.error("AI examiner:", s.error);
+    return firstAnswer(others, run);
+  });
   const notes = [...first.errors];
   const got: OneScore[] = [first.value];
   const used: ExProvider[] = [first.provider];
   if (opts.second !== false) {
-    const r = await secondOpinion(all, used, run);
-    if (r.value && r.provider) {
-      got.push(r.value);
-      used.push(r.provider);
+    const s = spare && first.provider !== spare ? await early : null;
+    if (s?.value && spare) {
+      got.push(s.value);
+      used.push(spare);
+    } else {
+      if (s?.error) notes.push(s.error);
+      const r = await secondOpinion(spare ? all.filter((x) => x !== spare || x === first.provider) : all, used, run);
+      if (r.value && r.provider) {
+        got.push(r.value);
+        used.push(r.provider);
+      }
+      notes.push(...r.errors);
     }
-    notes.push(...r.errors);
     const overall = (x: Record<Criterion, number>) => taskBand(x)!;
     if (got.length === 2 && (opts.collectAll || (Date.now() - started < THIRD_TIME_LIMIT && needThird(CRITERIA, got[0].bands, got[1].bands, overall)))) {
       const t = await secondOpinion(all, used, run);

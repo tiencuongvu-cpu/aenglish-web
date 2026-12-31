@@ -80,24 +80,20 @@ export async function loadSchoolEvents(supabase: SupabaseClient, start: string, 
   const S_ = (sessions.data ?? []) as S[];
   const A_ = (homework.data ?? []) as A[];
   const bills = (fees.data ?? []) as (Bill & { due_date: string })[];
-  // Money still owed after part payments; bills fully paid by instalments drop off.
-  const payments: Payment[] = [];
-  for (let i = 0; i < bills.length; i += 200) {
-    const { data } = await supabase.from("fee_payments").select("id, fee_id, amount, paid_on, method, note").in("fee_id", bills.slice(i, i + 200).map((b) => b.id));
-    payments.push(...((data ?? []) as Payment[]));
-  }
-  const F_ = bills.map((b) => ({ class_id: b.class_id, due_date: b.due_date, amount: owed(b, payments) })).filter((f) => f.amount > 0);
   const T_ = (trials.data ?? []) as T[];
   const L_ = (checks.data ?? []) as L[];
 
-  // Class names, lead teachers and assistants, in one go.
-  const classIds = [...new Set([...S_.map((s) => s.class_id), ...A_.map((a) => a.class_id), ...F_.map((f) => f.class_id).filter(Boolean)])] as string[];
-  const [{ data: classRows }, { data: helpers }] = classIds.length
-    ? await Promise.all([
-        supabase.from("classes").select("id, name, teacher_id").in("id", classIds),
-        supabase.from("class_teachers").select("class_id, teacher_id, role").in("class_id", classIds),
-      ])
-    : [{ data: [] }, { data: [] }];
+  // Payments, class names, lead teachers and assistants, in one go.
+  const classIds = [...new Set([...S_.map((s) => s.class_id), ...A_.map((a) => a.class_id), ...bills.map((f) => f.class_id).filter(Boolean)])] as string[];
+  const billGroups = Array.from({ length: Math.ceil(bills.length / 200) }, (_, i) => bills.slice(i * 200, i * 200 + 200).map((b) => b.id));
+  const [paid, { data: classRows }, { data: helpers }] = await Promise.all([
+    Promise.all(billGroups.map((g) => supabase.from("fee_payments").select("id, fee_id, amount, paid_on, method, note").in("fee_id", g))),
+    classIds.length ? supabase.from("classes").select("id, name, teacher_id").in("id", classIds) : none,
+    classIds.length ? supabase.from("class_teachers").select("class_id, teacher_id, role").in("class_id", classIds) : none,
+  ]);
+  // Money still owed after part payments; bills fully paid by instalments drop off.
+  const payments = paid.flatMap((r) => (r.data ?? []) as Payment[]);
+  const F_ = bills.map((b) => ({ class_id: b.class_id, due_date: b.due_date, amount: owed(b, payments) })).filter((f) => f.amount > 0);
   const classes = new Map(((classRows ?? []) as { id: string; name: string; teacher_id: string | null }[]).map((c) => [c.id, c]));
   const team = new Map<string, string[]>();
   for (const h of (helpers ?? []) as { class_id: string; teacher_id: string; role: string | null }[]) team.set(h.class_id, [...(team.get(h.class_id) ?? []), h.teacher_id]);

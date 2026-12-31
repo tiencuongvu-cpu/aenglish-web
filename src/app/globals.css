@@ -70,6 +70,38 @@ body {
   overflow-x: clip;
 }
 
+/* Taps answer at once: no wait for a possible double-tap zoom on phones. */
+a, button, summary, label, input, select, textarea {
+  touch-action: manipulation;
+}
+
+/* The bar at the top while the next page opens (NavProgress). It waits 0.1 s, so pages that open at once show nothing. */
+.nav-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 100;
+  height: 3px;
+  background: var(--color-tang-500);
+  transform: scaleX(0);
+  transform-origin: left;
+  opacity: 0;
+  pointer-events: none;
+}
+.nav-progress[data-state="on"] {
+  animation: nav-progress 9s cubic-bezier(0.05, 0.7, 0.2, 1) 0.1s forwards;
+}
+.nav-progress[data-state="done"] {
+  transform: scaleX(1);
+  transition: opacity 0.25s ease-out;
+}
+@keyframes nav-progress {
+  0% { opacity: 1; transform: scaleX(0.05); }
+  100% { opacity: 1; transform: scaleX(0.95); }
+}
+[data-opening] {
+  opacity: 0.65;
+}
+
 ::selection {
   background: var(--color-tang-400);
   color: var(--color-ink);
@@ -105,10 +137,10 @@ body {
     @apply border-brand-600 bg-brand-600 text-white hover:bg-brand-700;
   }
   .btn-ghost {
-    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-xl border-2 border-ink bg-white px-5 py-2 text-sm font-bold text-ink transition hover:bg-paper-2 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:opacity-50;
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-xl border-2 border-ink bg-white px-5 py-2 text-sm font-bold text-ink transition hover:bg-paper-2 active:translate-y-px focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:opacity-50;
   }
   .btn-soft {
-    @apply inline-flex min-h-9 cursor-pointer items-center justify-center gap-1.5 rounded-lg border border-line bg-white px-3.5 py-1.5 text-sm font-semibold text-ink transition hover:border-ink;
+    @apply inline-flex min-h-9 cursor-pointer items-center justify-center gap-1.5 rounded-lg border border-line bg-white px-3.5 py-1.5 text-sm font-semibold text-ink transition hover:border-ink active:translate-y-px disabled:opacity-50;
   }
   .btn-lg {
     @apply min-h-13 px-7 text-base;

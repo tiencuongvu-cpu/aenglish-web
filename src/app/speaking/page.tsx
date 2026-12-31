@@ -1,3 +1,5 @@
+import Form from "next/form";
+import MoreLink, { FIRST_CARDS } from "@/components/MoreLink";
 import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import { SetTags, SpeakBand, SpeakingTabs } from "@/components/speaking/parts";
@@ -12,7 +14,7 @@ export const metadata = {
   description: "Original IELTS Speaking Part 1, 2 and 3 questions with Band 9 answers you can listen to, examiner notes on all four criteria, full mock tests and AI marking for members.",
 };
 
-type SP = { part?: string; topic?: string; q?: string };
+type SP = { part?: string; topic?: string; q?: string; all?: string };
 function href(sp: SP, patch: Partial<SP>) {
   const next = { ...sp, ...patch };
   const qs = new URLSearchParams(Object.entries(next).filter(([, v]) => v) as [string, string][]).toString();
@@ -28,6 +30,7 @@ export default async function SpeakingHub({ searchParams }: { searchParams: Prom
   const topic = (SPEAK_TOPICS as readonly string[]).includes(sp.topic ?? "") ? (sp.topic as SpeakTopic) : null;
   const q = (sp.q ?? "").trim().slice(0, 60);
   const list = filterSets({ part, topic, q });
+  const shown = sp.all ? list : list.slice(0, FIRST_CARDS);
   const clean: SP = { part: part ? String(part) : undefined, topic: topic ?? undefined, q: q || undefined };
 
   const session = await getSessionProfile();
@@ -98,14 +101,14 @@ export default async function SpeakingHub({ searchParams }: { searchParams: Prom
           </Link>
 
           <section className="card space-y-4" aria-label="Filters">
-            <form action="/speaking" className="flex flex-wrap gap-2">
+            <Form action="/speaking" className="flex flex-wrap gap-2">
               {clean.part && <input type="hidden" name="part" value={clean.part} />}
               {clean.topic && <input type="hidden" name="topic" value={clean.topic} />}
               <label htmlFor="sq" className="sr-only">Search questions</label>
               <input id="sq" name="q" defaultValue={q} placeholder="Search, e.g. music, a gift, technology" className="input max-w-md flex-1" />
               <button className="btn">Search</button>
               {(part || topic || q) && <Link prefetch={false} href="/speaking" className="btn-ghost">Clear all</Link>}
-            </form>
+            </Form>
             <div className="flex flex-wrap items-center gap-2">
               <span className="w-16 text-xs font-extrabold text-mute uppercase">Part</span>
               {([null, 1, 2] as const).map((p) => (
@@ -130,7 +133,7 @@ export default async function SpeakingHub({ searchParams }: { searchParams: Prom
 
           <p className="text-sm font-bold text-mute">{list.length} set{list.length === 1 ? "" : "s"}</p>
           <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {list.map((s) => {
+            {shown.map((s) => {
               const b = best.get(s.id);
               return (
                 <li key={s.id}>
@@ -147,6 +150,7 @@ export default async function SpeakingHub({ searchParams }: { searchParams: Prom
               );
             })}
           </ul>
+          <MoreLink href={href(clean, { all: "1" })} shown={shown.length} total={list.length} />
           {!list.length && <p className="card text-center">No sets match. <Link prefetch={false} href="/speaking" className="font-bold underline">Show all</Link></p>}
         </div>
       </main>

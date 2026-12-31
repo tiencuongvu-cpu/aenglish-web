@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import { speak, speakParts, stopSpeaking } from "@/components/Speak";
 import { part2Intro, START_LONG_TURN } from "@/lib/speaking/examiner";
 import { useLongRecorder, type Recording } from "./useLongRecorder";
+import { sendForMarking } from "@/lib/marking-client";
 import { uploadRecordings } from "@/lib/speaking/recordings";
 
 /** lead: what the examiner says before the question (the opening, "Now, let's talk about…"). */
@@ -35,6 +36,7 @@ export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentI
   const [stage, setStage] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const top = useRef<HTMLDivElement>(null);
+  const sending = useRef(false);
 
   const step = steps[i];
   const lim = LIMITS[step.part];
@@ -111,17 +113,13 @@ export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentI
   }
 
   async function submit() {
+    if (sending.current) return;
+    sending.current = true;
     setBusy(true);
     setStage(0);
     setError(null);
     try {
-      const res = await fetch("/api/speaking", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "mark", mode, setId, assignmentId, answers: answers.map((a) => ({ transcript: a?.transcript ?? "", seconds: a?.seconds ?? 0, long_pauses: a?.long_pauses ?? 0, conf: a?.conf ?? null, typed: a?.typed ?? false })) }),
-      });
-      const data = (await res.json()) as { id?: string; overall?: number | null; error?: string };
-      if (!res.ok || !data.id) throw new Error(data.error ?? "Something went wrong. Please try again.");
+      const data = await sendForMarking("/api/speaking", { action: "mark", mode, setId, assignmentId, answers: answers.map((a) => ({ transcript: a?.transcript ?? "", seconds: a?.seconds ?? 0, long_pauses: a?.long_pauses ?? 0, conf: a?.conf ?? null, typed: a?.typed ?? false })) });
       // Keep the recordings for your teacher (private, deleted after about six months). A failed upload never stops you.
       await Promise.race([uploadRecordings(data.id, answers.map((a) => (a?.typed ? null : a?.audioUrl))), new Promise((r) => setTimeout(r, 20_000))]);
       if (mockTest && data.id && typeof data.overall === "number") {
@@ -131,6 +129,7 @@ export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentI
       }
       router.push(`/speaking/attempts/${data.id}`);
     } catch (e) {
+      sending.current = false;
       setError((e as Error).message);
       setBusy(false);
     }

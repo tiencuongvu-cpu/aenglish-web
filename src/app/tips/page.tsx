@@ -1,3 +1,4 @@
+import Form from "next/form";
 import Link from "next/link";
 import PostCard from "@/components/PostCard";
 import SiteFooter from "@/components/SiteFooter";
@@ -93,12 +94,12 @@ export default async function TipsPage({ searchParams }: { searchParams: Promise
               )}
             </div>
 
-            <form className="mt-8 flex max-w-xl gap-2" action="/tips">
+            <Form className="mt-8 flex max-w-xl gap-2" action="/tips">
               {type ? <input type="hidden" name="type" value={type} /> : skill && <input type="hidden" name="skill" value={skill} />}
               {course && <input type="hidden" name="course" value={course} />}
               <input className="input min-w-0 flex-1" type="search" name="q" defaultValue={q} placeholder="Search tips, e.g. map, headings, Part 2…" aria-label="Search study tips" />
               <button className="btn">Search</button>
-            </form>
+            </Form>
 
             <div className="mt-6 flex flex-wrap items-center gap-2 text-sm font-semibold">
               <span className="text-mute">Skill:</span>

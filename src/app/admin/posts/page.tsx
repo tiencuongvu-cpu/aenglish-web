@@ -1,3 +1,4 @@
+import Form from "next/form";
 import Link from "next/link";
 import ConfirmButton from "@/components/ConfirmButton";
 import LevelChip from "@/components/LevelChip";
@@ -113,12 +114,12 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
           {STATUS.map(([v, l]) => (
             <Link key={v} href={link({ status: v })} className={`chip ${status === v ? "bg-ink text-paper" : "bg-white"}`}>{l}</Link>
           ))}
-          <form className="ml-auto flex gap-2" action="/admin/posts">
+          <Form className="ml-auto flex gap-2" action="/admin/posts">
             {kind && <input type="hidden" name="kind" value={kind} />}
             {status && <input type="hidden" name="status" value={status} />}
             <input name="q" defaultValue={q} placeholder="Search titles…" className="input min-h-10 w-56 py-1.5" aria-label="Search titles" />
             <button className="btn-soft">Search</button>
-          </form>
+          </Form>
         </div>
 
         <p className="text-sm text-mute">{posts.length} {posts.length === 1 ? "post" : "posts"}</p>
@@ -133,14 +134,14 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
                     <span className={`badge ${p.published ? "bg-lime-300 text-ink" : "bg-butter-300 text-ink"}`}>{p.published ? "Live" : "Draft"}</span>
                   )}
                   {p.level && <LevelChip level={p.level} />}
-                  <Link href={`/admin/posts/${p.id}`} className="font-semibold hover:underline">{p.title}</Link>
+                  <Link prefetch={false} href={`/admin/posts/${p.id}`} className="font-semibold hover:underline">{p.title}</Link>
                 </div>
                 <p className="mt-1 text-xs text-mute">
                   {KIND_LABEL[p.kind] ?? p.kind} · {p.profiles?.full_name ?? "—"} · {postDate(p)}
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-2">
-                <Link href={`/admin/posts/${p.id}`} className="btn-soft">Edit</Link>
+                <Link prefetch={false} href={`/admin/posts/${p.id}`} className="btn-soft">Edit</Link>
                 <Link href={isLive(p) ? `/library/${p.slug}` : `/library/${p.slug}/preview`} className="btn-soft" target="_blank" prefetch={false}>{isLive(p) ? "View" : "Preview"}</Link>
                 {p.published ? (
                   <ActionForm action={setPublished.bind(null, p.id, false)}><button className="btn-soft">Unpublish</button></ActionForm>

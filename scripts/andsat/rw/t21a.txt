@@ -1,0 +1,216 @@
+#WIC E
+P Fireflies flash in order to find a mate, and each kind has a pattern of its own. One makes a single long flash; another makes three quick ones and then waits. A female that sees the right pattern answers from the grass, and the male flies toward her light. If the pattern is wrong, even by half a second, she does not ______. To her, it is only a light.
++ respond
+- escape || Trốn: không có mối nguy nào; đoạn nói về việc trả lời tín hiệu.
+- change || Thay đổi: con cái không cần đổi gì.
+- arrive || Tới nơi: con đực bay tới, không phải con cái.
+E "answers from the grass" khi đúng mẫu; sai mẫu thì không trả lời: respond.
+#WIC M
+P When the carousel in the park was taken apart to be cleaned, workers found that every horse had been painted at least eleven times. Under the bright colors of the last coat lay a brown horse, and under that a gray one with roses on its saddle. The painter in charge had been told to ______ the carousel as it was when it opened. She put down her brush and asked the city which of the eleven horses it had in mind.
++ restore
+- advertise || Quảng cáo: người thợ sơn không được giao việc ấy.
+- replace || Thay thế: ngựa cũ vẫn được giữ.
+- describe || Mô tả: cô đang cầm cọ để sơn lại.
+E "as it was when it opened": đưa về như ban đầu, restore.
+#WIC M
+P The ginger in a kitchen is often called a root, but botanists will not have it. It is a stem, they say, one that happens to grow sideways under the ground, and it proves the point by putting up shoots if it is left too long in a drawer. Cooks have listened to this ______ for years with great patience. They then go on peeling the root.
++ correction
+- complaint || Lời than phiền: các nhà thực vật nêu dữ kiện, không than thở về điều gì xảy ra với họ.
+- recipe || Công thức: không có cách nấu nào.
+- promise || Lời hứa: không ai hứa gì.
+E Người ta gọi là rễ, nhà thực vật bảo là thân: một lời đính chính, correction.
+#WIC M
+P A telegram was paid for by the word, and people who sent one learned to do without. "Arriving" could stand for a sentence, and "the" was never worth the money. Business firms went further and printed books of code in which a single word meant "the goods have been damaged by water." Readers of old telegrams sometimes find them cold. The writers were not cold. They were being ______, and a tender message cost as much as a rude one.
++ thrifty
+- secretive || Giấu giếm: mã được dùng để tiết kiệm từ, không để giấu.
+- impatient || Nóng vội: lý do là tiền, không phải thời gian.
+- formal || Trang trọng: bỏ "the" không phải trang trọng.
+E "paid for by the word", "never worth the money": tiết kiệm, thrifty.
+#WIC H
+P The city's plan for the old gasworks was announced as a park, and the drawings showed children and trees. Residents who read the ninetieth page learned that the trees would stand on the roof of a parking garage. Nobody had lied to them. The garage was in the plan, in small type, under the heading "Other uses." What angered people was not the garage itself, for which many saw a need, but the ______ way in which they had been told of it.
++ underhanded
+- candid || Thẳng thắn: ngược với việc giấu ở trang 90.
+- hasty || Vội vàng: không có chi tiết về sự gấp gáp.
+- technical || Kỹ thuật: tiêu đề "Other uses" là mơ hồ, không phải chuyên môn.
+E Không nói dối nhưng nhét ở trang 90, chữ nhỏ: cách báo tin mập mờ, không đàng hoàng, underhanded.
+#TSP M
+P The following text is from William Makepeace Thackeray's 1848 novel Vanity Fair. The world is a looking-glass, and gives back to every man the reflection of his own face. Frown at it, and it will in turn look sourly upon you; laugh at it and with it, and it is a jolly kind companion; and so let all young persons take their choice.
+Q Which choice best states the main purpose of the text?
++ To advise readers that the treatment they receive depends on the attitude they show
+- To warn readers against judging other people by the look of their faces || Khuôn mặt ở đây là thái độ của chính mình, không phải của người khác.
+- To complain that the world is seldom kind to those who are young || Thế giới tử tế hay không là do cách họ đối xử với nó.
+- To describe the pleasure that people take in looking at themselves || Tấm gương là hình ảnh so sánh, không nói về việc soi gương.
+E Cau có thì đời cau có lại; cười thì đời thành bạn vui: "let all young persons take their choice".
+#TSP M
+P Bubble wrap was meant to be wallpaper. In 1957, two engineers in New Jersey sealed two plastic curtains together, and the air that was caught between them made a pattern of bubbles. They hoped that people would like the look of it on their walls. Nobody did. **They then tried to sell it as a way of keeping greenhouses warm.** That failed as well. Only when a computer company needed something light in which to ship its machines did the material find the work for which it is now known.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It describes a second unsuccessful use that was proposed for an invention.
+- It explains why an invention was not popular as a covering for walls. || Lý do là không ai thích vẻ ngoài của nó, đã nói ở trước.
+- It names the use for which an invention has become well known. || Công dụng nổi tiếng là đóng gói hàng.
+- It shows that two engineers had planned from the start to help farmers. || Ban đầu họ định làm giấy dán tường.
+E "They then tried..." rồi "That failed as well": lần thử thứ hai, cũng thất bại.
+#CTC M
+P1 A good referee is one whom nobody notices. Players and spectators have come for the game, and every whistle interrupts it. A referee who is talked about after a match has done something wrong.
+P2 In my first year as a referee, I let the small fouls go, because I did not want to spoil the game. By the second half, the fouls were no longer small. An early whistle, I learned, is an interruption that prevents ten others.
+Q Based on the texts, how would the author of Text 2 most likely respond to the view of whistles in Text 1?
++ By pointing out that a whistle at the right time can lead to fewer interruptions
+- By agreeing that a referee should let fouls go in order not to spoil a game || Tác giả đã thử và thấy sai.
+- By arguing that spectators come to a match in order to watch the referee || Không có ý này.
+- By claiming that small fouls do more harm to a game than serious ones || Lỗi nhỏ có hại vì dẫn tới lỗi lớn, không vì nặng hơn.
+E Text 1: mỗi tiếng còi là một lần cắt ngang. Text 2: còi sớm "prevents ten others".
+#CID M
+P The following text is from Edith Wharton's 1920 novel The Age of Innocence. Though there was already talk of the erection, in remote metropolitan distances "above the Forties," of a new Opera House which should compete in costliness and splendour with those of the great European capitals, the world of fashion was still content to reassemble every winter in the shabby red and gold boxes of the sociable old Academy.
+Q According to the text, what is true of the world of fashion?
++ It continues to be satisfied with a building that is no longer in fine condition.
+- It is eager for a new Opera House that can compete with those of Europe. || Có lời bàn về nhà hát mới, nhưng giới này "was still content" với chỗ cũ.
+- It has moved to a distant part of the city in order to be near a new building. || "remote" là chỗ dự định xây, không phải nơi họ chuyển tới.
+- It gathers at the old Academy less often than it did in earlier winters. || "reassemble every winter".
+E "still content to reassemble every winter in the shabby... boxes": vẫn bằng lòng với nơi đã cũ kỹ.
+#CID M
+P The kiwi of New Zealand lays an egg that is about a fifth of its own weight, one of the largest eggs for its size of any bird. It was long supposed that the kiwi was once a much bigger bird, which had grown smaller while its egg had not. Bones and DNA now suggest otherwise. The kiwi's ancestors seem to have been small birds that flew to New Zealand. If so, the egg grew large for a reason. A chick that hatches from it is ready to look after itself within days, and in a land where birds had few enemies that hunted eggs, a big egg was worth its cost.
+Q Which choice best states the main idea of the text?
++ The great size of the kiwi's egg is probably an adaptation rather than something left over from a larger ancestor.
+- The kiwi was once a much bigger bird, and its egg has stayed the same size while its body has grown smaller. || Đây là giả thuyết cũ bị bác.
+- The kiwi's egg is the largest that is laid by any bird, although the kiwi itself is one of the smaller birds. || Đoạn nói lớn SO VỚI cơ thể, và đó không phải ý chính.
+- The kiwi's ancestors were able to fly to New Zealand because they laid eggs that were small and light. || Không có mối liên hệ này.
+E Giả thuyết cũ (tổ tiên to) bị bác bởi xương và DNA; vậy trứng to vì có ích.
+#COT M
+P Popcorn kernels hold a little water, which turns to steam when they are heated. Food scientist Lena Okafor claims that old popcorn pops badly because it has lost some of this water, and not because of any other change that comes with age.
+Q Which finding, if true, would most directly support Okafor's claim?
++ Old kernels that were kept for three days in a jar with a spoonful of water popped as well as fresh ones.
+- Old kernels that were heated for a longer time popped no better than those that were heated as usual. || Loại trừ thời gian nung, chưa cho thấy nguyên nhân là nước.
+- Fresh kernels that were kept in the freezer popped as well as those that were kept in a cupboard. || Chỉ nói về bắp mới.
+- Fresh kernels of one kind popped better than fresh kernels of another kind that held as much water. || Cho thấy giống bắp quan trọng, không nói về tuổi.
+E Thêm nước lại mà nổ tốt như mới: thứ mất đi chính là nước, không phải điều gì khác.
+#COT H
+P "The Lake Isle of Innisfree" is an 1890 poem by William Butler Yeats. A student claims that the speaker, though he is in a city, seems to carry the sound of the island's water within him.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "While I stand on the roadway, or on the pavements grey, / I hear it in the deep heart's core."
+- "I will arise and go now, and go to Innisfree, / And a small cabin build there, of clay and wattles made" || Dự định ra đi, chưa có tiếng nước trong lòng.
+- "Nine bean-rows will I have there, a hive for the honey-bee, / And live alone in the bee-loud glade." || Cuộc sống tưởng tượng trên đảo; tiếng ở đây là tiếng ong.
+- "There midnight's all a glimmer, and noon a purple glow, / And evening full of the linnet's wings." || Cảnh vật và ánh sáng trên đảo.
+E "on the pavements grey" là thành phố; "I hear it in the deep heart's core" là mang tiếng nước trong tim.
+#COQ M
+T Noodles Sold at a Market Stall, by Weather
+G bar
+R Weather|Hot soup|Cold noodles|Fried noodles
+R Cool|85|20|60
+R Warm|55|45|62
+R Hot|15|110|58
+P The owner of a noodle stall used to cook the same amount of everything each day, and much was thrown away. Now she looks at the weather first. The forecast does not matter for every dish, she says. There is one dish for which she no longer looks at it at all: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ she sells 60 plates of fried noodles in cool weather, 62 in warm weather, and 58 in hot weather.
+- she sells 85 bowls of hot soup in cool weather, but only 55 in warm weather and 15 in hot weather. || Món này phụ thuộc thời tiết rất nhiều.
+- she sells 110 plates of cold noodles in hot weather, which is more than she sells of any other dish. || Bán chạy nhất nhưng thay đổi mạnh theo thời tiết.
+- she sells more fried noodles than cold noodles in cool weather, and more cold noodles than hot soup in hot weather. || So giữa các món, không cho thấy món nào không đổi.
+E Món không cần xem thời tiết là món bán gần như đều: 60, 62, 58.
+#INF M
+P Pelicans that dive for fish close their eyes under the water and scoop up whatever is in front of them. Fishers in one bay noticed that the birds almost never dived near the boats that threw out scraps of dead fish, though the scraps drew crowds of gulls. When the fishers threw out live fish from a bucket, the pelicans came at once. The birds could see the scraps quite well from above. It seems, then, that the pelicans ______
+Q Which choice most logically completes the text?
++ prefer fish that move to fish that do not.
+- cannot see fish that are close to a boat. || "could see the scraps quite well".
+- are driven away from food by crowds of gulls. || Khi có cá sống chúng tới ngay; đoạn không nói mòng biển đuổi chúng.
+- dive only when they have not eaten for a day. || Không có thông tin về cơn đói.
+E Cá chết thì bỏ qua, cá sống thì tới ngay, dù đều nhìn thấy: chúng thích cá còn chuyển động.
+#INF H
+P Almanacs used to print the weather for every day of the coming year, and readers swore that they were right. A schoolteacher in Vermont tested one almanac against his own diary. It was right on about half of the days, which is what a person would score by tossing a coin. When he told his neighbors, they did not give up the almanac. Each could remember a storm that it had foretold, and none could remember a day on which it had promised sun and there was rain. The almanac's good name, he decided, rested on the fact that ______
+Q Which choice most logically completes the text?
++ its successes were remembered and its failures were not.
+- its readers had compared it carefully with their own diaries. || Chỉ thầy giáo làm việc ấy.
+- it was right more often about storms than about sunny days. || Người ta NHỚ những cơn bão nó đoán đúng; không có số liệu nào nói nó giỏi đoán bão.
+- its makers had tossed a coin in order to decide what to print. || Đồng xu chỉ là phép so sánh về tỉ lệ đúng.
+E Đúng một nửa như tung đồng xu, nhưng ai cũng chỉ nhớ lần đúng.
+#BOU M
+P The first escalator was not a staircase at all but a moving ______ built in 1896, it carried visitors at an amusement park on Coney Island to a height of about two meters.
++ belt; built
+- belt, built || Đọc tới "it carried" thì thành hai câu nối bằng phẩy: comma splice.
+- belt built || Thiếu dấu giữa hai mệnh đề độc lập.
+- belt, and, built || Dấu phẩy sau "and" cắt sai; phần chèn phải là ", built in 1896,".
+E Mệnh đề sau là "built in 1896, it carried visitors...": độc lập, nên chấm phẩy.
+#BOU M
+P Fig trees need tiny wasps to carry their pollen, and the wasps need the figs as a place to lay their ______ can live without the other.
++ eggs. Neither
+- eggs, neither || Lỗi comma splice.
+- eggs neither || Thiếu dấu giữa hai câu.
+- eggs, and, neither || Dấu phẩy sau "and" sai chỗ.
+E "Neither can live without the other" là một câu đầy đủ: cần dấu chấm.
+#BOU M
+P The inventor of Velcro, a Swiss engineer named George de ______ got the idea in 1941, when he looked through a microscope at the seeds that had stuck to his dog.
++ Mestral,
+- Mestral || Phần chèn "a Swiss engineer named..." mở bằng phẩy thì phải đóng bằng phẩy.
+- Mestral; || Chấm phẩy cắt chủ ngữ khỏi động từ "got".
+- Mestral: || Hai chấm cũng cắt chủ ngữ khỏi động từ.
+E "The inventor of Velcro, ..., got the idea": cần hai dấu phẩy quanh phần chèn.
+#BOU H
+P A stilt walker in the Landes region of France could cover a hundred kilometers in a day, or so travelers ______ shepherds there wore stilts because the ground was wet and because from that height they could see the whole flock.
++ claimed; the
+- claimed, the || Lỗi comma splice.
+- claimed the || Thiếu dấu; "claimed the shepherds" bị đọc nhầm thành tân ngữ.
+- claimed: and the || Hai chấm không đi với "and" để nối hai mệnh đề.
+E Hai mệnh đề độc lập: chấm phẩy.
+#FSS M
+P The set of fireworks that the town had ordered for its two hundredth birthday ______ in the harbor for three weeks while officials in two countries argued about which form had to be signed.
++ was held
+- were held || Chủ ngữ là "The set", số ít; "fireworks" nằm sau "of".
+- have been held || Số nhiều.
+- being held || Không phải động từ chính.
+E "The set... was held": số ít.
+#FSS M
+P In the seventeenth century, Dutch clockmakers learned to use a pendulum, and the best clocks, which had once lost fifteen minutes a day, now ______ no more than fifteen seconds.
++ lost
+- lose || "now" ở đây là "lúc ấy" trong quá khứ; động từ phải ở quá khứ.
+- have lost || Hiện tại hoàn thành không khớp với mốc thế kỷ 17.
+- losing || Không phải động từ chính.
+E Khung thời gian là thế kỷ 17: "learned... now lost".
+#FSS H
+P To find out how old the olive tree is without cutting it down, ______ They will bore into the trunk with a hollow drill no thicker than a pencil, count the rings in the core, and close the hole with wax.
++ scientists will take a thin sample of its wood.
+- a thin sample of its wood will be taken. || Mẫu gỗ không tự "find out"; người làm phải là chủ ngữ.
+- its wood will be sampled by scientists. || Chủ ngữ là "its wood".
+- it is necessary to take a thin sample of its wood. || "They" ở câu sau không có từ nào để chỉ tới, và chủ thể của "To find out" bị thiếu.
+E Người muốn "find out" là các nhà khoa học; câu sau cũng dùng "They".
+#TRA M
+P Motorcycles use less fuel than cars, and it is easy to conclude that they are cleaner. ______ many of them release more of certain harmful gases for each kilometer that they travel, because they are too small to carry the equipment that cleans a car's exhaust.
++ In fact,
+- Therefore, || Việc thải nhiều khí không phải hệ quả của việc tốn ít xăng.
+- For instance, || Câu sau trái với kết luận "cleaner", không minh họa nó.
+- In addition, || Không cùng chiều với ý trước.
+E "it is easy to conclude" báo kết luận ấy sai: In fact.
+#TRA M
+P Sailors once told of a bird that slept on the wing, and scientists did not believe them. In 2016, researchers fastened small recorders to the heads of frigate birds. ______ they found that the birds did sleep while they were flying, though for only about forty minutes a day and often with one half of the brain at a time.
++ Sure enough,
+- Even so, || Không có ý nhượng bộ: kết quả xác nhận lời thủy thủ.
+- By contrast, || Không có hai điều trái nhau; phát hiện khớp với chuyện kể.
+- Until then, || Phát hiện đến SAU khi gắn máy, không phải trước.
+E Kết quả đúng như lời thủy thủ kể: Sure enough.
+#TRA H
+P Bonsai trees are often thought to be a special kind of small tree. They are not: a bonsai maple is an ordinary maple whose roots and branches have been cut for years. ______ a seed from a bonsai, if it is planted in the garden and left alone, will grow as tall as any other tree of its kind.
++ That is why
+- Instead of this, || Câu sau không nêu một lựa chọn thay thế.
+- Except that || Câu sau hợp với câu trước, không phải ngoại lệ.
+- As long as || Biến câu sau thành mệnh đề điều kiện thiếu vế chính.
+E Vì là cây thường bị cắt tỉa, nên hạt của nó mọc thành cây cao: quan hệ lý do.
+#SYN M
+N The crossword puzzle was invented by Arthur Wynne, an editor at a New York newspaper.
+N The first one was printed in December 1913.
+N It had the shape of a diamond and was called a "word-cross."
+N A mistake in printing later changed the name to "cross-word."
+N Newspapers in many countries now print crosswords every day.
+Q The student wants to explain how the crossword got its present name. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Arthur Wynne's puzzle was called a "word-cross" until a mistake in printing changed the name to "cross-word."
+- The first crossword, which was invented by an editor at a New York newspaper, was printed in December 1913. || Nói về lúc ra đời, không nói về tên.
+- The first crossword had the shape of a diamond, unlike the crosswords that newspapers now print every day. || Nói về hình dạng.
+- Arthur Wynne, an editor at a New York newspaper, called the puzzle that he had invented a "word-cross." || Chỉ có tên cũ, chưa cho biết tên nay từ đâu.
+E "how... got its present name": tên cũ VÀ lỗi in đã đổi tên.
+#SYN H
+N Rickshaws are small carriages for one or two passengers.
+N In many Asian cities, drivers pull or pedal them.
+N Electric rickshaws carry passengers faster and are less tiring for drivers.
+N The batteries of many electric rickshaws contain lead.
+N Old batteries that are not recycled safely can poison the soil.
+Q The student wants to present both an advantage and a disadvantage of electric rickshaws. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Electric rickshaws are less tiring for drivers, but the lead in their old batteries can poison the soil if it is not recycled safely.
+- Rickshaws, which are small carriages for one or two passengers, are pulled, pedaled, or driven by electricity. || Không nêu lợi hay hại.
+- Electric rickshaws carry passengers faster than rickshaws that are pulled or pedaled, and they are less tiring for drivers. || Hai mặt lợi, không có mặt hại.
+- Many electric rickshaws have batteries that contain lead, and old batteries can poison the soil if they are not recycled safely. || Chỉ có mặt hại.
+E Cần cả hai: đỡ mệt cho người lái VÀ chì trong ắc quy cũ có thể làm độc đất.

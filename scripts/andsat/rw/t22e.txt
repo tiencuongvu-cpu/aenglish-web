@@ -1,0 +1,216 @@
+#WIC M
+P Cheap glasses were first sold in drugstores in the 1890s, and doctors were alarmed. People would ruin their eyes, they said, by choosing for themselves. In fact, the glasses did no harm, and they let millions of people go on reading and sewing who could not have paid a doctor. The doctors were not ______ in their concern, for some eye diseases can be caught only by an examination. But they had asked what the poor might lose and not what they had already lost.
++ insincere
+- successful || Thành công: "for some eye diseases..." là lý do cho sự lo lắng, không nói về thành công.
+- alone || Đơn độc: không có ai khác cùng lo được nhắc tới.
+- brief || Ngắn: không liên quan.
+E "for some eye diseases can be caught only by an examination" cho thấy lo lắng của họ có cơ sở thật: not insincere.
+#WIC M
+P The sourdough bread of San Francisco is supposed to owe its taste to the city's fog. Bakers who moved away used to say that the bread was never the same. A study of five hundred jars of dough from four continents could not find the fog's work. Jars from the same city were often quite different, while two from opposite sides of the world might be nearly the same. What the study could not ______, one of its authors admitted, was why everyone who left the city missed the bread.
++ explain
+- prove || Chứng minh: "prove was why everyone..." sai nghĩa; việc họ nhớ bánh không bị nghi ngờ.
+- ignore || Bỏ qua: tác giả đang thừa nhận một điều chưa trả lời được.
+- repeat || Lặp lại: không hợp với "why".
+E "why everyone... missed the bread": điều chưa giải thích được, explain.
+#WIC M
+P Trapdoor spiders dig a hole, line it with silk, and close it with a lid of earth so well made that a person can stand beside it and see nothing. There the spider waits. Some never leave. One female in Australia was visited by scientists every year from 1974, and she was always in the same hole. When she died in 2016, she was forty-three. A spider that hunted in the open would have had a more ______ life, no doubt, and a much shorter one.
++ eventful
+- useful || Có ích: đoạn không so sánh ích lợi.
+- quiet || Yên tĩnh: đó là đời của con nhện trong hang.
+- ordinary || Bình thường: không phải điều đối lập với việc nằm yên 43 năm.
+E Đối lập với cả đời nằm trong một cái hang: đời nhiều biến cố hơn, eventful.
+#WIC H
+P The people of Mesa Verde in Colorado built their villages beneath the cliffs, and they left them in about 1300. Older books say that they "vanished." The word annoys the Pueblo people of New Mexico, who are descended from them and have never been hard to find. There had been a long drought, the villagers walked south, and they took their songs and their ways of making pots with them. To say that they vanished is to ______ the point of view of the empty house.
++ adopt
+- dispute || Phản đối: người nói "vanished" chính là đang đứng ở góc nhìn ấy.
+- soften || Làm nhẹ đi: nói "vanished" không làm dịu góc nhìn nào mà chấp nhận trọn góc nhìn ấy.
+- improve || Cải thiện: vô lý với "point of view".
+E Từ ngôi nhà bỏ hoang mà nhìn thì họ "biến mất": dùng từ ấy là nhận lấy góc nhìn của ngôi nhà, adopt.
+#WIC H
+P Two teachers taught the same course from the same book. The first told her students on the opening day that the subject was hard and that many of them would fail. The second said that the subject was hard and that he would be in his office every afternoon. At the end of the year, the marks of the two classes were nearly the same. What differed was the number of students who chose to go on with the subject: nine in the first class and thirty-one in the second. A warning and an invitation may contain the same facts, but they are not ______.
++ interchangeable
+- accurate || Chính xác: cả hai đều đúng, "the subject was hard".
+- necessary || Cần thiết: kết quả cho thấy cách nói có tác động, không nói là không cần.
+- memorable || Đáng nhớ: đoạn không đo trí nhớ.
+E Cùng dữ kiện mà kết quả khác hẳn: không thể thay cho nhau, interchangeable.
+#TSP M
+P The following text is from Bram Stoker's 1897 novel Dracula. Jonathan Harker is writing in his journal while he is a guest in a strange castle. What manner of man is this, or what manner of creature is it in the semblance of man? I feel the dread of this horrible place overpowering me; I am in fear—in awful fear—and there is no escape for me; I am encompassed about with terrors that I dare not think of.
+Q Which choice best states the main purpose of the text?
++ To convey a character's growing horror at the place where he finds himself
+- To describe the way in which a character plans to get out of a strange castle || "there is no escape for me": không có kế hoạch nào.
+- To show that a character has learned who his host is and where he comes from || Ông vẫn đang hỏi "What manner of man is this".
+- To suggest that a character is ashamed of having written about his fear || Ông viết thẳng, không tỏ ra xấu hổ.
+E "dread", "in awful fear", "no escape", "encompassed about with terrors": nỗi kinh hoàng dồn dập.
+#TSP M
+P A lake in Indonesia turned from blue to red in 2016, and visitors blamed the ghosts that are said to live in it. Scientists had a different answer. Gas rises from the volcano beneath the lake and changes the chemistry of the water, and with it the color. **There are three lakes on the same mountain, and each of them changes on its own.** One may be green while another is black. The people of the village below do not quarrel with the scientists. The ghosts, they say, are of three kinds, and it is natural that they should not agree.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It gives a fact for which the villagers offer an explanation of their own.
+- It gives evidence that the scientists were wrong about the volcano. || Dân làng "do not quarrel with the scientists", và câu này không bác bỏ gì.
+- It explains why gas from the volcano changes the color of the water. || Cơ chế đã nói ở câu trước.
+- It shows that visitors had confused one of the lakes with another. || Không có sự nhầm lẫn nào.
+E Ba hồ đổi màu độc lập; cuối đoạn, dân làng giải thích: ba loại hồn ma không đồng ý với nhau.
+#CTC H
+P1 To find out whether a dog understands a word, ask it to fetch. Dogs that are told "ball" and bring the ball, not the shoe, know what the word means.
+P2 A dog called Biscuit brought the right toy nine times in ten when his owner asked for it. We then asked the owner to wear dark glasses and to keep her head still. Biscuit now brought the right toy about as often as he would have by chance. When she took off the glasses, he was clever again.
+Q Based on the texts, what do the observations in Text 2 suggest about the test in Text 1?
++ That a dog may pass it by following a person's eyes rather than by understanding the word
+- That a dog may fail it because the word that is used is one that it has never heard || Biscuit nghe cùng các từ ấy và làm được khi cô không đeo kính.
+- That a dog may pass it only when it is asked to fetch a toy that it likes || Không nói gì về sở thích.
+- That a dog may fail it because it is afraid of people who wear dark glasses || Nó vẫn mang đồ chơi về, chỉ là chọn như ngẫu nhiên.
+E Che mắt và giữ yên đầu thì nó chỉ đoán mò: nó dựa vào ánh mắt chủ, không dựa vào từ.
+#CID H
+P The following text is from Sara Teasdale's 1918 poem "There Will Come Soft Rains," which describes nature after a war. "Not one would mind, neither bird nor tree / If mankind perished utterly; / And Spring herself, when she woke at dawn, / Would scarcely know that we were gone."
+Q Based on the text, how would nature respond if human beings disappeared?
++ It would hardly notice the change.
+- It would be glad that the war had come to an end. || "would scarcely know": không vui cũng không buồn.
+- It would feel the loss only when spring came. || Mùa xuân cũng gần như không biết.
+- It would slowly perish in the same way. || Chim, cây và mùa xuân vẫn tiếp tục.
+E "Not one would mind" và "Would scarcely know that we were gone".
+#CID M
+P Seaweed soup was an ordinary dish in Japan until a chemist named Kikunae Ikeda asked what made it taste so good. The taste was not sweet, sour, salty, or bitter. In 1908, he found that it came from a substance called glutamate, and he gave the taste a name, umami. Western scientists were slow to accept a fifth taste. Many thought that glutamate only made other tastes stronger. Then, in about 2000, researchers found cells on the human tongue that respond to glutamate and to little else. Ikeda had been dead for more than sixty years.
+Q Which choice best states the main idea of the text?
++ Ikeda identified a fifth taste that was fully accepted only long after his death.
+- Ikeda showed that the cells of the human tongue respond to five different tastes. || Các tế bào được tìm thấy khoảng năm 2000, sau khi ông mất.
+- Ikeda invented a new kind of soup that was sweet, sour, salty, and bitter. || Súp rong biển đã có sẵn.
+- Ikeda believed that glutamate had no taste of its own but made others stronger. || Đó là ý của nhiều nhà khoa học phương Tây.
+E 1908 tìm ra, phương Tây chậm chấp nhận, khoảng 2000 mới có bằng chứng.
+#COT H
+P Tundra swans of one group fly each autumn to a bay where there is little left to eat, although a second bay nearby has plenty. Ecologist Sanna Lindqvist claims that young swans learn the way to the poor bay from their parents and that the habit has lasted since a time when the bay was rich in food.
+Q Which finding, if true, would most directly support Lindqvist's claim?
++ Young swans that were raised by hand and set free with no older birds flew to the bay that had plenty.
+- Young swans that flew with their parents to the poor bay weighed less in spring than they had in autumn. || Cho thấy vịnh nghèo thức ăn, không cho thấy vì sao chúng tới đó.
+- Older swans that flew to the poor bay spent more time looking for food than swans elsewhere did. || Cũng chỉ nói về hậu quả.
+- Swans of a second group, whose parents had never seen either bay, were found at both of them. || Không cho biết con non học từ ai.
+E Không có chim lớn dẫn đường thì chim non tự chọn vịnh nhiều thức ăn: đường tới vịnh nghèo là do học từ bố mẹ.
+#COT H
+P "The Lady of Shalott" is an 1842 poem by Alfred, Lord Tennyson about a woman in a tower who may see the world only as it is reflected in a mirror. A student claims that the Lady grows tired of seeing life only indirectly.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Or when the moon was overhead, / Came two young lovers lately wed: / 'I am half sick of shadows,' said / The Lady of Shalott."
+- "There she weaves by night and day / A magic web with colours gay. / She has heard a whisper say, / A curse is on her if she stay" || Công việc và lời nguyền, chưa có sự chán nản.
+- "And moving thro' a mirror clear / That hangs before her all the year, / Shadows of the world appear." || Cho biết nàng nhìn qua gương, chưa cho biết nàng chán.
+- "Four gray walls, and four gray towers, / Overlook a space of flowers, / And the silent isle imbowers / The Lady of Shalott." || Tả nơi ở.
+E "half sick of shadows": chán những cái bóng, tức là đời sống chỉ thấy qua gương.
+#COQ H
+T Average Number of Words Learned in a Week by Two Groups of Students
+G line
+R Day|Studied every day|Studied on day 1 only
+R Day 1|8|40
+R Day 7|45|31
+R Day 21|41|12
+P Two groups of students studied the same fifty words for the same total time. One group studied for ten minutes a day for seven days, and the other studied for seventy minutes on the first day only. A visitor who tested both groups that evening would have advised every student to do all the work at once. The teacher asked the visitor to come back in three weeks. By then, she said, the advice would look foolish: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ on day 21, students who had studied every day knew an average of 41 words, and those who had studied on day 1 only knew just 12.
+- on day 1, students who had studied on that day only knew an average of 40 words, and those who were studying every day knew only 8. || Đây là điều khiến người khách khuyên sai.
+- the number of words known by students who studied every day rose from 8 on day 1 to 45 on day 7. || Mới tới ngày 7 và chỉ nói một nhóm.
+- on day 7, students who had studied every day knew more words than those who had studied on day 1 only did. || Đúng, nhưng chưa phải "in three weeks".
+E "in three weeks" là ngày 21: 41 so với 12.
+#INF M
+P Many moths can hear the high calls of bats, and when they hear one, they fold their wings and drop to the ground. On one far island there have never been any bats. The moths there came from the mainland long ago. Researchers played the call of a bat to moths from both places. The mainland moths dropped at once, but the island moths flew on, although tests of their ears showed that they could hear the call perfectly well. The island moths, it seems, have ______
+Q Which choice most logically completes the text?
++ lost the habit of fleeing from a danger that they never meet.
+- lost the ability to hear the high calls that bats make. || "they could hear the call perfectly well".
+- learned to tell a recording from the call of a real bat. || Chúng chưa từng gặp dơi thật.
+- learned to escape from bats without dropping to the ground. || Trên đảo không có dơi.
+E Vẫn nghe được mà không phản ứng, và đảo không có dơi: thói quen chạy trốn đã mất.
+#INF H
+P A company gave each new worker an older one to answer questions. After a year, it found that those who had asked the most questions were the ones who now worked best, and a manager proposed that all new workers should be made to ask at least five a day. The rule was tried in one office. The new workers there asked their five questions, many of them about where the coffee was, and at the end of the year they worked no better than those in other offices. In the first year, it would appear, the questions had been ______
+Q Which choice most logically completes the text?
++ a sign of the workers' interest and not the cause of their success.
+- a cause of the workers' success that the older workers had overlooked. || Khi bắt hỏi nhiều thì không ai làm tốt hơn.
+- so many that the older workers had no time to do their own work. || Không có dữ kiện này.
+- about the same things as the questions that were asked under the rule. || Dưới quy định thì họ hỏi cho có.
+E Bắt hỏi mà không tốt hơn: câu hỏi chỉ là dấu hiệu của người ham học, không tự tạo ra thành công.
+#BOU M
+P The great stone city of Göbekli Tepe, in Turkey, is about eleven thousand years ______ is older than writing, older than the wheel, and older, perhaps, than farming.
++ old. It
+- old, it || Lỗi comma splice.
+- old it || Thiếu dấu giữa hai câu.
+- old and, it || Dấu phẩy phải đứng trước "and".
+E Hai câu độc lập: dấu chấm.
+#BOU M
+P Calligraphers in China use four things, which are known as the treasures of the ______ the brush, the ink, the paper, and the stone on which the ink is ground.
++ study:
+- study; || Sau chấm phẩy phải là mệnh đề độc lập, không phải danh sách.
+- study || Thiếu dấu giới thiệu danh sách.
+- study, and || "and" nối danh sách vào như một thứ nữa, sai nghĩa.
+E Mệnh đề đầy đủ rồi tới danh sách: hai chấm.
+#BOU H
+P The horseshoe crab, which is not a ______ blood that is blue and that thickens at the least trace of bacteria, and hospitals have used it for decades to test whether medicines are clean.
++ crab, has
+- crab has || Mệnh đề "which is not a crab" mở bằng phẩy thì phải đóng bằng phẩy.
+- crab; has || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- crab, and has || "and" khiến câu chính mất động từ đầu tiên của nó.
+E "The horseshoe crab, which is not a crab, has blood...".
+#BOU H
+P The first typewriters wrote only in capital ______ the writer's page was hidden inside the machine, so that a mistake was not discovered until four lines later.
++ letters, and
+- letters, || Lỗi comma splice.
+- letters and, || Dấu phẩy phải đứng trước "and".
+- letters; and, || Dấu phẩy sau "and" sai chỗ.
+E Hai mệnh đề độc lập: phẩy + and.
+#FSS M
+P The taste of the sauces that my aunts used to make every August, when the whole yard was full of tomatoes, ______ harder to describe than the arguments that went with them.
++ is
+- are || Chủ ngữ là "The taste", số ít; "sauces", "aunts", "tomatoes" đều không phải chủ ngữ.
+- were || Số nhiều.
+- being || Không phải động từ chính.
+E "The taste... is harder to describe".
+#FSS H
+P By the time the rescue boat reached the island, the four sailors ______ on birds' eggs and rainwater for nineteen days, and one of them had begun to teach the others Portuguese.
++ had been living
+- have been living || "By the time... reached" là mốc quá khứ, cần quá khứ hoàn thành.
+- are living || Hiện tại không hợp.
+- will have lived || Tương lai hoàn thành không hợp với "reached".
+E Kéo dài 19 ngày trước một mốc quá khứ, song song với "had begun": had been living.
+#FSS H
+P Built in 1902 for a visit that the king never made, ______ The ticket office is still there, and so is the red carpet, which was rolled up in a cupboard when the telegram arrived and has not been unrolled since.
++ the station has served one family of goats and a painter.
+- one family of goats and a painter have used the station. || Đàn dê và họa sĩ không được xây năm 1902.
+- nobody but a painter has made much use of the station. || "nobody" không phải thứ được xây.
+- its only users have been one family of goats and a painter. || "users" không phải thứ được xây.
+E Vật "Built in 1902" là nhà ga: "the station" phải đứng ngay sau dấu phẩy.
+#TRA M
+P It seems obvious that an escalator will carry more people if some of them walk up it while the others stand on the right. ______ a test at a London railway station found that this is not so. When everyone was asked to stand, on both sides, the long escalators carried nearly a third more people in an hour, because few passengers want to walk so far and half of each step had been going to waste.
++ Surprisingly, though,
+- For this reason, || Kết quả thử nghiệm trái với điều "obvious", không phải hệ quả của nó.
+- In the same way, || Hai ý trái nhau.
+- To begin with, || Không mở đầu một danh sách.
+E "It seems obvious" rồi "this is not so": điều bất ngờ, Surprisingly, though.
+#TRA H
+P The oldest known joke, according to one group of researchers, is almost four thousand years old, and it is about a wife. It is not funny now. ______ it is hard to be sure that it was funny then. Most of what we call the jokes of the ancient world are known to be jokes only because somebody wrote them in a list with others that seem to be.
++ For that matter,
+- By contrast, || Câu sau cùng chiều (cũng nghi ngờ là nó buồn cười), không tương phản.
+- As a result, || Việc nay không buồn cười không khiến xưa cũng vậy.
+- For instance, || Câu sau không phải ví dụ.
+E Nay không buồn cười; mà nói cho đúng, xưa cũng chưa chắc: For that matter.
+#TRA H
+P To make a room seem quieter, one can add a little noise. The hum of a fan covers the small sounds, a step on the stairs or a door closing, that wake a light sleeper. It does not make those sounds any softer. ______ it makes them stand out less, and it is the difference between a sound and what surrounds it, not the sound alone, that wakes us.
++ Rather,
+- Nevertheless, || Câu sau không nhượng bộ mà nói rõ điều thật sự xảy ra thay cho điều vừa phủ nhận.
+- Likewise, || Không có điểm tương tự.
+- Therefore, || Không phải hệ quả của việc "không làm nhỏ đi".
+E "It does not... softer. Rather, it makes them stand out less": không phải A mà là B.
+#SYN M
+N Bessie Blount was a physical therapist who worked with soldiers wounded in World War II.
+N Some of the soldiers had lost the use of their arms.
+N She invented a device that let them feed themselves.
+N When a person bit down on a tube, the device delivered a mouthful of food.
+N She later became an expert on handwriting.
+Q The student wants to describe how Blount's invention worked. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Blount's device delivered a mouthful of food whenever the person who was using it bit down on a tube.
+- Blount, who worked with soldiers wounded in World War II, invented a device that let some of them feed themselves. || Cho biết để làm gì, không cho biết hoạt động thế nào.
+- Blount invented her device for soldiers who had lost the use of their arms during World War II. || Nói dành cho ai.
+- Blount was a physical therapist and an inventor who later became an expert on handwriting. || Nói về con người bà.
+E "how... worked": cắn vào ống thì máy đưa một miếng thức ăn.
+#SYN H
+N Lewis Latimer was a Black inventor and draftsman who lived from 1848 to 1928.
+N He drew the plans for Alexander Graham Bell's telephone patent.
+N The first electric lamps burned out after a few hours or days.
+N In 1882, Latimer received a patent for a better way of making the carbon threads that glowed inside the lamps.
+N Lamps made in this way lasted longer and cost less.
+Q The student wants to emphasize the importance of Latimer's 1882 patent to people who used electric lamps. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The first electric lamps burned out within hours or days, but those made by the method that Latimer patented in 1882 lasted longer and cost less.
+- Lewis Latimer, who had drawn the plans for the patent of Bell's telephone, received a patent of his own in 1882. || Không nói bằng sáng chế có ích gì cho người dùng đèn.
+- In 1882, Latimer patented a better way of making the carbon threads that glowed inside electric lamps. || Cho biết nó là gì, chưa nói lợi ích cho người dùng.
+- Before Latimer received a patent in 1882, people who used electric lamps had to replace them after a few hours or days. || Chỉ có tình trạng trước đó, không nói bằng sáng chế đã thay đổi gì.
+E Tầm quan trọng với người dùng: từ cháy sau vài giờ tới bền hơn và rẻ hơn.

@@ -1,0 +1,216 @@
+#WIC H
+P Naked mole rats live in the dark, feel little pain, and can go for eighteen minutes without oxygen. What interests biologists most, however, is that they do not seem to grow old. In nearly every mammal, the chance of dying in a given year rises steadily with age; a mouse of three is far more likely to die than a mouse of one. For a naked mole rat, the chance at thirty appears to be about what it was at two. The animals do die, of accidents, fights, and infections, but not in the way that would lead one to say that age had ______ them.
++ enfeebled
+- isolated || Cô lập: đoạn nói về nguy cơ chết theo tuổi, không nói về sống tách bầy.
+- fortified || Làm mạnh thêm: "not in the way that... age had fortified them" đi ngược ý, vì tuổi không ai chờ sẽ làm mạnh lên.
+- deceived || Đánh lừa: không liên quan.
+E Chuột già không dễ chết hơn chuột trẻ: tuổi tác không làm chúng yếu đi, enfeebled.
+#WIC H
+P When a prize was offered for the best new flag, the jury received 3,400 designs, and its chair expected the choice to be difficult. It was difficult for an unexpected reason. The designs were not too various but too much alike. Mountains, rivers, and a rising sun appeared in most of them, often in the same corner, and jurors who had looked at two hundred in a morning could not say after lunch which they had admired. The public had been invited to show its imagination and had shown, with great ______, that it had only one.
++ unanimity
+- reluctance || Miễn cưỡng: 3.400 người tự nguyện gửi bài.
+- originality || Độc đáo: ngược với "too much alike".
+- secrecy || Bí mật: không ai giấu gì.
+E Ai cũng vẽ núi, sông, mặt trời: đồng lòng tới mức buồn cười, unanimity.
+#WIC H
+P Critics complained that the translator had ______ the poem. In the original, they said, the farmer speaks as farmers do, with jokes that would not be printed today, whereas in her version he might be a retired professor. The translator answered in a preface to the second edition. She had not cleaned anything, she wrote. Two centuries of dictionaries had done so before her, each marking the ruder meanings as "doubtful" and the next leaving them out. She had since gone back to the oldest one, and she invited her critics to meet the farmer again.
++ sanitized
+- abridged || Rút ngắn: lời chê về giọng điệu, không về độ dài.
+- plagiarized || Đạo văn: không ai nói bà chép của người khác.
+- embellished || Tô điểm: gần, nhưng "She had not cleaned anything" cho biết lời chê là đã "làm sạch".
+E "cleaned", "ruder meanings... leaving them out": bị chê đã tẩy sạch những chỗ thô, sanitized.
+#WIC X
+P An engineer who inspects old dams told me that the frightening ones are not the ones with cracks. A crack is candid. It can be measured in April and again in October, and it either grows or does not. What she dislikes is a dam about which there is nothing to say: a smooth gray face, a file of satisfactory reports, and a single line, forty years old, noting that one of the drains was found to be dry. A drain in a dam ought to be a little wet. The silence of such a structure is not ______, she said, and she sends for the divers.
++ reassuring
+- deliberate || Cố ý: đập không có ý định gì.
+- unusual || Bất thường: cô không nói nó hiếm; điều cô nói là nó đáng lo.
+- permanent || Vĩnh viễn: không liên quan tới việc gọi thợ lặn.
+E Đập có vẻ hoàn hảo lại làm cô lo và gọi thợ lặn: sự im lặng ấy không làm yên lòng, reassuring.
+#WIC X
+P It is sometimes said against the novelist that nothing in her books is explained. A man leaves the table, and three chapters later we learn from a servant that he has sold the house. Readers who want reasons must supply them. But the charge of obscurity will not hold, for each separate sentence could be understood by a child. The difficulty lies between the sentences, where the author has taken something out and has not told us that she has done so. Her prose is ______; it is her silences that are hard.
++ limpid
+- verbose || Dài dòng: bà lược bỏ, không kể thừa.
+- cryptic || Khó hiểu: "each separate sentence could be understood by a child".
+- ornate || Hoa mỹ: không có dấu hiệu về lối viết trang sức.
+E Từng câu trẻ con cũng hiểu: văn trong sáng, limpid; cái khó là những chỗ bà im lặng.
+#TSP H
+P The following text is from Abraham Lincoln's 1863 Gettysburg Address, given at the dedication of a cemetery for soldiers. But, in a larger sense, we can not dedicate—we can not consecrate—we can not hallow—this ground. The brave men, living and dead, who struggled here, have consecrated it, far above our poor power to add or detract. The world will little note, nor long remember what we say here, but it can never forget what they did here.
+Q Which choice best states the main purpose of the text?
++ To suggest that the soldiers' actions have already accomplished what the speakers at the ceremony had come to do
+- To suggest that the ceremony should be put off until the living can add something to what the soldiers did || Ông nói người sống không đủ sức thêm bớt, không đề nghị hoãn.
+- To express regret that the world will soon forget the soldiers who struggled in this place || Thế giới "can never forget what they did here"; cái bị quên là lời nói.
+- To ask those who are present to make sure that the words spoken at the ceremony are remembered || Ông nói lời ở đây sẽ ít được nhớ tới.
+E "we can not consecrate... The brave men... have consecrated it": việc họ tới để làm thì binh sĩ đã làm rồi.
+#TSP H
+P A student in Tanzania named Erasto Mpemba noticed in 1963 that a hot mixture for ice cream froze sooner than a cold one, and he asked his teacher why. He was told that he must be confused. He asked again when a physicist visited the school, and the physicist, to his credit, went home and tried it. **The effect that they described together now bears the student's name, and nobody is sure that it exists.** Some laboratories find it and others do not, depending on the container, the water, and what is meant by "frozen." Mpemba's question has therefore outlived both his teacher's answer and the physicist's. It was a better question than it looked.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It reports both the recognition that an observation received and the uncertainty that still surrounds it.
+- It reveals that a student's observation has been shown to be the result of a mistake. || "nobody is sure" khác với đã chứng minh là sai.
+- It explains why a teacher had been right to tell a student that he was confused. || Tác giả đứng về phía câu hỏi của cậu.
+- It criticizes a physicist for having taken credit for a discovery that was made by a student. || Hiệu ứng mang tên cậu; "to his credit" là lời khen.
+E Hai vế: mang tên cậu học sinh (được công nhận) và không ai chắc nó có thật (còn bất định).
+#CTC H
+P1 The best way to reduce litter in a park is to put out more bins. Most people would rather not drop their rubbish on the grass, but few will carry it for more than fifty steps.
+P2 When the city took every bin out of two of its parks, the managers expected the worst. In the first, near a railway station, litter doubled. In the second, which is reached by a long walk and used by the same few hundred families, there was less litter than before. Visitors had begun to take their rubbish home, and some took other people's.
+Q Based on the texts, how do the results described in Text 2 bear on the advice in Text 1?
++ They suggest that the advice may hold where most visitors are strangers passing through but not where they feel that a park is their own.
+- They suggest that the advice is mistaken, since the removal of bins led to less litter in the parks where it was tried. || Chỉ ở một trong hai công viên; ở công viên kia rác tăng gấp đôi.
+- They suggest that the advice is sound in all parks, since visitors to the second park had to carry their rubbish for a long way. || Công viên thứ hai ít rác hơn khi KHÔNG có thùng, trái lời khuyên.
+- They suggest that the advice would hold in the second park if its visitors were willing to carry rubbish for more than fifty steps. || Họ đã mang rác về tận nhà mà không cần thùng.
+E Công viên gần ga (người qua đường): bỏ thùng thì rác gấp đôi, hợp lời khuyên. Công viên của vài trăm gia đình quen: ngược lại.
+#CID H
+P The following text is from A. E. Housman's 1896 poem "Loveliest of trees, the cherry now." "Now, of my threescore years and ten, / Twenty will not come again, / And take from seventy springs a score, / It only leaves me fifty more. / And since to look at things in bloom / Fifty springs are little room, / About the woodlands I will go / To see the cherry hung with snow." (A score is twenty.)
+Q Based on the text, why does the speaker decide to go to the woodlands?
++ He considers that even a long remaining life offers few chances to see the trees in bloom.
+- He believes that he has only one more spring in which to see the trees in bloom. || Ông tính còn năm mươi mùa xuân.
+- He is now an old man who wishes to see again what he saw when he was twenty. || Ông đang hai mươi: "Twenty will not come again" trong bảy mươi năm.
+- He has been told that the trees bloom only once in the course of fifty years. || Cây nở mỗi mùa xuân; năm mươi là số mùa xuân còn lại.
+E Bảy mươi trừ hai mươi còn năm mươi, mà "Fifty springs are little room" để ngắm hoa: vẫn là ít.
+#CID H
+P The archerfish shoots down insects by spitting a jet of water at them from below the surface. It must allow for the bending of light, which makes the insect appear to be where it is not, and it does. More remarkable is what the jet does on its way. The fish changes the shape of its mouth while it is spitting, so that the last of the water leaves faster than the first. The rear of the jet catches up with the front at just about the moment of impact, and the insect is struck by one heavy drop. A fish that has to aim at a greater height delays the meeting. No muscle in its body could strike so hard; the blow is put together in the air.
+Q Which choice best states the main idea of the text?
++ By controlling how water leaves its mouth, the archerfish delivers a blow whose force comes from the way in which the jet gathers itself in flight.
+- By allowing for the bending of light, the archerfish is able to strike insects that appear to be in a different place from where they are. || Đúng nhưng chỉ là câu dẫn; "More remarkable" chuyển sang ý chính.
+- By using muscles that are stronger than those of other fish, the archerfish is able to strike insects that are far above the surface. || "No muscle in its body could strike so hard".
+- By spitting several heavy drops one after another, the archerfish makes up for the difficulty of aiming at a greater height. || Chỉ một giọt nặng; ở độ cao lớn hơn nó hoãn thời điểm nước gặp nhau.
+E Ý chính: phần nước sau đuổi kịp phần trước ngay lúc chạm; cú đánh "is put together in the air".
+#COT H
+P Leafcutter ants carry pieces of leaves to their nests, often with a much smaller ant riding on the leaf. It was once supposed that the small ants were saving their strength. Entomologist Beatriz Fontes claims that they ride in order to protect the carrier, whose jaws are busy holding the leaf, from flies that try to lay eggs on its head.
+Q Which finding, if true, would most directly support Fontes's claim?
++ Many more small ants rode on leaves at the hours when the flies were active than at the hours when they were not, though as many leaves were carried in both.
+- Small ants that rode on leaves reached the nest sooner than small ants of the same size that walked beside the carriers. || Hợp với giả thuyết cũ: đỡ tốn sức.
+- Carriers whose leaves bore a small ant walked more slowly than carriers of leaves of the same size that bore none. || Cho thấy cái giá phải trả, chưa cho thấy mục đích bảo vệ.
+- The flies laid eggs on the heads of carriers more often than they did on the heads of the small ants that worked inside the nest. || Cho thấy kiến khuân bị tấn công, không nói kiến nhỏ có liên quan.
+E Nếu để chống ruồi thì phải nhiều vào giờ có ruồi, trong khi lượng lá như nhau.
+#COT H
+P Romeo and Juliet is a play by William Shakespeare from the 1590s about lovers whose families are enemies. A student claims that Juliet reasons that a person's name is separate from what the person really is.
+Q Which quotation from the play most effectively illustrates the student's claim?
++ "What's in a name? that which we call a rose / By any other name would smell as sweet"
+- "O Romeo, Romeo! wherefore art thou Romeo? / Deny thy father and refuse thy name" || Nàng than về cái tên và mong chàng bỏ nó, chưa lập luận rằng tên tách khỏi con người.
+- "My bounty is as boundless as the sea, / My love as deep; the more I give to thee, / The more I have, for both are infinite." || Nói về tình yêu vô hạn.
+- "My only love sprung from my only hate! / Too early seen unknown, and known too late!" || Nỗi đau khi biết chàng là con nhà thù.
+E Hoa hồng gọi tên khác vẫn thơm: bản chất không nằm ở tên gọi. Đó là một lập luận.
+#COQ H
+T Mean Wait and Share of Callers Who Hung Up, by Message Played
+R Message|Mean wait (minutes)|Hung up (percent)
+R Music only|6.1|34
+R "Your call is important"|6.0|37
+R Estimated wait|6.2|18
+R Place in line, updated|7.9|15
+P A company believed that callers hang up because they are kept waiting too long, and it planned to hire more people to answer the telephone. Before it did so, it tried four different messages on callers who were waiting. The adviser who had arranged the trial thought that the company had mistaken its problem. What callers cannot bear, she argued, is not so much waiting as not knowing how long they will wait. The strongest evidence came from the callers who were told their place in line, because ______
+Q Which choice most effectively uses data from the table to complete the adviser's argument?
++ they waited longer than any other group, at 7.9 minutes, and yet only 15 percent of them hung up, the smallest share of all.
+- they were less likely to hang up than callers who were given an estimated wait, of whom 18 percent hung up after waiting for 6.2 minutes. || Cả hai nhóm đều được cho biết thông tin, nên so sánh này không cho thấy vai trò của việc biết.
+- 34 percent of the callers who heard only music hung up, although they waited for 6.1 minutes, which was less than the longest wait. || Nói về nhóm khác, không phải nhóm được báo vị trí.
+- they waited for 7.9 minutes, which suggests that more people were needed to answer the telephone while that message was being played. || Ủng hộ kế hoạch thuê người của công ty, trái ý bà.
+E Chờ LÂU nhất mà bỏ máy ÍT nhất: thời gian chờ không phải nguyên nhân chính.
+#INF H
+P Kimchi, the Korean dish of salted and seasoned cabbage, turns sour as bacteria in the jar make acid. A cook who wished to know where the bacteria came from prepared three jars. In the first, she used cabbage, garlic, and pepper as usual. In the second, she heated the cabbage enough to kill whatever lived on it but left the garlic and pepper alone. In the third, she heated the garlic and pepper but not the cabbage. The first and second jars turned sour within four days. The third was still sweet after two weeks. The bacteria that begin the work, she concluded, ______
+Q Which choice most logically completes the text?
++ are brought to the jar chiefly by the garlic and pepper.
+- are brought to the jar chiefly by the cabbage. || Lọ hai đun bắp cải mà vẫn chua; lọ ba giữ bắp cải sống mà không chua.
+- live on all three of the ingredients in nearly equal numbers. || Khi đó lọ ba (bắp cải sống) cũng phải chua.
+- are able to survive the heat that she had used on the cabbage. || Lọ ba cho thấy đun làm mất vi khuẩn trên tỏi và ớt; giả định của thí nghiệm là đun giết hết.
+E Chua khi tỏi và ớt còn sống (lọ 1, 2), không chua khi chúng bị đun (lọ 3): nguồn vi khuẩn là tỏi và ớt.
+#INF X
+P Violins made by Antonio Stradivari are said to have a sound that no modern maker can equal. In a test, twenty-one players tried old Italian violins and new ones in a dim room, wearing dark goggles so that they could not tell which was which. Asked to choose the instrument that they would most like to take home, most chose a new one, and their guesses about which violins were old were no better than chance. The organizers were careful. They did not claim that the old violins were poor, or that players who praise them are insincere. They claimed that when players know that they are holding a Stradivari, some of what they hear ______
+Q Which choice most logically completes the text?
++ comes from what they know rather than from the violin.
+- is lost on them because they are thinking about its price. || Người biết thì khen nhiều hơn, không phải nghe kém đi.
+- could be heard by an audience only in a room that is dim. || Phòng tối để che đàn, không ảnh hưởng tới âm thanh.
+- is better than what they would hear from any modern violin. || Kết quả cho thấy khi không biết, đa số lại chọn đàn mới.
+E Không biết thì không phân biệt được và còn thích đàn mới; vậy phần hơn mà họ nghe khi biết là do cái tên.
+#BOU H
+P The Spanish friar who first described the city wrote that its streets were wider than those of Seville, that its markets were better ______ its people, who had never seen a horse, were less surprised by his than he was by their zoo.
++ ordered, and that
+- ordered; and that || Chuỗi ba mệnh đề "that" ngăn bằng phẩy ("Seville, that..."), nên mục cuối cũng dùng phẩy.
+- ordered and, that || Dấu phẩy phải đứng trước "and".
+- ordered. And that || Biến phần sau thành câu cụt.
+E Chuỗi: "that its streets..., that its markets..., and that its people...".
+#BOU H
+P Slow as it is, the clock in the tower has one ______ it has been wrong by the same eleven minutes for so long that the whole town allows for them.
++ virtue:
+- virtue, || Lỗi comma splice.
+- virtue || Thiếu dấu giữa hai mệnh đề độc lập.
+- virtue, that || "one virtue, that it has..." mở mệnh đề bằng phẩy sai cách và không giới thiệu được nội dung.
+E Phần sau nói rõ "one virtue" là gì: hai chấm.
+#BOU H
+P The bombardier beetle, when it is ______ mixes two chemicals in a chamber near its tail and fires the boiling result at its enemy in a stream of as many as five hundred bursts a second.
++ attacked,
+- attacked || Phần chèn "when it is attacked" mở bằng phẩy thì phải đóng bằng phẩy.
+- attacked; || Chấm phẩy cắt chủ ngữ khỏi động từ "mixes".
+- attacked: || Hai chấm cũng cắt chủ ngữ khỏi động từ.
+E "The bombardier beetle, when it is attacked, mixes...": cặp dấu phẩy.
+#BOU X
+P What the restorers found beneath the varnish, and what none of the letters that the painter wrote during those ______ was a second signature, in a different hand.
++ years had mentioned,
+- years had mentioned || Phần ", and what none of the letters... had mentioned," mở bằng phẩy nên phải đóng trước "was".
+- years, had mentioned || "that the painter wrote during those years" là phần cần thiết: không đặt phẩy trước "had", và lại thiếu phẩy trước "was".
+- years, had mentioned, || Dấu phẩy sau "years" tách chủ ngữ "none of the letters..." khỏi "had mentioned".
+E Bỏ phần chèn: "What the restorers found beneath the varnish... was a second signature".
+#FSS H
+P The bundle of letters that the two sisters had hidden behind the piano, along with a photograph and three foreign coins, ______ now to have been meant for the lawyer who was asked about it in 1931 and who swore that he had never received a thing.
++ appears
+- appear || Chủ ngữ là "The bundle", số ít; "letters", "sisters", "coins" đều không phải chủ ngữ.
+- have appeared || Số nhiều.
+- appearing || Không phải động từ chính.
+E "The bundle... appears": bỏ mệnh đề "that..." và cụm "along with...".
+#FSS H
+P The rule was simple: whoever broke a plate washed the rest. It had been in force for a month when my uncle, who had never been known to drop anything, ______ a dish through the window, bowed, and asked where the soap was kept.
++ threw
+- throws || Hiện tại không song song với "bowed", "asked".
+- had thrown || "had been in force... when" cần hành động xảy ra lúc ấy, quá khứ đơn, song song với "bowed".
+- throwing || Không phải động từ chính.
+E "when my uncle... threw..., bowed, and asked": ba động từ quá khứ đơn.
+#FSS X
+P Asked by a reporter why she had given her fortune to a school that had once refused to admit her, ______ Her answer was printed in the next day's paper, where it took up less room than the list of the buildings that now carry her name.
++ the inventor said only that somebody had to improve it.
+- the inventor's reply was only that somebody had to improve it. || Người được hỏi là bà, không phải "reply".
+- there was only the reply that somebody had to improve it. || "there" không phải người được hỏi.
+- it was only said by the inventor that somebody had to improve it. || "it" không phải người được hỏi.
+E "Asked by a reporter" tả người trả lời: "the inventor" phải đứng ngay sau dấu phẩy.
+#TRA H
+P In a well-known study, people who saw smoke coming into a room usually reported it at once if they were alone. If two others were in the room and did nothing, most people sat still. The study is often cited as proof that crowds make us callous. ______ those who sat still said afterward that they had looked at the others, seen no alarm, and concluded that there was no fire. They had not stopped caring. They had been given false information by three calm faces, one of which was their own.
++ That is not what the subjects reported:
+- The subjects themselves agreed: || Họ kể điều khác hẳn với "callous".
+- This is why the study has been repeated: || Phần sau không nói về việc lặp lại nghiên cứu.
+- The same is true of people who are alone: || Phần sau nói về người có bạn cùng phòng.
+E Cách hiểu phổ biến là "callous"; lời kể của người tham gia bác nó: họ kết luận nhầm là không có cháy.
+#TRA H
+P Damascus steel, the metal of the finest medieval swords, had a pattern like flowing water, and by about 1750 nobody was able to make it. It has been called a lost secret. ______ the smiths may have had no secret to lose. The ore that they used came from a few mines in India and held traces of other metals that made the pattern appear. When the mines gave out, smiths who did exactly what their fathers had done got a different result and could not have told anyone why.
++ But a secret must be known to somebody, and
+- A secret, however, is safest when it is written down, and || Phần sau không nói về việc ghi chép.
+- Since the secret was passed from father to son, || Trái với "may have had no secret to lose".
+- For this very reason, moreover, || Câu sau bác ý "lost secret", không phải hệ quả của nó.
+E Bí mật thì phải có người biết; các thợ rèn không biết quặng mới là mấu chốt, nên không có bí mật nào để mất.
+#TRA X
+P We are told to judge a decision by its results, and it sounds like common sense. A driver who goes home drunk and arrives safely has had a good result. ______ nobody would say that he had decided well. The trouble with results is that they are made partly of luck, and a person who learns only from results will learn from luck as readily as from skill. It is better to ask what the driver knew when he picked up his keys.
++ Even so,
+- Accordingly, || Không ai khen quyết định ấy: trái chiều, không phải hệ quả.
+- In other words, || Câu sau không diễn đạt lại "good result".
+- What is more, || Câu sau không cộng thêm mà đi ngược lại.
+E Kết quả tốt nhưng quyết định vẫn tồi: nhượng bộ, Even so.
+#SYN H
+N Sailors once measured the depth of the sea with a lead weight on a long line.
+N In deep water, one measurement could take hours, and the ship had to stop.
+N Soft fat on the bottom of the weight brought up sand, mud, or shells from the sea floor.
+N Echo sounders, which came into use in the 1920s, time a sound that is sent to the sea floor and back.
+N An echo sounder measures depth in seconds while the ship is moving, but it brings nothing up.
+Q The student wants to explain why echo sounders replaced the lead line while acknowledging something that was lost in the change. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though it does not bring up sand, mud, or shells from the sea floor as the lead weight did, an echo sounder can measure in seconds, from a moving ship, a depth that once took hours to measure.
+- An echo sounder can measure the depth of the sea in seconds while a ship is moving, whereas a measurement with a lead weight could take hours and required the ship to stop. || Chỉ nêu lý do thay thế, không nêu điều bị mất.
+- The lead weight, which had soft fat on the bottom, could bring up sand, mud, or shells from the sea floor, but an echo sounder, which came into use in the 1920s, brings nothing up. || Chỉ nêu điều bị mất, không nói vì sao máy mới thay thế.
+- Sailors once measured the depth of the sea with a lead weight on a long line, but since the 1920s they have been able to time a sound that is sent to the sea floor and back. || Chỉ nói hai cách đo khác nhau, thiếu cả lý do lẫn điều bị mất.
+E Đề đòi HAI ý: vì sao thay (nhanh, tàu không phải dừng) và mất gì (không còn mẫu đáy biển). Chỉ một câu có đủ cả hai.
+#SYN X
+N Archaeologists found a clay tablet and a wooden comb in the same layer of a well.
+N The tablet names a queen who ruled from 1390 to 1370 BCE.
+N The comb was dated by a laboratory to between 1300 and 1200 BCE.
+N Objects of different ages can fall into a well and lie together.
+N The well was in use for at least three hundred years.
+Q The student wants to caution against using the tablet to date the comb. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although the comb lay in the same layer as a tablet that names a queen who ruled from 1390 to 1370 BCE, objects of different ages can lie together in a well, and a laboratory found the comb to be later.
+- The comb, which was found in the same layer of a well as a tablet that names a queen who ruled from 1390 to 1370 BCE, was probably made while she was ruling. || Mắc đúng lỗi mà học sinh muốn cảnh báo.
+- The well was in use for at least three hundred years, during which a clay tablet that names a queen and a wooden comb both fell into it. || Có gợi ý nhưng không nói vì sao không nên dùng tấm đất sét để định tuổi chiếc lược.
+- Because a laboratory dated the comb to between 1300 and 1200 BCE, the tablet that lay in the same layer must have been written later than 1370 BCE. || Lại dùng vật này để định tuổi vật kia, chỉ đổi chiều.
+E Lời cảnh báo cần lý do chung (vật khác tuổi nằm chung) VÀ bằng chứng riêng (phòng thí nghiệm cho ra niên đại muộn hơn).

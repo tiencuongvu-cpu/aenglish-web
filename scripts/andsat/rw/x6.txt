@@ -62,7 +62,7 @@ Q What does the text most strongly suggest about Mrs. Pell?
 K "Finished not saying it" là câu đùa: bà tuyên bố không nói, rồi nói mấy tiếng liền. "Settled more comfortably" là dấu hiệu chuẩn bị nói lâu.
 E Hứa không nói xấu, rồi nói xấu cả buổi chiều.
 #CID X
-P Physicians have known since the 1950s that patients recover faster in wards that look out on trees. What the first study in fact compared was two sides of one corridor: windows on one side faced a grove, and windows on the other, a brick wall. It is a pretty result, and it is always reported as evidence of what trees can do. No one has ever cited it as evidence of what a wall can do.
+P Physicians have known since the 1980s that patients recover faster in wards that look out on trees. What the first study in fact compared was two sides of one corridor: windows on one side faced a grove, and windows on the other, a brick wall. It is a pretty result, and it is always reported as evidence of what trees can do. No one has ever cited it as evidence of what a wall can do.
 Q What point does the author make about the study?
 + Its result could be due to the harm of one view rather than the benefit of the other.
 - Its result has been cited so often that no one has tried to repeat the comparison. || Không nói về việc lặp lại.

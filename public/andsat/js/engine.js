@@ -13,6 +13,9 @@ function get(id) {
   return cache.get(id);
 }
 const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } h ^= h >>> 15; h = Math.imul(h, 2246822507); h ^= h >>> 13; return h >>> 0; };
+/* The bank grows, but a code or a test must keep its questions. BANK[v] = how many math templates release v has;
+   a Reading & Writing question added after release 1 carries its release in `v`. Written by scripts/andsat/freeze.js. */
+const BANK = [0, 281], NOW = BANK.length - 1; const TIX = {}; MG.templates.forEach((t, i) => { TIX[t.id] = i; });
 const TB = {}; MG.templates.forEach(t => { (TB[t.skill] = TB[t.skill] || []).push(t); });
 const ORDER = 'EMHX';
 /* one math question id for a skill; tries to give a student-produced response when asked */
@@ -29,7 +32,7 @@ function buildMath(seed, which, used = new Set()) {
   /* the skills with the fewest free templates choose first */
   const out = []; const want = r.sh(ds);
   slots.forEach((sk, i) => {
-    const free = TB[sk].filter(t => !used.has(t.id)); const pool = free.length ? free : TB[sk]; const w = ORDER.indexOf(want[i]);
+    const all = TB[sk].filter(t => TIX[t.id] < BANK[1]), free = all.filter(t => !used.has(t.id)); const pool = free.length ? free : all; const w = ORDER.indexOf(want[i]);
     const best = Math.min(...pool.map(t => Math.abs(ORDER.indexOf(t.d) - w) + (which !== 'H' && t.d === 'X' ? 3 : 0))); const t = r.p(pool.filter(t => Math.abs(ORDER.indexOf(t.d) - w) + (which !== 'H' && t.d === 'X' ? 3 : 0) === best)); used.add(t.id); out.push(t);
   });
   out.sort((a, b) => ORDER.indexOf(a.d) - ORDER.indexOf(b.d));
@@ -84,18 +87,19 @@ function result(S) {
   if (['full', 'rw'].includes(S.kind)) R.rw = score(r, S.rR === 'H'); if (['full', 'math'].includes(S.kind)) R.math = score(m, S.rM === 'H'); if (R.rw && R.math) R.total = R.rw + R.math; return R;
 }
 /* practice sets */
-const poolRW = (sk, D) => RW.filter(q => !isMock(q) && sk.includes(q.skill) && D.includes(q.d));
-function pick(o) { /* {skills, diff:'MIX'|'E'..|'X'|'HX', n, seed, avoid:Set} : stable for one seed */
+const poolRW = (sk, D, v) => RW.filter(q => !isMock(q) && (q.v || 1) <= v && sk.includes(q.skill) && D.includes(q.d));
+function pick(o) { /* {skills, diff:'MIX'|'E'..|'X'|'HX', n, seed, v, avoid:Set} : stable for one seed and bank release v */
+  const v = o.v || NOW, TV = s => TB[s].filter(t => TIX[t.id] < BANK[v]);
   const D = o.diff === 'MIX' ? 'EMH' : o.diff === 'ALL' ? 'EMHX' : o.diff; const sk = o.skills, out = [], used = new Set(); const rs = sk.filter(s => CT.SKILLS[s][0] === 'R'), ms = sk.filter(s => CT.SKILLS[s][0] === 'M');
-  const rp = {}; rs.forEach(s => { rp[s] = poolRW([s], D).map(q => q.id).sort((a, b) => { const x = o.avoid ? (o.avoid.has(a) ? 1 : 0) - (o.avoid.has(b) ? 1 : 0) : 0; return x || hash(o.seed + a) - hash(o.seed + b); }); });
-  const mp = {}; ms.forEach(s => { let c = TB[s].filter(t => D.includes(t.d)); if (!c.length) c = TB[s].filter(t => t.d === 'H'); mp[s] = c.sort((a, b) => hash(o.seed + a.id) - hash(o.seed + b.id)); });
+  const rp = {}; rs.forEach(s => { rp[s] = poolRW([s], D, v).map(q => q.id).sort((a, b) => { const x = o.avoid ? (o.avoid.has(a) ? 1 : 0) - (o.avoid.has(b) ? 1 : 0) : 0; return x || hash(o.seed + a) - hash(o.seed + b); }); });
+  const mp = {}; ms.forEach(s => { let c = TV(s).filter(t => D.includes(t.d)); if (!c.length) c = TV(s).filter(t => t.d === 'H'); mp[s] = c.sort((a, b) => hash(o.seed + a.id) - hash(o.seed + b.id)); });
   let i = 0, miss = 0; const ord = sk.slice().sort((a, b) => hash(o.seed + a) - hash(o.seed + b));
   while (out.length < o.n && miss < ord.length * 2) { const s = ord[i % ord.length], round = Math.floor(i / ord.length); i++; if (rp[s]) { const id = rp[s][round]; if (id) { out.push(id); miss = 0; } else miss++; } else { const t = mp[s][round % mp[s].length]; const id = mathId(t.id, 1000 + (hash(o.seed + ':' + s + round) % 89999), hash('s' + o.seed + round) % 4 === 0); if (!used.has(id)) { used.add(id); out.push(id); } miss = 0; } }
   const rank = id => { const q = get(id); return (q.sec === 'R' ? 0 : 100) + ORDER.indexOf(q.d); }; return out.sort((a, b) => rank(a) - rank(b));
 }
 function practice(name, ids, o = {}) { return { kind: o.kind || 'practice', key: o.key || '', code: o.code || '', id: 'p-' + Date.now().toString(36), began: Date.now(), name, mi: 0, qi: 0, practice: !o.timed, phase: 'run', shown: {}, mods: [mod('P', name, ids, o.timed || 0)] }; }
-const codeOf = o => [...o.skills, o.diff, o.n, o.seed].join('-');
-function readCode(s) { const p = String(s).trim().toUpperCase().replace(/^#?(SET-)?/, '').split('-').filter(Boolean); if (p.length < 4) return null; const seed = +p.pop(), n = +p.pop(), diff = p.pop(); if (!Number.isInteger(seed) || seed < 0 || seed > 999999 || !(n > 0 && n <= 40) || !['MIX', 'ALL', 'E', 'M', 'H', 'X', 'HX'].includes(diff) || !p.length || p.some(x => !CT.SKILLS[x])) return null; return { skills: [...new Set(p)], diff, n, seed }; }
+const codeOf = o => [...o.skills, o.diff, o.n, o.seed, ...((o.v || NOW) > 1 ? ['V' + (o.v || NOW)] : [])].join('-');
+function readCode(s) { const p = String(s).trim().toUpperCase().replace(/^#?(SET-)?/, '').split('-').filter(Boolean); const v = /^V\d+$/.test(p[p.length - 1]) ? +p.pop().slice(1) : 1; if (p.length < 4 || v < 1 || v > NOW) return null; const seed = +p.pop(), n = +p.pop(), diff = p.pop(); if (!Number.isInteger(seed) || seed < 0 || seed > 999999 || !(n > 0 && n <= 40) || !['MIX', 'ALL', 'E', 'M', 'H', 'X', 'HX'].includes(diff) || !p.length || p.some(x => !CT.SKILLS[x])) return null; return { skills: [...new Set(p)], diff, n, seed, v }; }
 
 /* ---------- saved progress (this browser) ---------- */
 let KEY = 'andsat.v1'; const blank = () => ({ v: 1, name: '', att: {}, log: {}, err: {}, tests: [], cur: null, voc: {}, days: {}, plan: null, off: {}, read: {}, wk: {}, qt: {}, vid: {}, ep: 0, ct: 0, ci: '' });

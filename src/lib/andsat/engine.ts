@@ -17,7 +17,7 @@ export type Stats = {
   n: number; c: number; voc: number; read: number; fixed?: number;
   plan: { now?: number; goal?: number; date?: string; min?: number } | null; off: Record<string, { rw: number; m: number; t?: string }>;
 };
-export type SetSpec = { skills: string[]; diff: string; n: number; seed: number };
+export type SetSpec = { skills: string[]; diff: string; n: number; seed: number; v?: number };
 type Week = { t: string; goal: string; rw: string[]; m: string[]; mock?: string };
 type Engine = {
   setRW(a: unknown[]): void; get(id: string): Q | null; right(q: Q | null, a: unknown): boolean;

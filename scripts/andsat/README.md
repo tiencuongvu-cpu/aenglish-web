@@ -26,6 +26,8 @@ Site: `public/andsat` (static). Open `/andsat`.
 - Never rename or reuse a template id: saved mistakes and set codes point to it. New templates go at the very end of the list.
 - `node scripts/andsat/check-math.js` makes 600 questions per template; `check-math.js 0/4` ... `3/4` run a quarter each, side by side.
 
+- Hard sets and worked solutions: `mq/h1.txt` … `h4.txt` hold 4 Hard and 4 Extreme hand-written questions for each skill (`G =expr` in a block draws a figure with `MathGen.figs`); `solved.txt` holds 2 long worked solutions for each skill. `build-mathpath.js` (after `build-rw.js`) checks them and writes `public/andsat/js/mathpath.js`: `MathPath.SK[skill] = { solved, sets }`. Never change the questions of a set that is live, and keep the order in the `h` files.
+
 ## Books (`#sach`)
 
 - Text: `public/andsat/data/books/<book>/<NN-slug>.md`; shown by `js/books.js` + `css/books.css`; PDFs in `public/andsat/books`. Books: np grammar, tv vocabulary, rw, math, x (1600), bt workbook, gv teacher.

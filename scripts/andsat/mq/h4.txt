@@ -1,0 +1,398 @@
+#ARV H
+Q A box in the shape of a right rectangular prism has no lid. The base of the box measures 8 inches by 5 inches. The total area of the outside of the box, including the base, is 196 square inches. What is the height, in inches, of the box?
++ $6$
+- $4.46$ || Tính cả nắp: trừ hai đáy (80) thay vì một đáy (40).
+- $240$ || Đây là thể tích.
+- $12$ || Quên nhân đôi khi tính chu vi đáy: chia cho 13 thay vì 26.
+S Một đáy: $8 \cdot 5 = 40$. Bốn mặt bên còn: $196 - 40 = 156$.
+S Mặt bên = chu vi đáy × chiều cao: $26h = 156$.
+S $h = 6$.
+K Gạch chân "no lid". Diện tích xung quanh luôn là chu vi đáy nhân chiều cao.
+I Vẽ hình trải: một đáy và một dải dài 26.
+D Gõ 40 + 26x = 196.
+V 8*5+2*(8+5)*(6)===196
+#ARV H
+Q A solid sphere with a radius of 6 centimeters is placed in a right circular cylinder with a radius of 12 centimeters that is partly filled with water. The sphere is completely underwater, and no water spills. By how many centimeters does the water level rise?
+A 2
+- 1.5 || Quên hệ số $\frac{4}{3}$ trong thể tích hình cầu.
+- 24 || Quên bình phương bán kính hình trụ: chia cho $12\pi$.
+S Thể tích hình cầu: $\frac{4}{3}\pi(6)^3 = 288\pi$.
+S Nước dâng lên tạo thành một hình trụ mỏng: $\pi(12)^2 h = 144\pi h$.
+S $144\pi h = 288\pi$, nên $h = 2$.
+K Vật chìm đẩy lên một lượng nước đúng bằng thể tích của nó.
+I Gạch $\pi$ ở hai vế trước khi tính.
+D Gõ 4/3*6^3/12^2.
+V abs(4/3*216/144-A)<1e-9
+#ARV H
+Q A square has the same area as a rectangle with side lengths of 9 centimeters and 16 centimeters. How much less, in centimeters, is the perimeter of the square than the perimeter of the rectangle?
+A 2
+- 48 || Đây là chu vi hình vuông.
+- 0 || Cùng diện tích không có nghĩa là cùng chu vi.
+S Diện tích: $9 \cdot 16 = 144$, nên cạnh hình vuông là 12.
+S Chu vi hình vuông: $48$. Chu vi hình chữ nhật: $2(9 + 16) = 50$.
+S Chênh lệch: $50 - 48 = 2$.
+K Đọc câu cuối trước: đề hỏi **hiệu** hai chu vi.
+I Cùng diện tích thì hình vuông luôn có chu vi nhỏ nhất.
+D Gõ 2(9+16) - 4*sqrt(9*16).
+V 50-4*sqrt(144)===A
+#ARV H
+Q A track encloses a region made of a rectangle that is 100 meters long and 60 meters wide, with a semicircle attached to each of the two 60-meter sides. What is the area, in square meters, of the region?
+G =svg('Rectangle with a semicircle on each of its two short sides', '<path d="M90 40H230A48 48 0 0 1 230 136H90A48 48 0 0 1 90 40Z" class="sh"/><path d="M90 40V136M230 40V136" class="ln" stroke-dasharray="5 4"/>'+L(160,32,'100')+L(102,92,'60','start')+NTS)
++ $6{,}000 + 900\pi$
+- $6{,}000 + 3{,}600\pi$ || Dùng 60 làm bán kính; 60 là **đường kính** của nửa hình tròn.
+- $6{,}000 + 450\pi$ || Chỉ tính một nửa hình tròn.
+- $200 + 60\pi$ || Đây là chu vi của vùng.
+S Hình chữ nhật: $100 \cdot 60 = 6{,}000$.
+S Hai nửa hình tròn ghép thành một hình tròn bán kính 30: $\pi(30)^2 = 900\pi$.
+S Tổng: $6{,}000 + 900\pi$.
+K Tách hình lạ thành hình quen. Hai nửa hình tròn bằng nhau luôn ghép thành một hình tròn.
+I Loại đáp án có số quá nhỏ: diện tích phải lớn hơn 6,000.
+D Gõ 6000 + pi*30^2 và giá trị thập phân của từng đáp án.
+V 100*60===6000 && (60/2)**2===900
+#ARV X
+Q If the length of each edge of a cube is increased by 50%, by what percent does the surface area of the cube increase? (Disregard the percent sign when entering your answer.)
++ $125$
+- $50$ || Diện tích không tăng cùng phần trăm với cạnh.
+- $225$ || Đây là diện tích mới tính theo phần trăm của diện tích cũ, chưa trừ 100.
+- $237.5$ || Đây là phần trăm tăng của **thể tích**.
+S Cạnh mới gấp $1.5$ lần, nên diện tích gấp $1.5^2 = 2.25$ lần.
+S Tăng: $2.25 - 1 = 1.25 = 125\%$.
+K Độ dài nhân $k$ thì diện tích nhân $k^2$, thể tích nhân $k^3$. "Increase" thì trừ đi 1.
+I Cho cạnh bằng 2: diện tích $24$; cạnh 3: diện tích $54$; $\frac{30}{24} = 1.25$.
+D Gõ (1.5^2 - 1)*100.
+V (6*9-6*4)/(6*4)*100===(125)
+#ARV X
+Q The height of a right circular cylinder is twice the radius of its base. The volume of the cylinder is $128\pi$ cubic inches. What is the total surface area, in square inches, of the cylinder?
++ $96\pi$
+- $64\pi$ || Chỉ tính mặt xung quanh.
+- $80\pi$ || Chỉ cộng một đáy.
+- $128\pi$ || Lấy nguyên con số của thể tích.
+S $h = 2r$: $V = \pi r^2(2r) = 2\pi r^3 = 128\pi$, nên $r^3 = 64$ và $r = 4$, $h = 8$.
+S Hai đáy: $2\pi(4)^2 = 32\pi$. Xung quanh: $2\pi(4)(8) = 64\pi$.
+S Tổng: $96\pi$.
+K Quan hệ giữa $h$ và $r$ biến công thức hai ẩn thành một ẩn. Tìm $r$ trước.
+I Với $h = 2r$: tổng diện tích là $6\pi r^2$.
+D Gõ 2x^3 = 128 để tìm r.
+V 2*4**3===128 && 2*16+2*4*8===96
+#ARV X
+Q The base of a right triangular prism is an equilateral triangle with sides of length 6 centimeters. The volume of the prism is $90\sqrt{3}$ cubic centimeters. What is the height, in centimeters, of the prism?
+A 10
+- 5 || Quên hệ số $\frac{1}{2}$ khi tính diện tích tam giác.
+- 15 || Lấy $\frac{90}{6}$, quên tính diện tích đáy.
+S Đường cao của tam giác đều cạnh 6: $3\sqrt{3}$.
+S Diện tích đáy: $\frac{1}{2}(6)(3\sqrt{3}) = 9\sqrt{3}$.
+S Chiều cao lăng trụ: $\frac{90\sqrt{3}}{9\sqrt{3}} = 10$.
+K Bài có **hai** chiều cao: của tam giác đáy và của lăng trụ. Đặt tên khác nhau cho khỏi lẫn.
+I Tam giác đều cạnh $s$: diện tích $\frac{s^2\sqrt{3}}{4}$. Cạnh 6 cho $9\sqrt{3}$.
+D Gõ 90*sqrt(3)/(6^2*sqrt(3)/4).
+V abs(90*sqrt(3)/(36*sqrt(3)/4)-A)<1e-9
+#ARV X
+Q The length of a rectangle is 3 inches more than twice its width. The area of the rectangle is 119 square inches. What is the perimeter, in inches, of the rectangle?
+A 48
+- 7 || Đây là chiều rộng.
+- 24 || Đây là nửa chu vi, tức là chiều dài cộng chiều rộng.
+S Gọi chiều rộng là $w$: $w(2w + 3) = 119$.
+S $2w^2 + 3w - 119 = 0$, tức là $(2w + 17)(w - 7) = 0$, nên $w = 7$.
+S Chiều dài $17$. Chu vi: $2(7 + 17) = 48$.
+K "3 more than twice its width" là $2w + 3$. Đặt ẩn cho đại lượng đứng cuối câu.
+I Phân tích $119 = 7 \cdot 17$, và $17 = 2 \cdot 7 + 3$: nhẩm ra ngay.
+D Gõ x(2x + 3) = 119, lấy nghiệm dương.
+V 7*17===119 && 17===2*7+3 && 2*(7+17)===A
+#ANG H
+Q In the figure, $\overline{DE}$ is parallel to $\overline{BC}$. What is the length of $\overline{EC}$?
+G =triPar({AD:'8',DB:'12',AE:'6',EC:'x'})
++ $9$
+- $10$ || Cộng thêm 4 như ở cạnh kia; tỉ lệ thì phải nhân.
+- $15$ || Đây là cả cạnh $AC$.
+- $4$ || Lật ngược tỉ số: lấy $6 \cdot \frac{8}{12}$.
+S $DE \parallel BC$ nên $\frac{AD}{DB} = \frac{AE}{EC}$.
+S $\frac{8}{12} = \frac{6}{EC}$, nên $EC = \frac{6 \cdot 12}{8} = 9$.
+K Đường song song với một cạnh chia hai cạnh kia theo **cùng tỉ lệ**.
+I $12 = 1.5 \cdot 8$, nên $EC = 1.5 \cdot 6 = 9$.
+D Gõ 8/12 = 6/x.
+V 8/12===6/(9)
+#ANG H
+Q Two parallel lines are cut by a transversal. Two angles that are on the same side of the transversal and between the parallel lines have measures of $(4x + 10)^\circ$ and $(2x + 20)^\circ$. What is the measure, in degrees, of the larger angle?
+A 110
+- 25 || Đây là giá trị của $x$.
+- 70 || Đây là góc nhỏ hơn.
+S Hai góc trong cùng phía bù nhau: $4x + 10 + 2x + 20 = 180$.
+S $6x = 150$, nên $x = 25$.
+S Hai góc: $110^\circ$ và $70^\circ$. Góc lớn hơn là 110.
+K Hai đường song song chỉ tạo ra hai số đo góc: bằng nhau hoặc bù nhau. Vẽ phác để biết trường hợp nào.
+I Kiểm tra: $110 + 70 = 180$.
+D Gõ 4x + 10 + 2x + 20 = 180, rồi thay ngược.
+V 4*25+10===A && A+2*25+20===180
+#ANG H
+Q Two sides of a triangle have lengths of 7 and 12. The length of the third side is an integer. How many different values are possible for the length of the third side?
++ $13$
+- $15$ || Đếm cả hai đầu mút 5 và 19; khi đó ba đỉnh thẳng hàng, không thành tam giác.
+- $14$ || Đếm thừa một đầu mút.
+- $19$ || Đây là tổng hai cạnh, tức là chặn trên của cạnh thứ ba.
+S Cạnh thứ ba lớn hơn hiệu: $12 - 7 = 5$, và nhỏ hơn tổng: $12 + 7 = 19$.
+S Các số nguyên từ 6 đến 18.
+S Số lượng: $18 - 6 + 1 = 13$.
+K Bất đẳng thức tam giác: hiệu < cạnh thứ ba < tổng, cả hai dấu đều nghiêm ngặt.
+I Số lượng luôn bằng hai lần cạnh nhỏ trừ 1: $2 \cdot 7 - 1$.
+D Gõ 5 < x < 19 rồi đếm số nguyên.
+V (()=>{let n=0;for(let c=1;c<40;c++)if(c<19&&c+7>12)n++;return n===(13)})()
+#ANG H
+Q In triangle $PQR$, $PQ = PR$. Side $QR$ is extended through $R$ to point $S$, and the measure of angle $PRS$ is $118^\circ$. What is the measure, in degrees, of angle $P$?
+A 56
+- 62 || Đây là góc $PRQ$ (và cũng là góc $Q$).
+- 59 || Chia đôi góc ngoài: góc $P$ và góc $Q$ không bằng nhau.
+S Góc $PRQ = 180 - 118 = 62^\circ$.
+S $PQ = PR$ nên góc $Q$ bằng góc $PRQ$: $62^\circ$.
+S Góc $P = 180 - 2(62) = 56^\circ$.
+K Hai cạnh bằng nhau thì hai góc **đối diện** với chúng bằng nhau. $PQ$ đối diện $R$, $PR$ đối diện $Q$.
+I Góc ngoài = góc $P$ + góc $Q$: $118 - 62 = 56$.
+D Câu này nhẩm được; phần quan trọng là vẽ hình.
+V A+62===118 && A+2*62===180
+#ANG X
+Q Triangle $ABC$ is similar to triangle $DEF$. The perimeter of triangle $ABC$ is 36 inches, and the perimeter of triangle $DEF$ is 90 inches. The area of triangle $ABC$ is 48 square inches. What is the area, in square inches, of triangle $DEF$?
++ $300$
+- $120$ || Dùng thẳng tỉ số chu vi $2.5$ cho diện tích.
+- $102$ || Cộng thêm $90 - 36 = 54$; đồng dạng thì phải nhân.
+- $750$ || Lập phương tỉ số: đó là cách tính cho thể tích.
+S Tỉ số độ dài: $\frac{90}{36} = 2.5$ (chu vi là độ dài).
+S Tỉ số diện tích: $2.5^2 = 6.25$.
+S Diện tích $DEF$: $48 \cdot 6.25 = 300$.
+K Chu vi cũng là độ dài, nên tỉ số chu vi bằng tỉ số cạnh. Diện tích thì bình phương.
+I $48 \cdot \frac{25}{4} = 12 \cdot 25 = 300$.
+D Gõ 48*(90/36)^2.
+V 48*(90/36)**2===(300)
+#ANG X
+Q In triangle $ABC$, the measure of angle $A$ is $70^\circ$. The bisectors of angle $B$ and angle $C$ intersect at point $P$ inside the triangle. What is the measure, in degrees, of angle $BPC$?
+A 125
+- 110 || Đây là tổng góc $B$ và góc $C$.
+- 55 || Đây là tổng hai **nửa** góc, chưa lấy 180 trừ.
+S $\angle B + \angle C = 180 - 70 = 110^\circ$.
+S Hai nửa góc cộng lại: $55^\circ$.
+S Trong tam giác $BPC$: $\angle BPC = 180 - 55 = 125^\circ$.
+K Không cần biết riêng góc $B$ hay góc $C$, chỉ cần tổng. Đề thiếu dữ kiện thường là dấu hiệu của cách này.
+I Công thức: $90 + \frac{A}{2}$.
+D Câu này nhẩm được, không cần máy tính.
+V 180-(180-70)/2===A && 90+35===A
+#ANG X
+Q In right triangle $ABC$, angle $C$ is the right angle. Point $D$ lies on $\overline{AB}$ such that $\overline{CD}$ is perpendicular to $\overline{AB}$. If $AD = 4$ and $DB = 9$, what is the length of $\overline{CD}$?
+G =svg('Right triangle with the altitude to its hypotenuse', '<path d="M40 150H280L114 38Z" class="sh"/><path d="M114 38V150M114 138H126V150" class="ln"/>'+L(28,158,'A')+L(290,158,'B')+L(114,28,'C')+L(114,168,'D')+L(76,168,'4')+L(200,168,'9')+NTS)
+A 6
+- 6.5 || Lấy trung bình cộng của 4 và 9.
+- 13 || Đây là độ dài cạnh huyền $AB$.
+S Đường cao xuống cạnh huyền tạo hai tam giác nhỏ đồng dạng với nhau: $ACD$ và $CBD$.
+S $\frac{AD}{CD} = \frac{CD}{DB}$, nên $CD^2 = 4 \cdot 9 = 36$.
+S $CD = 6$.
+K Hai tam giác nhỏ có cùng các góc. Ghép cạnh ngắn với cạnh ngắn, cạnh dài với cạnh dài.
+I Kiểm tra: tam giác $ACD$ có hai cạnh 4 và 6, tam giác $CBD$ có 6 và 9: cùng tỉ lệ $2 : 3$.
+D Gõ x^2 = 4*9.
+V A*A===36 && (16+A*A)+(81+A*A)===13*13
+#ANG X
+Q In the figure, $\overline{AB}$ is parallel to $\overline{DE}$, and $\overline{AE}$ and $\overline{BD}$ intersect at point $C$. The area of triangle $ABC$ is 12 square units. What is the area, in square units, of triangle $CDE$?
+G =bowT({AB:'6',DE:'15'})
+A 75
+- 30 || Dùng thẳng tỉ số độ dài $\frac{15}{6}$ cho diện tích.
+- 21 || Cộng thêm $15 - 6 = 9$.
+S $AB \parallel DE$ nên hai tam giác đồng dạng, tỉ số cạnh $\frac{15}{6} = \frac{5}{2}$.
+S Tỉ số diện tích: $\left(\frac{5}{2}\right)^2 = \frac{25}{4}$.
+S $12 \cdot \frac{25}{4} = 75$.
+K Hai đường song song và hai đường chéo cắt nhau: luôn có hai tam giác đồng dạng hình chiếc nơ.
+I Đường cao cũng phóng to 2.5 lần, nên diện tích nhân 2.5 **hai lần**.
+D Gõ 12*(15/6)^2.
+V 12*(15/6)**2===A
+#TRI H
+Q In right triangle $ABC$, angle $C$ is the right angle, $AB = 50$, and $\sin A = 0.28$. What is the length of $\overline{AC}$?
++ $48$
+- $14$ || Đây là $BC$, cạnh **đối diện** góc $A$.
+- $36$ || Lấy $50 - 14$: phải dùng định lý Pythagore.
+- $51.9$ || Cộng hai bình phương; 50 đã là cạnh huyền nên phải trừ.
+S $\sin A = \frac{BC}{AB}$, nên $BC = 0.28 \cdot 50 = 14$.
+S $AC = \sqrt{50^2 - 14^2} = \sqrt{2304} = 48$.
+K Sin cho cạnh đối. Đề hỏi cạnh kề, nên cần thêm một bước.
+I Bộ ba 7-24-25 nhân đôi: 14-48-50.
+D Gõ sqrt(50^2 - (.28*50)^2).
+V (48)*(48)+14*14===2500 && 14/50===.28
+#TRI H
+Q In right triangle $ABC$, angle $C$ is the right angle and $\cos A = \frac{5}{13}$. Triangle $DEF$ is similar to triangle $ABC$, where $D$, $E$, and $F$ correspond to $A$, $B$, and $C$, respectively. What is the value of $\tan E$?
++ $\frac{5}{12}$
+- $\frac{12}{5}$ || Đây là $\tan D$: nhầm góc.
+- $\frac{5}{13}$ || Đây là $\sin E$ (và cũng là $\cos D$).
+- $\frac{12}{13}$ || Đây là $\cos E$.
+S Góc $E$ ứng với góc $B$. Đồng dạng nên $\tan E = \tan B$.
+S $\cos A = \frac{5}{13}$: cạnh kề $A$ là $AC = 5$, cạnh huyền 13, cạnh $BC = 12$.
+S Nhìn từ $B$: cạnh đối là $AC = 5$, cạnh kề là $BC = 12$, nên $\tan B = \frac{5}{12}$.
+K Vẽ một tam giác, ghi cả hai bộ tên ở mỗi đỉnh: A/D, B/E, C/F.
+I Tang của hai góc nhọn là nghịch đảo của nhau.
+D Gõ tan(90 - arccos(5/13)) ở chế độ độ.
+V abs(tan(PI/2-acos(5/13))-(5/12))<1e-9
+#TRI H
+Q The hypotenuse of an isosceles right triangle is 10 inches long. What is the area, in square inches, of the triangle?
+A 25
+- 50 || Quên hệ số $\frac{1}{2}$.
+- 100 || Bình phương cạnh huyền.
+S Mỗi cạnh góc vuông: $\frac{10}{\sqrt{2}} = 5\sqrt{2}$.
+S Diện tích: $\frac{1}{2}(5\sqrt{2})^2 = \frac{1}{2}(50) = 25$.
+K Tam giác 45-45-90: từ cạnh huyền về cạnh góc vuông thì **chia** cho $\sqrt{2}$.
+I Bốn tam giác như vậy ghép thành hình vuông cạnh 10: $100 \div 4 = 25$.
+D Gõ (10/sqrt(2))^2/2.
+V abs((10/sqrt(2))**2/2-A)<1e-9
+#TRI H
+Q A diagonal of a rectangle is 20 centimeters long and forms an angle of $30^\circ$ with one of the longer sides of the rectangle. What is the area, in square centimeters, of the rectangle?
++ $100\sqrt{3}$
+- $50\sqrt{3}$ || Đây là diện tích một tam giác, bằng nửa hình chữ nhật.
+- $100$ || Quên $\sqrt{3}$ ở cạnh dài.
+- $200\sqrt{3}$ || Dùng 20 thay cho cạnh ngắn 10.
+S Đường chéo là cạnh huyền của tam giác 30-60-90: cạnh ngắn $\frac{20}{2} = 10$.
+S Cạnh dài: $10\sqrt{3}$.
+S Diện tích: $10 \cdot 10\sqrt{3} = 100\sqrt{3}$.
+K Đường chéo chia hình chữ nhật thành hai tam giác vuông. Góc 30° đối diện cạnh **ngắn**.
+I Ước lượng: $10 \times 17.3 = 173$.
+D Gõ 20*sin(30)*20*cos(30) ở chế độ độ.
+V abs(20*sin(PI/6)*20*cos(PI/6)-100*sqrt(3))<1e-9
+#TRI X
+Q A right rectangular prism has a length of 24 inches, a width of 8 inches, and a height of 6 inches. What is the length, in inches, of the longest line segment that connects two vertices of the prism?
+A 26
+- 38 || Cộng ba kích thước.
+- 25.3 || Chỉ tính đường chéo của mặt 24 × 8.
+S Đường chéo mặt 8 × 6: $\sqrt{8^2 + 6^2} = 10$.
+S Đường chéo trong không gian: $\sqrt{24^2 + 10^2} = \sqrt{676} = 26$.
+K Đoạn dài nhất nối hai đỉnh đối diện qua tâm hộp. Dùng Pythagore hai lần.
+I Công thức một bước: $\sqrt{a^2 + b^2 + c^2}$. Chọn cặp 6-8 trước để ra số đẹp.
+D Gõ sqrt(24^2 + 8^2 + 6^2).
+V sqrt(24*24+64+36)===A
+#TRI X
+Q What is the area, in square inches, of a regular hexagon with sides of length 8 inches?
++ $96\sqrt{3}$
+- $16\sqrt{3}$ || Đây là diện tích **một** trong sáu tam giác đều.
+- $64\sqrt{3}$ || Lấy $8^2\sqrt{3}$: thiếu hệ số; phải là sáu lần $\frac{8^2\sqrt{3}}{4}$.
+- $192\sqrt{3}$ || Quên hệ số $\frac{1}{2}$ trong diện tích tam giác.
+S Nối tâm với sáu đỉnh: được sáu tam giác **đều** cạnh 8.
+S Đường cao mỗi tam giác: $4\sqrt{3}$. Diện tích: $\frac{1}{2}(8)(4\sqrt{3}) = 16\sqrt{3}$.
+S Lục giác: $6 \cdot 16\sqrt{3} = 96\sqrt{3}$.
+K Góc ở tâm $360 \div 6 = 60^\circ$, hai cạnh là bán kính bằng nhau: tam giác đều.
+I Ước lượng: $96 \cdot 1.73 \approx 166$.
+D Gõ 6*8^2*sqrt(3)/4.
+V abs(6*64*sqrt(3)/4-96*sqrt(3))<1e-9
+#TRI X
+Q A ladder that is 25 feet long leans against a vertical wall, with its base on level ground 7 feet from the wall. The top of the ladder slides 4 feet down the wall. How many feet does the base of the ladder slide away from its original position?
+A 8
+- 15 || Đây là khoảng cách mới từ chân thang tới tường, chưa trừ 7.
+- 4 || Chân thang và đầu thang không trượt cùng một đoạn.
+S Lúc đầu đầu thang cao $\sqrt{25^2 - 7^2} = 24$ feet.
+S Sau khi trượt: cao $20$ feet, chân thang cách tường $\sqrt{25^2 - 20^2} = 15$ feet.
+S Chân thang trượt thêm: $15 - 7 = 8$ feet.
+K Chiều dài thang không đổi. Hai tam giác vuông cùng cạnh huyền 25.
+I Hai bộ ba quen: 7-24-25 và 15-20-25.
+D Gõ sqrt(25^2 - (sqrt(25^2-7^2) - 4)^2) - 7.
+V (7+A)**2+20**2===625 && 7*7+24*24===625
+#TRI X
+Q In the figure, $\overline{TR}$ is a vertical tower on level ground. If $\tan x^\circ = 0.5$ and $\tan y^\circ = 0.8$, what is the height, in meters, of the tower?
+G =twoAng('x°','y°','30 m')
++ $40$
+- $50$ || Đây là khoảng cách $QR$.
+- $80$ || Đây là khoảng cách $PR$.
+- $30$ || Đây là khoảng cách $PQ$ đã cho.
+S Gọi chiều cao là $h$: $PR = \frac{h}{0.5} = 2h$ và $QR = \frac{h}{0.8} = 1.25h$.
+S $PQ = PR - QR = 0.75h = 30$.
+S $h = 40$.
+K Viết cả hai khoảng cách theo **cùng một ẩn** $h$, rồi dùng đoạn đã biết là hiệu của chúng.
+I Không cần tìm số đo góc: đề đã cho tang.
+D Gõ x/.5 - x/.8 = 30.
+V abs((40)/.5-(40)/.8-30)<1e-9
+#CIR H
+Q A circle has a radius of 12 centimeters. What is the length, in centimeters, of an arc intercepted by a central angle that measures $\frac{5\pi}{6}$ radians?
++ $10\pi$
+- $20\pi$ || Dùng đường kính 24 thay cho bán kính.
+- $60\pi$ || Đây là diện tích hình quạt, $\frac{1}{2}r^2\theta$.
+- $\frac{5\pi}{72}$ || Chia góc cho bán kính thay vì nhân.
+S Với góc tính bằng radian: độ dài cung $= r\theta$.
+S $12 \cdot \frac{5\pi}{6} = 10\pi$.
+K Radian được định nghĩa để công thức gọn: cung = bán kính × góc. Không cần 360.
+I Đổi ra độ để kiểm tra: $150^\circ$ là $\frac{5}{12}$ vòng, chu vi $24\pi$, cung $10\pi$.
+D Gõ 12*5pi/6 và so với giá trị thập phân của đáp án.
+V 12*5/6===10
+#CIR H
+Q $x^2 + y^2 + 8x - 2y - 8 = 0$\nThe graph of the given equation in the $xy$-plane is a circle. What is the length of a diameter of the circle?
++ $10$
+- $5$ || Đây là bán kính.
+- $25$ || Đây là bình phương bán kính.
+- $50$ || Nhân đôi $r^2 = 25$ thay vì nhân đôi $r = 5$.
+S Hoàn thành bình phương: $(x + 4)^2 + (y - 1)^2 = 8 + 16 + 1 = 25$.
+S Bán kính 5, đường kính 10.
+K Cộng vào vế phải **cả hai** bình phương đã thêm: $4^2$ và $1^2$. Chuyển hằng số sang phải trước.
+I Đọc lại câu hỏi: diameter hay radius.
+D Gõ phương trình, đọc điểm cao nhất và thấp nhất, trừ hai tung độ.
+V (()=>{const f=(x,y)=>x*x+y*y+8*x-2*y-8;return f(-4,6)===0&&f(-4,-4)===0&&10===(10)})()
+#CIR H
+Q A sector of a circle has an area of $24\pi$ square inches, and the radius of the circle is 12 inches. The length of the arc of the sector is $k\pi$ inches. What is the value of $k$?
+A 4
+- 60 || Đây là số đo góc ở tâm, tính bằng độ.
+- 24 || Đây là hệ số của chu vi cả đường tròn, chưa nhân với phần của hình quạt.
+S Hình quạt chiếm $\frac{24\pi}{144\pi} = \frac{1}{6}$ hình tròn.
+S Cung cũng chiếm $\frac{1}{6}$ chu vi: $\frac{1}{6} \cdot 24\pi = 4\pi$.
+S $k = 4$.
+K Góc, cung và quạt luôn chiếm cùng một phần của cả hình tròn. Tìm phần đó trước.
+I Công thức nối thẳng: diện tích quạt $= \frac{1}{2} \cdot r \cdot \text{cung}$.
+D Gõ 24/144*24.
+V 24/144*24===A && 12*A/2===24
+#CIR H
+Q Points $A$, $B$, and $C$ lie on a circle, and $\overline{AB}$ is a diameter of the circle. If $AB = 26$ and $AC = 10$, what is the length of $\overline{BC}$?
++ $24$
+- $16$ || Lấy $26 - 10$: phải dùng định lý Pythagore.
+- $27.9$ || Coi $AB$ là cạnh góc vuông; đường kính đối diện góc vuông nên là cạnh huyền.
+- $36$ || Cộng hai độ dài.
+S $AB$ là đường kính nên góc $ACB$ chắn nửa đường tròn: $90^\circ$.
+S $BC = \sqrt{26^2 - 10^2} = \sqrt{576} = 24$.
+K Đường kính cộng một điểm trên đường tròn luôn cho một góc vuông tại điểm đó.
+I Bộ ba 5-12-13 nhân đôi: 10-24-26.
+D Gõ sqrt(26^2 - 10^2).
+V (24)*(24)+100===676
+#CIR X
+Q In the $xy$-plane, a circle has center $(2, 3)$. Line $t$ is tangent to the circle at the point $(5, 7)$. What is the slope of line $t$?
++ $-\frac{3}{4}$
+- $\frac{4}{3}$ || Đây là hệ số góc của **bán kính**, không phải của tiếp tuyến.
+- $\frac{3}{4}$ || Lấy nghịch đảo nhưng quên đổi dấu.
+- $-\frac{4}{3}$ || Đổi dấu nhưng quên lấy nghịch đảo.
+S Hệ số góc của bán kính tới $(5, 7)$: $\frac{7 - 3}{5 - 2} = \frac{4}{3}$.
+S Tiếp tuyến vuông góc với bán kính tại tiếp điểm.
+S Hệ số góc: $-\frac{3}{4}$.
+K Tiếp tuyến thì **vẽ bán kính** tới tiếp điểm. Bài hình tròn biến thành bài hai đường vuông góc.
+I Không cần tìm bán kính hay phương trình đường tròn.
+D Vẽ đường tròn tâm (2, 3) bán kính 5 và đường y - 7 = m(x - 5), kéo m tới khi vừa chạm.
+V (-3/4)*(7-3)/(5-2)===-1
+#CIR X
+Q In the $xy$-plane, a circle with center $(-3, k)$, where $k > 0$, is tangent to the $x$-axis and passes through the point $(1, 2)$. What is the value of $k$?
+A 5
+- 4 || Đây là khoảng cách ngang từ tâm tới điểm $(1, 2)$.
+- 3 || Đây là khoảng cách dọc từ tâm tới điểm $(1, 2)$.
+S Tiếp xúc trục $x$ nên bán kính bằng khoảng cách từ tâm tới trục $x$: $r = k$.
+S Đi qua $(1, 2)$: $(1 + 3)^2 + (2 - k)^2 = k^2$.
+S $16 + 4 - 4k + k^2 = k^2$, nên $4k = 20$ và $k = 5$.
+K "Tangent to the $x$-axis" cho ngay $r = k$. Đừng tạo thêm ẩn mới cho bán kính.
+I $k^2$ triệt tiêu: phương trình bậc hai trở thành bậc nhất.
+D Vẽ (x + 3)^2 + (y - k)^2 = k^2 với thanh trượt k, kéo tới khi đi qua (1, 2).
+V 16+(2-A)**2===A*A
+#CIR X
+Q What is the value of $\cos \frac{29\pi}{6}$?
++ $-\frac{\sqrt{3}}{2}$
+- $\frac{\sqrt{3}}{2}$ || Đúng độ lớn, sai dấu: góc rơi vào góc phần tư II, nơi cosin âm.
+- $-\frac{1}{2}$ || Đây là giá trị ứng với góc quy chiếu $\frac{\pi}{3}$; ở đây góc quy chiếu là $\frac{\pi}{6}$.
+- $\frac{1}{2}$ || Đây là $\sin \frac{29\pi}{6}$.
+S Một vòng là $2\pi = \frac{12\pi}{6}$. Bỏ hai vòng: $\frac{29\pi}{6} - \frac{24\pi}{6} = \frac{5\pi}{6}$.
+S $\frac{5\pi}{6}$ là $150^\circ$, ở góc phần tư II, góc quy chiếu $\frac{\pi}{6}$.
+S Cosin âm: $-\cos \frac{\pi}{6} = -\frac{\sqrt{3}}{2}$.
+K Bỏ hết các vòng tròn đủ $2\pi$ trước, rồi hỏi: góc phần tư nào, góc quy chiếu bao nhiêu?
+I Cosin là **hoành độ** trên đường tròn đơn vị: bên trái trục $y$ thì âm.
+D Gõ cos(29pi/6) ở chế độ radian rồi so số thập phân.
+V abs(cos(29*PI/6)+sqrt(3)/2)<1e-9
+#CIR X
+Q In the $xy$-plane, circle $A$ is defined by $(x + 1)^2 + (y - 5)^2 = 36$. Circle $B$ has the same center as circle $A$, and the circumference of circle $B$ is 2.5 times the circumference of circle $A$. Circle $B$ is defined by $(x + 1)^2 + (y - 5)^2 = n$, where $n$ is a constant. What is the value of $n$?
+A 225
+- 90 || Nhân thẳng 36 với 2.5; 36 là $r^2$, không phải $r$.
+- 15 || Đây là bán kính của đường tròn $B$, chưa bình phương.
+S Bán kính của $A$: $\sqrt{36} = 6$.
+S Chu vi gấp 2.5 lần nên bán kính gấp 2.5 lần: $15$.
+S $n = 15^2 = 225$.
+K Chu vi đi với $r$, còn phương trình đi với $r^2$. Về $r$ trước, nhân, rồi bình phương.
+I Nhanh: $n = 36 \cdot 2.5^2$.
+D Gõ (6*2.5)^2.
+V (sqrt(36)*2.5)**2===A

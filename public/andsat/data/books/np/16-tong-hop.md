@@ -33,3 +33,8 @@ Lúc mới học, bước 2 mất 30 giây là bình thường. Tốc độ đ�
 ## Bài tổng hợp
 12 câu, 8 phút. Đạt khi sai không quá một câu. Sai câu nào, quay lại đúng chương đó rồi làm thêm 10 câu trong mục Luyện chủ đề.
 @qs Bài kiểm tra cuối sách: r.g16.5 r.g16.10 r.g16.4 r.g16.1 r.g16.3 r.g16.2 r.g16.7 r.g16.6 r.g16.9 r.g16.8 r.g16.12 r.g16.11
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Bốn câu ngữ pháp khó nhất kho đề. Bóc lõi câu ra giấy trước khi chọn.
+@qs Vượt đề thật: r.y2.29 r.y2.30 r.y2.33 r.y2.34
+%end

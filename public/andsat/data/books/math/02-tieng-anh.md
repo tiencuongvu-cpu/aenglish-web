@@ -1,7 +1,7 @@
 # Tiếng Anh trong đề Toán
 % part: Phần 1: Nền móng
 % desc: Hơn 100 từ và cụm từ quyết định phương trình
-> en Translate the words into symbols, one phrase at a time, in order.
+> en Translate the words into symbols, one phrase at a time, in order. || Dịch chữ thành ký hiệu, từng cụm một, đúng thứ tự.
 ## Phép tính
 | Tiếng Anh | Ký hiệu |
 | sum of a and b | $a + b$ |

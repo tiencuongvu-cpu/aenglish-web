@@ -16,9 +16,9 @@ Học sinh làm **bài chẩn đoán** trên trang, đúng giờ, không trợ g
 > think Nghe học sinh nghĩ thành tiếng cho nhiều thông tin hơn mọi bảng điểm. Hai bạn cùng sai một câu có thể vì hai lý do khác hẳn: một bạn không biết từ, một bạn hiểu nhưng dính bẫy.
 ## Chọn khóa nào?
 | Điểm chẩn đoán | Nên học |
-| Dưới khoảng 1000 | Học sách Ngữ pháp và Từ vựng 4 đến 6 tuần trước, rồi vào khóa 1500 |
-| Khoảng 1000 đến 1350 | Khóa ADSAT 1500 |
-| Khoảng 1350 đến 1400 | Khóa 1500, bắt đầu từ tuần 6, tự ôn các tuần trước |
+| Dưới khoảng 1000 | Học sách Ngữ pháp và Từ vựng 4 đến 6 tuần trước, rồi vào khóa Basic 1400 |
+| Khoảng 1000 đến 1350 | Khóa Basic 1400 |
+| Khoảng 1350 đến 1400 | Khóa Basic 1400, bắt đầu từ tuần 6, tự ôn các tuần trước |
 | Trên 1400 và vững | Khóa Intensive 1600 |
 Điểm trên trang là ước lượng, nên coi các mốc này là gợi ý. Khi phân vân, chọn khóa thấp hơn: học chắc rồi chuyển lên dễ hơn là hụt rồi quay lại.
 ## Thỏa thuận lớp học

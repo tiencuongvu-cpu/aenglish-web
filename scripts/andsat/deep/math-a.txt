@@ -1,0 +1,372 @@
+=== 04-le1
+## Năm dạng câu trong đề
+:::type Dạng 1: Giải thẳng, nhưng hỏi một biểu thức
+**Dấu hiệu**: đề kết thúc bằng *what is the value of 6x − 1*, không phải *what is x*.
+" If $4(x - 3) + 5 = 21$, what is the value of $2x - 6$?
+1. Đừng phá ngoặc. $4(x - 3) = 16$, nên $x - 3 = 4$.
+2. $2x - 6 = 2(x - 3) = 8$.
+**Đáp án: 8.** Ai giải ra $x = 7$ rồi chọn 7 là rơi vào bẫy.
+:::
+:::type Dạng 2: Tìm hằng số để có vô số nghiệm hoặc vô nghiệm
+**Dấu hiệu**: có chữ *constant*, và *no solution* hoặc *infinitely many solutions*.
+" In the equation $3(kx + 4) = 15x + 7$, $k$ is a constant. The equation has no solution. What is the value of $k$?
+1. Phá ngoặc: $3kx + 12 = 15x + 7$.
+2. Vô nghiệm khi hệ số của $x$ bằng nhau và hằng số khác nhau. $3k = 15$, nên $k = 5$.
+3. Kiểm tra: $12 \ne 7$. Đúng là vô nghiệm.
+**Đáp án: 5.**
+:::
+:::type Dạng 3: Lập phương trình từ lời văn
+**Dấu hiệu**: một khoản cố định và một khoản *per*.
+" A printer charges a setup fee of ¤45 and ¤0.30 per page. A customer paid ¤111. How many pages were printed?
+1. Viết khung: $45 + 0.30p = 111$.
+2. $0.30p = 66$, nên $p = 220$.
+**Đáp án: 220.** Bẫy: $111 \div 0.30 = 370$, tức là quên trừ phí ban đầu.
+:::
+:::type Dạng 4: Giải thích ý nghĩa của một con số
+**Dấu hiệu**: *what is the best interpretation of ...*
+" The equation $18 + 2.5h = 43$ models the total charge, in dollars, for renting a kayak for $h$ hours. What does $2.5h$ represent?
+1. $2.5$ đứng cạnh $h$ là tiền **mỗi giờ**.
+2. Cả cụm $2.5h$ là tiền cho **tất cả** $h$ giờ, chưa tính 18 đô cố định.
+**Đáp án**: the charge, in dollars, for $h$ hours, not including the fixed fee. Bẫy: *the charge per hour* là của riêng $2.5$.
+:::
+:::type Dạng 5: Rút một chữ theo các chữ khác
+**Dấu hiệu**: toàn chữ, *which equation expresses r in terms of ...*
+" The formula $P = 2(a + b)$ relates $P$, $a$, and $b$. Which expression gives $b$ in terms of $P$ and $a$?
+1. Chia 2 cả vế: $\frac{P}{2} = a + b$.
+2. $b = \frac{P}{2} - a$.
+**Đáp án**: $\frac{P}{2} - a$. Bẫy: $\frac{P - a}{2}$, do trừ $a$ trước khi chia.
+:::
+> desmos Gõ vế trái thành một đường, vế phải thành một đường. Giao điểm cho $x$. Có hằng số $k$ thì gõ cả chữ $k$, bấm tạo **slider**, kéo tới khi hai đường song song.
+:::sum Nhớ sau chương này
+- Đọc thứ được hỏi trước khi giải.
+- Hệ số khác: 1 nghiệm. Hệ số giống, hằng số khác: 0. Giống cả hai: vô số.
+- Khung lời văn: cố định + tốc độ × số lần.
+:::
+=== 05-le2
+## Năm dạng câu trong đề
+:::type Dạng 1: Viết phương trình đường thẳng từ hai điểm
+**Dấu hiệu**: hai điểm, hoặc một điểm và hệ số góc.
+" Line $k$ passes through $(-2, 11)$ and $(4, -1)$. What is the $y$-intercept of line $k$?
+1. $m = \frac{-1 - 11}{4 - (-2)} = \frac{-12}{6} = -2$.
+2. Thay $(4, -1)$: $-1 = -2(4) + b$, nên $b = 7$.
+**Đáp án: $(0, 7)$.** Bẫy: $4 - (-2)$ tính thành 2.
+:::
+:::type Dạng 2: Song song hoặc vuông góc
+**Dấu hiệu**: *parallel to*, *perpendicular to*.
+" Line $p$ is perpendicular to the graph of $2x - 5y = 10$ and passes through $(4, 1)$. Which equation defines line $p$?
+1. $2x - 5y = 10$ có hệ số góc $\frac{2}{5}$.
+2. Vuông góc: nghịch đảo và đổi dấu, được $-\frac{5}{2}$.
+3. $1 = -\frac{5}{2}(4) + b$, nên $b = 11$.
+**Đáp án: $y = -\frac{5}{2}x + 11$.** Ba đáp án sai thường là $\frac{2}{5}$, $-\frac{2}{5}$ và $\frac{5}{2}$.
+:::
+:::type Dạng 3: Lập phương trình hai ẩn từ tình huống
+**Dấu hiệu**: hai thứ có hai giá, một tổng.
+" A farm ships apples in crates of 40 pounds and pears in crates of 25 pounds. One shipment weighed 1,150 pounds. If it had 20 crates of apples, how many crates of pears were there?
+1. $40a + 25p = 1150$.
+2. $40(20) = 800$, còn $350$.
+3. $p = 350 \div 25 = 14$.
+**Đáp án: 14.**
+:::
+:::type Dạng 4: Bảng có hằng số
+**Dấu hiệu**: bảng hai cột, vài ô chứa chữ.
+" In the $xy$-plane, the points $(1, 9)$, $(4, k)$, and $(7, 21)$ lie on the same line. What is the value of $k$?
+1. 4 nằm chính giữa 1 và 7, nên $k$ nằm chính giữa 9 và 21.
+2. $k = \frac{9 + 21}{2} = 15$.
+**Đáp án: 15.** Không cần viết phương trình đường thẳng.
+:::
+:::type Dạng 5: Tịnh tiến một đường thẳng
+**Dấu hiệu**: *shifted down 6 units*, *translated left*.
+" The graph of $y = 3x + 2$ is shifted down 8 units. What is the $x$-intercept of the resulting line?
+1. Đường mới: $y = 3x - 6$.
+2. Cho $y = 0$: $x = 2$.
+**Đáp án: $(2, 0)$.** Bẫy: dừng ở $-6$, là giao điểm trục $y$.
+:::
+:::desmos Dùng cho cả năm dạng
+1. Gõ bảng: `(-2,11)`, `(4,-1)` rồi dòng dưới gõ `y_1 ~ mx_1 + b`. Máy cho ngay $m$ và $b$.
+2. Muốn thử đáp án, gõ bốn đường và nhìn đường nào đi qua điểm đã cho.
+:::
+:::sum Nhớ sau chương này
+- $Ax + By = C$ có hệ số góc $-\frac{A}{B}$.
+- Song song: cùng $m$. Vuông góc: nghịch đảo **và** đổi dấu.
+- Ba điểm thẳng hàng cách đều thì điểm giữa là trung bình cộng.
+:::
+=== 06-lf
+## Năm dạng câu trong đề
+:::type Dạng 1: Tìm hàm từ hai giá trị
+**Dấu hiệu**: *f is a linear function*, cho $f(a)$ và $f(b)$.
+" For the linear function $f$, $f(2) = 17$ and $f(6) = 5$. What is $f(10)$?
+1. $x$ tăng 4 thì $f$ giảm 12.
+2. Từ 6 tới 10 lại tăng 4, nên $f$ giảm tiếp 12: $5 - 12 = -7$.
+**Đáp án: −7.** Nhìn bước nhảy nhanh hơn viết công thức.
+:::
+:::type Dạng 2: Ý nghĩa hệ số trong ngữ cảnh
+**Dấu hiệu**: *what is the best interpretation of 0.08 in this context*.
+" The function $C(d) = 0.08d + 35$ gives the monthly cost, in dollars, of a phone plan when $d$ megabytes of extra data are used. What does 35 represent?
+1. $d = 0$ thì $C = 35$.
+**Đáp án**: the monthly cost, in dollars, when no extra data is used. Bẫy: *the cost per megabyte* là $0.08$.
+:::
+:::type Dạng 3: Tốc độ khi đơn vị bị đổi
+**Dấu hiệu**: hàm theo giờ, câu hỏi theo phút.
+" The depth, in centimeters, of water in a tank $h$ hours after noon is $D(h) = 24h + 10$. By how many centimeters does the depth increase every 5 minutes?
+1. 24 cm mỗi giờ, tức mỗi 60 phút.
+2. 5 phút là $\frac{1}{12}$ giờ: $24 \div 12 = 2$.
+**Đáp án: 2.** Số 10 không liên quan, vì đó là mức ban đầu.
+:::
+:::type Dạng 4: Hàm trong hàm
+**Dấu hiệu**: $g(x) = f(x) + ...$ hoặc $f(2x - 1)$.
+" The function $f$ is defined by $f(x) = 5x - 2$, and $g(x) = f(x + 3) - 4$. What is $g(1)$?
+1. $g(1) = f(4) - 4$.
+2. $f(4) = 18$, nên $g(1) = 14$.
+**Đáp án: 14.** Làm từ trong ngoặc ra ngoài.
+:::
+:::type Dạng 5: Tổng hai giao điểm trục
+**Dấu hiệu**: *x-intercept (a, 0) and y-intercept (0, b)*, hỏi $a + b$.
+" The graph of $y = f(x)$, where $f(x) = -4x + 36$, has $x$-intercept $(a, 0)$ and $y$-intercept $(0, b)$. What is $a + b$?
+1. $-4x + 36 = 0$ cho $a = 9$.
+2. $b = 36$.
+**Đáp án: 45.**
+:::
+> desmos Gõ `f(x) = 5x - 2`, dòng dưới gõ `f(x+3) - 4`, dòng nữa gõ `f(1+3) - 4`. Máy tự tính. Desmos hiểu ký hiệu hàm y như đề.
+:::sum Nhớ sau chương này
+- Trong ngoặc là $x$, ngoài ngoặc là $y$.
+- Hệ số góc luôn đọc kèm "**mỗi** một đơn vị của $x$".
+- Hàm bậc nhất: bước $x$ đều thì bước $y$ đều.
+:::
+=== 07-sys
+## Năm dạng câu trong đề
+:::type Dạng 1: Hỏi thẳng một tổ hợp
+**Dấu hiệu**: *what is the value of x + y*.
+" If $5x + 2y = 31$ and $2x + 5y = 25$, what is the value of $x + y$?
+1. Cộng hai phương trình: $7x + 7y = 56$.
+2. $x + y = 8$.
+**Đáp án: 8.** Không cần tìm riêng $x$ và $y$.
+:::
+:::type Dạng 2: Hằng số để hệ vô nghiệm
+**Dấu hiệu**: *the system has no solution*, có chữ $a$ hoặc $k$.
+" In the system $6x - 9y = 5$ and $kx + 12y = 7$, $k$ is a constant. The system has no solution. What is $k$?
+1. Cùng hệ số góc: $\frac{6}{k} = \frac{-9}{12}$.
+2. $-9k = 72$, nên $k = -8$.
+3. Kiểm tra vế phải: $\frac{5}{7} \ne \frac{-9}{12}$, đúng là song song.
+**Đáp án: −8.** Bẫy: 8, quên dấu trừ.
+:::
+:::type Dạng 3: Hai loại, hai tổng
+**Dấu hiệu**: một câu đếm số lượng, một câu đếm tiền.
+" A museum sold 210 tickets for a total of ¤2,280. Adult tickets cost ¤14 and student tickets cost ¤8. How many student tickets were sold?
+1. $a + s = 210$ và $14a + 8s = 2280$.
+2. Nếu tất cả là vé học sinh thì được $1680$. Thiếu $600$. Mỗi vé người lớn thêm 6, nên $a = 100$.
+3. $s = 110$.
+**Đáp án: 110.** Bẫy: 100 là số vé người lớn.
+:::
+:::type Dạng 4: Ý nghĩa của nghiệm
+**Dấu hiệu**: đồ thị hai đường, hỏi giao điểm nghĩa là gì.
+" Two tanks are being filled. The equations $y = 3x + 20$ and $y = 5x + 8$ give the number of gallons $y$ in each tank after $x$ minutes. The graphs intersect at $(6, 38)$. What does this mean?
+**Đáp án**: after 6 minutes, both tanks contain 38 gallons. Bẫy: *both tanks fill at the same rate*. Tốc độ là 3 và 5, không bao giờ bằng nhau.
+:::
+:::type Dạng 5: Vô số nghiệm với hai hằng số
+**Dấu hiệu**: *infinitely many solutions*, hai chữ $a$, $b$.
+" The system $ax + 3y = 12$ and $10x + by = 60$ has infinitely many solutions. What is the value of $a + b$?
+1. Vế phải gấp 5 lần, nên mọi thứ đều gấp 5.
+2. $5a = 10$ cho $a = 2$; $b = 15$.
+**Đáp án: 17.**
+:::
+> desmos Gõ hai phương trình **y như đề**, không cần rút $y$. Bấm vào giao điểm để đọc tọa độ. Hệ có $k$: tạo slider, kéo đến khi hai đường không cắt.
+:::sum Nhớ sau chương này
+- Hỏi tổ hợp thì cộng, trừ trước.
+- Vô nghiệm: tỉ lệ hệ số bằng nhau, vế phải thì không.
+- Đọc lại xem đề hỏi loại nào.
+:::
+=== 08-inq
+## Bốn dạng câu trong đề
+:::type Dạng 1: Ngân sách, giới hạn
+**Dấu hiệu**: *at most, no more than, a budget of*.
+" A club has ¤500 to spend. It must pay ¤135 for a room and ¤11.50 for each guest. What is the greatest number of guests the club can afford?
+1. $135 + 11.50g \le 500$.
+2. $g \le 31.7...$, nên lấy **31**.
+**Đáp án: 31.** Thử 32: $135 + 368 = 503$, vượt.
+:::
+:::type Dạng 2: Hệ bất phương trình từ lời văn
+**Dấu hiệu**: hai điều kiện, bốn đáp án là bốn hệ.
+" Ana makes bracelets in 20 minutes and necklaces in 45 minutes. She can work at most 6 hours and must make at least 10 items. Which system represents this, where $b$ is the number of bracelets and $n$ is the number of necklaces?
+1. Thời gian phải cùng đơn vị: 6 giờ là 360 phút.
+2. $20b + 45n \le 360$.
+3. $b + n \ge 10$.
+**Đáp án**: $20b + 45n \le 360$ và $b + n \ge 10$. Bẫy số một: để nguyên $\le 6$.
+:::
+:::type Dạng 3: Điểm có thuộc vùng nghiệm không
+**Dấu hiệu**: *which ordered pair is a solution to the system*.
+" Which point $(x, y)$ satisfies both $y > 2x - 1$ and $y \le -x + 5$? The choices are $(3, 5)$, $(1, 1)$, $(1, 4)$, and $(2, 4)$.
+1. $(3, 5)$: $5 > 5$ sai.
+2. $(1, 1)$: $1 > 1$ sai.
+3. $(1, 4)$: $4 > 1$ đúng; $4 \le 4$ đúng.
+4. $(2, 4)$: $4 > 3$ đúng; $4 \le 3$ sai.
+**Đáp án: $(1, 4)$.** Dấu $>$ không nhận bằng, dấu $\le$ thì có.
+:::
+:::type Dạng 4: Giá trị lớn nhất có thể của một ẩn
+**Dấu hiệu**: *what is the greatest possible value of y*.
+" If $y \le 3x + 2$ and $y \le -2x + 27$, what is the greatest possible value of $y$?
+1. Vùng nghiệm nằm dưới cả hai đường, một đường lên, một đường xuống. Đỉnh cao nhất là giao điểm.
+2. $3x + 2 = -2x + 27$, nên $x = 5$, $y = 17$.
+**Đáp án: 17.** Cả hai dấu đều có bằng nên lấy được 17.
+:::
+> desmos Gõ bất phương trình y như đề, dùng `<=` và `>=`. Máy tô màu. Vùng tô **hai lần** là nghiệm của hệ. Gõ thêm bốn điểm của đáp án là thấy ngay.
+:::sum Nhớ sau chương này
+- Chỉ đổi chiều khi nhân, chia số âm.
+- *at least* là $\ge$, *at most* là $\le$.
+- Đổi đơn vị trước khi viết bất phương trình.
+:::
+=== 09-eqv
+## Sáu dạng câu trong đề
+:::type Dạng 1: Khai triển và thu gọn
+**Dấu hiệu**: *which expression is equivalent to ...*
+" Which expression is equivalent to $(3x - 2)(x + 5) - 4x$?
+1. $3x^2 + 15x - 2x - 10 - 4x$.
+2. $3x^2 + 9x - 10$.
+**Đáp án: $3x^2 + 9x - 10$.** Kiểm tra bằng $x = 1$: đề cho $1 \cdot 6 - 4 = 2$; đáp án cho $3 + 9 - 10 = 2$.
+:::
+:::type Dạng 2: So hệ số
+**Dấu hiệu**: *for all values of x*, có hằng số.
+" The equation $(ax + 3)(2x - 5) = 8x^2 + bx - 15$ is true for all values of $x$, where $a$ and $b$ are constants. What is $b$?
+1. Hệ số $x^2$: $2a = 8$, nên $a = 4$.
+2. Hệ số $x$: $-5a + 6 = -20 + 6 = -14$.
+**Đáp án: −14.**
+:::
+:::type Dạng 3: Lũy thừa phân số
+**Dấu hiệu**: căn và số mũ trộn nhau.
+" For $x > 0$, which expression is equivalent to $\sqrt[3]{x^2} \cdot x^{\frac{1}{2}}$?
+1. $\sqrt[3]{x^2} = x^{\frac{2}{3}}$.
+2. Nhân thì **cộng** mũ: $\frac{2}{3} + \frac{1}{2} = \frac{7}{6}$.
+**Đáp án: $x^{\frac{7}{6}}$.** Bẫy: $x^{\frac{1}{3}}$, do nhân hai số mũ.
+:::
+:::type Dạng 4: Cộng phân thức
+**Dấu hiệu**: hai phân số có $x$ ở mẫu.
+" Which expression is equivalent to $\frac{3}{x - 2} + \frac{2}{x + 1}$ for $x > 2$?
+1. Mẫu chung $(x - 2)(x + 1)$.
+2. Tử: $3(x + 1) + 2(x - 2) = 5x - 1$.
+**Đáp án: $\frac{5x - 1}{(x - 2)(x + 1)}$.** Bẫy: cộng tử với tử, mẫu với mẫu.
+:::
+:::type Dạng 5: Tìm nhân tử
+**Dấu hiệu**: *which of the following is a factor of ...*
+" Which of the following is a factor of $6x^2 - 7x - 20$?
+1. Tích $ac = -120$, tổng $-7$: hai số $-15$ và $8$.
+2. $6x^2 - 15x + 8x - 20 = 3x(2x - 5) + 4(2x - 5)$.
+3. $= (3x + 4)(2x - 5)$.
+**Đáp án: $2x - 5$ hoặc $3x + 4$**, tùy cái nào có trong bốn lựa chọn.
+:::
+:::type Dạng 6: Cho giá trị, không cần tìm x
+**Dấu hiệu**: cho $x - y$ và $x + y$, hỏi $x^2 - y^2$.
+" If $x + y = 12$ and $x^2 - y^2 = 60$, what is the value of $x - y$?
+1. $x^2 - y^2 = (x + y)(x - y)$.
+2. $60 = 12(x - y)$, nên $x - y = 5$.
+**Đáp án: 5.**
+:::
+:::desmos Kiểm tra tương đương trong 10 giây
+1. Gõ biểu thức gốc.
+2. Gõ từng đáp án. Đường nào **đè khít** đường gốc là đúng.
+3. Có hằng số $a$, $b$: thay số vào trước, ví dụ $a = 3$.
+:::
+:::sum Nhớ sau chương này
+- Nhân cùng cơ số: cộng mũ. Lũy thừa của lũy thừa: nhân mũ.
+- *True for all x*: so từng hệ số.
+- $a^2 - b^2$ xuất hiện dưới nhiều lớp áo. Tìm nó trước.
+:::
+=== 10-nle
+## Sáu dạng câu trong đề
+:::type Dạng 1: Giải và chọn nghiệm đúng yêu cầu
+**Dấu hiệu**: *positive solution, greater solution*.
+" What is the positive solution to $2x^2 - 5x - 12 = 0$?
+1. $ac = -24$, tổng $-5$: $-8$ và $3$.
+2. $(2x + 3)(x - 4) = 0$, nên $x = -\frac{3}{2}$ hoặc $x = 4$.
+**Đáp án: 4.**
+:::
+:::type Dạng 2: Một nghiệm, tìm hằng số
+**Dấu hiệu**: *exactly one real solution*.
+" The equation $x^2 + kx + 49 = 0$ has exactly one real solution, where $k$ is a positive constant. What is $k$?
+1. $k^2 - 4(1)(49) = 0$, nên $k^2 = 196$.
+2. $k > 0$, nên $k = 14$.
+**Đáp án: 14.** Bẫy: 7, là một nửa của $k$.
+:::
+:::type Dạng 3: Không có nghiệm thực
+**Dấu hiệu**: *no real solution*, hỏi số nguyên lớn nhất hoặc nhỏ nhất.
+" The equation $3x^2 - 10x + c = 0$ has no real solution. What is the least integer value of $c$?
+1. $100 - 12c < 0$, nên $c > 8.33...$
+2. Số nguyên nhỏ nhất: 9.
+**Đáp án: 9.** Thử 8: $100 - 96 = 4 > 0$, vẫn còn nghiệm.
+:::
+:::type Dạng 4: Đường thẳng cắt parabol
+**Dấu hiệu**: *system of equations* có một phương trình bậc hai.
+" The graphs of $y = x^2 - 3x + 7$ and $y = x + 4$ intersect at $(a, b)$ and $(c, d)$, where $a < c$. What is $d$?
+1. $x^2 - 3x + 7 = x + 4$ thành $x^2 - 4x + 3 = 0$.
+2. $x = 1$ hoặc $x = 3$. $c = 3$, $d = 7$.
+**Đáp án: 7.** Đề hỏi $d$ là **tung độ** của điểm thứ hai.
+:::
+:::type Dạng 5: Phương trình có căn
+**Dấu hiệu**: dấu căn, *what is the solution*.
+" What is the solution to $\sqrt{2x + 11} = x - 2$?
+1. Bình phương: $2x + 11 = x^2 - 4x + 4$.
+2. $x^2 - 6x - 7 = 0$, nên $x = 7$ hoặc $x = -1$.
+3. Thử lại: $x = 7$: $5 = 5$. $x = -1$: $3 = -3$, loại.
+**Đáp án: 7.**
+:::
+:::type Dạng 6: Tổng hoặc tích các nghiệm
+**Dấu hiệu**: *sum of the solutions*, *product of the solutions*.
+" What is the sum of the solutions to $4x^2 - 26x + 15 = 0$?
+1. Tổng $= -\frac{b}{a} = \frac{26}{4} = \frac{13}{2}$.
+**Đáp án: 13/2.** Phương trình này nghiệm rất xấu, nên giải ra là mất thời gian vô ích.
+:::
+:::desmos Hai mẹo mạnh nhất
+1. Gõ nguyên phương trình một ẩn, ví dụ `2x^2-5x-12=0`: máy vẽ các đường thẳng đứng tại nghiệm.
+2. Có hằng số $k$: tạo slider và kéo tới khi parabol **chạm** trục.
+:::
+:::sum Nhớ sau chương này
+- $D > 0$: hai. $D = 0$: một. $D < 0$: không.
+- Bình phương hai vế thì phải thử lại.
+- Tổng $-\frac{b}{a}$, tích $\frac{c}{a}$.
+:::
+=== 11-nlf
+## Sáu dạng câu trong đề
+:::type Dạng 1: Giá trị lớn nhất, nhỏ nhất
+**Dấu hiệu**: *maximum height, minimum value*.
+" The function $h(t) = -16t^2 + 96t + 5$ gives the height, in feet, of a ball $t$ seconds after it is thrown. What is the maximum height?
+1. $t = -\frac{96}{2(-16)} = 3$.
+2. $h(3) = -144 + 288 + 5 = 149$.
+**Đáp án: 149.** Bẫy: 3, là **thời điểm** đạt cao nhất.
+:::
+:::type Dạng 2: Đỉnh từ hai điểm cùng độ cao
+**Dấu hiệu**: hai giá trị $x$ cho cùng $f(x)$.
+" The graph of the quadratic function $f$ passes through $(-3, 8)$ and $(11, 8)$. For what value of $x$ does $f$ reach its minimum?
+1. Đỉnh nằm chính giữa: $\frac{-3 + 11}{2} = 4$.
+**Đáp án: 4.**
+:::
+:::type Dạng 3: Viết hàm mũ
+**Dấu hiệu**: *increases by p% every ...*
+" A colony of 600 bees grows by 15% every 2 months. Which function gives the number of bees after $m$ months?
+1. Số ban đầu 600, số nhân $1.15$.
+2. Cứ 2 tháng nhân một lần, nên số lần là $\frac{m}{2}$.
+**Đáp án: $N(m) = 600(1.15)^{\frac{m}{2}}$.** Bẫy: số mũ $2m$, tức là một tháng nhân hai lần.
+:::
+:::type Dạng 4: Ý nghĩa số trong hàm mũ
+**Dấu hiệu**: *what is the best interpretation of 0.94*.
+" The function $V(t) = 28{,}000(0.88)^t$ gives the value, in dollars, of a truck $t$ years after purchase. By what percent does the value decrease each year?
+1. $1 - 0.88 = 0.12$.
+**Đáp án: 12%.** Bẫy: 88%.
+:::
+:::type Dạng 5: Đa thức và nhân tử
+**Dấu hiệu**: bảng giá trị của $p(x)$, hoặc $p(3) = 0$.
+" The polynomial $p$ satisfies $p(-2) = 0$, $p(0) = 6$, and $p(5) = 0$. Which of the following must be a factor of $p(x)$?
+1. $p(-2) = 0$ cho nhân tử $x + 2$.
+2. $p(5) = 0$ cho nhân tử $x - 5$.
+**Đáp án: $x + 2$ hoặc $x - 5$.** Bẫy: $x - 2$, quên đổi dấu, và $x - 6$, lẫn với $p(0)$.
+:::
+:::type Dạng 6: Tịnh tiến parabol
+**Dấu hiệu**: $g(x) = f(x + 2) - 3$.
+" The function $f(x) = (x - 6)^2 + 1$ is shifted left 4 units and up 5 units to form $g$. What is the vertex of the graph of $g$?
+1. Đỉnh cũ $(6, 1)$.
+2. Sang trái 4, lên 5: $(2, 6)$.
+**Đáp án: $(2, 6)$.** Làm trên **đỉnh** thì không phải nghĩ về dấu trong ngoặc.
+:::
+> desmos Gõ hàm, bấm vào đường cong: đỉnh, nghiệm và giao điểm trục $y$ hiện thành chấm xám. Nhớ chỉnh khung nhìn khi số lớn: bấm hình cờ lê, đặt $y$ từ 0 tới 200.
+:::sum Nhớ sau chương này
+- Đỉnh tại $-\frac{b}{2a}$, chính giữa hai nghiệm.
+- Hàm mũ: số đầu × số nhân mũ **số lần nhân**.
+- $p(c) = 0$ thì $x - c$ là nhân tử.
+:::

@@ -1,7 +1,7 @@
 # Transitions
 % part: Phần 4: Writing
 % desc: Chọn từ nối theo quan hệ giữa hai câu, không theo cảm giác
-> en Cover the choices. Name the relationship between the two sentences first, then find the word for it.
+> en Cover the choices. Name the relationship between the two sentences first, then find the word for it. || Che đáp án. Gọi tên quan hệ giữa hai câu trước, rồi mới tìm từ hợp với nó.
 Mỗi module có khoảng hai đến ba câu Transitions, và đây là điểm rất dễ lấy nếu làm đúng thứ tự: **đặt tên quan hệ trước, nhìn từ sau**.
 ## Bảng từ nối theo quan hệ
 | Quan hệ | Từ thường gặp | Từ khó hơn |
@@ -32,6 +32,28 @@ Mỗi module có khoảng hai đến ba câu Transitions, và đây là điểm 
 | **Similarly** và **Moreover** | Similarly: hai đối tượng giống nhau. Moreover: thêm lý do cho cùng một ý. |
 > vn "Thật ra" trong tiếng Việt vừa dùng để đính chính vừa dùng để nhấn mạnh. *In fact* cũng vậy: đính chính một quan niệm sai, hoặc nói mạnh hơn câu trước. Hãy xem câu sau có **cùng chiều và mạnh hơn** không.
 > warn Đừng chọn từ nối vì nghe trang trọng. Câu khó thường đặt hai câu có vẻ cùng chủ đề, cùng từ ngữ, nhưng câu sau **phá** ý câu trước.
+%deep
+## Ba câu giải mẫu, từng bước nghĩ
+:::type Câu 1: cùng chủ đề nhưng ngược ý
+" The new bridge was designed to carry twice the traffic of the old one. ______ commuters report that their trips now take longer.
+**Quan hệ**: gấp đôi sức chứa, nhưng lại lâu hơn. *Nhưng*.
+| Lựa chọn | Xét |
+| Even so, | **Đúng.** Dù vậy, kết quả trái mong đợi. |
+| Accordingly, | Kết quả hợp lý: sai chiều. |
+| For instance, | Đi lâu hơn không phải ví dụ của sức chứa lớn. |
+| Likewise, | Không có hai thứ giống nhau. |
+:::
+:::type Câu 2: thay thế, không phải tương phản
+" The painter did not sketch the harbor on site. ______ she worked from letters that her brother had sent her.
+**Quan hệ**: không làm A, mà làm B **thay cho** A.
+**Đáp án: Instead,.** Bẫy: *Nevertheless,* cần một điều cản trở mà việc sau vẫn xảy ra.
+:::
+:::type Câu 3: cụ thể hóa
+" The treaty changed daily life on both sides of the river. ______ farmers could now sell grain at whichever market was closer, and children could attend school on the opposite bank.
+**Quan hệ**: câu sau nêu những thay đổi cụ thể của *changed daily life*.
+**Đáp án: For example,** hoặc *Specifically,*. Trong bốn lựa chọn chỉ có một trong hai từ này. Bẫy: *In addition,* vì câu sau không thêm ý mới, chỉ làm rõ ý cũ.
+:::
+%end
 @drill Đặt tên quan hệ, rồi chọn từ
 - He did not sell the farm. ______ he gave it to the village. => Thay thế: Instead
 - The bird cannot fly. ______ it runs at 70 kilometers an hour. => Ngược hoặc bù lại: However
@@ -43,4 +65,16 @@ Mỗi module có khoảng hai đến ba câu Transitions, và đây là điểm 
 @ex r.p1.39
 @ex r.b1.26
 @ex r.b1.28
+%deep
+:::sum Nhớ sau chương này
+- Che đáp án, nói quan hệ bằng tiếng Việt, rồi mới chọn.
+- *Instead*: không A mà B. *However*: A, nhưng B.
+- Hai lựa chọn cùng nghĩa thì cùng bị loại.
+:::
+%end
 @qs Bài luyện chương 12: r.p1.37 r.b1.25 r.p1.38 r.b1.24 r.p1.40 r.b1.27
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Không bấm giờ ở lần đầu: làm chậm, và nói được vì sao **từng** đáp án sai.
+@qs Vượt đề thật: r.y2.37 r.y2.38
+%end

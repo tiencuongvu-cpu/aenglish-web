@@ -2,7 +2,7 @@
 % part: Phần 1: Nền móng
 % desc: Trả lời một câu hỏi duy nhất: chỗ này có đứng một mình thành câu được không?
 Mọi câu hỏi dấu câu đều quy về một phép thử: phần bên trái là câu đủ chưa, phần bên phải là câu đủ chưa. Chương này luyện cho phép thử đó thành phản xạ.
-> en An independent clause can stand alone as a sentence. A dependent clause cannot, even though it has a subject and a verb.
+> en An independent clause can stand alone as a sentence. A dependent clause cannot, even though it has a subject and a verb. || Mệnh đề độc lập đứng một mình thành câu được. Mệnh đề phụ thì không, dù cũng có chủ ngữ và động từ.
 ## Câu đủ cần hai điều
 1. Có [S:chủ ngữ] và [V:động từ chia].
 2. Không bị một **từ phụ thuộc** đứng đầu biến thành mệnh đề phụ.
@@ -26,6 +26,34 @@ Mọi câu hỏi dấu câu đều quy về một phép thử: phần bên trái
 - Động từ biến thành V-ing: "The conservators photographing it under infrared light."
 - Which hoặc that chen vào làm mất động từ chính: "The treaty, which contained a phrase..."
 > think Câu dài làm ta có cảm giác "chắc là đủ rồi". Hãy tách riêng: ai, làm gì. Nếu trả lời "làm gì" mà phải lấy một động từ nằm sau who, which, that thì câu vẫn còn thiếu động từ chính.
+%deep
+## Bốn kiểu mảnh câu, và bốn cách chữa
+:::type Kiểu 1: Từ phụ thuộc đứng đầu
+" Although the harbor had been dredged twice.
+**Chữa**: bỏ *Although*, hoặc nối vào câu chính: "Although the harbor had been dredged twice**, large ships still avoided it**."
+:::
+:::type Kiểu 2: Động từ thành V-ing
+" The volunteers sorting shells by color and size.
+**Chữa**: cho V-ing thành động từ chia: "The volunteers **sorted** shells by color and size."
+:::
+:::type Kiểu 3: Which hoặc that nuốt mất động từ
+" The lantern that guided ships into the bay.
+**Chữa**: bỏ *that*: "The lantern **guided** ships into the bay." Hoặc thêm động từ chính: "The lantern that guided ships into the bay **still works**."
+:::
+:::type Kiểu 4: Danh từ được giải thích rồi hết câu
+" A small island known for its white cliffs and rare orchids.
+**Chữa**: thêm động từ hoặc gắn vào câu khác bằng dấu phẩy: "We sailed to Ren, a small island known for its white cliffs and rare orchids."
+:::
+:::solve Giải một câu kiểu đề
+" The physicist Chien-Shiung Wu, whose 1956 experiment overturned a long-held assumption about symmetry in nature, ______ the first woman to lead the American Physical Society.
+| Lựa chọn | Xét |
+| becoming | V-ing, câu không có động từ chính |
+| became | **Đúng.** Wu ... became |
+| who became | *who* nuốt mất động từ |
+| having become | V-ing, thiếu động từ chính |
+Bước quyết định: gạch từ *whose* tới *nature*. Còn "The physicist Chien-Shiung Wu, ______ the first woman". Chỗ trống phải là động từ chia.
+:::
+%end
 @drill Câu đủ hay chưa đủ?
 - Because the archive burned in 1870. => Chưa đủ || Because biến cả câu thành mệnh đề phụ.
 - The archive burned in 1870. => Đủ
@@ -37,4 +65,11 @@ Mọi câu hỏi dấu câu đều quy về một phép thử: phần bên trái
 - What the fire spared was a box of letters. => Đủ || Chủ ngữ là What the fire spared.
 ## Câu mẫu
 @ex r.g03.2
+%deep
+:::sum Nhớ sau chương này
+- Câu đủ = chủ ngữ + động từ chia, và không có từ phụ thuộc đứng đầu.
+- *However, therefore* **không** làm câu thành mệnh đề phụ. *Although, because* thì có.
+- Câu dài chưa chắc đủ. Câu ngắn như *Few survived.* lại đủ.
+:::
+%end
 @qs Bài luyện chương 3: r.g03.1 r.g03.3 r.g03.4

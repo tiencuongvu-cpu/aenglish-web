@@ -1,0 +1,250 @@
+distort|distortion (n), distorted (adj)|twist, warp|represent accurately|distort the results|A single extreme value can distort the average.|tort là vặn: *contort, torture*.
+paradox|paradoxical (adj), paradoxically (adv)|puzzle, inconsistency|(không có)|the paradox of|The paradox is that the busiest roads were the safest.|Nghe vô lý nhưng **có thể đúng**.
+artificial|artificially (adv), artifice (n), artifact (n)|synthetic, unnatural|natural, genuine|artificial intelligence|The lake is artificial, though herons treat it as ancient.|
+bias|biased (adj), unbiased (adj)|partiality, slant|impartiality, objectivity|a source of bias|Asking only volunteers introduced bias into the survey.|Trong Toán và bài khoa học: mẫu không **random** sinh ra *bias*.
+bogus|(không có dạng khác)|sham, phony|genuine, authentic|a bogus document|The bogus map fooled collectors for forty years.|
+counterfeit|counterfeiter (n), counterfeit (v, n)|fake, bogus|genuine, authentic|detect counterfeit coins|Merchants bit coins to detect counterfeit gold.|
+deceptive|deceive (v), deception (n), deceptively (adv)|false, illusory|honest, straightforward|a deceptive appearance|The calm surface is deceptive: the current below is strong.|
+delusion|delude (v), delusional (adj)|misconception, fantasy|reality, truth|a dangerous delusion|He clung to the delusion that the river would never flood.|
+disguise|disguise (n)|mask, conceal|reveal, expose|in disguise, thinly disguised|The narrator disguises her anger as politeness.|
+exaggerate|exaggeration (n), exaggerated (adj)|inflate, magnify|understate, minimize|greatly exaggerate|Travelers exaggerated the height of the falls.|
+fabricate|fabrication (n), fabric (n)|make up, concoct; manufacture|tell the truth|a fabricated story|The biographer was found to have fabricated several interviews.|Hai nghĩa: **bịa đặt**, hoặc **chế tạo** (*fabricate steel parts*).
+feign|feigned (adj)|fake, simulate|be sincere|feign surprise|The bird feigns injury to lead predators away from its nest.|
+forge|forgery (n), forger (n)|counterfeit; create, shape|(không có)|forge a partnership|Shared danger forged a lasting bond between the crews.|Hai nghĩa ngược sắc thái: **làm giả** và **tạo dựng** một mối quan hệ.
+genuine|genuinely (adv), genuineness (n)|authentic, sincere|fake, insincere|a genuine interest in|Experts confirmed that the signature was genuine.|
+hoax|hoax (v), hoaxer (n)|deception, fraud|truth|fall for a hoax|The skeleton was a hoax assembled from three animals.|
+hypocrisy|hypocrite (n), hypocritical (adj)|pretense, double standards|sincerity, honesty|expose the hypocrisy of|The satire exposes the hypocrisy of preachers who love luxury.|
+illusory|illusion (n), disillusion (v)|deceptive, imaginary|real, actual|prove illusory|The savings proved illusory once repairs were counted.|Phân biệt *illusion* (ảo giác) và *allusion* (điển cố).
+legitimize|legitimate (adj), legitimacy (n)|validate, authorize|undermine, delegitimize|legitimize one's rule|New kings commissioned poems to legitimize their rule.|leg là luật: *legal, legislate*.
+misleading|mislead (v), misleadingly (adv)|confusing, false|accurate, clear|potentially misleading|The title is misleading: the book is hardly about whales at all.|
+objective|objectively (adv), objectivity (n), objective (n)|impartial, neutral|subjective, biased|an objective measure|Weight is an objective measure; beauty is not.|Danh từ *objective* là **mục tiêu**.
+ostensible|ostensibly (adv)|seeming, supposed|real, actual|the ostensible purpose|The ostensible purpose of the visit was trade, but maps were being drawn.|Tín hiệu: lý do **bề ngoài**, lý do thật sắp lộ ra.
+purported|purport (v), purportedly (adv)|supposed, claimed|proven, confirmed|a purported link|The purported diary was written with ink invented decades later.|
+sham|sham (v, adj)|pretense, fake|genuine article|expose as a sham|The election was a sham, with only one name on the ballot.|
+spurious|spuriously (adv)|bogus, fallacious|genuine, valid|a spurious claim|The link between storks and births is spurious.|
+veracity|veracious (adj), verify (v)|accuracy, honesty|falsehood, dishonesty|question the veracity of|Historians question the veracity of the captain's account.|ver là thật: *verify, verdict*.
+eradicate|eradication (n), radical (adj)|wipe out, destroy|establish, introduce|completely eradicate|It took two decades to eradicate rats from the island.|radic là rễ: nhổ **tận gốc**.
+accessible|access (n, v), accessibility (n), inaccessible (adj)|approachable, understandable|inaccessible, obscure|make accessible to|Her lectures made astronomy accessible to people who had never seen a telescope.|Với bài viết, nghĩa là **dễ hiểu**.
+abandon|abandonment (n), abandoned (adj)|desert, give up|keep, continue|an abandoned mine|The settlers abandoned the village after the third drought.|
+assemble|assembly (n), disassemble (v)|gather, put together|take apart, scatter|assemble a collection|The curator assembled letters from eleven countries.|
+construct|construction (n), constructive (adj), reconstruct (v)|assemble, create|demolish, destroy|construct an argument|Wasps construct their nests from chewed wood.|struct là xây: *structure, instruct*.
+demolish|demolition (n)|tear down, raze|build, construct|demolish an argument|The old station was demolished before anyone had photographed it.|
+devise|device (n)|design, formulate|(không có)|devise a plan|She devised a code based on knots in string.|*Devise* là động từ, *device* là danh từ.
+devoid|(không có dạng khác)|empty, bereft|full, filled|completely devoid of|The report is devoid of names, dates, and evidence.|
+discard|discarded (adj)|dispose of, reject|keep, retain|discard the results|Hermit crabs move into shells that others have discarded.|
+dismantle|dismantling (n)|disassemble, break up|assemble, build|carefully dismantle|Workers dismantled the bridge and numbered every stone.|
+eliminate|elimination (n)|eradicate, get rid of|add, include|eliminate the possibility|The second trial eliminated the possibility of chance.|Phương pháp **loại trừ** đáp án: *process of elimination*.
+embed|embedded (adj)|implant, lodge|remove, extract|deeply embedded|Tiny shells are embedded in the clay of the wall.|
+embody|embodiment (n), body (n)|personify, exemplify|(không có)|embody the spirit of|The heroine embodies the patience of the whole village.|
+establish|establishment (n), established (adj)|set up, prove|abolish, disprove|establish a link between|The letters establish that the two women had met.|Trong bài nghiên cứu: *establish that* là **chứng minh được rằng**.
+exterminate|extermination (n), terminate (v)|eradicate, destroy|preserve, protect|exterminate a species|Hunters nearly exterminated the wolves by 1900.|
+fashion|fashionable (adj), old-fashioned (adj)|craft, shape|destroy|fashion a tool|The islanders fashioned hooks from bone.|Nghĩa thi: động từ **chế tác**, không phải thời trang.
+formulate|formulation (n), formula (n)|devise, draw up|(không có)|formulate a response|It took her a year to formulate the question clearly.|
+generate|generation (n), generator (n), generative (adj)|create, cause|suppress|generate electricity|The article generated more letters than any other that year.|gen là sinh ra: *genesis, gene*.
+implement|implementation (n), implement (n)|put into effect, execute|abandon, cancel|fully implement|The city implemented the plan one district at a time.|Danh từ *implement* là **dụng cụ**.
+nullify|null (adj), nullification (n)|invalidate, annul|validate, confirm|nullify the effect|A leak in the chamber nullified months of work.|Thống kê: *null hypothesis*.
+obliterate|obliteration (n)|destroy, erase|create, preserve|completely obliterate|The tide obliterated the footprints within an hour.|
+originate|origin (n), original (adj), originality (n)|arise, start|end, terminate|originate from|The dance originated in port cities and moved inland.|
+restore|restoration (n), restorative (adj)|renovate, return|damage, destroy|restore a painting|Restoring the fresco revealed a second face beneath the first.|
+shatter|shattered (adj)|break, destroy|mend, repair|shatter a record|The discovery shattered the belief that the valley had never been settled.|
+underlie|underlying (adj), underlay (quá khứ)|form the basis of, support|(không có)|underlying causes|Fear of famine underlies many of the village's customs.|*Underlying cause* là nguyên nhân **sâu xa**.
+scrutinize|scrutiny (n), inscrutable (adj)|inspect, study|glance at, overlook|scrutinize every detail|Reviewers scrutinized the photographs for signs of editing.|
+exploit|exploitation (n), exploitative (adj), exploit (n)|take advantage of, utilize|(không có)|exploit natural resources|Some orchids exploit bees by imitating their mates.|Trung tính là **tận dụng**, tiêu cực là **bóc lột**. Danh từ *exploits* là chiến công.
+exemplify|example (n), exemplary (adj), exemplar (n)|typify, embody|(không có)|be exemplified by|The house exemplifies the simple style of the period.|
+disseminate|dissemination (n)|distribute, circulate|conceal, withhold|widely disseminate|Pamphlets disseminated the new ideas faster than books could.|sem là hạt giống: gieo rắc.
+acknowledge|acknowledgment (n)|recognize, concede|deny, ignore|widely acknowledged|The author acknowledges the objection but does not answer it.|Từ khóa của đáp án TSP: thừa nhận **một điểm** của phía kia.
+analyze|analysis (n), analytical (adj), analyst (n)|examine, break down|(không có)|carefully analyze|The team analyzed pollen trapped in the bricks.|Số nhiều: *analyses*.
+appraise|appraisal (n), appraiser (n)|assess, value|(không có)|appraise a painting|The expert appraised the violin at a tenth of the asking price.|Phân biệt *apprise* (báo tin).
+assess|assessment (n), assessor (n)|judge, appraise|(không có)|assess the damage|To assess memory, the researchers asked the birds to find hidden seeds.|
+criterion|criteria (số nhiều)|benchmark, measure|(không có)|the sole criterion|Size was not the only criterion for choosing the stones.|Số ít *criterion is*, số nhiều *criteria are*: bẫy hòa hợp chủ vị.
+derivation|derive (v), derivative (adj, n)|source, root|(không có)|a word of Greek derivation|The derivation of the word is still disputed.|
+encompass|encompassing (adj)|cover, contain|exclude, omit|encompass a wide range|The term encompasses everything from lullabies to war songs.|
+evaluate|evaluation (n), value (n)|assess, appraise|(không có)|critically evaluate|Before you evaluate the evidence, restate the claim.|
+examine|examination (n), examiner (n)|study, investigate|ignore, overlook|examine the effects of|The study examines how sleep affects learning.|
+explicate|explication (n), explicit (adj)|clarify, interpret|obscure, confuse|explicate a poem|The footnotes explicate jokes that no longer make sense.|
+hypothesis|hypothesize (v), hypothetical (adj), hypotheses (số nhiều)|proposition, conjecture|proven fact|support a hypothesis|The hypothesis predicts that colder nests will hatch later.|Câu COT: hỏi kết quả nào *would support the hypothesis*.
+inquiry|inquire (v), inquisitive (adj)|examination, question|answer|a line of inquiry|Her inquiry began with a single unexplained footnote.|
+interpret|interpretation (n), interpreter (n), misinterpret (v)|understand, construe|misunderstand|interpret the data|Scholars interpret the final line in opposite ways.|
+methodology|method (n), methodical (adj), methodological (adj)|procedure, approach|(không có)|criticize the methodology|Critics questioned the methodology, not the conclusion.|
+peruse|perusal (n)|study, look through|skim, ignore|carefully peruse|She perused the contract twice before signing it.|Nghĩa chuẩn là đọc **kỹ**, dù nhiều người dùng là đọc lướt.
+probe|probe (n)|examine, explore|ignore|probe the limits of|The novel probes the limits of loyalty.|
+rubric|(số nhiều: rubrics)|criteria, heading|(không có)|under the rubric of|Under the rubric of "travel," the shop sold maps, boots, and tea.|
+statistic|statistics (n), statistical (adj), statistically (adv)|number, data point|(không có)|a misleading statistic|One statistic stands out: half the seeds never sprouted.|
+survey|survey (n), surveyor (n)|canvass, examine|(không có)|conduct a survey|The researchers surveyed 400 residents chosen at random.|
+theoretical|theory (n), theorize (v), theoretically (adv)|hypothetical, conceptual|practical, empirical|a theoretical model|The danger was theoretical until the first pipe burst.|Trái nghĩa hay gặp trong bài khoa học: *empirical* (dựa trên quan sát).
+verify|verification (n), verifiable (adj)|validate, check|disprove, refute|verify the accuracy of|No one could verify the sailor's story.|
+coalesce|coalescence (n)|join, combine|separate, split|coalesce around|Small protests coalesced into a national movement.|
+coherent|coherence (n), cohere (v), incoherent (adj)|consistent, orderly|incoherent, disjointed|a coherent whole|The fragments do not form a coherent story.|her, hes là dính: *adhere, cohesive*.
+adjacent|adjacency (n), adjacently (adv)|neighboring, adjoining|distant, remote|an adjacent building|Sound from the adjacent room affected the results.|Trong Toán: *adjacent side* là **cạnh kề**.
+affiliate|affiliation (n), affiliate (n)|connect, link|separate, dissociate|be closely affiliated with|The clinic is affiliated with a nearby university.|
+alienate|alienation (n), alien (adj, n)|isolate, turn away|win over, unite|feel alienated from|His jokes amused the critics but alienated the public.|
+amalgam|amalgamate (v), amalgamation (n)|mixture, combination|(không có)|a curious amalgam|The style is an amalgam of church music and street song.|
+cohesive|cohesion (n), cohesively (adv), cohere (v)|unified, connected|divided, fragmented|form a cohesive whole|The essays are lively but do not form a cohesive book.|
+collaborate|collaboration (n), collaborative (adj), collaborator (n)|cooperate, team up|work alone, compete|collaborate closely with|The poet and the printer collaborated on every page.|
+comprise|(không có dạng khác)|include, contain|exclude|comprise three parts|The collection comprises ninety drawings and one letter.|Toàn thể *comprises* các phần; các phần *compose* toàn thể.
+consolidate|consolidation (n), solid (adj)|unite, strengthen|divide, weaken|consolidate one's position|The queen consolidated her power by marrying her rivals' sons.|
+detach|detachment (n), detached (adj)|disconnect, remove|attach, connect|a detached tone|The narrator's detached tone makes the horror worse.|*Detached* tả giọng văn: **khách quan, lạnh**.
+disband|disbandment (n), band (n)|dissolve, dismiss|assemble, form|officially disband|The orchestra disbanded when its patron died.|
+disperse|dispersal (n), dispersion (n)|spread, distribute|gather, assemble|disperse seeds|Ants disperse the seeds of several forest plants.|
+fragment|fragmentary (adj), fragmentation (n), fragment (v)|bit, shard|whole|a surviving fragment|Only fragments of the play survive.|Ngữ pháp: *sentence fragment* là câu **thiếu động từ chính**.
+fusion|fuse (v)|merger, combination|separation, fission|a fusion of styles|The dish is a fusion of two coastal cuisines.|
+incorporate|incorporation (n)|integrate, combine|exclude, omit|incorporate elements of|The architect incorporated the old wall into the new library.|
+interact|interaction (n), interactive (adj)|communicate, engage|(không có)|interact closely|The two drugs interact in ways no one had predicted.|
+intermingle|mingle (v)|blend, merge|separate, segregate|freely intermingle|Fact and rumor intermingle in the chronicle.|
+isolate|isolation (n), isolated (adj)|set apart, detach|integrate, connect|geographically isolated|The researchers isolated the gene responsible for the color.|Trong Toán: *isolate x* là đưa $x$ về **một vế**.
+merge|merger (n), emerge (v)|unite, blend|split, separate|merge into one|The two streams merge below the village.|
+partition|partition (n)|split, separate|unite, join|partition a country|A thin wall partitions the hall into two studios.|
+reciprocal|reciprocate (v), reciprocity (n), reciprocally (adv)|shared, two-way|one-sided, unilateral|a reciprocal relationship|The admiration was reciprocal: each kept the other's letters.|Trong Toán: *reciprocal* là **nghịch đảo**, của $3$ là $\frac{1}{3}$.
+sever|severance (n)|cut off, break|join, connect|sever a link|The storm severed the island's only cable.|Phân biệt *severe* (nghiêm trọng).
+solidarity|solid (adj)|unity, fellowship|division, discord|a show of solidarity|Bakers closed their shops in solidarity with the millers.|
+unify|unification (n), unity (n), unified (adj)|unite, combine|divide, split|a unified theory|A single melody unifies the four movements.|
+intricate|intricacy (n), intricately (adv)|elaborate, complicated|simple, plain|intricate patterns|The intricate knots took months to learn.|
+rudimentary|rudiments (n)|elementary, primitive|advanced, sophisticated|rudimentary tools|With only rudimentary tools, they measured the height of the peak.|
+circumvent|circumvention (n)|evade, sidestep|confront, comply with|circumvent the law|Traders circumvented the ban by renaming their goods.|circum là vòng quanh: *circumference* là chu vi đường tròn.
+tenuous|tenuously (adv), tenuousness (n)|flimsy, shaky|strong, substantial|a tenuous link|The link between the two poems is tenuous at best.|Hay là đáp án cho chỗ trống nói về bằng chứng **mỏng**.
+innocuous|innocuously (adv), noxious (adj)|inoffensive, safe|harmful, offensive|seem innocuous|The question sounded innocuous, but the room fell silent.|noc, nox là hại: *noxious, innocent*.
+complexity|complex (adj, n)|intricacy, complication|simplicity|of great complexity|The complexity of the lock was its weakness.|
+complicate|complication (n), complicated (adj)|confuse, entangle|simplify|further complicate|A second set of footprints complicated the theory.|Câu trả lời cho mục đích câu: *complicates the claim* là làm nó **bớt đơn giản**.
+convoluted|convolution (n)|complicated, twisted|straightforward, simple|a convoluted plot|The plot is so convoluted that the program includes a chart.|
+crude|crudely (adv), crudeness (n)|primitive, rough|refined, sophisticated|a crude tool|Crude as it was, the sketch showed the coastline correctly.|
+elaborate|elaboration (n), elaborately (adv), elaborate (v)|intricate, complex|simple, plain|an elaborate ceremony|The bird performs an elaborate dance before mating.|Động từ *elaborate on* là **nói chi tiết thêm**.
+elegant|elegance (n), elegantly (adv)|refined, stylish|clumsy, crude|an elegant proof|The proof is elegant: three lines and no calculation.|
+elementary|element (n)|fundamental, simple|advanced, complex|an elementary mistake|The error was elementary: he had mixed miles and kilometers.|
+entangle|entanglement (n), tangle (v)|ensnare, tangle|free, disentangle|become entangled in|Turtles become entangled in abandoned nets.|
+facile|facility (n), facilitate (v), facilely (adv)|superficial, glib|profound, thoughtful|a facile explanation|To blame the weather is facile; the roof had been neglected for years.|Nghĩa thi: **dễ dãi, hời hợt**, là lời chê.
+nuanced|nuance (n)|sophisticated, fine|crude, simplistic|a nuanced understanding|A nuanced reading admits that the hero is also a coward.|
+painstaking|painstakingly (adv), pains (n)|meticulous, thorough|careless, hasty|painstaking work|Painstaking comparison of the handwriting revealed two authors.|Chia là *pains + taking*: chịu khó.
+perplex|perplexing (adj), perplexity (n)|baffle, bewilder|enlighten, clarify|be perplexed by|The missing page has perplexed readers for a century.|
+rigor|rigorous (adj), rigorously (adv)|thoroughness, precision|laxity, carelessness|scientific rigor|The book has charm but lacks rigor.|
+simplistic|simplistically (adv), simple (adj)|superficial, naive|nuanced, sophisticated|an overly simplistic explanation|The claim that sugar causes hyperactivity is simplistic.|*Simple* có thể là khen, *simplistic* luôn là **chê**.
+sophisticated|sophistication (n), sophisticate (n)|complex, refined|simple, crude, naive|increasingly sophisticated|The canals reveal a sophisticated knowledge of water flow.|
+straightforward|straightforwardly (adv)|clear, uncomplicated|complicated, convoluted|relatively straightforward|The procedure is straightforward, but few follow it correctly.|
+subtlety|subtle (adj), subtly (adv)|nuance, refinement|obviousness, crudeness|lack subtlety|The subtlety of the glaze is lost in photographs.|Chữ **b** câm: /ˈsʌtlti/.
+transparent|transparency (n), transparently (adv)|see-through, obvious|opaque, obscure|a transparent excuse|The committee made its budget transparent by posting every receipt.|
+unadorned|adorn (v), adornment (n)|plain, simple|ornate, decorated|an unadorned room|The unadorned walls draw attention to the light.|
+unravel|raveled (adj)|disentangle, solve|tangle, complicate|begin to unravel|The plan began to unravel within a week.|Hai nghĩa: **gỡ rối**, hoặc **đổ vỡ** dần.
+ascend|ascent (n), ascendant (adj)|rise, mount|descend, fall|ascend the throne|Warm air ascends and cool air takes its place.|
+adjoin|adjoining (adj)|neighbor, abut|be apart from|the adjoining field|The kitchen adjoins a small walled garden.|
+approach|approach (v), approachable (adj)|way, strategy|(không có)|a new approach to|Her approach to teaching began with silence.|
+boundary|bound (v, n), boundless (adj)|limit, edge|center|cross a boundary|The boundary between poetry and song is hard to draw.|
+channel|channel (n)|guide, steer|block, disperse|channel energy into|The stone gutters channel rain into a tank.|
+confluence|confluent (adj)|junction, convergence|divergence|at the confluence of|The city grew at the confluence of two rivers.|flu là chảy: *fluent, fluid*.
+descend|descent (n), descendant (n)|fall, sink|ascend, climb|descend into chaos|Modern chickens descend from a forest bird.|
+displace|displacement (n), displaced (adj)|replace, uproot|restore, settle|displace native species|The dam displaced four thousand families.|
+emanate|emanation (n)|issue, flow|absorb|emanate from|A faint hum emanated from the walls.|
+emerge|emergence (n), emergent (adj), emergency (n)|arise, surface|disappear, fade|evidence emerged that|A clear pattern emerged after the third year.|
+encroach|encroachment (n)|trespass, invade|retreat, withdraw|encroach on the territory of|Farmland encroached on the forest year by year.|
+enclose|enclosure (n), closure (n)|encircle, contain|open, expose|an enclosed space|A low wall encloses the orchard.|
+expanse|expand (v), expansive (adj), expansion (n)|stretch, sweep|confined space|a wide expanse of|Beyond the town lies an expanse of salt.|
+infiltrate|infiltration (n), filter (n)|enter, permeate|leave, withdraw|infiltrate the soil|Seawater infiltrated the wells along the coast.|
+intersect|intersection (n)|meet, crisscross|run parallel|where the lines intersect|The two trade routes intersect at an oasis.|Trong Toán: điểm **cắt** nhau của hai đồ thị.
+migrate|migration (n), migrant (n), migratory (adj)|travel, relocate|settle, stay|migrate south|The butterflies migrate farther than some birds.|
+navigate|navigation (n), navigator (n), navigable (adj)|guide, find one's way|get lost|navigate by the stars|Dung beetles navigate by the light of the Milky Way.|
+oscillate|oscillation (n)|fluctuate, swing|stay steady|oscillate wildly|The needle oscillated and then settled on zero.|
+penetrate|penetration (n), penetrating (adj), impenetrable (adj)|pierce, enter|bounce off|penetrate deeply|Blue light penetrates water more deeply than red.|*Penetrating question* là câu hỏi **sắc sảo**.
+remote|remotely (adv), remoteness (n)|isolated, faraway|near, accessible|a remote village|The remote station receives mail twice a year.|
+retreat|retreat (n)|pull back, recede|advance|a retreating glacier|As the ice retreated, moss covered the bare rock.|
+saturate|saturation (n), saturated (adj)|drench, fill|dry, drain|reach saturation|Once the soil is saturated, rain runs off the surface.|
+stationary|station (n)|motionless, immobile|moving, mobile|a stationary object|The frog ignores stationary insects even when it is starving.|Phân biệt *stationery* (văn phòng phẩm).
+traverse|traversal (n)|travel across, go through|(không có)|traverse the desert|Caravans traversed the desert only in winter.|
+vicinity|(số nhiều hiếm dùng)|neighborhood, surroundings|distance|in the immediate vicinity|No other wells were found in the vicinity.|
+arrest|arrest (n), arresting (adj)|halt, check|start, encourage|arrest the spread of|Cold storage arrested the decay of the manuscripts.|*An arresting image* là hình ảnh **cuốn hút**, làm người ta dừng lại.
+appreciate|appreciation (n), appreciable (adj), appreciative (adj)|recognize, value; increase|depreciate, undervalue|fully appreciate|To appreciate the joke, one must know the older song.|*Appreciable* là **đáng kể**.
+bear|bearable (adj), bore, borne (quá khứ)|support, endure, show|(không có)|bear in mind|The two designs bear no relation to each other.|
+check|check (n), unchecked (adj)|curb, stop|allow, encourage|left unchecked|Cold winters check the spread of the beetle.|*Unchecked* là **không bị kìm hãm**.
+column|columnist (n)|opinion piece; pillar|(không có)|write a weekly column|Her weekly column mocked the city's leaders.|
+command|command (n), commanding (adj)|earn, demand|forfeit|command a high price|Early prints command high prices at auction.|
+conduct|conduct (n), conductor (n), conductive (adj)|carry out, transmit|(không có)|conduct research|Copper conducts heat better than steel.|Danh từ *conduct* là **hành vi**.
+discriminating|discriminate (v), discrimination (n), indiscriminate (adj)|discerning, selective|undiscerning, indiscriminate|a discriminating taste|Discriminating buyers noticed that the label was new.|Ở đây là **lời khen**: biết phân biệt tốt xấu.
+entertain|entertainment (n), entertaining (adj)|think about, consider|reject, dismiss|entertain doubts|The judge refused to entertain the request.|
+exercise|exercise (n)|use, apply|neglect|exercise caution|Editors should exercise caution with undated letters.|
+exhaust|exhaustion (n), exhaustive (adj), exhaustible (adj)|deplete, drain|replenish, renew|exhaust all options|The settlers exhausted the island's timber in fifty years.|*Exhaustive* là **toàn diện**, *exhausting* là mệt.
+grave|gravely (adv), gravity (n)|severe, weighty|trivial, cheerful|a grave mistake|The error had grave consequences for the crew.|
+grounds|groundless (adj), ground (v)|reason, justification|(không có)|have grounds for|The court found no grounds for a new trial.|
+harbor|harbor (n)|shelter; hold, nurse|expel, let go of|harbor doubts|The old walls harbor dozens of species of moss.|
+intimate|intimation (n), intimately (adv), intimacy (n)|suggest, imply|state openly|intimate that something is wrong|He intimated that he would soon resign.|Động từ đọc /ˈɪntəmeɪt/, tính từ đọc /ˈɪntəmət/.
+moderate|moderation (n), moderately (adv), moderate (adj)|temper, soften|intensify|moderate the climate|The lake moderates the temperature of the surrounding farms.|
+novelty|novel (adj)|originality, freshness|familiarity|the novelty of|The novelty of the device soon wore off.|
+occupy|occupation (n), occupant (n), preoccupied (adj)|take up, inhabit|vacate, leave|occupy a central place|Food occupies a central place in the novel.|
+plastic|plasticity (n)|malleable, pliable|rigid, stiff|the brain's plasticity|The young brain is remarkably plastic, rewiring itself after injury.|
+pronounced|pronounce (v), pronouncedly (adv)|marked, distinct|slight, faint|a pronounced difference|The effect was more pronounced in younger birds.|
+reflect|reflection (n), reflective (adj)|indicate, mirror; think|conceal|be reflected in|The spelling reflects how the word was once pronounced.|
+reservation|reserve (v), reserved (adj)|misgiving, hesitation|certainty, confidence|express reservations about|The board approved the plan, though with reservations.|*Without reservation* là **hoàn toàn đồng ý**.
+sound|soundness (n), soundly (adv), unsound (adj)|logical, solid|unsound, flawed|structurally sound|The logic is sound, but the data are old.|
+temper|temperance (n), temperate (adj)|moderate, tone down|intensify|temper enthusiasm with|Her optimism was tempered by years of failed trials.|
+want|wanting (adj)|absence, need|abundance|suffer from a want of|The project failed for want of rain, not of effort.|*Found wanting* là bị thấy **còn thiếu sót**.
+acute|acutely (adv), acuteness (n)|sharp, keen, intense|dull, mild|an acute shortage|Owls have acute hearing that can locate a mouse under snow.|Trong Toán: *acute angle* là **góc nhọn**.
+address|address (n)|tackle, handle|ignore, neglect|address the issue|The second study addresses a weakness of the first.|Đáp án TSP rất hay dùng: *addresses an objection*.
+afford|affordable (adj)|give, offer|deny, withhold|afford a view of|The tower affords a view of the whole valley.|
+alien|alienate (v), alien (n)|unfamiliar, strange|familiar, native|completely alien to|The custom of tipping was alien to the visitors.|
+assume|assumption (n), assumed (adj)|undertake, adopt; suppose|relinquish|assume the role of|She assumed control of the paper after her father's death.|Hai nghĩa: **đảm nhận** và **cho là**.
+cast|(quá khứ vẫn là cast)|project, direct|(không có)|cast light on|New evidence casts doubt on the date of the fire.|
+consequential|consequence (n), consequently (adv), inconsequential (adj)|significant, momentous|inconsequential, trivial|highly consequential|The most consequential vote of the year passed unnoticed.|
+deliberate|deliberately (adv), deliberation (n), deliberate (v)|planned, conscious|accidental, unintentional|a deliberate attempt|The gap in the record was deliberate.|Động từ *deliberate* là **cân nhắc, bàn bạc**.
+economy|economical (adj), economize (v), economic (adj)|thrift, conciseness|waste, wordiness|with great economy|The poet describes a war with astonishing economy.|*Economic* là về kinh tế, *economical* là **tiết kiệm**.
+engage|engagement (n), engaging (adj)|occupy, participate|disengage, bore|engage readers|The museum engages children by letting them dig.|
+explore|exploration (n), exploratory (adj), explorer (n)|investigate, consider|ignore|explore the relationship between|The essay explores the relationship between maps and power.|
+fix|fixed (adj), fixation (n)|establish, determine|change, loosen|be fixed at|The price of bread was fixed by law.|
+liberal|liberally (adv), liberality (n)|abundant, lavish|stingy, strict|a liberal amount of|The recipe calls for a liberal amount of pepper.|
+objectionable|object (v), objection (n), objectionably (adv)|offensive, distasteful|acceptable, pleasant|morally objectionable|Early critics found the novel's honesty objectionable.|Đừng nhầm *objective* (khách quan).
+patent|patently (adv), patent (n, v)|evident, clear|hidden, subtle|a patent lie|The excuse was a patent invention.|
+pedestrian|pedestrian (n)|unimaginative, ordinary|inspired, imaginative|a pedestrian style|The plot is thrilling, but the dialogue is pedestrian.|
+project|projection (n), projector (n)|predict, estimate|(không có)|be projected to|The population is projected to double by 2060.|Động từ nhấn âm **hai**: /prəˈdʒekt/.
+qualified|qualify (v), qualification (n), unqualified (adj)|restricted, conditional|unqualified, absolute|a qualified success|The trial was a qualified success: it helped only some patients.|*Unqualified success* là thành công **trọn vẹn**.
+render|rendering (n), rendition (n)|cause to be, depict|(không có)|render something useless|Salt water rendered the engine useless.|Hai nghĩa: **khiến cho** và **thể hiện** (tranh, bản dịch).
+resolve|resolution (n), resolute (adj), resolve (v)|firmness, willpower|indecision, hesitation|strengthen one's resolve|Each rejection strengthened her resolve.|
+sensible|sensibly (adv), sense (n), sensibility (n)|practical, wise|foolish, unreasonable|a sensible choice|It seemed sensible to wait for daylight.|Phân biệt *sensitive* (nhạy cảm).
+spare|sparely (adv), sparing (adj), spare (v)|plain, lean|ornate, lavish|spare prose|The spare design leaves nothing to hide behind.|
+table|table (n)|put off, shelve|take up, discuss|table a motion|The council tabled the proposal until spring.|Anh Mỹ là **hoãn**; Anh Anh lại là đưa ra bàn.
+tax|taxing (adj), taxation (n)|burden, exhaust|relieve|tax the resources of|The long siege taxed the city's supplies.|
+volume|voluminous (adj)|quantity; book|(không có)|the sheer volume of|The volume of mail tripled in a decade.|Ba nghĩa: **lượng**, **quyển sách**, **thể tích**.
+abstruse|abstrusely (adv), abstruseness (n)|recondite, esoteric|clear, accessible|an abstruse argument|He could explain abstruse mathematics with a loaf of bread.|
+accretion|accrete (v)|accumulation, buildup|erosion|by slow accretion|The legend grew by accretion, each teller adding a detail.|
+acumen|(không có dạng khác)|shrewdness, sharpness|obtuseness|business acumen|Her business acumen saved the theater twice.|
+adumbrate|adumbration (n)|outline, hint at|spell out|adumbrate the later work|The early sketches adumbrate the themes of the great novels.|umbr là bóng: *umbrella*.
+anodyne|anodyne (n)|inoffensive, harmless|provocative, offensive|a deliberately anodyne reply|The minister's anodyne reply pleased and informed no one.|
+apocryphal|apocryphally (adv)|legendary, unverified|authentic, verified|probably apocryphal|The story of the falling apple may be apocryphal.|
+assiduous|assiduously (adv), assiduity (n)|industrious, persevering|lazy, negligent|an assiduous collector|An assiduous note-taker, she filled sixty journals.|
+axiomatic|axiom (n), axiomatically (adv)|obvious, accepted|disputed, doubtful|treat as axiomatic|Economists once treated it as axiomatic that people act rationally.|
+belie|(belying, belied)|misrepresent, disguise|reveal, confirm|belie one's age|Her calm voice belied her fear.|Chủ ngữ là **vẻ ngoài**, tân ngữ là **sự thật**.
+circumscribe|circumscription (n)|restrict, confine|expand, free|narrowly circumscribed|Law and custom circumscribed the choices open to widows.|Hình học: đường tròn **ngoại tiếp**.
+cogent|cogently (adv), cogency (n)|compelling, persuasive|weak, unconvincing|a cogent case for|The dissent is more cogent than the ruling itself.|
+commensurate|commensurately (adv), incommensurate (adj)|corresponding, equivalent|disproportionate|a salary commensurate with|The praise was not commensurate with the achievement.|
+contrived|contrive (v), contrivance (n)|forced, unnatural|natural, spontaneous|feel contrived|The detective's final speech sounds contrived rather than natural.|
+corollary|(số nhiều: corollaries)|result, upshot|cause|a natural corollary|A corollary of cheap paper was the rise of the diary.|
+deleterious|deleteriously (adv)|detrimental, damaging|beneficial, harmless|a deleterious effect|Noise has a deleterious effect on nesting birds.|
+desultory|desultorily (adv), desultoriness (n)|random, haphazard|systematic, purposeful|desultory reading|After years of desultory reading, she chose one subject and mastered it.|
+dogmatic|dogma (n), dogmatically (adv), dogmatism (n)|opinionated, inflexible|open-minded, flexible|a dogmatic insistence on|Dogmatic followers defended even the errors of their teacher.|
+esoteric|esoterically (adv), esoterica (n)|obscure, arcane|accessible, familiar|an esoteric subject|The debate seems esoteric, but it decides who may fish.|
+exculpate|exculpatory (adj), culpable (adj)|exonerate, absolve|incriminate, blame|exculpatory evidence|The letter exculpates the clerk and accuses his master.|culp là tội: *culprit*.
+expedient|expediency (n), expedient (n), expediently (adv)|advantageous, practical|inexpedient, principled|a politically expedient choice|It was expedient, though not honest, to blame the storm.|Lợi trước mắt, **chưa chắc đúng**.
+fastidious|fastidiously (adv), fastidiousness (n)|meticulous, picky|careless, sloppy|a fastidious editor|The fastidious cook weighed each leaf of basil.|
+fortuitous|fortuitously (adv), fortune (n)|chance, unplanned|planned, deliberate|a fortuitous discovery|The discovery was fortuitous: a dog fell into the cave.|
+gratuitous|gratuitously (adv)|unwarranted, uncalled-for|necessary, justified|a gratuitous insult|The scene is shocking but not gratuitous.|
+hegemony|hegemonic (adj)|domination, supremacy|subordination|challenge the hegemony of|The new league challenged the hegemony of the northern ports.|
+iconoclast|iconoclastic (adj), iconoclasm (n), icon (n)|nonconformist, heretic|conformist, traditionalist|a lifelong iconoclast|An iconoclast in youth, he ended as a defender of tradition.|clast là đập vỡ: người đập **tượng thánh**.
+incontrovertible|incontrovertibly (adv), controvert (v)|indisputable, irrefutable|debatable, doubtful|incontrovertible evidence|The photograph is incontrovertible evidence that the tower once stood.|
+ineffable|ineffably (adv)|indescribable, unutterable|describable|ineffable joy|He filled notebooks trying to describe an ineffable calm.|
+inexorable|inexorably (adv), inexorability (n)|relentless, unavoidable|avoidable, yielding|the inexorable advance of|The dunes continued their inexorable advance on the village.|
+insidious|insidiously (adv), insidiousness (n)|stealthy, treacherous|open, harmless|an insidious effect|The damage was insidious: nothing showed until the roof fell.|
+intractable|intractably (adv), tractable (adj)|unmanageable, difficult|manageable, tractable|seemingly intractable|The dispute proved intractable, outlasting three governments.|
+inveterate|inveterately (adv), veteran (n)|chronic, confirmed|occasional|an inveterate traveler|An inveterate collector, she could not pass a market stall.|
+myopic|myopia (n), myopically (adv)|narrow-minded, limited|farsighted, prescient|a myopic policy|Cutting the research budget was myopic.|
+obfuscate|obfuscation (n)|obscure, muddle|clarify, illuminate|deliberately obfuscate|Technical terms obfuscate a simple admission of failure.|
+obviate|obviation (n)|prevent, make unnecessary|necessitate, require|obviate a problem|The new coating obviates the need for yearly painting.|
+palliate|palliative (adj, n)|alleviate, relieve|aggravate, worsen|palliate the effects of|The grants palliated the crisis without solving it.|Giảm triệu chứng, **không chữa gốc**.
+paragon|(số nhiều: paragons)|ideal, exemplar|bad example|a paragon of patience|The legend turns a difficult man into a paragon of patience.|
+parsimonious|parsimony (n), parsimoniously (adv)|thrifty, stingy|generous, extravagant|the most parsimonious explanation|The most parsimonious explanation requires only one migration.|Khoa học: lời giải thích **ít giả định nhất**.
+partisan|partisanship (n), partisan (n), nonpartisan (adj)|one-sided, prejudiced|impartial, neutral|a partisan account|The chronicle is openly partisan, praising only one family.|
+pedantic|pedant (n), pedantry (n), pedantically (adv)|overprecise, hairsplitting|relaxed, imprecise|at the risk of sounding pedantic|His pedantic corrections interrupted every story.|
+prescient|prescience (n), presciently (adv)|prophetic, foresighted|shortsighted, myopic|remarkably prescient|Written in 1910, the essay is prescient about traffic.|sci là biết: *science, conscious*.
+propitious|propitiously (adv), propitiate (v)|auspicious, promising|unfavorable, ominous|under propitious conditions|The calm sea seemed propitious for the crossing.|
+quixotic|quixotically (adv), Don Quixote|impractical, romantic|practical, realistic|a quixotic attempt|His quixotic plan to farm the desert ruined three investors.|
+recalcitrant|recalcitrance (n)|defiant, stubborn|compliant, obedient|remain recalcitrant|The most recalcitrant stains yielded to salt and patience.|
+recondite|reconditely (adv)|abstruse, esoteric|well-known, simple|a recondite subject|The novel hides recondite jokes about medieval law.|
+sanguine|sanguinely (adv), sanguinity (n)|hopeful, confident|pessimistic, gloomy|less than sanguine|Few investors were sanguine about the harbor's future.|
+specious|speciously (adv), speciousness (n)|fallacious, deceptive|valid, sound|a specious argument|The argument is specious: it sounds logical but assumes its conclusion.|Phân biệt *spurious* (giả) và *specious* (**nghe có lý** mà sai).
+supersede|(viết với s, không phải supercede)|supplant, displace|precede|be superseded by|The telegraph was superseded by the telephone.|
+trenchant|trenchantly (adv), trench (n)|sharp, cutting|vague, mild|a trenchant critique|Her trenchant review ended the playwright's career.|
+vacillate|vacillation (n)|hesitate, fluctuate|decide, persist|vacillate on an issue|While the council vacillated, the river rose.|
+vestige|vestigial (adj)|remnant, relic|(không có)|a vestige of|The custom is a vestige of an older religion.|*Vestigial organ* là cơ quan **thoái hóa**.

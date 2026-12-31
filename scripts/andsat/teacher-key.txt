@@ -1,0 +1,240 @@
+# 1400-1a
+hook: Đoán của lớp: khó, phức tạp. Từ hợp trong tiếng Anh: **complicated**, **daunting**. Clue là *Though* (đảo chiều) cộng với *even a child could follow them* (dễ).
+say: "Các em vừa làm đúng việc mà đề muốn: đoán từ **trước khi** nhìn đáp án. Đáp án chỉ là chỗ để tìm từ gần nhất với từ của mình."
+exit: Bốn loại clue: định nghĩa, tương phản, nguyên nhân kết quả, ví dụ. Chấp nhận mọi câu trả lời chỉ được **chữ** trong câu.
+up: Yêu cầu nói vì sao hai từ đồng nghĩa trong đáp án vẫn khác sắc thái.
+down: Cho sẵn từ nối đã khoanh, chỉ hỏi "cùng chiều hay ngược chiều?".
+# 1400-1b
+hook: **88.** $10x + 18 = 2(5x + 9) = 2 \cdot 44$. Giải ra $x = 7$ rồi thay cũng đúng, nhưng lâu gấp ba.
+say: "Trước khi viết gì, đọc lại câu cuối. Biểu thức đề hỏi có phải là gấp đôi, gấp ba, hay tổng của thứ đề cho không?"
+exit: Hai vế là **cùng một đường thẳng**, đè khít lên nhau. Ví dụ $2x + 6 = 2(x + 3)$.
+up: If $3x - 7 = 11$, what is $9x - 20$? Đáp án 34, vì $9x - 21 = 33$.
+down: Cho viết hai biểu thức chồng lên nhau, so từng hệ số.
+# 1400-2a
+hook: Tiếng Việt nối câu bằng dấu phẩy là bình thường. Tiếng Anh thì "It rained, I stayed home, I read" là **comma splice**. Sửa: "It rained**, so** I stayed home **and** read."
+say: "Che nửa phải, hỏi: đứng một mình được không? Che nửa trái, hỏi lại. Hai lần được là cần dấu mạnh."
+exit: Mẫu: "Today we learned one thing**:** a comma cannot join two sentences." Kiểm tra: phần trước dấu hai chấm phải là câu đủ.
+up: Viết cùng một ý bằng ba cách: chấm phẩy, FANBOYS, although.
+down: Phát thẻ xanh "đứng được" và thẻ đỏ "chưa đứng được", giơ cho từng mệnh đề.
+# 1400-2b
+hook: **45**: phí cố định 45 đô, trả ngay cả khi thuê 0 giờ. **12**: mỗi giờ thêm trả thêm 12 đô.
+say: "Hệ số góc luôn có chữ **mỗi** đi kèm. Kể câu chuyện mà không có chữ mỗi là chưa xong."
+exit: **1/2.** Nghịch đảo của −2 là −1/2, rồi đổi dấu.
+up: Nếu 5 giờ hết 110 đô và 8 giờ hết 152 đô, phí cố định là bao nhiêu? Slope 14, phí 40.
+down: Lập bảng n = 0, 1, 2, 3 rồi hỏi mỗi bước tăng bao nhiêu.
+# 1400-3a
+hook: **Nhưng.** Không bay được mà lại chạy rất nhanh: hai ý ngược chiều về khả năng. Đáp án tiếng Anh: *However*. *Instead* cũng nghe được, vì chạy thay cho bay; nếu có em chọn, dùng nó làm cầu sang câu cuối giờ.
+say: "Nói quan hệ bằng tiếng Việt trước. Ai nhìn đáp án trước là đã để đề dắt đi."
+exit: *However*: hai ý trái nhau, **cả hai đều đúng**. *Instead*: ý sau **thay chỗ** ý trước. "It was cold. However, we swam." và "We did not swim. Instead, we read."
+up: Cho câu dùng *still*, *that said*, *if anything* và xếp theo độ mạnh.
+down: Chỉ dùng bốn quan hệ: ngược, thêm, kết quả, ví dụ.
+# 1400-3b
+hook: **6.** Cộng hai phương trình: $8x + 8y = 48$. Không cần tìm $x$.
+say: "Nhìn hệ số trước khi ra tay: 3, 5 và 5, 3. Cộng lại thành hai số bằng nhau. Đề đặt như vậy có chủ ý."
+exit: Khi một phương trình là bội của phương trình kia: $x + 2y = 3$ và $2x + 4y = 6$.
+up: Cũng hệ đó, tìm $x - y$. Trừ: $-2x + 2y = -6$, nên $x - y = 3$.
+down: Vẽ hai đường trên Desmos, đọc giao điểm $(4.5, 1.5)$, rồi cộng.
+# 1400-4a
+hook: **is.** Chủ ngữ là *the list*; *approved books* nằm trong cụm of.
+say: "Để phe *are* nói trước là cố ý: các em phải nghe được lý do sai nghe hợp lý thế nào."
+exit: Mẫu ba động từ: *presents* a belief, *questions* it, *offers* an alternative. Không chấp nhận động từ chung chung như *talks about*.
+up: "The list, along with two maps, ______ on the door." Vẫn là **is**.
+down: Cho gạch từ *of* tới hết cụm rồi mới bỏ phiếu lại.
+# 1400-4b
+hook: **Không, còn 96.** $100 \cdot 1.2 = 120$, rồi $120 \cdot 0.8 = 96$. 20% thứ hai tính trên 120.
+say: "Mỗi khi nghe chữ phần trăm, hỏi ngay: phần trăm **của cái gì**?"
+exit: *130% of b* là $1.3b$. *130% greater than b* là $2.3b$. Hơn nhau đúng một $b$.
+up: Muốn sau khi tăng 25% mà về giá cũ thì phải giảm mấy phần trăm? 20%.
+down: Luôn đặt giá gốc 100 rồi tính ra số.
+# 1400-5a
+hook: Đáp án **đổi**. Mục tiêu "similarity" cần câu nói hai đối tượng **giống** nhau; mục tiêu "introduce" cần câu cho biết đối tượng **là gì**.
+say: "Các em vừa chọn đúng mà chưa đọc ghi chú. Mục tiêu quyết định, ghi chú chỉ để kiểm tra sự thật."
+exit: Mẫu: "emphasize how long the project took", "contrast the two methods". Tốt khi đáp án đúng thật sự đổi.
+up: Viết một đáp án sai: đúng sự thật, đúng chủ đề, sai mục tiêu.
+down: Gạch động từ của mục tiêu: emphasize, contrast, introduce, explain.
+# 1400-5b
+hook: **9.** Vẽ hình vuông cạnh 1 yard, chia mỗi cạnh làm 3: có 9 ô.
+say: "Đừng hỏi nhân hay chia. Viết đơn vị thành phân số, đơn vị nào thừa thì cho nó triệt tiêu."
+exit: $\frac{72 \text{ km}}{1 \text{ h}} \cdot \frac{1000 \text{ m}}{1 \text{ km}} \cdot \frac{1 \text{ h}}{3600 \text{ s}} = 20$ m/s.
+up: 1 cubic yard bằng mấy cubic feet? 27.
+down: Đổi một tầng trước: 72 km ra mét; rồi mới đổi giờ.
+# 1400-6a
+hook: Chân dài hơn thì mỗi bước đi xa hơn; nếu kiến **đếm bước** thì nó sẽ đi **quá** tổ. Thí nghiệm thật trên kiến sa mạc cho kết quả đúng như vậy.
+say: "Mỗi luận điểm là một lời hứa: nếu tôi đúng thì các bạn sẽ thấy điều này. Đi tìm đúng điều đó trong đáp án."
+exit: Mẫu: cùng cửa hàng, cùng giờ, bật nhạc nhanh và nhạc chậm mà doanh thu bằng nhau.
+up: Nghĩ một phát hiện **nghe liên quan** mà không ủng hộ cũng không phản bác.
+down: Cho khung "Nếu ... đúng, thì ... sẽ ...".
+# 1400-6b
+hook: Tính $b^2 - 4ac$: dương thì cắt hai điểm, bằng 0 thì chạm, âm thì không gặp.
+say: "Delta chỉ đếm, không cho biết nghiệm. Đề hỏi *how many* thì dừng ở delta."
+exit: Mean tăng mạnh, median gần như không đổi, standard deviation tăng mạnh.
+up: $x^2 + kx + 9$ có đúng một nghiệm. $k$ bằng mấy? $6$ **hoặc** $-6$.
+down: Kéo slider của $c$ và đọc to: hai, hai, một, không.
+# 1400-7a
+hook: Gần như bắt buộc: "có vẻ không ai ở nhà". Tưởng tượng: "họ đi du lịch", "có trộm".
+say: "Suy luận trong đề là bước **ngắn nhất**. Câu nào cần thêm một câu chuyện thì loại."
+exit: Đếm theo câu trong đoạn. Dữ kiện dùng sau cùng thường nằm ngay trước chỗ trống.
+up: Tìm một dữ kiện mà bỏ đi thì đáp án không còn đứng được.
+down: Cho viết từng dữ kiện thành một dòng rồi mới nối.
+# 1400-7b
+hook: $x^2 - 6x + 5$ khoe giao điểm trục $y$ là 5. $(x - 1)(x - 5)$ khoe hai nghiệm 1 và 5. $(x - 3)^2 - 4$ khoe đỉnh $(3, -4)$.
+say: "Đề hỏi *which form displays*... thì đừng tính. Hỏi: dạng nào **cho nhìn thấy** con số đó?"
+exit: **6**, chính giữa 2 và 10. Không cần công thức.
+up: Thêm dữ kiện minimum là −4 và $f(2) = 12$. Tìm $a$: $16a - 4 = 12$, $a = 1$.
+down: Mở cả ba dạng trên Desmos, cho thấy ba đường đè khít.
+# 1400-8a
+hook: Họ **không** cãi nhau về việc cây làm mát. Text 2 đồng ý, và thêm **điều kiện**: phải có người tưới.
+say: "Trước khi tìm chỗ khác, tìm chỗ **giống**. Phần còn lại mới là bất đồng."
+exit: Mỗi câu dưới 12 từ. Hỏi lại: đọc hai câu này, người lạ có thấy chỗ rẽ không?
+up: Text 2 sẽ nói gì về một câu cụ thể của Text 1? Trả lời bằng giọng Text 2.
+down: Cho sẵn ba nhãn: đồng ý, đồng ý có điều kiện, phản đối.
+# 1400-8b
+hook: **4 lần.** Diện tích tỉ lệ với bình phương: $\pi \cdot 20^2$ so với $\pi \cdot 10^2$.
+say: "Chiều dài gấp mấy? Hỏi câu đó trước. Diện tích, thể tích chỉ là bình phương, lập phương của nó."
+exit: **9.** Cạnh gấp $\sqrt[3]{27} = 3$, diện tích gấp $3^2$.
+up: Diện tích tăng 44% thì cạnh tăng mấy phần trăm? $\sqrt{1.44} = 1.2$: 20%.
+down: Vẽ ô vuông 1×1, 2×2, 3×3 và đếm.
+# 1400-9a
+hook: Không có đáp án chung. Ghi lên bảng **clue bị bỏ qua** của từng câu sai; cuối trận đếm loại nào nhiều nhất.
+say: "Nhanh không phải là đọc vội. Nhanh là biết tìm clue ở đâu."
+exit: Gợi ý các từ có nghĩa thứ hai hay gặp: *novel* (mới lạ), *grave* (nghiêm trọng), *check* (kìm lại), *table* (hoãn bàn).
+up: 30 giây một câu, vẫn phải nói được clue.
+down: 60 giây, và được khoanh clue cùng bạn bên cạnh.
+# 1400-9b
+hook: **6.** Kẻ đường từ tâm vuông góc với dây, và bán kính tới đầu dây: $\sqrt{10^2 - 8^2} = 6$.
+say: "Hình không cho tam giác vuông thì mình **tạo** ra nó. Bán kính là đường đáng kẻ nhất."
+exit: Vuông góc. Cho mình hai công cụ: Pythagoras, và tích hệ số góc bằng −1.
+up: Hai dây song song dài 16 và 12 trong cùng đường tròn đó, ở hai phía của tâm, cách nhau bao nhiêu? $6 + 8 = 14$.
+down: Vẽ sẵn hai đường phụ bằng nét đứt, cho điền số.
+# 1400-10a
+hook: Gia đình có điều kiện hơn, ngủ đủ hơn, dậy sớm hơn: đều vừa làm học sinh ăn sáng vừa làm điểm cao.
+say: "Hỏi: có thứ gì **đứng sau cả hai** không? Nếu có, bằng chứng phải loại được nó."
+exit: Nơi nhiều bác sĩ thì **phát hiện** nhiều bệnh hơn, hoặc bác sĩ được cử tới nơi vốn nhiều bệnh.
+up: Thiết kế một nghiên cứu loại được lời giải thích khác đó.
+down: Cho khung "A đi cùng B vì C".
+# 1400-10b
+hook: **50**: nhóm được chọn là người đi bus. 80 là cả lớp, 32 là lớp 12 (bảng ở sách Math chương 16).
+say: "Khoanh cụm sau *If a* hoặc *given that*. Cụm đó là mẫu số, không bàn cãi."
+exit: Được nói **nguyên nhân** vì có bốc thăm chia nhóm, nhưng chỉ cho người **giống các tình nguyện viên**.
+up: Cho hai xác suất ngược nhau (A biết B, B biết A) và hỏi vì sao khác nhau.
+down: Lấy giấy che các hàng không thuộc nhóm được chọn.
+# 1400-11a
+hook: Nhìn khác nhau ở đâu: dấu câu thì Boundaries; *has/have* thì agreement; *its/their* thì đại từ; bốn câu dài sau cụm mở đầu thì modifier.
+say: "Gọi tên quy tắc trong 3 giây. Chưa gọi được tên thì chưa được đọc câu."
+exit: Đúng khi có **lý do** gắn với số liệu của chính em, ví dụ "làm ngữ pháp trước vì hai lần gần nhất em hết giờ ở cuối".
+up: Sáu phút cho 12 câu.
+down: Tám phút cho 10 câu, được mở bảng tra ở sách Ngữ pháp chương 16.
+# 1400-11b
+hook: Không có một đáp án duy nhất. **T** khi hai bước là xong; **M** khi có giao điểm, đỉnh, số nghiệm; **S** khi đáp án toàn chữ.
+say: "Hai người chọn hai đường khác nhau mà cùng nhanh thì cả hai đều đúng. Chỉ sai khi chưa chọn đã gõ."
+exit: Ghép lỗi với phép thử: trả lời nhầm $x$ thì đọc lại câu cuối; sai dấu thì thay ngược; sai đơn vị thì ghi đơn vị cạnh số.
+up: Phải nói đường nhanh nhất **và** đường dự phòng.
+down: Chỉ chọn giữa T và M.
+# 1400-12a
+hook: Thầy cô ghi lại kiểu lỗi của từng bạn: đó là việc duy nhất bạn ấy cần sửa trong tuần.
+say: "Mười dòng cuối của sổ lỗi đáng giá hơn một đề mới."
+exit: Mẫu: "Đọc câu hỏi trước. Quá 90 giây thì đi. Đọc lại câu cuối."
+up: Dạy lại một lỗi của mình cho bạn khác trong hai phút.
+down: Cho sẵn ba nhãn: đọc đề, kiến thức, bất cẩn.
+# 1400-12b
+hook: Không quan trọng làm lại mấy lần. Quan trọng là cả lớp cảm nhận được: câu dễ **cũng cần** kiểm tra.
+say: "Câu dễ và câu khó cùng một điểm. Mất câu dễ là lỗ nhất."
+exit: Nếu sai vì đọc nhiều hơn: tuần cuối chỉ tập gạch chân câu hỏi. Nếu vì kiến thức: ôn đúng một chương.
+up: Làm 12 câu trong 10 phút mà vẫn không sai.
+down: Làm theo cặp, hai người phải đồng ý mới được gửi.
+# 1600-1a
+hook: Chuẩn bị trước killer word của câu bạn chọn; lời giải của mỗi câu cực khó trên trang đều chỉ ra chữ đó. Phe thua phải tự đọc to chữ đã giết đáp án của mình.
+say: "Ở mức này không ai chọn đáp án ngớ ngẩn. Các em chọn đáp án **á quân**. Khóa này dạy cách thắng á quân."
+exit: Năm lý do: quá mạnh, trả lời câu bên cạnh, cần thông tin ngoài, đảo nhân quả, chỉ đạt hai trên ba điều kiện.
+up: Sửa **một chữ** để á quân thành đáp án đúng.
+down: Khoanh chữ khác nhau giữa hai đáp án trước khi tranh luận.
+# 1600-1b
+hook: **9.** Chuyển vế: $(x - 4)(x + 2 - 3x + 8) = 0$, tức là $(x - 4)(10 - 2x) = 0$. Nghiệm 4 và 5. Ai ra 5 đã chia hai vế cho $x - 4$ và **làm mất** nghiệm 4.
+say: "Chia cho thứ có thể bằng 0 là vứt đi một nghiệm mà không ai báo cho mình biết."
+exit: Hỏi thêm: dấu hiệu nào trong đề đáng lẽ gọi ra nước đi đúng? Ghi dấu hiệu đó vào sổ lỗi.
+up: $x^2(x - 3) = 9(x - 3)$. Tổng các nghiệm phân biệt? $3 + (-3) = 0$.
+down: Thử thay $x = 4$ vào đề gốc để thấy nó đúng là nghiệm.
+# 1600-2a
+hook: Chọn đoạn có *It is easy to..., But..., Still...*. Mũi tên thường là lên, xuống, lên một nửa. Nửa cuối đó chính là ý tác giả.
+say: "Tác giả giỏi hay nhường đối thủ một bước. Đừng nhầm bước nhường với ý chính."
+exit: *Qualify* là thu hẹp: "đúng, nhưng chỉ khi". *Refute* là bác: "sai". Câu đúng phải còn giữ lại một phần ý trước.
+up: Viết lại câu qualify thành refute, và nói đoạn đổi nghĩa ra sao.
+down: Đánh dấu + và − cạnh mỗi câu, thay cho mũi tên.
+# 1600-2b
+hook: **17.** $2px + 12 = 10x + q$ đúng với mọi $x$: $2p = 10$, $q = 12$, nên $p + q = 5 + 12$. Tìm $x$ là đi lạc vì **mọi** $x$ đều là nghiệm.
+say: "Đề nói về **số nghiệm** thì đừng đi tìm nghiệm. So hệ số."
+exit: Mẫu: $3x + 5 = kx + 1$. Khi $k = 3$: cùng hệ số, khác hằng số.
+up: $k$ bằng mấy thì $k(x + 2) = 4x + 8$ có vô số nghiệm, và với $k$ khác thì có mấy nghiệm? $k = 4$; còn lại đúng một nghiệm, $x = -2$.
+down: Vẽ hai vế thành hai đường và kéo slider $k$.
+# 1600-3a
+hook: **Có thể.** Ví dụ mỗi giới 100 người. Phòng dễ: nam 49 trên 80 (61%), nữ 15 trên 20 (75%). Phòng khó: nam 1 trên 20 (5%), nữ 8 trên 80 (10%). Tổng: nam 50%, nữ 23%. Nữ nộp nhiều vào phòng khó.
+say: "Tỉ lệ chung là trung bình **có trọng số**. Hỏi: mỗi nhóm nộp vào đâu?"
+exit: Mẫu: học sinh câu lạc bộ Toán giỏi Toán hơn, vì người giỏi mới xin vào, chưa chắc vì câu lạc bộ dạy tốt.
+up: Tự dựng bộ số khác cho cùng nghịch lý.
+down: Đưa sẵn bảng số trên, chỉ yêu cầu tính bốn tỉ lệ.
+# 1600-3b
+hook: **59.** Tổng 98. Ép nhỏ nhất: 1, 1, 1, **12**, 12, 12. Cộng lại 39. $98 - 39 = 59$.
+say: "Muốn một số thật lớn thì bắt mọi số khác nhỏ hết mức **được phép**. Chữ được phép nằm trong đề."
+exit: **53.** Ép: 1, 2, 3, 12, 13, 14, tổng 45. $98 - 45 = 53$.
+up: Vẫn đề gốc, hỏi số lớn nhất **nhỏ nhất** có thể. Bốn số đầu tối đa 12, tổng 48; còn 50 chia cho ba số: 16, 17, 17. Đáp án 17.
+down: Dùng 7 ô trống, điền 12 vào ô giữa trước.
+# 1600-4a
+hook: Chủ ngữ là cả cụm **What the surveyors had taken for a natural hill**; chữ cuối là *hill*. Chỗ trống: *hill was*, không có dấu phẩy.
+say: "*What* đầu câu thường mở một **chủ ngữ dài**. Tìm động từ chia thứ hai: ngay trước nó là chữ cuối của chủ ngữ."
+exit: Mẫu: "What the committee had failed to notice for three years **was** the date."
+up: Chèn thêm một phần có hai dấu phẩy vào giữa chủ ngữ mà câu vẫn đúng.
+down: Thay cả mệnh đề What bằng *It* và đọc lại.
+# 1600-4b
+hook: **−1.** $f$ nhỏ nhất là 3. Nhân −2 thì nhỏ nhất thành lớn nhất: −6. Cộng 5: −1. $x + 1$ chỉ dịch ngang, không đụng tới độ cao.
+say: "Trong ngoặc: ngang. Ngoài ngoặc: dọc. Hỏi về maximum thì chỉ nhìn phần dọc."
+exit: **−11.** $3 - 2 \cdot 7$.
+up: $f$ đạt minimum tại $x = 6$. $g$ đạt maximum tại $x$ bằng mấy? $x + 1 = 6$, nên 5.
+down: Lấy $f(x) = x^2 + 3$ làm ví dụ rồi vẽ $g$.
+# 1600-5a
+hook: Cột **cùng chấp nhận** thường dài hơn. Hai đoạn violin nằm trong nhóm câu Cross-Text của sách Intensive 1600; nếu không dùng, lấy hai đoạn về cây cổ thụ ở sách Reading & Writing chương 6, mục Vượt đề thật.
+say: "Người thông minh hiếm khi cãi nhau về mọi thứ. Họ cãi nhau ở **một mắt xích**."
+exit: Gọi tên mắt xích: dữ kiện, cách đo, nguyên nhân, hay giá trị.
+up: Viết câu thứ ba, trong đó hai tác giả cùng đồng ý.
+down: Cho sẵn bốn tên mắt xích ở trên để chọn.
+# 1600-5b
+hook: **3/4 hoặc −3/4.** Gốc, tâm và tiếp điểm tạo tam giác vuông: huyền 5, một cạnh 3, cạnh kia 4. Slope là $\tan = \frac{3}{4}$, và có hai tiếp tuyến.
+say: "Đề cho hai thứ và hỏi thứ thứ ba. Hỏi: đại lượng nào **đứng giữa** nối chúng lại? Ở đây là góc tại gốc tọa độ."
+exit: Thường là một bán kính, một góc, hoặc một cạnh chung của hai tam giác.
+up: Tìm tọa độ tiếp điểm phía trên. $\left(\frac{16}{5}, \frac{12}{5}\right)$.
+down: Cho sẵn hình có bán kính tới tiếp điểm và góc vuông.
+# 1600-6a
+hook: **Chê.** Người khiêm tốn thật không "lo cho mọi người biết" mình khiêm tốn. Chỗ lật là *and saw to it that this was known*.
+say: "Khi **lời** và **chi tiết** nói ngược nhau, tin chi tiết."
+exit: Mẫu: "He rose at five each day, and by six had told everyone."
+up: Sửa một cụm để câu về Mr. Vane thành khen thật.
+down: Hỏi: nếu khiêm tốn thật, ông ấy có làm việc đó không?
+# 1600-6b
+hook: **120 gram.** Muối không đổi: $0.2 \cdot 600 = 120$ gram. Khi còn 25%: $120 \div 0.25 = 480$. Mất $600 - 480 = 120$.
+say: "Cái gì đứng yên thì viết phương trình quanh nó."
+exit: **Không, là 40.** Quãng đường 60 dặm mỗi chiều: 2 giờ + 1 giờ, $120 \div 3 = 40$. Đi chậm mất nhiều giờ hơn nên kéo trung bình xuống.
+up: Muốn trung bình 40 khi lượt đi 25 thì lượt về phải bao nhiêu? 100.
+down: Cho quãng đường cụ thể 60 dặm ngay từ đầu.
+# 1600-7a
+hook: Người viết **đi xa hơn**: không chỉ "không phải", mà còn ngược lại mới đúng. Đáp án kiểu này: *If anything,* hoặc *Indeed,*.
+say: "Không thấy *however* thì đừng hoảng. Hỏi: câu sau **đẩy mạnh**, **thu hẹp**, hay **đảo** câu trước?"
+exit: Bước thừa hay gặp: đọc lại cả đoạn sau khi đã loại ba đáp án; đọc hết ghi chú trước khi đọc mục tiêu.
+up: Phân biệt *indeed*, *in fact*, *if anything* bằng ba câu tự viết.
+down: Chỉ chọn giữa ba nhãn: đẩy mạnh, thu hẹp, đảo.
+# 1600-7b
+hook: Thường là các câu làm hơn 3 phút mà vẫn sai. Tính to: ba câu đó lấy mất thời gian của bao nhiêu câu khác?
+say: "Bỏ một câu không phải là thua. Đó là mua thời gian cho ba câu khác."
+exit: Lượt 1 đánh dấu 3 đến 6 câu là hợp lý. 0 câu: có lẽ em đã cố quá lâu. Trên 8: ngưỡng bỏ của em quá thấp.
+up: Module vượt sức 30 câu, 50 phút trong sách Bài tập Math.
+down: Module 22 câu, 40 phút, tập đúng ba lượt trước.
+# 1600-8a
+hook: Câu hỏi dùng được cho mọi bài: Đề hỏi gì? Chữ nào nói vậy? Vì sao đáp án kia thua? Lần sau thấy gì thì nhớ?
+say: "Ai **giảng** là mất lượt. Chỉ được hỏi."
+exit: Ghi các killer word lên một trang chung, gửi cả lớp giữ tới ngày thi.
+up: Dạy một câu mà mình **vẫn đúng** nhưng đã phân vân.
+down: Cho cầm bốn câu hỏi mẫu ở trên.
+# 1600-8b
+hook: Hiếm lớp nào đạt 20 trên 20 lần đầu. Với mỗi câu sai, hỏi phép thử trước, chữa bài sau.
+say: "1600 là một ngày không mắc lỗi. Mình không tập giỏi hơn nữa, mình tập **không sai**."
+exit: Phép thử tốt mất dưới 10 giây và nhắm đúng lỗi của em: đọc lại câu cuối, thay ngược, đọc đáp án tới chữ cuối cùng.
+up: Đổi 5 câu cuối thành câu trong nhóm Vượt đề thật.
+down: Bắt đầu với 10 câu, mục tiêu 10 trên 10.

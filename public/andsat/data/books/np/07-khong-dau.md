@@ -1,7 +1,7 @@
 # Chỗ không được có dấu, và danh sách
 % part: Phần 2: Boundaries, ranh giới câu
 % desc: Bốn chỗ cấm dấu câu; cách ngăn danh sách đơn giản và phức tạp
-> en Never put a single punctuation mark between a subject and its verb, or between a verb and its object.
+> en Never put a single punctuation mark between a subject and its verb, or between a verb and its object. || Không bao giờ đặt đúng một dấu câu giữa chủ ngữ và động từ, hay giữa động từ và tân ngữ.
 ## Bốn chỗ cấm
 | Giữa | Sai | Đúng |
 | chủ ngữ và động từ | The streets of the old city, were narrow. | The streets of the old city were narrow. |
@@ -17,6 +17,28 @@ Các mục ngăn bằng dấu phẩy: barley, water, and honey. Không có dấu
 Khi từng mục đã chứa dấu phẩy, ranh giới giữa các mục nâng lên thành chấm phẩy.
 " The sites were Lima, Peru; Quito, Ecuador; and Nairobi, Kenya.
 > think Gặp danh sách kiểu này, tìm một ranh giới mà đề đã viết sẵn. Nếu ở đó là chấm phẩy thì mọi ranh giới khác cũng là chấm phẩy.
+%deep
+## Ba dạng câu trong đề
+:::type Dạng 1: Bốn đáp án, một đáp án không dấu
+**Dấu hiệu**: bốn đáp án giống chữ, khác dấu, và có một đáp án trống trơn.
+" Marine biologists studying the reef have ______ the corals recover faster in shaded water.
+- found, that · found: that · found that, · **found that**
+1. *Have found* cần tân ngữ. Tân ngữ là cả mệnh đề *that the corals recover*.
+2. Giữa động từ và tân ngữ: không dấu.
+**Đáp án: found that.**
+:::
+:::type Dạng 2: Danh sách mà mỗi mục đã có dấu phẩy
+**Dấu hiệu**: tên thành phố kèm tên nước, tên người kèm nghề, năm kèm sự kiện.
+" The tour stops in Da Nang, Vietnam; Penang, ______ and Galle, Sri Lanka.
+- Malaysia, · Malaysia · Malaysia: · **Malaysia;**
+**Đáp án: Malaysia;** vì ranh giới trước đó, sau *Vietnam*, đã là chấm phẩy.
+:::
+:::type Dạng 3: Hai tính từ trước danh từ
+**Phép thử**: chèn *and* vào giữa, hoặc đổi chỗ hai tính từ.
+- a **cold, rainy** morning: *cold and rainy* nghe được, vậy **có** dấu phẩy.
+- a **large wooden** boat: *wooden large boat* nghe sai, vậy **không** dấu phẩy.
+:::
+%end
 @drill Xóa dấu thừa hoặc giữ nguyên
 - The committee's final report on the condition of the harbor, was never published. => Bỏ dấu phẩy || Tách chủ ngữ và động từ.
 - The report, never published, sat in a drawer. => Giữ nguyên || Phần chen đủ hai dấu.
@@ -26,4 +48,11 @@ Khi từng mục đã chứa dấu phẩy, ranh giới giữa các mục nâng l
 - The guests included Ana Ruiz, a poet; Leo Park, a chemist; and two pilots. => Giữ nguyên
 ## Câu mẫu
 @ex r.g07.2
+%deep
+:::sum Nhớ sau chương này
+- Chủ ngữ | động từ | tân ngữ: giữa chúng 0 hoặc 2 dấu.
+- Sau *and* của danh sách: không dấu phẩy.
+- Danh sách phức tạp: mọi ranh giới dùng chấm phẩy.
+:::
+%end
 @qs Bài luyện chương 7: r.g07.1 r.g07.3 r.g07.5 r.g07.4

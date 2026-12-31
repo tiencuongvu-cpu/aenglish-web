@@ -4,7 +4,7 @@
 Câu trong đề dài 25 đến 40 từ, nhưng lõi chỉ có vài từ. Người ra đề lấy một câu ngắn, chèn thật nhiều thứ vào giữa, rồi hỏi về hai từ đã bị đẩy ra xa nhau.
 " [S:The oldest] [X:of the bells hanging in the cathedral's three towers] [V:was cast] in 1411.
 Lõi là "The oldest was cast". Mọi thứ tô xám chỉ là phần bổ nghĩa.
-> en Every sentence has a core: a subject and a finite verb. Cross out everything else first.
+> en Every sentence has a core: a subject and a finite verb. Cross out everything else first. || Câu nào cũng có lõi: chủ ngữ và động từ chia. Gạch hết phần còn lại trước đã.
 ## Bốn thứ phải gạch bỏ
 | Phần gạch | Nhận ra nhờ | Ví dụ |
 | Cụm giới từ | of, in, on, for, with, between, from... + danh từ | The color [X:of the leaves] changes. |
@@ -29,6 +29,48 @@ Hãy hỏi "cái gì sống?", đừng lấy danh từ đứng trước động 
 " [S:Restoring old films] [V:takes] patience.
 Mệnh đề what, whether, how, that và cụm V-ing làm chủ ngữ đều tính là **số ít**.
 > vn Tiếng Việt đặt phần bổ nghĩa sau danh từ ("bức thư được viết năm 1822") mà không có dấu hiệu gì, nên ta quen đọc xuôi một mạch và tưởng danh từ gần nhất là chủ ngữ. Trong hai tuần đầu, hãy thật sự cầm bút gạch phần bổ nghĩa, đừng làm trong đầu.
+%deep
+## Bốn kiểu câu dài và cách bóc từng lớp
+:::type Kiểu 1: Chủ ngữ bị kéo xa động từ
+**Dấu hiệu**: ngay sau danh từ đầu là *of, in, for*.
+" The collection of hand-painted maps in the library's basement rooms ______ to the public once a year.
+1. Gạch *of hand-painted maps*, gạch *in the library's basement rooms*.
+2. Còn: The collection ______ to the public.
+**Lõi: collection + opens.** Bẫy: *open*, chia theo *rooms*.
+:::
+:::type Kiểu 2: Phần chen có hai dấu
+**Dấu hiệu**: dấu phẩy hoặc gạch ngang mở ra rồi đóng lại.
+" Basalt, which forms when lava cools quickly, ______ most of the ocean floor.
+1. Gạch từ dấu phẩy này tới dấu phẩy kia.
+2. Còn: Basalt ______ most of the ocean floor.
+**Lõi: Basalt + covers.** *Forms* và *cools* đã bị gạch cùng phần chen.
+:::
+:::type Kiểu 3: V-ed trông như động từ chính
+**Dấu hiệu**: danh từ + V-ed + *by, in, for*, rồi lại có một động từ nữa.
+" The seeds carried by the wind landed on bare rock.
+1. Hạt giống **được** gió mang: *carried by the wind* là bổ nghĩa.
+2. Hạt giống **đã rơi**: *landed* là động từ chính.
+**Lõi: seeds + landed.** Phép thử: thêm *that were* trước V-ed. "The seeds that were carried" nghe được, vậy đó là bổ nghĩa.
+:::
+:::type Kiểu 4: Hai động từ chung một chủ ngữ
+**Dấu hiệu**: có *and* giữa hai động từ.
+" The curator catalogued the coins and, after months of research, identified their origin.
+1. Gạch *after months of research*.
+2. Curator làm hai việc: *catalogued* **and** *identified*.
+**Lõi: curator + catalogued and identified.** Hai động từ này phải cùng dạng.
+:::
+:::solve Bóc một câu 34 từ
+" Among the most surprising results of the survey, conducted over nine winters by a team of volunteers, was the discovery that several species thought to have left the valley had simply changed the hours at which they fed.
+| Lớp | Gạch hoặc giữ |
+| Among the most surprising results of the survey | cụm giới từ, gạch |
+| conducted over nine winters by a team of volunteers | phần chen, gạch |
+| **was the discovery** | động từ đứng trước chủ ngữ: giữ |
+| that several species ... had simply changed the hours | nội dung của discovery |
+| thought to have left the valley | V-ed bổ nghĩa cho species |
+| at which they fed | mệnh đề quan hệ cho hours |
+Lõi: **the discovery was among the results**. Cả câu nói: các loài ấy không bỏ đi, chúng chỉ đổi giờ ăn.
+:::
+%end
 @drill Tìm chủ ngữ và động từ chính
 - The map of the city's underground rivers hangs in the mayor's office. => map ... hangs || Rivers nằm trong cụm of.
 - Several paintings donated by the widow of a sea captain remain in storage. => paintings ... remain || Donated là bổ nghĩa.
@@ -40,4 +82,11 @@ Mệnh đề what, whether, how, that và cụm V-ing làm chủ ngữ đều t�
 - Between the two hills runs a stream fed by melting snow. => a stream ... runs || Fed là bổ nghĩa.
 ## Câu mẫu
 @ex r.g02.1
+%deep
+:::sum Nhớ sau chương này
+- Gạch cụm giới từ, phần chen, mệnh đề quan hệ, V-ing và V-ed bổ nghĩa.
+- Danh từ sau *of* không bao giờ là chủ ngữ.
+- Câu mở bằng nơi chốn: tìm chủ ngữ **sau** động từ.
+:::
+%end
 @qs Bài luyện chương 2: r.g02.2 r.g02.4 r.g02.3

@@ -6,7 +6,7 @@ Khi cả hai bên chỗ trống đều là câu đủ, chỉ có ba cách nối 
 | dấu chấm **.** | The dam broke. The valley flooded. |
 | chấm phẩy **;** | The dam broke; the valley flooded. |
 | phẩy + liên từ **, and** | The dam broke, and the valley flooded. |
-> en Two complete sentences need a period, a semicolon, or a comma plus a FANBOYS conjunction. A comma alone is never enough.
+> en Two complete sentences need a period, a semicolon, or a comma plus a FANBOYS conjunction. A comma alone is never enough. || Hai câu đủ cần dấu chấm, chấm phẩy, hoặc dấu phẩy cộng FANBOYS. Một mình dấu phẩy không bao giờ đủ.
 **FANBOYS** là bảy liên từ duy nhất: for, and, nor, but, or, yet, so. Không có từ nào khác. However, therefore, then, thus, also **không** nằm trong nhóm này.
 ## Ba lỗi đề luôn đưa ra
 | Lỗi | Tên | Ví dụ sai |
@@ -29,6 +29,34 @@ Câu một: một chủ ngữ làm hai việc, không phẩy. Câu hai: hai ch�
 3. Bên trái: "[S:The composer] [V:finished] the score ... warm" là câu đủ. Những dấu phẩy có sẵn chỉ ngăn phần phụ.
 4. Câu + câu, không có FANBOYS: cần chấm phẩy.
 Bẫy ở đây là nhịp câu: có sẵn hai dấu phẩy nên thêm dấu phẩy thứ ba nghe rất tự nhiên.
+%deep
+## Bảy cách nối hai câu, cùng một ý
+Hai câu gốc: *The river froze. The barges stopped.* Đề có thể đưa bất kỳ cách nào dưới đây làm đáp án đúng.
+| Cách | Câu | Điều kiện |
+| dấu chấm | The river froze. The barges stopped. | hai câu đủ |
+| chấm phẩy | The river froze; the barges stopped. | hai câu đủ, ý gần nhau |
+| phẩy + FANBOYS | The river froze, so the barges stopped. | đủ cả phẩy lẫn từ nối |
+| chấm phẩy + trạng từ | The river froze; as a result, the barges stopped. | phẩy sau trạng từ |
+| hai chấm | The river froze: the barges stopped. | vế sau giải thích vế trước |
+| mệnh đề phụ | When the river froze, the barges stopped. | phẩy khi mệnh đề phụ đứng trước |
+| cụm phân từ | The river having frozen, the barges stopped. | vế đầu không còn động từ chia |
+@vs Sai ở đâu, sửa thế nào
+- The river froze, the barges stopped. => The river froze, and the barges stopped. || **Comma splice**: phẩy một mình không nối được hai câu.
+- The river froze the barges stopped. => The river froze; the barges stopped. || **Run-on**: không có gì ngăn hai câu.
+- When the river froze; the barges stopped. => When the river froze, the barges stopped. || Vế có *when* không phải câu đủ.
+- The river froze and, the barges stopped. => The river froze, and the barges stopped. || Phẩy đứng **trước** từ nối.
+:::solve Giải một câu kiểu đề
+" The museum's oldest clock has no numbers on its ______ visitors must guess the hour from the position of the sun painted above it.
+1. Bên trái: *The museum's oldest clock has no numbers on its face*. Câu đủ.
+2. Bên phải: *visitors must guess the hour*. Câu đủ.
+3. Cần dấu chấm, chấm phẩy, hoặc phẩy + từ nối.
+| Lựa chọn | Xét |
+| face, | phẩy một mình: comma splice |
+| face | không có dấu: run-on |
+| face; | **Đúng** |
+| face and | *and* nối hai câu đủ thì cần phẩy trước nó |
+:::
+%end
 @drill Điền dấu: chấm phẩy, dấu phẩy, hoặc không dấu
 - The lamp flickered__ the room went dark. => ; || Hai câu đủ.
 - The lamp flickered__ and the room went dark. => , || Hai câu đủ có FANBOYS.
@@ -40,4 +68,11 @@ Bẫy ở đây là nhịp câu: có sẵn hai dấu phẩy nên thêm dấu ph�
 - The lamp was old__ it had belonged to a ship's captain. => ;
 ## Câu mẫu
 @ex r.g04.4
+%deep
+:::sum Nhớ sau chương này
+- Hỏi trái, hỏi phải: câu đủ hay không?
+- Hai câu đủ: chấm, chấm phẩy, hoặc **phẩy + FANBOYS**.
+- *However, therefore, thus* không phải FANBOYS.
+:::
+%end
 @qs Bài luyện chương 4: r.g04.1 r.g04.2 r.g04.3 r.g04.6 r.g04.5

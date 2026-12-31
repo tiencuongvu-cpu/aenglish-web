@@ -1,7 +1,7 @@
 # Câu tự điền và cách kiểm tra
 % part: Phần 6: Vào phòng thi
 % desc: Quy tắc nhập đáp án, và bốn phép thử 10 giây
-> en No choices means no hints. Check the question again before you type.
+> en No choices means no hints. Check the question again before you type. || Không có đáp án để chọn tức là không có gợi ý. Đọc lại câu hỏi trước khi gõ.
 Khoảng một phần tư số câu Math không có đáp án để chọn. Sai không bị trừ điểm nên luôn điền.
 ## Quy tắc nhập
 | Kết quả | Nhập | Không nhập |
@@ -25,8 +25,31 @@ Khoảng một phần tư số câu Math không có đáp án để chọn. Sai 
 | 17 đến 22 | khó | 12 phút |
 | Kiểm tra | | 3 phút |
 Câu nào sau 30 giây mà chưa biết bắt đầu từ đâu: đánh dấu, đi tiếp. Lần nhìn thứ hai thường thấy đường.
+%deep
+:::type Bốn câu tự điền hay sai, và lý do
+| Đề hỏi | Kết quả tính | Nhập sai | Nhập đúng |
+| What is the value of $2x$? | $x = 3.5$ | 3.5 | 7 |
+| What is the perimeter, in inches? | 2 feet 3 inches | 2.3 | 27 |
+| What fraction of the total? | 12 trên 30 | 12 | 2/5 hoặc 12/30 |
+| What is a possible value of $x$? | $x = 2$ hoặc $x = -\frac{5}{3}$ | 2, -5/3 | 2 |
+:::
+:::solve Kiểm tra một câu trong 10 giây
+" A rectangle's length is 4 more than twice its width. Its area is 48. What is its length?
+1. $w(2w + 4) = 48$, nên $w^2 + 2w - 24 = 0$, $w = 4$.
+2. **Đọc lại câu cuối**: hỏi *length*. $2 \cdot 4 + 4 = 12$.
+3. **Thay ngược**: $4 \cdot 12 = 48$. Đúng.
+**Đáp án: 12.** Người vội nhập 4, và mọi phép tính của họ đều đúng.
+:::
+%end
 @drill Nhập thế nào?
 - $\frac{5}{6}$ => 5/6 hoặc .8333
 - $2\frac{1}{4}$ => 9/4 hoặc 2.25
 - $x = -4$ hoặc $x = 9$, đề hỏi "one possible value" => Một trong hai số
 - Tăng 12%, đề hỏi "by what percent" => 12
+%deep
+:::sum Nhớ sau chương này
+- Phân số nhập được thì nhập phân số.
+- Hỗn số không nhập được: đổi ra phân số.
+- Trước khi rời câu: đọc lại **câu cuối** của đề.
+:::
+%end

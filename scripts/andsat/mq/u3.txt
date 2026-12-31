@@ -1,0 +1,207 @@
+#ARV X
+Q A solid wooden cube has a volume of 216 cubic centimeters. The largest possible sphere is carved from the cube, and the rest of the wood is thrown away. What is the volume, in cubic centimeters, of the wood that is thrown away?
++ $216 - 36\pi$
+- $216 - 27\pi$ || Quên hệ số $\frac{4}{3}$ trong thể tích hình cầu.
+- $36\pi$ || Đây là thể tích hình cầu, phần được giữ lại.
+- $216 - 12\pi$ || Bình phương bán kính thay vì lập phương: $\frac{4}{3}\pi(3)^2$.
+S Cạnh khối gỗ: $\sqrt[3]{216} = 6$ cm.
+S Hình cầu lớn nhất chạm sáu mặt: đường kính 6, bán kính 3.
+S Thể tích hình cầu: $\frac{4}{3}\pi(3)^3 = 36\pi$. Phần bỏ đi: $216 - 36\pi$.
+K Chỗ nối giữa hai hình: **đường kính** hình cầu bằng cạnh khối lập phương.
+D Gõ 216 - 4/3*pi*3^3, so với giá trị thập phân của từng đáp án.
+I Ước lượng: hình cầu chiếm hơn nửa khối lập phương. $36\pi \approx 113$, hợp lý.
+V Math.abs(4/3*27-36)<1e-9&&6**3===216
+#ARV X
+Q A rectangular garden is surrounded by a fence. The total length of the fence is 34 meters, and a straight path that connects two opposite corners of the garden is 13 meters long. What is the area, in square meters, of the garden?
+A 60
+- 120 || Đây là $2lw$, chưa chia đôi.
+- 17 || Đây là nửa chu vi, $l + w$.
+S Nửa chu vi: $l + w = 17$. Đường chéo: $l^2 + w^2 = 169$.
+S $(l + w)^2 = l^2 + w^2 + 2lw$, nên $289 = 169 + 2lw$.
+S $lw = 60$.
+K Đề hỏi tích, cho tổng và tổng bình phương. Hằng đẳng thức nối ba thứ đó, không cần giải ra $l$ và $w$.
+D Gõ x + y = 17 và x^2 + y^2 = 169, lấy tích hai tọa độ giao điểm.
+I Đường chéo 13 gợi bộ ba 5-12-13, và $5 + 12 = 17$ khớp ngay.
+V 5+12===17&&25+144===169&&A===60
+#ARV X
+Q A container in the shape of a right circular cone has its vertex pointing straight down. When the container is full, it holds 240 cubic centimeters of water. The container now holds water to a depth that is half the height of the container. How many more cubic centimeters of water are needed to fill the container?
++ $210$
+- $120$ || Coi nửa chiều cao là nửa thể tích; điều đó chỉ đúng với hình trụ hay hình hộp.
+- $30$ || Đây là lượng nước **đang có**.
+- $180$ || Dùng tỉ số $\left(\frac{1}{2}\right)^2$; thể tích phải lập phương.
+S Phần nước cũng là một hình nón, đồng dạng với cả bình, tỉ số $\frac{1}{2}$.
+S Tỉ số thể tích: $\left(\frac{1}{2}\right)^3 = \frac{1}{8}$. Nước đang có: $240 \div 8 = 30$.
+S Cần thêm: $240 - 30 = 210$.
+K Độ sâu giảm một nửa thì bán kính mặt nước cũng giảm một nửa. Ba kích thước cùng giảm.
+D Gõ 240*(1 - (1/2)^3).
+I Hình dung chiếc phễu: phần dưới rất nhỏ, nên phần còn thiếu phải lớn hơn nửa nhiều.
+V 240*(1-1/8)===210
+#ARV X
+Q The lengths of the three edges that meet at one corner of a right rectangular prism are in the ratio $1 : 2 : 3$. The total surface area of the prism is 198 square inches. What is the volume, in cubic inches, of the prism?
++ $162$
+- $54$ || Nhân $6$ với $k^2 = 9$; thể tích phải dùng $k^3 = 27$.
+- $6$ || Đây là thể tích khi $k = 1$.
+- $27$ || Đây là $k^3$, chưa nhân với $1 \cdot 2 \cdot 3 = 6$.
+S Ba cạnh: $k$, $2k$, $3k$. Diện tích toàn phần: $2(2k^2 + 3k^2 + 6k^2) = 22k^2$.
+S $22k^2 = 198$, nên $k^2 = 9$ và $k = 3$.
+S Thể tích: $k \cdot 2k \cdot 3k = 6k^3 = 6 \cdot 27 = 162$.
+K Một ẩn $k$ cho cả ba cạnh. Diện tích đi với $k^2$, thể tích đi với $k^3$.
+D Gõ 22x^2 = 198, rồi 6*3^3.
+I Ba cạnh thật: 3, 6, 9. Viết ra để kiểm tra: $2(18 + 27 + 54) = 198$.
+V 2*(18+27+54)===198&&3*6*9===(162)
+#ANG X
+Q In quadrilateral $ABCD$, $\overline{AB}$ is parallel to $\overline{CD}$, and the diagonals $\overline{AC}$ and $\overline{BD}$ intersect at point $E$. If $AB = 8$, $CD = 12$, and $AC = 25$, what is the length of $\overline{AE}$?
++ $10$
+- $15$ || Đây là $EC$, phần dài hơn.
+- $\frac{50}{3}$ || Dùng $\frac{8}{12}$ cho cả đường chéo: đó là tỉ số $AE : EC$, không phải $AE : AC$.
+- $12.5$ || Coi hai đường chéo cắt nhau tại trung điểm; điều đó chỉ đúng với hình bình hành.
+S $AB \parallel CD$ nên tam giác $ABE$ đồng dạng với tam giác $CDE$.
+S $\frac{AE}{EC} = \frac{AB}{CD} = \frac{8}{12} = \frac{2}{3}$.
+S $AE$ chiếm 2 phần trong 5 phần của $AC$: $\frac{2}{5} \cdot 25 = 10$.
+K Vẽ hình: hai đường song song và hai đường chéo tạo thành chiếc nơ. Tỉ số hai đáy là tỉ số hai đoạn.
+D Gõ x/(25 - x) = 8/12.
+I $AE$ nằm cạnh đáy nhỏ nên phải ngắn hơn một nửa của 25. Loại 12.5, 15 và $\frac{50}{3}$ ngay.
+V 10/15===8/12
+#ANG X
+Q In triangle $ABC$, point $D$ lies on $\overline{AB}$ and point $E$ lies on $\overline{AC}$ such that $\overline{DE}$ is parallel to $\overline{BC}$. The area of triangle $ADE$ is 4 square units, and the area of quadrilateral $DBCE$ is 21 square units. If $AB = 20$, what is the length of $\overline{DB}$?
+A 12
+- 8 || Đây là $AD$.
+- 3.2 || Dùng tỉ số diện tích $\frac{4}{25}$ cho độ dài mà không lấy căn.
+S Diện tích tam giác $ABC$: $4 + 21 = 25$.
+S Tỉ số diện tích hai tam giác đồng dạng: $\frac{4}{25}$, nên tỉ số cạnh là $\frac{2}{5}$.
+S $AD = \frac{2}{5} \cdot 20 = 8$, nên $DB = 20 - 8 = 12$.
+K Tứ giác không đồng dạng với gì cả. Cộng để có tam giác lớn trước, rồi **lấy căn** tỉ số diện tích.
+D Gõ 20 - 20*sqrt(4/25).
+I Diện tích sang độ dài thì lấy căn; độ dài sang diện tích thì bình phương.
+V 20-20*Math.sqrt(4/25)===A
+#ANG X
+Q In triangle $ABC$, the exterior angle at vertex $A$ measures $(7x)^\circ$, the exterior angle at vertex $B$ measures $(6x)^\circ$, and the interior angle at vertex $C$ measures $(4x)^\circ$. What is the measure, in degrees, of the smallest interior angle of the triangle?
++ $40$
+- $20$ || Đây là giá trị của $x$.
+- $80$ || Đây là góc trong tại $C$, góc lớn nhất.
+- $60$ || Đây là góc trong tại $B$.
+S Góc trong tại $A$: $180 - 7x$. Góc trong tại $B$: $180 - 6x$.
+S Tổng ba góc trong: $(180 - 7x) + (180 - 6x) + 4x = 180$.
+S $9x = 180$, nên $x = 20$. Ba góc: $40^\circ$, $60^\circ$, $80^\circ$. Nhỏ nhất là 40.
+K Đổi mọi góc ngoài thành góc trong rồi mới dùng tổng 180. Trộn hai loại là sai.
+D Gõ (180 - 7x) + (180 - 6x) + 4x = 180.
+I Kiểm tra bằng góc ngoài: ba góc ngoài $140 + 120 + 100 = 360$.
+V (180-140)+(180-120)+80===180&&(40)===180-140
+#ANG X
+Q A right triangle has legs of length 6 inches and 12 inches. A square is drawn inside the triangle so that one vertex of the square is at the right angle of the triangle, two sides of the square lie along the legs, and the opposite vertex of the square lies on the hypotenuse. What is the area, in square inches, of the square?
++ $16$
+- $4$ || Đây là độ dài cạnh hình vuông.
+- $18$ || Lấy một nửa diện tích tam giác; hình vuông này nhỏ hơn một nửa.
+- $36$ || Đây là diện tích cả tam giác.
+S Gọi cạnh hình vuông là $s$. Phần tam giác nhỏ phía trên có hai cạnh góc vuông $6 - s$ và $s$.
+S Nó đồng dạng với tam giác lớn: $\frac{6 - s}{s} = \frac{6}{12}$.
+S $12 - 2s = s$, nên $s = 4$. Diện tích: $16$.
+K Cạnh hình vuông song song với cạnh góc vuông, nên tạo ra tam giác **đồng dạng**. Hoặc đặt góc vuông vào gốc tọa độ.
+D Vẽ đường x/12 + y/6 = 1 và y = x: giao điểm (4, 4) là đỉnh hình vuông.
+I Công thức gọn: $s = \frac{ab}{a + b} = \frac{72}{18} = 4$.
+V 4/12+4/6===1&&4*4===16
+#TRI X
+Q In right triangle $ABC$, angle $C$ is the right angle and $AB = 30$. If $\sin A = \frac{2x - 1}{15}$ and $\cos B = \frac{x + 4}{15}$, where $x$ is a constant, what is the area of triangle $ABC$?
+A 216
+- 432 || Quên hệ số $\frac{1}{2}$ trong diện tích tam giác.
+- 54 || Coi cạnh huyền là 15; đề cho $AB = 30$, nên hai cạnh góc vuông gấp đôi 9 và 12.
+S $A$ và $B$ phụ nhau nên $\sin A = \cos B$: $2x - 1 = x + 4$, nên $x = 5$.
+S $\sin A = \frac{9}{15} = \frac{3}{5}$, nên $BC = \frac{3}{5} \cdot 30 = 18$.
+S $AC = \sqrt{30^2 - 18^2} = 24$.
+S Diện tích: $\frac{1}{2}(18)(24) = 216$.
+K Hai tỉ số có vẻ rời nhau, nhưng trong tam giác vuông $\sin A$ và $\cos B$ là **cùng một** tỉ số: $\frac{BC}{AB}$.
+D Gõ 2x - 1 = x + 4, rồi .5*18*sqrt(30^2 - 18^2).
+I Bộ ba 3-4-5 nhân 6: 18-24-30.
+V 2*5-1===5+4&&18/30===9/15&&.5*18*Math.sqrt(900-324)===A
+#TRI X
+Q In right triangle $ABC$, angle $C$ is the right angle, $AB = 20$, and $\tan A = \frac{3}{4}$. Point $D$ lies on $\overline{AB}$ such that $\overline{CD}$ is perpendicular to $\overline{AB}$. What is the length of $\overline{CD}$?
+A 9.6
+- 12 || Đây là $BC$, cạnh góc vuông ngắn hơn.
+- 96 || Đây là diện tích tam giác $ABC$.
+S $\tan A = \frac{3}{4}$: hai cạnh góc vuông là $3k$ và $4k$, cạnh huyền $5k = 20$, nên $k = 4$.
+S $BC = 12$ và $AC = 16$.
+S Tính diện tích theo hai cách: $\frac{1}{2}(12)(16) = \frac{1}{2}(20)(CD)$.
+S $CD = \frac{192}{20} = 9.6$.
+K Đường cao xuống cạnh huyền: viết diện tích hai cách là nhanh nhất.
+D Gõ 12*16/20.
+I Cách khác: $CD = AC \cdot \sin A = 16 \cdot \frac{3}{5} = 9.6$.
+V Math.abs(12*16/20-A)<1e-9&&12*12+16*16===400
+#TRI X
+Q Triangle $ABC$ is equilateral with sides of length 12. Point $D$ lies on $\overline{BC}$ such that $BD = 4$. What is the length of $\overline{AD}$?
++ $4\sqrt{7}$
+- $6\sqrt{3}$ || Đây là chiều cao của tam giác; $D$ không phải trung điểm của $BC$.
+- $8\sqrt{2}$ || Coi góc $ADB$ là góc vuông: $\sqrt{144 - 16}$.
+- $4\sqrt{10}$ || Coi góc $B$ là góc vuông: $\sqrt{144 + 16}$; góc $B$ là $60^\circ$.
+S Hạ đường cao $AM$: $M$ là trung điểm của $BC$, nên $BM = 6$ và $AM = 6\sqrt{3}$.
+S $D$ cách $B$ 4 đơn vị nên cách $M$ $6 - 4 = 2$ đơn vị.
+S Tam giác $AMD$ vuông tại $M$: $AD = \sqrt{(6\sqrt{3})^2 + 2^2} = \sqrt{112} = 4\sqrt{7}$.
+K Đoạn cần tìm không nằm trong tam giác vuông nào có sẵn. Tự **tạo** tam giác vuông bằng cách hạ đường cao.
+D Gõ sqrt((6sqrt(3))^2 + 2^2) và so với từng đáp án.
+I $AD$ phải dài hơn chiều cao ($6\sqrt{3} \approx 10.4$) và ngắn hơn cạnh (12). Chỉ $4\sqrt{7} \approx 10.6$ và $8\sqrt{2} \approx 11.3$ còn lại.
+V Math.abs(Math.sqrt(108+4)-4*Math.sqrt(7))<1e-9
+#TRI X
+Q In quadrilateral $ABCD$, $\overline{AB}$ is parallel to $\overline{CD}$, $AB = 10$, and $CD = 22$. Sides $\overline{AD}$ and $\overline{BC}$ have equal lengths, and the measures of angle $C$ and angle $D$ are both $60^\circ$. What is the area of the quadrilateral?
++ $96\sqrt{3}$
+- $192\sqrt{3}$ || Quên hệ số $\frac{1}{2}$ trong diện tích hình thang.
+- $96$ || Quên $\sqrt{3}$ khi tính chiều cao: cạnh đối diện góc $60^\circ$ là $6\sqrt{3}$.
+- $32\sqrt{3}$ || Dùng tang của $30^\circ$: chiều cao thành $\frac{6}{\sqrt{3}}$.
+S Hạ hai đường cao từ $A$ và $B$ xuống $CD$. Mỗi bên còn thừa $\frac{22 - 10}{2} = 6$.
+S Tam giác 30-60-90 với cạnh ngắn 6: chiều cao $6\sqrt{3}$.
+S Diện tích: $\frac{1}{2}(10 + 22)(6\sqrt{3}) = 96\sqrt{3}$.
+K Hình thang cân: hạ hai đường cao, chia thành một hình chữ nhật và hai tam giác vuông bằng nhau.
+D Gõ .5*(10 + 22)*6*tan(60) ở chế độ độ.
+I Ước lượng: đáy trung bình 16, cao khoảng 10.4, diện tích khoảng 166.
+V .5*(10+22)*6===96
+#CIR X
+Q In the $xy$-plane, the graph of $(x - 3)^2 + (y + 2)^2 = 169$ is a circle. The line with equation $y = 3$ intersects the circle at two points. What is the distance between these two points?
++ $24$
+- $12$ || Đây là nửa khoảng cách: từ tâm sang một phía.
+- $26$ || Đây là đường kính; đường $y = 3$ không đi qua tâm.
+- $27.9$ || Cộng 25 vào 169 thay vì trừ, rồi lấy căn và nhân đôi.
+S Thay $y = 3$: $(x - 3)^2 + 25 = 169$.
+S $(x - 3)^2 = 144$, nên $x - 3 = \pm 12$: $x = 15$ hoặc $x = -9$.
+S Khoảng cách: $15 - (-9) = 24$.
+K Tâm $(3, -2)$ cách đường $y = 3$ là 5 đơn vị. Bán kính 13, khoảng cách 5: bộ ba 5-12-13.
+D Vẽ đường tròn và y = 3, bấm hai giao điểm rồi trừ hoành độ.
+I Đường thẳng không qua tâm thì dây cung luôn ngắn hơn đường kính 26.
+V Math.sqrt(169-25)*2===(24)
+#CIR X
+Q In the $xy$-plane, a circle is tangent to both the positive $x$-axis and the positive $y$-axis and passes through the point $(2, 1)$. What is the greatest possible radius of the circle?
+A 5
+- 1 || Đây là bán kính **nhỏ hơn** trong hai giá trị.
+- 6 || Đây là tổng hai giá trị có thể của bán kính.
+S Tiếp xúc hai trục dương nên tâm là $(r, r)$ và bán kính là $r$.
+S Đi qua $(2, 1)$: $(2 - r)^2 + (1 - r)^2 = r^2$.
+S $r^2 - 6r + 5 = 0$, tức là $(r - 1)(r - 5) = 0$. Lớn nhất là 5.
+K Hai lần tiếp xúc gói cả tâm lẫn bán kính vào **một** ẩn. Điểm cho phương trình duy nhất cần dùng.
+D Vẽ (x - r)^2 + (y - r)^2 = r^2 với thanh trượt r, tìm hai lần đường tròn đi qua (2, 1).
+I Phương trình bậc hai nghĩa là có hai đường tròn; chữ "greatest" báo trước điều đó.
+V (2-5)**2+(1-5)**2===25&&(2-1)**2+0===1&&A===5
+#CIR X
+Q Points $P$ and $Q$ lie on a circle with center $O$ and a radius of 6 inches. The length of minor arc $PQ$ is $4\pi$ inches. What is the area, in square inches, of the region bounded by minor arc $PQ$ and the line segment $PQ$?
++ $12\pi - 9\sqrt{3}$
+- $12\pi - 18\sqrt{3}$ || Quên hệ số $\frac{1}{2}$ trong diện tích tam giác $OPQ$.
+- $4\pi - 9\sqrt{3}$ || Dùng **độ dài cung** thay cho diện tích hình quạt.
+- $24\pi - 9\sqrt{3}$ || Quên hệ số $\frac{1}{2}$ trong diện tích hình quạt.
+S Góc ở tâm: $\frac{4\pi}{6} = \frac{2\pi}{3}$ radian, tức là $120^\circ$.
+S Diện tích hình quạt: $\frac{1}{2}(6)(4\pi) = 12\pi$.
+S Tam giác $OPQ$ có hai cạnh 6 và góc $120^\circ$: hạ đường cao từ $O$, được chiều cao 3 và nửa đáy $3\sqrt{3}$. Diện tích $\frac{1}{2}(6\sqrt{3})(3) = 9\sqrt{3}$.
+S Phần cần tìm: $12\pi - 9\sqrt{3}$.
+K Vùng giữa cung và dây = hình quạt **trừ** tam giác. Vẽ hình rồi tô phần cần tính.
+D Gõ .5*6*4pi - .5*6^2*sin(120) ở chế độ độ.
+I Ước lượng: $37.7 - 15.6 = 22.1$, nhỏ hơn hình quạt là hợp lý.
+V Math.abs(.5*36*Math.sin(2*Math.PI/3)-9*Math.sqrt(3))<1e-9
+#CIR X
+Q In the $xy$-plane, the graph of $x^2 + y^2 - 10x + ky + 9 = 0$, where $k$ is a positive constant, is a circle that is tangent to the line with equation $y = 2$. What is the value of $k$?
++ $6$
+- $3$ || Đây là khoảng cách từ tâm xuống dưới trục $x$, bằng $\frac{k}{2}$.
+- $10$ || Đây là đường kính của đường tròn.
+- $12$ || Đây là $2k$, chưa chia cho 2.
+S Hoàn thành bình phương: $(x - 5)^2 + \left(y + \frac{k}{2}\right)^2 = 16 + \frac{k^2}{4}$.
+S Tâm $\left(5, -\frac{k}{2}\right)$ ở dưới đường $y = 2$, nên bán kính bằng khoảng cách: $r = 2 + \frac{k}{2}$.
+S $\left(2 + \frac{k}{2}\right)^2 = 16 + \frac{k^2}{4}$, tức là $4 + 2k = 16$.
+S $k = 6$.
+K Tiếp xúc nghĩa là khoảng cách từ tâm tới đường thẳng **bằng bán kính**. Viết hai biểu thức cho $r^2$ rồi cho bằng nhau.
+D Vẽ đường tròn với thanh trượt k và đường y = 2, kéo tới khi vừa chạm.
+I Kiểm tra: $k = 6$ cho tâm $(5, -3)$, bán kính 5, điểm cao nhất $(5, 2)$.
+V 16+36/4===25&&-3+5===2&&(6)===6

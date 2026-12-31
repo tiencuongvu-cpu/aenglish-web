@@ -1,0 +1,216 @@
+#WIC H
+P Piltdown Man was announced in 1912 as the missing link between apes and human beings, and for forty years few scientists were allowed to handle the bones. Those who asked were shown plaster casts. The curator who guarded the originals was not hiding a crime; he believed in the skull as firmly as anybody. He refused them because it was precious. When it was finally tested in 1953, the jaw proved to be that of an orangutan, stained and filed to fit. The forger, whoever he was, had been lucky in his victims, for their very ______ had protected him.
++ reverence
+- suspicion || Nghi ngờ: nghi ngờ đã làm lộ vụ giả mạo.
+- negligence || Cẩu thả: người quản lý giữ gìn quá cẩn thận, không cẩu thả.
+- expertise || Chuyên môn: đoạn nói vì quý nên không cho chạm vào, không vì giỏi.
+E "He refused because it was precious": sự tôn kính, nâng niu đã che cho kẻ giả mạo, reverence.
+#WIC X
+P The critic's admirers call her fearless, and she has certainly made enemies. But one ought to ask who they are. She has been merciless to first novels, to small theaters, and to a baker of wedding cakes. Of the three famous men whose recent books were, by general agreement, very bad, she wrote that one was "tired," that another was "perhaps unlucky in his editor," and that the third she had not had time to read. Courage that is spent only on those who cannot answer is not courage at all but something nearer to ______.
++ bullying
+- candor || Thẳng thắn: với người nổi tiếng bà lại nói tránh.
+- indifference || Thờ ơ: bà "merciless", rất hăng với người nhỏ.
+- recklessness || Liều lĩnh: chỉ đánh người yếu là tính toán an toàn, không liều.
+E Dữ với người không thể đáp trả, nhẹ với người có thế lực: bắt nạt, bullying.
+#WIC X
+P Some museums now leave a repair visible. A bowl that was once made to look whole is filled instead with plain gray plaster, so that anyone can see which part is ancient and which is not. Visitors were expected to object, and a few did. Most said that they looked at the bowl for longer. A perfect surface asks to be admired and passed by, whereas a gray gap raises questions: who dropped it, who kept the pieces, and why. The repair is no longer a defect that the museum confesses. It has become, for many, the most ______ part of the exhibit.
++ arresting
+- fraudulent || Gian dối: sửa lộ ra mới là trung thực.
+- expendable || Có thể bỏ: ngược với việc khiến người xem dừng lại lâu hơn.
+- venerable || Cổ kính đáng kính: thạch cao xám là phần MỚI.
+E Khách nhìn lâu hơn và đặt câu hỏi: phần làm người ta dừng lại, arresting.
+#WIC X
+P In his letters, the explorer describes the guides who saved his life as "faithful," and biographers have quoted the word as evidence of his warmth. It is worth seeing where else he uses it. His dogs are faithful; so is his watch. A person may be praised in terms that would suit a good pair of boots, and the praise may be quite heartfelt. What the word leaves out is that the guides had opinions, that they gave them, and that on two occasions they were right and he was not. His gratitude was real. It was also ______, for it thanked them as one thanks a tool.
++ condescending
+- grudging || Miễn cưỡng: "quite heartfelt", "His gratitude was real".
+- effusive || Dạt dào: vấn đề không phải mức độ mà là cách nhìn.
+- belated || Muộn màng: không có chi tiết về thời gian.
+E Cảm ơn người như cảm ơn dụng cụ: biết ơn thật nhưng coi thấp, condescending.
+#WIC X
+P Economists like to say that there is no such thing as a free lunch. The remark is usually offered as wisdom about lunches, but it is in fact a decision about words. If a stranger gives me a sandwich and I enjoy it, the economist will point to the stranger's trouble, or to the hour that I might have spent otherwise, and will call these the price. No sandwich could be handed over that would make him change his mind. A statement that no possible lunch could ______ does not tell us anything about lunch.
++ refute
+- provide || Cung cấp: bữa trưa không cung cấp một câu nói.
+- exemplify || Minh họa: theo nhà kinh tế thì bữa nào cũng minh họa được nó.
+- improve || Cải thiện: không liên quan tới việc câu nói không thể sai.
+E "No sandwich could be handed over that would make him change his mind": không bữa trưa nào bác được câu ấy, refute.
+#TSP X
+P The following text is from John Stuart Mill's 1859 essay On Liberty. He who knows only his own side of the case, knows little of that. His reasons may be good, and no one may have been able to refute them. But if he is equally unable to refute the reasons on the opposite side; if he does not so much as know what they are, he has no ground for preferring either opinion.
+Q Which choice best describes the overall structure of the text?
++ It makes a claim that may seem surprising, grants something that might appear to count against it, and then shows why the claim still holds.
+- It makes a claim that may seem surprising, grants that good reasons have been found against it, and then replaces it with a weaker one. || Không có lý lẽ nào chống lại nhận định; nó không bị thay bằng ý yếu hơn.
+- It describes a person whose opinions are mistaken, explains how he came to hold them, and then states the correct opinion. || "His reasons may be good": người ấy có thể đúng.
+- It presents two sides of a case, shows that neither of them can be refuted, and then concludes that both are equally good. || Không trình bày nội dung hai phía, cũng không kết luận chúng ngang nhau.
+E Nhận định lạ (biết mỗi phía mình là biết ít), nhượng bộ (lý lẽ có thể tốt, chưa ai bác được), "But": vẫn không có cơ sở để chọn.
+#TSP X
+P When Pompeii was dug up, bakers' ovens were found with the bread still in them, and it became usual to say that the city had been "frozen in time." The phrase is attractive and nearly useless. **Many houses had already been emptied of their furniture, and in several the plaster was still wet.** An earthquake had struck seventeen years before, smaller ones had followed, and people had been repairing, selling, and leaving ever since. What the ash covered was not an ordinary day in an ordinary Roman town. It was a town in the middle of a long emergency, on what happened to be its last morning.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents details that do not fit the impression given by a familiar phrase and that the text then accounts for.
+- It presents details that show why a familiar phrase was first applied to the city by those who dug it up. || Chi tiết khiến người ta dùng cụm từ ấy là bánh mì trong lò.
+- It presents details that suggest that most people had been warned of the disaster on the morning when it came. || Họ rời đi suốt mười bảy năm, không phải được báo trước buổi sáng ấy.
+- It presents details that prove that the city had been abandoned before the ash fell on it. || "a town in the middle of a long emergency": vẫn có người ở, có bánh trong lò.
+E Nhà đã dọn đồ, vữa còn ướt: không hợp "frozen in time" (một ngày bình thường); câu sau giải thích bằng trận động đất.
+#CTC X
+P1 If a machine can write a poem that readers take for a human being's, then it can write poems. We do not ask of a human poet what went on in her head. We read the page.
+P2 Readers in our study were given twenty short poems, ten of them written by a computer, and could not tell which were which. We then told half of the readers, truthfully, who or what had written each one and asked all of them to read the poems again. Those who had been told spent less time on the computer's poems, remembered less of them, and, when asked what a line meant, often answered that it did not mean anything.
+Q Based on the texts, which choice best describes the relationship between the findings in Text 2 and the argument in Text 1?
++ The findings bear out the possibility that Text 1 supposes but cast doubt on its claim about how readers approach a poem.
+- The findings bear out the claim that Text 1 makes about how readers approach a poem but show that computers cannot yet write poems that are taken for a person's. || Đảo ngược cả hai vế.
+- The findings show that readers can recognize a computer's poems once they have read them a second time. || Họ được CHO BIẾT, không tự nhận ra.
+- The findings show that a computer's poems have less meaning than a person's, which Text 1 fails to consider. || Khi không biết tác giả họ không phân biệt được; "không có nghĩa" là phản ứng sau khi được biết.
+E Vế một: máy viết được thơ bị tưởng là của người (đúng trong nghiên cứu). Vế hai "We read the page", không hỏi ai viết: sai, vì biết tác giả làm đổi cách đọc.
+#CID X
+P The following text is from William Shakespeare's play The Tempest, first performed in about 1611. Prospero is speaking of spirits who have just vanished after a performance. "These our actors, / As I foretold you, were all spirits, and / Are melted into air, into thin air: / And, like the baseless fabric of this vision, / The cloud-capp'd towers, the gorgeous palaces, / The solemn temples, the great globe itself, / Yea, all which it inherit, shall dissolve"
+Q Based on the text, what does Prospero suggest about the performance?
++ Its disappearance resembles what will in time happen to everything in the world.
+- Its disappearance shows that spirits are less reliable than human actors are. || Ông không so diễn viên người với linh hồn.
+- It was meant to show towers and palaces that have already been destroyed. || "shall dissolve" là tương lai, và đó là lâu đài của thế giới thật.
+- It will be remembered after the towers and palaces of the world have vanished. || Cả hai cùng tan biến; không nói cái nào được nhớ lâu hơn.
+E "like the... fabric of this vision, the... towers... the great globe itself... shall dissolve": vạn vật rồi cũng tan như màn diễn.
+#CID X
+P British miners took canaries underground until 1986, long after there were instruments that could measure poisonous gas. The delay is usually explained by thrift or by sentiment, and there was some of each. But the bird had an advantage that no early instrument could match. A gauge must be read, and a man with a shovel in his hands does not read a gauge. A canary was company. The men whistled to it, and it answered; they knew its moods, and when it went quiet, somebody noticed at once. The bird was a worse detector than the machine that replaced it. What it had never needed was a rule telling the miners to look.
+Q Which choice best states the main idea of the text?
++ Canaries remained useful to miners for so long largely because the men attended to them as they would not have attended to an instrument.
+- Canaries remained in the mines for so long largely because their owners did not wish to pay for instruments that could measure gas. || Tính tiết kiệm có góp phần, nhưng "But" chuyển sang lý do chính.
+- Canaries were able to detect smaller amounts of poisonous gas than any of the instruments that later replaced them. || "a worse detector than the machine that replaced it".
+- Canaries were replaced only after miners had been taught to read a gauge while they were working with a shovel. || Đoạn không nói tới việc huấn luyện ấy.
+E Chim đo kém hơn máy, nhưng thợ mỏ quý nó nên luôn để ý tới nó: lời cảnh báo không bị bỏ qua.
+#COT X
+P When people judge how well they have done at something, those who have done badly tend to overrate themselves by a great deal, and those who have done well tend to underrate themselves a little. This is often put down to the ignorance of the unskilled. Statistician Folasade Bankole claims that the pattern would appear even if skilled and unskilled people judged themselves equally well, because any score is partly luck, and people whose luck was bad will have done worse than they had reason to expect.
+Q Which finding, if true, would most directly support Bankole's claim?
++ When people were ranked by their scores on one test but their judgments were compared with their scores on a second, similar test, the unskilled no longer overrated themselves by much more than the skilled misjudged themselves.
+- When people were told how others had done on the test, the unskilled lowered their judgments of themselves by more than the skilled raised theirs. || Có thêm thông tin thì sửa; hợp với cách giải thích bằng sự thiếu hiểu biết.
+- When people were trained for a month, those who had been unskilled both did better on the test and judged themselves more accurately. || Ủng hộ cách giải thích cũ: hết kém thì tự đánh giá đúng hơn.
+- When people took the test twice, the skilled had higher scores than the unskilled on both occasions, and the pattern of judgments was the same each time. || Mẫu hình lặp lại nhưng không tách may rủi khỏi năng lực.
+E Dùng bài thi thứ hai để so thì vận rủi của bài thứ nhất không còn: nếu mẫu hình gần như biến mất thì nó do may rủi.
+#COT X
+P "She Walks in Beauty" is an 1814 poem by Lord Byron. A student claims that the speaker locates the woman's beauty in a joining of opposites.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "And all that's best of dark and bright / Meet in her aspect and her eyes"
+- "She walks in beauty, like the night / Of cloudless climes and starry skies" || So nàng với đêm; chưa nói hai thứ đối nghịch gặp nhau.
+- "The smiles that win, the tints that glow, / But tell of days in goodness spent" || Vẻ ngoài cho thấy đức hạnh, không phải hai mặt đối lập.
+- "A mind at peace with all below, / A heart whose love is innocent!" || Nói về tâm hồn, không có sự đối lập.
+E "dark and bright" (đối lập) "Meet" (gặp nhau) "in her aspect and her eyes" (vẻ đẹp của nàng).
+#COQ X
+T Accidents at Four Crossings Before and After a Camera Was Installed
+R Crossing|Total, three years before|Year just before|Mean per year after
+R A|30|19|11
+R B|33|21|12
+R C|27|9|9
+R D|36|12|13
+P A city put cameras at crossings A and B because each had just had an unusually bad year, and it put them at crossings C and D because drivers there had asked for them. The police reported that cameras had cut accidents nearly in half at A and B. An analyst was not persuaded. A crossing that is chosen because of one very bad year, she said, will usually be followed by better ones whether anything is done or not. The fair comparison is with the average of the three years before the camera, and by that measure ______
+Q Which choice most effectively uses data from the table to complete the analyst's argument?
++ accidents had not fallen at any crossing: A went from 10 a year to 11, B from 11 to 12, and D from 12 to 13, while C stayed at 9.
+- accidents at A went from 19 in the year before the camera to a mean of 11 after it, and those at B went from 21 to 12, while those at C and D stayed nearly the same. || Đây là so sánh của cảnh sát (với một năm xấu), đúng thứ bà phê phán.
+- accidents at D, where there were 36 in the three years before the camera, remained more frequent than those at C, where there were 27. || So hai ngã tư với nhau, không so trước và sau.
+- accidents at A had fallen from 30 to 11 and those at B from 33 to 12, while those at C had fallen from 27 to 9 and those at D from 36 to 13. || So tổng ba năm với trung bình một năm: sai đơn vị.
+E Chia tổng ba năm cho 3: A 30/3 = 10, B 11, C 9, D 12. So với sau: 11, 12, 9, 13. Không nơi nào giảm.
+#INF X
+P Tardigrades are animals less than a millimeter long that can survive being dried until almost no water is left in them. It was long thought that they do so, as some other animals do, by filling their cells with a certain sugar. Researchers looked for the sugar in several species that survive drying. In some they found a little, and in others they found none. They then found a group of proteins that all of the species make when they begin to dry. When they stopped one species from making these proteins, it no longer survived. When they gave the genes for the proteins to yeast, the yeast survived drying a hundred times as well as before. The researchers concluded that the sugar is ______
+Q Which choice most logically completes the text?
++ not what the survival of these species in general depends on.
+- harmful to those species that are able to make the proteins. || Không có dữ kiện nào cho thấy đường gây hại.
+- needed by those species that are unable to make the proteins. || "all of the species make" các protein ấy.
+- made by yeast when it has been given the genes for the proteins. || Đoạn không nhắc tới đường trong men.
+E Có loài không hề có đường mà vẫn sống; protein thì loài nào cũng có, mất nó là chết, cho men thì men sống: đường không phải điều quyết định chung.
+#INF X
+P In a certain country, the law once required that every ship carry lifeboats according to its weight and not according to the number of people on board. After a famous sinking, the law was changed so that there had to be a place for everyone. Three years later, a passenger ship that had long been known to roll was fitted with a great many more boats and rafts, all of them on its upper decks. It rolled over while it was still tied to the wharf, and more than eight hundred people died in sight of land. Nobody had broken the law. Those who wrote it had thought carefully about what happens when a ship is sinking, but they had not ______
+Q Which choice most logically completes the text?
++ considered that the remedy itself might make a ship more likely to sink.
+- required that a ship should have enough boats for all of its passengers. || Luật mới đòi đúng điều ấy.
+- supposed that a ship would ever again sink within sight of land. || Khoảng cách tới bờ không phải mấu chốt; con tàu lật vì sức nặng trên cao.
+- known that the ship had been built to carry fewer people than it did. || Đoạn không nói tàu chở quá số người.
+E Thêm xuồng lên boong trên làm tàu vốn hay nghiêng càng nặng phía trên và lật: biện pháp cứu nạn lại gây nạn.
+#BOU X
+P The harbormaster, asked whether the old crane could lift the ______ replied that it could, that it had, and that he would not be standing under it when it did so again.
++ bell,
+- bell || Phần chèn "asked whether..." mở bằng phẩy thì phải đóng bằng phẩy.
+- bell? || Đây là câu hỏi gián tiếp nằm giữa câu: không dùng dấu hỏi.
+- bell; || Chấm phẩy cắt chủ ngữ khỏi "replied".
+E "The harbormaster, asked whether..., replied": cặp dấu phẩy, câu hỏi gián tiếp không có dấu hỏi.
+#BOU X
+P It was not the cost of the tunnel that troubled the council, nor even the ______ was the discovery that no one could say, after forty years of planning, where the tunnel was meant to go.
++ delay; it
+- delay, it || Lỗi comma splice.
+- delay it || Thiếu dấu giữa hai mệnh đề độc lập.
+- delay, which || "which was the discovery" bổ nghĩa cho "delay" và làm sai nghĩa: sự chậm trễ không phải là phát hiện ấy.
+E "It was not A..., nor even B; it was C": hai mệnh đề độc lập.
+#BOU X
+P Whether the letter was written by the general, by his secretary, who could copy his hand, or by his ______ is a question that the ink cannot answer.
++ wife, who had taught him to write,
+- wife, who had taught him to write || Mệnh đề "who had taught him to write" phải đóng bằng phẩy trước động từ "is".
+- wife who had taught him to write, || Mở mệnh đề thêm thông tin mà thiếu dấu phẩy sau "wife"; dấu phẩy cuối thành ra cắt chủ ngữ khỏi "is".
+- wife; who had taught him to write; || Chấm phẩy không dùng để bao mệnh đề quan hệ.
+E Chủ ngữ là cả mệnh đề "Whether..."; phần thêm về người vợ cần hai dấu phẩy.
+#BOU X
+P The second edition corrects the errors of the ______ adds, in a spirit of generosity, several of its own.
++ first and
+- first, and || Hai động từ "corrects" và "adds" cùng một chủ ngữ: không đặt phẩy trước "and".
+- first; and || Sau chấm phẩy phải là mệnh đề độc lập; "adds..." thiếu chủ ngữ.
+- first and, || Dấu phẩy sau "and" cắt "and" khỏi động từ mà nó nối.
+E "The second edition corrects... and adds...": một chủ ngữ, hai động từ, không dấu.
+#FSS X
+P Not one of the instruments that were sent to the two poles that winter, nor any of those that were kept at home for comparison, ______ found to agree with the others by the end of the year.
++ was
+- were || Chủ ngữ là "Not one", số ít; phần "nor any of those..." nằm giữa hai dấu phẩy.
+- have been || Số nhiều.
+- being || Không phải động từ chính.
+E "Not one of the instruments... was found to agree".
+#FSS X
+P Only when the last of the witnesses had left the room ______ that the clock on the wall, by which all of them had fixed the hour of the crime, had stopped the week before.
++ did the judge notice
+- the judge noticed || "Only when..." đứng đầu câu thì mệnh đề chính phải đảo ngữ.
+- the judge did notice || Có trợ động từ nhưng chưa đảo lên trước chủ ngữ.
+- noticed the judge || Động từ thường không đảo trực tiếp; cần "did... notice".
+E "Only when + mệnh đề" đứng đầu: trợ động từ + chủ ngữ + động từ: did the judge notice.
+#FSS X
+P Admired in its own day for its realism and in ours for its strangeness, ______ Neither set of admirers is likely to be wrong. The painter's neighbors knew what a peasant's kitchen looked like, and we no longer do.
++ the canvas has never lacked admirers.
+- critics have never stopped praising the canvas. || Thứ được khen là bức tranh, không phải nhà phê bình.
+- the painter's canvas's admirers have never been few. || Chủ ngữ là "admirers", không phải bức tranh.
+- there have always been admirers of the canvas. || "there" không phải thứ được khen.
+E Thứ "Admired... for its realism... for its strangeness" là bức tranh: "the canvas" đứng ngay sau dấu phẩy.
+#TRA X
+P A prisoner who is told that she will be freed on a day when she does not expect it can reason herself into any date at all. Puzzles of this kind are usually filed under logic and forgotten. ______ a central bank that announces that it will act when the markets are not expecting it has set its listeners exactly the same exercise, and some thousands of clever people are paid to do it every morning.
++ They are not confined to books, however:
+- They have all been solved by now, however: || Phần sau cho thấy người ta vẫn vật lộn với nó mỗi sáng.
+- They are, in short, of no practical use: || Phần sau là một ví dụ thực tế.
+- They are much older than logic itself: || Phần sau không nói về lịch sử của câu đố.
+E Câu trước: bị xếp vào logic rồi quên. Câu sau: ngân hàng trung ương đặt ra đúng bài toán ấy. Cần nối "không chỉ có trong sách".
+#TRA X
+P Restaurant kitchens throw away about a tenth of the food that they buy, and it is natural to look for the waste in the bins. A consultant who weighs what is thrown away for a living looks at the menu instead. A kitchen that offers sixty dishes must keep something ready for each of them, whether or not it is ordered. ______ the bins are only where the decision comes to light; it was made weeks before, by whoever thought that the customers would like a choice.
++ On this view,
+- On the other hand, || Câu sau đi tiếp ý của người tư vấn, không chuyển sang mặt đối lập.
+- In the meantime, || Không có hai việc cùng lúc.
+- To the contrary, || Câu sau không bác điều gì ngay trước nó.
+E Câu sau rút ra hệ quả từ cách nhìn của người tư vấn: "On this view".
+#TRA X
+P Whales were once thought to be fish, and it is usual to treat the mistake as a comic one. But the people who made it were not fools, and many of them had cut up more whales than any modern professor. They knew that whales breathe air and suckle their young. ______ they called whales fish, because by "fish" they meant a creature that lives in the sea, and by that definition they were perfectly right. What has changed since then is less our knowledge of whales than our use of a word.
++ Knowing this,
+- Not knowing this, || Trái với "They knew" ngay trước.
+- Because of this, || Việc biết chúng thở không khí không phải lý do gọi chúng là cá; lý do nằm sau "because".
+- Long before this, || Không có thứ tự thời gian.
+E Họ BIẾT mà vẫn gọi là cá, vì định nghĩa của họ khác: "Knowing this, they called whales fish, because...".
+#SYN X
+N A pigeon was trained to peck at pictures by one painter and to ignore those by another.
+N It then sorted pictures by the two painters that it had never seen.
+N The researcher suggested that pigeons can learn to recognize a style.
+N A second researcher noted that one painter had used far more blue than the other.
+N When the same pictures were shown in black and white, the pigeon sorted them no better than chance.
+Q The student wants to evaluate the first researcher's suggestion in light of the later evidence. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The suggestion that the pigeon had learned to recognize a style is weakened by its failure with black-and-white pictures, which implies that it had been relying on a color that one painter used more.
+- The suggestion that the pigeon had learned to recognize a style is supported by the fact that it sorted pictures by the two painters that it had never seen before. || Dùng bằng chứng ban đầu, bỏ qua bằng chứng về sau.
+- The first researcher suggested that pigeons can learn to recognize a style, but a second researcher noted that one painter had used far more blue than the other. || Đặt hai ý cạnh nhau, không đánh giá và bỏ thử nghiệm quyết định.
+- Because the pigeon sorted black-and-white pictures no better than chance, it cannot have been trained to peck at pictures by one painter and to ignore those by another. || Nó đã được huấn luyện được; vấn đề là nó dựa vào điều gì.
+E Bằng chứng về sau (nhiều màu xanh hơn, thua khi bỏ màu) cho thấy chim dựa vào màu, làm yếu ý "nhận ra phong cách".
+#SYN X
+N Lagoon City raised its sea wall by one meter in 2005.
+N Property values behind the wall rose by 60 percent in ten years.
+N The number of people living behind the wall doubled.
+N Engineers estimate that the wall has halved the chance of a flood in any given year.
+N If a flood does come, it is expected to cost four times as much as it would have in 2005.
+Q The student wants to argue that the wall may not have reduced the city's expected losses from flooding. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although the wall has halved the chance of a flood in any given year, a flood is now expected to cost four times as much, so the losses that the city should expect may have doubled.
+- Although the wall was raised by one meter in 2005, the number of people living behind it has doubled, and property values there have risen by 60 percent. || Gợi ý vì sao thiệt hại tăng, nhưng không cân với việc khả năng lụt đã giảm.
+- Because the wall has halved the chance of a flood in any given year, more people have moved behind it, and property values there have risen. || Nêu quan hệ nhân quả mà ghi chú không khẳng định, và không nói về thiệt hại dự kiến.
+- If a flood does come, it is expected to cost four times as much as it would have in 2005, when the chance of a flood in any given year was lower than it is now. || Sai: năm 2005 (trước khi có tác dụng của tường) khả năng lụt CAO gấp đôi.
+E Thiệt hại dự kiến = khả năng × chi phí: 1/2 × 4 = 2 lần. Cần cả hai con số.

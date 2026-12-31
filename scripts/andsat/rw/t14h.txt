@@ -1,0 +1,215 @@
+#WIC H
+P The city's archive holds two accounts of the great fire of 1788. The first, by a priest, names the baker in whose shop the fire began and describes the flames as a judgment on the greedy. The second, by a clerk in the tax office, names no one. It lists the houses that burned, the wells that were dry, and the ladders that proved too short. Historians prefer the clerk, and yet they concede that the priest is not useless to them. His sermon is unreliable as a record of the fire but quite ______ as a record of what the citizens wished to believe about it.
++ illuminating
+- exhaustive || Đầy đủ mọi mặt: đoạn không cho biết bài giảng ghi lại hết niềm tin của dân.
+- ironic || Trớ trêu: không có nghĩa trong cấu trúc "as a record of".
+- skeptical || Hoài nghi: ông cha tin chắc, không hoài nghi.
+E "Unreliable as a record of the fire BUT quite ___ as a record of what citizens wished to believe": cần điều có ích, soi sáng: illuminating.
+#WIC H
+P It would be easy to mistake the philosopher's caution for timidity. She rarely says that a rival is wrong; she says that she has not yet understood him. She seldom announces a conclusion; she observes that certain alternatives have become less attractive. But a reader who follows her to the last chapter discovers that every alternative has by then become unattractive, and that the rival, with no charge ever laid against him, has nowhere left to stand. Her courtesy does not blunt her criticism. It is the very ______ of it.
++ instrument
+- antithesis || Cực đối lập: đó là cách hiểu sai mà đoạn bác bỏ ("does not blunt").
+- casualty || Nạn nhân: hàm ý lời phê bình làm mất sự lịch thiệp, trong khi bà giữ nó tới cuối.
+- pretext || Cái cớ: lịch thiệp là phương tiện phê bình, không phải lý do bịa ra để phê bình.
+E Bà dồn đối thủ vào chỗ không còn đứng được mà không buộc tội câu nào: lịch thiệp chính là CÔNG CỤ của lời phê bình, instrument.
+#WIC H
+P Engineers who study accidents distinguish two kinds of safety rule. Some were written after a disaster, and everyone who works with them knows which disaster it was. Others were written in advance by someone who merely imagined what might go wrong. Rules of the second kind are the more ______. When budgets shrink or a deadline approaches, it is always possible to say of them that nothing has ever happened, though the rule may be the reason that nothing has.
++ vulnerable
+- arbitrary || Tùy tiện: câu cuối cho thấy luật có thể đang có tác dụng thật.
+- effective || Hiệu quả: có thể đúng, nhưng câu ngay sau nói về việc chúng dễ bị bỏ.
+- numerous || Nhiều: không có thông tin về số lượng.
+E "When budgets shrink... it is always possible to say that nothing has ever happened": loại luật này dễ bị cắt bỏ, vulnerable.
+#WIC X
+P Admirers of the novelist's early work have never quite forgiven her for the late style, with its long sentences that turn back on themselves and its refusal to say outright what has happened. They call it mannered. The charge assumes that there was some plainer thing to be said and that she chose to decorate it. But her subject in these books is people who do not know their own minds, and a clear sentence about such a person would be a false one. The difficulty of the prose is not ______ to its subject; it is a report on it.
++ extraneous
+- indebted || Mang ơn: phủ định từ này lại cắt văn phong khỏi đề tài, trái với vế sau.
+- adequate || Đủ: "not adequate" thành ra lời chê, trong khi tác giả đang bênh.
+- analogous || Tương tự: phủ định sự tương tự thì trái với "a report on it".
+E Vế sau nói câu văn khó PHẢN ÁNH đề tài. Vậy nó không phải thứ thừa, ở ngoài đề tài: not extraneous. Chú ý chữ "not".
+#WIC X
+P The committee was asked to say whether the drug should be approved, and its report has been praised for its balance. Each argument in favor is followed by an argument against; every "clearly" in one paragraph is matched by an "arguably" in the next. Officials who had hoped for guidance found that they could cite the report in support of either decision, and in due course they cited it in support of both. A document so scrupulously even may satisfy everyone who reads it, but as advice it is ______.
++ nugatory
+- tendentious || Thiên lệch: báo cáo cân bằng tới từng chữ.
+- premature || Quá sớm: không có dấu hiệu nào về thời điểm.
+- unequivocal || Dứt khoát: ngược hẳn với báo cáo này.
+E Dùng được cho cả hai quyết định thì chẳng khuyên được gì: vô giá trị, nugatory. Bẫy là tendentious, vì từ lạ và nghe tiêu cực.
+#TSP X
+P The following text is from Joseph Conrad's 1899 novella Heart of Darkness. The yarns of seamen have a direct simplicity, the whole meaning of which lies within the shell of a cracked nut. But Marlow was not typical (if his propensity to spin yarns be excepted), and to him the meaning of an episode was not inside like a kernel but outside, enveloping the tale which brought it out only as a glow brings out a haze, in the likeness of one of these misty halos that sometimes are made visible by the spectral illumination of moonshine.
+Q Which choice best states the main purpose of the text?
++ To prepare the reader for a kind of storytelling whose meaning is not easily isolated from the tale
+- To suggest that Marlow tells fewer stories than other seamen do because he doubts that they have any meaning || Ông vẫn thích kể chuyện: "his propensity to spin yarns".
+- To argue that the stories of most seamen are more truthful than those that are told by a man like Marlow || "Direct simplicity" nói về cách chứa ý nghĩa, không về độ thật.
+- To describe the setting in which Marlow, on a night of mist and moonlight, is about to begin his story || Sương và ánh trăng là phép so sánh, không phải khung cảnh.
+E Chuyện thường: ý nghĩa như nhân trong vỏ hạt, bóc ra là có. Chuyện của Marlow: ý nghĩa bao quanh câu chuyện như quầng sáng, không tách riêng được.
+#TSP H
+P In 1996 a computer defeated the world's best chess player in a game for the first time, and it was widely predicted that people would lose interest in chess. More people play it now than ever before. Something similar happened to weaving after the power loom and to painting after the camera. **We are inclined to suppose that a human activity is valued for its product and is therefore endangered when a machine can make the product better.** But no one watches a footrace in order to learn how quickly a body can be moved a hundred meters, a question that was settled long ago by the bicycle. What draws us is that someone is doing it.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It identifies an assumption that underlies a mistaken prediction and that the text goes on to dispute.
+- It states the conclusion that the examples of chess, weaving, and painting have been offered to support. || Các ví dụ cho thấy điều NGƯỢC lại.
+- It qualifies the claim that more people play chess now than ever before by pointing to a possible exception. || Không giới hạn con số người chơi.
+- It introduces a distinction between activities that machines have endangered and activities that they have not. || Đoạn không chia hai loại hoạt động.
+E Dự đoán sai (người ta sẽ chán cờ) dựa trên giả định ở câu in đậm: quý hoạt động vì sản phẩm. Chữ "But" mở phần bác bỏ, với ví dụ chạy đua.
+#CTC X
+P1 Historian Marguerite Oyelaran argues that ordinary people in the kingdom supported the reforms of 1781. In the two years that followed, she notes, the royal office received nearly four thousand petitions from villages, and not one of them criticized the reforms.
+P2 Petitions in the kingdom were written by licensed scribes, who charged by the page and who could lose their licenses for submitting a text that gave offense. A manual that was printed for scribes in 1779 advises them to open every petition by praising a recent act of the king. Several of the petitions that survive go on, after such an opening, to ask that the village be excused from the very measure that has just been praised.
+Q Based on the texts, the author of Text 2 would most likely characterize the evidence that Oyelaran presents in Text 1 as
++ a reflection of the conditions under which petitions were produced rather than of the opinions of those who sent them.
+- an indication that villages changed their minds about the reforms once they had learned how the measures would affect them. || Lời khen là công thức mở đầu, không phải ý kiến ban đầu.
+- a sign that licensed scribes supported the reforms more strongly than the villagers who paid them to write petitions did. || Người chép khen vì sợ mất giấy phép, không vì ủng hộ.
+- an unrepresentative sample, since only villages that approved of the king could afford to pay a scribe for a petition. || Text 2 cho thấy có làng xin miễn áp dụng luật; không nói về khả năng trả tiền.
+E Không đơn nào chê, vì người viết thuê sợ mất giấy phép và có sách mẫu dạy khen vua. Nhiều đơn khen xong lại xin miễn. Vậy im lặng không phải là ủng hộ.
+#CID X
+P The following text is from Charles Dickens's 1859 novel A Tale of Two Cities. A wonderful fact to reflect upon, that every human creature is constituted to be that profound secret and mystery to every other. A solemn consideration, when I enter a great city by night, that every one of those darkly clustered houses encloses its own secret; that every room in every one of them encloses its own secret; that every beating heart in the hundreds of thousands of breasts there, is, in some of its imaginings, a secret to the heart nearest it!
+Q Which choice best states the main idea of the text?
++ Even people who are close to one another cannot be fully known to each other.
+- People who live in great cities have more to hide than people who live elsewhere. || Thành phố chỉ là dịp để suy ngẫm; câu đầu nói "every human creature".
+- People are more inclined to reveal their secrets at night than during the day. || Ban đêm là lúc người kể đi vào thành phố; không ai tiết lộ gì.
+- Those who guard their secrets most carefully are seldom trusted by those near them. || Không nói về niềm tin.
+E Phạm vi thu hẹp dần: nhà, phòng, trái tim; cuối cùng là "a secret to the heart nearest it": ngay người gần nhất cũng không biết hết.
+#CID H
+P Ecologists once described the relation between figs and fig wasps as a perfect bargain. The wasp carries pollen into the fig, and in return its young are allowed to eat some of the seeds. Closer study has revealed that the bargain has to be policed. A wasp that has collected no pollen can still enter a fig and lay her eggs, and she saves herself some trouble by doing so. In several species, the tree drops figs that have not been pollinated, and the young wasps inside them die. In species whose trees do not do this, wasps that carry no pollen are common. Cooperation of this kind, the evidence suggests, lasts not because both parties gain from it but because cheating is made to cost more than it saves.
+Q Which choice best states the main idea of the text?
++ The partnership between figs and wasps depends on penalties that keep wasps from taking its benefits without doing their part.
+- The partnership between figs and wasps is breaking down, because wasps that carry no pollen have become common in most species. || Chỉ phổ biến ở loài cây không trừng phạt.
+- The partnership between figs and wasps benefits the trees more than the wasps, whose young die when the trees drop their figs. || Đoạn không so ai lợi hơn; chỉ quả không được thụ phấn mới bị rụng.
+- The partnership between figs and wasps shows that species cooperate most reliably when each gains equally from the other. || Câu cuối bác đúng ý này: "not because both parties gain".
+E "The bargain has to be policed" là câu chủ đề; so hai nhóm cây cho thấy không có trừng phạt thì gian lận phổ biến.
+#COT X
+P Economist Jarek Wolny studied a town that began to charge drivers for parking on its main street. Sales in the shops there rose. Shop owners credited the fee itself, which they said had discouraged people who were not serious about buying. Wolny proposes instead that sales rose because each parking space, no longer occupied all day by a single car, could now serve many customers in turn. He points out that before the fee was introduced most of the spaces were taken by nine in the morning, chiefly by people who worked nearby.
+Q Which finding, if true, would most strongly support Wolny's explanation over that of the shop owners?
++ In a similar town that limited free parking to one hour, sales rose by as much as they had in the town that Wolny studied.
+- In the town that Wolny studied, the average amount that each customer spent on a visit was higher after the fee was introduced than before. || Hợp với chủ tiệm hơn: chỉ còn khách mua thật.
+- In a similar town that charged a fee but allowed cars to remain all day, sales rose by more than they had in the town that Wolny studied. || Có phí mà không có luân chuyển, doanh số vẫn tăng: chống lại Wolny.
+- In the town that Wolny studied, people who worked nearby complained about the fee more often than people who came to shop did. || Cho thấy ai bị ảnh hưởng, chưa cho biết vì sao doanh số tăng.
+E Tách hai yếu tố: PHÍ và LUÂN CHUYỂN chỗ đậu. Miễn phí nhưng giới hạn một giờ thì có luân chuyển mà không có phí; doanh số vẫn tăng thì Wolny đúng.
+#COT H
+P Hamlet is a tragedy written by William Shakespeare around 1600. A critic argues that Hamlet blames his failure to act on a habit of excessive reflection, which he believes robs a decision of its force.
+Q Which quotation from Hamlet most effectively illustrates the critic's argument?
++ "And thus the native hue of resolution / Is sicklied o'er with the pale cast of thought, / And enterprises of great pith and moment / With this regard their currents turn awry / And lose the name of action."
+- "What a piece of work is a man! how noble in reason! how infinite in faculty! in form and moving how express and admirable! in action how like an angel! in apprehension how like a god!" || Ca ngợi lý trí và hành động của con người, không nói suy nghĩ cản hành động.
+- "The time is out of joint: O cursed spite, / That ever I was born to set it right!" || Than vì phải gánh nhiệm vụ, không đổ cho thói nghĩ nhiều.
+- "O, what a rogue and peasant slave am I! / Is it not monstrous that this player here, / But in a fiction, in a dream of passion, / Could force his soul so to his own conceit" || Tự trách vì kém cảm xúc so với diễn viên, không nói về suy nghĩ quá nhiều.
+E "Resolution" bị phủ bệnh bởi "the pale cast of thought", và việc lớn "lose the name of action": nghĩ nhiều làm quyết tâm mất sức.
+#COQ X
+T Patients' Recovery Times After the Same Operation
+R Hospital|Patients|Mean recovery (days)|Median recovery (days)
+R Eastgate|210|9.8|6
+R Fenwick|195|7.1|7
+R Marlow|240|7.4|5
+P A newspaper reported that patients at Eastgate Hospital recover more slowly than patients elsewhere, citing its mean recovery time of 9.8 days. A statistician objected that the mean can be raised by a few patients who recover very slowly, whereas half of all patients recover in no more than the median time. The experience of a typical patient at Eastgate, she argued, is no worse than that of a typical patient at Fenwick, as is shown by the fact that ______
+Q Which choice most effectively uses data from the table to complete the statistician's argument?
++ half of Eastgate's patients recovered within 6 days, while the corresponding figure at Fenwick was 7 days.
+- Fenwick's mean recovery time of 7.1 days was almost the same as its median recovery time, which was 7 days. || Chỉ nói về Fenwick, không so với Eastgate.
+- Eastgate's mean recovery time was 9.8 days, only 2.7 days longer than the mean recovery time at Fenwick. || Vẫn dùng số trung bình, đúng thứ bà cho là gây hiểu lầm.
+- half of Marlow's patients recovered within 5 days, a shorter time than the corresponding figure at Eastgate. || So với Marlow, và cho thấy Eastgate chậm hơn.
+E Bà muốn dùng TRUNG VỊ và so Eastgate với Fenwick: 6 so với 7 ngày. "Half of all patients recover in no more than the median time" là gợi ý để hiểu trung vị.
+#INF X
+P The oldest surviving manuscripts of a certain Greek play all contain the same mistake in line 212, where a word that spoils the meter stands in place of one that would fit it. The mistake cannot have been made by several scribes independently, since the wrong word is a rare one. Scholars therefore concluded that all of the manuscripts descend from a single lost copy in which the mistake already stood. Recently, however, a scrap of papyrus several centuries older than any of the manuscripts has been found. It contains lines 205 to 220, and in line 212 it has the correct word. The scrap does not disturb the scholars' conclusion, but it does show that ______
+Q Which choice most logically completes the text?
++ the mistake entered the text at some point after the play was written and is not the author's own.
+- the lost copy from which the manuscripts descend must have been made earlier than the papyrus was. || Không suy ra được: bản có lỗi có thể xuất hiện trước hoặc sau mảnh giấy cói.
+- the scribes who produced the surviving manuscripts were less careful than those of earlier centuries. || Họ chép đúng bản đã có lỗi; không phải họ bất cẩn.
+- at least one of the surviving manuscripts was copied directly from the papyrus and not from the lost copy. || Bản nào cũng có lỗi, còn giấy cói thì đúng.
+E Kết luận cũ vẫn đứng: các bản đều từ một bản có lỗi. Điều mới: từng có văn bản ĐÚNG ở dòng 212, nên lỗi chen vào sau, không phải của tác giả.
+#INF H
+P A bank noticed that customers who opened savings accounts in person kept their money there longer than customers who opened them online. Supposing that a conversation with an employee created loyalty, the bank began to telephone each new online customer for a friendly talk. The calls had no effect. An analyst then examined the dates on which the accounts had been opened. Those opened online were clustered in weeks when the bank had advertised an unusually high rate of interest, which it offered for three months only; those opened in person were spread evenly over the year. The analyst inferred that online customers were quicker to withdraw their money because many of them ______
+Q Which choice most logically completes the text?
++ had come for a temporary advantage and had no reason to stay once it ended.
+- had been annoyed by the telephone calls that they received after opening accounts. || Họ rút tiền nhanh từ TRƯỚC khi có cuộc gọi; và cuộc gọi "had no effect".
+- had been unaware that the rate of interest would be offered for only three months. || Không có dữ liệu về hiểu lầm; và nếu vậy thì lý do vẫn là hết lãi suất.
+- had opened accounts online because they had no branch of the bank near their homes. || Không giải thích các tuần quảng cáo hay việc rút tiền.
+E Mốc thời gian: tài khoản online dồn vào tuần có lãi suất cao trong ba tháng. Họ đến vì ưu đãi tạm; hết ưu đãi thì đi.
+#BOU H
+P The novelist claimed that she never revised. Her manuscripts, which were opened to scholars in 2012, tell another story: whole chapters are crossed out, minor characters change their names and once their sex, and the famous first sentence, which she liked to say had come to her in a dream, appears in nineteen ______ of which the one that she finally chose is the fourth.
++ versions,
+- versions; || Sau chấm phẩy phải là mệnh đề độc lập; "of which the one... is the fourth" là mệnh đề quan hệ.
+- versions || Mệnh đề quan hệ bổ sung "of which..." cần phẩy phía trước.
+- versions: || Hai chấm không dẫn vào mệnh đề quan hệ "of which".
+E "Of which the one that she finally chose is the fourth" là mệnh đề quan hệ không xác định, ngăn bằng phẩy.
+#BOU X
+P Asked why the bridge had been closed for eleven weeks, the engineer gave an answer that the reporters did not print. The cracks had been repaired within three days. What had taken so long was deciding who would sign the paper that declared the bridge ______ no one, she said, was in doubt about the bridge, but everyone was in doubt about the paper.
++ safe:
+- safe, || Comma splice: phần sau "no one... was in doubt" là câu độc lập.
+- safe || Hai câu dính liền.
+- safe, that || "That no one was in doubt" không nối được vào "declared the bridge safe".
+E Câu đủ, rồi một câu đủ giải thích vì sao việc ký giấy mất thời gian: dấu hai chấm. "She said" chỉ là phần chêm.
+#BOU X
+P Of the three sisters who wrote novels in the parsonage, it is the youngest whose reputation has changed the most. Critics long treated her as a pale copy of the other two. Her second novel, which her own sister thought a mistake and kept out of print for years after the author's ______ now read as the boldest of all the books that the family produced.
++ death, is
+- death is || Mệnh đề "which her own sister thought..." mở bằng phẩy phải đóng bằng phẩy.
+- death; is || Chấm phẩy cắt chủ ngữ "Her second novel" khỏi "is now read".
+- death, it is || "It" là chủ ngữ thừa: "Her second novel... it is now read".
+E Xương câu: "Her second novel is now read as the boldest". Mệnh đề which ở giữa cần phẩy hai đầu, và không thêm "it".
+#BOU H
+P Three explanations have been offered for the silence of the bells. The sexton says that the ropes had rotted; the mayor, who had quarreled with the ______ that no one had been paid to ring them; and the priest, when he is asked, that they rang as usual and that the town had stopped listening.
++ sexton,
+- sexton; || Chấm phẩy đang ngăn ba lời giải thích; đặt ở đây sẽ cắt đôi lời giải thích thứ hai.
+- sexton || Mệnh đề "who had quarreled with the sexton" mở bằng phẩy phải đóng bằng phẩy.
+- sexton: || Hai chấm phải đứng sau câu đủ; ở đây động từ "says" được lược.
+E Khuôn: "The sexton says that...; the mayor, who..., [says] that...; and the priest, when..., [says] that...". Động từ says được lược ở hai vế sau.
+#FSS H
+P Neither the discovery of the tomb nor the treasures that were carried out of it, which filled eleven rooms of the national museum and were photographed for newspapers around the world, ______ as much to historians as a basket of dried beans that lay forgotten beside the door. From the beans it was possible to work out the month in which the king had been buried.
++ have meant
+- has meant || Với "neither... nor", động từ theo danh từ gần nhất: "the treasures", số nhiều.
+- meaning || Không phải động từ chính, câu bị cụt.
+- is meant || Bị động và số ít: sai cả nghĩa lẫn hợp chủ ngữ.
+E "Neither A nor B": động từ hợp với B là "the treasures", số nhiều: have meant. Bẫy: "discovery" số ít và "museum" đứng gần chỗ trống.
+#FSS X
+P Few now remember that the river once ran through the middle of the city. Were the old channel, which was covered in 1912 and along which the tram line still runs, ______ again, the engineers say, the summer streets nearest to it would be cooler by as much as four degrees.
++ to be opened
+- it opened || Thừa chủ ngữ "it": đã có "the old channel".
+- is opened || Đã có "Were" ở đầu mệnh đề, thêm "is" thành hai động từ chính.
+- having been opened || "Were the channel having been opened" không phải cấu trúc tiếng Anh; điều kiện giả định cần "to be opened".
+E Điều kiện giả định đảo ngữ: "Were the old channel TO BE opened again, ... would be cooler" bằng "If the old channel were to be opened again".
+#FSS H
+P The chemist's name appears on none of the papers that made the laboratory famous. By the time the prize was announced, in the autumn of 1951, she ______ the laboratory for three years, and the reporters who came to photograph the winners did not think to ask who had grown the crystals.
++ had been gone from
+- has been gone from || Hiện tại hoàn thành không đi với mốc quá khứ "By the time the prize was announced".
+- would be gone from || Tương lai trong quá khứ; "for three years" tính tới mốc 1951 cần quá khứ hoàn thành.
+- is gone from || Hiện tại sai thời gian.
+E Mốc quá khứ (1951) và khoảng thời gian đã kéo dài tới mốc đó ("for three years"): quá khứ hoàn thành.
+#TRA H
+P Travelers in the desert have often described lakes that vanished as they drew near, and the explanation is well known: hot air near the ground bends light from the sky, so that the eye sees a shining surface where there is only sand. The account is complete as far as it goes. It does not tell us why travelers see palm trees beside the water, or hear, as some have sworn, the sound of bells. ______ physics accounts for the lake and leaves the rest of the scene to the traveler.
++ Put another way,
+- For that reason, || Câu cuối không phải kết quả mà nói lại ý vừa nêu.
+- Notwithstanding, || Câu cuối không đi ngược câu trước.
+- By the same token, || Không áp cùng lý lẽ sang trường hợp khác.
+E "Complete as far as it goes" và "does not tell us why...": vật lý giải thích cái hồ, không giải thích phần còn lại. Câu cuối nói lại ý đó: Put another way.
+#TRA X
+P Those who admire the general point out that he lost fewer soldiers than any other commander in the war. The figure is correct. His critics reply that he also fought fewer battles, and that on two occasions he waited in camp while a neighboring army, which had asked for his help, was destroyed. ______ his record tells us how careful he was with the lives of the men whom he commanded and nothing about what his caution cost the men whom he did not.
++ Taken by itself,
+- As a consequence, || Con số không trở nên thiếu nghĩa DO lời phê phán; nó vốn chỉ nói được chừng đó.
+- To be sure, || Mở một nhượng bộ rồi mới phản bác; đoạn kết thúc ngay ở đây.
+- In addition, || Câu cuối đánh giá con số, không thêm sự việc.
+E Con số đúng nhưng nếu xét RIÊNG nó thì chỉ cho biết một nửa: Taken by itself.
+#TRA X
+P The museum has been criticized for displaying a forged portrait beside the genuine one from which it was copied. Visitors, it is said, come to a museum to see what is authentic, and a forgery has no place there. The curators answer that nothing teaches a visitor to look so well as the sight of two pictures that seem to be the same. The forgery is labeled as such, and no one is deceived. ______ the visitors who spend the longest time in the room are found, almost always, in front of the false one, trying to see how it gives itself away.
++ Tellingly,
+- Regrettably, || Người viết coi điều này là bằng chứng ỦNG HỘ các giám tuyển, không phải điều đáng tiếc.
+- Rather, || Câu cuối không thay thế ý "no one is deceived".
+- Until then, || Không có mốc thời gian nào.
+E Câu cuối là chi tiết có sức nói lên điều giám tuyển khẳng định: người xem học cách nhìn nhờ bức giả. Tellingly: "điều này nói lên nhiều thứ".
+#SYN H
+N Gutta-percha is a natural latex obtained from trees that grow in Southeast Asia.
+N In the 1850s, it was used to insulate telegraph cables laid under the sea.
+N Rubber, which was also available, decayed quickly in salt water.
+N Gutta-percha hardens in cold water under pressure and does not decay there.
+N By the 1890s, most of the wild trees had been cut down.
+Q The student wants to explain why gutta-percha was chosen over another material for a particular use. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Gutta-percha was used to insulate undersea telegraph cables because, unlike rubber, it did not decay in salt water.
+- Gutta-percha, which hardens in cold water under pressure, is a natural latex obtained from trees that grow in Southeast Asia. || Không nhắc vật liệu kia lẫn công dụng.
+- Although gutta-percha was used in the 1850s to insulate telegraph cables, most of the trees from which it came had been cut down by the 1890s. || Nói về hậu quả, không về lý do chọn.
+- Rubber was available in the 1850s, when telegraph cables were being laid under the sea, but gutta-percha was the material that was used to insulate them. || Nêu lựa chọn, thiếu LÝ DO.
+E Cần ba thứ: công dụng (cáp ngầm), vật liệu bị loại (cao su), lý do (không mục trong nước mặn).
+#SYN X
+N The town of Halvorsen measured air pollution near its three schools in 2020 and again in 2023.
+N In 2021, cars were banned from the street in front of Northside School during school hours.
+N Pollution near Northside fell by 30 percent.
+N No change was made to traffic near the other two schools.
+N Pollution near the other two schools fell by 12 percent.
+Q The student wants to give a cautious estimate of how much of the improvement at Northside was due to the ban. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Since pollution also fell by 12 percent near schools where traffic was unchanged, the ban may account for only part, perhaps a little over half, of the 30 percent decrease near Northside.
+- After cars were banned from the street in front of Northside School during school hours in 2021, pollution near the school fell by 30 percent, which shows how effective such a ban can be. || Quy hết 30% cho lệnh cấm: không thận trọng.
+- Pollution fell by 30 percent near Northside and by 12 percent near the other two schools, where no change was made to traffic between 2020 and 2023, when the measurements were taken. || Có đủ số liệu nhưng không đưa ra ước lượng nào.
+- Because pollution fell near all three schools between 2020 and 2023, the ban on cars in front of Northside School probably had no effect on the quality of the air that its students breathed. || Bỏ qua chênh lệch giữa 30% và 12%.
+E Trường khác không cấm xe cũng giảm 12%, nên phần do lệnh cấm chỉ khoảng 18 trên 30, hơn một nửa. "May", "perhaps" là giọng thận trọng.

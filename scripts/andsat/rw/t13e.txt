@@ -1,0 +1,215 @@
+#WIC E
+P Hummingbirds have such small bodies that they lose heat quickly, and on cold nights they could starve before morning. To avoid this, they enter a state in which the heart slows from several hundred beats a minute to fewer than fifty. In this state, a hummingbird can ______ much of the energy that it would otherwise burn while it slept.
++ save
+- share || Chia sẻ: không có con chim nào khác trong đoạn.
+- measure || Đo lường: vô nghĩa với một con chim đang ngủ.
+- release || Giải phóng: ngược lại, mục đích là giữ năng lượng.
+E Tim đập chậm lại để khỏi chết đói: tiết kiệm năng lượng, save.
+#WIC E
+P When the town's only cinema closed, a group of residents bought the building and began to repair it themselves. They had no experience, and the work was slow. But plumbers, painters, and electricians from the area soon ______ their services without charge, and the cinema reopened after eighteen months.
++ offered
+- doubted || Nghi ngờ: "without charge" và việc mở cửa lại cho thấy họ giúp.
+- canceled || Hủy: ngược nghĩa.
+- demanded || Đòi hỏi: họ là người làm giúp, không phải người đòi.
+E "Without charge" và rạp mở lại: thợ tự nguyện giúp, offered their services.
+#WIC E
+P Old paper often turns yellow and breaks at a touch, because acid left from the way it was made slowly eats away at it. Libraries now treat their most valuable books with a mist that removes the acid. The treatment cannot repair pages that are already broken, but it can ______ further damage for several hundred years.
++ prevent
+- hide || Che giấu: phương pháp loại bỏ axit, không che vết hỏng.
+- describe || Miêu tả: vô nghĩa với một loại sương xử lý giấy.
+- cause || Gây ra: ngược nghĩa.
+E "Cannot repair... but it can ___ further damage": không chữa được chỗ đã hỏng nhưng ngăn hỏng thêm, prevent.
+#WIC M
+P The novelist wrote every one of her books by hand, in pencil, on yellow paper. Friends gave her typewriters and later a computer, and she thanked them warmly. The gifts were found after her death, still in their boxes. She had been too ______ to tell her friends that she never intended to use them.
++ polite
+- forgetful || Đãng trí: bà nhớ cảm ơn rất nồng nhiệt.
+- busy || Bận: đoạn không nói bà thiếu thời gian.
+- curious || Tò mò: nếu tò mò, bà đã mở hộp.
+E Cảm ơn nồng nhiệt, giấu việc không dùng: bà lịch sự, không muốn làm bạn buồn, polite.
+#WIC M
+P Zoologists once believed that giraffes were silent. The animals had been watched for thousands of hours, and no one had reported a call. Then researchers who left recorders running overnight in three zoos discovered a low hum, so deep that it is barely ______ to the human ear.
++ audible
+- harmful || Có hại: đoạn không nói về tác hại.
+- familiar || Quen thuộc: vấn đề là nghe được hay không, vì âm quá trầm.
+- pleasant || Dễ chịu: không có đánh giá nào về cảm giác.
+E "So deep that it is barely ___ to the human ear": âm trầm tới mức gần như không nghe thấy, audible.
+#TSP E
+P The following text is from Jack London's 1903 novel The Call of the Wild. Buck is a dog who lives at a large house in California. Buck did not read the newspapers, or he would have known that trouble was brewing, not alone for himself, but for every tide-water dog, strong of muscle and with warm, long hair, from Puget Sound to San Diego.
+Q Which choice best states the main purpose of the text?
++ To suggest that Buck is in danger of which he is not aware
+- To show that Buck is stronger than the other dogs in the region || Mọi con chó khỏe, lông dài đều gặp nguy, không so sánh.
+- To explain why Buck has decided to leave the house where he lives || Không có quyết định nào.
+- To describe the ways in which Buck has learned to understand people || Câu đùa "did not read the newspapers" không nói về việc học.
+E "Would have known that trouble was brewing": rắc rối đang tới mà Buck không biết.
+#TSP M
+P Most people picture an iceberg as white. Some icebergs, however, are striped with blue, green, or even black. The colors form in different ways. A blue stripe appears when water fills a crack and freezes so quickly that no bubbles are trapped in it. A black stripe is made of dust that a glacier scraped from the land on its way to the sea.
+Q Which choice best describes the overall structure of the text?
++ It introduces an uncommon feature of icebergs and then explains how that feature is produced.
+- It describes a common belief about icebergs and then explains how that belief first arose. || Có nêu hình dung quen thuộc, nhưng không giải thích nguồn gốc của nó.
+- It compares two theories about the color of icebergs and then argues in favor of one of them. || Hai cách hình thành cho hai màu, không phải hai giả thuyết cạnh tranh.
+- It lists several dangers that icebergs present and then suggests how ships may avoid them. || Không nói về nguy hiểm.
+E Câu 2 nêu hiện tượng lạ (sọc màu), "The colors form in different ways" mở phần giải thích.
+#CTC M
+P1 Homework helps students succeed. In a study of 2,000 high school students, those who spent more time on homework earned higher grades than those who spent less.
+P2 Students who enjoy a subject tend to do well in it, and they also tend to spend more time on it at home. When teachers in one district stopped assigning homework for a year, average grades did not change.
+Q Based on the texts, the author of Text 2 would most likely say that the study described in Text 1
++ does not prove that homework is the cause of higher grades.
+- did not include enough students for its results to be trusted. || Text 2 không bàn về số học sinh.
+- shows that students should be given homework that they enjoy. || Text 2 không khuyên giao loại bài nào.
+- measured the grades of students but not the time they spent studying. || Nghiên cứu ở Text 1 có đo thời gian làm bài.
+E Text 2 đưa yếu tố khác (yêu thích môn học) và một phép thử: bỏ bài tập mà điểm không đổi. Vậy tương quan chưa phải nguyên nhân.
+#CID E
+P The following text is from Jane Austen's 1813 novel Pride and Prejudice. Mr. Bennet was so odd a mixture of quick parts, sarcastic humour, reserve, and caprice, that the experience of three-and-twenty years had been insufficient to make his wife understand his character. Her mind was less difficult to develop. She was a woman of mean understanding, little information, and uncertain temper. When she was discontented, she fancied herself nervous.
+Q According to the text, what is true about Mr. Bennet?
++ His wife has never fully understood him.
+- He has grown more talkative over the years. || Ông "reserve", kín đáo; không nói có thay đổi.
+- He often becomes nervous when he is unhappy. || Đó là bà Bennet.
+- He believes that his wife is wiser than he is. || Đoạn tả bà "mean understanding", không nêu ý ông nghĩ vậy.
+E "The experience of three-and-twenty years had been insufficient to make his wife understand his character": 23 năm vẫn chưa hiểu.
+#CID M
+P Rice farmers in Bali share water that flows down through terraces on the hillsides. For centuries, the farmers have met in small temples to decide when each group will flood its fields. In the 1970s, officials urged farmers to ignore the schedule and plant as often as they could. Insects that had once starved when all the fields were dry together now moved from one wet field to the next, and harvests fell. The old schedule was soon restored.
+Q Which choice best states the main idea of the text?
++ A traditional schedule for sharing water also protected the farmers' crops from insects.
+- Officials persuaded farmers in Bali that insects were the main threat to their harvests. || Lời khuyên của quan chức là trồng nhiều vụ, và chính nó gây ra sâu bọ.
+- Farmers in Bali no longer meet in temples to decide when their fields will be flooded. || Lịch cũ được khôi phục.
+- Rice grown on hillsides needs less water than rice that is grown in other kinds of fields. || Không có so sánh này.
+E Lịch tưới cũ làm các ruộng cùng khô nên sâu chết đói; bỏ lịch thì sâu lan và mất mùa.
+#COT E
+P In many species of ants, the members of a nest work together and drive away ants from other nests. How they tell one another apart is not obvious, since all of them look alike. Biologist Karin Lund claims that in one such species, ants recognize members of their own nest by smell.
+Q Which finding, if true, would most directly support Lund's claim?
++ Ants attacked a member of their own nest after it had been washed and rubbed with the scent of another nest.
+- Ants from two different nests were seen searching for food in the same area at the same time of day. || Không cho biết chúng nhận ra nhau ra sao.
+- Ants from larger nests were able to find food more quickly than ants from smaller nests were. || Nói về tìm thức ăn.
+- Ants attacked members of other nests more often in summer, when food was scarce, than they did in spring. || Cho biết khi nào chúng đánh nhau, không cho biết chúng nhận ra nhau bằng gì.
+E Đổi MÙI của một con cùng tổ thì cả tổ coi nó là kẻ lạ: chúng nhận nhau bằng mùi.
+#COT M
+P "The Road Not Taken" is a 1915 poem by Robert Frost. A student claims that the speaker regrets being unable to try both of the paths before him.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "And sorry I could not travel both / And be one traveler"
+- "And both that morning equally lay / In leaves no step had trodden black" || Tả hai con đường giống nhau.
+- "Then took the other, as just as fair" || Nói về lựa chọn, không nói tiếc.
+- "Because it was grassy and wanted wear" || Nêu lý do chọn đường.
+E "Sorry I could not travel both": tiếc vì không đi được cả hai.
+#COQ E
+T Average Hours of Sleep per Night in One Study
+R Age group|Weeknights|Weekends
+R 10-12|9.1|9.6
+R 13-15|7.8|9.3
+R 16-18|6.9|9.2
+P Researchers recorded how long students of different ages slept. They found that older students slept less than younger students on weeknights but that the difference nearly disappeared on weekends. For instance, students aged 16 to 18 slept an average of ______
+Q Which choice most effectively uses data from the table to complete the example?
++ 6.9 hours on weeknights, compared with 9.1 for the youngest group, but 9.2 hours on weekends, compared with 9.6.
+- 6.9 hours on weeknights, which was less than the 7.8 hours that students aged 13 to 15 slept on weeknights. || Chỉ có ngày thường, thiếu cuối tuần.
+- 9.2 hours on weekends, which was a good deal more than the 6.9 hours that they slept on weeknights. || Chỉ có một nhóm tuổi, không so với nhóm nhỏ hơn.
+- 9.2 hours on weeknights, compared with 9.6 for the youngest group, but 6.9 hours on weekends, compared with 9.1. || Đảo ngược hai cột.
+E Nhận định so lớn với nhỏ ở CẢ hai loại đêm: ngày thường cách 2,2 giờ, cuối tuần chỉ cách 0,4 giờ.
+#INF M
+P Some birds that live on remote islands show no fear of people. When a visitor walks up to them, they do not fly away. Birds of closely related species on the mainland, where foxes and cats are common, fly off as soon as anyone comes near. The islands where the fearless birds live have never had any large animals that hunt birds. It is likely, therefore, that the island birds ______
+Q Which choice most logically completes the text?
++ never needed to develop the habit of fleeing.
+- have learned that people will bring them food. || Không nói tới việc cho ăn.
+- are unable to fly as well as mainland birds do. || "They do not fly away" là hành vi, không phải khả năng.
+- were brought to the islands by early visitors. || Không có dữ liệu về nguồn gốc.
+E Đảo không có thú săn chim, nên chim chưa từng cần thói quen bỏ chạy.
+#INF M
+P A city wanted to know whether a new bus lane had made buses faster. It compared the average time of a trip in March, before the lane opened, with the average in July, after it had opened. Trips in July were four minutes shorter. But in July schools are closed, and far fewer cars are on the road. To learn what the lane had really accomplished, the city should ______
+Q Which choice most logically completes the text?
++ compare trips in March with trips in the following March.
+- ask passengers whether they prefer to travel in summer. || Ý thích của khách không đo được tốc độ.
+- count how many people rode the bus in July of that year. || Số khách không cho biết làn xe có tác dụng hay không.
+- open a second bus lane before the schools open again. || Thêm một thay đổi khiến càng khó biết nguyên nhân.
+E Tháng 7 khác tháng 3 ở chỗ trường nghỉ, ít xe. So cùng tháng 3 của hai năm thì loại được yếu tố đó.
+#BOU E
+P Tea bags were invented by accident. In about 1908, a New York merchant sent samples of tea to his customers in small silk ______ not knowing that they were supposed to open them, some customers dropped them into hot water whole.
++ bags;
+- bags, || Hai câu đủ nối bằng phẩy: comma splice.
+- bags || Hai câu dính liền.
+- bags: and || Không đặt hai chấm trước "and".
+E "A merchant sent samples..." và "some customers dropped them..." đều là câu đủ: chấm phẩy.
+#BOU E
+P The violin maker Antonio Stradivari made more than a thousand instruments during his long ______ about six hundred of his violins, violas, and cellos survive, and many of them are still played in concerts.
++ career. Today,
+- career, today, || Comma splice: hai câu đủ nối bằng phẩy.
+- career today || Hai câu dính liền.
+- career, today || Vẫn là hai câu đủ nối chỉ bằng phẩy.
+E Hai câu đủ, thời gian khác nhau (lúc sống, ngày nay): tách bằng dấu chấm.
+#BOU M
+P A good compost heap needs three ______ dead leaves, which supply carbon; kitchen scraps, which supply nitrogen; and air, which keeps the heap from smelling. Gardeners turn the heap every few weeks to let the air in.
++ things:
+- things, || Danh sách sau câu đủ cần hai chấm.
+- things; || Chấm phẩy đang ngăn các mục, không dùng để dẫn vào danh sách.
+- things || Thiếu dấu trước danh sách.
+E Câu đủ + hai chấm + danh sách; các mục có phẩy bên trong nên ngăn nhau bằng chấm phẩy.
+#BOU M
+P Puppeteer Nguyen Thi Hoa performs in a pool of water that comes up to her waist. The hardest part of her ______ is not moving the puppets, which float, but hiding the long poles on which they are carried.
++ work, she says,
+- work, she says || Phần chêm "she says" cần phẩy cả hai bên.
+- work she says, || Thiếu phẩy phía trước phần chêm.
+- work; she says, || Chấm phẩy cắt chủ ngữ "The hardest part of her work" khỏi "is".
+E Bỏ phần chêm: "The hardest part of her work is not moving the puppets". "She says" kẹp giữa hai dấu phẩy.
+#FSS E
+P The box of letters that the sisters found in the attic ______ now kept in the town library, where anyone may read them. Most were written by a sailor to his parents between 1911 and 1914.
++ is
+- are || Bị "letters" và "sisters" đánh lừa; chủ ngữ là "The box".
+- were || Số nhiều, và "now" cần hiện tại.
+- being || Không phải động từ chính.
+E Chủ ngữ "The box (of letters...)" số ít, "now" chỉ hiện tại: is.
+#FSS E
+P Every winter, the residents of a town in northern Sweden build a hotel out of ice from the nearby river. The walls of the new hotel are never quite the same as ______ of the hotel that melted the spring before.
++ those
+- that || Số ít, trong khi thay cho "the walls".
+- them || "Them of the hotel" không đúng ngữ pháp.
+- it || Số ít và không đi với "of the hotel".
+E "Those of the hotel" thay cho "the walls of the hotel": số nhiều.
+#FSS M
+P In 1960, Jane Goodall watched a chimpanzee strip the leaves from a twig, push the twig into a termite mound, and ______ out the insects that clung to it. Until then, most scientists had believed that only humans made tools.
++ pull
+- pulled || Các động từ song song là "strip", "push": dạng nguyên mẫu sau "watched".
+- pulling || Không song song với "strip" và "push".
+- pulls || Dạng chia không song song với "strip" và "push".
+E "Watched a chimpanzee strip..., push..., and pull...": ba động từ cùng dạng nguyên mẫu.
+#TRA E
+P Octopuses have three hearts. Two of them pump blood through the gills, and the third sends it around the rest of the body. When an octopus swims, the third heart stops beating. ______ octopuses tire quickly when they swim, and they usually prefer to crawl.
++ As a result,
+- In contrast, || Câu sau không trái với câu trước.
+- For example, || Không phải ví dụ.
+- Nevertheless, || Mệt nhanh là hệ quả, không phải điều trái ngược.
+E Tim ngừng khi bơi nên mau mệt: As a result.
+#TRA E
+P Many people assume that the Great Wall of China is a single wall. ______ it is a collection of walls that were built by different rulers over many centuries, and some sections run side by side.
++ In fact,
+- Therefore, || Câu sau sửa lại câu trước, không suy ra từ nó.
+- Likewise, || Không giống nhau.
+- Afterward, || Không có thứ tự thời gian.
+E "Many people assume..." rồi nêu sự thật: In fact.
+#TRA M
+P Bread made with sourdough keeps longer than bread made with ordinary yeast. The bacteria in the dough produce acids that slow the growth of mold. ______ the acids give the bread the sharp taste for which it is known.
++ In addition,
+- Instead, || Không thay thế; axit có cả hai tác dụng.
+- However, || Hai tác dụng không trái nhau.
+- For this reason, || Vị chua không phải hệ quả của việc chống mốc.
+E Axit làm chậm mốc, và CÒN tạo vị chua: thêm một tác dụng, In addition.
+#SYN E
+N Barn owls hunt at night.
+N A family of barn owls can eat more than 1,000 mice in a season.
+N Mice damage the roots of grapevines.
+N Some grape growers put up nest boxes for barn owls.
+N The boxes are cleaned once a year.
+Q The student wants to explain why some grape growers want barn owls near their vines. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because mice damage grapevines, some growers put up nest boxes for barn owls, a family of which can eat more than 1,000 mice in a season.
+- Some grape growers put up nest boxes for barn owls, which hunt at night, and the boxes are cleaned once a year. || Không nói vì sao họ muốn có cú.
+- Barn owls hunt at night, and a family of them can eat more than 1,000 mice in a single season. || Không nhắc tới vườn nho.
+- Mice damage the roots of grapevines, which are grown in many places where barn owls also live. || Không nói cú giúp được gì; vế sau không có trong ghi chú.
+E Lý do cần đủ chuỗi: chuột hại nho, cú ăn chuột.
+#SYN M
+N The Peutinger Table is a medieval copy of a Roman map.
+N It is almost seven meters long but only 34 centimeters high.
+N It shows roads and the distances between towns.
+N It does not show the true shapes of countries or seas.
+N The original map has been lost.
+Q The student wants to describe what the map would and would not have been useful for. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The map shows roads and the distances between towns, but someone who wanted to know the true shape of a country would have found it of no help.
+- The map, which is almost seven meters long but only 34 centimeters high, is a medieval copy of a Roman map that has been lost. || Mô tả kích thước và nguồn gốc.
+- The Peutinger Table shows roads and towns, and it also gives the distances between the towns that it shows. || Chỉ có mặt có ích.
+- The Peutinger Table does not show the true shapes of countries or seas, and the original from which it was copied has been lost. || Chỉ có mặt không dùng được.
+E Cần cả hai mặt: dùng được để đi đường (đường, khoảng cách), không dùng được để biết hình dạng.

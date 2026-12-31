@@ -1,0 +1,217 @@
+#WIC E
+P Many visitors to the Dead Sea are surprised by how easily they float. The water is almost ten times as salty as the ocean, and the salt makes it unusually dense. A swimmer who lies back is held up without any effort. Diving, for the same reason, is very ______: the water pushes the body toward the surface again and again.
++ difficult
+- popular || Được ưa chuộng: phần sau hai chấm nói nước đẩy người lên, không nói nhiều người thích.
+- quiet || Yên tĩnh: không liên quan tới lực đẩy.
+- ancient || Cổ xưa: không liên quan.
+E Nước đẩy người lên mặt liên tục, nên lặn rất khó: difficult.
+#WIC M
+P For thirty-one years, a schoolteacher in a small Scottish town wrote down the time at which the first swallow appeared each spring. She never published her notes, and she told no one why she kept them. Scientists who found them in a library were delighted. Because she had been so ______, never missing a single year, the notes could be used to show how the arrival of the birds had changed.
++ consistent
+- famous || Nổi tiếng: bà không công bố và không kể với ai.
+- secretive || Kín đáo: có thể đúng, nhưng lý do ghi chép dùng được là "never missing a single year".
+- creative || Sáng tạo: ghi chép đều đặn không cần sáng tạo.
+E "Never missing a single year" giải thích từ cần điền: đều đặn, consistent.
+#WIC M
+P Before 1960, most doctors told patients who had injured their backs to stay in bed for weeks. The advice seemed obvious, and few people thought to test it. When researchers finally did, they found that patients who kept moving recovered sooner. Doctors have since ______ the old advice, and most now tell patients to walk as soon as they are able.
++ abandoned
+- defended || Bảo vệ: họ nay khuyên điều ngược lại.
+- memorized || Ghi nhớ: không hợp với việc đổi lời khuyên.
+- originated || Khởi xướng: lời khuyên cũ đã có từ trước.
+E Nghiên cứu cho kết quả ngược, và bác sĩ nay khuyên đi lại: họ bỏ lời khuyên cũ, abandoned.
+#WIC M
+P Critics praised the actor's performance as the aging king, but the actor himself was not satisfied. He continued to change small details every night: the angle of a chair, the length of a pause, the hand in which he held a letter. By the end of the run, he had ______ the role so thoroughly that critics who returned hardly recognized it.
++ reshaped
+- memorized || Thuộc lòng: không giải thích vì sao nhà phê bình khó nhận ra vai diễn.
+- rejected || Từ chối: ông vẫn diễn tới hết đợt.
+- simplified || Làm đơn giản: ông đổi chi tiết, không có dấu hiệu bớt đi.
+E Đêm nào cũng đổi chi tiết, cuối cùng khó nhận ra: ông đã nhào nặn lại vai, reshaped.
+#WIC H
+P It was long believed that the pyramids of Egypt were built by enslaved people. Excavations near the pyramids have weakened this view. Archaeologists have uncovered the town in which the builders lived, with bakeries that fed them well and tombs in which they were buried with honor. None of this shows that the work was easy or that everyone came willingly, but it is hard to ______ with the older picture.
++ reconcile
+- compare || So sánh thì không khó; cái khó là làm cho khớp nhau.
+- replace || "Replace with the older picture" thành ra quay về cách nhìn cũ.
+- confuse || Nhầm lẫn: hai hình ảnh khác hẳn nhau nên khó nhầm, nhưng đó không phải ý của đoạn về bằng chứng làm yếu quan điểm.
+E Bằng chứng (ăn uống tốt, chôn cất trang trọng) khó dung hòa với hình ảnh cũ: reconcile with.
+#TSP M
+P The following text is from Kate Chopin's 1894 short story "The Story of an Hour." Mrs. Mallard has just gone to her room alone. She could see in the open square before her house the tops of trees that were all aquiver with the new spring life. The delicious breath of rain was in the air. In the street below a peddler was crying his wares. The notes of a distant song which some one was singing reached her faintly, and countless sparrows were twittering in the eaves.
+Q Which choice best states the main purpose of the text?
++ To present the lively scene that a character perceives from her window
+- To explain why a character has decided to leave her house and go outside || Bà ở trong phòng; không có quyết định ra ngoài.
+- To suggest that a character is annoyed by the noise that comes from the street || "Delicious", "new spring life": giọng dễ chịu.
+- To show that a character has forgotten a song that she once used to sing || Tiếng hát của người khác, vọng tới từ xa.
+E Cây rung rinh, mùi mưa, tiếng rao, tiếng hát, chim sẻ: tất cả là cảnh sống động bà cảm nhận từ cửa sổ.
+#TSP M
+P A clam dredged up near Iceland in 2006 proved to be 507 years old. Scientists learned its age by counting the bands in its shell, which grows a new layer each year much as a tree does. **The bands record more than age.** In warm years they are wide, and in cold years narrow. By matching the bands of many clams, researchers have been able to describe the temperature of the North Atlantic over the past thousand years.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It introduces a further use of the evidence that has just been discussed.
+- It corrects a mistake that scientists made in determining the clam's age. || Không nói có sai sót.
+- It compares the way in which clams grow with the way in which trees grow. || So sánh với cây nằm ở câu trước.
+- It explains why the clam was able to live for more than five hundred years. || Không giải thích tuổi thọ.
+E Trước: vân vỏ cho biết tuổi. Câu in đậm: còn cho biết nhiều hơn. Sau: nhiệt độ đại dương.
+#CTC M
+P1 Cities should replace their old streetlights with bright white lamps. The new lamps use half as much electricity, and residents report that they feel safer when the streets are well lit.
+P2 Moths, bats, and migrating birds are all confused by bright white light at night. Lamps that give a dim amber light save nearly as much electricity, and in towns that have installed them, residents say that they feel as safe as they did before.
+Q Based on the texts, how would the author of Text 2 most likely respond to the recommendation in Text 1?
++ By suggesting another kind of lamp that offers similar benefits and does less harm to animals
+- By arguing that streetlights of any kind make residents feel less safe than darkness does || Text 2 nói cư dân vẫn thấy an toàn với đèn hổ phách.
+- By claiming that the new white lamps use more electricity than the old streetlights did || Text 2 không phủ nhận việc tiết kiệm điện.
+- By recommending that cities keep their old streetlights until animals grow used to bright light || Text 2 đề nghị loại đèn khác, không giữ đèn cũ.
+E Text 2 nêu tác hại của đèn trắng với động vật, rồi nêu đèn hổ phách: tiết kiệm gần bằng, vẫn thấy an toàn.
+#CID M
+P The following text is from Lewis Carroll's 1865 novel Alice's Adventures in Wonderland. Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, "and what is the use of a book," thought Alice, "without pictures or conversations?"
+Q According to the text, why does Alice lose interest in her sister's book?
++ It lacks the features that she thinks a book should have.
+- It is about a subject that she has already studied. || Không nói về nội dung cuốn sách.
+- It belongs to her sister, who does not wish to share it. || Alice đã ngó vào; không có chuyện không cho xem.
+- It has pictures that she finds difficult to understand. || Sách KHÔNG có tranh.
+E "What is the use of a book without pictures or conversations?": theo Alice, sách phải có tranh và lời thoại.
+#CID M
+P Fireflies in one part of Tennessee flash together. For several seconds thousands of males light up at the same moment, and then the forest goes dark. Biologists once thought that the males were simply copying one another. Experiments suggest that the darkness is what matters. Females answer with a faint flash of their own, and they can be seen only when the males have stopped. When researchers used lamps that never went dark, females answered far less often.
+Q Which choice best states the main idea of the text?
++ By flashing together, male fireflies create a period of darkness in which females can answer.
+- By copying one another, male fireflies are able to produce a brighter flash than they could alone. || Đó gần với ý cũ; không nói về sáng hơn.
+- Female fireflies prefer males that flash more brightly than the other males in the same forest. || Không có thông tin về sở thích.
+- Lamps that are left on at night have caused the number of fireflies in Tennessee to decline. || Đèn chỉ dùng trong thí nghiệm; không nói số lượng giảm.
+E "The darkness is what matters": tắt cùng lúc mới có khoảng tối để con cái đáp lại.
+#COT M
+P Psychologist Bram de Wit argues that background music makes shoppers walk more slowly through a store and that, because they walk more slowly, they buy more.
+Q Which finding, if true, would most directly support de Wit's argument?
++ On days when slow music was played, shoppers took longer to walk through the store and bought more items than on days without music.
+- On days when slow music was played, shoppers said that the store was more pleasant, but they spent the same amount of time there. || Thời gian không đổi: thiếu mắt xích "đi chậm hơn".
+- On days when no music was played, shoppers bought fewer items on weekdays than they did on Saturdays. || So ngày thường với thứ Bảy, không so có nhạc và không nhạc.
+- On days when no music was played, shoppers were more likely to talk with the people who worked in the store. || Không nói tốc độ hay lượng mua.
+E Lập luận có hai mắt xích: nhạc khiến đi chậm, và mua nhiều hơn. Đáp án có cả hai.
+#COT M
+P "Ozymandias" is an 1818 poem by Percy Bysshe Shelley. In the poem, a ruined statue in a desert suggests that the power of even the greatest rulers does not last.
+Q Which quotation from "Ozymandias" most effectively illustrates the claim?
++ "Round the decay / Of that colossal Wreck, boundless and bare / The lone and level sands stretch far away."
+- "I met a traveller from an antique land, / Who said—'Two vast and trunkless legs of stone / Stand in the desert.'" || Mở chuyện, tả tượng; chưa nói quyền lực tan biến.
+- "And on the pedestal, these words appear: / My name is Ozymandias, King of Kings" || Nhà vua khoe quyền lực, chưa thấy sự suy tàn.
+- "Tell that its sculptor well those passions read / Which yet survive, stamped on these lifeless things" || Nói về tài của người tạc tượng.
+E "Decay... colossal Wreck... sands stretch far away": công trình của vị vua đã sụp, chung quanh chỉ còn cát.
+#COQ M
+G line
+T Average Height of Bean Plants (centimeters)
+R Week|No fertilizer|Small dose|Large dose
+R 1|5|5|5
+R 2|11|13|12
+R 3|18|24|15
+R 4|24|34|17
+P Students grew bean plants with different amounts of fertilizer. They had expected that plants given the large dose would grow the most. In fact, too much fertilizer appears to slow growth after the first weeks. By week 4, ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ plants given the large dose averaged 17 centimeters, less than plants given none, which averaged 24.
+- plants given the small dose averaged 34 centimeters, a gain of 10 centimeters over the week before. || Nói liều nhỏ, không cho thấy liều lớn có hại.
+- plants given no fertilizer averaged 24 centimeters, although they had averaged only 5 in the first week. || Chỉ có cây không bón phân.
+- plants given the large dose averaged 34 centimeters, more than plants given the small dose, which averaged 17. || Đảo ngược hai số liệu.
+E "Too much slows growth": cần liều LỚN so với không bón. Tuần 4: 17 so với 24.
+#INF M
+P Letters written by soldiers of the American Civil War are full of misspelled words. Some readers conclude that the soldiers had little education. But a study of one regiment found that the same soldiers spelled correctly in letters to officers and carelessly in letters to their families. Paper was scarce, candles burned quickly, and mail left the camp only once a week. The misspellings in letters to families may therefore show ______
+Q Which choice most logically completes the text?
++ that the soldiers were writing in haste rather than that they could not spell.
+- that the soldiers' families had less education than the officers did. || Không có thông tin về học vấn của gia đình.
+- that officers corrected the soldiers' letters before they were mailed. || Không nói có ai sửa.
+- that the soldiers were more eager to write to officers than to their families. || Không nói về mong muốn.
+E Cùng một người viết đúng khi viết cho sĩ quan: họ biết chính tả. Thiếu nến, thiếu giờ: viết vội.
+#INF H
+P Some wild chimpanzees swallow whole leaves without chewing them. The leaves have no food value when they are eaten in this way, and they pass through the body almost unchanged. Researchers noticed that chimpanzees do this mostly in the rainy season, when worms that live in the intestine are most common, and that the leaves chosen are always rough and hairy. Worms were found caught on the hairs of leaves that had been swallowed. The chimpanzees most likely swallow the leaves ______
+Q Which choice most logically completes the text?
++ because doing so helps to rid their bodies of worms.
+- because other food is hard to find in the rainy season. || Lá "have no food value" khi nuốt nguyên.
+- because rough leaves are easier to swallow than smooth ones. || Không có so sánh nào về dễ nuốt.
+- because the leaves carry worms that they are able to digest. || Giun nằm trong ruột và bị mắc vào lông lá, không phải do lá mang tới.
+E Mùa nhiều giun, chọn lá ráp, giun mắc vào lông lá: nuốt lá để tống giun ra ngoài.
+#BOU M
+P The bagpipe is usually associated with Scotland. Versions of the instrument have been played from Ireland to ______ the bag may be made of the skin of a sheep, a goat, or a cow, and the number of pipes varies from one to four.
++ India;
+- India, || Hai câu đủ nối bằng phẩy: comma splice.
+- India || Hai câu dính liền.
+- India, but, || Phẩy sau "but" cắt liên từ khỏi mệnh đề.
+E Hai câu đủ về cùng một chủ đề: chấm phẩy.
+#BOU M
+P Sea cucumbers have an unusual way of defending themselves. When a crab attacks, some species throw out part of their own ______ sticky threads that tangle the attacker's legs. The animal then crawls away and grows the lost organs again within a few weeks.
++ insides,
+- insides; || Sau chấm phẩy phải là câu đủ; "sticky threads that tangle..." chỉ là cụm danh từ.
+- insides. || Biến "sticky threads that..." thành câu cụt.
+- insides || Thiếu dấu trước phần đồng vị.
+E "Sticky threads that tangle the attacker's legs" là đồng vị giải thích "part of their own insides": ngăn bằng phẩy.
+#BOU M
+P Historian Lucía Ferrer wanted to know what sailors ate on long voyages in the 1700s. Official lists mention only salted meat and dry bread. The sailors' own diaries, ______ describe a busy trade in onions, cheese, and live chickens whenever a ship came into port.
++ however,
+- however || Phần chêm "however" giữa chủ ngữ và động từ cần phẩy hai bên.
+- however; || Chấm phẩy cắt chủ ngữ "diaries" khỏi động từ "describe".
+- however. || Dấu chấm biến "The sailors' own diaries, however" thành câu cụt.
+E "The sailors' own diaries, however, describe...": however kẹp giữa hai dấu phẩy.
+#BOU H
+P Geologists drilling in Antarctica have brought up ice that is more than two million years old. Bubbles in the ice hold samples of the ______ by measuring the gases in them, scientists can tell how much carbon dioxide it contained long before there were people to breathe it.
++ ancient air;
+- ancient air, || Hai câu đủ nối bằng phẩy: comma splice.
+- ancient air || Hai câu dính liền.
+- ancient air: and || Không đặt hai chấm trước "and".
+E "Bubbles... hold samples of the ancient air" là câu đủ. "By measuring..., scientists can tell..." cũng là câu đủ. Chấm phẩy.
+#FSS M
+P The collection of clocks that the brothers left to the museum ______ so large that only a tenth of it can be shown at one time. The other clocks are kept in a basement, where a volunteer winds them on the first Monday of each month.
++ is
+- are || Bị "clocks" và "brothers" đánh lừa; chủ ngữ là "The collection".
+- have been || Số nhiều.
+- were || Số nhiều, và "can be shown" cho thấy đang nói hiện tại.
+E Chủ ngữ "The collection (of clocks...)" số ít; "a tenth of IT" xác nhận: is.
+#FSS M
+P Painted around 1665 and forgotten for nearly two centuries, ______ It was sold in 1881 for little more than two guilders, and it is now one of the most famous paintings in the world.
++ Girl with a Pearl Earring was once almost worthless.
+- a buyer once paid almost nothing for Girl with a Pearl Earring. || "A buyer" không được vẽ năm 1665.
+- the price of Girl with a Pearl Earring was once almost nothing. || "The price" không được vẽ.
+- few people once thought that Girl with a Pearl Earring had any value. || "Few people" không được vẽ.
+E "Painted around 1665" phải đi với bức tranh: chủ ngữ là Girl with a Pearl Earring.
+#FSS H
+P The engineers who tested the dam in the spring reported that its walls, though more than ninety years old, showed no sign of weakness. They recommended that the oldest of the gates ______ replaced before the next rainy season all the same.
++ be
+- is || Sau "recommended that" dùng nguyên mẫu (subjunctive), không chia "is".
+- was || Không dùng quá khứ cho lời khuyên.
+- being || Không phải động từ chính của mệnh đề "that".
+E "Recommend that something BE done": dùng "be".
+#TRA E
+P A lemon placed in water floats, but a lime of the same size usually sinks. The two fruits look alike and belong to the same family. The flesh of a lime, ______ is slightly denser than that of a lemon, and its thinner skin holds less air.
++ however,
+- therefore, || Lime đặc hơn không phải hệ quả của việc trông giống nhau.
+- for example, || Không phải ví dụ.
+- likewise, || Hai quả khác nhau ở điểm này.
+E Trông giống nhau, NHƯNG thịt chanh xanh đặc hơn: however.
+#TRA M
+P Early airplanes had no instruments to tell pilots how high they were or which way they were pointing. In clear weather this hardly mattered, since pilots could look at the ground. In clouds, ______ a pilot might turn the plane upside down without knowing it.
++ by contrast,
+- in other words, || Không nói lại ý trước mà nêu trường hợp trái ngược.
+- as a result, || Không phải hệ quả của việc nhìn được mặt đất.
+- similarly, || Hai tình huống khác nhau.
+E Trời quang: không sao. Trong mây: nguy hiểm. Đối chiếu: by contrast.
+#TRA M
+P Coffee plants grow best on cool mountain slopes. As the climate warms, the zone in which they thrive is moving uphill, and farmers must follow it. ______ farms cannot climb forever: above a certain height there is no soil, and on many mountains there is soon no mountain.
++ Of course,
+- For example, || Câu sau không phải ví dụ cho việc đi theo lên cao.
+- As a result, || Câu sau nêu giới hạn, không phải kết quả.
+- In the same way, || Không có hai điều giống nhau.
+E Nông dân phải đi lên theo, nhưng dĩ nhiên có giới hạn: Of course dùng để thừa nhận một điều hiển nhiên.
+#SYN M
+N Engineer Beatrice Shilling worked on aircraft engines in Britain.
+N In 1940, British engines stopped when planes dived steeply, because too much fuel flooded them.
+N Shilling designed a small metal ring that limited the flow of fuel.
+N The ring could be fitted without removing the engine.
+N By March 1941, it had been fitted throughout Fighter Command.
+Q The student wants to explain how Shilling's ring solved a problem. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ By limiting the flow of fuel, Shilling's metal ring kept engines from being flooded and stopping when planes dived steeply.
+- Beatrice Shilling, an engineer who worked on aircraft engines in Britain, designed a small metal ring that had been widely fitted by March 1941. || Không nói vấn đề hay cách giải quyết.
+- In 1940, British engines stopped when planes dived steeply, a problem on which the engineer Beatrice Shilling worked until March 1941. || Có vấn đề, thiếu cách giải quyết.
+- Shilling's metal ring could be fitted without removing the engine, and by March 1941 it had been fitted throughout Fighter Command. || Nói về việc lắp đặt, không về cách nó giải quyết vấn đề.
+E Cần vấn đề (ngập xăng, tắt máy khi bổ nhào) và cơ chế (hạn chế dòng nhiên liệu).
+#SYN M
+N Marine biologist Rosa Ibáñez studied sponges in the Caribbean.
+N She placed small wooden frames on damaged reefs.
+N Young sponges attached themselves to the frames within three months.
+N Fish returned to reefs with frames twice as quickly as to reefs without them.
+N Each frame costs about four dollars.
+Q The student wants to argue that the frames are an effective and inexpensive way to help damaged reefs. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Frames that cost about four dollars each brought fish back to damaged reefs twice as quickly as they returned to reefs without frames.
+- Rosa Ibáñez, who studied sponges in the Caribbean, placed small wooden frames on reefs that had been damaged. || Chỉ kể việc làm.
+- Young sponges attached themselves within three months to the wooden frames that Ibáñez had placed on damaged reefs. || Có hiệu quả nhưng thiếu giá tiền.
+- Each of the small wooden frames that Ibáñez used in her study of damaged reefs in the Caribbean costs about four dollars. || Có giá tiền nhưng thiếu hiệu quả.
+E Cần cả hai: hiệu quả (cá về nhanh gấp đôi) và rẻ (bốn đô la).

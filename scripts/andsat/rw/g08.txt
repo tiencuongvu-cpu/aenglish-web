@@ -1,0 +1,42 @@
+#BOU M
+P Early maps of the coast show a large bay just north of the river's ______ no such bay exists today, and geologists doubt that one ever did.
++ mouth. However,
+- mouth, however, || Hai dấu phẩy quanh however chỉ dùng khi nó chen giữa MỘT câu. Ở đây nó đứng giữa hai câu: comma splice.
+- mouth, however || Vẫn là comma splice.
+- mouth however; || Thiếu dấu phẩy trước however, và ý tương phản bị gán cho câu một.
+E "No such bay exists today" là câu đủ, nên phải có dấu chấm hoặc chấm phẩy trước However.
+#BOU H
+P Most visitors assume that the garden's stone lanterns are ancient. The largest of ______ was carved in 1974 by a retired bus driver who lived across the street.
++ them, however,
+- them; however, || Bên trái "The largest of them" chưa phải câu, không dùng chấm phẩy.
+- them, however || However chen giữa câu cần dấu ở cả hai đầu.
+- them however, || Cũng thiếu một đầu.
+E Câu hai chỉ là MỘT câu: "The largest of them was carved in 1974". However chen vào giữa nên có phẩy hai bên.
+#BOU H
+P The orchestra had rehearsed the symphony for only two ______ the critics who attended the premiere praised its precision.
++ days; nevertheless,
+- days, nevertheless, || Nevertheless là trạng từ, không nối hai câu bằng dấu phẩy được.
+- days nevertheless, || Run-on.
+- days, nevertheless; || Gán nevertheless cho câu một. "Tuy vậy" phải nói về lời khen ở câu hai.
+E Câu + ; + trạng từ nối + , + câu.
+#BOU H
+P The committee found no evidence that the seeds had been stolen. They had been lent, ______ to a second laboratory, which had failed to record their arrival.
++ rather,
+- rather; || Bên phải "to a second laboratory" không phải câu.
+- rather || Rather chen giữa câu, thiếu dấu ở đầu sau.
+- rather. To || Tạo ra mảnh câu "To a second laboratory, which...".
+E Rather chen giữa động từ và phần sau nó: phẩy hai đầu.
+#BOU M
+P After three seasons of digging, the archaeologists still could not say why the well had been filled with broken ______
++ pottery.
+- pottery? || Câu hỏi nằm bên trong câu kể ("could not say why..."), nên kết thúc bằng dấu chấm.
+- pottery, || Câu không thể kết thúc bằng dấu phẩy.
+- pottery: || Không có gì theo sau.
+E Câu hỏi gián tiếp: trật tự chủ ngữ + động từ (the well had been filled), kết thúc bằng dấu chấm.
+#BOU M
+P When the botanist showed her sketch to the villagers, she wanted to know not whether they had seen the plant but what ______
++ they called it.
+- did they call it? || Câu hỏi gián tiếp không đảo ngữ và không có dấu hỏi.
+- they called it? || Trật tự đúng nhưng cả câu là câu kể, không dùng dấu hỏi.
+- did they call it. || Không đảo ngữ trong câu hỏi gián tiếp.
+E "She wanted to know ... what they called it": câu kể, chủ ngữ trước động từ, dấu chấm.

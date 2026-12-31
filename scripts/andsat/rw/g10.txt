@@ -1,0 +1,35 @@
+#FSS E
+P In 1938, a museum curator in South Africa noticed an unusual blue fish in a trawler's catch. The fish, a coelacanth, belonged to a group that scientists ______ extinct for some sixty-six million years.
++ had believed
+- believe || Từ 1938 trở về trước họ tin vậy; ngày nay thì không.
+- will believe || Ngược với trình tự thời gian.
+- have believed || Hiện tại hoàn thành nối tới bây giờ, nhưng niềm tin đã chấm dứt năm 1938.
+E Việc xảy ra trước một mốc trong quá khứ (noticed, 1938): quá khứ hoàn thành.
+#FSS M
+P Every autumn, monarch butterflies leave the northern United States and southern Canada and ______ thousands of kilometers to a few forests in central Mexico.
++ fly
+- flew || "Every autumn" và "leave" cho biết thói quen: hiện tại đơn.
+- had flown || Không có mốc quá khứ nào.
+- flying || Leave ... and ______: hai động từ song song, phải cùng dạng.
+E Leave and fly: song song và cùng thì hiện tại đơn.
+#FSS M
+P Since the dam was removed in 2014, salmon ______ to stretches of the river that they had not reached in a century.
++ have returned
+- returned || "Since + mốc" với việc kéo dài tới nay cần hiện tại hoàn thành.
+- return || Hiện tại đơn không đi với "since 2014".
+- had returned || Quá khứ hoàn thành cần một mốc quá khứ khác xảy ra sau đó.
+E Since 2014 → have returned.
+#FSS H
+P In the opening chapter of the novel, a young clerk finds a key in the pocket of a secondhand coat. By the end of the book, he ______ it in every door in the city, and the reader has begun to suspect that it opens none of them.
++ has tried
+- tried || Kể lại nội dung tác phẩm dùng thì hiện tại: finds, has begun. "Tried" phá mạch.
+- had tried || Quá khứ hoàn thành cần mạch kể quá khứ.
+- would try || Mang nghĩa giả định hoặc thói quen quá khứ.
+E Mạch kể ở hiện tại (finds, has begun). Việc đã hoàn tất trước "the end of the book" là hiện tại hoàn thành: has tried.
+#FSS H
+P The engineers calculated that if the tower ______ even two degrees farther, its center of gravity would lie outside its base.
++ leaned
+- will lean || Điều kiện không có thật: mệnh đề if không dùng will.
+- leans || Đi với will trong câu điều kiện loại một, còn ở đây là would.
+- would lean || Would chỉ nằm ở mệnh đề kết quả.
+E If + quá khứ đơn, would + động từ nguyên thể.

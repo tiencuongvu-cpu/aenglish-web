@@ -1,0 +1,214 @@
+#WIC E
+P The tower's famous lean is not ______. The ground beneath one side is softer than the ground beneath the other, and the tower began to tilt before its third floor was finished, in 1178.
++ intentional
+- noticeable || Độ nghiêng nổi tiếng thì ai cũng thấy.
+- dangerous || Đoạn nói về nguyên nhân, không nói về nguy hiểm.
+- costly || Tốn kém: đoạn không nói gì về tiền.
+E Nghiêng vì đất mềm, ngay khi đang xây: không phải cố ý, intentional.
+#WIC M
+P Whole milk separates if it is left standing, with the cream rising to the top. Machines that force the milk through tiny openings ______ this by breaking the fat into drops too small to rise.
++ prevent
+- imitate || Máy làm ngược lại việc tách kem.
+- measure || Không phải đo lường.
+- hasten || Đẩy nhanh: ngược.
+E Giọt mỡ quá nhỏ không nổi lên được: ngăn việc tách kem, prevent.
+#WIC M
+P As a young reporter, Ida B. Wells learned to trust documents more than denials. When officials called her account of a crime ______, she printed the page numbers of the court records from which she had taken it.
++ baseless
+- overdue || Quá hạn: trưng nguồn không trả lời điều này.
+- tedious || Tẻ nhạt: trưng nguồn không trả lời điều này.
+- impartial || Vô tư: đó là lời khen.
+E Bà đáp lại bằng nguồn hồ sơ, nên lời chê là "không có căn cứ": baseless.
+#WIC H
+P Gardeners have long planted basil beside tomatoes in the belief that each improves the other. Trials offer only ______ support for the practice: in some, the tomatoes grew slightly larger, while in most there was no difference at all.
++ tepid
+- unanimous || Nhất trí: kết quả lẫn lộn.
+- anonymous || Ẩn danh: không liên quan.
+- decisive || Dứt khoát: ngược.
+E Vài nơi hơn chút, phần lớn không khác: ủng hộ yếu ớt, tepid.
+#WIC H
+P The architect's critics object that her library has no grand staircase. She replies that the omission is the point. A building meant for everyone should not begin by ______ those who cannot climb.
++ excluding
+- instructing || Dạy bảo: cầu thang không dạy ai.
+- flattering || Tâng bốc: không hợp.
+- exhausting || Làm mệt: người KHÔNG leo được thì không thể bị làm mệt vì leo.
+E "Meant for everyone" đối lập với loại ra ngoài những người không leo được: excluding.
+#TSP M
+P The following text is from Henry James's 1880 novel Washington Square. Catherine is speaking with Morris, a suitor of whom her father does not approve, when her father enters the room. Poor Catherine was not defiant; she had no genius for bravado; and as she felt that her father viewed her companion's attentions with an unsympathising eye, there was nothing but discomfort for her in the accident of seeming to challenge him. The Doctor felt, indeed, so sorry for her that he turned away, to spare her the sense of being watched; and he was so intelligent a man that, in his thoughts, he rendered a sort of poetic justice to her situation.
+Q Which choice best states the main purpose of the text?
++ To show that the Doctor understands and pities his daughter's discomfort
+- To show that the Doctor is unaware of the discomfort he causes his daughter || Ông hiểu rất rõ và quay đi cho cô đỡ ngượng.
+- To explain why the Doctor has decided to accept his daughter's companion || Ông vẫn "unsympathising" với chàng trai.
+- To suggest that the Doctor admires his daughter's courage in opposing him || Cô "not defiant", "no genius for bravado".
+E "The Doctor felt, indeed, so sorry for her that he turned away, to spare her the sense of being watched".
+#TSP M
+P Salt was once so valuable that wars were fought over it. **Today we scatter it on roads.** The change owes something to machines that drill for it and to ships that carry it, but it owes more to the refrigerator. Before there were cold rooms and freezers, salt was the chief means of keeping meat and fish through the winter, and a town without it might starve. We did not find a great deal more salt. We found that we could live with less.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents a contrast that the rest of the text sets out to explain.
+- It criticizes a wasteful practice that the text urges readers to give up. || Không có lời kêu gọi.
+- It gives an example of a use of salt that was common in earlier times. || "Today": là công dụng ngày nay.
+- It raises an objection to the claim that salt had once been valuable. || Không phản bác, chỉ cho thấy đã đổi.
+E Xưa quý tới mức gây chiến, nay rải đường: tương phản. Phần sau giải thích: nhờ tủ lạnh.
+#CTC M
+P1 A poem must be read aloud. On the page it is only a set of instructions, like a sheet of music, and no one supposes that a person who has looked at a sheet of music has heard the song.
+P2 Some poems sing, and I would not wish to meet them only on paper. But there are others, shaped like wings or falling rain, whose lines the eye takes in before the ear can begin. Read aloud, these lose half of what they are.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in the first sentence of Text 1?
++ By saying that it is true of some poems but not of all
+- By saying that it is true of songs but not of any poems || Text 2 thừa nhận "some poems sing".
+- By saying that it would be true if poems were easier to read || Không bàn độ khó.
+- By saying that it was once true but is no longer true today || Không bàn thời gian.
+E "Some poems sing... But there are others" mà đọc to lên thì mất một nửa: chỉ đúng một phần.
+#CID E
+P The bristles of the first toothbrushes, made in China about six hundred years ago, came from the necks of pigs that lived in the cold north, where the animals grew the stiffest hair. Traders carried the brushes to Europe, but many people there found them too rough and preferred brushes made of horsehair. Both kinds disappeared quickly after 1938, when the first nylon toothbrush went on sale.
+Q According to the text, why was hair from northern pigs chosen?
++ It was stiffer than the hair of other pigs.
+- It was softer than the hair of most horses. || Ngược: người châu Âu chê nó cứng, thích lông ngựa hơn.
+- It was easier to buy than nylon bristles were. || Nylon tới 1938 mới có.
+- It was already being sold by traders in Europe. || Thương nhân mang bàn chải sang sau.
+E "Where the animals grew the stiffest hair".
+#CID M
+P The following text is from Willa Cather's 1918 novel My Ántonia. Jim, the narrator, has returned to his hometown and learned that his childhood friend Ántonia has suffered a misfortune. I tried to shut Ántonia out of my mind. I was bitterly disappointed in her. I could not forgive her for becoming an object of pity, while Lena Lingard, for whom people had always foretold trouble, was now the leading dressmaker of Lincoln, much respected in Black Hawk. Lena gave her heart away when she felt like it, but she kept her head for her business and had got on in the world.
+Q Based on the text, how does Jim regard Ántonia?
++ He is dismayed that she is now pitied while Lena is respected.
+- He is sorry that he once predicted trouble for her and Lena. || Mọi người đoán Lena gặp rắc rối; Jim không nói mình đoán.
+- He is worried that she no longer wishes to be friends with him. || Chính anh cố gạt cô ra khỏi đầu.
+- He is hopeful that Lena will help her to find a better position. || Không có thông tin.
+E "I could not forgive her for becoming an object of pity, while Lena Lingard... was now the leading dressmaker".
+#COT M
+P Historian Grace Mwangi claims that the residents of a certain colonial town continued to speak their own language in private long after officials had declared that everyone there spoke only English.
+Q Which finding, if true, would most directly support Mwangi's claim?
++ Family letters and recipe books written decades after the declaration are in the residents' own language.
+- Street signs put up in the years that followed the declaration were printed in English in large letters. || Biển báo công cộng, không phải đời sống riêng.
+- Officials in the town had little training and often made mistakes when they counted the residents. || Làm yếu lời quan chức nhưng không chứng minh tiếng riêng còn dùng.
+- Schools in the town had taught English for several years before the officials made their declaration. || Ủng hộ việc biết tiếng Anh.
+E "In private... long after": thư nhà, sổ công thức nhiều chục năm sau vẫn viết bằng tiếng mẹ đẻ.
+#COT H
+P In his 1854 book Walden, Henry David Thoreau argues that people should rouse themselves to live more consciously. A student claims that Thoreau presents such awakening as something that each person must achieve and that time alone will not bring.
+Q Which quotation from Walden most effectively illustrates the student's claim?
++ "Such is the character of that morrow which mere lapse of time can never make to dawn. ... Only that day dawns to which we are awake."
+- "It is true, I never assisted the sun materially in his rising, but, doubt not, it was of the last importance only to be present at it." || Nói về việc có mặt lúc bình minh, không nói thời gian tự nó không đủ.
+- "The other side of the globe is but the home of our correspondent." || Nói về việc đi xa.
+- "How many mornings, summer and winter, before yet any neighbor was stirring about his business, have I been about mine!" || Khoe dậy sớm theo nghĩa đen.
+E "Mere lapse of time can never make to dawn" (thời gian không đủ) + "to which we are awake" (phải tự thức tỉnh).
+#COQ M
+G bar
+T Average Summer Temperature on City Streets (°C)
+R Time of day|Streets with trees|Streets without trees
+R Morning|24|25
+R Afternoon|30|37
+R Night|25|28
+P Planners in one city measured the temperature of streets with and without trees. Trees, they found, make a difference at every hour, but the difference is not constant. It is greatest just when people most need relief: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ in the afternoon, streets with trees are 7 degrees cooler than those without, compared with only 1 degree cooler in the morning.
+- in the morning, the temperature is 24 degrees on streets with trees and 25 degrees on streets where no trees have been planted. || Buổi sáng là lúc chênh ít nhất.
+- in the afternoon, the temperature on streets without trees reaches 37 degrees, the highest recorded at any time of the day. || Không cho thấy tác dụng của cây.
+- at night, streets without trees are still 3 degrees warmer than streets with trees and cool more slowly after the sun has set. || Không phải lúc chênh lớn nhất; tốc độ nguội không có trong biểu đồ.
+E "Greatest": chiều 37 − 30 = 7 độ, so với sáng 1 độ.
+#INF M
+P Early in the twentieth century, a horse named Hans amazed audiences in Berlin by tapping out the answers to arithmetic problems with his hoof. A psychologist discovered that Hans failed whenever the person asking the question did not know the answer, and also whenever Hans could not see that person. When people who knew the answer watched him, they tended to tense slightly as the taps approached the right number and to relax when it was reached. Hans, evidently, was ______
++ responding to signals that his questioners gave without meaning to.
+- able to solve problems only if they had been explained to him first. || Không có việc giải thích trước.
+- trained by his owner to stop whenever a stranger gave him a signal. || Người hỏi không biết mình ra hiệu; không có việc dạy lén.
+- better at arithmetic than the people who had been asking him questions. || Người hỏi không biết đáp án thì Hans cũng sai.
+E Cần thấy người biết đáp án: ngựa đọc sự căng và thả lỏng vô thức của họ.
+#INF H
+P Linguists compared the speech of grandparents and grandchildren in a remote valley. The grandchildren, who had all attended school in the city, used many city words, as expected. More surprising was a sound: the grandchildren pronounced the valley's distinctive "r" more strongly than their grandparents did, and more strongly among strangers than at home. It seems unlikely, then, that they had simply failed to lose a feature of the valley's speech. More probably, they ______
++ had come to use it as a sign of where they were from.
+- had learned it from other students at school in the city. || Âm này là đặc trưng của thung lũng.
+- had never noticed that their speech differed from others'. || Phát âm mạnh hơn trước người lạ cho thấy có ý thức.
+- had spent more time with grandparents than with strangers. || Không giải thích vì sao mạnh hơn cả ông bà.
+E Mạnh hơn ông bà, và mạnh nhất trước người lạ: họ dùng nó để thể hiện quê quán.
+#BOU E
+P Bamboo is often mistaken for a ______ in fact, it is a giant grass, and it can be cut again and again without being replanted.
++ tree;
+- tree, || Comma splice: "in fact" không phải liên từ.
+- tree || Hai câu dính liền.
+- tree, and, || Dấu phẩy sau and thừa khi đã có "in fact,".
+E Hai mệnh đề độc lập + trạng từ "in fact,": chấm phẩy phía trước.
+#BOU M
+P Nobody at the auction recognized the small gray painting until a ______ who had come in only to escape the rain, asked whether anyone had looked at the back.
++ student,
+- student || Mệnh đề who đóng bằng phẩy sau rain nên phải mở bằng phẩy.
+- student; || Mệnh đề who không đứng sau chấm phẩy.
+- student: || Hai chấm cắt chủ ngữ khỏi mệnh đề bổ nghĩa.
+E Phần chèn "who had come in only to escape the rain" cần cặp phẩy.
+#BOU M
+P The biologist Ynes Mexia began her career at fifty-five and collected more than 145,000 plant ______ about five hundred of them were new to science.
++ specimens;
+- specimens, || Comma splice.
+- specimens || Hai câu dính liền.
+- specimens, of which || "Of which about five hundred of them" thừa.
+E Hai mệnh đề độc lập: chấm phẩy.
+#BOU H
+P Not all of the city's ______ the ones that carried trams, for instance, had steel plates hidden beneath the stone—were strong enough to support a tank.
++ bridges—
+- bridges, || Phần chèn đóng bằng gạch ngang thì mở bằng gạch ngang.
+- bridges; || Chấm phẩy cắt chủ ngữ khỏi động từ were.
+- bridges || Thiếu dấu mở phần chèn.
+E Cặp gạch ngang bao cả một mệnh đề chèn.
+#FSS E
+P Families in the neighborhood had waited nearly six years for the news. The mayor announced that the new park, along with its two playgrounds, ______ open to the public on the first day of spring.
++ was going to
+- were going to || Along with không làm chủ ngữ thành số nhiều.
+- going to || Câu thiếu động từ chia.
+- have gone to || Sai số và sai nghĩa.
+E Chủ ngữ the new park (số ít), tường thuật ở quá khứ: was going to.
+#FSS M
+P An octopus has three hearts. Two of them pump blood through the gills, and the third pumps it through the rest of ______ body. When it swims, one of the three stops beating, which may be why it prefers to crawl.
++ the animal's
+- the animals' || Sở hữu số nhiều; ở đây chỉ một con bạch tuộc.
+- the animals || Số nhiều, không sở hữu.
+- the animal || Thiếu sở hữu trước body.
+E Cơ thể CỦA con vật (một con): the animal's.
+#FSS H
+P Most of the cards in a person's wallet say something about who that person is. Unlike a passport, which proves a person's nationality, ______
++ a library card proves only that its owner has promised to return things.
+- library card holders prove only that they have promised to return things. || So hộ chiếu với người.
+- the owner of a library card proves only a promise to return things. || So hộ chiếu với người chủ thẻ.
+- there is a promise to return things that is proved by a library card. || "There" không phải vật để so.
+E Unlike + passport thì chủ ngữ phải là một loại giấy tờ: a library card.
+#TRA E
+P The kitchen of the old farmhouse has no clock. ______ the family tells time by the light, which reaches the stove at noon and the door at four.
++ Instead,
+- However, || Việc xem ánh sáng là cách THAY cho đồng hồ, không phải đối lập.
+- For example, || Không phải ví dụ của việc không có đồng hồ.
+- Similarly, || Không so sánh.
+E Không đồng hồ, thay vào đó xem ánh sáng: Instead.
+#TRA M
+P The violin maker rejects nine of every ten pieces of wood that she is offered. A plank may be too young, too damp, or marked by a knot that no one else would notice. ______ the pieces that she does accept are left to dry for ten years before she touches them.
++ Moreover,
+- Nevertheless, || Phơi mười năm cũng là sự kỹ lưỡng, cùng chiều với việc kén gỗ.
+- For instance, || Không phải ví dụ của việc loại bỏ.
+- In short, || Thêm thông tin mới, không phải tóm tắt.
+E Thêm một bằng chứng nữa về sự kỹ tính: Moreover.
+#TRA M
+P Critics predicted that the novel, which runs to twelve hundred pages, would find few readers. It has sold two million copies. ______ how many of those copies have been read to the end is another question.
++ Of course,
+- Therefore, || Bán chạy không dẫn tới câu hỏi này.
+- Likewise, || Không so sánh.
+- For example, || Không phải ví dụ.
+E Người viết thừa nhận một điểm cần dè dặt: Of course.
+#SYN M
+N Sesshū Tōyō was a Japanese painter of the fifteenth century.
+N In 1467, he traveled to China to study ink painting.
+N He admired older Chinese painters more than living ones.
+N After returning, he painted Japanese landscapes in ink.
+N His Long Scroll is more than fifteen meters long.
+Q The student wants to indicate the size of one of Sesshū's works. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Sesshū's Long Scroll, an ink painting, is more than fifteen meters long.
+- Sesshū, a painter who traveled to China in 1467, painted a work called the Long Scroll. || Không nêu kích thước.
+- After returning from China, Sesshū painted many landscapes of Japan in ink. || Không nêu kích thước.
+- Sesshū admired the works of older Chinese painters more than those of living ones. || Không liên quan.
+E "Size": dài hơn mười lăm mét.
+#SYN M
+N Hydroponics is a way of growing plants in water without soil.
+N It uses far less water than ordinary farming.
+N The water is collected and used again.
+N The pumps and lamps require electricity.
+N Hydroponic farms can be built inside cities.
+Q The student wants to present both an advantage and a disadvantage of hydroponics. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Hydroponic farms use far less water than ordinary farms do, but their pumps and lamps require electricity.
+- Hydroponics, a way of growing plants without soil, uses less water because the water is collected and used again. || Chỉ có lợi thế.
+- Hydroponic farms, which grow plants in water and not in soil, need electricity to run their pumps and their lamps. || Chỉ có nhược điểm.
+- Hydroponic farms can be built inside cities, and they use far less water than farms that grow their plants in soil. || Hai lợi thế.
+E Lợi: ít nước. Hại: cần điện.

@@ -1,0 +1,213 @@
+#WIC E
+P The first time Dara baked bread, it came out as hard as a brick. She did not ______. She read three books about yeast, asked her neighbor for advice, and tried again the next morning.
++ quit
+- listen || Cô có hỏi lời khuyên, tức là có lắng nghe.
+- hurry || Đoạn không nói về tốc độ.
+- cook || Cô thử lại ngay sáng hôm sau.
+E Đọc sách, hỏi hàng xóm, thử lại: cô không bỏ cuộc, quit.
+#WIC E
+P Hummingbirds have huge ______ for their size. A single bird may drink more than half its weight in nectar every day, and it must eat every few minutes to stay alive.
++ appetites
+- nests || Không khớp với chuyện ăn uống.
+- voices || Không liên quan.
+- wings || Câu sau chỉ nói về ăn.
+E Uống hơn nửa trọng lượng cơ thể mỗi ngày: háu ăn, appetites.
+#WIC E
+P The bridge was built to be ______. After a war or a flood, soldiers could take it apart in an hour, load it onto trucks, and put it up again over another river.
++ portable
+- beautiful || Không nói về vẻ đẹp.
+- permanent || Ngược: cầu được tháo ra mang đi.
+- expensive || Không nói về giá.
+E Tháo ra, chở đi, lắp lại: có thể mang đi được, portable.
+#WIC M
+P Many people ______ the smell of rain on dry ground to the water itself. In fact, most of the smell comes from an oil that plants release and from a substance made by bacteria in the soil.
++ attribute
+- prefer || "Prefer the smell to the water" sai ý.
+- compare || Đoạn nói về nguyên nhân, không phải so sánh.
+- add || Không ai thêm mùi vào nước.
+E "In fact" sửa lại nguyên nhân: người ta QUY mùi cho nước mưa: attribute... to.
+#WIC M
+P The senator's speech was full of large promises but ______ on details. When reporters asked how the new hospitals would be paid for, she said that a plan would be ready someday soon.
++ short
+- clear || Trái với "but" và câu trả lời mơ hồ.
+- strict || Không hợp nghĩa với on details ở đây.
+- early || Không hợp nghĩa.
+E Hứa nhiều nhưng thiếu chi tiết: short on = thiếu.
+#TSP E
+P Kimchi, a Korean dish of spiced vegetables, is usually made in late autumn. Families and neighbors come together for a day or two to wash, salt, and season hundreds of cabbages. The event is called gimjang. The food will last all winter, but many Koreans say that the best part of gimjang is the company. Old friends talk, children learn the recipe, and everyone goes home with something to share.
+Q Which choice best states the main purpose of the text?
++ To describe a tradition that brings people together
+- To explain how to season a cabbage in the Korean style || Không có công thức cụ thể.
+- To argue that kimchi tastes best when it is made at home || Không bàn về vị.
+- To compare the foods eaten in winter with those of summer || Không có món mùa hè.
+E "The best part of gimjang is the company": trọng tâm là truyền thống gắn kết mọi người.
+#TSP M
+P A cat dropped from a height almost always lands on its feet. For a long time this puzzled scientists, since a falling object with nothing to push against should not be able to turn. **High-speed photographs solved the puzzle.** They showed that the cat bends in the middle and turns the front and back halves of its body in opposite directions, one after the other. Neither half needs anything to push against except the other half.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It tells how the question raised earlier in the text came to be answered.
+- It gives a reason to doubt that cats can land safely after a long fall. || Đoạn khẳng định mèo tiếp đất bằng chân.
+- It introduces a second puzzle that scientists have not been able to solve. || Câu đố đã được giải.
+- It describes the way in which photographs of falling cats were first taken. || Không nói cách chụp.
+E Trước: điều khó hiểu. Câu in đậm: ảnh chụp giải được. Sau: lời giải.
+#CTC M
+P1 Parks should be left wild. When grass is allowed to grow long, flowers appear, then bees, then birds. A mowed lawn is a green desert.
+P2 Families in our neighborhood use the park for ball games, picnics, and learning to ride bicycles. None of these can be done in grass that reaches a child's waist. A park has room for both: long grass at the edges, and short grass in the middle.
+Q Based on the texts, on which point would the two authors most likely agree?
++ Some of the grass in a park should be allowed to grow long.
+- All of the grass in a park should be cut at the same time. || Không ai đề nghị vậy.
+- Parks are used mostly by families who have young children. || Text 1 không nói về người dùng.
+- Mowed lawns are of no use to anyone who visits a park. || Text 2 nói cỏ ngắn cần cho trò chơi.
+E Text 1 muốn cỏ dài; Text 2 chấp nhận "long grass at the edges". Điểm chung: nên để một phần cỏ mọc dài.
+#CID E
+P The dodo, a large bird that could not fly, lived only on the island of Mauritius. Sailors arrived there in 1598, and within a century the bird was gone. People often say that the sailors ate them all. But the rats and pigs that came on the ships probably did more harm. They ate the dodo's eggs, which lay on the ground without protection.
+Q According to the text, what probably did the most harm to the dodo?
++ Animals that ate its eggs
+- Sailors who hunted it for food || "People often say", nhưng "But" bác bỏ.
+- A change in the island's weather || Không được nhắc tới.
+- Larger birds that stole its food || Không được nhắc tới.
+E "The rats and pigs... probably did more harm. They ate the dodo's eggs".
+#CID M
+P The following text is from Mary Shelley's 1818 novel Frankenstein. The writer of this letter, an explorer, is about to sail toward the North Pole. My courage and my resolution is firm; but my hopes fluctuate, and my spirits are often depressed. I am about to proceed on a long and difficult voyage, the emergencies of which will demand all my fortitude: I am required not only to raise the spirits of others, but sometimes to sustain my own, when theirs are failing.
+Q Based on the text, what does the explorer expect that he will have to do during the voyage?
++ Encourage others even when he himself feels discouraged
+- Rely on others to make the most difficult decisions || Ông nói phải nâng tinh thần người khác, không dựa vào họ.
+- Hide from others the true purpose of the expedition || Không nói về việc giấu mục đích.
+- Persuade others to turn back if the danger is too great || Không nói quay về.
+E "Not only to raise the spirits of others, but sometimes to sustain my own": vừa vực người khác, vừa vực chính mình.
+#COT E
+P A scientist believes that sea turtles use Earth's magnetic field to find their way across the ocean.
+Q Which finding, if true, would most directly support the scientist's belief?
++ Turtles in a tank turned and swam in a new direction when magnets changed the field around the tank.
+- Turtles in a tank swam more slowly when the water in the tank was colder than the water in the ocean. || Nói về nhiệt độ, không nói về từ trường.
+- Turtles that crossed the ocean were larger than turtles that stayed near the beach where they hatched. || Kích thước không cho biết cách tìm đường.
+- Turtles in the ocean were seen swimming in groups more often in summer than in the winter months. || Không liên quan tới từ trường.
+E Đổi từ trường thì rùa đổi hướng: chúng dùng từ trường để định hướng.
+#COT M
+P A student is writing about "The Long Table," a short story by an imagined writer, Celia Ortega. The student claims that the grandmother in the story shows her love through actions and not through words.
+Q Which quotation from "The Long Table" most effectively illustrates the student's claim?
++ "She said only that I looked thin, and then she cooked for three hours and sat across from me until every plate was empty."
+- "She told us each night that she loved us, and she said it so often that my brother could do a perfect imitation of her." || Bà thể hiện bằng lời, ngược ý.
+- "She had come to this country with one suitcase and a table, and people laughed at her for bringing the table." || Kể về quá khứ, không nói tình yêu.
+- "She spoke to the radio as if it could hear her, and she argued with the news until it was time to go to bed." || Không liên quan tới tình thương.
+E Nói rất ít ("only that I looked thin") nhưng nấu ba tiếng và ngồi chờ cháu ăn hết: yêu bằng hành động.
+#COQ E
+T How Students at One School Travel to School
+R Way of traveling|2015|2025
+R Bus|310|290
+R Car|240|180
+R Bicycle|40|150
+P A school added covered bicycle racks in 2016 and began offering free repairs. The principal says that these changes made a real difference to the way that students travel. By 2025, ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the number of students who came by bicycle had risen from 40 to 150.
+- the number of students who came by bus had fallen from 310 to 290. || Thay đổi nhỏ và không trực tiếp về xe đạp.
+- more students came to school by bus than came by car or by bicycle. || Không cho thấy thay đổi nhờ nhà để xe.
+- the number of students who came by car was greater than 150. || Không nói về xe đạp hay sự thay đổi.
+E Nhà để xe và sửa miễn phí tác động tới xe đạp: 40 lên 150.
+#INF E
+P Sound cannot travel through empty space, because it needs something, such as air or water, to move through. Light needs nothing. Between the Sun and Earth there is almost nothing but empty space. That is why people on Earth ______
++ can see the Sun but cannot hear it.
+- can feel the Sun but cannot see it. || Rõ ràng nhìn thấy mặt trời.
+- can hear the Sun only when it is night. || Âm thanh không truyền qua khoảng không.
+- can see the Sun only through the water. || Ánh sáng không cần gì để truyền.
+E Ánh sáng qua được khoảng không, âm thanh thì không: thấy mà không nghe.
+#INF M
+P Doctors in one hospital were reminded to wash their hands by signs of two kinds. One sign said, "Clean hands protect you from disease." The other said, "Clean hands protect patients from disease." The first sign made no difference. After the second sign was put up, doctors used much more soap. It seems that the doctors ______
++ were moved more by concern for their patients than by concern for themselves.
+- did not know that washing their hands could protect them from disease. || Bác sĩ biết; đoạn không nói họ thiếu kiến thức.
+- did not notice the first sign because it had been hung in the wrong place. || Không có thông tin về vị trí.
+- believed that patients should wash their hands more often than doctors do. || Không nói bệnh nhân rửa tay.
+E Biển "bảo vệ bạn" vô tác dụng, biển "bảo vệ bệnh nhân" có tác dụng: họ quan tâm tới bệnh nhân hơn.
+#BOU E
+P The train was three hours ______ nobody on the platform complained, because the station's cat had climbed into the stationmaster's hat and fallen asleep.
++ late, but
+- late but || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
+- late, || Comma splice.
+- late || Hai câu dính liền.
+E Hai mệnh đề độc lập + but: có dấu phẩy trước but.
+#BOU E
+P Chocolate is made from the seeds of the cacao ______ which grows only in warm, wet places near the equator. Each tree produces enough seeds in a year for only a few dozen bars.
++ tree,
+- tree; || Mệnh đề which không đứng sau chấm phẩy.
+- tree. || Tạo câu cụt "Which grows only...".
+- tree: || Hai chấm không dùng trước mệnh đề which.
+E Mệnh đề which bổ sung thông tin: ngăn bằng dấu phẩy.
+#BOU M
+P The team's youngest ______ had never seen snow before the tournament in Norway. She scooped some up, tasted it, and laughed.
++ player, Amina Diallo,
+- player, Amina Diallo || Tên là phần chú thích mở bằng phẩy, phải đóng bằng phẩy.
+- player Amina Diallo, || Thiếu phẩy mở.
+- player; Amina Diallo, || Chấm phẩy cắt chủ ngữ khỏi động từ.
+E "The youngest player" chỉ có một người, nên tên chỉ là chú thích thêm: phẩy hai đầu.
+#BOU M
+P Three things surprised the explorers about the ______ its size, its silence, and the painted hands on its walls. They stayed for an hour and spoke only in whispers.
++ cave:
+- cave; || Sau chấm phẩy phải là mệnh đề độc lập.
+- cave, || Dấu phẩy làm "its size" như một mục nối tiếp the cave.
+- cave || Thiếu dấu mở danh sách.
+E Câu trọn nghĩa "Three things surprised...", rồi hai chấm mở danh sách.
+#FSS E
+P The songs on her new album ______ shorter and quieter than the ones that made her famous. She wrote most of them in a cabin with no electricity.
++ are
+- is || Chủ ngữ là songs (số nhiều), không phải album.
+- being || Không phải động từ chia.
+- was || Số ít.
+E Bỏ "on her new album": The songs are.
+#FSS E
+P Everyone who visits the lighthouse must sign ______ name in a book that has been kept there since 1874. Some families have signed it for five generations.
++ his or her
+- its || Its không dùng cho người.
+- there || There chỉ nơi chốn.
+- they're || They're = they are.
+E Cần tính từ sở hữu chỉ người, số ít theo Everyone: his or her.
+#FSS M
+P In 1928, two years after she ______ her first novel, the writer Dora Finch was traveling from town to town in Florida, collecting the folktales that would fill her second.
++ had published
+- publishes || Hiện tại: sai thời gian với 1928.
+- will publish || Tương lai: sai.
+- has published || Hiện tại hoàn thành không đi với mốc quá khứ.
+E Việc xuất bản xảy ra trước mốc quá khứ 1928: quá khứ hoàn thành.
+#TRA E
+P The desert is very hot during the day. ______ at night the temperature can fall below freezing, because there are no clouds to hold the heat in.
++ However,
+- Therefore, || Ngày nóng không làm đêm lạnh.
+- Likewise, || Nóng và lạnh trái nhau.
+- For example, || Không phải ví dụ của cái nóng.
+E Ngày nóng, đêm lạnh: đối lập.
+#TRA E
+P Nurse sharks are slow and spend most of the day resting on the sea floor. They hunt at night. ______ divers who visit in the daytime can often swim close to them.
++ For this reason,
+- In contrast, || Câu sau là hệ quả.
+- Afterward, || Không phải trình tự thời gian.
+- Instead, || Không thay thế.
+E Ban ngày cá nằm nghỉ, NÊN thợ lặn tới gần được.
+#TRA M
+P The town's old mill has had many uses. It ground corn until 1920. ______ it was a dance hall, a school for sailors, and a factory that made umbrellas. Today it is a museum.
++ After that,
+- As a result, || Việc xay ngô không dẫn tới sàn nhảy.
+- In other words, || Không diễn đạt lại.
+- At the same time, || Các công dụng nối tiếp nhau, không cùng lúc.
+E Trình tự: tới 1920, sau đó, ngày nay.
+#SYN E
+N The Amazon is a river in South America.
+N It carries more water than any other river.
+N It is about 6,400 kilometers long.
+N The Nile is a river in Africa.
+N The Nile is about 6,650 kilometers long.
+Q The student wants to compare the lengths of the two rivers. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ At about 6,650 kilometers, the Nile is somewhat longer than the Amazon, which is about 6,400 kilometers long.
+- The Amazon, a river that is about 6,400 kilometers long, carries more water than any other river in the world does. || Thiếu độ dài sông Nile.
+- The Amazon is a river in South America, whereas the Nile, which is about 6,650 kilometers long, is in Africa. || Thiếu độ dài Amazon.
+- The Nile is a river in Africa, but the river that carries the most water is the Amazon, which is in South America. || So lượng nước và vị trí.
+E So độ dài cần cả hai con số: 6.650 và 6.400.
+#SYN M
+N Dr. Rebecca Lee Crumpler was born in 1831.
+N In 1864, she became the first African American woman to earn a medical degree in the United States.
+N She treated poor patients in Boston and Richmond.
+N In 1883, she published A Book of Medical Discourses.
+N The book gave advice on the health of women and children.
+Q The student wants to introduce Crumpler's book to an audience unfamiliar with it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Published in 1883, Dr. Rebecca Lee Crumpler's A Book of Medical Discourses advised readers on the health of women and children.
+- In 1864, Dr. Rebecca Lee Crumpler became the first African American woman to earn a medical degree in the United States. || Không nhắc tới cuốn sách.
+- Dr. Rebecca Lee Crumpler, who wrote A Book of Medical Discourses, treated many poor patients in both Boston and Richmond. || Nhắc tên sách nhưng không nói sách viết gì.
+- Dr. Rebecca Lee Crumpler was born in 1831, and more than fifty years later she published a book on the subject of medicine. || Không có tên sách, nội dung mơ hồ.
+E Giới thiệu sách cho người chưa biết: tên, tác giả, năm, nội dung.

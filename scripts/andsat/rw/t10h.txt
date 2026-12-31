@@ -1,0 +1,214 @@
+#WIC M
+P The violinist's recording of the sonata has been faulted for its rough edges, and there is a wrong note in the second movement that a child could hear. She declined to correct it. A performance without risk, she explained, would be ______, and she had not spent forty years learning to play in order to sound like a machine.
++ sterile
+- authentic || Chân thực: bà chê, không khen.
+- strenuous || Vất vả: không khớp với "like a machine".
+- incoherent || Rời rạc: máy thì không rời rạc.
+E Không rủi ro thì như máy: vô hồn, khô cứng, sterile.
+#WIC H
+P The senator's biographers agree on little, but none disputes that her influence was ______ to her office. She never led a committee and seldom spoke in debate, yet presidents of both parties telephoned her before they telephoned their own advisers.
++ disproportionate
+- indebted || Mang ơn: ảnh hưởng của bà không nhờ chức vụ.
+- detrimental || Có hại: không có dấu hiệu.
+- equivalent || Tương đương: ngược với ví dụ.
+E Chức nhỏ mà ảnh hưởng lớn: không tương xứng, disproportionate to.
+#WIC H
+P Textbooks often present the experiment as a sudden triumph. The laboratory's accounts tell a more ______ story, in which eleven years of broken glass, borrowed money, and results that would not repeat themselves precede the famous afternoon.
++ halting
+- jubilant || Hân hoan: gần nghĩa với triumph, trong khi cần khác.
+- implausible || Khó tin: sổ sách đáng tin hơn sách giáo khoa.
+- succinct || Ngắn gọn: mười một năm chi tiết thì không ngắn.
+E Mười một năm trục trặc: câu chuyện chật vật, ngắc ngứ, halting.
+#WIC H
+P To translate a joke is nearly always to ______ it. The translator who explains the pun has killed it, and the one who replaces it with another has told a different joke, though perhaps a good one.
++ forfeit
+- prolong || Kéo dài: không phải hậu quả được nêu ở cả hai trường hợp.
+- enhance || Làm hay hơn: ngược.
+- plagiarize || Đạo văn: dịch không phải đạo.
+E Cả hai cách đều mất câu đùa gốc: forfeit = đánh mất.
+#WIC X
+P That the two physicists reached the same result in the same month has struck many as an extraordinary coincidence. It was nothing of the kind. Both had read the same three papers, both had access to the new instruments, and the problem had by then been so narrowed by others that its solution was all but ______.
++ foreordained
+- fortuitous || Tình cờ: chính là điều câu "nothing of the kind" bác bỏ.
+- intractable || Không giải nổi: ngược.
+- inconsequential || Không quan trọng: không khớp với lập luận.
+E Bài toán đã bị thu hẹp tới mức lời giải gần như định sẵn: foreordained.
+#TSP H
+P The following text is from George Eliot's 1871-72 novel Middlemarch. Dorothea is having her portrait sketched in Rome. Everyone about her seemed good, and she said to herself that Rome, if she had only been less ignorant, would have been full of beauty: its sadness would have been winged with hope. No nature could be less suspicious than hers: when she was a child she believed in the gratitude of wasps and the honorable susceptibility of sparrows, and was proportionately indignant when their baseness was made manifest.
+Q Which choice best describes the function of the reference to wasps and sparrows in the text as a whole?
++ It illustrates, with some humor, how readily Dorothea has always assumed the best of others.
+- It suggests that Dorothea has learned from childhood disappointments to be more cautious. || "No nature could be less suspicious than hers": vẫn cả tin như xưa.
+- It explains why Dorothea finds the city of Rome less welcoming than the country at home. || Cô đang thấy Rome dễ chịu.
+- It indicates that Dorothea is more at ease with animals than with the people around her. || Mọi người quanh cô "seemed good".
+E Tin vào lòng biết ơn của ong bắp cày: hình ảnh hài hước cho bản tính luôn nghĩ tốt về người khác.
+#TSP H
+P We are told that the great library at Alexandria was destroyed by fire, and we picture a single dreadful night. **No ancient writer who might have seen such a night describes it.** What the sources record instead is a long unraveling: scholars expelled by one king, a warehouse near the docks burned by accident, salaries cut off, a branch collection scattered. Papyrus must be recopied every few generations or it crumbles. A library that is no longer paid for will vanish without the help of a flame.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It casts doubt on a familiar image and so prepares for a different account of a loss.
+- It points to a gap in the evidence that prevents historians from explaining a loss. || Đoạn sau đưa ra lời giải thích từ nguồn sử liệu.
+- It criticizes ancient writers for having failed to record an event of importance. || Ý là sự kiện đó có lẽ không xảy ra như ta tưởng.
+- It supports the claim that a single event was chiefly responsible for a loss. || Ngược lại.
+E Hình ảnh "một đêm khủng khiếp" không có nhân chứng; phần sau: thư viện tàn dần vì thiếu tiền và người chép.
+#CTC H
+P1 Philosopher Rowan Pike holds that we should judge an action by its consequences alone. A lie that saves a life is not a regrettable necessity; it is simply right, and the liar has nothing to regret.
+P2 A woman who has lied to save a life may know that she did right and still wish that she had not had to. Is she confused? I think that she has seen something. To choose the better of two courses is not to make the worse one vanish, or to cancel what was owed to the person deceived.
+Q Based on the texts, on which point would the author of Text 2 most likely disagree with Pike?
++ Whether a person who has acted rightly can have reason for regret
+- Whether it is ever permissible to tell a lie in order to save a life || Cả hai đều cho là đúng khi nói dối cứu người.
+- Whether a person can know in advance what an action will bring about || Không ai bàn việc biết trước.
+- Whether a lie that saves a life is better than telling the truth would be || Text 2: "she did right", "the better of two courses".
+E Pike: "nothing to regret". Text 2: vẫn có điều đáng tiếc, vì món nợ với người bị lừa không mất đi.
+#CID H
+P The following text is from Sinclair Lewis's 1920 novel Main Street. Carol has lived for some time in the small town of Gopher Prairie. She reflected that she did not know whether the people liked her. She had gone to the women at afternoon-coffees, to the merchants in their stores, with so many outpouring comments and whimsies that she hadn't given them a chance to betray their opinions of her. The men smiled—but did they like her? She was lively among the women—but was she one of them? She could not recall many times when she had been admitted to the whispering of scandal which is the secret chamber of Gopher Prairie conversation.
+Q Based on the text, what does Carol come to realize?
++ Her own eagerness may have kept her from learning how she is regarded.
+- The women of the town have been spreading scandalous rumors about her. || Cô không được nghe chuyện thì thầm, không phải biết họ nói về mình.
+- The men of the town are more sincere than the women in their liking for her. || "The men smiled—but did they like her?": cô cũng nghi ngờ họ.
+- She has been admitted to the friendship of the women but not to that of the men. || Cô không chắc mình là "one of them".
+E "With so many outpouring comments and whimsies that she hadn't given them a chance to betray their opinions of her": cô nói nhiều quá nên không biết người ta nghĩ gì.
+#CID H
+P When a volcano destroyed the capital of a small island, most residents left. Those who remained moved north, and with them went the names of their streets. A lane in the new settlement might be called after one that lay under twelve meters of ash, though it ran in another direction and led to different doors. Visitors found the practice confusing. Residents did not. A street name, one of them remarked, had never been a way of finding a street; it was a way of finding one another.
+Q Which choice best states the main idea of the text?
++ The residents reused old street names because the names preserved ties among people and not merely locations.
+- The residents reused old street names because they expected to return one day to the capital that they had left. || Không nói mong trở về.
+- The residents found it difficult to agree on names for the streets of the settlement that they built in the north. || Không có bất đồng.
+- The residents disagreed with visitors about whether the new settlement resembled the capital that had been lost. || Khách thấy khó hiểu tên đường, không tranh luận về sự giống nhau.
+E Câu cuối: tên đường là cách "finding one another": giữ mối liên hệ giữa người với người.
+#COT H
+P Literary scholar Deborah Lin argues that the poet's use of dashes was a deliberate system, in which dashes of different lengths marked pauses of different lengths, and not, as early editors believed, a habit of careless handwriting.
+Q Which finding, if true, would most directly support Lin's argument?
++ In clean copies that the poet made of a poem years apart, dashes of the same lengths appear in the same places.
+- In letters to friends, the poet used dashes almost as often as she did in poems and seldom used any other mark. || Dùng nhiều trong thư có thể chỉ là thói quen.
+- In poems published in her lifetime, the poet's dashes were replaced with commas by editors who had not asked her. || Nói về biên tập viên, không về chủ ý của bà.
+- In handbooks of the period, dashes are recommended as a means of marking pauses in passages meant to be spoken. || Quy ước chung, không chứng minh bà phân biệt độ dài.
+E Chép lại cách nhau nhiều năm mà gạch vẫn đúng chỗ, đúng độ dài: có hệ thống, không phải cẩu thả.
+#COT H
+P Shakespeare's Macbeth is a tragedy written around 1606. A student claims that late in the play Macbeth comes to regard human life as an empty performance.
+Q Which quotation from Macbeth most effectively illustrates the student's claim?
++ "Life's but a walking shadow, a poor player / That struts and frets his hour upon the stage / And then is heard no more."
+- "I have almost forgot the taste of fears; / The time has been, my senses would have cool'd / To hear a night-shriek" || Nói về việc quen với nỗi sợ.
+- "I 'gin to be aweary of the sun, / And wish the estate o' the world were now undone." || Mệt mỏi với đời, nhưng không có hình ảnh diễn kịch.
+- "My way of life / Is fall'n into the sere, the yellow leaf" || Nói về tuổi già, không phải màn diễn trống rỗng.
+E "A poor player that struts and frets his hour upon the stage": đời người là vai diễn chốc lát rồi tắt.
+#COQ X
+G bar
+T Mean Number of Seeds Eaten per Tray by Mice
+R Location|Moonlit nights|Dark nights
+R Open ground|6|21
+R Under bushes|24|25
+P Desert mice eat fewer seeds on moonlit nights. One hypothesis holds that moonlight itself makes seeds harder for the mice to smell or handle; another, that the mice avoid being seen by owls. To decide between them, ecologists set out trays of seeds on open ground and under bushes. The results favor the second hypothesis: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ moonlight reduced the seeds eaten on open ground from 21 to 6 but made almost no difference under bushes, where the mice ate 25 on dark nights and 24 on moonlit ones.
+- on moonlit nights, the mice ate an average of 24 seeds from trays under bushes, which is about as many as they ate from trays on open ground on nights that were dark. || So hai điều kiện lệch nhau, không cô lập tác động của ánh trăng.
+- on open ground, the mice ate an average of 21 seeds per tray on dark nights but only 6 on nights when there was moonlight, a reduction of more than two-thirds. || Cả hai giả thuyết đều dự đoán kết quả này.
+- whether or not there was moonlight, the mice ate more seeds from the trays under bushes than from those on open ground, where owls would have been able to see them. || Đúng nhưng không cho thấy ánh trăng chỉ có tác động ở chỗ trống.
+E Nếu ánh trăng tự nó gây khó thì dưới bụi cũng phải giảm. Dưới bụi (cú không thấy) không giảm: chuột sợ bị nhìn thấy.
+#INF H
+P A printer in the 1640s boasted that his almanac had foretold a great storm. Historians have found the almanac, and it does contain the prediction. They have also found eleven others that the same man printed for the same year under different names. Each predicts a storm in a different month. The printer's boast, then, was ______
++ true of the almanac that he named but misleading about his ability to predict.
+- false, because the almanac in question did not mention a storm of any kind. || "It does contain the prediction".
+- evidence that he had learned to read signs of the weather that others missed. || In đủ mười hai tháng thì thế nào cũng trúng.
+- intended to draw attention away from storms that he had failed to predict. || Không có thông tin về các trận bão khác.
+E Mười hai cuốn, mỗi cuốn đoán bão một tháng: một cuốn phải trúng. Lời khoe đúng nghĩa đen mà lừa về tài đoán.
+#INF X
+P Theorists have long asked why peacocks bear tails that make them slower and more visible to tigers. One answer is that the tail is an honest advertisement: only a healthy male can afford such a burden, and so a female who chooses the longest tail chooses good health. Suppose, however, that a cheap trick arose by which a sickly male could grow a long tail at no cost to himself. Within some generations, by this theory, females would no longer be expected to ______
++ gain anything by preferring males with long tails.
+- be able to tell long tails apart from short ones. || Thuyết không nói về khả năng nhìn.
+- produce sons whose tails were as long as their fathers'. || Không phải hệ quả của lập luận.
+- choose mates that were less visible to tigers than others. || Không phải điều con mái đang làm theo thuyết này.
+E Đuôi dài có ích cho con mái chỉ vì nó TỐN KÉM nên báo đúng sức khỏe. Hết tốn kém thì hết thông tin, chọn đuôi dài chẳng được gì.
+#BOU M
+P Chemist Alice Ball was only twenty-three when she developed the first effective treatment for leprosy, but she died before she could publish her ______ credit went for years to the president of her college.
++ results, and the
+- results and the || Hai mệnh đề độc lập nối bằng and cần dấu phẩy.
+- results, the || Comma splice.
+- results the || Hai câu dính liền.
+E Mệnh đề độc lập + , and + mệnh đề độc lập.
+#BOU H
+P The museum returned the bronze to Nigeria in 2022, a decision that its trustees had debated for ______ it then invited Nigerian curators to choose what would hang in the empty case.
++ years;
+- years, || Hai mệnh đề độc lập nối bằng phẩy, thêm "then" không đủ.
+- years || Hai câu dính liền.
+- years: which || Cấu trúc which sai.
+E Mệnh đề độc lập thứ hai "it then invited": cần chấm phẩy.
+#BOU H
+P The sentence that lawyers have quoted most often from the judge's ______ "We are not final because we are infallible"—was, according to her clerk, added at the last minute.
++ opinion—
+- opinion, || Phần chèn đóng bằng gạch ngang, phải mở bằng gạch ngang.
+- opinion; || Chấm phẩy cắt chủ ngữ khỏi động từ was.
+- opinion: || Mở bằng hai chấm thì không đóng bằng gạch ngang giữa câu.
+E Cặp gạch ngang bao phần chèn là câu trích.
+#BOU H
+P Early accounts of the region are full of admiration for its fruit, which seemed to grow without human help. Few of the travelers who described the valley's "wild" ______ the trees had been planted, pruned, and grafted for a thousand years.
++ orchards understood that
+- orchards understood, that || Không đặt phẩy trước mệnh đề that làm tân ngữ.
+- orchards, understood that || Phẩy cắt chủ ngữ khỏi động từ.
+- orchards understood: that || Hai chấm cắt động từ khỏi tân ngữ.
+E Chủ ngữ "Few of the travelers who described..." + understood that: không dấu câu.
+#FSS H
+P The council's decision to close the two smallest schools, which was announced without warning and which parents have since challenged in court, ______ families in every part of the district.
++ has angered
+- have angered || Chủ ngữ là decision (số ít).
+- angering || Câu thiếu động từ chính.
+- are angering || Số nhiều.
+E Bỏ hai mệnh đề which: "The council's decision... has angered".
+#FSS H
+P The evening had been noisy, and no one had paid much attention to the walls. Only after the last guests had gone ______ that the portrait over the fireplace was missing.
++ did the owner notice
+- the owner noticed || "Only after..." đứng đầu câu đòi đảo ngữ.
+- the owner did notice || Chưa đảo trợ động từ lên trước chủ ngữ.
+- noticed the owner || Đảo sai: cần trợ động từ did.
+E Only after + mệnh đề ở đầu: đảo ngữ did + chủ ngữ + động từ.
+#FSS H
+P Ancient writers did not always separate what had happened from what ought to have been said. Less a historian than a storyteller, ______
++ Livy gave his Roman heroes speeches that no one could have recorded.
+- Livy's Roman heroes were given speeches that no one could have recorded. || Chủ ngữ là heroes, không phải Livy.
+- speeches that no one could have recorded were given by Livy to his heroes. || Chủ ngữ là speeches.
+- the speeches of Livy's Roman heroes could not have been recorded by anyone. || Chủ ngữ là speeches.
+E "Less a historian than a storyteller" tả Livy, nên Livy đứng ngay sau dấu phẩy.
+#TRA H
+P Reviewers often say that the actor disappears into his roles. The compliment is meant to be the highest that an actor can receive. ______ there is something odd about praising an artist for leaving no trace of himself.
++ And yet
+- Hence || Lời khen cao nhất không dẫn tới sự kỳ lạ.
+- In other words, || Câu sau nghi ngờ, không diễn đạt lại.
+- For example, || Không phải ví dụ.
+E Lời khen lớn, vậy mà có gì đó lạ: And yet.
+#TRA H
+P The island's lizards were once thought to be a single species, since all of them look alike. Genetic tests have divided them into five, some of which parted ways three million years ago. Resemblance, ______ is a poor guide to relationship.
++ evidently,
+- by contrast, || Câu sau rút ra bài học từ câu trước, không đối lập.
+- for instance, || Đây là kết luận chung, không phải ví dụ.
+- nonetheless, || Kết luận thuận theo bằng chứng.
+E Từ bằng chứng rút kết luận: rõ ràng là giống nhau chưa chắc họ hàng.
+#TRA H
+P The town voted against the new bridge in 1965 and again in 1971. Each time, opponents warned that it would bring traffic, noise, and strangers. The bridge was finally built in 1980. The traffic came, and so did the noise. The strangers, ______ turned out to be mostly the townspeople's own children, coming home for the weekend.
++ though,
+- therefore, || Không phải hệ quả của tiếng ồn.
+- in addition, || "Strangers" không phải mục thêm; câu chuyển sang bàn riêng về họ.
+- similarly, || Khác với hai điều kia: điều này không đúng như lời cảnh báo.
+E Lời cảnh báo về traffic và noise đều đúng, nhưng "strangers" hoá ra lại là con em trong thị trấn: hai vế trái ngược nên cần though.
+#SYN H
+N The Wari culture flourished in Peru before the Inca.
+N Archaeologists excavated a Wari brewery at a site called Cerro Baúl.
+N It could produce about 1,800 liters of chicha, a kind of beer, at a time.
+N The site has no spring, so water had to be carried up a steep mountain.
+N When the Wari left the site, they burned the brewery and threw their cups into the fire.
+Q The student wants to emphasize the effort that the Wari were willing to make in order to brew at Cerro Baúl. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ To make about 1,800 liters of chicha at a time, the Wari carried water up a steep mountain to a brewery at a site without a spring.
+- The Wari, who flourished in Peru before the Inca, brewed chicha at Cerro Baúl and drank it from cups that archaeologists have since excavated. || Không cho thấy công sức.
+- When the Wari left Cerro Baúl, they burned the brewery at which they had made about 1,800 liters of chicha at a time and threw in their cups. || Nói về lúc rời đi.
+- Archaeologists working at Cerro Baúl excavated a brewery in which the Wari, a culture older than the Inca, made a kind of beer called chicha. || Chỉ giới thiệu.
+E Công sức: gánh nước lên núi dốc vì không có suối, để nấu 1.800 lít.
+#SYN H
+N In 1928, Alexander Fleming noticed that a mold had killed bacteria in a dish.
+N He named the substance that it produced penicillin.
+N He could not purify the substance and turned to other work.
+N In 1939, Howard Florey and Ernst Chain led a team that began to purify it.
+N Norman Heatley, a member of the team, designed equipment from bookshelves and bedpans.
+N The first patient was treated in 1941.
+Q The student wants to argue that the development of penicillin as a medicine depended on more than Fleming's observation. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Fleming noticed penicillin in 1928 but could not purify it; only after Florey, Chain, and Heatley's team took up the problem was a patient treated, in 1941.
+- In 1928, Fleming noticed that a mold in a dish had killed bacteria, and he gave the name penicillin to the substance that the mold had produced in the dish. || Chỉ có Fleming.
+- Heatley, who belonged to a team led by Florey and Chain, designed equipment out of bookshelves and bedpans, and the team's first patient was treated in 1941. || Không nhắc phần của Fleming nên không thấy "more than".
+- Between 1928, when Fleming noticed that a mold had killed bacteria, and 1941, when the first patient was treated with penicillin, thirteen years went by. || Chỉ nói thời gian, không nói nhờ ai.
+E "More than Fleming's observation": quan sát của ông + việc ông dừng lại + công của nhóm sau.

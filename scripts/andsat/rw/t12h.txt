@@ -1,0 +1,217 @@
+#WIC M
+P The philosopher wrote as though ______ were a form of courtesy. Where others would have taken a page to announce what they meant to argue, she argued it, thanked no one, and stopped.
++ brevity
+- candor || Thẳng thắn: phần giải thích nói về độ ngắn.
+- humility || Khiêm nhường: "thanked no one" không cho thấy điều này.
+- repetition || Lặp lại: ngược.
+E Người khác cần một trang, bà nói luôn rồi dừng: ngắn gọn, brevity.
+#WIC H
+P Forecasters can say with confidence that a major earthquake will strike the region within a century, but this knowledge is less ______ than it sounds. It tells a builder how strong to make a wall; it does not tell a family whether to sleep at home tonight.
++ actionable
+- alarming || Đáng sợ: phần sau bàn nó dùng được cho việc gì.
+- disputed || Bị tranh cãi: "with confidence".
+- technical || Mang tính kỹ thuật: không phải điểm được giải thích.
+E Dùng được cho thợ xây, không dùng được cho gia đình tối nay: ít hữu ích để hành động, actionable.
+#WIC H
+P The emperor's letters to his generals are full of commands; his letters to his gardener are full of questions. It is in the second group that the historian finds him ______, a man who wanted to know why the pears had failed and who believed that someone other than himself might be able to tell him.
++ teachable
+- imperious || Hống hách: hợp với thư gửi tướng, không phải nhóm này.
+- inscrutable || Khó hiểu: ở đây ông rất rõ ràng.
+- vindictive || Hay trả thù: không có dấu hiệu.
+E Hỏi vì sao, tin người khác biết hơn mình: chịu học hỏi, teachable.
+#WIC H
+P Because the fossil combines the skull of one kind of animal with the limbs of another, its first describers were suspected of ______. A second specimen, found with every bone in place, has cleared them.
++ fabrication
+- plagiarism || Đạo văn: không liên quan tới xương ghép.
+- negligence || Cẩu thả: "suspected... cleared" bởi mẫu thứ hai nguyên vẹn chứng tỏ con vật có thật, tức là nghi ngờ bịa.
+- favoritism || Thiên vị: không liên quan.
+E Đầu con này, chân con kia: bị ngờ là ghép giả. Mẫu thứ hai nguyên vẹn minh oan: fabrication = ngụy tạo.
+#WIC X
+P Economists who study happiness are sometimes accused of measuring the unmeasurable. The charge is less ______ than those who bring it suppose. Temperature, too, was once only a feeling, and the first thermometers were calibrated by asking people whether they were warm.
++ damning
+- flattering || Tâng bốc: lời buộc tội thì vốn không khen.
+- familiar || Quen thuộc: ví dụ nhiệt kế không bàn điều này.
+- intelligible || Dễ hiểu: lời buộc tội dễ hiểu, chỉ là không nặng như tưởng.
+E Nhiệt độ từng cũng chỉ là cảm giác mà vẫn đo được: lời buộc tội không nặng ký như người ta nghĩ: damning.
+#TSP H
+P The following text is from F. Scott Fitzgerald's 1922 novel The Beautiful and Damned. Anthony has been quarreling with Gloria. She turned to him and smiled, and as he saw her smile every rag of anger and hurt vanity dropped from him—as though his very moods were but the outer ripples of her own, as though emotion rose no longer in his breast unless she saw fit to pull an omnipotent controlling thread.
+Q Which choice best describes the function of the comparisons at the end of the text?
++ They stress how completely one character's feelings are governed by another's.
+- They suggest that one character is aware that he is being deliberately deceived. || Không nói có lừa dối.
+- They indicate that one character's anger is likely to return as quickly as it left. || Không nói về tương lai.
+- They show that one character finds the moods of another impossible to understand. || Trọng tâm là bị chi phối, không phải khó hiểu.
+E "His very moods were but the outer ripples of her own", sợi dây điều khiển toàn năng: cảm xúc anh hoàn toàn theo cô.
+#TSP X
+P Every textbook of statistics warns that correlation is not causation, and every student learns to repeat it. The slogan is true. **It has also become a way of not thinking.** The link between smoking and cancer was, for years, a correlation, and those who profited from doubt were happy to say so. The useful question is never whether a correlation proves a cause, for none does by itself, but what else would have to be true if it did not.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It introduces a reservation about how a sound principle is used, which the text goes on to illustrate and address.
+- It withdraws the preceding judgment by showing that the principle in question is false in certain important cases. || "The slogan is true": không rút lại.
+- It attributes a common failing to students in order to explain why the principle must be taught more carefully. || Không bàn cách dạy; ví dụ là những người hưởng lợi từ sự nghi ngờ.
+- It anticipates an objection that defenders of the principle might raise and that the text then attempts to refute. || Đây là ý của chính tác giả.
+E Nguyên tắc đúng, nhưng bị dùng để khỏi suy nghĩ; ví dụ thuốc lá minh họa, câu cuối đưa câu hỏi hữu ích hơn.
+#CTC X
+P1 A law that is never enforced should be struck from the books. It misleads the citizen, who cannot know whether to obey it, and it tempts the official, who may revive it against someone he dislikes.
+P2 No one in our town has been fined in fifty years for failing to help a neighbor in a flood, though the law requires it. Nor has anyone needed to be. New residents are told of the law, usually with a laugh, within a week of their arrival; and when the river rises they come out with their boats.
+Q Based on the texts, the author of Text 2 would most likely argue that Text 1 fails to consider that a law may
++ shape conduct by expressing what a community expects, even if no one is punished under it.
+- be enforced so rarely that citizens forget it exists until an official chooses to revive it. || Đây là nỗi lo của Text 1.
+- lead citizens to obey it out of fear long after officials have ceased to impose any fines. || Người dân kể luật "with a laugh": không phải vì sợ.
+- be necessary in one community although it would be of no use at all in most of the others. || Text 2 không so các cộng đồng.
+E Luật không phạt ai suốt 50 năm nhưng ai cũng biết và làm theo: luật nói lên điều cộng đồng mong đợi.
+#CID H
+P The following text is from Mary Shelley's 1818 novel Frankenstein. The narrator is alone in a cottage by the sea at night. I felt the silence, although I was hardly conscious of its extreme profundity, until my ear was suddenly arrested by the paddling of oars near the shore, and a person landed close to my house.
+Q Based on the text, what is true about the narrator's experience of the silence?
++ He becomes fully aware of it only when a sound breaks it.
+- He finds it disturbing because he had expected to hear voices. || Không nói ông chờ tiếng người.
+- He welcomes it because it allows him to hear a boat approach. || Không có sự mừng rỡ.
+- He mistakes it for a sign that no one else lives near the shore. || Không có suy đoán ấy.
+E "Hardly conscious of its extreme profundity, until my ear was suddenly arrested by the paddling of oars".
+#CID H
+P Anthropologists who first described gift giving among the islands of the western Pacific were struck by its inefficiency. Men crossed dangerous water to present shell necklaces to partners who would, in time, send them on to someone else. No necklace was kept for long, and none was of any use. Later observers have pointed out that the canoes carried other cargo as well. Pots, yams, and wood were bargained for on the beaches while the necklaces were being ceremonially exchanged. The shells bought nothing; they made it safe to land.
+Q According to the text, what did the exchange of necklaces accomplish?
++ It established relations under which ordinary trade could take place.
+- It allowed traders to obtain pots, yams, and wood at lower prices. || "The shells bought nothing".
+- It gave traders an opportunity to show how much wealth they owned. || Không giữ vòng lâu, không nói khoe của.
+- It distracted partners from the bargaining that went on nearby. || Không có ý đánh lạc hướng.
+E "The shells bought nothing; they made it safe to land": quà tạo quan hệ, nhờ đó buôn bán được.
+#COT H
+P Ecologist Freya Holm argues that the return of sea otters to a stretch of coast allowed kelp forests to recover there, because otters eat the sea urchins that feed on kelp.
+Q Which finding, if true, would most seriously weaken Holm's argument?
++ Kelp began to recover along the coast several years before the otters returned, just after a disease had killed most of the urchins.
+- Kelp recovered more slowly along parts of the coast where the water was deep than along parts of it where the water was shallow. || Tốc độ khác nhau theo độ sâu không bác vai trò của rái cá.
+- Otters along the coast were found to eat crabs and clams as well as urchins, especially during the months when urchins were scarce. || Vẫn ăn cầu gai, chỉ là không chỉ có thế.
+- Urchins were found in large numbers along a neighboring stretch of coast to which otters had not returned and where there was little kelp. || Ủng hộ Holm.
+E Yếu tố thời gian: tảo hồi phục TRƯỚC khi rái cá về, và có nguyên nhân khác (bệnh diệt cầu gai).
+#COT H
+P Oscar Wilde's 1891 novel The Picture of Dorian Gray portrays a man who pursues pleasure without regard for its consequences. A student argues that the novel presents Dorian as valuing some experiences more for the memory of them than for the enjoyment they gave at the time.
+Q Which quotation from the novel most effectively illustrates the student's argument?
++ "There were sins whose fascination was more in the memory than in the doing of them"
+- "A dim sense of having taken part in some strange tragedy came to him once or twice, but there was the unreality of a dream about it" || Ký ức mờ nhạt, không nói quý nó hơn trải nghiệm.
+- "It was a thing to be driven out of the mind, to be drugged with poppies, to be strangled lest it might strangle one itself" || Muốn quên, không muốn nhớ.
+- "He was dimly conscious that entirely fresh influences were at work within him" || Nói về ảnh hưởng mới.
+E "More in the memory than in the doing": ký ức hấp dẫn hơn chính việc làm.
+#COQ X
+G line
+T Average Test Score by Hours of Study
+R Hours|Students who chose their hours|Students assigned their hours
+R 1|72|58
+R 3|74|67
+R 5|75|76
+R 7|73|83
+P When researchers let students decide how long to study, scores were almost unrelated to hours. A newspaper concluded that studying does little good. The researchers objected that students who find a subject hard tend to study longer, which can hide the benefit of study. To test this, they assigned hours to other students at random. The result supports their objection: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ among students assigned their hours, average scores climbed from 58 at one hour to 83 at seven, whereas among those who chose, scores stayed between 72 and 75.
+- among students who chose their hours, those who studied for seven hours had an average score of 73, only one point higher than those who studied for one hour. || Chỉ là kết quả mà tờ báo dựa vào.
+- at five hours of study, the average scores of the two groups were nearly the same, at 75 for students who chose their hours and 76 for students who were assigned them. || Một điểm giao nhau, không cho thấy tác dụng của việc học.
+- at one hour of study, students who had chosen their hours had an average score of 72, whereas those who had been assigned a single hour had an average of only 58. || Chỉ một mốc, chưa cho thấy điểm tăng theo giờ học.
+E Cần cả hai đường: tự chọn thì phẳng (72 tới 75), phân ngẫu nhiên thì dốc lên (58 tới 83): tác dụng của việc học đã bị che.
+#INF H
+P The oldest wooden buildings in one region are churches, and visitors often conclude that its medieval builders lavished their skill on religion and neglected everything else. Yet the region's farmers left wills, and the wills describe carved barns and painted houses that their owners plainly prized. Barns were taken apart for their timber when farming changed. Houses burned, or were rebuilt to suit a new fashion. A church, however, belonged to no one who could sell it. That only churches survive tells us, therefore, ______
++ which buildings were kept and not which ones were well made.
+- that churches were built of better timber than houses were. || Gỗ chuồng trại còn được tháo để dùng lại; không nói gỗ nhà thờ tốt hơn.
+- how much more farmers gave to churches than to their heirs. || Không có thông tin.
+- when the region's farmers stopped building with timber. || Không có mốc thời gian.
+E Thứ còn lại phản ánh điều kiện được giữ, không phản ánh tay nghề: lỗi chọn mẫu sống sót.
+#INF X
+P Researchers taught one group of rats to run a maze and then found that the rats' offspring learned the same maze faster than other young rats did. It looked as if the skill had been inherited. But the trained mothers, it was noticed, licked and groomed their young more than untrained mothers did. The researchers therefore exchanged the litters at birth, so that the young of trained mothers were raised by untrained ones and the reverse. If the skill were inherited, the young of trained mothers should have kept their advantage. Instead, the advantage was found in the rats that ______
++ had been raised by trained mothers, whichever mothers had given birth to them.
+- had been born to trained mothers, whichever mothers had later raised them. || Đây là kết quả nếu kỹ năng DI TRUYỀN; "Instead" báo kết quả trái lại.
+- had been both born to trained mothers and afterward raised by trained mothers. || Sau khi đổi lứa thì không con nào thuộc cả hai nhóm.
+- had been raised by untrained mothers after being born to untrained mothers. || Đã đổi lứa nên nhóm này không tồn tại, và nó không có lợi thế.
+E "Instead" phủ định dự đoán di truyền: lợi thế đi theo người mẹ NUÔI, tức là do chăm sóc.
+#BOU M
+P The orchestra's oldest member, a bassoonist of ninety-one, has played under eleven ______ he remembers only three of them, he says, with any pleasure. The rest, he adds, were in too great a hurry.
++ conductors;
+- conductors, || Comma splice.
+- conductors || Hai câu dính liền.
+- conductors, of whom || "Of whom he remembers only three of them" thừa of them.
+E Hai mệnh đề độc lập: chấm phẩy.
+#BOU H
+P New words arrive in the language faster than any committee can judge them. The dictionary's editors debated for a month whether to include the ______ in the end, a single letter from a retired sailor persuaded them.
++ word;
+- word, || Comma splice.
+- word || Hai câu dính liền, dễ đọc nhầm "the word in the end".
+- word: and || Hai chấm rồi and là sai.
+E "In the end" mở đầu mệnh đề độc lập thứ hai: chấm phẩy đứng trước.
+#BOU H
+P Physicist Ibn Sahl described the bending of light in a treatise written around 984, more than six hundred years before the work of the very ______ whose name the law now bears.
++ astronomer
+- astronomer, || Mệnh đề whose ở đây xác định người nào, không ngăn bằng phẩy.
+- astronomer; || Mệnh đề whose không đứng sau chấm phẩy.
+- astronomer: || Hai chấm cắt danh từ khỏi mệnh đề bổ nghĩa.
+E "The very astronomer whose name the law now bears": mệnh đề hạn định cho biết là ai, nên không có dấu phẩy.
+#BOU H
+P The island's three ______ Halla, whose crater holds a lake; Sanbang, which rises beside the sea; and Seongsan, where crowds gather at dawn—draw more visitors than its beaches do.
++ peaks—
+- peaks: || Mở bằng hai chấm thì không đóng bằng gạch ngang giữa câu.
+- peaks, || Phẩy không cân với gạch ngang đóng và lẫn với danh sách có chấm phẩy.
+- peaks; || Chấm phẩy cắt chủ ngữ khỏi động từ draw.
+E Cặp gạch ngang bao danh sách chèn giữa chủ ngữ peaks và động từ draw.
+#FSS H
+P The new edition of the letters, which restores passages that the poet's sister had crossed out and adds notes by three scholars, ______ readers to see for the first time how often the two quarreled.
++ allows
+- allow || Chủ ngữ là edition (số ít).
+- allowing || Câu thiếu động từ chính.
+- to allow || Câu thiếu động từ chính.
+E Bỏ mệnh đề which: "The new edition... allows readers to see".
+#FSS H
+P The physicist's notebooks contain sketches of machines that no one of her time could have built, and among them ______ a drawing of something very like a modern battery.
++ is
+- are || Chủ ngữ đứng sau là a drawing (số ít).
+- were || Số nhiều.
+- being || Không phải động từ chia.
+E Đảo ngữ: "among them is a drawing".
+#FSS H
+P The staff of a great dictionary do not measure their progress in pages. Having spent eleven years on a single dictionary entry, ______
++ the editor could be forgiven for taking the rest of the week off.
+- it was forgivable that the editor took the rest of the week off. || "It" không phải người bỏ ra 11 năm.
+- the rest of the week off was something the editor had earned. || "The rest of the week" không làm việc đó.
+- the editor's decision to take the rest of the week off was forgivable. || Chủ ngữ là decision, không phải the editor.
+E Người bỏ ra mười một năm là the editor.
+#TRA H
+P The explorers' own journals record that they were lost for most of the winter. The official history, published a year later, says that they "chose to remain" in the valley in order to study its birds. ______ the journals do not mention a single bird.
++ Tellingly,
+- Accordingly, || Lịch sử chính thức không khiến nhật ký không nhắc tới chim.
+- Similarly, || Hai nguồn trái nhau.
+- Afterward, || Nhật ký viết trước, không phải sau.
+E Chi tiết vạch trần lời nói dối: điều này nói lên tất cả: Tellingly.
+#TRA H
+P Some translators hold that a translation should read as though it had been written in the reader's own language. Others would have the reader feel, in every sentence, the strangeness of the original. Most working translators, ______ do a little of each and are scolded by both sides.
++ in practice,
+- as a result, || Làm mỗi thứ một ít không phải hệ quả của hai lý thuyết.
+- for example, || Đa số này không thuộc hẳn phe nào nên không phải ví dụ.
+- in other words, || Không diễn đạt lại hai quan điểm.
+E Hai lý thuyết đối nhau, còn trên thực tế thì pha trộn: in practice.
+#TRA H
+P No one has ever seen a wild eel lay eggs. Eels are known to leave the rivers of Europe each autumn and to swim toward the Sargasso Sea, and newborn eels are found drifting there each spring. ______ it is all but certain that they breed in that sea, though the event itself has gone unwitnessed since Aristotle first wondered about it.
++ From this,
+- Despite this, || Hai dữ kiện ủng hộ kết luận, không cản trở.
+- Besides this, || Câu sau là kết luận, không phải thông tin thêm.
+- Unlike this, || Không so sánh hai vật.
+E Đi về đó mùa thu, con non ở đó mùa xuân: TỪ ĐÓ suy ra chúng sinh sản ở đấy.
+#SYN H
+N The Great Zimbabwe ruins are in southern Africa.
+N The city's stone walls were built without mortar between about 1100 and 1450.
+N In the late 1800s, some European writers claimed that foreigners had built the city.
+N In 1905, archaeologist David Randall-MacIver concluded that it was built by Africans.
+N In 1929, archaeologist Gertrude Caton-Thompson reached the same conclusion after more careful excavation.
+N Today, no archaeologist disputes it.
+Q The student wants to emphasize that Caton-Thompson's work confirmed an earlier conclusion. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Caton-Thompson's more careful excavation in 1929 bore out what Randall-MacIver had concluded in 1905: that Africans had built Great Zimbabwe.
+- In 1929, Caton-Thompson excavated Great Zimbabwe and concluded that it had been built by Africans and not, as some had claimed, by foreigners. || Không nhắc kết luận trước đó của Randall-MacIver.
+- Although some European writers had claimed in the late 1800s that foreigners built Great Zimbabwe, no archaeologist makes such a claim today. || Không nhắc hai nhà khảo cổ.
+- Randall-MacIver and Caton-Thompson were archaeologists who worked at Great Zimbabwe, a city whose stone walls had been built without any mortar. || Không nêu kết luận.
+E "Confirmed an earlier conclusion": kết luận 1905 + khai quật 1929 cho cùng kết quả.
+#SYN H
+N Emily Warren Roebling's husband was the chief engineer of the Brooklyn Bridge.
+N In 1872, he became too ill to visit the site.
+N She carried his instructions to the workers every day for eleven years.
+N She studied mathematics and the strength of materials.
+N Many people came to believe that she was the bridge's real designer.
+N In 1883, she was the first person to cross the finished bridge by carriage.
+Q The student wants to explain why some people came to think of Roebling as the designer of the bridge. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because Roebling had studied engineering subjects and brought instructions to the workers daily for eleven years, many believed that she had designed the bridge.
+- Roebling, whose husband was the chief engineer of the Brooklyn Bridge, became in 1883 the first person to cross the finished bridge by carriage. || Không giải thích niềm tin ấy.
+- When her husband became too ill to visit the site in 1872, Roebling, whom many believed to be the real designer, began to study mathematics. || Có nhắc niềm tin nhưng không nêu nó là do đâu.
+- Many people believed that Roebling, and not her husband, was the real designer of the Brooklyn Bridge, which was finished and opened in 1883. || Nêu niềm tin, không nêu lý do.
+E "Why": có kiến thức + ngày nào cũng ra công trường truyền lệnh suốt 11 năm.

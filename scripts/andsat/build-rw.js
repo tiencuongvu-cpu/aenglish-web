@@ -3,8 +3,8 @@ const STEM={WIC:'Which choice completes the text with the most logical and preci
 let perm=[0,1,2,3];const out={},err=[];const seen=new Map();
 for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort()){const set=f.slice(0,-4);out[set]=[];
  fs.readFileSync(path.join(dir,f),'utf8').split(/^#/m).slice(1).forEach((b,i)=>{const L=b.trim().split('\n');const [skill,d]=L[0].trim().split(' ');const id=`r.${set}.${i+1}`;const q={id,sec:'R',skill,d,p:'',q:'',ch:[],e:''};
-  for(const l of L.slice(1)){const m=l.match(/^(P1|P2|P|Q|T|R|N|K|E|\+|-) (.*)$/);if(!m){err.push(id+' line? '+l);continue}const[,t,v]=m;
-   if(t==='P')q.p=v;else if(t==='P1')q.p1=v;else if(t==='P2')q.p2=v;else if(t==='Q')q.q=v;else if(t==='T')q.tt=v;else if(t==='R')(q.rows=q.rows||[]).push(v.split('|'));else if(t==='N')(q.notes=q.notes||[]).push(v);else if(t==='K')q.think=v;else if(t==='E')q.e=v;
+  for(const l of L.slice(1)){const m=l.match(/^(P1|P2|P|Q|T|G|R|N|K|E|\+|-) (.*)$/);if(!m){err.push(id+' line? '+l);continue}const t=m[1],v=t[0]==='P'?m[2].replace(/\\n/g,'\n'):m[2];
+   if(t==='P')q.p=v;else if(t==='P1')q.p1=v;else if(t==='P2')q.p2=v;else if(t==='Q')q.q=v;else if(t==='T')q.tt=v;else if(t==='G')q.g=v;else if(t==='R')(q.rows=q.rows||[]).push(v.split('|'));else if(t==='N')(q.notes=q.notes||[]).push(v);else if(t==='K')q.think=v;else if(t==='E')q.e=v;
    else if(t==='+')q.ch.unshift({t:v.trim(),why:''});else{const[a,w]=v.split(' || ');if(!w)err.push(id+' no why');q.ch.push({t:a.trim(),why:w})}}
   if(!q.q)q.q=STEM[skill];if(!q.q)err.push(id+' no stem');if(q.ch.length!==4)err.push(id+' choices '+q.ch.length);if(new Set(q.ch.map(c=>c.t)).size!==4)err.push(id+' dup choice');if(!q.e)err.push(id+' no E');if(!'EMHX'.includes(d))err.push(id+' diff');
   if(q.q===STEM[skill]&&skill!=='FSS'&&(q.p.match(/______/g)||[]).length!==1)err.push(id+' blank');

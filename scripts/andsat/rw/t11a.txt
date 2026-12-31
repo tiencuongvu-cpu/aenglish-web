@@ -1,0 +1,214 @@
+#WIC E
+P Most tourists hurry through the first room of the palace on their way to the throne. The guide always asks them to ______ there for a minute and look up, because the ceiling, painted by a boy of nineteen, is the finest thing in the building.
++ pause
+- argue || Cãi nhau: không liên quan.
+- assemble || Tập hợp: họ đã đi cùng nhau; ý là dừng lại để ngắm.
+- compete || Thi đấu: không liên quan.
+E Trái với "hurry": dừng lại một phút, pause.
+#WIC M
+P Although squirrels bury thousands of nuts each autumn, they recover only some of them. The rest are not entirely ______. Many of them sprout in the spring, and whole groves of oak are thought to have begun as meals that someone forgot.
++ wasted
+- edible || Ăn được: câu sau nói về việc nảy mầm.
+- hidden || Chúng đúng là bị giấu.
+- identical || Giống hệt nhau: không liên quan.
+E Hạt bị quên vẫn mọc thành rừng sồi: không hẳn là phí, wasted.
+#WIC M
+P The engineer's reports were written in so plain a style that some colleagues thought them naive. She was untroubled. A bridge, she used to say, is built by people who are cold and tired, and a sentence that must be read twice is a ______.
++ hazard
+- luxury || Xa xỉ: không nói được mối nguy của câu khó hiểu.
+- triumph || Chiến thắng: ngược.
+- novelty || Điều mới lạ: không liên quan.
+E Người thợ mệt mà đọc nhầm thì nguy hiểm: hazard.
+#WIC H
+P For centuries, historians treated the traveler's account of a city with twelve thousand bridges as proof that he had invented his journey. The number is certainly wrong, but other details once thought ______, such as paper money and black stones that burn, have turned out to be true.
++ fanciful
+- mundane || Tầm thường: không ai nghi chuyện tầm thường.
+- relevant || Liên quan: không khớp với "turned out to be true".
+- verifiable || Kiểm chứng được: ngược.
+E Từng bị coi là bịa, hóa ra thật: fanciful = tưởng tượng.
+#WIC H
+P Conservators are taught that every repair should be ______. Glue that can never be dissolved, or paint that cannot be told from the original, leaves the next generation unable to correct whatever this one gets wrong.
++ reversible
+- inexpensive || Rẻ: không được nhắc tới.
+- imperceptible || Không nhận ra được: chính là điều bị phê phán (sơn không phân biệt nổi).
+- permanent || Vĩnh viễn: ngược.
+E Phải để đời sau sửa lại được: có thể đảo ngược, reversible.
+#TSP M
+P The following text is from Thomas Hardy's 1874 novel Far from the Madding Crowd. Bathsheba, who has inherited a farm, employs Gabriel Oak as a shepherd. Among the multifarious duties which Bathsheba had voluntarily imposed upon herself by dispensing with the services of a bailiff, was the particular one of looking round the homestead before going to bed, to see that all was right and safe for the night. Gabriel had almost constantly preceded her in this tour every evening, watching her affairs as carefully as any specially appointed officer of surveillance could have done; but this tender devotion was to a great extent unknown to his mistress, and as much as was known was somewhat thanklessly received.
+Q Which choice best states the main purpose of the text?
++ To reveal a character's devotion, which the person he serves largely fails to notice
+- To criticize a character for having dismissed a person whose help she had relied on || Không trách việc bỏ người quản lý.
+- To describe the reasons for which a character decided to take charge of her own farm || Chỉ nói bà tự đảm nhiệm, không nêu lý do.
+- To suggest that a character's farm is in greater danger at night than she has realized || Việc đi tuần chỉ là bối cảnh.
+E Gabriel đêm nào cũng đi tuần trước, "this tender devotion was to a great extent unknown to his mistress".
+#TSP M
+P Every spring, tens of thousands of snakes crawl out of limestone dens near the town of Narcisse, in Canada. The road that lies between the dens and the summer marshes once killed ten thousand of them a year. **Biologists did not try to stop the traffic or the snakes.** They dug small tunnels beneath the road and put up low fences that led to the openings. Deaths have fallen by about three-quarters, and the drivers above seldom know that anything is passing underneath.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It emphasizes that the solution described next left both parties free to go on as before.
+- It suggests that the biologists were at first unwilling to do anything about the problem. || Họ đã đào hầm.
+- It explains why so many of the snakes had been killed on the road in the first place. || Nguyên nhân nằm ở câu trước.
+- It identifies two methods that the biologists had tried without success in earlier years. || "Did not try": chưa từng thử.
+E Không cản xe, không cản rắn; đào hầm bên dưới để cả hai tiếp tục.
+#CTC H
+P1 Handwritten letters tell historians what people of the past really thought. In a newspaper a politician performs; in a letter to his sister he confesses.
+P2 Letter writers of the eighteenth century expected to be overheard. A letter was read aloud at breakfast, copied for cousins, and carried in a pocket to be shown to friends. Those who wrote to their sisters knew very well who else would be listening.
+Q Based on the texts, the author of Text 2 would most likely say that Text 1 is mistaken in assuming that
++ letters were written with only the person addressed in mind.
+- politicians wrote more openly in newspapers than in letters. || Text 1 nói ngược lại.
+- historians have paid enough attention to handwritten letters. || Text 1 không nói vậy.
+- brothers and sisters seldom shared the letters they received. || Text 1 không khẳng định điều này.
+E Text 1 coi thư là riêng tư. Text 2: thư được đọc to, chép lại, người viết biết trước nhiều người sẽ nghe.
+#CID E
+P Snowflake Bentley, as his neighbors called him, was a farmer in Vermont who spent his winters photographing snow. He caught the flakes on black velvet, moved them with a feather, and took each picture before the flake could melt. Between 1885 and 1931 he made more than five thousand images. It was his work that gave the public the idea that no two snowflakes are alike.
+Q According to the text, why did Bentley have to work quickly?
++ The snowflakes would soon disappear.
+- His neighbors were waiting for the pictures. || Không được nhắc tới.
+- His hands grew cold in the winter weather. || Không được nhắc tới.
+- The feather could damage the black velvet. || Lông chim dùng để dời bông tuyết.
+E "Took each picture before the flake could melt".
+#CID M
+P The following text is from Kate Chopin's 1899 novel The Awakening. Edna's father is visiting her for a few days. She discovered that he interested her, though she realized that he might not interest her long; and for the first time in her life she felt as if she were thoroughly acquainted with him. He kept her busy serving him and ministering to his wants. It amused her to do so. She would not permit a servant or one of the children to do anything for him which she might do herself. Her husband noticed, and thought it was the expression of a deep filial attachment which he had never suspected.
+Q Based on the text, what does Edna's husband misunderstand?
++ Why Edna takes pleasure in waiting on her father
+- How long Edna's father intends to stay with them || Không có hiểu lầm về thời gian.
+- Whether Edna's father approves of their marriage || Không được nhắc tới.
+- How often Edna has asked her children for help || Bà không để ai làm thay, đó không phải điều ông hiểu sai.
+E Bà làm vì thấy vui ("It amused her to do so"), ông lại tưởng là tình cha con sâu nặng.
+#COT M
+P Physicist Amal Nader proposes that the "singing" heard on certain dunes is produced when grains of nearly equal size slide down together, and that the pitch of the sound depends on the size of the grains.
+Q Which finding, if true, would most directly support both parts of Nader's proposal?
++ Sand sorted by size sang when it slid, with larger grains giving lower notes, but the same sand stopped singing when the sizes were mixed.
+- Sand from singing dunes sang when it slid down a slope in a laboratory, but sand taken from an ordinary beach did not make any sound. || Không cho biết vai trò của kích thước hạt.
+- Dunes in hot, dry regions sing more often than dunes in cool ones do, and their songs last longer on days without any wind at all. || Nói về khí hậu.
+- Large dunes gave lower notes than small dunes did, whether the grains of which they were made were nearly equal in size or not. || Cao độ theo kích thước CỒN, trái với giả thuyết.
+E Hai vế: cần hạt đều (trộn thì tắt tiếng) và cao độ theo cỡ hạt (hạt to, nốt trầm).
+#COT M
+P Emma is an 1815 novel by Jane Austen. A student claims that Austen presents Emma Woodhouse as a person whose fortunate circumstances have given her too high an opinion of herself.
+Q Which quotation from Emma most effectively illustrates the student's claim?
++ "The real evils, indeed, of Emma's situation were the power of having rather too much her own way, and a disposition to think a little too well of herself"
+- "She was the youngest of the two daughters of a most affectionate, indulgent father" || Nêu hoàn cảnh, chưa nói cô tự đánh giá cao mình.
+- "Emma Woodhouse, handsome, clever, and rich, with a comfortable home and happy disposition, seemed to unite some of the best blessings of existence" || Hoàn cảnh may mắn nhưng không có tật tự cao.
+- "Sorrow came—a gentle sorrow—but not at all in the shape of any disagreeable consciousness" || Nói về nỗi buồn nhẹ.
+E "Situation" (hoàn cảnh) + "think a little too well of herself" (tự cao).
+#COQ M
+T Composition of Honey Sold under Three Labels
+R Label|Samples tested|Samples containing added sugar syrup
+R Local|40|2
+R National brand|40|9
+R No origin given|40|23
+P Food scientists tested jars of honey for sugar syrup that had been added to make it go further. They advise shoppers to read the label with care, because the absence of information on it can itself be a warning: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ syrup was found in 23 of the 40 samples whose labels gave no origin, but in only 2 of the 40 that were labeled as local.
+- syrup was found in some samples of every kind, including 2 of the 40 that were labeled as having been made locally. || Không cho thấy thiếu thông tin là dấu hiệu xấu.
+- syrup was found in 9 of the 40 samples sold under a national brand, more than in the samples that were labeled as local. || Không nói tới nhãn thiếu xuất xứ.
+- the scientists tested 40 samples of each kind, so that the results for the three kinds could be compared with one another. || Nói về phương pháp.
+E "Absence of information": nhóm không ghi xuất xứ 23/40, so với 2/40 của nhóm địa phương.
+#INF M
+P Ancient Roman concrete used in harbors has grown stronger over two thousand years, while modern concrete in seawater often crumbles within fifty. Chemists have found that seawater seeping into the Roman material reacts with the volcanic ash in it and forms new crystals, which fill the cracks. Modern concrete contains no such ash. The sea, in other words, ______
++ repairs the one kind of concrete and wears away the other.
+- was less salty in Roman times than it has since become. || Không có thông tin về độ mặn.
+- carries volcanic ash into the cracks of modern concrete. || Tro nằm sẵn trong bê tông La Mã.
+- damages every kind of concrete that has been put in it. || Bê tông La Mã chắc hơn theo thời gian.
+E Cùng nước biển: tạo tinh thể lấp nứt trong bê tông La Mã, phá bê tông hiện đại.
+#INF H
+P A zoo discovered that visitors stood longer in front of an animal when its sign asked a question ("How does this frog drink?") than when the sign gave the same information as a statement ("This frog drinks through its skin"). In both cases the answer could be learned by reading the sign to the end. The questions apparently held visitors' attention not by telling them more but by ______
++ making them aware of something that they did not yet know.
+- allowing them to finish reading the sign in less time. || Họ đứng lâu hơn.
+- persuading them that the sign had been written by an expert. || Không có dấu hiệu.
+- giving them facts that could not be found on the other signs. || Hai loại biển có cùng thông tin.
+E Thông tin như nhau; câu hỏi làm lộ ra khoảng trống hiểu biết nên người ta ở lại tìm lời đáp.
+#BOU E
+P The oldest known pair of trousers is about three thousand years ______ was found in a grave in western China and had been made for a man who rode horses.
++ old. It
+- old, it || Comma splice.
+- old it || Hai câu dính liền.
+- old, and, it || Dấu phẩy sau and thừa.
+E Hai câu đầy đủ: tách bằng dấu chấm.
+#BOU M
+P Sculptor Augusta Savage, who had been refused a place at a French art school because of her ______ opened a studio in Harlem where hundreds of young artists were taught without charge.
++ race,
+- race || Mệnh đề who mở bằng phẩy phải đóng bằng phẩy.
+- race; || Chấm phẩy cắt chủ ngữ khỏi động từ opened.
+- race, she || Thừa chủ ngữ.
+E Mệnh đề chèn "who had been refused... race" cần cặp phẩy.
+#BOU M
+P The company sells small wooden boats that customers put together at home. The instructions for the kit list four things that the builder must ______ a hammer, a level, a patient friend, and an entire weekend.
++ supply:
+- supply; || Sau chấm phẩy không phải mệnh đề độc lập.
+- supply, || Phẩy không đủ để mở danh sách sau câu trọn nghĩa.
+- supply || Thiếu dấu mở danh sách.
+E Câu trọn nghĩa "list four things..." + hai chấm + danh sách.
+#BOU H
+P If the ice on the lake is thicker than thirty ______ trucks may cross it; if it is thinner, drivers must take the long road around the northern shore.
++ centimeters,
+- centimeters || Mệnh đề If đứng đầu cần dấu phẩy.
+- centimeters; || Mệnh đề phụ không đứng độc lập trước chấm phẩy.
+- centimeters, then, || Dấu phẩy sau then thừa, cắt "then trucks may cross".
+E Mệnh đề If + phẩy + mệnh đề chính, rồi chấm phẩy nối vế song song.
+#FSS E
+P Fans of the band have begun to complain, and some have stopped going to its concerts. The price of the tickets, including the fees that are added at the end, ______ risen by more than half since last summer.
++ has
+- have || Chủ ngữ là price (số ít), không phải tickets hay fees.
+- are || Số nhiều, sai cấu trúc.
+- having || Không phải động từ chia.
+E The price... has risen.
+#FSS M
+P Not everything that a family passes down can be written in a book. Mina's grandmother taught her to knit, to swim, and ______ a lie from the way a person holds a cup.
++ to recognize
+- recognizing || Phá song song với to knit, to swim.
+- she recognized || Thêm mệnh đề vào danh sách nguyên mẫu.
+- recognition of || Danh từ, không song song.
+E Song song: to knit, to swim, and to recognize.
+#FSS H
+P The monks who make the town's best-known food are in no hurry to sell it. After ripening for three months in a cool cave, ______
++ the cheese develops a thin blue rind and a taste of hazelnuts.
+- a thin blue rind and a taste of hazelnuts develop in the cheese. || Cái "ủ ba tháng" là phô mai, không phải lớp vỏ và vị.
+- cheesemakers find that a thin blue rind has developed on the cheese. || Người làm không ủ trong hang.
+- the cheese's rind turns thin and blue, and it tastes of hazelnuts. || Chủ ngữ là rind, không phải the cheese.
+E Thứ được ủ là the cheese.
+#TRA E
+P Marie Curie's notebooks are kept in boxes lined with lead. ______ they are still so radioactive, more than a century later, that visitors who wish to read them must sign a form.
++ Indeed,
+- However, || Câu sau giải thích và nhấn mạnh thêm, không đối lập.
+- Instead, || Không thay thế.
+- Next, || Không có trình tự.
+E Câu sau tăng mức cho câu trước (nguy hiểm tới mức phải ký giấy): Indeed.
+#TRA M
+P Some historians date the end of the empire to 1453, when its capital fell. Others point out that a small part of it, on the coast of the Black Sea, held out until 1461. ______ by the middle of the 1460s an empire that had lasted for more than a thousand years was gone.
++ In any case,
+- For this reason, || Hai mốc khác nhau không phải nguyên nhân sụp đổ.
+- For example, || Không phải ví dụ.
+- On the contrary, || Câu cuối đúng với cả hai ý kiến.
+E Dù theo mốc nào thì giữa thập niên 1460 đế quốc cũng đã mất: In any case.
+#TRA M
+P Birds that nest on cliffs lay eggs that are pointed at one end. An egg of this shape, if it is bumped, rolls in a tight circle and stays on the ledge. A round egg, ______ would roll straight off.
++ on the other hand,
+- in fact, || Câu sau nói về một loại trứng khác, không nhấn mạnh thêm.
+- as a result, || Không phải hệ quả của trứng nhọn.
+- for instance, || Trứng tròn không phải ví dụ của trứng nhọn.
+E Trứng nhọn quay vòng, trứng tròn lăn thẳng: đối chiếu.
+#SYN M
+N Sequoyah was a Cherokee silversmith.
+N He could not read any language.
+N In 1821, he completed a writing system for Cherokee.
+N The system has a symbol for each syllable.
+N Within a few years, thousands of Cherokee people had learned it.
+N A newspaper printed in Cherokee appeared in 1828.
+Q The student wants to emphasize how quickly the writing system was adopted. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Completed in 1821, Sequoyah's writing system was learned by thousands within a few years and was used in a newspaper by 1828.
+- Sequoyah, a silversmith who could not read any language, completed a writing system for Cherokee in the year 1821. || Nói về việc tạo ra, không nói tốc độ phổ biến.
+- The writing system that Sequoyah completed has a symbol for each of the syllables that are used in the Cherokee language. || Nói cách hoạt động.
+- A newspaper printed in Cherokee, the language for which Sequoyah had completed a writing system, appeared in 1828. || Thiếu mốc 1821 nên không thấy nhanh.
+E "How quickly": 1821 hoàn thành, vài năm có hàng nghìn người biết, 1828 có báo.
+#SYN M
+N Bioluminescence is light made by living things.
+N Some deep-sea fish have a glowing lure that attracts prey.
+N Some squid release a glowing cloud when they are attacked.
+N The cloud confuses predators while the squid escapes.
+N Most animals that live in the deep sea can make light.
+Q The student wants to describe two different purposes that bioluminescence can serve. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Some deep-sea fish use light to attract prey, while some squid use it to confuse predators and escape.
+- Bioluminescence, or light made by living things, is found in most of the animals that live in the deep sea. || Không nêu công dụng.
+- Some squid release a glowing cloud when they are attacked, and the cloud confuses predators for a time. || Chỉ một công dụng.
+- Deep-sea fish and squid are among the many kinds of animals that are able to make light of their own. || Không nêu công dụng.
+E Hai công dụng: dụ mồi và đánh lạc hướng kẻ thù.

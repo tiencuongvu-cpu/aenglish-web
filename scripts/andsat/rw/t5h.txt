@@ -1,0 +1,215 @@
+#WIC M
+P Critics who call the architect's hospital "cold" have probably not been patients there. Its bare corridors are so arranged that no one need ask the way, and its windows are set low enough to be seen from a bed. What looks from the street like indifference proves, from the inside, to be a form of ______.
++ solicitude
+- austerity || Khắc khổ: đó là cái nhìn từ ngoài, không phải điều tìm thấy bên trong.
+- ingenuity || Khéo léo: có thật, nhưng không đối lập với indifference.
+- evasion || Lảng tránh: trái với sự chu đáo được tả.
+E Cần từ trái với "indifference" (thờ ơ): cửa sổ thấp cho người nằm giường là sự quan tâm chu đáo, solicitude.
+#WIC H
+P Ecologists once treated the island's lichens as mere scenery, a gray crust on which more interesting organisms walked. Measurements of nitrogen have made that view ______: without the lichens, almost nothing else on the island could grow.
++ untenable
+- ubiquitous || Có ở khắp nơi: số liệu làm quan điểm cũ sụp đổ, không làm nó phổ biến.
+- inevitable || Không tránh khỏi: ngược nghĩa.
+- incomprehensible || Khó hiểu: quan điểm cũ sai chứ không khó hiểu.
+E Dấu hai chấm giải thích: thiếu địa y thì không gì mọc được, nên quan điểm "chỉ là phông nền" không thể đứng vững: untenable.
+#WIC H
+P The novelist claimed that she never revised, and her publishers were happy to repeat the story. Her notebooks ______ it. A single paragraph of her best-known novel exists there in eleven versions, no two of which begin with the same word.
++ belie
+- embellish || Tô vẽ thêm: sổ tay lật tẩy câu chuyện, không thêm thắt.
+- predate || Có trước: đúng về thời gian nhưng không phải ý mà câu sau giải thích.
+- echo || Nhắc lại: ngược.
+E Mười một bản nháp của một đoạn chứng tỏ bà có sửa: belie = cho thấy là sai.
+#WIC H
+P The governor's supporters praised his decision as bold, but it was in truth ______. Every neighboring state had already adopted the same policy, his own advisers had urged it for years, and the legislature had made plain that it would act if he did not.
++ belated
+- audacious || Táo bạo: đồng nghĩa với bold, trái với "but in truth".
+- ill-advised || Dại dột: cố vấn của ông đã khuyên làm.
+- unilateral || Đơn phương: các bang khác và nghị viện đều đồng tình.
+E Ai cũng làm rồi, ông mới làm: muộn màng, belated.
+#WIC X
+P To say that the philosopher changed her mind is accurate but too ______. She did not exchange one position for another; she came to believe that the question on which she had taken a position was badly put, and she declined thereafter to take any position on it at all.
++ coarse
+- charitable || Rộng lượng: câu không khen hay chê bà.
+- speculative || Suy đoán: người viết công nhận câu nói là "accurate".
+- emphatic || Nhấn mạnh quá: vấn đề là thiếu tinh tế, không phải thiếu hay thừa cường độ.
+E "Accurate but too..." rồi nêu một phân biệt tinh hơn: cách nói kia đúng nhưng quá thô, coarse.
+#TSP H
+P The following text is from Jane Austen's 1814 novel Mansfield Park. Sir Thomas has just spoken in support of Mr. Rushworth, who had been struggling to explain why he disliked the idea of performing a play. Sir Thomas meant to be giving Mr. Rushworth's opinion in better words than he could find himself. He was aware that he must not expect a genius in Mr. Rushworth; but as a well-judging, steady young man, with better notions than his elocution would do justice to, he intended to value him very highly. It was impossible for many of the others not to smile. Mr. Rushworth hardly knew what to do with so much meaning; but by looking, as he really felt, most exceedingly pleased with Sir Thomas's good opinion, and saying scarcely anything, he did his best towards preserving that good opinion a little longer.
+Q Which choice best describes the function of the last sentence in the text as a whole?
++ It suggests that Mr. Rushworth benefits from not testing the favorable view just expressed of him.
+- It reveals that Mr. Rushworth understands Sir Thomas's meaning better than the other people do. || "Hardly knew what to do with so much meaning": ông không hiểu hết.
+- It shows that Mr. Rushworth is embarrassed at having been praised in front of the other people. || Ông "exceedingly pleased", không ngượng.
+- It indicates that Sir Thomas has begun to regret having spoken so highly of Mr. Rushworth. || "Preserving that good opinion": Sir Thomas chưa đổi ý.
+E Giọng mỉa: Rushworth giữ được thiện cảm nhờ gần như không nói gì. Nói thêm là lộ.
+#TSP H
+P Biologists long described the slime mold as a creature of the simplest kind, a single cell without nerves. Then researchers in Japan set oat flakes on a map in the positions of the cities around Tokyo and placed a slime mold at the center. Within a day it had linked the flakes in a network much like the region's railway. **No one proposes that the slime mold planned anything.** Each part of it merely grew where food was and shrank where food was not. The lesson concerns planning: some of what we credit to foresight may need none.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It rules out one reading of a result in order to prepare for the reading that the author favors.
+- It concedes that a result is less surprising than the researchers who obtained it had believed. || Tác giả không giảm độ bất ngờ, chỉ gạt một cách giải thích.
+- It identifies a point on which biologists disagree and that the experiment was meant to settle. || "No one proposes": không có tranh cãi.
+- It restates the earlier description of the slime mold as a creature of the very simplest kind. || Nó nói về kết quả thí nghiệm, không nhắc lại mô tả mở đầu.
+E Gạt bỏ cách hiểu "nấm nhầy có kế hoạch" để đi tới kết luận: mạng lưới tốt có thể không cần kế hoạch.
+#CTC H
+P1 The printed page made scholars more accurate. Once every reader of a book held the same words on the same page, an error in one library could be noticed and corrected in another, and knowledge began to accumulate instead of decaying with each copy.
+P2 A scribe's mistake harmed one manuscript; a printer's harmed a thousand. Early printed books multiplied errors faster than any monastery could have done, and many of the corrections we owe to print were corrections of print. What finally improved accuracy was the habit of publishing lists of errata, which some printers took up and others long resisted.
+Q Based on the texts, the author of Text 2 would most likely say that the account in Text 1
++ credits a technology with a benefit that depended on how people chose to use it.
+- underestimates the care with which scribes in monasteries corrected their manuscripts. || Text 2 không khen sự cẩn thận của người chép, chỉ nói lỗi của họ lan ít hơn.
+- overlooks the fact that printed copies of a book often differed from one another. || Text 2 nói lỗi giống nhau trên cả nghìn bản, không nói các bản khác nhau.
+- mistakes a gradual improvement in accuracy for one that occurred almost at once. || Trọng tâm của Text 2 là nguyên nhân, không phải tốc độ.
+E Text 2: in ấn tự nó còn nhân lỗi; điều nâng độ chính xác là thói quen in bảng đính chính, "which some printers took up and others long resisted", tức là cách dùng.
+#CID H
+P The following text is from Henry James's 1880 novel Washington Square. Dr. Sloper has recently met a young man who is interested in the doctor's daughter. The Doctor, however, began to put his questions elsewhere; it naturally having occurred to him that he ought to inform himself properly about this handsome young man who had formed the habit of running in and out of his house. He addressed himself to the younger of his sisters, Mrs. Almond—not going to her for the purpose; there was no such hurry as that—but having made a note of the matter for the first opportunity. The Doctor was never eager, never impatient nor nervous; but he made notes of everything, and he regularly consulted his notes. Among them the information he obtained from Mrs. Almond about Morris Townsend took its place.
+Q Based on the text, how does the Doctor approach the task of learning about the young man?
++ With unhurried thoroughness
+- With growing uneasiness || "Never eager, never impatient nor nervous".
+- With deliberate secrecy || Ông hỏi em gái mình thẳng, không nói là giấu ai.
+- With reluctant politeness || Không có dấu hiệu miễn cưỡng.
+E "There was no such hurry", nhưng "he made notes of everything, and he regularly consulted his notes": thong thả mà kỹ lưỡng.
+#CID H
+P Musicologists have debated why lullabies from distant cultures sound so much alike. In one study, listeners in sixty countries heard songs in languages that they did not know and guessed what each song was for. They identified lullabies more reliably than any other kind of song. The researchers do not conclude that lullabies share an ancestor. A slow tempo, a narrow range, and a repeated phrase, they suggest, are simply what an infant will tolerate at the end of a day, and singers everywhere have discovered as much for themselves.
+Q Which choice best states the main idea of the text?
++ Lullabies resemble one another across cultures probably because all of them answer to the needs of infants.
+- Lullabies are easier to identify than other songs because they changed little as they spread between cultures. || Các nhà nghiên cứu không cho rằng chúng lan từ một gốc.
+- Listeners can usually guess the purpose of a song even when it is sung in a language they do not know. || Chỉ là một kết quả phụ, và chủ yếu đúng với hát ru.
+- Researchers disagree about whether the lullabies of distant cultures are as similar as they seem to be. || Tranh luận là VÌ SAO giống, không phải có giống hay không.
+E Kết luận của đoạn ở câu cuối: mỗi nơi tự tìm ra điều trẻ chịu nghe, nên giống nhau mà không cần chung gốc.
+#COT H
+P Archaeologist Iman Farouk argues that the stone circles on a certain plain were built as pens for livestock and not, as is often supposed, as places of ceremony.
+Q Which finding, if true, would most directly support Farouk's argument?
++ Soil inside the circles contains far more of the phosphorus left by animal dung than soil just outside them does.
+- The circles stand within a day's walk of a river at which herders are known to have watered their animals. || Gần sông chỉ cho thấy có người chăn nuôi trong vùng, không nói vòng đá để làm gì.
+- Few of the ornaments and vessels usually found at ceremonial sites have been recovered from the plain. || Làm yếu giả thuyết nghi lễ, nhưng không trực tiếp cho thấy đó là chuồng.
+- The stones used in the circles are of the same kind as those used in houses built nearby at the time. || Vật liệu giống nhau không cho biết công dụng.
+E Phân gia súc tích lại BÊN TRONG mà không có bên ngoài là dấu vết trực tiếp của chuồng nuôi.
+#COT X
+P A certain moth's wings carry a pattern that to human eyes resembles an owl's face. Biologist Jun Watanabe rejects the usual view that birds avoid the moth because they mistake it for an owl. She proposes instead that any large, high-contrast pattern startles birds, whatever it resembles.
+Q Which finding, if true, would most strongly support Watanabe's proposal over the usual view?
++ Birds avoided paper moths bearing bold crosses as often as they avoided moths bearing owl-like faces, and they avoided faint faces hardly at all.
+- Birds that had never encountered an owl avoided paper moths bearing owl-like faces as often as birds that had encountered owls many times did. || Chim non có thể sợ cú bẩm sinh, nên quan điểm cũ vẫn giải thích được.
+- Birds avoided paper moths bearing bold owl-like faces more often than they avoided moths of the same size that bore no pattern on their wings. || Cả hai giả thuyết đều dự đoán kết quả này.
+- Birds that had been startled several times by a paper moth bearing an owl-like face eventually stopped avoiding it and began to approach it. || Quen dần xảy ra dưới cả hai cách giải thích.
+E Phải tách "giống cú" khỏi "tương phản mạnh": dấu chữ thập đậm (không giống cú) vẫn dọa được, mặt cú mờ (giống cú) thì không.
+#COQ H
+G line
+T Percent of Households Owning Each Device in One Country
+R Year|Radio|Television
+R 1950|80|8
+R 1955|82|46
+R 1960|83|84
+R 1965|87|92
+P It is often assumed that television replaced radio in the home. A historian of technology objects that households added the new device without giving up the old one. The figures for one country bear her out: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ between 1950 and 1965, as television ownership rose from 8% to 92%, radio ownership rose as well, from 80% to 87%.
+- by 1960 the percentage of households that owned a television, 84%, had passed the percentage that owned a radio, 83%. || Đúng số, nhưng dễ hiểu thành TV thay radio.
+- television ownership rose much more quickly between 1950 and 1955 than it did between 1960 and 1965, when it reached 92%. || Không nói gì về radio.
+- in 1950, when only 8% of households owned a television, 80% of them already owned a radio, and most kept it for years. || Chỉ có mốc đầu; phần "kept it" không có trong biểu đồ.
+E Cần thấy TV tăng mà radio KHÔNG giảm: cả hai đường cùng đi lên từ 1950 tới 1965.
+#INF H
+P Medical students in one study were asked to rate their skill at reading X-rays before and after a year of training. Their accuracy rose steadily, yet their ratings of themselves fell. The researchers noted that beginners had judged themselves only by whether they had reached an answer, whereas students at the end of the year could list the things in an image that they had been unable to explain. The drop in the ratings most likely reflects ______
++ a more demanding standard that came with greater knowledge.
+- a loss of confidence caused by mistakes made during the year. || Độ chính xác tăng; đoạn không nói mất tự tin vì mắc lỗi.
+- a decline in skill that the measures of accuracy had missed. || Trái dữ liệu "accuracy rose steadily".
+- a tendency of beginners to give the ratings that were expected. || Không có thông tin về việc trả lời cho vừa lòng.
+E Biết nhiều hơn thì thấy rõ chỗ mình chưa giải thích được: thước đo tự đánh giá khắt khe hơn.
+#INF H
+P In a certain valley, terraces built five centuries ago still hold soil on the slopes. When half of the terraced farms were abandoned in the 1960s, geologists expected the walls to fail and the soil to wash into the river. They did fail, but only on farms that lay between other abandoned farms. Where even one neighbor continued to farm, the walls above and below his land mostly stood, for he cleared the drains that all of them shared. The survival of a terrace, it seems, ______
++ depends less on who owns it than on whether anyone nearby maintains the system.
+- depends mainly on the skill of the builders who first laid its walls long ago. || Mọi bức tường cùng thời, cùng tuổi, mà kết cục khác nhau.
+- is assured as long as the slope on which it stands has not been abandoned entirely. || Quá mạnh: tường giữa các trại bỏ hoang vẫn sập dù thung lũng còn người.
+- was of more concern to the geologists than to the farmers who lived in the valley. || Không so sánh sự quan tâm.
+E Điểm phân biệt: có hàng xóm còn dọn rãnh thoát nước chung hay không.
+#BOU M
+P Physicist Lise Meitner explained in 1939 how a uranium nucleus could split in ______ her longtime collaborator, Otto Hahn, alone received the Nobel Prize for the discovery.
++ two, but
+- two but || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
+- two, || Comma splice: thiếu liên từ.
+- two; but, || Phẩy sau but là thừa.
+E Hai mệnh đề độc lập + liên từ but: dấu phẩy đứng trước but.
+#BOU H
+P Three explanations have been offered for the city's ______ a drought that dried its canals; a shift in trade, which left its harbor idle; and an earthquake, for which there is so far little evidence.
++ decline:
+- decline; || Chấm phẩy ngăn các mục của danh sách; phần giới thiệu phải dùng hai chấm.
+- decline, || Phẩy không đủ để mở một danh sách ngăn bằng chấm phẩy sau câu trọn nghĩa.
+- decline || Thiếu dấu mở danh sách.
+E Mệnh đề độc lập trọn nghĩa, rồi hai chấm mở danh sách ba lời giải thích (ngăn bằng chấm phẩy).
+#BOU H
+P The critic's claim that the painter "abandoned color" after 1910 is hard to square with the paintings ______ which grow, if anything, brighter. It is truer of the drawings, which he had begun to make in pencil.
++ themselves,
+- themselves; || "Which grow..." là mệnh đề quan hệ, không đứng sau chấm phẩy.
+- themselves. || Tạo câu cụt "Which grow, if anything, brighter."
+- themselves || Mệnh đề which không hạn định cần dấu phẩy phía trước.
+E Which bổ sung thông tin về "the paintings themselves": dấu phẩy.
+#BOU H
+P Whether the tunnel can be finished before the winter rains ______ on how quickly the crew can replace the damaged pump. Until it is, the crew can work for only four hours a day before water fills the lower chamber.
++ arrive depends
+- arrive, depends || Dấu phẩy cắt mệnh đề chủ ngữ khỏi động từ.
+- arrive: depends || Hai chấm cắt chủ ngữ khỏi động từ.
+- arrive; depends || Chấm phẩy cắt chủ ngữ khỏi động từ.
+E Cả mệnh đề "Whether... arrive" là chủ ngữ; động từ depends theo ngay, không dấu câu.
+#FSS H
+P Among the objects displayed in the final room of the exhibition ______ a pair of spectacles, its frame mended with wire, that the poet wore until her death.
++ is
+- are || Chủ ngữ là "a pair" (số ít) đứng sau động từ, không phải objects hay spectacles.
+- were || Số nhiều, không hợp với a pair.
+- have been || Số nhiều.
+E Câu đảo: "a pair of spectacles is among the objects". A pair là số ít; its cũng cho biết số ít.
+#FSS H
+P The committee recommended that the bridge ______ to traffic until engineers could determine why two of its cables had stretched. The city refused, and for eleven days buses went on crossing it.
++ be closed
+- is closed || Sau recommended that cần động từ nguyên mẫu (giả định thức).
+- was closed || Kể một sự việc đã xảy ra, không phải lời đề nghị.
+- will be closed || Không dùng tương lai sau recommended that.
+E Recommend that + chủ ngữ + động từ nguyên mẫu: be closed.
+#FSS H
+P The sculptor's late works, carved when arthritis had made it nearly impossible for her to hold a chisel, ______ a looseness that younger artists have tried in vain to imitate.
++ possess
+- possesses || Chủ ngữ là works (số nhiều).
+- possessing || Câu thiếu động từ chính.
+- to possess || Câu thiếu động từ chính.
+E Bỏ phần chèn giữa hai dấu phẩy: "The sculptor's late works possess a looseness".
+#TRA H
+P The first maps of the ocean floor were made from soundings taken miles apart, and the gaps were filled in by guesswork. ______ one of these guesses, a long ridge running down the middle of the Atlantic, turned out to be among the most important features on the planet.
++ Remarkably,
+- Consequently, || Đoán mò không dẫn tới phát hiện đúng một cách tất yếu.
+- Conversely, || Không phải trường hợp ngược lại của câu trước.
+- Specifically, || Câu sau không làm rõ cách đoán mà nêu kết quả bất ngờ.
+E Đoán mà lại đúng điều quan trọng bậc nhất: Remarkably.
+#TRA H
+P Defenders of the old tariff said that it protected the nation's glassmakers. The glassmakers' own letters show that most of them opposed it, since it raised the price of the coal that they burned. The tariff did protect someone, ______ the owners of the coal mines, who had written it.
++ namely
+- however, || "However" cần đối lập, còn cụm sau là tên cụ thể của "someone".
+- moreover, || Không thêm một ý mới.
+- accordingly, || Không phải hệ quả.
+E "Someone" được chỉ đích danh ngay sau: namely = cụ thể là.
+#TRA H
+P A diamond is not, as advertisements claim, forever. At the surface of the Earth, graphite is the more stable form of carbon, and every diamond is slowly turning into it. ______ no one need worry about a ring: the change takes longer than the present age of the universe.
++ Granted,
+- Hence, || Việc kim cương biến đổi không phải lý do để khỏi lo.
+- Likewise, || Không so sánh hai trường hợp giống nhau.
+- In particular, || Câu sau không thu hẹp vào một trường hợp cụ thể.
+E Người viết nhượng bộ sau một khẳng định mạnh: đúng là chẳng cần lo. Granted = phải thừa nhận.
+#SYN H
+N Lichens grow slowly and at a steady rate on bare rock.
+N The largest lichen on a rock can be used to estimate how long the rock has been exposed.
+N The method is called lichenometry.
+N Geologists have used it to date rockfalls and the retreat of glaciers.
+N It is not reliable for surfaces much more than a thousand years old.
+Q The student wants to explain lichenometry while acknowledging a limitation of the method. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because lichens grow at a steady rate, the largest one on a rock can show how long the rock has been exposed, though not reliably beyond about a thousand years.
+- Although lichens grow slowly on bare rock, geologists have used a method called lichenometry to date both rockfalls and the retreat of glaciers over many centuries. || "Although" không nêu hạn chế của phương pháp, và chưa giải thích cách làm.
+- Lichenometry is not reliable for very old surfaces, but geologists have nevertheless used it many times to date events such as rockfalls and retreating glaciers. || Có hạn chế nhưng không giải thích phương pháp hoạt động ra sao.
+- Lichenometry relies on the fact that lichens grow slowly and at a steady rate, so that the largest lichen on a rock indicates how long it has been exposed. || Giải thích tốt nhưng thiếu hạn chế.
+E Hai yêu cầu: cách hoạt động (lớn đều, đo cây lớn nhất) và hạn chế (không quá khoảng một nghìn năm).
+#SYN H
+N Ada Lovelace published notes on Charles Babbage's proposed Analytical Engine in 1843.
+N Babbage thought of the engine chiefly as a machine for calculating with numbers.
+N Lovelace wrote that it might act upon "other things besides number."
+N She suggested that it might compose music.
+N The engine was never built.
+Q The student wants to emphasize how Lovelace's view of the engine went beyond Babbage's. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Whereas Babbage thought of the engine chiefly as a calculator, Lovelace saw that it might act upon more than numbers, even composing music.
+- In 1843, Lovelace published notes on the Analytical Engine, a machine that Babbage had proposed for calculating but that was never built. || Không nêu tầm nhìn riêng của Lovelace.
+- Although Babbage's engine was never built, Lovelace's notes on it, which were published in 1843, discussed both numbers and music. || Không nói Babbage nghĩ gì, nên không thấy bà vượt lên.
+- Babbage proposed an engine for calculating with numbers, and Lovelace, in notes published in 1843, described how his engine would work. || Cho thấy bà chỉ mô tả lại, không vượt lên.
+E "Went beyond" cần cả hai quan điểm: Babbage chỉ thấy số, Lovelace thấy cả âm nhạc.

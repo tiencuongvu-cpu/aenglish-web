@@ -1,0 +1,214 @@
+#WIC M
+P Paleontologists once pictured the first animals to walk on land as bold pioneers. The fossils suggest something more ______: creatures that crept onto the mud to escape predators, stayed for a few hours, and slid back into the water as soon as they safely could.
++ tentative
+- heroic || Đồng nghĩa với bold, trong khi cần ý khác.
+- aggressive || Chúng chạy trốn, không tấn công.
+- permanent || "Slid back into the water" trái với vĩnh viễn.
+E Bò lên, ở vài giờ, rồi lui lại: dè dặt, thử thăm dò: tentative.
+#WIC H
+P The essayist's modesty is a kind of trap. She confesses ignorance, asks the simplest questions, and lets the experts speak at length. Only near the end does the reader notice how ______ those questions were, for each answer has quietly contradicted the one before.
++ pointed
+- naive || Ngây thơ: đó là vẻ ngoài, không phải điều người đọc nhận ra ở cuối.
+- numerous || Nhiều: không giải thích việc các câu trả lời mâu thuẫn nhau.
+- redundant || Thừa: ngược với tác dụng của chúng.
+E Câu hỏi tưởng đơn giản hóa ra có chủ đích sắc bén: pointed.
+#WIC H
+P Because sand grains settle in water at a rate that depends on their size, a layer of mud on a lake floor can serve as a ______ of ancient storms: the coarser the grains, the more violent the flood that must have carried them there.
++ gauge
+- cause || Bùn không gây ra bão.
+- remedy || Phương thuốc: vô nghĩa.
+- semblance || Vẻ bề ngoài giống: "semblance of storms" không hợp với việc đo lường.
+E Hạt càng thô, lũ càng mạnh: lớp bùn là thước đo, gauge.
+#WIC H
+P The playwright's admirers have done her a disservice by calling her work "timeless." Her comedies are ______ with the slang, prices, and quarrels of a single decade, and their life depends on that decade as a fish's depends on water.
++ saturated
+- burdened || Bị đè nặng: hàm ý xấu, trong khi đoạn coi đó là sự sống của vở kịch.
+- reconciled || Hòa giải với: không hợp nghĩa.
+- unconcerned || Không bận tâm: ngược.
+E "Life depends on that decade as a fish's depends on water": thấm đẫm chi tiết của thập kỷ đó, saturated.
+#WIC X
+P It would be a mistake to read the treaty's silence on fishing rights as an ______. The negotiators' letters show that both sides raised the matter repeatedly, found that they could not agree, and chose to leave a gap that each might later fill in its own favor.
++ oversight
+- impasse || Bế tắc: quả thật họ có bế tắc, nên đọc như vậy không phải là "mistake".
+- affront || Sự xúc phạm: thư từ không bàn tới điều này.
+- evasion || Sự né tránh: họ CÓ cố tình tránh, nên đọc vậy là đúng, không phải nhầm.
+E "It would be a mistake": sai lầm là nghĩ họ sơ suất quên, vì thư cho thấy họ cố ý để trống: oversight = sự bỏ sót.
+#TSP H
+P The following text is from Oscar Wilde's 1891 novel The Picture of Dorian Gray. Dorian has just listened to a stranger, a friend of the painter Basil, talk about youth. For nearly ten minutes he stood there, motionless, with parted lips and eyes strangely bright. He was dimly conscious that entirely fresh influences were at work within him. Yet they seemed to him to have come really from himself. The few words that Basil's friend had said to him—words spoken by chance, no doubt, and with wilful paradox in them—had touched some secret chord that had never been touched before, but that he felt was now vibrating and throbbing to curious pulses.
+Q Which choice best states the main purpose of the text?
++ To convey a character's sense that a stranger's words have awakened something already in him
+- To explain why a character has decided to trust a stranger more than he trusts an old friend || Không có quyết định tin ai hơn ai.
+- To suggest that a character has misunderstood remarks that were not meant to be taken seriously || Lời nói là ngẫu nhiên, nhưng đoạn không nói Dorian hiểu sai.
+- To describe a character's efforts to resist an influence that he recognizes to be dangerous || Không có sự cưỡng lại nào.
+E "Fresh influences were at work within him. Yet they seemed... to have come really from himself"; lời nói chạm vào "some secret chord" có sẵn.
+#TSP H
+P Economists sometimes speak of "revealed preference": ignore what people say, and look at what they buy. The idea has the charm of all shortcuts. A man who buys the cheapest shoes in the shop has revealed, we are told, that he prefers them. **He may have revealed only that he had eleven dollars.** A choice shows us which of the open doors a person went through. About the doors that were locked, it is silent.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It offers a competing interpretation of an example in order to expose a weakness in an idea.
+- It supplies a detail that shows why the example given just before it is not a realistic one. || Ví dụ vẫn thực tế; chỉ cách diễn giải bị nghi ngờ.
+- It illustrates the idea introduced at the beginning of the text by means of a specific case. || Câu TRƯỚC mới minh họa ý tưởng; câu này phản bác.
+- It concedes that the idea under discussion applies to poor buyers but not to wealthy ones. || Không có sự nhượng bộ hay phân loại như vậy.
+E Cùng một hành vi, hai cách hiểu: "thích hơn" hay "chỉ có 11 đô la". Từ đó lộ điểm yếu của lý thuyết: không thấy các lựa chọn bị khóa.
+#CTC H
+P1 Scholars who used a computer to compare thousands of texts have attributed an anonymous play of 1592 to Thomas Kyd. Certain short words, such as "but" and "while," occur in it at just the rate at which they occur in Kyd's known works. Writers do not control such words, and so cannot disguise them.
+P2 Printers of the 1590s altered what they set. Compositors shortened lines to fit a page, and small words were the first to go. When two editions of one play survive, their counts of "and" and "but" may differ by a tenth. A method that listens for an author's habits must first be sure whose habits it is hearing.
+Q Based on the texts, which question would the author of Text 2 most likely ask the scholars in Text 1?
++ How do they know that the rates of short words in the play are the writer's and not the printer's?
+- Why do they assume that the play was written by one of the authors whose works are already known? || Hợp lý nhưng Text 2 không nêu vấn đề này.
+- How could a writer have failed to notice that he used certain words more often than others did? || Text 2 không bàn về ý thức của người viết.
+- Why did they choose to compare short words when longer ones were less likely to be used by Kyd? || Text 2 không đề xuất dùng từ dài.
+E "Whose habits it is hearing": thợ in thay đổi các từ ngắn, nên tỉ lệ có thể là của họ.
+#CID H
+P The following text is from E. M. Forster's 1908 novel A Room with a View. Lucy has just accepted an offer made by her cousin Charlotte, who has taken the less pleasant of two rooms so that Lucy may have the other. Charlotte's energy! And her unselfishness! She had been thus all her life, but really, on this Italian tour, she was surpassing herself. So Lucy felt, or strove to feel. And yet—there was a rebellious spirit in her which wondered whether the acceptance might not have been less delicate and more beautiful. At all events, she entered her own room without any feeling of joy.
+Q Based on the text, what is true about Lucy?
++ She has private doubts about conduct that she feels obliged to admire.
+- She is ashamed of having asked her cousin to give up the better room. || Không có chuyện Lucy xin đổi hay thấy xấu hổ.
+- She believes that her cousin has been kinder at home than on this tour. || Ngược: "on this Italian tour, she was surpassing herself".
+- She wishes that her cousin would be more open about her own feelings. || Không nói tới.
+E "So Lucy felt, or strove to feel" (cố ép mình khâm phục) nhưng "there was a rebellious spirit in her".
+#CID H
+P Of the many uses that people have found for spider silk, the oddest may be the one that proved most practical. During the Second World War, makers of gunsights and telescopes needed crosshairs finer than any metal wire. They kept black widow spiders in jars and drew out the silk by hand, winding it on small frames. The threads neither sagged in damp weather nor snapped in cold. Etched glass eventually replaced them, not because it performed better but because no one had to feed it.
+Q Which choice best states the main idea of the text?
++ Spider silk served remarkably well in precision instruments and was given up only for reasons of convenience.
+- Spider silk was used in precision instruments because metal wire had become scarce during the Second World War. || Lý do là độ mảnh, không phải khan hiếm.
+- Spider silk is so difficult to collect that most of the uses people have proposed for it have proved impractical. || Đoạn nói công dụng này rất thực tế.
+- Spider silk was replaced in precision instruments when engineers learned to make threads that did not sag or snap. || Thay bằng kính khắc, và không vì hiệu năng.
+E Bền, mảnh, ổn; bị thay "not because it performed better but because no one had to feed it".
+#COT H
+P Psychologist Lucia Ferrante claims that people judge a stranger's honesty from the voice alone, and that what they respond to is not how high or low the voice is but how much its pitch varies from word to word.
+Q Which finding, if true, would most directly support both parts of Ferrante's claim?
++ Listeners who heard only recordings rated speakers with varied pitch as more honest, and shifting whole recordings higher or lower left the ratings unchanged.
+- Listeners who heard only recordings rated speakers with varied pitch as more honest, and they rated speakers with low voices as more honest than those with high ones. || Vế sau trái với "not how high or low".
+- Listeners who watched videos rated speakers with varied pitch as more honest than speakers with flat pitch, whether the speakers' voices were high or low. || Video có hình ảnh, nên không chứng minh "from the voice alone".
+- Listeners who heard only recordings agreed closely with one another about which speakers were honest, though the speakers' voices differed widely in pitch. || Đồng ý với nhau nhưng không cho biết dựa vào điều gì.
+E Đủ hai vế: chỉ nghe giọng (recordings), dao động cao độ có tác dụng, còn cao thấp tổng thể thì không.
+#COT H
+P In a study of the novelist Edith Wharton, a student argues that in The House of Mirth (1905) Wharton shows her heroine, Lily Bart, to be so practiced at social performance that even her unplanned moments appear to serve a purpose.
+Q Which quotation from The House of Mirth most effectively illustrates the student's claim?
++ "It was characteristic of her that she always roused speculation, that her simplest acts seemed the result of far-reaching intentions."
+- "The reaction caused her a sharp pang, but after a passing movement of irritation at the clumsiness of fate ... she controlled herself" || Cho thấy cô biết kiềm chế, không nói hành động đơn giản trông như có chủ ý.
+- "Lily had no heart to lean on. Her relation with her aunt was as superficial as that of chance lodgers who pass on the stairs." || Nói về sự cô đơn.
+- "The sense of exhaustion would have been sweet compared to this shrill beat of activities" || Nói về mất ngủ.
+E "Her simplest acts seemed the result of far-reaching intentions": hành động đơn giản nhất cũng trông như có tính toán.
+#COQ H
+T Survival of Two Kinds of Oyster Larvae (percent alive after ten days)
+R Acidity of water|Wild larvae|Hatchery larvae
+R Present-day|74|78
+R Slightly raised|70|61
+R Strongly raised|58|22
+P Hatcheries breed oysters that grow quickly in today's oceans. Some biologists worry that in selecting for speed, breeders have unknowingly discarded traits that oysters will need as seawater becomes more acidic. The results of one experiment give weight to this worry: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ hatchery larvae did slightly better than wild larvae in present-day water (78% versus 74%) but far worse in strongly acidic water (22% versus 58%).
+- both kinds of larvae survived less well as the water became more acidic, with the wild larvae falling from 74% to 58% and to levels lower still. || Không so hai loại; "lower still" không có trong bảng.
+- in water whose acidity had been slightly raised, 61% of the hatchery larvae survived, a smaller share than the 78% that survived in present-day water. || Chỉ nói loại trại giống, thiếu so với loại hoang dã.
+- wild larvae survived at a rate of 70% in slightly acidic water, nearly the same as the rate at which they survived in water of present-day acidity. || Chỉ nói loại hoang dã.
+E Nỗi lo: trại giống được cái này mất cái kia. Số liệu: hơn chút ở nước hiện nay, thua xa khi axit tăng mạnh.
+#INF H
+P Travelers in the seventeenth century reported that the people of one Pacific island had no word for "blue." Some later writers concluded that the islanders could not see the color. But the same travelers had noted, without remarking on it, that the islanders sorted shells into piles before trading them, and that the pale blue ones were never mixed with the pale green. The travelers' own reports, then, imply that ______
++ the islanders distinguished by eye a color that they did not distinguish by name.
+- the islanders had a word for "blue" that they chose not to share with the travelers. || Không có bằng chứng họ giấu từ.
+- the later writers had relied on reports other than those written by the travelers. || Họ dùng chính báo cáo ấy, chỉ suy luận sai.
+- the islanders considered pale blue shells to be more valuable than pale green ones. || Phân loại không cho biết giá trị.
+E Không có từ, nhưng tách được vỏ xanh dương với xanh lá: nhìn phân biệt được dù không gọi tên.
+#INF H
+P When a city replaced the stairs of one subway station with a wide ramp, planners predicted that crowding would ease, since a ramp of that width can carry more people per minute. Crowding grew worse. Cameras showed that on the stairs, people had kept to the right and moved at one another's pace, while on the ramp they passed, paused, and crossed in front of one another. Measured one at a time, walkers were faster on the ramp. The planners' error was to assume that ______
++ whatever lets each person move more quickly will also let a crowd do so.
+- people walking on a ramp will move more quickly than people climbing stairs. || Điều này ĐÚNG khi đo từng người.
+- a wide ramp can be built in a station where there had been only stairs before. || Họ đã xây được, không phải sai lầm.
+- people in a crowd prefer to keep to the right even when no sign tells them to. || Đây là điều camera thấy, không phải giả định của họ.
+E Từng người thì nhanh hơn, cả đám thì chậm hơn: sai ở chỗ suy từ cá nhân ra tập thể.
+#BOU M
+P Although the manuscript is unsigned, its handwriting matches that of two letters known to be ______ the library has accordingly listed her as its probable author.
++ Sor Juana's;
+- Sor Juana's, || Comma splice: hai mệnh đề độc lập.
+- Sor Juanas'; || Sở hữu số nhiều, nhưng Sor Juana là một người.
+- Sor Juanas, || Không có sở hữu và comma splice.
+E "Letters known to be Sor Juana's" (sở hữu số ít), rồi chấm phẩy trước mệnh đề độc lập "the library has...".
+#BOU H
+P What the first readers of the novel took to be a printer's ______ a chapter consisting of a single black page—was in fact the author's boldest invention.
++ error—
+- error, || Phần chèn đóng bằng gạch ngang nên phải mở bằng gạch ngang.
+- error; || Chấm phẩy cắt chủ ngữ dài khỏi động từ was.
+- error || Thiếu dấu mở phần chèn.
+E Cặp gạch ngang bao phần chèn "a chapter consisting of a single black page". Chủ ngữ là cả cụm "What... error".
+#BOU H
+P The treaty was signed in three ______ Dutch, which the traders spoke; Malay, which the sultan's court used; and Portuguese, which neither side knew well but both could read.
++ languages:
+- languages; || Chấm phẩy ngăn các mục, không mở danh sách.
+- languages, || Dấu phẩy làm lẫn phần mở đầu với các mục.
+- languages— which were || Sau gạch ngang là mệnh đề which cụt, phá cấu trúc danh sách.
+E Câu trọn nghĩa + hai chấm + danh sách có chấm phẩy bên trong.
+#BOU H
+P Before a concert begins, every player listens for one sound. The orchestra's tuning note is given by the ______ pitch is steadier than that of any other instrument in the hall.
++ oboe, whose
+- oboe; whose || Mệnh đề whose là mệnh đề phụ, không đứng sau chấm phẩy.
+- oboe, its || Comma splice: "its pitch is steadier" là mệnh đề độc lập.
+- oboe its || Hai câu dính liền.
+E Mệnh đề quan hệ "whose pitch is steadier" nối bằng dấu phẩy.
+#FSS H
+P The director insisted that each actor, whether playing a king or carrying a tray, ______ the entire script before the first rehearsal. An actor who knows only one part, she believed, cannot listen to the others.
++ read
+- reads || Sau insisted that (yêu cầu) dùng động từ nguyên mẫu.
+- was reading || Không phải dạng giả định.
+- to read || Câu thiếu động từ sau that.
+E Insist that + chủ ngữ + nguyên mẫu: that each actor read.
+#FSS H
+P Of the two proposals that the council is considering, the one that calls for restoring the old canals ______ likely to cost less over time, though its opponents, who include several engineers, disagree.
++ is
+- are || Chủ ngữ là the one (số ít), không phải canals hay proposals.
+- were || Số nhiều và sai thì.
+- being || Không phải động từ chia.
+E Bỏ mệnh đề "that calls for...": the one is likely.
+#FSS H
+P Some poets are nearly unknown until after their deaths. Like Emily Dickinson, ______
++ Gerard Manley Hopkins published almost none of his poems during his lifetime.
+- Gerard Manley Hopkins's poems were almost all unpublished during his lifetime. || So một nhà thơ với các bài thơ.
+- almost none of Gerard Manley Hopkins's poems were published in his lifetime. || So nhà thơ với "almost none of... poems".
+- the poems of Gerard Manley Hopkins were almost all unpublished in his lifetime. || So nhà thơ với the poems.
+E Like + người thì chủ ngữ phải là người: Gerard Manley Hopkins.
+#TRA H
+P The physician's critics complained that her cure had no theory behind it. She did not reply that it had one. She replied that patients recovered, and that theories could wait. ______ the theory arrived forty years later, long after her cure had become routine.
++ As it happened,
+- For that reason, || Thuyết không đến vì lời đáp của bà.
+- In contrast, || Không có hai vật được so.
+- To be sure, || Dùng để nhượng bộ một ý trái với luận điểm; ở đây câu sau kể diễn biến thật, hợp với lời bà.
+E Câu sau cho biết thực tế diễn ra thế nào, ứng với "theories could wait": As it happened.
+#TRA H
+P Few buildings have been as harshly reviewed as the concert hall was in its first year. The acoustics, wrote one critic, "forgive nothing." Musicians came to agree with the description and to disagree with the judgment. ______ they began to seek the hall out, for it taught them to hear their own mistakes.
++ Indeed,
+- Regardless, || Họ tìm tới CHÍNH VÌ đặc điểm ấy, không phải bất chấp.
+- Conversely, || Câu sau đi tiếp cùng hướng với câu trước.
+- For example, || Không phải ví dụ mà là mức mạnh hơn của cùng ý.
+E Từ "không đồng ý với lời chê" tới "tìm tới tận nơi": đẩy mạnh thêm, Indeed.
+#TRA H
+P The company's engineers knew by March that the part was likely to crack. They said so in a memorandum. The memorandum was filed, and the part was shipped in April. ______ no one can claim that the failures of that summer were unforeseeable; one can claim only that they were ignored.
++ Hence
+- Still || Câu sau là kết luận từ các sự kiện, không đối lập.
+- Meanwhile || Không phải việc xảy ra cùng lúc.
+- Likewise || Không so sánh.
+E Đã biết, đã viết, vẫn xuất xưởng: SUY RA không thể nói là không lường trước: Hence.
+#SYN H
+N In 1816, much of Europe and North America had a "year without a summer."
+N Snow fell in New England in June.
+N Crops failed, and food prices rose.
+N The cause was the eruption of Mount Tambora in Indonesia in April 1815.
+N Ash and gas from the eruption had blocked sunlight.
+N People at the time did not know the cause.
+Q The student wants to emphasize how far the effects of the eruption reached. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The 1815 eruption of Mount Tambora in Indonesia brought snow to New England in June of the following year.
+- People who lived through the "year without a summer" did not know that it had been caused by an eruption in 1815. || Nói về việc không biết nguyên nhân.
+- When Mount Tambora erupted in April 1815, it released ash and gas that blocked sunlight in the months that followed. || Không cho thấy khoảng cách địa lý.
+- In 1816, crops failed and food prices rose, and in some places snow is reported to have fallen as late as the month of June. || Không nhắc tới vụ phun trào.
+E "How far": từ Indonesia tới New England.
+#SYN H
+N Yayoi Kusama is a Japanese artist who was born in 1929.
+N Her "infinity rooms" are lined with mirrors.
+N Lights hang inside the rooms, and the mirrors repeat them endlessly.
+N Visitors enter a few at a time and stay for about a minute.
+N Kusama has said that she wants people to lose the sense of where they end and the room begins.
+Q The student wants to show how a feature of the infinity rooms serves the artist's stated aim. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ By repeating the hanging lights endlessly, the mirrors in Kusama's infinity rooms help visitors lose the sense of where they end and the room begins.
+- Kusama, a Japanese artist who was born in 1929, wants visitors to her infinity rooms to lose the sense of where they end and the room begins. || Có mục đích nhưng thiếu đặc điểm của căn phòng.
+- Kusama's infinity rooms, which visitors enter a few at a time, are lined with mirrors and filled with hanging lights that seem to go on without end. || Có đặc điểm nhưng thiếu mục đích của nghệ sĩ.
+- Visitors may stay in Kusama's infinity rooms for only about a minute, although the artist hopes that the rooms will change their sense of themselves. || Nói giới hạn thời gian, trái với việc phục vụ mục đích.
+E Cần nối đặc điểm (gương lặp ánh đèn) với mục đích đã nói (mất ranh giới giữa mình và phòng).

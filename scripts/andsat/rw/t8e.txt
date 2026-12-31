@@ -145,7 +145,7 @@ P Jazz musician Mary Lou ______ taught herself to play the piano by the age of f
 + Williams
 - Williams, || Dấu phẩy tách chủ ngữ khỏi động từ.
 - Williams; || Chấm phẩy tách chủ ngữ khỏi động từ.
-- , Williams || Dấu phẩy cắt đôi tên người.
+- Williams— || Một gạch ngang lẻ tách chủ ngữ khỏi động từ.
 E "Jazz musician" là danh hiệu đứng trước tên, không cần phẩy; chủ ngữ liền với động từ taught.
 #FSS E
 P The two dogs that live next door ______ at the mailman every single day, but they have never once barked at me.

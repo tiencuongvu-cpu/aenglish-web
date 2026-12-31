@@ -1,0 +1,213 @@
+#WIC M
+P The conductor's instructions to the orchestra were ______ to the point of comedy. "Play it," she told the cellos, "as if you had just remembered something and then decided not to mention it."
++ precise
+- vague || Mơ hồ: lời dặn cụ thể tới mức buồn cười.
+- stern || Nghiêm khắc: giọng hài hước.
+- repetitive || Lặp lại: chỉ có một câu.
+E Lời dặn chi tiết tới từng sắc thái: chính xác tới mức buồn cười, precise.
+#WIC H
+P Geneticists had hoped that a single gene would explain the trait. What they found was a great many genes, each with an influence so slight as to be almost ______, which together accounted for no more than half of the variation observed.
++ negligible
+- inheritable || Di truyền được: gen nào cũng vậy, không diễn tả sự nhỏ bé.
+- decisive || Quyết định: ngược với "so slight".
+- reversible || Đảo ngược được: không liên quan.
+E "So slight as to be almost": nhỏ tới mức gần như không đáng kể, negligible.
+#WIC H
+P The novelist's portrait of village life has been called affectionate, and so it is, but affection has not made her ______. She knows which of the kindly old men cheated his brother, and she tells us the sum.
++ credulous
+- observant || Tinh ý: bà CÓ tinh ý, nên "has not made her observant" sai.
+- unforgiving || Không khoan dung: câu sau cho thấy bà biết sự thật, nhưng ý cần là "không bị lừa".
+- prolific || Viết nhiều: không liên quan.
+E Yêu mến nhưng không cả tin: bà biết rõ ai lừa ai, credulous = nhẹ dạ.
+#WIC H
+P The two theories make identical predictions for every experiment that has so far been performed. Choosing between them is therefore, for the present, a matter of taste, though a satellite to be launched next year may at last make the question ______.
++ empirical
+- aesthetic || Thẩm mỹ: đó là tình trạng hiện nay ("a matter of taste").
+- academic || Chỉ có tính lý thuyết: ngược với việc sắp kiểm chứng được.
+- irrelevant || Không liên quan: vệ tinh giúp trả lời, không làm câu hỏi mất nghĩa.
+E Từ "vấn đề khẩu vị" sang chỗ kiểm chứng được bằng dữ liệu: empirical = thực nghiệm.
+#WIC X
+P The historian does not excuse the emperor's cruelty, but neither does she ______ it. She records the burnings in the same even tone in which she records the harvests, and she leaves the reader to discover, with a start, that the tone is itself an accusation.
++ belabor
+- condone || Dung túng: đồng nghĩa với excuse, nên "neither" không tạo ý mới.
+- corroborate || Chứng thực: bà có ghi lại, và ý này không khớp với "even tone".
+- mitigate || Giảm nhẹ: gần với excuse, không cân với vế sau.
+E Hai vế: không bào chữa, cũng không nói đi nói lại, không nhấn mạnh; giọng đều đều: belabor = nhấn quá mức.
+#TSP H
+P The following text is from Henry James's 1880 novel Washington Square. Catherine has just quarreled with her aunt. Catherine's outbreak of anger and the sense of wrong gave her, while they lasted, the satisfaction that comes from all assertion of force; they hurried her along, and there is always a sort of pleasure in cleaving the air. But at the bottom she hated to be violent, and she was conscious of no aptitude for organised resentment. She calmed herself with a great effort, but with great rapidity, and walked about the room a few moments, trying to say to herself that her aunt had meant everything for the best. She did not succeed in saying it with much conviction, but after a little she was able to speak quietly enough.
+Q Which choice best describes the overall structure of the text?
++ It acknowledges a satisfaction in a character's anger and then describes her imperfect success in subduing it.
+- It describes a character's anger and then reveals that the anger had been caused by a simple misunderstanding. || Không có hiểu lầm nào được tiết lộ.
+- It presents a character's usual gentleness and then explains why she has at last decided to be less forgiving. || Ngược: cô cố dịu lại.
+- It contrasts a character's outward calm with a resentment that continues to grow stronger as she walks about. || Sự oán giận không tăng; cô dần bình tĩnh.
+E Đầu: tức giận có cái thú của nó. "But at the bottom she hated to be violent": cố dịu, "did not succeed... with much conviction" nhưng nói năng đã êm.
+#TSP H
+P A popular account of the Middle Ages holds that people then believed Earth to be flat. They did not. **The error is ours, and it is not very old.** Medieval textbooks compare Earth to an apple or a ball, and students calculated its circumference. The flat Earth entered the story in the nineteenth century, chiefly through a biography of Columbus that needed its hero to be opposed by fools. We have gone on believing it, perhaps because it is agreeable to think that others were once so easily deceived.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It shifts attention from what medieval people believed to when and why others came to misjudge them.
+- It acknowledges that modern scholars have made mistakes in translating the textbooks of the Middle Ages. || Không nói về lỗi dịch.
+- It introduces evidence that belief in a flat Earth was more common in the nineteenth century than before. || Thế kỷ 19 tin rằng người TRUNG CỔ nghĩ vậy, không phải tự họ tin đất phẳng.
+- It summarizes the arguments of a biography of Columbus that the rest of the text goes on to describe. || Cuốn tiểu sử là nguồn gốc của lỗi, không phải điều được tóm tắt ở đây.
+E Chuyển từ "họ có tin đất phẳng không" sang "ai bịa ra, từ bao giờ, vì sao ta vẫn tin".
+#CTC H
+P1 It is sometimes said that a map should be as detailed as possible. But a map of London on the scale of London would be useless, however accurate. The worth of a map lies in what it omits.
+P2 Whoever draws a map decides what does not deserve to be on it. Surveyors of one colony marked the roads, the mines, and the forts, and across the villages they printed the word "empty." The omission made for a clear map. It also made for a convenient one.
+Q Based on the texts, how would the author of Text 2 most likely regard the final sentence of Text 1?
++ As true but silent about whose interests an omission may serve
+- As false, because useful maps include everything that is important || Text 2 thừa nhận lược bỏ làm bản đồ rõ ràng.
+- As a principle that the surveyors of the colony failed to follow || Họ ĐÃ lược bỏ, tức là làm theo.
+- As an explanation of why maps are seldom completely accurate || Text 2 không bàn độ chính xác nói chung.
+E "A clear map" (đồng ý) nhưng cũng "a convenient one": bỏ sót làng mạc có lợi cho kẻ chiếm đất.
+#CID H
+P The following text is from Virginia Woolf's 1919 novel Night and Day. A man who prides himself on his self-control has just been overcome by strong feeling in the presence of Katharine. He felt, that is to say, what he had never consciously felt before; he was revealed to himself as other than he was wont to think him; he was afloat upon a sea of unknown and tumultuous possibilities. He paced once up and down the room, and then flung himself impetuously into the chair by Katharine's side. He had never felt anything like this before; he put himself entirely into her hands; he cast off all responsibility.
+Q Based on the text, what is true about the man?
++ He has discovered a side of himself that does not match his idea of who he is.
+- He has long suspected that he is less rational than other people take him to be. || "Never consciously felt before": không phải nghi ngờ từ lâu.
+- He has resolved to conceal from Katharine that he no longer knows his own mind. || Ông phó mặc cho cô, không giấu.
+- He has concluded that Katharine is responsible for the confusion that he feels. || Ông trút bỏ trách nhiệm, không buộc tội cô.
+E "He was revealed to himself as other than he was wont to think him": khác với hình ảnh ông vẫn có về mình.
+#CID H
+P In most languages the future lies ahead and the past behind. Speakers of Aymara, in the Andes, gesture the other way: they point forward when they speak of their grandparents and over the shoulder when they speak of tomorrow. The arrangement strikes outsiders as backward until its logic is explained. What has happened can be seen; what will happen cannot. And a thing that can be seen must be in front of one's eyes.
+Q Which choice best states the main idea of the text?
++ Aymara speakers' way of placing time in space rests on a reasonable connection between knowledge and sight.
+- Aymara speakers' gestures are difficult for outsiders to interpret because they do not match the words that accompany them. || Cử chỉ khớp với cách nghĩ; không nói lệch với lời.
+- Aymara speakers think more often about their ancestors than about the future because the past seems clearer to them. || Không so tần suất nghĩ.
+- Aymara speakers have adopted a way of speaking about time that is now found in many of the languages of the Andes. || Không nói lan sang ngôn ngữ khác.
+E Cái đã biết thì nhìn thấy được, nên ở trước mặt: logic nối hiểu biết với thị giác.
+#COT H
+P Economist Tomasz Zielinski argues that a town's farmers' market lowered prices in nearby supermarkets, not by drawing customers away but by letting shoppers see what vegetables could cost.
+Q Which finding, if true, would most directly support Zielinski's argument?
++ Supermarkets near the market lowered the prices of the vegetables sold there, though the number of their customers did not change.
+- Supermarkets near the market lost customers on the days when it was open and lowered the prices of nearly everything they sold. || Mất khách là cơ chế mà ông BÁC BỎ.
+- Shoppers who visited the market said that they had come chiefly because its vegetables were fresher than those in supermarkets. || Nói về độ tươi, không phải giá.
+- Supermarkets in towns without a market charged more for vegetables than the market did but less than they charged for fruit. || Không cho thấy tác động lên siêu thị gần chợ.
+E Hai điều: giá giảm ở đúng các món chợ bán (khách biết giá), và khách KHÔNG giảm.
+#COT X
+P Musicologist Clara Venn holds that audiences in the 1820s applauded between the movements of a symphony, and even during them, as a mark of close attention, and that the silence of modern audiences reflects not greater attention but greater formality.
+Q Which finding, if true, would most strongly support Venn's view of audiences in the 1820s?
++ Letters written after concerts report applause at particular modulations and solos and describe those passages in detail.
+- Reviews from the period complain that audiences talked with their neighbors and walked about while the music was being played. || Cho thấy họ KHÔNG chú ý.
+- Programs from the period ask audiences to hold their applause until the last movement of a symphony had come to an end. || Cho thấy có vỗ tay, không cho biết họ có chú ý hay không.
+- Composers of the period often repeated a movement if the audience applauded it loudly enough when it was first performed. || Cho thấy vỗ tay lớn, không gắn với sự chú ý kỹ.
+E Vỗ tay ở đúng một chỗ chuyển giọng và nhớ chi tiết đoạn đó: bằng chứng nghe rất chăm chú.
+#COQ H
+T Reading Scores of Students in Two School Programs
+R Program|Mean score, fall|Mean score, spring|Percent of students tested in spring
+R Program A|61|74|58
+R Program B|60|68|97
+P A district compared two reading programs and announced that Program A was the more effective, since the mean score of its students rose by 13 points and that of Program B's students by only 8. A statistician on the school board urged caution. Students who struggle are the likeliest to leave a program or miss a test, she noted, and ______
+Q Which choice most effectively uses data from the table to complete the statistician's argument?
++ only 58% of Program A's students were tested in the spring, compared with 97% of Program B's.
+- Program B's students began with a mean score of 60, only one point lower than that of Program A's. || Cho thấy điểm đầu tương đương, không liên quan lý lẽ về học sinh bỏ.
+- Program A's students had a mean score of 74 in the spring, six points higher than that of Program B's. || Nhắc lại lập luận của học khu.
+- nearly all of Program B's students were tested in the spring, when their mean score had risen to 68. || Thiếu tỉ lệ của Program A nên chưa thành lập luận.
+E Lập luận của bà: điểm A cao có thể vì học sinh yếu đã bỏ. Bằng chứng: chỉ 58% còn thi, so với 97%.
+#INF H
+P Two groups of volunteers memorized a route through a maze of corridors. One group had walked it; the other had watched a film taken by someone walking it. On the next day, both groups found their way equally well. The researchers then blocked one of the corridors. Those who had walked the route quickly found a way around the obstacle, while those who had seen the film turned back and began again from the entrance. Walking the route, it would appear, had taught the first group ______
++ how the corridors were related to one another and not merely the order of the turns.
+- to remember the order of the turns more accurately than the second group had done. || Ngày hôm sau hai nhóm tìm đường tốt như nhau.
+- that some of the corridors were likely to be blocked when they returned the next day. || Không ai được báo trước.
+- to move through the corridors more quickly than the person who had made the film. || Không có dữ liệu về tốc độ.
+E Đi đường cũ thì như nhau; chỉ khi bị chặn mới khác: nhóm đi bộ có bản đồ trong đầu, không chỉ chuỗi rẽ.
+#INF X
+P Critics who date the painting to 1510 point to its costumes, which were fashionable in that year and had vanished by 1520. The argument assumes that a painter shows people in the clothes of the day. But the sitter, according to her family's papers, died in 1509, and portraits of the dead were commonly painted from earlier drawings. If this portrait is one of them, its costumes tell us ______
++ when its model was made but not when the painting itself was.
+- that the painting cannot have been completed after 1520. || Bức tranh vẽ theo bản phác cũ có thể làm bất cứ lúc nào về sau.
+- that the family's papers give the wrong year for her death. || Giả thiết này không cho phép kết luận giấy tờ sai.
+- what was fashionable in the year in which it was painted. || Đây là giả định cũ mà đoạn văn đang bác bỏ.
+E Tranh vẽ người đã mất theo bản vẽ cũ: trang phục thuộc về thời của BẢN VẼ, không phải của bức tranh.
+#BOU M
+P Inside the pyramid, robots have photographed a narrow shaft that ends at a small stone door with two copper ______ what lies behind it, no one yet knows.
++ pins;
+- pins, || Comma splice.
+- pins || Hai câu dính liền.
+- pins, and, || Dấu phẩy sau and thừa.
+E Hai mệnh đề độc lập ("no one yet knows what lies behind it" đảo tân ngữ): chấm phẩy.
+#BOU H
+P The composer left instructions that the last page of the score, on which he had written only a single ______ be played as slowly as the performers could bear.
++ chord,
+- chord || Mệnh đề "on which..." cần phẩy đóng.
+- chord; || Chấm phẩy cắt chủ ngữ khỏi động từ be played.
+- chord— || Mở bằng phẩy thì phải đóng bằng phẩy, không phải gạch ngang.
+E Mệnh đề chèn "on which... chord" nằm giữa hai dấu phẩy.
+#BOU H
+P Not until the scaffolding came down did anyone ______ the stonemasons had carved their own faces among the saints.
++ notice that
+- notice, that || Không đặt phẩy trước mệnh đề that làm tân ngữ.
+- notice: that || Hai chấm cắt động từ khỏi tân ngữ.
+- notice that, || Dấu phẩy sau that thừa.
+E Notice + that + mệnh đề: không có dấu câu.
+#BOU H
+P The economist offered an unwelcome ______ the shortage had been caused not by the drought but by the price controls that were meant to relieve it.
++ conclusion:
+- conclusion, || Comma splice.
+- conclusion || Hai câu dính liền.
+- conclusion; that || Mệnh đề that không đứng độc lập sau chấm phẩy.
+E Câu trọn nghĩa + hai chấm + nội dung kết luận.
+#FSS H
+P The jury found the photographs, which the defense had asked it to disregard, more convincing than ______ of either witness.
++ the testimony
+- testifying || So photographs (danh từ) với testifying: không song song và thiếu mạo từ.
+- they found the testimony || Jury được gọi là it; thêm mệnh đề làm hỏng so sánh.
+- what testified || Sai nghĩa và cấu trúc với "of either witness".
+E So sánh danh từ với danh từ: photographs ... than the testimony of either witness.
+#FSS H
+P Scattered across the floor of the workshop, as though the carpenter had only just stepped out, ______ chisels, curls of cedar, and a half-finished oar.
++ lay
+- lies || Chủ ngữ là danh sách số nhiều đứng sau.
+- was lying || Số ít.
+- lying || Không phải động từ chia; câu thiếu động từ chính.
+E Câu đảo: "chisels, curls of cedar, and a half-finished oar lay scattered".
+#FSS H
+P The study's authors caution that their findings, although consistent with those of earlier trials, ______ interpreted as proof that the treatment is safe for children.
++ should not be
+- has not been || Số ít, trong khi findings là số nhiều, và sai nghĩa của lời dặn.
+- not being || Không phải động từ chia.
+- to not be || Câu thiếu động từ chính trong mệnh đề that.
+E Mệnh đề that cần động từ chia: "their findings should not be interpreted".
+#TRA H
+P Economists long treated the household as if it were a single person with a single purse. Studies of how families spend a windfall have undermined the assumption. Money given to mothers, ______ goes disproportionately to food and schooling, while the same sum given to fathers does not.
++ for instance,
+- nevertheless, || Câu sau minh họa cho câu trước, không đối lập.
+- in contrast, || Sự tương phản nằm trong câu, không phải giữa hai câu.
+- consequently, || Đây là phát hiện của nghiên cứu, không phải hệ quả.
+E Tiền cho mẹ, tiền cho cha tiêu khác nhau: ví dụ cho thấy giả định sai.
+#TRA H
+P The poet burned most of her drafts and asked her executor to burn the rest. He did not. Readers have been grateful to him ever since. ______ one may wonder whether gratitude settles the matter, since the promise that he broke was not made to them.
++ Still,
+- Thus, || Lòng biết ơn không dẫn tới sự băn khoăn.
+- Similarly, || Hai ý trái chiều.
+- In short, || Không phải tóm tắt mà là nghi vấn mới.
+E Người đọc biết ơn, dù vậy vẫn có câu hỏi về lời hứa: Still.
+#TRA H
+P Under the old law, a widow could inherit her husband's shop but could not sign a contract to supply it. Some widows hired a man to sign for them. Others simply signed their husbands' names. ______ the shops stayed open, and the law's authors could go on believing that it was obeyed.
++ Either way,
+- On the contrary, || Không bác bỏ câu trước.
+- By comparison, || Không so sánh.
+- To begin with, || Không phải ý đầu danh sách.
+E Hai cách lách luật, cùng một kết quả: Either way.
+#SYN H
+N In 1864, John Newlands noticed that chemical elements arranged by weight show similar properties at every eighth place.
+N His pattern broke down after the first few rows.
+N In 1869, Dmitri Mendeleev published a table that left gaps where the pattern seemed to fail.
+N Mendeleev predicted the properties of elements that would fill the gaps.
+N Three of the predicted elements were discovered between 1875 and 1886.
+Q The student wants to emphasize that Mendeleev's achievement went further than Newlands's. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Newlands noticed a pattern that broke down after a few rows, but Mendeleev, by leaving gaps in his, predicted elements that were later discovered.
+- Newlands noticed in 1864 that elements arranged by weight show similar properties at every eighth place, five years before Mendeleev published his own table. || Nhấn mạnh Newlands đi trước, không phải Mendeleev đi xa hơn.
+- Mendeleev published a table of the elements in 1869, and three elements that he had predicted were discovered during the years between 1875 and 1886. || Không nhắc tới Newlands.
+- Newlands and Mendeleev both arranged the chemical elements in ways that showed a pattern in their properties, and both found places where it seemed to fail. || Nêu điểm chung.
+E "Went further": Newlands dừng ở vài hàng đầu; Mendeleev để chỗ trống, dự đoán và được chứng minh.
+#SYN H
+N Sea sponges have no brains, nerves, or muscles.
+N They feed by pumping water through their bodies.
+N Researchers filmed sponges for months in time-lapse.
+N The films show the sponges slowly contracting and then expanding.
+N The movement pushes mucus and waste out of the sponge.
+N The researchers compared the movement to a sneeze.
+Q The student wants to present the researchers' finding to an audience unfamiliar with sponges. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Sea sponges, animals without brains, nerves, or muscles, nevertheless contract slowly to expel waste, in a movement that researchers compare to a sneeze.
+- Researchers who filmed sea sponges for months in time-lapse compared a movement that they observed in the films to a sneeze, which came as a surprise. || Không giải thích bọt biển là gì hay chuyển động để làm gì.
+- Sea sponges, which feed by pumping water through their bodies, have no brains, nerves, or muscles, a fact that makes them unlike most other animals. || Có giới thiệu nhưng thiếu phát hiện.
+- By filming sponges in time-lapse, researchers were able to see movements so slow that they could not have been noticed by a person watching the animals. || Nói về phương pháp, không nêu phát hiện.
+E Hai điều kiện: giới thiệu bọt biển (không não, thần kinh, cơ) và nêu phát hiện (co lại đẩy chất thải, như hắt hơi).

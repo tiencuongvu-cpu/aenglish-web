@@ -1,0 +1,215 @@
+#WIC E
+P Elephants seem to ______ old friends. When two that had once lived together met again after twenty years, they rushed toward each other, trumpeting, and touched trunks.
++ remember
+- avoid || Chúng chạy tới nhau, không tránh.
+- teach || Không có việc dạy.
+- fear || Ngược với cảnh vui mừng.
+E Hai mươi năm sau gặp lại vẫn mừng rỡ: chúng nhớ bạn cũ, remember.
+#WIC E
+P The soil in the valley is so ______ that farmers there can grow three crops in a single year without adding anything to it.
++ rich
+- deep || Độ sâu không giải thích ba vụ một năm mà không cần bón.
+- cold || Đất lạnh thì khó trồng.
+- dry || Đất khô thì khó trồng.
+E Ba vụ một năm mà không bón phân: đất màu mỡ, rich.
+#WIC E
+P Because the two towns shared one doctor, she had to ______ her time carefully: Mondays and Tuesdays in the first, Thursdays and Fridays in the second, and Wednesdays on the road between them.
++ divide
+- waste || "Carefully" trái với lãng phí.
+- forget || Không hợp nghĩa.
+- hide || Không hợp nghĩa.
+E Lịch chia theo ngày cho hai nơi: divide.
+#WIC M
+P The painter's neighbors thought her ______ because she never spoke at town meetings. In fact she was only shy, and those who visited her studio found her warm and full of jokes.
++ unfriendly
+- talkative || Ngược với việc không bao giờ nói.
+- famous || Không giải thích việc im lặng.
+- generous || Không đối lập với warm.
+E "In fact... warm": hàng xóm tưởng bà lạnh lùng, unfriendly.
+#WIC M
+P At first the new medicine seemed to work for everyone. As more people took it, however, doctors began to notice ______. A few patients did not improve at all, and one grew worse.
++ exceptions
+- improvements || "However" và ví dụ cho thấy điều xấu.
+- directions || Chỉ dẫn: không hợp.
+- traditions || Truyền thống: không hợp.
+E Tưởng có tác dụng với mọi người, rồi vài người không khỏi: ngoại lệ, exceptions.
+#TSP E
+P A sundial needs no batteries and has no moving parts. A post in the middle throws a shadow on a flat face, and as the Sun crosses the sky, the shadow moves from one hour to the next. The oldest sundials known were made in Egypt about 3,500 years ago. They have one weakness: on a cloudy day, or at night, they cannot tell the time at all.
+Q Which choice best states the main purpose of the text?
++ To explain how a sundial works and mention a limit on its use
+- To argue that sundials are better than clocks with batteries || Không tranh luận cái nào tốt hơn.
+- To describe how the first sundials in Egypt were discovered || Chỉ nói niên đại.
+- To give instructions for building a sundial in a garden || Không có hướng dẫn chế tạo.
+E Phần đầu: cách hoạt động. Câu cuối: "one weakness".
+#TSP M
+P The following text is from Kenneth Grahame's 1908 novel The Wind in the Willows. The Mole and the Water Rat have been lost in a snowy wood and have just been taken in by the Badger. He conducted the two animals to a long room that seemed half bedchamber and half loft. The Badger's winter stores, which indeed were visible everywhere, took up half the room—piles of apples, turnips, and potatoes, baskets full of nuts, and jars of honey; but the two little white beds on the remainder of the floor looked soft and inviting, and the linen on them, though coarse, was clean and smelt beautifully of lavender; and the Mole and the Water Rat, shaking off their garments in some thirty seconds, tumbled in between the sheets in great joy and contentment.
+Q Which choice best states the main purpose of the text?
++ To present the Badger's home as a place of comfort and plenty
+- To suggest that the Badger seldom has guests in his home || Có sẵn hai chiếc giường nhỏ; đoạn không nói ít khách.
+- To show that the Mole and the Rat are too excited to sleep || Hai con thay đồ trong nửa phút rồi chui vào chăn, rất thỏa lòng.
+- To explain how the Badger gathered his stores for the winter || Chỉ tả kho đồ, không nói cách gom.
+E Táo, hạt, mật ong chất đống, giường sạch thơm mùi oải hương: ấm cúng và đủ đầy.
+#CTC M
+P1 Our town should build a new swimming pool. The old one is crowded every weekend in summer, and some children are turned away. A bigger pool would let everyone swim.
+P2 The town pool is full on Saturdays and Sundays, but on weekday mornings it is almost empty. If the town offered free swimming lessons at those times, many families would come then, and the weekends would be less crowded.
+Q Based on the texts, how would the author of Text 2 most likely respond to the author of Text 1?
++ By suggesting that the problem could be solved without building anything
+- By arguing that the pool is not really crowded at any time of the week || Text 2 thừa nhận cuối tuần đông.
+- By claiming that most children in the town do not know how to swim || Text 2 đề nghị dạy bơi nhưng không khẳng định điều này.
+- By agreeing that a bigger pool is the only way to let everyone swim || Text 2 đưa cách khác.
+E Text 2 đề nghị học bơi miễn phí sáng ngày thường: bớt đông mà không cần xây hồ mới.
+#CID E
+P Barn owls hunt in the dark. Their faces are shaped like dishes, and the shape gathers sound and sends it to the ears. One ear is a little higher than the other. Because of this, a sound reaches one ear slightly before the other, and the owl can tell exactly where a mouse is moving, even under snow.
+Q According to the text, how does having one ear higher than the other help a barn owl?
++ It helps the owl find where a sound is coming from.
+- It keeps snow from getting into the owl's ears. || Tuyết chỉ là nơi chuột trốn.
+- It allows the owl to fly without making a sound. || Không nói về tiếng bay.
+- It makes the owl's face look larger to a mouse. || Không được nhắc tới.
+E Âm thanh tới hai tai lệch nhau một chút, nên cú biết chính xác vị trí con chuột.
+#CID M
+P The following text is from Frances Hodgson Burnett's 1911 novel The Secret Garden. Colin is a boy who has spent most of his life in bed. When he held up his head and fixed his strange eyes on you it seemed as if you believed him almost in spite of yourself though he was only ten years old—going on eleven. At this moment he was especially convincing because he suddenly felt the fascination of actually making a sort of speech like a grownup person.
+Q Based on the text, what effect does Colin have on the people who listen to him?
++ They find themselves believing him.
+- They feel sorry for him because he is ill. || Không nói họ thương hại.
+- They laugh at him for speaking like an adult. || Cậu thuyết phục, không gây cười.
+- They wonder whether he is really ten years old. || Tuổi chỉ để cho thấy cậu còn nhỏ.
+E "It seemed as if you believed him almost in spite of yourself".
+#COT E
+P A farmer thinks that the hens on her farm lay more eggs when they have more hours of light.
+Q Which finding, if true, would most directly support the farmer's idea?
++ Hens in a barn with lamps that stayed on in the evening laid more eggs than hens in a barn without them.
+- Hens in a barn with lamps that stayed on in the evening ate their food more slowly than the other hens did. || Nói về tốc độ ăn.
+- Hens that were two years old laid fewer eggs than hens that were one year old, whatever barn they were in. || Nói về tuổi gà.
+- Hens that lived near the road laid eggs that were the same size as those of the hens that lived near the pond. || Nói về vị trí và kích thước trứng.
+E So sánh nhiều ánh sáng và ít ánh sáng, theo số trứng.
+#COT M
+P In Charlotte Brontë's 1847 novel Jane Eyre, the narrator describes two sisters, Diana and Mary. A student claims that the narrator is drawn to Diana partly because she enjoys following a strong person.
+Q Which quotation from Jane Eyre most effectively illustrates the student's claim?
++ "It was my nature to feel pleasure in yielding to an authority supported like hers"
+- "Diana had a voice toned, to my ear, like the cooing of a dove" || Tả giọng nói, không nói về việc thích nghe theo.
+- "Mary's countenance was equally intelligent—her features equally pretty" || Nói về Mary.
+- "She possessed eyes whose gaze I delighted to encounter" || Thích ánh mắt, chưa nói thích tuân theo.
+E "Pleasure in yielding to an authority": thích thuận theo người có uy.
+#COQ E
+G line
+T Height of Two Bean Plants (centimeters)
+R Day|Window|Closet
+R Day 5|4|5
+R Day 10|10|13
+R Day 15|18|20
+R Day 20|29|21
+P A student grew one bean plant by a window and another in a dark closet. At first she was surprised: the plant in the closet was the taller of the two. By the end, though, the plant in the closet had almost stopped growing, while the other had not. On day 20, ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ the plant by the window was 29 centimeters tall, and the plant in the closet was only 21.
+- the plant by the window was 18 centimeters tall, and the plant in the closet was 20. || Đây là ngày 15.
+- the plant in the closet was 21 centimeters tall, much taller than it had been on day 5. || Không so với cây ở cửa sổ.
+- the plant in the closet was taller than the plant by the window, as it had been before. || Sai: 21 thấp hơn 29.
+E Ngày 20: cửa sổ 29, tủ 21; cây trong tủ chỉ thêm 1 cm từ ngày 15.
+#INF E
+P Ice is lighter than water, so it floats. When a lake freezes, the ice forms on top and keeps the water below from losing more heat. Fish can live all winter in that water. If ice were heavier than water, it would sink, and lakes would freeze from the bottom up until they were solid. In that case, the fish ______
++ would probably not live through the winter.
+- would swim closer to the bottom of the lake. || Đáy hồ đã đóng băng.
+- would become lighter than the water as well. || Không liên quan.
+- would keep the lake from freezing in winter. || Cá không ngăn được hồ đóng băng.
+E Hồ đóng băng đặc thì không còn nước cho cá sống.
+#INF M
+P Workers building a road in Mexico found the bones of dozens of mammoths in a group of deep pits. The walls of the pits were straight, and the ground around them had been part of a dry lake where mammoths came to feed. Mammoths do not dig, and floods leave holes with sloping sides. The pits ______
++ were probably dug by people to trap the animals.
+- were probably dug by mammoths looking for food. || "Mammoths do not dig".
+- were probably made by a flood that filled the lake. || Lũ để lại hố bờ dốc thoải.
+- were probably made by the workers building the road. || Xương đã nằm trong hố từ trước.
+E Loại voi ma mút, loại lũ; vách thẳng, nơi voi hay tới: bẫy do người đào.
+#BOU E
+P Most spiders have eight ______ but some kinds that live in dark caves have none at all.
++ eyes,
+- eyes || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
+- eyes: || Hai chấm không đứng trước but ở đây.
+- eyes. || Dấu chấm rồi chữ but viết thường: sai.
+E Hai mệnh đề độc lập + but: phẩy trước but.
+#BOU E
+P The Eiffel Tower was supposed to stand for only twenty ______ was saved because it turned out to be useful as a radio antenna.
++ years. It
+- years, it || Comma splice.
+- years it || Hai câu dính liền.
+- years. Because it || Tạo mệnh đề phụ, hỏng cấu trúc "it was saved because".
+E Hai câu độc lập: dấu chấm.
+#BOU M
+P Although the island is only four kilometers ______ it is home to eleven kinds of birds that are found nowhere else.
++ long,
+- long || Mệnh đề Although đứng đầu cần dấu phẩy.
+- long; || Mệnh đề phụ không đứng một mình.
+- long, but || Although và but không dùng cùng nhau.
+E Although + mệnh đề phụ + phẩy + mệnh đề chính.
+#BOU M
+P Mr. ______ garden, which wins a prize every year, is watered entirely with rain that he collects in old bathtubs.
++ Ortiz's
+- Ortizes || Số nhiều, không sở hữu.
+- Ortizes' || Sở hữu số nhiều, nhưng chỉ có một ông Ortiz.
+- Ortiz || Thiếu sở hữu trước garden.
+E Khu vườn CỦA ông Ortiz: Ortiz's.
+#FSS E
+P The man who repairs the clocks in all of the city's towers ______ afraid of heights.
++ is
+- are || Chủ ngữ là the man, không phải towers hay clocks.
+- were || Số nhiều.
+- be || Không phải động từ chia.
+E Bỏ mệnh đề who: The man is afraid.
+#FSS E
+P If you leave the milk outside tonight, it ______ by morning, because the temperature is going to drop well below zero.
++ will freeze
+- froze || Quá khứ: sai với tonight.
+- has frozen || Hiện tại hoàn thành không hợp với tương lai.
+- would have frozen || Trái quá khứ: không hợp với "if you leave".
+E Điều kiện loại 1: if + hiện tại, will + động từ.
+#FSS M
+P My sister speaks three languages, plays two instruments, and ______ her own clothes.
++ makes
+- making || Phá song song với speaks, plays.
+- she makes || Thêm chủ ngữ làm hỏng danh sách động từ.
+- to make || Phá song song.
+E Song song: speaks, plays, and makes.
+#TRA E
+P The recipe calls for two hours in the oven. ______ if you are in a hurry, you can cut the potatoes into small pieces and bake them for forty minutes.
++ However,
+- For this reason, || Hai tiếng không phải lý do để nướng 40 phút.
+- In the same way, || Hai cách khác nhau.
+- For example, || Không phải ví dụ.
+E Bình thường hai tiếng, NHƯNG nếu vội có cách khác.
+#TRA E
+P Volcanoes can destroy whole towns. They can also create new land. ______ the island of Surtsey, near Iceland, rose out of the sea during an eruption in 1963.
++ For instance,
+- In contrast, || Surtsey minh họa cho câu trước.
+- Therefore, || Không phải kết luận.
+- Even so, || Không phải nhượng bộ.
+E Surtsey là ví dụ của đất mới do núi lửa tạo ra.
+#TRA M
+P No one in the family would say who had broken the window. My brother looked at the ceiling. My cousin looked at her shoes. The dog, ______ looked straight at my father and wagged its tail.
++ meanwhile,
+- therefore, || Việc chó nhìn không phải kết quả.
+- for example, || Con chó hành động khác, không phải ví dụ của né tránh.
+- in other words, || Không diễn đạt lại.
+E Cùng lúc đó, con chó lại nhìn thẳng: meanwhile.
+#SYN E
+N The Trans-Siberian Railway crosses Russia.
+N It is more than 9,000 kilometers long.
+N It runs from Moscow to Vladivostok.
+N The trip takes about seven days.
+N The railway was completed in 1916.
+Q The student wants to tell readers how long a trip on the railway takes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A trip on the Trans-Siberian Railway from Moscow to Vladivostok takes about seven days.
+- The Trans-Siberian Railway, which was completed in 1916, runs from Moscow to Vladivostok. || Không có thời gian đi.
+- The Trans-Siberian Railway, which crosses Russia, is more than 9,000 kilometers long. || Nói độ dài đường, không phải thời gian.
+- Workers completed the Trans-Siberian Railway, which begins in Moscow, in the year 1916. || Nói năm hoàn thành.
+E "How long a trip takes": khoảng bảy ngày.
+#SYN M
+N Maria Sibylla Merian was a German artist and naturalist born in 1647.
+N Many people of her time believed that insects came from mud.
+N Merian raised caterpillars at home.
+N She watched them turn into moths and butterflies.
+N She drew each stage of their lives.
+Q The student wants to explain how Merian's work challenged a common belief. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ While many people believed that insects came from mud, Merian watched caterpillars become moths and butterflies and drew each stage.
+- Merian, a German artist and naturalist who was born in 1647, raised caterpillars at home and made many drawings of them and of moths. || Không nêu niềm tin bị thách thức.
+- In the 1600s, many people believed that insects came from mud, and few of them had ever raised caterpillars in their own homes. || Không nói tới công trình của Merian.
+- Merian drew the lives of insects in stages, which made her drawings different from those that were made by other artists of her time. || Không nêu niềm tin; điều so sánh không có trong ghi chú.
+E Nêu niềm tin (từ bùn) và việc bà quan sát trái với nó (sâu hóa bướm).

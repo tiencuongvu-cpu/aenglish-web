@@ -91,12 +91,12 @@ export function formView(id: string): FormView | null {
 }
 
 /** A one-line summary of a filled-in form: "3 Met, 1 Developing". */
-export function ratingSummary(ratings: Record<string, number>): string {
+export function ratingSummary(ratings: Record<string, number>, names?: Record<number, string>): string {
   const counts = new Map<number, number>();
   for (const v of Object.values(ratings)) if (v >= 1 && v <= 4) counts.set(v, (counts.get(v) ?? 0) + 1);
   return [4, 3, 2, 1]
     .filter((n) => counts.get(n))
-    .map((n) => `${counts.get(n)} ${ratingLabel(n)}`)
+    .map((n) => `${counts.get(n)} ${names?.[n] ?? ratingLabel(n)}`)
     .join(", ");
 }
 

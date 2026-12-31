@@ -43,7 +43,7 @@ export default function NoticeSettings({ initial, ready }: { initial: NoticeConf
             <input type="checkbox" name="parents" defaultChecked={initial.parents} className="mt-1 h-4 w-4" />
             <span>
               <b>Also email parents</b>
-              <span className="block text-sm text-mute">Only parents with an email and a private parent link (set on the student&apos;s page), so every email has a stop link.</span>
+              <span className="block text-sm text-mute">Only parents with an email and a private parent link (set on the student&apos;s page), so every email has a stop link. Emails to parents are in English and Vietnamese.</span>
             </span>
           </label>
         </fieldset>

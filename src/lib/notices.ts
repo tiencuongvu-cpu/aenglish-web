@@ -16,6 +16,8 @@ import { DEMO } from "@/lib/demo/mode";
 import { owed, vnd, dmy, type Bill, type Payment } from "@/lib/fees";
 import { loadContactEmails } from "@/lib/contact-email";
 import { approvalEmail, esc, layout, mailReady, sendMail, SITE } from "@/lib/mail";
+import { viPeriod } from "@/lib/bilingual";
+import { monthName } from "@/lib/parent-report";
 import { createAdminClient } from "@/lib/supabase/server";
 
 export type NoticeKind = "homework_late" | "fee_soon" | "fee_late" | "report_new" | "class_soon";
@@ -85,16 +87,19 @@ export function studentFooter() {
 export function parentFooter(token: string) {
   const link = `${SITE}/parent/${token}#email-notices`;
   return {
-    text: `\n\nYou get these notices because the school added your email to this student's account. To stop them, open ${link} and press "Stop these emails".`,
-    html: `<p style="font-family:Arial,sans-serif;font-size:12px;color:#6b6880;max-width:560px;margin:12px auto 0;padding:0 24px">You get these notices because the school added your email to this student's account. <a href="${link}">Stop these emails</a>.</p>`,
+    text: `\n\nYou get these notices because the school added your email to this student's account. To stop them, open ${link} and switch off "Email notices".\nPhụ huynh nhận được email này vì nhà trường đã lưu email của phụ huynh trong tài khoản của con. Nếu không muốn nhận nữa, phụ huynh mở đường dẫn trên và tắt mục "Email nhắc".`,
+    html: `<p style="font-family:Arial,sans-serif;font-size:12px;color:#6b6880;max-width:560px;margin:12px auto 0;padding:0 24px">You get these notices because the school added your email to this student's account. <a href="${link}">Stop these emails</a>.<br><span lang="vi">Phụ huynh nhận được email này vì nhà trường đã lưu email của phụ huynh trong tài khoản của con. <a href="${link}">Tắt các email này</a>.</span></p>`,
   };
 }
 
-function build(o: { title: string; lead: string; lines: string[]; button: [string, string]; footer: { text: string; html: string } }) {
-  const text = `${o.lead}\n\n${o.lines.join("\n")}\n\n${o.button[0]}: ${o.button[1]}${o.footer.text}`;
-  const html = layout(o.title, `<p>${esc(o.lead)}</p>${o.lines.length ? `<p>${o.lines.map(esc).join("<br>")}</p>` : ""}`, o.button) + o.footer.html;
+function build(o: { title: string; lead: string; lines: string[]; button: [string, string]; /** The same notice in Vietnamese, below the English (every email to a parent). */ vi?: { title: string; lead: string }; footer: { text: string; html: string } }) {
+  const text = `${o.lead}\n\n${o.vi ? `${o.vi.lead}\n\n` : ""}${o.lines.join("\n")}\n\n${o.button[0]}: ${o.button[1]}${o.footer.text}`;
+  const html = layout(o.title, `<p>${esc(o.lead)}</p>${o.vi ? `<div lang="vi" style="border-top:1px solid #d6d3c4;margin-top:16px;padding-top:4px"><p style="font-weight:bold;font-size:17px;margin:12px 0 0">${esc(o.vi.title)}</p><p>${esc(o.vi.lead)}</p></div>` : ""}${o.lines.length ? `<p>${o.lines.map(esc).join("<br>")}</p>` : ""}`, o.button) + o.footer.html;
   return { text, html };
 }
+
+/** Subject line for a parent: English, then Vietnamese. */
+const bi = (en: string, vi: string) => `${en} | ${vi}`;
 
 /** Everything that would be sent now, with the reason for any that won't be. Reads only. */
 export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promise<{ items: Notice[]; error?: string }> {
@@ -267,7 +272,7 @@ function groupHomework(items: (Notice & { detail: Record<string, string>; tok?: 
     }
     const n = g[0];
     const footer = n.recipient === "student" ? studentFooter() : parentFooter(n.tok ?? "");
-    const m = lateListMessage(n.recipient, n.student, g.map((x) => `${x.detail.title} (${x.detail.cls}, due ${x.detail.due})`), footer, n.tok);
+    const m = lateListMessage(n.recipient, n.student, g.map((x) => `${x.detail.title} (${x.detail.cls}, ${n.recipient === "parent" ? "due · hạn" : "due"} ${x.detail.due})`), footer, n.tok);
     out.push({ ...strip(n), ...m, about: `${g.length} tasks`, refs: g.map((x) => x.ref) });
   }
   return out;
@@ -283,10 +288,12 @@ export function lateListMessage(rc: "student" | "parent", name: string, lines: s
   const f = first(name);
   const parentPage = tok ? `${SITE}/parent/${tok}` : SITE;
   const title = `${lines.length} homework tasks not handed in yet`;
-  const b =
-    rc === "student"
-      ? build({ title, lead: `Hi ${f}, these tasks were due and we haven't got them yet. It's not too late: hand them in and your teacher will still mark them.`, lines, button: ["Open my tasks", `${SITE}/student?tab=work`], footer })
-      : build({ title, lead: `Hello, this is a short note from Aenglish. ${name} has ${lines.length} tasks that were due and have not been handed in yet.`, lines, button: [`See ${f}'s progress`, parentPage], footer });
+  if (rc === "parent") {
+    const vi = { title: `Con còn ${lines.length} bài tập chưa nộp`, lead: `Kính gửi phụ huynh, Aenglish xin nhắn một tin ngắn. ${name} còn ${lines.length} bài tập đã đến hạn mà chưa nộp. Danh sách bài ở ngay bên dưới.` };
+    const b = build({ title, lead: `Hello, this is a short note from Aenglish. ${name} has ${lines.length} tasks that were due and have not been handed in yet. They are listed below.`, vi, lines, button: [`See ${f}'s progress · Xem kết quả học tập`, parentPage], footer });
+    return { subject: bi(title, vi.title), ...b };
+  }
+  const b = build({ title, lead: `Hi ${f}, these tasks were due and we haven't got them yet. It's not too late: hand them in and your teacher will still mark them.`, lines, button: ["Open my tasks", `${SITE}/student?tab=work`], footer });
   return { subject: title, ...b };
 }
 
@@ -295,25 +302,35 @@ export function noticeMessage(kind: NoticeKind, rc: "student" | "parent", name: 
   const parentPage = tok ? `${SITE}/parent/${tok}` : SITE;
   if (kind === "homework_late") {
     const title = `Homework not handed in yet: ${d.title}`;
-    const b =
-      rc === "student"
-        ? build({ title, lead: `Hi ${f}, your task for ${d.cls} was due on ${d.due} and we haven't got it yet. It's not too late: hand it in today and your teacher will still mark it.`, lines: [d.title], button: ["Open the task", d.link], footer })
-        : build({ title, lead: `Hello, this is a short note from Aenglish. ${name}'s task for ${d.cls} was due on ${d.due} and has not been handed in yet.`, lines: [d.title], button: [`See ${f}'s progress`, parentPage], footer });
+    if (rc === "parent") {
+      const vi = { title: `Con chưa nộp bài tập: ${d.title}`, lead: `Kính gửi phụ huynh, Aenglish xin nhắn một tin ngắn. Bài tập của ${name} ở lớp ${d.cls} có hạn nộp ngày ${d.due} và đến nay con chưa nộp.` };
+      const b = build({ title, lead: `Hello, this is a short note from Aenglish. ${name}'s task for ${d.cls} was due on ${d.due} and has not been handed in yet.`, vi, lines: [d.title], button: [`See ${f}'s progress · Xem kết quả học tập`, parentPage], footer });
+      return { subject: bi("Homework not handed in yet", vi.title), ...b };
+    }
+    const b = build({ title, lead: `Hi ${f}, your task for ${d.cls} was due on ${d.due} and we haven't got it yet. It's not too late: hand it in today and your teacher will still mark it.`, lines: [d.title], button: ["Open the task", d.link], footer });
     return { subject: title, ...b };
   }
   if (kind === "fee_soon" || kind === "fee_late") {
     const late = kind === "fee_late";
     const title = late ? `Fee overdue: ${d.period}` : `Fee due on ${d.due}: ${d.period}`;
-    const lead =
-      rc === "student"
-        ? late
-          ? `Hi ${f}, the fee for ${d.period} was due on ${d.due}. ${d.left} is still to pay. If you have already paid, please tell your teacher so we can update it.`
-          : `Hi ${f}, a quick reminder: the fee for ${d.period} is due on ${d.due}. ${d.left} is still to pay.`
-        : late
-          ? `Hello, this is a short note from Aenglish. The fee for ${name} (${d.period}) was due on ${d.due}, and ${d.left} is still to pay. If you have already paid, please reply so we can update it.`
-          : `Hello, this is a short reminder from Aenglish. The fee for ${name} (${d.period}) is due on ${d.due}, and ${d.left} is still to pay.`;
-    const b = build({ title, lead, lines: [], button: rc === "student" ? ["See my fees", `${SITE}/student#fees`] : ["See the fees", `${parentPage}#fees`], footer });
-    return { subject: title, ...b };
+    if (rc === "parent") {
+      const p = viPeriod(d.period);
+      const left = d.left.replace(/,/g, ".").replace(/đ$/, " đ");
+      const vi = {
+        title: late ? `Học phí quá hạn: ${p}` : `Học phí đến hạn ngày ${d.due}: ${p}`,
+        lead: late
+          ? `Kính gửi phụ huynh, Aenglish xin nhắn một tin ngắn. Học phí của ${name} (${p}) có hạn đóng ngày ${d.due}, hiện còn ${left} chưa đóng. Nếu gia đình đã đóng, xin trả lời email này để nhà trường cập nhật.`
+          : `Kính gửi phụ huynh, Aenglish xin nhắc nhẹ: học phí của ${name} (${p}) đến hạn vào ngày ${d.due}, hiện còn ${left} chưa đóng.`,
+      };
+      const lead = late
+        ? `Hello, this is a short note from Aenglish. The fee for ${name} (${d.period}) was due on ${d.due}, and ${d.left} is still to pay. If you have already paid, please reply so we can update it.`
+        : `Hello, this is a short reminder from Aenglish. The fee for ${name} (${d.period}) is due on ${d.due}, and ${d.left} is still to pay.`;
+      return { subject: bi(title, vi.title), ...build({ title, lead, vi, lines: [], button: ["See the fees · Xem học phí", `${parentPage}#fees`], footer }) };
+    }
+    const lead = late
+      ? `Hi ${f}, the fee for ${d.period} was due on ${d.due}. ${d.left} is still to pay. If you have already paid, please tell your teacher so we can update it.`
+      : `Hi ${f}, a quick reminder: the fee for ${d.period} is due on ${d.due}. ${d.left} is still to pay.`;
+    return { subject: title, ...build({ title, lead, lines: [], button: ["See my fees", `${SITE}/student#fees`], footer }) };
   }
   if (kind === "class_soon") {
     const title = `Your ${d.cls} lesson starts ${d.when}`;
@@ -327,8 +344,9 @@ export function noticeMessage(kind: NoticeKind, rc: "student" | "parent", name: 
     return { subject: title, ...b };
   }
   const title = `New monthly report for ${name}`;
-  const b = build({ title, lead: `Hello, ${name}'s teacher has written the monthly report for ${d.period}. You can read it, with the month's scores and homework, on your private page.`, lines: [], button: ["Read the report", parentPage], footer });
-  return { subject: title, ...b };
+  const vi = { title: `Báo cáo tháng mới của ${name}`, lead: `Kính gửi phụ huynh, giáo viên của ${name} đã viết báo cáo ${viPeriod(d.period)}. Phụ huynh có thể đọc báo cáo, cùng điểm số và bài tập trong tháng, trên trang riêng của gia đình.` };
+  const b = build({ title, lead: `Hello, ${name}'s teacher has written the monthly report for ${monthName(d.period)}. You can read it, with the month's scores and homework, on your private page.`, vi, lines: [], button: ["Read the report · Đọc báo cáo", parentPage], footer });
+  return { subject: bi(title, vi.title), ...b };
 }
 
 /** Send what is due now (at most LIMIT_PER_RUN) and log each one so it is never sent twice. */

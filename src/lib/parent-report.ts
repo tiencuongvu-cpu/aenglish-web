@@ -5,8 +5,10 @@
  */
 import { z } from "zod";
 import { aiProviders, askJson, takeBudget } from "@/lib/ai/chat";
+import { joinBi, viPeriod, type Bi } from "@/lib/bilingual";
 import { deadlineNote } from "@/lib/class-work";
 import { createAdminClient } from "@/lib/supabase/server";
+import { translateText } from "@/lib/translate";
 
 const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").replace(/\/$/, "");
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -109,22 +111,54 @@ export function factLines(f: MonthFacts) {
   ].filter(Boolean);
 }
 
-/** A ready-made letter when the AI is not available. */
-export function plainReport(f: MonthFacts, teacher: string) {
-  const first = f.student.trim().split(/\s+/).slice(-2).join(" ") || "your child";
-  const lines = factLines(f).map((l) => `- ${l}`).join("\n");
-  const good = f.strengths.length ? `\n\nWhat is going well: ${f.strengths.join("; ")}.` : "";
-  const next = f.nextSteps.length ? `\n\nWhat we will work on next: ${f.nextSteps.join("; ")}.` : "";
-  const quiet = f.studyDays === 0 && f.tasks.handedIn === 0 ? `\n\n${first} did not study on the website this month. A short, regular routine at home (15 minutes a day) would help a lot.` : "";
-  return `Dear parent,\n\nHere is ${first}'s English progress for ${f.month} at Aenglish.\n\n${lines}${good}${next}${quiet}\n\nThank you for your support at home. Please reply to this email if you have any questions.\n\nBest wishes,\n${teacher || "Your child's teacher"}`;
+/** The same facts in Vietnamese. */
+export function factLinesVi(f: MonthFacts) {
+  const t = f.tasks;
+  return [
+    `Số ngày có học trên trang web: ${f.studyDays}`,
+    `Số bài News Lesson đã học: ${f.lessons}`,
+    `Số bài tập lớp đã nộp: ${t.handedIn}${t.onTime || t.late ? ` (${t.onTime} bài đúng hạn, ${t.late} bài muộn)` : ""}${t.avgPct != null ? `, điểm trung bình ${t.avgPct}%` : ""}`,
+    t.missing ? `Số bài tập đến hạn trong tháng mà chưa nộp: ${t.missing}` : "",
+    f.writing.n ? `Luyện IELTS Writing: ${f.writing.n} bài, band trung bình ${f.writing.avg}, cao nhất ${f.writing.best}` : "",
+    f.speaking.n ? `Luyện IELTS Speaking: ${f.speaking.n} lần, band trung bình ${f.speaking.avg}, cao nhất ${f.speaking.best}` : "",
+  ].filter(Boolean);
+}
+
+/** A ready-made letter in both languages when the AI is not available. */
+export function plainReport(f: MonthFacts, teacher: string): Bi {
+  const first = f.student.trim().split(/\s+/).slice(-2).join(" ");
+  const list = (lines: string[]) => lines.map((l) => `- ${l}`).join("\n");
+  const nothing = f.studyDays === 0 && f.tasks.handedIn === 0;
+  const en = [
+    "Dear parent,",
+    `Here is ${first || "your child"}'s English progress for ${f.month} at Aenglish.`,
+    list(factLines(f)),
+    nothing ? `${first || "Your child"} did not study on the website this month. A short, regular routine at home (15 minutes a day) would help a lot.` : "",
+    "Thank you for your support at home. Please reply to this email if you have any questions.",
+    `Best wishes,\n${teacher || "Your child's teacher"}`,
+  ];
+  const vi = [
+    "Kính gửi phụ huynh,",
+    `Aenglish xin gửi kết quả học tiếng Anh ${viPeriod(f.month)} của con${first ? ` ${first}` : ""}.`,
+    list(factLinesVi(f)),
+    nothing ? "Tháng này con chưa học trên trang web. Nếu con có thói quen học ngắn và đều ở nhà (15 phút mỗi ngày) thì sẽ tiến bộ rất nhiều." : "",
+    "Cảm ơn gia đình đã đồng hành cùng con ở nhà. Nếu có câu hỏi, phụ huynh cứ trả lời email này.",
+    `Trân trọng,\n${teacher || "Giáo viên của con"}`,
+  ];
+  return { en: en.filter(Boolean).join("\n\n"), vi: vi.filter(Boolean).join("\n\n") };
 }
 
 const ReportSchema = z.object({ text: z.string().min(80).max(3000) });
 
-/** An AI letter from the facts (falls back to the ready-made one). The teacher edits it before sending. */
-export async function draftParentReport(f: MonthFacts, teacher: string, current: string): Promise<{ text: string; ai: boolean }> {
+/**
+ * An AI letter from the facts, in English and Vietnamese (falls back to the ready-made one).
+ * The teacher reads and edits both before sending. If only the translation fails, `vi` is empty.
+ */
+export async function draftParentReport(f: MonthFacts, teacher: string, current: Bi): Promise<Bi & { ai: boolean; notes: string[] }> {
+  const ready = { ...plainReport(f, teacher), ai: false, notes: ["Ready-made letter in both languages from the month's numbers (the AI is busy or not set up). Edit it as you like."] };
   const providers = aiProviders({ gemini: 2500, groq: 1400 });
-  if (!providers.length || !takeBudget("parent-report", Number(process.env.CLASS_AI_DAILY_LIMIT ?? 60))) return { text: plainReport(f, teacher), ai: false };
+  if (!providers.length || !takeBudget("parent-report", Number(process.env.CLASS_AI_DAILY_LIMIT ?? 60))) return ready;
+  const written = [current.en, current.vi].map((x) => x.trim().slice(0, 1500)).filter(Boolean).join("\n\n");
   const r = await askJson({
     feature: "parent-report",
     system: `You help an English teacher in Vietnam write a monthly progress letter to a student's parents. Write warm, clear, simple English (about B1 level), no emojis, no markdown. Use ONLY the facts given; never invent scores, events or behaviour. Reply with ONE JSON object only.`,
@@ -134,23 +168,42 @@ ${factLines(f).map((l) => `- ${l}`).join("\n")}
 ${f.strengths.length ? `Strengths (from the progress summary): ${f.strengths.join("; ")}` : ""}
 ${f.nextSteps.length ? `Next steps (from the progress summary): ${f.nextSteps.join("; ")}` : ""}
 ${f.teacherNotes.length ? `The teacher's notes to the student this month: ${f.teacherNotes.join(" | ")}` : ""}
-${current.trim() ? `The teacher has already written: """${current.slice(0, 1500)}""" Keep its ideas and improve it.` : ""}
+${written ? `The teacher has already written (in English, Vietnamese or both): """${written}""" Keep its ideas and improve it, in English.` : ""}
 Write a letter of 150–230 words to the parents, starting "Dear parent," and ending with "Best wishes," and the teacher's name on the next line. Cover: how much the student studied, how they did on class tasks (mention on time / late if given), IELTS practice if any, one or two specific strengths, one or two things to work on, and one simple way the family can help at home. If there was little or no activity, say so kindly and clearly. Use short paragraphs. Return {"text":""}.`,
     schema: ReportSchema,
     providers,
     timeoutMs: 30_000,
   });
-  return r ? { text: r.data.text.trim(), ai: true } : { text: plainReport(f, teacher), ai: false };
+  if (!r) return ready;
+  const en = r.data.text.trim();
+  const tr = await translateText(en, "vi");
+  return {
+    en,
+    vi: tr?.text ?? "",
+    ai: true,
+    notes: tr
+      ? ["Drafted by AI in English and Vietnamese from the month's saved work. Read and edit both before you send.", ...tr.notes]
+      : ["Drafted by AI in English. The Vietnamese translation didn't work this time: press Translate into Vietnamese again in a minute."],
+  };
 }
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]!);
 
-export function parentReportEmail(o: { student: string; month: string; body: string }) {
-  const subject = `${o.student}'s English progress: ${o.month}`;
-  const text = `${o.body}\n\n--\nAenglish · ${SITE}`;
-  const html = `<div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;color:#1c1917;line-height:1.6"><h2 style="margin:0 0 12px">${esc(subject)}</h2>${o.body
+const paras = (body: string) =>
+  body
     .split(/\n{2,}/)
     .map((p) => `<p style="margin:0 0 12px">${esc(p).replace(/\n/g, "<br>")}</p>`)
-    .join("")}<p style="color:#78716c;font-size:12px">Aenglish · <a href="${SITE}">${SITE.replace(/^https?:\/\//, "")}</a></p></div>`;
+    .join("");
+
+/** The letter by email: English first, then Vietnamese, with a line at the top that points to the Vietnamese part. */
+export function parentReportEmail(o: { student: string; month: string } & Bi) {
+  const titleEn = `${o.student}'s English progress: ${o.month}`;
+  const titleVi = `Kết quả học tiếng Anh ${viPeriod(o.month)} của ${o.student}`;
+  const both = !!o.en && !!o.vi;
+  const subject = both ? `${titleEn} | ${titleVi}` : o.vi ? titleVi : titleEn;
+  const pointer = "Phụ huynh xem bản tiếng Việt ở phần dưới của email này.";
+  const text = `${both ? `${pointer}\n\n` : ""}${joinBi(o)}\n\n--\nAenglish · ${SITE}`;
+  const part = (title: string, body: string, lang: string) => `<div lang="${lang}"><h2 style="margin:0 0 12px;font-size:20px">${esc(title)}</h2>${paras(body)}</div>`;
+  const html = `<div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;color:#1c1917;line-height:1.6">${both ? `<p lang="vi" style="margin:0 0 16px;color:#57534e;font-size:14px">${pointer}</p>` : ""}${o.en ? part(titleEn, o.en, "en") : ""}${both ? `<hr style="border:0;border-top:2px solid #1b1a2e;margin:24px 0">` : ""}${o.vi ? part(titleVi, o.vi, "vi") : ""}<p style="color:#78716c;font-size:12px">Aenglish · <a href="${SITE}">${SITE.replace(/^https?:\/\//, "")}</a></p></div>`;
   return { subject, text, html };
 }

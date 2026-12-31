@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { aiContent } from "@/app/content-ai-actions";
 import { sendMessageReply } from "@/app/admin/email-actions";
+import BiText, { biState, staleSide } from "@/components/ai/BiText";
+import { joinBi } from "@/lib/bilingual";
 import { stateLabel, useBusy } from "@/lib/use-action";
 
 /**
@@ -12,8 +14,12 @@ import { stateLabel, useBusy } from "@/lib/use-action";
  */
 export default function ReplyComposer({ messageId, email, mail }: { messageId: string; email: string; mail: boolean }) {
   const [open, setOpen] = useState(false);
-  const [subject, setSubject] = useState("Re: your message to Aenglish");
-  const [body, setBody] = useState("");
+  const [subject, setSubject] = useState("Re: your message to Aenglish | Trả lời tin nhắn của bạn");
+  const [two, setTwo] = useState(() => biState({ en: "", vi: "" }));
+  // One email: English first, then Vietnamese (many messages come from parents).
+  const body = joinBi(two.text);
+  const stale = staleSide(two);
+  const single = !two.text.en.trim() || !two.text.vi.trim();
   const [brief, setBrief] = useState("");
   const [note, setNote] = useState("");
   const [result, setResult] = useState<{ ok?: string; error?: string } | null>(null);
@@ -24,13 +30,13 @@ export default function ReplyComposer({ messageId, email, mail }: { messageId: s
     if (body.trim() && !confirm("Replace the reply you have written with a new draft? (Your text is used as a starting point.)")) return;
     setResult(null);
     startDraft(async () => {
-      const r = await aiContent({ op: "reply", messageId, brief, current: body });
+      const r = await aiContent({ op: "reply", messageId, brief, current: [two.text.en, two.text.vi].filter((x) => x.trim()).join("\n\n") });
       if (!r.ok) {
         setNote(r.error);
         return;
       }
       if (r.subject) setSubject(r.subject);
-      setBody(r.body);
+      setTwo(biState({ en: r.body, vi: r.vi ?? "" }));
       setNote(r.notes.join(" "));
     });
   }
@@ -62,10 +68,11 @@ export default function ReplyComposer({ messageId, email, mail }: { messageId: s
         <span className="label">Subject</span>
         <input className="input" value={subject} onChange={(e) => setSubject(e.target.value)} maxLength={200} />
       </label>
-      <label className="block">
-        <span className="label">Reply to {email}</span>
-        <textarea className="input h-48 leading-6" value={body} onChange={(e) => setBody(e.target.value)} placeholder="Write your reply, or press “Draft a reply with AI” and edit it." />
-      </label>
+      <div>
+        <p className="label">Reply to {email}</p>
+        <p className="mb-2 text-xs text-mute">Both languages go in one email. To answer in one language only, leave the other box empty.</p>
+        <BiText value={two} onChange={setTwo} disabled={drafting || sending} rows={9} placeholder="Write your reply, or press “Draft a reply with AI” and edit it." />
+      </div>
       <div className="flex flex-wrap items-center gap-2">
         {mail ? (
           <button
@@ -73,7 +80,7 @@ export default function ReplyComposer({ messageId, email, mail }: { messageId: s
             className="btn btn-accent min-h-9 px-4"
             disabled={sending || body.trim().length < 10}
             onClick={() => {
-              if (!confirm(`Send this reply to ${email} now?`)) return;
+              if (!confirm(`${stale ? `The ${stale === "vi" ? "Vietnamese" : "English"} part may be out of date. ` : single ? "This reply is in one language only. " : ""}Send this reply to ${email} now?`)) return;
               setResult(null);
               startSend(async () => { const r = await sendMessageReply(messageId, subject, body); setResult(r); return r; });
             }}

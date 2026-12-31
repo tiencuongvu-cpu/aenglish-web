@@ -5,6 +5,7 @@
  * The state of a bill is worked out here, never stored, so it is always up to date:
  *   paid, partial (some paid, not overdue), overdue (past due date, not fully paid), due, waived.
  */
+import { joinBi, viPeriod } from "./bilingual";
 
 export type FeeCycle = "month" | "term" | "course";
 export const CYCLE_LABEL: Record<FeeCycle, string> = { month: "per month", term: "per term", course: "per course" };
@@ -154,11 +155,12 @@ export function billsCsv(rows: { student: string; cls: string; teacher: string; 
 }
 
 /** A polite reminder written without AI (used when the free AI is busy). */
-export function templateReminder(opts: { lang: "en" | "vi"; student: string; school: string; items: { period: string; owed: number; due: string | null }[]; overdue: boolean }) {
+export function templateReminder(opts: { lang: "en" | "vi" | "both"; student: string; school: string; items: { period: string; owed: number; due: string | null }[]; overdue: boolean }): string {
   const total = opts.items.reduce((a, i) => a + i.owed, 0);
+  if (opts.lang === "both") return joinBi({ en: templateReminder({ ...opts, lang: "en" }), vi: templateReminder({ ...opts, lang: "vi" }) });
   if (opts.lang === "vi") {
-    const list = opts.items.map((i) => `- ${i.period}: ${vndVi(i.owed)}${i.due ? ` (hạn ${dmy(i.due)})` : ""}`).join("\n");
-    return `Kính gửi phụ huynh và em ${opts.student},\n\n${opts.school} xin gửi lời nhắc nhẹ về học phí${opts.overdue ? " đã quá hạn" : " sắp đến hạn"}:\n${list}\nTổng còn lại: ${vnd(total)}.\n\nNếu gia đình đã nộp, xin vui lòng bỏ qua tin này và báo lại để trung tâm cập nhật. Nếu cần thêm thời gian, gia đình cứ nhắn cho cô nhé.\n\nTrân trọng cảm ơn.`;
+    const list = opts.items.map((i) => `- ${viPeriod(i.period).replace(/^t/, "T")}: ${vndVi(i.owed)}${i.due ? ` (hạn ${dmy(i.due)})` : ""}`).join("\n");
+    return `Kính gửi phụ huynh và em ${opts.student},\n\n${opts.school} xin gửi lời nhắc nhẹ về học phí${opts.overdue ? " đã quá hạn" : " sắp đến hạn"}:\n${list}\nTổng còn lại: ${vndVi(total)}.\n\nNếu gia đình đã nộp, xin vui lòng bỏ qua tin này và báo lại để trung tâm cập nhật. Nếu cần thêm thời gian, gia đình cứ nhắn cho cô nhé.\n\nTrân trọng cảm ơn.`;
   }
   const list = opts.items.map((i) => `- ${i.period}: ${vnd(i.owed)}${i.due ? ` (due ${dmy(i.due)})` : ""}`).join("\n");
   return `Dear ${opts.student} and family,\n\nThis is a friendly reminder from ${opts.school} about ${opts.overdue ? "a fee that is now past its due date" : "an upcoming fee"}:\n${list}\nTotal still to pay: ${vnd(total)}.\n\nIf you have already paid, please ignore this message and let us know so we can update our records. If you need a little more time, just reply and we will work something out.\n\nThank you.`;

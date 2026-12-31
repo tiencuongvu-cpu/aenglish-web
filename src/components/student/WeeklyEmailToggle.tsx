@@ -9,11 +9,14 @@ export default function WeeklyEmailToggle({
   initial,
   action = setWeeklyEmail,
   label = "Weekly story email",
+  bilingual = false,
 }: {
   initial: boolean;
   /** Any on/off server action (the weekly email by default; also the automatic notices). */
   action?: (on: boolean) => Promise<{ ok?: string; error?: string }>;
   label?: string;
+  /** English and Vietnamese (the parent page). */
+  bilingual?: boolean;
 }) {
   const [on, setOn] = useState(initial);
   const [msg, setMsg] = useState<{ ok?: string; error?: string } | null>(null);
@@ -39,7 +42,7 @@ export default function WeeklyEmailToggle({
       >
         <span className={`absolute top-0.5 h-6 w-6 rounded-full border-2 border-ink bg-white transition-all ${on ? "left-6" : "left-0.5"}`} />
       </button>
-      <span className="text-sm font-bold">{pending ? "Saving…" : done ? (on ? "✓ On" : "✓ Off") : on ? "On" : "Off"}</span>
+      <span className="text-sm font-bold">{pending ? `Saving…${bilingual ? " · Đang lưu…" : ""}` : `${done ? "✓ " : ""}${on ? "On" : "Off"}${bilingual ? (on ? " · Đang bật" : " · Đang tắt") : ""}`}</span>
       {msg?.ok && <span className="text-sm text-lime-700">{msg.ok}</span>}
       {msg?.error && <span className="text-sm font-semibold text-rose-500">{msg.error}</span>}
     </div>

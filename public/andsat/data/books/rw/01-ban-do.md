@@ -1,7 +1,7 @@
 # Bản đồ phần Reading and Writing
 % part: Phần 1: Nền móng
 % desc: 54 câu, 11 dạng, luôn đi theo một thứ tự. Biết thứ tự là đã biết trước câu tiếp theo hỏi gì
-> en The section always asks the same eleven kinds of question, in nearly the same order. Knowing the kind tells you what to look for before you read.
+> en The section always asks the same eleven kinds of question, in nearly the same order. Knowing the kind tells you what to look for before you read. || Phần này luôn hỏi 11 dạng câu, gần như cùng thứ tự. Biết dạng là biết tìm gì trước khi đọc.
 Phần **Reading and Writing** có hai module, mỗi module 27 câu trong 32 phút. Mỗi câu có một đoạn riêng dài 25 đến 150 từ, và chỉ một câu hỏi. Không có bài đọc dài kiểu IELTS.
 | Nhóm câu | Dạng | Số câu mỗi đề (khoảng) | Chương |
 | **Craft and Structure** | Words in Context, Text Structure and Purpose, Cross-Text Connections | 13 đến 15 | 4, 5, 6 |

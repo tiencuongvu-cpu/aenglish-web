@@ -12,11 +12,12 @@ type Props = {
   skills: { domain: string; list: { id: string; name: string; vi: string }[] }[];
   tests: { value: string; label: string }[];
   weak: string[];
+  books: { id: string; name: string; chapters: { value: string; name: string }[] }[];
 };
-const MODES = [["week", "Theo tuần của khóa"], ["skills", "Theo kỹ năng"], ["test", "Đề thi thử"]] as const;
+const MODES = [["week", "Theo tuần của khóa"], ["skills", "Theo kỹ năng"], ["test", "Đề thi và module dài"]] as const;
 
 /** Set ADSAT work for a class: a week of its course, a set on chosen skills, or a test. */
-export default function AssignForm({ action, courseName, weeks, nextWeek, skills, tests, weak }: Props) {
+export default function AssignForm({ action, courseName, weeks, nextWeek, skills, tests, weak, books }: Props) {
   const [mode, setMode] = useState<(typeof MODES)[number][0]>("week");
   const [week, setWeek] = useState(nextWeek);
   const [picked, setPicked] = useState<string[]>([]);
@@ -67,7 +68,15 @@ export default function AssignForm({ action, courseName, weeks, nextWeek, skills
         <div><label className="label" htmlFor="as-date">Hạn nộp</label><input id="as-date" name="due_date" type="date" className="input" /></div>
         <div><label className="label" htmlFor="as-time">Giờ</label><input id="as-time" name="due_time" type="time" className="input" defaultValue="21:00" /></div>
       </div>
+      <div>
+        <label className="label" htmlFor="as-chapter">Đọc trước chương sách (không bắt buộc)</label>
+        <select id="as-chapter" name="chapter" className="input" defaultValue="">
+          <option value="">Không kèm sách</option>
+          {books.map((b) => <optgroup key={b.id} label={b.name}>{b.chapters.map((c) => <option key={c.value} value={c.value}>{b.name}, chương {Number(c.value.split("-")[1])}: {c.name}</option>)}</optgroup>)}
+        </select>
+      </div>
       <div><label className="label" htmlFor="as-note">Lời dặn (không bắt buộc)</label><textarea id="as-note" name="note" className="input min-h-20" maxLength={2000} placeholder="Ví dụ: làm liền một mạch, sai câu nào ghi nguyên nhân vào sổ lỗi." /></div>
+      <label className="flex min-h-11 items-center gap-2 text-sm font-semibold"><input type="checkbox" name="email" defaultChecked className="h-5 w-5" />Gửi email báo cho cả lớp</label>
     </VForm>
   );
 }

@@ -1,5 +1,5 @@
 #WIC X
-P Defenders of the old curriculum speak of it as timeless, but its history is one of continual, if ______, revision: titles were dropped without announcement and added without debate, so that each generation could believe it was reading what its grandparents had read.
+P Defenders of the old curriculum speak of it as timeless, but its history is one of continual, if ______, revision: titles were dropped without announcement and added without debate, so that each generation could believe it was reading what its grandparents had read. An inquiry in 1980 set out to discover when the list had last been altered and by whom. It found that eleven titles had vanished since the war and that no one could remember having removed them.
 + surreptitious
 - drastic || Drastic = mạnh tay. Từng cuốn sách một, không ai nhận ra, thì không phải mạnh tay.
 - perfunctory || Perfunctory = làm chiếu lệ. Đoạn nói về việc giấu, không nói làm qua loa.
@@ -7,7 +7,7 @@ P Defenders of the old curriculum speak of it as timeless, but its history is on
 K "Continual, if ___": chữ if ở đây nghĩa là "dù là". Từ cần điền phải giải thích vì sao sửa liên tục mà ai cũng tưởng không sửa. Khoanh "without announcement", "without debate".
 E Sửa mà không báo, không bàn, nên không ai hay. Surreptitious = lén lút, kín đáo.
 #WIC X
-P The critic's reputation for severity is not wholly ______. She did once dismiss a trilogy in a single sentence. But of the four hundred reviews she published, fewer than thirty are unfavorable, and most of those end with advice. It is the single sentence, naturally, that people quote.
+P The critic's reputation for severity is not wholly ______. She did once dismiss a trilogy in a single sentence. But of the four hundred reviews she published, fewer than thirty are unfavorable, and most of those end with advice. It is the single sentence, naturally, that people quote. "I have been kind for thirty years," she once told an interviewer, "and nobody has ever asked me about it." The interviewer, naturally enough, asked her about the trilogy.
 + unearned
 - enviable || Enviable = đáng ghen tị. Không bàn chuyện ai thèm muốn.
 - deserved || "Not wholly deserved" nghe hợp với cả đoạn, nhưng câu ngay sau ("She did once...") là bằng chứng CHO tiếng nghiêm khắc, không phải chống lại.
@@ -15,7 +15,7 @@ P The critic's reputation for severity is not wholly ______. She did once dismis
 K Đoạn có hai bước: câu 2 (did once) và câu 3 (But). Câu 1 phải nối với câu 2, vì câu 3 mới là chỗ đảo chiều. Câu 2 cho thấy tiếng đó có căn cứ. "Not wholly ___" = có căn cứ, vậy từ trong chỗ trống phải là "không có căn cứ".
 E Not wholly unearned = không phải hoàn toàn oan. Sau đó "But" mới giảm nhẹ. Bẫy là chọn deserved theo ý chung cả đoạn.
 #WIC X
-P That the poem's two halves were written a decade apart is evident to anyone who knows its history and to almost no one who does not; so ______ did the poet join them that scholars long cited the poem as a model of unity.
+P That the poem's two halves were written a decade apart is evident to anyone who knows its history and to almost no one who does not; so ______ did the poet join them that scholars long cited the poem as a model of unity. When the earlier draft came to light in a lawyer's office, breaking off in the middle of a line, several of them refused for a time to believe that it was genuine.
 + deftly
 - belatedly || Belatedly = muộn màng. Đúng là ghép muộn, nhưng không giải thích vì sao ai cũng tưởng một khối.
 - visibly || Visibly = lộ rõ. Ngược: hầu như không ai thấy chỗ nối.
@@ -23,7 +23,7 @@ P That the poem's two halves were written a decade apart is evident to anyone wh
 K Cấu trúc "so ___ did X that Y": Y là kết quả. Y = giới học giả lấy bài thơ làm mẫu mực về sự thống nhất. Cách ghép nào cho ra kết quả đó?
 E Ghép khéo tới mức không ai thấy. Deftly = khéo léo. Belatedly khớp "a decade apart" nên là bẫy.
 #WIC X
-P Economists who study informal markets warn against mistaking the absence of written rules for the absence of rules. In the fish market at dawn, a buyer who touches a crate has bought it, and everyone knows this; the custom is no less ______ for never having been set down.
+P Economists who study informal markets warn against mistaking the absence of written rules for the absence of rules. In the fish market at dawn, a buyer who touches a crate has bought it, and everyone knows this; the custom is no less ______ for never having been set down. A stranger who picks up a fish merely to look at it will find that the seller has already turned to the next customer and is holding out a hand for the money.
 + binding
 - ancient || Ancient = cổ xưa. Có viết ra hay không chẳng liên quan tới tuổi.
 - arbitrary || Arbitrary = tùy tiện. Câu đang bảo vệ rằng nó là luật thật.
@@ -31,7 +31,7 @@ P Economists who study informal markets warn against mistaking the absence of wr
 K "No less A for never having been B": dù không B thì vẫn A y như thường. Người ta tưởng luật không viết ra thì thiếu mất tính chất gì? Tính bắt buộc.
 E Chạm vào là đã mua: có hiệu lực ràng buộc. Binding = ràng buộc.
 #WIC X
-P The biologist's early papers on animal play were ignored rather than refuted. This was perhaps the ______ fate, since a refutation would at least have obliged her opponents to read them. As it was, her work had to wait thirty years for its first serious critic.
+P The biologist's early papers on animal play were ignored rather than refuted. This was perhaps the ______ fate, since a refutation would at least have obliged her opponents to read them. As it was, her work had to wait thirty years for its first serious critic. She used to say that she would have given a good deal, in those years, for one intelligent enemy. When he came at last, she wrote to thank him, and they became friends.
 + crueler
 - likelier || Likelier = dễ xảy ra hơn. Mệnh đề since không bàn khả năng.
 - kinder || Kinder = nhẹ nhàng hơn. Bẫy: tưởng bị lờ đi dễ chịu hơn bị bác, nhưng since nói điều ngược lại.
@@ -39,7 +39,7 @@ P The biologist's early papers on animal play were ignored rather than refuted. 
 K So sánh hai số phận: bị lờ đi và bị bác bỏ. "Would at least have obliged..." cho thấy bị bác còn có chút lợi. Vậy bị lờ đi tệ hơn hay tốt hơn?
 E Bị bác bỏ ít ra còn được đọc. Bị lờ đi là số phận tàn nhẫn hơn: crueler.
 #WIC X
-P The minister never lied to the assembly, and he was proud of the fact. His answers were instead marvels of ______: asked whether the bridge was safe, he replied that it had been inspected, and asked what the inspection had found, he praised the diligence of the inspectors.
+P The minister never lied to the assembly, and he was proud of the fact. His answers were instead marvels of ______: asked whether the bridge was safe, he replied that it had been inspected, and asked what the inspection had found, he praised the diligence of the inspectors. Only when the bridge had fallen did anyone look back through the records. Every one of his statements was found to be accurate, and not one of them answered the question that he had been asked.
 + evasion
 - candor || Candor = thẳng thắn. Không nói dối không có nghĩa là nói thẳng.
 - brevity || Brevity = ngắn gọn. Vấn đề là lạc hướng câu hỏi, không phải độ dài.

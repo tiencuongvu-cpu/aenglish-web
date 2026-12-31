@@ -1,0 +1,225 @@
+corroborate|corroboration (n), corroborative (adj)|verify, back up|contradict, refute|corroborate a finding|Tree-ring data corroborate the written record of a drought in 1130.|Cần nguồn **thứ hai**: hai nguồn độc lập cùng nói một điều.
+substantiate|substantiation (n), unsubstantiated (adj)|verify, back up|disprove|substantiate a claim, unsubstantiated rumors|The letters substantiate her account of the voyage.|Hay gặp ở dạng phủ định: *unsubstantiated* là chưa có bằng chứng.
+validate|validation (n), valid (adj), validity (n)|verify, authenticate|invalidate|validate the results|A second laboratory validated the new test before doctors used it.|
+irrefutable|refute (v), refutation (n), irrefutably (adv)|indisputable, conclusive|questionable|irrefutable proof|The footprints offer irrefutable evidence that people had reached the island.|ir- + refute + -able: không thể bác bỏ.
+refute|refutation (n), irrefutable (adj)|debunk, invalidate|confirm, prove|refute an argument|The fossil refutes the idea that the species never left Africa.|Mạnh hơn *dispute*. *Refute* là chứng minh sai, *dispute* chỉ là không đồng ý.
+debunk|debunker (n)|expose, disprove|confirm, validate|debunk a claim|The study debunked the belief that sugar makes children restless.|Thường đi với *myth, belief, claim*, không đi với người.
+bolster|bolstered (adj)|support, reinforce|undermine, weaken|bolster confidence, bolster a case|Findings from two other caves bolster the team's interpretation.|Từ rất hay gặp trong câu hỏi bằng chứng: *support* và *bolster* gần như nhau.
+undermine|undermining (adj)|erode, damage|bolster, strengthen|undermine a claim, undermine authority|The small sample undermines the conclusion that the drug is safe.|Nghĩa gốc là đào dưới chân tường. Hiểu là làm yếu **từ bên dưới**.
+credible|credibility (n), credibly (adv), credence (n)|trustworthy, reliable|dubious, unreliable|a credible source, a credible threat|Few historians consider the diary a credible source.|Phân biệt: *credible* đáng tin (vật, người); *credulous* cả tin (người).
+dubious|dubiously (adv)|questionable, suspect|certain, reliable|of dubious value, dubious about|The coin's dubious origin kept it out of the exhibition.|Hai cách dùng: thứ **đáng ngờ**, hoặc người **đang nghi ngờ** (*dubious about*).
+plausible|plausibility (n), plausibly (adv)|believable, credible|implausible, far-fetched|a plausible explanation|A flood is a plausible cause, but no direct evidence of one has been found.|Hợp lý nhưng **chưa chắc đúng**.
+implausible|implausibility (n), implausibly (adv)|far-fetched, doubtful|plausible, likely|an implausible story|It seems implausible that one sculptor carved all sixty statues.|
+erroneous|error (n), err (v), erroneously (adv)|incorrect, false|accurate, correct|an erroneous conclusion|Early maps gave the erroneous impression that California was an island.|
+discrepancy|discrepant (adj)|difference, gap|agreement, consistency|a discrepancy in the data|A discrepancy between the two counts led the team to repeat the survey.|Khác nhau ở chỗ **đáng lẽ phải khớp**. *Difference* thì trung tính.
+authenticate|authentic (adj), authenticity (n)|certify, confirm|falsify|authenticate a document|Chemists authenticated the map by dating its ink.|
+bear out|borne out (bị động)|support, corroborate|contradict|the evidence bears out|Later excavations bore out the archaeologist's prediction.|Quá khứ *bore out*, phân từ *borne out*.
+buttress|buttress (n)|bolster, strengthen|undermine|buttress an argument, buttress a theory|She buttresses her thesis with evidence from court records.|Nghĩa gốc: trụ chống tường nhà thờ.
+compile|compilation (n), compiler (n)|assemble, collect|scatter|compile a list, compile a dictionary|Over ten years he compiled a record of every bird on the island.|Gom **thông tin** thành một bộ, không dùng cho đồ vật.
+conclusive|conclude (v), conclusion (n), conclusively (adv), inconclusive (adj)|definitive, undeniable|inconclusive, tentative|conclusive evidence|The test was suggestive but not conclusive.|Đề hay đặt cạnh *suggestive* để hỏi mức độ chắc chắn.
+contradict|contradiction (n), contradictory (adj)|deny, oppose|confirm, support|contradict oneself, flatly contradict|The new dates contradict the accepted order of the two dynasties.|
+disprove|disproof (n)|rebut, invalidate|prove, confirm|disprove a theory|One black swan is enough to disprove the claim that all swans are white.|
+empirical|empirically (adv), empiricism (n)|observational, experimental|theoretical|empirical data, empirical research|The model is elegant, but it lacks empirical support.|Dựa trên quan sát và đo đạc, đối lập với *theoretical*.
+falsify|falsification (n), falsifiable (adj)|refute; forge|verify, prove|falsify a hypothesis|A useful theory must be open to being falsified by observation.|Hai nghĩa: **làm giả** giấy tờ; trong khoa học là **chứng minh sai**.
+scant|scanty (adj), scantily (adv)|insufficient, sparse|ample, abundant|scant evidence, scant regard|There is scant evidence that the two poets ever met.|*Scant* đứng trước danh từ và mang ý "ít đến mức đáng tiếc".
+testify|testimony (n), testament (n)|bear witness, attest|deny|testify in court, testify to the skill of|Three neighbors testified that the lamp had been lit all night.|Đồ vật cũng *testify to* được: là bằng chứng cho.
+infer|inference (n), inferential (adj)|conclude, gather|state directly|infer a meaning, reasonably infer|From the pollen, scientists infer that the valley was once forested.|Người đọc *infer*; người viết *imply*.
+surmise|surmise (n)|suppose, conjecture|know for certain|one can only surmise|Historians surmise that the letter was never sent.|Đoán khi thiếu bằng chứng, yếu hơn *infer*.
+speculate|speculation (n), speculative (adj)|conjecture, hypothesize|confirm|speculate that, pure speculation|Some astronomers speculate that the moon once had two companions.|Nghĩa khác: **đầu cơ** (speculate in land).
+conjecture|conjecture (v), conjectural (adj)|speculation, supposition|fact, proof|a matter of conjecture|What the symbols mean remains a matter of conjecture.|
+postulate|postulate (n)|hypothesize, theorize|disprove|postulate the existence of|Physicists postulated the particle decades before anyone detected it.|Nêu ra làm **điểm bắt đầu** của lập luận.
+hypothetical|hypothesis (n), hypothesize (v), hypothetically (adv)|theoretical, supposed|actual, real|a hypothetical situation|The author uses a hypothetical village to explain how trade begins.|
+ascertain|ascertainable (adj)|find out, establish|guess|ascertain whether, ascertain the truth|Divers were sent to ascertain whether the hull was intact.|Tìm ra **chắc chắn**, mạnh hơn *guess* và *estimate*.
+discern|discernible (adj), discerning (adj), discernment (n)|make out, distinguish|overlook, miss|discern a difference, barely discernible|With training, listeners can discern the two dialects within seconds.|*A discerning reader* là người đọc tinh, có gu.
+tentative|tentatively (adv)|preliminary, uncertain|definite, conclusive|a tentative agreement|The authors describe their results as tentative and call for larger trials.|Dấu hiệu tác giả **thận trọng**, hay là đáp án câu hỏi thái độ.
+provisional|provisionally (adv), provision (n)|interim, tentative|permanent, final|a provisional government|The name of the species is provisional until its genes are studied.|
+unequivocal|unequivocally (adv)|unmistakable, unambiguous|equivocal, ambiguous|an unequivocal answer|No unequivocal evidence links the painter to the workshop.|un- + equivocal: không nước đôi.
+equivocal|equivocate (v), equivocation (n)|unclear, inconclusive|unequivocal, definite|an equivocal response|The trial gave equivocal results: some patients improved and others did not.|equi (bằng) + voc (tiếng): hai giọng ngang nhau, không ngả bên nào.
+warrant|warrant (n), unwarranted (adj), warranty (n)|call for, merit|be undeserving of|warrant attention, unwarranted fears|The surprising result warrants a second look.|Nghĩa hay thi là **đáng để**. *Unwarranted* là vô căn cứ.
+deduce|deduction (n), deductive (adj)|conclude, reason|guess|deduce the answer|From the shadow's length she deduced the height of the tower.|
+extrapolate|extrapolation (n)|extend, predict|observe directly|extrapolate a trend|It is risky to extrapolate from a study of one city to a whole country.|Suy ra **ngoài vùng dữ liệu**. Trong Toán, dự đoán ngoài khoảng dữ liệu cũng là extrapolate.
+assumption|assume (v), assumed (adj)|supposition, belief|fact, proof|rest on an assumption, an underlying assumption|The estimate rests on the assumption that rainfall was constant.|
+premise|premised on (adj)|basis, proposition|conclusion|accept the premise, a false premise|The argument fails because its first premise is false.|*Premises* số nhiều còn nghĩa là **khu nhà, cơ sở**.
+rationale|rational (adj), rationalize (v)|justification, basis|unreason|the rationale for|The report never explains the rationale for closing the smaller schools.|
+inference|infer (v), inferential (adj)|deduction, reading|direct statement|a reasonable inference|That the potter was left-handed is an inference from the marks on the clay.|
+attributable|attribute (v), attribution (n)|ascribable, owing|unrelated|largely attributable to|The rise in sales was largely attributable to a cold winter.|
+presume|presumption (n), presumably (adv), presumptuous (adj)|suppose, take for granted|doubt|presume that, presumed innocent|Scholars had presumed that the play was a comedy.|*Presumptuous* là tự phụ, nghĩa khác hẳn.
+gauge|gauge (n)|measure, estimate|ignore|gauge public opinion, gauge the effect|Researchers gauged the birds' stress by counting their heartbeats.|Đọc là /geɪdʒ/, vần với *page*.
+construe|misconstrue (v)|understand, read|misconstrue|be construed as|Her silence was construed as agreement.|
+misconception|conceive (v), conception (n)|misunderstanding, myth|truth, fact|a common misconception|A common misconception is that bats are blind.|
+fallacy|fallacious (adj)|misconception, mistake|truth|the fallacy that|It is a fallacy that lightning never strikes the same place twice.|Lỗi trong **cách lập luận**, không chỉ là thông tin sai.
+advocate|advocacy (n), advocate (n)|promote, back|oppose|an advocate of, advocate a policy|The botanist advocated planting native trees along the river.|Động từ đọc cuối là /keɪt/, danh từ là /kət/.
+endorse|endorsement (n)|support, back|reject, oppose|endorse a view, endorse a candidate|The author describes the theory without endorsing it.|Rất hay thi: tả lại ý kiến khác với **đồng ý** với ý kiến.
+concur|concurrence (n), concurrent (adj)|assent, be of one mind|disagree, dissent|concur that|Most biologists concur that the lake was formed by ice.|*Concurrent* còn nghĩa là **cùng lúc**.
+consensus|consensual (adj)|agreement, unity|disagreement, dissent|scientific consensus, a growing consensus|There is no consensus on when the song was written.|Không viết *concensus*. Gốc là consent.
+affirm|affirmation (n), affirmative (adj), reaffirm (v)|state firmly, declare|deny, reject|affirm a belief, affirm the value of|The court affirmed the earlier decision.|
+acclaim|acclaim (n), acclamation (n)|applaud, celebrate|criticize|critical acclaim, win acclaim|Her second novel won the critical acclaim that the first had been denied.|*Critical acclaim* là lời khen **của giới phê bình**.
+concede|concession (n)|acknowledge, allow|deny, contest|concede a point, concede defeat|He concedes that the method is slow but defends its accuracy.|Mẫu câu của đề: *concede X but argue Y*.
+adhere|adherence (n), adherent (n), adhesive (n)|comply with, observe|violate, stray from|adhere strictly to a rule|Composers of the time adhered to strict rules of harmony.|*An adherent* là người theo một học thuyết.
+conform|conformity (n), conformist (n), nonconformist (n)|follow, match|deviate, rebel|conform to a standard|The poem does not conform to any known pattern of rhyme.|
+reconcile|reconciliation (n), irreconcilable (adj)|square, bring together|estrange|reconcile differences, hard to reconcile|It is hard to reconcile his gentle letters with his harsh public speeches.|Làm cho hai điều **có vẻ mâu thuẫn** cùng đúng.
+vindicate|vindication (n)|prove right, exonerate|blame, discredit|feel vindicated|Decades later, satellite images vindicated the geologist whom others had mocked.|
+assent|assent (v)|consent, approval|dissent, refusal|nod in assent|The chief gave his assent, and the bridge was begun.|as- là hướng tới, dis- là tách ra: *assent* và *dissent* là cặp trái nghĩa.
+champion|champion (n), championship (n)|promote, defend|oppose|champion the rights of|She championed poets whom other editors ignored.|Trong bài đọc, *champion* thường là **động từ**: bảo vệ, cổ vũ.
+commend|commendation (n), commendable (adj)|applaud, recommend|criticize|highly commended|Reviewers commended the translation for its rhythm.|
+extol|extolled, extolling|glorify, acclaim|disparage, criticize|extol the benefits of|Advertisements extolled the tonic as a cure for everything.|
+laud|laudable (adj), laudatory (adj)|acclaim, extol|condemn|be lauded as|The design was lauded as a triumph of simplicity.|*Laudable* đáng khen; *laudatory* mang giọng khen.
+proponent|propose (v), proposal (n)|supporter, champion|opponent, critic|a leading proponent|Proponents of the plan say that it will cut travel time in half.|Cặp hay gặp: *proponents* và *opponents*.
+sanction|sanction (n)|approve, permit|forbid, ban|sanction the use of; economic sanctions|The church sanctioned the use of the new calendar.|Từ hai mặt: động từ **cho phép**, danh từ số nhiều **trừng phạt**.
+subscribe to|subscription (n), subscriber (n)|accept, agree with|reject|subscribe to a view|Few linguists still subscribe to the idea that one language is simpler than another.|
+sympathetic|sympathy (n), sympathize (v), sympathetically (adv)|understanding, favorable|hostile, unsympathetic|a sympathetic portrait|The biography is sympathetic but does not hide the general's failures.|Trong bài đọc hay nghĩa là **có thiện cảm**, không phải tội nghiệp.
+uphold|upheld (quá khứ), upholder (n)|support, defend|overturn|uphold a tradition, uphold a law|The judges upheld the farmers' right to use the stream.|
+unanimous|unanimity (n), unanimously (adv)|undivided, in full agreement|divided, split|unanimous support, a unanimous vote|Critics were unanimous in praising the lead actor.|un- ở đây là **một** (uni), anim là tinh thần: một lòng.
+accord|accord (v), accordance (n), accordingly (adv)|harmony, treaty|conflict, discord|of one's own accord, reach an accord|The findings are in accord with those of earlier studies.|*Of its own accord* là tự nó, không ai bắt.
+compatible|compatibility (n), incompatible (adj)|in keeping, well matched|incompatible|compatible with the evidence|The two explanations are compatible; both may be true.|Đề rất thích ý này: hai lý thuyết **không loại trừ** nhau.
+rapport|(không có dạng khác)|understanding, bond|hostility|a natural rapport with|The interviewer's rapport with the villagers led to unusually open answers.|Đọc /ræˈpɔːr/, chữ t câm.
+denounce|denunciation (n)|criticize, attack|praise, commend|publicly denounce|Pamphlets denounced the tax as an insult to working people.|Lên án **công khai**.
+repudiate|repudiation (n)|renounce, deny|accept, embrace|repudiate a belief|Late in life he repudiated the poems that had made him famous.|
+contentious|contention (n), contend (v), contentiously (adv)|disputed, divisive|uncontroversial|a contentious debate|Where to build the dam became a contentious question.|
+contend|contention (n), contender (n)|maintain, assert|concede|contend with difficulties|The author contends that the rule harms the students it was meant to help.|*Contend that* là cho rằng; *contend with* là đối phó.
+skeptical|skeptic (n), skepticism (n), skeptically (adv)|unconvinced, dubious|convinced, credulous|remain skeptical, highly skeptical|Reviewers were skeptical of a claim based on a single skull.|
+subvert|subversion (n), subversive (adj)|overthrow, disrupt|uphold, support|subvert a convention|The ending subverts the conventions of the detective story.|
+lament|lament (n), lamentable (adj), lamentation (n)|regret, grieve over|celebrate|lament that|Essayists of every age have lamented the decline of good manners.|
+castigate|castigation (n)|berate, scold|praise|be castigated for|Editors castigated the mayor for ignoring the warnings.|Rất mạnh. Đoạn văn chỉ góp ý nhẹ thì từ này **quá tay**.
+censure|censure (n)|condemn, rebuke|commend|a vote of censure, public censure|The senate censured him but did not remove him from office.|Đừng nhầm *censor* (kiểm duyệt).
+condemn|condemnation (n), condemned (adj)|criticize severely|praise, approve|condemn an action, strongly condemn|The report condemns the use of child labor in the mines.|
+contest|contest (n), contestant (n), uncontested (adj)|challenge, question|accept, concede|hotly contested|Two villages contested the ownership of the well.|Động từ nhấn âm sau: con-TEST.
+decry|decried (quá khứ)|condemn, criticize|praise|decry the loss of|Teachers decried the plan to shorten the school year.|
+deride|derision (n), derisive (adj)|ridicule, scoff at|admire, praise|be derided as|Critics derided the tower, which is now the city's best-loved building.|
+detractor|detract (v)|opponent, attacker|supporter, admirer|win over detractors|Even its detractors admit that the building is practical.|
+disparage|disparagement (n), disparaging (adj)|run down, deprecate|praise, extol|disparage a rival|He disparaged the novel without having read it.|Đừng nhầm *disparate* (khác hẳn nhau).
+dissent|dissenter (n), dissenting (adj), dissent (v)|opposition, protest|assent, agreement|a dissenting opinion|One judge wrote a dissent that later courts came to accept.|
+object|objection (n), objectionable (adj)|disapprove, oppose|agree, consent|strongly object to|Residents objected to the noise rather than to the building itself.|Động từ nhấn âm sau: ob-JECT.
+oppose|opposition (n), opponent (n), opposite (adj)|object to, fight|support, favor|as opposed to|She opposed the war but supported the soldiers.|*As opposed to* là "chứ không phải", dấu hiệu tương phản.
+reproach|reproach (n), reproachful (adj), irreproachable (adj)|criticize, scold|praise|a look of reproach|His mother did not reproach him; she only closed the letter.|
+scathing|scathingly (adv), unscathed (adj)|severe, biting|complimentary|a scathing review|The composer never forgot one scathing review.|*Unscathed* là không hề hấn gì.
+rebuke|rebuke (n)|reprimand, reproach|praise|a stern rebuke|The editor rebuked the reporter for hiding his source.|
+rebut|rebuttal (n)|counter, disprove|support, confirm|a convincing rebuttal|The second paragraph rebuts the objection raised in the first.|Đáp trả bằng lý lẽ. Danh từ *rebuttal* hay có trong câu hỏi cấu trúc đoạn.
+antagonize|antagonism (n), antagonist (n), antagonistic (adj)|provoke, offend|appease, win over|antagonize a neighbor|The new rule antagonized the very merchants whose help it needed.|
+vilify|vilification (n), vile (adj)|defame, malign|praise, honor|be vilified in the press|Wolves were vilified in folktales long before farmers hunted them.|
+objection|object (v), objectionable (adj)|complaint, opposition|approval|a common objection, answer an objection|The author anticipates an objection and answers it.|
+augment|augmentation (n)|supplement, expand|reduce, diminish|augment a collection|Volunteers' notes augmented the official records.|Thêm vào thứ **đã có**.
+galvanize|galvanizing (adj)|rouse, energize|discourage|galvanize public opinion|The photograph galvanized citizens who had ignored earlier reports.|Từ tên Galvani, người làm chân ếch giật bằng điện.
+foster|foster (adj)|promote, nurture|hinder, discourage|foster cooperation|Shared meals foster trust among the workers.|
+facilitate|facilitation (n), facilitator (n), facile (adj)|assist, make easier|hinder, impede|facilitate communication|Standard weights facilitated trade between distant cities.|
+culminate|culmination (n)|end, climax|begin|the culmination of|Years of protest culminated in the law of 1920.|Luôn đi với **in**.
+cumulative|accumulate (v), cumulatively (adv)|growing, combined|individual|cumulative damage|No single storm destroyed the wall; the damage was cumulative.|
+prolific|prolifically (adv), proliferate (v)|fertile, abundant|unproductive|a prolific inventor|Though she was prolific, only four of her two hundred songs were recorded.|
+yield|yield (n), unyielding (adj)|generate, provide; give way|withhold; resist|yield a result, yield to pressure|The excavation yielded thousands of tiny beads.|Hai nghĩa: **cho ra**, và **nhường, chịu thua** (*yield to*).
+exacerbate|exacerbation (n)|aggravate, intensify|alleviate, ease|exacerbate tensions|Paving the fields exacerbated the flooding.|Chỉ dùng cho điều **xấu**. Không nói *exacerbate happiness*.
+accelerate|acceleration (n), accelerator (n)|hasten, quicken|slow, delay|accelerate the process|Warm water accelerated the growth of the algae.|
+accumulate|accumulation (n), cumulative (adj)|build up, amass|scatter, disperse|accumulate evidence|Dust accumulated on the shelves for forty years.|
+amplify|amplification (n), amplifier (n), ample (adj)|magnify, strengthen|reduce, muffle|amplify a voice, amplify the effect|Hard walls amplify every footstep in the hall.|
+burgeon|burgeoning (adj)|expand, boom|shrink, wither|a burgeoning population|A burgeoning interest in folk music led to the festival.|Thường ở dạng *burgeoning* + danh từ.
+catalyst|catalyze (v), catalytic (adj)|spark, stimulus|obstacle|act as a catalyst|The strike was a catalyst for reforms that had long been discussed.|Khởi động hoặc làm nhanh, không phải nguyên nhân duy nhất.
+cultivate|cultivation (n), cultivated (adj)|foster, grow|neglect|cultivate a habit, cultivate land|She cultivated friendships with sailors who could bring her rare shells.|
+enhance|enhancement (n), enhanced (adj)|boost, enrich|diminish, spoil|enhance a reputation|Salt enhances flavors that are already present.|Làm tốt hơn thứ **vốn đã tốt**.
+escalate|escalation (n)|increase, worsen|ease, lessen|escalate into a conflict|A quarrel over a fence escalated into a lawsuit.|
+flourish|flourishing (adj)|prosper, bloom|decline, languish|flourish in, a flourishing trade|Printing flourished in cities where paper was cheap.|
+germinate|germination (n), germ (n)|begin to grow, develop|die off|an idea germinates|The seeds germinate only after a fire.|Nghĩa bóng: ý tưởng nảy mầm.
+multiply|multiplication (n), multiple (adj)|proliferate, expand|decrease|multiply by|Reports of the comet multiplied as the nights grew clearer.|
+proliferate|proliferation (n), prolific (adj)|spread, mushroom|dwindle|rapidly proliferate|Coffeehouses proliferated in the city after 1650.|
+propagate|propagation (n), propaganda (n)|disseminate, reproduce|suppress|propagate a plant, propagate a rumor|Cheap newspapers propagated the rumor within days.|
+prosper|prosperity (n), prosperous (adj)|flourish, succeed|fail, decline|a prosperous town|The port prospered until its harbor filled with sand.|
+stimulate|stimulation (n), stimulus (n), stimulating (adj)|spur, arouse|discourage, dampen|stimulate interest, stimulate growth|The question was meant to stimulate discussion, not to end it.|*Stimulus*, số nhiều *stimuli*.
+surge|surge (v), resurgence (n)|increase, rush|drop, decline|a sudden surge|A surge in demand emptied the shops in a day.|*Resurgence* là sự trỗi dậy lại.
+abate|abatement (n), unabated (adj)|lessen, die down|intensify|continue unabated|Public interest in the case did not abate for years.|
+curtail|curtailment (n)|cut back, limit|extend, expand|curtail a visit, curtail freedom|Illness curtailed his travels but not his writing.|
+constrain|constraint (n), unconstrained (adj)|limit, hold back|free, permit|time constraints, constrain growth|The width of the lot constrained the architect's design.|
+confine|confinement (n), confines (n)|restrict, enclose|release|be confined to a region|The custom is not confined to the north.|*Not confined to* là không chỉ ở, gần với *not limited to*.
+impede|impediment (n)|obstruct, hamper|facilitate, aid|a serious impediment to|Thick mud impeded the rescue.|ped là chân: vướng chân.
+hinder|hindrance (n), unhindered (adj)|impede, hamper|help, assist|hinder the search|Poor records have hindered efforts to trace the family.|
+preclude|preclusion (n)|rule out, prevent|allow, permit|preclude someone from|Success in one field does not preclude success in another.|Làm cho điều gì **không thể xảy ra**, mạnh hơn *hinder*.
+mitigate|mitigation (n), unmitigated (adj)|reduce, ease|aggravate, worsen|mitigate a risk|Trees along the street mitigate the summer heat.|Giảm mức nghiêm trọng, không xóa hết.
+suppress|suppression (n), suppressant (n)|stifle, put down|encourage, release|suppress a rebellion, suppress evidence|The report was suppressed because it embarrassed the company.|
+meager|meagerly (adv)|scant, inadequate|abundant, plentiful|a meager income|He fed five children on a clerk's meager wages.|
+scarce|scarcity (n), scarcely (adv)|in short supply, limited|plentiful, abundant|become scarce|When paper was scarce, she wrote in the margins of old books.|*Scarcely* nghĩa là **hầu như không**, mang nghĩa phủ định.
+stagnant|stagnate (v), stagnation (n)|sluggish, static|growing, flowing|a stagnant economy, stagnant water|After a decade of growth, membership became stagnant.|
+negligible|neglect (v), negligibly (adv), negligence (n)|trivial, tiny|significant, considerable|a negligible difference|The difference in cost was negligible, so the safer method was chosen.|
+attenuate|attenuation (n), attenuated (adj)|reduce, lessen|intensify, amplify|attenuate sound|Thick curtains attenuate the noise from the street.|
+deplete|depletion (n), depleted (adj)|use up, drain|replenish, restore|depleted soil, deplete a supply|Years of planting the same crop depleted the soil.|
+deter|deterrent (n), deterrence (n), undeterred (adj)|prevent, dissuade|encourage|deter visitors, act as a deterrent|High fees deter many talented students from applying.|*Undeterred* là không nản lòng.
+diminish|diminution (n), diminutive (adj), undiminished (adj)|lessen, shrink|increase, grow|diminish in importance|The discovery does not diminish the value of the earlier work.|
+dwindle|dwindling (adj)|decline, diminish|grow, increase|dwindle to nothing|The crowd dwindled to a few loyal supporters.|
+erode|erosion (n)|weaken, eat away|build up, strengthen|soil erosion, erode confidence|Repeated delays eroded public support for the project.|
+inhibit|inhibition (n), inhibitor (n), uninhibited (adj)|hinder, suppress|promote, stimulate|inhibit the growth of bacteria|The chemical inhibits the growth of nearby plants.|
+obstruct|obstruction (n), obstructive (adj)|impede, bar|clear, facilitate|obstruct justice|Fallen rock obstructed the only road to the village.|
+recede|recession (n)|retreat, ebb|advance|recede into the distance|As the glacier receded, it left behind a chain of lakes.|
+subside|subsidence (n)|die down, sink|intensify, rise|the floodwaters subside|Once the excitement subsided, scholars began to ask harder questions.|
+thwart|thwarted (adj)|frustrate, block|aid, support|thwart a plan|Bad weather thwarted three attempts to reach the summit.|
+wane|on the wane|fade, diminish|wax, grow|enthusiasm wanes, on the wane|Interest in the sport waned when its star retired.|*Wax* và *wane*: trăng tròn dần và khuyết dần.
+fluctuate|fluctuation (n)|swing, change|stabilize|prices fluctuate, fluctuate widely|The lake's level fluctuates with the season.|
+deviate|deviation (n), deviant (adj)|depart, diverge|conform, adhere|deviate from the plan|Even slight deviations from the recipe ruined the glaze.|*Standard deviation* trong Toán cùng gốc: độ lệch.
+diverge|divergence (n), divergent (adj)|split, part|converge|opinions diverge|The two species diverged about two million years ago.|
+supplant|supplanted (adj)|displace, supersede|preserve|supplant an older method|Steam supplanted sail within fifty years.|Thay thế và **đẩy ra**. *Supplement* thì chỉ bổ sung.
+volatile|volatility (n)|unpredictable, explosive|stable|volatile prices, a volatile temper|The price of copper is volatile, so miners rarely plan far ahead.|
+transient|transience (n), transiently (adv)|temporary, brief|permanent, lasting|a transient population|The effect was transient: within an hour the plants had recovered.|
+ephemeral|ephemerality (n), ephemera (n)|fleeting, transient|enduring, permanent|an ephemeral art form|Ice sculpture is an ephemeral art, gone with the first warm day.|
+malleable|malleability (n)|pliable, adaptable|rigid, inflexible|a malleable metal|Memory is more malleable than most witnesses believe.|
+adapt|adaptation (n), adaptable (adj), adaptive (adj)|adjust, modify|resist change|adapt a novel for film|The birds adapted to city noise by singing at a higher pitch.|Đừng nhầm *adopt* (nhận nuôi, áp dụng).
+alter|alteration (n), unaltered (adj)|modify, vary|preserve, maintain|alter course, fundamentally alter|One footnote alters the meaning of the whole chapter.|
+convert|conversion (n), convertible (adj)|change, turn|keep unchanged|convert heat into electricity|The old station was converted into a museum.|
+evolve|evolution (n), evolutionary (adj)|develop gradually, grow|remain static|gradually evolve from|The festival evolved from a simple market day.|
+flux|influx (n), fluctuate (v)|movement, instability|stability|a constant flux|Spelling was in flux until printers began to fix it.|*Influx* là dòng đổ vào: *an influx of tourists*.
+fickle|fickleness (n)|inconstant, capricious|constant, loyal|fickle tastes|Fashion is fickle, and last year's color is this year's joke.|
+metamorphosis|metamorphose (v)|change, conversion|stasis|a complete metamorphosis|The shy clerk's metamorphosis into a public speaker surprised everyone.|
+mutable|mutability (n), mutate (v), mutation (n), immutable (adj)|variable, unfixed|immutable, fixed|mutable laws|The essay argues that taste is mutable and that beauty is not.|
+revise|revision (n), revised (adj)|alter, correct|leave unchanged|a revised edition, revise an opinion|The discovery forced historians to revise the date.|
+revert|reversion (n)|go back, relapse|progress|revert to type|Left alone, the fields reverted to forest.|Đã gồm nghĩa "lại" nên không viết *revert back*.
+revolutionize|revolution (n), revolutionary (adj)|overhaul, change completely|preserve|revolutionize an industry|The shipping container revolutionized trade.|
+shift|shift (v), shifting (adj)|move, turn|stability|a shift in attitude, a gradual shift|The poem marks a shift from public themes to private ones.|Câu hỏi cấu trúc hay dùng: *a shift in focus*.
+transform|transformation (n), transformative (adj)|change completely, remake|preserve|radically transform|The railway transformed a fishing village into a resort.|
+transition|transitional (adj), transit (n)|shift, passage|continuity|a smooth transition|The transition from hunting to farming took thousands of years.|
+unstable|instability (n), destabilize (v), stability (n)|volatile, precarious|stable, steady|an unstable government|The compound is unstable and must be kept cold.|Tính từ *unstable* nhưng danh từ *instability*.
+vary|variation (n), variable (n), varied (adj), invariably (adv)|differ, change|stay constant|vary from A to B, vary in size|The songs vary from valley to valley.|*Invariably* là luôn luôn, không ngoại lệ.
+modify|modification (n), modifier (n), unmodified (adj)|alter, adapt|leave intact|modify a design|Engineers modified the wing after the first test flight.|
+static|statically (adv), stasis (n)|motionless, fixed|dynamic, changing|a static population|Languages are never static, even when their dictionaries are.|
+immutable|immutability (n), mutable (adj)|fixed, permanent|mutable, changeable|an immutable truth|The borders that seem immutable on a map have moved many times.|
+persist|persistence (n), persistent (adj), persistently (adv)|endure, remain|cease, stop|a persistent problem|The myth persists even though it has been disproved.|
+resilient|resilience (n)|tough, adaptable|fragile, vulnerable|resilient to change|Coral in the bay proved more resilient than scientists had feared.|Bị ảnh hưởng nhưng **hồi phục** được.
+robust|robustness (n), robustly (adv)|sturdy, vigorous|weak, fragile|robust evidence, robust growth|The finding is robust: it appears in every group that was tested.|Với nghiên cứu, *robust* là kết quả **vững**, lặp lại được.
+tenacious|tenacity (n), tenaciously (adv)|determined, stubborn|yielding|a tenacious defender|Ivy is tenacious and will pull down a wall before it lets go.|
+inherent|inherently (adv)|intrinsic, innate|acquired, external|an inherent risk|Risk is inherent in any voyage.|Đừng nhầm *inherit* (thừa kế).
+intrinsic|intrinsically (adv)|inherent, basic|extrinsic|intrinsic motivation|The coins had little intrinsic value; the silver in them was thin.|
+innate|innately (adv)|natural, instinctive|learned, acquired|an innate sense of|Is language innate, or is it learned from those around us?|nat là sinh ra (*native, natal*).
+abiding|abide (v), law-abiding (adj)|enduring, constant|fleeting|an abiding love of|His abiding interest in maps began with a school prize.|*Cannot abide* là không chịu nổi.
+conserve|conservation (n), conservative (adj)|save, protect|waste, squander|conserve water|Desert animals conserve water by sleeping through the day.|
+constant|constancy (n), constantly (adv), constant (n)|unchanging, continuous|variable, changing|remain constant|If the temperature is held constant, the pressure depends only on volume.|
+durable|durability (n), endure (v)|sturdy, tough|fragile, flimsy|a durable material|Clay tablets are heavy but far more durable than paper.|dur là cứng, bền: *endure, duration*.
+endure|endurance (n), enduring (adj), unendurable (adj)|persist, withstand|perish, fade|endure for centuries|The custom endured long after its purpose was forgotten.|Hai nghĩa: **chịu đựng** và **tồn tại lâu**.
+enduring|endure (v), endurance (n)|abiding, permanent|fleeting, ephemeral|enduring popularity|The play's enduring appeal lies in its villain.|
+entrenched|entrench (v), entrenchment (n)|firmly fixed, deep-rooted|superficial|entrenched habits|Entrenched habits are hard to change by law alone.|trench là hào: đã đào hào cố thủ.
+equilibrium|(số nhiều: equilibria)|stability, steadiness|imbalance|a delicate equilibrium|Removing the wolves upset the equilibrium of the forest.|
+inert|inertia (n)|motionless, unreactive|active, reactive|an inert gas|Helium is inert, which makes it safer than hydrogen in balloons.|
+perennial|perennially (adv)|enduring, constant|temporary, annual|a perennial problem|The perennial question of who should pay returned every spring.|
+perpetual|perpetually (adv), perpetuate (v), perpetuity (n)|constant, unending|temporary, brief|perpetual snow|The peaks are covered with perpetual snow.|
+perpetuate|perpetuation (n), perpetual (adj)|continue, preserve|end, halt|perpetuate a stereotype|Textbooks perpetuated the error for a century.|Thường đi với điều xấu: *myth, error, inequality*.
+rigid|rigidity (n), rigidly (adv)|stiff, strict|flexible|rigid rules|The rigid schedule left no room for discovery.|
+steadfast|steadfastly (adv), steadfastness (n)|firm, unwavering|wavering, disloyal|steadfast in one's belief|She remained steadfast in her refusal to sell the land.|
+sustain|sustenance (n), sustainable (adj), sustained (adj)|support, keep up; suffer|abandon|sustain interest; sustain an injury|The novel cannot sustain its early excitement.|Nghĩa phụ hay thi: *sustain damage* là **bị** thiệt hại.
+uniform|uniformity (n), uniformly (adv)|even, identical|varied, uneven|uniform in size|The bricks are so uniform that they must have been made in molds.|
+analogous|analogy (n), analogue (n)|similar, parallel|different, unrelated|be analogous to|The author treats a city as analogous to a living body.|
+disparate|disparity (n), disparately (adv)|different, unlike|similar, alike|disparate elements, bring together disparate|The exhibition unites disparate objects: a plow, a crown, a child's shoe.|*Disparity* là sự chênh lệch, thường là bất công.
+conflate|conflation (n)|blend, mix up|separate, distinguish|conflate two ideas|Popular accounts conflate the two explorers, who never met.|Gộp nhầm hai thứ **khác nhau** thành một.
+coincide|coincidence (n), coincidental (adj)|occur together, agree|clash, differ|happen to coincide|The harvest coincided with the first frost.|Cùng lúc **không** có nghĩa là nguyên nhân.
+complement|complementary (adj), complement (n)|round out, enhance|clash with|a complement to|The dry prose complements the violence of the story.|Phân biệt *compliment* (lời khen), viết bằng chữ **i**.
+incongruous|incongruity (n), congruous (adj), congruent (adj)|out of keeping, jarring|fitting, harmonious|an incongruous mixture|A grand piano looked incongruous in the fishing hut.|*Congruent* trong hình học là bằng nhau, khớp nhau.
+eclectic|eclecticism (n), eclectically (adv)|diverse, wide-ranging|narrow, uniform|an eclectic collection|His eclectic library held cookbooks, sermons, and maps of the moon.|
+idiosyncratic|idiosyncrasy (n)|distinctive, eccentric|common, conventional|an idiosyncratic spelling|Her idiosyncratic punctuation puzzled every editor.|
+akin|kin (n), kinship (n)|analogous, related|unlike|feel something akin to|He felt something akin to relief when the letter was lost.|
+comparable|compare (v), comparison (n), incomparable (adj)|equivalent, alike|dissimilar|of comparable size|Schools of comparable size received very different funding.|
+contrast|contrast (v), contrasting (adj)|opposition, distinction|similarity|by contrast, sharp contrast|By contrast, the southern villages kept no written records.|*By contrast* là từ nối, so **hai đối tượng** khác nhau.
+converge|convergence (n), convergent (adj)|come together, unite|diverge|converge at a point|Three independent studies converged on the same date.|
+correspond|correspondence (n), corresponding (adj)|agree, be equivalent|differ|correspond exactly to|Each notch on the bone corresponds to one night of the moon's cycle.|Nghĩa khác: **trao đổi thư từ** (*correspond with*).
+differentiate|differentiation (n), different (adj)|tell apart, separate|confuse, conflate|differentiate A from B|The test cannot differentiate between the two illnesses.|
+discrete|discretely (adv)|distinct, individual|continuous, connected|discrete stages|The process can be divided into four discrete steps.|Phân biệt *discreet* (kín đáo): hai chữ **e** đứng cạnh nhau.
+dissimilar|dissimilarity (n)|different, distinct|similar, alike|not dissimilar to|The two languages are not as dissimilar as they first appear.|*Not dissimilar* nghĩa là khá giống.
+distinct|distinction (n), distinctive (adj), distinctly (adv)|different, clear|similar; vague|a distinct advantage|The survey found two distinct groups of readers.|*Distinct* là riêng biệt; *distinctive* là có nét riêng dễ nhận.
+distinguish|distinction (n), distinguished (adj), distinguishable (adj)|tell apart, set apart|confuse|distinguish between fact and opinion|What distinguishes the potter's work is its thin blue line.|*Distinguished* là lỗi lạc: *a distinguished scientist*.
+diverse|diversity (n), diversify (v), diversely (adv)|mixed, assorted|uniform, similar|a diverse audience|The market attracts a diverse crowd of farmers, students, and cooks.|
+equivalent|equivalence (n), equivalent (n)|identical, matching|unequal, different|the equivalent of|One of these coins was equivalent to a week's wages.|
+heterogeneous|heterogeneity (n)|diverse, varied|homogeneous|a heterogeneous population|The sample was heterogeneous, so averages hide a great deal.|hetero là khác, homo là giống, gen là loại.
+homogeneous|homogeneity (n), homogenize (v)|alike, unvaried|heterogeneous, diverse|a homogeneous group|Because the subjects were so homogeneous, the results may not apply to others.|Mẫu quá đồng nhất là lý do **khó suy rộng** kết quả.
+juxtapose|juxtaposition (n)|set side by side, contrast|separate|the juxtaposition of|The photographer juxtaposes a palace with the huts beside it.|
+parallel|parallel (n), parallel (adj), unparalleled (adj)|match, echo|diverge from|closely parallel, without parallel|The hero's decline parallels that of his city.|*Unparalleled* là chưa từng có.
+resemble|resemblance (n)|look like, be similar to|differ from|bear a resemblance to|The insect resembles a dead leaf so closely that birds ignore it.|Không có giới từ: *resemble her*, không phải *resemble to her*.

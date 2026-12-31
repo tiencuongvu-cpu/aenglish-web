@@ -1,0 +1,423 @@
+#WIC X
+P The obituaries called the judge "beloved," which would have astonished the lawyers who had appeared before her. She interrupted; she corrected grammar; she once sent a barrister home to read a statute aloud to his dog until both of them understood it. Yet lawyers waited months to have their cases heard in her court and not in another. What they valued was not kindness, of which there was little evidence, but the certainty that every party would be treated with exactly the same severity. Her harshness, in short, was ______, and a client who has once been before a charming judge will know what that is worth.
++ impartial
+- feigned || Đoạn không nói sự nghiêm khắc là giả vờ.
+- excessive || Luật sư quý bà vì sự nghiêm khắc ấy, không coi là quá mức.
+- infrequent || Mọi ví dụ cho thấy bà nghiêm khắc luôn luôn.
+E "Exactly the same severity" với mọi bên: công bằng, impartial.
+K "In short" báo hiệu chỗ trống tóm lại câu trước. Câu trước có hai phần: severity và *the same*. Harshness đã là severity, vậy chỗ trống phải là *the same for every party*.
+#WIC X
+P When the archive was opened, scholars expected that the poet's drafts would show a mind working toward its effects by stages. They found the reverse. The first versions are the smoothest; it is in revision that the rhymes are broken, the easy adjectives struck out, the last lines cut before they can console. One critic has compared the process to a man sanding a table until it gives splinters. The roughness for which the poems were once excused, as the mark of an untrained hand, turns out to have been ______.
++ deliberate
+- superficial || Đoạn nói về việc sự gồ ghề được tạo ra có chủ ý, không nói nông hay sâu.
+- unfortunate || Nhà thơ cố tình làm vậy; tác giả không tiếc.
+- exaggerated || Không ai nói quá về mức độ gồ ghề.
+E Bản đầu mượt, bản sửa mới gồ ghề: gồ ghề là kết quả của sửa chữa có chủ đích.
+K "Turns out to have been" đối lập với điều người ta từng nghĩ: *the mark of an untrained hand*, tức là vô tình. Ngược với vô tình là cố ý.
+#WIC X
+P Historians of the canal have tended to repeat the engineer's own account, in which every obstacle was foreseen and each solution followed from a plan drawn up at the start. His private letters are less tidy. In them the great curve at Mile Nine, later admired as a masterstroke, is a desperate detour around a hill that had begun to slide. This is not to say that he lied in public. Most of us, looking back on what we have managed to survive, will ______ to foresight a good deal that was owed to luck.
++ attribute
+- sacrifice || Không ai hy sinh điều gì cho tầm nhìn.
+- compare || "Compare to foresight a good deal" nghĩa là ví với tầm nhìn, không phải quy công cho nó.
+- confine || "Confine to" là giới hạn trong, sai nghĩa.
+E Attribute X to Y: cho rằng X là nhờ Y. Người ta quy cho tầm nhìn những điều thật ra nhờ may mắn.
+K Trật tự bị đảo: "attribute [a good deal that was owed to luck] to foresight". Đưa về trật tự thường rồi thử từng động từ.
+#WIC X
+P The new edition's editors have restored every comma that the novelist's first publisher removed, and they are justly proud of it. Whether the result is what she wanted is another matter. She saw two later printings of the book, corrected both by hand, and never once asked for the commas back. The editors mention this in a note, where they describe her silence as "difficult to interpret." It is difficult only if one has already decided what it must not mean. A simpler reader might suppose that she had come to ______ the change, or even to like it.
++ accept
+- regret || Nếu tiếc, bà đã yêu cầu trả lại dấu phẩy.
+- propose || Người đề xuất là nhà xuất bản, và chuyện đã xảy ra trước đó.
+- overlook || Bà tự tay sửa hai bản in, nên không thể là không nhận ra.
+E Bà sửa hai lần mà không đòi lại dấu phẩy: bà chấp nhận thay đổi. "Or even to like it" là mức cao hơn của accept.
+K "___, or even to like it": *or even* leo thang, nên chỗ trống là mức **thấp hơn** của like, cùng chiều.
+#TSP X
+P Museums like to display a famous scientist's desk exactly as it was left. The appeal is plain: here are the pencils, here is the cup, and we are asked to feel that thought itself has only stepped out of the room. I have nothing against pencils. But the desk of the geneticist Ada Lorne, which I helped to catalogue, held chiefly unanswered mail, a broken lamp, and a calendar for the wrong year. **Her real workplace was a bus.** She rode the Number 6 to the end of the line and back most afternoons, writing in small notebooks that fit in a coat pocket, and she liked to say that she had never had a good idea sitting still. No museum has asked for the bus.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It supplies the fact on which the text's doubt about a common kind of exhibit depends.
+- It corrects a mistake that the narrator had made while cataloguing the contents of Lorne's desk. || Người kể không mắc lỗi nào khi lập danh mục.
+- It introduces an example of the disorder that made it so hard for Lorne to work at her desk. || Xe buýt không phải ví dụ về sự bừa bộn.
+- It suggests that a museum would do better to display Lorne's notebooks than her pencils. || Đoạn không đề nghị trưng bày cuốn sổ.
+E Tác giả nghi ngờ kiểu trưng bày bàn làm việc. Lý do: chỗ làm việc thật không phải cái bàn.
+K Hỏi: bỏ câu này đi thì đoạn mất gì? Mất **bằng chứng** cho sự mỉa mai "No museum has asked for the bus".
+#TSP X
+P In the wild, a crow that finds a nut too hard to crack will sometimes drop it on a road and wait for a car. The behavior is often reported as proof that crows understand traffic. Biologist Renata Oyelaran filmed 2,000 such drops. The crows, she found, were no more likely to drop a nut when a car was coming than when the road was empty, and they walked to the nut as readily after a truck had missed it as after one had crushed it. What they had grasped was that hard surfaces break nuts. The cars, Oyelaran remarks, were as much a surprise to the crows as they are to us.
+Q Which choice best states the main purpose of the text?
++ To present evidence that a behavior calls for a simpler explanation than the one it usually receives
+- To argue that crows are less intelligent than many other animals that are found in cities || Không so với loài khác, cũng không chê quạ kém thông minh.
+- To describe how crows learned over time to make use of the cars that pass along busy roads || Trái với kết quả: quạ không dùng xe.
+- To explain why films are a more reliable source of evidence about animals than personal reports are || Phim là công cụ, không phải chủ đề.
+E Cách giải thích quen thuộc: hiểu giao thông. Dữ liệu cho thấy cách đơn giản hơn: mặt cứng làm vỡ hạt.
+K Khung: tin phổ biến → dữ liệu → giải thích gọn hơn. Mục đích là **thay lời giải thích**, không phải kể về quạ.
+#TSP X
+P Among the papers of the explorer Hugo Brandt is a list, in his own hand, of everything he would take if he could make the journey again. It begins sensibly, with boots. By the second page he has added a chess set, "a man who can sing," and lemons, underlined twice. By the third he is no longer listing objects at all: "Less certainty," he writes, and beneath it, "Emil." Emil Haas had died on the ninetieth day of the crossing, and Brandt's published account gives the event one sentence and the latitude. Readers have called the book cold. I think that it was only finished too soon.
+Q Which choice best describes how the text develops?
++ It follows a document as it moves from the practical to the personal, then uses it to reconsider a published book.
+- It lists the supplies carried on a journey, then shows how the lack of others led to a man's death. || Danh sách là điều **ước gì** đã mang; đoạn không nói Emil chết vì thiếu đồ.
+- It describes a published book in detail, then explains why readers have preferred the private papers to it. || Không nói độc giả thích giấy tờ riêng hơn.
+- It contrasts two explorers' accounts of a crossing, then argues that the shorter of them is more accurate. || Chỉ có một nhà thám hiểm viết.
+E Danh sách: boots → chess, lemons → "Less certainty", "Emil". Rồi quay sang cuốn sách "cold" và nói lại: chỉ là viết xong quá sớm.
+K Theo dấu ba trang giấy, rồi hai câu cuối đổi đối tượng sang **cuốn sách đã in**. Đáp án phải có cả hai chặng.
+#TSP X
+P It is sometimes said that chess was solved by machines in 1997, when a computer defeated the world champion. Nothing of the kind occurred. To solve a game is to know the outcome of perfect play from every position, and this has been done for checkers, at the cost of eighteen years of computing, but not for chess, which has more possible games than there are atoms in the observable universe. **What happened in 1997 was that one very strong player lost to another.** The distinction may seem a fine one. But it is the difference between a door that has been opened and a wall that has been climbed, and the wall is still there.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It restates an event in terms that strip away a mistaken claim about its meaning.
+- It offers an example of what the text means when it says that a game has been solved. || Ngược lại: sự kiện này **không** phải là giải được trò chơi.
+- It plays down the strength of the computer that took part in a well-known match. || "One very strong player lost to another": máy cũng được coi là rất mạnh.
+- It concedes that the claim with which the text began is true in a limited sense. || "Nothing of the kind occurred": không nhượng bộ.
+E Người ta nói "chess was solved"; câu in đậm gọi lại đúng tên sự việc: một ván đấu có người thua.
+K Câu "What happened was that ..." là cách nói lại cho đúng cỡ. Tìm đáp án có nghĩa "nói lại, bỏ phần hiểu sai".
+#CTC X
+P1 Museums should return objects taken in colonial times, and they should not attach conditions. To hand back a carved throne while demanding proof of proper storage is to go on behaving as its owner. One does not return a borrowed book and then inspect the shelf.
+P2 The comparison with a borrowed book is a good one, and I would press it further. If I have kept my neighbor's book for a century, I owe him more than the book. He may have no shelf because I have had the use of his. To send the throne home and call the matter closed, on the ground that conditions are insulting, can be a way of saving money while appearing humble.
+Q Based on the texts, the author of Text 2 would most likely regard the position taken in Text 1 as
++ correct in rejecting conditions but silent about a further obligation.
+- mistaken in assuming that objects can be stored safely once they have been returned. || Text 2 không nghi ngờ việc bảo quản.
+- insulting to the communities to which the objects would be returned. || Text 2 nói **điều kiện** bị coi là xúc phạm, không phải lập trường của Text 1.
+- generous in principle but too expensive for most museums to carry out. || Ngược lại: Text 2 lo việc trả mà không đền thêm là để **tiết kiệm** tiền.
+E Text 2 đồng ý với hình ảnh cuốn sách, rồi thêm: "I owe him more than the book".
+K "A good one, and I would press it further": đồng ý rồi đẩy xa hơn. Loại mọi đáp án bắt đầu bằng ý phản đối.
+#CTC X
+P1 Handwriting should be taught because it helps children remember. Psychologist Noel Adair had one group of pupils copy new words by hand and another type them. A week later the first group recalled a third more of the words. The slowness of the pen, he argues, gives the mind time to work.
+P2 Adair's pupils had been writing by hand since the age of five and typing for only a few months. Someone who is still hunting for the letter Q is not attending to the word it belongs to. Before we credit the pen, I should like to see the experiment repeated with children to whom the keyboard is as familiar as the pencil.
+Q Based on the texts, the author of Text 2 would most likely say that Adair's result
++ may reflect the pupils' uneven experience and not a property of handwriting.
+- shows that typing should be taught to children before the age of five. || Text 2 không khuyên gì về tuổi học gõ phím.
+- would have been larger if the pupils had been more used to the keyboard. || Ngược lại: nếu quen bàn phím thì chênh lệch có lẽ **nhỏ** hơn.
+- cannot be trusted, since pupils' recall was tested only a week later. || Text 2 không bàn về khoảng cách một tuần.
+E Hai nhóm khác nhau ở **hai** thứ: công cụ và độ quen tay. Text 2 chỉ ra yếu tố thứ hai.
+K Đây là dạng *confounding*: có một nguyên nhân khác đi kèm. Text 2 không bác số liệu, chỉ bác lời giải thích.
+#CTC X
+P1 A city's old trees are worth more than its new ones. A single oak of two hundred years cools the street around it as much as dozens of saplings, and shelters hundreds of kinds of insect that a sapling cannot. When a council fells one and plants ten, it has not kept its promise; it has postponed it by two centuries.
+P2 I once voted to keep an oak that three engineers had told us was hollow. It was the most admired tree in the city. It came down in a March wind, on an empty bench, at an hour when the bench was usually not empty. I have voted since to plant a great many saplings, and I do not regard them as a substitute for that tree. I regard them as the only way there will ever be another.
+Q Based on the texts, on which point would the two authors most likely agree?
++ Young trees do not provide now what an old tree provides.
+- Old trees should be kept standing even when engineers judge them to be unsound. || Text 2 hối tiếc vì đã làm vậy.
+- Councils that plant saplings usually do so in order to break a promise. || Text 1 không nói về ý đồ; Text 2 ủng hộ trồng cây non.
+- The cooling effect of a tree matters more than the insects that it shelters. || Không ai so hai lợi ích này.
+E Text 1: cây non không thay được. Text 2: "I do not regard them as a substitute for that tree". Cả hai cùng ý này.
+K Câu "agree" khó vì hai tác giả bất đồng ở điểm lớn. Tìm một **nhượng bộ** trong Text 2: nó nằm ở vế "I do not regard them as a substitute".
+#CTC X
+P1 The decline of the river's salmon began in the decade when the paper mill opened. Before 1961 the annual run was seldom under 40,000 fish; by 1970 it was under 5,000. It is hard to imagine clearer evidence of what the mill did to the river.
+P2 On the Arden, which enters the sea eleven miles north and has never had a mill, the salmon run fell in the same decade from 28,000 to 3,000. I hold no brief for the mill, whose discharges were disgraceful. But a doctor who finds the same fever in two houses does not blame the cooking in one of them.
+Q Based on the texts, how would the author of Text 2 most likely respond to the conclusion in Text 1?
++ By suggesting that a cause common to both rivers better accounts for the decline
+- By suggesting that the mill's discharges were less harmful than is generally believed || Text 2 gọi chất thải là "disgraceful".
+- By suggesting that the figures for the run before 1961 were probably exaggerated || Text 2 không nghi ngờ số liệu.
+- By suggesting that the mill damaged the Arden as well as the river on which it stood || Arden "has never had a mill" và ở cửa sông khác; hình ảnh cơn sốt chỉ tới nguyên nhân chung.
+E Con sông không có nhà máy cũng sụt giảm y như vậy, nên phải tìm nguyên nhân chung cho cả hai.
+K Dịch hình ảnh: hai ngôi nhà = hai con sông; cơn sốt = cá giảm; đồ ăn của một nhà = nhà máy. Bác sĩ sẽ tìm nguồn **chung**.
+#CID X
+P The town had two clocks, one on the church and one on the station, and they had never agreed. My father, who repaired both, was often asked why he did not set them right. He would explain, with the patience of a man who has explained it before, that each was right. The station kept the time of the capital, because trains must; the church kept the time of the sun over our own roofs, because it always had. The difference was eleven minutes. As a child I thought this a wonderful joke. Later I understood that he had been offered money, more than once, to stop the church clock, and had gone on winding it.
+Q Which choice best states the main idea of the text?
++ The narrator came to see that the father's care for the church clock was a matter of conviction.
+- The narrator's father was unable to make the town's two clocks agree, although he was often asked to try. || Ông **không muốn**, không phải không thể: "each was right".
+- The town kept two clocks because the trains did not run according to the time of the capital. || Ngược lại: ga theo giờ thủ đô.
+- The narrator's father thought of the difference between the two clocks as a wonderful joke. || Người nghĩ là trò đùa là **người kể** lúc nhỏ.
+E "Later I understood": được trả tiền để dừng đồng hồ nhà thờ mà vẫn lên dây. Đó là niềm tin, không phải trò đùa.
+K Trong truyện, tìm câu có *later, only then, I understood*. Nó đổi nghĩa của cả đoạn trước. Main idea nằm ở sự thay đổi đó.
+#CID X
+P A species is usually declared extinct when no one has seen it for fifty years. The rule is sensible, but it measures two things at once: how rare an animal is, and how hard anyone has looked. The Vell tree frog was struck from the lists in 1994. In 2016 ecologist Sunniva Rao went through the records and found that in the half century before 1994, naturalists had spent a total of nine nights in the frog's only valley, all of them in the dry season, when tree frogs are silent. She went in the rains. "I would like to say that we searched," she has written. "In fact we were unable to sleep."
+Q Based on the text, what is most likely true of the Vell tree frog?
++ It had gone unrecorded because of when and how little people looked for it.
+- It had nearly died out by 1994 but has greatly increased in number since then. || Không có dữ liệu nào về số lượng tăng.
+- It is silent for most of the year, even during the months of heavy rain. || Mùa mưa chúng kêu ồn tới mức không ngủ được.
+- It lives in more valleys than naturalists had believed before 2016. || "The frog's only valley": vẫn một thung lũng.
+E Chín đêm trong năm mươi năm, đều vào mùa khô khi ếch im lặng. Mùa mưa thì ồn đến mất ngủ.
+K Câu cuối là câu đùa mang thông tin: "unable to sleep" vì ếch kêu. Ghép với "in the dry season, when tree frogs are silent".
+#CID X
+P The critic Paulo Mendes disliked the word "masterpiece," which he thought was used mainly by people who wished to stop talking. Call a novel good, he wrote, and someone will ask you why; call it a masterpiece and they will lower their voices. It was a word, he said, for the covers of books and not for the discussion of them. In forty years of reviewing he used the word twice. The first time was in 1958, of a book that is now forgotten. The second was in 1983, of the same book, in an essay that begins, "Since no one asked me why."
+Q Based on the text, what is most likely true of Mendes's 1983 essay?
++ It gave reasons for a judgment that Mendes had stated years before.
+- It withdrew praise that Mendes had come to consider too generous. || Ông dùng lại đúng từ đó cho đúng cuốn sách: không rút lại.
+- It argued that the word "masterpiece" should not be used by reviewers. || Trong bài này chính ông dùng từ ấy.
+- It complained that readers had disagreed with his opinion of a novel. || Vấn đề là **không ai hỏi**, không phải bất đồng.
+E "Since no one asked me why": không ai hỏi vì sao, nên giờ ông tự nói lý do.
+K Nối câu cuối với câu hai: "masterpiece" làm người ta ngừng hỏi *why*. Năm 1983 ông trả lời đúng câu hỏi chưa ai hỏi ấy.
+#CID X
+P When the bridge at Tolland was finished, its designer, Ruth Amadi, asked that the load tests be made in public and at noon. The mayor objected that a failure would then be seen by everyone. That, said Amadi, was the reason. A bridge does not need to be strong only in the opinion of engineers; people must be willing to walk on it, and nobody had yet walked on a span so thin. Forty loaded wagons were driven to the center and left there while the crowd ate its lunch. The bridge sank by the width of a hand, as she had told the newspapers it would, and rose again when the wagons left. The sinking, she said afterward, did more for her than the wagons.
+Q According to the text, why did Amadi most likely value the sinking of the bridge?
++ It happened as she had predicted, which gave people a reason to trust her.
+- It showed engineers that a thin bridge could carry more weight than a thick one. || Không có so sánh với cầu dày; và đối tượng là công chúng.
+- It proved to the mayor that the tests should have been made in private. || Mayor lo thất bại bị nhìn thấy; phép thử lại thành công.
+- It allowed her to find a weakness in the bridge before anyone had crossed it. || Cầu võng là điều đã tính trước, không phải điểm yếu.
+E Báo chí đã đăng con số trước: cầu võng đúng như lời bà. Dự đoán đúng làm người ta tin.
+K Vì sao *sinking* lại có ích hơn *wagons*? Tìm chi tiết riêng của sinking: "as she had told the newspapers it would".
+#COT X
+P Linguist Marta Oduya studies why some new words last and most do not. The common view is that a word survives if it names something that had no name. Oduya disagrees. She compiled 900 words coined in newspapers between 1900 and 1950 and found that many of the lost ones had filled a real gap, while many survivors had not. What separated the two, she argues, was whether a word had been taken up early by speakers of different kinds: a word used only by sailors, or only by the young, tended to die with the fashion that produced it, however useful it might have been.
+Q Which finding, if true, would most directly support Oduya's argument?
++ Among the coined words, those that appeared within a year in newspapers for quite different readers were the most likely to last.
+- Among the coined words, those that named objects for which there had been no earlier word were the most likely to last. || Ủng hộ quan điểm phổ biến mà bà phản đối.
+- Most of the coined words that have been lost were used in print more often by sailors than by any other group of speakers. || Chỉ nói về một nhóm, không so với từ sống sót.
+- Many of the coined words that survive today are no longer used with the meaning that they had when they were first printed. || Nói về đổi nghĩa, không về lý do sống sót.
+E Bà cho rằng yếu tố quyết định là nhiều **loại người** dùng sớm. Báo cho các nhóm độc giả rất khác nhau trong vòng một năm đo đúng điều đó.
+K Viết luận điểm thành "A thì B": *nhiều loại người dùng sớm* thì *sống sót*. Bằng chứng tốt phải có cả A (sớm + khác loại) và B (last).
+#COT X
+P Many visitors to the painted caves of the northern coast suppose that the paintings were made to be seen. Archaeologist Ilse Brandvold thinks that they were made to be made. The act of painting, in her view, was the ceremony, and the finished image was what the ceremony left behind, of no more interest to its makers than the ashes of a feast. She points out that the paintings are found in passages so narrow that no more than one person can enter at a time, although broad, dry walls stand near the entrance.
+Q Which finding, if true, would most directly support Brandvold's view?
++ Many of the images were painted directly over earlier ones, which were still bright at the time.
+- Many of the images show animals that were hunted for food by the people who lived along the coast. || Nói về nội dung tranh, không nói về việc có ai xem hay không.
+- Many of the images were lit by lamps set in holes cut in the walls opposite them. || Đèn chiếu đối diện gợi ý tranh **để xem**.
+- Many of the images were made with colors that had been carried to the coast from far inland. || Cho thấy công phu, hợp với cả hai cách hiểu.
+E Vẽ đè lên tranh còn tươi: họ không quan tâm giữ hình đã xong, chỉ quan tâm việc vẽ.
+K Luận điểm: hình đã xong **không quan trọng**. Tìm hành vi cho thấy người ta coi nhẹ hình đã xong. Vẽ đè lên là hành vi đó.
+#COT X
+P In a famous experiment, children who resisted eating one sweet for fifteen minutes in order to receive two later did better, years afterward, at school. The result is usually taken to show that self-control leads to success. Psychologist Kwame Lindqvist proposes a different reading. A child will wait for a second sweet, he argues, only if the child believes that it will come, and children learn from experience whether adults keep their promises. On this view the experiment measured not the strength of the children's will but the reliability of the world that they had known, and it was the latter that helped them at school.
+Q Which finding, if true, would most directly support Lindqvist's reading?
++ Children who had just seen the experimenter break a promise waited a much shorter time than other children did.
+- Children who waited for the second sweet were found to be patient in many other situations as well. || Hợp với cách hiểu quen thuộc: tính tự chủ.
+- Children who were told to think about something else waited longer than children who were given no advice. || Nói về mẹo tự chủ, không về lòng tin.
+- Children who did not like sweets waited for the full fifteen minutes more often than children who did. || Nói về mức độ thèm, không về lòng tin vào lời hứa.
+E Đổi duy nhất **độ đáng tin** của người lớn mà thời gian chờ đổi theo: chờ hay không là do lòng tin.
+K Hai lời giải thích: *will* và *trust*. Bằng chứng tốt phải làm trust thay đổi trong khi will giữ nguyên.
+#COT X
+P Economist Farida Nasser claims that small shops in the port city survived the arrival of large supermarkets not because of low prices or loyal feeling but because they extended credit. Families whose income came irregularly, she argues, needed a grocer who would write down what they owed and wait. Supermarkets, which demanded payment at once, were cheaper but could not serve such families in the weeks when serving them mattered. It follows, she adds, that the small shops were most secure not in the poorest districts or the richest but in those where earnings were least steady.
+Q Which finding, if true, would most directly weaken Nasser's claim?
++ In districts of fishermen, whose pay came in irregularly, small shops closed at the same rate as in districts of salaried clerks.
+- In districts of salaried clerks, who were paid every month, supermarkets sold more goods on the last day of each month than on any other. || Nói về lịch mua sắm ở siêu thị, không về cửa hàng nhỏ.
+- In several districts, small shops charged more than supermarkets did for bread, rice, and other goods that families bought every week. || Nasser đã công nhận siêu thị rẻ hơn.
+- In the city's richest districts, small shops lost most of their customers within a few years of the supermarkets' arrival. || Khớp với lời bà: không vững nhất ở khu giàu.
+E Nasser dự đoán: thu nhập thất thường thì cửa hàng nhỏ vững hơn. Nếu tỉ lệ đóng cửa **như nhau** thì dự đoán sai.
+K "It follows that..." chính là phần kiểm tra được. Muốn làm yếu, tìm dữ kiện trái với dự đoán đó.
+#COQ X
+T Patients Recovering within a Week, by Hospital and Condition on Arrival
+R Hospital|Mild cases treated|Mild cases recovered|Severe cases treated|Severe cases recovered
+R Alder|100|90|900|540
+R Birch|900|765|100|50
+P A newspaper reported that patients at Birch Hospital are more likely to recover within a week than patients at Alder Hospital, and advised its readers to choose Birch. A physician objects that the newspaper compared the totals and overlooked the kinds of patients that each hospital receives. Whether a reader's own case is mild or severe, she says, the table favors Alder, since ______
+Q Which choice most effectively uses data from the table to complete the physician's argument?
++ Alder's rate of recovery was higher for mild cases (90% against 85%) and for severe ones (60% against 50%).
+- Alder treated 900 severe cases, while Birch treated only 100, and more severe cases recovered at Alder as well. || So số người, không so tỉ lệ: Alder nhận nhiều ca nặng hơn nên dĩ nhiên khỏi nhiều hơn.
+- Birch's total of 815 recoveries among 1,000 patients was higher than Alder's total of 630 among 1,000. || Đây là cách so của tờ báo.
+- Birch's rate of recovery was much lower for severe cases (50%) than it was for mild ones (85%). || Chỉ nói về Birch, không so với Alder.
+E Alder: 90/100 = 90%, 540/900 = 60%. Birch: 765/900 = 85%, 50/100 = 50%. Alder hơn ở cả hai nhóm dù tổng thấp hơn.
+K "Whether mild or severe": cần **hai** phép so, mỗi nhóm một phép, và phải là **tỉ lệ**.
+#COQ X
+T Average Speed of Traffic on Two Bridges (Kilometers per Hour)
+R Bridge|Before toll|After toll
+R East (toll introduced)|24|38
+R West (no toll)|31|22
+P When a city introduced a toll on its East Bridge, officials announced that the policy had relieved congestion. Transport researcher Jun Halloran considers the claim premature. A toll, she notes, may remove cars from the city's roads or may only move them from one road to another, and the data for the two bridges point toward the second possibility: ______
+Q Which choice most effectively uses data from the table to complete the statement?
++ as speeds on the East Bridge rose by 14 kilometers per hour, those on the West Bridge fell by 9.
+- after the toll, speeds on the East Bridge were 16 kilometers per hour higher than those on the West Bridge. || Đúng số, nhưng chỉ so **sau** khi thu phí, không cho thấy xe chuyển sang cầu kia.
+- before the toll, speeds on the West Bridge were 7 kilometers per hour higher than those on the East Bridge. || Chỉ nói tình trạng trước khi thu phí.
+- speeds on the East Bridge rose from 24 to 38 kilometers per hour in the period after the toll was introduced. || Ủng hộ lời của quan chức, chưa nói gì về cầu West.
+E Cầu Đông nhanh lên, cầu Tây chậm đi cùng lúc: xe chuyển từ cầu này sang cầu kia.
+K "Move them from one road to another" cần thay đổi ở **cả hai** cầu, theo **hai chiều ngược nhau**.
+#COQ X
+T Seedlings Surviving after One Year, by Distance from a Parent Tree
+R Distance|Seeds landing per square meter|Seedlings surviving per square meter
+R 5 meters|200|2
+R 15 meters|60|6
+R 30 meters|10|3
+P Ecologists Moreau and Sato studied where the seeds of a rain forest tree take root. Seeds fall most thickly close to the parent, but so do the insects that eat its seedlings. Mice, too, do most of their searching where a meal is likeliest. A seed's own chance of survival therefore grows with its distance from the parent, although the number of survivors per square meter is greatest at a middle distance. Both parts of this conclusion are illustrated by the fact that ______
+Q Which choice most effectively uses data from the table to complete the statement?
++ 30% of seeds survived at 30 meters, 10% at 15 meters, and 1% at 5 meters, yet survivors were densest at 15 meters.
+- 200 seeds landed per square meter at 5 meters, 60 at 15 meters, and only 10 at 30 meters from the parent tree. || Chỉ nói mật độ hạt rơi, không nói sống sót.
+- six seedlings survived per square meter at 15 meters, twice as many as at 30 meters and three times as many as at 5. || Chỉ minh họa phần thứ hai (mật độ), thiếu phần cơ hội của **mỗi** hạt.
+- three seedlings survived per square meter at 30 meters, although fewer seeds landed there than at 15 meters or 5. || Chưa cho biết tỉ lệ, cũng không so mật độ lớn nhất.
+E 2/200 = 1%, 6/60 = 10%, 3/10 = 30%: cơ hội tăng theo khoảng cách. Mật độ sống sót: 2, 6, 3: cao nhất ở 15 mét.
+K "Both parts": phần 1 là **tỉ lệ**, phải chia hai cột; phần 2 là **mật độ**, đọc thẳng cột cuối. Đáp án nào thiếu một phần là loại.
+#COQ X
+T Average Scores of Two Groups of Pupils on the Same Test
+R Group|Start of year|End of year
+R Tutored|48|63
+R Not tutored|61|70
+P Pupils who had scored poorly on a test at the start of the year were given tutoring, and all of the pupils took the test again at the end. A member of the school board, noting that the tutored pupils still scored lower than the others, concluded that the tutoring had failed. The school's principal replied that the board member was asking the wrong question of the data. To judge what a year of tutoring adds, she said, one should compare not where the groups finished but how far they came, and by that measure ______
+Q Which choice most effectively uses data from the table to complete the principal's reply?
++ the tutored pupils gained 15 points, while the others gained 9.
+- the tutored pupils finished the year with an average of 63, only 7 points behind the others. || Vẫn so điểm **cuối**, đúng cách mà bà nói là sai.
+- the pupils who were not tutored began the year 13 points ahead of those who were. || So điểm đầu năm, không phải mức tiến bộ.
+- both groups of pupils scored higher at the end of the year than at the start of it. || Đúng nhưng không so hai nhóm.
+E 63 − 48 = 15; 70 − 61 = 9. "How far they came" là mức tăng.
+K Gạch chân thước đo: *not where the groups finished but how far they came*. Chỉ nhận đáp án có **hai hiệu số**.
+#INF X
+P Paper made before 1850 often survives in better condition than paper made a century later. The usual explanation is that early paper was made from rags and later paper from wood, which contains acids that slowly destroy it. But wood paper can be made without acid, and some of it was, even in the nineteenth century, by mills that washed the pulp in lime. Chemist Odile Farrow compared 300 books printed between 1860 and 1900. Those on washed wood paper were as sound as those on rag, while a number of rag papers that had been treated with an acidic glue, popular in those years, crumbled when they were opened. Farrow's comparison therefore suggests that the survival of a book depends less on ______
+Q Which choice most logically completes the text?
++ what its paper was made from than on how that paper was treated.
+- how its paper was treated than on what that paper was made from. || Đảo ngược kết luận.
+- when its paper was made than on whether it was made from rags. || Giấy từ giẻ có loại vẫn mủn.
+- whether its paper was washed than on how often it was opened. || Không có dữ liệu về số lần mở.
+E Gỗ mà rửa vôi: bền. Giẻ mà dán keo axit: mủn. Vậy nguyên liệu không quyết định, cách xử lý mới quyết định.
+K Khung "less on A than on B": A là yếu tố bị bác, B là yếu tố được ủng hộ. Kiểm tra **thứ tự** trước khi chọn; bẫy mạnh nhất chỉ đổi chỗ hai vế.
+#INF X
+P Honey guides are birds that lead people to wild bees' nests, wait while the nest is opened, and feed on the wax that is left. In one region of the south, honey hunters summon the birds with a loud trill followed by a grunt; in another, hundreds of miles away, they use a whistle. Researchers played recordings of both calls in both regions. In each place the birds came readily to the local call and paid little attention to the foreign one, although it was as loud and could be heard as far. The birds do not learn to guide from their parents, for they are raised, like cuckoos, in the nests of other species. It is therefore likely that honey guides ______
+Q Which choice most logically completes the text?
++ learn what the hunters' calls mean from experience of the hunters around them.
+- are born with the ability to recognize the call that is used in their own region. || Nếu bẩm sinh thì khó giải thích vì sao đúng khớp với tiếng gọi do **người** ở từng vùng đặt ra.
+- respond to a call mainly because of its loudness and the distance that it travels. || Hai tiếng gọi to và xa như nhau mà phản ứng khác nhau.
+- are taught to answer the hunters by the birds of other species that raise them. || Chim nuôi không dẫn đường tới tổ ong; đoạn không cho thấy chúng dạy gì về thợ săn.
+E Không học từ bố mẹ, không do độ to. Chỉ đáp lại tiếng gọi địa phương: học từ chính thợ săn quanh đó.
+K Đoạn loại dần từng khả năng: độ to, bố mẹ. Phép suy luận là **loại trừ**. Còn lại nguồn nào nối được chim với tiếng gọi của từng vùng?
+#INF X
+P Ancient authors disagree about when the library of Serapeia was lost. Three say that it burned in a siege in 48. A fourth, who wrote later than the others and is generally the least reliable, says that it declined slowly as its funds were withdrawn and its scrolls were left to the damp. Scholars long preferred the three. Recently, however, papyrologist Elena Marsh showed that two of the three took their account, nearly word for word, from the first. Her finding does not prove that the fourth author was right, and the first may yet turn out to have been well informed. But it does mean that the older preference, insofar as it rested on ______
+Q Which choice most logically completes the text?
++ the agreement of three witnesses, really rested on the word of one.
+- the unreliability of the fourth author, must now be given to him instead. || Đoạn nói phát hiện **không** chứng minh tác giả thứ tư đúng.
+- the date of the siege, was based on a mistake in the text of a papyrus. || Không nói có lỗi về ngày tháng.
+- the word of the first author, has been shown to be entirely without value. || "The first may yet turn out to have been well informed."
+E Hai người chép lại từ người thứ nhất, nên ba nhân chứng thực ra chỉ là một.
+K *Insofar as it rested on ...* nghĩa là "trong chừng mực nó dựa vào". Hỏi: sở thích cũ dựa vào gì? Ba chọi một. Phát hiện mới làm "ba" thành "một".
+#INF X
+P For a long time it was assumed that the giant stone jars of the upland plain had been carved where they stand. The assumption was natural, since the largest weigh more than ten tons and no road leads to the plain. Then geologists matched the stone of the jars to a quarry eight kilometers away, on the far side of a river. At the quarry they found several dozen unfinished jars and great heaps of stone chips. On the plain, although it has been excavated for decades, there are finished jars by the hundred, and hardly a chip has been found that matches them. The jars must therefore have been ______
+Q Which choice most logically completes the text?
++ carved at the quarry and moved to the plain when the work was done.
+- carved on the plain from blocks that had been cut at the quarry. || Nếu vậy trên cao nguyên phải có đống đá vụn; thực tế gần như không có.
+- carved at the quarry before the river began to flow between it and the plain. || Không có dữ kiện nào về tuổi của con sông.
+- moved to the plain by a road that has since been lost to erosion. || Đoạn chỉ nói không có đường; chưa có bằng chứng từng có đường.
+E Đá vụn nằm ở mỏ, không nằm ở cao nguyên: việc đẽo xong ở mỏ, rồi mới chuyển đi.
+K Hai địa điểm, hai loại dấu vết: **chum dở dang + đá vụn** ở mỏ, **chum hoàn chỉnh, không đá vụn** ở cao nguyên. Chỉ một trình tự khớp cả hai.
+#BOU X
+P The playwright, whose habit it was to rewrite until the very hour of a performance, was once asked how she knew when a play was finished. She replied that she had never known; what she had known, to the ______ was when the actors were about to stop speaking to her.
++ minute,
+- minute || Cụm "to the minute" mở bằng phẩy sau *known* mà không đóng.
+- minute; || Chấm phẩy cắt "what she had known" khỏi động từ *was*.
+- minute: || Hai chấm không đóng được phần chen mở bằng dấu phẩy.
+E Khung: "what she had known was when the actors were about to stop". "To the minute" là phần chen, cần hai dấu phẩy.
+K Vế sau dấu chấm phẩy có chủ ngữ là cả mệnh đề *what she had known*. Tìm động từ của nó (*was*), rồi xét cái nằm chen ở giữa.
+#BOU X
+P Of the letters that the two friends exchanged over forty years, only those of one side survive. Those that Clara Voss received she kept in a tin box; those that she ______ to judge from the replies, must have been the livelier half of the correspondence, went into her friend's stove.
++ sent, and which,
+- sent, and which || Thiếu dấu phẩy mở phần chen "to judge from the replies".
+- sent and, which || Dấu phẩy đứng sai chỗ, giữa *and* và *which*.
+- sent; and which, || Chấm phẩy cắt chủ ngữ "those that she sent" khỏi động từ *went*.
+E Khung: "those that she sent went into her friend's stove". Phần chen lớn: ", and which, to judge from the replies, must have been..., ".
+K Có phần chen **trong** phần chen. Gạch lớp trong trước: "to judge from the replies" cần hai dấu phẩy. Rồi lớp ngoài: từ *and which* tới *correspondence*.
+#BOU X
+P What the surveyors had taken for a natural hill turned out, when a trench was finally cut through it, to have been built in three stages by three different ______ each had covered the work of the one before with a layer of white clay. The clay had come from a riverbank four kilometers away, and since the site had good earth of its own, it must have been chosen for its color.
++ peoples;
+- peoples || Hai câu đủ dính liền: run-on.
+- peoples, || Hai câu đủ nối bằng dấu phẩy: comma splice.
+- peoples, for || Sau *for* thành quan hệ nguyên nhân: lớp đất sét không phải lý do có ba dân tộc.
+E "Each had covered the work..." có chủ ngữ *each* và động từ *had covered*: câu đủ. Cần chấm phẩy.
+K *Each* trông như phần bổ sung (three peoples, each covering...) nhưng ở đây đi với *had covered*, động từ chia. *Each covering* thì dùng phẩy; *each had covered* thì không.
+#BOU X
+P The committee had asked for three things: a budget, which it received; a schedule, which it received in ______ explanation of why neither the budget nor the schedule bore any relation to the plan, which it did not receive at all. It was said afterward that the committee had been deceived. A more careful reading of the letters suggests that it had been told everything, politely and in the wrong order.
++ part; and an
+- part, and an || Các mục trong danh sách này được ngăn bằng chấm phẩy.
+- part and, an || Dấu phẩy đứng sai sau *and*, và thiếu ranh giới giữa hai mục.
+- part: and an || Hai chấm không ngăn các mục trong danh sách.
+E Danh sách ba mục, mỗi mục có mệnh đề *which* với dấu phẩy bên trong, nên ranh giới là chấm phẩy.
+K Ranh giới đầu tiên đề đã viết sẵn: "received; a schedule". Ranh giới thứ hai phải giống hệt.
+#FSS X
+P Among the objects recovered from the wreck was a set of brass weights, each no larger than a thumbnail, that the ship's merchant, together with his two assistants, ______ to have used for measuring saffron.
++ is thought
+- are thought || Chủ ngữ là *the merchant*; "together with his two assistants" không làm thành số nhiều.
+- thinking || V-ing, mệnh đề *that* thiếu động từ chia.
+- have been thought || Số nhiều.
+E Mệnh đề: "that the merchant ... is thought to have used". *Together with* không cộng chủ ngữ như *and*.
+K Ba danh từ số nhiều đứng gần (objects, weights, assistants) đều là mồi. Hỏi: ai được cho là đã dùng? The merchant.
+#FSS X
+P Trained as a chemist and employed for most of her life as a clerk, ______ in the evenings, on a kitchen table, with prisms that she had ground herself.
++ Ottilie Renner made her discoveries about light
+- Ottilie Renner's discoveries about light were made || Khám phá không thể "trained as a chemist".
+- it was on light that Ottilie Renner made her discoveries || *It* không thể là người được đào tạo.
+- light was the subject of the discoveries that Ottilie Renner made || Ánh sáng không được đào tạo làm nhà hóa học.
+E Cụm mở đầu mô tả một **người**, nên danh từ ngay sau dấu phẩy phải là Ottilie Renner.
+K *Renner's discoveries* là bẫy mạnh nhất vì có tên người đứng đầu. Nhưng danh từ chính của cụm đó là *discoveries*.
+#FSS X
+P The conductor insisted that the final movement, which most orchestras of the day took at a cheerful pace, ______ so slowly that the audience would begin to wonder whether it was going to end at all. The players objected that the composer had marked it "fast." She replied that he had marked it so for the halls of his own time, which were small, and that in theirs the notes would need longer to arrive.
++ be played
+- is played || Sau *insisted that* mang nghĩa yêu cầu: dùng động từ nguyên thể.
+- was played || Đây là khẳng định một sự thật; câu nói về yêu cầu của nhạc trưởng.
+- will be played || *Will* không dùng sau động từ yêu cầu ở quá khứ.
+E Insist that + S + động từ nguyên thể: "that the final movement be played".
+K *Insist* có hai nghĩa: khăng khăng là đúng (thì thường) và **đòi hỏi** (nguyên thể). *So slowly that the audience would begin to wonder* cho thấy đây là điều ông muốn xảy ra.
+#FSS X
+P The habits of the island's owls are far better known than ______ of its bats, chiefly because the owls nest in the lighthouse, where a succession of bored keepers has had little else to look at. The bats leave from the far side of the tower at dusk, which is exactly when a keeper must climb the stairs and light the lamp, and so for a century they went almost unrecorded.
++ those
+- that || *Habits* số nhiều, *that* số ít.
+- they || *They of its bats* không đúng: đại từ này không nhận cụm *of*.
+- bats || "Bats of its bats" vô nghĩa, và so thói quen với con vật.
+E Those = the habits. So thói quen của cú với thói quen của dơi.
+K Hỏi: cái gì "better known than" cái gì? Habits với habits. Đại từ thay cho *the habits* và có cụm *of* theo sau: *those*.
+#TRA X
+P Before the railway came, a letter from the capital took nine days to reach the valley, and the price of wool there was always nine days out of date. Merchants grew rich on the gap. When the line was opened, everyone expected them to be ruined, since any farmer could now learn the day's price by the evening train. A few were. The cleverest, ______ had already begun to buy up the farms.
++ though,
+- in turn, || Không có trình tự lần lượt giữa hai bên.
+- for example, || Câu này không phải ví dụ của "a few were ruined"; đây là những người không bị phá sản.
+- as a result, || Phá sản của một số người không phải nguyên nhân khiến người khác mua trang trại từ trước.
+E "A few were (ruined)" rồi "the cleverest ... had already begun to buy up the farms": ngược chiều.
+K Câu cực ngắn "A few were." hứa hẹn phần còn lại thì không. Chữ *already* loại quan hệ nguyên nhân: việc mua diễn ra trước.
+#TRA X
+P The paleontologist's critics complained that she had reconstructed an entire animal from a single tooth. The charge was unfair in one respect: there had been two teeth. In every other respect it was just, and she admitted as much. A tooth can tell us what an animal ate and roughly how large it was; it cannot tell us how the animal carried its tail. ______ when a skeleton was found eleven years later, the tail was the only thing that she had got right.
++ As it happened,
+- For that reason, || Răng không nói được về đuôi, nên không phải lý do để đoán đúng đuôi.
+- Similarly, || Không so sánh hai việc giống nhau.
+- In other words, || Câu sau là sự kiện mới, không phải diễn đạt lại.
+E Một sự trùng hợp trớ trêu: thứ không thể biết từ răng lại là thứ duy nhất bà đoán đúng. *As it happened* = tình cờ, hóa ra.
+K Không có quan hệ logic nào giữa hai câu, chỉ có sự **trớ trêu**. Loại mọi từ báo nguyên nhân, giống nhau, diễn đạt lại.
+#TRA X
+P It would be easy to conclude from the diaries that the winter of 1709 was the coldest that the province had known. Every writer says so. But every writer had also said so in 1684, and most would say so again in 1740; the diarists, like the rest of us, compared the present cold with the memory of an earlier one, and memory is warm. ______ the depth of the frost can be judged better from the trunks of the province's oaks, which split in that winter and in no other.
++ Fortunately,
+- Likewise, || Thân cây không giống nhật ký: chúng đáng tin hơn.
+- For example, || Thân cây không phải ví dụ về trí nhớ của người viết nhật ký.
+- That is, || Câu sau không diễn đạt lại; nó đưa nguồn khác.
+E Nguồn thứ nhất không đáng tin; may thay, còn có nguồn khác tốt hơn.
+K *That is* rất hấp dẫn vì câu trước ngắn và bí ẩn (*memory is warm*). Nhưng câu sau không giải thích câu đó: nó báo tin mừng là còn một **nguồn khác** đáng tin hơn.
+#TRA X
+P A map of the world's languages, colored by country, gives an impression of order: one block for each tongue, with borders between. Linguists dislike such maps. A traveler who walks from village to village across the plains of the north will never reach a place where one language stops and another starts; each village understands the next, and only the two ends of the journey cannot understand each other. ______ the borders on the map mark something real, but it is the reach of schools and governments and not of speech.
++ To be sure,
+- For instance, || Câu sau không phải ví dụ về sự liên tục giữa các làng.
+- Therefore, || Ranh giới "có thật" không suy ra từ việc các làng hiểu nhau.
+- Until then, || Không có mốc thời gian nào.
+E Nhượng bộ: đúng là các đường biên có đánh dấu một thứ có thật, **nhưng** đó không phải tiếng nói.
+K Nhìn **sau** chỗ trống: "..., but it is ...". Mẫu *To be sure, X, but Y* = "Đúng là X, nhưng Y". Từ nối ở đây hướng tới vế *but* phía sau, không chỉ nhìn về câu trước.
+#SYN X
+N The composer Livia Moreno (1870–1944) wrote her Third Quartet in 1911.
+N The quartet was refused by four publishers, one of whom called it "unplayable."
+N It contains passages in which the four players keep different tempos.
+N It was first performed in 1952, eight years after Moreno's death.
+N Since 1980 it has been recorded more than thirty times.
+N Many conservatories now assign its second movement to first-year students.
+Q The student wants to refute the publisher's description of the quartet. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Moreno's Third Quartet, called "unplayable" by a publisher, has been recorded more than thirty times and is now assigned to first-year students.
+- Moreno's Third Quartet, in which the four players keep different tempos, was refused by four publishers, one of whom called it "unplayable." || Nhắc lời chê và lý do, không bác bỏ.
+- Although Moreno wrote her Third Quartet in 1911, it was not performed until 1952, eight years after the composer's death. || Lịch sử chậm trễ này còn làm lời chê có vẻ đúng.
+- Moreno's Third Quartet, which she wrote in 1911, was admired by later musicians in spite of the different tempos that its players must keep. || Ghi chú không nói "admired", và chưa trực tiếp chứng minh chơi được.
+E "Unplayable" bị bác bằng việc **đã được chơi**: hơn ba mươi bản thu, và sinh viên năm nhất cũng chơi.
+K *Refute*: nêu lời bị bác và đưa bằng chứng ngược. Bằng chứng mạnh nhất cho "chơi được" là người mới học cũng chơi được.
+#SYN X
+N Sea otters eat sea urchins.
+N Sea urchins eat kelp, a large seaweed.
+N In Harrow Bay, otters disappeared around 1900 because of hunting.
+N By 1930 the bay's kelp forests had disappeared as well.
+N Otters were brought back to the bay in 1972.
+N By 1990 kelp covered 70 percent of the area that it had covered in 1890.
+N Kelp forests shelter young fish.
+Q The student wants to explain why an animal that does not eat kelp can determine how much of it there is. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because otters eat the urchins that feed on kelp, a bay without otters may lose its kelp forests.
+- After otters were brought back to Harrow Bay in 1972, kelp returned to 70 percent of the area that it had covered in 1890. || Cho thấy có liên hệ, không giải thích **vì sao**.
+- Kelp forests, which shelter young fish, disappeared from Harrow Bay by 1930 but had largely returned by 1990. || Không nhắc con vật nào quyết định lượng tảo bẹ.
+- Otters, which do not eat kelp, disappeared from Harrow Bay around 1900 because they were hunted there. || Thiếu nhím biển, mắt xích của lời giải thích.
+E Chuỗi: rái cá ăn nhím biển, nhím biển ăn tảo. Mất rái cá thì nhím nhiều, tảo mất.
+K Mục tiêu là *explain why*: cần **cơ chế**, tức là mắt xích ở giữa (urchins). Số liệu 70% ấn tượng nhưng không trả lời "vì sao".
+#SYN X
+N Two methods are used to estimate the age of a tree without cutting it down.
+N In coring, a thin sample is drilled from the trunk and its rings are counted.
+N Coring is accurate to within a few years but leaves a wound that can admit disease.
+N In girth measurement, the trunk's circumference is divided by an average yearly growth for the species.
+N Girth measurement does no harm but can be wrong by a century or more in old trees.
+N The Marl Oak is thought to be over 800 years old and is protected by law from any injury.
+Q The student wants to recommend a method for the Marl Oak and acknowledge a drawback of that method. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Girth measurement is the right choice for the protected Marl Oak, even though its result may be wrong by a century or more.
+- Coring would give the Marl Oak's age to within a few years, even though it would leave a wound that could admit disease. || Cây được luật bảo vệ khỏi mọi tổn thương, nên không thể khuyên cách này.
+- Girth measurement is the right choice for the Marl Oak, which is thought to be over 800 years old and is protected from injury. || Có khuyến nghị, thiếu nhược điểm.
+- Coring is accurate to within a few years, whereas girth measurement can be wrong by a century or more in old trees. || So sánh hai cách, không khuyên cách nào cho cây này.
+E Luật cấm gây tổn thương → đo chu vi. Nhược điểm: sai số cả thế kỷ.
+K Hai ô phải điền: **recommend** và **drawback of that method**. Và khuyến nghị phải **hợp** với ghi chú về luật bảo vệ.
+#SYN X
+N In 1903 Ida Kessler proposed that the craters of the Hesse Plain were made by meteorites.
+N Most geologists of the time believed that the craters were volcanic.
+N Kessler had found nickel-rich iron in one crater but no volcanic rock in any of them.
+N In 1931 a review of the question did not mention Kessler's work.
+N In 1960 Peter Adler found shocked quartz in the craters.
+N Shocked quartz is formed only by impacts such as those of meteorites and by nuclear explosions.
+N Adler is usually credited with solving the mystery of the craters.
+Q The student wants to argue that Kessler deserves more credit while being fair to Adler. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Adler's shocked quartz settled the question in 1960, but Kessler had proposed the answer, with evidence, in 1903.
+- Adler is usually credited with solving the mystery of the craters, but a review written in 1931 failed to mention Kessler's work. || Không cho biết Kessler đã làm gì để đáng được ghi công.
+- Kessler, not Adler, solved the mystery of the craters when she found nickel-rich iron in one of them. || Không công bằng với Adler, và phủ nhận đóng góp của ông.
+- Kessler proposed in 1903 that the craters were made by meteorites, although most geologists believed that they were volcanic. || Có công của Kessler, thiếu Adler.
+E Đáp án ghi công cả hai: Adler *settled* bằng bằng chứng quyết định, Kessler đã đề xuất đúng, có bằng chứng, trước 57 năm.
+K *While being fair to Adler*: đáp án phải nói **điều tốt** về Adler. Chữ *not Adler* bị loại ngay; đáp án không nhắc Adler cũng loại.

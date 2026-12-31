@@ -4,9 +4,11 @@ import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { homeFor, loginToEmail, type Profile } from "@/lib/auth";
-import { FX_PROFILES } from "@/lib/demo/fixtures";
-import { adsatHome, isAdsat, SITE_COOKIE } from "@/lib/andsat/site";
+import { FX_ADSAT, FX_PROFILES } from "@/lib/demo/fixtures";
+import { adsatHome, isAdsat } from "@/lib/andsat/site";
+import { belongs, type School } from "@/lib/school";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
+import { adsatNewStudent } from "@/lib/andsat/mail";
 import { notifyNewStudent, notifyNewTeacher } from "@/lib/mail";
 import { allow, allowForm, HOUR, MINUTE, visitorIp } from "@/lib/ops/rate-limit";
 import { checkCv, hasCv, saveCv } from "@/lib/teacher-cv";
@@ -14,30 +16,28 @@ import { checkCv, hasCv, saveCv } from "@/lib/teacher-cv";
 export type AuthState = { error?: string; ok?: string } | undefined;
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
 
-/** The dashboard of the school the form belongs to: ADSAT's sign-in form sends site=andsat, Aenglish's sends nothing. */
-async function landing(formData: FormData, p: Pick<Profile, "role" | "status">) {
-  const jar = await cookies();
-  if (formData.get("site") !== "andsat") {
-    jar.delete(SITE_COOKIE);
-    return homeFor(p);
-  }
-  jar.set(SITE_COOKIE, "andsat", { path: "/", sameSite: "lax", httpOnly: true });
-  return adsatHome(p);
-}
+/** ADSAT's forms send site=andsat, Aenglish's send nothing. */
+const schoolOf = (f: FormData): School => (f.get("site") === "andsat" ? "adsat" : "aenglish");
+const landing = (school: School, p: Pick<Profile, "role" | "status">) => (school === "adsat" ? adsatHome(p) : homeFor(p));
+/** The right password, but for the other platform: say where to go instead of "wrong password". */
+const otherSchool = (school: School) =>
+  school === "adsat" ? "This account belongs to Aenglish, not ADSAT." : "This is an ADSAT account. Please sign in on the ADSAT page: aenglish.online/andsat/login";
 
 export async function signIn(_prev: AuthState, formData: FormData): Promise<AuthState> {
   const login = str(formData, "login");
   const password = String(formData.get("password") ?? "");
+  const school = schoolOf(formData);
   if (!login || !password) return { error: "Please enter your email (or username) and password." };
 
   if (DEMO) {
     const v = login.toLowerCase();
-    const p = FX_PROFILES.find((x) => x.email === v || x.username === v);
+    const p = [...FX_PROFILES, ...FX_ADSAT].find((x) => x.email === v || x.username === v);
     if (!p) return { error: "Demo mode: use one of the demo accounts shown below." };
+    if (!belongs({ role: p.role, school: p.school ?? "aenglish" }, school)) return { error: otherSchool(school) };
     (await cookies()).set(DEMO_COOKIE, p.id, { path: "/", httpOnly: true, sameSite: "lax" });
     // Lets static pages know (in the browser) that someone is signed in, like the real Supabase cookie does.
     (await cookies()).set("an_demo_hint", "1", { path: "/", sameSite: "lax" });
-    redirect(await landing(formData, p));
+    redirect(landing(school, p));
   }
 
   // Slow down password guessing: 10 tries a minute per visitor, 20 an hour per account.
@@ -52,10 +52,14 @@ export async function signIn(_prev: AuthState, formData: FormData): Promise<Auth
   }
   const { data: profile } = await supabase
     .from("profiles")
-    .select("role, status")
+    .select("*")
     .eq("id", data.user.id)
-    .single<Pick<Profile, "role" | "status">>();
-  redirect(profile ? await landing(formData, profile) : "/");
+    .single<Profile>();
+  if (profile && !belongs(profile, school)) {
+    await supabase.auth.signOut({ scope: "local" });
+    return { error: otherSchool(school) };
+  }
+  redirect(profile ? landing(school, profile) : "/");
 }
 
 async function signUp(formData: FormData, role: "student" | "teacher"): Promise<AuthState> {
@@ -63,6 +67,7 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
   const email = str(formData, "email").toLowerCase();
   const password = String(formData.get("password") ?? "");
   const bio = str(formData, "bio");
+  const school = schoolOf(formData);
   if (!full_name || !email) return { error: "Please enter your full name and email." };
   if (password.length < 8) return { error: "Your password needs at least 8 characters." };
   if (role === "teacher" && bio.length < 20) {
@@ -84,7 +89,7 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
     password,
     options: {
       emailRedirectTo: `${origin}/auth/callback`,
-      data: { full_name, role, bio },
+      data: { full_name, role, bio, school },
     },
   });
   if (error) {
@@ -103,7 +108,7 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
   }
   // New students wait for the teacher: email her a request.
   if (role === "student" && data.user) {
-    await notifyNewStudent({ id: data.user.id, full_name, email });
+    await (school === "adsat" ? adsatNewStudent({ full_name, email }) : notifyNewStudent({ id: data.user.id, full_name, email }));
   }
   // New teachers: save the CV (private, admin only) and tell the admin.
   if (role === "teacher" && data.user) {
@@ -111,7 +116,7 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
     await notifyNewTeacher({ id: data.user.id, full_name, email, cv: saved });
   }
   // Students go straight to the free part of their dashboard while they wait; teachers wait on /pending.
-  if (data.session) redirect(role === "student" ? await landing(formData, { role, status: "pending" }) : "/pending");
+  if (data.session) redirect(role === "student" ? landing(school, { role, status: "pending" }) : "/pending");
   return {
     ok:
       role === "student"
@@ -130,7 +135,6 @@ export async function signUpTeacher(_prev: AuthState, formData: FormData) {
 
 export async function signOut() {
   const out = (await isAdsat()) ? "/andsat" : "/";
-  (await cookies()).delete(SITE_COOKIE);
   if (DEMO) {
     (await cookies()).delete(DEMO_COOKIE);
     (await cookies()).delete("an_demo_hint");

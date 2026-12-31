@@ -1,7 +1,7 @@
 # Module trộn 3: mức khó
 % part: Phần 5: Module trộn tính giờ
 % desc: 27 câu, 32 phút, đúng thứ tự dạng câu của đề thật
-> en Twenty-seven questions, thirty-two minutes. Do not stop to check answers.
+> en Twenty-seven questions, thirty-two minutes. Do not stop to check answers. || 27 câu, 32 phút. Đừng dừng lại để xem đáp án.
 Đặt đồng hồ 32 phút. Mốc kiểm tra: xong câu 9 khi còn 21 phút, xong câu 17 khi còn 10 phút.
 @qs Craft and Structure, câu 1 đến 9: r.p5.9 r.p5.26 r.p5.27 r.p5.39 r.x3.5 r.p6.23 r.p6.36 r.x4.5 r.p7.32
 @qs Information and Ideas, câu 10 đến 17: r.p8.22 r.p8.35 r.p9.20 r.p9.32 r.p10.20 r.x8.5 r.p11.34 r.x9.5

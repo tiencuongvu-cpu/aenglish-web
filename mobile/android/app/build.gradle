@@ -1,28 +1,38 @@
 plugins { id "com.android.application" }
 
-// The Aenglish Android app: a thin shell that opens https://aenglish.online full screen in Chrome
-// (a "Trusted Web Activity"). Website changes show up in the app at once; rebuild only when this
+// Two Android apps from one project: Aenglish (opens https://aenglish.online) and ADSAT (opens /andsat).
+// Each is a thin shell that opens its website full screen in Chrome (a "Trusted Web Activity"). Website changes show up in the app at once; rebuild only when this
 // folder changes, and raise versionCode + versionName each time.
 android {
     namespace "online.aenglish.app"
     compileSdk 36
     defaultConfig {
-        applicationId "online.aenglish.app"
         minSdk 24
         targetSdk 36
-        versionCode 1
-        versionName "1.0"
     }
-    // The signing key is NOT in the repository. mobile/README.md says where it is kept.
-    def ks = System.getenv("AENGLISH_KEYSTORE")
+    // The signing keys are NOT in the repository; each app has its own. mobile/README.md says where they are kept.
+    def ks = System.getenv("APP_KEYSTORE")
     signingConfigs {
         release {
             if (ks) {
                 storeFile file(ks)
-                storePassword System.getenv("AENGLISH_KEYSTORE_PASSWORD")
-                keyAlias "aenglish"
-                keyPassword System.getenv("AENGLISH_KEYSTORE_PASSWORD")
+                storePassword System.getenv("APP_KEYSTORE_PASSWORD")
+                keyAlias System.getenv("APP_KEY_ALIAS")
+                keyPassword System.getenv("APP_KEYSTORE_PASSWORD")
             }
+        }
+    }
+    flavorDimensions "school"
+    productFlavors {
+        aenglish {
+            applicationId "online.aenglish.app"
+            versionCode 1
+            versionName "1.0"
+        }
+        adsat {
+            applicationId "online.aenglish.adsat"
+            versionCode 1
+            versionName "1.0"
         }
     }
     buildTypes {

@@ -53,41 +53,45 @@ Q Which choice best describes how the discovery in Text 2 affects Aas's conclusi
 - It confirms that finished cloth was brought to Norway by sea. || Ngược: "the cloth had not".
 E Thuốc nhuộm nhập, vải dệt tại chỗ: Aas suy từ thuốc nhuộm ra vải là vội.
 #CTC H
-P1 The diary is the most honest of literary forms. Its writer has no reader to please and nothing to gain by lying.
-P2 My grandmother's diary records forty years of dinners and not one quarrel, though I was present at several. On the last page she wrote, "Whoever finds this will see that we were happy."
+P1 The diary is the most honest of literary forms. A letter flatters, and a memoir defends itself, but the writer of a diary has no reader to please and nothing to gain by lying.
+P2 My grandmother's diary records forty years of dinners and not one quarrel, though I was present at several. The entry for the worst of them praises the soup. On the last page she wrote, "Whoever finds this will see that we were happy."
 Q Based on the texts, the diary described in Text 2 most directly challenges which assumption made in Text 1?
 + That a diarist writes without a reader in mind
 - That a diary should be considered a form of literature || Không bị đụng tới.
-- That a diarist remembers events in the wrong order || Text 1 không giả định điều này.
+- That a diarist records events soon after they happen || Bà ghi đúng ngày hôm đó (khen món súp); vấn đề là bà bỏ gì ra.
 - That a diary is usually kept for a great many years || Text 1 không nói về thời gian.
 E "Whoever finds this will see...": bà viết cho một người đọc, và chọn điều kể.
+K Gạch chân lý do trong Text 1: "no reader to please". Rồi tìm trong Text 2 chữ đụng thẳng vào nó: "Whoever finds this will see".
 #CTC H
-P1 Zoologist Lena Farr counts the tiger's return to one valley as a victory for the law that banned hunting there in 1998. In that year there were eleven tigers; now there are forty.
-P2 In 1997 a highway cut off the valley's only road, and four of its six villages were abandoned within three years. Deer moved into the empty fields. Where there are deer, there will be tigers, whatever the law may say.
+P1 Zoologist Lena Farr counts the tiger's return to one valley as a victory for the law that banned hunting there in 1998. In that year there were eleven tigers; now there are forty. The forest, she writes, is the same forest; only the law is new.
+P2 In 1997 a highway cut off the valley's only road, and four of its six villages were abandoned within three years. The fields went to grass, and deer moved in. Where there are deer, there will be tigers, whatever the law may say.
 Q The author of Text 2 would most likely say that Farr's account
 + credits the law with an effect that has another likely cause.
 - exaggerates the number of tigers now living in the valley. || Text 2 không cãi số liệu.
 - fails to mention that the law was passed after the hunting had stopped. || Text 2 không nói săn bắn đã ngừng trước.
 - overlooks the danger that tigers pose to the villages that remain. || Không nhắc tới.
 E Làng bỏ hoang, nai về, hổ theo nai: nguyên nhân khác trùng thời điểm với luật.
+K Đánh dấu năm: 1997 đường mới, 1998 luật mới. Hai việc cùng lúc thì kết quả có thể do việc kia.
 #CTC H
-P1 To forgive is to forget. So long as we remember an injury, we have not truly pardoned it.
+P1 To forgive is to forget. So long as we remember an injury, we have not truly pardoned it. To say "I forgive you, but I will not forget" is to take back with one hand what one has given with the other.
 P2 One who has forgotten a debt cannot cancel it. She has merely lost the ledger. Only the person who knows exactly what she is owed is in a position to say that it need not be paid.
 Q Based on the texts, the author of Text 2 would most likely say that forgetting an injury
 + makes it impossible to forgive that injury.
 - is the first step toward forgiving the injury. || Text 2 coi quên và tha loại trừ nhau.
 - is harder than forgiving it would have been. || Không so độ khó.
-- shows that the injury was never a serious one. || Không bàn mức độ.
+- is a more generous act than forgiving that injury. || Text 2: người quên chỉ "lost the ledger", chẳng có gì là rộng lượng.
 E Muốn xóa nợ phải biết món nợ: quên thì không tha được nữa.
+K Dịch hình ảnh ra ý thật: món nợ = lỗi lầm, sổ nợ = trí nhớ, xóa nợ = tha thứ. Mất sổ thì không xóa nợ được.
 #CTC H
-P1 Computer programs can now write music that listeners cannot tell from Bach's. If the ear finds no difference, there is none that matters.
-P2 A friend gave me a stone from a beach where we had once walked. A geologist could find me a thousand like it. I have never been able to explain to clever people why I would not accept the trade.
+P1 Computer programs can now write music that listeners cannot tell from Bach's. If the ear finds no difference, there is none that matters. To insist on a human composer after that is to admire the name on the program.
+P2 A friend gave me a stone from a beach where we had once walked. A geologist could find me a thousand like it, of the same size and the same gray, worn smooth by the same sea. I have never been able to explain to clever people why I would not accept the trade.
 Q Based on the texts, the author of Text 2 most likely uses the stone to suggest that
 + the value of a thing can depend on more than its perceptible qualities.
-- the ear is less reliable than the eye in detecting small differences. || Không so giác quan.
+- the existence of many copies makes the original less valuable. || Ngược lại: có nghìn viên giống mà tác giả vẫn không đổi.
 - a copy can be recognized by anyone who knows the original well enough. || Nghìn viên y hệt, không phân biệt được.
 - gifts from friends are worth more than any music that has been written. || Hiểu quá sát nghĩa đen.
 E Viên đá giống hệt vẫn không thay được: giá trị nằm ở nguồn gốc, ký ức. Nhạc của máy cũng vậy.
+K Text 1: không nghe ra khác thì không có gì khác. Viên đá là phản ví dụ: không nhìn ra khác, mà vẫn khác.
 #CID E
 P Cheetahs are the fastest animals on land, but they cannot run for long. After about thirty seconds at full speed, a cheetah must stop and rest, sometimes for half an hour. During that time, lions or hyenas often steal the food that it has caught.
 Q According to the text, why do cheetahs often lose their food?
@@ -129,29 +133,32 @@ Q According to the text, why did the orchids on Réunion bear no fruit before 18
 - The plants had been damaged on the journey from Mexico. || Không được nhắc tới.
 E Ở Mexico có ong thụ phấn, sang đảo thì không; Albius làm thay ong.
 #CID H
-P The following text is from an essay. I have a neighbor who apologizes for his garden. "You should have seen it last week," he says, or "You must come back in June." I have now visited it in every month of the year, and I have never once arrived at the right time.
+P The following text is from an essay. I have a neighbor who apologizes for his garden. "You should have seen it last week," he says, or "You must come back in June." I have now visited it in every month of the year, through the tulips, the roses, and the raking of the leaves, and I have never once arrived at the right time.
 Q What does the text imply about the neighbor?
 + He is never satisfied with how his garden looks at present.
-- He works in his garden only during the month of June. || "June" chỉ là một lần hẹn.
+- He thinks that the author should visit the garden more often. || Lời mời quay lại là cách xin lỗi; tác giả đã tới đủ mười hai tháng.
 - He would rather that people did not visit his garden. || Ông mời quay lại.
 - He forgets that the author has already seen his garden. || Không có dấu hiệu quên.
 E Tháng nào cũng "không đúng lúc": ông luôn thấy vườn chưa đủ đẹp.
+K "Never once arrived at the right time" không thể hiểu theo nghĩa đen khi đã tới đủ mười hai tháng. Vậy "right time" chỉ có trong đầu ông.
 #CID H
-P Early in the study of X-rays, shoe stores installed machines that let customers see the bones of their feet inside a new pair of shoes. Children loved them. The machines were of little use in fitting shoes, as clerks privately admitted, but sales rose wherever they were placed. By the time their dangers were widely understood, some had been in daily use for thirty years. They were not removed because they failed to do what they claimed. That had been known from the start.
+P Early in the study of X-rays, shoe stores installed machines that let customers see the bones of their feet inside a new pair of shoes. Children loved them. The machines were of little use in fitting shoes, as clerks privately admitted, but sales rose wherever they were placed, since a customer who has seen her own bones is reluctant to leave without buying something. By the time their dangers were widely understood, some had been in daily use for thirty years. They were not removed because they failed to do what they claimed. That had been known from the start.
 Q What point does the author make in the last two sentences?
 + The machines' uselessness, though recognized, had not been a reason to stop using them.
 - The machines' usefulness in fitting shoes was discovered only after they had been removed. || Chúng gần như vô dụng.
 - The machines were removed because clerks had finally admitted that they were of no use. || "They were not removed because they failed".
 - The machines' dangers had been known from the start by those who installed them in stores. || Điều biết từ đầu là sự vô dụng, không phải nguy hiểm.
 E "That" = việc chúng không làm được điều quảng cáo. Ai cũng biết mà vẫn dùng vì bán được giày.
+K Khi câu cuối bắt đầu bằng That, thay nó bằng điều câu trước nói: "they failed to do what they claimed". Đọc lại là ra ý.
 #CID H
-P The following text is from a novel. Of the new schoolmaster it was said that he was strict, and the parents were delighted. Of the old one it had been said that he was kind, and it was only now, when the children came home silent and did their sums at the table without being asked, that some of the mothers began to listen for a noise they had once complained of.
+P The following text is from a novel. Of the new schoolmaster it was said that he was strict, and the parents were delighted. Of the old one it had been said that he was kind, and it was only now, when the children came home silent and did their sums at the table without being asked, that some of the mothers began to listen for a noise they had once complained of. None of them mentioned it to the others.
 Q What does the text most strongly suggest about the mothers?
 + They have started to miss something that they used to criticize.
 - They have started to doubt that the children are doing their sums. || Trẻ làm toán không cần nhắc.
 - They wish that the old schoolmaster had been as strict as the new one. || Ngược chiều cảm xúc.
 - They are pleased that the children have become quieter than before. || "Began to listen for a noise": họ nhớ tiếng ồn.
 E Trước than ồn, nay lắng nghe tiếng ồn đó: họ tiếc sự vui vẻ của trẻ.
+K Câu rất dài: tìm chủ ngữ và động từ cuối, "some of the mothers began to listen for a noise". Người ta chỉ lắng nghe thứ mình nhớ.
 #COT E
 P Dairy farmers have long looked for simple ways to raise the amount of milk that their herds produce. Some change the food, and others change the hours of milking. A farmer claims that playing music helps her cows to give more milk. She plays slow piano pieces in the barn.
 Q Which finding, if true, would most directly support the farmer's claim?
@@ -209,7 +216,7 @@ Q Which finding, if true, would most directly support the claim?
 - Crows on the island live longer than crows of the same species do on the mainland. || Nói về tuổi thọ.
 E Không có chim lớn để xem thì không làm được móc: phải học.
 #COT H
-P On a single morning in 1789, crowds broke into bakeries across the city and carried off flour and loaves. Officials called it a sudden outburst of anger. Historian Amara Obi contends that these famous riots were not spontaneous but were organized in advance.
+P On a single morning in 1789, crowds broke into bakeries across the city and carried off flour and loaves. Officials called it a sudden outburst of anger. Historian Amara Obi contends that these famous riots were not spontaneous but were organized in advance. The officials, he notes, had a reason to prefer their own account: a plan would have meant that someone in the city had known of it and failed to warn them.
 Q Which finding, if true, would most strongly support Obi's contention?
 + Crowds gathered at eleven bakeries, miles apart, within the same quarter of an hour.
 - Crowds were made up mostly of people who had not eaten any bread for several days. || Đói giải thích cả nổi dậy tự phát.
@@ -217,7 +224,7 @@ Q Which finding, if true, would most strongly support Obi's contention?
 - Crowds broke the windows of the bakeries but left most of the other shops untouched. || Giận tiệm bánh, tự phát hay tổ chức đều hợp.
 E Mười một nơi cách xa cùng lúc: tin không kịp truyền, nên phải hẹn trước.
 #COT H
-P Between the ages of two and four, children go from speaking single words to speaking in full sentences. It is often supposed that they do this by copying the adults around them. Linguist Pavel Dorn claims that children invent grammar rather than simply repeating what they hear.
+P Between the ages of two and four, children go from speaking single words to speaking in full sentences. It is often supposed that they do this by copying the adults around them. Linguist Pavel Dorn claims that children invent grammar rather than simply repeating what they hear. Copying undoubtedly plays a part, Dorn admits, since children learn the words of the language that is spoken around them and not of some other; what he denies is that it can explain how they put those words together.
 Q Which finding, if true, would most strongly support Dorn's claim?
 + Young children regularly say "goed" and "mouses," forms that adults around them never use.
 - Young children use the words "went" and "mice" correctly soon after hearing adults say them. || Lặp lại: chống luận điểm.
@@ -225,7 +232,7 @@ Q Which finding, if true, would most strongly support Dorn's claim?
 - Young children whose parents speak to them often know more words than other children do. || Lượng từ phụ thuộc điều nghe được.
 E Không thể bắt chước dạng chưa từng nghe: trẻ tự áp quy tắc.
 #COT H
-P For a century, the meadow above the village of Aldmoor was famous for its orchids and bluebells. Few remain today. An ecologist argues that the decline of the meadow's wildflowers was caused by the end of grazing, since sheep had kept the taller grasses short, and not by the dry summers that began at about the same time.
+P For a century, the meadow above the village of Aldmoor was famous for its orchids and bluebells. Few remain today. An ecologist argues that the decline of the meadow's wildflowers was caused by the end of grazing, since sheep had kept the taller grasses short, and not by the dry summers that began at about the same time. Both changes, she admits, would favor tall grasses over small flowers, so the timing of the decline cannot by itself decide the question.
 Q Which finding, if true, would most strongly support the ecologist's argument?
 + In a nearby meadow with the same weather, where sheep still graze, the wildflowers have not declined.
 - In a nearby meadow with wetter weather, where sheep still graze, the wildflowers have not declined. || Khác cả hai yếu tố: không phân biệt được.
@@ -349,44 +356,48 @@ Q Which choice most effectively uses data from the table to complete the text?
 - service improved steadily, since the number of passengers rose from 4 million to 8 million. || Số khách không đo chất lượng, và 2020 giảm.
 - service was better in 2020 than in 2015, since the number of complaints fell from 2,000 to 1,400. || Khách giảm một nửa mà phàn nàn chỉ giảm 30%.
 E Chia cho số khách: 2015: 500; 2020: 700; 2025: 400. Năm "kỷ lục" thật ra tốt nhất.
+K Không so số phàn nàn, so số phàn nàn trên một triệu khách: 500, 700, 400.
 #COQ H
 T Average Hours of Sleep before and after a School Changed Its Starting Time
 R School|Before|After
 R Changed from 7:30 to 8:30|6.9|7.6
 R Did not change|7.0|7.2
-P Two years ago, one of the two high schools in a town began to start its lessons an hour later. Parents at that school credit the later start with the whole of the increase in their children's sleep. A researcher suggests a smaller figure for the effect of the change, noting that ______
+P Two years ago, one of the two high schools in a town began to start its lessons an hour later. Homework and bus routes, as far as anyone knows, stayed the same at both. Parents at the first school credit the later start with the whole of the increase in their children's sleep. A researcher suggests a smaller figure for the effect of the change, noting that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + sleep also rose by 0.2 hours at the other school, so the change may account for only 0.5 of the 0.7 hours gained.
 - sleep rose by 0.7 hours at the first school, a gain of more than forty minutes for each of the students every night. || Đó là con số của phụ huynh.
 - sleep before the change was nearly the same at the two schools, at 6.9 hours in one of them and 7.0 in the other. || Điều kiện để so sánh, chưa cho con số nhỏ hơn.
 - sleep after the change was only 0.4 hours longer at the first school than it was at the other school in the same year. || So mức cuối, bỏ qua chênh lệch ban đầu 0.1.
 E 0.7 − 0.2 = 0.5: trừ phần tăng vốn xảy ra dù không đổi giờ học.
+K Trường không đổi giờ cũng tăng 0.2: đó là phần tăng "dù sao cũng có". Tác dụng thật = 0.7 − 0.2.
 #COQ H
 T Fish Caught per Hour on a Lake
 R Year|Fish caught per hour|Hours fished (all boats)
 R 1990|20|1,000
 R 2005|12|2,500
 R 2020|5|6,000
-P Officials pointed out that the total catch on the lake was as large in 2020 as it had been in 2005 and concluded that the fish population was stable. A biologist drew the opposite conclusion from the table, observing that ______
+P Officials pointed out that the total catch on the lake was as large in 2020 as it had been in 2005 and concluded that the fish population was stable. Their report to the ministry gave the size of the catch and nothing else. A biologist drew the opposite conclusion from the table, observing that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + boats had to fish for more than twice as many hours in 2020 to take the same 30,000 fish.
 - boats caught 20,000 fish in 1990, which was fewer than they caught in either 2005 or 2020. || Dễ hiểu thành cá nhiều lên.
 - boats spent more hours on the lake in 2020 than they had in any other year in the table. || Chưa nối với lượng bắt được.
 - boats caught 30,000 fish in both 2005 and 2020, although fewer were caught in 1990. || Lập luận của quan chức.
 E 12×2,500 = 30,000 và 5×6,000 = 30,000. Cùng sản lượng nhưng công sức gấp 2.4 lần: cá thưa đi.
+K Nhân hai cột để ra tổng lượng bắt. Tổng bằng nhau mà số giờ gấp hơn hai lần thì cá thế nào?
 #COQ H
 T Average Test Scores of Students at Two Schools
 R Group|School A|School B
 R Students from low-income families|62|66
 R Other students|81|84
 R All students|77|71
-P Every year, a national magazine publishes a list of the country's best schools. This year it ranked School A above School B because its students' average score was higher. A principal replied that any given student might be better served at School B, since ______
+P Every year, a national magazine publishes a list of the country's best schools. This year it ranked School A above School B because its students' average score was higher. Families about to move are said to consult the list before they consult a map. A principal replied that any given student might be better served at School B, since ______
 Q Which choice most effectively uses data from the table to complete the text?
 + students from low-income families and other students alike scored higher there.
 - students from low-income families scored lower than other students at both of the schools. || Đúng ở cả hai trường, không ủng hộ B.
 - students at School A had an average score that was 6 points above the average at School B. || Đây là căn cứ của tạp chí.
 - students from low-income families scored 4 points higher there than such students did at School A. || Chỉ một nhóm; "any given student" cần cả hai nhóm.
 E 66 > 62 và 84 > 81. Trung bình chung của B thấp vì B có nhiều học sinh nhà nghèo hơn.
+K "Any given student" nghĩa là học sinh nhóm nào cũng vậy. Đáp án phải đúng cho CẢ hai nhóm.
 #INF E
 P Moths often fly in circles around a lamp. One explanation is that moths keep their backs turned toward the brightest thing they can see. For millions of years, that was the sky, so the habit kept them flying level. Near a lamp at night, the same habit makes them ______
 + tilt toward the light and circle it.
@@ -436,13 +447,15 @@ P Tests show that people who feel sure of a memory are not much more likely to b
 - the court had asked the witness to speak with greater confidence. || Tự tin muộn không phản ánh độ đúng.
 - the witness had been given more time to think about the event. || Thêm thời gian càng kém.
 E Tự tin chỉ có giá trị ngay sau sự việc, nên phải ghi lại từ lần hỏi đầu.
+K Tự tin chỉ có giá trị "immediately after an event". Vậy câu trả lời hữu ích khi nào? Khi được ghi lúc đó.
 #INF H
-P The oldest cave paintings in one region show horses with spots. For years these were taken as symbols, since the horses of the period were thought to have been brown or black. Then geneticists tested bones of horses from the same period and found that some carried the gene for a spotted coat. The paintings, once cited as evidence of their makers' imagination, may instead be evidence of ______
+P The oldest cave paintings in one region show horses with spots. For years these were taken as symbols, since the horses of the period were thought to have been brown or black. Some scholars connected the spots with trances, others with the night sky. Then geneticists tested bones of horses from the same period and found that some carried the gene for a spotted coat. The paintings, once cited as evidence of their makers' imagination, may instead be evidence of ______
 + how carefully they observed the animals around them.
 - how long they had been breeding horses with spots. || Không nói thuần hóa hay lai tạo.
 - how little they knew about horses from other regions. || Không được nhắc tới.
 - how much their beliefs differed from those of later painters. || Cách hiểu tượng trưng đã bị lung lay.
 E Ngựa đốm có thật: họ vẽ đúng thứ họ thấy.
+K "Once cited as evidence of imagination, may instead be evidence of": cần điều đối lại với tưởng tượng, là quan sát.
 #INF H
 P A company found that employees who used its gym took fewer sick days, and it planned to require everyone to exercise there. Before doing so, it ran a trial: half of the employees, chosen at random, were invited to use the gym, and half were not. After a year, those who accepted the invitation again took fewer sick days than everyone else. But the invited half as a whole took just as many as the half that was not invited. The gym, it appears, had mainly ______
 + attracted people who were already healthy.
@@ -450,6 +463,7 @@ P A company found that employees who used its gym took fewer sick days, and it p
 - harmed the health of those not invited to it. || Hai nửa nghỉ như nhau.
 - been used by people who were often ill. || Người dùng nghỉ ít hơn.
 E Tính chung cả nửa được mời thì không khác gì: phòng gym không làm khỏe lên, chỉ có người khỏe mới tới.
+K So hai phép đo: người tự tới phòng gym (tự chọn) và cả nửa được mời (ngẫu nhiên). Chỉ phép thứ hai cho biết phòng gym có tác dụng không.
 #TSP E
 P Hummingbirds beat their wings about fifty times a second. To do so, they need a great deal of energy, and they must visit hundreds of flowers a day. At night, when they cannot feed, they save energy in an unusual way: their hearts slow, and their bodies become almost as cool as the air around them.
 Q Which choice best states the main purpose of the text?
@@ -467,28 +481,31 @@ Q Which choice best describes the function of the bolded sentence in the text as
 - It criticizes a company for misleading people who bought pencils. || Không có lời chê công ty này.
 E Câu 1 nêu điều lạ (màu vàng); câu in đậm cho lý do.
 #TSP H
-P We praise the ancient library at Alexandria for what it held and mourn it for how it burned. Neither is well documented. No list of its books survives, and the fire of legend is really several fires, spread over centuries, none of which clearly destroyed it. What seems to have finished the library was duller: budgets fell, scholars left, and scrolls that were not recopied turned to dust. **It is easier to grieve for a fire than for a budget.**
+P We praise the ancient library at Alexandria for what it held and mourn it for how it burned. Neither is well documented. No list of its books survives, and the fire of legend is really several fires, spread over centuries, none of which clearly destroyed it. What seems to have finished the library was duller: budgets fell, scholars left, and scrolls that were not recopied turned to dust. No one at the time seems to have thought the loss worth recording. **It is easier to grieve for a fire than for a budget.**
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It suggests why an inaccurate story remains more popular than the likely truth.
 - It suggests that the library could have been saved if there had been no fires. || Lửa không phải nguyên nhân chính.
 - It concedes that the loss of the library was less serious than most people think. || Không giảm nhẹ mất mát.
-- It recommends that modern libraries spend more on protection from fire. || Không có lời khuyên.
+- It questions whether the library's decline was really caused by a lack of money. || Tác giả tin vào nguyên nhân ngân sách; câu này nói về cảm xúc của chúng ta.
 E Đám cháy thì bi tráng, ngân sách cạn thì tẻ nhạt: vì thế người ta thích kể chuyện cháy.
+K Câu in đậm nói "grieve" (cảm xúc), không nói "burned" (sự kiện). Nó giải thích phản ứng của người đời, không giải thích lịch sử.
 #TSP H
-P The following text is from a novel. Dr. Penhallow had a horror of being thought sentimental. When the old dog died, he remarked that it had eaten a great deal, and he went out to the garden with a spade. He was gone two hours. The hole, when his wife saw it, would have done for a horse.
+P The following text is from a novel. Dr. Penhallow had a horror of being thought sentimental. When the old dog died, he remarked that it had eaten a great deal and that the carpets would last longer now, and he went out to the garden with a spade. He was gone two hours. The hole, when his wife saw it, would have done for a horse.
 Q Which choice best states the main purpose of the text?
 + To let a character's actions reveal a feeling that his words deny
 - To show that a character is glad to be rid of a troublesome animal || Lời nói lạnh lùng là lớp vỏ.
-- To explain why a character has no skill at working in the garden || Cái hố to không phải vì vụng.
-- To describe a quarrel between a character and his wife about a dog || Không có cãi nhau.
+- To explain how a character came to dislike the animals kept in his house || Lời nói lạnh lùng chỉ là vỏ ngoài; cái hố nói điều ngược lại.
+- To show that a character's wife is mistaken about why he was gone so long || Bà chỉ nhìn thấy cái hố; không nói bà nghĩ gì sai.
 E Nói cộc lốc, nhưng đào hai tiếng, hố to như cho ngựa: ông rất đau lòng.
+K So lời nói với việc làm. Khi hai thứ trái nhau, văn chương muốn ta tin việc làm.
 #BOU H
-P The archive's catalog lists the photograph simply as "Harbor, ______ the back of the print, however, bears a date, a time, and the name of a ship. With these, it took a volunteer less than an hour to discover where it had been taken.
+P The archive's catalog, which was compiled in a hurry and has never been revised, lists the photograph simply as "Harbor, ______ the back of the print, however, bears a date, a time, and the name of a ship, and with these a volunteer needed less than an hour to discover where it had been taken.
 + undated";
 - undated," || "The back of the print... bears a date" là câu đầy đủ: chỉ có phẩy là comma splice.
 - undated" || Hai câu dính liền: run-on.
 - undated": and || Hai chấm không đi cùng and.
 E Hai mệnh đề độc lập, however chèn giữa mệnh đề sau: chấm phẩy, đặt ngoài ngoặc kép.
+K Che phần ngoặc kép và chữ however. Còn lại: "The catalog lists the photograph" và "the back of the print bears a date". Hai câu đủ: chấm phẩy.
 #FSS E
 P My aunt has baked two kinds of cookies for the school fair. The cookies on the top plate ______ made without sugar. Those on the bottom plate contain nuts, so please ask before you give one to a child.
 + were
@@ -511,12 +528,13 @@ P For centuries, sailors navigated by the stars, but today most ships ______ on 
 - had relied || Quá khứ hoàn thành, trái với today.
 E Today + ships: hiện tại đơn, số nhiều.
 #FSS H
-P The choreographer's notebooks show that by 1950 she ______ most of the movements that would later make her famous. Critics who saw them on the stage ten years later assumed that they were new.
+P Critics who saw the choreographer's work on the stage in 1960 praised its movements as new. Her notebooks, which were found in a trunk after her death, show that by 1950, when she was still teaching children in a church basement, she ______ most of them.
 + had already developed
 - has already developed || Hiện tại hoàn thành không đi với mốc by 1950.
 - already develops || Hiện tại đơn, sai thời gian.
 - will already have developed || Tương lai hoàn thành.
-E By + mốc quá khứ: quá khứ hoàn thành. "Would later" cũng cho thấy đang nhìn từ quá khứ.
+E By + mốc quá khứ (by 1950): việc đã xong trước mốc đó, dùng quá khứ hoàn thành.
+K Show ở hiện tại chỉ là lời người viết. Mốc quyết định là "by 1950", được nhắc lại bằng "was still teaching".
 #TRA E
 P The hotel was in an old part of the city, where few of the streets had signs. Nam studied the map for an hour before the trip. ______ he was able to find the hotel without asking anyone.
 + Therefore,
@@ -657,60 +675,72 @@ N Her parents taught her and her two sisters at home and focused on chess.
 N Her father believed that geniuses are made, not born.
 N She became a grandmaster at fifteen, breaking Bobby Fischer's record.
 N Her sister Susan also became a grandmaster.
+N Her sister Sofia became an international master.
+N In 2005, she became the first woman to play in a tournament for the world championship.
+N Her father, László, wrote books about chess and education.
 Q The student wants to use Polgár's story to support her father's belief. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Raised on chess at home, Polgár and her sister Susan both became grandmasters, as if to prove that geniuses are made.
 - Polgár became a grandmaster at the age of fifteen, breaking a record that had been set by the great Bobby Fischer. || Có thể do bẩm sinh; thiếu việc dạy dỗ.
 - Polgár, who was born in Budapest in 1976, had a father who believed that geniuses are made rather than born. || Nêu niềm tin, không có bằng chứng.
 - Polgár had two sisters who were taught at home by their parents, and the family spent much of its time on chess. || Có cách dạy, không có kết quả.
 E Nguyên nhân (dạy cờ ở nhà) + kết quả (hai chị em đều thành đại kiện tướng) = "made".
+K Niềm tin là "made, not born": cần cả việc DẠY và KẾT QUẢ. Tài năng sớm một mình có thể là do bẩm sinh.
 #SYN H
 N Many birds are said to migrate because of cold.
 N Experiments show that some birds can survive very low temperatures if they have enough food.
 N Junco sparrows were kept outdoors in a Canadian winter and fed well; they survived.
 N Insects and seeds become hard to find in winter.
 N Some birds stop migrating where people put out food.
+N Swallows leave some regions while the weather there is still warm.
 Q The student wants to argue that food rather than temperature drives migration. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Well-fed juncos survived a Canadian winter outdoors, and some birds stop migrating where people feed them.
 - Insects and seeds are hard to find in winter, which is also the season when temperatures are at their lowest. || Hai yếu tố lẫn vào nhau, không tách được.
 - Many birds are said to migrate because of the cold, and in winter the insects that they eat are hard to find. || Giữ cả cách giải thích cũ.
 - Junco sparrows were kept outdoors during a Canadian winter as part of an experiment on how birds survive. || Thiếu kết quả và thiếu yếu tố thức ăn.
 E Hai bằng chứng tách thức ăn khỏi nhiệt độ: lạnh mà đủ ăn thì sống; có ăn thì khỏi di cư.
+K "Rather than" đòi tách hai yếu tố. Tìm bằng chứng mà lạnh vẫn có nhưng thức ăn đủ.
 #SYN H
 N Architect Zaha Hadid was born in Baghdad in 1950.
 N For years her designs won competitions but were not built.
 N Critics called them impossible to construct.
 N Her first major building, a fire station in Germany, was completed in 1993.
 N In 2004 she became the first woman to win the Pritzker Prize.
+N Many of her early designs are known only from her paintings of them.
 Q The student wants to contrast the early reception of Hadid's designs with her later recognition. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Critics once called Hadid's designs impossible to build, yet in 2004 she became the first woman to win the Pritzker Prize.
 - Hadid's designs won competitions for years, and in 2004 she became the first woman to win the Pritzker Prize. || Hai thành công, không có tương phản.
 - Critics once called Hadid's designs impossible to build, and for years those that won competitions were not built. || Chỉ có giai đoạn đầu.
 - Hadid was born in 1950, and her first major building, a fire station in Germany, was completed when she was in her forties. || Tiểu sử, không nói cách đón nhận.
 E Trước: "không xây nổi". Sau: giải thưởng cao quý. Nối bằng yet.
+K "Early reception" là người ta đón nhận ra sao, không phải bà đã làm gì. Cần lời chê lúc đầu và vinh dự về sau.
 #SYN H
 N Some economists use the price of a hamburger to compare currencies.
 N If a hamburger costs $5 in one country and the equivalent of $3 in another, the second currency may be undervalued.
 N The hamburger is nearly the same everywhere.
 N Its price also depends on local wages and rents.
 N These are lower in poorer countries.
+N Taxes on food also differ from one country to another.
 Q The student wants to identify a weakness of the hamburger method. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + A hamburger may be cheap because local wages and rents are low, not because the currency is undervalued.
 - A hamburger is nearly the same everywhere, so its price can be used to compare the currencies of two countries. || Đây là điểm mạnh.
 - A hamburger that costs $5 in one country may cost only $3 in another, where the currency may be undervalued. || Mô tả phương pháp.
-- A hamburger costs more in some countries than in others, which makes it hard for economists to know its real price. || Không phải điểm yếu nêu trong ghi chú.
+- A hamburger's price depends partly on local wages and rents, which are lower in poorer countries than in richer ones. || Nêu dữ kiện nhưng chưa nói vì sao nó làm phương pháp sai.
 E Giá thấp còn có nguyên nhân khác (lương, tiền thuê), nên kết luận về tiền tệ có thể sai.
+K Điểm yếu = phương pháp kết luận sai khi nào? Cần nối: giá thấp do lương, KHÔNG phải do tiền tệ.
 #SYN H
 N In 1928 Alexander Fleming noticed that a mold had killed bacteria in a dish.
 N He published his finding in 1929 but could not purify the substance.
 N In 1939 Howard Florey, Ernst Chain, and Norman Heatley began to work on it at Oxford.
 N They treated their first patient in 1941.
 N Newspapers gave most of the credit to Fleming.
+N Fleming, Florey, and Chain shared a Nobel Prize in 1945.
 Q The student wants to argue that the public's view of who gave the world penicillin was incomplete. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Newspapers mainly credited Fleming, but it was a team at Oxford that turned his discovery into a treatment.
 - Newspapers mainly credited Fleming, who in 1928 had noticed that a mold had killed the bacteria in a dish. || Củng cố cách nhìn cũ.
 - Fleming published his finding in 1929, but he was not able to purify the substance that had killed bacteria. || Có hạn chế, chưa nói ai làm phần còn lại và cách nhìn của công chúng.
 - Florey, Chain, and Heatley began their work at Oxford in 1939, and by 1941 they had treated a patient. || Có đóng góp, thiếu cách nhìn chưa đầy đủ.
 E Cách nhìn của công chúng (Fleming) + phần bị thiếu (nhóm Oxford biến thành thuốc).
+K Hai ô: công chúng nghĩ gì, và phần nào bị thiếu. Đáp án chỉ kể việc của nhóm Oxford thiếu ô thứ nhất.
 #COT M
 P Whiteflies are tiny insects that feed on tomato leaves and can ruin a crop within weeks. Many gardeners try to control them without using poison. Gardener Ines Falk claims that marigolds planted beside tomatoes keep whiteflies away from the tomatoes by their smell.
 Q Which finding, if true, would most directly support the claim?

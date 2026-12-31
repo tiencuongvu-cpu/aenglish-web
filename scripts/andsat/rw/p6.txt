@@ -223,130 +223,146 @@ Q Which choice best describes the function of the last sentence in the text as a
 - It explains why bicycles are designed with only one chain. || Không bàn thiết kế xe.
 E Ví dụ xe đạp dẫn tới kết luận chung: quen thuộc không phải là hiểu.
 #TSP H
-P To say that a language is "dying" is to borrow a figure from biology, and the figure misleads. An animal species does not choose to vanish. A language disappears because parents decide, one family at a time and often under pressure, to speak another to their children. **To describe this as a natural event is to excuse whoever applied the pressure.**
+P To say that a language is "dying" is to borrow a figure from biology, and the figure misleads. It suggests age, weakness, a term of years run out, and no one to answer for it. The obituaries that newspapers print when a last speaker is buried are written in just this tone, regretful and resigned. An animal species does not choose to vanish. A language disappears because parents decide, one family at a time and often under pressure, to speak another to their children. **To describe this as a natural event is to excuse whoever applied the pressure.**
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It identifies a harmful consequence of using a certain metaphor.
 - It concedes that the metaphor is accurate in some respects. || Không có nhượng bộ; câu này nâng mức phê phán.
-- It explains how biologists came to speak of species as dying. || Không nói về nhà sinh học.
+- It grants that the pressure on parents was real but denies that it had much effect. || Câu in đậm coi áp lực là nguyên nhân thật, không xem nhẹ.
 - It blames parents for failing to pass a language to children. || Trách nhiệm được đặt lên người gây áp lực, không phải cha mẹ.
 E Câu 1: phép ẩn dụ gây hiểu lầm. Câu in đậm: tác hại cụ thể là tha lỗi cho kẻ ép buộc.
+K "To describe this as X is to excuse Y": tác giả đang nói hậu quả của một cách gọi, không nói về sự việc.
 #TSP H
-P The following text is from a novel. My cousin Edith had resolved to be a painter, and she set about it with great thoroughness. She bought an easel, a smock, and a skylight. She read the lives of the masters, underlining their sufferings. By the end of the second year she could have lectured upon the northern light for an hour without notes, and nothing remained but to begin.
+P The following text is from a novel. My cousin Edith had resolved to be a painter, and she set about it with great thoroughness. She bought an easel, a smock, and a skylight. She had the skylight moved when it was found to face the wrong way, and she gave up sugar, which was said to spoil the eye for color. She was told that no one could work without a stove, and she chose one with care. She read the lives of the masters, underlining their sufferings. By the end of the second year she could have lectured upon the northern light for an hour without notes, and nothing remained but to begin.
 Q Which choice best states the main purpose of the text?
 + To poke gentle fun at a character who prepares endlessly but never starts
 - To praise a character for the patience with which she masters a craft || "Nothing remained but to begin" cho thấy cô chưa vẽ gì.
 - To show how a character's enthusiasm for painting gradually disappears || Cô vẫn hăng hái, chỉ là chưa bắt tay vào làm.
 - To suggest that a character's sufferings have made her a better painter || Cô chỉ gạch chân nỗi khổ của người khác.
 E Mua cả giếng trời, thuộc cả tiểu sử, hai năm rồi mới "chỉ còn việc bắt đầu": giọng mỉa nhẹ.
+K Văn mỉa: gom các việc nhân vật ĐÃ làm, rồi tìm việc quan trọng nhất còn thiếu. Cụm cuối "nothing remained but to begin" là chìa khóa.
 #TSP H
-P Philosophers sometimes ask whether a ship whose planks are replaced one by one is still the same ship. The question can seem a game. But museums that own old airplanes must answer it. If a worn propeller is exchanged for a new one, the airplane can fly, and visitors may see it as its pilots did; if it is not, every bolt is original, and the airplane is a sculpture. Curators settle the matter case by case, and rarely to everyone's satisfaction.
+P Philosophers sometimes ask whether a ship whose planks are replaced one by one is still the same ship. The question can seem a game. But museums that own old airplanes must answer it. If a worn propeller is exchanged for a new one, the airplane can fly, and visitors may see it as its pilots did; if it is not, every bolt is original, and the airplane is a sculpture. Some display the worn part in a case beside the repaired machine, which satisfies neither the visitors, who overlook the case, nor the historians, who ask which of the two is the artifact. Curators settle the matter case by case, and rarely to everyone's satisfaction.
 Q Which choice best describes the overall structure of the text?
 + It raises an abstract puzzle, shows its practical importance, and notes that it resists a single solution.
 - It raises an abstract puzzle, shows that it rests on a confusion, and explains why it should be abandoned. || Tác giả coi câu đố là quan trọng.
 - It describes a dispute among curators, traces it to its source, and argues in favor of one of the sides. || Không đứng về bên nào.
 - It describes a dispute among philosophers, compares their answers, and applies the best one to airplanes. || Không có câu trả lời nào của các triết gia.
 E Con tàu (trừu tượng), bảo tàng máy bay (thực tế), xử từng trường hợp mà ít khi ai cũng vừa lòng.
+K Chia đoạn ở chữ But: trước là câu đố, sau là đời thật. Rồi đọc câu cuối xem có lời giải không: "rarely to everyone's satisfaction" nghĩa là không.
 #TSP H
-P Accounts of the 1840s gold rush dwell on the miners. Historian Lea Whitcomb has turned instead to the laundry bills. In camps where a shirt cost more to wash than to buy, some women earned in a month what a miner earned in a year, and they earned it steadily. The miners' finds made headlines. The washtubs, Whitcomb suggests, made fortunes, or at any rate made the towns that were still standing when the gold was gone.
+P Accounts of the 1840s gold rush dwell on the miners. Historian Lea Whitcomb has turned instead to the laundry bills. Her sources are not diaries, which few of the washerwomen kept, but receipts, store ledgers, and the complaints of customers. (Shirts, it appears, were lost then as they are now.) In camps where a shirt cost more to wash than to buy, some women earned in a month what a miner earned in a year, and they earned it steadily. The miners' finds made headlines. The washtubs, Whitcomb suggests, made fortunes, or at any rate made the towns that were still standing when the gold was gone.
 Q Which choice best states the main purpose of the text?
 + To present a historian's case that an overlooked group had great economic importance
-- To present a historian's evidence that most miners were dishonest about what they found || Không nói thợ mỏ gian dối.
+- To present a historian's doubts about whether the miners' most famous finds were real || Bà không nghi các mỏ vàng, chỉ nói chúng được chú ý nhiều hơn.
 - To explain why the price of clothing rose so sharply in the camps of the gold rush || Giá áo chỉ là chi tiết nền.
 - To describe the hardships of women who had no choice but to work in the mining camps || Đoạn nhấn mạnh họ kiếm được nhiều.
 E "Turned instead to the laundry bills": từ thợ mỏ sang những phụ nữ giặt đồ, người đã dựng nên các thị trấn.
+K Hỏi: sử gia chuyển sự chú ý từ ai sang ai, và để chứng minh điều gì? Chi tiết giá giặt áo chỉ là bằng chứng cho điều đó.
 #TSP H
-P The physicist Ernest Rutherford fired tiny particles at a sheet of gold foil, expecting them to pass through. Nearly all did. **A very few came straight back.** It was, he later said, as if you had fired a large shell at a piece of tissue paper and it had returned and hit you. From this handful of particles he concluded that nearly all of an atom's mass must be packed into a minute center.
+P The physicist Ernest Rutherford fired tiny particles at a sheet of gold foil, expecting them to pass through. The atom was then pictured as a soft, evenly spread cloud of charge, with nothing in it solid enough to turn a fast particle around. Nearly all of the particles went through, as expected. **A very few came straight back.** It was, he later said, as if you had fired a large shell at a piece of tissue paper and it had returned and hit you. From this handful of particles he concluded that nearly all of an atom's mass must be packed into a minute center.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It reports the unexpected result on which the final conclusion depends.
 - It gives an example of the errors that made the experiment hard to repeat. || Kết quả này là khám phá, không phải lỗi.
 - It confirms the prediction that is described in the previous sentences. || Ông đoán chúng sẽ đi xuyên qua.
-- It explains why gold was a better choice for the foil than other metals. || Không so sánh kim loại.
+- It describes a minor exception that the final conclusion leaves unexplained. || Kết luận được rút ra chính từ vài hạt này ("from this handful").
 E Dự đoán là đi xuyên hết; vài hạt bật ngược lại; "from this handful" dẫn tới kết luận.
+K Tìm xem câu sau quay lại câu in đậm bằng chữ nào. "From this handful of particles he concluded": câu in đậm là nền của kết luận.
 #TSP H
-P Readers often complain that the ending of the novel is abrupt. The heroine boards a train, a door closes, and the page is blank. I would only ask them to look again at the first chapter, in which a door closes, a train leaves, and a child on the platform is told that she will understand when she is older. The book does not break off. **It comes round.**
+P Readers often complain that the ending of the novel is abrupt. The heroine boards a train, a door closes, and the page is blank. One reviewer supposed that the printer had lost a chapter; another, that the author had lost patience. A third advised his readers to borrow the book and not to buy it. I would only ask them to look again at the first chapter, in which a door closes, a train leaves, and a child on the platform is told that she will understand when she is older. The book does not break off. **It comes round.**
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It sums up the author's reply to a common criticism of the novel.
 - It restates the complaint that readers have made about the novel. || Lời than là "abrupt"; câu này nói ngược lại.
 - It describes the journey that the heroine makes in the last chapter. || Hiểu theo nghĩa đen; chủ ngữ là the book.
 - It suggests that the novel's first chapter was written after its last. || Không nói thứ tự viết.
 E Độc giả chê cụt; tác giả đáp: kết thúc lặp lại cảnh mở đầu, tức là khép vòng.
+K "It" ở đây là cuốn sách. "Come round" đối lại với "break off" ngay câu trước: đọc hai câu ngắn này như một cặp.
 #TSP H
-P A sentence in an old travel guide advises visitors to the island "not to be put off by the silence of the inhabitants." Later editions change "silence" to "reserve," and the most recent praises the islanders' "calm." One might conclude that the islanders had changed. It is likelier that the visitors had. The guide is a poor record of the place that it describes and an excellent one of the people who bought it.
+P A sentence in an old travel guide advises visitors to the island "not to be put off by the silence of the inhabitants." Later editions change "silence" to "reserve," and the most recent praises the islanders' "calm." Nothing else in the chapter has been altered, not even the sentence that gives the wrong hour for the ferry. The beaches are as long as they ever were, and the hotel is still described as new. One might conclude that the islanders had changed. It is likelier that the visitors had. The guide is a poor record of the place that it describes and an excellent one of the people who bought it.
 Q Which choice best states the main purpose of the text?
 + To argue that a guide's changing wording reveals more about its readers than its subject
 - To argue that a guide's descriptions became more accurate with each edition that appeared || Tác giả gọi nó là "a poor record of the place".
 - To trace the process by which the inhabitants of an island grew more friendly to visitors || Tác giả bác khả năng này: "It is likelier that the visitors had".
-- To criticize the publishers of a guide for insulting the inhabitants of a remote island || Không trách nhà xuất bản.
+- To criticize the publishers of a guide for repeating the same errors in every edition || Giờ phà sai chỉ là chi tiết cho thấy người ta chỉ sửa đúng chữ này.
 E Cùng một nết ít nói, gọi là "silence", "reserve", rồi "calm": cái nhìn của người mua sách thay đổi.
+K "One might conclude... It is likelier": ý của tác giả nằm sau chữ likelier. Loại đáp án lấy ý mà tác giả vừa bác.
 #TSP H
-P The octopus has no bones to pull against, yet it can reach out and grasp with great precision. Observing how it brings food to its mouth, researchers found that it stiffens its arm at three points, forming something very like a shoulder, an elbow, and a wrist. When the meal is over, the joints dissolve. Vertebrates and octopuses parted ways more than five hundred million years ago. **That both arrived at the elbow suggests that it is a good idea.**
+P The octopus has no bones to pull against, yet it can reach out and grasp with great precision. Observing how it brings food to its mouth, researchers found that it stiffens its arm at three points, forming something very like a shoulder, an elbow, and a wrist. The joints are not fixed in place; they form where the length of the arm and the position of the food require them. When the meal is over, the joints dissolve. Vertebrates and octopuses parted ways more than five hundred million years ago. **That both arrived at the elbow suggests that it is a good idea.**
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It draws an inference about the usefulness of a structure that evolved separately in two groups.
 - It proposes that octopuses and vertebrates inherited the structure from an ancestor they share. || Hai nhánh tách nhau từ lâu và "arrived at" độc lập.
 - It expresses doubt that the structures seen in the octopus should really be compared to joints. || Tác giả chấp nhận phép so sánh.
-- It suggests that the octopus learned to form the structures by watching vertebrates catch food. || Hiểu quá sát nghĩa "idea".
+- It corrects the impression that the two groups are as distantly related as scientists have claimed. || Tác giả dựa vào chính khoảng cách đó để lập luận.
 E Hai nhóm xa nhau cùng đi tới khuỷu tay, chứng tỏ kiểu này hiệu quả.
+K Hai nhóm rất xa nhau mà cùng có một cấu trúc: tác giả muốn nói cấu trúc đó HỮU ÍCH, không phải nói họ có họ hàng.
 #TSP H
-P The following text is from a novel. Nothing was said at dinner about the letter. Nothing was said about it with such care, and over so many courses, that by the time the fruit was brought in even the youngest child understood that something dreadful had come by the morning post.
+P The following text is from a novel. Nothing was said at dinner about the letter. The weather was discussed, and the price of coal, and Uncle Henry, who had never been known to look at a flower, asked a great many questions about roses. My aunt laughed twice, at nothing that anyone could afterward remember, and helped herself to salt. Nothing was said about the letter with such care, and over so many courses, that by the time the fruit was brought in even the youngest child understood that something dreadful had come by the morning post.
 Q Which choice best states the main purpose of the text?
 + To show how a family's effort to hide something makes it more obvious
 - To show how a child's curiosity leads a family to reveal a secret || Đứa trẻ không hỏi gì; người lớn tự làm lộ.
-- To describe a long meal at which a family discusses upsetting news || Không ai nhắc tới bức thư.
+- To show how a family's conversation takes their minds off a letter || Họ nói chuyện khác để che giấu, và ai cũng vẫn nghĩ tới bức thư.
 - To suggest that a family has forgotten a letter that seemed urgent || Họ im lặng "with such care", nên không hề quên.
 E "Không nói gì một cách cẩn thận tới mức" ai cũng biết có chuyện: càng giấu càng lộ.
+K Cấu trúc "with such care... that": nguyên nhân là sự cẩn thận, kết quả là ai cũng biết. Mục đích đoạn nằm ở quan hệ đó.
 #TSP H
-P Supporters of standard time zones promised that they would end confusion, and for the railways they did. For farmers they ended nothing. Cows did not consult the clock, and the sun went on rising when it pleased. What the zones chiefly did, in the countryside, was to create a new kind of person: one who was late.
+P Supporters of standard time zones promised that they would end confusion, and for the railways they did. For farmers they ended nothing. Cows did not consult the clock, and the sun went on rising when it pleased. The milk, which had once left the farm when there was milk, now had to leave at six. So did the letters, and so did anyone who wished to sell a pig in town. What the zones chiefly did, in the countryside, was to create a new kind of person: one who was late.
 Q Which choice best describes the overall structure of the text?
 + It acknowledges a reform's success in one setting, then describes its very different effect in another.
-- It acknowledges the arguments against a reform, then explains why its supporters were finally persuaded. || Không ai được thuyết phục.
+- It acknowledges that a reform was unpopular at first, then lists the benefits that farmers eventually came to see in it. || Không có lợi ích nào cho nông dân.
 - It describes the confusion that existed before a reform, then lists the steps by which it was removed. || Không có các bước.
 - It describes how farmers opposed a reform, then shows how the railways forced them to accept it. || Không có chống đối hay ép buộc.
 E Đường sắt: hết lộn xộn. Nông thôn: chẳng ích gì, chỉ sinh ra khái niệm "trễ giờ".
+K Hai nơi, hai kết quả: đường sắt và nông thôn. Câu cuối đùa, nhưng vẫn là "tác động" của cải cách.
 #TSP H
-P In a famous experiment, viewers told to count the passes in a basketball video failed to notice a person in a gorilla suit walk through the scene. The result is usually offered as proof that we see less than we think. It might as easily be offered as proof of something more flattering. The viewers had been given a job, and they did it. **A mind that noticed every gorilla would never finish counting anything.**
+P In a famous experiment, viewers told to count the passes in a basketball video failed to notice a person in a gorilla suit walk through the scene. The result is usually offered as proof that we see less than we think, and the video is played to audiences who laugh at themselves with a certain unease. Some of them ask to see it again, and they are always a little annoyed to find that the animal is perfectly visible. It might as easily be offered as proof of something more flattering. The viewers had been given a job, and they did it. **A mind that noticed every gorilla would never finish counting anything.**
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It supports a favorable view of an ability that is often treated as a flaw.
 - It supports the usual view that people overestimate how much they can see. || Tác giả đưa ra cách đọc khác, "more flattering".
 - It questions whether the viewers followed the instructions they were given. || "They did it": họ làm đúng.
 - It suggests a change that would make the original experiment more accurate. || Không đề nghị sửa thí nghiệm.
 E Bỏ sót con khỉ đột thường bị coi là khuyết điểm; tác giả coi đó là khả năng tập trung.
+K "Usually offered as... might as easily be offered as": tác giả giữ kết quả, đổi cách đọc. Câu in đậm phải ủng hộ cách đọc MỚI.
 #TSP H
-P Composer Ruth Crawford wrote her most daring music before she was thirty-five and then, for years, almost none. Scholars long blamed the demands of a growing family. That is part of the truth. But she spent those same years transcribing American folk songs, listening to a single recording dozens of times to catch a singer's slide between notes. **She had not stopped listening for new sounds. She had found them somewhere else.**
+P Composer Ruth Crawford wrote her most daring music before she was thirty-five and then, for years, almost none. Scholars long blamed the demands of a growing family. That is part of the truth. Four children leave a person little time in which to be daring. But she spent those same years transcribing American folk songs, listening to a single recording dozens of times to catch a singer's slide between notes and arguing for a notation exact enough to show it. **She had not stopped listening for new sounds. She had found them somewhere else.**
 Q Which choice best describes the function of the bolded sentences in the text as a whole?
 + They reinterpret a period that has often been seen as an interruption.
 - They reject the claim that family life took up any of the composer's time. || Tác giả công nhận "That is part of the truth".
-- They compare the quality of the composer's early music with that of folk songs. || Không so sánh chất lượng.
+- They concede that the composer's work on folk songs kept her from music of greater value. || Tác giả coi đó là một cách khác để tìm âm thanh mới.
 - They explain how the composer learned to write down what she heard on recordings. || Không nói bà học kỹ thuật này thế nào.
 E Tưởng là quãng ngừng sáng tác, thật ra bà vẫn đi tìm âm thanh mới, ở dân ca.
+K "That is part of the truth. But...": tác giả thêm vào, không phủ nhận. Hai câu cuối trả lời: thật ra những năm đó là gì?
 #TSP H
-P Before 1883, a traveler crossing the United States by train might reset her watch at dozens of stations, each keeping time by its own noon. When the railroads agreed on four zones, newspapers printed angry letters: one asked whether the sun would now need the companies' permission to rise. The letters are often quoted for their comedy. They might also be read as the last protests of people who had, until that day, owned their own noon.
+P Before 1883, a traveler crossing the United States by train might reset her watch at dozens of stations, each keeping time by its own noon. The system, if it was one, was confusing, and few people thought of it as a system at all. When the railroads agreed on four zones, newspapers printed angry letters: one asked whether the sun would now need the companies' permission to rise; another, from a clergyman, declined to be told by a railroad when to pray. The letters are often quoted for their comedy. They might also be read as the last protests of people who had, until that day, owned their own noon.
 Q Which choice best describes the function of the last sentence in the text as a whole?
 + It proposes taking seriously something that is usually treated as a joke.
 - It explains why the railroads decided to divide the country into zones. || Không nêu lý do của đường sắt.
 - It admits that the letters printed in newspapers were not really sincere. || Ngược lại, tác giả coi đó là phản đối thật.
-- It gives an example of the comic letters mentioned in the third sentence. || Ví dụ đã có ở câu 2.
+- It defends the railroads by showing how little their critics understood about time. || "Owned their own noon" bày tỏ sự thông cảm với người phản đối.
 E "Often quoted for their comedy. They might also be read as...": đổi từ trò cười sang mất mát thật.
+K "Often quoted for... They might also be read as...": hai cách đọc cùng một thứ. Câu cuối là cách đọc của tác giả.
 #TSP H
-P Can a machine be bored? The question sounds idle until one tries to build a robot that explores. A robot rewarded only for finding new things will stand forever before a television set showing static, since every frame is new. Engineers have had to teach their machines to lose interest in what they cannot learn to predict. Boredom, it appears, is not the absence of curiosity but one of its tools.
+P Can a machine be bored? The question sounds idle until one tries to build a robot that explores. A robot rewarded only for finding new things will stand forever before a television set showing static, since every frame is new. It is not malfunctioning; it is doing exactly what it was told to do. Engineers have had to teach their machines to lose interest in what they cannot learn to predict. Boredom, it appears, is not the absence of curiosity but one of its tools.
 Q Which choice best describes the overall structure of the text?
 + It poses a question, shows why it matters in practice, and draws a general conclusion from the case.
 - It poses a question, reviews several conflicting answers to it, and concludes that it has no solution. || Không có nhiều câu trả lời trái nhau.
-- It describes a machine, explains how it was built, and concludes by listing the tasks it can perform. || Không tả một cỗ máy cụ thể.
+- It poses a question, shows that engineers long gave a mistaken answer to it, and reports the answer that they now accept. || Không nói các kỹ sư từng trả lời sai câu hỏi này.
 - It describes a failure, blames it on careless engineers, and concludes with advice on avoiding it. || Không trách kỹ sư.
 E Hỏi, rồi trường hợp robot xem nhiễu sóng, rồi kết luận về bản chất của sự chán.
+K "Sounds idle until": câu hỏi hóa ra quan trọng khi làm thật. "It appears" ở câu cuối báo một kết luận chung.
 #TSP H
-P The following text is from an essay. My neighbor is ninety and has planted a walnut tree. A walnut, he tells anyone who asks, takes fifteen years to bear. He tells them this first, before they can do the arithmetic themselves. Then he goes back to digging, as cheerful as a man who has just won an argument.
+P The following text is from an essay. My neighbor is ninety and has planted a walnut tree. A walnut, he tells anyone who asks, takes fifteen years to bear. He tells them this first, before they can do the arithmetic themselves. If they mention a grafted kind that bears in five, he thanks them. Then he goes back to digging, as cheerful as a man who has just won an argument.
 Q Which choice best states the main purpose of the text?
 + To portray a man who takes pleasure in work whose results he may never see
 - To portray a man who does not realize how long a walnut tree takes to bear || Chính ông nói mười lăm năm.
 - To advise older gardeners to choose trees that will bear within a few years || Không có lời khuyên.
 - To complain of a neighbor who argues with everyone who stops at his garden || "Won an argument" là so sánh về vẻ mặt vui.
 E 90 tuổi trồng cây 15 năm mới có quả, biết rõ và vẫn vui.
+K Đừng kết luận ông không biết: "He tells them this first" cho thấy ông biết rõ. Tìm đáp án giữ được cả tuổi, cái cây và niềm vui.
 #TSP H
-P Reports of "ghost" heartbeats puzzled engineers who tested a new wristwatch monitor: it found a steady pulse in a rolled towel. The device worked by shining green light at the skin and measuring what came back. Nothing in the towel was beating. But the software had been trained only on wrists, and so it had never been taught that the answer to the question "How fast?" might be "Not at all."
+P Reports of "ghost" heartbeats puzzled engineers who tested a new wristwatch monitor: it found a steady pulse in a rolled towel. The device worked by shining green light at the skin and measuring what came back. Blood absorbs green light, so each beat dims the reflection slightly, and the software's task was to pick that rhythm out of a noisy signal. Nothing in the towel was beating. But the software had been trained only on wrists, and so it had never been taught that the answer to the question "How fast?" might be "Not at all."
 Q Which choice best states the main purpose of the text?
 + To explain a device's strange error by describing what it was never prepared for
 - To explain how a device that measures the pulse was adapted for use in hospitals || Không nhắc bệnh viện.
 - To argue that green light is less suitable than other colors for measuring a pulse || Lỗi do phần mềm, không do màu đèn.
-- To show that engineers were careless in choosing the materials for a wristwatch || Không bàn vật liệu.
+- To warn that a device which finds a pulse in a towel will fail on a wrist as well || Trên cổ tay thì phần mềm đã được huấn luyện; bài không nói nó sai ở đó.
 E Hiện tượng lạ (khăn có mạch), rồi nguyên nhân: phần mềm chỉ học trên cổ tay, chưa học trường hợp "không có mạch".
+K Đoạn mở bằng điều lạ thì mục đích thường là giải thích nó. Câu nào nêu nguyên nhân? Câu có But: chỉ học trên cổ tay.

@@ -1,5 +1,5 @@
 #TRA X
-P The philosopher held that no one does wrong willingly: whoever does wrong is mistaken about what is good. If he was right, punishment is a strange response to crime. ______ we do not punish a child for adding badly; we show her the error.
+P The philosopher held that no one does wrong willingly: whoever does wrong is mistaken about what is good, as a person who takes the wrong road is mistaken about the way. If he was right, punishment is a strange response to crime. ______ we do not punish a child for adding badly; we show her the error and ask her to try again. The objection that a thief knows perfectly well that stealing is wrong would not have troubled him. The thief, he would have said, knows only that it is called so.
 + After all,
 - Even so, || Ví dụ đứa trẻ ủng hộ ý "strange response", không nhượng bộ.
 - As a result, || Việc không phạt đứa trẻ không phải hệ quả của lý thuyết này.
@@ -7,15 +7,15 @@ P The philosopher held that no one does wrong willingly: whoever does wrong is m
 E Câu sau đưa điều ai cũng công nhận để làm lý do cho câu trước: After all.
 K Phân biệt hướng lập luận: "A. As a result, B" (A sinh ra B) với "A. After all, B" (B là lý do để tin A). Ở đây việc với đứa trẻ là thứ đã biết, dùng để chống đỡ kết luận.
 #TRA X
-P Reviewers who found the biography dull blamed its subject, a man who rose at six, answered his mail, and died in the house where he was born. The same author's life of a pirate, ______ is no livelier.
+P Reviewers who found the biography dull were quick to excuse its author. They blamed his subject, a man who rose at six, answered his mail, and died in the house where he was born. The same author's life of a pirate who changed sides three times and was twice reported dead, ______ is no livelier. Its hero is captured in one chapter and released in the next, and in both he appears chiefly to be waiting for the author to look up a date.
 + however,
 - in short, || Câu sau không tóm tắt lời của giới phê bình.
 - accordingly, || Câu sau không thuận theo lời đổ lỗi cho nhân vật mà làm lời đó khó đứng vững.
-- for instance, || Không phải ví dụ cho việc nhân vật có lỗi.
+- for instance, || Không phải ví dụ cho việc nhân vật có lỗi: cuộc đời cướp biển rất ly kỳ mà sách vẫn chán.
 E Giới phê bình đổ lỗi cho nhân vật; nhân vật cướp biển mà sách vẫn chán thì lỗi là của tác giả: câu sau phản bác.
 K Đừng chỉ so hai cuốn sách (đều chán: giống nhau). Hãy so câu sau với LUẬN ĐIỂM ở câu trước: "chán là do nhân vật". Câu sau bác luận điểm đó.
 #TRA X
-P The treaty was signed in a railway car, and the car was later put in a museum. When the losing side won the next war, it had the car brought back to the same spot and dictated its own terms inside. ______ furniture can be made to say things that no diplomat would.
+P The treaty was signed in a railway car, and the car was later put in a museum. When the losing side won the next war, it had the car brought back to the same spot and dictated its own terms inside. ______ furniture can be made to say things that no diplomat would. The car was afterward destroyed, and another of the same kind now stands in its place. Visitors are told this, and they lower their voices in it all the same.
 + Sometimes, it seems,
 - Until then, || Không nói về mốc thời gian.
 - By comparison, || Không so sánh hai bên.
@@ -23,7 +23,7 @@ P The treaty was signed in a railway car, and the car was later put in a museum.
 E Câu cuối là nhận xét khái quát rút từ câu chuyện, nói dè dặt: Sometimes, it seems.
 K Khi câu sau chuyển từ chuyện cụ thể (quá khứ) sang phát biểu chung (hiện tại, "can be made"), hãy tìm từ báo khái quát hóa, không phải nhân quả hay đối lập.
 #TRA X
-P Nothing in the contract obliged the company to clean the river. Nothing in it, ______ prevented the company from doing so, and by the third summer the townspeople had begun to ask why it had not.
+P Nothing in the contract, which runs to ninety pages and mentions the river eleven times, obliged the company to clean the water that its factory had fouled. Nothing in it, ______ prevented the company from doing so, and by the third summer the townspeople had begun to ask why it had not. The company's lawyers replied to the letters promptly and in a friendly tone, enclosing on each occasion a copy of the contract, with the word "river" underlined wherever it occurred.
 + for that matter,
 - as a result, || Không cấm không phải hệ quả của không bắt buộc.
 - in contrast, || Hai câu cùng cấu trúc "Nothing in...", cùng nói hợp đồng im lặng: không phải đối lập giữa hai nội dung hợp đồng.
@@ -31,7 +31,7 @@ P Nothing in the contract obliged the company to clean the river. Nothing in it,
 E For that matter = mà nói cho cùng thì cũng: thêm một ý song song có sức nặng ngang bằng.
 K Hai câu lặp "Nothing in the contract / Nothing in it": tác giả đặt hai sự thiếu vắng cạnh nhau. Quan hệ là thêm ý, dù hai động từ obliged và prevented nghe trái nghĩa.
 #TRA X
-P A chess computer examines millions of positions and chooses the best. A grandmaster examines perhaps a dozen. That the grandmaster ever wins is remarkable. ______ it suggests that much of her skill lies in knowing what not to examine.
+P A chess computer examines millions of positions before each move and chooses the best that it has found. A grandmaster, playing against the same clock, examines perhaps a dozen. That the grandmaster ever wins, or even draws, is remarkable. ______ it suggests that much of her skill lies in knowing what not to examine.
 + More to the point,
 - Nonetheless, || Câu sau khai thác tiếp điều đáng ngạc nhiên, không trái nó.
 - In the meantime, || Không có thời gian song song.
@@ -39,7 +39,7 @@ P A chess computer examines millions of positions and chooses the best. A grandm
 E "Đáng ngạc nhiên" rồi tới ý còn quan trọng hơn: More to the point.
 K Hai câu cùng nói về "việc bà ấy từng thắng": (1) lạ, (2) có ý nghĩa gì. Câu 2 đi vào trọng tâm hơn câu 1, nên cần từ báo tăng mức quan trọng.
 #TRA X
-P It would be convenient to believe that the two sisters quarreled over their father's will. The letters show no such thing. They show, ______ a disagreement about a dog. The dog, a brown spaniel, is mentioned in eleven of the letters; the will is mentioned in none.
+P It would be convenient for the novelist who has based a book on them to believe that the two sisters stopped speaking because of their father's will. The letters show no such thing. They show, ______ a disagreement about a dog: the animal, a brown spaniel, is mentioned in eleven of the letters, and the will is mentioned in none.
 + rather,
 - moreover, || "No such thing" đã phủ định; cần từ thay thế, không phải thêm ý.
 - accordingly, || Không phải hệ quả.
@@ -47,7 +47,7 @@ P It would be convenient to believe that the two sisters quarreled over their fa
 E Không phải di chúc mà là con chó: phủ định A, nêu B. Rather.
 K Mẫu cố định: "not A. Rather, B" hay "no such thing... rather". Khi câu trước là phủ định và câu sau cho điều đúng, đừng chọn từ thêm ý.
 #TRA X
-P Many patients in the trial improved. So did many who had received a tablet of sugar. The drug, ______ may yet prove to be useful; the trial simply gives us no reason to think so.
+P Many of the patients in the trial improved, and the company that makes the drug has quoted several of them in its advertisements. So did just as many of those who had received a tablet of sugar. The drug, ______ may yet prove to be useful; the trial simply gives us no reason to think so.
 + to be sure,
 - as a result, || Kết quả thử nghiệm không làm thuốc hữu ích.
 - in short, || Không tóm tắt; câu trước gợi ý thuốc không hơn đường.
@@ -55,7 +55,7 @@ P Many patients in the trial improved. So did many who had received a tablet of 
 E Tác giả nhượng bộ (có thể vẫn hữu ích) trước khi khẳng định điểm chính sau chấm phẩy. To be sure = đành rằng.
 K Đọc hết câu, qua cả dấu chấm phẩy. Nửa đầu nhượng, nửa sau chốt. To be sure luôn báo "tôi công nhận điều này, nhưng...".
 #TRA X
-P The first edition of the atlas contains an island that does not exist. The error was reported within a year. ______ the island appears in every edition for the next half century, slowly growing smaller.
+P The first edition of the atlas contains an island that does not exist, placed there by an engraver who had misread a stain on a sailor's chart. The error was reported within a year, by two captains who had sailed straight through it. ______ the island appears in every edition for the next half century, slowly growing smaller.
 + Yet
 - Thus || Báo lỗi thì đáng ra phải xóa, nên không thuận chiều.
 - Specifically, || Không phải chi tiết của việc báo lỗi.
@@ -71,7 +71,7 @@ P Ecologists could not say whether the beetle had always lived in the valley or 
 E Mẫu vật năm 1802 có trước đường sắt: suy ra nó đã ở đó. Then = vậy thì.
 K Then ở giữa câu, giữa hai phẩy, không mang nghĩa "sau đó" mà là "vậy thì" (kết luận). Kiểm tra: câu trước có phải bằng chứng cho câu sau không? Có.
 #TRA X
-P Teachers sometimes complain that students remember the joke and forget the lesson. The better the joke, the greater the danger. ______ a lesson with no joke in it may not be attended to at all.
+P Teachers sometimes complain that students remember the joke and forget the lesson that it was meant to carry. The complaint is fair: the better the joke, the greater the danger, and some jokes are very good. ______ a lesson with no joke in it may not be attended to at all, and what was never heard cannot even be forgotten.
 + Then again,
 - For this reason, || Câu sau bênh vực câu đùa, không suy ra từ lời than.
 - In other words, || Câu sau nói mặt ngược lại, không diễn đạt lại.
@@ -79,7 +79,7 @@ P Teachers sometimes complain that students remember the joke and forget the les
 E Nêu cái hại của câu đùa rồi cân nhắc lại: không có nó còn tệ hơn. Then again = nhưng nghĩ lại thì.
 K Hai câu đầu chống câu đùa, câu cuối ủng hộ nó. Người viết không bác hẳn mà cân hai mặt, nên cần từ báo "nghĩ lại".
 #TRA X
-P The general is remembered for a retreat. His army, outnumbered and nearly out of food, crossed two mountain ranges in winter and lost almost no one. Victories have been won with less skill. ______ no statue shows him marching away.
+P The general is remembered, by the few who remember him, for a retreat. His army, outnumbered three to one and nearly out of food, crossed two mountain ranges in winter and lost almost no one. Victories have been won with far less skill. ______ no statue shows him marching away, though several show the men who were chasing him.
 + Predictably,
 - Therefore, || Không có tượng không phải hệ quả của việc ông tài giỏi.
 - Similarly, || Không so hai điều giống nhau.
@@ -87,7 +87,7 @@ P The general is remembered for a retreat. His army, outnumbered and nearly out 
 E Người đời chuộng chiến thắng nên không dựng tượng cho cuộc rút lui: điều dễ đoán, nói với chút mỉa.
 K Loại ba quan hệ lôgic thường (kết quả, giống, chi tiết). Còn lại là trạng từ thái độ: tác giả nghĩ gì về việc không có tượng? Buồn cười nhưng dễ đoán.
 #TRA X
-P An allergy is a kind of mistake: the body attacks something harmless as if it were a threat. The attack itself is no mistake. It is swift, coordinated, and, against a real parasite, often effective. ______ the fault lies not in the weapon but in the aim.
+P An allergy is a kind of mistake: the body attacks something harmless, such as pollen or the protein in a peanut, as if it were a threat. The attack itself is no mistake. It is swift, coordinated, and, against a real parasite, often effective. ______ the fault lies not in the weapon but in the aim.
 + In other words,
 - By contrast, || Câu sau không đối lập, mà gói cả hai ý trước.
 - In addition, || Không có thông tin mới.

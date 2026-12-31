@@ -16,3 +16,9 @@ console.log('\nbad',bad,'untypeable',un);
 const ok=R.every((r,i)=>r.math.length===src[i+1]&&r.math.every((id,j)=>ids[j]===id))&&src.length===R.length+1&&ids.length===R[R.length-1].math.length;
 const keep=E.pick(E.readCode('LE1-CIR-WIC-ALL-20-42')).join();const h=E.hash(keep);
 if(!ok||h!==1126078127||E.readCode('LE1-MIX-5-1-V'+(R.length+1))){console.log('BANK RELEASE FAIL',ok,h);process.exitCode=1}else console.log('bank release',R.length,'ok');if(bad||un)process.exitCode=1}
+
+/* mock tests 1-8 and math tests keep their math questions; mocks from 9 on have the harder mix */
+{const D=Object.fromEntries(G.templates.map(t=>[t.id,t.d])),mix=a=>'EMHX'.split('').map(x=>a.filter(i=>D[i.split('.')[1]]===x).length).join();let all='';
+const used=m=>new Set(m.map(i=>i.split('.')[1]));for(const s of[...Array(8).keys()].map(i=>101+i).concat([...Array(30).keys()].map(i=>201+i))){const m=E.buildMath(s,1);all+=m.join()+E.buildMath(s,'E',used(m)).join()+E.buildMath(s,'H',used(m)).join()}
+let ok=E.hash(all)===2786576783;for(let s=109;s<=112;s++){const m=E.buildMath(s,1);if(mix(m)!=='4,8,8,2'||mix(E.buildMath(s,'H',used(m)))!=='0,2,10,10')ok=false}
+if(!ok){console.log('MOCK MATH CHANGED',E.hash(all));process.exitCode=1}else console.log('mock math ok')}

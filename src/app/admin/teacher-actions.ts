@@ -10,6 +10,8 @@ import { readCourseChoice, dsatName } from "@/lib/class-course";
 import { courseOfLevel } from "@/lib/course/catalogue";
 import { randomBytes } from "node:crypto";
 import { DEMO } from "@/lib/demo/mode";
+import { adsatInvite } from "@/lib/andsat/mail";
+import { isAdsat } from "@/lib/andsat/site";
 import { inviteTeacherEmail, mailReady, SITE } from "@/lib/mail";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
@@ -131,7 +133,7 @@ export async function addTeacher(_prev: Result, formData: FormData): Promise<Res
     email,
     password: randomBytes(24).toString("base64url"),
     email_confirm: true,
-    user_metadata: { full_name, role: "teacher", added_by_admin: true },
+    user_metadata: { full_name, role: "teacher", added_by_admin: true, school: (await isAdsat()) ? "adsat" : "aenglish" },
   });
   if (error || !made?.user) return { error: `The account could not be made: ${error?.message ?? "unknown error"}` };
   const id = made.user.id;
@@ -144,7 +146,7 @@ export async function addTeacher(_prev: Result, formData: FormData): Promise<Res
     const token = link?.properties?.hashed_token;
     if (token) {
       const url = `${SITE}/auth/confirm?token_hash=${encodeURIComponent(token)}&type=recovery`;
-      sent = (await inviteTeacherEmail({ full_name, email, link: url })).sent;
+      sent = (await ((await isAdsat()) ? adsatInvite : inviteTeacherEmail)({ full_name, email, link: url })).sent;
     }
   }
   refresh();

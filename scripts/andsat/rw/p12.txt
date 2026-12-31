@@ -202,128 +202,146 @@ P The fox—thin, gray, and entirely unafraid of ______ sat down in the middle o
 - us; || Chấm phẩy cắt chủ ngữ khỏi sat.
 E Cặp gạch ngang bao phần chèn; bỏ đi còn "The fox sat down".
 #BOU H
-P In the 1940s, conservationist Rosalie Edge's hawk sanctuary drew thousands of ______ among them was a young writer whose later book would change the way Americans thought about pesticides.
+P By the mid-1940s, the hawk sanctuary that conservationist Rosalie Edge had founded on a mountain ridge once favored by hunters was drawing a steady stream of ______ among them, in 1945, was the biologist Rachel Carson, who would later cite the sanctuary's counts of passing birds when she argued against the pesticide DDT. Edge had leased the ridge in 1934 in order to stop the shooting there, and the counting, which began that same year, has gone on almost without a break ever since.
 + visitors;
-- visitors, || "among them was a young writer" là câu đảo đầy đủ, nên chỉ có phẩy là comma splice.
+- visitors, || "among them... was the biologist Rachel Carson" là câu đảo đầy đủ, nên chỉ có phẩy là comma splice.
 - visitors || Run-on.
 - visitors: and || Hai chấm không đi cùng and.
-E Câu đảo "among them was a young writer" có chủ ngữ (writer) và động từ (was), tức là mệnh đề độc lập.
+E Câu đảo "among them, in 1945, was the biologist Rachel Carson" có chủ ngữ (Rachel Carson) và động từ (was), tức là mệnh đề độc lập. Hai mệnh đề độc lập: chấm phẩy.
+K "Among them" trông như phần bổ sung, nên ai cũng muốn đặt phẩy. Tìm động từ chia ở vế sau trước khi chọn dấu.
 #BOU H
-P The library's collection of sheet music, much of it donated by the families of local ______ been scanned and can now be searched by melody. A student who remembers only a few notes of a song can now find its title in seconds.
+P The library's collection of sheet music, much of it handwritten and nearly all of it donated by the families of local ______ been scanned in such a way that it can be searched by melody as well as by title: a student who remembers only a few notes of a song can now find it in seconds. The librarians, who had expected the service to be used by scholars, report that most of the requests come from people who are trying to find something that a grandmother used to hum.
 + musicians, has
 - musicians has || Phần chèn mở bằng phẩy sau music thì phải đóng trước has.
 - musicians; has || Chấm phẩy cắt chủ ngữ khỏi động từ.
 - musicians, it has || Thừa chủ ngữ it.
 E Khung câu: The library's collection [, much of it..., ] has been scanned.
+K Gạch bỏ mọi thứ từ dấu phẩy đầu tiên: "The library's collection of sheet music ... been scanned". Thiếu has, và phần vừa gạch phải được đóng bằng phẩy.
 #BOU H
-P What the inventor wanted, she told the reporters who had gathered outside her ______ not fame but a good night's sleep. She had been awake for most of the past three nights, watching a machine that was finally working.
+P What the inventor wanted, she told the reporters who had gathered outside her ______ neither fame nor the fortune that her backers had promised but a single night of uninterrupted sleep, a thing that the machine, which had to be watched whenever it ran, had denied her for most of the spring. The reporters, who had come for something about the future, wrote this down politely, and most of their newspapers left it out.
 + workshop, was
 - workshop was || Phần chèn "she told the reporters..." mở bằng phẩy thì phải đóng bằng phẩy.
 - workshop: was || Hai chấm cắt chủ ngữ khỏi động từ.
 - workshop. Was || Bên trái chưa trọn câu, bên phải thành câu hỏi thiếu dấu.
-E Khung câu: "What the inventor wanted was not fame but..." Phần kể lại nằm giữa hai phẩy.
+E Khung câu: "What the inventor wanted was neither fame nor the fortune... but a single night of... sleep." Phần kể lại "she told the reporters..." nằm giữa hai phẩy.
+K Cả mệnh đề "What the inventor wanted" là chủ ngữ. Lời dẫn chen vào có phẩy mở, tìm chỗ đặt phẩy đóng rồi mới tới động từ.
 #BOU H
-P Snow is quiet for a ______ the spaces between the flakes trap sound waves much as the foam on a studio's walls does. When the snow melts and freezes again, the spaces close, and sounds carry farther.
+P That a landscape under fresh snow seems quiet is no illusion but a matter of physics, and the physics is that of the recording studio. Snow muffles sound for a simple ______ the countless gaps between the flakes trap sound waves much as the holes in a studio's foam walls do. The effect does not last. As the snow settles and its surface melts and freezes again, the gaps close, and a crust of old snow may reflect sound even better than bare ground does.
 + reason:
 - reason, || Comma splice.
 - reason || Run-on.
-- reason, because, || Thừa phẩy sau because, và "reason because" lặp nghĩa.
+- reason; that || Sau chấm phẩy phải là mệnh đề độc lập; mệnh đề mở bằng that không đứng riêng được.
 E Mệnh đề sau nêu chính lý do đó. Hai chấm = "và đây là lý do".
+K Vế trái là câu đủ và hứa một lý do, vế phải nói đúng lý do đó. Hứa rồi thực hiện: hai chấm.
 #BOU H
-P The committee invited the architect Ilse ______ whose concert halls are admired for their sound, to redesign the old theater. She has asked that no seat be removed until she has listened to a concert from every corner of the hall.
+P When the old theater's owners learned that the hall could be saved only if its acoustics were improved, they invited the architect Ilse ______ whose concert halls are admired as much for what one hears in them as for how they look, to propose a redesign that would leave the painted ceiling untouched. The owners had expected her to begin with drawings. She began instead by sitting in every row of the empty hall, one after another, while an assistant on the stage read aloud from a telephone directory.
 + Marquardt,
-- Marquardt || Phần whose... có phẩy đóng sau sound nên cần phẩy mở.
+- Marquardt || Phần whose... có phẩy đóng sau look nên cần phẩy mở.
 - Marquardt; || Chấm phẩy cắt "invited X" khỏi "to redesign".
 - Marquardt: || Hai chấm không mở được phần chèn có phẩy đóng.
-E Khung: "invited the architect Ilse Marquardt to redesign". Phần whose... nằm giữa hai phẩy. Lưu ý không có phẩy giữa architect và Ilse.
+E Khung: "they invited the architect Ilse Marquardt to propose a redesign". Phần whose... nằm giữa hai phẩy. Lưu ý không có phẩy giữa architect và Ilse.
+K Tìm dấu phẩy lẻ ở phía sau ("look,"). Nó đóng cái gì? Đóng phần whose, nên chỗ trống phải mở phần đó.
 #BOU H
-P A few of the villagers remembered the old ______ most, however, had been born long after the last speaker died. For them it survived only in the names of hills and streams.
+P In the 1950s, a young linguist spent two summers in the valley recording a language that children still used in the school yard. When the linguist returned in 1994, a few of the oldest villagers could still follow a conversation in the old ______ most of their neighbors, however, having been born long after its last fluent speaker died, knew it only from the names of hills and streams, names that they could pronounce but not translate.
 + language;
-- language, || "most, however, had been born" là câu đầy đủ, nên phẩy tạo comma splice.
+- language, || "most of their neighbors... knew it only from the names" là câu đầy đủ, nên phẩy tạo comma splice.
 - language || Run-on.
-- language, with || With không đi được với mệnh đề có động từ had been born.
-E Hai mệnh đề độc lập: "A few... remembered" và "most had been born". However ở đây chỉ chèn vào giữa mệnh đề sau.
+- language, with || With không đi được với mệnh đề có động từ chia knew.
+E Hai mệnh đề độc lập: "a few... could still follow" và "most of their neighbors... knew it". However ở đây chỉ chèn vào giữa mệnh đề sau, không nối hai câu.
+K However nằm giữa hai phẩy thì xóa nó đi. Sau đó xóa cả "having been born... died". Còn lại một câu đủ: knew là động từ chính.
 #BOU H
-P Because they were written in pencil on the backs of ______ the composer's sketches were nearly thrown away twice. The first time, a cleaner had already carried them downstairs when a student recognized the handwriting.
+P Because they were written in pencil, often on the backs of bills, theater programs, and ______ the sketches from which the composer built her last symphony were twice taken for trash: once by a cleaner, who had carried them as far as the stairs, and once, more surprisingly, by the composer's own son. The son, to his credit, told the story himself, at every performance of the symphony that he was invited to attend.
 + envelopes,
-- envelopes || Thiếu phẩy sau mệnh đề phụ mở đầu.
+- envelopes || Thiếu phẩy sau mệnh đề phụ mở đầu: đọc thành "envelopes the sketches".
 - envelopes; || Mệnh đề Because không độc lập.
 - envelopes. || "Because they were written..." thành câu cụt.
-E Mệnh đề Because đứng đầu: phẩy trước chủ ngữ chính "the composer's sketches".
+E Mệnh đề Because đứng đầu: phẩy trước chủ ngữ chính "the sketches". Danh sách "bills, theater programs, and envelopes" chỉ nằm bên trong mệnh đề đó.
+K Because mở đầu thì câu còn nợ một mệnh đề chính. Tìm chủ ngữ của "were twice taken": the sketches. Phẩy đứng ngay trước nó.
 #BOU H
-P Of the seven bridges that crossed the river in 1900, only ______ survives, a stone footbridge that the army judged too weak to be worth destroying. It is now used only by walkers.
+P Of the seven bridges that crossed the river in 1900, six were destroyed during the war by one army or the other. Today only ______ survives: a narrow stone footbridge that both armies, having measured it for their trucks, judged too weak to be of any use to the enemy. It now carries more people on a single summer day than the six others together are said to have carried in a week.
 + one
 - one, || Phẩy cắt chủ ngữ one khỏi động từ survives.
 - one: || Hai chấm cần câu đầy đủ bên trái.
 - one— || Gạch ngang lẻ cắt chủ ngữ khỏi động từ.
 E "only one survives": chủ ngữ và động từ liền nhau. Phần chú thích bắt đầu sau survives, không phải trước.
+K Dấu hai chấm đã có sẵn sau survives. Chỗ trống nằm giữa chủ ngữ và động từ, nơi không bao giờ có một dấu lẻ.
 #BOU H
-P The physicist Hana Brandt had a simple test for any ______ if a colleague could not repeat it by following her notes, she did not believe it herself.
+P The physicist Hana Brandt distrusted any finding that depended on the skill of the person who had obtained it, and she applied a simple test to every new ______ if a colleague working only from her notes could not repeat it, she did not yet believe it herself. Some of the younger people in her laboratory found the rule humiliating, and several of them, having gone on to run laboratories of their own, adopted it.
 + result:
-- result, || Phẩy giữa hai mệnh đề độc lập ("Brandt had..." và "she did not believe..."): comma splice.
+- result, || Phẩy giữa hai mệnh đề độc lập ("she applied..." và "she did not yet believe..."): comma splice.
 - result || Run-on.
 - result, that || That if... không nối được với phần trước ở đây.
 E Phần sau trình bày chính bài kiểm tra đó, là mệnh đề đầy đủ mở bằng if: hai chấm.
+K "A simple test" là lời hứa; phần sau nói chính bài kiểm tra đó. Vế trái là câu đủ: hai chấm.
 #BOU H
-P The oldest of the instruments, a flute carved from the wing bone of a ______ still plays five clear notes, each about a whole step from the next.
+P The oldest of the instruments found in the cave, a flute carved some 40,000 years ago from the wing bone of a ______ still plays, now that its twelve pieces have been joined, five clear notes, each about a whole step from the next. Nobody can say what music was played on it, since a flute preserves the notes that were possible and not the ones that were chosen.
 + vulture,
 - vulture || Thiếu phẩy đóng phần chú thích.
 - vulture— || Mở bằng phẩy, không đóng bằng gạch ngang.
 - vulture; || Chấm phẩy cắt chủ ngữ khỏi plays.
 E Khung: "The oldest of the instruments still plays five clear notes."
+K Có tới bốn dấu phẩy. Ghép từng cặp: phẩy sau cave mở phần chú thích, nên phải có một phẩy đóng ngay trước động từ plays.
 #BOU H
-P Scientists have proposed three explanations for the whales' long ______ that warm water helps them shed old skin; that it protects their calves from killer whales, which prefer the cold; and that it is simply a habit.
+P No one has yet shown why the whales, which find almost nothing to eat in the tropics, travel so far to reach them, but three explanations have been proposed for the ______ that warm water helps the animals shed old skin; that it protects their calves from killer whales, which prefer the cold; and that the trip is simply a habit, inherited from their ancestors. None of the three excludes the others, and a few biologists, tired of choosing, suspect that all of them are partly right.
 + journey:
 - journey; || Chấm phẩy đã dùng để ngăn các mục; trước danh sách cần hai chấm.
 - journey || Đọc thành "journey that warm water helps", sai nghĩa.
 - journey, || Phẩy quá yếu để mở danh sách có chấm phẩy bên trong.
 E "Three explanations" + danh sách ba mệnh đề that: hai chấm.
+K Đếm: "three explanations" và sau đó đúng ba mệnh đề that, ngăn nhau bằng chấm phẩy. Mở danh sách đó phải là hai chấm.
 #BOU H
-P The mayor did not say whether the pool would be rebuilt or, if so, who would pay for ______ She said only that she was listening. Several parents had brought their children, who held up their towels.
+P Asked about the pool, the mayor would not say whether it would be rebuilt, when the work might begin, or, if the state refused to contribute, who would pay for ______ She said only that she was listening, a statement that the parents in the front row, several of whom had brought their children's towels, received in silence. The newspaper printed her remark in full the next morning, beneath a photograph of the empty pool.
 + it.
-- it? || Câu hỏi gián tiếp sau "did not say whether" kết thúc bằng dấu chấm.
+- it? || Câu hỏi gián tiếp sau "would not say" kết thúc bằng dấu chấm.
 - it, || Comma splice với câu sau, và She viết hoa.
 - it || Hai câu dính liền.
 E Cả câu là lời kể. "Who would pay for it" chỉ là phần lồng bên trong.
+K Whether, when, who đều nghe như câu hỏi. Tìm động từ chính: "the mayor would not say". Cả câu là câu kể.
 #BOU H
-P Glass, wrote the critic, is the most honest of ______ hides nothing, not even the hand that wiped it. A wooden table can be painted and a stone wall can be plastered, but a dirty window can only be cleaned.
+P Glass, the critic wrote in an essay that architects still quote, is the most honest of ______ hides nothing, not even the hand that wiped it, whereas a wooden table can be painted, a stone wall plastered, and a brick one covered with ivy until no one remembers what holds it up. An engineer who read the essay wrote to point out that glass conceals one thing very well, namely how soon it is going to break.
 + materials: it
 - materials, it || Comma splice.
 - materials it || Run-on.
 - materials; which || Which mở mệnh đề phụ, không đứng sau chấm phẩy.
 E Câu sau giải thích vì sao thủy tinh "honest": hai chấm + mệnh đề độc lập.
+K Vế trái: "Glass is the most honest of materials", câu đủ. Vế phải giải thích honest theo nghĩa nào: hai chấm, và cần it làm chủ ngữ cho hides.
 #BOU H
-P Many of the photographs that made the reporter famous were taken by her ______ Lucille, who asked for no credit and, until the papers were opened in 1998, received none.
+P Several of the photographs that made the reporter famous were taken by her ______ Lucille, the only one of the four girls in the family who had learned to use a camera; when the reporter's papers were opened in 1998, it emerged that Lucille had asked for no credit and had received none. The reporter had mentioned the matter only once, in a letter to an editor, who advised her to say nothing until she was asked, and nobody ever did ask.
 + sister
-- sister, who was || Lặp who: "who was Lucille, who asked" rườm và thừa.
+- sister, who, || Who cần một động từ, nhưng phía sau chỉ có tên và phần chú thích.
 - sister; || Chấm phẩy sẽ cắt tên khỏi danh từ, và phía sau không phải câu đầy đủ.
 - sister: who was || Hai chấm không đi với who was.
-E "her sister Lucille": tên cho biết chị em nào (có thể có nhiều), viết liền không dấu.
+E "Her sister Lucille": nhà có bốn chị em gái, nên tên cho biết là người nào. Thông tin cần thiết, viết liền không dấu.
+K Hỏi: chỉ nói "her sister" thì đã biết là ai chưa? "The four girls in the family" cho biết có nhiều chị em, nên tên là phần bắt buộc.
 #BOU H
-P Early maps show a lake in the center of the ______ later ones, drawn after an expedition had crossed the region on foot, show only sand. The lake had been copied from one map to the next for a hundred and fifty years.
+P Maps printed before 1850 show, with great confidence and in slightly different shapes, a lake at the center of the ______ later ones, drawn after an expedition had crossed the region on foot and returned half dead of thirst, show nothing there but sand. No mapmaker of the earlier period claimed to have seen the lake; each had taken it, with small improvements, from the one before.
 + continent;
-- continent, || Comma splice: "later ones... show only sand" là câu đầy đủ.
+- continent, || Comma splice: "later ones... show nothing there but sand" là câu đầy đủ.
 - continent || Đọc thành "the continent later ones": run-on.
 - continent, while, || Thừa phẩy sau while.
-E Hai mệnh đề song song: "Early maps show...; later ones show...".
+E Hai mệnh đề song song: "Maps printed before 1850 show...; later ones show...".
+K Hai động từ show, mỗi động từ có chủ ngữ riêng (maps, ones). Hai câu đủ, không có liên từ: chấm phẩy.
 #BOU H
-P The gardener kept a record of every plant that ______ believing, she explained, that failures teach more than successes do. The list, which now fills four notebooks, is the part of her garden that she most enjoys showing to visitors.
+P For forty years, the gardener kept a record of every plant that had ______ believing, as she explained to visitors who asked why the list was longer than the garden, that failures teach more than successes do. By the end, the record filled eleven notebooks, in which the dead plants are described at length and the living ones, as a rule, are given a line apiece.
 + died,
 - died || Thiếu phẩy trước cụm phân từ believing... nói về người làm vườn; bỏ phẩy thì thành cây "tin".
 - died; || Phần sau không có động từ chia nên không độc lập.
 - died. || "Believing..." thành câu cụt.
 E Cụm phân từ cuối câu bổ nghĩa cho chủ ngữ gardener, ngăn bằng phẩy.
+K Phần sau dài nhưng không có động từ chính: believing là phân từ. Vậy loại dấu chấm và chấm phẩy, rồi hỏi: ai believing? Người làm vườn, không phải cây.
 #BOU H
-P Whether the statue was moved to protect it from the flood or simply to make room for a parking ______ a question that the town's records, which are otherwise complete, do not answer.
+P Whether the statue was moved to protect it from the flood that everyone expected or simply, as the sculptor's family has always maintained, to make room for a parking ______ a question that the town's records, which are otherwise complete to the point of tedium, do not answer. The clerk who kept them noted the date, the weather, the number of workers, and the cost of their lunch, and gave no reason at all.
 + lot is
 - lot, is || Phẩy lẻ cắt chủ ngữ (cả mệnh đề Whether...) khỏi động từ is.
 - lot; is || Chấm phẩy cắt chủ ngữ khỏi động từ.
 - lot, it is || Mệnh đề Whether đã là chủ ngữ nên it thừa.
 E Chủ ngữ là cả mệnh đề "Whether... lot", dài nhưng vẫn không có phẩy trước is.
+K Thay cả mệnh đề Whether... bằng một chữ "This": "This is a question...". Không ai viết "This, is". Độ dài của chủ ngữ không tạo ra dấu phẩy.
 #BOU H
-P The new alloy is as strong as steel and, because it contains almost no iron, does not ______ boats made of it may last for a century. Shipbuilders remain cautious, since no one has yet tested it for longer than twelve years.
+P Because it contains almost no iron, the new alloy, which is as strong as steel but a third lighter, does not ______ boats made of it may therefore last for a century, although shipbuilders, who remember other miracles, point out that no one has yet tested it in seawater for longer than twelve years.
 + rust;
-- rust, || Comma splice: "boats made of it may last" là câu đầy đủ.
+- rust, || Comma splice: "boats made of it may therefore last" là câu đầy đủ. Therefore là trạng từ, không nối được hai câu.
 - rust || Đọc thành "rust boats": run-on.
 - rust, so that, || Thừa phẩy sau so that.
 E Bên trái kết thúc trọn câu ở rust, bên phải mở câu mới: chấm phẩy.
+K Rust ở đây là động từ (does not rust), câu dừng được ở đó. Mệnh đề mới bắt đầu từ boats.

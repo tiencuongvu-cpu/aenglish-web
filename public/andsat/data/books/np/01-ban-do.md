@@ -2,7 +2,7 @@
 % part: Phần 1: Nền móng
 % desc: Đề hỏi gì, không hỏi gì, và vì sao đây là phần dễ lấy điểm tuyệt đối nhất
 Trong 54 câu Reading and Writing có khoảng 11 đến 15 câu ngữ pháp, College Board gọi là **Standard English Conventions**. Đây là nhóm câu duy nhất trong phần đọc viết mà bạn không cần hiểu sâu nội dung đoạn văn. Biết quy tắc là chọn được, mỗi câu 25 đến 40 giây.
-> en Grammar questions test a short, fixed list of rules. Learn the list, and these points become automatic.
+> en Grammar questions test a short, fixed list of rules. Learn the list, and these points become automatic. || Câu ngữ pháp chỉ hỏi một danh sách quy tắc ngắn và cố định. Thuộc danh sách là lấy điểm như phản xạ.
 ## Đề hỏi đúng hai nhóm
 | Nhóm | Hỏi gì | Dấu hiệu ở bốn đáp án | Chương |
 | **Boundaries** (ranh giới câu) | Nối, ngăn, chen các phần của câu bằng dấu câu nào | Bốn đáp án cùng chữ, khác dấu câu | 4 đến 8 |

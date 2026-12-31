@@ -1,5 +1,5 @@
 import { cache } from "react";
-import { createClient } from "@/lib/supabase/server";
+import { scopedSession } from "@/lib/auth";
 import { agreement, type Agreement } from "./agreement";
 import { missingTable, normChecklist, normTask, TASK_COLS, FILE_COLS, type FileRow, type Task } from "./types";
 import type { Consent, Sample, Scholarship } from "./research-types";
@@ -25,7 +25,7 @@ const num = (v: unknown) => (v === null || v === undefined ? null : Number(v));
 
 /** Read once per request: the layout and the page share it. */
 export const loadResearch = cache(async (): Promise<ResearchData> => {
-  const supabase = await createClient();
+  const supabase = await scopedSession();
   const [t, f, s, c, smp, students, task2, checks] = await Promise.all([
     supabase.from("admin_tasks").select(TASK_COLS).eq("module", "research").order("due_on", { ascending: true, nullsFirst: false }).order("sort").limit(500),
     supabase.from("admin_files").select(FILE_COLS).eq("module", "research").order("updated_at", { ascending: false }).limit(300),

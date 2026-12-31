@@ -1,0 +1,299 @@
+=== 03-wic
+## Mổ hai câu cực khó
+:::type Câu 1: logic của "không phải vì ... mà vì"
+" Reviewers praised the translation's fidelity. The translator, who had moved whole stanzas and cut a third of the adjectives, found the praise ______: she had been faithful, she said, only to the poem's effect on its first readers.
+| Lựa chọn | Killer word |
+| ironic | **Đúng.** Khen *fidelity* đúng lúc bà đã đổi rất nhiều; bà nhận một nghĩa khác của chữ ấy. |
+| insulting | *she had been faithful, she said* cho thấy bà vẫn nhận lời khen theo cách của mình. |
+| predictable | Không có gì cho thấy bà đã đoán trước. |
+| excessive | Á quân. *Excessive* là khen **quá nhiều**; ở đây lời khen **lệch nghĩa**, không quá mức. |
+:::
+:::type Câu 2: khung "less X than Y"
+" The minister's memoir is less a confession than a ______: every failure it admits turns out, a page later, to have been someone else's.
+| Lựa chọn | Killer word |
+| defense | **Đúng.** Nhận lỗi rồi đẩy sang người khác là tự bào chữa. |
+| lament | Than tiếc không cần đổ lỗi. |
+| disclosure | Gần nghĩa với *confession*: sai khung *less X than Y*. |
+| satire | Không có gì hài hước hay châm biếm. |
+**Killer** của á quân *disclosure*: khung câu bắt hai từ phải **khác** nhau.
+:::
+:::sum One-page recap
+- Clue ở mức này là **quan hệ**, không phải từ đồng nghĩa.
+- *Less X than Y*: Y khác X. *X, if not Y*: Y mạnh hơn X.
+- Nói được killer word của á quân rồi mới đi tiếp.
+:::
+=== 04-tsp
+## Mổ một đoạn rẽ hai lần
+:::type Đọc và gắn nhãn từng câu
+" The scribe's errors were long treated as noise to be corrected. [C:Then philologists noticed that the errors cluster: the same three letters are confused, and only in the last hour of daylight.] It would be tempting to conclude that the scribe's eyesight was failing. But the confusion begins in the manuscript's first month and never worsens. What the errors record, it seems, is not an aging eye but a dim window.
+| Câu | Việc |
+| 1 | cách nhìn cũ |
+| 2, gạch chân | phát hiện: lỗi có quy luật |
+| 3 | giải thích dễ nghĩ tới |
+| 4 | dữ kiện bác giải thích ấy |
+| 5 | giải thích tác giả chọn |
+**Hỏi**: *Which choice best describes the function of the underlined sentence?*
+| Lựa chọn | Killer |
+| It introduces an observation that the rest of the text attempts to explain. | **Đúng.** |
+| It presents evidence against the claim that the scribe's eyesight was failing. | Á quân: đó là việc của câu **4**, *neighbor*. |
+| It explains why the scribe's errors were once corrected. | Câu 1, và không ai giải thích lý do. |
+| It states the conclusion that philologists eventually reached. | Kết luận ở câu 5. |
+:::
+:::sum One-page recap
+- Gắn nhãn từng câu trước khi nhìn đáp án.
+- Hai cú rẽ: kết luận thật nằm sau cú rẽ **cuối**.
+- Á quân hay mô tả đúng việc của câu hàng xóm.
+:::
+=== 05-ctc
+## Mổ một cặp đoạn cực khó
+:::type Cùng số liệu, khác mắt xích
+" Text 1. Cities with more museums per resident report higher levels of trust among neighbors. Sociologist Ana Prieto concludes that shared cultural spaces build trust: people who stand before the same painting, she writes, begin to feel that they share a city.
+" Text 2. Prieto's correlation is robust. Yet museums are rarely scattered at random. They are proposed, funded, and defended by residents who already meet, argue, and cooperate. Before asking what a museum does for a community, one might ask what sort of community gets a museum.
+**Cả hai chấp nhận**: tương quan có thật. **Rẽ ở**: chiều nhân quả.
+| The author of Text 2 would most likely argue that Prieto ... | Killer |
+| may have mistaken a consequence of trust for its cause. | **Đúng.** |
+| overestimates how strongly museums and trust are related. | *Prieto's correlation is robust*. |
+| ignores a third factor, such as wealth, that produces both museums and trust. | Á quân. Text 2 nói **trust tạo ra museum**, không nhắc yếu tố thứ ba. |
+| fails to consider that museums may divide communities. | Không ai nói. |
+**Bài học**: *reverse cause* và *third factor* là hai phản bác khác nhau. Đọc kỹ xem Text 2 dùng cái nào.
+:::
+:::sum One-page recap
+- Liệt kê chỗ hai tác giả **đồng ý** trước.
+- Năm mắt xích: fact, cause, measure, scope, value.
+- Tác giả 2 phải ký tên được dưới **từng chữ** của đáp án.
+:::
+=== 06-cid
+## Mổ một đoạn tiểu luận nhiều hình ảnh
+:::type Bỏ hình ảnh, nói lại trong 10 từ
+" I distrust the finished map. The old surveyors left their coastlines ragged where they had not sailed, and wrote, in a small honest hand, that they did not know. We have since filled every blank. But a blank was also an invitation, and I sometimes think that what we gained in accuracy we paid for in reasons to set out.
+**Dịch hình ảnh**: khoảng trống = điều chưa biết; *set out* = đi khám phá.
+**Mười từ**: biết hết rồi thì ta mất động lực đi tìm.
+| Lựa chọn | Killer |
+| Complete knowledge may come at the cost of the desire to explore. | **Đúng.** |
+| Early surveyors were more honest than modern mapmakers. | Á quân: *honest hand* là chi tiết, đoạn không so đạo đức của hai bên. |
+| Modern maps are less accurate than they appear. | Trái: *gained in accuracy*. |
+| Old maps should be preserved because of their beauty. | Không nói về bảo tồn. |
+:::
+:::sum One-page recap
+- Gạch cú rẽ, dịch hình ảnh, nói trong 10 từ.
+- Đáp án đúng nghe **đơn giản**, và có thể bị người khác phản đối.
+- Trong truyện: chi tiết lệch là chìa khóa.
+:::
+=== 07-cot
+## Mổ một câu bằng chứng có đối thủ
+:::type Lập bảng A, B cho từng đáp án
+" In a certain species of finch, birds with longer tails attract more mates. Biologist Tomas Reyes hypothesizes that females prefer long tails themselves, rather than some other trait, such as good health, that long-tailed birds also tend to have.
+**Story A**: thích **đuôi**. **Story B**: thích **sức khỏe**, đuôi chỉ đi kèm.
+| Which finding would most directly support Reyes's hypothesis? | A | B |
+| Males whose tails were artificially lengthened attracted more mates than equally healthy males whose tails were not. | có | không |
+| Long-tailed males lived longer than short-tailed males. | có | có |
+| Females also visited long-tailed males more often in a second valley. | có | có |
+| Healthy males with short tails attracted as many mates as long-tailed males. | không | có |
+**Đáp án: dòng đầu.** Nó **tách** đuôi khỏi sức khỏe. Dòng hai và ba hợp với cả hai câu chuyện nên không giúp được Reyes. Dòng cuối làm yếu ông.
+:::
+:::sum One-page recap
+- Viết Story B trước khi đọc đáp án.
+- *A có, B không* mới là bằng chứng.
+- Thí nghiệm đổi **đúng một thứ** luôn mạnh hơn quan sát thêm.
+:::
+=== 08-coq
+## Mổ một bảng có nghịch lý
+:::type Tỉ lệ chung ngược với từng nhóm
+| Clinic | Mild cases: cured / treated | Severe cases: cured / treated |
+| East | 95 / 100 | 240 / 400 |
+| West | 360 / 400 | 50 / 100 |
+" Overall, West cured a higher share of its patients than East did. A health analyst argues that this overall figure is misleading as a measure of the quality of care.
+1. Tính chung: East $\frac{335}{500} = 67\%$. West $\frac{410}{500} = 82\%$.
+2. Theo nhóm: nhẹ 95% so với 90%; nặng 60% so với 50%. **East hơn ở cả hai nhóm.**
+3. Lý do: East nhận nhiều ca nặng hơn.
+**Đáp án**: *East cured a higher percentage than West of both mild cases and severe cases, but most of East's patients had severe cases.* Câu này có đủ hai mảnh: từng nhóm, và vì sao con số chung bị lệch.
+**Á quân**: *West cured 410 of its 500 patients, whereas East cured only 335 of 500.* Số đúng, nhưng lặp lại chính con số mà nhà phân tích gọi là *misleading*.
+:::
+:::sum One-page recap
+- Đọc luận điểm như đơn đặt hàng: cần hàng nào, cột nào, mấy con số.
+- Tỉ lệ chung có thể ngược với từng nhóm khi các nhóm **không đều**.
+- Con số ấn tượng nhất hay là á quân.
+:::
+=== 09-inf
+## Mổ một câu suy luận bốn ràng buộc
+:::type Bảng ràng buộc
+" In the harbor records of 1740, ships are listed with their cargo, except for eleven ships whose cargo is left blank. The clerk was otherwise meticulous, noting even broken barrels. All eleven ships belonged to members of the town council. A traveler's letter from the same year complains that tea, on which a heavy tax was owed, could be bought in the town for less than the tax itself. The blanks therefore most likely indicate that ______
+| Đáp án | meticulous | council | trà rẻ hơn thuế |
+| the clerk was avoiding a written record of untaxed goods | hợp | hợp | hợp |
+| the clerk was careless about some entries | **không** | không | không |
+| the eleven ships arrived empty | hợp | không giải thích | không giải thích |
+| council members were exempt from the tax on tea | hợp | hợp | không: được miễn thì ghi ra cũng không sao |
+**Đáp án: dòng đầu.** Á quân là dòng cuối: nghe rất hợp, nhưng miễn thuế hợp pháp thì **không cần để trống**.
+:::
+:::sum One-page recap
+- Mỗi dữ kiện một cột. Đáp án đúng có đủ dấu.
+- Hỏi: nếu đáp án này đúng, có dữ kiện nào thành thừa hoặc thành lạ không?
+- Dữ liệu bị **thiếu** cũng là dữ kiện.
+:::
+=== 10-sec
+## Mổ bốn câu ngữ pháp ngụy trang
+:::type Câu 1: chủ ngữ là mệnh đề, theo sau là số nhiều
+" What the surveyors had taken for the foundations of two separate temples ______ in fact the ends of a single wall.
+1. Chủ ngữ: *What the surveyors had taken for ...*. Đọc theo nghĩa: *thứ* mà họ tưởng.
+2. Mệnh đề *What* thường đi với **số ít**: *was*. Khi bốn lựa chọn là *was / were / are / have been*, ba dạng số nhiều cùng bị loại.
+**Đáp án: was.**
+:::
+:::type Câu 2: phần chen giữa that và động từ
+" The committee found that the bridge, despite three inspections in as many ______ been built with bolts of the wrong size.
+1. *despite three inspections in as many years* là phần chen, **mở** bằng phẩy sau *bridge*.
+2. Phải **đóng** bằng phẩy, rồi tới động từ *had*.
+**Đáp án: years, had.** Bẫy: *years had*, mở mà không đóng.
+:::
+:::type Câu 3: thể giả định
+" The donor's will requires that the garden ______ open to the public without charge.
+**Đáp án: remain.** Sau *require, insist, demand, recommend, propose + that* dùng động từ nguyên mẫu: không *remains*, không *remained*.
+:::
+:::type Câu 4: hai câu, một trạng từ, vị trí của dấu chấm phẩy
+" The vaccine was cheap and easy to store; it did not, ______ clinics still had to persuade a wary public to come.
+1. *it did not ...* thuộc câu trước và còn thiếu động từ, nên lựa chọn phải có *succeed on its own*. *However* chen giữa, có phẩy hai bên.
+2. *it did not, however, succeed on its own* là câu đủ. *clinics still had to ...* cũng là câu đủ. Giữa hai câu cần chấm phẩy.
+**Đáp án: however, succeed on its own;** Bẫy: *however, succeed on its own,* là comma splice.
+:::
+:::sum One-page recap
+- Không có quy tắc mới. Lột ngụy trang trước.
+- Đánh I hoặc D cho hai bên chỗ trống.
+- Mở dấu nào đóng dấu đó, dù cách nhau ba dòng.
+:::
+=== 11-eoi
+## Mổ một câu Transitions và một câu Synthesis
+:::type Câu 1: If anything
+" Critics predicted that the free online edition would destroy sales of the printed book. It did not. ______ sales rose by a fifth in the following year.
+| Lựa chọn | Killer |
+| If anything, | **Đúng.** Không những không giảm mà còn ngược lại. |
+| Even so, | Cần hai ý trái nhau: *không phá* và *tăng* cùng chiều. |
+| Consequently, | Á quân. *Không phá doanh số* không phải nguyên nhân làm doanh số tăng. |
+| For instance, | Câu sau không phải ví dụ. |
+:::
+:::type Câu 2: mục tiêu ba điều kiện
+" Notes: Tidal mills grind grain using water trapped at high tide. They could work only a few hours a day. Unlike windmills, they never stood idle for lack of wind. Millers could predict their working hours months ahead. By 1700, hundreds operated along Atlantic coasts.
+" The student wants to explain why tidal mills spread despite a limitation.
+**Ba điều kiện**: (1) *why*, (2) *spread*, (3) *a limitation*.
+| Lựa chọn | 1 | 2 | 3 |
+| Though they could run only a few hours a day, tidal mills spread along Atlantic coasts because their working hours, unlike a windmill's, could be predicted. | có | có | có |
+| By 1700, hundreds of tidal mills operated along Atlantic coasts, grinding grain with water trapped at high tide. | không | có | không |
+| Tidal mills could work only a few hours a day, but millers knew those hours months ahead. | có | **không** | có |
+| Unlike windmills, tidal mills never stood idle for lack of wind. | có | không | không |
+**Đáp án: dòng đầu.** Á quân là dòng ba, thiếu *spread*.
+:::
+:::sum One-page recap
+- Xóa từ nối, đọc hai câu, nói quan hệ bằng lời của mình.
+- *If anything*: ý trước sai, sự thật còn ngược lại.
+- Synthesis: đánh số điều kiện, chấm từng dòng.
+:::
+=== 13-dai-so
+## Bốn kiểu câu khóa điểm 800
+:::type Kiểu 1: vô nghiệm và cái bẫy hằng số
+" In the equation $k(2x - 3) = 8x - 3k + 1$, $k$ is a constant. For what value of $k$ does the equation have no solution?
+1. $2kx - 3k = 8x - 3k + 1$.
+2. $-3k$ có ở cả hai vế nên mất: $2kx = 8x + 1$.
+3. Vô nghiệm khi $2k = 8$, tức $k = 4$, vì khi đó $0 = 1$.
+**Đáp án: 4.** Nếu số 1 không có mặt, $k = 4$ lại cho **vô số** nghiệm. Luôn kiểm tra hằng số.
+:::
+:::type Kiểu 2: hàm lồng nhau
+" The linear function $f$ has positive slope, and $f(f(x)) = 9x + 8$ for all $x$. What is $f(5)$?
+1. $f(x) = mx + b$: $f(f(x)) = m^2 x + mb + b$.
+2. $m^2 = 9$, $m > 0$ nên $m = 3$. $4b = 8$, $b = 2$.
+3. $f(5) = 17$.
+**Đáp án: 17.**
+:::
+:::type Kiểu 3: hai điều kiện nguyên
+" A shop sells pens for ¤3 and notebooks for ¤7. A customer spends exactly ¤80 and buys at least one of each. What is the greatest possible number of items bought?
+1. $3p + 7n = 80$. Muốn nhiều món thì mua nhiều bút, ít vở.
+2. $n = 1$: $73 \div 3$ không nguyên. $n = 2$: $66 \div 3 = 22$.
+3. Tổng: $22 + 2 = 24$.
+**Đáp án: 24.** *Ép* biến đắt xuống mức nhỏ nhất **được phép**.
+:::
+:::type Kiểu 4: diện tích tạo bởi đường thẳng
+" The line $y = mx + 12$, where $m < 0$, forms a triangle with the $x$- and $y$-axes. The area of the triangle is 48. What is $m$?
+1. Cạnh trên trục $y$: 12. $\frac{1}{2} \cdot 12 \cdot b = 48$, nên $b = 8$.
+2. Đường qua $(0, 12)$ và $(8, 0)$: $m = -\frac{12}{8} = -\frac{3}{2}$.
+**Đáp án: −3/2.**
+:::
+:::sum One-page recap
+- Tham số là số chưa biết: cứ biến đổi như số.
+- $f$ bậc nhất: viết $mx + b$ rồi so hệ số.
+- Nghiệm nguyên: thử từ đầu mút, có trật tự.
+:::
+=== 14-nang-cao
+## Năm kiểu câu khóa điểm 800
+:::type Kiểu 1: tiếp xúc, có tham số ở hai chỗ
+" The line $y = 2x + c$ is tangent to the parabola $y = x^2 - 6x + 20$. What is $c$?
+1. $x^2 - 6x + 20 = 2x + c$, nên $x^2 - 8x + (20 - c) = 0$.
+2. $64 - 4(20 - c) = 0$, nên $c = 4$.
+**Đáp án: 4.** Kiểm tra: $x^2 - 8x + 16 = (x - 4)^2$.
+:::
+:::type Kiểu 2: tổng nghiệm có tham số
+" The equation $x^2 - 2ax + a^2 - 9 = 0$, where $a$ is a constant, has solutions $p$ and $q$ with $p < q$. What is $q - p$?
+1. $(x - a)^2 = 9$, nên $x = a \pm 3$.
+2. $q - p = 6$.
+**Đáp án: 6.** Tham số **phải** biến mất, vì đáp án là một số.
+:::
+:::type Kiểu 3: viết lại số mũ theo đơn vị khác
+" The function $P(t) = 800(1.06)^{4t}$ models a population $t$ years after 2010. The function can be written as $P(t) = 800\left(1 + \frac{r}{100}\right)^{t}$. Which is closest to $r$?
+1. Mỗi năm nhân $1.06^4$.
+2. $1.06^4 = 1.2625$ (làm tròn), nên $r$ khoảng 26.2.
+**Đáp án: 26.2.** Bẫy: $6 \cdot 4 = 24$, cộng phần trăm.
+:::
+:::type Kiểu 4: đa thức và phần dư
+" When the polynomial $p(x) = 2x^3 + ax^2 - 5x + 4$ is divided by $x - 2$, the remainder is 22. What is $a$?
+1. Phần dư là $p(2)$: $16 + 4a - 10 + 4 = 22$.
+2. $4a = 12$, $a = 3$.
+**Đáp án: 3.**
+:::
+:::type Kiểu 5: đếm nghiệm bằng đồ thị
+" How many real solutions does the equation $|x^2 - 6x + 5| = 4$ have?
+1. Tách hai: $x^2 - 6x + 5 = 4$ và $x^2 - 6x + 5 = -4$.
+2. Cái đầu: $x^2 - 6x + 1 = 0$, $D = 32 > 0$: hai nghiệm.
+3. Cái sau: $x^2 - 6x + 9 = 0$: một nghiệm, $x = 3$.
+**Đáp án: 3.** Desmos: gõ hai đường, đếm giao điểm. Nhìn kỹ chỗ **chạm**.
+:::
+:::sum One-page recap
+- *Tangent, exactly one*: $b^2 - 4ac = 0$.
+- Tham số trong đề, số trong đáp án: tham số tự triệt tiêu.
+- Phần dư khi chia cho $x - c$ là $p(c)$.
+:::
+=== 15-du-lieu-hinh
+## Năm kiểu câu khóa điểm 800
+:::type Kiểu 1: ép giá trị
+" The mean of 7 distinct positive integers is 11. What is the greatest possible value of the largest integer?
+1. Tổng: 77.
+2. Sáu số còn lại nhỏ nhất, **khác nhau**: $1 + 2 + 3 + 4 + 5 + 6 = 21$.
+3. $77 - 21 = 56$.
+**Đáp án: 56.** Quên chữ *distinct* sẽ ra $77 - 6 = 71$.
+:::
+:::type Kiểu 2: pha trộn
+" How many liters of a 60% acid solution must be added to 12 liters of a 15% solution to make a 30% solution?
+1. Lượng axit: $0.60x + 0.15 \cdot 12 = 0.30(x + 12)$.
+2. $0.6x + 1.8 = 0.3x + 3.6$, nên $x = 6$.
+**Đáp án: 6.**
+:::
+:::type Kiểu 3: dây cung
+" A chord of length 24 is 5 units from the center of a circle. What is the circumference of the circle?
+1. Vuông góc từ tâm chia đôi dây: 12.
+2. $r = \sqrt{12^2 + 5^2} = 13$.
+3. $C = 26\pi$.
+**Đáp án: $26\pi$.**
+:::
+:::type Kiểu 4: đường cao xuống cạnh huyền
+" In right triangle $ABC$, the right angle is at $C$, and $CD$ is the altitude to hypotenuse $AB$. If $AD = 4$ and $DB = 9$, what is $CD$?
+1. Hai tam giác nhỏ đồng dạng: $\frac{AD}{CD} = \frac{CD}{DB}$.
+2. $CD^2 = 36$, nên $CD = 6$.
+**Đáp án: 6.**
+:::
+:::type Kiểu 5: diện tích bằng cách trừ
+" A regular hexagon with side length 4 is inscribed in a circle. What is the area of the region inside the circle and outside the hexagon?
+1. Lục giác đều gồm 6 tam giác đều cạnh 4, nên bán kính là 4.
+2. Mỗi tam giác: $\frac{\sqrt{3}}{4} \cdot 16 = 4\sqrt{3}$. Sáu cái: $24\sqrt{3}$.
+3. Đường tròn: $16\pi$.
+**Đáp án: $16\pi - 24\sqrt{3}$.**
+:::
+:::sum One-page recap
+- *Greatest possible*: ép mọi số khác xuống mức nhỏ nhất được phép.
+- Pha trộn: viết phương trình cho **chất tan**.
+- Đường tròn: kẻ bán kính, tìm tam giác vuông ẩn.
+:::

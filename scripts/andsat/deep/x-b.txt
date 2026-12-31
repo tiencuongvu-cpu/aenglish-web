@@ -1,0 +1,81 @@
+=== 12-nam-nuoc
+## Năm nước đi trên năm bài thật khó
+:::solve Move 1: Ask for less
+" If $x + \frac{1}{x} = 7$, what is the value of $x^2 + \frac{1}{x^2}$?
+1. Giải $x$ sẽ ra căn xấu. Đề không hỏi $x$.
+2. Bình phương hai vế: $x^2 + 2 + \frac{1}{x^2} = 49$.
+3. $x^2 + \frac{1}{x^2} = 47$.
+**Đáp án: 47.** Bẫy: 49, quên số hạng giữa $2 \cdot x \cdot \frac{1}{x} = 2$.
+:::
+:::solve Move 2: Match the forms
+" The equation $\frac{6x^2 + 11x + k}{2x + 5} = 3x - 2 + \frac{4}{2x + 5}$ is true for all $x \ne -\frac{5}{2}$. What is the value of $k$?
+1. Nhân hai vế với $2x + 5$: $6x^2 + 11x + k = (3x - 2)(2x + 5) + 4$.
+2. Vế phải: $6x^2 + 11x - 10 + 4 = 6x^2 + 11x - 6$.
+3. So hằng số: $k = -6$.
+**Đáp án: −6.** Kiểm tra: hệ số $x$ hai bên cùng là 11.
+:::
+:::solve Move 3: Use the symmetry
+" A quadratic function $f$ has a minimum value of $-8$, and $f(1) = f(9) = 24$. What is $f(7)$?
+1. Đỉnh nằm chính giữa: $x = 5$. Vậy $f(x) = a(x - 5)^2 - 8$.
+2. $f(9) = 16a - 8 = 24$, nên $a = 2$.
+3. $f(7) = 2 \cdot 4 - 8 = 0$.
+**Đáp án: 0.** Và $f(3) = 0$ nữa, lại nhờ đối xứng.
+:::
+:::solve Move 4: Let the parameter vanish
+" In the $xy$-plane, the line $y = mx + 12$ and the line $y = (m + 3)x - 9$ intersect at $(a, b)$, where $m$ is a constant. What is the value of $a$?
+1. $mx + 12 = (m + 3)x - 9$.
+2. Trừ $mx$: $12 = 3x - 9$, nên $x = 7$.
+**Đáp án: 7.** $m$ biến mất. Nếu không thấy ngay, cho $m = 1$ rồi giải: vẫn ra 7.
+:::
+:::solve Move 5: Find what does not change
+" The mean of 12 numbers is 40. After one number is removed, the mean of the remaining 11 numbers is 38. What number was removed?
+1. Thứ nên bám vào là **tổng**: $12 \cdot 40 = 480$.
+2. Tổng còn lại: $11 \cdot 38 = 418$.
+3. $480 - 418 = 62$.
+**Đáp án: 62.**
+:::
+## Khi hai nước đi phải phối hợp
+:::solve Two moves, one problem
+" For the system $ax + 4y = 10$ and $6x + by = 15$, where $a$ and $b$ are constants, there are infinitely many solutions. What is the value of $ab$?
+1. **Match the forms**: hai phương trình là một, tỉ số $\frac{15}{10} = \frac{3}{2}$.
+2. $\frac{3}{2}a = 6$, nên $a = 4$. $\frac{3}{2} \cdot 4 = b$, nên $b = 6$.
+3. $ab = 24$.
+**Đáp án: 24.** **Ask for less**: từ $\frac{6}{a} = \frac{b}{4}$ có ngay $ab = 24$, không cần dùng 10 và 15.
+:::
+:::sum One question for each move
+- Mình đang tìm **nhiều hơn** đề hỏi không?
+- Hai vế có phải là **một** không?
+- Có **trục đối xứng** hay đoạn bằng nhau nào không?
+- Tham số có **mất được** không?
+- Đại lượng nào **đứng yên**?
+:::
+=== 16-module-kho
+## Một module khó, từng phút
+Đây là nhật ký một module Math khó của người nhắm 800. Nhân vật là minh họa, nhưng nhịp này dùng được thật.
+| Phút | Việc |
+| 0 đến 9 | Câu 1 đến 9. Không câu nào quá 75 giây |
+| 9 đến 12 | Câu 10, 11. Câu 12 không thấy đường sau 40 giây: đánh dấu |
+| 12 đến 20 | Câu 13 đến 22. Đánh dấu thêm câu 19 và 22 |
+| 20 đến 23 | Câu 19: đọc lại từ đầu, thấy ngay *infinitely many*. Xong |
+| 23 đến 26 | Câu 12: vẽ bán kính, ra tam giác cân. Xong |
+| 26 đến 30 | Câu 22: thử số dễ cho tham số, tìm được quy luật. Xong |
+| 30 đến 35 | Thay ngược các câu tự điền, đọc lại câu cuối của mọi đề. Bắt được một lỗi đọc *diameter* thành *radius* |
+Lần nhìn thứ hai giải được ba câu mà lần đầu tưởng là không biết.
+:::type Ba kiểu mất điểm ở mức 1500
+| Kiểu | Trông thế nào | Cách chữa |
+| **Careless** | biết làm, sai ở dòng cuối | phép thử 10 giây ở chương 12, làm với **mọi** câu |
+| **Pattern gap** | nhìn lời giải thì "à ra vậy" | ghi dấu hiệu nhận dạng vào sổ lỗi, làm 5 câu cùng dạng trong tuần |
+| **Time** | đúng khi không bấm giờ | luyện 8 câu trong 10 phút, không luyện cả đề |
+Đếm 20 lỗi gần nhất. Kiểu nào nhiều nhất thì tuần này **chỉ** chữa kiểu đó.
+:::
+:::type Khi hoảng giữa giờ
+1. Đặt tay xuống bàn, thở ra chậm một lần. Mất 5 giây.
+2. Bỏ câu đang kẹt. Tìm **một** câu chắc chắn làm được và làm nó.
+3. Tự nhắc: module khó thì **được phép** sai vài câu mà điểm vẫn rất cao.
+Module 2 khó là dấu hiệu bạn đã làm tốt module 1.
+:::
+:::sum Nhớ sau chương này
+- 60 giây chưa có đường: đánh dấu, đi.
+- Quay lại thì đọc **đề**, không đọc nháp cũ.
+- Đổi đáp án khi có bằng chứng, không phải khi lo.
+:::

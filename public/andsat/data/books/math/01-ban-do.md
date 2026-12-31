@@ -1,7 +1,7 @@
 # Bản đồ phần Math
 % part: Phần 1: Nền móng
 % desc: 44 câu, 70 phút, 19 kỹ năng. Toán không khó bằng cách hỏi
-> en The math is mostly familiar. The points are lost in reading the question and in answering something it did not ask.
+> en The math is mostly familiar. The points are lost in reading the question and in answering something it did not ask. || Toán thì phần lớn bạn đã biết. Mất điểm là do đọc đề, và do trả lời thứ đề không hỏi.
 Phần **Math** có hai module, mỗi module 22 câu trong 35 phút. Bạn được dùng máy tính đồ thị Desmos trong suốt phần thi, và có sẵn bảng công thức hình học.
 | Nhóm | Số câu (khoảng) | Kỹ năng | Chương |
 | **Algebra** | 13 đến 15 | Phương trình, đường thẳng, hàm bậc nhất, hệ, bất phương trình | 4 đến 8 |

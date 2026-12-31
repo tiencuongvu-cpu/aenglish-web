@@ -1,6 +1,7 @@
 import { redirect } from "next/navigation";
 import { cache } from "react";
 import { DEMO } from "@/lib/demo/mode";
+import { belongs, currentSchool, schoolClient, type School } from "@/lib/school";
 import { createClient } from "@/lib/supabase/server";
 
 export type Role = "admin" | "teacher" | "student";
@@ -10,6 +11,8 @@ export type Profile = {
   username: string | null;
   role: Role;
   status: "active" | "pending" | "rejected";
+  /** The school this account belongs to (update 040; missing before it). The admin works in both. */
+  school?: School;
 };
 
 /** Students created by a teacher sign in with a username; Supabase needs an email, so we map it. */
@@ -20,7 +23,15 @@ export function loginToEmail(login: string) {
   return v.includes("@") ? v : `${v}@${STUDENT_EMAIL_DOMAIN}`;
 }
 
-export function homeFor(p: Pick<Profile, "role" | "status">) {
+/** ADSAT's own dashboards and waiting page. */
+export function adsatHome(p: Pick<Profile, "role" | "status">) {
+  if (p.role === "student") return p.status === "rejected" ? "/andsat/cho-duyet" : "/andsat/student";
+  if (p.status !== "active") return "/andsat/cho-duyet";
+  return p.role === "admin" ? "/andsat/admin" : "/andsat/teacher";
+}
+
+export function homeFor(p: Pick<Profile, "role" | "status" | "school">) {
+  if (p.role !== "admin" && p.school === "adsat") return adsatHome(p);
   // Students waiting for approval (Vu, 17 Dec 2026) use the free part of the student dashboard while they wait.
   if (p.role === "student" && p.status === "pending") return "/student";
   if (p.status !== "active") return "/pending";
@@ -57,7 +68,8 @@ export const getSessionProfile = cache(async () => {
     const sub = data?.claims?.sub;
     const user = sub ? { id: sub, email: (data?.claims?.email as string | undefined) ?? undefined } : null;
     if (!user) return { supabase, user: null, profile: null };
-    const { data: profile } = await supabase.from("profiles").select("id, full_name, username, role, status").eq("id", user.id).single<Profile>();
+    const { data: profile } = await supabase.from("profiles").select("*").eq("id", user.id).single<Profile>();
+    if (profile && !belongs(profile, await currentSchool())) return { supabase, user: null, profile: null };
     return { supabase, user, profile };
   }
   // Reads the cookie only (the middleware has already refreshed an expiring token).
@@ -68,12 +80,24 @@ export const getSessionProfile = cache(async () => {
   if (!claims?.sub) return { supabase, user: null, profile: null };
   const { data: profile, error } = await supabase
     .from("profiles")
-    .select("id, full_name, username, role, status")
+    .select("*") // "school" comes with update 040; naming it before then would fail
     .eq("id", claims.sub)
     .maybeSingle<Profile>();
   if (error || !profile) return { supabase, user: null, profile: null };
+  // An ADSAT account is not signed in on Aenglish, and the other way round.
+  if (!belongs(profile, await currentSchool())) return { supabase, user: null, profile: null };
   return { supabase, user: { id: claims.sub, email: claims.email }, profile };
 });
+
+/** The admin's client, kept to the school of the page; teachers and students only ever see their own classes. Read once per request. */
+const adminScope = cache(async (hasSchool: boolean) => schoolClient(await createClient(), await currentSchool(), hasSchool));
+export const scoped = async (supabase: Awaited<ReturnType<typeof createClient>>, p: Profile) => (p.role === "admin" ? adminScope(!!p.school) : supabase);
+
+/** For data files that make their own client: the signed-in person's client, kept to this school for the admin. */
+export async function scopedSession() {
+  const { supabase, profile } = await getSessionProfile();
+  return profile ? scoped(supabase, profile) : supabase;
+}
 
 /**
  * Page guard. "teacher" pages also admit the admin (Vu teaches too).
@@ -90,7 +114,7 @@ export async function requireRole(role: Role, opts: { allowPending?: boolean } =
         ? (p.role === "teacher" || p.role === "admin") && p.status === "active"
         : p.role === "admin";
   if (!allowed) redirect(homeFor(p));
-  return { supabase: ctx.supabase, user: ctx.user, profile: p };
+  return { supabase: await scoped(ctx.supabase, p), user: ctx.user, profile: p };
 }
 
 /** Approved student, teacher or admin: may use members-only features (writing marking, saved progress). */

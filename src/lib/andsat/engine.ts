@@ -4,6 +4,8 @@
  */
 import * as engineFile from "../../../public/andsat/js/engine.js";
 import * as contentFile from "../../../public/andsat/js/content.js";
+import longFile from "../../../public/andsat/js/long.js";
+import BOOK_LIST from "../../../public/andsat/data/books/index.json";
 import RW from "../../../public/andsat/data/rw.json";
 
 export type Q = { id: string; sec: "R" | "M"; skill: string; d: "E" | "M" | "H" | "X"; type: string; ans: number; p?: string; q?: string; choices: { t: string; w?: string }[] };
@@ -25,12 +27,17 @@ type Engine = {
   pick(o: SetSpec): string[]; readCode(s: string): SetSpec | null; codeOf(o: SetSpec): string; mocks(): string[];
   merge(a: Progress, b: Progress): Progress; summary(d: Progress): Stats; insight(d: Progress): [kind: string, text: string, skill?: string][]; RW: Q[];
 };
+type Long = { k: string; sec: "R" | "M"; t: string; min: number; ids: string[] };
 type Content = { SKILLS: Record<string, [sec: "R" | "M", domain: string, name: string, note: string]>; CAUSES: string[]; COURSE: { weeks: Week[] }; COURSE15: { weeks: Week[] } };
 
 const pickDefault = <T,>(m: unknown) => ((m as { default?: T }).default ?? m) as T;
 export const Eng = pickDefault<Engine>(engineFile);
 export const Content = pickDefault<Content>(contentFile);
 Eng.setRW(RW as unknown[]);
+/** Timed modules longer and harder than the real test (scripts/andsat/build-long.js). */
+export const LONG = pickDefault<Long[]>(longFile);
+/** The ADSAT books and their chapters, for "read this first" on a class task. */
+export const BOOKS = (BOOK_LIST as { id: string; t: string; ch: { n: string; t: string }[] }[]).filter((b) => b.id !== "gv").map((b) => ({ id: b.id, name: b.t, chapters: b.ch.map((c) => ({ value: `${b.id}-${c.n}`, name: c.t })) }));
 
 export const SKILLS = Content.SKILLS;
 export const CAUSES = Content.CAUSES;
@@ -38,7 +45,7 @@ export const skillName = (s: string) => SKILLS[s]?.[2] ?? s;
 export const LEVEL_VI = ["Chưa đủ dữ liệu", "Yếu", "Đang lên", "Khá", "Vững"];
 export const DIFF_VI: Record<string, string> = { E: "Dễ", M: "Vừa", H: "Khó", X: "Cực khó", MIX: "Trộn", HX: "Khó và cực khó", ALL: "Mọi mức" };
 
-/** What a class task stores in assignments.ielts_item: "set:<code>", "full:3", "rw:3" or "math:5". */
+/** What a class task stores in assignments.ielts_item: "set:<code>", "full:3", "rw:3", "math:5" or "long:R1". */
 export function readItem(item: string): { kind: "code" | "full" | "rw" | "math"; key: string; text: string; max: number } | null {
   const i = item.indexOf(":");
   const [k, v] = [item.slice(0, i), item.slice(i + 1)];
@@ -46,6 +53,10 @@ export function readItem(item: string): { kind: "code" | "full" | "rw" | "math";
     const o = Eng.readCode(v);
     if (!o) return null;
     return { kind: "code", key: v.toUpperCase(), text: `${o.n} câu · ${DIFF_VI[o.diff]} · ${o.skills.map(skillName).join(", ")}`, max: 10 };
+  }
+  if (k === "long") {
+    const x = LONG.find((y) => y.k === v);
+    return x ? { kind: "code", key: `LONG:${x.k}`, text: `${x.t}: ${x.ids.length} câu, ${x.min} phút, khó hơn đề thật`, max: 10 } : null;
   }
   if ((k === "full" || k === "rw") && Eng.mocks().includes(`t${v}`)) return { kind: k, key: v, text: k === "full" ? `Mock test ${v}: 98 câu, 2 giờ 14 phút` : `Reading and Writing ${v}: 54 câu, 64 phút`, max: k === "full" ? 1600 : 800 };
   if (k === "math" && /^([1-9]|1\d|20)$/.test(v)) return { kind: "math", key: v, text: `Đề Toán ${v}: 44 câu, 70 phút`, max: 800 };

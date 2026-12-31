@@ -1,0 +1,250 @@
+feasible|feasibility (n), feasibly (adv), infeasible (adj)|practicable, achievable|impractical, impossible|a feasible plan, technically feasible|A tunnel was technically feasible but far too expensive.|
+affluent|affluence (n), affluently (adv)|prosperous, rich|poor, impoverished|an affluent suburb|The sample came mostly from affluent neighborhoods, which may have skewed the results.|Đừng nhầm *effluent* (nước thải) và *influence*.
+allocate|allocation (n), reallocate (v)|distribute, set aside|withhold|allocate funds to|The city allocated more land to parks than to parking.|
+commerce|commercial (adj, n), commercially (adv)|business, exchange|(không có)|a center of commerce|Commerce between the two ports continued throughout the war.|
+commodity|commodities (số nhiều), commodify (v)|product, article|(không có)|trade in commodities|Salt was once a commodity worth guarding with soldiers.|
+compensate|compensation (n), compensatory (adj)|offset, repay|(không có)|compensate workers for|Large ears compensate for the animal's poor eyesight.|Khoa học hay dùng: **bù lại** một điểm yếu.
+competent|competence (n), competently (adv), incompetent (adj)|able, qualified|incompetent, unskilled|highly competent|The translation is competent but never surprising.|*Competent* là khen **vừa phải**, chưa phải xuất sắc.
+consume|consumption (n), consumer (n), consuming (adj)|eat, use|produce, conserve|consume energy|The furnace consumed a forest's worth of wood each year.|
+deficit|deficient (adj), deficiency (n)|shortfall, lack|surplus|run a deficit|A deficit of sleep affects memory before it affects mood.|
+endeavor|endeavor (v)|attempt, undertaking|idleness|endeavor to do something|Mapping the caves was an endeavor that lasted thirty years.|
+enterprise|enterprising (adj)|project, business|(không có)|a commercial enterprise|What began as a family enterprise now employs thousands.|*Enterprising* là tháo vát, dám làm.
+expenditure|expend (v), expense (n), expensive (adj)|cost, outlay|income, savings|reduce expenditure|Running requires a far greater expenditure of energy than walking.|
+finite|infinite (adj), infinity (n), define (v)|restricted, bounded|infinite, endless|finite resources|Because groundwater is finite, each new well affects its neighbors.|fin là kết thúc: *final, finish, confine*.
+impoverished|impoverish (v), poverty (n)|needy, destitute|wealthy, affluent|impoverished soil|Repeated harvests left the soil impoverished.|
+inflate|inflation (n), inflated (adj)|exaggerate, expand|deflate, reduce|inflate prices, inflated expectations|The company inflated its sales figures to attract buyers.|
+lucrative|lucratively (adv), lucre (n)|well-paid, rewarding|unprofitable|a lucrative trade|The trade in feathers was so lucrative that several species nearly vanished.|
+merchant|merchandise (n), mercantile (adj)|dealer, seller|customer|a cloth merchant|Merchants carried songs as well as silk along the route.|
+obligation|oblige (v), obligatory (adj)|responsibility, commitment|option, freedom|be under an obligation to|The contract placed no obligation on the owner to repair the roof.|
+optimal|optimum (n), optimize (v), optimally (adv)|ideal, most favorable|worst|optimal temperature|The seeds sprout in ten days under optimal conditions.|
+prosperity|prosper (v), prosperous (adj)|affluence, success|poverty, hardship|a period of prosperity|The town's prosperity rested on a single mine.|
+revenue|(số nhiều: revenues)|earnings, proceeds|expenditure|a source of revenue|Ticket sales provide less than a tenth of the museum's revenue.|Trong Toán: *revenue* là doanh thu, *profit* là lãi, bằng doanh thu trừ chi phí.
+stringent|stringency (n), stringently (adv)|rigorous, tough|lenient, loose|stringent rules|Stringent limits on fishing allowed the herring to recover.|
+subsidize|subsidy (n)|support, finance|tax|subsidize farmers|The state subsidized the railway because no company would build it.|
+surplus|surplus (adj)|extra, abundance|shortage, deficit|surplus grain|A surplus of grain allowed some villagers to become full-time potters.|
+vocation|vocational (adj), avocation (n)|profession, occupation|hobby|a sense of vocation|For her, teaching was not a job but a vocation.|voc là gọi: nghề như **tiếng gọi**.
+assimilate|assimilation (n)|integrate, take in|separate; reject|assimilate information|The language assimilated hundreds of words from its neighbors.|
+communal|community (n), commune (n), communally (adv)|public, collective|private, individual|a communal kitchen|The village had one communal oven, lit twice a week.|
+convention|conventional (adj), unconventional (adj)|practice, tradition; meeting|innovation|break with convention|By convention, the hero of such tales never gives his name.|Trong bài văn học: **quy ước** của một thể loại.
+cosmopolitan|cosmopolitanism (n)|sophisticated, international|provincial, insular|a cosmopolitan outlook|The port's cosmopolitan population spoke eleven languages.|
+demographic|demography (n), demographics (n)|population-related|(không có)|a demographic shift|Demographic changes, not new laws, emptied the schools.|dem là dân: *democracy, epidemic*.
+diaspora|diasporic (adj)|dispersion, emigrants|homeland|members of the diaspora|Cooks in the diaspora adapted the dish to local vegetables.|
+disparity|disparate (adj), parity (n)|gap, imbalance|equality, parity|income disparity|The disparity between urban and rural clinics has narrowed.|Nghĩa hẹp hơn *difference*: chênh lệch **không công bằng**.
+egalitarian|egalitarianism (n), equality (n)|democratic, fair|hierarchical, elitist|egalitarian principles|In this egalitarian band, no hunter may boast about his catch.|
+elite|elitism (n), elitist (adj)|the best, aristocracy|masses, commoners|a small elite|Books were a luxury of the elite until paper became cheap.|
+ethnic|ethnicity (n), ethnically (adv)|racial, cultural|(không có)|ethnic diversity|The valley is home to four ethnic groups with distinct styles of weaving.|
+folklore|folk (n), folkloric (adj), folklorist (n)|tradition, myths|(không có)|in folklore|In local folklore, the lake was dug by a jealous giant.|
+hierarchy|hierarchical (adj), hierarchically (adv)|pecking order, ladder|equality|a strict hierarchy|Hens establish a hierarchy within hours of meeting.|
+hospitable|hospitality (n), inhospitable (adj)|friendly, favorable|hostile, inhospitable|a hospitable climate|Few places are less hospitable to life than this salt plain.|Khoa học: môi trường *hospitable* là **thuận lợi cho sự sống**.
+integrate|integration (n), integral (adj), disintegrate (v)|unite, incorporate|separate, segregate|fully integrate|The new wing is well integrated with the original building.|
+kinship|kin (n), akin (adj)|family relationship, affinity|(không có)|bonds of kinship|She felt a kinship with writers who had died centuries before.|
+marginalize|margin (n), marginal (adj), marginalization (n)|sideline, push aside|include, empower|be marginalized by|Histories of the era marginalize the women who printed its books.|Đẩy ra **lề** (margin).
+norm|normal (adj), normative (adj)|rule, average|exception|deviate from the norm|Marriage at sixteen was not the norm, as records show.|
+ostracize|ostracism (n)|shun, reject|welcome, accept|ostracize someone for|The scientist was ostracized for doubting a famous colleague.|
+prejudice|prejudiced (adj), prejudicial (adj)|preconception, intolerance|fairness, tolerance|a prejudice against|Editors' prejudice against women led her to use a man's name.|pre + judge: phán xét **trước** khi biết.
+rite|ritual (n, adj)|ritual, ceremony|(không có)|perform a rite|The rite marks the end of the fishing season.|
+secular|secularism (n), secularize (v)|worldly, lay|religious, sacred|secular music|The choir performs both sacred and secular music.|
+stereotype|stereotypical (adj), stereotype (v)|oversimplification, cliché|individual reality|challenge a stereotype|The novel begins with stereotypes and then overturns them one by one.|
+stigma|stigmatize (v)|disgrace, dishonor|honor|the stigma attached to|The campaign reduced the stigma attached to the disease.|
+urban|urbanize (v), urbanization (n), suburban (adj)|metropolitan, city|rural|urban areas|Urban foxes are bolder than their rural relatives.|Cặp trái nghĩa: *urban* và *rural*.
+vernacular|vernacular (adj)|native tongue, dialect|formal or learned language|a vernacular language|He shocked scholars by writing philosophy in the vernacular instead of Latin.|
+aesthetic|aesthetics (n), aesthetically (adv)|visual, artistic|practical, functional|an aesthetic choice|The choice of stone was aesthetic, not practical.|
+abstract|abstraction (n), abstractly (adv)|conceptual, nonrepresentational|concrete, representational|an abstract concept|Children learn concrete words long before abstract ones.|Danh từ *an abstract* là **bản tóm tắt** nghiên cứu.
+emulate|emulation (n)|copy, model oneself on|(không có)|try to emulate|Young composers emulated his harmonies but not his discipline.|Bắt chước vì **ngưỡng mộ**.
+hackneyed|(không có dạng khác)|clichéd, stale|fresh, original|a hackneyed phrase|Even a hackneyed phrase can come alive in the mouth of the right character.|
+restrained|restrain (v), restraint (n), unrestrained (adj)|understated, moderate|excessive, unrestrained|restrained elegance|Her restrained prose makes the final outburst more shocking.|Với nghệ thuật là **lời khen**: tiết chế.
+nuance|nuanced (adj)|shade, fine distinction|(không có)|a nuanced view|The biography offers a nuanced view of a man usually called a monster.|*A nuanced view* là cái nhìn nhiều chiều, trái với *simplistic*.
+acoustic|acoustics (n), acoustically (adv)|sound-related, unamplified|electric|acoustic signals|Whales rely on acoustic signals because light fades quickly in water.|
+avant-garde|avant-gardist (n)|groundbreaking, radical|traditional, conventional|an avant-garde composer|The avant-garde theater had no stage and sold no tickets.|
+choreograph|choreography (n), choreographer (n)|compose, plan|improvise|carefully choreographed|She choreographed the dance for performers who could not hear the music.|
+connoisseur|(số nhiều: connoisseurs)|authority, specialist|novice, amateur|a wine connoisseur|Only a connoisseur could tell the copy from the original.|Đọc /ˌkɑːnəˈsɜːr/.
+contemporary|contemporaneous (adj), temporary (adj)|current; living at the same time|ancient, outdated|contemporary art|Her contemporaries ignored her; later readers did not.|Bẫy: *Shakespeare's contemporaries* là người **cùng thời Shakespeare**, không phải người thời nay.
+derivative|derive (v), derivation (n)|imitative, secondhand|original, innovative|highly derivative|Critics called the symphony derivative, pointing to melodies borrowed from older works.|
+discordant|discord (n), accord (n)|harsh, conflicting|harmonious|a discordant note|One discordant fact spoils the whole theory.|cord là tim: *accord* đồng lòng, *discord* bất hòa.
+ensemble|(số nhiều: ensembles)|company, band|soloist|a chamber ensemble|The ensemble plays without a conductor.|
+flamboyant|flamboyance (n), flamboyantly (adv)|extravagant, colorful|modest, restrained|a flamboyant costume|His flamboyant clothes drew attention away from his weak voice.|
+genre|generic (adj)|category, kind|(không có)|define a genre|The novel helped define the genre of detective fiction.|Đọc /ˈʒɑːnrə/.
+improvise|improvisation (n), improvised (adj)|ad-lib, invent|rehearse, plan|an improvised shelter|The crew improvised a sail from blankets.|
+innovative|innovate (v), innovation (n), innovator (n)|inventive, groundbreaking|conventional, derivative|a highly innovative design|The design was innovative for its time, though it looks ordinary now.|nov là mới: *novel, novice, renovate*.
+masterpiece|master (n), masterly (adj)|masterwork, triumph|failure|regarded as a masterpiece|The unfinished painting is now regarded as her masterpiece.|
+medium|media (số nhiều), mediate (v)|material, means|(không có)|an artist's medium|Clay was his favorite medium because it forgave mistakes.|Số nhiều *media*.
+mural|muralist (n), intramural (adj)|fresco, wall art|(không có)|a mural depicting|The mural was painted over twice and rediscovered by accident.|
+ornate|ornately (adv), ornament (n), adorn (v)|elaborate, lavish|plain, austere|ornate carvings|The ornate door contrasts with the plain hall behind it.|
+repertoire|repertory (n)|stock, range|(không có)|add to one's repertoire|A male wren adds new songs to its repertoire each year.|
+vibrant|vibrancy (n), vibrate (v), vibrantly (adv)|energetic, bright|dull, lifeless|a vibrant community|A vibrant market now fills the once empty square.|
+virtuoso|virtuosity (n), virtuosic (adj)|expert, prodigy|beginner, amateur|a virtuoso performance|The concerto was written to test even a virtuoso.|
+didactic|didactically (adv), didacticism (n)|moralizing, educational|purely entertaining|overly didactic|The fable is so didactic that children skip to the pictures.|Với tác phẩm nghệ thuật thường mang ý **chê**: lên lớp.
+embellish|embellishment (n)|adorn, elaborate|simplify, tell plainly|embellish the truth|Each teller embellished the tale until the fish became a whale.|bell là đẹp: *belle*.
+prosaic|prose (n), prosaically (adv)|commonplace, dull|poetic, imaginative|a prosaic detail|The truth was more prosaic: the ship had simply run out of water.|
+allegory|allegorical (adj), allegorically (adv)|parable, fable|literal account|read as an allegory|Many read the tale of the farm as an allegory of revolution.|
+anecdote|anecdotal (adj)|tale, story|statistical data|an amusing anecdote|The evidence is anecdotal: a few stories, but no measurements.|*Anecdotal evidence* là bằng chứng **yếu**, dựa trên vài câu chuyện.
+connotation|connote (v), denotation (n)|undertone, association|denotation, literal meaning|negative connotations|"Cheap" and "inexpensive" differ in connotation, not in meaning.|
+critique|critic (n), critical (adj), criticize (v)|analysis, evaluation|(không có)|a detailed critique|The essay is a critique of the idea that progress is always good.|*Critique* là phân tích đánh giá, không nhất thiết là chê.
+epic|epic (n), epically (adv)|heroic, monumental|small-scale|an epic journey|The film turns a walk to school into an epic journey.|
+excerpt|excerpt (v)|extract, selection|whole work|a brief excerpt|The excerpt omits the sentence that changes everything.|
+figurative|figure (n), figuratively (adv)|symbolic, nonliteral|literal|a figurative meaning|In its figurative sense, "harvest" means any reward for work.|Trong hội họa, *figurative* là vẽ **có hình thật**, trái với abstract.
+genius|ingenious (adj), geniuses (số nhiều)|talent, prodigy|mediocrity|a musical genius|Her genius lay in knowing what to leave out.|
+irony|ironic (adj), ironically (adv)|sarcasm, paradox|sincerity|a cruel irony|The irony is that the lock kept out only its owner.|
+literal|literally (adv), literalness (n)|word-for-word, factual|figurative|a literal translation|A literal translation would make the proverb meaningless.|
+memoir|memory (n), memorable (adj)|autobiography, recollections|fiction|in her memoir|In her memoir, the pilot admits that she was afraid of heights.|
+motif|motive (cùng gốc)|pattern, element|(không có)|a decorative motif|The motif of the locked door appears in every chapter.|
+narrative|narrate (v), narrator (n), narration (n)|account, tale|(không có)|a compelling narrative|The official narrative leaves out the strike.|
+parody|parody (v), parodist (n)|imitation, caricature|serious work|write a parody|The song is a parody of patriotic anthems.|
+prose|prosaic (adj)|writing, text|poetry, verse|plain prose|Her prose is so rhythmic that critics call it poetry.|
+protagonist|antagonist (n)|hero, lead|antagonist, villain|the unnamed protagonist|The protagonist never learns what the reader knows from page one.|
+rhetoric|rhetorical (adj), rhetorically (adv)|oratory, eloquence|plain speech|empty rhetoric|Behind the rhetoric of freedom lay a quarrel about taxes.|*Rhetorical question* là câu hỏi không cần trả lời.
+satire|satirical (adj), satirize (v), satirist (n)|ridicule, parody|serious praise|a biting satire|The satire was so subtle that its target thanked the author.|
+sentimental|sentiment (n), sentimentality (n), sentimentally (adv)|nostalgic, mushy|unemotional, cynical|overly sentimental|The letters are tender without being sentimental.|Với tác phẩm: thường **chê** là ủy mị.
+stanza|(số nhiều: stanzas)|verse, section|(không có)|a four-line stanza|Each stanza ends with the same question.|
+transcend|transcendent (adj), transcendence (n)|exceed, rise above|fall short of|transcend its origins|The best folk songs transcend the place where they were made.|
+whimsical|whim (n), whimsy (n), whimsically (adv)|fanciful, quirky|serious, practical|a whimsical design|The architect added whimsical windows shaped like fish.|
+ubiquitous|ubiquity (n), ubiquitously (adv)|omnipresent, universal|rare, scarce|become ubiquitous|Plastic is so ubiquitous that it has been found in polar ice.|Đọc /juːˈbɪkwɪtəs/.
+pervasive|pervade (v), pervasively (adv)|prevalent, penetrating|limited, contained|a pervasive influence|The influence of the comics is pervasive in his later paintings.|Lan khắp, **thấm vào** mọi chỗ.
+prevalent|prevalence (n), prevail (v), prevailing (adj)|common, current|rare, uncommon|increasingly prevalent|The disease is most prevalent in regions with standing water.|
+predominant|predominate (v), predominance (n), predominantly (adv)|principal, dominant|minor, secondary|the predominant color|Although oak is common, pine is the predominant tree.|
+unprecedented|precedent (n), precede (v)|unparalleled, extraordinary|familiar, usual|on an unprecedented scale|The museum allowed unprecedented access to its archives.|un + precedent: chưa có **tiền lệ**.
+sporadic|sporadically (adv)|irregular, scattered|constant, regular|sporadic fighting|Contact between the islands was sporadic until the airfield was built.|
+solitary|solitude (n), solitarily (adv)|lone, single|social, gregarious|a solitary animal|Tigers are solitary except when raising young.|sol là một mình: *solo, desolate*.
+novel|novelty (n), novel (n)|new, innovative|familiar, conventional|a novel approach|The team took a novel approach: it asked the children.|Bẫy kinh điển: tính từ *novel* là **mới lạ**, không phải tiểu thuyết.
+mundane|mundanely (adv)|everyday, dull|extraordinary, exciting|a mundane routine|Her photographs find drama in mundane objects such as spoons.|
+atypical|typical (adj), type (n), atypically (adv)|abnormal, uncharacteristic|typical, normal|be atypical of|The poem is atypical of her work: it rhymes.|a- là không.
+commonplace|common (adj)|everyday, routine|unusual, rare|a commonplace event|Air travel became commonplace within a single generation.|
+conventional|convention (n), conventionally (adv)|standard, orthodox|unconventional, original|conventional methods|Conventional wisdom held that the desert had always been empty.|*Conventional wisdom* là điều **ai cũng tin**, và bài đọc sắp bác bỏ nó.
+customary|custom (n), customarily (adv), accustomed (adj)|traditional, habitual|unusual|the customary greeting|It was customary to leave a cup of rice at the door.|
+endemic|endemically (adv), epidemic (n), pandemic (n)|native, local|foreign, introduced|an endemic species|Most of the island's plants are endemic: they grow nowhere else.|
+exotic|exoticism (n), exotically (adv)|unfamiliar, tropical|native, familiar|exotic animals|To northern readers, a lemon was as exotic as a parrot.|
+extraordinary|ordinary (adj), extraordinarily (adv)|exceptional, astonishing|ordinary, usual|extraordinary talent|The letters are extraordinary for their honesty.|extra là ngoài: ngoài mức bình thường.
+infrequent|infrequently (adv), frequency (n)|uncommon, occasional|frequent, common|relatively infrequent|Eclipses are infrequent enough to be remembered for a lifetime.|
+intermittent|intermittently (adv), intermission (n)|irregular, on-and-off|continuous, constant|intermittent rain|Radio contact was intermittent and finally ceased.|
+peculiar|peculiarity (n), peculiarly (adv)|unusual, distinctive|ordinary, common|a peculiar custom|The custom is peculiar to a single valley.|*Peculiar to* nghĩa là **chỉ có ở**, không phải kỳ lạ.
+rampant|rampantly (adv)|uncontrolled, widespread|controlled, limited|rampant corruption|Speculation was rampant in the weeks before the crash.|
+singular|singularly (adv), singularity (n)|exceptional, remarkable|ordinary, common|a singular talent|He had a singular gift for making enemies of friends.|Trong bài đọc: **phi thường, độc nhất**, không phải "số ít".
+sparse|sparsely (adv), sparseness (n)|scattered, scanty|dense, abundant|sparsely populated|Records from the period are sparse and often contradictory.|
+unconventional|convention (n), unconventionally (adv)|original, eccentric|conventional, orthodox|an unconventional career|Her unconventional method began with the last page.|
+uncanny|uncannily (adv)|strange, mysterious|normal, ordinary|an uncanny resemblance|The robot's smile bore an uncanny resemblance to its maker's.|
+widespread|spread (v)|prevalent, common|limited, local|widespread concern|Despite widespread belief, the wall cannot be seen from the moon.|
+trivial|trivia (n), triviality (n), trivialize (v)|minor, insignificant|important, significant|a seemingly trivial detail|A seemingly trivial detail, the direction of the shadow, revealed the forgery.|
+peripheral|periphery (n), peripherally (adv)|minor, marginal|central, essential|a peripheral role|The war is peripheral to the story, which is really about a friendship.|Trong Toán, *perimeter* (chu vi) cùng gốc: vòng ngoài.
+superficial|superficially (adv), superficiality (n)|surface, cursory|deep, thorough|a superficial understanding|The two buildings are superficially similar but were built for opposite purposes.|
+redundant|redundancy (n), redundantly (adv)|repetitive, superfluous|necessary, essential|make something redundant|The second sentence is redundant because the first already says it.|
+central|center (n), centrally (adv), centralize (v)|main, principal|peripheral, minor|play a central role|Water is central to the city's history and to its myths.|
+crucial|crucially (adv), crux (n)|critical, essential|unimportant, trivial|play a crucial role|The crucial question is not who built the tower but why.|
+dispensable|dispense (v), indispensable (adj)|expendable, nonessential|indispensable, essential|regard as dispensable|No scene in the play is dispensable.|*Dispense with* là bỏ đi, *dispense* là phân phát.
+eminent|eminence (n), eminently (adv)|renowned, prominent|unknown, obscure|an eminent surgeon|The theory was dismissed by an eminent geologist, and so by everyone else.|Phân biệt *eminent* (lỗi lạc) và *imminent* (sắp xảy ra).
+extraneous|extraneously (adv)|unrelated, unnecessary|relevant, essential|extraneous information|Remove any extraneous detail and the pattern becomes clear.|Trong Toán: *extraneous solution* là **nghiệm ngoại lai**.
+fundamental|fundamentally (adv), foundation (n)|essential, underlying|secondary, superficial|a fundamental difference|The two schools share fundamental beliefs but argue about details.|
+imperative|imperative (n), imperatively (adv)|vital, urgent|optional|it is imperative that|It is imperative that the sample be kept cold.|Ngữ pháp: *imperative that* + động từ **nguyên mẫu**.
+inconsequential|consequence (n), consequential (adj)|insignificant, trivial|important, consequential|seemingly inconsequential|An inconsequential remark at dinner led to the invention.|
+indispensable|indispensably (adv), dispense (v)|vital, necessary|dispensable, unnecessary|an indispensable tool|Bees are indispensable to the orchards of the valley.|
+integral|integrate (v), integrity (n), integrally (adv)|fundamental, necessary|optional, peripheral|be integral to|The silence is integral to the music.|
+irrelevant|irrelevance (n), relevant (adj), irrelevantly (adv)|unconnected, immaterial|relevant, pertinent|completely irrelevant|The painter's private life is irrelevant to the value of the work.|Đáp án sai hay gặp: đúng sự thật nhưng *irrelevant* với claim.
+momentous|moment (n), momentously (adv)|significant, historic|trivial, insignificant|a momentous event|No one present realized how momentous the meeting would prove.|Phân biệt *momentary* (chốc lát).
+paramount|(không có dạng khác)|foremost, chief|least important|be paramount|In a desert town, access to water is paramount.|
+pivotal|pivot (n, v)|crucial, decisive|minor, unimportant|play a pivotal role|The letter proved pivotal: without it, the case would have been lost.|
+primary|primarily (adv), prime (adj)|chief, principal|secondary|the primary reason|Diaries are primary sources; textbooks are secondary ones.|*Primary source* là tư liệu **gốc**, từ thời đó.
+prominent|prominence (n), prominently (adv)|leading, conspicuous|obscure, unknown|play a prominent role|A prominent scar on the statue's hand helped identify it.|
+renowned|renown (n)|celebrated, acclaimed|unknown, obscure|world-renowned|The village is renowned for its bells.|
+significant|significance (n), significantly (adv), signify (v)|considerable, meaningful|insignificant, minor|statistically significant|The drug had a significant effect in older patients only.|Trong nghiên cứu: *significant* là khác biệt **khó do ngẫu nhiên**, chưa chắc là lớn.
+subordinate|subordination (n), subordinate (v, n)|inferior, lesser|superior, primary|a subordinate role|In his operas, words are subordinate to melody.|Ngữ pháp: *subordinate clause* là mệnh đề phụ.
+trifling|trifle (n)|insignificant, petty|important, serious|a trifling sum|The sum was trifling, but the insult was not.|
+vital|vitality (n), vitally (adv)|crucial, indispensable|unimportant, optional|play a vital role|Fungi play a vital role in returning nutrients to the soil.|
+ample|amplify (v), amply (adv), amplitude (n)|abundant, plentiful|insufficient, meager|ample time|The critics had ample time to reply and did not.|
+approximate|approximately (adv), approximation (n), approximate (v)|estimated, inexact|exact, precise|an approximate date|The date is approximate: the tree could have been cut a decade earlier.|
+aggregate|aggregation (n), aggregate (adj, v)|sum, whole|individual part|aggregate data|In aggregate, the small gifts exceeded the grant.|Số liệu gộp (*aggregate*) có thể che mất khác biệt giữa các nhóm.
+colossal|colossus (n), colossally (adv)|gigantic, enormous|tiny|a colossal statue|Moving the colossal statue required two hundred oxen.|
+comprehensive|comprehend (v), comprehensively (adv)|thorough, exhaustive|partial, incomplete|a comprehensive survey|No comprehensive history of the region exists.|Phân biệt *comprehensible* (dễ hiểu).
+considerable|considerably (adv), consider (v)|substantial, sizable|slight, negligible|a considerable amount of|The device saves a considerable amount of water.|Phân biệt *considerate* (chu đáo).
+copious|copiously (adv)|plentiful, profuse|scant, meager|copious notes|She took copious notes and never looked at them again.|
+disproportionate|disproportionately (adv), proportion (n)|unequal, excessive|proportionate, balanced|a disproportionate share|A tenth of the species receives a disproportionate share of the attention.|
+dearth|(không có dạng khác)|lack, shortage|abundance, surplus|a dearth of evidence|A dearth of evidence has not prevented a flood of theories.|
+excessive|excess (n), exceed (v), excessively (adv)|immoderate, undue|moderate, insufficient|excessive use of|Excessive watering kills more houseplants than neglect does.|
+exponential|exponentially (adv), exponent (n)|rapidly growing|gradual, linear|grow exponentially|At first the growth was exponential; later it slowed.|Trong Toán: **nhân** cùng một số mỗi bước, $y = ab^x$.
+extensive|extend (v), extensively (adv), extent (n)|broad, large-scale|limited, narrow|extensive damage|She made extensive changes to the second act.|
+incremental|increment (n), incrementally (adv)|step-by-step, gradual|sudden, drastic|an incremental change|Science advances by incremental steps more often than by leaps.|
+infinite|infinity (n), infinitely (adv), finite (adj)|limitless, boundless|finite, limited|infinite patience|The supply seemed infinite until the last tree fell.|
+marginal|margin (n), marginally (adv), marginalize (v)|minimal, negligible|substantial, major|of marginal interest|The new method is only marginally faster than the old one.|
+minuscule|(không viết là miniscule)|microscopic, minute|enormous, huge|minuscule handwriting|He filled the margins with minuscule handwriting.|Có gốc *minus*: viết với chữ **u**.
+minute|minutely (adv), minutiae (n)|microscopic, detailed|enormous|minute differences|Minute scratches on the teeth reveal what the animal ate.|Tính từ đọc /maɪˈnuːt/, khác với phút /ˈmɪnɪt/.
+multitude|multiple (adj), multitudinous (adj)|mass, host|handful, few|a multitude of reasons|A multitude of small errors can hide one large one.|
+myriad|a myriad of (n)|innumerable, numerous|few, limited|a myriad of|The reef shelters myriad creatures no larger than a grain of rice.|
+nominal|nominally (adv), nominate (v)|symbolic, minimal|actual; substantial|the nominal leader|He was the nominal head of the expedition, but his wife planned it.|nom là tên: **chỉ trên danh nghĩa**, hoặc giá tượng trưng.
+paucity|(không có dạng khác)|scarcity, dearth|abundance, plethora|a paucity of data|The paucity of data makes any conclusion doubtful.|
+plethora|(không có dạng khác)|abundance, surplus|shortage, dearth|a plethora of choices|A plethora of guidebooks describe the city; few describe its people.|
+profuse|profusion (n), profusely (adv)|abundant, lavish|sparse, scant|bleed profusely, in profusion|Wildflowers grew in profuse disorder along the track.|
+sufficient|suffice (v), sufficiency (n), insufficient (adj)|adequate, ample|insufficient, inadequate|sufficient evidence|Heat alone is not sufficient to explain the cracks.|Logic: *necessary* (cần) khác *sufficient* (đủ).
+substantial|substance (n), substantially (adv), substantiate (v)|considerable, significant|insubstantial, minor|a substantial number of|A substantial number of the letters remain unread.|
+precede|precedent (n), preceding (adj), unprecedented (adj)|go before, lead to|follow, succeed|the preceding paragraph|A long silence preceded her answer.|Phân biệt *proceed* (tiến hành).
+subsequent|subsequently (adv), sequence (n)|following, later|previous, prior|in subsequent years|Subsequent studies failed to find the same effect.|sequ là theo sau: *sequence, consequence*.
+anticipate|anticipation (n), unanticipated (adj)|foresee, predict|be surprised by|widely anticipated|The essay anticipates objections and answers them in advance.|Còn nghĩa: **đi trước thời đại**: *his designs anticipated modern ones*.
+obsolete|obsolescence (n), obsolescent (adj)|outmoded, antiquated|current, modern|become obsolete|The map was obsolete before it was printed.|
+antecedent|antecedent (adj)|precursor, predecessor|consequence, successor|the antecedents of|The antecedents of the modern novel include letters and travel diaries.|Ngữ pháp: *antecedent* là danh từ mà **đại từ thay thế**.
+antiquated|antique (n), antiquity (n)|old-fashioned, obsolete|modern, up-to-date|an antiquated system|The antiquated heating system failed every January.|
+belated|belatedly (adv), late (adj)|delayed, overdue|early, prompt|belated recognition|The scientist received belated recognition at the age of eighty.|
+brevity|brief (adj), abbreviate (v)|conciseness, terseness|length, verbosity|the brevity of|The brevity of the report suggests that little had been found.|brev là ngắn.
+chronological|chronology (n), chronologically (adv)|sequential, in order|random, out of order|arrange chronologically|The letters are arranged by subject rather than in chronological order.|
+concurrent|concurrently (adv), concur (v)|simultaneous, coexisting|successive|concurrent events|The rise of the novel was concurrent with the growth of cheap printing.|
+decade|decimal (cùng gốc)|ten-year period|(không có)|decades later|It took a decade to translate the poem and an hour to read it.|
+era|(số nhiều: eras)|age, period|(không có)|mark the end of an era|The closing of the mill marked the end of an era.|
+imminent|imminence (n), imminently (adv)|impending, near|distant, remote|an imminent threat|Animals fled the island as if they knew that the eruption was imminent.|
+inception|incipient (adj)|start, origin|end, conclusion|from its inception|From its inception, the magazine refused advertising.|
+incipient|incipiently (adv), inception (n)|emerging, developing|mature, final|incipient signs of|The doctor recognized the incipient signs of the disease.|
+initiate|initiation (n), initiative (n), initial (adj)|begin, launch|finish, conclude|initiate a conversation|The farmers, not the government, initiated the project.|
+interim|interim (n)|provisional, temporary|permanent|an interim report|An interim report was issued while the inquiry continued.|
+interval|(số nhiều: intervals)|gap, period|(không có)|a brief interval|The geyser erupts at intervals of about ninety minutes.|Trong Toán: **khoảng** giá trị.
+nascent|nascence (n), renascent (adj)|emerging, budding|mature, established|a nascent industry|The nascent film industry borrowed its actors from the stage.|nasc, nat là sinh ra.
+postpone|postponement (n)|put off, defer|bring forward, advance|postpone indefinitely|The launch was postponed three times because of wind.|
+predecessor|successor (n), decease (cùng gốc)|precursor, antecedent|successor|unlike its predecessor|Unlike its predecessor, the second telescope could see through dust.|
+premature|prematurely (adv), mature (adj)|hasty, untimely|late, timely|it would be premature to|It would be premature to call the treatment a success.|Cách nói **thận trọng** của tác giả khi bằng chứng chưa đủ.
+prolong|prolonged (adj), prolongation (n), long (adj)|lengthen, extend|shorten, curtail|a prolonged silence|Cold storage prolongs the life of the film.|
+simultaneous|simultaneously (adv), simultaneity (n)|coinciding, synchronous|successive, separate|a simultaneous translation|The two discoveries were nearly simultaneous but wholly independent.|
+successive|succession (n), successively (adv), succeed (v)|sequential, in a row|simultaneous, alternating|on successive days|Each successive edition dropped a few more of the original poems.|Phân biệt *successful* (thành công).
+precarious|precariously (adv), precariousness (n)|unstable, insecure|secure, stable|a precarious position|The miners led a precarious life, one collapse away from ruin.|
+tedious|tedium (n), tediously (adv)|dull, monotonous|interesting, exciting|tedious work|Counting the seeds was tedious but necessary.|
+futile|futility (n), futilely (adv)|useless, vain|effective, fruitful|prove futile|All attempts to raise the ship proved futile.|
+ominous|omen (n), ominously (adv)|menacing, foreboding|promising, auspicious|ominous clouds|The first line sounds cheerful, but the music beneath it is ominous.|
+detrimental|detriment (n), detrimentally (adv)|damaging, injurious|beneficial, helpful|a detrimental effect|Bright light is detrimental to old paper.|
+adversity|adverse (adj), adversary (n)|misfortune, trouble|good fortune, prosperity|in the face of adversity|The novel shows a family united by adversity and divided by success.|
+arduous|arduously (adv), arduousness (n)|strenuous, tiring|easy, effortless|an arduous climb|The arduous task of sorting the fragments fell to two students.|
+burdensome|burden (n, v), unburden (v)|onerous, taxing|light, easy|a burdensome tax|Small shops found the new forms especially burdensome.|
+catastrophe|catastrophic (adj), catastrophically (adv)|calamity, tragedy|blessing, success|an environmental catastrophe|The flood was a catastrophe for the town and a gift to archaeologists.|
+cumbersome|encumber (v), cumbersomely (adv)|unwieldy, awkward|handy, manageable|cumbersome equipment|Early cameras were so cumbersome that they traveled by cart.|
+daunting|daunt (v), dauntless (adj), undaunted (adj)|discouraging, formidable|encouraging, easy|a daunting task|The size of the archive is daunting even to experienced scholars.|
+dilemma|(số nhiều: dilemmas)|predicament, quandary|solution|face a dilemma|The doctor's dilemma was whether to treat the few or warn the many.|di là hai: kẹt giữa **hai** lựa chọn đều dở.
+dire|direly (adv)|terrible, urgent|good, mild|in dire need of|The warning was dire: without repairs, the dam would not last the winter.|
+exacting|exact (adj, v), exactingly (adv)|rigorous, challenging|easy, lenient|an exacting teacher|The potter was so exacting that he smashed nine bowls out of ten.|
+formidable|formidably (adv)|intimidating, daunting|weak, easy|a formidable challenge|The mountains formed a formidable barrier to trade.|
+grueling|gruelingly (adv)|exhausting, punishing|easy, relaxing|a grueling journey|After a grueling march of three weeks, only half the group remained.|
+hazardous|hazard (n), hazardously (adv)|risky, perilous|safe|a hazardous journey|Painters of the time worked with hazardous pigments made from lead.|
+jeopardize|jeopardy (n)|threaten, put at risk|protect, safeguard|jeopardize the future of|One careless visitor could jeopardize paintings that have lasted thirty thousand years.|
+lethal|lethally (adv), lethality (n)|fatal, deadly|harmless|potentially lethal|The mushroom is lethal even in small amounts.|
+onerous|onerously (adv), onus (n)|burdensome, taxing|easy, light|onerous duties|Tenants paid an onerous rent of half their harvest.|
+peril|perilous (adj), imperil (v), perilously (adv)|hazard, risk|safety, security|at one's peril|Sailors knew the perils of the strait and paid for a guide.|
+plight|(không có dạng khác)|predicament, trouble|good fortune|draw attention to the plight of|The photographs drew attention to the plight of the farmworkers.|
+predicament|(số nhiều: predicaments)|plight, dilemma|solution|find oneself in a predicament|The hero escapes one predicament only to fall into another.|
+treacherous|treachery (n), treacherously (adv)|hazardous; disloyal|safe; loyal|treacherous ice|The path is beautiful in spring and treacherous in winter.|Hai nghĩa: **nguy hiểm ngầm** và **phản bội**.
+vulnerable|vulnerability (n), invulnerable (adj)|exposed, defenseless|invulnerable, protected|be vulnerable to attack|Coastal cities are especially vulnerable to rising seas.|
+compelling|compel (v), compellingly (adv), compulsion (n)|persuasive, forceful|weak, unconvincing|a compelling argument|The most compelling evidence comes from the ship's own bell.|
+versatile|versatility (n)|flexible, multipurpose|limited, inflexible|a versatile actor|Bamboo is versatile: it can be a pipe, a scaffold, or a meal.|vers là xoay: *reverse, diverse*.
+tangible|tangibly (adv), intangible (adj)|palpable, real|intangible, abstract|tangible evidence|The project produced few tangible results in its first year.|tang là chạm: *tangent* là tiếp tuyến, đường **chạm** vào.
+ameliorate|amelioration (n)|better, relieve|worsen, exacerbate|ameliorate the situation|New windows ameliorated the heat but not the noise.|Cặp trái nghĩa hay gặp: *ameliorate* và *exacerbate*.
+accomplish|accomplishment (n), accomplished (adj)|attain, complete|fail, abandon|a major accomplishment|She accomplished in a year what the committee had not in ten.|*An accomplished pianist* là nghệ sĩ giỏi.
+adept|adeptly (adv), adeptness (n)|expert, proficient|clumsy, inept|be adept at|Crows are adept at opening containers that puzzle dogs.|Phân biệt *adapt* (thích nghi), *adopt* (nhận).
+advantageous|advantage (n), advantageously (adv)|favorable, profitable|disadvantageous, harmful|an advantageous position|A dark coat is advantageous in snow only when predators are absent.|
+beneficial|benefit (n, v), beneficially (adv), beneficiary (n)|favorable, advantageous|harmful, detrimental|mutually beneficial|The arrangement was beneficial to the bank and ruinous to its clients.|
+capitalize on|capital (n)|take advantage of, exploit|miss, neglect|capitalize on an opportunity|The shop capitalized on the parade by selling flags.|
+effective|effect (n), effectively (adv), ineffective (adj)|successful, potent|ineffective, useless|highly effective|A short warning proved more effective than a long one.|Phân biệt *affect* (v, tác động) và *effect* (n, tác dụng).
+efficacy|efficacious (adj)|potency, success|ineffectiveness|test the efficacy of|The efficacy of the vaccine fell after six months.|
+efficient|efficiency (n), efficiently (adv), inefficient (adj)|productive, economical|inefficient, wasteful|energy-efficient|The new engine is more efficient, but it is also harder to repair.|*Effective* là đạt kết quả; *efficient* là **ít tốn** mà đạt.
+expedite|expedient (adj), expeditious (adj)|hasten, accelerate|delay, hinder|expedite delivery|To expedite the search, the area was divided into squares.|ped là chân: gỡ chân ra, trái với *impede*.
+fruitful|fruitfully (adv), fruitless (adj), fruition (n)|productive, rewarding|fruitless, futile|a fruitful partnership|The partnership of poet and painter was brief but fruitful.|
+instrumental|instrument (n), instrumentally (adv)|influential, helpful|unhelpful, irrelevant|play an instrumental role in|A retired nurse was instrumental in finding the lost records.|
+overcome|overcame (quá khứ)|surmount, defeat|yield to, surrender|be overcome by emotion|To overcome her shyness, she read her poems to the cows.|
+potent|potency (n), potential (adj), impotent (adj)|strong, forceful|weak, ineffective|a potent mixture|Smell is a potent trigger of memory.|
+practical|practicality (n), practically (adv), impractical (adj)|realistic, functional|impractical, theoretical|for practical purposes|The design is beautiful but not practical in a rainy country.|*Practically* thường nghĩa là **gần như**.
+proficient|proficiency (n), proficiently (adv)|competent, adept|incompetent, unskilled|language proficiency|Within a year the boys were proficient in the new language.|
+remedy|remedy (v), remedial (adj)|solution, treatment|harm, cause|a simple remedy|The remedy proved worse than the disease.|
+resourceful|resource (n), resourcefulness (n), resourcefully (adv)|ingenious, enterprising|helpless|a resourceful cook|A resourceful gardener turns fallen leaves into soil.|
+streamline|streamlined (adj)|make efficient, simplify|complicate|a streamlined process|The new form streamlined applications that had taken weeks.|
+surpass|unsurpassed (adj), surpassing (adj)|outdo, exceed|fall short of|surpass all others|By 1900, the student had surpassed her teacher in fame.|
+surmount|insurmountable (adj), mount (v)|conquer, get over|be defeated by|surmount a barrier|The bridge's builders surmounted problems that had defeated two earlier teams.|*Insurmountable* là không thể vượt qua.
+utilize|utilization (n), utility (n), utilitarian (adj)|employ, make use of|waste, ignore|fully utilize|The roof utilizes rainwater to cool the rooms below.|*Utilitarian* là thực dụng, không trang trí.

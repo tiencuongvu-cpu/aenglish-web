@@ -6,10 +6,12 @@
  * is the same whether or not an account matched, so nobody can use this page to find accounts.
  */
 import { redirect } from "next/navigation";
+import { adsatReset, BRAND } from "@/lib/andsat/mail";
 import { contactEmailOf } from "@/lib/contact-email";
 import { DEMO } from "@/lib/demo/mode";
 import { mailReady, sendMail } from "@/lib/mail";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
+import { adsatHome } from "@/lib/andsat/site";
 import { getSessionProfile, homeFor } from "@/lib/auth";
 import { allowForm, HOUR } from "@/lib/ops/rate-limit";
 
@@ -35,6 +37,7 @@ async function findAccount(v: string): Promise<string | null> {
 
 export async function requestPasswordReset(_prev: unknown, formData: FormData): Promise<Result> {
   const v = String(formData.get("login") ?? "").trim().toLowerCase().slice(0, 254);
+  const asked = formData.get("site") === "andsat";
   if (!v) return { error: "Type your email or username." };
   if (DEMO) return { ok: `Demo mode: no email is sent. ${SAME}` };
   // Per visitor as well as per account (below), so nobody can use this form to send lots of emails.
@@ -46,19 +49,22 @@ export async function requestPasswordReset(_prev: unknown, formData: FormData): 
     const since = new Date(Date.now() - 3600_000).toISOString();
     const { count } = await admin.from("password_reset_log").select("id", { count: "exact", head: true }).eq("user_id", id).gte("sent_at", since);
     if ((count ?? 0) >= PER_HOUR) return { ok: SAME };
-    const [{ data: u }, { data: p }] = await Promise.all([admin.auth.admin.getUserById(id), admin.from("profiles").select("full_name, username, contact_email").eq("id", id).maybeSingle()]);
+    const [{ data: u }, { data: p }] = await Promise.all([admin.auth.admin.getUserById(id), admin.from("profiles").select("*").eq("id", id).maybeSingle()]);
+    // The link and the email are the account's own school's, whichever page it was asked on.
+    const dsat = p?.school && p.role !== "admin" ? p.school === "adsat" : asked;
     const authEmail = u?.user?.email ?? null;
     const to = contactEmailOf(p as { contact_email?: string | null } | null, authEmail);
     if (!authEmail || !to || !mailReady()) return { ok: SAME };
     const { data: link, error } = await admin.auth.admin.generateLink({ type: "recovery", email: authEmail });
     const token = link?.properties?.hashed_token;
     if (error || !token) return { ok: SAME };
-    const url = `${SITE}/auth/confirm?token_hash=${encodeURIComponent(token)}&type=recovery`;
+    const url = `${SITE}/auth/confirm?token_hash=${encodeURIComponent(token)}&type=recovery${dsat ? "&site=andsat" : ""}`;
     const name = String(p?.full_name ?? "").trim().split(/\s+/).pop() || "there";
     const who = p?.username ? ` (username ${p.username})` : "";
     const text = `Hi ${name},\n\nSomeone asked to set a new password for your Aenglish account${who}. To do it, open this link within one hour:\n${url}\n\nIf it wasn't you, you can ignore this email: your password stays the same.\n\nAenglish`;
     const html = `<div style="font-family:Arial,sans-serif;max-width:560px;margin:auto;line-height:1.6;color:#1c1917"><p>Hi ${esc(name)},</p><p>Someone asked to set a new password for your Aenglish account${esc(who)}. To do it, press the button within one hour.</p><p><a href="${url}" style="display:inline-block;background:#1c1917;color:#fff;padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:bold">Set a new password</a></p><p>If it wasn't you, you can ignore this email: your password stays the same.</p><p style="color:#78716c;font-size:12px">Aenglish</p></div>`;
-    const r = await sendMail(to, "Set a new password for Aenglish", text, html);
+    const vi = dsat ? adsatReset(String(p?.full_name ?? ""), (p?.username as string | null) ?? null, url) : null;
+    const r = vi ? await sendMail(to, vi.subject, vi.text, vi.html, undefined, BRAND) : await sendMail(to, "Set a new password for Aenglish", text, html);
     if (r.sent) await admin.from("password_reset_log").insert({ user_id: id });
   } catch (e) {
     console.error("password reset:", e instanceof Error ? e.message : e);
@@ -76,5 +82,5 @@ export async function setNewPassword(_prev: unknown, formData: FormData): Promis
   const supabase = await createClient();
   const { error } = await supabase.auth.updateUser({ password });
   if (error) return { error: /same/i.test(error.message) ? "That is your old password. Please choose a new one." : "The password could not be changed. Ask for a new link and try again." };
-  redirect(`${homeFor(profile)}?password=changed`);
+  redirect(formData.get("site") === "andsat" ? adsatHome(profile) : `${homeFor(profile)}?password=changed`);
 }

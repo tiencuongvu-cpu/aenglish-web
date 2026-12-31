@@ -2,31 +2,28 @@ import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
 import { missingLesson } from "@/lib/lesson-404";
+import { SCHOOL_HEADER, schoolOfPath } from "@/lib/school-path";
 
-const PRIVATE = ["/teacher", "/student", "/admin", "/andsat/teacher", "/andsat/student", "/andsat/admin"];
-
-/** Working in ADSAT's signed-in pages marks the browser, so shared pages show ADSAT's header and menu (src/lib/andsat/site.ts). */
-function markSite(path: string, res: NextResponse) {
-  if (/^\/andsat\/(teacher|student|admin)/.test(path)) res.cookies.set("site", "andsat", { path: "/", sameSite: "lax", httpOnly: true });
-  return res;
-}
+const PRIVATE = ["/teacher", "/student", "/admin", "/andsat/teacher", "/andsat/student", "/andsat/admin", "/andsat/buoi-hoc", "/andsat/lop", "/andsat/tai-khoan"];
 
 export async function middleware(request: NextRequest) {
   const path = request.nextUrl.pathname;
+  // Which school this page belongs to (src/lib/school.ts). Always written here, so a visitor can't choose it.
+  request.headers.set(SCHOOL_HEADER, schoolOfPath(path));
   // The book's print view only exists while scripts/build-ielts-book.mjs runs (BOOK_PRINT=1).
   if (path.startsWith("/book-print") && process.env.BOOK_PRINT !== "1") return new NextResponse("Not found", { status: 404 });
   const login = path.startsWith("/andsat") ? "/andsat/login" : "/login";
   const isPrivate = PRIVATE.some((p) => path.startsWith(p));
   if (DEMO) {
     if (isPrivate && !request.cookies.get(DEMO_COOKIE)) return NextResponse.redirect(new URL(login, request.url));
-    return markSite(path, NextResponse.next());
+    return NextResponse.next({ request });
   }
   // Visitors who never signed in have no Supabase cookie: nothing to refresh, so don't call Supabase at all.
   const hasSession = request.cookies.getAll().some((c) => c.name.startsWith("sb-") && c.name.includes("auth-token"));
   if (!hasSession) {
     if (isPrivate) return NextResponse.redirect(new URL(login, request.url));
     // Signed-in authors and the admin may still open a draft or scheduled lesson (its preview).
-    return (await missingLesson(request, path)) ?? NextResponse.next();
+    return (await missingLesson(request, path)) ?? NextResponse.next({ request });
   }
   let response = NextResponse.next({ request });
   const supabase = createServerClient(
@@ -59,7 +56,7 @@ export async function middleware(request: NextRequest) {
     url.pathname = login;
     return NextResponse.redirect(url);
   }
-  return markSite(path, response);
+  return response;
 }
 
 export const config = {

@@ -32,7 +32,7 @@ export default async function AdminClasses() {
                     <td className="py-3 pr-4 whitespace-nowrap">{who.get(c.teacher_id ?? "") ?? "Chưa có"}</td>
                     <td className="py-3 pr-4 whitespace-nowrap">{m.length} em, {m.filter((x) => week(map.get(x.id)?.stats).n).length} em học tuần này</td>
                     <td className="py-3 pr-4 font-mono tracking-widest">{c.join_code}</td>
-                    <td className="py-3 whitespace-nowrap"><Link href={`/teacher/classes/${c.id}/schedule`} className="font-bold text-brand-700 underline">Lịch</Link> · <Link href={`/admin/classes#${c.id}`} className="font-bold text-brand-700 underline">Sửa, xóa</Link></td>
+                    <td className="py-3 whitespace-nowrap">{[["lich", "Lịch"], ["hoc-phi", "Học phí"], ["cai-dat", "Cài đặt"]].map(([t, l]) => <Link key={t} href={`/andsat/teacher/classes/${c.id}/${t}`} className="mr-3 font-bold text-brand-700 underline">{l}</Link>)}</td>
                   </tr>
                 );
               })}

@@ -181,93 +181,106 @@ P The novelist told interviewers that she never planned her plots and was "as su
 - misunderstood by the people who printed them. || Câu nói rõ ràng, không hiểu lầm được.
 E Có kế hoạch rõ mà nói là không: bà tự dựng hình ảnh.
 #INF H
-P For most of the twentieth century, linguists who wished to record a dying language sought out its oldest speakers. The method had an unintended result. Older speakers, eager to be of use, offered the forms that they had learned as children and avoided the mixtures that they used at home every day. The grammars that linguists produced may therefore describe ______
+P For most of the twentieth century, linguists who wished to record a dying language sought out its oldest speakers. The method had an unintended result. Older speakers, eager to be of use, offered the forms that they had learned as children and avoided the mixtures that they used at home every day. When a linguist caught a borrowed word in passing and asked about it, the speaker would often apologize and supply an older one. Linguists, for their part, were pleased to have it, since they had come for the old language and not for the new. The grammars that linguists produced may therefore describe ______
 + a purer form of the language than anyone was actually speaking.
 - a form of the language that only children had ever used. || Dạng học lúc nhỏ, nhưng là của người lớn thời đó dạy.
 - a mixture of languages that older speakers were ashamed to use. || Chính sự pha trộn đã bị giấu đi, nên không có trong sách.
-- a language that the linguists themselves had already learned. || Không có thông tin.
+- a version of the language that no speaker had ever learned. || Người già đã học dạng này từ nhỏ.
 E Người già đưa dạng "chuẩn", giấu dạng pha trộn dùng hằng ngày: sách ngữ pháp thuần hơn thực tế.
+K Hỏi: cái gì vào sách, cái gì bị giữ lại? Vào sách là dạng cũ thuần; bị giấu là dạng pha trộn đang dùng thật.
 #INF H
-P In 1920, a town's newspaper began to print the names of people who paid their taxes late. Late payments fell by half within a year, and other towns copied the idea. In the largest city of the region, however, publishing the names had no effect at all. The contrast suggests that the policy works by means of shame, a force that depends on ______
+P In 1920, a town's newspaper began to print the names of people who paid their taxes late. Late payments fell by half within a year, and other towns copied the idea with similar results, even where the fine for paying late was trivial. Officials who had predicted that nobody would care about so small a thing were obliged to admit that they had been wrong. In the largest city of the region, however, publishing the names had no effect at all. The contrast suggests that the policy works by means of shame, a force that depends on ______
 + being known to those who read the list.
 - owing a large amount of money in taxes. || Số tiền không được nhắc tới.
 - reading the newspaper on a regular basis. || Quan trọng là NGƯỜI KHÁC đọc và biết mình.
 - living in a town that has only one newspaper. || Số tờ báo không phải điểm khác được nêu.
 E Thị trấn nhỏ ai cũng biết nhau; thành phố lớn đọc tên cũng không biết là ai.
+K Hai nơi khác nhau ở điểm nào? Thị trấn và thành phố lớn. Rồi hỏi: xấu hổ cần điều gì mà thành phố lớn không có?
 #INF H
-P The physicist Lise Meitner kept careful files, and historians have relied on them. Yet they note a gap. For the months of 1938 in which she fled Germany and worked out, by letter, the explanation of nuclear fission, her own files contain little, while those of her correspondents are full of her letters. The gap in Meitner's files is best understood not as evidence that she did little in those months but as ______
+P The physicist Lise Meitner kept careful files, and historians have relied on them. Yet they note a gap. For the months of 1938 in which she fled Germany and worked out, by letter, the explanation of nuclear fission, her own files contain little, while those of her correspondents are full of her letters. A reader who saw only the first set might suppose that she had withdrawn from the work. She had left Berlin in haste, with two small suitcases, and for some time she had no laboratory of her own. The gap in Meitner's files is best understood not as evidence that she did little in those months but as ______
 + a consequence of the circumstances in which she was then living.
 - a sign that she wished to hide her part in the discovery. || Thư của bà đầy trong hồ sơ người khác, không giấu gì.
 - a reason to doubt what her correspondents later claimed. || Hồ sơ của họ có thư thật.
 - a mistake made by the historians who sorted the papers. || Không có thông tin về lỗi sắp xếp.
 E Đang chạy trốn thì khó giữ hồ sơ. Thư ở nơi người nhận chứng minh bà làm việc nhiều.
+K "Not as evidence that... but as": đáp án phải là một cách giải thích KHÁC cho chỗ trống. Manh mối đã cho sẵn: "she fled Germany".
 #INF H
-P It is widely assumed that people donate to disaster relief according to need. Economists who compared donations after dozens of disasters found that the number of people affected explained little. The number of minutes that a disaster occupied on the evening news explained a great deal. And news coverage, in turn, fell sharply whenever a major sporting event was under way. A disaster's victims may thus receive less help simply because ______
+P It is widely assumed that people donate to disaster relief according to need. Economists who compared donations after dozens of disasters found that the number of people affected explained little. The number of minutes that a disaster occupied on the evening news explained a great deal. The donors themselves, asked for their reasons, spoke of the suffering and never of the coverage. Most would probably have denied that it had influenced them. And news coverage, in turn, fell sharply whenever a major sporting event was under way. A disaster's victims may thus receive less help simply because ______
 + of when the disaster happened to occur.
 - of where the donors happened to be living. || Không nói về nơi ở của người cho.
 - the number of victims was reported inaccurately. || Số nạn nhân ít ảnh hưởng tới tiền quyên góp.
 - donors spent their money on sporting events. || Bẫy: sự kiện thể thao chiếm thời lượng tin, không phải chiếm tiền.
 E Trùng sự kiện thể thao, ít lên tin, ít tiền: do thời điểm.
+K Nối chuỗi: sự kiện thể thao, ít tin, ít tiền. Đầu chuỗi là gì? Là lúc thảm họa xảy ra.
 #INF H
-P Trees record the seasons in their rings, a wide ring for a good year and a narrow one for a bad. A violin attributed to a master who died in 1737 was examined by a specialist, who matched the pattern of rings in its wood with that of trees from the same mountain region. The outermost ring in the wood had formed in 1750. The specialist concluded that the violin ______
+P Trees record the seasons in their rings, a wide ring for a good year and a narrow one for a bad. A violin attributed to a master who died in 1737 was examined by a specialist, who matched the pattern of rings in its front, which had never been replaced, with that of trees from the same mountain region, a method that can date each ring to a single year. The family that owned the instrument had a letter praising its tone and a label bearing the master's name. The outermost ring in the wood had formed in 1750. The specialist concluded that the violin ______
 + could not have been made by the master.
 - must have been made in the year 1750. || Cây có thể bị đốn sau 1750, và gỗ còn phải phơi.
-- must have been repaired after the master's death. || Có thể, nhưng cả tấm gỗ được khớp; kết luận chắc là không phải ông làm.
+- must have been repaired after the master's death. || Mặt đàn là gỗ gốc, "never been replaced", nên sửa chữa không giải thích được vòng gỗ năm 1750.
 - could not have come from the mountain region. || Vân gỗ khớp với vùng đó.
 E Cây còn sống năm 1750, mà ông mất 1737. Bẫy là "đúng năm 1750": chỉ biết SAU 1750.
+K Vòng ngoài cùng chỉ cho biết cây bị đốn SỚM NHẤT là năm đó. Tách "không thể trước 1750" khỏi "đúng năm 1750".
 #INF H
-P Two groups of volunteers were asked to estimate the length of a river. The first was asked beforehand whether it was longer or shorter than 200 kilometers; the second, whether it was longer or shorter than 5,000. The first group's estimates were far lower than the second's, even among volunteers who had been told that the number in the question was chosen by spinning a wheel. The influence of the number, then, does not depend on ______
+P Two groups of volunteers were asked to estimate the length of a river. The first was asked beforehand whether it was longer or shorter than 200 kilometers; the second, whether it was longer or shorter than 5,000. The first group's estimates were far lower than the second's, even among volunteers who had been told that the number in the question was chosen by spinning a wheel. Several of these volunteers remarked that the wheel had been a waste of time. The influence of the number, then, does not depend on ______
 + a belief that it carries information.
 - the volunteers' having heard it beforehand. || Họ đều nghe trước; đó là điều kiện để có ảnh hưởng.
 - a difference between the two groups' numbers. || Chính khác biệt này tạo ra kết quả.
 - the volunteers' ability to make an estimate. || Không bàn khả năng.
 E Biết con số do quay bánh xe (vô nghĩa) mà vẫn bị ảnh hưởng.
+K Chi tiết "even among volunteers who had been told" loại bỏ một điều kiện. Điều kiện nào? Việc tin rằng con số có nghĩa.
 #INF H
-P The city's oldest cookbook, printed in 1747, instructs readers to roast meat "until it is enough" and to add flour "as you see good." Modern cooks find the book maddening. Its first readers, who had stood beside a stove since childhood, evidently did not. The book was reprinted seventeen times. Its instructions seem vague today because the author assumed that her readers ______
+P The city's oldest cookbook, printed in 1747, instructs readers to roast meat "until it is enough" and to add flour "as you see good." A recipe for cake fails to mention an oven. Modern cooks find the book maddening. Its first readers, who had stood beside a stove since childhood, evidently did not. They seem to have bought it, to have used it, and to have bought it again for their daughters. The book was reprinted seventeen times. Its instructions seem vague today because the author assumed that her readers ______
 + already possessed much of the knowledge that a modern book would supply.
 - would be cooking on stoves that were quite unlike the ones used today. || Bếp khác không giải thích vì sao lời dặn mơ hồ.
 - would complain if the instructions were longer than they were used to. || Không có thông tin.
 - already owned one of the earlier printings of the same cookbook. || In lại nhiều lần cho thấy bán chạy, không phải lý do viết mơ hồ.
 E Người đọc xưa đứng bếp từ nhỏ nên không cần chỉ rõ.
+K "Its first readers... evidently did not": vì sao họ không thấy khó? Lý do nằm giữa hai dấu phẩy: đứng bếp từ nhỏ.
 #INF H
-P A species of cricket sings to attract mates, but its song also attracts a deadly fly. On one island, about ninety percent of males now have flat wings that make no sound. The change took fewer than twenty generations. Silent males still find mates, by waiting near the few that sing. If the singing males were to disappear entirely, one would expect that the silent males ______
+P A species of cricket sings to attract mates, but its song also attracts a deadly fly. On one island, about ninety percent of males now have flat wings that make no sound, the result of a mutation that in most places would have been a disaster. The change took fewer than twenty generations. Silent males still find mates, by waiting near the few that sing. They profit, in other words, from a song that they do not pay for. If the singing males were to disappear entirely, one would expect that the silent males ______
 + would lose the advantage that silence now gives them.
 - would soon begin to produce sounds with flat wings. || Cánh phẳng không phát ra tiếng.
 - would attract a larger number of the deadly flies. || Im lặng thì ruồi không tìm được.
 - would find mates more easily, having no rivals left. || Họ dựa vào con hát để gặp con cái.
 E Im lặng chỉ có lợi khi còn vài con hát để nhờ. Hết con hát thì không gặp được con cái.
+K Con im lặng được lợi nhờ con hát. Bỏ con hát đi thì lợi thế đó còn không? Kiểm điều kiện của lợi thế.
 #INF H
-P The museum's portrait of an unknown woman was long dated to about 1600 because of her costume, whose high collar was fashionable then. Recently a scholar noted that provincial sitters sometimes wore garments handed down by relatives, and that the painter's method of preparing his canvas is not recorded anywhere before 1625. The costume, she argues, tells us ______
+P The museum's portrait of an unknown woman was long dated to about 1600 because of her costume, whose high collar was fashionable then. Recently a scholar noted that provincial sitters sometimes wore garments handed down by relatives, and that the painter's method of preparing his canvas is not recorded anywhere before 1625. The sitter's name, if it was ever written on the frame, was lost when the frame was replaced. Comparisons of style, to which earlier experts had appealed, point in no clear direction. The costume, she argues, tells us ______
 + only that the portrait was not painted before such collars were worn.
-- only that the woman came from a wealthy family in the capital. || Học giả nói tới người ở tỉnh.
+- only that the sitter did not come from the provinces. || Học giả gợi ý ngược lại: người ở tỉnh có thể mặc áo được truyền lại.
 - exactly when the portrait was painted but not who the sitter was. || Trang phục không cho năm chính xác nữa.
 - nothing about when the collar in the portrait was first in fashion. || Mốt cổ áo năm 1600 không bị nghi ngờ.
 E Áo có thể mặc nhiều năm sau, nên chỉ cho mốc sớm nhất, không cho mốc muộn nhất.
+K Trang phục cho mốc SỚM NHẤT (không thể trước khi mốt có), không cho mốc muộn nhất (áo truyền lại). Tìm đáp án chỉ khẳng định một phía.
 #INF H
-P Surveys find that people who own dogs walk more than people who do not. Before recommending dogs as a cure for inactivity, though, one should recall that nobody is assigned a dog. Those who dislike walking may be reluctant to get one in the first place. To learn whether dogs make people walk more, researchers would do better to compare ______
+P Surveys find that people who own dogs walk more than people who do not. The difference, about twenty minutes a day, holds for the young and the old, in cities and in the country. Before recommending dogs as a cure for inactivity, though, one should recall that nobody is assigned a dog. Those who dislike walking may be reluctant to get one in the first place. An illness that keeps a person indoors may also keep a person from owning anything that must be taken out. To learn whether dogs make people walk more, researchers would do better to compare ______
 + the same people's habits before and after they acquired a dog.
 - the habits of dog owners with those of people who own cats. || Vẫn là người tự chọn vật nuôi.
 - the habits of people who own large dogs and small ones. || Vẫn có sự tự chọn.
 - the number of dogs in cities where people walk a great deal. || Vẫn là tương quan.
 E Vấn đề là người thích đi bộ mới nuôi chó. So cùng một người trước và sau thì loại được.
+K "Nobody is assigned a dog": người ta tự chọn. Phép so tốt phải loại được sự tự chọn, tức là so một người với chính họ.
 #INF H
-P The committee that chose the prize for best invention of 1905 passed over a flying machine. Its report explains why: several members doubted that any such machine had flown, since no newspaper of standing had described the event, and the inventors themselves had asked reporters to stay away for fear of being copied. The inventors' caution, ironically, had ______
+P The committee that chose the prize for best invention of 1905 passed over a flying machine. Its report explains why: several members doubted that any such machine had flown, since no newspaper of standing had described the event, and the inventors themselves had asked reporters to stay away for fear of being copied. A rival whose machine had risen a few feet before a large crowd was praised in the same report for his openness. He received a medal, a dinner, and a sum of money that he spent on a larger machine, which did not fly. The inventors' caution, ironically, had ______
 + cost them the credit that it was meant to protect.
-- persuaded the committee that the machine was unsafe. || Họ nghi nó chưa từng bay, không phải nguy hiểm.
+- led other inventors to work in the same secrecy. || Không có thông tin; đối thủ còn được khen vì cởi mở.
 - allowed other inventors to build the same machine. || Không có thông tin ai chép được.
 - led newspapers to praise the machine without proof. || Báo chí không viết gì.
 E Giấu để giữ công, vì giấu nên không ai tin: mất công trạng.
+K Chữ ironically báo kết quả ngược với mục đích. Mục đích: giữ công cho mình. Kết quả ngược: mất công.
 #INF H
-P Glaciers carry stones frozen into their undersides, and these scratch the bedrock in the direction that the ice is moving. In one valley, geologists found two sets of scratches: a deep set running north to south, and a fine set running east to west that cuts across the first. The simplest explanation is that ice passed through the valley ______
+P Glaciers carry stones frozen into their undersides, and these scratch the bedrock in the direction that the ice is moving. In one valley, geologists found two sets of scratches: a deep set running north to south, and a fine set running east to west that cuts across the first. The deep set must have taken far longer to form. The simplest explanation is that ice passed through the valley ______
 + from north to south or the reverse, and later along an east–west line.
 - from east to west or the reverse, and later along a north–south line. || Vết đông–tây cắt NGANG vết kia nên phải có sau.
 - in a single direction that turned gradually from the north to the east. || Đổi hướng dần sẽ cho vết cong, không phải hai bộ cắt nhau.
 - in both directions at once, as two glaciers met and joined together. || Vết này đè lên vết kia nên không cùng lúc.
 E Vết cắt lên trên là vết đến sau.
+K Sâu hay nông không cho biết trước hay sau. Vết nào CẮT NGANG vết nào mới cho biết: vết cắt lên là vết đến sau.
 #INF H
-P The biographer had access to every letter that the general wrote to his wife but to none that she wrote to him; he had burned them, he told a friend, "out of respect." The resulting book portrays a marriage in which one person explains and the other is explained to. Readers should bear in mind that this impression may reflect ______
+P The biographer had access to every letter that the general wrote to his wife but to none that she wrote to him; he had burned them, he told a friend, "out of respect." The resulting book portrays a marriage in which one person explains and the other is explained to. More than one reviewer has called the wife a shadow. Readers should bear in mind that this impression may reflect ______
 + which letters survived rather than how the couple conversed.
 - how the couple conversed rather than what they really felt. || Đoạn nói về mất một nửa cuộc trao đổi.
 - the general's opinion of his wife rather than the biographer's. || Bất cân xứng là do thư cô bị đốt.
 - the biographer's dislike of the general rather than the letters. || Không có dấu hiệu ghét.
 E Chỉ còn thư của một người nên trông như chỉ có một người nói.
+K Hỏi: bằng chứng nào bị thiếu? Thư của vợ. Ấn tượng một chiều có thể do thiếu thư, không phải do đời thật một chiều.

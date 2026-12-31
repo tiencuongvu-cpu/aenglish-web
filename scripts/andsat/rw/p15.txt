@@ -295,72 +295,96 @@ N Her prize-winning work, on powerful laser pulses, was part of her doctoral res
 N She described it in a paper published in 1985.
 N The method is now used in laser eye surgery.
 N She was the third woman to win the physics prize; the first was Marie Curie, in 1903.
+N She shared the prize with Gérard Mourou, who had supervised her research, and Arthur Ashkin.
+N The method is called chirped pulse amplification.
+N She was a student at the University of Rochester at the time.
 Q The student wants to emphasize the length of time between Strickland's work and its recognition by the Nobel committee. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Strickland received the Nobel Prize in 2018 for work that she had described in a paper 33 years earlier.
 - Strickland, whose work was recognized in 2018, was only the third woman to win since Curie did in 1903. || Khoảng thời gian khác: giữa các nhà khoa học nữ.
-- Strickland carried out her prize-winning work on powerful laser pulses as part of her doctoral research. || Không có mốc nào.
+- Strickland, who won the Nobel Prize in 2018, had done her prize-winning work as part of her doctoral research. || Có hai thời điểm nhưng không cho biết cách nhau bao lâu.
 - Strickland's method, which she described in 1985, is now used by surgeons in operations on the eye. || Từ công trình tới ứng dụng, không tới giải thưởng.
-E 1985 tới 2018 là 33 năm. Bẫy B cũng có hai năm nhưng đo khoảng khác.
+E 1985 tới 2018 là 33 năm. Bẫy nhắc năm 1903 cũng có hai mốc, nhưng đo khoảng cách giữa hai nhà khoa học nữ.
+K "Length of time" cần hai mốc của ĐÚNG hai việc: bài báo 1985 và giải thưởng 2018.
 #SYN H
 N Historians have long debated why the Maya left many of their cities in the ninth century.
 N Paleoclimatologist David Hodell studied mud from the bottom of a lake.
 N Layers of gypsum in the mud form when water evaporates in dry periods.
 N The thickest gypsum layers date to between 800 and 1000.
 N Some cities far from the lake were not abandoned in this period.
+N Wars between Maya cities also became more frequent in the ninth century.
+N The lake lies in the north of the Yucatán Peninsula.
+N Hodell and his colleagues published their findings in 1995.
 Q The student wants to use Hodell's evidence to support a possible explanation for the departures while acknowledging a limitation. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Gypsum in lake mud suggests that drought drove people from Maya cities, though some distant cities were not abandoned.
 - Gypsum in lake mud shows that the driest period fell between 800 and 1000, when many Maya cities were abandoned. || Có giải thích, thiếu hạn chế.
 - Historians have debated why the Maya left their cities, and some cities far from the lake were not abandoned at all. || Có hạn chế, thiếu bằng chứng của Hodell.
-- Hodell studied mud from the bottom of a lake, although gypsum forms in mud only when the water evaporates. || "Although" ở đây không phải hạn chế thật.
+- Hodell found that the thickest gypsum dates to between 800 and 1000, although wars also became more frequent then. || Có một ý ngược, nhưng không nói thạch cao cho biết điều gì về việc bỏ thành phố.
 E Hai yêu cầu: giải thích có bằng chứng (thạch cao, hạn hán) + hạn chế (vài thành phố không bị bỏ).
+K Đếm yêu cầu: (1) bằng chứng của Hodell, (2) lời giải thích, (3) hạn chế. Chấm từng đáp án theo ba ô.
 #SYN H
 N Novelist Italo Calvino published Invisible Cities in 1972.
 N In it, Marco Polo describes 55 cities to the emperor Kublai Khan.
 N The cities are grouped under 11 themes, such as memory and desire.
 N Near the end, Polo suggests that all of the cities are versions of Venice.
 N Architects often cite the book as an inspiration.
+N The novel was first published in Italian.
+N Calvino was born in Cuba in 1923 and grew up in Italy.
+N The descriptions are short; many of them fill only a page or two.
 Q The student wants to describe the book's structure to an audience unfamiliar with it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Italo Calvino's Invisible Cities consists of Marco Polo's descriptions of 55 cities, grouped under 11 themes.
 - Italo Calvino's Invisible Cities, which was published in 1972, is often cited by architects as an inspiration. || Nói ảnh hưởng, không nói cấu trúc.
 - Near the end of Invisible Cities, Polo suggests that the cities he has described are all versions of Venice. || Nội dung, lại lộ ý cuối.
 - The 11 themes, which include memory and desire, are used to group the 55 cities that Polo has described. || Đúng cấu trúc nhưng người chưa biết sách sẽ không hiểu đang nói về cuốn nào.
 E Structure (55 thành phố, 11 chủ đề) + người chưa biết (tên sách, tác giả).
+K Hai yêu cầu: cấu trúc, và người đọc CHƯA biết sách. Đáp án không nói đó là sách gì thì hỏng yêu cầu hai.
 #SYN H
 N Two teams studied how sea stars respond to warmer water.
 N Team A kept sea stars in tanks for two weeks and found that they ate more mussels in warmer water.
 N Team B watched sea stars on a rocky shore for five years.
 N Team B found that they ate fewer mussels in warm years, because many had died.
 N Both teams studied the same species.
+N Neither team knew of the other's work.
+N Team A gave its sea stars as many mussels as they could eat.
+N The shore that Team B watched was in Canada.
 Q The student wants to explain why the teams' results differed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Team A measured feeding over only two weeks, whereas Team B's five years included the deaths that warm water caused.
 - Team A found that sea stars ate more mussels in warmer water, whereas Team B found that they ate fewer in warm years. || Nêu khác biệt, không giải thích.
 - Team A and Team B both studied the same species of sea star, and both of them recorded how many mussels it ate. || Điểm giống, càng làm khác biệt khó hiểu.
 - Team A kept its sea stars in tanks, whereas Team B, whose study was longer, watched sea stars on a rocky shore. || Khác cách làm nhưng chưa nối tới vì sao kết quả khác.
 E "Why": thời gian ngắn chưa kịp thấy sao biển chết; năm năm thì thấy.
+K "Explain why" khác "describe how". Đáp án phải nêu khác biệt trong cách làm VÀ vì sao nó đổi kết quả.
 #SYN H
 N The word "nice" comes from the Latin nescius, meaning "ignorant."
 N In the 1300s, it meant "foolish" in English.
 N By the 1500s, it could mean "precise" or "careful."
 N By the late 1700s, it commonly meant "pleasant."
 N Linguists call a shift toward a more positive meaning "amelioration."
+N Not every word shifts in this way: "silly" once meant "blessed."
+N The opposite shift, toward a more negative meaning, is called "pejoration."
+N Shifts of both kinds usually take several generations.
 Q The student wants to use the word "nice" to illustrate the concept of amelioration. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + In a case of amelioration, or a shift toward a more positive meaning, "nice" went from meaning "foolish" to meaning "pleasant."
 - Linguists, who study how the meanings of words change over the centuries, call a shift toward a more positive meaning "amelioration." || Có khái niệm, không có ví dụ nice.
 - The word "nice," which comes from a Latin word meaning "ignorant," has had several different meanings in English since the 1300s. || Không nhắc khái niệm, không rõ chiều tốt lên.
 - In the 1500s, the word "nice" could mean either "precise" or "careful," which shows that a word may have more than one meaning. || Minh họa đa nghĩa, không phải amelioration.
 E Phải có khái niệm + định nghĩa + chiều từ xấu (foolish) tới tốt (pleasant).
+K Muốn minh họa một khái niệm: tên khái niệm, nghĩa của nó, và ví dụ đi đúng chiều (xấu tới tốt).
 #SYN H
 N Sociologist W. E. B. Du Bois prepared about 60 hand-drawn charts for the Paris Exposition of 1900.
 N The charts showed the progress of Black Americans since the end of slavery.
 N They used bold colors and unusual shapes, such as spirals.
 N Designers today note their resemblance to modern art of the 1920s.
 N The charts are kept in the Library of Congress.
+N Students at Atlanta University helped him to prepare them.
+N The exhibit to which the charts belonged won a gold medal.
+N One chart uses a spiral to compare the number of people living in cities with the number living in the country.
 Q The student wants to emphasize that the charts' design was ahead of its time. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + With bold colors and spirals, the charts that Du Bois prepared in 1900 resemble modern art made two decades later.
 - With bold colors and spirals, the charts that Du Bois prepared for the Paris Exposition showed how Black Americans had progressed. || Có thiết kế và nội dung, thiếu so sánh thời gian.
 - The charts, which designers today still admire, were drawn by hand in 1900 and are now kept in the Library of Congress. || Không nói đi trước thời đại.
 - The charts showed the progress that Black Americans had made in the decades between the end of slavery and the year 1900. || Nói về nội dung.
 E "Ahead of its time": làm năm 1900 mà giống nghệ thuật thập niên 1920.
+K "Ahead of its time" cần hai thời điểm: khi làm (1900) và khi kiểu đó trở nên quen (1920s).
 #SYN H
 N Fog catchers are nets that collect drops of water from fog.
 N A net of 40 square meters in Chile collects about 200 liters on a foggy day.
@@ -368,48 +392,63 @@ N The nets need no electricity.
 N They must be repaired often, since wind tears them.
 N In one Moroccan village, women once spent three hours a day fetching water.
 N Since nets were installed there, water has come by pipe.
+N Fog catchers work best on high ground near the sea.
+N The water must be tested before it is used for drinking.
 Q The student wants to argue that fog catchers can improve daily life. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + In a Moroccan village where women once spent three hours a day fetching water, fog catchers now supply it by pipe.
 - In Chile, a fog catcher that covers 40 square meters can collect about 200 liters of water on a day when there is fog. || Số liệu kỹ thuật, chưa nói đời sống ai thay đổi.
 - Fog catchers, which are nets that collect drops of water from the fog, are able to work without any electricity. || Cách hoạt động.
 - Fog catchers must be repaired often because the wind tears them, but villages in several countries have installed them. || Nêu cả nhược điểm, không có lợi ích.
 E Trước: ba giờ mỗi ngày. Sau: nước theo ống. Thay đổi trong đời sống.
+K "Daily life" là đời sống của người thật. Số lít và mét vuông chưa phải đời sống; ba giờ gánh nước mới là đời sống.
 #SYN H
 N Rosalind Franklin took an X-ray image of DNA, known as Photo 51, in 1952.
 N James Watson saw the image without her knowledge in 1953.
 N He and Francis Crick published their model of DNA that year.
 N Their paper mentions Franklin only briefly.
 N Franklin died in 1958; Watson, Crick, and Maurice Wilkins won the Nobel Prize in 1962.
+N It was Wilkins, a colleague of Franklin's, who showed Watson the image.
+N Franklin's own paper, with its X-ray evidence, appeared in the same issue of the journal as theirs.
+N The Nobel Prize is not normally awarded to people who have died.
 Q The student wants to suggest that Franklin did not receive full credit for her contribution. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Watson saw Franklin's image of DNA without her knowledge, yet the paper presenting his model barely mentions her.
 - Watson and Crick published their model of DNA in 1953, the year after Franklin had taken the image known as Photo 51. || Trình tự thời gian, chưa nói thiếu ghi nhận.
 - Franklin died in 1958, four years before Watson, Crick, and Wilkins were awarded the Nobel Prize for their work on DNA. || Gợi lý do không được giải, nhưng không nói đóng góp của bà bị lờ đi.
-- Franklin took the X-ray image of DNA that is known as Photo 51, which is among the most famous images in science. || Đề cao bà, không nói thiếu ghi nhận; ý "most famous" không có trong ghi chú.
+- Franklin took Photo 51 in 1952, and Watson, who saw it the next year, soon published a model of DNA with Francis Crick. || Có đóng góp, nhưng không nói bà không biết hay ít được nhắc tới.
 E Đóng góp (tấm ảnh) + không được ghi nhận xứng đáng (không biết, chỉ nhắc qua).
+K Hai ô: đóng góp của bà, và việc không được ghi nhận. Đáp án chỉ có mốc thời gian sẽ thiếu ô thứ hai.
 #SYN H
 N Coral bleaching happens when heat causes corals to lose the algae that feed them.
 N In 2016, bleaching killed about 30% of the shallow corals on the Great Barrier Reef.
 N Some corals in the Red Sea survive temperatures that kill corals elsewhere.
 N Scientists think that their ancestors passed through very hot water at the sea's entrance.
 N Only corals able to stand the heat got through.
+N The northern Red Sea is warming faster than the global average.
+N Many of the world's reefs are expected to bleach more often as the oceans warm.
+N The Red Sea is also saltier than most seas.
 Q The student wants to present a hypothesis about why Red Sea corals tolerate heat. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Red Sea corals may tolerate heat because only ancestors that could stand very hot water made it into the sea.
 - Red Sea corals survive temperatures that kill corals elsewhere, such as those on the Great Barrier Reef in 2016. || Nêu hiện tượng, không có giả thuyết.
 - Corals that lose the algae that feed them because of heat may die, as many did on the Great Barrier Reef in 2016. || Giải thích tẩy trắng, không phải Biển Đỏ.
 - Scientists think that some corals passed through very hot water at the entrance to the Red Sea a long time ago. || Có dữ kiện nhưng không nối tới khả năng chịu nóng.
 E Hypothesis = lời giải thích dè dặt (may) có cơ chế: chọn lọc ở cửa biển nóng.
+K Hypothesis là lời giải thích chưa chắc: tìm may, và tìm chữ because. Nêu hiện tượng thôi thì chưa đủ.
 #SYN H
 N Typewriter keys were once thought to be arranged so as to slow typists down.
 N Researchers Koichi and Motoko Yasuoka examined early typewriters and patents.
 N They found that the arrangement changed several times in the 1870s.
 N Many changes followed suggestions from telegraph operators.
 N The operators needed to write down Morse code messages quickly.
+N The arrangement spread widely after a large company began to sell typewriters that used it.
+N Other arrangements have since been designed, but none has replaced it.
+N The Yasuokas published their findings in both Japanese and English.
 Q The student wants to present the Yasuokas' findings as a challenge to a common belief. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Far from being meant to slow typists, the arrangement of keys was shaped by telegraph operators' need for speed, the Yasuokas found.
 - Koichi and Motoko Yasuoka examined early typewriters and patents in order to learn how the arrangement of the keys had come about. || Nói cách làm, không có kết quả hay niềm tin bị bác.
 - The arrangement of typewriter keys, which many people have thought was meant to slow typists, changed several times during the 1870s. || Có niềm tin nhưng "changed several times" chưa bác nó.
 - Telegraph operators of the 1870s, who needed to write down messages in Morse code quickly, made suggestions about typewriter keys. || Có phát hiện, thiếu niềm tin bị bác.
 E Phải có cả niềm tin (để làm chậm) và phát hiện ngược lại (để nhanh).
+K "Challenge to a common belief": đáp án phải nhắc niềm tin đó và đưa phát hiện NGƯỢC lại, không chỉ khác.
 #SYN H
 N The Hōryū-ji pagoda in Japan was built about 1,300 years ago.
 N It has survived dozens of strong earthquakes.
@@ -417,21 +456,28 @@ N Its five floors are not tightly fastened to one another.
 N During an earthquake, each floor can sway in a direction opposite to the one below it.
 N A central pillar limits how far the floors can move.
 N Engineers of modern towers have studied the design.
+N It is about 32 meters tall.
+N The wood of its central pillar is thought to have been cut about the year 594.
 Q The student wants to explain how the pagoda's design helps it to survive earthquakes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Its loosely joined floors sway in opposite directions during an earthquake, while a central pillar limits their movement.
 - Having survived dozens of strong earthquakes in about 1,300 years, its design has been studied by engineers of modern towers. || Nói thành tích và ảnh hưởng, không nói cơ chế (và cụm mở đầu bị treo).
 - Its five floors, which are about 1,300 years old, have been through dozens of earthquakes, some of which were quite strong. || Không giải thích cách hoạt động.
 - Its central pillar has been studied by the engineers of modern towers, who also want their buildings to survive earthquakes. || Nhắc trụ nhưng không nói trụ làm gì.
 E "How": tầng lỏng, lắc ngược nhau, trụ giữa giới hạn.
+K "How" hỏi cơ chế. Tìm động từ chỉ chuyển động (sway, limits). Tuổi thọ và danh tiếng không phải cơ chế.
 #SYN H
 N Economist Muhammad Yunus founded Grameen Bank in Bangladesh in 1983.
 N The bank makes small loans to people too poor to borrow elsewhere.
 N Supporters say that the loans allow people to start businesses.
 N A review of six studies found that such loans raised average incomes only slightly.
 N The same review found that they gave borrowers more freedom in choosing how to earn and spend.
+N Some borrowers in the studies took new loans in order to repay old ones.
+N Most of the bank's borrowers are women.
+N Yunus and the bank shared the Nobel Peace Prize in 2006.
 Q The student wants to present a balanced view of small loans. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Small loans appear to raise incomes only slightly, but they do give borrowers more freedom in earning and spending.
 - Small loans, according to their supporters, allow people who are too poor to borrow elsewhere to start businesses. || Chỉ một phía.
-- Small loans raised average incomes only slightly, a review found, even though supporters had expected much more. || Chỉ mặt yếu; "expected much more" không có trong ghi chú.
+- Small loans raised average incomes only slightly, according to a review of six studies of lending to people too poor to borrow elsewhere. || Chỉ có mặt yếu.
 - Small loans have been made in Bangladesh since 1983 by a bank that was founded by the economist Muhammad Yunus. || Thông tin nền, không đánh giá.
 E Balanced = một hạn chế (thu nhập tăng ít) + một lợi ích (tự do hơn), từ cùng một nghiên cứu.
+K Balanced = một mặt yếu + một mặt mạnh. Đánh dấu cộng và trừ cạnh từng đáp án; chỉ một đáp án có cả hai dấu.

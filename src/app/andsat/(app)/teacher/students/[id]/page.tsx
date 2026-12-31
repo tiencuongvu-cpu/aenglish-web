@@ -6,6 +6,13 @@ import VForm from "@/components/andsat/VForm";
 import { MistakeHead, mistakes, NeedsUpdate, ResultTable, ScoreBars, SkillMap } from "@/components/andsat/bits";
 import { dayVi, dsatClasses, lastVi, latestScore, resultsOf, week } from "@/lib/andsat/data";
 import { Eng, type Progress, type Stats } from "@/lib/andsat/engine";
+import { newPassword, parentLink, saveContacts } from "@/app/andsat/ops";
+import Act from "@/components/andsat/Act";
+import Copy from "@/components/andsat/Copy";
+import { parentFacts, parentMessage } from "@/lib/andsat/parent";
+import { canManage, classRole } from "@/lib/class-access";
+import { showPhone } from "@/lib/parent-details";
+import { SITE } from "@/lib/mail";
 import { requireAdsat } from "@/lib/andsat/site";
 
 export const metadata = { title: "Học sinh" };
@@ -19,7 +26,7 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
   const all = (await searchParams).loi === "tat-ca";
   if (!UUID.test(id)) notFound();
   const [{ data: s }, { data: prog, error }, results, { data: com }, { data: notes }, { data: mem }, classes] = await Promise.all([
-    supabase.from("profiles").select("id, full_name, username, role").eq("id", id).maybeSingle(),
+    supabase.from("profiles").select("id, full_name, username, role, contact_email, parent_name, parent_email, parent_phone").eq("id", id).maybeSingle(),
     supabase.from("andsat_progress").select("data, stats").eq("user_id", id).maybeSingle(),
     resultsOf(supabase, [id], 60),
     supabase.from("andsat_comments").select("id, qid, author_id, author_name, body, created_at").eq("student_id", id).order("created_at"),
@@ -36,6 +43,9 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
   const open = list.filter((m) => !m.done);
   const shown = all ? list.slice(0, 200) : open.slice(0, 12);
   const mine = classes.filter((c) => (mem ?? []).some((m) => m.class_id === c.id));
+  const lead = profile.role === "admin" || (await Promise.all((mem ?? []).map((m) => classRole(supabase, m.class_id as string)))).some(canManage);
+  const [facts, { data: pl }] = await Promise.all([parentFacts(supabase, id), supabase.from("parent_links").select("token").eq("student_id", id).maybeSingle()]);
+  const link = pl?.token ? `${SITE}/andsat/phu-huynh/${pl.token}` : null, message = parentMessage(s.full_name, facts, link);
   return (
     <>
       <AdsatHeader name={profile.full_name} role={profile.role} />
@@ -43,7 +53,7 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
         <div>
           {mine.map((c) => <Link key={c.id} href={`/andsat/teacher/classes/${c.id}`} className="mr-4 text-sm font-bold text-brand-700 hover:underline">{c.name}</Link>)}
           <h1 className="h1 mt-2">{s.full_name}</h1>
-          <p className="mt-2">{sc ? <>Điểm gần nhất <b>{sc.total}</b> (Reading and Writing {sc.rw}, Math {sc.math}). </> : "Chưa thi thử lần nào. "}{st.plan?.goal ? `Mục tiêu ${st.plan.goal}. ` : ""}7 ngày qua làm {w.n} câu trong {w.days} ngày. Học lần cuối: {lastVi(w.last).toLowerCase()}.</p>
+          <p className="mt-2">{sc ? <>Điểm gần nhất <b>{sc.total}</b> (Reading and Writing {sc.rw}, Math {sc.math}). </> : "Chưa thi thử lần nào. "}{st.plan?.goal ? `Mục tiêu ${st.plan.goal}. ` : ""}7 ngày qua làm {w.n} câu trong {w.days} ngày. Học lần cuối: {lastVi(w.last).toLowerCase()}.{facts.marked ? ` Đi học ${facts.came}/${facts.marked} buổi.` : ""}{facts.tasks.set ? ` Đã nộp ${facts.tasks.done}/${facts.tasks.set} bài lớp.` : ""}</p>
         </div>
         {error && <NeedsUpdate />}
         {says.length > 0 && <section className="card-pop"><h2 className="font-display text-2xl font-bold">Sổ lỗi cho thấy</h2><ul className="mt-3 list-disc space-y-2 pl-5 leading-7">{says.map((x) => <li key={x[1]}>{x[1]}</li>)}</ul></section>}
@@ -61,6 +71,34 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
             </div>
           </section>
         </div>
+
+        <section>
+          <h2 className="h2 text-2xl">Phụ huynh</h2>
+          <div className="card mt-4 grid gap-8 lg:grid-cols-2">
+            <div>
+              <h3 className="font-bold">Trang cho phụ huynh</h3>
+              <p className="mt-1 text-sm">Phụ huynh mở link là xem được điểm, chuyên cần, bài tập, nhận xét và học phí, bằng tiếng Việt hoặc tiếng Anh. Không cần tài khoản.</p>
+              {link ? <p className="mt-3 flex flex-wrap items-center gap-2"><Copy text={link} label="Chép link" className="btn" /><a href={link} target="_blank" rel="noopener" className="btn-soft">Mở xem</a>{lead && <Act action={parentLink.bind(null, id, false)} label="Tắt link" ask="Phụ huynh sẽ không mở được link cũ." yes="Tắt" />}</p>
+                : lead ? <p className="mt-3"><Act action={parentLink.bind(null, id, true)} label="Tạo link cho phụ huynh" className="btn" /></p> : <p className="mt-3 text-sm">Giáo viên chính chưa tạo link.</p>}
+            </div>
+            <div>
+              <h3 className="font-bold">Tin nhắn soạn sẵn</h3>
+              <p className="mt-2 max-h-52 overflow-y-auto rounded-2xl bg-paper-2 p-4 text-sm whitespace-pre-line">{message}</p>
+              <p className="mt-2"><Copy text={message} label="Chép để gửi Zalo" /></p>
+            </div>
+          </div>
+          {lead && (
+            <details className="card mt-4"><summary className="cursor-pointer font-bold">Liên hệ và mật khẩu</summary>
+              <VForm action={saveContacts.bind(null, id)} label="Lưu liên hệ" className="mt-4 grid gap-4 sm:grid-cols-2" reset={false}>
+                <label><span className="label">Email của học sinh</span><input name="contact_email" type="email" className="input" defaultValue={s.contact_email ?? ""} /></label>
+                <label><span className="label">Họ tên phụ huynh</span><input name="parent_name" className="input" maxLength={120} defaultValue={s.parent_name ?? ""} /></label>
+                <label><span className="label">Di động phụ huynh</span><input name="parent_phone" type="tel" className="input" defaultValue={showPhone(s.parent_phone)} /></label>
+                <label><span className="label">Email phụ huynh</span><input name="parent_email" type="email" className="input" defaultValue={s.parent_email ?? ""} /></label>
+              </VForm>
+              <VForm action={newPassword.bind(null, id)} label="Đặt mật khẩu mới" className="mt-6 flex flex-wrap items-end gap-3 border-t border-line pt-5"><label className="min-w-56"><span className="label">Mật khẩu mới cho {s.username ? <b>{s.username}</b> : "em"}</span><input name="password" className="input" minLength={6} required autoComplete="off" /></label></VForm>
+            </details>
+          )}
+        </section>
 
         <section>
           <h2 className="h2 text-2xl">Sổ lỗi</h2>

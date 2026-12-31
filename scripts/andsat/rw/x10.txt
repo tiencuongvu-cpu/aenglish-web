@@ -1,5 +1,5 @@
 #BOU X
-P The surgeon's hands, which had been insured for a sum that the newspapers liked to repeat and ______ were, she said, the least important part of her: a surgeon operates with her judgment.
+P The surgeon's hands, which had been insured, after a dinner at which someone had made a joke about it, for a sum that the newspapers liked to repeat and ______ were, she told every class that she taught, the least important part of her: a surgeon, she said, operates with her judgment. The insurers, who had paid for the publicity, were not amused, but her students wrote the sentence down, and several of them still repeat it to students of their own.
 + exaggerate,
 - exaggerate || Thiếu phẩy đóng mệnh đề which; chủ ngữ hands dính vào động từ sai chỗ.
 - exaggerate; || Chấm phẩy cắt chủ ngữ khỏi were.
@@ -7,15 +7,15 @@ P The surgeon's hands, which had been insured for a sum that the newspapers like
 E Khung câu: "The surgeon's hands were the least important part of her."
 K Có nhiều cặp chèn lồng nhau. Tìm động từ chính (were), rồi lùi lại: ngay trước nó, phần which... phải được đóng đúng bằng dấu đã mở nó.
 #BOU X
-P That the two languages are related was suspected by travelers long before it was proved by ______ had noticed, among other things, that both used nearly the same words for "mother," "water," and "two."
+P That the two languages are related, though they are now spoken on opposite sides of a continent by peoples who share little else, was suspected long before it was proved by ______ who first remarked on the likeness had noticed, among other things, that both used nearly the same words for "mother," "water," and "two." Proof came only when scholars could show that the sounds of one language matched those of the other in a regular way, not in three words but in hundreds.
 + linguists; the travelers
 - linguists, the travelers || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
 - linguists the travelers || Run-on.
-- linguists: who || Hai chấm không đi trước mệnh đề who; và người nhận ra là khách du hành, không phải nhà ngôn ngữ.
+- linguists, and travelers, || Phẩy trước who mở phần chèn nhưng không có phẩy đóng trước had noticed, và and làm "travelers" dính sai vào "linguists".
 E "That the two languages are related was suspected..." là câu trọn vẹn với chủ ngữ là mệnh đề That.
 K Đừng để That đầu câu đánh lừa: nó mở một mệnh đề làm CHỦ NGỮ, động từ là was suspected. Bên phải có "the travelers had noticed": thêm một câu nữa.
 #BOU X
-P She was, her students agreed, a difficult teacher to please and an impossible one to ______ years later, several of them could still recite the corrections she had written in their margins.
+P She was, her students agreed when they gathered to celebrate her ninetieth birthday, a difficult teacher to please and an impossible one to ______ years later, several of them, including one who had long since given up writing, could still recite, comma by comma, the corrections that she had written in their margins. She had never, they recalled, written the word "good." She had written "yes" four times in thirty-one years, and each of the four could say exactly where.
 + forget;
 - forget, || "years later, several of them could..." là mệnh đề độc lập: comma splice.
 - forget || Run-on.
@@ -23,7 +23,7 @@ P She was, her students agreed, a difficult teacher to please and an impossible 
 E Hai mệnh đề độc lập, mệnh đề sau mở bằng cụm thời gian "years later".
 K "Years later" có thể đọc dính vào phía trước ("forget years later"). Thử: phần sau có chủ ngữ + động từ riêng không? "several of them could recite": có. Vậy cần dấu mạnh.
 #BOU X
-P The expedition's cook, whose diary is the only one to have ______ no heroes: the captain sulks, the navigator drinks, and the dog, he notes, is the sole member of the party to have gained weight.
+P The expedition's cook, whose diary, kept in pencil on the backs of labels, is the only one to have ______ no heroes: the captain sulks, the navigator drinks, and the dog, he notes, is the sole member of the party to have gained weight. Historians who had hoped for a nobler account of the crossing have tended to quote the labels themselves instead, which list a surprising quantity of tinned peaches.
 + survived, records
 - survived records || Thiếu phẩy đóng mệnh đề whose, lại dễ đọc thành "survived records".
 - survived; records || Chấm phẩy cắt chủ ngữ cook khỏi records.
@@ -31,7 +31,7 @@ P The expedition's cook, whose diary is the only one to have ______ no heroes: t
 E Khung: "The expedition's cook records no heroes".
 K Records ở đây là ĐỘNG TỪ. Bỏ phần whose... giữa hai phẩy rồi đọc lại khung để kiểm tra.
 #BOU X
-P Only when the paint was examined under ultraviolet light did the restorers see what the artist had ______ beneath the bowl of fruit lay a second face. It was that of a young man, and he appeared to be laughing.
+P For two centuries, visitors had admired the painting for its fruit. Only when it was examined under ultraviolet light, a step that the museum had put off for years because of the cost, did the restorers see what the artist had ______ beneath the bowl of pears lay a second face, that of a young man who appeared to be laughing.
 + hidden:
 - hidden || Đọc thành "hidden beneath the bowl", rồi "lay" không có chỗ bám: run-on.
 - hidden, || Comma splice, vì "beneath the bowl of fruit lay a second face" là câu đảo đầy đủ.
@@ -39,7 +39,7 @@ P Only when the paint was examined under ultraviolet light did the restorers see
 E Câu đảo sau hai chấm cho biết điều họ thấy: a second face lay beneath the bowl.
 K Cụm giới từ + lay + danh từ = câu đảo độc lập. Nó trả lời cho "what the artist had hidden", nên dấu đúng là hai chấm.
 #BOU X
-P The novel's first sentence ("It was not my idea to rob the ______ has been quoted so often that few readers notice how little of it turns out to be true.
+P The novel's first sentence ("It was not my idea to rob the ______ has been quoted so often, on mugs, on posters, and once, to the author's delight, by a judge, that few readers now stop to notice how little of it turns out, by the final chapter, to be true.
 + bank")
 - bank"), || Phẩy sau ngoặc cắt chủ ngữ sentence khỏi has been quoted.
 - bank)" || Thứ tự đóng sai: ngoặc kép mở sau thì đóng trước.
@@ -47,7 +47,7 @@ P The novel's first sentence ("It was not my idea to rob the ______ has been quo
 E Đóng ngoặc kép rồi đóng ngoặc đơn, sau đó đi thẳng vào động từ.
 K Bỏ cả phần trong ngoặc đơn: "The novel's first sentence has been quoted so often": không cần phẩy nào. Dấu mở sau cùng phải đóng trước tiên.
 #BOU X
-P Critics who had called the first building cold called the second, which was built from the same plans, in the same stone, and by the same ______ as a summer afternoon."
+P Critics who had called the architect's first library cold called the second, which was built from the same plans, in the same gray stone, and, as she later enjoyed pointing out, by the same ______ as a summer afternoon," a phrase that she had printed on a card and kept above her desk.
 + masons, "warm
 - masons "warm || Thiếu phẩy đóng mệnh đề which.
 - masons; "warm || Chấm phẩy cắt called the second khỏi bổ ngữ warm.
@@ -55,7 +55,7 @@ P Critics who had called the first building cold called the second, which was bu
 E Khung: "Critics... called the second 'warm as a summer afternoon.'" Trích dẫn là bổ ngữ nên chỉ có dấu phẩy đóng phần chèn.
 K Phẩy ở đây KHÔNG phải để mở lời trích; nó đóng phần which... Bỏ phần chèn: "called the second 'warm...'", không cần dấu nào.
 #BOU X
-P It is not the length of the marathon that defeats most ______ rather, it is the speed at which they run the first five kilometers. A runner who feels strong at the start is the one most likely to be walking at the end.
+P It is not, whatever the posters at the starting line suggest, the length of the marathon that defeats most ______ rather, it is the speed at which they run the first five kilometers, when they feel strong, the crowd is loud, and the price of each quick minute, which will be charged with interest near the end, is still unknown.
 + runners;
 - runners, || Comma splice, vì "it is the speed" là câu đầy đủ.
 - runners, but || But rather, với phẩy sau rather và chủ ngữ mới: thừa từ nối.
@@ -63,7 +63,7 @@ P It is not the length of the marathon that defeats most ______ rather, it is th
 E Rather là trạng từ nối như however: chấm phẩy trước, phẩy sau.
 K So với "not A but rather B" (B là cụm từ, dùng phẩy). Ở đây sau rather là câu đầy đủ "it is the speed...", nên phải tách bằng chấm phẩy.
 #BOU X
-P To those who asked how a deaf woman could compose, she had an answer ______ in its patience: "I hear everything. It is only the outside that is quiet." She would then return to the piano and play, without a single mistake, whatever they had asked about.
+P To those who asked how a woman who had been deaf since childhood could compose for an orchestra of ninety, she had an answer ______ in its patience, given how often she was made to repeat it: "I hear everything. It is only the outside that is quiet."
 + remarkable
 - , remarkable || Phẩy lẻ, và cụm tính từ ở đây gắn chặt với answer.
 - : remarkable || Hai chấm thứ hai trong câu, và chưa tới lời đáp.
@@ -71,7 +71,7 @@ P To those who asked how a deaf woman could compose, she had an answer ______ in
 E "an answer remarkable in its patience" là cụm danh từ có tính từ đứng sau, liền khối.
 K Tính từ có phần bổ sung (remarkable in its patience) đứng SAU danh từ. Thay bằng "an answer that was remarkable in...": không có dấu nào.
 #BOU X
-P The trees along the avenue were planted in 1911 and, as the drought of 2022 made ______ been watered by an underground stream that no one had suspected. Its course was mapped that autumn by following the greenest leaves.
+P The trees along the avenue were planted in 1911 and, as the drought of 2022, which killed nearly every other tree in the district, made ______ been watered all that time by an underground stream that no one, not even the city's engineers, had suspected.
 + clear, had
 - clear had || Phần chèn "as the drought..." mở bằng phẩy sau and thì phải đóng bằng phẩy.
 - clear: had || Hai chấm không đóng được phần chèn mở bằng phẩy.
@@ -79,7 +79,7 @@ P The trees along the avenue were planted in 1911 and, as the drought of 2022 ma
 E Khung: "The trees were planted in 1911 and had been watered by an underground stream."
 K Gạch phần giữa hai phẩy (as... clear). Phần còn lại phải đọc trôi: "planted in 1911 and ___ been watered".
 #BOU X
-P Among the objects recovered from the harbor were a bronze lamp, still bright; a set of dice, two of them ______ and a letter, sealed in wax, whose ink had not run.
+P Among the objects that divers recovered from the harbor, where they had lain beneath four meters of mud, were a bronze lamp, still bright; a set of dice, two of them, as an X-ray later showed, ______ and a letter, sealed in wax, whose ink, to everyone's astonishment, had not run.
 + loaded;
 - loaded, || Các mục đã có phẩy bên trong; phải dùng chấm phẩy như sau bright.
 - loaded: || Hai chấm không ngăn mục.
@@ -87,7 +87,7 @@ P Among the objects recovered from the harbor were a bronze lamp, still bright; 
 E Ba mục: lamp...; dice...; and a letter....
 K Khi thấy một chấm phẩy giữa danh sách, tìm xem các mục khác có theo cùng quy tắc không. Dấu trước and cũng phải là chấm phẩy.
 #BOU X
-P How a bird with a brain the size of a walnut can remember where it hid thirty thousand seeds is something that biologists have long wanted to ______ recent work suggests that the brain itself grows each autumn.
+P How a bird with a brain the size of a walnut can remember, months later and under snow, where it hid thirty thousand seeds is something that biologists have long wanted to ______ recent work, in which the same birds were scanned in spring and again in fall, suggests that part of the brain itself grows each autumn.
 + explain;
 - explain? || Câu mở bằng How nhưng là câu kể: cả mệnh đề How... là chủ ngữ của is.
 - explain, || Comma splice.

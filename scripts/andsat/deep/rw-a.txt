@@ -1,0 +1,287 @@
+=== 02-cau-dai
+## Ba mẫu câu dài đề dùng đi dùng lại
+:::solve Mẫu 1: chủ ngữ bị kéo dài
+" [S:The discovery] that several of the tablets had been baked twice, once by the scribes and once by the fire that destroyed the palace, [V:explains] why so many of them survived.
+1. *The discovery* là chủ ngữ. *that ... palace* nói rõ phát hiện gì.
+2. Trong phần đó lại có một cặp dấu phẩy: *once by ..., once by ...* kể hai lần nung. Gấp lại.
+3. Còn: *The discovery explains why many tablets survived.*
+**Hiểu gọn**: đất sét bị nung hai lần nên bền, vì thế còn tới nay.
+:::
+:::solve Mẫu 2: so sánh có điều kiện
+" The bees returned [V:more often] to feeders that offered weak syrup at a steady rate [V:than] to those that offered strong syrup unpredictably.
+1. Thấy *more ... than*: tìm ngay **hai vế** được so.
+2. Vế một: weak, steady. Vế hai: strong, unpredictable.
+3. Kết quả nghiêng về vế một.
+**Hiểu gọn**: ong thích chỗ ngọt ít mà đều hơn chỗ ngọt nhiều mà thất thường. Câu hỏi sau đó gần như chắc chắn hỏi về *tính ổn định*.
+:::
+:::solve Mẫu 3: đảo ngữ
+" Only after the river had been dredged [V:did engineers realize] how unstable [S:the foundations] had become.
+1. *Only after* đứng đầu câu, nên trợ động từ *did* nhảy lên trước chủ ngữ.
+2. Trật tự thường: *Engineers realized how unstable the foundations had become only after the river had been dredged.*
+**Hiểu gọn**: nạo sông xong mới biết móng yếu. Trước đó **chưa** biết.
+:::
+:::sum Nhớ sau chương này
+- Động từ chính trước, chủ ngữ sau, phần còn lại gấp lại.
+- *Hardly, few, fail to, far from, only after* đảo nghĩa hoặc đảo trật tự.
+- So sánh thì tìm đủ hai vế rồi mới hiểu.
+:::
+=== 04-wic
+## Ba câu giải mẫu, từng bước nghĩ
+:::type Câu 1: manh mối nằm sau dấu hai chấm
+" The committee's instructions were ______: applicants could not tell whether one letter was required or three.
+| Lựa chọn | Xét |
+| ambiguous | **Đúng.** Hiểu được hai cách: một hay ba. |
+| lengthy | Dài không làm người ta phân vân giữa một và ba. |
+| strict | Trái với clue: strict thì phải rõ. |
+| familiar | Không liên quan tới việc không hiểu. |
+**Từ của tôi trước khi mở đáp án**: "không rõ ràng".
+:::
+:::type Câu 2: manh mối là từ tương phản ở xa
+" Although the composer is remembered today for a handful of grand symphonies, she regarded them as ______ works, devoting her energy and her pride to the short songs she wrote each morning.
+| Lựa chọn | Xét |
+| minor | **Đúng.** *Although* báo ngược: người đời nhớ giao hưởng, còn bà coi là phụ. |
+| ambitious | Cùng chiều với *grand*, nên trái với *although*. |
+| unfinished | Đoạn không nói tác phẩm dở dang. |
+| popular | Đúng với người đời, không phải với cách **bà nhìn**. |
+**Từ của tôi**: "không quan trọng". Chú ý chủ thể: ai *regarded*?
+:::
+:::type Câu 3: hai từ gần nghĩa, khác mức độ
+" The new measurements do not ______ the theory; they merely suggest that one of its assumptions needs adjusting.
+| Lựa chọn | Xét |
+| overturn | **Đúng.** *do not ... merely* đòi một từ mạnh để đối lại với *needs adjusting*. |
+| address | Số liệu có bàn tới lý thuyết, nên *do not address* sai sự thật. |
+| support | *Do not support* không đối lập với *merely suggest an adjustment*. |
+| describe | Trung tính, không tạo được thế "không tới mức". |
+**Khung**: *not X; merely Y* thì X phải **mạnh hơn** Y, cùng hướng.
+:::
+## Khi còn lại hai từ
+Hỏi lần lượt ba câu, dừng ngay khi có câu trả lời:
+1. **Đi với gì?** *Mitigate* đi với tác hại, không đi với người. *Placate* đi với người.
+2. **Mạnh hay nhẹ?** Đoạn văn viết *somewhat, slightly* thì loại từ mạnh.
+3. **Khen hay chê?** *Thrifty* khen, *stingy* chê.
+:::sum Nhớ sau chương này
+- Đặt từ của mình trước, mở đáp án sau.
+- Dấu hai chấm, chấm phẩy: cùng ý. *Although, but, unlike*: ngược ý.
+- *not X; merely Y*, *X, if not Y*: để ý mức độ.
+:::
+=== 05-tsp
+## Ba câu giải mẫu, từng bước nghĩ
+:::type Câu 1: mục đích của đoạn
+" Most visitors to the salt flats come for the sunsets. Few notice the low mounds along the southern edge, which are neither natural nor recent. Each was built by families who evaporated seawater in clay pots, broke the pots to free the salt, and threw the pieces behind them. In places, the broken clay is four meters deep.
+**Chuỗi động từ của đoạn**: nêu điều ít ai để ý, giải thích nó từ đâu ra, cho thấy quy mô.
+| Lựa chọn | Xét |
+| To explain the origin of a feature that visitors tend to overlook | **Đúng.** *explain origin* khớp câu ba, *overlook* khớp *few notice*. |
+| To argue that the salt flats deserve legal protection | *argue* sai: không có lời kêu gọi nào. |
+| To compare ancient and modern ways of making salt | Không có cách làm muối hiện đại. |
+| To describe the sunsets that attract visitors to the salt flats | Chỉ là câu mở đầu, quá hẹp. |
+:::
+:::type Câu 2: vai trò câu gạch chân
+" Biologists once assumed that the fish's bright stripes warn predators of its venom. [C:Yet the stripes fade to gray within minutes when the fish is threatened.] A warning that vanishes at the moment of danger is hardly a warning, and researchers now suspect that the colors are meant for rivals.
+1. Che câu gạch chân đi: đoạn nhảy từ "cảnh báo" sang "không phải cảnh báo" mà thiếu lý do.
+2. Vậy câu này **đưa ra quan sát làm lung lay giả định cũ**.
+| Lựa chọn | Xét |
+| It presents an observation that is difficult to reconcile with an earlier assumption. | **Đúng.** |
+| It states the explanation that researchers now favor. | Đó là việc của câu **cuối**. |
+| It provides an example of how the venom works. | Không nói về nọc. |
+| It describes a method used to test a hypothesis. | Không có cách làm thí nghiệm. |
+:::
+:::type Câu 3: cấu trúc tổng thể của một đoạn truyện
+" Every evening my aunt set two cups on the table and filled one. For years I believed that the second was for a guest who was always late. The winter I turned twelve, I asked her whose it was. "Mine," she said, and moved the full one toward me.
+1. Đầu: một thói quen. Giữa: người kể hiểu sai. Cuối: sự thật.
+**Đáp án**: *It describes a habit, presents the narrator's mistaken interpretation of it, and then reveals its actual meaning.* Bẫy: *It describes a conflict between two characters and its resolution.* Không có xung đột nào.
+:::
+:::sum Nhớ sau chương này
+- Mỗi câu trong đoạn là một động từ: nêu, bác, giải thích, ví dụ, giới hạn.
+- Loại theo **động từ đầu đáp án** trước, rồi tới danh từ.
+- Bẫy hay nhất: vai trò của câu bên cạnh.
+:::
+=== 06-ctc
+## Hai câu giải mẫu, từng bước nghĩ
+:::type Câu 1: đồng ý hiện tượng, cãi nguyên nhân
+" Text 1. When wolves returned to the valley, willows along the streams grew taller. The wolves, ecologist Mara Lindt argues, frightened the elk away from the banks, and the willows recovered.
+" Text 2. The willows did recover. But the recovery was greatest along streams where beavers had also returned and raised the water level. On streams without beavers, willows remained short, wolves or no wolves.
+**Text 1 trong 8 từ**: sói về, nai sợ, liễu mọc.
+**Text 2 trong 8 từ**: liễu mọc thật, nhưng nhờ hải ly.
+**Quan hệ**: công nhận hiện tượng, đưa nguyên nhân khác.
+| The author of Text 2 would most likely say that Lindt's argument ... | Xét |
+| overlooks a factor that better accounts for where the willows recovered | **Đúng.** Đúng quan hệ, đúng lý do. |
+| exaggerates how much the willows have grown | Sai: Text 2 nói *did recover*. |
+| is supported by the presence of wolves on every stream | Trái Text 2: *wolves or no wolves*. |
+| should have considered the effect of elk on beavers | Text 2 không nói gì về nai và hải ly. |
+:::
+:::type Câu 2: đồng ý có điều kiện
+" Text 1. Reading aloud improves memory. In study after study, people recall more of the words they have spoken than of the words they have read silently.
+" Text 2. The advantage of speaking words aloud appears when spoken and silent words are mixed in one list. When people read an entire list aloud, the advantage nearly disappears. What helps, it seems, is that the spoken words stand out.
+**Text 2 trong 8 từ**: chỉ có tác dụng khi từ đó nổi bật.
+**Đáp án**: *By noting that the benefit depends on the spoken words being distinct from others in the same list.* Bẫy: *By denying that speaking words aloud can affect memory*, vì Text 2 vẫn công nhận tác dụng trong danh sách trộn.
+:::
+:::sum Nhớ sau chương này
+- Tóm mỗi Text trong 8 từ trước khi nhìn đáp án.
+- Text 2 cãi **sự kiện, nguyên nhân** hay **cách đo**?
+- Đáp án phải đúng quan hệ **và** đúng lý do.
+:::
+=== 07-cid
+## Ba câu giải mẫu, từng bước nghĩ
+:::type Câu 1: ý chính của đoạn khoa học
+" A spider's web is usually described as a trap. For the orb weaver, it is also an ear. Vibrations from the air travel along the threads, and by tightening or loosening them the spider can tune the web to particular sounds. In effect, an animal without ears has built a pair larger than its own body.
+1. Câu một nêu cách hiểu thường. Câu hai có *also*: ý chính bắt đầu.
+| Lựa chọn | Xét |
+| An orb weaver's web serves not only to catch prey but also to detect sound. | **Đúng.** Che được cả bốn câu. |
+| Orb weavers tighten their webs to hold larger prey. | Đoạn nói siết tơ để **nghe**. |
+| Spiders without ears cannot catch prey. | Đoạn không nói. |
+| Webs are more sensitive to sound than ears are. | So sánh này đoạn không đưa ra. |
+:::
+:::type Câu 2: chi tiết
+" The first printed guides to the city were not written for tourists. They listed the hours of mail coaches, the location of wells, and the names of honest moneylenders, and they were bought chiefly by merchants who came twice a year.
+" According to the text, what is true about the guides?
+1. Tìm dòng nói về người mua: *bought chiefly by merchants*.
+**Đáp án**: *They were useful mainly to people visiting on business.* Đây là cách nói lại của *merchants*. Bẫy: *They encouraged tourists to visit twice a year*, dùng lại chữ của đoạn nhưng sai quan hệ.
+:::
+:::type Câu 3: nhân vật trong truyện
+" Mr. Adeyemi corrected the boy's sums without a word of praise, as he always did. But when the lamp burned low, he turned it so that the light fell on the boy's side of the table, and went on reading his own page in the dark.
+1. Hành động một: không khen. Hành động hai: nhường ánh sáng.
+**Đáp án**: *He shows concern for the boy through his actions rather than his words.* Mỗi nửa có một bằng chứng. Bẫy: *He is disappointed in the boy's work.* Không khen không có nghĩa là thất vọng: *as he always did*.
+:::
+:::sum Nhớ sau chương này
+- Ý chính che được mọi câu, và thường nằm sau *but, also, in fact*.
+- Chi tiết: chỉ tay vào dòng, rồi tìm câu nói lại.
+- Truyện: mỗi tính từ trong đáp án cần một hành động.
+:::
+=== 08-cot
+## Ba câu giải mẫu, từng bước nghĩ
+:::type Câu 1: bằng chứng ủng hộ
+" Archaeologist Ines Duarte hypothesizes that the shells found in the inland village were used as money rather than as jewelry.
+**Nếu là tiền thì ta sẽ thấy**: vỏ cùng cỡ, đếm theo số tròn, cất chung một chỗ, không có dấu đeo.
+| Which finding would most directly support Duarte's hypothesis? | Xét |
+| Most of the shells lay in pouches of exactly 40, and none showed wear from being strung. | **Đúng.** Có cả *đếm được* lẫn *không đeo*. |
+| The shells came from a coast 300 kilometers away. | Hợp với cả tiền lẫn trang sức, nên không phân biệt được. |
+| Several shells were found around the necks of skeletons. | Ủng hộ **trang sức**. |
+| Shells were used as money in other parts of the world. | Nơi khác không chứng minh được nơi này. |
+:::
+:::type Câu 2: bằng chứng làm yếu
+" A researcher claims that the town's new streetlights caused the drop in accidents that followed their installation.
+**Điều làm yếu**: tai nạn cũng giảm ở nơi **không** có đèn mới, hoặc giảm **trước** khi có đèn.
+**Đáp án**: *Accidents fell by a similar amount in neighboring towns that installed no new lights.* Bẫy: *Some residents complained that the lights were too bright.* Đúng là chê đèn, nhưng không nói gì tới tai nạn.
+:::
+:::type Câu 3: câu trích minh họa
+" A student claims that in the poem the speaker both admires the sea and refuses to trust it.
+**Hai ý cần có**: ngưỡng mộ **và** không tin.
+| Câu trích | Ý |
+| "O silver field no plow has ever torn" | chỉ ngưỡng mộ |
+| "I praise your shining, but I tie my boat" | **cả hai: praise, và tie my boat** |
+| "The gulls go out and do not all return" | nguy hiểm, không có ngưỡng mộ |
+| "My father taught me every star by name" | không ý nào |
+**Đáp án: câu thứ hai.**
+:::
+:::sum Nhớ sau chương này
+- "Nếu đúng thì sẽ thấy gì?" Trả lời xong mới nhìn đáp án.
+- Bằng chứng hợp với cả hai giả thuyết thì vô dụng.
+- Câu trích phải thể hiện **đủ** các ý trong luận điểm.
+:::
+=== 09-coq
+## Hai câu giải mẫu, từng bước nghĩ
+:::type Câu 1: so sánh hai hiệu số
+| Crop | Yield without cover (tons) | Yield with cover (tons) |
+| Beans | 2.0 | 3.1 |
+| Corn | 5.2 | 5.4 |
+| Squash | 4.0 | 4.9 |
+" An agronomist claims that a straw cover benefits some crops far more than others. Which choice best uses data from the table to support the claim?
+1. Luận điểm so **mức tăng** giữa các cây: cần **hai hiệu số**.
+2. Beans tăng 1.1, corn tăng 0.2.
+| Lựa chọn | Xét |
+| Cover raised the yield of beans by 1.1 tons but that of corn by only 0.2 tons. | **Đúng.** Hai hiệu số, hai cây. |
+| With cover, corn yielded 5.4 tons, more than any other crop. | Số đúng, nhưng nói về cây nào cao nhất. |
+| Beans yielded 3.1 tons with cover and 2.0 tons without it. | Chỉ một cây, chưa so *more than others*. |
+| All three crops yielded more with cover than without it. | Đúng, nhưng nói điều **giống nhau**. |
+:::
+:::type Câu 2: phần trăm và số lượng
+| School | Students | Percent in a club |
+| North | 400 | 45% |
+| South | 1,000 | 30% |
+" A student claims that South has more students in clubs even though club membership is less common there.
+1. Hai vế: *more students* (số lượng) và *less common* (phần trăm).
+2. North: $0.45 \cdot 400 = 180$. South: $0.30 \cdot 1000 = 300$.
+**Đáp án**: *About 300 students at South are in clubs, compared with about 180 at North, though the rates are 30% and 45%, respectively.* Bẫy: câu chỉ nêu 45% và 30%, vì mới chứng minh một vế.
+:::
+:::sum Nhớ sau chương này
+- Đọc luận điểm trước, bảng sau.
+- Đúng số chưa đủ: số đó phải **chứng minh đúng điều** luận điểm nói.
+- *More than*, *effect of*, *gap*: đếm xem cần hai số hay bốn số.
+:::
+=== 10-inf
+## Ba câu giải mẫu, từng bước nghĩ
+:::type Câu 1: hai trường hợp khác nhau một điểm
+" Seeds of the desert lily sprout after heavy rain but not after light rain. When researchers soaked seeds in water that had passed through desert soil, none sprouted; seeds soaked in clean water sprouted within days, however briefly they were soaked. This suggests that heavy rain helps the seeds mainly by ______
+1. Dữ kiện: nước sạch, dù ngâm ngắn, vẫn nảy mầm. Nước qua đất thì không.
+2. Vậy **lượng nước không phải vấn đề**; có thứ gì trong đất cản hạt.
+3. Mưa lớn làm được gì mà mưa nhỏ không? Rửa trôi thứ đó.
+**Đáp án**: *washing away a substance in the soil that prevents sprouting.* Bẫy: *giving the seeds enough water to grow*, nghe hợp lý nhưng trái với *however briefly they were soaked*.
+:::
+:::type Câu 2: đo sai thứ
+" The number of species recorded in the forest tripled between 1990 and 2010. In the same period, the number of researchers working there rose from two to fifteen, and most of the added species were small insects active only at night. The increase in recorded species may therefore ______
+**Đáp án**: *reflect more thorough searching rather than a real change in the forest.* Dùng hết: nhiều người hơn, loài khó thấy. Bẫy: *show that the forest has become a better habitat for insects*, bỏ quên chi tiết số nhà nghiên cứu.
+:::
+:::type Câu 3: loại trừ
+" The unsigned map must have been drawn by one of the three people aboard who could draw: the captain, the surgeon, or the cook. The captain died a month before the island shown on the map was sighted. The surgeon labeled every known map of his in Latin, and the unsigned map has no Latin on it. It is therefore most likely that ______
+1. Captain loại vì chết trước. Surgeon khó có khả năng vì không có tiếng Latin.
+**Đáp án**: *the map was the work of the cook.* Bẫy: *the surgeon drew the map but forgot to label it*, đi ngược dữ kiện.
+:::
+:::sum Nhớ sau chương này
+- Mỗi dữ kiện đều có việc. Đáp án phải dùng hết.
+- Đi một bước, không đi hai bước.
+- Trước khi chọn, hỏi: dữ kiện nào trong đoạn **cãi lại** đáp án này?
+:::
+=== 12-tra
+## Ba câu giải mẫu, từng bước nghĩ
+:::type Câu 1: cùng chủ đề nhưng ngược ý
+" The new bridge was designed to carry twice the traffic of the old one. ______ commuters report that their trips now take longer.
+**Quan hệ**: gấp đôi sức chứa, nhưng lại lâu hơn. *Nhưng*.
+| Lựa chọn | Xét |
+| Even so, | **Đúng.** Dù vậy, kết quả trái mong đợi. |
+| Accordingly, | Kết quả hợp lý: sai chiều. |
+| For instance, | Đi lâu hơn không phải ví dụ của sức chứa lớn. |
+| Likewise, | Không có hai thứ giống nhau. |
+:::
+:::type Câu 2: thay thế, không phải tương phản
+" The painter did not sketch the harbor on site. ______ she worked from letters that her brother had sent her.
+**Quan hệ**: không làm A, mà làm B **thay cho** A.
+**Đáp án: Instead,.** Bẫy: *Nevertheless,* cần một điều cản trở mà việc sau vẫn xảy ra.
+:::
+:::type Câu 3: cụ thể hóa
+" The treaty changed daily life on both sides of the river. ______ farmers could now sell grain at whichever market was closer, and children could attend school on the opposite bank.
+**Quan hệ**: câu sau nêu những thay đổi cụ thể của *changed daily life*.
+**Đáp án: For example,** hoặc *Specifically,*. Trong bốn lựa chọn chỉ có một trong hai từ này. Bẫy: *In addition,* vì câu sau không thêm ý mới, chỉ làm rõ ý cũ.
+:::
+:::sum Nhớ sau chương này
+- Che đáp án, nói quan hệ bằng tiếng Việt, rồi mới chọn.
+- *Instead*: không A mà B. *However*: A, nhưng B.
+- Hai lựa chọn cùng nghĩa thì cùng bị loại.
+:::
+=== 13-syn
+## Hai câu giải mẫu, từng bước nghĩ
+:::type Câu 1: mục tiêu có hai yêu cầu
+" Notes:
+" • The kora is a string instrument from West Africa.
+" • It has 21 strings and a body made from half of a large gourd.
+" • The oud is a string instrument from Western Asia and North Africa.
+" • It usually has 11 strings and a body made from thin strips of wood.
+" The student wants to emphasize a difference between the two instruments' bodies.
+1. Hai yêu cầu: *difference* **và** *bodies*.
+| Lựa chọn | Xét |
+| While the body of the kora is made from a gourd, that of the oud is made from strips of wood. | **Đúng.** |
+| The kora has 21 strings, whereas the oud usually has 11. | Có khác nhau, nhưng về **số dây**. |
+| Both the kora and the oud are string instruments. | Điểm **giống**. |
+| The kora, a West African instrument, has a body made from half of a large gourd. | Chỉ một nhạc cụ. |
+:::
+:::type Câu 2: người nghe đã biết hay chưa
+" Notes: Ruth Asawa was an American sculptor. She is known for hanging forms of looped wire. She learned the looping technique from basket makers in Toluca, Mexico, in 1947.
+" The student wants to explain the origin of Asawa's technique to an audience already familiar with her work.
+1. *Already familiar*: không giới thiệu lại bà là ai.
+2. *Origin of technique*: học từ đâu, khi nào.
+**Đáp án**: *Asawa learned her looping technique in 1947 from basket makers in Toluca, Mexico.* Bẫy: *Ruth Asawa, an American sculptor known for hanging wire forms, learned ...* Đúng sự thật, nhưng giải thích thừa cho người đã biết.
+:::
+:::sum Nhớ sau chương này
+- Đọc mục tiêu trước, ghi chú sau.
+- Mục tiêu có hai yêu cầu thì đáp án phải đạt **cả hai**.
+- *Unfamiliar*: giới thiệu. *Familiar*: đi thẳng vào ý mới.
+:::

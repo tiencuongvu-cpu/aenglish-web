@@ -49,11 +49,14 @@ export default function AppShell() {
   }, []);
 
   if (!update || isBusyPage(path)) return null;
+  const t = path.startsWith("/andsat")
+    ? { title: "ADSAT vừa có bản mới", note: "Chỉ mất một giây. Hãy lưu bài trước.", later: "Để sau", go: "Cập nhật", going: "Đang cập nhật…" }
+    : { title: "A new version of Aenglish is ready", note: "It takes a second. Send or save your work first.", later: "Later", go: "Update", going: "Updating…" };
   return (
     <div role="status" data-app-update className="fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-50 mx-auto flex max-w-md flex-wrap items-center gap-3 rounded-2xl border-2 border-ink bg-white p-4 shadow-[0_16px_40px_-12px_rgba(18,17,23,0.45)]">
       <div className="min-w-48 flex-1">
-        <p className="font-extrabold">A new version of Aenglish is ready</p>
-        <p className="text-sm text-mute">It takes a second. Send or save your work first.</p>
+        <p className="font-extrabold">{t.title}</p>
+        <p className="text-sm text-mute">{t.note}</p>
       </div>
       <div className="flex gap-2">
         <button
@@ -64,7 +67,7 @@ export default function AppShell() {
             setUpdate(false);
           }}
         >
-          Later
+          {t.later}
         </button>
         <button
           type="button"
@@ -75,7 +78,7 @@ export default function AppShell() {
             window.location.reload();
           }}
         >
-          {busy ? "Updating…" : "Update"}
+          {busy ? t.going : t.go}
         </button>
       </div>
     </div>

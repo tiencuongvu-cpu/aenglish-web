@@ -1,35 +1,32 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
-import { addDsatStudent, assignDsat, deleteDsatTask } from "@/app/andsat/actions";
-import AdsatHeader from "@/components/andsat/AdsatHeader";
+import { addDsatStudent, addOldStudents, assignDsat, deleteDsatTask, remindDsat } from "@/app/andsat/actions";
 import AssignForm from "@/components/andsat/AssignForm";
+import ClassFrame, { loadClass } from "@/components/andsat/ClassFrame";
+import Act from "@/components/andsat/Act";
 import DeleteTask from "@/components/andsat/DeleteTask";
+import PickStudents from "@/components/andsat/PickStudents";
 import VForm from "@/components/andsat/VForm";
 import { NeedsUpdate, questionLine } from "@/components/andsat/bits";
-import { lastVi, latestScore, membersOf, progressOf, resultsOf, timeVi, week } from "@/lib/andsat/data";
-import { Content, Eng, readItem, SKILLS, skillName, type Mistake } from "@/lib/andsat/engine";
-import { A, classDsat, requireAdsat } from "@/lib/andsat/site";
-import { canManage, classRole } from "@/lib/class-access";
-import { DSAT_COURSES, type DsatCourse } from "@/lib/class-course";
+import { daysAgo, lastVi, latestScore, membersOf, progressOf, resultsOf, timeVi, week } from "@/lib/andsat/data";
+import { BOOKS, Content, Eng, LONG, readItem, SKILLS, skillName, type Mistake } from "@/lib/andsat/engine";
+import { A } from "@/lib/andsat/site";
+import { studentCandidates } from "@/lib/class-roster";
+import { DSAT_COURSES } from "@/lib/class-course";
 
 export const metadata = { title: "Lớp" };
-const UUID = /^[0-9a-f]{8}-[0-9a-f-]{27}$/i;
 type Task = { id: string; title: string; ielts_item: string; max_score: number; due_at: string | null };
 type Sub = { assignment_id: string; student_id: string; score: number | null; attempt_path: string | null };
 
 export default async function ClassPage({ params }: { params: Promise<{ id: string }> }) {
-  const { supabase, profile } = await requireAdsat("teacher");
   const { id } = await params;
-  if (!UUID.test(id)) notFound();
-  const { data: cls } = await supabase.from("classes").select("*").eq("id", id).maybeSingle();
-  const course = cls ? (classDsat(cls) as DsatCourse | null) : null;
-  if (!cls || !course) notFound();
-  const [students, manage, { data: taskRows }] = await Promise.all([
+  const c = await loadClass(id);
+  const { supabase, cls, course, manage } = c;
+  const [students, pool, { data: taskRows }] = await Promise.all([
     membersOf(supabase, [id]),
-    classRole(supabase, id).then(canManage),
+    manage ? studentCandidates(supabase, id) : null,
     supabase.from("assignments").select("id, title, ielts_item, max_score, due_at").eq("class_id", id).eq("ielts_kind", "dsat").order("created_at", { ascending: false }).limit(60),
   ]);
-  const ids = students.map((s) => s.id);
+  const ids = students.map((s) => s.id), days = Array.from({ length: 14 }, (_, i) => daysAgo(13 - i));
   const tasks = (taskRows ?? []) as Task[];
   const [{ ready, map }, results, { data: subRows }, { data: books }] = await Promise.all([
     progressOf(supabase, ids),
@@ -65,31 +62,18 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const domains = new Map<string, { id: string; name: string; vi: string }[]>();
   for (const [s, v] of Object.entries(SKILLS)) domains.set(v[1], [...(domains.get(v[1]) ?? []), { id: s, name: v[2], vi: v[3] }]);
   const mocks = Eng.mocks().map((t) => t.slice(1));
-  const tests = [...mocks.map((n) => `full:${n}`), ...mocks.map((n) => `rw:${n}`), ...Array.from({ length: 20 }, (_, i) => `math:${i + 1}`)].flatMap((v) => { const x = readItem(v); return x ? [{ value: v, label: x.text }] : []; });
+  const tests = [...mocks.map((n) => `full:${n}`), ...mocks.map((n) => `rw:${n}`), ...Array.from({ length: 20 }, (_, i) => `math:${i + 1}`), ...LONG.map((x) => `long:${x.k}`)].flatMap((v) => { const x = readItem(v); return x ? [{ value: v, label: x.text }] : []; });
   const cell = (t: Task, s: Sub | undefined) => (!s ? null : t.max_score === 10 ? `${s.score ?? 0}/10` : `${s.score ?? 0}`);
 
   return (
     <>
-      <AdsatHeader name={profile.full_name} role={profile.role} />
-      <main className="container-x space-y-10 py-8 sm:py-10">
-        <div>
-          <Link href="/andsat/teacher" className="text-sm font-bold text-brand-700 hover:underline">Tất cả lớp</Link>
-          <div className="mt-3 flex flex-wrap items-start justify-between gap-6">
-            <div>
-              <span className={`badge ${course === "S16" ? "bg-ink text-white" : "bg-butter-300"}`}>{DSAT_COURSES[course]}</span>
-              <h1 className="h1 mt-2">{cls.name}</h1>
-              {cls.description && <p className="mt-1 text-mute">{cls.description}</p>}
-              {cls.course !== course && <p className="mt-2 rounded-2xl bg-butter-100 px-3 py-2 text-sm">Đang chờ quản trị xác nhận khóa. Bạn vẫn giao bài được bình thường.</p>}
-            </div>
-            <div className="rounded-2xl border-2 border-ink bg-butter-100 px-5 py-3"><p className="text-sm">Mã vào lớp</p><p className="font-mono text-2xl font-bold tracking-widest">{cls.join_code}</p></div>
-          </div>
-          <nav className="mt-5 flex flex-wrap gap-2 text-sm" aria-label="Công cụ của lớp">
-            {manage && <a href="#giao-bai" className="btn btn-accent">Giao bài</a>}
-            <Link href={`/teacher/classes/${id}/schedule`} className="btn-soft">Lịch học và điểm danh</Link>
-            <Link href={`/teacher/classes/${id}`} className="btn-soft">Tài liệu, phòng học online, email</Link>
-            <a href={A(course === "S16" ? "khoa-1600" : "khoa-1500")} className="btn-soft">Giáo trình của khóa</a>
-          </nav>
-        </div>
+      <ClassFrame c={c} tab="">
+        <p className="flex flex-wrap gap-2 text-sm">
+          {manage && <a href="#giao-bai" className="btn btn-accent">Giao bài</a>}
+          <a href={A(course === "S16" ? "khoa-1600" : "khoa-1400")} className="btn-soft">Giáo trình của khóa</a>
+          <a href={A("giao-vien")} className="btn-soft">Ra đề và in phiếu</a>
+          {students.length > 0 && <a href={`/andsat/teacher/classes/${id}/bang-diem`} download className="btn-soft">Tải bảng điểm</a>}
+        </p>
         {!ready && <NeedsUpdate />}
 
         <section>
@@ -125,15 +109,33 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                 <div><label className="label" htmlFor="st-pass">Mật khẩu (từ 6 ký tự)</label><input id="st-pass" name="password" className="input" required minLength={6} autoComplete="off" /></div>
                 <div><label className="label" htmlFor="st-mail">Email nhận bài (không bắt buộc)</label><input id="st-mail" name="contact_email" type="email" className="input" autoComplete="off" /></div>
               </VForm>
-              <p className="mt-3 text-sm text-mute">Học sinh đã có tài khoản Aenglish thì chỉ cần đăng nhập ADSAT rồi nhập mã lớp.</p>
+            </details>
+          )}
+          {manage && pool && pool.list.length > 0 && (
+            <details className="card mt-4">
+              <summary className="cursor-pointer font-bold">Thêm em đã có tài khoản</summary>
+              <PickStudents list={pool.list.map((s) => ({ id: s.id, name: s.full_name, note: s.username ?? s.hint ?? "" }))} action={addOldStudents.bind(null, id)} />
             </details>
           )}
         </section>
 
+        {students.length > 0 && (
+          <section>
+            <h2 className="h2 text-2xl">Học đều mỗi ngày</h2>
+            <p className="mt-2">Số câu mỗi em làm trong 14 ngày qua. Ô trống là ngày không học.</p>
+            <div className="card mt-4 overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead><tr className="text-mute"><th className="py-2 pr-4 text-left font-semibold">Tên</th>{days.map((d) => <th key={d} className="px-0.5 py-2 text-center font-semibold">{Number(d.slice(8))}/{Number(d.slice(5, 7))}</th>)}<th className="py-2 pl-3 text-right font-semibold">Số ngày</th></tr></thead>
+                <tbody>{students.map((s) => { const D = map.get(s.id)?.stats.days ?? {}; return <tr key={s.id}><td className="py-1 pr-4 font-bold whitespace-nowrap">{s.full_name}</td>{days.map((d) => <td key={d} className="p-0.5"><span className={`flex h-9 min-w-9 items-center justify-center rounded-lg ${!D[d] ? "bg-paper-2" : D[d] >= 30 ? "bg-lime-300 font-bold" : D[d] >= 10 ? "bg-lime-100 font-bold" : "bg-butter-100"}`}>{D[d] || <span className="sr-only">Không học</span>}</span></td>)}<td className="pl-3 text-right font-bold">{days.filter((d) => D[d]).length}/14</td></tr>; })}</tbody>
+              </table>
+            </div>
+          </section>
+        )}
+
         {manage && (
           <section id="giao-bai" className="scroll-mt-24">
             <h2 className="h2 text-2xl">Giao bài</h2>
-            <div className="card mt-4"><AssignForm action={assignDsat.bind(null, id)} courseName={DSAT_COURSES[course]} weeks={weeks} nextWeek={nextWeek} skills={[...domains].map(([domain, list]) => ({ domain, list }))} tests={tests} weak={weak} /></div>
+            <div className="card mt-4"><AssignForm action={assignDsat.bind(null, id)} courseName={DSAT_COURSES[course]} weeks={weeks} nextWeek={nextWeek} skills={[...domains].map(([domain, list]) => ({ domain, list }))} tests={tests} books={BOOKS} weak={weak} /></div>
           </section>
         )}
 
@@ -146,7 +148,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                 <tbody className="divide-y divide-line">
                   {tasks.map((t) => (
                     <tr key={t.id}>
-                      <td className="py-2.5 pr-4"><b>{t.title}</b><span className="mt-0.5 block text-mute">{t.due_at ? `Hạn ${timeVi(t.due_at)}` : "Không có hạn"}</span>{manage && <DeleteTask action={deleteDsatTask.bind(null, id, t.id)} />}</td>
+                      <td className="py-2.5 pr-4"><b>{t.title}</b><span className="mt-0.5 block text-mute">{t.due_at ? `Hạn ${timeVi(t.due_at)}` : "Không có hạn"}</span>{manage && students.some((s) => !subs.has(`${t.id} ${s.id}`)) && <span className="mr-3"><Act action={remindDsat.bind(null, id, t.id)} label="Nhắc em chưa nộp" tell className="text-xs font-semibold text-mute underline" /></span>}{manage && <DeleteTask action={deleteDsatTask.bind(null, id, t.id)} />}</td>
                       {students.map((s) => {
                         const x = subs.get(`${t.id} ${s.id}`), v = cell(t, x), late = !x && t.due_at && Date.parse(t.due_at) < Date.now();
                         const share = x ? (x.score ?? 0) / t.max_score : 0;
@@ -180,7 +182,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             </ul>
           </section>
         )}
-      </main>
+      </ClassFrame>
     </>
   );
 }

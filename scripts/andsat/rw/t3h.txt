@@ -1,0 +1,215 @@
+#WIC M
+P Museum labels are meant to inform visitors without distracting them. The best ones, according to one designer, are nearly ______: visitors absorb the facts they contain and later cannot recall having read anything at all.
++ imperceptible
+- indecipherable || Không đọc được thì làm sao tiếp thu thông tin.
+- superfluous || Thừa: nhưng khách vẫn học được từ nhãn.
+- exhaustive || Đầy đủ chi tiết không hợp với việc không nhớ đã đọc.
+E Khách không nhớ là mình đã đọc: nhãn gần như không ai nhận ra.
+#WIC H
+P Early admirers treated the poet's plain style as a sign of artlessness, but her drafts tell another story. Forty versions of one eight-line poem survive, evidence that its apparent simplicity was ______.
++ hard-won
+- accidental || Bốn mươi bản nháp cho thấy điều ngược lại.
+- overrated || Đoạn không chê giá trị bài thơ.
+- short-lived || Không nói về thời gian tồn tại.
+E "But" phản bác "artlessness" (tự nhiên, không dụng công). Bốn mươi bản nháp: giản dị nhờ công phu.
+#WIC H
+P The agency's report does not quite ______ the mayor. It finds no evidence that she broke the law, but it notes more than once that she failed to answer the investigators' questions.
++ exonerate
+- implicate || "Does not quite implicate" thì vế sau "but" phải có lợi cho bà; ở đây lại bất lợi.
+- acknowledge || Báo cáo có nhắc tới bà rõ ràng.
+- emulate || Noi gương: vô nghĩa ở đây.
+E Không có bằng chứng phạm luật, nhưng còn điểm đáng ngờ: chưa hẳn minh oan (exonerate).
+#WIC H
+P Physicists long regarded the discrepancy between the two measurements as a nuisance to be explained away by faulty equipment. As better instruments failed to remove it, however, the discrepancy came to seem less an error than ______: a clue that the theory itself was incomplete.
++ a portent
+- an artifact || Artifact (sai số do thiết bị) đồng nghĩa với error nên không thể đối lập.
+- a concession || Sự nhượng bộ: không hợp nghĩa.
+- a formality || Thủ tục hình thức: không hợp với "clue".
+E Dấu hai chấm giải thích: manh mối báo trước điều lớn hơn, tức là một điềm báo (portent). "Less X than Y" loại từ đồng nghĩa với error.
+#WIC H
+P Although the senator insisted that her remarks had been ______, aides later confirmed that she had rehearsed them, pauses and all, for most of a week.
++ extemporaneous
+- incendiary || Kích động: việc tập trước không phản bác điều này.
+- equivocal || Nước đôi: không đối lập với việc tập dượt.
+- meticulous || Tỉ mỉ thì cùng chiều với tập dượt, không hợp "although".
+E "Although" cần từ trái với "rehearsed": ứng khẩu, không chuẩn bị.
+#TSP M
+P The following text is adapted from a novel. "You will like it here," said my uncle, in the voice in which he sold horses. He showed me the orchard, the good well, the room with morning light. He did not show me the north field, and when I asked what was behind the hedge he admired the hedge.
+Q Which choice best describes the overall structure of the text?
++ It presents a character's praise for a place while indicating that he is hiding something about it.
+- It describes a place that the narrator remembers fondly and then explains why she had to leave it. || Người kể mới đến, không phải nhớ lại.
+- It contrasts the narrator's low expectations of a place with the pleasant surprise that she finds there. || Không nói kỳ vọng thấp.
+- It lists the features of a farm in order to show how much the uncle knows about growing fruit. || Danh sách chỉ làm nền cho sự né tránh.
+E Giọng bán ngựa, không chỉ cánh đồng phía bắc, bị hỏi thì khen hàng rào: ông đang né một điều gì đó.
+#TSP H
+P Economists have long known that people value an object more once they own it. **It is tempting to call this a simple mistake.** Yet owners often know things that buyers cannot: how the coat has worn, where the bicycle sticks. A seller who asks for more than a stranger offers may be pricing that knowledge. Whether this accounts for the whole effect is doubtful, but it surely accounts for some of it.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It raises an interpretation that the text goes on to complicate.
+- It states the conclusion that the evidence in the text supports. || Câu sau mở bằng "Yet", tức là không ủng hộ hẳn.
+- It introduces a finding that economists were slow to accept. || Đây là cách diễn giải, không phải phát hiện; và nhà kinh tế đã biết từ lâu.
+- It dismisses a view that the rest of the text goes on to defend. || Đảo ngược: câu nêu quan điểm, phần sau làm nó yếu đi.
+E "It is tempting to..." báo trước một cách hiểu dễ dãi. "Yet" đưa ra lý do khác, và câu cuối thừa nhận chỉ một phần: complicate chứ không phải bác bỏ hẳn.
+#CTC H
+P1 The spread of a single trade language along a coast is usually explained by commerce: people learn the language in which they can sell. Where markets were large, linguists have argued, the trade language displaced local ones within a few generations.
+P2 Tax rolls from three coastal towns record merchants' names and the languages in which their oaths were taken. Merchants who did business in the trade language for forty years still swore in a local language, as did their grandchildren. The trade language was everywhere, the rolls suggest, and at home almost nowhere.
+Q Based on the texts, how would the author of Text 2 most likely respond to the argument attributed to linguists in Text 1?
++ By drawing a distinction between using a language for business and giving up another language for it
+- By disputing the idea that the people of the coastal towns learned the trade language in order to sell || Text 2 xác nhận thương nhân có dùng tiếng này để buôn bán.
+- By suggesting that the trade language spread more slowly in small markets than it did in large ones || Text 2 không so sánh quy mô chợ.
+- By claiming that tax rolls are a poor source of evidence about the languages that merchants spoke || Text 2 dựa vào chính tax rolls.
+E Text 1: buôn bán làm tiếng thương mại THAY THẾ tiếng địa phương. Text 2: dùng khắp chợ mà ở nhà vẫn giữ tiếng cũ. Điểm bác bỏ là bước nhảy từ "dùng" sang "thay thế".
+#CID M
+P It is often said that the invention of the elevator made tall buildings possible. The more interesting effect was on the buildings already standing. Before elevators, the top floor of a hotel was its cheapest, reached by a long climb and left to servants and students. Within a generation it had become the most expensive. The rooms had not changed; the stairs had merely stopped mattering.
+Q Which choice best states the main idea of the text?
++ Elevators reversed the value of upper floors by removing what had made them undesirable.
+- Elevators mattered less to the history of architecture than most people have tended to believe. || Tác giả nói tác động KHÁC thú vị hơn, không nói thang máy kém quan trọng.
+- Hotels were the first buildings whose owners understood how profitable elevators could be. || Khách sạn chỉ là ví dụ.
+- Upper floors became more expensive because their rooms were rebuilt for wealthier guests. || Trái: "The rooms had not changed".
+E Tầng trên cùng từ rẻ nhất thành đắt nhất; phòng không đổi, chỉ có cầu thang hết quan trọng.
+#CID H
+P The following text is adapted from an essay on translation. A bad translator is not one who makes mistakes; everyone makes mistakes. A bad translator is one who is never puzzled. Puzzlement is the sound a foreign sentence makes when it meets the limits of our own, and whoever does not hear it has not been listening but only looking up words.
+Q Based on the text, what would the author most likely say about a translator who finds a text easy throughout?
++ That the translator has probably failed to notice what is distinctive in the original
+- That the translator must know the foreign language better than most of its speakers do || Tác giả coi "không bao giờ bối rối" là dấu hiệu xấu.
+- That the translator will make fewer mistakes than one who is frequently puzzled || Tác giả gạt chuyện lỗi sang một bên.
+- That the translator should have relied more on dictionaries and less on instinct || Ngược: "only looking up words" là lời chê.
+E Không thấy bối rối = "has not been listening": bỏ lỡ chỗ câu nước ngoài vượt giới hạn tiếng mình.
+#COT H
+P Ecologist Ruben Castell found that songbirds in noisy parks sing at a higher pitch than those in quiet parks. He argues that individual birds adjust their songs in response to noise, rather than that birds born with higher-pitched songs are more likely to settle in noisy parks.
+Q Which finding, if true, would most directly support Castell's argument?
++ When a road beside one park was closed for repairs, the banded birds living there lowered the pitch of their songs within days.
+- Songbirds in noisy parks were found to have more offspring if they sang at a high pitch than if they sang at a low pitch. || Ủng hộ chọn lọc theo giọng, không phải cá thể tự điều chỉnh.
+- The pitch of songbirds' songs was found to be higher in the noisiest parks than in parks with only a moderate amount of noise. || Lặp lại tương quan ban đầu, cả hai cách giải thích đều khớp.
+- Young songbirds raised in quiet parks were found to avoid noisy parks when they were old enough to choose a place to live. || Nói về chọn chỗ ở, nghiêng về giả thuyết đối thủ.
+E Cần phân biệt hai cách giải thích. Cùng những con chim (đeo vòng), tiếng ồn mất đi, cao độ hạ xuống: từng cá thể có điều chỉnh.
+K Khi đề cho hai cách giải thích cạnh tranh, tìm đáp án mà CHỈ một bên tiên đoán được. Đáp án chỉ lặp lại hiện tượng ban đầu luôn là bẫy.
+#COT H
+P In a study of a nineteenth-century port, historian Leila Mansour contends that the city's newspapers exaggerated the danger of its waterfront in order to win support for a new police force.
+Q Which finding, if true, would most seriously weaken Mansour's claim?
++ Hospital and court records from the same years show rates of waterfront violence at least as high as those the newspapers reported.
+- The newspapers printed more stories about the waterfront in the year before the police force was created than in the year after. || Ủng hộ hoặc trung tính với luận điểm.
+- Several of the newspapers' owners also owned warehouses on the waterfront and would have benefited from the new police force. || Cho thấy động cơ, làm luận điểm mạnh hơn.
+- Newspapers in other ports of the period printed similar stories about their waterfronts, and some of these ports had police already. || Không cho biết báo ở đây có phóng đại hay không.
+E Luận điểm đứng trên chữ "exaggerated". Nếu số liệu độc lập cao bằng hoặc hơn báo đăng thì không có phóng đại.
+#COQ H
+T Seed Germination After Five Weeks (percent)
+R Treatment|Species A|Species B
+R No treatment|12|58
+R Smoke only|15|57
+R Heat only|14|21
+R Smoke and heat|71|20
+P Two shrub species grow in a region where wildfires are common. A student claims that Species A depends on fire for germination in a way that neither heat nor smoke alone can replace, whereas Species B is harmed by one feature of fire but not by the other. Which data best support the claim?
+Q Which choice best describes data from the table that support the student's claim?
++ Species A reached 71% only with smoke and heat together, while Species B fell from 58% to 21% with heat but stayed at 57% with smoke.
+- Species A had the lowest percentage of any species with no treatment, at 12%, while Species B had the highest percentage, at 58%, under the same conditions. || Chỉ nói khi không xử lý, chưa đụng tới khói và nhiệt.
+- Species A reached 71% with smoke and heat together, while Species B reached only 20%, the lowest percentage recorded for that species. || Thiếu số liệu từng yếu tố riêng, nên chưa chứng minh "neither alone" và "one but not the other".
+- Species B germinated at a higher rate than Species A did with no treatment, with smoke only, and with heat only, but not with both together. || So hai loài với nhau, không tách tác động từng yếu tố.
+E Luận điểm có hai nửa. A: chỉ kết hợp mới lên 71 (riêng lẻ 15 và 14). B: nhiệt làm giảm còn 21, khói thì không (57). Chỉ một đáp án phủ cả hai nửa.
+#INF H
+P In one valley, farmers have for centuries planted potatoes of many varieties in a single field, though a few varieties yield far more than the rest. Agronomists who persuaded some families to plant only the best varieties saw harvests rise for four years. In the fifth year a disease that attacks those varieties destroyed nearly the whole crop, while mixed fields lost about a tenth. The farmers' practice, then, may be best understood as ______
++ a way of avoiding ruinous years at the cost of larger harvests in ordinary ones.
+- a tradition that has continued although it no longer serves the farmers' interests. || Năm thứ năm cho thấy nó có ích.
+- a method of discovering which varieties of potato yield the most in a given valley. || Họ đã biết loại nào năng suất cao.
+- a sign that farmers were unaware of how much more some varieties could yield. || Đoạn không nói họ không biết.
+E Trồng lẫn: năm thường thu ít hơn, năm bệnh chỉ mất một phần mười. Đó là đánh đổi lấy an toàn.
+#INF H
+P Critics have noted that the composer's published scores contain almost no instructions about tempo and have concluded that he left the matter to performers. But he published only works that he had already conducted many times with his own orchestra, whose members had learned from him exactly how each piece should go. The absence of instructions, therefore, may show only that ______
++ he did not foresee performances by musicians who had not worked with him.
+- he believed that tempo was less important than other features of his music. || Ông đã dạy dàn nhạc chính xác từng bản, nên không phải xem nhẹ.
+- his orchestra often disagreed with him about how quickly to play each piece. || Trái với "had learned from him exactly".
+- he changed his mind about the proper tempo each time he conducted a work. || Trái với "exactly how each piece should go".
+E Người trong dàn nhạc đã biết tempo nên không cần ghi. Vậy thiếu ghi chú chỉ cho thấy ông viết cho người đã biết, không phải thả tự do.
+#BOU M
+P The physicist's notebooks reveal a pattern: she would state a problem in one line, leave the rest of the page ______ and return to it, sometimes years later, in a different color of ink.
++ blank,
+- blank; || Danh sách ba động từ đơn giản dùng phẩy.
+- blank: || Hai chấm cắt đôi danh sách hành động.
+- blank || Hai món trước đã ngăn bằng phẩy, trước "and" món thứ ba cần phẩy theo quy ước.
+E Ba hành động song song: would state..., leave..., and return...
+#BOU H
+P Three cities bid to host the festival: Oaxaca, which had held it ______ Medellín, which had never applied before; and Quito, whose bid arrived a day late.
++ twice;
+- twice, || Các mục trong danh sách đã chứa dấu phẩy; mục sau dùng chấm phẩy nên mục này cũng vậy.
+- twice: || Chỉ một dấu hai chấm mở danh sách là đủ.
+- twice || Thiếu dấu ngăn giữa hai mục.
+E Danh sách phức tạp: các mục có dấu phẩy bên trong nên ngăn bằng chấm phẩy. Dấu hiệu là "before; and Quito".
+#BOU H
+P What surprised the restorers was not that the ceiling had been repainted ______ that it had been repainted eleven times.
++ but
+- , but, || "Not that... but that" là cặp đi liền; dấu phẩy sau but là sai.
+- ; but || Vế sau không phải mệnh đề độc lập.
+- : but || Hai chấm phá cặp "not... but".
+E Cặp tương liên "not that X but that Y" không cần dấu câu chen vào.
+#BOU H
+P Paleontologist Mary Higby Schweitzer reported finding soft tissue in a dinosaur bone, a claim so ______ that other laboratories spent years trying to explain it away.
++ surprising
+- surprising, || Không chen dấu phẩy vào cấu trúc "so... that".
+- surprising: || Hai chấm cắt cấu trúc "so... that".
+- surprising; || Vế "that..." không độc lập.
+E "So surprising that" là một khối, không dấu câu ở giữa.
+#FSS M
+P The collection of letters that the two scientists exchanged during the war years ______ how often each doubted the other's results.
++ reveals
+- reveal || Chủ ngữ chính là collection, không phải letters hay years.
+- revealing || Không phải động từ chia; câu mất vị ngữ.
+- have revealed || Số nhiều, không hợp với collection.
+E Gạch "of letters that ... during the war years": The collection reveals.
+#FSS H
+P By the time the survey ship returned in 1931, the volcano that its crew had come to map ______ beneath the sea.
++ had vanished
+- has vanished || Hiện tại hoàn thành không dùng với mốc quá khứ 1931.
+- vanishes || Hiện tại đơn không hợp chuỗi quá khứ.
+- will have vanished || Tương lai hoàn thành không hợp "returned".
+E "By the time + quá khứ đơn": việc xảy ra trước đó dùng quá khứ hoàn thành.
+#FSS H
+P The novelist claimed to dislike research, yet her notebooks show that for each chapter she interviewed witnesses, visited the sites she described, and ______ local newspapers of the period.
++ read
+- reading || Phá song song với interviewed, visited.
+- she read || Thừa chủ ngữ trong chuỗi động từ song song.
+- to read || Nguyên mẫu không song song với hai động từ quá khứ.
+E Chuỗi song song: interviewed, visited, and read (quá khứ của read).
+#TRA M
+P Concrete made with seawater was long considered too weak for building. Tests on Roman harbor walls, which were made with seawater and still stand, have prompted engineers to look again. ______ some now argue that, with the right volcanic ash, seawater makes concrete stronger over time.
++ Indeed,
+- Conversely, || Câu sau cùng chiều với việc xem xét lại.
+- For this reason, || Lập luận của kỹ sư không phải kết quả trực tiếp của "look again" mà là bước mạnh hơn của cùng ý.
+- Regardless, || Không gạt bỏ điều gì ở trước.
+E Câu cuối đẩy ý trước lên mức mạnh hơn (không chỉ xem lại mà còn cho rằng tốt hơn): Indeed.
+#TRA H
+P The philosopher's defenders say that he never endorsed the regime. That is true but beside the point. No one accuses him of endorsing it. ______ the charge is that he saw what was happening and said nothing.
++ Rather,
+- Moreover, || Không phải thêm một lời buộc tội nữa mà là chỉnh lại lời buộc tội.
+- Consequently, || Không có quan hệ nhân quả.
+- Admittedly, || Không phải nhượng bộ: tác giả đang nêu lập trường chính.
+E "No one accuses him of X. Rather, the charge is Y": thay cái sai bằng cái đúng.
+#TRA H
+P Small sailboats are built to heel, or lean, in a strong wind. As the boat leans, the sail spills some of the wind that is pushing it over. ______ the very motion that alarms new sailors is what keeps the boat from capsizing.
++ In effect, then,
+- To that end, || "Vì mục đích đó" cần hành động có chủ đích theo sau.
+- By comparison, || Không so sánh hai thứ.
+- In the meantime, || Không nói về thời gian song song.
+E Câu cuối rút ra ý nghĩa tổng kết từ hai câu trước: In effect, then.
+#SYN H
+N Some economists study "desire paths," trails worn by people walking where no path was built.
+N At one university, planners waited a year before paving any paths on a new lawn.
+N They then paved the trails that students had worn.
+N At another university, planners paved paths first.
+N Within two years, students there had worn four trails that crossed the lawn between the paved paths.
+Q The student wants to use the two universities to argue that planners should observe before they build. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ One university waited a year and paved the trails students had worn; another paved first, and within two years students had worn four trails of their own.
+- Two universities approached the paving of paths on a lawn differently, with planners at one of them waiting a year before they paved any of the paths. || Nêu khác biệt nhưng không cho thấy hậu quả của việc lát trước.
+- Desire paths, which are studied by some economists, are trails that are worn by people walking where no path was built, as happened at two universities. || Chỉ định nghĩa.
+- At one university, students wore four trails across a lawn within two years, even though planners there had already paved paths for the students to use. || Thiếu trường hợp chờ quan sát, nên chưa thành lập luận so sánh.
+E Muốn thuyết phục "quan sát trước khi xây" phải có cả hai kết cục: chờ thì khớp, lát trước thì bị đi tắt.
+#SYN H
+N Octavia Butler was an American science fiction writer.
+N Her novel Kindred was published in 1979.
+N In it, a Black woman living in 1976 is pulled back in time to a plantation before the Civil War.
+N Butler called the book "a kind of grim fantasy."
+N She noted that it contains no scientific explanation for the time travel.
+Q The student wants to present Butler's own view of how Kindred should be classified, along with her reason. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because Kindred offers no scientific explanation for its time travel, Butler called the novel "a kind of grim fantasy" rather than science fiction.
+- Although Octavia Butler was a science fiction writer, her 1979 novel Kindred is about a woman who is pulled back in time to a plantation. || Không nêu quan điểm của Butler.
+- Butler called Kindred, in which a woman living in 1976 is pulled back in time to the years before the Civil War, "a kind of grim fantasy." || Có phân loại nhưng thiếu lý do.
+- Kindred, a novel published in 1979 by Octavia Butler, contains time travel but does not contain any scientific explanation for how it occurs. || Có lý do nhưng thiếu cách phân loại.
+E Hai yêu cầu: cách phân loại của chính bà ("grim fantasy") VÀ lý do (không có giải thích khoa học).

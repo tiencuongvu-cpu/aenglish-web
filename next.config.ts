@@ -69,6 +69,8 @@ const nextConfig: NextConfig = {
   // Old Vietnamese addresses keep working and point to the new English pages.
   async redirects() {
     return [
+      // AnDSAT (Digital SAT) is a static site in public/andsat until it has its own domain.
+      { source: "/andsat", destination: "/andsat/index.html", permanent: false },
       { source: "/dang-nhap", destination: "/login", permanent: true },
       { source: "/hoc-vien", destination: "/join", permanent: true },
       { source: "/giao-vien", destination: "/teach", permanent: true },

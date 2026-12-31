@@ -1,0 +1,212 @@
+#WIC E
+P Early lighthouse keepers had to be remarkably ______: they lit the lamps at dusk every evening, trimmed the wicks at the same hours each night, and recorded the weather without missing a day.
++ consistent
+- creative || Không có chi tiết nào về sự sáng tạo.
+- generous || Đoạn nói về nề nếp, không nói về lòng hào phóng.
+- cautious || Thận trọng nghe hợp với nghề, nhưng các ví dụ đều nói về sự đều đặn, không nói về tránh rủi ro.
+E Sau dấu hai chấm là lời giải thích: every evening, same hours, without missing a day. Từ cần điền phải tóm tắt được sự đều đặn, nên chọn consistent.
+#WIC M
+P Although the committee praised the architect's design for its beauty, members worried that the building would be ______ to maintain, since its curved glass panels would each have to be replaced by hand.
++ costly
+- pleasant || Trái với worried.
+- simple || Trái nghĩa: thay từng tấm bằng tay là không đơn giản.
+- familiar || Không liên quan tới lý do được nêu.
+E "Although... praised" báo hiệu vế sau tiêu cực; lý do "replaced by hand" chỉ ra tốn công và tốn tiền: costly.
+#WIC M
+P Marine biologist Asha Moreno's team found that the sea star's response to light is not uniform across its body. Instead, the response is ______ to the tips of the arms, where the animal's simple eyes are located.
++ confined
+- indifferent || Indifferent to = thờ ơ với, không hợp với response.
+- equivalent || Equivalent to = tương đương với, sai nghĩa.
+- hostile || Hostile to = thù địch với, không hợp ngữ cảnh khoa học này.
+E "Not uniform... Instead" cho biết phản ứng chỉ xảy ra ở một chỗ. Confined to = giới hạn ở.
+#WIC M
+P As used in many reviews of her early novels, the word "quiet" does not suggest that little happens. Rather, critics use it to describe the way Tran's narrators ______ the most dramatic events, mentioning a house fire, for example, only in passing.
++ understate
+- anticipate || Đoạn không nói về dự đoán trước sự kiện.
+- celebrate || Trái với việc chỉ nhắc thoáng qua.
+- invent || Không có dấu hiệu nào về bịa chuyện.
+E Ví dụ "mentioning a house fire only in passing" là nói giảm mức độ quan trọng: understate.
+#WIC H
+P Some historians treat the diary as a transparent record of daily life in the port. Yet its author revised the entries years later with publication in mind, a fact that should make scholars ______ about accepting every detail at face value.
++ circumspect
+- optimistic || Lạc quan trái với lời cảnh báo.
+- nostalgic || Hoài niệm không liên quan tới độ tin cậy.
+- unequivocal || Unequivocal = dứt khoát, trái với việc cần dè dặt.
+E Nhật ký đã bị sửa để xuất bản, nên không thể tin ngay. Circumspect = thận trọng, dè dặt.
+#TSP M
+P The following text is adapted from a short story. Mr. Linh had wound the shop's clocks every morning for thirty years. On the day the new owners came, he wound them again, though nobody had asked him to, and stood a moment listening until all of them agreed on the hour. Then he laid the key on the counter, very gently, as one might set down a sleeping bird.
+Q Which choice best describes the function of the comparison in the last sentence?
++ It conveys the tenderness Mr. Linh feels toward the work he is giving up.
+- It suggests that Mr. Linh is afraid of the new owners and of what they will do with the shop. || Không có chi tiết nào về sợ hãi; cử chỉ là dịu dàng.
+- It indicates that the key is unusually heavy. || Hiểu theo nghĩa đen; so sánh với chú chim ngủ nói về sự nhẹ nhàng.
+- It shows that Mr. Linh plans to return to the shop. || Để lại chìa khóa cho thấy điều ngược lại.
+E Đặt chìa khóa "như đặt một chú chim đang ngủ" là cử chỉ trân trọng. Gắn với ba mươi năm lên dây cót, nó cho thấy tình cảm với công việc phải rời bỏ.
+#TSP M
+P When a tree falls in a dense forest, sunlight suddenly reaches the ground. Seedlings that had survived for years in deep shade begin to grow rapidly, competing for the opening. Within a few decades one or two of them fill the gap, and the floor below is dark again. Ecologists therefore describe an old forest not as unchanging but as a shifting patchwork of gaps at different stages of closing.
+Q Which choice best describes the overall structure of the text?
++ It traces a process and then presents a general view that the process supports.
+- It introduces a problem and then evaluates several solutions that people have proposed for it. || Không có vấn đề hay giải pháp nào được đánh giá.
+- It describes two competing theories and then favors one of them. || Chỉ có một cách nhìn được trình bày.
+- It presents a common belief and then lists the reasons it became popular. || Không nói vì sao một niềm tin trở nên phổ biến.
+E Ba câu đầu kể một quá trình theo thời gian; câu cuối với "therefore" rút ra cách nhìn chung về khu rừng già.
+#CTC M
+P1 For decades, researchers assumed that the giant stone jars found on a highland plateau were used to store food or water. The jars are large, durable, and often located near old trade routes, where travelers would have needed supplies.
+P2 Archaeologist Dana Whitlock and colleagues recently analyzed soil from around several jars and found human remains buried at nearly every one. No traces of grain or other stored food were detected inside the jars themselves.
+Q Based on the texts, how would Whitlock and colleagues (Text 2) most likely respond to the assumption described in Text 1?
++ They would argue that the available physical evidence points to a burial-related purpose instead.
+- They would agree with it but claim that the jars stored water rather than food for passing travelers. || Text 2 không hề nói tới nước.
+- They would say that the jars were too far from trade routes to be useful to travelers. || Text 2 không bàn tới vị trí tuyến đường.
+- They would contend that the jars are not as old as researchers once believed. || Không có thông tin về niên đại.
+E Text 2 đưa hai bằng chứng: có hài cốt quanh hầu hết các chum, không có dấu vết lương thực bên trong. Cả hai bác bỏ giả thuyết trữ đồ và hướng tới mai táng.
+#CID E
+P Bamboo bicycles are built by hand from stalks that have been dried for several months. Because each stalk differs in thickness, no two frames are identical, and builders must adjust their measurements constantly. Riders often mention the smooth feel of the frames, which absorb vibration better than many metal ones do.
+Q According to the text, why must builders of bamboo bicycles constantly adjust their measurements?
++ The stalks they use vary in thickness.
+- The frames absorb a great deal of vibration. || Đúng theo bài nhưng là lý do người đi xe thích, không phải lý do phải chỉnh số đo.
+- The stalks shrink while the bicycle is being ridden. || Bài không nói điều này.
+- Riders request frames of many different sizes. || Bài không nhắc tới yêu cầu kích cỡ.
+E Câu 2: "Because each stalk differs in thickness... builders must adjust their measurements constantly."
+#CID M
+P City planners once judged a street by how quickly cars could travel along it. More recently, some have begun counting other things: how many people stop to talk, how many children play outside, how many shop doors stand open. These planners do not dismiss traffic flow. They argue, however, that a street that moves cars well but gives residents no reason to linger has succeeded at only part of its job.
+Q Which choice best states the main idea of the text?
++ Some planners now evaluate streets by how well they serve community life as well as traffic.
+- Planners have concluded that the speed of traffic no longer matters to the people who live beside a street. || Trái với "do not dismiss traffic flow".
+- Streets with many open shops tend to have slower traffic. || Bài không nêu mối liên hệ này.
+- Children are safer on streets that were designed long ago. || Bài không so sánh độ an toàn.
+E Ý chính phải bao được cả hai phần: vẫn tính giao thông, nhưng thêm đời sống cộng đồng.
+#COT M
+P Ornithologist Maya Feld hypothesizes that city-dwelling great tits sing at a higher pitch than forest-dwelling ones do in order to be heard over traffic, whose noise is mostly low in pitch.
+Q Which finding, if true, would most directly support Feld's hypothesis?
++ In cities, great tits living beside busy roads sing at a higher pitch than those living in quiet parks do.
+- Great tits in cities begin singing earlier in the morning than great tits in forests do throughout the spring. || Nói về thời gian hát, không nói về cao độ.
+- Forest-dwelling great tits sing more loudly when other birds are nearby. || Nói về âm lượng và chim khác, không nói về tiếng xe.
+- Many bird species in cities have larger populations than they did fifty years ago. || Không liên quan tới cao độ tiếng hát.
+E Giả thuyết: cao độ tăng VÌ tiếng xe. Bằng chứng mạnh nhất giữ nguyên yếu tố thành phố, chỉ thay đổi mức tiếng xe, và cho thấy cao độ thay đổi theo.
+#COT M
+P "The Orchard Wall" is a 1911 poem by an imagined writer, E. M. Harrow. In the poem, the speaker presents the wall as something that brings two neighbors together rather than keeping them apart: ______
+Q Which quotation from "The Orchard Wall" most effectively illustrates the claim?
++ "Each spring we meet along its length to mend / what frost has moved, and part as friend from friend."
+- "The stones are gray, and older than the farm; / the moss upon them keeps the mortar warm." || Chỉ tả bức tường, không có hai người hàng xóm.
+- "He keeps his apples, I my rows of rye; / we nod across, and let the year go by." || Hai người vẫn ở hai bên và giữ khoảng cách.
+- "I built it high so none could see me grieve, / nor ask me why the others had to leave." || Bức tường ở đây để che giấu, ngược với luận điểm.
+E Cần đủ hai ý: có bức tường và nó đưa hai người lại gần nhau. Chỉ câu "we meet along its length to mend... friend from friend" có cả hai.
+#COQ M
+T Average Number of Visitors per Day to Four Branches of a Library
+R Branch|2019|2024
+R Harbor|310|295
+R Hillside|180|265
+R Northgate|240|238
+R Old Town|205|120
+P A library system extended the opening hours of just one of its branches in 2020. A student claims that the change probably increased attendance at that branch, noting that while attendance at the other three branches stayed about the same or fell, ______
+Q Which choice most effectively uses data from the table to complete the statement?
++ attendance at the Hillside branch rose from 180 visitors per day in 2019 to 265 in 2024.
+- the Harbor branch had the most visitors per day in both 2019 and 2024, ahead of the other branches. || Số liệu đúng, nhưng Harbor giảm, không minh họa cho mức tăng.
+- attendance at the Old Town branch fell from 205 visitors per day to 120. || Đúng số liệu nhưng là giảm, ngược với điều cần chứng minh.
+- the Northgate branch had more visitors per day than the Hillside branch in 2024. || Sai số liệu: 238 nhỏ hơn 265.
+E Luận điểm cần một chi nhánh TĂNG trong khi ba chi nhánh kia giữ nguyên hoặc giảm. Chỉ Hillside tăng (180 lên 265).
+#INF M
+P Honeybees that find a good source of nectar perform a "waggle dance" inside the hive that signals the direction of the source relative to the sun. On heavily overcast days, bees can still detect the sun's position from patterns of light in even a small patch of blue sky. When researchers blocked all view of the sky, however, returning bees danced in random directions. This result suggests that ______
++ bees depend on information from the sky to communicate where nectar is located.
+- bees cannot find nectar on overcast days because the flowers they visit close without sunlight. || Trái với câu 2.
+- the waggle dance is used mainly to warn the hive of danger. || Bài nói điệu nhảy chỉ hướng nguồn mật.
+- bees prefer sources of nectar that are close to the hive. || Không có thông tin về khoảng cách.
+E Có bầu trời thì chỉ hướng đúng, không có bầu trời thì hướng ngẫu nhiên. Vậy thông tin từ bầu trời là điều kiện để truyền đạt vị trí.
+#INF H
+P Translations of a certain medieval epic published before 1950 almost always describe its hero as "fearless." The word in the original manuscript, however, appears elsewhere in the period's literature only in descriptions of people who act despite being afraid. If the poem's author used the word in its usual sense, then ______
++ the early translations misrepresent the hero as lacking an emotion that the author meant him to feel.
+- the author must have been unfamiliar with other literature of the period in which heroes openly express emotion. || Ngược với giả định rằng tác giả dùng nghĩa thông thường.
+- translations published after 1950 are more popular with readers. || Không có thông tin về mức phổ biến.
+- the hero was intended to seem weaker than the epic's other characters. || Vượt quá bài: có sợ mà vẫn hành động không phải là yếu hơn người khác.
+E Nghĩa thông thường: hành động DÙ sợ. "Fearless" là không sợ. Vậy bản dịch cũ đã bỏ mất nỗi sợ mà tác giả muốn có.
+#BOU E
+P The botanist collected seeds from three ______ then stored them in glass jars labeled with the date and location.
++ valleys and
+- valleys, and, || Thừa dấu phẩy sau and.
+- valleys; and || Phần sau không phải mệnh đề độc lập nên không dùng chấm phẩy.
+- valleys. And || Tách thành câu mới nhưng câu sau thiếu chủ ngữ.
+E Hai động từ collected và stored dùng chung một chủ ngữ. Nối hai vị ngữ bằng "and" thì không cần dấu câu.
+#BOU M
+P Coral reefs cover less than one percent of the ocean ______ they support roughly a quarter of all known marine species.
++ floor, yet
+- floor yet, || Dấu phẩy phải đứng TRƯỚC liên từ yet.
+- floor, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy (comma splice).
+- floor || Hai mệnh đề độc lập dính liền nhau (run-on).
+E Hai mệnh đề độc lập nối bằng dấu phẩy cộng liên từ kết hợp (FANBOYS): ", yet".
+#BOU M
+P Ibn al-Haytham, a scholar born in Basra around the year ______ is often credited with early experiments showing that vision depends on light entering the eye.
++ 965,
+- 965 || Đã mở phần chen bằng dấu phẩy sau tên thì phải đóng bằng dấu phẩy.
+- 965; || Chấm phẩy cắt chủ ngữ khỏi động từ is.
+- 965: || Trước dấu hai chấm phải là một mệnh đề hoàn chỉnh.
+E Cụm "a scholar born in Basra around the year 965" là phần bổ sung nằm giữa chủ ngữ và động từ, cần một cặp dấu phẩy.
+#BOU H
+P The museum's new gallery traces the history of a single ______ indigo, which was grown, traded, and fought over on four continents.
++ dye:
+- dye; || Sau chấm phẩy phải là mệnh đề độc lập; "indigo, which..." chỉ là cụm danh từ.
+- dye || Thiếu dấu ngắt giữa danh từ chung và tên được nêu ra để giải thích.
+- dye. || Phần sau trở thành câu cụt, không có động từ chính.
+E Trước chỗ trống là câu hoàn chỉnh; phần sau nêu đích danh loại thuốc nhuộm. Dấu hai chấm dùng để giới thiệu điều vừa hứa hẹn.
+#FSS E
+P The collection of maps in the basement archives ______ been scanned and is now available online.
++ has
+- have || Hòa hợp nhầm với maps hoặc archives.
+- are || Sai cả số lẫn cấu trúc với been.
+- were || Số nhiều, và không đi với been.
+E Chủ ngữ là "The collection" (số ít); "of maps in the basement archives" chỉ là phần bổ nghĩa.
+#FSS M
+P Having studied the migration of monarch butterflies for two decades, ______
++ biologist Lena Ortiz was well prepared to lead the new tracking project.
+- the new tracking project was led by biologist Lena Ortiz. || Dự án không thể "nghiên cứu suốt hai thập kỷ".
+- the leadership of the new tracking project went to biologist Lena Ortiz. || Vai trò lãnh đạo không phải là người nghiên cứu.
+- there was no better leader for the new tracking project than biologist Lena Ortiz. || Chủ ngữ giả "there" không thể là người đã nghiên cứu.
+E Cụm mở đầu "Having studied..." phải bổ nghĩa cho danh từ đứng ngay sau dấu phẩy. Người nghiên cứu là Lena Ortiz.
+#FSS M
+P In 1848, before most cities had public parks, the garden cemetery ______ as a place where families could stroll, picnic, and enjoy the open air.
++ served
+- serves || Thì hiện tại không khớp với mốc 1848.
+- will serve || Tương lai không khớp với mốc quá khứ.
+- has served || Hiện tại hoàn thành không đi với thời điểm quá khứ đã kết thúc (In 1848).
+E "In 1848" và "before most cities had" đặt sự việc trong quá khứ: quá khứ đơn.
+#TRA E
+P Many desert animals avoid the heat by resting underground during the day. ______ the kangaroo rat stays in its cool burrow until nightfall, when it comes out to look for seeds.
++ For example,
+- However, || Câu sau không trái với câu trước.
+- As a result, || Câu sau là một ví dụ, không phải hậu quả.
+- In contrast, || Không có sự đối lập.
+E Câu 1 nói chung về nhiều loài; câu 2 nêu một loài cụ thể làm đúng điều đó.
+#TRA M
+P The first version of the bridge was designed to carry only pedestrians. During construction, the city decided that buses would use it too. ______ the engineers had to thicken every one of its supporting columns.
++ Consequently,
+- Similarly, || Không có hai sự việc tương tự được so sánh.
+- For instance, || Việc làm dày cột không phải ví dụ cho quyết định.
+- Nevertheless, || Không có sự nhượng bộ; đây là hệ quả.
+E Quyết định cho xe buýt đi qua (nguyên nhân) dẫn tới phải làm dày cột (kết quả).
+#TRA M
+P Critics often describe the composer's late works as cold and mathematical. ______ listeners at the premieres reported being moved to tears.
++ Yet
+- Therefore, || Khán giả khóc không phải hệ quả của âm nhạc lạnh lùng.
+- Likewise, || Hai ý trái nhau, không giống nhau.
+- In other words, || Câu sau không diễn đạt lại câu trước.
+E "Cold" đối lập với "moved to tears" nên cần từ nối tương phản.
+#SYN M
+N The Rosetta Stone was found in Egypt in 1799.
+N It carries the same decree in three scripts: hieroglyphic, Demotic, and ancient Greek.
+N Scholars in 1799 could read ancient Greek but not hieroglyphs.
+N Jean-François Champollion announced his decipherment of hieroglyphs in 1822.
+Q The student wants to explain why the Rosetta Stone was useful to scholars. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because the Rosetta Stone carries the same decree in hieroglyphs and in ancient Greek, a language scholars could already read, it offered a key to a script they could not.
+- The Rosetta Stone, which was found in Egypt in 1799, carries a decree. || Đúng thông tin nhưng không giải thích vì sao hữu ích.
+- Jean-François Champollion announced his decipherment of hieroglyphs in 1822, twenty-three years after the Rosetta Stone was found in Egypt with a decree carved in three scripts. || Chỉ nêu mốc thời gian.
+- Hieroglyphic, Demotic, and ancient Greek are three scripts that appear on the Rosetta Stone. || Chỉ liệt kê, không nêu lý do.
+E Mục tiêu là "explain why... useful": cần quan hệ nhân quả. Chỉ một đáp án nối "cùng nội dung" + "đọc được tiếng Hy Lạp" + "chưa đọc được chữ tượng hình".
+#SYN M
+N Mangroves are trees that grow along tropical coasts.
+N Their dense roots slow waves and trap sediment.
+N Seagrass meadows grow underwater in shallow coastal areas.
+N Seagrass leaves slow currents, and seagrass roots hold sediment in place.
+Q The student wants to emphasize a similarity between mangroves and seagrass meadows. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Both mangroves and seagrass meadows slow moving water and help keep coastal sediment in place.
+- Mangroves are trees, whereas seagrass meadows grow underwater in the shallow parts of many coastal areas. || Đây là điểm KHÁC nhau.
+- Mangroves, which grow along tropical coasts, have dense roots that slow waves. || Chỉ nói về một đối tượng.
+- Seagrass meadows grow in shallow coastal areas, where their leaves slow currents. || Chỉ nói về một đối tượng.
+E Mục tiêu "similarity" cần cả hai đối tượng và một điểm chung: "Both... slow moving water and... keep sediment in place".

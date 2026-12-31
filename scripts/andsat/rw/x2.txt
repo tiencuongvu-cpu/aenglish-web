@@ -1,0 +1,195 @@
+#WIC X
+P Though the biographer professes to have no thesis, her neutrality is ______: the chapters are arranged so that each of the general's victories is followed at once by an account of what it cost.
++ illusory
+- exemplary || Khen ngợi sự trung lập, trong khi dấu hai chấm chứng minh nó không có thật.
+- inadvertent || Vô ý: việc sắp xếp chương cho thấy chủ ý.
+- laudable || Đồng nghĩa với khen, cùng lỗi với exemplary.
+E Bà nói không có luận điểm, nhưng cách sắp chương cho thấy có: sự trung lập chỉ là ảo.
+K Hai đáp án gần nghĩa nhau (exemplary, laudable) thường cùng sai. Đọc phần sau hai chấm trước: đó là bằng chứng. Hỏi: bằng chứng này ủng hộ hay lật tẩy sự trung lập?
+#WIC X
+P The minister's critics accuse him of vacillation, but the record suggests something closer to ______: at every stage he adopted whichever position his audience of the moment preferred.
++ opportunism
+- indecision || Đồng nghĩa với vacillation, trong khi "but" đòi một thứ khác.
+- obstinacy || Cố chấp: ngược với việc đổi theo người nghe.
+- magnanimity || Rộng lượng: không có dấu hiệu.
+E Dao động là không biết chọn gì; ông thì luôn biết chọn điều có lợi trước mắt: cơ hội.
+K "Accuse him of X, but the record suggests something closer to Y": Y phải KHÁC X. Gạch ngay từ đồng nghĩa với X, dù nó hợp với bề mặt câu chuyện.
+#WIC X
+P Few of the treatise's readers have noticed that its most quoted sentence is offered not as the author's own view but as one she means to refute. To cite it in her name is thus to ______ her with the very error she wrote to correct.
++ saddle
+- acquaint || Làm quen: không hợp nghĩa "gán lỗi cho".
+- entrust || Giao phó việc quý; error không phải thứ được giao phó.
+- reconcile || Hòa giải với sai lầm: không phải hệ quả của việc trích sai.
+E Trích câu đó dưới tên bà là gán cho bà lỗi mà bà muốn sửa: saddle someone with something = bắt ai gánh.
+K Dịch câu bằng lời mình: "làm vậy là ___ bà với chính lỗi bà chống lại". Ý cần là gán, đổ lên. Rồi kiểm tra cấu trúc: động từ nào đi với "her with"?
+#TSP X
+P The following text is adapted from a novel. Mr. Vane was the most modest of men, and saw to it that this was known. He never spoke of his gifts to the hospital; he merely regretted, in company, that the hospital would insist on speaking of them. When the new wing was named for him he begged the board to reconsider, and he begged them in the hearing of the newspaper.
+Q Which choice best states the main purpose of the text?
++ To expose the vanity of a character through the ways in which he displays his modesty
+- To praise a character for his reluctance to accept public credit for his generous acts || Tin lời kể theo nghĩa đen, bỏ qua giọng mỉa.
+- To describe a disagreement between a character and an institution that he supports || Lời "van xin" là diễn, không phải bất đồng thật.
+- To suggest that a character's gifts to a hospital were smaller than he had claimed || Không có gì nói về số tiền.
+E "Saw to it that this was known", "in the hearing of the newspaper": khiêm tốn để người ta thấy, tức là khoe khoang.
+K Với giọng châm biếm, tìm chi tiết không khớp lời khen: khiêm tốn mà lo cho ai cũng biết. Đáp án đọc theo nghĩa đen luôn là bẫy chính.
+#TSP X
+P It is a commonplace that maps distort: a round world cannot be laid flat without stretching something. **But to complain of this is to misunderstand what is being asked of a map.** The sailor wants angles kept true and will pay for them in area; the tax collector wants area and cares nothing for angles. A map without distortion would be a globe, and no one has ever folded a globe into a coat pocket.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It redirects the discussion from a limitation of maps to the purposes that they serve.
+- It denies the claim, made in the previous sentence, that all flat maps contain distortion. || Tác giả vẫn thừa nhận có méo; ông chỉ bác lời PHÀN NÀN.
+- It introduces the argument that globes are more useful to most people than flat maps are. || Câu cuối đùa rằng quả địa cầu bất tiện.
+- It criticizes mapmakers for failing to consider the needs of the people who use their maps. || Người bị phê bình là người than phiền.
+E Câu đầu: bản đồ méo. Câu in đậm: than phiền vậy là hiểu sai câu hỏi. Phần sau: thủy thủ, người thu thuế, mỗi người một mục đích.
+K Tách "bác bỏ sự thật" với "bác bỏ lời phàn nàn về sự thật". Đọc câu SAU câu in đậm: nó nói về nhu cầu người dùng, vậy câu in đậm mở ra mục đích.
+#CTC X
+P1 Asked why honeybees build six-sided cells, mathematicians have a ready answer: of all shapes that fill a surface without gaps, the hexagon encloses the most area with the least wall. Bees that wasted less wax, it is argued, had more energy for other work and so left more descendants.
+P2 Warm wax flows. Film of bees at work shows that newly built cells are nearly circular and become hexagonal only as the wax softens and the walls between neighboring cells pull tight, much as soap bubbles do when pressed together. No bee need measure anything.
+Q Which choice best describes how Text 2 bears on the argument in Text 1?
++ It proposes a physical process that could produce the shape whether or not natural selection favored it.
+- It confirms that bees that build six-sided cells use less wax than bees that build circular ones do. || Text 2 không đo lượng sáp.
+- It disproves the mathematicians' claim that the hexagon encloses the most area with the least wall. || Không đụng tới toán học.
+- It shows that bees prefer circular cells and that six-sided cells result from errors in construction. || "Prefer" và "errors" không có trong bài.
+E Text 1: hình lục giác vì chọn lọc tiết kiệm sáp. Text 2: sáp ấm tự kéo thành lục giác. Text 2 đưa cơ chế khác, không bác bỏ toán học, cũng không hoàn toàn loại bỏ chọn lọc.
+K Hỏi hai bài trả lời CÙNG một câu hỏi không? Text 1 trả lời "có lợi gì", Text 2 trả lời "hình thành ra sao". Đáp án đúng phải khiêm tốn: could, whether or not. Loại disproves và confirms.
+#CID X
+P The following text is adapted from an essay. I have known people who could not pass a beggar without giving and could not pass a second without crossing the street. We call the first impulse kindness and the second hardness, but they are one impulse. In both cases a person has met with something unbearable and has arranged not to bear it.
+Q Based on the text, the author would most likely agree with which statement about giving?
++ It can serve the comfort of the giver as much as the needs of the person who receives.
+- It is less common among people who have often been asked for money than among others. || Không có so sánh về tần suất.
+- It is an act of kindness even if the person who gives later refuses to give again. || Tác giả cho rằng hai hành động cùng một động cơ, không giữ nhãn "kindness".
+- It should be directed to those who need it most rather than to those who ask for it. || Lời khuyên không có trong bài.
+E Cả hai hành động đều để người đó không phải chịu đựng điều khó chịu. Cho cũng có thể là để mình dễ chịu.
+K Câu chốt là "they are one impulse". Tự diễn lại: cho tiền và tránh mặt đều để KHỎI thấy khó chịu. Tìm đáp án nói về lợi ích của người cho.
+#CID X
+P When the city archive burned in 1870, clerks spent eleven years reconstructing its property records from private deeds, church books, and the sworn memory of neighbors. The new records contain far fewer disputes than the old ones are known to have contained. It is sometimes said that the fire made the city more peaceful. It would be truer to say that a dispute needs two documents, and that after the fire most people were careful to have only one.
+Q Which choice best states the main idea of the text?
++ The scarcity of disputes in the new records reflects how the records were made rather than a change in how people got along.
+- The clerks who reconstructed the city's property records after the fire left out many disputes that they considered unimportant. || Người giảm tài liệu là người dân, không phải thư ký.
+- The fire of 1870 brought the city's residents closer together by requiring them to rely on one another's memories. || Đây là cách hiểu tác giả bác bỏ.
+- The reconstructed records are more accurate than the original ones because they draw on several kinds of sources. || Tác giả ngầm nói ngược lại.
+E Sau vụ cháy, ai cũng chỉ đưa ra giấy tờ có lợi cho mình, nên tranh chấp biến mất khỏi hồ sơ, không biến mất khỏi đời sống.
+K Câu "It is sometimes said... It would be truer to say..." chỉ ra ý sai và ý đúng. Diễn lại ý đúng: "chỉ giữ một tài liệu" nghĩa là giấu giấy tờ mâu thuẫn.
+#COT X
+P Psychologist Ines Duarte reports that people who write by hand each morning are less anxious than people who do not. She concludes that the writing itself reduces anxiety. A colleague objects that people who are already calm may simply find it easier to keep such a habit.
+Q Which finding, if true, would best answer the colleague's objection?
++ Among people assigned at random to write each morning or not, those who wrote became less anxious than those who did not.
+- Among people who write each morning, those who have kept the habit for ten years are less anxious than those who began recently. || Người bình tĩnh có thể giữ thói quen lâu hơn: phản bác vẫn còn nguyên.
+- Among people who write each morning, most report that writing makes them feel calmer than they felt before they sat down. || Tự nhận xét, không có nhóm so sánh.
+- Among people who had tried to write each morning and given up, most reported that they had been too anxious to continue. || Ủng hộ chính lời phản bác.
+E Lời phản bác: người bình tĩnh tự chọn viết. Chia nhóm ngẫu nhiên loại bỏ việc tự chọn.
+K Gọi tên lời phản bác: nhân quả ngược (hoặc tự chọn mẫu). Thuốc chữa chuẩn là phân nhóm ngẫu nhiên. Đáp án "giữ thói quen 10 năm" nghe mạnh nhưng dính đúng lỗi đó.
+#COT X
+P In a famous essay, critic Dora Whitcombe claims that the novelist's narrators are least reliable when they sound most certain.
+Q Which observation about the novels, if true, would most directly support Whitcombe's claim?
++ Statements that a narrator introduces with "without question" or "as everyone knows" are usually contradicted by later events.
+- Narrators who admit to having a poor memory often give accounts that are contradicted by those of other characters. || Đây là người kể KHÔNG chắc chắn.
+- Narrators seldom use phrases like "without question" when describing events that they did not see for themselves. || Nói về lúc nào chắc chắn, không nói về độ tin cậy.
+- Statements that a narrator introduces with "perhaps" or "I believe" are contradicted as often as statements made without them. || Cho thấy mức chắc chắn không ảnh hưởng: làm yếu luận điểm.
+E Cần hai yếu tố trong cùng một chỗ: giọng chắc chắn VÀ sai sự thật.
+K Đổi luận điểm thành bảng: chắc chắn cao thì đúng thấp. Kiểm từng đáp án: có nói về giọng chắc chắn không? Có nói đúng hay sai không? Phải đủ cả hai và đúng chiều.
+#COQ X
+T Average Test Scores Before and After a Tutoring Program
+R Group|Number of students|Before|After
+R Beginning readers|40|52|61
+R Advanced readers|10|80|86
+R All students, last year|50|57.6|66
+R New group this year: beginning|80|52|61
+R New group this year: advanced|5|80|86
+P A principal is disappointed that this year's overall average after tutoring, 62.5, is lower than last year's, 66. A teacher replies that the program worked as well as ever. The table supports the teacher's reply, since ______
+Q Which choice most effectively uses data from the table to complete the text?
++ each type of reader reached the same average as last year, 61 or 86, but beginning readers made up a much larger share of this year's students.
+- beginning readers gained 9 points this year while advanced readers gained only 6, so the program was more helpful to beginning readers. || Đúng số, nhưng không giải thích vì sao trung bình chung giảm.
+- there were 85 students in the program this year and only 50 last year, so each student probably received less attention from a tutor. || Lý do này ủng hộ hiệu trưởng, và điểm từng nhóm không giảm.
+- this year's advanced readers scored 86 after tutoring, which is much higher than last year's overall average of 66 for all students. || So một nhóm với trung bình chung, không trả lời câu hỏi.
+E Từng nhóm giữ nguyên (61 và 86). Trung bình chung giảm vì năm nay có 80 người mới đọc và chỉ 5 người khá (trước là 40 và 10): thay đổi cơ cấu.
+K Trung bình chung đổi mà từng nhóm không đổi: nghĩ ngay tới tỉ trọng các nhóm. Đáp án phải nêu cả hai: nhóm như cũ + cơ cấu khác.
+#INF X
+P Tortoises on one island have shells that curve up sharply at the front, which lets them stretch their necks to reach tall cactuses. On a neighboring island where goats ate all the cactuses a century ago, the tortoises still have such shells, though they now feed only on grass. A tortoise can live for more than a hundred and fifty years. It would therefore be premature to conclude from the shells on the second island that ______
++ the raised front has some use there apart from reaching cactuses.
+- the tortoises on that island once fed on tall cactuses as well. || Đây là điều đoạn văn ngầm ủng hộ, không phải điều vội vàng.
+- goats changed the kinds of plants that were growing on the island. || Đoạn đã nói rõ đây là sự thật.
+- shells of that shape will be found on the island in coming years. || Rùa sống 150 năm nên điều này gần như chắc chắn.
+E Mai cong còn đó chỉ vì chưa đủ thời gian để thay đổi (rùa sống 150 năm, dê mới ăn hết xương rồng 100 năm). Vậy chưa thể kết luận nó có công dụng mới.
+K Chú ý "premature to conclude": chỗ trống là kết luận KHÔNG được bằng chứng ủng hộ. Ba đáp án kia đều hợp lý, chính vì vậy mà chúng sai.
+#INF X
+P A museum displayed two nearly identical bowls, one labeled "ancient" and the other "modern copy." Visitors asked to rate the bowls' beauty gave the first much higher ratings. When the labels were exchanged, the ratings were exchanged as well. Yet when visitors were asked why they preferred the bowl they had chosen, almost none mentioned its age; they spoke of its curve and its glaze. The experiment suggests not only that labels influence judgments of beauty but also that ______
++ people may be unaware of what their judgments of beauty are based on.
+- people consider the curve and glaze of a bowl more important than its age. || Tin lời khách nói, trong khi thí nghiệm cho thấy điều ngược lại.
+- people are able to tell an ancient bowl from a modern copy of the same bowl. || Đổi nhãn thì đổi đánh giá: họ không phân biệt được.
+- people pretend to admire old objects in order to seem well informed. || "Pretend" cần chủ ý; bằng chứng chỉ cho thấy họ không nhận ra.
+E Nhãn quyết định đánh giá, mà khách lại nêu lý do khác: họ không biết mình bị nhãn ảnh hưởng.
+K "Not only... but also": phần cần điền là ý THÊM, lấy từ dữ kiện sau chữ "Yet" (không ai nhắc tới tuổi). Phân biệt "không nhận ra" với "giả vờ".
+#BOU X
+P The orchestra's oldest instrument, a cello made in 1690 and rebuilt at least four ______ less remarkable for its age than for its sound, which players describe as almost human.
++ times, is
+- times is || Phần chú thích mở bằng phẩy sau instrument nên phải đóng bằng phẩy.
+- times; is || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- times, it is || Thừa chủ ngữ "it".
+E Khung câu: The orchestra's oldest instrument, [a cello ... times], is less remarkable.
+K Gạch bỏ phần chèn để thấy khung: "The oldest instrument ___ less remarkable". Cần đúng một dấu phẩy đóng và một động từ.
+#BOU X
+P Most of the letters are short and practical. The last ______ written the night before the voyage, runs to thirty pages and mentions the ship only once.
++ one, however,
+- one, however || Thiếu phẩy đóng: however chèn cần hai dấu, và sau đó là cụm phân từ chèn.
+- one; however, || Chấm phẩy cắt "The last one" khỏi động từ runs.
+- one however, || Thiếu phẩy mở trước however.
+E "However" chèn giữa câu cần phẩy hai bên; phẩy sau however đồng thời mở cụm "written the night before the voyage", đóng sau voyage.
+K However không phải lúc nào cũng cần chấm phẩy. Kiểm tra bên trái: "The last one" không phải mệnh đề độc lập, nên chỉ có thể dùng phẩy.
+#FSS X
+P Among the papers left by the two botanists ______ a sketch of a flower that neither of them ever managed to find again.
++ was
+- were || Chủ ngữ đứng SAU động từ: a sketch (số ít), không phải papers hay botanists.
+- being || Không phải động từ chia.
+- have been || Số nhiều, sai như were.
+E Câu đảo: "A sketch of a flower ... was among the papers." Chủ ngữ là a sketch.
+K Câu mở bằng cụm giới từ (Among, In, Beside...) và ngay sau là động từ: câu đảo. Tìm danh từ phía sau động từ.
+#FSS X
+P Of the many species that have been introduced to the lake over the past century, only one, a small crustacean from the Black Sea, ______ to have harmed the fish that lived there before.
++ is known
+- are known || Chủ ngữ là only one, không phải species.
+- known || Thiếu trợ động từ, câu không có động từ chia.
+- having been known || Không phải động từ chia.
+E Bỏ các phần chèn: only one is known to have harmed.
+K Gạch cụm "Of the many species...", gạch phần giữa hai dấu phẩy. Còn "only one ___": số ít, cần động từ chia.
+#TRA X
+P The museum's founder wrote that a collection should "teach nothing and suggest everything." She hung paintings without labels and refused to print a guide. ______ the notebooks she kept for her staff run to six hundred pages and explain each painting in detail.
++ Privately, though,
+- For that reason, || Không labels không dẫn tới việc viết 600 trang giải thích.
+- In the same spirit, || Giải thích chi tiết trái với "teach nothing".
+- By extension, || Không phải suy rộng cùng chiều.
+E Trước công chúng không giải thích gì; với nhân viên thì giải thích hết: tương phản công khai và riêng tư.
+K Tìm hai cặp đối lập: không nhãn và 600 trang, công chúng và nhân viên. Từ nối đúng phải mang cả hai ý.
+#TRA X
+P A vaccine that prevents ninety percent of infections sounds twice as good as one that prevents forty-five percent. In a city where the first is refused by most people and the second is accepted by nearly everyone, ______ the second will prevent more illness.
++ however,
+- therefore, || Câu sau không phải hệ quả của câu đầu mà đảo ngược ấn tượng của nó.
+- likewise, || Không cùng chiều.
+- in short, || Không tóm tắt câu trước.
+E Câu đầu: tưởng loại 90% tốt hơn. Câu sau: trong tình huống này loại 45% lại tốt hơn. Đối lập.
+K Từ nối nằm GIỮA câu vẫn nối câu này với câu trước. Che từ nối, tóm mỗi câu thành một vế: "A trông tốt hơn" và "B thật ra tốt hơn".
+#SYN X
+N The Voynich manuscript is a book written in an unknown script.
+N Tests date its parchment to the early 1400s.
+N Some scholars think that the text is a real language or a code.
+N Others think that it is meaningless and was made to fool a buyer.
+N The frequencies of its "words" follow a pattern found in real languages.
+N In 2019, a researcher showed that a simple copying method can produce the same pattern in meaningless text.
+Q The student wants to explain why the word-frequency pattern does not settle the debate over the manuscript. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although the manuscript's word frequencies follow a pattern found in real languages, a simple copying method can produce the same pattern in meaningless text.
+- Some scholars think that the Voynich manuscript is written in a real language or a code, whereas others think that it is meaningless and was made to fool a buyer. || Nêu hai phe, không nói vì sao mẫu tần suất chưa phân xử được.
+- The frequencies of the words in the Voynich manuscript follow a pattern found in real languages, which suggests that the manuscript was written in a real language. || Dùng mẫu tần suất để kết luận, đúng điều cần phản bác.
+- Tests date the parchment of the Voynich manuscript to the early 1400s, but the script in which the manuscript was written remains unknown to scholars. || Không nhắc tới tần suất từ.
+E Mẫu tần suất có ở cả ngôn ngữ thật lẫn văn bản vô nghĩa, nên không giúp phân biệt.
+K Mục tiêu có dạng "vì sao X không giải quyết được Y": cần X VÀ lý do X mập mờ. Đáp án chỉ có một nửa đều loại.
+#SYN X
+N Two studies asked whether background music affects reading.
+N Study 1 had 24 participants and found that music lowered reading scores.
+N Study 2 had 640 participants and found no overall effect.
+N In Study 2, music with lyrics lowered scores slightly.
+N Study 1 used only music with lyrics.
+Q The student wants to show that the two studies' findings are more consistent than they first appear. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Study 1, which found that music lowered reading scores, used only music with lyrics, and in Study 2 such music also lowered scores slightly.
+- Study 1 found that music lowered reading scores, but Study 2, which had many more participants, found that music had no overall effect on reading. || Nhấn mạnh mâu thuẫn.
+- Study 2, which had 640 participants, is more reliable than Study 1, which had only 24 participants and used only music with lyrics. || Hạ thấp Study 1, không cho thấy sự nhất quán.
+- Both studies asked whether background music affects reading, and both of them included at least some participants who listened to music with lyrics. || Giống về đề tài, không phải về kết quả.
+E Hòa giải: Study 1 chỉ dùng nhạc có lời, và Study 2 với nhạc có lời cũng cho kết quả giảm.
+K "More consistent than they first appear": phải tìm điều kiện chung làm hai kết quả khớp nhau. Điều kiện đó là lyrics.

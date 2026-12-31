@@ -1,0 +1,212 @@
+#WIC E
+P The baker was so ______ that she measured each spoonful of flour twice and wrote down the temperature of the oven every ten minutes.
++ careful
+- hungry || Không liên quan tới việc đo hai lần.
+- famous || Nổi tiếng không gây ra hành động này.
+- impatient || Trái với việc làm chậm và kỹ.
+E Đo hai lần, ghi nhiệt độ liên tục: cẩn thận.
+#WIC E
+P Heavy snow ______ the start of the concert by an hour because several of the musicians could not reach the hall on time.
++ delayed
+- improved || Tuyết không cải thiện giờ bắt đầu.
+- announced || Tuyết không thông báo.
+- shortened || Rút ngắn buổi diễn khác với bắt đầu muộn một giờ.
+E Nhạc công tới trễ nên giờ bắt đầu bị lùi: delayed.
+#WIC M
+P The two paintings look nearly ______, but a careful viewer will notice that the window on the left is open in only one of them.
++ identical
+- valuable || Giá trị không đối lập với chi tiết khác nhau.
+- unfinished || Không liên quan.
+- colorful || Không giải thích "but".
+E "But" + một khác biệt nhỏ: hai bức gần như giống hệt.
+#WIC M
+P Scientists once believed that the lake was too salty to ______ life. In 2010, however, divers discovered bacteria growing around springs on its floor.
++ sustain
+- threaten || Trái nghĩa với việc nuôi dưỡng.
+- resemble || Hồ không "giống" sự sống.
+- describe || Không hợp nghĩa.
+E "However" + tìm thấy vi khuẩn: trước kia tưởng không duy trì được sự sống.
+#WIC M
+P The mayor's answer was ______: she spoke for six minutes without ever saying whether the school would close.
++ evasive
+- brief || Sáu phút không phải ngắn.
+- honest || Không trả lời thẳng.
+- decisive || Trái nghĩa: không đưa ra quyết định.
+E Nói dài mà không trả lời đúng câu hỏi: né tránh.
+#TSP E
+P The world's smallest known reptile is a chameleon from Madagascar that can fit on a fingertip. Scientists found it by searching the forest floor at night with flashlights, because the animals climb onto low plants to sleep and are easier to see there than among fallen leaves.
+Q Which choice best describes the function of the second sentence?
++ It explains how and why scientists searched for the animal as they did.
+- It gives reasons that the animal is so small compared with other reptiles. || Không giải thích kích thước.
+- It compares the animal with other reptiles. || Không so sánh.
+- It questions whether the animal was correctly identified. || Không có nghi ngờ.
+E Câu 2: tìm ban đêm bằng đèn pin (how), vì chúng leo lên cây thấp để ngủ (why).
+#TSP M
+P Ask a chess champion how she chose a move and she may say that it simply "looked right." This is not modesty. Studies show that experts recognize thousands of patterns from past games, so that a strong move stands out to them as a familiar face does in a crowd. What feels like instinct is memory working quickly.
+Q Which choice best states the main purpose of the text?
++ To explain the source of what chess experts experience as intuition
+- To argue that chess champions are too modest about their own abilities || Bài nói "This is not modesty".
+- To show that chess improves memory for faces || Khuôn mặt chỉ là hình ảnh so sánh.
+- To teach readers how to choose a strong move || Không có hướng dẫn.
+E Câu cuối tóm lại: cảm giác bản năng thật ra là trí nhớ về các thế cờ quen.
+#CTC M
+P1 Zoos allow people who may never travel to see animals from around the world. Children who watch a living elephant are more likely to care about protecting elephants in the wild.
+P2 Visitors to zoos usually spend less than two minutes at each exhibit. When researchers questioned visitors before and after a visit, they found little change in what people knew about animals or in how willing they were to help protect them.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim about children in Text 1?
++ By pointing out that research on visitors has not shown such an effect
+- By agreeing that elephants should be protected in the wild || Text 2 không bàn điều này.
+- By arguing that children should visit zoos more often with their schools || Trái hướng của Text 2.
+- By noting that most zoos do not have elephants || Không có thông tin này.
+E Text 1: xem voi khiến trẻ quan tâm bảo tồn. Text 2: khảo sát trước và sau hầu như không đổi thái độ.
+#CID E
+P Octopuses are known for solving puzzles, such as opening jars to reach food. One octopus at an aquarium learned to turn off a bright light above its tank by squirting water at it. Workers replaced the light several times before they discovered what was happening.
+Q According to the text, why did workers have to replace the light several times?
++ An octopus was squirting water at it.
+- The light was too bright for visitors. || Bài không nhắc tới khách.
+- The jar that held it had been opened. || Nhầm chi tiết về cái hũ.
+- The aquarium had used the wrong kind of light. || Không có trong bài.
+E Câu 2 nói bạch tuộc phun nước để tắt đèn; câu 3 nói nhân viên thay đèn trước khi biết chuyện.
+#CID M
+P Before clocks were common, some towns hired people called knocker-ups to wake workers in the morning. A knocker-up walked the streets before dawn, tapping on bedroom windows with a long pole. The job survived for years even after alarm clocks were invented, because early models were expensive and not very reliable.
+Q What does the text indicate about early alarm clocks?
++ They did not immediately replace the people who woke workers.
+- They were invented by knocker-ups. || Không có trong bài.
+- They were cheaper than hiring a knocker-up for most workers. || Bài nói đồng hồ đời đầu đắt.
+- They were used mainly in small towns. || Không có thông tin.
+E "The job survived for years even after alarm clocks were invented."
+#COT E
+P A teacher claims that students at her school read more when they are allowed to choose their own books.
+Q Which finding, if true, would most directly support the teacher's claim?
++ Students in classes that chose their own books read twice as many pages as students in classes that were assigned books.
+- Most students at the school say that they enjoy reading and that they would like more time in the school day to read on their own. || Không so sánh tự chọn với được giao.
+- The school library bought 300 new books last year. || Số sách mua không cho biết học sinh đọc bao nhiêu.
+- Some students chose books that their friends had recommended. || Không nói về lượng đọc.
+E Cần so sánh nhóm tự chọn với nhóm được giao, theo LƯỢNG đọc.
+#COT M
+P "Letter to the Tide" is a poem by an imagined writer, Oren Blake. The speaker of the poem addresses the sea as if it were an unreliable friend.
+Q Which quotation from "Letter to the Tide" most effectively illustrates the claim?
++ "You promised you would stay till I had read / one page aloud. You left. You always leave."
+- "The gulls are loud above the harbor wall, / and someone's kite has fallen in the foam." || Không gọi biển như một người.
+- "I learned to swim before I learned to write; / the salt has never wholly left my hair." || Nói về người viết, không nói biển thất hứa.
+- "How wide you are, how silver, and how deep, / how patiently you turn beneath the moon." || Xưng hô với biển nhưng khen ngợi kiên nhẫn, không phải kẻ thất hứa.
+E Cần hai ý: xưng "you" như bạn, và không đáng tin: hứa ở lại rồi bỏ đi.
+#COQ M
+T Water Used to Produce One Kilogram of Four Foods
+R Food|Liters of water
+R Tomatoes|214
+R Potatoes|287
+R Rice|2,497
+R Chocolate|17,196
+P A student writing about the environmental effects of food wants to show how greatly foods can differ in the water needed to produce them.
+Q Which choice best uses data from the table to accomplish this goal?
++ Producing a kilogram of chocolate takes 17,196 liters of water, about eighty times the 214 liters needed for a kilogram of tomatoes.
+- Producing a kilogram of potatoes takes slightly more water than producing a kilogram of tomatoes does. || Khác biệt nhỏ, không cho thấy "how greatly".
+- Producing a kilogram of rice takes 2,497 liters of water, which is more than the amount needed for a kilogram of tomatoes or a kilogram of potatoes. || Chỉ có một món, không so sánh.
+- Tomatoes, potatoes, rice, and chocolate all require water to produce. || Nêu điểm chung.
+E "How greatly foods can differ": so sánh hai cực, 17.196 và 214 lít (tỉ số khoảng 80).
+#INF E
+P Fireflies flash their lights to find mates. In areas with many streetlights, researchers have counted far fewer fireflies than in nearby areas that are dark at night. The researchers suspect that in brightly lit areas, ______
++ fireflies have trouble seeing one another's signals.
+- fireflies produce more light than they do elsewhere. || Không giải thích vì sao ít đom đóm hơn.
+- streetlights are turned off earlier in the evening. || Trái với "brightly lit".
+- researchers are unable to count insects accurately. || Không có cơ sở.
+E Đom đóm tìm bạn bằng ánh sáng; đèn đường át tín hiệu nên khó sinh sản, số lượng giảm.
+#INF M
+P A bakery found that customers who were offered six kinds of jam to taste were more likely to buy a jar than customers who were offered twenty-four kinds. The larger display attracted more people to the table, but few of them bought anything. The bakery's owner concluded that ______
++ having too many options can make customers less likely to choose one.
+- customers do not enjoy tasting jam. || Nhiều người đến bàn nếm.
+- the jams in the larger display were of lower quality than those in the smaller one. || Không có thông tin chất lượng.
+- people prefer to shop at bakeries with small tables. || Kích thước bàn không phải yếu tố.
+E Nhiều lựa chọn hút người xem nhưng làm giảm tỉ lệ mua.
+#BOU E
+P The museum opens at nine o'clock in the ______ it closes at five.
++ morning, and
+- morning and, || Phẩy phải đứng trước and.
+- morning, || Comma splice.
+- morning || Run-on.
+E Hai mệnh đề độc lập: ", and".
+#BOU E
+P My cousin lives in Da ______ a city on the central coast of Vietnam.
++ Nang,
+- Nang || Cần dấu phẩy trước cụm giải thích.
+- Nang; || Phần sau không phải mệnh đề độc lập.
+- Nang. || Phần sau thành câu cụt.
+E "A city on the central coast" là đồng vị ngữ giải thích cho Da Nang: ngăn bằng dấu phẩy.
+#BOU M
+P Because the bridge was closed for ______ drivers had to take a road that added twenty minutes to the trip.
++ repairs,
+- repairs || Mệnh đề Because đứng đầu cần dấu phẩy.
+- repairs; || Mệnh đề phụ không đứng một mình trước chấm phẩy.
+- repairs. || Tạo câu cụt.
+E Mệnh đề phụ + phẩy + mệnh đề chính.
+#BOU M
+P The author's first ______ sold only two hundred copies, but her second became a best seller.
++ novel
+- novel, || Không đặt phẩy giữa chủ ngữ và động từ.
+- novel; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- novel: || Trước hai chấm chưa phải câu hoàn chỉnh.
+E Chủ ngữ "first novel" đi thẳng với động từ "sold".
+#FSS E
+P Last summer, Nam and his sister ______ a small boat out of recycled wood.
++ built
+- build || Last summer cần quá khứ.
+- will build || Tương lai, trái với last summer.
+- builds || Sai thì và sai số.
+E "Last summer": quá khứ đơn.
+#FSS E
+P The boxes on the top shelf ______ heavier than they look.
++ are
+- is || Hòa hợp nhầm với shelf.
+- was || Số ít.
+- has been || Số ít.
+E Chủ ngữ là "The boxes" (số nhiều).
+#FSS M
+P Running to catch the last train, ______
++ Lan dropped her umbrella on the platform.
+- Lan's umbrella fell onto the platform. || Cây dù không chạy.
+- the umbrella was dropped by Lan on the platform. || Chủ ngữ là cây dù.
+- the platform was where Lan dropped her umbrella. || Sân ga không chạy.
+E Người đang chạy phải đứng ngay sau dấu phẩy: Lan.
+#TRA E
+P Bats are often thought to be blind. ______ most bats can see, and some see quite well in dim light.
++ Actually,
+- As a result, || Không phải hệ quả.
+- Similarly, || Hai câu trái nhau.
+- Next, || Không có trình tự.
+E Câu 2 đính chính niềm tin sai ở câu 1.
+#TRA E
+P The old library had only ten computers. The new one, ______ has more than a hundred.
++ by contrast,
+- for example, || Không phải ví dụ.
+- therefore, || Không phải hệ quả.
+- in addition, || Không phải bổ sung cùng chiều.
+E So sánh hai thư viện khác hẳn nhau: tương phản.
+#TRA M
+P Researchers expected the plants grown in shade to be shorter than those grown in sunlight. ______ the shaded plants grew taller, stretching their stems toward the light.
++ Instead,
+- Accordingly, || Kết quả trái với dự đoán.
+- For instance, || Không phải ví dụ.
+- In the same way, || Hai ý trái nhau.
+E Dự đoán thấp hơn, thực tế cao hơn: Instead.
+#SYN E
+N The Vietnamese long dress is called the áo dài.
+N It consists of a long tunic worn over trousers.
+N It is often worn at weddings and during the Lunar New Year.
+N Many schools use a white áo dài as a uniform.
+Q The student wants to describe what the áo dài looks like. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The áo dài consists of a long tunic worn over trousers.
+- The áo dài is often worn at weddings. || Nói về dịp mặc.
+- Many schools use the áo dài as a uniform. || Nói về nơi dùng.
+- The áo dài, worn during the Lunar New Year, is a Vietnamese dress. || Không tả hình dáng.
+E "Looks like" cần mô tả hình dáng: áo dài phủ ngoài quần.
+#SYN M
+N Bald eagles build nests high in tall trees.
+N A bald eagle nest can be more than two meters wide.
+N Burrowing owls nest in tunnels underground.
+N Burrowing owls often use tunnels dug by other animals.
+Q The student wants to contrast where the two birds nest. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ While bald eagles nest high in tall trees, burrowing owls nest in tunnels underground.
+- Burrowing owls often nest in tunnels that other animals have dug. || Chỉ một loài.
+- Bald eagles and burrowing owls are both birds that build or use nests. || Điểm chung, không phải tương phản.
+- A bald eagle nest, which is built in a tall tree, can be more than two meters wide. || Chỉ một loài, nói về kích thước.
+E Cần cả hai loài + VỊ TRÍ + từ tương phản (While).

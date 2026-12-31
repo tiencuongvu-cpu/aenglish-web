@@ -1,0 +1,30 @@
+SV|E|The boxes on the top shelf of the closet ______ full of old photographs.|are|is|was|has been|boxes, số nhiều
+SV|M|A series of small earthquakes ______ the region in the spring of 2011.|was felt across|were felt across|are felt across|have been felt across|a series, số ít
+SV|M|The effect of the new rules on small farms ______ still being studied.|is|are|were|have been|the effect, số ít
+SV|M|Beneath the floorboards of the old school ______ hundreds of letters that had never been mailed.|were|was|is|has been|hundreds of letters, số nhiều, đứng sau động từ
+SV|H|Neither the paintings nor the frame that surrounds them ______ been insured.|has|have|are|were|the frame, danh từ gần động từ nhất sau nor, số ít
+SV|H|The number of visitors who return to the island each year ______ steadily since the ferry began to run.|has grown|have grown|are growing|were growing|the number, số ít
+SV|H|What the villagers remember most about the storm ______ the silence that followed it.|is|are|were|have been|cả mệnh đề What..., số ít
+SV|H|Each of the maps drawn by the sisters, including the three that were lost in the fire, ______ signed in the lower left corner.|was|were|are|have been|each, số ít
+TEN|E|In 1969, two astronauts ______ on the surface of the Moon for the first time.|walked|walk|have walked|will walk|mốc In 1969 đã kết thúc
+TEN|M|Since the park opened in 2005, its owners ______ more than nine thousand trees.|have planted|planted|plant|will plant|Since 2005 kéo dài tới nay, cần hiện tại hoàn thành
+TEN|M|By the time the firefighters arrived, neighbors ______ the fire with buckets of water.|had put out|have put out|put out|will put out|việc dập lửa xong trước lúc arrived, cần quá khứ hoàn thành
+TEN|M|Every spring, the river ______ its banks and leaves a layer of rich mud on the fields.|overflows|overflowed|had overflowed|will have overflowed|Every spring và leaves đều ở hiện tại đơn
+TEN|H|If the museum had known the statue's true age, it ______ it outdoors for sixty years.|would not have kept|will not have kept|did not keep|had not kept|vế If dùng had known: điều kiện trái quá khứ
+TEN|H|The historian argues that the painter, who died in 1610, ______ the portrait during his last winter.|completed|completes|has completed|will complete|mốc trước 1610 đã kết thúc
+PRO|E|The team celebrated ______ victory with a parade through the center of town.|its|it's|their's|they're|team là danh từ tập hợp số ít, cần sở hữu its
+PRO|M|A scientist who works alone may find it hard to notice errors in the methods that ______ uses every day.|she or he|they've|it|one's|người (a scientist) làm chủ ngữ cho uses, số ít
+PRO|M|The plants on the roof need less water than ______ in the garden do.|those|that|them|it|thay cho the plants, số nhiều, có cụm bổ nghĩa theo sau
+PRO|M|The sisters and ______ traveled together as far as the border.|I|me|myself|mine|chủ ngữ của traveled, dùng đại từ chủ ngữ
+PRO|H|The climate of the coast is milder than ______ of the mountains.|that|those|it|them|thay cho the climate, số ít
+PRO|H|The award went to the poet ______ first book had been rejected by eleven publishers.|whose|who's|whom|which|sở hữu: cuốn sách của nhà thơ
+PAR|M|The program teaches students to read closely, to write clearly, and ______ with care.|to listen|listening|they listen|listened|song song với to read, to write
+PAR|M|The new engine is lighter, cheaper, and ______ than the one it replaced.|quieter|more quietly|it is quieter|quiet|song song với lighter, cheaper: tính từ so sánh
+PAR|H|The coach was known less for winning championships than for ______ players who had been overlooked elsewhere.|developing|to develop|she developed|the development|song song với for winning
+MOD|M|Hidden beneath a layer of plaster for three centuries, ______|the mural was found by a student who was repairing the wall.|a student who was repairing the wall found the mural.|it was a student repairing the wall who found the mural.|the repair of the wall led a student to the mural.|the mural: thứ bị giấu dưới lớp vữa
+MOD|M|Running to catch the last ferry, ______|Tomas dropped the envelope that he had promised to deliver.|the envelope that Tomas had promised to deliver was dropped.|Tomas's envelope fell before he could deliver it.|it was the envelope that Tomas dropped.|Tomas: người đang chạy
+MOD|H|Unlike the desert's other foxes, ______|the fennec has fur on the soles of its feet.|the soles of the fennec's feet are covered with fur.|there is fur on the soles of the fennec's feet.|the fennec's feet have fur on their soles.|the fennec: so cáo với cáo
+MOD|H|Praised by critics but ignored by the public, ______|the film closed after only nine days.|theaters closed the film after only nine days.|the film's run lasted for only nine days.|nine days passed before the film closed.|the film: thứ được khen và bị bỏ qua
+VER|M|The bridge, designed to sway slightly in strong winds, ______ a common sight on postcards of the city.|has become|having become|to become|becoming|chủ ngữ The bridge chưa có động từ chia
+VER|M|Researchers studying the bones of the giant bird ______ that it could not have flown.|concluded|concluding|to conclude|having concluded|chủ ngữ Researchers chưa có động từ chia
+VER|H|The idea that plants might respond to sound, long dismissed as a fantasy by most botanists, ______ serious attention in recent years.|has received|receiving|having received|to receive|chủ ngữ The idea chưa có động từ chia

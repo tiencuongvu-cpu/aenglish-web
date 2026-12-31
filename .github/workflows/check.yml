@@ -43,5 +43,7 @@ jobs:
         run: npx jiti scripts/check-ielts-mocks.ts
       - name: Academic IELTS books (every quotation matches its model)
         run: npx jiti scripts/check-academic-books.ts
+      - name: AnDSAT question bank (format, one answer each, maths answers)
+        run: node scripts/andsat/build-rw.js && git diff --exit-code public/andsat/data && node scripts/andsat/check-math.js
       - name: Build
         run: npm run build

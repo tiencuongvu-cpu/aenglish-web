@@ -1,0 +1,215 @@
+#WIC E
+P Bookbinders in the workshop still sew each volume by hand. The work is slow, but customers say that the results are unusually ______: some of the workshop's books have been opened thousands of times without losing a page.
++ durable
+- affordable || Giá rẻ: đoạn văn không nói về giá.
+- colorful || Màu sắc không liên quan tới việc không rơi trang.
+- complicated || Phức tạp không giải thích vì sao sách bền.
+E Sau dấu hai chấm là lời giải thích: mở hàng nghìn lần mà không rơi trang, tức là bền (durable).
+#WIC M
+P Although the committee praised the plan's ambition, it asked the architects to ______ their cost estimates with receipts from similar projects, since the figures in the proposal seemed to rest on guesswork.
++ substantiate
+- conceal || Che giấu: ngược với việc đưa hóa đơn ra.
+- simplify || Đơn giản hóa không giải quyết chuyện số liệu là đoán mò.
+- celebrate || Không hợp với thái độ nghi ngờ.
+E Số liệu bị nghi là đoán mò, nên cần hóa đơn để chứng minh: substantiate.
+#WIC M
+P The following text is adapted from a family memoir. The older of the two sisters would argue for an hour over the smallest point, but once their grandmother spoke, she would always yield.
+Q As used in the text, what does the word "yield" most nearly mean?
++ Give way
+- Produce crops || Nghĩa khác của yield (cho sản lượng), không hợp ngữ cảnh tranh luận.
+- Speak quietly || Đoạn văn nói về nhượng bộ, không phải nói nhỏ.
+- Earn money || Nghĩa tài chính của yield, không hợp ở đây.
+E "But" báo hiệu đối lập với "argue for an hour": khi bà lên tiếng thì chị ấy nhượng bộ.
+#WIC H
+P Reviewers expected the sequel to repeat the formula of the first film. Instead, the director ______ nearly every convention that had made the original popular, replacing its cheerful songs with long silences and its neat ending with an open question.
++ flouted
+- refined || Tinh chỉnh vẫn là giữ công thức cũ, trái với "instead".
+- invoked || Gợi lại/viện dẫn quy ước thì không phải thay thế chúng.
+- anticipated || Đoán trước không hợp với việc thay thế.
+E "Instead" đối lập với "repeat the formula"; thay hết mọi thứ quen thuộc nghĩa là phớt lờ quy ước: flouted.
+#WIC H
+P The two historians' accounts of the strike are not so much contradictory as ______: one relies on company records and the other on workers' letters, and each supplies what the other leaves out.
++ complementary
+- redundant || Thừa: ngược với việc mỗi bên cho điều bên kia thiếu.
+- polemical || Mang tính bút chiến: không có dấu hiệu.
+- inconclusive || Không ngã ngũ: đoạn văn không nói họ thiếu kết luận.
+E "Not so much X as Y" cần từ đối lập với mâu thuẫn. Bên này bù chỗ thiếu của bên kia: bổ sung cho nhau.
+#TSP M
+P The following text is adapted from a short story set on a farm. Each evening, Old Per counted the sheep twice. The first count, he said, was for the sheep. The second was for himself, because a man who lives alone ought to have something that turns out the way he expects.
+Q Which choice best states the main purpose of the text?
++ To suggest what a routine provides to a character
+- To explain how farmers keep their animals from being lost || Nghĩa đen; trọng tâm là lần đếm thứ hai dành cho chính ông.
+- To show that a character has trouble remembering numbers || Ông đếm hai lần vì lý do tinh thần, không phải vì quên.
+- To criticize a character for refusing the help of others || Không ai đề nghị giúp, không có giọng phê phán.
+E Lần đếm thứ hai cho ông cảm giác có điều gì đó diễn ra như mong đợi. Mục đích là nói thói quen ấy mang lại gì cho ông.
+#TSP M
+P When engineers in Japan redesigned the nose of the country's high-speed trains in the 1990s, one of them looked to the kingfisher, a bird that dives into water with hardly a splash. **The redesigned trains, with long, beak-like noses, made far less noise when leaving tunnels.** They also used less electricity than the earlier model did. The case is now a standard example of biomimicry, the practice of borrowing designs from nature.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It reports a benefit that resulted from the approach introduced earlier in the text.
+- It describes a difficulty that the engineers were unable to solve with their new design. || Ngược lại: câu nêu thành công.
+- It defines a technical term that is used in the final sentence of the text. || Biomimicry được định nghĩa ở câu cuối, không phải ở câu in đậm.
+- It offers a reason that kingfishers are able to dive without making a splash. || Câu in đậm nói về tàu, không nói về chim.
+E Câu trước nêu cách tiếp cận (học từ chim bói cá), câu in đậm nêu kết quả tốt đầu tiên của nó.
+#CTC M
+P1 Public murals make neighborhoods more attractive, and cities should pay for more of them. A bright wall can turn an ignored corner into a place where people stop, talk, and take photographs, and nearby shops often gain customers as a result.
+P2 When a city pays for a mural, someone must decide whose story it will tell. In several cities, residents have objected to murals that were designed without their advice. The most valued murals, one survey found, were those that residents had helped to plan, whatever their colors or size.
+Q Based on the texts, the author of Text 2 would most likely offer which advice to the author of Text 1?
++ Consider who takes part in planning a mural, not only the effects of having one.
+- Encourage cities to spend money on parks and shops rather than on murals. || Text 2 không phản đối mural.
+- Choose brighter colors and larger walls so that more residents notice a mural. || Text 2 nói màu và kích thước không quyết định.
+- Avoid murals that tell stories, since residents seldom agree about local history. || Đi quá xa: Text 2 chỉ muốn người dân được góp ý.
+E Text 1 chỉ bàn lợi ích. Text 2 thêm điều Text 1 bỏ qua: ai được tham gia lên kế hoạch.
+#CID E
+P Most frogs lay their eggs in water, but the female of one small species found in Ecuador carries her eggs on her back, in a pouch of skin. The pouch keeps the eggs damp and hides them from the fish and insects that would otherwise eat them. When the young are ready, she finds a pool and releases them into it.
+Q According to the text, what is one advantage of the female frog's pouch?
++ It protects the eggs from animals that would eat them.
+- It allows the female to lay more eggs than other frogs do. || Không có thông tin về số lượng trứng.
+- It helps the female find pools of water more quickly. || Cô ếch tự tìm hồ; túi da không giúp việc đó.
+- It keeps the eggs dry until the young are ready to swim. || Ngược: túi giữ trứng ẩm.
+E "Hides them from the fish and insects that would otherwise eat them" = bảo vệ trứng khỏi kẻ ăn trứng.
+#CID M
+P For years, visitors to the archive asked to see only the letters of its most famous donor. Then a librarian placed an unsigned household account book in the display case by the entrance. Its columns of candles, flour, and shoe repairs drew more questions in a month than the letters had in a year. People, she concluded, are curious about lives like their own.
+Q Which choice best states the main idea of the text?
++ An ordinary record attracted unexpected interest because visitors could relate to it.
+- Famous letters should be removed from archives to make room for household records. || Đi quá xa: không ai đề nghị bỏ thư đi.
+- Librarians can rarely predict which historical documents are the most valuable to scholars. || Đoạn nói về khách tham quan, không nói về giá trị học thuật.
+- Account books give more accurate information about the past than personal letters do. || Không so sánh độ chính xác.
+E Cuốn sổ chi tiêu bình thường gây nhiều câu hỏi hơn, và lý do ở câu cuối: người ta tò mò về cuộc sống giống mình.
+#COT M
+P Biologist Hana Sato hypothesizes that the bright spots on the wings of a certain moth protect it by startling birds, which hesitate when the spots suddenly appear and so give the moth time to escape.
+Q Which finding, if true, would most directly support Sato's hypothesis?
++ Birds took longer to strike moths with spots than moths whose spots had been painted over, and more of the spotted moths got away.
+- Moths with spots were more common in forests with many birds than in forests where there were few birds or none at all. || Tương quan nơi ở, không cho thấy chim giật mình.
+- Birds that had eaten several of the moths continued to hunt them, whether or not the moths' spots were visible at the time. || Làm yếu giả thuyết.
+- The spots on the moths' wings were brighter in females than in males, although both sexes were eaten by birds equally often. || Không liên quan tới sự chần chừ của chim.
+E Giả thuyết có hai vế: chim chần chừ VÀ bướm có thời gian thoát. Chỉ một đáp án có đủ cả hai, lại có nhóm so sánh (đốm bị sơn che).
+#COT M
+P "The Clockmaker" is a poem by an imagined twentieth-century poet. The speaker presents the clockmaker as someone whose attention to his work has made him careless of the passing of his own life.
+Q Which quotation from "The Clockmaker" most effectively illustrates the claim?
++ "He set ten thousand hands to tell the hour, / and never once looked up to see it go."
+- "His shop was narrow, and its window dim; / the street outside ran noisily to the sea." || Chỉ tả cửa tiệm.
+- "The children came to hear the cuckoo call, / and he would wind it for them, twice, for free." || Cho thấy lòng tốt, không phải lơ đãng với đời mình.
+- "Brass wheels, he said, are honest: they will turn / as well for beggars as they will for kings." || Nói về bánh răng, không nói về đời ông.
+E Cần đủ hai ý: chăm chú vào công việc (chỉnh vạn chiếc kim) và không để ý thời gian của mình trôi (never looked up to see it go).
+#COQ M
+T Average Time to Fall Asleep in a Sleep Study (minutes)
+R Group|Week 1|Week 4
+R No change in habits|31|30
+R No screens after 9 p.m.|32|21
+R Afternoon exercise|30|24
+R Both changes|31|15
+P Researchers studied whether two changes in habits help adults fall asleep faster. They concluded that each change helped on its own but that combining the two was most effective. For example, ______
+Q Which choice most effectively uses data from the table to complete the example?
++ by week 4, the group that made both changes fell asleep in 15 minutes on average, compared with 21 and 24 minutes for the groups that made one change.
+- in week 1, all four groups took about the same time to fall asleep, with averages between 30 and 32 minutes, before anyone had made any change in habits. || Số đúng nhưng chỉ là tuần 1, chưa cho thấy hiệu quả.
+- the group that made no change in habits took 31 minutes to fall asleep in week 1 and 30 minutes in week 4, which is a very small difference. || Chỉ nói nhóm đối chứng.
+- the group that avoided screens after 9 p.m. fell asleep 11 minutes faster in week 4 than in week 1, a greater gain than any other group had. || Sai: nhóm làm cả hai giảm 16 phút.
+E Kết luận cần so sánh "cả hai" với "từng cái một". Đáp án đúng đặt 15 cạnh 21 và 24.
+#INF M
+P Some desert plants open their flowers only at night. Daytime heat would cause the flowers to lose a great deal of water. In addition, the moths and bats that carry pollen for these plants are active after dark. It is reasonable to conclude, then, that by blooming at night these plants ______
++ save water while still being visited by the animals they need.
+- attract more kinds of insects than plants that bloom during the day. || Không có so sánh số loài.
+- are able to grow in deserts where no rain falls at all. || Đi quá xa.
+- avoid being seen by the bats that would otherwise eat them. || Dơi mang phấn hoa, không phải kẻ thù trong đoạn.
+E Gộp hai tiền đề: tránh mất nước, và vẫn gặp được loài thụ phấn.
+#INF H
+P Medieval scribes in one monastery sometimes left blank spaces where a word in the book they were copying was illegible. In a group of twelve copies of the same work, eleven have a blank space at exactly the same point, though the words on either side of it are clear in all of them. The twelfth has a word there, written in a different ink. These facts suggest that ______
++ the twelve copies derive from a source that was illegible at that point, and that someone later filled in the twelfth.
+- the scribes agreed to leave out a word that they considered inappropriate for readers, and one scribe refused to go along. || Khoảng trống được dùng khi chữ không đọc được, không phải để kiểm duyệt.
+- the twelfth copy was made before the other eleven, when the word in the original could still be read without difficulty. || Mực khác cho thấy từ đó được thêm sau, không phải chép cùng lúc.
+- the word was unimportant to the meaning of the work, since most readers did not notice that it was missing. || Không có dữ liệu về người đọc.
+E Mười một chỗ trống trùng nhau: cùng một nguồn bị mờ. Mực khác ở bản thứ mười hai: từ được điền sau.
+#BOU E
+P The botanist Ynes Mexia did not begin collecting plants until she was in her fifties. Over the next thirteen ______ she gathered roughly 145,000 specimens in the Americas.
++ years,
+- years; || Chấm phẩy cần mệnh đề độc lập ở cả hai bên; "Over the next thirteen years" chỉ là cụm giới từ.
+- years. || Tạo câu cụt "Over the next thirteen years."
+- years: || Hai chấm phải đứng sau mệnh đề độc lập.
+E Cụm mở đầu "Over the next thirteen years" ngăn với mệnh đề chính bằng dấu phẩy.
+#BOU M
+P Many people think of cork as a material for sealing bottles, but it has other ______ insulating houses, covering floors, and even protecting spacecraft from heat.
++ uses:
+- uses; || Sau chấm phẩy phải là mệnh đề độc lập; ở đây chỉ là danh sách.
+- uses. || Phần sau thành câu cụt không có chủ ngữ và động từ chia.
+- uses || Thiếu dấu trước danh sách giải thích "other uses".
+E Trước chỗ trống là mệnh đề đầy đủ, sau là danh sách liệt kê các công dụng: dùng hai chấm.
+#BOU M
+P Architect Francis ______ who grew up in Burkina Faso, designed his first school building for his home village while he was still a student in Berlin.
++ Kéré,
+- Kéré || Mệnh đề "who grew up..." có dấu phẩy đóng ở cuối, nên phải có dấu phẩy mở.
+- Kéré; || Chấm phẩy không tách được chủ ngữ với mệnh đề quan hệ.
+- Kéré: || Hai chấm không dùng để mở mệnh đề quan hệ chèn giữa câu.
+E Thông tin thêm chèn giữa câu cần hai dấu phẩy: một sau Kéré, một sau Faso.
+#BOU H
+P The lake's water level fell so low in 2022 that a village flooded decades earlier came back into ______ its streets, though coated in mud, could still be followed on foot.
++ view;
+- view, || Nối hai mệnh đề độc lập chỉ bằng phẩy: lỗi comma splice.
+- view || Hai câu dính liền: run-on.
+- view, though || Tạo hai chữ "though" và làm phần sau thiếu mệnh đề chính.
+E Hai vế đều là mệnh đề độc lập ("a level fell...", "its streets could be followed") nên cần chấm phẩy. Cụm "though coated in mud" chỉ là chèn.
+#FSS E
+P Each of the instruments in the museum's collection ______ been photographed and described by a volunteer.
++ has
+- have || Chủ ngữ là Each (số ít), không phải instruments.
+- are || Sai số và sai dạng: "are been" không tồn tại.
+- having || Không phải động từ chia, câu thiếu vị ngữ.
+E Gạch bỏ "of the instruments in the museum's collection": Each ... has been.
+#FSS M
+P In 1928, the ornithologist noted that the island's parrots nested only in old trees. Later that year, she ______ a second visit and found nests in fence posts as well.
++ made
+- makes || Chuỗi sự kiện năm 1928 dùng quá khứ, không đổi sang hiện tại.
+- has made || Hiện tại hoàn thành không đi với mốc "later that year" trong quá khứ.
+- will make || Tương lai trái với mốc 1928.
+E Các động từ xung quanh: noted, nested, found. Giữ quá khứ đơn: made.
+#FSS H
+P Working mostly at night, when the streets were quiet enough for her long exposures, ______
++ the photographer recorded a city that few of its residents had ever seen.
+- a city that few of its residents had ever seen was recorded by the photographer. || Thành phố không "working at night".
+- the photographs showed a city that few of its residents had ever seen. || Bức ảnh không làm việc ban đêm.
+- there was a city that few of its residents had ever seen in the photographs. || "There" không thể là người làm việc.
+E Cụm "Working mostly at night" phải bổ nghĩa cho chủ ngữ ngay sau dấu phẩy: người chụp ảnh.
+#TRA E
+P The old bridge was too narrow for modern trucks. ______ the town built a wider one just upstream and kept the old bridge for people on foot.
++ Therefore,
+- Similarly, || Không có so sánh giống nhau.
+- For instance, || Câu sau là kết quả, không phải ví dụ.
+- Nevertheless, || Không có đối lập: cầu hẹp thì xây cầu mới là hợp lý.
+E Nguyên nhân (cầu quá hẹp) dẫn tới kết quả (xây cầu rộng hơn): Therefore.
+#TRA M
+P Beekeepers once assumed that honeybees sleep little, if at all. Careful filming inside the hive has shown otherwise. Foraging bees, ______ rest for several hours each night, their antennae drooping as they grow still.
++ in fact,
+- by contrast, || Câu này củng cố ý "shown otherwise", không đối lập với câu ngay trước.
+- as a result, || Ong ngủ không phải là kết quả của việc quay phim.
+- meanwhile, || Không nói hai việc diễn ra song song.
+E Câu cuối nêu sự thật cụ thể xác nhận rằng giả định cũ sai: in fact.
+#TRA H
+P Critics often fault the novelist for her thin plots. In her best-known book, a man waits for a train, misses it, and goes home. ______ the complaint misses what her admirers value: page after page of close attention to how waiting feels.
++ Still,
+- Accordingly, || Câu sau không phải hệ quả mà là phản biện lời chê.
+- Specifically, || Không phải chi tiết hóa lời chê.
+- Likewise, || Không cùng chiều với câu trước.
+E Hai câu đầu thừa nhận lời chê có cơ sở; câu cuối phản bác. "Still" = dù vậy.
+#SYN M
+N The Great Green Wall is a project that began in 2007.
+N It aims to restore land across the Sahel region of Africa.
+N It was first planned as a continuous strip of trees.
+N Many early trees died because of a lack of water.
+N Planners now support varied local methods, such as digging pits that collect rain.
+Q The student wants to emphasize how the project has changed over time. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ First planned as a continuous strip of trees, the Great Green Wall now supports varied local methods of restoring land.
+- The Great Green Wall, a project that began in 2007, aims to restore land across the Sahel region of Africa, where water is scarce. || Giới thiệu dự án, không nói thay đổi.
+- Digging pits that collect rain is one of the methods used to restore land across the Sahel region of Africa. || Chỉ nêu một cách làm hiện nay.
+- Many of the early trees in the Great Green Wall, which began in 2007, died because of a lack of water in the region. || Chỉ nêu khó khăn ban đầu.
+E "Changed over time" cần cả TRƯỚC (dải cây liên tục) và NAY (nhiều cách địa phương).
+#SYN H
+N Lichens are partnerships between a fungus and an alga or a bacterium.
+N Some lichens grow less than one millimeter per year.
+N Scientists use the size of lichens to estimate how long a rock surface has been exposed.
+N This method is called lichenometry.
+N It is most reliable for surfaces less than about 1,000 years old.
+Q The student wants to explain why lichens are useful for dating rock surfaces. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because lichens grow slowly, sometimes less than one millimeter per year, their size indicates how long a rock surface has been exposed.
+- Lichenometry, a method that scientists use to date rock surfaces, is most reliable for surfaces that are less than about 1,000 years old. || Nêu giới hạn của phương pháp, không giải thích vì sao dùng được.
+- Lichens, which are partnerships between a fungus and an alga or a bacterium, can be found growing on the surfaces of some exposed rocks. || Định nghĩa địa y.
+- Scientists can estimate how long a rock surface has been exposed by using a method that is known as lichenometry, which involves lichens. || Nêu tên phương pháp mà không nói lý do.
+E Từ khóa là WHY: phải nối đặc điểm (lớn rất chậm) với công dụng (kích thước cho biết thời gian).

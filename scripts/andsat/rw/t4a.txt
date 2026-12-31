@@ -1,0 +1,215 @@
+#WIC E
+P Because the two species of butterfly look almost identical, even experts sometimes ______ one for the other unless they can examine the insects up close.
++ mistake
+- exchange || Trao đổi: chuyên gia không đổi bướm cho nhau.
+- prefer || Thích con này hơn con kia không liên quan tới vẻ giống nhau.
+- release || Thả ra: không hợp với "one for the other".
+E Trông gần như y hệt nên dễ nhầm: mistake one for the other.
+#WIC M
+P The orchestra's budget was cut by half, but its director refused to let the concerts seem ______. She borrowed costumes, recruited student singers, and filled the hall with flowers from her own garden.
++ meager
+- lengthy || Độ dài không liên quan tới ngân sách và trang trí.
+- festive || Bà MUỐN buổi diễn trông vui tươi, không phải từ chối điều đó.
+- familiar || Quen thuộc: không bị ảnh hưởng bởi việc mượn trang phục.
+E Bà làm cho buổi diễn đầy đặn hơn, tức là không để nó nghèo nàn: meager.
+#WIC M
+P The following text is adapted from a travel journal. The road was rough and the driver silent, but the country through which we passed was arresting, and I could not keep my eyes on my book.
+Q As used in the text, what does the word "arresting" most nearly mean?
++ Striking
+- Detaining || Nghĩa đen (bắt giữ), không hợp với cảnh vật.
+- Dangerous || Tác giả nhìn vì đẹp hoặc lạ, không phải vì sợ.
+- Unmoving || Nghĩa "dừng lại" của arrest, không giải thích vì sao không đọc sách được.
+E "Could not keep my eyes on my book": cảnh vật thu hút ánh nhìn: striking.
+#WIC H
+P The company's apology was carefully worded so as not to ______ responsibility. It expressed sorrow for "what customers experienced" without ever saying who had caused it.
++ concede
+- evade || Lời xin lỗi CÓ né tránh; "so as not to evade" thì ngược.
+- distribute || Không nói về chia trách nhiệm.
+- exaggerate || Không có dấu hiệu nói quá.
+E Không nói ai gây ra, tức là tránh THỪA NHẬN trách nhiệm: not to concede.
+#WIC H
+P Botanists had assumed that the valley's wildflowers were ______, found there and nowhere else on Earth. The discovery of the same species on a mountain two hundred kilometers away has forced them to revise that view.
++ endemic
+- invasive || Xâm lấn: từ nơi khác tới, trái với định nghĩa sau dấu phẩy.
+- ornamental || Trồng làm cảnh: không khớp định nghĩa.
+- ephemeral || Chóng tàn: không liên quan tới nơi phân bố.
+E Phần sau dấu phẩy là định nghĩa: chỉ có ở một nơi = đặc hữu (endemic).
+#TSP M
+P In the 1850s, most physicians believed that cholera spread through bad air. **John Snow, a London doctor, suspected water instead.** He marked each death from an outbreak on a map and saw that the deaths clustered around a single public pump. After officials removed the pump's handle, attention turned to the possibility that Snow had been right.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It introduces an alternative explanation that is supported by details that follow.
+- It summarizes evidence that led most physicians to change their minds about air. || Câu này là phỏng đoán, chưa phải bằng chứng.
+- It describes a method of making maps that is explained later in the text. || Bản đồ xuất hiện ở câu sau, không ở câu in đậm.
+- It presents an objection to Snow's theory that the text then answers. || Đây là giả thuyết CỦA Snow.
+E Câu trước: số đông tin không khí. Câu in đậm: Snow nghĩ khác (nước). Câu sau: bản đồ ủng hộ ông.
+#TSP M
+P The following text is adapted from a novel. Ines read the letter standing up, then sat down and read it again. She folded it along its old creases, put it in the flour tin, where no one but herself ever looked, and went out to bring in the washing. It was not until the last sheet was folded that she noticed she had been singing.
+Q Which choice best states the main purpose of the text?
++ To reveal gradually that a character is pleased by news that she keeps to herself
+- To show how a character's household duties prevent her from replying to a letter || Không nói bà muốn trả lời thư.
+- To suggest that a character is troubled by a letter that she does not understand || Chi tiết hát cho thấy vui, không phải lo.
+- To describe the unusual places in which a character has hidden important letters || Chỉ một chỗ, và đó là chi tiết phụ.
+E Đọc hai lần, giấu vào hộp bột, rồi nhận ra mình đang hát: niềm vui được giữ riêng, hé lộ dần tới câu cuối.
+#CTC H
+P1 Economist Dara Lindqvist has shown that towns that open a public swimming pool see a small rise in home prices within three years. She concludes that residents place a high value on living near a pool.
+P2 Towns do not open pools at random. They tend to do so when their populations and tax revenues are already growing, and both of these are known to raise home prices with or without a pool.
+Q Based on the texts, how would the author of Text 2 most likely respond to Lindqvist's conclusion?
++ By pointing out that the rise in prices may have a cause that also leads towns to open pools
+- By arguing that three years is too short a period for home prices to rise by a noticeable amount || Text 2 không bàn về thời gian.
+- By claiming that home prices tend to fall in towns where the population is growing too quickly || Ngược: dân số tăng làm giá tăng.
+- By agreeing that pools raise home prices but denying that residents make use of the pools || Text 2 không thừa nhận quan hệ nhân quả đó.
+E Biến ẩn: thị trấn đang phát triển thì vừa xây hồ bơi, vừa có giá nhà tăng. Đây là lỗi nhầm tương quan với nhân quả.
+#CID E
+P Cartographer Harry Beck's 1931 map of the London Underground ignored distance. Stations that were kilometers apart and stations that were a short walk apart were drawn the same space from each other, along lines that ran only straight or at an angle. Officials feared that the design was too strange, but passengers took to it at once: underground, they cared about connections, not kilometers.
+Q According to the text, why did passengers like Beck's map?
++ It showed clearly the information that mattered to them.
+- It gave the exact distances between the stations. || Bản đồ bỏ qua khoảng cách.
+- It had been approved by officials before it was printed. || Quan chức còn lo ngại.
+- It looked much like the maps that they had used before. || "Too strange" cho thấy nó khác lạ.
+E "They cared about connections, not kilometers": bản đồ cho đúng điều họ cần.
+#CID H
+P The following text is adapted from an essay. We say that we "spend" time, as though it were money, but the comparison flatters us. The person who saves money has it later. The person who saves an hour by hurrying through lunch does not find that hour waiting in the evening; she finds the evening, which was coming anyway.
+Q Which choice best states the main idea of the text?
++ The usual comparison of time to money is misleading because time cannot be stored for later.
+- People who hurry through meals have less time in the evening than people who eat slowly do. || Hiểu sai ví dụ thành số liệu.
+- Money is more valuable than time because a person who saves money will have it later on. || Không so giá trị.
+- People should plan their hours as carefully as they plan the way that they spend money. || Lời khuyên này dựa trên chính phép so sánh bị bác bỏ.
+E "The comparison flatters us": tiền để dành được, giờ thì không.
+#COT M
+P Sociologist Owen Mbeki claims that people are more likely to return a lost wallet when it contains more money, because keeping a larger sum would make them feel more like thieves.
+Q Which finding, if true, would most directly support both parts of Mbeki's claim?
++ Wallets with more cash were returned more often, and people who found them more often said that keeping the money would feel like stealing.
+- Wallets with more cash were returned more often, and people who found them more often said that they hoped to be given a reward by the owner. || Đúng hành vi nhưng sai lý do.
+- Wallets with less cash were returned more often, and people who found the others said that keeping the money would not trouble them. || Ngược cả hai vế.
+- Wallets with keys in them were returned more often than wallets without keys, whatever the amount of cash that they contained. || Nói về chìa khóa, không nói về tiền hay cảm giác.
+E Hai vế: (1) nhiều tiền thì trả nhiều hơn, (2) vì thấy như ăn cắp. Phải đủ cả hai.
+#COT H
+P "The Winter Market" is a short story by an imagined writer. A student argues that the story presents the narrator's generosity as a way of avoiding an uncomfortable feeling.
+Q Which quotation from "The Winter Market" most effectively illustrates the student's claim?
++ "I bought all of her candles, though I had no use for them, so that I would not have to see her standing there when I walked home."
+- "I bought two of her candles, one for my mother and one for the window, and she wrapped them in newspaper as if they were made of glass." || Mua vì có ích, không né cảm giác nào.
+- "She asked for less than the candles were worth, and I, who had once sold things in that market, told her that she ought to ask for more." || Lời khuyên tử tế, không phải né tránh.
+- "Everyone said that I was generous that winter, and I believed them, for the cold makes it easy to believe whatever one is told." || Nói về danh tiếng, không cho thấy động cơ né tránh.
+E "So that I would not have to see her standing there": mua hết để khỏi phải thấy khó chịu.
+#COQ M
+T Average Daily Steps Before and After a Walking Program
+R Age group|Before|After|Six months later
+R 20–39|7,100|9,000|7,300
+R 40–59|6,200|8,100|7,600
+R 60 and over|4,300|5,900|5,700
+P A health department ran a four-week walking program for adults. In every age group, average daily steps rose during the program, but the groups differed in how well they kept their gains. Six months later, ______
+Q Which choice most effectively uses data from the table to complete the text?
++ adults 60 and over had kept most of their increase, at 5,700 steps, while adults 20–39 had fallen back to 7,300, close to where they began.
+- adults 20–39 were still taking 7,300 steps a day, more than the 5,700 steps a day taken by adults in the group aged 60 and over. || So số bước tuyệt đối, không nói giữ được mức tăng hay không.
+- adults 40–59 had increased their steps from 6,200 before the program to 8,100 after it, which was an increase of 1,900 steps a day. || Không phải số liệu sáu tháng sau.
+- all three groups were taking fewer steps each day than they had taken before the program began, as the department had feared. || Sai: cả ba nhóm vẫn cao hơn ban đầu.
+E Từ khóa "how well they kept their gains": 60+ tăng 1.600, còn giữ 1.400; 20–39 tăng 1.900, chỉ còn giữ 200.
+#INF M
+P Sharks have skeletons made of cartilage, which decays much more quickly than bone does. Their teeth, on the other hand, are hard and are replaced thousands of times during a shark's life. It is not surprising, therefore, that ______
++ most of what is known about ancient sharks comes from their teeth.
+- ancient sharks had fewer teeth than sharks that are living today. || Không có dữ liệu so sánh số răng.
+- sharks with bony skeletons lived longer than other sharks did. || Mọi cá mập đều có xương sụn theo đoạn văn.
+- scientists have never found any trace of an ancient shark. || Răng cứng nên có dấu vết.
+E Bộ xương phân hủy nhanh, răng thì cứng và rất nhiều: hóa thạch chủ yếu là răng.
+#INF H
+P Letters from the 1700s show that residents of one coastal town complained constantly about the smell of its fish market. After 1790 the complaints stop, though the market, according to tax records, sold more fish each year. The town had not become cleaner; visitors from inland continued to mention the smell with disgust. The end of the residents' complaints probably reflects the fact that ______
++ residents had grown so used to the smell that they no longer remarked on it.
+- residents had moved inland, where they could not smell the town's fish market. || "Residents" vẫn ở đó; người từ nội địa là khách.
+- the market had begun to sell fish that were fresher than those it had sold before. || Khách vẫn thấy hôi.
+- visitors from inland had persuaded the town to move the market farther away. || Không có bằng chứng, và khách vẫn nhắc tới mùi.
+E Mùi còn nguyên (khách vẫn chê), chợ lớn hơn, chỉ người dân ngừng than: họ đã quen mùi.
+#BOU E
+P The pianist practices the hardest passages ______ then she plays the whole piece slowly from beginning to end.
++ first;
+- first, || Hai mệnh đề độc lập; "then" không phải liên từ kết hợp nên phẩy là comma splice.
+- first || Hai câu dính liền.
+- first, and, || Thừa dấu phẩy sau "and".
+E "Then" là trạng từ, không nối được hai câu bằng phẩy. Dùng chấm phẩy.
+#BOU M
+P Zoologist Dian ______ research on mountain gorillas changed how the public saw the animals.
++ Fossey's
+- Fosseys' || Sở hữu số nhiều, nhưng đây là một người.
+- Fosseys || Số nhiều, không có sở hữu.
+- Fossey, || Dấu phẩy tách chủ ngữ và làm mất quan hệ sở hữu với research.
+E Research CỦA Fossey: sở hữu số ít.
+#BOU M
+P Few travelers visit the island in winter, when storms close the ______ those who do have its beaches to themselves.
++ harbor, but
+- harbor but || Hai mệnh đề độc lập dài nối bằng but cần dấu phẩy, và mệnh đề "when..." cũng cần phẩy đóng.
+- harbor, || Thiếu liên từ: comma splice.
+- harbor || Hai câu dính liền.
+E Mệnh đề chèn "when storms close the harbor" cần phẩy đóng, và hai mệnh đề độc lập nối bằng ", but".
+#BOU H
+P According to the curator, the vase was broken in transit, repaired with ordinary ______ and only later, when an expert noticed the uneven glaze, identified as the work of a master.
++ glue,
+- glue; || Danh sách động từ đơn: broken, repaired, and identified.
+- glue || Trước đó đã có phẩy sau "transit", danh sách ba mục cần phẩy trước "and".
+- glue: || Hai chấm cắt đôi danh sách.
+E Ba mục song song: broken..., repaired..., and ... identified. Phần "when..." chỉ là chèn.
+#FSS E
+P Last year, the volunteers ______ more than four hundred trees along the river, and most of the trees have survived.
++ planted
+- plant || Mốc "last year" cần quá khứ.
+- will plant || Tương lai trái với last year.
+- have been planting || Không đi với mốc quá khứ đã kết thúc.
+E "Last year" đòi quá khứ đơn.
+#FSS M
+P The orchids that grow on the island's northern cliffs differ from ______ in the southern valleys: their petals are smaller and nearly white.
++ those
+- that || Thay cho orchids (số nhiều) nên phải là those.
+- them || Them không nhận cụm bổ nghĩa "in the southern valleys".
+- it || Số ít, không thay được cho orchids.
+E So sánh hoa lan với hoa lan: those = the orchids.
+#FSS H
+P The committee's recommendations, the most controversial of which ______ closing two of the city's five libraries, will be debated in March.
++ is
+- are || Chủ ngữ là "the most controversial" (một đề xuất), không phải recommendations.
+- being || Không phải động từ chia, mệnh đề "of which" thiếu vị ngữ.
+- have been || Số nhiều, sai như "are".
+E "The most controversial of which" = đề xuất gây tranh cãi nhất, chỉ một: is.
+#TRA E
+P Many people think that bulls become angry when they see the color red. ______ bulls cannot see red well; it is the movement of the cape that draws their attention.
++ In reality,
+- As a result, || Không phải hệ quả của niềm tin.
+- Likewise, || Không cùng ý: câu sau bác bỏ câu trước.
+- For example, || Câu sau không minh họa cho niềm tin đó.
+E Niềm tin phổ biến, rồi sự thật trái ngược: In reality.
+#TRA M
+P Engineers tested the bridge's cables by loading trucks with sand and parking them in the center of the span. They repeated the test at noon, at midnight, and during high winds, for eleven days. ______ satisfied that the cables would hold, they declared the bridge safe.
++ Finally,
+- On the other hand, || Không đối lập.
+- For instance, || Không phải ví dụ.
+- In the same way, || Không so sánh.
+E Kết thúc chuỗi hành động kiểm tra.
+#TRA H
+P The poet's letters describe her childhood home as a mansion. Property records describe a house of four rooms. ______ the letters are not lies, exactly: to a child of five, any house with a staircase may be a mansion.
++ Even so,
+- Therefore, || Hồ sơ mâu thuẫn không dẫn tới kết luận "không phải nói dối".
+- In particular, || Không phải chi tiết hóa.
+- Afterward, || Không phải trình tự thời gian.
+E Hồ sơ cho thấy thư sai; dù vậy, tác giả bênh vực: Even so.
+#SYN M
+N The okapi is a mammal that lives in the forests of central Africa.
+N It has stripes on its legs, as a zebra does.
+N Its closest living relative is the giraffe.
+N Like the giraffe, it has a long, dark tongue.
+N Scientists in Europe first described the okapi in 1901.
+Q The student wants to correct the mistaken idea that the okapi is closely related to the zebra. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although its striped legs resemble a zebra's, the okapi's closest living relative is the giraffe.
+- The okapi, which has stripes on its legs, was first described by scientists in Europe in 1901. || Không đính chính quan hệ họ hàng.
+- The okapi and the zebra both have stripes, but only the okapi lives in the forests of central Africa. || Nói nơi sống, không nói họ hàng.
+- Like the zebra, the okapi is a mammal that has stripes, and like the giraffe, it has a long, dark tongue. || Nêu nét giống nhưng không nói loài nào là họ hàng gần.
+E Đính chính cần: vì sao người ta nhầm (sọc) và sự thật (họ hàng gần nhất là hươu cao cổ).
+#SYN H
+N Researchers compared two ways of reminding patients about appointments.
+N One clinic sent text messages the day before.
+N Its rate of missed appointments fell from 18% to 11%.
+N Another clinic had nurses telephone patients the day before.
+N Its rate of missed appointments fell from 19% to 8%.
+N Each telephone call took a nurse about four minutes.
+Q The student wants to acknowledge a drawback of the more effective method. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Telephone calls reduced missed appointments more than text messages did, but each call took a nurse about four minutes.
+- Text messages reduced missed appointments from 18% to 11%, but this was a smaller reduction than telephone calls achieved. || Nêu điểm yếu của cách KÉM hiệu quả.
+- Telephone calls, which were made by nurses the day before, reduced missed appointments at one clinic from 19% to 8%. || Có hiệu quả nhưng không có nhược điểm.
+- Researchers compared text messages and telephone calls, both of which were used to remind patients the day before an appointment. || Chỉ giới thiệu nghiên cứu.
+E Hai việc: xác định cách hiệu quả hơn (gọi điện: giảm 11 điểm, hơn 7 điểm) và nhược điểm của nó (tốn 4 phút y tá).

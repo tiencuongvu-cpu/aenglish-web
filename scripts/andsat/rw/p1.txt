@@ -1,0 +1,348 @@
+#WIC E
+P The desert fox's large ears are not only for hearing; they also help the animal ______ heat, keeping its body cool in the afternoon sun.
++ release
+- create || Tạo nhiệt thì cơ thể nóng hơn.
+- ignore || Không giải thích vì sao cơ thể mát.
+- measure || Đo nhiệt không làm mát.
+E Kết quả là cơ thể mát, nên tai giúp tỏa nhiệt: release.
+#WIC E
+P After the storm, the village was completely ______: the only road had been washed away, and the phone lines were down.
++ isolated
+- crowded || Không có chi tiết về đông người.
+- celebrated || Không hợp với hậu quả của bão.
+- modernized || Trái ngữ cảnh.
+E Mất đường và mất liên lạc: bị cô lập.
+#WIC M
+P The professor's lectures were famously ______. Students joked that she could begin with Roman roads, pass through beekeeping, and end with the invention of the zipper.
++ wide-ranging
+- well-attended || Câu đùa nói về nội dung, không nói về số người.
+- repetitive || Trái nghĩa: chủ đề luôn thay đổi.
+- persuasive || Không nói về khả năng thuyết phục.
+E Từ đường La Mã tới khóa kéo: chủ đề trải rộng.
+#WIC M
+P Though the medicine relieves pain, its effects are ______; most patients need another dose within three hours.
++ temporary
+- beneficial || Có lợi thì không đối lập với "Though... relieves pain".
+- unknown || Tác dụng đã biết rõ.
+- cumulative || Tích lũy thì không cần thêm liều sớm.
+E Cần liều mới sau ba giờ: tác dụng chỉ tạm thời.
+#WIC M
+P The architect did not want the new wing to compete with the old palace, so she chose plain gray stone that would ______ the original building rather than draw attention to itself.
++ complement
+- overshadow || Trái mục tiêu: lấn át tòa nhà cũ.
+- duplicate || Đá xám trơn không phải bản sao cung điện.
+- conceal || Mục tiêu không phải che giấu.
+E Không cạnh tranh, không gây chú ý: bổ trợ, làm nền. Complement (bổ sung) khác compliment (khen).
+#WIC H
+P The minister's apology struck many listeners as ______: it was delivered promptly and in the proper form, but it named no mistake and promised no change.
++ perfunctory
+- heartfelt || Trái nghĩa: không nêu lỗi, không hứa sửa.
+- belated || Trái với "promptly".
+- incoherent || Đúng hình thức, không rối.
+E Perfunctory = làm cho có, chiếu lệ.
+#WIC H
+P Rather than treating the myth as a corrupted memory of real events, the anthropologist argued that its purpose should be understood as ______: it was meant to explain why the seasons change, not to report what once happened.
++ explanatory
+- historical || Đây là cách đọc bị bác bỏ.
+- fragmentary || Bài không nói về sự thiếu sót.
+- skeptical || Thần thoại không mang giọng nghi ngờ.
+E "Meant to explain why..." định nghĩa thẳng từ cần điền.
+#WIC H
+P Because the two species never occur in the same valley, their nearly identical markings cannot be explained by one having ______ the other's.
++ mimicked
+- outcompeted || Cạnh tranh không giải thích hoa văn giống nhau.
+- preceded || Đi trước không cần ở cùng nơi.
+- endangered || Không hợp với "the other's (markings)".
+E Muốn bắt chước hoa văn thì phải sống cùng chỗ. Không cùng thung lũng nên loại giả thuyết bắt chước.
+#TSP E
+P Every autumn, thousands of volunteers in one coastal city spend a morning picking up trash from the beach. They also write down what they find. Those lists, kept for twenty years, show which kinds of trash have become less common, and they have helped the city decide which plastic products to ban.
+Q Which choice best states the main purpose of the text?
++ To describe how a volunteer activity produces useful information
+- To persuade readers to stop using plastic products completely || Bài kể sự việc, không kêu gọi người đọc.
+- To explain why trash collects on some beaches but not on others || Không so sánh các bãi biển.
+- To compare the work of volunteers with that of city employees || Không nhắc tới nhân viên thành phố.
+E Trọng tâm: tình nguyện viên ghi danh sách, và danh sách giúp thành phố ra quyết định.
+#TSP M
+P The following text is from a short story. The letter had come on Tuesday. By Friday, Quang had moved it from the table to the shelf, from the shelf to a drawer, and from the drawer back to the table, where it leaned, still sealed, against the salt.
+Q Which choice best describes what the text does?
++ It uses a series of actions to suggest a character's reluctance.
+- It uses a description of a room to explain a character's past. || Không có thông tin về quá khứ.
+- It uses an argument between characters to reveal a secret. || Không có cuộc cãi vã.
+- It uses a list of objects to show that a character is wealthy. || Đồ vật bình thường, không cho thấy giàu có.
+E Ba lần dời lá thư mà vẫn chưa mở: ngần ngại, không dám mở.
+#TSP M
+P Most guides to public speaking tell nervous speakers to calm down. Psychologist Rosa Lind tested a different instruction. She asked one group of speakers to say "I am calm" before a speech and another to say "I am excited." The second group was judged more persuasive. Nervousness and excitement feel much alike in the body, Lind notes, so it is easier to rename the feeling than to remove it.
+Q Which choice best describes the function of the last sentence?
++ It offers an explanation for the result described in the text.
+- It raises a doubt about the way the experiment was conducted. || Không nghi ngờ thí nghiệm.
+- It presents the common advice that the experiment was meant to test. || Lời khuyên phổ biến nằm ở câu 1.
+- It describes a second experiment that confirmed the first. || Chỉ có một thí nghiệm.
+E Câu cuối nói VÌ SAO nhóm "excited" làm tốt hơn: hai cảm giác giống nhau trong cơ thể nên dễ đổi tên hơn là xóa bỏ.
+#CTC M
+P1 Working from home gives employees back the hours they once spent traveling. In surveys, most remote workers say that they are happier and get more done.
+P2 What workers report about their own productivity is not always what they produce. At one firm, employees who moved to remote work said that their output had risen, but records showed that it was unchanged and that new employees learned their jobs more slowly.
+Q Based on the texts, what would the author of Text 2 most likely say about the surveys mentioned in Text 1?
++ They may not accurately show how much remote employees accomplish.
+- They prove that remote employees are less happy than they claim. || Text 2 không nói về mức hạnh phúc.
+- They were given only to employees who had recently been hired. || Không có thông tin này.
+- They show that traveling to work makes employees more productive. || Không ai kết luận vậy.
+E Text 2 mở đầu: điều người lao động BÁO CÁO không phải lúc nào cũng là điều họ LÀM RA.
+#CTC H
+P1 Bird populations on small islands lose species over time because small areas simply cannot support many individuals, and small populations are easily wiped out by chance events such as storms.
+P2 When Rhea Stanton surveyed forty islands, she found that small islands close to the mainland kept nearly as many bird species as islands ten times their size. New birds, she suggests, arrive often enough to replace those that are lost.
+Q Based on the texts, how would Stanton (Text 2) most likely characterize the account in Text 1?
++ It overlooks the role that distance from the mainland plays in maintaining species.
+- It exaggerates the damage that storms do to birds on large islands. || Text 1 nói về đảo nhỏ, Text 2 không bàn về bão.
+- It correctly predicts what she observed on islands close to the mainland. || Đảo nhỏ gần bờ giữ được nhiều loài, trái dự đoán.
+- It confuses the number of individual birds with the number of species. || Text 2 không nêu lỗi này.
+E Text 1 chỉ xét DIỆN TÍCH. Text 2 cho thấy KHOẢNG CÁCH tới đất liền bù được, vì chim mới liên tục bay tới.
+#CID E
+P Many people believe that camels store water in their humps. In fact, a camel's hump is made mostly of fat, which the animal uses for energy when food is hard to find. Camels survive without water for long periods for other reasons: they lose very little moisture in their breath, and they can drink more than one hundred liters at a time.
+Q According to the text, what is the main function of a camel's hump?
++ It stores energy in the form of fat.
+- It stores water for long journeys. || Đây là quan niệm sai được bài đính chính.
+- It keeps moisture in the camel's breath. || Hai chi tiết tách biệt nhau.
+- It allows camels to drink quickly. || Bài không nối bướu với việc uống.
+E "Made mostly of fat, which the animal uses for energy when food is hard to find."
+#CID M
+P The following text is from a novel. Mrs. Dao ran the boardinghouse as a captain runs a ship. Breakfast was at six, and at five past there was no breakfast. Yet when the student in the back room fell ill, a bowl of soup appeared outside his door each evening, and when he tried to thank her, she told him sharply that the soup had been left over.
+Q Based on the text, Mrs. Dao is best described as
++ strict in manner but privately kind.
+- forgetful about meals but well organized otherwise. || Bà đúng giờ tuyệt đối.
+- cheerful with guests but impatient with her staff. || Không có nhân viên nào.
+- generous at first but increasingly unfriendly. || Không có sự thay đổi theo thời gian.
+E Kỷ luật (sáu giờ, sai năm phút là hết) + bát canh mỗi tối mà bà chối: nghiêm bên ngoài, tốt bên trong.
+#CID H
+P Archivists speak of "silences" in historical records: the farm workers who appear only as numbers in an account book, the servants named only when they were dismissed. Historian Celia Marsh argues that such silences are themselves a kind of evidence. To notice that a household listed the names of its horses but not of its cooks is to learn something about that household which no letter would have stated.
+Q Which choice best states the main idea of the text?
++ What historical records leave out can reveal the attitudes of those who made them.
+- Historians should rely on account books more than on personal letters. || Không so sánh giá trị hai loại tài liệu.
+- Missing records make it impossible to study the lives of workers and servants. || Trái: Marsh nói sự vắng mặt cũng là bằng chứng.
+- Wealthy households usually kept better records of animals than of land. || Chi tiết con ngựa bị bóp méo.
+E "Silences are themselves a kind of evidence"; ví dụ ghi tên ngựa mà không ghi tên người nấu bếp cho biết thái độ của gia đình.
+#COT E
+P Gardener Lila Brandt believes that planting marigolds near tomato plants protects the tomatoes from insects.
+Q Which finding, if true, would most directly support Brandt's belief?
++ Tomato plants near marigolds had fewer insects than tomato plants grown alone in the same garden.
+- Marigolds and tomato plants both grow well in soil that receives six hours of sun each day. || Nói về điều kiện trồng, không nói về côn trùng.
+- Tomato plants near marigolds were watered more often than tomato plants grown alone. || Yếu tố gây nhiễu, không phải bằng chứng.
+- Some insects that visit marigolds are attracted to the bright color of their petals. || Hoa hút côn trùng: không cho thấy sự bảo vệ.
+E So sánh có và không có cúc vạn thọ, cùng khu vườn, theo số côn trùng.
+#COT M
+P Sociologist Amir Haddad argues that public benches increase the amount of time older residents spend outdoors by letting them rest during longer walks.
+Q Which finding, if true, would most directly support Haddad's argument?
++ After benches were added along a path, older residents walked farther along it and stopped at the benches on the way.
+- After benches were added along a path, the city received more requests for benches in other neighborhoods. || Yêu cầu không cho biết thời gian ở ngoài trời.
+- Older residents in the city are more likely than younger residents to say that they enjoy walking. || Sở thích, không phải tác dụng của ghế.
+- Benches in the city's parks are used most often by younger residents who are waiting for friends. || Nói về nhóm khác và mục đích khác.
+E Lập luận có hai mắt xích: người lớn tuổi đi xa hơn VÀ nhờ ghế để nghỉ. Đáp án có cả hai.
+#COT H
+P Economist Lena Fischer hypothesizes that when a town's only factory closes, local restaurants suffer mainly because remaining residents grow cautious about spending, not because residents move away.
+Q Which finding about a town whose factory closed, if true, would most directly support Fischer's hypothesis?
++ Restaurant sales fell by a third in the first year, although the town's population and the average income of those still employed barely changed.
+- Restaurant sales fell by a third in the first year, during which time nearly a third of the town's residents left for other cities. || Ủng hộ giả thuyết đối lập: dân chuyển đi.
+- Restaurant sales recovered in the third year, when a new company bought the factory and rehired most of its workers. || Không phân biệt được hai cách giải thích.
+- Restaurant sales had been falling slowly for several years before the factory announced that it would close. || Gợi ý nguyên nhân có từ trước.
+E Giữ dân số và thu nhập không đổi mà doanh thu vẫn giảm: chỉ còn sự dè dặt chi tiêu giải thích được. Đáp án phải loại được "people move away".
+#COQ E
+T Average Monthly Rainfall in Two Cities (Millimeters)
+R Month|City A|City B
+R January|18|95
+R April|60|72
+R July|210|31
+R October|130|80
+P A student is comparing rainfall in two cities. The student notes that the two cities have opposite wet seasons: ______
+Q Which choice most effectively uses data from the table to complete the statement?
++ City A receives the most rain in July, while City B receives the most in January.
+- City A receives 60 millimeters of rain in April, while City B receives 72. || Tháng 4 gần bằng nhau, không cho thấy mùa ngược nhau.
+- City A receives more rain in October than City B does in any month. || Đúng số liệu nhưng không nói về mùa mưa trái ngược.
+- City A and City B both receive less rain in October than in July. || Sai: City B có 80 so với 31.
+E "Opposite wet seasons": đỉnh của A là tháng 7 (210), đỉnh của B là tháng 1 (95).
+#COQ M
+T Seeds Sprouted out of 100, by Storage Method
+R Storage method|After 1 year|After 5 years|After 10 years
+R Room temperature|88|41|6
+R Refrigerated|91|79|52
+R Frozen|90|87|84
+P Botanists tested whether the way seeds are stored affects how long they remain able to sprout. They concluded that the choice of method matters little in the short term but a great deal over a decade.
+Q Which choice best describes data from the table that support the botanists' conclusion?
++ After one year, all three methods gave between 88 and 91 sprouted seeds, but after ten years, results ranged from 6 to 84.
+- After ten years, frozen seeds sprouted more often than refrigerated seeds, and refrigerated seeds more often than those at room temperature. || Chỉ nói dài hạn, thiếu phần ngắn hạn.
+- Of the seeds stored at room temperature, 88 sprouted after one year, 41 after five years, and only 6 after ten years. || Chỉ một phương pháp, không so sánh.
+- After one year, refrigerated seeds sprouted slightly more often than frozen seeds did, with 91 sprouting compared with 90. || Chỉ có phần ngắn hạn.
+E Hai phần: ngắn hạn gần như bằng nhau (88 đến 91), dài hạn chênh lớn (6 đến 84).
+#COQ H
+T Share of Trips Made by Bicycle in Five Cities
+R City|Kilometers of protected bike lanes per 100,000 residents|Share of trips by bicycle (%)
+R Aldea|4|3
+R Brisco|9|7
+R Corvin|15|12
+R Delmar|22|13
+R Estes|8|14
+P A planner claims that building protected bike lanes is the only way for a city to achieve a high share of trips by bicycle.
+Q Which choice best describes data from the table that weaken the planner's claim?
++ Estes had the highest share of trips by bicycle despite having fewer kilometers of protected lanes per 100,000 residents than three of the other cities.
+- Delmar had the most kilometers of protected lanes per 100,000 residents and a higher share of trips by bicycle than Corvin did. || Phù hợp với luận điểm.
+- Aldea had the fewest kilometers of protected lanes per 100,000 residents and the lowest share of trips by bicycle. || Phù hợp với luận điểm.
+- Corvin and Delmar had similar shares of trips by bicycle, although Delmar had more kilometers of protected lanes per 100,000 residents. || Cho thấy hiệu quả giảm dần, chưa bác được "only way".
+E "The only way" bị bác bởi một thành phố đạt tỉ lệ cao mà có ÍT làn đường: Estes, 14% với 8 km.
+#INF E
+P Sea turtles return to lay eggs on the beach where they themselves hatched. A hotel recently built a wall across one such beach. Biologists worry that turtles hatched there years ago will ______
++ come back and find no place to lay their eggs.
+- hatch earlier in the season than they used to. || Bài nói về rùa đã nở nhiều năm trước.
+- build nests at the hotel instead of on the beach. || Không hợp lý.
+- learn to swim more slowly than other turtles. || Không liên quan.
+E Rùa quay về đúng bãi nơi chúng nở; bãi đã bị tường chắn.
+#INF M
+P Ancient builders in one region used a type of concrete that grows stronger in seawater. Modern concrete, by contrast, begins to crumble within decades when it is exposed to the sea. Engineers designing walls to protect coasts from rising water have therefore begun to ______
++ study the ancient recipe in the hope of making structures that last longer.
+- avoid using concrete in buildings that are far from the coast. || Bài nói về tường ven biển.
+- replace ancient walls with ones that are made of modern concrete. || Trái logic: bê tông hiện đại kém hơn trong nước biển.
+- question whether ancient builders used concrete near the sea. || Bài đã khẳng định điều đó.
+E Bê tông cổ bền hơn trong nước biển + cần tường chắn biển → học công thức cổ.
+#INF H
+P Two manuscripts of the same poem survive. In Manuscript A, line 40 makes perfect sense; in Manuscript B, the same line contains a word so strange that it seems to be an error. Scholars who study copying have found that scribes often replaced puzzling words with familiar ones but very seldom did the reverse. When the two versions of line 40 are compared, therefore, it is likely that ______
++ Manuscript B preserves what the poet originally wrote.
+- Manuscript A was copied by a more careful scribe. || Ngược: A có thể là bản bị "sửa" cho dễ hiểu.
+- the poet revised the line after Manuscript B was made. || Không có thông tin về việc nhà thơ sửa.
+- neither manuscript was copied from an older version. || Không suy ra được.
+E Người chép hay đổi từ LẠ thành từ QUEN, hiếm khi ngược lại. Từ lạ ở B nhiều khả năng là bản gốc.
+#BOU E
+P We planted tomatoes in ______ by July the vines were taller than the fence.
++ April;
+- April || Run-on.
+- April, || Comma splice.
+- April, by, || Phẩy đặt sai chỗ.
+E Hai mệnh đề độc lập: chấm phẩy.
+#BOU M
+P The committee considered three locations for the new ______ the old train station, the empty lot on Pine Street, and the former school.
++ clinic:
+- clinic; || Sau chấm phẩy là danh sách danh từ, không phải mệnh đề.
+- clinic || Thiếu dấu giới thiệu danh sách.
+- clinic. || Phần sau thành câu cụt.
+E Mệnh đề hoàn chỉnh + danh sách: hai chấm.
+#BOU M
+P Painter Amrita ______ studied in Paris before returning to India, where she developed the style for which she is best known.
++ Sher-Gil
+- Sher-Gil, || Không ngăn chủ ngữ với động từ.
+- , Sher-Gil, || "Painter" là danh hiệu đứng trước tên, tên này cần thiết nên không đặt giữa hai phẩy.
+- , Sher-Gil || Phẩy cắt danh hiệu khỏi tên.
+E Danh hiệu + tên riêng (Painter Amrita Sher-Gil): không dùng dấu phẩy.
+#BOU M
+P The painter Amrita Sher-Gil, the subject of a recent ______ worked quickly and rarely made preliminary sketches.
++ exhibition,
+- exhibition || Phần chen mở bằng phẩy sau tên thì phải đóng lại.
+- exhibition; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- exhibition— || Mở bằng phẩy thì đóng bằng phẩy, không đổi sang gạch ngang.
+E Hai dấu ngăn phần chen phải cùng loại: phẩy và phẩy.
+#BOU H
+P Some of the letters were damaged by ______ others, stored in a metal box on an upper shelf, looked as if they had been written the week before.
++ water;
+- water, || Comma splice: hai vế đều có chủ ngữ và động từ (others... looked).
+- water || Run-on.
+- water: and || Sai cách dùng hai chấm.
+E Vế 2 có phần chen dài "stored in a metal box..."; bỏ đi còn "others looked..." là mệnh đề độc lập.
+#BOU H
+P Few people outside the profession know the name of the engineer ______ the bridge that carries half the city to work each day.
++ who designed
+- , who designed || Mệnh đề quan hệ cần thiết để biết kỹ sư nào, không dùng phẩy.
+- who, designed || Phẩy cắt chủ ngữ who khỏi động từ.
+- who designed, || Phẩy cắt động từ khỏi tân ngữ.
+E Bỏ "who designed the bridge..." thì không còn biết "the engineer" nào: mệnh đề hạn định, không có dấu phẩy.
+#FSS E
+P Neither of the two bridges ______ open to trucks.
++ is
+- are || Hòa hợp nhầm với bridges.
+- were || Neither là số ít.
+- have been || Số nhiều.
+E "Neither of..." làm chủ ngữ: số ít.
+#FSS M
+P The committee will announce ______ decision after reviewing all forty applications.
++ its
+- it's || It's = it is.
+- their || Trong văn viết chuẩn của SAT, committee (một tập thể) là số ít.
+- there || Nghĩa là "ở đó".
+E Committee là danh từ tập hợp, số ít: its.
+#FSS M
+P Scientists tracking the whales noticed that the animals dived deeper, stayed down longer, and ______ less often when ships were nearby.
++ surfaced
+- surfacing || Phá vỡ cấu trúc song song.
+- to surface || Phá vỡ cấu trúc song song.
+- were surfacing || Không cùng dạng với dived, stayed.
+E Ba động từ song song: dived, stayed, surfaced.
+#FSS H
+P Published in 1962 and quickly translated into a dozen languages, ______
++ the book changed how the public thought about pesticides.
+- the public's view of pesticides was changed by the book. || Quan điểm không được "xuất bản".
+- its author changed how the public thought about pesticides. || Tác giả không được "dịch sang" các thứ tiếng.
+- pesticides were viewed differently by the public because of the book. || Thuốc trừ sâu không được xuất bản.
+E Thứ được xuất bản và dịch là cuốn sách: "the book" phải đứng ngay sau dấu phẩy.
+#FSS H
+P The number of visitors to the island ______ each summer, and a number of residents have begun renting out their homes.
++ grows
+- grow || "The number of" là số ít.
+- have grown || "The number of" là số ít.
+- are growing || "The number of" là số ít.
+E THE number of + danh từ số nhiều → động từ số ít. A number of → số nhiều (xem "have begun" ở vế sau).
+#TRA E
+P The hikers forgot to bring a map. ______ one of them had walked the trail many times before.
++ Fortunately,
+- As a result, || Đi quen đường không phải do quên bản đồ.
+- For example, || Không phải ví dụ.
+- Similarly, || Không có so sánh.
+E Quên bản đồ là chuyện không may; có người quen đường là may mắn.
+#TRA M
+P Some birds build a new nest every year. ______ others return to the same nest again and again, adding fresh sticks each spring.
++ By contrast,
+- Therefore, || Không có nhân quả.
+- For instance, || Nhóm thứ hai làm khác, không phải ví dụ.
+- Moreover, || Không bổ sung cùng chiều.
+E Some... others với hành vi trái nhau: tương phản.
+#TRA M
+P The chemist wanted to be sure that the color change was caused by heat rather than by light. ______ she repeated the experiment in complete darkness.
++ To that end,
+- In spite of this, || Việc lặp lại phục vụ mục đích đó, không phải bất chấp.
+- In other words, || Câu 2 là hành động, không diễn đạt lại.
+- On the contrary, || Không phủ định câu 1.
+E Câu 1 nêu MỤC ĐÍCH (wanted to be sure); câu 2 là việc làm để đạt mục đích.
+#TRA H
+P The poem has been praised for its simplicity. ______ its fourteen lines contain only one word of more than two syllables, and none of its sentences is longer than a line.
++ Indeed,
+- Nevertheless, || Chi tiết sau ủng hộ lời khen, không đối lập.
+- Consequently, || Đặc điểm bài thơ không phải hệ quả của lời khen.
+- Alternatively, || Không đưa ra lựa chọn khác.
+E Câu 2 đưa bằng chứng nhấn mạnh thêm điều vừa nói: Indeed.
+#SYN M
+N The okapi lives in the rain forests of the Democratic Republic of the Congo.
+N Its striped legs make it look like a zebra.
+N Its closest living relative is the giraffe.
+N Like the giraffe, it has a long tongue that it uses to strip leaves from branches.
+Q The student wants to correct a mistaken assumption that readers might make on the basis of the okapi's appearance. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though its striped legs make it look like a zebra, the okapi is most closely related to the giraffe.
+- The okapi, which has striped legs, lives in the rain forests of the Democratic Republic of the Congo. || Không đính chính điều gì.
+- The okapi uses its long tongue to strip leaves from branches, just as the giraffe does. || Không nhắc tới vẻ ngoài gây nhầm.
+- Both the zebra and the okapi have stripes, though only the okapi lives in rain forests. || Củng cố sự so sánh với ngựa vằn thay vì đính chính.
+E Hiểu lầm từ vẻ ngoài: tưởng họ hàng ngựa vằn. Sự thật: họ hàng gần nhất là hươu cao cổ.
+#SYN M
+N Mary Anning (1799–1847) collected fossils along the coast of England.
+N In 1823 she found the first complete skeleton of a plesiosaur.
+N Male scientists often bought her fossils and wrote about them.
+N Their papers frequently did not mention her name.
+Q The student wants to emphasize that Anning did not receive proper credit for her work. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Scientists who bought Mary Anning's fossils often wrote papers about them without mentioning her name.
+- Mary Anning, who lived from 1799 to 1847, collected fossils along the coast of England. || Giới thiệu chung.
+- In 1823, Mary Anning found the first complete skeleton of a plesiosaur, a remarkable discovery. || Nói về thành tựu, không nói về việc bị bỏ qua.
+- Male scientists often bought the fossils that Mary Anning collected along the coast. || Thiếu ý không ghi nhận công lao.
+E Mục tiêu: không được ghi nhận. Chi tiết quyết định: "did not mention her name".
+#SYN H
+N Solar panels lose efficiency when they become hot.
+N Floating solar panels are installed on lakes and reservoirs.
+N Water keeps floating panels cooler than panels on land.
+N In one study, floating panels produced 11% more electricity than similar panels on land.
+N Floating panels also reduce evaporation from the water beneath them.
+Q The student wants to explain why floating panels can outperform panels on land. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because water keeps floating panels cooler and heat makes panels less efficient, they can generate more electricity than similar panels on land.
+- In one study, floating solar panels installed on water produced 11% more electricity than similar panels that were installed on land. || Nêu kết quả, không nêu lý do.
+- Floating solar panels, which are installed on lakes and reservoirs, both generate electricity and reduce evaporation from the water. || Lợi ích khác, không giải thích hiệu suất.
+- Solar panels can be installed either on land or on lakes and reservoirs, but in both places they lose efficiency when hot. || Không giải thích vì sao trên nước tốt hơn.
+E "Explain WHY": cần chuỗi nhân quả: nước làm mát → nóng làm giảm hiệu suất → nên trên nước hiệu quả hơn.

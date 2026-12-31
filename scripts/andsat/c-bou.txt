@@ -1,0 +1,46 @@
+SEMI|E|The library closes at [[six]] the reading room stays open until nine.
+SEMI|E|Penguins cannot [[fly]] their wings work like paddles in the water.
+SEMI|M|The first printing of the novel sold only four hundred [[copies]] the second, issued after the film appeared, sold two million.
+SEMI|M|Sailors once steered by the stars on clear [[nights]] on cloudy ones, they relied on a compass and a good memory.
+SEMI|M|The two cities are only forty kilometers [[apart]] their dialects, however, differ in hundreds of words.
+SEMI|H|What the committee had approved was a [[footbridge]] what the contractor built, to everyone's astonishment, was a road.
+SEMI|H|The physicist never sought attention for her [[discovery]] indeed, she mentioned it to her own family only when a reporter telephoned.
+SEMI|H|Some of the island's birds arrive in April and leave in [[August]] others, among them the small gray owl, never leave at all.
+HOW|M|The old theater needed a new [[roof]] the town could not afford one until 1998.
+HOW|M|Most cacti grow slowly and live for many [[decades]] a few bloom and die within a single year.
+HOW|H|The composer finished the symphony in six [[weeks]] revising it took her the rest of her life.
+LIST|E|The hikers packed only what they [[needed]] water, a map, and dry socks.
+LIST|M|The chef's soup depends on three [[ingredients]] smoked salt, green papaya, and patience.
+LIST|M|The survey asked residents about the services they used [[most]] buses, clinics, parks, and libraries.
+LIST|H|After months of testing, the engineers had identified the source of the [[vibration]] a single loose bolt in the left wing.
+LIST|H|The explorer's journal ends with a word that no one has been able to [[explain]] "orchard."
+INTRO|E|Before the invention of the [[refrigerator]] families in many towns bought ice from a cart.
+INTRO|E|If the soil is too [[dry]] the seeds will not open.
+INTRO|M|Although the comet is visible to the naked [[eye]] most people see it only in photographs.
+INTRO|M|Carved from a single piece of [[jade]] the bowl is thin enough to let light through.
+INTRO|H|Because the ink that the monks used was made from iron and oak [[galls]] many of their manuscripts have slowly been eaten away by their own words.
+INTRO|H|To reach the villages that had been cut off by the [[landslide]] doctors traveled for two days on foot.
+CLOSE|M|Mount Kinabalu, the highest mountain on the island of [[Borneo]] is home to more than five thousand kinds of plants.
+CLOSE|M|The company's first computer, which filled an entire [[room]] could store less information than a wristwatch does today.
+CLOSE|M|Poet Joy Harjo, a member of the Muscogee [[Nation]] served three terms as poet laureate of the United States.
+CLOSE|H|The letter, though addressed to the captain and marked with his private [[seal]] had plainly been opened by someone else.
+CLOSE|H|The city's oldest bakery, founded in 1851 by two brothers who never agreed about [[bread]] still sells two kinds of every loaf.
+OPEN|E|My oldest [[cousin]] who lives in Hue, sends us lotus tea every summer.
+OPEN|M|The town's only [[doctor]] a quiet woman from Lisbon, visited the lighthouse once a month.
+OPEN|H|The study's most surprising [[result]] that patients slept better with the lights on, has not yet been repeated.
+NONE|M|The scientists who first described the [[reef]] did not realize that it was still growing.
+NONE|M|The architect explained [[that]] the windows had been placed to catch the morning sun.
+NONE|M|Novelist [[and playwright]] Ama Ata Aidoo was born in Ghana in 1942.
+NONE|H|One of the reasons that the old bridge survived the [[flood]] was that its builders had left openings above the arches.
+NONE|H|Whoever designed the hidden staircase behind the library's east [[wall]] wanted it to be found.
+NONE|H|The bird's habit of storing seeds in thousands of separate [[places]] requires an extraordinary memory.
+FAN|E|The bus was late, the rain was [[heavy|and]] nobody had brought an umbrella.
+FAN|E|Lan wanted to paint the door [[red|but]] her brother had already painted it green.
+FAN|M|The museum could not move the enormous [[whale skeleton|so]] it built the new hall around it.
+FAN|M|The seeds may be planted in [[autumn|or]] they may be stored in a cool place until spring.
+FAN|H|The senator had promised to answer every [[question|yet]] she left the stage after the third one had been asked.
+DASH|M|Three of the dancers—Mina, Paulo, and [[Thuy]] had never performed on a stage before.
+DASH|H|The recipe's secret ingredient—a spoonful of strong black [[coffee]] cannot be tasted, only missed.
+DASH|H|The treaty's shortest clause—it is only six words [[long]] caused more arguments than all the others combined.
+PER|M|Reporters asked the mayor when the station would [[open]] She said that she wished she knew.
+PER|M|Nobody knew who had left the piano in the [[square]] By noon, a line of people was waiting to play it.

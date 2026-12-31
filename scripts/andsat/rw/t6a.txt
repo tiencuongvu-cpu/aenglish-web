@@ -189,17 +189,17 @@ P Whales make sounds that can travel hundreds of kilometers through the sea. The
 - In other words, || Không diễn đạt lại câu trước.
 E Tàu ồn hơn, cá voi kêu to hơn: phản ứng (nói dè dặt) với tiếng ồn.
 #SYN M
-N Wangari Maathai was a Kenyan biologist.
-N In 1977, she founded the Green Belt Movement.
-N The movement paid rural women to plant trees.
-N The trees provided firewood and kept soil from washing away.
-N The movement has planted more than fifty million trees.
-Q The student wants to specify how the Green Belt Movement's trees helped rural communities. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-+ The trees planted by the Green Belt Movement supplied firewood and prevented the loss of soil.
-- The Green Belt Movement, founded in 1977, has planted more than fifty million trees in Kenya. || Nêu số lượng, không nêu lợi ích.
-- Wangari Maathai, a Kenyan biologist, founded a movement that planted trees in rural areas. || Giới thiệu người sáng lập.
-- Rural women were paid by the Green Belt Movement, which was founded by Wangari Maathai. || Tiền công không phải là điều CÂY đem lại.
-E Mục tiêu: cây giúp gì. Ghi chú: có củi và giữ đất.
+N Stepwells are deep wells built in the dry regions of western India.
+N Many of them were built between about 600 and 1800.
+N Their walls are lined with stairs that lead down to the water.
+N The water level fell in the dry season and rose with the monsoon rains.
+N The stairs let people reach the water at any level.
+Q The student wants to explain how the design of stepwells suited the climate. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because the water level rose and fell with the seasons, stepwells had stairs by which people could reach the water at any level.
+- Stepwells, many of which were built between about 600 and 1800, are deep wells found in the dry regions of western India. || Nêu nơi chốn và niên đại, không nói thiết kế giúp gì.
+- The walls of a stepwell are lined with stairs, and these stairs lead down to the water at the bottom of the well. || Tả thiết kế nhưng không nối với khí hậu.
+- In western India, the water level in wells fell in the dry season and rose again when the monsoon rains came. || Nói về khí hậu nhưng bỏ quên thiết kế.
+E Mục tiêu có hai phần: thiết kế (cầu thang) và khí hậu (mực nước lên xuống theo mùa). Chỉ một câu nối cả hai.
 #SYN M
 N Gothic cathedrals such as Chartres were built with pointed arches.
 N Romanesque churches were built with round arches.

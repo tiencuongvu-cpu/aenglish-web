@@ -51,7 +51,7 @@ function Ticker({ items }: { items: string[] }) {
         {row.map((t, i) => (
           <span key={i} className="flex items-center gap-10">
             {t}
-            <span className="text-tang-500" aria-hidden="true">★</span>
+            <span className="h-1.5 w-1.5 rounded-full bg-tang-500" aria-hidden="true" />
           </span>
         ))}
       </div>

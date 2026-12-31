@@ -1,0 +1,83 @@
+@id pct-1
+@sk PCT
+@sec M
+@lv 1400
+@t Percentages: mọi phần trăm là một phép nhân
+@d Thay đổi liên tiếp, tìm giá gốc và so sánh ba đại lượng.
+
+## One idea: multiply
+N increase by 20% → **× 1.2**
+N decrease by 20% → **× 0.8**
+V Cả bài hôm nay chỉ có một ý. Mỗi lần percent change là một phép nhân.
+E An increase of twenty percent means multiply by one point two. || Tăng 20% là nhân với 1.2.
+E A decrease of twenty percent means multiply by zero point eight. || Giảm 20% là nhân với 0.8.
+? Giá tăng 20%, sau đó giảm 20%. So với ban đầu thì sao?
+- Bằng giá ban đầu || Hai lần 20% có gốc khác nhau, nên không bù cho nhau.
++ Thấp hơn 4% || Đúng: $1.2 \times 0.8 = 0.96$.
+- Cao hơn 4% || $1.2 \times 0.8 = 0.96$, nhỏ hơn 1.
+
+V Một phẩy hai nhân không phẩy tám bằng không phẩy chín sáu. Tức là thấp hơn original bốn phần trăm.
+R Never add percents that have different bases. || Đừng bao giờ cộng trừ các phần trăm khác gốc.
+
+## Going backward
+V Dạng đi ngược: biết final price, tìm original price. Đi xuôi là nhân, vậy đi ngược là chia.
+E Forward, you multiply. Backward, you divide. || Đi xuôi thì nhân, đi ngược thì chia.
+?sat 1 H
+Q The price of a jacket was reduced by 15%, and then an 8% sales tax was added to the reduced price. If the final cost was ¤45.90, what was the original price of the jacket?
+- ¤49.35 || Bạn gộp thành giảm 7% rồi chia cho 0.93.
+- ¤54.00 || Bạn quên phần thuế: $45.90 \div 0.85$.
+- ¤42.14 || Bạn nhân với 0.918 thay vì chia.
++ ¤50.00
+X Hệ số nhân: $0.85 \times 1.08 = 0.918$.
+X Giá gốc: $45.90 \div 0.918 = 50$.
+K Viết phương trình xuôi: $p \cdot 0.85 \cdot 1.08 = 45.90$, rồi giải.
+D Gõ $45.90/(0.85 \cdot 1.08)$ là xong.
+
+E Write the story forward. || Cứ viết câu chuyện theo chiều xuôi.
+M $p \times 0.85 \times 1.08 = 45.90$
+V Reduced mười lăm phần trăm là nhân không phẩy tám lăm. Thêm tax tám phần trăm là nhân một phẩy không tám.
+> ch A x
+V Đáp án A lấy âm mười lăm cộng tám thành âm bảy. Hai cái percent này khác base, không cộng được đâu.
+M $p = \dfrac{45.90}{0.918} = 50$
+> ch B C x
+> ch D g
+V Chia ra được năm mươi đô, rất tròn. Số tròn thường là dấu hiệu tốt.
+
+## Three quantities
+V Câu cực khó nối ba đại lượng với nhau. Dịch từng câu tiếng Anh thành một equation nhé.
+N "$a$ is 30% **greater than** $b$" → $a = 1.3b$
+N "$a$ is 30% **of** $b$" → $a = 0.3b$
+E Greater than means one point three. Of means zero point three. || Greater than là 1.3, of là 0.3.
+V Khác có một chữ mà hai equation khác hẳn nhau.
+?sat 2 X
+Q The positive number $x$ is 40% greater than $y$, and $y$ is 25% less than $z$. If $x$ is $p$% greater than $z$, what is the value of $p$?
++ $5$
+- $15$ || Bạn lấy $40 - 25$. Hai phần trăm này có gốc khác nhau.
+- $105$ || $x$ bằng 105% của $z$, tức là lớn hơn $z$ 5%.
+- $65$ || Bạn cộng $40 + 25$.
+X $x = 1.4y$ và $y = 0.75z$.
+X $x = 1.4(0.75z) = 1.05z$.
+X $1.05 = 1 + 0.05$, nên $p = 5$.
+K Chọn $z = 100$ thì mọi thứ thành số: $y = 75$, $x = 105$.
+
+E Let z be one hundred. || Cho z bằng 100.
+M $z = 100$
+M $y = 0.75 \times 100 = 75$
+V Less than hai mươi lăm phần trăm, còn bảy mươi lăm.
+M $x = 1.4 \times 75 = 105$
+V Greater than bốn mươi phần trăm, thành một trăm lẻ năm.
+> ch C y
+V Đừng chọn một trăm lẻ năm nhé. Đề hỏi greater than bao nhiêu phần trăm.
+> ch B C D x
+> ch A g
+E Greater than one hundred by five. So p is five. || Hơn 100 đúng 5 đơn vị, vậy p = 5.
+R When there are no numbers, choose one hundred. || Đề không cho số thì chọn 100.
+
+## Recap in English
+N **1.** Every percent change is a multiplication.
+E One. Every percent change is a multiplication. || Mỗi thay đổi phần trăm là một phép nhân.
+N **2.** To go back, divide.
+E Two. To go back, divide. || Đi ngược thì chia.
+N **3.** No numbers? Use 100.
+E Three. No numbers? Use one hundred. || Không có số thì dùng 100.
+V Và nhớ phân biệt greater than với of. Có một chữ thôi, mà đổi cả đáp án.

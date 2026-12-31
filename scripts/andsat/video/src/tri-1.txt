@@ -1,0 +1,112 @@
+@id tri-1
+@sk TRI
+@sec M
+@lv 1600
+@t Right triangles: sin của góc này là cos của góc kia
+@d Góc phụ nhau, đường cao xuống cạnh huyền và cách tránh nhầm cạnh.
+
+## Choose the angle first
+G x=-2..14 y=-2..6.5 plain k=25 alt=Tam_giác_vuông_5_12_13
+poly !t k bold | 0,0 12,0 12,5
+ln !q k | 11.3,0 11.3,0.7 12,0.7
+tx !A k | 0,0 | A | -18,6
+tx !B k | 12,5 | B | 8,0
+tx !C k | 12,0 | C | 8,10
+tx !h k | 5.4,2.5 | 13 | -12,-12
+tx o r | 12,2.5 | 5 | 8,5
+tx a g mid | 6,0 | 12 | 0,20
+
+M $\sin = \dfrac{\text{opposite}}{\text{hypotenuse}},\quad \cos = \dfrac{\text{adjacent}}{\text{hypotenuse}}$
+M $\tan = \dfrac{\text{opposite}}{\text{adjacent}}$
+V Phòng thi có cho formula của special right triangles, nhưng không cho sine, cosine, tangent. Phải thuộc.
+E Opposite and adjacent depend on the angle. Choose the angle first. || Cạnh đối và cạnh kề phụ thuộc vào góc. Chọn góc trước.
+> show o
+V Đứng ở góc A nhìn ra, opposite side là năm.
+> show a
+V Adjacent side là mười hai.
+M $\sin A = \dfrac{5}{13},\quad \cos A = \dfrac{12}{13}$
+? Vậy $\sin B$ bằng bao nhiêu?
+- $\dfrac{5}{13}$ || Đứng ở $B$, cạnh $5$ là cạnh kề.
++ $\dfrac{12}{13}$ || Đúng: từ $B$ nhìn ra, cạnh đối là $12$. Và nó bằng $\cos A$.
+- $\dfrac{12}{5}$ || Đây là $\tan B$.
+
+E Notice this. Sine of B equals cosine of A. || Để ý nhé: sin B bằng cos A.
+
+## Complementary angles
+M $\sin x^\circ = \cos(90^\circ - x^\circ)$
+V Hai acute angles của right triangle cộng lại bằng chín mươi độ. Opposite của góc này là adjacent của góc kia.
+R If sine equals cosine, the two angles add up to ninety degrees. || Nếu sin góc này bằng cos góc kia (hai góc nhọn), tổng hai góc là 90 độ.
+?sat 1 H
+Q For acute angles, $\sin(3x + 10)^\circ = \cos(2x + 15)^\circ$. What is the value of $x$?
+- $5$ || Bạn cho hai góc bằng nhau.
++ $13$
+- $18$ || Bạn quên hai hằng số 10 và 15: $5x = 90$.
+- $31$ || Bạn dùng tổng $180$ thay vì $90$.
+X $(3x + 10) + (2x + 15) = 90$.
+X $5x + 25 = 90$, nên $x = 13$.
+X Kiểm tra: $49^\circ + 41^\circ = 90^\circ$.
+K sin của một góc bằng cos của góc phụ với nó.
+D Đặt máy ở chế độ độ, vẽ hai vế, xem giao điểm.
+
+E They add up to ninety. They are not equal. || Tổng bằng 90, chứ không phải bằng nhau.
+M $(3x + 10) + (2x + 15) = 90$
+> ch A x
+V A cho hai góc bằng nhau. Đó là phản xạ sai hay gặp nhất.
+M $5x + 25 = 90$
+M $x = 13$
+> ch C D x
+> ch B g
+V Check lại: bốn mươi chín cộng bốn mươi mốt, đúng chín mươi.
+
+## The altitude to the hypotenuse
+G x=-2.5..17 y=-2.5..22 plain k=17 alt=Đường_cao_xuống_cạnh_huyền
+poly !t k bold | 0,0 15,0 0,20
+ln !h b | 0,0 9.6,7.2
+ln !q k | 0,1.2 1.2,1.2 1.2,0
+tx !C k | 0,0 | C | -20,12
+tx !A k | 15,0 | A | 6,12
+tx !B k mid | 0,20 | B | 0,-8
+tx !D k | 9.6,7.2 | D | 8,-4
+tx !n k mid | 7.5,0 | 15 | 0,20
+tx !m k | 0,10 | 20 | -30,5
+tx p r | 0,0 | ● | 22,-3
+tx s r | 0,20 | ● | 5,36
+
+V Hình này rất hay ở câu cực khó: right triangle, và một cái altitude hạ xuống hypotenuse.
+E The altitude cuts the triangle into two smaller triangles. All three are similar. || Đường cao chia thành hai tam giác nhỏ. Cả ba đồng dạng với nhau.
+> show p
+V Góc này, góc ACD, cộng với góc A bằng chín mươi độ.
+> show s
+V Mà góc B cộng góc A cũng bằng chín mươi độ. Vậy góc ACD bằng góc B.
+R Two angles that complete the same angle are equal. || Hai góc cùng phụ với một góc thì bằng nhau.
+?sat 2 X
+Q In right triangle $ABC$, angle $C$ is the right angle, $AC = 15$, and $BC = 20$. Point $D$ lies on $AB$ so that $CD$ is perpendicular to $AB$. What is the value of $\sin(\angle ACD)$?
+- $\dfrac{4}{5}$ || Đây là $\sin A$, tức là $\cos(\angle ACD)$.
+- $\dfrac{3}{4}$ || Đây là $\tan(\angle ACD)$.
++ $\dfrac{3}{5}$
+- $\dfrac{5}{4}$ || Sin không bao giờ lớn hơn 1.
+X Góc $ACD$ và góc $B$ cùng phụ với góc $A$, nên $\angle ACD = \angle B$.
+X $AB = \sqrt{15^2 + 20^2} = 25$.
+X $\sin B = \dfrac{AC}{AB} = \dfrac{15}{25} = \dfrac{3}{5}$.
+K Đừng tính $CD$. Hãy tìm một góc bằng góc $ACD$ trong tam giác lớn.
+
+E Do not calculate C D. Move the angle instead. || Đừng tính CD. Hãy chuyển góc sang chỗ dễ hơn.
+M $\angle ACD = \angle B$
+M $AB = \sqrt{15^2 + 20^2} = 25$
+V Mười lăm, hai mươi, hai mươi lăm: chính là bộ ba, bốn, năm nhân với năm.
+M $\sin B = \dfrac{15}{25} = \dfrac{3}{5}$
+> ch D x
+V D loại ngay từ đầu, vì sine không thể lớn hơn một.
+> ch A B x
+> ch C g
+V Ba phần năm. Khỏi cần tính altitude.
+C Góc khó tính thì **tìm một góc bằng nó** ở triangle quen hơn.
+
+## Recap in English
+N **1.** Choose the angle, then name the sides.
+E One. Choose the angle, then name the sides. || Chọn góc, rồi mới gọi tên cạnh.
+N **2.** Sine equals cosine: add up to 90.
+E Two. When sine equals cosine, the angles add up to ninety. || Sin bằng cos thì hai góc cộng lại bằng 90.
+N **3.** Move the angle, not the numbers.
+E Three. Move the angle, not the numbers. || Chuyển góc, đừng tính số.
+V Và trước khi bấm máy, nhớ check máy đang ở degree hay radian.

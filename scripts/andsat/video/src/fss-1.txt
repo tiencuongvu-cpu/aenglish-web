@@ -1,0 +1,103 @@
+@id fss-1
+@sk FSS
+@sec R
+@lv 1600
+@t Form, Structure, Sense: ai làm, khi nào, ai đứng đầu câu
+@d Hòa hợp chủ ngữ, thì của động từ và lỗi dangling modifier ở mức khó.
+
+## Ba câu hỏi
+V Tiếng Việt không chia verb, nên mình rất dễ lướt qua chữ s và mấy cái tense. Mất điểm oan nhất là ở đây.
+N **1.** Who? Chủ ngữ là ai?
+N **2.** When? Xảy ra khi nào?
+N **3.** Who comes first? Ai đứng ngay sau dấu phẩy?
+E Who? When? And who comes right after the comma? || Ai làm? Khi nào? Và ai đứng ngay sau dấu phẩy?
+V Nhìn bốn đáp án trước, để biết đề đang hỏi câu nào trong ba câu này.
+
+## Who? Cross out the middle
+P {a:The collection} {b:of letters written by the two sisters during the wars} ______ {c:now on display.}
+V Câu một. Subject là ai? Đừng nhìn cái noun đứng sát chỗ trống.
+> hl b x
+E Cross out everything that begins with a preposition. || Gạch bỏ mọi cụm bắt đầu bằng giới từ.
+> hl a g
+V Còn lại the collection, singular. Vậy phải là is.
+R The noun next to the verb is usually not the subject. || Danh từ đứng sát động từ thường không phải chủ ngữ.
+L **each, every, neither, one of** → số ít
+L **the number of** → số ít, **a number of** → số nhiều
+L **along with, as well as** → không cộng thêm người
+V Có vài từ phải thuộc. Each, every, neither, one of đều đi với singular verb.
+V The number of là singular, còn a number of là plural. Along with và as well as thì không biến subject thành plural được đâu.
+?sat 1 H
+P {a:Neither} {b:of the bridges that engineers inspected after the floods} ______ {c:signs of damage, according to a report} that the city released in May.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
+- show || Số nhiều. Chủ ngữ là Neither, không phải bridges.
+- have shown || Cũng là số nhiều.
++ shows
+- showing || Dạng -ing làm câu mất động từ chính.
+X Chủ ngữ là Neither (số ít). Cụm of the bridges ... after the floods chỉ bổ nghĩa cho nó. Động từ số ít là shows.
+K Gạch từ of tới hết floods. Còn lại: Neither shows signs of damage.
+
+> hl b x
+V Gạch từ chữ of cho tới hết floods.
+> hl a g
+E Neither shows signs of damage. || Không cây cầu nào có dấu hiệu hư hỏng.
+V Neither luôn luôn là singular.
+> ch A B x
+V A và B đều là plural, tụi nó chờ bạn nhìn vào chữ bridges đó.
+> ch D x
+V D thì làm câu mất luôn main verb.
+> ch C g
+
+## When? Find the time marker
+V Câu hai. Khi nào? Trong text luôn có time marker, hoặc có một verb khác để so.
+P {a:By the time} the museum opened in 1901, {b:the curator} ______ {c:the paintings for nearly a decade.}
+> hl a y
+E By the time it opened. So the collecting came first. || Việc sưu tầm xảy ra trước khi mở cửa.
+V Việc xảy ra trước một mốc trong past thì dùng had cộng past participle.
+M $\text{had collected} \;\to\; \text{opened} \;\to\; \text{now}$
+> hl b c g
+? Câu nào đúng?
+- the curator has collected || Has collected nối tới hiện tại, nhưng mốc ở đây là năm 1901.
++ the curator had been collecting || Đúng: việc kéo dài trước mốc quá khứ.
+- the curator collects || Thì hiện tại không khớp với năm 1901.
+
+R Use "had" for the earlier of two past events. || Dùng had cho việc xảy ra trước trong hai việc quá khứ.
+
+## Who comes first? The dangling modifier
+V Câu ba khó nhất, và rất hay gặp ở module hai.
+P {a:Walking through the ruins at dawn,} {b:the silence} surprised the travelers.
+> hl a y
+E Who was walking? || Ai đi bộ?
+> hl b r
+V Câu này đang nói là the silence đi bộ. Vô lý quá.
+E The doer must come right after the comma. || Người làm việc đó phải đứng ngay sau dấu phẩy.
+R After an opening phrase, the next noun must be the one doing it. || Sau cụm mở đầu, danh từ kế tiếp phải là người hoặc vật làm việc đó.
+?sat 2 X
+P {a:Trained as a chemist but drawn to textiles since childhood,} ______
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
+- the dyes that Ruth Adler Okoye invented changed how silk was colored. || Cụm mở đầu sẽ mô tả the dyes: thuốc nhuộm được đào tạo làm nhà hóa học.
+- Ruth Adler Okoye's dyes changed how silk was colored. || Bẫy tinh vi: chủ ngữ là dyes, không phải Okoye. Okoye's chỉ là sở hữu cách.
+- silk was colored in new ways by the dyes of Ruth Adler Okoye. || Cụm mở đầu sẽ mô tả silk.
++ Ruth Adler Okoye invented dyes that changed how silk was colored.
+X Người được đào tạo làm nhà hóa học là Okoye, nên Okoye phải đứng làm chủ ngữ ngay sau dấu phẩy.
+K Hỏi: ai được đào tạo làm nhà hóa học? Rồi tìm người đó đứng ngay sau dấu phẩy.
+
+> hl a y
+E Who was trained as a chemist? A person. || Ai được đào tạo làm nhà hóa học? Một con người.
+> ch A C x
+V A bắt đầu bằng dyes, C bắt đầu bằng silk. Loại cả hai.
+V Còn B và D, đều bắt đầu bằng tên người. Nhìn thật kỹ nhé.
+> ch B y
+E In B, the subject is dyes. Okoye's is only a possessive. || Ở B, chủ ngữ là dyes. Okoye's chỉ là sở hữu cách.
+> ch B x
+> ch D g
+V Cái [['s|apostrophe S]] đã biến người thành vật rồi. Đây là trap hay nhất của dạng này.
+C Thấy **tên người có [['s|apostrophe S]]** ngay sau opening phrase, thì **subject là vật**, không phải người.
+
+## Recap in English
+N **1.** Who? Cross out the middle.
+E One. Who? Cross out the middle. || Ai? Gạch phần chen giữa.
+N **2.** When? Find the time marker.
+E Two. When? Find the time marker. || Khi nào? Tìm mốc thời gian.
+N **3.** Who comes right after the comma?
+E Three. Who comes right after the comma? || Ai đứng ngay sau dấu phẩy?
+V Thấy chỗ trống là verb, đừng đọc cho xuôi tai. Hỏi who trước, rồi hỏi when.

@@ -1,0 +1,89 @@
+@id rat-1
+@sk RAT
+@sec M
+@lv 1400
+@t Ratios and units: để đơn vị dẫn đường
+@d Đổi đơn vị diện tích, tốc độ ròng và cách không bao giờ nhân nhầm.
+
+## Let the units cancel
+M $60\ \dfrac{\text{miles}}{\text{hour}} \times \dfrac{5280\ \text{feet}}{1\ \text{mile}} \times \dfrac{1\ \text{hour}}{3600\ \text{seconds}}$
+V Phân vân không biết nên nhân hay chia? Cứ viết unit ra, tụi nó sẽ dẫn đường.
+E Write the units, and cancel them like numbers. || Viết đơn vị ra, rồi triệt tiêu như số.
+V Miles ở trên gặp miles ở dưới, cancel. Hours cũng vậy. Còn lại feet per second.
+M $= 88\ \dfrac{\text{feet}}{\text{second}}$
+R If the units come out right, the operation was right. || Đơn vị ra đúng thì phép tính đúng.
+? Muốn đổi 45 phút sang giờ, nhân với phân số nào?
+- $\dfrac{60\ \text{min}}{1\ \text{hour}}$ || Phút ở trên gặp phút ở trên, không triệt tiêu được.
++ $\dfrac{1\ \text{hour}}{60\ \text{min}}$ || Đúng: phút ở dưới triệt tiêu với phút ở trên.
+
+## Square units
+G x=0..3 y=0..3 plain k=90 alt=Một_yard_vuông_gồm_9_foot_vuông
+poly !s b bold | 0,0 3,0 3,3 0,3
+ln g b | 1,0 1,3
+ln h b | 2,0 2,3
+ln i b | 0,1 3,1
+ln j b | 0,2 3,2
+poly f y fill | 0,2 1,2 1,3 0,3
+tx t k mid | 0.5,2.5 | 1 ft² | 0,5
+
+V Đây là trap số một của dạng này: đổi square units.
+E One yard is three feet. So how many square feet are in one square yard? || Một yard bằng ba feet. Vậy một yard vuông bằng mấy foot vuông?
+> show g h i j
+> show f t
+V Nhìn hình là thấy ngay. Ba hàng, mỗi hàng ba ô. Chín, không phải ba.
+M $1\ \text{yd}^2 = 3^2\ \text{ft}^2 = 9\ \text{ft}^2$
+R Square units: square the factor. Cubic units: cube it. || Đơn vị diện tích thì bình phương hệ số. Thể tích thì lập phương.
+?sat 1 H
+Q Carpet costs ¤27 per square yard. How much does it cost to carpet a rectangular room that is 12 feet by 15 feet? (1 yard = 3 feet)
+- ¤180 || Đây là diện tích tính bằng foot vuông, chưa đổi và chưa nhân giá.
++ ¤540
+- ¤1,620 || Bạn chia diện tích cho 3 thay vì cho 9.
+- ¤4,860 || Bạn nhân thẳng 180 với 27 mà chưa đổi đơn vị.
+X Diện tích: $12 \times 15 = 180$ foot vuông.
+X $1$ yard vuông $= 9$ foot vuông, nên $180 \div 9 = 20$ yard vuông.
+X $20 \times 27 = 540$.
+K Cách khác: đổi từng cạnh trước, 4 yard và 5 yard. Khi đó không thể quên bình phương.
+
+M $12 \times 15 = 180\ \text{ft}^2$
+E Convert the sides first, and you can never forget to square. || Đổi từng cạnh trước thì không bao giờ quên bình phương.
+M $4\ \text{yd} \times 5\ \text{yd} = 20\ \text{yd}^2$
+V Mười hai feet là bốn yards, mười lăm feet là năm yards. Area là hai mươi square yards.
+> ch A C D x
+M $20 \times 27 = 540$
+> ch B g
+V Nhân với hai mươi bảy, được năm trăm bốn mươi đô.
+
+## Net rate
+V Câu cực khó trộn hai rate có unit khác nhau. Việc đầu tiên là đưa về cùng unit.
+E Same units first. Then add or subtract the rates. || Cùng đơn vị trước, rồi mới cộng trừ tốc độ.
+?sat 2 X
+Q A 450-liter tank contains 90 liters of water. A pump adds water at a rate of 12 liters per minute while a drain removes water at a rate of 540 liters per hour. How many hours will it take to fill the tank?
+- $0.5$ || Bạn quên vòi xả: $360 \div 12 = 30$ phút.
+- $2.5$ || Bạn quên 90 lít có sẵn: $450 \div 3 = 150$ phút.
++ $2$
+- $120$ || Đây là số phút, đề hỏi số giờ.
+X Vòi xả: $540 \div 60 = 9$ lít mỗi phút. Tốc độ ròng: $12 - 9 = 3$ lít mỗi phút.
+X Cần thêm $450 - 90 = 360$ lít: $360 \div 3 = 120$ phút.
+X $120 \div 60 = 2$ giờ.
+K Ba chỗ dễ quên: 90 lít có sẵn, vòi xả, và đổi phút sang giờ.
+
+M $540 \div 60 = 9\ \text{liters per minute}$
+V Drain xả chín lít mỗi phút. Pump bơm vào mười hai lít mỗi phút.
+M $12 - 9 = 3$
+E The net rate is three liters per minute. || Tốc độ ròng là 3 lít mỗi phút.
+M $450 - 90 = 360$
+V Cái tank có sẵn chín mươi lít rồi, chỉ cần thêm ba trăm sáu mươi thôi.
+M $360 \div 3 = 120\ \text{minutes}$
+> ch D y
+V Một trăm hai mươi phút. Đáp án D đang chờ bạn đó. Nhưng đề hỏi hours.
+> ch A B D x
+> ch C g
+C Trước khi chọn, đọc lại **unit mà question hỏi**.
+
+## Recap in English
+N **1.** Write the units and cancel.
+E One. Write the units, and cancel. || Viết đơn vị và triệt tiêu.
+N **2.** Area: square the factor.
+E Two. For area, square the factor. || Diện tích thì bình phương hệ số.
+N **3.** Check the unit they ask for.
+E Three. Check the unit they ask for. || Kiểm tra đơn vị đề hỏi.

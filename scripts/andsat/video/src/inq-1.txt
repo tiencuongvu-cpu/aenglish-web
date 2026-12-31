@@ -1,0 +1,94 @@
+@id inq-1
+@sk INQ
+@sec M
+@lv 1400
+@t Inequalities: dịch chữ, tô vùng, làm tròn đúng chiều
+@d Bài toán nhiều nhất, ít nhất và hệ bất phương trình vô nghiệm.
+
+## Translate the words
+T
+Words | Sign
+at least, no less than | ≥
+at most, no more than | ≤
+more than, exceeds | >
+fewer than, below | <
+V Câu inequality sai nhiều nhất ở bước dịch chữ, chứ không phải ở bước tính.
+E At least ten means ten or more. || At least ten: từ mười trở lên.
+E No less than ten also means ten or more. || No less than ten cũng là từ mười trở lên.
+V Nghe chữ less nên nhiều bạn viết dấu nhỏ hơn. Đó là trap về language, không phải trap về math.
+? "The elevator holds no more than 12 people." Gọi $p$ là số người. Bất phương trình nào đúng?
+- $p < 12$ || 12 người vẫn được phép.
++ $p \le 12$ || Đúng: no more than là nhỏ hơn hoặc bằng.
+- $p \ge 12$ || Ngược chiều.
+
+R When you multiply or divide by a negative number, flip the sign. || Nhân hoặc chia cho số âm thì đổi chiều.
+
+## At most, at least, how many?
+V Dạng word problem khó nhất là có hai condition buộc vào nhau.
+E To get the most of one thing, use the least of the other. || Muốn thứ này nhiều nhất thì dùng thứ kia ít nhất.
+?sat 1 X
+Q A truck can carry at most 500 kilograms. Small boxes weigh 4 kilograms each, and large boxes weigh 10 kilograms each. The truck must carry at least twice as many small boxes as large boxes. What is the greatest number of large boxes the truck can carry?
+- $28$ || Bạn làm tròn 27.7 lên. 28 hộp lớn sẽ vượt 500 kg.
+- $41$ || Bạn viết ngược điều kiện: số hộp lớn gấp đôi số hộp nhỏ.
++ $27$
+- $50$ || Bạn quên các hộp nhỏ.
+X Gọi $s$ và $l$ là số hộp nhỏ và lớn: $4s + 10l \le 500$ và $s \ge 2l$.
+X Muốn $l$ lớn nhất thì lấy $s$ nhỏ nhất: $s = 2l$, nên $8l + 10l \le 500$.
+X $l \le 27.7\ldots$, vậy nhiều nhất là $27$.
+K Thử với số nhỏ: có 3 hộp lớn thì cần ít nhất mấy hộp nhỏ? 6. Vậy $s \ge 2l$.
+
+V Có hai condition. Một là total weight.
+M $4s + 10l \le 500$
+V Hai là số small boxes ít nhất phải gấp đôi số large boxes.
+M $s \ge 2l$
+V Không chắc chiều nào thì thử số. Ba large boxes thì cần ít nhất sáu small boxes. Vậy s lớn hơn hoặc bằng hai l.
+E Most large boxes, so fewest small boxes. || Hộp lớn nhiều nhất, vậy hộp nhỏ ít nhất.
+M $4(2l) + 10l \le 500$
+M $18l \le 500 \Rightarrow l \le 27.7\ldots$
+> ch A y
+V Làm tròn theo toán thì ra hai mươi tám. Nhưng cái box thứ hai mươi tám sẽ làm xe quá tải.
+> ch A B D x
+> ch C g
+R Round by the story, not by the rule. || Làm tròn theo tình huống, không theo quy tắc toán.
+
+## Regions
+G x=-4..5 y=-7..9 ly=2 h=420 alt=Hai_miền_không_chồng_nhau
+poly u b fill | -4,-4 0,8 0.333,9 -4,9
+fn a b dash | 3*x+8
+fn b r dash | 3*x-2
+poly d r fill | -1.667,-7 3.667,9 5,9 5,-7
+
+V Giờ tới system hai inequalities. Solution là vùng mà hai region overlap.
+> show a u
+E Above this line. || Phía trên đường này.
+> show b d
+E Below that line. || Phía dưới đường kia.
+V Hai line parallel, một region ở trên line cao, một region ở dưới line thấp. Tụi nó không bao giờ gặp nhau.
+V Nếu hai line không parallel thì sao? Chúng sẽ cắt nhau, và luôn có một góc nào đó mà hai region overlap.
+R Two half-planes miss each other only when their lines are parallel. || Hai nửa mặt phẳng chỉ tránh được nhau khi hai đường biên song song.
+?sat 2 X
+Q $y > 3x + 4$ \n $y < kx + 1$ \n In the given system of inequalities, $k$ is a constant. If the system has no solution, what is the value of $k$?
+- $-3$ || Hai đường biên sẽ cắt nhau nên hệ có nghiệm.
++ $3$
+- $-\dfrac{1}{3}$ || Đây là điều kiện vuông góc. Hai đường vuông góc thì cắt nhau.
+- $4$ || Bạn lấy số hạng tự do. Hai đường biên có độ dốc 3 và 4 vẫn cắt nhau.
+X Nếu hai đường biên cắt nhau thì hai miền luôn chồng lên nhau ở một góc. Vậy muốn vô nghiệm, hai đường biên phải song song: $k = 3$.
+X Kiểm tra: phía trên $y = 3x + 4$ và phía dưới $y = 3x + 1$ không có điểm chung.
+K Vẽ nhanh hai đường. Khi nào hai miền không thể gặp nhau?
+D Gõ hai bất phương trình với thanh trượt $k$, kéo tới khi không còn vùng chồng nhau.
+
+E No solution, so the lines must be parallel. || Vô nghiệm, vậy hai đường biên phải song song.
+M $k = 3$
+> ch A C D x
+> ch B g
+V Rồi check vị trí: region trên nằm trên line cộng bốn, region dưới nằm dưới line cộng một. Không chạm nhau.
+C System of linear inequalities mà **no solution** thì nghĩ ngay tới **parallel lines**.
+
+## Recap in English
+N **1.** Translate: at least is ≥, at most is ≤.
+E One. At least means greater than or equal to. At most means less than or equal to. || At least là ≥, at most là ≤.
+N **2.** Round by the story.
+E Two. Round by the story. || Làm tròn theo tình huống.
+N **3.** A system asks where the regions overlap.
+E Three. A system asks where the regions overlap. || Hệ hỏi vùng chồng nhau.
+V Đọc chữ thật chậm, còn tính thì bạn nhanh sẵn rồi.

@@ -1,0 +1,104 @@
+@id dat2-1
+@sk DAT2
+@sec M
+@lv 1400
+@t Two-variable data: thực tế, dự đoán và mô hình
+@d Đọc đường hồi quy, tính phần dư và nhận ra tăng trưởng mũ trong bảng.
+
+## Actual and predicted
+G x=0..14 y=0..60 h=360 sx=2 sy=10 lx=2 ly=10 alt=Biểu_đồ_phân_tán_và_đường_hồi_quy
+fn !l b | 2.4*x+15
+pt !a k | 1,20
+pt !b k | 3,19
+pt !c k | 4,28
+pt !d k | 6,27
+pt !e k | 7,34
+pt !f k | 9,40
+pt !g k | 12,42
+pt p r | 10,35 | actual | 8,16
+pt q g | 10,39 | predicted | -78,-8
+ln r r dash | 10,35 10,39
+
+V Trên scatterplot có hai thứ khác nhau, và đề sẽ cố làm bạn lẫn.
+> show q
+E The line gives the predicted value. || Đường thẳng cho giá trị dự đoán.
+> show p
+E The dot gives the actual value. || Dấu chấm cho giá trị thực tế.
+> show r
+V Khoảng cách theo chiều dọc giữa dot và line là phần sai lệch.
+? Một chấm nằm **dưới** đường thẳng. Điều đó nghĩa là gì?
+- Thực tế lớn hơn dự đoán || Nằm dưới nghĩa là tung độ nhỏ hơn.
++ Thực tế nhỏ hơn dự đoán || Đúng: chấm thấp hơn đường.
+
+R Dot above the line: actual is greater. Dot below: actual is less. || Chấm trên đường: thực tế lớn hơn. Chấm dưới: nhỏ hơn.
+?sat 1 H
+Q A line of best fit for a data set has equation $y = 2.4x + 15$, where $x$ is the number of weeks a plant has been growing and $y$ is its predicted height, in centimeters. A plant that has been growing for 10 weeks has an actual height that is 4 centimeters less than its predicted height. What is the plant's actual height, in centimeters?
+- $39$ || Đây là chiều cao dự đoán.
+- $43$ || Bạn cộng 4 thay vì trừ.
++ $35$
+- $24$ || Bạn quên cộng 15.
+X Dự đoán: $2.4(10) + 15 = 39$.
+X Thực tế thấp hơn 4: $39 - 4 = 35$.
+K Less than its predicted height: chấm nằm dưới đường.
+
+M $2.4(10) + 15 = 39$
+V Thay mười vào line, được predicted value là ba mươi chín.
+> ch A y
+E That is the prediction, not the plant. || Đó là dự đoán, chưa phải cây thật.
+M $39 - 4 = 35$
+> ch A B D x
+> ch C g
+V Cây thật thấp hơn bốn, vậy là ba mươi lăm.
+
+## What the slope means
+V Line này có slope hai phẩy bốn. Câu hỏi interpretation sẽ có một đáp án nói quá chắc chắn.
+E On average, the height increases by about two point four centimeters per week. || Trung bình, chiều cao tăng khoảng 2.4 cm mỗi tuần.
+V Để ý chữ on average và about. Đáp án nào nói every plant grows exactly là sai.
+R A model describes a trend, not every plant. || Mô hình mô tả xu hướng, không mô tả từng cây.
+
+## Linear or exponential?
+T
+x | y
+0 | 160
+1 | 200
+2 | 250
+3 | 312.5
+V Cho một table, hỏi model nào hợp. Mình làm hai cái test.
+E First, subtract. Is the difference constant? || Trước hết, trừ. Hiệu có đều không?
+M $200 - 160 = 40,\quad 250 - 200 = 50$
+V Bốn mươi rồi năm mươi, không đều. Vậy không phải linear.
+E Then divide. Is the ratio constant? || Rồi chia. Tỉ số có đều không?
+M $\dfrac{200}{160} = 1.25,\quad \dfrac{250}{200} = 1.25$
+V Một phẩy hai lăm, đều tăm tắp. Đây là exponential, mỗi bước tăng hai mươi lăm phần trăm.
+R Constant difference: linear. Constant ratio: exponential. || Hiệu không đổi: tuyến tính. Tỉ số không đổi: hàm mũ.
+?sat 2 X
+T Values of x and y
+R x | 0 | 1 | 2 | 3
+R y | 160 | 200 | 250 | 312.5
+Q The table shows values from an exponential relationship between $x$ and $y$. By what percent does $y$ increase each time $x$ increases by 2?
+- $25\%$ || Đây là mức tăng khi $x$ tăng 1.
+- $50\%$ || Bạn nhân đôi 25%. Hai lần tăng có gốc khác nhau.
++ $56.25\%$
+- $156.25\%$ || Đây là $y$ mới so với $y$ cũ, chưa trừ 100%.
+X Mỗi bước nhân với $1.25$. Hai bước nhân với $1.25^2 = 1.5625$.
+X $1.5625 = 1 + 0.5625$, nên tăng $56.25\%$.
+X Kiểm tra: $160 \to 250$, và $90 \div 160 = 0.5625$.
+K Hai lần tăng 25% không phải là 50%.
+
+E Two steps, so multiply twice. || Hai bước thì nhân hai lần.
+M $1.25 \times 1.25 = 1.5625$
+> ch B x
+V Hai lần hai mươi lăm không phải là năm mươi, vì lần sau tính trên một base lớn hơn.
+> ch A D x
+> ch C g
+V Trừ đi một, còn tăng năm mươi sáu phẩy hai lăm phần trăm.
+M $\dfrac{250 - 160}{160} = 0.5625$
+E Check with the table. It works. || Kiểm tra bằng bảng: khớp.
+
+## Recap in English
+N **1.** The line predicts. The dot is real.
+E One. The line predicts. The dot is real. || Đường là dự đoán, chấm là thật.
+N **2.** Subtract, then divide.
+E Two. To choose a model, subtract, then divide. || Chọn mô hình: trừ trước, chia sau.
+N **3.** On average, about.
+E Three. Look for the words on average and about. || Tìm chữ on average và about.

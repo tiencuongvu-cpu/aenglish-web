@@ -1,0 +1,111 @@
+@id ang-1
+@sk ANG
+@sec M
+@lv 1600
+@t Angles and triangles: đánh dấu trước, tính sau
+@d Đồng dạng, đường song song và tam giác cân lồng nhau.
+
+## Mark everything
+G x=-1..11 y=-1..9 plain alt=Tam_giác_ABC_với_DE_song_song_BC
+poly !t k | 0,0 10,0 4,8
+ln !d b bold | 1.6,3.2 7.6,3.2
+tx !A k mid | 4,8 | A | 0,-8
+tx !B k | 0,0 | B | -18,6
+tx !C k | 10,0 | C | 8,6
+tx !D k | 1.6,3.2 | D | -20,4
+tx !E k | 7.6,3.2 | E | 10,4
+tx a1 r | 0,0 | ○ | 14,-6
+tx a2 r | 1.6,3.2 | ○ | 14,-6
+tx b1 g | 10,0 | × | -30,-6
+tx b2 g | 7.6,3.2 | × | -28,-6
+
+E Before you calculate, mark every equal angle. || Trước khi tính, hãy đánh dấu mọi góc bằng nhau.
+V DE parallel với BC. Có parallel là có equal angles.
+> show a1 a2
+V Góc ở D bằng góc ở B.
+> show b1 b2
+V Góc ở E bằng góc ở C.
+E Two pairs of equal angles, so the triangles are similar. || Hai cặp góc bằng nhau, nên hai tam giác đồng dạng.
+M $\triangle ADE \sim \triangle ABC$
+R Parallel lines inside a triangle make similar triangles. || Đường song song với một cạnh tạo ra tam giác đồng dạng.
+? Cạnh $AD$ của tam giác nhỏ ứng với cạnh nào của tam giác lớn?
+- $DB$ || $DB$ là phần còn lại, không phải cạnh của tam giác nào trong hai tam giác đồng dạng.
++ $AB$ || Đúng: cùng xuất phát từ $A$, chữ thứ hai D ứng với B.
+- $AC$ || $AC$ ứng với $AE$.
+
+V Chỗ này mất điểm nhiều nè: lấy phần còn lại, thay vì lấy cả cạnh.
+?sat 1 H
+Q In triangle $ABC$, point $D$ lies on side $AB$ and point $E$ lies on side $AC$ so that $DE$ is parallel to $BC$. If $AD = 6$, $DB = 4$, and $DE = 9$, what is the length of $BC$?
+- $6$ || Bạn dùng tỉ số $\frac{4}{6}$ và lấy phần còn lại $DB$.
+- $13$ || Bạn cộng $9 + 4$. Đồng dạng là nhân, không phải cộng.
+- $13.5$ || Bạn dùng tỉ số $\frac{AD}{DB} = \frac{6}{4}$ thay vì $\frac{AB}{AD}$.
++ $15$
+X $AB = AD + DB = 10$.
+X $\dfrac{BC}{DE} = \dfrac{AB}{AD} = \dfrac{10}{6}$.
+X $BC = 9 \times \dfrac{10}{6} = 15$.
+K Tam giác lớn có cạnh $AB = 10$, không phải $DB = 4$.
+
+M $AB = 6 + 4 = 10$
+E Use the whole side, not the leftover piece. || Dùng cả cạnh, đừng dùng phần còn lại.
+M $\dfrac{BC}{9} = \dfrac{10}{6}$
+> ch A C x
+V A và C đều dùng số bốn, tức là phần còn lại.
+> ch B x
+M $BC = 15$
+> ch D g
+V Chín nhân mười phần sáu bằng mười lăm.
+
+## Nested isosceles triangles
+G x=-5..5 y=-1..10.5 plain k=40 alt=Tam_giác_cân_lồng_nhau
+poly !t k | -3.09,0 3.09,0 0,9.511
+ln !d b bold | -3.09,0 1.91,3.633
+tx !A k mid | 0,9.511 | A | 0,-8
+tx !B k | -3.09,0 | B | -18,8
+tx !C k | 3.09,0 | C | 8,8
+tx !D k | 1.91,3.633 | D | 9,2
+tx x1 r mid | 0,9.511 | x | 0,48
+tx x2 r | -3.09,0 | x | 36,-46
+tx y1 g | 1.91,3.633 | 2x | -26,24
+tx y2 g | 3.09,0 | 2x | -34,-8
+
+V Câu cực khó thường có nhiều isosceles triangle lồng vào nhau. Gọi góc nhỏ nhất là x nhé.
+E Call the smallest angle x, and let it spread. || Gọi góc nhỏ nhất là x, rồi để nó lan ra.
+N $AB = AC$ and $AD = BD = BC$
+> show x1
+V Góc A là x.
+> show x2
+V AD bằng BD, nên góc ABD cũng bằng x.
+> show y1
+E The exterior angle is the sum of the two far angles. So it is two x. || Góc ngoài bằng tổng hai góc trong không kề, vậy là 2x.
+> show y2
+V BD bằng BC, nên góc C cũng bằng hai x.
+R An exterior angle equals the sum of the two remote interior angles. || Góc ngoài bằng tổng hai góc trong không kề với nó.
+V Bạn có đủ hết rồi đó. Thử tự làm nốt nhé.
+?sat 2 X
+Q In triangle $ABC$, $AB = AC$. Point $D$ lies on side $AC$ so that $AD = BD = BC$. What is the measure, in degrees, of angle $A$?
++ $36$
+- $45$ || Khi đó góc $C = 90^\circ$ và góc $ABC = 90^\circ$: tổng vượt quá $180^\circ$.
+- $60$ || Đây là tam giác đều, khi đó $D$ trùng với $C$.
+- $72$ || Đây là góc $C$, tức là $2x$.
+X Gọi góc $A = x$. Vì $AD = BD$, góc $ABD = x$.
+X Góc $BDC = x + x = 2x$ (góc ngoài). Vì $BD = BC$, góc $C = 2x$.
+X $AB = AC$ nên góc $ABC = 2x$. Tổng: $x + 2x + 2x = 180$, $x = 36$.
+K Mỗi cặp cạnh bằng nhau cho một cặp góc bằng nhau. Có ba cặp, dùng cả ba.
+
+V Còn một fact chưa dùng: AB bằng AC. Nên góc ABC bằng góc C, bằng hai x.
+M $x + 2x + 2x = 180$
+E Five x equals one hundred eighty. || Năm x bằng 180.
+M $x = 36$
+> ch B C D x
+> ch A g
+V Đáp án D, bảy mươi hai, là góc C. Đúng số, mà sai góc.
+C Hình có nhiều cạnh bằng nhau: **mỗi cặp equal sides cho một cặp equal angles**. Đếm xem đã dùng hết chưa.
+
+## Recap in English
+N **1.** Mark equal angles first.
+E One. Mark the equal angles first. || Đánh dấu góc bằng nhau trước.
+N **2.** Match whole sides, not pieces.
+E Two. Match whole sides, not leftover pieces. || Ghép cả cạnh, không ghép phần còn lại.
+N **3.** Call the smallest angle x.
+E Three. Call the smallest angle x. || Gọi góc nhỏ nhất là x.
+V Và đừng tin vào hình vẽ khi đề ghi not drawn to scale.

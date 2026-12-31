@@ -1,12 +1,12 @@
 /* node build.js [ids] : records lessons that changed and writes data/video/<id>.json, audio/video/<id>.mp3, js/videos-data.js.
    env: PY (python with sherpa-onnx, soundfile), TTS, ASR (see README.md), JOBS */
 'use strict';
-const fs = require('fs'), path = require('path'), cp = require('child_process'), crypto = require('crypto'); const { parse } = require('./parse.js');
+const fs = require('fs'), path = require('path'), cp = require('child_process'), crypto = require('crypto'); const { parse } = require('./parse.js'), { runs } = require('./seg.js');
 const SRC = path.join(__dirname, 'src'), PUB = path.join(__dirname, '../../../public/andsat'), DATA = PUB + '/data/video', AUD = PUB + '/audio/video', TMP = process.env.TMPV || '/tmp/andsat-video'; [TMP, DATA, AUD].forEach(d => fs.mkdirSync(d, { recursive: true }));
-const only = process.argv.slice(2).filter(a => a[0] !== '-'), VER = '2';
+const only = process.argv.slice(2).filter(a => a[0] !== '-'), VER = '4';
 const all = fs.readFileSync(path.join(SRC, 'order.txt'), 'utf8').split(/\s+/).filter(Boolean).filter(f => fs.existsSync(`${SRC}/${f}.txt`)).map(f => { const p = parse(`${SRC}/${f}.txt`); if (p.M.id !== f) throw new Error(f + ': @id differs from the file name'); return p; });
 /* spoken lines; the pause after a line depends on what follows */
-const linesOf = p => { const o = []; p.ev.forEach((e, i) => { if (e.k !== 'v' && e.k !== 'e') return; let gap = .32, j = i + 1; while (p.ev[j] && !['v', 'e'].includes(p.ev[j].k)) { const k = p.ev[j].k; gap = Math.max(gap, k === 'scene' || k === 'sat' ? 1 : k === 'ask' ? .9 : ['mat', 'rule', 'fig'].includes(k) ? .65 : .4); j++; } o.push({ k: e.k, s: e.s, gap }); }); return o; };
+const linesOf = p => { const o = []; p.ev.forEach((e, i) => { if (e.k !== 'v' && e.k !== 'e') return; let gap = .24, j = i + 1; while (p.ev[j] && !['v', 'e'].includes(p.ev[j].k)) { const k = p.ev[j].k; gap = Math.max(gap, k === 'scene' || k === 'sat' ? .8 : k === 'ask' ? .6 : ['mat', 'rule', 'fig'].includes(k) ? .45 : .32); j++; } o.push({ k: e.k, s: e.s.replace(/`/g, ''), r: e.k === 'e' ? [{ l: 'en', s: runs(e.s.split(' ').map(w => '`' + w + '`').join(' '))[0].s }] : runs(e.s), gap }); }); return o; };
 const hash = L => crypto.createHash('sha1').update(VER + JSON.stringify(L)).digest('hex').slice(0, 10);
 const old = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return null; } };
 (async () => {

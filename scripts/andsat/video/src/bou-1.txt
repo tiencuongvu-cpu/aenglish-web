@@ -7,14 +7,14 @@
 
 ## Vì sao đọc xuôi tai lại sai?
 Q The telescope detected no signal for six ______ engineers had pointed it at the wrong star.
-V Bốn đáp án của câu này giống hệt nhau, chỉ khác dấu câu.
+V Bốn đáp án của câu này giống hệt nhau, chỉ khác mỗi punctuation.
 L[a] weeks,
 L[b] weeks
 L[c] weeks:
 L[d] weeks, and that
-V Nhiều bạn đọc thầm, thấy chỗ nào cần nghỉ hơi thì đặt dấu phẩy. Cách đó đúng với tiếng Việt, nhưng sai với tiếng Anh.
+V Nhiều bạn đọc thầm, thấy chỗ nào cần nghỉ hơi thì bỏ comma vào. Cách đó hợp với tiếng Việt, nhưng tiếng Anh thì sai.
 E Punctuation follows grammar, not breathing. || Dấu câu đi theo ngữ pháp, không theo chỗ nghỉ hơi.
-V Hôm nay mình thay cái tai bằng ba phép thử. Mỗi phép thử mất khoảng năm giây, và dùng được cho cả câu khó nhất.
+V Hôm nay mình thay cái tai bằng ba cái test. Mỗi test mất tầm năm giây, và câu khó nhất cũng xài được.
 
 ## Test 1: Is it a complete sentence?
 E Test one. Cover the punctuation, then ask: can each side stand alone? || Che dấu câu đi, rồi hỏi: từng phía có đứng một mình được không?
@@ -23,23 +23,23 @@ P {a:The telescope detected no signal for six weeks} ______ {b:engineers had poi
 E The telescope detected no signal for six weeks. That is a complete sentence. || Vế trái là một câu hoàn chỉnh.
 > hl b g
 E Engineers had pointed it at the wrong star. That is complete too. || Vế phải cũng là câu hoàn chỉnh.
-V Vế đứng một mình được gọi là independent clause, tức là mệnh đề độc lập.
+V Vế nào đứng một mình được thì gọi là independent clause, mệnh đề độc lập.
 ? Hai vế đều là independent clause. Dấu nào KHÔNG thể đứng một mình ở giữa?
 - Dấu hai chấm || Dấu hai chấm được phép, miễn là vế trái là câu hoàn chỉnh.
 + Dấu phẩy || Dấu phẩy một mình quá yếu để nối hai câu. Lỗi này tên là comma splice.
 - Dấu chấm phẩy || Dấu chấm phẩy sinh ra để nối hai câu độc lập.
 
-V Dấu phẩy một mình quá yếu. Lỗi này tên là comma splice.
+V Một mình comma thì quá yếu. Lỗi này tên là comma splice.
 R A comma alone cannot join two independent clauses. || Một dấu phẩy đứng một mình không nối được hai câu độc lập.
-V Tiếng Việt thì nối thoải mái: trời mưa, tôi ở nhà, tôi đọc sách. Vì vậy đây là lỗi số một của học sinh mình.
+V Tiếng Việt mình nối thoải mái: trời mưa, tôi ở nhà, tôi đọc sách. Cho nên đây là lỗi số một của học sinh Việt.
 N Hai câu độc lập được nối bằng:
 L **.** hoặc **;**
 L **:** hoặc **—** khi vế sau giải thích vế trước
 L **, + and / but / so / or / yet / for / nor**
-V Có ba cách nối đúng. Một là dấu chấm hoặc chấm phẩy. Hai là dấu hai chấm hoặc gạch ngang, khi vế sau giải thích vế trước. Ba là dấu phẩy đi kèm and, but, so, or, yet, for, nor.
-V Quay lại kính thiên văn. Vế sau trả lời câu hỏi vì sao không có tín hiệu. Nó giải thích, nên dấu hai chấm là đáp án đúng.
+V Có ba cách nối đúng. Một là period hoặc semicolon. Hai là colon hoặc dash, khi vế sau explain vế trước. Ba là comma đi kèm and, but, so, or, yet, for, nor.
+V Quay lại cái telescope. Vế sau trả lời câu hỏi vì sao không có signal. Nó explain vế trước, nên colon là đáp án đúng.
 
-V Đến lượt bạn. Hãy che dấu câu, rồi thử hai phía trước khi chọn.
+V Tới lượt bạn. Che cái punctuation đi, rồi check từng side trước khi chọn.
 ?sat 1 H
 P {a:Early maps of the region show a lake where none exists} ______ {b:the surveyors}, {c:modern geographers now believe}, {d:had mistaken a salt flat for open water.}
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -50,26 +50,26 @@ Q Which choice completes the text so that it conforms to the conventions of Stan
 X Vế trước là câu hoàn chỉnh. Vế sau có chủ ngữ the surveyors và động từ had mistaken, cũng là câu hoàn chỉnh. Hai câu độc lập cần dấu chấm phẩy.
 K Gạch tạm phần chen modern geographers now believe rồi mới thử vế sau.
 
-V Chỗ khó là vế sau bị chen ngang, nên nhìn không giống một câu.
+V Chỗ khó là vế sau bị chen ngang, nên nhìn không giống một sentence.
 > hl c x
-V Hãy gạch tạm cụm nằm giữa hai dấu phẩy: modern geographers now believe.
+V Gạch tạm cái cụm nằm giữa hai comma đi: modern geographers now believe.
 > hl b d g
 E The surveyors had mistaken a salt flat for open water. || Các nhà khảo sát đã nhầm bãi muối thành mặt nước.
 E Subject, verb, complete thought. Two independent clauses, so we need the semicolon. || Có chủ ngữ, động từ, đủ nghĩa. Hai câu độc lập nên cần chấm phẩy.
 > ch A C D x
 > ch B g
-V Đáp án D rất hay lừa người. However nghe như một từ nối, nhưng nó là trạng từ, không có sức nối hai câu.
-C Khi thấy một cụm nằm giữa hai dấu phẩy, thì **gạch tạm nó đi** rồi mới thử câu.
+V Đáp án D lừa được nhiều người lắm. However nghe như từ nối, nhưng nó là adverb, không đủ sức nối hai sentence.
+C Thấy một cụm nằm giữa hai comma, thì **gạch tạm nó đi** rồi mới test.
 
 ## Test 2: Does the interruption close?
-V Phép thử hai dành cho phần chen giữa. Tiếng Anh gọi là supplement, tức là thông tin thêm.
+V Test hai dành cho phần chen giữa. Phần này gọi là supplement, tức là thông tin thêm.
 P Marie Tharp{a:,} {b:a geologist working in New York}{c:,} mapped the ocean floor.
 > hl b y
 E Take the yellow part out, and the sentence still works. So it is extra information. || Bỏ phần tô vàng đi, câu vẫn đứng vững. Vậy nó là thông tin thêm.
 > hl a c r
-V Hãy nghĩ tới dấu ngoặc đơn. Đã mở thì phải đóng, và đóng bằng đúng loại dấu đã mở.
+V Cứ nghĩ tới dấu ngoặc đơn. Đã open thì phải close, và close bằng đúng loại dấu đã open.
 R Open and close an interruption with the same mark. || Mở phần chen bằng dấu nào thì đóng bằng đúng dấu đó: phẩy với phẩy, gạch ngang với gạch ngang.
-V Câu khó sẽ giấu dấu mở ở rất xa, rồi rải thêm vài dấu phẩy ở giữa để làm bạn rối.
+V Câu hard sẽ giấu cái opening mark ở rất xa, rồi rải thêm vài comma ở giữa cho bạn rối.
 ?sat 2 X
 P The ceramicist Lucie Adeyemi{a:—}{b:whose studio, a converted boathouse, sits on the edge of a tidal} ______ {c:her glazes from seaweed ash.}
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -81,25 +81,25 @@ X Phần chen bắt đầu bằng gạch ngang sau Adeyemi, nên phải kết th
 K Đi lùi từ chỗ trống về đầu câu để tìm dấu mở. Bỏ qua cặp dấu phẩy nhỏ bên trong.
 
 > hl a r
-V Từ chỗ trống, đi lùi về đầu câu để tìm dấu mở. Đây rồi, một dấu gạch ngang ngay sau tên người.
+V Từ chỗ trống, đi lùi về đầu câu để tìm opening mark. Đây rồi, một cái dash ngay sau tên người.
 > hl b y
-V Cặp dấu phẩy quanh a converted boathouse là một phần chen nhỏ nằm bên trong. Nó đã tự mở và tự đóng, nên mình bỏ qua.
+V Cặp comma quanh a converted boathouse là một supplement nhỏ nằm bên trong. Nó tự open tự close rồi, nên mình bỏ qua.
 > ch A B D x
 > ch C g
 E Lucie Adeyemi makes her glazes from seaweed ash. || Bỏ phần chen, câu chính hiện ra rất rõ.
 E It opens with a dash, so it closes with a dash. The answer is C. || Mở bằng gạch ngang thì đóng bằng gạch ngang.
-C Khi chỗ trống nằm trước động từ chính, thì **đi lùi tìm dấu mở**.
+C Chỗ trống nằm ngay trước main verb, thì **đi lùi tìm opening mark**.
 
 ## Test 3: Who owns "however"?
-V Phép thử ba là chỗ nhiều bạn trên bảy trăm điểm vẫn mất câu. However thuộc về câu trước hay câu sau?
+V Test ba là chỗ nhiều bạn trên bảy trăm điểm vẫn mất câu. However thuộc về câu trước hay câu sau?
 N[a] S + V**; however,** S + V
 N[b] S + V**, however;** S + V
-V Cả hai cách viết đều đúng ngữ pháp. Vậy ngữ pháp không giúp được nữa, mà phải xét nghĩa.
+V Cả hai cách viết đều đúng grammar. Vậy grammar hết giúp được rồi, phải xét meaning.
 > hl a y
 E In the first pattern, the second sentence brings the contrast. || Kiểu thứ nhất: câu sau trái ngược với câu trước.
 > hl a off
 > hl b y
-V Kiểu thứ hai: câu trước trái ngược với một ý nằm trước nó nữa. Câu sau chỉ giải thích thêm.
+V Pattern thứ hai: câu trước contrast với một ý nằm trước nó nữa. Câu sau chỉ explain thêm.
 R Put "however" in the sentence that brings the contrast. || However nằm trong câu mang ý trái ngược.
 ?sat 3 X
 P {a:Critics expected the reissued novel to sell poorly, given its length and its unfashionable} ______ {b:it went through nine printings in a single year.}
@@ -112,22 +112,22 @@ X Hai vế đều là câu hoàn chỉnh nên cần chấm phẩy. Ý trái ngư
 K Còn hai đáp án đúng ngữ pháp thì hỏi: câu nào mang ý trái ngược?
 
 > ch B D x
-V Hai vế đều là câu hoàn chỉnh, nên phải có dấu chấm phẩy. Đáp án B và D bị loại ngay.
+V Hai side đều là complete sentence, nên phải có semicolon. B và D bị loại ngay.
 E Now it is between A and C. Which sentence brings the contrast? || Còn A và C. Ý trái ngược nằm ở câu nào?
 > hl a b
 E Critics expected poor sales. || Giới phê bình nghĩ sách sẽ bán chậm.
 > hl b g
 E It went through nine printings. || Sách được in lại chín lần. Đây mới là điều bất ngờ.
-V Điều bất ngờ nằm ở câu sau. Vậy however phải đứng ở câu sau, tức là sau dấu chấm phẩy.
+V Điều bất ngờ nằm ở câu sau. Vậy however phải đứng ở câu sau, tức là sau cái semicolon.
 > ch A x
 > ch C g
 
 ## Recap in English
-V Giờ mình tóm lại bằng tiếng Anh. Bạn thử nói theo nhé.
+V Giờ mình recap bằng tiếng Anh. Bạn thử nói theo nhé.
 N **1.** Cover the punctuation. Is each side a complete sentence?
 E One. Cover the punctuation, and ask if each side is a complete sentence. || Che dấu câu, xét từng phía.
 N **2.** Find the opening mark. Close it with the same mark.
 E Two. Find the opening mark, and close it with the same mark. || Tìm dấu mở, đóng bằng đúng dấu đó.
 N **3.** Put "however" with the sentence that brings the contrast.
 E Three. Put however with the sentence that brings the contrast. || Đặt however vào câu mang ý trái ngược.
-V Lần tới gặp bốn đáp án chỉ khác dấu câu, bạn đừng đọc cho xuôi tai nữa. Hãy chạy ba phép thử này.
+V Lần tới gặp bốn đáp án chỉ khác punctuation, đừng đọc cho xuôi tai nữa. Chạy ba cái test này đi.

@@ -1,0 +1,83 @@
+@id clm-1
+@sk CLM
+@sec M
+@lv 1400
+@t Statistical claims: hai chữ random khác nhau
+@d Khi nào được nói nhân quả, khi nào được suy rộng, và ra tới nhóm nào.
+
+## Two different randoms
+V Dạng này không cần tính gì hết. Chỉ cần phân biệt hai chữ random.
+N[a] Random **selection**: ai được vào nghiên cứu?
+N[b] Random **assignment**: ai vào nhóm nào?
+> hl a y
+E Random selection is about who gets into the study. || Chọn mẫu ngẫu nhiên: ai được vào nghiên cứu.
+> hl a off
+> hl b y
+E Random assignment is about who gets which treatment. || Phân nhóm ngẫu nhiên: ai nhận cách xử lý nào.
+R Random selection lets you generalize. Random assignment lets you claim cause. || Chọn mẫu ngẫu nhiên cho phép suy rộng. Phân nhóm ngẫu nhiên cho phép nói nhân quả.
+T
+ | Assigned at random | Not assigned at random
+Selected at random | {c:nhân quả, suy rộng cho cả nhóm} | {d:chỉ có liên hệ, suy rộng được}
+Not selected at random | {e:nhân quả, chỉ cho người tham gia} | {f:chỉ có liên hệ, chỉ cho người tham gia}
+V Đây là table hai nhân hai. Học một lần, xài mãi.
+> hl c g
+V Có cả hai: nói được cause, và generalize được.
+> hl d y
+V Chỉ có random selection: generalize được, nhưng chỉ là association, không phải cause.
+> hl e y
+V Chỉ có random assignment: nói được cause, nhưng chỉ cho những người giống với người tham gia.
+> hl f r
+? Một khảo sát chọn ngẫu nhiên 1,000 người trong thành phố, thấy người uống trà ngủ ngon hơn. Kết luận nào được phép?
+- Uống trà làm người ta ngủ ngon hơn || Không ai được phân nhóm, nên không nói được nhân quả.
++ Ở thành phố này, uống trà có liên hệ với ngủ ngon || Đúng: có chọn mẫu ngẫu nhiên nên suy rộng cho thành phố, nhưng chỉ là liên hệ.
+- Người ở mọi nơi uống trà đều ngủ ngon hơn || Mẫu chỉ lấy từ một thành phố.
+
+## Volunteers
+V Chữ quan trọng nhất trong đề thường là volunteers, tức là người tình nguyện.
+E Volunteers are not a random sample. || Người tình nguyện không phải mẫu ngẫu nhiên.
+?sat 1 H
+Q To study the effect of a breathing exercise on blood pressure, researchers recruited 150 volunteers with high blood pressure from one clinic. Each volunteer was randomly assigned either to do the exercise daily or to continue as usual. After 8 weeks, the exercise group had significantly lower blood pressure on average than the other group did. Which conclusion is most appropriate?
+- The exercise will lower the blood pressure of all people. || Suy rộng quá xa: người tham gia đều là tình nguyện viên có huyết áp cao ở một phòng khám.
+- There is an association, but no conclusion about cause can be drawn. || Có phân nhóm ngẫu nhiên nên được nói nhân quả.
++ The exercise likely caused the reduction in blood pressure among the volunteers in the study.
+- The exercise lowers the blood pressure of all people with high blood pressure at every clinic. || Mẫu không được chọn ngẫu nhiên từ mọi phòng khám.
+X Phân nhóm ngẫu nhiên: được nói nhân quả. Không chọn mẫu ngẫu nhiên: không suy rộng ra ngoài nhóm tham gia. Đáp án C đúng cả hai ý.
+K Hỏi hai câu: có random assignment không? Có random selection không?
+
+E Question one. Was there random assignment? Yes. || Câu một: có phân nhóm ngẫu nhiên không? Có.
+> ch B x
+V Vậy được nói cause. Loại B.
+E Question two. Was there random selection? No, they were volunteers. || Câu hai: có chọn mẫu ngẫu nhiên không? Không, họ là tình nguyện viên.
+> ch A D x
+V Vậy không được nói all people. Loại A và D.
+> ch C g
+V Còn C: có cause, và chỉ nói về participants.
+
+## How far can you generalize?
+V Câu cực khó thì có random selection, nhưng bạn phải để ý sample được lấy từ đâu.
+E You can generalize only to the group the sample came from. || Chỉ được suy rộng ra đúng nhóm mà mẫu được lấy từ đó.
+?sat 2 X
+Q A researcher selected 300 students at random from the seniors at a large high school and asked how many hours they sleep and what their grades are. Seniors who reported more sleep tended to have higher grades. What is the largest group to which the results can be generalized, and can the researcher conclude that more sleep causes higher grades?
+- The 300 students in the sample; yes || Chọn ngẫu nhiên thì suy rộng được, và không có phân nhóm nên không nói nhân quả được.
++ All seniors at the school; no
+- All students at the school; no || Mẫu chỉ lấy từ khối cuối cấp, không lấy từ các khối khác.
+- All seniors at the school; yes || Nhóm suy rộng đúng, nhưng không ai được phân nhóm ngẫu nhiên nên không kết luận được nguyên nhân.
+X Mẫu lấy ngẫu nhiên từ seniors của trường, nên suy rộng được cho mọi seniors của trường. Đây chỉ là khảo sát, không có phân nhóm, nên không kết luận nhân quả.
+K Tách làm hai câu hỏi nhỏ, trả lời từng câu.
+
+E Selected at random from the seniors. So, all seniors at the school. || Chọn ngẫu nhiên từ khối cuối cấp, vậy là mọi học sinh cuối cấp của trường.
+> ch A C x
+V Không được mở rộng ra cả trường, vì mấy khối khác đâu có cơ hội được chọn.
+E Nobody was told how long to sleep. So, no cause. || Không ai bị phân công ngủ mấy tiếng, nên không nói nhân quả.
+> ch D x
+> ch B g
+V Có thể bạn nào học chăm thì vừa ngủ đúng giờ, vừa grades cao. Survey không loại trừ được chuyện đó.
+C Có chữ **survey** hoặc **asked** thì gần như chắc chắn **không được nói cause**.
+
+## Recap in English
+N **1.** Random assignment → cause.
+E One. Random assignment lets you talk about cause. || Phân nhóm ngẫu nhiên: nói được nhân quả.
+N **2.** Random selection → generalize.
+E Two. Random selection lets you generalize. || Chọn mẫu ngẫu nhiên: suy rộng được.
+N **3.** Only to the group you sampled.
+E Three. But only to the group you sampled. || Nhưng chỉ ra đúng nhóm đã lấy mẫu.

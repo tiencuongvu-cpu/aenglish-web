@@ -6,11 +6,11 @@
 @d Ba câu hỏi khó về phương trình bậc hai, mỗi câu một phép tính ngắn.
 
 ## Đề hỏi gì thì tính đúng thứ đó
-V Học sinh Việt Nam giải phương trình bậc hai rất nhanh. Nhưng câu khó của [[SAT|ét ây ti]] thường không hỏi nghiệm.
+V Quadratic equation thì học sinh Việt Nam giải rất nhanh. Nhưng mấy câu hard của [[SAT|SAT]] thường không hỏi solutions là gì.
 N Hỏi **số nghiệm** → discriminant
 N Hỏi **tổng, tích nghiệm** → Viète
 N Có **căn** hoặc **mẫu** → thử lại nghiệm
-V Đề hỏi số nghiệm thì dùng discriminant, tức là biệt thức delta. Hỏi tổng hay tích thì dùng Viète. Có căn hoặc có mẫu thì phải thử lại nghiệm.
+V Đề hỏi number of solutions thì dùng discriminant, tức là delta. Hỏi sum hoặc product thì dùng Viète. Còn thấy square root hoặc fraction thì nhớ check lại solution.
 R Ask what the question wants before you solve anything. || Hỏi xem đề muốn gì trước khi giải.
 
 ## A line meets a parabola
@@ -23,34 +23,34 @@ pt q r | 3,4 | (3, 4) | 10,14
 
 Q The line $y = 2x + k$ and the parabola $y = x^2 - 4x + 7$ intersect at exactly one point. What is the value of $k$?
 E The line and the parabola intersect at exactly one point. What is k? || Đường thẳng và parabol cắt nhau tại đúng một điểm. Tìm k.
-V Trước hết hãy nhìn hình. Đổi k là trượt đường thẳng lên hoặc xuống, độ dốc không đổi.
+V Trước hết nhìn cái graph đã. Đổi k là mình trượt cái line lên hoặc xuống, còn slope thì giữ nguyên.
 > show u
 E Move it up, and it cuts the curve twice. || Đẩy lên cao thì cắt tại hai điểm.
 > show d
 E Move it down, and it misses. || Kéo xuống thấp thì không chạm.
 > show t q
-V Ở giữa có đúng một vị trí vừa chạm. Tiếng Anh gọi là tangent, nghĩa là tiếp xúc.
+V Ở giữa có đúng một vị trí mà line vừa chạm vào parabola. Lúc đó mình nói cái line này là tangent.
 E Set the two expressions equal. || Cho hai biểu thức bằng nhau.
 M $x^2 - 4x + 7 = 2x + k$
 E Then move everything to one side. || Rồi chuyển hết về một vế.
-V Đây là bước hay bị quên nhất.
+V Bước này nhiều bạn quên nhất nè.
 M[a] $x^2 - 6x + (7 - k) = 0$
 ? Bây giờ a, b, c của phương trình này là gì?
 - $a = 1,\ b = -4,\ c = 7$ || Đó là hệ số của parabol, chưa chuyển vế.
 + $a = 1,\ b = -6,\ c = 7 - k$ || Đúng, cả cụm $7 - k$ là $c$.
 - $a = 1,\ b = -6,\ c = 7$ || Thiếu $k$. Số hạng tự do là cả cụm $7 - k$.
 
-V Cả cụm [[7 − k|bảy trừ k]] là c. Một giao điểm nghĩa là một nghiệm, nên discriminant bằng không.
+V Cả cụm [[7 − k|bảy trừ k]] mới là c nhé. Một intersection nghĩa là một solution, nên discriminant bằng không.
 M $(-6)^2 - 4(7 - k) = 0$
 V [[36 − 4(7 − k) = 0|Ba mươi sáu trừ bốn lần bảy trừ k, bằng không]].
 M $7 - k = 9$
 M[b] $k = -2$
 > hl b y
-V Vậy bảy trừ k bằng chín, và k bằng âm hai.
+V Vậy bảy trừ k bằng chín, suy ra k bằng âm hai.
 R One intersection means the discriminant is zero. || Một giao điểm nghĩa là biệt thức bằng 0. Hai giao điểm thì lớn hơn 0, không giao điểm thì nhỏ hơn 0.
-C Khi thấy **"exactly one / no / two solutions"**, thì gom về một vế rồi tính [[$b^2 - 4ac$|biệt thức]].
+C Cứ thấy **"exactly one / two / no solutions"** là gom hết về một side, rồi tính [[$b^2 - 4ac$|discriminant]].
 
-V Câu này xoay lại một chút. Đọc thật kỹ điều kiện của k.
+V Câu này họ twist một chút. Đọc thật kỹ condition của k nha.
 ?sat 1 H
 Q In the equation $9x^2 + kx + 4 = 0$, $k$ is an integer constant. If the equation has no real solution, what is the greatest possible value of $k$?
 - $12$ || Với $k = 12$, biệt thức bằng 0, phương trình có đúng một nghiệm.
@@ -65,22 +65,22 @@ D Vẽ $y = 9x^2 + kx + 4$ với thanh trượt $k$, tìm giá trị nguyên l�
 E No real solution means the discriminant is negative. || Không có nghiệm thực nghĩa là biệt thức nhỏ hơn 0.
 M $k^2 - 4(9)(4) < 0$
 M $k^2 < 144$
-V [[k²|K bình phương]] nhỏ hơn một trăm bốn mươi tư, nên k nằm giữa âm mười hai và mười hai.
+V [[k²|k bình phương]] nhỏ hơn một trăm bốn mươi tư, nên k nằm giữa âm mười hai và mười hai.
 M $-12 < k < 12$
 > ch A y
-V Bẫy là mười hai. Tại mười hai, parabol vừa chạm trục, vậy là có một nghiệm. Ta cần không có nghiệm nào.
+V Trap ở đây là mười hai. Khi k bằng mười hai, parabola vừa chạm trục x, tức là vẫn có một solution. Mà đề thì đòi no solution cơ.
 > ch A C D x
 > ch B g
-V K lại là số nguyên, nên giá trị lớn nhất là mười một.
-C **No solution** là [[$<$|nhỏ hơn không]], không phải [[$\le$|nhỏ hơn hoặc bằng]]. Đọc kỹ cả chữ **integer**.
+V Với lại k là integer, nên greatest value của k là mười một.
+C **No solution** là discriminant [[$<$|nhỏ hơn không]], chứ không phải [[$\le$|nhỏ hơn hoặc bằng không]]. Và đừng bỏ qua chữ **integer**.
 
 ## Viète: the sum without the solutions
 M $ax^2 + bx + c = 0$
 M $x_1 + x_2 = -\dfrac{b}{a}$
 M $x_1 x_2 = \dfrac{c}{a}$
-V Tổng hai nghiệm bằng trừ b trên a, tích bằng c trên a. Bạn đã học từ lớp chín rồi.
+V Sum of solutions thì bằng trừ b trên a, còn product bằng c trên a. Cái này bạn học từ lớp chín rồi.
 E The sum of the solutions is negative b over a. || Tổng các nghiệm bằng âm b chia a.
-V Người ra đề biết công thức này dễ, nên họ giấu a và b. Câu sau là một ví dụ.
+V Người ra đề biết formula này dễ, nên họ giấu a và b đi. Xem câu tiếp theo nhé.
 ?sat 2 X
 Q In the equation $(2x - 5)(x + 1) = 4x + k$, $k$ is a constant. If the equation has two distinct real solutions, what is the sum of the solutions?
 - $\dfrac{3}{2}$ || Đây là tổng nghiệm của riêng vế trái $(2x-5)(x+1) = 0$. Bạn chưa chuyển $4x$ sang.
@@ -94,24 +94,24 @@ K $k$ chỉ nằm trong $c$. Tổng nghiệm chỉ cần $a$ và $b$, nên khôn
 D Đặt $k = 0$ rồi vẽ hai vế, cộng hoành độ hai giao điểm.
 
 E Do not worry about k. It only changes c, and the sum does not use c. || Đừng sợ chữ k. Nó chỉ nằm trong c, mà tổng nghiệm không cần c.
-V Nhân ra trước.
+V Expand ra trước.
 M $2x^2 - 3x - 5 = 4x + k$
-V Rồi gom về một vế. [[−3x − 4x|Âm ba x trừ bốn x]] thành âm bảy x.
+V Rồi gom về một side. [[−3x − 4x|Âm ba x trừ bốn x]] thành âm bảy x.
 M[a] $2x^2 - 7x - (5 + k) = 0$
 > hl a y
 > ch A x
-V Ai dừng ở vế trái sẽ ra ba phần hai, đúng là đáp án A. Đó là bẫy.
+V Ai chỉ nhìn left side sẽ ra ba phần hai, đúng luôn đáp án A. Trap đó.
 > ch B C x
 > ch D g
-V A bằng hai, b bằng âm bảy. Tổng là bảy phần hai.
+V a bằng hai, b bằng âm bảy, nên sum là bảy phần hai.
 R You can find the sum even when a constant is unknown. || Có thể tìm tổng nghiệm dù chưa biết hằng số.
 
 ## The root that is not a root
 Q What is the sum of all real solutions to $\sqrt{2x + 6} = x - 1$?
-V Câu này gài đúng những bạn vừa học Viète. Bình phương hai vế.
+V Câu này gài đúng mấy bạn vừa học Viète xong. Mình square cả hai side.
 M $2x + 6 = x^2 - 2x + 1$
 M $x^2 - 4x - 5 = 0$
-V Viète cho tổng bằng bốn, rất nhanh. Nhưng khoan đã.
+V Viète cho sum bằng bốn, quá nhanh. Nhưng khoan, đừng chọn vội.
 ? Phương trình bậc hai có nghiệm 5 và −1. Tổng cần tìm là bao nhiêu?
 - 4 || $x = -1$ cho vế trái $\sqrt{4} = 2$, vế phải $-2$. Nó không phải nghiệm của phương trình gốc.
 + 5 || Đúng, chỉ $x = 5$ thỏa phương trình gốc.
@@ -121,15 +121,15 @@ M $x = 5:\ \sqrt{16} = 4,\quad 5 - 1 = 4$
 E Five works. Both sides are four. || Thay 5 vào: hai vế cùng bằng 4, nhận.
 M[b] $x = -1:\ \sqrt{4} = 2,\quad -1 - 1 = -2$
 > hl b r
-V Thay âm một: vế trái bằng hai, vế phải bằng âm hai, loại. Nghiệm giả này gọi là extraneous solution.
+V Thay âm một vào: left side bằng hai, right side bằng âm hai, loại. Cái solution giả này gọi là extraneous solution.
 R After you square both sides, check every solution. || Sau khi bình phương hai vế, phải thử lại từng nghiệm.
 
 ## Recap in English
-V Ba câu hỏi để tự hỏi mỗi khi gặp phương trình bậc hai.
+V Mỗi khi gặp quadratic equation, tự hỏi mình ba câu này.
 N **How many solutions?** Use the discriminant.
 E How many solutions? Use the discriminant. || Mấy nghiệm? Dùng biệt thức.
 N **Sum or product?** Use a, b and c.
 E Sum or product? Use a, b and c. || Tổng hay tích? Dùng hệ số.
 N **A root or a fraction?** Check your answers.
 E Is there a square root or a fraction? Check your answers. || Có căn hoặc mẫu? Thử lại nghiệm.
-V Đọc xem đề hỏi gì, rồi tính đúng thứ đó thôi nhé.
+V Đọc xem đề hỏi gì, rồi tính đúng cái đó thôi nhé.

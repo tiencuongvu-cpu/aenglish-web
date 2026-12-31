@@ -1,0 +1,89 @@
+@id arv-1
+@sk ARV
+@sec M
+@lv 1400
+@t Area and volume: phóng to thì nhân mấy lần?
+@d Hệ số k, k bình phương, k lập phương và bẫy đường sinh của hình nón.
+
+## Which height?
+G x=-6..7 y=-1..13 plain h=420 alt=Hình_nón_cắt_dọc
+ln !a b bold | -5,0 0,12 5,0
+ln !b b bold | -5,0 5,0
+ln r g | 0,0 5,0
+tx rt g mid | 2.5,0 | r = 5 | 0,20
+ln h r dash | 0,0 0,12
+tx ht r | 0,5 | h = ? | -44,0
+tx l b | 2.7,6.5 | 13 | 8,0
+
+M $V = \dfrac{1}{3}\pi r^2 h$
+V Formula có sẵn trong phòng thi. Mất điểm không phải vì quên formula, mà vì lấy nhầm số.
+> show l
+E Thirteen is the slant height, not the height. || 13 là đường sinh, không phải chiều cao.
+> show r rt
+> show h ht
+V Height phải đứng thẳng, perpendicular với base. Radius, height và slant height tạo thành một right triangle.
+? Chiều cao của hình nón này là bao nhiêu?
+- $13$ || Đây là đường sinh.
+- $8$ || Không trừ thẳng được, phải dùng định lý Pythagore.
++ $12$ || Đúng: $\sqrt{13^2 - 5^2} = 12$.
+
+M $h = \sqrt{13^2 - 5^2} = 12$
+M $V = \dfrac{1}{3}\pi (25)(12) = 100\pi$
+R The height is always perpendicular to the base. || Chiều cao luôn vuông góc với đáy.
+
+## Scale factors
+T Scale every length by k
+Quantity | Multiply by
+length, perimeter | k
+area | k²
+volume | k³
+V Phần đáng tiền nhất của bài. Phóng to mọi cạnh lên k lần thì area nhân [[k²|k bình phương]], còn volume nhân [[k³|k lập phương]].
+E Double the sides, and the volume becomes eight times as large. || Cạnh gấp đôi thì thể tích gấp tám.
+?sat 1 H
+Q Two cones are similar. The height of the smaller cone is $\dfrac{2}{3}$ the height of the larger cone. If the volume of the larger cone is $135\pi$ cubic inches, what is the volume, in cubic inches, of the smaller cone?
+- $90\pi$ || Bạn nhân với $\frac{2}{3}$. Thể tích phải nhân với $\left(\frac{2}{3}\right)^3$.
+- $60\pi$ || Bạn nhân với $\left(\frac{2}{3}\right)^2$, đó là hệ số cho diện tích.
+- $45\pi$ || Bạn chia cho 3.
++ $40\pi$
+X Hệ số độ dài: $\dfrac{2}{3}$. Hệ số thể tích: $\left(\dfrac{2}{3}\right)^3 = \dfrac{8}{27}$.
+X $135\pi \times \dfrac{8}{27} = 40\pi$.
+K Similar là đồng dạng. Không cần biết bán kính hay chiều cao.
+
+E Similar solids. So cube the scale factor. || Hai hình đồng dạng thì lập phương hệ số.
+M $\left(\dfrac{2}{3}\right)^3 = \dfrac{8}{27}$
+> ch A B C x
+V A quên lập phương, B thì mới bình phương.
+M $135\pi \times \dfrac{8}{27} = 40\pi$
+> ch D g
+V Một trăm ba mươi lăm chia hai mươi bảy bằng năm, nhân tám bằng bốn mươi.
+
+## When the dimensions change differently
+V Câu cực khó: mỗi dimension thay đổi một kiểu. Vẫn là phép nhân thôi.
+E Follow the formula. Radius is squared, height is not. || Bám theo công thức: bán kính bình phương, chiều cao thì không.
+M $V = \pi r^2 h$
+?sat 2 X
+Q The radius of a right circular cylinder is increased by 50%, and its height is decreased by 20%. By what percent does the volume of the cylinder increase?
+- $20\%$ || Bạn quên bình phương bán kính: $1.5 \times 0.8 = 1.2$.
++ $80\%$
+- $30\%$ || Bạn lấy $50 - 20$.
+- $125\%$ || Bạn chỉ tính bán kính: $1.5^2 = 2.25$, quên chiều cao.
+X Hệ số bán kính $1.5$, hệ số chiều cao $0.8$.
+X Hệ số thể tích: $1.5^2 \times 0.8 = 2.25 \times 0.8 = 1.8$.
+X Tăng $80\%$.
+K Thay mỗi chữ trong công thức bằng hệ số nhân của nó.
+
+M $1.5^2 \times 0.8$
+V Radius nhân một phẩy năm, và phải bình phương. Height nhân không phẩy tám.
+M $2.25 \times 0.8 = 1.8$
+> ch A C D x
+> ch B g
+E One point eight means an increase of eighty percent. || Nhân 1.8 nghĩa là tăng 80%.
+C Dimension đổi theo percent: **đặt hệ số nhân vào đúng chỗ của nó trong formula**.
+
+## Recap in English
+N **1.** Height is perpendicular. Slant height is not.
+E One. The height is perpendicular. The slant height is not. || Chiều cao vuông góc với đáy, đường sinh thì không.
+N **2.** Length k, area k², volume k³.
+E Two. Length, k. Area, k squared. Volume, k cubed. || Độ dài k, diện tích k², thể tích k³.
+N **3.** Put multipliers into the formula.
+E Three. Put the multipliers into the formula. || Đặt hệ số nhân vào công thức.

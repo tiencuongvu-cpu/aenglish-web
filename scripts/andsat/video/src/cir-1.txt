@@ -13,7 +13,7 @@ ln r g | 3,-4 9,-4
 tx s g mid | 6,-4 | r = 6 | 0,-9
 
 M $(x - h)^2 + (y - k)^2 = r^2$
-V Dạng chuẩn cho bạn hai thứ: tâm là điểm h, k, và bán kính là r.
+V Standard form cho bạn hai thứ: center là điểm h, k, và radius là r.
 E The center is h, k, and the radius is r. || Tâm là (h, k), bán kính là r.
 M[a] $(x - 3)^2 + (y + 4)^2 = 36$
 > show c
@@ -23,17 +23,17 @@ M[a] $(x - 3)^2 + (y + 4)^2 = 36$
 + Tâm $(3, -4)$, bán kính $6$ || Đúng: đổi dấu số trong ngoặc, lấy căn vế phải.
 
 > show o
-V Trong ngoặc là trừ ba, tâm có hoành độ dương ba. Trong ngoặc là cộng bốn, tung độ là âm bốn.
+V Trong ngoặc là trừ ba, thì center có x bằng dương ba. Trong ngoặc là cộng bốn, thì y bằng âm bốn.
 > show r s
-V Vế phải là [[r²|r bình phương]], nên phải lấy căn. Bán kính là sáu, không phải ba mươi sáu.
+V Right side là [[r²|r bình phương]], nên phải lấy square root. Radius là sáu, không phải ba mươi sáu.
 R Flip the signs, and take the square root. || Đổi dấu tọa độ, và lấy căn vế phải.
 
 ## Completing the square
 M $x^2 + y^2 - 6x + 8y = 11$
-V Đề khó không cho dạng chuẩn. Họ trải nó ra thế này. Cách xử lý là completing the square, tức là hoàn thành bình phương.
+V Câu hard không cho standard form. Họ expand nó ra thế này. Cách xử lý là completing the square.
 E Group the x terms, and group the y terms. || Gom x với x, gom y với y.
 M $(x^2 - 6x\quad) + (y^2 + 8y\quad) = 11$
-V Lấy nửa hệ số của x: âm ba. Bình phương lên: chín. Lấy nửa hệ số của y: bốn. Bình phương lên: mười sáu.
+V Lấy nửa coefficient của x: âm ba. Bình phương lên: chín. Lấy nửa coefficient của y: bốn. Bình phương lên: mười sáu.
 M[a] $(x^2 - 6x + 9) + (y^2 + 8y + 16) = 11 + 9 + 16$
 > hl a y
 E Whatever you add on the left, add on the right. || Thêm gì ở vế trái thì thêm đúng số đó ở vế phải.
@@ -52,16 +52,16 @@ X $r = \sqrt{36} = 6$.
 K Hệ số của $x^2$ phải là 1 trước khi lấy một nửa.
 D Gõ nguyên phương trình vào máy, đọc hai điểm trái và phải của đường tròn, lấy khoảng cách chia đôi.
 
-V Có số hai đứng trước [[x²|x bình phương]]. Phải chia hết cho hai trước đã, cả vế phải.
+V Có số hai đứng trước [[x²|x bình phương]]. Phải chia hết cho hai trước đã, cả right side luôn.
 M $x^2 + y^2 - 6x + 10y = 2$
 > ch C x
-V Quên chia số bốn ở vế phải sẽ ra căn ba mươi tám, đáp án C.
+V Quên chia số bốn ở right side sẽ ra căn ba mươi tám, đáp án C.
 V Nửa của âm sáu là âm ba, bình phương được chín. Nửa của mười là năm, bình phương được hai mươi lăm.
 M $(x - 3)^2 + (y + 5)^2 = 36$
 > ch A D x
 > ch B g
-V [[r²|R bình phương]] bằng ba mươi sáu, nên bán kính bằng sáu.
-C Khi thấy hệ số khác một trước [[$x^2$|x bình phương]], thì **chia cả hai vế** trước.
+V [[r²|r bình phương]] bằng ba mươi sáu, nên radius bằng sáu.
+C Thấy coefficient khác một trước [[$x^2$|x bình phương]], thì **chia cả hai side** trước.
 
 ## The tangent line
 G x=-4..12 y=-5..11 lx=2 ly=2 alt=Tiếp_tuyến_của_đường_tròn_tại_(5,_5)
@@ -72,16 +72,16 @@ ln r g | 2,1 5,5
 fn t r | 5-0.75*(x-5)
 pt q r | 0,8.75 | ? | 10,-8
 
-V Đề khó thường nhắc tới tangent line, tức là tiếp tuyến.
+V Câu hard hay nhắc tới tangent line, tức là tiếp tuyến.
 > show p
-V Đây là đường tròn tâm hai, một. Tiếp điểm là năm, năm.
+V Đây là circle có center hai, một. Point of contact là năm, năm.
 > show r
 E The first move is always the same. Draw the radius to the point of contact. || Việc đầu tiên luôn là vẽ bán kính tới tiếp điểm.
 > show t
 R A tangent is perpendicular to the radius at the point of contact. || Tiếp tuyến vuông góc với bán kính tại tiếp điểm.
-V Vuông góc thì tích hai độ dốc bằng âm một. Chỉ cần độ dốc của bán kính là có độ dốc của tiếp tuyến.
+V Perpendicular thì tích hai slope bằng âm một. Có slope của radius là có luôn slope của tangent.
 > show q
-V Câu tiếp theo dùng đúng hình này, và hỏi điểm có dấu hỏi.
+V Câu tiếp theo dùng đúng hình này, và hỏi cái điểm có dấu hỏi.
 ?sat 2 X
 Q In the xy-plane, line $\ell$ is tangent to the circle $(x - 2)^2 + (y - 1)^2 = 25$ at the point $(5, 5)$. What is the y-coordinate of the y-intercept of line $\ell$?
 + $\dfrac{35}{4}$
@@ -99,9 +99,9 @@ M $m_{\text{radius}} = \dfrac{5 - 1}{5 - 2} = \dfrac{4}{3}$
 E Flip it and change the sign. || Nghịch đảo và đổi dấu.
 M $m_{\text{tangent}} = -\dfrac{3}{4}$
 > ch B D C x
-V Ba đáp án sai ứng với ba lỗi: quên nghịch đảo, quên đổi dấu, hoặc quên cả hai.
+V Ba đáp án sai ứng với ba lỗi: quên flip, quên đổi dấu, hoặc quên cả hai.
 M $y = 5 - \dfrac{3}{4}(x - 5)$
-V Bây giờ thay x bằng số không vào phương trình.
+V Giờ thay x bằng số không vào equation.
 M $y = 5 + \dfrac{15}{4} = \dfrac{35}{4}$
 > ch A g
 V Được ba mươi lăm phần bốn.
@@ -116,18 +116,18 @@ pt !o k | 0,0 | O | -4,20
 tx !A k | 5.638,2.052 | A | 9,0
 tx !B k | -5.909,1.042 | B | -20,0
 
-V Phần cuối: arc là cung tròn, sector là hình quạt.
+V Phần cuối: arc là cung tròn, còn sector là hình quạt.
 > show e
 M $s = r\theta$
-V Độ dài cung bằng r nhân theta, với theta tính bằng radian.
+V Arc length bằng r nhân theta, với theta tính bằng radian.
 > show s
 M $A = \dfrac{1}{2}r^2\theta$
-V Diện tích quạt bằng một nửa [[r²θ|r bình phương nhân theta]].
-V Nhìn kỹ nhé. Trong [[r²θ|r bình phương theta]] có sẵn r theta, tức là chính độ dài cung.
+V Sector area bằng một nửa [[r²θ|r bình phương nhân theta]].
+V Nhìn kỹ nhé. Trong [[r²θ|r bình phương theta]] có sẵn r theta, tức là chính arc length.
 M[m] $A = \dfrac{1}{2} \cdot r \cdot s$
 > hl m y
 E The sector area is one half times radius times arc length. || Diện tích quạt bằng một nửa bán kính nhân độ dài cung.
-V Giống hệt diện tích tam giác, một nửa đáy nhân chiều cao. Công thức này bỏ hẳn bước tìm góc.
+V Giống hệt area của triangle, một nửa base nhân height. Formula này bỏ hẳn bước tìm góc.
 ?sat 3 X
 Q In a circle with center $O$ and radius $12$, arc $AB$ has length $10\pi$. What is the area of the sector bounded by radii $OA$ and $OB$ and arc $AB$?
 - $120\pi$ || Quên nhân $\frac{1}{2}$.
@@ -144,15 +144,15 @@ V Một nửa nhân mười hai nhân mười pi, bằng sáu mươi pi. Năm gi
 > ch C g
 E Let us check. The arc is five twelfths of the whole circle. || Kiểm tra bằng tỉ lệ: cung chiếm 5/12 cả đường tròn.
 M $\dfrac{5}{12} \cdot 144\pi = 60\pi$
-V Năm phần mười hai của một trăm bốn mươi tư pi cũng là sáu mươi pi. Khớp.
-C Cung và quạt đều là **một phần của cả đường tròn**. Quên công thức thì dùng tỉ lệ.
+V Năm phần mười hai của một trăm bốn mươi tư pi cũng là sáu mươi pi. Khớp luôn.
+C Arc và sector đều là **một phần của cả circle**. Quên formula thì dùng proportion.
 
 ## Recap in English
-V Ba câu tiếng Anh cho mọi câu đường tròn.
+V Ba câu này đủ xử mọi câu về circle.
 N **1.** Complete the square to see the center and the radius.
 E One. Complete the square to see the center and the radius. || Hoàn thành bình phương để thấy tâm và bán kính.
 N **2.** Draw the radius to the point of tangency.
 E Two. Draw the radius to the point of tangency. || Vẽ bán kính tới tiếp điểm.
 N **3.** An arc and a sector are the same fraction of the circle.
 E Three. An arc and a sector are the same fraction of the circle. || Cung và quạt chiếm cùng một phần của đường tròn.
-V Giờ bạn làm mười câu khó để giữ chắc bài này nhé.
+V Giờ bạn làm mười câu hard để giữ chắc bài này nhé.

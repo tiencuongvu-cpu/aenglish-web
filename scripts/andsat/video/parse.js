@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path');
 const LET = 'ABCD';
 const fail = (f, n, m) => { throw new Error(`${path.basename(f)}:${n + 1} ${m}`); };
 /* [[shown|spoken]] */
-const shown = s => s.replace(/\[\[(.+?)\|(.+?)\]\]/g, '$1');
+const shown = s => s.replace(/\[\[(.+?)\|(.+?)\]\]/g, '$1').replace(/`/g, '');
 const spoken = s => s.replace(/\[\[(.+?)\|(.+?)\]\]/g, '$2').replace(/\*\*/g, '').replace(/[“”"]/g, '').replace(/_{4,}/g, 'blank').replace(/\s+/g, ' ').trim();
 const plain = s => s.replace(/\{[a-z]\d?:([^{}]*)\}/g, '$1');
 const COL = { b: '#2643f5', r: '#c4244f', g: '#0f7446', k: '#121117', y: '#a86f00', v: '#5b3bd6', m: '#5d5c69' };
@@ -39,6 +39,7 @@ function parse(file) {
   const L = fs.readFileSync(file, 'utf8').split(/\r?\n/), M = {}, ev = [], qs = []; let i = 0, lastSat = null;
   const err = m => fail(file, i, m);
   const block = () => { const o = []; while (i + 1 < L.length && L[i + 1].trim()) o.push(L[++i].trim()); return o; };
+  const rows = () => { const o = []; while (i + 1 < L.length && L[i + 1].includes('|') && !/^\s*([VE>?]|[PMNRCHLQGT](\[\w+\])?)\s/.test(L[i + 1])) o.push(L[++i].trim()); if (o.length < 2) err('table needs rows'); return o; };
   for (; i < L.length; i++) {
     const s = L[i].trim(); if (!s || s.startsWith('//')) continue;
     let m;
@@ -50,8 +51,8 @@ function parse(file) {
     if ((m = /^\?sat\s+(\d+)\s+([EMHX])$/.exec(s))) {
       const q = { id: `v.${M.id}.${m[1]}`, sec: M.sec, skill: M.sk, d: m[2], q: '', choices: [], ans: -1 }, st = {}; let pv = null;
       for (const l of block()) { let r;
-        if ((r = /^P([12]?)\s+(.*)$/.exec(l))) { const t = r[2].replace(/\\n/g, '\n'); q['p' + r[1]] = plain(t); if (plain(t) !== t) st['p' + r[1]] = t; }
-        else if ((r = /^Q\s+(.*)$/.exec(l))) q.q = r[1];
+        if ((r = /^P([12]?)\s+(.*)$/.exec(l))) { const t = r[2].replace(/ ?\\n(?![a-z]) ?/g, '\n'); q['p' + r[1]] = plain(t); if (plain(t) !== t) st['p' + r[1]] = t; }
+        else if ((r = /^Q\s+(.*)$/.exec(l))) q.q = r[1].replace(/ ?\\n(?![a-z]) ?/g, '\n');
         else if ((r = /^T\s+(.*)$/.exec(l))) q.tt = r[1];
         else if ((r = /^R\s+(.*)$/.exec(l))) (q.rows = q.rows || []).push(r[1].split('|').map(x => x.trim()));
         else if ((r = /^N\s+(.*)$/.exec(l))) (q.notes = q.notes || []).push(r[1]);
@@ -67,8 +68,8 @@ function parse(file) {
       qs.push(q); ev.push({ k: 'sat', id: q.id, st: Object.keys(st).length ? st : undefined }); lastSat = q; continue; }
     if ((m = /^\?\s+(.*)$/.exec(s))) { const a = { k: 'ask', q: m[1], c: [] }; for (const l of block()) { const r = /^([+-])\s+(.*?)\s*\|\|\s*(.*)$/.exec(l); if (!r) err('ask line: ' + l); a.c.push([r[2], r[3], r[1] === '+' ? 1 : 0]); } if (a.c.filter(x => x[2]).length !== 1) err('ask needs one +'); ev.push(a); continue; }
     if ((m = /^G(?:\[(\w+)\])?\s+(.*)$/.exec(s))) { ev.push({ k: 'fig', id: m[1], h: figure(m[2], block(), err) }); continue; }
-    if ((m = /^T(?:\[(\w+)\])?\s*(.*)$/.exec(s))) { ev.push({ k: 'tab', id: m[1], cap: m[2], r: block().map(x => x.split('|').map(y => y.trim())) }); continue; }
-    if ((m = /^([PMNRCHLQ])(?:\[(\w+)\])?\s+(.*)$/.exec(s))) { const o = { k: { P: 'pas', M: 'mat', N: 'note', R: 'rule', C: 'card', H: 'head', L: 'li', Q: 'stem' }[m[1]], id: m[2], t: m[3].replace(/\\n/g, '\n') }; if (o.k === 'rule') { const [a, b] = m[3].split('||').map(x => x.trim()); if (!b) err('rule needs EN || VI'); o.t = a; o.g = b; ev.push(o, { k: 'e', t: shown(a), s: spoken(a), g: b }); continue; } if (o.k === 'card') { o.t = shown(o.t); ev.push(o, { k: 'v', t: o.t, s: spoken(m[3]) }); if (/[$\\<>=]/.test(spoken(m[3]))) err('write how to say it: [[shown|spoken]]'); continue; }
+    if ((m = /^T(?:\[(\w+)\])?\s*(.*)$/.exec(s))) { ev.push({ k: 'tab', id: m[1], cap: m[2], r: rows().map(x => x.split('|').map(y => y.trim())) }); continue; }
+    if ((m = /^([PMNRCHLQ])(?:\[(\w+)\])?\s+(.*)$/.exec(s))) { const o = { k: { P: 'pas', M: 'mat', N: 'note', R: 'rule', C: 'card', H: 'head', L: 'li', Q: 'stem' }[m[1]], id: m[2], t: m[3].replace(/ ?\\n(?![a-z]) ?/g, '\n') }; if (o.k === 'rule') { const [a, b] = m[3].split('||').map(x => x.trim()); if (!b) err('rule needs EN || VI'); o.t = a; o.g = b; ev.push(o, { k: 'e', t: shown(a), s: spoken(a), g: b }); continue; } if (o.k === 'card') { o.t = shown(o.t); ev.push(o, { k: 'v', t: o.t, s: spoken(m[3]) }); if (/[$\\<>=]/.test(spoken(m[3]))) err('write how to say it: [[shown|spoken]]'); continue; }
       ev.push(o); continue; } /* every rule is also said in English, every card in Vietnamese */
     err('cannot read: ' + s);
   }

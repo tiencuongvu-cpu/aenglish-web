@@ -9,10 +9,10 @@ Player: `public/andsat/js/videos.js` + `css/videos.css`. GENERATED: `js/videos-d
 3. Terms: English first, Vietnamese in brackets the first time, then English only.
 4. Every rule (`R`) is said in English and shown in both languages.
 5. Every SAT question gets a spoken correction that names the trap behind the wrong choices.
-6. About a quarter of the words are English in the 1500 course, more in Intensive 1600.
+6. About a quarter of the words are English in the 1400 course, more in Intensive 1600.
 
 ## Script format
-`@id @sk @sec R|M @lv 1500|1600 @t title @d one line`. Then, in the order things happen:
+`@id @sk @sec R|M @lv 1400|1600 @t title @d one line`. Then, in the order things happen:
 - `## Title` new board; `##+ Title` new board that keeps the passage or figure.
 - `V` Vietnamese line; `E english || nghĩa` English line. `[[shown|spoken]]` when the voice needs other words (all maths).
 - Left side: `P` passage, `T caption` + rows `a | b`, `G x=a..b y=c..d [plain]` + items `fn|ln|poly|circ|arc|pt|tx id colour [dash|bold|fill] | data` (`!id` = visible from the start).

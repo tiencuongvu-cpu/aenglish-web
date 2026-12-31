@@ -1,0 +1,84 @@
+@id infs-1
+@sk INFS
+@sec M
+@lv 1400
+@t Samples and margin of error: nói vừa đủ
+@d Biên sai số nói về ai, và vì sao mẫu lớn chưa chắc là mẫu tốt.
+
+## From a sample to everyone
+G x=0..10 y=0..5 plain k=39 alt=Mẫu_nằm_trong_tổng_thể
+circ !p b fill | 4,2.5 2.4
+tx !t b mid | 4,4.4 | population | 0,2
+circ s r fill | 4,1.9 0.9
+tx u r mid | 4,1.9 | sample | 0,5
+tx e k | 7,2.5 | 62% ± 4% | 0,5
+
+V Muốn biết ý kiến của mười hai nghìn students, mình không hỏi hết. Mình hỏi một sample.
+> show s u
+E We ask a small sample, and we estimate for the whole population. || Hỏi một mẫu nhỏ, rồi ước lượng cho cả tổng thể.
+> show e
+V Kết quả là sáu mươi hai phần trăm, cộng trừ bốn phần trăm. Con số bốn này gọi là margin of error.
+M $62\% - 4\% = 58\%$
+M $62\% + 4\% = 66\%$
+E So the true value is plausibly between fifty-eight and sixty-six percent. || Giá trị thật hợp lý nằm giữa 58% và 66%.
+? Biên sai số nói về điều gì?
+- Khoảng chứa ý kiến của những người trong mẫu || Về mẫu thì ta biết chính xác: 62%.
++ Khoảng hợp lý cho tỉ lệ của cả tổng thể || Đúng: ta chỉ không chắc về phần chưa hỏi.
+- Số người trả lời sai || Biên sai số không đếm lỗi của ai.
+
+R We know the sample exactly. The margin of error is about the population. || Ta biết chính xác về mẫu. Biên sai số nói về tổng thể.
+?sat 1 H
+Q In a random sample of 400 of the 12,000 students at a university, 62% said they prefer morning classes. The margin of error for this estimate is 4%. Which of the following is a plausible value for the total number of students at the university who prefer morning classes?
+- $248$ || Đây là số người trong mẫu: 62% của 400.
+- $6{,}600$ || Bằng 55%, thấp hơn 58%.
++ $7{,}200$
+- $8{,}100$ || Bằng 67.5%, cao hơn 66%.
+X Khoảng hợp lý: từ $58\%$ tới $66\%$.
+X Với $12{,}000$ học sinh: từ $6{,}960$ tới $7{,}920$.
+X Chỉ $7{,}200$ nằm trong khoảng này.
+K Đổi khoảng phần trăm thành khoảng số người trước, rồi mới nhìn đáp án.
+
+M $0.58 \times 12000 = 6960$
+M $0.66 \times 12000 = 7920$
+E Between six thousand nine hundred sixty and seven thousand nine hundred twenty. || Từ 6.960 tới 7.920.
+> ch A x
+V Hai trăm bốn mươi tám là số người trong sample, không phải của cả trường.
+> ch B D x
+> ch C g
+V Chỉ có bảy nghìn hai trăm nằm trong khoảng đó.
+
+## Bigger is not always better
+E A larger random sample gives a smaller margin of error. || Mẫu ngẫu nhiên lớn hơn thì biên sai số nhỏ hơn.
+V Nhưng chỉ khi sample là random. Sample lớn mà bias thì vẫn bias.
+E If the sample is not random, size cannot save it. || Mẫu không ngẫu nhiên thì lớn đến mấy cũng không cứu được.
+?sat 2 X
+Q A city wants to estimate the percentage of all its adult residents who support building a new swimming pool. Which plan is most likely to produce a reliable estimate?
+- Surveying the 5,000 adults who visited the city's existing pools last month || Mẫu rất lớn nhưng lệch: người hay đi bơi dễ ủng hộ hơn.
+- Surveying every adult who comes to a public meeting about the pool || Người đi họp thường có ý kiến mạnh, không đại diện cho cả thành phố.
+- Posting the survey online and using the first 2,000 responses || Mẫu tự chọn: ai quan tâm mới trả lời.
++ Surveying 500 adults selected at random from a list of all adult residents
+X Muốn suy rộng ra mọi cư dân trưởng thành thì mẫu phải được chọn ngẫu nhiên từ chính nhóm đó. Chỉ D làm vậy, dù số người ít nhất.
+K Đừng nhìn số lượng trước. Hỏi: ai cũng có cơ hội được chọn không?
+
+E Do not look at the size first. Ask how they were chosen. || Đừng nhìn số lượng trước. Hãy hỏi họ được chọn thế nào.
+> ch A x
+V Năm nghìn người, nhưng toàn là người đi bơi. Dĩ nhiên họ thích có thêm swimming pool.
+> ch B C x
+V Người đi họp và người tự trả lời online đều là người quan tâm sẵn rồi.
+> ch D g
+E Five hundred at random beats five thousand swimmers. || 500 người ngẫu nhiên hơn hẳn 5.000 người đi bơi.
+R How the sample is chosen matters more than how big it is. || Cách chọn mẫu quan trọng hơn cỡ mẫu.
+
+## Careful words
+V Đáp án đúng của dạng này luôn dùng từ rất careful.
+L **plausible**, **estimate**, **likely** → được
+L **exactly**, **must**, **proves** → nghi ngờ
+C Thấy đáp án nói **exactly [[62%|sixty-two percent]] of all students** thì loại ngay. Sample không bao giờ cho con số chính xác về population.
+
+## Recap in English
+N **1.** Estimate plus or minus the margin.
+E One. Take the estimate, plus or minus the margin of error. || Ước lượng cộng trừ biên sai số.
+N **2.** It describes the population, not the sample.
+E Two. It describes the population, not the sample. || Nó nói về tổng thể, không phải mẫu.
+N **3.** Random first, size second.
+E Three. Random first, size second. || Ngẫu nhiên trước, cỡ mẫu sau.

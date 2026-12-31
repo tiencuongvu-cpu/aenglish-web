@@ -6,52 +6,52 @@
 @d Cách dùng hết mọi dữ kiện và loại đáp án nghe hợp lý mà đi quá xa.
 
 ## Câu này thật ra hỏi gì?
-V Câu Inferences cho bạn một chuỗi lập luận, rồi cắt mất câu cuối.
+V Câu Inferences cho bạn một chuỗi reasoning, rồi cắt mất câu cuối.
 E Which choice most logically completes the text? || Lựa chọn nào hoàn thành đoạn văn hợp logic nhất?
-V Nhiều bạn tự hỏi: điều gì có thể đúng ngoài đời? Đó là câu hỏi sai.
+V Nhiều bạn tự hỏi: ngoài đời thì cái gì có thể đúng? Wrong question nha.
 E Ask this instead. If every sentence is true, what else must be true? || Hãy hỏi: nếu mọi câu trong đoạn đều đúng, thì điều gì buộc phải đúng theo?
 R The right answer is what the evidence forces, not what sounds likely. || Đáp án đúng là điều dữ kiện buộc ta phải kết luận, không phải điều nghe có lý.
-V Mình sẽ dùng ba bước: đánh số dữ kiện, tìm câu lạ, rồi viết kết luận khiêm tốn.
+V Mình đi ba bước: đánh số facts, tìm cái fact lạ, rồi viết một conclusion khiêm tốn.
 
 ## Step 1: Number the facts
 P {a:Some biologists assumed that an island's lizards avoid the beach because of daytime heat.} {b:But the lizards also stay away at night, when the sand, where gulls roost, is cooler than the forest.} {c:On a nearby island with equally hot beaches and no gulls, the same species feeds along the shore all day.} These findings suggest that ______
-V Đọc đoạn này và đánh số từng dữ kiện. Có đúng ba dữ kiện.
+V Đọc text này và đánh số từng fact. Có đúng ba facts.
 > hl a b
 N **1.** Giả thuyết cũ: tránh bãi biển vì **nóng**.
-V Một. Đây là giả thuyết cũ: thằn lằn tránh bãi biển vì nóng.
+V Một. Đây là old hypothesis: con lizard tránh bãi biển vì nóng.
 > hl b y
 N **2.** Ban đêm bãi biển mát mà vẫn tránh.
-V Hai. Ban đêm cát mát hơn rừng, vậy mà chúng vẫn tránh.
+V Hai. Ban đêm cát mát hơn rừng, vậy mà tụi nó vẫn tránh.
 > hl c g
 N **3.** Đảo khác: nóng y hệt, **không có mòng biển**, thằn lằn vẫn ra.
-V Ba. Đảo bên cạnh nóng y như vậy nhưng không có gulls, tức là mòng biển. Ở đó thằn lằn ra bãi biển cả ngày.
+V Ba. Đảo bên cạnh nóng y chang, nhưng không có gulls, tức là mòng biển. Ở đó lizard ra bãi biển cả ngày.
 
 ##+ Step 2: Find the fact that does not fit
-V Bước hai. Tìm dữ kiện chống lại giả thuyết cũ. Nó thường đứng sau but, yet hoặc however.
+V Bước hai. Tìm cái fact chống lại old hypothesis. Nó hay đứng sau but, yet hoặc however.
 ? Dữ kiện nào làm giả thuyết "vì nóng" sụp đổ?
 - Chỉ dữ kiện 2 || Dữ kiện 2 đúng là chống lại, nhưng dữ kiện 3 cũng vậy: nóng y hệt mà thằn lằn vẫn ra.
 - Chỉ dữ kiện 3 || Dữ kiện 3 chống lại, nhưng dữ kiện 2 cũng vậy: trời mát mà vẫn tránh.
 + Cả 2 và 3 || Mát mà vẫn tránh, nóng mà vẫn ra. Nhiệt độ không khớp ở cả hai phía.
 
 E Cool, and they stay away. Hot, and they come out. So heat is not the reason. || Mát mà vẫn tránh, nóng mà vẫn ra. Vậy nóng không phải lý do.
-V Thế cái gì thay đổi cùng với hành vi của thằn lằn? Có mòng biển thì tránh, không có mòng biển thì ra.
-C Dữ kiện lạ là **chìa khóa**: kết luận đúng phải giải thích được nó.
+V Vậy cái gì thay đổi cùng với behavior của lizard? Có gulls thì tránh, không có gulls thì ra.
+C Cái fact lạ chính là **chìa khóa**: conclusion đúng phải explain được nó.
 
 ##+ Step 3: Write a modest conclusion
-V Bước ba. Tự viết kết luận trước khi nhìn đáp án, và viết thật khiêm tốn.
+V Bước ba. Tự viết conclusion trước khi nhìn đáp án, và viết thật modest.
 M[m] Gulls explain the avoidance **better than** heat does.
 E Gulls explain the avoidance better than heat does. || Mòng biển giải thích việc né tránh tốt hơn là cái nóng.
-V Bây giờ so với hai câu tham vọng hơn.
+V Giờ thử compare với hai câu tham vọng hơn.
 N[n] Gulls are the **only** reason lizards avoid beaches.
 N[o] Lizards **everywhere** fear gulls more than heat.
 > hl n x
 E The word only goes too far. The text never rules out other reasons. || Chữ only đi quá xa. Đoạn văn chưa hề loại trừ lý do khác.
 > hl o x
-V Câu này sai vì chữ everywhere. Ta mới biết một loài, trên hai hòn đảo.
+V Câu này sai vì chữ everywhere. Mình mới biết một species, trên hai hòn đảo thôi.
 > hl m g
 R Prefer the weakest claim that still uses every fact. || Chọn câu kết luận nhẹ nhất mà vẫn dùng hết mọi dữ kiện.
 
-V Đến lượt bạn. Nhớ đánh số dữ kiện và tìm câu lạ trước khi mở đáp án.
+V Tới lượt bạn. Nhớ đánh số facts và tìm fact lạ trước khi mở đáp án nhé.
 ?sat 1 H
 P {a:Ledgers from a medieval port record that imports of pepper fell sharply in the 1340s.} {b:Yet recipes written in the town during that decade call for pepper as often as earlier recipes did,} {c:and the price of pepper in the town's markets did not rise.} {d:The ledgers, however, list only goods on which a tax was paid.} It is therefore possible that ______
 Q Which choice most logically completes the text?
@@ -63,18 +63,18 @@ X Sổ ghi nhập khẩu giảm, nhưng nhu cầu và giá không đổi. Dữ k
 K Hỏi: vì sao tác giả nhắc tới chuyện thuế ở câu cuối? Đáp án đúng phải dùng tới nó.
 
 > hl a b
-V Dữ kiện một: trên sổ, pepper nhập về giảm mạnh.
+V Fact một: trên sổ sách, pepper nhập về giảm mạnh.
 > hl b c y
-V Dữ kiện hai và ba: người ta vẫn nấu như cũ, và giá không tăng. Lạ nhỉ, hàng ít đi mà giá không đổi.
+V Fact hai và ba: người ta vẫn nấu ăn như cũ, và price không tăng. Lạ nhỉ, hàng ít đi mà giá đứng yên.
 > hl d g
 E Fact four is the key. The ledgers list only taxed goods. || Dữ kiện bốn là chìa khóa: sổ chỉ ghi hàng đã nộp thuế.
 E Maybe the pepper still came, but nobody wrote it down. || Có thể pepper vẫn về, chỉ là không ai ghi lại.
 > ch A B D x
 > ch C g
-V Ba đáp án kia đều cãi lại một dữ kiện. Đáp án C dùng đủ cả bốn, và còn rất khiêm tốn: some of the pepper, một phần thôi.
-C Tự hỏi: **câu cuối cùng trước chỗ trống có mặt để làm gì?** Đáp án đúng phải cần tới nó.
+V Ba đáp án kia đều cãi lại một fact nào đó. Đáp án C dùng đủ cả bốn, mà còn rất modest: some of the pepper, một phần thôi.
+C Tự hỏi: **câu cuối trước chỗ trống có mặt để làm gì?** Đáp án đúng phải cần tới nó.
 
-V Câu cuối khó hơn hẳn. Sẽ có một đáp án á quân rất hấp dẫn. Hãy tìm dữ kiện giết được nó.
+V Câu cuối khó hơn hẳn. Sẽ có một runner-up rất hấp dẫn. Đi tìm cái fact giết được nó nhé.
 ?sat 2 X
 P {a:When researchers halved the nectar in a patch of artificial flowers, bumblebees that had foraged there for a week kept visiting at nearly their earlier rate,} {b:whereas bees new to the patch soon left for other patches.} {c:Both groups had equal access to richer patches close by,} {d:and earlier tests showed that the experienced bees could detect the reduced reward just as well as the new bees could.} The experienced bees' persistence therefore most likely reflects ______
 Q Which choice most logically completes the text?
@@ -90,12 +90,12 @@ N Khả năng nhận ra mật ít đi: **giống nhau**
 N Bãi hoa giàu hơn ở gần: **giống nhau**
 N[z] Kinh nghiệm một tuần tại bãi: **khác nhau**
 > hl d c y
-V Nhận biết giống nhau, nên loại B. Lựa chọn xung quanh giống nhau, nên loại C.
+V Khả năng nhận biết giống nhau, nên loại B. Lựa chọn xung quanh cũng giống nhau, nên loại C.
 > ch B C x
-V Còn A và D. Á quân là A: ong vốn trung thành với mọi bãi hoa. Nghe rất hay.
+V Còn A và D. Runner-up là A: con ong vốn loyal với mọi bãi hoa. Nghe hay lắm.
 > hl b r
 E But the new bees left. || Nhưng ong mới lại bỏ đi.
-V Nếu loài ong vốn trung thành, ong mới cũng phải ở lại.
+V Nếu loài ong này vốn loyal, thì mấy con ong mới cũng phải ở lại chứ.
 E One fact is enough to kill an answer. || Một dữ kiện là đủ để loại một đáp án.
 > ch A x
 > hl z g
@@ -103,11 +103,11 @@ E One fact is enough to kill an answer. || Một dữ kiện là đủ để lo�
 R When two groups differ in one way, the conclusion lives in that difference. || Hai nhóm chỉ khác nhau một điểm thì kết luận nằm ở điểm đó.
 
 ## Recap in English
-V Tóm lại ba bước bằng tiếng Anh nhé.
+V Giờ mình recap ba bước nhé.
 N **1.** Number every fact.
 E One. Number every fact. || Đánh số mọi dữ kiện.
 N **2.** Find the fact that does not fit.
 E Two. Find the fact that does not fit. || Tìm dữ kiện lạ.
 N **3.** Choose the weakest claim that uses them all.
 E Three. Choose the weakest claim that uses them all. || Chọn kết luận nhẹ nhất mà dùng hết dữ kiện.
-V Nếu bạn phải nói "ngoài đời thì", bạn đang đi sai đường. Quay lại đoạn văn nhé.
+V Nếu bạn phải nói "ngoài đời thì", là bạn đang đi sai đường rồi. Quay lại cái text nhé.

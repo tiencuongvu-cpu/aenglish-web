@@ -1,0 +1,99 @@
+@id le2-1
+@sk LE2
+@sec M
+@lv 1400
+@t Lines: độ dốc là tất cả
+@d Vuông góc, giao điểm với trục và đường thẳng có tham số.
+
+## Slope from any form
+M $y = mx + b$
+M[a] $Ax + By = C \;\Rightarrow\; m = -\dfrac{A}{B}$
+V Slope là độ dốc, hay hệ số góc. Phần lớn câu về line chỉ xoay quanh nó thôi.
+> hl a y
+E From standard form, the slope is negative A over B. || Ở dạng Ax + By = C, độ dốc là −A/B.
+V Thuộc formula này thì khỏi phải chuyển vế, mà chuyển vế là chỗ hay sai dấu nhất.
+L **Parallel**: cùng độ dốc
+L **Perpendicular**: tích hai độ dốc bằng $-1$
+E Parallel lines have equal slopes. || Song song: độ dốc bằng nhau.
+E For perpendicular lines, flip the slope and change the sign. || Vuông góc: nghịch đảo rồi đổi dấu.
+? Đường thẳng $4x + 6y = 9$ có độ dốc bao nhiêu?
+- $\dfrac{2}{3}$ || Quên dấu trừ: $m = -A/B$.
++ $-\dfrac{2}{3}$ || Đúng: $-\frac{4}{6} = -\frac{2}{3}$.
+- $-\dfrac{3}{2}$ || Bạn lấy $-B/A$.
+
+V Âm bốn phần sáu, simplify thành âm hai phần ba.
+
+## Perpendicular, then intercept
+G x=-2..14 y=-3..9 lx=2 ly=2 alt=Hai_đường_thẳng_vuông_góc
+fn p b | 2.5*x-4
+fn q r | -0.4*(x-10)+1
+pt a k | 10,1 | (10, 1) | -10,-12
+pt i r | 12.5,0 | ? | 2,-10
+
+V Dạng hay gặp nhất: cho một line, hỏi cái line perpendicular với nó.
+> show p
+E Here is line p. It is steep and rising. || Đây là đường p, dốc lên.
+> show a q
+V Line q perpendicular với p và đi qua điểm mười, một.
+> show i
+V Đề hỏi x-intercept, tức là chỗ q cắt trục x. Ở đó y bằng không.
+R At the x-intercept, y is zero. At the y-intercept, x is zero. || Cắt trục x thì y bằng 0. Cắt trục y thì x bằng 0.
+?sat 1 H
+Q Line $p$ has equation $5x - 2y = 8$. Line $q$ is perpendicular to line $p$ and passes through the point $(10, 1)$. What is the x-coordinate of the x-intercept of line $q$?
+- $5$ || Đây là y-intercept của $q$.
+- $\dfrac{48}{5}$ || Bạn dùng độ dốc $\frac{5}{2}$ của $p$, tức là đường song song.
+- $\dfrac{15}{2}$ || Bạn nghịch đảo nhưng quên đổi dấu.
++ $\dfrac{25}{2}$
+X Độ dốc của $p$: $-\dfrac{5}{-2} = \dfrac{5}{2}$. Độ dốc của $q$: $-\dfrac{2}{5}$.
+X $y - 1 = -\dfrac{2}{5}(x - 10)$. Cho $y = 0$: $x - 10 = \dfrac{5}{2}$.
+X $x = \dfrac{25}{2}$.
+K Ba việc theo thứ tự: độ dốc của p, độ dốc của q, rồi cho y bằng 0.
+D Vẽ $5x - 2y = 8$ và $y - 1 = -\frac{2}{5}(x - 10)$, bấm vào giao điểm với trục $x$.
+
+M $m_p = -\dfrac{5}{-2} = \dfrac{5}{2}$
+V Hai dấu trừ gặp nhau thành dấu cộng. Slope của p là năm phần hai.
+M $m_q = -\dfrac{2}{5}$
+E Flip it, and change the sign. || Nghịch đảo và đổi dấu.
+M $0 - 1 = -\dfrac{2}{5}(x - 10)$
+V Thay y bằng không vào.
+M $x - 10 = \dfrac{5}{2}$
+M $x = \dfrac{25}{2}$
+> ch A B C x
+> ch D g
+V x bằng hai mươi lăm phần hai. Đáp án A là y-intercept, dành cho bạn nào đọc vội.
+
+## Points with a letter
+V Câu cực khó sẽ giấu một chữ cái trong tọa độ. Đừng hoảng, slope formula vẫn y như cũ.
+M $m = \dfrac{y_2 - y_1}{x_2 - x_1}$
+E Write the slope formula, then solve for the letter. || Viết công thức độ dốc, rồi giải ra chữ.
+?sat 2 X
+Q In the xy-plane, a line with slope $-\dfrac{1}{3}$ passes through the points $(t, 12)$ and $(4t, t)$, where $t$ is a nonzero constant. What is the y-coordinate of the y-intercept of the line?
+- $6$ || Đây là giá trị của $t$.
+- $10$ || Sai dấu khi tính $b$: $12 - 2$ thay vì $12 + 2$.
++ $14$
+- $42$ || Đây là x-intercept.
+X $\dfrac{t - 12}{4t - t} = -\dfrac{1}{3}$, nên $t - 12 = -t$ và $t = 6$.
+X Đường thẳng đi qua $(6, 12)$: $12 = -\dfrac{1}{3}(6) + b$, nên $b = 14$.
+K Hai bước: dùng độ dốc để tìm $t$, rồi dùng một điểm để tìm $b$.
+
+M $\dfrac{t - 12}{4t - t} = -\dfrac{1}{3}$
+V Mẫu số là ba t. Cross multiply lên, ba t triệt tiêu rất gọn.
+M $t - 12 = -t$
+M $t = 6$
+> ch A y
+V t bằng sáu. Nhưng đề hỏi y-intercept, chưa xong đâu.
+M $12 = -\dfrac{1}{3}(6) + b$
+V Âm một phần ba nhân sáu là âm hai. Chuyển sang bên kia thành cộng hai.
+M $b = 14$
+> ch A B D x
+> ch C g
+E The y-intercept is fourteen. || Giao điểm với trục y là 14.
+C Câu nhiều bước luôn lấy **kết quả giữa chừng** làm trap. Tìm ra chữ đó rồi thì **đọc lại question**.
+
+## Recap in English
+N **1.** Slope from standard form: $-A/B$.
+E One. From standard form, the slope is negative A over B. || Dạng Ax + By = C: độ dốc là −A/B.
+N **2.** Perpendicular: flip and change the sign.
+E Two. Perpendicular? Flip, and change the sign. || Vuông góc: nghịch đảo, đổi dấu.
+N **3.** Read the question again before you choose.
+E Three. Read the question again before you choose. || Đọc lại câu hỏi trước khi chọn.

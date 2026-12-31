@@ -1,1 +1,2 @@
-bou-1 inf-1 nle-1 cir-1
+wic-1 tsp-1 ctc-1 cid-1 cot-1 coq-1 inf-1 bou-1 fss-1 tra-1 syn-1
+le1-1 le2-1 lf-1 sys-1 inq-1 eqv-1 nle-1 nlf-1 rat-1 pct-1 dat1-1 dat2-1 prb-1 infs-1 clm-1 arv-1 ang-1 tri-1 cir-1

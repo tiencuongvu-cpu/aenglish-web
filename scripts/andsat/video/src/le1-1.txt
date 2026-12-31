@@ -1,0 +1,91 @@
+@id le1-1
+@sk LE1
+@sec M
+@lv 1400
+@t Linear equations: đếm nghiệm mà không cần giải
+@d Vô nghiệm, vô số nghiệm và cách tính thẳng biểu thức đề hỏi.
+
+## Three possible endings
+M $ax + b = cx + d$
+V Linear equation thì ai cũng giải được. Câu hard hỏi chuyện khác: equation này có mấy solutions?
+E There are only three possible endings. || Chỉ có ba kết cục.
+L[a] $a \ne c$: **one solution**
+L[b] $a = c,\ b \ne d$: **no solution**
+L[c] $a = c,\ b = d$: **infinitely many solutions**
+> hl a y
+V Coefficient của x khác nhau: đúng một solution.
+> hl b r
+V Coefficient giống nhau mà constant khác nhau: không có solution nào. Ví dụ x cộng một bằng x cộng hai.
+> hl c g
+V Giống nhau cả hai: infinitely many solutions, x bằng mấy cũng đúng.
+R Compare the x-terms first, then the constants. || So hệ số của x trước, rồi mới so hằng số.
+
+## Worked example
+Q The equation $4(kx - 3) = 20x + c$ has infinitely many solutions. What is the value of $k + c$?
+E Infinitely many solutions. So the two sides must be identical. || Vô số nghiệm, vậy hai vế phải giống hệt nhau.
+V Phá ngoặc trước đã. Nhớ nhân bốn vào cả hai term.
+M[a] $4kx - 12 = 20x + c$
+? Từ dòng này, $k$ và $c$ bằng bao nhiêu?
++ $k = 5,\ c = -12$ || Đúng: $4k = 20$ và $c = -12$.
+- $k = 20,\ c = -12$ || Hệ số của $x$ ở vế trái là $4k$, không phải $k$.
+- $k = 5,\ c = 3$ || Hằng số bên trái là $4 \cdot (-3) = -12$.
+
+> hl a y
+V Bốn k bằng hai mươi nên k bằng năm. Còn c bằng âm mười hai.
+M $k + c = -7$
+V Cộng lại là âm bảy. Khỏi cần giải x, vì đề đâu có hỏi x.
+V Giờ tới câu no solution. Cẩn thận, có một cái trap rất đẹp.
+?sat 1 H
+Q The equation $a(2x - 5) = 14x - 20$, where $a$ is a constant, has no solution. What is the value of $a$?
+- $4$ || Bạn cho hằng số bằng nhau: $-5a = -20$. Khi đó phương trình có đúng một nghiệm.
++ $7$
+- $14$ || Quên rằng hệ số của $x$ ở vế trái là $2a$.
+- $28$ || Bạn nhân 14 với 2 thay vì chia.
+X Phá ngoặc: $2ax - 5a = 14x - 20$.
+X Vô nghiệm thì hệ số của $x$ bằng nhau: $2a = 14$, nên $a = 7$.
+X Kiểm tra hằng số: $-5(7) = -35 \ne -20$. Đúng là vô nghiệm.
+K No solution: hệ số của x bằng nhau, hằng số khác nhau.
+
+M $2ax - 5a = 14x - 20$
+E No solution means same x-terms, different constants. || Vô nghiệm: cùng hệ số của x, khác hằng số.
+M $2a = 14 \Rightarrow a = 7$
+> ch A x
+V Trap là đáp án bốn. Bốn làm cho hai constant bằng nhau, đúng cái mà mình không muốn.
+M $-5(7) = -35 \ne -20$
+> ch C D x
+> ch B g
+V Check lại: âm ba mươi lăm khác âm hai mươi. Vậy đúng là no solution.
+
+## Solve for what they ask
+V Trick thứ hai của câu hard: đề hỏi một expression, chứ không hỏi x.
+E See the repeated block, and treat it as one thing. || Thấy một cụm lặp lại thì coi nó là một khối.
+?sat 2 X
+Q If $6(4x - 5) + 8 = 2(4x - 5) + 40$, what is the value of $12x - 15$?
+- $8$ || Đây là giá trị của $4x - 5$. Còn phải nhân 3.
+- $\dfrac{13}{4}$ || Đây là $x$, không phải thứ đề hỏi.
++ $24$
+- $32$ || Đây là $4(4x - 5)$, bạn dừng sớm.
+X Đặt $u = 4x - 5$: $6u + 8 = 2u + 40$, nên $4u = 32$ và $u = 8$.
+X $12x - 15 = 3(4x - 5) = 3u = 24$.
+K $12x - 15$ là 3 lần $4x - 5$. Không cần tìm $x$.
+
+V Cụm bốn x trừ năm xuất hiện hai lần. Mình gọi nó là u.
+M $6u + 8 = 2u + 40$
+M $4u = 32 \Rightarrow u = 8$
+> ch A y
+V Dừng ở đây là dính trap A liền.
+M $12x - 15 = 3(4x - 5) = 3u$
+E Twelve x minus fifteen is three times the block. || Mười hai x trừ mười lăm là ba lần khối đó.
+> ch A B D x
+> ch C g
+V Ba nhân tám bằng hai mươi bốn. Mình chưa bao giờ biết x, mà cũng chẳng cần biết.
+C Trước khi giải, **gạch chân cái đề hỏi**, rồi xem nó có phải là **bội của một block** không.
+
+## Recap in English
+N **1.** Same x-terms, different constants: no solution.
+E One. Same x-terms, different constants. No solution. || Cùng hệ số, khác hằng số: vô nghiệm.
+N **2.** Same x-terms, same constants: infinitely many.
+E Two. Same x-terms, same constants. Infinitely many solutions. || Giống cả hai: vô số nghiệm.
+N **3.** Solve for what they ask.
+E Three. Solve for what they ask, not for x. || Tính thứ đề hỏi, không phải x.
+V Bạn giải nhanh sẵn rồi. Giờ chỉ cần đọc question chậm lại một chút.

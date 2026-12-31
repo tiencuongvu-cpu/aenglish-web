@@ -1,0 +1,93 @@
+@id lf-1
+@sk LF
+@sec M
+@lv 1400
+@t Linear functions: hai con số kể một câu chuyện
+@d Giải thích ý nghĩa hệ số, lập hàm từ hai giá trị và dịch chuyển đồ thị.
+
+## Rate and start
+M $f(x) = mx + b$
+V Linear function chỉ có hai con số, nhưng tụi nó kể trọn một câu chuyện.
+E M is the rate. B is the starting value. || m là tốc độ thay đổi, b là giá trị ban đầu.
+Q $W(d) = 180 - 2.5d$ gives the water in a tank, in liters, $d$ days after it was filled.
+? Số $2.5$ có nghĩa là gì?
+- Bể có 2.5 lít nước lúc đầu || Lúc đầu là $W(0) = 180$ lít.
++ Mỗi ngày bể mất 2.5 lít || Đúng: hệ số của $d$ là lượng thay đổi mỗi ngày, dấu trừ là giảm.
+- Sau 2.5 ngày bể cạn || Bể cạn khi $W(d) = 0$, tức là sau 72 ngày.
+
+V Trick là gắn unit vào. Coefficient của d có unit là liter trên một ngày.
+E Two point five liters per day. The word per tells you it is the rate. || Hai phẩy năm lít mỗi ngày. Chữ per báo cho bạn đó là tốc độ.
+R Read every number with its unit. || Đọc mọi con số kèm đơn vị của nó.
+
+## Two values are enough
+V Chỉ cần hai giá trị bất kỳ là dựng được cả function.
+E First the slope, then the starting value. || Trước là độ dốc, sau là giá trị ban đầu.
+?sat 1 H
+Q For the linear function $f$, $f(2) = 17$ and $f(8) = -1$. If $f(c) = 0$, what is the value of $c$?
++ $\dfrac{23}{3}$
+- $23$ || Đây là $f(0)$.
+- $\dfrac{17}{3}$ || Bạn coi $17$ là giá trị ban đầu, nhưng $17 = f(2)$, không phải $f(0)$.
+- $-3$ || Đây là độ dốc.
+X Độ dốc: $\dfrac{-1 - 17}{8 - 2} = -3$.
+X $f(0) = 17 + 3 \cdot 2 = 23$, nên $f(x) = -3x + 23$.
+X $-3c + 23 = 0$, $c = \dfrac{23}{3}$.
+K $f(2) = 17$ là điểm $(2, 17)$. Hỏi $f(c) = 0$ là hỏi chỗ đồ thị cắt trục $x$.
+D Nhập hai điểm vào bảng, bấm hồi quy $y_1 \sim mx_1 + b$, rồi xem chỗ cắt trục $x$.
+
+M $m = \dfrac{-1 - 17}{8 - 2} = -3$
+V Từ hai lên tám là sáu bước, giá trị giảm mười tám. Vậy mỗi bước giảm ba.
+M $f(0) = 17 + 6 = 23$
+V Đi ngược hai bước để về không: mười bảy cộng sáu là hai mươi ba.
+M $-3c + 23 = 0$
+M $c = \dfrac{23}{3}$
+> ch C x
+V Trap C coi mười bảy là starting value. Nhưng đó là giá trị tại hai, không phải tại không.
+> ch B D x
+> ch A g
+E The starting value is f of zero, not the first number you see. || Giá trị ban đầu là f(0), không phải con số đầu tiên bạn thấy.
+
+## Moving a line
+G x=-6..6 y=-6..8 lx=2 ly=2 alt=Đồ_thị_f_và_g
+fn !f b | 1.5*x+5
+fn g r | 1.5*x+1
+pt z r | -0.6667,0 | ? | 10,18
+
+M $g(x) = f(x + 2) - 7$
+V Câu cực khó sẽ bắt bạn shift cái graph. Số nằm trong ngoặc thì shift ngang, mà nó đi ngược với trực giác của mình.
+E Inside the parentheses, plus two means left two. || Trong ngoặc, cộng hai nghĩa là sang trái hai.
+E Outside, minus seven means down seven. || Bên ngoài, trừ bảy nghĩa là xuống bảy.
+> show g
+V Cách an toàn nhất là đừng tưởng tượng, mà substitute thẳng vào formula.
+> show z
+?sat 2 X
+Q The graph of the linear function $f$ has slope $\dfrac{3}{2}$ and y-intercept $(0, 5)$. The function $g$ is defined by $g(x) = f(x + 2) - 7$. What is the x-intercept of the graph of $g$?
+- $(1, 0)$ || Số 1 là y-intercept của $g$.
+- $\left(\dfrac{10}{3}, 0\right)$ || Bạn dịch sang phải: dùng $f(x - 2)$.
+- $\left(-\dfrac{10}{3}, 0\right)$ || Đây là x-intercept của $f$, chưa dịch.
++ $\left(-\dfrac{2}{3}, 0\right)$
+X $f(x) = \dfrac{3}{2}x + 5$.
+X $g(x) = \dfrac{3}{2}(x + 2) + 5 - 7 = \dfrac{3}{2}x + 1$.
+X $g(x) = 0$ khi $x = -\dfrac{2}{3}$.
+K Viết $f$ ra trước, rồi thay $x + 2$ vào chỗ của $x$.
+
+M $f(x) = \dfrac{3}{2}x + 5$
+E Replace x with x plus two. || Thay x bằng x + 2.
+M $g(x) = \dfrac{3}{2}(x + 2) + 5 - 7$
+V Ba phần hai nhân hai bằng ba. Ba cộng năm trừ bảy bằng một.
+M $g(x) = \dfrac{3}{2}x + 1$
+> ch A y
+V Một là y-intercept. Mà đề hỏi x-intercept cơ.
+M $x = -\dfrac{2}{3}$
+> ch A B C x
+> ch D g
+V Cho g bằng không, x bằng âm hai phần ba.
+C Gặp shift thì **viết function gốc ra, rồi substitute**. Đừng đoán trái phải.
+
+## Recap in English
+N **1.** Rate has the word "per".
+E One. The rate has the word per. || Tốc độ đi với chữ per.
+N **2.** The starting value is $f(0)$.
+E Two. The starting value is f of zero. || Giá trị ban đầu là f(0).
+N **3.** To shift a graph, substitute.
+E Three. To shift a graph, substitute. || Dịch đồ thị thì thay vào công thức.
+V Gắn unit cho mọi con số, thì câu interpretation sẽ thành câu ăn điểm.

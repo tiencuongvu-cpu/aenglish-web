@@ -1,7 +1,5 @@
 import { Suspense } from "react";
 import AppHeader from "@/components/AppHeader";
-import AdminFrame from "@/components/andsat/AdminFrame";
-import { isAdsat } from "@/lib/andsat/site";
 import AdminNav from "@/components/admin/AdminNav";
 import { requireRole } from "@/lib/auth";
 import { loadMarketingTaskRows } from "@/lib/growth/marketing-data";
@@ -13,7 +11,6 @@ export const metadata = { title: { default: "Admin", template: "%s · Admin · A
 
 /** Every admin page shares this frame: the header and the menu on the left. */
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
-  if (await isAdsat()) return <AdminFrame>{children}</AdminFrame>;
   const { supabase, profile } = await requireRole("admin");
   const [{ count: drafts }, { count: msgs }, { count: waiting }, regs, research, marketing] = await Promise.all([
     supabase.from("posts").select("id", { count: "exact", head: true }).eq("published", false),

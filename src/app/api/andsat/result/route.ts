@@ -5,6 +5,7 @@
 import { NextResponse } from "next/server";
 import { markResult, readItem } from "@/lib/andsat/engine";
 import { getSessionProfile } from "@/lib/auth";
+import { belongs } from "@/lib/school";
 import { handIn } from "@/lib/ielts-tasks";
 import { logStudy } from "@/lib/progress/study";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
@@ -24,8 +25,9 @@ export async function POST(req: Request) {
   const r = body && markResult(body);
   if (!r) return no("This set can't be marked.", 400);
   const admin = createAdminClient();
-  const { data: me } = await admin.from("profiles").select("role, status").eq("id", user.id).maybeSingle();
+  const { data: me } = await admin.from("profiles").select("*").eq("id", user.id).maybeSingle();
   if (!me || me.status === "rejected") return no("This account is closed.", 403);
+  if (!belongs(me, "adsat")) return no("Please sign in.", 401);
 
   // The class task it answers: the student must be in that class and the set must be the one the teacher chose.
   let task: { id: string; max: number } | null = null;

@@ -14,6 +14,8 @@ export type FxProfile = {
   role: "admin" | "teacher" | "student";
   status: "active" | "pending" | "rejected";
   bio: string;
+  /** Only on ADSAT's people (update 040); everyone else belongs to Aenglish. */
+  school?: "aenglish" | "adsat";
 };
 
 const T = (n: number) => `d0000000-0000-4000-8000-00000000000${n}`;
@@ -53,6 +55,17 @@ export const FX_PROFILES: FxProfile[] = [
   { id: S(52), email: "khoa.nguyen@demo.aenglish.online", username: null, full_name: "Nguyễn Đăng Khoa", role: "student", status: "pending", bio: "" },
   // Signed up on /join and approved as a free learner: active, in no class.
   { id: S(53), email: "tam.phan@demo.aenglish.online", username: null, full_name: "Phan Thanh Tâm", role: "student", status: "active", bio: "" },
+];
+
+/** ADSAT has its own teachers and students (Vu, 31 Dec 2026). Demo mode only: not part of supabase/demo-data.sql. */
+const AT = (n: number) => `d4000000-0000-4000-8000-00000000000${n}`;
+const adsatStudent = (n: number, username: string, full_name: string): FxProfile => ({ id: `d5000000-0000-4000-8000-00000000000${n}`, email: null, username, full_name, role: "student", status: "active", bio: "", school: "adsat" });
+export const FX_ADSAT: FxProfile[] = [
+  { id: AT(1), email: "lan@demo.adsat", username: null, full_name: "Đỗ Ngọc Lan", role: "teacher", status: "active", bio: "Giáo viên Toán, SAT 1560.", school: "adsat" },
+  adsatStudent(1, "nam.adsat", "Vũ Hoài Nam"),
+  adsatStudent(2, "thao.adsat", "Trịnh Phương Thảo"),
+  adsatStudent(3, "duy.adsat", "Lâm Khánh Duy"),
+  { id: "d5000000-0000-4000-8000-000000000009", email: "vy@demo.adsat", username: null, full_name: "Cao Tường Vy", role: "student", status: "pending", bio: "", school: "adsat" },
 ];
 
 export const C1 = "dc000000-0000-4000-8000-000000000001";

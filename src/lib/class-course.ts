@@ -10,6 +10,8 @@ export const OTHER_CLASS = "NONE";
 export const DSAT_COURSES = { S15: "ADSAT Basic 1400", S16: "ADSAT Intensive 1600" } as const;
 export type DsatCourse = keyof typeof DSAT_COURSES;
 export const isDsat = (v: unknown): v is DsatCourse => typeof v === "string" && Object.hasOwn(DSAT_COURSES, v);
+/** The ADSAT course of a class: set by the admin, or picked by the teacher and waiting for the admin. */
+export const classDsat = (c: { course?: string | null; course_request?: string | null }): DsatCourse | null => (isDsat(c.course) ? c.course : !c.course && isDsat(c.course_request) ? c.course_request : null);
 export const dsatName = (v: unknown) => (isDsat(v) ? DSAT_COURSES[v] : null);
 
 export const isCourseCode = (v: unknown): v is CourseCode => typeof v === "string" && (COURSE_CODES as readonly string[]).includes(v);

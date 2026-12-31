@@ -37,7 +37,7 @@ async function findAccount(v: string): Promise<string | null> {
 
 export async function requestPasswordReset(_prev: unknown, formData: FormData): Promise<Result> {
   const v = String(formData.get("login") ?? "").trim().toLowerCase().slice(0, 254);
-  const dsat = formData.get("site") === "andsat";
+  const asked = formData.get("site") === "andsat";
   if (!v) return { error: "Type your email or username." };
   if (DEMO) return { ok: `Demo mode: no email is sent. ${SAME}` };
   // Per visitor as well as per account (below), so nobody can use this form to send lots of emails.
@@ -49,7 +49,9 @@ export async function requestPasswordReset(_prev: unknown, formData: FormData): 
     const since = new Date(Date.now() - 3600_000).toISOString();
     const { count } = await admin.from("password_reset_log").select("id", { count: "exact", head: true }).eq("user_id", id).gte("sent_at", since);
     if ((count ?? 0) >= PER_HOUR) return { ok: SAME };
-    const [{ data: u }, { data: p }] = await Promise.all([admin.auth.admin.getUserById(id), admin.from("profiles").select("full_name, username, contact_email").eq("id", id).maybeSingle()]);
+    const [{ data: u }, { data: p }] = await Promise.all([admin.auth.admin.getUserById(id), admin.from("profiles").select("*").eq("id", id).maybeSingle()]);
+    // The link and the email are the account's own school's, whichever page it was asked on.
+    const dsat = p?.school && p.role !== "admin" ? p.school === "adsat" : asked;
     const authEmail = u?.user?.email ?? null;
     const to = contactEmailOf(p as { contact_email?: string | null } | null, authEmail);
     if (!authEmail || !to || !mailReady()) return { ok: SAME };

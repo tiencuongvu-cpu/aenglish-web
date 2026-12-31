@@ -48,6 +48,13 @@ const STUDENT_PRACTICE: Step[] = [
     href: "/points",
     link: "How points work",
   },
+  {
+    title: "Put the app on your phone or computer",
+    text: "The free Aenglish app opens straight on this dashboard. It works on Android, iPhone, iPad, Mac and Windows, with the same account.",
+    vi: { title: "Cài app lên điện thoại hoặc máy tính", text: "App Aenglish miễn phí, mở thẳng vào trang này. App dùng được trên Android, iPhone, iPad, Mac và Windows, với cùng một tài khoản." },
+    href: "/get-app",
+    link: "Download the app",
+  },
 ];
 
 const STUDENT_CLASS: Step[] = [
@@ -124,6 +131,7 @@ const GUIDES: Record<GuideRole, Guide> = {
       { title: "Prepare with teaching resources", text: "Your teacher's books, lesson plans, answer keys, homework books and course schedules, to read online or download, with your own courses first.", href: "/teacher/resources", link: "Teaching resources" },
       { title: "Follow each student", text: "A student's page shows their progress, an AI summary you can edit, your notes, points you can give, and a private link to share with parents." },
       { title: "Fees and your pay", text: "Your Fees page shows bills in your classes and your pay. When a class has more than one teacher, cô An sets each teacher's share.", href: "/teacher/fees", link: "Fees and pay" },
+      { title: "Share the app", text: "The free Aenglish app opens straight on the dashboard, on Android, iPhone, iPad, Mac and Windows. Send your students the link to the download page.", href: "/get-app", link: "Download the app" },
     ],
   },
   admin: {

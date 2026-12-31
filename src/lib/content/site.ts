@@ -87,6 +87,10 @@ export const FAQ = [
     a: "Yes. Lessons, books, homework, tests and feedback are all online, so you can study on your phone or laptop wherever you are. Every book can also be downloaded as a PDF.",
   },
   {
+    q: "Is there an app?",
+    a: "Yes, and it is free. Choose Download the app at the bottom of any page: Android phones download a small file, iPhone, iPad and Mac add the app from Safari, and Windows computers install it from Chrome or Edge. You sign in with the same account, and your progress is the same in the app and on the website.",
+  },
+  {
     q: "I'm a teacher. Can I teach with Aenglish?",
     a: "Yes! Apply on the Teach with us page. After the admin approves your profile you can create classes, set work, give feedback and use the News Lessons.",
   },

@@ -97,7 +97,7 @@ export const DEFAULT_SETTINGS: Settings = {
     highlight: "progress",
     subline:
       "Online courses with your own teacher: Core English from A1 to C2, Academic IELTS up to Band 8+ and Grade 10 Entrance English. Free for everyone: a level check, IELTS practice with detailed marking and two new News Lessons every week. Your dashboard shows exactly how you are improving.",
-    ticker: ["Free level check, with your result straight away", "New: Grade 10 Entrance English, with 6 full mock exams", "New: six Academic IELTS books, free for members", "New: free IELTS practice with lessons, practice and full mock tests", "Feed the pig in Pig Talk and get into the Hall of Fame"],
+    ticker: ["Free level check, with your result straight away", "New: the free Aenglish app for phones, tablets and computers", "New: Grade 10 Entrance English, with 6 full mock exams", "New: six Academic IELTS books, free for members", "New: free IELTS practice with lessons, practice and full mock tests", "Feed the pig in Pig Talk and get into the Hall of Fame"],
   },
   faq: clone(FAQ) as unknown as Faq,
   word: { ...clone(WORD_OF_THE_WEEK), custom: false, until: "" },

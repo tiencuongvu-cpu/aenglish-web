@@ -1,6 +1,7 @@
 import AnAvatar from "@/components/AnAvatar";
 import { PosTag, PronPair } from "@/components/dictionary/DictLine";
 import { lookup } from "@/lib/dictionary";
+import AppPromo from "@/components/AppPromo";
 import BookPromo from "@/components/BookPromo";
 import PromoBanner from "@/components/PromoBanner";
 import HomeTV from "@/components/tv/HomeTV";
@@ -494,6 +495,13 @@ export default async function Home() {
                 <p className="mt-1.5 text-sm leading-6">Very fluent and natural. Great use of linking phrases. Work on stress in longer words.</p>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* THE APP */}
+        <section className="pb-20 [@media(display-mode:standalone)]:hidden">
+          <div className="container-x">
+            <AppPromo />
           </div>
         </section>
 

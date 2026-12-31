@@ -20,7 +20,7 @@ P The first printing of the novel sold only four hundred ______ the second, issu
 - copies, and, || Thừa dấu phẩy sau liên từ.
 E Trước và sau chỗ trống đều là câu đầy đủ, không có liên từ nối: dùng chấm phẩy. Thử thay bằng dấu chấm, nếu cả hai bên vẫn đứng được thì chấm phẩy đúng.
 #BOU M
-P Sailors once steered by the stars on clear ______ on cloudy ones, they relied on a compass and a good memory.
+P Finding the way at sea was once a matter of skill. Sailors once steered by the stars on clear ______ on cloudy ones, they relied on a compass and a good memory.
 + nights;
 - nights, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
 - nights || Hai câu đầy đủ dính liền nhau: lỗi run-on.
@@ -41,14 +41,14 @@ P What the committee had approved was a ______ what the contractor built, to eve
 - footbridge, and, || Thừa dấu phẩy sau liên từ.
 E Trước và sau chỗ trống đều là câu đầy đủ, không có liên từ nối: dùng chấm phẩy. Thử thay bằng dấu chấm, nếu cả hai bên vẫn đứng được thì chấm phẩy đúng.
 #BOU H
-P The physicist never sought attention for her ______ indeed, she mentioned it to her own family only when a reporter telephoned. Her sister is said to have learned of it from the front page of a newspaper.
+P The physicist never sought attention for her ______ indeed, she mentioned it to her own family only when a reporter telephoned. The reporter found her kitchen table covered with drawings that no one had ever asked to see.
 + discovery;
 - discovery, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
 - discovery || Hai câu đầy đủ dính liền nhau: lỗi run-on.
 - discovery, and, || Thừa dấu phẩy sau liên từ.
 E Trước và sau chỗ trống đều là câu đầy đủ, không có liên từ nối: dùng chấm phẩy. Thử thay bằng dấu chấm, nếu cả hai bên vẫn đứng được thì chấm phẩy đúng.
 #BOU H
-P Some of the island's birds arrive in April and leave in ______ others, among them the small gray owl, never leave at all.
+P Some of the island's birds arrive in April and leave in ______ others, among them the small gray owl, never leave at all. The owl survives the winter by hunting mice beneath the snow.
 + August;
 - August, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
 - August || Hai câu đầy đủ dính liền nhau: lỗi run-on.
@@ -349,7 +349,7 @@ P Beneath the floorboards of the old school ______ hundreds of letters that had 
 - has been || Chủ ngữ là hundreds of letters, số nhiều, đứng sau động từ, nên động từ không hợp về số hoặc thì.
 E Tìm chủ ngữ thật: hundreds of letters, số nhiều, đứng sau động từ. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
 #FSS H
-P The museum's newest gallery holds six works on loan from a private collection. Neither the paintings nor the frame that surrounds them ______ been insured. Until this is done, the room will stay closed to the public.
+P The museum's newest gallery holds six small paintings, set in a single carved frame, that belong to a private collector. Neither the paintings nor the frame that surrounds them ______ been insured. Until this is done, the room will stay closed to the public.
 + has
 - have || Chủ ngữ là the frame, danh từ gần động từ nhất sau nor, số ít, nên động từ không hợp về số hoặc thì.
 - are || Chủ ngữ là the frame, danh từ gần động từ nhất sau nor, số ít, nên động từ không hợp về số hoặc thì.
@@ -496,7 +496,7 @@ P Running to catch the last ferry, ______ He did not notice until the boat had l
 - it was the envelope that Tomas dropped. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
 E Ngay sau dấu phẩy phải là Tomas: người đang chạy.
 #FSS H
-P Several kinds of foxes live in the Sahara, where the sand can become hot enough to burn. Unlike the desert's other foxes, ______
+P Several kinds of foxes live in the Sahara, where the sand can become hot enough to burn. Unlike the desert's other foxes, ______ Zoologists think that this helps it to cross the dunes at midday.
 + the fennec has fur on the soles of its feet.
 - the soles of the fennec's feet are covered with fur. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
 - there is fur on the soles of the fennec's feet. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
@@ -671,7 +671,7 @@ P The chemist had not set out to invent a glue. ______ she had been trying to ma
 - In addition, || Báo hiệu thêm ý cùng chiều, không khớp quan hệ giữa hai câu này.
 E Câu trước phủ định, câu sau nêu điều trái ngược mới là thật.
 #TRA H
-P Reviewers complained that the exhibition was poorly lit. ______ several of them were unable to read the labels beside the smallest paintings. The museum replied that strong light would damage the paper, but it agreed to print larger labels.
+P Reviewers complained about the way in which the exhibition was lit. ______ several of them wrote that the labels beside the smallest paintings could not be read. The museum replied that strong light would damage the paper, but it agreed to print larger labels.
 + Specifically,
 - Nevertheless, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
 - Consequently, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
@@ -755,7 +755,7 @@ P The vaccine must be kept cold at every stage of its journey; even an hour in t
 - imagine || imagine = tưởng tượng: không khớp manh mối của câu.
 E Manh mối: cấu trúc render something useless. render = làm cho trở nên.
 #WIC M
-P The two had never met, and they were questioned in separate rooms. The two witnesses' stories ______ on every point, even on the color of the driver's gloves. The police concluded that both were telling the truth about what they had seen.
+P Two people had seen the robbery from opposite ends of the street. They had never met, and they were questioned in separate rooms. The two witnesses' stories ______ on every point, even on the color of the driver's gloves. The police concluded that both were telling the truth.
 + coincided
 - collided || collided = va chạm: không khớp manh mối của câu.
 - expanded || expanded = mở rộng: không khớp manh mối của câu.
@@ -797,7 +797,7 @@ P The bird's gray feathers are nearly ______ from the bark on which it rests; mo
 - absent || absent = vắng mặt: không khớp manh mối của câu.
 E Manh mối: người đi ngang không nhận ra. indistinguishable = không phân biệt được.
 #WIC M
-P Her paper had reported that a common salt could make the metal conduct electricity at room temperature. The scientist's results could not be ______: three other laboratories followed her procedure and found nothing. The journal that had printed the paper withdrew it the next year.
+P A physicist announced that she had made ordinary clay conduct electricity at room temperature. The scientist's results could not be ______: three other laboratories followed her procedure and found nothing. The journal that had printed her paper withdrew it the next year.
 + replicated
 - published || published = công bố: không khớp manh mối của câu.
 - summarized || summarized = tóm tắt: không khớp manh mối của câu.
@@ -818,7 +818,7 @@ P Young writers often imagine that editing means changing an author's style. A g
 - grammatical || grammatical = đúng ngữ pháp: không khớp manh mối của câu.
 E Manh mối: chỉ bỏ câu không có tác dụng. superfluous = thừa.
 #WIC H
-P Interviewers dreaded him, since most of their questions were met with a nod. The actor, ______ in private, became on stage a man who could not be silenced.
+P Interviewers dreaded meeting Tomas Reil, since most of their questions were answered with a nod. The actor, ______ in private, became on stage a man who could not be silenced.
 + taciturn
 - flamboyant || flamboyant = phô trương: không khớp manh mối của câu.
 - wealthy || wealthy = giàu có: không khớp manh mối của câu.
@@ -907,7 +907,7 @@ P The philosopher's prose is difficult, but its difficulty is not ______; each k
 + gratuitous
 - apparent || apparent = thấy rõ: không khớp manh mối của câu.
 - instructive || instructive = có tính giáo dục: không khớp manh mối của câu.
-- deliberate || deliberate = có chủ ý: không khớp manh mối của câu.
+- unavoidable || unavoidable = không tránh được: không khớp manh mối của câu.
 E Manh mối: câu khó ấy hóa ra là cách nói giản dị nhất có thể. gratuitous = vô cớ, không cần thiết.
 K Che bốn đáp án, dịch câu bằng lời mình và tự điền một từ tiếng Việt. Manh mối quyết định nằm ở phần sau dấu câu giữa câu.
 #WIC X

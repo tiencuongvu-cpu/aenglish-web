@@ -62,7 +62,7 @@ P My grandmother always makes her fish soup a day before the guests arrive. The 
 - it was tasting it || Thừa it, sai cấu trúc.
 E So sánh vị hôm nay với hôm qua: it (the soup) did (tasted).
 #FSS M
-P A collection of letters written by the two sisters during the war ______ recently discovered in the wall of a farmhouse. The house had changed owners four times, and none of them had noticed that one of the boards was loose.
+P A collection of letters written by the two sisters during the war ______ recently discovered in the wall of a farmhouse. The house had changed owners four times, and none of the owners had noticed that one of the boards was loose.
 + was
 - were || Số nhiều; chủ ngữ là a collection.
 - have been || Số nhiều.
@@ -104,7 +104,7 @@ P The guide explained that the cave, together with the tunnels that lead to it, 
 - are || Số nhiều và sai thì.
 E Chủ ngữ là the cave. "Together with the tunnels" nằm giữa hai phẩy, bỏ đi khi chia động từ.
 #FSS M
-P The chef prefers vegetables that are grown nearby to ______ shipped from other countries. They cost a little more, she admits, but they reach her kitchen on the day that they are picked.
+P The chef prefers vegetables that are grown nearby to ______ shipped from other countries. The local ones cost a little more, she admits, but they reach her kitchen on the day that they are picked.
 + those
 - that || Số ít; vegetables là số nhiều.
 - them || Them không nhận bổ ngữ "shipped from..." phía sau.
@@ -132,7 +132,7 @@ P The city has more bicycles than cars, yet its streets ______ almost entirely f
 - still designs || Số ít, và đường không tự thiết kế.
 E Chủ ngữ streets số nhiều, bị thiết kế: are designed.
 #FSS M
-P Trained as a chemist, Rachel Fuller Brown spent years ______ for a safe cure for fungal infections before she and Elizabeth Hazen found one in soil.
+P Trained as a chemist, Rachel Fuller Brown spent years ______ for a safe cure for fungal infections before she and Elizabeth Hazen found one in soil. They named it nystatin, after the New York State laboratories where Brown worked.
 + searching
 - to search || Spend + thời gian + V-ing, không dùng to V.
 - searched || Hai động từ chia trong một mệnh đề mà không có liên từ.
@@ -188,7 +188,7 @@ P The house had belonged to an instrument maker who died in 1962. Hanging from t
 - repairs were needed by dozens of violins. || "Repairs" không treo được.
 E Thứ treo trên trần phải đứng ngay sau dấu phẩy: dozens of violins.
 #FSS H
-P A museum in Vienna lets visitors hear two pianists play the same short piece. What makes the two recordings so different ______ not the notes, which are the same, but the silences between them.
+P A museum in Vienna lets visitors listen to recordings of two pianists playing the same short piece. What makes the two recordings so different ______ not the notes, which are the same, but the silences between them.
 + is
 - are || Bẫy: recordings, notes, silences đều số nhiều nhưng chủ ngữ là cả mệnh đề What...
 - have been || Số nhiều.
@@ -272,7 +272,7 @@ P Because the enzyme works only at low temperatures, researchers keep samples on
 - transfers || Số ít, thiếu liên từ.
 E Cụm V-ing sau phẩy bổ nghĩa cho cách làm của researchers.
 #FSS H
-P The poet kept every version of her work, so readers can follow her as she cut line after line. Of the two drafts, the second is the ______, though it says nearly everything that the first one does.
+P The poet kept two drafts of her best-known poem, so readers can see exactly which lines she cut. Of the two drafts, the second is the ______, though it says nearly everything that the first one does.
 + shorter
 - shortest || So sánh nhất cần từ ba thứ trở lên.
 - more short || Tính từ ngắn thêm -er.

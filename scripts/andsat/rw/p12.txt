@@ -55,7 +55,7 @@ P The recipe is simple, but it takes ______ the dough has to rest overnight befo
 - time, and, || Thừa phẩy sau and.
 E Mệnh đề sau giải thích vì sao mất thời gian. Hai chấm được phép đứng trước một câu đầy đủ mang tính giải thích.
 #BOU E
-P The singer thanked her ______ her teacher, and the three friends who had driven all night to hear her. The four of them were sitting in the front row, and she asked them to stand.
+P The singer thanked her ______ her teacher, and the three friends who had driven all night to hear her. The five of them were sitting in the front row, and she asked them to stand.
 + mother,
 - mother; || Danh sách đơn giản dùng phẩy, không dùng chấm phẩy.
 - mother: || Hai chấm sẽ biến phần sau thành lời giải thích về người mẹ.

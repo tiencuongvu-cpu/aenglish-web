@@ -18,7 +18,7 @@ H|The treatment works quickly and has few side effects. ______ it is so expensiv
 H|The studio's early films were made with borrowed cameras, unpaid actors, and no script. ______ they have a freshness that its later, costlier films never recovered.|Even so,|Specifically,|Accordingly,|Afterward,
 H|The senator opposed the bill in committee, in the press, and on the floor. ______ when the final vote was called, she raised her hand in favor.|Yet,|Thus,|Indeed,|Similarly,
 H|The chemist had not set out to invent a glue. ______ she had been trying to make a coating to which nothing would stick.|On the contrary,|As a result,|For example,|In addition,
-H|Reviewers complained that the exhibition was poorly lit. ______ several of them were unable to read the labels beside the smallest paintings.|Specifically,|Nevertheless,|Consequently,|Meanwhile,
+H|Reviewers complained about the way in which the exhibition was lit. ______ several of them wrote that the labels beside the smallest paintings could not be read.|Specifically,|Nevertheless,|Consequently,|Meanwhile,
 H|The estimate assumes that rainfall will remain at its present level. ______ if the climate grows drier, the reservoir will empty much sooner.|Conversely,|Likewise,|For example,|In addition,
 H|The new catalog lists every coin in the collection by date. ______ it is the first to record where each coin was found.|More important,|In contrast,|As a result,|In other words,
 H|Volunteers were told that the pill contained no medicine at all. ______ more than half reported that their headaches improved after they took it.|Nonetheless,|Accordingly,|In other words,|Moreover,

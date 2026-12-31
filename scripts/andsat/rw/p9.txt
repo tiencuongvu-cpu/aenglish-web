@@ -71,7 +71,7 @@ Q Which finding, if true, would most directly support Raman's hypothesis?
 - When the water grew warmer, damselfish and algae were both found at greater depths than before. || Nói về nhiệt độ.
 E Có cá thì loại tảo "cỏ dại" không mọc; bỏ cá đi thì chúng lan ra: chính cá đã dọn.
 #COT M
-P Eleven paintings of quiet interiors, all made between 1650 and 1670, have long been credited to a single unknown artist. No signature appears on any of them. Art historian Nils Aberg contends that the painter known as the Master of the Blue Room was not one person but a workshop of several artists.
+P Eleven paintings of quiet interiors, all made between 1650 and 1670, have long been credited to a single unknown artist, the Master of the Blue Room. No signature appears on any of them. Art historian Nils Aberg contends that the Master was not one person but a workshop of several artists.
 Q Which finding, if true, would most directly support Aberg's contention?
 + Brushstrokes in the paintings are of three distinct types, one of them made by a left-handed painter.
 - Brushstrokes in the paintings are unusually fine, suggesting that a great deal of time was spent on them. || Tỉ mỉ thì một người cũng làm được.
@@ -95,7 +95,7 @@ Q Which result, if true, would most directly support Aydin's argument?
 - The classmates who knew the students well noticed the shirt more often than those who did not. || Nói về mức quen biết.
 E "Overestimate" cần hai con số: đoán (một nửa) lớn hơn thật (một phần tư).
 #COT M
-P The stone bridge at Oster has crossed the same narrow river since about 1240. No document records who paid for it or why. A historian claims that the medieval bridge at Oster was built mainly to serve pilgrims and not, as has been thought, to serve merchants.
+P The stone bridge at Oster has crossed the same narrow river since about 1240. No document records who paid for it or why. A historian claims that the bridge was built mainly to serve pilgrims and not, as has been thought, to serve merchants.
 Q Which finding, if true, would most directly support the historian's claim?
 + The bridge lies on the road to a shrine and is far from any of the towns that held markets.
 - The bridge was wide enough to allow two loaded wagons to pass each other at the same time. || Hợp với thương nhân hơn.
@@ -119,7 +119,7 @@ Q Which quotation from a novel by Petrossian would best support the scholar's ar
 - "On the table lay a knife, a lemon, and a blue cup, arranged as if someone were about to paint them." || Đồ vật không mang ý chính trị.
 E Cần cả hai: đồ vật thường (đồng xu nhẹ đi) và ý chính trị (tiền mất giá, bộ trưởng).
 #COT M
-P Hundreds of stone figures, some weighing more than ten tons, stand many kilometers from the quarry in which they were carved. Researchers hypothesize that the giant statues on one island were moved upright, "walking" from side to side with the help of ropes, rather than being dragged on their backs.
+P On one island, hundreds of giant stone statues, some weighing more than ten tons, stand many kilometers from the quarry in which they were carved. Researchers hypothesize that the statues were moved upright, "walking" from side to side with the help of ropes, rather than being dragged on their backs.
 Q Which finding, if true, would most directly support the researchers' hypothesis?
 + Statues abandoned along the roads have bases worn at the edges, as if they had been rocked.
 - Statues abandoned along the roads are somewhat smaller than those that reached the coast. || Kích thước không cho biết cách di chuyển.
@@ -167,7 +167,7 @@ Q Which finding, if true, would most directly support Mensah's claim?
 - Infants who heard new words began to use the same tone when they spoke later. || Bắt chước giọng, không phải học từ.
 E "Learn words" đo bằng nhận ra từ sau một tuần, không đo bằng thời gian nhìn.
 #COT M
-P Varga left no letters about the Third Sonata, which he finished in the winter of 1911, and its first page names no performer. A music scholar argues that the composer Tomas Varga wrote his Third Sonata with a particular pianist, Klara Weiss, in mind.
+P The composer Tomas Varga left no letters about his Third Sonata, which he finished in the winter of 1911, and its first page names no performer. A music scholar argues that Varga wrote the sonata with a particular pianist, Klara Weiss, in mind.
 Q Which finding, if true, would most directly support the scholar's argument?
 + The sonata avoids wide stretches in the left hand, which Weiss had injured the year before.
 - The sonata was performed by Weiss and by several other pianists in the year it appeared. || Nhiều người cùng chơi, không cho thấy viết riêng.
@@ -191,7 +191,7 @@ Q Which finding, if true, would most directly support the sociologist's claim?
 - Trust fell in several blocks after the residents argued about who should be allowed to use the garden on weekends. || Cho thấy tác động ngược.
 E Bốc thăm bảo đảm hai nhóm ban đầu như nhau, nên niềm tin tăng là do khu vườn.
 #COT H
-P The lowest layers of the site are full of the bones of cod and herring, while the highest layers contain almost none. Archaeologist Miriam Sato argues that the people of a coastal settlement stopped eating fish not because fish became scarce but because eating it came to be seen as a mark of poverty.
+P In the remains of a coastal settlement, the lowest layers are full of the bones of cod and herring, while the highest contain almost none. Archaeologist Miriam Sato argues that the people stopped eating fish not because fish became scarce but because eating it came to be seen as a mark of poverty.
 Q Which finding, if true, would most strongly support Sato's argument?
 + Fish bones vanish first from the largest houses, while nets and hooks remain common throughout the settlement.
 - Fish bones become less common in every house at the same time that nets and hooks disappear from the settlement. || Hợp với cả việc cá hiếm đi, không phân biệt được.
@@ -207,7 +207,7 @@ Q Which quotation from "The Tenant" most effectively illustrates the critic's cl
 - "I was told by the landlord that the people upstairs had once complained about the noise that I made." || Không nói thái độ của anh ta.
 E Nói "không để ý" mà biết chính xác giờ tắt đèn và ngoại lệ thứ Sáu.
 #COT H
-P One small area of the brain becomes active within a fifth of a second when a person looks at a face. Some researchers doubt that faces are what it detects. Neuroscientist Paul Oduya claims that the brain region he studies responds to faces themselves and not merely to round shapes with features arranged in a certain way.
+P One small region of the brain becomes active within a fifth of a second when a person looks at a face. Some researchers doubt that faces are what it detects. Neuroscientist Paul Oduya claims that the region responds to faces themselves and not merely to round shapes with features arranged in a certain way.
 Q Which finding, if true, would most strongly support Oduya's claim?
 + The region was active when viewers saw a pattern as a face and quiet when they saw the same pattern as a vase.
 - The region was active when viewers saw a face and also when they saw a clock with two dials above a slot. || Đồng hồ có hình giống mặt: ủng hộ giả thuyết bị bác.
@@ -215,7 +215,7 @@ Q Which finding, if true, would most strongly support Oduya's claim?
 - The region was quiet when viewers saw a square, a tree, or a word printed in letters of a similar size. || Các hình này không tròn, không thử được giả thuyết đối thủ.
 E Cùng một hình, chỉ khác cách người xem hiểu: vùng não theo "khuôn mặt", không theo hình dạng.
 #COT H
-P Listeners remembered the speech for the rest of their lives. Its author always said that the words had come to him as he stood up. Historian Dieter Voss argues that a famous 1848 speech was not improvised, as its author claimed, but carefully prepared.
+P Those who heard the politician's famous speech of 1848 remembered it for the rest of their lives. He always said that the words had come to him as he stood up. Historian Dieter Voss argues that the speech was not improvised, as its author claimed, but carefully prepared.
 Q Which finding, if true, would most strongly support Voss's argument?
 + A letter written by the speaker two weeks earlier quotes three of the speech's best-known sentences.
 - A newspaper report printed the day after the speech praised how smoothly the words had been delivered. || Trôi chảy cũng có thể do tài ứng khẩu.
@@ -271,7 +271,7 @@ Q Which finding, if true, would most strongly support the psychologist's proposa
 - Readers who rated the statements as true were more likely than others to remember them on the next day. || Đo trí nhớ.
 E Phải có người ĐÃ biết mà vẫn bị ảnh hưởng.
 #COT H
-P In 1880, Arden was a market town of four thousand people. Twenty years later, its population had nearly doubled. An economist claims that the opening of a new railway caused the town of Arden to grow, and that Arden would not have grown as quickly without it.
+P In 1880, Arden was a market town of four thousand people. Twenty years later, its population had nearly doubled. An economist claims that the opening of a new railway caused this growth and that the town would not have grown as quickly without it.
 Q Which finding, if true, would most seriously weaken the economist's claim?
 + A neighboring town that resembled Arden but was never reached by the railway grew just as quickly.
 - A neighboring town that was reached by the railway in the same year grew even more quickly than Arden. || Ủng hộ tác dụng của đường sắt.
@@ -279,7 +279,7 @@ Q Which finding, if true, would most seriously weaken the economist's claim?
 - The railway carried more goods than passengers during the first ten years in which it served Arden. || Chở gì không quyết định nguyên nhân.
 E Câu hỏi là WEAKEN. Nơi giống Arden, không có đường sắt, vẫn lớn nhanh như vậy: đường sắt không phải nguyên nhân cần thiết.
 #COT H
-P After a fight, a third chimpanzee will often approach the animal that lost and put an arm around it. Primatologist Ken Amari claims that when a chimpanzee comforts another that has lost a fight, it is responding to the other's distress and not simply seeking contact for itself.
+P After a fight, a third chimpanzee will often approach the animal that lost and put an arm around it. Primatologist Ken Amari claims that the chimpanzee offering comfort is responding to the other's distress and not simply seeking contact for itself.
 Q Which finding, if true, would most strongly support Amari's claim?
 + Chimpanzees approached losers that were screaming far more often than losers that sat quietly.
 - Chimpanzees approached losers more often than they approached the winners of the same fights. || Kẻ thua có thể chỉ an toàn hơn để lại gần.

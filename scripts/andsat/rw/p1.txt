@@ -151,7 +151,7 @@ R January|18|95
 R April|60|72
 R July|210|31
 R October|130|80
-P The table shows how much rain falls in two cities during four months of the year. A student is comparing rainfall in two cities. The student notes that the two cities have opposite wet seasons: ______
+P Some cities receive most of their rain in the summer, while others receive it in the winter. A student is comparing rainfall in two cities. The student notes that the two cities have opposite wet seasons: ______
 Q Which choice most effectively uses data from the table to complete the statement?
 + City A receives the most rain in July, while City B receives the most in January.
 - City A receives 60 millimeters of rain in April, while City B receives 72. || Tháng 4 gần bằng nhau, không cho thấy mùa ngược nhau.
@@ -257,7 +257,7 @@ P Drivers of heavy vehicles must take the long road around the lake this month. 
 - have been || Số nhiều.
 E "Neither of..." làm chủ ngữ: số ít.
 #FSS M
-P The city has set aside money for one new playground. The committee will announce ______ decision after reviewing all forty applications. The result will be posted on the city's website in the first week of May.
+P The city has set aside money for one new playground, and forty neighborhoods have asked for it. The committee will announce ______ decision after reviewing all forty applications. The result will be posted on the city's website in the first week of May.
 + its
 - it's || It's = it is.
 - their || Trong văn viết chuẩn của SAT, committee (một tập thể) là số ít.

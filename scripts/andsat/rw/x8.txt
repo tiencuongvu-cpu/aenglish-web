@@ -157,7 +157,7 @@ R Voters|First choice|Second choice|Third choice
 R 120|Lake|Garden|Plaza
 R 100|Plaza|Garden|Lake
 R 80|Garden|Plaza|Lake
-P Three hundred residents were asked to rank three designs for a new park, but only their first choices were counted. In a vote for a single favorite, the Lake design won. A mathematician remarked that the result was a peculiar one, since if the Lake had faced either of the other designs alone, ______
+P Three hundred residents were asked to rank three designs for a new park, but only their first choices were counted, and the Lake design won. A mathematician remarked that the result was a peculiar one, since if the Lake had faced either of the other designs alone, ______
 Q Which choice most effectively uses data from the table to complete the text?
 + it would have lost, with 180 of the 300 voters preferring the other design.
 - it would have won, with 120 of the 300 voters naming it as their first choice. || 120 trên 300 là thiểu số khi chỉ có hai lựa chọn.

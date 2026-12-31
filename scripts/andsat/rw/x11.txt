@@ -23,7 +23,7 @@ P Had the letter not been misaddressed, the treaty ______ signed a year earlier,
 E Had the letter not been = If the letter had not been. Vế chính: would have been.
 K Had đứng đầu câu mà không có dấu hỏi: đảo ngữ của If. Vế thứ hai "would have been spared" cho sẵn mẫu phải theo.
 #FSS X
-P The sculptor said of her tools that she trusted those that had belonged to her teacher more than ______ that she had bought herself, however fine.
+P The sculptor said of her tools that she trusted those that had belonged to her teacher more than ______ that she had bought herself, however fine. Twice she refused to replace a chisel that had been sharpened almost to nothing.
 + any
 - it || Số ít, trong khi đang nói về dụng cụ nói chung.
 - them || Them không nhận mệnh đề that... theo sau.
@@ -55,7 +55,7 @@ P The committee, whose members rarely agree on anything, ______ unanimous in its
 E Danh từ tập hợp + its: số ít, was.
 K Members nằm trong mệnh đề whose, đừng chia theo nó. Từ "its" ở phía sau là bằng chứng chắc chắn rằng câu coi committee là số ít.
 #FSS X
-P The astronomer calculated that the comet, last seen in 1910, ______ in 1986, and when that year came, crowds gathered on hillsides to look for it.
+P The astronomer calculated that the comet, last seen in 1910, ______ in 1986, and when that year came, crowds gathered on hillsides to look for it. They saw only a faint smudge, for it passed much farther from Earth than it had the time before.
 + would return
 - will return || Người tính ở quá khứ (calculated), và 1986 đã qua.
 - returns || Hiện tại, lệch với cả câu.

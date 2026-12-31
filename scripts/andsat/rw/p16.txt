@@ -201,7 +201,7 @@ Q Which quotation from "Low Tide" most effectively illustrates the claim?
 - "The sea was flat that morning and as gray as a plate, and the boats sat on it like crumbs that no one had cleared." || Chỉ tả cảnh.
 E "Had her brother's boat" (lấy đi) + "meant nothing by it" (không ác ý).
 #COT M
-P On a remote island, crows use hooked sticks to pull insects from holes in trees. No other birds in the region do this. Researchers claim that crows on one island learn to make tools by watching their parents rather than being born with the skill. Young crows stay near their parents for almost two years.
+P On a remote island, crows use hooked sticks to pull insects from holes in trees. No other birds in the region do this. Researchers claim that the crows learn to make tools by watching their parents rather than being born with the skill. Young crows stay near their parents for almost two years.
 Q Which finding, if true, would most directly support the claim?
 + Crows raised apart from adults poked at sticks but never shaped them into hooks.
 - Crows raised apart from adults made hooks as quickly as wild crows of the same age did. || Tự làm được thì là bẩm sinh: chống luận điểm.
@@ -209,7 +209,7 @@ Q Which finding, if true, would most directly support the claim?
 - Crows on the island live longer than crows of the same species do on the mainland. || Nói về tuổi thọ.
 E Không có chim lớn để xem thì không làm được móc: phải học.
 #COT H
-P On a single morning in that year, crowds broke into bakeries across the city and carried off flour and loaves. Officials called it a sudden outburst of anger. Historian Amara Obi contends that the city's famous bread riots of 1789 were not spontaneous but were organized in advance.
+P On a single morning in 1789, crowds broke into bakeries across the city and carried off flour and loaves. Officials called it a sudden outburst of anger. Historian Amara Obi contends that these famous riots were not spontaneous but were organized in advance.
 Q Which finding, if true, would most strongly support Obi's contention?
 + Crowds gathered at eleven bakeries, miles apart, within the same quarter of an hour.
 - Crowds were made up mostly of people who had not eaten any bread for several days. || Đói giải thích cả nổi dậy tự phát.
@@ -225,7 +225,7 @@ Q Which finding, if true, would most strongly support Dorn's claim?
 - Young children whose parents speak to them often know more words than other children do. || Lượng từ phụ thuộc điều nghe được.
 E Không thể bắt chước dạng chưa từng nghe: trẻ tự áp quy tắc.
 #COT H
-P For a century, the meadow above the village of Aldmoor was famous for its orchids and bluebells. Few remain today. An ecologist argues that the decline of a meadow's wildflowers was caused by the end of grazing, since sheep had kept the taller grasses short, and not by the dry summers that began at about the same time.
+P For a century, the meadow above the village of Aldmoor was famous for its orchids and bluebells. Few remain today. An ecologist argues that the decline of the meadow's wildflowers was caused by the end of grazing, since sheep had kept the taller grasses short, and not by the dry summers that began at about the same time.
 Q Which finding, if true, would most strongly support the ecologist's argument?
 + In a nearby meadow with the same weather, where sheep still graze, the wildflowers have not declined.
 - In a nearby meadow with wetter weather, where sheep still graze, the wildflowers have not declined. || Khác cả hai yếu tố: không phân biệt được.
@@ -354,7 +354,7 @@ T Average Hours of Sleep before and after a School Changed Its Starting Time
 R School|Before|After
 R Changed from 7:30 to 8:30|6.9|7.6
 R Did not change|7.0|7.2
-P Two years ago, one of the two high schools in a town began to start its lessons an hour later. Parents at the first school credit the later start with the whole of the increase in their children's sleep. A researcher suggests a smaller figure for the effect of the change, noting that ______
+P Two years ago, one of the two high schools in a town began to start its lessons an hour later. Parents at that school credit the later start with the whole of the increase in their children's sleep. A researcher suggests a smaller figure for the effect of the change, noting that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + sleep also rose by 0.2 hours at the other school, so the change may account for only 0.5 of the 0.7 hours gained.
 - sleep rose by 0.7 hours at the first school, a gain of more than forty minutes for each of the students every night. || Đó là con số của phụ huynh.
@@ -380,7 +380,7 @@ R Group|School A|School B
 R Students from low-income families|62|66
 R Other students|81|84
 R All students|77|71
-P Every year, a national magazine publishes a list of the country's best schools. A magazine ranked School A above School B because its students' average score was higher. A principal replied that any given student might be better served at School B, since ______
+P Every year, a national magazine publishes a list of the country's best schools. This year it ranked School A above School B because its students' average score was higher. A principal replied that any given student might be better served at School B, since ______
 Q Which choice most effectively uses data from the table to complete the text?
 + students from low-income families and other students alike scored higher there.
 - students from low-income families scored lower than other students at both of the schools. || Đúng ở cả hai trường, không ủng hộ B.

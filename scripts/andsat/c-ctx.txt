@@ -1,9 +1,11 @@
 1|The city's main library has changed its hours for the summer.|Students who wish to study in the evening should use the side entrance on Park Street.
 2|Not every bird uses its wings to move through the air.|A penguin chasing a fish can turn more quickly than many seals can.
 3||The author, who had by then become a teacher, learned of her success from one of her students.
+4|Finding the way at sea was once a matter of skill.|
 5||A fisherman from one can recognize a visitor from the other as soon as the visitor asks for bread.
 6||It was wide enough for two trucks, and it had cost four times as much as the members had agreed to pay.
-7||Her sister is said to have learned of it from the front page of a newspaper.
+7||The reporter found her kitchen table covered with drawings that no one had ever asked to see.
+8||The owl survives the winter by hunting mice beneath the snow.
 9|Rain had been falling through the ceiling onto the last three rows of seats.|In the meantime, the owners sold those seats at half price and handed out umbrellas.
 10||One of these, a small cactus from the coast of Peru, spends most of that year as a seed under the sand.
 11||The version that is played today differs from the first in nearly every measure, and she was still changing it in her final week.
@@ -45,7 +47,7 @@
 48||Few buildings were damaged, but many people slept outdoors for several nights in case a larger one should follow.
 49|In January, the government changed the way in which farmland is taxed.|Researchers expect to publish their first report in the autumn.
 50||Most were addressed to the same person, a teacher who had left the town in 1934.
-51|The museum's newest gallery holds six works on loan from a private collection.|Until this is done, the room will stay closed to the public.
+51|The museum's newest gallery holds six small paintings, set in a single carved frame, that belong to a private collector.|Until this is done, the room will stay closed to the public.
 52||Hotels that used to close from October to April now stay open all year.
 53|The storm of 1987 tore the roofs from forty houses in a single hour.|No birds sang, and even the sea seemed to have stopped moving.
 54||The signature is so small that for many years it was mistaken for a stain.
@@ -66,7 +68,7 @@
 69||Eleven of them later became coaches themselves, and each tells the same story of being asked to stay after practice.
 70|The church had been painted white in the 1600s, and no one remembered what lay underneath.|
 71||He did not notice until the boat had left the harbor, and by then a gull was standing on it.
-72|Several kinds of foxes live in the Sahara, where the sand can become hot enough to burn.|
+72|Several kinds of foxes live in the Sahara, where the sand can become hot enough to burn.|Zoologists think that this helps it to cross the dunes at midday.
 73|The director had spent nine years and all of her savings on her first film.|Today it is taught in film schools around the world.
 74||When it opened, however, many people were afraid to cross it, and the first to do so was a circus elephant.
 75||Its wings were short, and the breastbone lacked the ridge to which strong flying muscles are attached.
@@ -102,16 +104,16 @@
 106|The witness had said only that a car passed "sometime in the evening."|The trial turned on a matter of minutes.
 107||Their houses are built of the same gray stone as the cliffs, and travelers on passing ships seldom notice them.
 108||For this reason, health workers carry it to distant villages in boxes packed with ice.
-109|The two had never met, and they were questioned in separate rooms.|The police concluded that both were telling the truth about what they had seen.
+109|Two people had seen the robbery from opposite ends of the street. They had never met, and they were questioned in separate rooms.|The police concluded that both were telling the truth.
 110|Several hundred people had gathered outside the town hall, shouting and beating on pots.|Within an hour, most of them had gone home.
 111||Until divers find part of the hull or the cargo, historians say, any map of the wreck will be little more than a guess.
 112|On the first night of spring, families used to carry lanterns down to the river and set them on the water.|Even there, it is mostly the old who take part.
 113||Readers who knew her style understood at once that she had been bored.
 114||When danger comes near, it does not fly away but closes its eyes and presses itself against the tree.
-115|Her paper had reported that a common salt could make the metal conduct electricity at room temperature.|The journal that had printed the paper withdrew it the next year.
+115|A physicist announced that she had made ordinary clay conduct electricity at room temperature.|The journal that had printed her paper withdrew it the next year.
 116||Even the two architects, who had quarreled over every earlier plan for the new school, raised their hands together.
 117|Young writers often imagine that editing means changing an author's style.|When she has finished, the author may not even notice what is gone.
-118|Interviewers dreaded him, since most of their questions were met with a nod.|
+118|Interviewers dreaded meeting Tomas Reil, since most of their questions were answered with a nod.|
 119||In it she compares each shade with the sky at a certain hour and explains why the others were rejected.
 120||Readers must turn to the letters of his officers to learn what happened there.
 121||Unemployment did begin to fall in the month when the law was passed, but it fell just as fast in neighboring countries that had passed no such law.

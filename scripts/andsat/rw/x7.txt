@@ -26,7 +26,7 @@ Q Which description of a passage in the novel, if accurate, would best support t
 K Tách quy tắc thành danh sách: (1) chi tiết CÓ THẬT, (2) thuộc SỰ KIỆN KHÁC, (3) được đưa vào lời kể về vụ cháy. Chấm từng đáp án đủ ba ô chưa.
 E Mùi cam có thật, nhưng thuộc về đám cưới, bị ghép vào đêm cháy.
 #COT X
-P In the days before careful trials, a treatment was judged by whether the people who took it got well. Most who took this one did. A medical historian claims that a drug used in the 1890s had no effect of its own and that patients improved merely because their illness usually passes within two weeks.
+P In the 1890s, few doctors tested a drug by comparing patients who took it with patients who did not. One drug of the time was praised because most of those who took it got well. A medical historian claims that it had no effect of its own and that patients improved merely because their illness usually passes within two weeks.
 Q Which finding, if true, would most seriously undermine the historian's claim?
 + Patients given the drug on the first day recovered in four days on average, while those given it on the eighth day recovered in twelve.
 - Patients given the drug on the first day recovered in fourteen days on average, and those given it on the eighth day did so as well. || Hồi phục sau 14 ngày bất kể thuốc: ủng hộ nhà sử học.
@@ -44,7 +44,7 @@ Q Which pair of results, if true, would best support Brandt's view?
 K Để chứng minh kết quả TỰ NÓ ảnh hưởng, phải giữ mức bất cẩn bằng nhau trong mắt người trả lời. Đáp án B hấp dẫn vì phạt nặng hơn, nhưng lý do lại là bất cẩn hơn.
 E Bất cẩn như nhau mà phạt khác nhau: phần chênh là do kết quả.
 #COT X
-P At one site, forty kilometers from the present coast, a layer of pale sand lies between two layers of dark clay. Geologist Aiko Ferrand claims that a layer of sand found far inland was carried there by a single great wave rather than built up slowly by wind.
+P At one site, forty kilometers from the present coast, a layer of pale sand lies between two layers of dark clay. Geologist Aiko Ferrand claims that the sand was carried there by a single great wave rather than built up slowly by wind.
 Q Which finding about the layer, if true, would most strongly support Ferrand's claim?
 + It contains shells from deep water, and its grains grow steadily finer from the bottom of the layer to the top.
 - It contains no shells of any kind, and its grains are all of nearly the same small size from bottom to top. || Hạt nhỏ đều, không vỏ sò: dấu hiệu của gió.
@@ -53,7 +53,7 @@ Q Which finding about the layer, if true, would most strongly support Ferrand's 
 K Mỗi giả thuyết để lại dấu gì? Sóng lớn: mang được vật nặng từ biển sâu, và nước lặng dần nên hạt to lắng trước, hạt mịn lắng sau, chỉ MỘT lần. Gió: hạt nhỏ đều, không vỏ sò nước sâu. Loại đáp án mà cả hai giả thuyết cùng giải thích được.
 E Vỏ sò nước sâu gió không mang nổi; hạt mịn dần cho thấy lắng một lần từ nước.
 #COT X
-P On puzzles in which a player must ignore misleading signals, children who speak two languages often do better than those who speak one. A researcher claims that bilingual children outperform others on puzzles requiring attention because switching between languages trains the mind, and not because bilingual families differ in income or education.
+P On puzzles in which a player must ignore misleading signals, bilingual children often do better than children who speak one language. The reason, one researcher claims, is that switching between languages trains the mind, and not that bilingual families differ from others in income or education.
 Q Which finding, if true, would most strongly support the researcher's explanation?
 + Among bilingual children from similar families, those who switched languages many times a day outperformed those who used each in a separate place.
 - Among children from families of similar income and education, bilingual children outperformed children who spoke a single language. || Loại được thu nhập nhưng chưa chỉ ra VIỆC CHUYỂN NGÔN NGỮ là nguyên nhân. Mạnh, nhưng chưa đủ.
@@ -89,7 +89,7 @@ Q Which experimental result, if true, would most directly support Adan's claim?
 K Đổi giả thuyết thành dự đoán: nếu chỉ bề mặt dẫn thì thêm RUỘT có làm dòng tăng không? Không. Vậy tìm kết quả độ dày không ảnh hưởng.
 E Dày hay mỏng, dòng như nhau: phần ruột không góp gì.
 #COT X
-P The painting shows a dining room in which a family sits at a table while a servant stands in the doorway behind them. An art historian claims that the figure of the servant in a well-known painting was added after the rest had been finished, at the request of a buyer.
+P A well-known painting shows a dining room in which a family sits at a table while a servant stands in the doorway behind them. An art historian claims that the figure of the servant was added after the rest of the painting had been finished, at the request of a buyer.
 Q Which finding, if true, would most directly support both parts of the historian's claim?
 + Paint of the servant's figure lies over varnish, and a buyer's letter asks that the room be made "less empty."
 - Paint of the servant's figure lies over varnish, and the figure closely resembles one in the painter's earlier work. || Đúng phần thêm sau, thiếu phần người mua yêu cầu.

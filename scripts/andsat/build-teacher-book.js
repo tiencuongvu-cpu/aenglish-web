@@ -13,7 +13,7 @@ const TIME = [['10', 'Ôn sổ lỗi', 'Mỗi bạn chọn một câu sai trong 
 /* the Intensive course chooses first, so that it gets the hardest questions */
 for (const wk of [...L.c1600, ...L.c1500]) for (const x of [wk.a, wk.b]) x.ids = x.q.split(' ').map(pick);
 const lesson = (x, label) => `## ${label}: ${x.t}
-> tip **Mục tiêu.** ${x.goal}
+**Mục tiêu:** ${x.goal}
 ### Câu hỏi mở đầu
 ${x.hook}
 ### Giảng
@@ -22,7 +22,8 @@ ${x.teach.map((t, i) => `${i + 1}. ${t}`).join('\n')}
 | Học sinh nói hoặc làm | Thầy cô hỏi lại |
 ${x.slips.map(s => `| ${s[0]} | ${s[1]} |`).join('\n')}
 @qs Câu trên lớp, ${label.toLowerCase()}: ${x.ids.join(' ')}
-> think **Câu hỏi cuối giờ.** ${x.exit}
+### Câu hỏi cuối giờ
+${x.exit}
 `;
 fs.mkdirSync(D + '/gv', { recursive: true }); let n = 0; const w = (slug, s) => fs.writeFileSync(`${D}/gv/${n2(++n)}-${slug}.md`, s.trim() + '\n');
 L.front.forEach(([slug, s]) => w(slug, s.replace('@TIME', '| Phút | Phần | Làm gì |\n' + TIME.map(r => `| ${r.join(' | ')} |`).join('\n'))));

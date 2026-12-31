@@ -161,7 +161,7 @@ P In the early 1600s, Artemisia Gentileschi painted biblical heroines with a for
 - already completes || Hiện tại: sai thời gian.
 E "By the time she was admitted" là mốc quá khứ; việc xong trước đó dùng quá khứ hoàn thành.
 #FSS H
-P Listeners in the courts of the old kingdom did not always arrive on time. Designed to be read aloud over several nights, ______
+P Listeners in the courts of the old kingdom did not always arrive on time. Some came only for the last night, and others left early. Designed to be read aloud over several nights, ______
 + the epic repeats its most important scenes so that latecomers can follow the story.
 - the poet of the epic repeats its most important scenes so that latecomers can follow. || Nhà thơ không được "thiết kế để đọc to".
 - latecomers can follow the epic because the poet repeats its most important scenes. || Người đến muộn không được thiết kế để đọc.

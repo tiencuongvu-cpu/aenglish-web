@@ -75,7 +75,7 @@ Q According to the text, what helped Julia to recover more easily than Maria did
 - She had known that she was more beautiful than her sister was. || "Her beauty... had held but a second place".
 E "In a greater to her having been less the darling of that very aunt, less flattered and less spoilt".
 #COT M
-P Entomologist Lila Moreau suspects that a species of ant in the Sahara measures the distance to its nest by, in effect, counting its steps.
+P Entomologist Lila Moreau suspects that a species of ant in the Sahara measures the distance to its nest by, in effect, counting its steps. Other insects in the same desert are known to steer by the position of the Sun.
 Q Which finding, if true, would most directly support Moreau's hypothesis?
 + Ants whose legs were lengthened with tiny stilts after they had found food walked past the nest on their way back.
 - Ants that had walked farther to find food rested for longer than other ants did before they set out for the nest again. || Nghỉ lâu hơn không cho biết cách đo quãng đường.
@@ -162,7 +162,7 @@ P Residents who work at night are seldom without a quiet place to read. The city
 - the ones that || Thừa that: "the ones that of any other city".
 E Thay cho "the libraries": those of any other city.
 #FSS H
-P Many grand buildings of the last century have found new uses. Praised in its day as the finest hotel in the mountains, ______
+P Many grand buildings of the last century have found new uses. Many were built for wealthy travelers who no longer come. Praised in its day as the finest hotel in the mountains, ______
 + the Alpenrose now houses a school for ski instructors.
 - ski instructors now attend a school inside the Alpenrose. || Huấn luyện viên không phải khách sạn được khen.
 - the Alpenrose's rooms now belong to a school for ski instructors. || Chủ ngữ là rooms, không phải khách sạn.

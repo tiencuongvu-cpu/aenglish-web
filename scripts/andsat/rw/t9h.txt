@@ -138,7 +138,7 @@ P Not until the scaffolding came down did anyone ______ the stonemasons had carv
 - notice that, || Dấu phẩy sau that thừa.
 E Notice + that + mệnh đề: không có dấu câu.
 #BOU H
-P The economist offered an unwelcome ______ the shortage had been caused not by the drought but by the price controls that were meant to relieve it.
+P The economist offered an unwelcome ______ the shortage had been caused not by the drought but by the price controls that were meant to relieve it. The officials who had set the prices did not thank her.
 + conclusion:
 - conclusion, || Comma splice.
 - conclusion || Hai câu dính liền.
@@ -152,14 +152,14 @@ P The jury found the photographs, which the defense had asked it to disregard, m
 - what testified || Sai nghĩa và cấu trúc với "of either witness".
 E So sánh danh từ với danh từ: photographs ... than the testimony of either witness.
 #FSS H
-P Scattered across the floor of the workshop, as though the carpenter had only just stepped out, ______ chisels, curls of cedar, and a half-finished oar.
+P Scattered across the floor of the workshop, as though the carpenter had only just stepped out, ______ chisels, curls of cedar, and a half-finished oar. Dust lay over all of them, for he had been gone for thirty years.
 + lay
 - lies || Chủ ngữ là danh sách số nhiều đứng sau.
 - was lying || Số ít.
 - lying || Không phải động từ chia; câu thiếu động từ chính.
 E Câu đảo: "chisels, curls of cedar, and a half-finished oar lay scattered".
 #FSS H
-P The study's authors caution that their findings, although consistent with those of earlier trials, ______ interpreted as proof that the treatment is safe for children.
+P The study's authors caution that their findings, although consistent with those of earlier trials, ______ interpreted as proof that the treatment is safe for children. They have asked for a larger trial.
 + should not be
 - has not been || Số ít, trong khi findings là số nhiều, và sai nghĩa của lời dặn.
 - not being || Không phải động từ chia.

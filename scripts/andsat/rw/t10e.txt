@@ -13,7 +13,7 @@ P The scientist kept careful ______ of everything she saw. Each evening she wrot
 - pets || Bà quan sát chim hoang.
 E Ghi lại mỗi tối suốt 32 năm: records = ghi chép.
 #WIC E
-P Unlike most cats, tigers ______ water. On hot days they lie in rivers for hours, and they have been seen swimming several kilometers at a time.
+P Unlike most cats, tigers ______ water. On hot days they lie in rivers for hours, and they have been seen swimming several kilometers at a time. Keepers in zoos often give them deep pools for this reason.
 + enjoy
 - fear || "Unlike most cats": khác với mèo sợ nước.
 - need || Loài mèo nào cũng cần nước, không tạo khác biệt.
@@ -75,7 +75,7 @@ Q Based on the text, how does Miss Jessie's smile affect the narrator and her fr
 - It reminds them of how she looked as a child. || Không được nhắc tới.
 E "Her look made our eyes fill suddenly with tears, more than if she had cried outright".
 #COT E
-P A doctor believes that patients recover faster after an operation if they begin to walk the next day.
+P After an operation, patients were once told to rest in bed for a week or more. A doctor believes that patients recover faster after an operation if they begin to walk the next day.
 Q Which finding, if true, would most directly support the doctor's belief?
 + Patients who walked the day after an operation went home two days earlier than similar patients who stayed in bed.
 - Patients who walked the day after an operation asked for more to eat and drink than patients who stayed in bed did. || Ăn nhiều hơn chưa phải là hồi phục nhanh hơn.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the doctor's belief?
 - Patients who stayed in bed after an operation had more visitors than the patients who got up to walk about did. || Số khách thăm không liên quan.
 E So sánh hai nhóm giống nhau, theo thời gian hồi phục.
 #COT M
-P Some historians think that the people of an ancient city traded with a distant island. Archaeologist Pia Holm agrees.
+P Some historians think that the people of an ancient city traded with a distant island. Archaeologist Pia Holm agrees. So far, however, no written record of such trade has been found.
 Q Which finding, if true, would most directly support Holm's view?
 + Cups found in the city are made of a clay that comes only from the island.
 - Cups found in the city are painted with pictures of ships and of the sea. || Vẽ thuyền không chứng minh buôn bán với đảo đó.
@@ -148,7 +148,7 @@ P The view from the top of the mountain is famous, but it is not easy to enjoy. 
 - sunrise from the peak; || Chấm phẩy tách chủ ngữ khỏi động từ.
 E Mệnh đề who hạn định và chủ ngữ dài: không có dấu phẩy trước động từ must.
 #FSS E
-P The keys to the old church ______ always kept in a blue jar behind the bakery's counter. Anyone in the village may borrow them.
+P The keys to the old church ______ always kept in a blue jar behind the bakery's counter. Anyone in the village may borrow them. They only have to write their names in a small book.
 + are
 - is || Chủ ngữ là keys (số nhiều), không phải church.
 - was || Số ít.

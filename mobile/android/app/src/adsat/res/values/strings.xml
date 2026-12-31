@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ADSAT</string>
+    <string name="launch_url" translatable="false">https://aenglish.online/andsat/app?mo=app&amp;android=1</string>
+    <string name="path_prefix" translatable="false">/andsat</string>
+    <string name="file_provider" translatable="false">online.aenglish.adsat.fileprovider</string>
+</resources>

@@ -1,0 +1,329 @@
+#BOU E
+P The town's oldest tree is an oak that stands beside the ______ it was planted in 1790 by a schoolteacher who wanted shade for her pupils.
++ library;
+- library, || Hai câu đầy đủ chỉ nối bằng phẩy: comma splice.
+- library || Hai câu dính liền, không có dấu ngăn: run-on.
+- library, and, || Thừa dấu phẩy sau and.
+E "The town's oldest tree is an oak..." và "it was planted..." đều là câu đầy đủ, nên cần chấm phẩy hoặc dấu chấm.
+#BOU E
+P To make the dumplings, the class needed only four ______ flour, water, cabbage, and a little pork.
++ ingredients:
+- ingredients; || Sau chấm phẩy phải là câu đầy đủ, đây chỉ là danh sách.
+- ingredients || Thiếu dấu báo trước danh sách.
+- ingredients. || Phần sau thành câu cụt.
+E Câu đầy đủ + danh sách giải thích "four ingredients": dùng hai chấm.
+#BOU E
+P When the last bus had left the ______ the driver turned off the lights and locked the doors.
++ station,
+- station || Thiếu phẩy giữa mệnh đề phụ When... và mệnh đề chính.
+- station. || "When the last bus had left the station." là câu cụt.
+- station; || Chấm phẩy đòi mệnh đề độc lập ở bên trái.
+E Mệnh đề phụ đứng trước mệnh đề chính thì ngăn bằng dấu phẩy.
+#BOU E
+P My uncle, a retired ______ still wakes at five every morning to check the weather.
++ pilot,
+- pilot || Phần chèn mở bằng phẩy sau uncle thì phải đóng bằng phẩy.
+- pilot; || Chấm phẩy cắt chủ ngữ My uncle khỏi động từ wakes.
+- pilot. || Bên trái không có động từ chính, thành câu cụt.
+E Bỏ phần giữa hai phẩy: "My uncle still wakes at five." Vẫn trọn câu.
+#BOU E
+P The storm knocked down power lines across the ______ thousands of people spent the night without electricity.
++ valley, and
+- valley, || Hai câu đầy đủ chỉ nối bằng phẩy: comma splice.
+- valley || Hai câu dính liền: run-on.
+- valley and, || Phẩy phải đứng trước and, không đứng sau.
+E Hai mệnh đề độc lập nối bằng and: phẩy + and.
+#BOU E
+P The students who arrived ______ had to stand at the back of the hall.
++ late
+- late, || Phẩy cắt chủ ngữ khỏi động từ had.
+- late; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- late: || Hai chấm cần một câu đầy đủ ở bên trái.
+E "The students who arrived late" là cả chủ ngữ: who... cho biết học sinh nào, nên không có phẩy.
+#BOU E
+P Is it possible for a plant to hear? One scientist played a recording of running water beside a row of peas and measured which way their roots ______ The roots turned toward the sound.
++ grew.
+- grew? || Câu này kể lại việc nhà khoa học làm, không phải câu hỏi.
+- grew, || Nối hai câu bằng phẩy: comma splice.
+- grew || Hai câu dính liền.
+E "Which way their roots grew" là câu hỏi gián tiếp trong câu kể nên kết thúc bằng dấu chấm.
+#BOU E
+P The recipe is simple, but it takes ______ the dough has to rest overnight before it is baked.
++ time:
+- time || Hai câu dính liền: run-on.
+- time, || Hai câu nối bằng phẩy: comma splice.
+- time, and, || Thừa phẩy sau and.
+E Mệnh đề sau giải thích vì sao mất thời gian. Hai chấm được phép đứng trước một câu đầy đủ mang tính giải thích.
+#BOU E
+P The singer thanked her ______ her teacher, and the three friends who had driven all night to hear her.
++ mother,
+- mother; || Danh sách đơn giản dùng phẩy, không dùng chấm phẩy.
+- mother: || Hai chấm sẽ biến phần sau thành lời giải thích về người mẹ.
+- mother || Thiếu phẩy giữa hai mục của danh sách.
+E Ba mục: mother, teacher, and the three friends. Ngăn bằng phẩy.
+#BOU E
+P A blue whale's heart is about the size of a small ______ it beats only a few times a minute when the whale is diving.
++ piano. It
+- piano, it || Comma splice.
+- piano it || Run-on.
+- piano, It || Phẩy không kết thúc câu, và chữ It viết hoa giữa câu.
+E Hai câu đầy đủ: tách bằng dấu chấm và viết hoa.
+#BOU M
+P The first computer bug was a real one. In 1947, engineers at Harvard found a moth stuck in a machine that had been giving wrong ______ they taped the insect into their logbook, where it can still be seen.
++ answers;
+- answers, || Comma splice.
+- answers || Run-on.
+- answers, which || Which cần làm chủ ngữ, nhưng sau đó đã có "they".
+E Hai mệnh đề độc lập không có liên từ: chấm phẩy.
+#BOU M
+P Mathematician Katherine ______ whose calculations helped send astronauts to the Moon and back, checked the computer's numbers by hand because John Glenn asked her to.
++ Johnson,
+- Johnson || Mệnh đề whose... là thông tin thêm và có phẩy đóng sau back, nên cần phẩy mở.
+- Johnson; || Chấm phẩy cắt chủ ngữ khỏi động từ checked.
+- Johnson— || Mở bằng gạch ngang thì phải đóng bằng gạch ngang, mà sau back là phẩy.
+E Dấu phẩy sau back báo phần chèn; dấu mở phải cùng loại.
+#BOU M
+P The museum's guards know which painting visitors will ask about ______ a small portrait near the stairs, no larger than a postcard, that appears on the cover of a popular novel.
++ first:
+- first; || Phần sau chỉ là cụm danh từ, không đứng riêng được sau chấm phẩy.
+- first || Thiếu dấu báo phần giải thích.
+- first. || Phần sau thành câu cụt vì không có động từ chính.
+E "a small portrait..." cho biết bức nào được hỏi: hai chấm giới thiệu lời giải thích.
+#BOU M
+P Some deserts are ______ Antarctica, where almost no snow falls in the interior, is the largest desert on Earth.
++ cold.
+- cold, || Comma splice.
+- cold || Run-on.
+- cold: and || Hai chấm không đi cùng and.
+E "Antarctica... is the largest desert" là câu mới, đầy đủ.
+#BOU M
+P The bakery opened at six; the ______ which had been closed for repairs since March, did not open at all.
++ café,
+- café || Phần chèn "which... March" có phẩy đóng nên cần phẩy mở.
+- café; || Chấm phẩy cắt chủ ngữ khỏi did not open.
+- café: || Hai chấm cần câu đầy đủ bên trái.
+E Mệnh đề which mang thông tin thêm: phẩy hai bên.
+#BOU M
+P The poet Ocean ______ was born in Ho Chi Minh City and moved to Connecticut as a small child.
++ Vuong
+- Vuong, || Phẩy lẻ cắt chủ ngữ khỏi động từ.
+- Vuong; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- Vuong: || Hai chấm cần câu đầy đủ bên trái.
+E "The poet Ocean Vuong": danh xưng đứng trước tên, liền khối, không có phẩy; sau đó là động từ was.
+#BOU M
+P Beavers do not eat fish, as many people ______ they live on bark, leaves, and water plants.
++ believe;
+- believe, || Comma splice.
+- believe || Run-on.
+- believe, but, || Thừa phẩy sau but.
+E "Beavers do not eat fish, as many people believe" đã trọn câu; "they live on..." là câu mới.
+#BOU M
+P In 2003, volunteers finished copying every word of the encyclopedia by ______ project that had taken eleven years and used up four hundred pens.
++ hand, a
+- hand; a || Sau chấm phẩy chỉ là cụm danh từ, không phải câu.
+- hand. A || Câu sau không có động từ chính: câu cụt.
+- hand a || Thiếu dấu ngăn phần giải thích thêm.
+E "a project that had taken..." là cụm danh từ chú thích cho việc vừa nêu, nối bằng phẩy.
+#BOU M
+P Three cities bid to host the festival: Lyon, ______ Turin, Italy; and Porto, Portugal.
++ France;
+- France, || Mỗi mục đã có phẩy bên trong nên giữa các mục phải dùng chấm phẩy, như sau Italy.
+- France: || Hai chấm đã dùng để mở danh sách.
+- France || Thiếu dấu ngăn mục.
+E Danh sách mà từng mục có phẩy: ngăn các mục bằng chấm phẩy.
+#BOU M
+P Researchers asked whether the monkeys could tell the difference between two and three ______ and the answer, after months of patient testing, was yes.
++ grapes,
+- grapes? || Đây là câu hỏi gián tiếp sau asked whether.
+- grapes: || Hai chấm không đi cùng and.
+- grapes || Hai mệnh đề độc lập nối bằng and cần phẩy trước and.
+E Hai mệnh đề độc lập: "Researchers asked..." và "the answer... was yes", nối bằng phẩy + and.
+#BOU M
+P The bridge was meant to last for fifty ______ however, engineers now think that it may last for twice as long.
++ years;
+- years, || Phẩy + however + phẩy giữa hai câu đầy đủ là comma splice.
+- years || Thiếu dấu ngăn hai mệnh đề.
+- years, but || But however là thừa hai từ nối cùng nghĩa.
+E However mở mệnh đề thứ hai: chấm phẩy trước, phẩy sau.
+#BOU M
+P Lightning is hotter than the surface of the ______ in a fraction of a second, it can heat the air around it to nearly 30,000 degrees Celsius.
++ Sun:
+- Sun, || Comma splice.
+- Sun || Run-on.
+- Sun, and, || Thừa phẩy sau and.
+E Câu sau chứng minh câu trước, nên hai chấm rất hợp. Hai chấm có thể đứng trước một câu đầy đủ.
+#BOU M
+P The orchestra's youngest ______ joined at sixteen and is now, forty years later, its conductor.
++ violinist
+- violinist, || Phẩy lẻ cắt chủ ngữ khỏi động từ joined.
+- violinist— || Gạch ngang lẻ cắt chủ ngữ khỏi động từ.
+- violinist; || Chấm phẩy cần câu đầy đủ bên trái.
+E Chủ ngữ "The orchestra's youngest violinist" đi thẳng vào động từ "joined". Cặp phẩy ở phần sau không liên quan.
+#BOU M
+P Most of the island's roads are too narrow for ______ so residents get around on small electric carts.
++ cars,
+- cars || So nối hai mệnh đề độc lập cần phẩy phía trước.
+- cars. || Sau dấu chấm phải viết hoa So.
+- cars: || Hai chấm không đi cùng so.
+E Hai mệnh đề độc lập + liên từ so (FANBOYS): phẩy + so.
+#BOU M
+P The archive holds one letter that everyone asks to ______ short note in which the queen complains about her shoes.
++ see: a
+- see; a || Phần sau là cụm danh từ, không phải câu.
+- see. A || Câu sau thiếu động từ chính.
+- see a || Đọc thành "asks to see a short note", mất phần giải thích và thừa tân ngữ cho "one letter that".
+E Hai chấm giới thiệu "one letter" là lá thư nào.
+#BOU M
+P Jane ______ novel Persuasion was published six months after her death.
++ Austen's
+- Austens || Thiếu dấu sở hữu; Austens là "nhiều người họ Austen".
+- Austens' || Sở hữu số nhiều, nhưng chỉ có một Jane Austen.
+- Austen's, || Phẩy cắt từ sở hữu khỏi danh từ novel.
+E Sở hữu số ít: Austen's + novel, không có phẩy.
+#BOU M
+P Working from old ______ a team of carpenters has rebuilt the ship that carried the first printing press to the islands.
++ drawings,
+- drawings || Cụm phân từ mở đầu cần phẩy trước chủ ngữ.
+- drawings; || Chấm phẩy cần câu đầy đủ bên trái.
+- drawings. || "Working from old drawings." là câu cụt.
+E Cụm mở đầu "Working from old drawings" ngăn bằng phẩy với chủ ngữ "a team".
+#BOU M
+P Nobody expected the smallest of the four telescopes ______ the first to detect the planet.
++ to be
+- , to be || Phẩy cắt "expected something" khỏi "to be".
+- : to be || Hai chấm cần câu trọn vẹn bên trái.
+- ; to be || Chấm phẩy cần câu đầy đủ bên phải.
+E Cấu trúc liền khối: expect + tân ngữ + to be. Không có dấu câu xen vào.
+#BOU M
+P The fox—thin, gray, and entirely unafraid of ______ sat down in the middle of the road.
++ us—
+- us, || Mở bằng gạch ngang thì đóng bằng gạch ngang.
+- us || Thiếu dấu đóng phần chèn.
+- us; || Chấm phẩy cắt chủ ngữ khỏi sat.
+E Cặp gạch ngang bao phần chèn; bỏ đi còn "The fox sat down".
+#BOU H
+P In the 1940s, conservationist Rosalie Edge's hawk sanctuary drew thousands of ______ among them was a young writer whose later book would change the way Americans thought about pesticides.
++ visitors;
+- visitors, || "among them was a young writer" là câu đảo đầy đủ, nên chỉ có phẩy là comma splice.
+- visitors || Run-on.
+- visitors: and || Hai chấm không đi cùng and.
+E Câu đảo "among them was a young writer" có chủ ngữ (writer) và động từ (was), tức là mệnh đề độc lập.
+#BOU H
+P The library's collection of sheet music, much of it donated by the families of local ______ been scanned and can now be searched by melody.
++ musicians, has
+- musicians has || Phần chèn mở bằng phẩy sau music thì phải đóng trước has.
+- musicians; has || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- musicians, it has || Thừa chủ ngữ it.
+E Khung câu: The library's collection [, much of it..., ] has been scanned.
+#BOU H
+P What the inventor wanted, she told the reporters who had gathered outside her ______ not fame but a good night's sleep.
++ workshop, was
+- workshop was || Phần chèn "she told the reporters..." mở bằng phẩy thì phải đóng bằng phẩy.
+- workshop: was || Hai chấm cắt chủ ngữ khỏi động từ.
+- workshop. Was || Bên trái chưa trọn câu, bên phải thành câu hỏi thiếu dấu.
+E Khung câu: "What the inventor wanted was not fame but..." Phần kể lại nằm giữa hai phẩy.
+#BOU H
+P Snow is quiet for a ______ the spaces between the flakes trap sound waves much as the foam on a studio's walls does.
++ reason:
+- reason, || Comma splice.
+- reason || Run-on.
+- reason, because, || Thừa phẩy sau because, và "reason because" lặp nghĩa.
+E Mệnh đề sau nêu chính lý do đó. Hai chấm = "và đây là lý do".
+#BOU H
+P The committee invited the architect Ilse ______ whose concert halls are admired for their sound, to redesign the old theater.
++ Marquardt,
+- Marquardt || Phần whose... có phẩy đóng sau sound nên cần phẩy mở.
+- Marquardt; || Chấm phẩy cắt "invited X" khỏi "to redesign".
+- Marquardt: || Hai chấm không mở được phần chèn có phẩy đóng.
+E Khung: "invited the architect Ilse Marquardt to redesign". Phần whose... nằm giữa hai phẩy. Lưu ý không có phẩy giữa architect và Ilse.
+#BOU H
+P A few of the villagers remembered the old ______ most, however, had been born long after the last speaker died.
++ language;
+- language, || "most, however, had been born" là câu đầy đủ, nên phẩy tạo comma splice.
+- language || Run-on.
+- language, with || With không đi được với mệnh đề có động từ had been born.
+E Hai mệnh đề độc lập: "A few... remembered" và "most had been born". However ở đây chỉ chèn vào giữa mệnh đề sau.
+#BOU H
+P Because they were written in pencil on the backs of ______ the composer's sketches were nearly thrown away twice.
++ envelopes,
+- envelopes || Thiếu phẩy sau mệnh đề phụ mở đầu.
+- envelopes; || Mệnh đề Because không độc lập.
+- envelopes. || "Because they were written..." thành câu cụt.
+E Mệnh đề Because đứng đầu: phẩy trước chủ ngữ chính "the composer's sketches".
+#BOU H
+P Of the seven bridges that crossed the river in 1900, only ______ survives, a stone footbridge that the army judged too weak to be worth destroying.
++ one
+- one, || Phẩy cắt chủ ngữ one khỏi động từ survives.
+- one: || Hai chấm cần câu đầy đủ bên trái.
+- one— || Gạch ngang lẻ cắt chủ ngữ khỏi động từ.
+E "only one survives": chủ ngữ và động từ liền nhau. Phần chú thích bắt đầu sau survives, không phải trước.
+#BOU H
+P The physicist Hana Brandt had a simple test for any ______ if a colleague could not repeat it by following her notes, she did not believe it herself.
++ result:
+- result, || Phẩy giữa hai mệnh đề độc lập ("Brandt had..." và "she did not believe..."): comma splice.
+- result || Run-on.
+- result, that || That if... không nối được với phần trước ở đây.
+E Phần sau trình bày chính bài kiểm tra đó, là mệnh đề đầy đủ mở bằng if: hai chấm.
+#BOU H
+P The oldest of the instruments, a flute carved from the wing bone of a ______ still plays five clear notes, each about a whole step from the next.
++ vulture,
+- vulture || Thiếu phẩy đóng phần chú thích.
+- vulture— || Mở bằng phẩy, không đóng bằng gạch ngang.
+- vulture; || Chấm phẩy cắt chủ ngữ khỏi plays.
+E Khung: "The oldest of the instruments still plays five clear notes."
+#BOU H
+P Scientists have proposed three explanations for the whales' long ______ that warm water helps them shed old skin; that it protects their calves from killer whales, which prefer the cold; and that it is simply a habit.
++ journey:
+- journey; || Chấm phẩy đã dùng để ngăn các mục; trước danh sách cần hai chấm.
+- journey || Đọc thành "journey that warm water helps", sai nghĩa.
+- journey, || Phẩy quá yếu để mở danh sách có chấm phẩy bên trong.
+E "Three explanations" + danh sách ba mệnh đề that: hai chấm.
+#BOU H
+P The mayor did not say whether the pool would be rebuilt or, if so, who would pay for ______ She said only that she was listening.
++ it.
+- it? || Câu hỏi gián tiếp sau "did not say whether" kết thúc bằng dấu chấm.
+- it, || Comma splice với câu sau, và She viết hoa.
+- it || Hai câu dính liền.
+E Cả câu là lời kể. "Who would pay for it" chỉ là phần lồng bên trong.
+#BOU H
+P Glass, wrote the critic, is the most honest of ______ hides nothing, not even the hand that wiped it.
++ materials: it
+- materials, it || Comma splice.
+- materials it || Run-on.
+- materials; which || Which mở mệnh đề phụ, không đứng sau chấm phẩy.
+E Câu sau giải thích vì sao thủy tinh "honest": hai chấm + mệnh đề độc lập.
+#BOU H
+P Many of the photographs that made the reporter famous were taken by her ______ Lucille, who asked for no credit and, until the papers were opened in 1998, received none.
++ sister
+- sister, who was || Lặp who: "who was Lucille, who asked" rườm và thừa.
+- sister; || Chấm phẩy sẽ cắt tên khỏi danh từ, và phía sau không phải câu đầy đủ.
+- sister: who was || Hai chấm không đi với who was.
+E "her sister Lucille": tên cho biết chị em nào (có thể có nhiều), viết liền không dấu.
+#BOU H
+P Early maps show a lake in the center of the ______ later ones, drawn after an expedition had crossed the region on foot, show only sand.
++ continent;
+- continent, || Comma splice: "later ones... show only sand" là câu đầy đủ.
+- continent || Đọc thành "the continent later ones": run-on.
+- continent, while, || Thừa phẩy sau while.
+E Hai mệnh đề song song: "Early maps show...; later ones show...".
+#BOU H
+P The gardener kept a record of every plant that ______ believing, she explained, that failures teach more than successes do.
++ died,
+- died || Thiếu phẩy trước cụm phân từ believing... nói về người làm vườn; bỏ phẩy thì thành cây "tin".
+- died; || Phần sau không có động từ chia nên không độc lập.
+- died. || "Believing..." thành câu cụt.
+E Cụm phân từ cuối câu bổ nghĩa cho chủ ngữ gardener, ngăn bằng phẩy.
+#BOU H
+P Whether the statue was moved to protect it from the flood or simply to make room for a parking ______ a question that the town's records, which are otherwise complete, do not answer.
++ lot is
+- lot, is || Phẩy lẻ cắt chủ ngữ (cả mệnh đề Whether...) khỏi động từ is.
+- lot; is || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- lot, it is || Mệnh đề Whether đã là chủ ngữ nên it thừa.
+E Chủ ngữ là cả mệnh đề "Whether... lot", dài nhưng vẫn không có phẩy trước is.
+#BOU H
+P The new alloy is as strong as steel and, because it contains almost no iron, does not ______ boats made of it may last for a century.
++ rust;
+- rust, || Comma splice: "boats made of it may last" là câu đầy đủ.
+- rust || Đọc thành "rust boats": run-on.
+- rust, so that, || Thừa phẩy sau so that.
+E Bên trái kết thúc trọn câu ở rust, bên phải mở câu mới: chấm phẩy.

@@ -1,0 +1,282 @@
+#TSP M
+P When a tree falls in an old forest, the gap it leaves is often described as a wound. Ecologists see something closer to an opening. Light that has not touched the ground in a century reaches seeds that have been waiting for it, and within two summers the space holds more species than the shaded forest around it. The gap will close in time, and most of the newcomers will vanish. By then, however, another tree will have fallen somewhere else.
+Q Which choice best states the main purpose of the text?
++ To present a loss in the forest as part of a cycle that sustains variety
+- To warn that forests lose most of their species when old trees begin to fall || Ngược: khoảng trống có nhiều loài hơn khu rừng xung quanh.
+- To describe the methods ecologists use to count seeds in shaded forests || Không có phương pháp đếm nào được nói tới.
+- To argue that fallen trees should be removed so that new species can grow || Bài không đưa ra khuyến nghị nào.
+E Câu 1 nêu cách nhìn quen thuộc (vết thương). Câu 2 đổi góc nhìn (khoảng mở). Phần còn lại cho thấy vòng lặp: mở, đa dạng, khép, rồi mở ở chỗ khác.
+#TSP M
+P Most of what is known about Roman cooking comes from a single recipe collection, and it is a strange witness. Its dishes call for flamingo, dormouse, and spices shipped from India. Reading it, one might suppose that Romans dined this way every night. The rubbish pits of ordinary houses tell another story: cabbage stalks, lentils, and the bones of small fish.
+Q Which choice best describes the function of the final sentence in the text as a whole?
++ It offers evidence that corrects an impression created by the source discussed earlier.
+- It gives further examples of the unusual ingredients that the collection calls for. || Cải bắp, đậu lăng là đồ thường ngày, đối lập với hồng hạc.
+- It explains why the collection's authors chose to leave out certain dishes. || Không có lý do nào của tác giả sách nấu ăn được nêu.
+- It questions whether rubbish pits can tell historians anything about cooking. || Ngược: tác giả dùng hố rác làm bằng chứng.
+E "Reading it, one might suppose..." dựng lên một ấn tượng sai. Câu cuối "tell another story" đưa bằng chứng sửa lại.
+#TSP H
+P The following text is adapted from a novel. Mr. Alder had lived beside the station for thirty-one years and claimed no longer to hear the trains. He mentioned this to every visitor. He would raise one finger as the 4:15 went by, shaking the cups on their hooks, and say, "There, you see? Not a thing." If a train was late, he grew restless, went to the window, and asked his wife whether the clock had stopped.
+Q Which choice best describes the main purpose of the text?
++ To suggest through a character's behavior that his claim about himself is untrue
+- To show how long residence near a station can damage a person's hearing || Đọc theo nghĩa đen lời ông nói.
+- To explain why a character's wife has become tired of his visitors || Người vợ chỉ được hỏi giờ, không bày tỏ gì.
+- To illustrate a character's gradual acceptance of a noisy environment || Không có tiến trình; ông vẫn bồn chồn khi tàu trễ.
+E Ông nói không nghe thấy tàu, nhưng giơ ngón tay đúng lúc tàu qua và bứt rứt khi tàu trễ. Hành động phủ nhận lời nói.
+#TSP H
+P Economists long treated gifts as a puzzle. A gift of money lets the receiver buy exactly what she wants; a scarf may miss the mark. By this reckoning, every scarf is a small waste. **The reckoning assumes that the scarf is what is being given.** Anthropologists who studied exchange in Pacific island communities reached a different view: what passes between people is the evidence that one has thought about the other, and for that purpose a risky choice is worth more than a safe one.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It exposes the premise on which the preceding argument depends so that it can be challenged.
+- It restates the conclusion of the preceding argument in simpler terms for general readers. || Nó không nhắc lại kết luận (scarf là lãng phí) mà chỉ ra giả định bên dưới.
+- It concedes that the preceding argument is correct when the gift in question is clothing. || Không có nhượng bộ nào.
+- It introduces an example that anthropologists have used to support the preceding argument. || Nhà nhân học phản bác lập luận đó, và câu này không phải ví dụ.
+E "Assumes" là chữ khóa: câu này lôi ra giả định ngầm (món quà là vật). Câu sau bác giả định đó (món quà là bằng chứng đã nghĩ tới nhau).
+#TSP M
+P In 1973 the city of Porto Vell set out to count its street dogs. Volunteers walked every block on a single Sunday and reported 4,100 animals. The following Sunday, a second group walked the same blocks and reported 2,600. Nothing had happened to the dogs. The first count had been held on a market day.
+Q Which choice best describes the overall structure of the text?
++ It reports two conflicting results and then accounts for the difference between them.
+- It describes a problem and then evaluates two proposed solutions to that problem. || Hai lần đếm không phải hai giải pháp.
+- It presents a prediction and then explains why the prediction turned out to be false. || Không có dự đoán.
+- It introduces a common belief and then provides data that seem to support that belief. || Không có quan niệm phổ biến nào.
+E 4.100 so với 2.600 (mâu thuẫn), rồi lời giải thích: lần đầu là ngày chợ.
+#CTC M
+P1 Handwriting should keep its place in schools. Students who take notes by hand tend to remember lectures better than those who type, because writing is slow: unable to record every word, they must decide what matters.
+P2 In several studies, students who typed were told in advance not to copy the lecture word for word but to summarize as they went. Their recall was close to that of students who wrote by hand. What helps, it seems, is the choosing, whatever tool is used to do it.
+Q Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?
++ By agreeing that selecting information aids memory but denying that this requires handwriting
+- By questioning whether students who take notes by hand actually remember lectures better || Text 2 không phủ nhận kết quả đó, chỉ cho thấy gõ máy cũng đạt được.
+- By arguing that typing is superior because it allows students to record more of a lecture || Text 2 nói chép nhiều không giúp ích; điều có ích là chọn lọc.
+- By claiming that the slowness of handwriting makes it a poor choice for long lectures || Không có đánh giá này.
+E Điểm chung: chọn lọc giúp nhớ. Điểm rẽ: có cần viết tay để chọn lọc không? Text 2: không, công cụ nào cũng được.
+#CTC M
+P1 The painted caves of the river valley lie so deep underground that no daylight reaches them. Their makers must have regarded painting as a sacred act, performed far from ordinary life.
+P2 Paint survives best where air and light do not disturb it. If people of the period also painted on cliffs, shelters, and hides, as traces at a few sites suggest, nearly all of that work would have been lost, leaving the deep caves to stand for a practice that may once have been everywhere.
+Q Based on the texts, the author of Text 2 would most likely say that the conclusion in Text 1
++ mistakes where paintings have been preserved for where people chose to paint.
+- overlooks the difficulty of making paint that would last in a damp cave. || Text 2 không bàn về cách làm sơn trong hang ẩm.
+- gives too much weight to paintings found on cliffs and in shelters. || Text 1 không nhắc tới tranh trên vách đá.
+- fails to consider that some caves may once have been open to daylight. || Text 2 không đưa ra khả năng này.
+E Text 1: tranh ở sâu, vậy người xưa CHỌN vẽ ở sâu. Text 2: ta chỉ THẤY tranh ở sâu vì chỗ khác đã mất. Đây là lỗi nhầm cái còn lại với cái từng có.
+#CTC H
+P1 The decline in the number of letters people write is usually mourned, but it should be measured. A nineteenth-century clerk wrote perhaps three personal letters a week. His great-granddaughter sends forty messages before lunch. By any count, we have never written to one another more.
+P2 A letter took a day to write and a week to arrive, and so its writer had to imagine what would still be true when it was read. That habit of mind left its mark on the page. Counting messages will not tell us whether it has survived.
+Q Based on the texts, how would the author of Text 2 most likely regard the comparison made in Text 1?
++ As accurate about quantity but silent on the quality that made letters distinctive
+- As flawed because it underestimates how many letters clerks wrote each week || Text 2 không tranh cãi con số.
+- As persuasive evidence that people today think more carefully about their readers || Text 2 nghi ngờ điều này.
+- As misleading because messages sent before lunch are seldom answered || Không bài nào nói về việc trả lời.
+E Text 2 chấp nhận phép đếm nhưng nói đếm không cho biết điều quan trọng: thói quen hình dung người đọc ở tương lai.
+#CID M
+P For years beekeepers believed that a queen bee ruled her hive, and the name preserves the belief. In fact she makes almost no decisions. When a colony must choose a new home, several hundred scouts inspect hollow trees, return, and dance to advertise what they have found. Scouts that visited poor sites soon stop dancing. Over a day or two the dances grow alike, and the swarm flies. The queen goes along.
+Q Which choice best states the main idea of the text?
++ Important choices in a honeybee colony are made collectively, not by its queen.
+- Scout bees use dances to tell other bees about hollow trees they have visited. || Đúng nhưng chỉ là một chi tiết trong quá trình.
+- Beekeepers have only recently discovered that every honeybee colony has a queen. || Sai: họ luôn biết có ong chúa.
+- A honeybee swarm usually takes a day or two to agree on a suitable new home. || Chi tiết về thời gian, không phải ý chính.
+E Câu 1, 2: quan niệm cũ và sự thật. Phần còn lại là ví dụ minh họa cho "she makes almost no decisions". Câu cuối "The queen goes along" chốt lại.
+#CID M
+P The following text is adapted from a novel. Every October Aunt Rosalind closed the summer house, and every October she left something behind: a kettle, a pair of gloves, once a sleeping cat. She would remember it on the drive home and refuse to turn back. "It gives the house something to look after," she said. The rest of us suspected that it gave her a reason to telephone the caretaker all winter.
+Q According to the text, what do the other family members believe about Aunt Rosalind?
++ She wants an excuse to keep in touch with someone at the summer house.
+- She is growing too forgetful to be trusted with closing the summer house. || Họ nghi bà có lý do riêng, không phải lú lẫn.
+- She thinks that the caretaker has been careless with the family's belongings. || Không có lời chê nào về người trông nhà.
+- She hopes to persuade the family to return to the summer house in winter. || Bà từ chối quay lại, và không ai bị thuyết phục gì.
+E "The rest of us suspected that it gave her a reason to telephone the caretaker": viết lại bằng từ khác là "an excuse to keep in touch".
+#CID H
+P Archaeologists once dated pottery by its style alone, on the assumption that styles spread steadily outward from the place where they were invented, like rings on a pond. The assumption was convenient, for it allowed a pot from a distant village to be labeled "later" without further work. When laboratory dating became available, some of the distant pots proved to be the oldest. The rings, it turned out, had sometimes traveled inward.
+Q Which choice best states the main idea of the text?
++ A convenient assumption about how styles spread was undercut by independent dating.
+- Laboratory dating has shown that pottery styles are too irregular to be studied. || Quá mạnh: chỉ có giả định về hướng lan truyền bị lung lay.
+- Pottery from distant villages is generally older than pottery from major centers. || Bài nói "some", không phải "generally".
+- Archaeologists preferred dating by style because laboratory methods were too costly. || Không nói tới chi phí; khi đó phương pháp phòng thí nghiệm chưa có.
+E Giả định tiện lợi, rồi kết quả phòng thí nghiệm phá giả định đó. "Sometimes" và "some" cho biết mức độ vừa phải.
+#COT M
+P Biologist Mira Oduya noticed that crabs living beneath a noisy shipping lane ate less than crabs in a quiet bay nearby. She hypothesizes that engine noise distracts the crabs, causing them to abandon food more often.
+Q Which finding, if true, would most directly support Oduya's hypothesis?
++ When recordings of ship engines were played in the quiet bay, crabs there left their food unfinished more often than before.
+- Crabs beneath the shipping lane were found to be slightly smaller on average than crabs of the same age in the quiet bay. || Nhỏ hơn có thể là hệ quả của ăn ít, nhưng không cho biết ăn ít VÌ tiếng ồn.
+- Fish living beneath the shipping lane also ate less than fish of the same species did in the quiet bay. || Hai nơi vẫn có thể khác nhau ở nhiều thứ khác ngoài tiếng ồn.
+- The amount of food available to crabs beneath the shipping lane was lower than the amount available in the quiet bay. || Đưa ra nguyên nhân khác (ít thức ăn), làm yếu giả thuyết.
+E Giả thuyết: tiếng ồn → bỏ dở thức ăn. Phép thử tốt nhất giữ nguyên nơi chốn, chỉ thêm tiếng ồn, và đo đúng hành vi bỏ dở.
+#COT M
+P In her study of the painter Ivo Marr, a critic argues that Marr's reputation as a painter of solitude is mistaken: his empty rooms are always rooms that someone has just left or is about to enter.
+Q Which description of a painting by Marr, if accurate, would most effectively illustrate the critic's claim?
++ A chair pushed back from a table where a cup of tea is still steaming
+- A narrow bed in a bare white room, seen from a window high above it || Căn phòng trống, ủng hộ danh tiếng "cô độc", tức là ý bị phản bác.
+- A crowded railway platform on which none of the travelers face one another || Không phải căn phòng trống.
+- A locked garden gate with ivy grown thickly over its handle and hinges || Dây leo cho thấy lâu rồi không ai qua, ngược với "vừa rời đi".
+E Luận điểm có hai phần: phòng trống + dấu hiệu có người vừa đi hoặc sắp tới. Ghế đẩy ra, trà còn bốc khói: vừa mới rời đi.
+#COT H
+P Historians have proposed that the spread of printed almanacs in the region taught farmers to read. Economic historian Dov Lindqvist argues that the relationship ran the other way: almanacs sold only where many farmers could already read.
+Q Which finding, if true, would most strongly support Lindqvist's argument?
++ In district after district, signatures on farm contracts became common decades before the first almanacs were sold there.
+- Districts with the highest sales of almanacs were also the districts in which the largest share of farmers could read. || Cả hai giả thuyết đều dự đoán tương quan này, nên không phân biệt được chiều.
+- Almanacs were printed with large type and many pictures so that they could be used by people who read with difficulty. || Hợp với giả thuyết almanac dạy người ta đọc.
+- Farmers who owned almanacs reported consulting them more often in winter than during the planting season. || Không nói gì về việc cái nào có trước.
+E Hai bên cùng công nhận có liên hệ, chỉ cãi nhau về CHIỀU. Bằng chứng cần cho biết thứ tự thời gian: biết chữ (chữ ký) có trước, almanac đến sau.
+#COT H
+P Researchers found that people who walk while on the phone solve word puzzles more creatively than people who sit. They propose that walking itself, rather than the change of scenery it brings, produces the effect.
+Q Which finding, if true, would most seriously weaken the researchers' proposal?
++ People pushed through a park in a wheelchair improved as much as people who walked the same route.
+- People who walked on a treadmill facing a blank wall improved as much as people who walked outdoors. || Ủng hộ: không đổi cảnh mà vẫn có tác dụng.
+- People who walked quickly improved more than people who walked the same distance slowly. || Hợp với giả thuyết việc đi bộ có tác dụng.
+- People who disliked word puzzles improved about as much as people who enjoyed them. || Không liên quan tới đi bộ hay cảnh vật.
+E Để làm yếu "đi bộ, không phải cảnh vật", cần trường hợp có đổi cảnh, KHÔNG đi bộ, mà tác dụng vẫn đủ. Người ngồi xe lăn được đẩy qua công viên là đúng trường hợp đó.
+#COQ M
+T Average Nightly Sleep and Next-Day Error Rate, Four Shift Teams
+R Team|Sleep (hours)|Errors per 1,000 tasks
+R A|7.8|4
+R B|6.9|9
+R C|6.1|15
+R D|7.7|12
+P A factory manager concluded that sleep alone determines how many errors a team makes. An outside consultant disagreed, pointing to a pair of teams in the table: ______
+Q Which choice most effectively uses data from the table to complete the consultant's argument?
++ teams A and D slept nearly the same amount, yet D made three times as many errors.
+- team C slept the least of the four teams and made the most errors per 1,000 tasks. || Đúng số liệu nhưng ủng hộ người quản lý.
+- team A slept nearly an hour longer than team B and made fewer than half as many errors. || Đúng số liệu, lại ủng hộ người quản lý.
+- teams B and D made errors at similar rates, both of them higher than the rate for team A. || Đúng số liệu nhưng không nói tới giấc ngủ, nên không bác được gì.
+E Để bác "chỉ có giấc ngủ quyết định": cần cặp đội ngủ NHƯ NHAU mà lỗi KHÁC NHAU. A 7,8 giờ, 4 lỗi; D 7,7 giờ, 12 lỗi.
+#COQ M
+T Seedlings Surviving After One Year (percent)
+R Soil treatment|Full sun|Partial shade
+R None|22|41
+R Compost|35|58
+R Compost and fungi|61|63
+P Botanists tested whether adding soil fungi helps seedlings survive. They concluded that the fungi matter most where conditions are harshest. In support, they noted that ______
+Q Which choice most effectively uses data from the table to complete the statement?
++ adding fungi to compost raised survival by 26 percentage points in full sun but by only 5 in partial shade.
+- seedlings given both compost and fungi survived at a rate of 63 percent when they were grown in partial shade. || Một con số đơn lẻ, không so sánh nơi khắc nghiệt với nơi dễ chịu.
+- in untreated soil, seedlings in partial shade survived at nearly twice the rate of seedlings in full sun. || Đúng số liệu, cho thấy nắng khắc nghiệt hơn, nhưng không nói gì về nấm.
+- compost alone raised survival by 13 percentage points in full sun and by 17 in partial shade. || Nói về phân ủ, không phải nấm.
+E Luận điểm: tác dụng của NẤM lớn nhất ở nơi KHẮC NGHIỆT nhất. Cần hai hiệu số: nắng 61 - 35 = 26, bóng râm 63 - 58 = 5.
+#COQ H
+T Share of Household Water Use, Two Towns (percent)
+R Use|Marlow|Easton
+R Garden|40|10
+R Bathing|30|45
+R Kitchen|20|30
+R Laundry|10|15
+P The two towns have equal populations. A student claims that Easton's residents use more water for bathing than Marlow's do. A classmate replies that the table cannot establish this because ______
+Q Which choice most effectively completes the classmate's reply?
++ it gives each use as a share of a town's total, and the totals may differ.
+- it shows that Marlow's residents devote 40 percent of their water to gardens. || Đúng, nhưng chưa chỉ ra vì sao kết luận không vững.
+- it lists four uses of water and omits others that may be important. || Các cột cộng lại đủ 100, và việc bỏ sót không giải thích vấn đề.
+- it reports a larger share for bathing in Easton than it does in Marlow. || Đây chính là căn cứ của người thứ nhất.
+E Bẫy phần trăm và số lượng: 45% của một tổng nhỏ có thể ít hơn 30% của một tổng lớn. Bảng không cho tổng.
+#INF M
+P A species of moth in the region has lost its taste for nectar: adults have no working mouthparts and live on energy stored when they were caterpillars. In warm years the adults fly for about nine days, in cool years for as many as fifteen, though they carry the same store in both. This suggests that in cool weather the moths ______
++ use up their stored energy at a slower rate.
+- begin adult life with a larger store of energy. || Bài nói rõ "the same store in both".
+- find sources of nectar that are absent in warm years. || Chúng không có miệng để ăn.
+- spend more of their time in flight than in warm weather. || Bay nhiều hơn sẽ tốn thêm năng lượng, làm đời ngắn lại.
+E Cùng lượng dự trữ, sống lâu hơn, không ăn thêm: chỉ còn cách tiêu hao chậm hơn.
+#INF M
+P The town's records list every shop that paid the market tax in 1790, and no bakery appears among them. Yet travelers' letters from the same year praise the town's bread, and one names the street where it was sold. Since bread sold from private houses was exempt from the tax, it is likely that the town's bakers ______
++ were working out of their own homes.
+- were refusing to pay the tax that they owed. || Bán tại nhà được miễn thuế nên không có khoản nào phải nợ.
+- had left the town before the records were made. || Thư cùng năm nói bánh vẫn được bán.
+- sold their bread mainly to visiting travelers. || Du khách khen bánh không có nghĩa họ là khách chính.
+E Ba dữ kiện: không có trong sổ thuế, bánh vẫn được bán, bán tại nhà thì miễn thuế. Ghép lại: họ bán tại nhà.
+#INF H
+P Critics have long assumed that the playwright wrote her comedies quickly, since the surviving manuscripts contain almost no corrections. But paper in her city was expensive, and account books show that she bought large numbers of wax tablets, whose surface can be scraped smooth and written on again. The clean manuscripts may therefore indicate only that ______
++ whatever revising she did took place before she wrote on paper.
+- she wrote her comedies even more quickly than critics have assumed. || Ngược hướng: tablet gợi ý rằng bà có sửa.
+- she could not afford the paper that her city's other writers used. || Bà có bản thảo trên giấy.
+- the corrected versions of her manuscripts have since been lost. || Không cần giả định bản thảo mất; tablet đã giải thích đủ.
+E Bản thảo sạch, giấy đắt, nhiều bảng sáp xóa được: việc sửa diễn ra trên sáp. "Indicate only that" báo trước một kết luận khiêm tốn hơn kết luận của giới phê bình.
+#INF H
+P Visitors to a science museum were asked to rate how well they understood how a zipper works. Most gave themselves high marks. They were then asked to write a step-by-step explanation, and few could finish one. Asked to rate themselves again, nearly all lowered their scores. Visitors who were merely given time to think, without writing, did not change their scores. The results suggest that people ______
++ may not discover the limits of their understanding until they try to explain something.
+- understand everyday objects less well than they understand unfamiliar ones. || Không có so sánh với vật lạ.
+- become more modest about their knowledge when given enough time to reflect. || Nhóm chỉ suy nghĩ không đổi điểm: trái ngược.
+- lose confidence whenever researchers ask them the same question twice. || Nhóm suy nghĩ cũng được hỏi hai lần mà không đổi.
+E Nhóm so sánh rất quan trọng: chỉ nghĩ thì không đổi, phải viết lời giải thích mới nhận ra mình hiểu ít.
+#INF H
+P In most songbirds, a male that sings a longer song attracts more mates. In one valley, however, males of a certain finch sing songs only half as long as those of their relatives elsewhere, and females there show no preference for longer ones. The valley is also home to a hawk, absent elsewhere in the finch's range, that finds its prey by sound. It is reasonable to conclude that in the valley, ______
++ the danger of singing at length has outweighed the advantage it brings elsewhere.
+- female finches have lost the ability to tell long songs from short ones. || Không thích khác với không phân biệt được.
+- the hawk hunts finches more often than it hunts any other kind of bird. || Không có dữ liệu về các loài mồi khác.
+- finches with short songs migrated there in order to escape from predators. || Thung lũng mới là nơi có diều hâu.
+E "However" + diều hâu săn bằng tai chỉ có ở thung lũng: hót dài thành nguy hiểm, nên lợi thế cũ không còn đáng.
+#TRA M
+P The bridge was designed to sway slightly in strong wind, and engineers had tested models of it for years. ______ no one was alarmed when it began to move on opening day. The alarm came later, when it would not stop.
++ Accordingly,
+- Nevertheless, || Không ai lo là điều hợp lý sau khi đã thử nghiệm, không phải ngược lại.
+- For example, || Câu sau không phải ví dụ.
+- In addition, || Quan hệ là kết quả, không phải thêm ý.
+E Đã được thiết kế để lắc + đã thử nghiệm → vì thế không ai lo.
+#TRA M
+P Copper pots heat quickly and evenly, which is why pastry cooks prize them. ______ copper reacts with acidic foods, so a pot meant for tomatoes is usually lined with tin.
++ On the other hand,
+- Similarly, || Một câu khen, một câu nêu hạn chế: không tương tự.
+- As a result, || Phản ứng với axit không phải kết quả của việc nóng nhanh.
+- In other words, || Câu sau không diễn đạt lại câu trước.
+E Ưu điểm, rồi nhược điểm: hai mặt đối lập.
+#TRA H
+P The philosopher did not claim that machines would never think. ______ he argued that we would have no way of knowing if they did, since the only thinking we can observe directly is our own.
++ Rather,
+- Likewise, || Câu một phủ nhận một luận điểm, câu hai nêu luận điểm thật: không phải tương tự.
+- Consequently, || Luận điểm thật không phải là kết quả của việc không nói điều khác.
+- Moreover, || Không phải thêm ý; đây là thay thế.
+E Khung "did not claim X. Rather, he argued Y": đính chính, thay X bằng Y.
+#TRA H
+P Most of the island's bats feed on insects caught in flight. One species has given up flying after its dinner altogether; it walks along the forest floor on folded wings, turning over leaves. ______ it still sleeps, like all its relatives, hanging upside down.
++ Even so,
+- Thus, || Ngủ treo ngược không phải kết quả của việc đi bộ.
+- Specifically, || Không phải chi tiết hóa ý trước.
+- Meanwhile, || Không có hai việc xảy ra cùng lúc được so sánh.
+E Loài này khác họ hàng ở cách săn, tuy vậy vẫn giống ở cách ngủ: nhượng bộ rồi đảo chiều. "Still" là dấu hiệu.
+#TRA H
+P To test whether the ink was modern, chemists looked for titanium dioxide, a white pigment not manufactured before the twentieth century. They found traces of it in every line of the map. ______ traces of the same compound were later detected in several manuscripts whose medieval origin no one disputes.
++ However,
+- Therefore, || Việc tìm thấy ở bản thảo khác không phải kết quả của việc tìm thấy ở bản đồ.
+- In particular, || Các bản thảo khác không phải chi tiết của "every line of the map".
+- To that end, || Không có mục đích nào ở câu trước được theo đuổi.
+E Câu trước dường như chứng minh bản đồ là giả. Câu sau phá giá trị của bằng chứng đó. Cùng nói về "found traces" nên dễ chọn từ cùng chiều, nhưng ý nghĩa ngược nhau.
+#SYN E
+N The tardigrade is a tiny animal that lives in moss and wet soil.
+N It is usually less than one millimeter long.
+N In dry conditions it curls into a ball called a tun.
+N A tun can survive for years without water.
+N When water returns, the animal becomes active again within hours.
+Q The student wants to explain how tardigrades survive dry periods. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In dry conditions, a tardigrade curls into a ball called a tun, which can last for years without water.
+- The tardigrade, a tiny animal that lives in moss and wet soil, is usually less than one millimeter long. || Giới thiệu con vật, không nói cách sống qua khô hạn.
+- Tardigrades live in moss and wet soil, where they can become active within hours when water returns. || Nói lúc nước về, không nói cách chịu khô.
+- A tardigrade is a tiny animal, but it can survive for years, unlike many other animals of its size. || Không nói "bằng cách nào", và so sánh không có trong ghi chú.
+E Mục tiêu: HOW they survive DRY periods. Cần có cơ chế (cuộn thành tun) và điều kiện khô.
+#SYN M
+N Hedy Lamarr was a film actress born in Vienna in 1914.
+N George Antheil was a composer born in New Jersey in 1900.
+N In 1942 the two received a patent for a radio system.
+N The system made signals jump among 88 frequencies.
+N Eighty-eight is the number of keys on a piano.
+Q The student wants to emphasize a connection between the invention and one inventor's profession. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The radio system patented by Lamarr and the composer Antheil used 88 frequencies, one for each key on a piano.
+- Lamarr, a film actress born in Vienna, and Antheil, a composer born in New Jersey, received a patent in 1942 for a radio system. || Có nghề nghiệp nhưng không nối nghề với phát minh.
+- In 1942, Lamarr and Antheil received a patent for a radio system that made signals jump among 88 frequencies. || Có con số 88 nhưng không nối tới âm nhạc.
+- Although Lamarr was an actress and Antheil was a composer, the two of them worked together on a radio system. || "Although" còn gợi ý nghề không liên quan.
+E Cần ba mảnh: composer + 88 tần số + 88 phím đàn. Chỉ một đáp án có đủ.
+#SYN M
+N The baobab stores water in its trunk.
+N The saguaro cactus stores water in its stem.
+N The baobab grows in Africa, Madagascar, and Australia.
+N The saguaro grows in the Sonoran Desert.
+N Both plants swell visibly after rain.
+Q The student wants to emphasize a similarity between the two plants to an audience already familiar with both. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Like the baobab's trunk, the saguaro's stem swells visibly after rain as the plant takes on water.
+- The baobab, a tree found in Africa, Madagascar, and Australia, stores water, as does the saguaro, a cactus of the Sonoran Desert. || Có điểm chung nhưng giới thiệu lại hai loài, thừa với người đã biết.
+- The baobab grows on two continents and one large island, whereas the saguaro grows only in the Sonoran Desert. || Nêu khác biệt.
+- After rain, the saguaro swells visibly because the plant stores water in its stem rather than in its roots. || Chỉ nói một loài; chi tiết "roots" không có trong ghi chú.
+E Hai điều kiện: similarity + audience familiar (không định nghĩa lại). 
+#SYN H
+N In 1911, a team led by Hiram Bingham was taken to Machu Picchu by local farmers.
+N Families were living and farming among the ruins when he arrived.
+N Newspapers reported that Bingham had discovered a lost city.
+N In 1902, Agustín Lizárraga had written his name on a wall there.
+N Lizárraga was a landowner from the area.
+Q The student wants to challenge the claim that Bingham discovered a lost city. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ When Bingham was led to Machu Picchu in 1911, families were already farming there, and a local landowner had left his name on a wall in 1902.
+- In 1911, newspapers reported that Hiram Bingham, whose team was led there by local farmers, had discovered the lost city of Machu Picchu. || Nhắc lại tuyên bố chứ không phản bác.
+- Agustín Lizárraga, a landowner from the area around Machu Picchu, wrote his name on a wall there nine years before 1911. || Có một bằng chứng nhưng không nối tới Bingham hay tuyên bố của ông.
+- Machu Picchu became known to newspaper readers in 1911, when a team led by Hiram Bingham visited the ruins with the help of farmers. || Nói về việc được báo chí biết tới, không bác "lost".
+E Muốn bác "discovered a lost city" thì phải cho thấy nơi đó không hề mất: có người đang sống, có người đã đến trước.

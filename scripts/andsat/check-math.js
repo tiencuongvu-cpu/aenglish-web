@@ -1,6 +1,8 @@
 const G=require('../../public/andsat/js/mathgen.js');const katex=require('../../public/andsat/vendor/katex.min.js');
+/* node check-math.js 0/4 checks only every 4th template, so four can run side by side */
+const [sh,of]=(process.argv[2]||'0/1').split('/').map(Number);const TS=G.templates.filter((_,i)=>i%of===sh);
 let bad={},n=0;const note=(id,m,q)=>{const k=id+': '+m;(bad[k]=bad[k]||{c:0,q}).c++;};
-const by={};G.templates.forEach(t=>{by[t.skill]=by[t.skill]||{E:0,M:0,H:0,X:0};by[t.skill][t.d]++;
+const by={};TS.forEach(t=>{by[t.skill]=by[t.skill]||{E:0,M:0,H:0,X:0};by[t.skill][t.d]++;
  const uniq=new Set();let sprN=0;
  for(let s=1;s<=300;s++)for(const spr of [0,1]){let q;try{q=G.make(t.id,s,spr)}catch(e){note(t.id,e.message);continue}n++;
   if(!q.ok)note(t.id,'check failed',q.q);if(!spr)uniq.add(q.q+q.fig);if(q.type==='spr')sprN++;
@@ -11,4 +13,4 @@ const by={};G.templates.forEach(t=>{by[t.skill]=by[t.skill]||{E:0,M:0,H:0,X:0};b
  }
  if(uniq.size<40)console.log('few variants',t.id,uniq.size);
 });
-console.log('templates',G.templates.length,'questions',n,by);console.log(bad);
+console.log('templates',TS.length,'of',G.templates.length,'questions',n,by);console.log(bad);

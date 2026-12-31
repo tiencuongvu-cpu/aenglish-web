@@ -1,0 +1,459 @@
+#COQ E
+T Average Monthly Rainfall in Port Lina (Millimeters)
+R Month|Rainfall
+R January|210
+R April|95
+R July|12
+R October|60
+P Port Lina has a very wet season and a very dry one. Travelers who hope to avoid rain should plan their visit for July, when ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the city receives an average of only 12 millimeters of rain.
+- the city receives an average of 210 millimeters of rain. || Đó là số của tháng Một.
+- the city receives more rain than it receives in October. || Tháng Mười 60, tháng Bảy chỉ 12.
+- the city receives about half the rain it receives in April. || Nửa của 95 là khoảng 47, không phải 12.
+E Hàng July: 12 mm, thấp nhất bảng.
+#COQ E
+T Books Borrowed at Hill Street Library
+R Type of book|2015|2025
+R Novels|4,200|4,100
+R Cookbooks|600|1,500
+R Travel guides|900|350
+P The librarians at Hill Street Library noticed that readers' interests changed between 2015 and 2025. For example, the number of cookbooks borrowed ______
+Q Which choice most effectively uses data from the table to complete the text?
++ rose from 600 to 1,500.
+- fell from 900 to 350. || Đó là sách du lịch.
+- rose from 350 to 900. || Đảo ngược số của sách du lịch.
+- stayed close to 4,200. || Đó là tiểu thuyết.
+E Hàng Cookbooks: 2015 là 600, 2025 là 1,500.
+#COQ E
+T Time Needed to Travel from Alden to Bray
+R Way of traveling|Minutes
+R Bus|50
+R Train|35
+R Bicycle|70
+R Car|40
+P Many residents of Alden assume that a car is the fastest way to reach Bray. In fact, ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the train takes 35 minutes, 5 fewer than a car does.
+- the bus takes 50 minutes, 10 fewer than a car does. || Xe buýt chậm hơn ô tô 10 phút.
+- a bicycle takes 70 minutes, longer than a car does. || Đúng số nhưng không bác được ý "ô tô nhanh nhất".
+- a car takes 40 minutes, 10 fewer than the bus does. || Đúng số nhưng lại ủng hộ ô tô.
+E "In fact" cần thứ nhanh hơn ô tô: tàu, 35 phút.
+#COQ E
+T Heights of Four Volcanoes
+R Volcano|Country|Height (meters)
+R Mount Fuji|Japan|3,776
+R Cotopaxi|Ecuador|5,897
+R Mount Etna|Italy|3,403
+R Kilimanjaro|Tanzania|5,895
+P A student preparing a report wants to name the tallest volcano in the table. The student should write about ______
+Q Which choice most effectively uses data from the table to complete the text?
++ Cotopaxi, which is 5,897 meters high.
+- Kilimanjaro, which is 5,895 meters high. || Kém Cotopaxi 2 mét.
+- Mount Fuji, which is 3,776 meters high. || Đứng thứ ba.
+- Mount Etna, which is 3,403 meters high. || Thấp nhất bảng.
+E So 5,897 với 5,895: đọc kỹ chữ số cuối.
+#COQ E
+T Students Who Chose Each Club at Marlow School
+R Club|Grade 9|Grade 10
+R Chess|18|25
+R Drama|40|22
+R Robotics|15|38
+R Music|30|31
+P The principal wants to know which club gained the most members between Grade 9 and Grade 10. According to the table, that club is ______
+Q Which choice most effectively uses data from the table to complete the text?
++ robotics, which has 15 students in Grade 9 and 38 in Grade 10.
+- chess, which has 18 students in Grade 9 and 25 in Grade 10. || Chỉ tăng 7.
+- music, which has 30 students in Grade 9 and 31 in Grade 10. || Chỉ tăng 1.
+- drama, which has 40 students in Grade 9 and 22 in Grade 10. || Giảm 18.
+E Tính hiệu: robotics +23, chess +7, music +1, drama −18.
+#COQ E
+T Sleep and Test Scores in One Class
+R Hours of sleep|Average score
+R 5|61
+R 6|68
+R 7|77
+R 8|83
+P A teacher tells her class that sleeping more before a test may help. In her class, students who slept 8 hours ______
+Q Which choice most effectively uses data from the table to complete the text?
++ had an average score of 83, compared with 61 for those who slept 5.
+- had an average score of 77, compared with 68 for those who slept 6. || 77 là của nhóm ngủ 7 tiếng.
+- had an average score of 61, compared with 83 for those who slept 5. || Đảo hai con số.
+- had an average score of 68, compared with 83 for those who slept 7. || Sai cả hai số.
+E Ngủ 8 tiếng: 83. Ngủ 5 tiếng: 61.
+#COQ E
+T Weight of Trash Collected on Four Beaches (Kilograms)
+R Beach|May|September
+R Sandy Cove|120|45
+R Gull Point|80|82
+R East Bay|60|150
+R Pine Beach|95|90
+P In June, volunteers at only one of the four beaches began a weekly cleanup. The trash collected there had fallen by more than half by September. The volunteers must have worked at ______
+Q Which choice most effectively uses data from the table to complete the text?
++ Sandy Cove, where the weight fell from 120 kilograms to 45.
+- Pine Beach, where the weight fell from 95 kilograms to 90. || Có giảm nhưng chưa tới một nửa.
+- East Bay, where the weight rose from 60 kilograms to 150. || Tăng, không giảm.
+- Gull Point, where the weight rose from 80 kilograms to 82. || Tăng nhẹ.
+E Giảm hơn một nửa: 120 xuống 45 (nửa của 120 là 60).
+#COQ E
+T Languages Spoken at Home by Students in Two Schools
+R School|One language|Two or more languages
+R Northside|310|190
+R Riverside|220|280
+P At Riverside, unlike at Northside, ______
+Q Which choice most effectively uses data from the table to complete the text?
++ more students speak two or more languages at home than speak only one.
+- more students speak only one language at home than speak two or more. || Đó là Northside (310 so với 190).
+- fewer than 200 students speak two or more languages at home. || Riverside có 280.
+- the number of students who speak one language at home is 310. || 310 là của Northside.
+E Riverside: 280 lớn hơn 220. Northside: 190 nhỏ hơn 310. Đó là điểm khác nhau.
+#COQ M
+T Seeds That Sprouted after Different Treatments (%)
+R Treatment|Species A|Species B
+R None|12|64
+R Smoke|71|66
+R Heat|15|31
+P Some plants in fire-prone regions produce seeds that sprout only after a fire. Botanists wanted to know which signal the seeds respond to. They concluded that Species A responds to smoke rather than to heat, since ______
+Q Which choice most effectively uses data from the table to complete the text?
++ 71% of its seeds sprouted after smoke but only 15% after heat, about the same as with no treatment.
+- 71% of its seeds sprouted after smoke, slightly more than the 66% of Species B's seeds that did so. || So hai loài với nhau, không so khói với nhiệt.
+- 15% of its seeds sprouted after heat, whereas 31% of the seeds of Species B sprouted after the same treatment. || Chỉ nói về nhiệt.
+- 12% of its seeds sprouted with no treatment, a far smaller share than the 64% of Species B's seeds that did. || Không nhắc tới khói hay nhiệt.
+E Cần đủ ba số của loài A: khói 71, nhiệt 15, không xử lý 12.
+#COQ M
+T Average Speed of Traffic on Three Streets (Kilometers per Hour)
+R Street|Before trees|After trees
+R Elm Street|52|44
+R Dock Road|50|49
+R Mill Lane|47|38
+P City engineers planted trees close to the edges of three streets, predicting that drivers would slow down. On Dock Road, however, the trees were planted ten meters back from the edge. The results suggest that the distance matters: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ average speed fell by 8 and 9 kilometers per hour on Elm Street and Mill Lane but by only 1 on Dock Road.
+- average speed fell on all three of the streets, including Dock Road, after the trees had been planted. || Đúng nhưng bỏ qua sự khác biệt về khoảng cách.
+- average speed on Mill Lane, at 38 kilometers per hour, was the lowest recorded on any of the streets. || Một con số không cho thấy vai trò khoảng cách.
+- average speed on Dock Road was lower than on Elm Street before trees were planted but higher afterward. || Đúng số liệu, nhưng không cho biết mức giảm.
+E Trồng sát: 52−44 = 8, 47−38 = 9. Trồng xa: 50−49 = 1.
+#COQ M
+T Share of Households with Access to Electricity (%)
+R Region|2000|2010|2020
+R North|35|58|91
+R Central|72|85|94
+R South|28|33|41
+P Officials often describe the country's electrification as a success shared by all. The national average has indeed risen quickly. The figures for the South, however, tell a different story: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ access there rose only from 28% to 41% in twenty years, while the North went from 35% to 91%.
+- access there rose from 28% to 41% in twenty years, showing that every region has made progress. || Số đúng nhưng kết luận trái với "however".
+- access there was 28% in 2000, lower than the share in the North or in the Central region. || Chỉ nói điểm xuất phát, chưa cho thấy tụt lại.
+- access there was 33% in 2010, about the same as the share in the North ten years earlier. || Đúng gần đúng nhưng không cho thấy câu chuyện khác.
+E Miền Nam bắt đầu gần bằng miền Bắc mà hai mươi năm sau bị bỏ xa.
+#COQ M
+T Visitors to Two Museums on Free and Paid Days
+R Museum|Paid day|Free day
+R Art Museum|1,100|2,900
+R Science Museum|2,400|2,500
+P A city council member proposes making both museums free every day, arguing that the price of a ticket keeps people away. A colleague replies that this may be true of only one of the museums. Data from the table support the colleague's reply by showing that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ free admission brought 1,800 more visitors to the Art Museum but only 100 more to the Science Museum.
+- free admission brought more visitors to both of the museums than they received when a ticket was required. || Ủng hộ người đề xuất, không phải người đồng nghiệp.
+- the Science Museum had more than twice as many visitors as the Art Museum had on the days that were paid. || 2,400 hơn gấp đôi 1,100: đúng, nhưng không nói tác dụng miễn phí.
+- the Art Museum had 400 more visitors than the Science Museum had on the days when both were free. || Đúng (2,900−2,500) nhưng không so với ngày thu tiền.
+E Art: 2,900−1,100 = 1,800. Science: 2,500−2,400 = 100.
+#COQ M
+T Words Remembered by Participants
+R Group|After 10 minutes|After 1 week
+R Studied for 60 minutes in one session|34|9
+R Studied for 20 minutes on three days|28|21
+P Psychologist Hedda Rask wanted to know whether it is better to study in one long session or in several short ones. She found that the answer depends on how long the knowledge must last: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the single-session group remembered more words after 10 minutes, but the three-day group remembered more after a week.
+- the single-session group remembered more words than the three-day group both after 10 minutes and after a week. || Sau một tuần 9 nhỏ hơn 21.
+- the three-day group remembered 28 words after 10 minutes, but that number had fallen to 21 by the time a week had passed. || Đúng nhưng chỉ nói về một nhóm.
+- the three-day group studied for a total of 60 minutes, which is the same as the time that the single-session group spent. || Đây là thiết kế, không phải kết quả.
+E 34 lớn hơn 28 lúc đầu; 9 nhỏ hơn 21 sau một tuần: đảo thứ tự.
+#COQ M
+T Nests of Two Species of Heron in One Wetland
+R Year|Gray heron|Night heron
+R 2005|140|60
+R 2010|132|75
+R 2015|90|118
+R 2020|64|151
+P Ecologists have suggested that night herons are gradually replacing gray herons in the wetland. The table is consistent with this suggestion: between 2005 and 2020, ______
+Q Which choice most effectively uses data from the table to complete the text?
++ gray heron nests fell from 140 to 64 while night heron nests rose from 60 to 151.
+- gray heron nests outnumbered night heron nests by 80 in 2005 and by 57 in 2010. || Đúng, nhưng chỉ tới 2010 và chưa cho thấy đổi chỗ.
+- the total number of nests of both species together rose from 200 to 215. || Đúng tổng, nhưng không nói loài này thay loài kia.
+- the number of night heron nests increased during each of the five-year periods. || Chỉ một nửa câu chuyện: thiếu loài kia giảm.
+E "Replacing" cần cả hai chiều: một loài giảm, loài kia tăng.
+#COQ M
+T Price and Sales of a Novel in Three Formats
+R Format|Price ($)|Copies sold
+R Hardcover|28|3,000
+R Paperback|14|9,000
+R E-book|10|5,000
+P A publisher assumed that the cheapest format of a novel would sell the most copies. This did not prove to be the case: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the paperback, at $14, sold 9,000 copies, while the e-book, at $10, sold 5,000.
+- the hardcover, at $28, sold 3,000 copies, fewer than either of the other formats. || Hợp với ý "đắt thì bán ít", không bác giả định.
+- the e-book, at $10, sold 5,000 copies, while the hardcover, at $28, sold 3,000. || Rẻ hơn bán nhiều hơn: ủng hộ giả định.
+- the paperback, at $14, cost exactly half of what readers paid for the hardcover. || Chỉ nói giá.
+E Phải cho thấy loại rẻ nhất KHÔNG bán nhiều nhất: e-book thua paperback.
+#COQ M
+T Survival of Young Oaks after Five Years (%)
+R Planting site|Fenced|Unfenced
+R Near forest|82|31
+R Open field|79|76
+P Foresters wondered whether fences, which keep out deer, are worth their cost. The data suggest that fences are most useful near the forest, where ______
+Q Which choice most effectively uses data from the table to complete the text?
++ 82% of fenced oaks survived but only 31% of unfenced ones did.
+- 82% of fenced oaks survived, a higher share than in the open field. || 82 so với 79 không cho thấy ích lợi của rào.
+- 31% of unfenced oaks survived, compared with 76% in the open field. || Cho thấy nơi gần rừng nguy hiểm, nhưng chưa nói rào giúp gì.
+- 79% of fenced oaks survived and 76% of the unfenced ones did as well. || Đó là số của cánh đồng trống.
+E Lợi ích của rào = có rào trừ không rào: gần rừng 51 điểm, ngoài đồng 3 điểm.
+#COQ M
+T Minutes of Daily Exercise and Resting Heart Rate
+R Group|Minutes per day|Average resting heart rate (beats per minute)
+R 1|0|76
+R 2|15|70
+R 3|30|65
+R 4|60|64
+P A doctor tells patients that even a modest amount of exercise is worthwhile and that they need not feel discouraged if they cannot do a great deal. Data from the table support the doctor's advice: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the average rate was 11 beats lower with 30 minutes than with none, but only 1 beat lower with 60 minutes than with 30.
+- the average rate was 64 in the group that exercised for 60 minutes, which was the lowest rate recorded for any of the groups. || Khuyến khích tập NHIỀU, không phải tập vừa.
+- the average rate was 76 in the group that did not exercise, which was the highest rate recorded for any of the groups. || Chỉ cho thấy không tập là không tốt.
+- the average rate was lower in each group than it was in the group that exercised for fewer minutes every day. || Xu hướng đúng nhưng không cho thấy tập vừa đã đủ.
+E 76→65 giảm 11 nhờ 30 phút đầu; 65→64 chỉ thêm 1 nhờ 30 phút sau.
+#COQ M
+T Letters Exchanged by Two Scientists
+R Decade|From Ito to Baum|From Baum to Ito
+R 1920s|41|38
+R 1930s|56|12
+R 1940s|3|2
+P A biographer writes that the friendship between Ito and Baum had become one-sided by the 1930s, well before the war brought it to an end. The table supports this view, since in the 1930s ______
+Q Which choice most effectively uses data from the table to complete the text?
++ Ito wrote 56 letters to Baum but received only 12.
+- Ito and Baum exchanged fewer letters than in the 1920s. || 68 so với 79: đúng, nhưng "one-sided" cần so hai chiều.
+- Ito wrote more letters to Baum than in the 1920s. || Đúng (56 so với 41) nhưng thiếu chiều ngược lại.
+- Baum wrote 38 letters to Ito but received only 41. || Số của thập niên 1920, và chúng gần bằng nhau.
+E One-sided = một chiều: 56 gửi đi, 12 nhận về.
+#COQ M
+T Fuel Used per Passenger on a 500-Kilometer Trip (Liters)
+R Vehicle|Half full|Full
+R Airplane|36|18
+R Bus|9|4.5
+R Car|14|7
+P It is often said that flying is always the least efficient way to travel. A transportation analyst points out that this depends on how many seats are occupied. For instance, ______
+Q Which choice best uses data from the table to evaluate the analyst's point for airplanes and cars?
++ an airplane uses more fuel per passenger than a car does even when the airplane is full and the car is half full.
+- an airplane uses less fuel per passenger when it is full than a car does when the car is only half full. || 18 lớn hơn 14, nên sai.
+- an airplane uses twice as much fuel per passenger when it is half full as it does when it is full. || Đúng nhưng không so với ô tô.
+- an airplane uses as much fuel per passenger when it is full as a car does when it is full. || 18 so với 7.
+E So trường hợp thuận lợi nhất cho máy bay (18) với bất lợi nhất cho ô tô (14): máy bay vẫn tốn hơn, tức số liệu KHÔNG ủng hộ nhà phân tích.
+#COQ M
+T Bacteria Remaining on Surfaces after Two Hours (%)
+R Surface|Dry room|Humid room
+R Steel|82|88
+R Plastic|79|90
+R Copper|6|4
+P Hospitals are considering replacing steel door handles with copper ones. Researchers note that copper's advantage does not seem to depend on the conditions of the room, given that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ no more than 6% of bacteria remained on copper in either room, while at least 82% remained on steel.
+- no more than 6% of bacteria remained on copper in the dry room, where 79% remained on plastic. || Chỉ một phòng, nên không nói được về điều kiện.
+- fewer bacteria remained on steel in the dry room than remained on it in the humid room. || Không nhắc tới đồng.
+- more bacteria remained on plastic than on any other surface when the room was humid. || Không nhắc tới đồng.
+E "Does not depend on conditions" cần cả hai phòng: đồng 6 và 4, thép 82 và 88.
+#COQ M
+T Reading Speed and Understanding
+R Method|Words per minute|Questions correct (%)
+R Normal reading|240|81
+R Skimming|450|58
+R Speed-reading course|430|59
+P Advertisements for a speed-reading course promise that readers will "read twice as fast and miss nothing." A researcher who tested its graduates disagrees, noting that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ graduates answered 59% of questions correctly, about the same as untrained people who skimmed.
+- graduates read 430 words per minute, a good deal faster than people who were reading normally. || Ủng hộ quảng cáo phần nhanh.
+- people who read normally answered 81% of questions correctly at 240 words per minute. || Chưa nhắc tới học viên của khóa học.
+- people who skimmed read 450 words per minute, slightly faster than the graduates did. || Về tốc độ; lời hứa bị bác là "miss nothing".
+E "Miss nothing" bị bác bởi mức hiểu: 59%, không hơn đọc lướt (58%).
+#COQ M
+T Average Temperature at Noon in Midsummer (°C)
+R Surface|Temperature
+R Dark roof|66
+R White roof|44
+R Planted roof|33
+R Air|32
+P An architect wants to convince a city that planted roofs do more than white paint to keep buildings cool. She should point out that at noon ______
+Q Which choice most effectively uses data from the table to complete the text?
++ a planted roof is about as cool as the air, while a white roof is 12 degrees warmer than the air.
+- a white roof is 22 degrees cooler than a dark one, although both of them receive the same sunlight. || Ủng hộ sơn trắng.
+- a dark roof is more than twice as warm as the air around it, which makes the building hard to cool. || Chỉ nói mái tối.
+- a planted roof is 33 degrees cooler than a dark one, which is the hottest of the three kinds of roof. || Đúng (66−33) nhưng so với mái tối, không so với sơn trắng.
+E So cỏ với sơn trắng: 33 gần bằng 32; 44 hơn 12 độ.
+#COQ M
+T Percentage of Films with Music by Women
+R Country|1990–1999|2010–2019
+R Country A|2|5
+R Country B|3|19
+R Country C|6|8
+P A film scholar claims that Country B's decision in 2005 to fund training for women composers had an effect that cannot be explained by worldwide trends alone.
+Q Which choice best describes data from the table that support the scholar's claim?
++ The percentage rose by 16 points in Country B but by only 2 or 3 points in the other two countries.
+- The percentage rose in all three of the countries between the 1990s and the decade that began in 2010. || Đó chính là "xu hướng chung".
+- The percentage was higher in Country C than it was in either of the other two countries in the 1990s. || Trước chính sách.
+- The percentage in Country B was 19 in the later period, which means that most films had music by men. || Đúng nhưng không so với nước khác.
+E B: 19−3 = 16. A: 3. C: 2. Nước khác là nhóm đối chứng cho xu hướng chung.
+#COQ H
+T Cost and Durability of Four Paving Materials
+R Material|Cost per square meter ($)|Expected life (years)
+R Asphalt|20|10
+R Concrete|42|30
+R Brick|75|50
+R Gravel|8|2
+P Gravel is the cheapest material to lay, and small towns often choose it for that reason. An engineer advising one town argues that over time gravel is in fact among the most expensive choices. Using the table, she could note that per year of expected life, ______
+Q Which choice most effectively uses data from the table to complete the text?
++ gravel costs $4 per square meter, while concrete costs $1.40.
+- gravel costs $8 per square meter, while asphalt costs $20. || Đó là giá lát, chưa chia cho số năm.
+- gravel costs $2 per square meter, as much as asphalt does. || 8/2 = 4, không phải 2.
+- gravel costs $4 per square meter, less than brick, at $75. || Trộn giá theo năm với giá lát.
+E Chia giá cho tuổi thọ: sỏi 8/2 = 4; asphalt 2; bê tông 42/30 = 1.4; gạch 1.5.
+#COQ H
+T Effect of a Reminder Message on Three Groups
+R Group|Appointments missed without reminder (%)|With reminder (%)
+R Under 30|24|12
+R 30 to 60|14|9
+R Over 60|6|6
+P A clinic can afford to send reminder messages to only one age group. Its manager suggests the group over 60, reasoning that older patients have the greatest need of care. An analyst replies that messages sent to that group would prevent no missed appointments, while ______
+Q Which choice most effectively uses data from the table to complete the analyst's reply?
++ messages sent to patients under 30 would cut the share of missed appointments from 24% to 12%.
+- messages sent to patients over 60 would leave the share of missed appointments at only 6%. || Lặp lại vế trước, không đề ra nhóm tốt hơn.
+- messages sent to patients from 30 to 60 would leave them missing fewer than those under 30. || 9 so với 12 là mức cuối, không phải mức giảm.
+- patients under 30 miss 24% of appointments, a sign that they care little about their health. || Suy diễn về thái độ, không nói tác dụng tin nhắn.
+E Mức giảm: dưới 30 là 12 điểm, 30–60 là 5, trên 60 là 0.
+#COQ H
+T Songs Learned by Young Sparrows
+R Tutor|Songs heard|Songs copied (%)
+R Live adult|10|80
+R Recording|10|22
+R Recording, played when the bird pressed a key|10|61
+P Young sparrows learn songs far better from a live adult than from a recording. One explanation is that recordings leave out something in the sound itself. Biologist Ines Kaur believes instead that what a recording lacks is a response to the young bird's own actions. Kaur's view is best supported by the fact that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the share of songs copied rose from 22% to 61% when birds could make the same recording play.
+- the share of songs copied was 80% with a live adult but only 22% with an ordinary recording. || Đây là hiện tượng cần giải thích; hai cách giải thích đều hợp.
+- the share of songs copied from a live adult was higher than that copied from either recording. || Hơi ủng hộ cách giải thích kia (âm thanh thật tốt hơn).
+- the number of songs that the birds heard was the same no matter which tutor they were given. || Đây là điều kiện thí nghiệm, không phải kết quả.
+E Âm thanh y hệt, chỉ thêm sự đáp lại, mà học tăng gần gấp ba.
+#COQ H
+T Wages and Rents in Two Cities (Average per Month)
+R City|Wage 2010|Wage 2020|Rent 2010|Rent 2020
+R Ashford|$3,000|$3,600|$900|$1,080
+R Belmar|$3,000|$4,200|$900|$1,890
+P Between 2010 and 2020, average wages rose twice as much in Belmar as in Ashford. A journalist nevertheless argues that workers in Belmar did not come out ahead, because ______
+Q Which choice most effectively uses data from the table to complete the text?
++ rent took 45% of the average wage there by 2020, compared with 30% in Ashford.
+- rent there was the same in 2010 as it was in Ashford, at $900 for each month. || Điểm xuất phát, chưa cho thấy ai thiệt.
+- wages there rose by $1,200, while in Ashford they rose by only $600 in the same years. || Ủng hộ điều ngược lại.
+- rent in Ashford rose by $180, so that by 2020 it had reached an average of $1,080. || Chỉ nói về Ashford.
+E Belmar: 1,890/4,200 = 45%. Ashford: 1,080/3,600 = 30%. (Còn lại 2,310 so với 2,520.)
+#COQ H
+T Average Number of Insect Species Found per Garden
+R Garden type|Small gardens|Large gardens
+R Mostly lawn|11|14
+R Mostly flowers|31|46
+P Conservationists used to say that only large gardens could be of real help to insects. Ecologist Tam Ngo's survey suggests that what is planted matters more than how much space there is: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ small gardens of mostly flowers had 31 species, more than twice as many as large ones of mostly lawn.
+- large gardens of mostly flowers had 46 species, the highest average of the four kinds in the survey. || Cả hai yếu tố đều thuận lợi nên không cho biết yếu tố nào mạnh hơn.
+- large gardens had more species than small ones, whether they were planted with lawn or with flowers. || Ủng hộ vai trò của diện tích.
+- small gardens of mostly lawn had 11 species, only 3 fewer than large gardens of mostly lawn had. || Cho thấy diện tích ít quan trọng, nhưng thiếu so sánh với cây trồng.
+E Đặt hai yếu tố đối đầu: nhỏ mà có hoa (31) thắng lớn mà toàn cỏ (14).
+#COQ H
+T Accuracy of Forecasts by Two Methods (%)
+R Days ahead|Traditional model|Machine-learning model
+R 1|96|96
+R 5|84|89
+R 10|55|68
+R 15|51|52
+P (On this measure, guessing at random gives 50%.) A company advertises that its machine-learning model "outperforms traditional forecasting at every range." A meteorologist objects that the claim is misleading, since ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the two models are equally accurate one day ahead, and at fifteen days neither does much better than chance.
+- the traditional model is 84% accurate five days ahead, which is good enough for the needs of most people. || Không bác lời quảng cáo.
+- the machine-learning model is 13 points more accurate than the traditional one when forecasting ten days ahead. || Ủng hộ công ty.
+- the machine-learning model becomes less accurate as the number of days ahead increases from one to fifteen. || Đúng với cả hai mô hình.
+E "At every range": 1 ngày là 96 bằng 96; 15 ngày 51 và 52, gần bằng đoán mò.
+#COQ H
+T Survey of 1,000 Residents of a Town
+R Statement|Agree (%)|Disagree (%)|Not sure (%)
+R The town needs a new swimming pool|62|18|20
+R I would use a new pool at least monthly|21|64|15
+R I would pay a higher tax to build a pool|34|51|15
+P A council member cites the survey as proof that a pool should be built at once. An opponent observes that the same survey gives reason for caution. The opponent could best make this point by noting that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ although 62% say that the town needs a pool, only 34% would pay a higher tax for it.
+- although 62% say that the town needs a pool, 38% either disagree or are not sure of it. || Yếu: 62% vẫn là đa số rõ ràng.
+- although 34% would pay a higher tax, only 21% say that they would use a pool monthly. || Bỏ mất con số mà người ủng hộ dựa vào.
+- although 64% would not use the pool monthly, only 18% say that the town does not need one. || Vế nhấn mạnh cuối câu lại ủng hộ xây.
+E Muốn có mà không muốn trả tiền: đó là lý do phải thận trọng.
+#COQ H
+T Errors Made by Pilots in a Flight Simulator
+R Hours awake|Simple tasks|Complex tasks
+R 8|2|5
+R 16|3|11
+R 24|4|29
+P Tired pilots often insist that they are still performing well. Researcher Obi Nwankwo suggests an explanation: pilots judge themselves by routine tasks, on which fatigue shows least. Data from the table are consistent with this explanation, since between 8 and 24 hours awake ______
+Q Which choice most effectively uses data from the table to complete the text?
++ errors on simple tasks rose only from 2 to 4, while errors on complex tasks rose from 5 to 29.
+- errors on simple tasks doubled, which suggests that tired pilots are aware of their own mistakes. || "Doubled" đúng nhưng kết luận ngược với giải thích.
+- errors on complex tasks rose from 5 to 29, showing that fatigue is a danger to every pilot. || Thiếu nửa về việc đơn giản.
+- errors on both kinds of task rose, with the greatest increase coming after 16 hours awake. || Gộp chung nên mất điểm khác biệt.
+E Việc đơn giản hầu như không lộ sự mệt, việc phức tạp thì lộ rõ.
+#COQ H
+T Trees Planted and Trees Alive after Ten Years
+R Project|Planted|Alive after ten years
+R Government|500,000|100,000
+R Village groups|60,000|45,000
+P News reports praise the government's tree-planting project for its size and seldom mention the village groups. Forester Dalia Reyes agrees that the government project produced more living trees overall, but she argues that the villages' approach deserves attention because ______
+Q Which choice most effectively uses data from the table to complete the text?
++ 75% of the trees that the village groups planted survived, compared with 20% in the government project.
+- 45,000 of the trees that the village groups planted survived, compared with 100,000 in the government project. || Đây là điều cô đã công nhận ở vế trước.
+- the village groups planted 60,000 trees, which is far fewer than the number planted by the government. || Quy mô nhỏ không phải lý do đáng chú ý.
+- the government lost 400,000 trees, which is more than the village groups had planted in the first place. || Chê chính phủ, chưa nói cách làm của làng có gì hay.
+E Tỉ lệ sống: 45/60 = 75%; 100/500 = 20%.
+#COQ H
+T Average Daily Screen Time and Hours of Sleep
+R Age group|Screen time (hours)|Sleep (hours)
+R 10–12|3.1|9.2
+R 13–15|5.0|8.1
+R 16–18|6.2|7.0
+P A newspaper used these data to claim that screens are robbing teenagers of sleep. A pediatrician pointed out that the table cannot establish this, because ______
+Q Which choice best completes the pediatrician's argument?
++ older groups might sleep less because of their age, whatever their screen time.
+- the group with the most screen time, aged 16–18, is also the one that sleeps least. || Đây là số liệu mà tờ báo dựa vào.
+- the group with the least screen time, aged 10–12, sleeps more than nine hours. || Cũng hợp với lời tờ báo.
+- the groups differ by less than three hours in both their screen time and their sleep. || Chênh 3.1 giờ màn hình, và độ chênh không phải điểm yếu của lập luận.
+E Tuổi thay đổi cùng lúc với giờ xem màn hình: biến gây nhiễu.
+#COQ H
+T Average Shell Thickness of Mussels (Millimeters)
+R Year|Bay with crabs|Bay without crabs
+R 1985|1.6|1.6
+R 2000|2.1|1.6
+R 2015|2.6|1.5
+P An invasive crab that crushes mussel shells reached one of two neighboring bays in 1986. Biologists hypothesize that the mussels there have changed in response to the crab rather than to changes in seawater, which affected both bays alike.
+Q Which choice best describes data from the table that support the hypothesis?
++ Shells grew thicker by 1.0 millimeter in the bay with crabs but did not grow thicker in the bay without them.
+- Shells were 1.6 millimeters thick in both of the bays in 1985, the year before the crab was first found there. || Chỉ là mốc ban đầu, cần thiết nhưng chưa đủ.
+- Shells in the bay with crabs were thicker in 2015 than they had been in either 1985 or the year 2000. || Thiếu vịnh đối chứng nên chưa loại được nước biển.
+- Shells in the bay without crabs were 0.1 millimeter thinner in 2015 than they had been in the year 2000. || Không nói về vịnh có cua.
+E Nước biển đổi ở cả hai vịnh; chỉ vịnh có cua vỏ mới dày lên.
+#COQ H
+T Reviews of a Restaurant
+R Year|Average rating (out of 5)|Number of reviews
+R 2021|4.8|12
+R 2022|4.5|160
+R 2023|4.4|910
+P The restaurant's owner worries that its falling average rating shows that the food has become worse. A consultant thinks that the 2021 rating is a poor standard of comparison.
+Q Which choice best uses data from the table to support the consultant's view?
++ The 2021 rating rests on only 12 reviews, whereas the ratings since then rest on 160 and 910.
+- The 2021 rating of 4.8 is higher than the rating in either of the two years that came after it. || Đó là lý do người chủ lo.
+- The rating fell by 0.3 between 2021 and 2022 but by only 0.1 between the years 2022 and 2023. || Đúng nhưng không nói vì sao 2021 là mốc kém.
+- The number of reviews rose each year, which shows that the restaurant was attracting more diners. || Suy diễn, không nói về mốc 2021.
+E Mẫu 12 người quá nhỏ (có thể là bạn bè) nên 4.8 không đáng tin.

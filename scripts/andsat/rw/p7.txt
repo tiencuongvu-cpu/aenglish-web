@@ -1,0 +1,342 @@
+#CTC E
+P1 Cats are the perfect pet for busy people. They clean themselves, need no walks, and are happy to spend the day alone.
+P2 Many owners believe that cats like to be alone. But in a recent study, cats that were left by themselves for eight hours stayed closer to their owners in the evening and purred more than cats that had been left for only thirty minutes.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that cats "are happy to spend the day alone"?
++ By pointing to evidence that cats may miss their owners
+- By agreeing that cats need less attention than dogs do || Không văn bản nào so với chó.
+- By arguing that busy people should not keep any pets || Quá xa: Text 2 chỉ nói về mèo ở một mình.
+- By explaining how cats are able to clean themselves || Text 2 không nói chuyện này.
+E Text 2: mèo ở một mình lâu thì quấn chủ hơn, tức là có thể chúng nhớ chủ.
+#CTC E
+P1 School should start later in the morning. Teenagers' bodies are set to fall asleep late, so an early bell robs them of the rest that they need to learn.
+P2 When one district moved its first class from 7:30 to 8:45, students slept about half an hour more each night. Their attendance improved, and fewer of them reported feeling sleepy in class.
+Q Which choice best describes the relationship between the two texts?
++ Text 2 provides results that support the argument made in Text 1.
+- Text 2 describes a problem that the author of Text 1 has overlooked. || Text 2 không nêu vấn đề nào.
+- Text 2 offers a different explanation for the facts given in Text 1. || Không có lời giải thích khác.
+- Text 2 shows that the change suggested in Text 1 is too expensive. || Không nói tới chi phí.
+E Text 1 đề nghị học muộn hơn; Text 2 cho thấy nơi làm vậy có kết quả tốt.
+#CTC E
+P1 The new city museum is a waste of space. Its huge entrance hall holds no art at all, only benches and light.
+P2 I have been to the new museum six times, and I always begin in the entrance hall. After the noise of the street, a visitor needs a quiet place before looking at paintings. The hall gives us one.
+Q Based on the texts, the two authors would most likely disagree about whether the entrance hall
++ serves a useful purpose.
+- contains any works of art. || Cả hai đều ngụ ý sảnh không có tranh.
+- is larger than most halls. || Text 2 không bàn kích thước.
+- is open to every visitor. || Không văn bản nào nói tới.
+E Text 1: phí chỗ. Text 2: cần thiết, giúp người xem tĩnh lại.
+#CTC E
+P1 To learn a new language, begin with grammar. Rules are the bones of a language, and without them words fall into a heap.
+P2 Children speak long before they can name a verb. Adults, too, can begin by listening and copying whole phrases. The rules are easier to understand once there is something for them to explain.
+Q Based on the texts, both authors would most likely agree with which statement?
++ Grammar rules have a place in learning a language.
+- Grammar rules should be studied before anything else. || Chỉ Text 1.
+- Children learn languages faster than adults can. || Text 2 không so tốc độ; Text 1 không nhắc trẻ em.
+- Copying whole phrases is a poor way to learn. || Trái với Text 2.
+E Text 2 không bỏ ngữ pháp, chỉ để sau ("The rules are easier to understand once..."). Điểm chung: ngữ pháp có ích.
+#CTC E
+P1 Astronomers once thought that Venus might be a warm, wet world covered with forests. Thick clouds hid its surface, and people imagined rain falling from them.
+P2 In 1970 a spacecraft landed on Venus and sent back its temperature: about 475 degrees Celsius, hot enough to melt lead. The clouds, scientists learned, are made largely of sulfuric acid.
+Q Which choice best describes how Text 2 relates to the idea about Venus described in Text 1?
++ It gives information that shows the idea to be wrong.
+- It gives a reason why people first believed the idea. || Lý do (mây dày) nằm ở Text 1.
+- It suggests that the idea may be true of other planets. || Text 2 chỉ nói về sao Kim.
+- It shows that the idea was popular until recently. || Không nói về mức phổ biến.
+E Nóng 475 độ, mây axit: không thể có rừng.
+#CTC E
+P1 Street musicians bring life to our town. On Saturdays, crowds gather to hear them, and nearby cafés are full.
+P2 I live above the square where the musicians play. I enjoy a song as much as anyone does, but not the same six songs, through a loudspeaker, until eleven at night. A few simple rules about hours and volume would make everyone happier.
+Q Based on the texts, how would the author of Text 2 most likely view the author of Text 1's opinion of the musicians?
++ As partly right but leaving out a difficulty that residents face
+- As mistaken, since the musicians attract very few listeners || Text 2 không phủ nhận đám đông.
+- As surprising, since most people dislike music in the street || "I enjoy a song as much as anyone does".
+- As convincing enough that no rules for musicians are needed || Text 2 đề nghị có quy định.
+E Text 2 cũng thích nhạc, nhưng thêm chuyện ồn ào đêm khuya: đúng một phần, còn thiếu.
+#CTC E
+P1 Biologist Dana Whitlock says that zebras have stripes to hide from lions. In tall grass, she explains, the lines make the animal hard to see.
+P2 Lions hunt mostly at night and do not see the stripes well until they are very close. Flies, however, seem confused by stripes: researchers found that flies landed on striped coats far less often than on plain ones.
+Q Based on the texts, the author of Text 2 would most likely say that zebras' stripes
++ may protect them from insects rather than from lions.
+- make them easier for lions to find in tall grass. || Text 2 chỉ nói sư tử khó thấy sọc.
+- are seen more clearly by lions than by flies. || Không có so sánh này.
+- have no effect on any other kind of animal. || Trái lại, có tác dụng với ruồi.
+E Sư tử gần như không thấy sọc; ruồi thì bị rối: tác dụng là chống ruồi.
+#CTC E
+P1 Many gardeners pull up dandelions as soon as they appear. The yellow flowers spread quickly and spoil the look of a green lawn.
+P2 In early spring, when few other plants are in bloom, dandelions are an important food for bees. A gardener who waits two or three weeks before pulling them does the bees a great favor.
+Q Based on the texts, what advice would the author of Text 2 most likely give to the gardeners in Text 1?
++ Leave the dandelions in place for a short time.
+- Plant dandelions in every part of the garden. || Text 2 chỉ xin đợi, không khuyên trồng thêm.
+- Remove the dandelions before the bees arrive. || Ngược lại.
+- Keep bees in order to control the dandelions. || Không nói ong kiểm soát bồ công anh.
+E "Waits two or three weeks before pulling them": cứ để đó một thời gian ngắn.
+#CTC M
+P1 The sudden silence of the city of Cahokia, once home to thousands, has long been blamed on its own people. They cut too many trees, scholars argued, and the bare hillsides sent floods and mud into their fields.
+P2 Geoarchaeologist Caitlin Rankin dug into the soil beside one of Cahokia's mounds and looked for the layers that such floods would leave. She found none. The ground there had stayed stable and dry from the city's height until well after its people had gone.
+Q Based on the texts, how would Rankin most likely respond to the scholars' explanation in Text 1?
++ By saying that it predicts signs of flooding that she did not find
+- By saying that it underestimates how many people lived in the city || Text 2 không bàn dân số.
+- By saying that it is correct about floods but wrong about the trees || Bà không tìm thấy dấu lũ nào.
+- By saying that it relies on layers of soil from another settlement || Không nói các học giả dùng đất nơi khác.
+E Nếu có lũ thì phải có lớp đất do lũ. Rankin tìm mà không thấy.
+#CTC M
+P1 The best detective stories play fair. Every clue is set before the reader, and the solution, once revealed, seems to have been in plain sight all along.
+P2 I reread detective stories, and I do not do it for the clues, which I remember. I go back for the landlady's bad soup, the rain on the hired car, the inspector's unhappy marriage. A puzzle can be solved only once.
+Q Based on the texts, the author of Text 2 would most likely say that the standard described in Text 1
++ does not account for what makes a detective story worth returning to.
+- is so strict that no detective story has ever been able to meet it. || Text 2 không bàn chuyện khó đạt hay không.
+- explains why readers enjoy the minor characters in detective stories. || Tiêu chuẩn đó chỉ nói về manh mối.
+- was more important to early readers than it is to readers of today. || Không so sánh thời đại.
+E Text 1 đo bằng manh mối công bằng. Text 2 đọc lại vì không khí, nhân vật.
+#CTC M
+P1 For decades, textbooks said that the adult human brain makes no new nerve cells. We are born with all that we will ever have, and we lose them one by one.
+P2 In the 1990s, researchers examined the brains of patients who had been given a chemical marker that attaches only to newly made cells. In the hippocampus, a region important for memory, they found marked nerve cells, even in patients who were over seventy.
+Q Which choice best describes how the finding in Text 2 relates to the textbooks' statement in Text 1?
++ It presents evidence that contradicts the statement.
+- It presents evidence that the statement applies mainly to older adults. || Người trên 70 vẫn có tế bào mới.
+- It explains why the authors of textbooks came to make the statement. || Không nói lý do.
+- It confirms the statement with a more accurate method than was used before. || Kết quả ngược với phát biểu.
+E Chất đánh dấu chỉ gắn vào tế bào MỚI, và có ở tế bào thần kinh người lớn: trái với "makes no new nerve cells".
+#CTC M
+P1 A museum should return an object to the community that made it whenever that community asks. Nothing on a label can equal what the object means to the people whose grandparents used it.
+P2 Requests for return are often described as if there were always one community and one voice. In practice, a curator may hear from three groups, each with a serious claim and each opposed to the others. To say "give it back" is only the beginning of the work.
+Q How would the author of Text 2 most likely characterize the position taken in Text 1?
++ It is simpler than the situations to which it must be applied.
+- It is unfair to the museums that have cared for objects for years. || Text 2 không bênh bảo tàng.
+- It is based on a misunderstanding of what the objects were for. || Không bàn công dụng hiện vật.
+- It is one that most communities would probably refuse to accept. || Không nói cộng đồng từ chối.
+E "Only the beginning of the work": trả lại là đúng hướng nhưng thực tế rắc rối hơn.
+#CTC M
+P1 Economist Leo Marchetti studied families who won free places at a summer reading program by lottery. Children who won scored higher on reading tests in September than children who did not. The program, he concludes, works.
+P2 The gains reported from summer reading programs are real, but the useful question is how long they last. In three programs that my colleagues and I followed, children who had attended were ahead in September and indistinguishable from their classmates by March.
+Q Based on the texts, the author of Text 2 would most likely suggest that Marchetti should
++ test the children again later in the school year.
+- choose the winning families by another method. || Text 2 không chê việc bốc thăm.
+- compare reading tests with tests in other subjects. || Không nhắc môn khác.
+- offer the program to children who are older. || Không nói về tuổi.
+E Text 2 lo về độ bền: tháng Chín hơn, tháng Ba thì bằng. Vậy cần đo lại sau.
+#CTC M
+P1 The poet's early work is her best. In those short, plain lyrics, every word had to earn its place. The long poems of her later years sprawl, as if she no longer trusted the reader to understand without being told.
+P2 People who call the late poems shapeless should try reading them aloud. Phrases return, altered, forty lines after we first heard them, as themes do in a symphony. What looks like wandering on the page is pattern to the ear.
+Q Based on the texts, how would the author of Text 2 most likely explain the view of the late poems given in Text 1?
++ Its author has probably not attended to how the poems sound.
+- Its author has probably not read many of the early lyrics. || Text 1 rõ ràng biết thơ thời đầu.
+- Its author has probably confused the poet with a composer. || Hiểu sai phép so sánh với giao hưởng.
+- Its author has probably preferred long poems to short ones. || Ngược lại: Text 1 thích bài ngắn.
+E "Should try reading them aloud", "pattern to the ear": người chê chỉ nhìn trang giấy.
+#CTC M
+P1 Coffee drinkers live longer. In a study that followed 400,000 people, those who drank two or three cups a day were less likely to die during the study than those who drank none.
+P2 In studies of coffee, the group that drinks none often includes people who gave it up on a doctor's advice. Their health was already poor when the counting began.
+Q Based on the texts, the author of Text 2 would most likely caution that the study in Text 1
++ may have made coffee look more beneficial than it is.
+- may have included too few people to be meaningful. || 400.000 người, và Text 2 không chê cỡ mẫu.
+- may have counted people who drank too much coffee. || Vấn đề nằm ở nhóm không uống.
+- may have ended before the coffee drinkers fell ill. || Không nói về thời gian kết thúc.
+E Nhóm không uống gồm người vốn đã ốm, nên nhóm uống trông khỏe hơn thật.
+#CTC M
+P1 Ants are often held up as models of industry. Look into any nest, it is said, and you will see every worker hurrying about her task.
+P2 Entomologist Daniel Charbonneau marked individual ants with dots of paint and filmed them for weeks. Around forty percent did almost nothing. When he removed the busiest workers, though, some of the idle ants took their places.
+Q Which choice best describes how Text 2 responds to the common view presented in Text 1?
++ It challenges the view but suggests that inactive ants may have a role.
+- It challenges the view by showing that ants work only when they are watched. || Không có chi tiết này.
+- It supports the view by showing that every ant is busy at some time of day. || 40% gần như không làm gì suốt nhiều tuần.
+- It supports the view but suggests that ants tire more easily than was thought. || Không nói về mệt mỏi.
+E Bốn mươi phần trăm rảnh rỗi (bác quan niệm), nhưng là lực lượng dự bị (có vai trò).
+#CTC M
+P1 A translation should read as though it had been written in the reader's own language. If I am reminded on every page that I am reading a translation, the translator has failed.
+P2 When I translate a Vietnamese novel into English, I leave the words for uncle, aunt, and elder brother where they stand. English has one "you"; Vietnamese has dozens, and each tells you who is speaking to whom. A reader who stumbles there has learned something.
+Q Based on the texts, the authors would most likely disagree about whether a translation should
++ make readers aware of the language it came from.
+- be written by someone who speaks both languages. || Không ai bàn điều này.
+- explain family relationships that are hard to follow. || Text 2 giữ nguyên từ, không nói là giải thích.
+- be judged by how closely it follows the original plot. || Không nói tới cốt truyện.
+E Text 1: nhắc tới ngôn ngữ gốc là thất bại. Text 2: để người đọc vấp là có ích.
+#CTC M
+P1 The dinosaurs were already in trouble before the asteroid struck. In rocks from the last several million years before the impact, fossil hunters have found fewer and fewer kinds of dinosaur.
+P2 Rocks of the right age from that period are rare, and many are covered by towns or forests. Where there is less rock to search, fewer kinds of fossil will be found, however many animals once lived there.
+Q Based on the texts, the author of Text 2 would most likely argue that the pattern described in Text 1
++ might reflect the available rock rather than a real decline.
+- might be explained by the asteroid rather than by disease. || Text 2 không bàn nguyên nhân tuyệt chủng.
+- shows that dinosaurs moved into forests before the impact. || Rừng che đá là rừng ngày nay.
+- shows that fossil hunters have searched in the wrong towns. || Hiểu sai chi tiết "towns".
+E Ít đá để tìm thì ít hóa thạch: số loài tìm được giảm chưa chắc số loài sống giảm.
+#CTC M
+P1 Handmade goods are worth their price. When I drink from a potter's cup, I hold an hour of someone's attention.
+P2 The potter who sells me cups will tell you that she makes eighty in a morning. She laughs at customers who speak of the love in each one. "The love," she says, "was in the ten thousand before."
+Q Based on the texts, the potter in Text 2 would most likely regard the statement in Text 1 as
++ a charming idea that misunderstands where her skill comes from.
+- an accurate description of the time that she gives to each cup. || Tám mươi chiếc một buổi sáng thì không phải một giờ mỗi chiếc.
+- an insult to potters who are unable to work as fast as she does. || Không có ý xúc phạm.
+- a reason to raise the price of the cups that she makes by hand. || Không nói tới tăng giá.
+E Khách nghĩ mỗi chiếc cốc là một giờ chăm chút; bà nói công phu nằm ở mười nghìn chiếc trước đó.
+#CTC M
+P1 Psychologists have shown that people given a large number of choices often choose nothing at all. In one well-known study, shoppers offered twenty-four jams bought fewer jars than shoppers offered six.
+P2 A review of fifty experiments on choice found that, taken together, they show almost no effect. In some, more options led to fewer purchases; in others, to more. What mattered was whether people already knew what they liked.
+Q Which choice best describes how the review in Text 2 bears on the study in Text 1?
++ It suggests that the study's result does not hold in general.
+- It suggests that the study's shoppers disliked most of the jams. || Không có thông tin này.
+- It suggests that the study's result was reported dishonestly. || Kết quả khác nhau giữa các nghiên cứu, không phải gian dối.
+- It suggests that the study should have offered more than fifty jams. || Lẫn số 50 thí nghiệm với số mứt.
+E Gộp 50 thí nghiệm thì gần như không có tác động: kết quả mứt đúng ở đó, không phải ở đâu cũng đúng.
+#CTC M
+P1 Few inventions have done more for women than the washing machine. By removing a day of heavy labor from every week, it gave them time for work and study outside the home.
+P2 When washing machines spread, families began to change their clothes more often. Surveys show that in 1965 women with modern appliances spent nearly as many hours on housework as women in 1925 had. Standards of cleanliness had risen to fill the time.
+Q Based on the texts, what would the author of Text 2 most likely say about the claim in Text 1?
++ The time that the machine saved was largely taken up by new demands.
+- The machine was too costly to have changed the lives of most women. || Không nói về giá.
+- Women in 1925 had already found other ways to avoid heavy labor. || Không có trong bài.
+- Families in 1965 wore clothes that were harder to wash than before. || Họ thay đồ thường hơn, không phải đồ khó giặt hơn.
+E Máy tiết kiệm sức nhưng tiêu chuẩn sạch tăng lên nên số giờ gần như không đổi.
+#CTC M
+P1 Whales sing to attract mates. Only the males of the humpback species produce long songs, and they do so mostly in the breeding season.
+P2 Listening stations in the North Atlantic have recorded humpbacks singing in every month of the year, including on feeding grounds far from where they breed. Some singers were alone. One researcher suggests that songs also help whales judge the shape of their surroundings.
+Q Which choice best describes the relationship between the texts?
++ Text 2 presents observations that complicate the explanation offered in Text 1.
+- Text 2 presents observations that show male humpbacks are not the ones singing. || Text 2 không bàn giới tính.
+- Text 2 describes the methods used to reach the conclusion stated in Text 1. || Trạm nghe cho dữ liệu mới, không phải nguồn của Text 1.
+- Text 2 repeats the conclusion stated in Text 1 but applies it to another species. || Vẫn là cá voi lưng gù.
+E Nếu chỉ để tìm bạn tình thì sao hát quanh năm và ở nơi kiếm ăn? Lời giải thích ở Text 1 chưa đủ.
+#CTC M
+P1 Fast fashion has a simple cure: buy less. If each of us kept a shirt for twice as long, factories would make half as many.
+P2 I am tired of being told that my shopping basket will save the planet. The brands that sell the most clothing burn what they do not sell. They decide in advance how much to make. Laws that made them pay for waste would change more in a year than our good intentions have changed in twenty.
+Q Based on the texts, the two authors would most likely agree that
++ clothing is now produced in quantities that cause a problem.
+- shoppers have the greatest power to reduce the waste of clothing. || Chỉ Text 1.
+- laws have already forced brands to make less than they once did. || Text 2 nói NẾU có luật.
+- most shirts are thrown away because their quality is very poor. || Không ai nói về chất lượng.
+E Họ khác nhau ở cách chữa, nhưng cùng coi việc sản xuất quá nhiều là vấn đề.
+#CTC M
+P1 The Vikings, we are taught, reached North America around the year 1000 but did not stay. Their single known settlement, in Newfoundland, was used for perhaps ten years.
+P2 Wood found at the Newfoundland site was cut with metal blades, which local people did not use. In 2021, scientists counted the rings in three pieces and matched one ring to a burst of radiation known to have struck Earth in 993. All three trees had been felled in the same year: 1021.
+Q Which choice best describes how Text 2 adds to the information in Text 1?
++ It gives an exact date for activity that Text 1 dates only roughly.
+- It shows that the settlement was occupied for longer than ten years. || Một năm duy nhất không cho biết ở bao lâu.
+- It shows that the settlement was built by people other than Vikings. || Dấu lưỡi kim loại ủng hộ là người Viking.
+- It gives a reason for the Vikings' decision to leave the settlement. || Không có lý do.
+E "Around the year 1000" thành đúng năm 1021.
+#CTC H
+P1 We remember what we repeat. A student who reads a chapter four times will know it better than one who has read it once; the point hardly needs proving.
+P2 In one experiment, a group read a passage four times while another read it once and then tried three times to write down what they recalled. Five minutes later, the rereaders were ahead. A week later, they had forgotten more than half of what they knew, and the others had forgotten very little.
+Q Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?
++ By noting that the advantage of rereading seems to depend on when memory is tested
+- By noting that the advantage of rereading disappears within a few minutes of studying || Năm phút sau nhóm đọc lại vẫn đang dẫn trước.
+- By objecting that students seldom have enough time to read a chapter four times || Không bàn thời gian của học sinh.
+- By objecting that students who reread a passage do not understand it any better || Thí nghiệm đo trí nhớ, không đo hiểu.
+E Sau 5 phút đọc lại thắng, sau một tuần thì thua: phụ thuộc lúc kiểm tra.
+#CTC H
+P1 In 1969, critic Harold Renn dismissed the town's mural as "history painted by committee." With forty residents choosing its scenes, he complained, it had everyone's opinion and no one's vision.
+P2 The disagreements behind the mural are visible in it. A strike appears twice, once as a riot and once as a picnic. A mayor is shown planting a tree that, two panels on, has been cut down. No single painter would have dared to be so inconsistent, or managed to be so honest.
+Q Based on the texts, the author of Text 2 would most likely regard the feature that Renn criticizes as
++ the source of the mural's particular value.
+- an unavoidable result of the mural's great size. || Không bàn kích thước.
+- a fault that the painters later tried to correct. || Tác giả không coi là lỗi, và không ai sửa.
+- evidence that few residents took part in the work. || Bốn mươi người tham gia.
+E Renn chê nhiều ý kiến lẫn lộn. Text 2 khen chính điều đó: nhờ vậy mà trung thực.
+#CTC H
+P1 Moral progress is real. Practices that our ancestors accepted without a thought now strike nearly everyone as monstrous, and no one argues for bringing them back.
+P2 Every age has judged its ancestors by its own standards and found them wanting. This is not surprising, since the standards are its own. A runner who draws the finish line wherever he happens to be standing will always have won.
+Q The author of Text 2 would most likely say that the evidence offered in Text 1
++ would look the same whether or not progress had occurred.
+- would be stronger if it included examples from other ages. || Thêm ví dụ vẫn mắc lỗi dùng thước của chính mình.
+- shows that people are better at judging others than themselves. || Lệch ý: vấn đề là cái thước đo.
+- proves that our ancestors were less thoughtful than we are. || Đó là hướng của Text 1.
+E Người vẽ vạch đích ở chỗ mình đứng thì luôn "thắng", dù chạy hay không: bằng chứng này không phân biệt được.
+#CTC H
+P1 Geneticist Olu Fashola's team compared the DNA of village dogs around the world and found the greatest variety in Central Asia. Because variety builds up over time, he argues, dogs must have lived there longest.
+P2 Variety is a guide to age only where populations have been left alone. Trade routes crossed Central Asia for thousands of years, and traders brought their dogs. A crossroads collects what it did not create.
+Q Based on the texts, the author of Text 2 would most likely object that Fashola
++ has not ruled out another way in which the variety could have arisen.
+- has compared village dogs rather than the breeds kept by early traders. || Text 2 không đòi so giống khác.
+- has overestimated how much the DNA of village dogs varies in the region. || Chấp nhận có đa dạng, chỉ giải thích khác.
+- has assumed that dogs reached Central Asia by following the trade routes. || Đó là ý của Text 2, không phải giả định của Fashola.
+E Đa dạng có thể do buôn bán mang tới, không nhất thiết do sống lâu nhất ở đó.
+#CTC H
+P1 A constitution should be hard to change. A people that can rewrite its basic law in a moment of anger has no basic law at all.
+P2 My country's constitution has been amended more than a hundred times, and visitors are amused. But each amendment sent us back to ask what the document was for. The constitutions that are never touched, I have noticed, are often the ones that are never read.
+Q Which choice best describes a point on which the authors of the two texts differ?
++ Whether frequent revision weakens a people's connection to its constitution
+- Whether a constitution should be written in language that everyone can read || "Never read" nói về việc không ai quan tâm, không nói về ngôn ngữ.
+- Whether anger is likely to lead a people to make unwise political decisions || Text 2 không bàn về giận dữ.
+- Whether visitors are able to judge the constitution of another country || Chi tiết phụ của Text 2.
+E Text 1: dễ sửa thì mất nền tảng. Text 2: mỗi lần sửa là một lần dân nghĩ lại về hiến pháp.
+#CTC H
+P1 Composer Elias Thorne wrote that a recording is to a performance "as a pressed flower is to a garden." What is alive in music, he believed, dies when it is fixed.
+P2 The first time I heard the sonata was on a scratched disc, in a village with no piano. I have since heard it played in great halls. The disc has not changed in thirty years; I have, and each time it is a different piece.
+Q Based on the texts, the author of Text 2 would most likely challenge Thorne's comparison by arguing that
++ a fixed recording can remain alive through a changing listener.
+- a recording allows listeners to notice errors in a performance. || Không nói về lỗi biểu diễn.
+- a performance in a great hall is usually no better than a recording. || Không so hơn kém.
+- a village without a piano has little need for live performances. || Chi tiết hoàn cảnh, không phải lập luận.
+E Đĩa không đổi nhưng người nghe đổi, nên mỗi lần nghe là một bản khác: chưa hề "chết".
+#CTC H
+P1 Wolves returned to Yellowstone in 1995, and the willows returned after them. With wolves about, elk no longer dared to linger by the streams and eat the young trees. A single predator had rebuilt a landscape.
+P2 Twenty years after the wolves' return, researchers fenced small plots of willow to keep every elk out. The plants still stayed short where the water table was low. Beavers had left decades before, their dams had crumbled, and the streams had cut down deep into the soil.
+Q Based on the texts, the research in Text 2 most directly suggests that the account in Text 1
++ credits wolves with a recovery that also depends on other conditions.
+- mistakes the effects of elk for the effects of beavers on young trees. || Hải ly tạo đập giữ nước, không phải ăn trụi cây.
+- overstates how much young willow the elk ate before wolves returned. || Text 2 không đo lượng ăn trước kia.
+- ignores the harm that wolves caused by driving beavers from the park. || Hải ly đã đi trước đó hàng chục năm.
+E Rào hết nai mà liễu vẫn thấp vì thiếu nước: chỉ bớt nai (nhờ sói) chưa đủ.
+#CTC H
+P1 To understand the past, begin with its great events. Wars, treaties, and revolutions are the hinges on which everything else turns.
+P2 In the week that the Bastille fell, a farmer eighty kilometers from Paris recorded in his diary the price of oats, a sick mare, and rain. He was not ignorant of the news. He mentions it on the ninth day, between the oats and the mare.
+Q Based on the texts, the author of Text 2 most likely includes the diary in order to suggest that great events
++ did not necessarily dominate the lives of those who lived through them.
+- were usually misunderstood by people who lived far from the capital. || "He was not ignorant of the news".
+- are recorded less accurately in diaries than they are in newspapers. || Không so độ chính xác.
+- mattered to farmers chiefly because they raised the price of their oats. || Không có liên hệ giá yến mạch với cách mạng.
+E Nhà nông xếp cách mạng giữa yến mạch và con ngựa ốm: với ông, nó không phải "bản lề" của mọi thứ.
+#CTC H
+P1 Nutritionist Bea Lindqvist praises the diet of the island's fishermen, who eat little but fish, greens, and barley and who often live past ninety.
+P2 Before asking what the oldest islanders eat, one might ask how we know that they are old. When officials checked the island's birth records against its pension rolls, they found that many of the people listed as over ninety had been born later than they claimed, and some had died years before.
+Q The information in Text 2 most directly calls into question
++ the fact that Lindqvist's praise is meant to explain.
+- the accuracy of Lindqvist's description of the fishermen's meals. || Text 2 không động tới thực đơn.
+- the claim that a diet of fish and greens is good for health. || Diet có thể vẫn tốt; điều bị nghi là tuổi thọ.
+- the honesty of the officials who kept the island's birth records. || Hồ sơ khai sinh được dùng làm chuẩn.
+E Lindqvist giải thích VÌ SAO họ sống lâu. Text 2 hỏi họ có thật sống lâu không: nghi chính sự việc cần giải thích.
+#CTC H
+P1 A good city is a legible one. Its streets run straight, its districts are clearly marked, and a stranger can find the station without asking.
+P2 I lived for a year in a city with numbered streets and spoke to almost no one. Then I moved to one whose alleys defeat every map. In my first week I was walked to my door by a baker, two schoolgirls, and a man carrying a ladder.
+Q Based on the texts, the author of Text 2 would most likely say that the quality praised in Text 1
++ can come at the cost of contact among people.
+- is found more often in small cities than in large ones. || Không so kích thước.
+- makes a city easier for strangers to become lost in. || Ngược: đường đánh số thì dễ tìm.
+- matters less to residents than the beauty of a city does. || Không bàn vẻ đẹp.
+E Dễ tìm đường thì khỏi hỏi ai, và cả năm không quen ai; lạc đường thì được người ta dắt về.
+#CTC H
+P1 Physicist Ann Okoro argues that scientists should publish failed experiments. If a method does not work, others deserve to know, so that they need not waste years discovering it again.
+P2 A result can be negative because an idea is false or because a tube was dirty, and the paper will seldom tell you which. The young researcher who reads that a method "fails" may abandon it one clean tube short of success.
+Q Based on the texts, the author of Text 2 is most concerned that Okoro's proposal could
++ discourage work that might have succeeded.
+- encourage scientists to be careless in the laboratory. || Ống bẩn là ví dụ về lý do thất bại, không phải hậu quả của đề nghị.
+- fill journals with papers that no one has time to read. || Lời phản đối hay gặp, nhưng không có trong Text 2.
+- reveal the mistakes of scientists who are just beginning. || Người trẻ ở đây là người đọc, không phải người mắc lỗi.
+E "May abandon it one clean tube short of success": bỏ cuộc oan vì đọc thấy "thất bại".
+#CTC H
+P1 The philosopher claims that we cannot really be frightened by a film, since we know that the monster on the screen does not exist. What we feel must be something else, a kind of pretend fear.
+P2 Stand on a glass floor at the top of a tower. You know that it will hold; you have watched others cross it. Your knees do not care. If this is pretending, no one has told the knees.
+Q Based on the texts, the author of Text 2 uses the example of the glass floor mainly to suggest that
++ real fear can exist alongside the knowledge that one is safe.
+- people on towers do not truly believe that the glass will hold. || "You know that it will hold".
+- fear felt on a tower is stronger than any fear felt during a film. || Không so mức độ.
+- people often pretend to be braver than their bodies show them to be. || Không nói về việc giả gan.
+E Text 1: biết là không thật thì không sợ thật. Text 2: biết là an toàn mà đầu gối vẫn run thật.
+#CTC H
+P1 In her 1998 study, historian Joan Rieger traced the village's prosperity to its new canal. Trade records show that barges carried twice as much grain after 1810 as wagons had carried before.
+P2 Wagon loads were taxed by weight, and before 1810 the drivers of the district were famous for reporting less than they carried. The canal had a lock, the lock had a scale, and the scale could not be bribed.
+Q Based on the texts, the author of Text 2 would most likely say that the records cited in Text 1
++ may exaggerate how much the trade in grain increased.
+- may have been altered by officials who controlled the canal. || Cái cân "could not be bribed".
+- show that barges were taxed more heavily than wagons were. || Không so mức thuế.
+- prove that the village was prosperous before the canal opened. || Quá mạnh, Text 2 không kết luận vậy.
+E Trước 1810 khai thiếu, sau đó cân thật: một phần mức "gấp đôi" chỉ do trước kia khai gian.
+#CTC H
+P1 Teachers should correct every error in a student's essay. An error passed over in silence is an error approved.
+P2 I once returned an essay with forty-one corrections. The student counted them, showed the number to his friends, and wrote his next essay in sentences of five words, all of them perfect.
+Q Based on the texts, the author of Text 2 most likely describes the student's next essay in order to show that
++ correcting everything can teach a student to avoid risks.
+- correcting everything can quickly improve a student's grammar. || Câu đúng hết, nhưng chỉ vì viết câu năm chữ; giọng kể là mỉa mai.
+- students tend to ignore corrections that a teacher has made. || Cậu ta đếm từng lỗi, nên không hề bỏ qua.
+- students write better when they share their work with friends. || Cậu chỉ khoe con số.
+E Hết lỗi vì hết dám viết câu phức tạp.

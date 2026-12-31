@@ -161,7 +161,7 @@ P The paintings in the cave are older than ______ in any other cave in the regio
 - it || Số ít.
 E Thay cho "the paintings" (số nhiều) và có cụm bổ nghĩa theo sau: those.
 #FSS H
-P The architect wanted a house that would be cool in summer, warm in winter, and ______ at any time of year.
+P Her instructions to the builder filled a single page. The architect wanted a house that would be cool in summer, warm in winter, and ______ at any time of year.
 + inexpensive to maintain
 - it would be inexpensive to maintain || Chen cả một mệnh đề vào danh sách tính từ.
 - to maintain it inexpensively || Động từ nguyên mẫu, không song song với cool, warm.

@@ -134,14 +134,14 @@ P Three explanations have been offered for the city's ______ a drought that drie
 - decline || Thiếu dấu mở danh sách.
 E Mệnh đề độc lập trọn nghĩa, rồi hai chấm mở danh sách ba lời giải thích (ngăn bằng chấm phẩy).
 #BOU H
-P The critic's claim that the painter "abandoned color" after 1910 is hard to square with the paintings ______ which grow, if anything, brighter.
+P The critic's claim that the painter "abandoned color" after 1910 is hard to square with the paintings ______ which grow, if anything, brighter. It is truer of the drawings, which he had begun to make in pencil.
 + themselves,
 - themselves; || "Which grow..." là mệnh đề quan hệ, không đứng sau chấm phẩy.
 - themselves. || Tạo câu cụt "Which grow, if anything, brighter."
 - themselves || Mệnh đề which không hạn định cần dấu phẩy phía trước.
 E Which bổ sung thông tin về "the paintings themselves": dấu phẩy.
 #BOU H
-P Whether the tunnel can be finished before the winter rains ______ on how quickly the crew can replace the damaged pump.
+P Whether the tunnel can be finished before the winter rains ______ on how quickly the crew can replace the damaged pump. Until it is, the crew can work for only four hours a day before water fills the lower chamber.
 + arrive depends
 - arrive, depends || Dấu phẩy cắt mệnh đề chủ ngữ khỏi động từ.
 - arrive: depends || Hai chấm cắt chủ ngữ khỏi động từ.
@@ -155,7 +155,7 @@ P Among the objects displayed in the final room of the exhibition ______ a pair 
 - have been || Số nhiều.
 E Câu đảo: "a pair of spectacles is among the objects". A pair là số ít; its cũng cho biết số ít.
 #FSS H
-P The committee recommended that the bridge ______ to traffic until engineers could determine why two of its cables had stretched.
+P The committee recommended that the bridge ______ to traffic until engineers could determine why two of its cables had stretched. The city refused, and for eleven days buses went on crossing it.
 + be closed
 - is closed || Sau recommended that cần động từ nguyên mẫu (giả định thức).
 - was closed || Kể một sự việc đã xảy ra, không phải lời đề nghị.

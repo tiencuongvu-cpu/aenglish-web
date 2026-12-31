@@ -125,21 +125,21 @@ P Composer Florence Price's First Symphony was performed by the Chicago Symphony
 - 1933, and, || Dấu phẩy sau and không đóng mở đúng cụm chèn "for decades...".
 E Hai mệnh đề độc lập, "then" không phải liên từ: chấm phẩy.
 #BOU H
-P Of the languages once spoken along the river, only two ______ and Awa, whose last fluent speakers are all over seventy.
+P Of the languages once spoken along the river, only two ______ and Awa, whose last fluent speakers are all over seventy. Linguists have begun recording both.
 + survive: Teno
 - survive, Teno || Dấu phẩy không mở được phần liệt kê sau một câu trọn nghĩa.
 - survive; Teno || Sau chấm phẩy phải là mệnh đề độc lập.
 - survive Teno || Thiếu dấu ngăn; "survive Teno" bị hiểu là sống lâu hơn Teno.
 E "Only two survive" là câu trọn nghĩa; hai chấm nêu tên hai ngôn ngữ.
 #BOU H
-P The engineers who inspected the dam after the flood found that the ______ not the concrete, had failed.
+P The engineers who inspected the dam after the flood found that the ______ not the concrete, had failed. Their report surprised the builders, who had tested the gates only a year earlier.
 + steel gates,
 - steel gates || Cụm chèn "not the concrete" cần phẩy mở để đi với phẩy đóng.
 - steel, gates || Phẩy chen giữa tính từ và danh từ.
 - steel gates; || Chấm phẩy cắt chủ ngữ khỏi động từ had failed.
 E "Not the concrete" là phần chèn tương phản, nằm giữa hai dấu phẩy.
 #BOU H
-P The poem was published anonymously in 1820. Its author—so the publisher later ______ had begged him to burn it.
+P The poem was published anonymously in 1820. Its author—so the publisher later ______ had begged him to burn it. The only copy that survives is scorched along one edge.
 + claimed—
 - claimed, || Phần chèn mở bằng gạch ngang phải đóng bằng gạch ngang.
 - claimed; || Chấm phẩy cắt chủ ngữ khỏi động từ had begged.
@@ -153,7 +153,7 @@ P The curator's notes make clear that neither the date on the frame nor the sign
 - being || Không phải động từ chia.
 E Chủ ngữ gần động từ là "the signatures", số nhiều: were.
 #FSS H
-P Although often credited to Edison alone, ______
+P Histories of technology have a weakness for the solitary genius. Although often credited to Edison alone, ______
 + the light bulb was improved by dozens of inventors in several countries.
 - dozens of inventors in several countries improved the light bulb. || Các nhà phát minh không được "credited to Edison".
 - there were dozens of inventors in several countries who improved the light bulb. || "There" không phải thứ được ghi công.

@@ -120,7 +120,7 @@ P In a series of trials, people were asked to estimate the number of beans in a 
 - the guessers' willingness to agree on a single number. || Ngược: đồng thuận làm kém đi.
 E Nghe số của nhau thì sai lệch không còn triệt tiêu nhau: điều quan trọng là đoán độc lập.
 #BOU E
-P The restaurant's menu changes every ______ depends entirely on what the owner's brother has caught that morning.
+P The cook writes no recipes down, and regular customers have learned not to ask for a favorite dish. The restaurant's menu changes every ______ depends entirely on what the owner's brother has caught that morning.
 + day; it
 - day, it || Comma splice.
 - day it || Hai câu dính liền.
@@ -134,7 +134,7 @@ P The kakapo, a flightless parrot from New ______ can live for ninety years and 
 - Zealand— || Mở bằng phẩy thì đóng bằng phẩy.
 E "A flightless parrot from New Zealand" là phần chèn, cần cặp phẩy.
 #BOU M
-P Some of the stones used to build Machu Picchu fit together so ______ a knife blade cannot be slipped between them.
+P The builders of the city used no mortar to hold its walls together. Some of the stones used to build Machu Picchu fit together so ______ a knife blade cannot be slipped between them.
 + closely that
 - closely, that || Cấu trúc so... that không có dấu phẩy.
 - closely: that || Hai chấm cắt đôi so... that.
@@ -148,21 +148,21 @@ P The archaeologist's first question about the wreck was not where it had come f
 - oil had, || Dấu phẩy đặt sau had cắt cụm động từ.
 E "Its cargo, several hundred jars of olive oil, had been left": cặp phẩy bao phần chú thích.
 #FSS E
-P Before he left for the airport yesterday, my father ______ the front door twice and then went back to check it a third time.
+P His neighbors like to joke about how much he worries over the house. Before he left for the airport yesterday, my father ______ the front door twice and then went back to check it a third time.
 + locked
 - locks || Yesterday cần quá khứ.
 - has locked || Hiện tại hoàn thành không đi với yesterday.
 - locking || Không phải động từ chia.
 E Quá khứ đơn song song với went: locked... and then went.
 #FSS M
-P The city's libraries are open longer than ______ of any other city in the state, and three of them never close.
+P Residents who work at night are seldom without a quiet place to read. The city's libraries are open longer than ______ of any other city in the state, and three of them never close.
 + those
 - that || Số ít; libraries là số nhiều.
 - they || Không thể có "of any other city" theo sau.
 - the ones that || Thừa that: "the ones that of any other city".
 E Thay cho "the libraries": those of any other city.
 #FSS H
-P Praised in its day as the finest hotel in the mountains, ______
+P Many grand buildings of the last century have found new uses. Praised in its day as the finest hotel in the mountains, ______
 + the Alpenrose now houses a school for ski instructors.
 - ski instructors now attend a school inside the Alpenrose. || Huấn luyện viên không phải khách sạn được khen.
 - the Alpenrose's rooms now belong to a school for ski instructors. || Chủ ngữ là rooms, không phải khách sạn.

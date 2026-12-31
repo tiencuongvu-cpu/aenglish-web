@@ -119,7 +119,7 @@ P A town put up new streetlights on half of its streets. In the following year, 
 - the town should have put its new lights on the other streets. || Không có cơ sở để nói nên lắp chỗ khác.
 E Đường không có đèn mới cũng giảm gần bằng; điểm chung của mọi đường là giới hạn tốc độ.
 #BOU E
-P The museum's oldest clock was built in 1386 and has no ______ it tells the time by striking a bell once every hour.
+P The museum's oldest clock was built in 1386 and has no ______ it tells the time by striking a bell once every hour. Visitors often stand beside it with their phones in hand, waiting for the sound.
 + face;
 - face, || Hai mệnh đề độc lập nối bằng phẩy là comma splice.
 - face || Hai câu dính liền.
@@ -133,28 +133,28 @@ P After the rain stopped, the children ran outside to look for ______ worms, and
 - snails: || Hai chấm cắt đôi danh sách.
 E Danh sách A, B, and C: snails, worms, and anything else.
 #BOU M
-P The blue whale, which can grow to be thirty meters ______ feeds almost entirely on animals no larger than a person's thumb.
+P The blue whale, which can grow to be thirty meters ______ feeds almost entirely on animals no larger than a person's thumb. In one day it may swallow several tons of them.
 + long,
 - long || Mệnh đề which mở bằng phẩy phải đóng bằng phẩy.
 - long; || Chấm phẩy cắt chủ ngữ khỏi động từ feeds.
 - long. || Tạo hai câu cụt.
 E "Which can grow... long" là phần chèn, cần phẩy hai đầu. Câu chính: The blue whale feeds...
 #BOU M
-P Because the soil on the island is too salty for most ______ farmers there grow a kind of rice that can live in seawater.
+P Because the soil on the island is too salty for most ______ farmers there grow a kind of rice that can live in seawater. Scientists are now testing the same rice in other countries.
 + crops,
 - crops || Mệnh đề Because đứng đầu cần dấu phẩy phía sau.
 - crops; || Mệnh đề phụ không đứng một mình trước chấm phẩy.
 - crops. || Tạo câu cụt bắt đầu bằng Because.
 E Mệnh đề phụ đứng trước, dấu phẩy, rồi mệnh đề chính "farmers there grow".
 #FSS E
-P Each of the paintings in the long hall upstairs ______ a small card beside it that gives the artist's name.
+P Each of the paintings in the long hall upstairs ______ a small card beside it that gives the artist's name. Another line on the card tells visitors where the artist was born.
 + has
 - have || Chủ ngữ là Each (số ít), không phải paintings.
 - having || Không phải động từ chia.
 - are having || Sai số và sai nghĩa.
 E Each + of + danh từ số nhiều vẫn là số ít: Each... has.
 #FSS E
-P Yesterday the volunteers cleaned the beach, sorted the trash, and ______ the bottles to a recycling center.
+P Yesterday the volunteers cleaned the beach, sorted the trash, and ______ the bottles to a recycling center. They plan to do the same thing every month until winter.
 + took
 - taking || Phá song song: cleaned, sorted, took.
 - take || Sai thì: yesterday cần quá khứ.

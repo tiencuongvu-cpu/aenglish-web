@@ -118,7 +118,7 @@ P For years, a famous portrait was believed to show a queen, because a label on 
 - the older label had also stated that the portrait showed the very same queen. || Nhãn cũ không đọc được, và ông mua dưới tên "a lady".
 E Nhãn làm ngay trước khi bán, người bán có lợi khi ghi tên hoàng hậu: không đáng tin. Nhưng chưa chứng minh được điều ngược lại.
 #BOU E
-P The cook on the research ship has only one ______ no one may enter the galley while the bread is rising.
+P The cook on the research ship has only one ______ no one may enter the galley while the bread is rising. The rest of the time, scientists and sailors come and go as they please.
 + rule:
 - rule || Hai mệnh đề dính liền.
 - rule, || Comma splice.
@@ -132,7 +132,7 @@ P Gwendolyn Brooks was the first Black writer to win a Pulitzer ______ she recei
 - Prize, which || "Which she received the prize" sai cấu trúc.
 E Hai mệnh đề độc lập, không liên từ: chấm phẩy.
 #BOU M
-P Every evening the lamplighter, carrying a ladder and a long brass ______ walked the same eleven streets in the same order.
+P Every evening the lamplighter, carrying a ladder and a long brass ______ walked the same eleven streets in the same order. Children followed him as far as the bridge.
 + pole,
 - pole || Cụm carrying mở bằng phẩy phải đóng bằng phẩy.
 - pole; || Chấm phẩy cắt chủ ngữ khỏi động từ walked.

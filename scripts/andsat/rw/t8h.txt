@@ -141,7 +141,7 @@ P Among the questions that the committee did not address ______ who had authoriz
 - were; || Chấm phẩy cắt câu, vế sau không độc lập.
 E Câu đảo: các mệnh đề who, when, why là chủ ngữ của were; không dấu câu sau động từ.
 #BOU H
-P The novelist's advice to beginners was always the ______ "Write the scene you are afraid of."
+P Young writers often asked her where to begin, and she never needed time to think. The novelist's advice to beginners was always the ______ "Write the scene you are afraid of."
 + same:
 - same; || Sau chấm phẩy cần mệnh đề nối ý ngang hàng; ở đây là nội dung của lời khuyên.
 - same || Thiếu dấu mở lời trích sau một câu trọn nghĩa.
@@ -155,14 +155,14 @@ P The discovery that some frogs survive being frozen, along with several experim
 - having || Không phải động từ chia.
 E "The discovery... has led": cụm along with nằm giữa hai dấu phẩy không tính vào chủ ngữ.
 #FSS H
-P Neither of the witnesses was willing to say that it was the defendant ______ she had seen leaving the building.
+P Neither of the witnesses was willing to say that it was the defendant ______ she had seen leaving the building. One had seen only a coat; the other had seen only a shadow.
 + whom
 - who || Cần tân ngữ của had seen: she had seen HIM.
 - whose || Sở hữu, không có danh từ theo sau.
 - which || Không dùng cho người.
 E "She had seen ___": tân ngữ chỉ người, dùng whom.
 #FSS H
-P If the glacier ______ at its present rate, geologists estimate, the lake below it will double in size by the middle of the century.
+P If the glacier ______ at its present rate, geologists estimate, the lake below it will double in size by the middle of the century. Villages along the shore have already begun to move their boathouses uphill.
 + continues to melt
 - would continue to melt || Không dùng would trong mệnh đề if của điều kiện loại 1.
 - will continue to melt || Không dùng will trong mệnh đề if chỉ điều kiện.

@@ -131,7 +131,7 @@ P The composer left instructions that the last page of the score, on which he ha
 - chord— || Mở bằng phẩy thì phải đóng bằng phẩy, không phải gạch ngang.
 E Mệnh đề chèn "on which... chord" nằm giữa hai dấu phẩy.
 #BOU H
-P Not until the scaffolding came down did anyone ______ the stonemasons had carved their own faces among the saints.
+P Not until the scaffolding came down did anyone ______ the stonemasons had carved their own faces among the saints. The discovery delighted the bishop and embarrassed the historians, who had been describing the figures as apostles for years.
 + notice that
 - notice, that || Không đặt phẩy trước mệnh đề that làm tân ngữ.
 - notice: that || Hai chấm cắt động từ khỏi tân ngữ.
@@ -145,7 +145,7 @@ P The economist offered an unwelcome ______ the shortage had been caused not by 
 - conclusion; that || Mệnh đề that không đứng độc lập sau chấm phẩy.
 E Câu trọn nghĩa + hai chấm + nội dung kết luận.
 #FSS H
-P The jury found the photographs, which the defense had asked it to disregard, more convincing than ______ of either witness.
+P The jury found the photographs, which the defense had asked it to disregard, more convincing than ______ of either witness. One juror said later that a picture, unlike a person, had no reason to lie.
 + the testimony
 - testifying || So photographs (danh từ) với testifying: không song song và thiếu mạo từ.
 - they found the testimony || Jury được gọi là it; thêm mệnh đề làm hỏng so sánh.

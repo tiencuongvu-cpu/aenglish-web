@@ -120,49 +120,49 @@ P Workers building a road in Mexico found the bones of dozens of mammoths in a g
 - were probably made by the workers building the road. || Xương đã nằm trong hố từ trước.
 E Loại voi ma mút, loại lũ; vách thẳng, nơi voi hay tới: bẫy do người đào.
 #BOU E
-P Most spiders have eight ______ but some kinds that live in dark caves have none at all.
+P Most spiders have eight ______ but some kinds that live in dark caves have none at all. These spiders find their way by touch.
 + eyes,
 - eyes || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
 - eyes: || Hai chấm không đứng trước but ở đây.
 - eyes. || Dấu chấm rồi chữ but viết thường: sai.
 E Hai mệnh đề độc lập + but: phẩy trước but.
 #BOU E
-P The Eiffel Tower was supposed to stand for only twenty ______ was saved because it turned out to be useful as a radio antenna.
+P The Eiffel Tower was supposed to stand for only twenty ______ was saved because it turned out to be useful as a radio antenna. Today it is one of the most visited monuments in the world.
 + years. It
 - years, it || Comma splice.
 - years it || Hai câu dính liền.
 - years. Because it || Tạo mệnh đề phụ, hỏng cấu trúc "it was saved because".
 E Hai câu độc lập: dấu chấm.
 #BOU M
-P Although the island is only four kilometers ______ it is home to eleven kinds of birds that are found nowhere else.
+P Although the island is only four kilometers ______ it is home to eleven kinds of birds that are found nowhere else. Scientists visit it every spring to count them.
 + long,
 - long || Mệnh đề Although đứng đầu cần dấu phẩy.
 - long; || Mệnh đề phụ không đứng một mình.
 - long, but || Although và but không dùng cùng nhau.
 E Although + mệnh đề phụ + phẩy + mệnh đề chính.
 #BOU M
-P Mr. ______ garden, which wins a prize every year, is watered entirely with rain that he collects in old bathtubs.
+P Mr. ______ garden, which wins a prize every year, is watered entirely with rain that he collects in old bathtubs. He gives most of the flowers away.
 + Ortiz's
 - Ortizes || Số nhiều, không sở hữu.
 - Ortizes' || Sở hữu số nhiều, nhưng chỉ có một ông Ortiz.
 - Ortiz || Thiếu sở hữu trước garden.
 E Khu vườn CỦA ông Ortiz: Ortiz's.
 #FSS E
-P The man who repairs the clocks in all of the city's towers ______ afraid of heights.
+P The man who repairs the clocks in all of the city's towers ______ afraid of heights. He never looks down, he says, and he always sings while he works.
 + is
 - are || Chủ ngữ là the man, không phải towers hay clocks.
 - were || Số nhiều.
 - be || Không phải động từ chia.
 E Bỏ mệnh đề who: The man is afraid.
 #FSS E
-P If you leave the milk outside tonight, it ______ by morning, because the temperature is going to drop well below zero.
+P If you leave the milk outside tonight, it ______ by morning, because the temperature is going to drop well below zero. A frozen bottle can crack, so bring it in before you go to bed.
 + will freeze
 - froze || Quá khứ: sai với tonight.
 - has frozen || Hiện tại hoàn thành không hợp với tương lai.
 - would have frozen || Trái quá khứ: không hợp với "if you leave".
 E Điều kiện loại 1: if + hiện tại, will + động từ.
 #FSS M
-P My sister speaks three languages, plays two instruments, and ______ her own clothes.
+P My sister speaks three languages, plays two instruments, and ______ her own clothes. She says that she would like to learn to fly next.
 + makes
 - making || Phá song song với speaks, plays.
 - she makes || Thêm chủ ngữ làm hỏng danh sách động từ.

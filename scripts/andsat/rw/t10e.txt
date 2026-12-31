@@ -120,56 +120,56 @@ P Drivers on one road were speeding past a school. The town painted lines across
 - covered up the signs that gave the road's speed limit. || Không nói tới biển báo.
 E Vạch dày dần tạo cảm giác xe đang tăng tốc, nên tài xế giảm ga.
 #BOU E
-P The giant squid has the largest eyes of any ______ each one is about the size of a dinner plate.
+P Very little light reaches the deep sea, where the squid lives. The giant squid has the largest eyes of any ______ each one is about the size of a dinner plate.
 + animal;
 - animal, || Comma splice.
 - animal || Hai câu dính liền.
 - animal, because, || Dấu phẩy sau because thừa.
 E Hai mệnh đề độc lập: chấm phẩy.
 #BOU E
-P In the morning, my grandmother feeds the ______ waters the tomatoes, and reads the newspaper aloud to the cat.
+P Life on her small farm follows the same order every day. In the morning, my grandmother feeds the ______ waters the tomatoes, and reads the newspaper aloud to the cat.
 + chickens,
 - chickens || Danh sách ba hành động cần phẩy sau mục đầu.
 - chickens; || Danh sách đơn giản dùng phẩy.
 - chickens: || Hai chấm cắt danh sách.
 E Ba động từ song song: feeds..., waters..., and reads...
 #BOU M
-P The teacher asked the students why the Moon seems to change ______
+P The teacher asked the students why the Moon seems to change ______ On some nights it is a full circle, and on others it is only a thin curve.
 + shape.
 - shape? || Câu hỏi gián tiếp ("asked... why") kết thúc bằng dấu chấm.
 - shape, || Câu chưa có dấu kết thúc.
 - shape; || Chấm phẩy không kết thúc câu.
 E "Asked why..." là câu kể có câu hỏi gián tiếp: dấu chấm.
 #BOU M
-P Hikers who want to see the ______ must start climbing at three o'clock in the morning.
+P The view from the top of the mountain is famous, but it is not easy to enjoy. Hikers who want to see the ______ must start climbing at three o'clock in the morning.
 + sunrise from the peak
 - sunrise, from the peak, || Hikers who... cần liền với động từ; cụm from the peak không phải phần chèn thêm.
 - sunrise from the peak, || Một dấu phẩy tách chủ ngữ khỏi động từ must.
 - sunrise from the peak; || Chấm phẩy tách chủ ngữ khỏi động từ.
 E Mệnh đề who hạn định và chủ ngữ dài: không có dấu phẩy trước động từ must.
 #FSS E
-P The keys to the old church ______ always kept in a blue jar behind the bakery's counter.
+P The keys to the old church ______ always kept in a blue jar behind the bakery's counter. Anyone in the village may borrow them.
 + are
 - is || Chủ ngữ là keys (số nhiều), không phải church.
 - was || Số ít.
 - being || Không phải động từ chia.
 E The keys... are kept.
 #FSS E
-P While the soup ______ yesterday, my brother set the table and lit the candles.
+P While the soup ______ yesterday, my brother set the table and lit the candles. It was the first dinner that we had cooked for our parents.
 + was cooking
 - is cooking || Hiện tại: sai với yesterday.
 - cooks || Hiện tại: sai.
 - will cook || Tương lai: sai.
 E Hành động đang diễn ra trong quá khứ: was cooking.
 #FSS M
-P The baby elephants in the park are fed by hand because ______ mothers were killed by hunters.
+P The baby elephants in the park are fed by hand because ______ mothers were killed by hunters. Keepers give them milk every three hours, day and night.
 + their
 - there || There chỉ nơi chốn.
 - they're || They're = they are.
 - its || Số ít, trong khi elephants là số nhiều.
 E Mẹ CỦA CHÚNG, số nhiều: their.
 #TRA E
-P The path to the waterfall is steep and slippery. ______ visitors should wear strong shoes and carry a stick.
+P It is also the only way to see the falls from below. The path to the waterfall is steep and slippery. ______ visitors should wear strong shoes and carry a stick.
 + Therefore,
 - However, || Lời khuyên thuận theo câu trước.
 - Meanwhile, || Không phải cùng lúc.

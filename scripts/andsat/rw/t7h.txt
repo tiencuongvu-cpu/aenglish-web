@@ -139,14 +139,14 @@ P The treaty was signed in three ______ Dutch, which the traders spoke; Malay, w
 - languages— which were || Sau gạch ngang là mệnh đề which cụt, phá cấu trúc danh sách.
 E Câu trọn nghĩa + hai chấm + danh sách có chấm phẩy bên trong.
 #BOU H
-P The orchestra's tuning note is given by the ______ pitch is steadier than that of any other instrument in the hall.
+P Before a concert begins, every player listens for one sound. The orchestra's tuning note is given by the ______ pitch is steadier than that of any other instrument in the hall.
 + oboe, whose
 - oboe; whose || Mệnh đề whose là mệnh đề phụ, không đứng sau chấm phẩy.
 - oboe, its || Comma splice: "its pitch is steadier" là mệnh đề độc lập.
 - oboe its || Hai câu dính liền.
 E Mệnh đề quan hệ "whose pitch is steadier" nối bằng dấu phẩy.
 #FSS H
-P The director insisted that each actor, whether playing a king or carrying a tray, ______ the entire script before the first rehearsal.
+P The director insisted that each actor, whether playing a king or carrying a tray, ______ the entire script before the first rehearsal. An actor who knows only one part, she believed, cannot listen to the others.
 + read
 - reads || Sau insisted that (yêu cầu) dùng động từ nguyên mẫu.
 - was reading || Không phải dạng giả định.
@@ -160,7 +160,7 @@ P Of the two proposals that the council is considering, the one that calls for r
 - being || Không phải động từ chia.
 E Bỏ mệnh đề "that calls for...": the one is likely.
 #FSS H
-P Like Emily Dickinson, ______
+P Some poets are nearly unknown until after their deaths. Like Emily Dickinson, ______
 + Gerard Manley Hopkins published almost none of his poems during his lifetime.
 - Gerard Manley Hopkins's poems were almost all unpublished during his lifetime. || So một nhà thơ với các bài thơ.
 - almost none of Gerard Manley Hopkins's poems were published in his lifetime. || So nhà thơ với "almost none of... poems".

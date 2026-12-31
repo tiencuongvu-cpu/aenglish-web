@@ -1,0 +1,213 @@
+#WIC E
+P Kangaroos cannot walk backward easily. Their long tails and large feet, which are perfect for jumping forward, get in the way. A kangaroo that wants to go back usually has to ______ around first.
++ turn
+- sleep || Không giúp đi lùi.
+- look || Nhìn quanh không làm nó đi về phía sau được.
+- eat || Không liên quan.
+E Không đi lùi được thì phải quay người: turn around.
+#WIC E
+P The two brothers looked so ______ that their own teacher tied a red string to the older one's desk so that she could tell them apart.
++ alike
+- tired || Mệt không khiến cô giáo nhầm.
+- different || Khác nhau thì không cần dây đỏ.
+- worried || Lo lắng không khiến nhầm người.
+E Phải buộc dây đỏ để phân biệt: giống hệt nhau, alike.
+#WIC E
+P Nobody had used the well for years, and its water was no longer ______. The villagers cleaned it, tested it, and at last hung a cup beside it once more.
++ safe
+- deep || Lau và thử nước không làm giếng sâu hơn.
+- wet || Nước thì luôn ướt.
+- cheap || Không nói về giá.
+E Làm sạch, thử nước rồi mới treo cốc: trước đó nước không an toàn, safe.
+#WIC M
+P A desert plant must ______ every drop of water that it finds. Some have wide, shallow roots that drink the rain before it sinks away, and others store it for months in thick stems.
++ exploit
+- resist || Chống lại nước thì cây chết.
+- pollute || Làm bẩn: vô nghĩa.
+- predict || Dự đoán: không hợp với việc hút và trữ.
+E Hút nhanh, trữ lâu: tận dụng từng giọt: exploit.
+#WIC M
+P The documentary about garbage collectors could have been dull or sad. Its director made it ______ by letting the workers tell their own jokes, sing their own songs, and argue about the best soup in the city.
++ entertaining
+- accurate || Trái với dull, sad phải là vui, hấp dẫn.
+- gloomy || Đồng nghĩa với sad.
+- silent || Có hát, có cãi nhau.
+E Ngược với buồn chán: vui, hấp dẫn, entertaining.
+#TSP E
+P Every year in August, people in the Spanish town of Buñol throw tomatoes at one another. The festival, called La Tomatina, lasts for exactly one hour. No one is sure how it began, though many think that it started as a food fight among friends in 1945. When the hour is over, fire trucks wash the streets. The acid in the tomatoes leaves the stones cleaner than they were before.
+Q Which choice best states the main purpose of the text?
++ To describe an unusual festival and what happens at it
+- To explain the best way to clean streets made of stone || Chi tiết phụ ở cuối.
+- To argue that the festival wastes a great deal of food || Không có lời chê.
+- To prove that the festival began as a fight in 1945 || "No one is sure how it began".
+E Tả lễ hội: ở đâu, khi nào, bao lâu, bắt đầu ra sao, kết thúc thế nào.
+#TSP M
+P The following text is from Jane Austen's 1814 novel Mansfield Park. Fanny has received a confusing note from Miss Crawford and must answer it at once. She had read Miss Crawford's note only once, and how to reply to anything so imperfectly understood was most distressing. Quite unpractised in such sort of note-writing, had there been time for scruples and fears as to style she would have felt them in abundance: but something must be instantly written.
+Q Which choice best states the main purpose of the text?
++ To convey the pressure that a character feels in writing a reply
+- To show that a character enjoys writing letters to her friends || "Most distressing".
+- To explain what Miss Crawford had meant to say in her note || Fanny không hiểu rõ, đoạn cũng không giải thích.
+- To suggest that a character has decided not to answer a note || "Something must be instantly written".
+E Chỉ đọc một lần, không hiểu, không quen viết, mà phải trả lời ngay: áp lực.
+#CTC E
+P1 Tourists are good for our island. They fill the hotels, buy food in the markets, and pay for boat trips. Half of the people who live here have jobs because of them.
+P2 Our island has only so much fresh water. A visitor in a hotel uses five times as much as a person who lives here. Last summer, some villages had no water for a week.
+Q Which choice best describes the relationship between the texts?
++ Text 1 describes a benefit of tourism, while Text 2 describes a cost.
+- Text 1 describes a problem on the island, while Text 2 offers a solution. || Text 1 nói lợi ích; Text 2 không đưa giải pháp.
+- Text 1 describes the past, while Text 2 describes what the future may bring. || Text 2 nói mùa hè vừa rồi.
+- Text 1 describes life in hotels, while Text 2 describes life in the markets. || Text 2 nói về nước.
+E Text 1: việc làm. Text 2: thiếu nước.
+#CID E
+P The first item ever sold with a bar code was a pack of chewing gum. It was scanned on June 26, 1974, at a supermarket in Ohio. The inventor of the bar code, Joseph Woodland, had thought of the idea twenty-five years earlier while sitting on a beach. He had pulled his fingers through the sand and looked at the lines that they left.
+Q According to the text, what gave Woodland the idea for the bar code?
++ Lines that he had made in sand
+- A pack of gum that he had bought || Kẹo là món đầu tiên được quét, 25 năm sau.
+- A machine in a supermarket in Ohio || Nơi mã vạch được dùng lần đầu.
+- Letters that he had seen on a beach || Là đường kẻ, không phải chữ.
+E "He had pulled his fingers through the sand and looked at the lines that they left".
+#CID M
+P The following text is from Sinclair Lewis's 1920 novel Main Street. Carol has recently come back to her home in a small town after a long trip to California. Nothing had changed. She had never been away. California? Had she seen it? Had she for one minute left this scraping sound of the small shovel in the ash-pit of the furnace? But Kennicott preposterously supposed that she had. Never had she been quite so far from going away as now when he believed she had just come back.
+Q Based on the text, how does Carol feel about her trip?
++ It seems to her as if it had never happened.
+- It taught her to be happier with life in the town. || Cô thấy như chưa hề đi, không phải vui hơn.
+- It made the house look different when she returned. || "Nothing had changed".
+- It was longer than she had wanted it to be. || Không được nhắc tới.
+E "She had never been away. California? Had she seen it?"
+#COT E
+P A nurse believes that music helps patients feel less pain.
+Q Which finding, if true, would most directly support the nurse's belief?
++ Patients who listened to music asked for less pain medicine than similar patients who did not.
+- Patients who listened to music chose songs that they had known when they were very young. || Nói về lựa chọn bài hát.
+- Patients who played an instrument at home often talked about music with their doctors. || Không nói về đau.
+- Patients who shared a room liked different kinds of music and often argued about it. || Không nói về đau.
+E Xin ít thuốc giảm đau hơn: ít đau hơn.
+#COT M
+P Some people say that the villagers of long ago painted animals in the cave because they hunted them. Archaeologist Nia Brooks disagrees. She thinks that the villagers painted the animals that they feared.
+Q Which finding, if true, would most directly support Brooks's view?
++ Most of the paintings show lions and bears, but the bones found near the village are almost all from deer and rabbits.
+- Most of the paintings show deer and rabbits, and the bones found near the village are almost all from those animals. || Ủng hộ giả thuyết săn bắn.
+- The paintings were made with red and black colors that came from rocks and burned wood found close to the village. || Nói về màu vẽ.
+- The paintings were made in a part of the cave so dark that the painters must have carried lamps to see their work. || Nói về nơi vẽ.
+E Vẽ sư tử, gấu (đáng sợ) nhưng ăn hươu, thỏ: họ không vẽ thứ họ săn.
+#COQ E
+T Three Kinds of Light Bulbs
+R Kind of bulb|Price|Hours it lasts
+R Incandescent|$1|1,000
+R Halogen|$3|2,000
+R LED|$5|25,000
+P A shopper complained that LED bulbs cost too much. The clerk replied that a cheap bulb is not always the best bargain. An LED bulb costs five times as much as an incandescent one, she said, but ______
+Q Which choice most effectively uses data from the table to complete the clerk's point?
++ it lasts for 25,000 hours, while the incandescent bulb lasts for only 1,000.
+- a halogen bulb costs $3, which is less than an LED bulb costs in most stores. || Không ủng hộ LED.
+- an incandescent bulb costs only $1, the lowest price of the three kinds of bulbs. || Ủng hộ bóng rẻ.
+- a halogen bulb lasts for 2,000 hours, twice as long as the incandescent bulb does. || Không nói về LED.
+E Đắt gấp 5 nhưng bền gấp 25: 25.000 giờ so với 1.000.
+#INF E
+P Sound travels through air at about 340 meters in one second. Light travels so fast that it seems to arrive at once. When a storm is far away, people see the lightning first and hear the thunder several seconds later. As the storm comes closer, the time between the lightning and the thunder ______
++ becomes shorter.
+- becomes longer. || Gần hơn thì âm thanh tới nhanh hơn.
+- stays the same. || Khoảng cách đổi thì thời gian đổi.
+- cannot be measured. || Có thể đếm giây.
+E Càng gần, tiếng sấm càng tới sớm sau tia chớp.
+#INF M
+P For many years, a farmer rang a bell before she fed her fish. In time, the fish swam to the edge of the pond whenever they heard the bell, even when there was no food. One spring the farmer moved half of the fish to a new pond, where no bell had ever been rung. When she rang it there, those fish came to the edge at once. This shows that the fish ______
++ had connected the sound of the bell with being fed.
+- could see the farmer's food from across the pond. || Chúng tới cả khi không có thức ăn.
+- had learned about the bell from fish in the new pond. || Ao mới chưa từng có chuông.
+- were hungrier in the new pond than in the old one. || Không có thông tin.
+E Nghe chuông là tới, kể cả ở ao mới không thức ăn: chúng gắn tiếng chuông với việc được ăn.
+#BOU E
+P The world's smallest country is Vatican ______ has fewer than a thousand citizens and is smaller than many golf courses. People can walk across it in less than half an hour.
++ City. It
+- City, it || Comma splice.
+- City it || Hai câu dính liền.
+- City, and, it || Dấu phẩy sau and thừa.
+E Hai câu đầy đủ: dấu chấm.
+#BOU E
+P To build the model bridge, the class used only string, ______ and three hundred wooden sticks. It was strong enough to hold a small child.
++ glue,
+- glue || Danh sách ba mục cần phẩy trước and để rõ các mục.
+- glue; || Danh sách đơn giản dùng phẩy.
+- glue: || Hai chấm cắt đôi danh sách.
+E String, glue, and three hundred wooden sticks.
+#BOU M
+P The storm that hit the coast on ______ knocked down so many trees that the main road was closed for nine days. Neighbors shared food and candles until the trucks could get through.
++ Sunday
+- Sunday, || Phẩy tách chủ ngữ khỏi động từ knocked.
+- Sunday; || Chấm phẩy tách chủ ngữ khỏi động từ.
+- Sunday, it || Thừa chủ ngữ.
+E Mệnh đề that hạn định, không có phẩy; chủ ngữ the storm + knocked.
+#BOU M
+P The sea was rough that morning, and the trip took two hours. Although she had never been on a boat ______ Lin was the only person on the ferry who did not get sick.
++ before,
+- before || Mệnh đề Although đứng đầu cần dấu phẩy.
+- before; || Mệnh đề phụ không đứng độc lập.
+- before. || Tạo câu cụt.
+E Mệnh đề Although + phẩy + mệnh đề chính.
+#FSS E
+P The children in the front row ______ laughing so hard that the clown forgot what he was going to do next. Their parents, sitting behind them, were laughing too.
++ were
+- was || Chủ ngữ là children (số nhiều).
+- is || Số ít và sai thì.
+- being || Không phải động từ chia.
+E The children... were laughing.
+#FSS E
+P Tomorrow morning, the astronauts ______ their suits one last time before they step outside the station. A single small hole could put their lives in danger.
++ will check
+- checked || Quá khứ: sai với tomorrow.
+- have checked || Hiện tại hoàn thành: sai với tomorrow.
+- had checked || Quá khứ hoàn thành: sai.
+E Tomorrow: tương lai, will check.
+#FSS M
+P High in the mountains there is a village that has no road. Covered in snow from November to May, ______
++ the village can be reached only by sled.
+- people can reach the village only by sled. || Người không bị tuyết phủ suốt sáu tháng.
+- a sled is the only way to reach the village. || Xe trượt không phải thứ bị tuyết phủ.
+- reaching the village is possible only by sled. || "Reaching" không bị tuyết phủ.
+E Nơi bị phủ tuyết là the village.
+#TRA E
+P Rosa had practiced her speech for weeks and knew every word of it. ______ when she stood up in front of the class, she could not remember how it began.
++ Nevertheless,
+- Therefore, || Tập nhiều không dẫn tới quên.
+- Similarly, || Không so sánh.
+- For example, || Không phải ví dụ.
+E Thuộc lòng, vậy mà quên: đối lập.
+#TRA E
+P Trees help to keep cities quiet. Their leaves soften the sound of traffic, and their branches break up the wind. ______ they give shade in the summer, when streets can become dangerously hot.
++ In addition,
+- As a result, || Bóng mát không phải kết quả của việc giảm tiếng ồn.
+- In contrast, || Cùng là lợi ích.
+- In other words, || Lợi ích khác, không phải diễn đạt lại.
+E Thêm một lợi ích nữa: In addition.
+#TRA M
+P Some animals sleep for most of the winter. Bears, ______ may not eat or drink for as long as seven months.
++ for example,
+- however, || Gấu là ví dụ, không phải ngoại lệ.
+- therefore, || Không phải kết luận.
+- instead, || Không thay thế.
+E Gấu minh họa cho "some animals".
+#SYN E
+N Mercury is the planet closest to the Sun.
+N Its days are very hot, and its nights are very cold.
+N Venus is the second planet from the Sun.
+N Venus has thick clouds that trap heat.
+N Venus is the hottest planet in the solar system.
+Q The student wants to explain why Venus is so hot. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Venus is the hottest planet in the solar system because its thick clouds trap heat.
+- Venus, the second planet from the Sun, is hotter than Mercury and all other planets. || Không nêu lý do.
+- Mercury is closer to the Sun than Venus is, and it has very hot days and cold nights. || Nói về Mercury.
+- Venus is the second planet from the Sun, and it is covered in clouds that are thick. || Không nối mây với nhiệt.
+E Lý do: mây dày giữ nhiệt.
+#SYN M
+N Frida Kahlo was a Mexican painter.
+N In 1925, she was badly hurt in a bus accident.
+N She spent months in bed.
+N Her mother had a special easel made so that she could paint lying down.
+N About a third of her paintings are pictures of herself.
+Q The student wants to explain how Kahlo was able to paint after her accident. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ While Kahlo was in bed after a bus accident in 1925, she painted at a special easel that let her work lying down.
+- Kahlo, a Mexican painter who was badly hurt in a bus accident in 1925, made many paintings that are pictures of herself. || Không nói bằng cách nào.
+- Kahlo spent months in bed after a bus accident, and her mother took care of her until she was well enough to paint again. || Sai: bà vẽ ngay khi nằm; việc chăm sóc không có trong ghi chú.
+- Kahlo's mother had something special made for her in 1925, the year in which Kahlo was badly hurt in a bus accident. || Mơ hồ, không nói là giá vẽ.
+E "How": nhờ giá vẽ đặc biệt cho phép vẽ khi nằm.

@@ -1,0 +1,215 @@
+#WIC E
+P When the storm knocked out the lights, no one in the house could find a candle. My sister had a ______ idea: she filled a glass jar with water, set a flashlight under it, and lit up the whole kitchen.
++ clever
+- terrible || Cách này sáng cả bếp, tức là hay.
+- secret || Chị làm trước mặt mọi người.
+- tired || Không dùng cho ý tưởng.
+E Cách làm đơn giản mà hiệu quả: thông minh, clever.
+#WIC E
+P Owls cannot move their eyes. To look to the side, an owl must ______ its whole head, and it can do so until it is facing almost backward.
++ turn
+- hide || Giấu đầu thì không nhìn được.
+- feed || Không hợp nghĩa.
+- cool || Không hợp nghĩa.
+E "Facing almost backward": xoay đầu, turn.
+#WIC E
+P The rules of the game are simple, but winning is not. Most beginners can learn to play in ten minutes; it takes many years to become ______.
++ skilled
+- interested || Không cần nhiều năm mới thấy thích.
+- younger || Vô nghĩa.
+- honest || Không liên quan.
+E Học luật thì nhanh, chơi giỏi thì lâu: skilled.
+#WIC M
+P The town's old theater was supposed to be torn down in May. The plan was ______ when a construction worker, looking behind a wall, discovered a painting that had been hidden there for ninety years.
++ halted
+- completed || Phát hiện tranh thì không phá tiếp.
+- praised || Phát hiện tranh không khiến kế hoạch phá được khen.
+- announced || Kế hoạch đã có từ trước.
+E Tìm thấy tranh quý: kế hoạch phá dừng lại, halted.
+#WIC M
+P Young salmon leave the river where they were born and spend years in the ocean. When it is time to lay eggs, they return to the ______ river, sometimes swimming a thousand kilometers to reach it.
++ same
+- nearest || Bơi cả nghìn cây số thì không phải sông gần nhất.
+- empty || Không có thông tin.
+- new || "Return" nghĩa là về chỗ cũ.
+E Quay về đúng con sông nơi sinh ra: the same river.
+#TSP E
+P Before there were refrigerators, people in northern countries cut ice from frozen lakes in winter. They packed the blocks in sawdust, which kept heat out so well that the ice lasted through the summer. Ships carried it as far as India. In 1833, a ship from Boston reached Calcutta after four months at sea with more than half of its ice still frozen.
+Q Which choice best states the main purpose of the text?
++ To describe how people once stored and transported natural ice
+- To explain how the first refrigerators were invented and sold || Nói về thời trước tủ lạnh.
+- To argue that ice from lakes is cleaner than ice from machines || Không so sánh độ sạch.
+- To compare the climate of Boston with the climate of Calcutta || Hai nơi chỉ là điểm đi và đến.
+E Cắt băng, bọc mùn cưa, chở tàu: cách trữ và vận chuyển băng.
+#TSP M
+P The following text is from L. M. Montgomery's 1908 novel Anne of Green Gables. Gilbert, who once insulted Anne, has just rescued her from the river in his boat, and she has refused his offer of friendship. He pulled away with swift defiant strokes, and Anne went up the steep, ferny little path under the maples. She held her head very high, but she was conscious of an odd feeling of regret. She almost wished she had answered Gilbert differently. Of course, he had insulted her terribly, but still—! Altogether, Anne rather thought it would be a relief to sit down and have a good cry. She was really quite unstrung, for the reaction from her fright and cramped clinging was making itself felt.
+Q Which choice best states the main purpose of the text?
++ To show that a character is less certain of a decision than she appears
+- To explain why a character has become afraid of traveling by water || Phản ứng là do hối tiếc và mệt sau cơn sợ, không giải thích nỗi sợ nước lâu dài.
+- To suggest that a character plans to insult someone who insulted her || Cô "almost wished she had answered... differently".
+- To describe how two characters became friends after a long quarrel || Cô đã từ chối.
+E Đầu ngẩng cao, "but she was conscious of an odd feeling of regret".
+#CTC M
+P1 People should read to their children every night. Children who are read to learn more words, and they do better when they start school.
+P2 When my father came home from work, he was too tired to read. Instead, he told us stories about his village while he cooked. I knew hundreds of words before I had ever opened a book, and I learned them all in that kitchen.
+Q Based on the texts, the author of Text 2 would most likely add which point to the argument in Text 1?
++ Telling stories aloud can also help children learn words.
+- Children learn more words at school than they learn at home. || Text 2: học từ trong bếp nhà mình.
+- Parents who are tired should not talk with their children. || Ngược.
+- Reading to children every night does not help them at all. || Text 2 không bác bỏ việc đọc sách.
+E Text 2 học từ nhờ nghe kể chuyện: kể miệng cũng có tác dụng.
+#CID E
+P In 1911, someone walked out of the Louvre, a museum in Paris, with the Mona Lisa under his coat. More people came to look at the empty space on the wall than had ever come to look at the painting. Two years later, the thief tried to sell it to a dealer in Florence and was caught. By then the Mona Lisa was the most famous painting in the world.
+Q According to the text, how was the thief caught?
++ He tried to sell the painting.
+- He returned to look at the empty wall. || Người đến xem tường là công chúng.
+- He was seen carrying the painting out. || Ông ta đi ra trót lọt.
+- He told his story to a newspaper. || Không được nhắc tới.
+E "The thief tried to sell it to a dealer in Florence and was caught".
+#CID M
+P The following text is from Mary Shelley's 1818 novel Frankenstein. The narrator has just arrived in a strange town, where he has been unexpectedly accused of a crime. I was innocent; that could easily be proved: accordingly I followed my conductor in silence, and was led to one of the best houses in the town. I was ready to sink from fatigue and hunger; but, being surrounded by a crowd, I thought it politic to rouse all my strength, that no physical debility might be construed into apprehension or conscious guilt.
+Q Based on the text, why does the narrator try to appear strong?
++ He fears that weakness will be taken as a sign that he is guilty.
+- He hopes that the people in the crowd will offer him some food. || Ông đói nhưng không xin ăn.
+- He wants to frighten the crowd so that he will be able to escape. || Ông đi theo người dẫn đường trong im lặng.
+- He knows that no one in the town will believe he is innocent. || Ông nghĩ dễ chứng minh vô tội.
+E "That no physical debility might be construed into apprehension or conscious guilt": sợ người ta hiểu sự yếu ớt là có tội.
+#COT E
+P A coach claims that her players make better decisions when they have slept at least eight hours.
+Q Which finding, if true, would most directly support the coach's claim?
++ Players who had slept eight hours or more passed to an open teammate more often than players who had slept less.
+- Players who had slept eight hours or more arrived at practice later than the players who had slept less did. || Đến muộn không phải ra quyết định tốt.
+- Players who had slept less than eight hours said that they had been thinking about the game the night before. || Giải thích vì sao thiếu ngủ, không nói về quyết định.
+- Players who had slept less than eight hours were just as tall and strong as the players who had slept longer. || Thể hình không phải quyết định.
+E Chuyền cho đồng đội trống là một quyết định tốt, so theo giờ ngủ.
+#COT M
+P Biologist Tom Keller thinks that a kind of moth makes clicking sounds in order to warn bats that it tastes bad.
+Q Which finding, if true, would most directly support Keller's idea?
++ Bats that had once tasted the moth turned away from its clicks, even when the clicks were played by a machine.
+- Bats that heard the moth's clicks for the first time flew toward it as quickly as they flew toward other moths. || Dơi chưa biết vị nên không cho thấy tác dụng cảnh báo đã học.
+- Moths of this kind click more often on warm nights than they do on cold nights, when they are less active. || Nói về thời tiết.
+- Moths of this kind have larger wings than most of the other moths that live in the same part of the forest. || Không liên quan tới tiếng kêu.
+E Dơi nhớ vị dở và tránh TIẾNG KÊU, dù không có con bướm thật: tiếng kêu là lời cảnh báo.
+#COQ E
+G line
+T Percent of Battery Left in Two Phones
+R Hour|Phone X|Phone Y
+R 0|100|100
+R 4|80|70
+R 8|60|38
+R 12|42|5
+P A magazine tested two phones by playing the same video on both until twelve hours had passed. It recommended Phone X to people who are away from home all day, because after twelve hours ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ Phone X still had 42% of its battery left, while Phone Y had only 5%.
+- Phone X had used more of its battery than it had used after eight hours. || Không so với Phone Y.
+- Phone Y had 38% of its battery left, which was less than Phone X had. || 38% là ở giờ thứ 8.
+- both phones had less battery left than they had at the start of the test. || Không giải thích vì sao chọn X.
+E Lý do chọn X: sau 12 giờ còn 42%, Y chỉ còn 5%.
+#INF E
+P Cats that live in very cold places usually have small ears, and cats that live in hot places usually have large ones. Blood that flows through the ears loses heat to the air. In the desert, this keeps an animal cool. In the snow, it would be dangerous. Small ears, then, help cats in cold places to ______
++ keep the heat of their bodies.
+- hear sounds that are far away. || Đoạn nói về nhiệt, không về thính giác.
+- cool their blood more quickly. || Đó là lợi ích của tai to.
+- find warmer places to live. || Không có thông tin.
+E Tai nhỏ mất ít nhiệt: giữ ấm.
+#INF M
+P In one study, some people were asked to write down three good things that had happened each day. Others were asked to write down three things of any kind. After a month, the first group reported feeling happier than before. The second group reported no change. Both groups had spent the same amount of time writing. The difference seems to have come from ______
++ paying attention to good things, not from writing itself.
+- writing more words each day than the other group did. || Thời gian viết như nhau.
+- having more good things happen to them during the month. || Đoạn không nói nhóm này gặp nhiều may mắn hơn.
+- being asked how happy they were at the end of the month. || Cả hai nhóm đều được hỏi.
+E Cả hai cùng viết; chỉ khác nội dung: để ý điều tốt.
+#BOU E
+P My cousin bakes the same cake for every birthday in the family. The recipe is two hundred years ______ but it has only three steps, and even a beginner can follow it.
++ old,
+- old || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
+- old; || Chấm phẩy không cần khi đã có but trong câu đơn giản này; quy ước là phẩy trước but.
+- old: || Hai chấm không đứng trước but.
+E Mệnh đề độc lập + , but + mệnh đề độc lập.
+#BOU E
+P Lake Baikal, the deepest lake in the ______ holds about a fifth of all the fresh water on Earth's surface. It is home to a seal that lives nowhere else.
++ world,
+- world || Cụm chú thích mở bằng phẩy phải đóng.
+- world; || Chấm phẩy cắt chủ ngữ khỏi động từ holds.
+- world. || Tạo câu cụt.
+E "The deepest lake in the world" nằm giữa hai dấu phẩy.
+#BOU M
+P The actor forgot his line and stood in silence for nearly a ______ the audience, thinking that the silence was part of the play, began to clap.
++ minute;
+- minute, || Comma splice.
+- minute || Hai câu dính liền.
+- minute, so, || Dấu phẩy sau so thừa.
+E Hai mệnh đề độc lập, không liên từ: chấm phẩy.
+#BOU M
+P A new vase is still weak when it leaves the oven. After the glass has cooled for two ______ the glassblower taps it gently to be sure that there are no cracks.
++ days,
+- days || Mệnh đề After đứng đầu cần dấu phẩy.
+- days; || Mệnh đề phụ không đứng độc lập.
+- days, then || Mệnh đề After rồi "then the glassblower" thừa: đã có After.
+E Mệnh đề phụ thời gian + phẩy + mệnh đề chính.
+#FSS E
+P A basket of apples from the trees behind the school ______ waiting on the teacher's desk every Monday morning. No one has ever seen who leaves it there.
++ is
+- are || Chủ ngữ là a basket (số ít).
+- were || Số nhiều.
+- being || Không phải động từ chia.
+E A basket (of apples) is.
+#FSS E
+P For the past six years, the same two swans ______ to our pond in March and stayed until the first snow. My father keeps a notebook with the dates of their visits.
++ have come
+- come || "For the past six years" + "stayed" cần hiện tại hoàn thành.
+- will come || Tương lai: sai.
+- are coming || Hiện tại tiếp diễn không hợp.
+E Kéo dài từ quá khứ tới nay: have come and (have) stayed.
+#FSS M
+P A ranger stopped the group at the bottom of the trail. The hikers were told that ______ should carry extra water, because the next spring was dry.
++ they
+- them || Tân ngữ, không làm chủ ngữ được.
+- their || Tính từ sở hữu.
+- themselves || Đại từ phản thân không làm chủ ngữ.
+E Cần chủ ngữ của should carry: they.
+#TRA E
+P Potatoes grow under the ground. ______ they are not roots. A potato is the swollen part of an underground stem, and its "eyes" are buds.
++ Even so,
+- As a result, || Ở dưới đất không dẫn tới "không phải rễ".
+- For example, || Không phải ví dụ.
+- Likewise, || Không so sánh.
+E Mọc dưới đất nhưng không phải rễ: Even so.
+#TRA E
+P The library's new reading program was a success. ______ in its first month, children borrowed three times as many books as they had the month before.
++ In fact,
+- Otherwise, || Nghĩa "nếu không thì": sai.
+- Instead, || Không thay thế.
+- However, || Câu sau chứng minh, không đối lập.
+E Dữ kiện củng cố lời khẳng định: In fact.
+#TRA M
+P Glaciers look as if they never move. ______ surveyors who place markers on the ice find them, a year later, many meters down the valley.
++ Yet
+- So || Trông đứng yên không dẫn tới việc mốc dời đi.
+- Also || Câu sau trái với câu trước.
+- Thus || Không phải kết luận.
+E Trông đứng yên, vậy mà mốc dời nhiều mét: Yet.
+#SYN E
+N The cheetah is the fastest animal on land.
+N It can run about 100 kilometers per hour.
+N It can keep up this speed for less than a minute.
+N The pronghorn lives in North America.
+N The pronghorn can run about 55 kilometers per hour for more than half an hour.
+Q The student wants to point out an advantage that the pronghorn has over the cheetah. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The pronghorn can run fast for more than half an hour, but the cheetah tires in less than a minute.
+- The cheetah can run about 100 kilometers per hour, almost twice as fast as the pronghorn can run. || Lợi thế của báo.
+- The pronghorn lives in North America and can run at a speed of about 55 kilometers per hour. || Không so với báo.
+- The cheetah is the fastest animal on land, but it can keep up its speed for less than a minute. || Không nhắc pronghorn.
+E Lợi thế của pronghorn là sức bền: hơn nửa giờ so với chưa đầy một phút.
+#SYN M
+N Chopsticks were first used in China more than 3,000 years ago.
+N At first, they were used mainly for cooking.
+N Long chopsticks could reach into deep pots of hot water or oil.
+N Later, cooks began to cut food into small pieces to save fuel.
+N People then began to eat with chopsticks.
+Q The student wants to explain why people began to eat with chopsticks. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ When cooks began to cut food into small pieces to save fuel, people began to use chopsticks, once mainly cooking tools, for eating.
+- Chopsticks, which were first used in China more than 3,000 years ago, were long enough to reach into deep pots of hot water or oil. || Nói về nấu nướng.
+- More than 3,000 years ago, people in China used chopsticks mainly for cooking, and only later did people begin to eat with them. || Nêu trình tự nhưng không nêu lý do.
+- Cooks in China cut food into small pieces because small pieces can be cooked with less fuel than large pieces of food can. || Không nhắc tới đũa.
+E Lý do: thức ăn được cắt nhỏ nên gắp được bằng đũa.

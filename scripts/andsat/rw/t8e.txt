@@ -120,49 +120,49 @@ P A store played French music on some days and German music on others. On the da
 - was chosen by the customers who bought the most wine. || Không ai chọn nhạc.
 E Nhạc đổi thì rượu bán ra đổi, mà khách không nhắc tới nhạc: ảnh hưởng ngầm.
 #BOU E
-P The Moon has no air and no ______ a footprint left there by an astronaut may last for millions of years.
+P The Moon has no air and no ______ a footprint left there by an astronaut may last for millions of years. Nothing there can wash it away.
 + rain, so
 - rain so, || Dấu phẩy đặt sai chỗ, phải đứng trước so.
 - rain, || Comma splice.
 - rain || Hai câu dính liền.
 E Hai mệnh đề độc lập nối bằng so: phẩy đứng trước so.
 #BOU E
-P My uncle's favorite things are strong ______ long walks, and books about shipwrecks.
+P My uncle's favorite things are strong ______ long walks, and books about shipwrecks. He has read some of the books so often that their covers have come off.
 + coffee,
 - coffee; || Danh sách đơn giản dùng phẩy.
 - coffee: || Hai chấm cắt đôi danh sách.
 - coffee || Thiếu phẩy sau mục đầu.
 E Danh sách A, B, and C.
 #BOU M
-P If the bees leave the hive before the orchard ______ the farmer moves it closer to the wildflowers on the hill.
+P If the bees leave the hive before the orchard ______ the farmer moves it closer to the wildflowers on the hill. He does this at night, when the bees are asleep.
 + blooms,
 - blooms || Mệnh đề If đứng đầu cần dấu phẩy.
 - blooms; || Mệnh đề phụ không đứng trước chấm phẩy.
 - blooms. || Tạo câu cụt.
 E Mệnh đề If đứng trước + phẩy + mệnh đề chính.
 #BOU M
-P Jazz musician Mary Lou ______ taught herself to play the piano by the age of four.
+P Jazz musician Mary Lou ______ taught herself to play the piano by the age of four. She later wrote music for some of the most famous bands in the country.
 + Williams
 - Williams, || Dấu phẩy tách chủ ngữ khỏi động từ.
 - Williams; || Chấm phẩy tách chủ ngữ khỏi động từ.
 - Williams— || Một gạch ngang lẻ tách chủ ngữ khỏi động từ.
 E "Jazz musician" là danh hiệu đứng trước tên, không cần phẩy; chủ ngữ liền với động từ taught.
 #FSS E
-P The two dogs that live next door ______ at the mailman every single day, but they have never once barked at me.
+P The two dogs that live next door ______ at the mailman every single day, but they have never once barked at me. I think that they do not like his hat.
 + bark
 - barks || Chủ ngữ là dogs (số nhiều), không phải door.
 - barking || Không phải động từ chia.
 - has barked || Số ít.
 E The two dogs... bark.
 #FSS E
-P By the time the fire truck arrived, the neighbors ______ the fire out with buckets of water from the pond.
+P By the time the fire truck arrived, the neighbors ______ the fire out with buckets of water from the pond. No one was hurt, and only the kitchen was damaged.
 + had put
 - put || Sau by the time + quá khứ, việc xong trước dùng quá khứ hoàn thành.
 - will put || Tương lai: sai thời gian.
 - have put || Hiện tại hoàn thành không đi với mốc quá khứ.
 E Dập lửa xong TRƯỚC khi xe tới: had put.
 #FSS M
-P Swimming across the cold lake at night, ______
+P The boat had turned over, but the shore was not far away. Swimming across the cold lake at night, ______
 + the scouts could see the campfire on the far shore.
 - the campfire could be seen on the far shore. || Lửa trại không bơi.
 - there was a campfire on the far shore. || "There" không bơi.

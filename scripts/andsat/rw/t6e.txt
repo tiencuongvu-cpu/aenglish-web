@@ -120,21 +120,21 @@ P A teacher gave the same list of twenty words to two classes. The first class s
 - the words given to the first class were more difficult. || Hai lớp học cùng một danh sách.
 E Tổng thời gian như nhau, chỉ khác cách chia: học rải ra nhớ tốt hơn.
 #BOU E
-P The village has only one ______ it sells bread, stamps, fishing line, and the best peach ice cream in the county.
+P The village has only one ______ it sells bread, stamps, fishing line, and the best peach ice cream in the county. The owner knows every customer by name.
 + store. It
 - store, it || Comma splice.
 - store it || Hai câu dính liền.
 - store and, it || Dấu phẩy đặt sai chỗ, phải là ", and it".
 E Hai câu đầy đủ: tách bằng dấu chấm.
 #BOU E
-P Penicillin, one of the most important medicines in ______ was discovered when mold grew by accident in a laboratory dish.
+P Penicillin, one of the most important medicines in ______ was discovered when mold grew by accident in a laboratory dish. Before then, even a small cut could be deadly.
 + history,
 - history || Phần chú thích mở bằng phẩy sau Penicillin phải được đóng.
 - history; || Chấm phẩy cắt chủ ngữ khỏi động từ was.
 - history. || Tạo câu cụt.
 E "One of the most important medicines in history" là phần chèn, cần phẩy hai đầu.
 #BOU M
-P Before the actors go on stage each ______ they stand in a circle, hold hands, and count to ten together.
+P Before the actors go on stage each ______ they stand in a circle, hold hands, and count to ten together. They have done this since their very first show.
 + night,
 - night || Mệnh đề Before đứng đầu cần dấu phẩy.
 - night; || Mệnh đề phụ không đứng một mình trước chấm phẩy.
@@ -148,21 +148,21 @@ P The gardener planted three kinds of trees along the ______ maples, for their c
 - road || Thiếu dấu mở danh sách.
 E Câu trọn nghĩa, rồi hai chấm mở danh sách ba loại cây.
 #FSS E
-P The oldest of the three brothers ______ in the same small house where all of them were born.
+P The oldest of the three brothers ______ in the same small house where all of them were born. His brothers visit him there every Sunday.
 + lives
 - live || Chủ ngữ là the oldest (số ít).
 - living || Không phải động từ chia.
 - have lived || Số nhiều.
 E "The oldest (brother) lives": bỏ "of the three brothers".
 #FSS E
-P While she was cleaning the attic, my aunt discovered a box of letters that her grandfather ______ during the war, sixty years before.
+P While she was cleaning the attic, my aunt discovered a box of letters that her grandfather ______ during the war, sixty years before. She read them aloud to the whole family that evening.
 + had written
 - writes || Hiện tại: sai thời gian.
 - will write || Tương lai: sai thời gian.
 - has written || Hiện tại hoàn thành không hợp với mốc quá khứ.
 E Việc viết thư xảy ra trước việc tìm thấy: quá khứ hoàn thành.
 #FSS M
-P Unlike the other instruments in the orchestra, ______
+P Violins need bows, trumpets need mouthpieces, and drums need sticks. Unlike the other instruments in the orchestra, ______
 + the harp is played without a bow, a mouthpiece, or a stick.
 - playing the harp requires no bow, mouthpiece, or stick. || So "instruments" với "playing": không cùng loại.
 - a harpist does not need a bow, a mouthpiece, or a stick. || So nhạc cụ với người chơi.

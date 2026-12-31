@@ -139,7 +139,7 @@ P The sentence that lawyers have quoted most often from the judge's ______ "We a
 - opinion: || Mở bằng hai chấm thì không đóng bằng gạch ngang giữa câu.
 E Cặp gạch ngang bao phần chèn là câu trích.
 #BOU H
-P Few of the travelers who described the valley's "wild" ______ the trees had been planted, pruned, and grafted for a thousand years.
+P Early accounts of the region are full of admiration for its fruit, which seemed to grow without human help. Few of the travelers who described the valley's "wild" ______ the trees had been planted, pruned, and grafted for a thousand years.
 + orchards understood that
 - orchards understood, that || Không đặt phẩy trước mệnh đề that làm tân ngữ.
 - orchards, understood that || Phẩy cắt chủ ngữ khỏi động từ.
@@ -153,14 +153,14 @@ P The council's decision to close the two smallest schools, which was announced 
 - are angering || Số nhiều.
 E Bỏ hai mệnh đề which: "The council's decision... has angered".
 #FSS H
-P Only after the last guests had gone ______ that the portrait over the fireplace was missing.
+P The evening had been noisy, and no one had paid much attention to the walls. Only after the last guests had gone ______ that the portrait over the fireplace was missing.
 + did the owner notice
 - the owner noticed || "Only after..." đứng đầu câu đòi đảo ngữ.
 - the owner did notice || Chưa đảo trợ động từ lên trước chủ ngữ.
 - noticed the owner || Đảo sai: cần trợ động từ did.
 E Only after + mệnh đề ở đầu: đảo ngữ did + chủ ngữ + động từ.
 #FSS H
-P Less a historian than a storyteller, ______
+P Ancient writers did not always separate what had happened from what ought to have been said. Less a historian than a storyteller, ______
 + Livy gave his Roman heroes speeches that no one could have recorded.
 - Livy's Roman heroes were given speeches that no one could have recorded. || Chủ ngữ là heroes, không phải Livy.
 - speeches that no one could have recorded were given by Livy to his heroes. || Chủ ngữ là speeches.

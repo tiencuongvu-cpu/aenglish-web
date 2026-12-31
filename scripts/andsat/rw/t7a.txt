@@ -121,14 +121,14 @@ P Chess players who study with computers now reach the highest rank at a younger
 - encouraged young players to study the games that masters played in the past. || Không có thông tin.
 E Kết quả trí nhớ giống hệt 50 năm trước (tốt với thế cờ thật, kém với thế ngẫu nhiên): kiểu trí nhớ không đổi.
 #BOU E
-P The museum owns more than nine thousand ______ only two hundred of them can be displayed at a time.
+P The museum owns more than nine thousand ______ only two hundred of them can be displayed at a time. The rest are kept in long gray drawers beneath the building.
 + masks;
 - masks, || Comma splice.
 - masks || Hai câu dính liền.
 - masks, of which || "Of which only two hundred of them" thừa "of them".
 E Hai mệnh đề độc lập không có liên từ: chấm phẩy.
 #BOU M
-P In the workshop where Stradivari built his ______ apprentices kept the fires low so that the varnish would dry slowly.
+P In the workshop where Stradivari built his ______ apprentices kept the fires low so that the varnish would dry slowly. Some makers believe that this patience is the secret of the instruments' sound.
 + violins,
 - violins || Cụm mở đầu dài kết thúc ở violins, cần dấu phẩy trước chủ ngữ apprentices.
 - violins; || Trước chấm phẩy chưa phải câu đầy đủ.
@@ -149,21 +149,21 @@ P Early viewers of the painting asked the same question that visitors ask ______
 - today; and is || Thừa and: câu hỏi chính là "the same question", không phải ý thêm.
 E Mệnh đề độc lập + hai chấm + nội dung của câu hỏi.
 #FSS E
-P The number of wild tigers in Nepal, which fell sharply in the twentieth century, ______ nearly tripled since 2009.
+P The number of wild tigers in Nepal, which fell sharply in the twentieth century, ______ nearly tripled since 2009. Conservationists credit the villagers who patrol the forests at night.
 + has
 - have || Chủ ngữ là the number (số ít).
 - are || Sai số và sai cấu trúc với tripled.
 - having || Câu thiếu động từ chính.
 E "The number of..." là số ít: has tripled.
 #FSS M
-P Pottery from the region is easy to recognize because ______ made from a red clay found nowhere else.
+P Pottery from the region is easy to recognize because ______ made from a red clay found nowhere else. Archaeologists have found pieces of it hundreds of kilometers away.
 + it is
 - they are || Pottery là danh từ không đếm được, số ít.
 - its || Tính từ sở hữu, câu thiếu chủ ngữ và động từ.
 - they're || Số nhiều.
 E Pottery (không đếm được): it is.
 #FSS H
-P Having been told that the lecture would last an hour, ______
+P The auditorium was full, and several people had brought cushions. Having been told that the lecture would last an hour, ______
 + the students were surprised when the speaker sat down after ten minutes.
 - the speaker surprised the students when she sat down after ten minutes. || Người được báo là sinh viên, không phải diễn giả.
 - it surprised the students when the speaker sat down after ten minutes. || "It" không phải người được báo.

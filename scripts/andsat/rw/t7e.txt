@@ -125,35 +125,35 @@ P The train was three hours ______ nobody on the platform complained, because th
 - late || Hai câu dính liền.
 E Hai mệnh đề độc lập + but: có dấu phẩy trước but.
 #BOU E
-P Chocolate is made from the seeds of the cacao ______ which grows only in warm, wet places near the equator.
+P Chocolate is made from the seeds of the cacao ______ which grows only in warm, wet places near the equator. Each tree produces enough seeds in a year for only a few dozen bars.
 + tree,
 - tree; || Mệnh đề which không đứng sau chấm phẩy.
 - tree. || Tạo câu cụt "Which grows only...".
 - tree: || Hai chấm không dùng trước mệnh đề which.
 E Mệnh đề which bổ sung thông tin: ngăn bằng dấu phẩy.
 #BOU M
-P The team's youngest ______ had never seen snow before the tournament in Norway.
+P The team's youngest ______ had never seen snow before the tournament in Norway. She scooped some up, tasted it, and laughed.
 + player, Amina Diallo,
 - player, Amina Diallo || Tên là phần chú thích mở bằng phẩy, phải đóng bằng phẩy.
 - player Amina Diallo, || Thiếu phẩy mở.
 - player; Amina Diallo, || Chấm phẩy cắt chủ ngữ khỏi động từ.
 E "The youngest player" chỉ có một người, nên tên chỉ là chú thích thêm: phẩy hai đầu.
 #BOU M
-P Three things surprised the explorers about the ______ its size, its silence, and the painted hands on its walls.
+P Three things surprised the explorers about the ______ its size, its silence, and the painted hands on its walls. They stayed for an hour and spoke only in whispers.
 + cave:
 - cave; || Sau chấm phẩy phải là mệnh đề độc lập.
 - cave, || Dấu phẩy làm "its size" như một mục nối tiếp the cave.
 - cave || Thiếu dấu mở danh sách.
 E Câu trọn nghĩa "Three things surprised...", rồi hai chấm mở danh sách.
 #FSS E
-P The songs on her new album ______ shorter and quieter than the ones that made her famous.
+P The songs on her new album ______ shorter and quieter than the ones that made her famous. She wrote most of them in a cabin with no electricity.
 + are
 - is || Chủ ngữ là songs (số nhiều), không phải album.
 - being || Không phải động từ chia.
 - was || Số ít.
 E Bỏ "on her new album": The songs are.
 #FSS E
-P Everyone who visits the lighthouse must sign ______ name in a book that has been kept there since 1874.
+P Everyone who visits the lighthouse must sign ______ name in a book that has been kept there since 1874. Some families have signed it for five generations.
 + his or her
 - its || Its không dùng cho người.
 - there || There chỉ nơi chốn.

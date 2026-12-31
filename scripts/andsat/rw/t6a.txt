@@ -126,14 +126,14 @@ P Most desert plants store water in their stems or ______ the baobab stores it i
 - leaves || Hai câu dính liền.
 E Hai mệnh đề độc lập nối bằng liên từ but: ", but".
 #BOU M
-P Tu ______ a Chinese chemist who searched ancient medical texts for a treatment for malaria, received a Nobel Prize in 2015.
+P Tu ______ a Chinese chemist who searched ancient medical texts for a treatment for malaria, received a Nobel Prize in 2015. Her team had tested hundreds of plants before finding one that worked.
 + Youyou,
 - Youyou || Cụm chú thích cần phẩy mở để đi với phẩy đóng sau malaria.
 - Youyou; || Chấm phẩy cắt chủ ngữ khỏi động từ received.
 - Youyou was || Thêm động từ was thì received phía sau không có chủ ngữ hợp lệ: hai động từ chính không nối.
 E Cụm chú thích "a Chinese chemist... malaria" nằm giữa hai dấu phẩy.
 #BOU M
-P The word "robot" comes from a 1920 play by Karel ______ it is based on a Czech word for forced labor.
+P The word "robot" comes from a 1920 play by Karel ______ it is based on a Czech word for forced labor. In the play, the robots are not machines but artificial people who work in a factory.
 + Čapek;
 - Čapek, || Comma splice.
 - Čapek || Hai câu dính liền.
@@ -147,7 +147,7 @@ P The town of Longyearbyen, where the sun does not rise between late October and
 - February, it || Thừa chủ ngữ: The town... it celebrates.
 E Mệnh đề chèn "where the sun... February" cần phẩy hai đầu; động từ của the town là celebrates.
 #FSS E
-P Archaeologists working at the site last summer ______ a set of bone needles so fine that they could still be used to sew silk.
+P Archaeologists working at the site last summer ______ a set of bone needles so fine that they could still be used to sew silk. The needles are at least twenty thousand years old.
 + found
 - find || Last summer cần quá khứ.
 - have found || Hiện tại hoàn thành không đi với last summer.

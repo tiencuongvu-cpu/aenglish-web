@@ -19,7 +19,7 @@ T
  | Assigned at random | Not assigned at random
 Selected at random | {c:nhân quả, suy rộng cho cả nhóm} | {d:chỉ có liên hệ, suy rộng được}
 Not selected at random | {e:nhân quả, chỉ cho người tham gia} | {f:chỉ có liên hệ, chỉ cho người tham gia}
-V Đây là table hai nhân hai. Học một lần, xài mãi.
+V Đây là bảng hai nhân hai. Bạn học một lần là dùng được mãi.
 > hl c g
 V Có cả hai: nói được cause, và generalize được.
 > hl d y
@@ -52,7 +52,7 @@ E Question one. Was there random assignment? Yes. || Câu một: có phân nhóm
 V Vậy được nói cause. Loại B.
 E Question two. Was there random selection? No, they were volunteers. || Câu hai: có chọn mẫu ngẫu nhiên không? Không, họ là tình nguyện viên.
 > ch A D x
-V Vậy không được nói all people. Loại A và D.
+V Vậy mình không được nói all people. Loại đáp án A và đáp án D.
 > ch C g
 V Còn C: có cause, và chỉ nói về participants.
 

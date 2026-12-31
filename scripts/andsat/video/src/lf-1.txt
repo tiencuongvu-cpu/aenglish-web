@@ -15,7 +15,7 @@ Q $W(d) = 180 - 2.5d$ gives the water in a tank, in liters, $d$ days after it wa
 + Mỗi ngày bể mất 2.5 lít || Đúng: hệ số của $d$ là lượng thay đổi mỗi ngày, dấu trừ là giảm.
 - Sau 2.5 ngày bể cạn || Bể cạn khi $W(d) = 0$, tức là sau 72 ngày.
 
-V Trick là gắn unit vào. Coefficient của d có unit là liter trên một ngày.
+V Mẹo ở đây là gắn đơn vị vào. Hệ số của d có đơn vị là lít trên một ngày.
 E Two point five liters per day. The word per tells you it is the rate. || Hai phẩy năm lít mỗi ngày. Chữ per báo cho bạn đó là tốc độ.
 R Read every number with its unit. || Đọc mọi con số kèm đơn vị của nó.
 

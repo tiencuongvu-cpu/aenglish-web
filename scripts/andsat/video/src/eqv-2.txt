@@ -85,4 +85,4 @@ N **2.** A factor gives you a zero.
 E Two. A factor gives you a zero. || Nhân tử cho bạn nghiệm.
 N **3.** Choose a smart value for $x$.
 E Three. Choose a smart value for x. || Chọn x khéo.
-V Đừng expand theo thói quen. Dừng ba giây nhìn xem đề đang cần cái gì.
+V Đừng khai triển theo thói quen. Dừng ba giây nhìn xem đề đang cần cái gì.

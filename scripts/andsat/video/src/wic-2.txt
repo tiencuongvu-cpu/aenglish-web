@@ -93,4 +93,5 @@ N **2.** Kill a word with one clue.
 E Two. One clue is enough to kill a word. || Một manh mối đủ để loại một từ.
 N **3.** Learn verbs that change a claim.
 E Three. Learn the verbs that change a claim. || Học các động từ làm thay đổi một luận điểm.
-V Ghi bốn verb này vào sổ nhé: qualify, retract, reiterate, substantiate. Rất hay gặp.
+E Qualify, retract, reiterate, substantiate. || Giới hạn, rút lại, nhắc lại, chứng minh.
+V Bạn nhớ ghi bốn động từ này vào sổ nhé, rất hay gặp đấy.

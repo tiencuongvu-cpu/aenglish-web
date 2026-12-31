@@ -58,7 +58,7 @@ V Skeptics nói: do giàu thôi. Làng giàu thì vừa có road, vừa có ti�
 > hl c d g
 E Two facts answer them. The route ignored wealth, and the villages started out equal. || Hai dữ kiện trả lời họ: tuyến đường không xét giàu nghèo, và các làng xuất phát ngang nhau.
 > ch C D x
-V Đáp án C cãi lại text. Đáp án D thì tự bịa thêm.
+V Đáp án C nói ngược lại đoạn văn. Đáp án D thì tự bịa thêm.
 V Còn A với B. Đáp án B nghe rất hay, rất tích cực, nhưng có chữ any.
 E Any village is far too strong. The study covers forty villages. || Any village là quá mạnh. Nghiên cứu chỉ có bốn mươi làng.
 > ch B x

@@ -51,7 +51,7 @@ V Chỉ có bảy nghìn hai trăm nằm trong khoảng đó.
 N random + lớn → margin of error nhỏ
 E A larger random sample gives a smaller margin of error. || Mẫu ngẫu nhiên lớn hơn thì biên sai số nhỏ hơn.
 N không random + lớn → **vẫn lệch**
-V Nhưng chỉ khi sample là random. Sample lớn mà bias thì vẫn bias.
+V Nhưng chỉ khi sample là random. Mẫu lớn mà chọn lệch thì vẫn lệch.
 E If the sample is not random, size cannot save it. || Mẫu không ngẫu nhiên thì lớn đến mấy cũng không cứu được.
 ?sat 2 X
 Q A city wants to estimate the percentage of all its adult residents who support building a new swimming pool. Which plan is most likely to produce a reliable estimate?
@@ -75,7 +75,7 @@ R How the sample is chosen matters more than how big it is. || Cách chọn mẫ
 V Đáp án đúng của dạng này luôn dùng từ rất careful.
 L **plausible**, **estimate**, **likely** → được
 L **exactly**, **must**, **proves** → nghi ngờ
-C Thấy đáp án nói **exactly [[62%|sixty-two percent]] of all students** thì loại ngay. Sample không bao giờ cho con số chính xác về population.
+C Thấy đáp án nói **exactly [[62%|sixty-two percent]] of all students** thì bạn loại ngay nhé. Sample không bao giờ cho con số chính xác về population.
 
 ## Recap in English
 N **1.** Estimate plus or minus the margin.

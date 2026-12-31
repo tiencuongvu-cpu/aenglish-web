@@ -73,7 +73,7 @@ X Tăng $80\%$.
 K Thay mỗi chữ trong công thức bằng hệ số nhân của nó.
 
 M $1.5^2 \times 0.8$
-V Radius nhân một phẩy năm, và phải bình phương. Height nhân không phẩy tám.
+V Bán kính nhân một phẩy năm, và phải bình phương lên. Chiều cao nhân không phẩy tám.
 M $2.25 \times 0.8 = 1.8$
 > ch A C D x
 > ch B g

@@ -60,7 +60,7 @@ V Nhưng product bằng c trên a, tức là k chia ba. Vậy k phải bằng b�
 R The product is c over a, not c. || Tích bằng c chia a, không phải bằng c.
 
 ## No solution without a discriminant
-V Dạng cuối: fraction. Ở đây no solution không liên quan gì tới discriminant cả.
+V Dạng cuối cùng là phương trình có fraction. Ở đây no solution không liên quan gì tới discriminant cả.
 E A fraction equation has no solution when its only answer makes a denominator zero. || Phương trình phân thức vô nghiệm khi nghiệm duy nhất tìm được làm mẫu bằng 0.
 N mẫu là $x - 3$ → $x$ không được bằng $3$
 ?sat 3 X
@@ -79,7 +79,7 @@ M $x + 2(x - 3) = k$
 M $3x - 6 = k$
 E Now force the answer to be the forbidden value, three. || Giờ ép đáp án rơi đúng vào giá trị bị cấm là 3.
 M $k = 3(3) - 6 = 3$
-V Thay x bằng ba, k ra ba. Lúc đó solution duy nhất bị loại, nên equation không còn solution nào.
+V Thay x bằng ba vào, mình được k cũng bằng ba. Lúc đó nghiệm duy nhất bị loại, nên phương trình không còn nghiệm nào.
 > ch A B x
 > ch D g
 R No solution can mean that the only solution is forbidden. || Vô nghiệm có thể là vì nghiệm duy nhất bị cấm.

@@ -30,7 +30,7 @@ V Đây là trap số một của dạng này: đổi square units.
 E One yard is three feet. So how many square feet are in one square yard? || Một yard bằng ba feet. Vậy một yard vuông bằng mấy foot vuông?
 > show g h i j
 > show f t
-V Nhìn hình là thấy ngay. Ba hàng, mỗi hàng ba ô. Chín, không phải ba.
+V Nhìn hình là thấy ngay. Có ba hàng, mỗi hàng ba ô. Tổng là chín ô, không phải ba.
 M $1\ \text{yd}^2 = 3^2\ \text{ft}^2 = 9\ \text{ft}^2$
 R Square units: square the factor. Cubic units: cube it. || Đơn vị diện tích thì bình phương hệ số. Thể tích thì lập phương.
 ?sat 1 H

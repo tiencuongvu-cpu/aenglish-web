@@ -10,7 +10,7 @@ V Câu function cực khó hiếm khi cho sẵn formula. Đề cho vài clue, c�
 N biết **zeros** → $f(x) = a(x - p)(x - q)$
 N biết **vertex** → $f(x) = a(x - h)^2 + k$
 E Let the clues choose the form. || Để manh mối chọn dạng cho bạn.
-V Có zeros thì viết factored form. Có vertex thì viết vertex form. Còn chữ a thì tìm sau cùng.
+V Nếu đề cho zeros, bạn viết factored form. Nếu đề cho vertex, bạn viết vertex form. Còn chữ a thì tìm sau cùng.
 ?sat 1 X
 Q The quadratic function $f$ has zeros $-3$ and $9$, and its maximum value is $18$. What is the value of $f(5)$?
 - $32$ || Bạn lấy $a = -1$. Giá trị $a$ phải tính từ giá trị lớn nhất.

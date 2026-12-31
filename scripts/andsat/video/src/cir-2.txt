@@ -21,7 +21,7 @@ X Tâm là trung điểm: $(3, 7)$. Đường kính: $\sqrt{8^2 + 6^2} = 10$, n�
 X $(6 - 3)^2 + (k - 7)^2 = 25$, nên $(k - 7)^2 = 16$ và $k = 11$ vì $k > 7$.
 K Tâm từ trung điểm, bán kính bằng nửa đường kính.
 
-E The center is the midpoint, three, seven. || Tâm là trung điểm (3, 7).
+E The center is the midpoint. Its coordinates are three and seven. || Tâm là trung điểm (3, 7).
 M $\left(\dfrac{-1 + 7}{2}, \dfrac{4 + 10}{2}\right) = (3, 7)$
 M $d = \sqrt{8^2 + 6^2} = 10,\quad r = 5$
 V Diameter là mười, nên radius là năm. Ai quên chia đôi sẽ rơi vào đáp án C.
@@ -90,10 +90,10 @@ K Hình lạ thì viết thành hiệu của hai hình quen.
 
 M $\dfrac{1}{2} \cdot 6^2 \cdot \dfrac{2\pi}{3} = 12\pi$
 V Sector có diện tích là mười hai pi.
-E Split the triangle into two thirty, sixty, ninety triangles. || Chia tam giác thành hai tam giác 30, 60, 90.
+E Cut the triangle in half. Each half is a thirty, sixty, ninety triangle. || Chia tam giác thành hai tam giác 30, 60, 90.
 M $h = 3,\quad AB = 6\sqrt{3}$
 M $\dfrac{1}{2} \cdot 6\sqrt{3} \cdot 3 = 9\sqrt{3}$
-V Height bằng ba, base bằng sáu căn ba, nên triangle là chín căn ba.
+V Chiều cao bằng ba, đáy bằng sáu căn ba, nên diện tích tam giác là chín căn ba.
 > ch A C D x
 > ch B g
 V Lấy mười hai pi trừ chín căn ba. Đáp án D gài bạn bằng độ dài arc thay cho diện tích.

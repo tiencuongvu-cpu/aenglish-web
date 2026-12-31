@@ -34,7 +34,7 @@ V Người vẫn đông mà chim hạ xuống thấp. Vậy people không phải
 R Good evidence separates the two causes. || Bằng chứng tốt tách được hai nguyên nhân.
 
 ## Weaken the reason, not the fact
-V Giờ làm ngược lại: weaken một claim. Rất nhiều bạn đi weaken nhầm chỗ.
+V Giờ làm ngược lại: weaken một claim. Rất nhiều bạn phản bác nhầm chỗ.
 N **Fact**: họ đã đổi sang smalt
 N **Reason**: vì ultramarine lên giá
 E Do not attack the fact. Attack the word because. || Đừng tấn công sự kiện. Hãy tấn công chữ because.
@@ -50,7 +50,7 @@ K Tìm nhóm người mà nguyên nhân không tác động tới. Nếu họ v�
 
 > hl a b
 > hl b y
-V Historian nói: vì giá tăng. Vậy hỏi: ai là người không quan tâm tới giá?
+V Nhà sử học nói: vì giá tăng. Vậy hỏi: ai là người không quan tâm tới giá?
 E Find people who never felt the cause. || Tìm những người không hề chịu tác động của nguyên nhân.
 > ch A x
 V Đáp án A là support, ngược chiều. Đọc vội là chọn nhầm ngay.

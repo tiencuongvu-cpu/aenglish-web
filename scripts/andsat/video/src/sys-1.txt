@@ -18,7 +18,7 @@ M $8x + 8y = 40$
 V Cộng thẳng hai equation lại, coefficient đều thành tám.
 M[a] $x + y = 5$
 > hl a y
-V Xong, năm giây.
+V Xong rồi, chỉ mất năm giây.
 R Add or subtract the equations before you solve them. || Thử cộng hoặc trừ hai phương trình trước khi giải.
 
 ## Counting solutions
@@ -26,7 +26,7 @@ G x=-4..6 y=-4..4 alt=Hai_đường_thẳng_song_song
 fn !a b | 1.333*x-2.333
 fn b r | 1.333*x-0.5
 
-V Mỗi equation là một line. Số solutions là số điểm hai line cắt nhau.
+V Mỗi phương trình là một đường thẳng. Số nghiệm chính là số điểm mà hai đường cắt nhau.
 > show b
 E Parallel lines never meet. So the system has no solution. || Hai đường song song không gặp nhau, nên hệ vô nghiệm.
 M $\dfrac{a_1}{a_2} = \dfrac{b_1}{b_2} \ne \dfrac{c_1}{c_2}$
@@ -74,7 +74,7 @@ D Vẽ $x + y = 50$ và $0.2x + 0.5y = 16$, bấm giao điểm.
 M $x + y = 50$
 V Equation một đếm liquid.
 M $0.2x + 0.5y = 16$
-V Equation hai đếm acid. Ba mươi hai phần trăm của năm mươi là mười sáu.
+V Phương trình thứ hai đếm lượng axit. Ba mươi hai phần trăm của năm mươi là mười sáu.
 M $0.2(50 - y) + 0.5y = 16$
 M $y = 20,\quad x = 30$
 > ch B C y

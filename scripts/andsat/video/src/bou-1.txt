@@ -26,7 +26,7 @@ E Engineers had pointed it at the wrong star. That is complete too. || Vế ph�
 V Vế nào đứng một mình được thì gọi là independent clause, mệnh đề độc lập.
 ? Hai vế đều là independent clause. Dấu nào KHÔNG thể đứng một mình ở giữa?
 - Dấu hai chấm || Dấu hai chấm được phép, miễn là vế trái là câu hoàn chỉnh.
-+ Dấu phẩy || Dấu phẩy một mình quá yếu để nối hai câu. Lỗi này tên là comma splice.
++ Dấu phẩy || Dấu phẩy một mình quá yếu để nối hai câu. Lỗi này có tên tiếng Anh là comma splice.
 - Dấu chấm phẩy || Dấu chấm phẩy sinh ra để nối hai câu độc lập.
 
 V Chỉ một dấu phẩy thì quá yếu. Lỗi này tên là comma splice.

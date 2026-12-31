@@ -25,15 +25,17 @@ const PLAN = {
   E: { sk: ['LE1', 'LE2', 'LE2', 'LF', 'SYS', 'INQ', 'LF', 'EQV', 'EQV', 'NLE', 'NLE', 'NLE', 'NLF', 'NLF', 'NLF', 'P5', 'P6', 'P7', 'G1', 'G2', 'G3', 'G4'], d: 'EEEEEEEEEEMMMMMMMMMMHH' },
   H: { sk: ['LE1', 'LE2', 'LE2', 'LF', 'SYS', 'INQ', 'LF', 'EQV', 'EQV', 'NLE', 'NLE', 'NLE', 'NLF', 'NLF', 'NLF', 'P5', 'P6', 'P7', 'G1', 'G2', 'G3', 'G4'], d: 'MMMMMMMHHHHHHHHHHHXXXX' }
 };
+/* mock tests from 9 on are harder than the real test: same skills and places, harder questions (HARD_FROM in app.js writes the label) */
+const HARDER = { 1: 'EEEEMMMMMMMMHHHHHHHHXX', E: 'EEEEEEMMMMMMMMMMHHHHHH', H: 'MMHHHHHHHHHHXXXXXXXXXX' }, harder = seed => seed >= 109 && seed < 200;
 function buildMath(seed, which, used = new Set()) {
   const r = MG.kit(MG.rng(seed * 31 + ORDER.length + (which === 1 ? 1 : which === 'E' ? 2 : 3))), P = PLAN[which];
   const ps = MG.kit(MG.rng(seed * 77 + 5)).sh(['RAT', 'PCT', 'DAT1', 'DAT2', 'PRB', 'INFS', 'CLM']), gs = r.sh(['ARV', 'ANG', 'TRI', 'CIR']);
-  const slots = r.sh(P.sk.map(s => s[0] === 'P' && s.length === 2 ? ps[+s[1] - 1] : s[0] === 'G' && s.length === 2 ? gs[+s[1] - 1] : s)), ds = P.d.split('');
+  const slots = r.sh(P.sk.map(s => s[0] === 'P' && s.length === 2 ? ps[+s[1] - 1] : s[0] === 'G' && s.length === 2 ? gs[+s[1] - 1] : s)), ds = (harder(seed) ? HARDER[which] : P.d).split('');
   /* the skills with the fewest free templates choose first */
-  const out = []; const want = r.sh(ds);
+  const out = [], easyX = which !== 'H' && !(which === 1 && harder(seed)); const want = r.sh(ds);
   slots.forEach((sk, i) => {
     const all = TB[sk].filter(t => TIX[t.id] < BANK[1]), free = all.filter(t => !used.has(t.id)); const pool = free.length ? free : all; const w = ORDER.indexOf(want[i]);
-    const best = Math.min(...pool.map(t => Math.abs(ORDER.indexOf(t.d) - w) + (which !== 'H' && t.d === 'X' ? 3 : 0))); const t = r.p(pool.filter(t => Math.abs(ORDER.indexOf(t.d) - w) + (which !== 'H' && t.d === 'X' ? 3 : 0) === best)); used.add(t.id); out.push(t);
+    const best = Math.min(...pool.map(t => Math.abs(ORDER.indexOf(t.d) - w) + (easyX && t.d === 'X' ? 3 : 0))); const t = r.p(pool.filter(t => Math.abs(ORDER.indexOf(t.d) - w) + (easyX && t.d === 'X' ? 3 : 0) === best)); used.add(t.id); out.push(t);
   });
   out.sort((a, b) => ORDER.indexOf(a.d) - ORDER.indexOf(b.d));
   const ids = out.map((t, i) => mathId(t.id, seed * 100 + i + (which === 1 ? 0 : 40), true)); const s = ids.map((id, i) => id.endsWith('.s') ? i : -1).filter(i => i >= 0); const keep = new Set(r.sh(s).slice(0, 6));

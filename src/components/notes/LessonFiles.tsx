@@ -33,12 +33,16 @@ export default function LessonFiles({
   classId,
   files,
   teacher,
+  vi = false,
 }: {
   sessionId: string;
   classId: string;
   files: LessonFile[];
   teacher: boolean;
+  /** ADSAT pages are in Vietnamese. */
+  vi?: boolean;
 }) {
+  const L = (en: string, v: string) => (vi ? v : en);
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ ok?: string; error?: string }>({});
@@ -54,13 +58,13 @@ export default function LessonFiles({
     for (const file of chosen.slice(0, 10)) {
       if (!EXT.test(file.name)) {
         setMsg({
-          error: `${file.name}: please use PDF, Word, PowerPoint or a picture (PNG, JPG, WEBP).`,
+          error: L(`${file.name}: please use PDF, Word, PowerPoint or a picture (PNG, JPG, WEBP).`, `${file.name}: chỉ nhận PDF, Word, PowerPoint hoặc ảnh.`),
         });
         continue;
       }
       if (file.size > MAX) {
         setMsg({
-          error: `${file.name} is bigger than 20 MB. Please make it smaller.`,
+          error: L(`${file.name} is bigger than 20 MB. Please make it smaller.`, `${file.name} lớn hơn 20 MB. Hãy giảm dung lượng.`),
         });
         continue;
       }
@@ -74,11 +78,11 @@ export default function LessonFiles({
         .from("lesson-files")
         .upload(path, file, { contentType: file.type || undefined });
       if (error) {
-        setMsg({ error: `${file.name}: upload failed (${error.message}).` });
+        setMsg({ error: L(`${file.name}: upload failed (${error.message}).`, `${file.name}: chưa tải lên được.`) });
         continue;
       }
       const r = await addLessonFile(sessionId, path, file.name);
-      if (r.error) setMsg({ error: `${file.name}: ${r.error}` });
+      if (r.error) setMsg({ error: L(`${file.name}: ${r.error}`, `${file.name}: chưa thêm được. Hãy kiểm tra lại tệp.`) });
       else added++;
     }
     setBusy(false);
@@ -86,7 +90,7 @@ export default function LessonFiles({
       setMsg((m) =>
         m.error
           ? m
-          : { ok: added === 1 ? "File added." : `${added} files added.` },
+          : { ok: L(added === 1 ? "File added." : `${added} files added.`, `Đã thêm ${added} tệp.`) },
       );
       router.refresh();
     }
@@ -129,7 +133,7 @@ export default function LessonFiles({
                     href={`/lesson/${sessionId}/file/${f.id}?download=1`}
                     className="underline"
                   >
-                    download
+                    {L("download", "tải về")}
                   </a>
                 </span>
               </span>
@@ -138,13 +142,13 @@ export default function LessonFiles({
                   type="button"
                   className="text-sm font-semibold text-rose-500 hover:underline"
                   onClick={async () => {
-                    if (!confirm(`Remove ${f.name} from this lesson?`)) return;
+                    if (!confirm(L(`Remove ${f.name} from this lesson?`, `Xóa ${f.name} khỏi buổi học?`))) return;
                     const r = await removeLessonFile(sessionId, f.id);
-                    setMsg(r);
+                    setMsg(vi ? (r.error ? { error: "Chưa xóa được tệp." } : { ok: "Đã xóa tệp." }) : r);
                     router.refresh();
                   }}
                 >
-                  Remove
+                  {L("Remove", "Xóa")}
                 </button>
               )}
             </li>
@@ -153,8 +157,8 @@ export default function LessonFiles({
       ) : (
         <p className="text-sm text-mute">
           {teacher
-            ? "No files yet. Add slides, worksheets or your own notes."
-            : "Your teacher hasn't added files to this lesson."}
+            ? L("No files yet. Add slides, worksheets or your own notes.", "Chưa có tệp nào. Thêm slide, phiếu bài tập hoặc ghi chú.")
+            : L("Your teacher hasn't added files to this lesson.", "Thầy cô chưa thêm tệp cho buổi này.")}
         </p>
       )}
       {teacher && (
@@ -173,8 +177,8 @@ export default function LessonFiles({
             }}
           />
           {busy
-            ? "Uploading…"
-            : "📎 Upload files (PDF, Word, PowerPoint, pictures)"}
+            ? L("Uploading…", "Đang tải lên…")
+            : L("📎 Upload files (PDF, Word, PowerPoint, pictures)", "Tải tệp lên (PDF, Word, PowerPoint, ảnh)")}
         </label>
       )}
       {msg.ok && (

@@ -92,7 +92,8 @@ type Prof = {
   birth_date: string | null; is_test: boolean | null;
 };
 
-export async function loadDirectory(supabase: Supa): Promise<Directory> {
+/** `only`: count attendance and fees of these classes alone (ADSAT's people page). */
+export async function loadDirectory(supabase: Supa, only?: (c: { course?: string | null; course_request?: string | null }) => unknown): Promise<Directory> {
   const today = vnToday();
   const nowIso = new Date().toISOString();
   const [profs, cls, members, team, sessions, attendance, assignments, subs, fees, emails, assessed, splits, payoutRes] = await Promise.all([
@@ -152,8 +153,10 @@ export async function loadDirectory(supabase: Supa): Promise<Directory> {
     pastSessions.set(s.class_id, (pastSessions.get(s.class_id) ?? 0) + 1);
   }
 
+  const keep = only ? new Set(((cls.data ?? []) as { id: string; course?: string | null; course_request?: string | null }[]).filter(only).map((c) => c.id)) : null;
   const att = new Map<string, DirStudent["attendance"]>();
   for (const a of (attendance.data ?? []) as { session_id: string; student_id: string; status: string }[]) {
+    if (keep && !keep.has(sessionClass.get(a.session_id) ?? "")) continue;
     const t = att.get(a.student_id) ?? { marked: 0, present: 0, late: 0, absent: 0 };
     t.marked++;
     if (a.status === "present") t.present++;
@@ -173,6 +176,7 @@ export async function loadDirectory(supabase: Supa): Promise<Directory> {
 
   const feeOf = new Map<string, DirStudent["fees"]>();
   for (const b of fees.bills as Bill[]) {
+    if (keep && !keep.has(b.class_id ?? "")) continue;
     const pays = fees.payments.filter((p: Payment) => p.fee_id === b.id);
     const f = feeOf.get(b.student_id) ?? { owed: 0, overdue: 0, paid: 0 };
     const st = billState(b, pays, today);

@@ -1,9 +1,10 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
-import { addStudent } from "@/app/teacher/actions";
+import { addExistingStudents, addStudent } from "@/app/teacher/actions";
 import { addStudentNote } from "@/app/teacher/ielts-actions";
 import { joinClass } from "@/app/student/actions";
+import { emailWork } from "@/lib/andsat/send-work";
 import { classDsat } from "@/lib/andsat/site";
 import { Content, Eng, readItem, SKILLS, skillName } from "@/lib/andsat/engine";
 import { canManage, classRole } from "@/lib/class-access";
@@ -60,8 +61,17 @@ export async function addDsatStudent(classId: string, _prev: VState, f: FormData
   return { ok: r.ok ? vi(r.ok, "Đã thêm học sinh.") : undefined, error: vi(r.error, "Chưa thêm được học sinh. Hãy kiểm tra lại thông tin.") };
 }
 
+/** Students who already have an account (from the search list on the class page). */
+export async function addOldStudents(classId: string, _prev: VState, f: FormData): Promise<VState> {
+  const n = f.getAll("student_id").length;
+  if (!n) return { error: "Hãy chọn ít nhất một em." };
+  const r = await addExistingStudents(classId, undefined, f);
+  refresh();
+  return r.error ? { error: "Chưa thêm được. Hãy tải lại trang rồi thử lần nữa." } : { ok: `Đã thêm ${n} em vào lớp.` };
+}
+
 type NewTask = { title: string; item: string; note: string };
-async function addTasks(ctx: TeacherCtx, classId: string, list: NewTask[], due: string | null) {
+async function addTasks(ctx: TeacherCtx, classId: string, list: NewTask[], due: string | null): Promise<{ ok?: string; error?: string; ids?: string[] }> {
   const { data: have } = await ctx.supabase.from("assignments").select("title").eq("class_id", classId).eq("ielts_kind", "dsat");
   const titles = new Set((have ?? []).map((a) => a.title as string));
   const rows = list.filter((t) => !titles.has(t.title)).map((t) => {
@@ -69,9 +79,9 @@ async function addTasks(ctx: TeacherCtx, classId: string, list: NewTask[], due: 
     return { class_id: classId, title: t.title.slice(0, 200), instructions: t.note.slice(0, 4000), skill: "reading", max_score: x.max, due_at: due, ielts_kind: "dsat", ielts_item: t.item };
   });
   if (!rows.length) return { error: "Các bài này đã giao cho lớp rồi." };
-  const { error } = await ctx.supabase.from("assignments").insert(rows);
+  const { data: made, error } = await ctx.supabase.from("assignments").insert(rows).select("id");
   if (error) return { error: /check constraint/.test(error.message) ? "Cơ sở dữ liệu cần bản cập nhật 039 trước khi giao bài ADSAT." : "Chưa giao được bài. Hãy thử lại." };
-  return { ok: `Đã giao ${rows.length} bài. Học sinh thấy ngay ở mục Bài thầy cô giao.` };
+  return { ok: `Đã giao ${rows.length} bài. Học sinh thấy ngay ở mục Bài thầy cô giao.`, ids: (made ?? []).map((x) => x.id as string) };
 }
 const setItem = (skills: string[], diff: string, n: number) => {
   const o = { skills, diff, n, seed: 100 + Math.floor(Math.random() * 899_000) };
@@ -107,8 +117,9 @@ export async function assignDsat(classId: string, _prev: VState, f: FormData): P
     const item = setItem(skills, diff, n);
     if (!item) return { error: "Mức này chưa có câu cho kỹ năng đã chọn." };
     if (item.length > 200) return { error: "Hãy chọn ít kỹ năng hơn." };
+    const code = Eng.readCode(item.slice(4)); // the code can end in a bank version, so never cut it by hand
     const names = skills.length > 3 ? `${skills.length} kỹ năng` : skills.map(skillName).join(", ");
-    tasks.push({ title: str(f, "title") || `${names} · ${item.split("-").at(-2)} câu · ${d ? d.split("-").reverse().slice(0, 2).join("/") : item.split("-").at(-1)}`, item, note });
+    tasks.push({ title: str(f, "title") || `${names} · ${code?.n ?? n} câu · ${d ? d.split("-").reverse().slice(0, 2).join("/") : `bộ ${code?.seed ?? 1}`}`, item, note });
   } else {
     const item = str(f, "test"), x = readItem(item);
     if (!x) return { error: "Hãy chọn đề." };
@@ -116,7 +127,16 @@ export async function assignDsat(classId: string, _prev: VState, f: FormData): P
   }
   const r = await addTasks(ctx, classId, tasks, due);
   refresh();
-  return r;
+  if (r.error || f.get("email") !== "on") return { ok: r.ok, error: r.error };
+  const m = await emailWork(ctx, classId, r.ids ?? [], false);
+  return { ok: `${r.ok} ${m.ok ?? m.error}` };
+}
+
+/** Email the students who have not handed in one task. */
+export async function remindDsat(classId: string, id: string): Promise<VState> {
+  const ctx = await teacherCtx();
+  if (!(await managed(ctx, classId))) return { error: "Bạn không nhắc bài được cho lớp này." };
+  return emailWork(ctx, classId, [id], true);
 }
 
 export async function deleteDsatTask(classId: string, id: string) {

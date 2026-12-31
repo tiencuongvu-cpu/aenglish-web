@@ -6,6 +6,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { getSessionProfile } from "@/lib/auth";
 import { joinLink, lessonFor } from "@/lib/class-lesson";
+import { isDsat } from "@/lib/class-course";
 import { PARENT_GATE_URL, parentGate } from "@/lib/parent-details";
 import { joinStatus, lessonState } from "@/lib/online-class";
 import { createAdminClient } from "@/lib/supabase/server";
@@ -18,8 +19,9 @@ export async function GET(
   { params }: { params: Promise<{ id: string }> },
 ) {
   const { id } = await params;
+  let dsat = false;
   const back = (q: string) =>
-    NextResponse.redirect(new URL(`/lesson/${id}?${q}`, req.url), 303);
+    NextResponse.redirect(new URL(`${dsat ? "/andsat/buoi-hoc" : "/lesson"}/${id}?${q}`, req.url), 303);
   const { supabase, user, profile } = await getSessionProfile();
   if (!user || !profile)
     return NextResponse.redirect(
@@ -32,7 +34,8 @@ export async function GET(
   const access = await lessonFor(supabase, user.id, id);
   if (!access) return NextResponse.redirect(new URL("/", req.url), 303);
   const { lesson } = access;
-  if (access.student && !access.classRole && (await parentGate(supabase, user.id, lesson.class_id))) return NextResponse.redirect(new URL(PARENT_GATE_URL, req.url), 303);
+  dsat = isDsat(access.course);
+  if (access.student && !access.classRole && (await parentGate(supabase, user.id, lesson.class_id))) return NextResponse.redirect(new URL(dsat ? "/andsat/student#phu-huynh" : PARENT_GATE_URL, req.url), 303);
   const state = lessonState(lesson);
   if (state !== "open" && !access.classRole) return back(`closed=${state}`);
   const link = await joinLink(lesson);

@@ -3,11 +3,11 @@ import { NextResponse, type NextRequest } from "next/server";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
 import { missingLesson } from "@/lib/lesson-404";
 
-const PRIVATE = ["/teacher", "/student", "/admin", "/andsat/teacher", "/andsat/student", "/andsat/admin"];
+const PRIVATE = ["/teacher", "/student", "/admin", "/andsat/teacher", "/andsat/student", "/andsat/admin", "/andsat/buoi-hoc", "/andsat/lop", "/andsat/tai-khoan"];
 
 /** Working in ADSAT's signed-in pages marks the browser, so shared pages show ADSAT's header and menu (src/lib/andsat/site.ts). */
 function markSite(path: string, res: NextResponse) {
-  if (/^\/andsat\/(teacher|student|admin)/.test(path)) res.cookies.set("site", "andsat", { path: "/", sameSite: "lax", httpOnly: true });
+  if (/^\/andsat\/(teacher|student|admin|buoi-hoc|lop|tai-khoan)/.test(path)) res.cookies.set("site", "andsat", { path: "/", sameSite: "lax", httpOnly: true });
   return res;
 }
 

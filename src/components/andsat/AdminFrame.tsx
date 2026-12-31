@@ -7,7 +7,7 @@ export default async function AdminFrame({ children }: { children: React.ReactNo
   const { supabase, profile } = await requireAdsat("admin");
   const [{ count: waiting }, { count: msgs }] = await Promise.all([
     supabase.from("profiles").select("id", { count: "exact", head: true }).in("role", ["teacher", "student"]).eq("status", "pending"),
-    supabase.from("messages").select("id", { count: "exact", head: true }).eq("handled", false),
+    supabase.from("messages").select("id", { count: "exact", head: true }).eq("handled", false).ilike("body", "[ADSAT]%"),
   ]);
   return (
     <>

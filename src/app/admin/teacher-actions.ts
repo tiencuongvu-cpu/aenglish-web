@@ -10,6 +10,8 @@ import { readCourseChoice, dsatName } from "@/lib/class-course";
 import { courseOfLevel } from "@/lib/course/catalogue";
 import { randomBytes } from "node:crypto";
 import { DEMO } from "@/lib/demo/mode";
+import { adsatInvite } from "@/lib/andsat/mail";
+import { isAdsat } from "@/lib/andsat/site";
 import { inviteTeacherEmail, mailReady, SITE } from "@/lib/mail";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
@@ -144,7 +146,7 @@ export async function addTeacher(_prev: Result, formData: FormData): Promise<Res
     const token = link?.properties?.hashed_token;
     if (token) {
       const url = `${SITE}/auth/confirm?token_hash=${encodeURIComponent(token)}&type=recovery`;
-      sent = (await inviteTeacherEmail({ full_name, email, link: url })).sent;
+      sent = (await ((await isAdsat()) ? adsatInvite : inviteTeacherEmail)({ full_name, email, link: url })).sent;
     }
   }
   refresh();

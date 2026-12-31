@@ -1,6 +1,6 @@
 #CTC X
-P1 Every map lies, the saying goes, because every map leaves something out. The cartographer who omits a footpath has made a choice, and choices serve someone.
-P2 If leaving things out is lying, then a photograph lies, a diary lies, and so does the sentence "It is raining," which neglects to mention where. A word that applies to everything accuses no one. I would keep "lie" for the map on which a village was erased by those who wanted its land.
+P1 Every map lies, the saying goes, because every map leaves something out. The cartographer who omits a footpath has made a choice, and choices serve someone. The mapmaker may protest that the sheet was small, or that no one had asked for footpaths. The footpath is gone all the same, and with it the people who walked there.
+P2 If leaving things out is lying, then a photograph lies, a diary lies, and so does the sentence "It is raining," which neglects to mention where. A shopping list that says "bread" without saying which kind would have to answer for itself too. A word that applies to everything accuses no one. I would keep "lie" for the map on which a village was erased by those who wanted its land.
 Q Based on the texts, the author of Text 2 would most likely fault the reasoning in Text 1 for
 + stretching a term so far that it no longer separates harmful maps from ordinary ones.
 - overlooking the fact that some maps are made in order to serve the interests of the powerful. || Text 2 đồng ý có bản đồ như vậy (ngôi làng bị xóa).
@@ -9,8 +9,8 @@ Q Based on the texts, the author of Text 2 would most likely fault the reasoning
 K Text 2 không nói "bản đồ trung thực". Text 2 phản đối cách DÙNG TỪ: "A word that applies to everything accuses no one". Tìm đáp án nói về định nghĩa, không phải về bản đồ.
 E Gọi mọi sự lược bỏ là "nói dối" thì mất từ để lên án lời nói dối thật.
 #CTC X
-P1 In small societies, anthropologist Mira Castellan reports, gossip punishes those who do not share. She found that people who gave little at feasts were discussed three times as often as those who gave much, and in harsher terms.
-P2 To learn whether gossip keeps people generous, it is not enough to know who is talked about. One must also know what they do next. Among the forty households I followed, those most criticized in the spring gave no more in the autumn; several had moved.
+P1 In small societies, anthropologist Mira Castellan reports, gossip punishes those who do not share. She found that people who gave little at feasts were discussed three times as often as those who gave much, and in harsher terms. The stingy, she notes, knew very well that they were being discussed. Talk, on this view, is the cheapest police force ever devised.
+P2 To learn whether gossip keeps people generous, it is not enough to know who is talked about. One must also know what they do next. That is slower work, since it means returning when the feast is over and the talk has moved on to something else. Among the forty households I followed, those most criticized in the spring gave no more in the autumn; several had moved.
 Q Based on the texts, the author of Text 2 would most likely say that Castellan's finding
 + shows whom gossip targets without showing that it changes behavior.
 - shows that gossip changes behavior but not that the change is lasting. || Text 2 thấy không đổi gì cả.
@@ -19,8 +19,8 @@ Q Based on the texts, the author of Text 2 would most likely say that Castellan'
 K Tách hai mệnh đề: (a) ai bị nói xấu, (b) nói xấu có tác dụng không. Castellan đo (a) mà kết luận (b). Text 2 chấp nhận (a) và hỏi (b).
 E "Not enough to know who is talked about": số liệu của Castellan đúng nhưng chưa chứng minh gossip làm người ta rộng rãi hơn.
 #CTC X
-P1 The novelist's defenders say that her villains are drawn "from life." I do not doubt it. But a likeness is not an excuse. The question is not whether such men exist but why she has nothing to tell us about them that we did not know.
-P2 It is a strange complaint that a novel tells us what we know. We know that we shall die. The books that matter are not the ones that inform us of it but the ones after which we cannot, for an hour or so, manage to forget it.
+P1 The novelist's defenders say that her villains are drawn "from life." I do not doubt it. But a likeness is not an excuse. A police photograph is a likeness too. The question is not whether such men exist but why she has nothing to tell us about them that we did not know.
+P2 It is a strange complaint that a novel tells us what we know. We know that we shall die. We know that the young are foolish and that money runs out, and we have gone on reading about both for two thousand years. The books that matter are not the ones that inform us of it but the ones after which we cannot, for an hour or so, manage to forget it.
 Q Based on the texts, the author of Text 2 would most likely say that Text 1
 + judges the novelist by a standard that is wrong for fiction.
 - underestimates how much readers can learn from her villains. || Text 2 không cãi là có học được điều mới; mà nói không cần học điều mới.
@@ -29,8 +29,8 @@ Q Based on the texts, the author of Text 2 would most likely say that Text 1
 K Text 2 không bác sự kiện, mà bác THƯỚC ĐO. Text 1 đo bằng "có cho ta biết điều mới không". Text 2: sách hay là sách làm ta không quên nổi điều đã biết. Bẫy B vẫn dùng thước của Text 1.
 E Đòi tiểu thuyết cung cấp thông tin mới là áp sai tiêu chuẩn.
 #CTC X
-P1 Linguist Tove Hald found that speakers of a language with separate words for light blue and dark blue sort shades of blue faster than English speakers do. The words we have, she concludes, shape what we see.
-P2 Suppose that a group sorts blues faster when its language offers two names for them. Now ask the same people to do the sorting while silently repeating a string of numbers, so that their inner speech is occupied. The advantage vanishes. Eyes do not go blind when one counts.
+P1 Linguist Tove Hald found that speakers of a language with separate words for light blue and dark blue sort shades of blue faster than English speakers do. The difference is small, a fraction of a second, but it appears in every age group that she tested, and only when the two shades fall on opposite sides of the line that the language draws. The words we have, she concludes, shape what we see.
+P2 Suppose that a group sorts blues faster when its language offers two names for them. Now ask the same people to do the sorting while silently repeating a string of numbers, so that their inner speech is occupied. The advantage vanishes. Give them instead a silent task that uses no words, such as remembering a pattern of squares, and the advantage comes back. Eyes do not go blind when one counts.
 Q Based on the texts, the author of Text 2 would most likely argue that Hald's result reveals the influence of language on
 + how people perform the task rather than on what they perceive.
 - what people perceive rather than on how they perform the task. || Đảo ngược: đây là kết luận của Hald.
@@ -39,8 +39,8 @@ Q Based on the texts, the author of Text 2 would most likely argue that Hald's r
 K Lôgic thí nghiệm: khi chặn tiếng nói thầm, lợi thế biến mất. Vậy lợi thế nằm ở việc thầm gọi tên lúc làm bài, không nằm ở mắt. Câu cuối nói đúng điều đó bằng hình ảnh.
 E Nếu ngôn ngữ đổi cách NHÌN thì vừa đếm vừa nhìn vẫn phải nhanh. Lợi thế mất, nên ngôn ngữ chỉ giúp cách LÀM.
 #CTC X
-P1 The committee was right to award the prize to all four chemists. Each had supplied a necessary part, and to have singled out one would have been to falsify how the discovery was made.
-P2 A fifth name is missing from the citation: the technician who built the instrument and who noticed, before any of the four, that it was reading too high. She was thanked in a footnote. I am told that there was no room.
+P1 The committee was right to award the prize to all four chemists. Each had supplied a necessary part, and to have singled out one would have been to falsify how the discovery was made. Discovery is rarely the work of a single mind, and prizes that pretend otherwise teach the young a falsehood about how science is done.
+P2 A fifth name is missing from the citation: the technician who built the instrument and who noticed, before any of the four, that it was reading too high. Without her correction, which she made in pencil and initialed, the four would have published a number that was wrong. She was thanked in a footnote. I am told that there was no room.
 Q Based on the texts, how would the author of Text 2 most likely view the principle that Text 1 uses to justify the award?
 + As sound, but not applied as fully as it should have been
 - As unsound, since a discovery is usually the work of one person || Text 2 còn muốn thêm người thứ năm.
@@ -49,8 +49,8 @@ Q Based on the texts, how would the author of Text 2 most likely view the princi
 K Nguyên tắc của Text 1: ai góp phần cần thiết thì phải được ghi. Text 2 dùng CHÍNH nguyên tắc đó để đòi thêm tên. Vậy Text 2 chê nguyên tắc hay chê cách áp dụng?
 E Đồng ý nguyên tắc; áp dụng chưa tới nơi vì bỏ sót kỹ thuật viên.
 #CTC X
-P1 Free will is an illusion, says the neuroscientist. Electrodes show that activity in the brain begins to rise a third of a second before we are aware of deciding to move a finger. The decision was made without us.
-P2 When researchers averaged only those trials in which no one moved at all, they found that brain activity drifts up and down continually. A finger moves when a random rise happens to cross a threshold. Line up a thousand movements by the moment that they occurred, look backward, and you will always find a slope.
+P1 Free will is an illusion, says the neuroscientist. Electrodes show that activity in the brain begins to rise a third of a second before we are aware of deciding to move a finger. The rise is there in nearly everyone who has been tested, and it is there every time the movements are averaged. The decision was made without us.
+P2 When researchers averaged only those trials in which no one moved at all, they found that brain activity drifts up and down continually. It does so in people who are resting, in people who are bored, and in people who have been told to do nothing whatever. A finger moves when a random rise happens to cross a threshold. Line up a thousand movements by the moment that they occurred, look backward, and you will always find a slope.
 Q The author of Text 2 would most likely say that the rise described in Text 1
 + is a product of how the data are selected and not a sign of an earlier decision.
 - is a product of faulty electrodes and not a true record of activity in the brain. || Hoạt động là thật, chỉ là dao động ngẫu nhiên.
@@ -59,8 +59,8 @@ Q The author of Text 2 would most likely say that the rise described in Text 1
 K Hình dung cách làm: lấy đúng những lúc ngón tay ĐÃ động, rồi nhìn lùi. Vì ngón tay chỉ động khi sóng lên cao, nhìn lùi lúc nào cũng thấy dốc lên. "You will always find a slope": cái dốc do cách chọn.
 E Độ dốc sinh ra từ việc canh dữ liệu theo lúc cử động, không chứng tỏ não đã quyết định trước.
 #CTC X
-P1 A garden is an argument with nature, and the gardener means to win. Straight hedges, level lawns, and roses in June are the terms of her victory.
-P2 I have gardened the same slope for thirty years, and the slope has views of its own. I put the lilies where I liked; they appeared, the third spring, where they liked, and they were right. If this is an argument, I have come to enjoy losing it.
+P1 A garden is an argument with nature, and the gardener means to win. Straight hedges, level lawns, and roses in June are the terms of her victory. Left to itself, the ground would choose brambles, and it is no kindness to a visitor to pretend that brambles are a style.
+P2 I have gardened the same slope for thirty years, and the slope has views of its own. I put the lilies where I liked; they appeared, the third spring, where they liked, and they were right. The path that I laid in straight lines has been corrected by foxes. If this is an argument, I have come to enjoy losing it.
 Q Based on the texts, which choice best describes how the author of Text 2 treats the comparison made in Text 1?
 + She adopts it in order to overturn the attitude that it was meant to express.
 - She adopts it in order to show that her own garden is more orderly than most. || Hoa mọc theo ý hoa: không hề ngăn nắp.
@@ -69,8 +69,8 @@ Q Based on the texts, which choice best describes how the author of Text 2 treat
 K Hỏi hai bước: (1) cô có dùng lại hình ảnh "tranh cãi" không? Có. (2) Dùng để nói điều giống hay khác Text 1? Text 1 muốn thắng, cô thích thua.
 E Giữ phép so sánh, đảo thái độ.
 #CTC X
-P1 Since the 1970s, wages in the port have risen more slowly than wages inland. Economist Paul Dray attributes the gap to machines: cranes and containers replaced thousands of dockworkers.
-P2 The port's inland rival automated its rail yard in the same years, and with the same machines. Its wages did not lag. What it did not do was close its union hall.
+P1 Since the 1970s, wages in the port have risen more slowly than wages inland. Economist Paul Dray attributes the gap to machines: cranes and containers replaced thousands of dockworkers. In 1970, it took a hundred workers a week to empty a ship; by 1990, a dozen could do it in a day. With so many people competing for so few places, he argues, no employer had any need to pay more.
+P2 The port's inland rival automated its rail yard in the same years, and with the same machines. There, too, a hundred workers became a dozen, and there, too, those who had lost their places waited at the gates. Its wages did not lag. What it did not do was close its union hall.
 Q Which choice best describes the reasoning by which Text 2 challenges Dray's explanation?
 + It points to a case in which the supposed cause was present but the effect was not.
 - It points to a case in which the effect was present but the supposed cause was not. || Đảo ngược: ở đối thủ có máy (nguyên nhân) mà lương không tụt (không có kết quả).
@@ -79,8 +79,8 @@ Q Which choice best describes the reasoning by which Text 2 challenges Dray's ex
 K Ghi hai cột cho nơi đối chứng: Máy móc? CÓ. Lương tụt? KHÔNG. Rồi đọc từng đáp án thật chậm vì A và B chỉ khác thứ tự.
 E Có tự động hóa mà lương không tụt thì tự động hóa một mình không đủ giải thích.
 #CTC X
-P1 The great virtue of the encyclopedia is its neutrality. No contributor may state an opinion; every article reports only what reliable sources have said.
-P2 Of the encyclopedia's long articles on nineteenth-century painters, nine in ten concern men. The editors reply that they merely follow the sources, and that is so. A mirror, too, has no opinions, and it will show you, with perfect neutrality, whatever has been placed in front of it.
+P1 The great virtue of the encyclopedia is its neutrality. No contributor may state an opinion; every article reports only what reliable sources have said. Disputes are settled not by asking who is right but by asking what has been published, and a reader can check every sentence against the source from which it came.
+P2 Of the encyclopedia's long articles on nineteenth-century painters, nine in ten concern men. The women who exhibited beside them, and sometimes outsold them, are given a line or two each, if they are given anything. The editors reply that they merely follow the sources, and that is so. A mirror, too, has no opinions, and it will show you, with perfect neutrality, whatever has been placed in front of it.
 Q Based on the texts, the author of Text 2 would most likely agree with which statement about the encyclopedia's neutrality?
 + It is genuine but does not prevent the encyclopedia from repeating the bias of its sources.
 - It is a pretense that the editors use to conceal the opinions of the contributors. || "And that is so": tác giả tin họ nói thật.
@@ -89,8 +89,8 @@ Q Based on the texts, the author of Text 2 would most likely agree with which st
 K Tác giả có nghi ngờ sự trung lập không? "That is so", "with perfect neutrality": không. Vậy lời phê nằm ở đâu? Ở thứ đứng trước tấm gương. Loại mọi đáp án nói trung lập là giả.
 E Gương trung thực vẫn cho hình lệch nếu vật trước gương đã lệch.
 #CTC X
-P1 Archaeologist Per Holm concludes from the graves that the society had no rich and no poor. In two hundred burials, he found the same three objects: a pot, a comb, and a knife.
-P2 I have buried relatives in a village where every coffin is the same plain pine, by a rule older than anyone can remember. The families who follow the coffin do not live in the same kind of house, and no one there would tell you that they did.
+P1 Archaeologist Per Holm concludes from the graves that the society had no rich and no poor. In two hundred burials, he found the same three objects: a pot, a comb, and a knife. The pots are of one size, the knives of one metal. Where other peoples of the region buried their chiefs with horses and gold, this one, he writes, seems to have had no chiefs to bury.
+P2 I have buried relatives in a village where every coffin is the same plain pine, by a rule older than anyone can remember. It is carried by six neighbors, never more, and no one is praised at the grave for what he owned. The families who follow the coffin do not live in the same kind of house, and no one there would tell you that they did.
 Q Based on the texts, the author of Text 2 uses her experience mainly to suggest that Holm
 + may be mistaking a custom about burial for a fact about the living.
 - may be mistaking the graves of the poor for those of a whole society. || Cô không nói hai trăm ngôi mộ chỉ của người nghèo.
@@ -99,8 +99,8 @@ Q Based on the texts, the author of Text 2 uses her experience mainly to suggest
 K Ghép tương ứng: quan tài giống nhau = ba món đồ giống nhau; nhà khác nhau = điều Holm không thấy. Kết luận: chôn như nhau không có nghĩa sống như nhau.
 E Tục lệ chôn cất có thể bình đẳng trong khi đời sống thì không.
 #CTC X
-P1 The physician of the past could do little for his patients but sit with them, and we rightly prefer a cure. No one would trade antibiotics for a sympathetic ear.
-P2 In a trial, one group of patients with a painful bowel disorder received a sham treatment from a silent practitioner. A second received the same sham from one who asked questions and listened for forty-five minutes. In the first group, 44 percent reported relief; in the second, 62 percent. Neither had been given any medicine.
+P1 The physician of the past could do little for his patients but sit with them, and we rightly prefer a cure. A calm voice and a hand on the wrist were the best that he had, and they were offered because there was nothing else to offer. No one would trade antibiotics for a sympathetic ear.
+P2 In a trial, one group of patients with a painful bowel disorder received a sham treatment from a silent practitioner. A second received the same sham from one who asked questions and listened for forty-five minutes. The sham was described to both groups in the same words and given on the same schedule. In the first group, 44 percent reported relief; in the second, 62 percent. Neither had been given any medicine.
 Q Which statement about the texts is best supported?
 + The trial in Text 2 suggests that sitting with patients may itself bring some relief, a possibility that Text 1 does not consider.
 - The trial in Text 2 suggests that a sympathetic ear can take the place of antibiotics, a possibility that Text 1 rejects. || Đau bụng chức năng khác nhiễm trùng; thử nghiệm không so với kháng sinh.
@@ -109,8 +109,8 @@ Q Which statement about the texts is best supported?
 K So hai nhóm: cùng thuốc giả, chỉ khác sự lắng nghe, 44 so với 62. Kết luận vừa đủ: lắng nghe có ích phần nào. Đáp án nào đi xa hơn dữ liệu (thay kháng sinh) thì loại.
 E Text 1 đặt "chữa" và "ngồi cùng" thành hai thứ tách rời; Text 2 cho thấy ngồi cùng cũng có tác dụng.
 #CTC X
-P1 Fables were written for children, and their morals are plain. The tortoise wins; the boastful hare learns his lesson.
-P2 Aesop's fables were first told among adults, some of them enslaved, who could not say what they thought of the powerful. Hence the lions. A moral printed at the end of a fable is usually the work of a later hand, and it is wise to ask what the hand was trying to cover.
+P1 Fables were written for children, and their morals are plain. The tortoise wins; the boastful hare learns his lesson. Generations of schoolbooks have printed them with a single sentence at the end, so that no child could miss the point.
+P2 Aesop's fables were first told among adults, some of them enslaved, who could not say what they thought of the powerful. Hence the lions. A fox who flatters a lion, and is eaten anyway, needed no explanation among people who had met him. A moral printed at the end of a fable is usually the work of a later hand, and it is wise to ask what the hand was trying to cover.
 Q Based on the texts, the author of Text 2 would most likely view the plain morals mentioned in Text 1 as
 + additions that may hide what the fables were meant to say.
 - evidence that the fables were first composed for children. || Text 2 nói ban đầu kể cho người lớn.

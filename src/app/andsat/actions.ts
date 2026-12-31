@@ -117,8 +117,9 @@ export async function assignDsat(classId: string, _prev: VState, f: FormData): P
     const item = setItem(skills, diff, n);
     if (!item) return { error: "Mức này chưa có câu cho kỹ năng đã chọn." };
     if (item.length > 200) return { error: "Hãy chọn ít kỹ năng hơn." };
+    const code = Eng.readCode(item.slice(4)); // the code can end in a bank version, so never cut it by hand
     const names = skills.length > 3 ? `${skills.length} kỹ năng` : skills.map(skillName).join(", ");
-    tasks.push({ title: str(f, "title") || `${names} · ${item.split("-").at(-2)} câu · ${d ? d.split("-").reverse().slice(0, 2).join("/") : item.split("-").at(-1)}`, item, note });
+    tasks.push({ title: str(f, "title") || `${names} · ${code?.n ?? n} câu · ${d ? d.split("-").reverse().slice(0, 2).join("/") : `bộ ${code?.seed ?? 1}`}`, item, note });
   } else {
     const item = str(f, "test"), x = readItem(item);
     if (!x) return { error: "Hãy chọn đề." };

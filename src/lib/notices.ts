@@ -278,7 +278,7 @@ function groupHomework(items: (Notice & { detail: Record<string, string>; tok?: 
     }
     const n = g[0];
     const footer = n.recipient === "student" ? studentFooter() : parentFooter(n.tok ?? "");
-    const m = n.dsat ? adsatLateList(n.recipient, n.student, g.map((x) => `${x.detail.title} (${x.detail.cls}, hạn ${x.detail.due})`), n.tok) : lateListMessage(n.recipient, n.student, g.map((x) => `${x.detail.title} (${x.detail.cls}, ${n.recipient === "parent" ? "due · hạn" : "due"} ${x.detail.due})`), footer, n.tok);
+    const m = n.dsat ? adsatLateList(n.recipient, n.student, g.map((x) => `${x.detail.title} (${x.detail.cls}, ${n.recipient === "parent" ? "hạn · due" : "hạn"} ${x.detail.due})`), n.tok) : lateListMessage(n.recipient, n.student, g.map((x) => `${x.detail.title} (${x.detail.cls}, ${n.recipient === "parent" ? "due · hạn" : "due"} ${x.detail.due})`), footer, n.tok);
     out.push({ ...strip(n), ...m, about: `${g.length} ${n.dsat ? "bài" : "tasks"}`, refs: g.map((x) => x.ref) });
   }
   return out;

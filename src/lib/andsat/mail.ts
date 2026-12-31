@@ -2,7 +2,7 @@
  * ADSAT's own emails. Students and teachers get Vietnamese; parents get Vietnamese and English in one email.
  * Everything links to ADSAT's pages and is signed ADSAT, never Aenglish (Vu, 31 Dec 2026).
  */
-import { viPeriod } from "@/lib/bilingual";
+import { enPeriod, viPeriod } from "@/lib/bilingual";
 import { approvalEmail, esc, sendMail, SITE } from "@/lib/mail";
 
 export const BRAND = "ADSAT";
@@ -53,8 +53,8 @@ export function adsatNotice(kind: string, rc: "student" | "parent", name: string
   }
   if (kind === "fee_soon" || kind === "fee_late") {
     const late = kind === "fee_late", left = viMoney(d.left), p = viPeriod(d.period);
-    const title = late ? `Học phí quá hạn: ${p}` : `Học phí tới hạn ngày ${d.due}: ${p}`, en = late ? `Fee overdue: ${d.period}` : `Fee due on ${d.due}: ${d.period}`;
-    return adsatMail({ subject: both(title, en), title, foot, lead: [`${parent ? `Kính gửi phụ huynh, học phí của ${name}` : `Chào ${f}, học phí`} (${p}) ${late ? "có hạn" : "tới hạn"} ngày ${d.due}, còn ${left}.${late ? " Nếu đã đóng, xin trả lời email này để ADSAT cập nhật." : ""}`], en: parent ? { title: en, lead: [`Hello, the fee for ${name} (${d.period}) ${late ? "was" : "is"} due on ${d.due}, and ${d.left} is still to pay.${late ? " If you have already paid, please reply so we can update it." : ""}`] } : undefined, button: parent ? ["Xem học phí · See the fees", page] : ["Mở trang của em", home] });
+    const title = late ? `Học phí quá hạn: ${p}` : `Học phí tới hạn ngày ${d.due}: ${p}`, en = late ? `Fee overdue: ${enPeriod(d.period)}` : `Fee due on ${d.due}: ${enPeriod(d.period)}`;
+    return adsatMail({ subject: both(title, en), title, foot, lead: [`${parent ? `Kính gửi phụ huynh, học phí của ${name}` : `Chào ${f}, học phí`} (${p}) ${late ? "có hạn" : "tới hạn"} ngày ${d.due}, còn ${left}.${late ? " Nếu đã đóng, xin trả lời email này để ADSAT cập nhật." : ""}`], en: parent ? { title: en, lead: [`Hello, the fee for ${name} (${enPeriod(d.period)}) ${late ? "was" : "is"} due on ${d.due}, and ${d.left} is still to pay.${late ? " If you have already paid, please reply so we can update it." : ""}`] } : undefined, button: parent ? ["Xem học phí · See the fees", page] : ["Mở trang của em", home] });
   }
   if (kind === "class_soon") {
     const when = viWhen(d.when);

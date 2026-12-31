@@ -5,7 +5,7 @@ import { switchParentNotices } from "@/app/andsat/ops";
 import { LogoMark } from "@/components/Logo";
 import { money, parentFacts, type Lang } from "@/lib/andsat/parent";
 import { VN } from "@/lib/andsat/data";
-import { looksVietnamese, viPeriod } from "@/lib/bilingual";
+import { enPeriod, looksVietnamese, viPeriod } from "@/lib/bilingual";
 import { DSAT_COURSES } from "@/lib/class-course";
 import { dmy } from "@/lib/fees";
 import { createAdminClient, type createClient } from "@/lib/supabase/server";
@@ -18,9 +18,6 @@ const T = {
   vi: { report: "Báo cáo cho phụ huynh", other: "English", score: "Điểm thi thử gần nhất", none: "Chưa thi", goal: "Mục tiêu", month: "Học trong 30 ngày qua", days: (d: number, n: number) => `${d} ngày, ${n} câu`, att: "Đi học", of: (a: number, b: number) => `${a} trên ${b} buổi`, noatt: "Chưa có buổi nào", hw: "Bài đã nộp", hwof: (a: number, b: number) => `${a} trên ${b} bài`, nohw: "Chưa giao bài", scores: "Điểm các lần thi thử", est: "Điểm do ADSAT ước tính theo thang 400 đến 1600, không phải điểm chính thức của College Board.", strong: "Làm tốt", weak: "Cần luyện thêm", focus: "Sổ lỗi của em cho thấy", late: "Bài quá hạn chưa nộp", notes: "Thầy cô nhắn", next: "Buổi học tới", min: "phút", fees: "Học phí", paid: "Đã đóng đủ các khoản.", due: "hạn", over: "đã quá hạn", help: "Phụ huynh giúp em bằng cách nào", helps: ["Giữ một giờ học cố định mỗi ngày, từ 25 tới 40 phút là đủ.", "Hỏi em: hôm nay sai câu nào, vì sao sai? Nói lại được lý do thì mới nhớ lâu.", "Khi thi thử, cho em ngồi yên tĩnh đủ 2 giờ 14 phút như thi thật."], auto: "Dịch tự động", mail: "Email nhắc", mailx: "ADSAT gửi email ngắn khi con nộp bài muộn hoặc học phí tới hạn. Phụ huynh tắt ở đây nếu không muốn nhận.", sw: ["Đang bật", "Đang tắt"] as [string, string] },
   en: { report: "Report for parents", other: "Tiếng Việt", score: "Latest practice test", none: "Not taken yet", goal: "Goal", month: "Study in the last 30 days", days: (d: number, n: number) => `${d} days, ${n} questions`, att: "Attendance", of: (a: number, b: number) => `${a} of ${b} lessons`, noatt: "No lessons yet", hw: "Homework handed in", hwof: (a: number, b: number) => `${a} of ${b} tasks`, nohw: "None set yet", scores: "Practice test scores", est: "Scores are ADSAT's estimates on the 400 to 1600 scale, not official College Board scores.", strong: "Doing well", weak: "Needs more practice", focus: "What the mistake log shows", late: "Overdue homework", notes: "Messages from the teacher", next: "Next lesson", min: "minutes", fees: "Fees", paid: "Everything is paid.", due: "due", over: "overdue", help: "How you can help", helps: ["Keep one fixed study time each day. 25 to 40 minutes is enough.", "Ask: which question did you miss today, and why? Saying the reason aloud makes it stick.", "For a practice test, give a quiet room for the full 2 hours 14 minutes."], auto: "Translated automatically", mail: "Email reminders", mailx: "ADSAT sends a short email when homework is late or a fee is due. Switch it off here if you don't want them.", sw: ["On", "Off"] as [string, string] },
 };
-
-/** Fee names are typed in Vietnamese: "Tháng 1/2027" reads "January 2027" in English. */
-const enPeriod = (p: string) => p.replace(/(?:học phí\s+)?tháng\s*(\d{1,2})\s*[/-]\s*(\d{4})/i, (_, m, y) => new Date(Date.UTC(+y, +m - 1, 1)).toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }));
 
 /** Opened from the private link a teacher made; the long random token is the key. Everything is in Vietnamese and in English. */
 export default async function ParentPage({ params, searchParams }: { params: Promise<{ token: string }>; searchParams: Promise<{ lang?: string }> }) {

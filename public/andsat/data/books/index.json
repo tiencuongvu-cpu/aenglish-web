@@ -451,5 +451,130 @@
     "d": "Ba chặng từ dễ tới khó, có tính giờ"
    }
   ]
+ },
+ {
+  "id": "rw",
+  "t": "Reading & Writing",
+  "s": "11 dạng câu hỏi, cách nghĩ và bài luyện",
+  "g": "¶",
+  "who": "Sách chính của khóa 1500.",
+  "d": "Mỗi dạng câu một chương: dấu hiệu nhận ra, cách nghĩ từng bước, câu mẫu mổ xẻ kỹ, rồi bài luyện từ dễ tới khó.",
+  "q": 127,
+  "pdf": "adsat-rw.pdf",
+  "mb": 2.5,
+  "ch": [
+   {
+    "n": "01",
+    "f": "01-ban-do.md",
+    "t": "Bản đồ phần Reading and Writing",
+    "p": "Phần 1: Nền móng",
+    "d": "54 câu, 11 dạng, luôn đi theo một thứ tự. Biết thứ tự là đã biết trước câu tiếp theo hỏi gì"
+   },
+   {
+    "n": "02",
+    "f": "02-cau-dai.md",
+    "t": "Đọc câu dài không bị lạc",
+    "p": "Phần 1: Nền móng",
+    "d": "Tìm lõi câu, gấp phần chen, và đọc theo cụm"
+   },
+   {
+    "n": "03",
+    "f": "03-bon-loai-van-ban.md",
+    "t": "Bốn loại đoạn văn và cách đọc từng loại",
+    "p": "Phần 1: Nền móng",
+    "d": "Khoa học, lịch sử xã hội, nhân văn, văn học: mỗi loại có một bộ khung"
+   },
+   {
+    "n": "04",
+    "f": "04-wic.md",
+    "t": "Words in Context",
+    "p": "Phần 2: Craft and Structure",
+    "d": "Chọn từ hợp nghĩa nhất với chỗ trống, hoặc giải nghĩa một từ trong đoạn"
+   },
+   {
+    "n": "05",
+    "f": "05-tsp.md",
+    "t": "Text Structure and Purpose",
+    "p": "Phần 2: Craft and Structure",
+    "d": "Đoạn này để làm gì, được dựng thế nào, và câu gạch chân giữ vai trò gì"
+   },
+   {
+    "n": "06",
+    "f": "06-ctc.md",
+    "t": "Cross-Text Connections",
+    "p": "Phần 2: Craft and Structure",
+    "d": "Hai đoạn ngắn, hai ý kiến: tác giả đoạn 2 sẽ nói gì về đoạn 1?"
+   },
+   {
+    "n": "07",
+    "f": "07-cid.md",
+    "t": "Central Ideas and Details",
+    "p": "Phần 3: Information and Ideas",
+    "d": "Ý chính của cả đoạn, hoặc một chi tiết đoạn nói rõ"
+   },
+   {
+    "n": "08",
+    "f": "08-cot.md",
+    "t": "Command of Evidence: bằng chứng bằng lời",
+    "p": "Phần 3: Information and Ideas",
+    "d": "Tìm phát hiện ủng hộ, làm yếu, hoặc minh họa cho một luận điểm"
+   },
+   {
+    "n": "09",
+    "f": "09-coq.md",
+    "t": "Command of Evidence: bảng và biểu đồ",
+    "p": "Phần 3: Information and Ideas",
+    "d": "Số liệu đúng chưa đủ, phải là số liệu chứng minh đúng ý"
+   },
+   {
+    "n": "10",
+    "f": "10-inf.md",
+    "t": "Inferences",
+    "p": "Phần 3: Information and Ideas",
+    "d": "Hoàn thành lập luận: kết luận nào bắt buộc phải theo sau?"
+   },
+   {
+    "n": "11",
+    "f": "11-ngu-phap.md",
+    "t": "Ngữ pháp trong 15 phút: bảng tra nhanh",
+    "p": "Phần 4: Writing",
+    "d": "Tóm tắt cuốn Ngữ pháp cho DSAT trong ba bảng, để ôn trước ngày thi"
+   },
+   {
+    "n": "12",
+    "f": "12-tra.md",
+    "t": "Transitions",
+    "p": "Phần 4: Writing",
+    "d": "Chọn từ nối theo quan hệ giữa hai câu, không theo cảm giác"
+   },
+   {
+    "n": "13",
+    "f": "13-syn.md",
+    "t": "Rhetorical Synthesis",
+    "p": "Phần 4: Writing",
+    "d": "Ghi chú của học sinh và một mục tiêu: chỉ mục tiêu quyết định đáp án"
+   },
+   {
+    "n": "14",
+    "f": "14-nhip.md",
+    "t": "Nhịp thời gian và cách xử lý câu kẹt",
+    "p": "Phần 5: Vào phòng thi",
+    "d": "32 phút cho 27 câu: tiêu ở đâu, tiết kiệm ở đâu"
+   },
+   {
+    "n": "15",
+    "f": "15-ke-hoach.md",
+    "t": "Kế hoạch 6 tuần cho phần đọc viết",
+    "p": "Phần 5: Vào phòng thi",
+    "d": "Mỗi ngày 60 phút: học, làm, chữa. Phần chữa quan trọng nhất"
+   },
+   {
+    "n": "16",
+    "f": "16-bai-tron.md",
+    "t": "Bài trộn 27 câu, 32 phút",
+    "p": "Phần 5: Vào phòng thi",
+    "d": "Đúng thứ tự và số câu của một module thật"
+   }
+  ]
  }
 ]

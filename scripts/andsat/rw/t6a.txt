@@ -1,0 +1,214 @@
+#WIC E
+P Coral reefs look like solid rock, and for centuries sailors took them to be nothing more. In fact a reef is ______: its surface is covered with thousands of small animals that feed at night and slowly build the stone beneath them.
++ alive
+- ancient || Có thể đúng, nhưng dấu hai chấm giải thích rằng rạn có động vật sống.
+- fragile || Đoạn không nói rạn dễ vỡ.
+- hollow || Không nói bên trong rỗng.
+E Dấu hai chấm giải thích: bề mặt phủ đầy động vật nhỏ, nên rạn san hô là vật sống, alive.
+#WIC M
+P The orchestra's new conductor does not raise his voice in rehearsal. When the violins rush, he simply lowers his hands and waits. Players say that this silence is more ______ than any scolding, and that no one rushes twice.
++ effective
+- tedious || Buồn tẻ: "no one rushes twice" cho thấy nó có tác dụng.
+- ambiguous || Mơ hồ: người chơi hiểu ngay.
+- customary || Quen thuộc: không phải lý do khiến họ không mắc lại.
+E "No one rushes twice": sự im lặng có hiệu quả, effective.
+#WIC M
+P In her essays on food, M. F. K. Fisher rarely ______ a dish to its ingredients. A bowl of soup is, for her, also the kitchen in which it was eaten, the weather outside, and the quarrel that it ended.
++ reduces
+- compares || So sánh món ăn với nguyên liệu thì không hợp với câu sau.
+- restores || Khôi phục: vô nghĩa ở đây.
+- attributes || Quy cho: "attribute a dish to its ingredients" không khớp ý mở rộng phía sau.
+E Bà thấy trong món ăn nhiều thứ hơn nguyên liệu, tức là không thu hẹp nó: reduce... to.
+#WIC H
+P Astronomers had expected the moon of Jupiter called Io to be cold and scarred with ancient craters, as Earth's moon is. The photographs sent back in 1979 ______ that expectation at once: they showed a volcano throwing dust three hundred kilometers into space.
++ upended
+- refined || Tinh chỉnh: đây là đảo ngược hoàn toàn, không phải chỉnh nhẹ.
+- anticipated || Đoán trước: ngược.
+- warranted || Chứng minh là đúng: ngược.
+E Chờ một thế giới lạnh, thấy núi lửa đang phun: kỳ vọng bị lật đổ, upended.
+#WIC H
+P The poet's early admirers prized her obscurity and were dismayed when, late in life, she began to write about bread, buses, and rain. Yet the late poems are not simple. Their difficulty is only better ______, waiting beneath sentences that a child could read.
++ concealed
+- defended || Bảo vệ: không hợp với "waiting beneath".
+- understood || Được hiểu: trái ý, vì người mến mộ không nhận ra.
+- documented || Ghi chép: không liên quan.
+E "Waiting beneath sentences that a child could read": cái khó được giấu kỹ hơn, better concealed.
+#TSP M
+P The following text is from Charlotte Brontë's 1847 novel Jane Eyre. The narrator is alone at night on open land. Some time passed before I felt tranquil even here: I had a vague dread that wild cattle might be near, or that some sportsman or poacher might discover me. If a gust of wind swept the waste, I looked up, fearing it was the rush of a bull; if a plover whistled, I imagined it a man. Finding my apprehensions unfounded, however, and calmed by the deep silence that reigned as evening declined at nightfall, I took confidence. As yet I had not thought; I had only listened, watched, dreaded; now I regained the faculty of reflection.
+Q Which choice best describes the overall structure of the text?
++ It lists the narrator's fears and then describes how those fears gave way to thought.
+- It describes a landscape and then explains why the narrator had wished to see it. || Không có ý muốn ngắm cảnh.
+- It recalls a danger that the narrator met and then tells how she escaped from it. || Mọi mối nguy chỉ là tưởng tượng: "apprehensions unfounded".
+- It presents a question that troubled the narrator and then offers her answer to it. || Không có câu hỏi nào được nêu.
+E Trước: sợ bò rừng, sợ người săn. Sau "Finding my apprehensions unfounded": bình tâm, rồi suy nghĩ trở lại.
+#TSP M
+P Inside a mountain on the Norwegian island of Spitsbergen, more than a million packets of seeds are kept at eighteen degrees below zero. The vault is often called a doomsday bank, as though it waited for the end of the world. **Its first withdrawal was more ordinary.** In 2015, scientists whose own seed collection in Syria had been cut off by war asked for some of the duplicates that they had stored there. They planted them, harvested new seeds, and in time sent a fresh set back to the mountain.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It leads into an actual event that contrasts with a popular image of the vault.
+- It suggests that the seeds in the vault are less valuable than is often supposed. || "Ordinary" nói về lần rút hạt, không hạ giá trị của hạt.
+- It explains why the vault was built in a place that is both cold and hard to reach. || Không nói về lý do chọn chỗ.
+- It criticizes the scientists who used the vault before a real disaster had occurred. || Không có giọng chê; chiến tranh là lý do thật.
+E Hình ảnh phổ biến: ngày tận thế. Thực tế: một nhóm khoa học xin lại hạt đã gửi. Câu in đậm nối hai phần.
+#CTC M
+P1 In the 1990s, a bone found in a cave in Slovenia caused a sensation. It is the thigh bone of a young bear, about fifty thousand years old, and it has two round holes in a line. Some archaeologists believe that it is a flute, and that Neanderthals made music.
+P2 Hyenas and other carnivores often chewed the bones of young bears, and their teeth leave round holes. In many caves with no trace of Neanderthals, bones have been found with holes of the same size and shape, sometimes in a line.
+Q Based on the texts, how would the author of Text 2 most likely respond to the archaeologists mentioned in Text 1?
++ By suggesting that the holes in the bone could have been made by an animal
+- By arguing that the bone is not nearly as old as the archaeologists believe it is || Text 2 không bàn tuổi của khúc xương.
+- By claiming that Neanderthals made their flutes from the bones of other animals || Text 2 không thừa nhận có sáo.
+- By pointing out that no trace of Neanderthals has been found in Slovenian caves || Text 2 nói các hang KHÁC không có dấu vết người Neanderthal.
+E Text 2 đưa cách giải thích khác cho lỗ tròn: vết răng thú ăn thịt.
+#CID M
+P The following text is from L. M. Montgomery's 1908 novel Anne of Green Gables. Anne is studying at an academy with Gilbert, who was once a classmate of hers. Anne worked hard and steadily. Her rivalry with Gilbert was as intense as it had ever been in Avonlea school, although it was not known in the class at large, but somehow the bitterness had gone out of it. Anne no longer wished to win for the sake of defeating Gilbert; rather, for the proud consciousness of a well-won victory over a worthy foeman. It would be worthwhile to win, but she no longer thought life would be insupportable if she did not.
+Q According to the text, how has Anne's attitude toward her rivalry with Gilbert changed?
++ She now wants to win because Gilbert is a rival worth defeating.
+- She now hopes that Gilbert will win because he has worked harder. || Cô vẫn muốn thắng.
+- She now believes that no one but Gilbert is able to defeat her. || Không nói về các đối thủ khác.
+- She now wishes that the other students knew about their rivalry. || Chỉ nói cả lớp không biết, không nói cô muốn họ biết.
+E Không còn muốn thắng để hạ Gilbert mà vì niềm tự hào thắng "a worthy foeman": một đối thủ xứng đáng.
+#CID M
+P Tardigrades, animals smaller than a grain of sand, are often called indestructible. They have survived boiling, freezing, and even the vacuum of space. But they do so only in a special state: the animal pulls in its legs, loses nearly all its water, and becomes a dry, motionless speck. An active tardigrade, walking about on wet moss, is a delicate creature. Water only as hot as a warm bath will kill it within a day.
+Q Which choice best states the main idea of the text?
++ Tardigrades are extraordinarily tough, but only when they have entered an inactive state.
+- Tardigrades spend most of their lives as dry, motionless specks in order to avoid danger. || Không nói phần lớn cuộc đời.
+- Tardigrades are able to survive in space but cannot survive on moss that is wet and warm. || Chúng sống trên rêu ướt; chỉ nước quá ấm mới giết chúng.
+- Tardigrades are killed by temperatures that most other small animals are able to withstand. || Không so với loài khác.
+E "But they do so only in a special state": bền bỉ có điều kiện; khi hoạt động thì mong manh.
+#COT M
+P Anthropologist Kwame Boateng claims that the drivers of a certain city's minibuses paint slogans on their vehicles chiefly to attract regular customers and not, as visitors tend to assume, to express personal beliefs.
+Q Which finding, if true, would most directly support Boateng's claim?
++ Drivers who move to a new route often repaint their slogans to match the tastes of the riders there.
+- Drivers who paint their own slogans spend more time on them than drivers who hire a sign painter do. || Thời gian vẽ không cho biết mục đích.
+- Many of the slogans are taken from proverbs that the drivers first heard from their own grandparents. || Nghiêng về giá trị cá nhân, trái ý.
+- Visitors to the city photograph the minibuses with slogans more often than they photograph the others. || Nói về du khách, không phải khách quen.
+E Đổi khẩu hiệu theo gu của khách tuyến mới: khẩu hiệu để hút khách, không phải niềm tin riêng.
+#COT M
+P "A Noiseless Patient Spider" is a poem by Walt Whitman, published in its final form in 1881. In the poem, the speaker watches a spider and then addresses his own soul, which he presents as searching, much as the spider does, for something to connect with.
+Q Which quotation from the poem most effectively illustrates the claim about the speaker's soul?
++ "Ceaselessly musing, venturing, throwing, seeking the spheres to connect them"
+- "I mark'd where on a little promontory it stood isolated" || Tả con nhện đứng một mình, chưa nói về tâm hồn.
+- "It launch'd forth filament, filament, filament, out of itself" || Vẫn là con nhện nhả tơ.
+- "Surrounded, detached, in measureless oceans of space" || Tả sự cô lập của tâm hồn, chưa có việc tìm kiếm sự kết nối.
+E "Seeking the spheres to connect them": tìm kiếm để kết nối, đủ cả hai ý.
+#COQ M
+T Germination of Seeds after Different Treatments
+R Treatment|Seeds planted|Percent sprouted
+R None|200|6
+R Soaked in water|200|9
+R Exposed to smoke|200|58
+R Heated to 90°C|200|31
+P The seeds of one Australian shrub lie in the soil for years and sprout in great numbers after a brushfire. A botanist wanted to know which effect of a fire wakes them. She treated groups of seeds in different ways and concluded that heat plays a part but that smoke matters more: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ 31% of the heated seeds sprouted, compared with 6% of untreated seeds, but 58% of those exposed to smoke did.
+- 58% of the seeds exposed to smoke sprouted, whereas only 9% of the seeds that had been soaked in water did. || Thiếu số liệu về nhiệt.
+- 31% of the seeds heated to 90°C sprouted, a percentage about five times as great as that of untreated seeds. || Chỉ nói về nhiệt, thiếu khói.
+- 200 seeds were planted in each group, and in no group did more than 58% of the seeds that were planted sprout. || Không so sánh nhiệt với khói.
+E Hai ý: nhiệt có tác dụng (31 so với 6) và khói mạnh hơn (58).
+#INF M
+P In 1883, the volcano Krakatau erupted with such force that no plant or animal is thought to have survived on the island. Within a year, a visitor found a single spider there. Spiders do not swim, and no boats had landed. Young spiders of many kinds, however, are known to climb to a high point, let out threads of silk, and be carried off by the wind. The spider found on Krakatau, therefore, had most likely ______
++ traveled to the island through the air.
+- survived the eruption by hiding in the soil. || Đoạn nói không sinh vật nào được cho là sống sót.
+- been brought to the island by the visitor. || Người này tìm thấy nó, không mang tới; không có dấu hiệu nào.
+- hatched from an egg laid before the eruption. || Trứng cũng khó sống sót, và trái dữ kiện về gió.
+E Loại trừ bơi và thuyền; nhện con bay theo gió nhờ tơ: nó đến bằng đường không.
+#INF H
+P A museum asked visitors to stand before a painting and press a button whenever they felt moved. Half of the visitors had first read a label explaining how the painter had mixed her blues. These visitors looked at the painting for longer than the others did, but they pressed the button less often. When questioned later, they described the paint in detail and seldom mentioned the woman whom it portrayed. The label, in short, seems to have ______
++ directed visitors' attention to the painter's technique at some cost to their feeling.
+- persuaded visitors that the painting was less skillful than they had first supposed. || Không có thông tin về đánh giá tay nghề thấp đi.
+- caused visitors to spend less time with the painting than they would have otherwise. || Họ nhìn lâu hơn.
+- helped visitors to understand why the painter had chosen to portray the woman at all. || Họ hầu như không nhắc tới người phụ nữ.
+E Nhìn lâu hơn, tả màu kỹ hơn, nhưng ít xúc động và quên nhân vật: chú ý dồn vào kỹ thuật, cảm xúc giảm.
+#BOU E
+P Most desert plants store water in their stems or ______ the baobab stores it in a trunk that can swell to more than ten meters across.
++ leaves, but
+- leaves but || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
+- leaves, || Comma splice: thiếu liên từ.
+- leaves || Hai câu dính liền.
+E Hai mệnh đề độc lập nối bằng liên từ but: ", but".
+#BOU M
+P Tu ______ a Chinese chemist who searched ancient medical texts for a treatment for malaria, received a Nobel Prize in 2015.
++ Youyou,
+- Youyou || Cụm chú thích cần phẩy mở để đi với phẩy đóng sau malaria.
+- Youyou; || Chấm phẩy cắt chủ ngữ khỏi động từ received.
+- Youyou was || Thêm động từ was thì received phía sau không có chủ ngữ hợp lệ: hai động từ chính không nối.
+E Cụm chú thích "a Chinese chemist... malaria" nằm giữa hai dấu phẩy.
+#BOU M
+P The word "robot" comes from a 1920 play by Karel ______ it is based on a Czech word for forced labor.
++ Čapek;
+- Čapek, || Comma splice.
+- Čapek || Hai câu dính liền.
+- Čapek, which || "Which it is based" sai cấu trúc.
+E Hai mệnh đề độc lập không có liên từ: chấm phẩy.
+#BOU H
+P The town of Longyearbyen, where the sun does not rise between late October and the middle of ______ celebrates its return with a festival that lasts a week.
++ February,
+- February || Mệnh đề "where..." mở bằng phẩy, phải đóng bằng phẩy.
+- February; || Chấm phẩy cắt chủ ngữ khỏi động từ celebrates.
+- February, it || Thừa chủ ngữ: The town... it celebrates.
+E Mệnh đề chèn "where the sun... February" cần phẩy hai đầu; động từ của the town là celebrates.
+#FSS E
+P Archaeologists working at the site last summer ______ a set of bone needles so fine that they could still be used to sew silk.
++ found
+- find || Last summer cần quá khứ.
+- have found || Hiện tại hoàn thành không đi với last summer.
+- finding || Không phải động từ chia; câu thiếu động từ chính.
+E "Last summer" đòi quá khứ đơn: found.
+#FSS M
+P The theater company, which performs in parks, train stations, and once even a swimming pool, ______ its audiences to follow the actors from place to place.
++ invites
+- invite || Chủ ngữ là company (số ít).
+- inviting || Câu thiếu động từ chính.
+- have invited || Số nhiều, không hợp với company.
+E Bỏ mệnh đề which: "The theater company invites".
+#FSS H
+P The biographer devotes three chapters to the years that the composer spent teaching in village schools, ______ that they shaped his music more deeply than his studies in Vienna did.
++ arguing
+- she argues || Tạo comma splice: hai mệnh đề độc lập nối bằng phẩy.
+- argues || Động từ chia thứ hai không có liên từ nối với devotes.
+- and arguing || And nối một động từ chia với một V-ing: không song song.
+E Cụm phân từ hiện tại sau dấu phẩy bổ nghĩa cho cả mệnh đề trước: arguing.
+#TRA E
+P The seeds of the coconut palm are among the largest in the world. They are also among the best sailors: a thick, light husk keeps them floating for months. ______ coconut palms grow on beaches across the tropics, even on islands that no person ever planted.
++ As a result,
+- In contrast, || Câu sau là kết quả, không đối lập.
+- For example, || Việc mọc khắp nơi là hệ quả, không phải ví dụ của việc nổi.
+- Nevertheless, || Không trái với câu trước.
+E Hạt trôi nổi được hàng tháng, NÊN dừa mọc ở nhiều bãi biển xa.
+#TRA M
+P Visitors often assume that the cathedral's stained glass has darkened with age. ______ most of the windows are lighter than they once were, for the grime of six centuries was cleaned away in the 1990s.
++ On the contrary,
+- Accordingly, || Câu sau bác bỏ, không phải kết quả.
+- In addition, || Không thêm ý cùng chiều.
+- By the same token, || Nghĩa là "cũng theo lẽ đó": cùng chiều, sai.
+E Người ta tưởng tối đi, thật ra sáng hơn: On the contrary.
+#TRA M
+P Whales make sounds that can travel hundreds of kilometers through the sea. The engines of cargo ships make sounds at nearly the same pitch, and the number of ships has grown many times over since 1950. ______ whales in busy waters have begun to call more loudly and to repeat themselves.
++ Perhaps in response,
+- On the other hand, || Không đối lập; đây là phản ứng của cá voi.
+- To begin with, || Không phải ý đầu tiên của một danh sách.
+- In other words, || Không diễn đạt lại câu trước.
+E Tàu ồn hơn, cá voi kêu to hơn: phản ứng (nói dè dặt) với tiếng ồn.
+#SYN M
+N Wangari Maathai was a Kenyan biologist.
+N In 1977, she founded the Green Belt Movement.
+N The movement paid rural women to plant trees.
+N The trees provided firewood and kept soil from washing away.
+N The movement has planted more than fifty million trees.
+Q The student wants to specify how the Green Belt Movement's trees helped rural communities. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The trees planted by the Green Belt Movement supplied firewood and prevented the loss of soil.
+- The Green Belt Movement, founded in 1977, has planted more than fifty million trees in Kenya. || Nêu số lượng, không nêu lợi ích.
+- Wangari Maathai, a Kenyan biologist, founded a movement that planted trees in rural areas. || Giới thiệu người sáng lập.
+- Rural women were paid by the Green Belt Movement, which was founded by Wangari Maathai. || Tiền công không phải là điều CÂY đem lại.
+E Mục tiêu: cây giúp gì. Ghi chú: có củi và giữ đất.
+#SYN M
+N Gothic cathedrals such as Chartres were built with pointed arches.
+N Romanesque churches were built with round arches.
+N A pointed arch sends more of the weight above it downward.
+N A round arch pushes more of the weight outward against the walls.
+N Romanesque churches needed thick walls with small windows.
+Q The student wants to contrast the way the two kinds of arches carry weight. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A round arch pushes much of the weight above it outward, whereas a pointed arch sends more of it downward.
+- Romanesque churches had round arches and thick walls, whereas Gothic cathedrals had arches that were pointed. || So hình dáng, không so cách chịu lực.
+- Because their arches were round, Romanesque churches needed thick walls and could have only small windows. || Chỉ nói một loại.
+- Gothic cathedrals, among them the cathedral at Chartres, were built with arches that were pointed, not round. || Không nói về trọng lượng.
+E "The way the two kinds of arches carry weight": ra ngoài và xuống dưới.

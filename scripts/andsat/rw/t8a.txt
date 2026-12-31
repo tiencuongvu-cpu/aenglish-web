@@ -1,0 +1,214 @@
+#WIC E
+P The fennec fox lives in the Sahara, where the sand can burn an animal's paws. Thick fur on the soles of its feet ______ the fox from the heat, so that it can hunt even on summer afternoons.
++ protects
+- distracts || Làm xao lãng: không hợp với lông dày ở bàn chân.
+- borrows || Mượn: vô nghĩa.
+- separates || Tách khỏi: không diễn tả đúng tác dụng che chở.
+E Lông dày ở lòng bàn chân giúp khỏi bỏng: bảo vệ, protects.
+#WIC M
+P When the first subway opened in Boston in 1897, newspapers predicted that passengers would find it gloomy and unhealthful. These fears soon ______. Within a few months more than a hundred thousand people were riding it each day.
++ faded
+- spread || Lan rộng: trái với số người đi tăng.
+- returned || Quay lại: chưa từng hết trước đó.
+- matured || Trưởng thành: không dùng cho nỗi sợ theo nghĩa này.
+E Hơn trăm nghìn người đi mỗi ngày: nỗi sợ tan dần, faded.
+#WIC M
+P The translator's footnotes are never dull. Where another scholar would give a date, she gives a story, and readers who skip the notes in order to follow the plot often find that they have missed the ______ part of the book.
++ liveliest
+- briefest || Ngắn nhất: đoạn nói ghi chú thú vị, không nói độ dài.
+- strictest || Nghiêm ngặt nhất: không hợp.
+- earliest || Sớm nhất: không liên quan.
+E "Never dull", kể chuyện: phần sống động nhất, liveliest.
+#WIC H
+P The mayor described the new tax as temporary, but few residents believed her. The last "temporary" tax, introduced to repair a single bridge, had ______ for thirty-one years after the bridge was finished.
++ persisted
+- wavered || Dao động: cần từ chỉ kéo dài.
+- receded || Rút lui, giảm đi: ngược.
+- elapsed || Trôi qua: dùng cho thời gian, không dùng cho thuế.
+E Còn kéo dài 31 năm: persisted.
+#WIC H
+P Early sound engineers regarded echo as a defect to be removed. By the 1950s, musicians had come to ______ it: they sang in stairwells, tiled bathrooms, and empty water tanks in search of exactly the effect that engineers had labored to suppress.
++ prize
+- simulate || Mô phỏng: họ tìm nơi có tiếng vang thật, không làm giả.
+- overlook || Bỏ qua: ngược.
+- diagnose || Chẩn đoán: thuộc về phía coi đó là lỗi.
+E Đi tìm đúng thứ kỹ sư muốn xóa: họ quý nó, prize (động từ).
+#TSP M
+P The following text is from Virginia Woolf's 1919 novel Night and Day. Here the door opened with considerable hesitation, and Mrs. Hilbery's head appeared, at first with an air of caution, but having made sure that she had admitted herself to the dining-room and not to some more unusual region, she came completely inside and seemed in no way taken aback by the sight she saw. She seemed, as usual, bound on some quest of her own which was interrupted pleasantly but strangely by running into one of those queer, unnecessary ceremonies that other people thought fit to indulge in.
+Q Which choice best states the main purpose of the text?
++ To portray a character whose mind is agreeably remote from what is happening around her
+- To show that a character disapproves of a gathering to which she had not been invited || "In no way taken aback", "pleasantly": không khó chịu.
+- To explain why a character has come to a room that she would normally have avoided || Bà không chắc mình đang vào phòng nào.
+- To suggest that a character is pretending not to notice that others are unhappy with her || Không có sự giả vờ hay bất mãn.
+E Bà vào nhầm mà chẳng ngạc nhiên, "as usual, bound on some quest of her own": đãng trí một cách dễ mến.
+#TSP M
+P Most trees that grow at the edge of the sea are killed by salt. Mangroves survive by several means. **Some species keep salt out altogether, filtering it at the root.** Others let it in and push it out again through their leaves, which glitter with crystals on dry days. Still others collect salt in old leaves and then drop them. No single method explains the success of the group; what its members share is a problem.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It describes the first of several ways in which a group of trees meets a challenge.
+- It explains why one species of mangrove is more successful than the others are. || Không so sánh loài nào thành công hơn.
+- It states a general rule to which the trees described in later sentences conform. || Các cây sau dùng cách KHÁC.
+- It corrects a mistaken belief about trees that grow at the edge of the sea. || Không có niềm tin sai nào được nêu.
+E "Some... Others... Still others": câu in đậm là cách đầu tiên trong ba cách.
+#CTC H
+P1 In a well-known experiment, office workers who were given plants for their desks finished more work in the following month than workers who were not. Greenery, the researchers concluded, refreshes the mind.
+P2 People who know that they have been chosen for a trial often work harder, whatever the trial may be. To learn what plants do, one would have to give the other workers something new as well: a lamp, perhaps, or a picture.
+Q Based on the texts, how would the author of Text 2 most likely explain the result described in Text 1?
++ The workers with plants may have been responding to the attention and not to the greenery.
+- The workers with plants may have been those who had already been finishing the most work. || Text 2 không nói về cách chọn người.
+- The workers without plants may have been less productive because they envied the others. || Không được nêu; Text 2 nói nhóm được chọn làm CHĂM hơn.
+- The workers without plants may have been given lamps and pictures that distracted them. || Đèn, tranh là đề xuất của Text 2, chưa có trong thí nghiệm.
+E Được chọn vào thử nghiệm là đủ để làm chăm hơn; muốn biết tác dụng của cây phải cho nhóm kia một món mới khác.
+#CID E
+P Harriet Quimby became the first woman to fly an airplane across the English Channel. She took off from Dover, England, before dawn on April 16, 1912, and steered through thick fog with only a compass to guide her. She landed safely on a French beach fifty-nine minutes later. Her feat received little notice in the newspapers, for the Titanic had sunk one day earlier.
+Q According to the text, why did Quimby's flight receive little notice?
++ Another event had captured the attention of the press.
+- Few people had seen her take off before it was light. || Có thật là trước bình minh, nhưng không phải lý do được nêu.
+- She had landed at some distance from where she meant to. || Không có thông tin.
+- Others had already flown across the English Channel. || Bài chỉ nói bà là phụ nữ đầu tiên, không nêu đây là lý do.
+E "For the Titanic had sunk one day earlier": báo chí bận đưa tin tàu Titanic.
+#CID M
+P The following text is from Elizabeth Gaskell's 1853 novel Cranford, which is set in a small English town. So everybody called upon Mrs. Fitz-Adam—everybody but Mrs. Jamieson, who used to show how honourable she was by never seeing Mrs. Fitz-Adam when they met at the Cranford parties. There would be only eight or ten ladies in the room, and Mrs. Fitz-Adam was the largest of all, and she invariably used to stand up when Mrs. Jamieson came in, and curtsey very low to her whenever she turned in her direction—so low, in fact, that I think Mrs. Jamieson must have looked at the wall above her, for she never moved a muscle of her face, no more than if she had not seen her. Still Mrs. Fitz-Adam persevered.
+Q Based on the text, how does Mrs. Fitz-Adam respond to being ignored by Mrs. Jamieson?
++ She goes on treating Mrs. Jamieson with conspicuous courtesy.
+- She avoids the parties that Mrs. Jamieson is likely to attend. || Bà vẫn có mặt ở các buổi tiệc.
+- She complains about Mrs. Jamieson to the other ladies present. || Không có lời phàn nàn.
+- She pretends that she has not noticed Mrs. Jamieson come in. || Chính bà Jamieson giả vờ không thấy.
+E Đứng dậy, cúi chào rất thấp, "still Mrs. Fitz-Adam persevered": tiếp tục chào hỏi lễ phép thấy rõ.
+#COT M
+P Historian Diego Salas argues that a sixteenth-century map of a South American coast was drawn from the reports of sailors and not, as its maker claimed, from his own voyage there.
+Q Which finding, if true, would most directly support Salas's argument?
++ The map shows harbors that could be seen from the sea in detail but leaves out towns that any visitor who had landed would have passed.
+- The map contains several errors that also appear in maps of the same coast that were drawn by other people more than fifty years later. || Bản đồ sau chép lại lỗi, không cho biết nguồn của bản này.
+- The mapmaker is known to have been a careful student of geography who had made several accurate maps of the coast of his own country. || Không liên quan tới việc ông có đi hay không.
+- The map is decorated with drawings of animals and plants, some of which are found along the coast and some of which are imaginary. || Trang trí không cho biết nguồn.
+E Biết rõ thứ nhìn từ biển, thiếu thứ thấy khi lên bờ: dấu vết của lời kể thủy thủ.
+#COT H
+P The Awakening is an 1899 novel by Kate Chopin. A student claims that the novel presents Edna Pontellier, its main character, as uncomfortable with the openness of the people among whom she is spending the summer, though they themselves think nothing of it.
+Q Which quotation from The Awakening most effectively illustrates the student's claim?
++ "She felt moved to read the book in secret and solitude, though none of the others had done so—to hide it from view at the sound of approaching footsteps."
+- "They all knew each other, and felt like one large family, among whom existed the most amicable relations." || Tả quan hệ của họ, không nói Edna khó chịu.
+- "She discovered that he interested her, though she realized that he might not interest her long" || Nói về cha cô, không phải sự cởi mở của người khác.
+- "But as she sat there amid her guests, she felt the old ennui overtaking her; the hopelessness which so often assailed her" || Nỗi chán chường, không phải ngại sự cởi mở.
+E Cô giấu cuốn sách, trong khi không ai khác làm vậy: cô ngại, họ coi là bình thường.
+#COQ M
+G bar
+T Percent of Adults Who Visited a Library in the Past Year
+R Age|For books|For other services
+R 18–29|28|41
+R 30–49|37|35
+R 50 and over|46|22
+P Libraries today lend tools, run classes, and offer quiet rooms for work. A survey asked adults whether they had visited a library for books or for other services such as these. The two kinds of visit follow opposite patterns across age groups: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ from the youngest group to the oldest, visits for books rise from 28% to 46%, while visits for other services fall from 41% to 22%.
+- among adults aged 30 to 49, 37% visited for books and 35% for other services, so that the two kinds of visit were almost equally common. || Chỉ một nhóm tuổi, không cho thấy xu hướng.
+- adults aged 50 and over were the most likely to visit a library for books, with 46% of them doing so at least once in the past year. || Chỉ nêu một nửa của hai xu hướng.
+- in the youngest group, 41% visited for other services, a larger share than visited for that purpose in either of the other two groups. || Thiếu xu hướng của việc mượn sách.
+E "Opposite patterns across age groups": một đường tăng (28 lên 46), một đường giảm (41 xuống 22).
+#INF M
+P In the 1800s, cotton cloth from Manchester was sold in West Africa. Letters from merchants there complained that whole shipments had gone unsold because the patterns were wrong: a stripe was too wide, or a red was too dull. The factories hired artists to study cloth woven in West Africa and changed their designs accordingly, sometimes several times in one year. The common picture of African buyers accepting whatever Europe sent them is therefore misleading, since ______
++ the preferences of the buyers shaped what the factories produced.
+- West African weavers had stopped making cloth of their own. || Họ vẫn dệt; họa sĩ còn đi nghiên cứu vải đó.
+- the merchants in West Africa refused to sell striped cloth. || Chỉ là sọc quá rộng, không phải từ chối vải sọc.
+- the factories in Manchester made cloth only for export. || Không có thông tin.
+E Không vừa ý thì không mua, nhà máy phải đổi mẫu theo: người mua quyết định sản phẩm.
+#INF H
+P A bird's egg must be strong enough to bear the weight of a parent and weak enough for a chick to break. Measuring the shells of one species, researchers found that they were strongest on the day that they were laid. During the weeks that follow, the growing chick draws calcium from the shell to build its bones. The arrangement is an elegant one: the very process that makes the chick strong enough to hatch ______
++ also makes the shell easier for it to break.
+- also makes the shell better able to bear a parent. || Ngược: vỏ mất canxi thì yếu đi.
+- keeps the parent from sitting on the egg too long. || Không có thông tin.
+- leaves the chick with too little calcium to grow. || Chim non lấy canxi để xây xương, tức là có đủ.
+E Lấy canxi từ vỏ: xương chắc lên, vỏ mỏng đi. Một quá trình, hai lợi ích.
+#BOU E
+P Horseshoe crabs have changed very little in four hundred million ______ their relatives the spiders and scorpions, by contrast, have taken on thousands of different forms.
++ years;
+- years, || Comma splice.
+- years || Hai câu dính liền.
+- years, while, || Dấu phẩy thừa sau while.
+E Hai mệnh đề độc lập, "by contrast" không phải liên từ: chấm phẩy.
+#BOU M
+P Chef Leah Chase, who fed civil rights leaders in the upstairs room of her New Orleans ______ believed that people could settle almost any argument over a bowl of gumbo.
++ restaurant,
+- restaurant || Mệnh đề who mở bằng phẩy phải đóng bằng phẩy.
+- restaurant; || Chấm phẩy cắt chủ ngữ khỏi động từ believed.
+- restaurant and || And không nối được phần chèn với động từ chính.
+E "Who fed... restaurant" là phần chèn, cần phẩy hai đầu.
+#BOU M
+P To keep the beams of the old temple from rotting, the monks coat them each spring with persimmon ______ is said to have been used there since the temple was founded.
++ juice, which
+- juice, it || Comma splice: "it is said" là mệnh đề độc lập.
+- juice which, || Dấu phẩy đặt sai chỗ.
+- juice; which || Mệnh đề which không đứng sau chấm phẩy.
+E Mệnh đề which bổ sung: phẩy đứng trước which.
+#BOU H
+P The judges could not agree on which of the two essays was ______ so they did something that no one in the history of the contest had done before: they gave the prize to neither.
++ better,
+- better || Hai mệnh đề độc lập nối bằng so cần dấu phẩy.
+- better; and || "And so" sau chấm phẩy để lại "and so they did" chồng liên từ: "; and so".
+- better: || Hai chấm trước liên từ so là sai.
+E Hai mệnh đề độc lập + so: dấu phẩy trước so.
+#FSS E
+P Last winter a family of foxes ______ a den beneath the stage of the outdoor theater, and the actors have been careful to speak softly ever since.
++ dug
+- digs || Last winter cần quá khứ.
+- has dug || Hiện tại hoàn thành không đi với last winter.
+- digging || Không phải động từ chia.
+E "Last winter": quá khứ đơn, dug.
+#FSS M
+P The paintings in the cave are older than ______ in any other cave in the region, and they show animals that no longer live there.
++ those
+- that || Số ít, trong khi paintings là số nhiều.
+- them || Them không thể có cụm "in any other cave" bổ nghĩa theo chuẩn.
+- it || Số ít.
+E Thay cho "the paintings" (số nhiều) và có cụm bổ nghĩa theo sau: those.
+#FSS H
+P The architect wanted a house that would be cool in summer, warm in winter, and ______ at any time of year.
++ inexpensive to maintain
+- it would be inexpensive to maintain || Chen cả một mệnh đề vào danh sách tính từ.
+- to maintain it inexpensively || Động từ nguyên mẫu, không song song với cool, warm.
+- maintaining it inexpensively || V-ing, không song song.
+E Danh sách tính từ song song: cool, warm, and inexpensive.
+#TRA E
+P Mushrooms are often sold beside vegetables, and cooks treat them as one. ______ they are not plants at all. They belong to the fungi, a group more closely related to animals.
++ In reality,
+- As a result, || Cách bán hàng không quyết định bản chất.
+- Similarly, || Câu sau bác bỏ.
+- For instance, || Không phải ví dụ.
+E Vẻ ngoài và sự thật: In reality.
+#TRA M
+P Potters in the village fire their bowls in open pits, where the temperature is impossible to control exactly. Some bowls crack, and others come out streaked with black. ______ no two bowls are alike, which is just what collectors like about them.
++ Inevitably,
+- Nonetheless, || Lửa không kiểm soát được thì bát khác nhau là tất nhiên, không phải bất chấp.
+- In comparison, || Không so sánh với thứ gì khác.
+- Previously, || Không nói về thời gian trước đó.
+E Lửa không đều thì tất yếu bát nào cũng khác: Inevitably.
+#TRA M
+P Studies of twins have been used to argue that musical talent is inherited. Twins, though, usually share a home, a piano, and a teacher. ______ the studies may tell us as much about upbringing as about genes.
++ Thus
+- Besides || Câu sau là kết luận, không phải ý thêm.
+- Instead || Không thay thế điều gì.
+- Meanwhile || Không có hai việc cùng lúc.
+E Vì cùng nhà, cùng thầy, NÊN không tách được gen và môi trường: Thus.
+#SYN M
+N Mary Golda Ross was a member of the Cherokee Nation.
+N She became the first known Native American woman engineer.
+N In 1942, she was hired by the Lockheed aircraft company.
+N She later helped to write a NASA handbook on travel to Mars and Venus.
+N Much of her work is still secret.
+Q The student wants to make and support a generalization about Ross's career. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Ross was a pioneer in more than one field: the first known Native American woman engineer, she also helped to write a NASA handbook on travel to other planets.
+- Ross, who was a member of the Cherokee Nation, was hired by the Lockheed aircraft company in 1942, and she later helped to write a handbook for NASA. || Chỉ liệt kê sự kiện, không khái quát.
+- Although much of Ross's work is still secret, it is known that she was hired by Lockheed in 1942 and that she was a member of the Cherokee Nation. || Không có nhận định khái quát về sự nghiệp.
+- Ross's career was a remarkable one, and it will be better understood in the future, when the work that she did in secret has been made known to the public. || Có khái quát nhưng không có bằng chứng.
+E "Make and support a generalization": nhận định (người tiên phong) + hai bằng chứng.
+#SYN M
+N Peat is partly decayed plant matter that builds up in wet ground.
+N It forms at a rate of about one millimeter per year.
+N For centuries, people have cut peat and burned it for heat.
+N Peatlands cover about three percent of Earth's land.
+N They hold more carbon than all of the world's forests do.
+Q The student wants to emphasize the importance of peatlands relative to their size. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Peatlands cover only about three percent of Earth's land but hold more carbon than all of the world's forests.
+- Peat, which people have burned for heat for centuries, forms in wet ground at a rate of about one millimeter per year. || Không nói diện tích hay tầm quan trọng.
+- Peatlands, which are found in wet ground, are made of plant matter that has only partly decayed over many centuries. || Chỉ định nghĩa.
+- Covering about three percent of Earth's land, peatlands have for centuries been a source of the peat that people burn. || Có diện tích nhưng không cho thấy sự quan trọng vượt trội.
+E "Relative to their size": nhỏ (3%) nhưng chứa nhiều carbon hơn mọi khu rừng.

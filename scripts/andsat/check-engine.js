@@ -23,3 +23,8 @@ const used=m=>new Set(m.map(i=>i.split('.')[1])),sum=L=>E.hash(L.map(s=>{const m
 const old=sum([...Array(8).keys()].map(i=>101+i).concat([...Array(30).keys()].map(i=>201+i))),hard=sum([109,110,111,112]);let ok=old===2786576783&&hard===1123801307;
 for(const k of E.mocks().map(s=>+s.slice(1))){const m=E.buildMath(100+k,1),h=E.buildMath(100+k,'H',used(m)),want=E.hardMock(k)?'4,8,8,2|0,2,10,10':'8,9,5,0|';if(!(mix(m)+'|'+mix(h)).startsWith(want)){console.log('mix',k,mix(m),mix(h));ok=false}}
 if(!ok){console.log('MOCK MATH CHANGED',old,hard);process.exitCode=1}else console.log('mock math ok')}
+
+/* nothing that is live may change: compare with the fingerprints saved when each test or bank release was added (mock-math.js adds new ones) */
+{const old=require('./mock-hash.json'),now=E.fingerprints(),K=Object.keys({...old,...now}),ch=K.filter(k=>old[k]!==now[k]);
+for(const k of E.mocks().map(s=>+s.slice(1)))if(k>=E.mockMath.FIRST&&!E.mockMath.table[k])ch.push('test '+k+' has no fixed math: run mock-math.js');
+if(ch.length){console.log('LIVE TESTS OR CODES CHANGED',ch.join(' '));process.exitCode=1}else console.log('fingerprints ok',K.length)}

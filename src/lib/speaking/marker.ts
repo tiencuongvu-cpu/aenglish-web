@@ -191,7 +191,8 @@ async function scoreWith(prov: ExProvider, system: string, user: string, wait: b
  * How the examiners' marks become the final bands (Aenglish marking standard, "How the final band is built").
  * Pure, so scripts/check-ai-marking.ts can replay stored marks through exactly the same rules.
  * 1. Each examiner's usual lean (speakingLean) is taken off Fluency, Vocabulary and Grammar.
- * 2. Two examiners: their mean; three (only when the first two disagree a lot): the middle mark.
+ * 2. Two examiners: their mean; three (only when the first two disagree a lot): the middle mark. x.75 or more gives
+ *    the band above, and the overall band is the average of the four whole bands the student sees.
  * 3. Measured timing can lower Fluency (fluencyLimits). 4. A performance with words keeps at least Band 1.
  */
 export function combineSpeakingMarks(counted: { model: string; bands: Record<SpeakCriterion, number> }[], answers: SpokenAnswer[]) {
@@ -208,8 +209,8 @@ export function combineSpeakingMarks(counted: { model: string; bands: Record<Spe
   const lim = fluencyLimits(answers);
   const limited = lim && c.mean.fc > lim.fc ? lim : null;
   const mean = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, Math.max(minBand, limited && k === "fc" ? limited.fc : c.mean[k])])) as Record<SpeakCriterion, number>;
-  const bands = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, Math.max(minBand, Math.floor((limited && k === "fc" ? Math.min(c.mean.fc, limited.fc) : c.mean[k]) + 1e-9))])) as Record<SpeakCriterion, number>;
-  return { bands, overall: Math.max(minBand, overall(mean)), mean, adjusted, plain, c, limited, leans };
+  const bands = Object.fromEntries(SPEAK_CRITERIA.map((k) => [k, Math.max(minBand, Math.floor((limited && k === "fc" ? Math.min(c.mean.fc, limited.fc) : c.mean[k]) + 0.25 + 1e-9))])) as Record<SpeakCriterion, number>;
+  return { bands, overall: Math.max(minBand, overall(bands)), mean, adjusted, plain, c, limited, leans };
 }
 
 /**

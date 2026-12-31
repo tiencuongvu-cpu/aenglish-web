@@ -5,6 +5,7 @@
  * Vu, 14 Dec 2026. The teacher drafts with AI, edits, saves; the student sees it on the attempt page
  * and in My work. Optional email to the student.
  */
+import { criteriaBand } from "@/lib/ielts-rounding";
 import { revalidatePath } from "next/cache";
 import { DEMO } from "@/lib/demo/mode";
 import { draftFeedback, emailDailyLimit, practiceFeedbackEmail, sendClassEmail } from "@/lib/class-work";
@@ -126,7 +127,7 @@ export async function saveTeacherScores(kind: string, id: string, _prev: unknown
   if (!clear && vals.some((v) => !Number.isInteger(v) || v < 0 || v > 9)) return { error: "Each band is a whole number from 0 to 9." };
   const scores = clear
     ? null
-    : { ...Object.fromEntries(keys.map((c, i) => [c, vals[i]])), overall: Math.floor((vals.reduce((s, v) => s + v, 0) / 4) * 2) / 2 };
+    : { ...Object.fromEntries(keys.map((c, i) => [c, vals[i]])), overall: criteriaBand(vals) };
   const { error } = await createAdminClient()
     .from(TABLE[k as Kind])
     .update({ teacher_scores: scores, teacher_scores_by: scores ? ctx.userId : null, teacher_scores_at: scores ? new Date().toISOString() : null })

@@ -1,3 +1,4 @@
+import { writingBand } from "@/lib/ielts-rounding";
 import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import { BandPill, CRIT_STYLE, WritingShell, WritingTabs } from "@/components/writing/parts";
@@ -72,8 +73,9 @@ export default async function WritingProgress() {
   const critAvg = (xs: Row[], c: Criterion) => avg(lastN(xs).map((r) => Number(r[c] ?? 0)));
   const est1 = avg(lastN(t1).map((r) => Number(r.overall)));
   const est2 = avg(lastN(t2).map((r) => Number(r.overall)));
-  // IELTS: Task 2 counts twice as much as Task 1.
-  const writing = est1 != null && est2 != null ? Math.round(((est1 + 2 * est2) / 3) * 2) / 2 : null;
+  // IELTS: Task 2 counts twice as much as Task 1. Worked out from the exact averages, rounded once.
+  const exact = (xs: Row[]) => lastN(xs).reduce((s, r) => s + Number(r.overall), 0) / Math.max(1, lastN(xs).length);
+  const writing = est1 != null && est2 != null ? writingBand(exact(t1), exact(t2)) : null;
   const all = [...rows].reverse();
   const weakest = (xs: Row[]) => {
     const scored = CRITERIA.map((c) => [c, critAvg(xs, c)] as const).filter(([, v]) => v != null);

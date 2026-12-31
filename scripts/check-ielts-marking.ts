@@ -7,6 +7,7 @@
 import { LISTENING_TESTS, READING_TESTS } from "../src/lib/ielts-tests/index";
 import { bandFor, keyOf, markTest } from "../src/lib/ielts-tests/marking";
 import { canon, gapAnswerOk, withinLimit } from "../src/lib/ielts-tests/answer-rules";
+import { criteriaBand } from "../src/lib/ielts-rounding";
 import { overallBand, writingBand } from "../src/lib/ielts-tests/mock";
 import type { Answers, ReadingTest, Section, Test } from "../src/lib/ielts-tests/types";
 import { createJiti } from "jiti";
@@ -156,6 +157,11 @@ ok(overallBand(6, 6.5, 6, 6) === 6, "6.125 should round to 6");
 ok(overallBand(6.5, 7, 6.5, 6) === 6.5, "6.5 stays 6.5");
 ok(overallBand(8, 8.5, 7, 7.5) === 8, "7.75 should round to 8");
 ok(writingBand(6, 7) === 6.5, "Writing: Task 2 counts double");
+ok(writingBand(6.5, 7) === 7 && writingBand(7, 6) === 6.5, "Writing: weighted average to the nearest half band");
+ok(criteriaBand([8, 8, 8, 8]) === 8 && criteriaBand([6, 6, 6, 7]) === 6 && criteriaBand([7, 7, 7, 6]) === 6.5 && criteriaBand([6, 6, 7, 7]) === 6.5, "criteria average goes down to the half band");
+// Anchors printed by ielts.org ("IELTS scoring in detail").
+for (const [skill, raw, band] of [["listening", 16, 5], ["listening", 23, 6], ["listening", 30, 7], ["listening", 35, 8], ["reading", 15, 5], ["reading", 23, 6], ["reading", 30, 7], ["reading", 35, 8]] as const)
+  ok(bandFor(skill, raw) === band, `${skill} ${raw}/40 should be Band ${band}`);
 
 if (problems.length) {
   console.log(problems.join("\n"));

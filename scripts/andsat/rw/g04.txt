@@ -1,0 +1,42 @@
+#BOU E
+P Sea otters eat sea urchins, which graze on the roots of ______ where otters have disappeared, whole underwater forests have been reduced to bare rock.
++ kelp;
+- kelp, || Hai câu hoàn chỉnh nối chỉ bằng dấu phẩy: comma splice, lỗi số một.
+- kelp || Hai câu dính liền không dấu: run-on.
+- kelp, which || Thêm which thì phần sau "which where otters..." không thành mệnh đề đúng.
+E Trước: Sea otters eat... kelp (câu đủ). Sau: where otters have disappeared, whole forests have been reduced (câu đủ). Câu + câu: chấm phẩy.
+#BOU M
+P The first settlers of the island brought dogs, chickens, and a starchy root called ______ pigs did not arrive until several centuries later.
++ taro, but
+- taro, || Comma splice: phần sau "pigs did not arrive" là câu đủ.
+- taro but, || Dấu phẩy phải đứng TRƯỚC liên từ, không đứng sau.
+- taro but; || Không bao giờ đặt chấm phẩy ngay sau liên từ.
+E Câu + câu nối bằng liên từ FANBOYS: dấu phẩy + but.
+#BOU M
+P Marie Tharp turned thousands of depth soundings into a map of the Atlantic ______ showed a deep valley running along the crest of an underwater mountain range.
++ floor. It
+- floor, it || Comma splice.
+- floor it || Hai câu dính liền.
+- floor; and it || Đã có "and" thì dùng dấu phẩy, không dùng chấm phẩy trong trường hợp đơn giản này.
+E "It showed a deep valley" là câu đủ, nên phải tách bằng dấu chấm (hoặc chấm phẩy).
+#BOU H
+P The composer finished the score in a rented room above a bakery, working at night, when the ovens kept the building ______ the manuscript still bears a dusting of what appears to be flour.
++ warm;
+- warm, || Trước đó có nhiều dấu phẩy nên thêm một dấu phẩy nghe rất tự nhiên, nhưng "the manuscript still bears" mở ra câu mới: comma splice.
+- warm || Run-on.
+- warm, where || "Where" không có nghĩa khi theo sau là "the manuscript still bears"; không có nơi chốn nào được nói tới.
+E Lõi câu một: The composer finished the score... Lõi câu hai: the manuscript still bears a dusting... Hai câu đủ, dùng chấm phẩy.
+#BOU H
+P Whether the statue was moved to protect it from floods or simply to make room for a road ______ either way, its original foundation now lies beneath a parking lot.
++ is unclear;
+- is unclear, || Comma splice: "its original foundation now lies..." là câu đủ.
+- unclear; || Chủ ngữ "Whether..." chưa có động từ chính nên bên trái chưa phải câu đủ.
+- being unclear, || Cũng thiếu động từ chia cho mệnh đề "Whether...".
+E "Whether A or B is unclear" mới là câu đủ. Câu + câu: chấm phẩy. Câu này kiểm tra hai việc cùng lúc: động từ và ranh giới.
+#BOU M
+P Fireflies in a single tree may begin the evening flashing at ______ within an hour, however, thousands of them are blinking in unison.
++ random;
+- random, || Comma splice. "However" nằm giữa câu hai, không nối được hai câu.
+- random || Run-on.
+- random, so || So + however mâu thuẫn, và quan hệ ở đây là tương phản.
+E Câu hai: "within an hour, however, thousands ... are blinking" là câu đủ. Từ "however" chen giữa không thay đổi điều đó.

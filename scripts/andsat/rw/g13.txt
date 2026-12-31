@@ -1,0 +1,35 @@
+#FSS E
+P The island has only one river, and until a survey in 1951 the ______ source was known only to the goatherds who grazed their animals beside it.
++ river's
+- rivers || Thiếu sở hữu cách: source của river.
+- rivers' || Sở hữu của nhiều con sông, nhưng đề nói "only one river".
+- rivers's || Cách viết này không tồn tại.
+E Một con sông, sở hữu: river's.
+#FSS M
+P The two ______ findings, published a week apart, contradicted each other on nearly every point.
++ laboratories'
+- laboratory's || "Two" đòi số nhiều.
+- laboratories || Thiếu sở hữu cách trước "findings".
+- laboratorys' || Số nhiều của laboratory là laboratories.
+E Hai phòng thí nghiệm, sở hữu: laboratories'.
+#FSS M
+P The ______ show scenes from daily life: a woman mending a net, two boys arguing over a kite, a dog asleep in a doorway.
++ chapel's walls
+- chapels walls || Thiếu sở hữu cách.
+- chapel's wall's || "Walls" chỉ là số nhiều, không sở hữu gì. Động từ "show" theo ngay sau.
+- chapels' wall's || Sai cả hai chỗ.
+E Hỏi hai câu riêng: chapel sở hữu walls (có dấu phẩy trên); walls không sở hữu gì (không dấu).
+#FSS M
+P Fire ants survive floods by linking their legs to form living rafts. When ______ nests fill with water, thousands of workers assemble around the queen in under two minutes.
++ their
+- there || There chỉ nơi chốn.
+- they're || They're = they are.
+- its || Số ít, không thay được cho "fire ants".
+E Fire ants → their nests.
+#FSS H
+P The archive's newest collection consists of several ______ diaries, all written in the 1890s by schoolteachers on the northern plains.
++ women's
+- womens' || Women đã là số nhiều; thêm 's, không thêm s'.
+- woman's || "Several ... all written by schoolteachers" cho thấy nhiều người.
+- womens || Không có từ này.
+E Danh từ số nhiều bất quy tắc (women, children, people) thêm 's như số ít.

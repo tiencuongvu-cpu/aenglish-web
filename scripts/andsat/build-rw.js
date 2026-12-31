@@ -11,7 +11,7 @@ for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort()){const s
   const key=(q.p||q.p1||q.notes[0]);if(seen.has(key))err.push(id+' dup of '+seen.get(key));seen.set(key,id);
   /* deterministic shuffle, spread keys evenly */ let h=0;for(const c of id+q.ch[0].t)h=h*31+c.charCodeAt(0)|0;h>>>=0;if(i%4===0){perm=[0,1,2,3];for(let z=3;z>0;z--){const y=(h>>>(z*3))%(z+1);[perm[z],perm[y]]=[perm[y],perm[z]]}}const tgt=perm[i%4];const wrong=q.ch.slice(1);if(h>>>3&1)wrong.reverse();if(h>>>4&1)wrong.push(wrong.shift());const ch=wrong.slice();ch.splice(tgt,0,q.ch[0]);q.ans=tgt;q.choices=ch;delete q.ch;
   out[set].push(q)})}
-const all=Object.values(out).flat();fs.writeFileSync(path.join(__dirname,'../../public/andsat/data/rw.json'),JSON.stringify(all).replace(/\},\{"id"/g,'},\n{"id"'));
+const all=Object.values(out).flat();const mq=require('./build-math-q.js')(err);fs.writeFileSync(path.join(__dirname,'../../public/andsat/data/rw.json'),JSON.stringify(all.concat(mq)).replace(/\},\{"id"/g,'},\n{"id"'));
 const c={};all.forEach(q=>{const k=q.skill;c[k]=c[k]||{E:0,M:0,H:0,X:0};c[k][q.d]++});const k=[0,0,0,0];all.forEach(q=>k[q.ans]++);
 const lng=all.filter(q=>q.choices[q.ans].t.length>25);const uniqL=q=>{const L=q.choices.map(x=>x.t.length),a=L[q.ans];return L.every((v,i)=>i===q.ans||v<a)};const len=lng.filter(uniqL).length+'/'+lng.length;
-if(err.length)process.exitCode=1;console.log('total',all.length,Object.entries(out).map(([k,v])=>k+':'+v.length).join(' '),'keys',k,'longest=correct',len);console.table(c);console.log(err);
+if(err.length)process.exitCode=1;console.log('total',all.length,Object.entries(out).map(([k,v])=>k+':'+v.length).join(' '),'keys',k,'longest=correct',len);console.table(c);console.log('book math questions',mq.length);console.log(err);

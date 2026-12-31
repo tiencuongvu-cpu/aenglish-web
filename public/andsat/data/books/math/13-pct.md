@@ -14,7 +14,7 @@ Giá sau khi giảm 30% là 168. Giá gốc: $168 \div 0{,}7 = 240$. **Không** 
 Nhân các số nhân: tăng 50% rồi giảm 25% là $1{,}5 \cdot 0{,}75 = 1{,}125$, tức tăng 12,5%. Không bao giờ cộng phần trăm.
 ## Phần trăm thay đổi
 $\frac{\text{mới} - \text{cũ}}{\text{cũ}} \cdot 100$. Mẫu số luôn là số **cũ**, số đứng sau chữ *from*.
-> think Trước khi tính, hỏi "phần trăm **của cái gì**?". Cùng là 20% mà của 100 khác với của 120. Chín phần mười lỗi phần trăm là lỗi chọn nhầm gốc.
+> think Trước khi tính, hỏi "phần trăm **của cái gì**?". Cùng là 20% mà của 100 khác với của 120. Phần lớn lỗi phần trăm là do chọn nhầm gốc.
 ## Chuỗi a, b, c
 "$a$ is 140% of $b$, and $b$ is 70% less than $c$": $a = 1{,}4b$, $b = 0{,}3c$, nên $a = 0{,}42c$. Có thể đặt $c = 100$ rồi tính ra số.
 > vn "Percent" và "percentage points" khác nhau. Lãi suất từ 4% lên 5% là tăng 1 percentage point, nhưng tăng 25 percent.

@@ -85,4 +85,4 @@
 - w is 250% of z => $w = 2{,}5z$
 - r is 250% greater than z => $r = 3{,}5z$ || Phải cộng thêm chính $z$.
 - The ratio of cats to dogs is 3 to 5, and there are 40 animals. => $3k + 5k = 40$
-> tip Mỗi ngày đọc to 10 dòng và viết ký hiệu mà không nhìn cột phải. Khi bảng này thành phản xạ, bạn tiết kiệm 5 phút cho mỗi module.
+> tip Mỗi ngày đọc to 10 dòng và viết ký hiệu mà không nhìn cột phải. Khi bảng này thành phản xạ, bạn đọc đề nhanh hơn hẳn.

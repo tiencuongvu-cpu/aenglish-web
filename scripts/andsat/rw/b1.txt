@@ -12,13 +12,13 @@ Q Which choice best describes the function of the final sentence in the text as 
 + It offers evidence that corrects an impression created by the source discussed earlier.
 - It gives further examples of the unusual ingredients that the collection calls for. || Cải bắp, đậu lăng là đồ thường ngày, đối lập với hồng hạc.
 - It explains why the collection's authors chose to leave out certain dishes. || Không có lý do nào của tác giả sách nấu ăn được nêu.
-- It questions whether rubbish pits can tell historians anything about cooking. || Ngược: tác giả dùng hố rác làm bằng chứng.
+- It questions whether rubbish pits can tell historians anything reliable about ordinary cooking. || Ngược: tác giả dùng hố rác làm bằng chứng.
 E "Reading it, one might suppose..." dựng lên một ấn tượng sai. Câu cuối "tell another story" đưa bằng chứng sửa lại.
 #TSP H
 P The following text is adapted from a novel. Mr. Alder had lived beside the station for thirty-one years and claimed no longer to hear the trains. He mentioned this to every visitor. He would raise one finger as the 4:15 went by, shaking the cups on their hooks, and say, "There, you see? Not a thing." If a train was late, he grew restless, went to the window, and asked his wife whether the clock had stopped.
 Q Which choice best describes the main purpose of the text?
 + To suggest through a character's behavior that his claim about himself is untrue
-- To show how long residence near a station can damage a person's hearing || Đọc theo nghĩa đen lời ông nói.
+- To show how long residence near a busy railway station can damage a person's hearing || Đọc theo nghĩa đen lời ông nói.
 - To explain why a character's wife has become tired of his visitors || Người vợ chỉ được hỏi giờ, không bày tỏ gì.
 - To illustrate a character's gradual acceptance of a noisy environment || Không có tiến trình; ông vẫn bồn chồn khi tàu trễ.
 E Ông nói không nghe thấy tàu, nhưng giơ ngón tay đúng lúc tàu qua và bứt rứt khi tàu trễ. Hành động phủ nhận lời nói.
@@ -28,7 +28,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 + It exposes the premise on which the preceding argument depends so that it can be challenged.
 - It restates the conclusion of the preceding argument in simpler terms for general readers. || Nó không nhắc lại kết luận (scarf là lãng phí) mà chỉ ra giả định bên dưới.
 - It concedes that the preceding argument is correct when the gift in question is clothing. || Không có nhượng bộ nào.
-- It introduces an example that anthropologists have used to support the preceding argument. || Nhà nhân học phản bác lập luận đó, và câu này không phải ví dụ.
+- It introduces an example that some anthropologists have used in order to support the preceding argument. || Nhà nhân học phản bác lập luận đó, và câu này không phải ví dụ.
 E "Assumes" là chữ khóa: câu này lôi ra giả định ngầm (món quà là vật). Câu sau bác giả định đó (món quà là bằng chứng đã nghĩ tới nhau).
 #TSP M
 P In 1973 the city of Porto Vell set out to count its street dogs. Volunteers walked every block on a single Sunday and reported 4,100 animals. The following Sunday, a second group walked the same blocks and reported 2,600. Nothing had happened to the dogs. The first count had been held on a market day.
@@ -52,7 +52,7 @@ P1 The painted caves of the river valley lie so deep underground that no dayligh
 P2 Paint survives best where air and light do not disturb it. If people of the period also painted on cliffs, shelters, and hides, as traces at a few sites suggest, nearly all of that work would have been lost, leaving the deep caves to stand for a practice that may once have been everywhere.
 Q Based on the texts, the author of Text 2 would most likely say that the conclusion in Text 1
 + mistakes where paintings have been preserved for where people chose to paint.
-- overlooks the difficulty of making paint that would last in a damp cave. || Text 2 không bàn về cách làm sơn trong hang ẩm.
+- overlooks the difficulty of making a paint that would last for long in a damp cave. || Text 2 không bàn về cách làm sơn trong hang ẩm.
 - gives too much weight to paintings found on cliffs and in shelters. || Text 1 không nhắc tới tranh trên vách đá.
 - fails to consider that some caves may once have been open to daylight. || Text 2 không đưa ra khả năng này.
 E Text 1: tranh ở sâu, vậy người xưa CHỌN vẽ ở sâu. Text 2: ta chỉ THẤY tranh ở sâu vì chỗ khác đã mất. Đây là lỗi nhầm cái còn lại với cái từng có.
@@ -187,7 +187,7 @@ E Bản thảo sạch, giấy đắt, nhiều bảng sáp xóa được: việc 
 P Visitors to a science museum were asked to rate how well they understood how a zipper works. Most gave themselves high marks. They were then asked to write a step-by-step explanation, and few could finish one. Asked to rate themselves again, nearly all lowered their scores. Visitors who were merely given time to think, without writing, did not change their scores. The results suggest that people ______
 + may not discover the limits of their understanding until they try to explain something.
 - understand everyday objects less well than they understand unfamiliar ones. || Không có so sánh với vật lạ.
-- become more modest about their knowledge when given enough time to reflect. || Nhóm chỉ suy nghĩ không đổi điểm: trái ngược.
+- become more modest about their own knowledge when they are given enough time to reflect. || Nhóm chỉ suy nghĩ không đổi điểm: trái ngược.
 - lose confidence whenever researchers ask them the same question twice. || Nhóm suy nghĩ cũng được hỏi hai lần mà không đổi.
 E Nhóm so sánh rất quan trọng: chỉ nghĩ thì không đổi, phải viết lời giải thích mới nhận ra mình hiểu ít.
 #INF H

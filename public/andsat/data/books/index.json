@@ -757,5 +757,137 @@
     "d": "Đúng số câu và thời gian của một module thật"
    }
   ]
+ },
+ {
+  "id": "x",
+  "t": "Intensive 1600",
+  "s": "Câu cực khó và cách nghĩ",
+  "g": "1600",
+  "who": "Sách chính của khóa 1600.",
+  "d": "Những câu phân loại 1500 và 1600: mỗi câu có phần cách nghĩ, lời giải và lý do đáp án á quân vẫn thua.",
+  "q": 192,
+  "pdf": "",
+  "mb": 0,
+  "ch": [
+   {
+    "n": "01",
+    "f": "01-khoang-cach.md",
+    "t": "From 1500 to 1600",
+    "p": "Part 1: Tư duy của điểm tuyệt đối",
+    "d": "100 điểm cuối không nằm ở kiến thức mới mà ở độ chính xác khi suy nghĩ"
+   },
+   {
+    "n": "02",
+    "f": "02-doc-giong.md",
+    "t": "Reading tone, irony, and restraint",
+    "p": "Part 1: Tư duy của điểm tuyệt đối",
+    "d": "Đoạn khó không khó vì từ mà vì người viết không nói thẳng"
+   },
+   {
+    "n": "03",
+    "f": "03-wic.md",
+    "t": "Words in Context at the top level",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Khi cả bốn từ đều hợp chủ đề, chỉ logic của câu quyết định"
+   },
+   {
+    "n": "04",
+    "f": "04-tsp.md",
+    "t": "Purpose and structure when the text turns twice",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Nêu ý, bác lại, rồi bác cả lời bác"
+   },
+   {
+    "n": "05",
+    "f": "05-ctc.md",
+    "t": "Two texts, one precise disagreement",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Hai tác giả đồng ý nhiều hơn bạn tưởng. Điểm nằm ở chỗ họ rẽ nhau"
+   },
+   {
+    "n": "06",
+    "f": "06-cid.md",
+    "t": "Central ideas behind images",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Bỏ hình ảnh đi, tác giả đang nói một điều rất đơn giản"
+   },
+   {
+    "n": "07",
+    "f": "07-cot.md",
+    "t": "Evidence that separates two stories",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Bằng chứng chỉ có giá trị khi câu chuyện kia không giải thích được nó"
+   },
+   {
+    "n": "08",
+    "f": "08-coq.md",
+    "t": "Data that argues",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Hai hiệu số, tỉ lệ bên trong nhóm, và nghịch lý Simpson"
+   },
+   {
+    "n": "09",
+    "f": "09-inf.md",
+    "t": "Inference with no spare facts",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Mỗi dữ kiện là một ràng buộc. Kết luận đúng dùng hết mọi ràng buộc"
+   },
+   {
+    "n": "10",
+    "f": "10-sec.md",
+    "t": "Grammar under camouflage",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Quy tắc vẫn cũ, chỉ có câu dài hơn và giấu kỹ hơn"
+   },
+   {
+    "n": "11",
+    "f": "11-eoi.md",
+    "t": "Transitions and synthesis with a twist",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Từ nối hiếm gặp và mục tiêu có ba điều kiện"
+   },
+   {
+    "n": "12",
+    "f": "12-nam-nuoc.md",
+    "t": "Five moves for hard math",
+    "p": "Part 3: Math, câu cực khó",
+    "d": "Năm nước đi mở được gần như mọi câu cuối module"
+   },
+   {
+    "n": "13",
+    "f": "13-dai-so.md",
+    "t": "Algebra at the limit",
+    "p": "Part 3: Math, câu cực khó",
+    "d": "Tham số, số nghiệm, hàm lồng nhau và bài toán lời văn nhiều điều kiện"
+   },
+   {
+    "n": "14",
+    "f": "14-nang-cao.md",
+    "t": "Advanced Math at the limit",
+    "p": "Part 3: Math, câu cực khó",
+    "d": "Parabol, tham số trong delta, hàm mũ và đa thức"
+   },
+   {
+    "n": "15",
+    "f": "15-du-lieu-hinh.md",
+    "t": "Data and geometry at the limit",
+    "p": "Part 3: Math, câu cực khó",
+    "d": "Phần trăm lồng nhau, ép giá trị, tỉ lệ diện tích, đường tròn và tam giác ẩn"
+   },
+   {
+    "n": "16",
+    "f": "16-module-kho.md",
+    "t": "Running the hard module",
+    "p": "Part 4: Ngày thi",
+    "d": "Ba lượt, quy tắc 60 giây, và sổ lỗi của học sinh 1500"
+   },
+   {
+    "n": "17",
+    "f": "17-mo-phong.md",
+    "t": "Hard simulation: 22 câu Math, 35 phút",
+    "p": "Part 4: Ngày thi",
+    "d": "Khó hơn module khó thật. Mục tiêu: 18 câu"
+   }
+  ]
  }
 ]

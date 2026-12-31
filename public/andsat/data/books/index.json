@@ -889,5 +889,499 @@
     "d": "Khó hơn module khó thật. Mục tiêu: 18 câu"
    }
   ]
+ },
+ {
+  "id": "bt",
+  "t": "Bài tập Reading & Writing",
+  "s": "11 dạng, bốn mức khó, có lời giải",
+  "g": "✓",
+  "who": "Bài về nhà cho cả hai khóa.",
+  "d": "Hơn 390 câu khác với sách chính, xếp theo dạng và mức khó, cộng bốn module trộn tính giờ. Câu nào cũng giải thích từng đáp án sai.",
+  "q": 394,
+  "pdf": "adsat-bt.pdf",
+  "mb": 5.3,
+  "ch": [
+   {
+    "n": "01",
+    "f": "01-cach-dung.md",
+    "t": "Cách dùng tập bài tập này",
+    "p": "Mở đầu",
+    "d": "11 dạng, bốn mức khó, rồi bốn module trộn tính giờ"
+   },
+   {
+    "n": "02",
+    "f": "02-wic.md",
+    "t": "Words in Context",
+    "p": "Phần 1: Craft and Structure",
+    "d": "Từ vựng trong ngữ cảnh"
+   },
+   {
+    "n": "03",
+    "f": "03-tsp.md",
+    "t": "Text Structure and Purpose",
+    "p": "Phần 1: Craft and Structure",
+    "d": "Cấu trúc và mục đích đoạn văn"
+   },
+   {
+    "n": "04",
+    "f": "04-ctc.md",
+    "t": "Cross-Text Connections",
+    "p": "Phần 1: Craft and Structure",
+    "d": "So sánh hai đoạn văn"
+   },
+   {
+    "n": "05",
+    "f": "05-cid.md",
+    "t": "Central Ideas and Details",
+    "p": "Phần 2: Information and Ideas",
+    "d": "Ý chính và chi tiết"
+   },
+   {
+    "n": "06",
+    "f": "06-cot.md",
+    "t": "Command of Evidence: Textual",
+    "p": "Phần 2: Information and Ideas",
+    "d": "Bằng chứng bằng lời"
+   },
+   {
+    "n": "07",
+    "f": "07-coq.md",
+    "t": "Command of Evidence: Quantitative",
+    "p": "Phần 2: Information and Ideas",
+    "d": "Bằng chứng số liệu"
+   },
+   {
+    "n": "08",
+    "f": "08-inf.md",
+    "t": "Inferences",
+    "p": "Phần 2: Information and Ideas",
+    "d": "Suy luận"
+   },
+   {
+    "n": "09",
+    "f": "09-bou.md",
+    "t": "Boundaries",
+    "p": "Phần 3: Standard English Conventions",
+    "d": "Ranh giới câu và dấu câu"
+   },
+   {
+    "n": "10",
+    "f": "10-fss.md",
+    "t": "Form, Structure, and Sense",
+    "p": "Phần 3: Standard English Conventions",
+    "d": "Hình thái và cấu trúc câu"
+   },
+   {
+    "n": "11",
+    "f": "11-tra.md",
+    "t": "Transitions",
+    "p": "Phần 4: Expression of Ideas",
+    "d": "Từ nối"
+   },
+   {
+    "n": "12",
+    "f": "12-syn.md",
+    "t": "Rhetorical Synthesis",
+    "p": "Phần 4: Expression of Ideas",
+    "d": "Tổng hợp ghi chú"
+   },
+   {
+    "n": "13",
+    "f": "13-module-1.md",
+    "t": "Module trộn 1: mức vừa sức",
+    "p": "Phần 5: Module trộn tính giờ",
+    "d": "27 câu, 32 phút, đúng thứ tự dạng câu của đề thật"
+   },
+   {
+    "n": "14",
+    "f": "14-module-2.md",
+    "t": "Module trộn 2: mức vừa sức",
+    "p": "Phần 5: Module trộn tính giờ",
+    "d": "27 câu, 32 phút, đúng thứ tự dạng câu của đề thật"
+   },
+   {
+    "n": "15",
+    "f": "15-module-3.md",
+    "t": "Module trộn 3: mức khó",
+    "p": "Phần 5: Module trộn tính giờ",
+    "d": "27 câu, 32 phút, đúng thứ tự dạng câu của đề thật"
+   },
+   {
+    "n": "16",
+    "f": "16-module-4.md",
+    "t": "Module trộn 4: mức khó",
+    "p": "Phần 5: Module trộn tính giờ",
+    "d": "27 câu, 32 phút, đúng thứ tự dạng câu của đề thật"
+   }
+  ]
+ },
+ {
+  "id": "bm",
+  "t": "Bài tập Math",
+  "s": "19 kỹ năng, bốn mức khó, có lời giải",
+  "g": "±",
+  "who": "Bài về nhà cho cả hai khóa.",
+  "d": "Hơn 370 câu theo từng kỹ năng và bốn module trộn tính giờ, lời giải từng bước và cách bấm máy khi nhanh hơn.",
+  "q": 373,
+  "pdf": "adsat-bm.pdf",
+  "mb": 6,
+  "ch": [
+   {
+    "n": "01",
+    "f": "01-cach-dung.md",
+    "t": "Cách dùng tập bài tập này",
+    "p": "Mở đầu",
+    "d": "19 kỹ năng, bốn mức khó, rồi bốn module trộn tính giờ"
+   },
+   {
+    "n": "02",
+    "f": "02-le1.md",
+    "t": "Linear equations in one variable",
+    "p": "Phần 1: Algebra",
+    "d": "Phương trình bậc nhất một ẩn"
+   },
+   {
+    "n": "03",
+    "f": "03-le2.md",
+    "t": "Linear equations in two variables",
+    "p": "Phần 1: Algebra",
+    "d": "Phương trình bậc nhất hai ẩn"
+   },
+   {
+    "n": "04",
+    "f": "04-lf.md",
+    "t": "Linear functions",
+    "p": "Phần 1: Algebra",
+    "d": "Hàm số bậc nhất"
+   },
+   {
+    "n": "05",
+    "f": "05-sys.md",
+    "t": "Systems of two linear equations",
+    "p": "Phần 1: Algebra",
+    "d": "Hệ hai phương trình bậc nhất"
+   },
+   {
+    "n": "06",
+    "f": "06-inq.md",
+    "t": "Linear inequalities",
+    "p": "Phần 1: Algebra",
+    "d": "Bất phương trình bậc nhất"
+   },
+   {
+    "n": "07",
+    "f": "07-eqv.md",
+    "t": "Equivalent expressions",
+    "p": "Phần 2: Advanced Math",
+    "d": "Biểu thức tương đương"
+   },
+   {
+    "n": "08",
+    "f": "08-nle.md",
+    "t": "Nonlinear equations and systems",
+    "p": "Phần 2: Advanced Math",
+    "d": "Phương trình phi tuyến và hệ"
+   },
+   {
+    "n": "09",
+    "f": "09-nlf.md",
+    "t": "Nonlinear functions",
+    "p": "Phần 2: Advanced Math",
+    "d": "Hàm số phi tuyến"
+   },
+   {
+    "n": "10",
+    "f": "10-rat.md",
+    "t": "Ratios, rates, and units",
+    "p": "Phần 3: Problem-Solving and Data Analysis",
+    "d": "Tỉ lệ, tốc độ, đơn vị"
+   },
+   {
+    "n": "11",
+    "f": "11-pct.md",
+    "t": "Percentages",
+    "p": "Phần 3: Problem-Solving and Data Analysis",
+    "d": "Phần trăm"
+   },
+   {
+    "n": "12",
+    "f": "12-dat1.md",
+    "t": "One-variable data",
+    "p": "Phần 3: Problem-Solving and Data Analysis",
+    "d": "Dữ liệu một biến"
+   },
+   {
+    "n": "13",
+    "f": "13-dat2.md",
+    "t": "Two-variable data",
+    "p": "Phần 3: Problem-Solving and Data Analysis",
+    "d": "Dữ liệu hai biến"
+   },
+   {
+    "n": "14",
+    "f": "14-prb.md",
+    "t": "Probability",
+    "p": "Phần 3: Problem-Solving and Data Analysis",
+    "d": "Xác suất"
+   },
+   {
+    "n": "15",
+    "f": "15-infs.md",
+    "t": "Inference and margin of error",
+    "p": "Phần 3: Problem-Solving and Data Analysis",
+    "d": "Suy rộng từ mẫu, biên sai số"
+   },
+   {
+    "n": "16",
+    "f": "16-clm.md",
+    "t": "Evaluating statistical claims",
+    "p": "Phần 3: Problem-Solving and Data Analysis",
+    "d": "Đánh giá kết luận thống kê"
+   },
+   {
+    "n": "17",
+    "f": "17-arv.md",
+    "t": "Area and volume",
+    "p": "Phần 4: Geometry and Trigonometry",
+    "d": "Diện tích và thể tích"
+   },
+   {
+    "n": "18",
+    "f": "18-ang.md",
+    "t": "Lines, angles, and triangles",
+    "p": "Phần 4: Geometry and Trigonometry",
+    "d": "Đường thẳng, góc, tam giác"
+   },
+   {
+    "n": "19",
+    "f": "19-tri.md",
+    "t": "Right triangles and trigonometry",
+    "p": "Phần 4: Geometry and Trigonometry",
+    "d": "Tam giác vuông và lượng giác"
+   },
+   {
+    "n": "20",
+    "f": "20-cir.md",
+    "t": "Circles",
+    "p": "Phần 4: Geometry and Trigonometry",
+    "d": "Đường tròn"
+   },
+   {
+    "n": "21",
+    "f": "21-module-1.md",
+    "t": "Module trộn 1: mức vừa sức",
+    "p": "Phần 5: Module trộn tính giờ",
+    "d": "22 câu, 35 phút, từ dễ tới khó như đề thật"
+   },
+   {
+    "n": "22",
+    "f": "22-module-2.md",
+    "t": "Module trộn 2: mức vừa sức",
+    "p": "Phần 5: Module trộn tính giờ",
+    "d": "22 câu, 35 phút, từ dễ tới khó như đề thật"
+   },
+   {
+    "n": "23",
+    "f": "23-module-3.md",
+    "t": "Module trộn 3: mức khó",
+    "p": "Phần 5: Module trộn tính giờ",
+    "d": "22 câu, 35 phút, từ dễ tới khó như đề thật"
+   },
+   {
+    "n": "24",
+    "f": "24-module-4.md",
+    "t": "Module trộn 4: mức khó",
+    "p": "Phần 5: Module trộn tính giờ",
+    "d": "22 câu, 35 phút, từ dễ tới khó như đề thật"
+   }
+  ]
+ },
+ {
+  "id": "gv",
+  "t": "Sách giáo viên",
+  "s": "Giáo án khóa 1500 và khóa 1600",
+  "g": "GV",
+  "who": "Cho thầy cô dạy trực tuyến hoặc tại lớp.",
+  "d": "Giáo án từng buổi: mục tiêu, thời lượng, câu hỏi gợi mở, lỗi học sinh sẽ mắc và bài về nhà.",
+  "q": 238,
+  "pdf": "adsat-gv.pdf",
+  "mb": 4.5,
+  "ch": [
+   {
+    "n": "01",
+    "f": "01-cach-dung.md",
+    "t": "Dạy bằng cuốn này thế nào",
+    "p": "Phần 1: Trước khi vào lớp",
+    "d": "Khung một buổi 90 phút, và ba nguyên tắc giữ cho lớp học thật sự làm việc"
+   },
+   {
+    "n": "02",
+    "f": "02-chan-doan.md",
+    "t": "Tuần 0: chẩn đoán và xếp lớp",
+    "p": "Phần 1: Trước khi vào lớp",
+    "d": "90 phút đầu tiên cho biết nên dạy gì trước"
+   },
+   {
+    "n": "03",
+    "f": "03-chua-bai.md",
+    "t": "Kỹ thuật chữa bài",
+    "p": "Phần 1: Trước khi vào lớp",
+    "d": "Bốn câu hỏi thay cho lời giảng, và cách nhận xét để học sinh tiến bộ"
+   },
+   {
+    "n": "04",
+    "f": "04-k1500-tuan-1.md",
+    "t": "1500, tuần 1: Khởi động",
+    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "d": "Words in Context, ranh giới câu, phương trình và hàm bậc nhất"
+   },
+   {
+    "n": "05",
+    "f": "05-k1500-tuan-2.md",
+    "t": "1500, tuần 2: Câu và đường thẳng",
+    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "d": "Chấm phẩy, hai chấm, ý chính; hệ số góc trong đời thực"
+   },
+   {
+    "n": "06",
+    "f": "06-k1500-tuan-3.md",
+    "t": "1500, tuần 3: Từ nối và hệ phương trình",
+    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "d": "Transitions, Words in Context mức khó, hệ và bất phương trình"
+   },
+   {
+    "n": "07",
+    "f": "07-k1500-tuan-4.md",
+    "t": "1500, tuần 4: Hòa hợp và biểu thức",
+    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "d": "Chủ ngữ thật, mục đích đoạn văn, phân tích nhân tử, phần trăm"
+   },
+   {
+    "n": "08",
+    "f": "08-k1500-tuan-5.md",
+    "t": "1500, tuần 5: Tổng hợp ghi chú và tỉ lệ",
+    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "d": "Rhetorical Synthesis, đại từ và bổ ngữ, đổi đơn vị"
+   },
+   {
+    "n": "09",
+    "f": "09-k1500-tuan-6.md",
+    "t": "1500, tuần 6: Bằng chứng và phương trình bậc hai",
+    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "d": "Command of Evidence, delta, mean và median"
+   },
+   {
+    "n": "10",
+    "f": "10-k1500-tuan-7.md",
+    "t": "1500, tuần 7: Suy luận và hàm số",
+    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "d": "Inferences, chi tiết trong truyện, parabol và hàm mũ"
+   },
+   {
+    "n": "11",
+    "f": "11-k1500-tuan-8.md",
+    "t": "1500, tuần 8: Hai đoạn văn và hình học",
+    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "d": "Cross-Text Connections, diện tích, thể tích, đồng dạng"
+   },
+   {
+    "n": "12",
+    "f": "12-k1500-tuan-9.md",
+    "t": "1500, tuần 9: Tam giác, đường tròn",
+    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "d": "Ôn Words in Context và Transitions, lượng giác, đường tròn"
+   },
+   {
+    "n": "13",
+    "f": "13-k1500-tuan-10.md",
+    "t": "1500, tuần 10: Xác suất, thống kê",
+    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "d": "Bằng chứng và suy luận mức khó, xác suất, biên sai số, kết luận nghiên cứu"
+   },
+   {
+    "n": "14",
+    "f": "14-k1500-tuan-11.md",
+    "t": "1500, tuần 11: Trộn đề, tăng tốc",
+    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "d": "Ngữ pháp và Synthesis không sai câu nào, Toán trộn dạng"
+   },
+   {
+    "n": "15",
+    "f": "15-k1500-tuan-12.md",
+    "t": "1500, tuần 12: Tổng duyệt",
+    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "d": "Giữ phong độ, ôn sổ lỗi, chuẩn bị ngày thi"
+   },
+   {
+    "n": "16",
+    "f": "16-k1600-tuan-1.md",
+    "t": "1600, tuần 1: Định vị",
+    "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
+    "d": "Biết chính xác mất điểm ở đâu; quy tắc đáp án á quân"
+   },
+   {
+    "n": "17",
+    "f": "17-k1600-tuan-2.md",
+    "t": "1600, tuần 2: Tham số",
+    "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
+    "d": "Structure khi đoạn rẽ hai lần; tham số trong hệ và phương trình"
+   },
+   {
+    "n": "18",
+    "f": "18-k1600-tuan-3.md",
+    "t": "1600, tuần 3: Chuỗi lập luận",
+    "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
+    "d": "Bằng chứng, suy luận, số liệu; mean và xác suất mức khó"
+   },
+   {
+    "n": "19",
+    "f": "19-k1600-tuan-4.md",
+    "t": "1600, tuần 4: Dấu câu tầng sâu",
+    "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
+    "d": "Ngữ pháp đạt 100%, hàm số và biến đổi đồ thị"
+   },
+   {
+    "n": "20",
+    "f": "20-k1600-tuan-5.md",
+    "t": "1600, tuần 5: Hình học ghép tầng",
+    "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
+    "d": "Cross-Text mức khó; tam giác vuông ẩn"
+   },
+   {
+    "n": "21",
+    "f": "21-k1600-tuan-6.md",
+    "t": "1600, tuần 6: Giọng văn và văn chương",
+    "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
+    "d": "Mỉa mai, ẩn dụ, nói giảm; phần trăm và tốc độ mức khó"
+   },
+   {
+    "n": "22",
+    "f": "22-k1600-tuan-7.md",
+    "t": "1600, tuần 7: Tốc độ có kiểm soát",
+    "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
+    "d": "Transitions và Synthesis mức khó, ba lượt trong một module"
+   },
+   {
+    "n": "23",
+    "f": "23-k1600-tuan-8.md",
+    "t": "1600, tuần 8: Tổng duyệt",
+    "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
+    "d": "Lặp lại phong độ, sổ lỗi, ngày thi"
+   },
+   {
+    "n": "24",
+    "f": "24-bao-cao.md",
+    "t": "Theo dõi tiến bộ và báo cáo phụ huynh",
+    "p": "Phần 4: Đánh giá và phụ huynh",
+    "d": "Đo gì, đo khi nào, và viết cho phụ huynh ra sao"
+   },
+   {
+    "n": "25",
+    "f": "25-day-online.md",
+    "t": "Dạy trực tuyến cho hiệu quả",
+    "p": "Phần 4: Đánh giá và phụ huynh",
+    "d": "Digital SAT thi trên máy, nên học trên máy là lợi thế, nếu lớp học được thiết kế đúng"
+   }
+  ]
  }
 ]

@@ -65,6 +65,8 @@ export default function FeeReport({
       return { student: names[bill.student_id] ?? "Former student", cls: c?.name ?? "", teacher: c?.teacherId ? teachers[c.teacherId] ?? "" : "", bill, payments };
     });
     const blob = new Blob([billsCsv(rows, today)], { type: "text/csv;charset=utf-8" });
+    const viewer = (window as { openFile?: (file: Blob, name: string) => boolean }).openFile; // installed app: see public/andsat/js/file-view.js
+    if (viewer?.(blob, `aenglish-fees-${today}.csv`)) return;
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = `aenglish-fees-${today}.csv`;

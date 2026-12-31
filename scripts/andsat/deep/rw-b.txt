@@ -1,0 +1,71 @@
+=== 03-bon-loai-van-ban
+## Bốn đoạn mẫu, đọc cùng nhau
+:::solve Khoa học: tìm câu hỏi và kết quả
+" Some orchids produce no nectar, yet bees visit them. Ecologist Hana Brandt hypothesized that the flowers benefit from growing near nectar-rich plants that resemble them. Her team moved potted orchids to meadows with and without such plants. Orchids placed near the look-alikes set twice as many fruits.
+| Bước | Trong đoạn |
+| Điều lạ | không có mật mà ong vẫn đến |
+| Giả thuyết | nhờ mọc gần cây giống mình và có mật |
+| Cách làm | chuyển chậu lan tới hai loại đồng cỏ |
+| Kết quả | gần cây giống: gấp đôi số quả |
+**Đoán câu hỏi**: kết luận nào hợp lý? Lan được lợi vì ong nhầm.
+:::
+:::solve Lịch sử: tìm chỗ rẽ
+" The village's stone walls have often been described as defenses. Yet they stand barely a meter high, have no gates, and run along the edges of old fields. They are better understood as a way of clearing stones and keeping sheep out of the crops.
+| Bước | Trong đoạn |
+| Ý cũ | tường để phòng thủ |
+| Chỗ rẽ | *Yet* |
+| Bằng chứng | thấp, không cổng, chạy theo bờ ruộng |
+| Ý mới | dọn đá và ngăn cừu |
+**Main idea** nằm ở câu cuối, không phải câu đầu.
+:::
+:::solve Phê bình: tìm câu nhận định
+" The composer Ines Ferro is usually praised for her melodies, but her real gift is silence. In the second movement of her quartet, the players stop for four full seconds, and the audience, unsure whether to clap, begins to listen to the room itself.
+| Bước | Trong đoạn |
+| Nhận định | tài năng thật của Ferro là khoảng lặng |
+| Ví dụ | bốn giây dừng trong chương hai |
+**Vai trò của câu hai**: minh họa cho nhận định ở câu một.
+:::
+:::solve Truyện: tìm chi tiết lệch
+" Mr. Osei folded the letter along its old creases and put it back in the drawer. It was, he told his daughter, only a bill. Then he asked, for the second time that morning, whether the trains to the coast still ran on Sundays.
+| Câu hỏi | Trả lời |
+| Ai muốn gì? | Ông Osei muốn đi ra biển, nhưng không nói |
+| Chi tiết lệch | *only a bill*, mà lại có nếp gấp cũ và được cất kỹ |
+| Suy ra | lá thư quan trọng hơn lời ông nói |
+**Chỉ dùng chi tiết có trong đoạn.** Lá thư của ai, viết gì: đoạn không nói, đừng tự thêm.
+:::
+:::sum Nhớ sau chương này
+- Khoa học: câu hỏi và kết quả. Lịch sử: chỗ rẽ. Phê bình: nhận định. Truyện: chi tiết lệch.
+- Biết khung thì biết điểm chính nằm ở đâu, trước khi hiểu hết từng từ.
+:::
+=== 14-nhip
+## Một module thật diễn ra thế nào
+Hãy xem Linh, mức 640, làm cùng một module hai lần.
+| | Lần 1: làm đều | Lần 2: hai lượt |
+| Câu 1 đến 5, từ vựng | 6 phút | 4 phút |
+| Câu 9, hai đoạn văn | 4 phút, kẹt, đọc lại ba lần | 90 giây, chọn tạm, đánh dấu |
+| Câu 16 đến 23, ngữ pháp | 9 phút | 5 phút |
+| Bốn câu cuối | còn 2 phút, đoán 2 câu | 5 phút, làm hết |
+| Xem lại | không có | 3 phút, sửa được câu 9 |
+Kiến thức hai lần **như nhau**. Khác nhau ở bốn phút tiêu cho câu 9.
+(Linh là nhân vật minh họa.)
+:::type Chọn thứ tự làm bài: hai cách
+| Cách | Hợp với ai |
+| **Theo thứ tự 1 đến 27** | người đọc ổn định, không muốn nhảy câu |
+| **Ngữ pháp trước** (câu từ khoảng 16 trở đi, rồi quay lại câu 1) | người mạnh ngữ pháp, hay hết giờ ở cuối |
+Thử mỗi cách trong hai đề, ghi điểm, rồi **chọn một** và giữ nguyên tới ngày thi.
+:::
+:::type Bài tập nhịp trong một tuần
+| Ngày | Việc |
+| 1 | 10 câu ngữ pháp trong 6 phút |
+| 2 | 8 câu từ vựng trong 5 phút |
+| 3 | 6 câu bằng chứng trong 9 phút |
+| 4 | nghỉ, đọc lại sổ lỗi |
+| 5 | một module đủ 32 phút, theo ba mốc đồng hồ |
+| 6 | chữa module đó, ghi **thời gian** từng câu sai |
+| 7 | làm lại các câu sai, không giới hạn giờ |
+:::
+:::sum Nhớ sau chương này
+- Một câu kẹt không đáng giá hơn một câu dễ: điểm như nhau.
+- Quá 90 giây: chọn, đánh dấu, đi.
+- Không để trống câu nào. Sai không bị trừ điểm.
+:::

@@ -1,0 +1,90 @@
+Slope tells how|Slope cho biết y thay đổi nhanh hay chậm. Song song thì cùng slope, vuông góc thì tích hai slope bằng −1.
+A sample gives|Mẫu cho một ước lượng về cả nhóm lớn, cộng trừ margin of error.
+Turn every percent|Đổi mọi thay đổi phần trăm thành một số nhân, rồi nhân.
+Each form of|Mỗi dạng của hàm bậc hai cho thấy ngay một thứ: nghiệm, đỉnh, hoặc giao điểm với trục y.
+To solve, do|Muốn giải thì làm giống nhau ở hai vế. Muốn đếm nghiệm thì so hệ số trước, hằng số sau.
+Random selection lets|Chọn mẫu ngẫu nhiên thì được nói cho cả nhóm lớn. Chia nhóm ngẫu nhiên thì được nói nguyên nhân.
+Label the sides|Đặt tên cạnh theo góc đang dùng: đối, kề, huyền.
+The math is|Toán thì phần lớn bạn đã biết. Mất điểm là do đọc đề, và do trả lời thứ đề không hỏi.
+The mean feels|Mean chịu ảnh hưởng của mọi giá trị. Median chỉ quan tâm số ở giữa.
+The line gives|Đường cho dự đoán. Chấm cho điều thật sự xảy ra.
+Mark every angle|Ghi mọi góc tìm được. Góc bạn cần thường hiện ra ở bước thứ ba.
+Translate the words|Dịch chữ thành ký hiệu, từng cụm một, đúng thứ tự.
+Use the calculator|Dùng máy để nhìn và để kiểm tra. Quyết định trước, gõ sau.
+The reference sheet|Bảng công thức chỉ có hình học. Mọi thứ khác phải nằm trong đầu bạn.
+Scale lengths by|Cạnh nhân k thì diện tích nhân k bình phương, thể tích nhân k lập phương.
+Two expressions are|Hai biểu thức tương đương khi cho cùng giá trị với mọi x. Thử một giá trị là loại được đáp án.
+Flip the sign|Chỉ đổi chiều dấu khi nhân hoặc chia cho số âm.
+One sitting, 35|Làm một mạch, 35 phút. Chỉ dùng máy khi đó là đường ngắn hơn.
+A linear function|Hàm bậc nhất thay đổi một lượng như nhau sau mỗi bước của x.
+Write units as|Viết đơn vị thành phân số rồi triệt tiêu. Đơn vị ra đúng thì phép tính đúng.
+The discriminant counts|Discriminant đếm số nghiệm. Bằng 0 nghĩa là hai đồ thị vừa chạm nhau.
+Every circle question|Câu đường tròn nào cũng xoay quanh tâm, bán kính, hoặc một phần của cả vòng.
+These topics appear|Các chủ đề này ít ra hơn. Chính vì thế mà người khác mất điểm ở đây.
+Twenty-two questions, thirty-five|22 câu, 35 phút. Câu nào quá 90 giây thì đánh dấu rồi đi tiếp.
+Longer and harder|Cố ý dài và khó hơn đề thật. Tập nặng để thi nhẹ.
+Do one group|Làm một nhóm, chữa, và giải thích được mọi lỗi rồi mới đi tiếp.
+Twenty-seven questions, thirty-two|27 câu, 32 phút. Đừng dừng lại để xem đáp án.
+A perfect module|Module hoàn hảo không phải do làm nhanh hơn, mà do làm đúng thứ tự và còn giờ để kiểm tra.
+No new rules appear|Câu ngữ pháp khó không có quy tắc mới. Quy tắc cũ nấp sau câu dài hơn.
+Treat each fact|Coi mỗi dữ kiện là một ràng buộc. Đáp án là lựa chọn duy nhất thỏa tất cả.
+Parameters are just|Tham số chỉ là con số mình chưa biết. Hãy đối xử với nó như một con số.
+List what both|Liệt kê điều cả hai tác giả cùng chấp nhận. Phần còn lại chính là chỗ bất đồng.
+Draw it, label|Vẽ ra, ghi số vào, và tìm tam giác vuông đang nấp.
+Train on passages|Luyện với đoạn dài và đặc hơn đề thật. Ngày thi, 150 từ sẽ thấy ngắn.
+Hard passages turn|Đoạn khó rẽ hướng nhiều hơn một lần. Đánh dấu mọi chỗ rẽ trước khi nhìn đáp án.
+All four choices may be true. Only one does|Cả bốn đáp án có thể đều đúng sự thật. Chỉ một cái làm đúng việc mà câu văn cần.
+This set is|Bộ này khó hơn module khó thật. Đặt mục tiêu 18 câu.
+In hard passages|Ở đoạn khó, thái độ của người viết nằm trong những từ nhỏ. Tập nghe ra chúng.
+Two lines meet|Hai đường gặp nhau một lần, không lần nào, hoặc ở mọi điểm. Nhìn hệ số là biết.
+Find the group you are choosing from. That group|Tìm nhóm mà bạn đang chọn từ đó. Nhóm ấy là mẫu số.
+No choices means|Không có đáp án để chọn tức là không có gợi ý. Đọc lại câu hỏi trước khi gõ.
+Find the contrast|Tìm từ báo tương phản, tìm từ trái nghĩa, và chỗ trống tự lộ ra.
+The SAT never|SAT không bao giờ hỏi "từ này nghĩa là gì". Đề hỏi "từ nào vừa khít với ngữ cảnh này".
+At this level|Ở mức này, gợi ý là một quan hệ chứ không phải từ đồng nghĩa. Tìm logic trước, tìm từ sau.
+Before you expand|Trước khi khai triển, hãy tìm nhân tử chung, đỉnh, hoặc cơ số chung.
+Synonyms overlap, but|Từ đồng nghĩa trùng nhau một phần, không bao giờ y hệt. Hỏi xem mỗi từ thêm điều gì.
+Thirty questions, fifty|30 câu, 50 phút, không có câu dễ. Đúng 20 câu ở đây là rất giỏi.
+Hard math questions|Câu toán khó thường ngắn, một khi tìm ra nước đi đầu. Đây là năm nước mở được phần lớn trong số đó.
+Evidence supports a|Bằng chứng chỉ ủng hộ một luận điểm khi lời giải thích đối thủ không dự đoán được đúng điều ấy.
+When the usual|Khi không có từ nối quen thuộc, hỏi người viết cảm thấy thế nào về câu thứ hai.
+Strip the images|Gỡ hết hình ảnh, nói lại ý bằng lời thường. Đáp án đúng nghe cũng rất bình thường.
+Most wrong choices|Phần lớn đáp án sai báo đúng số liệu. Chúng sai vì không đỡ cho ý cần nói.
+At 1400 you|Ở mức 1400 bạn đã biết gần hết kiến thức. 200 điểm cuối đến từ sự chính xác: thấy rõ vì sao đáp án đứng thứ hai vẫn thua.
+Cover the choices|Che đáp án. Gọi tên quan hệ giữa hai câu trước, rồi mới tìm từ hợp với nó.
+One hour a|Mỗi ngày một giờ. Một nửa dành để hiểu lỗi của mình.
+The central idea|Ý chính phủ cả đoạn. Câu hỏi chi tiết thì trả lời đúng điều được hỏi, theo lời của đoạn.
+Say each author's|Nói quan điểm của mỗi tác giả bằng một câu ngắn. Rồi hỏi hai quan điểm gặp nhau hay tách nhau ở đâu.
+This question asks|Câu này hỏi đoạn văn làm gì, không hỏi nó nói gì.
+Spend time where|Tiêu thời gian ở chỗ suy nghĩ thì có điểm. Đừng để một câu khó lấy mất giờ của ba câu dễ.
+Look at how|Nhìn xem bốn đáp án khác nhau ở đâu. Chỗ khác nhau cho biết quy tắc nào đang được hỏi.
+Common rules get|Quy tắc phổ biến cho bạn phần lớn điểm. Quy tắc hiếm cho bạn những điểm cuối cùng.
+An inference is|Suy luận không phải là đoán. Đó là bước nhỏ nhất mà dữ kiện buộc bạn phải đi.
+Texts in this|Đoạn trong đề ngắn nên khung hay lặp lại. Thấy khung là biết ý chính nằm ở đâu.
+The noun right|Danh từ đứng ngay sau dấu phẩy phải là người hoặc vật mà cụm mở đầu mô tả.
+Count the clauses|Đếm mệnh đề. Mỗi mệnh đề cần đúng một động từ chia. Thừa động từ thì cần từ nối, thiếu thì thành mảnh câu.
+Learn the family|Học cả họ từ, đừng chỉ học một từ. Đoạn văn có thể dùng danh từ còn đáp án dùng tính từ.
+Your mistakes are|Lỗi của bạn không ngẫu nhiên. Nhiều lỗi là ngữ pháp tiếng Việt mặc áo tiếng Anh.
+A colon must|Trước dấu hai chấm phải là câu đủ. Phần sau nó giải thích, liệt kê, hoặc gọi tên điều vừa nói.
+First ask how|Hỏi "mấy?" trước. Rồi hỏi danh từ đó có sở hữu từ đứng sau không.
+Let the time|Để từ chỉ thời gian và các động từ xung quanh chọn thì giúp bạn.
+A pronoun must|Đại từ phải hợp số với danh từ của nó, và chỉ được trỏ tới đúng một danh từ.
+When two choices|Khi hai đáp án cùng nghĩa, so sắc thái khen chê và độ mạnh nhẹ.
+Every sentence has|Câu nào cũng có lõi: chủ ngữ và động từ chia. Gạch hết phần còn lại trước đã.
+Never put a|Không bao giờ đặt đúng một dấu câu giữa chủ ngữ và động từ, hay giữa động từ và tân ngữ.
+Word parts rarely|Các phần của từ hiếm khi cho nghĩa chính xác, nhưng thường cho biết hướng nghĩa.
+Find the main|Tìm chủ ngữ chính và động từ chính trước. Mọi thứ khác chỉ thêm chi tiết.
+Break the claim|Tách luận điểm thành từng phần. Bằng chứng đúng khớp với mọi phần, không chỉ một phần.
+The section always|Phần này luôn hỏi 11 dạng câu, gần như cùng thứ tự. Biết dạng là biết tìm gì trước khi đọc.
+Work as you|Làm như thi thật: một mạch, 32 phút, không ai giúp.
+Predict your own|Tự đoán một từ cho chỗ trống trước khi nhìn đáp án. Rồi chọn đáp án gần từ đó nhất.
+Read the goal|Đọc mục tiêu trước. Đáp án đúng làm đúng điều mục tiêu yêu cầu, và mọi dữ kiện đều lấy từ ghi chú.
+Wrong answers are|Đáp án sai được viết có chủ ý. Biết cách chúng được làm ra thì chúng hết lừa được bạn.
+Two complete sentences|Hai câu đủ cần dấu chấm, chấm phẩy, hoặc dấu phẩy cộng FANBOYS. Một mình dấu phẩy không bao giờ đủ.
+Extra information needs|Thông tin thêm cần hai dấu cùng loại ở hai đầu. Thông tin cần thiết thì không dấu nào.
+Words like however|However, therefore là trạng từ, không phải liên từ. Khi mở một câu mới, trước chúng phải là chấm hoặc chấm phẩy.
+Items in a|Các mục trong danh sách, và hai vế của một cặp, phải cùng dạng.
+After recommend, suggest|Sau các động từ yêu cầu, đề nghị + that, dùng động từ nguyên thể không to.
+Grammar questions test|Câu ngữ pháp chỉ hỏi một danh sách quy tắc ngắn và cố định. Thuộc danh sách là lấy điểm như phản xạ.
+An independent clause|Mệnh đề độc lập đứng một mình thành câu được. Mệnh đề phụ thì không, dù cũng có chủ ngữ và động từ.
+Match the verb|Chia động từ theo chủ ngữ thật, đừng theo danh từ đứng gần nhất.

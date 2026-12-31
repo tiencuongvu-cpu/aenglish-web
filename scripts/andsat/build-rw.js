@@ -12,6 +12,8 @@ for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort()){const s
   /* deterministic shuffle, spread keys evenly */ let h=0;for(const c of id+q.ch[0].t)h=h*31+c.charCodeAt(0)|0;h>>>=0;if(i%4===0){perm=[0,1,2,3];for(let z=3;z>0;z--){const y=(h>>>(z*3))%(z+1);[perm[z],perm[y]]=[perm[y],perm[z]]}}const tgt=perm[i%4];const wrong=q.ch.slice(1);if(h>>>3&1)wrong.reverse();if(h>>>4&1)wrong.push(wrong.shift());const ch=wrong.slice();ch.splice(tgt,0,q.ch[0]);q.ans=tgt;q.choices=ch;delete q.ch;
   out[set].push(q)})}
 const all=Object.values(out).flat();
+/* two dollar signs in one text would be read as TeX by md() in exam.js: write them as \u00a4, which it prints as $ */
+const cash=v=>typeof v==='string'?((v.match(/\$/g)||[]).length>1?v.replace(/\$/g,'\u00a4'):v):v&&typeof v==='object'?(Object.keys(v).forEach(k=>{v[k]=cash(v[k])}),v):v;all.forEach(cash);
 /* release each question was added in: see freeze.js */
 const REL=require('./bank.json');for(const[set,l]of Object.entries(out)){if(/^t\d/.test(set))continue;l.forEach((q,i)=>{const v=REL.findIndex(r=>r.rw[set]>i)+1;if(!v)err.push(q.id+' is not in a bank release: run node scripts/andsat/freeze.js');else if(v>1)q.v=v})}
 REL.forEach((r,i)=>Object.entries(r.rw).forEach(([s,n])=>{if(!out[s]||out[s].length<n)err.push(`release ${i+1}: ${s} lost questions, ${n} expected`)}));const mq=require('./build-math-q.js')(err);fs.writeFileSync(path.join(__dirname,'../../public/andsat/data/rw.json'),JSON.stringify(all.concat(mq)).replace(/\},\{"id"/g,'},\n{"id"'));

@@ -1,6 +1,6 @@
 # Cách dùng tập bài tập này
 % part: Mở đầu
-% desc: 11 dạng, bốn mức khó, rồi bốn module trộn tính giờ
+% desc: 11 dạng, bốn mức khó, bốn module trộn tính giờ, rồi hai module vượt sức dài và khó hơn đề thật
 Tập này đi kèm sách Reading & Writing. Mỗi chương là một dạng câu, chia bốn nhóm từ dễ tới cực khó. Câu nào cũng có lời giải và lý do từng đáp án sai.
 ## Cách dùng
 1. Làm xong **một nhóm** (ví dụ Khởi động) rồi mới xem lời giải của nhóm đó.
@@ -8,10 +8,10 @@ Tập này đi kèm sách Reading & Writing. Mỗi chương là một dạng câ
 3. Nhóm nào sai quá một phần ba số câu thì dừng, học lại chương lý thuyết trước khi sang nhóm khó hơn.
 4. Trên web, câu sai tự vào sổ lỗi và được hẹn ngày làm lại.
 | Khóa | Làm nhóm nào |
-| Khóa 1500 | Khởi động, Vừa sức, Khó. Nhóm Cực khó để dành cho tháng cuối |
-| Khóa 1600 | Làm thẳng nhóm Khó và Cực khó. Sai câu Khó nào thì quay lại nhóm Vừa sức của dạng đó |
+| Khóa Basic 1400 | Khởi động, Vừa sức, Khó. Nhóm Cực khó để dành cho tháng cuối |
+| Khóa 1600 | Làm thẳng nhóm Khó và Cực khó, cuối khóa làm hai **module vượt sức**. Sai câu Khó nào thì quay lại nhóm Vừa sức của dạng đó |
 > think Làm ít câu mà nói được lý do của từng câu thì tiến nhanh hơn làm nhiều câu rồi chỉ đếm điểm. Đặt mục tiêu theo **số câu đã chữa kỹ**, không theo số câu đã làm.
-> en Do one group, check it, and explain every mistake before you go on.
+> en Do one group, check it, and explain every mistake before you go on. || Làm một nhóm, chữa, và giải thích được mọi lỗi rồi mới đi tiếp.
 ## Bảng theo dõi
 Ghi số câu đúng vào ô, làm lại sau hai tuần và ghi cạnh số cũ.
 | Chương | Khởi động | Vừa sức | Khó | Cực khó |

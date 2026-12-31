@@ -1,7 +1,7 @@
 # Ngữ pháp trong 15 phút: bảng tra nhanh
 % part: Phần 4: Writing
 % desc: Tóm tắt cuốn Ngữ pháp cho DSAT trong ba bảng, để ôn trước ngày thi
-> en Look at how the four choices differ. The difference tells you which rule is being tested.
+> en Look at how the four choices differ. The difference tells you which rule is being tested. || Nhìn xem bốn đáp án khác nhau ở đâu. Chỗ khác nhau cho biết quy tắc nào đang được hỏi.
 Chương này không thay cuốn **Ngữ pháp cho DSAT**. Hãy học cuốn đó trước, rồi dùng chương này để ôn.
 ## Bốn đáp án khác nhau ở đâu?
 | Khác nhau ở | Rule cần mở | Chương trong sách Ngữ pháp |

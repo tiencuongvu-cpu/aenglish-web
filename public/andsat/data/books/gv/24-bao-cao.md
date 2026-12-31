@@ -8,7 +8,7 @@
 | Mỗi tuần | Số câu đã chữa kỹ, số lỗi tới hạn còn lại | Biết ai đang hụt nhịp |
 | Ba tuần một lần | Mock test | Xem bản đồ kỹ năng, chỉnh kế hoạch |
 | Cuối khóa | Đề chính thức trên Bluebook | So với mục tiêu |
-> warn Đừng cho thi thử dày hơn hai tuần một lần trong khóa 1500. Đề mới chỉ đo, không dạy. Tiến bộ đến từ phần chữa.
+> warn Đừng cho thi thử dày hơn hai tuần một lần trong khóa Basic 1400. Đề mới chỉ đo, không dạy. Tiến bộ đến từ phần chữa.
 ## Khi một học sinh đứng yên ba tuần
 1. Xem **thời gian học thật**, không phải thời gian hứa.
 2. Xem sổ lỗi: lỗi mới hay lỗi cũ lặp lại? Lỗi cũ nghĩa là chữa chưa tới.

@@ -2,7 +2,7 @@
 % part: Phần 10: Công cụ
 % desc: 60 gốc và tiền tố giúp đoán chiều nghĩa của từ lạ
 Không ai thuộc hết mọi từ. Trong phòng thi, gốc từ thường chỉ cho bạn **chiều** của từ (tốt hay xấu, thêm hay bớt), và thế là đủ để loại hai đáp án.
-> en Word parts rarely give the exact meaning, but they often tell you the direction.
+> en Word parts rarely give the exact meaning, but they often tell you the direction. || Các phần của từ hiếm khi cho nghĩa chính xác, nhưng thường cho biết hướng nghĩa.
 ## Tiền tố chỉ chiều
 | Tiền tố | Nghĩa | Ví dụ |
 | in-, im-, il-, ir- | không | implausible, illogical, irrefutable |

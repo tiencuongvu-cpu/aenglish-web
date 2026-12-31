@@ -1,7 +1,7 @@
 # Module trộn 4: mức khó
 % part: Phần 5: Module trộn tính giờ
 % desc: 22 câu, 35 phút, từ dễ tới khó như đề thật
-> en Twenty-two questions, thirty-five minutes. Mark anything that takes more than ninety seconds and move on.
+> en Twenty-two questions, thirty-five minutes. Mark anything that takes more than ninety seconds and move on. || 22 câu, 35 phút. Câu nào quá 90 giây thì đánh dấu rồi đi tiếp.
 Đặt đồng hồ 35 phút. Mốc kiểm tra: xong câu 7 khi còn 28 phút, xong câu 15 khi còn 15 phút.
 @qs Câu 1 đến 7: m.le2h.263.s m.eqc.249 m.rab.249 m.d2b.249 m.trb.263 m.inh.263.s m.nej.263.s
 @qs Câu 8 đến 15: m.le1f.242.s m.lfe.256 m.eqf.256 m.nfe.256 m.pci.242.s m.avj.242.s m.cij.242.s m.isg.242

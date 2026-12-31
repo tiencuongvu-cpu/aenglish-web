@@ -1,7 +1,7 @@
 # Đại từ
 % part: Phần 3: Form, Structure, and Sense
 % desc: Thay cho ai, mấy người, và có rõ ràng không
-> en A pronoun must match its noun in number and must point to exactly one noun.
+> en A pronoun must match its noun in number and must point to exactly one noun. || Đại từ phải hợp số với danh từ của nó, và chỉ được trỏ tới đúng một danh từ.
 ## Ba điều kiện
 1. **Cùng số**: colony → its; colonies → their.
 2. **Rõ ràng**: nếu it, they, this có thể chỉ hai thứ, đáp án đúng là đáp án gọi tên danh từ.
@@ -26,6 +26,28 @@
 "many of **whom** were sailors", "most of **which** have been lost": dùng cấu trúc này khi nối vào câu chính bằng dấu phẩy. Viết "many of **them** were sailors" thì thành câu đủ, và dấu phẩy trước nó là comma splice.
 > warn Cặp "whom / them" này vừa là câu đại từ vừa là câu ranh giới. Thấy dấu phẩy đứng trước: chọn whom, which. Thấy chấm phẩy đứng trước: chọn them.
 > vn Tiếng Việt dùng "nó" cho mọi vật, số ít hay nhiều ("mấy quyển sách, nó hay lắm"). Hãy lần ngược về danh từ gốc và hỏi "mấy?" trước khi chọn it hay they.
+%deep
+## Bốn bước cho mọi câu đại từ
+1. Thấy *it, its, they, their, this, those* trong đáp án: tìm **danh từ được thay**.
+2. Một hay nhiều?
+3. Chủ ngữ, tân ngữ, hay sở hữu?
+4. Nếu có hai danh từ đều có thể thay: chọn đáp án nêu **rõ tên**.
+@vs Những lỗi đề hỏi nhiều nhất
+- The company raised their prices. => The company raised its prices. || *Company* là số ít trong tiếng Anh Mỹ.
+- Its clear that the bird lost it's nest. => It's clear that the bird lost its nest. || *It's* = it is. *Its* = của nó.
+- When Lan met Mai, she was ill. => When Lan met Mai, Mai was ill. || *She* là ai? Phải nói rõ.
+- The climate of Peru is drier than Brazil. => The climate of Peru is drier than that of Brazil. || So khí hậu với khí hậu: *that of*.
+- The laws of Rome were older than that of Athens. => The laws of Rome were older than those of Athens. || Số nhiều: *those of*.
+:::solve Giải một câu kiểu đề
+" Unlike the feathers of most land birds, ______ are coated with a thick layer of oil that repels water.
+1. *Unlike the feathers of X*: vế sau cũng phải là **feathers**.
+| Lựa chọn | Xét |
+| those of the duck | **Đúng.** *those* = the feathers |
+| ducks | so lông với con vịt |
+| that of the duck | số ít, không hợp với *feathers* và *are* |
+| the duck, whose feathers | để lại câu không có động từ chính đúng chỗ |
+:::
+%end
 @drill Chọn từ đúng
 - The company changed (its / their / it's) name twice. => its
 - The oak, (whose / who's) roots reach the river, is protected. => whose
@@ -36,4 +58,11 @@
 - Each of the actresses brought (her / their) own costume. => her || Each số ít, actresses là nữ.
 ## Câu mẫu
 @ex r.g12.2
+%deep
+:::sum Nhớ sau chương này
+- *It's* luôn đọc được thành *it is* hoặc *it has*.
+- So sánh cùng loại: *that of, those of*.
+- Mơ hồ thì gọi tên.
+:::
+%end
 @qs Bài luyện chương 12: r.g12.1 r.g12.3 r.g12.4 r.g12.5

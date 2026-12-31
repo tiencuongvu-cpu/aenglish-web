@@ -1,7 +1,7 @@
 # Module trộn 1: mức vừa sức
 % part: Phần 5: Module trộn tính giờ
 % desc: 27 câu, 32 phút, đúng thứ tự dạng câu của đề thật
-> en Twenty-seven questions, thirty-two minutes. Do not stop to check answers.
+> en Twenty-seven questions, thirty-two minutes. Do not stop to check answers. || 27 câu, 32 phút. Đừng dừng lại để xem đáp án.
 Đặt đồng hồ 32 phút. Mốc kiểm tra: xong câu 9 khi còn 21 phút, xong câu 17 khi còn 10 phút.
 @qs Craft and Structure, câu 1 đến 9: r.p5.7 r.p5.20 r.p5.21 r.p5.22 r.p5.37 r.p6.7 r.p6.19 r.p6.20 r.p7.18
 @qs Information and Ideas, câu 10 đến 17: r.p8.7 r.p8.20 r.p9.7 r.p9.18 r.p10.7 r.p10.18 r.p11.7 r.p11.19

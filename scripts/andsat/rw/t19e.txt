@@ -1,0 +1,215 @@
+#WIC E
+P The new teacher was afraid that the class would laugh at her accent. She read the first page of the story very quietly. No one laughed. By the third page she had forgotten to be afraid, and her voice filled the room. The children asked for another chapter. It was, she wrote to her mother that night, a much ______ day than she had expected.
++ better
+- longer || Dài hơn: đoạn không nói về độ dài của ngày.
+- colder || Lạnh hơn: không có thời tiết.
+- quieter || Yên tĩnh hơn: giọng cô "filled the room".
+E Cô sợ bị cười mà không ai cười, trẻ còn xin nghe tiếp: ngày tốt hơn cô tưởng.
+#WIC E
+P Hedgehogs are covered with about five thousand stiff spines. When a fox comes near, a hedgehog does not run. It pulls in its head and feet and rolls itself into a ball, and the fox finds nothing soft to bite. After a while, the fox usually gives up. The hedgehog stays in its ball until it is ______ that the danger has passed.
++ sure
+- sorry || Tiếc: không ai tiếc khi nguy hiểm qua đi.
+- angry || Giận: không hợp với việc chờ cho an toàn.
+- surprised || Ngạc nhiên: nó chờ điều này, nên không ngạc nhiên.
+E Nó cuộn mình cho tới khi chắc chắn đã an toàn: sure.
+#WIC E
+P Pepper is so common today that restaurants leave it on every table. In the Middle Ages, it had to be carried from India to Europe by ship and camel, and it passed through many hands on the way. It was so ______ that people sometimes used it to pay their rent.
++ valuable
+- ordinary || Bình thường: đó là tiêu ngày nay.
+- bitter || Đắng: vị không giải thích được việc dùng để trả tiền nhà.
+- heavy || Nặng: hạt tiêu nhẹ, và đoạn không nói cân nặng.
+E Dùng để trả tiền thuê nhà: tiêu có giá trị như tiền, valuable.
+#WIC M
+P A salamander that loses a leg can grow another, with bones, muscles, and skin in the right places. Mammals cannot do this. When we are hurt, our bodies close the wound quickly with a scar, and nothing more grows there. Scientists who study salamanders hope to learn why their wounds do not ______ so soon. The delay may be what gives a new leg time to begin.
++ seal
+- hurt || Đau: đoạn nói về việc vết thương khép lại, không nói về cảm giác.
+- appear || Xuất hiện: vết thương có ngay khi bị mất chân.
+- spread || Lan ra: không nói vết thương to thêm.
+E Đối lập với "close the wound quickly": vết thương của kỳ giông không đóng lại sớm, seal.
+#WIC M
+P The comic strip had appeared in the newspaper every day for forty years, and the editor thought that no one read it anymore. When he left it out one Monday to make room for an advertisement, the telephone rang until evening. He put the strip back on Tuesday. He had ______ its readers, he admitted, because they had never before had any reason to write to him.
++ underestimated
+- entertained || Làm vui: người làm vui độc giả là truyện tranh, không phải ông.
+- misled || Lừa: ông không nói gì sai với độc giả.
+- invited || Mời: họ tự gọi điện.
+E Ông tưởng không ai đọc, hóa ra rất nhiều: ông đã đánh giá thấp số độc giả, underestimated.
+#TSP E
+P The following text is from Rudyard Kipling's 1894 collection The Jungle Book. It was seven o'clock of a very warm evening in the Seeonee hills when Father Wolf woke up from his day's rest, scratched himself, yawned, and spread out his paws one after the other to get rid of the sleepy feeling in their tips.
+Q Which choice best states the main purpose of the text?
++ To show an animal as it wakes from its sleep
+- To explain why an animal sleeps during the day || Không nêu lý do ngủ ngày.
+- To describe an animal that is about to be attacked || Không có mối nguy nào.
+- To compare the way animals sleep with the way people do || Không có con người nào.
+E "woke up", "scratched himself, yawned, and spread out his paws": cảnh con sói thức dậy.
+#TSP M
+P Early films had no sound, but theaters were not silent. A pianist sat beneath the screen and played whatever suited the story. **Some films came with sheets of music, but these were often lost on the way.** A good pianist did not need them. She watched the screen, not her hands, and she could turn a wedding march into a storm in two seconds. Audiences went back to see the same film with a different player, because it was never quite the same film.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It helps to explain why pianists had to be able to make up music as they watched.
+- It gives the reason for which early films were made without sound. || Đoạn không nêu lý do ấy.
+- It shows that theaters paid more for music than they did for films. || Không có chi tiết về tiền.
+- It describes a problem that made audiences stop going to the theater. || Khán giả còn quay lại xem lần nữa.
+E Bản nhạc hay thất lạc, nên người chơi đàn phải tự ứng tác theo màn hình.
+#CTC M
+P1 If you want to remember a face, look at the eyes. In tests, people who looked at the eyes of a stranger recognized the stranger later more often than people who looked at the mouth.
+P2 Students in a new study saw photographs of strangers in two sets. The strangers in one set looked straight ahead, and those in the other were smiling broadly. In the first set, those who looked at the eyes did best. In the second, those who looked at the mouth did just as well.
+Q Based on the texts, how does the study in Text 2 relate to the advice in Text 1?
++ It suggests that the advice is sound but that it matters less when a stranger is smiling.
+- It suggests that the advice is wrong, since looking at the mouth is always the better method. || Bộ ảnh thứ nhất vẫn cho thấy nhìn mắt tốt nhất.
+- It shows that people remember the faces of strangers who smile less well than those of others. || Không so mức nhớ giữa hai bộ ảnh.
+- It repeats the tests that Text 1 describes and obtains the same results in both sets. || Bộ thứ hai cho kết quả khác.
+E Bộ ảnh nhìn thẳng: nhìn mắt tốt nhất (đúng lời khuyên). Bộ cười tươi: nhìn miệng cũng tốt ngang.
+#CID M
+P The following text is from Beatrix Potter's 1902 story The Tale of Peter Rabbit. "Now, my dears," said old Mrs. Rabbit one morning, "you may go into the fields or down the lane, but don't go into Mr. McGregor's garden: your Father had an accident there; he was put in a pie by Mrs. McGregor."
+Q According to the text, why does Mrs. Rabbit warn her children about the garden?
++ Because their father met with a disaster in it
+- Because it is farther from home than the fields are || Không có khoảng cách nào được nói tới.
+- Because their father is waiting there for them || Người cha đã bị làm bánh.
+- Because Mr. McGregor has asked them to stay away || Lời dặn là của mẹ, không phải của ông McGregor.
+E Sau dấu hai chấm là lý do: "your Father had an accident there; he was put in a pie".
+#CID M
+P Earthworms do not look important. They have no eyes and no ears, and few people notice them except after rain. But they are always at work. As they dig, they let air and water into the ground, and the leaves that they pull down and eat become food for plants. Charles Darwin, who kept worms in pots in his house, worked out that the worms in an acre of ground could move more than ten tons of earth to the surface each year. He doubted whether any other animal had done so much for the world.
+Q Which choice best states the main idea of the text?
++ Though they are easy to overlook, earthworms do a great deal to keep the soil in good condition.
+- Though they have no eyes or ears, earthworms are able to find the leaves that they like best. || Không nói cách chúng tìm lá.
+- Darwin kept earthworms in pots because he wished to improve the soil of his field. || Ông nghiên cứu chúng; mục đích cải tạo ruộng không được nêu.
+- Earthworms come to the surface after rain because water has filled the holes that they dug. || Đoạn không giải thích điều này.
+E "do not look important... But they are always at work" rồi các ích lợi cho đất.
+#COT M
+P Psychologist Ines Falk claims that people who walk through a doorway are more likely to forget what they were about to do, and that the walking itself is not the cause.
+Q Which finding, if true, would most directly support Falk's claim?
++ People who walked ten meters through a doorway forgot more than people who walked ten meters across one room.
+- People who walked through a doorway forgot less when they had written down what they were about to do. || Ghi ra giấy giúp nhớ, không nói gì về vai trò của cửa.
+- People who walked slowly forgot as much as people who walked quickly in the same large room. || Không có cửa để so.
+- People who walked twenty meters forgot more than people who walked ten meters through the same doorway. || Cho thấy đi xa hơn thì quên nhiều hơn, trái với vế hai của cô.
+E Cùng mười mét, chỉ khác có cửa hay không: quên nhiều hơn là do cửa, không do việc đi.
+#COT M
+P "The Owl and the Pussy-cat" is an 1871 poem by Edward Lear. A student claims that the poem shows the two animals celebrating together happily.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "And hand in hand, on the edge of the sand, / They danced by the light of the moon"
+- "They sailed away, for a year and a day, / To the land where the Bong-Tree grows" || Đang đi biển, chưa phải ăn mừng.
+- "They took some honey, and plenty of money, / Wrapped up in a five-pound note" || Kể những thứ mang theo.
+- "And there in a wood a Piggy-wig stood / With a ring at the end of his nose" || Tả một con lợn, không có hai nhân vật.
+E "hand in hand" (cùng nhau) và "danced" (ăn mừng) khớp cả hai phần của nhận định.
+#COQ E
+T Books Borrowed From a School Library in One Week
+R Kind of book|Printed|Audio
+R Stories|140|60
+R Science|45|15
+R History|20|35
+P A school librarian expected pupils to choose printed books more often than audiobooks, whatever the subject was. For two of the three kinds of book, she was right. History was the exception: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ pupils borrowed 35 audiobooks but only 20 printed books.
+- pupils borrowed 45 printed books but only 15 audiobooks. || Đó là sách khoa học.
+- pupils borrowed fewer printed books about history than printed stories. || Đúng nhưng so giữa các loại sách, không so sách in với sách nói.
+- pupils borrowed 20 audiobooks but 35 printed books. || Đảo ngược hai con số.
+E Ngoại lệ là nơi sách nói nhiều hơn sách in: 35 so với 20.
+#INF M
+P Many streets in old towns bend, and drivers cannot see far ahead. One town decided to make its streets safer by putting large mirrors at the bends. Accidents did not become fewer. Drivers who had once slowed down because they could see nothing now looked in the mirror, saw that the street was empty, and drove faster than before. The mirrors made it easier to see, but they also ______
+Q Which choice most logically completes the text?
++ made drivers less careful.
+- made the streets narrower than they had been. || Gương không làm đường hẹp lại theo đoạn này.
+- made it harder for drivers to find their way. || Nhìn rõ hơn chứ không khó hơn.
+- made more drivers choose streets without bends. || Không có chi tiết nào.
+E Trước kia không thấy nên đi chậm; nay thấy đường trống nên phóng nhanh: bớt cẩn thận.
+#INF M
+P A museum had two paintings of the same bridge. One was signed and dated 1861, and the other had neither a name nor a date. The people who worked there supposed that both had been painted in the same year. Then a visitor who knew the town noticed that in the painting without a date there was a clock on the tower beside the bridge. The clock, she said, had been put up in 1874. The second painting must therefore have been made ______
+Q Which choice most logically completes the text?
++ later than the first.
+- by someone who had never seen the bridge. || Người vẽ biết cả chiếc đồng hồ trên tháp.
+- before the tower was built. || Trong tranh có tháp.
+- in the same year as the first. || Đồng hồ có từ 1874, tranh đầu là 1861.
+E Tranh có đồng hồ lắp năm 1874 thì phải vẽ từ 1874 trở đi, tức sau 1861.
+#BOU E
+P Starfish do not have ______ push seawater through hundreds of tiny tubes in their arms, and the water does the work that blood does in other animals.
++ blood. They
+- blood, they || Lỗi comma splice.
+- blood they || Thiếu dấu giữa hai câu.
+- blood and, they || Dấu phẩy phải đứng trước "and".
+E Hai câu độc lập: "Starfish do not have blood" và "They push seawater".
+#BOU E
+P The ukulele came from a small guitar that sailors from Portugal brought to Hawaii in ______ people there liked the way the players' fingers jumped on the strings, and the name is often said to mean "jumping flea."
++ 1879; the
+- 1879, the || Lỗi comma splice.
+- 1879 the || Thiếu dấu giữa hai mệnh đề độc lập.
+- 1879; and, the || Dấu phẩy sau "and" sai chỗ.
+E Hai mệnh đề độc lập: chấm phẩy.
+#BOU M
+P The artist Isamu Noguchi designed gardens, stage sets, and playgrounds, but he is known to most people for a ______ of paper and bamboo that costs little and folds flat.
++ lamp
+- lamp, || "of paper and bamboo" là phần cần thiết tả chiếc đèn, không ngăn bằng phẩy.
+- lamp: || Hai chấm phải theo sau mệnh đề đầy đủ và giới thiệu cái gì; ở đây chỉ là cụm "of...".
+- lamp; || Sau chấm phẩy phải là mệnh đề độc lập.
+E "a lamp of paper and bamboo that costs little" là một cụm danh từ liền mạch: không dấu.
+#BOU M
+P If you hold a shell to your ear, you seem to hear the ______ what you really hear is the noise of the room, which the shell makes louder.
++ sea, but
+- sea but || Hai mệnh đề độc lập nối bằng "but" cần dấu phẩy.
+- sea, || Lỗi comma splice.
+- sea but, || Dấu phẩy phải đứng trước "but".
+E "you seem to hear the sea" và "what you really hear is...": phẩy + but.
+#FSS E
+P The keys of the old piano, which has stood in the hall of the school since 1911, ______ yellow now, but the sound is still good, and someone plays it almost every day.
++ are
+- is || Chủ ngữ là "The keys", số nhiều; "piano" chỉ đứng gần.
+- was || Số ít và quá khứ.
+- being || Không phải động từ chính.
+E Bỏ mệnh đề "which has stood...": "The keys... are yellow now".
+#FSS M
+P Every night for a month, the astronomer pointed her telescope at the same part of the sky, wrote down what she saw, and ______ to bed at dawn. On the last night, she saw a light that had not been there before.
++ went
+- goes || Hiện tại không khớp với "pointed", "wrote".
+- going || Phá song hành của chuỗi động từ.
+- to go || Phá song hành.
+E Ba động từ song song: "pointed..., wrote..., and went".
+#FSS M
+P Carved from a single tree by the grandfather of its present owner, ______ Tourists sometimes ask whether they may buy it. The owner always laughs and offers to take them fishing in it instead.
++ the canoe is still used every day.
+- the present owner still uses the canoe every day. || Người chủ không được đẽo từ thân cây.
+- its present owner's family still uses the canoe. || Gia đình không được đẽo từ thân cây.
+- there is a canoe that is still used every day. || "there" không phải vật được đẽo; danh từ phải đứng ngay sau dấu phẩy.
+E Vật "Carved from a single tree" là chiếc thuyền: "the canoe" phải là chủ ngữ.
+#TRA E
+P Baby elephants are born with trunks that they do not know how to use. They swing them about, trip over them, and even suck on them, as human babies suck their thumbs. ______ after about a year of practice, they can pick up a single blade of grass.
++ Finally,
+- Instead, || Không có hai lựa chọn thay thế nhau.
+- For example, || Câu sau là kết quả sau một năm tập, không phải ví dụ cho sự vụng về.
+- Likewise, || Câu sau khác với việc vụng về trước đó.
+E Trình tự thời gian: vụng về, tập một năm, rồi cuối cùng làm được.
+#TRA M
+P The first umbrellas in London were carried by women. A man named Jonas Hanway began to carry one in about 1750, and people shouted at him in the street. The drivers of carriages were especially angry, because a man with an umbrella did not need to pay for a ride in the rain. ______ Hanway went on carrying his umbrella for thirty years, and by the end other men were doing the same.
++ Still,
+- Therefore, || Bị la mắng không phải lý do để tiếp tục.
+- Similarly, || Không có hai việc giống nhau.
+- In fact, || Câu sau không xác nhận hay nhấn mạnh cơn giận mà đi ngược lại nó.
+E Bị la mắng nhưng vẫn làm: nhượng bộ, Still.
+#TRA M
+P A flea is hardly bigger than a grain of sand, and it has no wings. It can still cross a gap that seems far too wide for it, because its legs work like springs. ______ a flea can jump more than fifty times the length of its own body, which very few other animals can do.
++ In fact,
+- However, || Câu sau xác nhận và nhấn mạnh câu trước, không trái với nó.
+- Meanwhile, || Không có hai việc cùng lúc.
+- Otherwise, || Không có điều kiện nào.
+E Câu sau nêu con số làm mạnh thêm điều vừa nói: In fact.
+#SYN E
+N The kayak and the umiak are boats that were used by people of the Arctic.
+N Both were made of animal skins stretched over a frame.
+N A kayak was usually built for one person.
+N An umiak could carry as many as thirty people.
+N Umiaks were used to move families and their belongings.
+Q The student wants to emphasize a difference in size between the two boats. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A kayak was usually built for one person, but an umiak could carry as many as thirty.
+- Both the kayak and the umiak were made of animal skins stretched over a frame. || Đây là điểm giống.
+- Umiaks were used by people of the Arctic to move families and their belongings. || Chỉ nói một loại thuyền.
+- The kayak and the umiak, which were used by people of the Arctic, were not used in the same way. || Có khác nhau nhưng không nói về kích thước.
+E "difference in size": một người so với ba mươi người.
+#SYN M
+N Sylvan Goldman owned grocery stores in Oklahoma.
+N In 1937, he put the first shopping carts in his stores.
+N At first, customers did not want to use them.
+N Goldman hired people to walk around the stores and shop with the carts.
+N Customers saw them and began to use the carts too.
+Q The student wants to explain how Goldman got customers to use shopping carts. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ When customers did not want to use his shopping carts, Goldman hired people to shop with them, and customers who saw this began to use the carts too.
+- Sylvan Goldman, who owned grocery stores in Oklahoma, put the first shopping carts in his stores in 1937. || Nói về lúc ra đời, không nói cách thuyết phục khách.
+- Although customers did not want to use shopping carts at first, they later began to use them in Goldman's stores. || Có kết quả nhưng thiếu cách làm.
+- In 1937, Goldman hired people to work in his grocery stores in Oklahoma, where customers used shopping carts. || Không nói họ được thuê để làm gì.
+E "how": thuê người đẩy xe đi mua hàng cho khách thấy và làm theo.

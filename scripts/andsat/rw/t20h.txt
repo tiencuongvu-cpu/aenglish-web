@@ -1,0 +1,216 @@
+#WIC H
+P Forgers of paintings are usually undone by a detail: a pigment that had not been invented, a nail of the wrong shape. The forger Han van Meegeren took great care over such things, and in the 1930s he deceived the leading expert on Vermeer. What strikes viewers now is that the pictures do not look like Vermeers at all. Their heavy-lidded faces look like those of film stars of the 1930s. To the people who first admired them, this was invisible, because it was everywhere. Every age has a style that it cannot see, and a forger's work is most ______ for those who share his.
++ persuasive
+- transparent || Dễ nhìn thấu: ngược lại, người cùng thời không nhận ra.
+- offensive || Xúc phạm: không ai thấy bị xúc phạm.
+- instructive || Bổ ích: đoạn nói về việc bị lừa, không về việc học được gì.
+E Người cùng thời không thấy được nét thời đại trong tranh giả, nên dễ tin nó nhất: persuasive.
+#WIC H
+P The founder of the orchestra disliked soloists. She paid every player the same wage, changed the seating at each concert, and printed the names in alphabetical order. Audiences nevertheless learned to listen for one oboe. Letters asked who was playing it, and a newspaper found out. The founder did not dismiss the player, as some expected, nor did she promote him. She programmed a season of music without oboes. It was a characteristically ______ reply: nobody had been punished, nothing had been said, and everyone had understood.
++ oblique
+- magnanimous || Rộng lượng: bà không tha thứ mà trả đũa ngầm.
+- vehement || Dữ dội: "nothing had been said".
+- impulsive || Bốc đồng: lên chương trình cả mùa diễn là việc có tính toán.
+E Không phạt, không nói, mà ai cũng hiểu: cách trả lời gián tiếp, oblique.
+#WIC X
+P Eyewitnesses who are certain are believed, and juries are seldom told how little certainty is worth when it comes late. A witness who picks out a suspect at once, and says at once that she is sure, is usually right. But certainty grows. A witness who hesitated in March, and who has since been thanked by the police, questioned by a lawyer, and shown the same face again, may be quite sure by November. She is not lying. Her confidence in court is real, but it is ______, a record less of what she saw than of what has happened to her since.
++ acquired
+- feigned || Giả vờ: "She is not lying. Her confidence in court is real".
+- diminished || Giảm đi: sự chắc chắn tăng lên.
+- unshakable || Không lay chuyển: không giải thích được phần "a record less of what she saw than of what has happened to her since".
+E Sự tự tin có được về sau (được cảm ơn, được hỏi, xem lại khuôn mặt), không phải từ lúc chứng kiến: acquired.
+#WIC X
+P It would be convenient if the word "natural" on a label meant something. In many countries it means very little, and a food that is called natural may contain almost anything that was once part of a plant. Shoppers know this, or say that they do when they are asked. Their purchases say otherwise. In a trial, the word raised sales of a plain oatmeal by a fifth, even among people who had just read a paragraph explaining that the term was not regulated. Their skepticism was perfectly genuine. It was also ______, in the sense that it had no effect on what they put into their baskets.
++ idle
+- misplaced || Đặt nhầm chỗ: sự nghi ngờ của họ là đúng, nhãn thật sự ít ý nghĩa.
+- insincere || Không thành thật: "perfectly genuine".
+- contagious || Lây lan: không ai truyền sự nghi ngờ cho ai.
+E "in the sense that it had no effect": nghi ngờ mà không dẫn tới hành động nào, idle (suông, vô tác dụng).
+#WIC X
+P The two biographies of the general appeared in the same month, and critics set them side by side. The longer one forgives nothing: every retreat is dated, every debt is added up. The shorter one mentions the retreats and the debts too, but it has a way of placing them after a victory or before a kindness, so that the reader has hardly noticed them when they are gone. The second book is not less truthful than the first. It is more ______, and a general who had read them both would have known which author to invite to dinner.
++ solicitous
+- meticulous || Tỉ mỉ: đó là cuốn thứ nhất, ghi ngày tháng và cộng nợ.
+- skeptical || Hoài nghi: ngược với cách nói nhẹ đi cho vị tướng.
+- evenhanded || Công bằng: cách sắp đặt có lợi cho vị tướng, không công bằng.
+E Đặt thất bại cạnh chiến thắng để độc giả ít để ý: cuốn sách lo giữ thể diện cho ông, solicitous (ân cần, quan tâm chăm chút).
+#TSP H
+P The following text is from Francis Bacon's 1625 essay "Of Studies." Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider. Some books are to be tasted, others to be swallowed, and some few to be chewed and digested; that is, some books are to be read only in parts; others to be read, but not curiously; and some few to be read wholly, and with diligence and attention.
+Q Which choice best describes the overall structure of the text?
++ It rejects several aims of reading in favor of another and then distinguishes among the degrees of effort that books call for.
+- It rejects several aims of reading in favor of another and then admits that few books are worth the effort that this aim requires. || Ông phân loại cách đọc, không than rằng sách ít giá trị.
+- It lists several aims of reading in order of importance and then explains which books are best suited to each of them. || Các mục đích đầu bị bác bỏ, không xếp hạng; phần sau không ghép sách với mục đích.
+- It compares reading with eating and then argues that the comparison is misleading for books that must be read with attention. || Ông dùng phép so sánh ấy để giải thích, không bác nó.
+E "Read not to... nor... nor... but to weigh and consider" (bác bỏ rồi chọn một), sau đó "tasted, swallowed, chewed": ba mức công phu.
+#TSP X
+P A rumor is often compared to a disease, and the comparison has been useful: the same equations will describe the spread of both. Like all comparisons, it has a point at which it breaks. A person who catches influenza does not decide to catch it, and passes on exactly what was received. **A person who hears a rumor may think it over, improve it, and choose whom to tell.** Studies in which a story is handed from one volunteer to another find that it changes in regular ways, losing whatever is hard to explain and keeping whatever is easy to feel. A disease that behaved like this would select its patients and correct its own symptoms.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It identifies the element of choice that a familiar comparison leaves out of account.
+- It gives an instance of the way in which equations can describe two things at once. || Ví dụ này cho thấy chỗ hai thứ KHÁC nhau.
+- It explains why a rumor usually spreads more quickly than a disease does. || Đoạn không so tốc độ.
+- It concedes that a rumor may be more accurate after it has been passed on. || "improve it" là làm cho hay hơn; nghiên cứu cho thấy nó mất chi tiết.
+E Câu trước: người bệnh không chọn. Câu này: người nghe tin đồn có suy nghĩ, có chọn. Đó là chỗ phép so sánh "breaks".
+#CTC X
+P1 Museums that hold objects taken in colonial wars often say that they keep them safe. The claim deserves to be tested as any other claim is. We should ask how many of the objects have been lost, damaged, or sold since they arrived, and how many are ever shown. Where the answers are poor, the argument from safety falls, and with it the case for keeping them.
+P2 I have spent twenty years asking for the return of my town's bronze drums, and I have learned to be wary of allies. Some of them prove, with excellent figures, that the museum has looked after the drums badly. Suppose that next year it looks after them well. If a thing was stolen, the thief's housekeeping is not the question.
+Q Based on the texts, what would the author of Text 2 most likely say about the test proposed in Text 1?
++ That it concedes too much, since it implies that a museum with good answers would be entitled to keep what was taken
+- That it is unlikely to be carried out, since museums do not publish figures about what they have lost or damaged || Text 2 nói các đồng minh có "excellent figures".
+- That it is too severe, since a museum that has looked after objects badly may learn to look after them well || Tác giả không bênh bảo tàng; "Suppose" chỉ để cho thấy lập luận yếu.
+- That it is needed only where the objects were bought rather than taken in a war || Text 2 không phân biệt đồ mua.
+E Text 1: giữ kém thì mất quyền giữ. Ngầm: giữ tốt thì được giữ. Text 2 bác chính tiền đề ấy: đồ bị lấy cắp thì chuyện giữ tốt hay kém không liên quan.
+#CID X
+P The following text is from Robert Browning's 1842 poem "My Last Duchess." A duke is showing a visitor a portrait of his late wife. "She had / A heart—how shall I say?—too soon made glad, / Too easily impressed; she liked whate'er / She looked on, and her looks went everywhere."
+Q Based on the text, what does the duke hold against his late wife?
++ She took pleasure in things without distinguishing among them.
+- She pretended to be pleased by things that she disliked. || "too soon made glad": bà vui thật, và vui quá dễ.
+- She was seldom satisfied with what she had been given. || Ngược lại: bà thích mọi thứ.
+- She spent her time looking at portraits rather than at him. || Bức chân dung là của bà; không nói bà xem tranh.
+E "liked whate'er she looked on", "too easily impressed": ông trách bà gì cũng thích, không phân biệt.
+#CID X
+P An ice core is often called an archive, and for some purposes it is a very good one. Each winter's snow is pressed down by the next, and the air between the flakes is sealed into bubbles that can be opened hundreds of thousands of years later. But the bubbles do not close at once. For decades, and at the coldest sites for thousands of years, air goes on moving through the upper snow, so that the air in a bubble is younger than the ice around it. Early studies that overlooked this seemed to show warming coming long before the rise in carbon dioxide. When the difference in age was worked out more exactly, most of the gap closed. The archive had been truthful all along, but it had been keeping two calendars.
+Q Which choice best states the main idea of the text?
++ Ice cores preserve reliable evidence of past climates, but it can mislead those who do not allow for the difference in age between the ice and the air within it.
+- Ice cores preserve reliable evidence of past temperatures, but the air within them is too young to show how much carbon dioxide there once was. || Không khí vẫn dùng được; chỉ cần tính đúng tuổi của nó.
+- Early studies of ice cores overlooked the movement of air through the upper snow and therefore failed to find any sign of past warming. || Họ thấy có ấm lên, nhưng xếp sai thứ tự thời gian.
+- Ice cores show that, contrary to what has long been believed, past rises in carbon dioxide took place long before the warming that is linked with them. || Đoạn chỉ nói khoảng cách gần như khép lại, không đảo thứ tự.
+E "truthful all along" (đáng tin) + "keeping two calendars" (băng và khí khác tuổi): phải tính tới chênh lệch ấy.
+#COT X
+P People who are asked to think aloud while they solve a puzzle often solve it as well as those who work in silence. Psychologist Oluwaseun Adebayo claims that thinking aloud nevertheless does harm in one kind of puzzle: that in which a solver must give up a wrong assumption, and in which the answer, when it comes, seems to arrive all at once.
+Q Which finding, if true, would most directly support Adebayo's claim?
++ Speaking lowered the share of puzzles solved when the first idea that occurred to most people had to be discarded, but it made no difference when the answer could be reached step by step.
+- Speaking lowered the share of puzzles solved by about the same amount, whether or not the first idea that occurred to most people had to be discarded. || Tác hại xảy ra ở MỌI loại câu đố, trái với "one kind".
+- People who had spoken aloud said more often than people who had been silent that the answer to a puzzle had seemed to arrive all at once. || Nói về cảm giác khi tìm ra, không về tác hại.
+- People took longer to solve puzzles in which the first idea that occurred to most of them had to be discarded, whether or not they spoke aloud. || Cho thấy loại câu đố ấy khó hơn, không cho thấy nói to gây hại.
+E Nhận định có hai phần: hại ở loại phải bỏ giả định sai VÀ chỉ ở loại ấy. Cần kết quả khác nhau giữa hai loại.
+#COT X
+P "Dover Beach" is an 1867 poem by Matthew Arnold. A student claims that the speaker turns to another person for faithfulness precisely because he finds none of the world's apparent promise to be real.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Ah, love, let us be true / To one another! for the world, which seems / To lie before us like a land of dreams, / So various, so beautiful, so new, / Hath really neither joy, nor love, nor light"
+- "And we are here as on a darkling plain / Swept with confused alarms of struggle and flight, / Where ignorant armies clash by night." || Thế giới tối tăm, nhưng không có lời kêu gọi ai chung thủy, cũng không có vẻ hứa hẹn bề ngoài.
+- "The Sea of Faith / Was once, too, at the full, and round earth's shore / Lay like the folds of a bright girdle furled." || Nói về niềm tin của thời trước.
+- "Come to the window, sweet is the night-air! / Only, from the long line of spray" || Gọi người kia tới, nhưng vì cảnh đẹp chứ không vì thế giới dối trá.
+E Ba phần: "let us be true to one another" (chung thủy), "for" (vì), "seems... Hath really neither joy" (vẻ đẹp hứa hẹn là không thật).
+#COQ X
+T Patients Who Recovered Within Two Weeks, by Severity and Treatment
+R Severity and treatment|Number treated|Number recovered
+R Mild, new drug|40|38
+R Mild, old drug|160|144
+R Severe, new drug|160|80
+R Severe, old drug|40|16
+P A hospital compared a new drug with an old one. Of the 200 patients who were given each, 118 recovered with the new drug and 160 with the old, and a newspaper reported that the new drug had failed. A physician objected. Doctors had tended to save the new drug for their worst cases, she said, and the totals therefore compared sick people with less sick people. When patients are compared with others who were as ill as they were, the old drug loses its advantage: ______
+Q Which choice most effectively uses data from the table to complete the physician's argument?
++ among mild cases, 95 percent recovered with the new drug and 90 percent with the old, and among severe cases, 50 percent recovered with the new drug and 40 percent with the old.
+- the new drug was given to 160 of the severe cases and only 40 of the mild ones, whereas the old drug was given to 40 of the severe cases and 160 of the mild ones. || Đúng và giải thích vì sao tổng số gây hiểu lầm, nhưng chưa cho thấy kết quả khi so người bệnh ngang nhau.
+- among patients who were given the new drug, 95 percent of the mild cases recovered but only 50 percent of the severe ones, and the old drug showed a similar pattern. || So nhẹ với nặng, không so hai loại thuốc.
+- among mild cases, 144 patients recovered with the old drug and 38 with the new, and among severe cases, 80 patients recovered with the new drug and 16 with the old. || Dùng số người thay vì tỉ lệ, trong khi số người được điều trị rất khác nhau.
+E Phải so TỈ LỆ trong từng mức bệnh: nhẹ 38/40 = 95% với 144/160 = 90%; nặng 80/160 = 50% với 16/40 = 40%. Thuốc mới hơn ở cả hai.
+#INF X
+P Fishing crews on a certain coast must report every shark that they catch by accident. After the reports were required, the number of sharks reported rose for three years, and a member of the regional council declared that the crews had grown careless. A biologist on the council was less sure. Observers had been placed on a tenth of the boats, chosen by lot, in all three years, and they counted sharks for themselves. Their counts did not rise. What had risen was the share of the sharks counted by the observers that the crews of those same boats also put into their reports. The biologist concluded that over the three years, the crews had ______
+Q Which choice most logically completes the text?
++ come to report their catches more fully rather than to catch more sharks.
+- learned to avoid sharks, so that fewer were caught even though more were reported. || Số đếm của quan sát viên "did not rise"; không nói là giảm.
+- reported more sharks than they had caught in order to satisfy the council. || Cái tăng là phần cá mập CÓ THẬT được khai, không phải khai khống.
+- caught more sharks on the boats that carried no observers than on those that did. || Tàu được bốc thăm và không có số liệu nào về các tàu kia cho thấy điều đó.
+E Số cá mập thật không tăng; tỉ lệ được khai báo tăng: thuyền viên khai đầy đủ hơn.
+#INF X
+P Obsidian is a volcanic glass that breaks into very sharp edges, and the obsidian of each volcano has a chemical signature of its own. At a settlement that was lived in for a thousand years, the oldest layers contain obsidian from a volcano 20 kilometers away. In later layers there is more and more from a volcano 400 kilometers away, though the nearer source was never used up. The distant obsidian is no sharper than the near, and tools of the two kinds show the same marks of use. But while the near obsidian is found in every house, the distant kind is found almost entirely in the few largest. It is likely, therefore, that people brought the distant obsidian to the settlement because ______
+Q Which choice most logically completes the text?
++ having it set some households apart from the rest.
+- it was better suited to certain tasks than the near obsidian was. || "no sharper" và "the same marks of use": không khác về công dụng.
+- the near obsidian had become too scarce to supply every house. || "never used up", và nó có ở mọi nhà.
+- the largest houses had been built by people who came from the distant volcano. || Không có chứng cứ nào về nguồn gốc người ở; việc trao đổi hàng đủ giải thích.
+E Loại trừ: không sắc hơn, không dùng khác, đá gần không cạn. Còn lại: nó nằm ở nhà lớn, tức là dấu hiệu địa vị.
+#BOU X
+P The astronomer had asked for one clear night, and she was given ______ by the time the clouds came in on the tenth, she had photographed the object so often that she could have drawn it from memory.
++ nine;
+- nine, || Lỗi comma splice.
+- nine || Thiếu dấu; người đọc sẽ hiểu nhầm "nine by the time".
+- nine, and, || Dấu phẩy sau "and" cắt sai khi không có phần chèn đóng lại.
+E Mệnh đề sau là "by the time..., she had photographed...": độc lập, nên cần chấm phẩy.
+#BOU X
+P Critics who call the novel plotless are not wrong, but they have mistaken a decision for a ______ nothing happens to the two sisters because, as the author tells us on the first page, everything already has.
++ defect:
+- defect, || Lỗi comma splice.
+- defect || Thiếu dấu giữa hai mệnh đề độc lập.
+- defect that || "a defect that nothing happens" làm hỏng nghĩa và cấu trúc.
+E Phần sau giải thích vì sao sự thiếu cốt truyện là chủ ý: hai chấm.
+#BOU X
+P The question that the inspectors kept returning to, and that nobody in the control room, however ______ was why the alarm had been switched off eleven minutes before the pressure began to rise.
++ experienced, could answer,
+- experienced could answer, || "however experienced" là phần chèn, phải đóng bằng dấu phẩy.
+- experienced, could answer || Cụm "and that nobody... could answer" mở bằng phẩy nên phải đóng trước "was".
+- experienced could answer || Thiếu cả hai dấu phẩy đóng.
+E Hai phần chèn lồng nhau: ", however experienced," và ", and that nobody... could answer,". Bỏ hết: "The question... was why...".
+#BOU X
+P Of the four mountains that the expedition had hoped to climb, two were closed by ______ a third turned out, when the fog lifted, to be a mere shoulder of the fourth.
++ snow, and
+- snow, || Hai mệnh đề độc lập chỉ nối bằng phẩy: comma splice.
+- snow and, || Dấu phẩy phải đứng trước "and".
+- snow; and, || Dấu phẩy sau "and" tách nó khỏi chủ ngữ "a third".
+E "two were closed by snow" và "a third turned out... to be...": hai mệnh đề độc lập nối bằng phẩy + and.
+#FSS X
+P Among the papers that the poet's sister left to the library ______ a list of the books that he had borrowed from her and never returned, with the date on which she had asked for each of them back.
++ is
+- are || Chủ ngữ đứng SAU động từ: "a list", số ít; "papers" thuộc cụm giới từ.
+- were || Số nhiều.
+- being || Không phải động từ chính.
+E Đảo ngữ: "Among the papers... is a list". Chủ ngữ là "a list".
+#FSS X
+P The hospital now requires that every nurse who is new to the ward ______ with a senior colleague for a month, a rule that was made after three mistakes in one week had been traced to a label that everyone but the newcomers knew to be wrong.
++ work
+- works || Sau "requires that" dùng dạng nguyên thể: every nurse work.
+- worked || Không dùng quá khứ sau "now requires that".
+- will work || "requires that" không đi với "will".
+E Sau động từ yêu cầu ("requires that"), động từ ở dạng nguyên thể không chia: "that every nurse... work".
+#FSS X
+P Believed for two centuries to have been lost in a fire, ______ A student who was looking for something else had opened a box marked "receipts" and found the first page of it, in the composer's own hand, folded around a bill for candles.
++ the score of the opera turned up in 1994 in the attic of a bank.
+- a bank's attic was where the score of the opera turned up in 1994. || Căn gác không phải thứ bị tưởng là đã cháy.
+- workers at a bank came upon the score of the opera in 1994 in an attic. || Chủ ngữ là "workers", không phải thứ bị tưởng là đã cháy.
+- in 1994 the attic of a bank turned out to contain the score of the opera. || Chủ ngữ là "the attic".
+E Thứ "Believed... to have been lost in a fire" là bản tổng phổ: "the score of the opera" phải là chủ ngữ ngay sau.
+#TRA X
+P The first sundials told a kind of time that no clock tells now. The day was divided into twelve hours from sunrise to sunset, whatever the season, so that an hour in June was longer than an hour in December. When mechanical clocks appeared, their hours were all alike, and it is tempting to say that they were more accurate. ______ accuracy had nothing to do with it. A sundial of the old kind was perfectly accurate; it measured something else. What the clocks changed was not how well the hour was known but what an hour was.
++ Strictly speaking, though,
+- For that very reason, || Câu sau bác bỏ ý "more accurate", không phải hệ quả của nó.
+- By the same token, || Câu sau không nêu điểm tương tự.
+- Sooner or later, || Không có diễn tiến thời gian.
+E "it is tempting to say" báo một ý sắp bị chỉnh lại: "Strictly speaking, though".
+#TRA X
+P Placebos are pills with nothing in them, and it is usually supposed that they help only those who believe them to be real. A group of doctors tested this with patients who suffered from a painful disorder of the bowel. Half were given nothing. The other half were given pills in a bottle marked "placebo" and were told plainly that the pills contained no medicine. Those who took the pills felt better than those who did not. ______ a belief in the pills cannot have been the whole of the matter, though the doctors were careful to add that a disease that no one can see on a scan may be more open to such effects than one that anyone can.
++ In this trial, at least,
+- In spite of this result, || Kết luận đi THEO kết quả, không ngược với nó.
+- In every illness, therefore, || Quá rộng; phần sau cảnh báo các bệnh khác có thể khác.
+- In the meantime, || Không có quan hệ thời gian.
+E Kết luận rút từ thử nghiệm nhưng được giới hạn (bác sĩ dè dặt về bệnh khác): "In this trial, at least".
+#TRA X
+P A committee that must choose one plan from three is often advised to vote on them two at a time. The advice sounds harmless. Suppose, though, that a third of the members prefer the plans in the order A, B, C, a third in the order B, C, A, and a third in the order C, A, B. A then beats B, and B beats C, by two votes to one in each case. ______ C beats A by the same margin. Whichever plan is left standing at the end, a majority would have preferred another, and the winner is decided by whoever sets the order of the votes.
++ One might expect A to beat C as well; in fact,
+- One might expect C to beat A as well; in fact, || Nếu A thắng B, B thắng C thì người ta chờ A thắng C, không phải C thắng A; và nếu chờ đúng thế thì không còn "in fact".
+- It follows from these two results that || Hai kết quả ấy không kéo theo C thắng A; điều bất ngờ chính là ở đó.
+- Were the order of the votes to be changed, || "beats" là sự thật với mọi thứ tự bỏ phiếu; đổi thứ tự không làm C thắng A.
+E Trực giác: A > B, B > C thì A > C. Thực tế: nhóm 2 (B, C, A) và nhóm 3 (C, A, B) đều thích C hơn A, nên C thắng A 2–1.
+#SYN X
+N A 2009 study found that students who listened to music while they studied remembered less than those who studied in silence.
+N The music in the 2009 study was songs with words.
+N A 2016 study used music without words and found no difference between the two groups.
+N In both studies, students learned lists of words.
+N Neither study tested students who were used to studying with music.
+Q The student wants to offer a possible explanation for why the two studies had different results. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Music may have harmed students' memory for words in 2009 but not in 2016 because only the songs in the earlier study had words of their own.
+- Music harmed students' memory in the 2009 study but made no difference in the 2016 study, although students learned lists of words in both. || Nêu sự khác nhau và một điểm giống, không giải thích.
+- The two studies may have had different results because neither of them tested students who were used to studying with music. || Đây là điểm GIỐNG nhau của hai nghiên cứu, không giải thích được chỗ khác.
+- Students who listen to music while they study may remember less than those who study in silence because they are learning lists of words. || Cả hai nghiên cứu đều dùng danh sách từ, và câu này chỉ khớp với năm 2009.
+E Lời giải thích phải dựa vào điều KHÁC nhau giữa hai nghiên cứu: nhạc có lời và nhạc không lời.
+#SYN X
+N In the 1850s, John Snow suspected that cholera was spread by water.
+N Most doctors believed that it was spread by bad air.
+N Two companies supplied water to the same streets of London.
+N One of them had moved its pipe upriver, away from the city's sewage; the other had not.
+N Houses supplied by the second company had more than eight times as many deaths from cholera as an equal number of houses supplied by the first.
+Q The student wants to show why Snow's comparison told against the belief of most doctors. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Houses in the same streets shared the same air, yet those whose water was drawn near the city's sewage had more than eight times as many cholera deaths as an equal number supplied from upriver.
+- Houses supplied by one company had more than eight times as many cholera deaths as an equal number supplied by the other, which had moved its pipe away from the city's sewage. || Có số liệu nhưng thiếu mấu chốt: hai loại nhà ở CÙNG phố, tức cùng không khí.
+- Most doctors in the 1850s believed that cholera was spread by bad air, but John Snow, who compared houses that were supplied by two companies, suspected that it was spread by water. || Nêu hai ý kiến trái nhau, không nêu bằng chứng.
+- Two companies supplied water to the same streets of London in the 1850s, and only one of them had moved its pipe upriver, away from the sewage that most doctors blamed for bad air. || Không có kết quả về số người chết; phần cuối còn thêm điều ghi chú không nói.
+E Muốn bác "bad air" phải cho thấy không khí GIỐNG nhau (cùng phố) mà số chết khác hẳn, do nước.

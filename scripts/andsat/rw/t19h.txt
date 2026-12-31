@@ -1,0 +1,217 @@
+#WIC M
+P Aluminum was once dearer than gold. Though it is the most common metal in the earth's crust, no one knew how to separate it cheaply from the minerals that contain it, and Napoleon III is said to have kept a set of aluminum forks for his most honored guests. In 1886, two young men, working on different continents, found the same inexpensive method. Within a few years the price had ______, and the emperor's treasure had become a material for saucepans.
++ plummeted
+- fluctuated || Dao động: giá không lên xuống mà rơi hẳn.
+- stabilized || Ổn định: trái với việc từ quý hơn vàng thành vật liệu làm nồi.
+- escalated || Leo thang: ngược chiều.
+E Có cách làm rẻ, từ "treasure" thành "saucepans": giá rơi mạnh, plummeted.
+#WIC H
+P The mayor's memoir is generous to her allies and more generous to her enemies, and reviewers have admired its fairness. They might have asked why the chapter on the harbor strike is four pages long. Everything in it is accurate. The names of the men who were dismissed, however, do not appear, nor does the name of the official who dismissed them, and that official was the mayor. The book is not dishonest. It is ______, and only a reader who already knows the story will notice where.
++ reticent
+- vindictive || Thù dai: sách "generous to her enemies".
+- inaccurate || Không chính xác: "Everything in it is accurate".
+- repetitive || Lặp lại: vấn đề là thiếu, không phải thừa.
+E Không nói dối nhưng lặng lẽ bỏ qua chỗ bất lợi: reticent (dè dặt, kín tiếng).
+#WIC H
+P Philosophers sometimes write as though doubt were a kind of failure, a gap where knowledge ought to be. The physicist's laboratory suggests another view. There, a measurement that is reported without its uncertainty is regarded as unfinished, and a number followed by an honest margin of error is worth more than a bare one. Doubt that has been measured does not ______ a result. It tells other people how far the result may be trusted, and so it makes the result usable.
++ undermine
+- constitute || Tạo thành: không ai nói sự nghi ngờ là chính kết quả.
+- necessitate || Đòi hỏi: không khớp với "so it makes the result usable".
+- anticipate || Đi trước, đoán trước: đoạn nói về giá trị của kết quả, không về thứ tự.
+E "It makes the result usable" là vế trái ngược: nghi ngờ được đo không làm yếu kết quả, undermine.
+#WIC H
+P For decades, historians treated the diary of the merchant Osei as a plain record of sales. A recent reading is more ______. It notes that he entered the weather only on days when a debt had not been paid, and that the word he used for "storm" was also, in his town, a word for a quarrel. The diary may have been a ledger, this reading suggests, but it was a ledger in which its owner complained.
++ nuanced
+- cursory || Qua loa: cách đọc này để ý chi tiết rất nhỏ.
+- conventional || Theo lối cũ: nó khác với cách đọc nhiều thập kỷ.
+- dismissive || Coi nhẹ: nó thấy nhiều ý nghĩa hơn trong nhật ký, không phải ít hơn.
+E Đối lập với "plain record": cách đọc mới tinh tế, nhiều tầng nghĩa, nuanced.
+#WIC X
+P Nothing in the composer's letters supports the legend that she wrote the quartet in a single night. The legend survives because it is ______ with what listeners believe they hear. The music seems to pour out without a pause. That impression was built with care: eleven drafts exist, and in each of the later ones a rest or a repeated phrase has been removed. The effect of haste took her fourteen months.
++ consonant
+- incompatible || Không tương hợp: khi đó truyền thuyết đã khó sống sót.
+- synonymous || Đồng nghĩa: một câu chuyện không "đồng nghĩa" với điều người ta nghe.
+- preoccupied || Bận tâm: truyền thuyết không bận tâm về điều gì.
+E Nhạc nghe như tuôn ra một mạch, nên truyền thuyết "viết trong một đêm" hợp với cảm nhận ấy: consonant with.
+#TSP H
+P The following text is from Thomas Paine's 1776 pamphlet The American Crisis. Tyranny, like hell, is not easily conquered; yet we have this consolation with us, that the harder the conflict, the more glorious the triumph. What we obtain too cheap, we esteem too lightly: it is dearness only that gives every thing its value.
+Q Which choice best states the main purpose of the text?
++ To encourage readers by presenting the difficulty of a struggle as a source of its worth
+- To persuade readers that a struggle will be less difficult than they have been told || Ông nói thẳng là "not easily conquered".
+- To criticize readers for having paid too little attention to the cost of a struggle || "we" gồm cả tác giả; ông an ủi chứ không trách.
+- To assure readers that a struggle will succeed because their enemies lack conviction || Không nói gì về niềm tin của đối phương.
+E "yet we have this consolation": khó khăn làm chiến thắng vẻ vang và có giá trị hơn.
+#TSP H
+P Economists have a story about a fishing village on the coast of Kerala. Before mobile phones arrived there, a boat with a full net made for the nearest harbor, and if other boats had done the same, much of the fish was thrown away while a market along the coast had none. With phones, crews could ask about prices before they landed. Waste almost disappeared. **The fishermen earned more, and their customers paid less.** This is often told as a story about technology. It is better understood as a story about information, which the phones only happened to carry.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It shows that a change that ended waste was a benefit to both sellers and buyers.
+- It introduces an outcome that calls into question the claim that waste had disappeared. || Kết quả này đi cùng việc hết lãng phí, không nghi ngờ nó.
+- It explains how crews learned which of the harbors along the coast lacked fish. || Câu trước đã nói: họ hỏi giá qua điện thoại.
+- It states the interpretation of the story that the author of the text goes on to reject. || Cách hiểu bị sửa lại là "a story about technology".
+E Cả người bán lẫn người mua cùng được lợi khi hết lãng phí.
+#CTC H
+P1 The great libraries of the ancient world are remembered for their fires. Fire makes a good story, but it was not the main enemy. Papyrus decays, and a scroll that nobody recopied within a few centuries was lost whether or not a library burned.
+P2 The burning of a library is a disaster partly because of what it does to those who survive it. A city that has lost its library loses the scholars and copyists who worked there. Books that might have been replaced are then not replaced, because the people who knew which ones mattered have gone.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that fire "was not the main enemy"?
++ By suggesting that a fire could bring about the very neglect that Text 1 regards as the greater danger
+- By denying that a scroll that nobody recopied would eventually have been lost to decay || Text 2 không phủ nhận việc giấy cói mục.
+- By arguing that fires destroyed more scrolls than have usually been supposed || Text 2 nói về con người, không đếm số cuộn.
+- By conceding that scholars and copyists were able to replace most of what had been burned || Ngược lại: sách "are then not replaced".
+E Text 1: thủ phạm chính là không ai chép lại. Text 2: cháy làm mất người chép, nên chính cháy gây ra việc không ai chép lại.
+#CID H
+P The following text is from Jonathan Swift's 1726 novel Gulliver's Travels. The narrator has swum ashore after a shipwreck and fallen asleep. I attempted to rise, but was not able to stir: for, as I happened to lie on my back, I found my arms and legs were strongly fastened on each side to the ground; and my hair, which was long and thick, tied down in the same manner. I likewise felt several slender ligatures across my body, from my arm-pits to my thighs. I could only look upwards.
+Q Based on the text, what does the narrator discover when he wakes?
++ He has been bound so thoroughly that he cannot move even his head.
+- He has been hurt so badly in the shipwreck that he has lost his strength. || Ông không cử động được vì bị trói, không vì bị thương.
+- He has been carried to a place that he cannot recognize from the ground. || Đoạn không nói ông bị đưa đi nơi khác.
+- He has been tied by people whom he can see standing on each side of him. || "I could only look upwards": ông không thấy ai.
+E Tay, chân, tóc, thân đều bị buộc; "I could only look upwards" cho thấy đầu cũng không quay được.
+#CID H
+P The common swift may stay in the air for ten months without landing. It eats, drinks, and probably sleeps on the wing. One might suppose that such a bird must be extraordinarily strong, but its muscles are ordinary for its size. What is unusual is how seldom it uses them. Swifts climb on rising warm air, glide for long distances, and choose their routes by the weather. A swift that is made to flap steadily in a wind tunnel tires much as other birds do. Its endurance, in other words, lies less in its body than in its way of flying.
+Q Which choice best states the main idea of the text?
++ Swifts are able to stay in the air for so long chiefly because they fly in a way that demands little effort.
+- Swifts are able to stay in the air for so long chiefly because their muscles tire less easily than those of other birds. || Trong hầm gió chúng mệt "much as other birds do".
+- Swifts spend much of the year in the air, where they are able to eat, drink, and probably sleep. || Đúng nhưng chỉ là phần mở đầu, bỏ mất lời giải thích.
+- Swifts that are kept in wind tunnels lose the ability to glide for long distances. || Đoạn không nói vậy.
+E Câu cuối tóm ý: sức bền nằm ở cách bay (lượn, nhờ khí nóng), không ở cơ thể.
+#COT H
+P Pilgrims to a medieval shrine left small wax figures there, many of them in the shape of a leg, an arm, or an eye. Historian Clémence Aubry claims that most of these were left in thanks for a cure that had already taken place, not in the hope of a cure to come.
+Q Which finding, if true, would most directly support Aubry's claim?
++ The shrine's records describe most of the people who brought wax figures as walking, seeing, or working without difficulty when they arrived.
+- The shrine's records show that figures of legs were brought more often than those of arms or eyes. || Loại bệnh hay gặp, không nói trước hay sau khi khỏi.
+- Letters from pilgrims describe the figures as expensive and say that families saved for months to buy them. || Giá tiền hợp với cả hai cách giải thích.
+- Letters from pilgrims ask the keepers of the shrine to pray for those who were too ill to travel there. || Cầu xin cho người đang bệnh: nghiêng về phía hy vọng, trái với nhận định.
+E Nếu tới nơi mà đã đi lại, nhìn thấy bình thường thì tượng sáp là để tạ ơn việc đã khỏi.
+#COT H
+P "The Rime of the Ancient Mariner" is a 1798 poem by Samuel Taylor Coleridge about a sailor on a disastrous voyage. A student claims that the poem presents the sailors as suffering in the midst of an abundance of the very thing they lack.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Water, water, every where, / Nor any drop to drink."
+- "Day after day, day after day, / We stuck, nor breath nor motion" || Thiếu gió, nhưng không có gió dồi dào quanh họ.
+- "The ice was here, the ice was there, / The ice was all around" || Có sự dồi dào nhưng không phải thứ họ thiếu.
+- "Alone, alone, all, all alone, / Alone on a wide wide sea!" || Sự cô đơn, không phải thiếu thứ đang tràn ngập.
+E Nước ở khắp nơi mà không có giọt nào uống được: thiếu đúng thứ đang dồi dào.
+#COQ H
+T Share of Seeds That Sprouted, by Time Spent in Storage (percent)
+G line
+R Years in storage|Variety A|Variety B|Variety C
+R 0|96|90|85
+R 5|90|60|82
+R 10|58|34|79
+R 15|20|15|74
+P A seed bank must decide how often to replace the seeds that it keeps. Its director argued against a single rule for all varieties, and against ranking the varieties by how well they sprout when they are fresh. A variety that looks best at the beginning, she pointed out, may not be the one that can be left longest: ______
+Q Which choice most effectively uses data from the graph to complete the director's argument?
++ Variety A sprouted at a higher rate than Variety C when both were fresh, but after 15 years its rate was 20 percent, compared with 74 percent for Variety C.
+- Variety A sprouted at a higher rate than Variety B when both were fresh, and its rate was still higher after 5, 10, and 15 years. || Đúng số liệu nhưng cho thấy thứ hạng ban đầu được giữ, trái ý bà.
+- Variety B lost 30 percentage points in its first 5 years of storage, whereas Variety C lost only 3 percentage points in the same time. || Đúng nhưng B không phải loại tốt nhất lúc đầu.
+- Variety C sprouted at a rate of 85 percent when it was fresh and at a rate of 74 percent after it had been stored for 15 years. || Chỉ nói về C, thiếu loại "looks best at the beginning".
+E Cần loại tốt nhất lúc đầu (A, 96) thua hẳn loại kém nhất lúc đầu (C) sau 15 năm: 20 so với 74.
+#INF H
+P Mosquitoes find people partly by the carbon dioxide that they breathe out, and everyone breathes it out. Yet some people are bitten far more than others. In one study, volunteers wore nylon sleeves on their arms, and the sleeves were then hung in a cage of mosquitoes, with no person present. The insects crowded onto the sleeves of the same few volunteers in every trial, for several years. Since the sleeves gave off no breath, the preference must have been due to ______
+Q Which choice most logically completes the text?
++ something that the volunteers' skin had left on the sleeves.
+- the amount of carbon dioxide that each of the volunteers breathed out. || Ống tay không có hơi thở.
+- the way in which the volunteers moved their arms when they were bitten. || Không có người trong lồng.
+- the kind of nylon from which some of the sleeves had been made. || Đoạn không nói ống tay khác chất liệu; sự ưa thích đi theo người.
+E Loại trừ hơi thở và sự có mặt của người; thứ còn lại trên ống tay là mùi hay chất từ da.
+#INF X
+P A company that makes hiking boots asked its customers how long their last pair had lasted. The average answer was nine years, and the company printed the figure in its advertisements. An engineer there was uneasy. The question had been sent only to people who had bought boots from the company more than once. A customer whose first pair fell apart within a year would probably have bought the next pair from someone else. The figure of nine years, she concluded, was likely to be ______
+Q Which choice most logically completes the text?
++ too high, since those with the worst boots had tended not to be asked.
+- too low, since loyal customers tend to replace their boots before they wear out. || Đoạn không nói vậy; lỗi chọn mẫu làm con số cao lên.
+- too high, since customers tend to forget how long a pair of boots has lasted. || Đúng chiều nhưng sai lý do: đoạn nói về ai được hỏi.
+- too low, since those who had bought only one pair were not included in it. || Nhóm bị bỏ là nhóm có giày hỏng sớm, nên con số cao chứ không thấp.
+E Người có giày hỏng sớm đã bỏ hãng, nên không nằm trong nhóm được hỏi: trung bình bị đẩy lên.
+#BOU H
+P Volcanologists Katia and Maurice Krafft filmed eruptions from closer than most people would have thought ______ one of their films, which explains what a volcano can do to a town, was shown to officials and residents near Mount Pinatubo before it erupted in 1991.
++ wise;
+- wise, || Lỗi comma splice.
+- wise || Thiếu dấu giữa hai mệnh đề độc lập.
+- wise, and, || Dấu phẩy sau "and" cắt sai khi không có phần chèn đóng lại.
+E Hai mệnh đề độc lập: "Volcanologists... filmed..." và "one of their films... was shown...".
+#BOU H
+P The archive holds three kinds of map: those made for sailors, which show the depth of the ______ made for tax collectors, which show who owned what; and those made for kings, which show whatever the king wished to see.
++ water; those
+- water, those || Các mục khác ngăn bằng chấm phẩy ("what; and"), nên mục đầu cũng vậy.
+- water: those || Hai chấm đã dùng để mở danh sách, không dùng để ngăn mục.
+- water those || Thiếu dấu ngăn giữa hai mục.
+E Danh sách có dấu phẩy bên trong từng mục: ngăn các mục bằng chấm phẩy.
+#BOU H
+P The surgeon whose portrait hangs in the hall sat for it eleven times and disliked ______ the hands, he said, were right, and nobody but his patients had ever looked at anything else.
++ all of it but one part:
+- all of it, but one part || Thiếu dấu câu mạnh trước một mệnh đề độc lập mới.
+- all of it but one part, || Lỗi comma splice.
+- all of it; but one part || Tách "but one part" (nghĩa là "trừ một phần") khỏi cụm của nó và để hai mệnh đề dính nhau.
+E "all of it but one part" = tất cả trừ một phần; dấu hai chấm mở ra phần ấy là gì: đôi tay.
+#BOU X
+P What the engineers could not ______ was why the bridge, which had stood through forty winters, should have begun to hum on a mild evening in May.
++ explain
+- explain, || "What the engineers could not explain" là chủ ngữ của "was"; không đặt phẩy giữa chủ ngữ và động từ.
+- explain: || Hai chấm cắt chủ ngữ khỏi động từ.
+- explain— || Gạch ngang đơn cũng cắt chủ ngữ khỏi động từ.
+E Cả mệnh đề "What the engineers could not explain" làm chủ ngữ: không có dấu nào trước "was".
+#FSS H
+P The committee found that neither the maps drawn by the first expedition nor the journal kept by its leader ______ any mention of the river, although both had been cited for a century as proof that it was there.
++ makes
+- make || Với "neither... nor", động từ theo danh từ gần hơn: "the journal", số ít.
+- have made || Số nhiều.
+- making || Không phải động từ chính của mệnh đề "that".
+E "neither the maps... nor the journal": động từ hợp với "journal", số ít: makes.
+#FSS H
+P By the time the first photograph of the comet reached the newspapers, amateur observers in four countries ______ its path for two weeks, and one of them, a postman, had worked out when it would return.
++ had been tracking
+- have been tracking || Hiện tại hoàn thành không hợp với "By the time... reached".
+- are tracking || Hiện tại không hợp với mốc quá khứ.
+- will have tracked || Tương lai hoàn thành không hợp với "reached".
+E Việc kéo dài hai tuần trước một mốc quá khứ, song song với "had worked out": had been tracking.
+#FSS X
+P Long dismissed as the work of an amateur, ______ The pigments, a chemist has shown, were mixed by a method known only to the painter's teacher and three of his pupils.
++ the small landscape in the hall is now thought to be an early work by a master.
+- a master is now thought to have painted the small landscape in the hall. || Thứ bị coi nhẹ là bức tranh, không phải bậc thầy.
+- experts now think that the small landscape in the hall is an early work by a master. || "experts" không phải thứ bị coi là tranh của người nghiệp dư.
+- the hall contains a small landscape that is now thought to be an early work by a master. || "the hall" không phải là tác phẩm.
+E "dismissed as the work of an amateur" phải tả bức tranh: "the small landscape" đứng ngay sau dấu phẩy.
+#TRA H
+P Critics of the city's new bus lanes predicted that shops along the route would lose customers who came by car. ______ the shops did lose some of them. The number of people who arrived on foot or by bus, however, rose by nearly three times as much as the number of drivers fell, and most of the shopkeepers who had signed the petition against the lanes later asked for them to be kept.
++ To be sure,
+- By contrast, || Câu sau công nhận dự đoán, không trái với nó.
+- As a result, || Mất khách không phải do dự đoán của người chê.
+- For instance, || Câu sau không phải ví dụ mà là sự thừa nhận trước khi phản bác.
+E Mẫu nhượng bộ: thừa nhận ("To be sure, ... did lose some") rồi "however" đưa ý chính.
+#TRA H
+P The vulture's bald head has often been explained as a matter of hygiene, since feathers would be fouled when the bird feeds inside a carcass. Bare skin, however, also loses heat quickly, and vultures have been seen to stretch out their necks when they are hot and to tuck them in when they are cold. ______ the bald head may help the bird to control its temperature, whatever it does to keep the bird clean.
++ It seems, then, that
+- It is not true, however, that || Bằng chứng vừa nêu ủng hộ việc điều hòa nhiệt, không phủ nhận.
+- Despite this evidence, || Bằng chứng ủng hộ kết luận, không ngược với nó.
+- Before this, || Không có thứ tự thời gian.
+E Từ hai quan sát (da trần tỏa nhiệt, vươn và rụt cổ) rút ra kết luận dè dặt: "It seems, then, that... may".
+#TRA X
+P Early printers used the same type for hundreds of books, and letters became worn or chipped in ways that were theirs alone. Scholars can match a chipped letter in an unsigned pamphlet with the same letter in a book whose printer is known. The method has its limits: it cannot show who wrote the pamphlet, and it can date the printing only roughly. ______ it can often show, almost beyond doubt, whose shop the pamphlet came from, which is sometimes the one fact that its printer took care to hide.
++ Even so,
+- That is, || Câu sau không diễn đạt lại các giới hạn.
+- Consequently, || Việc biết xưởng in không phải hệ quả của các giới hạn.
+- In particular, || Câu sau nêu điểm mạnh, không phải một giới hạn cụ thể.
+E Hai giới hạn rồi tới điều phương pháp làm được: nhượng bộ, Even so.
+#SYN H
+N The Voynich manuscript is a book of about 240 pages, written in an unknown script.
+N Its parchment was dated to the early fifteenth century by a laboratory at the University of Arizona in 2009.
+N Some people had suggested that it was forged by the dealer Wilfrid Voynich, who bought it in 1912.
+N The date of a parchment shows when the animal died, not when the page was written on.
+N Large amounts of unused old parchment are very hard to find.
+Q The student wants to present evidence against the suggestion that Voynich forged the manuscript while acknowledging a limit of that evidence. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The manuscript's parchment dates from the early fifteenth century, which makes a forgery by Voynich unlikely, although such a date does not show when the pages were written on.
+- The manuscript's parchment was dated in 2009 by a laboratory at the University of Arizona, although the script in which its 240 pages are written is still unknown. || Không nói tới việc giả mạo; "although" nêu một điều khác, không phải giới hạn của bằng chứng.
+- Because the date of a parchment shows only when the animal died, Voynich, who bought the manuscript in 1912, may have written on its pages himself. || Dùng giới hạn để ủng hộ giả thuyết giả mạo, ngược mục tiêu.
+- Since large amounts of unused old parchment are very hard to find, and the manuscript has about 240 pages, Voynich is unlikely to have forged it. || Có bằng chứng chống giả mạo nhưng thiếu phần thừa nhận giới hạn.
+E Hai yêu cầu: bằng chứng chống (da từ đầu thế kỷ 15) VÀ giới hạn (niên đại da không cho biết lúc viết).
+#SYN X
+N Ecologist Ines Duarte studied two islands where rats had been removed in order to protect seabirds.
+N On both islands, seabird numbers doubled within ten years.
+N On the first island, rats had also eaten the seeds of a foreign grass.
+N After the rats were gone, the grass spread over half of the first island.
+N On the second island, the foreign grass had been cleared before the rats were removed.
+Q The student wants to use the comparison between the islands to make a recommendation to people who plan to remove rats elsewhere. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Those who plan to remove rats should first clear any foreign plants that the rats have kept in check, as was done on the second island but not on the first, where such a grass spread widely.
+- Those who plan to remove rats should expect seabird numbers to double within ten years, as they did on both of the islands that Duarte studied. || Đây là dự đoán dựa trên điểm giống, không dùng sự khác nhau.
+- On the first island, a foreign grass spread over half of the land after the rats were gone, whereas on the second island it had been cleared beforehand. || Có so sánh nhưng không khuyên gì.
+- Those who plan to remove rats should reconsider, since a foreign grass that the rats had eaten spread over half of the first island that Duarte studied. || Có lời khuyên nhưng bỏ hòn đảo thứ hai, nơi vấn đề đã được tránh.
+E Cần so sánh hai đảo VÀ một lời khuyên rút ra từ chỗ khác nhau.

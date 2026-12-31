@@ -1,0 +1,213 @@
+#WIC X
+P The composer's late quartets were long dismissed as the products of failing health. It is a mark of how far opinion has shifted that the very passages once offered as proof of decline are now cited to show his daring. Yet the reversal may be less complete than it seems: both judgments rest on the assumption that the passages are strange. What has changed is not the description but its ______.
++ valence
+- accuracy || Hai phía cùng mô tả như nhau, nên không có chuyện mô tả trở nên đúng hơn hay sai hơn.
+- subject || Đối tượng vẫn là cùng những đoạn nhạc đó.
+- origin || Đoạn không bàn mô tả này bắt nguồn từ ai hay từ đâu.
+E Cùng một mô tả ("strange") nhưng trước là chê, nay là khen. Cái thay đổi là **giá trị tốt hay xấu** gắn với nó: valence. Từ này hiếm, nhưng loại được ba từ quen là đủ để chọn.
+K Đoạn nói điều gì **không** đổi trước đã: mô tả vẫn thế. Vậy chỗ trống phải là thứ duy nhất còn lại có thể đổi: khen hay chê. Đặt từ "sắc thái tốt xấu" vào rồi tìm từ gần nhất.
+#WIC X
+P Defenders of the old theater point to its acoustics, its history, and its place in local memory. The council does not contest any of this. Its report merely observes that affection has never paid for a roof, and it asks who will. To call the report hostile to the theater is therefore to ______ a question for a verdict.
++ mistake
+- exchange || "Exchange A for B" là chủ động đổi cái này lấy cái kia. Ở đây người ta hiểu nhầm, không đổi chác.
+- substitute || "Substitute A for B" nghĩa là dùng A thay cho B: chiều ngược lại.
+- prepare || Không ai chuẩn bị câu hỏi cho một phán quyết ở đây; câu nói về cách hiểu sai bản báo cáo.
+E Bản báo cáo chỉ **hỏi** (who will pay?). Gọi nó là thù địch tức là tưởng câu hỏi là lời kết án: mistake A for B, tưởng A là B.
+K Kiểm tra **khung ngữ pháp** cùng với nghĩa: động từ nào đi với "a question for a verdict"? Mistake A for B, substitute A for B, exchange A for B đều đi được, nên phải hỏi A và B đóng vai gì.
+#WIC X
+P Asked whether the treaty had brought peace, the diplomat replied that it had brought "a silence in which peace might be attempted." The phrase was widely quoted as an expression of hope. Those who had worked with him heard it differently. He was a man who chose words as others choose exits, and the remark, they thought, was carefully ______: it promised nothing and could not later be held against him.
++ noncommittal
+- optimistic || Đây là cách hiểu của công chúng, và câu sau nói đồng nghiệp hiểu **khác**.
+- undiplomatic || Lời nói rất khéo, không hề thiếu khéo léo.
+- transparent || Ông giữ đường lui, trái với nói thẳng, rõ ràng.
+E Sau dấu hai chấm là định nghĩa: không hứa gì, không ai bắt bẻ được. Đó là noncommittal, không cam kết. "Chose words as others choose exits" cũng chỉ hướng này.
+K Có hai cách hiểu lời nói: công chúng (hope) và người trong cuộc (differently). Chỗ trống theo cách hiểu thứ hai. Loại ngay từ hợp với cách hiểu thứ nhất.
+#TSP X
+P It is easy to laugh at the astronomers who, shown a dark spot crossing the sun, insisted that it was a flaw in the telescope. But consider their position. Telescopes of the day were full of flaws; the sun, by every authority, was perfect. A man who trusted every speck in his lens would have filled the sky with monsters. **Their error lay not in doubting the instrument but in never asking what would count as reason to stop.** That question, once asked, is the beginning of a method.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It specifies what was wrong with an attitude that the text has so far presented as reasonable.
+- It withdraws the defense of the astronomers that the text has offered up to that point. || Câu này không rút lại: nó vẫn nói việc nghi ngờ dụng cụ là **không** sai.
+- It explains why the telescopes that were available to the astronomers of the period contained so many flaws. || Đoạn chỉ nói kính có nhiều lỗi, không giải thích vì sao.
+- It offers a reason to believe that the astronomers should have trusted their telescopes. || "Not in doubting the instrument": tác giả không bảo họ nên tin kính.
+E Đoạn: chế giễu → bênh vực → câu in đậm **khoanh lại** đúng chỗ sai → mở ra ý về phương pháp. Bẫy mạnh nhất là "withdraws the defense": câu này giới hạn lời bênh vực chứ không hủy nó.
+K Đặt cho mỗi câu một động từ: mocks, defends, defends, **qualifies**, opens. Câu "not in X but in Y" giữ lại X và chuyển lỗi sang Y: giữ lại nghĩa là không rút lời bênh vực.
+#TSP X
+P The following text is adapted from a novel. My aunt kept the good plates behind glass, where we could admire what we were not to use. Guests were told that they were waiting for an occasion. There were weddings; there was a visit from a bishop. After each, she would stand before the cabinet a moment, as though checking on a child who had slept through a storm. When she died we ate from them that same evening, on our knees, there being too many of us for the table, and no one said a word about it, and two were broken.
+Q Which choice best states the main purpose of the text?
++ To trace the fate of some treasured objects in a way that suggests the cost of saving them for later
+- To criticize an aunt whose pride in her possessions made her unkind to the members of her family || Không có hành động nào của người dì là không tử tế với gia đình.
+- To show how a family's careless treatment of valuable objects dishonored the memory of a relative || Giọng kể không lên án; bữa ăn trên đầu gối vừa lộn xộn vừa gần gũi.
+- To describe the various occasions on which a set of plates was used and the reasons that each occasion was chosen || Đĩa **không** được dùng trong dịp nào, cho tới khi người dì mất.
+E Trục của đoạn là những chiếc đĩa: để dành mãi, rồi dùng ngay tối người chủ mất. Tác giả không bình luận, để người đọc tự thấy cái giá của việc để dành. Đáp án đúng dùng "suggests", hợp với cách kể gián tiếp.
+K Truyện không có luận điểm thì theo dõi **vật** xuất hiện từ đầu tới cuối. Cái gì thay đổi với nó? Đáp án đúng phải có cả nửa đầu (để dành) lẫn cú rẽ cuối.
+#CTC X
+P1 In blind trials, professional violinists asked to choose between old Italian violins and new ones tended to prefer the new. The legendary superiority of the old instruments, researchers conclude, lies in the minds of those who know what they are holding.
+P2 A player who picks up an unfamiliar violin for twenty minutes learns whether it is easy to play. What owners of old Italian instruments describe is something else: a violin that resists at first and, over months, begins to offer sounds they had not thought to ask for. A trial can be perfectly blind and still be too short.
+Q Based on the texts, how would the author of Text 2 most likely respond to the researchers' conclusion in Text 1?
++ By arguing that the trials may have failed to detect the quality for which the old violins are valued
+- By arguing that the violinists in the trials were able to guess which instruments were old || Text 2 công nhận thử nghiệm có thể "perfectly blind".
+- By conceding that new violins are superior but claiming that old ones are more beautiful to look at || Không ai nói về vẻ ngoài, và Text 2 không công nhận đàn mới hơn.
+- By suggesting that players tend to grow fond of any violin, old or new, once they have owned and played it for months || Text 2 nói về đàn cổ "mở ra" âm thanh mới, không nói đàn nào cũng thế.
+E Text 2 không cãi kết quả, cũng không cãi tính khách quan. Nó cãi **phép đo**: 20 phút chỉ đo được độ dễ chơi. "Perfectly blind and still too short" là câu chốt.
+K Hỏi Text 2 công nhận những gì: mù hoàn toàn (yes), đàn mới dễ chơi hơn (có lẽ). Phần còn lại là chỗ tấn công: too short. Đáp án phải chạm vào thời gian hoặc thứ đo được trong thời gian đó.
+#CTC X
+P1 When a language dies, historian Oren Halloran writes, a library burns. Each language holds knowledge of plants, seasons, and stars that was never written down and cannot be recovered in translation.
+P2 The burning library is a powerful image and a misleading one. Books are lost in a fire all at once and to everyone. A language more often thins out over generations, as parents decide, for reasons that deserve respect, what will serve their children. Much of what its speakers knew is carried into the new language with them; what stops is the making of anything more.
+Q Based on the texts, the author of Text 2 would most likely agree with which statement about the loss of a language?
++ Its chief cost may be the end of a source of new creation rather than the destruction of old knowledge.
+- Its effects are so gradual that most speakers of the language seldom come to regard it as a loss of any kind. || Text 2 không nói người nói tiếng đó không thấy mất mát.
+- It could be prevented if parents understood how much unwritten knowledge their language contained. || Text 2 tôn trọng lựa chọn của cha mẹ, không trách họ thiếu hiểu biết.
+- It destroys knowledge of plants, seasons, and stars that cannot be expressed in any other language. || Đây là ý của Text 1, và Text 2 nói phần nhiều kiến thức được mang theo.
+E Vế cuối Text 2: kiến thức cũ phần lớn **được mang theo**; cái dừng lại là việc **làm ra thêm**. Đáp án đúng có đủ hai nửa đó, và "may be" vừa sức.
+K Câu hỏi là "agree with", nên tìm một câu mà Text 2 **tự nói ra**, không phải câu phản bác Text 1. Câu cuối của Text 2 có hai vế; tìm đáp án có đủ hai vế.
+#CID X
+P The following text is adapted from an essay. We say that a good translator is invisible, and we mean it as praise. But no one praises a bridge for being invisible, only for bearing weight. The reader who finishes a translated novel and says "I forgot it was translated" has paid the translator the compliment one pays a waiter. I would rather be told that somewhere on page forty a sentence limped, and that the limp made the reader wonder how the thing was said at home.
+Q Which choice best states the main idea of the text?
++ The usual ideal of translation undervalues reminders that a work comes from another language.
+- Translators deserve greater public recognition than the authors whose novels they translate. || Đoạn không so công của dịch giả với công của tác giả.
+- A translation should be judged by how accurately it reproduces the meaning of each sentence. || Đoạn không bàn độ chính xác từng câu.
+- Readers enjoy a translated novel more when they are able to forget that it was translated. || Đây chính là quan niệm mà tác giả chê.
+E Tác giả phản đối lý tưởng "vô hình", và thích một câu "đi khập khiễng" vì nó làm người đọc nhớ tới ngôn ngữ gốc. Đáp án đúng nói lại điều đó mà không dùng hình ảnh nào của đoạn.
+K Bỏ hết hình ảnh (bridge, waiter, limp) rồi nói lại bằng một câu trơn. Đáp án đúng của đoạn giàu ẩn dụ thường trơn và hơi khô.
+#CID X
+P Economists studying a fishing village found that boats sharing information about where fish were plentiful caught less, on average, than boats that kept such knowledge to themselves. The obvious lesson, that secrecy pays, is the wrong one. Boats shared information only when catches were poor and guarded it when catches were good. In months when all boats fared badly, those that shared did better than those that did not.
+Q According to the text, why did boats that shared information catch less on average?
++ They tended to share it during periods when fish were hard to find.
+- They lost fish to the boats that had received information from them. || Nghe hợp lý, nhưng đoạn không nói. Đây là suy đoán từ hiểu biết ngoài đời.
+- They received information that proved to be less reliable than their own. || Đoạn không nói thông tin sai.
+- They shared it with boats that refused to offer any information in return. || Không có chi tiết nào về việc không đáp lại.
+E Chiều nhân quả bị đảo: không phải chia sẻ làm bắt được ít, mà bắt được ít **khiến** họ chia sẻ. So trong cùng một tháng xấu thì thuyền chia sẻ còn hơn.
+K Tách **tương quan chung** khỏi **thời điểm**. Từ khóa là "only when catches were poor": điều kiện quyết định ai chia sẻ và khi nào.
+#CID X
+P The following text is adapted from a novel. When Edith returned the money, she returned it in coins, all of it, in a flour sack, on a morning when his sisters were visiting. He thanked her. He said that there had been no hurry. She said that she knew there had been no hurry, he had told her so every week, and she wished him good day, and one of the sisters, who had been reaching for the jam, did not take any.
+Q Based on the text, what is suggested about Edith?
++ She resented being repeatedly reminded of a debt under the appearance of kindness.
+- She was embarrassed to have to repay the money while others were present. || Cô **chọn** buổi sáng có khách và trả bằng một bao tiền xu: cố ý, không xấu hổ.
+- She was grateful that she had been given as much time as she needed. || "He had told her so every week" là lời mỉa, không phải biết ơn.
+- She hoped that his sisters would take her side in a dispute about how much she owed. || Không có tranh cãi nào về số tiền; cô trả đủ.
+E Nói "không có gì phải vội" **mỗi tuần** chính là nhắc nợ. Cô đáp lại bằng cách trả toàn tiền xu trước mặt khách. Người chị dừng tay với lọ mứt cho thấy mọi người đều hiểu cú đáp trả đó.
+K Truyện khó giấu cảm xúc vào hành động. Lập danh sách: coins, flour sack, sisters visiting, every week. Cảm xúc nào giải thích được **cả bốn**?
+#COT X
+P Sociologist Petra Lind claims that tall apartment buildings do not make neighbors strangers. People who already prefer privacy, she argues, are more likely to move into them.
+Q Which finding, if true, would most directly support Lind's claim?
++ Before they moved, people who later chose tall buildings knew as few of their neighbors as they did afterward.
+- Residents of tall buildings know fewer of their neighbors than do residents of houses on nearby streets. || Cả hai cách giải thích đều dự đoán điều này, nên không phân biệt được.
+- Residents who have lived in a tall building for many years know more neighbors than do recent arrivals. || Nói về thời gian ở, không nói họ vốn là người thế nào.
+- Families assigned to tall buildings by lottery came to know fewer of their neighbors than families assigned to houses did. || Bốc thăm loại bỏ việc tự chọn mà vẫn có khác biệt: chống lại Lind.
+E Lind nói **tự chọn** chứ không phải tòa nhà gây ra. Bằng chứng tốt: cùng những người đó, trước khi chuyển đến đã vậy. Đáp án có "lottery" là phép thử chuẩn, nhưng kết quả của nó lại chống Lind.
+K Viết hai câu chuyện đối thủ: (1) tòa nhà làm người ta xa lạ; (2) người thích riêng tư tự chọn tòa nhà. Bằng chứng tốt phải hợp với (2) và **không** hợp với (1).
+#COT X
+P In an essay on the poet Halvard Moe, a scholar argues that Moe's famous plainness is a form of concealment: his poems state small facts exactly in order to avoid naming the large one.
+Q Which quotation from a poem by Moe would most effectively illustrate the scholar's claim?
++ "The kettle holds two cups. I have learned / to fill it to the line that makes it one."
+- "I will say it plainly, since you ask: / I loved him, and the winter took him from me." || Gọi thẳng tên chuyện lớn: trái với "avoid naming".
+- "The hills were blue, then gray, then not at all, / and evening closed its hand around the farm." || Có hình ảnh và ẩn dụ, không có chuyện lớn nào bị giấu sau một sự thật nhỏ.
+- "What is a word? A coat for what we mean, / and mine have always been too large for me." || Bàn về ngôn từ một cách trừu tượng, không nêu sự thật nhỏ chính xác.
+E Cần hai điều: sự thật nhỏ, chính xác (ấm đựng hai tách, đổ tới vạch một tách) **và** chuyện lớn không được gọi tên (người kia không còn). Chỉ câu đầu có cả hai.
+K Đếm mảnh của luận điểm: small fact + stated exactly + large thing left unnamed. Cạnh mỗi câu trích, đánh dấu có mảnh nào.
+#COT X
+P Paleontologist Ana Reuss proposes that a certain dinosaur's long, hollow crest was used mainly to produce sound, not to attract mates by its appearance. She notes that a crest built for display need only be seen, whereas one built for sound must let air pass through it.
+Q Which discovery, if true, would most seriously challenge Reuss's proposal?
++ In well-preserved skulls, the hollow space inside the crest has no connection to the animal's airway.
+- In some specimens, the outside of the crest shows traces of what may have been bright pigment. || Có thể vừa để nhìn vừa để phát âm: "mainly" vẫn đứng vững.
+- The crests of adult males were on average somewhat longer than the crests of adult females. || Khác biệt giới tính cũng có ở cơ quan phát âm, nên chỉ làm yếu đôi chút.
+- A related species without a crest had ear bones suited to hearing the same range of sounds. || Không nói gì về việc cái mào có phát âm được không.
+E Reuss tự nêu điều kiện **bắt buộc**: không khí phải đi qua được. Bác điều kiện bắt buộc là cách mạnh nhất để đánh đổ giả thuyết; các đáp án khác chỉ gợi thêm một công dụng phụ.
+K Phân biệt làm yếu bằng cách **thêm một công dụng khác** với làm yếu bằng cách **phá điều kiện bắt buộc**. Cách sau luôn mạnh hơn. Tác giả đã tự nói ra điều kiện đó trong câu cuối.
+#COQ X
+T Share of Job Applicants Hired, by Department and Group
+R Department|Group 1 applied|Group 1 hired|Group 2 applied|Group 2 hired
+R Sales|20|2|80|10
+R Service|80|48|20|13
+P A company hired 50 of 100 applicants from Group 1 but only 23 of 100 from Group 2. An outside reviewer concluded that this gap does not show that either department favored Group 1. In support, the reviewer pointed out that ______
+Q Which choice most effectively uses data from the table to support the reviewer's conclusion?
++ each department hired a larger share of Group 2 applicants, most of whom applied to Sales, which hired few people from either group.
+- the service department hired 48 applicants from Group 1 but only 13 from Group 2, although it received the same number of applications in all. || Dùng số lượng thay vì tỉ lệ, và làm mạnh thêm nghi ngờ thiên vị.
+- the two departments received 100 applications each, so neither group had a greater opportunity than the other to be considered. || Tổng số đơn bằng nhau không giải thích được khoảng cách 50 và 23.
+- the sales department hired only 12 of its 100 applicants, a much smaller number than the 61 hired by the service department. || Số đúng, nhưng chưa nói tới nhóm nào nên không trả lời câu hỏi thiên vị.
+E Tính tỉ lệ từng phòng: Sales 2/20 = 10% và 10/80 = 12,5%; Service 48/80 = 60% và 13/20 = 65%. Phòng nào cũng nhận nhóm 2 **nhiều hơn** về tỉ lệ. Khoảng cách tổng đến từ việc nhóm 2 nộp vào phòng khó. Đây là nghịch lý Simpson.
+K Số người nộp mỗi phòng rất lệch nhau. Mỗi khi hai nhóm phân bố lệch, hãy tính tỉ lệ **trong từng phòng** trước khi tin con số tổng.
+#COQ X
+T Mean Time to Solve a Puzzle (seconds)
+R Condition|First attempt|Second attempt, next day
+R Slept, no practice|95|71
+R Awake, no practice|94|90
+R Slept, practiced|96|52
+R Awake, practiced|95|70
+P Researchers tested whether sleep between attempts improves performance on a puzzle and whether it does so only by strengthening what has been practiced. They concluded that sleep helps even in the absence of practice, since ______
+Q Which choice most effectively uses data from the table to complete the statement?
++ among participants who did not practice, those who slept improved by 24 seconds, while those who stayed awake improved by only 4.
+- participants who both slept and practiced solved the puzzle in 52 seconds on the second attempt, faster than any other group did. || Đúng số, nhưng nhóm này **có** luyện, còn kết luận nói về khi không luyện.
+- participants who slept without practicing did about as well on the second attempt as those who practiced without sleeping. || Đúng số (71 và 70) và thú vị, nhưng không tách riêng tác dụng của giấc ngủ.
+- among participants who practiced, those who slept improved by 44 seconds, while those who stayed awake improved by only 25. || So sánh đúng cách, nhưng ở nhóm có luyện.
+E "In the absence of practice" khóa ta vào hai hàng "no practice". Trong đó so ngủ với thức: 95 - 71 = 24, và 94 - 90 = 4.
+K Đọc luận điểm và gạch điều kiện: in the absence of practice. Che ngay hai hàng còn lại của bảng. Bẫy là đáp án so sánh đúng cách nhưng ở nhóm bị che.
+#INF X
+P Visitors to a gallery were shown a painting and told either that it had been completed in an afternoon or that it had taken nine years. Those told nine years judged the painting better and guessed a higher price. But when a second group saw two paintings side by side, each with its true history, their judgments of quality followed the paintings, not the histories, although their guesses about price still followed the histories. This suggests that information about effort influences judgments of quality mainly when viewers ______
++ have no other work at hand with which to compare what they see.
+- are asked to judge the quality of a work before guessing its price. || Thứ tự câu hỏi không hề được nhắc tới.
+- believe that works requiring more effort are sold at higher prices. || Nhóm hai vẫn đoán giá theo công sức mà không chấm chất lượng theo công sức.
+- know that the information they have been given may not be true. || Đoạn không nói người xem nghi ngờ thông tin.
+E Khác biệt duy nhất đáng kể giữa hai nhóm: nhóm hai có **hai bức đặt cạnh nhau**. Có cái để so thì công sức không còn ảnh hưởng tới chất lượng. Vậy công sức có tác dụng khi không có gì để so.
+K Lập bảng hai nhóm, ghi điểm giống và điểm khác. Suy luận nằm ở điểm khác. Chú ý dữ kiện phụ: giá vẫn theo công sức, nên người xem **không** nghi ngờ thông tin.
+#INF X
+P Archaeologists sorting a cargo of ancient jars found that those stamped with a maker's name were, on average, cruder than those without one. If a stamp were a mark of pride, the opposite would be expected. But the stamped jars were all of a standard size, and in the city where they were made, officials bought grain and oil by the jar. A jar somewhat smaller than the standard would have profited its seller. The stamps may therefore have served to ______
++ identify whom to hold responsible if a jar proved smaller than it should be.
+- show buyers that the jars had been made by the most skilled workers in the city. || Trái dữ kiện: hàng có dấu thô hơn.
+- distinguish jars that contained grain from those that were used to hold oil. || Dấu ghi tên **người làm**, không ghi loại hàng.
+- persuade officials to pay more for a jar than they would have paid for another. || Dấu gắn với kích cỡ chuẩn, không gắn với giá cao hơn.
+E Ghép đủ: dấu là **tên người làm**, chỉ có trên hàng **cỡ chuẩn**, quan mua **theo bình**, và người bán có động cơ gian lận kích cỡ. Tên để quy trách nhiệm.
+K Mỗi dữ kiện là một ràng buộc. Đi qua từng đáp án và hỏi: nó giải thích được "cruder" không? "standard size" không? "officials bought by the jar" không? Chỉ một đáp án giải thích cả ba.
+#INF X
+P A linguist recorded that children in one community learned to use a certain polite verb form by age four, two years earlier than children in a neighboring community who heard the form just as often. In the first community, adults used the form to one another and to children alike. In the second, adults used it only among themselves. Since the children of both communities heard the form equally often, the difference suggests that children acquire such a form sooner when ______
++ it is addressed to them rather than merely spoken around them.
+- it is used by adults more frequently than other verb forms are. || Tần suất nghe được nói rõ là bằng nhau.
+- they are corrected by adults for failing to use it properly. || Không có thông tin về việc sửa lỗi.
+- their community regards politeness as especially important. || Cả hai cộng đồng đều dùng dạng này; không có dữ liệu về mức coi trọng.
+E Tần suất đã bị khóa bằng nhau ("just as often"), nên nguyên nhân phải là điểm khác duy nhất: có **nói với trẻ** hay không.
+K Khi hai nhóm được nói là "just as often", yếu tố đó đã bị loại. Gạch nó, tìm khác biệt còn lại, và đáp án nào nói về tần suất thì sai.
+#TRA X
+P The archive's rules forbade visitors to photograph any document. ______ they did not forbid visitors to draw one, and over eleven summers a retired mapmaker drew, line for line, the entire collection.
++ Conveniently,
+- Accordingly, || Việc không cấm vẽ không phải kết quả của việc cấm chụp.
+- Similarly, || Một bên cấm, một bên không cấm: không giống nhau.
+- In particular, || Câu sau không phải chi tiết cụ thể của lệnh cấm.
+E Không có đáp án "however". Phải nghĩ theo thái độ: kẽ hở này **tiện lợi** cho người vẽ bản đồ. Đề khó đôi khi dùng trạng từ bình luận (conveniently, tellingly, admittedly) thay cho từ nối quen thuộc.
+K Thấy không có từ nối ngược chiều quen thuộc thì đừng ép. Đọc câu sau và hỏi: người viết **cảm thấy** gì về sự việc này? Tiện, may, lạ, đáng tiếc?
+#TRA X
+P The survey found that people who own telescopes know more about astronomy than people who do not. This is hardly surprising, and it would be a mistake to conclude that buying a telescope makes one knowledgeable. ______ the knowledge usually comes first, and the telescope is its consequence.
++ If anything,
+- For instance, || Câu sau không phải ví dụ của sai lầm vừa nêu.
+- All the same, || All the same nghĩa là "dù vậy", báo hiệu trái chiều với câu trước. Ở đây câu sau **đồng ý và đẩy xa hơn** lời cảnh báo.
+- By the same token, || Nghĩa là "cũng theo lẽ đó", cần hai trường hợp song song. Ở đây chiều nhân quả bị đảo.
+E Câu trước: đừng nghĩ kính thiên văn → kiến thức. Câu sau: có chăng thì ngược lại mới đúng. Đó là nghĩa chính xác của *if anything*.
+K Vẽ mũi tên: câu trước nói **không** phải A → B. Câu sau nói B → A. Từ nối cần vừa cùng chiều vừa đi xa hơn.
+#BOU X
+P What the surveyors had taken for a natural ______ a wall, its stones so weathered and so thickly covered with moss that even the farmers who grazed sheep beside it had never thought to ask who built it.
++ ridge was
+- ridge, was || Cả cụm "What ... ridge" là chủ ngữ. Không đặt dấu phẩy giữa chủ ngữ và động từ.
+- ridge; was || Hai bên chấm phẩy phải là câu đủ; bên trái chỉ là một mệnh đề danh từ.
+- ridge: was || Trước hai chấm phải là câu đủ; bên trái chưa có động từ chính.
+E Chủ ngữ là cả mệnh đề "What the surveyors had taken for a natural ridge". Động từ chính là "was". Phần từ dấu phẩy sau "wall" là phần bổ sung.
+K Tìm động từ chia đầu tiên **ngoài** mệnh đề What. Trước nó là chủ ngữ, dù dài bao nhiêu, nên chỗ nối không có dấu.
+#FSS X
+P The committee recommended that the bridge, along with the two smaller structures that carry pipes across the river, ______ before winter, when ice makes the work dangerous.
++ be inspected
+- is inspected || Sau "recommended that" phải dùng động từ nguyên thể (subjunctive), không chia.
+- are inspected || Sai hai lần: chia động từ, và chia theo "structures" trong phần chen.
+- was inspected || Đây là lời đề nghị cho tương lai, không phải việc đã xảy ra.
+E "Recommend / insist / demand that + chủ ngữ + động từ nguyên thể". Phần "along with..." chỉ để đánh lạc hướng.
+K Quét câu tìm động từ yêu cầu (recommend, insist, demand, require) + that trước khi xét số ít, số nhiều. Có nó thì luật subjunctive thắng mọi luật khác.
+#SYN X
+N Mechanical clocks appeared in European towns around 1300.
+N Early clocks had no minute hands and could be wrong by 15 minutes a day.
+N Sundials of the same period were more accurate on sunny days.
+N Town clocks rang bells that could be heard by workers indoors and at night.
+N Several towns set working hours by the bells within a few decades.
+Q The student wants to account for the rapid adoption of an invention despite a disadvantage it had. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though less accurate than sundials on sunny days, town clocks rang bells that workers could hear indoors and at night, and several towns soon set working hours by them.
+- Mechanical clocks, which appeared in European towns around 1300, had no minute hands at first and could be wrong by as much as 15 minutes a day, unlike sundials. || Nêu nhược điểm nhưng không giải thích vì sao vẫn được dùng nhanh.
+- Within a few decades of the appearance of mechanical clocks around 1300, several European towns had begun to set working hours by the bells that the clocks rang. || Có việc được dùng nhanh nhưng thiếu nhược điểm.
+- Because their bells could be heard indoors and at night, mechanical clocks were more useful to workers than sundials, which were accurate only on sunny days. || Có lý do nhưng thiếu cả nhược điểm của đồng hồ lẫn việc được dùng nhanh.
+E Mục tiêu có **ba** mảnh: dùng nhanh (soon set working hours), nhược điểm (less accurate), và lý do (bells heard indoors and at night). Đếm mảnh trong từng đáp án.
+K Đánh số ba yêu cầu trong mục tiêu, rồi chấm từng đáp án theo dạng 1-2-3. Đáp án sai ở câu khó thường đạt 2 trên 3.
